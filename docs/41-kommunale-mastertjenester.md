@@ -1,6 +1,8 @@
 # 41. Kommunale mastertjenester: felles tjenester for alle kommunene, med lokale avvik
 
 [Ny, oppdraget 2026-12-24] Status: bygget, ikke flettet. Alt er maskinelt foreslått og ingenting er godkjent av et menneske.
+[ENDRET, hjemmelsrunden 2026-12-27] Hjemmelen er rettet på 48 mastere og målt på nytt over terskelen; den står som sikker per master (§7).
+Lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke som er koblet til en master, er målt sikre (§6).
 
 ## 1. Formål
 
@@ -56,6 +58,13 @@ Migrasjonen er `20261224104304_KommunemasterLokalVariasjon`. Koden står i `src/
 - **Tildeling av skjema** (`kommune-mastere/tildeling.py`, speilet i C# `KommunemasterTjeneste.Tildel`): utelatte handlinger, delte
   klynger med regex-regler, klynge til master, fjernede klynger, hele tilleggsklynger, og tilskuddsklynger med navneregler. Testen
   `KommunemasterTests.Tildelingen_er_lik_i_csharp_og_python` sjekker at C# og Python gir samme svar på eksemplene i `tildeling-eksempler.json`.
+- **Hjemmelsrunden** (2026-12-27, `kommune-mastere/hjemmelsrunde/`): fem juristagenter kontrollerte hjemmelen på alle 177 mastere mot
+  paragraftekstene i korpuset (bærende bestemmelse, paragraf og ledd, i kraft, forskriftshjemler, hjemmel for lokal forskrift og lokal pris).
+  48 mastere er rettet i `rettelser.json` (`rettet_i_hjemmelsrunden`): 37 hjemler var feil, 11 hjemler for lokal forskrift og 9 prishjemler
+  er rettet. Uenighetene ble avgjort i runde 2 (`runde2-g3.json`); ingen står igjen. Fire mastere der hjemmelen ikke kan kontrolleres i
+  korpuset, har `hjemmel_usikker` og står som usikre for hjemmelen. `beslutninger.json` har hver avgjørelse med begrunnelse.
+  `slaa_opp_lover.py` har fått 11 nye forskrifter, og `hjemmeltekst.py` leser paragrafer med bokstav etter bindestreken (§ 2-10A).
+  Hjemlene med node økte fra 302 til 361; 20 står uløst (lover utenfor korpuset og bevisst ukoblede tekster).
 - **Tallene:** 166 lovpålagte, 11 kompetanser og 36 tilleggstyper. 40 kandidater er tatt ut (handling 10, dublett 4, statlig 1, uklarhet 2,
   aktørplikt 3, intern 20). 11 092 av 15 256 skjema er tildelt (8 941 til lovpålagte og kompetanser, 2 151 til tilleggstyper).
 
@@ -85,6 +94,12 @@ så en kontrollkjøring som skal gi 0 nye og 0 endrede:
 Kjøringen mot testkopien 2026-12-24: mastere 195 nye og 18 oppdaterte, kontroll 213 uendrede; instanser 11 444 nye forslag (406 fantes),
 0 instanser fordi presisjonen er under terskelen, kontroll 0 nye; avvik 1 744 nye og 1 096 nye instanser, kontroll 1 744 uendrede.
 
+[Ny, hjemmelsrunden 2026-12-27] Kjøringen mot testkopien etter hjemmelsrunden (`kommune-mastere/kjoring-testkopi/hjemmelsrunden/`, på en
+kopi som allerede hadde importen fra 2026-12-24): mastere 177 oppdaterte og 36 uendrede, 329 regelverksreferanser (før 271), kontroll 213
+uendrede; instanser 0 nye forslag (11 850 fantes), uendret fordi skjemakoblingen fortsatt er under terskelen; avvik 22 nye, 262
+oppdaterte, 25 historiske og 14 nye instanser, kontroll 1 741 uendrede. Samme rekkefølge gjelder mot den delte basen; migrasjonen er
+allerede kjørt.
+
 ## 6. Lokale regler fra kommunenes egne nettsider
 
 Biblioteket (forarbeid 2026-12-24, skrapeagent) har 3 881 poster fra 327 kommuner: 1 427 forskrifter, 1 367 gebyrregulativ, 585 vedtekter,
@@ -98,7 +113,11 @@ bare id-en, og lenken følges ikke. Tekstene ligger ikke i repoet.
 3. Gebyr (gebyrregulativ, et gebyrord i tittelen eller en prishjemmel som pbl. § 33-1) går bare til mastere med `lokal_pris`, og avviket får
    typen `egenbetaling`. Andre poster går ikke til en master som er «lik i hele landet».
 
-Resultat: 1 561 poster er koblet og gir 1 744 avvik; 2 320 er ikke koblet (for eksempel politivedtekter, reglement for folkevalgte og
+[ENDRET, hjemmelsrunden 2026-12-27] Et hjemmeltreff på loven alene (uten paragraf) viker for tittelregelen når de peker på ulike mastere,
+gebyr for saksbehandling og tilsyn med private avløpsanlegg går til utslippstillatelsen, de 11 Våler-postene som også var lagt på Våler i
+Innlandet er tatt ut (www.valer.kommune.no er Våler i Østfold), og én Kragerø-post med tittel og id fra to ulike dokumenter kobles ikke.
+
+Resultat: 1 562 poster er koblet og gir 1 741 avvik; 2 308 er ikke koblet (for eksempel politivedtekter, reglement for folkevalgte og
 gravplassvedtekter). Skriptet skriver `avvik/lokale-regler.json` (importfila) og `avvik/lokale-regler-oversikt.json` (alle postene, for
 nettsiden).
 
@@ -106,7 +125,23 @@ nettsiden).
 15 riktige hjemler. Filteret ble etterpå strammet mot det samme utvalget, så det er ikke en uavhengig måling. Koblingen til master er ikke
 målt. Alt står derfor som «mulig lokal regel». En avgrenset delmengde (kildetype forskrift med lokal Lovdata-id fra kommunens egen lenke)
 kan kalles sikker bare etter en ny, uavhengig måling (fast frø, minst 50, juristagent med kilde-URL-en, uten å følge lenker til lovdata.no)
-som holder 0,9 / 0,8. Den er ikke gjort.
+som holder 0,9 / 0,8.
+
+[Ny, hjemmelsrunden 2026-12-27] Den målingen er gjort (`presisjon/lag_utvalg_lokale.py`, `mal_hjemmelsrunden.py`, `maling-lokale.json`):
+60 av 239 poster med lokal Lovdata-id som er koblet til en master (frø 20261228), én juristagent per post mot kommunens egen side eller PDF,
+uten lovdata.no.
+
+| Mål | Riktige | Presisjon (Wilson 95 %) | Status |
+|---|---|---|---|
+| (a) Reell lokal forskrift fra kommunen | 59 av 60 | 0,98 (0,91–1,00) | sikker |
+| (b) Koblingen til masteren | 57 av 60 | 0,95 (0,86–0,98) | sikker |
+| (a) og (b) | 56 av 60 | 0,93 (0,84–0,97) | sikker |
+| (c) Hjemmelen i biblioteket (31 med hjemmel, alle utledet fra tittelen) | 6 av 31 | 0,19 (0,09–0,36) | usikker |
+
+(a) og (b) holder terskelen, så delmengden er sikker: 236 poster og 242 avvik har `sikker = true` i oversikten og merknaden «Lokal forskrift
+… Målt sikker» i importfila. Hjemmelen i biblioteket og gyldigheten er ikke kontrollert. De fire feilene (Våler, Kragerø og to gebyr for
+private avløpsanlegg) er rettet i `lag_avvik.py` etter målingen. Regelen er `kommunemaster-lokale-forskrifter` i presisjonsregisteret.
+Resten av biblioteket er fortsatt «mulig lokal regel».
 
 ## 7. Presisjonen
 
@@ -115,14 +150,23 @@ svarene ligger i `kommune-mastere/presisjon/` (`lag_utvalg.py`, `mal.py`, `malin
 
 | Mål | Utvalg (frø) | Riktige | Presisjon (Wilson 95 %) |
 |---|---|---|---|
-| Hjemmel | 60 av 166 lovpålagte (20261225) | 42 | 0,70 (0,57–0,80) |
+| Hjemmel, før hjemmelsrunden | 60 av 166 lovpålagte (20261225) | 42 | 0,70 (0,57–0,80) |
+| Hjemmel, etter hjemmelsrunden | 60 av alle 177 (20261227), to nye agenter | 58 | 0,97 (0,89–0,99) |
 | Variasjonsnivå | samme | 49 | 0,82 (0,70–0,89) |
 | Formål og resultat | samme | 54 | 0,90 (0,80–0,95) |
 | Skjema til master | 60 av 11 092 tildelte (20261226) | 51 | 0,85 (0,74–0,92) |
 
-Ingen holder terskelen (0,9 og nedre grense 0,8). Alt publiseres som usikkert, og skjemakoblingen blir forslag. 18 feil som begge agentene
-var enige om, er rettet etter målingen (`rettet_etter_maling`); tallene over er fra før rettingen. Reglene `kommunemaster-liste` og
-`kommunemaster-skjemakobling` står i `data/fasit/presisjon.json` og `data/fasit/PRESISJON.md`.
+Ingen holdt terskelen (0,9 og nedre grense 0,8) i den første målingen. 18 feil som begge agentene var enige om, er rettet etter målingen
+(`rettet_etter_maling`); tallene for nivå og formål er fra før rettingen.
+
+[ENDRET, hjemmelsrunden 2026-12-27] Hjemmelen er målt på nytt etter hjemmelsrunden (§4) av to nye juristagenter som ikke hadde sett
+rettingsrunden, `rettelser.json` eller de tidligere målingene; de fikk bare navn, formål, resultat og hjemmel, og korpuset
+(`presisjon/lag_utvalg_hjemmel.py`, `svar-hjemmel-a1.json`, `svar-hjemmel-a2.json`, `maling-hjemmel.json`). A1 sa riktig på 59, A2 på 58;
+begge riktig på 58 (ikke riktig: tilskudd til etablering og tilpasning, og oljeholdig avløpsvann). Den holder terskelen, så hjemmelen står
+som sikker per master (`maling.hjemmel.status`, og en merknad i basen), unntatt de fire med `hjemmel_usikker`. 14 av de 60 var rettet i
+runden. Variasjonsnivå, formål og resultat og skjemakoblingen holder fortsatt ikke terskelen og publiseres som usikre; skjemakoblingen blir
+forslag. Reglene `kommunemaster-hjemmel`, `kommunemaster-liste` (nå nivået, 49/60, den svakeste dimensjonen), `kommunemaster-skjemakobling`
+og `kommunemaster-lokale-forskrifter` står i `data/fasit/presisjon.json` og `data/fasit/PRESISJON.md`.
 
 ## 8. Visningene
 
@@ -144,3 +188,8 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - Gravplassmyndigheten er normalt kirkelig fellesråd; gravskjemaene er ikke koblet.
 - Lokale regler: 28 kommuner uten treff (JavaScript-sider), Bærum (403), Vadsø (SSL-feil), interkommunale selskaper ikke dekket, og
   gyldigheten er ikke kontrollert.
+- [Ny, hjemmelsrunden 2026-12-27] Fire mastere har hjemmel som ikke kan kontrolleres i korpuset (oljeholdig avløpsvann, tilskudd til
+  etablering og tilpasning, hogst i vernskog, regionale miljøtilskudd). Inkurien i barnehageloven om kommunens forskrift om pedagogisk
+  bemanning kan ikke kontrolleres i korpuset. Om kommunens vedtak om eiendomsskatt er forskrift, er uklart.
+- Hjemmelen i biblioteket over lokale forskrifter er utledet fra tittelen og er ikke sikker (6 av 31 bekreftet); for sykehjemsforskrifter
+  er den sannsynligvis feil. Tre eldre lokale forskrifter i utvalget kan være erstattet.

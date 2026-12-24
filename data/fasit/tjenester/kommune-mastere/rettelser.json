@@ -5,7 +5,8 @@
   "nye_mastere": "Fullstendige kandidater i samme form som kandidatene i forarbeidet (fra mstj-mangler.json)",
   "tillegg_til_master": "Navnemønstre i tilskuddsklyngene som hører til en lovpålagt master, ikke til en tilleggstype",
   "uklarheter": "Vises på nettsiden sammen med uklarhetene fra forarbeidet",
-  "hjemmelsrunden": "rettet_i_hjemmelsrunden: hjemmelen, hjemmelen for lokal forskrift eller lokal pris er rettet i hjemmelsrunden 2026-12-27 (fem juristagenter mot korpuset, modellererens avgjørelser i hjemmelsrunde/beslutninger.json). En nøkkel lokal_variasjon.lokalt_skjonn overstyrer teksten for lokalt skjønn."
+  "hjemmelsrunden": "rettet_i_hjemmelsrunden: hjemmelen, hjemmelen for lokal forskrift eller lokal pris er rettet i hjemmelsrunden 2026-12-27 (fem juristagenter mot korpuset, modellererens avgjørelser i hjemmelsrunde/beslutninger.json). En nøkkel lokal_variasjon.lokalt_skjonn overstyrer teksten for lokalt skjønn.",
+  "hjemmel_usikker": "Tekst: hjemmelen kan ikke kontrolleres i korpuset. Masteren får ikke status «sikker» for hjemmelen selv om lista holder terskelen (hjemmelsrunden 2026-12-27)."
  },
  "mastere": {
   "bolig-bostotte": {
@@ -670,7 +671,8 @@
    "merknader": [
     "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset."
    ],
-   "rettet_etter_maling": true
+   "rettet_etter_maling": true,
+   "hjemmel_usikker": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-27)."
   },
   "skole-voksne": {
    "hjemmel": "opplæringslova § 18-2, § 28-1 første ledd",
@@ -778,7 +780,8 @@
    "merknader": [
     "Hjemmelsrunden 2026-12-27 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning."
    ],
-   "rettet_i_hjemmelsrunden": true
+   "rettet_i_hjemmelsrunden": true,
+   "hjemmel_usikker": "Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-27)."
   },
   "vigsel": {
    "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3",
@@ -858,6 +861,12 @@
   "eskatt-klage": {
    "hjemmel": "eigedomsskattelova § 19, § 20, § 8A-3 femte ledd, § 8A-3 sjette ledd",
    "rettet_i_hjemmelsrunden": true
+  },
+  "avl-oljeholdig": {
+   "hjemmel_usikker": "Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-27)."
+  },
+  "lb-rmp": {
+   "hjemmel_usikker": "De regionale forskriftene om miljøtilskudd er ikke i korpuset; at kommunen er vedtaksmyndighet, kan ikke kontrolleres (hjemmelsrunden 2026-12-27)."
   }
  },
  "nye_mastere": [
@@ -1388,6 +1397,41 @@
    "tema": "Dispensasjon i barnehagen",
    "tekst": "Begge juristagentene i skjemamålingen mente at det ikke er adgang til å dispensere fra grunnbemanningen (bhl. § 26), og at masteren for dispensasjon fra grunnbemanningen derfor bør vurderes. Masteren er gjenbrukt fra barnehageloven.json og er ikke endret her.",
    "kilde": "målingen"
+  },
+  {
+   "tema": "Hjemmel som ikke kan kontrolleres i korpuset",
+   "tekst": "Fire mastere har en hjemmel juristagentene ikke kunne kontrollere: oljeholdig avløpsvann (forurensningsforskriften ligger bare som metadata), tilskudd til etablering og tilpasning (Husbankens retningslinjer, ikke forskrift), hogst i vernskog og regionale miljøtilskudd i jordbruket (regionale forskrifter er ikke i korpuset). De står som usikre for hjemmelen selv om lista holder terskelen.",
+   "kilde": "hjemmelsrunden"
+  },
+  {
+   "tema": "Kommunens forskrift om pedagogisk bemanning",
+   "tekst": "Leddet i barnehageloven som ga kommunen hjemmel til lokal forskrift om pedagogisk bemanning, er etter juristagentenes lesing overskrevet ved en inkurie ved lov 19. juni 2026 nr. 59. Hjemmelsteksten for lokal forskrift er derfor en ukoblet tekst, og nivået og vakten er beholdt etter den bindende avgjørelsen i juristrunden. Inkurien kan ikke kontrolleres i korpuset.",
+   "kilde": "hjemmelsrunden"
+  },
+  {
+   "tema": "Lokal forskrift om eiendomsskatt",
+   "tekst": "For klage og fritak i eiendomsskatten er det uklart om kommunens vedtak etter eigedomsskattelova er forskrift. Juristagentene lot hjemmelen for lokal forskrift stå uendret som usikker.",
+   "kilde": "hjemmelsrunden"
+  },
+  {
+   "tema": "Myndighetskilden for seks mastere i miljø og landbruk",
+   "tekst": "En juristagent mente at seks mastere i miljø og landbruk der kommunens myndighet kommer fra forskrift, bør ha myndighetskilden «lagt til kommunen i forskrift» og ikke «lagt til kommunen i loven». Ikke endret i hjemmelsrunden, som bare gjaldt hjemmelen.",
+   "kilde": "hjemmelsrunden"
+  },
+  {
+   "tema": "Grensetilfeller i den nye målingen av hjemmelen",
+   "tekst": "Begge juristagentene godtok hjemmelen, men pekte på at ulovlighetsoppfølging i plan- og bygningsloven ikke nevner tvangsmulkt og forelegg (§ 32-3 og § 32-5), at driveplikten ikke nevner delegasjonsforskriften, og at tiltak i havn står uten ledd.",
+   "kilde": "målingen etter hjemmelsrunden"
+  },
+  {
+   "tema": "Hjemmelen i biblioteket over lokale forskrifter",
+   "tekst": "Hjemmelen i biblioteket er utledet fra tittelen og holder ikke terskelen: 6 av 31 bekreftet mot kommunens side, 2 feil og 23 usikre fordi kommunens side bare lenker til forskriften. Utledet hjemmel for sykehjemsforskrifter (helse- og omsorgstjenesteloven § 3-8) er sannsynligvis feil; den riktige er tildelingsforskriften etter § 3-8 sammen med pasient- og brukerrettighetsloven § 2-1 e. Hjemmelen vises, men er ikke sikker.",
+   "kilde": "målingen av lokale forskrifter"
+  },
+  {
+   "tema": "Eldre lokale forskrifter som kan være erstattet",
+   "tekst": "I utvalget fant juristagentene tre lokale forskrifter som kan være erstattet av nyere (renovasjon fra 2008, slamtømming fra 2011 og 2013). Gyldigheten er ikke kontrollert for noen av de lokale forskriftene.",
+   "kilde": "målingen av lokale forskrifter"
   }
  ]
 }

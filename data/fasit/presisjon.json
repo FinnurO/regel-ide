@@ -1003,6 +1003,43 @@
       "merknad": "Ikke målt. Juristrunde-390 vurderte fire kort om modellen (1 holder, 3 innvendinger), ikke et utvalg av utfall."
     },
     {
+      "id": "kommunemaster-hjemmel",
+      "navn": "Kommunale mastertjenester: hjemmelen (hjemmelteksten og paragrafene den gir) etter hjemmelsrunden",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 58,
+        "n": 60,
+        "presisjon": 0.967,
+        "wilson95": [
+          0.89,
+          0.99
+        ],
+        "dato": "2026-12-27",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-hjemmel.json",
+        "utvalg": "60 av alle 177 mastere (lovpålagte og kompetanser), tilfeldig med frø 20261227 (utvalg-hjemmel.json), trukket etter hjemmelsrunden",
+        "sak": "docs/41",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 42,
+          "n": 60,
+          "presisjon": 0.7,
+          "wilson95": [
+            0.57,
+            0.8
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
+          "utvalg": "60 av 166 lovpålagte mastere, tilfeldig med frø 20261225 (utvalg-mastere.json), etter juristrundens rettelser",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Over terskelen: hjemmelen settes som sikker for masterne, unntatt fire der hjemmelen ikke kan kontrolleres i korpuset (hjemmel_usikker: avl-oljeholdig, bolig-tilskudd, lb-vernskog, lb-rmp). To nye juristagenter som ikke hadde sett rettingsrunden, rettelser.json eller tidligere målinger; de fikk navn, formål, resultat og hjemmel, og korpuset. Riktig bare når begge sier riktig (A1 59/60, A2 58/60). Før: 42/60 (før hjemmelsrunden, 48 hjemler rettet). Ingen nøkkel: regelen vises per master i fasitfila og på nettsiden, ikke i appens merke for tjenesten (det er kommunemaster-liste). Vurdert av KI, ikke av et menneske."
+    },
+    {
       "id": "kommunemaster-liste",
       "navn": "Kommunale mastertjenester: lista over lovpålagte mastere (hjemmel, nivå for lokal variasjon, formål og resultat)",
       "art": "fasit",
@@ -1013,12 +1050,12 @@
         }
       ],
       "maling": {
-        "riktige": 42,
+        "riktige": 49,
         "n": 60,
-        "presisjon": 0.7,
+        "presisjon": 0.817,
         "wilson95": [
-          0.57,
-          0.8
+          0.7,
+          0.89
         ],
         "dato": "2026-12-24",
         "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
@@ -1026,8 +1063,45 @@
         "sak": "docs/41",
         "malt_av": "ki-jurist"
       },
+      "tidligere": [
+        {
+          "riktige": 42,
+          "n": 60,
+          "presisjon": 0.7,
+          "wilson95": [
+            0.57,
+            0.8
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
+          "utvalg": "60 av 166 lovpålagte mastere, tilfeldig med frø 20261225 (utvalg-mastere.json), etter juristrundens rettelser; dimensjonen hjemmel, som var den svakeste før hjemmelsrunden 2026-12-27",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "[ENDRET, hjemmelsrunden 2026-12-27] Målingen gjelder den svakeste av tre dimensjoner, som nå er nivået for lokal variasjon: 49/60 = 0,817 (0,70–0,89). Hjemmelen er målt på nytt etter hjemmelsrunden og holder terskelen (regelen kommunemaster-hjemmel, 58/60); den vises som sikker per master i fasitfila og på nettsiden. Formål og resultat: 54/60 = 0,90 (0,80–0,95). Masteren som helhet er derfor fortsatt usikker. To uavhengige juristagenter; riktig bare når begge sier riktig. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "kommunemaster-lokale-forskrifter",
+      "navn": "Kommunale mastertjenester: lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke, koblet til en master (reell forskrift og kobling)",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 56,
+        "n": 60,
+        "presisjon": 0.933,
+        "wilson95": [
+          0.84,
+          0.97
+        ],
+        "dato": "2026-12-27",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale.json",
+        "utvalg": "60 av 239 poster, tilfeldig med frø 20261228 (utvalg-lokale.json), trukket etter hjemmelsrunden",
+        "sak": "docs/41",
+        "malt_av": "ki-jurist"
+      },
       "tidligere": [],
-      "merknad": "Målingen gjelder hjemmelen, den svakeste av tre dimensjoner. Nivå for lokal variasjon: 49/60 = 0,817 (0,70–0,89). Formål og resultat: 54/60 = 0,90 (0,80–0,95). Ingen dimensjon holder terskelen, så alt vises som usikkert. To uavhengige juristagenter uten tilgang til juristrundens filer; riktig bare når begge sier riktig. 18 mastere er rettet etter målingen der begge var enige, og de rettede verdiene er ikke målt på nytt. Vurdert av KI, ikke av et menneske."
+      "merknad": "Riktig = både (a) reell lokal forskrift fra kommunen og (b) riktig kobling til masteren. Hver for seg: (a) 59/60 = 0,98 (0,91–1,00), (b) 57/60 = 0,95 (0,86–0,98); begge holder terskelen, så delmengden er sikker (236 poster, 242 avvik). (c) Hjemmelen i biblioteket er ikke sikker: 6 av 31 bekreftet (alle 31 utledet fra tittelen; 23 usikre fordi kommunens side bare lenker til Lovdata). Én juristagent per post, mot kommunens egen side eller PDF, uten lovdata.no. De fire feilene er rettet etterpå (Våler-dubletter, Kragerø-tittel, gebyr for private avløpsanlegg). Gyldigheten (om forskriften er opphevet) er ikke kontrollert. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "kommunemaster-skjemakobling",

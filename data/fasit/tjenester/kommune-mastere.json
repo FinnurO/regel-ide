@@ -14,16 +14,35 @@
   "beskrivelse": "Uavhengig måling 2026-12-24 etter juristrundens rettelser. To juristagenter per utvalg, uten tilgang til juristrundens filer. Riktig = begge sier riktig; usikker teller som feil.",
   "mastere": {
    "hjemmel": {
-    "riktige": 42,
+    "riktige": 58,
     "n": 60,
-    "presisjon": 0.7,
+    "presisjon": 0.967,
     "wilson95": [
-     0.575,
-     0.801
+     0.886,
+     0.991
     ],
-    "over_terskel": false,
-    "a1": 0.733,
-    "a2": 0.75
+    "over_terskel": true,
+    "a1": 0.983,
+    "a2": 0.967,
+    "fro": 20261227,
+    "populasjon": 177,
+    "dato": "2026-12-27",
+    "beskrivelse": "Ny, uavhengig måling av hjemmelen etter hjemmelsrunden 2026-12-27. To nye juristagenter som ikke så rettingsrunden, rettelser.json eller tidligere målinger; de fikk bare navn, formål, resultat og hjemmel, og korpuset. Riktig = begge sier riktig; usikker teller som feil.",
+    "tidligere": {
+     "riktige": 42,
+     "n": 60,
+     "presisjon": 0.7,
+     "wilson95": [
+      0.575,
+      0.801
+     ],
+     "over_terskel": false,
+     "a1": 0.733,
+     "a2": 0.75,
+     "fro": 20261225,
+     "dato": "2026-12-24",
+     "merknad": "Før hjemmelsrunden (60 av 166 lovpålagte)."
+    }
    },
    "niva": {
     "riktige": 49,
@@ -212,9 +231,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -227,6 +247,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:barnehage-plass",
     "t:endring-overflytting-plass"
@@ -244,7 +265,9 @@
      "Early childhood education and care in a municipal day-care centre"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 233,
    "kommuner_med_skjema": 141
   },
@@ -298,9 +321,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -313,6 +337,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -323,6 +348,7 @@
    },
    "merknader": [
     "Samme klynge dekker også gratis kjernetid.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Handling under denne masteren: Søskenmoderasjon i barnehage (Søskenmoderasjonen gis uten eget vedtak; den er en regel under foreldrebetalingen. Masteren barnehageloven.json:t02 står fortsatt i den fila; bare et menneske kan avvise den.)"
    ],
    "skjema": 86,
@@ -378,9 +404,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -393,6 +420,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -401,7 +429,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 55,
    "kommuner_med_skjema": 52
   },
@@ -450,9 +480,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -465,6 +496,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:barnehage-spesialpedagogisk",
     "t:barnehage-pedagogisk-rapport"
@@ -483,7 +515,9 @@
      "Early childhood education and care for children with special needs"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 128,
    "kommuner_med_skjema": 72
   },
@@ -528,9 +562,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -543,6 +578,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "t:barn-funksjonsevne-nedsatt-tilrettelegging"
    ],
@@ -557,7 +593,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 2,
    "kommuner_med_skjema": 2
   },
@@ -602,9 +640,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -617,6 +656,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -629,7 +669,8 @@
     "ptv": []
    },
    "merknader": [
-    "Juristrunden: heimelen er bhl. § 38 (§ 39 gjelder ASK)."
+    "Juristrunden: heimelen er bhl. § 38 (§ 39 gjelder ASK).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -675,9 +716,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -690,6 +732,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:barnehage-skyss"
    ],
@@ -700,7 +743,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 3,
    "kommuner_med_skjema": 3
   },
@@ -753,9 +798,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -768,6 +814,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:barnehage-miljo"
    ],
@@ -782,7 +829,8 @@
     "ptv": []
    },
    "merknader": [
-    "Plikten ligger på barnehageeier, også private."
+    "Plikten ligger på barnehageeier, også private.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 7,
    "kommuner_med_skjema": 6
@@ -828,9 +876,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -843,6 +892,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -857,7 +907,9 @@
      "Care at a private day-care centre"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 28,
    "kommuner_med_skjema": 26
   },
@@ -913,9 +965,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -928,6 +981,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -940,7 +994,8 @@
     "ptv": []
    },
    "merknader": [
-    "Juristen var usikker: om lokale forskrifter om åpningstid og bemanning inngår i vilkårene for driftsgodkjenning, er uklart."
+    "Juristen var usikker: om lokale forskrifter om åpningstid og bemanning inngår i vilkårene for driftsgodkjenning, er uklart.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 28,
    "kommuner_med_skjema": 26
@@ -1010,9 +1065,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1025,6 +1081,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:barnehage-tilskudd-private"
    ],
@@ -1035,7 +1092,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 7,
    "kommuner_med_skjema": 6
   },
@@ -1093,9 +1152,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1108,6 +1168,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "t:barnehage-arsrapport"
    ],
@@ -1120,7 +1181,8 @@
    },
    "merknader": [
     "Tilsyn er ikke en innbyggertjeneste; står som master fra barnehagedemoen.",
-    "Tilsynet kontrollerer at barnehagen følger loven «med forskrifter», også lokale. Plikt uten søknad."
+    "Tilsynet kontrollerer at barnehagen følger loven «med forskrifter», også lokale. Plikt uten søknad.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 2,
    "kommuner_med_skjema": 2
@@ -1166,9 +1228,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1181,6 +1244,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -1191,7 +1255,8 @@
    },
    "merknader": [
     "Klyngen dekker alle tre dispensasjonene.",
-    "Samme inkurie i bhl. § 25 tredje ledd; det er tvilsomt om den lokale heimelen rekker utdanningskravet. Nivået står til inkurien er avklart."
+    "Samme inkurie i bhl. § 25 tredje ledd; det er tvilsomt om den lokale heimelen rekker utdanningskravet. Nivået står til inkurien er avklart.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 91,
    "kommuner_med_skjema": 73
@@ -1244,9 +1309,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1259,6 +1325,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -1269,7 +1336,8 @@
    },
    "merknader": [
     "Juristen var usikker: bhl. § 25 tredje ledd ble ved en inkurie overskrevet av lov 19. juni 2026 nr. 59. Om kommunen har heimel til å skjerpe normen, er uavklart.",
-    "Hjemmelsrunden 2026-12-27 (runde 2, enige): hjemmelen for lokal forskrift kobles ikke lenger til bhl. § 25 tredje ledd, som i korpuset gjelder klagenemnd for yrkeskvalifikasjoner. Nivået og vakten står etter juristrundens avgjørelse."
+    "Hjemmelsrunden 2026-12-27 (runde 2, enige): hjemmelen for lokal forskrift kobles ikke lenger til bhl. § 25 tredje ledd, som i korpuset gjelder klagenemnd for yrkeskvalifikasjoner. Nivået og vakten står etter juristrundens avgjørelse.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 32,
    "kommuner_med_skjema": 30
@@ -1320,9 +1388,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1335,6 +1404,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -1343,7 +1413,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 10,
    "kommuner_med_skjema": 8
   },
@@ -1409,9 +1481,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1424,6 +1497,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-innmelding",
     "k:skole-bytte"
@@ -1444,7 +1518,8 @@
     ]
    },
    "merknader": [
-    "Kommunen skal gi forskrift om skolereglar (§ 10-7), skolerute (§ 14-1) og hovudmål (§ 15-2); forskrift om skolekrinsar (§ 2-6) er valgfri."
+    "Kommunen skal gi forskrift om skolereglar (§ 10-7), skolerute (§ 14-1) og hovudmål (§ 15-2); forskrift om skolekrinsar (§ 2-6) er valgfri.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 205,
    "kommuner_med_skjema": 134
@@ -1490,9 +1565,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1505,6 +1581,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skolestart-utsatt-tidlig"
    ],
@@ -1515,7 +1592,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 41,
    "kommuner_med_skjema": 39
   },
@@ -1565,9 +1644,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1580,6 +1660,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-permisjon"
    ],
@@ -1593,7 +1674,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 93,
    "kommuner_med_skjema": 88
   },
@@ -1642,9 +1725,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1657,6 +1741,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -1676,7 +1761,9 @@
      "Support for learning in comprehensive school"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 18,
    "kommuner_med_skjema": 17
   },
@@ -1733,9 +1820,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1748,6 +1836,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -1761,7 +1850,8 @@
    },
    "merknader": [
     "Grensetilfelle: sakkyndig vurdering er ikke enkeltvedtak, men et eget tilbud.",
-    "PPT er en støttetjeneste som avgir sakkyndig vurdering; vedtaket fattes under individuelt tilrettelagt opplæring (oppl. § 11-7). Telles ikke som vedtakstype."
+    "PPT er en støttetjeneste som avgir sakkyndig vurdering; vedtaket fattes under individuelt tilrettelagt opplæring (oppl. § 11-7). Telles ikke som vedtakstype.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 89,
    "kommuner_med_skjema": 53
@@ -1807,9 +1897,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1822,6 +1913,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-sarskilt-sprakopplaring"
    ],
@@ -1838,7 +1930,9 @@
      "Instruction of Finnish or Swedish as a second language"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 6,
    "kommuner_med_skjema": 5
   },
@@ -1883,9 +1977,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1898,6 +1993,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "t:opplaering-samisk"
    ],
@@ -1914,7 +2010,9 @@
      "Teaching of the Sámi language"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 3,
    "kommuner_med_skjema": 3
   },
@@ -1959,9 +2057,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -1974,6 +2073,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -1986,7 +2086,8 @@
     "ptv": []
    },
    "merknader": [
-    "Gjelder bare kommuner i Troms og Finnmark: ikke «alle kommuner»."
+    "Gjelder bare kommuner i Troms og Finnmark: ikke «alle kommuner».",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -2032,9 +2133,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2047,6 +2149,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -2055,7 +2158,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -2100,9 +2205,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2115,6 +2221,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skoleskyss"
    ],
@@ -2132,7 +2239,8 @@
     ]
    },
    "merknader": [
-    "Kommunen og fylkeskommunen deler ansvaret."
+    "Kommunen og fylkeskommunen deler ansvaret.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 94,
    "kommuner_med_skjema": 83
@@ -2196,9 +2304,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2211,6 +2320,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:sfo-plass"
    ],
@@ -2225,7 +2335,8 @@
     ]
    },
    "merknader": [
-    "Mangler i KF-lista hos Stord."
+    "Mangler i KF-lista hos Stord.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 115,
    "kommuner_med_skjema": 84
@@ -2284,9 +2395,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2299,6 +2411,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:sfo-redusert-betaling"
    ],
@@ -2309,7 +2422,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 103,
    "kommuner_med_skjema": 95
   },
@@ -2354,9 +2469,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2369,6 +2485,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:leksehjelp"
    ],
@@ -2382,7 +2499,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 13,
    "kommuner_med_skjema": 13
   },
@@ -2427,9 +2546,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2442,6 +2562,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:kulturskole"
    ],
@@ -2455,7 +2576,9 @@
      "Basic education in the arts"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 106,
    "kommuner_med_skjema": 88
   },
@@ -2504,9 +2627,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2519,6 +2643,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:voksen-grunnskole"
    ],
@@ -2532,7 +2657,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 171,
    "kommuner_med_skjema": 106
   },
@@ -2577,9 +2704,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2592,6 +2720,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-skolemiljo"
    ],
@@ -2606,7 +2735,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 40,
    "kommuner_med_skjema": 32
   },
@@ -2651,9 +2782,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2666,6 +2798,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-fritak-livssyn",
     "t:fritak-opplaering"
@@ -2680,7 +2813,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 20,
    "kommuner_med_skjema": 20
   },
@@ -2741,9 +2876,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2756,6 +2892,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-fritak-vurdering"
    ],
@@ -2769,7 +2906,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 56,
    "kommuner_med_skjema": 46
   },
@@ -2814,9 +2953,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2829,6 +2969,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-eksamen-tilrettelegging",
     "t:eksamen-tid-utvida"
@@ -2840,7 +2981,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 43,
    "kommuner_med_skjema": 41
   },
@@ -2885,9 +3028,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2900,6 +3044,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-fravaer-vitnemal"
    ],
@@ -2910,7 +3055,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 61,
    "kommuner_med_skjema": 57
   },
@@ -2955,9 +3102,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -2970,6 +3118,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -2981,7 +3130,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -3026,9 +3177,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3041,6 +3193,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3053,7 +3206,8 @@
     "ptv": []
    },
    "merknader": [
-    "Automatisk ytelse; ingen søknad."
+    "Automatisk ytelse; ingen søknad.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -3103,9 +3257,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3118,6 +3273,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3135,7 +3291,8 @@
     ]
    },
    "merknader": [
-    "Klyngen «Søknad om helse- og omsorgstjenester» (198 kommuner) er en samlesøknad for flere mastere."
+    "Klyngen «Søknad om helse- og omsorgstjenester» (198 kommuner) er en samlesøknad for flere mastere.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 244,
    "kommuner_med_skjema": 197
@@ -3214,9 +3371,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3229,6 +3387,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "t:egenbetaling-inntektsforhold-oppgave-over",
     "t:eigenbetaling-inntekstforhold-oppgave-over",
@@ -3252,6 +3411,7 @@
    "merknader": [
     "Matombringing er en lokal variant.",
     "Trygghetsalarm og annen velferdsteknologi er innhold i praktisk bistand, ikke egen master.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Handling under denne masteren: Trygghetsalarm og velferdsteknologi (Samme heimel (hol. § 3-2 første ledd nr. 6 bokstav b) og samme vedtakstype; trygghetsalarm er innhold i praktisk bistand.)"
    ],
    "skjema": 286,
@@ -3323,9 +3483,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3338,6 +3499,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:bpa"
    ],
@@ -3355,7 +3517,9 @@
      "Personal assistance"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 7,
    "kommuner_med_skjema": 7
   },
@@ -3400,9 +3564,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3415,6 +3580,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:stottekontakt"
    ],
@@ -3432,7 +3598,9 @@
      "Support person and support family activities"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 36,
    "kommuner_med_skjema": 28
   },
@@ -3481,9 +3649,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3496,6 +3665,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:avlastning"
    ],
@@ -3515,7 +3685,9 @@
      "Support for informal care"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 17,
    "kommuner_med_skjema": 16
   },
@@ -3564,9 +3736,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3579,6 +3752,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:omsorgsstonad"
    ],
@@ -3596,7 +3770,9 @@
      "Support for informal care"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 22,
    "kommuner_med_skjema": 22
   },
@@ -3641,9 +3817,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3656,6 +3833,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3667,7 +3845,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -3730,9 +3910,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3745,6 +3926,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3762,7 +3944,9 @@
      "Sheltered housing with 24-hour assistance"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 4,
    "kommuner_med_skjema": 4
   },
@@ -3811,9 +3995,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3826,6 +4011,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3839,7 +4025,8 @@
     "ptv": []
    },
    "merknader": [
-    "Mange kommuner har tatt korttidsopphold inn i forskriften etter hol. § 3-2 a, som ikke gir heimel for det. Slike funn kobles som avvik og merkes «utenfor heimel»."
+    "Mange kommuner har tatt korttidsopphold inn i forskriften etter hol. § 3-2 a, som ikke gir heimel for det. Slike funn kobles som avvik og merkes «utenfor heimel».",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -3887,9 +4074,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3902,6 +4090,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3916,7 +4105,8 @@
     "ptv": []
    },
    "merknader": [
-    "Tilgang via lege, ingen søknad."
+    "Tilgang via lege, ingen søknad.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -3962,9 +4152,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -3977,6 +4168,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -3989,7 +4181,9 @@
      "Social welfare day activities"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -4042,9 +4236,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4057,6 +4252,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4072,7 +4268,8 @@
     ]
    },
    "merknader": [
-    "Varige hjelpemidler er NAV (folketrygdloven § 10-6)."
+    "Varige hjelpemidler er NAV (folketrygdloven § 10-6).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 8,
    "kommuner_med_skjema": 7
@@ -4128,9 +4325,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4143,6 +4341,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -4155,6 +4354,7 @@
     ]
    },
    "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Handling under denne masteren: Fysioterapi (Fysioterapi er en ytelse innen habilitering og rehabilitering (hol. § 3-2 første ledd nr. 5), uten egen rettighetsheimel.)",
     "Handling under denne masteren: Ergoterapi (Ergoterapi er en ytelse innen habilitering og rehabilitering (hol. § 3-2 første ledd nr. 5); § 3-2 andre ledd krever bare at kommunen har knyttet til seg ergoterapeut.)"
    ],
@@ -4210,9 +4410,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4225,6 +4426,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:psykisk-helse-rus"
    ],
@@ -4244,7 +4446,9 @@
      "Substance abuse rehabilitation"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 65,
    "kommuner_med_skjema": 51
   },
@@ -4299,9 +4503,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4314,6 +4519,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "t:eining-koordinerande"
    ],
@@ -4328,6 +4534,7 @@
     "ptv": []
    },
    "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Handling under denne masteren: Individuell plan etter sosialtjenesteloven (Individuell plan er én tverrsektoriell ordning (forskrift om individuell plan ved ytelse av velferdstjenester, 2022); ho-ip har allerede sotjl. § 28.)"
    ],
    "skjema": 41,
@@ -4374,9 +4581,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4389,6 +4597,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Helse- og omsorgstjenester"
@@ -4397,7 +4606,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 31,
    "kommuner_med_skjema": 28
   },
@@ -4442,9 +4653,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4457,6 +4669,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4468,7 +4681,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 21,
    "kommuner_med_skjema": 19
   },
@@ -4515,9 +4730,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4530,6 +4746,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -4542,7 +4759,9 @@
      "Child welfare clinic services"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 5,
    "kommuner_med_skjema": 4
   },
@@ -4589,9 +4808,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4604,6 +4824,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4619,7 +4840,9 @@
      "School health care services"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -4664,9 +4887,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4679,6 +4903,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4695,7 +4920,9 @@
      "Maternity clinic services"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 3,
    "kommuner_med_skjema": 3
   },
@@ -4742,9 +4969,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4757,6 +4985,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -4769,7 +4998,8 @@
     ]
    },
    "merknader": [
-    "Bytte av fastlege skjer i statlig løsning (Helsenorge)."
+    "Bytte av fastlege skjer i statlig løsning (Helsenorge).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 2,
    "kommuner_med_skjema": 1
@@ -4823,9 +5053,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4838,6 +5069,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4853,7 +5085,9 @@
      "Emergency physician services"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 2,
    "kommuner_med_skjema": 2
   },
@@ -4902,9 +5136,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -4917,6 +5152,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4932,7 +5168,9 @@
      "Vaccination services"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 13,
    "kommuner_med_skjema": 9
   },
@@ -4989,9 +5227,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5004,6 +5243,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5016,7 +5256,8 @@
     "ptv": []
    },
    "merknader": [
-    "Lovgrunnlaget i smittevernloven er ikke angitt med paragraf."
+    "Lovgrunnlaget i smittevernloven er ikke angitt med paragraf.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -5062,9 +5303,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5077,6 +5319,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5090,7 +5333,8 @@
     "ptv": []
    },
    "merknader": [
-    "Gjelder bare vertskommuner for fengsel: ikke «alle kommuner»."
+    "Gjelder bare vertskommuner for fengsel: ikke «alle kommuner».",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -5144,9 +5388,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5159,6 +5404,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:omsorgsbolig"
    ],
@@ -5174,7 +5420,8 @@
     "ptv": []
    },
    "merknader": [
-    "Ingen plikt til å ha omsorgsboliger; tildeling er bistand etter boligsosialloven."
+    "Ingen plikt til å ha omsorgsboliger; tildeling er bistand etter boligsosialloven.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 27,
    "kommuner_med_skjema": 27
@@ -5220,9 +5467,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5235,6 +5483,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:okonomisk-sosialhjelp"
    ],
@@ -5251,7 +5500,9 @@
      "Supplementary or preventive social assistance"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 28,
    "kommuner_med_skjema": 24
   },
@@ -5296,9 +5547,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5311,6 +5563,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Sosialtjeneste"
@@ -5319,7 +5572,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -5364,9 +5619,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5379,6 +5635,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5390,7 +5647,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -5449,9 +5708,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5464,6 +5724,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "t:kvalifiseringsprogram",
     "t:egenmelding-fravaer-kvalifiseringsprogram"
@@ -5478,7 +5739,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 4,
    "kommuner_med_skjema": 2
   },
@@ -5523,9 +5786,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5538,6 +5802,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5549,7 +5814,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -5598,9 +5865,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5613,6 +5881,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:kommunal-bolig"
    ],
@@ -5630,7 +5899,9 @@
      "Municipal rental housing"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 235,
    "kommuner_med_skjema": 160
   },
@@ -5687,9 +5958,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5702,6 +5974,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:startlan",
     "t:husbanken-lan"
@@ -5717,7 +5990,8 @@
     "ptv": []
    },
    "merknader": [
-    "Statlig ordning som kommunen forvalter frivillig."
+    "Statlig ordning som kommunen forvalter frivillig.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 31,
    "kommuner_med_skjema": 30
@@ -5762,7 +6036,9 @@
     "hjemmel": {
      "status": "usikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27",
+     "grunn": "Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-27)."
     },
     "niva": {
      "status": "usikker",
@@ -5775,6 +6051,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": "Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-27).",
    "klynger": [
     "k:tilskudd-bolig"
    ],
@@ -5794,7 +6071,8 @@
     ]
    },
    "merknader": [
-    "Hjemmelsrunden 2026-12-27 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning."
+    "Hjemmelsrunden 2026-12-27 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning.",
+    "Hjemmelen er usikker: Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-27)."
    ],
    "skjema": 42,
    "kommuner_med_skjema": 35
@@ -5844,9 +6122,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5859,6 +6138,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5874,7 +6154,8 @@
     ]
    },
    "merknader": [
-    "Ofte interkommunalt."
+    "Ofte interkommunalt.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -5928,9 +6209,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -5943,6 +6225,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:barnevern-bekymring"
    ],
@@ -5960,7 +6243,9 @@
      "Non-institutional child welfare"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 114,
    "kommuner_med_skjema": 69
   },
@@ -6005,9 +6290,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6020,6 +6306,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6034,7 +6321,9 @@
      "Non-institutional child welfare"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -6099,9 +6388,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6114,6 +6404,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:fosterhjem"
    ],
@@ -6132,7 +6423,8 @@
     ]
    },
    "merknader": [
-    "Masteren har to kommuneroller: godkjenning (omsorgskommunen, bvl. § 9-5) og tilsyn (kommunen der fosterhjemmet ligger, § 9-10). Bør deles eller modelleres med to roller."
+    "Masteren har to kommuneroller: godkjenning (omsorgskommunen, bvl. § 9-5) og tilsyn (kommunen der fosterhjemmet ligger, § 9-10). Bør deles eller modelleres med to roller.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 25,
    "kommuner_med_skjema": 20
@@ -6178,9 +6470,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6193,6 +6486,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -6204,7 +6498,9 @@
      "Child welfare after-care"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -6261,9 +6557,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6276,6 +6573,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:introduksjonsprogram"
    ],
@@ -6292,7 +6590,9 @@
      "Multilingual civic orientation"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 27,
    "kommuner_med_skjema": 18
   },
@@ -6341,9 +6641,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6356,6 +6657,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:norsk-samfunnskunnskap"
    ],
@@ -6369,7 +6671,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 101,
    "kommuner_med_skjema": 73
   },
@@ -6414,9 +6718,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6429,6 +6734,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:norsk-samfunnskunnskap-fritak"
    ],
@@ -6439,7 +6745,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 37,
    "kommuner_med_skjema": 29
   },
@@ -6497,9 +6805,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6512,6 +6821,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:salgsbevilling",
     "k:salgsbevilling-gardssalg",
@@ -6529,7 +6839,8 @@
    },
    "merknader": [
     "Kommunen behandler søknaden, men kan begrense antallet (kompetanse i vurderingen).",
-    "Salgstider fastsatt «generelt for kommunen» (alkoholloven § 3-7 andre ledd) er forskrift i materiell forstand, uansett hva vedtaket kalles."
+    "Salgstider fastsatt «generelt for kommunen» (alkoholloven § 3-7 andre ledd) er forskrift i materiell forstand, uansett hva vedtaket kalles.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 286,
    "kommuner_med_skjema": 246
@@ -6584,9 +6895,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6599,6 +6911,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skjenkebevilling",
     "t:bevilling",
@@ -6620,6 +6933,7 @@
    },
    "merknader": [
     "Skjenketider fastsatt «generelt for kommunen» (alkoholloven § 4-4 andre ledd) er forskrift i materiell forstand. Utvidelse, endringsmelding og bevillingsgebyr er handlinger i denne saken.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Handling under denne masteren: Utvidet skjenketid eller skjenkeareal (Utvidet skjenketid eller skjenkeareal er en handling i bevillingssaken.)",
     "Handling under denne masteren: Bevillingsgebyr og omsetningsoppgave (Bevillingsgebyret er et vilkår i bevillingen, ikke en tjeneste.)",
     "Handling under denne masteren: Melding om endring i bevilling (styrer, stedfortreder, eierskap) (Endringsmelding (styrer, stedfortreder, eierskap) er en handling i bevillingssaken.)"
@@ -6673,9 +6987,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6688,6 +7003,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skjenkebevilling-enkelt-anledning"
    ],
@@ -6701,7 +7017,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 326,
    "kommuner_med_skjema": 237
   },
@@ -6751,9 +7069,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6766,6 +7085,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skjenkebevilling-ambulerende"
    ],
@@ -6779,7 +7099,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 224,
    "kommuner_med_skjema": 208
   },
@@ -6832,9 +7154,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6847,6 +7170,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6858,7 +7182,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 40,
    "kommuner_med_skjema": 37
   },
@@ -6916,9 +7242,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -6931,6 +7258,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6942,7 +7270,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 39,
    "kommuner_med_skjema": 37
   },
@@ -6996,9 +7326,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7011,6 +7342,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:serveringsbevilling"
    ],
@@ -7022,7 +7354,8 @@
     "ptv": []
    },
    "merknader": [
-    "Mangler i KF-lista hos Stord."
+    "Mangler i KF-lista hos Stord.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 320,
    "kommuner_med_skjema": 261
@@ -7073,9 +7406,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7088,6 +7422,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "t:filmfremvisning-konsesjon"
    ],
@@ -7101,7 +7436,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 8,
    "kommuner_med_skjema": 8
   },
@@ -7177,9 +7514,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7192,6 +7530,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:byggesoknad",
     "k:bruksendring",
@@ -7230,6 +7569,7 @@
    "merknader": [
     "Nabovarsel, ansvarsrett og gjennomføringsplan er handlinger under denne masteren.",
     "Igangsettingstillatelse og ferdigattest er handlinger i denne saken.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Handling under denne masteren: Igangsettingstillatelse (Igangsettingstillatelse er en oppdelt søknad i byggesaken (pbl. § 21-2 femte ledd), ikke en egen sak.)",
     "Handling under denne masteren: Ferdigattest og midlertidig brukstillatelse (Ferdigattest avslutter byggesaken (pbl. § 21-10).)"
    ],
@@ -7286,9 +7626,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7301,6 +7642,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:tiltak-uten-ansvarsrett",
     "k:plassering-ferdigstilt-tiltak"
@@ -7315,7 +7657,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 55,
    "kommuner_med_skjema": 37
   },
@@ -7373,9 +7717,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7388,6 +7733,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:dispensasjon-pbl"
    ],
@@ -7401,7 +7747,9 @@
      "Derogation permit"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 68,
    "kommuner_med_skjema": 56
   },
@@ -7459,9 +7807,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7474,6 +7823,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:forhandskonferanse"
    ],
@@ -7487,7 +7837,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 87,
    "kommuner_med_skjema": 83
   },
@@ -7546,9 +7898,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7561,6 +7914,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:ulovlig-tiltak-tips"
    ],
@@ -7572,7 +7926,8 @@
     "ptv": []
    },
    "merknader": [
-    "Nivået er satt ved avgjørelse i juristrunden. Den lokale forskriften det vises til, er gebyrforskriften; det trekker i motsatt retning av regelen om at pris står i egen fasett (lokal_pris)."
+    "Nivået er satt ved avgjørelse i juristrunden. Den lokale forskriften det vises til, er gebyrforskriften; det trekker i motsatt retning av regelen om at pris står i egen fasett (lokal_pris).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 40,
    "kommuner_med_skjema": 39
@@ -7633,9 +7988,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7648,6 +8004,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:reguleringsplan-oppstart",
     "t:oppstartsmote"
@@ -7665,7 +8022,9 @@
      "Influencing local detailed planning"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 22,
    "kommuner_med_skjema": 22
   },
@@ -7714,9 +8073,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7729,6 +8089,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:horingssvar",
     "t:din-mening-plansake-si"
@@ -7747,7 +8108,8 @@
     ]
    },
    "merknader": [
-    "Klyngen «Høringssvar» (150 kommuner) gjelder også andre høringer enn plan."
+    "Klyngen «Høringssvar» (150 kommuner) gjelder også andre høringer enn plan.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 219,
    "kommuner_med_skjema": 151
@@ -7818,9 +8180,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7833,6 +8196,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:seksjonering"
    ],
@@ -7846,7 +8210,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 27,
    "kommuner_med_skjema": 17
   },
@@ -7913,9 +8279,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -7928,6 +8295,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:matrikkel-deling",
     "t:matrikkelskjema"
@@ -7942,7 +8310,9 @@
      "Parcelling within local detailed plan areas"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 61,
    "kommuner_med_skjema": 53
   },
@@ -8001,9 +8371,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8016,6 +8387,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:matrikkel-arealoverforing"
    ],
@@ -8030,7 +8402,8 @@
     "ptv": []
    },
    "merknader": [
-    "Målingen: begge juristagentene mener vinterfristen (matrikkelforskriften § 18 tredje ledd) er en saksbehandlingsregel, ikke vilkår eller innhold, og at nivået ikke er lokal_forskrift_mulig. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten."
+    "Målingen: begge juristagentene mener vinterfristen (matrikkelforskriften § 18 tredje ledd) er en saksbehandlingsregel, ikke vilkår eller innhold, og at nivået ikke er lokal_forskrift_mulig. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 9,
    "kommuner_med_skjema": 7
@@ -8090,9 +8463,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8105,6 +8479,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:matrikkel-grensejustering"
    ],
@@ -8118,7 +8493,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 3,
    "kommuner_med_skjema": 3
   },
@@ -8167,9 +8544,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8182,6 +8560,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:matrikkel-sammenslaing"
    ],
@@ -8196,7 +8575,8 @@
     "ptv": []
    },
    "merknader": [
-    "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav a (hjemmelsrunden 2026-12-27)."
+    "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav a (hjemmelsrunden 2026-12-27).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 34,
    "kommuner_med_skjema": 34
@@ -8256,9 +8636,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8271,6 +8652,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:matrikkel-klarlegging-grense"
    ],
@@ -8282,7 +8664,8 @@
     "ptv": []
    },
    "merknader": [
-    "Målingen: begge juristagentene mener vinterfristen (matrikkelforskriften § 18 tredje ledd) er en saksbehandlingsregel, ikke vilkår eller innhold, og at nivået ikke er lokal_forskrift_mulig. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten."
+    "Målingen: begge juristagentene mener vinterfristen (matrikkelforskriften § 18 tredje ledd) er en saksbehandlingsregel, ikke vilkår eller innhold, og at nivået ikke er lokal_forskrift_mulig. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 10,
    "kommuner_med_skjema": 10
@@ -8328,9 +8711,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8343,6 +8727,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:matrikkel-retting",
     "k:boligspesifikasjon-matrikkel"
@@ -8357,7 +8742,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 46,
    "kommuner_med_skjema": 40
   },
@@ -8411,9 +8798,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8426,6 +8814,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -8438,7 +8827,8 @@
     "ptv": []
    },
    "merknader": [
-    "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav c (hjemmelsrunden 2026-12-27)."
+    "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav c (hjemmelsrunden 2026-12-27).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -8509,9 +8899,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8524,6 +8915,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:eiendomsinformasjon",
     "k:kartbestilling"
@@ -8537,7 +8929,8 @@
    },
    "merknader": [
     "Uklart: meglerpakke og situasjonskart er delvis kommersielle produkter.",
-    "Meglerpakke og situasjonskart er kommersielle produkter, ikke lovpålagte."
+    "Meglerpakke og situasjonskart er kommersielle produkter, ikke lovpålagte.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 35,
    "kommuner_med_skjema": 29
@@ -8583,9 +8976,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8598,6 +8992,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:avkjorsel"
    ],
@@ -8611,7 +9006,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 51,
    "kommuner_med_skjema": 49
   },
@@ -8673,9 +9070,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8688,6 +9086,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:graving-kommunal-veg"
    ],
@@ -8701,7 +9100,9 @@
      "Permits for using streets and green areas"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 172,
    "kommuner_med_skjema": 113
   },
@@ -8746,9 +9147,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8761,6 +9163,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:byggegrense-veg-dispensasjon"
    ],
@@ -8774,7 +9177,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 20,
    "kommuner_med_skjema": 20
   },
@@ -8823,9 +9228,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8838,6 +9244,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:parkering-forflytningshemmede"
    ],
@@ -8851,7 +9258,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 258,
    "kommuner_med_skjema": 184
   },
@@ -8909,9 +9318,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -8924,6 +9334,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:beboerparkering"
    ],
@@ -8935,7 +9346,8 @@
     "ptv": []
    },
    "merknader": [
-    "Bare kommuner som har innført ordningen."
+    "Bare kommuner som har innført ordningen.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 19,
    "kommuner_med_skjema": 13
@@ -8985,9 +9397,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9000,6 +9413,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:parkeringsgebyr-klage"
    ],
@@ -9014,7 +9428,8 @@
     ]
    },
    "merknader": [
-    "Bare kommuner med kommunal parkeringshåndhevelse."
+    "Bare kommuner med kommunal parkeringshåndhevelse.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 37,
    "kommuner_med_skjema": 33
@@ -9078,9 +9493,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9093,6 +9509,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:tiltak-i-sjo"
    ],
@@ -9107,7 +9524,8 @@
     ]
    },
    "merknader": [
-    "Bare kystkommuner har sjøareal."
+    "Bare kystkommuner har sjøareal.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 11,
    "kommuner_med_skjema": 8
@@ -9187,9 +9605,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9202,6 +9621,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:va-tilknytning",
     "t:kontrollskjema-tilbakestroymingsvern-vk4",
@@ -9226,6 +9646,7 @@
     ]
    },
    "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Handling under denne masteren: Vannmåler (Vannmåler er en handling eller et vilkår under tilknytningen.)"
    ],
    "skjema": 415,
@@ -9296,9 +9717,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9311,6 +9733,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:utslippstillatelse-avlop"
    ],
@@ -9328,7 +9751,8 @@
     ]
    },
    "merknader": [
-    "Forurensningsforskriften ligger i korpuset bare som metadata."
+    "Forurensningsforskriften ligger i korpuset bare som metadata.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 151,
    "kommuner_med_skjema": 118
@@ -9377,14 +9801,16 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27",
+     "grunn": "Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-27)."
     },
     "niva": {
      "status": "usikker",
@@ -9397,6 +9823,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": "Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-27).",
    "klynger": [
     "k:utslipp-oljeholdig",
     "t:eksisterande-fettutskiljara-nye"
@@ -9408,7 +9835,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er usikker: Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-27)."
+   ],
    "skjema": 48,
    "kommuner_med_skjema": 33
   },
@@ -9483,9 +9912,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9498,6 +9928,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:slamtomming"
    ],
@@ -9508,7 +9939,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 28,
    "kommuner_med_skjema": 25
   },
@@ -9575,9 +10008,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9590,6 +10024,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:renovasjon"
    ],
@@ -9608,7 +10043,8 @@
     ]
    },
    "merknader": [
-    "Ofte interkommunalt selskap."
+    "Ofte interkommunalt selskap.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 83,
    "kommuner_med_skjema": 49
@@ -9658,9 +10094,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9673,6 +10110,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -9687,7 +10125,9 @@
      "Collection and reception of waste"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -9747,9 +10187,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9762,6 +10203,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:oljetank"
    ],
@@ -9773,7 +10215,8 @@
     "ptv": []
    },
    "merknader": [
-    "Bare kommuner med lokal forskrift har registreringsplikt."
+    "Bare kommuner med lokal forskrift har registreringsplikt.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 45,
    "kommuner_med_skjema": 45
@@ -9835,9 +10278,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9850,6 +10294,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:forurenset-grunn"
    ],
@@ -9865,7 +10310,8 @@
    },
    "merknader": [
     "Nivået er satt ved avgjørelse i juristrunden. Forskriftsheimelen gjelder gebyr; det trekker i motsatt retning av regelen om at pris står i egen fasett (lokal_pris).",
-    "Målingen: begge juristagentene mener nivået er nasjonalt_lik, fordi § 6 bare gjelder gebyr. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten."
+    "Målingen: begge juristagentene mener nivået er nasjonalt_lik, fordi § 6 bare gjelder gebyr. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 3,
    "kommuner_med_skjema": 2
@@ -9915,9 +10361,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -9930,6 +10377,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:husdyrgjodsel"
    ],
@@ -9946,7 +10394,9 @@
      "Notification of a manure heap"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 29,
    "kommuner_med_skjema": 22
   },
@@ -9991,9 +10441,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10006,6 +10457,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:skole-barnehage-godkjenning-miljo"
    ],
@@ -10019,7 +10471,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 61,
    "kommuner_med_skjema": 40
   },
@@ -10064,9 +10518,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10079,6 +10534,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:frisor-tatovering"
    ],
@@ -10092,7 +10548,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 57,
    "kommuner_med_skjema": 45
   },
@@ -10137,9 +10595,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10152,6 +10611,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:badeanlegg"
    ],
@@ -10166,7 +10626,8 @@
     "ptv": []
    },
    "merknader": [
-    "Badeanleggforskriften § 20 andre ledd gir heimel for dispensasjon ved enkeltvedtak, ikke for lokal forskrift."
+    "Badeanleggforskriften § 20 andre ledd gir heimel for dispensasjon ved enkeltvedtak, ikke for lokal forskrift.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 43,
    "kommuner_med_skjema": 36
@@ -10216,9 +10677,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10231,6 +10693,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:meldepliktig-virksomhet-mhv"
    ],
@@ -10247,7 +10710,9 @@
      "Notification in accordance with the Public Health Act"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 43,
    "kommuner_med_skjema": 32
   },
@@ -10292,9 +10757,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10307,6 +10773,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:kjoletarn"
    ],
@@ -10320,7 +10787,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 28,
    "kommuner_med_skjema": 27
   },
@@ -10381,9 +10850,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10396,6 +10866,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:stoy-anlegg"
    ],
@@ -10410,7 +10881,8 @@
     ]
    },
    "merknader": [
-    "Det finnes ingen lovfestet tillatelsesordning for anleggsstøy. Kommunene følger statlig retningslinje (T-1442), og noen bruker politivedtekt. Juristen var usikker på om dette er en egen plikt."
+    "Det finnes ingen lovfestet tillatelsesordning for anleggsstøy. Kommunene følger statlig retningslinje (T-1442), og noen bruker politivedtekt. Juristen var usikker på om dette er en egen plikt.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 12,
    "kommuner_med_skjema": 12
@@ -10470,9 +10942,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10485,6 +10958,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:klage-forhold",
     "k:skadedyr"
@@ -10502,7 +10976,9 @@
      "Notification of suspected health hazard"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 4,
    "kommuner_med_skjema": 4
   },
@@ -10564,9 +11040,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10579,6 +11056,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:feiing-fyringsanlegg"
    ],
@@ -10595,7 +11073,9 @@
      "Fire inspections"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 179,
    "kommuner_med_skjema": 101
   },
@@ -10649,9 +11129,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10664,6 +11145,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:bal-brenning"
    ],
@@ -10680,7 +11162,9 @@
      "Notification of using fire and prescribed burning"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 60,
    "kommuner_med_skjema": 55
   },
@@ -10738,9 +11222,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10753,6 +11238,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:fyrverkeri-handel"
    ],
@@ -10770,7 +11256,8 @@
     ]
    },
    "merknader": [
-    "Hjemmelsrunden 2026-12-27: ingen hjemmel for lokal forskrift om selve handelstillatelsen (bevl. § 43 første ledd bokstav e gir departementet hjemmel, og gjelder bruk); den lokale gebyrforskriften er fasetten lokal pris."
+    "Hjemmelsrunden 2026-12-27: ingen hjemmel for lokal forskrift om selve handelstillatelsen (bevl. § 43 første ledd bokstav e gir departementet hjemmel, og gjelder bruk); den lokale gebyrforskriften er fasetten lokal pris.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 79,
    "kommuner_med_skjema": 77
@@ -10821,9 +11308,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10836,6 +11324,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:fyrverkeri-avfyring"
    ],
@@ -10849,7 +11338,9 @@
      "Notification about fireworks"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 45,
    "kommuner_med_skjema": 40
   },
@@ -10899,9 +11390,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10914,6 +11406,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:overnatting-brann",
     "k:store-arrangement-brann"
@@ -10929,7 +11422,9 @@
      "A notification about organising temporary accommodation"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 103,
    "kommuner_med_skjema": 65
   },
@@ -10974,9 +11469,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -10989,6 +11485,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:driveplikt-fritak"
    ],
@@ -11002,7 +11499,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 31,
    "kommuner_med_skjema": 29
   },
@@ -11047,9 +11546,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11062,6 +11562,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:deling-landbruk"
    ],
@@ -11075,7 +11576,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 6,
    "kommuner_med_skjema": 5
   },
@@ -11120,9 +11623,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11135,6 +11639,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:omdisponering-jord"
    ],
@@ -11145,7 +11650,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 7,
    "kommuner_med_skjema": 7
   },
@@ -11215,9 +11722,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11230,6 +11738,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:boplikt-konsesjon"
    ],
@@ -11242,7 +11751,8 @@
    },
    "merknader": [
     "Forskriften etter § 7 er statlig, men gjelder én kommune.",
-    "Forskriften om nedsatt konsesjonsgrense (konsesjonsloven § 7) er statlig, med lokalt virkeområde. Den må hentes som statlig forskrift per kommune."
+    "Forskriften om nedsatt konsesjonsgrense (konsesjonsloven § 7) er statlig, med lokalt virkeområde. Den må hentes som statlig forskrift per kommune.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 50,
    "kommuner_med_skjema": 34
@@ -11288,9 +11798,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11303,6 +11814,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:nydyrking"
    ],
@@ -11316,7 +11828,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 19,
    "kommuner_med_skjema": 17
   },
@@ -11365,9 +11879,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11380,6 +11895,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:landbruksveg"
    ],
@@ -11393,7 +11909,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 15,
    "kommuner_med_skjema": 13
   },
@@ -11440,7 +11958,9 @@
     "hjemmel": {
      "status": "usikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27",
+     "grunn": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-27)."
     },
     "niva": {
      "status": "usikker",
@@ -11453,6 +11973,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-27).",
    "klynger": [
     "k:vernskog-hogst"
    ],
@@ -11465,7 +11986,8 @@
    },
    "merknader": [
     "Juristen satte art «tilskudd»; trolig feil.",
-    "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset."
+    "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset.",
+    "Hjemmelen er usikker: Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-27)."
    ],
    "skjema": 18,
    "kommuner_med_skjema": 14
@@ -11523,9 +12045,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11538,6 +12061,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11550,7 +12074,8 @@
     "ptv": []
    },
    "merknader": [
-    "Statlige midler; kommunen er vedtaksmyndighet."
+    "Statlige midler; kommunen er vedtaksmyndighet.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 12,
    "kommuner_med_skjema": 12
@@ -11604,9 +12129,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11619,6 +12145,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11630,7 +12157,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 13,
    "kommuner_med_skjema": 12
   },
@@ -11699,9 +12228,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11714,6 +12244,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11727,7 +12258,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 1,
    "kommuner_med_skjema": 1
   },
@@ -11784,9 +12317,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11799,6 +12333,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11810,7 +12345,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -11875,9 +12412,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11890,6 +12428,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11902,7 +12441,8 @@
     "ptv": []
    },
    "merknader": [
-    "Søknaden går i statlig løsning; kommunen behandler."
+    "Søknaden går i statlig løsning; kommunen behandler.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 11,
    "kommuner_med_skjema": 11
@@ -11968,9 +12508,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -11983,6 +12524,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11997,7 +12539,9 @@
      "Farmers’ holiday and stand-in services"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 6,
    "kommuner_med_skjema": 6
   },
@@ -12059,9 +12603,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": true
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12074,6 +12619,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -12085,7 +12631,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -12143,9 +12691,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12158,6 +12707,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "t:godkjenning-natur-vald",
     "t:godkjenning-vald"
@@ -12172,7 +12722,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 4,
    "kommuner_med_skjema": 4
   },
@@ -12221,9 +12773,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12236,6 +12789,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:vilt-felling",
     "t:nodforing-radyr"
@@ -12248,7 +12802,8 @@
     "ptv": []
    },
    "merknader": [
-    "Viltloven er erstattet av viltressursloven (2025); hjemmelen må sjekkes."
+    "Viltloven er erstattet av viltressursloven (2025); hjemmelen må sjekkes.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 38,
    "kommuner_med_skjema": 31
@@ -12320,9 +12875,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12335,6 +12891,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:motorferdsel"
    ],
@@ -12353,7 +12910,8 @@
    },
    "merknader": [
     "Korpuset har både 1977-loven og den nye loven fra 2026; ikrafttredelse må sjekkes.",
-    "Motorferdselloven 2026 er ikke i kraft («Kongen bestemmer»); 1977-loven gjelder."
+    "Motorferdselloven 2026 er ikke i kraft («Kongen bestemmer»); 1977-loven gjelder.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 246,
    "kommuner_med_skjema": 190
@@ -12403,9 +12961,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12418,6 +12977,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:bibliotek",
     "t:bokkasse"
@@ -12433,7 +12993,8 @@
     ]
    },
    "merknader": [
-    "Mangler i KF-lista hos Stord."
+    "Mangler i KF-lista hos Stord.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 14,
    "kommuner_med_skjema": 12
@@ -12479,9 +13040,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12494,6 +13056,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -12506,7 +13069,8 @@
     "ptv": []
    },
    "merknader": [
-    "Ren kommunemaster: kommunen har selv ansvaret (gravplassloven § 9 femte ledd), i motsetning til gravlegging og feste."
+    "Ren kommunemaster: kommunen har selv ansvaret (gravplassloven § 9 femte ledd), i motsetning til gravlegging og feste.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -12568,9 +13132,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12583,6 +13148,7 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:vigsel",
     "k:vigsel-provingsattest"
@@ -12598,7 +13164,8 @@
     "ptv": []
    },
    "merknader": [
-    "Prøvingsattest utstedes av Skatteetaten (handling)."
+    "Prøvingsattest utstedes av Skatteetaten (handling).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 214,
    "kommuner_med_skjema": 155
@@ -12660,9 +13227,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12675,6 +13243,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:valg-manntall"
    ],
@@ -12688,7 +13257,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 26,
    "kommuner_med_skjema": 20
   },
@@ -12733,9 +13304,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12748,6 +13320,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:sporsmal-politikere"
    ],
@@ -12765,7 +13338,8 @@
     ]
    },
    "merknader": [
-    "Klyngen blander spørretime (frivillig) og innbyggerforslag."
+    "Klyngen blander spørretime (frivillig) og innbyggerforslag.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 72,
    "kommuner_med_skjema": 57
@@ -12830,9 +13404,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12845,6 +13420,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:eiendomsskatt-klage"
    ],
@@ -12860,7 +13436,8 @@
     "ptv": []
    },
    "merknader": [
-    "Bare kommuner som har innført eiendomsskatt."
+    "Bare kommuner som har innført eiendomsskatt.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 70,
    "kommuner_med_skjema": 65
@@ -12906,9 +13483,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -12921,6 +13499,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:eiendomsskatt-ettergivelse"
    ],
@@ -12935,7 +13514,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 39,
    "kommuner_med_skjema": 37
   },
@@ -12985,9 +13566,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13000,6 +13582,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:eiendomsskatt-fritak"
    ],
@@ -13010,7 +13593,9 @@
     "kf": [],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 44,
    "kommuner_med_skjema": 35
   },
@@ -13063,9 +13648,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13078,6 +13664,7 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [
     "k:brannfarlige-forhold-bekymring"
    ],
@@ -13095,7 +13682,8 @@
     ]
    },
    "merknader": [
-    "Juristen var usikker. Bevl. § 13 fjerde ledd (lokal forskrift om tilsyn med andre byggverk) styrer ikke behandlingen av en melding om brannfarlige forhold."
+    "Juristen var usikker. Bevl. § 13 fjerde ledd (lokal forskrift om tilsyn med andre byggverk) styrer ikke behandlingen av en melding om brannfarlige forhold.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 16,
    "kommuner_med_skjema": 16
@@ -13145,9 +13733,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13160,10 +13749,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -13208,9 +13800,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13223,11 +13816,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
-    "Kan alternativt bli en handling under særskilt språkopplæring (juristen: middels sikkerhet)."
+    "Kan alternativt bli en handling under særskilt språkopplæring (juristen: middels sikkerhet).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -13285,9 +13880,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13300,10 +13896,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -13348,9 +13947,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13363,10 +13963,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -13411,9 +14014,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13426,10 +14030,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -13474,9 +14081,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13489,10 +14097,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -13537,9 +14148,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13552,10 +14164,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -13609,9 +14224,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13624,11 +14240,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
-    "Bortvising er bare mulig hvis kommunen har fastsatt det i forskriften om skolereglar (oppl. § 13-1 første ledd)."
+    "Bortvising er bare mulig hvis kommunen har fastsatt det i forskriften om skolereglar (oppl. § 13-1 første ledd).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -13674,9 +14292,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13689,11 +14308,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
-    "Kan alternativt bli en handling under skoleplass (juristen: middels sikkerhet)."
+    "Kan alternativt bli en handling under skoleplass (juristen: middels sikkerhet).",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -13743,9 +14364,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13758,11 +14380,13 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
-    "Juristen: lav sikkerhet. Kan slås sammen med fritak fra vurdering under et felles «Fritak i grunnskolen». Målingen: fritaket inntrer uten vedtak, så kandidaten består ikke prøven om egen avgjørelse. Står som master etter avgjørelsen om å legge til de 20."
+    "Juristen: lav sikkerhet. Kan slås sammen med fritak fra vurdering under et felles «Fritak i grunnskolen». Målingen: fritaket inntrer uten vedtak, så kandidaten består ikke prøven om egen avgjørelse. Står som master etter avgjørelsen om å legge til de 20.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -13812,9 +14436,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13827,10 +14452,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -13879,9 +14507,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13894,10 +14523,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -13942,9 +14574,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -13957,11 +14590,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
-    "Gjelder ikke alle kommuner: bare vertskommunen for utlendingsinternatet."
+    "Gjelder ikke alle kommuner: bare vertskommunen for utlendingsinternatet.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -14027,9 +14662,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -14042,10 +14678,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -14090,9 +14729,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": true,
-     "i_utvalget": true
+     "status": "sikker",
+     "kontrollert": false,
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -14105,10 +14745,13 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -14153,9 +14796,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -14168,10 +14812,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -14229,9 +14876,10 @@
    "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -14244,11 +14892,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
-    "Flyttet fra tilleggstjenestene: viltfondet er lovpålagt der det er jakt."
+    "Flyttet fra tilleggstjenestene: viltfondet er lovpålagt der det er jakt.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 8,
    "kommuner_med_skjema": 7
@@ -14298,9 +14948,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "kontrollert": false,
-     "i_utvalget": false
+     "status": "sikker",
+     "kontrollert": true,
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -14313,11 +14964,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
-    "Avgjørelsen er lagt til kommunen, ikke til gravplassmyndigheten."
+    "Avgjørelsen er lagt til kommunen, ikke til gravplassmyndigheten.",
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -14367,9 +15020,10 @@
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": true,
-     "i_utvalget": true
+     "i_utvalget": true,
+     "maling": "hjemmelsrunden 2026-12-27"
     },
     "niva": {
      "status": "usikker",
@@ -14382,10 +15036,13 @@
      "i_utvalget": true
     }
    },
+   "hjemmel_usikker": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
-   "merknader": [],
+   "merknader": [
+    "Hjemmelen er målt sikker for lista 2026-12-27 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -14422,14 +15079,16 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
      "kontrollert": false,
-     "i_utvalget": false
+     "i_utvalget": false,
+     "maling": "hjemmelsrunden 2026-12-27",
+     "grunn": "De regionale forskriftene om miljøtilskudd er ikke i korpuset; at kommunen er vedtaksmyndighet, kan ikke kontrolleres (hjemmelsrunden 2026-12-27)."
     },
     "niva": {
      "status": "usikker",
@@ -14442,11 +15101,13 @@
      "i_utvalget": false
     }
    },
+   "hjemmel_usikker": "De regionale forskriftene om miljøtilskudd er ikke i korpuset; at kommunen er vedtaksmyndighet, kan ikke kontrolleres (hjemmelsrunden 2026-12-27).",
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
-    "Juristen: lav sikkerhet. Forskriftene er ikke i korpuset. Vilkårene varierer per fylke, ikke per kommune; modellen har ikke et nivå for regional variasjon."
+    "Juristen: lav sikkerhet. Forskriftene er ikke i korpuset. Vilkårene varierer per fylke, ikke per kommune; modellen har ikke et nivå for regional variasjon.",
+    "Hjemmelen er usikker: De regionale forskriftene om miljøtilskudd er ikke i korpuset; at kommunen er vedtaksmyndighet, kan ikke kontrolleres (hjemmelsrunden 2026-12-27)."
    ],
    "skjema": 7,
    "kommuner_med_skjema": 7
@@ -15942,6 +16603,41 @@
    "tema": "Dispensasjon i barnehagen",
    "tekst": "Begge juristagentene i skjemamålingen mente at det ikke er adgang til å dispensere fra grunnbemanningen (bhl. § 26), og at masteren for dispensasjon fra grunnbemanningen derfor bør vurderes. Masteren er gjenbrukt fra barnehageloven.json og er ikke endret her.",
    "kilde": "målingen"
+  },
+  {
+   "tema": "Hjemmel som ikke kan kontrolleres i korpuset",
+   "tekst": "Fire mastere har en hjemmel juristagentene ikke kunne kontrollere: oljeholdig avløpsvann (forurensningsforskriften ligger bare som metadata), tilskudd til etablering og tilpasning (Husbankens retningslinjer, ikke forskrift), hogst i vernskog og regionale miljøtilskudd i jordbruket (regionale forskrifter er ikke i korpuset). De står som usikre for hjemmelen selv om lista holder terskelen.",
+   "kilde": "hjemmelsrunden"
+  },
+  {
+   "tema": "Kommunens forskrift om pedagogisk bemanning",
+   "tekst": "Leddet i barnehageloven som ga kommunen hjemmel til lokal forskrift om pedagogisk bemanning, er etter juristagentenes lesing overskrevet ved en inkurie ved lov 19. juni 2026 nr. 59. Hjemmelsteksten for lokal forskrift er derfor en ukoblet tekst, og nivået og vakten er beholdt etter den bindende avgjørelsen i juristrunden. Inkurien kan ikke kontrolleres i korpuset.",
+   "kilde": "hjemmelsrunden"
+  },
+  {
+   "tema": "Lokal forskrift om eiendomsskatt",
+   "tekst": "For klage og fritak i eiendomsskatten er det uklart om kommunens vedtak etter eigedomsskattelova er forskrift. Juristagentene lot hjemmelen for lokal forskrift stå uendret som usikker.",
+   "kilde": "hjemmelsrunden"
+  },
+  {
+   "tema": "Myndighetskilden for seks mastere i miljø og landbruk",
+   "tekst": "En juristagent mente at seks mastere i miljø og landbruk der kommunens myndighet kommer fra forskrift, bør ha myndighetskilden «lagt til kommunen i forskrift» og ikke «lagt til kommunen i loven». Ikke endret i hjemmelsrunden, som bare gjaldt hjemmelen.",
+   "kilde": "hjemmelsrunden"
+  },
+  {
+   "tema": "Grensetilfeller i den nye målingen av hjemmelen",
+   "tekst": "Begge juristagentene godtok hjemmelen, men pekte på at ulovlighetsoppfølging i plan- og bygningsloven ikke nevner tvangsmulkt og forelegg (§ 32-3 og § 32-5), at driveplikten ikke nevner delegasjonsforskriften, og at tiltak i havn står uten ledd.",
+   "kilde": "målingen etter hjemmelsrunden"
+  },
+  {
+   "tema": "Hjemmelen i biblioteket over lokale forskrifter",
+   "tekst": "Hjemmelen i biblioteket er utledet fra tittelen og holder ikke terskelen: 6 av 31 bekreftet mot kommunens side, 2 feil og 23 usikre fordi kommunens side bare lenker til forskriften. Utledet hjemmel for sykehjemsforskrifter (helse- og omsorgstjenesteloven § 3-8) er sannsynligvis feil; den riktige er tildelingsforskriften etter § 3-8 sammen med pasient- og brukerrettighetsloven § 2-1 e. Hjemmelen vises, men er ikke sikker.",
+   "kilde": "målingen av lokale forskrifter"
+  },
+  {
+   "tema": "Eldre lokale forskrifter som kan være erstattet",
+   "tekst": "I utvalget fant juristagentene tre lokale forskrifter som kan være erstattet av nyere (renovasjon fra 2008, slamtømming fra 2011 og 2013). Gyldigheten er ikke kontrollert for noen av de lokale forskriftene.",
+   "kilde": "målingen av lokale forskrifter"
   }
  ],
  "teller": {
@@ -15957,9 +16653,10 @@
    "intern": 20
   },
   "nye_fra_juristrunden": 20,
-  "rettet_i_juristrunden": 96,
+  "rettet_i_juristrunden": 98,
   "rettet_etter_maling": 18,
   "rettet_i_hjemmelsrunden": 48,
+  "hjemmel_sikker": 173,
   "lovpalagte_per_myndighetskilde": {
    "lov_direkte": 133,
    "forskrift_tillagt": 26,

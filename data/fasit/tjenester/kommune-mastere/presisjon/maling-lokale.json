@@ -1,0 +1,100 @@
+{
+ "beskrivelse": "Måling 2026-12-27 av de lokale forskriftene med lokal Lovdata-id lest fra kommunens egen lenke og koblet til en master. Én juristagent per post (to agenter, 30 poster hver), mot kommunens egen side eller PDF, uten lovdata.no.",
+ "dato": "2026-12-27",
+ "fro": 20261228,
+ "populasjon": 239,
+ "n": 60,
+ "a_reell": {
+  "riktige": 59,
+  "n": 60,
+  "presisjon": 0.983,
+  "wilson95": [
+   0.911,
+   0.997
+  ],
+  "over_terskel": true
+ },
+ "b_kobling": {
+  "riktige": 57,
+  "n": 60,
+  "presisjon": 0.95,
+  "wilson95": [
+   0.863,
+   0.983
+  ],
+  "over_terskel": true
+ },
+ "a_og_b": {
+  "riktige": 56,
+  "n": 60,
+  "presisjon": 0.933,
+  "wilson95": [
+   0.841,
+   0.974
+  ],
+  "over_terskel": true
+ },
+ "c_hjemmel": {
+  "oppgitt_i_biblioteket": 31,
+  "utledet_fra_tittel": 31,
+  "maling": {
+   "riktige": 6,
+   "n": 31,
+   "presisjon": 0.194,
+   "wilson95": [
+    0.092,
+    0.363
+   ],
+   "over_terskel": false
+  },
+  "fordeling": {
+   "riktig": 6,
+   "feil": 2,
+   "usikker": 23,
+   "ikke_oppgitt": 0
+  }
+ },
+ "feil": {
+  "0942d16c8313": {
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Gols side «Nyttige lenker» under private vass- og avløpsanlegg lenker til «Forskrift om gebyr for saksbehandling og kontroll med avløpsanlegg» (LF/2021-06-23-2532) som kommunens forskrift."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften gjelder gebyr for saksbehandling (utsleppsløyve) og kontroll/tilsyn med private, mindre avløpsanlegg. Den står under «Private vass- og avløpsanlegg», ved siden av forureiningsforskrifta kap. 12 og pbl. § 20-1. Det er ikke prisen for tilknytning til kommunalt vann og avløp (va-tilknytning). Riktig master er avl-utslipp (utslippstillatelse for mindre avløpsanlegg)."
+   }
+  },
+  "de9d2ebd7e47": {
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Kilde_url (valer.kommune.no) er nettstedet til Våler i Østfold (kommunenr. 3114, Herredshuset, Kjosveien 1, 1592 Våler i Østfold), ikke til Våler i Innlandet (3419). Forskriften med lenke-id LF/2021-11-25-3367 står under Østfold-kommunens «Lokale forskrifter», ved siden av forskrifter merket «Våler kommune, Østfold». Det er en reell lokal forskrift, men den tilhører Våler i Østfold og er feilaktig tilordnet Våler (Innlandet)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Ser man bort fra kommunefeilen, regulerer en VA-gebyrforskrift tilknytnings- og årsgebyr, altså prisen for masteren va-tilknytning."
+   }
+  },
+  "384f74a5c9a2": {
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stanges side om gebyrregulativ for utslippstillatelser, kontroll og tilsyn (2026) viser til «Lokal forskrift om gebyrer for saksbehandling og kontroll av avløpsanlegg, 07.03.2012» (LF/2012-03-07-289) som grunnlag for kommunestyrets regulativ."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften gjelder gebyr for utslippstillatelser og kontroll/tilsyn med private avløpsanlegg (anlegg inntil og over 14 PE etter forurensningsforskriften), og siden ligger under «Privat avløp». Det er ikke prisen for tilknytning til kommunalt vann og avløp (va-tilknytning). Riktig master er avl-utslipp."
+   }
+  },
+  "76473e3975a5": {
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Posten blander to lenker på Kragerøs side «Reglementer og retningslinjer». Id-en LF/2024-10-22-2529 og datoen kommer fra lenken «Politivedtektene», som er Kragerø kommunes politivedtekt, en reell lokal forskrift. Tittelen er tatt fra naboelementet «Ordensreglement for skolene i Kragerø (PDF)», som er en annen forskrift vedtatt 04.06.2020 med hjemmel i gamle opplæringslova § 9A-10. Det som identifiserer posten (id og dato) er reelt, men tittelen er feil og bør rettes til politivedtekten."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Koblingen til skole-bortvising bygger på den feilaktige tittelen. Forskriften posten viser til er politivedtekten, som gjelder ro og orden på offentlig sted og ikke bortvising fra undervisningen. Ordensreglementet for skolene ville passet temaet, men det er et annet dokument fra 2020, gitt etter den opphevede opplæringslova § 9A-10."
+   }
+  }
+ },
+ "sikker": true
+}

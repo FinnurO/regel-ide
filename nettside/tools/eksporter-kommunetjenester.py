@@ -99,7 +99,8 @@ def main():
     regler_per_kommune = collections.defaultdict(list)
     kommuner_med_regel = collections.defaultdict(set)
     for p in lokale["poster"]:
-        regler_per_kommune[p["kommunenummer"]].append({k: p[k] for k in ("tittel", "kildetype", "tjenesteomrade", "hjemmel", "dato", "kilde_url", "mastere")})
+        regler_per_kommune[p["kommunenummer"]].append({**{k: p[k] for k in ("tittel", "kildetype", "tjenesteomrade", "hjemmel", "dato", "kilde_url", "mastere")},
+                                                 "sikker": bool(p.get("sikker"))})
         for m in p["mastere"]:
             kommuner_med_regel[m].add(p["kommunenummer"])
 
@@ -121,7 +122,8 @@ def main():
             "hjemmel": m["hjemmel_tekst"], "hjemler": lenker(m["hjemler"]), "niva": lv["niva"], "hjemmel_lokal_forskrift": lv["hjemmel_lokal_forskrift"],
             "lokalt_skjonn": lv["lokalt_skjonn"], "styres_av_lokal_plan": lv["styres_av_lokal_plan"], "lokal_pris": m["lokal_pris"],
             "betinget": m["betinget"], "vakter": m["vakter"], "maling": m["maling"], "ytre_lister": m["ytre_lister"], "merknader": m["merknader"],
-            "rettet": m["rettet_i_juristrunden"] or m["rettet_etter_maling"],
+            "rettet": m["rettet_i_juristrunden"] or m["rettet_etter_maling"] or m.get("rettet_i_hjemmelsrunden", False),
+            "hjemmel_usikker": m.get("hjemmel_usikker"),
             "kommuner_med_skjema": len(kommuner_per_mal[m["id"]]), "skjema": sum(len(per_kommune[k][m["id"]]) for k in kommuner_per_mal[m["id"]]),
             "kommuner_med_lokal_regel": len(kommuner_med_regel[m["id"]]),
         }
@@ -158,6 +160,7 @@ def main():
         "uklarheter": fasit["uklarheter"] + LOKALE_UKLARHETER,
         "ytre_lister": YTRE,
         "lokale_regler": {"teller": lokale.get("teller", {}), "per_master": lokale.get("per_master", {}), "kontroll": lokale.get("kontroll"),
+                          "maling": lokale.get("maling"),
                           "mulige_nivafeil": lokale.get("mulige_nivafeil", {}), "poster": len(lokale["poster"])},
         "kommuner": liste,
     }

@@ -31,7 +31,9 @@ viser hvilken regel oppslaget gir.
 | begrepsregister-forekomst-m11 | 1,00 (0,87–1,00) | 25/25 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra de egne definisjonsbestemmelsene) |
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
 | kommunemaster-skjemakobling | 0,85 (0,74–0,92) | 51/60 | 2026-12-24 | tjenester/kommune-mastere/presisjon/maling.json (to agenter, begge må si riktig; under terskelen, så forslag) |
-| kommunemaster-liste (hjemmel) | 0,70 (0,57–0,80) | 42/60 | 2026-12-24 | samme fil; nivå 0,82 (0,70–0,89), formål og resultat 0,90 (0,80–0,95); ingen holder terskelen, 18 rettet etter målingen |
+| kommunemaster-liste (nivå) | 0,82 (0,70–0,89) | 49/60 | 2026-12-24 | samme fil; den svakeste dimensjonen etter hjemmelsrunden, formål og resultat 0,90 (0,80–0,95); under terskelen (før: hjemmelen, 0,70, 42/60) |
+| kommunemaster-hjemmel | 0,97 (0,89–0,99) | 58/60 | 2026-12-27 | tjenester/kommune-mastere/presisjon/maling-hjemmel.json (to nye agenter etter hjemmelsrunden, 60 av 177; over terskelen, sikker per master unntatt fire; før: 0,70, 42/60) |
+| kommunemaster-lokale-forskrifter | 0,93 (0,84–0,97) | 56/60 | 2026-12-27 | tjenester/kommune-mastere/presisjon/maling-lokale.json (reell forskrift og kobling; hver for seg 0,98 og 0,95, begge over terskelen, så sikker; hjemmelen 6/31, ikke sikker) |
 | skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |
 | skjemakobling-altinn-ressurs-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (hjemmel fra KI, DeepSeek-V4.1-Flash-1214, to uavhengige juristagenter, riktig når begge sier riktig; før: fra kilden 0,48, 12/25) |
 | skjemakobling-altinn-skjemaoversikt-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (som over; før: fra kilden 0,16, 4/25) |

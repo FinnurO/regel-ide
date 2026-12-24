@@ -1,0 +1,365 @@
+{
+ "agent": "A1",
+ "vurderinger": [
+  {
+   "id": "brann-bekymring",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Â§ 32 gir kommunen tilsynsplikt (Â«Kommunen skal fÃ¸re tilsynÂ»), Â§ 37 hjemler pÃ¥legg (Â«gir de pÃ¥legg og treffer ellers de enkeltvedtakÂ»), og Â§ 13 fjerde ledd gir adgang til ved enkeltvedtak Ã¥ bestemme tilsyn med andre byggverk. Alle i kraft og relevante."
+  },
+  {
+   "id": "bhg-plass",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Â§ 10 andre ledd: Â«Kommunen har plikt til Ã¥ tilby plass i barnehageÂ», Â§ 16 gir retten (fra august / innen fÃ¸dselsmÃ¥neden), Â§ 17 samordnet opptak; saksbehandlingsforskriften for opptak er i kraft og hjemlet i Â§ 17 andre ledd."
+  },
+  {
+   "id": "skole-punktskrift",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Ny opplÃ¦ringslov Â§ 3-5: Â«Elevar som er blinde eller sterkt svaksynte, har rett til nÃ¸dvendig opplÃ¦ring i punktskriftÂ»; Â§ 28-1 fÃ¸rste ledd legger oppfyllelsesansvaret pÃ¥ kommunen. I kraft fra 2024."
+  },
+  {
+   "id": "lb-skogfond",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Skogfondsforskriften Â§ 11 (formÃ¥l), Â§ 12 (krav om utbetaling Â«skal sendast til kommunenÂ») og Â§ 17 (Â«Kommunen skal ... kontrollere ... fÃ¸r det blir gjort utbetalingÂ»), med hjemmel i skogbrukslova Â§ 14. Alt i kraft."
+  },
+  {
+   "id": "brann-bal",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Brannforebyggingsforskriften Â§ 3 tredje ledd: forbud 15. aprilâ€“15. september, men tillatt nÃ¥r Â«kommunen har gitt tillatelseÂ». Riktig ledd, i kraft."
+  },
+  {
+   "id": "ho-hjemmesykepleie",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-2 fÃ¸rste ledd nr. 6 bokstav a: kommunen skal tilby Â«helsetjenester i hjemmetÂ»; pbrl Â§ 2-1 andre ledd gir rett til Â«nÃ¸dvendige helse- og omsorgstjenester fra kommunenÂ». Begge i kraft."
+  },
+  {
+   "id": "ho-skolehelse",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-2 fÃ¸rste ledd nr. 1: Â«helsetjeneste i skolerÂ» og Â«helsestasjonstjenesteÂ» (helsestasjon for ungdom inngÃ¥r); forskrift om helsestasjons- og skolehelsetjenesten er i kraft."
+  },
+  {
+   "id": "mhv-badeanlegg",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Badeanleggsforskriften Â§ 6: eieren skal Â«legge frem for kommunen meldingÂ» fÃ¸r anlegget tas i bruk. Tilsynet stÃ¥r i Â§ 19, som ikke er oppgitt, men meldingsplikten er den bÃ¦rende bestemmelsen for tjenesten."
+  },
+  {
+   "id": "ho-ohd",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-5 tredje ledd: Â«Kommunen skal sÃ¸rge for tilbud om dÃ¸gnopphold ... med behov for Ã¸yeblikkelig hjelpÂ»; forskrift om kommunenes plikt til Ã¥ sÃ¸rge for Ã¸yeblikkelig hjelp dÃ¸gntilbud er i kraft."
+  },
+  {
+   "id": "bhg-tilsyn",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl Â§ 10 fÃ¸rste ledd (kommunen skal Â«pÃ¥se at barnehagene drives i samsvar medÂ» loven) og Â§ 53 (tilsyn i fÃ¸rste ledd, pÃ¥legg i andre ledd â€“ plikten/kompetansen gÃ¥r over flere ledd)."
+  },
+  {
+   "id": "ho-koordinator",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 7-2 fÃ¸rste ledd: Â«skal kommunen tilby koordinatorÂ»; andre ledd er forskriftshjemmel om koordinatoren, sÃ¥ hele paragrafen gjelder tjenesten."
+  },
+  {
+   "id": "int-fritak",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "integreringsloven Â§ 29: personer som dokumenterer kunnskaper Â«kan etter sÃ¸knad fritasÂ», og fritak kan gis ved Â«sÃ¦rlige helsemessige eller andre tungtveiende Ã¥rsakerÂ». Hele paragrafen gjelder fritak; i kraft."
+  },
+  {
+   "id": "matr-klarlegging",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "matrikkellova Â§ 17: Â«MatrikkelfÃ¸ring av klarlegging av eksisterande grenser ... kan krevjast avÂ» eier/fester eller offentlig organ. Hele paragrafen gjelder klarlegging; loven er gjeldende."
+  },
+  {
+   "id": "ho-innsatte",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-9: Â«I de kommunene hvor det ligger fengsler ... skal kommunen ha tilbud om helse- og omsorgstjenester for de innsatteÂ». Plikten gjelder bare vertskommuner for fengsel, men hjemmelen er riktig."
+  },
+  {
+   "id": "skole-sprak",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringslova Â§ 3-6: rett til Â«sÃ¦rskild sprÃ¥kopplÃ¦ring til dei kan norsk godt nokÂ»; Ã¸vrige ledd (jevnlig vurdering, morsmÃ¥l pÃ¥ annen skole) gjelder samme tjeneste."
+  },
+  {
+   "id": "skole-fysisk-tilrettelegging",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringslova Â§ 11-5 fÃ¸rste ledd (tekniske hjelpemiddel og fysisk tilrettelegging) og andre ledd (opplÃ¦ring i mobilitet for blinde) dekker begge deler av tjenesten."
+  },
+  {
+   "id": "matr-arealoverforing",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "matrikkellova Â§ 15: Â«Areal kan overfÃ¸rast mellom tilgrensande matrikkeleiningarÂ», med krav om lÃ¸yve og hvem som kan kreve. Hele paragrafen gjelder arealoverfÃ¸ring."
+  },
+  {
+   "id": "bolig-tilskudd",
+   "svar": "usikker",
+   "punkt": "a",
+   "begrunnelse": "Hjemmelen oppgir bare Husbankens retningslinjer (Â«ikke forskrift, utenfor korpusÂ»). Ingen lov- eller forskriftsbestemmelse er oppgitt, og den bÃ¦rende kilden kan ikke kontrolleres i korpuset."
+  },
+  {
+   "id": "ho-omsorgsstonad",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-6 fÃ¸rste ledd nr. 3: kommunen skal tilby pÃ¥rÃ¸rendestÃ¸tte i form av Â«omsorgsstÃ¸nadÂ»; pbrl Â§ 2-8: de med sÃ¦rlig tyngende omsorgsarbeid Â«kan kreve at ... treffer vedtakÂ». Begge i kraft."
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 7-2 a fÃ¸rste ledd: kommunen Â«skal ... oppnevne en barnekoordinator dersom foreldrene ... Ã¸nsker detteÂ»; resten av paragrafen gjelder samme ordning."
+  },
+  {
+   "id": "veg-byggegrense",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "veglova Â§ 30 fÃ¸rste ledd: byggverk kan ikke plasseres innenfor byggegrensene Â«Utan sÃ¦rskilt lÃ¸yve frÃ¥ vegstyremaktaÂ» (kommunen for kommunal veg); andre ledd utvider til andre innretninger. Dispensasjonen er dette lÃ¸yvet."
+  },
+  {
+   "id": "lb-drenering",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Dreneringsforskriften Â§ 3 (vilkÃ¥r), Â§ 4 (beregning, 4 000 kr per dekar) og Â§ 12: Â«Vedtak om tilskudd fattes av kommunenÂ». I kraft."
+  },
+  {
+   "id": "park-forflytningshemmede",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om parkeringstillatelse for forflytningshemmede Â§ 3: Â«Bostedskommunen gir etter sÃ¸knad parkeringstillatelseÂ»; Â§ 5 gjelder tillatelse til institusjonskjÃ¸retÃ¸y (Â«gis av kommunen der institusjonen er etablertÂ»), samme ordning. I kraft."
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl Â§ 19-2 fÃ¸rste ledd: Â«Kommunen kan gi varig eller midlertidig dispensasjonÂ» med vilkÃ¥r i andre og tredje ledd; Â§ 19-1 gir sÃ¸knads- og varslingsreglene for samme tjeneste."
+  },
+  {
+   "id": "film-konsesjon",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "film- og videogramlova Â§ 2: framsyning i nÃ¦ring Â«mÃ¥ ikkje skje utan lÃ¸yve frÃ¥ kommunestyretÂ»; hele paragrafen gjelder den kommunale lÃ¸yveordningen. I kraft."
+  },
+  {
+   "id": "bhg-miljo",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl Â§ 41 (nulltoleranse), Â§ 42 (aktivitetsplikt: barnehagen skal undersÃ¸ke og Â«sÃ¸rge for at barnet fÃ¥r et trygt og godt barnehagemiljÃ¸Â») og Â§ 43 (skjerpet plikt). Plikten ligger pÃ¥ barnehagen, for kommunale barnehager kommunen som eier."
+  },
+  {
+   "id": "pbl-uten-ansvarsrett",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl Â§ 20-4 fÃ¸rste ledd unntar bl.a. Â«mindre tiltak pÃ¥ bebygd eiendomÂ» fra Â§ 20-3 slik at tiltakshaver selv kan forestÃ¥ dem; andre ledd er forskriftshjemmel for samme ordning."
+  },
+  {
+   "id": "skole-assistanse",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringslova Â§ 11-4: Â«Elevar har rett til den personlege assistansen dei treng for Ã¥ kunne delta i opplÃ¦ringaÂ». I kraft."
+  },
+  {
+   "id": "valg",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "valgloven (2023) Â§ 2-6 (manntallsfÃ¸ring), Â§ 2-8 (krav om retting sendes Â«til valgstyret i kommunenÂ»), Â§ 7-1 og Â§ 7-2 (forhÃ¥ndsstemming, valgstyret bestemmer sted/tid) og Â§ 9-3 (stemming pÃ¥ valgtinget). Alle gjelder tjenesten."
+  },
+  {
+   "id": "pbl-ulovlighet",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl Â§ 32-1 fÃ¸rste ledd: Â«Kommunen skal forfÃ¸lge overtredelserÂ» â€“ pliktbestemmelsen for tjenesten. Selve reaksjonskompetansen (pÃ¥legg, tvangsmulkt) stÃ¥r i Â§Â§ 32-3 og 32-5, som med fordel kunne vÃ¦rt tatt med, men kriteriet er oppfylt."
+  },
+  {
+   "id": "lb-nmsk",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "NMSK-forskriften Â§ 3 fÃ¸rste ledd: Â«Vedtak om tildeling av tilskudd ... fattes av kommunenÂ»; Â§ 1 formÃ¥l og Â§Â§ 4â€“8 tilskuddsformene. I kraft."
+  },
+  {
+   "id": "skole-fravaer",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringsforskrifta Â§ 9-44 tredje ledd: eleven/foreldra Â«kan krevje at opp til ti frÃ¥vÃ¦rsdagar ... ikkje blir fÃ¸rte pÃ¥ vitnemÃ¥letÂ» ved legeattest eller permisjon. Riktig ledd, i kraft."
+  },
+  {
+   "id": "alk-skjenk",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "alkoholloven Â§ 1-7: Â«Bevilling for salg og skjenking gis av kommunenÂ» med saksbehandlingsregler; Â§ 4-2: bevillingen Â«kan vÃ¦re alminneligÂ» og gjelder bestemt lokale. I kraft."
+  },
+  {
+   "id": "ho-korttid",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-2 fÃ¸rste ledd nr. 6 bokstav c: Â«plass i institusjon, herunder sykehjemÂ»; egenandelsforskriften Â§ 1 definerer korttidsopphold og egenandel for slikt opphold â€“ relevant forskriftsbestemmelse."
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-1 (ansvar omfatter personer med Â«psykisk sykdom ... rusmiddelproblemÂ»), Â§ 3-2 fÃ¸rste ledd (tjenestene) og Â§ 3-2 andre ledd (kommunen skal ha knyttet til seg Â«psykologÂ»). Plikten gÃ¥r over flere numre, sÃ¥ fÃ¸rste ledd uten nummer er godt nok."
+  },
+  {
+   "id": "mhv-frisor",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Hygieneforskriften for frisÃ¸r m.v. Â§ 5: frisÃ¸r/hudpleie skal Â«meldes til kommunenÂ», tatovering/hulltaking skal Â«vÃ¦re godkjent av kommunenÂ». Plikten gÃ¥r over tredje til femte ledd."
+  },
+  {
+   "id": "brann-fyrverkeri-handel",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om hÃ¥ndtering av eksplosjonsfarlig stoff Â§ 9-2 andre ledd: Â«Tillatelse til handel med pyroteknisk vare gis av kommunenÂ»; Â§ 7-1 andre ledd: kommunen gir oppbevaringstillatelse opp til 500 kg. Riktige ledd; bestemmelsene om pyrotekniske varer er fortsatt i kraft."
+  },
+  {
+   "id": "skole-kvensk",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringslova Â§ 3-3: elever med kvensk/norskfinsk bakgrunn i Troms og Finnmark Â«har rett til opplÃ¦ring i kvensk eller finskÂ». I kraft."
+  },
+  {
+   "id": "int-norsk",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "integreringsloven Â§ 26 (mÃ¥lgruppe, rett og plikt) og Â§ 30 fÃ¸rste ledd: Â«Kommunen skal treffe vedtak om og sÃ¸rge for opplÃ¦ringÂ». Kommunens plikter i Â§ 30 gÃ¥r over flere ledd (fÃ¸rste, tredjeâ€“femte)."
+  },
+  {
+   "id": "lb-driveplikt",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "jordlova Â§ 8a: fritak fra driveplikta kan gis Â«etter sÃ¸knadÂ». Kompetansen er lagt til departementet, men overfÃ¸rt til kommunen (forskrift 2003-12-08-1479 Â§ 1: Â«Kommunen avgjÃ¸r saker i henhold til jordlova ... 8aÂ»). Den bÃ¦rende materielle bestemmelsen er oppgitt."
+  },
+  {
+   "id": "ho-fastlege",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-2 fÃ¸rste ledd nr. 4: Â«Utredning, diagnostisering og behandling, herunder fastlegeordningÂ»; ny fastlegeforskrift (2025) i kraft fra 1.1.2026 (bare Â§ 19 er ikke satt i kraft)."
+  },
+  {
+   "id": "skole-permisjon",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringslova Â§ 2-2 fjerde ledd: Â«Kommunen kan gi ein elev permisjon frÃ¥ skolen dersom eleven fÃ¥r ei opplÃ¦ring som samla sett er forsvarlegÂ». Riktig ledd."
+  },
+  {
+   "id": "pbl-refusjon",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl Â§ 18-8 (kommunen skal godkjenne plan, kostnadsoverslag og fordeling) og Â§ 18-9 (kommunen foretar fastsettelse; Â«Deretter treffes refusjonsvedtaket av kommunenÂ»). I kraft."
+  },
+  {
+   "id": "skole-skolestart",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringslova Â§ 2-4: fÃ¸rste ledd utsatt skolestart, andre ledd tidlig skolestart â€“ begge deler av tjenesten, sÃ¥ paragraf uten ledd er godt nok."
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringsforskrifta Â§ 9-34: rett til Â«sÃ¦rskild tilrettelegging av eksamenÂ», og Â«Kommunen eller fylkeskommunen avgjer kva slags tilretteleggingstiltakÂ». Hele paragrafen gjelder tjenesten."
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl Â§ 19 aâ€“c: Â«Kommunen skal gi grunntilskudd / pensjonstilskudd / eiendomstilskuddÂ». Finansieringsforskriften Â§ 1 (satser/enkeltvedtak) er i kraft fra 1.8.2026 for tilskuddsÃ¥ret 2027; forskrift om tildeling av tilskudd (2015) gjelder til den oppheves 31.12.2026. Alt i kraft i dag."
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-2 fÃ¸rste ledd nr. 7: Â«Dagaktivitetstilbud til hjemmeboende personer med demensÂ». I kraft."
+  },
+  {
+   "id": "avl-utslipp",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "forurensningsloven Â§ 11 (tillatelse etter sÃ¸knad); forskrift om kommunens myndighet Â§ 1 gjÃ¸r kommunen til forurensningsmyndighet for Â«Kapittel 12 om krav til utslipp av sanitÃ¦rt avlÃ¸psvannÂ», og Â§ 5 gir kompetanse etter Â«Â§ 11: gi tillatelserÂ». Kap. 12-henvisning uten paragraf er greit (forurensningsforskriften selv er ikke i korpuset)."
+  },
+  {
+   "id": "serv-bevilling",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "serveringsloven Â§ 3: Â«mÃ¥ ha serveringsbevilling gitt av kommunenÂ», og Â§ 8 om sÃ¸knaden til kommunen. I kraft."
+  },
+  {
+   "id": "gravferd-uenighet",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "gravplassloven Â§ 9 tredje ledd: Â«Ved uenighet om hvem som skal sÃ¸rge for gravferden, treffes nÃ¸dvendig avgjÃ¸relse av kommunenÂ»; fjerde ledd (kommunen avgjÃ¸r hvem som er ansvarlig for graven) henger nÃ¦rt sammen."
+  },
+  {
+   "id": "avl-oljeholdig",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om kommunens myndighet Â§ 1 gjÃ¸r kommunen til forurensningsmyndighet for forurensningsforskriften Â«Kapittel 15 om krav til utslipp av oljeholdig avlÃ¸psvannÂ» og Â«Kapittel 15A om pÃ¥slippÂ»; Â§ 15A-4 er Â«om pÃ¥slippÂ» (jf. samme forskrift Â§ 7). Forurensningsforskriften selv finnes ikke i korpuset, sÃ¥ Â§ 15A-4s ordlyd er bare indirekte bekreftet."
+  },
+  {
+   "id": "pbl-medvirkning",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl Â§ 5-1: Â«Enhver som fremmer planforslag, skal legge til rette for medvirkningÂ», kommunen skal pÃ¥se dette; Â§ 5-2 regulerer hÃ¸ring og offentlig ettersyn. I kraft."
+  },
+  {
+   "id": "skole-innforing",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "opplÃ¦ringslova Â§ 3-7: kommunen kan gi innfÃ¸ringsopplÃ¦ring i sÃ¦rskilte grupper/skoler, Â«berre ... dersom eleven eller foreldra samtykkjerÂ», vedtak for opp til ett Ã¥r om gangen. Hele paragrafen gjelder tjenesten."
+  },
+  {
+   "id": "matr-retting",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "matrikkellova Â§ 26: kommunen kan rette grenseopplysninger Â«nÃ¥r det blir dokumentert at opplysningane er feilÂ» (tredje ledd) og andre opplysninger (fjerde ledd), med underretning (femte ledd). Rettingskompetansen gÃ¥r over flere ledd."
+  },
+  {
+   "id": "matr-eiendomsinfo",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "matrikkellova Â§ 29 fÃ¸rste ledd: Â«Alle har rett til innsyn i matrikkelenÂ»; Â§ 30 utlevering; Â§ 32 andre ledd: ikke betaling for innsyn ved personlig frammÃ¸te; matrikkelforskriften Â§ 11: Â«Innsyn ... skal gis vederlagsfrittÂ». I kraft."
+  },
+  {
+   "id": "brann-feiing",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Brannforebyggingsforskriften Â§ 17: Â«Kommunen skal sÃ¸rge for at rÃ¸ykkanaler ... blir feiet ved behovÂ» og tilsyn; Â§ 6 fÃ¸rste ledd: eier skal melde nytt ildsted til kommunen (registrering); brann- og eksplosjonsvernloven Â§ 28 andre ledd: gebyr for feiing og tilsyn â€“ relevant."
+  },
+  {
+   "id": "ho-bpa",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol Â§ 3-8: kommunen skal ha tilbud om personlig assistanse Â«organisert som brukerstyrt personlig assistanseÂ»; pbrl Â§ 2-1 d gir rett til BPA for personer under 67 Ã¥r med langvarig og stort behov. I kraft."
+  },
+  {
+   "id": "havn-tiltak",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "havne- og farvannsloven Â§ 14: tiltak Â«kan ikke etableres uten tillatelseÂ» (fÃ¸rste ledd), Â«Kommunen er tillatelsesmyndighet ... i kommunens sjÃ¸omrÃ¥deÂ» (andre ledd), med saksbehandlingsregler i fjerde og femte ledd. Kompetansen gÃ¥r over flere ledd, men andre ledd kunne med fordel vÃ¦rt angitt."
+  },
+  {
+   "id": "bhg-skyss",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl Â§ 36: rett til gratis skyss (fÃ¸rste ledd), reisefÃ¸lge, tilsyn og innlosjering (andre ledd), og Â«Kommunen skal fatte vedtak om og oppfylle rettenÂ» (tredje ledd). Hele paragrafen gjelder tjenesten."
+  },
+  {
+   "id": "forurenset-grunn",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om kommunens myndighet Â§ 1 gjÃ¸r kommunen til forurensningsmyndighet for forurensningsforskriften Â«Kapittel 2 om opprydding i forurenset grunn ved bygge- og gravearbeiderÂ» (jf. Â§ 6: sÃ¸knader etter Â§ 2-12). Kap. 2 uten paragraf er greit; forurensningsforskriften selv er ikke i korpuset."
+  }
+ ]
+}
