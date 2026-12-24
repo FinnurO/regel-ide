@@ -1,0 +1,135 @@
+{
+ "beskrivelse": "Ny måling 2026-12-24 av kantene fra sameloven-kap3 slik de står i den delte basen, etter rettingene fra juristrunde 1. To nye juristagenter som ikke har sett juristrundene, kantfila eller modellererens begrunnelser; bare korpuset, ikke lovdata.no. Riktig = begge sier riktig i alle fem dimensjoner; usikker teller som feil.",
+ "dato": "2026-12-24",
+ "fro": 20261224,
+ "populasjon": 101,
+ "terskel": 0.9,
+ "nedre_grense": 0.8,
+ "begge": {
+  "riktige": 59,
+  "n": 60,
+  "presisjon": 0.983,
+  "wilson95": [
+   0.911,
+   0.997
+  ],
+  "over_terskel": true
+ },
+ "a1": {
+  "riktige": 59,
+  "n": 60,
+  "presisjon": 0.983,
+  "wilson95": [
+   0.911,
+   0.997
+  ],
+  "over_terskel": true
+ },
+ "a2": {
+  "riktige": 60,
+  "n": 60,
+  "presisjon": 1.0,
+  "wilson95": [
+   0.94,
+   1.0
+  ],
+  "over_terskel": true
+ },
+ "begge_riktig": [
+  "k01",
+  "k03",
+  "k04",
+  "k05",
+  "k06",
+  "k08",
+  "k11",
+  "k12",
+  "k13",
+  "k14",
+  "k15",
+  "k17",
+  "k18",
+  "k21",
+  "k22",
+  "k25",
+  "k27",
+  "k28",
+  "k30",
+  "k31",
+  "k33",
+  "k35",
+  "k36",
+  "k37",
+  "k38",
+  "k39",
+  "k41",
+  "k42",
+  "k43",
+  "k44",
+  "k45",
+  "k49",
+  "k51",
+  "k53",
+  "k53d",
+  "k56",
+  "k63",
+  "k64",
+  "k65",
+  "k66",
+  "k68",
+  "k69",
+  "k70",
+  "k71",
+  "k72",
+  "k75",
+  "k76",
+  "k77",
+  "k80",
+  "k82",
+  "k84",
+  "k85",
+  "k86",
+  "k87",
+  "k88",
+  "m02",
+  "m05",
+  "m07",
+  "m08"
+ ],
+ "ikke_riktig": {
+  "k29b": {
+   "a1": "feil",
+   "a2": "riktig",
+   "a1_monster": "feil kunnskapsstatus",
+   "a2_monster": null,
+   "a1_begrunnelse": "Nr. 3 annet punktum («brukes en tolk som retten har oppnevnt eller godkjent») tildeler ikke kompetanse, men forutsetter rettens myndighet til å oppnevne eller godkjenne tolk. K godkjenning er en slutning, og avgrensningen «når tolken ikke er oppnevnt av retten» er også tolket; kunnskapsstatus skulle vært fortolkning, ikke normalisering (som etter FORMAT gjelder ordformregler for normgivning og plikt).",
+   "a2_begrunnelse": "§ 3-4 første ledd nr. 3 annet punktum: «en tolk som retten har oppnevnt eller godkjent». Godkjenningen av tolken er K godkjenning hos retten; normalisering passer fordi ordet «godkjent» står i teksten."
+  }
+ },
+ "dimensjoner_ikke_ok": {
+  "hjemmel:a1": 1
+ },
+ "kommunebinding": {
+  "kanter": 22,
+  "ikke_riktig": {
+   "a1": [],
+   "a2": []
+  },
+  "mangler_eller_overskudd": {
+   "a1": [
+    "Ingen mangler og ingen overskudd. Alle 14 kommunene i forskriften § 1 første ledd er med i riktig kategori: 4 språkutviklingskommuner, 9 språkvitaliseringskommuner og 1 språkstimuleringskommune. Alle 4 fylkeskommunene i annet ledd er med. Ingen kommune eller fylkeskommune utenfor forskriften er bundet.",
+    "Merknad (ikke feil): Kommunene er bundet bare til kategorien sin, mens kategoriene er bundet videre til forvaltningsområdet (godkjent) og til offentlig organ (m01–m03). Fylkeskommunene er bundet både direkte til forvaltningsområdet (manuelt foreslått, Troms godkjent) og til klassen fylkeskommune i forvaltningsområdet (m05–m08), og klassen er bundet til offentlig organ (m04). Det er en dobbel vei, men den er konsistent. Klassen fylkeskommune i forvaltningsområdet har ingen egen M-kant til forvaltningsområdet.",
+    "Merknad (ikke feil): Alle virksomhetene står med aktiv = false i virksomheter. Det gjelder nesten alle kommuner i tabellen, så det ser ut som et flagg uten juridisk betydning.",
+    "Merknad om forskrift til samelovens språkregler § 3 (utenfor kommunekontrollen): Reindriftsforvaltningen og Direktoratet for naturforvaltning har ingen kanter i basen. Begge organene er nedlagt; oppgavene gikk til Landbruksdirektoratet og Miljødirektoratet. Om etterfølgerne arver plikten, bør avklares særskilt. Det er ikke en feil i utvalget."
+   ],
+   "a2": [
+    "Ingen mangler: alle 14 kommuner i § 1 første ledd (4 språkutviklings-, 9 språkvitaliserings- og 1 språkstimuleringskommune) og alle 4 fylkeskommuner i § 1 annet ledd er bundet, hver i riktig kategori.",
+    "Intet overskudd: ingen kommune eller fylkeskommune utenfor forskriften er med, og ingen kommune står i mer enn én kategori.",
+    "Kommunenumrene følger inndelingen fra 1.1.2024 (Finnmark 56xx, Troms 55xx), og hver kommune har bare én virksomhet i registeret (ingen dubletter etter sammenslåingene av Tjeldsund og Hamarøy).",
+    "Merknad, ikke feil: fylkeskommunene er medlem både direkte av forvaltningsområdet (manuelle kanter) og av klassen «fylkeskommune i forvaltningsområdet» (maskinelle). Kommunene er bare medlem av kategoriene og når forvaltningsområdet via dem. Det er overlapp, ikke motstrid.",
+    "Merknad, ikke feil: virksomhetsregisteret har aktiv = false på alle de 14 kommunene og de 4 fylkeskommunene (356 av 357 kommuner har det). Det ser ut til å være et internt appflagg og ikke rettslig status, men bør ikke leses som at enhetene er nedlagt."
+   ]
+  }
+ },
+ "utenfor_malingen": "Fasitkantene u280, u281 og u282 (§ 2-11) har en annen oppdagelseskilde og er ikke i populasjonen. De venter på et menneske: u280 og u281 avvises, u282 revideres eller avvises (feil departement; den riktige kanten er s02)."
+}
