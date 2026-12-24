@@ -27,10 +27,10 @@
     "@language": "nb",
     "@value": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt."
   },
-  "owl:versionInfo": "1.2.0",
+  "owl:versionInfo": "1.2.1",
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-16"
+    "@value": "2026-12-23"
   },
   "dct:license": {
     "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -872,7 +872,7 @@
         "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
         "skos:prefLabel": {
           "@language": "nb",
-          "@value": "TRYGDERETTEN"
+          "@value": "Trygderetten"
         },
         "dct:spatial": {
           "@id": "http://publications.europa.eu/resource/authority/country/NOR"

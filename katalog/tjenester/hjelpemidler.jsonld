@@ -27,10 +27,10 @@
     "@language": "nb",
     "@value": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen."
   },
-  "owl:versionInfo": "1.2.0",
+  "owl:versionInfo": "1.2.1",
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-16"
+    "@value": "2026-12-23"
   },
   "dct:license": {
     "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -788,7 +788,7 @@
         "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
         "skos:prefLabel": {
           "@language": "nb",
-          "@value": "TRYGDERETTEN"
+          "@value": "Trygderetten"
         },
         "dct:spatial": {
           "@id": "http://publications.europa.eu/resource/authority/country/NOR"

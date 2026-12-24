@@ -27,10 +27,10 @@
     "@language": "nb",
     "@value": "Til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov, skal kommunen tilby nødvendig pårørendestøtte, blant annet avlastningstiltak. Den som har omsorgsarbeidet, kan kreve at kommunen treffer vedtak om tiltak for å lette omsorgsbyrden. Hvilke tiltak som gis, avgjør kommunen; det er ingen egen rett til avlastning som sådan, unntatt avlastning organisert som BPA."
   },
-  "owl:versionInfo": "1.2.0",
+  "owl:versionInfo": "1.2.1",
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-16"
+    "@value": "2026-12-23"
   },
   "dct:license": {
     "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
