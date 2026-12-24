@@ -4,10 +4,10 @@
  "skript": "data/fasit/skjema/oppgaveregister_skjema/lag_duplikater.py",
  "sammendrag": {
   "fjernes": 3,
-  "beholdes": 415,
+  "beholdes": 411,
   "beholdes_par_per_kilde": {
-   "altinn_ressurs": 162,
-   "altinn_skjemaoversikt": 428
+   "altinn_ressurs": 182,
+   "altinn_skjemaoversikt": 426
   }
  },
  "fjernes": [
@@ -163,27 +163,20 @@
    ]
   },
   {
-   "ekstern_id": "XP",
-   "ekstern_kilde_id": "f7f7dbd4-e279-4064-b976-85ff1fd64d90",
-   "navn": "Aksjonærregisteroppgaven - underskjema",
-   "andre": [
-    {
-     "kilde": "altinn_skjemaoversikt",
-     "ekstern_id": "/skjemaoversikt/skatteetaten/aksjonarregisteroppgaven/",
-     "tittel": "Aksjonærregisteroppgaven (RF-1086)",
-     "metoder": [
-      "kode"
-     ],
-     "sikkerhet": "hoy",
-     "samme_aktor": true
-    }
-   ]
-  },
-  {
    "ekstern_id": "1TXA",
    "ekstern_kilde_id": "1d2da0af-7c93-47f0-a132-520c1e24deec",
    "navn": "Altinn - Søknad om å opprette eller fornye tollager",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_tad_tollager",
+     "tittel": "Søknad om å opprette eller fornye tollager",
+     "metoder": [
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": false
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/tolletaten/soknad-om-a-opprette-eller-fornye-tollager/",
@@ -308,6 +301,16 @@
    "ekstern_kilde_id": "58efd2f7-ff72-4f97-8ddd-fed27d4885f0",
    "navn": "Apotekdrift ",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_slv_apotekdrift",
+     "tittel": "Apotekdrift",
+     "metoder": [
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/statens-legemiddelverk/apotekdrift/",
@@ -2604,16 +2607,6 @@
      ],
      "sikkerhet": "hoy",
      "samme_aktor": false
-    },
-    {
-     "kilde": "altinn_skjemaoversikt",
-     "ekstern_id": "/skjemaoversikt/tolletaten/utforselsdeklarasjon-enhetsdokumentet/",
-     "tittel": "Utførselsdeklarasjon Enhetsdokumentet (RD-0018)",
-     "metoder": [
-      "kode"
-     ],
-     "sikkerhet": "middels",
-     "samme_aktor": false
     }
    ]
   },
@@ -3557,6 +3550,16 @@
    "navn": "Legemidler til dyr. Resept/rekvisisjon for legemiddel uten MT",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_slv_gfvet",
+     "tittel": "Unntak fra krav om markedsføringstillatelse for legemidler til bruk på dyr",
+     "metoder": [
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/statens-legemiddelverk/godkjenningsfritak-for-legemidler-til-dyr/",
      "tittel": "Unntak fra krav om markedsføringstillatelse for legemidler til bruk på dyr",
@@ -3638,6 +3641,16 @@
    "navn": "Melding etter meldeplikten - farlige forbrukertjenester (virksomheter)",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_dsb_meldeplikt-forbrukertjenester",
+     "tittel": "Melding etter meldeplikten - farlige forbrukertjenester",
+     "metoder": [
+      "tittel"
+     ],
+     "sikkerhet": "middels",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/direktoratet-for-samfunnssikkerhet-og-beredskap/melding-etter-meldeplikten-farlige-forbrukertjenester-virksomheter/",
      "tittel": "Melding etter meldeplikten - farlige forbrukertjenester (virksomheter)",
@@ -3691,6 +3704,16 @@
    "navn": "Melding om arbeid med asbest eller asbestholdig materiale",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_dat_asbest-melding",
+     "tittel": "Melding om arbeid med asbest eller asbesthaldig materiale",
+     "metoder": [
+      "tittel"
+     ],
+     "sikkerhet": "middels",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/arbeidstilsynet/melding-om-arbeid-med-asbest-eller-asbestholdig-materiale/",
      "tittel": "Melding om arbeid med asbest eller asbestholdig materiale",
@@ -3743,23 +3766,6 @@
      ],
      "sikkerhet": "hoy",
      "samme_aktor": false
-    }
-   ]
-  },
-  {
-   "ekstern_id": "UXL",
-   "ekstern_kilde_id": "69dea965-8c95-468b-89c3-61d343259006",
-   "navn": "Melding om arbeidsrelatert sykdom eller skade",
-   "andre": [
-    {
-     "kilde": "altinn_skjemaoversikt",
-     "ekstern_id": "/skjemaoversikt/arbeidstilsynet/melding-om-arbeidsrelatert-sykdom-eller-skade/",
-     "tittel": "Melding om arbeidsrelatert sykdom eller skade",
-     "metoder": [
-      "tittel"
-     ],
-     "sikkerhet": "middels",
-     "samme_aktor": true
     }
    ]
   },
@@ -3842,6 +3848,16 @@
    "ekstern_kilde_id": "e5c0ea2f-2b01-4255-afcd-6a54f86ad017",
    "navn": "Melding om idriftsettelse nye vindkraftverk eller opprustings- og utvidelsestiltak i eksisterende kraftverk",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_nve_nve-0024",
+     "tittel": "Melding om idriftsettelse av vindturbiner",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/melding-om-idriftsettelse-av-vindturbiner/",
@@ -4246,44 +4262,6 @@
      ],
      "sikkerhet": "hoy",
      "samme_aktor": true
-    },
-    {
-     "kilde": "altinn_skjemaoversikt",
-     "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/overnattinger-i-hotell/",
-     "tittel": "Overnattingsvirksomhet på hotell (RA-0297)",
-     "metoder": [
-      "kode"
-     ],
-     "sikkerhet": "hoy",
-     "samme_aktor": true
-    }
-   ]
-  },
-  {
-   "ekstern_id": "1U61",
-   "ekstern_kilde_id": "cdb5b927-5b9d-4d8e-b811-51d813d1464f",
-   "navn": "Månedlig undersøkelse for hytteformidling",
-   "andre": [
-    {
-     "kilde": "altinn_ressurs",
-     "ekstern_id": "app_ssb_ra0689-01",
-     "tittel": "Hytteformidling (RA-0689)",
-     "metoder": [
-      "kode"
-     ],
-     "sikkerhet": "hoy",
-     "samme_aktor": true
-    },
-    {
-     "kilde": "altinn_skjemaoversikt",
-     "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/hytteformidling/",
-     "tittel": "Hytteformidling (RA-0689)",
-     "metoder": [
-      "kode",
-      "url"
-     ],
-     "sikkerhet": "hoy",
-     "samme_aktor": true
     }
    ]
   },
@@ -4377,6 +4355,17 @@
    "navn": "Månedsrapport settefisk",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_mat_settefisk-rapporteringv2",
+     "tittel": "Månedlig rapportering av settefisk",
+     "metoder": [
+      "tittel",
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/mattilsynet/manedsrapport-settefisk/",
      "tittel": "Månedsrapport settefisk",
@@ -4394,6 +4383,17 @@
    "ekstern_kilde_id": "753b9094-34f5-41f4-9785-3730d5569433",
    "navn": "NVE-0001 Søknad om opprinnelsesgarantier",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_nve_nve-0001",
+     "tittel": "Søknad om opprinnelsesgaranti",
+     "metoder": [
+      "kode",
+      "tittel"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/soknad-om-opprinnelsesgarantier/",
@@ -4448,6 +4448,16 @@
    "ekstern_kilde_id": "3b5b7bba-74c6-44fc-b1d2-48bc4b2b767d",
    "navn": "Ny gjødselvarevirksomhet",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_mat_mattilsynet-gjoedsel",
+     "tittel": "Registrering av gjødselvarevirksomhet",
+     "metoder": [
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/mattilsynet/registrering-av-gjodselvarevirksomhet/",
@@ -5208,33 +5218,6 @@
    ]
   },
   {
-   "ekstern_id": "1RDP",
-   "ekstern_kilde_id": "78947e14-fb93-4ee1-86c0-98bf9bf5e4cb",
-   "navn": "Priser på materialer til anleggsarbeid",
-   "andre": [
-    {
-     "kilde": "altinn_ressurs",
-     "ekstern_id": "app_ssb_ra0530-01",
-     "tittel": "Priser på byggevarer til bolig (RA-0530)",
-     "metoder": [
-      "kode"
-     ],
-     "sikkerhet": "hoy",
-     "samme_aktor": true
-    },
-    {
-     "kilde": "altinn_skjemaoversikt",
-     "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/priser-pa-byggevarer-til-bolig/",
-     "tittel": "Priser på byggevarer til bolig  (RA-0530)",
-     "metoder": [
-      "kode"
-     ],
-     "sikkerhet": "hoy",
-     "samme_aktor": true
-    }
-   ]
-  },
-  {
    "ekstern_id": "R0",
    "ekstern_kilde_id": "c3939c92-6e5f-4191-8c6b-f1ac7a2aa99f",
    "navn": "Priser på sending og mottak av overførsler til og fra land i EØS-området",
@@ -5339,6 +5322,16 @@
    "ekstern_kilde_id": "1422922f-a996-43d8-bc2d-27e5c2b69ee9",
    "navn": "Rapportere opplysninger om reelle rettighetshavere ",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_brg_rrh-innrapportering",
+     "tittel": "Registrering av reelle rettighetshavere",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/bronnoysundregistrene/registrere-reelle-rettighetshavere/",
@@ -5526,9 +5519,29 @@
    "navn": "Rapportering for AIF-fond",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_krt_krt-3080a-1",
+     "tittel": "KRT-3080 Registrering av selvregistrert Altinn-bruker",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/finanstilsynet/aif-reporting/",
      "tittel": "AIF reporting (KRT-1160)",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
+     "kilde": "altinn_skjemaoversikt",
+     "ekstern_id": "/skjemaoversikt/finanstilsynet/registrering-av-selvregistrert-altinn-bruker/",
+     "tittel": "Registrering av selvregistrert Altinn bruker (KRT-3080)",
      "metoder": [
       "kode"
      ],
@@ -5914,6 +5927,16 @@
    "navn": "Resultatregnskap",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_ssb_ra0850-01",
+     "tittel": "Spesialisthelsetjenesten - resultatregnskap (RA-0850)",
+     "metoder": [
+      "tittel"
+     ],
+     "sikkerhet": "middels",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/resultatregnskap/",
      "tittel": "Resultatregnskap (RA-0850)",
@@ -6062,16 +6085,6 @@
    "ekstern_kilde_id": "3517f522-4026-4950-9f2e-43de038b0ebe",
    "navn": "Skattemelding for merverdiavgift - alminnelig næring",
    "andre": [
-    {
-     "kilde": "altinn_ressurs",
-     "ekstern_id": "app_ttd_rf-0002",
-     "tittel": "RF-0002 Skattemelding for merverdiavgift",
-     "metoder": [
-      "kode"
-     ],
-     "sikkerhet": "hoy",
-     "samme_aktor": null
-    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/skatteetaten/mva-melding-merverdiavgift-rf-0002-rf-0004-rf-0005/",
@@ -6266,6 +6279,16 @@
    "navn": "Skjema for forespørsel om vurdering av konsesjonsplikt",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_nve_nve-0032",
+     "tittel": "Skjema for vurdering av konsesjonsplikt",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/meldingsskjema-for-vurdering-av-konsesjonsplikt/",
      "tittel": "Meldingsskjema for vurdering av konsesjonsplikt   (NVE-0032)",
@@ -6392,6 +6415,17 @@
    "ekstern_kilde_id": "3d582130-7b3b-4279-b5a8-adde9b80114d",
    "navn": "Sletting av godkjenning som revisjonsselskap",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_krt_krt-1033a-1",
+     "tittel": "krt-1033a-1",
+     "metoder": [
+      "kode",
+      "tittel"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/finanstilsynet/sletting-av-godkjenning-som-revisjonsselskap/",
@@ -6729,9 +6763,9 @@
    "navn": "Special requirements for operators performing commercial air transportation into Norwegian category B and C aerodromes",
    "andre": [
     {
-     "kilde": "altinn_skjemaoversikt",
-     "ekstern_id": "/skjemaoversikt/luftfartstilsynet/requirements-operators-commercial-air-transportation-norwegian-aero/",
-     "tittel": "Requirements – operators commercial air transportation Norwegian aero  (NF-1032)",
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_lt_digital-compliance",
+     "tittel": "Digital compliance",
      "metoder": [
       "kode"
      ],
@@ -6742,6 +6776,16 @@
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/luftfartstilsynet/samsvarsdeklarasjon-for-norske-kategoriserte-flyplasser/",
      "tittel": "Samsvarsdeklarasjon for norske kategoriserte flyplasser (NF-1032)",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
+     "kilde": "altinn_skjemaoversikt",
+     "ekstern_id": "/skjemaoversikt/luftfartstilsynet/requirements-operators-commercial-air-transportation-norwegian-aero/",
+     "tittel": "Requirements – operators commercial air transportation Norwegian aero  (NF-1032)",
      "metoder": [
       "kode"
      ],
@@ -6855,6 +6899,17 @@
    "navn": "Søknad om AEO-autorisasjon (AEO)",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_tad_aeo",
+     "tittel": "Søknad om AEO-autorisasjon",
+     "metoder": [
+      "tittel",
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": false
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/tolletaten/soknad-om-aeo-autorisasjon-aeo/",
      "tittel": "Søknad om AEO-autorisasjon (AEO)",
@@ -6872,6 +6927,26 @@
    "ekstern_kilde_id": "a0e16f6d-f3ea-452c-a345-4265d727b00c",
    "navn": "Søknad om autorisasjon som regnskapsførerselskap",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_krt_krt-1061a-1",
+     "tittel": "krt-1061 Søknad om godkjenning som regnskapsfører",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
+     "kilde": "altinn_skjemaoversikt",
+     "ekstern_id": "/skjemaoversikt/finanstilsynet/godkjenning-som-regnskapsselskap/",
+     "tittel": "Godkjenning som regnskapsselskap (inaktiv?)",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/finanstilsynet/soknad-om-godkjenning-som-regnskapsselskap/",
@@ -6898,6 +6973,16 @@
      ],
      "sikkerhet": "middels",
      "samme_aktor": true
+    },
+    {
+     "kilde": "altinn_skjemaoversikt",
+     "ekstern_id": "/skjemaoversikt/finanstilsynet/soknad-om-autorisasjon-som-tilbydere-av-virksomhetstjenester/",
+     "tittel": "Søknad om autorisasjon som tilbydere av virksomhetstjenester (KRT-1064)",
+     "metoder": [
+      "tittel"
+     ],
+     "sikkerhet": "middels",
+     "samme_aktor": true
     }
    ]
   },
@@ -6906,6 +6991,17 @@
    "ekstern_kilde_id": "a2f86690-2309-4c6e-88a3-33084a4fc0d4",
    "navn": "Søknad om autorisasjon til å utferdige opprinnelseserklæring som godkjent eksportør ",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_tad_godkjent-eksportor",
+     "tittel": "Søknad om autorisasjon som godkjent eksportør",
+     "metoder": [
+      "kode",
+      "tittel"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": false
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/tolletaten/soknad-om-autorisasjon-til-a-utferdige-opprinnelseserklaring-som-godkjent-eksportor-rd-0030/",
@@ -7169,6 +7265,16 @@
    "navn": "Søknad om konsesjon etter vannressursloven",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_nve_nve-0031",
+     "tittel": "Søknadsskjema for konsesjon etter vannressursloven",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/skjema-soknad-om-konsesjon-etter-vannressursloven/",
      "tittel": "Skjema søknad om konsesjon etter vannressursloven (NVE-0031)",
@@ -7186,9 +7292,31 @@
    "navn": "Søknad om konsesjon for omsetning av elektrisk energi for perioden 2025-2028 (NVE-0060)",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_nve_nve-0060",
+     "tittel": "Søknad om konsesjon for omsetning av elektrisk kraft",
+     "metoder": [
+      "kode",
+      "tittel"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/kraftsensitiv-informasjon-sikker-kommunikasjon/",
      "tittel": "Søknad om konsesjon for omsetning av elektrisk energi for perioden 2025-2028 (NVE-0060)",
+     "metoder": [
+      "kode",
+      "tittel"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
+     "kilde": "altinn_skjemaoversikt",
+     "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/soknad-om-konsesjon-for-omsetning-av-elektrisk-kraft/",
+     "tittel": "Søknad om konsesjon for omsetning av elektrisk kraft (NVE-0002)",
      "metoder": [
       "kode",
       "tittel"
@@ -7625,6 +7753,17 @@
    "navn": "Søknad om tillatelse til samlet deklarering",
    "andre": [
     {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_tad_samlefortolling",
+     "tittel": "Søknad om tillatelse til samlet deklarering",
+     "metoder": [
+      "tittel",
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": false
+    },
+    {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/tolletaten/soknad-om-tillatelse-til-samlet-deklarering/",
      "tittel": "Søknad om tillatelse til samlet deklarering",
@@ -7798,6 +7937,26 @@
    "ekstern_kilde_id": "bf8eee97-fb56-4536-821a-ddca91a82468",
    "navn": "Søknadsskjema. Bevilling for tilvirkning av alkoholholdig drikk",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_hdir_bevillinger-alkohol-tobakk",
+     "tittel": "Statlige bevillinger på alkohol- og tobakksområdet",
+     "metoder": [
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
+    {
+     "kilde": "altinn_skjemaoversikt",
+     "ekstern_id": "/skjemaoversikt/helsedirektoratet/statlige-bevillinger-pa-alkohol-og-tobakksomradet/",
+     "tittel": "Statlige bevillinger på alkohol- og tobakksområdet",
+     "metoder": [
+      "url"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/helsedirektoratet/tilvirkningsbevilling-for-alkoholholdig-drikk/",
@@ -8282,16 +8441,6 @@
    "andre": [
     {
      "kilde": "altinn_skjemaoversikt",
-     "ekstern_id": "/skjemaoversikt/tolletaten/innforselsdeklarasjon-enhetsdokumentet/",
-     "tittel": "Innførselsdeklarasjon Enhetsdokumentet (RD-0018)",
-     "metoder": [
-      "kode"
-     ],
-     "sikkerhet": "middels",
-     "samme_aktor": false
-    },
-    {
-     "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/tolletaten/utforselsdeklarasjon-enhetsdokumentet/",
      "tittel": "Utførselsdeklarasjon Enhetsdokumentet (RD-0018)",
      "metoder": [
@@ -8521,6 +8670,16 @@
    "ekstern_kilde_id": "219a84df-6767-4967-8306-234935aba885",
    "navn": "Varsel om uoverensstemmelse ",
    "andre": [
+    {
+     "kilde": "altinn_ressurs",
+     "ekstern_id": "app_brg_rrh-uoverensstemmelser",
+     "tittel": "Varsel om uoverensstemmelse i Register over reelle rettighetshavere",
+     "metoder": [
+      "kode"
+     ],
+     "sikkerhet": "hoy",
+     "samme_aktor": true
+    },
     {
      "kilde": "altinn_skjemaoversikt",
      "ekstern_id": "/skjemaoversikt/bronnoysundregistrene/varsel-om-uoverensstemmelser/",

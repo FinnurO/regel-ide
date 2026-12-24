@@ -173,7 +173,7 @@
    "id": "u-or10-duplikater",
    "type": "data",
    "tittel": "Skjema som også finnes i andre kilder",
-   "beskrivelse": "415 skjema i Oppgaveregisteret finnes også i ressursregisteret eller skjemaoversikten i Altinn (overlapp.json, sikkerhet høy eller middels), og tre finnes hos statsforvalteren, med ulik aktør.",
+   "beskrivelse": "411 skjema i Oppgaveregisteret finnes også i ressursregisteret eller skjemaoversikten i Altinn (parene kilde 4 valgte i importplanen, én partner per Altinn-post), og tre finnes hos statsforvalteren, med ulik aktør.",
    "eksempler": [
     "«Utbetaling fra skogfond og søknad om tilskudd til skogkultur» og «Utbetaling fra skogfond til diverse formål» (statsforvalteren har dem; kommunen er myndigheten etter skogfondsforskriften)",
     "«Søknad om regionalt miljøtilskudd i jordbruket»"
@@ -184,7 +184,7 @@
      "tekst": "Kilden som kommer først i rekkefølgen, publiserer skjemaet. Det gir ett skjema per tjeneste på nettsiden."
     }
    ],
-   "avgjort": "De tre som finnes hos statsforvalteren, publiseres ikke her. De 415 publiseres her, og Altinn-kildene skal ikke publisere dem på nytt (duplikater.json)."
+   "avgjort": "De tre som finnes hos statsforvalteren, publiseres ikke her. De 411 publiseres her, og Altinn-kildene publiserer dem ikke på nytt (duplikater.json). Ni par der kilde 3 først hadde flere partnere, er avstemt med kilde 4 (k4-08)."
   }
  ]
 }

@@ -143,7 +143,8 @@ modellererens svar. Utvalg 3 (45 skjema fra delmengden over, ingen fra utvalg 1 
 Modellereren var enig i alt i utvalg 2 og 3, så det ble ingen runde 2 for dem. Tallene står i `juristrunde/maling.json`.
 
 Duplikatene: kilden som kommer først i rekkefølgen, publiserer skjemaet. De tre skjemaene som også finnes hos statsforvalteren,
-publiseres ikke her. De 415 som også finnes i Altinn-kildene, publiseres her, og Altinn-kildene skal ikke publisere dem på nytt.
+publiseres ikke her. De 411 som også finnes i Altinn-kildene, publiseres her, og Altinn-kildene publiserer dem ikke på nytt. Parene
+er de kilde 4 valgte i importplanen, én partner per Altinn-post (k4-08).
 Eksporten leser `duplikater.json`, og uklarhetene for kilden (u-or01 til u-or10) flettes inn i lista på nettsiden.
 
 KI: A for alle skjema og B for de fleste (268 kall, 4,8 millioner tokens inn og 0,24 millioner ut, 1,48 euro). Kreditten hos leverandøren

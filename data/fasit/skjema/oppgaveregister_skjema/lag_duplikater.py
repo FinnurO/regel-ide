@@ -6,7 +6,7 @@ Leser forarbeid/oppgaveregister_skjema/overlapp.json. Et par teller som samme sk
 importplanen for Altinn-kildene). Kilden som kommer først i rekkefølgen (Skjemakoblinger.Rekkefolge), eier skjemaet og publiserer det:
 - par med en tidligere kilde (statsforvalter_tjeneste): skjemaet her publiseres ikke («fjernes»), koblingen står i den andre kilden;
 - par med en senere kilde (altinn_ressurs, altinn_skjemaoversikt): skjemaet publiseres her («beholdes»), og den andre kilden skal ikke
-  publisere det på nytt.
+  publisere det på nytt. Parene er de kilde 4 valgte i importplanen (én partner per Altinn-post, uklarhet k4-08).
 Eksporten (nettside/tools/eksporter-skjemakobling.py) leser fila og tar ikke med skjemaene under «fjernes». Bare standardbiblioteket.
 """
 import json
@@ -24,8 +24,19 @@ def main():
     par = json.loads((forarbeid / "overlapp.json").read_text(encoding="utf-8"))["par"]
     eiere = {s["ekstern_id"]: s for s in json.loads((forarbeid / "eiere.json").read_text(encoding="utf-8"))["skjema"]}
     fjernes, beholdes = defaultdict(list), defaultdict(list)
+    # Parene med Altinn-kildene tas fra importplanen for kilde 4 (import/altinn/importplan.json, «sammenslatt»), som velger den beste
+    # partneren per Altinn-post og også har parene som bare er funnet fra Altinn-siden. Uten planen brukes overlapp.json som for de andre.
+    plan = MAPPE.parent / "import" / "altinn" / "importplan.json"
+    altinn = set()
+    if plan.exists():
+        for s in json.loads(plan.read_text(encoding="utf-8"))["sammenslatt"]:
+            altinn.add(s["kildetype"])
+            for t in s["til"]:
+                if t["kildetype"] == KILDE:
+                    beholdes[t["ekstern_id"]].append({"kilde": s["kildetype"], "ekstern_id": s["ekstern_id"], "tittel": s["navn"],
+                                                      "metoder": t["metoder"], "sikkerhet": t["sikkerhet"], "samme_aktor": t["samme_aktor"]})
     for p in par:
-        if p["sikkerhet"] not in ("hoy", "middels"):
+        if p["sikkerhet"] not in ("hoy", "middels") or p["annen_kildetype"] in altinn:
             continue
         annen = {"kilde": p["annen_kildetype"], "ekstern_id": p["annen_ekstern_id"], "tittel": p["annen_tittel"], "metoder": p["metoder"],
                  "sikkerhet": p["sikkerhet"], "samme_aktor": p["samme_aktor"]}
