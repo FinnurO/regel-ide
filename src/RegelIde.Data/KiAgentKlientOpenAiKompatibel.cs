@@ -144,6 +144,7 @@ public sealed class KiAgentKlientOpenAiKompatibel(
         // chat-completions-spesifikasjonen, derfor `TryGetProperty` + null i stedet for å kreve det.
         int? inputTokens = null;
         int? outputTokens = null;
+        decimal? kostnadEur = null;
         if (dokument.RootElement.TryGetProperty("usage", out var usage))
         {
             if (usage.TryGetProperty("prompt_tokens", out var promptTokens) && promptTokens.TryGetInt32(out var pt))
@@ -154,8 +155,17 @@ public sealed class KiAgentKlientOpenAiKompatibel(
             {
                 outputTokens = comp;
             }
+            // [Ny 2026-12-24] HostYourAI oppgir kostnaden for kallet i euro (usage.cost). Den er bedre enn en pris per token, fordi den tar med
+            // resonneringen (reasoning_effort, #590) og leverandørens faktiske pris for modellen. Ikke alle leverandører oppgir den: da null.
+            if (usage.TryGetProperty("cost", out var cost))
+            {
+                if (cost.ValueKind == JsonValueKind.Number && cost.TryGetDecimal(out var c)) kostnadEur = c;
+                else if (cost.ValueKind == JsonValueKind.String
+                         && decimal.TryParse(cost.GetString(), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var cs))
+                    kostnadEur = cs;
+            }
         }
 
-        return new KiSvar(innhold, inputTokens, outputTokens);
+        return new KiSvar(innhold, inputTokens, outputTokens, kostnadEur);
     }
 }

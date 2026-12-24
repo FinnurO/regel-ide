@@ -315,16 +315,20 @@ public sealed record SkjemaResultat(
     public bool Koblet => AktorSikkerhet == Skjemakoblinger.Sikker && HjemmelSikkerhet == Skjemakoblinger.Sikker;
 }
 
-/// <summary>Anslaget for KI-laget før kjøringen (steg A og B), og det som faktisk ble brukt.</summary>
+/// <summary>Anslaget for KI-laget før kjøringen (steg A og B), og det som faktisk ble brukt. [ENDRET 2026-12-24] <see cref="KostnadEur"/> er null
+/// når prisen er ukjent (verken kostnad fra leverandøren i tidligere kall eller konfigurert pris), se <see cref="KiPris"/>.</summary>
 public sealed record SkjemaKiAnslag(int Skjema, int UnikeInnhold, int MedRegel, int StegAUtenSvar, int StegAKall, int StegBUtenSvar, int StegBKall,
-    long InnTokens, long UtTokens, decimal KostnadEur, string Grunnlag);
+    long InnTokens, long UtTokens, decimal? KostnadEur, string Grunnlag);
 
 public sealed record SkjemaAktorHjemmelRapport(
     string Kilde, bool Skrevet, bool KiKall, string Promptversjon, int Skjema, int Handlinger, int Koblede, int Usikre,
     IReadOnlyDictionary<string, int> PerArt, IReadOnlyDictionary<string, int> AktorPerSikkerhet, IReadOnlyDictionary<string, int> HjemmelPerSikkerhet,
     IReadOnlyDictionary<string, int> PerGrunn, IReadOnlyDictionary<string, int> UkjenteAktorer, IReadOnlyDictionary<string, int> UkjenteLover,
-    SkjemaKiAnslag Anslag, int KiKallGjort, long KiInnTokens, long KiUtTokens, decimal KiKostnadEur, int Nye, int Oppdatert, int Uendret, int Foreldet,
+    SkjemaKiAnslag Anslag, int KiKallGjort, long KiInnTokens, long KiUtTokens, decimal? KiKostnadEur, int Nye, int Oppdatert, int Uendret, int Foreldet,
     IReadOnlyList<string> Hull, IReadOnlyList<SkjemaResultat> Resultater)
 {
     public string Bruk { get; init; } = SkjemaAktorHjemmelTjeneste.Bruk;
+
+    /// <summary>[Ny 2026-12-24] Hvor <see cref="KiKostnadEur"/> kommer fra: leverandørens usage.cost, konfigurert pris, eller ukjent (da er den null).</summary>
+    public string? KiKostnadGrunnlag { get; init; }
 }

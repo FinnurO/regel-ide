@@ -241,7 +241,9 @@ def utvid(hj):
 
 # ------------------------------------------------------------------------------------------------ KI-linsen
 KI_FIL = MAPPE / "ki-svar.json"
-KI_PRIS_INN, KI_PRIS_UT = 0.29, 0.35   # € per million tokens, HostYourAI-listepris lest 2026-10-07 (docs/33)
+# [ENDRET 2026-12-24] Listeprisen for DeepSeek-V4-Flash (0,29/0,35 €/M, lest 2026-10-07) er fjernet: modellen er nå DeepSeek-V4.1-Flash-1017 med
+# reasoning_effort (#590). Kostnaden er usage.cost fra HostYourAI (euro) når svaret har den, ellers prisen i user-secrets
+# (RegelIde:KiAgent:PrisInnPerMTokens/PrisUtPerMTokens), ellers ukjent (None). Samme regel som KiKostnadssum i C#.
 KI_TAK_EUR = 5.0
 
 
@@ -249,6 +251,37 @@ def ki_oppsett():
     sti = Path(os.environ.get("APPDATA", "")) / "Microsoft" / "UserSecrets" / "3fd1c918-27b2-48d3-99c3-db1e1de95c28" / "secrets.json"
     h = json.loads(sti.read_text(encoding="utf-8-sig"))
     return h["RegelIde:KiAgent:BaseUrl"], h["RegelIde:KiAgent:Modell"], h["RegelIde:KiAgent:ApiKey"]
+
+
+def ki_pris():
+    """(inn, ut) i € per million tokens fra user-secrets, eller None når ikke begge er satt."""
+    sti = Path(os.environ.get("APPDATA", "")) / "Microsoft" / "UserSecrets" / "3fd1c918-27b2-48d3-99c3-db1e1de95c28" / "secrets.json"
+    h = json.loads(sti.read_text(encoding="utf-8-sig")) if sti.exists() else {}
+    try:
+        return float(h["RegelIde:KiAgent:PrisInnPerMTokens"]), float(h["RegelIde:KiAgent:PrisUtPerMTokens"])
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+class Kostnad:
+    """Summen for en serie kall: usage.cost når den finnes, ellers prisen, ellers ukjent (da er eur None)."""
+    def __init__(self, pris):
+        self.pris, self.sum, self.ukjente = pris, 0.0, 0
+
+    def legg(self, inn, ut, cost):
+        if cost is not None:
+            self.sum += cost
+        elif self.pris:
+            self.sum += (inn * self.pris[0] + ut * self.pris[1]) / 1e6
+        else:
+            self.ukjente += 1
+
+    @property
+    def eur(self):
+        return None if self.ukjente else self.sum
+
+    def tekst(self):
+        return "ukjent" if self.eur is None else f"{self.eur:.3f} €"
 
 
 def ki_kall(oppsett, system, bruker, maks_ut=1500):
@@ -265,10 +298,15 @@ def ki_kall(oppsett, system, bruker, maks_ut=1500):
             tekst = d["choices"][0]["message"]["content"]
             bruk = d.get("usage") or {}
             m = re.search(r"\{.*\}", tekst, re.S)
-            return json.loads(m.group(0)) if m else None, bruk.get("prompt_tokens", 0), bruk.get("completion_tokens", 0)
+            cost = bruk.get("cost")
+            try:
+                cost = float(cost) if cost is not None else None
+            except (TypeError, ValueError):
+                cost = None
+            return json.loads(m.group(0)) if m else None, bruk.get("prompt_tokens", 0), bruk.get("completion_tokens", 0), cost
         except Exception as feil:  # noqa: BLE001 — nettverk og ugyldig JSON: prøv igjen, ellers registrer feilen
             siste = feil
-    return {"feil": str(siste)[:300]}, 0, 0
+    return {"feil": str(siste)[:300]}, 0, 0, 0.0
 
 
 KI_SYSTEM_A = """Du er jurist med kommunal forvaltningsrett som fagfelt. Du får navnet på en type skjema som norske kommuner har på nettsidene
@@ -306,19 +344,22 @@ def ki_linse(klynger, noder, dok, nye_kall=True):
     oppsett = ki_oppsett()
     katalog = ki_katalog(dok)
     inn = ut = kall = 0
+    kost = Kostnad(ki_pris())
     # Steg A: myndighetsutøvelse og lover, ti klynger per kall.
     a_svar = {}
     for i in range(0, len(mangler), 10):
         bit = mangler[i:i + 10]
         tekst = "Katalog (nøkkel: tittel):\n" + katalog + "\n\nSkjematyper:\n" + "\n".join(
             json.dumps({"id": k["klynge_id"], "navn": k["navn"], "varianter": [v["navn"] for v in k["varianter"][:6]]}, ensure_ascii=False) for k in bit)
-        res, i_, u_ = ki_kall(oppsett, KI_SYSTEM_A, tekst, maks_ut=2500)
-        inn += i_; ut += u_; kall += 1
+        res, i_, u_, c_ = ki_kall(oppsett, KI_SYSTEM_A, tekst, maks_ut=2500)
+        inn += i_; ut += u_; kall += 1; kost.legg(i_, u_, c_)
         for s in (res or {}).get("svar", []) if isinstance(res, dict) else []:
             if isinstance(s, dict) and s.get("id"):
                 a_svar[s["id"]] = s
-        print(f"  KI steg A {i + len(bit)}/{len(mangler)}, {(inn * KI_PRIS_INN + ut * KI_PRIS_UT) / 1e6:.3f} €", file=sys.stderr)
-    if (inn * KI_PRIS_INN + ut * KI_PRIS_UT) / 1e6 > KI_TAK_EUR / 2:
+        print(f"  KI steg A {i + len(bit)}/{len(mangler)}, {kost.tekst()}", file=sys.stderr)
+    if kost.eur is None:
+        raise SystemExit("KI-kostnaden er ukjent (ingen usage.cost og ingen pris i user-secrets), så taket kan ikke holdes; avbryter før steg B.")
+    if kost.eur > KI_TAK_EUR / 2:
         raise SystemExit("KI-kostnaden i steg A er over halve taket; avbryter før steg B.")
     # Steg B: paragraf, ett kall per klynge, med overskriftene i lovene steg A valgte. Seks kall om gangen.
     def steg_b(k):
@@ -327,6 +368,7 @@ def ki_linse(klynger, noder, dok, nye_kall=True):
         post = {"modell": oppsett[1], "dato": DATO, "myndighetsutovelse": a.get("myndighetsutovelse"), "myndighet": a.get("myndighet"),
                 "lover": lover, "begrunnelse_a": a.get("begrunnelse"), "hjemler": [], "begrunnelse_b": None}
         i_ = u_ = 0
+        c_ = 0.0
         if lover:
             blokker = []
             for l in lover:
@@ -336,24 +378,27 @@ def ki_linse(klynger, noder, dok, nye_kall=True):
                 blokker.append(f"[{l}] {(dok.get(eli) or {}).get('tittel', '')}\n" + "\n".join(
                     f"{n['eid'].rsplit('/', 1)[-1]} {(n.get('overskrift') or '').strip()}" for n in par))
             tekst = (f"Skjematype: {k['navn']}\nVarianter: " + "; ".join(v["navn"] for v in k["varianter"][:6]) + "\n\n" + "\n\n".join(blokker))
-            res, i_, u_ = ki_kall(oppsett, KI_SYSTEM_B, tekst, maks_ut=800)
+            res, i_, u_, c_ = ki_kall(oppsett, KI_SYSTEM_B, tekst, maks_ut=800)
             if isinstance(res, dict):
                 post["hjemler"] = [h for h in res.get("hjemler", []) if isinstance(h, dict)]
                 post["begrunnelse_b"] = res.get("begrunnelse")
                 if res.get("feil"):
                     post["feil"] = res["feil"]
-        return k["klynge_id"], post, i_, u_, bool(lover)
+        return k["klynge_id"], post, i_, u_, c_, bool(lover)
 
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=6) as pool:
-        for kid, post, i_, u_, kalt in pool.map(steg_b, mangler):
+        for kid, post, i_, u_, c_, kalt in pool.map(steg_b, mangler):
             inn += i_; ut += u_; kall += kalt
+            if kalt:
+                kost.legg(i_, u_, c_)
             svar[kid] = post
             if kall % 25 == 0:
-                print(f"  KI steg B, {kall} kall, {(inn * KI_PRIS_INN + ut * KI_PRIS_UT) / 1e6:.3f} €", file=sys.stderr)
+                print(f"  KI steg B, {kall} kall, {kost.tekst()}", file=sys.stderr)
     lagret["kjoringer"].append({"dato": DATO, "modell": oppsett[1], "kall": kall, "tokens_inn": inn, "tokens_ut": ut,
-                                "kostnad_eur": round((inn * KI_PRIS_INN + ut * KI_PRIS_UT) / 1e6, 4),
-                                "pris": f"{KI_PRIS_INN} €/M inn, {KI_PRIS_UT} €/M ut (HostYourAI-listepris lest 2026-10-07, docs/33)",
+                                "kostnad_eur": None if kost.eur is None else round(kost.eur, 4),
+                                "pris": "usage.cost fra leverandøren, ellers RegelIde:KiAgent:PrisInnPerMTokens/PrisUtPerMTokens"
+                                        + (f" ({kost.pris[0]}/{kost.pris[1]} €/M)" if kost.pris else " (ikke satt)") + "; None = ukjent",
                                 "instruks_a": KI_SYSTEM_A, "instruks_b": KI_SYSTEM_B})
     lagret["svar"] = dict(sorted(svar.items()))
     KI_FIL.write_text(json.dumps(lagret, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -622,7 +667,8 @@ def main():
           {"sammendrag": {"antall": len(lovref), "skjema_med_referanse": len({l["handling_id"] for l in lovref}),
                           "per_regel": dict(collections.Counter(l["regel"] for l in lovref)), "i_korpus": sum(1 for l in lovref if l["i_korpus"])},
            "referanser": lovref}, linjelister=("referanser",))
-    ki_kost = sum(k.get("kostnad_eur", 0) for k in ki.get("kjoringer", []))
+    # Kjøringer med ukjent kostnad (None) teller ikke med; de gamle kjøringene har kostnaden etter listeprisen da de ble gjort.
+    ki_kost = sum(k.get("kostnad_eur") or 0 for k in ki.get("kjoringer", []))
     skriv("klynger.json", hode("Skjemanavnene gruppert i klynger av samme skjematype på tvers av kommunene, rangert etter antall kommuner. "
                                f"Hjemmelsforslag fra mønsterlinsen (klyngeregler.py) for alle mønsterklynger, og fra KI-linsen for de {TOPP} største."),
           {"sammendrag": {"antall_skjema": totalt, "antall_klynger": len(klynger), "monsterklynger": sum(1 for k in klynger if k["regel"] != "tokennokkel"),

@@ -212,9 +212,10 @@ public sealed record AktorSveipKant(Guid KantId, string Lag, string Oppdagelsesk
 public sealed record AktorSveipResultat(Guid Id, string Navn, int NoderMedTreff, int Rettskilder, int NyeMonster, int NyeKi, int Fantes,
     IReadOnlyDictionary<string, int> IkkeLastetPerArsak, string? UtenKoblingFordi);
 
-/// <summary>Anslaget for KI-laget: kall etter oppdelingen i <c>KiStrukturkonverterer</c>, tokens og pris etter listeprisen.</summary>
+/// <summary>Anslaget for KI-laget: kall etter oppdelingen i <c>KiStrukturkonverterer</c>, tokens og pris. [ENDRET 2026-12-24] Prisen er den
+/// konfigurerte (<see cref="KiPris"/>); er den ikke satt, er <see cref="KostnadEur"/> null (ukjent), ikke listeprisen for en annen modell.</summary>
 public sealed record KiKallAnslag(int Kilder, int KilderMedFil, int KilderUtenFil, int Noder, int Tegn, int Kall, int KallUtenFil, long InnTokens,
-    long UtTokens, decimal KostnadEur, string Grunnlag);
+    long UtTokens, decimal? KostnadEur, string Grunnlag);
 
 public sealed record AktorSveipRapport(bool Skrevet, bool KiKall, string Utdatamappe, IReadOnlyList<AktorMalgruppeRad> Malgruppe,
     IReadOnlyList<AktorMalgruppeRad> Utelatt, IReadOnlyDictionary<string, int> PerRegel, int KorpusKilder, int KorpusNoder, int NoderMedTreff,
@@ -252,8 +253,9 @@ public sealed partial class KiSveipPrioriterteTjeneste
         + "generiske «kommunen» dekkes av klassen. Skriver bare maskinelle forslag (maskinelt_foreslatt), som vises i KI-sporet med målt presisjon. "
         + "Tørrkjøring er standard.";
 
-    /// <summary>Listeprisen hos HostYourAI for DeepSeek-V4-Flash lest 2026-10-07 (docs/33 §5.3): euro per million tokens inn og ut.</summary>
-    public const decimal EurPerMillionInn = 0.29m, EurPerMillionUt = 0.35m;
+    // [FJERNET 2026-12-24] EurPerMillionInn/EurPerMillionUt, listeprisen hos HostYourAI for DeepSeek-V4-Flash lest 2026-10-07 (0,29/0,35 €/M,
+    // docs/33 §5.3). Modellen er nå deepseek-ai/DeepSeek-V4.1-Flash-1017 med reasoning_effort (#590), og prisen gjaldt ikke lenger. Kostnaden kommer
+    // fra leverandøren (usage.cost, KiSvar.KostnadEur), ellers fra RegelIde:KiAgent:PrisInnPerMTokens/PrisUtPerMTokens (KiPris), ellers er den ukjent.
 
     /// <summary>Tegn per token i anslaget for teksten (norsk lovtekst i målingen 2026-10-07: 259 316 tokens inn for 79 kall à opptil 6 000 tegn
     /// pluss instruksen). Bare til anslaget; kjøringen rapporterer tokens fra leverandøren.</summary>
@@ -328,7 +330,7 @@ public sealed partial class KiSveipPrioriterteTjeneste
     /// <see cref="AktorSveipMalgrupper.Kommuner"/> (kommunene som er nevnt med egennavn, docs/37 §13). Bare målgruppen, formene og tillegget til
     /// oppdagelseskilden skiller dem; resten er samme kode.</param>
     public async Task<AktorSveipRapport> KjorAktorerAsync(bool skriv, string utdatamappe, string bruker, KiStrukturkonverterer? ki, bool medKanter,
-        int kiParallelle = 4, int? kiMaks = null, CancellationToken ct = default, string malgruppe = AktorSveipMalgrupper.UtenHjemmel)
+        int kiParallelle = 4, int? kiMaks = null, CancellationToken ct = default, string malgruppe = AktorSveipMalgrupper.UtenHjemmel, KiPris? pris = null)
     {
         var (med, utelatt) = await MalgruppeAsync(ct, malgruppe);
         var kiSuffiks = malgruppe == AktorSveipMalgrupper.Kommuner ? KiKildeSuffiksKommuner : KiKildeSuffiksAktorer;
@@ -396,7 +398,7 @@ public sealed partial class KiSveipPrioriterteTjeneste
             .Select(k => (k.Kilde, Grunnlag: Grunnlag(k.Kilde.Tittel, k.Kilde.Eli, k.Noder.Where(n => rester[k.Kilde.Id].ContainsKey(n.Eid)).ToList()),
                 Fil: Filnavn(k.Kilde.Eli) is { } f ? Path.Combine(utdatamappe, f) : null))
             .ToList();
-        var anslag = Anslag(kiGrunnlag.Select(k => (k.Grunnlag, k.Fil is not null && File.Exists(k.Fil))).ToList());
+        var anslag = Anslag(kiGrunnlag.Select(k => (k.Grunnlag, k.Fil is not null && File.Exists(k.Fil))).ToList(), pris);
         var kiFeil = new Dictionary<Guid, string>();
         int? kallGjort = null;
         long? innTokens = null, utTokens = null;
@@ -554,8 +556,9 @@ public sealed partial class KiSveipPrioriterteTjeneste
         new(tittel, eli ?? "", noder.Select(n => new Strukturnode(tittel, eli ?? "", n.Eid, n.NodeType, n.Overskrift, n.Tekst)).ToList());
 
     /// <summary>Anslaget for KI-laget: kall etter samme oppdeling som <see cref="KiStrukturkonverterer"/>, tokens inn (instruksen per kall pluss
-    /// teksten) og ut (samme som teksten, øvre grense fra målingen 2026-10-07 der ut var 91 % av inn), og pris etter listeprisen. Ren funksjon.</summary>
-    public static KiKallAnslag Anslag(IReadOnlyList<(Strukturkonverteringsgrunnlag Grunnlag, bool HarFil)> kilder)
+    /// teksten) og ut (samme som teksten, øvre grense fra målingen 2026-10-07 der ut var 91 % av inn), og pris etter <paramref name="pris"/>
+    /// (null: ukjent). Ren funksjon.</summary>
+    public static KiKallAnslag Anslag(IReadOnlyList<(Strukturkonverteringsgrunnlag Grunnlag, bool HarFil)> kilder, KiPris? pris = null)
     {
         var maks = new KiStrukturkonverteringsvalg().MaksTegnPerKall;
         var instruks = (long)Math.Ceiling(KiStrukturkonverterer.SystemInstruks.Length / TegnPerToken);
@@ -571,10 +574,10 @@ public sealed partial class KiSveipPrioriterteTjeneste
         var tekstUtenFil = kilder.Where(k => !k.HarFil).Sum(k => k.Grunnlag.Noder.Sum(n => (long)(n.Tekst?.Length ?? 0)));
         var inn = kallUtenFil * instruks + (long)Math.Ceiling(tekstUtenFil / TegnPerToken);
         var ut = (long)Math.Ceiling(tekstUtenFil / TegnPerToken);
-        var eur = Math.Round(inn / 1_000_000m * EurPerMillionInn + ut / 1_000_000m * EurPerMillionUt, 2);
+        decimal? eur = pris is null ? null : Math.Round(pris.Kostnad(inn, ut), 2);
         return new KiKallAnslag(kilder.Count, kilder.Count(k => k.HarFil), kilder.Count(k => !k.HarFil), noder, tegn, kall, kallUtenFil, inn, ut, eur,
             $"Kall: KiStrukturkonverterer.DelOpp ({maks} tegn). Tokens inn: instruksen ({instruks} tokens) per kall pluss teksten, {TegnPerToken} tegn per token. "
-            + $"Ut: som teksten. Pris: {EurPerMillionInn} €/M inn og {EurPerMillionUt} €/M ut (HostYourAI, lest 2026-10-07, docs/33 §5.3). Bare for kilder uten lagret fil.");
+            + $"Ut: som teksten. {(pris is null ? KiPris.Ukjent : "Pris: " + pris.Beskrivelse + ".")} Bare for kilder uten lagret fil.");
     }
 
     private async Task<Dictionary<Guid, string>> NodenavnAsync(List<Guid> ider, CancellationToken ct)
