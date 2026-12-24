@@ -51,6 +51,9 @@ via `POST /api/eksterne-kilder/kommune-tjenester/importer`.
   trygg. Ingen praktisk konsekvens observert i denne runden (begge Våler-radene endte uten tjenester
   uansett), men verdt å vite ved fremtidige kjøringer eller utvidelser av skriptet — se selve
   chat-loggen 2026-08-19 for detaljene, ikke gjentatt her.
+- [Ny 2026-12-24, k5-08] **`process_commune` lager domenet av navnet** (`normalize_name`), så begge Herøy-kommunene fikk de 76
+  skjemaene fra `skjema.heroy.kommune.no` under hvert sitt organisasjonsnummer. Koblingen til handlinger retter for det
+  (`KommuneNavnebrodre`, docs/40 §9): for kommuner med samme navn avgjør Enhetsregisterets hjemmeside hvem domenet tilhører.
 
 ## Regel-IDE-siden
 

@@ -64,7 +64,10 @@ public static class OmraderegisterKilder
     public sealed record BrregKommune(
         [property: JsonPropertyName("organisasjonsnummer")] string Organisasjonsnummer,
         [property: JsonPropertyName("navn")] string Navn,
-        [property: JsonPropertyName("kommunenummer")] string? Kommunenummer);
+        [property: JsonPropertyName("kommunenummer")] string? Kommunenummer,
+        // [Ny 2026-12-24, k5-08] Enhetsregisterets felt hjemmeside, som skrevet der («www.heroy.kommune.no/», «os.kommune.no»). Mangler for
+        // 19 av 357. Brukes av KommuneNavnebrodre til å avgjøre hvilken av to kommuner med samme navn et skjemadomene tilhører.
+        [property: JsonPropertyName("hjemmeside")] string? Hjemmeside = null);
 
     public sealed record BrregKommunesnapshot(
         [property: JsonPropertyName("_url")] string Url,
@@ -152,6 +155,13 @@ public static class OmraderegisterKilder
     {
         var sti = Path.Combine(mappe, Kartverketfil);
         return File.Exists(sti) ? JsonSerializer.Deserialize<Kartverketsnapshot>(File.ReadAllText(sti), Valg) : null;
+    }
+
+    /// <summary>[Ny 2026-12-24, k5-08] Bare Brreg-kommunefila (navnebrødrene trenger ikke resten). Null hvis den mangler.</summary>
+    public static BrregKommunesnapshot? LesBrregKommuner(string mappe)
+    {
+        var sti = Path.Combine(mappe, BrregKommunefil);
+        return File.Exists(sti) ? JsonSerializer.Deserialize<BrregKommunesnapshot>(File.ReadAllText(sti), Valg) : null;
     }
 
     /// <summary>Leser alle filene fra <paramref name="mappe"/>. Null hvis én mangler (ingen halv inndeling).</summary>
