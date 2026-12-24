@@ -1,0 +1,625 @@
+{
+ "gruppe": 2,
+ "vurderinger": [
+  {
+   "id": "ho-hjemmesykepleie",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen hjemmel for lokal forskrift: hol § 3-2 a andre ledd («Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold») gjelder bare langtidsopphold. Kommunen skal tilby «nødvendige helse- og omsorgstjenester» (hol § 3-1 første ledd; pbrl § 2-1 andre ledd) og fastsetter omfang og innhold over minstestandarden. lokalt_skjonn-feltet («Tildelingskriterier og omfang») er reelt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Helsetjenester i hjemmet er hol § 3-2 første ledd nr. 6 bokstav a. Vedtak er riktig resultat; målgruppen følger virkeområdet i § 3-1 første ledd («personer som oppholder seg i kommunen»)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-praktisk-bistand",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Tildelingskriterier, innhold og omfang av praktisk bistand og opplæring innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
+    },
+    "begrunnelse": "Nivået lokalt_skjonn er riktig (ingen forskriftshjemmel; § 3-2 a andre ledd gjelder bare langtidsopphold). Men feltet lokalt_skjonn beskriver pris: egenandelsforskriften § 8 («Kommunen kan selv fastsette regler for betaling av egenandel og betalingssatser») og § 9 (selvkost) hører til fasetten lokal_pris, som allerede er satt. Etter definisjonene skal pris verken løfte nivået eller stå som skjønn. Det reelle skjønnet er tildeling og omfang."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Hol § 3-2 første ledd nr. 6 bokstav b («praktisk bistand og opplæring»). Vedtak er riktig. Formålet kunne nevnt opplæring (å mestre gjøremålene selv), men det er en stilforbedring."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-bpa",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Retten til å få tjenestene organisert som BPA er nasjonalt avgrenset i pbrl § 2-1 d (under 67 år, «langvarig og stort behov», 25/32 timer). Unntaket ved 25–32 timer («med mindre kommunen kan dokumentere at slik organisering vil medføre vesentlig økt kostnad») er en rettslig standard med bevisbyrde på kommunen, ikke fritt skjønn. Omfanget av selve assistansen er skjønn i masteren for praktisk bistand. Ingen forskriftshjemmel for kommunen. Den tidligere innvendingen (A2) om at omfanget er skjønn, gjelder den underliggende tjenesten, ikke organiseringsformen; nasjonalt_lik holdes."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Personer under 67 år med langvarig (over 2 år) og stort behov (minst 32, eventuelt 25 timer per uke) for personlig assistanse",
+      "Personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne (avlastning)",
+      "Personer over 67 år som fikk BPA innvilget før de fylte 67"
+     ]
+    },
+    "begrunnelse": "Målgruppen mangler vilkåret «langvarig» (pbrl § 2-1 d første og tredje ledd: «behov ut over 2 år») og utelater at retten «omfatter avlastningstiltak ... for personer med foreldreansvar for hjemmeboende barn under 18 år» og personer over 67 som fikk BPA før de fylte 67. Formål og resultat er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-stottekontakt",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Tildelingskriterier, form (individuell eller gruppe) og omfang av støttekontakt innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
+    },
+    "begrunnelse": "Nivået er riktig: støttekontakt er personlig assistanse etter hol § 3-2 første ledd nr. 6 bokstav b uten forskriftshjemmel for kommunen. Feltet lokalt_skjonn er tomt og dermed klart ufullstendig; forslaget beholder nivået og fyller feltet."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vedtak om støttekontakt; formål og målgruppe er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-avlastning",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Form (institusjon, hjemme, privat avlaster) og omfang av avlastning innenfor «nødvendig pårørendestøtte» (hol § 3-6 første ledd; pbrl § 2-8)"
+    },
+    "begrunnelse": "Nivået er riktig: ingen forskriftshjemmel; kommunen tilbyr «nødvendig pårørendestøtte» (hol § 3-6 første ledd) og avgjør art og omfang. Feltet lokalt_skjonn er tomt; forslaget beholder nivået og fyller feltet."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Personer med særlig tyngende omsorgsarbeid"
+     ]
+    },
+    "begrunnelse": "Terskelen i loven er «særlig tyngende omsorgsarbeid» (hol § 3-6 første ledd; pbrl § 2-8: «De som har særlig tyngende omsorgsarbeid»). Målgruppen «Pårørende med tyngende omsorgsarbeid» senker terskelen. Loven bruker ikke «pårørende» som vilkår; formålet har allerede «særlig tyngende». Vedtak er riktig resultat."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-omsorgsstonad",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel for kommunen i hol § 3-6 eller pbrl § 2-8. Kommunen fastsetter om stønad gis og satsene («nødvendig pårørendestøtte»), så like tilfeller kan få ulikt utfall. Satsen er en ytelse til brukeren, ikke pris, så den hører ikke til lokal_pris. lokalt_skjonn-feltet er reelt, men kunne også nevnt at kommunen avgjør om omsorgsstønad er riktig tiltak."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Personer med særlig tyngende omsorgsarbeid"
+     ]
+    },
+    "begrunnelse": "Som for avlastning: loven krever «særlig tyngende omsorgsarbeid» (hol § 3-6 første ledd nr. 3; pbrl § 2-8). Formål og resultat (vedtak) er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-parorende-veiledning",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Form og omfang av opplæring og veiledning innenfor «nødvendig pårørendestøtte» (hol § 3-6 første ledd nr. 1)"
+    },
+    "begrunnelse": "Nivået er riktig (ingen forskriftshjemmel; skjønn over form og omfang av «nødvendig pårørendestøtte»), og samme mekanisme som avlastning og omsorgsstønad. Feltet lokalt_skjonn er tomt; forslaget fyller det."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Personer med særlig tyngende omsorgsarbeid"
+     ]
+    },
+    "begrunnelse": "Målgruppen «Pårørende» er for vid: plikten gjelder «personer med særlig tyngende omsorgsarbeid» (hol § 3-6 første ledd). Formålet sier «tyngende» og bør ha «særlig tyngende», men det følger av målgruppen. Resultatet er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør også ha pbrl § 2-8 (rett til vedtak om tiltak), slik avlastning og omsorgsstønad har."
+  },
+  {
+   "id": "ho-langtid",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Hol § 3-2 a andre ledd er i kraft: «Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold». Påbud = lokal_forskrift_pakrevd. Tredje ledd i hakeparentes («[Kongen gir forskrift med kriterier ...]») er vedtatt, men ikke satt i kraft; vakten er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet gjengir § 3-2 a første ledd («det eneste tilbudet som kan sikre ... nødvendige og forsvarlige helse- og omsorgstjenester»). Vedtak er riktig (§ 3-2 a fjerde ledd; pbrl § 2-1 e)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Egenandelsforskriften § 3 står i hjemmelen, men lokal_pris er null. Egenandelen er nasjonalt beregnet, men «Kommunen fastsetter oppholdsutgiftene ved den enkelte institusjon» (§ 3 første ledd); vurder lokal_pris. Retten til vedtak for dem som venter hjemme (pbrl § 2-1 e andre ledd) kan nevnes i resultatet."
+  },
+  {
+   "id": "ho-korttid",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Tildelingskriterier, formål og varighet av korttidsopphold innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
+    },
+    "begrunnelse": "Nivået er riktig: § 3-2 a andre ledd gjelder bare langtidsopphold, så det er ingen hjemmel for lokal forskrift om korttidsopphold (merknaden er riktig). Feltet lokalt_skjonn er tomt; forslaget fyller det."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Plass i institusjon (hol § 3-2 første ledd nr. 6 bokstav c) på tidsavgrenset basis; vedtak er riktig. Formålet kunne også nevnt avlastning (egenandelsforskriften § 1 andre ledd bokstav a nevner korttidsopphold som «primært ytes for å avlaste pårørende»), men det er dekket av ho-avlastning."
+   },
+   "bindende_konflikt": null,
+   "annet": "Egenandelsforskriften § 1 i hjemmelen er pris. Egenandelen er «inntil kroner 205 pr. døgn» (§ 4), så kommunen kan velge lavere sats; lokal_pris bør vurderes satt (nå null)."
+  },
+  {
+   "id": "ho-ohd",
+   "niva": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Ingen hjemmel for lokal forskrift (hol § 3-5 fjerde ledd gir Kongen forskriftskompetanse). Men plikten «gjelder kun for de pasienter og brukere som kommunen har mulighet til å utrede, behandle eller yte omsorg til» (hol § 3-5 tredje ledd; forskrift om øyeblikkelig hjelp døgntilbud § 2 første ledd), og tilbudet beskrives i samarbeidsavtalen med helseforetaket (hol § 6-2 første ledd nr. 4). Hvilke pasientgrupper som får ØHD, varierer derfor med kommunens kapasitet og avtale, som ligner «prioritering etter kommunens ressurser» (lokalt_skjonn). Mot dette taler at tilgang avgjøres av lege etter medisinsk vurdering og ikke ved søknad. Nivået står, men bør avklares."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Døgnopphold for pasienter med behov for øyeblikkelig hjelp (§ 3-5 tredje ledd). «I stedet for sykehus» står ikke i lovteksten, men beskriver ordningen. Målgruppen kunne presiseres med forskriften § 2 (somatisk sykdom og psykisk helse/rus, og bare pasienter kommunen kan utrede og behandle)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Tildelingskriterier, innhold og omfang (antall dager) av dagaktivitetstilbudet innenfor «nødvendige» tjenester (hol § 3-1 første ledd)"
+    },
+    "begrunnelse": "Nivået er riktig: hol § 3-2 første ledd nr. 7 («Dagaktivitetstilbud til hjemmeboende personer med demens») gir ingen forskriftshjemmel til kommunen, og tildeling og omfang er skjønn som for de andre tjenestene etter § 3-2. Feltet lokalt_skjonn er tomt; forslaget fyller det."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Plass i dagaktivitetstilbud til hjemmeboende personer med demens stemmer med § 3-2 første ledd nr. 7."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-hjelpemidler",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Utvalg og utlånstid i korttidslageret og vurderingen av «nødvendige hjelpemidler» (forskrift om habilitering, rehabilitering og koordinator § 9)"
+    },
+    "begrunnelse": "Nivået er riktig: ingen forskriftshjemmel for kommunen; forskriften § 9 sier at kommunen «skal sørge for formidling av nødvendige hjelpemidler» og «vurdere hjelpemidler som ett av flere alternative tiltak». Feltet lokalt_skjonn er tomt; forslaget fyller det."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Utlån ved midlertidig behov er dekkende; varige hjelpemidler er Nav (merknaden). Folketrygdloven er ikke kontrollert i korpuset i denne runden."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-rehab",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Innhold, omfang og form (institusjon, hjemmebasert, poliklinisk) av habilitering og rehabilitering innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
+    },
+    "begrunnelse": "Nivået er riktig: hol § 3-2 første ledd nr. 5 gir ingen forskriftshjemmel til kommunen; forskriften om habilitering, rehabilitering og koordinator er statlig. Feltet lokalt_skjonn er tomt; forslaget fyller det."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tilbud om habilitering og rehabilitering er en tjeneste til brukeren. Målgruppen kunne vært «personer med behov for habilitering eller rehabilitering», men er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Innretning, innhold og omfang av psykiske helse- og rustjenester, også lavterskeltilbud, innenfor «nødvendige» tjenester (hol § 3-1 første og andre ledd)"
+    },
+    "begrunnelse": "Nivået er riktig og samme mekanisme som de andre tjenestene etter § 3-1/§ 3-2; ingen forskriftshjemmel. Feltet lokalt_skjonn er tomt; forslaget fyller det."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Målgruppen følger § 3-1 andre ledd («psykisk sykdom, skade eller lidelse, rusmiddelproblem»). Resultatet blander tilbud og vedtak, men er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-ip",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Plikt og rett er nasjonale: hol § 7-1 første ledd («Kommunen skal utarbeide en individuell plan»), pbrl § 2-5 og sotjl § 28 første ledd («har rett til å få utarbeidet individuell plan»). Forskriftskompetansen ligger hos Kongen (§ 7-1 tredje ledd; sotjl § 28 tredje ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Målgruppen følger ordlyden («behov for langvarige og koordinerte tjenester»); individuell plan er resultatet."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-koordinator",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Hol § 7-2 første ledd: «skal kommunen tilby koordinator»; rettighetssiden i pbrl § 2-5 b. Forskriftskompetansen er Kongens (§ 7-2 andre ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Oppnevnt koordinator for personer med behov for langvarige og koordinerte tjenester stemmer med § 7-2."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Hol § 7-2 a første ledd: «skal kommunen oppnevne en barnekoordinator dersom foreldrene ... ønsker dette». Nasjonale vilkår; Kongen gir forskrift (fjerde ledd)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne én koordinator for det samlede tjenestetilbudet.",
+     "malgruppe": [
+      "Familier som har eller venter barn under 18 år med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester"
+     ]
+    },
+    "begrunnelse": "Målgruppen er klart ufullstendig mot § 7-2 a: den gjelder familier som «har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne», som «vil ha behov for langvarige og sammensatte eller koordinerte» tjenester, og «frem til barnet fyller 18 år» (tredje ledd). «Skade» og «venter barn» mangler også i formålet. Resultatet er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-helsestasjon",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Innholdet er fastsatt nasjonalt i forskrift om helsestasjons- og skolehelsetjenesten § 5 («skal inneholde»). Tjenesten er gratis (§ 3 fjerde ledd) og universell, og kommunen har ingen forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet følger forskriften § 1 («fremme psykisk og fysisk helse», «forebygge sykdom og skader»). Avgrensningen til 0–5 år er en modellvalgt deling mot ho-skolehelse; forskriften § 2 bokstav a gjelder 0–20 år (se hjemmelsrunden)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-skolehelse",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Innholdet er nasjonalt fastsatt (forskriften § 5 og § 6, «skal inneholde»); ingen kommunal forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Hol § 3-2 første ledd nr. 1 bokstav a («helsetjeneste i skoler») og b. Målgruppen «elever og ungdom til 20 år» følger forskriften § 2 og § 3 første ledd bokstav b («0–20 år»)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-svangerskap",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel for kommunen. Forskrift om helsestasjons- og skolehelsetjenesten § 3 første ledd bokstav a («svangerskaps- og barselomsorg ved helsestasjon») og § 5 bokstav a fastsetter innholdet nasjonalt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Målgruppen dekker forskriften § 2 bokstav a («gravide, barselkvinner og deres partnere»)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen kan suppleres med forskrift om helsestasjons- og skolehelsetjenesten § 3 første ledd bokstav a og § 5."
+  },
+  {
+   "id": "ho-fastlege",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Retten er nasjonal: pbrl § 2-1 c første ledd («Enhver som er bosatt i en norsk kommune, har rett til å stå på liste»). Forskriftskompetansen er departementets (hol § 3-2 tredje ledd; pbrl § 2-1 c fjerde ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet følger fastlegeforskriften § 1 («personer bosatt i Norge får en fast allmennlege»). «Alle innbyggere» er en akseptabel forenkling av pbrl § 2-1 c (bosatte og asylsøkere som er medlem av folketrygden)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Pbrl § 2-1 c tredje ledd: rettighetene gjelder ikke der fastlegeordningen er suspendert etter hol § 3-2 tredje ledd. Dette bør stå i «betinget». Hjemmelen kan suppleres med pbrl § 2-1 c. Fastlegeforskriften (forskrift-2025-12-02-2405) har ikraft=ukjent i korpuset (ikrafttredelse 2026-01-01)."
+  },
+  {
+   "id": "ho-legevakt",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Akuttmedisinforskriften § 6 er statlig og fastsetter innholdet («må sørge for at minst en lege er tilgjengelig for legevakt hele døgnet»). Kommunen har ingen forskriftshjemmel; legevakt er universell øyeblikkelig hjelp (hol § 3-5 første ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Legevakthjelp til alle som oppholder seg i kommunen er dekkende (akuttmedisinforskriften § 6: «sikrer befolkningens behov for øyeblikkelig hjelp»)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-vaksine",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Smittevernloven § 3-8 første ledd: «Departementet skal fastlegge et nasjonalt program ... Kommunen skal tilby befolkningen dette programmet.» Innholdet er fastsatt i forskriften § 3–§ 5 og av FHI. Kommunen har ingen forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Barn i førskole- og grunnskolealder (barnevaksinasjonsprogrammet)",
+      "Gravide (kikhostevaksine)",
+      "Personer som er 65 år eller eldre",
+      "Risikogrupper definert av Folkehelseinstituttet"
+     ]
+    },
+    "begrunnelse": "Målgruppen «Barn, unge og risikogrupper» utelater to grupper programmet uttrykkelig omfatter: gravide (forskriften § 3 første ledd bokstav a og § 4a) og alle som er 65 år eller eldre, uavhengig av risiko (§ 5 andre ledd: «personer som har fylt eller fyller 65 år» og pneumokokk «fra det kalenderåret de fyller 65 år»). Formål og resultat er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": "lokal_pris er null, men forskriften § 5 fjerde og femte ledd sier at «Kommunen kan ta betalt for vaksinasjon mot influensa» og kreve egenbetaling for covid-19 og pneumokokk («inntil 25 pst.»). Barnevaksiner er gratis (§ 4 andre ledd). Vurder lokal_pris for voksenvaksinasjon."
+  },
+  {
+   "id": "ho-tuberkulose",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Plikten og gjennomføringen er fastsatt nasjonalt (tuberkuloseforskriften § 3-1, § 3-2); landlisten fastsettes av Helsedirektoratet (§ 3-1 andre ledd). Kommunen har ingen forskriftshjemmel; programmet er internkontroll (§ 4-1)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Personer med plikt til tuberkuloseundersøkelse etter tuberkuloseforskriften § 3-1: personer fra land med høy forekomst som skal oppholde seg mer enn tre måneder, flyktninger og asylsøkere, personer som skal arbeide i helse-, omsorgs- eller barnerettede stillinger etter opphold i høyforekomstland, og andre med medisinsk mistanke om smitterisiko"
+     ]
+    },
+    "begrunnelse": "Eksemplet «innvandrere» er misvisende: plikten etter § 3-1 bokstav a gjelder «Personer fra land med høy forekomst av tuberkulose», «samt flyktninger og asylsøkere», ikke innvandrere generelt. Bokstav b (yrkesgrupper) og c (medisinsk mistanke) mangler. Formål (§ 1-1) og resultat (gratis undersøkelse og oppfølging, § 4-9 første ledd) er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-innsatte",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Hol § 3-9: «I de kommunene hvor det ligger fengsler i kriminalomsorgen skal kommunen ha tilbud om helse- og omsorgstjenester for de innsatte.» Ingen forskriftshjemmel for kommunen. Nasjonalt_lik er godtakbart fordi masteren gjelder plikten til å ha tilbudet; de enkelte tjenestene til den innsatte følger de vanlige masterne (og har der lokalt skjønn)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Helse- og omsorgstjenester til innsatte i fengsel er dekkende. «Likeverdige» står ikke i § 3-9, men uttrykker at innsatte har samme rettigheter som andre."
+   },
+   "bindende_konflikt": null,
+   "annet": "Feltet betinget er null, men plikten gjelder bare kommuner «hvor det ligger fengsler i kriminalomsorgen» (§ 3-9). Det bør stå i betinget, ikke bare i merknaden."
+  },
+  {
+   "id": "ho-omsorgsbolig",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen vurderer om søkeren er vanskeligstilt og hvilken bistand som skal gis, også tildeling av omsorgsbolig etter egne kriterier (boligsosialloven § 6 andre og fjerde ledd)"
+    },
+    "begrunnelse": "Nivået lokalt_skjonn er riktig: boligsosialloven § 6 andre ledd: «Kommunen vurderer hvilken bistand som skal gis», og loven gir ingen forskriftshjemmel til kommunen (bare departementet, § 8 og § 9). Men feltet nevner «husleie», som er pris og ikke skal stå som skjønn. Forslaget fjerner husleie og knytter skjønnet til § 6."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Vanskeligstilte på boligmarkedet som trenger bolig med særlig tilpasning og hjelpe- og vernetiltak på grunn av alder, funksjonsnedsettelse eller andre årsaker"
+     ]
+    },
+    "begrunnelse": "Plikten etter boligsosialloven § 6 fjerde ledd gjelder bistand til å skaffe «boliger med særlig tilpasning og med hjelpe- og vernetiltak for dem som trenger det på grunn av alder, funksjonsnedsettelser eller av andre årsaker», og retten forutsetter at personen er vanskeligstilt (§ 4: «ikke kan ivareta sine interesser på boligmarkedet»). «Personer med omsorgsbehov» er både for vid og for snever. Resultatet (vedtak etter § 7 og leiekontrakt) er godtakbart."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør presiseres til boligsosialloven § 6 fjerde ledd og § 7. Husleie hører i lokal_pris-fasetten om den skal registreres."
+  },
+  {
+   "id": "sos-okonomisk",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Sotjl § 18 første ledd gir rett («har krav på økonomisk stønad»), men stønadsnivået fastsettes av kommunen; staten gir bare «veiledende retningslinjer om stønadsnivået» (fjerde ledd). Kommunen har ingen forskriftshjemmel. Like tilfeller kan derfor få ulik stønad i ulike kommuner: lokalt_skjonn, og feltet er reelt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Målgruppen er en godtakbar forenkling av § 18 første ledd («ikke kan sørge for sitt livsopphold gjennom arbeid eller ved å gjøre gjeldende økonomiske rettigheter»). Formålet kunne nevnt at stønaden «bør ta sikte på å gjøre vedkommende selvhjulpen» (andre ledd); stilforbedring."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "sos-sarlige",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Sotjl § 19: «Kommunen kan i særlige tilfeller ... yte økonomisk hjelp»; et rent kan-vedtak med fritt skjønn og uten forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet gjengir § 19 («overvinne eller tilpasse seg en vanskelig livssituasjon»)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "sos-midlertidig-bolig",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Type, standard og varighet av det midlertidige botilbudet"
+    },
+    "begrunnelse": "Nivået kan stå: sotjl § 27 gir en rett («forpliktet til å finne midlertidig botilbud for dem som ikke klarer det selv») uten forskriftshjemmel for kommunen, og kommunen bestemmer type, standard og varighet over minstekravet. Usikkert om dette bør være nasjonalt_lik, siden vilkåret er nasjonalt. Feltet lokalt_skjonn er tomt; forslaget fyller det."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Personer som ikke klarer å skaffe seg midlertidig botilbud selv"
+     ]
+    },
+    "begrunnelse": "Vilkåret i § 27 er at personen ikke «klarer det selv», ikke at personen er bostedsløs. «Bostedsløse» tar med bostedsløse som klarer seg selv og utelater andre som akutt trenger et botilbud."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "sos-kvp",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vilkår (sotjl § 29), innhold (§ 30), frist (§ 31: «senest innen seks måneder») og stønad (§ 35 andre ledd: «2,041 ganger folketrygdens grunnbeløp») er nasjonale. Forskriftskompetansen er departementets."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Personer mellom 18 og 67 år med vesentlig nedsatt arbeids- og inntektsevne og ingen eller svært begrensede ytelser til livsopphold etter folketrygdloven eller arbeidsmarkedsloven"
+     ]
+    },
+    "begrunnelse": "Målgruppen mangler vilkåret «ingen eller svært begrensede ytelser til livsopphold» i § 29 første ledd, og loven sier «arbeids- og inntektsevne», ikke bare arbeidsevne. Formål og resultat er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "sos-radgivning",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Sotjl § 17: «Kommunen skal gi opplysning, råd og veiledning»; ingen forskriftshjemmel for kommunen. Kommunens organisering gjør det ikke til lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet gjengir § 17 («løse eller forebygge sosiale problemer»). Gjeldsrådgivning står ikke i ordlyden, men er innenfor."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "krisesenter",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Krisesenterlova § 2 andre ledd fastsetter minimumsinnholdet nasjonalt (gratis, heilårs, heildøgns butilbod, dagtilbod, telefon, oppfølging). Forskriftskompetansen er departementets (§ 2 sjuande ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og målgruppe følger § 1 og § 2 første ledd («utsette for vald eller truslar om vald i nære relasjonar»). Målgruppen kunne også nevnt trusler om vold; stilforbedring."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-tvang-utviklingshemming",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vilkårene (hol § 9-5) og saksbehandlingen (§ 9-7) er nasjonale, og vedtak kan ikke iverksettes «før det er godkjent av statsforvalteren» (§ 9-7 fjerde ledd). Forskriftskompetansen er Kongens (§ 9-14)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet gjengir § 9-1 («hindre ... vesentlig skade og forebygge og begrense bruk av tvang og makt»). Målgruppen samsvarer med § 9-2 («personer med psykisk utviklingshemning»). Nødtiltak etter § 9-5 tredje ledd bokstav a er en beslutning, ikke et vedtak, men resultatet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "ho-helsehjelp-uten-samtykke",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vilkårene i pbrl § 4A-3 og vedtakskompetansen i § 4A-5 er nasjonale; ingen forskriftshjemmel for kommunen."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi nødvendig helsehjelp for å hindre vesentlig helseskade når pasienten mangler beslutningskompetanse og motsetter seg helsehjelpen.",
+     "malgruppe": [
+      "Pasienter over 16 år som mangler beslutningskompetanse og motsetter seg helsehjelpen (ikke undersøkelse og behandling av psykisk lidelse)"
+     ]
+    },
+    "begrunnelse": "Loven bruker nå «beslutningskompetanse», ikke «samtykkekompetanse» (pbrl § 4A-2 første ledd: «pasienter over 16 år som mangler beslutningskompetanse»). Målgruppen «Pasienter» er for vid: kapitlet gjelder bare pasienter over 16 år uten beslutningskompetanse som motsetter seg, og psykisk lidelse er unntatt (§ 4A-2 andre ledd). Resultatet (vedtak, § 4A-5) er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": "Tittelen bør også endres fra «samtykkekompetanse» til «beslutningskompetanse»."
+  },
+  {
+   "id": "ho-utlendingsinternat",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Hol § 3-9 a: «I de kommunene hvor det ligger utlendingsinternat skal kommunen ha tilbud om helse- og omsorgstjenester for de internerte.» Ingen forskriftshjemmel; behandles som ho-innsatte."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tjenester på internatet til internerte stemmer med § 3-9 a."
+   },
+   "bindende_konflikt": null,
+   "annet": "Som ho-innsatte: geografiavgrensningen bør stå i feltet betinget."
+  }
+ ]
+}

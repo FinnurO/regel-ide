@@ -541,7 +541,7 @@
           "tekst": "Rettingen bør også gjøres i skrapingen (domenet til riktig kommune), eller kildepostene med feil organisasjonsnummer bør merkes som utgått."
         }
       ],
-      "avgjort": "Kjør domenerettingen igjen etter en ny import (den er idempotent). Rettingen i skrapingen er en egen sak."
+      "avgjort": "[ENDRET 2026-12-24] Rettet i koblingen: for kommuner med samme navn i Enhetsregisteret avgjør domenet (hjemmesiden i Seed/brreg-kommuner.json) hvem skjemaet tilhører (KommuneNavnebrodre, EksternTjenestelisteHandlingSeed punkt (i)). En ny kobling hopper over Nordlands kildeposter for skjema.heroy.kommune.no, fordi Møre og Romsdal har samme url som egen kildepost, og gjelder også Våler. Domenerettingen er fortsatt idempotent. Rettingen i skrapeskriptet er en egen sak."
     },
     {
       "id": "k5-09-ansvar-varierer",

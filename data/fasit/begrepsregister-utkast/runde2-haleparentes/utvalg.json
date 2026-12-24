@@ -1,0 +1,2048 @@
+{
+ "fro": 2413,
+ "trukket": "2026-12-24",
+ "populasjon": 127,
+ "rader": [
+  {
+   "nr": "P-01",
+   "begrep_id": "f3edc1d4-1a3b-4653-804d-f2887bca5149",
+   "term": "minste strømningsrate",
+   "term_for": "minste strømningsrate (Q1)",
+   "fjernet": [
+    "Q1"
+   ],
+   "lagret_definisjon": "den laveste strømningsraten der vannmåleren gir angivelser som oppfyller kravene med hensyn til maksimal tillatte målefeil",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2007/12/21/1745/nor/§23/ledd-1/punkt-1",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om krav til vannmålere",
+   "eli": "https://lovdata.no/eli/forskrift/2007/12/21/1745/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "minste strømningsrate (Q1): den laveste strømningsraten der vannmåleren gir angivelser som oppfyller kravene med hensyn til maksimal tillatte målefeil",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I dette avsnittet menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "minste strømningsrate",
+     "start": 0,
+     "slutt": 21
+    }
+   ],
+   "tagger": 3
+  },
+  {
+   "nr": "P-02",
+   "begrep_id": "6c7dac30-8ef4-49cc-823f-f14fe56945de",
+   "term": "SAIDIK",
+   "term_for": "SAIDIK (System average interruption duration index)",
+   "fjernet": [
+    "System average interruption duration index"
+   ],
+   "lagret_definisjon": "Sum varighet av kortvarige avbrudd over året dividert på antall sluttbrukere siste dag i året.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor/§1-4/ledd-1/punkt-30",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Forskrift om leveringskvalitet i kraftsystemet",
+   "eli": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "nodetekst": "SAIDIK (System average interruption duration index): Sum varighet av kortvarige avbrudd over året dividert på antall sluttbrukere siste dag i året.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "SAIDIK",
+     "start": 0,
+     "slutt": 6
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-03",
+   "begrep_id": "967d957a-c2b8-428b-b14e-7d7e60801eb0",
+   "term": "folketrygdens grunnbeløp",
+   "term_for": "folketrygdens grunnbeløp (G)",
+   "fjernet": [
+    "G"
+   ],
+   "lagret_definisjon": "Grunnbeløpet benyttes ved fastsettelse av pensjonspoeng og beregning av pensjoner fra folketrygden. Grunnbeløpet justeres hvert år.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2014/06/30/925/nor/§3/ledd-1/punkt-6",
+   "eier": "Landbruks- og matdepartementet",
+   "rettskilde": "Forskrift om overtredelsesgebyr etter dyrevelferdsloven",
+   "eli": "https://lovdata.no/eli/forskrift/2014/06/30/925/nor",
+   "ansvarlig_departement": [
+    "Landbruks- og matdepartementet"
+   ],
+   "nodetekst": "folketrygdens grunnbeløp (G): Grunnbeløpet benyttes ved fastsettelse av pensjonspoeng og beregning av pensjoner fra folketrygden. Grunnbeløpet justeres hvert år.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "folketrygdens grunnbeløp",
+     "start": 0,
+     "slutt": 24
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-04",
+   "begrep_id": "ee9343d1-9104-4bb3-8a02-6b1e809a91df",
+   "term": "terminalnummer",
+   "term_for": "terminalnummer (Network Terminal Number, NTN)",
+   "fjernet": [
+    "Network Terminal Number, NTN"
+   ],
+   "lagret_definisjon": "identifikasjon av en terminal innenfor et bestemt datanett, maksimalt 10 siffer, i henhold til ITU-T rekommandasjon X.121",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor/§3/ledd-1/punkt-14",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "rettskilde": "Forskrift om nummerressurser for elektroniske kommunikasjonsnett og -tjenester (nummerforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor",
+   "ansvarlig_departement": [
+    "Digitaliserings- og forvaltningsdepartementet"
+   ],
+   "nodetekst": "terminalnummer (Network Terminal Number, NTN): identifikasjon av en terminal innenfor et bestemt datanett, maksimalt 10 siffer, i henhold til ITU-T rekommandasjon X.121",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner og forkortelser",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "terminalnummer",
+     "start": 0,
+     "slutt": 14
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-05",
+   "begrep_id": "96955232-42cd-4366-95d9-82f7b467988a",
+   "term": "tiltrodd pseudonymforvalter",
+   "term_for": "tiltrodd pseudonymforvalter (TPF)",
+   "fjernet": [
+    "TPF"
+   ],
+   "lagret_definisjon": "en uavhengig instans som tildeler og forvalter av pseudonymer på oppdrag fra den dataansvarlige.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2006/02/17/204/nor/§1-2/ledd-1/punkt-5",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om pseudonymt register for individbasert helse- og omsorgsstatistikk",
+   "eli": "https://lovdata.no/eli/forskrift/2006/02/17/204/nor",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "nodetekst": "tiltrodd pseudonymforvalter (TPF): en uavhengig instans som tildeler og forvalter av pseudonymer på oppdrag fra den dataansvarlige.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "tiltrodd pseudonymforvalter",
+     "start": 0,
+     "slutt": 27
+    }
+   ],
+   "tagger": 2
+  },
+  {
+   "nr": "P-06",
+   "begrep_id": "c220c969-149b-4a71-88bf-b13990bfa89d",
+   "term": "radians",
+   "term_for": "radians (L)",
+   "fjernet": [
+    "L"
+   ],
+   "lagret_definisjon": "strålingseffekt pr. romvinkelenhet pr. arealenhet, uttrykt i watt pr. kvadratmeter pr. steradian (Wm-2 sr-1 ),",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2005/01/01/8/nor/§16-2/ledd-1/punkt-8",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om arbeidsmiljø, sikkerhet og helse for de som har sitt arbeid om bord på skip",
+   "eli": "https://lovdata.no/eli/forskrift/2005/01/01/8/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "radians (L): strålingseffekt pr. romvinkelenhet pr. arealenhet, uttrykt i watt pr. kvadratmeter pr. steradian (Wm-2 sr-1 ),",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I dette kapittelet betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "radians",
+     "start": 0,
+     "slutt": 7
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-07",
+   "begrep_id": "abdf4999-d541-471f-9f77-a7d3786ab81e",
+   "term": "sjøsikkerhetskonvensjonen",
+   "term_for": "sjøsikkerhetskonvensjonen (SOLAS)",
+   "fjernet": [
+    "SOLAS"
+   ],
+   "lagret_definisjon": "Den internasjonale konvensjon av 1974 om sikkerhet for menneskeliv til sjøs, med senere endringer.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/1977/02/15/2/nor/§2/ledd-1/punkt-13",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om passasjerskip i spesiell fart",
+   "eli": "https://lovdata.no/eli/forskrift/1977/02/15/2/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Sjøsikkerhetskonvensjonen (SOLAS): Den internasjonale konvensjon av 1974 om sikkerhet for menneskeliv til sjøs, med senere endringer.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Sjøsikkerhetskonvensjonen",
+     "start": 0,
+     "slutt": 25
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-08",
+   "begrep_id": "2e341309-d806-41fd-afd7-3045d56a16fb",
+   "term": "praksisinstruktør",
+   "term_for": "praksisinstruktør (OJTI) (on-the-job training instructor)",
+   "fjernet": [
+    "OJTI",
+    "on-the-job training instructor"
+   ],
+   "lagret_definisjon": "Lufttrafikktjenestepersonell som har gyldig autorisasjon til å utøve praktisk opplæring i flygeinformasjonstjeneste.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2003/10/25/1302/nor/§3/ledd-1/punkt-10",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om utdanningsorganisasjoner for flygeinformasjonstjenestepersonell",
+   "eli": "https://lovdata.no/eli/forskrift/2003/10/25/1302/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "Praksisinstruktør (OJTI) (on-the-job training instructor): Lufttrafikktjenestepersonell som har gyldig autorisasjon til å utøve praktisk opplæring i flygeinformasjonstjeneste.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Praksisinstruktør",
+     "start": 0,
+     "slutt": 17
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-09",
+   "begrep_id": "719033f1-4004-4697-be36-2b01515d8c53",
+   "term": "CAIFIL",
+   "term_for": "CAIFIL (Customer average interruption frequency index)",
+   "fjernet": [
+    "Customer average interruption frequency index"
+   ],
+   "lagret_definisjon": "Sum antall langvarige avbrudd over året dividert på antall sluttbrukere som har opplevd langvarige avbrudd innenfor året.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor/§1-4/ledd-1/punkt-6",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Forskrift om leveringskvalitet i kraftsystemet",
+   "eli": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "nodetekst": "CAIFIL (Customer average interruption frequency index): Sum antall langvarige avbrudd over året dividert på antall sluttbrukere som har opplevd langvarige avbrudd innenfor året.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "CAIFIL",
+     "start": 0,
+     "slutt": 6
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-10",
+   "begrep_id": "041701b3-9980-4f83-89e0-4aff2c9b2de5",
+   "term": "særskilt overføringsenhet",
+   "term_for": "særskilt overføringsenhet («Spesific Transmission Module» – STM-enhet)",
+   "fjernet": [
+    "«Spesific Transmission Module» – STM-enhet"
+   ],
+   "lagret_definisjon": "en enhet som er plassert i toget som oversetter informasjon fra nasjonale systemer i jernbaneinfrastrukturen (klasse B-systemer) til ETCS-informasjon. STM-enheten regnes som en del av signalanlegget,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2011/04/11/388/nor/§1-3/ledd-1/punkt-14",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om nasjonale tekniske krav m.m. for jernbaneinfrastruktur på det nasjonale jernbanenettet (jernbaneinfrastrukturforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2011/04/11/388/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "særskilt overføringsenhet («Spesific Transmission Module» – STM-enhet): en enhet som er plassert i toget som oversetter informasjon fra nasjonale systemer i jernbaneinfrastrukturen (klasse B-systemer) til ETCS-informasjon. STM-enheten regnes som en del av signalanlegget,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften her forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "særskilt overføringsenhet",
+     "start": 0,
+     "slutt": 25
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-11",
+   "begrep_id": "37ff220c-2be4-4c6a-bc30-941dc50a6b2b",
+   "term": "IMO",
+   "term_for": "IMO (International Maritime Organization)",
+   "fjernet": [
+    "International Maritime Organization"
+   ],
+   "lagret_definisjon": "Den internasjonale skipsfartsorganisasjon.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2002/06/27/754/nor/§2/ledd-1/punkt-2",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om skips navn, kjenningssignal, merking og hjemsted mv.",
+   "eli": "https://lovdata.no/eli/forskrift/2002/06/27/754/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "IMO (International Maritime Organization): Den internasjonale skipsfartsorganisasjon.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "IMO",
+     "start": 0,
+     "slutt": 3
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-12",
+   "begrep_id": "6de21537-ee04-497a-ae57-3e8dccbf0595",
+   "term": "permanent strømningsrate",
+   "term_for": "permanent strømningsrate (Q3)",
+   "fjernet": [
+    "Q3"
+   ],
+   "lagret_definisjon": "den høyeste strømningsraten der vannmåleren fungerer tilfredsstillende ved normale bruksforhold, dvs. under jevne eller tilbakevendende strømningsforhold",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2007/12/21/1745/nor/§23/ledd-1/punkt-3",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om krav til vannmålere",
+   "eli": "https://lovdata.no/eli/forskrift/2007/12/21/1745/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "permanent strømningsrate (Q3): den høyeste strømningsraten der vannmåleren fungerer tilfredsstillende ved normale bruksforhold, dvs. under jevne eller tilbakevendende strømningsforhold",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I dette avsnittet menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "permanent strømningsrate",
+     "start": 0,
+     "slutt": 24
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-13",
+   "begrep_id": "26336269-3785-4f72-87b8-59023029a7f9",
+   "term": "nivå",
+   "term_for": "nivå (eksponering)",
+   "fjernet": [
+    "eksponering"
+   ],
+   "lagret_definisjon": "den kombinasjonen av irradians, strålingseksponering og radians som en arbeidstaker eksponeres for. ().",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2005/01/01/8/nor/§16-2/ledd-1/punkt-7",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om arbeidsmiljø, sikkerhet og helse for de som har sitt arbeid om bord på skip",
+   "eli": "https://lovdata.no/eli/forskrift/2005/01/01/8/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "nivå (eksponering): den kombinasjonen av irradians, strålingseksponering og radians som en arbeidstaker eksponeres for. ().",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I dette kapittelet betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "nivå",
+     "start": 0,
+     "slutt": 4
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-14",
+   "begrep_id": "81db4d35-cafe-47d3-ae0e-02df1921a5d4",
+   "term": "internasjonalt sikkerhets- og terrorberedskapssertifikat",
+   "term_for": "internasjonalt sikkerhets- og terrorberedskapssertifikat (International ship security certificate, ISSC)",
+   "fjernet": [
+    "International ship security certificate, ISSC"
+   ],
+   "lagret_definisjon": "Internasjonalt sikkerhets- og terrorberedskapssertifikat som viser at fartøyet oppfyller kravene i ISPS-koden.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor/§2/ledd-1/punkt-12",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Internasjonalt sikkerhets- og terrorberedskapssertifikat (International ship security certificate, ISSC): Internasjonalt sikkerhets- og terrorberedskapssertifikat som viser at fartøyet oppfyller kravene i ISPS-koden.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Internasjonalt sikkerhets- og terrorberedskapssertifikat",
+     "start": 0,
+     "slutt": 56
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-15",
+   "begrep_id": "4475bc5e-4a84-4fe0-81b4-300bebfdff6b",
+   "term": "SAIFIL",
+   "term_for": "SAIFIL (System average interruption frequency index)",
+   "fjernet": [
+    "System average interruption frequency index"
+   ],
+   "lagret_definisjon": "Sum antall langvarige avbrudd over året dividert på antall sluttbrukere siste dag i året.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor/§1-4/ledd-1/punkt-33",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Forskrift om leveringskvalitet i kraftsystemet",
+   "eli": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "nodetekst": "SAIFIL (System average interruption frequency index): Sum antall langvarige avbrudd over året dividert på antall sluttbrukere siste dag i året.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "SAIFIL",
+     "start": 0,
+     "slutt": 6
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-16",
+   "begrep_id": "1ac2c21f-d7ef-4909-bf86-667859b7a53d",
+   "term": "sjøsikkerhetskonvensjonen",
+   "term_for": "sjøsikkerhetskonvensjonen (SOLAS)",
+   "fjernet": [
+    "SOLAS"
+   ],
+   "lagret_definisjon": "Den internasjonale konvensjon om sikkerhet for menneskeliv til sjøs, 1974, med senere endringer,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2003/08/29/1114/nor/§3/ledd-1/punkt-13",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikker lasting og lossing av bulkskip",
+   "eli": "https://lovdata.no/eli/forskrift/2003/08/29/1114/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Sjøsikkerhetskonvensjonen (SOLAS): Den internasjonale konvensjon om sikkerhet for menneskeliv til sjøs, 1974, med senere endringer,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Sjøsikkerhetskonvensjonen",
+     "start": 0,
+     "slutt": 25
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-17",
+   "begrep_id": "983e9283-d63d-4cae-95a3-42c224c464cd",
+   "term": "havneterminalens sikkerhets- og terrorberedskapsplan",
+   "term_for": "havneterminalens sikkerhets- og terrorberedskapsplan (Port facility security Plan, PFSP)",
+   "fjernet": [
+    "Port facility security Plan, PFSP"
+   ],
+   "lagret_definisjon": "Plan utviklet for å sikre bruk av relevante sikkerhets- og terrorberedskapstiltak til beskyttelse av havneterminalen, fartøy, last, personer og forsyninger til fartøy.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor/§2/ledd-1/punkt-10",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Havneterminalens sikkerhets- og terrorberedskapsplan (Port facility security Plan, PFSP): Plan utviklet for å sikre bruk av relevante sikkerhets- og terrorberedskapstiltak til beskyttelse av havneterminalen, fartøy, last, personer og forsyninger til fartøy.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Havneterminalens sikkerhets- og terrorberedskapsplan",
+     "start": 0,
+     "slutt": 52
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-18",
+   "begrep_id": "685a77ed-7fea-4950-a473-9e062d525729",
+   "term": "folketrygdens grunnbeløp",
+   "term_for": "folketrygdens grunnbeløp (G)",
+   "fjernet": [
+    "G"
+   ],
+   "lagret_definisjon": "det til enhver tid gjeldende grunnbeløpet i folketrygden.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2000/11/24/81/nor/§1-2/ledd-1/punkt-2",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Lov om innskuddspensjon i arbeidsforhold (innskuddspensjonsloven)",
+   "eli": "https://lovdata.no/eli/lov/2000/11/24/81/nor",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "nodetekst": "Folketrygdens grunnbeløp (G): det til enhver tid gjeldende grunnbeløpet i folketrygden.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I loven betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Folketrygdens grunnbeløp",
+     "start": 0,
+     "slutt": 24
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-19",
+   "begrep_id": "52c297c7-8c4c-45d2-a859-79b0184ed94e",
+   "term": "opning av kassaskuff",
+   "term_for": "opning av kassaskuff (nullinnslag)",
+   "fjernet": [
+    "nullinnslag"
+   ],
+   "lagret_definisjon": "integrert kassaskuff opnast utan at det har skjedd nokon registrering av kontantsal eller tilbakebetaling,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2015/12/18/1616/nor/§1-2/ledd-1/punkt-3",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Forskrift om krav til kassasystem (kassasystemforskrifta)",
+   "eli": "https://lovdata.no/eli/forskrift/2015/12/18/1616/nor",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "nodetekst": "opning av kassaskuff (nullinnslag): integrert kassaskuff opnast utan at det har skjedd nokon registrering av kontantsal eller tilbakebetaling,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrifta tyder"
+   },
+   "paragraf": {
+    "overskrift": "Definisjonar",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "opning av kassaskuff",
+     "start": 0,
+     "slutt": 20
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-20",
+   "begrep_id": "c1124add-7c2b-4edc-8e5b-1329c0d8cf60",
+   "term": "det indre markeds informasjonssystem",
+   "term_for": "det indre markeds informasjonssystem (IMI)",
+   "fjernet": [
+    "IMI"
+   ],
+   "lagret_definisjon": "EUs database til informasjonsutveksling mellom ansvarlige myndigheter i EØS-statene.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2017/06/16/69/nor/§3/ledd-1/punkt-13",
+   "eier": "Kunnskapsdepartementet",
+   "rettskilde": "Lov om godkjenning av yrkeskvalifikasjoner (yrkeskvalifikasjonsloven)",
+   "eli": "https://lovdata.no/eli/lov/2017/06/16/69/nor",
+   "ansvarlig_departement": [
+    "Kunnskapsdepartementet"
+   ],
+   "nodetekst": "Det indre markeds informasjonssystem (IMI): EUs database til informasjonsutveksling mellom ansvarlige myndigheter i EØS-statene.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven betyr"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Det indre markeds informasjonssystem",
+     "start": 0,
+     "slutt": 36
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-21",
+   "begrep_id": "807a95d7-7377-4fc4-af09-eaf676fb06c4",
+   "term": "sårbarhetsvurdering",
+   "term_for": "sårbarhetsvurdering (Ship security assessment, SSA)",
+   "fjernet": [
+    "Ship security assessment, SSA"
+   ],
+   "lagret_definisjon": "Vurdering med hensyn til sårbarhet for terroranslag mot fartøy.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor/§2/ledd-1/punkt-25",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Sårbarhetsvurdering (Ship security assessment, SSA): Vurdering med hensyn til sårbarhet for terroranslag mot fartøy.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Sårbarhetsvurdering",
+     "start": 0,
+     "slutt": 19
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-22",
+   "begrep_id": "bd4f8124-161a-4b9e-989f-61b6ee74ce90",
+   "term": "SAIDIL",
+   "term_for": "SAIDIL (System average interruption duration index)",
+   "fjernet": [
+    "System average interruption duration index"
+   ],
+   "lagret_definisjon": "Sum varighet av langvarige avbrudd over året dividert på antall sluttbrukere siste dag i året.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor/§1-4/ledd-1/punkt-31",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Forskrift om leveringskvalitet i kraftsystemet",
+   "eli": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "nodetekst": "SAIDIL (System average interruption duration index): Sum varighet av langvarige avbrudd over året dividert på antall sluttbrukere siste dag i året.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "SAIDIL",
+     "start": 0,
+     "slutt": 6
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-23",
+   "begrep_id": "4066a92a-e50e-4bb0-bc26-597f200866d8",
+   "term": "flyplassoperatør",
+   "term_for": "flyplassoperatør (arerodrome operator)",
+   "fjernet": [
+    "arerodrome operator"
+   ],
+   "lagret_definisjon": "Den virksomhet eller person som innehar flyplassens godkjenning.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/04/27/670/nor/§3/ledd-1/punkt-4",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om plasstjeneste (BSL E 4-2)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/04/27/670/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "Flyplassoperatør (arerodrome operator): Den virksomhet eller person som innehar flyplassens godkjenning.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Flyplassoperatør",
+     "start": 0,
+     "slutt": 16
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-24",
+   "begrep_id": "6ee940ab-a713-4566-8c8a-5c91c0f20db9",
+   "term": "utpekte representanter",
+   "term_for": "utpekte representanter (underagenter)",
+   "fjernet": [
+    "underagenter"
+   ],
+   "lagret_definisjon": "fysisk eller juridisk person som driver låneformidlingsvirksomhet, og som handler på vegne av bare ett låneformidlingsforetak og på dennes fulle og hele ansvar.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2022/12/16/91/nor/§1-2/ledd-1/punkt-5",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Lov om låneformidling (låneformidlingsloven)",
+   "eli": "https://lovdata.no/eli/lov/2022/12/16/91/nor",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "nodetekst": "utpekte representanter (underagenter): fysisk eller juridisk person som driver låneformidlingsvirksomhet, og som handler på vegne av bare ett låneformidlingsforetak og på dennes fulle og hele ansvar.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven betyr"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "utpekte representanter",
+     "start": 0,
+     "slutt": 22
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-25",
+   "begrep_id": "545bd317-8742-406d-a73b-877c5ace4a1c",
+   "term": "flyktig organisk forbindelse",
+   "term_for": "flyktig organisk forbindelse (VOC)",
+   "fjernet": [
+    "VOC"
+   ],
+   "lagret_definisjon": "flyktig organisk forbindelse med et kokepunkt som er mindre eller lik 250 °C målt ved normaltrykk på 101,3 kPa.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/06/01/922/nor/§2-24/ledd-2/punkt-1",
+   "eier": "Klima- og miljødepartementet",
+   "rettskilde": "Forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (produktforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/06/01/922/nor",
+   "ansvarlig_departement": [
+    "Klima- og miljødepartementet"
+   ],
+   "nodetekst": "Flyktig organisk forbindelse (VOC): flyktig organisk forbindelse med et kokepunkt som er mindre eller lik 250 °C målt ved normaltrykk på 101,3 kPa.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I § 2-24 til § 2-26 og i vedlegg VII menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Flyktige organiske forbindelser (VOC) i maling- og lakkeringsprodukter – virkeområde og definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Flyktig organisk forbindelse",
+     "start": 0,
+     "slutt": 28
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-26",
+   "begrep_id": "faab7bf2-4b2d-438f-9820-22bf0a11940f",
+   "term": "CTAIDIK",
+   "term_for": "CTAIDIK (Customer total average interruption duration index)",
+   "fjernet": [
+    "Customer total average interruption duration index"
+   ],
+   "lagret_definisjon": "Sum varighet av kortvarige avbrudd over året dividert på antall sluttbrukere som har opplevd kortvarige avbrudd innenfor året.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor/§1-4/ledd-1/punkt-7",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Forskrift om leveringskvalitet i kraftsystemet",
+   "eli": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "nodetekst": "CTAIDIK (Customer total average interruption duration index): Sum varighet av kortvarige avbrudd over året dividert på antall sluttbrukere som har opplevd kortvarige avbrudd innenfor året.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "CTAIDIK",
+     "start": 0,
+     "slutt": 7
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-27",
+   "begrep_id": "34d0636a-32c1-4f52-8712-13065efdb7a3",
+   "term": "BVLOS",
+   "term_for": "BVLOS (Beyond visual Line Of Sight)",
+   "fjernet": [
+    "Beyond visual Line Of Sight"
+   ],
+   "lagret_definisjon": "En type operasjon som ikke utføres innenfor synsvidde (VLOS).",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2026/01/15/48/nor/§3/ledd-1/punkt-5",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om sivil statsluftfart med ubemannet luftfartøy mv.",
+   "eli": "https://lovdata.no/eli/forskrift/2026/01/15/48/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "BVLOS (Beyond visual Line Of Sight): En type operasjon som ikke utføres innenfor synsvidde (VLOS).",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "BVLOS",
+     "start": 0,
+     "slutt": 5
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-28",
+   "begrep_id": "71806244-26b3-4665-a1d1-173f97084537",
+   "term": "genmodifisert organisme",
+   "term_for": "genmodifisert organisme (GMO)",
+   "fjernet": [
+    "GMO"
+   ],
+   "lagret_definisjon": "en organisme, unntatt mennesker, der genmaterialet er endret på en måte som ikke forekommer ved naturlig formering eller naturlig rekombinasjon",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/1993/04/02/38/nor/§4/ledd-1/punkt-3",
+   "eier": "Klima- og miljødepartementet",
+   "rettskilde": "Lov om framstilling og bruk av genmodifiserte organismer m.m. (genteknologiloven)",
+   "eli": "https://lovdata.no/eli/lov/1993/04/02/38/nor",
+   "ansvarlig_departement": [
+    "Klima- og miljødepartementet"
+   ],
+   "nodetekst": "genmodifisert organisme (GMO): en organisme, unntatt mennesker, der genmaterialet er endret på en måte som ikke forekommer ved naturlig formering eller naturlig rekombinasjon",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne lov menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "genmodifisert organisme",
+     "start": 0,
+     "slutt": 23
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-29",
+   "begrep_id": "5c3f4a01-7772-4dee-903b-1d1523547f6c",
+   "term": "tiltrodd pseudonymforvalter",
+   "term_for": "tiltrodd pseudonymforvalter (TPF)",
+   "fjernet": [
+    "TPF"
+   ],
+   "lagret_definisjon": "en uavhengig instans som tildeler og forvalter pseudonymer på oppdrag fra den dataansvarlige.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2003/10/17/1246/nor/§1-2/ledd-1/punkt-5",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om innsamling og behandling av helseopplysninger i Reseptbasert legemiddelregister (Reseptregisteret)",
+   "eli": "https://lovdata.no/eli/forskrift/2003/10/17/1246/nor",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "nodetekst": "tiltrodd pseudonymforvalter (TPF): en uavhengig instans som tildeler og forvalter pseudonymer på oppdrag fra den dataansvarlige.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "tiltrodd pseudonymforvalter",
+     "start": 0,
+     "slutt": 27
+    }
+   ],
+   "tagger": 2
+  },
+  {
+   "nr": "P-30",
+   "begrep_id": "2fcacf48-8d62-449d-8bdb-974cc87d07b3",
+   "term": "normal beregningsmåte D",
+   "term_for": "normal beregningsmåte D (anvendelse av parallelltakst)",
+   "fjernet": [
+    "anvendelse av parallelltakst"
+   ],
+   "lagret_definisjon": "prisberegning basert på samtidig anvendelse av tidstakst og avstandstakst under hele turen",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2009/10/01/1226/nor/§2/ledd-1/punkt-7",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om krav til taksametre",
+   "eli": "https://lovdata.no/eli/forskrift/2009/10/01/1226/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "normal beregningsmåte D (anvendelse av parallelltakst): prisberegning basert på samtidig anvendelse av tidstakst og avstandstakst under hele turen",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "normal beregningsmåte D",
+     "start": 0,
+     "slutt": 23
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-31",
+   "begrep_id": "ea268f5d-7997-445a-bba4-4a3f55fc7489",
+   "term": "ordninger for oppholdstillatelse ved investering",
+   "term_for": "ordninger for oppholdstillatelse ved investering (eller gylne visa)",
+   "fjernet": [
+    "eller gylne visa"
+   ],
+   "lagret_definisjon": "prosedyrer der en medlemsstat i EU legger til rette for at statsborgere fra tredjeland kan få oppholdstillatelse i en medlemsstat i bytte mot forhåndsavtalte betalinger og investeringer.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2014/08/15/1076/nor/§2/ledd-1/punkt-25",
+   "eier": "UTENRIKSDEPARTEMENTET",
+   "rettskilde": "Forskrift om restriktive tiltak vedrørende handlinger som undergraver eller truer Ukrainas territorielle integritet, suverenitet, uavhengighet og stabilitet",
+   "eli": "https://lovdata.no/eli/forskrift/2014/08/15/1076/nor",
+   "ansvarlig_departement": [
+    "Utenriksdepartementet"
+   ],
+   "nodetekst": "ordninger for oppholdstillatelse ved investering (eller gylne visa): prosedyrer der en medlemsstat i EU legger til rette for at statsborgere fra tredjeland kan få oppholdstillatelse i en medlemsstat i bytte mot forhåndsavtalte betalinger og investeringer.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "ordninger for oppholdstillatelse ved investering",
+     "start": 0,
+     "slutt": 48
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-32",
+   "begrep_id": "c05891a7-30aa-4a3e-8736-e96b3b43eeb1",
+   "term": "fartøyets sikkerhets- og terrorberedskapsoffiser",
+   "term_for": "fartøyets sikkerhets- og terrorberedskapsoffiser (Ship security officer, SSO)",
+   "fjernet": [
+    "Ship security officer, SSO"
+   ],
+   "lagret_definisjon": "Person som er oppnevnt av fartøyets rederi til å inneha ansvaret for sikkerheten om bord, herunder å sørge for at SSP er implementert, fulgt og oppdatert. SSO er også kontaktperson til CSO og PFSO. SSO rapporterer til føreren, dersom ikke føreren selv er oppnevnt som SSO.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor/§2/ledd-1/punkt-5",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Fartøyets sikkerhets- og terrorberedskapsoffiser (Ship security officer, SSO): Person som er oppnevnt av fartøyets rederi til å inneha ansvaret for sikkerheten om bord, herunder å sørge for at SSP er implementert, fulgt og oppdatert. SSO er også kontaktperson til CSO og PFSO. SSO rapporterer til føreren, dersom ikke føreren selv er oppnevnt som SSO.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Fartøyets sikkerhets- og terrorberedskapsoffiser",
+     "start": 0,
+     "slutt": 48
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-33",
+   "begrep_id": "18345b74-11db-4f32-a30d-b5290eda4a6d",
+   "term": "nasjonalt register over luftfartshindre",
+   "term_for": "nasjonalt register over luftfartshindre (NRL)",
+   "fjernet": [
+    "NRL"
+   ],
+   "lagret_definisjon": "Database over innmeldte rapporteringspliktige luftfatshindre.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2014/07/15/980/nor/§3/ledd-1/punkt-10",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om rapportering, registrering og merking av luftfartshinder",
+   "eli": "https://lovdata.no/eli/forskrift/2014/07/15/980/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "Nasjonalt register over luftfartshindre (NRL): Database over innmeldte rapporteringspliktige luftfatshindre.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Nasjonalt register over luftfartshindre",
+     "start": 0,
+     "slutt": 39
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-34",
+   "begrep_id": "d974d7b5-5523-4358-a44f-09989f6403b0",
+   "term": "globalt identifikasjonsnummer",
+   "term_for": "globalt identifikasjonsnummer (GIIN)",
+   "fjernet": [
+    "GIIN"
+   ],
+   "lagret_definisjon": "identifikasjonsnummer tildelt av amerikanske skattemyndigheter ved registrering",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-3-2/ledd-1/punkt-3",
+   "eier": "Finansdepartementet",
+   "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+   "ansvarlig_departement": [
+    "Finansdepartementet"
+   ],
+   "nodetekst": "globalt identifikasjonsnummer (GIIN): identifikasjonsnummer tildelt av amerikanske skattemyndigheter ved registrering",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "(1) I denne forskrift § 7-3 menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "globalt identifikasjonsnummer",
+     "start": 0,
+     "slutt": 29
+    }
+   ],
+   "tagger": 3
+  },
+  {
+   "nr": "P-35",
+   "begrep_id": "241d35cf-a625-4621-a485-ad0017e1a79f",
+   "term": "institusjonell trening",
+   "term_for": "institusjonell trening (institutional training)",
+   "fjernet": [
+    "institutional training"
+   ],
+   "lagret_definisjon": "En godkjent del av en lufttrafikktjenesteutdanning som er etablert for å gi eleven teoretiske kunnskaper og praktiske ferdigheter for å kunne påbegynne enhetstrening.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2003/10/25/1302/nor/§3/ledd-1/punkt-9",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om utdanningsorganisasjoner for flygeinformasjonstjenestepersonell",
+   "eli": "https://lovdata.no/eli/forskrift/2003/10/25/1302/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "Institusjonell trening (institutional training): En godkjent del av en lufttrafikktjenesteutdanning som er etablert for å gi eleven teoretiske kunnskaper og praktiske ferdigheter for å kunne påbegynne enhetstrening.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Institusjonell trening",
+     "start": 0,
+     "slutt": 22
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-36",
+   "begrep_id": "a5fb5d22-7e3c-4668-a61b-39e40e3e4ada",
+   "term": "enhet ansvarlig for vedlikehold",
+   "term_for": "enhet ansvarlig for vedlikehold (ECM)",
+   "fjernet": [
+    "ECM"
+   ],
+   "lagret_definisjon": "en enhet som er ansvarlig for vedlikehold av et kjøretøy, og som er registrert som sådan i et kjøretøyregister,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2021/09/09/2742/nor/§1-5/ledd-1/punkt-5",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om samtrafikkevnen i jernbanesystemet (samtrafikkforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2021/09/09/2742/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "Enhet ansvarlig for vedlikehold (ECM): en enhet som er ansvarlig for vedlikehold av et kjøretøy, og som er registrert som sådan i et kjøretøyregister,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner knyttet til roller",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Enhet ansvarlig for vedlikehold",
+     "start": 0,
+     "slutt": 31
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-37",
+   "begrep_id": "6fdebe98-19a6-4cb9-a5c3-1c71a7b7d6c9",
+   "term": "god klinisk utprøvingspraksis",
+   "term_for": "god klinisk utprøvingspraksis (GCP)",
+   "fjernet": [
+    "GCP"
+   ],
+   "lagret_definisjon": "en standard for design, ledelse, utførelse, monitorering, auditering, registrering og rapportering av kliniske utprøvinger, og som sikrer at data og de rapporterte resultater er troverdige og nøyaktige, og at forsøkspersonenes rettigheter, integritet og konfidensialitet er beskyttet;",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2009/10/30/1321/nor/§1-5/ledd-1/punkt-6",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om klinisk utprøving av legemidler til mennesker",
+   "eli": "https://lovdata.no/eli/forskrift/2009/10/30/1321/nor",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "nodetekst": "god klinisk utprøvingspraksis (GCP): en standard for design, ledelse, utførelse, monitorering, auditering, registrering og rapportering av kliniske utprøvinger, og som sikrer at data og de rapporterte resultater er troverdige og nøyaktige, og at forsøkspersonenes rettigheter, integritet og konfidensialitet er beskyttet;",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "god klinisk utprøvingspraksis",
+     "start": 0,
+     "slutt": 29
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-38",
+   "begrep_id": "617dff94-185e-4159-a40c-26093c64d276",
+   "term": "nasjonalt kvalifikasjonsrammeverk for livslang læring",
+   "term_for": "nasjonalt kvalifikasjonsrammeverk for livslang læring (NKR)",
+   "fjernet": [
+    "NKR"
+   ],
+   "lagret_definisjon": "en samlet, systematisk og nivådelt beskrivelse av kvalifikasjoner oppnådd i henhold til fastsatt læringsutbytte.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2017/11/08/1846/nor/§2/ledd-1/punkt-1",
+   "eier": "Kunnskapsdepartementet",
+   "rettskilde": "Forskrift om Nasjonalt kvalifikasjonsrammeverk for livslang læring og om henvisningen til Det europeiske kvalifikasjonsrammeverket for livslang læring",
+   "eli": "https://lovdata.no/eli/forskrift/2017/11/08/1846/nor",
+   "ansvarlig_departement": [
+    "Kunnskapsdepartementet"
+   ],
+   "nodetekst": "Nasjonalt kvalifikasjonsrammeverk for livslang læring (NKR): en samlet, systematisk og nivådelt beskrivelse av kvalifikasjoner oppnådd i henhold til fastsatt læringsutbytte.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Nasjonalt kvalifikasjonsrammeverk for livslang læring",
+     "start": 0,
+     "slutt": 53
+    }
+   ],
+   "tagger": 2
+  },
+  {
+   "nr": "P-39",
+   "begrep_id": "7412da9f-0a7d-4e96-aadd-fb6d62f77bfc",
+   "term": "SAIFIK",
+   "term_for": "SAIFIK (System average interruption frequency index)",
+   "fjernet": [
+    "System average interruption frequency index"
+   ],
+   "lagret_definisjon": "Sum antall kortvarige avbrudd over året dividert på antall sluttbrukere siste dag i året.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor/§1-4/ledd-1/punkt-32",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Forskrift om leveringskvalitet i kraftsystemet",
+   "eli": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "nodetekst": "SAIFIK (System average interruption frequency index): Sum antall kortvarige avbrudd over året dividert på antall sluttbrukere siste dag i året.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "SAIFIK",
+     "start": 0,
+     "slutt": 6
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-40",
+   "begrep_id": "771c65cb-baba-428a-99ec-b3611931953a",
+   "term": "felles europeisk kode",
+   "term_for": "felles europeisk kode (SEC)",
+   "fjernet": [
+    "SEC"
+   ],
+   "lagret_definisjon": "unik identifikator som anvendes på celler og vev som distribueres i EU. Koden består av en donasjonsidentifikasjonssekvens og en produktidentifikasjonssekvens, jf. vedlegg 3.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2015/12/07/1430/nor/§3/ledd-2/punkt-5",
+   "eier": "Helse- og omsorgsdepartementet",
+   "rettskilde": "Forskrift om krav til kvalitet og sikkerhet ved håndtering av humane celler og vev (forskrift om håndtering av humane celler og vev)",
+   "eli": "https://lovdata.no/eli/forskrift/2015/12/07/1430/nor",
+   "ansvarlig_departement": [
+    "Helse- og omsorgsdepartementet"
+   ],
+   "nodetekst": "felles europeisk kode (SEC): unik identifikator som anvendes på celler og vev som distribueres i EU. Koden består av en donasjonsidentifikasjonssekvens og en produktidentifikasjonssekvens, jf. vedlegg 3.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "Følgende begreper benyttes i tilknytning til felles europeisk kode (SEC):"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "felles europeisk kode",
+     "start": 0,
+     "slutt": 21
+    }
+   ],
+   "tagger": 21
+  },
+  {
+   "nr": "P-41",
+   "begrep_id": "60f51944-de64-4b56-a200-8af286d0d25a",
+   "term": "rederiets sikkerhets- og terrorberedsskapsoffiser",
+   "term_for": "rederiets sikkerhets- og terrorberedsskapsoffiser (Company Security Officer, CSO)",
+   "fjernet": [
+    "Company Security Officer, CSO"
+   ],
+   "lagret_definisjon": "Person som er oppnevnt av fartøyets rederi til å sørge for at sårbarhetsvurderinger er utført, at SSP er utarbeidet, innsendt for godkjennelse og deretter implementert, fulgt og vedlikehold. CSO er også kontaktperson til PFSO og SSO.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor/§2/ledd-1/punkt-21",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/06/22/972/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Rederiets sikkerhets- og terrorberedsskapsoffiser (Company Security Officer, CSO): Person som er oppnevnt av fartøyets rederi til å sørge for at sårbarhetsvurderinger er utført, at SSP er utarbeidet, innsendt for godkjennelse og deretter implementert, fulgt og vedlikehold. CSO er også kontaktperson til PFSO og SSO.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Rederiets sikkerhets- og terrorberedsskapsoffiser",
+     "start": 0,
+     "slutt": 49
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-42",
+   "begrep_id": "3b15711d-25c2-4977-b664-0c56a52d5c26",
+   "term": "sameiet",
+   "term_for": "sameiet (eierseksjonssameiet)",
+   "fjernet": [
+    "eierseksjonssameiet"
+   ],
+   "lagret_definisjon": "fellesskapet av alle seksjonseierne.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2017/06/16/65/nor/§4/ledd-1/punkt-12",
+   "eier": "Kommunal- og distriktsdepartementet",
+   "rettskilde": "Lov om eierseksjoner (eierseksjonsloven)",
+   "eli": "https://lovdata.no/eli/lov/2017/06/16/65/nor",
+   "ansvarlig_departement": [
+    "Kommunal- og distriktsdepartementet"
+   ],
+   "nodetekst": "sameiet (eierseksjonssameiet): fellesskapet av alle seksjonseierne.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "sameiet",
+     "start": 0,
+     "slutt": 7
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-43",
+   "begrep_id": "3727657b-6ddc-4c15-abc2-dc36d039cc95",
+   "term": "EVLOS",
+   "term_for": "EVLOS (Extended Visual Line Of Sight)",
+   "fjernet": [
+    "Extended Visual Line Of Sight"
+   ],
+   "lagret_definisjon": "flyging med luftfartøy som ikke har fører om bord utenfor pilot eller fartøysjefs synsrekkevidde, der visuell kontroll opprettholdes ved bruk av observatør",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2015/11/30/1404/nor/§4/ledd-2/punkt-2",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om luftfartøy som ikke har fører om bord mv.",
+   "eli": "https://lovdata.no/eli/forskrift/2015/11/30/1404/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "EVLOS (Extended Visual Line Of Sight): flyging med luftfartøy som ikke har fører om bord utenfor pilot eller fartøysjefs synsrekkevidde, der visuell kontroll opprettholdes ved bruk av observatør",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift forstås følgende forkortelser med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner og forkortelser",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "EVLOS",
+     "start": 0,
+     "slutt": 5
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-44",
+   "begrep_id": "49f45c53-0b00-4203-a12e-c2749c4383b0",
+   "term": "periodisk Faglig Oppdatering",
+   "term_for": "periodisk Faglig Oppdatering (PFO)",
+   "fjernet": [
+    "PFO"
+   ],
+   "lagret_definisjon": "Regelmessig vedlikehold og kontroll av lufttrafikktjenestepersonells teoretiske kunnskaper og praktiske ferdigheter.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2008/12/19/1574/nor/§3/ledd-1/punkt-10",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om autorisasjon mv. for utøvelse av lokal flygeinformasjonstjeneste, AFIS og HFIS",
+   "eli": "https://lovdata.no/eli/forskrift/2008/12/19/1574/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "Periodisk Faglig Oppdatering (PFO): Regelmessig vedlikehold og kontroll av lufttrafikktjenestepersonells teoretiske kunnskaper og praktiske ferdigheter.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift gjelder følgende definisjoner og forkortelser:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner og forkortelser",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Periodisk Faglig Oppdatering",
+     "start": 0,
+     "slutt": 28
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-45",
+   "begrep_id": "e1923e77-c5e0-4869-8814-f87d3e3104cb",
+   "term": "intelligente transportsystemer",
+   "term_for": "intelligente transportsystemer (ITS)",
+   "fjernet": [
+    "ITS"
+   ],
+   "lagret_definisjon": "systemer for anvendelse av informasjons- og kommunikasjonsteknologi for vegtransport, herunder infrastruktur, kjøretøy og brukere, og innenfor trafikkstyring og mobilitetsstyring, samt for grensesnitt mot andre transportformer,",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/lov/2015/12/11/101/nor/§3/ledd-1/punkt-1",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Lov om intelligente transportsystemer innenfor vegtransport m.m. (ITS-loven)",
+   "eli": "https://lovdata.no/eli/lov/2015/12/11/101/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "intelligente transportsystemer (ITS): systemer for anvendelse av informasjons- og kommunikasjonsteknologi for vegtransport, herunder infrastruktur, kjøretøy og brukere, og innenfor trafikkstyring og mobilitetsstyring, samt for grensesnitt mot andre transportformer,",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne loven betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "intelligente transportsystemer",
+     "start": 0,
+     "slutt": 30
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-46",
+   "begrep_id": "04aa2d9a-60d1-471d-9743-caebc7865501",
+   "term": "VLOS",
+   "term_for": "VLOS (Visual Line Of Sight)",
+   "fjernet": [
+    "Visual Line Of Sight"
+   ],
+   "lagret_definisjon": "En type operasjon der fjernpiloten kan opprettholde kontinuerlig visuell kontakt med det ubemannede luftfartøyet uten hjelpemidler, slik at fjernpiloten kan kontrollere det ubemannede luftfartøyets flygebane i forhold til andre luftfartøyer, mennesker og hindringer med sikte på å unngå kollisjoner.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2026/01/15/48/nor/§3/ledd-1/punkt-4",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om sivil statsluftfart med ubemannet luftfartøy mv.",
+   "eli": "https://lovdata.no/eli/forskrift/2026/01/15/48/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "VLOS (Visual Line Of Sight): En type operasjon der fjernpiloten kan opprettholde kontinuerlig visuell kontakt med det ubemannede luftfartøyet uten hjelpemidler, slik at fjernpiloten kan kontrollere det ubemannede luftfartøyets flygebane i forhold til andre luftfartøyer, mennesker og hindringer med sikte på å unngå kollisjoner.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "VLOS",
+     "start": 0,
+     "slutt": 4
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-47",
+   "begrep_id": "4a0b7656-e2f7-4f5a-9eb0-b3997b39dde3",
+   "term": "WLL",
+   "term_for": "WLL (Working Load Limit)",
+   "fjernet": [
+    "Working Load Limit"
+   ],
+   "lagret_definisjon": "utstyrets sikre arbeidslast, som i denne forskriften betyr maksimalt tillatt trekkraft på innerste lag.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2025/12/16/2652/nor/§62/ledd-1/punkt-4",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om bygging, utrustning og tilsyn av mindre lasteskip",
+   "eli": "https://lovdata.no/eli/forskrift/2025/12/16/2652/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "WLL (Working Load Limit): utstyrets sikre arbeidslast, som i denne forskriften betyr maksimalt tillatt trekkraft på innerste lag.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I dette kapittelet gjelder følgende definisjoner:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "WLL",
+     "start": 0,
+     "slutt": 3
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-48",
+   "begrep_id": "0831c791-e9d5-46c9-a041-3c3e5264f9d8",
+   "term": "flyplass",
+   "term_for": "flyplass (aerodrome)",
+   "fjernet": [
+    "aerodrome"
+   ],
+   "lagret_definisjon": "Ethvert område på land, vann, bygning, skip eller annen fast eller flyttbar innretning der luftfartøy foretar start, landing, taksing eller er oppstilt.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/08/26/1245/nor/§3/ledd-1/punkt-3",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om elektrotjeneste (BSL E 4-3).",
+   "eli": "https://lovdata.no/eli/forskrift/2004/08/26/1245/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "Flyplass (aerodrome): Ethvert område på land, vann, bygning, skip eller annen fast eller flyttbar innretning der luftfartøy foretar start, landing, taksing eller er oppstilt.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Flyplass",
+     "start": 0,
+     "slutt": 8
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-49",
+   "begrep_id": "41e2e3df-9b9e-4023-8805-bf2bb9d0d88b",
+   "term": "CAIDIK",
+   "term_for": "CAIDIK (Customer average interruption duration index)",
+   "fjernet": [
+    "Customer average interruption duration index"
+   ],
+   "lagret_definisjon": "Sum varighet av kortvarige avbrudd over året dividert på antall kortvarige avbrudd innenfor året.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor/§1-4/ledd-1/punkt-3",
+   "eier": "ENERGIDEPARTEMENTET",
+   "rettskilde": "Forskrift om leveringskvalitet i kraftsystemet",
+   "eli": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor",
+   "ansvarlig_departement": [
+    "Energidepartementet"
+   ],
+   "nodetekst": "CAIDIK (Customer average interruption duration index): Sum varighet av kortvarige avbrudd over året dividert på antall kortvarige avbrudd innenfor året.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskriften menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "CAIDIK",
+     "start": 0,
+     "slutt": 6
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-50",
+   "begrep_id": "a9acb6fb-95d0-4342-823c-ca63d3e6668e",
+   "term": "DNIC",
+   "term_for": "DNIC (Data Network Identification Code)",
+   "fjernet": [
+    "Data Network Identification Code"
+   ],
+   "lagret_definisjon": "de første fire siffer i et X.121 internasjonalt datanummer, identifiserer ett eller flere datanett",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor/§3/ledd-1/punkt-15",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "rettskilde": "Forskrift om nummerressurser for elektroniske kommunikasjonsnett og -tjenester (nummerforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor",
+   "ansvarlig_departement": [
+    "Digitaliserings- og forvaltningsdepartementet"
+   ],
+   "nodetekst": "DNIC (Data Network Identification Code): de første fire siffer i et X.121 internasjonalt datanummer, identifiserer ett eller flere datanett",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner og forkortelser",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "DNIC",
+     "start": 0,
+     "slutt": 4
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-51",
+   "begrep_id": "b94b509a-2580-4ca7-8194-14aeb51825cc",
+   "term": "netto eksplosivinnhold",
+   "term_for": "netto eksplosivinnhold (NEI)",
+   "fjernet": [
+    "NEI"
+   ],
+   "lagret_definisjon": "den totale massen av eksplosiv uten emballasje, rør, prosjektiler osv.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor/§4/ledd-1/punkt-20",
+   "eier": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET",
+   "rettskilde": "Forskrift om sivil håndtering av eksplosjonsfarlige stoffer (eksplosivforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor",
+   "ansvarlig_departement": [
+    "Justis- og beredskapsdepartementet"
+   ],
+   "nodetekst": "netto eksplosivinnhold (NEI): den totale massen av eksplosiv uten emballasje, rør, prosjektiler osv.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "netto eksplosivinnhold",
+     "start": 0,
+     "slutt": 22
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-52",
+   "begrep_id": "749688d2-9297-404f-b9a1-0f7ce38f173d",
+   "term": "semantisk standard",
+   "term_for": "semantisk standard (menings- eller fortolkningsstandard)",
+   "fjernet": [
+    "menings- eller fortolkningsstandard"
+   ],
+   "lagret_definisjon": "standard som fastsetter den nærmere betydningen av data",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2013/04/05/959/nor/§2/ledd-1/punkt-4",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "rettskilde": "Forskrift om IT-standarder i offentlig forvaltning",
+   "eli": "https://lovdata.no/eli/forskrift/2013/04/05/959/nor",
+   "ansvarlig_departement": [
+    "Digitaliserings- og forvaltningsdepartementet"
+   ],
+   "nodetekst": "semantisk standard (menings- eller fortolkningsstandard): standard som fastsetter den nærmere betydningen av data",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Begreper",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "semantisk standard",
+     "start": 0,
+     "slutt": 18
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-53",
+   "begrep_id": "faaa283e-3f9c-4c58-8e83-2e988fd76cc2",
+   "term": "overgangsstrømningsrate",
+   "term_for": "overgangsstrømningsrate (Q2)",
+   "fjernet": [
+    "Q2"
+   ],
+   "lagret_definisjon": "overgangsstrømningsraten er den verdien for strømningsrate som opptrer mellom permanent og minste strømningsrate, der strømningsrateområdet deles i to områder, «øvre område» og «nedre område». Hvert område har en karakteristisk maksimal tillatt målefeil",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2007/12/21/1745/nor/§23/ledd-1/punkt-2",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om krav til vannmålere",
+   "eli": "https://lovdata.no/eli/forskrift/2007/12/21/1745/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "overgangsstrømningsrate (Q2): overgangsstrømningsraten er den verdien for strømningsrate som opptrer mellom permanent og minste strømningsrate, der strømningsrateområdet deles i to områder, «øvre område» og «nedre område». Hvert område har en karakteristisk maksimal tillatt målefeil",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I dette avsnittet menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "overgangsstrømningsrate",
+     "start": 0,
+     "slutt": 23
+    }
+   ],
+   "tagger": 3
+  },
+  {
+   "nr": "P-54",
+   "begrep_id": "c268cec6-f427-45d9-a222-6ceb242110ea",
+   "term": "PNIC",
+   "term_for": "PNIC (Private Network Identification Code)",
+   "fjernet": [
+    "Private Network Identification Code"
+   ],
+   "lagret_definisjon": "en kode bestående av maksimalt seks siffer, som etterfølger en bestemt DNIC i et X.121 internasjonalt datanummer",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor/§3/ledd-1/punkt-16",
+   "eier": "Digitaliserings- og forvaltningsdepartementet",
+   "rettskilde": "Forskrift om nummerressurser for elektroniske kommunikasjonsnett og -tjenester (nummerforskriften)",
+   "eli": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor",
+   "ansvarlig_departement": [
+    "Digitaliserings- og forvaltningsdepartementet"
+   ],
+   "nodetekst": "PNIC (Private Network Identification Code): en kode bestående av maksimalt seks siffer, som etterfølger en bestemt DNIC i et X.121 internasjonalt datanummer",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift menes med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner og forkortelser",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "PNIC",
+     "start": 0,
+     "slutt": 4
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-55",
+   "begrep_id": "eaa1a99d-a906-4582-95c0-c51c380c5a5f",
+   "term": "trafikkinformasjonssone",
+   "term_for": "trafikkinformasjonssone (TIZ)",
+   "fjernet": [
+    "TIZ"
+   ],
+   "lagret_definisjon": "et ikke-kontrollert luftrom av bestemte dimensjoner som vertikalt strekker seg fra jordoverflaten til en angitt høyde over havflaten og hvor det ytes flygeinformasjons- og alarmtjenester av en enhet for lufttrafikktjenester.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2016/12/14/1578/nor/§5/ledd-1/punkt-5",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om lufttrafikkregler og operative prosedyrer",
+   "eli": "https://lovdata.no/eli/forskrift/2016/12/14/1578/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "trafikkinformasjonssone (TIZ): et ikke-kontrollert luftrom av bestemte dimensjoner som vertikalt strekker seg fra jordoverflaten til en angitt høyde over havflaten og hvor det ytes flygeinformasjons- og alarmtjenester av en enhet for lufttrafikktjenester.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I tillegg til definisjonene opplistet i kommisjonens gjennomføringsforordning (EU) nr. 923/2012 artikkel 2, gjelder følgende definisjoner:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "trafikkinformasjonssone",
+     "start": 0,
+     "slutt": 23
+    }
+   ],
+   "tagger": 2
+  },
+  {
+   "nr": "P-56",
+   "begrep_id": "8d2b55ad-fc9c-400a-9088-1cd3814029e3",
+   "term": "HLO",
+   "term_for": "HLO (Helicopter Landing Officer)",
+   "fjernet": [
+    "Helicopter Landing Officer"
+   ],
+   "lagret_definisjon": "Person som har det daglige ansvaret for arbeidet på helikopterdekk (helikopterdekkleder).",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2019/05/14/604/nor/§2/ledd-2/punkt-3",
+   "eier": "Samferdselsdepartementet",
+   "rettskilde": "Forskrift om luftfart med helikopter – bruk av offshore helikopterdekk",
+   "eli": "https://lovdata.no/eli/forskrift/2019/05/14/604/nor",
+   "ansvarlig_departement": [
+    "Samferdselsdepartementet"
+   ],
+   "nodetekst": "HLO (Helicopter Landing Officer): Person som har det daglige ansvaret for arbeidet på helikopterdekk (helikopterdekkleder).",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I forskriften menes med"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner og forkortelser",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "HLO",
+     "start": 0,
+     "slutt": 3
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-57",
+   "begrep_id": "f48e888a-5418-498e-836e-e91218c6fb48",
+   "term": "spesifikk brannenergi",
+   "term_for": "spesifikk brannenergi (MJ/m2)",
+   "fjernet": [
+    "MJ/m2"
+   ],
+   "lagret_definisjon": "Total brannenergi per arealenhet i en branncelle. Arealenheten kan være omhyllingsflaten (summen av arealet av golv, tak og vegger) eller golvflaten. Hvilken arealenhet man bruker, avhenger av hvilken metode eller standard som blir lagt til grunn.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2025/12/16/2652/nor/§118/ledd-1/punkt-11",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om bygging, utrustning og tilsyn av mindre lasteskip",
+   "eli": "https://lovdata.no/eli/forskrift/2025/12/16/2652/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Spesifikk brannenergi (MJ/m2): Total brannenergi per arealenhet i en branncelle. Arealenheten kan være omhyllingsflaten (summen av arealet av golv, tak og vegger) eller golvflaten. Hvilken arealenhet man bruker, avhenger av hvilken metode eller standard som blir lagt til grunn.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I dette kapittelet gjelder følgende definisjoner:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Spesifikk brannenergi",
+     "start": 0,
+     "slutt": 21
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-58",
+   "begrep_id": "5e7feb58-2a68-4206-9b6a-63a988a7ebc8",
+   "term": "forurensningskonvensjonen",
+   "term_for": "forurensningskonvensjonen (MARPOL)",
+   "fjernet": [
+    "MARPOL"
+   ],
+   "lagret_definisjon": "Den internasjonale konvensjon om hindring av forurensning fra skip 1973, med senere tilføyelser og endringer.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/1991/10/15/712/nor/§2/ledd-1/punkt-9",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om bygging av fiske- og fangstfartøy med lengde på 15 m Loa og derover.",
+   "eli": "https://lovdata.no/eli/forskrift/1991/10/15/712/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Forurensningskonvensjonen (MARPOL): Den internasjonale konvensjon om hindring av forurensning fra skip 1973, med senere tilføyelser og endringer.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Forurensningskonvensjonen",
+     "start": 0,
+     "slutt": 25
+    }
+   ],
+   "tagger": 1
+  },
+  {
+   "nr": "P-59",
+   "begrep_id": "c18882a0-1fa0-47b1-942f-bda5fbf84f51",
+   "term": "det europeiske kvalifikasjonsrammeverket for livslang læring",
+   "term_for": "det europeiske kvalifikasjonsrammeverket for livslang læring (EQF)",
+   "fjernet": [
+    "EQF"
+   ],
+   "lagret_definisjon": "et felles europeisk referansesystem som beskriver nivåer av læringsutbytte ved hjelp av et åttedelt rammeverk.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/2017/11/08/1846/nor/§2/ledd-1/punkt-2",
+   "eier": "Kunnskapsdepartementet",
+   "rettskilde": "Forskrift om Nasjonalt kvalifikasjonsrammeverk for livslang læring og om henvisningen til Det europeiske kvalifikasjonsrammeverket for livslang læring",
+   "eli": "https://lovdata.no/eli/forskrift/2017/11/08/1846/nor",
+   "ansvarlig_departement": [
+    "Kunnskapsdepartementet"
+   ],
+   "nodetekst": "Det europeiske kvalifikasjonsrammeverket for livslang læring (EQF): et felles europeisk referansesystem som beskriver nivåer av læringsutbytte ved hjelp av et åttedelt rammeverk.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift forstås med:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Det europeiske kvalifikasjonsrammeverket for livslang læring",
+     "start": 0,
+     "slutt": 60
+    }
+   ],
+   "tagger": 2
+  },
+  {
+   "nr": "P-60",
+   "begrep_id": "6ccf53ce-8478-4add-9168-f3d6ae6defab",
+   "term": "sjøsikkerhetskonvensjonen",
+   "term_for": "sjøsikkerhetskonvensjonen (SOLAS)",
+   "fjernet": [
+    "SOLAS"
+   ],
+   "lagret_definisjon": "Den internasjonale konvensjon av 1974 om sikkerhet for menneskeliv til sjøs, med senere endringer.",
+   "hjemmel_lovreferanse_eid": "https://lovdata.no/eli/forskrift/1987/06/15/507/nor/§2/ledd-1/punkt-15",
+   "eier": "NÆRINGS- OG FISKERIDEPARTEMENTET",
+   "rettskilde": "Forskrift om sikkerhetstiltak m.m. på passasjerskip, lasteskip og lektere",
+   "eli": "https://lovdata.no/eli/forskrift/1987/06/15/507/nor",
+   "ansvarlig_departement": [
+    "Nærings- og fiskeridepartementet"
+   ],
+   "nodetekst": "Sjøsikkerhetskonvensjonen (SOLAS): Den internasjonale konvensjon av 1974 om sikkerhet for menneskeliv til sjøs, med senere endringer.",
+   "overordnet_ledd": {
+    "overskrift": null,
+    "tekst": "I denne forskrift betyr:"
+   },
+   "paragraf": {
+    "overskrift": "Definisjoner",
+    "tekst": null
+   },
+   "forekomster": [
+    {
+     "original": "Sjøsikkerhetskonvensjonen",
+     "start": 0,
+     "slutt": 25
+    }
+   ],
+   "tagger": 1
+  }
+ ]
+}

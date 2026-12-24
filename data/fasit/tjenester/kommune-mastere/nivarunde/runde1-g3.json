@@ -1,0 +1,545 @@
+{
+ "gruppe": 3,
+ "vurderinger": [
+  {
+   "id": "bhg-plass",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 20 a: «Kommunen kan gi forskrift om krav til åpningstider for barnehagene i kommunen», og § 26 andre ledd tredje punktum: «Kommunen kan gi forskrift om krav til høyere bemanning». Begge er i kraft og gjelder innholdet i plassen. Søknadsfristen («fastsettes av kommunen», § 16 fjerde ledd) og opptakskriteriene i vedtektene (§ 8 første ledd nr. 3) er reelt lokalt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 16 første og andre ledd: plass «fra august», eller «innen utgangen av den måneden barnet fyller ett år» for barn født september–november. «Innen fødselsmåneden» er en forkortelse av dette. Rettighetshaveren er barnet; at foreldrene står som målgruppe, er forsvarlig fordi de søker."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelteksten kan presiseres i vanlig stil: «bhl § 20 a første ledd; § 26 andre ledd tredje punktum»."
+  },
+  {
+   "id": "bhg-redusert-betaling",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 20 første ledd andre punktum: «Kommunen kan gi forskrift om en lavere foreldrebetaling enn det som følger av forskrift gitt etter første punktum.» I kraft. Prisregelen (pris teller ikke) passer dårlig her, fordi ytelsen selv er reduksjonen i betalingen: en lokal forskrift om lavere betaling endrer innholdet i det brukeren får. Samme mekanisme som bhg-gratis-kjernetid, der prosjektet bindende har satt lokal_forskrift_mulig; nivåene bør være like."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om foreldrebetaling § 3b første ledd: kommunen «skal gi reduksjon i foreldrebetalingen slik at den per barn utgjør maksimalt seks prosent av husholdningens samlede inntekter». Resultatet stemmer (6 % gjelder per barn og husholdningens inntekt)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Feltet lokalt_skjonn gjentar bare forskriftshjemmelen; det er ikke galt, men tilfører ikke noe eget skjønn. Hjemmelen bør få med forskriften § 3 d og § 3 e (søknad og behandling)."
+  },
+  {
+   "id": "bhg-gratis-kjernetid",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Bindende nivå lokal_forskrift_mulig følges. bhl § 20 første ledd andre punktum gir kommunen kompetanse til forskrift om «lavere foreldrebetaling», som kan omfatte flere gratis timer eller høyere inntektsgrense. Lovteksten taler ikke tydelig imot. Hjemmelen bør presiseres til «bhl § 20 første ledd andre punktum»."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om foreldrebetaling § 3c: «fritak for foreldrebetaling for 20 timer per uke til alle barn fra og med 1. august i det kalenderåret de fyller to år og fram til skolestart», ved inntekt under grensen «fastsatt av Stortinget». Resultat og målgruppe stemmer. Formålet (økt deltakelse) står ikke i forskriften, men er en rimelig og lik formålsbeskrivelse."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "bhg-spesped",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 31 første ledd gir barnet rett «dersom de har særlige behov for det»; vedtakets innhold styres av sakkyndig vurdering (§ 34) og § 35 andre ledd. Ingen forskriftsheimel for kommunen (bare «Departementet kan gi forskrift», § 31 sjette ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet følger § 31 andre ledd («tidlig hjelp og støtte i utvikling og læring»). Målgruppen svarer til «under opplæringspliktig alder», også barn som ikke går i barnehage. Resultatet er enkeltvedtak (§ 35 første ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør få med § 35 (vedtaket), som resultatet bygger på."
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 37 første ledd: «Kommunen skal sikre ...». Unntaket for «uforholdsmessig byrde» er en rettslig standard med lovbestemte momenter (effekt, kostnader, ressurser), ikke fritt lokalt skjønn. Ingen forskriftsheimel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og målgruppe stemmer med § 37 første ledd. Resultatet beskriver et tilbud brukeren får, ikke kommunens aktivitet."
+   },
+   "bindende_konflikt": null,
+   "annet": "Resultatet kan presiseres til «Vedtak om individuelt tilrettelagt barnehagetilbud» (§ 37 andre ledd: «Kommunen fatter vedtak om tilrettelegging»), i samme stil som de andre rettighetene i gruppen."
+  },
+  {
+   "id": "bhg-tegnsprak",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 38 første ledd gir rett etter nasjonale vilkår; kommunen har bare plikt til å oppfylle (§ 38 andre ledd). Forskriftsheimelen i sjuende ledd er departementets."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi barn under opplæringspliktig alder som har tegnspråk som førstespråk eller behov for det, opplæring i tegnspråk."
+    },
+    "begrunnelse": "Formålet knytter retten til hørselsstatus («døve og hørselshemmede»). § 38 første ledd knytter den til barn som «har tegnspråk som førstespråk, eller som etter en sakkyndig vurdering har behov for tegnspråkopplæring». Formålet er dermed for snevert (for eksempel hørende barn av døve foreldre). Resultat og målgruppe stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "bhg-skyss",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 36 første ledd: barnet «har rett til slik skyss» når den er nødvendig. Nasjonale vilkår, ingen forskriftsheimel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Resultatet stemmer med § 36 første og andre ledd. Kommunen «skal fatte vedtak» (§ 36 tredje ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Retten gjelder også barn med rett til tegnspråkopplæring (§ 38 sjette ledd: «Retten til skyss ... etter § 36 gjelder tilsvarende»). Målgruppen kan utvides, eller det kan merkes at tegnspråkskyssen hører til bhg-tegnsprak."
+  },
+  {
+   "id": "bhg-miljo",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Aktivitetsplikten i §§ 41–43 er nasjonalt fastsatt og påhviler barnehagen. Ingen forskriftsheimel for kommunen."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Sikre at barn i barnehagen har et trygt og godt psykososialt barnehagemiljø.",
+     "resultat": "Undersøkelse og egnede tiltak når barnet ikke har et trygt og godt barnehagemiljø, med skriftlig plan for tiltakene."
+    },
+    "begrunnelse": "Formålet er for snevert. § 42 gjelder plikten til «å sikre at barnehagebarna har et trygt og godt psykososialt barnehagemiljø», og plikten utløses av «mistanke om eller kjennskap til» at et barn ikke har det (tredje og fjerde ledd), ikke bare av krenkelser. Resultatet bør få med den skriftlige planen (§ 42 femte ledd: «Barnehagen skal lage en skriftlig plan når det skal gjøres tiltak»)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Pliktsubjektet er barnehagen (også private), ikke kommunen som myndighet. Masteren er en kommunal tjeneste bare for kommunen som barnehageeier."
+  },
+  {
+   "id": "bhg-etablering",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen «kan godkjenne» og skal legge vekt på «behovet for nye barnehageplasser og barnehagestrukturen i kommunen» (§ 14 første ledd); den kan stille vilkår (§ 14 andre ledd)."
+    },
+    "begrunnelse": "Nivået lokalt_skjonn er riktig (§ 14 første ledd: «Kommunen kan godkjenne»), men feltet lokalt_skjonn viser til feil ledd. Det lokale grunnlaget for avslag (behov og barnehagestruktur) står i § 14 første ledd andre punktum; andre ledd gjelder vilkår ved godkjenning. Bare feltteksten rettes; nivået står."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Etableringsgodkjenning gir rett til tilskudd (§ 19 første ledd: «Private barnehager med etableringsgodkjenning etter § 14 har rett til tilskudd»). Vedtak og målgruppe stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 20 a og § 26 andre ledd tredje punktum gir kommunen forskriftskompetanse (i kraft), og lokale forskrifter om åpningstid og bemanning binder barnehageeierne, som er brukerne av tjenesten. Etter definisjonen («gjelder brukerne av denne tjenesten») holder det til lokal_forskrift_mulig. Merk likevel at vilkåret i § 14 a første ledd er «egnethet ut fra formål og innhold, jf. §§ 1, 1 a og 2», som ikke viser til åpningstid eller bemanning. Om den lokale forskriften er vilkår for selve godkjenningen, avgjør ikke korpuset."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Driftsgodkjenning etter § 14 a til kommunale og private barnehageeiere stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": "Feltet lokalt_skjonn bør fylles med § 14 a andre ledd: kommunen «kan ved godkjenningen ... sette krav om antall barn, barnas alder og oppholdstid». Det er reelt lokalt skjønn i tillegg til forskriftsheimelen."
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Bindende nivå lokal_forskrift_pakrevd følges og stemmer med teksten. Finansieringsforskriften § 1 første ledd: «Kommunen gir forskrift om satser for beregning av grunntilskudd ...», med frist 31. oktober (§ 1 tredje ledd). Forskriften trer i kraft 1. august 2026 og «gjelder fra og med tilskuddsåret 2027» (§ 25). Satsen er innholdet i ytelsen, ikke en pris brukeren betaler. Hjemmelen kan presiseres til «finansieringsforskriften § 1 første ledd»."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi private barnehager med rett til tilskudd offentlig finansiering som likebehandler private og kommunale barnehager.",
+     "resultat": "Enkeltvedtak om kommunalt tilskudd: grunntilskudd (driftstilskudd), pensjonstilskudd og eiendomstilskudd."
+    },
+    "begrunnelse": "Resultatet er ufullstendig. Hjemmelen omfatter § 19 b (pensjonstilskudd) og § 19 c («Kommunen skal gi eiendomstilskudd»), og finansieringsforskriften § 3 første ledd sier at kommunen «skal fatte enkeltvedtak om tilskudd til private barnehager minst én gang i året». Formålet bør knyttes til retten til tilskudd (§ 19 første ledd) og likebehandlingen (§ 19 tredje ledd, § 19 a sjuende ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Fram til og med 2026 gjelder forskrift 9. oktober 2015 nr. 1166 (oppheves 31. desember 2026, finansieringsforskriften § 25)."
+  },
+  {
+   "id": "bhg-tilsyn",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tilsynet etter § 53 første ledd gjelder at barnehagene drives «i samsvar med denne loven med forskrifter og med rammene som er satt for godkjenningene», også lokale forskrifter etter § 20 a og § 26 andre ledd tredje punktum. Samme mekanisme som bhg-driftsgodkjenning; nivåene er like."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Kontrollere at barnehagene drives i samsvar med barnehageloven med forskrifter og rammene for godkjenningen.",
+     "resultat": "Pålegg om retting av uforsvarlige eller ulovlige forhold, og eventuelt vedtak om stenging eller om å holde tilbake, redusere eller kreve tilbake tilskudd."
+    },
+    "begrunnelse": "Resultatet «Tilsynsrapport» har ikke grunnlag i § 53, og beskriver kommunens egen aktivitet. Det barnehageeieren får, er pålegg (§ 53 andre ledd: «Kommunen kan gi pålegg ... om å rette uforsvarlige eller ulovlige forhold»), vedtak om stenging (andre ledd) og vedtak om tilskudd (tredje ledd: «holdes tilbake, reduseres eller betales tilbake»). Formålet bør få med godkjenningsrammene."
+   },
+   "bindende_konflikt": null,
+   "annet": "Tilsyn er ikke en innbyggertjeneste (merknaden står)."
+  },
+  {
+   "id": "bhg-disp-utdanning",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen «kan innvilge dispensasjon» for inntil ett år når stillingen har vært utlyst uten kvalifisert søker (forskrift om pedagogisk bemanning og dispensasjon § 3 første og andre ledd)."
+    },
+    "begrunnelse": "Forskriften § 3 første ledd: «Kommunen kan innvilge dispensasjon fra utdanningskravet ... dersom barnehageeier søker om det, stillingen ... har vært offentlig utlyst og det ikke har meldt seg kvalifisert søker.» Selv når vilkårene er oppfylt, er det et «kan»-vedtak. Etter definisjonen er dispensasjon det typiske eksemplet på lokalt_skjonn. Ingen forskriftsheimel for kommunen (§ 25 andre ledd og § 24 tredje ledd gir bare departementet heimel). Samme mekanisme som bhg-disp-pedagognorm."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet dekker både utdanningskravet og norskkravet (§ 3 første og andre ledd). Vedtak om dispensasjon til barnehageeier er riktig; dispensasjonen gjelder én person i én stilling (§ 3 tredje ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "bhg-disp-pedagognorm",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen «kan innvilge dispensasjon» for inntil ett år når «særlige hensyn tilsier det» (forskrift om pedagogisk bemanning og dispensasjon § 2)."
+    },
+    "begrunnelse": "Feltet hjemmel_lokal_forskrift sier selv at det ikke finnes noen hjemmel i kraft, og det stemmer: bhl § 25 tredje ledd gjelder nå klagenemnd for yrkeskvalifikasjoner, og § 24 tredje ledd og § 25 andre ledd gir bare «Departementet» forskriftsheimel. lokal_forskrift_mulig krever hjemmel i kraft. Dispensasjonen er et «kan»-vedtak «dersom særlige hensyn tilsier det» (forskriften § 2), altså lokalt_skjonn etter definisjonen. Hjemmelsrunden foreslo nasjonalt_lik, men det overser skjønnet i § 2. Masteren har ikke noe bindende_niva; merknaden om at «nivået står etter juristrundens avgjørelse» bør avklares. Vakten om inkurien beholdes, slik at nivået vurderes på nytt når leddet er rettet."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat stemmer med § 2 («dispensasjon fra § 1 for inntil ett år om gangen»); barnehageeier søker."
+   },
+   "bindende_konflikt": null,
+   "annet": "Uenig med hjemmelsrunden om nivå: lokalt_skjonn, ikke nasjonalt_lik."
+  },
+  {
+   "id": "bhg-disp-grunnbemanning",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 26 andre ledd tredje punktum: «Kommunen kan gi forskrift om krav til høyere bemanning enn det som følger av første punktum.» I kraft. Dispensasjonen i § 26 tredje ledd gjelder bare «andre ledd første punktum», så en lokal norm må ha egne regler i den lokale forskriften. Barnehageeierne kan dermed møte ulike bemanningskrav og dispensasjonsregler i ulike kommuner."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vedtak om dispensasjon «for inntil ett år av gangen når særlige hensyn tilsier det» (§ 26 tredje ledd) stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": "Feltet lokalt_skjonn kan fylles med § 26 tredje ledd: kommunen «kan gi dispensasjon ... når særlige hensyn tilsier det»."
+  },
+  {
+   "id": "bolig-bistand",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen vurderer hvilken bistand som skal gis (boligsosialloven § 6 andre ledd); tildeling av kommunalt disponert bolig skjer etter kommunens egne kriterier."
+    },
+    "begrunnelse": "Nivået lokalt_skjonn er riktig: § 6 andre ledd: «Kommunen vurderer hvilken bistand som skal gis», og loven har ingen forskriftsheimel for kommunen. Men feltet lokalt_skjonn nevner «husleie», som er pris og hører i fasetten lokal_pris, ikke i skjønnsfeltet. Bare feltteksten rettes."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Enkeltvedtak om individuelt tilpasset bistand til å skaffe eller beholde en egnet bolig, for eksempel råd og veiledning eller hjelp til å søke kommunalt disponert bolig."
+    },
+    "begrunnelse": "«F.eks. kommunal bolig» gir feil rettsvirkning. Loven gir ikke rett til kommunal bolig; § 6 tredje ledd nevner «hjelp til å søke ... kommunalt disponert bolig». Vedtaket gjelder «bistand» (§ 7 første ledd: «En avgjørelse om å gi eller avslå bistand, er et enkeltvedtak»), og § 7 andre ledd krever at «hovedinnholdet i bistanden» angis. Formålet stemmer med § 1 og målgruppen med § 4."
+   },
+   "bindende_konflikt": null,
+   "annet": "Tittelen «(kommunal utleiebolig)» kan villede av samme grunn. Hvis tildeling av kommunal bolig skal ha egen master, er den en kommunal tilleggstjeneste uten lovfestet rett."
+  },
+  {
+   "id": "bolig-startlan",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Startlån er en kompetanse kommunen velger å ha. Forskrift om lån fra Husbanken § 5-2 andre ledd: «Kommunen kan gi startlån», og § 5-4 krever «behovsprøving»; etter § 5-4 andre ledd «kan kommunen gi startlån» også når vilkårene i første ledd ikke er oppfylt. Det er reelt lokalt skjønn. Forskriftsheimelen i § 5-4 tredje ledd er departementets, ikke kommunens."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Vedtak om startlån til kjøp, oppføring, utbedring eller tilpasning av bolig, eller til refinansiering av dyre lån (§ 5-3)."
+    },
+    "begrunnelse": "Formålet stemmer med § 5-1. Resultatet er ufullstendig: § 5-3 første ledd gir lån også til «utbedring og tilpasning av bolig» og «oppføring av ny bolig», ikke bare kjøp og refinansiering."
+   },
+   "bindende_konflikt": null,
+   "annet": "Feltet lokalt_skjonn kan vise til § 5-4 andre ledd. Klageadgangen følger av § 7-9 (jf. § 5-2 andre ledd)."
+  },
+  {
+   "id": "bolig-tilskudd",
+   "niva": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Ingen hjemmel i korpuset. Søk etter tilskudd til etablering og tilpasning gir bare forskrift om tilskudd til etablering og tilpasning i distriktskommuner (2025-04-29-709), som er en avgrenset ordning. Uten rettsgrunnlag i korpuset kan nivået ikke kontrolleres; lokalt_skjonn er trolig riktig for en ordning kommunen forvalter etter egne rammer, men det bygger på Husbankens retningslinjer utenfor korpuset."
+   },
+   "formal_resultat": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Formål og målgruppe kan ikke prøves mot en gjeldende hjemmel. Boligsosialloven § 6 tredje ledd gir bare rett til «hjelp til å søke støtte-, låne- og tilskuddsordninger»."
+   },
+   "bindende_konflikt": null,
+   "annet": "Masteren bør enten avgrenses til distriktstilskuddet (kompetanse, med kommunebetingelse) eller merkes som frivillig tilleggstjeneste («ikke lovpålagt»)."
+  },
+  {
+   "id": "bv-undersokelse",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Plikten og fristene er nasjonale (§ 2-1 første ledd: «senest innen en uke»; § 2-2 første ledd: «skal barnevernstjenesten undersøke»). Ingen forskriftsheimel for kommunen; § 15-13 om vedtekter gjelder bare forsøk."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Avklaring av meldingen (henleggelse eller undersøkelse), og etter undersøkelsen vedtak om henleggelse, vedtak om tiltak eller begjæring om tiltak til barneverns- og helsenemnda."
+    },
+    "begrunnelse": "«Undersøkelse» er kommunens egen aktivitet. Det barnet og familien får, står i § 2-5 første ledd: undersøkelsen avsluttes ved at barnevernstjenesten har «vedtatt å henlegge saken», «vedtatt å iverksette tiltak» eller «sendt begjæring om tiltak til barneverns- og helsenemnda». Henleggelse er enkeltvedtak (§ 2-5 andre ledd). Formålet stemmer med § 2-2 tredje ledd."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør få med § 2-5."
+  },
+  {
+   "id": "bv-hjelpetiltak",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3-1 første ledd: barnevernstjenesten «skal tilby og iverksette hjelpetiltak» når barnet har «et særlig behov for hjelp». Nasjonale vilkår; forskriftsheimelen i andre ledd er departementets."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet gjengir § 3-1 første ledd («bidra til positiv endring hos barnet eller i familien»). Vedtak om hjelpetiltak er riktig resultat."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "bv-fosterhjem",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 9-5, § 9-6 og § 9-10 gir nasjonale plikter; ingen forskriftsheimel for kommunen."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet treffer § 9-10 første ledd (kontrollere at barnet «får forsvarlig omsorg i fosterhjemmet»). Resultatet er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "«Tilsynsfører» er ikke lovens ord; fosterhjemsforskriften § 18 og § 19 bruker «tilsynsperson». Resultatet kan også nevne «godtgjøring og utgiftsdekning» til fosterforeldrene (§ 9-6 andre ledd). Masteren har to ansvarlige kommuner (merknaden står)."
+  },
+  {
+   "id": "bv-ettervern",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3-6 gir nasjonale vilkår og aldersgrense («frem til ungdommen fyller 25 år»). Ingen forskriftsheimel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3-6 andre ledd: «Avgjørelse om at tiltak skal videreføres, erstattes eller opphøre, er enkeltvedtak.» Målgruppen 18–25 år stemmer (tiltak før 18 år, samtykke)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "int-intro",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 8 første ledd gir «rett og plikt», § 12 andre ledd pålegger vedtak innen tre måneder, og § 13 tredje ledd og § 19 binder varighet og stønad nasjonalt. Ingen forskriftsheimel for kommunen. Merk at § 8 tredje ledd («Kommunen kan tilby introduksjonsprogram» til familiemedlemmer, personer over 55 år og personer bosatt uten avtale) er reelt lokalt skjønn, men det gjelder en annen gruppe enn rettighetsgruppen i masteren."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Gi nyankomne innvandrere grunnleggende kvalifisering for arbeid eller utdanning og økonomisk selvstendighet.",
+     "malgruppe": [
+      "Innvandrere 18–55 år med oppholdstillatelse etter integreringsloven § 9 (flyktninger, kollektiv beskyttelse, familiemedlemmer m.fl.) som er bosatt i kommunen etter avtale eller unntatt fra avtalekravet, og som har bodd i en kommune i mindre enn to år"
+     ]
+    },
+    "begrunnelse": "Målgruppen er for snever. § 8 første ledd gjelder «Innvandrere mellom 18 og 55 år som har fått innvilget en oppholdstillatelse som nevnt i § 9», og § 9 omfatter også kollektiv beskyttelse og familiemedlemmer (bokstav e og f). Etter § 8 andre ledd gjelder kravet om bosetting etter avtale ikke for familiemedlemmer. Personen må ha bodd i en kommune «i mindre enn to år» (§ 8 første ledd tredje punktum). Formålet bør følge lovens ord (§ 1: «innvandrere», «økonomisk selvstendige»). Resultatet stemmer (§ 12 andre ledd, § 19)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør få med § 14 (deltakere uten videregående utdanning) ved siden av § 13. Kommunens kan-tilbud etter § 8 tredje ledd bør enten være en egen handling, eller løfte nivået til lokalt_skjonn hvis masteren skal dekke den gruppen."
+  },
+  {
+   "id": "int-norsk",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 26 gir rett og plikt etter nasjonale vilkår, og § 30 første ledd pålegger kommunen å treffe vedtak. Forskriftsheimelen om innholdet er departementets (§ 30 sjette ledd). § 26 sjuende ledd («Kommunen kan tilby opplæring ... til andre») er lokalt skjønn for en annen gruppe enn masterens."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet stemmer med § 1. Målgruppen stemmer med § 26 første og tredje ledd (18–67 år, rett og plikt eller bare plikt). Vedtak om opplæring stemmer med § 30 første ledd."
+   },
+   "bindende_konflikt": null,
+   "annet": "§ 30 fjerde ledd («Kommunen kan kreve at personer som omfattes av § 26 tredje og sjuende ledd, betaler for opplæringen») hører i fasetten lokal_pris. Resultatet kan også nevne deltakerbevis (§ 30 femte ledd)."
+  },
+  {
+   "id": "int-fritak",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Fritak «kan» gis når særlige helsemessige eller andre tungtveiende årsaker hindrer deltakelse (integreringsloven § 29 andre ledd); kommunen «kan beslutte» at fritaket også gir bortfall av retten (integreringsforskriften § 23 tredje ledd, § 24 andre ledd)."
+    },
+    "begrunnelse": "Fritak for den som dokumenterer kunnskaper er nasjonalt bundet: integreringsforskriften § 23 første ledd og § 24 første ledd sier at fritak «gis etter søknad hvis den enkelte kan dokumentere». Men § 29 andre ledd er et «kan»-vedtak etter samlet vurdering: «Det kan gis fritak dersom det foreligger særlige helsemessige eller andre tungtveiende årsaker». Kommunen «kan beslutte» om fritaket også fjerner retten til opplæring (forskriften § 23 tredje ledd). Etter definisjonen er fritak et typisk «kan»-vedtak, og det sterkeste nivået som gjelder brukerne er lokalt_skjonn. Ingen forskriftsheimel for kommunen (§ 29 tredje ledd gjelder departementet)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet dekker begge grunnlagene i § 29 (kunnskaper og «særlige helsemessige eller andre tungtveiende årsaker»). Vedtak om fritak og målgruppen stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": "Hjemmelen bør få med integreringsforskriften §§ 23–25."
+  },
+  {
+   "id": "gravferd-kommune",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Gravplassloven § 9 femte ledd: «Dersom ingen sørger for gravferd, skal denne besørges av kommunen». Plikten er nasjonal. At kommunen «kan kreve utgiftene ved gravferden dekket av dødsboet», er pris og teller ikke."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 9 femte ledd. Ansvaret ligger hos kommunen der avdøde hadde bopel, ellers der dødsfallet skjedde."
+   },
+   "bindende_konflikt": null,
+   "annet": "Kravet mot dødsboet kan føres i fasetten lokal_pris."
+  },
+  {
+   "id": "eskatt-klage",
+   "niva": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Selve klageordningen er nasjonal: klagerett og frist i § 19 første ledd («innan seks veker»), avgjørelse av kommunen eller «ei nemnd som kommunestyret vel» (§ 20), og omtaksering etter § 8 A-3 femte og sjette ledd. At kommunestyret velger nemnda, er organisering og teller ikke. Det som varierer, er de materielle reglene klagen prøves mot: satser og regler (§ 10), botnfrådrag (§ 11 andre ledd), ulike skattøyre (§ 12) og fritak (§ 7). Det er generelle vedtak fra kommunestyret, men de gjelder utskrivingen, ikke klagen. Måles masteren på klageordningen, er nivået nasjonalt_lik; måles den på reglene klagen prøver, er lokal_forskrift_mulig forsvarlig (som for bhg-tilsyn). Hvis nivået beholdes, bør hjemmelen være «eigedomsskattelova § 7, § 10, § 11 andre ledd, § 12». Feltet lokalt_skjonn beskriver generelle regler, ikke skjønn i klagebehandlingen."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Avgjørelse av klagen på utskrevet eiendomsskatt eller takst (kommunen tar klagen til følge, eller klagenemnda avgjør den), eller ny takst ved omtaksering.",
+     "malgruppe": [
+      "Skattytere i kommuner med eiendomsskatt, også leietaker som svarer skatten"
+     ]
+    },
+    "begrunnelse": "«Ny behandling» beskriver kommunens aktivitet. Det skattyteren får, er en avgjørelse av klagen (§ 20: avgjort av nemnda «dersom ikkje kommunen tar klagen til følgje») eller en ny takst (§ 8 A-3 femte og sjette ledd). Klageretten tilhører «Skattytaren», og leietaker som svarer skatten kan klage over verdien (§ 19 tredje ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "eskatt-ettergivelse",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Formannskapet «kan» sette ned eller ettergi skatten når særlige grunner gjør full innkreving «særs urimeleg» (eigedomsskattelova § 28)."
+    },
+    "begrunnelse": "Nivået lokalt_skjonn er riktig: § 28: «kan skatten setjast ned eller ettergjevast av formannskapet» etter en samlet vurdering av om innkrevingen er «særs urimeleg». Men feltet lokalt_skjonn er tomt, og med nivået lokalt_skjonn må feltet beskrive skjønnet."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat stemmer med § 28. Målgruppen er skattytere."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "eskatt-fritak",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokal_forskrift_mulig",
+     "hjemmel_lokal_forskrift": "eigedomsskattelova § 7 første ledd; § 10",
+     "lokalt_skjonn": "Hvilke fritak som gjelder, vedtas lokalt"
+    },
+    "begrunnelse": "Nivået står. § 7 første ledd: «Kommunestyret kan fritaka desse eigedomane heilt eller delvis», og § 10: kommunestyret «fastset kvart år ... kva satsar og reglar» som skal brukes. Det er generelle regler kommunestyret kan vedta, som definisjonen regner som lokal_forskrift_mulig. Om vedtakene formelt er forskrift, avgjør ikke korpuset. Hjemmelen mangler § 7, som er selve kompetansen til å frita; § 10 alene gir bare den årlige rammen."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vedtak om fritak og målgruppen (stiftelser, historiske bygg, nye boliger, fritidsboliger m.m., § 7 nr. 1–5) stemmer. Formålet er sirkulært («eiendommer kommunestyret har valgt å frita»), men loven sier ikke noe mer om formålet."
+   },
+   "bindende_konflikt": null,
+   "annet": "Etter § 7 nr. 3 kan formannskapet få fullmakt til å avgjøre enkeltsaker om fritak for nye boliger."
+  },
+  {
+   "id": "bhg-ask",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 39 gir nasjonale plikter og ingen forskriftsheimel."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Bruk av egnede kommunikasjonsformer og nødvendige kommunikasjonsmidler i barnehagen; opplæring i ASK gis som del av vedtak om spesialpedagogisk hjelp (§ 35).",
+     "malgruppe": [
+      "Barn som helt eller delvis mangler funksjonell tale og har behov for ASK"
+     ]
+    },
+    "begrunnelse": "§ 39 har ingen egen vedtaksregel. Første ledd er en plikt for barnehagen (barnet «skal få bruke egnede kommunikasjonsformer og nødvendige kommunikasjonsmidler i barnehagen»), og andre ledd sier at «Spesialpedagogisk hjelp etter § 31 inkluderer nødvendig opplæring» i ASK. «Enkeltvedtak om ASK» er derfor feil rettsvirkning. Målgruppen «Barn i barnehagealder» er for vid; loven gjelder barn som «helt eller delvis mangler funksjonell tale»."
+   },
+   "bindende_konflikt": null,
+   "annet": "Vurder om masteren bør være en handling under bhg-spesped (kornethet)."
+  },
+  {
+   "id": "bv-akutt",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§§ 4-1 til 4-6 har nasjonale vilkår (for eksempel «fare for at barnet blir vesentlig skadelidende»). Ingen forskriftsheimel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål, resultat og målgruppe stemmer. Akuttvedtak faller bort hvis begjæring til nemnda ikke foreligger innen fristen (§ 4-2 tredje ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "§ 4-3 (midlertidig flytteforbud) er ikke et akuttvedtak etter overskriften, men treffes av barnevernstjenestens leder i samme kapittel; tittelen kan nevne det."
+  },
+  {
+   "id": "gravferd-uenighet",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 9 tredje ledd: avgjørelsen treffes av kommunen «på grunnlag av bestemmelsene i første og annet ledd», det vil si erklæringen og rekkefølgen av etterlatte. Det er rettsanvendelse etter nasjonale regler."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat stemmer med § 9 tredje ledd. Målgruppen er pårørende (etterlatte)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Avgjørelsen «kan ikke påklages» (§ 9 tredje ledd); det kan stå i masteren. Fjerde ledd (ansvaret for graven) er en egen avgjørelse og kan være en handling under masteren."
+  }
+ ]
+}

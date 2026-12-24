@@ -27,11 +27,13 @@ viser hvilken regel oppslaget gir.
 
 | Regel | Presisjon (Wilson 95 %) | k/n | Dato | Kilde |
 |---|---|---|---|---|
-| begrepsregister-forekomst-m1 | 0,96 (0,85–0,99) | 43/45 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra definisjonslistene, fire kriterier: begrep, term, hjemmel, eier) |
+| begrepsregister-forekomst-m1 | 0,99 (0,95–1,00) | 102/103 | 2026-12-25 | begrepsregister-utkast/runde2-haleparentes/runde2-jurist.md (etter rettingen av hale-parentesen: 59/60 rettede termer og de 43 uendrede fra runde 1; før: 0,96, 43/45) |
 | begrepsregister-forekomst-m11 | 1,00 (0,87–1,00) | 25/25 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra de egne definisjonsbestemmelsene) |
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
 | kommunemaster-skjemakobling | 0,85 (0,74–0,92) | 51/60 | 2026-12-24 | tjenester/kommune-mastere/presisjon/maling.json (to agenter, begge må si riktig; under terskelen, så forslag) |
-| kommunemaster-liste (nivå) | 0,82 (0,70–0,89) | 49/60 | 2026-12-24 | samme fil; den svakeste dimensjonen etter hjemmelsrunden, formål og resultat 0,90 (0,80–0,95); under terskelen (før: hjemmelen, 0,70, 42/60) |
+| kommunemaster-liste (nivå) | 0,85 (0,74–0,92) | 51/60 | 2026-12-25 | tjenester/kommune-mastere/presisjon/maling-niva.json; den svakeste dimensjonen etter nivårunden; under terskelen (før: 0,82, 49/60) |
+| kommunemaster-niva | 0,85 (0,74–0,92) | 51/60 | 2026-12-25 | samme fil (to nye agenter etter nivårunden, 60 av 177, frø 20261229; under terskelen, usikker; ni rettet etter målingen; før: 0,82, 49/60) |
+| kommunemaster-formal-resultat | 0,93 (0,84–0,97) | 56/60 | 2026-12-25 | samme fil (over terskelen, sikker per master unntatt fire rettet etter målingen; før: 0,90, 54/60) |
 | kommunemaster-hjemmel | 0,97 (0,89–0,99) | 58/60 | 2026-12-24 | tjenester/kommune-mastere/presisjon/maling-hjemmel.json (to nye agenter etter hjemmelsrunden, 60 av 177; over terskelen, sikker per master unntatt fire; før: 0,70, 42/60) |
 | kommunemaster-lokale-forskrifter | 0,93 (0,84–0,97) | 56/60 | 2026-12-24 | tjenester/kommune-mastere/presisjon/maling-lokale.json (reell forskrift og kobling; hver for seg 0,98 og 0,95, begge over terskelen, så sikker; hjemmelen 6/31, ikke sikker) |
 | skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |

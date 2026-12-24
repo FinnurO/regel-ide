@@ -1,0 +1,626 @@
+{
+ "gruppe": 4,
+ "vurderinger": [
+  {
+   "id": "alk-salg",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Alkoholloven § 3-7 andre ledd: «Kommunestyret kan generelt for kommunen ... innskrenke eller utvide tiden for salg». Generell salgstid er lokal forskrift om innholdet i bevillingen; i kraft. Lokalt skjønn om antall er reelt (§ 1-7a andre ledd: «ikke skal gis mer enn et bestemt antall bevillinger»)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Salgsbevilling til næringsdrivende er riktig. Varigheten er «inntil 4 år» for gruppe 1 (§ 1-6 andre ledd); «vanligvis fire år» er en akseptabel forenkling."
+   },
+   "bindende_konflikt": null,
+   "annet": "Formålet beskriver hva, ikke hvorfor; lovens formål er å «begrense ... de samfunnsmessige og individuelle skader som alkoholbruk kan innebære» (§ 1-1). Kan med fordel brukes i alle alkoholmasterne. Lokalt skjønn kan også vise til § 1-7a første ledd (antall, stedets karakter, beliggenhet m.m.)."
+  },
+  {
+   "id": "alk-skjenk",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Alkoholloven § 4-4 andre ledd: «Kommunestyret kan generelt for kommunen eller for det enkelte skjenkested innskrenke eller utvide tiden for skjenking». I kraft. Antall og vilkår er reelt lokalt skjønn (§ 1-7a første og andre ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Skjenkebevilling til serveringssteder er riktig (§ 4-2, § 1-7 første ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "alk-enkelt",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Skjenketider fastsatt generelt etter alkoholloven § 4-4 andre ledd gjelder all skjenking, også for en enkelt anledning (§ 1-6 andre ledd: «for en enkelt bestemt anledning»). I kraft."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Bevilling for én anledning til arrangør er riktig (§ 1-6 andre ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "lokalt_skjonn er tomt, men kommunens skjønn etter § 1-7a første ledd («kan kommunen blant annet legge vekt på ... stedets karakter ... hensynet til lokalmiljøet») gjelder også her, som i alk-skjenk. Bør fylles likt med alk-skjenk for konsekvens. Hjemmel bør også nevne § 1-7 første ledd."
+  },
+  {
+   "id": "alk-ambulerende",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Skjenketid etter alkoholloven § 4-4 andre ledd («generelt for kommunen») gjelder også skjenking etter ambulerende bevilling. I kraft."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4-5: bevillingen er «ikke ... knyttet til bestemt person eller skjenkested» og kan tillates utøvd på et sted «som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap». Resultat og målgruppe stemmer."
+   },
+   "bindende_konflikt": null,
+   "annet": "pliktart «plikt» passer ikke: § 4-5 «Kommunestyret kan gi en eller flere bevillinger» – det er en kompetanse, ikke en plikt. Bør være pliktart kompetanse."
+  },
+  {
+   "id": "alk-kunnskapsprove",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Alkoholforskriften § 5-2 første ledd: «Kommunen er ansvarlig for å avholde kunnskapsprøver for styrere og stedfortredere». Innholdet er nasjonalt (§ 1-7c sjette/syvende ledd gir departementet forskriftskompetanse); ingen kommunal forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat stemmer med § 1-7c tredje ledd («dokumentert kunnskap om alkoholloven») og forskriften § 5-1."
+   },
+   "bindende_konflikt": null,
+   "annet": "Målgruppen kan utvides: kommunen skal også prøve «sine kontrollører» (§ 5-2 første ledd) og kan prøve «kandidater uten tilknytning til virksomhet med bevilling» (§ 5-2 fjerde ledd)."
+  },
+  {
+   "id": "serv-etablererprove",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Prøvens innhold er nasjonalt (forskrift om etablererprøve § 2 og § 5: «50 spørsmål ... minst 40»). Gebyret (§ 7) er pris og riktig lagt i lokal_pris."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Serveringsloven § 5 og forskriften § 1 og § 6 («Ved bestått etablererprøve utsteder kommunen bevis»). Riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": "Kommunen kan også avholde prøve for kandidater uten tilknytning (forskriften § 3 andre ledd); kan nevnes i målgruppen."
+  },
+  {
+   "id": "serv-bevilling",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Serveringsloven § 15 første ledd: «Kommunen kan i forskrift fastsette åpningstider for de serveringsstedene som ligger i kommunen». I kraft. Selve bevillingen er rettskrav (§ 3 andre ledd: «Bevilling skal gis dersom kravene ... er oppfylt»), men åpningstidsforskriften gjelder brukerne av tjenesten."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Serveringsbevilling til den som driver serveringssted er riktig. Formålet er noe snevert i forhold til § 1 («sikre forsvarlig drift av serveringssteder»), men ikke feil."
+   },
+   "bindende_konflikt": null,
+   "annet": "Presiser hjemmel_lokal_forskrift til «serveringsloven § 15 første ledd» (definisjonene krever paragraf og ledd)."
+  },
+  {
+   "id": "film-konsesjon",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Film- og videogramlova § 2 fjerde ledd: «Kommunane kan fastsetje vilkår for løyve til framsyning av film og videogram». Generelle vilkår er forskrift i materiell forstand. I samsvar med bindende_niva. I kraft."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 2 første ledd: framsyning «i næring» krever «løyve frå kommunestyret»; løyve for «opptil fem år» (andre ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Loven bruker «løyve», ikke «konsesjon»; vurder å skrive «Løyve til framsyning av film (inntil fem år)»."
+  },
+  {
+   "id": "oljetank",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om kommunens myndighet etter forurensningsloven § 7 første ledd nr. 2: kommunen kan fastsette forskrift etter forurl. § 9 om «tiltak for å motvirke fare for forurensning fra nedgravde oljetanker»; § 4 første ledd nr. 1 likeså. I kraft (2025-01-01). Pliktart kompetanse passer."
+   },
+   "formal_resultat": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Formålet stemmer med § 7 første ledd nr. 2. Resultatet (registrering eller godkjent sanering) følger av forurensningsforskriften kap. 1, som ikke er i korpuset (bare som utkast); kan ikke kontrolleres."
+   },
+   "bindende_konflikt": null,
+   "annet": "Presiser hjemmel_lokal_forskrift til «forskrift om kommunens myndighet etter forurensningsloven § 4 første ledd bokstav a og § 7 første ledd nr. 2»."
+  },
+  {
+   "id": "forurenset-grunn",
+   "niva": {
+    "dom": "feil",
+    "forslag": null,
+    "begrunnelse": "Eneste hjemmel som er oppgitt, forskrift om kommunens myndighet § 6 første ledd nr. 3, gjelder bare gebyr («forskrift om gebyr ... vedrørende opprydding i forurenset grunn»), og pris teller ikke etter definisjonene. § 7 (lokale forskrifter etter forurl. § 9) nevner ikke forurensningsforskriften kap. 2. Kravene er nasjonale. Nivået står etter bindende avgjørelse; se bindende_konflikt."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 1 første ledd nr. 1 bokstav a: kommunen er myndighet etter «Kapittel 2 om opprydding i forurenset grunn ved bygge- og gravearbeider». Godkjent tiltaksplan til tiltakshaver er riktig (kap. 2 selv er ikke i korpuset)."
+   },
+   "bindende_konflikt": "Forskrift om kommunens myndighet etter forurensningsloven § 6 første ledd nr. 3 gir bare myndighet til «forskrift om gebyr ... for behandling av søknader og tilsyn i henhold til forurensningsforskriften § 2-12». § 7 første ledd, som lister områdene for lokal forskrift etter forurl. § 9, nevner ikke kapittel 2. Etter definisjonene skal gebyr stå i lokal_pris og verken løfte nivået eller oppgis som hjemmel. Lovteksten peker derfor mot nasjonalt_lik, ikke lokal_forskrift_mulig.",
+   "annet": "Gebyrhjemmelen står både i hjemmel_lokal_forskrift og i lokal_pris; den hører bare hjemme i lokal_pris."
+  },
+  {
+   "id": "gjodsel",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen «kan etter søknad» godkjenne innmarksbeite som spredeareal og gi tidsavgrenset dispensasjon etter en vurdering der det legges «særlig vekt på» virkninger for natur- og kulturlandskapsverdier (forskrift om lagring og bruk av gjødsel § 17 andre ledd og § 32 første ledd), og dispensasjon krever en «samlet vurdering» (§ 32 tredje ledd)."
+    },
+    "begrunnelse": "Ingen kommunal forskriftshjemmel (§ 31 gir bare statsforvalteren). Men begge vedtakene er «kan»-vedtak med skjønnsmessig avveining: § 17 andre ledd «Kommunen kan etter søknad godkjenne innmarksbeite», § 32 første ledd «kan etter søknad gi en tidsavgrenset dispensasjon», og etter § 32 tredje ledd må fordelen «etter en samlet vurdering, være klart større enn ulempene». Etter definisjonene er dispensasjon med samlet vurdering lokalt_skjonn, i samsvar med lb-driveplikt og lb-omdisponering."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Sikre at husdyrgjødsel og andre gjødselvarer spres på egnet areal uten forurensning eller skade på natur- og kulturlandskapsverdier.",
+     "resultat": "Vedtak om godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd), eller tidsavgrenset dispensasjon til å spre gjødsel på annet areal som ledd i etablering av innmarksbeite (§ 32 første ledd)."
+    },
+    "begrunnelse": "§ 32 første ledd gir ikke et generelt «unntak», men en «tidsavgrenset dispensasjon til å spre gjødselvare på annet areal enn godkjent spredeareal ... som ledd i etablering av innmarksbeite». Formålet er for snevert: vurderingen gjelder også «natur- og kulturlandskapsverdier» (§ 17 andre ledd), jf. § 1."
+   },
+   "bindende_konflikt": null,
+   "annet": "Statsforvalteren har dispensasjonsmyndigheten ellers (§ 32 andre ledd); masteren gjelder bare kommunens del."
+  },
+  {
+   "id": "brann-feiing",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen avgjør etter egen risikovurdering hvor ofte feiing og tilsyn skjer («ved behov», forskrift om brannforebygging § 17 første og andre ledd)."
+    },
+    "begrunnelse": "Nivået lokalt_skjonn er riktig: § 17 første ledd «feiet ved behov» og andre ledd «ført tilsyn ... ved behov» gir kommunal, risikobasert vurdering av hyppighet; ingen forskriftshjemmel om innholdet. Men feltet lokalt_skjonn nevner «Gebyr», som er pris (bevl. § 28 andre ledd) og etter definisjonene ikke skal inngå; gebyret står allerede i lokal_pris."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Feiing og tilsyn til eiere av byggverk med fyringsanlegg stemmer med § 17 og bevl. § 11 bokstav h. Registrering av ildsted følger eierens meldeplikt (§ 6 første ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "brann-bal",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om brannforebygging § 3 tredje ledd bokstav b: tillatt når «kommunestyret selv gjennom lokal forskrift har tillatt dette», og fjerde/femte ledd: forbud ved spesielt stor brannfare som «kan vedtas som forskrift». I kraft. Lokal_forskrift_mulig er riktig."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Tillatelse til å gjøre opp ild i eller nær skog og annen utmark i perioden 15. april–15. september (§ 3 tredje ledd bokstav a), eller avklaring av hva lokal forskrift tillater eller forbyr."
+    },
+    "begrunnelse": "§ 3 inneholder ingen meldeplikt; det brukeren kan få av kommunen er tillatelse (§ 3 tredje ledd: «kommunen har gitt tillatelse»). «Melding» er ikke et resultat for brukeren."
+   },
+   "bindende_konflikt": null,
+   "annet": "Presiser hjemmel_lokal_forskrift til «forskrift om brannforebygging § 3 tredje ledd bokstav b, § 3 fjerde og femte ledd». Feltet lokalt_skjonn («Lokale forbud og meldeplikt») bør endres: lokale forbud gis som forskrift (femte ledd), og meldeplikt har ingen hjemmel i § 3 (bare som vilkår i lokal forskrift). Reelt skjønn er tillatelsen i enkelttilfeller (bokstav a)."
+  },
+  {
+   "id": "brann-fyrverkeri-handel",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel om selve tillatelsen; § 9-2 andre ledd andre punktum gjelder bare gebyr (lokal_pris). Reelt skjønn: § 9-1 første ledd «kan bare gis til den som anses skikket» og «kan ellers begrenses slik vedkommende myndighet bestemmer», § 9-4 tredje ledd (unntak for mindre kjøpesenter), § 7-1 femte ledd."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tillatelse til handel med pyroteknisk vare gis av kommunen (§ 9-2 andre ledd), og til oppbevaring opp til 500 kg (§ 7-1 andre ledd). Riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": "Søknadsfristen 1. mai (§ 9-2 tredje ledd) og vilkårene i § 9-3 (fast utsalgssted, særskilt utpekt person) kan nevnes i vilkårene."
+  },
+  {
+   "id": "brann-fyrverkeri-avfyring",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om håndtering av eksplosjonsfarlig stoff § 2-10A første ledd: «kan kommunestyret selv fastsette forskrifter om begrensninger i bruk av fyrverkeri i spesifikt angitte områder ... lokale forbudssoner». I kraft. Gjelder bruken som tillatelsen gjelder."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "malgruppe": [
+      "Arrangører og andre som vil sette opp og avfyre fyrverkeri klasse II, III og IV i tettbebyggelse eller nær brannfarlige omgivelser"
+     ]
+    },
+    "begrunnelse": "§ 2-10 femte ledd gjelder all «Oppsetting og avfyring av fyrverkeri klasse II, III og IV, illuminasjon med fakler o.l.» i tettbebyggelse eller nær tørr skog, ikke bare arrangører. Formål og resultat er riktige."
+   },
+   "bindende_konflikt": null,
+   "annet": "rolle «melding» passer ikke; det er en tillatelse («uten tillatelse fra leder av brannvesenet»), altså myndighetsutovelse."
+  },
+  {
+   "id": "brann-arrangement",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Brann- og eksplosjonsvernloven § 7 tredje ledd: «Kommunestyret selv kan gi lokale forskrifter med nærmere bestemmelser om meldeplikten.» I kraft."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Sikre brannsikkerheten ved store arrangementer i byggverk eller på områder som normalt ikke brukes til slike arrangementer.",
+     "resultat": "Mottatt melding og eventuelle krav om brannsikringstiltak og begrensninger (bevl. § 7 andre ledd).",
+     "malgruppe": [
+      "Ansvarlige for store arrangementer"
+     ]
+    },
+    "begrunnelse": "§ 7 gjelder bare «store arrangementer, utstillinger, forestillinger, møter og andre tilstelninger» i byggverk eller områder «som normalt ikke benyttes til denne type arrangementer». Korpuset har ingen bestemmelse om meldeplikt for overnatting i lokaler (søk i bevl. og forskrift om brannforebygging), så formålet er for vidt."
+   },
+   "bindende_konflikt": null,
+   "annet": "Tittelen bør ikke nevne «overnatting i lokaler» som egen del; overnatting kan bare komme inn som del av et arrangement eller gjennom lokal forskrift etter § 7 tredje ledd."
+  },
+  {
+   "id": "lb-driveplikt",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Fritak er et «kan»-vedtak der kommunen vektlegger hevd, bruksstørrelse, avkastningsevne, behovet for tilleggsjord i området og søkerens livssituasjon (jordlova § 8a)."
+    },
+    "begrunnelse": "Nivået lokalt_skjonn er riktig: § 8a første ledd «kan etter søknad gi fritak», og andre ledd viser til lokale forhold («om det i området der eigedomen ligg, er bruk for jordbruksarealet som tilleggsjord»). Myndigheten er lagt til kommunen (forskrift 2003-12-08-1479 § 1 første ledd). Men feltet lokalt_skjonn er tomt og må beskrive skjønnet."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vedtak om fritak, «heilt ut eller for ei viss tid» (§ 8a første ledd), til eiere av jordbruksareal er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "lb-deling",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Samtykke beror på en samlet vurdering av bruksstruktur, vern av arealressursene, driftsmessige løsninger og ulemper for landbruket i området, og kan gis av hensyn til «busetjinga i området» (jordlova § 12 tredje og fjerde ledd)."
+    },
+    "begrunnelse": "Jordlova § 12 tredje ledd er en sammensatt skjønnsvurdering («skal det leggjast vekt på om delinga legg til rette for ein tenleg og variert bruksstruktur ... Det kan leggjast vekt på andre omsyn»), og fjerde ledd lar kommunen gi samtykke av hensyn til «busetjinga i området». Det er samme mekanisme som § 9 (lb-omdisponering) og § 8a (lb-driveplikt), som står som lokalt_skjonn. Samme mekanisme = samme nivå. Myndigheten er kommunens (forskrift 1479 § 1 første ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Samtykke til deling, eventuelt med vilkår (§ 12 femte ledd), til eiere er riktig. Formålet er dekkende (§ 12 tredje ledd, § 1)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Målgruppen kan presiseres: også forpakting, tomtefeste og bruksrett over 10 år krever samtykke (§ 12 første ledd)."
+  },
+  {
+   "id": "lb-omdisponering",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Dispensasjon gis «i særlege høve» etter «ei samla vurdering», der det skal takast omsyn til godkjende planar etter plan- og bygningslova og ulemper for landbruket i området (jordlova § 9 andre ledd)."
+    },
+    "begrunnelse": "Nivået lokalt_skjonn er riktig: § 9 andre ledd «kan i særlege høve gi dispensasjon dersom det etter ei samla vurdering» og «omsyn til godkjende planar». styres_av_lokal_plan = true er riktig. Men feltet lokalt_skjonn er tomt og må beskrive skjønnet."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Samtykke til omdisponering med mulige vilkår (§ 9 tredje ledd) til eiere er riktig. Formålet («Verne dyrka jord») stemmer med § 9 første ledd."
+   },
+   "bindende_konflikt": null,
+   "annet": "Dispensasjonen faller bort om arbeid ikke er satt i gang innen tre år (§ 9 fjerde ledd); kan stå i vilkårene."
+  },
+  {
+   "id": "lb-konsesjon",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Ved konsesjon for landbrukseiendom skal kommunen legge særlig vekt på blant annet bosettingen i området, driftsmessig god løsning og helhetlig ressursforvaltning og kulturlandskap (konsesjonsloven § 9 første ledd), og ved søknad om fritak fra boplikt også søkerens tilknytning og livssituasjon (§ 9 fjerde ledd)."
+    },
+    "begrunnelse": "Konsesjonsloven § 7 gir ikke kommunen forskriftskompetanse: «kan Kongen ved forskrift sette konsesjonsfriheten ... ut av kraft», og etter sjette ledd kan slik forskrift «bare fastsettes etter anmodning fra kommunen». Myndigheten ligger hos Landbruksdirektoratet (forskrift 2003-12-08-1479 § 6 andre ledd: «Landbruksdirektoratet fastsetter forskrift etter konsesjonsloven § 7»). Etter definisjonene er statlig forskrift med lokalt virkeområde ikke lokal forskrift; nivået vurderes ut fra hva kommunen selv avgjør. Kommunen avgjør konsesjonssaken (forskrift 1479 § 1 første ledd) etter en skjønnsmessig avveining med lokale momenter (§ 9 første ledd nr. 1: «hensynet til bosettingen i området»). Det er lokalt_skjonn, på linje med jordlova-masterne."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet stemmer med § 1 («regulere og kontrollere omsetningen av fast eiendom»). Konsesjon (også konsesjon fordi boplikten ikke skal oppfylles, § 9 fjerde ledd) til erverver er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": "Nedsatt konsesjonsgrense (statlig forskrift etter § 7 for enkeltkommuner) bør stå i «betinget», ikke i hjemmel_lokal_forskrift. Resultatet «fritak fra boplikt» er etter loven en konsesjon til nær slekt/odelsberettiget som ikke skal oppfylle boplikten (§ 9 fjerde ledd), ikke et eget fritak."
+  },
+  {
+   "id": "lb-nydyrking",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel (jordlova § 11 andre ledd gir departementet). Godkjenning etter forskrift om nydyrking § 4 første ledd («etter plan godkjent av kommunen») med nasjonale kriterier i § 5 (virkninger for «natur- og kulturlandskapsverdiene», driftsmessig gode løsninger) og § 6 (vegetasjonssone). Det er faglig vurdering etter nasjonale kriterier, ikke lokalpolitisk skjønn."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Godkjent plan for nydyrking (med mulige vilkår, § 4 andre ledd) til den som vil dyrke er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": "Grensetilfelle: § 4 gir ikke rettskrav, og § 5 andre ledd («om det ... er ønskelig å styrke driftsgrunnlaget») har et skjønnselement. Prosjektet bør bruke samme regel for nydyrking, landbruksveg og gjødsel § 17 andre ledd. Formålet kan presiseres etter § 1: hensyn til natur- og kulturlandskap og driftsmessig gode løsninger."
+  },
+  {
+   "id": "lb-landbruksveg",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel (skogbrukslova § 7 tredje ledd og jordlova § 11 tredje ledd gir departementet). Tillatelse etter forskrift om landbruksveier § 2-1 etter «landbruksfaglige og miljøfaglige vurderinger» med nasjonale momenter (§ 3-2 første ledd). Faglig vurdering etter nasjonale kriterier."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tillatelse til bygging eller ombygging av landbruksvei (§ 2-1, § 3-2 andre ledd) er riktig. Formålet kan presiseres etter § 1-1 («landbruksfaglige helhetsløsninger» og miljøverdier)."
+   },
+   "bindende_konflikt": null,
+   "annet": "myndighetskilde bør være lov_direkte/forskrift_tillagt (skogbrukslova § 7 første ledd: «etter løyve frå kommunen»), ikke delegert_statlig. Grensetilfelle for nivå som lb-nydyrking."
+  },
+  {
+   "id": "lb-vernskog",
+   "niva": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Vilkårene står i statsforvalterens forskrift (skogbrukslova § 12 første og andre ledd: «Statsforvaltaren kan gi forskrift om at skog skal vere vernskog ... Det kan også fastsetjast reglar om meldeplikt»). De regionale forskriftene er ikke i korpuset. Etter definisjonene er variasjon som skyldes statlig (regional) forskrift ikke kommunens skjønn, og den skal stå i «betinget». Om kommunen har reelt skjønn ved behandlingen av hogstmeldingen, kan ikke kontrolleres. Dersom ikke, bør nivået være nasjonalt_lik som lb-rmp (samme mekanisme). Feltet lokalt_skjonn er dessuten tomt."
+   },
+   "formal_resultat": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Formål og målgruppe stemmer med § 12 første ledd. Resultatet «Godkjent hogst» kan ikke kontrolleres uten vernskogforskriften; etter mønsteret i § 11 tredje ledd kan tiltaket settes i verk om kommunen ikke svarer innen fristen, så resultatet er heller en avklaring av meldt hogst."
+   },
+   "bindende_konflikt": null,
+   "annet": "Inkonsekvens i gruppen: lb-vernskog (lokalt_skjonn) og lb-rmp (nasjonalt_lik) har samme mekanisme – vilkår i statsforvalterens regionale forskrift. De bør behandles likt, med den regionale variasjonen i «betinget»."
+  },
+  {
+   "id": "lb-smil",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel. Forskrift om spesielle miljøtiltak i jordbruket § 8 andre ledd: «Kommunen skal fastsette overordnede retningslinjer for prioritering av søknader», og § 1: tiltakene «skal prioriteres ut fra lokale målsettinger og strategier». Tildeling etter kommunens egne prioriteringer er lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet følger § 1. Tilskudd (§ 4, § 5) ved vedtak fra kommunen (§ 8 første ledd). Målgruppen er etter § 3 foretak som oppfyller vilkårene for produksjonstilskudd, og eier; «Gårdbrukere» er dekkende."
+   },
+   "bindende_konflikt": null,
+   "annet": "lokalt_skjonn kan presiseres: «Kommunens overordnede retningslinjer for prioritering av søknader (§ 8 andre ledd)»; «tiltaksstrategi» er ikke forskriftens ord."
+  },
+  {
+   "id": "lb-drenering",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vilkår (§ 3), sats («4 000 kroner per dekar», § 4) og prioritering (§ 6) er nasjonale. At kommunen setter søknadsfristen (§ 5 første ledd «innen den fristen kommunen bestemmer») er saksbehandling."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet stemmer med § 1. Tilskudd til eier eller foretak som leier (§ 3 første ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "lb-nmsk",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel. § 1: tilskudd «ut fra regionale og lokale prioriteringer», og § 3 andre ledd: «overordnede retningslinjer for prioritering av søknader» utarbeidet i dialog med statsforvalteren, kommunene og næringen. Vedtak fattes av kommunen (§ 3 første ledd). lokalt_skjonn er riktig."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet følger § 1 (verdiskaping i skogbruket og miljøverdier). Målgruppen er skogeiere med mer enn 10 daa produktiv skog (§ 2 første ledd)."
+   },
+   "bindende_konflikt": null,
+   "annet": "lokalt_skjonn kan presiseres til «Prioriteringsretningslinjer (§ 3 andre ledd)» i stedet for «tiltaksstrategi»."
+  },
+  {
+   "id": "lb-skogfond",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ordningen er nasjonal (forskrift om skogfond § 11 lister formålene). Kommunens adgang til å «avgrense utbetalingar ... for å sikre nok midlar» til skogkultur (§ 11 tredje ledd) og godkjenning av bruk i annen kommune (§ 4 andre ledd) er bundet av eiendommens behov, ikke lokalpolitisk skjønn."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet stemmer med § 1 («sikre finansiering av ei berekraftig forvaltning av skogressursane»). Utbetaling fra skogfondet til skogeier er riktig (§ 12)."
+   },
+   "bindende_konflikt": null,
+   "annet": "myndighetskilde: oppgavene er lagt til kommunen direkte i forskriften (forskrift_tillagt), ikke delegert_statlig."
+  },
+  {
+   "id": "lb-produksjonstilskudd",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vilkår og utmåling er nasjonale (§§ 2–7, satser i jordbruksavtalen); dispensasjon ligger hos statsforvalteren og Landbruksdirektoratet (§ 9 andre ledd). Kommunen fatter vedtak (§ 9 første ledd)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet stemmer med § 1 («aktivt og bærekraftig jordbruk»). Tilskudd til foretak er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "lb-avlosning",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Satser og vilkår er nasjonale (§ 2: «satsar, definisjonar, utmålingsreglar m.m. fastsett i jordbruksavtalen»; § 3). Dispensasjon ligger hos Landbruksdirektoratet og statsforvalteren (§ 9 andre ledd)."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Medvirke til å dekke kostnadene til avløsning ved egen eller barns sykdom, svangerskap, fødsel, adopsjon eller omsorgsovertakelse, og ved dødsfall.",
+     "malgruppe": [
+      "Jordbruksforetak",
+      "Gjenlevende ektefelle, samboer, forelder eller barn etter avdød jordbruker"
+     ]
+    },
+    "begrunnelse": "§ 1: «medverke til å dekkje kostnadene til avløysing ved eigen eller barns sjukdom, svangerskap, fødsel, adopsjon eller omsorgsovertaking, og ved dødsfall». Formålet «Sikre drift når gårdbrukeren er syk» er for snevert (tittelen nevner selv fødsel). Etter § 3 første ledd gis tilskuddet til «føretak», og etter § 7 kan det gis til «attlevande ektefelle, sambuar, forelder eller barn»."
+   },
+   "bindende_konflikt": null,
+   "annet": null
+  },
+  {
+   "id": "vilt-fellingstillatelse",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Viltressursloven § 42 første ledd (i kraft 2026-07-01): jakt er tillatt «dersom kommunen har gitt forskrift som åpner for slik jakt», og fellingstillatelse tildeles «basert på et fastsatt minsteareal». Hjorteviltforskriften (videreført etter § 61 andre ledd) § 5: «Kommunen fastsetter forskrift om åpning av jakt» og § 6 første ledd: «Kommunen fastsetter minsteareal ... i forskrift». Påkrevd der jakt er åpnet; i samsvar med bindende_niva."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Fellingstillatelse til godkjente vald (§ 18 første ledd, § 20 første ledd) for å forvalte bestandene (lovens § 42 tredje ledd, forskriften § 1)."
+   },
+   "bindende_konflikt": null,
+   "annet": "Tilføy «forskrift om forvaltning av hjortevilt § 6 første ledd» i hjemmel_lokal_forskrift: minstearealet er den lokale forskriften som direkte avgjør antall dyr (§ 18 tredje ledd: tellende areal dividert med minsteareal). Minstearealet i lokalt_skjonn er derfor forskrift, ikke skjønn; skjønnet er bestandsmål (§ 3) og fravik inntil 50 prosent (§ 7)."
+  },
+  {
+   "id": "vilt-vald",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Valdgodkjenning forutsetter kommunens forskrift om åpning av jakt (viltressursloven § 42 første ledd; hjorteviltforskriften § 5) og minsteareal i forskrift (§ 6 første ledd). I samsvar med bindende-avgjørelsen for fellingstillatelse (samme mekanisme)."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Godkjent vald etter søknad (§ 10, § 11 første ledd) er riktig."
+   },
+   "bindende_konflikt": null,
+   "annet": "Tilføy hjorteviltforskriften § 6 første ledd i hjemmel_lokal_forskrift. Målgruppen kan presiseres til «Jaktrettshavere (grunneiere)», jf. § 11 andre ledd."
+  },
+  {
+   "id": "vilt-skadefelling",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Viltforskriften (forskrift 2020-04-01-565, videreført etter viltressursloven § 61 andre ledd) § 3-5 første ledd: kommunen «kan etter søknad gi tillatelse» når vilkårene i § 3-3 er oppfylt; vilkårene er nasjonale (vesentlig økonomisk betydning, forebyggende tiltak forsøkt m.m.), og artslisten er fast. Ingen kommunal forskriftshjemmel."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Tillatelse til uttak av bestemte individ av arter nevnt i viltforskriften § 3-5 første ledd.",
+     "malgruppe": [
+      "Skadelidte (eiere av avling, husdyr, tamrein, skog, fisk, vann eller annen eiendom)"
+     ]
+    },
+    "begrunnelse": "§ 3-5 første ledd gjelder skade «på avling, husdyr, tamrein, skog, fisk, vann eller annen eiendom»; søker er den skadelidte, ikke bare grunneier. Tillatelsen gjelder «uttak av bestemte individ» av listede arter."
+   },
+   "bindende_konflikt": null,
+   "annet": "Merknaden om at hjemmelen må sjekkes kan lukkes: viltressursloven er i kraft fra 2026-07-01, og viltforskriften gjelder videre etter § 61 andre ledd («Forskrifter gitt i medhold av viltloven gjelder også»). myndighetskilde bør være forskrift_tillagt. Kommunens eget tiltak etter § 3-5 andre og tredje ledd (hjortevilt i tettbygde strøk, knoppsvane/kanadagås) er ikke en brukertjeneste."
+  },
+  {
+   "id": "motorferdsel",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Tillatelse etter forskrift for bruk av motorkjøretøyer i utmark § 5 er et «kan»-vedtak, og § 6 gir tillatelse «I unntakstilfelle» der søkeren påviser «et særlig behov» som vurderes mot «et mål om å redusere motorferdselen til et minimum»; motorferdselloven § 6 krever «særlige grunner»."
+    },
+    "begrunnelse": "Den oppgitte hjemmelen gjelder ikke denne tjenesten. Forskriften § 4a andre ledd gir kommunen kompetanse til å fastsette snøscooterløyper og «i forskrift gi bestemmelser om bruken av løypene»; det regulerer kjøring i løyper som ikke krever dispensasjon, ikke vilkårene for dispensasjon. Lovens § 4a andre ledd gir bare departementet adgang til å gi kommunen myndighet. Etter definisjonene teller ikke forskriftskompetanse som ikke gjelder tjenesten. Selve dispensasjonen er et typisk «kan»-vedtak med samlet vurdering (forskriften § 6), altså lokalt_skjonn. «Gebyr» i lokalt_skjonn er pris og har dessuten ingen hjemmel i korpuset."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Formålet følger lovens § 1 («regulere motorferdselen i utmark og vassdrag med sikte på å verne om naturmiljøet og fremme trivselen»). Tillatelse (dispensasjon) etter søknad er riktig resultat."
+   },
+   "bindende_konflikt": null,
+   "annet": "Snøscooterløyper (forskriften § 4a andre ledd) og kommunal forskrift om landing/motorfartøy (lovens § 5 første ledd) bør eventuelt være egne mastere med nivå lokal_forskrift_mulig/påkrevd. Målgruppen kan presiseres: hytteeiere, funksjonshemmede og fastboende i utmarksnæring (forskriften § 5) er ikke nødvendigvis innbyggere. Motorferdselloven 2026 er ikke i kraft (ikraft ukjent i korpuset); 1977-loven gjelder."
+  },
+  {
+   "id": "brann-bekymring",
+   "niva": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ingen kommunal forskriftshjemmel om behandlingen. Kommunen fører tilsyn etter loven (bevl. § 32) og gir nødvendige pålegg (§ 37 første ledd). Bevl. § 13 fjerde ledd (lokal forskrift om tilsyn med andre byggverk) styrer ikke behandlingen av en melding."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "resultat": "Avklaring av meldingen: forholdet blir vurdert og, om nødvendig, fulgt opp med pålegg eller bruksforbud overfor den ansvarlige (bevl. § 37)."
+    },
+    "begrunnelse": "Definisjonene sier at resultatet ikke skal beskrive kommunens egen aktivitet («tilsyn»). «Undersøkelse, tilsyn og eventuelt pålegg» er kommunens aktivitet; den som melder får en avklaring."
+   },
+   "bindende_konflikt": null,
+   "annet": "Bevl. § 13 fjerde ledd bør tas ut av hjemmelsfeltet; den gjelder ikke denne tjenesten."
+  },
+  {
+   "id": "vilt-ettersok",
+   "niva": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Viltressursloven § 55 første ledd: «Kommunen skal i rimelig utstrekning sørge for ettersøk og om nødvendig avliving». Ingen forskriftshjemmel for kommunen. «I rimelig utstrekning» kan leses som en nasjonal rettslig standard (nasjonalt_lik) eller som at omfanget avhenger av kommunens ressurser og organisering (lokalt_skjonn etter definisjonene: «prioritering etter kommunens ressurser»). Lovteksten avgjør ikke spørsmålet."
+   },
+   "formal_resultat": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Ettersøk og eventuell avliving, og håndtering av avlivet vilt (§ 55 første ledd). Formålet (hindre unødig lidelse) er rimelig, selv om loven ikke sier det uttrykkelig."
+   },
+   "bindende_konflikt": null,
+   "annet": "Resultatet kan utvides med «og håndtering av avlivet vilt» (§ 55 første ledd). Ved store rovdyr avgjør statsforvalteren den videre gjennomføringen (§ 55 andre ledd)."
+  },
+  {
+   "id": "vilt-fond",
+   "niva": {
+    "dom": "feil",
+    "forslag": {
+     "niva": "lokalt_skjonn",
+     "hjemmel_lokal_forskrift": null,
+     "lokalt_skjonn": "Kommunen fordeler tilskudd fra viltfondet etter egne prioriteringer innenfor formålene i forskrift om kommunale og fylkeskommunale viltfond § 5."
+    },
+    "begrunnelse": "Den eneste kommunale forskriftshjemmelen, viltressursloven § 9 fjerde ledd andre punktum («Kommunen kan gi forskrift om fastsetting og innkreving av fellingsavgift»), gjelder satser for en avgift brukerne betaler, altså pris (lokal_pris), som etter definisjonene ikke løfter nivået. Tilskudd fra fondet fordeles etter kommunens skjønn innenfor rammene i forskriften § 5 («Fondet kan brukes til ...»). Usikkert om prosjektet regner fellingsavgift som pris; gjør det ikke det, er nivået lokal_forskrift_pakrevd, fordi forskriften § 6 første ledd sier at satsene «skal fastsettes av kommunen gjennom forskrift». lokal_forskrift_mulig er uansett feil."
+   },
+   "formal_resultat": {
+    "dom": "feil",
+    "forslag": {
+     "formal": "Fremme viltforvaltningen i kommunen (viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 1).",
+     "resultat": "Tilskudd fra det kommunale viltfondet til tiltak som fremmer viltforvaltning, kunnskap om vilt, jaktorganisering eller forebygging av hjorteviltskader.",
+     "malgruppe": [
+      "Organisasjoner, vald, jaktrettshavere og enkeltpersoner som gjennomfører viltforvaltningstiltak"
+     ]
+    },
+    "begrunnelse": "Fellingsavgiften er en plikt for jaktrettshaver, ikke noe brukeren får. Forskriften § 5 nr. 1 gir tilskudd til tiltak «i regi av organisasjoner, enkeltpersoner eller kommunen selv», så målgruppen er videre enn jaktrettshavere."
+   },
+   "bindende_konflikt": null,
+   "annet": "Fellingsavgiften bør stå i lokal_pris (hjemmel viltressursloven § 9 fjerde ledd andre punktum; forskriften § 6 første ledd, form forskrift). Forskriften § 1 andre ledd nevner bare elg og hjort, mens loven § 9 fjerde ledd (nyere og overordnet) nevner også rådyr; «betinget» bør følge loven, slik den gjør."
+  },
+  {
+   "id": "lb-rmp",
+   "niva": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Hjemmelen (statsforvalterens regionale forskrifter) er ikke i korpuset. Etter definisjonene er statlig regional forskrift ikke kommunens skjønn, og nivået vurderes ut fra hva kommunen selv kan bestemme; nasjonalt_lik med regional variasjon i «betinget» er da i tråd med reglene, men kan ikke kontrolleres."
+   },
+   "formal_resultat": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Formål og resultat kan ikke kontrolleres uten de regionale forskriftene."
+   },
+   "bindende_konflikt": null,
+   "annet": "Skriv den regionale variasjonen i «betinget» (for eksempel «Vilkår og satser fastsettes i statsforvalterens regionale forskrift og varierer mellom fylker»). Behandles likt med lb-vernskog (samme mekanisme)."
+  }
+ ]
+}

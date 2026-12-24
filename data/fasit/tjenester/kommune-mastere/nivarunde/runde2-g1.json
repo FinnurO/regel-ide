@@ -1,0 +1,26 @@
+{
+ "replikker": [
+  {
+   "id": "bibliotek",
+   "svar": "presiserer",
+   "begrunnelse": "Godtar lokalt_skjonn og at spørsmålet om reglementet er forskrift settes på uklarhetslista: § 4 tredje ledd sier bare «Kommunen fastsetter reglement for folkebiblioteket», og korpuset viser ikke at det binder brukerne. Men et reglement er en regel, ikke skjønn, og skjønnet bør derfor knyttes til det kommunen fritt bestemmer om tilbudet: § 4 første ledd sier bare at «alle kommuner [skal] ha et folkebibliotek», og § 1 gir formål («gratis til disposisjon»), men ingen standard for omfang eller åpningstid. Teksten bør vise til § 4 første ledd i tillegg.",
+   "endelig_forslag": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Tilbud, omfang og åpningstid fastsettes av kommunen, og kommunen fastsetter reglement for biblioteket (folkebibliotekloven § 4 første og tredje ledd)"
+   }
+  },
+  {
+   "id": "skole-fritak-vurdering",
+   "svar": "godtar",
+   "begrunnelse": "Etter den presiserte regelen er § 9-24 et begunstigende «kan»-vedtak uten rettskrav: «Rektor sjølv kan etter søknad frita elevar i grunnskolen frå eksamen dersom det ligg føre tungtvegande grunnar.» Det står i hjemmelen, og den sterkeste mekanismen avgjør, så nivået blir lokalt_skjonn. Resten er rettigheter (§ 9-19 «skal få fritak», § 9-20, § 9-21 og § 9-23 «har rett»), som skjønnsteksten sier riktig. Rektor handler for kommunen, så dette er kommunens skjønn.",
+   "endelig_forslag": null
+  },
+  {
+   "id": "skole-skolebytte",
+   "svar": "godtar",
+   "begrunnelse": "Pålagt skolebytte er et inngrep med nasjonale vilkår: § 13-2 første ledd «kan gjere vedtak ... dersom oppførselen ... går alvorleg ut over tryggleiken eller læringa». «Kan» verner eleven, jf. andre ledd: «Ein elev skal ikkje flyttast dersom mindre inngripande tiltak vil kunne avhjelpe situasjonen». Ingenting overlater uttrykkelig til kommunen å prioritere eller la være å forfølge. Etter inngrepsregelen står nasjonalt_lik.",
+   "endelig_forslag": null
+  }
+ ]
+}

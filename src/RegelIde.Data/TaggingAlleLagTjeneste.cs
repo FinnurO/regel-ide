@@ -399,7 +399,7 @@ public sealed class TaggingAlleLagTjeneste(RegelIdeDbContext db, VirksomhetOppsl
         db.ChangeTracker.Clear();
         return b.Id;
     }
-    private const int Kontekstlengde = 30;
+    internal const int Kontekstlengde = 30; // [ENDRET 2026-12-24] internal: BegrepHaleparentesRettingTjeneste regner konteksten på samme måte
 
     private sealed record Plan(string Lag, Guid RettskildeId, string Eid, int Start, int Slutt, string Sitat, string Kind, Guid RefId, string Kilde,
         string KildeDetalj, string Tekst, string Referanse, string Referansetype, string? Definisjon = null, string? Utfall = null);

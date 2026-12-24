@@ -65,6 +65,14 @@ Migrasjonen er `20261224104304_KommunemasterLokalVariasjon`. Koden står i `src/
   korpuset, har `hjemmel_usikker` og står som usikre for hjemmelen. `beslutninger.json` har hver avgjørelse med begrunnelse.
   `slaa_opp_lover.py` har fått 11 nye forskrifter, og `hjemmeltekst.py` leser paragrafer med bokstav etter bindestreken (§ 2-10A).
   Hjemlene med node økte fra 302 til 361; 20 står uløst (lover utenfor korpuset og bevisst ukoblede tekster).
+- [Ny, nivårunden 2026-12-24] **Nivårunden** (`kommune-mastere/nivarunde/`): fem juristagenter kontrollerte variasjonsnivået (hjemmel for
+  lokal forskrift med paragraf og ledd, lokalt skjønn, lik i hele landet, påkrevd) og formål og resultat på alle 177 mastere mot korpuset,
+  etter definisjonene i `presisjon/definisjoner-niva.md` (pris teller ikke; statens og statsforvalterens forskrift er ikke lokal forskrift;
+  et inngrep kommunen «kan» gjøre når nasjonale vilkår er oppfylt, er ikke skjønn). 100 mastere er rettet i `rettelser.json`
+  (`rettet_i_nivarunden`): nivå 22, hjemmel for lokal forskrift 22, lokalt skjønn 54, formål 21, resultat 24, målgruppe 33, styres av lokal
+  plan 4, betinget 7 og lokal pris 1. Uenighetene ble avgjort i runde 2 (`runde2-g1..g4.json`); ingen står igjen, men fem spørsmål står på
+  uklarhetslista (§9). De bindende nivåene er fulgt. Ni mastere er rettet etter målingen (§7). `beslutninger.json` har hver endring med
+  fra, til og grunnlag. Lovpålagte per nivå: lik i hele landet 73 (før 87), lokalt skjønn 56 (39), lokal forskrift mulig 29 (31), påkrevd 8 (9).
 - **Tallene:** 166 lovpålagte, 11 kompetanser og 36 tilleggstyper. 40 kandidater er tatt ut (handling 10, dublett 4, statlig 1, uklarhet 2,
   aktørplikt 3, intern 20). 11 092 av 15 256 skjema er tildelt (8 941 til lovpålagte og kompetanser, 2 151 til tilleggstyper).
 
@@ -99,6 +107,11 @@ kopi som allerede hadde importen fra 2026-12-24): mastere 177 oppdaterte og 36 u
 uendrede; instanser 0 nye forslag (11 850 fantes), uendret fordi skjemakoblingen fortsatt er under terskelen; avvik 22 nye, 262
 oppdaterte, 25 historiske og 14 nye instanser, kontroll 1 741 uendrede. Samme rekkefølge gjelder mot den delte basen; migrasjonen er
 allerede kjørt.
+
+[Ny, nivårunden 2026-12-24] Samme rekkefølge gjelder etter nivårunden. Ventet utfall: mastere oppdaterer nivå, hjemmel for lokal
+forskrift, formål, resultat, målgruppe og merknader (lokalt skjønn, betinget og «målt sikre» for formål og resultat); instanser
+uendret, fordi skjemakoblingen fortsatt er under terskelen; avvik endres for postene som er koblet på nytt (§6). Kjøringen mot
+testkopien er ikke gjort: disken hadde under 10 GB ledig (CLAUDE.md §25). Testen `Den_ekte_fasitfila_leses...` leser den nye fasitfila.
 
 ## 6. Lokale regler fra kommunenes egne nettsider
 
@@ -143,6 +156,12 @@ uten lovdata.no.
 private avløpsanlegg) er rettet i `lag_avvik.py` etter målingen. Regelen er `kommunemaster-lokale-forskrifter` i presisjonsregisteret.
 Resten av biblioteket er fortsatt «mulig lokal regel».
 
+[Ny, nivårunden 2026-12-24] Etter nivårunden er koblingen kjørt på nytt: 1 561 poster koblet og 1 740 avvik (før 1 562 og 1 741), 235 sikre
+(før 236). Endret kobling: 3 viltforskrifter til fellingsavgift (viltfond), 1 ordensreglement til voksenopplæring, 3 retningslinjer for
+skoleskyss og 1 motorferdselsforskrift er ikke lenger koblet, og Sandnes' vedtekt om frikjøp av parkeringsplass er ikke lenger koblet til
+beboerparkering (den var en av de sikre). De 3 retningslinjene for skoleskyss står som `mulige_nivafeil`, fordi skoleskyss nå er lik i hele
+landet.
+
 ## 7. Presisjonen
 
 To juristagenter per utvalg, uten tilgang til juristrundens filer. Riktig = begge sier riktig; usikker teller som feil. Utvalgene og
@@ -152,8 +171,10 @@ svarene ligger i `kommune-mastere/presisjon/` (`lag_utvalg.py`, `mal.py`, `malin
 |---|---|---|---|
 | Hjemmel, før hjemmelsrunden | 60 av 166 lovpålagte (20261225) | 42 | 0,70 (0,57–0,80) |
 | Hjemmel, etter hjemmelsrunden | 60 av alle 177 (20261227), to nye agenter | 58 | 0,97 (0,89–0,99) |
-| Variasjonsnivå | samme | 49 | 0,82 (0,70–0,89) |
-| Formål og resultat | samme | 54 | 0,90 (0,80–0,95) |
+| Variasjonsnivå, før nivårunden | 60 av 166 lovpålagte (20261225) | 49 | 0,82 (0,70–0,89) |
+| Formål og resultat, før nivårunden | samme | 54 | 0,90 (0,80–0,95) |
+| Variasjonsnivå, etter nivårunden | 60 av alle 177 (20261229), to nye agenter | 51 | 0,85 (0,74–0,92) |
+| Formål og resultat, etter nivårunden | samme | 56 | 0,93 (0,84–0,97) |
 | Skjema til master | 60 av 11 092 tildelte (20261226) | 51 | 0,85 (0,74–0,92) |
 
 Ingen holdt terskelen (0,9 og nedre grense 0,8) i den første målingen. 18 feil som begge agentene var enige om, er rettet etter målingen
@@ -167,6 +188,23 @@ som sikker per master (`maling.hjemmel.status`, og en merknad i basen), unntatt 
 runden. Variasjonsnivå, formål og resultat og skjemakoblingen holder fortsatt ikke terskelen og publiseres som usikre; skjemakoblingen blir
 forslag. Reglene `kommunemaster-hjemmel`, `kommunemaster-liste` (nå nivået, 49/60, den svakeste dimensjonen), `kommunemaster-skjemakobling`
 og `kommunemaster-lokale-forskrifter` står i `data/fasit/presisjon.json` og `data/fasit/PRESISJON.md`.
+
+[Ny, nivårunden 2026-12-25] Variasjonsnivået og formål og resultat er målt på nytt etter nivårunden (§4) av to nye juristagenter som ikke
+hadde sett nivårunden, `rettelser.json` eller de tidligere målingene. De fikk navn, hjemmel, nivå med hjemmel for lokal forskrift og lokalt
+skjønn, formål og resultat, definisjonene og korpuset (`presisjon/lag_utvalg_niva.py`, `mal_nivarunden.py`, `svar-niva-c1.json`,
+`svar-niva-c2.json`, `maling-niva.json`). 36 av de 60 var rettet i runden.
+- **Formål og resultat:** C1 56, C2 57, begge 56 av 60, 0,93 (0,84–0,97). Holder terskelen, så formål og resultat står som sikre per master
+  (`maling.formal_resultat.status`, og en merknad i basen), unntatt fire som er rettet etter målingen og ikke målt på nytt (konsesjon,
+  skogfond, vernskog og klage på helseskadelige miljøforhold; `etter_nivamaling`).
+- **Variasjonsnivå:** C1 53, C2 51, begge 51 av 60, 0,85 (0,74–0,92). Holder ikke terskelen og står som usikkert. Rettet etter målingen
+  (begge eller én feil, og samme mekanisme som andre mastere): skadefelling og brannfarlige forhold til lokalt skjønn («kan»-vedtak og
+  tilsyn prioritert etter risiko), og BPA og helse- og omsorgstjenester til internerte og innsatte til lokalt skjønn som de andre tjenestene
+  etter helse- og omsorgstjenesteloven. Ikke rettet: ulovlighetsoppfølging og skoleplass (bindende nivå, på uklarhetslista), vernskog
+  (forskriftene er ikke i korpuset), barnehagens driftsgodkjenning og tiltak i sjø (én agent usikker, på uklarhetslista). Et nytt
+  utvalg må til før nivået kan kalles sikkert.
+
+Reglene `kommunemaster-niva` og `kommunemaster-formal-resultat` er nye; `kommunemaster-liste` er nivået, 51/60, som fortsatt er den
+svakeste dimensjonen.
 
 ## 8. Visningene
 
@@ -193,3 +231,11 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
   bemanning kan ikke kontrolleres i korpuset. Om kommunens vedtak om eiendomsskatt er forskrift, er uklart.
 - Hjemmelen i biblioteket over lokale forskrifter er utledet fra tittelen og er ikke sikker (6 av 31 bekreftet); for sykehjemsforskrifter
   er den sannsynligvis feil. Tre eldre lokale forskrifter i utvalget kan være erstattet.
+- [Ny, nivårunden 2026-12-24] Tre bindende nivåer står mot lovteksten eller målingen, uendret til prosjekteieren avgjør: ulovlighetsoppfølging
+  (hjemmelen for lokal forskrift er gebyrhjemmelen pbl. § 33-1, og begge måleagentene sa lokalt skjønn), forurenset grunn (bare en
+  gebyrforskrift) og skoleplass (§ 2-6 er en «kan»-hjemmel for skolekretser; begge måleagentene usikre). Fra målingen står også barnehagens
+  driftsgodkjenning og tiltak i sjø uendret (én agent usikker). Bibliotekreglementet (folkebibliotekloven § 4 tredje ledd) er ikke forskrift; vernskog er lik i hele
+  landet etter runde 2, men forskriftene er ikke i korpuset.
+- Funn utenfor nivå og formål: ambulerende skjenkebevilling er en kompetanse; rollen ved fyrverkeri; myndighetskilden for landbruksveg,
+  skogfond og skadefelling; lokal pris mangler for voksenvaksiner og korttids- og langtidsopphold; renovasjon står under vann og avløp;
+  snøscooterløyper kan være en egen master; parkeringsklage blander to ordninger.

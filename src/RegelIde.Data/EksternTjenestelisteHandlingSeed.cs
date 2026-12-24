@@ -116,6 +116,17 @@ namespace RegelIde.Data;
 /// når selve KONVERTERINGSLOGIKKEN endres og gamle rader må bort — selve konverteringen er allerede
 /// idempotent uavhengig av dette.
 /// </para>
+///
+/// <para>
+/// **(i) [Ny 2026-12-24, k5-08] Kommuner med samme navn (kun <see cref="KommuneTjenesteHenter.Kildetype"/>)** — unntaket fra punkt (c).
+/// Skrapeskriptet slo opp kommunene på navn, så begge Herøy-kommunene fikk skjemaene fra skjema.heroy.kommune.no under hvert sitt
+/// organisasjonsnummer, og eksakt orgnr-match ga Herøy i Nordland 76 skjema som tilhører Herøy i Møre og Romsdal.
+/// <see cref="KommuneskjemaDomeneretting"/> rettet det i basen, men neste kjøring av denne koblingen laget dem på nytt. For en kommune med
+/// navnebror avgjør derfor domenet (<see cref="KommuneNavnebrodre"/>, Enhetsregisterets hjemmeside): er domenet navnebrorens, hoppes
+/// tilbyderen over når navnebroren har samme url som egen kildepost (den gir handlingen), ellers legges handlingen under navnebroren. Er
+/// eieren uavklart, hoppes tilbyderen over. Begge telles. Kildepostene røres ikke. Det gjør også kjøringen etter domenerettingen
+/// idempotent: handlingene som er flyttet, står under riktig kommune og riktig kildepost og er uendret.
+/// </para>
 /// </summary>
 public static class EksternTjenestelisteHandlingSeed
 {
@@ -155,6 +166,7 @@ public static class EksternTjenestelisteHandlingSeed
     /// <see cref="EksternKildeEntitet.RaaJson"/>. Se klassekommentaren for hvorfor formen er IDENTISK på
     /// tvers av alle tre kildetypene.</summary>
     private sealed record TjenesteRecordJson(
+        [property: JsonPropertyName("url")] string? Url,
         [property: JsonPropertyName("tjenestenavn")] string? Tjenestenavn,
         [property: JsonPropertyName("beskrivelse")] string? Beskrivelse,
         [property: JsonPropertyName("kategori")] string? Kategori,
@@ -174,14 +186,27 @@ public static class EksternTjenestelisteHandlingSeed
         return prefiks;
     }
 
+    /// <param name="navnebrodre">[Ny 2026-12-24, k5-08] Bare for <see cref="KommuneTjenesteHenter.Kildetype"/>, se punkt (i). Null leser
+    /// <c>Seed/brreg-kommuner.json</c>; mangler fila, kastes det, for uten registeret kan feilen fra navneoppslaget ikke fanges.</param>
     public static async Task<EksternTjenestelisteHandlingSeedResultat> SeedAsync(
-        RegelIdeDbContext db, string kildetype, CancellationToken ct = default)
+        RegelIdeDbContext db, string kildetype, CancellationToken ct = default, KommuneNavnebrodre? navnebrodre = null)
     {
         var tittelPrefiks = ValiderOgHentTittelPrefiks(kildetype);
         var opprettetAv = kildetype + "-import";
+        if (kildetype == KommuneTjenesteHenter.Kildetype)
+        {
+            navnebrodre ??= KommuneNavnebrodre.FraStandardmappe()
+                ?? throw new InvalidOperationException(
+                    $"Fant ikke {OmraderegisterKilder.BrregKommunefil} i {OmraderegisterKilder.StandardMappe}. Uten den kan kommuner med samme navn ikke skilles (k5-08).");
+        }
+        else
+        {
+            navnebrodre = null; // punkt (i) gjelder bare kommunekilden.
+        }
 
         var kildeRader = await db.EksterneKilder.Where(k => k.Kildetype == kildetype).ToListAsync(ct);
         var kildeIdSett = kildeRader.Select(k => k.Id).ToHashSet();
+        var eksternIdSett = kildeRader.Select(k => k.EksternId).ToHashSet(StringComparer.Ordinal);
 
         var tjenesteregister = new TjenesteregisterTjeneste(db);
         var handlingregister = new HandlingregisterTjeneste(db);
@@ -209,6 +234,9 @@ public static class EksternTjenestelisteHandlingSeed
         var hoppetOverUsikkerVirksomhet = 0;
         var nyeTjenester = 0;
         var tilbydereTotalt = 0;
+        var hoppetOverNavnebrorsSkjema = 0;
+        var flyttetTilNavnebror = 0;
+        var hoppetOverUavklartNavnebror = 0;
 
         foreach (var kilderad in kildeRader)
         {
@@ -229,11 +257,34 @@ public static class EksternTjenestelisteHandlingSeed
                 tilbydereTotalt++;
 
                 var orgnr = tilbyder.Organisasjonsnummer;
+                var tilNavnebror = false;
+                if (navnebrodre is not null && !string.IsNullOrWhiteSpace(orgnr))
+                {
+                    // Punkt (i): kommuner med samme navn avgjøres av domenet, ikke av orgnr i kilden.
+                    var avgjorelse = navnebrodre.Avgjor(orgnr, record.Url);
+                    if (avgjorelse.Utfall == KommuneNavnebrodre.Utfall.Uavklart)
+                    {
+                        hoppetOverUavklartNavnebror++;
+                        continue;
+                    }
+                    if (avgjorelse.Utfall == KommuneNavnebrodre.Utfall.Navnebrors)
+                    {
+                        if (record.Url is not null && eksternIdSett.Contains(KommuneTjenesteHenter.BeregnEksternId(avgjorelse.EierOrgnr!, record.Url)))
+                        {
+                            hoppetOverNavnebrorsSkjema++;
+                            continue; // navnebrorens egen kildepost for samme url gir handlingen.
+                        }
+                        orgnr = avgjorelse.EierOrgnr;
+                        tilNavnebror = true;
+                    }
+                }
+
                 if (string.IsNullOrWhiteSpace(orgnr) || !virksomheterPerOrgnr.TryGetValue(orgnr, out var virksomhetId))
                 {
                     hoppetOverUsikkerVirksomhet++;
                     continue; // se klassekommentaren punkt (c) — ingen kjent eier for DENNE tilbyderen.
                 }
+                if (tilNavnebror) flyttetTilNavnebror++;
 
                 if (!plassholderTjenestePerVirksomhet.TryGetValue(virksomhetId, out var tjenesteId))
                 {
@@ -284,7 +335,7 @@ public static class EksternTjenestelisteHandlingSeed
 
         return new EksternTjenestelisteHandlingSeedResultat(
             kildetype, kildeRader.Count, tilbydereTotalt, nyeHandlinger, oppdaterteHandlinger, uendretHandlinger,
-            hoppetOverUsikkerVirksomhet, nyeTjenester);
+            hoppetOverUsikkerVirksomhet, nyeTjenester, hoppetOverNavnebrorsSkjema, flyttetTilNavnebror, hoppetOverUavklartNavnebror);
     }
 
     /// <summary>Se klassekommentaren punkt (h). Hard-sletter (ikke en entitetsstatus-markering, samme
@@ -341,7 +392,10 @@ public static class EksternTjenestelisteHandlingSeed
 /// kildetype — speil av <see cref="OppgaveregisterHandlingSeedResultat"/>. <see cref="TilbydereTotalt"/>
 /// (ikke <see cref="KildeRaderTotalt"/> alene) er nevneren <see cref="NyeHandlinger"/>+
 /// <see cref="OppdaterteHandlinger"/>+<see cref="UendretHandlinger"/>+<see cref="HoppetOverUsikkerVirksomhet"/>
-/// faktisk summerer til — se klassekommentaren punkt (b): én kilderad kan ha flere tilbydere.</summary>
+/// faktisk summerer til — se klassekommentaren punkt (b): én kilderad kan ha flere tilbydere.
+/// [ENDRET 2026-12-24, k5-08] Summen inkluderer nå også <see cref="HoppetOverNavnebrorsSkjema"/> og
+/// <see cref="HoppetOverUavklartNavnebror"/> (punkt (i)). <see cref="FlyttetTilNavnebror"/> er en deltelling av de nye/uendrede/oppdaterte
+/// handlingene som er lagt under navnebroren fordi domenet er dens.</summary>
 public sealed record EksternTjenestelisteHandlingSeedResultat(
     string Kildetype,
     int KildeRaderTotalt,
@@ -350,7 +404,10 @@ public sealed record EksternTjenestelisteHandlingSeedResultat(
     int OppdaterteHandlinger,
     int UendretHandlinger,
     int HoppetOverUsikkerVirksomhet,
-    int NyeTjenester);
+    int NyeTjenester,
+    int HoppetOverNavnebrorsSkjema = 0,
+    int FlyttetTilNavnebror = 0,
+    int HoppetOverUavklartNavnebror = 0);
 
 /// <summary>Sammendrag av én <see cref="EksternTjenestelisteHandlingSeed.SlettKonverterteAsync"/>-kjøring.</summary>
 public sealed record EksternTjenestelisteSlettResultat(string Kildetype, int SlettedeHandlinger, int SlettedeTjenester);

@@ -94,7 +94,7 @@ TITTELREGLER = [
     (GEBYR, r"oppmåling|matrikkel|delesak|kart- og oppmåling", ["matr-deling"]),
     (GEBYR, r"seksjonering|eierseksjon|eigarseksjon", ["seksjonering"]),
     (GEBYR, r"reguleringsplan|private plan|planforslag|plansak", ["pbl-privat-plan"]),
-    # [Ny, målingen 2026-12-27] Gebyr for saksbehandling, kontroll og tilsyn med private (mindre) avløpsanlegg er prisen for utslippstillatelsen,
+    # [Ny, målingen 2026-12-24] Gebyr for saksbehandling, kontroll og tilsyn med private (mindre) avløpsanlegg er prisen for utslippstillatelsen,
     # ikke for tilknytning til kommunalt vann og avløp (Gol og Stange i utvalget). Står foran slam og vann.
     (GEBYR, r"(saksbehandling|kontroll|tilsyn).*avløpsanlegg|utslippstillatelse|utsleppsløyve|private? avløp|mindre avløp|separate? avløp", ["avl-utslipp"]),
     (GEBYR, r"slam|septik", ["avl-slam"]),
@@ -172,7 +172,7 @@ def koble(post, mastere, per_id):
     t, tregel = tittelregel(post)
     if h and not t and post["kildetype"] == "retningslinje" and not er_gebyr(post):
         return [], f"hjemmel alene for en retningslinje ({', '.join(h)}), ingen tittelregel"
-    # [Ny, hjemmelsrunden 2026-12-27] Et hjemmeltreff på loven alene (posten nevner ingen paragraf) som tittelregelen ikke støtter, viker
+    # [Ny, hjemmelsrunden 2026-12-24] Et hjemmeltreff på loven alene (posten nevner ingen paragraf) som tittelregelen ikke støtter, viker
     # for tittelregelen. Før rettingen av hjemlene for lokal forskrift traff postene om bålbrenning riktig master via et galt ledd
     # (brann- og eksplosjonsvernloven § 7); nå avgjør tittelen. Et treff med paragraf beholdes (også et utledet), ellers ga regelen nye
     # feil (tømming av avløp til vann og avløp, «brannforebyggende» til byggesak).
@@ -225,13 +225,13 @@ def main():
     avvik, oversikt = [], []
     teller = collections.Counter()
     nivafeil = collections.Counter()
-    # [Ny, målingen 2026-12-27] Skrapefeil funnet i målingen av de lokale forskriftene. www.valer.kommune.no er Våler i Østfold (3114); de samme
+    # [Ny, målingen 2026-12-24] Skrapefeil funnet i målingen av de lokale forskriftene. www.valer.kommune.no er Våler i Østfold (3114); de samme
     # postene ble også lagt på Våler i Innlandet (3419), og de dublettene tas ut. Kragerø-posten 76473e3975a5 har tittelen fra ordensreglementet
     # for skolene, men id og dato fra politivedtekten (to lenker slått sammen), og kobles ikke.
     vaaler_ostfold = {q["url"] for q in bibliotek["poster"] if q["kommunenummer"] == "3114"}
     poster = [q for q in bibliotek["poster"] if not (q["kommunenummer"] == "3419" and q["url"] in vaaler_ostfold)]
     teller["skrapefeil_vaaler_dublett"] = len(bibliotek["poster"]) - len(poster)
-    ikke_koble = {"76473e3975a5": "tittel og Lovdata-id hører til to ulike dokumenter på kommunens side (målingen 2026-12-27)"}
+    ikke_koble = {"76473e3975a5": "tittel og Lovdata-id hører til to ulike dokumenter på kommunens side (målingen 2026-12-24)"}
     maling_lokale = json.loads((MAPPE / "presisjon" / "maling-lokale.json").read_text(encoding="utf-8")) \
         if (MAPPE / "presisjon" / "maling-lokale.json").exists() else None
     lokale_sikre = bool(maling_lokale and maling_lokale["sikker"])
@@ -243,7 +243,7 @@ def main():
         if p["id"] in ikke_koble:
             mal, regel = [], ikke_koble[p["id"]]
         teller["koblet" if mal else "ikke_koblet"] += 1
-        # [Ny, målingen 2026-12-27] Delmengden «forskrift med lokal Lovdata-id lest fra kommunens egen lenke, koblet til en master» er målt
+        # [Ny, målingen 2026-12-24] Delmengden «forskrift med lokal Lovdata-id lest fra kommunens egen lenke, koblet til en master» er målt
         # (presisjon/maling-lokale.json): reell lokal forskrift og koblingen holder terskelen, så den er sikker. Hjemmelen i biblioteket er
         # ikke målt sikker, og gyldigheten er ikke kontrollert.
         sikker = lokale_sikre and bool(p.get("lovdata_id_fra_lenke")) and bool(mal)
@@ -275,7 +275,7 @@ def main():
     (UT / "lokale-regler-oversikt.json").write_text(json.dumps({
         "beskrivelse": "Biblioteket over lokale regler fra kommunenes egne nettsider (uten lovdata.no), bare metadata, koblet til kommunemasterne "
                        "med regler i lag_avvik.py. Alt er maskinelt foreslått og «mulig lokal regel», unntatt forskriftene med lokal Lovdata-id "
-                       "fra kommunens egen lenke som er koblet til en master (sikker = true): den delmengden er målt sikker 2026-12-27 "
+                       "fra kommunens egen lenke som er koblet til en master (sikker = true): den delmengden er målt sikker 2026-12-24 "
                        "(presisjon/maling-lokale.json). Gyldigheten er ikke kontrollert.",
         "maling": maling_lokale and {k: maling_lokale[k] for k in ("dato", "fro", "populasjon", "n", "a_reell", "b_kobling", "a_og_b", "c_hjemmel", "sikker")},
         "kilde": KILDE, "generert": bibliotek.get("generert"), "antall_poster": len(oversikt),

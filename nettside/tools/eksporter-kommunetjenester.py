@@ -122,7 +122,8 @@ def main():
             "hjemmel": m["hjemmel_tekst"], "hjemler": lenker(m["hjemler"]), "niva": lv["niva"], "hjemmel_lokal_forskrift": lv["hjemmel_lokal_forskrift"],
             "lokalt_skjonn": lv["lokalt_skjonn"], "styres_av_lokal_plan": lv["styres_av_lokal_plan"], "lokal_pris": m["lokal_pris"],
             "betinget": m["betinget"], "vakter": m["vakter"], "maling": m["maling"], "ytre_lister": m["ytre_lister"], "merknader": m["merknader"],
-            "rettet": m["rettet_i_juristrunden"] or m["rettet_etter_maling"] or m.get("rettet_i_hjemmelsrunden", False),
+            "rettet": m["rettet_i_juristrunden"] or m["rettet_etter_maling"] or m.get("rettet_i_hjemmelsrunden", False)
+            or m.get("rettet_i_nivarunden", False),
             "hjemmel_usikker": m.get("hjemmel_usikker"),
             "kommuner_med_skjema": len(kommuner_per_mal[m["id"]]), "skjema": sum(len(per_kommune[k][m["id"]]) for k in kommuner_per_mal[m["id"]]),
             "kommuner_med_lokal_regel": len(kommuner_med_regel[m["id"]]),

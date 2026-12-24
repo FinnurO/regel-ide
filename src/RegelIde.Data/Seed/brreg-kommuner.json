@@ -1,1794 +1,2152 @@
 {
-  "_kilde": "Enhetsregisteret (Brønnøysundregistrene), alle enheter med organisasjonsform KOMM. UTTREKK: organisasjonsnummer, navn og forretningsadresse.kommunenummer.",
+  "_kilde": "Enhetsregisteret (Brønnøysundregistrene), alle enheter med organisasjonsform KOMM. UTTREKK: organisasjonsnummer, navn, forretningsadresse.kommunenummer og hjemmeside.",
   "_url": "https://data.brreg.no/enhetsregisteret/api/enheter?organisasjonsform=KOMM&size=1000",
   "_hentet": "2026-10-08",
+  "_hjemmeside_hentet": "2026-12-24",
   "_antall": 357,
-  "_bruk": "Issue #312: kobler kommunen som rettssubjekt (Virksomhet, nøkkel = organisasjonsnummer) til sitt kommunenummer. For organisasjonsform KOMM er forretningsadressens kommunenummer kommunens eget (BrregKlient.Kommunenummer, verifisert live 2026-09-08); seeden sjekker i tillegg at nummeret er entydig og finnes hos Kartverket.",
+  "_bruk": "Issue #312: kobler kommunen som rettssubjekt (Virksomhet, nøkkel = organisasjonsnummer) til sitt kommunenummer. For organisasjonsform KOMM er forretningsadressens kommunenummer kommunens eget (BrregKlient.Kommunenummer, verifisert live 2026-09-08); seeden sjekker i tillegg at nummeret er entydig og finnes hos Kartverket. [Ny 2026-12-24, k5-08] hjemmeside avgjør hvilken av to kommuner med samme navn et skjemadomene tilhører (KommuneNavnebrodre, brukt av EksternTjenestelisteHandlingSeed for kommune_tjeneste).",
   "enheter": [
     {
       "organisasjonsnummer": "817263992",
       "navn": "FÆRDER KOMMUNE",
-      "kommunenummer": "3911"
+      "kommunenummer": "3911",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "820710592",
       "navn": "LILLESTRØM KOMMUNE",
-      "kommunenummer": "3205"
+      "kommunenummer": "3205",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "820852982",
       "navn": "KRISTIANSAND KOMMUNE",
-      "kommunenummer": "4204"
+      "kommunenummer": "4204",
+      "hjemmeside": "kristiansand.kommune.no"
     },
     {
       "organisasjonsnummer": "820956532",
       "navn": "KINN KOMMUNE",
-      "kommunenummer": "4602"
+      "kommunenummer": "4602",
+      "hjemmeside": "kinn.kommune.no/"
     },
     {
       "organisasjonsnummer": "822534422",
       "navn": "SANDE KOMMUNE",
-      "kommunenummer": "1514"
+      "kommunenummer": "1514",
+      "hjemmeside": "www.sande.kommune.no"
     },
     {
       "organisasjonsnummer": "829912252",
       "navn": "HARAM KOMMUNE",
-      "kommunenummer": "1580"
+      "kommunenummer": "1580",
+      "hjemmeside": "haram.kommune.no"
     },
     {
       "organisasjonsnummer": "834210622",
       "navn": "BØMLO KOMMUNE",
-      "kommunenummer": "4613"
+      "kommunenummer": "4613",
+      "hjemmeside": "www.bomlo.kommune.no/"
     },
     {
       "organisasjonsnummer": "835231712",
       "navn": "MERÅKER KOMMUNE",
-      "kommunenummer": "5034"
+      "kommunenummer": "5034",
+      "hjemmeside": "www.meraker.kommune.no/"
     },
     {
       "organisasjonsnummer": "839893132",
       "navn": "NORD-FRON KOMMUNE",
-      "kommunenummer": "3436"
+      "kommunenummer": "3436",
+      "hjemmeside": "www.nord-fron.kommune.no/"
     },
     {
       "organisasjonsnummer": "839953062",
       "navn": "UNJARGGA GIELDA / NESSEBY KOMMUNE",
-      "kommunenummer": "5636"
+      "kommunenummer": "5636",
+      "hjemmeside": "www.nesseby.kommune.no/"
     },
     {
       "organisasjonsnummer": "840014932",
       "navn": "LYNGEN KOMMUNE IVGU SUOHKAN YYKEÄN KUNTA",
-      "kommunenummer": "5536"
+      "kommunenummer": "5536",
+      "hjemmeside": "www.lyngen.kommune.no/"
     },
     {
       "organisasjonsnummer": "840029212",
       "navn": "STEINKJER KOMMUNE",
-      "kommunenummer": "5006"
+      "kommunenummer": "5006",
+      "hjemmeside": "www.steinkjer.kommune.no/"
     },
     {
       "organisasjonsnummer": "842566142",
       "navn": "LØRENSKOG KOMMUNE",
-      "kommunenummer": "3222"
+      "kommunenummer": "3222",
+      "hjemmeside": "www.lorenskog.kommune.no/"
     },
     {
       "organisasjonsnummer": "844458312",
       "navn": "BJØRNAFJORDEN KOMMUNE",
-      "kommunenummer": "4624"
+      "kommunenummer": "4624",
+      "hjemmeside": "www.bjornafjorden.kommune.no"
     },
     {
       "organisasjonsnummer": "844824122",
       "navn": "VEFSN KOMMUNE",
-      "kommunenummer": "1824"
+      "kommunenummer": "1824",
+      "hjemmeside": "www.vefsn.kommune.no/"
     },
     {
       "organisasjonsnummer": "845152012",
       "navn": "ØKSNES KOMMUNE",
-      "kommunenummer": "1868"
+      "kommunenummer": "1868",
+      "hjemmeside": "www.oksnes.kommune.no/"
     },
     {
       "organisasjonsnummer": "845153272",
       "navn": "FLATANGER KOMMUNE",
-      "kommunenummer": "5049"
+      "kommunenummer": "5049",
+      "hjemmeside": "www.flatanger.kommune.no/"
     },
     {
       "organisasjonsnummer": "845901422",
       "navn": "GILDESKÅL KOMMUNE",
-      "kommunenummer": "1838"
+      "kommunenummer": "1838",
+      "hjemmeside": "www.gildeskal.kommune.no/"
     },
     {
       "organisasjonsnummer": "846316442",
       "navn": "HEMNES KOMMUNE",
-      "kommunenummer": "1832"
+      "kommunenummer": "1832",
+      "hjemmeside": "www.hemnes.kommune.no/"
     },
     {
       "organisasjonsnummer": "847737492",
       "navn": "SORTLAND KOMMUNE / SUORTTÁ SOUHKAN",
-      "kommunenummer": "1870"
+      "kommunenummer": "1870",
+      "hjemmeside": "www.sortland.kommune.no/"
     },
     {
       "organisasjonsnummer": "857566122",
       "navn": "LIER KOMMUNE",
-      "kommunenummer": "3312"
+      "kommunenummer": "3312",
+      "hjemmeside": "www.lier.kommune.no"
     },
     {
       "organisasjonsnummer": "859223672",
       "navn": "TIME KOMMUNE",
-      "kommunenummer": "1121"
+      "kommunenummer": "1121",
+      "hjemmeside": "www.time.kommune.no/"
     },
     {
       "organisasjonsnummer": "861381722",
       "navn": "NORDRE LAND KOMMUNE",
-      "kommunenummer": "3448"
+      "kommunenummer": "3448",
+      "hjemmeside": "www.nordre-land.kommune.no/"
     },
     {
       "organisasjonsnummer": "863320852",
       "navn": "FLAKSTAD KOMMUNE",
-      "kommunenummer": "1859"
+      "kommunenummer": "1859",
+      "hjemmeside": "www.flakstad.kommune.no"
     },
     {
       "organisasjonsnummer": "864338712",
       "navn": "OSTERØY KOMMUNE",
-      "kommunenummer": "4630"
+      "kommunenummer": "4630",
+      "hjemmeside": "www.osteroy.kommune.no"
     },
     {
       "organisasjonsnummer": "864948502",
       "navn": "TRYSIL KOMMUNE",
-      "kommunenummer": "3421"
+      "kommunenummer": "3421",
+      "hjemmeside": "www.trysil.kommune.no/"
     },
     {
       "organisasjonsnummer": "864949762",
       "navn": "GJERDRUM KOMMUNE",
-      "kommunenummer": "3230"
+      "kommunenummer": "3230",
+      "hjemmeside": "www.gjerdrum.kommune.no"
     },
     {
       "organisasjonsnummer": "864950582",
       "navn": "RINGSAKER KOMMUNE",
-      "kommunenummer": "3411"
+      "kommunenummer": "3411",
+      "hjemmeside": "www.ringsaker.kommune.no/"
     },
     {
       "organisasjonsnummer": "864952992",
       "navn": "ÅL KOMMUNE",
-      "kommunenummer": "3328"
+      "kommunenummer": "3328",
+      "hjemmeside": "www.aal.kommune.no/"
     },
     {
       "organisasjonsnummer": "864953042",
       "navn": "SILJAN KOMMUNE",
-      "kommunenummer": "4010"
+      "kommunenummer": "4010",
+      "hjemmeside": "www.siljan.kommune.no/"
     },
     {
       "organisasjonsnummer": "864963552",
       "navn": "TINN KOMMUNE",
-      "kommunenummer": "4026"
+      "kommunenummer": "4026",
+      "hjemmeside": "www.tinn.kommune.no"
     },
     {
       "organisasjonsnummer": "864964702",
       "navn": "GRIMSTAD KOMMUNE",
-      "kommunenummer": "4202"
+      "kommunenummer": "4202",
+      "hjemmeside": "www.grimstad.kommune.no/"
     },
     {
       "organisasjonsnummer": "864965962",
       "navn": "ÅMLI KOMMUNE",
-      "kommunenummer": "4217"
+      "kommunenummer": "4217",
+      "hjemmeside": "www.amli.kommune.no/"
     },
     {
       "organisasjonsnummer": "864966012",
       "navn": "IVELAND KOMMUNE",
-      "kommunenummer": "4218"
+      "kommunenummer": "4218",
+      "hjemmeside": "www.iveland.kommune.no/"
     },
     {
       "organisasjonsnummer": "864967272",
       "navn": "SVEIO KOMMUNE",
-      "kommunenummer": "4612"
+      "kommunenummer": "4612",
+      "hjemmeside": "www.sveio.kommune.no/"
     },
     {
       "organisasjonsnummer": "864968422",
       "navn": "FJALER KOMMUNE",
-      "kommunenummer": "4646"
+      "kommunenummer": "4646",
+      "hjemmeside": "www.fjaler.kommune.no"
     },
     {
       "organisasjonsnummer": "864969682",
       "navn": "KLEPP KOMMUNE",
-      "kommunenummer": "1120"
+      "kommunenummer": "1120",
+      "hjemmeside": "www.klepp.kommune.no/"
     },
     {
       "organisasjonsnummer": "864979092",
       "navn": "HJELMELAND KOMMUNE",
-      "kommunenummer": "1133"
+      "kommunenummer": "1133",
+      "hjemmeside": "www.hjelmeland.kommune.no/"
     },
     {
       "organisasjonsnummer": "864980902",
       "navn": "RAUMA KOMMUNE",
-      "kommunenummer": "1539"
+      "kommunenummer": "1539",
+      "hjemmeside": "www.rauma.kommune.no"
     },
     {
       "organisasjonsnummer": "864982212",
       "navn": "NAMSSKOGAN KOMMUNE",
-      "kommunenummer": "5044"
+      "kommunenummer": "5044",
+      "hjemmeside": "www.namsskogan.kommune.no/"
     },
     {
       "organisasjonsnummer": "864983472",
       "navn": "TYDAL KOMMUNE",
-      "kommunenummer": "5033"
+      "kommunenummer": "5033",
+      "hjemmeside": "www.tydal.kommune.no/"
     },
     {
       "organisasjonsnummer": "864993982",
       "navn": "BARDU KOMMUNE",
-      "kommunenummer": "5520"
+      "kommunenummer": "5520",
+      "hjemmeside": "www.bardu.kommune.no/"
     },
     {
       "organisasjonsnummer": "864994032",
       "navn": "DYRØY KOMMUNE",
-      "kommunenummer": "5528"
+      "kommunenummer": "5528",
+      "hjemmeside": "www.dyroy.kommune.no"
     },
     {
       "organisasjonsnummer": "871034222",
       "navn": "VÅLER KOMMUNE",
-      "kommunenummer": "3419"
+      "kommunenummer": "3419",
+      "hjemmeside": "www.vaaler-he.kommune.no/"
     },
     {
       "organisasjonsnummer": "872417982",
       "navn": "HERØY KOMMUNE",
-      "kommunenummer": "1818"
+      "kommunenummer": "1818",
+      "hjemmeside": "www.heroy-no.kommune.no/"
     },
     {
       "organisasjonsnummer": "872418032",
       "navn": "RANA KOMMUNE",
-      "kommunenummer": "1833"
+      "kommunenummer": "1833",
+      "hjemmeside": "www.rana.kommune.no/"
     },
     {
       "organisasjonsnummer": "916882807",
       "navn": "SANDEFJORD KOMMUNE",
-      "kommunenummer": "3907"
+      "kommunenummer": "3907",
+      "hjemmeside": "www.sandefjord.kommune.no"
     },
     {
       "organisasjonsnummer": "917151229",
       "navn": "HOLMESTRAND KOMMUNE",
-      "kommunenummer": "3903"
+      "kommunenummer": "3903",
+      "hjemmeside": "www.holmestrand.kommune.no/"
     },
     {
       "organisasjonsnummer": "918082956",
       "navn": "LARVIK KOMMUNE",
-      "kommunenummer": "3909"
+      "kommunenummer": "3909",
+      "hjemmeside": "www.larvik.kommune.no"
     },
     {
       "organisasjonsnummer": "920123899",
       "navn": "INDRE ØSTFOLD KOMMUNE",
-      "kommunenummer": "3118"
+      "kommunenummer": "3118",
+      "hjemmeside": "www.io.kommune.no"
     },
     {
       "organisasjonsnummer": "920125298",
       "navn": "ASKER KOMMUNE",
-      "kommunenummer": "3203"
+      "kommunenummer": "3203",
+      "hjemmeside": "www.asker.kommune.no"
     },
     {
       "organisasjonsnummer": "920290922",
       "navn": "ALVER KOMMUNE",
-      "kommunenummer": "4631"
+      "kommunenummer": "4631",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "920297293",
       "navn": "MIDT-TELEMARK KOMMUNE",
-      "kommunenummer": "4020"
+      "kommunenummer": "4020",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "920500633",
       "navn": "ULLENSVANG KOMMUNE",
-      "kommunenummer": "4618"
+      "kommunenummer": "4618",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "920817521",
       "navn": "MOSS KOMMUNE",
-      "kommunenummer": "3103"
+      "kommunenummer": "3103",
+      "hjemmeside": "www.moss.kommune.no"
     },
     {
       "organisasjonsnummer": "920920004",
       "navn": "HEIM KOMMUNE",
-      "kommunenummer": "5055"
+      "kommunenummer": "5055",
+      "hjemmeside": "heim.kommune.no"
     },
     {
       "organisasjonsnummer": "921060157",
       "navn": "STAD KOMMUNE",
-      "kommunenummer": "4649"
+      "kommunenummer": "4649",
+      "hjemmeside": "www.stad.kommune.no"
     },
     {
       "organisasjonsnummer": "921060440",
       "navn": "LINDESNES KOMMUNE",
-      "kommunenummer": "4205"
+      "kommunenummer": "4205",
+      "hjemmeside": "www.lindesnes.kommune.no"
     },
     {
       "organisasjonsnummer": "921133642",
       "navn": "HUSTADVIKA KOMMUNE",
-      "kommunenummer": "1579"
+      "kommunenummer": "1579",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "921221967",
       "navn": "MOLDE KOMMUNE",
-      "kommunenummer": "1506"
+      "kommunenummer": "1506",
+      "hjemmeside": "www.molde.kommune.no/"
     },
     {
       "organisasjonsnummer": "921233418",
       "navn": "ORKLAND KOMMUNE",
-      "kommunenummer": "5059"
+      "kommunenummer": "5059",
+      "hjemmeside": "orkland.kommune.no"
     },
     {
       "organisasjonsnummer": "921234554",
       "navn": "DRAMMEN KOMMUNE",
-      "kommunenummer": "3301"
+      "kommunenummer": "3301",
+      "hjemmeside": "www.drammen.kommune.no"
     },
     {
       "organisasjonsnummer": "921244207",
       "navn": "SUNNFJORD KOMMUNE",
-      "kommunenummer": "4647"
+      "kommunenummer": "4647",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "921369417",
       "navn": "SENJA KOMMUNE",
-      "kommunenummer": "5530"
+      "kommunenummer": "5530",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "921383681",
       "navn": "TØNSBERG KOMMUNE",
-      "kommunenummer": "3905"
+      "kommunenummer": "3905",
+      "hjemmeside": "tonsberg.kommune.no"
     },
     {
       "organisasjonsnummer": "921770669",
       "navn": "HAMMERFEST KOMMUNE",
-      "kommunenummer": "5603"
+      "kommunenummer": "5603",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "921785410",
       "navn": "NÆRØYSUND KOMMUNE",
-      "kommunenummer": "5060"
+      "kommunenummer": "5060",
+      "hjemmeside": "www.naroysund.kommune.no"
     },
     {
       "organisasjonsnummer": "921806027",
       "navn": "ØRLAND KOMMUNE",
-      "kommunenummer": "5057"
+      "kommunenummer": "5057",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "921875533",
       "navn": "ÅFJORD KOMMUNE",
-      "kommunenummer": "5058"
+      "kommunenummer": "5058",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "921891687",
       "navn": "FJORD KOMMUNE",
-      "kommunenummer": "1578"
+      "kommunenummer": "1578",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "922092648",
       "navn": "NORDRE FOLLO KOMMUNE",
-      "kommunenummer": "3207"
+      "kommunenummer": "3207",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "922121893",
       "navn": "SOGNDAL KOMMUNE",
-      "kommunenummer": "4640"
+      "kommunenummer": "4640",
+      "hjemmeside": "www.sogndal.kommune.no"
     },
     {
       "organisasjonsnummer": "922421498",
       "navn": "LYNGDAL KOMMUNE",
-      "kommunenummer": "4225"
+      "kommunenummer": "4225",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "922530890",
       "navn": "ØYGARDEN KOMMUNE",
-      "kommunenummer": "4626"
+      "kommunenummer": "4626",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "929911709",
       "navn": "ÅLESUND KOMMUNE",
-      "kommunenummer": "1508"
+      "kommunenummer": "1508",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "933038173",
       "navn": "ETNEDAL KOMMUNE",
-      "kommunenummer": "3450"
+      "kommunenummer": "3450",
+      "hjemmeside": "www.etnedal.kommune.no/"
     },
     {
       "organisasjonsnummer": "933277461",
       "navn": "DRANGEDAL KOMMUNE",
-      "kommunenummer": "4016"
+      "kommunenummer": "4016",
+      "hjemmeside": "www.drangedal.kommune.no/"
     },
     {
       "organisasjonsnummer": "933649768",
       "navn": "ULLENSAKER KOMMUNE",
-      "kommunenummer": "3209"
+      "kommunenummer": "3209",
+      "hjemmeside": "www.ullensaker.kommune.no/"
     },
     {
       "organisasjonsnummer": "934266811",
       "navn": "GAMVIK KOMMUNE",
-      "kommunenummer": "5626"
+      "kommunenummer": "5626",
+      "hjemmeside": "www.gamvik.kommune.no/"
     },
     {
       "organisasjonsnummer": "934945514",
       "navn": "RANDABERG KOMMUNE",
-      "kommunenummer": "1127"
+      "kommunenummer": "1127",
+      "hjemmeside": "www.randaberg.kommune.no/"
     },
     {
       "organisasjonsnummer": "935478715",
       "navn": "BÆRUM KOMMUNE",
-      "kommunenummer": "3201"
+      "kommunenummer": "3201",
+      "hjemmeside": "www.baerum.kommune.no/"
     },
     {
       "organisasjonsnummer": "936846777",
       "navn": "VENNESLA KOMMUNE",
-      "kommunenummer": "4223"
+      "kommunenummer": "4223",
+      "hjemmeside": "www.vennesla.kommune.no/"
     },
     {
       "organisasjonsnummer": "937498764",
       "navn": "VIK KOMMUNE",
-      "kommunenummer": "4639"
+      "kommunenummer": "4639",
+      "hjemmeside": "www.vik.kommune.no/"
     },
     {
       "organisasjonsnummer": "937697767",
       "navn": "HOLTÅLEN KOMMUNE",
-      "kommunenummer": "5026"
+      "kommunenummer": "5026",
+      "hjemmeside": "www.holtalen.kommune.no/"
     },
     {
       "organisasjonsnummer": "938469415",
       "navn": "NORDKAPP KOMMUNE",
-      "kommunenummer": "5620"
+      "kommunenummer": "5620",
+      "hjemmeside": "www.nordkapp.kommune.no/"
     },
     {
       "organisasjonsnummer": "938497524",
       "navn": "GULEN KOMMUNE",
-      "kommunenummer": "4635"
+      "kommunenummer": "4635",
+      "hjemmeside": "www.gulen.kommune.no"
     },
     {
       "organisasjonsnummer": "938583986",
       "navn": "NOTODDEN KOMMUNE",
-      "kommunenummer": "4005"
+      "kommunenummer": "4005",
+      "hjemmeside": "www.notodden.kommune.no/"
     },
     {
       "organisasjonsnummer": "938587051",
       "navn": "LEVANGER KOMMUNE",
-      "kommunenummer": "5037"
+      "kommunenummer": "5037",
+      "hjemmeside": "www.levanger.kommune.no/"
     },
     {
       "organisasjonsnummer": "938587418",
       "navn": "VERDAL KOMMUNE",
-      "kommunenummer": "5038"
+      "kommunenummer": "5038",
+      "hjemmeside": "www.verdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "938644500",
       "navn": "VÅGAN KOMMUNE",
-      "kommunenummer": "1865"
+      "kommunenummer": "1865",
+      "hjemmeside": "www.vagan.kommune.no/"
     },
     {
       "organisasjonsnummer": "938679088",
       "navn": "NES KOMMUNE",
-      "kommunenummer": "3228"
+      "kommunenummer": "3228",
+      "hjemmeside": "www.nes.kommune.no/"
     },
     {
       "organisasjonsnummer": "938712441",
       "navn": "ALSTAHAUG KOMMUNE",
-      "kommunenummer": "1820"
+      "kommunenummer": "1820",
+      "hjemmeside": "www.alstahaug.kommune.no"
     },
     {
       "organisasjonsnummer": "938726027",
       "navn": "MELHUS KOMMUNE",
-      "kommunenummer": "5028"
+      "kommunenummer": "5028",
+      "hjemmeside": "www.melhus.kommune.no/"
     },
     {
       "organisasjonsnummer": "938759839",
       "navn": "SKIEN KOMMUNE",
-      "kommunenummer": "4003"
+      "kommunenummer": "4003",
+      "hjemmeside": "www.skien.kommune.no/"
     },
     {
       "organisasjonsnummer": "938772924",
       "navn": "HITRA KOMMUNE",
-      "kommunenummer": "5056"
+      "kommunenummer": "5056",
+      "hjemmeside": "www.hitra.kommune.no"
     },
     {
       "organisasjonsnummer": "938795592",
       "navn": "BÅTSFJORD KOMMUNE",
-      "kommunenummer": "5632"
+      "kommunenummer": "5632",
+      "hjemmeside": "www.batsfjord.kommune.no"
     },
     {
       "organisasjonsnummer": "938801363",
       "navn": "SARPSBORG KOMMUNE",
-      "kommunenummer": "3105"
+      "kommunenummer": "3105",
+      "hjemmeside": "www.sarpsborg.com/"
     },
     {
       "organisasjonsnummer": "939461450",
       "navn": "ØRSTA KOMMUNE",
-      "kommunenummer": "1520"
+      "kommunenummer": "1520",
+      "hjemmeside": "www.orsta.kommune.no/"
     },
     {
       "organisasjonsnummer": "939600515",
       "navn": "NESNA KOMMUNE",
-      "kommunenummer": "1828"
+      "kommunenummer": "1828",
+      "hjemmeside": "www.nesna.kommune.no/"
     },
     {
       "organisasjonsnummer": "939607706",
       "navn": "VÅGÅ KOMMUNE",
-      "kommunenummer": "3435"
+      "kommunenummer": "3435",
+      "hjemmeside": "www.vaga.kommune.no/"
     },
     {
       "organisasjonsnummer": "939617671",
       "navn": "SEL KOMMUNE",
-      "kommunenummer": "3437"
+      "kommunenummer": "3437",
+      "hjemmeside": "www.sel.kommune.no/"
     },
     {
       "organisasjonsnummer": "939760946",
       "navn": "VOLDA KOMMUNE",
-      "kommunenummer": "1577"
+      "kommunenummer": "1577",
+      "hjemmeside": "www.volda.kommune.no/"
     },
     {
       "organisasjonsnummer": "939772766",
       "navn": "FYRESDAL KOMMUNE",
-      "kommunenummer": "4032"
+      "kommunenummer": "4032",
+      "hjemmeside": "www.fyresdal.kommune.no"
     },
     {
       "organisasjonsnummer": "939780777",
       "navn": "HURDAL KOMMUNE",
-      "kommunenummer": "3242"
+      "kommunenummer": "3242",
+      "hjemmeside": "www.hurdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "939849831",
       "navn": "DOVRE KOMMUNE",
-      "kommunenummer": "3431"
+      "kommunenummer": "3431",
+      "hjemmeside": "www.dovre.kommune.no"
     },
     {
       "organisasjonsnummer": "939864970",
       "navn": "RINGEBU KOMMUNE",
-      "kommunenummer": "3439"
+      "kommunenummer": "3439",
+      "hjemmeside": "www.ringebu.kommune.no/"
     },
     {
       "organisasjonsnummer": "939865942",
       "navn": "SKAUN KOMMUNE",
-      "kommunenummer": "5029"
+      "kommunenummer": "5029",
+      "hjemmeside": "www.skaun.kommune.no/"
     },
     {
       "organisasjonsnummer": "939866914",
       "navn": "STORD KOMMUNE",
-      "kommunenummer": "4614"
+      "kommunenummer": "4614",
+      "hjemmeside": "www.stord.kommune.no"
     },
     {
       "organisasjonsnummer": "939885684",
       "navn": "FOLLDAL KOMMUNE",
-      "kommunenummer": "3429"
+      "kommunenummer": "3429",
+      "hjemmeside": "www.folldal.kommune.no/"
     },
     {
       "organisasjonsnummer": "939896600",
       "navn": "OVERHALLA KOMMUNE",
-      "kommunenummer": "5047"
+      "kommunenummer": "5047",
+      "hjemmeside": "www.overhalla.kommune.no/"
     },
     {
       "organisasjonsnummer": "939898743",
       "navn": "RØROS KOMMUNE",
-      "kommunenummer": "5025"
+      "kommunenummer": "5025",
+      "hjemmeside": "www.roros.kommune.no/"
     },
     {
       "organisasjonsnummer": "939901965",
       "navn": "VESTNES KOMMUNE",
-      "kommunenummer": "1535"
+      "kommunenummer": "1535",
+      "hjemmeside": "www.vestnes.kommune.no"
     },
     {
       "organisasjonsnummer": "939958851",
       "navn": "STJØRDAL KOMMUNE",
-      "kommunenummer": "5035"
+      "kommunenummer": "5035",
+      "hjemmeside": "www.stjordal.kommune.no/"
     },
     {
       "organisasjonsnummer": "939984194",
       "navn": "ALVDAL KOMMUNE",
-      "kommunenummer": "3428"
+      "kommunenummer": "3428",
+      "hjemmeside": "www.alvdal.kommune.no"
     },
     {
       "organisasjonsnummer": "939991034",
       "navn": "PORSGRUNN KOMMUNE",
-      "kommunenummer": "4001"
+      "kommunenummer": "4001",
+      "hjemmeside": "www.porsgrunn.kommune.no/"
     },
     {
       "organisasjonsnummer": "940010853",
       "navn": "GRONG KOMMUNE",
-      "kommunenummer": "5045"
+      "kommunenummer": "5045",
+      "hjemmeside": "www.grong.kommune.no/"
     },
     {
       "organisasjonsnummer": "940028515",
       "navn": "RENDALEN KOMMUNE",
-      "kommunenummer": "3424"
+      "kommunenummer": "3424",
+      "hjemmeside": "www.rendalen.kommune.no/"
     },
     {
       "organisasjonsnummer": "940039541",
       "navn": "FREDRIKSTAD KOMMUNE",
-      "kommunenummer": "3107"
+      "kommunenummer": "3107",
+      "hjemmeside": "www.fredrikstad.kommune.no/"
     },
     {
       "organisasjonsnummer": "940083672",
       "navn": "RENNEBU KOMMUNE",
-      "kommunenummer": "5022"
+      "kommunenummer": "5022",
+      "hjemmeside": "www.rennebu.kommune.no"
     },
     {
       "organisasjonsnummer": "940100925",
       "navn": "RINGERIKE KOMMUNE",
-      "kommunenummer": "3305"
+      "kommunenummer": "3305",
+      "hjemmeside": "www.ringerike.kommune.no/"
     },
     {
       "organisasjonsnummer": "940101808",
       "navn": "TROMSØ KOMMUNE",
-      "kommunenummer": "5501"
+      "kommunenummer": "5501",
+      "hjemmeside": "www.tromso.kommune.no/"
     },
     {
       "organisasjonsnummer": "940138051",
       "navn": "RINDAL KOMMUNE",
-      "kommunenummer": "5061"
+      "kommunenummer": "5061",
+      "hjemmeside": "www.rindal.kommune.no/"
     },
     {
       "organisasjonsnummer": "940152496",
       "navn": "ÅMOT KOMMUNE",
-      "kommunenummer": "3422"
+      "kommunenummer": "3422",
+      "hjemmeside": "www.amot.kommune.no/"
     },
     {
       "organisasjonsnummer": "940155223",
       "navn": "GJØVIK KOMMUNE",
-      "kommunenummer": "3407"
+      "kommunenummer": "3407",
+      "hjemmeside": "www.gjovik.kommune.no/"
     },
     {
       "organisasjonsnummer": "940192404",
       "navn": "TOLGA KOMMUNE",
-      "kommunenummer": "3426"
+      "kommunenummer": "3426",
+      "hjemmeside": "www.tolga.kommune.no/"
     },
     {
       "organisasjonsnummer": "940192692",
       "navn": "TRÆNA KOMMUNE",
-      "kommunenummer": "1835"
+      "kommunenummer": "1835",
+      "hjemmeside": "www.trana.kommune.no/"
     },
     {
       "organisasjonsnummer": "940208580",
       "navn": "BALSFJORD KOMMUNE",
-      "kommunenummer": "5532"
+      "kommunenummer": "5532",
+      "hjemmeside": "www.balsfjord.kommune.no"
     },
     {
       "organisasjonsnummer": "940244145",
       "navn": "BAMBLE KOMMUNE",
-      "kommunenummer": "4012"
+      "kommunenummer": "4012",
+      "hjemmeside": "www.bamble.kommune.no/"
     },
     {
       "organisasjonsnummer": "940330408",
       "navn": "KARLSØY KOMMUNE",
-      "kommunenummer": "5534"
+      "kommunenummer": "5534",
+      "hjemmeside": "www.karlsoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "940331102",
       "navn": "KVÆNANGEN KOMMUNE",
-      "kommunenummer": "5546"
+      "kommunenummer": "5546",
+      "hjemmeside": "www.kvanangen.kommune.no/"
     },
     {
       "organisasjonsnummer": "940363586",
       "navn": "GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI",
-      "kommunenummer": "5540"
+      "kommunenummer": "5540",
+      "hjemmeside": "www.kafjord.kommune.no/"
     },
     {
       "organisasjonsnummer": "940400392",
       "navn": "LEBESBY KOMMUNE",
-      "kommunenummer": "5624"
+      "kommunenummer": "5624",
+      "hjemmeside": "www.lebesby.kommune.no/"
     },
     {
       "organisasjonsnummer": "940493021",
       "navn": "ARENDAL KOMMUNE",
-      "kommunenummer": "4203"
+      "kommunenummer": "4203",
+      "hjemmeside": "www.arendal.kommune.no"
     },
     {
       "organisasjonsnummer": "940642140",
       "navn": "EVENES KOMMUNE / EVENÁSSI SUOHKAN",
-      "kommunenummer": "1853"
+      "kommunenummer": "1853",
+      "hjemmeside": "www.evenes.kommune.no/"
     },
     {
       "organisasjonsnummer": "940643112",
       "navn": "GRANE KOMMUNE",
-      "kommunenummer": "1825"
+      "kommunenummer": "1825",
+      "hjemmeside": "www.grane.kommune.no/"
     },
     {
       "organisasjonsnummer": "940651034",
       "navn": "VEVELSTAD KOMMUNE",
-      "kommunenummer": "1816"
+      "kommunenummer": "1816",
+      "hjemmeside": "www.vevelstad.kommune.no"
     },
     {
       "organisasjonsnummer": "940667852",
       "navn": "LURØY KOMMUNE",
-      "kommunenummer": "1834"
+      "kommunenummer": "1834",
+      "hjemmeside": "www.luroy.kommune.no/"
     },
     {
       "organisasjonsnummer": "940755603",
       "navn": "SØRREISA KOMMUNE",
-      "kommunenummer": "5526"
+      "kommunenummer": "5526",
+      "hjemmeside": "www.sorreisa.kommune.no"
     },
     {
       "organisasjonsnummer": "940791901",
       "navn": "KARMØY KOMMUNE",
-      "kommunenummer": "1149"
+      "kommunenummer": "1149",
+      "hjemmeside": "www.karmoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "940802652",
       "navn": "RÅDE KOMMUNE",
-      "kommunenummer": "3112"
+      "kommunenummer": "3112",
+      "hjemmeside": "www.rade.kommune.no/"
     },
     {
       "organisasjonsnummer": "940837685",
       "navn": "TYNSET KOMMUNE",
-      "kommunenummer": "3427"
+      "kommunenummer": "3427",
+      "hjemmeside": "www.tynset.kommune.no/"
     },
     {
       "organisasjonsnummer": "940875560",
       "navn": "AREMARK KOMMUNE",
-      "kommunenummer": "3124"
+      "kommunenummer": "3124",
+      "hjemmeside": "www.aremark.kommune.no"
     },
     {
       "organisasjonsnummer": "940898862",
       "navn": "FLESBERG KOMMUNE",
-      "kommunenummer": "3334"
+      "kommunenummer": "3334",
+      "hjemmeside": "www.flesberg.kommune.no/"
     },
     {
       "organisasjonsnummer": "941017975",
       "navn": "VEGA KOMMUNE",
-      "kommunenummer": "1815"
+      "kommunenummer": "1815",
+      "hjemmeside": "www.vega.kommune.no/"
     },
     {
       "organisasjonsnummer": "941087957",
       "navn": "MÅSØY KOMMUNE",
-      "kommunenummer": "5618"
+      "kommunenummer": "5618",
+      "hjemmeside": "www.masoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "941139787",
       "navn": "AUSTEVOLL KOMMUNE",
-      "kommunenummer": "4625"
+      "kommunenummer": "4625",
+      "hjemmeside": "www.austevoll.kommune.no/"
     },
     {
       "organisasjonsnummer": "941812716",
       "navn": "SKJERVØY KOMMUNE",
-      "kommunenummer": "5542"
+      "kommunenummer": "5542",
+      "hjemmeside": "www.skjervoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "941827195",
       "navn": "SØR-FRON KOMMUNE",
-      "kommunenummer": "3438"
+      "kommunenummer": "3438",
+      "hjemmeside": "www.sor-fron.kommune.no/"
     },
     {
       "organisasjonsnummer": "941962726",
       "navn": "SKIPTVET KOMMUNE",
-      "kommunenummer": "3116"
+      "kommunenummer": "3116",
+      "hjemmeside": "www.skiptvet.kommune.no/"
     },
     {
       "organisasjonsnummer": "942110286",
       "navn": "SØR-VARANGER KOMMUNE",
-      "kommunenummer": "5605"
+      "kommunenummer": "5605",
+      "hjemmeside": "www.sor-varanger.kommune.no/"
     },
     {
       "organisasjonsnummer": "942110464",
       "navn": "TRONDHEIM KOMMUNE",
-      "kommunenummer": "5001"
+      "kommunenummer": "5001",
+      "hjemmeside": "www.trondheim.kommune.no/"
     },
     {
       "organisasjonsnummer": "942402465",
       "navn": "KONGSBERG KOMMUNE",
-      "kommunenummer": "3303"
+      "kommunenummer": "3303",
+      "hjemmeside": "www.kongsberg.kommune.no/"
     },
     {
       "organisasjonsnummer": "942570619",
       "navn": "VESTVÅGØY KOMMUNE",
-      "kommunenummer": "1860"
+      "kommunenummer": "1860",
+      "hjemmeside": "www.vestvagoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "942875967",
       "navn": "NAMSOS KOMMUNE",
-      "kommunenummer": "5007"
+      "kommunenummer": "5007",
+      "hjemmeside": "www.namsos.kommune.no/"
     },
     {
       "organisasjonsnummer": "943350833",
       "navn": "NORDREISA KOMMUNE",
-      "kommunenummer": "5544"
+      "kommunenummer": "5544",
+      "hjemmeside": "www.nordreisa.kommune.no/"
     },
     {
       "organisasjonsnummer": "943464723",
       "navn": "OS KOMMUNE",
-      "kommunenummer": "3430"
+      "kommunenummer": "3430",
+      "hjemmeside": "os.kommune.no"
     },
     {
       "organisasjonsnummer": "943485437",
       "navn": "VESTBY KOMMUNE",
-      "kommunenummer": "3216"
+      "kommunenummer": "3216",
+      "hjemmeside": "www.vestby.kommune.no/"
     },
     {
       "organisasjonsnummer": "943505527",
       "navn": "DEANU GIELDA / TANA KOMMUNE",
-      "kommunenummer": "5628"
+      "kommunenummer": "5628",
+      "hjemmeside": "www.tana.kommune.no/"
     },
     {
       "organisasjonsnummer": "944041036",
       "navn": "FEDJE KOMMUNE",
-      "kommunenummer": "4633"
+      "kommunenummer": "4633",
+      "hjemmeside": "www.fedje.kommune.no/"
     },
     {
       "organisasjonsnummer": "944073310",
       "navn": "FITJAR KOMMUNE",
-      "kommunenummer": "4615"
+      "kommunenummer": "4615",
+      "hjemmeside": "www.fitjar.kommune.no/"
     },
     {
       "organisasjonsnummer": "944073787",
       "navn": "HAUGESUND KOMMUNE",
-      "kommunenummer": "1106"
+      "kommunenummer": "1106",
+      "hjemmeside": "www.haugesund.no"
     },
     {
       "organisasjonsnummer": "944117784",
       "navn": "KONGSVINGER KOMMUNE",
-      "kommunenummer": "3401"
+      "kommunenummer": "3401",
+      "hjemmeside": "www.kongsvinger.kommune.no/"
     },
     {
       "organisasjonsnummer": "944227121",
       "navn": "EIDFJORD KOMMUNE",
-      "kommunenummer": "4619"
+      "kommunenummer": "4619",
+      "hjemmeside": "www.eidfjord.kommune.no"
     },
     {
       "organisasjonsnummer": "944233199",
       "navn": "KVAM HERAD",
-      "kommunenummer": "4622"
+      "kommunenummer": "4622",
+      "hjemmeside": "www.kvam.no"
     },
     {
       "organisasjonsnummer": "944305483",
       "navn": "INDRE FOSEN KOMMUNE",
-      "kommunenummer": "5054"
+      "kommunenummer": "5054",
+      "hjemmeside": "www.indrefosen.kommune.no"
     },
     {
       "organisasjonsnummer": "944350675",
       "navn": "OSEN KOMMUNE",
-      "kommunenummer": "5020"
+      "kommunenummer": "5020",
+      "hjemmeside": "www.osen.kommune.no"
     },
     {
       "organisasjonsnummer": "944383565",
       "navn": "NESODDEN KOMMUNE",
-      "kommunenummer": "3212"
+      "kommunenummer": "3212",
+      "hjemmeside": "www.nesodden.kommune.no/"
     },
     {
       "organisasjonsnummer": "944439838",
       "navn": "HØYANGER KOMMUNE",
-      "kommunenummer": "4638"
+      "kommunenummer": "4638",
+      "hjemmeside": "www.hoyanger.kommune.no/"
     },
     {
       "organisasjonsnummer": "944482253",
       "navn": "FROSTA KOMMUNE",
-      "kommunenummer": "5036"
+      "kommunenummer": "5036",
+      "hjemmeside": "www.frosta.kommune.no/"
     },
     {
       "organisasjonsnummer": "944484574",
       "navn": "LEKA KOMMUNE",
-      "kommunenummer": "5052"
+      "kommunenummer": "5052",
+      "hjemmeside": "www.leka.kommune.no/"
     },
     {
       "organisasjonsnummer": "944496394",
       "navn": "EIGERSUND KOMMUNE",
-      "kommunenummer": "1101"
+      "kommunenummer": "1101",
+      "hjemmeside": "www.eigersund.kommune.no/"
     },
     {
       "organisasjonsnummer": "944588132",
       "navn": "ALTA KOMMUNE",
-      "kommunenummer": "5601"
+      "kommunenummer": "5601",
+      "hjemmeside": "www.alta.kommune.no"
     },
     {
       "organisasjonsnummer": "944716904",
       "navn": "HATTFJELLDAL KOMMUNE",
-      "kommunenummer": "1826"
+      "kommunenummer": "1826",
+      "hjemmeside": "www.hattfjelldal.kommune.no"
     },
     {
       "organisasjonsnummer": "944810277",
       "navn": "SØMNA KOMMUNE",
-      "kommunenummer": "1812"
+      "kommunenummer": "1812",
+      "hjemmeside": "www.somna.kommune.no"
     },
     {
       "organisasjonsnummer": "944889116",
       "navn": "HOL KOMMUNE",
-      "kommunenummer": "3330"
+      "kommunenummer": "3330",
+      "hjemmeside": "www.hol.kommune.no/"
     },
     {
       "organisasjonsnummer": "945012986",
       "navn": "SMØLA KOMMUNE",
-      "kommunenummer": "1573"
+      "kommunenummer": "1573",
+      "hjemmeside": "www.smola.kommune.no/"
     },
     {
       "organisasjonsnummer": "945034572",
       "navn": "LEIRFJORD KOMMUNE",
-      "kommunenummer": "1822"
+      "kommunenummer": "1822",
+      "hjemmeside": "www.leirfjord.kommune.no/"
     },
     {
       "organisasjonsnummer": "945037687",
       "navn": "RØST KOMMUNE",
-      "kommunenummer": "1856"
+      "kommunenummer": "1856",
+      "hjemmeside": "www.rost.kommune.no/"
     },
     {
       "organisasjonsnummer": "945114878",
       "navn": "DØNNA KOMMUNE",
-      "kommunenummer": "1827"
+      "kommunenummer": "1827",
+      "hjemmeside": "www.donna.kommune.no/"
     },
     {
       "organisasjonsnummer": "945372281",
       "navn": "RAKKESTAD KOMMUNE",
-      "kommunenummer": "3120"
+      "kommunenummer": "3120",
+      "hjemmeside": "www.rakkestad.kommune.no/"
     },
     {
       "organisasjonsnummer": "945452676",
       "navn": "BØ KOMMUNE",
-      "kommunenummer": "1867"
+      "kommunenummer": "1867",
+      "hjemmeside": "www.boe.kommune.no/"
     },
     {
       "organisasjonsnummer": "945468661",
       "navn": "LØDINGEN KOMMUNE",
-      "kommunenummer": "1851"
+      "kommunenummer": "1851",
+      "hjemmeside": "www.lodingen.kommune.no/"
     },
     {
       "organisasjonsnummer": "945475056",
       "navn": "GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE",
-      "kommunenummer": "5612"
+      "kommunenummer": "5612",
+      "hjemmeside": "www.kautokeino.kommune.no/"
     },
     {
       "organisasjonsnummer": "945578564",
       "navn": "LILLEHAMMER KOMMUNE",
-      "kommunenummer": "3405"
+      "kommunenummer": "3405",
+      "hjemmeside": "www.lillehammer.kommune.no/"
     },
     {
       "organisasjonsnummer": "945624809",
       "navn": "ANDØY KOMMUNE",
-      "kommunenummer": "1871"
+      "kommunenummer": "1871",
+      "hjemmeside": "www.andoy.kommune.no"
     },
     {
       "organisasjonsnummer": "945627913",
       "navn": "MASFJORDEN KOMMUNE",
-      "kommunenummer": "4634"
+      "kommunenummer": "4634",
+      "hjemmeside": "www.masfjorden.kommune.no"
     },
     {
       "organisasjonsnummer": "945717173",
       "navn": "RØDØY KOMMUNE",
-      "kommunenummer": "1836"
+      "kommunenummer": "1836",
+      "hjemmeside": "www.rodoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "945962151",
       "navn": "MOSKENES KOMMUNE",
-      "kommunenummer": "1874"
+      "kommunenummer": "1874",
+      "hjemmeside": "www.moskenes.kommune.no"
     },
     {
       "organisasjonsnummer": "946439045",
       "navn": "FROLAND KOMMUNE",
-      "kommunenummer": "4214"
+      "kommunenummer": "4214",
+      "hjemmeside": "www.froland.kommune.no"
     },
     {
       "organisasjonsnummer": "948164256",
       "navn": "AURSKOG-HØLAND KOMMUNE",
-      "kommunenummer": "3226"
+      "kommunenummer": "3226",
+      "hjemmeside": "www.ahk.no"
     },
     {
       "organisasjonsnummer": "948243113",
       "navn": "SOLA KOMMUNE",
-      "kommunenummer": "1124"
+      "kommunenummer": "1124",
+      "hjemmeside": "www.sola.kommune.no/"
     },
     {
       "organisasjonsnummer": "948350823",
       "navn": "AUSTRHEIM KOMMUNE",
-      "kommunenummer": "4632"
+      "kommunenummer": "4632",
+      "hjemmeside": "www.austrheim.kommune.no/"
     },
     {
       "organisasjonsnummer": "952540556",
       "navn": "RÆLINGEN KOMMUNE",
-      "kommunenummer": "3224"
+      "kommunenummer": "3224",
+      "hjemmeside": "www.ralingen.kommune.no/"
     },
     {
       "organisasjonsnummer": "952857991",
       "navn": "ELVERUM KOMMUNE",
-      "kommunenummer": "3420"
+      "kommunenummer": "3420",
+      "hjemmeside": "www.elverum.kommune.no/"
     },
     {
       "organisasjonsnummer": "954597482",
       "navn": "ØVRE EIKER KOMMUNE",
-      "kommunenummer": "3314"
+      "kommunenummer": "3314",
+      "hjemmeside": "www.ovre-eiker.kommune.no/"
     },
     {
       "organisasjonsnummer": "954679721",
       "navn": "ÅRDAL KOMMUNE",
-      "kommunenummer": "4643"
+      "kommunenummer": "4643",
+      "hjemmeside": "www.ardal.kommune.no/"
     },
     {
       "organisasjonsnummer": "954681890",
       "navn": "LÆRDAL KOMMUNE",
-      "kommunenummer": "4642"
+      "kommunenummer": "4642",
+      "hjemmeside": "www.laerdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "958501420",
       "navn": "HADSEL KOMMUNE",
-      "kommunenummer": "1866"
+      "kommunenummer": "1866",
+      "hjemmeside": "www.hadsel.kommune.no"
     },
     {
       "organisasjonsnummer": "958814968",
       "navn": "BYKLE KOMMUNE",
-      "kommunenummer": "4222"
+      "kommunenummer": "4222",
+      "hjemmeside": "www.bykle.kommune.no/"
     },
     {
       "organisasjonsnummer": "958935420",
       "navn": "OSLO KOMMUNE",
-      "kommunenummer": "0301"
+      "kommunenummer": "0301",
+      "hjemmeside": "www.oslo.kommune.no/"
     },
     {
       "organisasjonsnummer": "959159092",
       "navn": "HALDEN KOMMUNE",
-      "kommunenummer": "3101"
+      "kommunenummer": "3101",
+      "hjemmeside": "www.halden.kommune.no/"
     },
     {
       "organisasjonsnummer": "959220476",
       "navn": "HØYLANDET KOMMUNE",
-      "kommunenummer": "5046"
+      "kommunenummer": "5046",
+      "hjemmeside": "www.hoylandet.kommune.no/"
     },
     {
       "organisasjonsnummer": "959272581",
       "navn": "VÅLER KOMMUNE",
-      "kommunenummer": "3114"
+      "kommunenummer": "3114",
+      "hjemmeside": "www.valer.kommune.no"
     },
     {
       "organisasjonsnummer": "959318166",
       "navn": "BREMANGER KOMMUNE",
-      "kommunenummer": "4648"
+      "kommunenummer": "4648",
+      "hjemmeside": "www.bremanger.kommune.no/"
     },
     {
       "organisasjonsnummer": "959377677",
       "navn": "LOM KOMMUNE",
-      "kommunenummer": "3434"
+      "kommunenummer": "3434",
+      "hjemmeside": "lom.kommune.no/"
     },
     {
       "organisasjonsnummer": "959411735",
       "navn": "PORSANGER KOMMUNE",
-      "kommunenummer": "5622"
+      "kommunenummer": "5622",
+      "hjemmeside": "www.porsanger.kommune.no/"
     },
     {
       "organisasjonsnummer": "959412340",
       "navn": "TYSNES KOMMUNE",
-      "kommunenummer": "4616"
+      "kommunenummer": "4616",
+      "hjemmeside": "www.tysnes.kommune.no/"
     },
     {
       "organisasjonsnummer": "959435375",
       "navn": "ETNE KOMMUNE",
-      "kommunenummer": "4611"
+      "kommunenummer": "4611",
+      "hjemmeside": "www.etne.kommune.no/"
     },
     {
       "organisasjonsnummer": "959469059",
       "navn": "NARVIK KOMMUNE",
-      "kommunenummer": "1806"
+      "kommunenummer": "1806",
+      "hjemmeside": "www.narvik.kommune.no/"
     },
     {
       "organisasjonsnummer": "959469326",
       "navn": "DIELDDANUORI SUOHKAN - TJELDSUND KOMMUNE",
-      "kommunenummer": "5512"
+      "kommunenummer": "5512",
+      "hjemmeside": "www.tjeldsund.kommune.no/"
     },
     {
       "organisasjonsnummer": "959469415",
       "navn": "GRATANGEN KOMMUNE",
-      "kommunenummer": "5516"
+      "kommunenummer": "5516",
+      "hjemmeside": "www.gratangen.kommune.no/"
     },
     {
       "organisasjonsnummer": "959469792",
       "navn": "IBESTAD KOMMUNE",
-      "kommunenummer": "5514"
+      "kommunenummer": "5514",
+      "hjemmeside": "www.ibestad.kommune.no/"
     },
     {
       "organisasjonsnummer": "959469881",
       "navn": "LAVANGEN KOMMUNE LOABÁGA SUOHKAN",
-      "kommunenummer": "5518"
+      "kommunenummer": "5518",
+      "hjemmeside": "www.lavangen.kommune.no/"
     },
     {
       "organisasjonsnummer": "960010833",
       "navn": "HOLE KOMMUNE",
-      "kommunenummer": "3310"
+      "kommunenummer": "3310",
+      "hjemmeside": "www.hole.kommune.no/"
     },
     {
       "organisasjonsnummer": "960510542",
       "navn": "VOSS HERAD",
-      "kommunenummer": "4621"
+      "kommunenummer": "4621",
+      "hjemmeside": "www.voss.kommune.no/"
     },
     {
       "organisasjonsnummer": "961147867",
       "navn": "BEIARN KOMMUNE",
-      "kommunenummer": "1839"
+      "kommunenummer": "1839",
+      "hjemmeside": "www.beiarn.kommune.no/"
     },
     {
       "organisasjonsnummer": "961381096",
       "navn": "SKJÅK KOMMUNE",
-      "kommunenummer": "3433"
+      "kommunenummer": "3433",
+      "hjemmeside": "www.skjaak.kommune.no/"
     },
     {
       "organisasjonsnummer": "961381185",
       "navn": "ØYER KOMMUNE",
-      "kommunenummer": "3440"
+      "kommunenummer": "3440",
+      "hjemmeside": "www.oyer.kommune.no"
     },
     {
       "organisasjonsnummer": "961381274",
       "navn": "GAUSDAL KOMMUNE",
-      "kommunenummer": "3441"
+      "kommunenummer": "3441",
+      "hjemmeside": "www.gausdal.kommune.no"
     },
     {
       "organisasjonsnummer": "961381363",
       "navn": "JEVNAKER KOMMUNE",
-      "kommunenummer": "3236"
+      "kommunenummer": "3236",
+      "hjemmeside": "www.jevnaker.kommune.no"
     },
     {
       "organisasjonsnummer": "961381452",
       "navn": "LUNNER KOMMUNE",
-      "kommunenummer": "3234"
+      "kommunenummer": "3234",
+      "hjemmeside": "www.lunner.kommune.no"
     },
     {
       "organisasjonsnummer": "961381541",
       "navn": "GRAN KOMMUNE",
-      "kommunenummer": "3446"
+      "kommunenummer": "3446",
+      "hjemmeside": "www.gran.kommune.no"
     },
     {
       "organisasjonsnummer": "961381630",
       "navn": "SØNDRE LAND KOMMUNE",
-      "kommunenummer": "3447"
+      "kommunenummer": "3447",
+      "hjemmeside": "www.sondre-land.kommune.no/"
     },
     {
       "organisasjonsnummer": "961381819",
       "navn": "SØR-AURDAL KOMMUNE",
-      "kommunenummer": "3449"
+      "kommunenummer": "3449",
+      "hjemmeside": "www.sor-aurdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "961381908",
       "navn": "NORD-AURDAL KOMMUNE",
-      "kommunenummer": "3451"
+      "kommunenummer": "3451",
+      "hjemmeside": "www.nord-aurdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "961382068",
       "navn": "ØYSTRE SLIDRE KOMMUNE",
-      "kommunenummer": "3453"
+      "kommunenummer": "3453",
+      "hjemmeside": "www.oystre-slidre.kommune.no/"
     },
     {
       "organisasjonsnummer": "961382157",
       "navn": "VESTRE SLIDRE KOMMUNE",
-      "kommunenummer": "3452"
+      "kommunenummer": "3452",
+      "hjemmeside": "www.vestre-slidre.kommune.no/"
     },
     {
       "organisasjonsnummer": "961382246",
       "navn": "VANG KOMMUNE",
-      "kommunenummer": "3454"
+      "kommunenummer": "3454",
+      "hjemmeside": "www.vang.kommune.no/"
     },
     {
       "organisasjonsnummer": "961416388",
       "navn": "SALANGEN KOMMUNE",
-      "kommunenummer": "5522"
+      "kommunenummer": "5522",
+      "hjemmeside": "www.salangen.kommune.no"
     },
     {
       "organisasjonsnummer": "961821967",
       "navn": "VAKSDAL KOMMUNE",
-      "kommunenummer": "4628"
+      "kommunenummer": "4628",
+      "hjemmeside": "www.vaksdal.kommune.no"
     },
     {
       "organisasjonsnummer": "962299385",
       "navn": "STEIGEN KOMMUNE",
-      "kommunenummer": "1848"
+      "kommunenummer": "1848",
+      "hjemmeside": "www.steigen.kommune.no/"
     },
     {
       "organisasjonsnummer": "962378064",
       "navn": "AVERØY KOMMUNE",
-      "kommunenummer": "1554"
+      "kommunenummer": "1554",
+      "hjemmeside": "www.averoy.kommune.no"
     },
     {
       "organisasjonsnummer": "962388108",
       "navn": "BERLEVÅG KOMMUNE",
-      "kommunenummer": "5630"
+      "kommunenummer": "5630",
+      "hjemmeside": "www.berlevag.kommune.no/"
     },
     {
       "organisasjonsnummer": "963063237",
       "navn": "LOPPA KOMMUNE",
-      "kommunenummer": "5614"
+      "kommunenummer": "5614",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "963376030",
       "navn": "KARASJOGA GIELDA / KARASJOK KOMMUNE",
-      "kommunenummer": "5610"
+      "kommunenummer": "5610",
+      "hjemmeside": "www.karasjok.kommune.no/"
     },
     {
       "organisasjonsnummer": "963946902",
       "navn": "KRAGERØ KOMMUNE",
-      "kommunenummer": "4014"
+      "kommunenummer": "4014",
+      "hjemmeside": "www.kragero.kommune.no/"
     },
     {
       "organisasjonsnummer": "963989202",
       "navn": "STRYN KOMMUNE",
-      "kommunenummer": "4651"
+      "kommunenummer": "4651",
+      "hjemmeside": "www.stryn.kommune.no"
     },
     {
       "organisasjonsnummer": "963999089",
       "navn": "FROGN KOMMUNE",
-      "kommunenummer": "3214"
+      "kommunenummer": "3214",
+      "hjemmeside": "www.frogn.kommune.no/"
     },
     {
       "organisasjonsnummer": "964083266",
       "navn": "FARSUND KOMMUNE",
-      "kommunenummer": "4206"
+      "kommunenummer": "4206",
+      "hjemmeside": "www.farsund.kommune.no/"
     },
     {
       "organisasjonsnummer": "964338442",
       "navn": "ASKØY KOMMUNE",
-      "kommunenummer": "4627"
+      "kommunenummer": "4627",
+      "hjemmeside": "www.askoy.kommune.no"
     },
     {
       "organisasjonsnummer": "964338531",
       "navn": "BERGEN KOMMUNE",
-      "kommunenummer": "4601"
+      "kommunenummer": "4601",
+      "hjemmeside": "www.bergen.kommune.no/"
     },
     {
       "organisasjonsnummer": "964830711",
       "navn": "HASVIK KOMMUNE",
-      "kommunenummer": "5616"
+      "kommunenummer": "5616",
+      "hjemmeside": "www.hasvik.kommune.no/"
     },
     {
       "organisasjonsnummer": "964944334",
       "navn": "MARKER KOMMUNE",
-      "kommunenummer": "3122"
+      "kommunenummer": "3122",
+      "hjemmeside": "www.marker.kommune.no/"
     },
     {
       "organisasjonsnummer": "964947082",
       "navn": "HVALER KOMMUNE",
-      "kommunenummer": "3110"
+      "kommunenummer": "3110",
+      "hjemmeside": "www.hvaler.kommune.no/"
     },
     {
       "organisasjonsnummer": "964947716",
       "navn": "SØR-ODAL KOMMUNE",
-      "kommunenummer": "3415"
+      "kommunenummer": "3415",
+      "hjemmeside": "www.sor-odal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964948054",
       "navn": "EIDSKOG KOMMUNE",
-      "kommunenummer": "3416"
+      "kommunenummer": "3416",
+      "hjemmeside": "www.eidskog.kommune.no/"
     },
     {
       "organisasjonsnummer": "964948143",
       "navn": "GRUE KOMMUNE",
-      "kommunenummer": "3417"
+      "kommunenummer": "3417",
+      "hjemmeside": "www.grue.kommune.no/"
     },
     {
       "organisasjonsnummer": "964948232",
       "navn": "ÅSNES KOMMUNE",
-      "kommunenummer": "3418"
+      "kommunenummer": "3418",
+      "hjemmeside": "www.asnes.kommune.no/"
     },
     {
       "organisasjonsnummer": "964948798",
       "navn": "ÅS KOMMUNE",
-      "kommunenummer": "3218"
+      "kommunenummer": "3218",
+      "hjemmeside": "www.as.kommune.no/"
     },
     {
       "organisasjonsnummer": "964948887",
       "navn": "STOR-ELVDAL KOMMUNE",
-      "kommunenummer": "3423"
+      "kommunenummer": "3423",
+      "hjemmeside": "www.stor-elvdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964948976",
       "navn": "ENGERDAL KOMMUNE",
-      "kommunenummer": "3425"
+      "kommunenummer": "3425",
+      "hjemmeside": "www.engerdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964949204",
       "navn": "LESJA KOMMUNE",
-      "kommunenummer": "3432"
+      "kommunenummer": "3432",
+      "hjemmeside": "www.lesja.kommune.no"
     },
     {
       "organisasjonsnummer": "964949581",
       "navn": "ENEBAKK KOMMUNE",
-      "kommunenummer": "3220"
+      "kommunenummer": "3220",
+      "hjemmeside": "www.enebakk.kommune.no/"
     },
     {
       "organisasjonsnummer": "964949859",
       "navn": "ØSTRE TOTEN KOMMUNE",
-      "kommunenummer": "3442"
+      "kommunenummer": "3442",
+      "hjemmeside": "www.ostre-toten.kommune.no/"
     },
     {
       "organisasjonsnummer": "964950113",
       "navn": "EIDSVOLL KOMMUNE",
-      "kommunenummer": "3240"
+      "kommunenummer": "3240",
+      "hjemmeside": "www.eidsvoll.kommune.no/"
     },
     {
       "organisasjonsnummer": "964950202",
       "navn": "NANNESTAD KOMMUNE",
-      "kommunenummer": "3238"
+      "kommunenummer": "3238",
+      "hjemmeside": "www.nannestad.kommune.no/"
     },
     {
       "organisasjonsnummer": "964950679",
       "navn": "LØTEN KOMMUNE",
-      "kommunenummer": "3412"
+      "kommunenummer": "3412",
+      "hjemmeside": "www.loten.kommune.no/"
     },
     {
       "organisasjonsnummer": "964950768",
       "navn": "NORD-ODAL KOMMUNE",
-      "kommunenummer": "3414"
+      "kommunenummer": "3414",
+      "hjemmeside": "www.nord-odal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964950946",
       "navn": "NORE OG UVDAL KOMMUNE",
-      "kommunenummer": "3338"
+      "kommunenummer": "3338",
+      "hjemmeside": "www.nore-og-uvdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964951284",
       "navn": "HORTEN KOMMUNE",
-      "kommunenummer": "3901"
+      "kommunenummer": "3901",
+      "hjemmeside": "www.horten.kommune.no/"
     },
     {
       "organisasjonsnummer": "964951462",
       "navn": "FLÅ KOMMUNE",
-      "kommunenummer": "3320"
+      "kommunenummer": "3320",
+      "hjemmeside": "www.flaa.kommune.no/"
     },
     {
       "organisasjonsnummer": "964951640",
       "navn": "NESBYEN KOMMUNE",
-      "kommunenummer": "3322"
+      "kommunenummer": "3322",
+      "hjemmeside": "www.nesbyen.kommune.no"
     },
     {
       "organisasjonsnummer": "964952612",
       "navn": "GOL KOMMUNE",
-      "kommunenummer": "3324"
+      "kommunenummer": "3324",
+      "hjemmeside": "www.gol.kommune.no/"
     },
     {
       "organisasjonsnummer": "964952701",
       "navn": "HEMSEDAL KOMMUNE",
-      "kommunenummer": "3326"
+      "kommunenummer": "3326",
+      "hjemmeside": "www.hemsedal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964962766",
       "navn": "SIGDAL KOMMUNE",
-      "kommunenummer": "3332"
+      "kommunenummer": "3332",
+      "hjemmeside": "www.sigdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964962855",
       "navn": "KRØDSHERAD KOMMUNE",
-      "kommunenummer": "3318"
+      "kommunenummer": "3318",
+      "hjemmeside": "www.krodsherad.kommune.no/"
     },
     {
       "organisasjonsnummer": "964963282",
       "navn": "ROLLAG KOMMUNE",
-      "kommunenummer": "3336"
+      "kommunenummer": "3336",
+      "hjemmeside": "www.rollag.kommune.no/"
     },
     {
       "organisasjonsnummer": "964963371",
       "navn": "NOME KOMMUNE",
-      "kommunenummer": "4018"
+      "kommunenummer": "4018",
+      "hjemmeside": "www.nome.kommune.no/"
     },
     {
       "organisasjonsnummer": "964963649",
       "navn": "HJARTDAL KOMMUNE",
-      "kommunenummer": "4024"
+      "kommunenummer": "4024",
+      "hjemmeside": "www.hjartdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964963738",
       "navn": "SELJORD KOMMUNE",
-      "kommunenummer": "4022"
+      "kommunenummer": "4022",
+      "hjemmeside": "www.seljord.kommune.no"
     },
     {
       "organisasjonsnummer": "964963827",
       "navn": "KVITESEID KOMMUNE",
-      "kommunenummer": "4028"
+      "kommunenummer": "4028",
+      "hjemmeside": "www.kviteseid.kommune.no/"
     },
     {
       "organisasjonsnummer": "964963916",
       "navn": "HÆGEBOSTAD KOMMUNE",
-      "kommunenummer": "4226"
+      "kommunenummer": "4226",
+      "hjemmeside": "www.haegebostad.kommune.no/"
     },
     {
       "organisasjonsnummer": "964964076",
       "navn": "KVINESDAL KOMMUNE",
-      "kommunenummer": "4227"
+      "kommunenummer": "4227",
+      "hjemmeside": "www.kvinesdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964964165",
       "navn": "SIRDAL KOMMUNE",
-      "kommunenummer": "4228"
+      "kommunenummer": "4228",
+      "hjemmeside": "www.sirdal.kommune.no"
     },
     {
       "organisasjonsnummer": "964964343",
       "navn": "NISSEDAL KOMMUNE",
-      "kommunenummer": "4030"
+      "kommunenummer": "4030",
+      "hjemmeside": "www.nissedal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964964521",
       "navn": "TOKKE KOMMUNE",
-      "kommunenummer": "4034"
+      "kommunenummer": "4034",
+      "hjemmeside": "www.tokke.kommune.no/"
     },
     {
       "organisasjonsnummer": "964964610",
       "navn": "VINJE KOMMUNE",
-      "kommunenummer": "4036"
+      "kommunenummer": "4036",
+      "hjemmeside": "www.vinje.kommune.no/"
     },
     {
       "organisasjonsnummer": "964964998",
       "navn": "GJERSTAD KOMMUNE",
-      "kommunenummer": "4211"
+      "kommunenummer": "4211",
+      "hjemmeside": "www.gjerstad.kommune.no/"
     },
     {
       "organisasjonsnummer": "964965048",
       "navn": "VEGÅRSHEI KOMMUNE",
-      "kommunenummer": "4212"
+      "kommunenummer": "4212",
+      "hjemmeside": "www.vegarshei.kommune.no/"
     },
     {
       "organisasjonsnummer": "964965137",
       "navn": "SANDNES KOMMUNE",
-      "kommunenummer": "1108"
+      "kommunenummer": "1108",
+      "hjemmeside": "www.sandnes.kommune.no/"
     },
     {
       "organisasjonsnummer": "964965226",
       "navn": "STAVANGER KOMMUNE",
-      "kommunenummer": "1103"
+      "kommunenummer": "1103",
+      "hjemmeside": "www.stavanger.kommune.no/"
     },
     {
       "organisasjonsnummer": "964965404",
       "navn": "LILLESAND KOMMUNE",
-      "kommunenummer": "4215"
+      "kommunenummer": "4215",
+      "hjemmeside": "www.lillesand.kommune.no/"
     },
     {
       "organisasjonsnummer": "964965692",
       "navn": "SOKNDAL KOMMUNE",
-      "kommunenummer": "1111"
+      "kommunenummer": "1111",
+      "hjemmeside": "www.sokndal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964965781",
       "navn": "TVEDESTRAND KOMMUNE",
-      "kommunenummer": "4213"
+      "kommunenummer": "4213",
+      "hjemmeside": "www.tvedestrand.kommune.no/"
     },
     {
       "organisasjonsnummer": "964965870",
       "navn": "BIRKENES KOMMUNE",
-      "kommunenummer": "4216"
+      "kommunenummer": "4216",
+      "hjemmeside": "www.birkenes.kommune.no/"
     },
     {
       "organisasjonsnummer": "964966109",
       "navn": "EVJE OG HORNNES KOMMUNE",
-      "kommunenummer": "4219"
+      "kommunenummer": "4219",
+      "hjemmeside": "www.e-h.kommune.no/"
     },
     {
       "organisasjonsnummer": "964966397",
       "navn": "BYGLAND KOMMUNE",
-      "kommunenummer": "4220"
+      "kommunenummer": "4220",
+      "hjemmeside": "www.bygland.kommune.no/"
     },
     {
       "organisasjonsnummer": "964966486",
       "navn": "LUND KOMMUNE",
-      "kommunenummer": "1112"
+      "kommunenummer": "1112",
+      "hjemmeside": "www.lund.kommune.no/"
     },
     {
       "organisasjonsnummer": "964966575",
       "navn": "VALLE KOMMUNE",
-      "kommunenummer": "4221"
+      "kommunenummer": "4221",
+      "hjemmeside": "www.valle.kommune.no"
     },
     {
       "organisasjonsnummer": "964966842",
       "navn": "ÅSERAL KOMMUNE",
-      "kommunenummer": "4224"
+      "kommunenummer": "4224",
+      "hjemmeside": "www.aseral.kommune.no/"
     },
     {
       "organisasjonsnummer": "964967369",
       "navn": "FLEKKEFJORD KOMMUNE",
-      "kommunenummer": "4207"
+      "kommunenummer": "4207",
+      "hjemmeside": "www.flekkefjord.kommune.no/"
     },
     {
       "organisasjonsnummer": "964967458",
       "navn": "SOLUND KOMMUNE",
-      "kommunenummer": "4636"
+      "kommunenummer": "4636",
+      "hjemmeside": "www.solund.kommune.no"
     },
     {
       "organisasjonsnummer": "964967547",
       "navn": "HYLLESTAD KOMMUNE",
-      "kommunenummer": "4637"
+      "kommunenummer": "4637",
+      "hjemmeside": "www.hyllestad.kommune.no"
     },
     {
       "organisasjonsnummer": "964967636",
       "navn": "KVINNHERAD KOMMUNE",
-      "kommunenummer": "4617"
+      "kommunenummer": "4617",
+      "hjemmeside": "www.kvinnherad.kommune.no/"
     },
     {
       "organisasjonsnummer": "964968063",
       "navn": "AURLAND KOMMUNE",
-      "kommunenummer": "4641"
+      "kommunenummer": "4641",
+      "hjemmeside": "www.aurland.kommune.no"
     },
     {
       "organisasjonsnummer": "964968241",
       "navn": "LUSTER KOMMUNE",
-      "kommunenummer": "4644"
+      "kommunenummer": "4644",
+      "hjemmeside": "www.luster.kommune.no/"
     },
     {
       "organisasjonsnummer": "964968330",
       "navn": "ASKVOLL KOMMUNE",
-      "kommunenummer": "4645"
+      "kommunenummer": "4645",
+      "hjemmeside": "www.askvoll.kommune.no"
     },
     {
       "organisasjonsnummer": "964968985",
       "navn": "SAMNANGER KOMMUNE",
-      "kommunenummer": "4623"
+      "kommunenummer": "4623",
+      "hjemmeside": "www.samnanger.kommune.no"
     },
     {
       "organisasjonsnummer": "964969124",
       "navn": "GLOPPEN KOMMUNE",
-      "kommunenummer": "4650"
+      "kommunenummer": "4650",
+      "hjemmeside": "www.gloppen.kommune.no/"
     },
     {
       "organisasjonsnummer": "964969302",
       "navn": "MODALEN KOMMUNE",
-      "kommunenummer": "4629"
+      "kommunenummer": "4629",
+      "hjemmeside": "www.modalen.kommune.no/"
     },
     {
       "organisasjonsnummer": "964969590",
       "navn": "HÅ KOMMUNE",
-      "kommunenummer": "1119"
+      "kommunenummer": "1119",
+      "hjemmeside": "www.ha.kommune.no/"
     },
     {
       "organisasjonsnummer": "964977402",
       "navn": "RISØR KOMMUNE",
-      "kommunenummer": "4201"
+      "kommunenummer": "4201",
+      "hjemmeside": "www.risor.kommune.no/"
     },
     {
       "organisasjonsnummer": "964978573",
       "navn": "GJESDAL KOMMUNE",
-      "kommunenummer": "1122"
+      "kommunenummer": "1122",
+      "hjemmeside": "www.gjesdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964978662",
       "navn": "VANYLVEN KOMMUNE",
-      "kommunenummer": "1511"
+      "kommunenummer": "1511",
+      "hjemmeside": "www.vanylven.kommune.no/"
     },
     {
       "organisasjonsnummer": "964978751",
       "navn": "STRAND KOMMUNE",
-      "kommunenummer": "1130"
+      "kommunenummer": "1130",
+      "hjemmeside": "www.strand.kommune.no/"
     },
     {
       "organisasjonsnummer": "964978840",
       "navn": "HERØY KOMMUNE",
-      "kommunenummer": "1515"
+      "kommunenummer": "1515",
+      "hjemmeside": "www.heroy.kommune.no/"
     },
     {
       "organisasjonsnummer": "964979189",
       "navn": "SULDAL KOMMUNE",
-      "kommunenummer": "1134"
+      "kommunenummer": "1134",
+      "hjemmeside": "suldal.kommune.no"
     },
     {
       "organisasjonsnummer": "964979278",
       "navn": "HAREID KOMMUNE",
-      "kommunenummer": "1517"
+      "kommunenummer": "1517",
+      "hjemmeside": "www.hareid.kommune.no/"
     },
     {
       "organisasjonsnummer": "964979367",
       "navn": "SAUDA KOMMUNE",
-      "kommunenummer": "1135"
+      "kommunenummer": "1135",
+      "hjemmeside": "www.sauda.kommune.no/"
     },
     {
       "organisasjonsnummer": "964979456",
       "navn": "ULSTEIN KOMMUNE",
-      "kommunenummer": "1516"
+      "kommunenummer": "1516",
+      "hjemmeside": "www.ulstein.kommune.no/"
     },
     {
       "organisasjonsnummer": "964979634",
       "navn": "KVITSØY KOMMUNE",
-      "kommunenummer": "1144"
+      "kommunenummer": "1144",
+      "hjemmeside": "www.kvitsoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "964979723",
       "navn": "BOKN KOMMUNE",
-      "kommunenummer": "1145"
+      "kommunenummer": "1145",
+      "hjemmeside": "WWW.BOKN.KOMMUNE.NO"
     },
     {
       "organisasjonsnummer": "964979812",
       "navn": "TYSVÆR KOMMUNE",
-      "kommunenummer": "1146"
+      "kommunenummer": "1146",
+      "hjemmeside": "www.tysver.kommune.no/"
     },
     {
       "organisasjonsnummer": "964979901",
       "navn": "UTSIRA KOMMUNE",
-      "kommunenummer": "1151"
+      "kommunenummer": "1151",
+      "hjemmeside": "www.utsira.kommune.no"
     },
     {
       "organisasjonsnummer": "964980098",
       "navn": "STRANDA KOMMUNE",
-      "kommunenummer": "1525"
+      "kommunenummer": "1525",
+      "hjemmeside": "www.stranda.kommune.no/"
     },
     {
       "organisasjonsnummer": "964980365",
       "navn": "SYKKYLVEN KOMMUNE",
-      "kommunenummer": "1528"
+      "kommunenummer": "1528",
+      "hjemmeside": "www.sykkylven.kommune.no/"
     },
     {
       "organisasjonsnummer": "964980543",
       "navn": "SULA KOMMUNE",
-      "kommunenummer": "1531"
+      "kommunenummer": "1531",
+      "hjemmeside": "www.sula.kommune.no/"
     },
     {
       "organisasjonsnummer": "964980721",
       "navn": "GISKE KOMMUNE",
-      "kommunenummer": "1532"
+      "kommunenummer": "1532",
+      "hjemmeside": "www.giske.kommune.no/"
     },
     {
       "organisasjonsnummer": "964981337",
       "navn": "AUKRA KOMMUNE",
-      "kommunenummer": "1547"
+      "kommunenummer": "1547",
+      "hjemmeside": "www.aukra.kommune.no"
     },
     {
       "organisasjonsnummer": "964981426",
       "navn": "GJEMNES KOMMUNE",
-      "kommunenummer": "1557"
+      "kommunenummer": "1557",
+      "hjemmeside": "www.gjemnes.kommune.no/"
     },
     {
       "organisasjonsnummer": "964981515",
       "navn": "TINGVOLL KOMMUNE",
-      "kommunenummer": "1560"
+      "kommunenummer": "1560",
+      "hjemmeside": "www.tingvoll.kommune.no/"
     },
     {
       "organisasjonsnummer": "964981604",
       "navn": "SUNNDAL KOMMUNE",
-      "kommunenummer": "1563"
+      "kommunenummer": "1563",
+      "hjemmeside": "www.sunndal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964981892",
       "navn": "SURNADAL KOMMUNE",
-      "kommunenummer": "1566"
+      "kommunenummer": "1566",
+      "hjemmeside": "www.surnadal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964982031",
       "navn": "SNÅSA KOMMUNE",
-      "kommunenummer": "5041"
+      "kommunenummer": "5041",
+      "hjemmeside": "www.snasa.kommune.no/"
     },
     {
       "organisasjonsnummer": "964982120",
       "navn": "RØYRVIK KOMMUNE",
-      "kommunenummer": "5043"
+      "kommunenummer": "5043",
+      "hjemmeside": "www.royrvik.kommune.no/"
     },
     {
       "organisasjonsnummer": "964982597",
       "navn": "FRØYA KOMMUNE",
-      "kommunenummer": "5014"
+      "kommunenummer": "5014",
+      "hjemmeside": "www.froya.kommune.no/"
     },
     {
       "organisasjonsnummer": "964983003",
       "navn": "OPPDAL KOMMUNE",
-      "kommunenummer": "5021"
+      "kommunenummer": "5021",
+      "hjemmeside": "www.oppdal.kommune.no"
     },
     {
       "organisasjonsnummer": "964983291",
       "navn": "BRØNNØY KOMMUNE",
-      "kommunenummer": "1813"
+      "kommunenummer": "1813",
+      "hjemmeside": "www.bronnoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "964983380",
       "navn": "BINDAL KOMMUNE",
-      "kommunenummer": "1811"
+      "kommunenummer": "1811",
+      "hjemmeside": "www.bindal.kommune.no/"
     },
     {
       "organisasjonsnummer": "964993602",
       "navn": "VADSØ KOMMUNE",
-      "kommunenummer": "5607"
+      "kommunenummer": "5607",
+      "hjemmeside": "www.vadso.kommune.no/"
     },
     {
       "organisasjonsnummer": "964994129",
       "navn": "STORFJORD KOMMUNE",
-      "kommunenummer": "5538"
+      "kommunenummer": "5538",
+      "hjemmeside": "www.storfjord.kommune.no/"
     },
     {
       "organisasjonsnummer": "964994307",
       "navn": "VÆRØY KOMMUNE",
-      "kommunenummer": "1857"
+      "kommunenummer": "1857",
+      "hjemmeside": "www.varoy.kommune.no/"
     },
     {
       "organisasjonsnummer": "970169717",
       "navn": "STANGE KOMMUNE",
-      "kommunenummer": "3413"
+      "kommunenummer": "3413",
+      "hjemmeside": "www.stange.kommune.no/"
     },
     {
       "organisasjonsnummer": "970187715",
       "navn": "MIDTRE GAULDAL KOMMUNE",
-      "kommunenummer": "5027"
+      "kommunenummer": "5027",
+      "hjemmeside": "www.mgk.no"
     },
     {
       "organisasjonsnummer": "970189866",
       "navn": "MELØY KOMMUNE",
-      "kommunenummer": "1837"
+      "kommunenummer": "1837",
+      "hjemmeside": "www.meloy.kommune.no/"
     },
     {
       "organisasjonsnummer": "970490361",
       "navn": "BJERKREIM KOMMUNE",
-      "kommunenummer": "1114"
+      "kommunenummer": "1114",
+      "hjemmeside": "www.bjerkreim.kommune.no/"
     },
     {
       "organisasjonsnummer": "970491589",
       "navn": "MODUM KOMMUNE",
-      "kommunenummer": "3316"
+      "kommunenummer": "3316",
+      "hjemmeside": "www.modum.kommune.no/"
     },
     {
       "organisasjonsnummer": "970540008",
       "navn": "HAMAR KOMMUNE",
-      "kommunenummer": "3403"
+      "kommunenummer": "3403",
+      "hjemmeside": "www.hamar.kommune.no/"
     },
     {
       "organisasjonsnummer": "970542507",
       "navn": "HAMARØY KOMMUNE",
-      "kommunenummer": "1875"
+      "kommunenummer": "1875",
+      "hjemmeside": "www.hamaroy.kommune.no/"
     },
     {
       "organisasjonsnummer": "971028300",
       "navn": "VESTRE TOTEN KOMMUNE",
-      "kommunenummer": "3443"
+      "kommunenummer": "3443",
+      "hjemmeside": "www.vestre-toten.kommune.no/"
     },
     {
       "organisasjonsnummer": "971035560",
       "navn": "MALVIK KOMMUNE",
-      "kommunenummer": "5031"
+      "kommunenummer": "5031",
+      "hjemmeside": "www.malvik.kommune.no/"
     },
     {
       "organisasjonsnummer": "971159928",
       "navn": "ULVIK HERAD",
-      "kommunenummer": "4620"
+      "kommunenummer": "4620",
+      "hjemmeside": "www.ulvik.kommune.no/"
     },
     {
       "organisasjonsnummer": "971197609",
       "navn": "SELBU KOMMUNE",
-      "kommunenummer": "5032"
+      "kommunenummer": "5032",
+      "hjemmeside": "www.selbu.kommune.no"
     },
     {
       "organisasjonsnummer": "971643870",
       "navn": "NITTEDAL KOMMUNE",
-      "kommunenummer": "3232"
+      "kommunenummer": "3232",
+      "hjemmeside": "www.nittedal.kommune.no/"
     },
     {
       "organisasjonsnummer": "972417734",
       "navn": "SALTDAL KOMMUNE",
-      "kommunenummer": "1840"
+      "kommunenummer": "1840",
+      "hjemmeside": "www.saltdal.kommune.no/"
     },
     {
       "organisasjonsnummer": "972417750",
       "navn": "SØRFOLD KOMMUNE",
-      "kommunenummer": "1845"
+      "kommunenummer": "1845",
+      "hjemmeside": "www.sorfold.kommune.no/"
     },
     {
       "organisasjonsnummer": "972417963",
       "navn": "LIERNE KOMMUNE",
-      "kommunenummer": "5042"
+      "kommunenummer": "5042",
+      "hjemmeside": "www.lierne.kommune.no/"
     },
     {
       "organisasjonsnummer": "972417971",
       "navn": "HARSTAD KOMMUNE / HÁRSTTÁID SUOHKAN",
-      "kommunenummer": "5503"
+      "kommunenummer": "5503",
+      "hjemmeside": "www.harstad.kommune.no/"
     },
     {
       "organisasjonsnummer": "972417998",
       "navn": "KVÆFJORD KOMMUNE",
-      "kommunenummer": "5510"
+      "kommunenummer": "5510",
+      "hjemmeside": "www.kvafjord.kommune.no/"
     },
     {
       "organisasjonsnummer": "972418005",
       "navn": "MÅLSELV KOMMUNE",
-      "kommunenummer": "5524"
+      "kommunenummer": "5524",
+      "hjemmeside": "www.malselv.kommune.no/artikkel/vaare-barnehager"
     },
     {
       "organisasjonsnummer": "972418013",
       "navn": "BODØ KOMMUNE",
-      "kommunenummer": "1804"
+      "kommunenummer": "1804",
+      "hjemmeside": "www.bodo.kommune.no/"
     },
     {
       "organisasjonsnummer": "972418021",
       "navn": "FAUSKE KOMMUNE",
-      "kommunenummer": "1841"
+      "kommunenummer": "1841",
+      "hjemmeside": "www.fauske.kommune.no/"
     },
     {
       "organisasjonsnummer": "972418048",
       "navn": "VARDØ KOMMUNE",
-      "kommunenummer": "5634"
+      "kommunenummer": "5634",
+      "hjemmeside": "www.vardo.kommune.no/"
     },
     {
       "organisasjonsnummer": "988893226",
       "navn": "VINDAFJORD KOMMUNE",
-      "kommunenummer": "1160"
+      "kommunenummer": "1160",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "988913898",
       "navn": "AURE KOMMUNE",
-      "kommunenummer": "1576"
+      "kommunenummer": "1576",
+      "hjemmeside": null
     },
     {
       "organisasjonsnummer": "991891919",
       "navn": "KRISTIANSUND KOMMUNE",
-      "kommunenummer": "1505"
+      "kommunenummer": "1505",
+      "hjemmeside": "www.kristiansund.kommune.no"
     },
     {
       "organisasjonsnummer": "997391853",
       "navn": "INDERØY KOMMUNE",
-      "kommunenummer": "5053"
+      "kommunenummer": "5053",
+      "hjemmeside": "www.inderoy.kommune.no"
     }
   ]
 }

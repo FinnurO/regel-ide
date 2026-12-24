@@ -100,7 +100,7 @@ SOK = {
     "domstolloven": ("kortnavn", "Domstolloven%"),
     "politiloven": ("kortnavn", "Politiloven%"),
     "hundeloven": ("kortnavn", "Hundeloven%"),
-    # [Ny, mastere-hjemmel-runden 2026-12-27] Forskrifter juristene i rettingsrunden pekte på (ELI lest i korpuset med mjr-korpus.py).
+    # [Ny, mastere-hjemmel-runden 2026-12-24] Forskrifter juristene i rettingsrunden pekte på (ELI lest i korpuset med mjr-korpus.py).
     "akuttmedisinforskriften": ("eli", "https://lovdata.no/eli/forskrift/2015/03/20/231/nor"),
     "forskrift om nasjonalt vaksinasjonsprogram": ("eli", "https://lovdata.no/eli/forskrift/2009/10/02/1229/nor"),
     "avfallsforskriften": ("eli", "https://lovdata.no/eli/forskrift/2004/06/01/930/nor"),

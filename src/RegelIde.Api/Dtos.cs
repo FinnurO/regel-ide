@@ -1918,11 +1918,14 @@ public sealed record KommuneTjenesteHostingResultatDto(int Nye, int Oppdaterte, 
 /// </summary>
 public sealed record EksternTjenestelisteHandlingSeedResultatDto(
     string Kildetype, int KildeRaderTotalt, int TilbydereTotalt, int NyeHandlinger, int OppdaterteHandlinger,
-    int UendretHandlinger, int HoppetOverUsikkerVirksomhet, int NyeTjenester)
+    int UendretHandlinger, int HoppetOverUsikkerVirksomhet, int NyeTjenester,
+    // [Ny 2026-12-24, k5-08] Kommuner med samme navn, se EksternTjenestelisteHandlingSeed punkt (i).
+    int HoppetOverNavnebrorsSkjema, int FlyttetTilNavnebror, int HoppetOverUavklartNavnebror)
 {
     public static EksternTjenestelisteHandlingSeedResultatDto FraResultat(RegelIde.Data.EksternTjenestelisteHandlingSeedResultat r) =>
         new(r.Kildetype, r.KildeRaderTotalt, r.TilbydereTotalt, r.NyeHandlinger, r.OppdaterteHandlinger,
-            r.UendretHandlinger, r.HoppetOverUsikkerVirksomhet, r.NyeTjenester);
+            r.UendretHandlinger, r.HoppetOverUsikkerVirksomhet, r.NyeTjenester,
+            r.HoppetOverNavnebrorsSkjema, r.FlyttetTilNavnebror, r.HoppetOverUavklartNavnebror);
 }
 
 /// <summary>[Ny, issue #294] Sammendrag returnert av DELETE /api/eksterne-kilder/{kildetype}/konverterte-tjenester
