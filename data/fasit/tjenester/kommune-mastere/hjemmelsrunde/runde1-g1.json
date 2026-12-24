@@ -1,0 +1,632 @@
+{
+ "gruppe": 1,
+ "vurderinger": [
+  {
+   "id": "skole-plass",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova (lov-2023-06-09-30, gjeldende, i kraft 2024-08-01) § 2-1 første ledd: «Barn har rett til offentleg grunnskoleopplæring …»; § 2-6 første ledd: «Elevane har rett til å gå på ein skole i nærmiljøet … Ved tildeling av skoleplass …», andre ledd: søknad om annen skole (skolebytte). Begge ledd i § 2-6 gjelder tjenesten, så paragraf uten ledd er godt nok. Tolkningen peker riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "opplæringslova § 2-6 første ledd, § 10-7, § 14-1 andre ledd, § 15-2 første ledd",
+    "begrunnelse": "§ 2-6 har to ledd, og bare første ledd gir kompetansen («Kommunen kan gi forskrift om skolekrinsar»); andre ledd gjelder søknad om annen skole. § 15-2 første ledd er kommunens forskrift om hovudmål, mens andre ledd gjelder departementets forskrift om røysting. § 10-7 (skolereglar, begge ledd om forskriften) og § 14-1 andre ledd (skolerute) er riktige og i kraft. Ledd mangler der paragrafen har ledd med ulikt innhold."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "Bare skolekretsforskriften (§ 2-6 første ledd, «kan») regulerer selve tildelingen av skoleplass. Skolereglar, skolerute og hovudmål er pliktige forskrifter for skoledriften generelt, ikke for skoleplassen; nivået «påkrevd» er bindende avgjort og røres ikke."
+  },
+  {
+   "id": "skole-skolestart",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 2-4 første ledd (utsatt start: «Kommunen skal la eit barn byrje på skolen det året barnet fyller sju år, dersom …») og andre ledd (tidlig start: «Kommunen kan la eit barn byrje … det året barnet fyller fem år»). Begge ledd bærer hver sin del av masteren, så paragraf uten ledd er riktig. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-permisjon",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 2-2 fjerde ledd: «Kommunen kan gi ein elev permisjon frå skolen dersom eleven får ei opplæring som samla sett er forsvarleg.» Riktig ledd, i kraft, tolket til ledd-4."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 2-2 fjerde ledd andre punktum: «Kommunen gir forskrift om permisjon frå skolen.» Plikt til lokal forskrift, samsvarer med nivå påkrevd."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "§ 2-2 femte ledd (rett til permisjon på trussamfunnets helgedagar) er en nær beslektet rett som kunne vært nevnt; ikke en feil."
+  },
+  {
+   "id": "skole-ito",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 11-6 første ledd: «Elevar har rett til individuelt tilrettelagd opplæring dersom dei treng det …»; § 11-7: «Før kommunen … avgjer om ein elev har krav på individuelt tilrettelagd opplæring …» (vedtaket, sakkyndig vurdering, samtykke). Begge paragrafer gjelder i sin helhet tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-ppt",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 11-13 første ledd: «Kommunen og fylkeskommunen skal ha ei pedagogisk-psykologisk teneste», tredje ledd: PPT utarbeider sakkyndige vurderinger; § 11-7 (sakkyndig vurdering før vedtak om ITO) og § 11-8 (innholdet i vurderingen) gjelder samme tilbud; bhl § 33 første ledd: «Kommunens pedagogisk-psykologiske tjeneste er sakkyndig instans i saker om spesialpedagogisk hjelp.» Alle i kraft, tolkningen riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "bhl § 34 (sakkyndig vurdering i barnehage) kunne vært tatt med som parallell til opplæringslova § 11-8; ikke en feil."
+  },
+  {
+   "id": "skole-sprak",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 3-6 første ledd: «Elevar med anna morsmål enn norsk og samisk har rett til særskild språkopplæring …», andre og tredje ledd: kommunens vurdering og vedtak. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-samisk",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 3-2 første ledd: «Samiske elevar har rett til opplæring i anten nordsamisk, sørsamisk eller lulesamisk», andre–sjette ledd utfyller retten og kommunens plikter. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "§ 3-2 andre ledd andre punktum gir språkutviklings- og språkvitaliseringskommunar kompetanse til å gi forskrift om grunnleggjande opplæring i samisk språk og kultur. Nivået «nasjonalt_lik» dekker derfor ikke disse kommunene fullt ut (lokal forskrift mulig for en undergruppe)."
+  },
+  {
+   "id": "skole-kvensk",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 3-3 (ett ledd): «Elevar med kvensk/norskfinsk bakgrunn som går på grunnskolar i Troms og Finnmark, har rett til opplæring i kvensk eller finsk.» I kraft. Kommunens plikt til å oppfylle retten følger av § 28-1."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-tegnsprak",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 3-4 første ledd: «Elevar med høyrselshemming har rett til opplæring i og på norsk teiknspråk», andre og tredje ledd: skolested og teiknspråkleg miljø. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-skyss",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 28-7 første ledd andre punktum: «Det er likevel kommunen som skal oppfylle retten til skyss for grunnskoleelevar som har særleg farleg eller vanskeleg skoleveg.» Leddet bærer kommunens plikt, riktig ledd, i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "Selve retten og vilkåret står i § 4-1 andre ledd («Elevar har rett til gratis skyss dersom ein del av vegen er særleg farleg eller vanskeleg»); den bør stå med fordi vedtaket tar stilling til den. «Reisegodtgjøring» i resultatet har grunnlag i forskrift etter § 28-7 sjette ledd (skyssgodtgjersle), ikke i første ledd."
+  },
+  {
+   "id": "skole-sfo",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 4-5 første ledd: «Kommunen skal ha tilbod om skolefritidsordning før og etter skoletid for elevar på 1. til 4. trinn og for elevar med særlege behov på 1. til 7. trinn.» Hele paragrafen gjelder SFO, så paragraf uten ledd er godt nok. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4-5 sjette ledd: «Kommunen gir forskrift om skolefritidsordninga. Forskrifta skal ha reglar om …» (eigarforhold, opptak, foreldrebetaling, opningstid m.m.). Riktig ledd, plikt, samsvarer med nivå påkrevd."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)",
+    "begrunnelse": "Feltet er tomt, men lokalt_skjonn sier at pris fastsettes lokalt, og loven gir uttrykkelig hjemmel: § 4-5 første ledd andre punktum «Kommunen kan krevje at foreldra dekkjer kostnadene til skolefritidsordninga», og sjette ledd nr. 5 krever regler om foreldrebetaling i forskriften. Etter avgjørelsen om at pris er eget fasett, mangler hjemmelen her."
+   }
+  },
+  {
+   "id": "skole-sfo-betaling",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "opplæringsforskrifta § 2-3, § 2-4; opplæringslova § 4-5 andre ledd",
+    "begrunnelse": "Opplæringsforskrifta (forskrift-2024-06-03-900, gjeldende) § 2-4 første ledd er riktig for redusert betaling: «Kommunen skal etter søknad redusere foreldrebetalinga … maksimalt seks prosent av inntektene til hushaldet». Men opplæringslova § 4-5 har sju ledd med ulikt innhold, og gratisretten står bare i andre ledd: «Elevar på 1. til 3. trinn har rett til 12 timar gratis skolefritidsordning per veke.» I tillegg mangler opplæringsforskrifta § 2-3 («Kommunen skal gi tilbod om gratis skolefritidsordning for elevar med særlege behov på 5. til 7. trinn»), som resultatet «gratis timer» også omfatter."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4-5 sjette ledd nr. 5: kommunens forskrift skal ha regler om foreldrebetaling. Riktig ledd, i kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt. Moderasjonen (seks prosent, gratis timer) er nasjonal; kommunens pris hører til masteren skole-sfo."
+   }
+  },
+  {
+   "id": "skole-leksehjelp",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 4-4 (ett ledd): «Kommunen skal ha tilbod om gratis leksehjelp til elevar i grunnskolen.» I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "Opplæringsforskrifta § 2-1 (tilbod om leksehjelp) utfyller; ikke nødvendig."
+  },
+  {
+   "id": "skole-kulturskole",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 26-1 (ett ledd): «Kommunen skal ha eit tilbod om kulturskole til barn og unge …» I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt. Korpuset har ingen lovbestemmelse om egenbetaling i kulturskolen (søk på «kulturskole» i opplæringslova gir § 17-11, § 26-1, § 26-2, § 28-8); egenbetaling bygger på ulovfestet adgang."
+   },
+   "annet": "lokalt_skjonn nevner at pris fastsettes lokalt; skal fasetten lokal_pris fylles, finnes ingen lovhjemmel å vise til."
+  },
+  {
+   "id": "skole-voksne",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "opplæringslova § 18-2, § 28-1 første ledd",
+    "begrunnelse": "Opplæringslova § 18-2 er riktig og i kraft: «… har rett til førebuande opplæring for vaksne.» § 28-1 har to ledd med ulikt innhold: første ledd bærer plikten («Kommunen skal oppfylle retten til grunnskoleopplæring og førebuande opplæring for vaksne for dei som bur i kommunen …»), andre ledd gjelder departementets forskrift om bustad og økonomisk ansvar. Leddet må oppgis."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "Feilen er bare ledd-presisjon; masteren ble rettet i juristrunden og innholdet står seg."
+  },
+  {
+   "id": "skole-skolemiljo",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 12-4 (aktivitetsplikt og dokumentasjonsplikt): andre ledd «Skolen skal snarast undersøkje saka og rette opp situasjonen med eigna tiltak», tredje ledd skriftleg plan. Hele paragrafen gjelder aktivitetsplikten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-fritak-livssyn",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 14-6 første ledd: «Elevar har rett til fritak frå aktivitetar i opplæringa …  Fritaket føreset ei skriftleg melding …», andre ledd: grensen mot kompetansemål. Hele paragrafen gjelder fritaket. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-fritak-vurdering",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringsforskrifta (gjeldende) § 9-19 (fritak ved individuelt tilrettelagd opplæring), § 9-20 (innføringsopplæring), § 9-21 (sidemål), § 9-23 (kroppsøving: «Kommunen eller fylkeskommunen avgjer søknader om fritak») og § 9-24 (fritak frå eksamen, rektor «dersom det ligg føre tungtvegande grunnar»). Alle finnes, er i kraft og gjelder fritak fra karaktervurdering i grunnskolen; tolkningen riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "§ 9-24 (fritak fra eksamen) er en egen avgjørelse hos rektor, men eksamen er karaktervurdering, så den hører hjemme her. § 9-18 (fellesreglar om fritak, veiledningsplikt) kunne vært med."
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringsforskrifta § 9-34 første ledd: «Elevar og privatistar har rett til særskild tilrettelegging av eksamen …», tredje ledd: «Kommunen eller fylkeskommunen avgjer kva slags tilretteleggingstiltak som skal setjast inn.» Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-fravaer",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringsforskrifta § 9-44 tredje ledd: «Ein elev eller foreldra … kan krevje at opp til ti fråværsdagar i løpet av eit skoleår ikkje blir førte på vitnemålet, dersom …» Riktig ledd, i kraft, tolket til ledd-3."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "Fjerde ledd (tredagersregelen og unntaket ved kronisk sykdom) utfyller vilkårene i tredje ledd; kan tas med, ikke en feil."
+  },
+  {
+   "id": "skole-heimeopplaering",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "opplæringslova § 22-5",
+    "begrunnelse": "Hjemmelteksten «opplæringslova (heimeopplæring, usikker paragraf)» kan ikke tolkes og gir ingen paragraf. Bærende bestemmelse er opplæringslova § 22-5 (Privat grunnskoleopplæring i heimen): første ledd «Foreldre har plikt til å melde frå til kommunen …», tredje ledd «Kommunen skal føre tilsyn med at den private grunnskoleopplæringa i heimen oppfyller krava …». Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-forsikring",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 28-8 første ledd: «Kommunen og fylkeskommunen skal sørgje for ulykkesforsikring for elevar …», andre ledd unntak (SFO, leksehjelp, kulturskole), tredje ledd forskriftshjemmel. Hele paragrafen gjelder forsikringen. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "bibliotek",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Folkebibliotekloven (lov-1985-12-20-108, gjeldende) § 4 første ledd: «Til formål nevnt i kapittel I skal alle kommuner ha et folkebibliotek»; § 1 er formålet («stille bøker og andre medier gratis til disposisjon for alle»). § 4 andre og tredje ledd (driftsform, reglement) gjelder samme bibliotek, så paragraf uten ledd er godt nok. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "lokalt_skjonn viser riktig til § 4 tredje ledd («Kommunen fastsetter reglement for folkebiblioteket»)."
+  },
+  {
+   "id": "valg",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3",
+    "begrunnelse": "Valgloven (lov-2023-06-16-62, gjeldende fra 2024-05-01; korpuset konsolidert 2024-06-21) § 2-6 (hvilken kommune velgeren manntallsføres i) og § 2-8 (retting av manntallet: kravet «skal sendes til valgstyret i kommunen») er riktige for manntallsdelen. Men «kap. om stemmegivning» er uløst, og det er kjernen i masteren: § 7-1 (forhåndsstemming, «Valgstyret bestemmer selv åpningstidene», tidligstemming «Velgerne skal henvende seg til kommunen»), § 7-2 (hvor man kan forhåndsstemme, institusjoner og ambulerende stemming etter søknad til kommunen) og § 9-3 (stemming på valgtinget, valgstyret bestemmer valglokaler). Vesentlig del av hjemmelen mangler."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "Manntallet opprettes av departementet (§ 2-3); kommunens rolle er retting (§ 2-8) og gjennomføring av stemmegivningen gjennom valgstyret (§ 4-5)."
+  },
+  {
+   "id": "innbyggerforslag",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Kommuneloven (lov-2018-06-22-83, gjeldende) § 12-1 første ledd: «Kommunestyret … plikter selv å ta stilling til forslaget hvis minst to prosent av innbyggerne står bak det», andre–fjerde ledd frist, sperre og klage. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-punktskrift",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "opplæringslova § 3-5, § 28-1 første ledd",
+    "begrunnelse": "Opplæringslova § 3-5 er riktig og i kraft: «Elevar som er blinde eller sterkt svaksynte, har rett til nødvendig opplæring i punktskrift.» § 28-1 har to ledd med ulikt innhold; bare første ledd bærer kommunens plikt («Kommunen skal oppfylle retten til grunnskoleopplæring …»), andre ledd er departementets forskriftshjemmel. Leddet må oppgis."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "Feilen er bare ledd-presisjon."
+  },
+  {
+   "id": "skole-innforing",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 3-7 første ledd: «Kommunen kan gi elevar som har budd kort tid i Noreg … heile eller delar av opplæringa i særskilde grupper …» med samtykke, andre ledd: vedtak for opp til eitt år om gongen. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-reisefolge",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "opplæringslova § 4-2, § 4-3 fjerde ledd, § 4-3 femte ledd, § 28-7 andre ledd",
+    "begrunnelse": "§ 4-2 (reisefølgje og tilsyn) og § 28-7 andre ledd («Kommunen skal oppfylle retten til reisefølgje, tilsyn og losji for grunnskoleelevar») er riktige og i kraft. Men § 4-3 har fem ledd med ulikt innhold: første til tredje ledd gjelder fylkeskommunens vurdering av om daglig skyss er forsvarlig, mens bare fjerde ledd («… har rett til losji») og femte ledd («Kommunen skal sørgje for losji og ha tilsyn med innlosjerte elevar») bærer losjiretten og kommunens plikt. Leddene må oppgis."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "§ 28-7 femte ledd («Kommunen har ansvar for innlosjering av elevar i grunnskolen etter § 4-3») sier det samme som andre ledd for losji; ikke nødvendig."
+  },
+  {
+   "id": "skole-assistanse",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 11-4 (ett ledd): «Elevar har rett til den personlege assistansen dei treng for å kunne delta i opplæringa …» I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-fysisk-tilrettelegging",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 11-5 første ledd (tekniske hjelpemiddel og fysisk tilrettelegging) og andre ledd («Elevar som er blinde eller sterkt svaksynte, har rett til nødvendig opplæring i mobilitet …»). Begge ledd bærer hver sin del av masteren. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-ask",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 11-12 første ledd: elever som trenger ASK «skal få bruke eigna kommunikasjonsformer og nødvendige kommunikasjonsmiddel», andre ledd: rett til opplæring i bruken. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-bortvising",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 13-1 første ledd: «Kommunen … kan fastsetje i forskrift om skolereglar etter § 10-7 at elevane kan visast bort …», andre–fjerde ledd vilkår, varighet og at rektor vedtar. Hele paragrafen gjelder bortvising; § 10-7 er forskriften om skolereglar som er vilkår for bortvising. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 10-7 første ledd: «Kommunen og fylkeskommunen gir forskrift om … orden og oppførsel (skolereglar)», andre ledd: «… kan i slike skolereglar angi kva tiltak som kan brukast …». Begge ledd gjelder forskriften, plikt, samsvarer med nivå påkrevd."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-skolebytte",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringslova § 13-2 første ledd: «Kommunen og fylkeskommunen kan gjere vedtak om at ein elev skal flyttast til ein annan skole …», andre ledd vilkår, tredje ledd delegeringsforbud. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   }
+  },
+  {
+   "id": "skole-fritak-opplaering",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Opplæringsforskrifta § 1-10 første ledd: elever med samisk, kvensk/finsk, teiknspråk eller særskild språkopplæring «er fritatt frå opplæring i framandspråk, fordjuping eller arbeidslivsfag på 8. til 10. trinn»; § 1-11: «Elevar er fritatt frå skriveopplæring i det skriftspråket dei har som sidemål, dersom …». Begge i kraft og bærer fritaket. Tolkningen riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivået er ikke lokal forskrift, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, og tjenesten trenger det ikke."
+   },
+   "annet": "Fritaket inntrer direkte etter forskriften og krever ikke vedtak (som resultatet sier); pliktart «plikt» passer dårlig, men endrer ikke hjemmelen."
+  }
+ ]
+}

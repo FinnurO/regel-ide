@@ -1,0 +1,674 @@
+{
+ "gruppe": 4,
+ "vurderinger": [
+  {
+   "id": "va-tilknytning",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vass- og avløpsanleggslova (i kraft 2026-01-01) § 7 første ledd «Kommunen har plikt til å levere drikkevatn» og § 8 første ledd «plikt til å ta imot sanitært avløpsvatn» bærer leveringsplikten; pbl § 27-1 andre ledd og § 27-2 andre ledd («skal bygning ... knyttes til») bærer tilknytningsplikten. Alle fire er i kraft og gjelder tjenesten; tolkningen peker på riktige noder."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 7 tredje ledd og § 8 tredje ledd: «Kommunen kan ... gi forskrift eller gjere enkeltvedtak» om bruk av vatn og påslepp; § 9: «Kommunen kan gi forskrift om unntak» fra forbodet mot kverna matavfall. I kraft."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4 første ledd: «Kommunen kan gi forskrift om at det skal betalast vass- og avløpsgebyr»; i kraft. (Rammene følger av statlig forskrift etter § 5.)"
+   },
+   "annet": "Abonnementsvilkår (lokalt_skjonn) har normalt ikke forskriftshjemmel i loven; de er avtalevilkår. Endrer ikke dommen."
+  },
+  {
+   "id": "avl-utslipp",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5",
+    "begrunnelse": "Delegasjonen står i forskrift om kommunens myndighet etter forurensningsloven (forskrift-2024-12-20-3400, i kraft 2025-01-01) § 1: kommunen er forurensningsmyndighet etter forurensningsforskriften «Kapittel 12 om krav til utslipp av sanitært avløpsvann fra bolighus, hytter og lignende»; § 5 (punktet om forurl. § 11) begrenser kommunens tillatelser etter forurl. § 11 til der forskrift krever tillatelse fra kommunen. Hjemmelteksten oppgir forskriften uten paragraf, så den er uløst og kommunens myndighet er ikke koblet. Forurensningsforskriften (forskrift-2004-06-01-931) finnes bare som metadata (status «Utkast») i korpuset, så paragrafen i kap. 12 som krever tillatelse kan ikke kontrolleres; kapittelangivelsen beholdes."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om kommunens myndighet § 7: kommunen kan gi forskrift etter forurl. § 9 om «§ 12-6 om krav til utslipp av sanitært avløpsvann fra bolighus, hytter og lignende» (nr. 3). Ett ledd; i kraft."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 6: kommunen kan fastsette forskrift om gebyr etter forurl. § 52a «for behandling av søknader og tilsyn i henhold til forurensningsforskriften § 11-4 vedrørende utslipp av avløpsvann». I kraft."
+   },
+   "annet": "myndighetskilde står som lov_direkte, men myndigheten er lagt til kommunen ved forskrift (forskrift_tillagt)."
+  },
+  {
+   "id": "avl-oljeholdig",
+   "hjemmel": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Delegasjonen er riktig: forskrift om kommunens myndighet § 1 nr. 1 omfatter forurensningsforskriften «Kapittel 15 om krav til utslipp av oljeholdig avløpsvann» og «Kapittel 15A om påslipp»; i kraft. Den bærende bestemmelsen i forurensningsforskriften (kap. 15 og § 15A-4) kan ikke kontrolleres: forskrift-2004-06-01-931 ligger bare som metadata i korpuset. At § 15A-4 gjelder påslipp, bekreftes indirekte av § 7 nr. 6 i myndighetsforskriften («§ 15A-4 om påslipp»)."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om kommunens myndighet § 7 nr. 5 og 6: lokal forskrift etter forurl. § 9 om forurensningsforskriften «§ 15-6 om oljeholdig avløpsvann» og «§ 15A-4 om påslipp». I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt. Myndighetsforskriften § 6 nevner ikke kap. 15/15A uttrykkelig (bare § 11-4 om utslipp av avløpsvann); kan ikke avgjøres uten forurensningsforskriften."
+   }
+  },
+  {
+   "id": "avl-slam",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forurensningsloven § 26 første ledd, § 26 fjerde ledd, § 34",
+    "begrunnelse": "Forurl. § 26 første ledd: «Kommunen skal sørge for tømming av mindre renseinnretninger som slamavskillere ...» bærer plikten; fjerde ledd gjør §§ 30 og 34 gjeldende for slamtømming. Paragrafen har ledd med annet innhold (andre ledd: anlegg for bobiler og fritidsbåter; tredje ledd: privet; femte ledd: utkobling), så leddet skal oppgis. § 34 (gebyr) er riktig tillegg. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
+    "begrunnelse": "Forskriftskompetansen følger av § 26 fjerde ledd jf. § 30 andre ledd («Kommunen kan gi forskrifter om at den kommunale innsamling bare skal gjelde i tettbygd strøk ...») og tredje ledd («Kommunen kan gi forskrifter som er nødvendig for ...»). § 30 første ledd er plikten og forurensningsmyndighetens forskrift, ikke kommunens forskriftskompetanse; leddene skal derfor oppgis."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 34 første ledd: «Kommunen skal fastsette gebyrer ...», fjerde ledd nevner uttrykkelig «tømming av slamavskiller»; gjelder via § 26 fjerde ledd. I kraft."
+   }
+  },
+  {
+   "id": "renovasjon",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forurl. § 30 første ledd: «Kommunen skal sørge for innsamling av husholdningsavfall»; hele paragrafen gjelder den kommunale innsamlingen. § 34 (avfallsgebyr) gjelder samme tjeneste. I kraft; tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+    "begrunnelse": "Kommunens forskriftskompetanse står i § 30 andre ledd («Kommunen kan gi forskrifter om at den kommunale innsamling bare skal gjelde i tettbygd strøk ...») og tredje ledd («Kommunen kan gi forskrifter som er nødvendig for å få til en hensiktsmessig og hygienisk oppbevaring, innsamling og transport»). Første ledd gir forurensningsmyndigheten (staten) forskriftskompetanse om sortering, ikke kommunen; leddene skal oppgis."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 34 første ledd: «Kommunen skal fastsette gebyrer til dekning av kostnader forbundet med avfallssektoren». I kraft."
+   }
+  },
+  {
+   "id": "avfall-farlig",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forurensningsloven § 29 tredje ledd; avfallsforskriften § 11-10 første ledd",
+    "begrunnelse": "Plikten står i avfallsforskriften (forskrift-2004-06-01-930, i kraft) § 11-10 første ledd: «Kommunen skal sørge for at det eksisterer et tilstrekkelig tilbud for mottak av farlig avfall fra husholdninger og virksomheter med mindre mengder ...». «kap. 11» er uløst og må erstattes med paragrafen. Forurl. § 29 første og andre ledd gjelder tillatelse for den som driver avfallsanlegg, ikke kommunens plikt; bare tredje ledd («Kommunen skal ha anlegg for opplag eller behandling av husholdningsavfall ... Forurensningsmyndigheten kan i forskrift ... fastsette at kommunen også skal ... ta imot spesialavfall») bærer tjenesten."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt; nivået er nasjonalt_lik, og avfallsforskriften § 11-10 gir ikke kommunen forskriftskompetanse."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt. § 11-10 andre ledd: «Ved mottak av farlig avfall fra husholdninger ... skal det ikke tas vederlag»; kostnadene dekkes av avfallsgebyret etter forurl. § 34."
+   },
+   "annet": "myndighetskilde lov_direkte er tvilsom: plikten om farlig avfall er gitt i forskrift (forskrift_tillagt)."
+  },
+  {
+   "id": "oljetank",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav a: kommunen er forurensningsmyndighet for «nedgravde oljetanker, og kan herunder fastsette forskrift i tråd med forskrift 1. juni 2004 nr. 931 ... kapittel 1»; § 7 nr. 2 gir forskriftskompetansen (forurensningsforskriften § 1-2). Begge i kraft (2025-01-01). «forurensningsforskriften kap. 1» er uløst fordi forskriften bare finnes som metadata i korpuset, men den bærende delegasjonen er koblet riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4 første ledd bokstav a og § 7 nr. 2: kommunen kan fastsette forskrift etter forurl. § 9 om «forskrift 1. juni 2004 nr. 931 ... § 1-2 om tiltak for å motvirke fare for forurensning fra nedgravde oljetanker». I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt; myndighetsforskriften § 6 omfatter ikke oljetanker."
+   }
+  },
+  {
+   "id": "forurenset-grunn",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om kommunens myndighet § 1 nr. 1: kommunen er forurensningsmyndighet etter forurensningsforskriften «Kapittel 2 om opprydding i forurenset grunn ved bygge- og gravearbeider». I kraft. Kapittel 2 selv kan ikke kontrolleres paragrafvis (bare metadata i korpuset); delegasjonen er riktig koblet."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 6 nr. 3 gir kommunen kompetanse til forskrift om gebyr «for behandling av søknader og tilsyn i henhold til forurensningsforskriften § 2-12 vedrørende opprydding i forurenset grunn». Det er en lokal forskrift om denne tjenesten, men bare om gebyr. § 7 (lokale forskrifter etter forurl. § 9) nevner ikke kap. 2, så det finnes ingen hjemmel for lokal forskrift om de materielle kravene."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Samme § 6 nr. 3 (jf. forurl. § 52a). I kraft."
+   },
+   "annet": "Bekrefter juristagentenes merknad: eneste lokale forskrift er gebyrforskriften. Nivået er bindende avgjort, men hjemmelen gir ikke lokal forskrift om selve vilkårene."
+  },
+  {
+   "id": "gjodsel",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om lagring og bruk av gjødsel § 17 andre ledd, § 32 første ledd",
+    "begrunnelse": "Forskrift-2025-01-29-115 (i kraft 2025-02-01; status «delvis», men §§ 17 og 32 har ingen hakeparentes). § 17 har fire ledd med ulikt innhold; bare andre ledd gir kommunen kompetanse: «Kommunen kan etter søknad godkjenne innmarksbeite som spredeareal». Resultatet «vedtak om unntak» har hjemmel i § 32 første ledd: «Kommunen kan etter søknad gi en tidsavgrenset dispensasjon til å spre gjødselvare på annet areal enn godkjent spredeareal» (andre ledd er statsforvalterens dispensasjon). Kommunens myndighet følger av forskriften selv (§ 30 og § 17) og av forskrift om kommunens myndighet § 1 nr. 2."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt; § 31 gir bare statsforvalteren forskriftskompetanse."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "brann-feiing",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om brannforebygging (i kraft 2016-01-01) § 17: «Kommunen skal sørge for at røykkanaler ... blir feiet ved behov» (første ledd) og tilsyn med fyringsanlegg (andre ledd) – plikten går over begge ledd. § 6 første ledd (eierens melding om nytt ildsted) bærer registreringen. Bevl. § 28 (gebyr) gjelder samme tjeneste. Alt i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt; nivå lokalt_skjonn. Eneste lokale forskrift er gebyrforskriften etter bevl. § 28 andre ledd, som hører til lokal_pris."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Bevl. § 28 andre ledd: «Kommunestyret selv kan fastsette lokal forskrift om gebyr for gjennomføring av feiing og tilsyn med fyringsanlegg.» I kraft."
+   },
+   "annet": "myndighetskilde lov_direkte: plikten står i forskriften (§ 17), lovforankring i bevl. § 11 bokstav h («sørge for feiing og tilsyn med fyringsanlegg»)."
+  },
+  {
+   "id": "brann-bal",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om brannforebygging § 3 tredje ledd: forbud 15. april–15. september, men «Det er likevel tillatt å gjøre opp ild når a) kommunen har gitt tillatelse». Riktig ledd, i kraft, tolkningen peker på §3/ledd-3."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "forskrift om brannforebygging § 3 tredje ledd, § 3 fjerde ledd",
+    "begrunnelse": "Oppgitt hjemmel, bevl. § 7 tredje ledd, gjelder meldeplikt for store arrangementer («Kommunestyret selv kan gi lokale forskrifter med nærmere bestemmelser om meldeplikten» – jf. første ledd om arrangementer), ikke bålbrenning. Kompetansen for lokal regel om bål står i forskrift om brannforebygging § 3 tredje ledd bokstav b («kommunestyret selv gjennom lokal forskrift har tillatt dette fordi lokale forhold tilsier det») og fjerde ledd (lokalt forbud når brannfaren er spesielt stor; etter femte ledd kan forbudet «vedtas som forskrift»)."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "Lokal meldeplikt for bålbrenning (nevnt i lokalt_skjonn) har ikke egen hjemmel i § 3; kommunene bruker gjerne lokal forskrift etter § 3 tredje ledd bokstav b med vilkår om melding."
+  },
+  {
+   "id": "brann-fyrverkeri-handel",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om håndtering av eksplosjonsfarlig stoff (https://lovdata.no/eli/forskrift/2002/06/26/922/nor) § 9-2 andre ledd, § 7-1 andre ledd",
+    "begrunnelse": "Forskriften korpuset kaller «Forskrift om fyrverkeri og pyrotekniske varer» er forskrift 26. juni 2002 nr. 922 om håndtering av eksplosjonsfarlig stoff (gjeldende; bestemmelsene om pyrotekniske midler er unntatt fra opphevelsen 1. juli 2017). Navnet i hjemmelteksten ble ikke tolket (hjemler_tolket er tom), så hjemmelen er ikke koblet. § 9-2 har ledd med ulikt innhold: første ledd («Tillatelse til handel med sprengstoff ... gis av DSB»), andre ledd («Tillatelse til handel med pyroteknisk vare gis av kommunen hvor virksomheten drives»), tredje ledd (frist 1. mai). Andre ledd er det bærende. Tittelen omfatter også oppbevaring: § 7-1 andre ledd «Kommunen gir tillatelse til oppbevaring av pyroteknisk vare i mengder opp til og med 500 kg» mangler."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": null,
+    "begrunnelse": "Bevl. § 43 første ledd bokstav e gir departementet hjemmel til forskrift om «kommunestyrets fullmakter til å gi lokale forskrifter om bruk eller forbud mot bruk av fyrverkeri» – den gjelder bruk, ikke handel, og gir ikke kommunen kompetanse direkte. Det finnes ingen hjemmel for lokal forskrift om selve handelstillatelsen; den eneste lokale forskriften er gebyrforskriften i § 9-2 andre ledd andre punktum, som hører til lokal_pris. Nivået bør være lokalt_skjonn (kommunen kan begrense tillatelsen, § 9-1 første ledd, og § 9-4 tredje ledd) heller enn lokal_forskrift_mulig."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "forskrift om håndtering av eksplosjonsfarlig stoff (https://lovdata.no/eli/forskrift/2002/06/26/922/nor) § 9-2 andre ledd",
+    "begrunnelse": "Feltet er tomt, men § 9-2 andre ledd andre punktum gir hjemmel: «Kommunestyret selv kan fastsette lokal forskrift om gebyr for dekning av faktiske utgifter forbundet med behandling av søknader om tillatelse til handel med fyrverkeri klasse II, III og IV og gjennomføring av tilsyn.» I kraft."
+   }
+  },
+  {
+   "id": "brann-fyrverkeri-avfyring",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om håndtering av eksplosjonsfarlig stoff (https://lovdata.no/eli/forskrift/2002/06/26/922/nor) § 2-10 femte ledd",
+    "begrunnelse": "Innholdet er riktig: § 2-10 femte ledd «Oppsetting og avfyring av fyrverkeri klasse II, III og IV ... må ikke finne sted i tettbebyggelse eller nær tørr skog ... uten tillatelse fra leder av brannvesenet» (i kraft; unntatt fra opphevelsen 2017). Men «forskrift om fyrverkeri» ble ikke tolket (hjemler_tolket er tom), så hjemmelen er ikke koblet. Rettelsen er bare navnet på forskriften."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "forskrift om håndtering av eksplosjonsfarlig stoff (https://lovdata.no/eli/forskrift/2002/06/26/922/nor) § 2-10A første ledd",
+    "begrunnelse": "Bevl. § 43 første ledd bokstav e gir departementet hjemmel til å gi forskrift om kommunestyrets fullmakter; den gir ikke kommunen kompetanse selv. Fullmakten står i § 2-10A første ledd: «kan kommunestyret selv fastsette forskrifter om begrensninger i bruk av fyrverkeri i spesifikt angitte områder ... Det kan herunder opprettes lokale forbudssoner». I kraft. (Bevl. § 43 første ledd bokstav e kan stå som lovhjemmel i tillegg.)"
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "brann-arrangement",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Bevl. § 7 første ledd (meldeplikt til lokal tilsynsmyndighet for store arrangementer) og andre ledd («kan kommunen kreve de opplysninger ... og fastsette de nødvendige brannsikringstiltak») bærer tjenesten; hele paragrafen gjelder den. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Bevl. § 7 tredje ledd: «Kommunestyret selv kan gi lokale forskrifter med nærmere bestemmelser om meldeplikten.» I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "«overnatting i lokaler» i tittelen har ingen egen hjemmel i § 7; korpuset viser ingen bestemmelse om meldeplikt for overnatting. Hjemmelen dekker bare arrangementsdelen."
+  },
+  {
+   "id": "lb-driveplikt",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Jordlova § 8a første ledd: «Departementet kan etter søknad gi fritak frå driveplikta etter § 8»; andre ledd gir vurderingsmomentene – hele paragrafen gjelder tjenesten. I kraft. Delegert til kommunen ved forskrift 8. desember 2003 nr. 1479 (i kraft) § 1 første ledd: «Kommunen avgjør saker i henhold til jordlova §§ 8 annet og tredje ledd, 8a, 9 annet og femte ledd og 12 første ledd»."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "lb-deling",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Jordlova § 12 første ledd: «Deling av eigedom som er nytta eller kan nyttast til jordbruk eller skogbruk må godkjennast av departementet»; vurderingen og vilkår går over andre til femte og åttende ledd, så paragraf uten ledd er godt nok. I kraft. Delegert til kommunen ved forskrift 8. desember 2003 nr. 1479 (i kraft) § 1 første ledd: «Kommunen avgjør saker i henhold til jordlova §§ 8 annet og tredje ledd, 8a, 9 annet og femte ledd og 12 første ledd». (Sjette ledd, driftseining, ligger hos statsforvalteren etter § 3 bokstav d.)"
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "lb-omdisponering",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Jordlova § 9: første ledd forbudet, andre ledd «Departementet kan i særlege høve gi dispensasjon», tredje ledd vilkår, fjerde ledd bortfall – plikten går over flere ledd. I kraft. Delegert til kommunen ved forskrift 8. desember 2003 nr. 1479 (i kraft) § 1 første ledd: «Kommunen avgjør saker i henhold til jordlova §§ 8 annet og tredje ledd, 8a, 9 annet og femte ledd og 12 første ledd»."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "Femte ledd (påby at ulovlege anlegg vert tekne bort) er også delegert, men er ulovlighetsoppfølging og hører ikke til denne masteren."
+  },
+  {
+   "id": "lb-konsesjon",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 fjerde ledd, § 12; forskrift om konsesjonsfrihet for visse erverv av fast eiendom, egenerklæring ved konsesjonsfrihet, fulldyrket jord og beløpsgrense ved priskontroll (https://lovdata.no/eli/forskrift/2003/12/08/1434/nor) § 4",
+    "begrunnelse": "Konsesjonsloven § 2 har tre ledd med ulikt innhold; bare første ledd bærer konsesjonsplikten og hjemmelen for å legge avgjørelsen til kommunen (andre ledd avgrenser loven, tredje ledd er Kongens unntak, lagt til Landbruksdirektoratet i forskrift 2003-12-08-1479 § 4). Kommunens myndighet: forskrift 1479 § 1 første ledd («Kommunen avgjør saker i henhold til konsesjonsloven §§ 2 første ledd ...»). Resultatet «fritak fra boplikt» har ingen egen fritaksbestemmelse: boplikten følger av § 5 andre ledd, og den som ikke vil oppfylle den, søker konsesjon, vurdert etter § 9 fjerde ledd («sak der nær slekt eller odelsberettiget søker konsesjon fordi de ikke skal oppfylle boplikten etter § 5 andre ledd»). «forskrift om konsesjonsfrihet» er uløst uten paragraf; kommunens rolle der er § 4 (egenerklæring sendes kommunen, som registrerer i matrikkelen). Alt i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "konsesjonsloven § 7 første ledd, § 7 sjette ledd",
+    "begrunnelse": "§ 7 gir ikke kommunen kompetanse til å gi forskrift: «kan Kongen ved forskrift sette konsesjonsfriheten ... ut av kraft», og etter sjette ledd «Forskrifter etter første ledd kan bare fastsettes etter anmodning fra kommunen». Myndigheten er lagt til Landbruksdirektoratet (forskrift 1479 § 6 andre ledd). Hvis modellen godtar statlig forskrift med lokalt virkeområde som lokal forskrift, er riktig hjemmel § 7 første og sjette ledd (kommunens rolle er anmodningen); ellers bør nivået være lokalt_skjonn med en merknad. I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "myndighetskilde delegert_statlig er riktig (konsesjonsloven § 2 første ledd andre punktum jf. forskrift 1479 § 1)."
+  },
+  {
+   "id": "lb-nydyrking",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om nydyrking (forskrift-1997-05-02-423, i kraft) § 4 første ledd: «Nydyrking kan bare skje etter plan godkjent av kommunen»; andre ledd vilkår. Myndigheten er lagt til kommunen i forskriften selv. Tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "myndighetskilde forskrift_tillagt er riktig. Lovhjemmelen (jordlova § 11) mangler, men er ikke nødvendig for å finne den bærende bestemmelsen."
+  },
+  {
+   "id": "lb-landbruksveg",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om planlegging og godkjenning av landbruksveier (forskrift-2015-05-28-550, i kraft 2015-07-01) § 2-1 første ledd: «Nybygging og ombygging av landbruksveier ... kan ikke iverksettes uten skriftlig tillatelse fra kommunen»; andre ledd søknad til kommunen. Skogbrukslova § 7 første ledd: «Bygging og ombygging av vegar til skogbruksformål kan berre gjennomførast etter løyve frå kommunen». Begge i kraft; tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "myndighetskilde delegert_statlig passer ikke: myndigheten er lagt direkte til kommunen i skogbrukslova § 7 og i forskriften (lov_direkte/forskrift_tillagt). Lovhjemmel for veier i jordbruket er jordlova § 11 tredje ledd."
+  },
+  {
+   "id": "lb-vernskog",
+   "hjemmel": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Skogbrukslova § 12 (i kraft): første ledd «Statsforvaltaren kan gi forskrift om at skog skal vere vernskog», andre ledd «Det kan også fastsetjast reglar om meldeplikt», tredje ledd kommunen skal gjøre vernskogvedtaket kjent. Loven legger ikke behandlingen av hogstmeldingen til kommunen; det gjør (eventuelt) statsforvalterens regionale vernskogforskrift, som ikke er i korpuset. Hjemmelen bør i alle fall presiseres til § 12 andre ledd og suppleres med den regionale forskriften (per fylke), men det kan ikke kontrolleres her at kommunen er myndighet etter den."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "myndighetskilde delegert_statlig: myndigheten følger av regional forskrift (forskrift_tillagt). Variasjonen er regional, ikke kommunal."
+  },
+  {
+   "id": "lb-smil",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om tilskudd til spesielle miljøtiltak i jordbruket (forskrift-2004-02-04-448, i kraft) § 8 første ledd: «Vedtak om tildeling av tilskudd etter denne forskriften fattes av kommunen»; andre ledd: «Kommunen skal fastsette overordnede retningslinjer for prioritering» (lokalt skjønn). § 1 formål, § 4 og § 5 tilskuddsformene. Alt gjelder tjenesten; tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "lb-drenering",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om tilskudd til drenering av jordbruksjord (forskrift-2013-06-25-769, i kraft) § 12 første ledd: «Vedtak om tilskudd fattes av kommunen»; § 3 vilkår, § 4 beregning. Tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "§ 5 første ledd lar kommunen fastsette søknadsfristen («innen den fristen kommunen bestemmer») – et lite lokalt skjønn som nasjonalt_lik ikke fanger opp."
+  },
+  {
+   "id": "lb-nmsk",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket (https://lovdata.no/eli/forskrift/2004/02/04/447/nor) § 1, § 3 første ledd, § 4–8",
+    "begrunnelse": "Hjemmelen er oppgitt uten paragraf og er uløst (hjemler_tolket er tom). Forskriften er i kraft (forskrift-2004-02-04-447). Kommunens kompetanse: § 3 første ledd «Vedtak om tildeling av tilskudd etter denne forskrift fattes av kommunen»; § 1 formål («ut fra regionale og lokale prioriteringer»); §§ 4–8 tilskuddsformene (skogkultur, veibygging, miljøtiltak, taubane/hest, bioenergi)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "§ 3 andre ledd: prioriteringsretningslinjer utarbeides i dialog mellom statsforvalteren, kommunene og næringen – støtter lokalt_skjonn."
+  },
+  {
+   "id": "lb-skogfond",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om skogfond o.a. (https://lovdata.no/eli/forskrift/2006/07/03/881/nor) § 11, § 12, § 17; skogbrukslova § 14",
+    "begrunnelse": "Hjemmelen er oppgitt uten paragraf og er uløst. Forskriften (forskrift-2006-07-03-881) er i kraft. Kommunens rolle ved utbetaling: § 12 første ledd «Spesifiserte krav om utbetaling frå skogfondet skal sendast til kommunen ... skogeigaren har plikt til å leggje fram den dokumentasjonen kommunen ber om»; § 11 formålene skogfondet kan brukes til (kommunen godkjenner bl.a. større vedlikehold, nr. 3, og kan avgrense utbetalinger, tredje ledd); § 17 første ledd «Kommunen skal i nødvendig utstrekning kontrollere gjennomførte investeringar ... før det blir gjort utbetaling». Lovgrunnlaget er skogbrukslova § 14 (skogfond, forskriftshjemmel i femte ledd)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "Tilbakebetaling (§ 13 tredje ledd) og godkjenning av bruk i annen kommune (§ 4 andre ledd) er også kommunale avgjørelser under samme ordning."
+  },
+  {
+   "id": "lb-produksjonstilskudd",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket (https://lovdata.no/eli/forskrift/2014/12/19/1817/nor) § 2–6, § 9 første ledd",
+    "begrunnelse": "Hjemmelen er oppgitt uten paragraf og er uløst. Forskriften (forskrift-2014-12-19-1817) er i kraft. Kommunens kompetanse: § 9 første ledd «Landbruksdirektoratet administrerer tilskuddene etter denne forskriften. Vedtak om tilskudd fattes av kommunen.» Grunnvilkår og tilskuddsformene står i §§ 2–6."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "lb-avlosning",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. (https://lovdata.no/eli/forskrift/2014/12/19/1821/nor) § 3–7, § 9 første ledd",
+    "begrunnelse": "Hjemmelen er oppgitt uten paragraf (og tittelen mangler «mv.») og er uløst. Forskriften (forskrift-2014-12-19-1821) er i kraft. Kommunens kompetanse: § 9 første ledd «Vedtak om tilskot gjerast av kommunen.» Vilkår og tilskotsformer står i §§ 3–7 (sjukdom, svangerskap/fødsel/adopsjon, sjukdom hos barn, dødsfall)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "vilt-fellingstillatelse",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 18, § 20",
+    "begrunnelse": "Viltressursloven (lov-2025-06-20-102, i kraft 2026-07-01) § 42 har ledd med ulikt innhold: første ledd «Jakt på elg, hjort eller rådyr krever fellingstillatelse fra kommunen. Kommunen tildeler fellingstillatelse basert på et fastsatt minsteareal»; andre ledd gjelder villrein og villreinnemnda; fjerde og femte ledd er Kongens forskriftshjemler. Bare første ledd bærer kommunens tjeneste. Forskrift om forvaltning av hjortevilt er oppgitt uten paragraf og er uløst; tildelingen står i § 18 første ledd («Kommunen tildeler årlig fellingstillatelser for elg og hjort til godkjente vald») og § 20 første ledd (rådyr). Forskriften er i kraft og gjelder videre etter viltressursloven § 61 andre ledd."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Viltressursloven § 42 første ledd: jakt på elg, hjort og rådyr er tillatt «dersom kommunen har gitt forskrift som åpner for slik jakt»; forskrift om forvaltning av hjortevilt (forskrift-2016-01-08-12, i kraft, videreført etter viltressursloven § 61 andre ledd) § 5: «Kommunen fastsetter forskrift om åpning av jakt på elg, hjort og/eller rådyr i kommunen.» Begge i kraft (viltressursloven fra 2026-07-01)."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "Minstearealet, som lokalt_skjonn nevner, fastsettes også i lokal forskrift (hjorteviltforskriften § 6 første ledd: «Kommunen fastsetter minsteareal ... i forskrift»); kan legges til hjemmel_lokal_forskrift, men er ikke en feil i det som står."
+  },
+  {
+   "id": "vilt-vald",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om forvaltning av hjortevilt § 10 (søknad om godkjenning av vald «sendes kommunen innen 1. mai») og § 11 første ledd («Kommunen skal behandle søknad om godkjenning av nye vald eller endringer i eksisterende vald ... innen 15. juni»); hele § 11 gjelder godkjenning og endring. I kraft (videreført etter viltressursloven § 61 andre ledd). Tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Viltressursloven § 42 første ledd: jakt på elg, hjort og rådyr er tillatt «dersom kommunen har gitt forskrift som åpner for slik jakt»; forskrift om forvaltning av hjortevilt (forskrift-2016-01-08-12, i kraft, videreført etter viltressursloven § 61 andre ledd) § 5: «Kommunen fastsetter forskrift om åpning av jakt på elg, hjort og/eller rådyr i kommunen.» Begge i kraft (viltressursloven fra 2026-07-01)."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "myndighetskilde forskrift_tillagt er riktig; lovhjemmelen er viltressursloven § 42 fjerde ledd («organisering av vald»)."
+  },
+  {
+   "id": "vilt-skadefelling",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Viltforskriften (forskrift-2020-04-01-565, i kraft, konsolidert 2026-07-01) § 3-5: første ledd «kan kommunen etter søknad gi tillatelse til uttak av bestemte individ» av nærmere angitte arter; andre og tredje ledd kommunens uttak av eget tiltak – hele paragrafen er kommunens skadefelling. Viltressursloven (i kraft 2026-07-01) § 46 andre ledd: «Kongen kan gi forskrift om gjennomføring av skadefelling ... og om å tildele kommunen oppgaver» er lovhjemmelen. Forskriften gjelder videre etter viltressursloven § 61 andre ledd («Forskrifter gitt i medhold av viltloven gjelder også etter at loven her har trådt i kraft»), så merknaden om at hjemmelen må sjekkes er avklart."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "myndighetskilde lov_direkte: myndigheten er lagt til kommunen i forskrift (forskrift_tillagt)."
+  },
+  {
+   "id": "motorferdsel",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Motorferdselloven 1977 (i kraft; 2026-loven har ikraft=ukjent i korpuset, så vakten stemmer) § 6 første ledd: «Når særlige grunner foreligger, kan kommunen gi tillatelse til bruk av motorfartøy eller luftfartøy»; § 4a første ledd: motorkjøretøy bare etter departementets forskrift. Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag (forskrift-1988-05-15-356, i kraft) § 5 («Etter skriftlig søknad kan kommunen gi tillatelse til bruk av snøscooter for ...») og § 6 («I unntakstilfelle kan kommunen etter skriftlig søknad gi tillatelse til kjøring utover § 2–§ 5»). Tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "motorferdselloven § 4a andre ledd; forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag § 4a andre ledd",
+    "begrunnelse": "Lovens § 4a har ledd med ulikt innhold: første ledd er departementets forskrift, andre ledd «Departementet kan gi kommunen myndighet til å gi forskrift om fastsetting av løyper for kjøring med snøscooter», tredje ledd forsøk med catskiing i inntil seks kommuner. Loven gir altså ikke kommunen kompetansen direkte; den er gitt i den nasjonale forskriften § 4a andre ledd: «Kommunen kan fastsette snøscooterløyper ... Kommunen skal i forskrift gi bestemmelser om bruken av løypene». Begge i kraft. (Lovens § 5 første ledd – kommunal forskrift om landing med luftfartøy og motorfartøy på små innsjøer – er også lokal forskrift på området, om masteren skal dekke det.)"
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt. Korpuset viser ingen hjemmel for gebyr for dispensasjon; brukerbetaling i løypeforskriften (nasjonal forskrift § 4a andre ledd) gjelder løypene, ikke dispensasjonen."
+   },
+   "annet": "lokalt_skjonn nevner «gebyr», men det finnes ingen gebyrhjemmel for dispensasjonen i korpuset."
+  },
+  {
+   "id": "brann-bekymring",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "brann- og eksplosjonsvernloven § 32, § 37, § 13 fjerde ledd",
+    "begrunnelse": "Resultatet er «undersøkelse, tilsyn og eventuelt pålegg». Pålegget har hjemmel i bevl. § 37 første ledd («Tilsynsmyndigheten gir de pålegg og treffer ellers de enkeltvedtak som er nødvendige»), som mangler. § 32 («Kommunen skal føre tilsyn ...») er riktig. § 13 er oppgitt uten ledd, men bare fjerde ledd første punktum er relevant («Kommunen kan ved enkeltvedtak bestemme at det skal føres tilsyn med andre byggverk ...»); første til tredje ledd gjelder fortegnelse og tilsyn med særskilte brannobjekter og dokumentasjon overfor sentral myndighet. Alt i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt; nivå nasjonalt_lik. Enig i merknaden om at forskriften i § 13 fjerde ledd andre punktum ikke styrer behandlingen av en melding."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "va-privat-anlegg",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vass- og avløpsanleggslova (i kraft 2026-01-01) § 3 første ledd: «Kommunen kan etter søknad gi løyve til samanslåing eller vesentleg utviding av eit eksisterande privat vass- og avløpsanlegg eller til etablering av eit nytt anlegg dersom ...»; tredje ledd: «Kommunen avgjer om det elles skal stillast særlege vilkår». Hele paragrafen gjelder løyvet."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "vilt-ettersok",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Viltressursloven (i kraft 2026-07-01) § 55 første ledd: «Kommunen skal i rimelig utstrekning sørge for ettersøk og om nødvendig avliving av sykt vilt og vilt som er skadd utenom jaktutøvelse»; de øvrige leddene (varsling ved rovvilt, viltfond til kostnadene, regler under ettersøk, forskriftshjemmel) gjelder samme tjeneste."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   }
+  },
+  {
+   "id": "vilt-fond",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond og fellingsavgift for elg og hjort (https://lovdata.no/eli/forskrift/2011/05/15/537/nor) § 5, § 6",
+    "begrunnelse": "Viltressursloven § 9 fjerde ledd («skal kommunen etablere et kommunalt viltfond ... Kommunen kan gi forskrift om fastsetting og innkreving av fellingsavgift») er riktig og i kraft, men resultatet «tilskudd fra viltfondet» har sin bærende bestemmelse i forskrift-2011-05-15-537 (i kraft, konsolidert 2026-07-01) § 5: «Fondet kan brukes til: a) Tilskudd til tiltak for å fremme viltforvaltning ...». Fellingsavgiften er dessuten en plikt etter § 6 første ledd: «Kommuner der det er adgang til jakt etter elg og/eller hjort, skal fastsette og kreve inn fellingsavgift»."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 9 fjerde ledd andre punktum: «Kommunen kan gi forskrift om fastsetting og innkreving av fellingsavgift for hvert dyr som felles av elg og hjort, innenfor rammer fastsatt av Stortinget.» I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt. Fellingsavgiften er en avgift til fondet, ikke betaling for en tjeneste."
+   },
+   "annet": "Forskrift 2011/537 § 6 første ledd sier at satsene «skal fastsettes av kommunen gjennom forskrift»; nivået kan derfor være lokal_forskrift_pakrevd der det er elg- eller hjortejakt, ikke bare mulig."
+  },
+  {
+   "id": "lb-rmp",
+   "hjemmel": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Hjemmelteksten viser bare til regionale forskrifter fastsatt av statsforvalteren, som ikke er i korpuset; den er uløst. Det korpuset kan bekrefte: lovgrunnlaget er jordlova § 18 første ledd («kan departementet fastsetja føresegner om fordeling og vilkår for utbetaling ... av tilskot etter jordbruksavtalen»), og myndigheten etter § 18 er delegert til statsforvalteren (vedtak 2018-11-23). At kommunen er vedtaksmyndighet etter de regionale forskriftene, kan ikke kontrolleres. Forslag når forskriftene er tilgjengelige: «jordlova § 18 første ledd; forskrift om regionale miljøtilskudd i jordbruket, <fylke> § <vedtaksbestemmelsen>»."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt, og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Tomt."
+   },
+   "annet": "Enig i merknaden: variasjonen er per fylke, og modellen mangler et nivå for regional variasjon."
+  }
+ ]
+}

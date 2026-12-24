@@ -4,7 +4,8 @@
   "mastere": "Per kandidat-id: felt som overstyres (navn, hjemmel, formal, resultat, malgruppe, rolle, art) og lokal_variasjon {niva, hjemmel_lokal_forskrift}. lokal_pris {hjemmel, form} skiller pris fra nivået. Ellers merknader[], vakter [{dato, tekst}], betinget (tekst), styres_av_lokal_plan (bool) og myndighetskilde (overstyrer regelen). Med fjern {som, under, grunn} tas kandidaten ut som master: som er handling, dublett, uklarhet eller statlig. under er masteren som får klyngene og merknaden, eller null. rettet_etter_maling: rettelsen kom etter den uavhengige målingen og er ikke målt på nytt.",
   "nye_mastere": "Fullstendige kandidater i samme form som kandidatene i forarbeidet (fra mstj-mangler.json)",
   "tillegg_til_master": "Navnemønstre i tilskuddsklyngene som hører til en lovpålagt master, ikke til en tilleggstype",
-  "uklarheter": "Vises på nettsiden sammen med uklarhetene fra forarbeidet"
+  "uklarheter": "Vises på nettsiden sammen med uklarhetene fra forarbeidet",
+  "hjemmelsrunden": "rettet_i_hjemmelsrunden: hjemmelen, hjemmelen for lokal forskrift eller lokal pris er rettet i hjemmelsrunden 2026-12-27 (fem juristagenter mot korpuset, modellererens avgjørelser i hjemmelsrunde/beslutninger.json). En nøkkel lokal_variasjon.lokalt_skjonn overstyrer teksten for lokalt skjønn."
  },
  "mastere": {
   "bolig-bostotte": {
@@ -130,7 +131,7 @@
    "hjemmel": "motorferdselloven § 6, § 4a; forskrift for bruk av motorkjøretøyer i utmark § 5, § 6",
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
-    "hjemmel_lokal_forskrift": "motorferdselloven § 4a"
+    "hjemmel_lokal_forskrift": "motorferdselloven § 4a andre ledd; forskrift for bruk av motorkjøretøyer i utmark § 4a andre ledd"
    },
    "merknader": [
     "Motorferdselloven 2026 er ikke i kraft («Kongen bestemmer»); 1977-loven gjelder."
@@ -140,7 +141,8 @@
      "dato": "2026-12-24",
      "tekst": "Motorferdselloven 2026 (lov 19. juni 2026 nr. 53) er vedtatt, men ikke satt i kraft. Hjemmelen skifter når den trer i kraft (§ 8, §§ 26–27 og § 43)."
     }
-   ]
+   ],
+   "rettet_i_hjemmelsrunden": true
   },
   "mhv-stoy": {
    "navn": "Vurdering av støy fra bygge- og anleggsvirksomhet",
@@ -170,10 +172,11 @@
    "resultat": "Vedtak om hjelpetiltak for ungdom over 18 år (enkeltvedtak)."
   },
   "bv-fosterhjem": {
-   "hjemmel": "bvl § 9-5, § 9-10; fosterhjemsforskriften § 19",
+   "hjemmel": "bvl § 9-5, § 9-6, § 9-10; fosterhjemsforskriften § 6, § 16, § 19",
    "merknader": [
     "Masteren har to kommuneroller: godkjenning (omsorgskommunen, bvl. § 9-5) og tilsyn (kommunen der fosterhjemmet ligger, § 9-10). Bør deles eller modelleres med to roller."
-   ]
+   ],
+   "rettet_i_hjemmelsrunden": true
   },
   "bhg-tilskudd-private": {
    "hjemmel": "bhl § 19 a, § 19 b, § 19 c; finansieringsforskriften § 1; forskrift om tildeling av tilskudd til private barnehager",
@@ -207,7 +210,11 @@
   "brann-fyrverkeri-avfyring": {
    "navn": "Tillatelse til avfyring av fyrverkeri",
    "resultat": "Tillatelse fra leder av brannvesenet.",
-   "hjemmel": "forskrift om fyrverkeri § 2-10 femte ledd"
+   "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd",
+   "lokal_variasjon": {
+    "hjemmel_lokal_forskrift": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10A første ledd"
+   },
+   "rettet_i_hjemmelsrunden": true
   },
   "ho-langtid": {
    "vakter": [
@@ -223,11 +230,16 @@
    ]
   },
   "matr-eiendomsinfo": {
-   "hjemmel": "matrikkellova § 30, § 32 andre ledd; kart- og planforskriften",
+   "hjemmel": "matrikkellova § 29 første ledd, § 30, § 32 andre ledd; matrikkelforskriften § 11",
    "resultat": "Innsyn i matrikkelopplysninger (gratis innsyn etter § 32 andre ledd).",
    "merknader": [
     "Meglerpakke og situasjonskart er kommersielle produkter, ikke lovpålagte."
-   ]
+   ],
+   "lokal_pris": {
+    "hjemmel": "matrikkellova § 32 andre ledd; matrikkelforskriften § 16 fjerde ledd",
+    "form": "regulativ"
+   },
+   "rettet_i_hjemmelsrunden": true
   },
   "skole-fritak-vurdering": {
    "hjemmel": "opplæringsforskrifta § 9-19, § 9-20, § 9-21, § 9-23, § 9-24",
@@ -245,7 +257,9 @@
    }
   },
   "gjodsel": {
-   "resultat": "Godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd) og vedtak om unntak."
+   "resultat": "Godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd) og vedtak om unntak.",
+   "hjemmel": "forskrift om lagring og bruk av gjødsel § 17 andre ledd, § 32 første ledd",
+   "rettet_i_hjemmelsrunden": true
   },
   "pbl-privat-plan": {
    "formal": "Gi forslagsstilleren oppstartsmøte og behandling av private planforslag innen lovens frister.",
@@ -268,13 +282,20 @@
   "ho-praktisk-bistand": {
    "merknader": [
     "Trygghetsalarm og annen velferdsteknologi er innhold i praktisk bistand, ikke egen master."
-   ]
+   ],
+   "lokal_pris": {
+    "hjemmel": "hol § 11-2; forskrift om egenandel § 8–§ 10",
+    "form": "regulativ"
+   },
+   "rettet_i_hjemmelsrunden": true
   },
   "bhg-gratis-kjernetid": {
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "hjemmel_lokal_forskrift": "bhl § 20 første ledd"
-   }
+   },
+   "hjemmel": "forskrift om foreldrebetaling i barnehager § 3c, § 3d",
+   "rettet_i_hjemmelsrunden": true
   },
   "bhg-driftsgodkjenning": {
    "lokal_variasjon": {
@@ -297,31 +318,37 @@
   "bhg-disp-pedagognorm": {
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
-    "hjemmel_lokal_forskrift": "bhl § 25 tredje ledd"
+    "hjemmel_lokal_forskrift": "barnehageloven, leddet om kommunens forskrift om pedagogisk bemanning (overskrevet ved en inkurie ved lov 19. juni 2026 nr. 59, jf. vakten, ingen hjemmel i kraft per 2026-12-24)"
    },
    "merknader": [
-    "Juristen var usikker: bhl. § 25 tredje ledd ble ved en inkurie overskrevet av lov 19. juni 2026 nr. 59. Om kommunen har heimel til å skjerpe normen, er uavklart."
+    "Juristen var usikker: bhl. § 25 tredje ledd ble ved en inkurie overskrevet av lov 19. juni 2026 nr. 59. Om kommunen har heimel til å skjerpe normen, er uavklart.",
+    "Hjemmelsrunden 2026-12-27 (runde 2, enige): hjemmelen for lokal forskrift kobles ikke lenger til bhl. § 25 tredje ledd, som i korpuset gjelder klagenemnd for yrkeskvalifikasjoner. Nivået og vakten står etter juristrundens avgjørelse."
    ],
    "vakter": [
     {
      "dato": "2026-12-24",
      "tekst": "Inkurien i bhl. § 25 tredje ledd (lov 20. juni 2025 nr. 100 og lov 19. juni 2026 nr. 59, begge i kraft 1. august 2026). Nivået må vurderes på nytt når leddet er rettet."
     }
-   ]
+   ],
+   "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2",
+   "rettet_i_hjemmelsrunden": true
   },
   "bhg-disp-utdanning": {
    "merknader": [
     "Samme inkurie i bhl. § 25 tredje ledd; det er tvilsomt om den lokale heimelen rekker utdanningskravet. Nivået står til inkurien er avklart."
-   ]
+   ],
+   "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3",
+   "rettet_i_hjemmelsrunden": true
   },
   "skole-plass": {
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
-    "hjemmel_lokal_forskrift": "opplæringslova § 10-7, § 14-1 andre ledd, § 15-2, § 2-6"
+    "hjemmel_lokal_forskrift": "opplæringslova § 2-6 første ledd, § 10-7, § 14-1 andre ledd, § 15-2 første ledd"
    },
    "merknader": [
     "Kommunen skal gi forskrift om skolereglar (§ 10-7), skolerute (§ 14-1) og hovudmål (§ 15-2); forskrift om skolekrinsar (§ 2-6) er valgfri."
-   ]
+   ],
+   "rettet_i_hjemmelsrunden": true
   },
   "film-konsesjon": {
    "lokal_variasjon": {
@@ -435,14 +462,18 @@
    },
    "merknader": [
     "Juristen var usikker. Bevl. § 13 fjerde ledd (lokal forskrift om tilsyn med andre byggverk) styrer ikke behandlingen av en melding om brannfarlige forhold."
-   ]
+   ],
+   "hjemmel": "brann- og eksplosjonsvernloven § 32, § 37, § 13 fjerde ledd",
+   "rettet_i_hjemmelsrunden": true
   },
   "vilt-fellingstillatelse": {
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
     "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5"
    },
-   "betinget": "Gjelder bare kommuner som har åpnet jakt ved lokal forskrift (viltressursloven § 42). Kommuner uten jakt har verken forskrift eller tjeneste; det er ikke et hull."
+   "betinget": "Gjelder bare kommuner som har åpnet jakt ved lokal forskrift (viltressursloven § 42). Kommuner uten jakt har verken forskrift eller tjeneste; det er ikke et hull.",
+   "hjemmel": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 18, § 20",
+   "rettet_i_hjemmelsrunden": true
   },
   "vilt-vald": {
    "lokal_variasjon": {
@@ -512,22 +543,25 @@
   "avl-slam": {
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
-    "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30"
+    "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd"
    },
    "lokal_pris": {
     "hjemmel": "forurensningsloven § 34",
     "form": "forskrift"
-   }
+   },
+   "hjemmel": "forurensningsloven § 26 første ledd, § 26 fjerde ledd, § 34",
+   "rettet_i_hjemmelsrunden": true
   },
   "renovasjon": {
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
-    "hjemmel_lokal_forskrift": "forurensningsloven § 30"
+    "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd"
    },
    "lokal_pris": {
     "hjemmel": "forurensningsloven § 34",
     "form": "forskrift"
-   }
+   },
+   "rettet_i_hjemmelsrunden": true
   },
   "avl-utslipp": {
    "lokal_variasjon": {
@@ -537,7 +571,9 @@
    "lokal_pris": {
     "hjemmel": "forskrift om kommunens myndighet etter forurensningsloven § 6",
     "form": "forskrift"
-   }
+   },
+   "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5",
+   "rettet_i_hjemmelsrunden": true
   },
   "havn-tiltak": {
    "lokal_variasjon": {
@@ -562,16 +598,19 @@
    "rettet_etter_maling": true
   },
   "matr-adresse": {
-   "lokal_pris": {
-    "hjemmel": "matrikkellova § 32",
-    "form": "regulativ"
-   }
+   "lokal_variasjon": {
+    "hjemmel_lokal_forskrift": "matrikkellova § 21 andre ledd; matrikkelforskriften § 59"
+   },
+   "merknader": [
+    "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav c (hjemmelsrunden 2026-12-27)."
+   ],
+   "rettet_i_hjemmelsrunden": true
   },
   "matr-sammenslaing": {
-   "lokal_pris": {
-    "hjemmel": "matrikkellova § 32",
-    "form": "regulativ"
-   }
+   "merknader": [
+    "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav a (hjemmelsrunden 2026-12-27)."
+   ],
+   "rettet_i_hjemmelsrunden": true
   },
   "alk-salg": {
    "merknader": [
@@ -586,7 +625,12 @@
   "lb-konsesjon": {
    "merknader": [
     "Forskriften om nedsatt konsesjonsgrense (konsesjonsloven § 7) er statlig, med lokalt virkeområde. Den må hentes som statlig forskrift per kommune."
-   ]
+   ],
+   "hjemmel": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 fjerde ledd, § 12; forskrift om konsesjonsfrihet § 4",
+   "lokal_variasjon": {
+    "hjemmel_lokal_forskrift": "konsesjonsloven § 7 første ledd, § 7 sjette ledd (statlig forskrift etter anmodning fra kommunen)"
+   },
+   "rettet_i_hjemmelsrunden": true
   },
   "gravferd-kommune": {
    "merknader": [
@@ -629,13 +673,14 @@
    "rettet_etter_maling": true
   },
   "skole-voksne": {
-   "hjemmel": "opplæringslova § 18-2, § 28-1",
+   "hjemmel": "opplæringslova § 18-2, § 28-1 første ledd",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "hjemmel_lokal_forskrift": null
    },
    "malgruppe": "Voksne som trenger førebuande opplæring i fag eller grunnleggjande ferdigheiter",
-   "rettet_etter_maling": true
+   "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": true
   },
   "sos-kvp": {
    "hjemmel": "sotjl § 29, § 30, § 31, § 35; forskrift om kvalifiseringsprogram",
@@ -665,6 +710,154 @@
    "malgruppe": "Virksomheter med kjøletårn og luftskrubbere",
    "resultat": "Mottatt melding, eventuelt krav om ny vurdering.",
    "rettet_etter_maling": true
+  },
+  "skole-heimeopplaering": {
+   "hjemmel": "opplæringslova § 22-5",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "valg": {
+   "hjemmel": "valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "skole-sfo-betaling": {
+   "hjemmel": "opplæringsforskrifta § 2-3, § 2-4; opplæringslova § 4-5 andre ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "skole-reisefolge": {
+   "hjemmel": "opplæringslova § 4-2, § 4-3 fjerde ledd, § 4-3 femte ledd, § 28-7 andre ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "skole-punktskrift": {
+   "hjemmel": "opplæringslova § 3-5, § 28-1 første ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "skole-sfo": {
+   "lokal_pris": {
+    "hjemmel": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)",
+    "form": "forskrift"
+   },
+   "rettet_i_hjemmelsrunden": true
+  },
+  "ho-hjemmesykepleie": {
+   "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "ho-helsehjelp-uten-samtykke": {
+   "hjemmel": "pbrl § 4A-3, § 4A-5",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "ho-skolehelse": {
+   "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "ho-legevakt": {
+   "hjemmel": "hol § 3-2 første ledd nr. 3, § 3-5 første ledd; akuttmedisinforskriften § 6",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "ho-vaksine": {
+   "hjemmel": "smittevernloven § 3-8 første ledd; forskrift om nasjonalt vaksinasjonsprogram § 2",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "ho-psykisk-rus": {
+   "hjemmel": "hol § 3-1, § 3-2 første ledd, § 3-2 andre ledd (psykolog)",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "ho-bpa": {
+   "lokal_pris": {
+    "hjemmel": "hol § 11-2; forskrift om egenandel § 8–§ 10",
+    "form": "regulativ"
+   },
+   "rettet_i_hjemmelsrunden": true
+  },
+  "bhg-disp-grunnbemanning": {
+   "hjemmel": "bhl § 26 tredje ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "bolig-tilskudd": {
+   "hjemmel": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)",
+   "merknader": [
+    "Hjemmelsrunden 2026-12-27 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning."
+   ],
+   "rettet_i_hjemmelsrunden": true
+  },
+  "vigsel": {
+   "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "avfall-farlig": {
+   "hjemmel": "forurensningsloven § 29 tredje ledd; avfallsforskriften § 11-10 første ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "brann-bal": {
+   "lokal_variasjon": {
+    "hjemmel_lokal_forskrift": "forskrift om brannforebygging § 3 tredje ledd, § 3 fjerde ledd"
+   },
+   "rettet_i_hjemmelsrunden": true
+  },
+  "brann-fyrverkeri-handel": {
+   "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 9-2 andre ledd, § 7-1 andre ledd",
+   "lokal_variasjon": {
+    "hjemmel_lokal_forskrift": null,
+    "niva": "lokalt_skjonn",
+    "lokalt_skjonn": "Kommunen kan begrense tillatelsen (forskrift om håndtering av eksplosjonsfarlig stoff § 9-1 første ledd, § 9-4 tredje ledd)"
+   },
+   "lokal_pris": {
+    "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 9-2 andre ledd",
+    "form": "forskrift"
+   },
+   "merknader": [
+    "Hjemmelsrunden 2026-12-27: ingen hjemmel for lokal forskrift om selve handelstillatelsen (bevl. § 43 første ledd bokstav e gir departementet hjemmel, og gjelder bruk); den lokale gebyrforskriften er fasetten lokal pris."
+   ],
+   "rettet_i_hjemmelsrunden": true
+  },
+  "lb-nmsk": {
+   "hjemmel": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3 første ledd, § 4–8",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "lb-skogfond": {
+   "hjemmel": "forskrift om skogfond o.a. § 11, § 12, § 17; skogbrukslova § 14",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "lb-produksjonstilskudd": {
+   "hjemmel": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket § 2–6, § 9 første ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "lb-avlosning": {
+   "hjemmel": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. § 3–7, § 9 første ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "vilt-fond": {
+   "hjemmel": "viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 5, § 6",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "alk-kunnskapsprove": {
+   "hjemmel": "alkoholloven § 1-7c tredje ledd; alkoholforskriften § 5-2 første ledd, § 5-2 fjerde ledd",
+   "rettet_i_hjemmelsrunden": true
+  },
+  "serv-etablererprove": {
+   "lokal_pris": {
+    "hjemmel": "forskrift om etablererprøve § 7",
+    "form": "regulativ"
+   },
+   "rettet_i_hjemmelsrunden": true
+  },
+  "veg-graving": {
+   "hjemmel": "veglova § 32, § 57 andre ledd bokstav a",
+   "lokal_pris": {
+    "hjemmel": "veglova § 32 andre ledd; ledningsforskriften § 18 første ledd",
+    "form": "vedtak"
+   },
+   "rettet_i_hjemmelsrunden": true
+  },
+  "park-beboer": {
+   "lokal_variasjon": {
+    "hjemmel_lokal_forskrift": "vegtrafikkloven § 8 andre ledd; parkeringsforskriften § 29 andre ledd"
+   },
+   "rettet_i_hjemmelsrunden": true
+  },
+  "eskatt-klage": {
+   "hjemmel": "eigedomsskattelova § 19, § 20, § 8A-3 femte ledd, § 8A-3 sjette ledd",
+   "rettet_i_hjemmelsrunden": true
   }
  },
  "nye_mastere": [

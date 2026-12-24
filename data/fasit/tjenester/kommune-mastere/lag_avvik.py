@@ -169,6 +169,13 @@ def koble(post, mastere, per_id):
     t, tregel = tittelregel(post)
     if h and not t and post["kildetype"] == "retningslinje" and not er_gebyr(post):
         return [], f"hjemmel alene for en retningslinje ({', '.join(h)}), ingen tittelregel"
+    # [Ny, hjemmelsrunden 2026-12-27] Et hjemmeltreff på loven alene (posten nevner ingen paragraf) som tittelregelen ikke støtter, viker
+    # for tittelregelen. Før rettingen av hjemlene for lokal forskrift traff postene om bålbrenning riktig master via et galt ledd
+    # (brann- og eksplosjonsvernloven § 7); nå avgjør tittelen. Et treff med paragraf beholdes (også et utledet), ellers ga regelen nye
+    # feil (tømming av avløp til vann og avløp, «brannforebyggende» til byggesak).
+    svak = not paragrafer(post.get("hjemmel"))
+    if h and t and svak and not set(h) & set(t):
+        h = []
     if len(h) == 1:
         mal, regel = h, hregel + (f"+{tregel}" if tregel and h[0] in t else "")
     elif len(h) > 1:

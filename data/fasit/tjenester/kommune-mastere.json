@@ -71,16 +71,27 @@
   "forskrift-1997-05-02-423": "https://lovdata.no/eli/forskrift/1997/05/02/423/nor",
   "forskrift-1998-05-06-581": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor",
   "forskrift-2000-01-18-46": "https://lovdata.no/eli/forskrift/2000/01/18/46/nor",
+  "forskrift-2002-06-26-922": "https://lovdata.no/eli/forskrift/2002/06/26/922/nor",
   "forskrift-2003-04-25-486": "https://lovdata.no/eli/forskrift/2003/04/25/486/nor",
+  "forskrift-2003-12-08-1434": "https://lovdata.no/eli/forskrift/2003/12/08/1434/nor",
+  "forskrift-2004-02-04-447": "https://lovdata.no/eli/forskrift/2004/02/04/447/nor",
   "forskrift-2004-02-04-448": "https://lovdata.no/eli/forskrift/2004/02/04/448/nor",
+  "forskrift-2004-06-01-930": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
   "forskrift-2005-06-08-538": "https://lovdata.no/eli/forskrift/2005/06/08/538/nor",
   "forskrift-2005-12-16-1478": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor",
+  "forskrift-2006-07-03-881": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor",
   "forskrift-2009-02-13-205": "https://lovdata.no/eli/forskrift/2009/02/13/205/nor",
   "forskrift-2009-06-26-864": "https://lovdata.no/eli/forskrift/2009/06/26/864/nor",
+  "forskrift-2009-10-02-1229": "https://lovdata.no/eli/forskrift/2009/10/02/1229/nor",
   "forskrift-2010-03-26-488": "https://lovdata.no/eli/forskrift/2010/03/26/488/nor",
+  "forskrift-2011-05-15-537": "https://lovdata.no/eli/forskrift/2011/05/15/537/nor",
   "forskrift-2011-12-16-1256": "https://lovdata.no/eli/forskrift/2011/12/16/1256/nor",
   "forskrift-2011-12-16-1349": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor",
   "forskrift-2013-06-25-769": "https://lovdata.no/eli/forskrift/2013/06/25/769/nor",
+  "forskrift-2013-10-08-1212": "https://lovdata.no/eli/forskrift/2013/10/08/1212/nor",
+  "forskrift-2014-12-19-1817": "https://lovdata.no/eli/forskrift/2014/12/19/1817/nor",
+  "forskrift-2014-12-19-1821": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor",
+  "forskrift-2015-03-20-231": "https://lovdata.no/eli/forskrift/2015/03/20/231/nor",
   "forskrift-2015-05-28-550": "https://lovdata.no/eli/forskrift/2015/05/28/550/nor",
   "forskrift-2015-12-17-1710": "https://lovdata.no/eli/forskrift/2015/12/17/1710/nor",
   "forskrift-2016-01-08-12": "https://lovdata.no/eli/forskrift/2016/01/08/12/nor",
@@ -198,6 +209,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -283,6 +295,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -331,8 +344,12 @@
    "malgruppe": [
     "Foreldre med lav inntekt"
    ],
-   "hjemmel_tekst": "forskrift om foreldrebetaling i barnehager § 3d",
+   "hjemmel_tekst": "forskrift om foreldrebetaling i barnehager § 3c, § 3d",
    "hjemler": [
+    {
+     "kilde": "forskrift-2005-12-16-1478",
+     "eid": "§3c"
+    },
     {
      "kilde": "forskrift-2005-12-16-1478",
      "eid": "§3d"
@@ -358,6 +375,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -429,6 +447,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -506,6 +525,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -579,6 +599,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -651,6 +672,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -728,6 +750,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -802,6 +825,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -886,6 +910,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -982,6 +1007,7 @@
    ],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1064,6 +1090,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1114,12 +1141,8 @@
    "malgruppe": [
     "Barnehageeiere"
    ],
-   "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2, § 3",
+   "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3",
    "hjemler": [
-    {
-     "kilde": "forskrift-2017-06-22-1049",
-     "eid": "§2"
-    },
     {
      "kilde": "forskrift-2017-06-22-1049",
      "eid": "§3"
@@ -1140,6 +1163,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1188,22 +1212,22 @@
    "malgruppe": [
     "Barnehageeiere"
    ],
-   "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "«forskrift om pedagogisk bemanning og dispensasjon i barnehager»: kan ikke tolkes til en paragraf"
+   "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2017-06-22-1049",
+     "eid": "§2"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "bhl § 25 tredje ledd",
-    "hjemler_lokal_forskrift": [
-     {
-      "kilde": "lov-2005-06-17-64",
-      "eid": "§25/ledd-3"
-     }
+    "hjemmel_lokal_forskrift": "barnehageloven, leddet om kommunens forskrift om pedagogisk bemanning (overskrevet ved en inkurie ved lov 19. juni 2026 nr. 59, jf. vakten, ingen hjemmel i kraft per 2026-12-24)",
+    "hjemler_lokal_forskrift": [],
+    "hjemler_lokal_forskrift_uloste": [
+     "«barnehageloven, leddet om kommunens forskrift om pedagogisk bemanning (overskrevet ved en inkurie ved lov 19. juni 2026 nr. 59, jf. vakten, ingen hjemmel i kraft per 2026-12-24)»: kan ikke tolkes til en paragraf"
     ],
-    "hjemler_lokal_forskrift_uloste": [],
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -1217,6 +1241,7 @@
    ],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1243,7 +1268,8 @@
     "ptv": []
    },
    "merknader": [
-    "Juristen var usikker: bhl. § 25 tredje ledd ble ved en inkurie overskrevet av lov 19. juni 2026 nr. 59. Om kommunen har heimel til å skjerpe normen, er uavklart."
+    "Juristen var usikker: bhl. § 25 tredje ledd ble ved en inkurie overskrevet av lov 19. juni 2026 nr. 59. Om kommunen har heimel til å skjerpe normen, er uavklart.",
+    "Hjemmelsrunden 2026-12-27 (runde 2, enige): hjemmelen for lokal forskrift kobles ikke lenger til bhl. § 25 tredje ledd, som i korpuset gjelder klagenemnd for yrkeskvalifikasjoner. Nivået og vakten står etter juristrundens avgjørelse."
    ],
    "skjema": 32,
    "kommuner_med_skjema": 30
@@ -1264,16 +1290,14 @@
    "malgruppe": [
     "Barnehageeiere"
    ],
-   "hjemmel_tekst": "bhl § 26; forskrift om pedagogisk bemanning og dispensasjon i barnehager",
+   "hjemmel_tekst": "bhl § 26 tredje ledd",
    "hjemler": [
     {
      "kilde": "lov-2005-06-17-64",
-     "eid": "§26"
+     "eid": "§26/ledd-3"
     }
    ],
-   "hjemler_uloste": [
-    "«forskrift om pedagogisk bemanning og dispensasjon i barnehager»: kan ikke tolkes til en paragraf"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
@@ -1291,8 +1315,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1353,8 +1378,12 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
     "etikett": "skal ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "opplæringslova § 10-7, § 14-1 andre ledd, § 15-2, § 2-6",
+    "hjemmel_lokal_forskrift": "opplæringslova § 2-6 første ledd, § 10-7, § 14-1 andre ledd, § 15-2 første ledd",
     "hjemler_lokal_forskrift": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§2-6/ledd-1"
+     },
      {
       "kilde": "lov-2023-06-09-30",
       "eid": "§10-7"
@@ -1365,11 +1394,7 @@
      },
      {
       "kilde": "lov-2023-06-09-30",
-      "eid": "§15-2"
-     },
-     {
-      "kilde": "lov-2023-06-09-30",
-      "eid": "§2-6"
+      "eid": "§15-2/ledd-1"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -1381,6 +1406,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1461,6 +1487,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1535,6 +1562,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1611,6 +1639,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1701,6 +1730,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1774,6 +1804,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1849,6 +1880,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1924,6 +1956,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -1996,6 +2029,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2063,6 +2097,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2140,11 +2175,25 @@
     "lokalt_skjonn": "Pris, opptak og åpningstid i lokal forskrift",
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": null,
+   "lokal_pris": {
+    "hjemmel": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)",
+    "form": "forskrift",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§4-5/ledd-1"
+     },
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§4-5/ledd-6"
+     }
+    ]
+   },
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2197,15 +2246,19 @@
    "malgruppe": [
     "Foreldre med lav inntekt; elever på 1.–2. trinn"
    ],
-   "hjemmel_tekst": "opplæringsforskrifta § 2-4; opplæringslova § 4-5",
+   "hjemmel_tekst": "opplæringsforskrifta § 2-3, § 2-4; opplæringslova § 4-5 andre ledd",
    "hjemler": [
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§2-3"
+    },
     {
      "kilde": "forskrift-2024-06-03-900",
      "eid": "§2-4"
     },
     {
      "kilde": "lov-2023-06-09-30",
-     "eid": "§4-5"
+     "eid": "§4-5/ledd-2"
     }
    ],
    "hjemler_uloste": [],
@@ -2226,8 +2279,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2297,6 +2351,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2369,6 +2424,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2419,7 +2475,7 @@
    "malgruppe": [
     "Voksne som trenger førebuande opplæring i fag eller grunnleggjande ferdigheiter"
    ],
-   "hjemmel_tekst": "opplæringslova § 18-2, § 28-1",
+   "hjemmel_tekst": "opplæringslova § 18-2, § 28-1 første ledd",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
@@ -2427,7 +2483,7 @@
     },
     {
      "kilde": "lov-2023-06-09-30",
-     "eid": "§28-1"
+     "eid": "§28-1/ledd-1"
     }
    ],
    "hjemler_uloste": [],
@@ -2445,6 +2501,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2517,6 +2574,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2590,6 +2648,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2679,6 +2738,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2751,6 +2811,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2821,6 +2882,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2868,11 +2930,14 @@
    "malgruppe": [
     "Foreldre"
    ],
-   "hjemmel_tekst": "opplæringslova (heimeopplæring, usikker paragraf)",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "«opplæringslova (heimeopplæring, usikker paragraf)»: kan ikke tolkes til en paragraf"
+   "hjemmel_tekst": "opplæringslova § 22-5",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§22-5"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -2885,8 +2950,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -2957,6 +3023,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3007,16 +3074,18 @@
    "malgruppe": [
     "Personer som oppholder seg i kommunen"
    ],
-   "hjemmel_tekst": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1a",
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd",
    "hjemler": [
     {
      "kilde": "lov-2011-06-24-30",
      "eid": "§3-2/ledd-1"
+    },
+    {
+     "kilde": "lov-1999-07-02-63",
+     "eid": "§2-1/ledd-2"
     }
    ],
-   "hjemler_uloste": [
-    "pbrl §2-1a: finnes ikke som node i korpuset"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "lokalt skjønn",
@@ -3029,8 +3098,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3115,11 +3185,33 @@
     "lokalt_skjonn": "Egenandel innenfor selvkost og inntektsgrense (egenandelsforskriften § 8)",
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": null,
+   "lokal_pris": {
+    "hjemmel": "hol § 11-2; forskrift om egenandel § 8–§ 10",
+    "form": "regulativ",
+    "hjemler": [
+     {
+      "kilde": "lov-2011-06-24-30",
+      "eid": "§11-2"
+     },
+     {
+      "kilde": "forskrift-2011-12-16-1349",
+      "eid": "§8"
+     },
+     {
+      "kilde": "forskrift-2011-12-16-1349",
+      "eid": "§9"
+     },
+     {
+      "kilde": "forskrift-2011-12-16-1349",
+      "eid": "§10"
+     }
+    ]
+   },
    "betinget": null,
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3202,11 +3294,33 @@
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": null,
+   "lokal_pris": {
+    "hjemmel": "hol § 11-2; forskrift om egenandel § 8–§ 10",
+    "form": "regulativ",
+    "hjemler": [
+     {
+      "kilde": "lov-2011-06-24-30",
+      "eid": "§11-2"
+     },
+     {
+      "kilde": "forskrift-2011-12-16-1349",
+      "eid": "§8"
+     },
+     {
+      "kilde": "forskrift-2011-12-16-1349",
+      "eid": "§9"
+     },
+     {
+      "kilde": "forskrift-2011-12-16-1349",
+      "eid": "§10"
+     }
+    ]
+   },
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3283,6 +3397,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3363,6 +3478,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3445,6 +3561,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3521,6 +3638,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3609,6 +3727,7 @@
    ],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3689,6 +3808,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3764,6 +3884,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3838,6 +3959,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -3917,6 +4039,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4002,6 +4125,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4053,7 +4177,7 @@
    "malgruppe": [
     "Barn, unge og voksne med psykiske plager eller rusproblemer"
    ],
-   "hjemmel_tekst": "hol § 3-1, § 3-2; § 3-2 andre ledd (psykolog)",
+   "hjemmel_tekst": "hol § 3-1, § 3-2 første ledd, § 3-2 andre ledd (psykolog)",
    "hjemler": [
     {
      "kilde": "lov-2011-06-24-30",
@@ -4061,7 +4185,7 @@
     },
     {
      "kilde": "lov-2011-06-24-30",
-     "eid": "§3-2"
+     "eid": "§3-2/ledd-1"
     },
     {
      "kilde": "lov-2011-06-24-30",
@@ -4081,8 +4205,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4171,6 +4296,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4245,6 +4371,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4312,6 +4439,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4384,6 +4512,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4433,7 +4562,7 @@
    "malgruppe": [
     "Elever og ungdom til 20 år"
    ],
-   "hjemmel_tekst": "hol § 3-2 første ledd nr. 1 bokstav a; forskrift om helsestasjons- og skolehelsetjenesten",
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten",
    "hjemler": [
     {
      "kilde": "lov-2011-06-24-30",
@@ -4455,8 +4584,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4531,6 +4661,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4608,6 +4739,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4658,7 +4790,7 @@
    "malgruppe": [
     "Alle som oppholder seg i kommunen"
    ],
-   "hjemmel_tekst": "hol § 3-2 første ledd nr. 3, § 3-5; akuttmedisinforskriften",
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 3, § 3-5 første ledd; akuttmedisinforskriften § 6",
    "hjemler": [
     {
      "kilde": "lov-2011-06-24-30",
@@ -4666,12 +4798,14 @@
     },
     {
      "kilde": "lov-2011-06-24-30",
-     "eid": "§3-5"
+     "eid": "§3-5/ledd-1"
+    },
+    {
+     "kilde": "forskrift-2015-03-20-231",
+     "eid": "§6"
     }
    ],
-   "hjemler_uloste": [
-    "«akuttmedisinforskriften»: kan ikke tolkes til en paragraf"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -4684,8 +4818,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4738,16 +4873,18 @@
    "malgruppe": [
     "Barn, unge og risikogrupper"
    ],
-   "hjemmel_tekst": "smittevernloven § 3-8; forskrift om nasjonalt vaksinasjonsprogram",
+   "hjemmel_tekst": "smittevernloven § 3-8 første ledd; forskrift om nasjonalt vaksinasjonsprogram § 2",
    "hjemler": [
     {
      "kilde": "lov-1994-08-05-55",
-     "eid": "§3-8"
+     "eid": "§3-8/ledd-1"
+    },
+    {
+     "kilde": "forskrift-2009-10-02-1229",
+     "eid": "§2"
     }
    ],
-   "hjemler_uloste": [
-    "«forskrift om nasjonalt vaksinasjonsprogram»: kan ikke tolkes til en paragraf"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -4760,8 +4897,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4848,6 +4986,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -4920,6 +5059,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5001,6 +5141,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5076,6 +5217,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5151,6 +5293,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5218,6 +5361,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5302,6 +5446,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5375,6 +5520,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5449,6 +5595,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5537,6 +5684,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5590,11 +5738,10 @@
    "malgruppe": [
     "Vanskeligstilte og personer med funksjonsnedsettelse"
    ],
-   "hjemmel_tekst": "forskrift om tilskudd til etablering og tilpasning i distriktskommuner; Husbankens tilskuddsregler",
+   "hjemmel_tekst": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)",
    "hjemler": [],
    "hjemler_uloste": [
-    "«forskrift om tilskudd til etablering og tilpasning i distriktskommuner»: kan ikke tolkes til en paragraf",
-    "«Husbankens tilskuddsregler»: kan ikke tolkes til en paragraf"
+    "«Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)»: kan ikke tolkes til en paragraf"
    ],
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
@@ -5608,8 +5755,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5645,7 +5793,9 @@
      "Support for accessible housing"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelsrunden 2026-12-27 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning."
+   ],
    "skjema": 42,
    "kommuner_med_skjema": 35
   },
@@ -5691,6 +5841,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5774,6 +5925,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5850,6 +6002,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -5901,7 +6054,7 @@
    "malgruppe": [
     "Fosterforeldre og barn i fosterhjem"
    ],
-   "hjemmel_tekst": "bvl § 9-5, § 9-10; fosterhjemsforskriften § 19",
+   "hjemmel_tekst": "bvl § 9-5, § 9-6, § 9-10; fosterhjemsforskriften § 6, § 16, § 19",
    "hjemler": [
     {
      "kilde": "lov-2021-06-18-97",
@@ -5909,7 +6062,19 @@
     },
     {
      "kilde": "lov-2021-06-18-97",
+     "eid": "§9-6"
+    },
+    {
+     "kilde": "lov-2021-06-18-97",
      "eid": "§9-10"
+    },
+    {
+     "kilde": "forskrift-2023-10-13-1632",
+     "eid": "§6"
+    },
+    {
+     "kilde": "forskrift-2023-10-13-1632",
+     "eid": "§16"
     },
     {
      "kilde": "forskrift-2023-10-13-1632",
@@ -5931,6 +6096,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6009,6 +6175,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6091,6 +6258,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6170,6 +6338,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6242,6 +6411,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6324,6 +6494,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6410,6 +6581,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6498,6 +6670,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6575,6 +6748,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6625,15 +6799,19 @@
    "malgruppe": [
     "Styrere og stedfortredere"
    ],
-   "hjemmel_tekst": "alkoholloven § 1-7c; alkoholforskriften § 5-2",
+   "hjemmel_tekst": "alkoholloven § 1-7c tredje ledd; alkoholforskriften § 5-2 første ledd, § 5-2 fjerde ledd",
    "hjemler": [
     {
      "kilde": "lov-1989-06-02-27",
-     "eid": "§1-7c"
+     "eid": "§1-7c/ledd-3"
     },
     {
      "kilde": "forskrift-2005-06-08-538",
-     "eid": "§5-2"
+     "eid": "§5-2/ledd-1"
+    },
+    {
+     "kilde": "forskrift-2005-06-08-538",
+     "eid": "§5-2/ledd-4"
     }
    ],
    "hjemler_uloste": [],
@@ -6649,8 +6827,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6720,11 +6899,21 @@
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": null,
+   "lokal_pris": {
+    "hjemmel": "forskrift om etablererprøve § 7",
+    "form": "regulativ",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2000-01-18-46",
+      "eid": "§7"
+     }
+    ]
+   },
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6804,6 +6993,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6880,6 +7070,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6983,6 +7174,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7091,6 +7283,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7177,6 +7370,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7262,6 +7456,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7348,6 +7543,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7434,6 +7630,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7514,6 +7711,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7617,6 +7815,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7711,6 +7910,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7798,6 +7998,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7886,6 +8087,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -7957,20 +8159,12 @@
     "lokalt_skjonn": "Gebyrregulativ (matrikkellova § 32)",
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": {
-    "hjemmel": "matrikkellova § 32",
-    "form": "regulativ",
-    "hjemler": [
-     {
-      "kilde": "lov-2005-06-17-101",
-      "eid": "§32"
-     }
-    ]
-   },
+   "lokal_pris": null,
    "betinget": null,
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8001,7 +8195,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav a (hjemmelsrunden 2026-12-27)."
+   ],
    "skjema": 34,
    "kommuner_med_skjema": 34
   },
@@ -8057,6 +8253,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8128,6 +8325,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8190,31 +8388,27 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "matrikkellova § 21 andre ledd (utfyllende lokale forskrifter)",
+    "hjemmel_lokal_forskrift": "matrikkellova § 21 andre ledd; matrikkelforskriften § 59",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2005-06-17-101",
       "eid": "§21/ledd-2"
+     },
+     {
+      "kilde": "forskrift-2009-06-26-864",
+      "eid": "§59"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": {
-    "hjemmel": "matrikkellova § 32",
-    "form": "regulativ",
-    "hjemler": [
-     {
-      "kilde": "lov-2005-06-17-101",
-      "eid": "§32"
-     }
-    ]
-   },
+   "lokal_pris": null,
    "betinget": null,
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8243,7 +8437,9 @@
     ],
     "ptv": []
    },
-   "merknader": [],
+   "merknader": [
+    "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav c (hjemmelsrunden 2026-12-27)."
+   ],
    "skjema": 0,
    "kommuner_med_skjema": 0
   },
@@ -8263,8 +8459,12 @@
    "malgruppe": [
     "Eiere, meglere og andre"
    ],
-   "hjemmel_tekst": "matrikkellova § 30, § 32 andre ledd; kart- og planforskriften",
+   "hjemmel_tekst": "matrikkellova § 29 første ledd, § 30, § 32 andre ledd; matrikkelforskriften § 11",
    "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-101",
+     "eid": "§29/ledd-1"
+    },
     {
      "kilde": "lov-2005-06-17-101",
      "eid": "§30"
@@ -8272,11 +8472,13 @@
     {
      "kilde": "lov-2005-06-17-101",
      "eid": "§32/ledd-2"
+    },
+    {
+     "kilde": "forskrift-2009-06-26-864",
+     "eid": "§11"
     }
    ],
-   "hjemler_uloste": [
-    "«kart- og planforskriften»: kan ikke tolkes til en paragraf"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "lokalt skjønn",
@@ -8286,11 +8488,25 @@
     "lokalt_skjonn": "Gebyrregulativ (§ 32); pris for meglerpakke",
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": null,
+   "lokal_pris": {
+    "hjemmel": "matrikkellova § 32 andre ledd; matrikkelforskriften § 16 fjerde ledd",
+    "form": "regulativ",
+    "hjemler": [
+     {
+      "kilde": "lov-2005-06-17-101",
+      "eid": "§32/ledd-2"
+     },
+     {
+      "kilde": "forskrift-2009-06-26-864",
+      "eid": "§16/ledd-4"
+     }
+    ]
+   },
    "betinget": null,
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8364,6 +8580,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8414,7 +8631,7 @@
    "malgruppe": [
     "Entreprenører og ledningseiere"
    ],
-   "hjemmel_tekst": "veglova § 32, § 57",
+   "hjemmel_tekst": "veglova § 32, § 57 andre ledd bokstav a",
    "hjemler": [
     {
      "kilde": "lov-1963-06-21-23",
@@ -8422,7 +8639,7 @@
     },
     {
      "kilde": "lov-1963-06-21-23",
-     "eid": "§57"
+     "eid": "§57/ledd-2"
     }
    ],
    "hjemler_uloste": [],
@@ -8435,11 +8652,25 @@
     "lokalt_skjonn": "Lokale gravereglementer (ikke forskrift)",
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": null,
+   "lokal_pris": {
+    "hjemmel": "veglova § 32 andre ledd; ledningsforskriften § 18 første ledd",
+    "form": "vedtak",
+    "hjemler": [
+     {
+      "kilde": "lov-1963-06-21-23",
+      "eid": "§32/ledd-2"
+     },
+     {
+      "kilde": "forskrift-2013-10-08-1212",
+      "eid": "§18/ledd-1"
+     }
+    ]
+   },
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8512,6 +8743,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8588,6 +8820,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8653,11 +8886,15 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "vegtrafikkloven § 8 (kommunal ordning etter forskrift)",
+    "hjemmel_lokal_forskrift": "vegtrafikkloven § 8 andre ledd; parkeringsforskriften § 29 andre ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-1965-06-18-4",
-      "eid": "§8"
+      "eid": "§8/ledd-2"
+     },
+     {
+      "kilde": "forskrift-2016-03-18-260",
+      "eid": "§29/ledd-2"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -8667,8 +8904,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8744,6 +8982,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8836,6 +9075,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -8944,6 +9184,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9006,16 +9247,23 @@
    "malgruppe": [
     "Eiere i spredt bebyggelse"
    ],
-   "hjemmel_tekst": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven",
+   "hjemmel_tekst": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5",
    "hjemler": [
     {
      "kilde": "lov-1981-03-13-6",
      "eid": "§11"
+    },
+    {
+     "kilde": "forskrift-2024-12-20-3400",
+     "eid": "§1"
+    },
+    {
+     "kilde": "forskrift-2024-12-20-3400",
+     "eid": "§5"
     }
    ],
    "hjemler_uloste": [
-    "«forurensningsforskriften kap. 12»: kan ikke tolkes til en paragraf",
-    "«forskrift om kommunens myndighet etter forurensningsloven»: kan ikke tolkes til en paragraf"
+    "«forurensningsforskriften kap. 12»: kan ikke tolkes til en paragraf"
    ],
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
@@ -9045,6 +9293,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9130,6 +9379,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9178,11 +9428,15 @@
    "malgruppe": [
     "Eiere med slamavskiller"
    ],
-   "hjemmel_tekst": "forurensningsloven § 26, § 34",
+   "hjemmel_tekst": "forurensningsloven § 26 første ledd, § 26 fjerde ledd, § 34",
    "hjemler": [
     {
      "kilde": "lov-1981-03-13-6",
-     "eid": "§26"
+     "eid": "§26/ledd-1"
+    },
+    {
+     "kilde": "lov-1981-03-13-6",
+     "eid": "§26/ledd-4"
     },
     {
      "kilde": "lov-1981-03-13-6",
@@ -9193,7 +9447,7 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30",
+    "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-1981-03-13-6",
@@ -9201,7 +9455,11 @@
      },
      {
       "kilde": "lov-1981-03-13-6",
-      "eid": "§30"
+      "eid": "§30/ledd-2"
+     },
+     {
+      "kilde": "lov-1981-03-13-6",
+      "eid": "§30/ledd-3"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -9222,6 +9480,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9284,11 +9543,15 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "forurensningsloven § 30",
+    "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-1981-03-13-6",
-      "eid": "§30"
+      "eid": "§30/ledd-2"
+     },
+     {
+      "kilde": "lov-1981-03-13-6",
+      "eid": "§30/ledd-3"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -9309,6 +9572,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9365,16 +9629,18 @@
    "malgruppe": [
     "Husholdninger"
    ],
-   "hjemmel_tekst": "forurensningsloven § 29; avfallsforskriften kap. 11",
+   "hjemmel_tekst": "forurensningsloven § 29 tredje ledd; avfallsforskriften § 11-10 første ledd",
    "hjemler": [
     {
      "kilde": "lov-1981-03-13-6",
-     "eid": "§29"
+     "eid": "§29/ledd-3"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-930",
+     "eid": "§11-10/ledd-1"
     }
    ],
-   "hjemler_uloste": [
-    "«avfallsforskriften kap. 11»: kan ikke tolkes til en paragraf"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -9387,8 +9653,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9477,6 +9744,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9564,6 +9832,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9617,11 +9886,15 @@
    "malgruppe": [
     "Gårdbrukere"
    ],
-   "hjemmel_tekst": "forskrift om lagring og bruk av gjødsel § 17",
+   "hjemmel_tekst": "forskrift om lagring og bruk av gjødsel § 17 andre ledd, § 32 første ledd",
    "hjemler": [
     {
      "kilde": "forskrift-2025-01-29-115",
-     "eid": "§17"
+     "eid": "§17/ledd-2"
+    },
+    {
+     "kilde": "forskrift-2025-01-29-115",
+     "eid": "§32/ledd-1"
     }
    ],
    "hjemler_uloste": [],
@@ -9639,6 +9912,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9714,6 +9988,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9786,6 +10061,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9858,6 +10134,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -9936,6 +10213,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10011,6 +10289,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10099,6 +10378,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10187,6 +10467,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10280,6 +10561,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10344,11 +10626,15 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "brann- og eksplosjonsvernloven § 7 tredje ledd (meldeplikt)",
+    "hjemmel_lokal_forskrift": "forskrift om brannforebygging § 3 tredje ledd, § 3 fjerde ledd",
     "hjemler_lokal_forskrift": [
      {
-      "kilde": "lov-2002-06-14-20",
-      "eid": "§7/ledd-3"
+      "kilde": "forskrift-2015-12-17-1710",
+      "eid": "§3/ledd-3"
+     },
+     {
+      "kilde": "forskrift-2015-12-17-1710",
+      "eid": "§3/ledd-4"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -10358,8 +10644,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10413,30 +10700,42 @@
    "malgruppe": [
     "Forhandlere"
    ],
-   "hjemmel_tekst": "forskrift om fyrverkeri og pyrotekniske varer § 9-2",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "forskrift om fyrverkeri og pyrotekniske varer §9-2: finnes ikke som node i korpuset"
+   "hjemmel_tekst": "forskrift om håndtering av eksplosjonsfarlig stoff § 9-2 andre ledd, § 7-1 andre ledd",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2002-06-26-922",
+     "eid": "§9-2/ledd-2"
+    },
+    {
+     "kilde": "forskrift-2002-06-26-922",
+     "eid": "§7-1/ledd-2"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_mulig",
-    "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "brann- og eksplosjonsvernloven § 43 første ledd bokstav e (lokale forskrifter om bruk)",
-    "hjemler_lokal_forskrift": [
-     {
-      "kilde": "lov-2002-06-14-20",
-      "eid": "§43/ledd-1"
-     }
-    ],
+    "niva": "lokalt_skjonn",
+    "etikett": "lokalt skjønn",
+    "hjemmel_lokal_forskrift": null,
+    "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Kommunen kan begrense tillatelsen (forskrift om håndtering av eksplosjonsfarlig stoff § 9-1 første ledd, § 9-4 tredje ledd)",
     "styres_av_lokal_plan": false
    },
-   "lokal_pris": null,
+   "lokal_pris": {
+    "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 9-2 andre ledd",
+    "form": "forskrift",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2002-06-26-922",
+      "eid": "§9-2/ledd-2"
+     }
+    ]
+   },
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10470,7 +10769,9 @@
      "Notification of the storage of fireworks in connection with a sale"
     ]
    },
-   "merknader": [],
+   "merknader": [
+    "Hjemmelsrunden 2026-12-27: ingen hjemmel for lokal forskrift om selve handelstillatelsen (bevl. § 43 første ledd bokstav e gir departementet hjemmel, og gjelder bruk); den lokale gebyrforskriften er fasetten lokal pris."
+   ],
    "skjema": 79,
    "kommuner_med_skjema": 77
   },
@@ -10490,19 +10791,22 @@
    "malgruppe": [
     "Arrangører"
    ],
-   "hjemmel_tekst": "forskrift om fyrverkeri § 2-10 femte ledd",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "forskrift om fyrverkeri §2-10/ledd-5: finnes ikke som node i korpuset"
+   "hjemmel_tekst": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2002-06-26-922",
+     "eid": "§2-10/ledd-5"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "brann- og eksplosjonsvernloven § 43 første ledd bokstav e",
+    "hjemmel_lokal_forskrift": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10A første ledd",
     "hjemler_lokal_forskrift": [
      {
-      "kilde": "lov-2002-06-14-20",
-      "eid": "§43/ledd-1"
+      "kilde": "forskrift-2002-06-26-922",
+      "eid": "§2-10A/ledd-1"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -10514,6 +10818,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10591,6 +10896,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10665,6 +10971,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10737,6 +11044,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10809,6 +11117,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10856,28 +11165,42 @@
    "malgruppe": [
     "Erververe av eiendom"
    ],
-   "hjemmel_tekst": "konsesjonsloven § 2, § 12; forskrift om konsesjonsfrihet",
+   "hjemmel_tekst": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 fjerde ledd, § 12; forskrift om konsesjonsfrihet § 4",
    "hjemler": [
     {
      "kilde": "lov-2003-11-28-98",
-     "eid": "§2"
+     "eid": "§2/ledd-1"
+    },
+    {
+     "kilde": "lov-2003-11-28-98",
+     "eid": "§5/ledd-2"
+    },
+    {
+     "kilde": "lov-2003-11-28-98",
+     "eid": "§9/ledd-4"
     },
     {
      "kilde": "lov-2003-11-28-98",
      "eid": "§12"
+    },
+    {
+     "kilde": "forskrift-2003-12-08-1434",
+     "eid": "§4"
     }
    ],
-   "hjemler_uloste": [
-    "«forskrift om konsesjonsfrihet»: kan ikke tolkes til en paragraf"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "konsesjonsloven § 7 (nedsatt konsesjonsgrense: statlig forskrift etter anmodning fra kommunen)",
+    "hjemmel_lokal_forskrift": "konsesjonsloven § 7 første ledd, § 7 sjette ledd (statlig forskrift etter anmodning fra kommunen)",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2003-11-28-98",
-      "eid": "§7"
+      "eid": "§7/ledd-1"
+     },
+     {
+      "kilde": "lov-2003-11-28-98",
+      "eid": "§7/ledd-6"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -10889,6 +11212,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10961,6 +11285,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11037,6 +11362,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11109,6 +11435,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11193,6 +11520,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11273,6 +11601,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11321,11 +11650,38 @@
    "malgruppe": [
     "Skogeiere"
    ],
-   "hjemmel_tekst": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "«forskrift om tilskudd til nærings- og miljøtiltak i skogbruket»: kan ikke tolkes til en paragraf"
+   "hjemmel_tekst": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3 første ledd, § 4–8",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2004-02-04-447",
+     "eid": "§1"
+    },
+    {
+     "kilde": "forskrift-2004-02-04-447",
+     "eid": "§3/ledd-1"
+    },
+    {
+     "kilde": "forskrift-2004-02-04-447",
+     "eid": "§4"
+    },
+    {
+     "kilde": "forskrift-2004-02-04-447",
+     "eid": "§5"
+    },
+    {
+     "kilde": "forskrift-2004-02-04-447",
+     "eid": "§6"
+    },
+    {
+     "kilde": "forskrift-2004-02-04-447",
+     "eid": "§7"
+    },
+    {
+     "kilde": "forskrift-2004-02-04-447",
+     "eid": "§8"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "lokalt skjønn",
@@ -11338,8 +11694,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11382,7 +11739,7 @@
    "omrade": "Landbruk",
    "pliktart": "plikt",
    "lovpalagt": true,
-   "myndighetskilde": "forskrift_tillagt",
+   "myndighetskilde": "delegert_statlig",
    "rolle": "tjenesteyting",
    "type": "ytelse",
    "formal": "Sikre midler til foryngelse og stell av skog.",
@@ -11390,11 +11747,26 @@
    "malgruppe": [
     "Skogeiere"
    ],
-   "hjemmel_tekst": "forskrift om skogfond o.a.",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "«forskrift om skogfond o.a.»: kan ikke tolkes til en paragraf"
+   "hjemmel_tekst": "forskrift om skogfond o.a. § 11, § 12, § 17; skogbrukslova § 14",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2006-07-03-881",
+     "eid": "§11"
+    },
+    {
+     "kilde": "forskrift-2006-07-03-881",
+     "eid": "§12"
+    },
+    {
+     "kilde": "forskrift-2006-07-03-881",
+     "eid": "§17"
+    },
+    {
+     "kilde": "lov-2005-05-27-31",
+     "eid": "§14"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -11407,8 +11779,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11457,11 +11830,34 @@
    "malgruppe": [
     "Gårdbrukere"
    ],
-   "hjemmel_tekst": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "«forskrift om produksjonstilskudd og avløsertilskudd i jordbruket»: kan ikke tolkes til en paragraf"
+   "hjemmel_tekst": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket § 2–6, § 9 første ledd",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2014-12-19-1817",
+     "eid": "§2"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1817",
+     "eid": "§3"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1817",
+     "eid": "§4"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1817",
+     "eid": "§5"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1817",
+     "eid": "§6"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1817",
+     "eid": "§9/ledd-1"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -11474,8 +11870,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11526,11 +11923,34 @@
    "malgruppe": [
     "Gårdbrukere"
    ],
-   "hjemmel_tekst": "forskrift om tilskot til avløysing ved sjukdom og fødsel",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "«forskrift om tilskot til avløysing ved sjukdom og fødsel»: kan ikke tolkes til en paragraf"
+   "hjemmel_tekst": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. § 3–7, § 9 første ledd",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2014-12-19-1821",
+     "eid": "§3"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1821",
+     "eid": "§4"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1821",
+     "eid": "§5"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1821",
+     "eid": "§6"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1821",
+     "eid": "§7"
+    },
+    {
+     "kilde": "forskrift-2014-12-19-1821",
+     "eid": "§9/ledd-1"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -11543,8 +11963,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11596,16 +12017,22 @@
    "malgruppe": [
     "Vald og jaktrettshavere"
    ],
-   "hjemmel_tekst": "viltressursloven § 42; forskrift om forvaltning av hjortevilt",
+   "hjemmel_tekst": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 18, § 20",
    "hjemler": [
     {
      "kilde": "lov-2025-06-20-102",
-     "eid": "§42"
+     "eid": "§42/ledd-1"
+    },
+    {
+     "kilde": "forskrift-2016-01-08-12",
+     "eid": "§18"
+    },
+    {
+     "kilde": "forskrift-2016-01-08-12",
+     "eid": "§20"
     }
    ],
-   "hjemler_uloste": [
-    "«forskrift om forvaltning av hjortevilt»: kan ikke tolkes til en paragraf"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
     "etikett": "skal ha lokal forskrift",
@@ -11629,6 +12056,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11712,6 +12140,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11789,6 +12218,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11862,11 +12292,15 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "motorferdselloven § 4a",
+    "hjemmel_lokal_forskrift": "motorferdselloven § 4a andre ledd; forskrift for bruk av motorkjøretøyer i utmark § 4a andre ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-1977-06-10-82",
-      "eid": "§4a"
+      "eid": "§4a/ledd-2"
+     },
+     {
+      "kilde": "forskrift-1988-05-15-356",
+      "eid": "§4a/ledd-2"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -11883,6 +12317,7 @@
    ],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -11965,6 +12400,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12040,6 +12476,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12090,8 +12527,12 @@
    "malgruppe": [
     "Brudepar"
    ],
-   "hjemmel_tekst": "ekteskapsloven § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3",
+   "hjemmel_tekst": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3",
    "hjemler": [
+    {
+     "kilde": "lov-1991-07-04-47",
+     "eid": "§12a"
+    },
     {
      "kilde": "lov-1991-07-04-47",
      "eid": "§12/ledd-1"
@@ -12122,8 +12563,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12177,7 +12619,7 @@
    "malgruppe": [
     "Velgere"
    ],
-   "hjemmel_tekst": "valgloven § 2-6, § 2-8 og kap. om stemmegivning",
+   "hjemmel_tekst": "valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3",
    "hjemler": [
     {
      "kilde": "lov-2023-06-16-62",
@@ -12186,11 +12628,21 @@
     {
      "kilde": "lov-2023-06-16-62",
      "eid": "§2-8"
+    },
+    {
+     "kilde": "lov-2023-06-16-62",
+     "eid": "§7-1"
+    },
+    {
+     "kilde": "lov-2023-06-16-62",
+     "eid": "§7-2"
+    },
+    {
+     "kilde": "lov-2023-06-16-62",
+     "eid": "§9-3"
     }
    ],
-   "hjemler_uloste": [
-    "«valgloven § 2-6, § 2-8 og kap. om stemmegivning»: kan ikke tolkes til en paragraf"
-   ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -12203,8 +12655,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12277,6 +12730,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12332,7 +12786,7 @@
    "malgruppe": [
     "Eiere i kommuner med eiendomsskatt"
    ],
-   "hjemmel_tekst": "eigedomsskattelova § 19, § 20",
+   "hjemmel_tekst": "eigedomsskattelova § 19, § 20, § 8A-3 femte ledd, § 8A-3 sjette ledd",
    "hjemler": [
     {
      "kilde": "lov-1975-06-06-29",
@@ -12341,6 +12795,14 @@
     {
      "kilde": "lov-1975-06-06-29",
      "eid": "§20"
+    },
+    {
+     "kilde": "lov-1975-06-06-29",
+     "eid": "§8A-3/ledd-5"
+    },
+    {
+     "kilde": "lov-1975-06-06-29",
+     "eid": "§8A-3/ledd-6"
     }
    ],
    "hjemler_uloste": [],
@@ -12363,8 +12825,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12440,6 +12903,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12518,6 +12982,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12565,15 +13030,19 @@
    "malgruppe": [
     "Alle innbyggere"
    ],
-   "hjemmel_tekst": "brann- og eksplosjonsvernloven § 13, § 32",
+   "hjemmel_tekst": "brann- og eksplosjonsvernloven § 32, § 37, § 13 fjerde ledd",
    "hjemler": [
     {
      "kilde": "lov-2002-06-14-20",
-     "eid": "§13"
+     "eid": "§32"
     },
     {
      "kilde": "lov-2002-06-14-20",
-     "eid": "§32"
+     "eid": "§37"
+    },
+    {
+     "kilde": "lov-2002-06-14-20",
+     "eid": "§13/ledd-4"
     }
    ],
    "hjemler_uloste": [],
@@ -12591,6 +13060,7 @@
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12646,7 +13116,7 @@
    "malgruppe": [
     "Elever"
    ],
-   "hjemmel_tekst": "opplæringslova § 3-5, § 28-1",
+   "hjemmel_tekst": "opplæringslova § 3-5, § 28-1 første ledd",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
@@ -12654,7 +13124,7 @@
     },
     {
      "kilde": "lov-2023-06-09-30",
-     "eid": "§28-1"
+     "eid": "§28-1/ledd-1"
     }
    ],
    "hjemler_uloste": [],
@@ -12670,8 +13140,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12734,6 +13205,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12776,7 +13248,7 @@
    "malgruppe": [
     "Elever"
    ],
-   "hjemmel_tekst": "opplæringslova § 4-2, § 4-3, § 28-7 andre ledd",
+   "hjemmel_tekst": "opplæringslova § 4-2, § 4-3 fjerde ledd, § 4-3 femte ledd, § 28-7 andre ledd",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
@@ -12784,7 +13256,11 @@
     },
     {
      "kilde": "lov-2023-06-09-30",
-     "eid": "§4-3"
+     "eid": "§4-3/ledd-4"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§4-3/ledd-5"
     },
     {
      "kilde": "lov-2023-06-09-30",
@@ -12804,8 +13280,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12868,6 +13345,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12930,6 +13408,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12992,6 +13471,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13054,6 +13534,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13125,6 +13606,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13189,6 +13671,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13257,6 +13740,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": true,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13325,6 +13809,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13365,8 +13850,12 @@
    "malgruppe": [
     "Pasienter"
    ],
-   "hjemmel_tekst": "pbrl § 4A-5",
+   "hjemmel_tekst": "pbrl § 4A-3, § 4A-5",
    "hjemler": [
+    {
+     "kilde": "lov-1999-07-02-63",
+     "eid": "§4A-3"
+    },
     {
      "kilde": "lov-1999-07-02-63",
      "eid": "§4A-5"
@@ -13385,8 +13874,9 @@
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13449,6 +13939,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13533,6 +14024,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13595,6 +14087,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13657,6 +14150,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13697,11 +14191,19 @@
    "malgruppe": [
     "Jaktrettshavere"
    ],
-   "hjemmel_tekst": "viltressursloven § 9 fjerde ledd",
+   "hjemmel_tekst": "viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 5, § 6",
    "hjemler": [
     {
      "kilde": "lov-2025-06-20-102",
      "eid": "§9/ledd-4"
+    },
+    {
+     "kilde": "forskrift-2011-05-15-537",
+     "eid": "§5"
+    },
+    {
+     "kilde": "forskrift-2011-05-15-537",
+     "eid": "§6"
     }
    ],
    "hjemler_uloste": [],
@@ -13722,8 +14224,9 @@
    "lokal_pris": null,
    "betinget": "Gjelder bare kommuner der det er adgang til jakt på elg, hjort eller rådyr (viltressursloven § 9 fjerde ledd). Kommuner uten jakt er ikke et hull.",
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13792,6 +14295,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13860,6 +14364,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -13919,6 +14424,7 @@
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
+   "rettet_i_hjemmelsrunden": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -15451,19 +15957,20 @@
    "intern": 20
   },
   "nye_fra_juristrunden": 20,
-  "rettet_i_juristrunden": 67,
+  "rettet_i_juristrunden": 96,
   "rettet_etter_maling": 18,
+  "rettet_i_hjemmelsrunden": 48,
   "lovpalagte_per_myndighetskilde": {
    "lov_direkte": 133,
-   "forskrift_tillagt": 27,
-   "delegert_statlig": 6
+   "forskrift_tillagt": 26,
+   "delegert_statlig": 7
   },
-  "lovpalagte_med_lokal_pris": 20,
+  "lovpalagte_med_lokal_pris": 25,
   "lovpalagte_styres_av_lokal_plan": 8,
   "lovpalagte_per_niva": {
-   "lokal_forskrift_mulig": 32,
+   "lokal_forskrift_mulig": 31,
    "nasjonalt_lik": 87,
-   "lokalt_skjonn": 38,
+   "lokalt_skjonn": 39,
    "lokal_forskrift_pakrevd": 9
   },
   "gjenbrukte_mastere": 18,
@@ -15478,8 +15985,8 @@
    "ikke_tjeneste": 649
   },
   "lovpalagte_med_skjema": 126,
-  "hjemler_med_node": 302,
-  "hjemler_uloste": 39,
+  "hjemler_med_node": 361,
+  "hjemler_uloste": 20,
   "storste_ikke_plasserte_klynger": {
    "k:skole-generell": 193,
    "k:kontaktskjema": 174,

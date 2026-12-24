@@ -1,0 +1,670 @@
+{
+ "gruppe": 2,
+ "vurderinger": [
+  {
+   "id": "ho-hjemmesykepleie",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd",
+    "begrunnelse": "hol § 3-2 første ledd nr. 6 bokstav a («helsetjenester i hjemmet») er riktig bærende bestemmelse, i kraft. Men pbrl § 2-1a finnes ikke i gjeldende pbrl (korpuset, konsolidert 2026-07-01): toc har § 2-1, § 2-1 b (opphevet), § 2-1 c ... og ingen § 2-1 a. Retten til nødvendige tjenester fra kommunen står nå i pbrl § 2-1 andre ledd: «Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen.» Henvisningen til en paragraf som ikke finnes i gjeldende lov er en hjemmelsfeil (jf. hjemler_uloste)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivå lokalt_skjonn, ingen lokal forskriftshjemmel trengs; hol § 3-2 gir ikke kommunen forskriftskompetanse."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt. Egenandelsforskriften § 8 gir bare adgang til egenandel for praktisk bistand og opplæring som ikke er personlig stell; helsetjenester i hjemmet er ikke omfattet, jf. hol § 11-2 (vederlag bare når det følger av lov eller forskrift)."
+   },
+   "annet": "Samme feil (pbrl § 2-1a) bør sjekkes i andre grupper/mastere som bruker den gamle nummereringen."
+  },
+  {
+   "id": "ho-praktisk-bistand",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 første ledd nr. 6 bokstav b: «personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt», i kraft. Tolkningen §3-2/ledd-1 er riktig (bokstaven kan ikke uttrykkes i nodene). Egenandelsforskriften (forskrift-2011-12-16-1349, gjeldende) § 8–§ 10 gjelder egenandel for nettopp praktisk bistand og opplæring: relevant tilleggsbestemmelse for samme tjeneste."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivå lokalt_skjonn; kommunens regler om egenandel etter egenandelsforskriften § 8 er ikke lokal forskrift om tjenesten, men pris."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "hol § 11-2; forskrift om egenandel § 8–§ 10",
+    "begrunnelse": "Feltet er tomt, men tjenesten har lokal pris: egenandelsforskriften § 8 første ledd: «Kommunen kan selv fastsette regler for betaling av egenandel og betalingssatser for praktisk bistand og opplæring etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b», med selvkosttak i § 9 og utgiftstak i § 10. lokalt_skjonn-feltet beskriver selv dette. Uten lokal_pris kobles kommunenes betalingssatser (gebyrregulativ) ikke til masteren (docs/41 §6 punkt 3)."
+   },
+   "annet": "Trygghetsalarm (handling under masteren) prises også ofte lokalt etter samme hjemmel."
+  },
+  {
+   "id": "ho-bpa",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-8: «Kommunen skal ha tilbud om personlig assistanse etter § 3-2 første ledd nr. 6 bokstav b ... organisert som brukerstyrt personlig assistanse»; pbrl § 2-1 d første ledd gir retten for personer under 67 år med langvarig og stort behov. Begge i kraft, tolkningen peker riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik; ingen forskriftskompetanse for kommunen."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "hol § 11-2; forskrift om egenandel § 8–§ 10",
+    "begrunnelse": "Feltet er tomt, men egenandelsforskriften § 8 første ledd gir kommunen adgang til egen betalingsregler for praktisk bistand og opplæring, «herunder for brukerstyrt personlig assistanse, som ikke er til personlig stell og egenomsorg». Lokal pris er eget fasett og endrer ikke nivået nasjonalt_lik."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-stottekontakt",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 første ledd nr. 6 bokstav b nevner uttrykkelig «støttekontakt»; i kraft, tolket til §3-2/ledd-1."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivå lokalt_skjonn, ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Egenandelsforskriften § 8 gjelder praktisk bistand og opplæring, ikke støttekontakt; ingen prishjemmel trengs."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-avlastning",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-6 første ledd nr. 2 («avlastningstiltak») til personer med særlig tyngende omsorgsarbeid; pbrl § 2-8 gir retten til å kreve vedtak om tiltak. Begge i kraft, tolkningen (§3-6/ledd-1, pbrl §2-8) er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivå lokalt_skjonn, ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og trengs ikke: egenandelsforskriften § 1 andre ledd bokstav a utelukker egenandel for korttidsopphold som primært skal avlaste pårørende."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-omsorgsstonad",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-6 første ledd nr. 3 («omsorgsstønad») og pbrl § 2-8 («kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden»). Begge i kraft; tolkningen riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivå lokalt_skjonn (satser fastsettes lokalt uten forskriftshjemmel)."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ytelse fra kommunen, ingen egenbetaling."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-parorende-veiledning",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-6 første ledd nr. 1: kommunen skal tilby pårørendestøtte i form av «opplæring og veiledning». I kraft, tolket til §3-6/ledd-1."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel trengs."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen egenbetaling."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-langtid",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 a første ledd: kommunen «skal tilby opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester» når det er eneste forsvarlige tilbud; fjerde ledd: vedtak og venteliste. Plikten går over flere ledd, så paragraf uten ledd holder. pbrl § 2-1 e (rett til opphold) og egenandelsforskriften § 3 (egenandel ved langtidsopphold) er i kraft og gjelder samme tjeneste. Korpuset viser tredje ledd i hakeparentes (Kongen gir forskrift med kriterier) = vedtatt, ikke i kraft; vakten dekker dette."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 a andre ledd, i kraft: «Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold». Plikt til lokal forskrift, så nivået lokal_forskrift_pakrevd stemmer. Tolket til §3-2a/ledd-2."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Egenandelen følger av nasjonal beregningsregel i egenandelsforskriften § 3 (kommunen fastsetter bare oppholdsutgiftene som tak); ingen lokal pris trengs."
+   },
+   "annet": "Vakten bør også gjelde lokal_forskrift-feltet: når tredje ledd trer i kraft, faller kommunens forskriftsplikt i andre ledd bort."
+  },
+  {
+   "id": "ho-korttid",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 første ledd nr. 6 bokstav c: «plass i institusjon, herunder sykehjem», i kraft. Egenandelsforskriften § 1 første ledd («Kommunen kan kreve egenandel for opphold i institusjon som nevnt i helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav c») gjelder samme tjeneste."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen hjemmel for lokal forskrift om korttidsopphold; § 3-2 a andre ledd gjelder bare langtidsopphold, slik merknaden sier."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Egenandelen ved korttidsopphold er fastsatt nasjonalt (egenandelsforskriften § 4); ingen lokal prishjemmel."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-ohd",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-5 tredje ledd: «Kommunen skal sørge for tilbud om døgnopphold for helse- og omsorgstjenester til pasienter og brukere med behov for øyeblikkelig hjelp.» I kraft, riktig ledd. Forskriften finnes i korpuset: Forskrift om kommunenes plikt til å sørge for øyeblikkelig hjelp døgntilbud (https://lovdata.no/eli/forskrift/2015/11/13/1287/nor, gjeldende fra 2016-01-01), § 1 kommunens plikt. Den uløste forskriftsteksten er derfor bare en manglende kobling, ikke en feil."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Egenandelsforskriften § 1 andre ledd bokstav b: ikke egenandel for døgnplasser for øyeblikkelig hjelp."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 første ledd nr. 7: «Dagaktivitetstilbud til hjemmeboende personer med demens.» I kraft, tolket til §3-2/ledd-1."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt; korpuset viser ingen egen prishjemmel for dagaktivitetstilbudet (hol § 11-2 krever hjemmel i lov eller forskrift)."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-hjelpemidler",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-1 (sørge-for-ansvaret) og § 3-2 første ledd nr. 5 (habilitering og rehabilitering), begge i kraft. Forskrift om habilitering, rehabilitering og koordinator (forskrift-2011-12-16-1256, gjeldende) § 9: «Kommunen skal sørge for formidling av nødvendige hjelpemidler». Riktig forskrift og paragraf; tolkningen peker riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel trengs."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-rehab",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 første ledd nr. 5: «Sosial, psykososial og medisinsk habilitering og rehabilitering», med § 3-1. § 3-2 andre ledd (kommunen skal ha knyttet til seg fysioterapeut og ergoterapeut) er relevant for samme tjeneste (fysio- og ergoterapi er handlinger under masteren). Forskriften finnes: Forskrift om habilitering, rehabilitering og koordinator (https://lovdata.no/eli/forskrift/2011/12/16/1256/nor, gjeldende), der § 5 er kommunens ansvar. Alt i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel trengs."
+   },
+   "annet": "Den uløste forskriftsteksten kan kobles til forskrift-2011-12-16-1256 § 5."
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "hol § 3-1, § 3-2 første ledd, § 3-2 andre ledd (psykolog)",
+    "begrunnelse": "Riktig lov og riktige paragrafer: § 3-1 andre ledd nevner «psykisk sykdom ... rusmiddelproblem», og § 3-2 første ledd lister tjenestene. Men «hol § 3-2» uten ledd (tolket til hele §3-2) tar med tredje ledd (forskrift om fastlegeordningen) og fjerde ledd (privat helse- og omsorgsvirksomhet), som ikke har med tjenesten å gjøre, og teksten gjentar i tillegg § 3-2 andre ledd. Presisjonsfeil: § 3-2 skal angis med første ledd."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel trengs."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-ip",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 7-1 første ledd: «Kommunen skal utarbeide en individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester»; pbrl § 2-5 (rett til individuell plan); sotjl § 28 (rett til individuell plan i sosialtjenesten). Alle i kraft. Forskriften finnes: Forskrift om individuell plan ved ytelse av velferdstjenester (https://lovdata.no/eli/forskrift/2022/06/22/1110/nor, gjeldende fra 2022-08-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen egenbetaling."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-koordinator",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 7-2 første ledd: «For pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her, skal kommunen tilby koordinator.» Andre ledd er forskriftshjemmel for samme ordning, så paragraf uten ledd holder. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen egenbetaling."
+   },
+   "annet": "Rettighetssiden står i pbrl § 2-5 b (Rett til koordinator) i korpuset; ikke nødvendig for riktig hjemmel."
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 7-2 a første ledd: kommunen «skal ... oppnevne en barnekoordinator dersom foreldrene ... ønsker dette»; andre til fjerde ledd gjelder oppgaver, aldersgrense og forskrift for samme ordning. I kraft; tolket til §7-2a."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen egenbetaling."
+   },
+   "annet": "Rettighetssiden står i pbrl § 2-5 c (Rett til barnekoordinator); ikke nødvendig."
+  },
+  {
+   "id": "ho-helsestasjon",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 første ledd nr. 1 bokstav b: «helsestasjonstjeneste», i kraft. Forskriften finnes: Forskrift om kommunens helsefremmende og forebyggende arbeid i helsestasjons- og skolehelsetjenesten (https://lovdata.no/eli/forskrift/2018/10/19/1584/nor, gjeldende), § 3 første ledd bokstav b og § 5 (innholdet i helsestasjonstjenesten)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Forskriften § 3 fjerde ledd: kommunen skal dekke alle utgifter; ingen egenbetaling."
+   },
+   "annet": "Tittelen «0–5 år» er snevrere enn hjemmelen: helsestasjonstjenesten gjelder barn og ungdom 0–20 år (forskriften § 2 bokstav a), og helsestasjon for ungdom hører under bokstav b, jf. ho-skolehelse."
+  },
+  {
+   "id": "ho-skolehelse",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten",
+    "begrunnelse": "Bokstav a («helsetjeneste i skoler») bærer skolehelsetjenesten. Men masteren omfatter også helsestasjon for ungdom, og den er en del av helsestasjonstjenesten etter bokstav b: forskriften (forskrift-2018-10-19-1584) § 2 første ledd bokstav a gjelder «kommunens helsestasjonstjeneste for ... barn og ungdom 0–20 år», og § 5 første ledd bokstav j og k beskriver ungdomstilbudet i helsestasjonstjenesten. Hjemmelen dekker dermed ikke hele tjenesten i formål og resultat («Lavterskeltilbud i skolen og for ungdom»)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Forskriften § 3 fjerde ledd: kommunen dekker alle utgifter."
+   },
+   "annet": "Alternativ til rettelsen: flytt helsestasjon for ungdom til ho-helsestasjon og behold bokstav a her; da må tittelen endres."
+  },
+  {
+   "id": "ho-svangerskap",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 første ledd nr. 2: «Svangerskaps- og barselomsorgstjenester», i kraft; tolket til §3-2/ledd-1. (Utfylt i helsestasjonsforskriften § 3 første ledd bokstav a.)"
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen egenbetaling i helsestasjonstjenesten."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-fastlege",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-2 første ledd nr. 4: «Utredning, diagnostisering og behandling, herunder fastlegeordning», i kraft; tolket til §3-2/ledd-1. Fastlegeforskriften i korpuset er den nye Forskrift om fastlegeordning i kommunene (https://lovdata.no/eli/forskrift/2025/12/02/2405/nor, status Gjeldende fra 2026-01-01; korpuset har ikraft=ukjent, men datoen er passert). Den gamle forskriften (2012-08-29-842) står bare som utkast i korpuset."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Egenandeler hos fastlege er nasjonale (folketrygden), ikke kommunal pris."
+   },
+   "annet": "Når «fastlegeforskriften» kobles, må den pekes til forskrift-2025-12-02-2405, ikke 2012-forskriften."
+  },
+  {
+   "id": "ho-legevakt",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "hol § 3-2 første ledd nr. 3, § 3-5 første ledd; akuttmedisinforskriften § 6",
+    "begrunnelse": "hol § 3-2 første ledd nr. 3 bokstav a («legevakt») er riktig bærende bestemmelse, i kraft. Men «§ 3-5» uten ledd (tolket til hele §3-5) tar med tredje ledd, som er plikten til øyeblikkelig hjelp døgnopphold (egen master ho-ohd), og fjerde ledd (forskriftshjemmel). For legevakt er det bare første ledd («Kommunen skal straks tilby eller yte helse- og omsorgstjenester ... når det må antas at den hjelp kommunen kan gi er påtrengende nødvendig») som bærer plikten. Akuttmedisinforskriften (https://lovdata.no/eli/forskrift/2015/03/20/231/nor, gjeldende) § 6: «Kommunen skal tilby legevaktordning ...» er riktig forskriftsbestemmelse."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Egenandel på legevakt er nasjonal (folketrygden)."
+   },
+   "annet": "Legevakt er ofte interkommunal: avviket utfort_av_vertskommune er relevant."
+  },
+  {
+   "id": "ho-vaksine",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "smittevernloven § 3-8 første ledd; forskrift om nasjonalt vaksinasjonsprogram § 2",
+    "begrunnelse": "Riktig paragraf, men smittevernloven § 3-8 har seks ledd med ulikt innhold: bare første ledd bærer kommunens plikt («Departementet skal fastlegge et nasjonalt program ... Kommunen skal tilby befolkningen dette programmet»). Andre til sjette ledd gjelder vaksineforsyning, vaksinasjonsplikt, tiltak mot uvaksinerte og registre, ikke tjenesten. Leddet må derfor oppgis. Forskriften finnes: Forskrift om nasjonalt vaksinasjonsprogram (https://lovdata.no/eli/forskrift/2009/10/02/1229/nor, gjeldende), § 2 «Kommunen skal tilby og gjennomføre vaksinering mot smittsomme sykdommer»."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt. Forskrift om nasjonalt vaksinasjonsprogram § 6 andre ledd: «Kommunen skal sørge for at det fastsettes en vaksinasjonspris for influensa.» Det tyder på en lokal pris for influensavaksinen i voksenprogrammet, men korpuset sier ikke hvem som betaler eller om prisen er et vederlag fra bruker; derfor usikker. Barnevaksinasjonsprogrammet er gratis (helsestasjonsforskriften § 3 fjerde ledd). Mulig forslag: «forskrift om nasjonalt vaksinasjonsprogram § 6 andre ledd»."
+   },
+   "annet": null
+  },
+  {
+   "id": "ho-tuberkulose",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Tuberkuloseforskriften (forskrift-2009-02-13-205, gjeldende): § 3-1 (hvem som har plikt til undersøkelse), § 3-2 (gjennomføring, asylsøkere innen fjorten dager), § 4-1 («Kommunen har ansvaret for etablering, tilrettelegging og oppfølging av sitt tuberkulosekontrollprogram, jf. § 2-1 til § 2-3») og § 4-9 (undersøkelsen skal være uten utgifter; kommunen dekker utgiftene). Alt i kraft og gjelder samme tjeneste; myndighetskilde forskrift_tillagt stemmer."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "§ 4-9 andre ledd: «Egenandeler kan ikke kreves.»"
+   },
+   "annet": "§ 4-9 kunne vært presisert til første og andre ledd (tredje til åttende ledd gjelder RHF, Forsvaret, rederier osv.), og § 2-3 første ledd bokstav a er den nærmeste bestemmelsen om kommunens rutiner for å oppdage personer etter § 3-1. Endrer ikke dommen."
+  },
+  {
+   "id": "ho-innsatte",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-9: «I de kommunene hvor det ligger fengsler i kriminalomsorgen skal kommunen ha tilbud om helse- og omsorgstjenester for de innsatte.» I kraft, ett ledd."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen egenbetaling."
+   },
+   "annet": "Plikten gjelder bare vertskommuner for fengsel (merknaden er riktig); masteren bør markeres som betinget av at kommunen har fengsel."
+  },
+  {
+   "id": "ho-omsorgsbolig",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Boligsosialloven (lov-2022-12-20-121, i kraft 2023-07-01) § 6 fjerde ledd: plikten til individuelt tilpasset bistand «omfatter også bistand til å skaffe boliger med særlig tilpasning og med hjelpe- og vernetiltak for dem som trenger det på grunn av alder, funksjonsnedsettelser»; § 7 første ledd: avgjørelsen er enkeltvedtak. hol § 3-2 a gjelder boliger særskilt tilrettelagt for heldøgns tjenester, som er relevant for den delen av tjenesten. Alt i kraft; tolkningen peker riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivå lokalt_skjonn; ingen forskriftshjemmel i boligsosialloven."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Husleie fastsettes i leiekontrakten (husleierett), ikke som kommunalt gebyr; ingen prishjemmel trengs."
+   },
+   "annet": "Pliktart «kompetanse» er diskutabel: § 6 er en plikt til bistand, men ikke til å ha omsorgsboliger (merknaden er dekkende). Den heldøgns delen overlapper ho-langtid (§ 3-2 a)."
+  },
+  {
+   "id": "sos-okonomisk",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "sotjl § 18 første ledd: «De som ikke kan sørge for sitt livsopphold ... har krav på økonomisk stønad»; fjerde ledd: departementet kan gi veiledende retningslinjer om stønadsnivået. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nivå lokalt_skjonn (kommunale satser), ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ytelse, ingen egenbetaling."
+   },
+   "annet": null
+  },
+  {
+   "id": "sos-sarlige",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "sotjl § 19: «Kommunen kan i særlige tilfeller, selv om vilkårene i § 18 ikke er tilstede, yte økonomisk hjelp ...». Kompetanse, i samsvar med pliktart. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ytelse, ingen egenbetaling."
+   },
+   "annet": null
+  },
+  {
+   "id": "sos-midlertidig-bolig",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "sotjl § 27: «Kommunen er forpliktet til å finne midlertidig botilbud for dem som ikke klarer det selv.» I kraft, ett ledd."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen forskriftshjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel."
+   },
+   "annet": null
+  },
+  {
+   "id": "sos-kvp",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "sotjl § 29 (rett til kvalifiseringsprogram, 18–67 år), § 30 (innhold), § 31 («Kommunen skal tilrettelegge og iverksette kvalifiseringsprogram ... senest innen seks måneder») og § 35 (rett til kvalifiseringsstønad). Alle i kraft og gjelder samme vedtak. Forskriften finnes: Forskrift om kvalifiseringsprogram og kvalifiseringsstønad (https://lovdata.no/eli/forskrift/2011/12/21/1471/nor, gjeldende)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ytelse, ingen egenbetaling."
+   },
+   "annet": null
+  },
+  {
+   "id": "sos-radgivning",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "sotjl § 17: «Kommunen skal gi opplysning, råd og veiledning som kan bidra til å løse eller forebygge sosiale problemer.» I kraft, ett ledd. Økonomisk rådgivning og gjeldsrådgivning er etablert innhold i § 17."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen egenbetaling."
+   },
+   "annet": null
+  },
+  {
+   "id": "krisesenter",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Krisesenterlova (lov-2009-06-19-44, gjeldende) § 2 første ledd: «Kommunen skal sørgje for eit krisesentertilbod ...», andre ledd: botilbud, dagtilbud, telefon og oppfølging i reetableringsfasen (som svarer til resultatet). § 3 (individuell tilrettelegging, samiske brukere, barn, tolk) gjelder samme tilbud. Begge i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "§ 2 andre ledd: botilbud og dagtilbud skal være gratis."
+   },
+   "annet": "Ofte interkommunalt: avviket utfort_av_vertskommune er relevant."
+  },
+  {
+   "id": "ho-tvang-utviklingshemming",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 9-5 tredje ledd angir når tvang og makt kan brukes (bokstav a–c), og første og andre ledd vilkårene; § 9-7 andre ledd: «Vedtak i medhold av § 9-5 tredje ledd bokstav b og c treffes av den som har det overordnete faglige ansvaret», med krav til innhold og oversending til statsforvalteren for overprøving i tredje og fjerde ledd. Begge paragrafene gjelder i sin helhet denne vedtakstypen. I kraft; ingen hakeparentes i korpuset."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ikke relevant."
+   },
+   "annet": "Pliktart «plikt» kan diskuteres: § 9-5 gir adgang (kompetanse) til tvang, med plikt til å følge saksbehandlingen i § 9-7."
+  },
+  {
+   "id": "ho-helsehjelp-uten-samtykke",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "pbrl § 4A-3, § 4A-5",
+    "begrunnelse": "pbrl § 4A-5 er i kraft og gjelder vedtaket («Vedtak om helsehjelp etter dette kapitlet treffes av det helsepersonellet som er ansvarlig for helsehjelpen»), men den gir ikke selve kompetansen. Den bærende bestemmelsen er § 4A-3 (Adgang til å gi helsehjelp som pasienten motsetter seg), andre ledd: «kan det treffes vedtak om helsehjelp dersom a) en unnlatelse av å gi helsehjelp kan føre til vesentlig helseskade ...». Masterens formål («for å hindre vesentlig helseskade») er nettopp vilkåret i § 4A-3. Uten § 4A-3 mangler hjemmelen den bærende bestemmelsen."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ikke relevant."
+   },
+   "annet": "Kapittel 4 A gjelder all helsehjelp, også i spesialisthelsetjenesten; masteren gjelder bare vedtak i den kommunale helse- og omsorgstjenesten. Pliktart «plikt» kan diskuteres (adgang/kompetanse)."
+  },
+  {
+   "id": "ho-utlendingsinternat",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "hol § 3-9 a: «I de kommunene hvor det ligger utlendingsinternat skal kommunen ha tilbud om helse- og omsorgstjenester for de internerte.» I kraft, ett ledd."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen egenbetaling."
+   },
+   "annet": "Gjelder bare vertskommunen for utlendingsinternatet (merknaden er riktig)."
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "fro": 20261227,
+ "n": 60,
+ "populasjon": 177,
+ "populasjon_beskrivelse": "Alle masterne i kommune-mastere.json (lovpålagte og kompetanser), etter hjemmelsrunden 2026-12-27.",
+ "utvalg": [
+  {
+   "id": "brann-bekymring",
+   "navn": "Melding om brannfarlige forhold",
+   "formal": "Følge opp forhold som kan gi fare for brann.",
+   "resultat": "Undersøkelse, tilsyn og eventuelt pålegg.",
+   "hjemmel": "brann- og eksplosjonsvernloven § 32, § 37, § 13 fjerde ledd"
+  },
+  {
+   "id": "bhg-plass",
+   "navn": "Barnehageplass",
+   "formal": "Sikre at barn under skolealder får et barnehagetilbud i kommunen de bor i.",
+   "resultat": "Plass i barnehage fra august (eller innen fødselsmåneden), endring og oppsigelse.",
+   "hjemmel": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak"
+  },
+  {
+   "id": "skole-punktskrift",
+   "navn": "Opplæring i punktskrift",
+   "formal": "Gi blinde og sterkt svaksynte elever nødvendig opplæring i punktskrift.",
+   "resultat": "Enkeltvedtak om opplæring i punktskrift.",
+   "hjemmel": "opplæringslova § 3-5, § 28-1 første ledd"
+  },
+  {
+   "id": "lb-skogfond",
+   "navn": "Skogfond",
+   "formal": "Sikre midler til foryngelse og stell av skog.",
+   "resultat": "Utbetaling fra skogfond.",
+   "hjemmel": "forskrift om skogfond o.a. § 11, § 12, § 17; skogbrukslova § 14"
+  },
+  {
+   "id": "brann-bal",
+   "navn": "Bålbrenning og brenning utendørs",
+   "formal": "Forebygge brann i naturen.",
+   "resultat": "Melding eller tillatelse.",
+   "hjemmel": "forskrift om brannforebygging § 3 tredje ledd"
+  },
+  {
+   "id": "ho-hjemmesykepleie",
+   "navn": "Helsetjenester i hjemmet (hjemmesykepleie)",
+   "formal": "Gi nødvendig helsehjelp i hjemmet.",
+   "resultat": "Vedtak om hjemmesykepleie.",
+   "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd"
+  },
+  {
+   "id": "ho-skolehelse",
+   "navn": "Skolehelsetjeneste og helsestasjon for ungdom",
+   "formal": "Fremme helse hos skoleelever og ungdom.",
+   "resultat": "Lavterskeltilbud i skolen og for ungdom.",
+   "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten"
+  },
+  {
+   "id": "mhv-badeanlegg",
+   "navn": "Melding om badeanlegg, basseng og badstu",
+   "formal": "Sikre hygieniske badeanlegg.",
+   "resultat": "Mottatt melding og tilsyn.",
+   "hjemmel": "forskrift for badeanlegg, bassengbad og badstu § 6"
+  },
+  {
+   "id": "ho-ohd",
+   "navn": "Øyeblikkelig hjelp døgnopphold (ØHD)",
+   "formal": "Gi akutt døgnopphold i kommunen i stedet for sykehus.",
+   "resultat": "Døgnopphold.",
+   "hjemmel": "hol § 3-5 tredje ledd; forskrift om øyeblikkelig hjelp døgntilbud"
+  },
+  {
+   "id": "bhg-tilsyn",
+   "navn": "Kommunens tilsyn med barnehager",
+   "formal": "Kontrollere at barnehagene følger loven.",
+   "resultat": "Tilsynsrapport og eventuelle pålegg.",
+   "hjemmel": "bhl § 10 første ledd, § 53"
+  },
+  {
+   "id": "ho-koordinator",
+   "navn": "Koordinator",
+   "formal": "Gi én fast kontaktperson ved behov for langvarige tjenester.",
+   "resultat": "Oppnevnt koordinator.",
+   "hjemmel": "hol § 7-2"
+  },
+  {
+   "id": "int-fritak",
+   "navn": "Fritak fra opplæring i norsk og samfunnskunnskap",
+   "formal": "Unnta personer som har tilstrekkelige ferdigheter eller særlige grunner.",
+   "resultat": "Vedtak om fritak.",
+   "hjemmel": "integreringsloven § 29"
+  },
+  {
+   "id": "matr-klarlegging",
+   "navn": "Klarlegging av eksisterende grense",
+   "formal": "Klarlegge grenser som er usikre.",
+   "resultat": "Matrikkelført grense.",
+   "hjemmel": "matrikkellova § 17"
+  },
+  {
+   "id": "ho-innsatte",
+   "navn": "Helse- og omsorgstjenester til innsatte",
+   "formal": "Gi innsatte i fengsel likeverdige tjenester.",
+   "resultat": "Helsetjenester i fengselet.",
+   "hjemmel": "hol § 3-9"
+  },
+  {
+   "id": "skole-sprak",
+   "navn": "Særskilt språkopplæring",
+   "formal": "Gi elever med annet morsmål norsk god nok til vanlig opplæring.",
+   "resultat": "Vedtak om særskilt språkopplæring.",
+   "hjemmel": "opplæringslova § 3-6"
+  },
+  {
+   "id": "skole-fysisk-tilrettelegging",
+   "navn": "Fysisk tilrettelegging, tekniske hjelpemidler og mobilitetsopplæring",
+   "formal": "Gi elever med funksjonsnedsettelse fysisk tilrettelegging og hjelpemidler, og blinde elever mobilitetsopplæring.",
+   "resultat": "Enkeltvedtak om tilrettelegging, hjelpemidler eller mobilitetsopplæring.",
+   "hjemmel": "opplæringslova § 11-5"
+  },
+  {
+   "id": "matr-arealoverforing",
+   "navn": "Arealoverføring",
+   "formal": "Overføre areal mellom eiendommer.",
+   "resultat": "Matrikkelført arealoverføring.",
+   "hjemmel": "matrikkellova § 15"
+  },
+  {
+   "id": "bolig-tilskudd",
+   "navn": "Tilskudd til etablering og tilpasning av bolig",
+   "formal": "Hjelpe vanskeligstilte å etablere seg eller tilpasse boligen.",
+   "resultat": "Tilskudd.",
+   "hjemmel": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)"
+  },
+  {
+   "id": "ho-omsorgsstonad",
+   "navn": "Omsorgsstønad",
+   "formal": "Gi godtgjøring for særlig tyngende omsorgsarbeid.",
+   "resultat": "Vedtak om omsorgsstønad.",
+   "hjemmel": "hol § 3-6 første ledd nr. 3; pbrl § 2-8"
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "navn": "Barnekoordinator",
+   "formal": "Gi familier med barn med alvorlig sykdom eller funksjonsnedsettelse én koordinator.",
+   "resultat": "Oppnevnt barnekoordinator.",
+   "hjemmel": "hol § 7-2 a"
+  },
+  {
+   "id": "veg-byggegrense",
+   "navn": "Dispensasjon fra byggegrense mot kommunal veg",
+   "formal": "Åpne for bygging nær veg når trafikksikkerheten tillater det.",
+   "resultat": "Dispensasjon.",
+   "hjemmel": "veglova § 30"
+  },
+  {
+   "id": "lb-drenering",
+   "navn": "Tilskudd til drenering",
+   "formal": "Øke avlingene og redusere avrenning.",
+   "resultat": "Tilskudd.",
+   "hjemmel": "forskrift om tilskudd til drenering av jordbruksjord § 3, § 4, § 12"
+  },
+  {
+   "id": "park-forflytningshemmede",
+   "navn": "Parkeringstillatelse for forflytningshemmede",
+   "formal": "Gi personer med nedsatt gangfunksjon tilgang til parkering.",
+   "resultat": "Parkeringskort.",
+   "hjemmel": "forskrift om parkering for forflytningshemmede § 3, § 5"
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "navn": "Dispensasjon etter plan- og bygningsloven",
+   "formal": "Åpne for unntak fra plan eller lov når vilkårene er oppfylt.",
+   "resultat": "Vedtak om dispensasjon.",
+   "hjemmel": "pbl § 19-1, § 19-2"
+  },
+  {
+   "id": "film-konsesjon",
+   "navn": "Konsesjon for filmfremvisning",
+   "formal": "Regulere offentlig filmfremvisning.",
+   "resultat": "Konsesjon.",
+   "hjemmel": "film- og videogramlova § 2"
+  },
+  {
+   "id": "bhg-miljo",
+   "navn": "Trygt og godt barnehagemiljø (aktivitetsplikt)",
+   "formal": "Sikre at barn som opplever krenkelser får hjelp.",
+   "resultat": "Tiltak etter melding om barnehagemiljø.",
+   "hjemmel": "bhl §§ 41–43"
+  },
+  {
+   "id": "pbl-uten-ansvarsrett",
+   "navn": "Tillatelse til tiltak uten ansvarsrett",
+   "formal": "Forenkle mindre tiltak som tiltakshaver kan stå for selv.",
+   "resultat": "Tillatelse.",
+   "hjemmel": "pbl § 20-4"
+  },
+  {
+   "id": "skole-assistanse",
+   "navn": "Personlig assistanse i opplæringen",
+   "formal": "Gi elever den personlige assistansen de trenger for å delta i opplæringen.",
+   "resultat": "Enkeltvedtak om personlig assistanse.",
+   "hjemmel": "opplæringslova § 11-4"
+  },
+  {
+   "id": "valg",
+   "navn": "Stemmegivning ved valg (forhåndsstemmer, manntall)",
+   "formal": "Sikre at alle stemmeberettigede kan stemme.",
+   "resultat": "Stemmegivning og retting av manntall.",
+   "hjemmel": "valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3"
+  },
+  {
+   "id": "pbl-ulovlighet",
+   "navn": "Oppfølging av ulovlige byggetiltak",
+   "formal": "Sikre at ulovlige forhold rettes.",
+   "resultat": "Pålegg, tvangsmulkt eller annen reaksjon.",
+   "hjemmel": "pbl § 32-1"
+  },
+  {
+   "id": "lb-nmsk",
+   "navn": "Tilskudd til nærings- og miljøtiltak i skogbruket (NMSK)",
+   "formal": "Fremme skogbruk og miljøverdier.",
+   "resultat": "Tilskudd.",
+   "hjemmel": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3 første ledd, § 4–8"
+  },
+  {
+   "id": "skole-fravaer",
+   "navn": "Fravær som ikke føres på vitnemålet",
+   "formal": "Unnta dokumentert fravær fra vitnemålet.",
+   "resultat": "Vedtak om at fravær ikke føres.",
+   "hjemmel": "opplæringsforskrifta § 9-44 tredje ledd"
+  },
+  {
+   "id": "alk-skjenk",
+   "navn": "Skjenkebevilling (alminnelig)",
+   "formal": "Regulere skjenking av alkohol.",
+   "resultat": "Skjenkebevilling.",
+   "hjemmel": "alkoholloven § 1-7, § 4-2"
+  },
+  {
+   "id": "ho-korttid",
+   "navn": "Korttidsopphold i institusjon",
+   "formal": "Gi tidsbegrenset opphold for utredning, behandling eller rehabilitering.",
+   "resultat": "Vedtak om korttidsopphold.",
+   "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav c; forskrift om egenandel § 1"
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "navn": "Psykiske helse- og rustjenester",
+   "formal": "Gi hjelp ved psykiske plager og rusproblemer.",
+   "resultat": "Samtaler, oppfølging og vedtak om tjenester.",
+   "hjemmel": "hol § 3-1, § 3-2 første ledd, § 3-2 andre ledd (psykolog)"
+  },
+  {
+   "id": "mhv-frisor",
+   "navn": "Melding om frisør-, hudpleie- og tatoveringsvirksomhet",
+   "formal": "Forebygge smitte ved hudbehandling.",
+   "resultat": "Mottatt melding eller godkjenning.",
+   "hjemmel": "forskrift om hygienekrav for frisørvirksomhet m.v. § 5"
+  },
+  {
+   "id": "brann-fyrverkeri-handel",
+   "navn": "Tillatelse til handel med og oppbevaring av fyrverkeri",
+   "formal": "Sikre trygg handel med fyrverkeri.",
+   "resultat": "Tillatelse.",
+   "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 9-2 andre ledd, § 7-1 andre ledd"
+  },
+  {
+   "id": "skole-kvensk",
+   "navn": "Opplæring i kvensk/norskfinsk",
+   "formal": "Ivareta retten til kvensk opplæring i Troms og Finnmark.",
+   "resultat": "Opplæring i kvensk.",
+   "hjemmel": "opplæringslova § 3-3"
+  },
+  {
+   "id": "int-norsk",
+   "navn": "Opplæring i norsk og samfunnskunnskap",
+   "formal": "Gi innvandrere norskferdigheter og samfunnskunnskap.",
+   "resultat": "Vedtak om opplæring.",
+   "hjemmel": "integreringsloven § 26, § 30"
+  },
+  {
+   "id": "lb-driveplikt",
+   "navn": "Fritak fra driveplikt",
+   "formal": "Sikre at jordbruksareal holdes i drift.",
+   "resultat": "Vedtak om fritak.",
+   "hjemmel": "jordlova § 8a"
+  },
+  {
+   "id": "ho-fastlege",
+   "navn": "Fastlegeordning",
+   "formal": "Sikre at alle innbyggere har en fast allmennlege.",
+   "resultat": "Fastlege på liste.",
+   "hjemmel": "hol § 3-2 første ledd nr. 4; fastlegeforskriften"
+  },
+  {
+   "id": "skole-permisjon",
+   "navn": "Permisjon fra opplæringen",
+   "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+   "resultat": "Vedtak om permisjon.",
+   "hjemmel": "opplæringslova § 2-2 fjerde ledd"
+  },
+  {
+   "id": "pbl-refusjon",
+   "navn": "Fastsetting av refusjon for opparbeidet infrastruktur",
+   "formal": "Fordele kostnadene ved opparbeidet infrastruktur mellom grunneierne.",
+   "resultat": "Vedtak om refusjon.",
+   "hjemmel": "pbl § 18-8, § 18-9"
+  },
+  {
+   "id": "skole-skolestart",
+   "navn": "Utsatt eller tidlig skolestart",
+   "formal": "Tilpasse skolestarten til barnets utvikling.",
+   "resultat": "Vedtak om utsatt eller tidlig skolestart.",
+   "hjemmel": "opplæringslova § 2-4"
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "navn": "Særskilt tilrettelegging av eksamen",
+   "formal": "Gi elever med særlige behov likeverdig eksamen.",
+   "resultat": "Vedtak om tilrettelegging.",
+   "hjemmel": "opplæringsforskrifta § 9-34"
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "navn": "Tilskudd til private barnehager",
+   "formal": "Likebehandle private og kommunale barnehager.",
+   "resultat": "Driftstilskudd til private barnehager.",
+   "hjemmel": "bhl § 19 a, § 19 b, § 19 c; finansieringsforskriften § 1; forskrift om tildeling av tilskudd til private barnehager"
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "navn": "Dagaktivitetstilbud for hjemmeboende med demens",
+   "formal": "Gi aktivitet og avlastning for hjemmeboende med demens.",
+   "resultat": "Plass i dagaktivitetstilbud.",
+   "hjemmel": "hol § 3-2 første ledd nr. 7"
+  },
+  {
+   "id": "avl-utslipp",
+   "navn": "Utslippstillatelse for mindre avløpsanlegg",
+   "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+   "resultat": "Utslippstillatelse.",
+   "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5"
+  },
+  {
+   "id": "serv-bevilling",
+   "navn": "Serveringsbevilling",
+   "formal": "Sikre at serveringssteder drives av skikkede personer.",
+   "resultat": "Serveringsbevilling.",
+   "hjemmel": "serveringsloven § 3, § 8"
+  },
+  {
+   "id": "gravferd-uenighet",
+   "navn": "Avgjørelse ved uenighet om gravferd",
+   "formal": "Avgjøre hvem som skal sørge for gravferden når de pårørende er uenige.",
+   "resultat": "Avgjørelse om hvem som sørger for gravferden.",
+   "hjemmel": "gravplassloven § 9 tredje ledd, § 9 fjerde ledd"
+  },
+  {
+   "id": "avl-oljeholdig",
+   "navn": "Utslipp av oljeholdig avløpsvann og påslipp",
+   "formal": "Hindre forurensning fra verksteder, vaskehaller m.m.",
+   "resultat": "Tillatelse.",
+   "hjemmel": "forurensningsforskriften kap. 15 og § 15A-4; forskrift om kommunens myndighet § 1"
+  },
+  {
+   "id": "pbl-medvirkning",
+   "navn": "Medvirkning og innspill i planprosesser",
+   "formal": "Sikre at innbyggere kan påvirke planene.",
+   "resultat": "Høring og offentlig ettersyn.",
+   "hjemmel": "pbl § 5-1, § 5-2"
+  },
+  {
+   "id": "skole-innforing",
+   "navn": "Innføringsopplæring i særskilt gruppe eller skole",
+   "formal": "Gi nyankomne elever et tilpasset opplæringstilbud i en overgangsperiode.",
+   "resultat": "Vedtak om innføringsopplæring (med samtykke).",
+   "hjemmel": "opplæringslova § 3-7"
+  },
+  {
+   "id": "matr-retting",
+   "navn": "Retting av matrikkelen",
+   "formal": "Rette feil i matrikkelen.",
+   "resultat": "Rettet matrikkel.",
+   "hjemmel": "matrikkellova § 26"
+  },
+  {
+   "id": "matr-eiendomsinfo",
+   "navn": "Innsyn i matrikkel og eiendomsinformasjon",
+   "formal": "Gi tilgang til opplysninger om eiendommer.",
+   "resultat": "Innsyn i matrikkelopplysninger (gratis innsyn etter § 32 andre ledd).",
+   "hjemmel": "matrikkellova § 29 første ledd, § 30, § 32 andre ledd; matrikkelforskriften § 11"
+  },
+  {
+   "id": "brann-feiing",
+   "navn": "Feiing og tilsyn med fyringsanlegg",
+   "formal": "Forebygge brann i fyringsanlegg.",
+   "resultat": "Feiing, tilsyn og registrering av ildsted.",
+   "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+  },
+  {
+   "id": "ho-bpa",
+   "navn": "Brukerstyrt personlig assistanse (BPA)",
+   "formal": "Gi brukeren styring over egen praktisk bistand.",
+   "resultat": "Vedtak om BPA.",
+   "hjemmel": "hol § 3-8; pbrl § 2-1d"
+  },
+  {
+   "id": "havn-tiltak",
+   "navn": "Tillatelse til tiltak i sjø",
+   "formal": "Sikre ferdsel og forsvarlig bruk av farvannet.",
+   "resultat": "Tillatelse.",
+   "hjemmel": "havne- og farvannsloven § 14"
+  },
+  {
+   "id": "bhg-skyss",
+   "navn": "Skyss til spesialpedagogisk hjelp",
+   "formal": "Sikre at barn kommer seg til spesialpedagogisk hjelp.",
+   "resultat": "Gratis skyss, og reisefølge, tilsyn og innlosjering ved behov (bhl. § 36 andre ledd).",
+   "hjemmel": "bhl § 36"
+  },
+  {
+   "id": "forurenset-grunn",
+   "navn": "Tiltaksplan for forurenset grunn",
+   "formal": "Hindre spredning av forurensning ved graving.",
+   "resultat": "Godkjent tiltaksplan.",
+   "hjemmel": "forurensningsforskriften kap. 2; forskrift om kommunens myndighet etter forurensningsloven § 1"
+  }
+ ]
+}

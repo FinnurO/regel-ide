@@ -2,6 +2,10 @@
  "beskrivelse": "Navnet i hjemmelteksten → ELI i korpuset, slått opp av slaa_opp_lover.py (bare SELECT). Uløste navn har null eller flere treff.",
  "db": "regelide_test",
  "lover": {
+  "akuttmedisinforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2015/03/20/231/nor",
+   "tittel": "Forskrift om krav til og organisering av kommunal legevaktordning, ambulansetjeneste, medisinsk nødmeldetjeneste mv. (akuttmedisinforskriften)"
+  },
   "alkoholforskriften": {
    "eli": "https://lovdata.no/eli/forskrift/2005/06/08/538/nor",
    "tittel": "Forskrift om omsetning av alkoholholdig drikk mv. (alkoholforskriften)"
@@ -9,6 +13,10 @@
   "alkoholloven": {
    "eli": "https://lovdata.no/eli/lov/1989/06/02/27/nor",
    "tittel": "Lov om omsetning av alkoholholdig drikk m.v. (alkoholloven)"
+  },
+  "avfallsforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+   "tittel": "Forskrift om gjenvinning og behandling av avfall (avfallsforskriften)"
   },
   "bhl": {
    "eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor",
@@ -118,9 +126,17 @@
    "eli": "https://lovdata.no/eli/forskrift/1998/05/06/581/nor",
    "tittel": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v."
   },
+  "forskrift om håndtering av eksplosjonsfarlig stoff": {
+   "eli": "https://lovdata.no/eli/forskrift/2002/06/26/922/nor",
+   "tittel": "Forskrift om håndtering av eksplosjonsfarlig stoff"
+  },
   "forskrift om individuell plan": {
    "eli": "https://lovdata.no/eli/forskrift/2022/06/22/1110/nor",
    "tittel": "Forskrift om individuell plan ved ytelse av velferdstjenester"
+  },
+  "forskrift om kommunale og fylkeskommunale viltfond": {
+   "eli": "https://lovdata.no/eli/forskrift/2011/05/15/537/nor",
+   "tittel": "Forskrift om kommunale og fylkeskommunale viltfond og fellingsavgift for elg og hjort"
   },
   "forskrift om kommunale vigsler": {
    "eli": "https://lovdata.no/eli/forskrift/2017/09/18/1421/nor",
@@ -134,6 +150,10 @@
    "eli": "https://lovdata.no/eli/forskrift/2024/12/20/3400/nor",
    "tittel": "Forskrift om kommunens myndighet etter forurensningsloven"
   },
+  "forskrift om konsesjonsfrihet": {
+   "eli": "https://lovdata.no/eli/forskrift/2003/12/08/1434/nor",
+   "tittel": "Forskrift om konsesjonsfrihet for visse erverv av fast eiendom, egenerklæring ved konsesjonsfrihet, fulldyrket jord og beløpsgrense ved priskontroll"
+  },
   "forskrift om lagring og bruk av gjødsel": {
    "eli": "https://lovdata.no/eli/forskrift/2025/01/29/115/nor",
    "tittel": "Forskrift om lagring og bruk av gjødsel mv."
@@ -145,6 +165,10 @@
   "forskrift om miljørettet helsevern": {
    "eli": "https://lovdata.no/eli/forskrift/2003/04/25/486/nor",
    "tittel": "Forskrift om miljørettet helsevern"
+  },
+  "forskrift om nasjonalt vaksinasjonsprogram": {
+   "eli": "https://lovdata.no/eli/forskrift/2009/10/02/1229/nor",
+   "tittel": "Forskrift om nasjonalt vaksinasjonsprogram"
   },
   "forskrift om nydyrking": {
    "eli": "https://lovdata.no/eli/forskrift/1997/05/02/423/nor",
@@ -166,6 +190,14 @@
    "eli": "https://lovdata.no/eli/forskrift/2015/05/28/550/nor",
    "tittel": "Forskrift om planlegging og godkjenning av landbruksveier"
   },
+  "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket": {
+   "eli": "https://lovdata.no/eli/forskrift/2014/12/19/1817/nor",
+   "tittel": "Forskrift om produksjonstilskudd og avløsertilskudd i jordbruket"
+  },
+  "forskrift om skogfond o.a.": {
+   "eli": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor",
+   "tittel": "Forskrift om skogfond o.a."
+  },
   "forskrift om spesielle miljøtiltak i jordbruket": {
    "eli": "https://lovdata.no/eli/forskrift/2004/02/04/448/nor",
    "tittel": "Forskrift om tilskudd til spesielle miljøtiltak i jordbruket"
@@ -174,9 +206,17 @@
    "eli": "https://lovdata.no/eli/forskrift/2015/10/09/1166/nor",
    "tittel": "Forskrift om tildeling av tilskudd til private barnehager"
   },
+  "forskrift om tilskot til avløysing ved sjukdom og fødsel mv.": {
+   "eli": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor",
+   "tittel": "Forskrift om tilskot til avløysing ved sjukdom og fødsel mv."
+  },
   "forskrift om tilskudd til drenering av jordbruksjord": {
    "eli": "https://lovdata.no/eli/forskrift/2013/06/25/769/nor",
    "tittel": "Forskrift om tilskudd til drenering av jordbruksjord"
+  },
+  "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket": {
+   "eli": "https://lovdata.no/eli/forskrift/2004/02/04/447/nor",
+   "tittel": "Forskrift om tilskudd til nærings- og miljøtiltak i skogbruket"
   },
   "forurensningsloven": {
    "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
@@ -229,6 +269,10 @@
   "krisesenterlova": {
    "eli": "https://lovdata.no/eli/lov/2009/06/19/44/nor",
    "tittel": "Lov om kommunale krisesentertilbod (krisesenterlova)"
+  },
+  "ledningsforskriften": {
+   "eli": "https://lovdata.no/eli/forskrift/2013/10/08/1212/nor",
+   "tittel": "Forskrift om saksbehandling og ansvar ved legging og flytting av ledninger over, under og langs offentlig veg"
   },
   "matrikkelforskriften": {
    "eli": "https://lovdata.no/eli/forskrift/2009/06/26/864/nor",

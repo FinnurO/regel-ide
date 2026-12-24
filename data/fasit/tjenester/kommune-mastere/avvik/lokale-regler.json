@@ -12,7 +12,7 @@
    "dato": null,
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-bal."
+   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "ff9651ee5bd7:renovasjon",
@@ -285,7 +285,7 @@
    "dato": "2021-04-19",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-bal."
+   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "bd01a653fe17:renovasjon",
@@ -1111,13 +1111,13 @@
    "kommunenummer": "1160",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift SFO (vedtekter)",
    "kilde_url": "https://www.vindafjord.kommune.no/_f/p14/ic704cb1a-95cb-47d4-b1b5-34730e8a88ae/forskrift-om-sfo-m-kjernetid.pdf",
    "dato": "2023-06-09",
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskulen og den vidaregåande opplæringa (opplæringslova) § 4-5 § 1 Formål og verkeområde Kommunen skal ha tilbod om SFO før og etter skuletid for elevar på 1.-4. trinn og for elevar med særskilte b…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "5d9c268bd4de:eskatt-klage",
@@ -1891,26 +1891,26 @@
    "kommunenummer": "1517",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "SFO-forskrift 2025.pdf",
    "kilde_url": "https://www.hareid.kommune.no/_f/p35/i1e0efaae-3915-465a-9e70-7b5ded4705f9/ny-forskrift-kst-130225cleaned.pdf",
    "dato": "2025-02-13",
    "hjemmel": "hjemmel i opplæringslova § 4-5, forskrift til opplæringslova § 2-2, 2-3, 2-4 og 2-5 og rammeplan for SFO",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "f2b6b95df03b:skole-sfo",
    "kommunenummer": "1517",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "forskrift SFO Hareid kommune 10022025.pdf",
    "kilde_url": "https://www.hareid.kommune.no/_f/p35/i8c7cf079-46a5-4ea6-88ee-0db01ab24c10/forskrift-sfo-hareid-kommune-10022025.pdf",
    "dato": "2025-02-13",
    "hjemmel": "hjemmel i opplæringslova § 4-5, forskrift til opplæringslova § 2-2, 2-3, 2-4 og 2-5 og rammeplan for SFO",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "ba755b6195ae:skole-permisjon",
@@ -2151,13 +2151,13 @@
    "kommunenummer": "1539",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om skolefritidsordningen (SFO) i Rauma kommune",
    "kilde_url": "https://www.rauma.kommune.no/tjenester/barnehage-skole-og-sfo/skole-og-sfo/skoleforskrifter/forskrift-om-skolefritidsordning-sfo/",
    "dato": "2023-06-09",
    "hjemmel": "hjemmel i lov av 9. juni 2023 nr. 30 om grunnskolen og den videregåande opplæring (Opplæringslova) § 4-5. § 1 Virkeområde Forskriften gjelder for kommunale skolefritidsordninger i Rauma kommune",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "5ebb193011ae:bhg-plass",
@@ -2515,13 +2515,13 @@
    "kommunenummer": "1557",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om skolefritidsordning i Gjemnes kommune - (hjemmesida).PDF",
    "kilde_url": "https://www.gjemnes.kommune.no/_f/p1/i46077670-8b89-4c65-9344-648263578fc9/forskrift-om-skolefritidsordning-i-gjemnes-kommune-hjemmesida.PDF",
    "dato": "2024-04-24",
    "hjemmel": "hjemmel i lov av 9. juni 2023 nr. 30 om grunnskolen og den videregående opplæring (opplæringslova) § 4-5 andre ledd",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "a21a2efb2775:skole-permisjon",
@@ -3005,6 +3005,19 @@
    "merknad": "Mulig lokal regel (vedtekt, gebyr/betaling). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:eskatt-klage."
   },
   {
+   "id": "5d6af218cf55:skole-sfo",
+   "kommunenummer": "1577",
+   "organisasjonsnummer": null,
+   "master": "skole-sfo",
+   "type": "egenbetaling",
+   "tittel": "VEDTEKTER FOR DEI KOMMUNALE SKULEFRITIDSORDNINGANE I",
+   "kilde_url": "https://www.volda.kommune.no/styringsdokument/barnehage-og-skule-planar-og-retningsliner/vedtekter-for-volda-kulturskule/",
+   "dato": "2025-11-27",
+   "hjemmel": "hjemmel i opplæringslova § 4-5. § 1. FORMÅL Kommunen skal ha eit tilbod om skulefritidsordning (SFO) før og etter skuletid for 1.-4. årstrinn, og for elevar med særlege behov på 1.-7. årstrinn, jf. opplæringslova § 4-5. SFO skal legge ti…",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "376717fa708c:brann-feiing",
    "kommunenummer": "1577",
    "organisasjonsnummer": null,
@@ -3018,30 +3031,69 @@
    "merknad": "Mulig lokal regel (forskrift, feiing/brann). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:brann-feiing."
   },
   {
+   "id": "cfdbb9fc5a3a:skole-sfo",
+   "kommunenummer": "1577",
+   "organisasjonsnummer": null,
+   "master": "skole-sfo",
+   "type": "egenbetaling",
+   "tittel": "VEDTEKTER FOR DEI KOMMUNALE SKULEFRITIDSORDNINGANE I",
+   "kilde_url": "https://www.volda.kommune.no/tenester/oppvekst/kulturskulen/vedtekter/",
+   "dato": "2025-11-27",
+   "hjemmel": "hjemmel i opplæringslova § 4-5. § 1. FORMÅL Kommunen skal ha eit tilbod om skulefritidsordning (SFO) før og etter skuletid for 1.-4. årstrinn, og for elevar med særlege behov på 1.-7. årstrinn, jf. opplæringslova § 4-5. SFO skal legge ti…",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
+   "id": "003253c55f3a:skole-sfo",
+   "kommunenummer": "1577",
+   "organisasjonsnummer": null,
+   "master": "skole-sfo",
+   "type": "egenbetaling",
+   "tittel": "VEDTEKTER FOR DEI KOMMUNALE SKULEFRITIDSORDNINGANE I",
+   "kilde_url": "https://www.volda.kommune.no/tenester/oppvekst/grunnskule/sfo-skulefritidsordning/vedtekter-for-sfo-gjeldande-fra-01-08-2026/",
+   "dato": "2025-11-27",
+   "hjemmel": "hjemmel i opplæringslova § 4-5. § 1. FORMÅL Kommunen skal ha eit tilbod om skulefritidsordning (SFO) før og etter skuletid for 1.-4. årstrinn, og for elevar med særlege behov på 1.-7. årstrinn, jf. opplæringslova § 4-5. SFO skal legge ti…",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "51fecd667a4e:skole-sfo",
    "kommunenummer": "1577",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "egne_vilkar",
+   "type": "egenbetaling",
    "tittel": "Vedtekter for SFO gjeldande frå 01.08.2026",
    "kilde_url": "https://www.volda.kommune.no/_f/p39/i537322fc-6548-4980-8c8c-f19d33f65abd/vedtekne-vedtekter-sfo-2025.pdf",
    "dato": "2026-08-01",
    "hjemmel": "hjemmel i opplæringslova § 4-5. § 1. FORMÅL Kommunen skal ha eit tilbod om skulefritidsordning (SFO) før og etter skuletid for 1.-4. årstrinn, og for elevar med særlege behov på 1.-7. årstrinn, jf. opplæringslova § 4-5. SFO skal legge ti…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "e2b2724e6c65:skole-sfo",
    "kommunenummer": "1577",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "egne_vilkar",
+   "type": "egenbetaling",
    "tittel": "Vedtekter for SFO i Volda kommune (skulefritidsordningane)",
    "kilde_url": "https://www.volda.kommune.no/_f/p39/idbe326c1-2591-4c07-820e-20df6ce0b6de/vedtekne-vedtekter-sfo-2025.pdf",
    "dato": "2025-11-27",
    "hjemmel": "hjemmel i opplæringslova § 4-5. § 1. FORMÅL Kommunen skal ha eit tilbod om skulefritidsordning (SFO) før og etter skuletid for 1.-4. årstrinn, og for elevar med særlege behov på 1.-7. årstrinn, jf. opplæringslova § 4-5. SFO skal legge ti…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
+   "id": "67941be8872a:skole-sfo",
+   "kommunenummer": "1577",
+   "organisasjonsnummer": null,
+   "master": "skole-sfo",
+   "type": "egenbetaling",
+   "tittel": "Vedtekter for Volda kulturskule",
+   "kilde_url": "https://www.volda.kommune.no/_f/p39/i2fd20bd3-31f7-4f3c-ac2c-e79a40172f75/vedtekne-vedtekter-sfo-2025-1.pdf",
+   "dato": "2025-11-27",
+   "hjemmel": "hjemmel i opplæringslova § 4-5. § 1. FORMÅL Kommunen skal ha eit tilbod om skulefritidsordning (SFO) før og etter skuletid for 1.-4. årstrinn, og for elevar med særlege behov på 1.-7. årstrinn, jf. opplæringslova § 4-5. SFO skal legge ti…",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "4905bb58e421:bhg-plass",
@@ -3126,13 +3178,13 @@
    "kommunenummer": "1578",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om skulefritidsordning (SFO) i Fjord kommune",
    "kilde_url": "https://www.fjord.kommune.no/_f/p51/if3caefa9-e6ce-4f50-92d8-0c8af182e336/forskrift-om-skulefritidsordning-i-fjord-kommune.pdf",
    "dato": "2023-06-09",
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskuleopplæring og den vidaregåande opplæringa (Opplæringslova) § 4-5. § 1. Formål Kommunen skal ha eit tilbod om skulefritidsordning før og etter skuletid for 1.-4. årstrinn, og for barn med særs…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "f337e6b88075:skole-bortvising",
@@ -3170,6 +3222,19 @@
    "kilde_url": "https://www.fjord.kommune.no/_f/p51/i9c2a7a9c-b143-4db8-9dc7-574a67360b04/forskrift-om-hovudmal-i-grunnskulen-i-fjord-kommune.pdf",
    "dato": "2023-06-09",
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskuleopplæring og den vidaregåande opplæringa (Opplæringslova) § 15-2. § 1. Formål og verkeområde Forskrifta angir kva for skriftspråk som er hovudmål i grunnskulane i Fjord kommune",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
+   "id": "c4924a0269b3:skole-sfo",
+   "kommunenummer": "1578",
+   "organisasjonsnummer": null,
+   "master": "skole-sfo",
+   "type": "egenbetaling",
+   "tittel": "Forskrift om skulefritidsordning",
+   "kilde_url": "https://www.fjord.kommune.no/_f/p51/ie16d2e26-ed5a-4a6e-bdc3-da8f8a1e54f2/forskrift-om-skulefritidsordning-i-fjord-kommune.pdf",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskuleopplæring og den vidaregåande opplæringa (Opplæringslova) § 4-5. § 1. Formål Kommunen skal ha eit tilbod om skulefritidsordning før og etter skuletid for 1.-4. årstrinn, og for barn med særs…",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
@@ -3301,7 +3366,7 @@
    "dato": "2020-10-15",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-bal."
+   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "0d8300f70d2b:vilt-fellingstillatelse",
@@ -5310,13 +5375,13 @@
    "kommunenummer": "1866",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om skolefritidsordningen i Hadsel kommune",
    "kilde_url": "https://www.hadsel.kommune.no/wp-content/uploads/2026/03/Forskrift-om-skolefritidsordningen-i-Hadsel-kommune.pdf",
    "dato": "2026-02-19",
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskolen og den vidaregåande opplæringa (opplæringslova) § 4-5 Korttittel Forskrift om skolefritidsordningen i Hadsel kommune § 1 Formål og virkeområde Forskriften bygger på bestemmelse i Opplæring…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "1ae3bbd806d1:havn-tiltak",
@@ -7295,6 +7360,19 @@
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
+   "id": "b99871d5d85d:skole-sfo",
+   "kommunenummer": "3214",
+   "organisasjonsnummer": null,
+   "master": "skole-sfo",
+   "type": "egenbetaling",
+   "tittel": "Forskrift om skoleregler i Frognskolen fra 2024 (.pdf)",
+   "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/732c5148-32ff-40fa-ac48-befeec4e3f12.pdf",
+   "dato": "2024-12-07",
+   "hjemmel": "hjemmel i LOV-2023-06-09-30 om grunnskolen og den vidaregåande opplæringa (opplæringslova) § 4-5. Kapitel 1. Generelt § 1-1 Opplæringsloven § 10-7. Skolereglar Kommunen og fylkeskommunen gir forskrift om organisering av skoledemokratiet …",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "1eb492e786c4:skole-permisjon",
    "kommunenummer": "3214",
    "organisasjonsnummer": null,
@@ -7312,13 +7390,13 @@
    "kommunenummer": "3214",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "egne_vilkar",
+   "type": "egenbetaling",
    "tittel": "Vedtekter for Frogn SFO fra 2024 (.pdf)",
    "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/7f120eb4-fef2-485c-b613-b5a6ebbf8461.pdf",
    "dato": "2024-12-07",
    "hjemmel": "hjemmel i LOV-2023-06-09-30 om grunnskolen og den vidaregåande opplæringa (opplæringslova) § 4-5. Innholdsfortegnelse § 1 Formål ............................................................................................................…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "dcacb8856d98:va-tilknytning",
@@ -8079,13 +8157,13 @@
    "kommunenummer": "3226",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om kommunal skolefritidsordning i Aurskog-Høland kommune - forslag",
    "kilde_url": "https://www.aurskog-holand.kommune.no/globalassets/bilder-og-dokumenter/barn-skole-familie/skole/dokumenter-ekstern-vurdering/forskrift-om-kommunal-skolefritidsordning-i-aurskog-holand-kommune---forslag.pdf",
    "dato": null,
    "hjemmel": "hjemmel i Opplæringsloven (2023- 06-09-30), § 4-5. § 1 Eierforhold Skolefritidsordningen (SFO) eies av kommunen og drives i samsvar med lov og de til enhver tid fastsatte forskrifter og retningslinjer, kommunale vedtak og planer for sekt…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "48d3a4b2b9d4:alk-skjenk",
@@ -8595,45 +8673,6 @@
    "merknad": "Mulig lokal regel (gebyrregulativ, gebyr/betaling). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
-   "id": "f95466c05aa7:va-tilknytning",
-   "kommunenummer": "3232",
-   "organisasjonsnummer": null,
-   "master": "va-tilknytning",
-   "type": "egenbetaling",
-   "tittel": "Kommunale gebyrer, priser og egenbetalinger",
-   "kilde_url": "https://www.nittedal.kommune.no/artikkel/kommunale-gebyrer",
-   "dato": null,
-   "hjemmel": "helse- og omsorgstjenesteloven § 11-2 [utledet]",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (gebyrregulativ, helse og omsorg (tildeling, egenbetaling)). Gyldighet ikke kontrollert. Koblet med regelen tittel:samlegebyr."
-  },
-  {
-   "id": "f95466c05aa7:renovasjon",
-   "kommunenummer": "3232",
-   "organisasjonsnummer": null,
-   "master": "renovasjon",
-   "type": "egenbetaling",
-   "tittel": "Kommunale gebyrer, priser og egenbetalinger",
-   "kilde_url": "https://www.nittedal.kommune.no/artikkel/kommunale-gebyrer",
-   "dato": null,
-   "hjemmel": "helse- og omsorgstjenesteloven § 11-2 [utledet]",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (gebyrregulativ, helse og omsorg (tildeling, egenbetaling)). Gyldighet ikke kontrollert. Koblet med regelen tittel:samlegebyr."
-  },
-  {
-   "id": "f95466c05aa7:brann-feiing",
-   "kommunenummer": "3232",
-   "organisasjonsnummer": null,
-   "master": "brann-feiing",
-   "type": "egenbetaling",
-   "tittel": "Kommunale gebyrer, priser og egenbetalinger",
-   "kilde_url": "https://www.nittedal.kommune.no/artikkel/kommunale-gebyrer",
-   "dato": null,
-   "hjemmel": "helse- og omsorgstjenesteloven § 11-2 [utledet]",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (gebyrregulativ, helse og omsorg (tildeling, egenbetaling)). Gyldighet ikke kontrollert. Koblet med regelen tittel:samlegebyr."
-  },
-  {
    "id": "c5a00b379cde:renovasjon",
    "kommunenummer": "3232",
    "organisasjonsnummer": null,
@@ -9021,7 +9060,7 @@
    "dato": "2026-12-17",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-bal."
+   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "1c62b52fec23:va-tilknytning",
@@ -9119,13 +9158,13 @@
    "kommunenummer": "3303",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om skolefritidsordningen for skolene i Kongsberg kommune",
    "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/5315ba1f-28e7-49cd-b814-fa55436825fd.pdf",
    "dato": "2012-03-24",
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa, opplæringslova § 4-5 femte ledd",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "4ea6dd45cc02:skole-permisjon",
@@ -9223,13 +9262,13 @@
    "kommunenummer": "3303",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om skolefritidsordningen for skolene i Kongsberg kommune",
    "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/17c9b8f7-68e7-4f7c-aa6f-490dc062a1b2.pdf",
    "dato": "2012-03-24",
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa, opplæringslova § 4-5 femte ledd",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "30cc93439f11:bhg-plass",
@@ -10094,13 +10133,13 @@
    "kommunenummer": "3403",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "egne_vilkar",
+   "type": "egenbetaling",
    "tittel": "Skolefritidsordningen",
    "kilde_url": "https://www.hamar.kommune.no/skolefritidsordning/vedtekter-for-sfo/",
    "dato": null,
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 4-5 femte ledd",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "f5925119dc01:skole-permisjon",
@@ -10562,13 +10601,13 @@
    "kommunenummer": "3412",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om skolefritidsordningen (SFO)",
    "kilde_url": "https://www.loten.kommune.no/barnehage-og-skole/sfo-skolefritidsordning/forskrifter-for-sfo/",
    "dato": "2025-02-12",
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 4-5 femte ledd",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "98657b45bc58:pbl-tillatelse",
@@ -12460,13 +12499,13 @@
    "kommunenummer": "3447",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om SFO",
    "kilde_url": "https://www.sondre-land.kommune.no/globalassets/02-dokumenter/barnehage-og-skole/forskrifter-skole-og-sfo-2024/forskrift-for-sfo-i-sondre-land.pdf?q=forskrift+for+skolefritidsordningen+i+S%c3%b8ndre",
    "dato": "2026-03-23",
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 4-5. Revidert i kommunestyret: 23.03.2026 § 1 Formål Kommunen skal ha tilbud om skolefritidsordning før og etter skoletid for ele…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "b2a84ee5a890:skole-permisjon",
@@ -12519,45 +12558,6 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, vann). Gyldighet ikke kontrollert. Koblet med regelen tittel:motorferdsel."
-  },
-  {
-   "id": "fe5d3dc2c8d6:va-tilknytning",
-   "kommunenummer": "3447",
-   "organisasjonsnummer": null,
-   "master": "va-tilknytning",
-   "type": "egenbetaling",
-   "tittel": "Kommunale gebyrer og egenbetalinger",
-   "kilde_url": "https://www.sondre-land.kommune.no/publisert-innhold/felles-informasjon/kommunale-satser-og-egenbetalinger/",
-   "dato": null,
-   "hjemmel": "helse- og omsorgstjenesteloven § 11-2 [utledet]",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (gebyrregulativ, helse og omsorg (tildeling, egenbetaling)). Gyldighet ikke kontrollert. Koblet med regelen tittel:samlegebyr."
-  },
-  {
-   "id": "fe5d3dc2c8d6:renovasjon",
-   "kommunenummer": "3447",
-   "organisasjonsnummer": null,
-   "master": "renovasjon",
-   "type": "egenbetaling",
-   "tittel": "Kommunale gebyrer og egenbetalinger",
-   "kilde_url": "https://www.sondre-land.kommune.no/publisert-innhold/felles-informasjon/kommunale-satser-og-egenbetalinger/",
-   "dato": null,
-   "hjemmel": "helse- og omsorgstjenesteloven § 11-2 [utledet]",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (gebyrregulativ, helse og omsorg (tildeling, egenbetaling)). Gyldighet ikke kontrollert. Koblet med regelen tittel:samlegebyr."
-  },
-  {
-   "id": "fe5d3dc2c8d6:brann-feiing",
-   "kommunenummer": "3447",
-   "organisasjonsnummer": null,
-   "master": "brann-feiing",
-   "type": "egenbetaling",
-   "tittel": "Kommunale gebyrer og egenbetalinger",
-   "kilde_url": "https://www.sondre-land.kommune.no/publisert-innhold/felles-informasjon/kommunale-satser-og-egenbetalinger/",
-   "dato": null,
-   "hjemmel": "helse- og omsorgstjenesteloven § 11-2 [utledet]",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (gebyrregulativ, helse og omsorg (tildeling, egenbetaling)). Gyldighet ikke kontrollert. Koblet med regelen tittel:samlegebyr."
   },
   {
    "id": "a891b3d0c8ec:alk-skjenk",
@@ -13500,13 +13500,13 @@
    "kommunenummer": "3909",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om skolefritidsordningen",
    "kilde_url": "https://www.larvik.kommune.no/skole-og-utdanning/grunnskole-og-sfo/skolefritidsordningen-sfo/forskrift-om-skolefritidsordningen/",
    "dato": "2024-11-13",
    "hjemmel": "Fastsatt av kommunestyret i Larvik kommunestyre den 13.11.2024 med hjemmel lov 9. juni 2023 nr. 30 om grunnskolen og den vidaregåande opplæringa, opplæringslova § 4-5.",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "f6ee73e76c5d:avl-utslipp",
@@ -13558,7 +13558,7 @@
    "dato": "2018-06-20",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-bal."
+   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "c1a5d0868592:oljetank",
@@ -14261,6 +14261,19 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (gebyrregulativ, gebyr/betaling). Gyldighet ikke kontrollert. Koblet med regelen tittel:samlegebyr."
+  },
+  {
+   "id": "01b30eb2d558:skole-sfo",
+   "kommunenummer": "4024",
+   "organisasjonsnummer": null,
+   "master": "skole-sfo",
+   "type": "egenbetaling",
+   "tittel": "Forskrift om skulefritidsordning i Hjartdal kommune",
+   "kilde_url": "https://www.hjartdal.kommune.no/artikkel/forskrift-om-skulefritidsordning-i-hjartdal-kommune-",
+   "dato": null,
+   "hjemmel": "hjemmel i opplæringslova § 4-5 og dessutan dei til alle gjeldande forskrifter",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "485592859aa2:lb-nmsk",
@@ -15580,13 +15593,13 @@
    "kommunenummer": "4212",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Lokal forskrift Skolefritidsordning (SFO) for elever i grunnskolen Vegårshei kommune.",
    "kilde_url": "https://www.vegarshei.kommune.no/_f/p1/i7447f031-78ee-4ed4-9a97-16e7dac7a481/lokale-forskrifter-om-skolefritidsordning-for-elever-i-grunnskolen.pdf",
    "dato": null,
    "hjemmel": "hjemmel i lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) §4-5. §1 Formål Kommunen skal ha et tilbud om skolefritidsordning før og etter skoletid for 1. – 4. trinn, og for barn med særlige behov på 5. – 7. trinn",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "f6dcc2ac5067:matr-deling",
@@ -15970,13 +15983,13 @@
    "kommunenummer": "4214",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift om SFO",
    "kilde_url": "https://www.froland.kommune.no/_f/p1/iae105370-e5f0-4e27-9604-cc4ca49d5c75/010825-lokal-forskrift-om-skolefritidsordning-sfo.pdf",
    "dato": null,
    "hjemmel": "hjemmel i opplæringslova § 4-5 femte ledd",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "e05b794b691a:bhg-plass",
@@ -18358,6 +18371,19 @@
    "merknad": "Mulig lokal regel (gebyrregulativ, gebyr/betaling). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
+   "id": "cb1841928886:brann-feiing",
+   "kommunenummer": "4634",
+   "organisasjonsnummer": null,
+   "master": "brann-feiing",
+   "type": "lokal_forskrift",
+   "tittel": "Godkjent lokal forskrift om feiing og tilsyn i Masfjorden kommune",
+   "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/1b855f35-f250-41b6-8b36-e640a83d89bb.pdf",
+   "dato": "2024-09-19",
+   "hjemmel": "hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven), og forskrift 17. desember 2015 om brannforebygging",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, feiing/brann). Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-feiing."
+  },
+  {
    "id": "e1b50aa97626:avl-slam",
    "kommunenummer": "4635",
    "organisasjonsnummer": null,
@@ -18655,6 +18681,19 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (retningslinje, politivedtekt/ordensforskrift). Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-skjenk."
+  },
+  {
+   "id": "e98ad3e20ff1:skole-sfo",
+   "kommunenummer": "4643",
+   "organisasjonsnummer": null,
+   "master": "skole-sfo",
+   "type": "egenbetaling",
+   "tittel": "Forskrift for skulefritidsordninga i Årdal kommune",
+   "kilde_url": "https://www.ardal.kommune.no/tenester/barnehage-og-skule/sfo-skulefritidsordning/vedtekter/",
+   "dato": null,
+   "hjemmel": "hjemmel i Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 4-5. FØREMÅL, DRIFT OG FORVALTNING A",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "97cce86fdacd:renovasjon",
@@ -19467,13 +19506,13 @@
    "kommunenummer": "5028",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "egne_vilkar",
+   "type": "egenbetaling",
    "tittel": "Vedtekter om skolefritidsordning (SFO), gjeldende pdf, 170 kB, åpnes i nytt vindu.",
    "kilde_url": "https://www.melhus.kommune.no/download/18.66bed07819afcffbc2ea31/1765280205117/Vedtekter+SFO+gjeldende.pdf",
    "dato": "2023-06-09",
    "hjemmel": "hjemmel i lov 9.juni 2023 nr. 30 om grunnskolen og den videregående opplæringa (opplæringsloven) § 4-5 §1 Hjemmel Skolefritidsordningene (SFO) drives i samsvar med Opplæringslovens § 4-5 med eventuelle forskrifter og retningslinjer fasts…",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "5d19f8d64b7a:skole-permisjon",
@@ -21228,7 +21267,7 @@
    "dato": null,
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-bal."
+   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "71fdfbb008f3:vilt-fellingstillatelse",
@@ -21800,7 +21839,7 @@
    "dato": "2006-03-16",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-bal."
+   "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "98e6165d97ff:avl-slam",
@@ -22067,13 +22106,13 @@
    "kommunenummer": "5530",
    "organisasjonsnummer": null,
    "master": "skole-sfo",
-   "type": "lokal_forskrift",
+   "type": "egenbetaling",
    "tittel": "Forskrift skolefritidsordning - Senja kommune",
    "kilde_url": "https://www.senja.kommune.no/_f/p1/icfc5d4ab-5037-447c-b400-7190f179addb/forskrift-skolefritidsordning-senja-kommune.pdf",
    "dato": "2023-06-09",
    "hjemmel": "hjemmel i opplæringsloven § 4-5. SFO er administrativt underlagt virksomheten/den skolen SFO er knyttet til",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "118d60e92486:pbl-privat-plan",

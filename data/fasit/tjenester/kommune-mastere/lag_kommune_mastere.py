@@ -485,6 +485,9 @@ def main():
             "vakter": r.get("vakter", []),
             "rettet_i_juristrunden": mid in rm and not rm[mid].get("fjern"),
             "rettet_etter_maling": bool(r.get("rettet_etter_maling") or k.get("rettet_etter_maling")),
+            # [Ny, hjemmelsrunden 2026-12-27] Hjemmelen, hjemmelen for lokal forskrift eller lokal pris er rettet i hjemmelsrunden
+            # (hjemmelsrunde/beslutninger.json). Den nye målingen (presisjon/maling-hjemmel.json) er gjort etter rettingen.
+            "rettet_i_hjemmelsrunden": bool(r.get("rettet_i_hjemmelsrunden")),
             "maling": malestatus(mid, maling),
             "klynger": [x["klynge"] for x in k.get("skjemaklynger", [])] + flytt_klynger.get(mid, []),
             "ytre_lister": k.get("ytre_lister", []),
@@ -626,6 +629,7 @@ def main():
         "nye_fra_juristrunden": sum(1 for m in mastere if m["kilde_i_forarbeidet"] == "juristrunden"),
         "rettet_i_juristrunden": sum(1 for m in mastere if m["rettet_i_juristrunden"]),
         "rettet_etter_maling": sum(1 for m in mastere if m["rettet_etter_maling"]),
+        "rettet_i_hjemmelsrunden": sum(1 for m in mastere if m["rettet_i_hjemmelsrunden"]),
         "lovpalagte_per_myndighetskilde": dict(collections.Counter(m["myndighetskilde"] for m in lovp)),
         "lovpalagte_med_lokal_pris": sum(1 for m in lovp if m["lokal_pris"]),
         "lovpalagte_styres_av_lokal_plan": sum(1 for m in lovp if m["lokal_variasjon"]["styres_av_lokal_plan"]),

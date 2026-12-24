@@ -39,7 +39,9 @@ def paragrafer(del_):
     tekst = re.sub(r"\([^)]*\)", "", del_)
     tekst = re.split(r"\bjf\.", tekst)[0]
     # Paragrafnummer: 10, 14 a, 2-1, 2-1a, 15A-4, 7-2 a. Område bare med tankestrek (–), aldri bindestrek, som står i selve nummeret.
-    nummer_rx = r"(\d+[A-Z]?(?:-\d+)?(?:\s?[a-z](?![a-zæøå]))?)"
+    # [ENDRET, mastere-hjemmel-runden 2026-12-27] Stor bokstav også etter kapittelnummeret (§ 2-10A i forskrift om håndtering av
+    # eksplosjonsfarlig stoff), slik korpuset skriver eId-en.
+    nummer_rx = r"(\d+[A-Z]?(?:-\d+[A-Z]?)?(?:\s?[a-z](?![a-zæøå]))?)"
     ordenstall = "|".join(ORDENSTALL)
     for m in re.finditer(r"§§?\s*" + nummer_rx + r"(?:\s*–\s*§?\s*" + nummer_rx + r")?(\s+(?:" + ordenstall + r")\s+ledd)?", tekst):
         fra = _normaliser_paragraf(m.group(1))
@@ -49,7 +51,7 @@ def paragrafer(del_):
             ledd = ORDENSTALL[m.group(3).split()[0]]
         nummer = _utvid(fra, til) if til else [fra]
         for n in nummer:
-            if not re.fullmatch(r"\d+[A-Za-z]?(-\d+[a-z]?)?", n):
+            if not re.fullmatch(r"\d+[A-Za-z]?(-\d+[A-Za-z]?)?", n):
                 continue
             eid = f"§{n}" + (f"/ledd-{ledd}" if ledd and len(nummer) == 1 else "")
             ut.append((eid, m.group(0).strip()))
