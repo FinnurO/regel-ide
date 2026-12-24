@@ -1,0 +1,18 @@
+{
+ "replikker": [
+  {
+   "id": "bhg-disp-pedagognorm",
+   "felt": "hjemmel_lokal_forskrift",
+   "svar": "presiserer",
+   "begrunnelse": "Jeg godtar at nivået og vakten blir stående, fordi juristrunden har avgjort det bindende, og at hjemmelen ikke lenger kobles til §25/ledd-3. Korpuset kan ikke bekrefte inkurien. bhl § 25 tredje ledd lyder i dag «Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd ...», uten [hakeparentes]. Lov 2025 nr. 100 og lov 2026 nr. 59 finnes ikke i korpuset. Kommunen har forskriftskompetanse bare i § 20 første ledd, § 20 a og § 26 andre ledd. Hjemmelteksten bør derfor si rett ut at ingen hjemmel er i kraft, slik at ingen leser hullet som en gyldig hjemmel. Bare det er presiseringen.",
+   "endelig_forslag": "barnehageloven, leddet om kommunens forskrift om pedagogisk bemanning (overskrevet ved en inkurie ved lov 19. juni 2026 nr. 59, jf. vakten; ingen hjemmel i kraft per 2026-12-24)"
+  },
+  {
+   "id": "bolig-tilskudd",
+   "felt": "hjemmel",
+   "svar": "godtar",
+   "begrunnelse": "Jeg er enig: distriktsforskriften (forskrift-2025-04-29-709 § 1 og § 2, bare Finnmark-kommuner med bygdevekstavtale, med formål arbeidskraft) passer ikke med formålet. Den var bare et alternativ hvis masteren ble avgrenset. Boligsosialloven er gjennomgått (§ 1–§ 12). Ingen bestemmelse gir kommunen plikt eller kompetanse til å gi etablerings- eller tilpasningstilskudd. Det nærmeste er § 6 tredje ledd andre punktum: kommunen kan gi «hjelp til å søke støtte-, låne- og tilskuddsordninger», altså bistand til å søke, ikke å tildele. Kommunens egen adgang til å gi tilskudd følger bare av det alminnelige selvstyret (kommuneloven § 2-1 andre ledd: «kan ta avgjørelser på eget initiativ og ansvar»), og det er ikke hjemmel for en lovpålagt tjeneste. At ordningen bygger på Husbankens retningslinjer og statsbudsjettet, kan jeg ikke kontrollere i korpuset. Søk i hele korpuset fant ingen gjeldende forskrift om dette.",
+   "endelig_forslag": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus) — uløst; uklarhet: masteren mangler lovhjemmel i korpuset (boligsosialloven § 6 tredje ledd gir bare bistand til å søke), og kan være en tilleggstype eller en statlig ordning"
+  }
+ ]
+}

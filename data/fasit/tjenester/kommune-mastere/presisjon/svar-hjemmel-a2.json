@@ -1,0 +1,365 @@
+{
+ "agent": "A2",
+ "vurderinger": [
+  {
+   "id": "forurenset-grunn",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om kommunens myndighet etter forurensningsloven § 1 gjør kommunen til forurensningsmyndighet etter forurensningsforskriften «Kapittel 2 om opprydding i forurenset grunn ved bygge- og gravearbeider». Kap. 2 uten paragraf er ikke feil når kompetansebestemmelsen står med paragraf (forurensningsforskriften selv er ikke i korpuset)."
+  },
+  {
+   "id": "bhg-skyss",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl § 36 gir rett til gratis skyss, reisefølge, tilsyn og innlosjering (første og andre ledd), og tredje ledd: «Kommunen skal fatte vedtak om og oppfylle retten». Plikten går over alle ledd, så paragraf uten ledd holder."
+  },
+  {
+   "id": "havn-tiltak",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Havne- og farvannsloven § 14 første ledd krever tillatelse, andre ledd: «Kommunen er tillatelsesmyndighet for tiltak ... i kommunens sjøområde». Kompetansen følger av første og andre ledd sammen; i kraft."
+  },
+  {
+   "id": "ho-bpa",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-8: «Kommunen skal ha tilbud om personlig assistanse ... organisert som brukerstyrt personlig assistanse»; pbrl § 2-1d gir retten. Begge i kraft."
+  },
+  {
+   "id": "brann-feiing",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om brannforebygging § 17: «Kommunen skal sørge for at røykkanaler ... blir feiet ved behov» og tilsyn; § 6 første ledd om melding til kommunen om nytt ildsted (registrering). Brann- og eksplosjonsvernloven § 28 andre ledd om gebyr for feiing og tilsyn er relevant for tjenesten."
+  },
+  {
+   "id": "matr-eiendomsinfo",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Matrikkellova § 29 første ledd: «Alle har rett til innsyn i matrikkelen»; § 30 om utlevering; § 32 andre ledd: ingen betaling for innsyn ved personlig frammøte; matrikkelforskriften § 11 om innsyn etter § 29. Alt i kraft."
+  },
+  {
+   "id": "matr-retting",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Matrikkellova § 26 tredje og fjerde ledd gir kommunen kompetanse og plikt til å rette («Organet skal rette opplysningane når ein part set fram krav»), femte ledd om underretting. Plikten går over flere ledd, så paragrafen holder."
+  },
+  {
+   "id": "skole-innforing",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringslova § 3-7: «Kommunen kan gi elevar som har budd kort tid i Noreg ... opplæringa i særskilde grupper», med krav om samtykke og vedtak for opp til ett år. Hele paragrafen gjelder tjenesten."
+  },
+  {
+   "id": "pbl-medvirkning",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl § 5-1: «Enhver som fremmer planforslag, skal legge til rette for medvirkning»; § 5-2 om høring og offentlig ettersyn. Begge i kraft og bærer tjenesten."
+  },
+  {
+   "id": "avl-oljeholdig",
+   "svar": "usikker",
+   "punkt": "",
+   "begrunnelse": "Forskrift om kommunens myndighet § 1 gjør kommunen til myndighet etter forurensningsforskriften «Kapittel 15 om krav til utslipp av oljeholdig avløpsvann» og «Kapittel 15A om påslipp». Men den paragrafbestemte henvisningen til § 15A-4 kan ikke kontrolleres fordi forurensningsforskriften ikke er i korpuset."
+  },
+  {
+   "id": "gravferd-uenighet",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Gravplassloven § 9 tredje ledd: «Ved uenighet om hvem som skal sørge for gravferden, treffes nødvendig avgjørelse av kommunen». Fjerde ledd (kommunen avgjør ansvaret for graven ved krav) henger nært sammen med samme avgjørelse og er ikke uten sammenheng."
+  },
+  {
+   "id": "serv-bevilling",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Serveringsloven § 3: «må ha serveringsbevilling gitt av kommunen» og «Bevilling skal gis dersom kravene i §§ 4 til 6 ... er oppfylt»; § 8 om søknaden er relevant saksbehandlingsregel."
+  },
+  {
+   "id": "avl-utslipp",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forurensningsloven § 11: «Forurensningsmyndigheten kan etter søknad gi tillatelse»; forskrift om kommunens myndighet § 1 (kap. 12 om sanitært avløpsvann) og § 5 («§ 11: gi tillatelser») legger myndigheten til kommunen. Kap. 12 uten paragraf er ikke feil."
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-2 første ledd nr. 7: kommunen skal tilby «Dagaktivitetstilbud til hjemmeboende personer med demens». Presis henvisning, i kraft."
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl § 19a: «Kommunen skal gi grunntilskudd til private barnehager», § 19b pensjonstilskudd, § 19c eiendomstilskudd. Finansieringsforskriften § 1 (satser og vedtak) er i kraft fra 1.8.2026; forskrift om tildeling av tilskudd (2015) er fortsatt i kraft, men oppheves 31.12.2026 etter finansieringsforskriften § 25."
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringsforskrifta § 9-34: rett til «særskild tilrettelegging av eksamen» (første ledd), og «Kommunen eller fylkeskommunen avgjer kva slags tilretteleggingstiltak» (tredje ledd). Plikten går over flere ledd."
+  },
+  {
+   "id": "skole-skolestart",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringslova § 2-4 første ledd (utsatt: «byrje på skolen det året barnet fyller sju år») og andre ledd (tidlig: «det året barnet fyller fem år»). Begge ledd gjelder tjenesten."
+  },
+  {
+   "id": "pbl-refusjon",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl § 18-9 andre ledd: «Kommunen skal foreta en foreløpig fastsettelse ... Deretter treffes refusjonsvedtaket»; § 18-8 om godkjenning av planer og foreløpig beregning er del av samme refusjonsprosess."
+  },
+  {
+   "id": "skole-permisjon",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringslova § 2-2 fjerde ledd: «Kommunen kan gi ein elev permisjon frå skolen dersom eleven får ei opplæring som samla sett er forsvarleg». Riktig ledd."
+  },
+  {
+   "id": "ho-fastlege",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-2 første ledd nr. 4: «Utredning, diagnostisering og behandling, herunder fastlegeordning». Fastlegeforskriften (2025, fra 1.1.2026) uten paragraf er ikke feil når den bærende bestemmelsen står med paragraf."
+  },
+  {
+   "id": "lb-driveplikt",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Jordlova § 8a: «Departementet kan etter søknad gi fritak frå driveplikta». Myndigheten er lagt til kommunen ved forskrift om overføring av myndighet (2003) § 1: «Kommunen avgjør saker i henhold til jordlova §§ ... 8a». Den materielle hjemmelen er riktig og i kraft; delegeringsforskriften kunne vært nevnt."
+  },
+  {
+   "id": "int-norsk",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Integreringsloven § 26 (rett og plikt til opplæring) og § 30 første ledd: «Kommunen skal treffe vedtak om og sørge for opplæring i norsk og samfunnskunnskap». Kommunens plikt går over flere ledd i § 30 (første, tredje, femte)."
+  },
+  {
+   "id": "skole-kvensk",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringslova § 3-3: «Elevar med kvensk/norskfinsk bakgrunn som går på grunnskolar i Troms og Finnmark, har rett til opplæring i kvensk eller finsk». Ett ledd, i kraft."
+  },
+  {
+   "id": "brann-fyrverkeri-handel",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om håndtering av eksplosjonsfarlig stoff (2002) § 9-2 andre ledd: «Tillatelse til handel med pyroteknisk vare gis av kommunen»; § 7-1 andre ledd: «Kommunen gir tillatelse til oppbevaring av pyroteknisk vare i mengder opp til og med 500 kg». Forskriften gjelder fortsatt for pyrotekniske varer."
+  },
+  {
+   "id": "mhv-frisor",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om hygienekrav for frisør- mv. § 5 tredje ledd (frisør/hudpleie «meldes til kommunen») og fjerde ledd (tatovering «godkjent av kommunen»). Plikten går over flere ledd; i kraft."
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-1 (ansvaret omfatter personer med «psykisk sykdom ... rusmiddelproblem»), § 3-2 første ledd (tjenestene) og § 3-2 andre ledd (kommunen skal ha knyttet til seg «psykolog»). Alt relevant og i kraft."
+  },
+  {
+   "id": "ho-korttid",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-2 første ledd nr. 6 bokstav c: «plass i institusjon, herunder sykehjem». Egenandelsforskriften § 1 (egenandel for opphold i institusjon, definerer korttidsopphold) er relevant forskriftsbestemmelse."
+  },
+  {
+   "id": "alk-skjenk",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Alkoholloven § 1-7: «Bevilling for salg og skjenking gis av kommunen»; § 4-2 andre ledd: «Bevillingen kan være alminnelig». Begge i kraft og relevante."
+  },
+  {
+   "id": "skole-fravaer",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringsforskrifta § 9-44 tredje ledd: eleven kan kreve at «opp til ti fråværsdagar ... ikkje blir førte på vitnemålet» ved legeattest eller permisjon. Riktig ledd."
+  },
+  {
+   "id": "lb-nmsk",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "NMSK-forskriften § 3 første ledd: «Vedtak om tildeling av tilskudd etter denne forskrift fattes av kommunen»; § 1 formål og §§ 4–8 tilskuddsformene. I kraft."
+  },
+  {
+   "id": "pbl-ulovlighet",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl § 32-1 første ledd: «Kommunen skal forfølge overtredelser av bestemmelser gitt i eller i medhold av denne loven»; andre ledd om å avstå ved mindre betydning. Bærer plikten til oppfølging (selve pålegg og tvangsmulkt har egne hjemler i kap. 32, men kriteriet er oppfylt ved pliktbestemmelsen)."
+  },
+  {
+   "id": "valg",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Valgloven (2023, i kraft 1.5.2024) § 2-6 manntallsføring, § 2-8 «kan kreve at feilen skal rettes» (til valgstyret), § 7-1 og § 7-2 forhåndsstemming («Valgstyret bestemmer selv hvor velgerne kan forhåndsstemme»), § 9-3 stemmegivning på valgtinget. Alle relevante."
+  },
+  {
+   "id": "skole-assistanse",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringslova § 11-4: «Elevar har rett til den personlege assistansen dei treng for å kunne delta i opplæringa». Ett ledd, i kraft."
+  },
+  {
+   "id": "pbl-uten-ansvarsrett",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl § 20-4: «Følgende tiltak er unntatt fra reglene i § 20-3», bl.a. «mindre tiltak på bebygd eiendom» og «andre mindre tiltak som etter kommunens skjønn kan forestås av tiltakshaver». Riktig paragraf, i kraft."
+  },
+  {
+   "id": "bhg-miljo",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl § 41 (nulltoleranse), § 42 aktivitetsplikt: barnehagen «skal ... sørge for at barnet får et trygt og godt barnehagemiljø», § 43 skjerpet aktivitetsplikt. Plikten ligger på barnehagen (kommunen som eier av kommunale barnehager) og går over alle tre paragrafene."
+  },
+  {
+   "id": "film-konsesjon",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Film- og videogramlova § 2: «Framsyning av film eller videogram i næring må ikkje skje utan løyve frå kommunestyret». Hele paragrafen gjelder løyveordningen."
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "pbl § 19-1 (grunngitt søknad, nabovarsel) og § 19-2: «Kommunen kan gi varig eller midlertidig dispensasjon» med vilkårene i andre ledd. I kraft."
+  },
+  {
+   "id": "park-forflytningshemmede",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om parkeringstillatelse for forflytningshemmede § 3: «Bostedskommunen gir etter søknad parkeringstillatelse for forflytningshemmede»; § 5 om tillatelse til institusjonsbil gitt av kommunen er en del av samme ordning."
+  },
+  {
+   "id": "lb-drenering",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om tilskudd til drenering § 3 vilkår, § 4 beregning, § 12: «Vedtak om tilskudd fattes av kommunen». I kraft."
+  },
+  {
+   "id": "veg-byggegrense",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Veglova § 30 første ledd: byggverk kan ikke plasseres innenfor byggegrensene «Utan særskilt løyve frå vegstyremakta»; andre ledd utvider til andre innretninger. Kompetansen går over første og andre ledd; kommunen er vegstyremakt for kommunal veg."
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 7-2 a første ledd: kommunen «skal ... oppnevne en barnekoordinator dersom foreldrene ... ønsker dette»; andre og tredje ledd om oppgaver og varighet. Hele paragrafen gjelder tjenesten."
+  },
+  {
+   "id": "ho-omsorgsstonad",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-6 første ledd nr. 3: kommunen skal tilby pårørendestøtte i form av «omsorgsstønad»; pbrl § 2-8 gir rett til å kreve vedtak om tiltak ved «særlig tyngende omsorgsarbeid». Begge i kraft."
+  },
+  {
+   "id": "bolig-tilskudd",
+   "svar": "usikker",
+   "punkt": "",
+   "begrunnelse": "Hjemmelen er Husbankens retningslinjer, som ikke er i korpuset. Korpuset har ingen forskrift om tilskudd til etablering og tilpasning (søk gir ingen treff), og boligsosialloven § 6 gir bare plikt til individuelt tilpasset bistand, ikke tilskuddskompetanse. Bærende kilde kan ikke kontrolleres."
+  },
+  {
+   "id": "matr-arealoverforing",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Matrikkellova § 15: «Areal kan overførast mellom tilgrensande matrikkeleiningar» (første ledd) og hvem som kan kreve det (andre ledd). Hele paragrafen gjelder arealoverføring."
+  },
+  {
+   "id": "skole-fysisk-tilrettelegging",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringslova § 11-5 første ledd: rett til «tekniske hjelpemidla og den fysiske tilrettelegginga»; andre ledd: blinde og sterkt svaksynte har «rett til nødvendig opplæring i mobilitet». Begge ledd dekker tjenesten."
+  },
+  {
+   "id": "skole-sprak",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringslova § 3-6: «Elevar med anna morsmål enn norsk og samisk har rett til særskild språkopplæring til dei kan norsk godt nok»; kommunens vurdering og vedtak i andre og tredje ledd."
+  },
+  {
+   "id": "ho-innsatte",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-9: «I de kommunene hvor det ligger fengsler i kriminalomsorgen skal kommunen ha tilbud om helse- og omsorgstjenester for de innsatte». Riktig hjemmel; merk at plikten bare gjelder fengselskommuner."
+  },
+  {
+   "id": "matr-klarlegging",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Matrikkellova § 17 første ledd: «Matrikkelføring av klarlegging av eksisterande grenser ... kan krevjast av» eier/fester eller det offentlige; andre ledd er forskriftsheimel for samme tema."
+  },
+  {
+   "id": "int-fritak",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Integreringsloven § 29 første ledd (fritak ved dokumenterte kunnskaper) og andre ledd («særlige helsemessige eller andre tungtveiende årsaker»). Begge ledd gjelder tjenesten."
+  },
+  {
+   "id": "ho-koordinator",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 7-2 første ledd: «For pasienter og brukere med behov for langvarige og koordinerte tjenester ... skal kommunen tilby koordinator». Andre ledd er forskriftsheimel for samme ordning."
+  },
+  {
+   "id": "bhg-tilsyn",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl § 10 første ledd: kommunen skal «påse at barnehagene drives i samsvar med bestemmelsene i denne loven»; § 53: «Kommunen fører tilsyn med at barnehagene drives i samsvar med denne loven» og kan gi pålegg (andre ledd). Hele § 53 gjelder tilsynet."
+  },
+  {
+   "id": "ho-ohd",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-5 tredje ledd: «Kommunen skal sørge for tilbud om døgnopphold for helse- og omsorgstjenester til pasienter og brukere med behov for øyeblikkelig hjelp». Forskrift om kommunenes plikt til å sørge for øyeblikkelig hjelp døgntilbud er i kraft; uten paragraf er ikke feil."
+  },
+  {
+   "id": "mhv-badeanlegg",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift for badeanlegg, bassengbad og badstu § 6: «Før badeanlegg tas i bruk ... skal eieren av anlegget legge frem for kommunen melding». Bærer meldingsordningen; i kraft."
+  },
+  {
+   "id": "ho-skolehelse",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-2 første ledd nr. 1: «Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste» (bokstav a og b). Forskrift om helsestasjons- og skolehelsetjenesten (2018) er i kraft."
+  },
+  {
+   "id": "ho-hjemmesykepleie",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "hol § 3-2 første ledd nr. 6 bokstav a: «helsetjenester i hjemmet»; pbrl § 2-1 andre ledd (slik paragrafen står i korpuset): «Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen». Begge i kraft."
+  },
+  {
+   "id": "brann-bal",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Forskrift om brannforebygging § 3 tredje ledd: forbud 15. april–15. september mot å gjøre opp ild i eller nær skog og utmark, men tillatt når «kommunen har gitt tillatelse». Riktig ledd."
+  },
+  {
+   "id": "lb-skogfond",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Skogfondsforskriften § 11 (formål midlene kan brukes til), § 12 (krav om utbetaling «skal sendast til kommunen»), § 17 («Kommunen skal ... kontrollere ... før det blir gjort utbetaling»); skogbrukslova § 14 er lovgrunnlaget for skogfondsordningen."
+  },
+  {
+   "id": "skole-punktskrift",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Opplæringslova § 3-5: «Elevar som er blinde eller sterkt svaksynte, har rett til nødvendig opplæring i punktskrift»; § 28-1 første ledd: kommunen har ansvaret for at reglene som legger plikter på kommunen og skolen «blir oppfylte»."
+  },
+  {
+   "id": "bhg-plass",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "bhl § 10 andre ledd: «Kommunen har plikt til å tilby plass i barnehage»; § 16 rett til plass fra august eller innen fødselsmåneden; § 17 samordnet opptak. Forskrift om saksbehandlingsregler ved opptak i barnehage er i kraft."
+  },
+  {
+   "id": "brann-bekymring",
+   "svar": "riktig",
+   "punkt": "",
+   "begrunnelse": "Brann- og eksplosjonsvernloven § 32: «Kommunen skal føre tilsyn»; § 37: tilsynsmyndigheten «gir de pålegg ... som er nødvendige»; § 13 fjerde ledd: kommunen kan ved enkeltvedtak bestemme tilsyn med andre byggverk. Alt relevant og i kraft."
+  }
+ ]
+}

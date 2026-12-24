@@ -102,7 +102,7 @@
       <div class="section-head">
         <span class="kicker">Presisjonen</span>
         <h2>Hvor sikre er forslagene?</h2>
-        <p>To juristagenter (KI) har vurdert et fast utvalg hver for seg, uten å se hverandres svar. Et forslag teller som riktig bare når begge sier riktig; «usikker» teller som feil. Terskelen for «sikker» er presisjon minst 0,9 og nedre grense (Wilson, 95 %) minst 0,8. Ingen av målene holder terskelen, så alt står som usikkert, og koblingen av skjema til mastere er et forslag, ikke en kobling.</p>
+        <p>To juristagenter (KI) har vurdert et fast utvalg hver for seg, uten å se hverandres svar. Et forslag teller som riktig bare når begge sier riktig; «usikker» teller som feil. Terskelen for «sikker» er presisjon minst 0,9 og nedre grense (Wilson, 95 %) minst 0,8. Etter hjemmelsrunden holder hjemmelen terskelen, og den står som sikker per master (unntatt fire der hjemmelen ikke kan kontrolleres i korpuset). Det gjør også de lokale forskriftene med lokal Lovdata-id fra kommunens egen lenke som er koblet til en master. Variasjonsnivå, formål og resultat og koblingen av skjema holder ikke terskelen; de står som usikre, og skjemakoblingen er et forslag, ikke en kobling.</p>
       </div>
       <div class="table-scroll">
         <table class="ds-table data-table" id="maling-tabell">
@@ -288,9 +288,10 @@
     var h = Object.keys(DIM).map(function (d) {
       var s = m.maling && m.maling[d];
       var kontrollert = s && s.kontrollert ? (s.i_utvalget ? ', i utvalget' : ', kontrollert') : '';
-      return pill('warning', DIM[d] + ': usikker', 'Under terskelen for hele lista' + kontrollert);
+      if (s && s.status === 'sikker') return pill('success', DIM[d] + ': sikker', 'Over terskelen for hele lista' + kontrollert);
+      return pill('warning', DIM[d] + ': usikker', (s && s.grunn) || ('Under terskelen for hele lista' + kontrollert));
     }).join(' ');
-    if (m.rettet) h += '<span class="meta">Rettet etter juristrunden eller målingen</span>';
+    if (m.rettet) h += '<span class="meta">Rettet etter juristrunden, målingen eller hjemmelsrunden</span>';
     (m.vakter || []).forEach(function (v) { h += '<span class="meta">Vedtatt endring (' + S.esc(v.dato) + '): ' + S.esc(v.tekst) + '</span>'; });
     return h;
   }
@@ -320,7 +321,8 @@
   }
   function regelHtml(r) {
     return '<li><a href="' + S.esc(r.kilde_url) + '" target="_blank" rel="noopener">' + S.esc(r.tittel) + '</a> ' +
-      pill('stiplet', 'Mulig lokal regel', 'Maskinelt foreslått fra kommunens egne nettsider. Gyldigheten er ikke kontrollert.') +
+      (r.sikker ? pill('success', 'Lokal forskrift, sikker', 'Lokal Lovdata-id fra kommunens egen lenke og koblingen til masteren er målt over terskelen. Hjemmelen og gyldigheten er ikke kontrollert.')
+        : pill('stiplet', 'Mulig lokal regel', 'Maskinelt foreslått fra kommunens egne nettsider. Gyldigheten er ikke kontrollert.')) +
       '<span class="meta">' + S.esc(r.kildetype) + ' · ' + S.esc(r.tjenesteomrade) + (r.dato ? ' · ' + S.esc(r.dato) : '') +
       (r.hjemmel ? ' · ' + S.esc(r.hjemmel) : '') + ' · gyldighet ikke kontrollert</span></li>';
   }
@@ -372,7 +374,7 @@
     var mm = d.maling.mastere, sk = d.maling.skjema;
     document.getElementById('terskel').textContent = 'Målt av to juristagenter (KI), ikke av jurister. Terskelen for «sikker» er 0,9 med nedre grense 0,8. ' +
       'Hjemmel ' + maling(mm.hjemmel) + ', variasjonsnivå ' + maling(mm.niva) + ', formål og resultat ' + maling(mm.formal_resultat) +
-      ', skjemakobling ' + maling(sk) + '. Alt er derfor usikkert.';
+      ', skjemakobling ' + maling(sk) + '. Bare hjemmelen holder terskelen.';
 
     var t = d.teller, lov = d.mastere.filter(function (m) { return m.pliktart !== 'kompetanse'; }).length;
     var komp = d.mastere.length - lov, ute = d.ikke_mastere.length;
@@ -388,6 +390,7 @@
       return '<tr><td>' + S.esc(y.kilde) + '</td><td>' + S.esc(y.tall) + '</td><td>' + S.esc(y.teller) + '</td><td>' + S.esc(y.forhold) + '</td></tr>';
     }).join('');
 
+    var lm = d.lokale_regler.maling;
     var M = [['Hjemmel (masterne)', mm.hjemmel], ['Variasjonsnivå', mm.niva], ['Formål og resultat', mm.formal_resultat], ['Skjema til master', sk]];
     document.querySelector('#maling-tabell tbody').innerHTML = M.map(function (r) {
       return '<tr><td>' + r[0] + '</td><td>' + maling(r[1]) + '</td><td>' + r[1].riktige + ' av ' + r[1].n + '</td><td>' +
@@ -395,7 +398,12 @@
     }).join('') + '<tr><td>Mulige lokale regler (kontroll ved skrapingen)</td><td>' +
       (d.lokale_regler.kontroll ? tall(d.lokale_regler.kontroll.reell_lokal_regel[0] / d.lokale_regler.kontroll.reell_lokal_regel[1]) : '—') +
       '<span class="meta">Ikke en uavhengig måling; koblingen til master er ikke målt</span></td><td>' +
-      (d.lokale_regler.kontroll ? d.lokale_regler.kontroll.reell_lokal_regel.join(' av ') : '') + '</td><td>' + pill('stiplet', 'Mulig lokal regel') + '</td></tr>';
+      (d.lokale_regler.kontroll ? d.lokale_regler.kontroll.reell_lokal_regel.join(' av ') : '') + '</td><td>' + pill('stiplet', 'Mulig lokal regel') + '</td></tr>' +
+      (lm ? [['Lokale forskrifter med Lovdata-id: reell lokal forskrift', lm.a_reell], ['Lokale forskrifter med Lovdata-id: koblingen til master', lm.b_kobling],
+             ['Lokale forskrifter med Lovdata-id: hjemmelen i biblioteket', lm.c_hjemmel.maling]].map(function (r) {
+        return '<tr><td>' + r[0] + '<span class="meta">Én juristagent per post, mot kommunens egen side, ' + lm.n + ' av ' + lm.populasjon + ' poster</span></td><td>' +
+          maling(r[1]) + '</td><td>' + r[1].riktige + ' av ' + r[1].n + '</td><td>' + pill(r[1].over_terskel ? 'success' : 'warning', r[1].over_terskel ? 'Sikker' : 'Usikker') + '</td></tr>';
+      }).join('') : '');
 
     var omr = {}; d.mastere.forEach(function (m) { omr[m.omrade] = 1; });
     document.getElementById('f-omrade').innerHTML += Object.keys(omr).sort().map(function (o) { return '<option>' + S.esc(o) + '</option>'; }).join('');

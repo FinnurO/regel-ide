@@ -100,6 +100,18 @@ SOK = {
     "domstolloven": ("kortnavn", "Domstolloven%"),
     "politiloven": ("kortnavn", "Politiloven%"),
     "hundeloven": ("kortnavn", "Hundeloven%"),
+    # [Ny, mastere-hjemmel-runden 2026-12-27] Forskrifter juristene i rettingsrunden pekte på (ELI lest i korpuset med mjr-korpus.py).
+    "akuttmedisinforskriften": ("eli", "https://lovdata.no/eli/forskrift/2015/03/20/231/nor"),
+    "forskrift om nasjonalt vaksinasjonsprogram": ("eli", "https://lovdata.no/eli/forskrift/2009/10/02/1229/nor"),
+    "avfallsforskriften": ("eli", "https://lovdata.no/eli/forskrift/2004/06/01/930/nor"),
+    "forskrift om håndtering av eksplosjonsfarlig stoff": ("eli", "https://lovdata.no/eli/forskrift/2002/06/26/922/nor"),
+    "forskrift om konsesjonsfrihet": ("eli", "https://lovdata.no/eli/forskrift/2003/12/08/1434/nor"),
+    "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket": ("eli", "https://lovdata.no/eli/forskrift/2004/02/04/447/nor"),
+    "forskrift om skogfond o.a.": ("eli", "https://lovdata.no/eli/forskrift/2006/07/03/881/nor"),
+    "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket": ("eli", "https://lovdata.no/eli/forskrift/2014/12/19/1817/nor"),
+    "forskrift om tilskot til avløysing ved sjukdom og fødsel mv.": ("eli", "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor"),
+    "forskrift om kommunale og fylkeskommunale viltfond": ("eli", "https://lovdata.no/eli/forskrift/2011/05/15/537/nor"),
+    "ledningsforskriften": ("eli", "https://lovdata.no/eli/forskrift/2013/10/08/1212/nor"),
 }
 
 

@@ -1,0 +1,110 @@
+{
+ "beskrivelse": "Ny, uavhengig måling av hjemmelen etter hjemmelsrunden 2026-12-27. To nye juristagenter som ikke så rettingsrunden, rettelser.json eller tidligere målinger; de fikk bare navn, formål, resultat og hjemmel, og korpuset. Riktig = begge sier riktig; usikker teller som feil.",
+ "dato": "2026-12-27",
+ "fro": 20261227,
+ "populasjon": 177,
+ "begge": {
+  "riktige": 58,
+  "n": 60,
+  "presisjon": 0.967,
+  "wilson95": [
+   0.886,
+   0.991
+  ],
+  "over_terskel": true
+ },
+ "a1": {
+  "riktige": 59,
+  "n": 60,
+  "presisjon": 0.983,
+  "wilson95": [
+   0.911,
+   0.997
+  ],
+  "over_terskel": true
+ },
+ "a2": {
+  "riktige": 58,
+  "n": 60,
+  "presisjon": 0.967,
+  "wilson95": [
+   0.886,
+   0.991
+  ],
+  "over_terskel": true
+ },
+ "begge_riktig": [
+  "alk-skjenk",
+  "avl-utslipp",
+  "bhg-miljo",
+  "bhg-plass",
+  "bhg-skyss",
+  "bhg-tilskudd-private",
+  "bhg-tilsyn",
+  "brann-bal",
+  "brann-bekymring",
+  "brann-feiing",
+  "brann-fyrverkeri-handel",
+  "film-konsesjon",
+  "forurenset-grunn",
+  "gravferd-uenighet",
+  "havn-tiltak",
+  "ho-barnekoordinator",
+  "ho-bpa",
+  "ho-dagaktivitet-demens",
+  "ho-fastlege",
+  "ho-hjemmesykepleie",
+  "ho-innsatte",
+  "ho-koordinator",
+  "ho-korttid",
+  "ho-ohd",
+  "ho-omsorgsstonad",
+  "ho-psykisk-rus",
+  "ho-skolehelse",
+  "int-fritak",
+  "int-norsk",
+  "lb-drenering",
+  "lb-driveplikt",
+  "lb-nmsk",
+  "lb-skogfond",
+  "matr-arealoverforing",
+  "matr-eiendomsinfo",
+  "matr-klarlegging",
+  "matr-retting",
+  "mhv-badeanlegg",
+  "mhv-frisor",
+  "park-forflytningshemmede",
+  "pbl-dispensasjon",
+  "pbl-medvirkning",
+  "pbl-refusjon",
+  "pbl-ulovlighet",
+  "pbl-uten-ansvarsrett",
+  "serv-bevilling",
+  "skole-assistanse",
+  "skole-eksamen-tilrettelegging",
+  "skole-fravaer",
+  "skole-fysisk-tilrettelegging",
+  "skole-innforing",
+  "skole-kvensk",
+  "skole-permisjon",
+  "skole-punktskrift",
+  "skole-skolestart",
+  "skole-sprak",
+  "valg",
+  "veg-byggegrense"
+ ],
+ "ikke_riktig": {
+  "bolig-tilskudd": {
+   "a1": "usikker",
+   "a2": "usikker",
+   "a1_begrunnelse": "Hjemmelen oppgir bare Husbankens retningslinjer (Â«ikke forskrift, utenfor korpusÂ»). Ingen lov- eller forskriftsbestemmelse er oppgitt, og den bÃ¦rende kilden kan ikke kontrolleres i korpuset.",
+   "a2_begrunnelse": "Hjemmelen er Husbankens retningslinjer, som ikke er i korpuset. Korpuset har ingen forskrift om tilskudd til etablering og tilpasning (søk gir ingen treff), og boligsosialloven § 6 gir bare plikt til individuelt tilpasset bistand, ikke tilskuddskompetanse. Bærende kilde kan ikke kontrolleres."
+  },
+  "avl-oljeholdig": {
+   "a1": "riktig",
+   "a2": "usikker",
+   "a1_begrunnelse": "Forskrift om kommunens myndighet Â§ 1 gjÃ¸r kommunen til forurensningsmyndighet for forurensningsforskriften Â«Kapittel 15 om krav til utslipp av oljeholdig avlÃ¸psvannÂ» og Â«Kapittel 15A om pÃ¥slippÂ»; Â§ 15A-4 er Â«om pÃ¥slippÂ» (jf. samme forskrift Â§ 7). Forurensningsforskriften selv finnes ikke i korpuset, sÃ¥ Â§ 15A-4s ordlyd er bare indirekte bekreftet.",
+   "a2_begrunnelse": "Forskrift om kommunens myndighet § 1 gjør kommunen til myndighet etter forurensningsforskriften «Kapittel 15 om krav til utslipp av oljeholdig avløpsvann» og «Kapittel 15A om påslipp». Men den paragrafbestemte henvisningen til § 15A-4 kan ikke kontrolleres fordi forurensningsforskriften ikke er i korpuset."
+  }
+ }
+}

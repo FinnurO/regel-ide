@@ -1,0 +1,670 @@
+{
+ "gruppe": 5,
+ "vurderinger": [
+  {
+   "id": "alk-salg",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Alkoholloven § 1-7 første ledd: «Bevilling for salg og skjenking gis av kommunen» (øvrige ledd er saksbehandling for samme bevilling). § 3-1 første og andre ledd krever kommunal bevilling for salg (gruppe 1, og Vinmonopolets kommunale bevilling for gruppe 2 og 3); paragrafen gjelder i sin helhet retten til salg, så ledd er ikke nødvendig. § 3-1b er utvidelsen av salgsbevillingen (gårdssalg). Alle i kraft (status Gjeldende, ingen hakeparentes). Tolkningen peker riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 3-7 andre ledd: «Kommunestyret kan generelt for kommunen eller for det enkelte salgssted innskrenke eller utvide tiden for salg». Riktig ledd, i kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Bevillingsgebyret (§ 7-1) har satser fastsatt av departementet i forskrift; kommunen fastsetter bare gebyret i den enkelte sak. Ingen lokal pris."
+   },
+   "annet": ""
+  },
+  {
+   "id": "alk-skjenk",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 1-7 første ledd gir kommunen kompetansen («gis av kommunen»); § 4-2 er omfanget av skjenkebevillingen, andre ledd «Bevillingen kan være alminnelig eller bare gjelde skjenking til deltakere i sluttet selskap». Hele § 4-2 gjelder skjenkebevillingen, så ledd trengs ikke. I kraft. Bevillingsplikten står i § 1-4a, men det er ikke nødvendig å ta den med."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4-4 andre ledd: «Kommunestyret kan generelt for kommunen eller for det enkelte skjenkested innskrenke eller utvide tiden for skjenking». I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Bevillingsgebyr etter § 7-1 med statlige satser (andre ledd: «Departementet gir forskrifter om gebyrsatser»). Ingen lokal pris."
+   },
+   "annet": ""
+  },
+  {
+   "id": "alk-enkelt",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 1-6 andre ledd: kommunal skjenkebevilling «kan dessuten gis for en bestemt del av året, og for en enkelt bestemt anledning». Det er riktig ledd for bevilling for én anledning, i kraft. Kompetansen til kommunen står i § 1-7 første ledd, som det kan vises til i tillegg, men det mangler ikke noe vesentlig."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Skjenketider fastsatt generelt for kommunen etter § 4-4 andre ledd gjelder også for bevilling for en enkelt anledning. Riktig ledd, i kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "§ 7-1 andre ledd: departementet kan bestemme en særskilt gebyrsats for enkelt anledning, altså en statlig sats."
+   },
+   "annet": "Kan gjerne vise til alkoholloven § 1-7 første ledd i tillegg (kommunen som bevillingsmyndighet)."
+  },
+  {
+   "id": "alk-ambulerende",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4-5 (ett ledd): «Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested, og kan tillate at ... blir utøvd på et sted ... som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap». Passer med resultatet (godkjenning for en enkelt anledning). I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 4-4 andre ledd (skjenketider generelt for kommunen) gjelder også ambulerende skjenking. I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "§ 7-1 andre ledd: særskilt sats for ambulerende bevilling fastsettes av departementet."
+   },
+   "annet": ""
+  },
+  {
+   "id": "alk-kunnskapsprove",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "alkoholloven § 1-7c tredje ledd; alkoholforskriften § 5-2 første og fjerde ledd",
+    "begrunnelse": "Presisjon: alkoholforskriften § 5-2 har ledd med ulikt innhold. Første ledd sier «Kommunen er ansvarlig for å avholde kunnskapsprøver for styrere og stedfortredere ...», fjerde ledd at kommunen kan avholde prøver for andre kandidater, mens andre og tredje ledd legger ansvaret til statsforvalteren og Helsedirektoratet. Alkoholloven § 1-7c handler om styrer og stedfortreder generelt (godkjenning, ansettelse, vandel). Kunnskapskravet står i tredje ledd: «ha dokumentert kunnskap om alkoholloven». Begge skal derfor ha ledd. Bestemmelsene er riktige og i kraft (forskriften er Gjeldende, konsolidert 2026-01-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt. Riktig."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Alkoholforskriften § 5-6: «betales et forskuddsgebyr på kr 400». Det er en statlig fast sats, ikke en lokal pris."
+   },
+   "annet": "Alkoholforskriften § 5-3 (prøve innen 2 måneder) og § 5-5 (bevis) hører til samme tjeneste og kan tas med, men de er ikke nødvendige."
+  },
+  {
+   "id": "serv-etablererprove",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Serveringsloven § 5 første ledd: «Serveringsstedets daglige leder må ha gjennomført en etablererprøve». Forskrift om etablererprøve for daglig leder av serveringssted (forskrift-2000-01-18-46) § 3 første ledd: «Kommunen er ansvarlig for å avholde og rette etablererprøven». Hele § 3 gjelder kommunen som prøvemyndighet. Begge er i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "forskrift om etablererprøve for daglig leder av serveringssted § 7 (https://lovdata.no/eli/forskrift/2000/01/18/46/nor), jf. serveringsloven § 5 andre ledd",
+    "begrunnelse": "Feltet er tomt, men forskriften § 7 sier: «kan kommunen kreve et forskuddsgebyr på inntil kr 400,-». Kommunen velger både om den tar gebyr og hvor stort det er, opp til taket. Det er en lokal pris (forskrift/regulativ)."
+   },
+   "annet": ""
+  },
+  {
+   "id": "serv-bevilling",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Serveringsloven § 3 første ledd: «må ha serveringsbevilling gitt av kommunen», og andre ledd: «Bevilling skal gis dersom kravene i §§ 4 til 6 ... er oppfylt». Hele paragrafen gjelder bevillingen. § 8 er søknadskravene for samme sak. I kraft (konsolidert 2023-10-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 15 første ledd: «Kommunen kan i forskrift fastsette åpningstider for de serveringsstedene som ligger i kommunen». Hele § 15 gjelder åpningstider etter lokal forskrift, så paragrafen er godt nok; første ledd er det presise hjemmelsleddet. I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Serveringsloven har ingen hjemmel for gebyr for bevillingen (et søk på «gebyr» i loven gir bare treff i § 5 andre ledd om etablererprøven)."
+   },
+   "annet": ""
+  },
+  {
+   "id": "film-konsesjon",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Lov om film og videogram § 2 første ledd: «Framsyning av film eller videogram i næring må ikkje skje utan løyve frå kommunestyret»; andre til fjerde ledd gjelder samme løyve. Loven er Gjeldende og § 2 er ikke opphevet (§§ 4–12 er oppheva)."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 2 fjerde ledd: «Kommunane kan fastsetje vilkår for løyve til framsyning av film og videogram». Generelle vilkår er forskrift i materiell forstand; i samsvar med den bindende avgjørelsen (filmkonsesjon kan ha lokal forskrift). I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Loven har ingen gebyrhjemmel for kommunen (§ 3 er en avgift til staten)."
+   },
+   "annet": ""
+  },
+  {
+   "id": "pbl-tillatelse",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 20-1 (tiltakene), § 20-2 første ledd («kan ikke utføres uten at søknad ... og den deretter har gitt tillatelse»), § 20-3 (tiltak med ansvarsrett), § 21-2 (søknaden, femte ledd deling i ramme- og igangsettingstillatelse), § 21-4 første ledd (kommunen «skal ... gi tillatelse dersom tiltaket ikke er i strid med ...») og § 21-7 (fristene). Alt er i kraft (pbl konsolidert 2026-07-01, ingen hakeparentes). «byggesaksforskriften» uten paragraf (SAK10, forskrift-2010-03-26-488, Gjeldende) er en relevant forskriftshenvisning og ikke vesentlig uløst."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn (plan), og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 33-1 første ledd bokstav a: «Kommunestyret selv kan gi forskrift om gebyr ... for behandling av søknader om tillatelse». I kraft."
+   },
+   "annet": ""
+  },
+  {
+   "id": "pbl-uten-ansvarsrett",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 20-4 første ledd: «Følgende tiltak er unntatt fra reglene i § 20-3» (bokstav a–e), det vil si søknadspliktige tiltak som tiltakshaver kan stå for selv. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 33-1 første ledd bokstav a (gebyr for behandling av søknader om tillatelse). I kraft."
+   },
+   "annet": ""
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 19-1 («Dispensasjon krever grunngitt søknad», varsling) og § 19-2 første ledd («Kommunen kan gi varig eller midlertidig dispensasjon»), andre ledd (vilkårene). Begge paragrafene gjelder i sin helhet dispensasjonssaken. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 33-1 første ledd bokstav a (behandling av søknader). I kraft."
+   },
+   "annet": ""
+  },
+  {
+   "id": "pbl-forhandskonferanse",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 21-1 første ledd: «Forhåndskonferanse kan kreves av tiltakshaver eller plan- og bygningsmyndighetene». Byggesaksforskriften § 6-1 (forskrift-2010-03-26-488, Gjeldende) gjelder gjennomføringen og referatet (sjette ledd: «Kommunen har ansvar for å føre referat»). Begge i kraft, og tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 33-1 første ledd bokstav a: «annet arbeid som det etter denne loven eller forskrift påhviler kommunen å utføre». I kraft."
+   },
+   "annet": ""
+  },
+  {
+   "id": "pbl-ulovlighet",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 32-1 første ledd: «Kommunen skal forfølge overtredelser av bestemmelser gitt i eller i medhold av denne loven»; andre ledd er unntaket for forhold av mindre betydning. Paragrafen bærer plikten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Nivået følger den bindende avgjørelsen. Pbl § 33-1 første ledd gir kommunestyret kompetanse til å gi forskrift om gebyr for «annet arbeid som det etter denne loven ... påhviler kommunen å utføre» (bokstav a) og for sakkyndig bistand under tilsyn (bokstav e). Bestemmelsen gir altså kompetanse til en lokal forskrift om denne tjenesten, men bare om gebyr. I kraft. Hele § 33-1 gjelder gebyr, så ledd er ikke nødvendig; det presise er første ledd bokstav a."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 33-1 første ledd bokstav a og e. I kraft."
+   },
+   "annet": "Resultatet (pålegg, tvangsmulkt, annen reaksjon) hviler på pbl § 32-2, § 32-3, § 32-5 og § 32-8. Det kan legges til for fullstendighetens skyld, men det er ikke en feil i hjemmelen. Merknaden om at den lokale forskriften er gebyrforskriften (pris) stemmer: § 33-1 gir ikke kompetanse til lokal forskrift om selve oppfølgingen."
+  },
+  {
+   "id": "pbl-privat-plan",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 12-8 første ledd: planspørsmålet «skal først legges fram for planmyndigheten i møte ... Det skal skrives referat», og andre ledd om å stoppe et planinitiativ. § 12-11 første ledd: kommunen skal «senest innen tolv uker ... avgjøre om forslaget skal fremmes». Begge er i kraft. Den uløste forskriften finnes og er i kraft: Forskrift om behandling av private forslag til detaljregulering etter plan- og bygningsloven (https://lovdata.no/eli/forskrift/2017/12/08/1950/nor, Gjeldende fra 2018-01-01; § 1 krav til planinitiativet). Det er en riktig henvisning uten paragraf, ikke en feil."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 33-1 første ledd bokstav c: gebyr for «behandling av private planforslag etter § 12-11 frem til kommunen har avgjort om forslaget skal fremmes». I kraft."
+   },
+   "annet": "Den uløste forskriftsteksten kan kobles til forskrift-2017-12-08-1950."
+  },
+  {
+   "id": "pbl-medvirkning",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 5-1 (medvirkning; kommunen skal påse den, og andre ledd gir den et særlig ansvar for barn og unge) og § 5-2 (høring og offentlig ettersyn; «minst ett eksemplar av forslaget være lett tilgjengelig for alle»). Begge paragrafene gjelder i sin helhet tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen pris for innbyggerne."
+   },
+   "annet": ""
+  },
+  {
+   "id": "seksjonering",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Eierseksjonsloven § 7 («En søker har krav på tillatelse til å seksjonere ... dersom»), § 11 (søknaden), § 12 (kommunens behandling), § 13 (vedtaket; andre ledd matrikkelføring) og § 20 (reseksjonering ved deling og sammenslåing). Alle er i kraft og bærer tjenesten. Reseksjonering i andre tilfeller (§ 21) kan legges til, men det er ikke nødvendig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Eierseksjonsloven § 15 første ledd: «Kommunen kan fastsette et seksjoneringsgebyr ... kan ikke være høyere enn de nødvendige kostnadene». I kraft. Matrikkelforskriften § 16 tredje ledd utelukker matrikkelgebyr for eierseksjoner, unntatt oppmåling av uteareal, og det stemmer med dette."
+   },
+   "annet": ""
+  },
+  {
+   "id": "matr-deling",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 9 (hvem som kan kreve matrikulering av ny grunneiendom) og pbl § 20-1 første ledd bokstav m («opprettelse av ny grunneiendom ...»), som sammen med § 20-2 gir søknadsplikt og tillatelse. Begge er i kraft. Matrikkellova har status Gjeldende i korpuset (ikraft=ukjent, men ikrafttredelse 2010-01-01 og konsolidert 2025-07-01). Tolkningen har bevart leddet (§ 20-1/ledd-1), men ikke bokstav m, fordi den ikke går ned på bokstavnivå. Det er ikke en feil i hjemmelen."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkelforskriften § 18 tredje ledd: «Kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren». Deling krever oppmålingsforretning. Riktig ledd og i kraft, i samsvar med den bindende avgjørelsen."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 33-1 første ledd bokstav a (delingssøknaden) og matrikkellova § 32 første ledd: «Kommunen kan ta gebyr for oppmålingsforretning, matrikkelføring ... etter regulativ fastsett av kommunestyret sjølv». I kraft."
+   },
+   "annet": ""
+  },
+  {
+   "id": "matr-arealoverforing",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 15 første ledd: «Areal kan overførast mellom tilgrensande matrikkeleiningar ... må det vere gitt løyve som for oppretting av ny matrikkeleining». Andre ledd sier hvem som kan kreve det. Hele paragrafen gjelder tjenesten. I kraft (matrikkelforskriften § 33 utfyller)."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkelforskriften § 18 tredje ledd (vinterfrist i lokal forskrift). Arealoverføring krever oppmålingsforretning. Riktig ledd og i kraft, i samsvar med den bindende avgjørelsen."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 32 første ledd (gebyr for oppmålingsforretning og matrikkelføring etter regulativ). I kraft."
+   },
+   "annet": ""
+  },
+  {
+   "id": "matr-grensejustering",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 16: «Ei grense mellom matrikkeleiningar kan justerast ...», og femte ledd: «Grensejustering kan krevjast av dei som er nemnde i § 9». Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkelforskriften § 18 tredje ledd (vinterfrist). Grensejustering krever oppmålingsforretning. Riktig ledd og i kraft, i samsvar med den bindende avgjørelsen."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 32 første ledd. I kraft."
+   },
+   "annet": ""
+  },
+  {
+   "id": "matr-sammenslaing",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 18 (vilkår, og andre ledd: «Samanslåing kan krevjast av den som har grunnboksheimel») og matrikkelforskriften § 43 (sjette ledd: «Når kommunen finner at vilkårene ... er oppfylt, gir kommunen sin godkjenning»). Begge er i kraft, og tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn, og feltet er tomt. Sammenslåing krever ikke oppmålingsforretning, så vinterfristen i § 18 tredje ledd gjelder ikke."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "ingen lokal pris (matrikkelforskriften § 16 andre ledd bokstav a: gebyrfritt)",
+    "begrunnelse": "Matrikkelforskriften § 16 andre ledd: «Kommunen skal ikke kreve gebyr for a) sammenslåing av eksisterende matrikkelenheter». Matrikkellova § 32 gir derfor ikke hjemmel for lokal pris for denne tjenesten. Feltet bør stå tomt (lokal_pris_form null)."
+   },
+   "annet": "Lokalt skjønn «Gebyrregulativ (matrikkellova § 32)» er også feil av samme grunn. Kommunen kan bare kreve dekket tinglysingsgebyr (matrikkelforskriften § 16 første ledd andre punktum)."
+  },
+  {
+   "id": "matr-klarlegging",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 17 første ledd: «Matrikkelføring av klarlegging av eksisterande grenser ... utført som særskild forretning, kan krevjast av» eieren, fester eller det offentlige. Hele paragrafen gjelder tjenesten. I kraft (matrikkelforskriften § 36 utfyller)."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkelforskriften § 18 tredje ledd (vinterfrist i lokal forskrift). Klarlegging som særskild forretning krever oppmålingsforretning. Riktig ledd og i kraft, i samsvar med den bindende avgjørelsen."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 32 første ledd (gebyr for oppmålingsforretning og matrikkelføring). I kraft."
+   },
+   "annet": ""
+  },
+  {
+   "id": "matr-retting",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 26 (retting av opplysninger og sletting av matrikkelenhet). Fjerde ledd: «Organet skal rette opplysningane når ein part set fram krav om det og kan dokumentere at det er grunnlag». Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Matrikkelforskriften § 16 andre ledd bokstav d: ikke gebyr for føring i saker uten oppmålingsforretning (unntatt saker etter § 19). Riktig at feltet er tomt."
+   },
+   "annet": ""
+  },
+  {
+   "id": "matr-adresse",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Matrikkellova § 21 første ledd: «Kommunen fastset offisiell adresse». Andre ledd er forskriftshjemmelen for samme tjeneste, så hele paragrafen gjelder adresser. I kraft. Matrikkelforskriften § 50 (tildeling eller endring av adresse) utfyller, men er ikke nødvendig."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "matrikkellova § 21 andre ledd; matrikkelforskriften § 59",
+    "begrunnelse": "Matrikkellova § 21 andre ledd gir ikke kommunen kompetanse, men departementet: «Departementet kan gi forskrift om ... kommunen sitt høve til å fastsetje utfyllande lokale forskrifter». Kommunens kompetanse er gitt i matrikkelforskriften § 59: «Kommunen kan i forskrift fastsette utfyllende regler om adressetildeling og skilting ..., jf. matrikkellova § 21 andre ledd». I kraft."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "ingen lokal pris (matrikkelforskriften § 16 andre ledd bokstav c: gebyrfritt)",
+    "begrunnelse": "Matrikkelforskriften § 16 andre ledd: «Kommunen skal ikke kreve gebyr for ... c) fastsetting av adresse». Matrikkellova § 32 gir derfor ikke hjemmel for lokal pris her. Feltet bør stå tomt."
+   },
+   "annet": ""
+  },
+  {
+   "id": "matr-eiendomsinfo",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "matrikkellova § 29 første ledd, § 30, § 32 andre ledd; matrikkelforskriften § 11",
+    "begrunnelse": "Den bærende bestemmelsen for innsyn mangler. Matrikkellova § 29 første ledd: «Alle har rett til innsyn i matrikkelen. Sentral matrikkelstyresmakt og kommunane skal syte for at informasjon om matrikkelen er tilgjengeleg på førespurnad». § 30 gjelder utlevering av opplysninger (relevant for meglere og andre), og § 32 andre ledd sier at innsyn ved personlig oppmøte er gratis. Matrikkelforskriften § 11 er overskrevet «Innsyn i matrikkelen etter matrikkellova § 29»; sjette ledd sier «Krav om innsyn ... settes fram overfor kommunen», og sjuende ledd sier at innsynet er vederlagsfritt. «Kart- og planforskriften» kan ikke kobles til en paragraf. Den forskriften (https://lovdata.no/eli/forskrift/2025/01/20/52/nor, i kraft fra 2025-07-01) gjelder kart og det kommunale planregisteret, ikke innsyn i matrikkelen, så den er tatt ut av forslaget. Alt som er foreslått, er i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "matrikkellova § 32 andre ledd; matrikkelforskriften § 16 fjerde ledd",
+    "begrunnelse": "Feltet er tomt, men lokalt skjønn nevner gebyrregulativ, og pris er en egen fasett. Matrikkellova § 32 andre ledd: «Det kan krevjast betaling for utlevering av opplysningar frå matrikkelen» (men ikke for innsyn ved personlig oppmøte). Matrikkelforskriften § 16 fjerde ledd: «Kommunen kan ta særskilt gebyr per matrikkelbrev og utdrag av matrikkelen ... skal ikke overstige 175 kroner ...». Det er en lokal pris med statlig tak. Meglerpakken er kommersiell og ikke en del av hjemmelen."
+   },
+   "annet": ""
+  },
+  {
+   "id": "veg-avkjorsel",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Veglova § 40 andre ledd: avkjørsel «må ikkje byggast eller nyttast utan løyve frå vegstyremakta» der plan ikke regulerer den. Hele § 40 gjelder avkjørselsløyvet (plangrunnlaget, løyvet, plankrav og bortfall). I kraft (konsolidert 2025-01-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Veglova har ingen gebyrhjemmel for avkjørselsløyve (gebyrhjemmelen i § 32 andre ledd gjelder løyve etter § 32 og § 30)."
+   },
+   "annet": "At kommunen er vegstyremakt for kommunal veg, følger av veglova § 9 tredje ledd. Det kan gjerne tas med, siden § 40 bare sier «vegstyremakta»."
+  },
+  {
+   "id": "veg-graving",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "veglova § 32, § 57 andre ledd bokstav a",
+    "begrunnelse": "Presisjon: § 57 har ledd med ulikt innhold. Første ledd er forbudet mot å skade veg, tredje ledd gjelder søppel nær veg, og fjerde ledd beite. Bare andre ledd bokstav a gjelder graving: «På eigedomsområdet til offentlig veg er det forbode utan løyve frå vegstyremakta a) å grave, sprenge ...». § 32 (ledningsløyve: «må ikkje utan særskilt løyve frå vegstyremakta leggast over, under, langs ...») gjelder i sin helhet samme løyve og kan stå uten ledd. Begge er i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn (graveregler er ikke forskrift), og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "feil",
+    "forslag": "veglova § 32 andre ledd; forskrift om saksbehandling og ansvar ved legging og flytting av ledninger over, under og langs offentlig veg § 18 første ledd (https://lovdata.no/eli/forskrift/2013/10/08/1212/nor)",
+    "begrunnelse": "Feltet er tomt, men ledningsforskriften § 18 første ledd sier: «Vegmyndigheten kan i den enkelte sak kreve å få dekket kostnadene til saksbehandling av søknad om tillatelse og utført kontroll i anleggsperioden, i samsvar med selvkostprinsippet». Det er en lokal pris (selvkost, med nasjonal prisliste bare hvis departementet gir den etter tredje ledd). Hjemmelen er veglova § 32 andre ledd («forskrift om ... gebyr i samband med løyve»). I kraft."
+   },
+   "annet": "Graving i kommunal grunn utenfor veg er eierrådighet og ikke offentligrettslig myndighet. Bare graving i veg har hjemmel. Ledningsforskriften § 4 (søknad om tillatelse) kan også tas med i hjemmelen."
+  },
+  {
+   "id": "veg-byggegrense",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Veglova § 30 første ledd: «Utan særskilt løyve frå vegstyremakta kan byggverk ... ikkje plasserast innafor byggegrenser som er fastsette i eller med heimel i § 29». Andre ledd utvider til andre innretninger. Hele paragrafen gjelder løyvet. Byggegrensen mot kommunal veg er 15 meter (§ 29 andre ledd). I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Veglova § 32 andre ledd gir departementet hjemmel til å gi forskrift om gebyr også for løyve etter § 30, men det er ikke funnet noen slik forskrift for § 30 i korpuset. Ledningsforskriften gjelder bare § 32."
+   },
+   "annet": ""
+  },
+  {
+   "id": "park-forflytningshemmede",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om parkeringstillatelse for forflytningshemmede (forskrift-2016-03-18-264) § 3 første ledd: «Bostedskommunen gir etter søknad parkeringstillatelse for forflytningshemmede til» fører og passasjer. Hele § 3 gjelder tjenesten. § 5 femte ledd gjelder tillatelse til institusjonsbil: «gis av kommunen der institusjonen er etablert». I kraft, og tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen gebyrhjemmel for kortet i forskriften."
+   },
+   "annet": "Forskriften heter «Forskrift om parkeringstillatelse for forflytningshemmede», ikke «forskrift om parkering for forflytningshemmede» som i hjemmelteksten. Koblingen er likevel riktig. Varigheten står i § 4 andre ledd."
+  },
+  {
+   "id": "park-beboer",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Vegtrafikkloven § 8 andre ledd: «Kongen kan gi forskrift om kommunens adgang til å reservere parkering etter behovsprøving i et nærmere avgrenset område for personer bosatt i området». Parkeringsforskriften (forskrift-2016-03-18-260) § 29 første ledd: «Kommunen kan ... etter behovsprøving, reservere parkering for parkerende bosatt i området». Begge i kraft, og tolkningen er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": "vegtrafikkloven § 8 andre ledd; parkeringsforskriften § 29 andre ledd",
+    "begrunnelse": "Vegtrafikkloven § 8 (uten ledd) er bare en forskriftshjemmel for Kongen. Kommunens kompetanse og plikt til lokal forskrift står i parkeringsforskriften § 29 andre ledd: «Innføring av boligsoneparkering skjer ved særskilt lokal forskrift. Forskriften skal fastsette på hvilke vilkår man får tildelt boligsoneparkering». I kraft."
+   },
+   "lokal_pris": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt, men lokalt skjønn nevner «pris». Prisen for beboerkort fastsettes i praksis som et vilkår i den lokale forskriften (parkeringsforskriften § 29 andre ledd: «på hvilke vilkår»), eller som en avgift for kommunal vilkårsparkering. Korpuset viser ingen egen gebyrhjemmel for beboerkort (parkeringsforskriften § 31 gjelder bare betalingsmåten), og jeg kan ikke avgjøre om prisen skal ha egen hjemmel her."
+   },
+   "annet": "Nivå: § 29 andre ledd krever lokal forskrift for å innføre ordningen. For kommuner med ordningen er nivået derfor egentlig lokal_forskrift_pakrevd (betinget av at ordningen er innført), ikke bare mulig."
+  },
+  {
+   "id": "park-gebyrklage",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om offentlig parkeringsgebyr (forskrift-2016-03-18-261) § 7 andre og tredje ledd: «Klagen skal sendes kommunen der gebyret er ilagt ... Kommunen/politiet behandler klagen». Hele § 7 gjelder klagen. Parkeringsforskriften § 44 gjelder klage på kontrollsanksjon til «virksomheten», som er kommunen når den driver vilkårsparkering. Begge regimene er dekket, og begge er i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Parkeringsforskriften § 44 andre ledd: «Virksomheten kan ikke kreve betaling fra klager for å behandle klagen»."
+   },
+   "annet": "Gebyrets størrelse er fast (forskrift om offentlig parkeringsgebyr § 2 sjette ledd: kr 900)."
+  },
+  {
+   "id": "havn-tiltak",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Havne- og farvannsloven § 14 første ledd: tiltak som kan påvirke sikkerheten eller ferdselen «kan ikke etableres uten tillatelse». Andre ledd: «Kommunen er tillatelsesmyndighet for tiltak ... som skal settes i verk i kommunens sjøområde». Fjerde og femte ledd gjelder samme sak. Plikten og kompetansen går over flere ledd, og hele paragrafen gjelder tillatelsen. I kraft (Gjeldende fra 2020-01-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 8 første ledd («Kommunen kan gi forskrift om regulering av ferdsel med fritidsfartøy») og § 9 første ledd («Kommunen kan fatte enkeltvedtak eller gi forskrift ... om» ankring, dykking, sjøfly m.m.) gir kommunen kompetanse til lokal forskrift. Den slår direkte inn i tillatelsessaken gjennom § 14 første ledd tredje punktum: «Det kan ikke gis tillatelse til tiltak som vil stride mot bestemmelser gitt i eller i medhold av denne loven». Begge er i kraft. Forbehold: forskriftene regulerer ferdsel og bruk av sjøområdet, ikke selve tillatelsesordningen (den forskriftskompetansen ligger hos departementet etter § 14 sjette ledd)."
+   },
+   "lokal_pris": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "§ 33: «Departementet eller kommunestyret selv kan gi forskrift om gebyr for ... kommunens behandling av søknad om tillatelse ... Gebyret skal ikke overskride selvkost». I kraft."
+   },
+   "annet": "Presist kan hjemmelen for lokal forskrift skrives «havne- og farvannsloven § 8 første ledd, § 9 første ledd»."
+  },
+  {
+   "id": "eskatt-klage",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "eigedomsskattelova § 19, § 20, § 8 A-3 femte og sjette ledd",
+    "begrunnelse": "Klagedelen er riktig: § 19 første ledd («Skattytaren kan klage på den utskrivne eigedomsskatten», også over verdet) og § 20 («Klage vert avgjort av ei nemnd som kommunestyret vel»). Men masteren gjelder også omtaksering, og det er ikke hjemlet i §§ 19–20. Hjemmelen står i § 8 A-3 femte ledd (omtaksering «skal skje» ved deling, riving eller nybygg) og sjette ledd («kan formannskapet så vel som skattytar krevje særskild taksering ... Krav om omtaksering må være stilt innan 1. november»). Alt er i kraft (konsolidert 2026-01-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "§ 10: «Kommunestyret fastset kvart år i samband med budsjettet kva satsar og reglar som skal nyttast ved utskriving av eigedomsskatt». Det er riktig paragraf for kommunens egne regler (sats, bunnfradrag, vedtekter) og i kraft. Korpuset kan ikke avgjøre om disse vedtakene er forskrift (det er forbeholdet i hjemmelteksten selv), og reglene gjelder utskrivingen, ikke behandlingen av klagen. Det uløste «usikkert om dette er forskrift)» er rest etter en parentes, ikke en manglende hjemmel."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen pris for klagen. Skattyter dekker selv kostnaden ved omtaksering etter krav (§ 8 A-3 sjette ledd), men det er ikke en lokal pris."
+   },
+   "annet": ""
+  },
+  {
+   "id": "eskatt-ettergivelse",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Eigedomsskattelova § 28: «Gjer særlege grunnar at det kom til å verta særs urimeleg om heile eigedomsskatten vart innkravd, kan skatten setjast ned eller ettergjevast av formannskapet». Ett ledd, i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Lokalt skjønn, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen pris."
+   },
+   "annet": ""
+  },
+  {
+   "id": "eskatt-fritak",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Eigedomsskattelova § 7: «Kommunestyret kan fritaka desse eigedomane heilt eller delvis for eigedomsskatt» (bokstav a–e). Ett ledd, i kraft. De obligatoriske fritakene (§ 5) er ikke kommunens valg og hører ikke hjemme her."
+   },
+   "lokal_forskrift": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "§ 10 (de årlige satsene og reglene) er i kraft, men de generelle fritakene vedtas av kommunestyret etter § 7 selv. Hvis vedtakene regnes som forskrift, bør hjemmelen være «eigedomsskattelova § 7, § 10». Korpuset kan ikke avgjøre om fritaksvedtakene etter § 7 og reglene etter § 10 er forskrift. De er generelle og gjelder et ubestemt antall eiendommer, som taler for forskrift i materiell forstand, men det er ikke avklart i kildene jeg har."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen pris."
+   },
+   "annet": ""
+  },
+  {
+   "id": "pbl-refusjon",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Pbl § 18-8 andre ledd: «Kommunen skal godkjenne planen for utførelsen, kostnadsoverslag og forslag til fordeling». § 18-9 andre ledd: «Kommunen skal foreta en foreløpig fastsettelse ... Deretter treffes refusjonsvedtaket av kommunen». Begge paragrafene gjelder i sin helhet refusjonssaken. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Nasjonalt lik, og feltet er tomt."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt. Pbl § 33-1 første ledd bokstav a («annet arbeid som ... påhviler kommunen») kan i prinsippet dekke gebyr for refusjonssaker, men det er ikke nødvendig å oppgi."
+   },
+   "annet": ""
+  }
+ ]
+}

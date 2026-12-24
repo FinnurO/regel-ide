@@ -1,0 +1,694 @@
+{
+ "gruppe": 3,
+ "vurderinger": [
+  {
+   "id": "bhg-plass",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 10 andre ledd: «Kommunen har plikt til å tilby plass i barnehage ... jf. § 16» (riktig ledd; første ledd er barnehagemyndighet). § 16 (rett til plass, søknadsfrist i fjerde ledd) og § 17 (samordnet opptak) gjelder tjenesten i alle ledd. Forskrift om saksbehandling ved barnehageopptak finnes (Forskrift om saksbehandlingsregler ved opptak i barnehage, forskrift-2005-12-16-1477, i kraft) og er riktig saksbehandlingsforskrift. Loven er i kraft (konsolidert 2026-08-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 20 a: «Kommunen kan gi forskrift om krav til åpningstider for barnehagene i kommunen.» § 26 andre ledd tredje punktum: «Kommunen kan gi forskrift om krav til høyere bemanning». Begge er i kraft og gir kommunen forskriftskompetanse som påvirker innholdet i plassen."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Det uløste forskriftsnavnet kan kobles til forskrift-2005-12-16-1477. Presist punktum for bemanning er § 26 andre ledd tredje punktum."
+  },
+  {
+   "id": "bhg-redusert-betaling",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om foreldrebetaling i barnehager § 3 b: «Kommunen skal gi reduksjon i foreldrebetalingen slik at den per barn utgjør maksimalt seks prosent av husholdningens samlede inntekter» (bærende, ett ledd). bhl § 20 (første ledd er forskriftshjemmelen) hører til samme tjeneste. Begge i kraft; tolkningen peker riktig (forskrift-2005-12-16-1478 §3b)."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 20 første ledd andre punktum: «Kommunen kan gi forskrift om en lavere foreldrebetaling enn det som følger av forskrift gitt etter første punktum.» I kraft. Tolket til §20/ledd-1 (punktumet tapt, men leddet er riktig)."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Søknaden og saksbehandlingen står i forskriften § 3 d og § 3 e; kan legges til, men er ikke nødvendig."
+  },
+  {
+   "id": "bhg-gratis-kjernetid",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om foreldrebetaling i barnehager § 3c, § 3d",
+    "begrunnelse": "Feil paragraf. I korpuset er gratis kjernetid § 3 c: «Kommunen skal gi fritak for foreldrebetaling for 20 timer per uke til alle barn fra og med 1. august i det kalenderåret de fyller to år ...». § 3 d gjelder bare søknaden («En husholdning kan søke om reduksjon i foreldrebetalingen og gratis kjernetid til kommunen»). Den bærende bestemmelsen mangler; § 3 d kan stå som saksbehandlingsbestemmelse. Forskriften er i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 20 første ledd andre punktum gir kommunen kompetanse til forskrift om «lavere foreldrebetaling», som dekker utvidet gratis tid. I kraft. Samsvarer med juristrundens avgjørelse om at gratis kjernetid kan ha lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Resultatet «20 timer gratis per uke for 2–5-åringer» stemmer med § 3 c (fra 1. august året barnet fyller to år); vilkåret er inntekt under grensen Stortinget fastsetter."
+  },
+  {
+   "id": "bhg-spesped",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 31 fjerde ledd: «Kommunen skal oppfylle retten til spesialpedagogisk hjelp for barn bosatt i kommunen»; retten står i første ledd, så plikten går over flere ledd og paragraf uten ledd er godt nok. § 34 (sakkyndig vurdering før vedtak) er relevant saksbehandling. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Vedtaket og kravene til innholdet står i bhl § 35 («Kommunen eller fylkeskommunen fatter vedtak om spesialpedagogisk hjelp»). Siden resultatet er «enkeltvedtak», bør § 35 legges til, men mangelen gjør ikke hjemmelen feil."
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 37 første ledd: «Kommunen skal sikre at barn med nedsatt funksjonsevne får et egnet individuelt tilrettelagt barnehagetilbud»; andre ledd: «Kommunen fatter vedtak om tilrettelegging». Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "bhg-tegnsprak",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 38: retten i første ledd, kommunens plikt og vedtak i andre ledd («Kommunen skal oppfylle retten til tegnspråkopplæring ... Før kommunen fatter vedtak ...»). Hele paragrafen gjelder tjenesten. I kraft. Juristrundens retting (§ 38, ikke § 39) er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "bhg-skyss",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 36: rett til gratis skyss (første ledd), reisefølge, tilsyn og innlosjering (andre ledd), og «Kommunen skal fatte vedtak om og oppfylle retten» (tredje ledd). Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "bhg-miljo",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl §§ 41–43 (nulltoleranse og forebygging, aktivitetsplikt, skjerpet aktivitetsplikt) er riktige bestemmelser for tiltak etter melding om barnehagemiljø. I kraft; tolket til §41, §42, §43."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Pliktsubjektet er barnehagen/barnehageeier, ikke kommunen som myndighet (merknaden sier det). For private barnehager er dette ikke en kommunal tjeneste; masteren gjelder bare kommunen som barnehageeier."
+  },
+  {
+   "id": "bhg-etablering",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 14 første ledd: «Kommunen kan godkjenne søknader om etablering av private barnehager ...»; andre ledd vilkår, tredje ledd bortfall. Hele paragrafen (unntatt fjerde ledd, forskriftshjemmel for familiebarnehager) gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Feltet lokalt_skjonn viser til «§ 14 andre ledd» for avslag ut fra lokale forhold. Behovet og barnehagestrukturen står i § 14 første ledd andre punktum; andre ledd gjelder vilkår ved godkjenning."
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 14 a første ledd: «Kommunen avgjør søknader om godkjenning av barnehagedriften ...»; andre ledd gjelder krav ved godkjenningen. Hele paragrafen gjelder tjenesten. «Forskrift om familiebarnehager» finnes (forskrift-2005-12-16-1555, i kraft) og gjelder godkjenning av familiebarnehager. Den er riktig, men ikke koblet."
+   },
+   "lokal_forskrift": {
+    "dom": "usikker",
+    "forslag": null,
+    "begrunnelse": "bhl § 20 a og § 26 andre ledd tredje punktum gir kommunen forskriftskompetanse (i kraft). Men § 14 a første ledd sier at godkjenningen skjer «etter en vurdering av barnehagens egnethet ut fra formål og innhold, jf. §§ 1, 1 a og 2». Korpuset avgjør ikke om lokale krav til åpningstid og bemanning er vilkår for driftsgodkjenningen. Juristen var usikker på det samme."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Det uløste forskriftsnavnet kan kobles til forskrift-2005-12-16-1555. bhl § 15 andre ledd (godkjenning av familiebarnehager) kan legges til."
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 19 a første ledd («Kommunen skal gi grunntilskudd ...»), § 19 b første ledd (pensjonstilskudd) og § 19 c («Kommunen skal gi eiendomstilskudd») er bærende; plikten går over flere ledd. Finansieringsforskriften (forskrift-2026-03-23-454) er i kraft fra 1. august 2026 og «gjelder fra og med tilskuddsåret 2027» (§ 25). § 1 (satsforskrift) hører til samme tjeneste. Den uløste «forskrift om tildeling av tilskudd til private barnehager» er forskrift-2015-10-09-1166. Den er i kraft, men oppheves 31. desember 2026 (finansieringsforskriften § 25). Vakten dekker dette."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Finansieringsforskriften § 1 første ledd: «Kommunen gir forskrift om satser for beregning av grunntilskudd ...»; § 1 tredje ledd gir fristen (31. oktober året før). Det er en plikt, så nivået «påkrevd» stemmer. I kraft fra 2026-08-01, med virkning fra tilskuddsåret 2027. Det mest presise er § 1 første ledd (andre ledd gjelder enkeltvedtak om pensjonssats)."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Enkeltvedtaket om tilskudd står i finansieringsforskriften § 3 første ledd (fra 2027) og i 2015-forskriften § 1 (ut 2026). Begge kan legges til hjemmelen. bhl § 19 første ledd andre punktum er grunnplikten («Kommunen skal gi tilskudd til private barnehager som har rett til tilskudd»)."
+  },
+  {
+   "id": "bhg-tilsyn",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 53 første ledd: «Kommunen fører tilsyn med at barnehagene drives i samsvar med denne loven med forskrifter», med pålegg, stenging og tilbakeholdelse av tilskudd i andre og tredje ledd. Hele paragrafen gjelder tilsynet. § 10 første ledd («påse at barnehagene drives i samsvar med ...») er riktig ledd. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 20 a og § 26 andre ledd tredje punktum gir kommunen forskriftskompetanse. Tilsynet etter § 53 første ledd gjelder «loven med forskrifter», også lokale forskrifter gitt med hjemmel i loven. I kraft."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "bhg-disp-utdanning",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3",
+    "begrunnelse": "Gal tilleggsbestemmelse. Forskrift-2017-06-22-1049 § 2 er «Midlertidig dispensasjon fra norm for pedagogisk bemanning», altså den andre masteren (bhg-disp-pedagognorm). Dispensasjon fra utdanningskravet og norskkravet står i § 3 («Kommunen kan innvilge dispensasjon fra utdanningskravet for styrer og pedagogisk leder ...»; andre ledd: norskferdigheter). Hele § 3 gjelder tjenesten. Forskriften er i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Merknaden om at klyngen dekker alle tre dispensasjonene bør ikke føre § 2 inn i hjemmelen, fordi pedagognormen har egen master."
+  },
+  {
+   "id": "bhg-disp-pedagognorm",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2",
+    "begrunnelse": "Hjemmelen mangler paragraf og ble ikke tolket (hjemler_tolket er tom). Den bærende bestemmelsen er forskrift-2017-06-22-1049 § 2: «Kommunen kan innvilge dispensasjon fra § 1 for inntil ett år om gangen dersom særlige hensyn tilsier det og barnehageeier søker om dispensasjon.» Forskriften er i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "feil",
+    "forslag": null,
+    "begrunnelse": "bhl § 25 tredje ledd lyder i korpuset (konsolidert 2026-08-01): «Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd ...». Det gir ingen forskriftskompetanse til kommunen, og leddet har ingen [hakeparentes]-endring. Søk i bhl viser at kommunen bare har forskriftskompetanse i § 20 første ledd, § 20 a og § 26 andre ledd. Det finnes altså ingen hjemmel i kraft for lokal forskrift om pedagognormen. Rettelsen er å fjerne hjemmelen og sette nivået til nasjonalt_lik til inkurien er rettet ved lov. Vakten beholdes."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Rettelsen av den lokale hjemmelen er en ren hjemmelsfeil. Den omgjør ikke juristrunden, som selv merket hjemmelen som uavklart."
+  },
+  {
+   "id": "bhg-disp-grunnbemanning",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "bhl § 26 tredje ledd",
+    "begrunnelse": "§ 26 har ledd med ulikt innhold: norm (første og andre ledd), lokal forskrift (andre ledd tredje punktum), dispensasjon (tredje ledd) og klage (fjerde ledd). Kompetansen står bare i tredje ledd: «Kommunen kan gi dispensasjon fra kravet til grunnbemanning i andre ledd første punktum for inntil ett år av gangen». Leddet må oppgis. I tillegg er «forskrift om pedagogisk bemanning og dispensasjon i barnehager» et galt tillegg. Den gjelder pedagognormen (§ 1–§ 2), utdanning og norskkrav (§ 3) og styrer (§ 4), ikke grunnbemanningen. Loven er i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 26 andre ledd tredje punktum: «Kommunen kan gi forskrift om krav til høyere bemanning enn det som følger av første punktum.» I kraft; tolket til §26/ledd-2. Merk at dispensasjonen i tredje ledd bare gjelder «andre ledd første punktum». En lokal norm må derfor ha sin egen dispensasjonsregel i den lokale forskriften. Det er nettopp en lokal variasjon."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "bolig-bistand",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Boligsosialloven § 6 første ledd: «Kommunen skal gi individuelt tilpasset bistand til vanskeligstilte på boligmarkedet»; plikten utdypes i hele paragrafen. § 7 første ledd: «En avgjørelse om å gi eller avslå bistand, er et enkeltvedtak.» Begge gjelder tjenesten. Loven er i kraft (2023-07-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Tittelen «(kommunal utleiebolig)» kan villede. Loven gir ikke rett til kommunal bolig. Etter § 6 tredje ledd kan bistanden være hjelp til å søke kommunalt disponert bolig. Selve tildelingen av kommunal bolig hviler på kommunens egne kriterier."
+  },
+  {
+   "id": "bolig-startlan",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om lån fra Husbanken (forskrift-2019-11-18-1546, i kraft) § 5-2 andre ledd: «Kommunen kan gi startlån til personer som ikke får lån ...»; § 5-1 formål, § 5-3 hva det kan gis lån til, § 5-4 tildeling (behovsprøving). Kompetansen og vilkårene står i §§ 5-1–5-4. Tolket riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Klageadgangen står i § 7-9, og kap. 7 og 8 gjelder tilsvarende etter § 5-2 andre ledd. Det kan legges til."
+  },
+  {
+   "id": "bolig-tilskudd",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "Forskrift om tilskudd til etablering og tilpasning i distriktskommuner (https://lovdata.no/eli/forskrift/2025/04/29/709/nor) § 3, § 4, § 6 (gjelder bare kommuner i Finnmark med bygdevekstavtale, jf. § 2)",
+    "begrunnelse": "Ingen av de to hjemlene ble tolket. «Husbankens tilskuddsregler» er ikke en rettskilde. Den eneste forskriften i korpuset med navnet er forskrift-2025-04-29-709 (i kraft fra 2025-04-30). § 2: «Forskriften gjelder kun for kommuner i Finnmark som har inngått bygdevekstavtale med staten.» § 1: formålet er etablering i områder der «boligmarkedet hindrer muligheten til å opprettholde et arbeidsforhold, tiltrekke seg arbeidskraft» osv., ikke vanskeligstilte. Søk i hele korpuset fant ingen gjeldende statlig forskrift om etablerings- eller tilpasningstilskudd til vanskeligstilte. Hjemmelen bærer derfor ikke masterens formål og målgruppe."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Formålet og målgruppen (vanskeligstilte og personer med funksjonsnedsettelse) samsvarer ikke med noen gjeldende hjemmel i korpuset. Masteren bør enten avgrenses til distriktstilskuddet i Finnmark-kommunene (kompetanse, med kommunebetingelse) eller gjøres til en tilleggstype («ikke lovpålagt») for kommunenes egne tilskudd. Retten til bistand til å søke tilskudd følger av boligsosialloven § 6 tredje ledd."
+  },
+  {
+   "id": "bv-undersokelse",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bvl § 2-1 første ledd: «Barnevernstjenesten skal gjennomgå innkomne bekymringsmeldinger snarest ...» og § 2-2 første ledd: «... skal barnevernstjenesten undersøke forholdet». Begge gjelder tjenesten i alle ledd. § 13-2 er meldeplikten for den som melder og hører til samme sak. Loven er gjeldende (konsolidert 2026-07-01; korpuset har ikraft=ukjent på lovnivå, ikrafttredelse 2023-01-01)."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "§ 2-5 (avslutning av undersøkelser) kan legges til for resultatet «konklusjon»."
+  },
+  {
+   "id": "bv-hjelpetiltak",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bvl § 3-1 første ledd: «Barnevernstjenesten skal tilby og iverksette hjelpetiltak for barnet og foreldrene når barnet har et særlig behov for hjelp ...». Andre ledd (kvalitetskrav i forskrift) gjelder samme tjeneste, så paragraf uten ledd er godt nok. Gjeldende."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "bv-fosterhjem",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "bvl § 9-5, § 9-6, § 9-10; fosterhjemsforskriften § 6, § 16, § 19",
+    "begrunnelse": "Bestemmelsen for en del av resultatet mangler. Tittelen og resultatet omfatter «oppfølging», men bvl § 9-6 («Barnevernstjenesten i omsorgskommunen har ansvar for å følge opp barnet i fosterhjemmet ... følge opp fosterfamilien») er ikke med. § 9-5 første ledd (valg og godkjenning) og § 9-10 første ledd («Kommunen der fosterhjemmet ligger, har ansvar for å føre tilsyn») er riktige. Fosterhjemsforskriften (forskrift-2023-10-13-1632, i kraft) § 19 gjelder bare tilsynsrapporten. Godkjenningen står i forskriften § 6 og tilsynsplikten i § 16; § 19 kan bli stående."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Masteren har to ansvarlige kommuner (omsorgskommunen etter § 9-5 og § 9-6, fosterhjemskommunen etter § 9-10). Det er allerede merket at den bør deles eller ha to roller."
+  },
+  {
+   "id": "bv-ettervern",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bvl § 3-6: tiltak «skal videreføres eller erstattes av andre tiltak når ungdommen samtykker»; andre ledd: «Avgjørelse om at tiltak skal videreføres, erstattes eller opphøre, er enkeltvedtak»; tredje ledd: til 25 år. Hele paragrafen gjelder tjenesten. Gjeldende."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "int-intro",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Integreringsloven (i kraft) § 8 første ledd (rett og plikt for målgruppen), § 12 («Kommunen skal sørge for introduksjonsprogram»; andre ledd: «Kommunen skal treffe vedtak om ...») og § 19 («Deltagere i introduksjonsprogram har rett til introduksjonsstønad») er bærende. § 13 gjelder programmet for deltakere med utdanning på videregående nivå eller høyere, altså samme tjeneste."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "§ 13 gjelder bare den ene deltakergruppen. Programmet for deltakere uten videregående utdanning står i § 14, og innholdet i § 14 a. Enten tas § 14 med, eller § 13 fjernes, så hjemmelen ikke blir skjev. Hvem som omfattes, står i § 9 (oppholdstillatelsene)."
+  },
+  {
+   "id": "int-norsk",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Integreringsloven § 26 (rett og plikt, målgruppe) og § 30 første ledd: «Kommunen skal treffe vedtak om og sørge for opplæring i norsk og samfunnskunnskap til personer som omfattes av § 26 første og tredje ledd». Plikten går over flere ledd i § 30 (frist i tredje ledd, deltakerbevis i femte). I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Integreringsloven § 30 fjerde ledd gir kommunen hjemmel til egenbetaling («Kommunen kan kreve at personer som omfattes av § 26 tredje og sjuende ledd, betaler for opplæringen»). Fasetten lokal_pris kunne vært fylt ut med den."
+  },
+  {
+   "id": "int-fritak",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Integreringsloven § 29 første og andre ledd: personer med dokumenterte kunnskaper «kan etter søknad fritas fra plikten»; fritak ved «særlige helsemessige eller andre tungtveiende årsaker». Tredje ledd er en forskriftshjemmel for samme tjeneste. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "mhv-skole-bhg",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger (forskrift-2023-03-28-449, i kraft fra 2023-07-01) § 15 første ledd: «Før oppstart av driften skal virksomheten være godkjent av kommunen.» Hele § 15 gjelder godkjenningen. Tolket riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "mhv-frisor",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om hygienekrav for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet (forskrift-1998-05-06-581, i kraft) § 5 tredje ledd: frisør- og hudpleielokaler skal «meldes til kommunen»; fjerde ledd: tatoverings- og hulltakingslokaler skal «være godkjent av kommunen». Plikten går over flere ledd, så paragraf uten ledd er godt nok."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "mhv-badeanlegg",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift for badeanlegg, bassengbad og badstu (forskrift-1996-06-13-592, i kraft) § 6 første ledd: «Før badeanlegg tas i bruk ... skal eieren av anlegget legge frem for kommunen melding ...». Hele § 6 gjelder meldingen. Tolket riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "mhv-meldeplikt",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om miljørettet helsevern (forskrift-2003-04-25-486, i kraft) § 14 første ledd: «Følgende virksomheter ... skal melde til kommunen før oppstart» (asylmottak, hospitser, camping, forsamlingslokaler, avløp); andre ledd gir kommunen adgang til å kreve retting. Folkehelseloven § 10 er lovhjemmelen for meldeplikt og godkjenning. Begge i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "mhv-kjoletarn",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Forskrift om miljørettet helsevern § 11 c første ledd: «Virksomheter med kjøletårn og luftskrubbere skal melde til kommunen ...»; andre til fjerde ledd gjelder vurdering fra inspeksjonsorgan, som kommunen kan kreve ny av. Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "mhv-stoy",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Folkehelseloven § 7 a første ledd (kommunen skal føre tilsyn og treffe enkeltvedtak), § 8 første ledd (krav til virksomheter), § 13 (gransking) og § 14 (retting) gir kompetansen. Forskrift om miljørettet helsevern § 9 første ledd bokstav a gjelder støy: «Støy og vibrasjoner skal ikke medføre helsemessig ulempe». Alle i kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Merknaden er riktig: det finnes ingen egen tillatelsesordning for anleggsstøy i korpuset. Masteren er en tilsynsoppgave etter folkehelseloven."
+  },
+  {
+   "id": "mhv-klage",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Folkehelseloven § 7 a, § 8, § 13 og § 14 (som for støy) gir kommunen plikt til tilsyn og kompetanse til gransking og pålegg om retting. Alle i kraft. «Forskrift om miljørettet helsevern» uten paragraf er riktig forskrift (forskrift-2003-04-25-486), men ikke koblet. Det er ikke vesentlig, fordi den bærende hjemmelen står i loven."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Hvis forskriften skal kobles: § 9 og § 10 (helsemessige krav) eller § 4 (kommunens ansvar og tilsyn)."
+  },
+  {
+   "id": "gravferd-kommune",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Gravplassloven § 9 femte ledd: «Dersom ingen sørger for gravferd, skal denne besørges av kommunen hvor avdøde hadde bopel ved dødsfallet ...». Riktig ledd; første til fjerde ledd gjelder andre forhold. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   }
+  },
+  {
+   "id": "vigsel",
+   "hjemmel": {
+    "dom": "feil",
+    "forslag": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3",
+    "begrunnelse": "Den bærende lovbestemmelsen mangler. Ekteskapsloven § 12 a første ledd: «Kommunen skal ha et tilbud om vigsel for kommunens innbyggere og personer som ikke er bosatt i Norge ...». Andre ledd er hjemmelen for forskriften. Oppgitt er bare § 12 første ledd bokstav b, som sier hvem som er vigslere, ikke at kommunen har plikt. Masteren har myndighetskilde lov_direkte. Forskrift om kommunale vigsler (forskrift-2017-09-18-1421, i kraft) § 1–§ 3 er riktige. Tolkningen mistet bokstav b (lov-1991-07-04-47 §12/ledd-1), men leddet er riktig."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Forskriften § 2 andre ledd, § 3 og § 4 gir hjemmel for betaling («Kommunen kan ta betaling for nødvendige merkostnader ...»; krav om betaling «bør fastsettes i egne bestemmelser»). Fasetten lokal_pris kunne vært fylt ut med disse."
+  },
+  {
+   "id": "bhg-ask",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bhl § 39 første ledd: barn som trenger ASK, «skal få bruke egnede kommunikasjonsformer og nødvendige kommunikasjonsmidler i barnehagen»; andre ledd: «Spesialpedagogisk hjelp etter § 31 inkluderer nødvendig opplæring i bruk av alternativ og supplerende kommunikasjon». Hele paragrafen gjelder tjenesten. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Resultatet «Enkeltvedtak om ASK» har ikke støtte i § 39. Paragrafen har ingen egen vedtaksregel. Opplæringen i ASK gis som del av vedtaket om spesialpedagogisk hjelp (§ 35), og første ledd er barnehagens plikt. Vurder om masteren er en handling under bhg-spesped (kornethetstesten)."
+  },
+  {
+   "id": "bv-akutt",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "bvl §§ 4-1–4-6 er hele kapitlet om akuttvedtak: hjelpetiltak når barnet er uten omsorg, omsorgsovertakelse, midlertidig flytteforbud, opphold i institusjon, menneskehandel og utreiseforbud. Alle treffes av barnevernstjenesten (lederen eller stedfortrederen). Gjeldende."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "§ 4-3 (midlertidig flytteforbud) kalles ikke «akuttvedtak» i overskriften, men står i samme kapittel og treffes av barnevernstjenestens leder."
+  },
+  {
+   "id": "gravferd-uenighet",
+   "hjemmel": {
+    "dom": "riktig",
+    "forslag": null,
+    "begrunnelse": "Gravplassloven § 9 tredje ledd: «Ved uenighet om hvem som skal sørge for gravferden, treffes nødvendig avgjørelse av kommunen ... Avgjørelsen kan ikke påklages.» Fjerde ledd gjelder avgjørelsen om hvem som skal være ansvarlig for graven, når etterlatte krever spørsmålet «avgjort av kommunen». Det er en beslektet avgjørelse som også er lagt til kommunen. I kraft."
+   },
+   "lokal_forskrift": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Feltet er tomt og nivået krever ikke lokal forskrift."
+   },
+   "lokal_pris": {
+    "dom": "ikke_relevant",
+    "forslag": null,
+    "begrunnelse": "Ingen prishjemmel oppgitt."
+   },
+   "annet": "Fjerde ledd er en egen avgjørelse (ansvaret for graven), ikke uenighet om gravferden. Den kan beholdes som en handling under masteren, siden begge er lagt til kommunen og ikke til gravplassmyndigheten."
+  }
+ ]
+}
