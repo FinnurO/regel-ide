@@ -1,0 +1,77 @@
+[
+ {
+  "kilde": "altinn_ressurs",
+  "id": "al003",
+  "skjema": "Oppstartsveileder enkeltpersonforetak",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_ressurs",
+  "id": "al013",
+  "skjema": "KRT-3002 Søknadsskjema (personlig konsesjon) inkassobevilling",
+  "riktig_hjemmel": "Inkassoloven 1988 § 5 andre ledd, jf. første ledd bokstav a og § 30 andre ledd (lov 13. mai 1988 nr. 26)",
+  "grunn": "flertydig: https://lovdata.no/eli/lov/1988/05/13/26/nor, https://lovdata.no/eli/lov/2026/05/22/19/nor"
+ },
+ {
+  "kilde": "altinn_ressurs",
+  "id": "al027",
+  "skjema": "Statistikk",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_ressurs",
+  "id": "al044",
+  "skjema": "SIV-1010 Sivilforsvarets taushetserklæring",
+  "riktig_hjemmel": "Forvaltningsloven § 13 første ledd (taushetsplikt for enhver som utfører tjeneste eller arbeid for et forvaltningsorgan), lov/1967/02/10. Selve erklæringen er et internt personaldokument uten egen hjemmel.",
+  "grunn": "flertydig: https://lovdata.no/eli/lov/1967/02/10/nor, https://lovdata.no/eli/lov/2025/06/20/81/nor"
+ },
+ {
+  "kilde": "altinn_skjemaoversikt",
+  "id": "al001",
+  "skjema": "Profesjonell pyrotekniker",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_skjemaoversikt",
+  "id": "al002",
+  "skjema": "Godkjenning av slakteri",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_skjemaoversikt",
+  "id": "al007",
+  "skjema": "Utskrift av skattemelding og skatteoppgjør (RF-1306)",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_skjemaoversikt",
+  "id": "al011",
+  "skjema": "Kontaktskjema - Skatteetaten (privatperson) (RF-1306)",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_skjemaoversikt",
+  "id": "al012",
+  "skjema": "Anmodning om overføring av kvoter",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_skjemaoversikt",
+  "id": "al015",
+  "skjema": "Seminpersonell/Inseminør",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_skjemaoversikt",
+  "id": "al022",
+  "skjema": "Søknad om tilskudd til lokalkringkastingsformål, drifts- og investeringsstøtte (ME-4015)",
+  "grunn": "hjemmel «ingen_forslag» uten riktig hjemmel"
+ },
+ {
+  "kilde": "altinn_skjemaoversikt",
+  "id": "al045",
+  "skjema": "Elektronisk kontoutskrift tollkreditt",
+  "riktig_hjemmel": "Skattebetalingsforskriften (FOR-2007-12-21-1766) § 14-20-1 flg. (tollkreditt)",
+  "grunn": "https://lovdata.no/eli/forskrift/2007/12/21/1766/nor/§14-20 finnes ikke i korpuset"
+ }
+]

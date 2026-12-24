@@ -203,7 +203,13 @@ public sealed record SkjemaKildeKonfig(
     [property: JsonPropertyName("utgiver")] string Utgiver,
     [property: JsonPropertyName("utgiverformer")] IReadOnlyList<string> Utgiverformer,
     [property: JsonPropertyName("klasse")] string? Klasse,
-    [property: JsonPropertyName("kontekst")] string Kontekst);
+    [property: JsonPropertyName("kontekst")] string Kontekst,
+    // [Ny, kilde 4] Hjemmelen fra KI er sikker når kontrollen sier ja og den valgte paragrafen er en kilden selv viser til (målt per kilde).
+    [property: JsonPropertyName("hjemmel_ved_kildesamsvar")] bool HjemmelVedKildesamsvar = false,
+    // [Ny, kilde 4] Kildelaget, målt per kilde i juristrunden: eieren i kilden er den ansvarlige (sikker med mindre kontrollen mot lovteksten
+    // sier at kompetansen ligger hos en annen), og bestemmelsene kilden selv viser til (paragraf eller ledd i korpuset) er hjemmelen.
+    [property: JsonPropertyName("aktor_fra_kilden")] bool AktorFraKilden = false,
+    [property: JsonPropertyName("hjemmel_fra_kilden")] bool HjemmelFraKilden = false);
 
 /// <summary>Et navn KI bruker om en aktør eller klasse, og hva det peker på (organisasjonsnummer eller klassens term).</summary>
 public sealed record SkjemaAktoralias(
@@ -254,7 +260,9 @@ public sealed record SkjemaRegelHjemmel(
 // Inndata, KI-svar og resultat
 // ------------------------------------------------------------------------------------------------------------------------------------------
 
-public sealed record SkjemaUtgiver(Guid HandlingId, Guid VirksomhetId, string Navn, string? Orgnr);
+/// <summary>Utgiveren av ett skjema (én handling). <see cref="Utfall"/> er «klasse» når eieren i kilden er en klasse (kilde 4); da er
+/// <see cref="VirksomhetId"/> klassens begrep-id.</summary>
+public sealed record SkjemaUtgiver(Guid HandlingId, Guid VirksomhetId, string Navn, string? Orgnr, string Utfall = Skjemakoblinger.UtfallAktor);
 public sealed record SkjemaKildereferanse(Guid RettskildeId, string Eid, string? Fritekst);
 
 /// <summary>Ett skjema fra kilden (én <see cref="EksternKildeEntitet"/>) med handlingene, én per utgiver.</summary>
@@ -298,7 +306,7 @@ public sealed record SkjemaResultat(
     string? AnsvarligForslag, IReadOnlyList<SkjemaAktorUt> Aktorer, string AktorSikkerhet, string? AktorGrunn,
     IReadOnlyList<SkjemaHjemmelUt> Hjemler, bool UtenLovhjemmel, string HjemmelSikkerhet, string? HjemmelGrunn,
     string? Konfidens, string? Kontroll, string? KontrollAktor, string? Begrunnelse, string? KontrollBegrunnelse, string? Regel,
-    IReadOnlyList<string> UloesteLover, string? UloestAktor, string Oppdagelseskilde, string Innholdsnokkel)
+    IReadOnlyList<string> UloesteLover, string? UloestAktor, string Oppdagelseskilde, string Innholdsnokkel, bool KildeSamsvar = false, bool HjemmelFraKilden = false)
 {
     /// <summary>Publiseres i lista over koblede skjema når begge lag er sikre.</summary>
     public bool Koblet => AktorSikkerhet == Skjemakoblinger.Sikker && HjemmelSikkerhet == Skjemakoblinger.Sikker;

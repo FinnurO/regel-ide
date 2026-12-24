@@ -1,0 +1,52 @@
+{
+ "altinn_ressurs": {
+  "vurdert": 48,
+  "aktor": {
+   "riktige": 45,
+   "n": 48,
+   "presisjon": 0.938,
+   "wilson95": [
+    0.83,
+    0.98
+   ],
+   "usikre_riktige": 0,
+   "usikre_n": 0
+  },
+  "hjemmel": {
+   "riktige": 12,
+   "n": 25,
+   "presisjon": 0.48,
+   "wilson95": [
+    0.3,
+    0.67
+   ],
+   "usikre_riktige": 0,
+   "usikre_n": 23
+  }
+ },
+ "altinn_skjemaoversikt": {
+  "vurdert": 50,
+  "aktor": {
+   "riktige": 46,
+   "n": 50,
+   "presisjon": 0.92,
+   "wilson95": [
+    0.81,
+    0.97
+   ],
+   "usikre_riktige": 0,
+   "usikre_n": 0
+  },
+  "hjemmel": {
+   "riktige": 4,
+   "n": 25,
+   "presisjon": 0.16,
+   "wilson95": [
+    0.06,
+    0.35
+   ],
+   "usikre_riktige": 0,
+   "usikre_n": 25
+  }
+ }
+}

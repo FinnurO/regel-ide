@@ -1,0 +1,26 @@
+{
+  "kilde": "altinn_ressurs",
+  "del": "replikk",
+  "runde": 2,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "al013",
+      "aktor": "riktig",
+      "hjemmel": "feil",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Inkassoloven 1988 § 5 andre ledd, jf. første ledd bokstav a og § 30 andre ledd (lov 13. mai 1988 nr. 26)",
+      "grunnlag": "Finanstilsynet tildeler inkassobevillinger, og forvaltningsloven §§ 18 b og 19 gjelder partsinnsyn, ikke søknad om bevilling. Den nye inkassoloven (lov 22. mai 2026 nr. 19) er ikke i kraft (§ 55: Kongen bestemmer; Lovdata viser «Ikke i kraft»), så 1988-loven § 5 andre ledd er gjeldende grunnlag.",
+      "uklarhet": null
+    },
+    {
+      "id": "al015",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "riktig_aktor": null,
+      "riktig_hjemmel": "Mineralloven § 4-3 første og andre ledd, jf. § 4-5 første ledd (lov 20. juni 2025 nr. 107)",
+      "grunnlag": "Undersøkelser krever tillatelse fra DMF etter § 4-3 første ledd, direktoratet gir den etter andre ledd, og søknadens innhold står i § 4-5 første ledd. Det foreslåtte § 1-1 er formålsparagrafen. Loven gjelder fra 1. juli 2026 (res. 20. juni 2025 nr. 1108), så skjemaets begrep «undersøkelsestillatelse» stemmer med gjeldende lov.",
+      "uklarhet": null
+    }
+  ]
+}
