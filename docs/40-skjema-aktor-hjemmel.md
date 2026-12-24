@@ -189,7 +189,13 @@ innsnevrede klyngene.
 
 **Herøy** (u18): `POST /api/skjema/kommune-tjeneste/domeneretting` flytter de 76 handlingene fra skjema.heroy.kommune.no og
 plassholdertjenesten «Kommunale skjema — HERØY KOMMUNE» fra Herøy i Nordland til Herøy i Møre og Romsdal, og bytter til kildepostene med
-riktig organisasjonsnummer. Kallet er idempotent, har tørrkjøring og skriver proveniens. En ny import gjenskaper feilen (k5-08).
+riktig organisasjonsnummer. Kallet er idempotent, har tørrkjøring og skriver proveniens.
+
+[ENDRET 2026-12-24, k5-08] Årsaken er at skrapeskriptet lager domenet av kommunenavnet, så begge Herøy-kommunene fikk de samme skjemaene under hvert sitt
+organisasjonsnummer. Koblingen (`EksternTjenestelisteHandlingSeed`, punkt (i)) lar nå domenet avgjøre for kommuner med samme navn i
+Enhetsregisteret (`KommuneNavnebrodre`, hjemmesiden i `Seed/brreg-kommuner.json`): navnebrorens skjema hoppes over når navnebroren har samme
+url som egen kildepost, legges under navnebroren ellers, og skjema på et domene ingen av dem eier, kobles ikke. En ny kobling gjenskaper
+dermed ikke feilen. Det gjelder også Våler; Os, Sande og Bø har ingen navnebror etter 2020.
 
 **Nettsiden**: `nettside/tools/eksporter-skjemakobling-kommune.py` kondenserer rapporten til `kommune_tjeneste/resultat.json` og skriver
 `nettside/data/skjema/kommune_tjeneste/` (indeks og én fil per kommune). Siden har valg av kommune og klynge, og viser «Denne skjematypen hos
