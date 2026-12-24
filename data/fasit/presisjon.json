@@ -1015,7 +1015,7 @@
           0.89,
           0.99
         ],
-        "dato": "2026-12-27",
+        "dato": "2026-12-24",
         "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-hjemmel.json",
         "utvalg": "60 av alle 177 mastere (lovpålagte og kompetanser), tilfeldig med frø 20261227 (utvalg-hjemmel.json), trukket etter hjemmelsrunden",
         "sak": "docs/41",
@@ -1074,12 +1074,12 @@
           ],
           "dato": "2026-12-24",
           "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
-          "utvalg": "60 av 166 lovpålagte mastere, tilfeldig med frø 20261225 (utvalg-mastere.json), etter juristrundens rettelser; dimensjonen hjemmel, som var den svakeste før hjemmelsrunden 2026-12-27",
+          "utvalg": "60 av 166 lovpålagte mastere, tilfeldig med frø 20261225 (utvalg-mastere.json), etter juristrundens rettelser; dimensjonen hjemmel, som var den svakeste før hjemmelsrunden 2026-12-24",
           "sak": "docs/41",
           "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[ENDRET, hjemmelsrunden 2026-12-27] Målingen gjelder den svakeste av tre dimensjoner, som nå er nivået for lokal variasjon: 49/60 = 0,817 (0,70–0,89). Hjemmelen er målt på nytt etter hjemmelsrunden og holder terskelen (regelen kommunemaster-hjemmel, 58/60); den vises som sikker per master i fasitfila og på nettsiden. Formål og resultat: 54/60 = 0,90 (0,80–0,95). Masteren som helhet er derfor fortsatt usikker. To uavhengige juristagenter; riktig bare når begge sier riktig. Vurdert av KI, ikke av et menneske."
+      "merknad": "[ENDRET, hjemmelsrunden 2026-12-24] Målingen gjelder den svakeste av tre dimensjoner, som nå er nivået for lokal variasjon: 49/60 = 0,817 (0,70–0,89). Hjemmelen er målt på nytt etter hjemmelsrunden og holder terskelen (regelen kommunemaster-hjemmel, 58/60); den vises som sikker per master i fasitfila og på nettsiden. Formål og resultat: 54/60 = 0,90 (0,80–0,95). Masteren som helhet er derfor fortsatt usikker. To uavhengige juristagenter; riktig bare når begge sier riktig. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "kommunemaster-lokale-forskrifter",
@@ -1094,7 +1094,7 @@
           0.84,
           0.97
         ],
-        "dato": "2026-12-27",
+        "dato": "2026-12-24",
         "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale.json",
         "utvalg": "60 av 239 poster, tilfeldig med frø 20261228 (utvalg-lokale.json), trukket etter hjemmelsrunden",
         "sak": "docs/41",
