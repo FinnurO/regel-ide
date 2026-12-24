@@ -1,0 +1,127 @@
+{
+ "kilde": "kommune_tjeneste",
+ "dato": "2026-12-24",
+ "vurdert": 120,
+ "aktor": {
+  "riktige": 117,
+  "n": 120,
+  "presisjon": 0.975,
+  "wilson95": [
+   0.93,
+   0.99
+  ],
+  "per_stratum": {
+   "etat": {
+    "riktige": 15,
+    "n": 15
+   },
+   "hjemmel_sikker": {
+    "riktige": 78,
+    "n": 80
+   },
+   "hjemmel_usikker": {
+    "riktige": 24,
+    "n": 25
+   }
+  },
+  "feil": [
+   {
+    "id": "kt056",
+    "regel": "kommune-t:brann-nettside-nordmore-redning-se-sine",
+    "vurdering": "feil",
+    "grunnlag": "Lenken går til Nordmøre og Romsdal brann og redning IKS (NORBR), som eier tjenestene og skjemaene (fyrverkeri, feiing, bål). Etter regelen for lenke- og samleskjema er IKS-et den ansvarlige. Den rene lenken trenger ingen hjemmel."
+   },
+   {
+    "id": "kt099",
+    "regel": "kommune-k:tt-kort",
+    "vurdering": "uavklart",
+    "grunnlag": "TT-ordningen er ikke lovfestet. Den bygger på fylkeskommunale retningslinjer og budsjett, så «uten lovhjemmel» er riktig."
+   },
+   {
+    "id": "kt113",
+    "regel": "kommune-k:pamelding-arrangement",
+    "vurdering": "feil",
+    "grunnlag": "Skjemaet skal etter dokumentet sendes til lensmannskontoret, så det er politiet som mottar og behandler saken, ikke kommunen. Ordningen har klar hjemmel i politiloven § 11 og den lokale politivedtekten."
+   }
+  ]
+ },
+ "hjemmel": {
+  "riktige": 75,
+  "n": 83,
+  "presisjon": 0.904,
+  "wilson95": [
+   0.82,
+   0.95
+  ],
+  "per_stratum": {
+   "hjemmel_sikker": {
+    "riktige": 72,
+    "n": 80
+   },
+   "etat": {
+    "riktige": 3,
+    "n": 3
+   }
+  },
+  "feil": [
+   {
+    "id": "kt026",
+    "regel": "kommune-k:feiing-fyringsanlegg",
+    "vurdering": "delvis",
+    "grunnlag": "Gebyrfritaket gjelder feie- og tilsynsgebyret, som har hjemmel i brann- og eksplosjonsvernloven § 28 andre ledd og kommunens lokale gebyrforskrift. Forskrift om brannforebygging § 17 (feiing) og § 6 (melding om nytt ildsted) er bare beslektet."
+   },
+   {
+    "id": "kt059",
+    "regel": "kommune-k:horingssvar",
+    "vurdering": "feil",
+    "grunnlag": "En navnesak på høring har hjemmel. Stadnamnlova § 8 første ledd pålegger kommunen å kunngjøre en reist navnesak og gjøre den kjent for dem som har rett til å uttale seg, og § 7 første ledd gjør kommunen til vedtaksorgan for adressenavn, gater, tettsteder og lignende."
+   },
+   {
+    "id": "kt061",
+    "regel": "kommune-k:bli-stottekontakt-avlaster",
+    "vurdering": "feil",
+    "grunnlag": "Evalueringen gjelder et lovbestemt avlastningstiltak etter helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2. Å innhente brukernes erfaringer er en lovbestemt plikt etter § 3-10 andre ledd, så skjemaet er ikke uten hjemmel selv om det er internt."
+   },
+   {
+    "id": "kt090",
+    "regel": "kommune-k:feiing-fyringsanlegg",
+    "vurdering": "delvis",
+    "grunnlag": "Det er § 6 første ledd (meldeplikt ved nytt ildsted eller vesentlige endringer av fyringsanlegget) som er grunnlaget. Den første hjemmelen, § 17 første ledd om feiing, er bare beslektet."
+   },
+   {
+    "id": "kt094",
+    "regel": "kommune-k:horingssvar",
+    "vurdering": "feil",
+    "grunnlag": "Et høringssvar er ikke bare en frivillig henvendelse. Kommunens høringer er i stor grad lovbestemt, særlig planhøringer etter pbl. og forskriftshøringer etter fvl. § 37, så «uten lovhjemmel» holder ikke."
+   },
+   {
+    "id": "kt109",
+    "regel": "kommune-k:ferdigattest-brukstillatelse",
+    "vurdering": "delvis",
+    "grunnlag": "Midlertidig brukstillatelse har hjemmel i pbl. § 21-10 tredje ledd. Den første hjemmelen, første ledd om ferdigattest, er bare beslektet og står først."
+   },
+   {
+    "id": "kt113",
+    "regel": "kommune-k:pamelding-arrangement",
+    "vurdering": "feil",
+    "grunnlag": "Skjemaet skal etter dokumentet sendes til lensmannskontoret, så det er politiet som mottar og behandler saken, ikke kommunen. Ordningen har klar hjemmel i politiloven § 11 og den lokale politivedtekten."
+   },
+   {
+    "id": "kt120",
+    "regel": "kommune-k:feiing-fyringsanlegg",
+    "vurdering": "delvis",
+    "grunnlag": "Melding om eldstad hører under § 6 første ledd (meldeplikt ved installasjon av nytt ildsted). Den første hjemmelen, § 17 om feiing, er bare beslektet."
+   }
+  ]
+ },
+ "hjemmel_etter_innsnevring": {
+  "riktige": 74,
+  "n": 77,
+  "presisjon": 0.961,
+  "wilson95": [
+   0.89,
+   0.99
+  ],
+  "merk": "Samme utvalg som avdekket feilen; optimistisk."
+ }
+}

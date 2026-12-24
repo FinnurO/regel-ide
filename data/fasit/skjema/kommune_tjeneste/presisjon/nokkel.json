@@ -1,0 +1,1205 @@
+{
+ "kilde": "kommune_tjeneste",
+ "nokkel": [
+  {
+   "id": "kt001",
+   "handling_id": "38c9fbaa-754e-4f85-acf6-5e8ee9ab96c1",
+   "ekstern_kilde_id": "95731d8f-d013-40ce-8a1c-01376c35dd59",
+   "klynge": "t:flere-hos-miljodirektoratet-miljodirektoratets-skjemae",
+   "regel": "kommune-ekstern-lenke-38c9fbaa",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt002",
+   "handling_id": "96e396a5-3daa-4829-8ae7-5ef4d873ab92",
+   "ekstern_kilde_id": "98f21139-e14f-416d-abd2-78ac5353a186",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "kommune-k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt003",
+   "handling_id": "001cb5db-ef85-4582-b167-a91145be70a7",
+   "ekstern_kilde_id": "0390ffb9-5826-4355-a86a-49b6d1e1682f",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "kommune-k:helse-omsorgstjenester",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt004",
+   "handling_id": "db258c7f-0de2-4c11-b5d6-e54bd6cce1e2",
+   "ekstern_kilde_id": "617c6855-dc52-45a0-bb32-94e3362cd8ca",
+   "klynge": "k:tilskudd-annet",
+   "regel": "kommune-k:tilskudd-annet",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt005",
+   "handling_id": "27eb0c6b-4b34-480f-96e6-a99ad29ce92f",
+   "ekstern_kilde_id": "8e3421ed-8e43-404e-a833-6eb9d0bee1c0",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "kommune-k:parkering-forflytningshemmede",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt006",
+   "handling_id": "a8b6c5b3-688b-4dcd-9886-2df09203ec66",
+   "ekstern_kilde_id": "9dc1ff76-69b4-4352-b0cf-21e8ddbbd2bb",
+   "klynge": "k:serveringsbevilling",
+   "regel": "kommune-k:serveringsbevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt007",
+   "handling_id": "7f9a0750-d121-4c9a-9aef-6d29efbee610",
+   "ekstern_kilde_id": "4ed0c03d-bac0-470e-8ff5-15c7d01c1aa9",
+   "klynge": "k:vigsel",
+   "regel": "kommune-k:vigsel",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt008",
+   "handling_id": "9bb22742-43a8-4785-be45-bc71d3e112fe",
+   "ekstern_kilde_id": "68b58096-3472-453c-a121-fc0bda6968cb",
+   "klynge": "k:skjenkebevilling-ambulerende",
+   "regel": "kommune-k:skjenkebevilling-ambulerende",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt009",
+   "handling_id": "e7d3f54a-1163-4357-b85a-51f11052c747",
+   "ekstern_kilde_id": "f5c53455-78b9-4000-ae0e-b1eac46d7d5d",
+   "klynge": "k:serveringsbevilling",
+   "regel": "kommune-k:serveringsbevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt010",
+   "handling_id": "0a7bb79b-d334-4c11-a551-7844fe0ba0c5",
+   "ekstern_kilde_id": "6289ba24-4d44-433f-918f-68b2ab22d300",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt011",
+   "handling_id": "2f6ad471-ea54-4ca9-9161-d0cd26084da2",
+   "ekstern_kilde_id": "30972002-5d6b-4b08-bcc4-25f35ff1b540",
+   "klynge": "t:husbanken-lan",
+   "regel": "kommune-t:husbanken-lan-lenke-husbanken",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt012",
+   "handling_id": "c30681a6-e60e-44d7-a2bc-5fa964c1f419",
+   "ekstern_kilde_id": "c342e7e0-9c51-45a9-9166-d76bc052674a",
+   "klynge": "k:vigsel",
+   "regel": "kommune-k:vigsel",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt013",
+   "handling_id": "0398bd62-18f2-464f-8d7c-066f546a564c",
+   "ekstern_kilde_id": "ca2e0951-8b4f-4eee-bbd7-78721703f321",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd-lenke-bufdir",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt014",
+   "handling_id": "556f6989-cbb3-4d65-be56-75ccdce9f1d3",
+   "ekstern_kilde_id": "203cfc2a-14b6-4937-b930-27b269ff0c6f",
+   "klynge": "k:vilt-felling",
+   "regel": "kommune-k:vilt-felling-lenke-milj-direktoratet",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt015",
+   "handling_id": "255ce3d7-ee7c-480b-8f56-04e377a0ae87",
+   "ekstern_kilde_id": "873feb72-6b02-43eb-9637-e8b63c883af9",
+   "klynge": "k:serveringsbevilling",
+   "regel": "kommune-k:serveringsbevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt016",
+   "handling_id": "f8e70166-07e9-4ac4-a5d5-2e6a4b17aede",
+   "ekstern_kilde_id": "02b014c0-0283-44fe-a34b-de799827024e",
+   "klynge": "k:omsorgsstonad",
+   "regel": "kommune-k:omsorgsstonad",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt017",
+   "handling_id": "8cb4a8ac-eb82-41fb-823f-06ec9554d4fc",
+   "ekstern_kilde_id": "8046a28f-b1ab-4ac6-bc1c-a6d58c925d93",
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "regel": "kommune-k:barnehage-spesialpedagogisk",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt018",
+   "handling_id": "3c7097b3-64d6-487f-bc07-ac16ed336cc4",
+   "ekstern_kilde_id": "a30bb757-3c18-43a2-b00a-20e64323bd0e",
+   "klynge": "k:voksen-grunnskole",
+   "regel": "kommune-k:voksen-grunnskole",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt019",
+   "handling_id": "3c8fcf89-3eee-4260-a5ff-b107238f883a",
+   "ekstern_kilde_id": "c7339d89-98f5-41e5-a23a-de699f225776",
+   "klynge": "k:skole-barnehage-godkjenning-miljo",
+   "regel": "kommune-k:skole-barnehage-godkjenning-miljo",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt020",
+   "handling_id": "188b6377-ee01-4448-8296-2bc9f3a6bad7",
+   "ekstern_kilde_id": "dbd448f1-60ef-4e77-911e-0db774ae1cb4",
+   "klynge": "k:frisor-tatovering",
+   "regel": "kommune-k:frisor-tatovering",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt021",
+   "handling_id": "b7b2c58f-ea0d-419d-857a-b60c1edf46ec",
+   "ekstern_kilde_id": "efd5fb98-9916-44e2-b86e-15be7cf37a97",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "kommune-k:alkohol-omsetningsoppgave",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt022",
+   "handling_id": "1da23b95-0abe-478a-b70e-3f585c234c1c",
+   "ekstern_kilde_id": "c178f564-23ea-44d9-aee1-bd8a53f1f92f",
+   "klynge": "k:avkjorsel",
+   "regel": "kommune-k:avkjorsel-lenke-statens-vegvesen",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt023",
+   "handling_id": "fa8e7e31-15dd-4c94-8ebf-34b3b53fbb9c",
+   "ekstern_kilde_id": "375cc683-7292-40f3-9062-b35e3fc640d3",
+   "klynge": "k:kulturpris-forslag",
+   "regel": "kommune-k:kulturpris-forslag",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt024",
+   "handling_id": "7bb100e1-9de9-41b2-a4c4-3de91e2aed69",
+   "ekstern_kilde_id": "cdb48cf0-bb2d-4390-a2ac-f202beaa4f5d",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "kommune-k:parkering-forflytningshemmede",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt025",
+   "handling_id": "d60ce9b6-4b91-49b4-a123-df50006fcfba",
+   "ekstern_kilde_id": "b8a8f494-2016-4a15-88aa-c5b3629e2625",
+   "klynge": "k:kulturpris-forslag",
+   "regel": "kommune-k:kulturpris-forslag",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt026",
+   "handling_id": "be21e5b1-b829-40c2-ae94-0554e0e5170a",
+   "ekstern_kilde_id": "5136b9ea-a7fb-4b79-8b51-d95985e250b0",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "kommune-k:feiing-fyringsanlegg",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt027",
+   "handling_id": "f882c2b2-9cea-4856-92e6-a07f7a217821",
+   "ekstern_kilde_id": "718735b4-ab42-4ab5-899e-f3eda0cc3f3d",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "kommune-k:serverings-og-skjenkebevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt028",
+   "handling_id": "21fa7b13-011b-459e-a0ee-f572428904ec",
+   "ekstern_kilde_id": "5acd8dc5-41bb-4436-980d-90d231f9dcce",
+   "klynge": "k:skjenkebevilling-ambulerende",
+   "regel": "kommune-k:skjenkebevilling-ambulerende",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt029",
+   "handling_id": "3018ebd5-6e19-430a-8f43-058d1fc342c0",
+   "ekstern_kilde_id": "1dced95c-b782-4505-a945-f70e0d66714f",
+   "klynge": "k:samleside-skjema",
+   "regel": "kommune-k:samleside-skjema",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt030",
+   "handling_id": "a2581b40-b466-46b2-954c-6f400fd1fcc6",
+   "ekstern_kilde_id": "3b1a7662-473a-47b2-962d-5dfc90400fb1",
+   "klynge": "k:vigsel-provingsattest",
+   "regel": "kommune-k:vigsel-provingsattest",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt031",
+   "handling_id": "e86d9c44-09a1-4166-b8e0-bc4ed14346c6",
+   "ekstern_kilde_id": "140548fd-af47-4233-b5a6-cd2ce9d8dede",
+   "klynge": "k:vannmaler",
+   "regel": "kommune-k:vannmaler",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt032",
+   "handling_id": "c3183a0b-a17f-4431-85c6-c5aa2408849b",
+   "ekstern_kilde_id": "c69aec2a-c2cd-4053-a932-cc8305e58c5f",
+   "klynge": "k:leie-lokaler-anlegg",
+   "regel": "kommune-k:leie-lokaler-anlegg",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt033",
+   "handling_id": "0158bc51-0625-46e7-bc23-245105ba05eb",
+   "ekstern_kilde_id": "928acb72-5001-4432-8cda-f588d3446cbf",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "kommune-k:individuell-plan-koordinator",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt034",
+   "handling_id": "ad1ce703-8a5d-4644-bea4-c38f18b66a9d",
+   "ekstern_kilde_id": "0733b44a-e02d-4865-9745-49fab7af7b16",
+   "klynge": "k:skjenkebevilling-enkelt-anledning",
+   "regel": "kommune-k:skjenkebevilling-enkelt-anledning",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt035",
+   "handling_id": "24338142-d1f8-400e-9c77-1054286f718c",
+   "ekstern_kilde_id": "97444050-336e-4e5d-a11f-99978fe62f95",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "kommune-k:landbruk-tilskudd",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt036",
+   "handling_id": "d690f1aa-4fa2-4b37-861d-101f9381f571",
+   "ekstern_kilde_id": "0589a3ed-1346-4102-a6c3-49f9470728bb",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "kommune-k:alkohol-omsetningsoppgave",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt037",
+   "handling_id": "709c5007-cee2-4810-89cd-a5b9290c5e74",
+   "ekstern_kilde_id": "1afab7fc-d150-4d96-8876-86c8d0864a8a",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "kommune-k:serverings-og-skjenkebevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt038",
+   "handling_id": "44776df8-9a56-4f18-96c1-07bd4cea6125",
+   "ekstern_kilde_id": "65619cba-ef92-4bf8-8b6e-b2fef35cb366",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "kommune-k:individuell-plan-koordinator",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt039",
+   "handling_id": "5e51fe26-5205-4509-88ed-986ecbbebe12",
+   "ekstern_kilde_id": "17ceb330-897d-4af4-87fa-606e2b011509",
+   "klynge": "k:skole-bytte",
+   "regel": "kommune-k:skole-bytte",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt040",
+   "handling_id": "c48cc725-e2fb-4055-bf74-9ecc95675606",
+   "ekstern_kilde_id": "45868a7b-4b46-488a-a00a-25f00916b5d8",
+   "klynge": "k:kontaktskjema",
+   "regel": "kommune-k:kontaktskjema",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt041",
+   "handling_id": "f6ff5658-844f-4eeb-b84f-72f355a16bd3",
+   "ekstern_kilde_id": "d07e4739-422f-4478-850a-f1ab039c6405",
+   "klynge": "k:barnehage-plass",
+   "regel": "kommune-k:barnehage-plass",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt042",
+   "handling_id": "de7cdc92-f9ff-4743-8f2b-133992bb7894",
+   "ekstern_kilde_id": "cd44d19f-c59f-4cc6-80fb-c7b12035bc1f",
+   "klynge": "k:bosetting-flyktninger",
+   "regel": "kommune-k:bosetting-flyktninger",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt043",
+   "handling_id": "db7de846-fa29-48c2-8ce6-bca3b8c89892",
+   "ekstern_kilde_id": "bc755967-b887-4d00-ae41-74ec4101a01b",
+   "klynge": "k:kontaktskjema",
+   "regel": "kommune-k:kontaktskjema",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt044",
+   "handling_id": "1ab56153-b096-4dae-88f2-fadeb7a7d0fd",
+   "ekstern_kilde_id": "31627df9-d29d-4677-a6ba-7a3a84feae96",
+   "klynge": "t:eigedom-skjemaportal-tinglysing",
+   "regel": "kommune-ekstern-lenke-1ab56153",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt045",
+   "handling_id": "b79a06b4-8731-4291-8fd4-67b4c6555c08",
+   "ekstern_kilde_id": "99d12e25-9a7f-41ba-8579-642765183bae",
+   "klynge": "k:bevilling-styrer-stedfortreder",
+   "regel": "kommune-k:bevilling-styrer-stedfortreder",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt046",
+   "handling_id": "5185ba7e-f7e7-4211-8b5c-fe4f13b0078b",
+   "ekstern_kilde_id": "8380f047-6c86-48b6-8bc9-adf074d0630e",
+   "klynge": "t:landbruk-produksjonstilskot",
+   "regel": "kommune-ekstern-lenke-5185ba7e",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt047",
+   "handling_id": "b8b734ea-0adb-4a23-a5c0-00d72907626f",
+   "ekstern_kilde_id": "725296d1-67d6-4877-a468-c02585f85820",
+   "klynge": "t:diverse-miljodirektoratet",
+   "regel": "kommune-ekstern-lenke-b8b734ea",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt048",
+   "handling_id": "173e2421-52e0-4f0a-a664-f913f6939d95",
+   "ekstern_kilde_id": "45ab1032-f609-4879-8dab-fcf1c2c6ab28",
+   "klynge": "t:avstandserklaering",
+   "regel": "kommune-t:avstandserklaering",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt049",
+   "handling_id": "cb49ff11-53c4-4b90-9c7d-cfad461df278",
+   "ekstern_kilde_id": "0fdc47b1-c446-4ea5-93ba-bb3cdf23b43d",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "kommune-k:barnehage-redusert-betaling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt050",
+   "handling_id": "7bc87800-a13e-4b79-8e8f-e2efac9fca97",
+   "ekstern_kilde_id": "18bab342-5c1e-4814-8913-afd93012f786",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt051",
+   "handling_id": "4a46b2f7-2450-4430-84f0-3ad31f83808b",
+   "ekstern_kilde_id": "ef328109-8591-40d4-a5c8-a68d09036db3",
+   "klynge": "t:eigedom-erklaering-fast-rettar",
+   "regel": "kommune-ekstern-lenke-4a46b2f7",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt052",
+   "handling_id": "6216adab-5edf-447c-b65b-4cc4ef42aff7",
+   "ekstern_kilde_id": "f9611535-c969-4a09-83c4-8cea0d126afc",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt053",
+   "handling_id": "467d336d-63f7-4b31-8d46-0c04a075e6b8",
+   "ekstern_kilde_id": "06788c0c-5d8e-44b8-bb62-8f618b0f202a",
+   "klynge": "t:bidrag-julegave",
+   "regel": "kommune-restklynger",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt054",
+   "handling_id": "66eebc96-8caf-45fc-ba23-68bd4ff5433d",
+   "ekstern_kilde_id": "2705877a-da15-40fe-bef0-24a056597e52",
+   "klynge": "t:eiendom-skjote",
+   "regel": "kommune-t:eiendom-skjote-lenke-kartverket",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt055",
+   "handling_id": "91d505fe-d2ab-4dc2-ac15-495a6b2fe95f",
+   "ekstern_kilde_id": "92f5c85b-d314-48f6-9e45-78775b2cca43",
+   "klynge": "k:helse-omsorg-klage",
+   "regel": "kommune-k:helse-omsorg-klage-lenke-statsforvalteren",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt056",
+   "handling_id": "95aa3c12-9e45-40c4-aa33-02a5c6b83c7e",
+   "ekstern_kilde_id": "e7ed70c7-f174-44ba-a7ab-1ba3f7054edc",
+   "klynge": "t:brann-nettside-nordmore-redning-se-sine",
+   "regel": "kommune-t:brann-nettside-nordmore-redning-se-sine",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt057",
+   "handling_id": "1b331a3a-9a51-4c09-a696-b1ba95fbfa38",
+   "ekstern_kilde_id": "ab336295-82c0-40dc-b02d-11685c1aee30",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "kommune-k:alkohol-omsetningsoppgave",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt058",
+   "handling_id": "5a2ffd65-bb96-4519-af57-5b68a1726823",
+   "ekstern_kilde_id": "16217307-139a-48e3-87bb-42affbc0ae2e",
+   "klynge": "k:fyrverkeri-handel",
+   "regel": "kommune-k:fyrverkeri-handel",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt059",
+   "handling_id": "b418b06f-64c1-42ef-8fcc-76b21380ffb1",
+   "ekstern_kilde_id": "0574607d-6d90-49c4-b6be-4070ebc63956",
+   "klynge": "k:horingssvar",
+   "regel": "kommune-k:horingssvar",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt060",
+   "handling_id": "c2285303-e7b1-4745-b604-7f0bec17794f",
+   "ekstern_kilde_id": "7595edff-a926-42d7-8d5f-44f5d5d777d4",
+   "klynge": "k:va-tilknytning",
+   "regel": "kommune-k:va-tilknytning",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt061",
+   "handling_id": "9617d6f3-6748-401f-bb23-e482b3fca546",
+   "ekstern_kilde_id": "baa4d508-3c56-4bc6-b83b-1502b7ec09de",
+   "klynge": "k:bli-stottekontakt-avlaster",
+   "regel": "kommune-k:bli-stottekontakt-avlaster",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt062",
+   "handling_id": "cc3e8a6e-226d-4924-a314-3e225789a6fa",
+   "ekstern_kilde_id": "06e5d9c9-b0ec-4717-b85f-29a655e0263f",
+   "klynge": "t:evaluering-tildelt-tilretteleggingsressurs",
+   "regel": "kommune-restklynger",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt063",
+   "handling_id": "adcfb6bf-b850-4af0-9ce4-83f1288f5723",
+   "ekstern_kilde_id": "54ea63e9-ed71-4afc-85da-26f378c530bd",
+   "klynge": "k:leksehjelp",
+   "regel": "kommune-k:leksehjelp",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt064",
+   "handling_id": "3cb3a370-7b6b-42a3-8ac4-2937874fe06f",
+   "ekstern_kilde_id": "ef0bd61c-483d-4701-86cd-5ae6ef63c788",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt065",
+   "handling_id": "fb5f57d7-6b47-4e51-9075-c71ffff694ef",
+   "ekstern_kilde_id": "199cef79-af59-4d82-a5c3-a3e724b09ba9",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "kommune-k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt066",
+   "handling_id": "44666630-654b-47ee-9406-c305efbaa6d4",
+   "ekstern_kilde_id": "80d207f4-ce14-40db-b943-f0020b37a0ef",
+   "klynge": "k:kulturskole",
+   "regel": "kommune-k:kulturskole",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt067",
+   "handling_id": "ebcf41f8-c52e-4641-8f36-4ad9ce5627bd",
+   "ekstern_kilde_id": "7862cd4d-88aa-4564-a406-bf2e843e5a16",
+   "klynge": "k:frisor-tatovering",
+   "regel": "kommune-k:frisor-tatovering",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt068",
+   "handling_id": "491ffc89-f7d8-4355-8b71-b3457c0915b3",
+   "ekstern_kilde_id": "b3e37916-99d3-463f-9404-889c412693e6",
+   "klynge": "k:avkjorsel",
+   "regel": "kommune-k:avkjorsel-lenke-statens-vegvesen",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt069",
+   "handling_id": "5f4d803f-2507-475b-aeb8-a57f77ecc386",
+   "ekstern_kilde_id": "7862ba81-798f-43c1-ad86-7d15d0cf105a",
+   "klynge": "k:matrikkel-retting",
+   "regel": "kommune-k:matrikkel-retting",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt070",
+   "handling_id": "f83c7859-fbd9-4423-8cdb-40e6e82c7315",
+   "ekstern_kilde_id": "3f29cf2b-6acf-4b4d-8d44-4c59fbbd12e6",
+   "klynge": "t:ettergivelse-nedsettelse-skatt-utsettelse",
+   "regel": "kommune-t:ettergivelse-nedsettelse-skatt-utsettelse",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt071",
+   "handling_id": "09baaa4d-062c-410b-9311-ae2d8a9026c7",
+   "ekstern_kilde_id": "4f8fe398-7085-46c5-b20a-fc49b51047c1",
+   "klynge": "k:serveringsbevilling",
+   "regel": "kommune-k:serveringsbevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt072",
+   "handling_id": "dc454e0e-490b-4da4-971a-0632d400b2f8",
+   "ekstern_kilde_id": "8e71f9c0-5a35-4495-9a70-4541184cdfd6",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "kommune-k:helse-omsorgstjenester",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt073",
+   "handling_id": "792813ef-abf7-4ef3-a4d1-5af3356195c2",
+   "ekstern_kilde_id": "18f5c82b-9780-4ee3-b1b4-8bedd9fd6707",
+   "klynge": "t:eigedom-erklaering-fast-rett",
+   "regel": "kommune-ekstern-lenke-792813ef",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt074",
+   "handling_id": "93d6c73a-518b-4d4d-990a-13cb14a097dd",
+   "ekstern_kilde_id": "9cb9312e-1f69-45d7-a6be-b01b73176eed",
+   "klynge": "t:friluft-natur",
+   "regel": "kommune-restklynger",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt075",
+   "handling_id": "2285fec9-a968-42ff-b344-f3a8eb762cb5",
+   "ekstern_kilde_id": "cb22842a-c028-49b9-8052-c2b42e4a84ab",
+   "klynge": "k:ferdigattest-brukstillatelse",
+   "regel": "kommune-k:ferdigattest-brukstillatelse",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt076",
+   "handling_id": "13063d66-33e0-4c83-9e29-e3b2f5742141",
+   "ekstern_kilde_id": "21b446b7-3d69-401a-8932-f967377bba93",
+   "klynge": "t:andoy-sommerlyst",
+   "regel": "kommune-restklynger",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt077",
+   "handling_id": "91c00dc8-1408-4769-92a7-e8fb61690f44",
+   "ekstern_kilde_id": "d3680609-7abe-49b2-af08-b87429e59fd8",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt078",
+   "handling_id": "fa84ae0c-dc8c-4517-977f-c066aeddc2d0",
+   "ekstern_kilde_id": "4aeec0f5-8332-4198-9ce3-78cdda061f65",
+   "klynge": "k:pamelding-arrangement",
+   "regel": "kommune-k:pamelding-arrangement",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt079",
+   "handling_id": "522a60ad-f13e-42df-ad3f-5c0c4c6a129f",
+   "ekstern_kilde_id": "bcfa7f72-9c7e-44f7-8cac-d52ba4740fae",
+   "klynge": "k:klage-enkeltvedtak",
+   "regel": "kommune-k:klage-enkeltvedtak",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt080",
+   "handling_id": "859b7eb5-c70a-4705-a25c-57584a53d370",
+   "ekstern_kilde_id": "ea19905e-27b8-4a72-8dc4-08ee1233868c",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "kommune-k:feiing-fyringsanlegg",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt081",
+   "handling_id": "48c803a1-1cab-4db3-b1b1-2d3ae1c8c916",
+   "ekstern_kilde_id": "2388f818-3098-4d25-ac31-7da77eb142c5",
+   "klynge": "k:skjenkebevilling-ambulerende",
+   "regel": "kommune-k:skjenkebevilling-ambulerende",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt082",
+   "handling_id": "53358658-9849-40db-a1d2-d35664da7b0a",
+   "ekstern_kilde_id": "ef4a000f-267d-45e0-a186-679cc6d583a9",
+   "klynge": "k:bevilling-endring",
+   "regel": "kommune-k:bevilling-endring",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt083",
+   "handling_id": "361c2dde-8398-4a6b-8979-fe82ac9b812d",
+   "ekstern_kilde_id": "f6d66bc8-8736-402b-a940-eebd03c32214",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt084",
+   "handling_id": "ab68dffa-b61e-4b6b-b57b-a6b33fa5ce76",
+   "ekstern_kilde_id": "9f173419-748e-465b-be58-3efcdda8cbb5",
+   "klynge": "k:forhandskonferanse",
+   "regel": "kommune-k:forhandskonferanse",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt085",
+   "handling_id": "f0334bda-1bdd-413b-8acf-8e9de9014691",
+   "ekstern_kilde_id": "d009a653-daee-4c6c-a81d-bbb476957eed",
+   "klynge": "k:arbeidsgiver-internt",
+   "regel": "kommune-k:arbeidsgiver-internt",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt086",
+   "handling_id": "cb6d02e7-0903-46bc-9d06-7fc8d12ab40d",
+   "ekstern_kilde_id": "3e92744a-c9c5-4cef-8a29-8f14adbb2ded",
+   "klynge": "k:norsk-samfunnskunnskap",
+   "regel": "kommune-k:norsk-samfunnskunnskap",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt087",
+   "handling_id": "ded46803-7b76-4ff9-b291-b6f319cc4e4c",
+   "ekstern_kilde_id": "30413765-c5b6-4c9a-918a-f0eaa07a8ba8",
+   "klynge": "k:psykisk-helse-rus",
+   "regel": "kommune-k:psykisk-helse-rus-lenke-statsforvalteren",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt088",
+   "handling_id": "80429563-5cb1-4e99-8123-18302ea78ced",
+   "ekstern_kilde_id": "45c1ea64-dea4-48e5-b358-d15c056280b3",
+   "klynge": "k:testskjema",
+   "regel": "kommune-k:testskjema",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt089",
+   "handling_id": "9e9c2ad7-0241-4b02-a2e6-d6785cf7bcd0",
+   "ekstern_kilde_id": "04f9db88-c8e9-4a12-bb8a-be74bb310aa3",
+   "klynge": "k:store-arrangement-brann",
+   "regel": "kommune-k:store-arrangement-brann",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt090",
+   "handling_id": "8f324564-374e-4016-96b1-ca007b97c1c0",
+   "ekstern_kilde_id": "9861936c-b255-4775-90f4-867775e7cd01",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "kommune-k:feiing-fyringsanlegg",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt091",
+   "handling_id": "aee97346-eefa-4119-bb3d-ffb8ae4088a9",
+   "ekstern_kilde_id": "09623bae-2cf3-4d00-8c29-122086b53c17",
+   "klynge": "k:skolestart-utsatt-tidlig",
+   "regel": "kommune-k:skolestart-utsatt-tidlig",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt092",
+   "handling_id": "a1fb422a-59d5-48bf-be98-dcb80ab40243",
+   "ekstern_kilde_id": "3e9a0d55-3268-4a1b-8bf8-e39120f36adb",
+   "klynge": "k:eiendomsskatt-ettergivelse",
+   "regel": "kommune-k:eiendomsskatt-ettergivelse",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt093",
+   "handling_id": "0cbd8c3b-a642-4c12-8535-4fa4ebb983e6",
+   "ekstern_kilde_id": "67a4a81f-d95f-4f13-a5be-9d3c638682ed",
+   "klynge": "k:bli-stottekontakt-avlaster",
+   "regel": "kommune-k:bli-stottekontakt-avlaster",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt094",
+   "handling_id": "089bc9e0-3b85-49ec-863b-9c62672958c4",
+   "ekstern_kilde_id": "703c79ad-b3fd-498b-9269-2037a5cd67a5",
+   "klynge": "k:horingssvar",
+   "regel": "kommune-k:horingssvar",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt095",
+   "handling_id": "44e67d7c-782f-4295-8024-18fd85f7e21a",
+   "ekstern_kilde_id": "217cbd38-2747-4caa-8cf3-25b06e64473d",
+   "klynge": "k:startlan",
+   "regel": "kommune-k:startlan",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt096",
+   "handling_id": "84edef4f-6f85-4917-8661-4d6efb1ff32a",
+   "ekstern_kilde_id": "d708ef47-7c01-47cb-bb74-b6426d30a1e4",
+   "klynge": "k:frivillighet-registrering",
+   "regel": "kommune-k:frivillighet-registrering",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt097",
+   "handling_id": "03fded14-818f-40a6-af09-1137b70ae0d4",
+   "ekstern_kilde_id": "5b1697e4-7ae8-447e-811b-df520df17261",
+   "klynge": "k:motorferdsel",
+   "regel": "kommune-k:motorferdsel",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt098",
+   "handling_id": "ce92c7dd-b715-4802-b571-5c2f6ae1741c",
+   "ekstern_kilde_id": "e16feec6-620b-46ae-a6bf-feaf214d542c",
+   "klynge": "t:adopsjon-rettleiing",
+   "regel": "kommune-ekstern-lenke-ce92c7dd",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt099",
+   "handling_id": "b752d391-69a8-4d9a-9450-539243c115be",
+   "ekstern_kilde_id": "475380ec-6825-4b30-9ec7-5eb8b07391d7",
+   "klynge": "k:tt-kort",
+   "regel": "kommune-k:tt-kort",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt100",
+   "handling_id": "8b33cea6-fe8e-42eb-b842-a06984cb1ea7",
+   "ekstern_kilde_id": "bf87c68d-e7ba-47b6-ab63-d7297b69f70b",
+   "klynge": "k:fyrverkeri-handel",
+   "regel": "kommune-k:fyrverkeri-handel",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt101",
+   "handling_id": "c1527e5d-bd14-43b7-9258-89da694d90ad",
+   "ekstern_kilde_id": "cd9ccb1f-c34e-4097-a788-a295bbd7687c",
+   "klynge": "k:salgsbevilling",
+   "regel": "kommune-k:salgsbevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt102",
+   "handling_id": "b5ade02d-fc8f-4180-b10d-89e88318b1b4",
+   "ekstern_kilde_id": "d511c891-9446-40e9-b4a3-24cfe78aa6ea",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt103",
+   "handling_id": "bebdfa58-2f6b-4a69-be48-d3c79fed76e0",
+   "ekstern_kilde_id": "67198caa-06f5-45c1-8227-7eee204f5e05",
+   "klynge": "k:oljetank",
+   "regel": "kommune-k:oljetank",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt104",
+   "handling_id": "b3a4082e-c4de-43d2-9ce8-816d6cdd8796",
+   "ekstern_kilde_id": "18536328-bea9-411b-9889-7d2f7224d952",
+   "klynge": "k:innsyn-offentleglova",
+   "regel": "kommune-k:innsyn-offentleglova",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt105",
+   "handling_id": "732cbe38-e317-41b8-8bbf-d5811f258bbe",
+   "ekstern_kilde_id": "02a9bbf3-4183-486a-b85b-37d78b4a0277",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "kommune-k:kultur-tilskudd",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt106",
+   "handling_id": "59235195-6362-4717-b259-b685dfbba3bb",
+   "ekstern_kilde_id": "373b0b2e-57a0-4e80-a2cf-c51ff56d0369",
+   "klynge": "k:badeanlegg",
+   "regel": "kommune-k:badeanlegg",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt107",
+   "handling_id": "4be35cc3-dd5d-4895-858e-5f0eefd652bc",
+   "ekstern_kilde_id": "1f43de5a-e213-492e-b88d-352d6aaac2d9",
+   "klynge": "t:minnegave-retningslinje",
+   "regel": "kommune-restklynger",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt108",
+   "handling_id": "ed78e793-81a7-4b85-9332-6416ddbc1b38",
+   "ekstern_kilde_id": "8b7df14e-25d9-4b27-94d7-7f5540dbf982",
+   "klynge": "k:leksehjelp",
+   "regel": "kommune-k:leksehjelp",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt109",
+   "handling_id": "3aa9a3b0-64fc-4ba5-abc3-460c182e7811",
+   "ekstern_kilde_id": "3fe76bf0-5d42-44da-bc90-97763c3c5120",
+   "klynge": "k:ferdigattest-brukstillatelse",
+   "regel": "kommune-k:ferdigattest-brukstillatelse",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt110",
+   "handling_id": "98e7f01b-3138-40c3-b871-6d7fc30b4c82",
+   "ekstern_kilde_id": "5566b7e8-4fdc-4d28-9fb3-d96f5303949e",
+   "klynge": "k:frisor-tatovering",
+   "regel": "kommune-k:frisor-tatovering",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt111",
+   "handling_id": "2df54d32-f734-49d2-bc8f-675e23d589f3",
+   "ekstern_kilde_id": "df036698-d840-4331-b079-3d476dc58693",
+   "klynge": "t:flyttemelding-folkeregisteret-skatteetaten",
+   "regel": "kommune-t:flyttemelding-folkeregisteret-skatteetaten-lenke-skatteetaten",
+   "stratum": "etat",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt112",
+   "handling_id": "eeaf39dd-4345-44c0-8f29-4c0c35fc88da",
+   "ekstern_kilde_id": "b0692862-f56f-465b-9a4d-640da52174a4",
+   "klynge": "k:graving-kommunal-veg",
+   "regel": "kommune-k:graving-kommunal-veg",
+   "stratum": "hjemmel_usikker",
+   "aktor": "sikker",
+   "hjemmel": "usikker"
+  },
+  {
+   "id": "kt113",
+   "handling_id": "d12a6d4a-cdd5-4df1-bdbd-42cd5ec0c312",
+   "ekstern_kilde_id": "d366387c-b9c0-4c4a-9cae-f5c37da3a14b",
+   "klynge": "k:pamelding-arrangement",
+   "regel": "kommune-k:pamelding-arrangement",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt114",
+   "handling_id": "5cb987d5-0443-4fc7-8f90-5a971d90de16",
+   "ekstern_kilde_id": "ac6c7c30-496e-4b1b-91bf-ea972a05ffec",
+   "klynge": "k:salgsbevilling",
+   "regel": "kommune-k:salgsbevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt115",
+   "handling_id": "322788a7-9593-4f98-9d32-a4c3179070ad",
+   "ekstern_kilde_id": "3785ed33-e72f-42bd-b2c7-2962040accc6",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "kommune-k:serverings-og-skjenkebevilling",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt116",
+   "handling_id": "26abb2ab-eab8-4f43-8499-3767f264a8af",
+   "ekstern_kilde_id": "ac9e3282-a995-4458-8e6b-128ea8dbf65d",
+   "klynge": "k:skolestart-utsatt-tidlig",
+   "regel": "kommune-k:skolestart-utsatt-tidlig",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt117",
+   "handling_id": "5f72fbc8-a577-47a9-962e-5cd30ed546d0",
+   "ekstern_kilde_id": "3217c428-4207-4606-951e-ab643fcf07e3",
+   "klynge": "k:vigsel",
+   "regel": "kommune-k:vigsel",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt118",
+   "handling_id": "cad5a943-74c9-4ca1-988e-01f5e9adebf1",
+   "ekstern_kilde_id": "31318736-20bb-4a42-a8fe-93bbc1d0f271",
+   "klynge": "k:omdisponering-jord",
+   "regel": "kommune-k:omdisponering-jord",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt119",
+   "handling_id": "5aeb04cc-ec54-452d-bd53-da0b9d6db3c9",
+   "ekstern_kilde_id": "545fc072-89e0-4328-9960-0aac716b2076",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "kommune-k:parkering-forflytningshemmede",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  },
+  {
+   "id": "kt120",
+   "handling_id": "27f5f4eb-4339-46ae-8a6a-35fb222aa78d",
+   "ekstern_kilde_id": "175b15d9-874a-4376-a4f8-e8cf5a9bcd94",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "kommune-k:feiing-fyringsanlegg",
+   "stratum": "hjemmel_sikker",
+   "aktor": "sikker",
+   "hjemmel": "sikker"
+  }
+ ]
+}

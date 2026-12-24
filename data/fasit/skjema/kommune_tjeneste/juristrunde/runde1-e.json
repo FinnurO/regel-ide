@@ -1,0 +1,1059 @@
+{
+ "kilde": "kommune_tjeneste",
+ "del": "e",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "vurderinger": [
+  {
+   "id": "t:it-utstyr",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Bestilling av IT-utstyr er en intern bestilling i kommunen som arbeidsgiver, ikke en tjeneste etter lov eller forskrift.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:matrikkelskjema",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/101/nor/§9/ledd-1",
+     "lov": "Matrikkellova",
+     "etikett": "matrikkellova § 9 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/101/nor/§6/ledd-1",
+     "lov": "Matrikkellova",
+     "etikett": "matrikkellova § 6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Skjemaet (Årdal, Lærdal) er et krav om matrikkelføring: krav om matrikulering eller rekvisisjon av oppmålingsforretning, som kommunen behandler som matrikkelstyresmakt. Hvem som kan kreve matrikulering, står i matrikkellova § 9, og kravet om oppmålingsforretning i § 6.",
+   "uklarhet": "Samme skjema dekker også søknad om deling etter pbl. § 20-1 første ledd bokstav m, som har en annen hjemmel; navnet sier ikke hvilken sakstype skjemaet gjelder."
+  },
+  {
+   "id": "t:opplysninge-overforing-samtykke",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13a/ledd-1/punkt-1",
+     "lov": "Forvaltningsloven",
+     "etikett": "fvl. § 13 a nr. 1"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Et samtykke er ikke myndighetsutøvelse, men gir overføringen av taushetsbelagte opplysninger rettsvirkning; etter u13 kobles samtykkeskjema til bestemmelsen som gir samtykket virkning, her forvaltningsloven § 13 a nr. 1.",
+   "uklarhet": "Navnet sier ikke hvilken tjeneste opplysningene overføres fra. Gjelder det helse- og omsorgstjenesten, er grunnlaget helsepersonelloven § 22 i stedet for fvl. § 13 a nr. 1."
+  },
+  {
+   "id": "t:post-send-sikker",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Lenken går til KS SvarUt eDialog, en plattform for sikker post til kommunen. Det er en kontaktkanal og ikke en sakstype med eget rettsgrunnlag; ansvarlig er kommunen som mottar posten.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:provebo",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "PrøveBo (Meråker, Nord-Fron) er etter alt å dømme en tilflyttingsordning der kommunen leier ut en bolig til dem som vil prøve å bo i kommunen [slutning]. Det er privatrettslig leie, ikke midlertidig botilbud etter sosialtjenesteloven § 27 eller boligsosial bistand etter § 15.",
+   "uklarhet": "Skjemasidene viser ikke innholdet uten innlogging, så tolkningen som tilflyttingstiltak er ikke kontrollert mot skjemaet."
+  },
+  {
+   "id": "t:tilgjengelighetserklaering",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2013/06/21/732/nor/§4e/ledd-1",
+     "lov": "Forskrift om universell utforming av IKT-løsninger",
+     "etikett": "uu-forskriften § 4e første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Tilgjengelighetserklæringen er en side kommunen er pålagt å publisere som offentlig virksomhet, med tilbakemeldingsfunksjon, etter forskrift om universell utforming av IKT-løsninger § 4e. Det er informasjon, ikke en søknad, men den har et klart grunnlag i forskrift.",
+   "uklarhet": "Modellen skiller ikke mellom informasjon uten grunnlag og pliktig informasjon med grunnlag i forskrift; her er grunnlaget oppgitt selv om arten er informasjon."
+  },
+  {
+   "id": "k:hund",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2003/07/04/74/nor/§11/ledd-1",
+     "lov": "Hundeloven",
+     "etikett": "hundeloven § 11 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Klyngen har to ulike skjema: melding om hundehold (Nordre Land) og søknad om tildeling av hundeport (Bjerkreim). Melding om hundehold bygger trolig på en lokal forskrift om hundehold etter hundeloven § 11 [slutning].",
+   "uklarhet": "Det er uklart hva «hundeport» er, og om den gjelder en lokal forskrift, et kommunalt anlegg (privatrettslig) eller noe annet. Skjemasidene kan ikke leses uten innlogging. Båndtvangen i § 6, som mønsterlinsen viser, er ikke grunnlaget for noen av skjemaene."
+  },
+  {
+   "id": "k:klage-forhold",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "feil",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§37/ledd-1",
+     "lov": "Forurensningsloven",
+     "etikett": "forurl. § 37 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/29/nor/§14/ledd-1",
+     "lov": "Folkehelseloven",
+     "etikett": "folkehelseloven § 14 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "En klage på forsøpling er en anmodning om pålegg etter forurensningsloven § 37 første ledd; etter tredje ledd er avgjørelsen et enkeltvedtak også når pålegg ikke gis, så meldingen inngår i saksbehandlingen. Klage på bomiljø hører til miljørettet helsevern med pålegg etter folkehelseloven § 14. §§ 7 og 28 er forbudsreglene, ikke kommunens kompetanse.",
+   "uklarhet": "«Klage på bomiljø» (Orkland) kan også være en leietakers klage på kommunal bolig, som er privatrettslig. Klyngen blander to sakstyper med ulik hjemmel."
+  },
+  {
+   "id": "k:skadedyr",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "feil",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/29/nor/§14/ledd-1",
+     "lov": "Folkehelseloven",
+     "etikett": "folkehelseloven § 14 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§37/ledd-1",
+     "lov": "Forurensningsloven",
+     "etikett": "forurl. § 37 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Skadedyr i bolig eller omgivelser er miljørettet helsevern, der kommunen kan pålegge retting etter folkehelseloven § 14 første ledd. Forsøpling i Bjørnafjordens skjema går etter forurensningsloven § 37 første ledd. KI-linsen begynner med forbudet i § 28, som ikke er kommunens kompetanse.",
+   "uklarhet": "Klyngen blander skadedyr (folkehelseloven) og forsøpling (forurensningsloven), så én hjemmel gjelder ikke for begge skjemaene."
+  },
+  {
+   "id": "k:verge",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "statsforvalteren",
+   "forslag": {
+    "monsterlinsen": "delvis",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2010/03/26/9/nor/§56/ledd-1",
+     "lov": "Vergemålsloven",
+     "etikett": "vgml. § 56 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2010/03/26/9/nor/§57/ledd-1",
+     "lov": "Vergemålsloven",
+     "etikett": "vgml. § 57 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Vergemål opprettes av statsforvalteren som lokal vergemålsmyndighet, etter begjæring (vgml. § 56) eller melding fra blant andre kommunens helse- og omsorgstjeneste (§ 57). Evenes lenker til skjemaet på vergemal.no. § 20 er vilkårene for vergemål, ikke grunnlaget for begjæringen. Kommunen er ikke ansvarlig.",
+   "uklarhet": "«Verge – orientering og søknadsskjema» (Namsos) kan være en søknad om å bli verge, som statsforvalteren også behandler, men med et annet grunnlag. Lenken til vergemal.no er ikke registrert som ekstern lenke i kortet."
+  },
+  {
+   "id": "t:altinn-tilgang",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Bestilling av og søknad om tilgang i Altinn er interne bestillinger av roller og rettigheter for ansatte i kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:arbeidsfortjeneste-tapt",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§8-3/ledd-3",
+     "lov": "Kommuneloven",
+     "etikett": "kommuneloven § 8-3 tredje ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Krav om erstatning for tapt arbeidsfortjeneste fremmes av folkevalgte, som har krav på erstatning for tapt inntekt etter kommuneloven § 8-3 tredje ledd, med satser fastsatt i kommunens egen forskrift.",
+   "uklarhet": "Forholdet mellom kommunen og egne folkevalgte er ikke en tjeneste til innbyggerne. «Intern» er brukt, men grunnlaget i lov er oppgitt; modellen har ingen egen art for folkevalgtes rettigheter."
+  },
+  {
+   "id": "t:arbeidsgiva-nytilsette-opplysninga",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Opplysninger fra nytilsatte til kommunen som arbeidsgiver er et internt personalskjema.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:avlop-tilbakeslagsventil",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Melding om tilbakeslagsventil (Ålesund, Haram) hører til abonnementsforholdet mellom kommunen som eier av avløpsnettet og abonnenten. Kravet følger av kommunens abonnementsvilkår, som er privatrettslige standardvilkår, ikke av en meldeplikt i lov eller forskrift [slutning].",
+   "uklarhet": "Det er ikke kontrollert om kommunene har tatt inn kravet i en lokal forskrift; da kan meldingen ha grunnlag i forskrift."
+  },
+  {
+   "id": "t:avslutte-tilgange",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Avslutning av tilganger er en intern IT- og personalrutine i kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:avtale-tjenestetelefon",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Avtale om tjenestetelefon er en avtale mellom kommunen og en ansatt, jf. u06.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:badeplasse",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Lenkene går til informasjonssider om badeplasser på nettstedene til Stange og Løten, ikke til et skjema.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:barn-funksjonsevne-nedsatt-tilrettelegging",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-2",
+     "lov": "Barnehageloven",
+     "etikett": "barnehageloven § 37 andre ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-1",
+     "lov": "Barnehageloven",
+     "etikett": "barnehageloven § 37 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Navnet svarer til barnehageloven § 37: kommunen skal sikre at barn med nedsatt funksjonsevne får et egnet individuelt tilrettelagt barnehagetilbud (første ledd) og fatter vedtak om tilretteleggingen (andre ledd).",
+   "uklarhet": null
+  },
+  {
+   "id": "t:barnehage-arsrapport",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§32/ledd-3",
+     "lov": "Barnehageloven",
+     "etikett": "barnehageloven § 32 tredje ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Kongsvingers skjema er årsrapporten for spesialpedagogisk hjelp til et barn, fylt ut av barnehagen og signert av foresatte. Barnehageloven § 32 tredje ledd krever at det én gang i året utarbeides en skriftlig oversikt over hjelpen og en vurdering av barnets utvikling. Rapporten inngår i kommunens oppfølging av vedtaket etter § 35.",
+   "uklarhet": "Indre Fosens skjema er ikke kontrollert (Acos-siden viser ikke innholdet uten innlogging). Gjelder det en årsmelding fra barnehageeier, er grunnlaget et annet (§ 48)."
+  },
+  {
+   "id": "t:behov-helsetjeneste",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-1/ledd-1",
+     "lov": "Helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 3-1 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": {
+    "lov": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+    "paragraf": "§ 2-1 a",
+    "lovdata_id": "LOV-1999-07-02-63"
+   },
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Melding om behov for helse- og omsorgstjenester (Gran, Ål) er en søknad om tjenester, som pasient- og brukerrettighetsloven § 2-1 a gir rett til. Den loven mangler i korpuset; kommunens plikt til å tilby tjenestene i hol. § 3-1 første ledd er den nærmeste bestemmelsen i korpuset.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:boligtomt",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Søknad om boligtomt gjelder kjøp av tomt fra kommunen som grunneier, som er et privatrettslig salg. Pbl. §§ 20-2 og 21-2 gjelder søknad om byggetillatelse og er ikke grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:brann-nettside-nordmore-redning-se-sine",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Oppføringen er en lenke til nettstedet til Nordmøre brann og redning, ikke et skjema. Brannvesenet er kommunenes (Sunndal, Gjemnes), organisert som et interkommunalt selskap.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:brannobjekte-grunnlagsdata-saerskilte",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2002/06/14/20/nor/§13/ledd-1",
+     "lov": "Brann- og eksplosjonsvernloven",
+     "etikett": "brann- og eksplosjonsvernloven § 13 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Kommunen skal identifisere og føre fortegnelse over særskilte brannobjekter (§ 13 første ledd). Skjemaet samler grunnlagsdataene til denne registreringen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:broyting-private-vegar",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Kommunal brøyting av private veier er en tjeneste kommunen tilbyr etter egne vedtak og avtale med veieierne. Veglova §§ 21 og 22 gjelder utbyggingsselskap for offentlig vei og er klart feil.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:bruk-grunn",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Søknad om bruk av kommunal grunn er normalt en søknad om samtykke fra kommunen som grunneier (leie eller lån av areal), som er privatrettslig.",
+   "uklarhet": "Gjelder bruken offentlig vei eller gate, kan tillatelse etter veglova § 57 eller politivedtekten også være nødvendig. Navnet sier ikke hva slags grunn det gjelder."
+  },
+  {
+   "id": "t:bustadstomt-naeringstomt-reservasjon",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Reservasjon av nærings- eller boligtomt gjelder salg av kommunens tomter, som er privatrettslig. Pbl. §§ 11-5 og 12-1 om arealplaner er ikke grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:bustadtomt",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Søknad om boligtomt gjelder kjøp av tomt fra kommunen som grunneier, som er privatrettslig. Pbl. §§ 20-2 og 21-2 gjelder byggesøknad.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:deg-du-er-helsepersonell-her-registre-tilgjengelig",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Registrering av tilgjengelig helsepersonell er rekruttering til en beredskapsliste for kommunen, ikke en sak etter lov eller forskrift.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:digitale-skjemae",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Lenkene går til oversiktssider over skjema på nettstedene til Stange og Løten.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:digitaliseringsmidle",
+   "art": "tilskudd",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Digitaliseringsmidler (Gjesdal, Malvik) er en kommunal tilskuddspott som bare bygger på kommunale vedtak og retningslinjer, jf. u03.",
+   "uklarhet": "Det er uklart om midlene søkes av lag og foreninger eller av kommunens egne enheter; i siste fall er skjemaet internt."
+  },
+  {
+   "id": "t:din-mening-plansake-si",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§5-2/ledd-2",
+     "lov": "Plan- og bygningsloven",
+     "etikett": "pbl. § 5-2 andre ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "«Si din mening» er innspill til planforslag på høring og offentlig ettersyn. Retten for enhver til å gjøre seg kjent med og uttale seg om forslaget følger av pbl. § 5-2 andre ledd, med nærmere regler for hver plantype.",
+   "uklarhet": "Instruksen regner høringsinnspill som «annet»; det er et modellvalg om innspillet skal kobles til bestemmelsen om offentlig ettersyn eller stå uten lovhjemmel."
+  },
+  {
+   "id": "t:egenbetaling-inntektsforhold-oppgave-over",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/§3/ledd-5",
+     "lov": "Forskrift om egenandel for kommunale helse- og omsorgstjenester",
+     "etikett": "egenandelsforskriften § 3 femte ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§11-2/ledd-1",
+     "lov": "Helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 11-2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Oppgave over inntektsforhold brukes til å fastsette egenandelen for kommunale helse- og omsorgstjenester. Egenandelsforskriften § 3 femte ledd gir kommunen rett til å kreve opplysninger om inntektsforhold; hjemmelen for vederlaget er hol. § 11-2.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:egenmelding-fravaer-kvalifiseringsprogram",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/21/1471/nor/§6/ledd-1",
+     "lov": "Forskrift om kvalifiseringsprogram og kvalifiseringsstønad",
+     "etikett": "kvalifiseringsforskriften § 6 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§36/ledd-1",
+     "lov": "Sosialtjenesteloven",
+     "etikett": "sotjl. § 36 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Egenmelding er definert i forskrift om kvalifiseringsprogram § 6 første ledd som melding til kommunen i arbeids- og velferdsforvaltningen om sykdom. Den avgjør om fraværet gir reduksjon i stønaden etter sotjl. § 36. Ansvarlig er kommunen (NAV-kontorets kommunale del).",
+   "uklarhet": null
+  },
+  {
+   "id": "t:eiendom-kjop",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Kjøp av kommunal eiendom er et privatrettslig salg fra kommunen som eier.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:eiendom-skjote",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Kartverket (org.nr. 971040238)",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+     "lov": "Tinglysingsloven",
+     "etikett": "tingl. § 12 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§1/ledd-1",
+     "lov": "Tinglysingsloven",
+     "etikett": "tingl. § 1 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [
+    {
+     "til": "Kartverket",
+     "ansvarlig": "Kartverket",
+     "grunnlag": "Skjøtet sendes til tinglysing i grunnboken, som hører under registerførere i Statens kartverk (tingl. § 1 første ledd). Kommunen lenker bare til skjemaet."
+    }
+   ],
+   "grunnlag": "Begge skjemaene lenker til Kartverkets skjøteskjema. Overdragelsen er privatrettslig, men skjøtet er dokumentet som sendes til tinglysing, og tinglysingen er Kartverkets myndighet (tingl. §§ 1 og 12). Kommunen er ikke ansvarlig.",
+   "uklarhet": "Det er et modellspørsmål om et privatrettslig dokument som sendes til registrering, er myndighetsutøvelse. Ansvaret (Kartverket) er sikkert, art og hjemmel er det ikke."
+  },
+  {
+   "id": "t:eierskifte",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Melding om eierskifte (Fredrikstad, Sarpsborg) er etter alt å dømme en melding til kommunen om ny eier for fakturering av kommunale gebyrer og eiendomsskatt [slutning]. Det finnes ingen meldeplikt i lov til kommunen ved eierskifte; matrikkelen oppdateres ved tinglysing.",
+   "uklarhet": "Skjemaet kan også gjelde eierskifte av noe annet (for eksempel festeforhold eller utleieobjekt); navnet sier ikke hva."
+  },
+  {
+   "id": "t:eigenbetaling-inntekstforhold-oppgave-over",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/§3/ledd-5",
+     "lov": "Forskrift om egenandel for kommunale helse- og omsorgstjenester",
+     "etikett": "egenandelsforskriften § 3 femte ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§11-2/ledd-1",
+     "lov": "Helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 11-2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Samme skjema som «Egenbetaling – oppgave over inntektsforhold»: opplysningene brukes til å fastsette egenandelen, og egenandelsforskriften § 3 femte ledd gir kommunen rett til å kreve dem. Hol. § 11-2 er hjemmelen for vederlaget, men ikke den mest presise bestemmelsen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:eigenbetaling-inntektsforhold-oppgave-over",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/§3/ledd-5",
+     "lov": "Forskrift om egenandel for kommunale helse- og omsorgstjenester",
+     "etikett": "egenandelsforskriften § 3 femte ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§11-2/ledd-1",
+     "lov": "Helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 11-2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Samme skjema som «Egenbetaling – oppgave over inntektsforhold»: egenandelsforskriften § 3 femte ledd gir kommunen rett til å kreve opplysninger om inntekt for å fastsette egenandelen. Hol. § 11-2 er hjemmelen for vederlaget, men ikke den mest presise bestemmelsen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:eksisterande-fettutskiljara-nye",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": {
+    "lov": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+    "paragraf": "§ 15A-4",
+    "lovdata_id": "FOR-2004-06-01-931"
+   },
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Registrering av fettutskillere (Vindafjord, Masfjorden) er en del av kommunens kontroll med påslipp til offentlig avløpsnett etter forurensningsforskriften kapittel 15A, trolig § 15A-4 [slutning], ofte supplert med en lokal forskrift eller abonnementsvilkår. Forurensningsforskriften er bare en referanse i korpuset (u02).",
+   "uklarhet": "Det er ikke kontrollert i paragrafteksten om det er § 15A-4 eller en lokal påslippsforskrift som pålegger registreringen."
+  },
+  {
+   "id": "t:elektroniske",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Berlevåg lenker til en oversiktsside over skjema (informasjon), og Time har et internt bestillingsskjema for elektroniske skjema. Ingen av dem har lovhjemmel.",
+   "uklarhet": "Klyngen blander informasjon og en intern bestilling; svaret om at hjemmel mangler er likt for begge."
+  },
+  {
+   "id": "t:endring-kontonumme-tilgodebelop-utbetaling",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Melding om kontonummer for utbetaling av tilgodebeløp er en praktisk melding til kommunens økonomiavdeling uten et særskilt rettsgrunnlag.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:ettergivelse-nedsettelse-skatt-utsettelse",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Skatteetaten (org.nr. 974761076)",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§9-9/ledd-1",
+     "lov": "Skatteforvaltningsloven",
+     "etikett": "sktfvl. § 9-9 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2025/04/25/12/nor/§19/ledd-1",
+     "lov": "Innkrevingsloven",
+     "etikett": "innkrevingsloven § 19 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "KF-210 er den gamle skatteoppkreverblanketten for lempning. Skatteoppkreverfunksjonen er overført fra kommunene til Skatteetaten. Nedsettelse knyttet til fastsettingen går etter sktfvl. § 9-9, og ettergivelse av hensyn til skyldnerens betalingsevne etter innkrevingsloven § 19 (Innkrevingsmyndigheten). Kommunen er ikke lenger ansvarlig.",
+   "uklarhet": "Skjemaet er utdatert (u15). Ettergivelse på grunn av betalingsevne ligger nå hos Innkrevingsmyndigheten, ikke hos Skatteetaten, så skjemaet har to ansvarlige etter grunnlaget. Det er ikke kontrollert i Forvaltningsdatabasen om Innkrevingsmyndigheten er en egen enhet."
+  },
+  {
+   "id": "t:familiens-henvisning-hus",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2/ledd-1",
+     "lov": "Helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 3-2 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-1/ledd-1",
+     "lov": "Helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 3-1 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Familiens hus (Hemsedal, Ål) er en organisering av kommunens tjenester for barn og familier: helsestasjon, psykisk helse og ofte PPT og barneverntjenesten. Henvisning til helsetjenestene der hører under hol. § 3-2 første ledd. Individuell plan (§ 7-1) er ikke grunnlaget for henvisningen.",
+   "uklarhet": "Henvisningen kan også gjelde tjenester etter barnevernsloven eller opplæringslova, avhengig av hvilket tilbud det gjelder; det sier ikke navnet."
+  },
+  {
+   "id": "t:fastboende-reisekort-skjaergarden",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Reisekort for fastboende i skjærgården (Kragerø, Porsgrunn) er en rabatt- eller tilskuddsordning for båtruter som bygger på kommunale eller fylkeskommunale vedtak, ikke på lov eller forskrift [slutning].",
+   "uklarhet": "Det er uklart om ordningen er kommunens egen eller fylkeskommunens takstordning som kommunen formidler; da er ansvarlig en annen."
+  },
+  {
+   "id": "t:flyttemelding-folkeregisteret-skatteetaten",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Skatteetaten (org.nr. 974761076)",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2016/12/09/88/nor/§6-1/ledd-1",
+     "lov": "Folkeregisterloven",
+     "etikett": "folkeregisterloven § 6-1 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [
+    {
+     "til": "Skatteetaten",
+     "ansvarlig": "Skatteetaten",
+     "grunnlag": "Flyttemelding skal sendes til skattekontoret etter folkeregisterloven § 6-1 første ledd; Skatteetaten er folkeregistermyndighet."
+    }
+   ],
+   "grunnlag": "Begge skjemaene lenker til Skatteetatens flyttemelding. Den som flytter, skal melde det til skattekontoret innen åtte dager (folkeregisterloven § 6-1 første ledd). Kommunen bare lenker videre.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:forfall-mote-politisk",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§8-1/ledd-1",
+     "lov": "Kommuneloven",
+     "etikett": "kommuneloven § 8-1 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§7-10/ledd-1",
+     "lov": "Kommuneloven",
+     "etikett": "kommuneloven § 7-10 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Folkevalgte plikter å møte med mindre de har gyldig forfall (kml. § 8-1 første ledd), og ved forfall innkalles varamedlemmer (§ 7-10 første ledd). Skjemaet er meldingen om forfall.",
+   "uklarhet": "Som for tapt arbeidsfortjeneste: «intern» er brukt for forholdet til folkevalgte, men grunnlaget i lov er oppgitt."
+  },
+  {
+   "id": "t:fritak-opplaering",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§14-6/ledd-1",
+     "lov": "Opplæringslova",
+     "etikett": "oppll. § 14-6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Melding om fritak fra opplæring er den skriftlige meldingen om fritak fra aktiviteter av livssynsgrunner, som oppll. § 14-6 første ledd krever. Kommunen er ansvarlig som skoleeier.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:fullmakt",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§12/ledd-1",
+     "lov": "Forvaltningsloven",
+     "etikett": "fvl. § 12 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Et generelt fullmaktsskjema (Kautokeino, Lund) lar en part gi en annen fullmakt til å opptre for seg overfor kommunen. Retten til å la seg bistå av fullmektig følger av fvl. § 12 første ledd.",
+   "uklarhet": "Fullmakten kan også være privatrettslig og gjelde forhold utenfor en forvaltningssak; navnet sier ikke hva den gjelder."
+  },
+  {
+   "id": "t:godkjenning-natur-vald",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2016/01/08/12/nor/§10/ledd-1",
+     "lov": "Forskrift om forvaltning av hjortevilt",
+     "etikett": "hjorteviltforskriften § 10 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2016/01/08/12/nor/§11/ledd-1",
+     "lov": "Forskrift om forvaltning av hjortevilt",
+     "etikett": "hjorteviltforskriften § 11 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Søknad om godkjenning av vald for elg, hjort og rådyr sendes kommunen etter hjorteviltforskriften § 10 første ledd, og kommunen behandler den etter § 11. Forskriften gjelder fortsatt etter viltressursloven § 61 andre ledd. Viltressursloven § 7 er en generell oppgavebestemmelse.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:godkjenning-vald",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2016/01/08/12/nor/§10/ledd-1",
+     "lov": "Forskrift om forvaltning av hjortevilt",
+     "etikett": "hjorteviltforskriften § 10 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2016/01/08/12/nor/§11/ledd-1",
+     "lov": "Forskrift om forvaltning av hjortevilt",
+     "etikett": "hjorteviltforskriften § 11 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Søknad om godkjenning av vald sendes kommunen etter hjorteviltforskriften § 10 første ledd og behandles etter § 11; forskriften gjelder videre etter viltressursloven § 61 andre ledd. Viltressursloven §§ 35 og 36 gjelder hvem som har jaktretten, ikke godkjenning av vald.",
+   "uklarhet": null
+  }
+ ]
+}

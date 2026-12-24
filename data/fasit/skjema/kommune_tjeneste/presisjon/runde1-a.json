@@ -1,0 +1,368 @@
+{
+ "kilde": "kommune_tjeneste",
+ "del": "a",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "vurderinger": [
+  {
+   "id": "kt001",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Lenkeside til Miljødirektoratets søknadssenter; tjenesten det lenkes til eies av Miljødirektoratet. Som rent informativ samlelenke trenger oppføringen ikke egen hjemmel.",
+   "uklarhet": "Søknadssenteret samler mange ordninger med ulike hjemler og ulike behandlende organer (bl.a. statsforvalteren); kortet kan ikke knyttes til én sak."
+  },
+  {
+   "id": "kt002",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kommunen gir skjenkebevilling (alkoholloven § 1-7). § 1-6 andre ledd hjemler bevilling for en bestemt del av året og for en enkelt anledning, § 4-5 første ledd ambulerende bevilling – begge treffer skjemaets tre varianter.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt003",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kommunen fatter vedtak om helse- og omsorgstjenester. Pbrl. § 2-1 andre ledd (tidl. § 2-1 a) gir retten til nødvendige tjenester fra kommunen, og hol. § 3-2 første ledd angir tjenestene kommunen skal tilby.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt004",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skjemaet ligger på kommunens dialogportal, så mottakeren er kommunen. IMDis tilskuddsordninger til integreringsarbeid bygger på statsbudsjettet og rundskriv, ikke lov eller forskrift.",
+   "uklarhet": "Ut fra navnet kan det ikke avgjøres om dette er kommunens egen rapportering til IMDi (da er IMDi mottaker) eller frivillige organisasjoners rapportering til kommunen om videreformidlede midler."
+  },
+  {
+   "id": "kt005",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om parkeringstillatelse for forflytningshemmede § 3 første ledd legger kompetansen til bostedskommunen. § 5 om tillatelse til institusjoner er dekket av det samme standardskjemaet og er ikke misvisende.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt006",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Serveringsloven § 3 første ledd (bevillingsplikt, kommunen gir) og § 8 første ledd (søknad til kommunen) er grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt007",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Ekteskapsloven § 12 a første ledd pålegger kommunen å tilby vigsel, og § 12 første ledd nr. 2 gjør ordførere mv. til vigslere. Registrering av kommunal vigsel ligger innenfor dette.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt008",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Ambulerende bevilling for sluttet selskap har grunnlag i alkoholloven § 4-5 første ledd, jf. § 4-2 andre ledd. Kommunestyret er bevillingsmyndighet.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt009",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Serveringsloven § 3 første ledd og § 8 første ledd er grunnlaget. Kommunen er bevillingsmyndighet.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt010",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kommunalt kulturtilskudd/jubileumsgave er en frivillig ordning basert på budsjettvedtak og kommunale retningslinjer, uten hjemmel i lov eller forskrift.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt011",
+   "aktor": "riktig",
+   "hjemmel": "feil",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Forskrift om lån fra Husbanken (FOR-2019-11-18-1546) § 2-2 første ledd, jf. §§ 2-3 til 2-5 (lån til boligkvalitet til enkeltpersoner); jf. lov om Husbanken (LOV-2009-05-29-30).",
+   "grunnlag": "Den lenkede siden gjelder Husbankens egne lån til privatpersoner (boligkvalitet, livsløpsbolig, oppgradering), og søknaden går til Husbanken, så aktøren er riktig. Den foreslåtte § 5-4 gjelder kommunens behovsprøving av startlån og gir ikke grunnlaget for disse lånene; den peker også mot en annen aktør.",
+   "uklarhet": "Kommunesidens lenketekst «Lån fra Husbanken» kan for innbyggere i praksis bety startlån, som søkes hos kommunen; da er aktøren kommunen og § 5-4 nærmere riktig."
+  },
+  {
+   "id": "kt012",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Ekteskapsloven § 12 a første ledd (kommunens plikt til å tilby vigsel) er grunnlaget for bestilling av kommunal vigsel; § 12 første ledd nr. 2 angir vigslerne.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt013",
+   "aktor": "riktig",
+   "hjemmel": "feil",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Forskrift om tilskudd til inkludering av barn og unge (FOR-2021-11-23-3261) § 3-1 første ledd (søknad til Bufdir) og § 2-6 første ledd (Bufdir fatter vedtak).",
+   "grunnlag": "Bufdir behandler og fatter vedtak (forskriften § 2-6 og § 3-1), så aktøren er riktig. Ordningen er ikke bare budsjettbasert: den er regulert i egen forskrift som ligger i korpuset.",
+   "uklarhet": "Kommunen har en lovfestet rolle i ordningen (rangering av søknader, § 2-3), så kommunens skjemaside kan også gjelde kommunens egen søknad eller rangering."
+  },
+  {
+   "id": "kt014",
+   "aktor": "riktig",
+   "hjemmel": "feil",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Forskrift om erstatning når husdyr blir drept eller skadet av rovvilt (FOR-2014-05-30-677) § 3 første ledd og § 15 første og andre ledd; lovhjemmel naturmangfoldloven § 19.",
+   "grunnlag": "Statsforvalteren behandler søknad om rovvilterstatning (forskrift om erstatning når husdyr blir drept eller skadet av rovvilt § 15 andre ledd), selv om søknaden sendes via Miljødirektoratets søknadssenter. Viltforskriften § 3-5 gjelder kommunens tillatelse til skadefelling, ikke erstatning.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt015",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Serveringsloven § 3 første ledd og § 8 første ledd er grunnlaget for serveringsbevilling fra kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt016",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Hol. § 3-6 første ledd nr. 3 pålegger kommunen å tilby omsorgsstønad, og pbrl. § 2-8 første ledd gir retten til å kreve vedtak om tiltak for å lette omsorgsbyrden.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt017",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Barnehageloven (LOV-2005-06-17-64) § 37 første og andre ledd.",
+   "grunnlag": "Kommunen er vedtaksmyndighet. Den riktige bestemmelsen, barnehageloven § 37 andre ledd (vedtak om tilrettelegging for barn med nedsatt funksjonsevne), står som nummer to; den første, § 35 første ledd, gjelder spesialpedagogisk hjelp, som er en annen sak.",
+   "uklarhet": "Et meldeskjema om «behov for individuell tilrettelegging» kan i praksis også brukes til å be om sakkyndig vurdering for spesialpedagogisk hjelp (§ 33 flg.)."
+  },
+  {
+   "id": "kt018",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kommunen har ansvaret for forberedende opplæring for voksne. Opplæringslova § 18-2 første ledd gir retten, og § 19-5 andre ledd retten til individuell tilrettelegging (jf. også § 19-6).",
+   "uklarhet": null
+  },
+  {
+   "id": "kt019",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger § 15 første ledd krever godkjenning av kommunen og søknad når det foreligger plan for etablering eller endring; planuttalelse er første trinn i denne saken.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt020",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Hygieneforskriften for frisør mv. § 5 tredje ledd (meldeplikt for frisør-/hudpleielokaler) og fjerde ledd (godkjenning av tatoverings-/hulltakingslokaler) dekker begge alternativene i skjemaet. Kommunen er myndighet.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt021",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Alkoholforskriften § 6-3 pålegger bevillingshaver å sende oppgave over forventet og faktisk omsetning til bevillingsmyndigheten, og alkoholloven § 7-1 første ledd hjemler gebyret oppgaven beregner. Kommunen er bevillingsmyndighet.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt022",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kommunesiden lenker til Statens vegvesens søknadstjeneste, og Statens vegvesen er vegstyremakt for riksveg. Veglova § 40 andre ledd krever løyve frå vegstyremakta til avkjørsle når reguleringsplan ikke avgjør spørsmålet.",
+   "uklarhet": "For fylkesveg er fylkeskommunen og for kommunal veg kommunen vegstyremakt; aktøren avhenger av vegen søknaden gjelder."
+  },
+  {
+   "id": "kt023",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Nominasjon til kommunal kulturpris er en frivillig kommunal ordning uten hjemmel i lov eller forskrift.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt024",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om parkeringstillatelse for forflytningshemmede § 3 første ledd legger kompetansen til bostedskommunen; § 5 er ikke misvisende.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt025",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forslag til kommunal kulturpris er en frivillig kommunal ordning uten hjemmel i lov eller forskrift.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt026",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Brann- og eksplosjonsvernloven (LOV-2002-06-14-20) § 28 andre ledd, jf. lokal forskrift om gebyr for feiing og tilsyn med fyringsanlegg.",
+   "grunnlag": "Gebyrfritaket gjelder feie- og tilsynsgebyret, som har hjemmel i brann- og eksplosjonsvernloven § 28 andre ledd og kommunens lokale gebyrforskrift. Forskrift om brannforebygging § 17 (feiing) og § 6 (melding om nytt ildsted) er bare beslektet.",
+   "uklarhet": "Skjemaet gjelder seks kommuner; trolig behandler Molde som vertskommune for feiertjenesten (kommuneloven § 20-2), men gebyrforskriften er hver kommunes egen."
+  },
+  {
+   "id": "kt027",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Serveringsloven § 3 første ledd og alkoholloven § 1-7 første ledd legger bevillingene til kommunen og dekker begge alternativene i skjemaet.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt028",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Alkoholloven § 4-5 første ledd (ambulerende bevilling), jf. § 4-2 andre ledd (sluttet selskap), er grunnlaget; kommunestyret er bevillingsmyndighet.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt029",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Generell skjemaoversikt på kommunens nettsted; som informasjonsside trenger den ikke egen hjemmel, og eieren er kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt030",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Ekteskapsloven § 14 første ledd krever at vigsleren mottar prøvingsattest før vigselen; § 12 a første ledd er kommunens plikt til å tilby vigsel. Ettersending av attest til kommunen hører hit.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt031",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Vass- og avløpsanleggslova (LOV-2025-06-06-26) § 4 første ledd, jf. § 5 og kommunens lokale forskrift om vass- og avløpsgebyr (reglene om målt forbruk/vannmåler).",
+   "grunnlag": "Registrering av vannmåler tjener beregning av gebyr etter målt forbruk. Vass- og avløpsanleggslova § 4 andre ledd er gebyrplikten for eieren, men grunnlaget for måling og registrering ligger i den lokale gebyrforskriften etter § 4 første ledd og de sentrale gebyrreglene etter § 5.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt032",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Kundekort for næringsavfall på kommunalt miljøanlegg er en avtalebasert kommersiell tjeneste; næringsavfall er ikke underlagt kommunal innsamlingsplikt, så skjemaet trenger ikke hjemmel.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt033",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Pbrl. § 2-5 første ledd gir retten til individuell plan, og hol. § 7-1 første ledd pålegger kommunen å utarbeide den.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt034",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Alkoholloven § 1-6 andre ledd åpner for bevilling for en enkelt bestemt anledning, og § 1-7 første ledd legger bevillingen til kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt035",
+   "aktor": "riktig",
+   "hjemmel": "feil",
+   "riktig_aktor": null,
+   "riktig_hjemmel": "Ingen hjemmel i lov eller forskrift: kommunale vedtekter og budsjettvedtak for fondet (uten_lovhjemmel burde vært true).",
+   "grunnlag": "Landbruksfondet i Sør-Fron er et kommunalt fond med egne vedtekter. De foreslåtte forskriftene gjelder de statlige ordningene for spesielle miljøtiltak i jordbruket (SMIL) og drenering, ikke tilskudd ved generasjonsskifte.",
+   "uklarhet": "Er fondet finansiert av konsesjonsavgifter, er vedtektene godkjent etter konsesjonslovgivningen, men det gir ikke hjemmel for den enkelte tildelingen."
+  },
+  {
+   "id": "kt036",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Alkoholforskriften § 6-3 (oppgave over omsatt mengde) og alkoholloven § 7-1 første ledd (bevillingsgebyr) er grunnlaget; kommunen er bevillingsmyndighet.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt037",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Serveringsloven § 3 første ledd og alkoholloven § 1-7 første ledd legger begge bevillingene til kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt038",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Pbrl. § 2-5 første ledd og hol. § 7-1 første ledd er grunnlaget for individuell plan; retten til koordinator følger av hol. § 7-2, men den første bestemmelsen er riktig og ingen er misvisende.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt039",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Opplæringslova § 2-6 andre ledd gir grunnlaget for å søke skoleplass ved en annen skole; kommunen tildeler skoleplass etter første ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "kt040",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "riktig_aktor": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Generell henvendelse til kommunen; trenger ikke hjemmel i lov eller forskrift utover alminnelig veiledningsplikt.",
+   "uklarhet": null
+  }
+ ]
+}

@@ -1,0 +1,1703 @@
+{
+ "kilde": "kommune_tjeneste",
+ "runde": "modellererens svar",
+ "svart_av": "modellerer (KI)",
+ "beskrivelse": "Modellererens svar på juristrunde 1 for kommunenes skjema (CLAUDE.md §23). Skriver juristrunde/svar.json.",
+ "svar": [
+  {
+   "id": "k:kultur-tilskudd",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:salgsbevilling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:alkohol-omsetningsoppgave",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:helse-omsorgstjenester",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:ledsagerbevis",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:motorferdsel",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:arbeidsgiver-internt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:parkering-forflytningshemmede",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:tilskudd-annet",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:serverings-og-skjenkebevilling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:kommunal-bolig",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:va-tilknytning",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:vigsel",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:horingssvar",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skjenkebevilling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:serveringsbevilling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnehage-plass",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:leie-lokaler-anlegg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skjenkebevilling-enkelt-anledning",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:kontaktskjema",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:utslippstillatelse-avlop",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:graving-kommunal-veg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-generell",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:voksen-grunnskole",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:vannmaler",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:feiing-fyringsanlegg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:kommunale-avgifter",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:pamelding-arrangement",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:felling-traer-kommunal-grunn",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnehage-redusert-betaling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bli-stottekontakt-avlaster",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:klage-enkeltvedtak",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:sfo-redusert-betaling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:kulturpris-forslag",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-innmelding",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-permisjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:sfo-plass",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:personopplysninger-rettigheter",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skoleskyss",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:forhandskonferanse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skjenkebevilling-ambulerende",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-spesialundervisning-ppt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:kulturskole",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:fyrverkeri-handel",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:fysio-ergo-logoped",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:byggesoknad",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-bytte",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnehage-dispensasjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:norsk-samfunnskunnskap",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bevilling-endring",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnevern-bekymring",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnehage-spesialpedagogisk",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:innsyn-offentleglova",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:eiendomsskatt-klage",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:meddommer",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:feilmelding-tips",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:folkevalgte-opplysninger",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjema for folkevalgte: forfall er «uten lovhjemmel» i del d, men kommuneloven § 8-1 og § 7-10 i del e; tapt arbeidsfortjeneste og møtegodtgjøring har koml. § 8-3 og § 8-4 (art intern og myndighetsutovelse), mens klyngen k:folkevalgte-opplysninger er uten lovhjemmel. Forslag: art «intern», hjemmel den bestemmelsen som gir plikten eller retten (forfall: koml. § 8-1 første ledd; arbeidsfortjeneste og godtgjøring: koml. § 8-3 og § 8-4), sikker når skjemaet bare gjelder dette. Klyngen beholdes usikker hvis den blander registrering av verv med godtgjøring."
+  },
+  {
+   "id": "k:sporsmal-politikere",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-fravaer-vitnemal",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:dispensasjon-pbl",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:testskjema",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bal-brenning",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:torg-salgsplass",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:psykisk-helse-rus",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:vigsel-provingsattest",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:matrikkel-deling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:avkjorsel",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:overnatting-brann",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:renovasjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-fritak-vurdering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:ferdigattest-brukstillatelse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:frisor-tatovering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:oljetank",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:oppmalingsforretning",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:store-arrangement-brann",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:landbruk-tilskudd",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:varsling-kritikkverdige",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:frivillighet-registrering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bosetting-flyktninger",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:tt-kort",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:fyrverkeri-avfyring",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-eksamen-tilrettelegging",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bevilling-styrer-stedfortreder",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skolestart-utsatt-tidlig",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:ulovlig-tiltak-tips",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:individuell-plan-koordinator",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:kunnskapsprove-etablererprove",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnehage-godkjenning",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:eiendomsskatt-ettergivelse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:badeanlegg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:eiendomsskatt-fritak",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:tilskudd-bolig",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:samleside-skjema",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-karakterklage",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:boplikt-konsesjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:matrikkel-sammenslaing",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:parkeringsgebyr-klage",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:meldepliktig-virksomhet-mhv",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:vilt-felling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-skolemiljo",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-barnehage-godkjenning-miljo",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:utslipp-oljeholdig",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:matrikkel-retting",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:startlan",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:norsk-samfunnskunnskap-fritak",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:driveplikt-fritak",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:stottekontakt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skjenkebevilling-utvidelse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:kjoletarn",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:omsorgsbolig",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:tiltak-uten-ansvarsrett",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:slamtomming",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:okonomisk-sosialhjelp",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:byggegrense-veg-dispensasjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:ansvarsrett",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:familie-henvendelse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:kartbestilling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:fritak-politiske-verv",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:husdyrgjodsel",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:helse-omsorg-klage",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:omsorgsstonad",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:hjemmetjenester",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:trygghetsalarm",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:valg-manntall",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:fosterhjem",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:plassering-ferdigstilt-tiltak",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:helsestasjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bostotte",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:igangsettingstillatelse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:reguleringsplan-oppstart",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:introduksjonsprogram",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-fritak-livssyn",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:nabovarsel",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:seksjonering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:nydyrking",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:spillemidler",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:brannfarlige-forhold-bekymring",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:avlastning",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:boligspesifikasjon-matrikkel",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:gjennomforingsplan",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:salgsbevilling-gardssalg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:vernskog-hogst",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:beboerparkering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:legevakt-lege",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:landbruksveg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:leksehjelp",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:naeringsfond",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:stoy-anlegg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skatteattest",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bruksendring",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bibliotek",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:matrikkel-klarlegging-grense",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:sykehjem",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:tiltak-i-sjo",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:eiendomsinformasjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:filmfremvisning-konsesjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:matrikkel-arealoverforing",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:bpa",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:omdisponering-jord",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:barnehage-pedagogisk-rapport",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:gravplass",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:fiske",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnehage-miljo",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnehage-tilskudd-private",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:jordleieavtale",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:skjote",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjøte og erklæringer om rett i fast eiendom: art «myndighetsutovelse» med tinglysingsloven § 12 og usikker (del d og e), mot art «annet» med tinglysingsloven § 6 og sikker (del g). Forslag: art «annet» (dokumentet er en privatrettslig avtale eller erklæring), ansvarlig Statens kartverk (971040238) som tinglysingsmyndighet, hjemmel tinglysingsloven § 12 første ledd (kravene til dokumentet som skal tinglyses), sikker."
+  },
+  {
+   "id": "k:deling-landbruk",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:riving",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skole-sarskilt-sprakopplaring",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:autorisasjon-helsepersonell-lisens-privat-virksomhet",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:avtale-jord-leie",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:betalingsavtale",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:ferdigstillelse-oppstart-tiltak",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:avstandserklaering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:helsepersonell",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:avstandserklaering-nabosamtykke",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:naboerklaering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:barnehage-skyss",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:matrikkel-grensejustering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bestille-endre-tilgange",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bokkasse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:edialog",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:eining-koordinerande",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:endring-overflytting-plass",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:folkehelsemidle",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:forfall-moter-politiske",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjema for folkevalgte: forfall er «uten lovhjemmel» i del d, men kommuneloven § 8-1 og § 7-10 i del e; tapt arbeidsfortjeneste og møtegodtgjøring har koml. § 8-3 og § 8-4 (art intern og myndighetsutovelse), mens klyngen k:folkevalgte-opplysninger er uten lovhjemmel. Forslag: art «intern», hjemmel den bestemmelsen som gir plikten eller retten (forfall: koml. § 8-1 første ledd; arbeidsfortjeneste og godtgjøring: koml. § 8-3 og § 8-4), sikker når skjemaet bare gjelder dette. Klyngen beholdes usikker hvis den blander registrering av verv med godtgjøring."
+  },
+  {
+   "id": "t:opplaering-samisk",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:oppstartsmote",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:samtykkeerklaering",
+   "svar": "delvis",
+   "begrunnelse": "Samtykkeskjemaene er usikre med fvl. § 13 a nr. 1. Etter u13 (kilde 1–2) brukes juristagentens bestemmelse som hjemmel for samtykke. Forslag: art «annet», hjemmel fvl. § 13 a første ledd nr. 1, sikker, når skjemaet gjelder samtykke til å dele opplysninger; usikker bare der formålet ikke kan leses (t:samtykkeerklaering)."
+  },
+  {
+   "id": "t:skoyte",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:solarie",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:solarievirksomhete",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:tildeling-tomt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:tilgjengelegheitserklaering",
+   "svar": "delvis",
+   "begrunnelse": "Tre klynger med tilgjengelighetserklæring har fått ulike svar: to er «uten lovhjemmel», én har uu-forskriften § 4e. Forslag: art «informasjon», hjemmel uu-forskriften § 4e første ledd for alle tre (erklæringen er pålagt), sikker."
+  },
+  {
+   "id": "t:treningstide",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:vannabonnente",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:vannavstengning",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:forurenset-grunn",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bevilling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:it-utstyr",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:matrikkelskjema",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:opplysninge-overforing-samtykke",
+   "svar": "delvis",
+   "begrunnelse": "Samtykkeskjemaene er usikre med fvl. § 13 a nr. 1. Etter u13 (kilde 1–2) brukes juristagentens bestemmelse som hjemmel for samtykke. Forslag: art «annet», hjemmel fvl. § 13 a første ledd nr. 1, sikker, når skjemaet gjelder samtykke til å dele opplysninger; usikker bare der formålet ikke kan leses (t:samtykkeerklaering)."
+  },
+  {
+   "id": "t:post-send-sikker",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:provebo",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:tilgjengelighetserklaering",
+   "svar": "delvis",
+   "begrunnelse": "Tre klynger med tilgjengelighetserklæring har fått ulike svar: to er «uten lovhjemmel», én har uu-forskriften § 4e. Forslag: art «informasjon», hjemmel uu-forskriften § 4e første ledd for alle tre (erklæringen er pålagt), sikker."
+  },
+  {
+   "id": "k:hund",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:klage-forhold",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:skadedyr",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:verge",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:altinn-tilgang",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:arbeidsfortjeneste-tapt",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjema for folkevalgte: forfall er «uten lovhjemmel» i del d, men kommuneloven § 8-1 og § 7-10 i del e; tapt arbeidsfortjeneste og møtegodtgjøring har koml. § 8-3 og § 8-4 (art intern og myndighetsutovelse), mens klyngen k:folkevalgte-opplysninger er uten lovhjemmel. Forslag: art «intern», hjemmel den bestemmelsen som gir plikten eller retten (forfall: koml. § 8-1 første ledd; arbeidsfortjeneste og godtgjøring: koml. § 8-3 og § 8-4), sikker når skjemaet bare gjelder dette. Klyngen beholdes usikker hvis den blander registrering av verv med godtgjøring."
+  },
+  {
+   "id": "t:arbeidsgiva-nytilsette-opplysninga",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:avlop-tilbakeslagsventil",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:avslutte-tilgange",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:avtale-tjenestetelefon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:badeplasse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:barn-funksjonsevne-nedsatt-tilrettelegging",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:barnehage-arsrapport",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:behov-helsetjeneste",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:boligtomt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:brann-nettside-nordmore-redning-se-sine",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:brannobjekte-grunnlagsdata-saerskilte",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:broyting-private-vegar",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bruk-grunn",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bustadstomt-naeringstomt-reservasjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bustadtomt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:deg-du-er-helsepersonell-her-registre-tilgjengelig",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:digitale-skjemae",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:digitaliseringsmidle",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:din-mening-plansake-si",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:egenbetaling-inntektsforhold-oppgave-over",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:egenmelding-fravaer-kvalifiseringsprogram",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:eiendom-kjop",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:eiendom-skjote",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjøte og erklæringer om rett i fast eiendom: art «myndighetsutovelse» med tinglysingsloven § 12 og usikker (del d og e), mot art «annet» med tinglysingsloven § 6 og sikker (del g). Forslag: art «annet» (dokumentet er en privatrettslig avtale eller erklæring), ansvarlig Statens kartverk (971040238) som tinglysingsmyndighet, hjemmel tinglysingsloven § 12 første ledd (kravene til dokumentet som skal tinglyses), sikker."
+  },
+  {
+   "id": "t:eierskifte",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:eigenbetaling-inntekstforhold-oppgave-over",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:eigenbetaling-inntektsforhold-oppgave-over",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:eksisterande-fettutskiljara-nye",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:elektroniske",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:endring-kontonumme-tilgodebelop-utbetaling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:ettergivelse-nedsettelse-skatt-utsettelse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:familiens-henvisning-hus",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:fastboende-reisekort-skjaergarden",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:flyttemelding-folkeregisteret-skatteetaten",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:forfall-mote-politisk",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjema for folkevalgte: forfall er «uten lovhjemmel» i del d, men kommuneloven § 8-1 og § 7-10 i del e; tapt arbeidsfortjeneste og møtegodtgjøring har koml. § 8-3 og § 8-4 (art intern og myndighetsutovelse), mens klyngen k:folkevalgte-opplysninger er uten lovhjemmel. Forslag: art «intern», hjemmel den bestemmelsen som gir plikten eller retten (forfall: koml. § 8-1 første ledd; arbeidsfortjeneste og godtgjøring: koml. § 8-3 og § 8-4), sikker når skjemaet bare gjelder dette. Klyngen beholdes usikker hvis den blander registrering av verv med godtgjøring."
+  },
+  {
+   "id": "t:fritak-opplaering",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:fullmakt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:godkjenning-natur-vald",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:godkjenning-vald",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:gravstell",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:helsefaglig-kompetanse",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:husbanken-lan",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kaiplass",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kantina-mat-radhuset",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kjop-naeringstomt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kjop-tilleggsareal",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kompetansetillegg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:komplettering-mangelfull",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kontrollerklaering-sluttrapport",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kontrollskjema-tilbakestroymingsvern-vk4",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kvalifiseringsprogram",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:laereplass",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:landbrukskontoret-skjemae",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:mine",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:motegodtgjering-politisk",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjema for folkevalgte: forfall er «uten lovhjemmel» i del d, men kommuneloven § 8-1 og § 7-10 i del e; tapt arbeidsfortjeneste og møtegodtgjøring har koml. § 8-3 og § 8-4 (art intern og myndighetsutovelse), mens klyngen k:folkevalgte-opplysninger er uten lovhjemmel. Forslag: art «intern», hjemmel den bestemmelsen som gir plikten eller retten (forfall: koml. § 8-1 første ledd; arbeidsfortjeneste og godtgjøring: koml. § 8-3 og § 8-4), sikker når skjemaet bare gjelder dette. Klyngen beholdes usikker hvis den blander registrering av verv med godtgjøring."
+  },
+  {
+   "id": "t:nabosamtykke",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:naeringstomt-reservasjon",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:nodforing-radyr",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:nynorsk-tilgjengelegheitserklaering",
+   "svar": "delvis",
+   "begrunnelse": "Tre klynger med tilgjengelighetserklæring har fått ulike svar: to er «uten lovhjemmel», én har uu-forskriften § 4e. Forslag: art «informasjon», hjemmel uu-forskriften § 4e første ledd for alle tre (erklæringen er pålagt), sikker."
+  },
+  {
+   "id": "t:oppdragstake-rapport",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:samarbeid-samtykke-tverrfaglig",
+   "svar": "delvis",
+   "begrunnelse": "Samtykkeskjemaene er usikre med fvl. § 13 a nr. 1. Etter u13 (kilde 1–2) brukes juristagentens bestemmelse som hjemmel for samtykke. Forslag: art «annet», hjemmel fvl. § 13 a første ledd nr. 1, sikker, når skjemaet gjelder samtykke til å dele opplysninger; usikker bare der formålet ikke kan leses (t:samtykkeerklaering)."
+  },
+  {
+   "id": "t:samtykkeskjema",
+   "svar": "delvis",
+   "begrunnelse": "Samtykkeskjemaene er usikre med fvl. § 13 a nr. 1. Etter u13 (kilde 1–2) brukes juristagentens bestemmelse som hjemmel for samtykke. Forslag: art «annet», hjemmel fvl. § 13 a første ledd nr. 1, sikker, når skjemaet gjelder samtykke til å dele opplysninger; usikker bare der formålet ikke kan leses (t:samtykkeerklaering)."
+  },
+  {
+   "id": "t:senior-arets",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:senioravtale",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:skuddpremie-utbetaling",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:soknadsskjemae",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:tilbakestroymingsvern",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:tjeneste",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:tomt",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:valg-verneombud",
+   "svar": "delvis",
+   "begrunnelse": "Valg av verneombud: aml. § 6-1 er plikten. Forslag: art «intern», hjemmel aml. § 6-1 første ledd, sikker (samme løsning som for forfall og godtgjøring for folkevalgte)."
+  },
+  {
+   "id": "t:visittkort",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:papa-sjekkliste",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "k:alkohol-bevilling-generell",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:kragero-tilvalgsfag-trinn-ungdomsskole-valgfag",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:ansatte-bilder-bruk-film-samtykke",
+   "svar": "delvis",
+   "begrunnelse": "Samtykke til bilder er sikkert for innbyggere (art annet), men usikkert for ansatte (art intern), med samme hjemmel (åndsverkloven § 104). Forslag: samme hjemmel og sikkerhet for begge; art «intern» for ansatte og «annet» for innbyggere."
+  },
+  {
+   "id": "t:ansatte-bilder-bruk-samtykke-video",
+   "svar": "delvis",
+   "begrunnelse": "Samtykke til bilder er sikkert for innbyggere (art annet), men usikkert for ansatte (art intern), med samme hjemmel (åndsverkloven § 104). Forslag: samme hjemmel og sikkerhet for begge; art «intern» for ansatte og «annet» for innbyggere."
+  },
+  {
+   "id": "t:arbeidsgjeva-sjekkliste-trusla-vald",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:batplass-tvedestrand",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bedrift-forslag-kandidate-arets",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bedriftshelsetjeneste-bestillingsskjema-gruppetiltak-ledere",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bedriftshelsetjeneste-bestillingsskjema-individuelle-ledere-",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:beskjaere-felle-grunn-traer",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bevillinge-eksisterende-endrede-godkjenning-vilkar",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:bilder-bruk-bruker-innbygge-samtykke-video",
+   "svar": "delvis",
+   "begrunnelse": "Samtykke til bilder er sikkert for innbyggere (art annet), men usikkert for ansatte (art intern), med samme hjemmel (åndsverkloven § 104). Forslag: samme hjemmel og sikkerhet for begge; art «intern» for ansatte og «annet» for innbyggere."
+  },
+  {
+   "id": "t:bruk-publikumsbilete-samtykke",
+   "svar": "delvis",
+   "begrunnelse": "Samtykke til bilder er sikkert for innbyggere (art annet), men usikkert for ansatte (art intern), med samme hjemmel (åndsverkloven § 104). Forslag: samme hjemmel og sikkerhet for begge; art «intern» for ansatte og «annet» for innbyggere."
+  },
+  {
+   "id": "t:bruker-eadm-manuell",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:busskort-flytting-gratis-grimstad-melder-som-studente",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:cittaslowsertifisert-verta",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "t:droftingsteam-innmelding-tverrfagleg",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:903332df-cd0f-4fa8-ac07-6ef98127710f",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:08928e34-9e07-47c1-977e-44145a02a0a8",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:246d5a05-aec6-47fb-bac6-f72cc105f290",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:ba556559-88eb-4e0c-8466-5b14bd9d2aca",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:b8b734ea-0adb-4a23-a5c0-00d72907626f",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:1ab56153-b096-4dae-88f2-fadeb7a7d0fd",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:2de334b2-b290-4181-b5a5-6b7ce37e84fa",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjøte og erklæringer om rett i fast eiendom: art «myndighetsutovelse» med tinglysingsloven § 12 og usikker (del d og e), mot art «annet» med tinglysingsloven § 6 og sikker (del g). Forslag: art «annet» (dokumentet er en privatrettslig avtale eller erklæring), ansvarlig Statens kartverk (971040238) som tinglysingsmyndighet, hjemmel tinglysingsloven § 12 første ledd (kravene til dokumentet som skal tinglyses), sikker."
+  },
+  {
+   "id": "e:90607614-7b5d-41f7-b4df-bc978cb824d9",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:939784da-fd3c-40ac-94f7-5915c851325a",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:38c9fbaa-754e-4f85-acf6-5e8ee9ab96c1",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:a40df298-7069-464d-a44a-d56bf1afa0d5",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjøte og erklæringer om rett i fast eiendom: art «myndighetsutovelse» med tinglysingsloven § 12 og usikker (del d og e), mot art «annet» med tinglysingsloven § 6 og sikker (del g). Forslag: art «annet» (dokumentet er en privatrettslig avtale eller erklæring), ansvarlig Statens kartverk (971040238) som tinglysingsmyndighet, hjemmel tinglysingsloven § 12 første ledd (kravene til dokumentet som skal tinglyses), sikker."
+  },
+  {
+   "id": "e:4384e45f-4883-484a-a89b-d7796469a67e",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:fd814e22-7ce7-4272-b866-5145312431e5",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:1228b09b-9711-4b7a-9f47-093f49d6796c",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:7fb565eb-1cd9-4d73-b72c-adbdc053ebea",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:853333ea-6466-4d2c-8455-bb3d2cdcd921",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:a5fb00db-5624-4cc4-a62f-c752df566b05",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:6303ce13-cc11-48ee-8ea0-acfd2145134e",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:f8d06c3b-6120-4dbc-a591-e6167986edd5",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:794be144-33e1-42e3-8a96-19800656e8ec",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:b8a3577f-d5db-4449-9bf3-01b4abb8e04b",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:e16f30ff-7e3e-4e55-9aab-818326ec2dad",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:d7b92f13-bb18-405b-99b3-3736212f45ba",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:48eb065c-6fd1-414f-ad49-c6b0e85f82b7",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:363f0940-731d-40b3-8ebd-e916a873f0fb",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:4a46b2f7-2450-4430-84f0-3ad31f83808b",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjøte og erklæringer om rett i fast eiendom: art «myndighetsutovelse» med tinglysingsloven § 12 og usikker (del d og e), mot art «annet» med tinglysingsloven § 6 og sikker (del g). Forslag: art «annet» (dokumentet er en privatrettslig avtale eller erklæring), ansvarlig Statens kartverk (971040238) som tinglysingsmyndighet, hjemmel tinglysingsloven § 12 første ledd (kravene til dokumentet som skal tinglyses), sikker."
+  },
+  {
+   "id": "e:5185ba7e-f7e7-4211-8b5c-fe4f13b0078b",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:ce92c7dd-b715-4802-b571-5c2f6ae1741c",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:792813ef-abf7-4ef3-a4d1-5af3356195c2",
+   "svar": "delvis",
+   "begrunnelse": "Delene har svart ulikt om skjøte og erklæringer om rett i fast eiendom: art «myndighetsutovelse» med tinglysingsloven § 12 og usikker (del d og e), mot art «annet» med tinglysingsloven § 6 og sikker (del g). Forslag: art «annet» (dokumentet er en privatrettslig avtale eller erklæring), ansvarlig Statens kartverk (971040238) som tinglysingsmyndighet, hjemmel tinglysingsloven § 12 første ledd (kravene til dokumentet som skal tinglyses), sikker."
+  },
+  {
+   "id": "e:4eee421e-fd56-4726-a212-07ffe160c6a3",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:bea31af9-e84d-4038-a4d5-3dd045f6cfdd",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:56824fa8-fd2d-4a36-92c3-d243a22d3360",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:e1f45605-4b68-4401-b295-da2b2bcb88b1",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "e:9c2f6621-8ced-45f8-8a1c-4ee71e9f3fc7",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "n:78226d24-28e2-4ce2-b7b1-3a486970297a",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "n:1d89d2ff-0e1a-4ef1-8f52-88c74b641c12",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "n:02cd06f2-9a6f-47bc-95ae-1fd381432506",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "n:784f83fd-36e8-4e82-a785-7cdac8e16c22",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  },
+  {
+   "id": "n:0dbd1d6a-b7d9-45f2-b5ff-bcc3cd05303d",
+   "svar": "aksepter",
+   "begrunnelse": "Akseptert: juristagentens svar blir regelen."
+  }
+ ]
+}

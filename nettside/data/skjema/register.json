@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-skjemakobling.py fra data/fasit/skjema/ (rapportene, uklarhetene) og data/fasit/presisjon.json",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2026-12-23",
+ "eksportert": "2026-12-24",
  "terskel": "Aktøren er sikker når den er utgiveren og kontrollen mot lovteksten ikke sier at kompetansen ligger hos en annen, og KI-ens konfidens er høy eller middels (eller kontrollen sier ja eller delegert); en annen aktør enn utgiveren krever at den finnes i katalogen, at kontrollen sier ja og at konfidensen er høy. Målt av juristagenten: 0,95 for statsforvalterne og 0,94 for fylkeskommunene. Hjemmelen fra KI er aldri sikker: juristagenten fant bare 0,58 (statsforvalterne) og 0,42 (fylkeskommunene) riktige blant de beste KI-forslagene, også etter kontrollen mot lovteksten. Hjemmelen er sikker bare når den kommer fra regellaget: reglene juristagenten har gitt eller bekreftet (regler-jurist.json), med bestemmelsen funnet i korpuset. Alt annet står som usikkert, med forslaget og grunnen.",
  "kilder": [
   {
@@ -67,6 +67,40 @@
       0.57
      ],
      "dato": "2026-12-23"
+    }
+   }
+  },
+  {
+   "kilde": "kommune_tjeneste",
+   "navn": "Kommunenes skjemakataloger",
+   "fil": null,
+   "indeks": "skjema/kommune_tjeneste/indeks.json",
+   "skjema": 15256,
+   "koblet": 6875,
+   "aktor": 8361,
+   "usikker": 20,
+   "aktor_sikker": 15236,
+   "hjemmel_sikker": null,
+   "presisjon": {
+    "aktor": {
+     "riktige": 117,
+     "n": 120,
+     "presisjon": 0.975,
+     "wilson95": [
+      0.93,
+      0.99
+     ],
+     "dato": "2026-12-24"
+    },
+    "hjemmel": {
+     "riktige": 75,
+     "n": 83,
+     "presisjon": 0.904,
+     "wilson95": [
+      0.82,
+      0.95
+     ],
+     "dato": "2026-12-24"
     }
    }
   }
@@ -422,7 +456,7 @@
      "tekst": "Skjemakoblingen bruker eieren fra forarbeidet (eiere.json), ikke den gamle tilknytningen i handlingene. Flyttingen av handlingene står i kallrekkefølgen for kommunekjøringen."
     }
    ],
-   "avgjort": "Rettes når kommunene (kilde 5) kjøres."
+   "avgjort": "Rettet i kilde 5: POST /api/skjema/kommune-tjeneste/domeneretting flytter handlingene og plassholdertjenesten til Herøy i Møre og Romsdal og bytter til kildepostene med riktig organisasjonsnummer (idempotent, med proveniens). Se k5-08 om ny import."
   },
   {
    "id": "u19-samme-skjema-flere-kilder",
@@ -455,6 +489,202 @@
     }
    ],
    "avgjort": "Ikke endret. Må vurderes når loven trer i kraft."
+  },
+  {
+   "id": "k5-01-lenke-til-statlig-tjeneste",
+   "type": "modell",
+   "tittel": "Kommunenes lenker til statlige tjenester: kommunen eller etaten?",
+   "beskrivelse": "404 av kommunenes skjema lenker til en tjeneste hos en statlig etat (Husbanken, Nav, Direktoratet for byggkvalitet, Landbruksdirektoratet, Kartverket, Skatteetaten, Mattilsynet, Miljødirektoratet og flere). Utgangspunktet i oppdraget var at etaten er ansvarlig. Juristagenten fant at loven i mange tilfeller legger saken til kommunen, selv om skjemaet ligger hos etaten.",
+   "eksempler": [
+    "Startlån via Husbanken: kommunen avgjør (forskrift om lån fra Husbanken § 5-2 andre ledd).",
+    "Økonomisk sosialhjelp via nav.no: kommunen (sosialtjenesteloven § 18).",
+    "Byggesøknad på papir fra Direktoratet for byggkvalitet: kommunen (pbl. § 20-2).",
+    "Produksjonstilskudd, skogfond og miljøtiltak i skog via Landbruksdirektoratet: kommunen.",
+    "Bostøtte: Husbanken (bustøttelova § 7). Flyttemelding: Skatteetaten. Tinglysing og skjøte: Kartverket. Melding til Mattilsynet: Mattilsynet. Landbruksvikar: statsforvalteren."
+   ],
+   "argumenter": [
+    {
+     "side": "etaten",
+     "tekst": "Skjemaet ligger hos etaten, og det er etaten som drifter løsningen og mottar innsendingen."
+    },
+    {
+     "side": "kommunen",
+     "tekst": "Ansvaret følger av loven, ikke av hvem som drifter skjemaet: der loven legger avgjørelsen til kommunen, er kommunen ansvarlig også når skjemaet er statlig. Plattformene (Altinn, KS Fiks, Visma, Lovdata) er aldri ansvarlige."
+    }
+   ],
+   "avgjort": "Juristagentens svar er brukt: kommunen når loven legger saken til kommunen, ellers etaten (regler per handling i data/fasit/skjema/kommune_tjeneste/regler.json)."
+  },
+  {
+   "id": "k5-02-nabodomene-vertskommune",
+   "type": "modell",
+   "tittel": "Skjema på en nabokommunes domene: vertskommunesamarbeid",
+   "beskrivelse": "Fem skjema på en kommunes skjemaside ligger på en nabokommunes domene. Juristagenten fant at ansvaret ligger hos kommunen som har skjemaet på sin side, mens nabokommunen utfører oppgaven som vertskommune (kommuneloven § 20-2). Modellen har ingen måte å vise vertskommunen på.",
+   "eksempler": [
+    "Smøla: barnevernsskjema hos Aure (vertskommune for barnevern).",
+    "Tysnes: landbruksskjema hos Bjørnafjorden (vertskommune for landbrukskontoret).",
+    "Skjervøy: feiing og ildsted på Nordreisas domene.",
+    "Sørreisa: jordleieavtale fra Vennesla, en privatrettslig mal."
+   ],
+   "argumenter": [
+    {
+     "side": "skjemasidekommunen",
+     "tekst": "Ved vertskommunesamarbeid etter kommuneloven § 20-2 beholder hver kommune ansvaret; vertskommunen utfører oppgaven på delegasjon."
+    },
+    {
+     "side": "vertskommunen",
+     "tekst": "Søkeren sender skjemaet til vertskommunen, som fatter vedtaket i praksis."
+    }
+   ],
+   "avgjort": "Aktøren er kommunen som har skjemaet på sin skjemaside, men står som usikker der det er et vertskommunesamarbeid. Hvordan vertskommunen skal modelleres, er et eget modellspørsmål."
+  },
+  {
+   "id": "k5-03-pbrl-2-1a",
+   "type": "lov",
+   "tittel": "Pasient- og brukerrettighetsloven § 2-1 a er omnummerert til § 2-1 (sak #562)",
+   "beskrivelse": "Sak #562 meldte at teksten til pbrl. § 2-1 a ligger under eId-en § 2-1 i korpuset. Juristagenten og Lovdata viser at bestemmelsen ble omnummerert til § 2-1 fra 1. juni 2024; korpuset er riktig, og det finnes ikke lenger noen § 2-1 a.",
+   "eksempler": [
+    "«Søknad om helse- og omsorgstjenester» (261 skjema) og «Psykisk helse og rus» har pbrl. § 2-1 andre ledd som hjemmel."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Fasiten (data/fasit/tjenester/sykt-barn.json) bruker allerede § 2-1/ledd-2, som er riktig. Sak #562 kan lukkes uten retting."
+    }
+   ],
+   "avgjort": "Hjemmelen pbrl. § 2-1 er brukt som sikker. Sak #562 bør lukkes."
+  },
+  {
+   "id": "k5-04-forurensningsforskriften",
+   "type": "data",
+   "tittel": "Kommunenes forurensningsskjema bygger på forurensningsforskriften, som bare er en referanse",
+   "beskrivelse": "Som for statsforvalterne (u02): kommunens myndighet for oljeholdig avløpsvann, påslipp, fettutskillere, oljetanker, forurenset grunn ved terrenginngrep og spredt avløp står i forurensningsforskriften (kap. 1, 2, 12, 15 og 15A), som ikke har tekst i korpuset.",
+   "eksempler": [
+    "«Søknad om utslipp av oljeholdig avløpsvann» (§ 15-3 og § 15A-4).",
+    "«Oljetank: registrering eller sanering» (kap. 1).",
+    "«Søknad om utslippstillatelse for avløp (spredt bebyggelse)» (kap. 12).",
+    "Forurenset grunn (§ 2-6). Fettutskillere (kap. 15A)."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Juristagenten har ført grunnlaget som «utenfor korpus», med nærmeste bestemmelse i korpuset der det fantes (forurensningsloven § 11, forskrift om kommunens myndighet etter forurensningsloven)."
+    }
+   ],
+   "avgjort": "Står som usikre med grunnen «finnes ikke med tekst i korpuset». Blir kontrollert når forskriften er importert (u02)."
+  },
+  {
+   "id": "k5-05-interne-med-lovgrunnlag",
+   "type": "modell",
+   "tittel": "Interne skjema som oppfyller en lovbestemt plikt eller rett",
+   "beskrivelse": "Noen interne skjema i kommunene oppfyller en plikt eller rett i lov: forfall til politiske møter, tapt arbeidsfortjeneste og møtegodtgjøring for folkevalgte, valg av verneombud og varsling. Delene av juristrunden svarte ulikt (uten lovhjemmel eller med hjemmel).",
+   "eksempler": [
+    "Forfall til politiske møter: kommuneloven § 8-1 og § 7-10.",
+    "Tapt arbeidsfortjeneste og møtegodtgjøring: kommuneloven § 8-3 og § 8-4.",
+    "Valg av verneombud: arbeidsmiljøloven § 6-1.",
+    "Samtykke til bruk av bilder av ansatte: åndsverkloven § 104."
+   ],
+   "argumenter": [
+    {
+     "side": "med hjemmel",
+     "tekst": "Skjemaet er måten plikten eller retten utøves på; uten hjemmel mister koblingen informasjon (runde 2, modellererens forslag og juristagentens svar)."
+    },
+    {
+     "side": "uten hjemmel",
+     "tekst": "Interne skjema er ikke myndighetsutøvelse overfor innbyggerne (u06), og art «intern» skjules ofte på nettsiden."
+    }
+   ],
+   "avgjort": "Avgjort i runde 2: art «intern» med hjemmelen når skjemaet bare gjelder plikten eller retten. Klynger som blander (registrering av verv og godtgjøring) står uten lovhjemmel og usikre."
+  },
+  {
+   "id": "k5-06-blandede-klynger",
+   "type": "data",
+   "tittel": "Klynger som blander skjematyper med ulik hjemmel",
+   "beskrivelse": "Klyngene er laget av forarbeidet etter skjemanavnene. Mange samler skjematyper med ulik hjemmel, og da kan ikke én hjemmel gjelde hele klyngen sikkert (krav: minst 9 av 10 skjema). Dette er hovedgrunnen til at klyngene er usikre.",
+   "eksempler": [
+    "«Andre skoleskjema» er en restgruppe uten felles type.",
+    "Kommunal bolig blander søknad med oppsigelse og husleie.",
+    "Dispensasjon: rundt 15 prosent etter andre regelverk enn plan- og bygningsloven.",
+    "«Melding om hogst i vernskog» er mest tilskudd i skogbruket.",
+    "Slamtømming blander minst fire saker; sykehjem har bare tre–fire ekte søknader om plass av ni."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Juristagenten anbefaler å dele klyngene før regelen brukes. Delingen er et nytt forarbeid; inntil da står hjemmelen som usikker med juristagentens grunn."
+    }
+   ],
+   "avgjort": "Står som usikre med juristagentens grunn. Deling av klyngene foreslås som egen sak."
+  },
+  {
+   "id": "k5-07-restklynger",
+   "type": "data",
+   "tittel": "Restklynger hos én kommune er ikke vurdert",
+   "beskrivelse": "1 448 klynger utenfor de 300 største har skjema hos bare én kommune (om lag 1 500 skjema). De er ikke vurdert av juristagenten, og det er ikke brukt KI på dem.",
+   "eksempler": [
+    "Lokale ordninger, interne skjema og skjema med uvanlige navn."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Volumet per klynge er for lite til at en regel lønner seg; KI-sporet med kontroll mot lovteksten (kilde 1–2) ga bare 0,58 i presisjon for hjemmelen."
+    }
+   ],
+   "avgjort": "Aktøren er kommunen (sikker); hjemmelen står som «uavklart» og usikker."
+  },
+  {
+   "id": "k5-08-heroy-import",
+   "type": "data",
+   "tittel": "Importen kan gjenskape Herøy-feilen",
+   "beskrivelse": "Domenerettingen (u18) flytter de 76 handlingene og plassholdertjenesten til Herøy i Møre og Romsdal. Kildepostene med Nordlands organisasjonsnummer (872417982::…) finnes fortsatt. Kjøres importen av kommunenes skjema (EksternTjenestelisteHandlingSeed) på nytt, lages handlingene under Nordland igjen.",
+   "eksempler": [
+    "Skjema under skjema.heroy.kommune.no."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Rettingen bør også gjøres i skrapingen (domenet til riktig kommune), eller kildepostene med feil organisasjonsnummer bør merkes som utgått."
+    }
+   ],
+   "avgjort": "Kjør domenerettingen igjen etter en ny import (den er idempotent). Rettingen i skrapingen er en egen sak."
+  },
+  {
+   "id": "k5-09-ansvar-varierer",
+   "type": "lov",
+   "tittel": "Den ansvarlige varierer mellom kommunene eller mellom sakene i samme skjema",
+   "beskrivelse": "For noen skjematyper avhenger den ansvarlige av lokale vedtak eller av hvilken sak skjemaet gjelder, og det kan ikke leses av skjemaet.",
+   "eksempler": [
+    "Gravplass: kirkelig fellesråd, med mindre statsforvalteren har lagt ansvaret til kommunen (gravplassloven § 23).",
+    "Skoleskyss: kommunen for farlig skolevei, fylkeskommunen for avstandsskyss (opplæringslova § 28-7).",
+    "Byggegrense mot veg: Statens vegvesen for riksveg, fylkeskommunen for fylkesveg.",
+    "Skatteattest: Skatteetaten siden 2020; kommunenes skjema er trolig utdatert (u15). Ettergivelse av skatt: Skatteetaten eller Innkrevingsmyndigheten, ikke kontrollert i Forvaltningsdatabasen."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Skjemaene kunne deles på sak, men navnet sier sjelden hvilken."
+    }
+   ],
+   "avgjort": "Aktøren står som usikker med juristagentens grunn der den ikke kan avgjøres."
+  },
+  {
+   "id": "k5-10-overgang-nytt-regelverk",
+   "type": "lov",
+   "tittel": "Nytt regelverk som ikke er satt i kraft, og gamle forskrifter som fortsatt gjelder",
+   "beskrivelse": "Flere skjematyper står i en overgang mellom gammelt og nytt regelverk, og korpuset viser begge.",
+   "eksempler": [
+    "Ny motorferdsellov (LOV-2026-06-19-53) er ikke satt i kraft; nasjonal forskrift for motorferdsel i utmark §§ 5–6 er brukt.",
+    "Fyrverkeri: forskrift om håndtering av eksplosjonsfarlig stoff (2002) § 9-2 og § 2-10 gjelder fortsatt for pyrotekniske varer; linsene pekte på eksplosivforskriften fra 2017.",
+    "Vass- og avløpsanleggslova (2025) står i korpuset; det er uklart om den er satt i kraft.",
+    "Viltforskriften gjelder videre etter viltressursloven § 61; ikke kontrollert om den er erstattet.",
+    "Ny gjødselforskrift (2025): statsforvalteren avgjør utsatt spredefrist."
+   ],
+   "argumenter": [
+    {
+     "side": "",
+     "tekst": "Ikraftsettingen bør kontrolleres mot Lovdata når korpuset oppdateres."
+    }
+   ],
+   "avgjort": "Juristagentens valg er brukt; klyngene står som usikre der ikraftsettingen er uklar."
   }
  ]
 }

@@ -1,0 +1,1119 @@
+{
+ "kilde": "kommune_tjeneste",
+ "del": "d",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "vurderinger": [
+  {
+   "id": "k:bruksendring",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "delvis",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-1/ledd-1/punkt-4",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-1 første ledd bokstav d"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-2/ledd-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [
+    {
+     "til": "Direktoratet for byggkvalitet",
+     "ansvarlig": "kommunen",
+     "grunnlag": "DiBK lager blankettene og veiledningen; søknaden sendes kommunen, som er bygningsmyndighet etter pbl. § 20-2 første ledd."
+    }
+   ],
+   "grunnlag": "Bruksendring er søknadspliktig tiltak etter pbl. § 20-1 første ledd bokstav d, og søknaden sendes kommunen etter § 20-2 første ledd. Mønsterlinsens første hjemmel, § 20-3, gjelder bare kravet om ansvarlige foretak og er bare beslektet.",
+   "uklarhet": "Fire av tolv skjema gjelder hybelutleie og hybelformidling (Hybelhus, Hybelbygg, Rapport fra hybelvert, søk om hybel), og «melding om overnatting / mellombels bruksendring» kan være en brannmelding; klyngen er derfor ikke ren nok til å være sikker."
+  },
+  {
+   "id": "k:bibliotek",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Lånekort, lånerregistrering, kontrakt for meråpent bibliotek og bestilling av klassebesøk er brukeravtaler og bestillinger, ikke saksbehandling etter lov. Folkebibliotekloven pålegger kommunen å ha bibliotek, men gir ikke hjemmel for selve skjemaet.",
+   "uklarhet": null
+  },
+  {
+   "id": "k:matrikkel-klarlegging-grense",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/101/nor/§17/ledd-1",
+     "lov": "matrikkellova",
+     "etikett": "matrikkellova § 17 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [
+    {
+     "til": "Kartverket",
+     "ansvarlig": "kommunen",
+     "grunnlag": "Kartverket lager rekvisisjonsskjemaet, men oppmålingsforretningen holdes og matrikkelføres av kommunen som lokal matrikkelstyresmakt."
+    }
+   ],
+   "grunnlag": "Klarlegging og påvisning av eksisterende grense kan kreves som egen forretning etter matrikkellova § 17 første ledd (utfylt av matrikkelforskriften § 36), og kommunen holder forretningen.",
+   "uklarhet": null
+  },
+  {
+   "id": "k:sykehjem",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-1e/ledd-1",
+     "lov": "pasient- og brukerrettighetsloven",
+     "etikett": "pbrl. § 2-1 e første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2a/ledd-1",
+     "lov": "helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 3-2 a første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Søknad om langtidsopphold i sykehjem eller heldøgns omsorgsbolig bygger på retten i pbrl. § 2-1 e og kommunens plikt i hol. § 3-2 a, og kommunen fatter vedtak.",
+   "uklarhet": "Bare tre–fire av ni skjema er søknader om sykehjemsplass; resten er studentbolig på sjukeheim, gavemidler, høringsinnspill, kartlegging og fradrag i egenbetaling (vederlagsforskriften), som har annen eller ingen hjemmel."
+  },
+  {
+   "id": "k:tiltak-i-sjo",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/70/nor/§14/ledd-1",
+     "lov": "havne- og farvannsloven",
+     "etikett": "hfl. § 14 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2019/06/21/70/nor/§14/ledd-2",
+     "lov": "havne- og farvannsloven",
+     "etikett": "hfl. § 14 andre ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Tiltak i sjø krever tillatelse etter havne- og farvannsloven § 14 første ledd, og kommunen er tillatelsesmyndighet i kommunens sjøområde etter andre ledd; departementet (Kystverket) har tiltakene i tredje ledd.",
+   "uklarhet": "Bare ett av elleve skjema er en søknad etter § 14. Resten er leie av kai og gjestehavn, arrangement, kontrollskjema fra havnevesen, kartlegging og en lenke til Fiskeridirektoratet, som stort sett er privatrettslige havnetjenester eller annen ordning."
+  },
+  {
+   "id": "k:eiendomsinformasjon",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "delvis",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/101/nor/§30/ledd-1",
+     "lov": "matrikkellova",
+     "etikett": "matrikkellova § 30 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Alle åtte skjema er «Matrikkel - utlevering av eiendomsopplysninger», en anmodning om utlevering av matrikkelopplysninger som kommunen som matrikkelmyndighet vurderer etter matrikkellova § 30. Mønsterlinsen har riktig bestemmelse, men som kontekst og uten myndighetsutøvelse; KI-linsen gir ingen hjemmel.",
+   "uklarhet": "Det er uklart om en gebyrbelagt bestilling av eiendomsinformasjon (meglerpakke) skal regnes som myndighetsutøvelse (innsyn/utlevering etter lov) eller som en ren informasjonstjeneste."
+  },
+  {
+   "id": "t:filmfremvisning-konsesjon",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1987/05/15/21/nor/§2/ledd-1",
+     "lov": "lov om film og videogram",
+     "etikett": "filmloven § 2 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Framsyning av film i næring krever løyve fra kommunestyret eller den kommunestyret gir fullmakt, etter lov om film og videogram § 2 første ledd. KI-linsen sier myndighetsutøvelse hos kommunen, men gir ingen hjemmel.",
+   "uklarhet": null
+  },
+  {
+   "id": "k:matrikkel-arealoverforing",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/101/nor/§15/ledd-1",
+     "lov": "matrikkellova",
+     "etikett": "matrikkellova § 15 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-1/ledd-1/punkt-13",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-1 første ledd bokstav m"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [
+    {
+     "til": "Kartverket",
+     "ansvarlig": "kommunen",
+     "grunnlag": "Kartverket lager erklæringsskjemaet, men arealoverføringen krever løyve etter pbl. og matrikkelføres av kommunen etter matrikkellova § 15."
+    }
+   ],
+   "grunnlag": "Arealoverføring mellom tilgrensende matrikkelenheter reguleres av matrikkellova § 15 første ledd og krever tillatelse som for oppretting av ny matrikkelenhet etter pbl. § 20-1 første ledd bokstav m; kommunen behandler og matrikkelfører.",
+   "uklarhet": "To av ni skjema er «Synfaring i samband med omdisponering/deling/arealoverføring», som hører til landbrukssaker etter jordlova og har annen hjemmel."
+  },
+  {
+   "id": "k:bpa",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§2-1d/ledd-1",
+     "lov": "pasient- og brukerrettighetsloven",
+     "etikett": "pbrl. § 2-1 d første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-8/ledd-1",
+     "lov": "helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 3-8"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Retten til å få tjenester organisert som brukerstyrt personlig assistanse følger av pbrl. § 2-1 d første ledd, og kommunens plikt av hol. § 3-8; kommunen fatter vedtak.",
+   "uklarhet": null
+  },
+  {
+   "id": "k:omdisponering-jord",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§9/ledd-2",
+     "lov": "jordlova",
+     "etikett": "jordlova § 9 andre ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§12/ledd-1",
+     "lov": "jordlova",
+     "etikett": "jordlova § 12 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Dispensasjon fra forbudet mot omdisponering av dyrka og dyrkbar jord gis etter jordlova § 9 andre ledd, og flere av skjemaene gjelder også deling etter § 12. Kommunen er førsteinstans etter delegering fra departementet (u05).",
+   "uklarhet": null
+  },
+  {
+   "id": "t:barnehage-pedagogisk-rapport",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§34/ledd-1",
+     "lov": "barnehageloven",
+     "etikett": "bhl. § 34 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§31/ledd-1",
+     "lov": "barnehageloven",
+     "etikett": "bhl. § 31 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Pedagogisk rapport følger henvisningen til PP-tjenesten og er grunnlag for den sakkyndige vurderingen som skal foreligge før kommunen fatter vedtak om spesialpedagogisk hjelp (bhl. § 34 første ledd, jf. retten i § 31). KI-linsens første hjemmel, § 31, er retten saken gjelder, og § 34 er med.",
+   "uklarhet": null
+  },
+  {
+   "id": "k:gravplass",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "gravplassmyndigheten",
+   "forslag": {
+    "monsterlinsen": "delvis",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§14/ledd-1",
+     "lov": "gravplassloven",
+     "etikett": "gravplassloven § 14 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§16/ledd-1",
+     "lov": "gravplassloven",
+     "etikett": "gravplassloven § 16 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "De fleste skjemaene gjelder feste, sletting og overføring av feste (gravplassloven §§ 14 og 16). Mønsterlinsens første hjemmel, § 6 om rett til fri grav, passer bare for søknad om grav for avdøde bosatt utenfor kommunen (§ 6 andre ledd).",
+   "uklarhet": "Lokal gravplassmyndighet er kirkelig fellesråd med mindre statsforvalteren har lagt ansvaret til kommunen (gravplassloven § 23 andre ledd), så den ansvarlige varierer mellom kommunene. Klyngen blander også stellavtaler (privatrettslige), godkjenning av gravminne (vedtektene, § 21) og stønad til kremasjon."
+  },
+  {
+   "id": "k:fiske",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Fiskekort og fangstrapporter gjelder kommunen som grunneier eller fiskerettshaver (privatrettslig), og tilskudd fra fiske- og friluftsfond bygger på kommunale vedtak. KI-linsen sier myndighetsutøvelse uten å gi hjemmel.",
+   "uklarhet": "To skjema fra Kautokeino gjelder dispensasjon og søknad om garnfiske i begrensningsområder, som kan ha grunnlag i lokale fiskeregler etter lakse- og innlandsfiskloven eller finnmarksloven; den delen av klyngen er myndighetsutøvelse med annen hjemmel."
+  },
+  {
+   "id": "k:barnehage-miljo",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-4",
+     "lov": "barnehageloven",
+     "etikett": "bhl. § 42 fjerde ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§42/ledd-2",
+     "lov": "barnehageloven",
+     "etikett": "bhl. § 42 andre ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Når barnet eller foreldrene sier at barnet ikke har et trygt og godt barnehagemiljø, skal barnehagen undersøke saken og sette inn tiltak (bhl. § 42 fjerde ledd); ansatte melder til styrer etter andre ledd. For kommunale barnehager er kommunen barnehageeier og ansvarlig.",
+   "uklarhet": "Aktivitetsplikten ligger hos barnehagen (eieren), ikke hos kommunen som myndighet; for private barnehager er eieren en annen. Ett skjema går til barnehagemyndigheten (tilsyn) og ett er en intern registrering av systemsak, så hjemmel og ansvarlig er ikke ens for hele klyngen."
+  },
+  {
+   "id": "k:barnehage-tilskudd-private",
+   "art": "tilskudd",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "feil",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Seks av sju skjema gjelder øremerkede tilskudd (toppet bemanning, språkutvikling for minoritetsspråklige barn, videreutdanning, engangstilskudd for nyankomne flyktninger) som bygger på statsbudsjettet, Udir- eller IMDi-retningslinjer eller kommunale vedtak, ikke på bhl. § 19 (u03). Bare «Private barnehager - søknad om tilskudd» har hjemmel i bhl. § 19.",
+   "uklarhet": "Klyngenavnet peker mot det lovfestede driftstilskuddet etter bhl. §§ 19 og 19 a, men variantene er nesten bare budsjettbaserte tilskuddsordninger; klyngen bør eventuelt deles."
+  },
+  {
+   "id": "t:jordleieavtale",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Jordleieavtalen er en mal for en privatrettslig leieavtale mellom eier og leier. Jordlova § 8 setter krav til slike avtaler for at driveplikten skal være oppfylt, men skjemaet er ikke en søknad eller melding til kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:skjote",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Statens kartverk (Kartverket), org.nr. 971040238",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 12 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [
+    {
+     "til": "Kartverket",
+     "ansvarlig": "Statens kartverk (Kartverket), org.nr. 971040238",
+     "grunnlag": "Skjøtet sendes Kartverket for tinglysing i grunnboken; tinglysing av dokumenter om fast eiendom hører under registerførere i Kartverket (tinglysingsloven § 1)."
+    }
+   ],
+   "grunnlag": "Skjøtet er Kartverkets blankett for overdragelse av fast eiendom, og det sendes Kartverket for tinglysing, som kan skje når dokumentet overdrar en rett til fast eiendom (tinglysingsloven § 12 første ledd). Kommunen behandler ikke skjemaet.",
+   "uklarhet": "Selve skjøtet er en privatrettslig disposisjon; om skjemaet skal regnes som myndighetsutøvelse (begjæring om tinglysing) eller som en privatrettslig avtale (annet), er et valg i modellen."
+  },
+  {
+   "id": "k:deling-landbruk",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§12/ledd-1",
+     "lov": "jordlova",
+     "etikett": "jordlova § 12 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Deling av eiendom som er nyttet eller kan nyttes til jord- eller skogbruk må godkjennes etter jordlova § 12 første ledd. Myndigheten er lagt til kommunen som førsteinstans ved delegering (u05).",
+   "uklarhet": null
+  },
+  {
+   "id": "k:riving",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "delvis",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2017/06/19/840/nor/§9-9/ledd-1",
+     "lov": "byggteknisk forskrift (TEK17)",
+     "etikett": "TEK17 § 9-9 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-1/ledd-1/punkt-5",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 20-1 første ledd bokstav e"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [
+    {
+     "til": "Direktoratet for byggkvalitet",
+     "ansvarlig": "kommunen",
+     "grunnlag": "DiBK lager blankettene (byggesøknad, sluttrapport med avfallsplan), men søknaden og sluttrapporten sendes kommunen som bygningsmyndighet."
+    }
+   ],
+   "grunnlag": "Fire av seks skjema er sluttrapport med avfallsplan eller miljøsanering, som skal utarbeides etter TEK17 §§ 9-6, 9-7 og 9-9 og leveres kommunen; to er byggesøknad for bygging eller riving (pbl. § 20-1 første ledd bokstav e, jf. § 20-2). Begge linsene treffer plan- og bygningsloven, men ikke avfallsbestemmelsene, og mønsterlinsens § 20-3 gjelder ansvarsrett.",
+   "uklarhet": "Klyngen heter «Søknad om riving», men er for det meste avfallsrapportering etter TEK17; hjemmelen avhenger av hvilket skjema det er."
+  },
+  {
+   "id": "k:skole-sarskilt-sprakopplaring",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§3-6/ledd-1",
+     "lov": "opplæringslova",
+     "etikett": "oppll. § 3-6 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Elever med annet morsmål enn norsk og samisk har rett til særskilt språkopplæring etter opplæringslova § 3-6 første ledd, og kommunen fatter vedtak. Samtykke- og søknadsskjemaene hører til den saken.",
+   "uklarhet": "Ett av seks skjema er søknad om tilskudd til morsmålsopplæring, som er en tilskuddsordning og ikke en sak etter § 3-6; det gir under ni av ti."
+  },
+  {
+   "id": "t:autorisasjon-helsepersonell-lisens-privat-virksomhet",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Kommuneforlagets skjema (skjema.no 701199, kategori Næring) er en melding fra private virksomheter om helsepersonell med autorisasjon eller lisens. Det finnes ingen meldeplikt til kommunen om dette i helsepersonelloven; skjemaet ser ut til å være en kartlegging (trolig til beredskap eller vaksinering). KI-linsen sier myndighetsutøvelse, men gir ingen hjemmel. [slutning]",
+   "uklarhet": "Skjemaets innhold kunne ikke leses (skjema.no viser ikke teksten uten JavaScript), så formålet er utledet av navnet og kategorien."
+  },
+  {
+   "id": "t:avtale-jord-leie",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Avtale om leie av jord er en mal for en privatrettslig jordleieavtale. Jordlova § 8 stiller krav til avtalen for at driveplikten skal være oppfylt, men skjemaet er ikke en søknad eller melding til kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:betalingsavtale",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Betalingsavtale (KF-249) er en avtale om nedbetaling av et krav kommunen har, altså en privatrettslig avtale mellom kommunen som kreditor og skyldneren, ikke saksbehandling etter lov.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:ferdigstillelse-oppstart-tiltak",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "KF-417 er en melding til kommunen om at et tiltak starter eller er ferdig. Gjelder det byggesak, er grunnlaget pbl. § 21-2 femte ledd (igangsettingstillatelse) og § 21-10 (ferdigattest), ikke søknadsplikten i §§ 20-2 til 20-4 som KI-linsen foreslår.",
+   "uklarhet": "Skjemaet sier ikke hva slags tiltak det gjelder (byggesak, landbrukstilskudd som SMIL eller tiltak i grunnen), og alle fem er fra kommuner i Nordland, der skjemaet kan være knyttet til en landbruksordning; hjemmelen kan ikke fastsettes ut fra navnet."
+  },
+  {
+   "id": "t:avstandserklaering",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§29-4/ledd-3/punkt-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 29-4 tredje ledd bokstav a"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Avstandserklæringen er naboens skriftlige samtykke som gjør at kommunen kan godkjenne at byggverket plasseres nærmere nabogrensen enn 4 meter, jf. pbl. § 29-4 tredje ledd bokstav a. Erklæringen legges ved byggesøknaden til kommunen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:helsepersonell",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "«Registrering av helsepersonell» (kategori Beredskap hos Aukra) er en frivillig registrering av helsepersonell som kan bistå kommunen, ikke en søknad eller melding etter lov. KI-linsen sier myndighetsutøvelse uten hjemmel. [slutning]",
+   "uklarhet": "Formålet er utledet av navnet og kategorien; skjemaet kan også være en rekrutteringsliste (arbeidsgiverforhold, intern)."
+  },
+  {
+   "id": "t:avstandserklaering-nabosamtykke",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§29-4/ledd-3/punkt-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 29-4 tredje ledd bokstav a"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Avstandserklæring/nabosamtykke er naboens skriftlige samtykke til plassering nærmere nabogrensen, som kommunen kan godkjenne etter pbl. § 29-4 tredje ledd bokstav a. KI-linsens første hjemmel, § 21-3 om nabovarsel, er beslektet, men ikke grunnlaget for samtykket.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:naboerklaering",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "delvis"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§29-4/ledd-3/punkt-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 29-4 tredje ledd bokstav a"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-3/ledd-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 21-3 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Flere av naboerklæringene er samtykke til bygging nær nabogrensen (pbl. § 29-4 tredje ledd bokstav a; Aure kaller den «nabosamtykke», Sørreisa «avstand til nabo»). En naboerklæring kan også være naboens skriftlige melding om at han ikke har merknader, som gjør nabovarsel unødvendig etter § 21-3 første ledd.",
+   "uklarhet": "Navnet «naboerklæring» dekker både avstandssamtykke og erklæring om at naboen ikke har merknader; hjemmelen avhenger av innholdet."
+  },
+  {
+   "id": "k:barnehage-skyss",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§36/ledd-1",
+     "lov": "barnehageloven",
+     "etikett": "bhl. § 36 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§36/ledd-3",
+     "lov": "barnehageloven",
+     "etikett": "bhl. § 36 tredje ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Barn som får spesialpedagogisk hjelp har rett til gratis skyss når det er nødvendig (bhl. § 36 første ledd), og kommunen fatter vedtak (tredje ledd). Utenfor § 36 er det ingen lovfestet rett til skyss til barnehage.",
+   "uklarhet": "Ett skjema gjelder skyss til både skole og barnehage, der skoleskyssen har hjemmel i opplæringslova; og en søknad om skyss til barnehage er ikke nødvendigvis knyttet til spesialpedagogisk hjelp."
+  },
+  {
+   "id": "k:matrikkel-grensejustering",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/101/nor/§16/ledd-1",
+     "lov": "matrikkellova",
+     "etikett": "matrikkellova § 16 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Grensejustering mellom matrikkelenheter skjer etter matrikkellova § 16 første ledd (utfylt av matrikkelforskriften § 34) i oppmålingsforretning som kommunen holder og matrikkelfører.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:bestille-endre-tilgange",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Bestilling eller endring av tilganger (IT-tilganger for ansatte) er en intern bestilling i kommunen, ikke en tjeneste til innbyggere (u06).",
+   "uklarhet": null
+  },
+  {
+   "id": "t:bokkasse",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Bestilling av bokkasse er en bestilling av en bibliotektjeneste (utlån til barnehager, skoler eller institusjoner), ikke saksbehandling etter lov.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:edialog",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "eDialog er KS' løsning (SvarUt) for sikker innsending av dokumenter til kommunen; lenken er en kanal for generell henvendelse, ikke et skjema for en bestemt sak. Mottakeren er kommunen, og KS drifter bare plattformen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:eining-koordinerande",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-3/ledd-1",
+     "lov": "helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 7-3 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§7-1/ledd-1",
+     "lov": "helse- og omsorgstjenesteloven",
+     "etikett": "hol. § 7-1 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Melding til koordinerende enhet gjelder behov for individuell plan og koordinator. Kommunen skal ha en koordinerende enhet med overordnet ansvar for individuell plan (hol. § 7-3 første ledd), og plikten til å utarbeide individuell plan står i § 7-1. KI-linsen sier myndighetsutøvelse, men gir ingen hjemmel.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:endring-overflytting-plass",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1",
+     "lov": "barnehageloven",
+     "etikett": "bhl. § 16 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1",
+     "lov": "barnehageloven",
+     "etikett": "bhl. § 17 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [
+    {
+     "til": "Visma",
+     "ansvarlig": "kommunen",
+     "grunnlag": "Visma drifter søknadsløsningen for barnehageopptak; søknaden behandles av kommunen i samordnet opptak."
+    }
+   ],
+   "grunnlag": "Skjemaet er Kommuneforlagets barnehageskjema (KF-101) for søknad om ny plass, endring og overflytting. Retten til plass følger av bhl. § 16 første ledd, og opptaket er samordnet etter § 17. KI-linsen sier myndighetsutøvelse, men gir ingen hjemmel.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:folkehelsemidle",
+   "art": "tilskudd",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Folkehelsemidler er kommunale tilskudd til frivillige lag og tiltak, fastsatt i budsjettet og kommunale retningslinjer. Folkehelseloven pålegger kommunen å fremme folkehelse, men gir ikke hjemmel for tilskuddsordningen (u03).",
+   "uklarhet": "Noen kommuner deler ut folkehelsemidler som de selv har fått fra fylkeskommunen eller staten; grunnlaget er uansett budsjettvedtak og retningslinjer, ikke lov (u03 ikke avgjort)."
+  },
+  {
+   "id": "t:forfall-moter-politiske",
+   "art": "intern",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Melding om forfall brukes av folkevalgte for at sekretariatet kan kalle inn varamedlem. Plikten til å møte uten gyldig forfall står i kommuneloven § 8-1 første ledd, men skjemaet er en intern melding i kommunens organer, ikke en tjeneste til innbyggere.",
+   "uklarhet": "Det er et modellvalg om interne skjema som oppfyller en lovbestemt plikt for folkevalgte (kommuneloven § 8-1 første ledd) skal kobles til bestemmelsen eller stå uten lovhjemmel."
+  },
+  {
+   "id": "t:opplaering-samisk",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§3-2/ledd-1",
+     "lov": "opplæringslova",
+     "etikett": "oppll. § 3-2 første ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§3-2/ledd-4",
+     "lov": "opplæringslova",
+     "etikett": "oppll. § 3-2 fjerde ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Samiske elever har rett til opplæring i samisk etter opplæringslova § 3-2 første ledd, og foreldrene velger opplæringen (fjerde ledd); kommunen fatter vedtak for grunnskolen.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:oppstartsmote",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§12-8/ledd-1",
+     "lov": "plan- og bygningsloven",
+     "etikett": "pbl. § 12-8 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Når en privat forslagsstiller vil fremme reguleringsplan, skal planspørsmålet først legges fram for planmyndigheten i møte (oppstartsmøtet), jf. pbl. § 12-8 første ledd. Bestillingen er første steg i plansaksbehandlingen; KI-linsen har ikke sett dette.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:samtykkeerklaering",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1967/02/10/nor/§13a/ledd-1/punkt-1",
+     "lov": "forvaltningsloven",
+     "etikett": "fvl. § 13 a første ledd nr. 1"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Samtykkeerklæringene er samtykke til at kommunen kan dele eller innhente opplysninger; etter u13 kobles de til bestemmelsen som gir samtykket rettsvirkning, her forvaltningsloven § 13 a første ledd nr. 1.",
+   "uklarhet": "Navnet sier ikke hva samtykket gjelder. Rødøys skjema er fra helse og omsorg, der samtykket heller følger helsepersonelloven § 22, og andre samtykker kan gjelde bilder eller tjenester med annen hjemmel."
+  },
+  {
+   "id": "t:skoyte",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "Statens kartverk (Kartverket), org.nr. 971040238",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1935/06/07/2/nor/§12/ledd-1",
+     "lov": "tinglysingsloven",
+     "etikett": "tinglysingsloven § 12 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [
+    {
+     "til": "Kartverket",
+     "ansvarlig": "Statens kartverk (Kartverket), org.nr. 971040238",
+     "grunnlag": "Skøytet (nynorsk skjøte) sendes Kartverket for tinglysing i grunnboken; tinglysing av dokumenter om fast eiendom hører under Kartverket (tinglysingsloven § 1)."
+    }
+   ],
+   "grunnlag": "Samme skjema som «Skjøte» på nynorsk: Kartverkets blankett for overdragelse av fast eiendom, som tinglyses av Kartverket når den overdrar en rett til fast eiendom (tinglysingsloven § 12 første ledd). Kommunen behandler ikke skjemaet.",
+   "uklarhet": "Som for «Skjøte»: selve skjøtet er en privatrettslig disposisjon, og det er et modellvalg om skjemaet regnes som begjæring om tinglysing (myndighetsutøvelse) eller som privatrettslig avtale (annet)."
+  },
+  {
+   "id": "t:solarie",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§13/ledd-2",
+     "lov": "strålevernforskriften",
+     "etikett": "strålevernforskriften § 13 andre ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§60/ledd-4",
+     "lov": "strålevernforskriften",
+     "etikett": "strålevernforskriften § 60 fjerde ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Virksomheter som tilbyr solarier skal gi melding etter strålevernforskriften § 13 andre ledd, og tilsynsmyndigheten for solarier med vedtakskompetanse er delegert fra DSA til kommunene (§ 60 fjerde ledd). Skjemaet ligger under miljørettet helsevern og sendes kommunen. KI-linsen gir ingen hjemmel.",
+   "uklarhet": "Etter § 13 andre ledd skal meldingen gis til Direktoratet for strålevern og atomsikkerhet, mens kommunen bare har tilsynet; det er uklart om kommunens meldeskjema oppfyller meldeplikten eller er en egen registrering for tilsynet."
+  },
+  {
+   "id": "t:solarievirksomhete",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "ingen_forslag"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§13/ledd-2",
+     "lov": "strålevernforskriften",
+     "etikett": "strålevernforskriften § 13 andre ledd"
+    },
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§60/ledd-4",
+     "lov": "strålevernforskriften",
+     "etikett": "strålevernforskriften § 60 fjerde ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Samme skjematype som «Meldeskjema for solarier»: melding om solarievirksomhet etter strålevernforskriften § 13 andre ledd, med kommunen som delegert tilsynsmyndighet etter § 60 fjerde ledd. Klyngene bør slås sammen.",
+   "uklarhet": "Meldeplikten etter § 13 andre ledd går til DSA, mens kommunen har tilsynet; det er uklart hvem som er rett mottaker av meldingen."
+  },
+  {
+   "id": "t:tildeling-tomt",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Søknad om tildeling av tomt gjelder kjøp av kommunens bolig- eller næringstomter, altså privatrettslig salg av fast eiendom etter kommunale tildelingsregler, ikke saksbehandling etter lov. KI-linsen sier myndighetsutøvelse uten hjemmel.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:tilgjengelegheitserklaering",
+   "art": "informasjon",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Tilgjengelighetserklæringen er en publisert erklæring om universell utforming av kommunens nettsted (på uustatus.no), ikke et skjema. Plikten til å ha erklæringen følger av regelverket om universell utforming av IKT, men den er informasjon og ikke en tjeneste.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:treningstide",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Søknad om treningstider gjelder fordeling og leie av kommunale idrettsanlegg og haller til lag og foreninger etter kommunale retningslinjer, ikke saksbehandling etter lov.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:vannabonnente",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Registrering av vannabonnenter (KF-463) er en registrering av kunde- og eiendomsopplysninger for vannleveransen. Gebyrplikten følger av tilknytningen og kommunens gebyrforskrift, ikke av registreringen. KI-linsen sier myndighetsutøvelse uten hjemmel.",
+   "uklarhet": "Skjemaet kan være grunnlag for gebyrvedtak etter kommunens forskrift om vann- og avløpsgebyr (vass- og avløpsanleggslova § 4); det er også uklart om lova fra 2025 er satt i kraft, eller om 2012-lova fortsatt gjelder."
+  },
+  {
+   "id": "t:vannavstengning",
+   "art": "annet",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": true,
+   "utenfor_korpus": null,
+   "sikkerhet": "sikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Bestilling av vannavstengning (KF-470) er en bestilling av en driftstjeneste fra kommunens vannverk, typisk fra rørlegger eller eier ved arbeid på stikkledning, ikke saksbehandling etter lov.",
+   "uklarhet": null
+  },
+  {
+   "id": "k:forurenset-grunn",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "riktig",
+    "ki_linsen": "feil"
+   },
+   "hjemler": [],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": {
+    "lov": "forurensningsforskriften",
+    "paragraf": "§ 2-6",
+    "lovdata_id": "FOR-2004-06-01-931"
+   },
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Tiltaksplan for terrenginngrep i forurenset grunn skal godkjennes av kommunen etter forurensningsforskriften kapittel 2 (§ 2-6), og sluttrapporten følger av samme kapittel; kommunen er myndighet etter kapitlet. Forskriften er bare en referanse uten tekst i korpuset (u02). KI-linsens forurensningsloven § 11 gjelder særskilt tillatelse til forurensende virksomhet og er ikke grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "t:bevilling",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "kommunen",
+   "forslag": {
+    "monsterlinsen": "ingen_forslag",
+    "ki_linsen": "riktig"
+   },
+   "hjemler": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1",
+     "lov": "alkoholloven",
+     "etikett": "alkoholloven § 1-7 første ledd"
+    }
+   ],
+   "uten_lovhjemmel": false,
+   "utenfor_korpus": null,
+   "sikkerhet": "usikker",
+   "eksterne_lenker": [],
+   "grunnlag": "Skjemaene fra Skien og Siljan ligger under «Bevilling» og gjelder salgs- og skjenkebevilling, som kommunen gir etter alkoholloven § 1-7 første ledd.",
+   "uklarhet": "«Søknad om bevilling» kan også gjelde serveringsbevilling etter serveringsloven, som har annen hjemmel; navnet skiller ikke."
+  }
+ ]
+}
