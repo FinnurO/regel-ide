@@ -65,6 +65,22 @@ FDB_AKTORER = {
                                 "Etatsslugen i skjemaoversikten er Høgskulen på Vestlandet, som finnes i katalogen."),
 }
 
+# [Ny, aktørrunden 2026-12-24] Eiere som manglet i katalogen (k4-02) og nå er lagt inn: aktørene på organisasjonsnummer (id-en er ulik i hver base,
+# så importen slår opp orgnr), REK som klassen loven bruker. Organisasjonsforholdet er sjekket i Forvaltningsdatabasen (CLAUDE.md §24); hjemmelen for
+# navneformene er lov eller forskrift i korpuset (docs/40 §11). Nøkkelen er eiernavnet i kilden.
+NYE_AKTORER = {
+    "Norsk helsenett": ("NORSK HELSENETT SF", "994598759",
+                        "Lagt inn i aktørrunden 2026-12-24 (Forvaltningsdatabasen enhet 39601, statsforetak under Helse- og omsorgsdepartementet)."),
+    "Norges sjømatråd": ("NORGES SJØMATRÅD AS", "988597627",
+                         "Lagt inn i aktørrunden 2026-12-24 (fiskeeksportloven § 2; Forvaltningsdatabasen enhet 6622, heleid statsaksjeselskap)."),
+}
+NYE_KLASSER = {
+    "REK - Regionale komiteer for medisinsk og helsefaglig forskningsetikk":
+        ("regionale komiteer for medisinsk og helsefaglig forskningsetikk",
+         "REK er flere komiteer som departementet oppnevner (forskningsetikkloven § 10 første ledd), ikke én aktør: klassen er eieren "
+         "(aktørrunden 2026-12-24)."),
+}
+
 
 # Testapper hos ordinære eiere (juristrunden for kilde 4, k4-06): identifikatoren eller tittelen har ordet test, dummy, demo eller mal.
 TESTORD = re.compile(r"(^|[^a-zæøå])(test(?!ament)[a-zæøå]*|demo[a-zæøå]*|dummy|dev|mal)([^a-zæøå]|$)", re.IGNORECASE)
@@ -151,6 +167,11 @@ def eier(kilde, s, aktorer):
     if (f := FDB_AKTORER.get(e.get("navn") or "") or FDB_AKTORER.get(e.get("slug") or "")) is not None:
         return {"type": "aktor", "aktor_id": f[0], "navn": e.get("navn") or e.get("slug"), "registernavn": f[1], "orgnr": f[2],
                 "koblingsregel": "fdb_navnehistorikk", "merknad": f[3]}
+    if (n := NYE_AKTORER.get(e.get("navn") or "")) is not None:
+        return {"type": "aktor", "aktor_id": None, "navn": e.get("navn"), "registernavn": n[0], "orgnr": n[1], "koblingsregel": "orgnr",
+                "merknad": n[2]}
+    if (k := NYE_KLASSER.get(e.get("navn") or "")) is not None:
+        return {"type": "klasse", "klasse": k[0], "grunn": k[1], "kilde_eier": e.get("navn")}
     return {"type": "mangler", "grunn": f"Eieren «{e.get('navn') or e.get('slug')}» finnes ikke i aktørkatalogen.", "kilde_eier": e.get("navn") or e.get("slug"),
             "orgnr": e.get("organisasjonsnummer") or None}
 

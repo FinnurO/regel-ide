@@ -101,7 +101,13 @@ public sealed class AltinnHandlingImport(RegelIdeDbContext db)
     public static readonly IReadOnlyDictionary<string, string> NivaaForKlasse = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
     {
         ["statsforvalter"] = "statsforvalter", ["kommune"] = "kommune", ["fylkeskommune"] = "fylkeskommune", ["Politi- og lensmannsdistrikter"] = "stat", ["Tingretter"] = "stat",
+        // [Ny, aktørrunden 2026-12-24] De regionale komiteene oppnevnes av departementet (forskningsetikkloven § 10 første ledd): statlige organer.
+        [RekKlasse] = "stat",
     };
+
+    /// <summary>[Ny, aktørrunden 2026-12-24] Termen på klassen for REK: lovens ord i forskningsetikkloven § 10 første ledd. Klassen lages av
+    /// veiviseren (navnekandidat → fast gruppebegrep), ikke her.</summary>
+    public const string RekKlasse = "regionale komiteer for medisinsk og helsefaglig forskningsetikk";
 
     public async Task<AltinnImportRapport> KjorAsync(AltinnImportplan plan, AltinnLovreferanser lovref, bool skriv, CancellationToken ct = default)
     {
@@ -120,6 +126,15 @@ public sealed class AltinnHandlingImport(RegelIdeDbContext db)
         var perKilde = handlinger.ToLookup(h => h.EksternKildeId!.Value);
         var aktorIder = plan.Nye.Where(n => n.Eier.AktorId is not null).Select(n => n.Eier.AktorId!.Value).Distinct().ToList();
         var virksomheter = await db.Virksomheter.AsNoTracking().Where(v => aktorIder.Contains(v.Id)).ToDictionaryAsync(v => v.Id, v => v.Navn, ct);
+        // [Ny, aktørrunden 2026-12-24] En eier uten aktør-id (aktøren ble opprettet etter forarbeidet, med ulik id i hver base) slås opp på
+        // organisasjonsnummeret. Nøyaktig én aktør som ikke er avvist eller nedlagt, ellers ingen (CLAUDE.md §8).
+        var orgnrIPlan = plan.Nye.Where(n => n.Eier.AktorId is null && n.Eier.Orgnr is not null).Select(n => n.Eier.Orgnr!).Distinct().ToList();
+        var perOrgnr = (await db.Virksomheter.AsNoTracking()
+                .Where(v => v.Organisasjonsnummer != null && orgnrIPlan.Contains(v.Organisasjonsnummer) && v.Godkjenning != Strukturkanter.Avvist
+                            && v.Livsstatus == null)
+                .Select(v => new { v.Id, v.Navn, v.Organisasjonsnummer }).ToListAsync(ct))
+            .GroupBy(v => v.Organisasjonsnummer!).Where(g => g.Count() == 1).ToDictionary(g => g.Key, g => g.Single());
+        foreach (var v in perOrgnr.Values) virksomheter.TryAdd(v.Id, v.Navn);
         var klasser = await KlasserAsync(db, ct);
         var prefikser = TittelPrefiks.Values.ToList();
         var plassholdere = (await db.Tjenester.Where(t => t.Entitetsstatus == "gjeldende" && (t.Tittel.StartsWith(prefikser[0]) || t.Tittel.StartsWith(prefikser[1])))
@@ -150,12 +165,13 @@ public sealed class AltinnHandlingImport(RegelIdeDbContext db)
                 }
                 tjeneste = Plassholder(TittelPrefiks[n.EierKildetype] + "klassen " + n.Eier.Klasse, null, nivaa, n.EierKildetype);
             }
-            else if (n.Eier.AktorId is { } aid && virksomheter.TryGetValue(aid, out var vnavn))
+            else if ((n.Eier.AktorId ?? (n.Eier.Orgnr is { } on && perOrgnr.TryGetValue(on, out var vo) ? vo.Id : null)) is { } aid
+                     && virksomheter.TryGetValue(aid, out var vnavn))
             {
                 virksomhetId = aid;
                 tjeneste = Plassholder(TittelPrefiks[n.EierKildetype] + vnavn, aid, null, n.EierKildetype);
             }
-            else { manglerAktor++; Hull(hull, $"Aktøren {n.Eier.AktorId} for «{n.Navn}» finnes ikke i basen."); continue; }
+            else { manglerAktor++; Hull(hull, $"Aktøren {n.Eier.AktorId?.ToString() ?? "med orgnr " + n.Eier.Orgnr} for «{n.Navn}» finnes ikke i basen."); continue; }
 
             var merknad = AltinnSkjemakilde.Beskrivelse(raa.GetValueOrDefault(eierKilde));
             // Navnet fra forarbeidet; mangler det (tittelen finnes bare på engelsk), tittelen fra kilden på et av språkene.
@@ -332,6 +348,8 @@ public sealed record AltinnImportplan(
 public sealed record AltinnPlanEier(
     [property: JsonPropertyName("type")] string Type,
     [property: JsonPropertyName("aktor_id")] Guid? AktorId = null,
+    // [Ny, aktørrunden 2026-12-24] Brukes når aktor_id mangler: aktøren slås opp på organisasjonsnummeret (KjorAsync).
+    [property: JsonPropertyName("orgnr")] string? Orgnr = null,
     [property: JsonPropertyName("klasse")] string? Klasse = null,
     [property: JsonPropertyName("navn")] string? Navn = null,
     [property: JsonPropertyName("grunn")] string? Grunn = null,
