@@ -176,7 +176,14 @@
     "lokalt_skjonn": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)"
    },
    "rettet_etter_maling": true,
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "resultat": "Avklaring av klagen, og eventuelt pålegg om retting overfor den ansvarlige.",
+   "etter_nivamaling": [
+    "formal_resultat"
+   ],
+   "merknader": [
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Måleagent C1: resultatet beskrev kommunens egen aktivitet. Ikke målt på nytt."
+   ]
   },
   "bv-ettervern": {
    "hjemmel": "bvl § 3-6",
@@ -226,7 +233,19 @@
    "malgruppe": [
     "Skadelidte (eiere av avling, husdyr, tamrein, skog, fisk, vann eller annen eiendom)"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Kommunen «kan» etter søknad gi tillatelse til uttak av bestemte individ (viltforskriften § 3-5); et begunstigende «kan»-vedtak uten rettskrav"
+   },
+   "rettet_etter_maling": true,
+   "etter_nivamaling": [
+    "niva"
+   ],
+   "merknader": [
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: begunstigende «kan»-vedtak uten rettskrav, altså lokalt_skjonn. Ikke målt på nytt."
+   ]
   },
   "brann-fyrverkeri-avfyring": {
    "navn": "Tillatelse til avfyring av fyrverkeri",
@@ -559,16 +578,22 @@
   },
   "brann-bekymring": {
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "hjemmel_lokal_forskrift": null
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Kommunen prioriterer tilsynet etter risiko (forskrift om brannforebygging § 15, § 18) og avgjør om forholdet skal følges opp med pålegg eller bruksforbud (bevl. § 37)"
    },
    "merknader": [
-    "Juristen var usikker. Bevl. § 13 fjerde ledd (lokal forskrift om tilsyn med andre byggverk) styrer ikke behandlingen av en melding om brannfarlige forhold."
+    "Juristen var usikker. Bevl. § 13 fjerde ledd (lokal forskrift om tilsyn med andre byggverk) styrer ikke behandlingen av en melding om brannfarlige forhold.",
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: tilsynet prioriteres etter risiko, så nivået er minst lokalt_skjonn. Ikke målt på nytt."
    ],
    "hjemmel": "brann- og eksplosjonsvernloven § 32, § 37, § 13 fjerde ledd",
    "rettet_i_hjemmelsrunden": true,
    "resultat": "Avklaring av meldingen: forholdet blir vurdert og, om nødvendig, fulgt opp med pålegg eller bruksforbud overfor den ansvarlige (bevl. § 37).",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "rettet_etter_maling": true,
+   "etter_nivamaling": [
+    "niva"
+   ]
   },
   "vilt-fellingstillatelse": {
    "lokal_variasjon": {
@@ -762,7 +787,8 @@
   },
   "lb-konsesjon": {
    "merknader": [
-    "Forskriften om nedsatt konsesjonsgrense (konsesjonsloven § 7) er statlig, med lokalt virkeområde. Den må hentes som statlig forskrift per kommune."
+    "Forskriften om nedsatt konsesjonsgrense (konsesjonsloven § 7) er statlig, med lokalt virkeområde. Den må hentes som statlig forskrift per kommune.",
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet gjenga virkemiddelet, ikke formålet i § 1. Ikke målt på nytt."
    ],
    "hjemmel": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 fjerde ledd, § 12; forskrift om konsesjonsfrihet § 4",
    "lokal_variasjon": {
@@ -772,7 +798,12 @@
    },
    "rettet_i_hjemmelsrunden": true,
    "betinget": "Nedsatt konsesjonsgrense gjelder bare i kommuner med statlig forskrift etter konsesjonsloven § 7.",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "formal": "Verne landbrukets produksjonsarealer og sikre eier- og bruksforhold som er mest gagnlige for samfunnet (konsesjonsloven § 1).",
+   "rettet_etter_maling": true,
+   "etter_nivamaling": [
+    "formal_resultat"
+   ]
   },
   "gravferd-kommune": {
    "merknader": [
@@ -826,12 +857,18 @@
    },
    "malgruppe": "Eiere av vernskog",
    "merknader": [
-    "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset."
+    "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset.",
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: «bebyggelse» står ikke i § 12, og loven nevner bare meldeplikt, ikke godkjenning. Ikke målt på nytt."
    ],
    "rettet_etter_maling": true,
    "hjemmel_usikker": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-24).",
    "betinget": "Bare skog som statsforvalteren har fastsatt som vernskog (skogbrukslova § 12); vilkårene står i den regionale forskriften.",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "formal": "Verne skog som gir vern for annen skog eller mot naturskader (skogbrukslova § 12).",
+   "resultat": "Avklaring av hogsten etter melding til kommunen.",
+   "etter_nivamaling": [
+    "formal_resultat"
+   ]
   },
   "skole-voksne": {
    "hjemmel": "opplæringslova § 18-2, § 28-1 første ledd",
@@ -985,7 +1022,19 @@
     "Personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne (avlastning)",
     "Personer over 67 år som fikk BPA innvilget før de fylte 67"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Omfanget av assistansen innenfor «nødvendige» tjenester, og kommunen kan avslå ved 25–32 timer når organiseringen gir vesentlig økt kostnad (pbrl § 2-1 d fjerde ledd)"
+   },
+   "rettet_etter_maling": true,
+   "etter_nivamaling": [
+    "niva"
+   ],
+   "merknader": [
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Måleagentene (feil og usikker): omfanget er «nødvendige» tjenester, som for de andre tjenestene etter helse- og omsorgstjenesteloven. Runde 2 i nivårunden mente det motsatte. Ikke målt på nytt."
+   ]
   },
   "bhg-disp-grunnbemanning": {
    "hjemmel": "bhl § 26 tredje ledd",
@@ -1050,7 +1099,16 @@
   },
   "lb-skogfond": {
    "hjemmel": "forskrift om skogfond o.a. § 11, § 12, § 17; skogbrukslova § 14",
-   "rettet_i_hjemmelsrunden": true
+   "rettet_i_hjemmelsrunden": true,
+   "formal": "Sikre finansiering av en bærekraftig forvaltning av skogressursene.",
+   "rettet_etter_maling": true,
+   "etter_nivamaling": [
+    "formal_resultat"
+   ],
+   "rettet_i_nivarunden": true,
+   "merknader": [
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet var for snevert (forskriften § 1 og § 11). Ikke målt på nytt."
+   ]
   },
   "lb-produksjonstilskudd": {
    "hjemmel": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket § 2–6, § 9 første ledd",
@@ -1152,7 +1210,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Om barnet kan begynne på skolen det året det fyller fem år (opplæringslova § 2-4 andre ledd «Kommunen kan»); utsatt skolestart er en rett når vilkårene er oppfylt (første ledd «skal»)."
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "skole-samisk": {
    "lokal_variasjon": {
@@ -1168,7 +1227,8 @@
     "Grupper på minst ti elever i andre kommuner som krever opplæring i og på samisk"
    ],
    "betinget": "Forskriftshjemmelen gjelder bare språkutviklings- og språkvitaliseringskommuner (opplæringslova § 3-2 andre ledd).",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "skole-kvensk": {
    "formal": "Ivareta retten til opplæring i kvensk eller finsk i Troms og Finnmark.",
@@ -1176,14 +1236,16 @@
    "malgruppe": [
     "Elever med kvensk/norskfinsk bakgrunn i grunnskoler i Troms og Finnmark"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "skole-tegnsprak": {
    "formal": "Gi elever med hørselshemming opplæring i og på norsk tegnspråk.",
    "malgruppe": [
     "Elever med hørselshemming"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "skole-skyss": {
    "lokal_variasjon": {
@@ -1196,7 +1258,8 @@
    "malgruppe": [
     "Grunnskoleelever med særlig farlig eller vanskelig skolevei"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "skole-kulturskole": {
    "lokal_variasjon": {
@@ -1204,13 +1267,15 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Kommunen fastsetter tilbudet (fag og omfang) og opptak; loven gir ingen rett til plass"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "skole-forsikring": {
    "malgruppe": [
     "Elever og voksne deltakere (ikke leksehjelp, SFO eller kulturskole)"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "bibliotek": {
    "lokal_variasjon": {
@@ -1218,7 +1283,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Tilbud, omfang og åpningstid fastsettes av kommunen, og kommunen fastsetter reglement for biblioteket (folkebibliotekloven § 4 første og tredje ledd)"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "skole-innforing": {
    "lokal_variasjon": {
@@ -1229,7 +1295,8 @@
    "malgruppe": [
     "Elever som har bodd kort tid i Norge og har vedtak om særskilt språkopplæring"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "skole-bortvising": {
    "lokal_variasjon": {
@@ -1237,7 +1304,8 @@
     "hjemmel_lokal_forskrift": "opplæringslova § 10-7 første og andre ledd, § 13-1 første ledd",
     "lokalt_skjonn": "Om bortvising kan brukes, for hvilke brudd på skolereglene og om lærere kan vise bort (§ 13-1 første og fjerde ledd)"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "ho-stottekontakt": {
    "lokal_variasjon": {
@@ -1245,7 +1313,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Tildelingskriterier, form (individuell eller gruppe) og omfang av støttekontakt innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "ho-avlastning": {
    "lokal_variasjon": {
@@ -1256,13 +1325,15 @@
    "malgruppe": [
     "Personer med særlig tyngende omsorgsarbeid"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "ho-omsorgsstonad": {
    "malgruppe": [
     "Personer med særlig tyngende omsorgsarbeid"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "ho-parorende-veiledning": {
    "lokal_variasjon": {
@@ -1273,7 +1344,8 @@
    "malgruppe": [
     "Personer med særlig tyngende omsorgsarbeid"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "ho-dagaktivitet-demens": {
    "lokal_variasjon": {
@@ -1281,18 +1353,33 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Tildelingskriterier, innhold og omfang (antall dager) av dagaktivitetstilbudet innenfor «nødvendige» tjenester (hol § 3-1 første ledd)"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "ho-barnekoordinator": {
    "formal": "Gi familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne én koordinator for det samlede tjenestetilbudet.",
    "malgruppe": [
     "Familier som har eller venter barn under 18 år med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "ho-innsatte": {
    "betinget": "Bare kommuner med fengsel (hol § 3-9).",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Innhold og omfang av nødvendige helse- og omsorgstjenester (hol § 3-1, § 3-9)"
+   },
+   "rettet_etter_maling": true,
+   "etter_nivamaling": [
+    "niva"
+   ],
+   "merknader": [
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Samme mekanisme som utlendingsinternat (ikke i utvalget); rettet for konsekvens. Ikke målt på nytt."
+   ],
+   "ny_i_nivarunden": true
   },
   "ho-omsorgsbolig": {
    "lokal_variasjon": {
@@ -1303,7 +1390,8 @@
    "malgruppe": [
     "Vanskeligstilte på boligmarkedet som trenger bolig med særlig tilpasning og hjelpe- og vernetiltak på grunn av alder, funksjonsnedsettelse eller andre årsaker"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "sos-midlertidig-bolig": {
    "lokal_variasjon": {
@@ -1314,16 +1402,31 @@
    "malgruppe": [
     "Personer som ikke klarer å skaffe seg midlertidig botilbud selv"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "ho-utlendingsinternat": {
    "betinget": "Bare vertskommunen for utlendingsinternat (hol § 3-9 a).",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Innhold og omfang av nødvendige helse- og omsorgstjenester (hol § 3-1, § 3-9 a)"
+   },
+   "rettet_etter_maling": true,
+   "etter_nivamaling": [
+    "niva"
+   ],
+   "merknader": [
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene usikre: i strid med de andre tjenestene etter helse- og omsorgstjenesteloven. Rettet likt med dem. Ikke målt på nytt."
+   ],
+   "ny_i_nivarunden": true
   },
   "bhg-miljo": {
    "formal": "Sikre at barn i barnehagen har et trygt og godt psykososialt barnehagemiljø.",
    "resultat": "Undersøkelse og egnede tiltak når barnet ikke har et trygt og godt barnehagemiljø, med skriftlig plan for tiltakene.",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "bhg-etablering": {
    "lokal_variasjon": {
@@ -1331,7 +1434,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Kommunen «kan godkjenne» og skal legge vekt på «behovet for nye barnehageplasser og barnehagestrukturen i kommunen» (§ 14 første ledd); den kan stille vilkår (§ 14 andre ledd)."
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "bolig-bistand": {
    "lokal_variasjon": {
@@ -1340,15 +1444,18 @@
     "lokalt_skjonn": "Kommunen vurderer hvilken bistand som skal gis (boligsosialloven § 6 andre ledd); tildeling av kommunalt disponert bolig skjer etter kommunens egne kriterier."
    },
    "resultat": "Enkeltvedtak om individuelt tilpasset bistand til å skaffe eller beholde en egnet bolig, for eksempel råd og veiledning eller hjelp til å søke kommunalt disponert bolig.",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "bolig-startlan": {
    "resultat": "Vedtak om startlån til kjøp, oppføring, utbedring eller tilpasning av bolig, eller til refinansiering av dyre lån (§ 5-3).",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "bv-undersokelse": {
    "resultat": "Avklaring av meldingen (henleggelse eller undersøkelse), og etter undersøkelsen vedtak om henleggelse, vedtak om tiltak eller begjæring om tiltak til barneverns- og helsenemnda.",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "int-fritak": {
    "lokal_variasjon": {
@@ -1356,7 +1463,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Fritak «kan» gis når særlige helsemessige eller andre tungtveiende årsaker hindrer deltakelse (integreringsloven § 29 andre ledd); kommunen «kan beslutte» at fritaket også gir bortfall av retten (integreringsforskriften § 23 tredje ledd, § 24 andre ledd)."
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "eskatt-ettergivelse": {
    "lokal_variasjon": {
@@ -1364,7 +1472,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Formannskapet «kan» sette ned eller ettergi skatten når særlige grunner gjør full innkreving «særs urimeleg» (eigedomsskattelova § 28)."
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "eskatt-fritak": {
    "lokal_variasjon": {
@@ -1372,14 +1481,16 @@
     "hjemmel_lokal_forskrift": "eigedomsskattelova § 7 første ledd; § 10",
     "lokalt_skjonn": "Hvilke fritak som gjelder, vedtas lokalt"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "bhg-ask": {
    "resultat": "Bruk av egnede kommunikasjonsformer og nødvendige kommunikasjonsmidler i barnehagen; opplæring i ASK gis som del av vedtak om spesialpedagogisk hjelp (§ 35).",
    "malgruppe": [
     "Barn som helt eller delvis mangler funksjonell tale og har behov for ASK"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "serv-bevilling": {
    "lokal_variasjon": {
@@ -1387,7 +1498,8 @@
     "hjemmel_lokal_forskrift": "serveringsloven § 15 første ledd",
     "lokalt_skjonn": null
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "oljetank": {
    "lokal_variasjon": {
@@ -1395,7 +1507,8 @@
     "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 4 første ledd bokstav a, § 7",
     "lokalt_skjonn": null
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "brann-arrangement": {
    "formal": "Sikre brannsikkerheten ved store arrangementer i byggverk eller på områder som normalt ikke brukes til slike arrangementer.",
@@ -1403,7 +1516,8 @@
    "malgruppe": [
     "Ansvarlige for store arrangementer"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "lb-deling": {
    "lokal_variasjon": {
@@ -1411,7 +1525,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Samtykke beror på en samlet vurdering av bruksstruktur, vern av arealressursene, driftsmessige løsninger og ulemper for landbruket i området, og kan gis av hensyn til «busetjinga i området» (jordlova § 12 tredje og fjerde ledd)."
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "lb-nydyrking": {
    "lokal_variasjon": {
@@ -1419,7 +1534,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Godkjenning etter en avveining av natur- og kulturlandskapsverdier og om det er ønskelig å styrke driftsgrunnlaget (forskrift om nydyrking § 5 første og andre ledd); kommunen kan sette vilkår (§ 4 andre ledd)"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "lb-landbruksveg": {
    "lokal_variasjon": {
@@ -1427,7 +1543,8 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Godkjenning etter landbruksfaglige og miljøfaglige vurderinger; kommunen kan godkjenne, sette vilkår eller nekte (forskrift om planlegging og godkjenning av landbruksveier § 3-2, § 3-3)"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "vilt-ettersok": {
    "lokal_variasjon": {
@@ -1435,11 +1552,13 @@
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": "Kommunen avgjør hvor langt ettersøksordningen strekker seg («i rimelig utstrekning», viltressursloven § 55 første ledd)"
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "pbl-medvirkning": {
    "resultat": "Adgang til å gi innspill og uttalelse til planforslag under høring og offentlig ettersyn.",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "va-privat-anlegg": {
    "formal": "Avklare når et privat vann- eller avløpsanlegg kan etableres, slås sammen eller utvides i stedet for tilknytning til kommunalt anlegg, og sikre at nye anlegg eies av brukerne.",
@@ -1447,7 +1566,8 @@
     "Eiere av eiendommer som skal betjenes av anlegget",
     "Partslag eid av brukerne"
    ],
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   },
   "pbl-refusjon": {
    "lokal_variasjon": {
@@ -1460,7 +1580,8 @@
     "Tiltakshaver som krever refusjon"
    ],
    "styres_av_lokal_plan": true,
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "ny_i_nivarunden": true
   }
  },
  "nye_mastere": [
@@ -2030,7 +2151,7 @@
   {
    "tema": "Bindende nivå: ulovlighetsoppfølging",
    "kilde": "nivårunden",
-   "tekst": "Juristen: det bindende nivået lokal_forskrift_mulig for oppfølging av ulovlige byggetiltak hviler bare på pbl. § 33-1, som gjelder «forskrift om gebyr». Pris teller ikke i nivået. Uten § 33-1 er det ingen hjemmel for lokal forskrift, og skjønnet i § 32-1 andre ledd («kan kommunen avstå fra å forfølge») peker mot lokalt_skjonn, likt med de andre pbl-masterne. Mot: avgjørelsen er bindende fra juristrunden. Nivået er ikke endret; prosjekteieren avgjør."
+   "tekst": "Juristen: det bindende nivået lokal_forskrift_mulig for oppfølging av ulovlige byggetiltak hviler bare på pbl. § 33-1, som gjelder «forskrift om gebyr». Pris teller ikke i nivået. Uten § 33-1 er det ingen hjemmel for lokal forskrift, og skjønnet i § 32-1 andre ledd («kan kommunen avstå fra å forfølge») peker mot lokalt_skjonn, likt med de andre pbl-masterne. Mot: avgjørelsen er bindende fra juristrunden. Nivået er ikke endret; prosjekteieren avgjør. I den nye målingen 2026-12-25 sa begge måleagentene feil av samme grunn: pbl § 33-1 er gebyr (pris), og § 32-1 andre ledd lar kommunen avstå fra å forfølge, altså lokalt_skjonn."
   },
   {
    "tema": "Bindende nivå: forurenset grunn",
@@ -2045,12 +2166,22 @@
   {
    "tema": "Vernskog",
    "kilde": "nivårunden",
-   "tekst": "Vernskog er endret fra lokalt_skjonn til nasjonalt_lik. Juristen fastholdt i runde 2 at et nei eller vilkår til meldt hogst er et inngrep etter vilkårene i statsforvalterens regionale forskrift, ikke kommunens skjønn. Den uavhengige målingen 2026-12-24 mente det motsatte (kommunen behandler meldingen etter skjønn). De regionale forskriftene er ikke i korpuset, så spørsmålet kan ikke kontrolleres."
+   "tekst": "Vernskog er endret fra lokalt_skjonn til nasjonalt_lik. Juristen fastholdt i runde 2 at et nei eller vilkår til meldt hogst er et inngrep etter vilkårene i statsforvalterens regionale forskrift, ikke kommunens skjønn. Den uavhengige målingen 2026-12-24 mente det motsatte (kommunen behandler meldingen etter skjønn). De regionale forskriftene er ikke i korpuset, så spørsmålet kan ikke kontrolleres. I den nye målingen 2026-12-25 var begge måleagentene usikre av samme grunn (forskriftene er ikke i korpuset)."
   },
   {
    "tema": "Funn utenfor nivå og formål",
    "kilde": "nivårunden",
    "tekst": "Juristene pekte på ting som ikke er endret i denne runden: ambulerende skjenkebevilling er en kompetanse («kan gi»), ikke en plikt; fyrverkeri i tettbebyggelse er en tillatelse (rollen bør være myndighetsutøvelse); myndighetskilden for landbruksveg, skogfond og skadefelling bør være forskrift_tillagt; lokal_pris mangler for voksenvaksiner, korttidsopphold og langtidsopphold (egenandelsforskriften); renovasjon står under vann og avløp; snøscooterløyper og lokal forskrift om motorferdsel på vann kan være egne mastere; hjemmelen for klage på parkeringsgebyr blander to ordninger; hjemmelen for skoleskyss, SFO-betaling og bortvising kan presiseres (opplæringslova § 4-1 andre ledd; § 4-5 andre ledd og opplæringsforskrifta §§ 2-2 til 2-5; § 13-1)."
+  },
+  {
+   "tema": "Bindende nivå: skoleplass",
+   "kilde": "nivårunden",
+   "tekst": "Begge måleagentene var usikre på nivået lokal_forskrift_pakrevd for skoleplass: for innskriving og skolebytte er hjemmelen opplæringslova § 2-6 første ledd («kan gi forskrift om skolekrinsar»), altså mulig. Påbudene i § 10-7, § 14-1 og § 15-2 gjelder opplæringen, ikke tildelingen av plass. Mot: juristen i nivårunden mente påkrevd står seg, og avgjørelsen er bindende fra juristrunden. Nivået er ikke endret; prosjekteieren avgjør."
+  },
+  {
+   "tema": "Målingen av nivået: står uendret",
+   "kilde": "nivårunden",
+   "tekst": "To mastere der én måleagent var usikker og den andre sa riktig, står uendret. Barnehagens driftsgodkjenning: barnehageloven § 20 a (åpningstid) og § 26 andre ledd (høyere bemanning) regulerer driften, men er ikke vilkår for godkjenningen etter § 14 a; for: kravene må være oppfylt for at driften skal være lovlig. Tillatelse til tiltak i sjø: forskrifter etter havne- og farvannsloven § 8 og § 9 regulerer ferdsel og bruk av sjøområdet, ikke tillatelsen etter § 14; for: § 14 første ledd tredje punktum sier at det ikke kan gis tillatelse i strid med bestemmelser gitt i medhold av loven."
   }
  ]
 }

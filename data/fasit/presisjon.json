@@ -1003,6 +1003,43 @@
       "merknad": "Ikke målt. Juristrunde-390 vurderte fire kort om modellen (1 holder, 3 innvendinger), ikke et utvalg av utfall."
     },
     {
+      "id": "kommunemaster-formal-resultat",
+      "navn": "Kommunale mastertjenester: formål og resultat etter nivårunden",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 56,
+        "n": 60,
+        "presisjon": 0.933,
+        "wilson95": [
+          0.84,
+          0.97
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-niva.json",
+        "utvalg": "60 av alle 177 mastere (lovpålagte og kompetanser), tilfeldig med frø 20261229 (utvalg-niva.json), trukket etter nivårunden",
+        "sak": "docs/41",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 54,
+          "n": 60,
+          "presisjon": 0.9,
+          "wilson95": [
+            0.8,
+            0.95
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
+          "utvalg": "60 av 166 lovpålagte mastere, tilfeldig med frø 20261225 (utvalg-mastere.json), etter juristrundens rettelser; før nivårunden",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "[Ny, nivårunden 2026-12-25] Over terskelen: formål og resultat settes som sikre for masterne, unntatt fire som er rettet etter målingen og ikke målt på nytt (lb-konsesjon, lb-skogfond, lb-vernskog, mhv-klage). Samme utvalg og agenter som kommunemaster-niva (C1 56/60, C2 57/60); riktig bare når begge sier riktig. Før: 54/60 (før nivårunden). Ingen nøkkel: vises per master i fasitfila og på nettsiden. Vurdert av KI, ikke av et menneske."
+    },
+    {
       "id": "kommunemaster-hjemmel",
       "navn": "Kommunale mastertjenester: hjemmelen (hjemmelteksten og paragrafene den gir) etter hjemmelsrunden",
       "art": "fasit",
@@ -1050,20 +1087,34 @@
         }
       ],
       "maling": {
-        "riktige": 49,
+        "riktige": 51,
         "n": 60,
-        "presisjon": 0.817,
+        "presisjon": 0.85,
         "wilson95": [
-          0.7,
-          0.89
+          0.74,
+          0.92
         ],
-        "dato": "2026-12-24",
-        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
-        "utvalg": "60 av 166 lovpålagte mastere, tilfeldig med frø 20261225 (utvalg-mastere.json), etter juristrundens rettelser",
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-niva.json",
+        "utvalg": "60 av alle 177 mastere (lovpålagte og kompetanser), tilfeldig med frø 20261229 (utvalg-niva.json), trukket etter nivårunden; den svakeste dimensjonen (nivået)",
         "sak": "docs/41",
         "malt_av": "ki-jurist"
       },
       "tidligere": [
+        {
+          "riktige": 49,
+          "n": 60,
+          "presisjon": 0.817,
+          "wilson95": [
+            0.7,
+            0.89
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
+          "utvalg": "60 av 166 lovpålagte mastere, tilfeldig med frø 20261225 (utvalg-mastere.json), etter juristrundens rettelser",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        },
         {
           "riktige": 42,
           "n": 60,
@@ -1079,7 +1130,7 @@
           "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[ENDRET, hjemmelsrunden 2026-12-24] Målingen gjelder den svakeste av tre dimensjoner, som nå er nivået for lokal variasjon: 49/60 = 0,817 (0,70–0,89). Hjemmelen er målt på nytt etter hjemmelsrunden og holder terskelen (regelen kommunemaster-hjemmel, 58/60); den vises som sikker per master i fasitfila og på nettsiden. Formål og resultat: 54/60 = 0,90 (0,80–0,95). Masteren som helhet er derfor fortsatt usikker. To uavhengige juristagenter; riktig bare når begge sier riktig. Vurdert av KI, ikke av et menneske."
+      "merknad": "[ENDRET, nivårunden 2026-12-25] Målingen gjelder den svakeste av tre dimensjoner, som fortsatt er nivået for lokal variasjon: 51/60 (regelen kommunemaster-niva). Hjemmelen (kommunemaster-hjemmel, 58/60) og formål og resultat (kommunemaster-formal-resultat, 56/60) holder terskelen og vises som sikre per master i fasitfila og på nettsiden. Masteren som helhet er derfor fortsatt usikker. To uavhengige juristagenter; riktig bare når begge sier riktig. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "kommunemaster-lokale-forskrifter",
@@ -1102,6 +1153,43 @@
       },
       "tidligere": [],
       "merknad": "Riktig = både (a) reell lokal forskrift fra kommunen og (b) riktig kobling til masteren. Hver for seg: (a) 59/60 = 0,98 (0,91–1,00), (b) 57/60 = 0,95 (0,86–0,98); begge holder terskelen, så delmengden er sikker (236 poster, 242 avvik). (c) Hjemmelen i biblioteket er ikke sikker: 6 av 31 bekreftet (alle 31 utledet fra tittelen; 23 usikre fordi kommunens side bare lenker til Lovdata). Én juristagent per post, mot kommunens egen side eller PDF, uten lovdata.no. De fire feilene er rettet etterpå (Våler-dubletter, Kragerø-tittel, gebyr for private avløpsanlegg). Gyldigheten (om forskriften er opphevet) er ikke kontrollert. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "kommunemaster-niva",
+      "navn": "Kommunale mastertjenester: variasjonsnivået (nivå, hjemmel for lokal forskrift og lokalt skjønn) etter nivårunden",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 51,
+        "n": 60,
+        "presisjon": 0.85,
+        "wilson95": [
+          0.74,
+          0.92
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-niva.json",
+        "utvalg": "60 av alle 177 mastere (lovpålagte og kompetanser), tilfeldig med frø 20261229 (utvalg-niva.json), trukket etter nivårunden",
+        "sak": "docs/41",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 49,
+          "n": 60,
+          "presisjon": 0.817,
+          "wilson95": [
+            0.7,
+            0.89
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
+          "utvalg": "60 av 166 lovpålagte mastere, tilfeldig med frø 20261225 (utvalg-mastere.json), etter juristrundens rettelser; før nivårunden",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "[Ny, nivårunden 2026-12-25] Under terskelen (nedre grense under 0,8): nivået står som usikkert per master. To nye juristagenter som ikke hadde sett nivårunden, rettelser.json eller tidligere målinger; de fikk navn, hjemmel, nivå med hjemmel for lokal forskrift og lokalt skjønn, formål og resultat, og korpuset. Riktig bare når begge sier riktig (C1 53/60, C2 51/60). Ni mastere er rettet etter målingen og ikke målt på nytt. Før: 49/60 (før nivårunden, 100 mastere rettet). Ingen nøkkel: vises per master i fasitfila og på nettsiden. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "kommunemaster-skjemakobling",

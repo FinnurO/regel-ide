@@ -29,7 +29,7 @@ def main():
     ut = {"beskrivelse": "Ny, uavhengig måling av variasjonsnivået og formål/resultat etter nivårunden 2026-12-24. To nye juristagenter som ikke "
                          "så nivårunden, rettelser.json eller tidligere målinger; de fikk bare navn, hjemmel, nivået med hjemmelen for lokal "
                          "forskrift, formål og resultat, definisjonene og korpuset. Riktig = begge sier riktig; usikker teller som feil.",
-          "dato": "2026-12-24", "fro": u["fro"], "populasjon": u["populasjon"], "n": len(ider), "dimensjoner": {}}
+          "dato": "2026-12-25", "fro": u["fro"], "populasjon": u["populasjon"], "n": len(ider), "dimensjoner": {}}
     for d in DIM:
         begge = sorted(i for i in ider if c1[i][d]["svar"] == "riktig" and c2[i][d]["svar"] == "riktig")
         ut["dimensjoner"][d] = {

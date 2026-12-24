@@ -1518,5 +1518,115 @@
   "styres_av_lokal_plan": 4,
   "betinget": 7,
   "lokal_pris": 1
+ },
+ "etter_malingen": {
+  "beskrivelse": "Rettet etter den uavhengige målingen 2026-12-25 (presisjon/maling-niva.json); ikke målt på nytt (rettet_etter_maling).",
+  "beslutninger": {
+   "vilt-skadefelling": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Kommunen «kan» etter søknad gi tillatelse til uttak av bestemte individ (viltforskriften § 3-5); et begunstigende «kan»-vedtak uten rettskrav"
+     }
+    },
+    "grunnlag": "Begge måleagentene: begunstigende «kan»-vedtak uten rettskrav, altså lokalt_skjonn."
+   },
+   "brann-bekymring": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Kommunen prioriterer tilsynet etter risiko (forskrift om brannforebygging § 15, § 18) og avgjør om forholdet skal følges opp med pålegg eller bruksforbud (bevl. § 37)"
+     }
+    },
+    "grunnlag": "Begge måleagentene: tilsynet prioriteres etter risiko, så nivået er minst lokalt_skjonn."
+   },
+   "ho-bpa": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Omfanget av assistansen innenfor «nødvendige» tjenester, og kommunen kan avslå ved 25–32 timer når organiseringen gir vesentlig økt kostnad (pbrl § 2-1 d fjerde ledd)"
+     }
+    },
+    "grunnlag": "Måleagentene (feil og usikker): omfanget er «nødvendige» tjenester, som for de andre tjenestene etter helse- og omsorgstjenesteloven. Runde 2 i nivårunden mente det motsatte."
+   },
+   "ho-utlendingsinternat": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Innhold og omfang av nødvendige helse- og omsorgstjenester (hol § 3-1, § 3-9 a)"
+     }
+    },
+    "grunnlag": "Begge måleagentene usikre: i strid med de andre tjenestene etter helse- og omsorgstjenesteloven. Rettet likt med dem."
+   },
+   "ho-innsatte": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Innhold og omfang av nødvendige helse- og omsorgstjenester (hol § 3-1, § 3-9)"
+     }
+    },
+    "grunnlag": "Samme mekanisme som utlendingsinternat (ikke i utvalget); rettet for konsekvens."
+   },
+   "lb-skogfond": {
+    "endret": {
+     "formal": {
+      "fra": "Sikre midler til foryngelse og stell av skog.",
+      "til": "Sikre finansiering av en bærekraftig forvaltning av skogressursene."
+     }
+    },
+    "grunnlag": "Begge måleagentene: formålet var for snevert (forskriften § 1 og § 11)."
+   },
+   "lb-konsesjon": {
+    "endret": {
+     "formal": {
+      "fra": "Regulere erverv av fast eiendom.",
+      "til": "Verne landbrukets produksjonsarealer og sikre eier- og bruksforhold som er mest gagnlige for samfunnet (konsesjonsloven § 1)."
+     }
+    },
+    "grunnlag": "Begge måleagentene: formålet gjenga virkemiddelet, ikke formålet i § 1."
+   },
+   "lb-vernskog": {
+    "endret": {
+     "formal": {
+      "fra": "Verne skog som beskytter annen skog eller bebyggelse.",
+      "til": "Verne skog som gir vern for annen skog eller mot naturskader (skogbrukslova § 12)."
+     },
+     "resultat": {
+      "fra": "Godkjent hogst.",
+      "til": "Avklaring av hogsten etter melding til kommunen."
+     }
+    },
+    "grunnlag": "Begge måleagentene: «bebyggelse» står ikke i § 12, og loven nevner bare meldeplikt, ikke godkjenning."
+   },
+   "mhv-klage": {
+    "endret": {
+     "resultat": {
+      "fra": "Undersøkelse og eventuelt retting.",
+      "til": "Avklaring av klagen, og eventuelt pålegg om retting overfor den ansvarlige."
+     }
+    },
+    "grunnlag": "Måleagent C1: resultatet beskrev kommunens egen aktivitet."
+   }
+  }
  }
 }
