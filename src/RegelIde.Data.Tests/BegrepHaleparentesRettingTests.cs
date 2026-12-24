@@ -36,7 +36,7 @@ public class BegrepHaleparentesRettingTests
         var afisMedParentes = M1Begrep(departement.Id, kilde, "AFIS (Aerodrome Flight Information Service)", eider[2]);
         var afis = M1Begrep(departement.Id, kilde, "AFIS", eider[2]);
         afis.OpprettetTidspunkt = DateTimeOffset.UtcNow.AddDays(-1);
-        var rettsgebyrAnnenKilde = M1Begrep(departement.Id, annenKilde, "rettsgebyr", null);
+        var rettsgebyrAnnenKilde = M1Begrep(departement.Id, annenKilde, "rettsgebyr", $"https://test/{annenKilde:N}/§3/ledd-1/punkt-1");
         db.Begreper.AddRange(rettsgebyr, afisMedParentes, afis, rettsgebyrAnnenKilde);
         var f1 = Forekomst(kilde, eider[0], "rettsgebyr (R)", 0, rettsgebyr.Id);
         var f2 = Forekomst(kilde, eider[2], "AFIS (Aerodrome Flight Information Service)", 0, afisMedParentes.Id);
