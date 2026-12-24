@@ -2499,7 +2499,10 @@
             0.99
           ],
           "dato": "2026-12-24",
-          "merknad": "Utvalg 2 og utvalg 1 per bestemmelse. Delmengden ble valgt etter at utvalg 2 var vurdert, så tallet var for høyt."
+          "kilde": "data/fasit/skjema/oppgaveregister_skjema/juristrunde/ (nokkel.json, nokkel2.json, runde1-a til -f, runde2.json; mal.py, hjemmel_ki_forskrift_i_register)",
+          "utvalg": "Utvalg 2 (24 av 25) og utvalg 1 vurdert per bestemmelse (9 av 9). Delmengden ble valgt etter at utvalg 2 var vurdert, så tallet var for høyt",
+          "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 3",
+          "malt_av": "ki-jurist"
         }
       ],
       "merknad": "Under målet: KI-valget publiseres som usikker hjemmel, som resten av registerhjemlene. Andre lesinger er også under målet: registerets lovhjemler alene 31 av 60 (Wilson [0.39, 0.64]), og alle KI-valg blant registerets bestemmelser 56 av 70 (Wilson [0.69, 0.88]). De sikre hjemlene kommer bare fra juristreglene (juristens egne svar for kortene i utvalg 1 og 2)."
