@@ -250,4 +250,126 @@ public class EksternTjenestelisteHandlingSeedTests
         var handling = await db.Handlinger.SingleAsync(h => h.EksternKildeId == kilde.Id);
         Assert.Equal("Den ekte beskrivelsen vinner.", handling.Merknad);
     }
+    // ---------------- [Ny 2026-12-24, k5-08] Kommuner med samme navn, se EksternTjenestelisteHandlingSeed punkt (i) ----------------
+
+    /// <summary>To testkommuner med samme navn og hver sin hjemmeside, slik Herøy står i Enhetsregisteret.</summary>
+    private static KommuneNavnebrodre Navnebrodre(string navn, (string Orgnr, string Hjemmeside) a, (string Orgnr, string Hjemmeside) b) =>
+        new([new OmraderegisterKilder.BrregKommune(a.Orgnr, navn, null, a.Hjemmeside), new OmraderegisterKilder.BrregKommune(b.Orgnr, navn, null, b.Hjemmeside)]);
+
+    [Fact]
+    public async Task Navnebroren_faar_ikke_skjemaene_paa_nytt_etter_domeneretting_og_rettingen_er_fortsatt_idempotent()
+    {
+        // Herøy-feilen (k5-08): skriptet slo opp kommunen på navn, så begge fikk skjemaene fra den enes domene under hvert sitt orgnr.
+        await using var db = _fixture.NyDbContext();
+        var sfx = Guid.NewGuid().ToString("N")[..6];
+        var navn = "TESTNAVNEBROR KOMMUNE " + sfx;
+        var nordland = await LeggTilVirksomhetAsync(db, navn, NyOrgnr());
+        var more = await LeggTilVirksomhetAsync(db, navn, NyOrgnr());
+        var register = Navnebrodre(navn, (nordland.Organisasjonsnummer!, $"www.nb{sfx}-no.kommune.no/"), (more.Organisasjonsnummer!, $"www.nb{sfx}.kommune.no/"));
+        var url = $"https://skjema.nb{sfx}.kommune.no/skjema/HER078/Grunnskuleopplaring";
+        var feil = await NyKildeAsync(db, KommuneTjenesteHenter.Kildetype, KommuneTjenesteHenter.BeregnEksternId(nordland.Organisasjonsnummer!, url),
+            TjenesteRecordJson(url, "Grunnskuleopplæring vaksen", "", "Skule og barnehage", null, (navn, nordland.Organisasjonsnummer!)));
+        var riktig = await NyKildeAsync(db, KommuneTjenesteHenter.Kildetype, KommuneTjenesteHenter.BeregnEksternId(more.Organisasjonsnummer!, url),
+            TjenesteRecordJson(url, "Grunnskuleopplæring vaksen", "", "Skule og barnehage", null, (navn, more.Organisasjonsnummer!)));
+        await db.EksterneKilder.Where(k => k.Kildetype == KommuneTjenesteHenter.Kildetype && k.Id != feil.Id && k.Id != riktig.Id).ExecuteDeleteAsync();
+
+        // Tilstanden den gamle koblingen etterlot: handlingen under Nordlands plassholder, på kildeposten med Nordlands orgnr.
+        var plass = new TjenesteEntitet
+        {
+            Id = Guid.NewGuid(), VirksomhetId = nordland.Id, Tittel = KommuneskjemaDomeneretting.Prefiks + navn, Status = "utkast",
+            OpprettetAv = "test", Kanaler = [], Sprak = [],
+        };
+        var gammel = new HandlingEntitet
+        {
+            Id = Guid.NewGuid(), TjenesteId = plass.Id, Navn = "Grunnskuleopplæring vaksen", Handlingstype = "annet", Status = "utkast",
+            OpprettetAv = "test", EksternKildeId = feil.Id, Merknad = "Skule og barnehage", UtfortAv = "soker",
+        };
+        db.Tjenester.Add(plass);
+        db.Handlinger.Add(gammel);
+        await db.SaveChangesAsync();
+
+        var poster = new List<KommuneskjemaDomeneretting.Post> { new(gammel.Id, more.Id, url, "Domenet tilhører navnebroren.") };
+        var rettet = await new KommuneskjemaDomeneretting(db).KjorAsync(poster, skriv: true);
+        Assert.Equal(1, rettet.Endret);
+        db.ChangeTracker.Clear();
+
+        // Ny kobling etter rettingen: ingenting legges tilbake under Nordland, og den flyttede handlingen er uendret.
+        var seed = await EksternTjenestelisteHandlingSeed.SeedAsync(db, KommuneTjenesteHenter.Kildetype, navnebrodre: register);
+        Assert.Equal(0, seed.NyeHandlinger);
+        Assert.Equal(0, seed.NyeTjenester);
+        Assert.Equal(1, seed.UendretHandlinger);
+        Assert.Equal(1, seed.HoppetOverNavnebrorsSkjema);
+        Assert.Equal(seed.TilbydereTotalt, seed.NyeHandlinger + seed.OppdaterteHandlinger + seed.UendretHandlinger
+            + seed.HoppetOverUsikkerVirksomhet + seed.HoppetOverNavnebrorsSkjema + seed.HoppetOverUavklartNavnebror);
+        Assert.False(await db.Tjenester.AnyAsync(t => t.VirksomhetId == nordland.Id));
+        Assert.False(await db.Handlinger.AnyAsync(h => h.EksternKildeId == feil.Id));
+        var flyttet = await db.Handlinger.SingleAsync(h => h.EksternKildeId == riktig.Id);
+        Assert.Equal(gammel.Id, flyttet.Id);
+        Assert.Equal(more.Id, (await db.Tjenester.SingleAsync(t => t.Id == flyttet.TjenesteId)).VirksomhetId);
+
+        // Domenerettingen er fortsatt idempotent etter en ny kobling.
+        db.ChangeTracker.Clear();
+        var igjen = await new KommuneskjemaDomeneretting(db).KjorAsync(poster, skriv: true);
+        Assert.Equal(0, igjen.Endret);
+        Assert.Equal(1, igjen.Uendret);
+        Assert.Empty(igjen.Hull);
+    }
+
+    [Fact]
+    public async Task Navnebrodre_paa_frisk_base_kobles_etter_domenet_og_uavklart_eier_kobles_ikke()
+    {
+        await using var db = _fixture.NyDbContext();
+        var sfx = Guid.NewGuid().ToString("N")[..6];
+        var navn = "TESTVÅLER KOMMUNE " + sfx;
+        var innlandet = await LeggTilVirksomhetAsync(db, navn, NyOrgnr());
+        var ostfold = await LeggTilVirksomhetAsync(db, navn, NyOrgnr());
+        var register = Navnebrodre(navn, (innlandet.Organisasjonsnummer!, $"www.vl{sfx}-he.kommune.no/"), (ostfold.Organisasjonsnummer!, $"www.vl{sfx}.kommune.no"));
+        var iO = innlandet.Organisasjonsnummer!;
+        var oO = ostfold.Organisasjonsnummer!;
+        string Rec(string url, string orgnr) => TjenesteRecordJson(url, "Søknad " + url[^4..], "", "Næring", null, (navn, orgnr));
+
+        var delt = $"https://skjema.vl{sfx}.kommune.no/a";        // Østfolds domene, under begge (navneoppslaget)
+        var bareFeil = $"https://dialog.vl{sfx}.kommune.no/b";    // Østfolds domene, bare under Innlandet
+        var egen = $"https://skjema.vl{sfx}-he.kommune.no/c";     // Innlandets eget domene
+        var skjemaNo = $"https://skjema.no/vl{sfx}/d";            // ingen av dem har domenet: uavklart
+        var kilder = new[]
+        {
+            await NyKildeAsync(db, KommuneTjenesteHenter.Kildetype, KommuneTjenesteHenter.BeregnEksternId(iO, delt), Rec(delt, iO)),
+            await NyKildeAsync(db, KommuneTjenesteHenter.Kildetype, KommuneTjenesteHenter.BeregnEksternId(oO, delt), Rec(delt, oO)),
+            await NyKildeAsync(db, KommuneTjenesteHenter.Kildetype, KommuneTjenesteHenter.BeregnEksternId(iO, bareFeil), Rec(bareFeil, iO)),
+            await NyKildeAsync(db, KommuneTjenesteHenter.Kildetype, KommuneTjenesteHenter.BeregnEksternId(iO, egen), Rec(egen, iO)),
+            await NyKildeAsync(db, KommuneTjenesteHenter.Kildetype, KommuneTjenesteHenter.BeregnEksternId(iO, skjemaNo), Rec(skjemaNo, iO)),
+        };
+        await db.EksterneKilder.Where(k => k.Kildetype == KommuneTjenesteHenter.Kildetype && !kilder.Select(x => x.Id).Contains(k.Id)).ExecuteDeleteAsync();
+
+        var r = await EksternTjenestelisteHandlingSeed.SeedAsync(db, KommuneTjenesteHenter.Kildetype, navnebrodre: register);
+        Assert.Equal(5, r.TilbydereTotalt);
+        Assert.Equal(3, r.NyeHandlinger);               // delt (Østfolds kildepost), bareFeil (lagt under Østfold) og egen
+        Assert.Equal(1, r.HoppetOverNavnebrorsSkjema);  // delt under Innlandet
+        Assert.Equal(1, r.FlyttetTilNavnebror);         // bareFeil
+        Assert.Equal(1, r.HoppetOverUavklartNavnebror); // skjema.no
+
+        var innlandetsHandlinger = await db.Handlinger.Where(h => db.Tjenester.Any(t => t.Id == h.TjenesteId && t.VirksomhetId == innlandet.Id)).ToListAsync();
+        var ostfoldsHandlinger = await db.Handlinger.Where(h => db.Tjenester.Any(t => t.Id == h.TjenesteId && t.VirksomhetId == ostfold.Id)).ToListAsync();
+        Assert.Equal(new[] { kilder[3].Id }, innlandetsHandlinger.Select(h => h.EksternKildeId!.Value));
+        Assert.Equal(new[] { kilder[1].Id, kilder[2].Id }.Order(), ostfoldsHandlinger.Select(h => h.EksternKildeId!.Value).Order());
+
+        var andre = await EksternTjenestelisteHandlingSeed.SeedAsync(db, KommuneTjenesteHenter.Kildetype, navnebrodre: register);
+        Assert.Equal(0, andre.NyeHandlinger);
+        Assert.Equal(3, andre.UendretHandlinger);
+    }
+
+    [Fact]
+    public async Task Andre_kildetyper_og_kommuner_uten_navnebror_kobles_paa_orgnr_som_for()
+    {
+        await using var db = _fixture.NyDbContext();
+        var orgnr = NyOrgnr();
+        await LeggTilVirksomhetAsync(db, "Nabokommunen " + orgnr, orgnr);
+        // Skjema på en annen kommunes domene: en uklarhet (docs/40 §9), ikke navnebror-feilen. Kobles til kommunen som lenker til det.
+        var kilde = await NyKildeAsync(db, KommuneTjenesteHenter.Kildetype, KommuneTjenesteHenter.BeregnEksternId(orgnr, "https://skjema.heroy.kommune.no/x"),
+            TjenesteRecordJson("https://skjema.heroy.kommune.no/x", "Felles skjema", "", "Næring", null, ("NABOKOMMUNEN", orgnr)));
+        var r = await KjorSeedIsolertAsync(db, KommuneTjenesteHenter.Kildetype, kilde.EksternId);
+        Assert.Equal(1, r.NyeHandlinger);
+        Assert.Equal(0, r.HoppetOverNavnebrorsSkjema + r.HoppetOverUavklartNavnebror + r.FlyttetTilNavnebror);
+    }
 }

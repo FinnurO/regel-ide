@@ -91,17 +91,21 @@ def brreg_kommuner():
         "organisasjonsnummer": e["organisasjonsnummer"],
         "navn": e["navn"],
         "kommunenummer": (e.get("forretningsadresse") or {}).get("kommunenummer"),
+        # [Ny 2026-12-24, k5-08] Hjemmesiden avgjør hvilken av to kommuner med samme navn et skjemadomene tilhører (KommuneNavnebrodre).
+        "hjemmeside": e.get("hjemmeside"),
     } for e in enheter), key=lambda e: e["organisasjonsnummer"])
     skriv("brreg-kommuner.json", {
         "_kilde": "Enhetsregisteret (Brønnøysundregistrene), alle enheter med organisasjonsform KOMM. UTTREKK: "
-                  "organisasjonsnummer, navn og forretningsadresse.kommunenummer.",
+                  "organisasjonsnummer, navn, forretningsadresse.kommunenummer og hjemmeside.",
         "_url": BRREG_KOMM_URL,
         "_hentet": IDAG,
         "_antall": len(ut),
         "_bruk": "Issue #312: kobler kommunen som rettssubjekt (Virksomhet, nøkkel = organisasjonsnummer) til sitt "
                  "kommunenummer. For organisasjonsform KOMM er forretningsadressens kommunenummer kommunens eget "
                  "(BrregKlient.Kommunenummer, verifisert live 2026-09-08); seeden sjekker i tillegg at nummeret er "
-                 "entydig og finnes hos Kartverket.",
+                 "entydig og finnes hos Kartverket. [Ny 2026-12-24, k5-08] hjemmeside avgjør hvilken av to kommuner med "
+                 "samme navn et skjemadomene tilhører (KommuneNavnebrodre, brukt av EksternTjenestelisteHandlingSeed for "
+                 "kommune_tjeneste).",
         "enheter": ut,
     })
 
