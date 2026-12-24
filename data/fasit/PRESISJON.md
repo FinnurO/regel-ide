@@ -27,7 +27,7 @@ viser hvilken regel oppslaget gir.
 
 | Regel | Presisjon (Wilson 95 %) | k/n | Dato | Kilde |
 |---|---|---|---|---|
-| begrepsregister-forekomst-m1 | 0,96 (0,85–0,99) | 43/45 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra definisjonslistene, fire kriterier: begrep, term, hjemmel, eier) |
+| begrepsregister-forekomst-m1 | 0,99 (0,95–1,00) | 102/103 | 2026-12-25 | begrepsregister-utkast/runde2-haleparentes/runde2-jurist.md (etter rettingen av hale-parentesen: 59/60 rettede termer og de 43 uendrede fra runde 1; før: 0,96, 43/45) |
 | begrepsregister-forekomst-m11 | 1,00 (0,87–1,00) | 25/25 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra de egne definisjonsbestemmelsene) |
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
 | kommunemaster-skjemakobling | 0,85 (0,74–0,92) | 51/60 | 2026-12-24 | tjenester/kommune-mastere/presisjon/maling.json (to agenter, begge må si riktig; under terskelen, så forslag) |

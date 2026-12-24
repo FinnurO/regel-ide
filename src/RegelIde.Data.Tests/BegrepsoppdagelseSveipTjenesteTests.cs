@@ -300,8 +300,9 @@ public class BegrepsoppdagelseSveipTjenesteTests
     {
         // Alle tre tekstene er EKTE, målt i korpuset 2026-09-09. De to første er apostrofer INNE i termen
         // (FOR-2009-10-30-1321 § 1-5 og en EØS-forskrift) — enkelt anførselstegn er derfor bevisst
-        // utenfor tegnsettet. Den tredje er asymmetrisk («...» + hale-parentes): hva termen "egentlig" er
-        // kan bare gjettes, og det gjør vi ikke (CLAUDE.md §8).
+        // utenfor tegnsettet. Den tredje er asymmetrisk («...» + hale-parentes).
+        // [ENDRET, begrepsregisteret 2026-12-24] Den tredje ga før «god landbrukspraksis» (GAP) som term. Nå tas hale-parentesen
+        // bort først (M1TermSpenn), og da er hermetegnene et matchende par: termen er god landbrukspraksis.
         var paragrafId = Guid.NewGuid();
         var leddId = Guid.NewGuid();
         List<NodeSnapshot> noder =
@@ -321,7 +322,87 @@ public class BegrepsoppdagelseSveipTjenesteTests
         Assert.Equal(3, funn.Count);
         Assert.Contains(funn, f => f.BegrepOriginal == "investigator's brochure");
         Assert.Contains(funn, f => f.BegrepOriginal == "EØS' harmoniseringsregelverk");
-        Assert.Contains(funn, f => f.BegrepOriginal == "«god landbrukspraksis» (GAP)");
+        var gap = Assert.Single(funn, f => f.BegrepOriginal == "god landbrukspraksis");
+        Assert.Equal("«god landbrukspraksis» (GAP): den anbefalte bruken av plantevernmidler"[gap.StartOffset..gap.EndOffset], gap.BegrepOriginal);
+    }
+
+    // ---------- [Ny, begrepsregisteret 2026-12-24] Hale-parentesen i M1 ----------
+
+    /// <summary>Reelle M1-termer fra den delte basen 2026-12-24 (131 av 4 312 sluttet med en parentes). Forventet term og parentesene som
+    /// tas bort, adskilt med «|».</summary>
+    [Theory]
+    [InlineData("rettsgebyr (R)", "rettsgebyr", "R")] // FOR-2014-06-30-925 § 3, M1-33 i juristrunden
+    [InlineData("havneterminalens sikkerhets- og terrorberedskapsplan (Port facility security Plan, PFSP)",
+        "havneterminalens sikkerhets- og terrorberedskapsplan", "Port facility security Plan, PFSP")] // M1-35 i juristrunden
+    [InlineData("AFIS (Aerodrome Flight Information Service)", "AFIS", "Aerodrome Flight Information Service")]
+    [InlineData("ETCS(European Train Control System)", "ETCS", "European Train Control System")]
+    [InlineData("ISM-koden (International Safety Management (ISM) Code)", "ISM-koden", "International Safety Management (ISM) Code")]
+    [InlineData("praksisinstruktør (OJTI) (on-the-job training instructor)", "praksisinstruktør", "OJTI|on-the-job training instructor")]
+    [InlineData("Tiltaksverdi for daglig eksponering (A(8))", "Tiltaksverdi for daglig eksponering", "A(8)")]
+    [InlineData("Signifikant bølgehøyde (hs )", "Signifikant bølgehøyde", "hs")]
+    [InlineData("ordninger for oppholdstillatelse ved investering (eller «gylne visa»)", "ordninger for oppholdstillatelse ved investering",
+        "eller «gylne visa»")]
+    [InlineData("Nyhetsprøving (DUS-test (distinctness, uniformity and stability tests))", "Nyhetsprøving",
+        "DUS-test (distinctness, uniformity and stability tests)")]
+    [InlineData("spesifikk brannenergi (MJ/m2)", "spesifikk brannenergi", "MJ/m2")]
+    // Parentesen er en del av termen: den henger på ordet og har bare sifre.
+    [InlineData("MSC.81(70)", "MSC.81(70)", "")]
+    [InlineData("Tiltaksverdi for daglig eksponering, A(8)", "Tiltaksverdi for daglig eksponering, A(8)", "")]
+    // Ubalansert (trykkfeil i kilden): ikke gjett.
+    [InlineData("Grenseverdi for daglig eksponering (A((8))", "Grenseverdi for daglig eksponering (A((8))", "")]
+    // En parentes midt i termen og en term som bare er en parentes, står.
+    [InlineData("forordning (EU) nr. 1178/2011", "forordning (EU) nr. 1178/2011", "")]
+    [InlineData("(R)", "(R)", "")]
+    [InlineData("reisestønad", "reisestønad", "")]
+    public void Hale_parentesen_tas_bort_fra_termen_men_ikke_en_parentes_som_er_del_av_den(string term, string forventet, string parenteser)
+    {
+        var (lengde, fjernet) = BegrepsoppdagelseSveipTjeneste.UtenHaleparentes(term);
+
+        Assert.Equal(forventet, term[..lengde]);
+        Assert.Equal(parenteser.Length == 0 ? [] : parenteser.Split('|'), fjernet.ToArray());
+    }
+
+    [Theory]
+    [InlineData("«bestemmelsesgrensen» (LOQ)", 1, "bestemmelsesgrensen")] // hermetegnene innenfor parentesen
+    [InlineData("«MSC.81(70)»", 1, "MSC.81(70)")]
+    [InlineData("«Signifikant bølgehøyde (hs )»", 1, "Signifikant bølgehøyde")]
+    [InlineData(" rettsgebyr (R) ", 1, "rettsgebyr")]
+    public void M1TermSpenn_fjerner_hermetegn_og_hale_parentes_i_begge_rekkefolger(string raa, int start, string term)
+    {
+        var (s, l, _) = BegrepsoppdagelseSveipTjeneste.M1TermSpenn(raa);
+
+        Assert.Equal(start, s);
+        Assert.Equal(term, raa.Substring(s, l));
+    }
+
+    /// <summary>Ekte punkttekster fra den delte basen 2026-12-24: FOR-2014-06-30-925 § 3 punkt 5, FOR-2026-08-27-1685 § 3 punkt 1 og
+    /// FOR-2005-01-01-8 § 14-2 punkt 5.</summary>
+    [Fact]
+    public void M1_reelle_definisjonslister_gir_termen_uten_hale_parentes_og_spennet_peker_pa_termen()
+    {
+        var paragrafId = Guid.NewGuid();
+        var leddId = Guid.NewGuid();
+        string[] tekster =
+        [
+            "rettsgebyr (R): betalingsenhet for tjenester i offentlig virksomhet.",
+            "AFIS (Aerodrome Flight Information Service): lokal flygeinformasjons- og alarmtjeneste",
+            "Tiltaksverdi for daglig eksponering, A(8): Daglig eksponeringsverdi som krever iverksetting av tiltak",
+        ];
+        List<NodeSnapshot> noder =
+        [
+            new NodeSnapshot(paragrafId, null, "https://test/§3", "paragraf", "Definisjoner", null, 1, false),
+            new NodeSnapshot(leddId, paragrafId, "https://test/§3/ledd-1", "ledd", null, "I denne forskriften menes med", 2, false),
+            .. tekster.Select((t, i) => new NodeSnapshot(Guid.NewGuid(), leddId, $"https://test/§3/ledd-1/punkt-{i + 1}", "punkt", null, t, 3 + i, false)),
+        ];
+
+        var funn = BegrepsoppdagelseSveipTjeneste.FinnForekomster(noder);
+
+        Assert.Equal(["rettsgebyr", "AFIS", "Tiltaksverdi for daglig eksponering, A(8)"], funn.Select(f => f.BegrepOriginal).ToArray());
+        for (var i = 0; i < tekster.Length; i++)
+        {
+            Assert.Equal(funn[i].BegrepOriginal, tekster[i][funn[i].StartOffset..funn[i].EndOffset]);
+        }
+        Assert.Equal("betalingsenhet for tjenester i offentlig virksomhet.", funn[0].Definisjon);
     }
 
     [Theory]
@@ -334,6 +415,7 @@ public class BegrepsoppdagelseSveipTjenesteTests
     // Blanktegn INNENFOR hermetegnene trimmes også — derfor er løkken i TermSpenn gjentakende.
     [InlineData(" « krav » ", 3, "krav")]
     // Asymmetrisk: begge ender må matche SAMME par, ellers står strengen urørt.
+    // TermSpenn alene tar ikke bort hale-parentesen; det gjør M1TermSpenn.
     [InlineData("«god landbrukspraksis» (GAP)", 0, "«god landbrukspraksis» (GAP)")]
     [InlineData("Skiller i klasse «B»", 0, "Skiller i klasse «B»")]
     // Apostrof er ikke et skilletegn — enkelt anførselstegn er bevisst utenfor tegnsettet.
