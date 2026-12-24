@@ -18,7 +18,7 @@ public static class SkjemaKildetilpasning
 }
 
 /// <summary>
-/// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §9] Ressursregisteret og skjemaoversikten i Altinn i skjemakoblingen:
+/// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §10] Ressursregisteret og skjemaoversikten i Altinn i skjemakoblingen:
 /// <list type="bullet">
 /// <item><b>Eieren</b> kommer fra importplanen (forarbeidet). Er den en klasse (statsforvalteren, kommunene, fylkeskommunene,
 /// politidistriktene, og statsforvalteren når Statsforvalterens fellestjenester eier ressursen), blir utgiveren klassen, ikke én aktør.

@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore;
 namespace RegelIde.Data;
 
 /// <summary>
-/// [Ny, oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4, docs/40 §9] En annen kildepost for samme reelle skjema som handlingen:
+/// [Ny, oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4, docs/40 §10] En annen kildepost for samme reelle skjema som handlingen:
 /// handlingen eies av én kildepost (<see cref="HandlingEntitet.EksternKildeId"/>), og de andre postene for det samme skjemaet står her. Typisk
 /// er handlingen fra Oppgaveregisteret, og samme skjema står i ressursregisteret og skjemaoversikten i Altinn. Avledede rader: importen
 /// skriver og rydder dem selv, ut fra importplanen.
@@ -66,7 +66,7 @@ public static class HandlingKildereferanser
 }
 
 /// <summary>
-/// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §9] Gjør ressursregisteret (<c>altinn_ressurs</c>, 822 poster) og skjemaoversikten
+/// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §10] Gjør ressursregisteret (<c>altinn_ressurs</c>, 822 poster) og skjemaoversikten
 /// (<c>altinn_skjemaoversikt</c>, 1 401) om til handlinger, slik <see cref="OppgaveregisterHandlingSeed"/> og
 /// <see cref="EksternTjenestelisteHandlingSeed"/> gjør for de andre kildene. Hva som skal skje med hver post, står i importplanen
 /// (<c>data/fasit/skjema/import/altinn/importplan.json</c>, laget av <c>lag_importplan.py</c> fra forarbeidet), som er lesbar og kan
@@ -256,7 +256,7 @@ public sealed class AltinnHandlingImport(RegelIdeDbContext db)
                 Id = Guid.NewGuid(), VirksomhetId = virksomhet, Tittel = tittel,
                 Tjenestenivaa = virksomhet is null ? Tjenestenivaer.Master : Tjenestenivaer.Instans, GjelderForvaltningsniva = virksomhet is null ? nivaa : null,
                 Beskrivelse = $"Samleside for skjema fra {(eierkilde == AltinnRessursHenter.Kildetype ? "ressursregisteret" : "skjemaoversikten")} i Altinn, " +
-                              "importert automatisk (docs/40 §9). En grov plassholder: hver handling bør flyttes til sin egentlige tjeneste når en fagperson " +
+                              "importert automatisk (docs/40 §10). En grov plassholder: hver handling bør flyttes til sin egentlige tjeneste når en fagperson " +
                               "har vurdert den." + (virksomhet is null ? " Eieren er en klasse, så tjenesten er en master uten eier." : ""),
                 Status = "utkast", OpprettetAv = Opprettet, OpprettetTidspunkt = naa, Godkjenning = Strukturkanter.MaskineltForeslatt, OppdagelsesKilde = Oppdagelse,
             };
@@ -312,7 +312,7 @@ public sealed record AltinnImportRapport(
     int SlettedeReferanser, int NyeRegelverksreferanser, int UtelattTest, int UtelattManglerEier, int ManglerKildepostIBasen, int ManglerAktorIBasen,
     int ManglerTidligereHandling, IReadOnlyList<string> HandlingerSomNaaErSlattSammen, IReadOnlyList<string> Hull)
 {
-    public string Bruk { get; init; } = "Importen av ressursregisteret (kilde 4, docs/40 §9): nye handlinger fra importplan.json, Altinn-poster som referanser " +
+    public string Bruk { get; init; } = "Importen av ressursregisteret (kilde 4, docs/40 §10): nye handlinger fra importplan.json, Altinn-poster som referanser " +
                                         "på handlinger fra tidligere kilder, og kildens lovreferanser. Tørrkjøring er standard, ?skriv=true skriver; idempotent.";
 }
 

@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 namespace RegelIde.Data.Tests;
 
 /// <summary>
-/// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §9] Importen av ressursregisteret og skjemaoversikten i Altinn
+/// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §10] Importen av ressursregisteret og skjemaoversikten i Altinn
 /// (<see cref="AltinnHandlingImport"/>): tørrkjøringen skriver ingenting, en ny handling får de andre Altinn-postene som referanser og kildens
 /// lovreferanser, en post som finnes i en tidligere kilde blir bare en referanse på den handlingen, og en ny kjøring endrer ingenting. I tillegg
 /// de rene delene: beskrivelsen fra Altinns flerspråklige felt og seksjoner, og konfigurasjonen per kilde (altinn/regler.json).

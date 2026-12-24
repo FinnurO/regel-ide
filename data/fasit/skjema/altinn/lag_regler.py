@@ -1,4 +1,4 @@
-"""Regellaget for kilde 4 (ressursregisteret, docs/40 §9) fra juristrunden i altinn/juristrunde/.
+"""Regellaget for kilde 4 (ressursregisteret, docs/40 §10) fra juristrunden i altinn/juristrunde/.
 
   python data/fasit/skjema/altinn/lag_regler.py
 

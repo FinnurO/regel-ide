@@ -1,4 +1,4 @@
-"""Presisjonen i kildelaget for kilde 4 (docs/40 §9): juristrunde/mal.py på mappa altinn/juristrunde/.
+"""Presisjonen i kildelaget for kilde 4 (docs/40 §10): juristrunde/mal.py på mappa altinn/juristrunde/.
 
   python data/fasit/skjema/altinn/mal.py
 

@@ -1,4 +1,4 @@
-"""Lager importplanen for ressursregisteret (kilde 4: altinn_ressurs og altinn_skjemaoversikt), docs/40 §9.
+"""Lager importplanen for ressursregisteret (kilde 4: altinn_ressurs og altinn_skjemaoversikt), docs/40 §10.
 
   python -I data/fasit/skjema/import/altinn/lag_importplan.py
 

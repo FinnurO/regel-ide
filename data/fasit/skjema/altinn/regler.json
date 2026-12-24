@@ -1,5 +1,5 @@
 {
-  "beskrivelse": "Kilde 4, ressursregisteret (docs/40 §9): konfigurasjonen for altinn_ressurs og altinn_skjemaoversikt. Regelfilen for kilde 4, leses sammen med skjemakobling.json (SkjemakoblingKonfig.Les leser <mappe>/regler.json). Eieren per skjema står i importplanen (data/fasit/skjema/import/altinn/importplan.json). Kildelaget (aktor_fra_kilden) er målt i juristrunden 2026-12-24: aktøren 45/48 og 46/50. Hjemmelen fra kilden ble målt til 12/25 og 4/25 og er ikke slått på; hjemmel_ved_kildesamsvar krever KI og er ikke målt.",
+  "beskrivelse": "Kilde 4, ressursregisteret (docs/40 §10): konfigurasjonen for altinn_ressurs og altinn_skjemaoversikt. Regelfilen for kilde 4, leses sammen med skjemakobling.json (SkjemakoblingKonfig.Les leser <mappe>/regler.json). Eieren per skjema står i importplanen (data/fasit/skjema/import/altinn/importplan.json). Kildelaget (aktor_fra_kilden) er målt i juristrunden 2026-12-24: aktøren 45/48 og 46/50. Hjemmelen fra kilden ble målt til 12/25 og 4/25 og er ikke slått på; hjemmel_ved_kildesamsvar krever KI og er ikke målt.",
   "kilder": {
     "altinn_ressurs": {
       "navn": "Altinns ressursregister (Altinn 3-apper)",

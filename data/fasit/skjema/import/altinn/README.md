@@ -1,6 +1,6 @@
 # Importen av ressursregisteret (kilde 4)
 
-[Ny, oppdraget 2026-12-23, docs/40 §9] Kilde 4 er ressursregisteret i Altinn: `altinn_ressurs` (822 apper) og `altinn_skjemaoversikt` (1 401
+[Ny, oppdraget 2026-12-23, docs/40 §10] Kilde 4 er ressursregisteret i Altinn: `altinn_ressurs` (822 apper) og `altinn_skjemaoversikt` (1 401
 sider i skjemaoversikten). Postene lå i `eksterne_kilder` uten handlinger. Importen gjør dem om til handlinger, slik de andre kildene ble
 importert, og slår sammen duplikatene.
 

@@ -4689,7 +4689,7 @@ app.MapPost("/api/skjema/kommune-tjeneste/domeneretting", async (bool? skriv, Ht
     .WithSummary("Flytter kommuneskjema som ligger under feil kommune (domenet tilhører en annen kommune, forarbeidet for kommune_tjeneste) til riktig " +
         "kommunes plassholdertjeneste, og til kildeposten med riktig organisasjonsnummer. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
-// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §9] Ressursregisteret og skjemaoversikten i Altinn til handlinger, etter importplanen
+// [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §10] Ressursregisteret og skjemaoversikten i Altinn til handlinger, etter importplanen
 // (data/fasit/skjema/import/altinn/importplan.json). Kjøres før skjemakoblingen for altinn_ressurs og altinn_skjemaoversikt.
 app.MapPost("/api/eksterne-kilder/altinn/koble-til-handlinger", async (bool? skriv, HttpRequest request, RegelIdeDbContext db, IConfiguration konfig,
         IWebHostEnvironment miljo, CancellationToken ct) =>
@@ -4705,7 +4705,7 @@ app.MapPost("/api/eksterne-kilder/altinn/koble-til-handlinger", async (bool? skr
         return Results.Ok(rapport);
     })
     .WithName("AltinnKobleTilHandlinger")
-    .WithSummary("Kilde 4 (docs/40 §9): ressursregisteret og skjemaoversikten i Altinn til handlinger etter importplanen. Én handling per reelt " +
+    .WithSummary("Kilde 4 (docs/40 §10): ressursregisteret og skjemaoversikten i Altinn til handlinger etter importplanen. Én handling per reelt " +
         "skjema; poster som finnes i en tidligere kilde, blir referanser på den handlingen. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
 // [Ny, prosjekteierens avgjørelse 2026-12-08] Komplett aktørbilde for aktive statlige virksomheter fra Forvaltningsdatabasen (Sikt): utvalget fra

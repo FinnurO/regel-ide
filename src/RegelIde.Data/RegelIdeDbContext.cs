@@ -115,7 +115,7 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
     public DbSet<TjenestePremissEntitet> TjenestePremisser => Set<TjenestePremissEntitet>();
     public DbSet<HandlingMasterforslagEntitet> HandlingMasterforslag => Set<HandlingMasterforslagEntitet>();
     public DbSet<SkjemakoblingEntitet> Skjemakoblinger => Set<SkjemakoblingEntitet>(); // [Ny, oppdraget 2026-12-23, docs/40]
-    public DbSet<HandlingKildereferanseEntitet> HandlingKildereferanser => Set<HandlingKildereferanseEntitet>(); // [Ny, kilde 4, docs/40 §9]
+    public DbSet<HandlingKildereferanseEntitet> HandlingKildereferanser => Set<HandlingKildereferanseEntitet>(); // [Ny, kilde 4, docs/40 §10]
     public DbSet<DatasettEntitet> Datasett => Set<DatasettEntitet>();
     public DbSet<DatasettVerdiEntitet> DatasettVerdier => Set<DatasettVerdiEntitet>();
     public DbSet<VilkarEntitet> Vilkar => Set<VilkarEntitet>();
@@ -1946,7 +1946,7 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
             e.HasIndex(x => x.RettskildeId).HasDatabaseName("ix_skjemakoblinger_rettskilde");
         });
 
-        // [Ny, kilde 4, docs/40 §9] Andre kildeposter for samme skjema som handlingen (AltinnHandlingImport.cs).
+        // [Ny, kilde 4, docs/40 §10] Andre kildeposter for samme skjema som handlingen (AltinnHandlingImport.cs).
         RegelIde.Data.HandlingKildereferanser.Konfigurer(b, sqlite);
 
         b.Entity<KodelisteKodeEntitet>(e =>

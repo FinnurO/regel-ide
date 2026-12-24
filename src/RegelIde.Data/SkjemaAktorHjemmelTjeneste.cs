@@ -849,7 +849,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     : $"utgiveren i kilden (tilbys_av, orgnr {a.Orgnr ?? "ukjent"})");
             if (r.Regel is not null) deler.Add($"regelen {r.Regel} i data/fasit/skjema/skjemakobling.json");
             else if (r.Konfidens is not null || r.Kontroll is not null) deler.Add($"KI steg A (konfidens {r.Konfidens ?? "ukjent"}, svar {r.Innholdsnokkel})" + (r.Kontroll is null ? "" : $", kontroll mot lovteksten: hjemmel {r.Kontroll}, aktør {r.KontrollAktor}"));
-            if (r.HjemmelFraKilden) deler.Add("hjemmelen er bestemmelsene kilden selv viser til (lovreferansene i kilden, docs/40 §9)");
+            if (r.HjemmelFraKilden) deler.Add("hjemmelen er bestemmelsene kilden selv viser til (lovreferansene i kilden, docs/40 §10)");
             return string.Join("; ", deler);
         }
     }

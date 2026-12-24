@@ -107,7 +107,7 @@ Samme kall med `kiKall=true`. Anslaget er 0,3–1 euro per 1000 skjema med begge
 
 - **oppgaveregister_skjema** (903 skjema): eieren og lovreferansene fra forarbeidet; 143 referanser peker på rettskilder uten paragrafer
   (u17). Tolletaten finnes som to aktører, og myndigheten velges etter loven (u19).
-- **altinn_ressurs og altinn_skjemaoversikt** (822 og 1 401 kilder): har ennå ingen handlinger; de må opprettes av importen først.
+- **altinn_ressurs og altinn_skjemaoversikt** (822 og 1 401 kilder): handlingene lages av importen; se §10.
   683 skjema finnes i flere av kildene 3–4 og skal ikke publiseres to ganger. Ressurser eid av Statsforvaltarens fellestenester (53) får
   myndigheten fra loven (u16).
 - **kommune_tjeneste** (15 256 skjema, 10 072 unike navn): klyngene i forarbeidet gjør at de 300 største dekker 90 prosent. Før kjøringen
@@ -164,3 +164,63 @@ N kommuner, med hjemmel X».
 1. `POST /api/skjema/kommune-tjeneste/domeneretting` (tørrkjøring), så `?skriv=true`.
 2. `POST /api/skjema/aktor-hjemmel?kilde=kommune_tjeneste&skriv=true` (uten `kiKall`).
 3. Begge kallene en gang til skal gi null endringer.
+
+## 10. Kilde 4: ressursregisteret i Altinn
+
+[Ny, oppdraget 2026-12-23] `altinn_ressurs` (822 apper) og `altinn_skjemaoversikt` (1 401 sider) hadde ingen handlinger. Importen lager dem
+etter en importplan, og skjemakoblingen kjøres med et kildelag fordi KI ikke var tilgjengelig. Kostnaden for KI var 0 euro, fordi
+kontoen hos HostYourAI var tom (402).
+
+**Importen.** Planen lages av `data/fasit/skjema/import/altinn/lag_importplan.py`. Skriptet leser bare forarbeidet (`eiere.json` og
+`overlapp.json`) og skriver `importplan.json`. Reglene står i `import/altinn/README.md`. Det blir én handling per reelt skjema.
+
+- Finnes skjemaet i en kilde som kom før (Oppgaveregisteret eller statsforvalterne), eier den kilden handlingen. Altinn-posten blir en
+  referanse i den nye tabellen `handling_kildereferanser`, og den handlingen endres ikke.
+- Klasseeiere legges under en mastertjeneste uten eier. Det gjelder statsforvalter, kommune, fylkeskommune, «Politi- og
+  lensmannsdistrikter» og tingretter.
+- Kildens lovreferanser som finnes i korpuset, blir regelverksreferanser.
+
+Rettelsene etter juristrunden ligger i planen (`RETTELSER`) og gjelder søsterskjemaene også. Testapper utelates, og ingen aktører opprettes.
+
+| | ressurs | skjemaoversikt | sum |
+|---|---|---|---|
+| Nye handlinger | 563 | 649 | 1 212 |
+| Slått sammen med en tidligere kilde | 198 | 432 | 630 (582 Oppgaveregisteret, 52 statsforvalterne; 25 flertydige) |
+| Utelatt: testapper | 52 | 1 | 53 |
+| Utelatt: eieren mangler i katalogen | 3 | 2 | 5 (k4-02) |
+
+Planen har 1 112 referanser og 522 regelverksreferanser, og 83 handlinger har en klasse som eier. En ny kjøring med samme plan gir 0 nye
+og 0 endrede.
+
+**Kildelaget.** Konfigurasjonen for de to kildene står i regelfilen `data/fasit/skjema/altinn/regler.json` (§9). Kildelaget har to flagg:
+
+- `aktor_fra_kilden` gjør eieren i kilden til sikker aktør, med mindre kontrollen mot lovteksten legger kompetansen til en annen.
+- `hjemmel_fra_kilden` ville gjort bestemmelsene kilden selv viser til (paragraf eller ledd), til hjemmel.
+
+Flaggene gjelder bare kilder der laget er målt. `hjemmel_ved_kildesamsvar` krever KI og er ikke målt, så det er av.
+
+**Juristrunden** (`altinn/juristrunde/`). `altinn/lag_utvalg.py` trakk 50 skjema per kilde: 25 der kilden selv viser til en paragraf, og 25 andre.
+Runde 1 var uten begrunnelser fra modellereren. Runde 2 var replikk, med standpunktene i `altinn/juristrunde/runde2-standpunkter.json`.
+Juristen fikk medhold i at driftsleverandørene gir klassen og at kjernejournal hører til Helsedirektoratet. Mønsterrettelsene og den
+utvidede testregelen er også juristens.
+
+| Kilde | Aktør (eieren i kilden) | Hjemmel fra kilden |
+|---|---|---|
+| altinn_ressurs | 45/48 = 0,94 [0,83–0,98] | 12/25 = 0,48 [0,30–0,67] |
+| altinn_skjemaoversikt | 46/50 = 0,92 [0,81–0,97] | 4/25 = 0,16 [0,06–0,35] |
+
+To testkort er tatt ut fordi testregelen utelater dem fra hele populasjonen. Aktøren holder målet og publiseres som sikker. Hjemmelen fra
+kilden holder ikke målet og er av (k4-07). Rettelsene i planen er ikke regnet med i målingen. Juristens hjemler er 79 regler i
+`altinn/regler.json`, laget av `altinn/lag_regler.py` (id `jurist-<kilde>-<kort>`). Målingen lages av `altinn/mal.py`. Hjemler juristen selv kalte antakelser, er holdt utenfor.
+
+**Resultatet.** Aktøren er sikker for alle 1 212. Hjemmelen er sikker for 83 skjema (44 og 39), og alle kommer fra juristreglene. Resten har
+usikker hjemmel til KI-stegene kan kjøres: samme kall med `kiKall=true` når kontoen er fylt på. Anslaget er 0,85 euro.
+
+**Kallrekkefølge mot den delte basen:**
+
+1. Migreringen `HandlingKildereferanser` (bare en ny tabell).
+2. `POST /api/eksterne-kilder/altinn/koble-til-handlinger` (tørrkjøring), så `?skriv=true`, så det samme kallet en gang til. Det skal gi
+   0 nye og 0 endrede.
+3. `POST /api/skjema/aktor-hjemmel?kilde=altinn_ressurs&skriv=true` og `?kilde=altinn_skjemaoversikt&skriv=true` (uten `kiKall`), så de
+   samme kallene en gang til. Det skal gi 0 nye og 0 oppdaterte.
+4. Senere, når kontoen hos HostYourAI er fylt på: samme kall med `kiKall=true`.

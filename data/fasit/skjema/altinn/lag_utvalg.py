@@ -1,4 +1,4 @@
-"""Juristutvalget for kildelaget i kilde 4 (ressursregisteret, docs/40 §9).
+"""Juristutvalget for kildelaget i kilde 4 (ressursregisteret, docs/40 §10).
 
   python data/fasit/skjema/altinn/lag_utvalg.py data/fasit/skjema/rapport/altinn_ressurs.json data/fasit/skjema/rapport/altinn_skjemaoversikt.json
 

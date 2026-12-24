@@ -3069,7 +3069,7 @@
     },
     {
       "id": "skjemakobling-altinn-ressurs-aktor",
-      "navn": "Skjemakoblingen, ressursregisteret i Altinn: ansvarlig aktør fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §9)",
+      "navn": "Skjemakoblingen, ressursregisteret i Altinn: ansvarlig aktør fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
       "art": "ki",
       "nokler": [],
       "maling": {
@@ -3091,7 +3091,7 @@
     },
     {
       "id": "skjemakobling-altinn-ressurs-hjemmel",
-      "navn": "Skjemakoblingen, ressursregisteret i Altinn: hjemmel fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §9)",
+      "navn": "Skjemakoblingen, ressursregisteret i Altinn: hjemmel fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
       "art": "ki",
       "nokler": [],
       "maling": {
@@ -3113,7 +3113,7 @@
     },
     {
       "id": "skjemakobling-altinn-skjemaoversikt-aktor",
-      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: ansvarlig aktør fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §9)",
+      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: ansvarlig aktør fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
       "art": "ki",
       "nokler": [],
       "maling": {
@@ -3135,7 +3135,7 @@
     },
     {
       "id": "skjemakobling-altinn-skjemaoversikt-hjemmel",
-      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: hjemmel fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §9)",
+      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: hjemmel fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
       "art": "ki",
       "nokler": [],
       "maling": {
