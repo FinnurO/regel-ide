@@ -1,0 +1,472 @@
+{
+  "svar": {
+    "201b5f4895d6d0a3": {
+      "id": "201b5f4895d6d0a3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering av fyrverkeriuhell til DSB, men usikker på om det finnes en plikthjemmel."
+    },
+    "20b1e3ea2cbe4d7f": {
+      "id": "20b1e3ea2cbe4d7f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "lov om Norges Bank og pengevesenet",
+          "lovdata_id": "LOV-2019-06-21-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Overføring av deponerte verdipapirer behandles av Norges Bank, men jeg er usikker på den presise hjemmelen."
+    },
+    "20ca748fc2565d6e": {
+      "id": "20ca748fc2565d6e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Patentstyret",
+      "hjemler": [
+        {
+          "lov": "patentloven",
+          "lovdata_id": "LOV-1967-12-15-9",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "varemerkeloven",
+          "lovdata_id": "LOV-2010-03-26-8",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Korrespondanse i varemerke-, design- og patentsaker inngår i Patentstyrets saksbehandling etter patent- og varemerkeloven."
+    },
+    "2150b19d22204f7d": {
+      "id": "2150b19d22204f7d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "yrkestransportloven",
+          "lovdata_id": "LOV-2002-06-21-45",
+          "paragraf": "25",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innrapportering av transportløyvegarantier til Statens vegvesen etter yrkestransportloven."
+    },
+    "24537f53b5384894": {
+      "id": "24537f53b5384894",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "elvirksomhetsforskriften",
+          "lovdata_id": "FOR-2013-05-02-409",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registreringsplikt i Elvirksomhetsregisteret følger av elvirksomhetsforskriften, men paragrafen er usikker."
+    },
+    "24b56193ebe624d1": {
+      "id": "24b56193ebe624d1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt oppgave til SSB for statistikk etter statistikkloven."
+    },
+    "24bacee082dd594f": {
+      "id": "24bacee082dd594f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "14-12",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om virksomhet i bemanningsbransjen til Arbeidstilsynet."
+    },
+    "255728fb2638351e": {
+      "id": "255728fb2638351e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-2012-04-27-21",
+          "paragraf": "22",
+          "ledd": null
+        },
+        {
+          "lov": "gravplassforskriften",
+          "lovdata_id": "FOR-1997-01-01-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om askespredning behandles av statsforvalteren etter gravplassloven."
+    },
+    "25ed118e5bf7c615": {
+      "id": "25ed118e5bf7c615",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Overdragelse av driftskonsesjon krever samtykke fra Direktoratet for mineralforvaltning etter mineralloven."
+    },
+    "269ef81f2091c5bc": {
+      "id": "269ef81f2091c5bc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering av opplysninger til SSB på lovpålagt grunnlag."
+    },
+    "28f5428709de4ec9": {
+      "id": "28f5428709de4ec9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "DORA-forordningen",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Hendelsesrapportering for finansforetak etter DORA-forordningen, behandles av Finanstilsynet."
+    },
+    "290d4dd227edc1cc": {
+      "id": "290d4dd227edc1cc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "konkursloven",
+          "lovdata_id": "LOV-1984-06-08-58",
+          "paragraf": "77",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Opplysninger om faktisk ledelse og eiere inngår i registrering hos Brønnøysundregistrene for konkursbo."
+    },
+    "29803974822adfa0": {
+      "id": "29803974822adfa0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "forliksrådsloven",
+          "lovdata_id": "LOV-2022-06-17-55",
+          "paragraf": "6",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Dommerforsikring er en forutsetning for valg av forliksrådsmedlem, men paragrafen er usikker."
+    },
+    "2987eb1dc2f2206c": {
+      "id": "2987eb1dc2f2206c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helse Møre og Romsdal",
+      "hjemler": [
+        {
+          "lov": "pasientjournalloven",
+          "lovdata_id": "LOV-2014-06-20-42",
+          "paragraf": "16",
+          "ledd": null
+        },
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "5-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innsyn i journal er en innsynsforespørsel etter pasientjournalloven og pasient- og brukerrettighetsloven."
+    },
+    "298a3d736530b254": {
+      "id": "298a3d736530b254",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Tilleggsrapportering til Finanstilsynet, men hjemmel og nærmere innhold er ikke angitt."
+    },
+    "29913d51923e194c": {
+      "id": "29913d51923e194c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helseregisterloven",
+          "lovdata_id": "LOV-2014-06-20-24",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Dispensasjon fra taushetsplikt for tilgang til helseopplysninger gis etter helseregisterloven."
+    },
+    "2a0be24bcf1fa3f0": {
+      "id": "2a0be24bcf1fa3f0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": "35",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsavgift for undersøkelsesretter er en rapporterings- og betalingsplikt etter mineralloven, behandles av Direktoratet for mineralforvaltning."
+    },
+    "2a3b01ee0e1b3975": {
+      "id": "2a3b01ee0e1b3975",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for byggkvalitet",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "19-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Dispensasjon utenom byggesak behandles etter dispensasjonsreglene i plan- og bygningsloven kapittel 19."
+    },
+    "2a459c00058cf9f3": {
+      "id": "2a459c00058cf9f3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Energidepartementet",
+      "hjemler": [
+        {
+          "lov": "havenergilova",
+          "lovdata_id": "LOV-2010-06-04-21",
+          "paragraf": "5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om konsesjon for hav vindanlegg etter havenergilova."
+    },
+    "2a9a3bfd18832480": {
+      "id": "2a9a3bfd18832480",
+      "art": "tilskudd",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "barnehageloven",
+          "lovdata_id": "LOV-2005-06-17-64",
+          "paragraf": "27",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Krav om refusjon av moderasjonsordninger for private barnehager."
+    },
+    "2abc706470f49438": {
+      "id": "2abc706470f49438",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens sivilrettsforvaltning",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "15",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kartlegging av behov er del av vergemålsforvaltningens saksforberedelse etter vergemålsloven."
+    },
+    "2addde5e93f09263": {
+      "id": "2addde5e93f09263",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "eiendomsmeglingsloven",
+          "lovdata_id": "LOV-2007-06-29-73",
+          "paragraf": "4-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om eiendomsmeglerbrev etter eiendomsmeglingsloven, behandles av Finanstilsynet."
+    },
+    "2bedc8fb50c9fbd8": {
+      "id": "2bedc8fb50c9fbd8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Tematilsynsrapportering til Finanstilsynet uten angitt hjemmel eller beskrivelse."
+    },
+    "2c65ea65ebc8817a": {
+      "id": "2c65ea65ebc8817a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kvartalsvis oppgaveplikt til SSB etter statistikkloven."
+    },
+    "2c84e9d62f9c1b3d": {
+      "id": "2c84e9d62f9c1b3d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "helseregisterloven",
+          "lovdata_id": "LOV-2014-06-20-24",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Tallrapportering til Helsedirektoratet er en oppgaveplikt, men den konkrete hjemmelen er usikker."
+    },
+    "2c91ef3add7bb711": {
+      "id": "2c91ef3add7bb711",
+      "art": "annet",
+      "ansvarlig": "Utdanningsdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering i nasjonal undervisningsplattform er en tjenesteregistrering uten klar lovhjemmel."
+    },
+    "2cfd0bcc26ebe100": {
+      "id": "2cfd0bcc26ebe100",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "dyrevelferdsloven",
+          "lovdata_id": "LOV-2009-06-19-97",
+          "paragraf": "8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kompetansebevis for håndtering av levende dyr ved slakting er en godkjenning etter avlivningsforordningen med hjemmel i dyrevelferdsloven."
+    },
+    "2e0e440531224cb3": {
+      "id": "2e0e440531224cb3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "bankloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "kredittinstitusjonsloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad til Finanstilsynet om reduksjon eller erstatning av ansvarlig kapital og MREL-kapital."
+    },
+    "2f452a822a583bbf": {
+      "id": "2f452a822a583bbf",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Arbeidsreglement for kommunens egne ansatte er et internt personaldokument uten ekstern hjemmel."
+    },
+    "2f4f34a066998b08": {
+      "id": "2f4f34a066998b08",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Den rettsmedisinske kommisjon",
+      "hjemler": [
+        {
+          "lov": "straffeprosessloven",
+          "lovdata_id": "LOV-1981-05-22-25",
+          "paragraf": "147",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Sakkyndige erklæringer i straffesaker skal sendes Den rettsmedisinske kommisjon."
+    },
+    "2fd16050463d38e6": {
+      "id": "2fd16050463d38e6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Folkehelseinstituttet",
+      "hjemler": [
+        {
+          "lov": "smittevernloven",
+          "lovdata_id": "LOV-1994-08-05-55",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering av KOSY-data til FHI er sannsynligvis meldeplikt etter smittevernloven, men hjemmelen er usikker."
+    }
+  }
+}

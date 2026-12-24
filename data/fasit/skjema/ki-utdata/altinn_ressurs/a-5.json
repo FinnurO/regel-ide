@@ -1,0 +1,397 @@
+{
+  "svar": {
+    "5068df7ebc30c741": {
+      "id": "5068df7ebc30c741",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "2 A-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Ekstern varsling til Statsforvalteren som offentlig myndighet følger av arbeidsmiljøloven kapittel 2 A."
+    },
+    "511be1afdae0293a": {
+      "id": "511be1afdae0293a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10",
+          "paragraf": "17",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Ettersendelse av dokumentasjon inngår i saksbehandling hos Statens sivilrettsforvaltning."
+    },
+    "51a400bbc7f9ffd3": {
+      "id": "51a400bbc7f9ffd3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Ledsagerbevis er en kommunal ordning uten egen hjemmel i lov eller forskrift."
+    },
+    "51e9c799766c66d8": {
+      "id": "51e9c799766c66d8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteloven",
+          "lovdata_id": "LOV-1999-03-26-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skattemelding med næringsspesifikasjon er en lovpålagt rapportering til Skatteetaten."
+    },
+    "5250590fa79ea2fe": {
+      "id": "5250590fa79ea2fe",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2013-06-28-61",
+          "paragraf": "33",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Verger oppretter kapitalkonto for den de er verge for, og statsforvalteren fører tilsyn."
+    },
+    "525faddee0dc19c4": {
+      "id": "525faddee0dc19c4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "trossamfunnsloven",
+          "lovdata_id": "LOV-2020-04-24-31",
+          "paragraf": "12",
+          "ledd": 2
+        },
+        {
+          "lov": "forskrift om kirkeordning for Den norske kirke",
+          "lovdata_id": "FOR-2019-03-30-2307",
+          "paragraf": "12",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsstatistikk for Den norske kirke rapporteres til Statistisk sentralbyrå etter trossamfunnsloven § 12 annet ledd og kirkeordningsforskriften § 12."
+    },
+    "5292be407808888c": {
+      "id": "5292be407808888c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helse- og omsorgstjenesteloven",
+          "lovdata_id": "LOV-2011-06-24-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering og krav til Helfo fra virksomheter og helseaktører etter helseregelverket, men usikker på nøyaktig hjemmel."
+    },
+    "53058f9753ebfe3a": {
+      "id": "53058f9753ebfe3a",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Tilgangssøknad til IT-system er et internt administrativt skjema."
+    },
+    "537a45209916237b": {
+      "id": "537a45209916237b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "DORA-forskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om betydelige cybertrusler etter DORA-regelverket til Finanstilsynet."
+    },
+    "53c7618f52019376": {
+      "id": "53c7618f52019376",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens Sivilrettsforvaltning",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet gjelder fortsatt forvaltning av midler etter at vergeperioden er over, etter vergemålsloven."
+    },
+    "53d4db55be345630": {
+      "id": "53d4db55be345630",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forskrift om dyrepleiere",
+          "lovdata_id": "FOR-2003-05-27-657",
+          "paragraf": "2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som dyrepleier etter forskrift om dyrepleiere § 2."
+    },
+    "5576a00a1762bf39": {
+      "id": "5576a00a1762bf39",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig melding fra godkjent virksomhet etter kravene i arbeidsmiljøloven med forskrift, behandles av Arbeidstilsynet."
+    },
+    "5578a4fb4870efc7": {
+      "id": "5578a4fb4870efc7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges vassdrags- og energidirektorat",
+      "hjemler": [
+        {
+          "lov": "energiloven",
+          "lovdata_id": "LOV-1990-06-29-50",
+          "paragraf": "9-1",
+          "ledd": null
+        },
+        {
+          "lov": "kraftberedskapsforskriften",
+          "lovdata_id": "FOR-2012-12-07-1157",
+          "paragraf": "2-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "KBO innrapportering er en rapporteringsplikt for KBO-enheter etter energiloven og kraftberedskapsforskriften."
+    },
+    "559518ec1ab270f4": {
+      "id": "559518ec1ab270f4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "forsikringsavtaleloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Deponering av forsikringsoppgjør hos Norges Bank følger forsikringsregelverket, men presis hjemmel er usikker."
+    },
+    "55aabcfab94aaad0": {
+      "id": "55aabcfab94aaad0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "patentloven",
+          "lovdata_id": "LOV-1967-12-15-9",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "varemerkeloven",
+          "lovdata_id": "LOV-2010-03-26-8",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling og betaling av WIPO DAS-kode, prioritetsdokument og bekreftelser gjelder Patentstyrets behandling av patent-, varemerke- og designsaker."
+    },
+    "57aebb12a36c6e1b": {
+      "id": "57aebb12a36c6e1b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt oppgave til SSB for statistikk etter statistikkloven."
+    },
+    "57e09fc15e2f2aea": {
+      "id": "57e09fc15e2f2aea",
+      "art": "tilskudd",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilretteleggingsmidler til barnehageeier, et tilskudd uten lovhjemlet søknadsrett."
+    },
+    "586dbe2be35cf860": {
+      "id": "586dbe2be35cf860",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helse Møre og Romsdal",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "7",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på helsehjelp behandles av helseforetaket etter pasient- og brukerrettighetsloven."
+    },
+    "58d032406f182cac": {
+      "id": "58d032406f182cac",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-06-10-60",
+          "paragraf": "11-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering om OMF-utstedelser etter finansforetaksloven kapittel 11, behandles av Finanstilsynet."
+    },
+    "59a7234b8b2fa0a2": {
+      "id": "59a7234b8b2fa0a2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-00",
+          "paragraf": "28",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på vedtak fra Sivilforsvaret er klagebehandling etter forvaltningsloven."
+    },
+    "5a7f2703f299f515": {
+      "id": "5a7f2703f299f515",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om skolebytte behandles av kommunen som skoleeier etter opplæringslova, men presis paragraf er usikker."
+    },
+    "5a93cc67bf5fd4e1": {
+      "id": "5a93cc67bf5fd4e1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "23",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registreringsplikt for næringsmiddelvirksomhet etter matloven."
+    },
+    "5b7098773ab83d0a": {
+      "id": "5b7098773ab83d0a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "trygdeforordningen",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om rettighetsdokument S1 for pensjonister behandles av Helfo under Helsedirektoratet."
+    },
+    "5e3d65eced49ade1": {
+      "id": "5e3d65eced49ade1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om bekreftelse av læringsmål inngår i godkjenningsprosessen for spesialistutdanning etter helsepersonelloven."
+    },
+    "5f507c871a431d03": {
+      "id": "5f507c871a431d03",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "frivillighetsregisterloven",
+          "lovdata_id": "LOV-2018-06-15-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av støtteordning i Støtteregisteret er melding til Brønnøysundregistrene etter frivillighetsregisterloven."
+    },
+    "5f89ef1acf6190f5": {
+      "id": "5f89ef1acf6190f5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": "43",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av undersøkelsesplan til Direktoratet for mineralforvaltning etter mineralloven."
+    }
+  }
+}

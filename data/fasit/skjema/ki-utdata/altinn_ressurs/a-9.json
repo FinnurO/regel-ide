@@ -1,0 +1,376 @@
+{
+  "svar": {
+    "92cb48309e27e2f5": {
+      "id": "92cb48309e27e2f5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Folkehelseinstituttet",
+      "hjemler": [
+        {
+          "lov": "helseregisterloven",
+          "lovdata_id": "LOV-2014-06-20-24",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "pasientjournalloven",
+          "lovdata_id": "LOV-2014-06-20-28",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utlevering av data fra NPR, KPR og IPLOS reguleres av helseregisterloven og pasientjournalloven."
+    },
+    "947b81ffdaf9b632": {
+      "id": "947b81ffdaf9b632",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av tilgang til Medarbeiderundersøkelsen i staten er en administrativ tjeneste for virksomheter, ikke myndighetsutøvelse eller tilskudd."
+    },
+    "95fcf9581836f792": {
+      "id": "95fcf9581836f792",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": "43",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Driftskonsesjon etter mineralloven gis av Direktoratet for mineralforvaltning etter søknad."
+    },
+    "9663da47b1f4ae70": {
+      "id": "9663da47b1f4ae70",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt oppgave til SSB for statistikk etter statistikkloven."
+    },
+    "974a693198c77240": {
+      "id": "974a693198c77240",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Veileder for oppstartsbedrifter."
+    },
+    "978f23239031183f": {
+      "id": "978f23239031183f",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "rettferdsvederlagsordningen",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om rettferdsvederlag er en støtteordning forvaltet av Statens sivilrettsforvaltning."
+    },
+    "97a580988b86c282": {
+      "id": "97a580988b86c282",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "NOKUT",
+      "hjemler": [
+        {
+          "lov": "universitets- og høyskoleloven",
+          "lovdata_id": "LOV-2005-04-01-15",
+          "paragraf": "4-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om akkreditering av studietilbud etter universitets- og høyskoleloven."
+    },
+    "97a94e59bff4fd13": {
+      "id": "97a94e59bff4fd13",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "psykisk helsevernloven",
+          "lovdata_id": "LOV-1999-07-02-62",
+          "paragraf": "4-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Klage på vedtak om behandling uten eget samtykke etter psykisk helsevernloven §4-4."
+    },
+    "981734f0997a7c77": {
+      "id": "981734f0997a7c77",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "tolloven",
+          "lovdata_id": "LOV-2007-12-21-119",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilbakebetaling av tollavgift og mva etter tolloven."
+    },
+    "982134acd2251f54": {
+      "id": "982134acd2251f54",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering av opplysninger til SSB på lovpålagt grunnlag."
+    },
+    "98367b73e3cdcb16": {
+      "id": "98367b73e3cdcb16",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "21",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "SSB-skjema for oppgavepliktig statistikk om overnattingsvirksomhet på campingplass."
+    },
+    "98a5e61fad1fdf81": {
+      "id": "98a5e61fad1fdf81",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Permisjon for elev er en avgjørelse skolen/kommunen tar etter opplæringslova; appen eies av Digitale Helgeland på vegne av kommunen."
+    },
+    "98efdea8347368fc": {
+      "id": "98efdea8347368fc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "lov om merking av forbruksvarer",
+          "lovdata_id": "LOV-1976-05-28-01",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av ansvarsmerke for finhetsstemplede edelmetallvarer; reglene finnes i merke- og edelmetallforskriftene."
+    },
+    "990ed6405d225628": {
+      "id": "990ed6405d225628",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "21",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om uhell med farlig stoff til DSB etter brann- og eksplosjonsvernloven."
+    },
+    "9a7d3b4c38ed359d": {
+      "id": "9a7d3b4c38ed359d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forsikringsgarantiloven",
+          "lovdata_id": "LOV-1990-06-15-20",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig rapportering til garantiordningen etter forsikringsgarantiloven."
+    },
+    "9b56f94e3a7f6d8b": {
+      "id": "9b56f94e3a7f6d8b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "verdipapirhandelloven",
+          "lovdata_id": "LOV-2007-06-29-75",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om transaksjoner av primærinnsidere er rapporteringsplikt etter verdipapirhandelloven."
+    },
+    "9be92b809eea47c9": {
+      "id": "9be92b809eea47c9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nordre Follo kommune",
+      "hjemler": [
+        {
+          "lov": "naturmangfoldloven",
+          "lovdata_id": "LOV-2008-06-19-100",
+          "paragraf": "28",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om fremmede arter er knyttet til kommunens oppgaver etter naturmangfoldloven."
+    },
+    "9ced399c9e48a012": {
+      "id": "9ced399c9e48a012",
+      "art": "tilskudd",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "rettshjelpsloven",
+          "lovdata_id": "LOV-2013-08-30-79",
+          "paragraf": "1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om støtte til rettshjelp forvaltes av statsforvalteren etter rettshjelpsloven."
+    },
+    "9d6a74593b5e973c": {
+      "id": "9d6a74593b5e973c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helse Møre og Romsdal",
+      "hjemler": [
+        {
+          "lov": "pasientjournalloven",
+          "lovdata_id": "LOV-2014-06-20-42",
+          "paragraf": "16",
+          "ledd": null
+        },
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "5-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av utlevering av journaldeler er en innsynsforespørsel etter pasientjournalloven og pasient- og brukerrettighetsloven."
+    },
+    "9e3a46204c35f05b": {
+      "id": "9e3a46204c35f05b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Tingretter",
+      "hjemler": [
+        {
+          "lov": "konkursloven",
+          "lovdata_id": "LOV-1984-06-08-58",
+          "paragraf": "60",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Konkursbegjæring fra privat rekvirent er en begjæring til tingretten etter konkursloven."
+    },
+    "9e821f384636351d": {
+      "id": "9e821f384636351d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bekymringsmelding til Luftfartstilsynet inngår i tilsynet med luftfartssikkerhet; nærmere hjemmel i luftfartsloven er usikker."
+    },
+    "9e9faba3959b1c89": {
+      "id": "9e9faba3959b1c89",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "motorferdselloven",
+          "lovdata_id": "LOV-1977-06-10-82",
+          "paragraf": "3",
+          "ledd": null
+        },
+        {
+          "lov": "motorferdselloven",
+          "lovdata_id": "LOV-1977-06-10-82",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Motorferdsel i utmark er forbudt med unntak, og dispensasjon gis av kommunen etter motorferdselloven; appen eies av Digitale Helgeland på vegne av kommunen."
+    },
+    "9ef2ccfa2637f630": {
+      "id": "9ef2ccfa2637f630",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "10-5",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Tillatelse til gjennomsnittsberegning av alminnelig arbeidstid gis av Arbeidstilsynet etter arbeidsmiljøloven § 10-5."
+    },
+    "9f0c8a76c77e38fe": {
+      "id": "9f0c8a76c77e38fe",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om operasjon med luftfartøy uten fører om bord er en tillatelsessøknad til Luftfartstilsynet etter luftfartsloven."
+    },
+    "9f7279f25c8f8db2": {
+      "id": "9f7279f25c8f8db2",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Kontaktinformasjon for nye LIS-leger er et internt registreringsskjema for kommunen."
+    }
+  }
+}

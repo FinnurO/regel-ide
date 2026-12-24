@@ -1,0 +1,357 @@
+{
+  "svar": {
+    "d00b635ad7a01287": {
+      "id": "d00b635ad7a01287",
+      "hjemmel": "ja",
+      "valgt": [
+        "§9",
+        "§11"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder hvem som sørger for gravferden og begjæring om gravlegging etter §§ 9 og 11, men teksten legger ikke denne kompetansen til statsforvalteren."
+    },
+    "d05c3f6d688a03da": {
+      "id": "d05c3f6d688a03da",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§7-3 pålegger årlig rapportering om driften til Direktoratet for mineralforvaltning."
+    },
+    "d09707a859584c53": {
+      "id": "d09707a859584c53",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 3 er hjemmelen for godtgjøringsregler for fri rettshjelp, men skjemaet for salærkrav bygger på forskrift gitt i medhold av bestemmelsen."
+    },
+    "d0d4579ffcc23887": {
+      "id": "d0d4579ffcc23887",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 7-2 gir klagerett til statsforvalteren for pasient- og brukerrettigheter, men gjelder ikke faktura fra Helse Møre og Romsdal HF."
+    },
+    "d10a03edc7425597": {
+      "id": "d10a03edc7425597",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrundelse": "§ 8 hjemler Sivilforsvarets myndigheters pålegg om tjenesteplikt, som bekreftelsen gjelder, og slik myndighet kan delegeres til DSB."
+    },
+    "d19f3f679e5ee513": {
+      "id": "d19f3f679e5ee513",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13-8"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§13-8 pålegger finansforetak å rapportere til Finanstilsynet, men skjemaet er en tilleggsrapportering uten klart grunnlag i nevnte bestemmelse."
+    },
+    "d1fb1c05ba60ff28": {
+      "id": "d1fb1c05ba60ff28",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-13/ledd-3"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§25-4"
+      ],
+      "begrunnelse": "§ 11-13 gjelder PP-tjenestens sakkyndige vurderinger, mens plikten til å gi opplysninger til evaluering følger av forskriftshjemmelen i § 25-4 og er lagt til departementet."
+    },
+    "d216492cb3ce37bf": {
+      "id": "d216492cb3ce37bf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 gir Statistisk sentralbyrå hjemmel til å pålegge opplysningsplikt, som er grunnlaget for rapporteringsskjemaet."
+    },
+    "d295ddb133cfad3c": {
+      "id": "d295ddb133cfad3c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§79 gjelder melding fra retten eller føreren av Konkursregisteret om at konkurs er åpnet, ikke en plikt for skyldneren eller en annen til å sende melding til Konkursregisteret."
+    },
+    "d30ae6c485967f75": {
+      "id": "d30ae6c485967f75",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§5/ledd-1 gir Kongen forskriftshjemmel for meldeplikt til tilsynsmyndigheten, men selve registrerings- og godkjenningsplikten følger av forskrift."
+    },
+    "d434749013026ca7": {
+      "id": "d434749013026ca7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§4-1 pålegger registreringspliktige foretak å melde seg til Foretaksregisteret, som føres av registerføreren, og registerføreren utøves av Brønnøysundregistrene."
+    },
+    "d46d5d04e3e968f2": {
+      "id": "d46d5d04e3e968f2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§48/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 48 første ledd lister opp autorisasjonsgruppene, men sier ikke noe om innmeldingsplikten eller hvem som mottar innmeldingen."
+    },
+    "d5e56aa1f50e6a93": {
+      "id": "d5e56aa1f50e6a93",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§11"
+      ],
+      "begrunnelse": "§ 20 gjelder bare tvangsmulkt; grunnlaget for opplysnings- eller meldeplikten ligger i §§ 10–11."
+    },
+    "d718a6074f7df564": {
+      "id": "d718a6074f7df564",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 gir Statistisk sentralbyrå hjemmel til å pålegge opplysningsplikt, som er grunnlaget for rapporteringsskjemaet."
+    },
+    "d72dbf25541086c3": {
+      "id": "d72dbf25541086c3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§9c"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget omtaler økonomisk støtte under tjeneste; §9c om engangserstatning er nærmest, men gjelder skade og sykdom."
+    },
+    "d8ab3f5205256263": {
+      "id": "d8ab3f5205256263",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-3/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 2-3 første ledd fastsetter at åpnede områder som hovedregel lyses ut og tildeles gjennom konkurranse, og departementet er tildelingsmyndighet."
+    },
+    "d9514cf96de5ffe9": {
+      "id": "d9514cf96de5ffe9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§7-6"
+      ],
+      "begrunnelse": "§ 7-6 gjelder melding om alvorlige hendelser, ikke melding om vedtak etter kapittel 4A, så se om andre paragrafer i oversikten."
+    },
+    "d99d84fa363ca96f": {
+      "id": "d99d84fa363ca96f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§10-1"
+      ],
+      "begrunnelse": "§ 10-1 gjelder tilsyn og kontroll, men gir ikke grunnlag for klage på nettselskap eller kraftleverandør."
+    },
+    "da35117cc04c7d08": {
+      "id": "da35117cc04c7d08",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§1-14",
+        "§1-15",
+        "§7-1"
+      ],
+      "begrunnelse": "§ 6-5 gjelder myndigheters opplysningsplikt til bevillingsmyndigheten, ikke bevillingshaverens årlige omsetningsoppgave; grunnlaget kan ligge i §§ 1-14, 1-15 eller 7-1."
+    },
+    "da572a4b354d8ba4": {
+      "id": "da572a4b354d8ba4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2-4a",
+        "§2-6",
+        "§2-7"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder søknad om refusjon av helseutgifter; §5-2 gjelder retting og sletting av journal."
+    },
+    "da777dd1ae14437a": {
+      "id": "da777dd1ae14437a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§24/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§26"
+      ],
+      "begrunnelse": "§24 gjelder rapporteringspliktiges løpende oppfølging av kundeforhold, ikke selve varslings-/rapporteringsplikten, som ligger i §26, og ansvaret er lagt til rapporteringspliktige, ikke til utgiveren."
+    },
+    "daeafb9084c4fcb6": {
+      "id": "daeafb9084c4fcb6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-1",
+        "§3-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§1-2"
+      ],
+      "begrunnelse": "§ 3-1 og § 3-2 legger ansvaret for å tilby nødvendige helse- og omsorgstjenester til kommunen, men søknadsadgangen følger av pasient- og brukerrettighetsloven, jf. § 1-2."
+    },
+    "dbdfdb336e5afcc8": {
+      "id": "dbdfdb336e5afcc8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§16-1",
+        "§9-1"
+      ],
+      "begrunnelse": "§ 16-1 og § 9-1 er forskriftsfullmakter og gir ikke selv grunnlaget for deklarasjonen, men kan være grunnlaget via forskrift."
+    },
+    "dbe8f0d533500381": {
+      "id": "dbe8f0d533500381",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg fra SSB om å gi opplysninger til offisiell statistikk, jf. § 10 første ledd, og plikten legges til SSB."
+    },
+    "dcbdb1e6fb32f886": {
+      "id": "dcbdb1e6fb32f886",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§25/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§11",
+        "§35",
+        "§29a"
+      ],
+      "begrunnelse": "§ 25 første ledd gjelder tildeling av løyve og løyvekrav, mens garantiordningen er en forskriftsfastsatt del av løyvevilkårene som løyvestyresmakten (delegert) forvalter, ikke selve grunnlaget for garantiskjemaet."
+    },
+    "dcc412d4086d1ff3": {
+      "id": "dcc412d4086d1ff3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§62"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§48a",
+        "§51",
+        "§53"
+      ],
+      "begrunnelse": "§62 gjelder ny autorisasjon/lisens/spesialistgodkjenning etter tap, ikke vurdering av etterutdanningsprogram for allmennmedisin, og kompetansen ligger uansett hos Statens helsetilsyn."
+    },
+    "ddb980199e8e93be": {
+      "id": "ddb980199e8e93be",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§5",
+        "§30"
+      ],
+      "begrunnelse": "De viste bestemmelsene gjelder fravikelighet og ikke bevillingsgrunnlaget; §5 om vilkår for inkassobevilling og §30 om tilsynsmyndighet kan være relevante."
+    },
+    "ddd4fe5365d50994": {
+      "id": "ddd4fe5365d50994",
+      "hjemmel": "ja",
+      "valgt": [
+        "§60/ledd-1",
+        "§66"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§60/ledd-1 gir grunnlaget for konkursbegjæring og §66 regulerer at begjæringen fremsettes skriftlig for tingretten, som er den foreslåtte ansvarlige."
+    },
+    "de34a0fa3c3c91e1": {
+      "id": "de34a0fa3c3c91e1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§51/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§48/ledd-1 og §51/ledd-1 legger forvaltningen av finansielle eiendeler og opprettelse av individuelle bankkonti til statsforvalteren."
+    },
+    "de6047a3049cb57e": {
+      "id": "de6047a3049cb57e",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§39"
+      ],
+      "begrunnelse": "§38 og §39 regulerer fjerning og varsling ved fjerning, men sier ikke noe om klageadgang eller klagefrist for parkeringsgebyr eller kontrollsanksjoner."
+    },
+    "df4f2eda0c311a6c": {
+      "id": "df4f2eda0c311a6c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-4"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§7-29"
+      ],
+      "begrunnelse": "§5-4 gir luftfartsmyndigheten kompetanse til å utstede sertifikat, som er beslektet med sertifisering av sikkerhetspersonell, men bestemmelsen om sertifisering av personell utenfor luftfartøy (jf. sikkerhetsforskriften § 7) ligger i §7-29 og dekker ikke skjemaet direkte."
+    },
+    "df87e4043aee5447": {
+      "id": "df87e4043aee5447",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§7",
+        "§27",
+        "§29"
+      ],
+      "begrunnelse": "§ 6 krever kompetanse for den som transporterer dyr, men kompetansebevisordningen er ikke hjemlet der; Mattilsynets myndighet følger av § 30."
+    }
+  }
+}

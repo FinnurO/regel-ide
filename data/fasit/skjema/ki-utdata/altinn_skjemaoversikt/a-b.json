@@ -1,0 +1,609 @@
+{
+  "svar": {
+    "b00744a892315a30": {
+      "id": "b00744a892315a30",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som tannpleier etter helsepersonelloven."
+    },
+    "b11476e7a787becf": {
+      "id": "b11476e7a787becf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning av leder for beredskapsavdeling etter brann- og eksplosjonsvernloven § 41."
+    },
+    "b31f2352b9c31f5e": {
+      "id": "b31f2352b9c31f5e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "23",
+          "ledd": null
+        },
+        {
+          "lov": "forordning (EF) nr. 853/2004",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av slakteri etter matloven og EØS-regelverket om animalske produkter, behandles av Mattilsynet."
+    },
+    "b3bf30d13c46bb37": {
+      "id": "b3bf30d13c46bb37",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens jernbanetilsyn",
+      "hjemler": [
+        {
+          "lov": "jernbaneloven",
+          "lovdata_id": "LOV-2012-06-11-18",
+          "paragraf": "6",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse til drift av sporvei, T-bane m.v. utenfor nasjonalt nett etter jernbaneloven."
+    },
+    "b3d3b0755043aeba": {
+      "id": "b3d3b0755043aeba",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av utenlandsk yrkeskvalifikasjon som helsesekretær etter helsepersonelloven § 48 a."
+    },
+    "b3e171c7df72ba28": {
+      "id": "b3e171c7df72ba28",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "skogbruksloven",
+          "lovdata_id": "LOV-2005-05-27-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Skogfond og tømmeravvirkning er knyttet til skogbruksloven, men paragraf er usikker."
+    },
+    "b40af4bf57156b3e": {
+      "id": "b40af4bf57156b3e",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til nasjonale prosjekter under Klima- og miljøprogrammet; bygger på budsjettvedtak."
+    },
+    "b4959a5a7b663b2d": {
+      "id": "b4959a5a7b663b2d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig rapportering av betalingsformidlingsstatistikk til SSB er oppgaveplikt etter statistikkloven."
+    },
+    "b4c565d95d476f60": {
+      "id": "b4c565d95d476f60",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteloven",
+          "lovdata_id": "LOV-1999-03-26-14",
+          "paragraf": "10-13",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om refusjon av kildeskatt på aksjeutbytte etter skatteloven, behandles av Skatteetaten."
+    },
+    "b595d6f0fe68fa1c": {
+      "id": "b595d6f0fe68fa1c",
+      "art": "tilskudd",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad og rapportering på tilskudd til kommunalt rusarbeid, bygger på budsjettvedtak."
+    },
+    "b5f9af9fcf672d18": {
+      "id": "b5f9af9fcf672d18",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av brannkonstabel sendes DSB etter brann- og eksplosjonsvernloven."
+    },
+    "b6103643161dd144": {
+      "id": "b6103643161dd144",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Kystverket",
+      "hjemler": [
+        {
+          "lov": "havne- og farvannsloven",
+          "lovdata_id": "LOV-2019-06-21-63",
+          "paragraf": "14",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse til tiltak etter havne- og farvannsloven gis av Kystverket etter lovens regler om tillatelse til tiltak i sjø."
+    },
+    "b62a49331e1c4777": {
+      "id": "b62a49331e1c4777",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "11",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse til avfallsanlegg gis av statsforvalteren etter forurensningsloven."
+    },
+    "b6489275dbb2bf5a": {
+      "id": "b6489275dbb2bf5a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "veitrafikkloven",
+          "lovdata_id": "LOV-1965-06-18-4",
+          "paragraf": "26",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Tillatelse til internasjonal transport utenfor EØS gis av Statens vegvesen, men hjemmelen er usikker."
+    },
+    "b6995a88711dfa91": {
+      "id": "b6995a88711dfa91",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sokkeldirektoratet",
+      "hjemler": [
+        {
+          "lov": "petroleumsloven",
+          "lovdata_id": "LOV-1996-11-29-72",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Brukerbeskrivelse for PPRS fra foretak på sokkel, hjemmel i petroleumsloven er usikker."
+    },
+    "b6aa24323df2a1b9": {
+      "id": "b6aa24323df2a1b9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteloven",
+          "lovdata_id": "LOV-1999-03-26-14",
+          "paragraf": "10-13",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om kildeskatt på aksjeutbytte etter skatteloven."
+    },
+    "b826f957f28eb96f": {
+      "id": "b826f957f28eb96f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "vegtrafikkloven",
+          "lovdata_id": "LOV-1965-06-18-4",
+          "paragraf": "19",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om refusjon av vektårsavgift etter vegtrafikkloven, behandles av Skatteetaten."
+    },
+    "b877bb3a383f7b11": {
+      "id": "b877bb3a383f7b11",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om CEMT-tillatelse for transportører, behandlet av Statens vegvesen; usikker på forskriftshjemmel."
+    },
+    "b8f13d65bddf6cbb": {
+      "id": "b8f13d65bddf6cbb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens jernbanetilsyn",
+      "hjemler": [
+        {
+          "lov": "taubaneloven",
+          "lovdata_id": "LOV-2016-05-18-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Konsesjon for taubaner etter taubaneloven, paragraf usikker."
+    },
+    "b913db29c55d4556": {
+      "id": "b913db29c55d4556",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "landbrukskontrolloven",
+          "lovdata_id": "LOV-1996-06-21-53",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering fra eggpakkerier til Landbruksdirektoratet etter landbrukskontrolloven."
+    },
+    "b924626e9c89d1f8": {
+      "id": "b924626e9c89d1f8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "vegtrafikkloven",
+          "lovdata_id": "LOV-1965-06-18-4",
+          "paragraf": "19",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilbakebetaling av engangsavgift ved eksport behandles av Skatteetaten etter vegtrafikkloven."
+    },
+    "b9d9030cbe192365": {
+      "id": "b9d9030cbe192365",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om fri fra skolen til kommunen etter opplæringslova."
+    },
+    "ba5d5b6412c5b813": {
+      "id": "ba5d5b6412c5b813",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Samferdselsdepartementet",
+      "hjemler": [
+        {
+          "lov": "ekomloven",
+          "lovdata_id": "LOV-2003-07-04-83",
+          "paragraf": "22",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Konsesjon til offentlige mobilnett gis etter ekomloven, og Samferdselsdepartementet er klage- og konsesjonsmyndighet for slike saker."
+    },
+    "ba719837f4fb9b01": {
+      "id": "ba719837f4fb9b01",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skattebetalingsloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage/søknad om endring av avregning i ytelse er saksbehandling etter skattebetalingsloven."
+    },
+    "bb287edf3a446838": {
+      "id": "bb287edf3a446838",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "straffeprosessloven",
+          "lovdata_id": "LOV-1981-05-22-25",
+          "paragraf": "130",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Retten kan gi tillatelse til opptak under hovedforhandling etter straffeprosessloven."
+    },
+    "bb2950412634c4e1": {
+      "id": "bb2950412634c4e1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sysselmannen på Svalbard",
+      "hjemler": [
+        {
+          "lov": "svalbardloven",
+          "lovdata_id": "LOV-1925-07-17-11",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering fra skip i Svalbardfarvann, hjemmel usikker."
+    },
+    "bb58e82adcde3947": {
+      "id": "bb58e82adcde3947",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [
+        {
+          "lov": "klimakvoteloven",
+          "lovdata_id": "LOV-2004-12-17-99",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Overføring av kvoter for kvotepliktige virksomheter krever godkjenning fra Miljødirektoratet etter klimakvoteloven."
+    },
+    "bba879dc0a1d37a1": {
+      "id": "bba879dc0a1d37a1",
+      "art": "informasjon",
+      "ansvarlig": "Patentstyret",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Meldingstjeneste for å lese meldinger, ikke et søknadsskjema og uten selvstendig hjemmel."
+    },
+    "bbc7a3b57655a0f6": {
+      "id": "bbc7a3b57655a0f6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "regnskapsloven",
+          "lovdata_id": "LOV-1998-07-17-56",
+          "paragraf": "3-9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av ESG-rapportering til Finanstilsynet etter regnskapsloven, men skjemaet er utgått."
+    },
+    "bc03c24c5e9ba270": {
+      "id": "bc03c24c5e9ba270",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "landbruks- og matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om tollnedsettelser og tollkvoter for landbruksvarer behandles av Landbruksdirektoratet etter landbruks- og matloven."
+    },
+    "bd509d72f1d9198a": {
+      "id": "bd509d72f1d9198a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "8-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Endringsmelding for skattemelding etter skatteforvaltningsloven."
+    },
+    "bd5147b35b7f7294": {
+      "id": "bd5147b35b7f7294",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10",
+          "paragraf": "28",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som teknisk sprengningskyndig behandles av DSB etter forvaltningsloven."
+    },
+    "bd80c7475f9a9b02": {
+      "id": "bd80c7475f9a9b02",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "yrkestransportlova",
+          "lovdata_id": "LOV-2002-06-21-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Løyve for persontransport tildeles av fylkeskommunen etter yrkestransportlova."
+    },
+    "bdb0ed85c131fd30": {
+      "id": "bdb0ed85c131fd30",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mesterbrevnemnda",
+      "hjemler": [
+        {
+          "lov": "mesterbrevloven",
+          "lovdata_id": "LOV-1986-05-23-26",
+          "paragraf": "2",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om mesterbrev etter mesterbrevloven."
+    },
+    "bdbcab8e9818ee32": {
+      "id": "bdbcab8e9818ee32",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsforskriften",
+          "lovdata_id": "FOR-2016-11-23-1360",
+          "paragraf": "8-2-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skattemelding for forhåndsfastsetting for utenlandsk arbeidstaker er hjemlet i skatteforvaltningsforskriften § 8-2-4, jf. skatteloven § 2-3."
+    },
+    "bdc4037bd9cd9f0f": {
+      "id": "bdc4037bd9cd9f0f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "domstolloven",
+          "lovdata_id": "LOV-1915-08-13-5",
+          "paragraf": "218",
+          "ledd": 1
+        },
+        {
+          "lov": "advokatloven",
+          "lovdata_id": "LOV-2022-05-12-28",
+          "paragraf": "4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Høyesterett gir tillatelse til å møte som advokat ved Høyesterett etter domstolloven."
+    },
+    "be157bbd71a8266d": {
+      "id": "be157bbd71a8266d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-06-10-60",
+          "paragraf": "3-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse til å etablere bank gis av Finanstilsynet etter finansforetaksloven."
+    },
+    "bedaaef5868d06cc": {
+      "id": "bedaaef5868d06cc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som helsepersonell etter helsepersonelloven § 48."
+    },
+    "bf166e8886b1df8f": {
+      "id": "bf166e8886b1df8f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "alkoholloven",
+          "lovdata_id": "LOV-1989-06-02-27",
+          "paragraf": "5-2",
+          "ledd": null
+        },
+        {
+          "lov": "alkoholforskriften",
+          "lovdata_id": "FOR-2005-06-08-538",
+          "paragraf": "6-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om skjenkebevilling på skip er enkeltvedtak etter alkoholloven § 5-2 og alkoholforskriften."
+    },
+    "bfb9701e7422ff99": {
+      "id": "bfb9701e7422ff99",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "forsikringsvirksomhetsloven",
+          "lovdata_id": "LOV-2015-06-10-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av solvensmarginkrav for skadeforsikringsselskaper til Finanstilsynet."
+    },
+    "bfcfbf9ee7f2120c": {
+      "id": "bfcfbf9ee7f2120c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Garantikassen for fiskere",
+      "hjemler": [
+        {
+          "lov": "folketrygdloven",
+          "lovdata_id": "LOV-1997-02-28-19",
+          "paragraf": "4-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om arbeidsledighetstrygd for fiskere, et krav om ytelse behandlet av Garantikassen for fiskere."
+    }
+  }
+}

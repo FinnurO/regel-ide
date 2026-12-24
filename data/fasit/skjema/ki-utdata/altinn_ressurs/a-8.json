@@ -1,0 +1,396 @@
+{
+  "svar": {
+    "80e1e74460f3e912": {
+      "id": "80e1e74460f3e912",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "barnehageloven",
+          "lovdata_id": "LOV-2005-06-17-64",
+          "paragraf": "19",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om redusert foreldrebetaling i barnehage og SFO behandles av kommunen."
+    },
+    "81242a0375348c09": {
+      "id": "81242a0375348c09",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om næringsbidrag er en støtteordning under sivilforsvarstjeneste."
+    },
+    "81c5a119b808b863": {
+      "id": "81c5a119b808b863",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "byggherreforskriften",
+          "lovdata_id": "FOR-2009-08-03-1028",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Forhåndsmelding til Arbeidstilsynet er uttrykkelig pålagt i byggherreforskriften § 10."
+    },
+    "81d614156720a4b9": {
+      "id": "81d614156720a4b9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt oppgave til SSB for statistikk etter statistikkloven."
+    },
+    "8308a59ddd7fc143": {
+      "id": "8308a59ddd7fc143",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "helseberedskapsloven",
+          "lovdata_id": "LOV-2000-06-23-56",
+          "paragraf": "2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av obligatoriske kurs er en rapporteringsplikt for virksomheter, men den mest presise hjemmelen er usikker."
+    },
+    "83330d59dcc734c4": {
+      "id": "83330d59dcc734c4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finanstilsynsloven",
+          "lovdata_id": "LOV-2024-06-21-41",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Åpent vedleggsskjema for innsending av informasjon til Finanstilsynet."
+    },
+    "83e25a40a91d5018": {
+      "id": "83e25a40a91d5018",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-1996-06-07-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om å ta ansvar for en gravferd er knyttet til plikten til å sørge for gravferd etter gravplassloven."
+    },
+    "843acfed55cc49e1": {
+      "id": "843acfed55cc49e1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-2017-05-19-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Statistikkgrunnlag for gravplassforvaltningen, sannsynligvis meldeplikt etter gravplassloven."
+    },
+    "84d3e03ccc52ebf0": {
+      "id": "84d3e03ccc52ebf0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "11-14",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Granskerrapport for OMF-foretak med direkte henvisning til finansforetaksloven § 11-14."
+    },
+    "85524efc0b95af21": {
+      "id": "85524efc0b95af21",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "23",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering eller godkjenning av drikkevareproduksjon etter matloven."
+    },
+    "8687e7b06a479bef": {
+      "id": "8687e7b06a479bef",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering av opplysninger til SSB på lovpålagt grunnlag."
+    },
+    "884b325cd2d4d642": {
+      "id": "884b325cd2d4d642",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nasjonal sikkerhetsmyndighet",
+      "hjemler": [
+        {
+          "lov": "sikkerhetsloven",
+          "lovdata_id": "LOV-2018-06-01-24",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klareringsportalen brukes til sikkerhetsklarering og autorisasjon etter sikkerhetsloven."
+    },
+    "8874d7d840e7501a": {
+      "id": "8874d7d840e7501a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "advokatloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Deponering av klient- og bomidler hos Norges Bank følger advokat- og eiendomsmeglingsregelverket, men presis hjemmel er usikker."
+    },
+    "8973cca52766cccd": {
+      "id": "8973cca52766cccd",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Veileder, ikke skjema."
+    },
+    "89a687e5e4ebe307": {
+      "id": "89a687e5e4ebe307",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "valgloven",
+          "lovdata_id": "LOV-2002-06-28-57",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering av valgansvarlige er en plikt i valggjennomføringen, men den konkrete bestemmelsen er usikker."
+    },
+    "89e9b4516b42dcf8": {
+      "id": "89e9b4516b42dcf8",
+      "art": "informasjon",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Innlogget oppstartsveileder for enkeltpersonforetak er en informasjonsside."
+    },
+    "8a1e22ca575c7c9d": {
+      "id": "8a1e22ca575c7c9d",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bekreftelse av tapt arbeidsinntekt er grunnlag for erstatning under tjeneste."
+    },
+    "8a24dcc290b3a201": {
+      "id": "8a24dcc290b3a201",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "akvakulturdriftsforskriften",
+          "lovdata_id": "FOR-2008-06-17-822",
+          "paragraf": "40",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Krav om driftsplan følger direkte av akvakulturdriftsforskriften § 40."
+    },
+    "8a43c29c57772f0e": {
+      "id": "8a43c29c57772f0e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "hvitvaskingsloven",
+          "lovdata_id": "LOV-2017-06-23-53",
+          "paragraf": "19",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsplikt for mistenkelige transaksjoner etter hvitvaskingsloven, behandles av Finanstilsynet."
+    },
+    "8abb7045e4d9340e": {
+      "id": "8abb7045e4d9340e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "23",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering og godkjenning av mottak og produksjon av vegetabiler etter matloven."
+    },
+    "8ad88a4d0307bf28": {
+      "id": "8ad88a4d0307bf28",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "sentralbankloven",
+          "lovdata_id": "LOV-2019-06-21-31",
+          "paragraf": "15",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Spørreskjema til Norges Bank om utlån til foretak, usikker på hjemmel."
+    },
+    "8be9963bc5508a78": {
+      "id": "8be9963bc5508a78",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ekomloven",
+          "lovdata_id": "LOV-2003-07-04-83",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om endring av bruksrett til fem-sifret nummer behandles av Nasjonal kommunikasjonsmyndighet etter nummerforvaltningsregelverket."
+    },
+    "8c21a2bd6f0bc4fc": {
+      "id": "8c21a2bd6f0bc4fc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "personvernforordningen",
+          "lovdata_id": "FOR-2018-07-20-1149",
+          "paragraf": "37",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av personvernombud hos Datatilsynet bygger på forordningens regler om databehandlerens kontaktpunkt for tilsynsmyndigheten."
+    },
+    "8c59acc7978e133d": {
+      "id": "8c59acc7978e133d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon eller lisens som helsepersonell etter helsepersonelloven § 48."
+    },
+    "8ee04ff4299051bb": {
+      "id": "8ee04ff4299051bb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "4-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Endringsmelding om asbestsanering er meldeplikt etter arbeidsmiljøloven og asbestforskriften, behandles av Arbeidstilsynet."
+    },
+    "8f133c68cb1efa2f": {
+      "id": "8f133c68cb1efa2f",
+      "art": "tilskudd",
+      "ansvarlig": "Forsvaret",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om stipend til førstegangstjeneste bygger på Forsvarets ordning, ikke lov eller forskrift."
+    },
+    "8f38b099bc107ab6": {
+      "id": "8f38b099bc107ab6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helse Møre og Romsdal HF",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "2-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på fakturagrunnlag for utskrivningsklare pasienter gjelder betalingsplikt etter pasient- og brukerrettighetsloven."
+    },
+    "8f5acad4ccc1ce05": {
+      "id": "8f5acad4ccc1ce05",
+      "art": "intern",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Administrasjonsapp for gravplassforvaltningen, internt verktøy uten hjemmel i lov."
+    }
+  }
+}

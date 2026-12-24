@@ -1,0 +1,546 @@
+{
+  "svar": {
+    "001ee7b148c69934": {
+      "id": "001ee7b148c69934",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Utgått rapporteringsskjema (KRT-1405) til Finanstilsynet; usikker på gjeldende hjemmel."
+    },
+    "00c25ee000d6cd0a": {
+      "id": "00c25ee000d6cd0a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nasjonal kommunikasjonsmyndighet (Nkom)",
+      "hjemler": [
+        {
+          "lov": "ekomloven",
+          "lovdata_id": "LOV-2022-12-16-105",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Autorisasjon av kvalifisert person for ekomnettautorisasjon er en tillatelse gitt av Nkom etter ekomloven."
+    },
+    "00ce8052df42093a": {
+      "id": "00ce8052df42093a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Folkehelseinstituttet",
+      "hjemler": [
+        {
+          "lov": "reseptregisterloven",
+          "lovdata_id": "LOV-2005-06-17-49",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Apotek plikter å rapportere reseptbasert salg til Reseptregisteret etter reseptregisterloven."
+    },
+    "01147c563603d319": {
+      "id": "01147c563603d319",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "drikkevannsforskriften",
+          "lovdata_id": "FOR-2016-12-22-1868",
+          "paragraf": "18",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Plangodkjenning av vannforsyningssystem skjer etter drikkevannsforskriften § 18 og behandles av Mattilsynet."
+    },
+    "020aa57c55c535b6": {
+      "id": "020aa57c55c535b6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Utgått rapporteringsskjema (KRT-1402) til Finanstilsynet; usikker på gjeldende hjemmel."
+    },
+    "029a96901190f023": {
+      "id": "029a96901190f023",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeids- og velferdsetaten (Nav)",
+      "hjemler": [
+        {
+          "lov": "bidragsinnkrevingsloven",
+          "lovdata_id": "LOV-1989-06-09-38",
+          "paragraf": "3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av trekk i ytelser til NAV etter bidragsinnkrevingsloven."
+    },
+    "02e080bd3e667b61": {
+      "id": "02e080bd3e667b61",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skipssikkerhetsloven",
+          "lovdata_id": "LOV-2007-02-16-9",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Meldingsplikt til Kystverket før anløp og avgang etter sjøsikkerhetsregelverket."
+    },
+    "02e3eefcb09f306c": {
+      "id": "02e3eefcb09f306c",
+      "art": "informasjon",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Tjenesteside for MVA-konto, ikke et søknadsskjema."
+    },
+    "02ea1f2886244412": {
+      "id": "02ea1f2886244412",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "23",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning eller registrering av næringsmiddelvirksomhet etter matloven, behandlet av Mattilsynet."
+    },
+    "044f8f1a75af02f1": {
+      "id": "044f8f1a75af02f1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som lege etter helsepersonelloven § 48 a."
+    },
+    "04a8ab2a832cfe39": {
+      "id": "04a8ab2a832cfe39",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "dyrevelferdsloven",
+          "lovdata_id": "LOV-2009-06-19-97",
+          "paragraf": "9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Melding om flytting av bikuber til vandreplass for birøktere."
+    },
+    "05076f8b812bba58": {
+      "id": "05076f8b812bba58",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Periodisk rapportering til SSB med hjemmel i statistikkloven."
+    },
+    "0605906b64c12e9c": {
+      "id": "0605906b64c12e9c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "CRR-forskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsplikt for verdipapirforetak etter kapitalkravsregelverket (CRR) til Finanstilsynet, skjema er utgått."
+    },
+    "065cc07af8330854": {
+      "id": "065cc07af8330854",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "vegloven",
+          "lovdata_id": "LOV-1963-06-21-23",
+          "paragraf": "46",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tilgangs-/oppfølgingsskjema knyttet til kontroll av arbeidsvarsling etter vegloven."
+    },
+    "06bf9b49fd34042c": {
+      "id": "06bf9b49fd34042c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "tjenesteloven",
+          "lovdata_id": "LOV-2009-06-19-103",
+          "paragraf": "11",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som skadedyrbekjemper behandles av Helsedirektoratet etter tjenesteloven § 11."
+    },
+    "06d59e065336b088": {
+      "id": "06d59e065336b088",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon/godkjenning av utenlandsk optikerutdanning etter helsepersonelloven § 48 a."
+    },
+    "0703104fcc256728": {
+      "id": "0703104fcc256728",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "fiskesalslagslova",
+          "lovdata_id": "LOV-2013-06-21-75",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Godkjenning av fiskesalgslag etter fiskesalslagslova, behandles av Nærings- og fiskeridepartementet."
+    },
+    "0716cb3d6c59f4e4": {
+      "id": "0716cb3d6c59f4e4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "genteknologiloven",
+          "lovdata_id": "LOV-1993-04-02-38",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om innesluttet bruk av genmodifiserte organismer etter genteknologiloven, men paragrafen er usikker."
+    },
+    "074dc8c7699aedab": {
+      "id": "074dc8c7699aedab",
+      "art": "informasjon",
+      "ansvarlig": "Tolletaten",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Digitoll Portal er en løsning for innsyn og autorisasjon, ikke et søknads- eller meldingsskjema."
+    },
+    "08b4e4fb0e3ea854": {
+      "id": "08b4e4fb0e3ea854",
+      "art": "tilskudd",
+      "ansvarlig": "Arbeids- og velferdsetaten (Nav)",
+      "hjemler": [
+        {
+          "lov": "arbeidsmarkedsloven",
+          "lovdata_id": "LOV-2004-12-10-76",
+          "paragraf": "17",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Refusjonskrav for tilrettelegger i arbeid med bistand er en tilskuddsordning forankret i arbeidsmarkedsloven."
+    },
+    "08e07df0e43dad8f": {
+      "id": "08e07df0e43dad8f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "suppleringsskatteloven",
+          "lovdata_id": "LOV-2023-12-20-90",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering og tjenester knyttet til suppleringsskatt til Skatteetaten."
+    },
+    "0915384ad1658330": {
+      "id": "0915384ad1658330",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "parkeringsforskriften",
+          "lovdata_id": "FOR-2016-03-18-260",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Forhåndsmelding for parkeringskontrollør regulert i parkeringsforskriften § 10, behandles av Statens vegvesen."
+    },
+    "09593a85a5deac35": {
+      "id": "09593a85a5deac35",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "parkeringsforskriften",
+          "lovdata_id": "FOR-2016-03-18-260",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt bruk av Parkeringsregisteret for parkeringstilbydere etter parkeringsforskriften, men eksakt paragraf er usikker."
+    },
+    "0b7feff1d7a396ff": {
+      "id": "0b7feff1d7a396ff",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "barnevernsloven",
+          "lovdata_id": "LOV-2021-06-18-97",
+          "paragraf": "15-6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad eller klage om motregning i bidrag som Skatteetaten innkrever etter barnevernsloven."
+    },
+    "0c45bee22fc6f32a": {
+      "id": "0c45bee22fc6f32a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Politi- og lensmannsdistrikter",
+      "hjemler": [
+        {
+          "lov": "våpenloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om leveranse til annen våpenforhandler er en plikt etter våpenloven, men paragrafen er usikker."
+    },
+    "0c6bf9384c21385a": {
+      "id": "0c6bf9384c21385a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som reseptarfarmasøyt er hjemlet i helsepersonelloven § 48 a."
+    },
+    "0d1f00351c2f3d5d": {
+      "id": "0d1f00351c2f3d5d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [
+        {
+          "lov": "viltforskriften",
+          "lovdata_id": "FOR-2020-04-01-65",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Autorisasjon av taxidermister/preparanter etter viltforskriften."
+    },
+    "0da2c7f3dc6daa02": {
+      "id": "0da2c7f3dc6daa02",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "yrkestransportloven",
+          "lovdata_id": "LOV-2002-06-21-45",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Løyve til persontransport i rute gis av fylkeskommunen etter yrkestransportloven."
+    },
+    "0dda5a7259848b0d": {
+      "id": "0dda5a7259848b0d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "forsikringsvirksomhetsloven",
+          "lovdata_id": "LOV-2015-06-10-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av solvensmarginkrav for kredittforsikringsselskaper til Finanstilsynet."
+    },
+    "0dedd7adc0b0e0a7": {
+      "id": "0dedd7adc0b0e0a7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som helsepersonell etter helsepersonelloven § 48 a, behandles av Helsedirektoratet."
+    },
+    "0e36a0eb97d39211": {
+      "id": "0e36a0eb97d39211",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "reinbeitehaveloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av reinmerke etter reindriftslovgivningen, behandles av Landbruksdirektoratet."
+    },
+    "0e6a1f32d5f8dd93": {
+      "id": "0e6a1f32d5f8dd93",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "5-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Arbeidsgivers innhenting av skattekort fra Skatteetaten bygger på skatteforvaltningsloven, men presis paragraf er ikke oppgitt."
+    },
+    "0e6b49636ce74c37": {
+      "id": "0e6b49636ce74c37",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nasjonal kommunikasjonsmyndighet (Nkom)",
+      "hjemler": [
+        {
+          "lov": "ekomloven",
+          "lovdata_id": "LOV-2003-07-04-83",
+          "paragraf": "2-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om prioritet i mobilnett behandles av Nkom etter ekomloven."
+    },
+    "0e78adf51be27646": {
+      "id": "0e78adf51be27646",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nasjonal kommunikasjonsmyndighet",
+      "hjemler": [
+        {
+          "lov": "ekomloven",
+          "lovdata_id": "LOV-2003-07-25-83",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av utstedere av kvalifiserte elektroniske sertifikater hører under ekomloven og Nkom."
+    },
+    "0e83b1bb2143fd45": {
+      "id": "0e83b1bb2143fd45",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "personopplysningsloven",
+          "lovdata_id": "LOV-2018-06-15-38",
+          "paragraf": "15",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Innsynsbegjæring fra registrerte etter personopplysningsloven, behandlet av Skatteetaten som behandlingsansvarlig."
+    },
+    "0f43863e64c18f26": {
+      "id": "0f43863e64c18f26",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tillatelse til å drive e-pengeforetak etter finansforetaksloven, behandles av Finanstilsynet."
+    },
+    "0f9164b2c6e0a871": {
+      "id": "0f9164b2c6e0a871",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "8-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skattemelding er en lovpålagt rapporteringsplikt til Skatteetaten etter skatteforvaltningsloven."
+    },
+    "0fda081ec7eba339": {
+      "id": "0fda081ec7eba339",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "CRR-forskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsplikt for verdipapirforetak etter kapitalkravsregelverket (CRR) til Finanstilsynet, skjema er utgått."
+    }
+  }
+}

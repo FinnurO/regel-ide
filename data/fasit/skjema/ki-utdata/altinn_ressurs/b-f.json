@@ -1,0 +1,251 @@
+{
+  "svar": {
+    "f051e1590e2d6e50": {
+      "id": "f051e1590e2d6e50",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§20/ledd-1 gir søkeren rett til å kreve separasjon, og statsforvalteren avgjør saken etter §27."
+    },
+    "f17c6f7e3f5d932e": {
+      "id": "f17c6f7e3f5d932e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Konkursloven § 77 gjelder rettens oppnevnelse av bostyrer og kreditorutvalg, og ingen bestemmelse i utdraget gir grunnlag for et skjema om faktisk ledelse og eiere."
+    },
+    "f1c388d6d52f6c4f": {
+      "id": "f1c388d6d52f6c4f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6-9"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§6-9 sier at overdragelse av driftskonsesjon krever godkjenning fra Direktoratet for mineralforvaltning."
+    },
+    "f303476f0c19d026": {
+      "id": "f303476f0c19d026",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§18-1",
+        "§18-6",
+        "§18-9"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gjelder søknad om arbeidsdykking med utenlandske kompetansebevis; Arbeidstilsynets tilsyns- og vedtakskompetanse kan ligge i § 18-1 eller § 18-6."
+    },
+    "f35072cf366f0117": {
+      "id": "f35072cf366f0117",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5-3 er en opplysningsplikt til Norges Bank, men gjelder foretak i finansiell sektor og er delegerbar forskriftshjemmel, ikke direkte grunnlag for husholdningsundersøkelsen."
+    },
+    "f4ec81109e29d5a6": {
+      "id": "f4ec81109e29d5a6",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§2",
+        "§5",
+        "§28"
+      ],
+      "begrunnelse": "Dyrehelseforskriften omfatter dyrehelse og veterinærer som aktører, men ikke autorisasjon av veterinærer."
+    },
+    "f54e35ea482dc0f6": {
+      "id": "f54e35ea482dc0f6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§128/ledd-1",
+        "§128/ledd-4"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Sluttutlodningen og utsendelsen til fordringshaverne pålegges bostyreren og retten, ikke Brønnøysundregistrene."
+    },
+    "f6491745cbb56b9a": {
+      "id": "f6491745cbb56b9a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§17",
+        "§21"
+      ],
+      "begrunnelse": "Den foreslåtte §21 er bare en forskriftshjemmel om EØS-statistikk; rapporteringsplikten for overnattingsvirksomhet ligger trolig i §10 om opplysningsplikt."
+    },
+    "f6fd703ffbed1b9c": {
+      "id": "f6fd703ffbed1b9c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§15/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 15 er en forskriftshjemmel til Kongen om dokumentasjonsplikt, ikke selv grunnlaget for skjemaet, og kompetansen kan delegeres til Mattilsynet."
+    },
+    "f754128d547e0ad0": {
+      "id": "f754128d547e0ad0",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§88a"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§118",
+        "§117",
+        "§119"
+      ],
+      "begrunnelse": "§ 88 a gir grunnlag for offentlige tjenester for digitalt skifte av dødsbo, men selve adgangen til privat skifte og skifteattesten følger av §§ 117–119 og 118."
+    },
+    "f82a00af26287362": {
+      "id": "f82a00af26287362",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger, og SSB er den foreslåtte ansvarlige."
+    },
+    "f8e63d5bb318dbce": {
+      "id": "f8e63d5bb318dbce",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-10/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 12-10/ledd-1 gjør rapporteringsforordningen med plikt til å rapportere hendelser til luftfartsmyndighetene gjeldende, og kompetansen ligger til en myndighet som etter delegering utøves av Luftfartstilsynet."
+    },
+    "f955c0d406f73f14": {
+      "id": "f955c0d406f73f14",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 krever at forhandlere, importører og produsenter av plantevernmidler registreres hos Mattilsynet, som er den foreslåtte ansvarlige."
+    },
+    "f9a0e6a8b0187ddf": {
+      "id": "f9a0e6a8b0187ddf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 8 gir søknad om patent til Patentstyret, og § 7 første ledd utpeker Patentstyret som patentmyndighet; utgiveren er trolig Patentstyret."
+    },
+    "fa2065f491942c6e": {
+      "id": "fa2065f491942c6e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-4",
+        "§3-5/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§3-1/ledd-4 stiller krav om egnethetsopplysninger i søknad til Finanstilsynet og §3-5/ledd-1 om kvalifikasjoner, og Finanstilsynet utøver kompetansen etter delegering."
+    },
+    "fa43956fe6dad4ad": {
+      "id": "fa43956fe6dad4ad",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§3-1 pålegger kommunen å sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester, som er grunnlaget for søknad om slike tjenester."
+    },
+    "fac3401b63f82fa7": {
+      "id": "fac3401b63f82fa7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§20/ledd-1 gir departementet forskriftshjemmel om søskenmoderasjon og foreldrebetaling, men refusjonsordningen og kommunens rolle følger av forskrift."
+    },
+    "facd59ad98b5b2de": {
+      "id": "facd59ad98b5b2de",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23-2/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen definerer tiltakshaver og meldeplikt ved skifte til kommunen, ikke samtykke til Direktoratet for byggkvalitet."
+    },
+    "fb5d3e8d1148f5a4": {
+      "id": "fb5d3e8d1148f5a4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 8-2 pålegger levering av skattemelding for formues- og inntektsskatt, og kompetansen ligger til skattemyndighetene som Skatteetaten utøver."
+    },
+    "fc2fe8cf71f34640": {
+      "id": "fc2fe8cf71f34640",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§6-4",
+        "§12-3a",
+        "§11-3"
+      ],
+      "begrunnelse": "Helse- og omsorgstjenesteloven inneholder ingen bestemmelse om Helfos skjema for rapportering og krav fra kommuner, helseforetak og andre virksomheter; nærmest ligger reglene om innsending av samarbeidsavtaler til Helsedirektoratet, melding om alvorlige hendelser og medfinansiering."
+    },
+    "fc640a1d0776032e": {
+      "id": "fc640a1d0776032e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§21/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§10",
+        "§17"
+      ],
+      "begrunnelse": "§ 21 er en forskriftshjemmel om EØS-statistikk, ikke selve grunnlaget for den maskinelle innrapporteringen fra campingplasser; plikten til å gi opplysninger følger av § 10 og SSBs oppgaver av § 17."
+    },
+    "fe0a4da3b14d313e": {
+      "id": "fe0a4da3b14d313e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Samme skjema: pasient- og brukerrettighetsloven § 5-1 første ledd gir retten til innsyn, mens plikten til å gi innsyn ikke er lagt til Helse Møre og Romsdal i utdraget."
+    },
+    "ff1f2911e0f79dc3": {
+      "id": "ff1f2911e0f79dc3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§9c",
+        "§28j",
+        "§27"
+      ],
+      "begrunnelse": "Søknad om næringsbidrag under sivilforsvarstjeneste har ikke direkte grunnlag; §9c om engangserstatning og §28j/§27 om erstatning er beslektet."
+    }
+  }
+}

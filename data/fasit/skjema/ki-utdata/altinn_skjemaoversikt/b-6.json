@@ -1,0 +1,351 @@
+{
+  "svar": {
+    "60cb88b67d6620bb": {
+      "id": "60cb88b67d6620bb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12/ledd-1",
+        "§14"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 12 gir krav til søknadens innhold og § 14 plikter søkeren å sende søknaden til departementet, som er foreslått ansvarlig."
+    },
+    "60f762f57b70bbad": {
+      "id": "60f762f57b70bbad",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 18 første ledd gir IMDi kompetanse til å gi bevilling som statsautorisert tolk etter søknad, som er grunnlaget for søknadsskjemaet."
+    },
+    "611c711925155beb": {
+      "id": "611c711925155beb",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§5",
+        "§15"
+      ],
+      "begrunnelse": "§ 11 gir forskriftshjemmel om sporbarhet, men selve registreringsdokumentet har ikke direkte grunnlag i utdraget; tilsynsmyndigheten er foreslått som Mattilsynet."
+    },
+    "6178953adad96c3b": {
+      "id": "6178953adad96c3b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-60",
+        "§10-2"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gir grunnlag for å bestille kontoutskrift eller saldoutskrift; nærmest ligger reglene om tilgodebeløp og utsatt forfall i oversikten."
+    },
+    "61bdb00c23465eca": {
+      "id": "61bdb00c23465eca",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§27"
+      ],
+      "begrunnelse": "§10 regulerer tillatelsesordninger for tjenestevirksomhet, men selve godkjenningsordningen for skadedyrbekjempere følger av annet regelverk og forskrift gitt med hjemmel i §27."
+    },
+    "62993a7006fc9cba": {
+      "id": "62993a7006fc9cba",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§13",
+        "§41",
+        "§48"
+      ],
+      "begrunnelse": "Skipssikkerhetsloven § 5 gjelder plikt til å sende inn opplysninger ved overføring av driftsansvar, ikke tillatelse for NIS-skip til å føre last mellom norske havner."
+    },
+    "62fe3ae0f074a4e5": {
+      "id": "62fe3ae0f074a4e5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-3"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§6-6"
+      ],
+      "begrunnelse": "§5-3 stiller krav om godkjent faglig leder, men selve søknads- og godkjenningshjemmelen for faglig leder ligger i den opphevede §6-14 (jf. overskriften), og Statens vegvesen er angitt som godkjenningsmyndighet."
+    },
+    "635a225ad578acf1": {
+      "id": "635a225ad578acf1",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Valutaregisterloven regulerer rapporteringsplikt for foretak som driver valutavirksomhet, ikke deklarering av kontanter ved grensepassering, som hører under tollregelverket."
+    },
+    "63a28976ceab99af": {
+      "id": "63a28976ceab99af",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-4",
+        "§11-8",
+        "§10-3"
+      ],
+      "begrunnelse": "Ingen av paragrafene om petroleumsvirksomhet gjelder rapportering av inntekter på hjemmemarkedet for raffinerier; nærmeste relevante bestemmelser er om opplysningsplikt og regnskap."
+    },
+    "63d9ab9fad87a390": {
+      "id": "63d9ab9fad87a390",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-5/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§11-5 gjelder vilkår ved tildeling av frekvenstillatelser, ikke selve søknadsgrunnlaget for tillatelse."
+    },
+    "63e7f0ba1e4f8226": {
+      "id": "63e7f0ba1e4f8226",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11-1",
+        "§11-2",
+        "§5-1"
+      ],
+      "begrunnelse": "Utdraget gjelder frekvenstillatelser og registrering av tilbydere, ikke lisens til radioamatører; ingen av de oppgitte paragrafene regulerer radioamatørlisens."
+    },
+    "643f8cc21a3214b8": {
+      "id": "643f8cc21a3214b8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§219"
+      ],
+      "begrunnelse": "Domstolloven § 218 gjelder tillatelse til å opptre som advokat ved Høyesterett, ikke advokatbevilling eller autorisasjon som advokatfullmektig; nærmest er § 219."
+    },
+    "64de66b460e70622": {
+      "id": "64de66b460e70622",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-2/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§10-2",
+        "§10-60"
+      ],
+      "begrunnelse": "Endring av avregning knyttes til ny avregning etter endret skatt, men selve grunnlaget for søknad om endring av avregning i ytelse ligger trolig i andre bestemmelser."
+    },
+    "655e39a4a1068eb0": {
+      "id": "655e39a4a1068eb0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Utdraget inneholder bare krav til opplæring og elektrisk utstyr, ikke plikt til å rapportere bemannede undervannsoperasjoner."
+    },
+    "6566ea2c06fc2afb": {
+      "id": "6566ea2c06fc2afb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-18/ledd-1",
+        "§2-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 2-18 første ledd pålegger melding til Foretaksregisteret ved stiftelse, og § 2-1 første ledd gir grunnlaget for stiftelsesdokumentet; registerførerrollen tilligger Foretaksregisteret/Brønnøysundregistrene."
+    },
+    "65c49922af36f4b5": {
+      "id": "65c49922af36f4b5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§61/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Årsrapporteringen til Finanstilsynet har grunnlag i rapporteringsfristene i § 61 første ledd, og Finanstilsynet er mottaker av rapporteringen."
+    },
+    "660b653e1b6e4fbc": {
+      "id": "660b653e1b6e4fbc",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder utskrift av skattemelding/skatteoppgjør til andre enn den skattepliktige; § 5-3 om fullmektig er relevant men ikke selve grunnlaget, og teksten nevner skattemyndighetene (delegert fra Skattedirektoratet/Skattekontoret)."
+    },
+    "66a0c58a70f4a174": {
+      "id": "66a0c58a70f4a174",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§18a",
+        "§12",
+        "§41"
+      ],
+      "begrunnelse": "§ 41 gjelder klage og § 18a krav til kvalifikasjoner generelt, men ingen bestemmelse i utdraget gir grunnlag for søknad om godkjenning som leder av forebyggende avdeling."
+    },
+    "66f3819439851d66": {
+      "id": "66f3819439851d66",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§19",
+        "§19a",
+        "§31"
+      ],
+      "begrunnelse": "Barengir tjenesteplikt i brannvesenet og brann- og redningspersonells kvalifikasjoner, ikke søknadsordning for profesjonell pyrotekniker; DSB er sentral tilsynsmyndighet."
+    },
+    "6717e249b6c6f614": {
+      "id": "6717e249b6c6f614",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10-4 pålegger rettighetshaver å gi materiale og opplysninger om petroleumsvirksomheten, men skjemaet «PPRS brukerbeskrivelse» er ikke direkte grunnlagt i bestemmelsen."
+    },
+    "68860362efc2d5ef": {
+      "id": "68860362efc2d5ef",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§38 gjelder forskriftshjemmel for EØS-forpliktelser og gir ikke grunnlag for søknad om godkjenning som dyrepleier."
+    },
+    "6886a87df6c8af9e": {
+      "id": "6886a87df6c8af9e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10-1 gjelder tilsyn og kontroll, ikke selve plikten til energimerking, og legger kompetansen til departementet/reguleringsmyndigheten."
+    },
+    "691fc1d97bf2d00b": {
+      "id": "691fc1d97bf2d00b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4-4",
+        "§9-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§1-2",
+        "§10-2",
+        "§10-60"
+      ],
+      "begrunnelse": "§4-4 gir opplysningsplikt ved forskuddsutskriving og §9-1 betalingsmåten ved konto, men selve meldingen om nytt kontonummer for utbetaling av skatt er ikke direkte hjemlet der."
+    },
+    "6a093c510a47d427": {
+      "id": "6a093c510a47d427",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9/ledd-1",
+        "§33/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsene er forskriftshjemler som kan danne grunnlag for krav om helsesertifikat, men selve sertifikatordningen følger av forskrift."
+    },
+    "6a7a3ac5c1fa872f": {
+      "id": "6a7a3ac5c1fa872f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 3-3 pålegger tilbyder å umiddelbart varsle departementet om sikkerhetshendelser, og myndigheten er departementet som etter delegering utøves av Nkom."
+    },
+    "6b3e33bc0f7bc289": {
+      "id": "6b3e33bc0f7bc289",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsene i utdraget regulerer meldeplikt om trekk mv. og levering av skattemelding, ikke skattekort til arbeidsgiver."
+    },
+    "6bc763befb947142": {
+      "id": "6bc763befb947142",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 6 krever driftstillatelse fra departementet før taubane tas i bruk, og oppgaven er delegert til tilsynsmyndigheten (Statens jernbanetilsyn)."
+    },
+    "6bf411adb08d3175": {
+      "id": "6bf411adb08d3175",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-1",
+        "§10-4",
+        "§7-13"
+      ],
+      "begrunnelse": "§ 8-1 gjelder alminnelig opplysningsplikt ved skattemelding, mens innsending av filer til kontroll trolig har grunnlag i kontrollbestemmelsene i kapittel 10."
+    },
+    "6c5cebaa0914bd62": {
+      "id": "6c5cebaa0914bd62",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-40"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§10-40 angir bare anvendelsesområdet for skattlegging av deltakere i selskap med deltakerfastsetting, ikke plikten til å levere selskapsmelding, og teksten sier ikke hvem som er mottaker."
+    },
+    "6c7854c778381b05": {
+      "id": "6c7854c778381b05",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 10-2 om utsatt forfall gjelder betalingsfristen og gir ikke grunnlag for bestilling av kontoutskrift."
+    },
+    "6dcf0143e991078e": {
+      "id": "6dcf0143e991078e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§14",
+        "§15",
+        "§23"
+      ],
+      "begrunnelse": "Ingen foreslått paragraf om import, men §14 (opplysningsplikt) og §15 (dokumentasjon) kan være grunnlaget for meldingen, og §23 gir Mattilsynet tilsynsmyndighet og vedtakskompetanse."
+    },
+    "6ed67714b84c3cce": {
+      "id": "6ed67714b84c3cce",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-1",
+        "§14-6",
+        "§15-1"
+      ],
+      "begrunnelse": "Merverdiavgiftsloven § 8-1 gjelder fradrag for registrerte avgiftssubjekter, mens refusjon til privatpersoner og uregistrerte firmaer trolig følger av andre bestemmelser."
+    }
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "svar": {
+    "b00a64e84bc629f9": {
+      "id": "b00a64e84bc629f9",
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Uklart formål og innhold, eid av Digitaliseringsdirektoratet."
+    },
+    "b069d2b865c72639": {
+      "id": "b069d2b865c72639",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "parkeringstillatelsesforskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om parkeringstillatelse for forflytningshemmede behandles av kommunen etter forskrift om parkeringstillatelse."
+    },
+    "b12585b232bf28ea": {
+      "id": "b12585b232bf28ea",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Tolletaten",
+      "hjemler": [
+        {
+          "lov": "tolloven",
+          "lovdata_id": "LOV-2007-12-21-119",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Midlertidig lagring av utenlandsk fritidsfartøy behandles av Tolletaten, men jeg er usikker på den presise hjemmelen."
+    },
+    "b1581f6ff451edf5": {
+      "id": "b1581f6ff451edf5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "psykisk helsevernloven",
+          "lovdata_id": "LOV-1999-07-02-62",
+          "paragraf": "6-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innhenting av dokumentasjon til rettssak om tvungent psykisk helsevern skjer etter reglene i psykisk helsevernloven."
+    },
+    "b193aad45e452a59": {
+      "id": "b193aad45e452a59",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-1",
+          "paragraf": "28",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på Helfos vedtak er klage etter forvaltningsloven."
+    },
+    "b3458be55c1b044e": {
+      "id": "b3458be55c1b044e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges vassdrags- og energidirektorat",
+      "hjemler": [
+        {
+          "lov": "energiloven",
+          "lovdata_id": "LOV-1990-06-29-50",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Sektoravgift for fjernvarmekonsesjonærer er en pliktig innrapportering til NVE etter energiloven."
+    },
+    "b402a0ef99335247": {
+      "id": "b402a0ef99335247",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "12",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "SSB har oppgaveplikt for næringsopplysninger etter statistikkloven."
+    },
+    "b42d6bc5c0bc50a0": {
+      "id": "b42d6bc5c0bc50a0",
+      "art": "tilskudd",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering på stimuleringsmidler til barnevern bygger på tilskuddsvedtak, ikke på lov eller forskrift."
+    },
+    "b49513805345dfa7": {
+      "id": "b49513805345dfa7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "22",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om skilsmisse etter samlivsbrudd er uttrykkelig hjemlet i ekteskapsloven § 22."
+    },
+    "b4aa77dcae267d04": {
+      "id": "b4aa77dcae267d04",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens sivilrettsforvaltning",
+      "hjemler": [
+        {
+          "lov": "vergemaalsloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Legeerklæring inngår i saksbehandling hos Statens sivilrettsforvaltning, men det konkrete regelverket er usikkert."
+    },
+    "b4b87ce1cd867b68": {
+      "id": "b4b87ce1cd867b68",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for byggkvalitet",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Forespørsel om tiltakshavers samtykke inngår i byggesaksbehandling etter plan- og bygningsloven, men presis hjemmel er usikker."
+    },
+    "b559cff7246812dc": {
+      "id": "b559cff7246812dc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "ekspropriasjonserstatningsloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Deponering av ekspropriasjonserstatning hos Norges Bank har hjemmel i ekspropriasjonsregelverket, men paragraf er usikker."
+    },
+    "b619e90b0d64bc39": {
+      "id": "b619e90b0d64bc39",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "varemerkeloven",
+          "lovdata_id": "LOV-2010-03-26-08",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om registrering av varemerke etter varemerkeloven."
+    },
+    "b79fe32f80b04472": {
+      "id": "b79fe32f80b04472",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [
+        {
+          "lov": "gravplassloven",
+          "lovdata_id": "LOV-2017-05-19-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Opplysninger om gravferden inngår i gravplassforvaltningen etter gravplassloven."
+    },
+    "b8e7daf5211025f4": {
+      "id": "b8e7daf5211025f4",
+      "art": "intern",
+      "ansvarlig": "Utdanningsdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Invitasjonsverktøy for vurdering av læremidler er et internt verktøy for Utdanningsdirektoratet."
+    },
+    "b8f0ceecc5e4b387": {
+      "id": "b8f0ceecc5e4b387",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "inkassoloven",
+          "lovdata_id": "LOV-2000-05-26-43",
+          "paragraf": "3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om inkassobevilling etter inkassoloven, behandles av Finanstilsynet."
+    },
+    "b94a95fa59e20428": {
+      "id": "b94a95fa59e20428",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "CRR",
+          "lovdata_id": null,
+          "paragraf": "26",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av medregning av delårsresultat etter CRR artikkel 26, behandles av Finanstilsynet."
+    },
+    "b97b5d2f66f71aeb": {
+      "id": "b97b5d2f66f71aeb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "nav-loven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering fra kommuner om kvalifiseringsprogram og sosiale tjenester inngår i statsforvalterens tilsyn etter nav-loven."
+    },
+    "ba00ccda71fd934a": {
+      "id": "ba00ccda71fd934a",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om PhD-stipend fra Norges Bank bygger på banksjefens beslutning, ikke lov eller forskrift."
+    },
+    "ba0e3738b717f81d": {
+      "id": "ba0e3738b717f81d",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om samhandlingsavvik er et internt kvalitets- og avviksskjema i helseforetaket."
+    },
+    "ba18aaa9d6d71c88": {
+      "id": "ba18aaa9d6d71c88",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering av opplysninger til SSB på lovpålagt grunnlag."
+    },
+    "ba2d57c0fcc15fbb": {
+      "id": "ba2d57c0fcc15fbb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "lov om Norges Bank og pengevesenet",
+          "lovdata_id": "LOV-2019-06-21-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om utbetaling av deponerte klient- og bomidler."
+    },
+    "bb4541bb7d7ce7ef": {
+      "id": "bb4541bb7d7ce7ef",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Avviksmelding om feil i journalsystemet er et internt kvalitets- og avviksskjema."
+    },
+    "bb55cf9c5d68aa7a": {
+      "id": "bb55cf9c5d68aa7a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "lov om Norges Bank og pengevesenet",
+          "lovdata_id": "LOV-2019-06-21-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om utbetaling av deponerte eiendomsmidler."
+    },
+    "bbb93680e65b957b": {
+      "id": "bbb93680e65b957b",
+      "art": "tilskudd",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til svømming i barnehager bygger på tilskuddsordning, ikke lov eller forskrift."
+    },
+    "bbbe6209d13e7ee8": {
+      "id": "bbbe6209d13e7ee8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "verdipapirfondloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "AIF-forskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "AIF-forvaltere har rapporteringsplikt til Finanstilsynet for hvert investeringsfond."
+    },
+    "bc036ea749b79cf7": {
+      "id": "bc036ea749b79cf7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "kryptoeiendelforordningen",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om tillatelse for kryptoeiendelstjenestetilbydere (CASP) etter MiCA-forordningen, behandles av Finanstilsynet."
+    },
+    "bd5bd219fae9932b": {
+      "id": "bd5bd219fae9932b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arveloven",
+          "lovdata_id": "LOV-2019-06-14-21",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Oppgjør etter dødsfall behandles etter arveloven, men Digitaliseringsdirektoratet er bare teknisk tilrettelegger."
+    },
+    "be5b3138906e4f04": {
+      "id": "be5b3138906e4f04",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "12-8",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Uttalelse fra berørte parter til planvarsel i kommunal planlegging."
+    },
+    "bf88ca4c9aeaefde": {
+      "id": "bf88ca4c9aeaefde",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "12-8",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Uttalelse til varsel om planoppstart i kommunal planlegging."
+    },
+    "bf9124a4a5f3d693": {
+      "id": "bf9124a4a5f3d693",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av tjenesteeierstatus i Altinn er en administrativ ordning for virksomheter, ikke myndighetsutøvelse eller tilskudd."
+    }
+  }
+}

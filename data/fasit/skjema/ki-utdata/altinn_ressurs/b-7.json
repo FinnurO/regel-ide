@@ -1,0 +1,389 @@
+{
+  "svar": {
+    "704d5b5981a3cc3a": {
+      "id": "704d5b5981a3cc3a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg om å gi opplysninger til SSB, som er hjemlet i opplysningsplikten i § 10 første ledd og lagt til Statistisk sentralbyrå."
+    },
+    "7217eb63c3564671": {
+      "id": "7217eb63c3564671",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§18-1/ledd-1",
+        "§18-5/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§2-1",
+        "§14-18"
+      ],
+      "begrunnelse": "§18-1 gir Arbeidstilsynets tilsynskompetanse og §18-5 opplysningsplikt ved krav fra tilsynet, men ingen bestemmelse i utdraget fastsetter en plikt til årlig melding om bemanning; relevante kandidater kan være §2-1 og §14-18."
+    },
+    "727dc85d6cbee20b": {
+      "id": "727dc85d6cbee20b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1-7/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§1-7 første ledd legger kompetansen til å gi bevilling for salg og skjenking direkte til kommunen, og skjemaet gjelder søknad om slik bevilling."
+    },
+    "73a6393d6b988e12": {
+      "id": "73a6393d6b988e12",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§17"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§16"
+      ],
+      "begrunnelse": "§ 17 om samordnet opptaksprosess er nærliggende, men barnehageloven har ingen bestemmelse i utdraget om ettersending av dokumentasjon til barnehageopptak, og plikter etter § 17 ligger til kommunen og barnehagene."
+    },
+    "73d63b6069adcf99": {
+      "id": "73d63b6069adcf99",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4-5/ledd-7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 4-5/ledd-7 gir departementet forskriftshjemmel om blant annet godkjennelse og rapportering av kjemikalier, men selve tillatelsen til å arbeide med asbest følger av forskrift og ikke av lovteksten i utdraget."
+    },
+    "73e1c3afd01ee905": {
+      "id": "73e1c3afd01ee905",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er opplysningspålegget til SSB etter § 10 første ledd, jf. annet ledd, og SSB er den som pålegger opplysningene."
+    },
+    "74194844568927c0": {
+      "id": "74194844568927c0",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9",
+        "§23"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§9 og §23 gir Kongen og Mattilsynet hjemmel for henholdsvis produktgodkjenning og tilsynsvedtak, ikke direkte grunnlag for registrering og godkjenning av fôrvarevirksomhet."
+    },
+    "7462503adea1b42d": {
+      "id": "7462503adea1b42d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistikkloven § 10 gir Statistisk sentralbyrå hjemmel til å pålegge opplysninger nødvendige for offisiell statistikk, og skjemaet er rapportering til SSB."
+    },
+    "748e2f0a59d4a997": {
+      "id": "748e2f0a59d4a997",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder opplysninger SSB krever etter pålegg, som har grunnlag i § 10 første ledd, og plikten er lagt til Statistisk sentralbyrå."
+    },
+    "7512a18599487aa1": {
+      "id": "7512a18599487aa1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 13 første ledd pålegger at søknad om registrering av design innleveres skriftlig til Patentstyret, som er den aktuelle utgiveren."
+    },
+    "7525d7b9ed80306a": {
+      "id": "7525d7b9ed80306a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er opplysningspålegget til SSB etter § 10 første ledd, jf. annet ledd, og SSB er den som pålegger opplysningene."
+    },
+    "756b5ba49ffd9421": {
+      "id": "756b5ba49ffd9421",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-2"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 3-2 pålegger leteren varslings- og meldeplikt før leting, men teksten sier ikke hvem meldingen skal gå til."
+    },
+    "758e0e85fafb6be7": {
+      "id": "758e0e85fafb6be7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14-15/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§14-15/ledd-1 er en forskriftshjemmel om unntak for små forsikringsforetak, ikke selve grunnlaget for EIOPA-rapporteringen."
+    },
+    "75dcced44730539d": {
+      "id": "75dcced44730539d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§53"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§53 gir Kongen forskriftshjemmel om årlig rapporterings- og regnskapsplikt for verge og statsforvalter, men selve regnskapsplikten er fastsatt i forskrift."
+    },
+    "75f0212a35fdec71": {
+      "id": "75f0212a35fdec71",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8-6"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§8-1"
+      ],
+      "begrunnelse": "Verdipapirfondloven § 8-6 gir bare hjemmel for forskrift om rapportering til sentral database, ikke selve AIFM-rapporteringsplikten; Finanstilsynet er mottaker."
+    },
+    "772957ce2eea6ef2": {
+      "id": "772957ce2eea6ef2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§10/ledd-1 er en relevant opplysningsplikt, men legger kompetansen til Statistisk sentralbyrå og ikke til Kulturdirektoratet."
+    },
+    "7894f57b7b71f740": {
+      "id": "7894f57b7b71f740",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§9"
+      ],
+      "begrunnelse": "§4 gjelder løyve for transport med motorvogn over 9 personer, mens drosjeløyve etter beskrivelsen hører under §9 og løyvestyresmakta."
+    },
+    "7974e92114630a18": {
+      "id": "7974e92114630a18",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 første ledd gir Statistisk sentralbyrå myndighet til å pålegge opplysningsplikt, som er grunnlaget for opplysningsskjemaet."
+    },
+    "79a530c59092af11": {
+      "id": "79a530c59092af11",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-14/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§11-14 annet ledd pålegger overvåkeren regelmessig å underrette Finanstilsynet om sine funn og vurderinger, som er grunnlaget for granskerrapporten."
+    },
+    "79c7763786c01f06": {
+      "id": "79c7763786c01f06",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-9",
+        "§2-3"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 7-9 gir Folkehelseinstituttet overvåkings- og smittevernoppgaver og § 2-3 meldeplikt til myndighetene, men ingen av dem fastsetter et konkret rapporteringsskjema til instituttet."
+    },
+    "7a257e87cdc6670f": {
+      "id": "7a257e87cdc6670f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§139",
+        "§38"
+      ],
+      "begrunnelse": "Ingen av de viste bestemmelsene om bortvisning regulerer unntak fra karantenehotell; slikt unntak følger trolig av forskrift gitt med hjemmel i § 139."
+    },
+    "7a45541eef4df2a3": {
+      "id": "7a45541eef4df2a3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Patentloven § 8 a gjelder deponering av biologisk materiale, ikke bestilling av forundersøkelse eller oppdrag."
+    },
+    "7b2127ab0429c7c8": {
+      "id": "7b2127ab0429c7c8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-8/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 12-8 første ledd pålegger varsling av berørte organer og interesserte ved oppstart av reguleringsplanarbeid, men plikten ligger til forslagsstilleren og ikke kommunen."
+    },
+    "7b53b41b8762691e": {
+      "id": "7b53b41b8762691e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 38 gjelder forskriftshjemmel for Forbrukertilsynets og Markedsrådets organisering, ikke tildeling av 5-sifret nummer."
+    },
+    "7b7a34b5cb68323a": {
+      "id": "7b7a34b5cb68323a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5",
+        "§12",
+        "§14"
+      ],
+      "begrunnelse": "Nav-loven inneholder ingen rapporteringsplikt for kvalifiseringsprogrammet; slike plikter følger trolig av forskrift eller lov om sosiale tjenester, og statsforvalterens rolle fremgår ikke."
+    },
+    "7be63451c6eb6a5a": {
+      "id": "7be63451c6eb6a5a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "[§7]",
+        "[§14]"
+      ],
+      "begrunnelse": "Registrering av produksjon av tang, tare og algeprodukter er ikke hjemlet i matloven § 23 om tilsyn og vedtak, men må følge av forskrift gitt med hjemmel i §§ 7 eller 14."
+    },
+    "7be956bad25d9cab": {
+      "id": "7be956bad25d9cab",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§50/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 50 første ledd gir statsforvalteren kompetanse til å omgjøre finansielle eiendeler, men gjelder ikke bytte av bank for kapitalkonto direkte."
+    },
+    "7cbd6ed01498f788": {
+      "id": "7cbd6ed01498f788",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 14 tredje ledd er en forskriftshjemmel om rapporteringsplikt, ikke selve registreringsplikten, og myndigheten er Kongen."
+    },
+    "7cead01d38a764cf": {
+      "id": "7cead01d38a764cf",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§18"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§22"
+      ],
+      "begrunnelse": "Skjemaet gjelder borestart, boreslutt og plugging; §18 om daglig rapportering av bore- og brønnaktivitet er relevant, men grunnlaget for selve oppfølgingen av brønnbanen ligger trolig i §22 om plugging."
+    },
+    "7e3b0b610a6580c6": {
+      "id": "7e3b0b610a6580c6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§15-4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 15-4 er en forskriftshjemmel til departementet og er relevant, men selve søknadsadgangen for luftfartøy uten fører om bord følger av forskrift gitt med hjemmel i bestemmelsen."
+    },
+    "7e641bc8ceb5cd06": {
+      "id": "7e641bc8ceb5cd06",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§17"
+      ],
+      "begrunnelse": "§9 gjelder informasjonssikkerhet og er ikke grunnlaget for årlig rapportering av omsetningsfordeling; grunnlaget ligger trolig i opplysningsplikten i §10, jf. §17."
+    },
+    "7e7e8000069da148": {
+      "id": "7e7e8000069da148",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 14 tredje ledd er en forskriftshjemmel om rapporteringsplikt, ikke selve registreringsplikten, og myndigheten er Kongen."
+    },
+    "7eb1b41bfe47abbe": {
+      "id": "7eb1b41bfe47abbe",
+      "hjemmel": "ja",
+      "valgt": [
+        "§15/ledd-1",
+        "§15/ledd-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 15 første ledd gir sameier rett til oppløsning etter varsel, og tredje ledd legger avgjørelsen om tvangssal uten tvangsgrunnlag til tingretten."
+    },
+    "7fdf7ab725719741": {
+      "id": "7fdf7ab725719741",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8-4",
+        "§8-5"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§8-3"
+      ],
+      "begrunnelse": "Adgangsklarering og personkontroll er relevante, men teksten sier ikke eksplisitt at den klarerte skal fylle ut personopplysningsblankett, og myndigheten er omtalt generelt som klareringsmyndigheten."
+    },
+    "7fe678062e7c6b35": {
+      "id": "7fe678062e7c6b35",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger, og SSB er den foreslåtte ansvarlige."
+    },
+    "7ffad107cd858af9": {
+      "id": "7ffad107cd858af9",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§29",
+        "§36"
+      ],
+      "begrunnelse": "§ 12 krever forsvarlig avliving og håndtering, men kompetansebevis etter avlivningsforordningen er ikke grunnlaget; Mattilsynets myndighet følger av § 30."
+    }
+  }
+}

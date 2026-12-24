@@ -1,0 +1,492 @@
+{
+  "svar": {
+    "f0a213885082af85": {
+      "id": "f0a213885082af85",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som psykolog behandles av Helsedirektoratet etter helsepersonelloven."
+    },
+    "f0be1607d9380ccb": {
+      "id": "f0be1607d9380ccb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "drikkevannsforskriften",
+          "lovdata_id": "FOR-2016-12-22-1868",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Plikt til å registrere vannforsyningssystem følger av drikkevannsforskriften."
+    },
+    "f16dd4890a2683c3": {
+      "id": "f16dd4890a2683c3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Politidirektoratet",
+      "hjemler": [
+        {
+          "lov": "vaktvirksomhetsforskriften",
+          "lovdata_id": "FOR-2011-03-28-337",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om vektergodkjenning behandles av Politidirektoratet etter vaktvirksomhetsforskriften kapittel 5, men eksakt paragraf er ikke oppgitt."
+    },
+    "f1fe600907cba135": {
+      "id": "f1fe600907cba135",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om dispensasjon på Mattilsynets område; nærmere hjemmel i forskrift er ikke oppgitt."
+    },
+    "f21759542ffe0eb2": {
+      "id": "f21759542ffe0eb2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "konkursloven",
+          "lovdata_id": "LOV-1984-06-08-58",
+          "paragraf": "77",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bostyrer skal gi opplysninger i konkursboet til Brønnøysundregistrene etter konkursloven."
+    },
+    "f292d32fd5d5de63": {
+      "id": "f292d32fd5d5de63",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges vassdrags- og energidirektorat (NVE)",
+      "hjemler": [
+        {
+          "lov": "energiloven",
+          "lovdata_id": "LOV-1990-06-29-50",
+          "paragraf": "4-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Konsesjonssøknad etter energiloven § 4-5."
+    },
+    "f2eddc86b08d768b": {
+      "id": "f2eddc86b08d768b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som helsepersonell etter helsepersonelloven § 48 a, behandles av Helsedirektoratet."
+    },
+    "f38e16df4a3c598b": {
+      "id": "f38e16df4a3c598b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ekomloven",
+          "lovdata_id": "LOV-2003-07-04-83",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Oppsigelse av prioritet i mobilnett, tillatelse etter ekomloven."
+    },
+    "f3c4aedfba0c48f8": {
+      "id": "f3c4aedfba0c48f8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [
+        {
+          "lov": "forurensningsloven",
+          "lovdata_id": "LOV-1981-03-13-6",
+          "paragraf": "6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldeplikt før tiltak som kan medføre store forurensningsproblemer etter forurensningsloven § 6."
+    },
+    "f42ea32fd7c6cce1": {
+      "id": "f42ea32fd7c6cce1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "eiendomsskatteloven",
+          "lovdata_id": "LOV-1996-06-19-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av attest for formuesverdi på eiendom til bruk i saksbehandling."
+    },
+    "f4d22744990d34c4": {
+      "id": "f4d22744990d34c4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Utgått rapporteringsskjema (KRT-1083) til Finanstilsynet; usikker på gjeldende hjemmel."
+    },
+    "f4f52b70969fda3d": {
+      "id": "f4f52b70969fda3d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Frigivelse av midler fra skattetrekkskonto etter skatteforvaltningsloven, men paragraf er usikker."
+    },
+    "f6120be9f7bd606f": {
+      "id": "f6120be9f7bd606f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "kringkastingsloven",
+          "lovdata_id": "LOV-1992-12-04-127",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om å starte radio på internett er en registrering eller melding etter kringkastingsloven, men paragraf er usikker."
+    },
+    "f6565694dd555159": {
+      "id": "f6565694dd555159",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til utmarksformidling for barn og unge, en budsjettordning uten påvist lovhjemmel."
+    },
+    "f6e9a772faeed12a": {
+      "id": "f6e9a772faeed12a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om gebyr ved behandling av søknad om autorisasjon, lisens, spesialistgodkjenning og godkjenning av etterutdanning for spesialister",
+          "lovdata_id": "FOR-2023-02-09-190",
+          "paragraf": "2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om autorisasjon som bioingeniør etter helsepersonelloven."
+    },
+    "f71cf9d550927154": {
+      "id": "f71cf9d550927154",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "trafikkopplæringsforskriften",
+          "lovdata_id": "FOR-2004-10-01-1339",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Godkjenning av undervisningsansvarlig hos kursarrangør for utrykningskurs behandles av Statens vegvesen etter trafikkopplæringsforskriften."
+    },
+    "f77ee6e934ab3547": {
+      "id": "f77ee6e934ab3547",
+      "art": "informasjon",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Samleside for meldinger fra SSB, ikke et enkelt skjema med hjemmel."
+    },
+    "f7ca6cedd980a13f": {
+      "id": "f7ca6cedd980a13f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om gebyr ved behandling av søknad om autorisasjon, lisens, spesialistgodkjenning og godkjenning av etterutdanning for spesialister",
+          "lovdata_id": "FOR-2023-02-09-190",
+          "paragraf": "2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Betaling knyttet til søknad om autorisasjon og lisens etter helsepersonelloven, med gebyrforskrift."
+    },
+    "f7ea04621d065b99": {
+      "id": "f7ea04621d065b99",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Digitaliseringsdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering på digitaliseringsstrategien er en rapporteringsordning uten tydelig lovhjemmel i kilden."
+    },
+    "f8d51cd7beeb0886": {
+      "id": "f8d51cd7beeb0886",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "drikkevannsforskriften",
+          "lovdata_id": "FOR-2016-12-22-1868",
+          "paragraf": "14",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av kjemiske produkter til drikkevannsbehandling er en tillatelse etter drikkevannsforskriften, men paragrafen er usikker."
+    },
+    "f91ba689057769e2": {
+      "id": "f91ba689057769e2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap (DSB)",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om overordnet vakt innen tre uker etter underretning etter brann- og eksplosjonsvernloven § 41."
+    },
+    "f9de41dc8ce49c55": {
+      "id": "f9de41dc8ce49c55",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "dyrevelferdsloven",
+          "lovdata_id": "LOV-2009-06-19-97",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om dispensasjon fra importreglene for kjæledyr behandles av Mattilsynet, men eksakt hjemmelsparagraf er usikker."
+    },
+    "fa8be26d6ccdd158": {
+      "id": "fa8be26d6ccdd158",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om strømstøtte for jordbruksforetak, veksthus og vanningslag",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om strømstøtte etter egen forskrift, men lovdata-id er ukjent."
+    },
+    "fa99fee21ace3e68": {
+      "id": "fa99fee21ace3e68",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Handelshøyskole",
+      "hjemler": [
+        {
+          "lov": "lov om translatører",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om autorisasjon som translatør behandles av NHH etter translatørloven, men lovhenvisningen er usikker."
+    },
+    "fad57733b7508bdd": {
+      "id": "fad57733b7508bdd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "konkursloven",
+          "lovdata_id": "LOV-1984-06-08-58",
+          "paragraf": "122",
+          "ledd": null
+        },
+        {
+          "lov": "konkursregisterforskriften",
+          "lovdata_id": "FOR-2005-12-21-1623",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Bostyrers innberetningsplikt til konkursregisteret etter konkursloven § 122 og konkursregisterforskriften § 7."
+    },
+    "fb256a872d3b8004": {
+      "id": "fb256a872d3b8004",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "23",
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om rånestasjoner",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av rånestasjon som næringsmiddelvirksomhet etter matloven og tilhørende forskrift, behandles av Mattilsynet."
+    },
+    "fb97ca5992a19891": {
+      "id": "fb97ca5992a19891",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "yrkestransportlova",
+          "lovdata_id": "LOV-2002-06-21-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Løyve for gods- og turvogn er en tillatelse etter yrkestransportlova, behandlet av Statens vegvesen."
+    },
+    "fc58853e3633b5b1": {
+      "id": "fc58853e3633b5b1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "enhetsregisterloven",
+          "lovdata_id": "LOV-1994-06-03-58",
+          "paragraf": "5",
+          "ledd": null
+        },
+        {
+          "lov": "foretaksregisterloven",
+          "lovdata_id": "LOV-1985-06-21-78",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Samordnet registermelding er en lovpålagt registrering i Enhetsregisteret og Foretaksregisteret."
+    },
+    "fce0c2e13ea5b634": {
+      "id": "fce0c2e13ea5b634",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "folkeregisterloven",
+          "lovdata_id": "LOV-2016-12-09-88",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om D-nummer for personer som skal rapportere i Altinn; D-nummer tildeles av Skatteetaten etter folkeregisterloven."
+    },
+    "fda475e9a46c9840": {
+      "id": "fda475e9a46c9840",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "vegtrafikkloven",
+          "lovdata_id": "LOV-1965-06-18-4",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bekreftelse av søknad om verkstedkort for fartsskriververksted etter vegtrafikkloven, men paragrafen er usikker."
+    },
+    "fe2a43696f46286d": {
+      "id": "fe2a43696f46286d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Godkjenning av forebyggende personell er knyttet til brann- og eksplosjonsvernloven § 41 og behandles av DSB."
+    },
+    "fee1b05394075ad0": {
+      "id": "fee1b05394075ad0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-00",
+          "paragraf": "28",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Generelt klageskjema til Sjøfartsdirektoratet for klage på enkeltvedtak."
+    }
+  }
+}

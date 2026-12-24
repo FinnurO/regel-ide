@@ -1,0 +1,256 @@
+{
+  "svar": {
+    "912accb8627ed435": {
+      "id": "912accb8627ed435",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§10-7",
+        "§2-2",
+        "§10-6"
+      ],
+      "begrunnelse": "Ingen av de oppførte paragrafene regulerer søknad om elevpermisjon; skolereglene etter § 10-7 og opplæringsplikten etter § 2-2 er beslektede, men ikke grunnlaget for skjemaet."
+    },
+    "9181d2e4b4909f4e": {
+      "id": "9181d2e4b4909f4e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§16",
+        "§12",
+        "§35"
+      ],
+      "begrunnelse": "Den foreslåtte § 46 gjelder opplysningsplikt til barnevernet, mens klage over vedtak om barnehageplass og begrunnelse for slikt vedtak må søkes i reglene om rett til plass, klageinstans og vedtak."
+    },
+    "92c5c8bc999ac545": {
+      "id": "92c5c8bc999ac545",
+      "hjemmel": "ja",
+      "valgt": [
+        "§40/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§40 andre ledd pålegger at driftsplanen skal sendes Mattilsynet innen 1. oktober."
+    },
+    "93443eb9f00245b7": {
+      "id": "93443eb9f00245b7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§21-2/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§21-2 § 21-2 regulerer søknadens innhold, men ikke supplering av søknad, og kommunen – ikke Direktoratet for byggkvalitet – er mottaker."
+    },
+    "93c412add7e2ca29": {
+      "id": "93c412add7e2ca29",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-8/ledd-1",
+        "§12-8/ledd-3"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§12-8 første ledd pålegger varsling ved oppstart og tredje ledd kunngjøring og underretning, men plikten ligger hos forslagsstiller/planmyndigheten, ikke kommunen som sådan."
+    },
+    "9427553758ff7076": {
+      "id": "9427553758ff7076",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§8-14a",
+        "§3-5",
+        "§6-3"
+      ],
+      "begrunnelse": "Bestemmelsen om egnethetsvurdering av ledelsen (§8-14a) er nærmest, mens den foreslåtte §8-3 gjelder generalforsamlingens møter og vedtak."
+    },
+    "95ac508495fa14e4": {
+      "id": "95ac508495fa14e4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§17"
+      ],
+      "begrunnelse": "§9 gjelder informasjonssikkerhet og er ikke grunnlaget for rapportering av produsentpriser; grunnlaget ligger trolig i opplysningsplikten i §10, jf. SSBs oppgaver i §17."
+    },
+    "95b658fce9b39ea2": {
+      "id": "95b658fce9b39ea2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§56/ledd-1",
+        "§57/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsene gjelder begjæring om vergemål og meldeplikt, men legger kompetansen til statsforvalteren, ikke Statens sivilrettsforvaltning."
+    },
+    "95fc37180c898262": {
+      "id": "95fc37180c898262",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistikkloven § 10 første ledd gir Statistisk sentralbyrå grunnlag for å pålegge opplysningsplikt, og annet ledd gir adgang til å gi forskrift om opplysningsplikt, noe som dekker SSBs innsamling av egenmeldt sykefravær."
+    },
+    "966c778e1aedeb95": {
+      "id": "966c778e1aedeb95",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§5",
+        "§9",
+        "§18"
+      ],
+      "begrunnelse": "§ 23 første ledd gir Mattilsynet tilsyns- og vedtakskompetanse, men selve registrerings- og godkjenningsplikten for vegetabiler følger av §§ 5, 9 og 18."
+    },
+    "9673f680f4253d87": {
+      "id": "9673f680f4253d87",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-2/ledd-3",
+        "§13-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§13-3",
+        "§2-1"
+      ],
+      "begrunnelse": "§13-2 tredje ledd gir særlig tvangsgrunnlag for fravikelse av fast eiendom og §13-1 retten til å begjære tvangsfullbyrdelse, men begjæringen skal etter §13-3 og §2-1 rettes til namsfogden og tingretten som namsmyndighet, ikke tingretten alene."
+    },
+    "985e9f5f9875d04d": {
+      "id": "985e9f5f9875d04d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10/ledd-1",
+        "§17/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Statistikkloven gir Statistisk sentralbyrå opplysningsplikt og oppgaver, men skjemaet gjelder museumsstatistikk for Kulturdirektoratet og grunnlaget ligger trolig utenfor utdraget."
+    },
+    "9926821c63e6637c": {
+      "id": "9926821c63e6637c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-2/ledd-3"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§5-5",
+        "§6-1",
+        "§7-1"
+      ],
+      "begrunnelse": "Arbeidsmiljøloven §5-2 gjelder varsling og melding om ulykker og sykdom, ikke forhåndsmelding om byggearbeid, og plikten er uansett lagt til arbeidsgiver og Arbeidstilsynet, ikke utgiveren."
+    },
+    "99638967c934dcc5": {
+      "id": "99638967c934dcc5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-3",
+        "§5-4",
+        "§5-8"
+      ],
+      "begrunnelse": "Luftfartslovens §5-6 gjelder tilbakekall av sertifikater, mens krav til tjenestegjørende og sertifikatutstedelse ligger i §§5-3, 5-4 og 5-8; ingen bestemmelse om bakgrunnssjekk er vist."
+    },
+    "996d26abd5086996": {
+      "id": "996d26abd5086996",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§10 pålegger opplysningsplikt etter pålegg fra Statistisk sentralbyrå, men teksten peker på byrået, ikke på den foreslåtte utgiveren."
+    },
+    "99d6856dfc66e126": {
+      "id": "99d6856dfc66e126",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§2-6 handler om elevens rett til skole i nærmiljøet og kommunens adgang til å gi forskrift om skolekretser, men gir ikke direkte grunnlag for søknad om skolebytte."
+    },
+    "99eb677bf0411de2": {
+      "id": "99eb677bf0411de2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er innrapportering av opplysninger til SSB etter pålegg, som er grunnlaget i § 10 første ledd, og plikten er lagt til Statistisk sentralbyrå."
+    },
+    "9a15c2a0e05c3930": {
+      "id": "9a15c2a0e05c3930",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Forskriften § 12 pålegger innmelding av farlig stoff til DSB, mens loven § 19 bare fastsetter generell sikkerhetsplikt."
+    },
+    "9e53e08a3dd6c072": {
+      "id": "9e53e08a3dd6c072",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§12",
+        "§15"
+      ],
+      "begrunnelse": "§7 gjør DORA-forordningens regler om håndtering og rapportering av alvorlige IKT-hendelser/cybertrusler gjeldende, men utdraget sier ikke hvem som er ansvarlig for innrapporteringen."
+    },
+    "9ea22f646b363a76": {
+      "id": "9ea22f646b363a76",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§22-3/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 22-3 første ledd gir en opplysningsplikt overfor Finanstilsynet som er beslektet med årsrapporten, men gjelder ikke selve rapporteringsplikten for forsikringsagenter."
+    },
+    "9fe0315ffe5d4cb8": {
+      "id": "9fe0315ffe5d4cb8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§22"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§31"
+      ],
+      "begrunnelse": "§ 22 pålegger virksomheter system for registrering og rapportering av ulykker og hendelser, men utdraget sier ikke hvem rapporten skal sendes til eller at DSB er mottaker."
+    },
+    "9fff3b8fe4542587": {
+      "id": "9fff3b8fe4542587",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-6/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 2-6 første ledd gir rett til dekning av pasientreiseutgifter, men teksten legger ikke kompetansen til Helsedirektoratet og nevner ikke Helfo."
+    }
+  }
+}

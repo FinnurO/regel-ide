@@ -1,0 +1,474 @@
+{
+ "del": "ko",
+ "jurist": "b",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "vurderinger": [
+  {
+   "id": "ko001",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Reindriftsloven § 62 regulerer distriktsplanen og hvilke opplysninger om arealbruk den skal inneholde, som er beslektet med arealbrukskartet. Ajourholdet av Landbruksdirektoratets arealbrukskart har ingen klar egen hjemmel i § 62; bestemmelsen gir bare plikt til å lage distriktsplan."
+  },
+  {
+   "id": "ko002",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "mineralloven (LOV-2025-06-20-107) § 6-2 første ledd",
+   "grunnlag": "Kravet om driftskonsesjon for uttak over 10 000 m3 følger av mineralloven § 6-2 første ledd. § 6-4 første ledd regulerer bare innholdet i søknaden og er beslektet, ikke selve grunnlaget."
+  },
+  {
+   "id": "ko003",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 gir SSB adgang til å pålegge opplysningsplikt for offisiell statistikk, som er grunnlaget for innrapporteringen til SSB."
+  },
+  {
+   "id": "ko004",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Drikkevannsforskriften § 14 annet ledd pålegger produsenter og importører å søke Mattilsynet om godkjenning av vannbehandlingskjemikalier, som er det skjemaet gjelder."
+  },
+  {
+   "id": "ko005",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": "skatteforvaltningsloven (LOV-2016-05-27-14) § 8-12 første ledd",
+   "grunnlag": "RF-1352 er land-for-land-rapporten om flernasjonale konserns fordeling av inntekt og skatt, som har hjemmel i skatteforvaltningsloven § 8-12. Skatteloven § 10-60 gjelder NOKUS-beskatning og gir ikke grunnlaget."
+  },
+  {
+   "id": "ko006",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "skatteforvaltningsloven (LOV-2016-05-27-14) § 13-1 første ledd",
+   "grunnlag": "Retten til å klage på fastsettingen følger av skatteforvaltningsloven § 13-1 første ledd. § 13-3 annet ledd sier bare at skatteklagenemnda er klageinstans og er beslektet."
+  },
+  {
+   "id": "ko007",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "trafikkopplæringsforskriften (FOR-2004-10-01-1339) § 5-2 første og annet ledd",
+   "grunnlag": "Kravet om godkjenning og søknad til Statens vegvesen står i § 5-2. § 5-14 første ledd gjelder bare gebyret for behandlingen og er beslektet."
+  },
+  {
+   "id": "ko008",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Melding om flytting av bier til vandreplass er et dyrehelsetiltak med grunnlag i matlovens regelverk (bl.a. forskrifter om forflytning og registrering av bigårder), ikke dyrevelferdsloven. Dyrevelferdsloven § 7 er en generell forskriftshjemmel om velferdskrav og gir ikke grunnlaget; jeg har ikke funnet den konkrete meldebestemmelsen."
+  },
+  {
+   "id": "ko009",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Helsepersonelloven § 48a første og annet ledd gir rett til autorisasjon etter søknad, også på grunnlag av utenlandsk utdanning, og er grunnlaget for søknaden."
+  },
+  {
+   "id": "ko010",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Folketrygdloven § 8-20 første ledd gir arbeidsgiveren rett til å søke om at trygden dekker sykepenger i arbeidsgiverperioden ved langvarig eller kronisk sykdom."
+  },
+  {
+   "id": "ko011",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Skatteforvaltningsloven § 5-4 om innsyn i egen sak og § 3-1 om taushetsplikt er beslektet regelverk for utlevering av skatteopplysninger. Det framgår ikke av skjemaet om bestillingen gjelder innsyn i egen sak eller utlevering til andre med samtykke, så grunnlaget kan ikke fastslås sikkert."
+  },
+  {
+   "id": "ko012",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Plikten for lønnstakere og pensjonister til å levere skattemelding, og adgangen til å la være når den forhåndsutfylte er riktig, følger av skatteforvaltningsloven § 8-2 første og fjerde ledd."
+  },
+  {
+   "id": "ko013",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Matloven § 23 første ledd er en generell tilsyns- og vedtakshjemmel. Registrering av importører av animalske biprodukter følger av biproduktregelverket gitt i medhold av matloven, ikke av § 23."
+  },
+  {
+   "id": "ko014",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": "folkeregisterforskriften (FOR-2017-07-14-1201) § 2-2-4 første ledd",
+   "grunnlag": "Folkeregisterloven § 2-2 første ledd sier at d-nummer tildeles etter regler i forskrift; selve reglene om rekvisisjon av d-nummer står i folkeregisterforskriften §§ 2-2-3 til 2-2-5. § 2-1 om hvem som registreres er bare beslektet."
+  },
+  {
+   "id": "ko015",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Skipssikkerhetsloven § 16 stiller kravet om kvalifikasjoner og sertifikater for personell om bord og er grunnlaget for personellsertifikatene Sjøfartsdirektoratet utsteder."
+  },
+  {
+   "id": "ko016",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "helsepersonelloven (LOV-1999-07-02-64) § 48a første ledd",
+   "grunnlag": "§ 48 første ledd lister bare opp hvilke grupper som omfattes av autorisasjonsordningen. Retten til autorisasjon etter søknad, også på utenlandsk utdanning, følger av § 48a."
+  },
+  {
+   "id": "ko017",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Folketrygdloven § 13-14 første ledd pålegger arbeidsgiveren å sende skademelding til Nav ved yrkesskade eller yrkessykdom."
+  },
+  {
+   "id": "ko018",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "grunnlag",
+    "feil"
+   ],
+   "riktig_hjemmel": "energiloven (LOV-1990-06-29-50) § 10-1 tredje ledd",
+   "grunnlag": "Opplysningsplikten i energiloven § 10-1 tredje ledd gir grunnlag for innrapporteringen. Sjuende ledd om gebyr og sektoravgift har ingenting med AMS-rapporteringen å gjøre og er misvisende."
+  },
+  {
+   "id": "ko019",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB adgang til å pålegge opplysningsplikt for offisiell statistikk."
+  },
+  {
+   "id": "ko020",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Havenergilova § 2-3 regulerer tildeling av prosjektområder etter utlysing og konkurranse, som er grunnlaget for søknaden om tildeling i Utsira Nord."
+  },
+  {
+   "id": "ko021",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Plikten for søker til å varsle naboer og gjenboere før søknad sendes inn følger av plan- og bygningsloven § 21-3 første ledd."
+  },
+  {
+   "id": "ko022",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "grunnlag"
+   ],
+   "riktig_hjemmel": "helsepersonelloven (LOV-1999-07-02-64) § 48a første ledd",
+   "grunnlag": "Den første bestemmelsen, § 48 første ledd, lister bare opp gruppene i autorisasjonsordningen. Grunnlaget for søknad om autorisasjon er § 48a, som er nevnt som nummer to."
+  },
+  {
+   "id": "ko023",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": "tvangsfullbyrdelsesloven (LOV-1992-06-26-86) § 7-21 første ledd",
+   "grunnlag": "Retten til å be om regulering eller stans av utleggstrekket følger av tvangsfullbyrdelsesloven § 7-21. Dekningsloven §§ 2-7 og 2-8 regulerer trekkets omfang og prioritet og er relevante, men ikke grunnlaget for søknaden."
+  },
+  {
+   "id": "ko024",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "kjæledyrforskriften (FOR-2016-05-19-542) § 13 første ledd",
+   "grunnlag": "Matloven § 32 er en generell dispensasjonshjemmel. Dispensasjon fra reglene om ikke-kommersiell forflytning av kjæledyr har en egen og mer spesifikk hjemmel i kjæledyrforskriften § 13."
+  },
+  {
+   "id": "ko025",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Avlsmaterialeforskriften § 3 pålegger driftsansvarlige for anlegg for avlsmateriale, herunder embryogrupper, å søke Mattilsynet om godkjenning."
+  },
+  {
+   "id": "ko026",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Klageretten følger av forvaltningsloven § 28 første ledd, og § 32 regulerer innholdet i klagen. Begge er grunnlag for klageskjemaet."
+  },
+  {
+   "id": "ko027",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "trafikklærerforskriften (FOR-2024-10-15-2556) § 5 annet ledd",
+   "grunnlag": "Trafikkopplæringsforskriften § 5-3 krever at trafikkskolen har en godkjent faglig leder, men viser til § 6-14, som er opphevet. Godkjenningen av faglig leder gis nå av Statens vegvesen etter trafikklærerforskriften § 5."
+  },
+  {
+   "id": "ko028",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Helsepersonelloven § 48a første og annet ledd gir rett til autorisasjon etter søknad og er grunnlaget for søknaden."
+  },
+  {
+   "id": "ko029",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Vedleggsløsningen brukes til å levere opplysninger SSB har pålagt etter statistikkloven § 10, som er grunnlaget."
+  },
+  {
+   "id": "ko030",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "forskrift om bruk av dyr i forsøk (FOR-2015-06-18-761) § 6 første ledd",
+   "grunnlag": "Dyrevelferdsloven § 7 er en forskriftshjemmel. Kravet om at Mattilsynet skal godkjenne forsøk står i forsøksdyrforskriften § 6 første ledd."
+  },
+  {
+   "id": "ko031",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Plan- og bygningsloven § 2-4 første ledd pålegger den som har gjennomført grunnundersøkelse eller naturfareutredning å melde dataene inn til registeret, noe som omfatter kvikkleiresoner."
+  },
+  {
+   "id": "ko032",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "animaliehygieneforskriften (FOR-2008-12-22-1624) § 1, jf. forordning (EF) nr. 853/2004 artikkel 4 nr. 2",
+   "grunnlag": "Matloven § 23 er en generell tilsyns- og vedtakshjemmel. Kravet om godkjenning av virksomheter som håndterer fisk og sjømat følger av forordning (EF) nr. 853/2004 artikkel 4, som er gjennomført i animaliehygieneforskriften."
+  },
+  {
+   "id": "ko033",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Fiskesalslagslova § 4 første ledd gir departementet kompetanse til å godkjenne et samvirkeforetak som fiskesalslag."
+  },
+  {
+   "id": "ko034",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": "forskrift om skogfond o.a. (FOR-2006-07-03-881) § 9 første ledd",
+   "grunnlag": "Skjemaet gjelder innmelding av måleopplysninger og skogfond ved tømmeromsetning, som følger av skogfondforskriften §§ 8 og 9 med hjemmel i skogbrukslova § 14. Skogbrukslova § 11 gjelder meldeplikt for hogstplaner og gir ikke grunnlaget."
+  },
+  {
+   "id": "ko035",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Energiloven § 8-2 pålegger bygningseieren å innhente energiattest, som er det energimerkingen gjelder."
+  },
+  {
+   "id": "ko036",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Drikkevannsforskriften § 25 pålegger vannverkseieren periodisk rapportering av analyseresultater. § 17 om registrering er relevant og ikke misvisende."
+  },
+  {
+   "id": "ko037",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB adgang til å pålegge opplysningsplikt for offisiell statistikk."
+  },
+  {
+   "id": "ko038",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Næringsoppgaven leveres som del av skattemeldingen, og plikten til å levere skattemelding med opplysninger som har betydning for skattegrunnlaget følger av skatteforvaltningsloven § 8-2 første ledd."
+  },
+  {
+   "id": "ko039",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Parkeringsforskriften § 4 pålegger virksomheter som tilbyr vilkårsparkering å registrere seg i Statens vegvesens register, og § 17 oppretter registeret."
+  },
+  {
+   "id": "ko040",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Matrikkellova § 38 første ledd gir hjemmel for å tildele landmålarbrev etter søknad, som er autorisasjonen søknaden gjelder."
+  },
+  {
+   "id": "ko041",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil",
+    "feil"
+   ],
+   "riktig_hjemmel": "verkstedforskriften (FOR-2020-10-28-2170) § 3 første ledd, jf. § 4 første ledd",
+   "grunnlag": "Tjenesten gjelder godkjenning av kjøretøyverksteder (og fartsskriver- og alkolåsverksteder) etter verkstedforskriften og tilhørende forskrifter. Forskriften om periodisk kontroll gjelder godkjenning av EU-kontrollorgan og gir ikke grunnlaget."
+  },
+  {
+   "id": "ko042",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "animaliehygieneforskriften (FOR-2008-12-22-1624) § 1, jf. forordning (EF) nr. 853/2004 vedlegg III avsnitt VII kapittel I",
+   "grunnlag": "Matloven § 11 er en forskriftshjemmel om sporbarhet. Kravet om registreringsdokument ved høsting og transport av levende muslinger m.m. står i forordning (EF) nr. 853/2004 vedlegg III avsnitt VII, gjennomført i animaliehygieneforskriften."
+  },
+  {
+   "id": "ko043",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": "helsepersonelloven (LOV-1999-07-02-64) § 48a første ledd",
+   "grunnlag": "§ 48 første ledd lister bare opp gruppene, og § 53 gjelder hvem som gir autorisasjon og at det skal betales gebyr. Retten til autorisasjon etter søknad følger av § 48a."
+  },
+  {
+   "id": "ko044",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Alkoholloven § 1-7 gir kommunen kompetanse til å gi skjenkebevilling, som søknaden gjelder."
+  },
+  {
+   "id": "ko045",
+   "hjemmel": "feil",
+   "per_hjemmel": [
+    "feil"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Merverdiavgiftsloven § 15-1 fjerde ledd gjelder humanitære innsamlingsaksjoner via elektroniske kommunikasjonstjenester og gir ikke grunnlag for tilbakebetaling av merverdiavgift til privatpersoner og uregistrerte. Ut fra skjemaet har jeg ikke kunnet fastslå den konkrete bestemmelsen."
+  },
+  {
+   "id": "ko046",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Plan- og bygningsloven § 2-4 pålegger den som har utført en naturfareutredning å melde data og rapporter inn til registeret."
+  },
+  {
+   "id": "ko047",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_hjemmel": "utrykningsforskriften (FOR-2009-06-12-637) § 2 første ledd",
+   "grunnlag": "Vegtrafikkloven § 24 første ledd krever bare kompetansebevis «der dette kreves», og sjette ledd er en forskriftshjemmel. Kravet om kompetansebevis for utrykningskjøring, og at Statens vegvesen utsteder det, står i utrykningsforskriften § 2."
+  },
+  {
+   "id": "ko048",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_hjemmel": "forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr (FOR-2013-06-19-739) § 12 første ledd, jf. § 7 tredje ledd",
+   "grunnlag": "§ 14a annet ledd gjelder bare gebyret for behandling av søknader om godkjenning av yrkeskvalifikasjoner. Kvalifikasjonskravet står i § 7 tredje ledd, og kravet om godkjenning av kvalifikasjoner står i §§ 11–12, jf. yrkeskvalifikasjonsloven."
+  },
+  {
+   "id": "ko049",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Tjenesten er søknad om førerkort, og førerkortforskriften § 5-2 første ledd fastsetter vilkårene for å få utstedt førerkort. § 15-5 om selvbetjening på Din side er relevant og ikke misvisende."
+  },
+  {
+   "id": "ko050",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_hjemmel": null,
+   "grunnlag": "Gebyrforskriften § 2 første ledd fastsetter gebyret for behandling av søknad om autorisasjon og lisens, som er det betalingen gjelder."
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+  "svar": {
+    "c0494438f9eef63b": {
+      "id": "c0494438f9eef63b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1",
+        "§7-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 7-2 første ledd gir pasienten rett til å klage til statsforvalteren, og § 7-3 stiller krav til klagens form og innhold."
+    },
+    "c193e6ee6deb0b17": {
+      "id": "c193e6ee6deb0b17",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8-6"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§8-1"
+      ],
+      "begrunnelse": "Verdipapirfondloven § 8-6 er en forskriftshjemmel om rapportplikt til sentral database, mens den konkrete AIF-rapporteringsplikten trolig følger av forskrift eller forordning; aktøren blir etter delegering/forskrift."
+    },
+    "c1d9a5e8641d6af9": {
+      "id": "c1d9a5e8641d6af9",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "[§10]",
+        "[§17]"
+      ],
+      "begrunnelse": "Statistikkloven § 12 første ledd gjelder bruk av innhentede opplysninger til offisiell statistikk, men grunnlaget for innrapporteringsplikten er § 10, og utdraget sier ikke hvem som er foreslått ansvarlig."
+    },
+    "c29e28b715bc8b6c": {
+      "id": "c29e28b715bc8b6c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-1/ledd-1",
+        "§2-2/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "[§2-6]"
+      ],
+      "begrunnelse": "Energiloven § 9-1 første ledd og kraftberedskapsforskriften § 2-2 første ledd gjelder KBO-enheter og funksjoner, men selve rapporteringsplikten følger av forskriften § 2-6 som bare er vist som overskrift."
+    },
+    "c306bff440950387": {
+      "id": "c306bff440950387",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger, og SSB er den foreslåtte ansvarlige."
+    },
+    "c31fc7a91e4e0ba9": {
+      "id": "c31fc7a91e4e0ba9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Ingen bestemmelse i utdraget om arbeidsmiljøloven nevner databehandleravtale, personopplysninger eller Statens arbeidsmiljøinstitutt, og bestemmelsene om Arbeidstilsynets tilsyn og opplysninger er ikke grunnlag for skjemaet."
+    },
+    "c4f5f1fb4ea1b301": {
+      "id": "c4f5f1fb4ea1b301",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§9-1 er en forskriftsfullmakt om støy fra luftfart, ikke en bestemmelse om klagerett, men relevant for støyspørsmålet."
+    },
+    "c54bafb2456dc212": {
+      "id": "c54bafb2456dc212",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§7",
+        "§8"
+      ],
+      "begrunnelse": "Skjemaet gjelder oppdatering av personopplysninger til Sivilforsvaret; § 7 om opplysningsplikt og § 8 om tjenesteplikt er beslektede, men ingen bestemmelse gir direkte grunnlag for innsending av slike opplysninger."
+    },
+    "c564e7f0c4c32d10": {
+      "id": "c564e7f0c4c32d10",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-7",
+        "§11-6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Søknad om tilrettelagt eksamen/examen gjelder individuelt tilrettelagt opplæring, og vedtaket treffes av kommunen eller fylkeskommunen etter sakkyndig vurdering."
+    },
+    "c627d52e74334289": {
+      "id": "c627d52e74334289",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4a/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§13",
+        "§4b",
+        "§9"
+      ],
+      "begrunnelse": "§4a/ledd-2 gir departementet, ikke statsforvalteren, myndighet til å gi kommunen forskrift om snøskuterløyper, og utdraget viser ikke hjemmel for forlenget åpning etter søknad."
+    },
+    "c7b8d32e9952548c": {
+      "id": "c7b8d32e9952548c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§9",
+        "§8",
+        "§37"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget omtaler forespørsel ved manglende fremmøte; nærmest ligger innkalling til tjeneste (§9), pålegg om tjenesteplikt (§8) og straffebestemmelsen for manglende fremmøte (§37)."
+    },
+    "c7d823ce77a7c67f": {
+      "id": "c7d823ce77a7c67f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 12 gir grunnlag for søknad om registrering til Patentstyret, og Patentstyret er en generell myndighet under Kongen/departementet."
+    },
+    "c99838b9c17c2779": {
+      "id": "c99838b9c17c2779",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg fra SSB om å gi opplysninger til offisiell statistikk, jf. § 10 første ledd, og plikten legges til SSB."
+    },
+    "ca2235d2a19c0d4e": {
+      "id": "ca2235d2a19c0d4e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§8a",
+        "§7",
+        "§8"
+      ],
+      "begrunnelse": "Oppdatering av personopplysninger fra tjenestepliktige har ikke direkte grunnlag i utdraget, men §8a om behandling av personopplysninger og §7/§8 om opplysnings- og tjenesteplikt er nærmest."
+    },
+    "ca2a7abc1d33ebe0": {
+      "id": "ca2a7abc1d33ebe0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13a-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 13 a-1 første ledd gir luftfartsmyndigheten hjemmel til å pålegge opplysningsplikt, som skjemaet for farlig gods bygger på."
+    },
+    "cb25ef50d5c1308a": {
+      "id": "cb25ef50d5c1308a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§2-1",
+        "§8-2",
+        "§1-2"
+      ],
+      "begrunnelse": "Regnskapsloven har ingen bestemmelse om årlig årsrapport til Kulturdirektoratet; pliktene gjelder årsberetning og innsending til Regnskapsregisteret."
+    },
+    "cb7f2a21f9733717": {
+      "id": "cb7f2a21f9733717",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg om å gi opplysninger til SSB, som er hjemlet i opplysningsplikten i § 10 første ledd og lagt til Statistisk sentralbyrå."
+    },
+    "cbb4ee12a8cbec93": {
+      "id": "cbb4ee12a8cbec93",
+      "hjemmel": "ja",
+      "valgt": [
+        "§39/ledd-1",
+        "§41/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§39/ledd-1 og §41/ledd-1 krever statsforvalterens samtykke til nærmere angitte disposisjoner, som er grunnlaget for søknaden om godkjenning."
+    },
+    "cc2ce4b3df25f617": {
+      "id": "cc2ce4b3df25f617",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§31"
+      ],
+      "begrunnelse": "§10 gjelder kommunens dokumentasjonsplikt og §31 tilsynsmyndighet, ikke virksomheters melding om uhell med eksplosiver."
+    },
+    "cc7fff085aa30de2": {
+      "id": "cc7fff085aa30de2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er opplysningspålegget til SSB etter § 10 første ledd, jf. annet ledd, og SSB er den som pålegger opplysningene."
+    },
+    "ce82fda739c51da3": {
+      "id": "ce82fda739c51da3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-7"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 12-7 pålegger at alle sakkyndigrapporter skal sendes Barnesakkyndig kommisjon for vurdering, som er den foreslåtte ansvarlige."
+    },
+    "ce8d0b02c9bbf85e": {
+      "id": "ce8d0b02c9bbf85e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§7",
+        "§34",
+        "§38"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget omtaler taushetserklæring; nærmest ligger opplysnings- og meldeplikten (§7), påleggskompetansen (§34) og forholdet til forvaltningsloven (§38)."
+    },
+    "cebdb2ce5210b377": {
+      "id": "cebdb2ce5210b377",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8-4",
+        "§8-16"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 8-4 og § 8-16 gjelder klareringsavgjørelser og klareringsmyndighet, men Kongen utpeker klareringsmyndighetene og teksten nevner ikke Nasjonal sikkerhetsmyndighet uttrykkelig."
+    },
+    "cecf0a37d709e6ff": {
+      "id": "cecf0a37d709e6ff",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1",
+        "§3-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5-1 pålegger registreringspliktige enheter å melde nyregistrering, og § 3-1 fastsetter registreringsplikten; registerførerrollen utøves av Enhetsregisteret."
+    },
+    "cff8362e94aa7553": {
+      "id": "cff8362e94aa7553",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-4",
+        "§6-4",
+        "§1-6"
+      ],
+      "begrunnelse": "§ 4-4 gjelder vilkår for vedtak om undersøkelse og behandling uten samtykke, ikke klage på slikt vedtak; klagereglene ligger i § 5-4 og § 6-4."
+    },
+    "cffdf5e4bcaab562": {
+      "id": "cffdf5e4bcaab562",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12a"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 12a pålegger kommunen å tilby vigsel, men ettersending av dokumentasjon er ikke grunnlaget; nærmere regler om form og registrering følger av § 15 og § 17."
+    }
+  }
+}

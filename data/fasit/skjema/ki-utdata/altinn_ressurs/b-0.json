@@ -1,0 +1,380 @@
+{
+  "svar": {
+    "0066c31138335831": {
+      "id": "0066c31138335831",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7 annet ledd er en forskriftshjemmel for melding og registrering som Kongen kan delegere, men selve registreringsgrunnlaget ligger i forskrift."
+    },
+    "00b3131e5ceebfcf": {
+      "id": "00b3131e5ceebfcf",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§19",
+        "§8"
+      ],
+      "begrunnelse": "§7 pålegger registrerte tros- og livssynssamfunn årlig rapportering, men gjelder ikke Den norske kirke og utpeker tilsynsmyndigheten, ikke Statistisk sentralbyrå."
+    },
+    "0104bdcfc2765632": {
+      "id": "0104bdcfc2765632",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§15/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§48"
+      ],
+      "begrunnelse": "§ 15 gjelder krav til attester og erklæringer, ikke innmelding av dyrehelsepersonell; grunnlaget kan ligge i autorisasjonsbestemmelsen § 48."
+    },
+    "01aa98eb19d2eb4f": {
+      "id": "01aa98eb19d2eb4f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1-6/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§1-6 første ledd gir Finanstilsynet kompetanse til å gi tilleggsgodkjenning som bærekraftsrevisor, men legger den til Finanstilsynet og ikke til den foreslåtte utgiveren."
+    },
+    "01b733d2f6e4a89b": {
+      "id": "01b733d2f6e4a89b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§2-2a",
+        "§2-3",
+        "§7-2"
+      ],
+      "begrunnelse": "Skjemaet gjelder vurdering basert på ny fristberegning, mens den foreslåtte § 7-2 gjelder klage til statsforvalteren og nasjonalt klageorgan, ikke fristberegning eller vurdering hos Helfo."
+    },
+    "022beab6203a1465": {
+      "id": "022beab6203a1465",
+      "hjemmel": "ja",
+      "valgt": [
+        "§389",
+        "§394"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§389 gir retten til å begjære gjenåpning og §394 fastsetter at begjæringen settes frem for gjenopptakelseskommisjonen, som dermed er rette mottaker."
+    },
+    "025fed796474ba59": {
+      "id": "025fed796474ba59",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§8-3",
+        "§8-4",
+        "§8-7"
+      ],
+      "begrunnelse": "§7-4 gjelder anmodning om tilsyn til statsforvalteren, ikke henvendelse til Pasient- og brukerombudet, mens ombudets oppgaver og behandling av henvendelser trolig står i kapittel 8."
+    },
+    "027b109f8d657523": {
+      "id": "027b109f8d657523",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-3/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 2-3/ledd-1 gir rett til fornyet vurdering i spesialisthelsetjenesten, ikke rett til å få vurdert en sak hos Helfo basert på ny fristberegning."
+    },
+    "02a77be1b8005666": {
+      "id": "02a77be1b8005666",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§21-6 gjelder overtredelsesgebyr for brudd på EMIR og gir ikke grunnlag for melding om unntak fra rapporteringsplikten."
+    },
+    "03481667978bb16a": {
+      "id": "03481667978bb16a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er opplysningsplikt etter pålegg fra SSB, jf. § 10 første ledd, og kompetansen ligger hos Statistisk sentralbyrå."
+    },
+    "0387243fdf6f1d42": {
+      "id": "0387243fdf6f1d42",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Arbeidsmiljøloven har ingen bestemmelser om godkjenningsordningen for renhold; verken tilsyns- eller godkjenningshjemler dekker henvendelsesskjemaet, og loven regulerer ikke ordningen."
+    },
+    "061addd02a96dfea": {
+      "id": "061addd02a96dfea",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§3-1",
+        "§2-19",
+        "§2-3"
+      ],
+      "begrunnelse": "§2-7 gjelder konsesjon som bank, ikke tillatelse til låneformidlingsvirksomhet; søknadsbestemmelsen §3-1 og beslektede paragrafer må undersøkes."
+    },
+    "072c0854c61f918a": {
+      "id": "072c0854c61f918a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-5"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§3-5 pålegger de regionale helseforetakene å sørge for utdanningsbehovet, men gjelder ikke registrering eller godkjenning av utdanningsvirksomheter."
+    },
+    "07de133f4ada3fe7": {
+      "id": "07de133f4ada3fe7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§10"
+      ],
+      "begrunnelse": "§12/ledd-1 regulerer bare SSBs bruk av innhentede opplysninger, mens selve grunnlaget for innhentingen er opplysningsplikten i §10."
+    },
+    "087b5f2e79a40eae": {
+      "id": "087b5f2e79a40eae",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§14",
+        "§29"
+      ],
+      "begrunnelse": "§23/ledd-1 gir Mattilsynet tilsyns- og vedtakskompetanse, men ikke selv grunnlaget for en registreringsplikt for produksjon, import og engros salg av matkontaktmaterialer."
+    },
+    "08a58a5d63376cad": {
+      "id": "08a58a5d63376cad",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-2/ledd-1",
+        "§7-3"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 7-2 første ledd gir klagerett til statsforvalteren (og klagen sendes den som traff vedtaket), men teksten legger ikke kompetansen til Helse Møre og Romsdal."
+    },
+    "08e8316436324e80": {
+      "id": "08e8316436324e80",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1-7/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§1-7 første ledd legger bevillingskompetansen for salg og skjenking til kommunen, og skjemaet gjelder søknad om slik bevilling."
+    },
+    "0940aadfa23a1a70": {
+      "id": "0940aadfa23a1a70",
+      "hjemmel": "ja",
+      "valgt": [
+        "§60/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 60 første ledd gir fordringshaver rett til å begjære konkurs, og § 66 krever at begjæringen fremsettes skriftlig for tingretten."
+    },
+    "09458e1c692942f6": {
+      "id": "09458e1c692942f6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§16"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§16 gir departementet hjemmel til å pålegge regionale helseforetak, helseforetak, fylkeskommuner og kommuner å innrapportere data til statistikk."
+    },
+    "0a150788d650e993": {
+      "id": "0a150788d650e993",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§48/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§48a",
+        "§51",
+        "§53"
+      ],
+      "begrunnelse": "§48 lister opp autorisasjonsgrupper, men grunnlaget for søknad om bekreftelse av læringsmål ligger i §48a om vilkår for autorisasjon og §53 om tildeling; skjemaet gjelder læringsmål, ikke selve autorisasjonen."
+    },
+    "0ac62ab81c386b79": {
+      "id": "0ac62ab81c386b79",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 2-1 første ledd gir plikt til å utarbeide årsberetning, men ikke grunnlaget for innrapportering av årsrapport til Kulturdirektoratet."
+    },
+    "0b2a12261200b7a0": {
+      "id": "0b2a12261200b7a0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "[§7]",
+        "[§14]"
+      ],
+      "begrunnelse": "Registreringen av sjokolade-, honning- og sukkervareproduksjon har ikke grunnlag i matloven § 23 om tilsyn og vedtak, men må bygge på forskrift gitt med hjemmel i §§ 7 eller 14."
+    },
+    "0baa9e9476b111b6": {
+      "id": "0baa9e9476b111b6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er SSBs innhenting av opplysninger om omsetning, kostnader og investeringer, som er direkte hjemlet i opplysningsplikten etter § 10 første ledd."
+    },
+    "0c20080691c5c0f8": {
+      "id": "0c20080691c5c0f8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§16/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Retten til barnehageplass etter søknad er hjemmelen, men teksten legger den til kommunen, ikke til den foreslåtte ansvarlige som sådan."
+    },
+    "0c23b0c4010989be": {
+      "id": "0c23b0c4010989be",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-4"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger opplysningsplikt til Statistisk sentralbyrå og fjerde ledd gir byrået kompetanse til å fastsette måten opplysningene skal gis på."
+    },
+    "0cb97f9645d2a23c": {
+      "id": "0cb97f9645d2a23c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 13 er en forskriftshjemmel til departementet, ikke selve grunnlaget for søknad om forlenget åpning av snøskuterløype."
+    },
+    "0d228c2ecf0a957d": {
+      "id": "0d228c2ecf0a957d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§30",
+        "§44",
+        "§46"
+      ],
+      "begrunnelse": "Ingen av paragrafene i akvakulturdriftsforskriften gjelder rapportering av algeanalyser; §30 om alger gjelder tiltak ved fare for skade, og verken Havforskningsinstituttet eller noen myndighet er nevnt som mottaker."
+    },
+    "0d9eed3127e9698a": {
+      "id": "0d9eed3127e9698a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§53 gir Helsedirektoratet kompetanse til å tildele spesialistgodkjenning, og §76 gjelder overgangsordninger for eldre ordninger."
+    },
+    "0db1191e53e968b2": {
+      "id": "0db1191e53e968b2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§3-7"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget gjelder utbetaling av deponerte klient- og bomidler; § 3-7 om statens bank er bare beslektet."
+    },
+    "0e4cc6bc45c641c4": {
+      "id": "0e4cc6bc45c641c4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-4",
+        "§12-5"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§12-4 og §12-5 gir plikter for ansatte på skolen, ikke en plikt for kommunen som foreslått ansvarlig."
+    },
+    "0e8a2897651eec7d": {
+      "id": "0e8a2897651eec7d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-6",
+        "§10-1",
+        "§4-11"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder tilskudd til FoU for nettselskaper; en tilskuddsordning må eventuelt følge av forskrift gitt med hjemmel i §10-6, og teksten sier ikke hvem som forvalter den."
+    },
+    "0f7d1a25a89f0e74": {
+      "id": "0f7d1a25a89f0e74",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Løyvestyresmakta kan sette vilkår for løyvet, noe som er beslektet med garantistillelse, men bestemmelsen gjelder ikke selve garantien."
+    },
+    "0f8912252c29668d": {
+      "id": "0f8912252c29668d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§20-5"
+      ],
+      "begrunnelse": "§13-6 gjelder risikovurdering, ikke melding om brudd på gjenopprettingsindikatorer; §20-5 om gjenopprettingsplan kan være nærmere grunnlag."
+    },
+    "0fc19281c52e419d": {
+      "id": "0fc19281c52e419d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§3-2",
+        "§3-3"
+      ],
+      "begrunnelse": "Skjemaet gjelder søknad om akkreditering av studietilbud til NOKUT, og hverken den foreslåtte delegeringsbestemmelsen §4-2 eller de øvrige utdragene gir grunnlaget; det ligger i §3-2 og §3-3, men tegnene i utdraget viser at det er NOKUT selv (ikke et delegert organ) som akkrediterer."
+    },
+    "0ff6d0269ee625da": {
+      "id": "0ff6d0269ee625da",
+      "hjemmel": "ja",
+      "valgt": [
+        "§118/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skifteattest og vilkårene for privat skifte etter § 118 utstedes av retten, ikke av Digitaliseringsdirektoratet."
+    }
+  }
+}

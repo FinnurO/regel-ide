@@ -1,0 +1,479 @@
+{
+  "svar": {
+    "e06f8446f53bbc0a": {
+      "id": "e06f8446f53bbc0a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som tanntekniker etter helsepersonelloven."
+    },
+    "e0bd1a44f4cd88e5": {
+      "id": "e0bd1a44f4cd88e5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "8-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Innsending av regnskapsfiler til kontroll hos Skatteetaten etter opplysningsplikten i skatteforvaltningsloven."
+    },
+    "e15103ae3151a698": {
+      "id": "e15103ae3151a698",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "eiendomsmeglingsloven",
+          "lovdata_id": "LOV-2007-06-29-73",
+          "paragraf": "2-7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om godkjenning som eiendomsmegler etter eiendomsmeglingsloven § 2-7."
+    },
+    "e173db1559a3c9d0": {
+      "id": "e173db1559a3c9d0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "22",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig KOSTRA-rapportering for kommunale formålsbygg."
+    },
+    "e17ce9bbd50d6197": {
+      "id": "e17ce9bbd50d6197",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skattebetalingsloven",
+          "lovdata_id": "LOV-2005-06-17-67",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjema om livsopphold ved motregning i krav fra Skatteetaten."
+    },
+    "e2c42cc263049f63": {
+      "id": "e2c42cc263049f63",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "dyreavlsforskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Godkjenning av oksestasjon etter dyreavlsforskriften, behandles av Mattilsynet."
+    },
+    "e3a79fa118a452f9": {
+      "id": "e3a79fa118a452f9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "betalingssystemloven",
+          "lovdata_id": "LOV-2019-12-20-109",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Utgått konsolidert rapporteringsskjema om MREL og TLAC til Finanstilsynet."
+    },
+    "e451182ae2881775": {
+      "id": "e451182ae2881775",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges vassdrags- og energidirektorat",
+      "hjemler": [
+        {
+          "lov": "damsikkerhetsforskriften",
+          "lovdata_id": "FOR-2009-12-18-1600",
+          "paragraf": "3-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av fagansvarlig damsikkerhet etter damsikkerhetsforskriften § 3-5."
+    },
+    "e47498fec6e6d921": {
+      "id": "e47498fec6e6d921",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr",
+          "lovdata_id": "FOR-2013-06-19-739",
+          "paragraf": "14 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om godkjenning som elektriker etter forskrift om elektroforetak § 14a."
+    },
+    "e4a411ce09510b04": {
+      "id": "e4a411ce09510b04",
+      "art": "tilskudd",
+      "ansvarlig": "Husbanken",
+      "hjemler": [
+        {
+          "lov": "husbankloven",
+          "lovdata_id": "LOV-2000-02-24-10",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Lån og tilskudd fra Husbanken bygger på husbankloven og årlige budsjettvedtak, men paragrafen er usikker."
+    },
+    "e6423e6990afe04a": {
+      "id": "e6423e6990afe04a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "22",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig KOSTRA-rapportering for fylkeskommunale formålsbygg."
+    },
+    "e685df8bd19eb01e": {
+      "id": "e685df8bd19eb01e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "folkeregisterloven",
+          "lovdata_id": "LOV-2016-12-09-88",
+          "paragraf": "9-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om skattemessig bostedsbekreftelse behandles av Skatteetaten etter folkeregisterloven."
+    },
+    "e69c58e00d382ffb": {
+      "id": "e69c58e00d382ffb",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om øremerkede tilskuddsmidler, som typisk bygger på budsjettvedtak og ikke en lovhjemmel."
+    },
+    "e6b367e591efe986": {
+      "id": "e6b367e591efe986",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til verdensarvområdene bygger på budsjettvedtak, uten klar lovhjemmel."
+    },
+    "e780d60c4f4cd3e0": {
+      "id": "e780d60c4f4cd3e0",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd ved svikt i honningproduksjon, en budsjettordning uten påvist lovhjemmel."
+    },
+    "e79171053fa93e52": {
+      "id": "e79171053fa93e52",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som radiograf behandles av Helsedirektoratet etter helsepersonelloven."
+    },
+    "e7a02766dd1ee23d": {
+      "id": "e7a02766dd1ee23d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "45",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som taksidermist hos Miljødirektoratet etter viltloven."
+    },
+    "e7b520b5f1bc853a": {
+      "id": "e7b520b5f1bc853a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges vassdrags- og energidirektorat (NVE)",
+      "hjemler": [
+        {
+          "lov": "vass- og energilovgivningen",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tjeneste for konsesjonssaker etter vassdrags- og energilovgivningen."
+    },
+    "e805edc965d9573e": {
+      "id": "e805edc965d9573e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse til å drive pensjonsforetak gis av Finanstilsynet etter finansforetaksloven."
+    },
+    "e840836f21df2945": {
+      "id": "e840836f21df2945",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr",
+          "lovdata_id": "FOR-2013-06-19-739",
+          "paragraf": "14a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning som heismontør etter forskrift om elektroforetak § 14a, behandlet av DSB."
+    },
+    "e8e65ea7f8b83680": {
+      "id": "e8e65ea7f8b83680",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeids- og velferdsetaten",
+      "hjemler": [
+        {
+          "lov": "arbeidsmarkedsloven",
+          "lovdata_id": "LOV-2004-06-10-62",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Arbeidsgivers meldeplikt ved masseoppsigelser og permitteringer er lovpålagt, men presis hjemmel er usikker."
+    },
+    "e9e1a0745b24c000": {
+      "id": "e9e1a0745b24c000",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "forsikringsvirksomhetsloven",
+          "lovdata_id": "LOV-2015-06-10-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av solvensmarginkrav for livsforsikringsselskaper til Finanstilsynet."
+    },
+    "ea09ca16780338fa": {
+      "id": "ea09ca16780338fa",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forvaltningsloven",
+          "lovdata_id": "LOV-1967-02-10-00",
+          "paragraf": "28",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på enkeltvedtak om tilskudd eller personlig sertifikat fra Sjøfartsdirektoratet."
+    },
+    "ea3a5b5556ba9654": {
+      "id": "ea3a5b5556ba9654",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "reindriftsloven",
+          "lovdata_id": "LOV-2007-06-15-40",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om endringer i siidaandelen etter reindriftsloven."
+    },
+    "ea47336dbfdb8120": {
+      "id": "ea47336dbfdb8120",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "viltloven",
+          "lovdata_id": "LOV-1981-05-29-38",
+          "paragraf": "46",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Betaling av jegeravgift er vilkår for jakt etter viltloven."
+    },
+    "ea741538efe11d0e": {
+      "id": "ea741538efe11d0e",
+      "art": "annet",
+      "ansvarlig": "Lillestrøm kommune",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Generell henvendelse til kommunen uten hjemmel i lov eller forskrift."
+    },
+    "eb04ad30f0eb1cb1": {
+      "id": "eb04ad30f0eb1cb1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges vassdrags- og energidirektorat",
+      "hjemler": [
+        {
+          "lov": "energiloven",
+          "lovdata_id": "LOV-1990-06-29-50",
+          "paragraf": "9-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering fra nettselskap med anleggskonsesjon etter energiloven."
+    },
+    "ecd2b0430e64e81f": {
+      "id": "ecd2b0430e64e81f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skipssikkerhetsloven",
+          "lovdata_id": "LOV-2007-02-16-9",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Sertifikat for fiske- og fangstfartøy utstedt av Sjøfartsdirektoratet etter skipssikkerhetsloven, men eksakt paragraf er ikke oppgitt."
+    },
+    "ed3f9b8ed2ac9531": {
+      "id": "ed3f9b8ed2ac9531",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Utgått rapporteringsskjema (KRT-1088) til Finanstilsynet; usikker på gjeldende hjemmel."
+    },
+    "ed98d276136ae12c": {
+      "id": "ed98d276136ae12c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finanstilsynsloven",
+          "lovdata_id": "LOV-2022-06-17-43",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering om kapitaldekning til Finanstilsynet for kredittinstitusjoner."
+    },
+    "eddff5ff5b7c2373": {
+      "id": "eddff5ff5b7c2373",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for høyere utdanning og kompetanse",
+      "hjemler": [
+        {
+          "lov": "forskrift om godkjenning av utenlandsk utdanning",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om godkjenning av lærerkvalifikasjon, trolig etter godkjenningsforskrift."
+    },
+    "ee17538383c259bd": {
+      "id": "ee17538383c259bd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "trafikkopplæringsforskriften",
+          "lovdata_id": "FOR-2004-10-01-1339",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning som trafikklærer er enkeltvedtak etter trafikkopplæringsforskriften kapittel 6, behandlet av Statens vegvesen."
+    },
+    "ef865fcc4568ef87": {
+      "id": "ef865fcc4568ef87",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "regnskapsloven",
+          "lovdata_id": "LOV-1998-07-17-56",
+          "paragraf": "3-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av konsernstruktur i Enhetsregisteret/Regnskapsregisteret, hjemmel usikker."
+    },
+    "efb5215b8c6b9f65": {
+      "id": "efb5215b8c6b9f65",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning med Bergmesteren for Svalbard",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2025-06-20-107",
+          "paragraf": "1-8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om driftskonsesjon etter mineralloven, med lenke til § 1-8."
+    }
+  }
+}

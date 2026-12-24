@@ -1,0 +1,302 @@
+{
+  "svar": {
+    "a002ff5b688bdec8": {
+      "id": "a002ff5b688bdec8",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "Utdraget gjelder bare avgift for myndighetenes tilsyn, ikke godkjenning av personer som utfører offentlig tilsyn, og ansvaret ligger ikke hos DSB i teksten."
+    },
+    "a0849b4b1ba54219": {
+      "id": "a0849b4b1ba54219",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-10",
+        "§7-11"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Det kreves autorisasjon fra Miljødirektoratet for å preparere vilt, og autorisasjon utstedes etter § 7-11."
+    },
+    "a309eace19099d3a": {
+      "id": "a309eace19099d3a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§7 er en forskriftshjemmel om krav til tillatelse, mens selve godkjenningsordningen for dyreforsøk ikke fremgår av utdraget; §13 om forsøk er ikke vist."
+    },
+    "a3f65847c331e1bc": {
+      "id": "a3f65847c331e1bc",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§15"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§15 gir departementet kompetanse til å gi bestemmelser om kjennemerker, men selve ordningen med personlige bilskilt følger av forskrift."
+    },
+    "a4c4668c9072042d": {
+      "id": "a4c4668c9072042d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-3/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§4-5"
+      ],
+      "begrunnelse": "Valgloven har bestemmelser om manntall og valgstyrer, men ingen bestemmelse i utdraget regulerer registrering av valgansvarlige; departementet har kompetansen, ikke Valgdirektoratet."
+    },
+    "a57989acdabfab3b": {
+      "id": "a57989acdabfab3b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4-1",
+        "§2-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 4-1 og § 2-2 gjelder omsetningskonsesjon og søknad, men bestemmelsen om fastsettelse av overføringstariffer finnes ikke i utdraget."
+    },
+    "a6419c287f4368b3": {
+      "id": "a6419c287f4368b3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§6",
+        "§13",
+        "§25"
+      ],
+      "begrunnelse": "Skjemaet gjelder løyve til persontransport i rute, mens de viste bestemmelsene omfatter fartøyløyve, løyveplikt for motorvogn og tildeling av løyve; selve grunnlaget for ruteløyve med motorvogn finnes i § 6."
+    },
+    "a70df6f3b94e5c53": {
+      "id": "a70df6f3b94e5c53",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4b/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 4b/ledd-1 gir tilsynsmyndigheten enkeltvedtakskompetanse, men utdraget viser ikke selve meldeplikten for farlige produkter."
+    },
+    "a7133079f5628964": {
+      "id": "a7133079f5628964",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5-14/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§4-1",
+        "§5-2"
+      ],
+      "begrunnelse": "§5-14/ledd-1 gjelder bare gebyret for søknad om godkjenning, ikke selve godkjenningskompetansen til Statens vegvesen, som følger av §5-2 i oversikten."
+    },
+    "a726553be46c778d": {
+      "id": "a726553be46c778d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 12 gir Kongen hjemmel til å gi forskrifter om kvalifikasjonskrav for arbeid på elektrisk utstyr, som er relevant for samtykket, men selve grunnlaget for samtykkeordningen ligger i forskrift."
+    },
+    "a7a782e17c160da5": {
+      "id": "a7a782e17c160da5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§22-3/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§22-3 første ledd gir arbeidsgiver rett til å kreve ytelsen utbetalt til seg, og utbetalingskompetansen ligger hos Arbeids- og velferdsetaten (generell myndighet)."
+    },
+    "a8f34c2c6d40ce21": {
+      "id": "a8f34c2c6d40ce21",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2-7",
+        "§2-1",
+        "§11-2"
+      ],
+      "begrunnelse": "Ingen av de utdragne bestemmelsene gir grunnlag for konsesjon til offentlige mobilkommunikasjonsnett; § 2-7 om tillatelse til prosjektering mv. og § 2-1 om registreringsplikt kan være nærliggende."
+    },
+    "a9e279d85ed371aa": {
+      "id": "a9e279d85ed371aa",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§11",
+        "§12",
+        "§3"
+      ],
+      "begrunnelse": "§ 14a gjelder bare gebyr for behandling av søknad om godkjenning av yrkeskvalifikasjoner, mens selve godkjenningsgrunnlaget for energioperatør ligger i § 11 og § 12, og DSB er angitt som mottaker."
+    },
+    "aa1c1d3c0e5fd7b3": {
+      "id": "aa1c1d3c0e5fd7b3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§21",
+        "§63",
+        "§64"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget regulerer godkjenning av organisasjon som krever inn og fordeler vederlag for offentlig fremføring av lydopptak; §21 og §§63–64 er nærmest."
+    },
+    "aa34e103a61ea71c": {
+      "id": "aa34e103a61ea71c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§7-29"
+      ],
+      "begrunnelse": "§ 7-29 gjelder sertifikat for tjenestegjørende personer, ikke godkjenning av verksteder, og utdraget inneholder ingen bestemmelse om slik godkjenning."
+    },
+    "aa4f1716210ca408": {
+      "id": "aa4f1716210ca408",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§14-4",
+        "§15-9"
+      ],
+      "begrunnelse": "§ 11-1 gir plikt til å beregne og betale merverdiavgift og viser til skattemelding etter skatteforvaltningsloven, men bestemmelsen om den forenklede VOEC-ordningen ligger i § 14-4 og forskrift."
+    },
+    "aa9828c0602c0c4e": {
+      "id": "aa9828c0602c0c4e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5-1 første ledd krever konsesjon for å bygge, eie eller drive fjernvarmeanlegg, og konsesjonsmyndigheten er departementet (delegert til NVE)."
+    },
+    "ab7b1ef9dda135e6": {
+      "id": "ab7b1ef9dda135e6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-6"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§28-1"
+      ],
+      "begrunnelse": "Skoleinnmeldingen gjelder tildeling av skoleplass, som reguleres av § 2-6 om hvilken skole eleven skal gå på, mens selve innmeldingsplikten ikke fremgår av utdraget; kommunen er rett aktør."
+    },
+    "ac64ed049e068488": {
+      "id": "ac64ed049e068488",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§1",
+        "§2",
+        "§7"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gjelder utførselslisens; § 1 og § 7 gir Kongens/departementets forskrifts- og kontrollkompetanse, og lisensordningen følger trolig av forskrift."
+    },
+    "ac92489a3c874ea3": {
+      "id": "ac92489a3c874ea3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§2-1 første ledd pålegger registrering i Merverdiavgiftsregisteret, og registreringskompetansen utøves av skattekontoret, som hører under den foreslåtte Skatteetaten."
+    },
+    "ae2302bb73b6e482": {
+      "id": "ae2302bb73b6e482",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11A-4/ledd-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§11A-4 gjelder tilleggsstønader ved arbeidsrettede tiltak, men ikke tilskudd til ekspertbistand, og ledd 4 er bare en forskriftshjemmel til departementet."
+    },
+    "aeafdf2718259bd7": {
+      "id": "aeafdf2718259bd7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§15",
+        "§4",
+        "§6"
+      ],
+      "begrunnelse": "§20 gir adgang til å ettergi purregebyr ved forsinket betaling, men ingen bestemmelse i utdraget regulerer klage over slikt gebyr."
+    },
+    "aede6c8bebe711c5": {
+      "id": "aede6c8bebe711c5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§22 om tilbakebetaling av feilutbetalte ytelser gjelder ikke refusjonskrav for arbeid med bistand."
+    },
+    "af05232ec8e567cf": {
+      "id": "af05232ec8e567cf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10",
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd gir Statistisk sentralbyrå rett til å pålegge opplysningsplikt for utarbeiding av offisiell statistikk, som dekker kostnadsindeksen."
+    },
+    "af2db95abb5a3f24": {
+      "id": "af2db95abb5a3f24",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8-2"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§10-1"
+      ],
+      "begrunnelse": "Energimerking og energiattest er regulert i § 8-2, men paragrafen gjelder plikten til å innhente attest ved salg og utleie, ikke selve skjemaet for energimerking, og tilsynskompetansen ligger til NVE etter § 10-1."
+    },
+    "afaa9eab596ea0c2": {
+      "id": "afaa9eab596ea0c2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§25",
+        "§17"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§25 pålegger vannverkseieren å rapportere analyseresultatene, og §17 registrering på skjema fastsatt av Mattilsynet; plikten legges til vannverkseieren, mens skjemaet fastsettes av Mattilsynet."
+    },
+    "aff32ae3802e7cac": {
+      "id": "aff32ae3802e7cac",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Ingen av bestemmelsene i petroleumsloven gjelder kvartalsrapportering av lagerhold for raffinerte petroleumsprodukter eller engroshandel med drivstoff."
+    }
+  }
+}

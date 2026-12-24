@@ -1,0 +1,1236 @@
+{
+ "fro": "20261224:altinn:ki-hjemmel",
+ "nokkel": [
+  {
+   "id": "kr001",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "37b6230d-fb7f-4405-b7a5-1df324063db4",
+   "ekstern_id": "app_digdir_oed",
+   "kontroll": "delvis",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/14/21/nor/§88a"
+   ]
+  },
+  {
+   "id": "kr002",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "6626f088-7c11-4515-9ce4-71ab6170f0cf",
+   "ekstern_id": "app_ssb_ra0851-01",
+   "kontroll": "ja",
+   "konfidens": null,
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-4"
+   ]
+  },
+  {
+   "id": "kr003",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "e3e95995-9c5c-4671-8e14-0eb4683d8c0f",
+   "ekstern_id": "app_dat_overtid-soknad",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2005/06/17/62/nor/§10-6/ledd-6"
+   ]
+  },
+  {
+   "id": "kr004",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "415f580f-9559-4918-a6b6-f5e5fa169380",
+   "ekstern_id": "app_mat_mattilsynet-kosmetikk",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2005/12/21/126/nor/§6"
+   ]
+  },
+  {
+   "id": "kr005",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "037522aa-de8e-40d1-ae6e-36d4c896b037",
+   "ekstern_id": "app_krt_krt-3005a-1",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2020/12/18/2988/nor/§1-6/ledd-1"
+   ]
+  },
+  {
+   "id": "kr006",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "8d18b332-a15c-4a19-b29b-1d806f1c479e",
+   "ekstern_id": "app_ssb_ra1407-01",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2"
+   ]
+  },
+  {
+   "id": "kr007",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "5ea8982e-7b69-4d59-9b22-6fb43214ee0a",
+   "ekstern_id": "app_dibk_mb-v3",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-10/ledd-3"
+   ]
+  },
+  {
+   "id": "kr008",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "c00ef46e-007d-407f-8f27-05921d8c56b5",
+   "ekstern_id": "app_srf_fufinn-behovskartlegging",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2010/03/26/9/nor/§56/ledd-1",
+    "https://lovdata.no/eli/lov/2010/03/26/9/nor/§57/ledd-1"
+   ]
+  },
+  {
+   "id": "kr009",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "0faa6d5f-74a4-454d-8c09-7af7c414ad24",
+   "ekstern_id": "app_mat_mattilsynet-baker-konditorvare",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2003/12/19/124/nor/§7/ledd-2"
+   ]
+  },
+  {
+   "id": "kr010",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "27610a82-19e4-432e-9319-649ed43a6842",
+   "ekstern_id": "app_hdir_pobo-henvendelser",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1999/07/02/63/nor/§8-4/ledd-1"
+   ]
+  },
+  {
+   "id": "kr011",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "99ad655e-76f4-45b6-bba1-90925c4484d6",
+   "ekstern_id": "app_fd_grunnrente-rapportering",
+   "kontroll": "delvis",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/06/37/nor/§37",
+    "https://lovdata.no/eli/lov/2008/06/06/37/nor/§39"
+   ]
+  },
+  {
+   "id": "kr012",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "bc2b268e-ab69-4831-9b0f-637bf7aa1b95",
+   "ekstern_id": "app_nfk_kommunal-vielse-dokumentasjon",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1991/07/04/47/nor/§12a"
+   ]
+  },
+  {
+   "id": "kr013",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "a921720b-0077-41b2-991f-14710865a4de",
+   "ekstern_id": "app_skd_formueinntekt-skattemelding-v2",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2"
+   ]
+  },
+  {
+   "id": "kr014",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "dbc24282-74d5-4df9-a023-de2d3ce02a66",
+   "ekstern_id": "app_dsb_melding-om-elulykke",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1929/05/24/4/nor/§3/ledd-1"
+   ]
+  },
+  {
+   "id": "kr015",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "05cd0939-0ff4-4722-9f3f-9b8a30f914f9",
+   "ekstern_id": "app_ssb_ra0820-01",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2"
+   ]
+  },
+  {
+   "id": "kr016",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "02c1493b-18cf-474f-b58e-6e88821a870a",
+   "ekstern_id": "app_oed_havvind-utsira-nord",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2010/06/04/21/nor/§2-3"
+   ]
+  },
+  {
+   "id": "kr017",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "9b0cbd87-b98e-4614-9263-f9e4df08b9c1",
+   "ekstern_id": "app_ssb_ra0843-01",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2"
+   ]
+  },
+  {
+   "id": "kr018",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "37a47da3-a6f0-4d0f-a0f2-9ea9c3fbd91e",
+   "ekstern_id": "app_dsb_siv-1013-svar-kurs",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2010/06/25/45/nor/§9"
+   ]
+  },
+  {
+   "id": "kr019",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "747c242e-e46b-4521-a3bb-dc6077073803",
+   "ekstern_id": "app_hdir_dispensasjon-fra-taushetsplikt",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2014/06/20/43/nor/§19e"
+   ]
+  },
+  {
+   "id": "kr020",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "78c3e50e-aa40-4145-b08c-999fc480a5e5",
+   "ekstern_id": "app_dibk_es-v2",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§20-1/ledd-1"
+   ]
+  },
+  {
+   "id": "kr021",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "dc5f1ddf-2d7a-4165-8922-60f53de88bce",
+   "ekstern_id": "app_ssb_rs0297-01",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2"
+   ]
+  },
+  {
+   "id": "kr022",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "c21b48c0-867c-4896-b361-04564dce8f7b",
+   "ekstern_id": "app_ssb_ra0825-01",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+   ]
+  },
+  {
+   "id": "kr023",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "318d4370-0bd1-4baf-b543-e79f67f8ef20",
+   "ekstern_id": "app_dibk_ko-v2",
+   "kontroll": "delvis",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§24-2",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§24-1"
+   ]
+  },
+  {
+   "id": "kr024",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "812ef482-f9e3-419c-b759-ffdcebaaea1a",
+   "ekstern_id": "app_hemit_fakturaklage-hmr-hf",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1"
+   ]
+  },
+  {
+   "id": "kr025",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "4ccfda6a-d654-4b65-aaf3-b27312609e03",
+   "ekstern_id": "app_dibk_uttalelse-hoffe",
+   "kontroll": "ja",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§12-10/ledd-1"
+   ]
+  },
+  {
+   "id": "kr026",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "299fb29b-e852-455c-be25-c92312ab80af",
+   "ekstern_id": "app_ssb_ra1407-02",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1",
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-2"
+   ]
+  },
+  {
+   "id": "kr027",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "7afd4fac-b0a0-474e-8a41-eeaa5f87c8b3",
+   "ekstern_id": "app_ssb_ra0827-01",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+   ]
+  },
+  {
+   "id": "kr028",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "cb5d05c1-ef52-4d32-a423-d0db245466e0",
+   "ekstern_id": "app_pat_correspondence",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1967/12/15/9/nor/§8"
+   ]
+  },
+  {
+   "id": "kr029",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "95e03a28-5c22-4664-97e6-a22a60c7436e",
+   "ekstern_id": "app_dihe_soknad-bevillinger",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7/ledd-1"
+   ]
+  },
+  {
+   "id": "kr030",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "7f032be0-7e36-4bc8-b9a5-cdda43e66bcf",
+   "ekstern_id": "app_mat_mattilsynet-vegetabilier",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2003/12/19/124/nor/§23/ledd-1"
+   ]
+  },
+  {
+   "id": "kr031",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "70c33880-d98b-4100-97a5-d644e802d4a5",
+   "ekstern_id": "app_dibk_an-v2",
+   "kontroll": "delvis",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§23-8",
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§23-4"
+   ]
+  },
+  {
+   "id": "kr032",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "5ff9b0fa-3c05-4f5a-a66d-f064ef8ad01a",
+   "ekstern_id": "app_pat_prioritetsbevis",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1967/12/15/9/nor/§8",
+    "https://lovdata.no/eli/lov/1967/12/15/9/nor/§68"
+   ]
+  },
+  {
+   "id": "kr033",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "f69bd36d-c0bc-4d2e-bda1-7adee6f25d5b",
+   "ekstern_id": "app_pat_varemerke",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2010/03/26/8/nor/§12"
+   ]
+  },
+  {
+   "id": "kr034",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "ade87c19-4fa7-41b2-a715-450a2e0d2eea",
+   "ekstern_id": "app_brg_starteogdrive",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2025/06/20/106/nor/§2-1/ledd-1"
+   ]
+  },
+  {
+   "id": "kr035",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "a9a81e7b-e2a4-4ac3-bad9-34788167102d",
+   "ekstern_id": "app_hdir_avtale-om-direkteoppgjoer",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1997/02/28/19/nor/§22-2"
+   ]
+  },
+  {
+   "id": "kr036",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "28dd03f7-11b7-4388-a31f-6b346039dc01",
+   "ekstern_id": "app_ssb_ra1100-01",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+   ]
+  },
+  {
+   "id": "kr037",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "8208c9a4-bbc6-4de0-9bfd-0b16f65bda26",
+   "ekstern_id": "app_nkr_fastregnskapsrapportering",
+   "kontroll": "delvis",
+   "konfidens": "lav",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1998/07/17/56/nor/§2-1/ledd-1"
+   ]
+  },
+  {
+   "id": "kr038",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "7d60b8ea-e83b-4df9-8e71-ada1f720b98d",
+   "ekstern_id": "app_ssb_ra0351-02",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+   ]
+  },
+  {
+   "id": "kr039",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "d8befa6c-05ff-440e-be2a-e329aca5d1d8",
+   "ekstern_id": "app_dmf_driftsrapportering",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2025/06/20/107/nor/§7-3"
+   ]
+  },
+  {
+   "id": "kr040",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "996b8587-9471-4b76-ba3d-e5e9faeca31f",
+   "ekstern_id": "app_lt_noise-complaint",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1993/06/11/101/nor/§9-1/ledd-1"
+   ]
+  },
+  {
+   "id": "kr041",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "3eb8ae42-47d7-484c-89f9-66a9656e9069",
+   "ekstern_id": "app_dibk_varselplanoppstartuttalelse-v3",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§12-8/ledd-1"
+   ]
+  },
+  {
+   "id": "kr042",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "2bfa7a86-68f0-423b-952e-653184cf6aa3",
+   "ekstern_id": "app_krt_krt-1160a-1",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2011/11/25/44/nor/§8-6"
+   ]
+  },
+  {
+   "id": "kr043",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "53adf804-4f13-4945-910c-6a5517fe5a28",
+   "ekstern_id": "app_pat_spc",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1967/12/15/9/nor/a8/ledd-1",
+    "https://lovdata.no/eli/lov/1967/12/15/9/nor/a8/ledd-3"
+   ]
+  },
+  {
+   "id": "kr044",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "00025abf-ac5d-4de0-bcbe-858ee78b5037",
+   "ekstern_id": "app_vigo_drosjeloyve",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2002/06/21/45/nor/§4/ledd-1"
+   ]
+  },
+  {
+   "id": "kr045",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "9210c4e2-6e39-470c-8b19-65c9f08b4921",
+   "ekstern_id": "app_udi_kjaerestebesok",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/05/15/35/nor/§9",
+    "https://lovdata.no/eli/lov/2008/05/15/35/nor/§10"
+   ]
+  },
+  {
+   "id": "kr046",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "bec5a67f-8be0-439a-8842-17e338aae0e5",
+   "ekstern_id": "app_krt_krt-3011a-1",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2015/04/10/17/nor/§3-1/ledd-1"
+   ]
+  },
+  {
+   "id": "kr047",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "4b362916-5593-4d8b-88fb-bf7bf7e7f7ad",
+   "ekstern_id": "app_nkr_faststatistikk",
+   "kontroll": "delvis",
+   "konfidens": null,
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+   ]
+  },
+  {
+   "id": "kr048",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "f9f39871-9098-4eb1-9636-51a13869e2cb",
+   "ekstern_id": "app_staf_rapp-advokat-arbeidsoppgave",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1980/06/13/35/nor/§3"
+   ]
+  },
+  {
+   "id": "kr049",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "7b4de9f3-5e2f-4e92-a0a7-08629462cb75",
+   "ekstern_id": "app_hdir_fjerning-av-produkter",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1997/02/28/19/nor/§5-14",
+    "https://lovdata.no/eli/lov/1997/02/28/19/nor/§21-11a"
+   ]
+  },
+  {
+   "id": "kr050",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "411b906a-5890-488c-a6af-e00e81e02ae4",
+   "ekstern_id": "app_brg_virksomhetsregistrering",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2025/06/20/105/nor/§5-1",
+    "https://lovdata.no/eli/lov/2025/06/20/105/nor/§3-1"
+   ]
+  },
+  {
+   "id": "ko001",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "0a1ee9b8-3678-4b64-b179-e3e82b39cd59",
+   "ekstern_id": "/skjemaoversikt/landbruksdirektoratet/ajourhold-av-reindriftskart/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2007/06/15/40/nor/§62/ledd-1",
+    "https://lovdata.no/eli/lov/2007/06/15/40/nor/§62/ledd-2"
+   ]
+  },
+  {
+   "id": "ko002",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "6649b126-2198-4d38-8180-95f3a50f1e97",
+   "ekstern_id": "/skjemaoversikt/direktoratet-for-mineralforvaltning-med-bergmesteren-for-svalbard/driftskonsesjon-for-uttak-av-mineralforekomster/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2025/06/20/107/nor/§6-4/ledd-1"
+   ]
+  },
+  {
+   "id": "ko003",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "ebc198f0-2f63-41a9-b014-0d50f6e6b05c",
+   "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/innfin-tilleggsspesifikasjoner/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+   ]
+  },
+  {
+   "id": "ko004",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "29b6b052-6b97-4290-8377-d33d83ba32f0",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/soknad-om-godkjenning-av-kjemiske-produkter-til-behandling-av-drikkevann/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§14/ledd-2"
+   ]
+  },
+  {
+   "id": "ko005",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "4ff2efa9-1a32-47f3-93dd-4ccb542ae131",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/melding-om-flernasjonale-konserns-fordeling-av-inntekt-skatt-mv-som-vedlegg/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1999/03/26/14/nor/§10-60/ledd-1"
+   ]
+  },
+  {
+   "id": "ko006",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "934c1e9e-6559-4f81-8713-f78d67244cfc",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/klage-pa-myndighetenes-fastsetting-av-formues-og-inntektsskatt/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2016/05/27/14/nor/§13-3/ledd-2"
+   ]
+  },
+  {
+   "id": "ko007",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "ca4e584d-f383-4dfb-8339-a6378cf7e423",
+   "ekstern_id": "/skjemaoversikt/statens-vegvesen/godkjenning-som-trafikkskole/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2004/10/01/1339/nor/§5-14/ledd-1"
+   ]
+  },
+  {
+   "id": "ko008",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "c474b7e4-f4d0-4c32-88e0-ec09f3ee0118",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/melding-om-flytting-til-vandreplass/",
+   "kontroll": "delvis",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2009/06/19/97/nor/§7"
+   ]
+  },
+  {
+   "id": "ko009",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "b5c8b599-415a-4c35-8a99-a16afdb04e24",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/klinisk-ernaringsfysiolog/",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1",
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-2"
+   ]
+  },
+  {
+   "id": "ko010",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "0e01eaad-153f-4e15-81a5-4c2e41fec65f",
+   "ekstern_id": "/skjemaoversikt/arbeids-og-velferdsetaten-nav/soknad-om-unntak-fra-arbeidsgiveransvar-for-sykepenger-til-en-arbeidstaker-som-lider-av-en-langvarig-eller-kronisk-sykdom/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1997/02/28/19/nor/§8-20/ledd-1"
+   ]
+  },
+  {
+   "id": "ko011",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "8a4655a2-bd3f-4097-8232-a22178e79793",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/bestilling-av-opplysninger-om-skatt-og-avgift-rf-1507/",
+   "kontroll": "delvis",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2016/05/27/14/nor/§5-4",
+    "https://lovdata.no/eli/lov/2016/05/27/14/nor/§3-1"
+   ]
+  },
+  {
+   "id": "ko012",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "5d116cc2-dbc4-4187-bfca-ab8829baf23c",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/skattemelding-for-formues-og-inntektsskatt-lonnstakere-og-pensjonister-mv/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2/ledd-1",
+    "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2/ledd-4"
+   ]
+  },
+  {
+   "id": "ko013",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "26d16a22-34e6-4e83-96c6-89dae11ba0fe",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/endre-informasjon-om-import-av-biprodukter/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2003/12/19/124/nor/§23/ledd-1"
+   ]
+  },
+  {
+   "id": "ko014",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "6f001d19-fda4-4ea3-bc00-7e8739147148",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/soknad-om-d-nummer-for-rapporteringsoppgaver-i-altinn/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2016/12/09/88/nor/§2-2",
+    "https://lovdata.no/eli/lov/2016/12/09/88/nor/§2-1"
+   ]
+  },
+  {
+   "id": "ko015",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "492e6dbc-9285-4db1-97f6-2d5eaadc160b",
+   "ekstern_id": "/skjemaoversikt/sjofartsdirektoratet/personellsertifikater-og-opplaringskrav-innen-skipsfart/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2007/02/16/9/nor/§16"
+   ]
+  },
+  {
+   "id": "ko016",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "300cf2dd-ab1d-4191-a4a5-b9bbe239f859",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/radiograf/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48/ledd-1"
+   ]
+  },
+  {
+   "id": "ko017",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "c444b6f5-64d2-4c48-a9fb-0d08a6697495",
+   "ekstern_id": "/skjemaoversikt/arbeids-og-velferdsetaten-nav/melding-om-yrkesskade-eller-yrkessykdom-som-er-pafort-i-forbindelse-med-petroleumsvirksomhet-til-havs/",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1997/02/28/19/nor/§13-14/ledd-1"
+   ]
+  },
+  {
+   "id": "ko018",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "bd4a1a36-7a5e-4380-9829-3805ee7e3693",
+   "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/innrapportering-om-status-og-planer-for-utrulling-av-ams/",
+   "kontroll": "delvis",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1990/06/29/50/nor/§10-1/ledd-3",
+    "https://lovdata.no/eli/lov/1990/06/29/50/nor/§10-1/ledd-7"
+   ]
+  },
+  {
+   "id": "ko019",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "2145bdc9-bc83-4f22-b0a4-d78c55ce71c5",
+   "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/omsetning-kostnader-og-investeringer-i-naringlivet/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+   ]
+  },
+  {
+   "id": "ko020",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "d3567e53-329f-4dbc-bac7-b7eab0c0b4fa",
+   "ekstern_id": "/skjemaoversikt/energidepartementet/soknad-om-tildeling-av-prosjektomrader-for-havvind-i-utsira-nord/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2010/06/04/21/nor/§2-3"
+   ]
+  },
+  {
+   "id": "ko021",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "c74dc57a-ae53-46bc-b7d0-924ce5e80a2e",
+   "ekstern_id": "/skjemaoversikt/kommunene/nabovarsel/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-3/ledd-1"
+   ]
+  },
+  {
+   "id": "ko022",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "984e903c-e8c2-4f96-b6c5-82586ec5e668",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/bioingenior/",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48/ledd-1",
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a"
+   ]
+  },
+  {
+   "id": "ko023",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "8afd4c9a-3855-4406-aa78-417619599092",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/soknad-om-endring-eller-stans-av-utleggstrekk-det-vil-si-trekk-i-lonn-pensjon-eller-andre-ytelser/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1984/06/08/59/nor/§2-7",
+    "https://lovdata.no/eli/lov/1984/06/08/59/nor/§2-8"
+   ]
+  },
+  {
+   "id": "ko024",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "6bf7ec3d-70fc-43cc-9d65-395d3729baf2",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/dispensasjon-for-import-av-kjaledyr/",
+   "kontroll": "ja",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2003/12/19/124/nor/§32"
+   ]
+  },
+  {
+   "id": "ko025",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "49ebfa4b-a486-48d2-a33f-ef8d85296d6a",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/godkjenning-av-embryoinnsamlingsgruppeembryoproduksjonsgruppe/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2022/04/06/630/nor/a3"
+   ]
+  },
+  {
+   "id": "ko026",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "0c0e8ab6-7bc7-4f6e-9195-0af5b20b5354",
+   "ekstern_id": "/skjemaoversikt/sjofartsdirektoratet/klage-pa-vedtak-om-tilskudd-eller-personlig-sertifikat/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1967/02/10/nor/§28/ledd-1",
+    "https://lovdata.no/eli/lov/1967/02/10/nor/§32"
+   ]
+  },
+  {
+   "id": "ko027",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "6f38c137-d8cc-4197-8daa-1f471bb6c7b2",
+   "ekstern_id": "/skjemaoversikt/statens-vegvesen/faglig-leder-for-trafikkskole/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2004/10/01/1339/nor/§5-3"
+   ]
+  },
+  {
+   "id": "ko028",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "a9e8240d-0890-4b8b-9e83-77bbc858a956",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/ortopediingenior/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1",
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-2"
+   ]
+  },
+  {
+   "id": "ko029",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "125e73ee-e8bf-421f-8638-7ef99d2c70de",
+   "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/apen-vedleggslosning/",
+   "kontroll": "delvis",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+   ]
+  },
+  {
+   "id": "ko030",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "9373c6b4-9fca-4037-9c68-0ce93ae1d980",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/godkjenning-av-dyreforsok/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2009/06/19/97/nor/§7"
+   ]
+  },
+  {
+   "id": "ko031",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "7138b4c0-0bce-4296-9266-fe832ac93d8c",
+   "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/innmelding-av-kvikkleiresoner/",
+   "kontroll": "ja",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§2-4/ledd-1"
+   ]
+  },
+  {
+   "id": "ko032",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "52f34ff9-28fe-42a5-8e4a-02a4f2017a54",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/godkjenning-av-virksomheter-i-fiskeindustrien/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2003/12/19/124/nor/§23/ledd-1"
+   ]
+  },
+  {
+   "id": "ko033",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "75eedb5f-f9f1-4ef9-8b19-680b97bf2b34",
+   "ekstern_id": "/skjemaoversikt/narings-og-fiskeridepartementet/godkjenning-av-fiskesalgslag/",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2013/06/21/75/nor/§4/ledd-1"
+   ]
+  },
+  {
+   "id": "ko034",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "647973f1-037b-49da-ab23-a6a13cd1ea06",
+   "ekstern_id": "/skjemaoversikt/landbruksdirektoratet/rapportering-av-skogfond-og-maleopplysninger/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "usikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2005/05/27/31/nor/§11"
+   ]
+  },
+  {
+   "id": "ko035",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "87995be5-50bf-4ee1-8887-c0e6b4dfbb1a",
+   "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/energimerking-av-boliger-og-bygninger/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1990/06/29/50/nor/§8-2"
+   ]
+  },
+  {
+   "id": "ko036",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "bff6b10d-2f6b-46e9-a0b7-5bd773f27479",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/meldeskjema-for-periodisk-innrapportering/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§25",
+    "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§17"
+   ]
+  },
+  {
+   "id": "ko037",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "8e2b2aef-ab41-421f-a097-8c011e70a1c1",
+   "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/avfall-fra-tjenesteytende-naringer/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+   ]
+  },
+  {
+   "id": "ko038",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "76169eec-f9c2-4f7c-b501-8de860fda4ec",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/naringsoppgave-3-for-forsikringsselskap-pensjonskasser-mv/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2/ledd-1"
+   ]
+  },
+  {
+   "id": "ko039",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "64ee7a58-59a4-425e-a878-8a3131df2f95",
+   "ekstern_id": "/skjemaoversikt/statens-vegvesen/parkeringsregisteret/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2016/03/18/260/nor/§4",
+    "https://lovdata.no/eli/forskrift/2016/03/18/260/nor/§17"
+   ]
+  },
+  {
+   "id": "ko040",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "a28dd20d-663c-4815-a277-b5103f31952e",
+   "ekstern_id": "/skjemaoversikt/kartverket/autorisert-eiendomslandsmaler/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2005/06/17/101/nor/§38/ledd-1"
+   ]
+  },
+  {
+   "id": "ko041",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "fbddc985-042a-4d13-89e5-385e28848d82",
+   "ekstern_id": "/skjemaoversikt/statens-vegvesen/godkjenning-av-verksteder/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2009/05/13/591/nor/§7",
+    "https://lovdata.no/eli/forskrift/2009/05/13/591/nor/§10"
+   ]
+  },
+  {
+   "id": "ko042",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "89fc6b23-4d56-492d-a021-ea02829d0876",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/registreringsdokument-for-sporing-av-skjell-pigghuder-og-snegler/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2003/12/19/124/nor/§11"
+   ]
+  },
+  {
+   "id": "ko043",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "bc638e0b-8e27-4e01-ae35-dde4a3500bca",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/sykepleier/",
+   "kontroll": "ja",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48/ledd-1",
+    "https://lovdata.no/eli/lov/1999/07/02/64/nor/§53"
+   ]
+  },
+  {
+   "id": "ko044",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "ca164f42-65b2-45e1-9230-1e4ce2ddb2c6",
+   "ekstern_id": "/skjemaoversikt/kommunene/skjenkebevilling-for-skjenking-av-alkoholholdig-drikke/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-7"
+   ]
+  },
+  {
+   "id": "ko045",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "762b2bb3-aa36-41e3-84b1-1d1a7e22f701",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/refusjon-av-avgift-for-uregistrerte-pa-mva/",
+   "kontroll": "delvis",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2009/06/19/58/nor/§15-1/ledd-4"
+   ]
+  },
+  {
+   "id": "ko046",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "e0c8564e-f299-4cb4-a72d-77de69535af4",
+   "ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/innmelding-av-naturfareutredninger/",
+   "kontroll": "ja",
+   "konfidens": "lav",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/2008/06/27/71/nor/§2-4"
+   ]
+  },
+  {
+   "id": "ko047",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "2658b81b-ea9a-4b95-a43d-2c54408e86fd",
+   "ekstern_id": "/skjemaoversikt/statens-vegvesen/kompetansebevis-for-forer-av-utrykningskjoretoy/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/lov/1965/06/18/4/nor/§24/ledd-1",
+    "https://lovdata.no/eli/lov/1965/06/18/4/nor/§24/ledd-6"
+   ]
+  },
+  {
+   "id": "ko048",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "9a509ce8-881b-4789-b04b-4b6149cfedb4",
+   "ekstern_id": "/skjemaoversikt/direktoratet-for-samfunnssikkerhet-og-beredskap/faglig-ansvarlig-for-drift-og-vedlikehold-av-arbeidsgiverens-egne-elektriske-lavspenningsanlegg/",
+   "kontroll": "delvis",
+   "konfidens": "hoy",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2013/06/19/739/nor/§14a/ledd-2"
+   ]
+  },
+  {
+   "id": "ko049",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "23258723-1146-4303-9891-045999aa7451",
+   "ekstern_id": "/skjemaoversikt/statens-vegvesen/ditt-forerkort/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2004/01/19/298/nor/§5-2/ledd-1",
+    "https://lovdata.no/eli/forskrift/2004/01/19/298/nor/§15-5/ledd-1"
+   ]
+  },
+  {
+   "id": "ko050",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "20fb77ad-0282-4203-9627-5b06152d12af",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet/betaling-for-soknad-om-autorisasjon-og-lisens/",
+   "kontroll": "ja",
+   "konfidens": "middels",
+   "aktor": "sikker",
+   "hjemler": [
+    "https://lovdata.no/eli/forskrift/2023/02/09/190/nor/§2/ledd-1"
+   ]
+  }
+ ]
+}

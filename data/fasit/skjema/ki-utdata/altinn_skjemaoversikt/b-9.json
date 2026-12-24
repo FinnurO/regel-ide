@@ -1,0 +1,344 @@
+{
+  "svar": {
+    "904b74dea7026fce": {
+      "id": "904b74dea7026fce",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11",
+        "§13a",
+        "§22"
+      ],
+      "begrunnelse": "Utdraget gjelder tilsyn, godkjenning og straff, men ingen bestemmelse pålegger jernbanevirksomheter å rapportere ulykker eller hendelser."
+    },
+    "913a63c51ab4ead2": {
+      "id": "913a63c51ab4ead2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11-2",
+        "§13-1",
+        "§15-5"
+      ],
+      "begrunnelse": "Skjemaet gjelder tillatelse til radioutstyr i luftfartøy, mens utdraget bare viser regler om sterk markedsstilling og generelle bestemmelser; frekvenstillatelse og utstyrsregler ligger i andre paragrafer i oversikten."
+    },
+    "918063131fc02156": {
+      "id": "918063131fc02156",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§2-3",
+        "§4-2"
+      ],
+      "begrunnelse": "Den foreslåtte § 2-7 gjelder sikkerhetsstillelse, mens søknaden om tillatelse til å drive eiendomsmegling har grunnlaget i § 2-3 (og eiendomsmeglerbrev i § 4-2), der Finanstilsynet er kompetent myndighet."
+    },
+    "92f380cf5997a4d1": {
+      "id": "92f380cf5997a4d1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2-2",
+        "§2-1"
+      ],
+      "begrunnelse": "Skjemaet gjelder oppsigelse av frekvenstillatelse for kringkastingsnett, men kringkastingsloven har ingen bestemmelse om slik frekvenstillatelse eller oppsigelse av den; § 2-2 om anlegg for kringkasting er bare beslektet."
+    },
+    "934b58aed249d4c0": {
+      "id": "934b58aed249d4c0",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Verken film- og videogramloven eller utdraget inneholder bestemmelse om registrering av videogram eller kompetanse for Medietilsynet."
+    },
+    "9392ee681d256102": {
+      "id": "9392ee681d256102",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§10-7",
+        "§10-6"
+      ],
+      "begrunnelse": "Ingen av de oppgitte paragrafene gir grunnlag for attest om skattemessig bosted; nærmest er §10-7 om attester og §10-6 om bekreftet registerutskrift."
+    },
+    "943998323423aba2": {
+      "id": "943998323423aba2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Forsikringsvirksomhetsloven inneholder ingen bestemmelse om beregning av solvensmarginkrav for livsforsikringsselskaper; reglene ligger i finansforetaksloven."
+    },
+    "9444157405bd3389": {
+      "id": "9444157405bd3389",
+      "hjemmel": "ja",
+      "valgt": [
+        "§32"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§32 gir tilsynsmyndigheten (Mattilsynet, jf. §23) kompetanse til i særlige tilfeller å dispensere fra bestemmelsene i kapittel 2 og 3."
+    },
+    "94d552ba2e6e6895": {
+      "id": "94d552ba2e6e6895",
+      "hjemmel": "ja",
+      "valgt": [
+        "§56/ledd-1",
+        "§65/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 56/ledd-1 krever oppholdstillatelse før innreise og § 65/ledd-1 legger vedtaksmyndigheten til Utlendingsdirektoratet, som dermed kan behandle søknaden."
+    },
+    "9563668bc31ad48c": {
+      "id": "9563668bc31ad48c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Politiloven har ingen bestemmelse om bevilling til handelsvirksomhet med oppkjøp av brukte og kasserte ting; utdraget gjelder politiets myndighetsutøvelse og orden."
+    },
+    "95d0f74c4493cc37": {
+      "id": "95d0f74c4493cc37",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5-1 første ledd pålegger registreringspliktige enheter å melde seg til Enhetsregisteret, som føres av registerføreren utnevnt av Kongen."
+    },
+    "96650f9735774cdc": {
+      "id": "96650f9735774cdc",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Jernbaneloven § 6 første ledd krever tillatelse for å drive jernbanevirksomhet, og departementet kan gi forskrift om tillatelsesmyndighet, som utøves av Statens jernbanetilsyn."
+    },
+    "96949658baba0754": {
+      "id": "96949658baba0754",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§1-5",
+        "§2-13",
+        "§5-5"
+      ],
+      "begrunnelse": "Suppleringsskatteloven regulerer beregning og skatteplikt for suppleringsskatt, men inneholder ingen bestemmelse om tjenester eller skjema knyttet til suppleringsskatt."
+    },
+    "96b15ebdf4d769f0": {
+      "id": "96b15ebdf4d769f0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 2 første ledd krever løyve fra kommunestyret eller den kommunestyret har gitt fullmakt for framsyning av film og videogram i næring."
+    },
+    "96b871ed11ab7c58": {
+      "id": "96b871ed11ab7c58",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8-2 første ledd pålegger den skattepliktige å levere skattemelding for formues- og inntektsskatt, og Skatteetaten er skattemyndighet etter § 2-1."
+    },
+    "97a8c892b8ec601a": {
+      "id": "97a8c892b8ec601a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14/ledd-1",
+        "§14/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Virksomheter som mottar kompensasjon skal legge frem årsrapport til Miljødirektoratet."
+    },
+    "9867c09e5e869dfe": {
+      "id": "9867c09e5e869dfe",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Drikkevannsforskriften § 18 gjør plangodkjenning til en søknadsordre til Mattilsynet, og tilsyns- og vedtakskompetansen etter § 28 er lagt til Mattilsynet."
+    },
+    "98a2989aa798f1f8": {
+      "id": "98a2989aa798f1f8",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§3-4",
+        "§5-1"
+      ],
+      "begrunnelse": "Prioritet i mobilnett gjelder sikring av kritiske samfunnsfunksjoner etter §3-4 eller leveringspliktige tjenester etter §5-1, ikke kravene i §2-4 om nett og tjenester."
+    },
+    "99182d32ca1b2151": {
+      "id": "99182d32ca1b2151",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§15-2",
+        "§2-1",
+        "§15-4"
+      ],
+      "begrunnelse": "Ingen av de viste bestemmelsene gjelder oppdatering av kundeinformasjon; §15-2 om opplysningsplikt er nærmest, men ikke selve grunnlaget."
+    },
+    "998f4633f6d63b60": {
+      "id": "998f4633f6d63b60",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§7",
+        "§11"
+      ],
+      "begrunnelse": "§14a gjelder bare gebyr for godkjenning av yrkeskvalifikasjoner, mens selve søknadsgrunnlaget ligger i §7 og §11."
+    },
+    "99ec872942bd4772": {
+      "id": "99ec872942bd4772",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§11",
+        "§14",
+        "§8"
+      ],
+      "begrunnelse": "§11 gir kommunen eller annen skogbruksstyresmakt hjemmel for meldeplikt, mens rapportering og skogfond er nærmere regulert i §§14 og 20 og ikke lagt til Landbruksdirektoratet i utdraget."
+    },
+    "99f34d0491acedd0": {
+      "id": "99f34d0491acedd0",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11a",
+        "§11c",
+        "§11d"
+      ],
+      "begrunnelse": "Utdraget gjelder byggegrenser og gjerdehald, ikke kontroll av arbeidsvarsling; vegtilsynsbestemmelsene kan være relevante."
+    },
+    "9a66730587e6ecca": {
+      "id": "9a66730587e6ecca",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§11-2/ledd-1 krever tillatelse fra departementet for bruk av frekvenser, som etter delegering utøves av Nkom for radiolinjer."
+    },
+    "9a9fb01c6ea6eb38": {
+      "id": "9a9fb01c6ea6eb38",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2/ledd-1",
+        "§8-2/ledd-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§8-2 første ledd pålegger levering av skattemelding for formue og inntekt, og fjerde ledd gjelder lønnstakere og pensjonister med forhåndsutfylt skattemelding; skattemyndighetene (Skatteetaten) utsteder og mottar den."
+    },
+    "9ad375951ca83ef5": {
+      "id": "9ad375951ca83ef5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§4-5"
+      ],
+      "begrunnelse": "§4-5 gjelder kommunens valgstyre, ikke registrering av valgansvarlige hos Valgdirektoratet."
+    },
+    "9c3c66ff0554c930": {
+      "id": "9c3c66ff0554c930",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§33/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 33 er en forskriftshjemmel til Kongen, ikke selve grunnlaget for godkjenning av virksomheter i fiskeindustrien."
+    },
+    "9dbe72666bb5ea09": {
+      "id": "9dbe72666bb5ea09",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§11"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget hjemler søknad om godkjenning som faglig ansvarlig for offentlig tilsyn; §10 og §11 er relevante krav."
+    },
+    "9de959a33fd3348f": {
+      "id": "9de959a33fd3348f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 6 annet ledd pålegger den ansvarlige for utførelse å utstede erklæring om samsvar, men plikten er ikke lagt til DSB."
+    },
+    "9dea7800179d09c2": {
+      "id": "9dea7800179d09c2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§18",
+        "§10"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gjelder melding om endring av medlemmer i siidaandelen; § 18 om årlig melding og § 10 om siidaandel kan være relevante."
+    },
+    "9e306df2cbbcd9e0": {
+      "id": "9e306df2cbbcd9e0",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§2-3 om utlysing og tildeling av areal er relevant, men selve tildelingen bygger på konsesjonsbestemmelsene i §3-1, mens §2-2 bare gjelder åpning av areal."
+    },
+    "9ee1d168e1f98a7a": {
+      "id": "9ee1d168e1f98a7a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§21-1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 21-1 første ledd gir grunnlag for forhåndskonferanse mellom tiltakshaver og kommunen, og kommunen er part i og kan kreve forhåndskonferansen."
+    },
+    "9f8a3f16cda3486a": {
+      "id": "9f8a3f16cda3486a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1/ledd-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 5-1 tredje ledd pålegger skattekontoret å utarbeide skattetrekksmelding for skattyter, og Skatteetaten er skattemyndighet."
+    }
+  }
+}

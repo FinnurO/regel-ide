@@ -1,0 +1,278 @@
+{
+  "svar": {
+    "e197f26a4247bd29": {
+      "id": "e197f26a4247bd29",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-3/ledd-2",
+        "§3-3/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§7-1"
+      ],
+      "begrunnelse": "§3-3/ledd-2 gir godkjenningskompetansen for behandlingsformer, men legger den til departementet, mens godkjenning av virksomheter som krever godkjenning etter §3-3 annet ledd følger av §7-1 i oversikten."
+    },
+    "e2058791c0ba58c4": {
+      "id": "e2058791c0ba58c4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§7",
+        "§11"
+      ],
+      "begrunnelse": "§14a gjelder bare gebyr for godkjenning av yrkeskvalifikasjoner, mens selve søknadsgrunnlaget om faglig ansvar ligger i §7 og §11."
+    },
+    "e295cbde680e5577": {
+      "id": "e295cbde680e5577",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger etter pålegg, som er grunnlaget for innfin-rapporteringen."
+    },
+    "e2b1bcb306e8a764": {
+      "id": "e2b1bcb306e8a764",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Ingen bestemmelse om betalingsutsettelse eller betalingsavtale for personlige skattytere i utdraget; §10-1 om betalingsplikt er bare beslektet, og myndigheten ligger til skattekontoret/departementet."
+    },
+    "e2f8aac64368de26": {
+      "id": "e2f8aac64368de26",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§18a",
+        "§12",
+        "§41"
+      ],
+      "begrunnelse": "§ 41 gjelder klage og § 18a krav til kvalifikasjoner generelt, men ingen bestemmelse i utdraget gir grunnlag for søknad om godkjenning som leder av brann- og redningsvesenet."
+    },
+    "e34d07bf741e0617": {
+      "id": "e34d07bf741e0617",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8-2 første ledd pålegger upersonlige skattepliktige å levere skattemelding for formues- og inntektsskatt, og Skatteetaten er skattemyndighet etter § 2-1."
+    },
+    "e44071cbe7c2ff1d": {
+      "id": "e44071cbe7c2ff1d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-5/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Første ledd krever konsesjon fra reguleringsmyndigheten for organisering eller drift av markedsplass, og NVE utøver denne myndigheten etter delegering."
+    },
+    "e4a65857e49e4626": {
+      "id": "e4a65857e49e4626",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1",
+        "§14/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§23 gir Mattilsynet kompetanse til å forby eksport og §14 opplysningsplikt, men ingen bestemmelse i utdraget gjelder selve forhåndsmeldingen om eksport."
+    },
+    "e4eb84174632d583": {
+      "id": "e4eb84174632d583",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1-4c/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 1-4c første ledd gjør engrossalg betinget av registrering hos avgiftsmyndighetene, som utøves av Skatteetaten."
+    },
+    "e5e9793cdeb18e9c": {
+      "id": "e5e9793cdeb18e9c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§28-1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 28-1/ledd-1 legger ansvaret for grunnskoleopplæring til kommunen, men utdraget gir ikke selv grunnlaget for skoleinnmelding."
+    },
+    "e6496d2c572a7926": {
+      "id": "e6496d2c572a7926",
+      "hjemmel": "ja",
+      "valgt": [
+        "§21/ledd-6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§21 sjette ledd gir klagerett over motregning foretatt av Innkrevingsmyndigheten, som utøves av den foreslåtte utgiveren (Skatteetaten)."
+    },
+    "e6d9e211bf231f0c": {
+      "id": "e6d9e211bf231f0c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-2/ledd-1",
+        "§15-5/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 5-2 første ledd regulerer utstedelse av førerkort og § 15-5 første ledd Statens vegvesens selvbetjeningstjenester for førerkort."
+    },
+    "e75d185e33bacb81": {
+      "id": "e75d185e33bacb81",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§11",
+        "§12"
+      ],
+      "begrunnelse": "§ 14a gjelder gebyr for behandling av søknad om godkjenning av yrkeskvalifikasjoner, men selve godkjenningsgrunnlaget ligger i § 11 og § 12."
+    },
+    "e76bba1dd408052b": {
+      "id": "e76bba1dd408052b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§11a",
+        "§11c",
+        "§11d"
+      ],
+      "begrunnelse": "Bestemmelsene gjelder Vegtilsynets tilsyn med Statens vegvesen, ikke oppfølging av arbeidsvarsling."
+    },
+    "e872adca8c062da7": {
+      "id": "e872adca8c062da7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd gir Statens vegvesen kompetanse til å godkjenne yrkeskvalifikasjoner fra annen EØS-stat, jf. skjemaets henvisning til § 10."
+    },
+    "e8ca30d242d76d26": {
+      "id": "e8ca30d242d76d26",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Brann- og eksplosjonsvernloven har ingen bestemmelse om godkjenning av feiersvenn; §41 gjelder klage, og de øvrige paragrafene gjelder tilsyn og brannvesen."
+    },
+    "e94da492c04026fa": {
+      "id": "e94da492c04026fa",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-60/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§10-60/ledd-1 er en anvendelsesbestemmelse for NOKUS-reglene, men inneholder ingen plikt til å melde fordelingen av inntekt og skatt."
+    },
+    "e95475e1af66ba7b": {
+      "id": "e95475e1af66ba7b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er den årlige innrapporteringen av omsetning, kostnader og investeringer på pålegg fra Statistisk sentralbyrå, som er den foreslåtte ansvarlige."
+    },
+    "e9bdde31b7d9f1ce": {
+      "id": "e9bdde31b7d9f1ce",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§28/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Forvaltningsloven § 28 regulerer klageadgang over enkeltvedtak, men gir ikke grunnlaget for søknaden om teknisk sprengningskyndighet."
+    },
+    "ead1a9091babdaf4": {
+      "id": "ead1a9091babdaf4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-15",
+        "§8-16"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7-15 og § 8-16 er forskriftshjemler for leveringsfrist, men selve adgangen til å gi utsatt frist for skattemelding følger av forskrift, ikke direkte av lovteksten."
+    },
+    "eb2d2ec71b39c9bc": {
+      "id": "eb2d2ec71b39c9bc",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§22-1",
+        "§22-3"
+      ],
+      "begrunnelse": "Plan- og bygningsloven regulerer sentral godkjenning av foretak, ikke sertifisering av kontrollører for løfteinnretninger."
+    },
+    "ec6c3bb72c0c305d": {
+      "id": "ec6c3bb72c0c305d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Sykepleier er autorisasjonsgruppe etter § 48 første ledd, og Helsedirektoratet gir autorisasjonen etter § 53."
+    },
+    "eca11c93d8c8ff4e": {
+      "id": "eca11c93d8c8ff4e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger, og skjemaet er den årlige rapporteringen til SSB."
+    },
+    "ed08785c26677452": {
+      "id": "ed08785c26677452",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§6 er en forskriftshjemmel for meldeplikt, ikke selv grunnlaget for meldingen; departementet kan delegere til DSAs forskrift."
+    },
+    "eea4c51bb6599127": {
+      "id": "eea4c51bb6599127",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§12"
+      ],
+      "begrunnelse": "Ingen av de oppgitte paragrafene omtaler 70/80 GHz radiolinje eller lisensiering; §12 om punkt-til-punkt dataforbindelser i 5,8 GHz-båndet er nærmest, men ikke grunnlaget."
+    },
+    "efad3767f1c1d39f": {
+      "id": "efad3767f1c1d39f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Ingen av bestemmelsene i konkursloven omhandler skjema for faktisk ledelse og eiere i konkursbo; opplysningsplikten i §101 er skyldnerens plikt, ikke dette skjemaet."
+    }
+  }
+}

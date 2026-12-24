@@ -1,0 +1,565 @@
+{
+  "svar": {
+    "609695a261601a1a": {
+      "id": "609695a261601a1a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skattebetalingsloven",
+          "lovdata_id": "LOV-2005-06-17-67",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om dagsoppgjør eller månedsoppgjør av skattetrekk, en avgjørelse fra Skatteetaten etter skattebetalingsloven."
+    },
+    "60fa2b9f78c7518e": {
+      "id": "60fa2b9f78c7518e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "dekningsloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Endring eller stans av utleggstrekk behandles etter reglene om utleggstrekk."
+    },
+    "6122e1942752fd05": {
+      "id": "6122e1942752fd05",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Valgdirektoratet",
+      "hjemler": [
+        {
+          "lov": "valgloven",
+          "lovdata_id": "LOV-2023-06-16-62",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering av valgansvarlige er knyttet til kommunens og fylkeskommunens ansvar etter valgloven, men paragrafen er usikker."
+    },
+    "6136f25a955fb4a7": {
+      "id": "6136f25a955fb4a7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sjøfartsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "sjømannsloven",
+          "lovdata_id": "LOV-1973-06-19-18",
+          "paragraf": "3",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om personlig sertifikat etter sjømannsloven, som gir Sjøfartsdirektoratet kompetanse til å utstede sertifikat."
+    },
+    "622064f97608b181": {
+      "id": "622064f97608b181",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Forhåndsmelding om eksport av sjømat er en meldeplikt til Mattilsynet etter matloven."
+    },
+    "627b41d816085656": {
+      "id": "627b41d816085656",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ekomloven",
+          "lovdata_id": "LOV-2003-07-04-83",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Oppdatering av kundeinformasjon i Nkoms tjeneste i kraft av ekomregelverket."
+    },
+    "629e5a966c1e2a3a": {
+      "id": "629e5a966c1e2a3a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "enhetsregisterloven",
+          "lovdata_id": "LOV-1994-06-03-58",
+          "paragraf": "5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av enheter i offentlig forvaltning er en pliktig registrering i Enhetsregisteret."
+    },
+    "62c9a2b1110a5123": {
+      "id": "62c9a2b1110a5123",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "17",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av profesjonell pyrotekniker etter brann- og eksplosjonsvernloven."
+    },
+    "62fe47ddfb97ae8c": {
+      "id": "62fe47ddfb97ae8c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "fôrhygieneforskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Import av fôrvarer er meldepliktig til Mattilsynet etter fôrregelverket."
+    },
+    "6305bbd0a4c7e1ce": {
+      "id": "6305bbd0a4c7e1ce",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "alkoholloven",
+          "lovdata_id": "LOV-1989-06-02-27",
+          "paragraf": "1-4 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering for produksjon, import og engrossalg av alkoholholdig drikk er en tillatelses- og registreringsordning etter alkoholloven, men nøyaktig bestemmelse er usikker."
+    },
+    "63c8a4479add199e": {
+      "id": "63c8a4479add199e",
+      "art": "informasjon",
+      "ansvarlig": "Husbanken",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Kundeforholdstjeneste for lån og tilskudd, ikke et søknadsskjema."
+    },
+    "64742c5c2ed9ae84": {
+      "id": "64742c5c2ed9ae84",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om kompensasjon etter avvikling av hold av pelsdyr",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tilskudd til berettigede etter pelsdyrkompensasjonsforskriften."
+    },
+    "64cf60d9ff4c5c03": {
+      "id": "64cf60d9ff4c5c03",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Hendelsesrapportering fra betalingstjenesteforetak, men hjemmel er ikke oppgitt."
+    },
+    "6528d3c6ea27a273": {
+      "id": "6528d3c6ea27a273",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "betalingssystemloven",
+          "lovdata_id": "LOV-2019-12-20-109",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Utgått rapporteringsskjema om MREL og TLAC til Finanstilsynet."
+    },
+    "6566967e1d9bdce8": {
+      "id": "6566967e1d9bdce8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": "7-12",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Konsesjon for landingsplass etter luftfartsloven, paragraf usikker."
+    },
+    "658bae59b924e4c3": {
+      "id": "658bae59b924e4c3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sjøfartsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "skipssikkerhetsloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om dispensasjon fra nasjonalitetskrav for fører på NIS-fartøy er enkeltvedtak etter sjøfartslovgivningen."
+    },
+    "65ed37c46599a2fb": {
+      "id": "65ed37c46599a2fb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "ligningsloven",
+          "lovdata_id": "LOV-1980-06-13-24",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Revisors begrunnelse for manglende underskrift på likningsskjema er en rapporteringsplikt til Skatteetaten etter ligningsloven."
+    },
+    "665407f64cbcfb95": {
+      "id": "665407f64cbcfb95",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "21-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Nabovarsel er varsel til naboer i byggesak etter plan- og bygningsloven, behandlet av kommunen."
+    },
+    "66614b7c8e451664": {
+      "id": "66614b7c8e451664",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til hestesport, -hold og -avl, en budsjettordning uten påvist lovhjemmel."
+    },
+    "667175add1a61c80": {
+      "id": "667175add1a61c80",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr",
+          "lovdata_id": "FOR-2013-06-19-739",
+          "paragraf": "14 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av kvalifikasjoner for automatikkmekaniker etter forskriften."
+    },
+    "66f0e32beb5da261": {
+      "id": "66f0e32beb5da261",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til fylkesvise tiltak under Klima- og miljøprogrammet; bygger på budsjettvedtak."
+    },
+    "66f51d5b7da195e4": {
+      "id": "66f51d5b7da195e4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Medietilsynet",
+      "hjemler": [
+        {
+          "lov": "film- og videogramloven",
+          "lovdata_id": "LOV-1987-05-15-21",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av videogram er en lovpålagt registreringsplikt etter film- og videogramloven, men paragraf er usikker."
+    },
+    "67450cbe09e83323": {
+      "id": "67450cbe09e83323",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skattebetalingsloven",
+          "lovdata_id": "LOV-2005-06-17-67",
+          "paragraf": "15",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om betalingsutsettelse eller betalingsavtale for personlig skattepliktig, et enkeltvedtak fra Skatteetaten etter skattebetalingsloven."
+    },
+    "6784f0a58dfa838c": {
+      "id": "6784f0a58dfa838c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Tolletaten",
+      "hjemler": [
+        {
+          "lov": "valutaregisterloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Deklarering av betalingsmidler over grensen til Tolletaten, hjemmel i valutaregelverket, men paragraf er usikker."
+    },
+    "67b02d387261bc37": {
+      "id": "67b02d387261bc37",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "folkebibliotekloven",
+          "lovdata_id": "LOV-2023-06-16-30",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om godkjenning av bibliotekfaglig leder sendes Nasjonalbiblioteket; hjemmel usikker."
+    },
+    "67f87d1c5af3525a": {
+      "id": "67f87d1c5af3525a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "revisorloven",
+          "lovdata_id": "LOV-2020-11-20-128",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Personlig konsesjon som revisor gis av Finanstilsynet etter revisorloven, men skjemaet er utgått og paragrafen er usikker."
+    },
+    "6845ffce36905e8e": {
+      "id": "6845ffce36905e8e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for strålevern og atomsikkerhet",
+      "hjemler": [
+        {
+          "lov": "strålevernloven",
+          "lovdata_id": "LOV-2000-05-12-36",
+          "paragraf": "5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Meldeplikt for virksomheter med strålekilder etter strålevernloven."
+    },
+    "688e71ad584ba916": {
+      "id": "688e71ad584ba916",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad fra kommuner om tilskudd for CWD-prøver, en budsjettordning uten klar lovhjemmel."
+    },
+    "696e74bf3926e08c": {
+      "id": "696e74bf3926e08c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "trafikkopplæringsforskriften",
+          "lovdata_id": "FOR-2004-10-01-1339",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av trafikklærer og faglig leder er enkeltvedtak etter trafikkopplæringsregelverket, og nøyaktig paragraf er ikke oppgitt."
+    },
+    "6a36d2816388f8c8": {
+      "id": "6a36d2816388f8c8",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om øremerkede midler under Klima- og miljøprogrammet; bygger på budsjettvedtak."
+    },
+    "6aad87ff78300da5": {
+      "id": "6aad87ff78300da5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "navneloven",
+          "lovdata_id": "LOV-2019-03-08-7",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om endring av navn etter navneloven."
+    },
+    "6b446961eb488690": {
+      "id": "6b446961eb488690",
+      "art": "intern",
+      "ansvarlig": "Norges vassdrags- og energidirektorat (NVE)",
+      "hjemler": [
+        {
+          "lov": "vassdragsreguleringsloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Høringsinnspill i konsesjonssak er medvirkning i NVEs saksbehandling, ikke et søknads- eller rapporteringsskjema."
+    },
+    "6b831efbbb7d50f2": {
+      "id": "6b831efbbb7d50f2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utsatt frist for skattemelding etter skatteforvaltningsloven, men paragraf er usikker."
+    },
+    "6b9c9ca13a55700e": {
+      "id": "6b9c9ca13a55700e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "eiendomsmeglingsloven",
+          "lovdata_id": "LOV-2007-06-29-73",
+          "paragraf": "2-9",
+          "ledd": 1
+        },
+        {
+          "lov": "eiendomsmeglingsloven",
+          "lovdata_id": "LOV-2007-06-29-73",
+          "paragraf": "3-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Tillatelse til å drive eiendomsmegling gis av Finanstilsynet etter eiendomsmeglingsloven."
+    },
+    "6c5658345d20a284": {
+      "id": "6c5658345d20a284",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av utenlandsk yrkeskvalifikasjon som helsefagarbeider etter helsepersonelloven § 48 a."
+    },
+    "6e06b738f05a0632": {
+      "id": "6e06b738f05a0632",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "husdyrholdforskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Register- og rapporteringsplikt for husdyrholdere etter husdyrholdforskriften med hjemmel i matloven."
+    },
+    "6e7e3379e8a41600": {
+      "id": "6e7e3379e8a41600",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteloven",
+          "lovdata_id": "LOV-1999-03-26-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Melding om offentlig støtte under Skatteetatens støtteordninger."
+    },
+    "6e9c529682cd1603": {
+      "id": "6e9c529682cd1603",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "folketrygdloven",
+          "lovdata_id": "LOV-1997-02-28-19",
+          "paragraf": "22-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Arbeidsgivers rapport om refusjoner fra NAV etter folketrygdloven."
+    },
+    "6f50766d8fb8beae": {
+      "id": "6f50766d8fb8beae",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "serveringsloven",
+          "lovdata_id": "LOV-1997-06-13-55",
+          "paragraf": "5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Serveringsbevilling gis av kommunen etter serveringsloven § 5, og kilden viser til § 8 og § 5."
+    }
+  }
+}

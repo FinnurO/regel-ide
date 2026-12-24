@@ -1,0 +1,285 @@
+{
+  "svar": {
+    "7226e38a91cfe9bc": {
+      "id": "7226e38a91cfe9bc",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§11",
+        "§12"
+      ],
+      "begrunnelse": "§ 14a gjelder gebyr for godkjenning av yrkeskvalifikasjoner, ikke selve søknadsgrunnlaget, mens § 11 og § 12 om godkjenning av kvalifikasjoner for yrkesutøvere er grunnlaget for søknaden."
+    },
+    "725d45d2defd4b9b": {
+      "id": "725d45d2defd4b9b",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-2",
+        "§10-60",
+        "§16-1"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder livsopphold ved ulovfestet motregning; nærmest ligger reglene om utsatt forfall, tilgodebeløp og tvangsinnkreving."
+    },
+    "72a6b1d27839d062": {
+      "id": "72a6b1d27839d062",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4-10"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§7-29",
+        "§15-3",
+        "§15-4"
+      ],
+      "begrunnelse": "§ 4-10 gir departementet kompetanse til å bestemme at vedlikehold og endring av luftfartøy krever særskilt godkjenning, men selve Part-145-godkjenningen følger av forskrift og EØS-regler."
+    },
+    "73e466731ed6c780": {
+      "id": "73e466731ed6c780",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13/ledd-3",
+        "§13/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Virksomheter som mottar kompensasjon skal utarbeide og legge frem tiltaksplan for Miljødirektoratet, som godkjenner planen."
+    },
+    "73e62d951167093d": {
+      "id": "73e62d951167093d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Forsikringsvirksomhetsloven inneholder ingen bestemmelse om beregning av solvensmarginkrav for kredittforsikringsselskaper; reglene ligger i finansforetaksloven."
+    },
+    "740231e3575a6b2c": {
+      "id": "740231e3575a6b2c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 3-1 første ledd gir Finanstilsynet kompetanse til å gi godkjenning som statsautorisert revisor."
+    },
+    "749bd0879c60afe9": {
+      "id": "749bd0879c60afe9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§3-1"
+      ],
+      "begrunnelse": "Personlig godkjenning som revisor har grunnlag i §3-1, men kompetansen legges der til Finanstilsynet, mens skjemaet er foreslått under Finanstilsynet og teksten ikke nevner den foreslåtte aktøren i utdraget."
+    },
+    "74ab518d3e50f791": {
+      "id": "74ab518d3e50f791",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§7",
+        "§11"
+      ],
+      "begrunnelse": "§14a gjelder bare gebyr for godkjenning av yrkeskvalifikasjoner, mens selve søknadsgrunnlaget ligger i §7 og §11."
+    },
+    "74e9bdccc6a12a9f": {
+      "id": "74e9bdccc6a12a9f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§18a",
+        "§43"
+      ],
+      "begrunnelse": "§ 41 gjelder bare klage, og bestemmelsen om kvalifikasjonskrav til brann- og redningspersonell ser ut til å ligge i § 18 a eller forskrift etter § 43."
+    },
+    "7557fb2ee17a53f0": {
+      "id": "7557fb2ee17a53f0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5 annet ledd gir grunnlaget for søknad om personlig inkassobevilling med politiattest og praksiskrav, men legger kompetansen til en generell myndighet (jf. § 30 om Finanstilsynet)."
+    },
+    "75ec5858beca538a": {
+      "id": "75ec5858beca538a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-5"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7-5 krever konsesjon fra departementet for å anlegge, drive eller inneha landingsplass, en myndighet som etter delegering utøves av Luftfartstilsynet."
+    },
+    "76a19494dff55413": {
+      "id": "76a19494dff55413",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§8-7a",
+        "§11A-4",
+        "§11-11"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget omhandler tilskudd til ekspertbistand; ordningen er trolig hjemlet i annet regelverk eller forskrift."
+    },
+    "76b0f68941291ba0": {
+      "id": "76b0f68941291ba0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 3 første ledd pålegger registrering i Elvirksomhetsregisteret, men teksten sier ikke hvem som er registreringsmyndighet."
+    },
+    "76b50f4388b9aee4": {
+      "id": "76b50f4388b9aee4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-2",
+        "§11-12"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Frekvenstillatelse krever tillatelse fra departementet, og departementets myndighet til å endre tillatelsen utøves av Nkom etter delegering."
+    },
+    "76d2e50710ad5e71": {
+      "id": "76d2e50710ad5e71",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§27/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 27/ledd-1 er en forskriftshjemmel om tillatelsesordninger, men ikke selv grunnlaget for godkjenningen."
+    },
+    "771ab8351245eb8e": {
+      "id": "771ab8351245eb8e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10",
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi opplysninger etter pålegg fra Statistisk sentralbyrå, som er den ansvarlige for opplysningsinnhentingen."
+    },
+    "77392cdbfb8ccbee": {
+      "id": "77392cdbfb8ccbee",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§7",
+        "§38"
+      ],
+      "begrunnelse": "Den foreslåtte § 29 gjelder gebyr og avgift, mens krav om tillatelse til yrkesutøvelse (dyrepleier) har grunnlag i forskriftshjemlene i § 7 og § 38, og Mattilsynet utøver kompetansen etter delegasjon."
+    },
+    "7b8e8b981e3a3654": {
+      "id": "7b8e8b981e3a3654",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§10"
+      ],
+      "begrunnelse": "§ 11/ledd-1 gjelder meldeplikt til SSB om IT-systemer, ikke denne kvartalsvise prisrapporten; selve opplysningsplikten ligger i § 10."
+    },
+    "7bf2cc6f7d65bff9": {
+      "id": "7bf2cc6f7d65bff9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Utdraget gjelder bare gebyr for bindende forhåndsuttalelse i §6-3 og sier ingenting om frigiving av midler fra skattetrekkskonto."
+    },
+    "7c641b0192abb7d8": {
+      "id": "7c641b0192abb7d8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "a15"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Artikkel 15 gir retten til innsyn, men utdraget sier ikke hvem som er forpliktet eller at skjemaet er grunnlag for kravet."
+    },
+    "7c8219500ceadd19": {
+      "id": "7c8219500ceadd19",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Manuellterapeut er oppført i autorisasjonsordningen i § 48 første ledd, og § 53 legger tildelingen av autorisasjon til Helsedirektoratet."
+    },
+    "7ca006a05a921486": {
+      "id": "7ca006a05a921486",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger opplysningsplikt etter pålegg fra Statistisk sentralbyrå, som er foreslått ansvarlig."
+    },
+    "7d2bcb3a7630d283": {
+      "id": "7d2bcb3a7630d283",
+      "hjemmel": "ja",
+      "valgt": [
+        "§23"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 23 gir Mattilsynet tilsyns- og vedtakskompetanse, herunder til å forby eller kontrollere import av fôrvarer."
+    },
+    "7e63e2fb9da3a029": {
+      "id": "7e63e2fb9da3a029",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 48 a gir vilkårene for autorisasjon etter søknad og § 53 legger tildelingen til Helsedirektoratet."
+    },
+    "7e9a852bb5d438c7": {
+      "id": "7e9a852bb5d438c7",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-1",
+        "§10-2"
+      ],
+      "begrunnelse": "§9-4 gjelder sammenstilling og profilering, ikke tilgang til folkeregisteropplysninger; utlevering er regulert i kapittel 10."
+    },
+    "7f6c680045edb1eb": {
+      "id": "7f6c680045edb1eb",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§49",
+        "§13"
+      ],
+      "begrunnelse": "Søknad om påtegning gjelder et tilsynsvedtak; verken §11 (drift og vedlikehold) eller de øvrige utdragene gir grunnlag for skjemaet, og pålegg/oppfølging ligger til tilsynsmyndigheten."
+    }
+  }
+}
