@@ -1,5 +1,5 @@
 {
- "vurdert": 170,
+ "vurdert": 215,
  "per_stratum": {
   "register": {
    "n": 60,
@@ -84,6 +84,27 @@
      0.88
     ]
    }
+  },
+  "ki_forskrift_uavhengig": {
+   "n": 45,
+   "aktor": {
+    "riktige": 43,
+    "n": 45,
+    "presisjon": 0.956,
+    "wilson95": [
+     0.85,
+     0.99
+    ]
+   },
+   "hjemmel": {
+    "riktige": 37,
+    "n": 45,
+    "presisjon": 0.822,
+    "wilson95": [
+     0.69,
+     0.91
+    ]
+   }
   }
  },
  "hjemmel_ki_forskrift_i_register": {
@@ -113,6 +134,15 @@
    ]
   }
  },
+ "hjemmel_ki_forskrift_uavhengig": {
+  "riktige": 37,
+  "n": 45,
+  "presisjon": 0.822,
+  "wilson95": [
+   0.69,
+   0.91
+  ]
+ },
  "hjemmel_ki_i_register_alle": {
   "riktige": 56,
   "n": 70,
@@ -123,11 +153,11 @@
   ]
  },
  "aktor_sikre": {
-  "riktige": 144,
-  "n": 155,
-  "presisjon": 0.929,
+  "riktige": 187,
+  "n": 200,
+  "presisjon": 0.935,
   "wilson95": [
-   0.88,
+   0.89,
    0.96
   ]
  },

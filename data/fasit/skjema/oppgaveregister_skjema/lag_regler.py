@@ -16,7 +16,8 @@ To slags regler, i denne rekkefølgen (den første som treffer, gjelder):
    Hjemmelen er et usikkert forslag (HJEMMEL_USIKKER: målt 0,52). Aktøren er eieren (utgiveren), bortsett fra der juristrunden har
    avgjort myndigheten etter loven: Tolletaten (etaten, ikke hovedkontoret) og ANSVARLIG_ETTER_LOV. Arten er KI-ens art fra steg A
    (ki-steg.json), ellers «myndighetsutovelse». Unntaket er signalet «ki_forskrift_i_register» (regel-id registerki-…): der KI-kontrollen
-   sa ja og valgte en forskriftsbestemmelse blant registerets egne, er KI-valget hjemmelen, og den er sikker (målt 33 av 34).
+   sa ja og valgte en forskriftsbestemmelse blant registerets egne, er KI-valget hjemmelen. Den så sikker ut (33 av 34 i utvalg 1 og 2),
+   men delmengden var valgt i ettertid, og den uavhengige målingen (utvalg 3) ga 37 av 45. Den er derfor også usikker (HJEMMEL_USIKKER_KI).
 
 Reglene gjelder bare handlingene til skjemaet (feltet handlinger; sju navn står to ganger i Oppgaveregisteret). Fila har også
 konfigurasjonen for kilden (kilder). Bare SELECT mot basen (via
@@ -54,6 +55,12 @@ KILDEKONFIG = {
                 "formålsparagraf.",
     "dokumentreferanser": True,
 }
+
+# Utvalg 3 (juristrunde/runde1-g og -h, ny jurist, 45 skjema utenfor utvalg 1 og 2) målte KI-valget uavhengig: 37 av 45 (0,82, Wilson
+# [0,69–0,91]). Under målet, så KI-valget er et usikkert forslag, men et bedre ett enn hele registerlista.
+HJEMMEL_USIKKER_KI = ("KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. "
+                      "Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en "
+                      "saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.")
 
 HJEMMEL_USIKKER = ("Lovhjemmelen etaten har registrert i Oppgaveregisteret. Juristagenten fant bare 31 av 60 (0,52) riktige: ofte er den første "
                    "bestemmelsen forskriftshjemmelen, formålet eller en beslektet paragraf, mens plikten står i forskriften.")
@@ -145,6 +152,8 @@ def registerregler(art, ki):
                                f"{s['eier']['navn'].title()} har registrert i Oppgaveregisteret: " + "; ".join(tekster[:4])
                                + (" …" if len(tekster) > 4 else ""),
                 "handlinger": s["handling_ider"],
+                "hjemmel_sikkerhet": "usikker",
+                "hjemmel_grunn": HJEMMEL_USIKKER_KI,
             })
             continue
         regler.append({

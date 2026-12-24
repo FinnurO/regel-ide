@@ -109,8 +109,9 @@ public sealed class SkjemakoblingOppgaveregisterTests : IAsyncLifetime
         Assert.NotEmpty(regler);
         // Sju navn står to ganger i registeret: hver regel gjelder bare handlingene til ett skjema, og navnet må også treffe.
         Assert.All(regler, r => Assert.True(r.Handlinger is { Count: > 0 } && r.Navn is not null, r.Id));
-        // Registerets egen hjemmelliste er målt under terskelen og er aldri sikker; KI-valget blant forskriftsbestemmelsene der er sikkert.
-        Assert.All(regler.Where(r => r.Id.StartsWith("register-")), r => Assert.Equal(Skjemakoblinger.Usikker, r.HjemmelSikkerhet));
-        Assert.All(regler.Where(r => r.Id.StartsWith("registerki-")), r => Assert.Null(r.HjemmelSikkerhet));
+        // Registerets egen hjemmelliste og KI-valget blant forskriftsbestemmelsene der er begge målt under terskelen (31/60 og, uavhengig,
+        // 37/45), så hjemmelen fra en registerregel er aldri sikker. Bare juristreglene gir sikker hjemmel.
+        Assert.All(regler.Where(r => r.Id.StartsWith("register")), r => Assert.Equal(Skjemakoblinger.Usikker, r.HjemmelSikkerhet));
+        Assert.All(regler.Where(r => r.Id.StartsWith("jurist-")), r => Assert.Null(r.HjemmelSikkerhet));
     }
 }

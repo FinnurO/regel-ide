@@ -5,8 +5,8 @@
   "Promptversjon": "skjema-v2",
   "Skjema": 903,
   "Handlinger": 903,
-  "Koblede": 245,
-  "Usikre": 658,
+  "Koblede": 185,
+  "Usikre": 718,
   "PerArt": {
     "myndighetsutovelse": 857,
     "tilskudd": 39,
@@ -19,13 +19,13 @@
     "usikker": 52
   },
   "HjemmelPerSikkerhet": {
-    "usikker": 658,
-    "sikker": 245
+    "usikker": 718,
+    "sikker": 185
   },
   "PerGrunn": {
     "aktør: (sikker)": 851,
     "hjemmel: Lovhjemmelen etaten har registrert i Oppgaveregisteret. Juristagenten fant bare 31 av 60 (0,52) riktige: ofte er den første bestemmelsen forskriftshjemmelen, formålet eller en beslektet paragraf, mens plikten står i forskriften.": 283,
-    "hjemmel: (sikker)": 245,
+    "hjemmel: (sikker)": 185,
     "hjemmel: Konfidensen er middels.": 75,
     "hjemmel: Kontrollen mot lovteksten fant ingen bestemmelse som passer.": 73,
     "hjemmel: Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.": 55,
@@ -43,7 +43,8 @@
     "hjemmel: Ingen hjemmel oppgitt, og konfidensen er lav.": 2,
     "hjemmel: Konfidensen er ukjent.": 1,
     "hjemmel: Ingen hjemmel oppgitt, og konfidensen er middels.": 1,
-    "hjemmel: Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).": 1
+    "hjemmel: Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).": 1,
+    "hjemmel: KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.": 60
   },
   "UkjenteAktorer": {
     "Jusstinget": 1,
@@ -1342,8 +1343,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -1354,7 +1355,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1SSF",
       "Innholdsnokkel": "3885a1e9d4e1b72f",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "c4f4f0ac-d1ca-4419-8fca-7237306c5845",
@@ -2441,8 +2442,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -2453,7 +2454,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-9V",
       "Innholdsnokkel": "59e132c2bb3cbb53",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "9c0d2747-562e-400a-bc9b-ac0001cb6b1b",
@@ -3738,8 +3739,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -3750,7 +3751,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-YR2",
       "Innholdsnokkel": "88eb09e556f520d3",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "05bdc30e-1f54-4cd5-bec7-e61f719325fb",
@@ -6513,8 +6514,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -6525,7 +6526,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-Z6",
       "Innholdsnokkel": "3268f3dd7f42d653",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "7dc8ba7d-18ce-4829-95b9-e47636078a9d",
@@ -10298,8 +10299,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -10310,7 +10311,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-19KK",
       "Innholdsnokkel": "ad395d355cc6f815",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "83f43e3f-96ab-4198-8ec3-2076ed94a364",
@@ -12038,8 +12039,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -12050,7 +12051,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-19KO",
       "Innholdsnokkel": "b88a095397860b91",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "a9721c85-ab7b-4bbe-b93d-192cb5972b76",
@@ -12087,8 +12088,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -12099,7 +12100,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-19K2",
       "Innholdsnokkel": "cd1d9f3c9990a959",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "610604a8-1695-4d85-8c44-3c8ab6dec208",
@@ -12656,8 +12657,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -12668,7 +12669,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-BV",
       "Innholdsnokkel": "4c47c660483e8a8e",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "e115f0c4-f99f-495d-8714-7300a5e50887",
@@ -12960,8 +12961,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -12972,7 +12973,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1LXO",
       "Innholdsnokkel": "f81e56fde4af9989",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "b26d483a-0887-49d9-9cb4-d5b06468967e",
@@ -14245,8 +14246,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -14257,7 +14258,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1RPW",
       "Innholdsnokkel": "bef963e97ed6074a",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "8d6925ea-0ab6-431c-bccd-dbf098c95a73",
@@ -14343,8 +14344,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -14355,7 +14356,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-XN",
       "Innholdsnokkel": "bfa11772d13111bd",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "71ea8cad-e24e-4b6a-8378-df3bf4f8b287",
@@ -14392,8 +14393,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -14404,7 +14405,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1RMY",
       "Innholdsnokkel": "82a270a4928cb7a3",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "3831e8db-0562-4d86-897d-1a2739a3510b",
@@ -14441,8 +14442,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -14453,7 +14454,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1RQ8",
       "Innholdsnokkel": "b4239b783ff28077",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "25937f44-ad61-4e53-8b7f-d5c02298ce20",
@@ -14490,8 +14491,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -14502,7 +14503,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-XM",
       "Innholdsnokkel": "7da19841b1c19b29",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "c7416346-78be-4de6-811e-0154dd451167",
@@ -14539,8 +14540,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -14551,7 +14552,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1RQ6",
       "Innholdsnokkel": "789e514cfb7d5ff4",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "24c430a0-3613-4f51-a988-dbcde19d6778",
@@ -17399,8 +17400,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -17411,7 +17412,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-CD",
       "Innholdsnokkel": "6d8f95843170acfb",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "f9d9d4af-aca3-4b28-b8da-2e224b046a4f",
@@ -17644,8 +17645,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -17656,7 +17657,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-17ZY",
       "Innholdsnokkel": "27ab048cd6704b64",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "9b45d3f5-ef8c-4df3-a817-e1620dc4d8c0",
@@ -18371,8 +18372,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -18383,7 +18384,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1ROU",
       "Innholdsnokkel": "43704fecabe5efc0",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "23e616d4-66b6-47e5-a713-a09f0cbec5b9",
@@ -18420,8 +18421,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -18432,7 +18433,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-FA",
       "Innholdsnokkel": "08f4f9574b4cfc41",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "b8f1392c-a5f7-4bcc-842d-849a3276ef07",
@@ -18654,8 +18655,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -18666,7 +18667,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-9U",
       "Innholdsnokkel": "115787c58adeec8c",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "97ee5121-eb50-49ea-809c-69613e369762",
@@ -19555,8 +19556,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -19567,7 +19568,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-JAL",
       "Innholdsnokkel": "3e293bb2d2a0b700",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "dac352bb-2bf5-4e1a-a802-58db646b21fe",
@@ -19732,8 +19733,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -19744,7 +19745,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1RPQ",
       "Innholdsnokkel": "9d1f8beaacd2f7e1",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "874e6cfe-4036-435f-a33a-8be65d045ab6",
@@ -20037,8 +20038,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -20049,7 +20050,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-JAR",
       "Innholdsnokkel": "225af47ea784a60b",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "2b671a18-e020-4929-8f12-9160c98f41ab",
@@ -20253,8 +20254,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -20265,7 +20266,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-SLA",
       "Innholdsnokkel": "f554c57023e34efa",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "2251b956-3cdb-41ba-82a0-419a27090c11",
@@ -20361,8 +20362,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -20373,7 +20374,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-180N",
       "Innholdsnokkel": "7d0c95bfba1a85bb",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "2d3e17a9-0ed5-4907-9b57-3e179fb72484",
@@ -20459,8 +20460,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -20471,7 +20472,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-16GL",
       "Innholdsnokkel": "243ababa60dd5ba0",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "eb09439c-a919-4184-82ee-12b58e507b28",
@@ -20557,8 +20558,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -20569,7 +20570,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1TW5",
       "Innholdsnokkel": "4116a4580e775ed1",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "5944f479-9c37-4e62-b0ed-6e4469d9bd68",
@@ -20793,8 +20794,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -20805,7 +20806,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-PI4",
       "Innholdsnokkel": "1d1e35cb15386a72",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "53b88346-c111-471b-9f2e-7e8b5c6dc230",
@@ -23479,8 +23480,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -23491,7 +23492,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-NYU",
       "Innholdsnokkel": "0fa525ab44f9c5ee",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "348e06eb-5f3b-4ca2-b6b3-bcd9c22ab446",
@@ -23800,8 +23801,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -23812,7 +23813,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1RQT",
       "Innholdsnokkel": "c3ce2ffb3c79eab1",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "d4629384-b36a-401a-8285-8c3b7ccc39eb",
@@ -24300,8 +24301,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -24312,7 +24313,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-19IY",
       "Innholdsnokkel": "ec0eff181171fe75",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "8ba9da1c-9c7e-4b24-99c4-a0759c56ae07",
@@ -24398,8 +24399,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -24410,7 +24411,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1SNP",
       "Innholdsnokkel": "f8260854003c7f83",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "59231195-d293-4c2f-8f81-732d11d25657",
@@ -26419,8 +26420,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -26431,7 +26432,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1BUG",
       "Innholdsnokkel": "967b74cf9cb97a53",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "2c76e6c3-2321-4790-81d4-c261e1e904d4",
@@ -26811,8 +26812,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -26823,7 +26824,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-PJE",
       "Innholdsnokkel": "5008c05454bea3b2",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "e499d5a2-5381-4b5e-9db0-9a14f5e62588",
@@ -27900,8 +27901,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -27912,7 +27913,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-DYE",
       "Innholdsnokkel": "004453754500142b",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "683e1b32-faf9-4d13-9fe9-07f6ff9f3d51",
@@ -28165,8 +28166,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -28177,7 +28178,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-DXY",
       "Innholdsnokkel": "12c68ab71c6e0861",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "bf08ec34-dc54-4a0f-ba1e-6afe25488066",
@@ -28943,8 +28944,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -28955,7 +28956,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-17ZS",
       "Innholdsnokkel": "c37f0f90533f45db",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "0ac9c067-1a40-42a6-b647-311a1fdf2c84",
@@ -29130,8 +29131,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -29142,7 +29143,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-14YA",
       "Innholdsnokkel": "2ea2fe69126a123c",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "a053cd90-cd42-4b2c-89cf-13337baf1a14",
@@ -30106,8 +30107,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -30118,7 +30119,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-DYC",
       "Innholdsnokkel": "ffdb20c72b6d5bdf",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "42f5d37f-d589-4a90-adab-58ac6e76b1ae",
@@ -35241,8 +35242,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -35253,7 +35254,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-1RP8",
       "Innholdsnokkel": "692d2362dcf8db5b",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "63f49046-b7ad-4a68-8e0b-e213d946ceec",
@@ -36073,8 +36074,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -36085,7 +36086,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-19KE",
       "Innholdsnokkel": "16b6473d402e9550",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "a4ceb8e2-7a09-4084-afaf-b2474b95f4ec",
@@ -36171,8 +36172,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -36183,7 +36184,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-11B",
       "Innholdsnokkel": "24d2387768c5139c",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "eba153cf-f009-4d55-af68-44905dfc9c6c",
@@ -36220,8 +36221,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -36232,7 +36233,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-17ZQ",
       "Innholdsnokkel": "7bb28de51e458f89",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "abc1477a-9f51-43df-b620-16ba45e7c1a1",
@@ -36318,8 +36319,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -36330,7 +36331,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-19KS",
       "Innholdsnokkel": "4e87ddc4fe04a179",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "62ffd7a3-2230-44c1-bbbb-3b223e445215",
@@ -37583,8 +37584,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -37595,7 +37596,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-2K",
       "Innholdsnokkel": "272c0bda0c00fd4d",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "b6f8c735-c63b-488b-86c6-2cf533298d5b",
@@ -37966,8 +37967,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -37978,7 +37979,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-EOA",
       "Innholdsnokkel": "d1c51bc024467ef9",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "3fa5398c-86e9-460e-beeb-1eac3bc75437",
@@ -39185,8 +39186,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -39197,7 +39198,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-11F",
       "Innholdsnokkel": "aaa9eff33db03732",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "7b1700dc-bd23-4053-9a63-0e84fbe924fe",
@@ -39283,8 +39284,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -39295,7 +39296,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-DYA",
       "Innholdsnokkel": "f4e68fb6c15e458a",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "01e75904-3201-4f2c-bb3b-e20d2a75437a",
@@ -39381,8 +39382,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -39393,7 +39394,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-RUP",
       "Innholdsnokkel": "79bc674ea50c4c5e",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "85254f58-4188-4ef0-97d1-ef39a4831af0",
@@ -39479,8 +39480,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -39491,7 +39492,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-9T",
       "Innholdsnokkel": "fa28bca392ad2867",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "3e4fe9a8-cc9b-4974-9d07-5cca4a314c9a",
@@ -39912,8 +39913,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -39924,7 +39925,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-9X",
       "Innholdsnokkel": "689ce940c363cb04",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "0bb7292a-d851-48a0-9f85-be486d842676",
@@ -40048,8 +40049,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -40060,7 +40061,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-181C",
       "Innholdsnokkel": "bc455af43d84e7af",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "60ad292d-5671-4b51-b189-72db540c77d7",
@@ -40097,8 +40098,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -40109,7 +40110,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-181A",
       "Innholdsnokkel": "1e40e8e783553d57",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "ad316b3d-02f6-473c-bae2-ae921d4ef3ab",
@@ -40260,8 +40261,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -40272,7 +40273,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-9M",
       "Innholdsnokkel": "d42523b7d35b4d4b",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "69d1ef38-23e4-4c13-b426-8ea9a9043c72",
@@ -41364,8 +41365,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -41376,7 +41377,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-YRC",
       "Innholdsnokkel": "27c07c4fe72ec684",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "32bb3cf6-eb68-4abb-9e72-c10d052c3bac",
@@ -41413,8 +41414,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -41425,7 +41426,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-14YM",
       "Innholdsnokkel": "6a51f3a00fad482e",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "59f8e29b-3620-46f4-b568-cb89cd6ccffb",
@@ -43197,8 +43198,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -43209,7 +43210,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-16GG",
       "Innholdsnokkel": "5d20c51e46f9fe32",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "dfb09808-7c6c-4a2a-9b30-0eb5a337a821",
@@ -43384,8 +43385,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -43396,7 +43397,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-6Y4",
       "Innholdsnokkel": "bb3066ab8104a71e",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "bd2c90e8-cdaa-4f31-9d07-5ee550d4b17e",
@@ -44010,8 +44011,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -44022,7 +44023,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-14YW",
       "Innholdsnokkel": "f31f6d83d9867d21",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "c89aba61-caaf-4356-a31f-ca58674d7abc",
@@ -44294,8 +44295,8 @@
         }
       ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "sikker",
-      "HjemmelGrunn": null,
+      "HjemmelSikkerhet": "usikker",
+      "HjemmelGrunn": "KI-kontrollen mot lovteksten valgte en forskriftsbestemmelse blant lovhjemlene etaten har registrert i Oppgaveregisteret. Juristagenten fant 37 av 45 (0,82) riktige i et uavhengig utvalg: noen ganger er den valgte bestemmelsen en saksbehandlingsregel eller et beslektet ledd, mens plikten står i et annet ledd.",
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
@@ -44306,7 +44307,7 @@
       "UloestAktor": null,
       "Oppdagelseskilde": "regel:skjema:registerki-A37",
       "Innholdsnokkel": "33e2a8ffb8455ece",
-      "Koblet": true
+      "Koblet": false
     },
     {
       "EksternKildeId": "9488313d-ed65-4b42-acc6-b98f1b3f8a60",

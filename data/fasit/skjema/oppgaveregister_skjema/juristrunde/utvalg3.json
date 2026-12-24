@@ -1,0 +1,1206 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "kort": [
+  {
+   "id": "uf001",
+   "skjema": "Kjøp fra primærnæring - pelsdyrskinn",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Skatteforvaltningsloven | § 7-5 femte ledd",
+    "FOR-2016-11-23-1360 Skatteforvaltningsforskriften | § 7-5-10 til § 7-5-12"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-5-10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-5-10/ledd-1",
+      "tekst": "Næringsdrivende som utøver næring ved å kjøpe og omsette levende dyr, slakt (herunder fjørfeslakt), huder eller skinn, ull, pelsskinn, melk, egg, poteter, korn, frø, erter, frukt, bær, grønnsaker og tømmer, skal gi opplysninger om all omsetning med produsentene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf002",
+   "skjema": "Lønnsomhetsundersøkelse for fiskeflåten",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "FISKERIDIREKTORATET (971203420)",
+   "registerets_lovhjemler": [
+    "LOV-2008-06-06-37 Havressurslova | § 57",
+    "FOR-2015-05-26-547 Forskrift om plikt til å gi opplysninger om drift av fiske- og fangstfartøy | § 3"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FISKERIDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om plikt til å gi opplysninger om drift av fiske- og fangstfartøy",
+      "eli": "https://lovdata.no/eli/forskrift/2015/05/26/547/nor",
+      "eid": "§3/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2015/05/26/547/nor/§3/ledd-1",
+      "tekst": "Fartøyeier eller bruker av fiske- og fangstfartøy skal når Fiskeridirektoratet bestemmer det sende regnskapsopplysninger og andre opplysninger om fartøyets drift til Fiskeridirektoratet innen nærmere fastsatt frist."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf003",
+   "skjema": "Innsending av opplysninger om et næringsmiddel, unntatt kosttilskudd, som er tilsatt vitaminer, mineraler og/eller visse \"andre stoffer\"",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Matloven | §§ 9 og 10 og §§ 15 og 16",
+    "FOR-2010-02-26-247 Forskrift om vitamintilsetning mv. til næringsmidler | § 4"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om tilsetning av vitaminer, mineraler og visse andre stoffer til næringsmidler",
+      "eli": "https://lovdata.no/eli/forskrift/2010/02/26/247/nor",
+      "eid": "§4/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2010/02/26/247/nor/§4/ledd-1",
+      "tekst": "Dersom en virksomhet vil tilsette vitaminer eller mineraler til næringsmidler, og tilsetningen ikke er i samsvar med vilkårene i vedlegg 1, skal virksomheten melde tilsetningen til Mattilsynet. Meldingen skal inneholde alle de opplysningene som kreves i vedlegg 2. Meldingen gjelder utelukkende for tilsetning av de aktuelle vitaminene og mineralene til det konkrete næringsmidlet. Meldingen regnes som innlevert når Mattilsynet har sendt bekreftelse til virksomheten om at alle opplysningene som kreves i vedlegg 2 er mottatt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf004",
+   "skjema": "Apotekenes rapporteringsplikt til Legemiddelregisteret",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "FOLKEHELSEINSTITUTTET (983744516)",
+   "registerets_lovhjemler": [
+    "LOV-2014-06-20-43 Lov om helseregistre og behandling av helseopplysninger (Helseregisterloven) | § 11 k",
+    "FOR-2021-03-26-969 Forskrift om innsamling og behandling av helseopplysninger i Legemiddelregisteret (LMR-forskriften) | § 2-2"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FOLKEHELSEINSTITUTTET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om innsamling og behandling av helseopplysninger i Legemiddelregisteret (LMR-forskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2021/03/26/969/nor",
+      "eid": "§2-2/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2021/03/26/969/nor/§2-2/ledd-1",
+      "tekst": "Et apotek plikter, uten hinder av taushetsplikten, å tilgjengeliggjøre for Legemiddelregisteret de opplysningene som er nevnt i § 1-3 om"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf005",
+   "skjema": "Kjøp fra primærnæring - fisk",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Skatteforvaltningsloven | § 7-5 sjette ledd",
+    "FOR-2016-11-23-1360 Skatteforvaltingsforskriften | § 7-5-13 til § 7-5-17"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-5-13/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-5-13/ledd-1",
+      "tekst": "Godkjent salgsorganisasjon for fisk skal gi opplysninger om all omsetning av råfisk som i førstehånd er omsatt eller godkjent omsatt gjennom salgsorganisasjonen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf006",
+   "skjema": "Fullmakt ved sortslisting",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 9.Produktgodkjenning, innhold, sammensetning og kvalitet",
+    "FOR-1999-10-01-1069 Forskrift om prøving og godkjenning av plantesorter | § 5.Sortseier og fullmektig"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om prøving og godkjenning av plantesorter",
+      "eli": "https://lovdata.no/eli/forskrift/1999/10/01/1069/nor",
+      "eid": "§5/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/1999/10/01/1069/nor/§5/ledd-1",
+      "tekst": "Sortseieren kan utpeke en fullmektig som skal representere sortseieren overfor Mattilsynet/Plantesortsnemnda i alt som har med sortslisteopptaket å gjøre."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf007",
+   "skjema": "Melding om arbeidsrelatert skade",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "HAVINDUSTRITILSYNET (986174613)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-62 Lov om arbeidsmiljø, arbeidstid og stillingsvern (Arbeidsmiljøloven) | §§ 5-1, 5-2 og 5-3",
+    "FOR-2010-04-29-611 Styringsforskriften | § 31 og § 32",
+    "FOR-2010-04-29-613 Aktivitetsforskriften | § 9"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HAVINDUSTRITILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2010/04/29/611/nor",
+      "eid": "§31/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2010/04/29/611/nor/§31/ledd-1",
+      "tekst": "Ved ulykker i virksomheten skal arbeidsgiveren eller den som representerer arbeidsgiveren på stedet, sende skriftlig melding til Havindustritilsynet på fastsatt Nav-skjema om ulykker som har medført"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf008",
+   "skjema": "Søknad om godkjenning av plantesort for opptak på norsk offisiell sortsliste",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. | § 9 Produktgodkjenning, innhold, sammensetning og kvalitet",
+    "FOR-1999-10-01-1069 Forskrift om prøving og godkjenning av plantesorter | § 6 Søknad"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om prøving og godkjenning av plantesorter",
+      "eli": "https://lovdata.no/eli/forskrift/1999/10/01/1069/nor",
+      "eid": "§6/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/1999/10/01/1069/nor/§6/ledd-1",
+      "tekst": "Søknad om godkjenning av en ny sort sendes til Mattilsynet på fastlagt skjema som skal utfylles på norsk, svensk, dansk eller engelsk."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf009",
+   "skjema": "Import av levende dyr, avlsprodukter og levende akvatiske dyr",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Matloven | §14",
+    "FOR-1998-12-31-1484 Forskrift om handel med levende dyr m.v. | § 8"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om tilsyn og kontroll ved import og eksport av levende dyr, annet avlsmateriale og animalsk avfall innen EØS, og ved import av levende dyr fra tredjestater",
+      "eli": "https://lovdata.no/eli/forskrift/1998/12/31/1484/nor",
+      "eid": "§8/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/1998/12/31/1484/nor/§8/ledd-2",
+      "tekst": "Meldingen skal sendes på fastsatt skjema, og skal minst inneholde følgende opplysninger:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf010",
+   "skjema": "Melding om yrkesskade eller yrkessykdom som er påført under arbeid på norsk eller utenlandsk landterritorium (NAV 13-07.05)",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "HAVINDUSTRITILSYNET (986174613)",
+   "registerets_lovhjemler": [
+    "LOV-1996-11-29-72 Lov om petroleumsvirksomhet | § 10-1",
+    "FOR-2010-04-29-611 Forskr om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg | § 31"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "HAVINDUSTRITILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2010/04/29/611/nor",
+      "eid": "§31/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2010/04/29/611/nor/§31/ledd-1",
+      "tekst": "Ved ulykker i virksomheten skal arbeidsgiveren eller den som representerer arbeidsgiveren på stedet, sende skriftlig melding til Havindustritilsynet på fastsatt Nav-skjema om ulykker som har medført"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf011",
+   "skjema": "Opsjoner i oppstartselskap",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Skatteforvaltningsloven | § 7-10 bokstav h",
+    "FOR-2016-11-23-1360 Skatteforvaltningsforskriften | § 7-10-34 til § 7-10-37"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-10-34/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-10-34/ledd-1",
+      "tekst": "Aksjeselskap som har tildelt opsjoner til ansatte etter ordningen i skatteloven § 5-14 annet ledd, jf. Finansdepartementets forskrift til skatteloven § 5-14-12, skal gi opplysninger etter § 7-10-35 til § 7-10-37."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf012",
+   "skjema": "Kjøp fra primærnæring - slakt",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning (skatteforvaltningsloven) | § 7-5 femte ledd",
+    "FOR-2016-11-23-1360 Forskrift til skatteforvaltningsloven (skatteforvaltningsforskrften) | § 7-5-10 til § 7-5-12"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-5-10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-5-10/ledd-1",
+      "tekst": "Næringsdrivende som utøver næring ved å kjøpe og omsette levende dyr, slakt (herunder fjørfeslakt), huder eller skinn, ull, pelsskinn, melk, egg, poteter, korn, frø, erter, frukt, bær, grønnsaker og tømmer, skal gi opplysninger om all omsetning med produsentene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf013",
+   "skjema": "Kjøp fra primærnæring - melk",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning (skatteforvaltningsloven) | § 7-5 femte ledd",
+    "FOR-2016-11-23-1360 Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften) | § 7-5-10 til § 7-5-12"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-5-10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-5-10/ledd-1",
+      "tekst": "Næringsdrivende som utøver næring ved å kjøpe og omsette levende dyr, slakt (herunder fjørfeslakt), huder eller skinn, ull, pelsskinn, melk, egg, poteter, korn, frø, erter, frukt, bær, grønnsaker og tømmer, skal gi opplysninger om all omsetning med produsentene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf014",
+   "skjema": "Betalinger til selvstendig næringsdrivende",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning (skatteforvaltningsloven) | § 7-10 bokstav e",
+    "FOR-2016-11-23-1360 Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften) | § 7-10-23 til § 7-10-25"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-10-23/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-10-23/ledd-1",
+      "tekst": "(1) Den som selv eller gjennom andre har mottatt krav på vederlag som er godtgjørelse for tjenester av teknisk, håndverksmessig, juridisk, regnskapsmessig eller annen art skal gi opplysninger etter reglene i § 7-10-23 til § 7-10-25."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf015",
+   "skjema": "Kjøp fra primærnæring - korn",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning (skatteforvaltningsloven) | § 7-5 femte ledd",
+    "FOR-2016-11-23-1360 Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften) | § 7-5-10 til § 7-5-12"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-5-10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-5-10/ledd-1",
+      "tekst": "Næringsdrivende som utøver næring ved å kjøpe og omsette levende dyr, slakt (herunder fjørfeslakt), huder eller skinn, ull, pelsskinn, melk, egg, poteter, korn, frø, erter, frukt, bær, grønnsaker og tømmer, skal gi opplysninger om all omsetning med produsentene."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf016",
+   "skjema": "Rapportering av egg levert fra produsent til eggpakkeri",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-1936-07-10-6 Lov til å fremja umsetnaden av jordbruksvaror | § 7",
+    "FOR-1996-12-20-1343 Forskrift om innkreving av omsetningsavgift og overproduksjonsavgift | § 6",
+    "LOV-1995-05-12-23 Lov om jord (jordlova) | § 18",
+    "FOR-2008-12-19-1491 Forskrift om formidling av pristilskudd i landbrukssektoren | § 5",
+    "LOV-1970-06-26-74 Lov om forskningsavgift på landbruksprodukter | § 5",
+    "FOR-2012-12-20-1417 Forskrift om forskningsavgift på landbruksprodukter | § 8"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om innkreving av omsetningsavgift og overproduksjonsavgift.",
+      "eli": "https://lovdata.no/eli/forskrift/1996/12/20/1343/nor",
+      "eid": "§6/ledd-4",
+      "eid_full": "https://lovdata.no/eli/forskrift/1996/12/20/1343/nor/§6/ledd-4",
+      "tekst": "Omsetningsrådet eller den rådet gir fullmakt fastsetter hvilke oppgaver som skal innleveres i forbindelse med innkrevingen for de enkelte vareslag, og kan gi nærmere bestemmelser om de enkelte oppgavenes innhold og form, samt fastsette tidsfrister for rapporteringen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf017",
+   "skjema": "Pliktig rekneskapsskjema for førehandsgodkjende organisasjonar",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LOTTERI-  OG STIFTELSESTILSYNET (982391490)",
+   "registerets_lovhjemler": [
+    "LOV-2022-03-18-12 Lov om pengespel |",
+    "FOR-2022-11-17-1978 Forskrift om pengespill | § 42"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LOTTERI-  OG STIFTELSESTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om pengespill (pengespillforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2022/11/17/1978/nor",
+      "eid": "§42/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2022/11/17/1978/nor/§42/ledd-1",
+      "tekst": "En organisasjon som er forhåndsgodkjent etter § 38 eller § 39, skal føre regnskap. Organisasjonen skal kunne dokumentere alle inntekter og utgifter og skal ha oversikt over eiendeler og gjeld. Organisasjonen skal hvert år innen 1. juni sende regnskapsopplysninger, herunder hvordan overskudd fra pengespill er benyttet, til Lotteritilsynet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf018",
+   "skjema": "Vannforsyningssystem - plangodkjenning eller registrering",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 7",
+    "FOR-2016-12-22-1868 Forskrift om vannforsyning og drikkevann (drikkevannsforskriften) | § 18"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om vannforsyning og drikkevann (drikkevannsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor",
+      "eid": "§18/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§18/ledd-1",
+      "tekst": "Vannforsyningssystem som skal dimensjoneres for å gi produsert vann per døgn på minst 10 m3 drikkevann, eller forsyne en eller flere sårbare abonnenter, er plangodkjenningspliktig. Vannverkseieren ved plangodkjenningspliktige vannforsyningssystem skal"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf019",
+   "skjema": "Melding om plombebrudd",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "JUSTERVESENET (874761192)",
+   "registerets_lovhjemler": [
+    "LOV-2007-01-26-4 Lov om målenheter, måling og normaltid | § 17",
+    "FOR-2007-12-20-1723 Forskrift om målenheter og måling | § 5-5"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "JUSTERVESENET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om målenheter og måling",
+      "eli": "https://lovdata.no/eli/forskrift/2007/12/20/1723/nor",
+      "eid": "§5-5/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/2007/12/20/1723/nor/§5-5/ledd-2",
+      "tekst": "Er plomberingen brutt, kan måleredskapet ikke brukes til formål som nevnt i § 3-1 før brukeren har meldt fra til Justervesenet om plombebruddet og måleredskapet er plombert. Brukeren skal kunne dokumentere at meldingen er mottatt av Justervesenet. Etter at Justervesenet har mottatt meldingen kan Justervesenet gjennomføre en oppfølgingskontroll."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf020",
+   "skjema": "Melding om arbeid med biologiske faktorer",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "ARBEIDSTILSYNET (974761211)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-62 Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) |",
+    "FOR-2011-12-06-1357 Forskrift om utførelse av arbeid, bruk av arbeidsutstyr og tilhørende tekniske krav (forskrift om utførelse av arbeid) | §6-3"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ARBEIDSTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om utførelse av arbeid, psykososialt arbeidsmiljø, bruk av arbeidsutstyr og tilhørende tekniske krav (forskrift om utførelse av arbeid)",
+      "eli": "https://lovdata.no/eli/forskrift/2011/12/06/1357/nor",
+      "eid": "§6-3",
+      "eid_full": "https://lovdata.no/eli/forskrift/2011/12/06/1357/nor/§6-3",
+      "tekst": "1 Det skal gis melding til Arbeidstilsynet minst 30 dager før en virksomhet begynner å bruke biologiske faktorer i risikogruppe 2, 3 og 4.\n2 Det skal gis ny melding i følgende tilfeller:\n3 Laboratorier som foretar diagnostisering i forbindelse med biologiske faktorer i smitterisikogruppe 4, skal kun gi melding om sin virksomhet.\n4 Melding etter denne paragrafen skal inneholde følgende opplysninger:\n5 Arbeidsgiver og verneombud/hovedverneombud skal undertegne meldingen. Verneombud/hovedverneombud kan avgi egen uttalelse."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf021",
+   "skjema": "Melding om uhell i virksomheter som håndterer farlig stoff",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB) (974760983)",
+   "registerets_lovhjemler": [
+    "LOV-2002-06-14-20 Lov om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) | § 33",
+    "FOR-2009-06-08-602 Forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen | § 20"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen",
+      "eli": "https://lovdata.no/eli/forskrift/2009/06/08/602/nor",
+      "eid": "§20/ledd-3",
+      "eid_full": "https://lovdata.no/eli/forskrift/2009/06/08/602/nor/§20/ledd-3",
+      "tekst": "Uhell og ulykker i forbindelse med håndtering av farlig stoff skal snarest mulig rapporteres til Direktoratet for samfunnssikkerhet og beredskap. Rapporten skal inneholde en beskrivelse av hendelsen, analyse av årsaken til hendelsen og opplyse om hvilke tiltak virksomheten vil iverksette for å forhindre slike hendelser i fremtiden."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf022",
+   "skjema": "Melding om vannforsyningssystem klart til drift",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 7",
+    "FOR-2016-12-22-1868 Forskrift om vannforsyning og drikkevann (drikkevannsforskriften) | § 18"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om vannforsyning og drikkevann (drikkevannsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor",
+      "eid": "§18/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/12/22/1868/nor/§18/ledd-1",
+      "tekst": "Vannforsyningssystem som skal dimensjoneres for å gi produsert vann per døgn på minst 10 m3 drikkevann, eller forsyne en eller flere sårbare abonnenter, er plangodkjenningspliktig. Vannverkseieren ved plangodkjenningspliktige vannforsyningssystem skal"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf023",
+   "skjema": "Ukentlig rapportering av lakselus",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 14.Opplysnings- og rapporteringsplikt",
+    "FOR-2012-12-05-1140 Forskrift om bekjempelse av lakselus i akvakulturanlegg | § 10.Rapportering"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om bekjempelse av lakselus i akvakulturanlegg",
+      "eli": "https://lovdata.no/eli/forskrift/2012/12/05/1140/nor",
+      "eid": "§10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2012/12/05/1140/nor/§10/ledd-1",
+      "tekst": "For hver uke skal følgende opplysninger rapporteres til Mattilsynet senest i løpet av tirsdag i nærmeste påfølgende uke. Rapportering skjer i henhold til fastsatt skjema og skal angi:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf024",
+   "skjema": "Registrering av såvarevirksomhet",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) |",
+    "FOR-1999-09-13-1052 Forskrift om såvarer | § 3a. Registrering av virksomheter"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om såvarer",
+      "eli": "https://lovdata.no/eli/forskrift/1999/09/13/1052/nor",
+      "eid": "§3a/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/1999/09/13/1052/nor/§3a/ledd-1",
+      "tekst": "Den som vil drive følgende virksomhet skal registrere virksomheten hos Mattilsynet før oppstart:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf025",
+   "skjema": "Søknad om overføring eller innførsel av eksplosiv vare",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB) (974760983)",
+   "registerets_lovhjemler": [
+    "LOV-2002-06-14-20 Brann- og eksplosjonsvernloven |",
+    "FOR-2002-06-26-922 Forskrift om håndtering av eksplosjonsfarlig stoff |",
+    "FOR-2017-06-15-844 Forskrift om sivil håndtering av eksplosjonsfarlige stoffer (eksplosivforskriften) | § 29, § 31"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om sivil håndtering av eksplosjonsfarlige stoffer (eksplosivforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor",
+      "eid": "§29/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor/§29/ledd-1",
+      "tekst": "(1) Før eksplosiver kan overføres til Norge, skal mottakeren av eksplosivene ha en tillatelse til overføring utstedt på et særskilt skjema gitt av Direktoratet for samfunnssikkerhet og beredskap. Tillatelse til erverv av eksplosiver gjelder innenfor Norges grenser som tillatelse til overføring."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf026",
+   "skjema": "Årlig rapportering på bærekraftskriteriene for biodrivstoff og flytende biobrensel",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MILJØDIREKTORATET (999601391)",
+   "registerets_lovhjemler": [
+    "LOV-1981-03-13-6 Forurensningsloven | § 5",
+    "FOR-2004-06-01-922 Produktforskriften | § 3-10 og 3-11"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MILJØDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (produktforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2004/06/01/922/nor",
+      "eid": "§3-10/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2004/06/01/922/nor/§3-10/ledd-1",
+      "tekst": "De som omsetter drivstoff og flytende brensel etter §§ 3-3 til 3-4 skal hvert år innen 31. mars rapportere til Miljødirektoratet på oppfyllelse av omsetningskrav og bærekraftskriterier for foregående år. Til dette formål skal det benyttes et massebalansesystem som nevnt i § 3-10a."
+     },
+     {
+      "rettskilde": "Forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (produktforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2004/06/01/922/nor",
+      "eid": "§3-10/ledd-10",
+      "eid_full": "https://lovdata.no/eli/forskrift/2004/06/01/922/nor/§3-10/ledd-10",
+      "tekst": "Rapporteringsskjema utarbeidet av Miljødirektoratet skal benyttes ved rapporteringen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf027",
+   "skjema": "Opplysninger (metadata) om seismiske undersøkelser / data som lagres i DISKOS NDR",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SOKKELDIREKTORATET (870917732)",
+   "registerets_lovhjemler": [
+    "LOV-1996-11-29-72 Lov om petroleumsvirksomhet | § 10-4",
+    "FOR-2017-12-13-2004 Forskrift om ressursforvaltning i petroleumsvirksomheten (ressursforskriften | § 25"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SOKKELDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om ressursforvaltning i petroleumsvirksomheten (ressursforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2017/12/13/2004/nor",
+      "eid": "§25/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2017/12/13/2004/nor/§25/ledd-1",
+      "tekst": "Rettighetshaver skal sende Sokkeldirektoratet følgende materiale og dokumentasjon fra den enkelte undersøkelsesaktivitet:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf028",
+   "skjema": "Tredjepartsopplysninger om godtgjøring til opphaver til åndsverk",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SKATTEETATEN (974761076)",
+   "registerets_lovhjemler": [
+    "LOV-2016-05-27-14 Lov om skatteforvaltning (skatteforvaltningsloven) | § 7-10 bokstav G",
+    "FOR-2016-11-23-1360 Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften) | § 7-10-30 til § 7-10-33"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SKATTEETATEN",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-10-30/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-10-30/ledd-1",
+      "tekst": "(1) Den som selv eller gjennom andre har utbetalt honorar eller annen godtgjøring til opphaver til åndsverk skal gi opplysninger etter reglene i § 7-10-31 til § 7-10-33."
+     },
+     {
+      "rettskilde": "Forskrift til skatteforvaltningsloven (skatteforvaltningsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor",
+      "eid": "§7-10-30/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-10-30/ledd-2",
+      "tekst": "(2) Utbetaler er unntatt fra opplysningsplikt når denne ikke har fradragsrett direkte eller gjennom avskrivninger for godtgjørelsen. Unntaket gjelder ikke utbetalere som er skattefrie selskaper, foreninger og institusjoner, offentlige og kommunale myndigheter og boligselskap (borettslag, boligaksjeselskap mv.)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf029",
+   "skjema": "Søknad om tilvirkning (produksjon) av eksplosiv vare",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB) (974760983)",
+   "registerets_lovhjemler": [
+    "LOV-2002-06-14-20 Brann- og eksplosjonsvernloven | 20",
+    "FOR-2017-06-15-844 Eksplosivforskriften | 21, 57"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "DIREKTORATET FOR SAMFUNNSSIKKERHET OG BEREDSKAP (DSB)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om sivil håndtering av eksplosjonsfarlige stoffer (eksplosivforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor",
+      "eid": "§21/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2017/06/15/844/nor/§21/ledd-1",
+      "tekst": "(1) Overføring, import, eksport, produksjon, oppbevaring, distribusjon, erverv og tilintetgjøring av eksplosiver krever tillatelse fra Direktoratet for samfunnssikkerhet og beredskap. Søknaden skal leveres elektronisk og inneholde alle opplysninger det spørres etter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf030",
+   "skjema": "Rapporteringsskjema for pristilskudd, omsetnings- og forskningsavgift for ku- og  geitemelk omsatt etter lokal foredling",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-1970-06-26-74 Lov om forskningsavgift på landbruksprodukter | § 5",
+    "FOR-2012-12-20-1417 Forskrift om forskningsavgift på landbruksprodukter | § 8",
+    "LOV-1936-07-10-6 Lov til å fremja umsetnaden av jordbruksvaror | § 8",
+    "FOR-1996-12-20-1343 Forskrift om innkreving av omsetningsavgift og overproduksjonsavgift | § 6"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om forskningsavgift på landbruksprodukter",
+      "eli": "https://lovdata.no/eli/forskrift/2012/12/20/1417/nor",
+      "eid": "§8/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2012/12/20/1417/nor/§8/ledd-1",
+      "tekst": "Avgiftspliktige skal avgi oppgaver over avgiftsgrunnlaget til Landbruksdirektoratet. Oppgavene skal være attestert av den avgiftspliktiges revisor. Landbruksdirektoratet kan fastsette nærmere bestemmelser om oppgaver de avgiftspliktige skal avgi."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf031",
+   "skjema": "Søknadsskjema for fornyet ATP-godkjenning",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. (matloven) | § 33 første ledd, jf. § 36 andre ledd",
+    "FOR-1980-06-27-9645 Forskrifter om internasjonal transport av lett bedervelige næringsmidler | § 3",
+    "FOR-1980-08-28-9644 Tillegg til forskrifter om internasjonal transport av lett bedervelige næringsmidler |"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrifter om internasjonal transport av lett bedervelige næringsmidler.",
+      "eli": "https://lovdata.no/eli/forskrift/1980/06/27/9645/nor",
+      "eid": "§3/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/1980/06/27/9645/nor/§3/ledd-1",
+      "tekst": "Transportmateriellet skal prøves og godkjennes av Mattilsynet eller den som har fått delegert slik myndighet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf032",
+   "skjema": "Varsling av strålerelaterte ulykker og unormale hendelser",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "DIREKTORATET FOR STRÅLEVERN OG ATOMSIKKERHET (867668292)",
+   "registerets_lovhjemler": [
+    "LOV-2000-05-12-36 Lov om strålevern og bruk av stråling (strålevernloven) | § 15 Planleggings- og informasjonsplikt",
+    "FOR-2016-12-16-1659 Forskrift om strålevern og bruk av stråling (strålevernforskriften) | § 20 Varslingsplikt ved ulykker og unormale hendelser"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "DIREKTORATET FOR STRÅLEVERN OG ATOMSIKKERHET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor",
+      "eid": "§20/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§20/ledd-1",
+      "tekst": "Virksomheten skal straks varsle om ulykker og unormale hendelser til Direktoratet for strålevern og atomsikkerhet. Skriftlig melding skal sendes fra virksomheten til Direktoratet så snart som mulig og senest innen 3 virkedager."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf033",
+   "skjema": "EMS - elektronisk meldesystem for strålekilder",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "DIREKTORATET FOR STRÅLEVERN OG ATOMSIKKERHET (867668292)",
+   "registerets_lovhjemler": [
+    "LOV-2000-05-12-36 Lov om strålevern og bruk av stråling (strålevernloven) | § 6 Godkjenning og melding",
+    "FOR-2016-12-16-1659 Forskrift om strålevern og bruk av stråling (strålevernforskriften) | § 13 Meldeplikt"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "DIREKTORATET FOR STRÅLEVERN OG ATOMSIKKERHET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor",
+      "eid": "§13/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§13/ledd-1",
+      "tekst": "Virksomheter som anskaffer, leier ut, bruker eller håndterer røntgenapparater, akseleratorer og radioaktive kilder over unntaksgrensene i forskriftens vedlegg og som ikke er godkjenningspliktige etter § 9 eller § 10, skal gi melding til Direktoratet for strålevern og atomsikkerhet."
+     },
+     {
+      "rettskilde": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor",
+      "eid": "§13/ledd-4",
+      "eid_full": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§13/ledd-4",
+      "tekst": "Strålekildene skal ikke tas i bruk før virksomheten har fått bekreftelse på at meldingen er mottatt. Meldingen skal gis i elektronisk form, og inneholde de opplysninger som er nødvendige for at Direktoratet for strålevern og atomsikkerhet skal kunne vurdere om aktiviteten omfattes av meldeplikten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf034",
+   "skjema": "Søknad om dispensasjon for personløft for midlertidig arbeid i høyden",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "ARBEIDSTILSYNET (974761211)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-62 Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) |",
+    "FOR-2011-12-06-1357 \t Forskrift om utførelse av arbeid, bruk av arbeidsutstyr og tilhørende tekniske krav (forskrift om utførelse av arbeid) | §1-5, §18-7"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ARBEIDSTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om utførelse av arbeid, psykososialt arbeidsmiljø, bruk av arbeidsutstyr og tilhørende tekniske krav (forskrift om utførelse av arbeid)",
+      "eli": "https://lovdata.no/eli/forskrift/2011/12/06/1357/nor",
+      "eid": "§1-5/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2011/12/06/1357/nor/§1-5/ledd-1",
+      "tekst": "Arbeidstilsynet, Havindustritilsynet og Luftfartstilsynet kan på sine områder gi dispensasjon fra forskriften dersom det foreligger særlige grunner, det er sikkerhets- og helsemessig forsvarlig, og det ikke strider mot EØS-avtalen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf035",
+   "skjema": "Melde import av planter og plantemateriale m.m.",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "MATTILSYNET (985399077)",
+   "registerets_lovhjemler": [
+    "LOV-2003-12-19-124 Lov om matproduksjon og mattrygghet mv. | § 14. Opplysnings- og rapporteringsplikt",
+    "FOR-2000-12-01-1333 Forskrift om planter og tiltak mot planteskadegjørere | § 23. Melding om import"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "MATTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om planter og tiltak mot planteskadegjørere",
+      "eli": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor",
+      "eid": "§23/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor/§23/ledd-1",
+      "tekst": "Importøren skal på forhånd melde fra til Mattilsynet om import av visse sertifikatpliktige planter og andre smittebærende emner. Meldeplikten gjelder varene angitt i § 19 jf. vedlegg 5A nr. 1, 2, 3.1, 3.2, 4.3, 4.4, 7, 8, 9 og 10 og i forskrift om tiltak mot Phytophthora ramorum § 4. Meldingen skal gis til Mattilsynet på mottaksstedet. Mottaksstedet er der sendingen eller den delsendingen som mottas først, mottakskontrolleres."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf036",
+   "skjema": "Søknad om unntak for industrielt kraftforbruk ved elsertifikatplikt",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE) (970205039)",
+   "registerets_lovhjemler": [
+    "LOV-2011-06-24-39 Lov om elesertifikater |",
+    "FOR-2011-12-16-1398 Forskrift om elsertifikater | § 19, tredje ledd"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om elsertifikater",
+      "eli": "https://lovdata.no/eli/forskrift/2011/12/16/1398/nor",
+      "eid": "§19/ledd-3",
+      "eid_full": "https://lovdata.no/eli/forskrift/2011/12/16/1398/nor/§19/ledd-3",
+      "tekst": "Etter søknad fatter NVE vedtak om at industrielt kraftforbruk hos aktører som driver kraftintensiv industriell virksomhet som faller innenfor Norsk standard for næringsgruppering (SN2007) 17.1, 19.2, 20.1, 24.1 eller 24.4, og som ikke er fritatt etter annet ledd, ikke anses som beregningsrelevant. Aktørene må i tillegg melde fra til nettselskapene hvor de har målepunkter der forbruket ikke er beregningsrelevant."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf037",
+   "skjema": "Søknad om godkjenning av plan for nydyrking",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-1995-05-12-23 Lov om jord  (jordlova) | § 11 annet ledd",
+    "FOR-1997-05-02-423 Forskrift om nydyrking | § 7"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om nydyrking",
+      "eli": "https://lovdata.no/eli/forskrift/1997/05/02/423/nor",
+      "eid": "§7/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/1997/05/02/423/nor/§7/ledd-1",
+      "tekst": "Søknad om godkjenning av plan for nydyrking skal skrives på skjema fastsatt av Landbruksdirektoratet og sendes kommunen."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf038",
+   "skjema": "Søknadsskjema - godkjenning av VTA",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE) (970205039)",
+   "registerets_lovhjemler": [
+    "LOV-2000-11-24-82 Lov om vassdrag og grunnvann (vannressursloven) | § 39",
+    "FOR-2009-12-18-1600 Forskrift om sikkerhet ved vassdragsanlegg (damsikkerhetsforskriften | §§ 3-3, 3-6"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om sikkerhet ved vassdragsanlegg (damsikkerhetsforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2009/12/18/1600/nor",
+      "eid": "§3-6",
+      "eid_full": "https://lovdata.no/eli/forskrift/2009/12/18/1600/nor/§3-6",
+      "tekst": "1 Søknad om godkjenning som VTA sendes til NVE.\n2 Søknaden skal dokumentere at kvalifikasjonskravene i § 3-3 er tilfredsstilt.\n3 Dersom stedfortredende VTA skal fungere som VTA i mer enn et halvt år, skal vedkommende godkjennes av NVE.\n4 Godkjenningen er knyttet til person og skal gjelde for angitte anlegg."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf039",
+   "skjema": "Rapporteringsskjema avgiftsgrunnlag for forskningsavgift på vegetabiler og honning",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-1970-06-26-74 Lov om forskningsavgift på landbruksprodukter | § 5",
+    "FOR-2012-12-20-1417 Forskrift om forskningsavgift på landbruksprodukter | § 8"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om forskningsavgift på landbruksprodukter",
+      "eli": "https://lovdata.no/eli/forskrift/2012/12/20/1417/nor",
+      "eid": "§8/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2012/12/20/1417/nor/§8/ledd-1",
+      "tekst": "Avgiftspliktige skal avgi oppgaver over avgiftsgrunnlaget til Landbruksdirektoratet. Oppgavene skal være attestert av den avgiftspliktiges revisor. Landbruksdirektoratet kan fastsette nærmere bestemmelser om oppgaver de avgiftspliktige skal avgi."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf040",
+   "skjema": "Revisjons- og kontrollskjema forskningsavgift på vegetabiler og honning",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "LANDBRUKSDIREKTORATET (981544315)",
+   "registerets_lovhjemler": [
+    "LOV-1970-06-26-74 Lov om forskningsavgift på landbruksprodukter | § 5",
+    "FOR-2012-12-20-1417 Forskrift om forskningsavgift på landbruksprodukter | § 10"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "LANDBRUKSDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om forskningsavgift på landbruksprodukter",
+      "eli": "https://lovdata.no/eli/forskrift/2012/12/20/1417/nor",
+      "eid": "§10/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/2012/12/20/1417/nor/§10/ledd-2",
+      "tekst": "Ansvar for kontroll av innkreving av avgift tilligger innkrevingsmyndigheten."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf041",
+   "skjema": "Melding om elsertifikatplikt",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE) (970205039)",
+   "registerets_lovhjemler": [
+    "LOV-2011-06-24-39 Lov om elesertifikater | § 16 Hvem som har elsertifikatplikt",
+    "FOR-2011-12-16-1398 Forskrift om elsertifikater | § 20 Melding om elsertifikatplikt"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om elsertifikater",
+      "eli": "https://lovdata.no/eli/forskrift/2011/12/16/1398/nor",
+      "eid": "§20/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2011/12/16/1398/nor/§20/ledd-1",
+      "tekst": "Den elsertifikatpliktige skal sende melding til NVE på den måten NVE bestemmer innen to uker etter at elsertifikatplikt har inntrådt."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf042",
+   "skjema": "Avbruddsrapportering",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE) (970205039)",
+   "registerets_lovhjemler": [
+    "LOV-1990-06-29-50 Lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven) | § 6-3",
+    "FOR-2004-11-30-1557 Forskrift om leveringskvalitet i kraftsystemet | § 2A-1"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "NORGES VASSDRAGS- OG ENERGIDIREKTORAT (NVE)",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om leveringskvalitet i kraftsystemet",
+      "eli": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor",
+      "eid": "§2A-1/ledd-2",
+      "eid_full": "https://lovdata.no/eli/forskrift/2004/11/30/1557/nor/§2A-1/ledd-2",
+      "tekst": "Berørt konsesjonær skal innen 1. mars rapportere data etter første ledd for foregående år. Data skal rapporteres etter de krav Reguleringsmyndigheten for energi setter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf043",
+   "skjema": "Innmelding av fiskefartøy til registrering i merkeregisteret",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "FISKERIDIREKTORATET (971203420)",
+   "registerets_lovhjemler": [
+    "LOV-1999-03-26-15 lov om retten til å delta i fiske og fangst | § 22",
+    "FOR-2012-12-07-1144 Forskrift om ervervstillatelse, registrering og merking av fiskefartøy mv. (ervervstillatelsesforskriften)  | § 12 - § 18"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "FISKERIDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om ervervstillatelse, registrering og merking av fiskefartøy mv. (ervervstillatelsesforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2012/12/07/1144/nor",
+      "eid": "§15",
+      "eid_full": "https://lovdata.no/eli/forskrift/2012/12/07/1144/nor/§15",
+      "tekst": "1 Et fartøy kan ikke registreres i merkeregisteret før vilkårene i ervervstillatelsen er oppfylt.\n2 Fartøyet føres inn i det merkedistrikt der fartøyeier har sitt bosted. Dersom fartøyets direkte eier er et foretak skal fartøyet føres inn i det merkedistrikt der foretaket har forretningsadresse.\n3 Fiskeridirektoratet kan i særlige tilfelle dispensere fra bestemmelsene i annet ledd.\n4 Fartøy fra distrikt som det ikke er fastsatt distriktsmerker for, skal registreres i nærmeste kommune som har fått fastsatt distriktsmerke.\n5 Registreringsplikten omfatter også fartøyets hjelpefartøy.\n6 Fiskeridirektoratet tildeler fartøyet et merke som består av distriktsmerke og et løpenummer. Distriktsmerkene skal bestå av bokstaver som betegner fylke og kommune.\n7 Hjelpefartøy tildeles samme fiskerimerke som hovedfartøyet, med tillegg av et tall som angir rekkefølgen av fartøyets hjelpefartøy."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf044",
+   "skjema": "Merking av væskeprøver ifm formasjonstesting og formasjonstestlogging",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "SOKKELDIREKTORATET (870917732)",
+   "registerets_lovhjemler": [
+    "LOV-1996-11-29-72 Lov om petroleumsvirksomhet [petroleumsloven] | § 10-4",
+    "FOR-2017-12-13-2004 Forskrift om ressursforvaltning i petroleumsvirksomheten (ressursforskriften) | § 16 h)"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "SOKKELDIREKTORATET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om ressursforvaltning i petroleumsvirksomheten (ressursforskriften)",
+      "eli": "https://lovdata.no/eli/forskrift/2017/12/13/2004/nor",
+      "eid": "§16/ledd-1",
+      "eid_full": "https://lovdata.no/eli/forskrift/2017/12/13/2004/nor/§16/ledd-1",
+      "tekst": "Rettighetshaver skal sikre at nødvendige borekaksprøver, konvensjonelle kjerner, sideveggskjerner, væske- og gassprøver, logger og testdata blir samlet inn. Sokkeldirektoratet kan fastsette krav til datainnsamling, bearbeidelse og analyser i det enkelte tilfellet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "uf045",
+   "skjema": "Melding om registrering av kontrollør for arbeid i tank",
+   "beskrivelse": null,
+   "tema": null,
+   "url": null,
+   "eier": "ARBEIDSTILSYNET (974761211)",
+   "registerets_lovhjemler": [
+    "LOV-2005-06-17-62 Lov om arbeidsmiljø, arbeidstid og stillingsvern mv. (arbeidsmiljøloven) | §3-2",
+    "FOR-2011-12-06-1357 Forskrift om utførelse av arbeid, bruk av arbeidsutstyr og tilhørende tekniske krav (forskrift om utførelse av arbeid) | §29-1",
+    "FOR-2011-12-06-1360 Forskrift om administrative ordninger på arbeidsmiljølovens område (forskrift om administrative ordninger) | §11-1"
+   ],
+   "foreslatt": {
+    "art": "myndighetsutovelse",
+    "ansvarlig": "ARBEIDSTILSYNET",
+    "uten_lovhjemmel": false,
+    "hjemler": [
+     {
+      "rettskilde": "Forskrift om utførelse av arbeid, psykososialt arbeidsmiljø, bruk av arbeidsutstyr og tilhørende tekniske krav (forskrift om utførelse av arbeid)",
+      "eli": "https://lovdata.no/eli/forskrift/2011/12/06/1357/nor",
+      "eid": "§29-1/ledd-3",
+      "eid_full": "https://lovdata.no/eli/forskrift/2011/12/06/1357/nor/§29-1/ledd-3",
+      "tekst": "Virksomheten skal melde fra til Arbeidstilsynet om hvem som til enhver tid har oppgaven som kontrollør."
+     }
+    ]
+   }
+  }
+ ]
+}

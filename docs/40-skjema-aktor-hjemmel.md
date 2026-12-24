@@ -78,7 +78,7 @@ regner presisjonen per kilde og lag.
 |---|---|---|
 | Statsforvalterne | 60/63 = 0,95 [0,87–0,98] | 26/45 = 0,58 [0,43–0,71] |
 | Fylkeskommunene | 64/68 = 0,94 [0,86–0,98] | 19/45 = 0,42 [0,29–0,57] |
-| Oppgaveregisteret (§8.1) | 144/155 = 0,93 [0,88–0,96] | registerets hjemler 31/60 = 0,52 [0,39–0,64]; KI-valg av forskriftsbestemmelse blant dem 33/34 = 0,97 [0,85–0,99] |
+| Oppgaveregisteret (§8.1) | 187/200 = 0,94 [0,89–0,96] | registerets hjemler 31/60 = 0,52 [0,39–0,64]; KI-valg av forskriftsbestemmelse blant dem, uavhengig målt, 37/45 = 0,82 [0,69–0,91] |
 
 Målingene står i `data/fasit/presisjon.json` (`skjemakobling-<kilde>-aktor/-hjemmel`). Uenighetene som ikke er feil i modellen, men
 spørsmål om hvordan noe skal modelleres, står i `data/fasit/skjema/uklarheter.json` med argumentene. Runde 2 (replikk) er ikke kjørt:
@@ -91,7 +91,7 @@ der juristagenten og modellen var uenige om hjemmelen, er juristens svar brukt s
 | statsforvalter_tjeneste | 231 | 62 | 136 | 33 |
 | fylkeskommune_dialogtjeneste | 655 | 78 | 434 | 143 |
 | kommune_tjeneste (§9) | 15 256 | 6 875 | 8 361 | 20 |
-| oppgaveregister_skjema | 903 (900 publisert) | 245 | 606 | 52 |
+| oppgaveregister_skjema | 903 (900 publisert) | 185 | 666 | 52 |
 
 Et skjema er her en unik ekstern kilde; samme skjema publisert av alle embetene er ett skjema med flere utgivere. KI-forbruket var
 4,2 millioner tokens inn og 0,2 millioner ut, cirka 1,3 euro.
@@ -132,13 +132,15 @@ Regellaget, før KI:
 2. **Registerreglene** (494): skjema der alle registerets henvisninger er løst og minst én er en paragraf i korpuset. Aktøren er eieren,
    unntatt der loven legger saken til en annen (Tolletaten etaten, Skattedirektoratet for valutaregisteret, kommunen, statsforvalteren,
    Arbeids- og velferdsdirektoratet). Hjemmelen er registerets liste (høyst tre), og den er **usikker**: juristen fant den riktig i 31 av
-   60. Unntaket er 97 regler der KI-kontrollen sa ja og valgte en forskriftsbestemmelse blant registerets egne. Da er KI-valget hjemmelen,
-   og den er sikker (33 av 34). Delmengden ble valgt etter at utvalg 2 var vurdert, men bekreftes av utvalg 1, som ble trukket før (u-or02).
+   60. I 97 regler sa KI-kontrollen ja og valgte en forskriftsbestemmelse blant registerets egne. Da er KI-valget forslaget, men også det er
+   usikkert. Delmengden så sikker ut (33 av 34), men den var valgt etter at utvalg 2 var vurdert, og en uavhengig måling (utvalg 3, 45 av de
+   60 publiserte, ny jurist) ga 37 av 45 (u-or02).
 3. Resten (409 skjema) går gjennom KI steg A og B som før, med registerets henvisninger som hint. Hjemmel fra KI er aldri sikker.
 
 Juristrunden: utvalg 1 (116 skjema: 60 fra registeret, 25 der KI-aktøren var sikker, 15 med aktøren usikker, 16 fra Tolletaten), runde 1,
 modellererens svar og runde 2 (replikk). Utvalg 2 (70 skjema der KI valgte blant registerets bestemmelser og kontrollen sa ja), runde 1 og
-modellererens svar. Modellereren var enig i alt, så det ble ingen runde 2 for utvalg 2. Tallene står i `juristrunde/maling.json`.
+modellererens svar. Utvalg 3 (45 skjema fra delmengden over, ingen fra utvalg 1 eller 2), runde 1 hos en ny jurist og modellererens svar.
+Modellereren var enig i alt i utvalg 2 og 3, så det ble ingen runde 2 for dem. Tallene står i `juristrunde/maling.json`.
 
 Duplikatene: kilden som kommer først i rekkefølgen, publiserer skjemaet. De tre skjemaene som også finnes hos statsforvalteren,
 publiseres ikke her. De 415 som også finnes i Altinn-kildene, publiseres her, og Altinn-kildene skal ikke publisere dem på nytt.

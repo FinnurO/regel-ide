@@ -2,8 +2,9 @@
 
   python -I data/fasit/skjema/oppgaveregister_skjema/juristrunde/mal.py
 
-Leser nokkel.json og utvalg.json (utvalg 1), nokkel2.json og utvalg2.json (utvalg 2, signalet «ki_i_register»), ki-steg.json og runde*.json
-(runde 1 i seks deler, så runde 2; den siste vurderingen per kort gjelder). Skriver maling.json.
+Leser nokkel.json og utvalg.json (utvalg 1), nokkel2.json og utvalg2.json (utvalg 2, signalet «ki_i_register»), nokkel3.json og
+utvalg3.json (utvalg 3, uavhengig måling av delmengden), ki-steg.json og runde*.json (runde 1 i åtte deler, så runde 2; den siste
+vurderingen per kort gjelder). Skriver maling.json.
 Aktøren og hjemmelen måles hver for seg, per stratum og samlet for det som er sikkert i laget. «delvis» teller som feil (den første
 bestemmelsen skal selv gi grunnlaget, lesingen juristagenten valgte i runde 2). Tolletatens kort (stratum «tolletaten») er ikke trukket og
 måles ikke. Wilson 95 % som i data/fasit/skjema/juristrunde/mal.py. Bare standardbiblioteket.
@@ -33,9 +34,10 @@ def tall(liste):
 def main():
     nokkel = {x["id"]: x for x in json.loads((MAPPE / "nokkel.json").read_text(encoding="utf-8"))["nokkel"]}
     kort = {x["id"]: x for x in json.loads((MAPPE / "utvalg.json").read_text(encoding="utf-8"))["kort"]}
-    if (MAPPE / "utvalg2.json").exists():
-        nokkel.update({x["id"]: x for x in json.loads((MAPPE / "nokkel2.json").read_text(encoding="utf-8"))["nokkel"]})
-        kort.update({x["id"]: x for x in json.loads((MAPPE / "utvalg2.json").read_text(encoding="utf-8"))["kort"]})
+    for n in ("2", "3"):
+        if (MAPPE / f"utvalg{n}.json").exists():
+            nokkel.update({x["id"]: x for x in json.loads((MAPPE / f"nokkel{n}.json").read_text(encoding="utf-8"))["nokkel"]})
+            kort.update({x["id"]: x for x in json.loads((MAPPE / f"utvalg{n}.json").read_text(encoding="utf-8"))["kort"]})
     ki = json.loads((MAPPE.parent / "ki-steg.json").read_text(encoding="utf-8"))["ki"]
     vurd = {}
     for f in sorted(MAPPE.glob("runde*.json")):
@@ -43,7 +45,7 @@ def main():
             vurd[v["id"]] = {**vurd.get(v["id"], {}), **{k: x for k, x in v.items() if x is not None}}
     malt = {i: v for i, v in vurd.items() if nokkel[i]["stratum"] != "tolletaten"}
     ut = {"vurdert": len(malt), "per_stratum": {}}
-    for s in ("register", "ki_aktor_sikker", "aktor_usikker", "ki_i_register"):
+    for s in ("register", "ki_aktor_sikker", "aktor_usikker", "ki_i_register", "ki_forskrift_uavhengig"):
         ids = [i for i in malt if nokkel[i]["stratum"] == s]
         ut["per_stratum"][s] = {"n": len(ids), "aktor": tall([malt[i]["aktor"] == "riktig" for i in ids]),
                                 "hjemmel": tall([malt[i]["hjemmel"] == "riktig" for i in ids])}
@@ -65,6 +67,8 @@ def main():
             continue
         u1.append(vs[0] == "grunnlag" and "feil" not in vs)
     ut["hjemmel_ki_forskrift_i_register"] = {**tall(u2 + u1), "utvalg2": tall(u2), "utvalg1_per_hjemmel": tall(u1)}
+    # Utvalg 3: uavhengig måling av delmengden (45 av de 60 som ble publisert med en registerki-regel, ny jurist). Det er tallet som avgjør.
+    ut["hjemmel_ki_forskrift_uavhengig"] = ut["per_stratum"]["ki_forskrift_uavhengig"]["hjemmel"]
     ut["hjemmel_ki_i_register_alle"] = ut["per_stratum"]["ki_i_register"]["hjemmel"]
     ut["aktor_sikre"] = tall([v["aktor"] == "riktig" for i, v in malt.items() if nokkel[i]["aktor"] == "sikker"])
     ut["aktor_usikre"] = tall([v["aktor"] == "riktig" for i, v in malt.items() if nokkel[i]["aktor"] == "usikker"])

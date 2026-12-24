@@ -78,29 +78,29 @@
    "fil": "skjema/oppgaveregister_skjema/skjema.json",
    "skjema": 900,
    "duplikater_fjernet": 3,
-   "koblet": 245,
-   "aktor": 603,
+   "koblet": 185,
+   "aktor": 663,
    "usikker": 52,
    "aktor_sikker": 848,
-   "hjemmel_sikker": 245,
+   "hjemmel_sikker": 185,
    "presisjon": {
     "aktor": {
-     "riktige": 144,
-     "n": 155,
-     "presisjon": 0.929,
+     "riktige": 187,
+     "n": 200,
+     "presisjon": 0.935,
      "wilson95": [
-      0.88,
+      0.89,
       0.96
      ],
      "dato": "2026-12-24"
     },
     "hjemmel": {
-     "riktige": 33,
-     "n": 34,
-     "presisjon": 0.971,
+     "riktige": 37,
+     "n": 45,
+     "presisjon": 0.822,
      "wilson95": [
-      0.85,
-      0.99
+      0.69,
+      0.91
      ],
      "dato": "2026-12-24"
     }
@@ -742,28 +742,28 @@
      "tekst": "Den første registrerte bestemmelsen er ofte bare hjemmelen for forskriften, og registeret skiller ikke mellom grunnlag og bakgrunn."
     }
    ],
-   "avgjort": "Registerets hjemler publiseres som usikre forslag. Sikker er bare KI-valget når kontrollen mot lovteksten sa ja, valget er en av registerets egne bestemmelser og den første er en forskriftsbestemmelse (33 av 34, Wilson [0,85–0,99]). Se u-or02."
+   "avgjort": "Registerets hjemler publiseres som usikre forslag. Det samme gjelder KI-valget av en forskriftsbestemmelse blant dem (u-or02). Sikker hjemmel kommer bare fra juristreglene."
   },
   {
    "id": "u-or02-delmengde-valgt-etterpaa",
    "type": "metode",
-   "tittel": "Delmengden som publiseres som sikker hjemmel ble valgt etter målingen",
-   "beskrivelse": "I utvalg 2 (70 skjema der KI valgte blant registerets bestemmelser og kontrollen sa ja) var 56 av 70 riktige (0,80, nedre grense 0,69), under terskelen. Delmengden der den første valgte bestemmelsen står i en forskrift, var 24 av 25 riktige. Den ble valgt etter at resultatet var kjent.",
+   "tittel": "Delmengden som så sikker ut, holdt ikke i en uavhengig måling",
+   "beskrivelse": "I utvalg 2 (70 skjema der KI valgte blant registerets bestemmelser og kontrollen sa ja) var 56 av 70 riktige. Delmengden der den første valgte bestemmelsen står i en forskrift, var 24 av 25 riktige, men den ble valgt etter at resultatet var kjent. En ny jurist vurderte derfor 45 tilfeldige av de 60 skjemaene i delmengden, ingen fra utvalg 1 eller 2, uten å ha sett de tidligere rundene: 37 av 45 (0,82, Wilson [0,69–0,91]).",
    "eksempler": [
-    "Utvalg 2: 24 av 25 (Wilson [0,80–0,99])",
-    "Utvalg 1, trukket før signalet ble valgt, med juristens vurdering per bestemmelse: 9 av 9"
+    "Utvalg 2: 24 av 25; utvalg 1 per bestemmelse: 9 av 9 (valgt i ettertid)",
+    "Utvalg 3, uavhengig: 37 av 45. Feilene er «delvis»: et beslektet ledd (uf009, uf016, uf043), en saksbehandlingsregel (uf037) eller en bestemmelse som bare dekker én av flere ordninger i skjemaet (uf030)"
    ],
    "argumenter": [
     {
-     "side": "for",
-     "tekst": "Mønsteret er det juristen beskrev i utvalg 1 før delmengden ble valgt: feilene kommer når KI velger loven og plikten står i forskriften. Utvalg 1 bekrefter det uavhengig (9 av 9), og samlet er det 33 av 34."
+     "side": "for å publisere",
+     "tekst": "KI-valget er mye bedre enn hele registerlista (0,82 mot 0,52), og feilene er nesten alltid riktig forskrift med feil ledd."
     },
     {
      "side": "mot",
-     "tekst": "En delmengde valgt i ettertid overvurderer presisjonen. Utvalg 1-tallet bygger på vurderingen per bestemmelse, ikke en egen vurdering av akkurat dette forslaget."
+     "tekst": "Terskelen er 0,9 og nedre grense 0,8. En delmengde valgt i ettertid overvurderte presisjonen, og den uavhengige målingen er under målet."
     }
    ],
-   "avgjort": "Delmengden publiseres som sikker (60 skjema). Et nytt, uavhengig utvalg av delmengden bør måles før neste kjøring."
+   "avgjort": "Publiseres som usikker hjemmel. KI-valget står som forslaget, og grunnen viser tallet. Juristens svar for de 45 kan brukes som regler i neste kjøring."
   },
   {
    "id": "u-or03-utdatert-regelverk",
