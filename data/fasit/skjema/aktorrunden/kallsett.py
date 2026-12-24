@@ -29,8 +29,8 @@ SIKT = ("Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsd
         "https://forvaltningsdatabasen.sikt.no/")
 
 
-def grunnlag(rid, eid, tekst, kunnskap, godkjenning, begrunnelse):
-    return {"grunnlag": "hjemmel", "hjemmelRettskildeId": rid, "hjemmelEid": eid, "kildeTekst": tekst, "kunnskapsstatus": kunnskap,
+def grunnlag(rid, eid, kunnskap, godkjenning, begrunnelse):
+    return {"grunnlag": "hjemmel", "hjemmelRettskildeId": rid, "hjemmelEid": eid, "kunnskapsstatus": kunnskap,
             "godkjenning": godkjenning, "begrunnelse": begrunnelse}
 
 
@@ -105,7 +105,7 @@ def main():
                         {"rettskildeId": rid, "nodeEid": eid, "startOffset": start, "endOffset": slutt, "foreslattTekst": tekst})
         kid = (k or {}).get("id", "<kandidat>")
         kropp = {"virksomhetId": vid, "navneformgrunn": grunn,
-                 "grunnlag": grunnlag(rid, eid, tekst, kunnskap, "faglig_vurdert", begrunnelse)}
+                 "grunnlag": grunnlag(rid, eid, kunnskap, "faglig_vurdert", begrunnelse)}
         if grunn == "gjeldende":
             kropp["aktortype"] = "rettssubjekt"
         s2, r2 = api.kall("POST", f"/api/navnekandidater/{kid}/kobl-til-virksomhet", kropp)
