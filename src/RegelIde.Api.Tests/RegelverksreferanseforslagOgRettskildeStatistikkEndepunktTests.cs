@@ -36,11 +36,20 @@ public class RegelverksreferanseforslagOgRettskildeStatistikkEndepunktTests
         return brukere!.Single(b => b.Rolle == "Jurist");
     }
 
+    /// <summary>
+    /// [ENDRET 2026-12-24, ustabil i CI etter #588] Slår opp alkoholloven på ELI-en, som RettskilderEndepunktTests gjør. Før tok den det første
+    /// treffet på «alkohol» i tittelen fra <c>GET /api/rettskilder</c>, som ikke har noen rekkefølge (<c>RettskildeRepository.AlleRettskilderAsync</c>
+    /// har ingen ORDER BY). <c>HandbokEndepunktTests</c> oppretter rundskrivet «Alkoholloven med kommentarer» uten noder i den delte basen. Når
+    /// Postgres returnerte det først, fikk kjøringen null kandidatparagrafer og null forslag, og
+    /// <c>Kjor_oppretter_ventende_forslag_som_kan_godkjennes_og_avvises</c> feilet på <c>AntallNyeForslag &gt; 0</c> (104 ms i CI, ingen KI-runde).
+    /// </summary>
     private async Task<Guid> HentAlkohollovenIdAsync()
     {
         var rettskilder = await _client.GetFromJsonAsync<List<RettskildeSammendrag>>("/api/rettskilder", JsonInnstillinger);
-        return rettskilder!.First(r => r.Tittel.Contains("alkohol", StringComparison.OrdinalIgnoreCase)).Id;
+        return rettskilder!.Single(r => r.Eli == AlkohollovenEli).Id;
     }
+
+    private const string AlkohollovenEli = "https://lovdata.no/eli/lov/1989/06/02/27/nor";
 
     private static HttpRequestMessage MedBruker(HttpMethod metode, string url, Guid brukerId, object? body = null)
     {
