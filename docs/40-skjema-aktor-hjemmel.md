@@ -78,6 +78,7 @@ regner presisjonen per kilde og lag.
 |---|---|---|
 | Statsforvalterne | 60/63 = 0,95 [0,87–0,98] | 26/45 = 0,58 [0,43–0,71] |
 | Fylkeskommunene | 64/68 = 0,94 [0,86–0,98] | 19/45 = 0,42 [0,29–0,57] |
+| Oppgaveregisteret (§8.1) | 187/200 = 0,94 [0,89–0,96] | registerets hjemler 31/60 = 0,52 [0,39–0,64]; KI-valg av forskriftsbestemmelse blant dem, uavhengig målt, 37/45 = 0,82 [0,69–0,91] |
 
 Målingene står i `data/fasit/presisjon.json` (`skjemakobling-<kilde>-aktor/-hjemmel`). Uenighetene som ikke er feil i modellen, men
 spørsmål om hvordan noe skal modelleres, står i `data/fasit/skjema/uklarheter.json` med argumentene. Runde 2 (replikk) er ikke kjørt:
@@ -90,6 +91,7 @@ der juristagenten og modellen var uenige om hjemmelen, er juristens svar brukt s
 | statsforvalter_tjeneste | 231 | 62 | 136 | 33 |
 | fylkeskommune_dialogtjeneste | 655 | 78 | 434 | 143 |
 | kommune_tjeneste (§9) | 15 256 | 6 875 | 8 361 | 20 |
+| oppgaveregister_skjema | 903 (900 publisert) | 185 | 666 | 52 |
 
 Et skjema er her en unik ekstern kilde; samme skjema publisert av alle embetene er ett skjema med flere utgivere. KI-forbruket var
 4,2 millioner tokens inn og 0,2 millioner ut, cirka 1,3 euro.
@@ -100,6 +102,8 @@ Et skjema er her en unik ekstern kilde; samme skjema publisert av alle embetene 
 2. `POST /api/skjema/aktor-hjemmel?kilde=statsforvalter_tjeneste&skriv=true` (uten `kiKall`: svarene ligger i repoet).
 3. `POST /api/skjema/aktor-hjemmel?kilde=fylkeskommune_dialogtjeneste&skriv=true`.
 4. Det samme kallet en gang til per kilde skal gi null nye og null oppdaterte.
+5. Kilde 3: `POST /api/skjema/aktor-hjemmel?kilde=oppgaveregister_skjema&skriv=true` (uten `kiKall`), og det samme kallet en gang til
+   (prøvd på en testkopi: 1 909 nye, så 0 nye, 0 oppdatert og 1 909 uendret).
 
 ## 8. Kildene 3–5
 
@@ -113,6 +117,38 @@ Samme kall med `kiKall=true`. Anslaget er 0,3–1 euro per 1000 skjema med begge
 - **kommune_tjeneste** (15 256 skjema, 10 072 unike navn): klyngene i forarbeidet gjør at de 300 største dekker 90 prosent. Før kjøringen
   flyttes de 76 handlingene fra skjema.heroy.kommune.no til Herøy kommune i Møre og Romsdal (u18). De 405 skjemaene som lenker til en
   statlig tjeneste, har den statlige etaten som ansvarlig. Eksporten deles per aktør.
+
+### 8.1 Oppgaveregisteret (kilde 3, kjørt 2026-12-24)
+
+Alt som er særskilt for kilden, ligger i `data/fasit/skjema/oppgaveregister_skjema/`: `regler.json` (kildens konfigurasjon og reglene,
+laget av `lag_regler.py`), `ki-steg.json` (KI-svarene per skjema), `juristrunde/`, `duplikater.json` (`lag_duplikater.py`) og
+`uklarheter.json`. Felleskoden fikk fire små tillegg: `dokumentreferanser` i kildekonfigurasjonen (lovreferansene uten paragraf går til KI
+som hint), `orgnr:<nummer>` som navn i regler (Tolletaten er to aktører med samme navn), et navn som slås opp til utgiveren selv er
+utgiveren, og `hjemmel_sikkerhet`/`hjemmel_grunn` og `handlinger` i regler (samme felter som kilde 5).
+
+Regellaget, før KI:
+
+1. **Juristreglene** (185): juristens svar for hvert skjema i de to utvalgene, med riktig aktør og hjemmel.
+2. **Registerreglene** (494): skjema der alle registerets henvisninger er løst og minst én er en paragraf i korpuset. Aktøren er eieren,
+   unntatt der loven legger saken til en annen (Tolletaten etaten, Skattedirektoratet for valutaregisteret, kommunen, statsforvalteren,
+   Arbeids- og velferdsdirektoratet). Hjemmelen er registerets liste (høyst tre), og den er **usikker**: juristen fant den riktig i 31 av
+   60. I 97 regler sa KI-kontrollen ja og valgte en forskriftsbestemmelse blant registerets egne. Da er KI-valget forslaget, men også det er
+   usikkert. Delmengden så sikker ut (33 av 34), men den var valgt etter at utvalg 2 var vurdert, og en uavhengig måling (utvalg 3, 45 av de
+   60 publiserte, ny jurist) ga 37 av 45 (u-or02).
+3. Resten (409 skjema) går gjennom KI steg A og B som før, med registerets henvisninger som hint. Hjemmel fra KI er aldri sikker.
+
+Juristrunden: utvalg 1 (116 skjema: 60 fra registeret, 25 der KI-aktøren var sikker, 15 med aktøren usikker, 16 fra Tolletaten), runde 1,
+modellererens svar og runde 2 (replikk). Utvalg 2 (70 skjema der KI valgte blant registerets bestemmelser og kontrollen sa ja), runde 1 og
+modellererens svar. Utvalg 3 (45 skjema fra delmengden over, ingen fra utvalg 1 eller 2), runde 1 hos en ny jurist og modellererens svar.
+Modellereren var enig i alt i utvalg 2 og 3, så det ble ingen runde 2 for dem. Tallene står i `juristrunde/maling.json`.
+
+Duplikatene: kilden som kommer først i rekkefølgen, publiserer skjemaet. De tre skjemaene som også finnes hos statsforvalteren,
+publiseres ikke her. De 411 som også finnes i Altinn-kildene, publiseres her, og Altinn-kildene publiserer dem ikke på nytt. Parene
+er de kilde 4 valgte i importplanen, én partner per Altinn-post (k4-08).
+Eksporten leser `duplikater.json`, og uklarhetene for kilden (u-or01 til u-or10) flettes inn i lista på nettsiden.
+
+KI: A for alle skjema og B for de fleste (268 kall, 4,8 millioner tokens inn og 0,24 millioner ut, 1,48 euro). Kreditten hos leverandøren
+tok slutt (402) før B2 og de siste 19 B-kallene. De skjemaene står som usikre.
 
 ## 9. Kommunene (kilde 5)
 

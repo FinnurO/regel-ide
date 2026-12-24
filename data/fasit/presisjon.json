@@ -2449,6 +2449,65 @@
       "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
     },
     {
+      "id": "skjemakobling-oppgaveregister-skjema-aktor",
+      "navn": "Skjemakoblingen, Oppgaveregisteret: ansvarlig aktør (oppdraget 2026-12-23, docs/40 §8.1)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 187,
+        "n": 200,
+        "presisjon": 0.935,
+        "wilson95": [
+          0.89,
+          0.96
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/skjema/oppgaveregister_skjema/juristrunde/ (nokkel.json, nokkel2.json, nokkel3.json, runde1-a til -h, runde2.json; mal.py)",
+        "utvalg": "Utvalg 1: 116 skjema, stratifisert (60 med lovhjemmel fra registeret, 25 med KI-aktøren sikker, 15 med aktøren usikker, 16 fra Tolletaten), fast frø. Utvalg 2: 70 skjema der KI valgte blant registerets bestemmelser og kontrollen sa ja. Utvalg 3: 45 av de 60 med KI-valg av en forskriftsbestemmelse, vurdert av en ny jurist. Målt på forslagene som var sikre i laget, etter runde 2 (replikk)",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 3",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8). Aktørene som var feil, er rettet med regler etter loven (Tolletaten etaten, Skattedirektoratet, kommunen, statsforvalteren). Aktøren som var usikker i laget: 13 av 15."
+    },
+    {
+      "id": "skjemakobling-oppgaveregister-skjema-hjemmel",
+      "navn": "Skjemakoblingen, Oppgaveregisteret: hjemmel (oppdraget 2026-12-23, docs/40 §8.1)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 37,
+        "n": 45,
+        "presisjon": 0.822,
+        "wilson95": [
+          0.69,
+          0.91
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/skjema/oppgaveregister_skjema/juristrunde/ (nokkel.json, nokkel2.json, nokkel3.json, runde1-a til -h, runde2.json; mal.py)",
+        "utvalg": "Uavhengig måling (utvalg 3): 45 tilfeldige av de 60 skjemaene der KI-kontrollen sa ja og valgte en forskriftsbestemmelse blant registerets egne, ingen fra utvalg 1 eller 2. Vurdert av en ny juristagent som ikke hadde sett de tidligere rundene",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 3",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 33,
+          "n": 34,
+          "presisjon": 0.971,
+          "wilson95": [
+            0.85,
+            0.99
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/skjema/oppgaveregister_skjema/juristrunde/ (nokkel.json, nokkel2.json, runde1-a til -f, runde2.json; mal.py, hjemmel_ki_forskrift_i_register)",
+          "utvalg": "Utvalg 2 (24 av 25) og utvalg 1 vurdert per bestemmelse (9 av 9). Delmengden ble valgt etter at utvalg 2 var vurdert, så tallet var for høyt",
+          "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 3",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Under målet: KI-valget publiseres som usikker hjemmel, som resten av registerhjemlene. Andre lesinger er også under målet: registerets lovhjemler alene 31 av 60 (Wilson [0.39, 0.64]), og alle KI-valg blant registerets bestemmelser 56 av 70 (Wilson [0.69, 0.88]). De sikre hjemlene kommer bare fra juristreglene (juristens egne svar for kortene i utvalg 1 og 2)."
+    },
+    {
       "id": "skjemakobling-sykt-barn",
       "navn": "Skjemakoblingen for de kommunale masterne i sykt-barn.json (avlastning, omsorgsstønad, BPA, barnekoordinator, individuell plan; docs/38 §4)",
       "art": "monster",

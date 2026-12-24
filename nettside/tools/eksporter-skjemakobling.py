@@ -14,7 +14,8 @@ from datetime import date
 from pathlib import Path
 
 ROT = Path(__file__).resolve().parents[2]
-RAPPORT = ROT / "data" / "fasit" / "skjema" / "rapport"
+FASIT = ROT / "data" / "fasit" / "skjema"
+RAPPORT = FASIT / "rapport"
 UT = ROT / "nettside" / "data" / "skjema"
 LISENS = "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)"
 SPERRET = re.compile(r"johann|olafsson|finnur", re.IGNORECASE)
@@ -74,7 +75,10 @@ def main():
         if not sti.exists():
             continue
         d = json.loads(sti.read_text(encoding="utf-8"))
-        elementer = [element(r) for r in d["Resultater"]]
+        # [Ny, kilde 3] Duplikatene som en tidligere kilde publiserer (data/fasit/skjema/<kilde>/duplikater.json, «fjernes»), tas ikke med.
+        dup = FASIT / kilde / "duplikater.json"
+        fjernes = {x["ekstern_id"] for x in json.loads(dup.read_text(encoding="utf-8"))["fjernes"]} if dup.exists() else set()
+        elementer = [element(r) for r in d["Resultater"] if r["EksternId"] not in fjernes]
         fil = {
             "_kilde": f"POST /api/skjema/aktor-hjemmel?kilde={kilde} (data/fasit/skjema/rapport/{kilde}.json)",
             "_lisens": LISENS,
@@ -87,12 +91,16 @@ def main():
         tekst = json.dumps(fil, ensure_ascii=False, separators=(",", ":"))
         if SPERRET.search(tekst):
             raise SystemExit(f"Personnavn i eksporten for {kilde}; stopper.")
-        (UT / f"{kilde}.json").write_text(tekst, encoding="utf-8")
+        # [Ny, kilde 3] En kilde med egen mappe i data/fasit/skjema/ får også egen mappe på nettsiden (UT/<kilde>/skjema.json).
+        fil_ut = f"{kilde}/skjema.json" if (FASIT / kilde).is_dir() else f"{kilde}.json"
+        (UT / fil_ut).parent.mkdir(parents=True, exist_ok=True)
+        (UT / fil_ut).write_text(tekst, encoding="utf-8")
         kilder.append({
             "kilde": kilde,
             "navn": KILDENAVN[kilde],
-            "fil": f"skjema/{kilde}.json",
+            "fil": f"skjema/{fil_ut}",
             "skjema": len(elementer),
+            "duplikater_fjernet": len(fjernes),
             "koblet": sum(1 for e in elementer if e["status"] == "koblet"),
             "aktor": sum(1 for e in elementer if e["status"] == "aktor"),
             "usikker": sum(1 for e in elementer if e["status"] == "usikker"),
@@ -115,7 +123,9 @@ def main():
         "eksportert": date.today().isoformat(),
         "terskel": json.loads((ROT / "data" / "fasit" / "skjema" / "skjemakobling.json").read_text(encoding="utf-8"))["terskel"]["beskrivelse"],
         "kilder": kilder,
-        "uklarheter": uklarheter["uklarheter"],
+        # [Ny, kilde 3] Uklarhetene per kilde (data/fasit/skjema/<kilde>/uklarheter.json) flettes inn etter de felles.
+        "uklarheter": uklarheter["uklarheter"] + [u for k in REKKEFOLGE if (FASIT / k / "uklarheter.json").exists()
+                                                  for u in json.loads((FASIT / k / "uklarheter.json").read_text(encoding="utf-8"))["uklarheter"]],
     }
     tekst = json.dumps(register, ensure_ascii=False, indent=1)
     if SPERRET.search(tekst):

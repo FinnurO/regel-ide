@@ -730,7 +730,7 @@
           "tekst": "Duplikatlista bygger på alle par med høy eller middels sikkerhet, så én Altinn-post kan stå ved flere skjema i Oppgaveregisteret."
         }
       ],
-      "avgjort": "Ingen dobbel publisering. De ni parene må avstemmes når kildene samkjøres. KUZ, 10Y og 10Z, som kilde 3 fjerner, har også referanse til handlingen hos statsforvalterne."
+      "avgjort": "Ingen dobbel publisering. KUZ, 10Y og 10Z, som kilde 3 fjerner, har også referanse til handlingen hos statsforvalterne. Avstemt i kilde 3 (2026-12-24): modellereren for kilde 3 er enig i alle ni. Det er ulike skjema i Oppgaveregisteret (for eksempel innførsel og utførsel, hovedskjema og underskjema), og en Altinn-post svarer til ett av dem. duplikater.json i kilde 3 bruker nå parene fra importplanen, så begge kildene har de samme 608 parene."
     }
   ]
 }

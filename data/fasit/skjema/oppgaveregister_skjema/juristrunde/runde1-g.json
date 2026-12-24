@@ -1,0 +1,307 @@
+{
+  "kilde": "oppgaveregister_skjema",
+  "del": "g",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "uf001",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-5-10 pålegger selv næringsdrivende som kjøper og omsetter pelsskinn fra produsentene å gi opplysninger om all omsetning; den gjennomfører og konkretiserer plikten i skatteforvaltningsloven § 7-5 femte ledd. Opplysningene gis til skattemyndighetene, dvs. Skatteetaten.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf002",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om plikt til å gi opplysninger om drift av fiske- og fangstfartøy § 3 første ledd pålegger fartøyeier eller bruker å sende regnskaps- og driftsopplysninger til Fiskeridirektoratet når direktoratet bestemmer det; forskriftens formål (§ 1) er nettopp lønnsomhetsundersøkelser. Fiskeridirektoratet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf003",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om tilsetning av vitaminer, mineraler og visse andre stoffer til næringsmidler (FOR-2010-02-26-247) § 5 første ledd; samme forskrift § 11 første ledd",
+      "grunnlag": "Skjemaet gjelder innsending av produktopplysninger før første omsetning, som er plikten i forskriftens § 5 første ledd (vitaminer og mineraler) og § 11 første ledd (andre stoffer). § 4 første ledd gjelder melding om tilsetning som ikke er i samsvar med vedlegg 1, og er bare beslektet. Mattilsynet er mottaker.",
+      "uklarhet": "Registeret oppgir § 4; skjemanavnet («innsending av opplysninger», også «andre stoffer») peker mot §§ 5 og 11. Er skjemaet også brukt for melding etter § 4, er forslaget riktig for den delen."
+    },
+    {
+      "id": "uf004",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "LMR-forskriften § 2-2 første ledd pålegger apotek å tilgjengeliggjøre opplysningene i § 1-3 for Legemiddelregisteret, som er det skjemaet gjelder. Folkehelseinstituttet er databehandlingsansvarlig for Legemiddelregisteret og mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf005",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-5-13 pålegger godkjent salgsorganisasjon for fisk å gi opplysninger om all førstehåndsomsetning av råfisk; den gjennomfører skatteforvaltningsloven § 7-5 sjette ledd. Skatteetaten er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf006",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om prøving og godkjenning av plantesorter § 5 første ledd gir sortseieren adgang til å utpeke en fullmektig overfor Mattilsynet/Plantesortsnemnda i sortslistesaken, som er det fullmaktsskjemaet gjelder. Søknaden sendes og avgjøres av Mattilsynet (§§ 6 og 7).",
+      "uklarhet": null
+    },
+    {
+      "id": "uf007",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Styringsforskriften § 31 første ledd pålegger arbeidsgiveren å sende skriftlig melding til Havindustritilsynet på fastsatt Nav-skjema om ulykker med død, personskade, fravær eller medisinsk behandling. Havindustritilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf008",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om prøving og godkjenning av plantesorter § 6 første ledd fastsetter at søknad om godkjenning av ny sort sendes Mattilsynet på fastlagt skjema; Mattilsynet avgjør søknaden etter § 7 fjerde ledd (etter tilråding fra Plantesortsnemnda).",
+      "uklarhet": null
+    },
+    {
+      "id": "uf009",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om tilsyn og kontroll ved import og eksport av levende dyr, annet avlsmateriale og animalsk avfall innen EØS, og ved import av levende dyr fra tredjestater (FOR-1998-12-31-1484) § 8 første ledd",
+      "grunnlag": "Plikten til å melde importen til Mattilsynet står i § 8 første ledd (import fra EØS, melding senest 24 timer før ankomst). Annet ledd regulerer bare skjema og innhold. Riktig forskrift, men feil ledd. Mattilsynet er mottaker.",
+      "uklarhet": "Skjemaet omfatter også levende akvatiske dyr; det er ikke kontrollert om meldeplikten for dem helt eller delvis følger av annen forskrift."
+    },
+    {
+      "id": "uf010",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Styringsforskriften § 31 første ledd pålegger arbeidsgiveren å melde ulykker med personskade til Havindustritilsynet på fastsatt Nav-skjema, som er dette skjemaet i Havindustritilsynets virkeområde (petroleumsvirksomhet og enkelte landanlegg). Petroleumsloven § 10-1, som registeret nevner, gir ikke grunnlaget.",
+      "uklarhet": "NAV 13-07.05 er i utgangspunktet Navs meldeskjema etter folketrygdloven § 13-14; yrkessykdom meldes til Havindustritilsynet etter § 32, og «utenlandsk landterritorium» ligger utenfor Havindustritilsynets myndighetsområde."
+    },
+    {
+      "id": "uf011",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-10-34 pålegger aksjeselskap som har tildelt opsjoner etter skatteloven § 5-14 annet ledd å gi opplysninger etter §§ 7-10-35 til 7-10-37; den gjennomfører skatteforvaltningsloven § 7-10 første ledd bokstav h. Skatteetaten er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf012",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-5-10 pålegger selv næringsdrivende som kjøper og omsetter slakt fra produsentene å gi opplysninger om all omsetning; den gjennomfører og konkretiserer plikten i skatteforvaltningsloven § 7-5 femte ledd. Opplysningene gis til skattemyndighetene, dvs. Skatteetaten.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf013",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-5-10 pålegger selv næringsdrivende som kjøper og omsetter melk fra produsentene å gi opplysninger om all omsetning; den gjennomfører og konkretiserer plikten i skatteforvaltningsloven § 7-5 femte ledd. Opplysningene gis til skattemyndighetene, dvs. Skatteetaten.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf014",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-10-23 første ledd pålegger oppdragsgiver å gi opplysninger om vederlag for tjenester til selvstendig næringsdrivende; den gjennomfører skatteforvaltningsloven § 7-10 første ledd bokstav e. Skatteetaten er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf015",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-5-10 pålegger selv næringsdrivende som kjøper og omsetter korn fra produsentene å gi opplysninger om all omsetning; den gjennomfører og konkretiserer plikten i skatteforvaltningsloven § 7-5 femte ledd. Opplysningene gis til skattemyndighetene, dvs. Skatteetaten.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf016",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": [
+        "relevant"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om innkreving av omsetningsavgift og overproduksjonsavgift (FOR-1996-12-20-1343) § 6 første ledd; forskrift om formidling av pristilskudd i landbrukssektoren (FOR-2008-12-19-1491) § 5",
+      "grunnlag": "§ 6 fjerde ledd er Omsetningsrådets kompetanse til å fastsette hvilke oppgaver som skal leveres; selve plikten for eggpakkeriet (forhandler, § 3) til å sende månedlig oppgave over mottatte varer står i § 6 første ledd, jf. § 4. Rapporteringen tjener også pristilskudd (formidlingsforskriften § 5). Landbruksdirektoratet mottar oppgavene som den Omsetningsrådet har gitt fullmakt og som forvalter av pristilskuddet.",
+      "uklarhet": "Den formelle mottakeren etter § 6 er Omsetningsrådet «eller den rådet gir fullmakt»; at Landbruksdirektoratet har fullmakten, er lagt til grunn, ikke kontrollert i korpuset."
+    },
+    {
+      "id": "uf017",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Pengespillforskriften § 42 første ledd pålegger forhåndsgodkjente organisasjoner å sende regnskapsopplysninger til Lotteritilsynet innen 1. juni, som er det skjemaet gjelder. Lotteri- og stiftelsestilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf018",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Drikkevannsforskriften § 18 første ledd bokstav a pålegger vannverkseieren ved plangodkjenningspliktige systemer å søke Mattilsynet om godkjenning på fastsatt skjema. Registreringsdelen av skjemaet har sitt grunnlag i § 17 første ledd, som ikke er foreslått, men forslaget er ikke misvisende. Mattilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf019",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Måleforskriften § 5-5 annet ledd pålegger brukeren å melde plombebrudd til Justervesenet før måleredskapet brukes igjen (fjerde ledd gjelder den som reparerer). Justervesenet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf020",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om utførelse av arbeid § 6-3 pålegger melding til Arbeidstilsynet minst 30 dager før bruk av biologiske faktorer i risikogruppe 2–4 og regulerer ny melding og innhold. Arbeidstilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf021",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff § 20 tredje ledd pålegger at uhell og ulykker ved håndtering av farlig stoff snarest rapporteres til DSB, som er det skjemaet gjelder. DSB er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf022",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Drikkevannsforskriften § 18 første ledd bokstav d pålegger vannverkseieren å registrere at plangodkjenningspliktig vannforsyningssystem er klart til drift, på skjema fastsatt av Mattilsynet, før det settes i drift. Mattilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf023",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": [
+        "grunnlag"
+      ],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Lakselusforskriften § 10 første ledd pålegger ukentlig rapportering av lakselusopplysninger til Mattilsynet på fastsatt skjema. Mattilsynet er mottaker.",
+      "uklarhet": null
+    }
+  ]
+}

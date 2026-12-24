@@ -1,0 +1,469 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "del": "e",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "lesing": "Streng lesing fra runde 2: den første foreslåtte bestemmelsen må selv gi grunnlaget; ellers «delvis».",
+ "vurderinger": [
+  {
+   "id": "ki001",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Narkotikaforskriften § 13 første ledd pålegger virksomheter som inn- og utfører narkotika å levere kvartalsregnskap. Direktoratet for medisinske produkter fører tilsyn (§ 16) og kan ilegge overtredelsesgebyr for brudd på regnskapsplikten etter § 13 (§ 18a), og tar i praksis imot regnskapet.",
+   "uklarhet": "Ordlyden i § 13 sier fortsatt «til departementet»; jeg fant ingen uttrykkelig delegering i forskriften, bare at direktoratet håndhever plikten."
+  },
+  {
+   "id": "ki002",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forsikringsformidlingsloven § 3-2 første ledd sier at søknad om å drive forsikringsformidling sendes Finanstilsynet og hva den skal inneholde; Finanstilsynet gir tillatelsen etter § 3-4. Første ledd er selve søknadsbestemmelsen.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki003",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Medieeierskapsloven § 4 første ledd gir opplysningsplikten overfor Medietilsynet om eierskap i medier, og tilsynet samler inn opplysningene etter § 3.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki004",
+   "aktor": "feil",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": "Skattedirektoratet",
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "valutaregisterloven (LOV-2004-05-28-29) § 4 første ledd; valutaregisterforskriften (FOR-2004-12-06-1573) § 6",
+   "grunnlag": "Valutaregisterloven § 5 regulerer bare form og innhold i rapporten; plikten for bankene til å rapportere står i § 4 første ledd. Etter valutaregisterforskriften § 1 er Skattedirektoratet behandlingsansvarlig for registeret og fastsetter tidspunkt og form (§ 6), samme løsning som modellereren godtok for op008/op077.",
+   "uklarhet": "Skattedirektoratet finnes i katalogen uten eget orgnr (974761076 er Skatteetaten), så aktøren kan bare angis med navnet."
+  },
+  {
+   "id": "ki005",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "blåreseptforskriften (FOR-2007-06-28-814) § 17 fjerde ledd; § 17 tredje ledd",
+   "grunnlag": "Blåreseptforskriften § 5 første og andre ledd gjelder brukerens rett til stønad for forbruksmateriell på produkt- og prislisten, ikke leverandørens begjæring om å fjerne et produkt. Leverandørens rett til å søke om endret refusjonsstatus står i § 17 fjerde ledd; HELFO er organet Helsedirektoratet har bestemt.",
+   "uklarhet": "Gjelder skjemaet også næringsmidler, er § 6 like relevant som § 5; grunnlaget for fjerning er uansett § 17."
+  },
+  {
+   "id": "ki006",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om næringsmessig transport av dyr (FOR-2012-02-08-139) § 4 første ledd, jf. forordning (EF) nr. 1/2005 art. 10, 11 og 18; § 5 første ledd",
+   "grunnlag": "Dyrevelferdsloven § 7 første ledd er bare forskriftshjemmelen. Kravet om godkjenning av transportør og transportmiddel følger av forskrift om næringsmessig transport av dyr § 4, som gjennomfører forordning (EF) nr. 1/2005 art. 10, 11 og 18, og § 5 første ledd; Mattilsynet godkjenner.",
+   "uklarhet": "Transportmidler for hest på reiser under 8 timer godkjennes av Statens vegvesen etter § 6; gjelder skjemaet også dem, er Mattilsynet bare klageinstans for den delen."
+  },
+  {
+   "id": "ki007",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki008",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Gjødselvareforskriften § 11 første ledd gir Mattilsynet kompetanse til etter søknad å godkjenne bruk av varebetegnelsen «avløpsslambasert gjødsel med særskilte bruksvilkår».",
+   "uklarhet": null
+  },
+  {
+   "id": "ki009",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki010",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskningsavgiftsforskriften § 8 første ledd pålegger avgiftspliktige å sende oppgaver over avgiftsgrunnlaget til Landbruksdirektoratet, og det dekker rapporteringen av direktesalg av egg.",
+   "uklarhet": "Skjemaet gjelder også omsetningsavgift og distriktstilskudd, som har eget grunnlag (omsetningsavgiftsforskriften og pristilskuddsforskriften); forslaget dekker bare forskningsavgiftsdelen."
+  },
+  {
+   "id": "ki011",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki012",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Legemiddelloven § 8 første ledd krever markedsføringstillatelse før omsetning, og det er plikten søknaden oppfyller; tredje ledd angir bare vurderingskriteriene. Direktoratet for medisinske produkter behandler nasjonale søknader.",
+   "uklarhet": "Søknadsprosedyren og direktoratets kompetanse står i legemiddelforskriften kapittel 3; leses grunnlaget som kompetansen til vedtaket, er forskriften det egentlige grunnlaget."
+  },
+  {
+   "id": "ki013",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki014",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki015",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki016",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Regnskapsloven § 8-2 første ledd pålegger regnskapspliktige å sende årsregnskapet til Regnskapsregisteret, som føres av Registerenheten i Brønnøysund. Sjette ledd er forskriftshjemmel om innsending og er relevant, ikke misvisende.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki017",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Vitamintilsetningsforskriften § 11 første ledd pålegger den som først omsetter næringsmiddel tilsatt «andre stoffer» å sende opplysningene til Mattilsynet før omsetning.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki018",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Plantevernmiddelforskriften § 10 første ledd krever at forhandlere, importører og produsenter registreres hos Mattilsynet før de starter.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki019",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "statistikkloven (LOV-2019-06-21-32) § 10 første ledd; spesialisthelsetjenesteloven (LOV-1999-07-02-61) § 5-6 første ledd",
+   "grunnlag": "SSB tar imot og behandler opplysningene, så aktøren holder. Men spesialisthelsetjenesteloven § 5-6 gir bare departementet rett til å kreve budsjett og regnskap; SSBs egen kompetanse til å pålegge oppgaveplikt følger av statistikkloven § 10. § 5-6 er en relevant medhjemmel, ikke grunnlaget alene (samme lesing som op039 i runde 2).",
+   "uklarhet": "Samler SSB i realiteten inn på oppdrag for departementet etter § 5-6, er aktøren Helse- og omsorgsdepartementet (orgnr:983887406) og § 5-6 riktig hjemmel."
+  },
+  {
+   "id": "ki020",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om planter og tiltak mot planteskadegjørere § 7 første ledd krever at virksomhetene registreres hos Mattilsynet før oppstart. Forskriften er gjeldende i korpuset (sist endret 2025).",
+   "uklarhet": null
+  },
+  {
+   "id": "ki021",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Normprisforskriften § 9 andre ledd hjemler det særskilte prisoppgaveskjemaet og plikten til å sende prisoppgaven til departementet hver måned; første ledd er den generelle opplysningsplikten. Ansvarlig departement for forskriften er Energidepartementet.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki022",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Floghavreforskriften § 3 første ledd gir meldeplikten ved funn, og skjemaet følger planteprøven. Mattilsynet er ansvarlig for registreringen i floghavreregisteret (§ 4) og får analyseresultatet.",
+   "uklarhet": "Meldingen går etter § 3 først til kommunen, som videresender prøven; leses aktøren som første mottaker, er det kommunen, mens § 4 gjør Mattilsynet til den som behandler saken."
+  },
+  {
+   "id": "ki023",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget. Fjerde ledd om hvordan opplysningene gis er relevant.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki024",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Utlendingsforskriften § 6-9 første ledd pålegger arbeidsgiveren å gi opplysningene om arbeidsforholdet på fastsatt arbeidstilbudsskjema, som inngår i søknaden Utlendingsdirektoratet behandler.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki025",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om offentlig godkjenning av virksomheter som tilbyr bilpleie, hjulskift og hjullagring (FOR-2022-02-11-206) § 4 første ledd; § 6",
+   "grunnlag": "Arbeidsmiljøloven § 4-1 åttende ledd er bare forskriftshjemmelen for godkjenningsordningen. Kravet om godkjenning fra Arbeidstilsynet står i forskriften § 4 første ledd, og vilkår og dokumentasjon i § 6.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki026",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki027",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki028",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Folketrygdloven § 25-2 andre ledd pålegger arbeidsgiveren å utarbeide oppfølgingsplanen, og tredje ledd å sende den til Arbeids- og velferdsetaten før dialogmøter. Sammen dekker de skjemaet.",
+   "uklarhet": "Ses skjemaet bare som oppgaveplikt overfor NAV, er tredje (og fjerde) ledd grunnlaget og andre ledd bare relevant, og hjemmelen blir «delvis»."
+  },
+  {
+   "id": "ki029",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki030",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skatteforvaltningsloven § 8-2 første ledd gir plikten til å levere skattemelding for formues- og inntektsskatt, også for upersonlige skattepliktige, til Skatteetaten.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki031",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Akvakulturloven § 24 første ledd gir plikt til å gi opplysninger etter pålegg fra tildelings- og tilsynsmyndigheten, og Fiskeridirektoratet er tilsynsmyndighet og samler inn akvakulturstatistikken.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki032",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "statistikkloven (LOV-2019-06-21-32) § 10 første ledd; spesialisthelsetjenesteloven (LOV-1999-07-02-61) § 5-6 første ledd",
+   "grunnlag": "SSB tar imot og behandler opplysningene, så aktøren holder. Men spesialisthelsetjenesteloven § 5-6 gir bare departementet rett til å kreve budsjett og regnskap; SSBs egen kompetanse til å pålegge oppgaveplikt følger av statistikkloven § 10. § 5-6 er en relevant medhjemmel, ikke grunnlaget alene (samme lesing som op039 i runde 2).",
+   "uklarhet": "Samler SSB i realiteten inn på oppdrag for departementet etter § 5-6, er aktøren Helse- og omsorgsdepartementet (orgnr:983887406) og § 5-6 riktig hjemmel."
+  },
+  {
+   "id": "ki033",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki034",
+   "aktor": "feil",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": "Kommunen der eiendommen ligger",
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om konsesjonsfrihet for visse erverv av fast eiendom, egenerklæring ved konsesjonsfrihet, fulldyrket jord og beløpsgrense ved priskontroll (FOR-2003-12-08-1434) § 2 første ledd; § 4 første ledd",
+   "grunnlag": "Konsesjonsloven § 4 første ledd lister bare de konsesjonsfrie ervervene. Plikten til å godtgjøre konsesjonsfrihet ved egenerklæring står i forskrift FOR-2003-12-08-1434 § 2 første ledd, og etter § 4 første ledd sendes erklæringen kommunen; Landbruksdirektoratet fastsetter bare skjemaet (§ 2 andre ledd).",
+   "uklarhet": "Registeret viser til FOR-2003-11-28-1401, som i korpuset er et delegeringsvedtak, ikke egenerklæringsforskriften; tinglysingsmyndigheten kan også kreve erklæringen (§ 4 andre ledd)."
+  },
+  {
+   "id": "ki035",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd gir SSB kompetanse til å pålegge oppgaveplikt for offisiell statistikk, og SSB er mottaker og behandler. Leddet er selve grunnlaget.",
+   "uklarhet": null
+  }
+ ]
+}

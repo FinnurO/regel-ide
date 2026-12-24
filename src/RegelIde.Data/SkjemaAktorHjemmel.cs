@@ -209,7 +209,10 @@ public sealed record SkjemaKildeKonfig(
     // [Ny, kilde 4] Kildelaget, målt per kilde i juristrunden: eieren i kilden er den ansvarlige (sikker med mindre kontrollen mot lovteksten
     // sier at kompetansen ligger hos en annen), og bestemmelsene kilden selv viser til (paragraf eller ledd i korpuset) er hjemmelen.
     [property: JsonPropertyName("aktor_fra_kilden")] bool AktorFraKilden = false,
-    [property: JsonPropertyName("hjemmel_fra_kilden")] bool HjemmelFraKilden = false);
+    [property: JsonPropertyName("hjemmel_fra_kilden")] bool HjemmelFraKilden = false,
+    // [Ny, kilde 3] Også lovreferansene i forarbeidet som bare peker på dokumentet (uten paragraf), som hint til KI steg A. Av som standard, så
+    // nøkkelen til de lagrede svarene ikke endres for kildene som alt er kjørt.
+    [property: JsonPropertyName("dokumentreferanser")] bool Dokumentreferanser = false);
 
 /// <summary>Et navn KI bruker om en aktør eller klasse, og hva det peker på (organisasjonsnummer eller klassens term).</summary>
 public sealed record SkjemaAktoralias(

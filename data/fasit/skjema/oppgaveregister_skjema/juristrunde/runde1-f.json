@@ -1,0 +1,468 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "del": "f",
+ "runde": 1,
+ "vurdert_av": "ki-jurist",
+ "vurderinger": [
+  {
+   "id": "ki036",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger etter pålegg til offisiell statistikk; SSB er mottaker og behandler. Prisstatistikken for nye flerboliger hentes inn ved slikt pålegg.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki037",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger etter pålegg til offisiell statistikk; SSB er mottaker og behandler. Fjerde ledd (SSB fastsetter måten opplysningene gis på) er relevant, men ikke misvisende.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki038",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om tilsyn og kontroll ved import og eksport av levende dyr mv. (FOR-1998-12-31-1484) § 7 første ledd pålegger importør og første mottaker å være registrert hos Mattilsynet før innførsel; annet ledd gir innholdet.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki039",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Styringsforskriften § 27 første ledd pålegger operatøren å rapportere arbeidstimer på innretninger og landanlegg til Havindustritilsynet hvert halvår.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki040",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Akvakulturdriftsforskriften § 58 første ledd pålegger månedlig rapportering fra settefiskanlegg til Mattilsynet om antall fisk, snittvekt og dødelighet.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki041",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skatteforvaltningsloven § 7-5 sjuende ledd pålegger formidlere av drosjetjenester å gi opplysninger fra skiftlappen; tredjepartsopplysninger gis til skattemyndighetene, dvs. Skatteetaten.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki042",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger etter pålegg til offisiell statistikk; SSB er mottaker og behandler.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki043",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant",
+    "feil"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "yrkestransportforskriften (FOR-2003-03-26-401) § 54 første ledd; § 3 andre ledd; yrkestransportlova (LOV-2002-06-21-45) § 10 første ledd",
+   "grunnlag": "Yrkestransportlova § 10 første ledd sier bare at norske transportører trenger samtykke fra den fremmede staten; den gir ikke Statens vegvesen kompetanse til å tildele CEMT-tillatelser. Det gjør yrkestransportforskriften § 54 (tillatelser etter internasjonale avtaler) med § 3 andre ledd (Statens vegvesen utsteder). Annet ledd gjelder utenlandske transportører og er misvisende for en søknad fra norske løyvehavere.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki044",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om kontrolltiltak for restmengder (FOR-2000-01-27-65) § 9a første ledd pålegger oppdretter å melde slakting til Mattilsynet på fastsatt skjema og med frist.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki045",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Avfallsforskriften § 11-12 første ledd pålegger den som leverer farlig avfall å fylle ut deklarasjonsskjema godkjent av Miljødirektoratet; etter § 11-13 andre ledd sendes deklarasjonen til Miljødirektoratet, som drifter deklarasjonssystemet.",
+   "uklarhet": "Deklarasjonen leveres først til avfallsmottaket, som kontrollerer og sender den til Miljødirektoratet (§ 11-13 andre ledd); hvem som er «mottaker» av skjemaet avhenger av om man ser på leveransen eller registeret."
+  },
+  {
+   "id": "ki046",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Drikkevannsforskriften § 17 første ledd pålegger vannverkseieren å registrere vannforsyningssystemet på skjema fastsatt av Mattilsynet; fjerde ledd gir innholdet.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki047",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Akvakulturloven § 24 første ledd pålegger den som driver akvakultur, å gi tildelings- og tilsynsmyndigheten (Fiskeridirektoratet) opplysninger etter pålegg; statistikkskjemaet er et slikt pålegg.",
+   "uklarhet": "Det kan diskuteres om økonomisk statistikk er en oppgave «etter loven»; for den løpende rapporteringen av driftsdata for alger finnes en mer presis hjemmel i akvakulturdriftsforskriften § 65 første ledd (jf. § 3 første ledd bokstav e)."
+  },
+  {
+   "id": "ki048",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Matloven § 32 første ledd gir tilsynsmyndigheten (Mattilsynet) kompetanse til å dispensere fra regler gitt i eller i medhold av kapittel 2 og 3, og er grunnlaget for en dispensasjonssøknad på matområdet.",
+   "uklarhet": "Registeret oppgir kosmetikklova § 19 først; gjelder skjemaet også kosmetikk, er grunnlaget der kosmetikklova § 19 jf. delegeringsvedtaket FOR-2005-12-29-1770, og matloven § 32 dekker bare matområdet."
+  },
+  {
+   "id": "ki049",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "sjøloven (LOV-1994-06-24-39) § 31 første ledd; § 31 tredje ledd jf. § 13 annet ledd",
+   "grunnlag": "Sjøloven § 13 gjelder skipsregisterets innhold og endringsmeldinger for registrerte skip; for skipsbyggingsregisteret gjelder den bare tilsvarende via § 31 tredje ledd. Grunnlaget for innføring av skip under bygging og byggekontrakter er § 31 første ledd; endringsmelding følger av § 31 tredje ledd jf. § 13 annet ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki050",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Normprisforskriften § 9 andre ledd hjemler det særskilte prisoppgaveskjemaet for salg av petroleum og pålegger månedlig innsending til departementet; ansvarlig departement for forskriften er Energidepartementet.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki051",
+   "aktor": "feil",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": "Arbeids- og velferdsdirektoratet",
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om beregning og innbetaling av produktavgift (FOR-1998-12-11-1390) § 3 første ledd",
+   "grunnlag": "Folketrygdloven § 23-5 tredje ledd er bare forskriftshjemmelen. Plikten til å sende terminoppgave for innkrevd produktavgift står i forskrift om beregning og innbetaling av produktavgift § 3 første ledd, og der er mottakeren Arbeids- og velferdsdirektoratet (salgslagene innbetaler dit), mens Fiskeridirektoratet kontrollerer (§ 7).",
+   "uklarhet": "Arbeids- og velferdsdirektoratet er en del av Arbeids- og velferdsetaten; skiller modellen ikke direktoratet fra etaten slik den skiller Skattedirektoratet fra Skatteetaten, er aktøren riktig. Direktoratet ligger bare som maskinelt foreslått aktør uten orgnr."
+  },
+  {
+   "id": "ki052",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Planteforskriften § 7 første ledd bokstav h pålegger virksomhet som eksporterer sertifikatpliktige varer å registrere seg hos Mattilsynet før oppstart; annet ledd gir innholdet.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki053",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger etter pålegg til offisiell statistikk; SSB er mottaker og behandler. Statistikken over investeringer i utlandet hentes inn ved slikt pålegg.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki054",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Settepotetforskriften § 3a første ledd pålegger den som vil drive settepotetvirksomhet, å melde fra til Mattilsynet på forhånd på den måten Mattilsynet bestemmer.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki055",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Partiloven § 18 fjerde ledd pålegger partier og partiledd særskilt innberetning av bidrag i valgår; innberetningen går til det sentrale registeret (§ 18 femte ledd), og SSB er registerfører etter partilovforskriften § 2-1.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki056",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Utlendingsforskriften § 6-16 tredje ledd pålegger oppdragsgiveren å gi opplysninger om oppdraget og arbeidsforholdet på fastsatt oppdragstilbudsskjema; skjemaet følger søknaden om oppholdstillatelse som UDI avgjør.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki057",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger etter pålegg til offisiell statistikk; SSB er mottaker og behandler.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki058",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skatteforvaltningsforskriften § 7-10-18 første ledd pålegger boligselskap å gi opplysninger etter §§ 7-10-18 til 7-10-21, i utfylling av den lovbestemte plikten i skatteforvaltningsloven § 7-10 første ledd bokstav d; mottaker er skattemyndighetene.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki059",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger etter pålegg til offisiell statistikk; SSB er mottaker og behandler.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki060",
+   "aktor": "feil",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": "kommunen",
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket (FOR-2014-12-19-1817) § 2 første ledd; § 8 første ledd; § 9 første ledd",
+   "grunnlag": "Jordlova § 18 er bare forskriftshjemmelen for tilskudd etter jordbruksavtalen. Tilskuddsordningen står i forskrift om produksjonstilskudd og avløsertilskudd (§ 2, søknad etter § 8), og etter § 9 første ledd administrerer Landbruksdirektoratet ordningen, mens kommunen fatter vedtak om tilskudd.",
+   "uklarhet": "Søknaden leveres i Landbruksdirektoratets fagsystem, men saken behandles og avgjøres av kommunen; aktøren er en kommune som varierer med søkeren, så orgnr kan ikke angis."
+  },
+  {
+   "id": "ki061",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "energilovforskriften (FOR-1990-12-07-959) § 6-1 første ledd; energiloven (LOV-1990-06-29-50) § 10-1 tredje ledd",
+   "grunnlag": "Energiloven § 10-1 tredje ledd er en generell opplysningsplikt overfor departementet og reguleringsmyndigheten. Den stående plikten til å rapportere anleggsdata for anlegg i regional- og transmisjonsnettet til NVE står i energilovforskriften § 6-1 første ledd.",
+   "uklarhet": "Registeret viser til energilovforskriften § 9-3 (pålegg), som tyder på at innsamlingen kan bygge på enkeltpålegg; gjelder skjemaet den økonomisk-tekniske rapporteringen til Reguleringsmyndigheten for energi, er både aktør og hjemmel en annen."
+  },
+  {
+   "id": "ki062",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "AIF-loven § 4-6 første og andre ledd pålegger forvalteren regelmessig rapportering til Finanstilsynet om markeder, instrumenter og hvert forvaltet fond.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki063",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Energilovforskriften § 6-1 første og andre ledd pålegger konsesjonærer og eiere av produksjonsanlegg å rapportere anleggsdata til NVE.",
+   "uklarhet": "Fosweb er Statnetts portal; etter § 6-1 tredje og fjerde ledd kan NVE pålegge at rapporteringen skjer til systemansvarlig (Statnett SF), som sender dataene videre til NVE. Den som faktisk tar imot, er da Statnett."
+  },
+  {
+   "id": "ki064",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Skatteforvaltningsforskriften § 7-5-10 første ledd pålegger næringsdrivende som kjøper bl.a. poteter, frukt, bær og grønnsaker å gi opplysninger om omsetningen med produsentene, i utfylling av skatteforvaltningsloven § 7-5 femte ledd; mottaker er skattemyndighetene.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki065",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger etter pålegg til offisiell statistikk; SSB er mottaker og behandler.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki066",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag",
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger etter pålegg til offisiell statistikk; SSB er mottaker og behandler. Annet ledd gir SSB kompetansen til å pålegge plikten og støtter grunnlaget.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki067",
+   "aktor": "riktig",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "verdipapirsentralloven (LOV-2019-03-15-6) § 6-7 første ledd; § 10-1 første ledd; § 10-2 første ledd; § 11-4 første og andre ledd",
+   "grunnlag": "Verdipapirsentralloven § 6-7 første ledd gir én av meldepliktene til Finanstilsynet (avvikling av kontoførerordningen). Skjemaet gjelder meldeplikt etter loven generelt, og registeret viser også til § 10-1 (oppløsning), § 10-2 (fare for svikt) og § 11-4 (avhending, fusjon, datterselskap), som forslaget ikke dekker.",
+   "uklarhet": "Et samleskjema for flere meldeplikter har ikke én hjemmel; om bare én av dem er «delvis» eller «riktig», avhenger av hvor bredt skjemaet faktisk brukes."
+  },
+  {
+   "id": "ki068",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Forskrift om fordeling av overskuddet fra pengespill på hest § 5 første ledd er selve tilskuddsordningen etter søknad for organisasjoner som fremmer hesteavl, hestehold og hestesport; Landbruksdirektoratet fatter vedtak etter § 7 første ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "ki069",
+   "aktor": "feil",
+   "hjemmel": "delvis",
+   "per_hjemmel": [
+    "relevant"
+   ],
+   "riktig_aktor": "statsforvalteren",
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": "forskrift om tilskot til landbruksvikarordninga (FOR-2007-10-22-1167) § 3 andre ledd; § 5 første ledd",
+   "grunnlag": "Jordlova § 18 første ledd er bare forskriftshjemmelen. Ordningen står i forskrift om tilskot til landbruksvikarordninga, der søknaden skal sendes statsforvaltaren (§ 3 andre ledd), og statsforvaltaren gjør vedtak (§ 5 første ledd); Landbruksdirektoratet administrerer bare og er klageinstans.",
+   "uklarhet": "Hvilken statsforvalter som er aktør, avhenger av avløserlagets geografiske område, så orgnr kan ikke angis."
+  },
+  {
+   "id": "ki070",
+   "aktor": "riktig",
+   "hjemmel": "riktig",
+   "per_hjemmel": [
+    "grunnlag"
+   ],
+   "riktig_aktor": null,
+   "riktig_aktor_regel": null,
+   "riktig_hjemmel": null,
+   "grunnlag": "Planteforskriften § 41 første ledd gir Mattilsynet kompetanse til å dispensere fra forskriften i særlige tilfeller, og det er grunnlaget for søknad om dispensasjon for innførsel av planter.",
+   "uklarhet": null
+  }
+ ]
+}

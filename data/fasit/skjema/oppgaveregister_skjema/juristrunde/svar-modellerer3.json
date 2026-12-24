@@ -1,0 +1,53 @@
+{
+ "kilde": "oppgaveregister_skjema",
+ "runde": "svar-utvalg3",
+ "av": "modellereren",
+ "beskrivelse": "Modellererens svar på den uavhengige juristens runde 1 for utvalg 3 (runde1-g og runde1-h, CLAUDE.md §23 punkt 2). Modellereren er enig i alle vurderingene, så det er ingen uenighet å ta til runde 2. Selv om to av de åtte «delvis» hadde blitt endret, ville tallet (39 av 45, nedre grense 0,74) fortsatt vært under målet.",
+ "svar": [
+  {
+   "id": "uf003",
+   "svar": "aksepter",
+   "tekst": "Godtatt: § 4 første ledd gjelder melding om avvikende tilsetning; innsendingen av produktopplysninger følger av § 5 og § 11."
+  },
+  {
+   "id": "uf009",
+   "svar": "aksepter",
+   "tekst": "Godtatt: § 8 annet ledd gjelder skjemaet og innholdet; meldeplikten står i første ledd."
+  },
+  {
+   "id": "uf016",
+   "svar": "aksepter",
+   "tekst": "Godtatt: § 6 fjerde ledd er Omsetningsrådets kompetanse; plikten står i § 6 første ledd, jf. § 4."
+  },
+  {
+   "id": "uf030",
+   "svar": "aksepter",
+   "tekst": "Godtatt: skjemaet dekker tre ordninger, og forskningsavgiftsforskriften § 8 dekker bare én."
+  },
+  {
+   "id": "uf037",
+   "svar": "aksepter",
+   "tekst": "Godtatt: § 7 første ledd er en saksbehandlingsregel; godkjenningen står i § 4 første ledd, og kommunen avgjør."
+  },
+  {
+   "id": "uf040",
+   "svar": "aksepter",
+   "tekst": "Godtatt: § 10 annet ledd fordeler kontrollansvaret; plikten står i § 8 første ledd annet punktum og § 10 første ledd."
+  },
+  {
+   "id": "uf042",
+   "svar": "aksepter",
+   "tekst": "Godtatt: forskriften legger mottaket til Reguleringsmyndigheten for energi (RME), ikke NVE."
+  },
+  {
+   "id": "uf043",
+   "svar": "aksepter",
+   "tekst": "Godtatt: meldeplikten står i ervervstillatelsesforskriften § 14."
+  },
+  {
+   "id": "uf044",
+   "svar": "aksepter",
+   "tekst": "Godtatt: merkekravet står i ressursforskriften § 29 sjuende ledd nr. 2."
+  }
+ ]
+}

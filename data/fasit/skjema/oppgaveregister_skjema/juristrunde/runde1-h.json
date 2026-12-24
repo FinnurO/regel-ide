@@ -1,0 +1,250 @@
+{
+  "kilde": "oppgaveregister_skjema",
+  "del": "h",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "uf024",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Såvareforskriften § 3a første ledd pålegger selv den som vil drive de oppregnede såvarevirksomhetene, å registrere seg hos Mattilsynet før oppstart. Det er nettopp det skjemaet gjelder, og Mattilsynet er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf025",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Eksplosivforskriften § 29 første ledd krever tillatelse til overføring utstedt av DSB før eksplosiver overføres til Norge, og det er søknaden om denne tillatelsen skjemaet gjelder. Innførsel fra tredjeland har et eget grunnlag i § 31 første ledd (og generelt § 21 første ledd), som burde stått som tilleggshjemmel, men den første bestemmelsen er riktig og ingen er misvisende.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf026",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag", "relevant"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Produktforskriften § 3-10 første ledd pålegger omsettere av drivstoff og flytende brensel å rapportere årlig til Miljødirektoratet om omsetningskrav og bærekraftskriterier. Tiende ledd (pliktig rapporteringsskjema) er relevant, men ikke selve grunnlaget.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf027",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Ressursforskriften § 25 («Geofysiske data») første ledd pålegger rettighetshaver å sende Sokkeldirektoratet blant annet feltdata og prosesserte seismiske data fra hver undersøkelsesaktivitet, og innrapporteringen av seismikk med metadata til DISKOS er oppfyllelsen av denne plikten. Fjerde ledd gir Sokkeldirektoratet adgang til å bestemme format.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf028",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag", "relevant"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-10-30 første ledd fastsetter selv opplysningsplikten for den som har utbetalt godtgjøring til opphaver til åndsverk, gitt i medhold av skatteforvaltningsloven § 7-10. Annet ledd er et unntak fra plikten og dermed relevant, ikke misvisende. Skatteetaten er mottaker.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf029",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Eksplosivforskriften § 21 første ledd krever tillatelse fra DSB til blant annet produksjon av eksplosiver og fastsetter at søknaden skal leveres elektronisk. Det er grunnlaget for søknaden om tilvirkning.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf030",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": ["relevant"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om søknads- og rapporteringsfrister for pristilskudd og formidling av pristilskudd i landbrukssektoren (FOR-2016-12-07-1458) § 4 annet ledd; forskrift om innkreving av omsetningsavgift og overproduksjonsavgift (FOR-1996-12-20-1343) § 6 tredje ledd; forskrift om forskningsavgift på landbruksprodukter (FOR-2012-12-20-1417) § 8 første ledd",
+      "grunnlag": "Skjemaet dekker tre ordninger: pristilskudd, omsetningsavgift og forskningsavgift for melk som er lokalt foredlet. Forslaget gir bare grunnlaget for forskningsavgiften (§ 8 første ledd); hovedelementet, rapporteringen av lokalt foredlet melk som også er søknad om grunn- og distriktstilskudd, hjemles i FOR-2016-12-07-1458 § 4 annet ledd, og omsetningsavgiften i innkrevingsforskriften § 6.",
+      "uklarhet": "Omsetningsavgiftsoppgaven skal etter innkrevingsforskriften § 6 sendes Omsetningsrådet «eller den rådet gir fullmakt»; at Landbruksdirektoratet er mottaker, forutsetter en slik fullmakt."
+    },
+    {
+      "id": "uf031",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskriften om internasjonal transport av lett bedervelige næringsmidler § 3 legger prøving og godkjenning av transportmateriellet til Mattilsynet, og § 5 knytter ATP-sertifikatet til godkjenningen. Fornyet godkjenning er en ny godkjenning etter samme ordning, med periodisiteten fra ATP-traktaten.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf032",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Strålevernforskriften § 20 første ledd pålegger virksomheten å varsle straks og sende skriftlig melding om ulykker og unormale hendelser til Direktoratet for strålevern og atomsikkerhet. Det er selve plikten skjemaet gjelder.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf033",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag", "relevant"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Strålevernforskriften § 13 første ledd fastsetter meldeplikten til DSA for strålekilder som ikke er godkjenningspliktige, og fjerde ledd krever elektronisk melding, som EMS er kanalen for. Fjerde ledd er relevant, ikke misvisende.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf034",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om utførelse av arbeid § 1-5 gir Arbeidstilsynet kompetansen til å gi dispensasjon fra forskriften, og det er den søknaden gjelder. Kravet det søkes unntak fra, ligger i § 18-8 (personløft bare med utstyr beregnet for det), men forskriften har ingen særskilt dispensasjonsregel for personløft.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf035",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om planter og tiltak mot planteskadegjørere § 23 første ledd pålegger importøren å melde fra til Mattilsynet på forhånd om import av de angitte sertifikatpliktige plantene. Forskriften står som gjeldende i korpuset (konsolidert 2025-10-01).",
+      "uklarhet": null
+    },
+    {
+      "id": "uf036",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Elsertifikatforskriften § 19 tredje ledd gir NVE kompetanse til å treffe vedtak etter søknad om at industrielt kraftforbruk i de angitte næringsgruppene ikke er beregningsrelevant. Det er presis grunnlaget for søknaden.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf037",
+      "aktor": "feil",
+      "hjemmel": "delvis",
+      "per_hjemmel": ["relevant"],
+      "riktig_aktor": "Kommunen der nydyrkingsarealet ligger",
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om nydyrking (FOR-1997-05-02-423) § 4 første ledd; forskrift om nydyrking (FOR-1997-05-02-423) § 7 første ledd; jordlova (LOV-1995-05-12-23) § 11 annet ledd",
+      "grunnlag": "Søknaden sendes og avgjøres av kommunen (§ 7 første ledd, §§ 9 til 11), med statsforvalteren som klageinstans; Landbruksdirektoratet fastsetter bare skjemaet. Godkjenningsordningen står i § 4 første ledd («bare skje etter plan godkjent av kommunen»), mens § 7 første ledd er en saksbehandlingsregel om skjema og adressat.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf038",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Damsikkerhetsforskriften § 3-6 regulerer godkjenning av VTA: søknaden sendes NVE, skal dokumentere kvalifikasjonene i § 3-3, og godkjenningen knyttes til person og anlegg. Det er ordningen skjemaet gjelder.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf039",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om forskningsavgift på landbruksprodukter § 8 første ledd pålegger de avgiftspliktige å gi oppgaver over avgiftsgrunnlaget til Landbruksdirektoratet. Det er rapporteringsplikten skjemaet gjelder.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf040",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": ["relevant"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "forskrift om forskningsavgift på landbruksprodukter (FOR-2012-12-20-1417) § 8 første ledd annet punktum; forskrift om forskningsavgift på landbruksprodukter (FOR-2012-12-20-1417) § 10 første ledd",
+      "grunnlag": "§ 10 annet ledd legger bare kontrollansvaret til innkrevingsmyndigheten og pålegger ikke den avgiftspliktige eller revisor noe. Plikten skjemaet bygger på, er kravet om revisorattestasjon i § 8 første ledd annet punktum og plikten til å legge fram opplysninger ved kontroll i § 10 første ledd.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf041",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Elsertifikatforskriften § 20 første ledd pålegger den elsertifikatpliktige å sende melding til NVE innen to uker etter at plikten har inntrådt. Det er selve meldeplikten skjemaet gjelder.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf042",
+      "aktor": "feil",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": "Reguleringsmyndigheten for energi (RME)",
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Leveringskvalitetsforskriften § 2A-1 annet ledd pålegger berørt konsesjonær å rapportere avbruddsdata innen 1. mars etter de krav Reguleringsmyndigheten for energi setter; det er rapporteringsplikten skjemaet gjelder. Forskriften legger mottak og kravsetting til RME, ikke til NVE som direktorat.",
+      "uklarhet": "RME er en uavhengig enhet i NVE uten eget organisasjonsnummer, så skillet mellom NVE som eier og RME som myndighet er rettslig klart, men ikke synlig i orgnr."
+    },
+    {
+      "id": "uf043",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": ["relevant"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "ervervstillatelsesforskriften (FOR-2012-12-07-1144) § 14 første ledd; ervervstillatelsesforskriften (FOR-2012-12-07-1144) § 14 tredje ledd; ervervstillatelsesforskriften (FOR-2012-12-07-1144) § 12 første ledd",
+      "grunnlag": "Plikten til å melde fartøyet inn i merkeregisteret står i § 14 første ledd, og § 14 tredje ledd krever at meldingen sendes Fiskeridirektoratet på fastsatt skjema. § 15 gjelder vilkår for registrering, merkedistrikt og tildeling av merke, og er bare beslektet.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf044",
+      "aktor": "riktig",
+      "hjemmel": "delvis",
+      "per_hjemmel": ["relevant"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": "ressursforskriften (FOR-2017-12-13-2004) § 29 sjuende ledd nr. 2; ressursforskriften (FOR-2017-12-13-2004) § 29 fjerde ledd; ressursforskriften (FOR-2017-12-13-2004) § 16 annet ledd nr. 8",
+      "grunnlag": "§ 16 første ledd gjelder plikten til å samle inn prøver, ikke merkingen. Kravet om å merke prøver fra formasjonstester og formasjonstestlogging med testnummer, testtype, strømningsperiode og væsketype står i § 29 sjuende ledd nr. 2, i bestemmelsen om innsending av prøver til Sokkeldirektoratet.",
+      "uklarhet": null
+    },
+    {
+      "id": "uf045",
+      "aktor": "riktig",
+      "hjemmel": "riktig",
+      "per_hjemmel": ["grunnlag"],
+      "riktig_aktor": null,
+      "riktig_aktor_regel": null,
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om utførelse av arbeid § 29-1 tredje ledd pålegger virksomheten å melde fra til Arbeidstilsynet om hvem som til enhver tid er kontrollør for arbeid i tank. Det er nøyaktig det skjemaet gjelder.",
+      "uklarhet": null
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+ "vurdert": 215,
+ "per_stratum": {
+  "register": {
+   "n": 60,
+   "aktor": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.86,
+     0.98
+    ]
+   },
+   "hjemmel": {
+    "riktige": 31,
+    "n": 60,
+    "presisjon": 0.517,
+    "wilson95": [
+     0.39,
+     0.64
+    ]
+   }
+  },
+  "ki_aktor_sikker": {
+   "n": 25,
+   "aktor": {
+    "riktige": 22,
+    "n": 25,
+    "presisjon": 0.88,
+    "wilson95": [
+     0.7,
+     0.96
+    ]
+   },
+   "hjemmel": {
+    "riktige": 9,
+    "n": 25,
+    "presisjon": 0.36,
+    "wilson95": [
+     0.2,
+     0.55
+    ]
+   }
+  },
+  "aktor_usikker": {
+   "n": 15,
+   "aktor": {
+    "riktige": 13,
+    "n": 15,
+    "presisjon": 0.867,
+    "wilson95": [
+     0.62,
+     0.96
+    ]
+   },
+   "hjemmel": {
+    "riktige": 1,
+    "n": 15,
+    "presisjon": 0.067,
+    "wilson95": [
+     0.01,
+     0.3
+    ]
+   }
+  },
+  "ki_i_register": {
+   "n": 70,
+   "aktor": {
+    "riktige": 65,
+    "n": 70,
+    "presisjon": 0.929,
+    "wilson95": [
+     0.84,
+     0.97
+    ]
+   },
+   "hjemmel": {
+    "riktige": 56,
+    "n": 70,
+    "presisjon": 0.8,
+    "wilson95": [
+     0.69,
+     0.88
+    ]
+   }
+  },
+  "ki_forskrift_uavhengig": {
+   "n": 45,
+   "aktor": {
+    "riktige": 43,
+    "n": 45,
+    "presisjon": 0.956,
+    "wilson95": [
+     0.85,
+     0.99
+    ]
+   },
+   "hjemmel": {
+    "riktige": 37,
+    "n": 45,
+    "presisjon": 0.822,
+    "wilson95": [
+     0.69,
+     0.91
+    ]
+   }
+  }
+ },
+ "hjemmel_ki_forskrift_i_register": {
+  "riktige": 33,
+  "n": 34,
+  "presisjon": 0.971,
+  "wilson95": [
+   0.85,
+   0.99
+  ],
+  "utvalg2": {
+   "riktige": 24,
+   "n": 25,
+   "presisjon": 0.96,
+   "wilson95": [
+    0.8,
+    0.99
+   ]
+  },
+  "utvalg1_per_hjemmel": {
+   "riktige": 9,
+   "n": 9,
+   "presisjon": 1.0,
+   "wilson95": [
+    0.7,
+    1
+   ]
+  }
+ },
+ "hjemmel_ki_forskrift_uavhengig": {
+  "riktige": 37,
+  "n": 45,
+  "presisjon": 0.822,
+  "wilson95": [
+   0.69,
+   0.91
+  ]
+ },
+ "hjemmel_ki_i_register_alle": {
+  "riktige": 56,
+  "n": 70,
+  "presisjon": 0.8,
+  "wilson95": [
+   0.69,
+   0.88
+  ]
+ },
+ "aktor_sikre": {
+  "riktige": 187,
+  "n": 200,
+  "presisjon": 0.935,
+  "wilson95": [
+   0.89,
+   0.96
+  ]
+ },
+ "aktor_usikre": {
+  "riktige": 13,
+  "n": 15,
+  "presisjon": 0.867,
+  "wilson95": [
+   0.62,
+   0.96
+  ]
+ },
+ "hjemmel_register": {
+  "riktige": 31,
+  "n": 60,
+  "presisjon": 0.517,
+  "wilson95": [
+   0.39,
+   0.64
+  ]
+ },
+ "hjemmel_register_varianter": {
+  "grunnlaget_finnes_og_ingen_feil": {
+   "riktige": 42,
+   "n": 60,
+   "presisjon": 0.7,
+   "wilson95": [
+    0.57,
+    0.8
+   ]
+  },
+  "forskrift_forst": {
+   "riktige": 40,
+   "n": 60,
+   "presisjon": 0.667,
+   "wilson95": [
+    0.54,
+    0.77
+   ]
+  },
+  "en_bestemmelse": {
+   "riktige": 15,
+   "n": 22,
+   "presisjon": 0.682,
+   "wilson95": [
+    0.47,
+    0.84
+   ]
+  }
+ }
+}

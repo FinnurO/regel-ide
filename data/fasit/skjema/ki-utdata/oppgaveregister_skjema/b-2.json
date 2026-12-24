@@ -1,0 +1,592 @@
+{
+  "svar": {
+    "209650ca9bf1dbb1": {
+      "id": "209650ca9bf1dbb1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§3-7"
+      ],
+      "begrunnelse": "Forsikringsvirksomhetsloven inneholder ikke en direkte hjemmel for EIOPA-rapportering, men § 3-7 pålegger meldeplikt til Finanstilsynet og kan være relevant."
+    },
+    "210e47b60d6a11aa": {
+      "id": "210e47b60d6a11aa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Drikkevannsforskriften § 18 første ledd pålegger vannverkseieren å registrere at vannforsyningssystemet er klart til drift på skjema fastsatt av Mattilsynet."
+    },
+    "2112412746a42ca3": {
+      "id": "2112412746a42ca3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-20/ledd-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir arbeidsgiveren rett til refusjon fra trygden for utbetalte sykepenger, og ansvaret ligger hos Arbeids- og velferdsetaten som forvalter trygden."
+    },
+    "217cc60150f6ee5d": {
+      "id": "217cc60150f6ee5d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Ingen av bestemmelsene i skipsarbeidsloven gir hjemmel for installasjonsbevis, som er et maritimt sikkerhetskrav."
+    },
+    "218ad980576fc8bb": {
+      "id": "218ad980576fc8bb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-3/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen pålegger finansinstitusjoner å gi opplysninger om utbetalinger (kundeutbytte) til skattemyndighetene, og Skatteetaten er rette myndighet."
+    },
+    "22b50cf4308626c3": {
+      "id": "22b50cf4308626c3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§44"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 44 gir hjemmel for tilsyn med utenlandske skip, som er grunnlaget for vertsstatskontroll egenmelding, og Sjøfartsdirektoratet er tilsynsmyndighet etter Kongens fastsettelse."
+    },
+    "22eece91b2fce199": {
+      "id": "22eece91b2fce199",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 10 pålegger måling og målebrev, men sier ikke hvem som behandler søknaden."
+    },
+    "24f11fa983647b78": {
+      "id": "24f11fa983647b78",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Samme grunnlag som S1: statistikkloven § 10 første ledd hjemler opplysningsplikten og påleggskompetansen for Statistisk sentralbyrå."
+    },
+    "25058313d39c3801": {
+      "id": "25058313d39c3801",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13-6/ledd-6"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Paragrafen pålegger finansforetak å vurdere risiko og solvens, men skjemaet er for rapportering til Finanstilsynet og ikke et grunnlag for å innhente egenvurderinger, og ansvaret for å rapportere ligger på foretakene selv."
+    },
+    "2507425fcb829b80": {
+      "id": "2507425fcb829b80",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder melding om endringer i skipsregisteret, og § 13 første ledd pålegger meldeplikt om slike endringer til den tjenestemann som Kongen bestemmer, noe som dekker Sjøfartsdirektoratets myndighet etter delegering."
+    },
+    "25b8fd72f4cbbb28": {
+      "id": "25b8fd72f4cbbb28",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Forskrift om forskningsavgift § 10 andre ledd tillegger innkrevingsmyndigheten ansvar for kontroll av avgiftsinnkreving, og Landbruksdirektoratet er innkrevingsmyndighet etter § 3."
+    },
+    "2688e0340b3eeaf9": {
+      "id": "2688e0340b3eeaf9",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§1-3"
+      ],
+      "begrunnelse": "Skjemaet gjelder kvartalsrapportering for tredjelandsfilialer, men ingen av de framlagte bestemmelsene gir hjemmel; § 1-3 om unntak fra loven kan være relevant."
+    },
+    "26a2bbfdbab98052": {
+      "id": "26a2bbfdbab98052",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§11",
+        "§20",
+        "§22"
+      ],
+      "begrunnelse": "Skjemaet 'Grøfting og gjødsling' er ikke direkte hjemlet i de oppgitte paragrafene, men § 20 om tilsyn og kontroll og § 11 om meldeplikt er relevante, og ettersom den foreslåtte paragrafen ikke finnes, er hjemmelen delvis."
+    },
+    "26c0b764ca0d7f5c": {
+      "id": "26c0b764ca0d7f5c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§95/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§21",
+        "§31",
+        "§15"
+      ],
+      "begrunnelse": "Skjemaet gjelder melding om teknisk sprengning, og eksplosivforskriften § 95 første ledd krever at teknisk sprengningskyndige meldes inn til DSB, men meldingen er en del av en større registreringsordning, ikke selve grunnlaget for skjemaet."
+    },
+    "26c32bb41839211a": {
+      "id": "26c32bb41839211a",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§12",
+        "§13",
+        "§14"
+      ],
+      "begrunnelse": "Skjemaet gjelder solvenskapitalkrav, som er regulert i forskriftens §§ 12-15, men disse paragrafene er ikke i utdraget; de fremlagte paragrafene gir ikke direkte hjemmel."
+    },
+    "26cd31c0dd4a2533": {
+      "id": "26cd31c0dd4a2533",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir Statistisk sentralbyrå kompetanse til å pålegge opplysninger, noe som er grunnlaget for skjemaet om investeringer."
+    },
+    "26d75048bbed59ca": {
+      "id": "26d75048bbed59ca",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-1",
+        "§4-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er en samordnet registermelding til Foretaksregisteret, og §§ 4-1 og 4-2 pålegger registreringspliktige foretak å melde nyregistrering og endringer til registerføreren."
+    },
+    "26fbed00cb94a957": {
+      "id": "26fbed00cb94a957",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§5-13",
+        "§5-13a",
+        "§10-51"
+      ],
+      "begrunnelse": "De foreslåtte paragrafene er opphevet, og ingen av de øvrige bestemmelsene i utdraget gir direkte hjemmel for et skjema om påleggstrekk; oversikten viser imidlertid bestemmelser om kontroll og pålegg som kan være relevante."
+    },
+    "27274f174260a023": {
+      "id": "27274f174260a023",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 3-1 første ledd fastsetter at søknad om tillatelse etter loven sendes Finanstilsynet, som er det foreslåtte ansvarlige organet."
+    },
+    "27ab183de11bcb3e": {
+      "id": "27ab183de11bcb3e",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§9",
+        "§14",
+        "§29"
+      ],
+      "begrunnelse": "Skjemaet gjelder nødslaktsertifikat, men ingen bestemmelse i utdraget gir direkte grunnlag for slike sertifikater; § 9 om godkjenning, § 14 om undersøkelse av vilt og § 28 om dispensasjon er beslektede bestemmelser som kan være relevante."
+    },
+    "27f2ef4b0871f33d": {
+      "id": "27f2ef4b0871f33d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen angir at søknad om godkjenning sendes til NVE, og skjemaet gjelder nettopp en slik søknad."
+    },
+    "281d6b41ba7dafc0": {
+      "id": "281d6b41ba7dafc0",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§9-2",
+        "§9-5"
+      ],
+      "begrunnelse": "Lovutdraget inneholder ikke en konkret varslingsplikt; § 10-1 er generell, og § 9-5 viser til fare- og ulykkessituasjoner, men skjemaet gjelder varsling og melding som trolig er nærmere regulert i forskrift."
+    },
+    "283cb26486089dc9": {
+      "id": "283cb26486089dc9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4",
+        "§12"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Paragrafene gir departementet myndighet til å gi ervervstillatelse og spesiell tillatelse, men den foreslåtte ansvarlige er Fiskeridirektoratet, som ikke er nevnt som vedtaksmyndighet."
+    },
+    "28a27a6454345c35": {
+      "id": "28a27a6454345c35",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§49",
+        "§16",
+        "§11"
+      ],
+      "begrunnelse": "Skjemaet gjelder årlig rapportering for deponier, men § 11 omhandler tillatelse, og ingen av de fremlagte bestemmelsene gir hjemmel for denne rapporteringen."
+    },
+    "2923f15cd53b4186": {
+      "id": "2923f15cd53b4186",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§18-2",
+        "§13-8",
+        "§14-5"
+      ],
+      "begrunnelse": "Ingen av de fremlagte bestemmelsene gir direkte hjemmel for rapportering av soliditet på konsolidert basis for tverrsektorielle grupper; relevante bestemmelser om konsolidering og rapportering finnes i oversikten."
+    },
+    "294646bdb0e4aa75": {
+      "id": "294646bdb0e4aa75",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 2-2 gir Finanstilsynet kompetanse til å godkjenne regnskapsselskaper, og søknaden gjelder nettopp slik godkjenning."
+    },
+    "295989ce0d4a2012": {
+      "id": "295989ce0d4a2012",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§8-1"
+      ],
+      "begrunnelse": "Ingen av de angitte bestemmelsene gir direkte hjemmel for krav om halvårsoppgave fra forvaltningsselskap for verdipapirfond og AIF-forvaltere."
+    },
+    "296457d155df78b1": {
+      "id": "296457d155df78b1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-3/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Paragrafen pålegger forsikringsforetaket å gi bekreftelse, ikke Finanstilsynet, men tilsynet mottar den ved søknad."
+    },
+    "29cfe24d4d13a6a1": {
+      "id": "29cfe24d4d13a6a1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2A-1/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen pålegger konsesjonær å rapportere avbruddsdata til Reguleringsmyndigheten for energi, som er NVE."
+    },
+    "2a1900098b0daf5c": {
+      "id": "2a1900098b0daf5c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Forskriftens § 4 første ledd pålegger leverandør og radioforhandler å registrere seg hos Nasjonal kommunikasjonsmyndighet."
+    },
+    "2a2423d7f82701ac": {
+      "id": "2a2423d7f82701ac",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder registrering av aktivitet på flere adresser, og § 3-1 første ledd fastsetter hvilke opplysninger som skal registreres, men ansvaret ligger hos Registerenheten i Brønnøysund, ikke registerføreren."
+    },
+    "2a60cc7b13468b09": {
+      "id": "2a60cc7b13468b09",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 første ledd gir Statistisk sentralbyrå hjemmel til å pålegge opplysningsplikt om pris på regnskap- og bokføringstjenester."
+    },
+    "2b414609b0d13875": {
+      "id": "2b414609b0d13875",
+      "hjemmel": "ja",
+      "valgt": [
+        "§1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen fastsetter nasjonalitetsvilkårene, og skjemaet gjelder erklæring om nasjonalitet for kommandittselskap, som er omfattet av § 1 første ledd."
+    },
+    "2b8a42e1651f15da": {
+      "id": "2b8a42e1651f15da",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 6 første ledd gir Statistisk sentralbyrå samordningsansvar, men ikke direkte hjemmel for det konkrete skjemaet."
+    },
+    "2bcb505c61f5c832": {
+      "id": "2bcb505c61f5c832",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-3"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§16-2"
+      ],
+      "begrunnelse": "Skjemaet gjelder BSU-kontrakt i EØS-stat, og opplysningsplikten for finansielle forhold etter § 7-3 er relevant, men § 16-2 i oversikten om overgangsbestemmelser kan være aktuell."
+    },
+    "2bdef30165b0cba4": {
+      "id": "2bdef30165b0cba4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-6/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Paragraf 5-6 første ledd gir departementet hjemmel til å kreve driftsopplysninger, og skjemaet gjelder innhenting av slike opplysninger; ansvaret ligger hos departementet, ikke SSB."
+    },
+    "2c03bb51acbc237a": {
+      "id": "2c03bb51acbc237a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-20/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8-20 andre ledd gir søknadsadgang for unntak ved svangerskapsrelatert sykefravær, og Arbeids- og velferdsetaten fremgår som mottaker av søknaden."
+    },
+    "2c9371760484da4d": {
+      "id": "2c9371760484da4d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§24/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir tildelings- og tilsynsmyndigheten hjemmel til å pålegge opplysninger; Fiskeridirektoratet er tildelings- og tilsynsmyndighet etter delegasjon, som dekker alger."
+    },
+    "2cb672cf6185dda3": {
+      "id": "2cb672cf6185dda3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-1/ledd-4"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§10-4",
+        "§3-11",
+        "§1-3"
+      ],
+      "begrunnelse": "§ 2-1 fjerde ledd gir departementet samtykkekompetanse for undersøkelser, men rapporteringsplikten er nærmere regulert i forskrift, så hjemmelen er ikke direkte."
+    },
+    "2cd1c028b2b79699": {
+      "id": "2cd1c028b2b79699",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-18/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§4-8"
+      ],
+      "begrunnelse": "Foreslått bestemmelse gir Kongen forskriftshjemmel og er delegert til Sokkeldirektoratet, men skjemaet gjelder enkeltvedtak om andres bruk av innretninger hvor § 4-8 er hjemmelen."
+    },
+    "2cdd468881865590": {
+      "id": "2cdd468881865590",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§6",
+        "§7",
+        "§44"
+      ],
+      "begrunnelse": "Ingen av de oppgitte paragrafene gir direkte hjemmel for årsrapportering av finans- og sparebankstiftelser; § 6 og § 7 omhandler tilsyn og unntak, mens § 44 gir Stiftelsestilsynet rett til å kreve redegjørelse fra revisor."
+    },
+    "2d5d5a5b8ac01aa1": {
+      "id": "2d5d5a5b8ac01aa1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7",
+        "§6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Forskriftens § 7 krever at selvdeklarasjon sendes tilsynsorganet, som etter § 6 er Nasjonal kommunikasjonsmyndighet, den foreslåtte ansvarlige."
+    },
+    "2d6df85c267d1662": {
+      "id": "2d6df85c267d1662",
+      "hjemmel": "ja",
+      "valgt": [
+        "§17/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Bestemmelsen pålegger leverandøren å rapportere kvartalsvis på fastsatt skjema, men rapporteringen skal skje til Direktoratet for eksportkontroll og sanksjoner, ikke til Utenriksdepartementet."
+    },
+    "2db1db9b3e4c1749": {
+      "id": "2db1db9b3e4c1749",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§11-8",
+        "§13-15"
+      ],
+      "begrunnelse": "Skjemaet gjelder sikkerhetsstilte eiendeler, og selv om § 14-7 stiller krav til forsikringstekniske avsetninger, er de nærmere reglene om sikkerhetsstillelse i §§ 11-8 og 13-15 mer relevante."
+    },
+    "2db247e15c745d18": {
+      "id": "2db247e15c745d18",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd er hjemmelen for å pålegge opplysningsplikt, og skjemaet er en oppgaveplikt som Statistisk sentralbyrå kan kreve oppfylt."
+    },
+    "2dc5e553920fc188": {
+      "id": "2dc5e553920fc188",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-13/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir selvstendig næringsdrivende og frilansere rett til å tegne frivillig yrkesskadetrygd, noe som er grunnlaget for søknaden, men den angir ikke hvem som behandler søknaden."
+    },
+    "2e3a3c58034b4f7d": {
+      "id": "2e3a3c58034b4f7d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§34",
+        "§47"
+      ],
+      "begrunnelse": "Skjemaet om sjøulykker og personskader har ingen direkte hjemmel i de oppgitte bestemmelsene; §34 om beredskap, varsling og rapportering og §47 om meldeplikt er relevante, men ikke tilstrekkelige."
+    },
+    "2e56415766e9df9e": {
+      "id": "2e56415766e9df9e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13-8"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§14-12"
+      ],
+      "begrunnelse": "§ 13-8 gir rapporteringsplikt til Finanstilsynet, ikke Statistisk sentralbyrå, og skjemaet gjelder årsregnskap for verdipapirfond."
+    },
+    "2ec4e51409d4a651": {
+      "id": "2ec4e51409d4a651",
+      "hjemmel": "ja",
+      "valgt": [
+        "§9/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Forskriftens § 9 andre ledd gir Direktoratet for medisinske produkter kompetanse til å motta søknad om sertifikat for innførsel av narkotika, som er grunnlaget for skjemaet 'Innførselstillatelse'."
+    },
+    "2ec7e3f6b4e515a1": {
+      "id": "2ec7e3f6b4e515a1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder innhenting av opplysninger til offisiell statistikk om oljevirksomhet, og § 10 første ledd gir Statistisk sentralbyrå hjemmel til å pålegge opplysningsplikt."
+    },
+    "2ee8d978aae45ff6": {
+      "id": "2ee8d978aae45ff6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Rapporteringsplikten i § 10 legger oppgaven til tilsynsmyndigheten, som etter § 12 er departementet eller den departementet delegerer til, ikke direkte til Statens jernbanetilsyn."
+    },
+    "2f39ce6d9d8f3d9f": {
+      "id": "2f39ce6d9d8f3d9f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsen gir opplysningsplikt for finansielle forhold til skattemyndighetene, og Skatteetaten er den foreslåtte ansvarlige som mottar slike opplysninger."
+    },
+    "2fad45bc2cf8601e": {
+      "id": "2fad45bc2cf8601e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§5",
+        "§47"
+      ],
+      "begrunnelse": "Skjemaet gjelder krengeprøve og beregning av lettskipsdata, som ikke er omfattet av de oppgitte bestemmelsene; §5 om plikt til innsendelse av opplysninger og §47 om melde- og rapporteringsplikt er relevante, men ikke direkte hjemmel."
+    },
+    "2fb3c89a9f8a66a0": {
+      "id": "2fb3c89a9f8a66a0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4/ledd-1",
+        "§6/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder søknad om tillatelse til havbeite, og akvakulturloven §§ 4 og 6 gir departementet hjemmel til å gi slik tillatelse, men Fiskeridirektoratet er ikke nevnt, så myndigheten er delegert."
+    },
+    "2ffa13a241988ea4": {
+      "id": "2ffa13a241988ea4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§3-7",
+        "§4-16",
+        "§7-10"
+      ],
+      "begrunnelse": "Skjemaet gjelder Solvens II-kvartalsrapportering for grupper, men utdraget inneholder ingen bestemmelse som hjemler rapporteringen, kun unntak og andre regler."
+    }
+  }
+}
