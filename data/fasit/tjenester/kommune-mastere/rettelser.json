@@ -1,0 +1,1200 @@
+{
+ "beskrivelse": "Rettelser til forarbeidet (forarbeid/kandidater.json) fra juristrunden 2026-12-24. Prosjekteieren har gjort avgjørelsene bindende. lag_kommune_mastere.py legger rettelsene over kandidatene. Fila rettes for hånd og skriptet kjøres på nytt. Kildefilene fra juristrunden ligger i forarbeid/jurist/.",
+ "format": {
+  "mastere": "Per kandidat-id: felt som overstyres (navn, hjemmel, formal, resultat, malgruppe, rolle, art) og lokal_variasjon {niva, hjemmel_lokal_forskrift}. lokal_pris {hjemmel, form} skiller pris fra nivået. Ellers merknader[], vakter [{dato, tekst}], betinget (tekst), styres_av_lokal_plan (bool) og myndighetskilde (overstyrer regelen). Med fjern {som, under, grunn} tas kandidaten ut som master: som er handling, dublett, uklarhet eller statlig. under er masteren som får klyngene og merknaden, eller null. rettet_etter_maling: rettelsen kom etter den uavhengige målingen og er ikke målt på nytt.",
+  "nye_mastere": "Fullstendige kandidater i samme form som kandidatene i forarbeidet (fra mstj-mangler.json)",
+  "tillegg_til_master": "Navnemønstre i tilskuddsklyngene som hører til en lovpålagt master, ikke til en tilleggstype",
+  "uklarheter": "Vises på nettsiden sammen med uklarhetene fra forarbeidet"
+ },
+ "mastere": {
+  "bolig-bostotte": {
+   "fjern": {
+    "som": "statlig",
+    "under": null,
+    "grunn": "Husbanken treffer vedtaket (bustøttelova § 7). Bostøtte er en statlig ordning; kommunens rolle (mottak, veiledning, kontroll) er en handling eller medvirkerrolle."
+   }
+  },
+  "gravlegging": {
+   "fjern": {
+    "som": "uklarhet",
+    "under": null,
+    "grunn": "Lokal gravplassmyndighet (normalt kirkelig fellesråd, gravplassloven § 23 første ledd), ikke kommunen. Ikke en kommunemaster."
+   }
+  },
+  "gravfeste": {
+   "fjern": {
+    "som": "uklarhet",
+    "under": null,
+    "grunn": "Lokal gravplassmyndighet (normalt kirkelig fellesråd, gravplassloven § 23 første ledd), ikke kommunen. Ikke en kommunemaster."
+   }
+  },
+  "pbl-igangsetting": {
+   "fjern": {
+    "som": "handling",
+    "under": "pbl-tillatelse",
+    "grunn": "Igangsettingstillatelse er en oppdelt søknad i byggesaken (pbl. § 21-2 femte ledd), ikke en egen sak."
+   }
+  },
+  "pbl-ferdigattest": {
+   "fjern": {
+    "som": "handling",
+    "under": "pbl-tillatelse",
+    "grunn": "Ferdigattest avslutter byggesaken (pbl. § 21-10)."
+   }
+  },
+  "alk-utvidelse": {
+   "fjern": {
+    "som": "handling",
+    "under": "alk-skjenk",
+    "grunn": "Utvidet skjenketid eller skjenkeareal er en handling i bevillingssaken."
+   }
+  },
+  "alk-endring": {
+   "fjern": {
+    "som": "handling",
+    "under": "alk-skjenk",
+    "grunn": "Endringsmelding (styrer, stedfortreder, eierskap) er en handling i bevillingssaken."
+   }
+  },
+  "alk-gebyr": {
+   "fjern": {
+    "som": "handling",
+    "under": "alk-skjenk",
+    "grunn": "Bevillingsgebyret er et vilkår i bevillingen, ikke en tjeneste."
+   }
+  },
+  "va-vannmaler": {
+   "fjern": {
+    "som": "handling",
+    "under": "va-tilknytning",
+    "grunn": "Vannmåler er en handling eller et vilkår under tilknytningen."
+   }
+  },
+  "gebyrer": {
+   "fjern": {
+    "som": "handling",
+    "under": null,
+    "grunn": "«Kommunale gebyrer» er en handlingstype (fritak eller klage på gebyr) som gjelder renovasjon, slam, feiing og vann og avløp, ikke en egen master. Skjemaene sier ikke hvilken master de gjelder."
+   }
+  },
+  "matr-oppmaling": {
+   "fjern": {
+    "som": "handling",
+    "under": null,
+    "grunn": "Oppmålingsforretning er saksbehandlingsformen i deling, arealoverføring, grensejustering og klarlegging (matrikkellova § 33 og § 35), ikke en egen ytelse. Skjemaene sier ofte ikke hvilken sak de gjelder."
+   }
+  },
+  "skole-karakterklage": {
+   "fjern": {
+    "som": "handling",
+    "under": null,
+    "grunn": "Klage er en handling. Statsforvalteren avgjør klagen; kommunen forbereder den."
+   }
+  },
+  "bhg-soskenmoderasjon": {
+   "fjern": {
+    "som": "handling",
+    "under": "bhg-redusert-betaling",
+    "grunn": "Søskenmoderasjonen gis uten eget vedtak; den er en regel under foreldrebetalingen. Masteren barnehageloven.json:t02 står fortsatt i den fila; bare et menneske kan avvise den."
+   }
+  },
+  "ho-trygghetsalarm": {
+   "fjern": {
+    "som": "dublett",
+    "under": "ho-praktisk-bistand",
+    "grunn": "Samme heimel (hol. § 3-2 første ledd nr. 6 bokstav b) og samme vedtakstype; trygghetsalarm er innhold i praktisk bistand."
+   }
+  },
+  "ho-fysio": {
+   "fjern": {
+    "som": "dublett",
+    "under": "ho-rehab",
+    "grunn": "Fysioterapi er en ytelse innen habilitering og rehabilitering (hol. § 3-2 første ledd nr. 5), uten egen rettighetsheimel."
+   }
+  },
+  "ho-ergo": {
+   "fjern": {
+    "som": "dublett",
+    "under": "ho-rehab",
+    "grunn": "Ergoterapi er en ytelse innen habilitering og rehabilitering (hol. § 3-2 første ledd nr. 5); § 3-2 andre ledd krever bare at kommunen har knyttet til seg ergoterapeut."
+   }
+  },
+  "sos-ip": {
+   "fjern": {
+    "som": "dublett",
+    "under": "ho-ip",
+    "grunn": "Individuell plan er én tverrsektoriell ordning (forskrift om individuell plan ved ytelse av velferdstjenester, 2022); ho-ip har allerede sotjl. § 28."
+   }
+  },
+  "motorferdsel": {
+   "hjemmel": "motorferdselloven § 6, § 4a; forskrift for bruk av motorkjøretøyer i utmark § 5, § 6",
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "motorferdselloven § 4a"
+   },
+   "merknader": [
+    "Motorferdselloven 2026 er ikke i kraft («Kongen bestemmer»); 1977-loven gjelder."
+   ],
+   "vakter": [
+    {
+     "dato": "2026-12-24",
+     "tekst": "Motorferdselloven 2026 (lov 19. juni 2026 nr. 53) er vedtatt, men ikke satt i kraft. Hjemmelen skifter når den trer i kraft (§ 8, §§ 26–27 og § 43)."
+    }
+   ]
+  },
+  "mhv-stoy": {
+   "navn": "Vurdering av støy fra bygge- og anleggsvirksomhet",
+   "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern § 9",
+   "formal": "Hindre at støy fra bygge- og anleggsarbeid skader helsen.",
+   "resultat": "Vurdering etter folkehelseloven, eventuelt pålegg om retting.",
+   "rolle": "tilsyn",
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "merknader": [
+    "Det finnes ingen lovfestet tillatelsesordning for anleggsstøy. Kommunene følger statlig retningslinje (T-1442), og noen bruker politivedtekt. Juristen var usikker på om dette er en egen plikt."
+   ],
+   "rettet_etter_maling": true
+  },
+  "mhv-klage": {
+   "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern",
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "rettet_etter_maling": true
+  },
+  "bv-ettervern": {
+   "hjemmel": "bvl § 3-6",
+   "resultat": "Vedtak om hjelpetiltak for ungdom over 18 år (enkeltvedtak)."
+  },
+  "bv-fosterhjem": {
+   "hjemmel": "bvl § 9-5, § 9-10; fosterhjemsforskriften § 19",
+   "merknader": [
+    "Masteren har to kommuneroller: godkjenning (omsorgskommunen, bvl. § 9-5) og tilsyn (kommunen der fosterhjemmet ligger, § 9-10). Bør deles eller modelleres med to roller."
+   ]
+  },
+  "bhg-tilskudd-private": {
+   "hjemmel": "bhl § 19 a, § 19 b, § 19 c; finansieringsforskriften § 1; forskrift om tildeling av tilskudd til private barnehager",
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_pakrevd",
+    "hjemmel_lokal_forskrift": "finansieringsforskriften § 1"
+   },
+   "vakter": [
+    {
+     "dato": "2026-12-24",
+     "tekst": "Finansieringsforskriften (forskrift 23. mars 2026 nr. 454) gjelder fra tilskuddsåret 2027; forskriften fra 2015 oppheves 31. desember 2026. Fra 2027 må hver kommune ha egen satsforskrift."
+    }
+   ]
+  },
+  "bhg-tegnsprak": {
+   "hjemmel": "bhl § 38",
+   "merknader": [
+    "Juristrunden: heimelen er bhl. § 38 (§ 39 gjelder ASK)."
+   ]
+  },
+  "skole-ppt": {
+   "hjemmel": "opplæringslova § 11-13, § 11-7, § 11-8; bhl § 33",
+   "rolle": "tjenesteyting",
+   "merknader": [
+    "PPT er en støttetjeneste som avgir sakkyndig vurdering; vedtaket fattes under individuelt tilrettelagt opplæring (oppl. § 11-7). Telles ikke som vedtakstype."
+   ]
+  },
+  "vilt-skadefelling": {
+   "hjemmel": "viltforskriften § 3-5; viltressursloven § 46 andre ledd"
+  },
+  "brann-fyrverkeri-avfyring": {
+   "navn": "Tillatelse til avfyring av fyrverkeri",
+   "resultat": "Tillatelse fra leder av brannvesenet.",
+   "hjemmel": "forskrift om fyrverkeri § 2-10 femte ledd"
+  },
+  "ho-langtid": {
+   "vakter": [
+    {
+     "dato": "2026-12-24",
+     "tekst": "Vedtatt, ikke ikraftsatt endring av hol. § 3-2 a flytter forskriftskompetansen for kriterier for langtidsopphold til Kongen. Når den trer i kraft, blir nivået nasjonalt_lik, og de lokale forskriftene faller bort."
+    }
+   ]
+  },
+  "ho-korttid": {
+   "merknader": [
+    "Mange kommuner har tatt korttidsopphold inn i forskriften etter hol. § 3-2 a, som ikke gir heimel for det. Slike funn kobles som avvik og merkes «utenfor heimel»."
+   ]
+  },
+  "matr-eiendomsinfo": {
+   "hjemmel": "matrikkellova § 30, § 32 andre ledd; kart- og planforskriften",
+   "resultat": "Innsyn i matrikkelopplysninger (gratis innsyn etter § 32 andre ledd).",
+   "merknader": [
+    "Meglerpakke og situasjonskart er kommersielle produkter, ikke lovpålagte."
+   ]
+  },
+  "skole-fritak-vurdering": {
+   "hjemmel": "opplæringsforskrifta § 9-19, § 9-20, § 9-21, § 9-23, § 9-24",
+   "malgruppe": "Elever"
+  },
+  "va-tilknytning": {
+   "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2",
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9"
+   },
+   "lokal_pris": {
+    "hjemmel": "vass- og avløpsanleggslova § 4",
+    "form": "forskrift"
+   }
+  },
+  "gjodsel": {
+   "resultat": "Godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd) og vedtak om unntak."
+  },
+  "pbl-privat-plan": {
+   "formal": "Gi forslagsstilleren oppstartsmøte og behandling av private planforslag innen lovens frister.",
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "lokal_pris": {
+    "hjemmel": "pbl § 33-1",
+    "form": "forskrift"
+   },
+   "styres_av_lokal_plan": true
+  },
+  "bhg-skyss": {
+   "resultat": "Gratis skyss, og reisefølge, tilsyn og innlosjering ved behov (bhl. § 36 andre ledd)."
+  },
+  "ho-rehab": {
+   "hjemmel": "hol § 3-1, § 3-2 første ledd nr. 5, § 3-2 andre ledd; forskrift om habilitering, rehabilitering og koordinator"
+  },
+  "ho-praktisk-bistand": {
+   "merknader": [
+    "Trygghetsalarm og annen velferdsteknologi er innhold i praktisk bistand, ikke egen master."
+   ]
+  },
+  "bhg-gratis-kjernetid": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "bhl § 20 første ledd"
+   }
+  },
+  "bhg-driftsgodkjenning": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "bhl § 20 a, § 26 andre ledd"
+   },
+   "merknader": [
+    "Juristen var usikker: om lokale forskrifter om åpningstid og bemanning inngår i vilkårene for driftsgodkjenning, er uklart."
+   ]
+  },
+  "bhg-tilsyn": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "bhl § 20 a, § 26 andre ledd"
+   },
+   "merknader": [
+    "Tilsynet kontrollerer at barnehagen følger loven «med forskrifter», også lokale. Plikt uten søknad."
+   ]
+  },
+  "bhg-disp-pedagognorm": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "bhl § 25 tredje ledd"
+   },
+   "merknader": [
+    "Juristen var usikker: bhl. § 25 tredje ledd ble ved en inkurie overskrevet av lov 19. juni 2026 nr. 59. Om kommunen har heimel til å skjerpe normen, er uavklart."
+   ],
+   "vakter": [
+    {
+     "dato": "2026-12-24",
+     "tekst": "Inkurien i bhl. § 25 tredje ledd (lov 20. juni 2025 nr. 100 og lov 19. juni 2026 nr. 59, begge i kraft 1. august 2026). Nivået må vurderes på nytt når leddet er rettet."
+    }
+   ]
+  },
+  "bhg-disp-utdanning": {
+   "merknader": [
+    "Samme inkurie i bhl. § 25 tredje ledd; det er tvilsomt om den lokale heimelen rekker utdanningskravet. Nivået står til inkurien er avklart."
+   ]
+  },
+  "skole-plass": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_pakrevd",
+    "hjemmel_lokal_forskrift": "opplæringslova § 10-7, § 14-1 andre ledd, § 15-2, § 2-6"
+   },
+   "merknader": [
+    "Kommunen skal gi forskrift om skolereglar (§ 10-7), skolerute (§ 14-1) og hovudmål (§ 15-2); forskrift om skolekrinsar (§ 2-6) er valgfri."
+   ]
+  },
+  "film-konsesjon": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "film- og videogramlova § 2 fjerde ledd"
+   }
+  },
+  "pbl-ulovlighet": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "pbl § 33-1"
+   },
+   "lokal_pris": {
+    "hjemmel": "pbl § 33-1",
+    "form": "forskrift"
+   },
+   "merknader": [
+    "Nivået er satt ved avgjørelse i juristrunden. Den lokale forskriften det vises til, er gebyrforskriften; det trekker i motsatt retning av regelen om at pris står i egen fasett (lokal_pris)."
+   ]
+  },
+  "matr-deling": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd"
+   },
+   "lokal_pris": {
+    "hjemmel": "pbl § 33-1; matrikkellova § 32",
+    "form": "forskrift eller regulativ"
+   },
+   "styres_av_lokal_plan": true
+  },
+  "matr-arealoverforing": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd"
+   },
+   "lokal_pris": {
+    "hjemmel": "matrikkellova § 32",
+    "form": "regulativ"
+   },
+   "merknader": [
+    "Målingen: begge juristagentene mener vinterfristen (matrikkelforskriften § 18 tredje ledd) er en saksbehandlingsregel, ikke vilkår eller innhold, og at nivået ikke er lokal_forskrift_mulig. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten."
+   ]
+  },
+  "matr-grensejustering": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd"
+   },
+   "lokal_pris": {
+    "hjemmel": "matrikkellova § 32",
+    "form": "regulativ"
+   }
+  },
+  "matr-klarlegging": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd"
+   },
+   "lokal_pris": {
+    "hjemmel": "matrikkellova § 32",
+    "form": "regulativ"
+   },
+   "merknader": [
+    "Målingen: begge juristagentene mener vinterfristen (matrikkelforskriften § 18 tredje ledd) er en saksbehandlingsregel, ikke vilkår eller innhold, og at nivået ikke er lokal_forskrift_mulig. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten."
+   ]
+  },
+  "veg-avkjorsel": {
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "styres_av_lokal_plan": true
+  },
+  "veg-byggegrense": {
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "styres_av_lokal_plan": true
+  },
+  "forurenset-grunn": {
+   "hjemmel": "forurensningsforskriften kap. 2; forskrift om kommunens myndighet etter forurensningsloven § 1",
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 6"
+   },
+   "merknader": [
+    "Nivået er satt ved avgjørelse i juristrunden. Forskriftsheimelen gjelder gebyr; det trekker i motsatt retning av regelen om at pris står i egen fasett (lokal_pris).",
+    "Målingen: begge juristagentene mener nivået er nasjonalt_lik, fordi § 6 bare gjelder gebyr. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten."
+   ],
+   "lokal_pris": {
+    "hjemmel": "forskrift om kommunens myndighet etter forurensningsloven § 6",
+    "form": "forskrift"
+   },
+   "rettet_etter_maling": true
+  },
+  "mhv-badeanlegg": {
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "merknader": [
+    "Badeanleggforskriften § 20 andre ledd gir heimel for dispensasjon ved enkeltvedtak, ikke for lokal forskrift."
+   ]
+  },
+  "brann-bekymring": {
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "merknader": [
+    "Juristen var usikker. Bevl. § 13 fjerde ledd (lokal forskrift om tilsyn med andre byggverk) styrer ikke behandlingen av en melding om brannfarlige forhold."
+   ]
+  },
+  "vilt-fellingstillatelse": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_pakrevd",
+    "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5"
+   },
+   "betinget": "Gjelder bare kommuner som har åpnet jakt ved lokal forskrift (viltressursloven § 42). Kommuner uten jakt har verken forskrift eller tjeneste; det er ikke et hull."
+  },
+  "vilt-vald": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_pakrevd",
+    "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5"
+   },
+   "betinget": "Gjelder bare kommuner som har åpnet jakt ved lokal forskrift (viltressursloven § 42). Kommuner uten jakt har verken forskrift eller tjeneste; det er ikke et hull."
+  },
+  "pbl-tillatelse": {
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "lokal_pris": {
+    "hjemmel": "pbl § 33-1",
+    "form": "forskrift"
+   },
+   "styres_av_lokal_plan": true,
+   "merknader": [
+    "Igangsettingstillatelse og ferdigattest er handlinger i denne saken."
+   ],
+   "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften",
+   "rettet_etter_maling": true
+  },
+  "pbl-uten-ansvarsrett": {
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "lokal_pris": {
+    "hjemmel": "pbl § 33-1",
+    "form": "forskrift"
+   },
+   "styres_av_lokal_plan": true
+  },
+  "pbl-dispensasjon": {
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "lokal_pris": {
+    "hjemmel": "pbl § 33-1",
+    "form": "forskrift"
+   },
+   "styres_av_lokal_plan": true
+  },
+  "pbl-forhandskonferanse": {
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "lokal_pris": {
+    "hjemmel": "pbl § 33-1",
+    "form": "forskrift"
+   }
+  },
+  "brann-feiing": {
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "lokal_pris": {
+    "hjemmel": "brann- og eksplosjonsvernloven § 28 andre ledd",
+    "form": "forskrift"
+   }
+  },
+  "avl-slam": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30"
+   },
+   "lokal_pris": {
+    "hjemmel": "forurensningsloven § 34",
+    "form": "forskrift"
+   }
+  },
+  "renovasjon": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "forurensningsloven § 30"
+   },
+   "lokal_pris": {
+    "hjemmel": "forurensningsloven § 34",
+    "form": "forskrift"
+   }
+  },
+  "avl-utslipp": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 7"
+   },
+   "lokal_pris": {
+    "hjemmel": "forskrift om kommunens myndighet etter forurensningsloven § 6",
+    "form": "forskrift"
+   }
+  },
+  "havn-tiltak": {
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "havne- og farvannsloven § 8, § 9"
+   },
+   "lokal_pris": {
+    "hjemmel": "havne- og farvannsloven § 33",
+    "form": "forskrift"
+   }
+  },
+  "seksjonering": {
+   "lokal_pris": {
+    "hjemmel": "eierseksjonsloven § 15",
+    "form": "regulativ"
+   },
+   "hjemmel": "eierseksjonsloven § 7, § 11, § 12, § 13, § 20",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "rettet_etter_maling": true
+  },
+  "matr-adresse": {
+   "lokal_pris": {
+    "hjemmel": "matrikkellova § 32",
+    "form": "regulativ"
+   }
+  },
+  "matr-sammenslaing": {
+   "lokal_pris": {
+    "hjemmel": "matrikkellova § 32",
+    "form": "regulativ"
+   }
+  },
+  "alk-salg": {
+   "merknader": [
+    "Salgstider fastsatt «generelt for kommunen» (alkoholloven § 3-7 andre ledd) er forskrift i materiell forstand, uansett hva vedtaket kalles."
+   ]
+  },
+  "alk-skjenk": {
+   "merknader": [
+    "Skjenketider fastsatt «generelt for kommunen» (alkoholloven § 4-4 andre ledd) er forskrift i materiell forstand. Utvidelse, endringsmelding og bevillingsgebyr er handlinger i denne saken."
+   ]
+  },
+  "lb-konsesjon": {
+   "merknader": [
+    "Forskriften om nedsatt konsesjonsgrense (konsesjonsloven § 7) er statlig, med lokalt virkeområde. Den må hentes som statlig forskrift per kommune."
+   ]
+  },
+  "gravferd-kommune": {
+   "merknader": [
+    "Ren kommunemaster: kommunen har selv ansvaret (gravplassloven § 9 femte ledd), i motsetning til gravlegging og feste."
+   ]
+  },
+  "ho-hjelpemidler": {
+   "hjemmel": "hol § 3-1, § 3-2 første ledd nr. 5; forskrift om habilitering, rehabilitering og koordinator § 9",
+   "rettet_etter_maling": true
+  },
+  "ho-tuberkulose": {
+   "hjemmel": "tuberkuloseforskriften § 3-1, § 3-2, § 4-1, § 4-9",
+   "merknader": [
+    "Lovgrunnlaget i smittevernloven er ikke angitt med paragraf."
+   ],
+   "rettet_etter_maling": true
+  },
+  "int-intro": {
+   "hjemmel": "integreringsloven § 8, § 12, § 13, § 19",
+   "rettet_etter_maling": true
+  },
+  "lb-drenering": {
+   "hjemmel": "forskrift om tilskudd til drenering av jordbruksjord § 3, § 4, § 12",
+   "rettet_etter_maling": true
+  },
+  "lb-smil": {
+   "hjemmel": "forskrift om spesielle miljøtiltak i jordbruket § 1, § 4, § 5, § 8",
+   "rettet_etter_maling": true
+  },
+  "lb-vernskog": {
+   "hjemmel": "skogbrukslova § 12",
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "malgruppe": "Eiere av vernskog",
+   "merknader": [
+    "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset."
+   ],
+   "rettet_etter_maling": true
+  },
+  "skole-voksne": {
+   "hjemmel": "opplæringslova § 18-2, § 28-1",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "malgruppe": "Voksne som trenger førebuande opplæring i fag eller grunnleggjande ferdigheiter",
+   "rettet_etter_maling": true
+  },
+  "sos-kvp": {
+   "hjemmel": "sotjl § 29, § 30, § 31, § 35; forskrift om kvalifiseringsprogram",
+   "rettet_etter_maling": true
+  },
+  "lb-driveplikt": {
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "rettet_etter_maling": true
+  },
+  "lb-omdisponering": {
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "styres_av_lokal_plan": true,
+   "rettet_etter_maling": true
+  },
+  "alk-ambulerende": {
+   "malgruppe": "Arrangører av sluttede selskap",
+   "resultat": "Godkjenning av skjenking etter kommunens ambulerende bevilling for en enkelt anledning.",
+   "rettet_etter_maling": true
+  },
+  "mhv-kjoletarn": {
+   "malgruppe": "Virksomheter med kjøletårn og luftskrubbere",
+   "resultat": "Mottatt melding, eventuelt krav om ny vurdering.",
+   "rettet_etter_maling": true
+  }
+ },
+ "nye_mastere": [
+  {
+   "id": "mst:kommune:skole-punktskrift",
+   "navn": "Opplæring i punktskrift",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi blinde og sterkt svaksynte elever nødvendig opplæring i punktskrift.",
+   "resultat": "Enkeltvedtak om opplæring i punktskrift.",
+   "hjemmel": "opplæringslova § 3-5, § 28-1",
+   "malgruppe": "Elever",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:skole-innforing",
+   "navn": "Innføringsopplæring i særskilt gruppe eller skole",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Gi nyankomne elever et tilpasset opplæringstilbud i en overgangsperiode.",
+   "resultat": "Vedtak om innføringsopplæring (med samtykke).",
+   "hjemmel": "opplæringslova § 3-7",
+   "malgruppe": "Elever",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   },
+   "merknad": "Kan alternativt bli en handling under særskilt språkopplæring (juristen: middels sikkerhet)."
+  },
+  {
+   "id": "mst:kommune:skole-reisefolge",
+   "navn": "Reisefølge, tilsyn og losji for grunnskoleelever",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre at elever som trenger det, får reisefølge, tilsyn i ventetid eller losji.",
+   "resultat": "Vedtak om reisefølge, tilsyn eller losji.",
+   "hjemmel": "opplæringslova § 4-2, § 4-3, § 28-7 andre ledd",
+   "malgruppe": "Elever",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:skole-assistanse",
+   "navn": "Personlig assistanse i opplæringen",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi elever den personlige assistansen de trenger for å delta i opplæringen.",
+   "resultat": "Enkeltvedtak om personlig assistanse.",
+   "hjemmel": "opplæringslova § 11-4",
+   "malgruppe": "Elever",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:skole-fysisk-tilrettelegging",
+   "navn": "Fysisk tilrettelegging, tekniske hjelpemidler og mobilitetsopplæring",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi elever med funksjonsnedsettelse fysisk tilrettelegging og hjelpemidler, og blinde elever mobilitetsopplæring.",
+   "resultat": "Enkeltvedtak om tilrettelegging, hjelpemidler eller mobilitetsopplæring.",
+   "hjemmel": "opplæringslova § 11-5",
+   "malgruppe": "Elever",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:skole-ask",
+   "navn": "Alternativ og supplerende kommunikasjon (ASK) i skolen",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi elever som trenger det, ASK og opplæring i å bruke den.",
+   "resultat": "Enkeltvedtak om ASK.",
+   "hjemmel": "opplæringslova § 11-12",
+   "malgruppe": "Elever",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:bhg-ask",
+   "navn": "Alternativ og supplerende kommunikasjon (ASK) i barnehagen",
+   "omrade": "Barnehage",
+   "art": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Gi barn som trenger det, ASK og opplæring i å bruke den.",
+   "resultat": "Enkeltvedtak om ASK.",
+   "hjemmel": "bhl § 39",
+   "malgruppe": "Barn i barnehagealder",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:skole-bortvising",
+   "navn": "Bortvising fra undervisningen",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Gi skolen et virkemiddel ved alvorlige brudd på skolereglene, innenfor rammene i forskriften om skolereglar.",
+   "resultat": "Vedtak om bortvising.",
+   "hjemmel": "opplæringslova § 13-1, § 10-7",
+   "malgruppe": "Elever",
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_pakrevd",
+    "hjemmel_lokal_forskrift": "opplæringslova § 10-7",
+    "lokalt_skjonn": null
+   },
+   "merknad": "Bortvising er bare mulig hvis kommunen har fastsatt det i forskriften om skolereglar (oppl. § 13-1 første ledd)."
+  },
+  {
+   "id": "mst:kommune:skole-skolebytte",
+   "navn": "Pålagt skolebytte",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Skjerme medelever når en elev alvorlig eller gjentatt krenker andre.",
+   "resultat": "Vedtak om skolebytte.",
+   "hjemmel": "opplæringslova § 13-2",
+   "malgruppe": "Elever",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   },
+   "merknad": "Kan alternativt bli en handling under skoleplass (juristen: middels sikkerhet)."
+  },
+  {
+   "id": "mst:kommune:skole-fritak-opplaering",
+   "navn": "Fritak fra opplæring i fremmedspråk, sidemål og lignende",
+   "omrade": "Grunnskole",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Frita elever som får opplæring i samisk, kvensk eller finsk, tegnspråk eller særskilt språkopplæring, fra deler av den ordinære opplæringen.",
+   "resultat": "Fritak som følger direkte av forskriften («er fritatt»); kommunen treffer ikke vedtak.",
+   "hjemmel": "opplæringsforskrifta § 1-10, § 1-11",
+   "malgruppe": "Elever med samisk, kvensk eller finsk, tegnspråk eller særskilt språkopplæring",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   },
+   "merknad": "Juristen: lav sikkerhet. Kan slås sammen med fritak fra vurdering under et felles «Fritak i grunnskolen». Målingen: fritaket inntrer uten vedtak, så kandidaten består ikke prøven om egen avgjørelse. Står som master etter avgjørelsen om å legge til de 20.",
+   "rettet_etter_maling": true
+  },
+  {
+   "id": "mst:kommune:ho-tvang-utviklingshemming",
+   "navn": "Tvang og makt overfor personer med utviklingshemming",
+   "omrade": "Helse og omsorg",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Hindre vesentlig skade og begrense bruk av tvang og makt.",
+   "resultat": "Vedtak om bruk av tvang og makt, som statsforvalteren overprøver.",
+   "hjemmel": "hol § 9-5, § 9-7",
+   "malgruppe": "Personer med utviklingshemming",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:ho-helsehjelp-uten-samtykke",
+   "navn": "Helsehjelp til pasient uten samtykkekompetanse som motsetter seg",
+   "omrade": "Helse og omsorg",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Gi nødvendig helsehjelp for å hindre vesentlig helseskade når pasienten mangler samtykkekompetanse og motsetter seg.",
+   "resultat": "Vedtak om helsehjelp etter pbrl. kap. 4 A.",
+   "hjemmel": "pbrl § 4A-5",
+   "malgruppe": "Pasienter",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:ho-utlendingsinternat",
+   "navn": "Helse- og omsorgstjenester til internerte på utlendingsinternat",
+   "omrade": "Helse og omsorg",
+   "art": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Sikre internerte nødvendige helse- og omsorgstjenester.",
+   "resultat": "Helse- og omsorgstjenester på internatet.",
+   "hjemmel": "hol § 3-9 a",
+   "malgruppe": "Internerte",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   },
+   "merknad": "Gjelder ikke alle kommuner: bare vertskommunen for utlendingsinternatet."
+  },
+  {
+   "id": "mst:kommune:bv-akutt",
+   "navn": "Akuttvedtak i barnevernet",
+   "omrade": "Barnevern",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Beskytte barn i akutte situasjoner.",
+   "resultat": "Akuttvedtak.",
+   "hjemmel": "bvl § 4-1, § 4-2, § 4-3, § 4-4, § 4-5, § 4-6",
+   "malgruppe": "Barn",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:va-privat-anlegg",
+   "navn": "Løyve til private vass- og avløpsanlegg",
+   "omrade": "Vann og avløp",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Sikre at private vann- og avløpsanlegg er forsvarlige.",
+   "resultat": "Løyve, eventuelt med særlige vilkår.",
+   "hjemmel": "vass- og avløpsanleggslova § 3",
+   "malgruppe": "Eiere",
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Kommunen kan stille særlige vilkår (§ 3 tredje ledd)."
+   }
+  },
+  {
+   "id": "mst:kommune:vilt-ettersok",
+   "navn": "Ettersøk og avliving av sykt eller skadd vilt",
+   "omrade": "Vilt",
+   "art": "plikt",
+   "rolle": "tjenesteyting",
+   "formal": "Hindre unødig lidelse hos påkjørt eller skadd vilt.",
+   "resultat": "Ettersøk og eventuell avliving.",
+   "hjemmel": "viltressursloven § 55",
+   "malgruppe": "Alle innbyggere",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:vilt-fond",
+   "navn": "Kommunalt viltfond og fellingsavgift",
+   "omrade": "Vilt",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Finansiere viltforvaltning med fellingsavgiftene.",
+   "resultat": "Tilskudd fra viltfondet og fastsatt fellingsavgift.",
+   "hjemmel": "viltressursloven § 9 fjerde ledd",
+   "malgruppe": "Jaktrettshavere",
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "viltressursloven § 9 fjerde ledd",
+    "lokalt_skjonn": null
+   },
+   "betinget": "Gjelder bare kommuner der det er adgang til jakt på elg, hjort eller rådyr (viltressursloven § 9 fjerde ledd). Kommuner uten jakt er ikke et hull.",
+   "merknad": "Flyttet fra tilleggstjenestene: viltfondet er lovpålagt der det er jakt."
+  },
+  {
+   "id": "mst:kommune:gravferd-uenighet",
+   "navn": "Avgjørelse ved uenighet om gravferd",
+   "omrade": "Gravferd",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Avgjøre hvem som skal sørge for gravferden når de pårørende er uenige.",
+   "resultat": "Avgjørelse om hvem som sørger for gravferden.",
+   "hjemmel": "gravplassloven § 9 tredje ledd, § 9 fjerde ledd",
+   "malgruppe": "Pårørende",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   },
+   "merknad": "Avgjørelsen er lagt til kommunen, ikke til gravplassmyndigheten."
+  },
+  {
+   "id": "mst:kommune:pbl-refusjon",
+   "navn": "Fastsetting av refusjon for opparbeidet infrastruktur",
+   "omrade": "Plan og bygg",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Fordele kostnadene ved opparbeidet infrastruktur mellom grunneierne.",
+   "resultat": "Vedtak om refusjon.",
+   "hjemmel": "pbl § 18-8, § 18-9",
+   "malgruppe": "Grunneiere",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   }
+  },
+  {
+   "id": "mst:kommune:lb-rmp",
+   "navn": "Regionale miljøtilskudd i jordbruket (RMP)",
+   "omrade": "Landbruk",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "formal": "Redusere miljøbelastningen fra jordbruket.",
+   "resultat": "Vedtak om regionalt miljøtilskudd.",
+   "hjemmel": "regionale forskrifter om miljøtilskudd fastsatt av statsforvalteren (utenfor korpus)",
+   "malgruppe": "Gårdbrukere",
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null
+   },
+   "merknad": "Juristen: lav sikkerhet. Forskriftene er ikke i korpuset. Vilkårene varierer per fylke, ikke per kommune; modellen har ikke et nivå for regional variasjon."
+  }
+ ],
+ "tillegg_til_master": [
+  {
+   "navn": "viltfond",
+   "master": "vilt-fond"
+  }
+ ],
+ "delte_klynger": {
+  "k:landbruk-tilskudd": {
+   "modus": "forste",
+   "utelat": "arbeidsmiljø|medarbeid|elevers|barns",
+   "utelat_grunn": "Ikke et landbruksskjema.",
+   "regler": [
+    {
+     "navn": "smil|spesielle miljøtiltak",
+     "mastere": [
+      "lb-smil"
+     ]
+    },
+    {
+     "navn": "drenering",
+     "mastere": [
+      "lb-drenering"
+     ]
+    },
+    {
+     "navn": "sykdom|sjukdom|sykdomsavløsning",
+     "mastere": [
+      "lb-avlosning"
+     ]
+    },
+    {
+     "navn": "produksjonstilsk|produksjonstilskot",
+     "mastere": [
+      "lb-produksjonstilskudd"
+     ]
+    },
+    {
+     "navn": "skog|nmsk",
+     "mastere": [
+      "lb-nmsk"
+     ]
+    },
+    {
+     "navn": "regionalt miljø|\\brmp\\b",
+     "mastere": [
+      "lb-rmp"
+     ]
+    },
+    {
+     "navn": "tidligpensjon|produksjonssvikt",
+     "mastere": [],
+     "grunn": "Statlig ordning (Landbruksdirektoratet), ikke en kommunal master i lista."
+    },
+    {
+     "navn": ".",
+     "mastere": [],
+     "grunn": "Kommunalt landbruksfond eller annet lokalt tilskudd; ikke en lovpålagt master."
+    }
+   ]
+  },
+  "k:oppmalingsforretning": {
+   "modus": "forste",
+   "utelat": null,
+   "regler": [
+    {
+     "navn": "deling|fradeling|oppretting",
+     "mastere": [
+      "matr-deling"
+     ]
+    },
+    {
+     "navn": "arealoverf",
+     "mastere": [
+      "matr-arealoverforing"
+     ]
+    },
+    {
+     "navn": "grensejust",
+     "mastere": [
+      "matr-grensejustering"
+     ]
+    },
+    {
+     "navn": "klarlegg|påvis|grensepåvis",
+     "mastere": [
+      "matr-klarlegging"
+     ]
+    },
+    {
+     "navn": ".",
+     "mastere": [],
+     "grunn": "Oppmålingsforretning er en handling; skjemanavnet sier ikke hvilken matrikkelsak den gjelder."
+    }
+   ]
+  }
+ },
+ "uklarheter": [
+  {
+   "tema": "Gravplassmyndighet",
+   "tekst": "Gravlegging og gravfeste hører til lokal gravplassmyndighet, normalt kirkelig fellesråd (gravplassloven § 23 første ledd), og er ikke kommunemastere. Statsforvalteren kan legge ansvaret til kommunen (§ 23 andre ledd). Kommunen fastsetter avgiftene (§ 21 andre ledd) og finansierer (§ 3). Skjemaene for grav er ikke koblet. Det er ikke laget noen ny aktørgruppe.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Statlige ordninger",
+   "tekst": "Prøven er hvem som treffer vedtaket. Bostøtte er tatt ut (Husbanken treffer vedtaket). Startlån og boligtilskudd er kompetanse. Landbrukstilskudd der kommunen treffer vedtaket, er kommunemastere. Masterne har feltet myndighetskilde: lov_direkte, forskrift_tillagt eller delegert_statlig (jordlova, konsesjonsloven og skogbrukslova, delegert ved forskrift 8. desember 2003 nr. 1479).",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Vertskommune og IKS",
+   "tekst": "Instansen eies alltid av den ansvarlige kommunen. Utføreren (vertskommunen eller IKS-et) registreres som avvik med typen utført av vertskommune. Et IKS kan ikke treffe enkeltvedtak uten særlig heimel; klageinstansen kan variere med samarbeidsformen og hører til instansen, ikke masteren. Klageinstans er ikke modellert ennå.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Gebyr og pris",
+   "tekst": "Pris står i en egen fasett (lokal_pris, med heimel og form), slik at gebyr- og egenbetalingsregulativer ikke trekker variasjonsnivået opp. Et generelt gebyrregulativ er normalt forskrift i materiell forstand (forvaltningsloven § 2 første ledd bokstav c), uansett navn. To mastere (ulovlighetsoppfølging og forurenset grunn) har fått lokal forskrift mulig ved avgjørelse, selv om heimelen gjelder gebyr.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Kornethet",
+   "tekst": "En master må ha egen heimel for avgjørelsen, eget formål og resultat, og kunne oppstå selvstendig. Igangsettingstillatelse, ferdigattest, skjenkeutvidelse, endringsmelding, bevillingsgebyr, vannmåler, oppmålingsforretning, karakterklage, søskenmoderasjon og samlemasteren for gebyrer er handlinger. Plikter uten søknad (tilsyn med barnehager, aktivitetsplikten) står foreløpig som mastere.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Søskenmoderasjon",
+   "tekst": "Søskenmoderasjon er ikke en kommunemaster lenger, men masteren barnehageloven.json:t02 står fortsatt i den fila. Bare et menneske kan avvise den.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "PPT",
+   "tekst": "PPT er en støttetjeneste som avgir sakkyndig vurdering; vedtaket fattes under individuelt tilrettelagt opplæring. Den står som master med rollen tjenesteyting, men telles ikke som vedtakstype. Dublettgruppen PPT og ITO er ikke slått sammen, fordi juristen mente to mastere kan forsvares.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Påslipp",
+   "tekst": "Påslipp er regulert både i forurensningsforskriften § 15A-4 og i vass- og avløpsanleggslova § 8 tredje ledd. Det er ikke avklart om påslippstillatelsen hører til oljeholdig avløpsvann eller til tilknytning. Masterne er ikke slått sammen.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Samlesøknader",
+   "tekst": "En samlesøknad (for eksempel «Søknad om helse- og omsorgstjenester») er rettslig én søknad som kan gi flere vedtak. Skjemaet kobles derfor som handling til flere mastere.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Lokale planer",
+   "tekst": "Kommuneplanens arealdel og reguleringsplaner er ikke forskrifter, men er rettslig bindende og varierer per kommune. Masterne der planene styrer utfallet, har flagget «styres av lokal plan».",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Generelle heimler",
+   "tekst": "Politivedtekt (politiloven § 14) og hundeloven kan gi lokale regler for tjenester uten egen forskriftsheimel, for eksempel anleggsstøy og torghandel. «Lik i hele landet» betyr derfor «ingen særlovsheimel for lokal forskrift», ikke «ingen lokal regel».",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Forskrifter uten heimel",
+   "tekst": "Kommuner gir forskrifter uten heimel, for eksempel om korttidsopphold i forskriften om langtidsopphold. Slike funn kobles til masteren og merkes «utenfor heimel», ikke kastes.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Konsesjonsgrense",
+   "tekst": "Forskriften om nedsatt konsesjonsgrense er statlig, med lokalt virkeområde, og må hentes som statlig forskrift per kommune.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Regional variasjon",
+   "tekst": "Regionale miljøtilskudd (RMP) varierer per fylke, ikke per kommune. Modellen har ikke et nivå for regional variasjon, og forskriftene er ikke i korpuset.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Ikke alle kommuner",
+   "tekst": "Noen mastere gjelder bare deler av gruppen: kvensk, innsatte, utlendingsinternat, tiltak i sjø, parkering, eiendomsskatt, oljetank, og vilt (bare kommuner som har åpnet jakt ved forskrift). Det står som merknad, ikke som struktur (docs/17 §11). En kommune uten jakt er ikke et hull.",
+   "kilde": "forarbeidet og juristrunden"
+  },
+  {
+   "tema": "Ikrafttredelsesvakter",
+   "tekst": "Tre mastere har en vakt for vedtatte endringer som ikke er satt i kraft: langtidsopphold (hol. § 3-2 a), dispensasjon fra pedagognormen (inkurien i bhl. § 25 tredje ledd) og tilskudd til private barnehager (finansieringsforskriften fra 2027). Motorferdsel har en vakt for 2026-loven.",
+   "kilde": "juristrunden"
+  },
+  {
+   "tema": "Hjemler som ikke finnes som node",
+   "tekst": "Fyrverkeriforskriftens § 2-10 og § 9-2 finnes ikke som node i korpuset (forskrift om pyrotekniske artikler har en annen nummerering). Forurensningsforskriften har ingen noder. Slike hjemler står som hull på masteren.",
+   "kilde": "importen"
+  },
+  {
+   "tema": "Strukturkantene",
+   "tekst": "Strukturkantene med kommunen som ansvarlig dekker nesten bare barnehagen. Kandidatene er derfor bygd fra teksttaggene, skjemaklyngene, de ytre listene og kontroll av paragrafene i korpuset.",
+   "kilde": "forarbeidet"
+  },
+  {
+   "tema": "Uenighet mellom juristrunden og målingen",
+   "tekst": "Den uavhengige målingen mener at vinterfristen i matrikkelforskriften § 18 tredje ledd er en saksbehandlingsregel og ikke gir lokal_forskrift_mulig for arealoverføring og klarlegging, og at forurenset grunn er nasjonalt lik fordi den lokale heimelen bare gjelder gebyr. Nivåene står etter avgjørelsen i juristrunden til prosjekteieren har tatt stilling.",
+   "kilde": "målingen"
+  },
+  {
+   "tema": "Dispensasjon i barnehagen",
+   "tekst": "Begge juristagentene i skjemamålingen mente at det ikke er adgang til å dispensere fra grunnbemanningen (bhl. § 26), og at masteren for dispensasjon fra grunnbemanningen derfor bør vurderes. Masteren er gjenbrukt fra barnehageloven.json og er ikke endret her.",
+   "kilde": "målingen"
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "beskrivelse": "Uavhengig måling 2026-12-24 etter juristrundens rettelser. To juristagenter per utvalg, uten tilgang til juristrundens filer. Riktig = begge sier riktig; usikker teller som feil.",
+ "terskel": 0.9,
+ "nedre_grense": 0.8,
+ "mastere": {
+  "fro": 20261225,
+  "populasjon": 166,
+  "dimensjoner": {
+   "b_hjemmel": {
+    "begge": {
+     "riktige": 42,
+     "n": 60,
+     "presisjon": 0.7,
+     "wilson95": [
+      0.575,
+      0.801
+     ],
+     "over_terskel": false
+    },
+    "a1": {
+     "riktige": 44,
+     "n": 60,
+     "presisjon": 0.733,
+     "wilson95": [
+      0.61,
+      0.829
+     ],
+     "over_terskel": false
+    },
+    "a2": {
+     "riktige": 45,
+     "n": 60,
+     "presisjon": 0.75,
+     "wilson95": [
+      0.628,
+      0.842
+     ],
+     "over_terskel": false
+    },
+    "enige_feil": [
+     "forurenset-grunn",
+     "ho-hjelpemidler",
+     "ho-tuberkulose",
+     "int-intro",
+     "lb-drenering",
+     "lb-smil",
+     "lb-vernskog",
+     "mhv-klage",
+     "mhv-stoy",
+     "pbl-tillatelse",
+     "seksjonering",
+     "skole-voksne",
+     "sos-kvp"
+    ],
+    "uenige": [
+     "bhg-spesped",
+     "ho-hjemmesykepleie",
+     "ho-psykisk-rus",
+     "ho-stottekontakt",
+     "vilt-fellingstillatelse"
+    ]
+   },
+   "c_niva": {
+    "begge": {
+     "riktige": 49,
+     "n": 60,
+     "presisjon": 0.817,
+     "wilson95": [
+      0.701,
+      0.894
+     ],
+     "over_terskel": false
+    },
+    "a1": {
+     "riktige": 51,
+     "n": 60,
+     "presisjon": 0.85,
+     "wilson95": [
+      0.739,
+      0.919
+     ],
+     "over_terskel": false
+    },
+    "a2": {
+     "riktige": 49,
+     "n": 60,
+     "presisjon": 0.817,
+     "wilson95": [
+      0.701,
+      0.894
+     ],
+     "over_terskel": false
+    },
+    "enige_feil": [
+     "forurenset-grunn",
+     "lb-driveplikt",
+     "lb-omdisponering",
+     "lb-vernskog",
+     "matr-arealoverforing",
+     "matr-klarlegging",
+     "mhv-klage",
+     "seksjonering",
+     "skole-voksne"
+    ],
+    "uenige": [
+     "ho-bpa",
+     "pbl-refusjon"
+    ]
+   },
+   "d_formal_resultat": {
+    "begge": {
+     "riktige": 54,
+     "n": 60,
+     "presisjon": 0.9,
+     "wilson95": [
+      0.799,
+      0.953
+     ],
+     "over_terskel": false
+    },
+    "a1": {
+     "riktige": 54,
+     "n": 60,
+     "presisjon": 0.9,
+     "wilson95": [
+      0.799,
+      0.953
+     ],
+     "over_terskel": false
+    },
+    "a2": {
+     "riktige": 56,
+     "n": 60,
+     "presisjon": 0.933,
+     "wilson95": [
+      0.841,
+      0.974
+     ],
+     "over_terskel": true
+    },
+    "enige_feil": [
+     "alk-ambulerende",
+     "mhv-kjoletarn",
+     "skole-fritak-opplaering",
+     "skole-voksne"
+    ],
+    "uenige": [
+     "lb-vernskog",
+     "va-privat-anlegg"
+    ]
+   }
+  },
+  "begge_riktig": {
+   "b_hjemmel": [
+    "alk-ambulerende",
+    "alk-salg",
+    "bhg-driftsgodkjenning",
+    "bhg-etablering",
+    "bhg-miljo",
+    "bhg-plass",
+    "bhg-skyss",
+    "bhg-tegnsprak",
+    "bhg-tilrettelegging",
+    "bhg-tilskudd-private",
+    "brann-feiing",
+    "bv-ettervern",
+    "ho-avlastning",
+    "ho-barnekoordinator",
+    "ho-bpa",
+    "ho-fastlege",
+    "ho-helsestasjon",
+    "ho-rehab",
+    "ho-svangerskap",
+    "ho-vaksine",
+    "krisesenter",
+    "lb-driveplikt",
+    "lb-omdisponering",
+    "matr-arealoverforing",
+    "matr-klarlegging",
+    "matr-sammenslaing",
+    "mhv-kjoletarn",
+    "mhv-meldeplikt",
+    "mhv-skole-bhg",
+    "pbl-dispensasjon",
+    "pbl-refusjon",
+    "renovasjon",
+    "serv-etablererprove",
+    "skole-eksamen-tilrettelegging",
+    "skole-forsikring",
+    "skole-fritak-livssyn",
+    "skole-fritak-opplaering",
+    "skole-ito",
+    "sos-radgivning",
+    "va-privat-anlegg",
+    "va-tilknytning",
+    "vigsel"
+   ],
+   "c_niva": [
+    "alk-ambulerende",
+    "alk-salg",
+    "bhg-driftsgodkjenning",
+    "bhg-etablering",
+    "bhg-miljo",
+    "bhg-plass",
+    "bhg-skyss",
+    "bhg-spesped",
+    "bhg-tegnsprak",
+    "bhg-tilrettelegging",
+    "bhg-tilskudd-private",
+    "brann-feiing",
+    "bv-ettervern",
+    "ho-avlastning",
+    "ho-barnekoordinator",
+    "ho-fastlege",
+    "ho-helsestasjon",
+    "ho-hjelpemidler",
+    "ho-hjemmesykepleie",
+    "ho-psykisk-rus",
+    "ho-rehab",
+    "ho-stottekontakt",
+    "ho-svangerskap",
+    "ho-tuberkulose",
+    "ho-vaksine",
+    "int-intro",
+    "krisesenter",
+    "lb-drenering",
+    "lb-smil",
+    "matr-sammenslaing",
+    "mhv-kjoletarn",
+    "mhv-meldeplikt",
+    "mhv-skole-bhg",
+    "mhv-stoy",
+    "pbl-dispensasjon",
+    "pbl-tillatelse",
+    "renovasjon",
+    "serv-etablererprove",
+    "skole-eksamen-tilrettelegging",
+    "skole-forsikring",
+    "skole-fritak-livssyn",
+    "skole-fritak-opplaering",
+    "skole-ito",
+    "sos-kvp",
+    "sos-radgivning",
+    "va-privat-anlegg",
+    "va-tilknytning",
+    "vigsel",
+    "vilt-fellingstillatelse"
+   ],
+   "d_formal_resultat": [
+    "alk-salg",
+    "bhg-driftsgodkjenning",
+    "bhg-etablering",
+    "bhg-miljo",
+    "bhg-plass",
+    "bhg-skyss",
+    "bhg-spesped",
+    "bhg-tegnsprak",
+    "bhg-tilrettelegging",
+    "bhg-tilskudd-private",
+    "brann-feiing",
+    "bv-ettervern",
+    "forurenset-grunn",
+    "ho-avlastning",
+    "ho-barnekoordinator",
+    "ho-bpa",
+    "ho-fastlege",
+    "ho-helsestasjon",
+    "ho-hjelpemidler",
+    "ho-hjemmesykepleie",
+    "ho-psykisk-rus",
+    "ho-rehab",
+    "ho-stottekontakt",
+    "ho-svangerskap",
+    "ho-tuberkulose",
+    "ho-vaksine",
+    "int-intro",
+    "krisesenter",
+    "lb-drenering",
+    "lb-driveplikt",
+    "lb-omdisponering",
+    "lb-smil",
+    "matr-arealoverforing",
+    "matr-klarlegging",
+    "matr-sammenslaing",
+    "mhv-klage",
+    "mhv-meldeplikt",
+    "mhv-skole-bhg",
+    "mhv-stoy",
+    "pbl-dispensasjon",
+    "pbl-refusjon",
+    "pbl-tillatelse",
+    "renovasjon",
+    "seksjonering",
+    "serv-etablererprove",
+    "skole-eksamen-tilrettelegging",
+    "skole-forsikring",
+    "skole-fritak-livssyn",
+    "skole-ito",
+    "sos-kvp",
+    "sos-radgivning",
+    "va-tilknytning",
+    "vigsel",
+    "vilt-fellingstillatelse"
+   ]
+  }
+ },
+ "skjema": {
+  "fro": 20261226,
+  "populasjon": 11092,
+  "begge": {
+   "riktige": 51,
+   "n": 60,
+   "presisjon": 0.85,
+   "wilson95": [
+    0.739,
+    0.919
+   ],
+   "over_terskel": false
+  },
+  "b1": {
+   "riktige": 52,
+   "n": 60,
+   "presisjon": 0.867,
+   "wilson95": [
+    0.758,
+    0.931
+   ],
+   "over_terskel": false
+  },
+  "b2": {
+   "riktige": 52,
+   "n": 60,
+   "presisjon": 0.867,
+   "wilson95": [
+    0.758,
+    0.931
+   ],
+   "over_terskel": false
+  },
+  "enige_feil": [
+   "0438f5c6-a357-4e3d-a698-08e73d88cacc",
+   "2889c7cf-2cf5-4b2b-92b7-952ed022a4a3",
+   "30fa495f-9d8a-46b1-b99a-de19ff48c508",
+   "531b8f5a-788f-4378-9c69-0860cf6f5898",
+   "99ce784e-48fe-4213-99ce-30b78a7ceb09",
+   "c7f1755f-3f36-43bd-8103-3c363b42f70d",
+   "d02b3039-ec21-4548-98c0-4f0209c0b5e8"
+  ],
+  "uenige": [
+   "5b2ce86a-956d-4c85-be38-eea857fe4fcf",
+   "c9eade16-34d7-4209-841e-2936241e7fe6"
+  ]
+ }
+}

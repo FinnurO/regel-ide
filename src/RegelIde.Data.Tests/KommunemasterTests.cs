@@ -1,0 +1,184 @@
+using System.Text.Json;
+using Microsoft.EntityFrameworkCore;
+
+namespace RegelIde.Data.Tests;
+
+/// <summary>
+/// [Ny, kommunale mastertjenester 2026-12-24, docs/41] Importen av kommune-mastere.json:
+/// <list type="bullet">
+/// <item>Gir C#-tildelingen samme mål og regel som tildeling.py for eksemplene i tildeling-eksempler.json?</item>
+/// <item>Leses den ekte fasitfila, og finnes alle masterne de delte klyngene peker på?</item>
+/// <item>Er mastere, instanser og avvik idempotente (andre kjøring gir 0 nye og 0 endrede), og skriver tørrkjøringen ingenting?</item>
+/// <item>Blir koblingen et forslag når presisjonen er under terskelen, og en instans med kobling over terskelen?</item>
+/// </list>
+/// </summary>
+[Collection(DataTestCollection.Navn)]
+public class KommunemasterTests(EmbeddedPostgresFixture fixture)
+{
+    private static string FinnMappe()
+    {
+        var d = new DirectoryInfo(AppContext.BaseDirectory);
+        while (d is not null)
+        {
+            var kandidat = Path.Combine(d.FullName, "data", "fasit", "tjenester");
+            if (File.Exists(Path.Combine(kandidat, KommunemasterTjeneste.Fasitfil))) return kandidat;
+            d = d.Parent;
+        }
+        throw new FileNotFoundException("Fant ikke data/fasit/tjenester/kommune-mastere.json.");
+    }
+
+    [Fact]
+    public void Tildelingen_er_lik_i_csharp_og_python()
+    {
+        var mappe = FinnMappe();
+        var fasit = KommunemasterTjeneste.Les(Path.Combine(mappe, KommunemasterTjeneste.Fasitfil));
+        using var dok = JsonDocument.Parse(File.ReadAllText(Path.Combine(mappe, "kommune-mastere", "tildeling-eksempler.json")));
+        var n = 0;
+        foreach (var e in dok.RootElement.GetProperty("eksempler").EnumerateArray())
+        {
+            var t = KommunemasterTjeneste.Tildel(fasit, e.GetProperty("handling_id").GetGuid(), e.GetProperty("navn").GetString()!,
+                e.GetProperty("klynge").GetString()!);
+            var mal = e.GetProperty("mal").EnumerateArray().Select(x => x.GetString()!).ToList();
+            var regel = e.GetProperty("regel").ValueKind == JsonValueKind.Null ? null : e.GetProperty("regel").GetString();
+            Assert.True(mal.SequenceEqual(t.Mal) && regel == t.Regel,
+                $"{e.GetProperty("navn").GetString()} ({e.GetProperty("klynge").GetString()}): python {string.Join(",", mal)} / {regel}, C# {string.Join(",", t.Mal)} / {t.Regel}");
+            n++;
+        }
+        Assert.True(n > 500, $"bare {n} eksempler");
+    }
+
+    [Fact]
+    public void Den_ekte_fasitfila_leses_og_de_delte_klyngene_peker_paa_mastere_som_finnes()
+    {
+        var fasit = KommunemasterTjeneste.Les(Path.Combine(FinnMappe(), KommunemasterTjeneste.Fasitfil));
+        var ider = fasit.Mastere.Select(m => m.Id).Concat(fasit.Tilleggstyper.Select(t => t.Id)).ToHashSet();
+        Assert.All(fasit.Skjemaregler.DelteKlynger.Values.SelectMany(d => d.Regler).SelectMany(r => r.Mastere), m => Assert.Contains(m, ider));
+        Assert.All(fasit.Mastere, m => Assert.Contains(m.LokalVariasjon.Niva, KommunemasterTjeneste.Nivaer));
+        Assert.All(fasit.Mastere, m => Assert.Contains(m.Myndighetskilde, new[] { "lov_direkte", "forskrift_tillagt", "delegert_statlig" }));
+        Assert.True(fasit.Mastere.Count(m => m.Lovpalagt) > 100);
+    }
+
+    private static KommunemasterFil Liten(string sfx) => new(
+        new Dictionary<string, string>(),
+        [
+            new KommunemasterRad($"m1-{sfx}", "Test: plikt", null, "Test", "plikt", true, "lov_direkte", "tjenesteyting", "ytelse", "Formål", "Resultat",
+                ["Alle"], "testloven § 1", [], ["«testloven»: ikke i korpuset"],
+                new KommuneLokalVariasjon("lokal_forskrift_mulig", null, "testloven § 2", null, true), new KommuneLokalPris("testloven § 3", "forskrift"),
+                null, [new KommuneVakt("2026-12-24", "Endring vedtatt")], [$"k:a-{sfx}"], ["KS"], ["Merknad"]),
+        ],
+        [new KommuneTilleggstype($"tl-{sfx}", "Test: tillegg", null, [$"k:b-{sfx}"], null)],
+        new KommuneSkjemaregler(new Dictionary<string, KommuneDeltKlynge>(), [], null, $"tl-{sfx}", new Dictionary<string, string>(),
+            new Dictionary<string, string>(), null, null),
+        null);
+
+    [Fact]
+    public async Task Mastere_instanser_og_avvik_er_idempotente_og_torrkjoringen_skriver_ingenting()
+    {
+        var sfx = Guid.NewGuid().ToString("N")[..8];
+        var fasit = Liten(sfx);
+        await using var db = fixture.NyDbContext();
+        var kommune = new Virksomhet
+        {
+            Id = Guid.NewGuid(), Navn = "TEST KOMMUNE " + sfx, Organisasjonsnummer = "9" + sfx, Kommunenummer = "K" + sfx[..3], Forvaltningsniva = "kommune",
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        db.Virksomheter.Add(kommune);
+        var plass = new TjenesteEntitet { Id = Guid.NewGuid(), VirksomhetId = kommune.Id, Tittel = "Plassholder", Status = "utkast", OpprettetAv = "test", Kanaler = [], Sprak = [] };
+        db.Tjenester.Add(plass);
+        var h1 = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = plass.Id, Navn = "Søknad a", Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        var h2 = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = plass.Id, Navn = "Søknad b", Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        db.Handlinger.AddRange(h1, h2);
+        await db.SaveChangesAsync();
+        var skjema = new List<KommuneSkjemapost> { new(h1.Id, "Søknad a", null, kommune.Id, $"k:a-{sfx}"), new(h2.Id, "Søknad b", null, kommune.Id, $"k:b-{sfx}") };
+
+        var torr = await new KommunemasterTjeneste(db).MastereAsync(fasit, false, "test");
+        Assert.Equal(2, torr.Opprettet);
+        db.ChangeTracker.Clear();
+        Assert.False(await db.Tjenester.AnyAsync(t => t.OppdagelsesKilde == KommunemasterTjeneste.Kildeprefiks + $"m1-{sfx}"));
+
+        var skrevet = await new KommunemasterTjeneste(db).MastereAsync(fasit, true, "test");
+        Assert.Equal(2, skrevet.Opprettet);
+        db.ChangeTracker.Clear();
+        var master = await db.Tjenester.AsNoTracking().SingleAsync(t => t.OppdagelsesKilde == KommunemasterTjeneste.Kildeprefiks + $"m1-{sfx}");
+        Assert.Equal(Tjenestenivaer.Master, master.Tjenestenivaa);
+        Assert.Null(master.VirksomhetId);
+        Assert.Equal("kommune", master.GjelderForvaltningsniva);
+        Assert.Equal("maskinelt_foreslatt", master.Godkjenning);
+        Assert.Equal(true, master.Lovpalagt);
+        Assert.Equal("lokal_forskrift_mulig", master.LokalVariasjonNiva);
+        Assert.Equal(true, master.StyresAvLokalPlan);
+        Assert.Equal("testloven § 3", master.LokalPrisHjemmel);
+        Assert.Contains(master.Merknader, m => m.StartsWith("Ikrafttredelsesvakt (2026-12-24)"));
+        Assert.Contains(master.KjenteHull, h => h.Contains("ikke i korpuset"));
+
+        db.ChangeTracker.Clear();
+        var igjen = await new KommunemasterTjeneste(db).MastereAsync(fasit, true, "test");
+        Assert.Equal(0, igjen.Opprettet);
+        Assert.Equal(0, igjen.Oppdatert);
+        Assert.Equal(2, igjen.Uendret);
+
+        // Under terskelen: forslag, ingen instans.
+        db.ChangeTracker.Clear();
+        var forslag = await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, false, "ikke målt", true, "test");
+        Assert.Equal(2, forslag.NyeForslag);
+        Assert.Equal(0, forslag.NyeInstanser);
+        db.ChangeTracker.Clear();
+        Assert.Equal(2, await db.HandlingMasterforslag.CountAsync(f => f.HandlingId == h1.Id || f.HandlingId == h2.Id));
+        var forslagIgjen = await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, false, "ikke målt", true, "test");
+        Assert.Equal(0, forslagIgjen.NyeForslag);
+        Assert.Equal(2, forslagIgjen.ForslagFantes);
+
+        // Over terskelen: instans og kobling.
+        db.ChangeTracker.Clear();
+        var direkte = await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, true, "målt", true, "test");
+        Assert.Equal(2, direkte.NyeInstanser);
+        Assert.Equal(2, direkte.NyeKoblinger);
+        db.ChangeTracker.Clear();
+        var inst = await db.Tjenester.AsNoTracking().SingleAsync(t => t.MasterTjenesteId == master.Id && t.VirksomhetId == kommune.Id);
+        Assert.Equal(Tjenestenivaer.Instans, inst.Tjenestenivaa);
+        Assert.True(await db.HandlingTjenester.AnyAsync(x => x.HandlingId == h1.Id && x.TjenesteId == inst.Id));
+        var direkteIgjen = await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, true, "målt", true, "test");
+        Assert.Equal(0, direkteIgjen.NyeInstanser);
+        Assert.Equal(0, direkteIgjen.NyeKoblinger);
+
+        // Avvik: på instansen, idempotent, og historisk når det forsvinner fra fila.
+        var avvik = new KommuneAvvikFil("test-" + sfx, [
+            new KommuneAvvikPost("a1", null, kommune.Organisasjonsnummer, $"m1-{sfx}", "lokal_forskrift", "Forskrift om test", "https://test.kommune.no/f",
+                new DateOnly(2025, 1, 1), "testloven § 2", null, null),
+            new KommuneAvvikPost("a2", null, kommune.Organisasjonsnummer, $"m1-{sfx}", "egne_vilkår", "Egne vilkår", null, null, null, null, null),
+            new KommuneAvvikPost("a3", null, kommune.Organisasjonsnummer, $"m1-{sfx}", "ukjent", "Feil type", null, null, null, null, null),
+        ]);
+        db.ChangeTracker.Clear();
+        var a = await new KommunemasterTjeneste(db).AvvikAsync(fasit, avvik, true, "test");
+        Assert.Equal(2, a.Nye);
+        Assert.Equal(1, a.IkkeImportert);
+        Assert.Equal(0, a.NyeInstanser);
+        db.ChangeTracker.Clear();
+        Assert.Equal(2, await db.TjenesteAvvik.CountAsync(x => x.TjenesteId == inst.Id && x.Godkjenning == "maskinelt_foreslatt"));
+        var aIgjen = await new KommunemasterTjeneste(db).AvvikAsync(fasit, avvik, true, "test");
+        Assert.Equal(0, aIgjen.Nye);
+        Assert.Equal(2, aIgjen.Uendrede);
+        db.ChangeTracker.Clear();
+        var faerre = await new KommunemasterTjeneste(db).AvvikAsync(fasit, avvik with { Avvik = avvik.Avvik.Take(1).ToList() }, true, "test");
+        Assert.Equal(1, faerre.Historiske);
+
+        // Visningene.
+        db.ChangeTracker.Clear();
+        var dekning = await new KommunemasterTjeneste(db).DekningAsync(master.Id);
+        var rad = Assert.Single(dekning!.Instanser);
+        Assert.Equal(1, rad.Skjema);
+        Assert.Single(rad.Avvik);
+        var kommunens = await new KommunemasterTjeneste(db).KommuneAsync(kommune.Id);
+        Assert.Contains(kommunens!.Tjenester, t => t.MasterId == master.Id && t.TjenesteId == inst.Id);
+    }
+
+    [Fact]
+    public void Presisjonsporten_slipper_bare_maalinger_over_terskelen_gjennom()
+    {
+        Assert.False(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "finnes-ikke").Ok);
+        // Målingen 2026-12-24 (51/60, nedre grense 0,74) er under terskelen.
+        Assert.False(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "kommunemaster-skjemakobling").Ok);
+        Assert.Equal("egne_vilkar", KommunemasterTjeneste.NormaliserType("egne_vilkår"));
+        Assert.Null(KommunemasterTjeneste.NormaliserType("noe annet"));
+    }
+}

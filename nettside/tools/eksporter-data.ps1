@@ -400,6 +400,14 @@ Write-JsonFile -RelPath "funn/register.json" -Data ([ordered]@{
 Export-Kjeden
 Export-Aktorliste
 
+# ---------------------------------------------------------------------------------------------
+# [Ny, kommunale mastertjenester 2026-12-24, docs/41] Kommunenes tjenester (kommunetjenester/). Leser bare filer i repoet
+# (data/fasit/tjenester/kommune-mastere.json, kommunenes skjema i forarbeidet og avvik/lokale-regler-oversikt.json), ikke API-et.
+# ---------------------------------------------------------------------------------------------
+Write-Host "`n[Kommunetjenester] eksporter-kommunetjenester.py" -ForegroundColor Cyan
+& python -I (Join-Path $PSScriptRoot "eksporter-kommunetjenester.py")
+if ($LASTEXITCODE -ne 0) { throw "eksporter-kommunetjenester.py feilet (exit $LASTEXITCODE)" }
+
 # Personnavnsperre: ingen fil under nettside/data skal inneholde prosjekteierens navn.
 $navnetreff = Get-ChildItem -Path $DataRoot -Recurse -Filter *.json |
     Select-String -Pattern "Johann", "Olafsson", "Ólafsson" -SimpleMatch -List

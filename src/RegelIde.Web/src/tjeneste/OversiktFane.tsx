@@ -3,6 +3,7 @@ import { Card, Heading, Link } from '@digdir/designsystemet-react';
 import type { RegelnodeDto, TjenesteDto } from '../api/types';
 import type { SeksjonNokkel } from '../api/tjenesteFelt';
 import { Metatekst } from '../entitet/Metatekst';
+import { KommuneDekningKort } from './KommuneDekningKort';
 
 function StatKort({ etikett, verdi, onClick }: { etikett: string; verdi: number; onClick: () => void }) {
   return (
@@ -83,6 +84,9 @@ export function OversiktFane({
           <div><div style={{ color: 'var(--ds-color-neutral-text-subtle)' }}>Output</div><div>{tjeneste.output ?? '—'}</div></div>
         </Metatekst>
       </Card>
+
+      {/* [Ny, kommunale mastertjenester 2026-12-24, docs/41 §7] En kommunemaster viser dekningen: kommunene med instans, forslag og avvik. */}
+      {tjeneste.tjenestenivaa === 'master' && tjeneste.gjelderForvaltningsniva === 'kommune' && <KommuneDekningKort masterId={tjeneste.id} />}
 
       <Card style={{ padding: '1rem 1.25rem' }}>
         <Heading level={2} data-size="xs" style={{ marginBottom: '0.4rem' }}>Vilkårstre</Heading>

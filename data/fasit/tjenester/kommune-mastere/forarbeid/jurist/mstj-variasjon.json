@@ -1,0 +1,283 @@
+{
+ "beskrivelse": "Alle 163 plikt-kandidater er gjennomgått for nivået for lokal variasjon (spørsmål c). Listen viser bare kandidatene juristen er uenig i eller usikker på; de øvrige er godtatt. Kilde: paragraftekst i rettskilder.akn_xml.",
+ "teller": {
+  "plikt_gjennomgatt": 163,
+  "uenig": 19,
+  "usikker": 4,
+  "i_alt_markert": 23,
+  "sikre_i_forslaget": 118,
+  "sikre_etter_uenighet": 109,
+  "sikre_spenn_med_usikre": [
+   107,
+   110
+  ],
+  "pakrevd_i_forslaget": 4,
+  "pakrevd_etter_uenighet": 8
+ },
+ "uenigheter": [
+  {
+   "id": "mst:kommune:bhg-gratis-kjernetid",
+   "navn": "Gratis kjernetid i barnehage",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Bhl. § 20 første ledd andre punktum: «Kommunen kan gi forskrift om en lavere foreldrebetaling enn det som følger av forskrift gitt etter første punktum.» Gratis kjernetid er fastsatt i nettopp den forskriften, og kommunen kan utvide den lokalt. Søskenmoderasjon og redusert betaling har fått lokal_forskrift_mulig på samme grunnlag; gratis kjernetid må behandles likt."
+  },
+  {
+   "id": "mst:kommune:bhg-driftsgodkjenning",
+   "navn": "Godkjenning av barnehagedriften",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "usikker",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Lokale forskrifter etter bhl. § 20 a (åpningstider) og § 26 andre ledd (høyere bemanning) er krav barnehagen må oppfylle. Om de inngår i vilkårene for driftsgodkjenning etter § 14 a, er uklart. De inngår i alle fall i kommunens tilsyn etter § 53."
+  },
+  {
+   "id": "mst:kommune:bhg-tilsyn",
+   "navn": "Kommunens tilsyn med barnehager",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Kommunen fører tilsyn etter bhl. § 10 første ledd og § 53 med at barnehagen følger loven «med forskrifter». Det omfatter lokal forskrift etter § 20 a og § 26 andre ledd. Hva tilsynet kontrollerer, varierer dermed lokalt."
+  },
+  {
+   "id": "mst:kommune:bhg-tilskudd-private",
+   "navn": "Tilskudd til private barnehager",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "foreslatt_niva": "lokal_forskrift_pakrevd",
+   "grad": "uenig",
+   "alvor": "høy",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Finansieringsforskriften (forskrift 23. mars 2026 nr. 454) § 1 sier: «Kommunen gir forskrift om satser for beregning av grunntilskudd ...». Etter § 25 trer forskriften i kraft 1. august 2026 og gjelder fra tilskuddsåret 2027, og forskriften fra 2015 oppheves 31. desember 2026. Masteren har i dag lokalt_skjonn og regnes som «sikker». Fra 2027 må hver kommune ha egen satsforskrift."
+  },
+  {
+   "id": "mst:kommune:bhg-disp-pedagognorm",
+   "navn": "Dispensasjon fra pedagognormen",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokal_forskrift_mulig (usikker)",
+   "grad": "usikker",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Bhl. § 25 tredje ledd, tilføyd ved lov 20. juni 2025 nr. 100, lød: «Kommunen kan gi forskrift om pedagogisk bemanning og annen relevant kompetanse utover det departementet har fastsatt». Leddet ble ved en inkurie overskrevet av lov 19. juni 2026 nr. 59, og begge endringene trådte i kraft 1. august 2026. Inntil inkurien er rettet, er det uavklart om kommunen har heimel til å skjerpe normen. Fra en skjerpet lokal norm kan det dispenseres."
+  },
+  {
+   "id": "mst:kommune:bhg-disp-utdanning",
+   "navn": "Dispensasjon fra utdannings- og norskkravet",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "nasjonalt_lik (usikker)",
+   "grad": "usikker",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Samme inkurie i bhl. § 25 tredje ledd. Den lokale heimelen gjaldt «pedagogisk bemanning og annen relevant kompetanse». Det er tvilsomt om den rekker utdanningskravet. Nivået bør stå med merknad til inkurien er avklart."
+  },
+  {
+   "id": "mst:kommune:skole-plass",
+   "navn": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "foreslatt_niva": "lokal_forskrift_pakrevd",
+   "grad": "uenig",
+   "alvor": "høy",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Opplæringslova pålegger kommunen å gi forskrift om tre forhold som gjelder alle elever: skolereglar (§ 10-7: «Kommunen og fylkeskommunen gir forskrift om ... skolereglar»), skolerute (§ 14-1 andre ledd) og hovudmål på hver skole (§ 15-2). I tillegg kommer de valgfrie forskriftene om skolekrinser (§ 2-6) og om timefordeling og timer utover minstetimetallet (§ 1-6 andre og sjette ledd). At forslaget fører skolerute og skolereglar som «intern» (t-skolerute) med nasjonalt_lik, er selvmotsigende."
+  },
+  {
+   "id": "mst:kommune:ho-fysio",
+   "navn": "Fysioterapi",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokalt_skjonn",
+   "grad": "uenig",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Fysioterapi gis etter henvisning eller vurdering med lokal prioritering og venteliste, og kommunen avgjør hvordan tjenesten organiseres (avtalefysioterapeut eller ansatt). Rehabilitering, ergoterapi og hjemmetjenester har lokalt_skjonn med samme begrunnelse. nasjonalt_lik er inkonsekvent."
+  },
+  {
+   "id": "mst:kommune:ho-ergo",
+   "navn": "Ergoterapi",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokalt_skjonn",
+   "grad": "uenig",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Samme begrunnelse som for fysioterapi. Heimelen i hol. § 3-2 andre ledd gjelder bare at kommunen har knyttet til seg personellet."
+  },
+  {
+   "id": "mst:kommune:film-konsesjon",
+   "navn": "Konsesjon for filmfremvisning",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Film- og videogramlova § 2 fjerde ledd: «Kommunane kan fastsetje vilkår for løyve til framsyning av film og videogram.» Generelle vilkår for alle løyver i kommunen er forskrift etter forvaltningsloven § 2 første ledd bokstav c. Minst lokalt_skjonn. Vilkårene varierer per kommune."
+  },
+  {
+   "id": "mst:kommune:pbl-ulovlighet",
+   "navn": "Oppfølging av ulovlige byggetiltak",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Pbl. § 33-1 første ledd nr. 1 gjelder gebyr for «annet arbeid som det etter denne loven ... påhviler kommunen å utføre». Nr. 5 gjelder sakkyndig bistand under tilsyn. Mange gebyrforskrifter har satser for ulovlighetsoppfølging. Det er inkonsekvent når de andre pbl-masterne har lokal_forskrift_mulig."
+  },
+  {
+   "id": "mst:kommune:matr-oppmaling",
+   "navn": "Oppmålingsforretning",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Matrikkelforskriften § 18 tredje ledd: «Kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren.» Forskriften gjelder den lovfestede 16-ukersfristen, og et fristbrudd gir avkortet gebyr (§ 18 fjerde ledd). Det er et vilkår som varierer per kommune og er fastsatt i lokal forskrift. Gebyrregulativet er ikke avgjørende her."
+  },
+  {
+   "id": "mst:kommune:matr-arealoverforing",
+   "navn": "Arealoverføring",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Arealoverføring krever oppmålingsforretning (vinterfristforskrift etter matrikkelforskriften § 18 tredje ledd). Etter matrikkellova § 15 første ledd krever den også «løyve som for oppretting», det vil si tillatelse etter pbl. § 20-1 bokstav m med gebyr etter pbl. § 33-1. Deling har lokal_forskrift_mulig av samme grunn."
+  },
+  {
+   "id": "mst:kommune:matr-grensejustering",
+   "navn": "Grensejustering",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Grensejustering gjennomføres som oppmålingsforretning, og matrikkelforskriften § 18 tredje ledd gjelder."
+  },
+  {
+   "id": "mst:kommune:matr-klarlegging",
+   "navn": "Klarlegging av eksisterende grense",
+   "niva_i_forslaget": "lokalt_skjonn",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Klarlegging etter matrikkellova § 17 gjøres som særskilt oppmålingsforretning, og matrikkelforskriften § 18 tredje ledd gjelder."
+  },
+  {
+   "id": "mst:kommune:veg-avkjorsel",
+   "navn": "Avkjørsel fra kommunal veg",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokalt_skjonn",
+   "grad": "uenig",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Veglova § 40 første ledd: avkjørsel «må berre byggast eller nyttast etter reguleringsplan eller arealdel av kommuneplan». Utfallet styres av lokale, rettslig bindende planer. Det er ikke forskrift, men vilkårene er heller ikke nasjonalt like."
+  },
+  {
+   "id": "mst:kommune:veg-byggegrense",
+   "navn": "Dispensasjon fra byggegrense mot kommunal veg",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokalt_skjonn",
+   "grad": "uenig",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Veglova § 29 første ledd: byggegrensene gjelder «dersom ikkje anna følgjer av arealdel av kommuneplan eller reguleringsplan». Lokale planer endrer altså vilkåret."
+  },
+  {
+   "id": "mst:kommune:forurenset-grunn",
+   "navn": "Tiltaksplan for forurenset grunn",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokal_forskrift_mulig",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Forskrift om kommunens myndighet etter forurensningsloven (2024) § 6 nr. 3 gir kommunen heimel til å gi forskrift om gebyr for behandling og tilsyn etter forurensningsforskriften § 2-12, det vil si tiltaksplan for forurenset grunn."
+  },
+  {
+   "id": "mst:kommune:mhv-badeanlegg",
+   "navn": "Melding om badeanlegg, basseng og badstu",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "foreslatt_niva": "nasjonalt_lik",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Badeanleggforskriften § 20 andre ledd lyder: «Kommunen kan i særskilte tilfeller gi dispensasjon fra bestemmelser i denne forskrift.» Det er dispensasjon ved enkeltvedtak, ikke heimel for lokal forskrift. Forslaget har selv merket heimelen som usikker. Ingen annen forskriftsheimel er funnet."
+  },
+  {
+   "id": "mst:kommune:mhv-stoy",
+   "navn": "Overskridelse av støygrenser ved anleggsvirksomhet",
+   "niva_i_forslaget": "nasjonalt_lik",
+   "foreslatt_niva": "lokalt_skjonn",
+   "grad": "uenig",
+   "alvor": "middels",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Det finnes ingen nasjonal tillatelsesordning for anleggsstøy: forskrift om miljørettet helsevern § 9 er et generelt krav. Kommunene følger statlig retningslinje (T-1442), og noen bruker politivedtekt. Vilkårene er ikke nasjonalt like."
+  },
+  {
+   "id": "mst:kommune:brann-bekymring",
+   "navn": "Melding om brannfarlige forhold",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "foreslatt_niva": "nasjonalt_lik",
+   "grad": "usikker",
+   "alvor": "lav",
+   "endrer_sikker_sammenslaing": true,
+   "begrunnelse": "Bevl. § 13 fjerde ledd (lokal forskrift om tilsyn med andre byggverk) bestemmer hvilke byggverk kommunen fører fast tilsyn med. Behandlingen av en innbyggers melding om brannfarlige forhold styres ikke av den. Heimelen er koblet til feil master."
+  },
+  {
+   "id": "mst:kommune:vilt-fellingstillatelse",
+   "navn": "Fellingstillatelse for hjortevilt",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "foreslatt_niva": "lokal_forskrift_pakrevd",
+   "grad": "uenig",
+   "alvor": "høy",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Viltressursloven § 42 første ledd: jakt på elg, hjort og rådyr er tillatt bare «dersom kommunen har gitt forskrift som åpner for slik jakt». Hjorteviltforskriften § 5: «Kommunen fastsetter forskrift om åpning av jakt». Den lokale forskriften er en forutsetning for at tjenesten finnes. Nivået er påkrevd (betinget): kommuner uten jakt har verken forskrift eller tjeneste. Det er ikke et hull."
+  },
+  {
+   "id": "mst:kommune:vilt-vald",
+   "navn": "Godkjenning av vald",
+   "niva_i_forslaget": "lokal_forskrift_mulig",
+   "foreslatt_niva": "lokal_forskrift_pakrevd",
+   "grad": "uenig",
+   "alvor": "høy",
+   "endrer_sikker_sammenslaing": false,
+   "begrunnelse": "Samme som fellingstillatelse. Godkjenning av vald forutsetter at jakten er åpnet ved lokal forskrift."
+  }
+ ],
+ "merknader_uten_uenighet_om_niva": [
+  {
+   "id": "mst:kommune:ho-langtid",
+   "merknad": "Enig i lokal_forskrift_pakrevd i dag. Korpuset viser en vedtatt, men ikke ikraftsatt endring av hol. § 3-2 a: «[Kongen gir forskrift med kriterier for tildeling av langtidsopphold ...]», med merknaden «Ikr. fra den tid Kongen bestemmer». Når endringen settes i kraft, blir nivået nasjonalt_lik, og de 356 lokale forskriftene faller bort. Masteren må ha en ikrafttredelsesvakt."
+  },
+  {
+   "id": "mst:kommune:ho-korttid",
+   "merknad": "Enig i lokalt_skjonn. Mange kommuner har tatt korttidsopphold inn i forskriften etter hol. § 3-2 a, selv om den ikke gir heimel for det. Funn i lf-*.json om korttid må kobles som avvik til denne masteren og merkes «utenfor heimel»."
+  },
+  {
+   "id": "mst:kommune:gravlegging",
+   "merknad": "Nivået lokal_forskrift_mulig er riktig, men forskriftsgiveren er gravplassmyndigheten (gravplassloven § 21 første ledd; vedtektene godkjennes av statsforvalteren). Gravplassmyndigheten er normalt kirkelig fellesråd og ikke kommunen (§ 23 første ledd). Søk i lf-*.json må derfor også dekke fellesrådenes vedtekter. Kommunen fastsetter bare avgiftene (§ 21 andre ledd)."
+  },
+  {
+   "id": "mst:kommune:gravfeste",
+   "merknad": "Samme som gravlegging."
+  },
+  {
+   "id": "mst:kommune:lb-konsesjon",
+   "merknad": "Nivået lokal_forskrift_mulig er riktig, men forskriften om nedsatt konsesjonsgrense etter konsesjonsloven § 7 er statlig, med lokalt virkeområde. Den finnes ikke blant kommunale forskrifter og må hentes som statlig forskrift per kommune."
+  },
+  {
+   "id": "mst:kommune:skole-skolemiljo",
+   "merknad": "Enig i nasjonalt_lik for aktivitetsplikten. Merk at bortvising etter oppl. § 13-1 bare er mulig hvis kommunen har fastsatt det i forskriften om skolereglar (§ 10-7). Bortvising mangler som master; se mstj-mangler.json."
+  },
+  {
+   "id": "mst:kommune:skole-voksne",
+   "merknad": "Enig. Oppl. § 20-3 er riktig heimel for lokale ordensreglar."
+  },
+  {
+   "id": "mst:kommune:alk-skjenk",
+   "merknad": "Enig. Alkoholloven § 4-4 andre ledd: «generelt for kommunen» er forskrift i materiell forstand. «Ofte i lokal forskrift» bør presiseres slik: generelle skjenketider er forskrift, uansett hva kommunen kaller vedtaket."
+  }
+ ]
+}

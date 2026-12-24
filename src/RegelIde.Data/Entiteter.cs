@@ -960,6 +960,41 @@ public sealed class TjenesteEntitet
     /// barnehager»). Vises som hull, ikke som data (CLAUDE.md §8).</summary>
     public List<string> KjenteHull { get; set; } = [];
 
+    /// <summary>[Ny, kommunale mastertjenester 2026-12-24, docs/41 §3] Er tjenesten lovpålagt? true for en plikt, false for en kompetanse
+    /// eller en tilleggstype (kommunens eget tilbud). NULL = ikke vurdert (alle eldre rader).</summary>
+    public bool? Lovpalagt { get; set; }
+
+    /// <summary>[Ny, docs/41 §3] plikt | kompetanse | tillegg (CHECK). Skiller «loven pålegger kommunen» fra «loven lar kommunen» og «ikke i loven».</summary>
+    public string? Pliktart { get; set; }
+
+    /// <summary>[Ny, docs/41 §3] Bare på master: hvor mye tjenesten kan variere mellom kommunene. nasjonalt_lik | lokalt_skjonn |
+    /// lokal_forskrift_mulig | lokal_forskrift_pakrevd (CHECK). Formål og resultat er de samme; det er vilkårene som varierer.</summary>
+    public string? LokalVariasjonNiva { get; set; }
+
+    /// <summary>[Ny, docs/41 §3] Bare på master: hjemmelen for en lokal forskrift, i klartekst («forurensningsloven § 30 og § 34»).</summary>
+    public string? LokalForskriftHjemmel { get; set; }
+
+    /// <summary>[Ny, juristrunden 2026-12-24, docs/41 §3] Bare på master: kommuneplanens arealdel og reguleringsplaner styrer utfallet. Planer er
+    /// ikke forskrifter, men er rettslig bindende og varierer per kommune.</summary>
+    public bool? StyresAvLokalPlan { get; set; }
+
+    /// <summary>[Ny, juristrunden 2026-12-24, avgjørelse 4] Bare på master: hvor kommunens myndighet kommer fra. lov_direkte | forskrift_tillagt |
+    /// delegert_statlig (CHECK).</summary>
+    public string? Myndighetskilde { get; set; }
+
+    /// <summary>[Ny, juristrunden 2026-12-24, avgjørelse 6] Bare på master: heimelen for lokal pris (gebyr eller egenbetaling), i egen fasett slik
+    /// at prisen ikke trekker variasjonsnivået opp.</summary>
+    public string? LokalPrisHjemmel { get; set; }
+
+    /// <summary>[Ny, avgjørelse 6] Formen for den lokale prisen: forskrift, regulativ eller vedtak (fri tekst fra fasiten).</summary>
+    public string? LokalPrisForm { get; set; }
+
+    /// <summary>[Ny, docs/41 §3] De ytre listene tjenesten står i (KS, Digdir, FKB …), som koder fra fasiten. Bare til sammenligning.</summary>
+    public List<string> YtreLister { get; set; } = [];
+
+    /// <summary>[Ny, docs/41 §3] Merknader fra fasiten, for eksempel «gjelder ikke alle kommuner» (docs/17 §11: bare som merknad).</summary>
+    public List<string> Merknader { get; set; } = [];
+
     public required string Tittel { get; set; }
     public string? Beskrivelse { get; set; }
     public string? KompetentMyndighet { get; set; }

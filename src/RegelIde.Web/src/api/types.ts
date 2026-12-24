@@ -3434,3 +3434,78 @@ export interface KjedeDto {
   merker: Record<string, LeddMerkeDto>;
   utelatteTjenester: KjedeUtelattTjenesteDto[];
 }
+
+// [Ny, kommunale mastertjenester 2026-12-24, docs/41] Dekningen for en kommunemaster og kommunens tjenester fra masterne.
+export type LokalVariasjonNiva = 'nasjonalt_lik' | 'lokalt_skjonn' | 'lokal_forskrift_mulig' | 'lokal_forskrift_pakrevd';
+
+export interface TjenesteAvvikDto {
+  id: string;
+  type: 'lokal_forskrift' | 'egne_vilkar' | 'egenbetaling' | 'utfort_av_vertskommune' | 'annet';
+  tittel: string;
+  kildeUrl: string | null;
+  dato: string | null;
+  hjemmel: string | null;
+  utfortAvVirksomhetId: string | null;
+  merknad: string | null;
+  godkjenning: string;
+  oppdagelsesKilde: string;
+}
+
+export interface KommuneinstansDto {
+  tjenesteId: string;
+  virksomhetId: string;
+  kommune: string;
+  kommunenummer: string | null;
+  godkjenning: string | null;
+  skjema: number;
+  avvik: TjenesteAvvikDto[];
+}
+
+export interface KommuneForslagDto {
+  virksomhetId: string;
+  kommune: string;
+  kommunenummer: string | null;
+  skjema: number;
+}
+
+export interface KommunemasterDekningDto {
+  masterId: string;
+  tittel: string;
+  lovpalagt: boolean | null;
+  pliktart: string | null;
+  myndighetskilde: string | null;
+  lokalVariasjonNiva: LokalVariasjonNiva | null;
+  lokalForskriftHjemmel: string | null;
+  styresAvLokalPlan: boolean;
+  lokalPrisHjemmel: string | null;
+  lokalPrisForm: string | null;
+  merknader: string[];
+  ytreLister: string[];
+  kommunerIAlt: number;
+  ventendeForslag: number;
+  foreslatte: KommuneForslagDto[];
+  instanser: KommuneinstansDto[];
+}
+
+export interface KommunensTjenesteDto {
+  masterId: string;
+  tjenesteId: string | null;
+  tittel: string;
+  omrade: string | null;
+  lovpalagt: boolean | null;
+  pliktart: string | null;
+  lokalVariasjonNiva: LokalVariasjonNiva | null;
+  godkjenning: string | null;
+  skjema: number;
+  foreslatteSkjema: number;
+  avvik: TjenesteAvvikDto[];
+}
+
+export interface KommunensTjenesterDto {
+  virksomhetId: string;
+  navn: string;
+  erKommune: boolean;
+  lovpalagteMastere: number;
+  lovpalagteUtenInstans: number;
+  tjenester: KommunensTjenesteDto[];
+}

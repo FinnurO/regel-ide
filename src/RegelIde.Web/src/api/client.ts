@@ -193,6 +193,8 @@ import type {
   NyttFunnInn,
   ForhandRelasjoner, ForhandRelasjonsforslag,
   TilVurderingDto,
+  KommunemasterDekningDto,
+  KommunensTjenesterDto,
 } from './types';
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:5187';
@@ -1365,6 +1367,12 @@ export const api = {
   /** [Ny, PR 4] Godkjenn eller avvis en tjeneste (også en master) — det eneste et menneske skriver på en master. */
   settTjenestegodkjenning: (id: string, godkjenning: 'godkjent' | 'avvist') =>
     kall<TjenesteDto>(`/api/tjenester/${id}/godkjenning`, jsonPost({ godkjenning })),
+  /** [Ny, kommunale mastertjenester, docs/41] Kommunene som har en instans av masteren (eller ventende forslag), med avvikene. */
+  hentKommunemasterDekning: (masterId: string) =>
+    kall<KommunemasterDekningDto>(`/api/kommunetjenester/mastere/${masterId}/dekning`),
+  /** [Ny, docs/41] Kommunens lovpålagte tjenester og tilleggstjenester fra masterne. */
+  hentKommunensTjenester: (virksomhetId: string) =>
+    kall<KommunensTjenesterDto>(`/api/kommunetjenester/kommuner/${virksomhetId}`),
   /** [Ny, PR 4] Godkjenn (knytter skjemaet til kommunens instans av masteren) eller avvis et skjemaforslag. */
   behandleMasterforslag: (id: string, handling: 'godkjenn' | 'avvis') =>
     kall<{ id: string; status: string }>(`/api/tjenester-masterforslag/${id}/${handling}`, { method: 'POST' }),
