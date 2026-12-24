@@ -284,6 +284,55 @@ public class AktoridentitetTjenesteTests
         Assert.Equal(("Avvist", "Et verb, ikke en aktør."), (avvist.Status, avvist.AvvisningBegrunnelse));
     }
 
+    /// <summary>
+    /// [Ny, issue #563] Trygderetten-flyten: aktøren har et maskinelt forslag til gjeldende navneform med hjemmel i en bestemmelse som bare
+    /// nevner navnet. Veiviseren («Behandle som organ», så kobling til aktøren) med hjemmel i bestemmelsen som etablerer organet og status
+    /// godkjent skal bruke den SAMME raden (ingen dublett), skrive den nye hjemmelen over den maskinelle og gjøre navneformen til visningsnavnet.
+    /// </summary>
+    [Fact]
+    public async Task Veiviseren_godkjenner_maskinelt_navneforslag_med_ny_hjemmel_uten_dublett()
+    {
+        await using var db = _fixture.NyDbContext();
+        var u = Unik();
+        var departement = await NyVirksomhetAsync(db, $"Ankedepartementet{u}");
+        var aktor = await NyVirksomhetAsync(db, $"TESTRETTEN{u.ToUpperInvariant()}");
+        var form = $"Testretten{u}";
+        var (lov, eider) = await NyRettskildeAsync(db, departement.Navn,
+            $"Loven skal legge til rette for behandling av tvister av en uavhengig og upartisk Testrett{u}.",
+            $"{form} sørge for at bevisførselen gir et forsvarlig avgjørelsesgrunnlag,",
+            $"Ankemotparten setter fram begjæring om gjenopptak for {form}.");
+        var forslag = new BegrepEntitet
+        {
+            Id = Guid.NewGuid(), Begrepskategori = "virksomhet", VirksomhetReferanseId = aktor.Id, Term = form, Navneformgrunn = "gjeldende",
+            Status = "publisert", LovkildeId = lov, LovreferanseEid = eider[2], Kunnskapsstatus = Strukturkanter.Tekstfunn,
+            Godkjenning = Strukturkanter.MaskineltForeslatt, OppdagelsesKilde = "ki-aktorsveip:lovtekst", OpprettetAv = "maskin",
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        db.Begreper.Add(forslag);
+        await db.SaveChangesAsync();
+        var visning = new VirksomhetVisningsnavnTjeneste(db);
+        Assert.Null(await visning.ForAsync(aktor.Id)); // et forslag er ikke visningsnavnet
+
+        var vo = new VirksomhetOppslagTjeneste(db);
+        var kandidater = new NavnekandidatOppdagelseTjeneste(db, new VirksomhetsbegrepTjeneste(db), new TekstTaggTjeneste(db, vo), vo,
+            new EksternNavneoppslagTjeneste(new HttpClient(new KasterHandler()), db), new StrukturkantTjeneste(db));
+        var kandidat = await kandidater.OpprettEllerFinnAsync(form, "virksomhet", lov, eider[1], 0, form.Length, "Jurist", default, "manuell");
+        var grunnlag = new Utsagnsgrunnlag
+        {
+            Grunnlag = Utsagnsgrunnlag.Hjemmel, HjemmelRettskildeId = lov, HjemmelEid = eider[0], Kunnskapsstatus = Strukturkanter.Normalisering,
+            Godkjenning = Strukturkanter.Godkjent, Begrunnelse = "Bestemmelsen etablerer organet i ubestemt form.",
+        };
+        var r = (await kandidater.KoblTilVirksomhetAsync(kandidat.Id, aktor.Id, "gjeldende", "Jurist", default,
+            new Veivisergrunnlag(grunnlag, null, null)))!;
+
+        Assert.Equal(forslag.Id, r.Navneform.Id);
+        var nf = await db.Begreper.AsNoTracking().SingleAsync(b => b.VirksomhetReferanseId == aktor.Id && b.Begrepskategori == "virksomhet");
+        Assert.Equal((form, "gjeldende", Strukturkanter.Godkjent, Strukturkanter.Normalisering, lov, eider[0]),
+            (nf.Term, nf.Navneformgrunn, nf.Godkjenning, nf.Kunnskapsstatus, nf.LovkildeId!.Value, nf.LovreferanseEid));
+        Assert.Equal(form, await visning.ForAsync(aktor.Id));
+        Assert.NotNull(r.TaggId);
+    }
+
     private static string Isolert(string datokode, Func<string, string>? endring = null)
     {
         var html = Testdata.LesAlkoholloven().Replace("LOV-1989-06-02-27", datokode);

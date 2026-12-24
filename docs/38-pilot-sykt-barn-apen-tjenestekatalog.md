@@ -99,6 +99,7 @@ kopien slettet etterpå). Den delte basen er bare lest.
 | `POST /api/fasit/tjenester/skjemakobling?fil=sykt-barn-skjemaregler.json&torrkjoring=false` | 98 forslag (avlastning 15, omsorgsstønad 21, BPA 5, barnekoordinator 19, individuell plan 38), 0 tvetydige, 1 ukoblet | 0 nye, 98 fantes |
 | `POST /api/katalog/apen/eksport?…&versjon=1.1.0&dato=2026-12-16&skriv=true` | 12 tjenestefiler og `catalog.jsonld`, 3 649 tripler | |
 | [#566] `POST /api/katalog/apen/eksport?versjon=1.2.0&dato=2026-12-16&skriv=true` | | Tredje kjøring, se §5.1: de samme 12 tjenestene, pluss `catalog-full.jsonld` og 5 sider |
+| [#563] `POST /api/katalog/apen/eksport?versjon=1.2.1&dato=2026-12-23&skriv=true` | | Fjerde kjøring (ny kopi 2026-12-23, etter navneformen for Trygderetten): 12 tjenester. Endret er bare `ri:klageinstans` «TRYGDERETTEN» → «Trygderetten» (12 forekomster i 6 filer), versjon og dato. Sidene er uendret |
 
 Pasientreiser har nå 4 premisser (klassene). Skjemaforslagene er målt av juristagenten: 33/33 = 1,00 (0,90–1,00), 3 usikre utenfor nevneren
 (`juristrunde/sykt-barn/skjemakobling-*`). De tre tvilsomme og de to usikre mønstrene («henvisning», «Bu og miljø …») er holdt tilbake. Forslagene
@@ -338,8 +339,10 @@ erfaring, oversikter). «Levert» betyr med i denne piloten. Hjemmelshenvisninge
 - Om Lovdata løser ELI med paragraf (`…/nor/§9-10`) til paragrafen og ikke bare til dokumentet. Adressen svarer 200; `rdfs:seeAlso` peker derfor
   også på Lovdatas paragraflenke, som er kontrollert (303 til paragrafen).
 - Hjemlene i dekningstabellens kolonne «Hos oss» for temaene som ikke er levert.
-- Trygderetten (974761084) har ingen godkjent navneform i katalogen, så filene viser registernavnet «TRYGDERETTEN» (ingen omskriving,
-  CLAUDE.md §8). En navneform rettes i aktørkøen.
+- [ENDRET 2026-12-23, #563] Trygderetten (974761084) manglet en godkjent navneform, så filene viste registernavnet «TRYGDERETTEN». Fra
+  versjon 1.2.1 har den navneformen «Trygderetten» med hjemmel i trygderettsloven § 1 første ledd (normalisering: leddet har ubestemt form,
+  «en uavhengig og upartisk Trygderett»). Kallene mot den delte basen står i #563-PR-en. Aktørsiden viser fortsatt «hjemmel for aktøren
+  mangler»: § 1 er en formålsbestemmelse, ikke et opprettingsvedtak, og `hjemmel_art` er ikke satt (docs/33 §5.9, #441).
 - Om lenkene til nav.no og helsenorge.no er stabile. De svarte 200 2026-12-11 (ingen tekst er hentet).
 
 ## 11. Klassene «regionalt helseforetak» og «helseforetak» (prosjekteierens avgjørelse 2026-12-11)

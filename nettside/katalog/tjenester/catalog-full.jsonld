@@ -48,14 +48,14 @@
       }
     }
   ],
-  "owl:versionInfo": "1.2.0",
+  "owl:versionInfo": "1.2.1",
   "dct:issued": {
     "@type": "xsd:date",
-    "@value": "2026-12-16"
+    "@value": "2026-12-23"
   },
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-16"
+    "@value": "2026-12-23"
   },
   "dct:license": {
     "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -86,10 +86,10 @@
         "@language": "nb",
         "@value": "Erstatter tapt arbeidsinntekt når et medlem som har omsorg for barnet, må være borte fra jobb fordi barnet trenger kontinuerlig tilsyn og pleie på grunn av sykdom, skade eller lyte. Inntil to omsorgspersoner kan få ytelsen samtidig når barnets behov tilsier det. Ytelsen graderes ned for hver time barnet har tilsyn av andre, målt mot en normalarbeidsuke på 37,5 timer, men ikke under 20 prosent."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -1024,7 +1024,7 @@
             "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
             "skos:prefLabel": {
               "@language": "nb",
-              "@value": "TRYGDERETTEN"
+              "@value": "Trygderetten"
             },
             "dct:spatial": {
               "@id": "http://publications.europa.eu/resource/authority/country/NOR"
@@ -1189,10 +1189,10 @@
         "@language": "nb",
         "@value": "Erstatter tapt arbeidsinntekt når et medlem trenger nødvendig opplæring for å ta seg av og behandle et barn med funksjonshemning eller langvarig sykdom, ved en godkjent helseinstitusjon eller et foreldrekurs ved et offentlig spesialpedagogisk kompetansesenter. Gjelder også etter at barnet har fylt 18 år."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -1989,7 +1989,7 @@
             "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
             "skos:prefLabel": {
               "@language": "nb",
-              "@value": "TRYGDERETTEN"
+              "@value": "Trygderetten"
             },
             "dct:spatial": {
               "@id": "http://publications.europa.eu/resource/authority/country/NOR"
@@ -2154,10 +2154,10 @@
         "@language": "nb",
         "@value": "Gir ti ekstra dager med omsorgspenger per år for hvert barn som er kronisk eller langvarig sykt eller funksjonshemmet, når det gir markert høyere risiko for fravær fra jobb. Antallet dobles for den som er alene om omsorgen. Retten varer til og med året barnet fyller 18. Nav må ha godtatt at vilkårene er oppfylt."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -2999,7 +2999,7 @@
             "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
             "skos:prefLabel": {
               "@language": "nb",
-              "@value": "TRYGDERETTEN"
+              "@value": "Trygderetten"
             },
             "dct:spatial": {
               "@id": "http://publications.europa.eu/resource/authority/country/NOR"
@@ -3164,10 +3164,10 @@
         "@language": "nb",
         "@value": "Månedlig stønad når et barn på grunn av varig sykdom, skade eller lyte trenger særskilt tilsyn og pleie ut over det friske barn på samme alder trenger, og familien gir denne hjelpen privat. Barn under 18 år med vesentlig større behov kan få forhøyet stønad med to, fire eller seks ganger ordinær sats."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -4155,7 +4155,7 @@
             "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
             "skos:prefLabel": {
               "@language": "nb",
-              "@value": "TRYGDERETTEN"
+              "@value": "Trygderetten"
             },
             "dct:spatial": {
               "@id": "http://publications.europa.eu/resource/authority/country/NOR"
@@ -4324,10 +4324,10 @@
         "@language": "nb",
         "@value": "Månedlig stønad til nødvendige ekstrautgifter som skyldes varig sykdom, skade eller lyte, for eksempel drift av tekniske hjelpemidler, transport, fordyret kosthold ved nødvendig spesialdiett og slitasje på klær og sengetøy."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -5157,7 +5157,7 @@
             "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
             "skos:prefLabel": {
               "@language": "nb",
-              "@value": "TRYGDERETTEN"
+              "@value": "Trygderetten"
             },
             "dct:spatial": {
               "@id": "http://publications.europa.eu/resource/authority/country/NOR"
@@ -5322,10 +5322,10 @@
         "@language": "nb",
         "@value": "Utlån av, tilskudd til eller lån til hjelpemidler når barnets funksjonsevne i dagliglivet er vesentlig og varig nedsatt, for å bedre funksjonsevnen eller gjøre det mulig å pleie barnet hjemme. Gjelder også hjelpemidler i barnehage og skole og, for medlemmer under 26 år, utstyr til trening, stimulering og aktivisering. Hjelpemidlene lånes ut gjennom hjelpemiddelsentralen."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -6083,7 +6083,7 @@
             "dct:identifier": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761084",
             "skos:prefLabel": {
               "@language": "nb",
-              "@value": "TRYGDERETTEN"
+              "@value": "Trygderetten"
             },
             "dct:spatial": {
               "@id": "http://publications.europa.eu/resource/authority/country/NOR"
@@ -6248,10 +6248,10 @@
         "@language": "nb",
         "@value": "Dekning av nødvendige reiseutgifter for pasienten og en nødvendig ledsager ved reise til og fra helsetjenester, først og fremst spesialisthelsetjenester, men også blant annet tjenester etter folketrygdloven kapittel 5, helsestasjon og familievernkontor. Innen bostedsregionen dekkes reiser til alle spesialisthelsetjenester; ellers regnes stønaden som hovedregel ut fra nærmeste sted helsetjenesten kan gis. Barn under 18 år og ledsagere betaler ikke egenandel."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -7246,10 +7246,10 @@
         "@language": "nb",
         "@value": "Til den som har særlig tyngende omsorgsarbeid, for eksempel foreldre til et barn med stort pleiebehov, skal kommunen tilby nødvendig pårørendestøtte, blant annet avlastningstiltak. Den som har omsorgsarbeidet, kan kreve at kommunen treffer vedtak om tiltak for å lette omsorgsbyrden. Hvilke tiltak som gis, avgjør kommunen; det er ingen egen rett til avlastning som sådan, unntatt avlastning organisert som BPA."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -7816,10 +7816,10 @@
         "@language": "nb",
         "@value": "Kommunen skal kunne gi omsorgsstønad, en økonomisk godtgjøring til den som har særlig tyngende omsorgsarbeid. Hjelpestønad fra folketrygden brukes først, og kommunen kan ta hensyn til den når omsorgsstønaden tildeles og måles ut."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -8452,10 +8452,10 @@
         "@language": "nb",
         "@value": "Personlig assistanse organisert slik at brukeren eller familien selv styrer hvem som hjelper, og når. For foreldre til et hjemmeboende barn under 18 år med nedsatt funksjonsevne omfatter retten også avlastning, men ikke helsetjenester i avlastningen."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -9296,10 +9296,10 @@
         "@language": "nb",
         "@value": "Familier som har eller venter et barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil trenge langvarige og sammensatte tjenester, har rett til en barnekoordinator fra kommunen. Barnekoordinatoren samordner tjenestene, gir familien oversikt og veiledning om tilbud og organisasjoner, og driver arbeidet med individuell plan. Retten varer til barnet fyller 18."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
@@ -9954,10 +9954,10 @@
         "@language": "nb",
         "@value": "Den som trenger langvarige og koordinerte helse- og omsorgstjenester, har rett til en individuell plan som samler mål, tiltak og ansvar på tvers av tjenestene. Kommunen har ansvaret når barnet får tjenester både fra kommunen og spesialisthelsetjenesten, og helseforetaket skal medvirke. Planen lages bare med samtykke."
       },
-      "owl:versionInfo": "1.2.0",
+      "owl:versionInfo": "1.2.1",
       "dct:modified": {
         "@type": "xsd:date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-23"
       },
       "dct:license": {
         "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
