@@ -11,7 +11,7 @@ namespace RegelIde.Data;
 /// Ekte <see cref="IKiAgentKlient"/>-implementasjon (byggesteg 5 runde 3) mot ETHVERT OpenAI-
 /// kompatibelt chat-completions-API — ikke bundet til én bestemt leverandør. Endepunkt/modell/nøkkel
 /// er alle konfigurasjon (<c>RegelIde:KiAgent:BaseUrl</c>/<c>Modell</c>/<c>ApiKey</c>, se
-/// <c>Program.cs</c>), ikke hardkodet — en fremtidig leverandør-/modellbytte (f.eks. HostYourAI,
+/// <c>Program.cs</c>; valgfritt <c>ResonneringsInnsats</c>, sendt som <c>reasoning_effort</c>), ikke hardkodet — en fremtidig leverandør-/modellbytte (f.eks. HostYourAI,
 /// OpenRouter, eller noe helt annet som snakker samme wire-format) krever kun nye konfigverdier,
 /// aldri en kodeendring i denne klassen. Se docs/14-byggesteg5-teknisk-design.md for begrunnelsen.
 /// </summary>
@@ -56,6 +56,23 @@ public sealed class KiAgentKlientOpenAiKompatibel(
                 "RegelIde:KiAgent:ApiKey er ikke satt. Kjør 'dotnet user-secrets set \"RegelIde:KiAgent:ApiKey\" \"<nøkkel>\"' fra src/RegelIde.Api. Ingen gjettet fallback.");
         }
 
+        // Valgfri: modeller som resonnerer før de svarer (f.eks. DeepSeek-V4.1-Flash-1017) bruker mange
+        // flere tokens per kall. «none» slår det av hos HostYourAI. Ikke satt = feltet sendes ikke.
+        var resonneringsInnsats = config["RegelIde:KiAgent:ResonneringsInnsats"];
+        var kropp = new Dictionary<string, object>
+        {
+            ["model"] = modell,
+            ["messages"] = new[]
+            {
+                new { role = "system", content = systemInstruks },
+                new { role = "user", content = kontekst },
+            },
+        };
+        if (!string.IsNullOrWhiteSpace(resonneringsInnsats))
+        {
+            kropp["reasoning_effort"] = resonneringsInnsats;
+        }
+
         string responsBody;
         var forsok = 0;
         while (true)
@@ -63,15 +80,7 @@ public sealed class KiAgentKlientOpenAiKompatibel(
             forsok++;
             using var request = new HttpRequestMessage(HttpMethod.Post, baseUrl)
             {
-                Content = JsonContent.Create(new
-                {
-                    model = modell,
-                    messages = new[]
-                    {
-                        new { role = "system", content = systemInstruks },
-                        new { role = "user", content = kontekst },
-                    },
-                }),
+                Content = JsonContent.Create(kropp),
             };
             request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", apiNokkel);
 
