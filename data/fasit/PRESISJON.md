@@ -27,6 +27,8 @@ viser hvilken regel oppslaget gir.
 
 | Regel | Presisjon (Wilson 95 %) | k/n | Dato | Kilde |
 |---|---|---|---|---|
+| begrepsregister-forekomst-m1 | 0,96 (0,85–0,99) | 43/45 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra definisjonslistene, fire kriterier: begrep, term, hjemmel, eier) |
+| begrepsregister-forekomst-m11 | 1,00 (0,87–1,00) | 25/25 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra de egne definisjonsbestemmelsene) |
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
 | skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |
 | tjenestefasit-sykt-barn | 0,93 (0,86–0,96) | 103/111 | 2026-12-11 | tjenester/juristrunde/sykt-barn/runde2-utfordringer.json (før: 0,70, 69/98, runde 1) |

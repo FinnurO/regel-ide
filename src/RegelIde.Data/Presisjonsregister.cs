@@ -116,6 +116,9 @@ public static class Presisjonsfelt
 
     /// <summary>[Ny, KI-aktørsveipet 2026-12-07] En aktør som maskinen har opprettet (<c>ki-aktorsveip:brreg</c>).</summary>
     public const string Virksomhet = "virksomheter.oppdagelses_kilde";
+
+    /// <summary>[Ny, begrepsregisteret på nettsiden 2026-12-24] Et begrep som maskinen har opprettet (<c>forekomst:M1</c>, <c>forekomst:M11</c>).</summary>
+    public const string Begrep = "begreper.oppdagelses_kilde";
 }
 
 /// <summary>
@@ -173,6 +176,7 @@ public sealed record LeddMerke(string Art, string? Godkjenning, bool Kvalitetssi
     public const string ArtTjeneste = "tjeneste";
     public const string ArtSkjema = "skjema";
     public const string ArtVirksomhet = "virksomhet";
+    public const string ArtBegrep = "begrep";
 
     /// <summary>Er leddet laget av en maskin? Alt med en kilde som ikke er <c>manuell</c>; en tom kilde regnes ikke som maskinell (ingen gjetting
     /// om opphav), men har heller ingen regel.</summary>
@@ -192,6 +196,14 @@ public sealed record LeddMerke(string Art, string? Godkjenning, bool Kvalitetssi
         Spor.ErNodeKvalitetssikret(v.Godkjenning, v.OppdagelsesKilde), v.OppdagelsesKilde,
         v.Godkjenning != Strukturkanter.Godkjent && ErMaskinelt(v.OppdagelsesKilde) && v.OppdagelsesKilde != "seed",
         register.SlaOpp(Presisjonsfelt.Virksomhet, v.OppdagelsesKilde));
+
+    /// <summary>[Ny, begrepsregisteret på nettsiden 2026-12-24] Merket for et begrep, med noderegelen som for en aktør. Et begrep fra
+    /// definisjonsbestemmelsene (<c>forekomst:M1</c>/<c>forekomst:M11</c>) får målingen fra registeret. Maskinelt er det som har godkjenningen
+    /// <c>maskinelt_foreslatt</c>; nodebegreper med kilden <c>manuell:…</c> er ikke det.</summary>
+    public static LeddMerke ForBegrep(BegrepEntitet b, Presisjonsregister register) => new(ArtBegrep, b.Godkjenning,
+        Spor.ErNodeKvalitetssikret(b.Godkjenning, b.OppdagelsesKilde), b.OppdagelsesKilde,
+        b.Godkjenning == Strukturkanter.MaskineltForeslatt,
+        register.SlaOpp(Presisjonsfelt.Begrep, b.OppdagelsesKilde));
 
     /// <summary>Et skjemaforslag er alltid maskinelt (skjemareglene). Godkjenningen oversettes til samme vokabular som kantene.</summary>
     public static LeddMerke ForSkjema(string status, string regel, Presisjonsregister register) => new(ArtSkjema,

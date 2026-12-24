@@ -67,7 +67,7 @@ appen, må fila eksporteres på nytt og testen utvides i samme PR. Brukes av `fu
 ### 2. Detaljfiler — kun et STARTUTVALG
 
 Detaljfiler eksisterer bare for de konkrete eksemplene showcasen bruker. Filnavnet er alltid
-entitetens id (unntatt `begreper/oversikt.json`, som er en liten, kuratert oversikt — se under).
+entitetens id. Begrepsregisteret er komplett og står for seg selv under tabellen.
 
 | Fil | Kilde | Hva |
 |---|---|---|
@@ -76,11 +76,6 @@ entitetens id (unntatt `begreper/oversikt.json`, som er en liten, kuratert overs
 | `grupper/52dcc48d-d228-42d6-8bb1-d9397e29b734.json` | samme tre kall | «språkutviklingskommuner» (medlemsgruppe, forskriften § 1). |
 | `grupper/ea37d4ce-b7a2-439b-91b0-b79920759ddf.json` | samme tre kall | «språkvitaliseringskommuner». |
 | `grupper/86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8.json` | samme tre kall | «språkstimuleringskommuner». |
-| `begreper/oversikt.json` | `GET /api/begreper` (filtrert, se under) | Alle «ekte» SKOS-begreper (fakta-/handlingsbegrep + gruppebegrep) — virksomhets-navneformer er bevisst utelatt, de hører til virksomhetenes egne sider. |
-| `begreper/0fe408ce-125b-480c-a17d-b04b44bc70cc.json` | `GET /api/begreper/{id}` + `/brukt-i-rettskilder` | «kommunens skjønnsutøvelse ved bevilling» (alkoholloven § 1-7a). |
-| `begreper/c98ed4b3-fb01-4159-ae14-fe4cbd9a378d.json` | samme to kall | «skjenketid» (alkoholloven § 4-4). |
-| `begreper/a7fbcd03-96c4-4216-82c6-60d602bf0543.json` | samme to kall | «styrer og stedfortreder» (alkoholloven § 1-7c). |
-| `begreper/e9c77642-1c56-4152-bf60-477ea598d7b1.json` | samme to kall | «uklanderlig vandel» (alkoholloven § 1-7b). |
 | `rettskilder/<id>.json` | `GET /api/rettskilder/{id}/statistikk` | [Ny, issue #286] «Denne loven forvaltes av X virksomheter, har Y begrep, har Z tjenester» for én rettskilde (i dag: alkoholloven). Kun DATA-en — selve visningssiden er en egen sak, se issue #286. |
 | `kjeden/barnehageloven-stavanger.json` | `GET /api/kjeden/{lov}?virksomhet={kommune}&spor=ki` og `&spor=kvalitetssikret` + `/api/rettskilder/{id}/noder/oppslag` per hjemmel (steg 8, eller `-BareKjeden`) | [Ny, barnehagedemoen PR 5] Kjeden for barnehageloven og Stavanger kommune: tjenestene, hjemlene med lovtekst, premissene, statusene og hullene. Loven og kommunen er valgt med ELI og organisasjonsnummer. `opprettetAv`/`sistEndretAv` fjernes (personvern). [ENDRET, KI-sporet PR 3] `spor.ki` (KI-sporet, standard på nettsiden: også maskinelle forslag, med `merker` per ledd og målt presisjon fra `data/fasit/presisjon.json`) og `spor.kvalitetssikret` (bare godkjent eller faglig vurdert). Erstatter feltet `kjede`. |
 
@@ -89,6 +84,20 @@ Til forskjell fra de tre andre detaljlistene identifiseres rettskilder i
 hardkodet database-Guid — samme dokument har samme ELI i ALLE miljøer, så listen trenger aldri
 oppdateres når scriptet kjøres mot en annen lokal instans. Scriptet slår selv opp gjeldende Guid
 mot den allerede hentede `rettskilder/katalog.json`-listen før det kaller statistikk-endepunktet.
+
+**Begrepsregisteret** (`begreper/`, oppdraget 2026-12-24) er komplett: alle begrepene unntatt aktørenes navneformer (de hører til
+aktørsidene) og de avviste. Også de 4 423 utkastene som taggingen har laget av definisjonsbestemmelsene (`forekomst:M1` og `forekomst:M11`,
+docs/39 §4), med visningsstatus `maskinelt_foreslatt`. Eksporteres med `python -I nettside/tools/eksporter-begrepsregister.py --api <url>`
+(steg 5 i `eksporter-data.ps1` kaller det), som leser `GET /api/begreper/register` og `/register/tagget-i`.
+
+| Fil | Hva |
+|---|---|
+| `begreper/oversikt.json` | Alle begrepene på nettsiden, kort: term, kategori, visningsstatus, oppdagelseskilde, eier, rettskilden begrepet er definert i (`lovkilde`, med tittel og ELI i `lovkilder`), hjemmelen (eId-en uten rettskildens ELI foran), antall delte tagger og rettskilder, og regelen i presisjonsregisteret. Dessuten eierne med antall per status, presisjonen per regel (fra `data/fasit/presisjon.json`), terskelen og `underTerskel` (regler under 0,9 eller med nedre grense under 0,8: antall og grunn, ikke med som begreper), og oppslagene `eksempelsider` (ELI → nøkkel i `rettskilder/eksempel/`) og `klassesider` (id-er med en fil i `klasser/`). |
+| `begreper/eier/<eier>.json` | Én fil per eier (virksomhetens id, eller `ingen` for klasser, roller og områder): definisjonen, statusen i registeret, godkjenning, kunnskapsstatus, oppdagelseskilde, hjemmel, og `taggetI`: rettskildene der begrepet er tagget, med antall tagger, antall ledd og de første 25 leddene. Rettskildene står én gang per fil, i `rettskilder`. |
+
+Bare tagger med en delt kilde (fasit, mønster, KI eller forekomst) telles, som i rettskildevisningen (docs/39 §2). Hvem som opprettet eller
+endret et begrep, er ikke med. Detaljfilene per begrep-id (`begreper/<id>.json`, fire alkohollovbegreper med tekstsøk) er erstattet av
+eierfilene. Brukes av `begreper/` og av tellingen på forsiden og Om-siden.
 
 **Skjema, aktør og hjemmel** (`skjema/`, oppdraget 2026-12-23, docs/40) er komplett per kilde: alle høstede skjema i kilden, også de usikre.
 Lisens NLOD 2.0. Eksporteres med `python nettside/tools/eksporter-skjemakobling.py`, som leser rapportene fra
@@ -128,7 +137,7 @@ enkeltpersoners kontaktinformasjon. Konkret sjekket før eksport:
   personnavn (feltene `opprettetAv`/`sistEndretAv`/`behandletAv` som finnes i de underliggende
   API-svarene, og som i dette dev-miljøet er testbruker-navn som «Kari Jurist», er **ikke** tatt med
   i noen av eksportfilene).
-- `begreper/*.json` inneholder term, definisjon og lovreferanse — samme sjekk som over.
+- `begreper/**/*.json` inneholder term, definisjon, hjemmel og eier (en virksomhet) — ingen personnavn (`opprettetAv`/`sistEndretAv` er ikke med).
 - `rettskilder/katalog.json` inneholder kun metadata (tittel, kildetype, departement, eier) — ingen
   fulltekst og ingen personnavn.
 - `funn/register.json` (issue #429) inneholder tittel, påstand, vurdering, bestemmelser (ELI/eId), aktørnavn slik vurderingen skriver

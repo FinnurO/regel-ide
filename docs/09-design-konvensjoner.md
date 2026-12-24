@@ -1853,3 +1853,21 @@ egen variant.
 - **Klasse-, rolle- og områdetagger** viser kategorien med `BegrepskategoriTag` og lenker til begrepssiden, der medlemmene står (utledet medlemskap
   for «kommune», ellers M-, I-, O- og A-kantene). På nettsiden lenker de til `klasser/?id=<id>`, en ny side med medlemmene (data:
   `data/klasser/<id>.json`). Lenken til et medlem går til aktørsiden.
+
+## 67. Begrepsregisteret på nettsiden (oppdraget 2026-12-24, docs/39 §9)
+
+`nettside/begreper/` viser hele begrepsregisteret (data: `begreper/oversikt.json` og `begreper/eier/<eier>.json`, se datakontrakten).
+- **KI-sporet uten bryter.** Nettsiden viser bare KI-sporet, som skjemasiden (§66): banneret sier at de maskinelt foreslåtte begrepene ikke er
+  godkjent av et menneske, at presisjonen er målt av en KI-jurist, og terskelen i klartekst.
+- **Merket er §62-merket.** Et maskinelt foreslått begrep har «KI-forslag, 0,96 (0,85–0,99), n=45, målt av KI-jurist 24. desember 2026» på
+  begrepet. I tabellen står den korte formen («KI-forslag, 0,96 (0,85–0,99)»), med hele merket i `title`. Uten måling står «KI-forslag, ikke
+  målt» med stiplet ramme. Publisert er en `success`-pille, utkast `neutral`.
+- **Presisjonen står per regel** i en tabell over lista (begreper, presisjon med Wilson 95 % og k av n, hvem som målte og når, merknaden), og
+  «Forslag under terskel» står under den med antall og grunn, eller «Ingen» med terskelen.
+- **Filtrene** er fritekst (termen), status (publisert, maskinelt foreslått, utkast), eier (med antall) og kategori (definert i en rettskilde,
+  klasse, rolle, område). `?q=`, `?status=`, `?eier=` og `?kategori=` står i adressen. Lista viser 100 om gangen med «Vis flere».
+- **Begrepet åpnes** med `#<id>`, `#begrep-<id>` (eldre lenker fra kjeden) eller `?id=<id>`. Detaljen har definisjonen med hjemmelen som sitat
+  (lenke til paragrafen hos Lovdata, `S.lovdataLenke`), eier, statusen i registeret, kunnskapsstatus, oppdagelseskilde og «Brukt i
+  rettskildene (tagget)»: rettskildene med flest tagger først, 50 om gangen, og de første 25 leddene per rettskilde med lenke til paragrafen.
+  En rettskilde som har en eksempelside med lovteksten og taggene, lenker dit (`../rettskilder/eksempel/#<nøkkel>`), de andre til Lovdata. En
+  klasse, rolle eller et område med en klasseside har «Se medlemmene →».

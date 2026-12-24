@@ -17,7 +17,7 @@
 
 .PARAMETER BrukerId
     X-Bruker-Id-header brukt mot endepunkter som krever en innlogget testbruker (kun
-    GET /api/begreper i dette scriptet). Default er "Kari Jurist" (samme bruker
+    aktørlista og kjeden i dette scriptet; begrepsregisteret sender den videre). Default er "Kari Jurist" (samme bruker
     SamiskSprakforvaltningSeed kjører som), fra GET /api/brukere i et ferskt dev-miljø.
     Overstyr med en annen bruker-id fra ditt eget miljø om denne ikke finnes.
 
@@ -60,21 +60,15 @@ $GruppeIderForDetalj = @(
     "ea37d4ce-b7a2-439b-91b0-b79920759ddf", # språkvitaliseringskommuner
     "86eefdfb-3c5f-46e4-80ec-95ea5dc51dd8"  # språkstimuleringskommuner
 )
-$BegrepIderForDetalj = @(
-    "0fe408ce-125b-480c-a17d-b04b44bc70cc", # kommunens skjønnsutøvelse ved bevilling (alkoholloven § 1-7a)
-    "c98ed4b3-fb01-4159-ae14-fe4cbd9a378d", # skjenketid (alkoholloven § 4-4)
-    "a7fbcd03-96c4-4216-82c6-60d602bf0543", # styrer og stedfortreder (alkoholloven § 1-7c)
-    "e9c77642-1c56-4152-bf60-477ea598d7b1"  # uklanderlig vandel (alkoholloven § 1-7b)
-)
 
-# [Ny, issue #286] Rettskilder å eksportere statistikk for. Til FORSKJELL fra de tre listene over
+# [Ny, issue #286] Rettskilder å eksportere statistikk for. Til FORSKJELL fra de to listene over
 # (som alle er opake databaseGuid-er, kun gyldige mot ÉN bestemt lokal instans) identifiseres
 # rettskilder her ved sin ELI — en stabil, offentlig URI som er DEN SAMME uansett hvilken lokal
 # instans/import som kjørte (samme dokument har samme ELI overalt). Scriptet slår selv opp gjeldende
 # Guid mot den allerede hentede rettskilder-katalogen (steg [1/7] under) — ingen hardkodet Guid å
 # holde i synk, og scriptet kjører uendret mot enhver instans som har dokumentet importert.
 $RettskilderEliForDetalj = @(
-    "https://lovdata.no/eli/lov/1989/06/02/27/nor" # alkoholloven — samme rettskilde begrep-detaljfilene over er hentet fra
+    "https://lovdata.no/eli/lov/1989/06/02/27/nor" # alkoholloven
 )
 
 function Get-Api {
@@ -347,28 +341,16 @@ foreach ($id in $GruppeIderForDetalj) {
 }
 
 # ---------------------------------------------------------------------------------------------
-# 4. Begrep-oversikt + detaljfiler (krever X-Bruker-Id)
+# 4. Begrepsregisteret
+# [ENDRET, begrepsregisteret på nettsiden, 2026-12-24] Hele registeret, også utkastene fra definisjonsbestemmelsene, eksporteres nå med
+# nettside/tools/eksporter-begrepsregister.py (GET /api/begreper/register og /register/tagget-i): én oversikt og én fil per eier. Steget
+# kaller det scriptet, så oversikt.json aldri skrives i det gamle formatet. Detaljfilene per begrep-id er borte; siden leser eierfilene.
 # ---------------------------------------------------------------------------------------------
-Write-Host "`n[5/7] Begreper-oversikt + detaljfiler ($($BegrepIderForDetalj.Count) stk)" -ForegroundColor Cyan
-$alleBegreper = Get-Api "/api/begreper" -MedBrukerHeader
-$skosBegreper = $alleBegreper | Where-Object { -not $_.begrepskategori -or $_.begrepskategori -eq "gruppe" }
-Write-JsonFile -RelPath "begreper/oversikt.json" -Data ([ordered]@{
-    "_kilde"                  = "GET /api/begreper (filtrert til fakta-/handlingsbegrep + gruppebegrep) — eksportert $(Nu)"
-    "_merk"                   = "Virksomhets-navneformer (begrepskategori='virksomhet') er UTELATT her — de hører til virksomhetenes egne sider, ikke begrepsregisteret."
-    "antall"                  = $skosBegreper.Count
-    "antallTotaltIRegisteret" = $alleBegreper.Count
-    "begreper"                = $skosBegreper
-})
-
-foreach ($id in $BegrepIderForDetalj) {
-    $detalj = Get-Api "/api/begreper/$id"
-    $bruktI = Get-Api "/api/begreper/$id/brukt-i-rettskilder"
-    $merged = [ordered]@{}
-    $detalj.PSObject.Properties | ForEach-Object { $merged[$_.Name] = $_.Value }
-    $merged["_kilde"] = "GET /api/begreper/{id} + /brukt-i-rettskilder for id=$id — eksportert $(Nu)"
-    $merged["bruktIRettskilder"] = $bruktI
-    Write-JsonFile -RelPath "begreper/$id.json" -Data $merged
-}
+Write-Host "`n[5/7] Begrepsregisteret (eksporter-begrepsregister.py)" -ForegroundColor Cyan
+$begrepArgs = @("-I", (Join-Path $PSScriptRoot "eksporter-begrepsregister.py"), "--api", $BaseUrl)
+if ($BrukerId) { $begrepArgs += @("--bruker-id", $BrukerId) }
+& python @begrepArgs
+if ($LASTEXITCODE -ne 0) { throw "eksporter-begrepsregister.py feilet (exit $LASTEXITCODE)" }
 
 # ---------------------------------------------------------------------------------------------
 # 5. Rettskilde-statistikk-detaljfiler (issue #286) — «Denne loven forvaltes av X virksomheter,

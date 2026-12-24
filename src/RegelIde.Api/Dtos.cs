@@ -780,6 +780,17 @@ public sealed record BegrepDto(
     };
 }
 
+/// <summary>[Ny, begrepsregisteret på nettsiden 2026-12-24] Én rad i <c>GET /api/begreper/register</c>: begrepet, statusen slik registeret viser
+/// den (<c>publisert</c>, <c>maskinelt_foreslatt</c> eller statusen), eieren, rettskilden begrepet er definert i, antall delte tagger og
+/// rettskilder, og merket med målt presisjon (docs/09 §62).</summary>
+public sealed record BegrepsregisterRadDto(
+    BegrepDto Begrep, string Visningsstatus, BegrepsregisterEier? Eier, BegrepsregisterRettskilde? Lovkilde, int AntallTagger,
+    int AntallRettskilder, LeddMerkeDto Merke)
+{
+    public static BegrepsregisterRadDto Fra(BegrepsregisterRad r) => new(BegrepDto.FraEntitet(r.Begrep), r.Visningsstatus, r.Eier,
+        r.Lovkilde, r.AntallTagger, r.AntallRettskilder, LeddMerkeDto.Fra(r.Merke));
+}
+
 /// <summary>[Ny, issue #312, AC5] Svaret på GET /api/omrader/kommuner/{kommunenummer}/tilhorighet.</summary>
 public sealed record KommuneTilhorighetDto(
     OmradeVisning Kommune, IReadOnlyList<TilhorighetsrubrikkDto> Rubrikker, IReadOnlyList<OmradeVisning> Overordnede,

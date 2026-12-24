@@ -43,6 +43,7 @@ builder.Services.AddScoped<HandbokForfatterTjeneste>();
 builder.Services.AddScoped<TjenesteregisterTjeneste>();
 builder.Services.AddScoped<BegrepsregisterTjeneste>();
 builder.Services.AddScoped<BegrepBruktIRettskilderTjeneste>();
+builder.Services.AddScoped<BegrepsregisterLeseTjeneste>();
 builder.Services.AddScoped<BrukerregisterTjeneste>();
 builder.Services.AddScoped<KodelisteregisterTjeneste>();
 builder.Services.AddScoped<VirksomhetsbegrepTjeneste>();
@@ -3585,6 +3586,35 @@ begreper.MapGet("/", async (HttpRequest request, BegrepsregisterTjeneste begreps
     })
     .WithName("HentBegreper")
     .WithSummary("Lister virksomhetens egne begreper (produktkrav kap. 3.8) + alle delte virksomhets-/gruppebegrep (docs/20).");
+
+// [Ny, begrepsregisteret på nettsiden, oppdraget 2026-12-24] Et eget leseendepunkt for eksporten, så GET /api/begreper (taggvelgeren) er
+// uendret. Med utkastene fra definisjonsbestemmelsene (forekomst:M1/M11), status, oppdagelseskilde, eier, hjemmel og antall tagger. Bare lesing.
+begreper.MapGet("/register", async (string? eier, BegrepsregisterLeseTjeneste tjeneste, CancellationToken ct) =>
+    {
+        if (!TolkEier(eier, out var eierId)) return Results.BadRequest(new { feil = $"Ugyldig eier '{eier}'. Bruk en id eller «ingen»." });
+        return Results.Ok((await tjeneste.AlleAsync(eierId, ct)).Select(BegrepsregisterRadDto.Fra));
+    })
+    .WithName("HentBegrepsregisteret")
+    .WithSummary("Hele begrepsregisteret for eksport, også utkastene fra definisjonsbestemmelsene, uten aktørnavneformer og avviste. Med " +
+        "visningsstatus, eier, rettskilde, antall delte tagger og målt presisjon. ?eier=<id> eller ?eier=ingen avgrenser.");
+
+begreper.MapGet("/register/tagget-i", async (string? eier, BegrepsregisterLeseTjeneste tjeneste, CancellationToken ct) =>
+    {
+        if (!TolkEier(eier, out var eierId)) return Results.BadRequest(new { feil = $"Ugyldig eier '{eier}'. Bruk en id eller «ingen»." });
+        return Results.Ok(await tjeneste.TaggetIAsync(eierId, ct));
+    })
+    .WithName("HentBegrepsregisteretTaggetI")
+    .WithSummary("Hvor begrepene i registeret er tagget: per begrep rettskildene og leddene med antall delte tagger (fasit, mønster, KI, " +
+        "forekomst). ?eier=<id> eller ?eier=ingen avgrenser.");
+
+static bool TolkEier(string? eier, out Guid? eierId)
+{
+    eierId = null;
+    if (string.IsNullOrWhiteSpace(eier)) return true;
+    if (string.Equals(eier.Trim(), "ingen", StringComparison.OrdinalIgnoreCase)) { eierId = BegrepsregisterLeseTjeneste.UtenEier; return true; }
+    if (Guid.TryParse(eier, out var id)) { eierId = id; return true; }
+    return false;
+}
 
 begreper.MapGet("/{id:guid}", async (Guid id, BegrepsregisterTjeneste begrepsregister, CancellationToken ct) =>
     {
