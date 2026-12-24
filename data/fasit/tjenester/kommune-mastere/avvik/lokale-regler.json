@@ -51,7 +51,7 @@
    "dato": "2020-12-16",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "eb054a9e745a:va-tilknytning",
@@ -116,7 +116,7 @@
    "dato": "2020-12-14",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "727a9d2de21a:alk-salg",
@@ -220,7 +220,7 @@
    "dato": "2016-05-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "a4d75acdba7a:avl-slam",
@@ -233,7 +233,7 @@
    "dato": "2013-10-22",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "ea16cc6b22f8:va-tilknytning",
@@ -272,7 +272,7 @@
    "dato": "2020-02-03",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "75994854009f:brann-bal",
@@ -285,7 +285,7 @@
    "dato": "2021-04-19",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "bd01a653fe17:renovasjon",
@@ -337,7 +337,7 @@
    "dato": "2025-02-03",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:pbl-privat-plan."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:pbl-privat-plan."
   },
   {
    "id": "d7e4590d1e2b:pbl-tillatelse",
@@ -363,7 +363,7 @@
    "dato": "2025-04-28",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
   },
   {
    "id": "fa0bc3563334:park-beboer",
@@ -376,7 +376,7 @@
    "dato": "1994-11-02",
    "hjemmel": "vegtrafikkloven § 8 og parkeringsforskriften [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (parkering) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
+   "merknad": "Lokal forskrift (parkering) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
   },
   {
    "id": "2978910672f3:va-tilknytning",
@@ -662,7 +662,7 @@
    "dato": "2005-09-22",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "bd6c149142e5:renovasjon",
@@ -870,7 +870,7 @@
    "dato": "2025-02-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "6a4bec612807:matr-deling",
@@ -948,7 +948,7 @@
    "dato": "2024-06-18",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-bortvising."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-bortvising."
   },
   {
    "id": "add1bfa5d9d6:bhg-plass",
@@ -987,7 +987,7 @@
    "dato": "2026-06-16",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "8bb2bd71d2ea:matr-deling",
@@ -1208,7 +1208,7 @@
    "dato": "2023-03-28",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "1a6042181020:brann-feiing",
@@ -1663,7 +1663,7 @@
    "dato": "2020-11-10",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "da493a8dd86d:renovasjon",
@@ -1676,7 +1676,7 @@
    "dato": "2020-11-10",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "c8f6ef97da36:skole-permisjon",
@@ -1702,7 +1702,7 @@
    "dato": "2024-06-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "65a5973b8ee9:skole-plass",
@@ -1715,7 +1715,7 @@
    "dato": "2025-06-19",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "728e7a982e82:skole-sfo",
@@ -1728,7 +1728,7 @@
    "dato": "2024-09-09",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "b38768475181:skole-permisjon",
@@ -1741,7 +1741,7 @@
    "dato": "2024-09-09",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "795c365122d8:skole-kulturskole",
@@ -1936,7 +1936,7 @@
    "dato": "2002-07-03",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "0ef3014ce90f:brann-feiing",
@@ -2274,7 +2274,7 @@
    "dato": "2024-12-12",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "a0fcbf61348c:avl-slam",
@@ -2313,7 +2313,7 @@
    "dato": "2025-04-22",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "e83b2ebf621e:avl-slam",
@@ -2599,7 +2599,7 @@
    "dato": "2020-10-15",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "b790507990a1:bhg-plass",
@@ -2755,7 +2755,7 @@
    "dato": "2020-11-05",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "7321beca0083:pbl-tillatelse",
@@ -2781,7 +2781,7 @@
    "dato": "2024-06-12",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "d90d6dd84192:skole-permisjon",
@@ -2794,7 +2794,7 @@
    "dato": "2024-06-12",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "413014baaa06:va-tilknytning",
@@ -3353,7 +3353,7 @@
    "dato": "2019-10-17",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "ac350546e15d:brann-bal",
@@ -3366,7 +3366,7 @@
    "dato": "2020-10-15",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "0d8300f70d2b:vilt-fellingstillatelse",
@@ -3379,7 +3379,7 @@
    "dato": "2024-03-13",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "aacda2789cb7:alk-skjenk",
@@ -3392,7 +3392,7 @@
    "dato": "2020-06-11",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-skjenk."
   },
   {
    "id": "4db5d3d0e024:brann-feiing",
@@ -3405,7 +3405,7 @@
    "dato": "2019-10-17",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "26ff82ac7e60:havn-tiltak",
@@ -3418,7 +3418,7 @@
    "dato": "2023-11-14",
    "hjemmel": "havne- og farvannsloven [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (havn) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:havn-tiltak."
+   "merknad": "Lokal forskrift (havn) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:havn-tiltak."
   },
   {
    "id": "34f3abb86b3d:avl-slam",
@@ -3431,7 +3431,7 @@
    "dato": "2016-10-25",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "9766cb6202ef:renovasjon",
@@ -3444,7 +3444,7 @@
    "dato": "2019-12-19",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "ae5985a50b54:bhg-plass",
@@ -3600,7 +3600,7 @@
    "dato": "2020-11-10",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "3fa793cd0736:va-tilknytning",
@@ -3678,7 +3678,7 @@
    "dato": "2025-12-10",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "ce01c061ed66:bhg-plass",
@@ -3730,7 +3730,7 @@
    "dato": "2018-06-07",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "b0fd2421389e:vilt-fellingstillatelse",
@@ -3743,7 +3743,7 @@
    "dato": "2022-11-23",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "66570b78ec43:vilt-fellingstillatelse",
@@ -3756,7 +3756,7 @@
    "dato": "2002-05-30",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "7cda1fb53575:skole-sfo",
@@ -4289,7 +4289,7 @@
    "dato": "2022-11-09",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "af60db9138e1:skole-sfo",
@@ -4315,7 +4315,7 @@
    "dato": "2021-12-15",
    "hjemmel": "motorferdselloven § 4a [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
+   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
   },
   {
    "id": "744ead269409:brann-feiing",
@@ -4328,7 +4328,7 @@
    "dato": "2019-04-10",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "9893a7bf5e80:eskatt-klage",
@@ -4510,7 +4510,7 @@
    "dato": "2024-12-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "e70e94bfcb10:skole-permisjon",
@@ -4523,7 +4523,7 @@
    "dato": "2024-12-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "982422ed0591:renovasjon",
@@ -4549,7 +4549,7 @@
    "dato": "2026-06-27",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "bed0e2628fc9:motorferdsel",
@@ -4575,7 +4575,7 @@
    "dato": "2017-06-19",
    "hjemmel": "helse- og omsorgstjenesteloven § 3-8 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
+   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
   },
   {
    "id": "4e7c82c77069:bhg-plass",
@@ -4783,7 +4783,7 @@
    "dato": "2023-06-20",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "22b777a016ed:brann-feiing",
@@ -4887,7 +4887,7 @@
    "dato": "2019-04-09",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "d0949ee2941d:alk-skjenk",
@@ -4900,7 +4900,7 @@
    "dato": "2019-04-09",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "70bea0627edd:skole-permisjon",
@@ -4913,7 +4913,7 @@
    "dato": "2024-06-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "c05eb63df03c:skole-sfo",
@@ -4926,7 +4926,7 @@
    "dato": "2024-06-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "4e9f2527729b:renovasjon",
@@ -4939,7 +4939,7 @@
    "dato": "2026-06-27",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "ef5af88a1513:va-tilknytning",
@@ -5199,7 +5199,7 @@
    "dato": "2021-02-16",
    "hjemmel": "eigedomsskattelova § 10 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:eskatt-klage."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:eskatt-klage."
   },
   {
    "id": "e2b3f7d3b65d:va-tilknytning",
@@ -5407,7 +5407,7 @@
    "dato": "2025-06-23",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "93ee2f01a402:pbl-tillatelse",
@@ -5420,7 +5420,7 @@
    "dato": "2024-12-16",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
   },
   {
    "id": "4c4cb39c7526:bhg-plass",
@@ -5459,7 +5459,7 @@
    "dato": "2023-06-22",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "b62dfd39ac4e:va-tilknytning",
@@ -5537,7 +5537,7 @@
    "dato": "2026-10-29",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "31251facbcd9:brann-feiing",
@@ -5576,7 +5576,7 @@
    "dato": "2024-06-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "441c24a6f25c:skole-permisjon",
@@ -5589,7 +5589,7 @@
    "dato": "2024-06-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "01bfdbbcef0c:skole-bortvising",
@@ -5602,7 +5602,7 @@
    "dato": "2024-06-17",
    "hjemmel": "opplæringslova (ordensreglement) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-bortvising."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-bortvising."
   },
   {
    "id": "804b6f6c922a:bhg-plass",
@@ -5654,7 +5654,7 @@
    "dato": "2025-06-10",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "1b9d97b567bc:avl-slam",
@@ -5667,7 +5667,7 @@
    "dato": "2023-01-30",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "b748fd347a7b:bhg-plass",
@@ -5745,7 +5745,7 @@
    "dato": "2023-06-15",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-fyrverkeri-avfyring."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-fyrverkeri-avfyring."
   },
   {
    "id": "7f0689749632:va-tilknytning",
@@ -5927,7 +5927,7 @@
    "dato": "2024-02-13",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "bb958078bf3c:alk-salg",
@@ -5966,7 +5966,7 @@
    "dato": "2024-09-10",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-skjenk."
   },
   {
    "id": "faaa8f0ecc4a:alk-salg",
@@ -6226,7 +6226,7 @@
    "dato": "2024-06-14",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "28b382b43754:skole-sfo",
@@ -6317,7 +6317,7 @@
    "dato": "2026-04-30",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "903614c39db5:alk-skjenk",
@@ -6330,7 +6330,7 @@
    "dato": "2016-10-20",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-skjenk."
   },
   {
    "id": "730e2d331e68:va-tilknytning",
@@ -6447,7 +6447,7 @@
    "dato": "2021-11-25",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "a5556ec40971:va-tilknytning",
@@ -6473,7 +6473,7 @@
    "dato": "2024-02-15",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "50610c8edcb3:avl-utslipp",
@@ -6590,7 +6590,7 @@
    "dato": "2019-11-27",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "1a3201abe8b6:renovasjon",
@@ -6603,7 +6603,7 @@
    "dato": "2022-11-30",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "1936e01e9865:avl-slam",
@@ -6616,7 +6616,7 @@
    "dato": "2019-10-30",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "229b72b7eac8:skole-plass",
@@ -6668,7 +6668,7 @@
    "dato": "2013-03-12",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "2faf96b26b71:va-tilknytning",
@@ -6707,7 +6707,7 @@
    "dato": "2020-01-28",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "bfa64cdd4950:pbl-tillatelse",
@@ -6746,7 +6746,7 @@
    "dato": "2020-10-13",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "40d080a794c7:avl-utslipp",
@@ -6811,7 +6811,7 @@
    "dato": "2019-12-10",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:bhg-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:bhg-plass."
   },
   {
    "id": "cbe12a293c3d:va-tilknytning",
@@ -6863,7 +6863,7 @@
    "dato": "2020-09-08",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "f3ecc5354b68:alk-skjenk",
@@ -6876,7 +6876,7 @@
    "dato": "2020-09-08",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "2a6e477709b3:pbl-tillatelse",
@@ -6954,7 +6954,7 @@
    "dato": "2020-06-09",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "461663752db8:va-tilknytning",
@@ -7032,7 +7032,7 @@
    "dato": "2026-01-28",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "26e90928400c:bhg-plass",
@@ -7097,7 +7097,7 @@
    "dato": "2023-03-07",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "8f31351f059d:renovasjon",
@@ -7110,7 +7110,7 @@
    "dato": "2020-12-15",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "3eec769a3a49:pbl-tillatelse",
@@ -7123,7 +7123,7 @@
    "dato": "2016-12-13",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
   },
   {
    "id": "9e1eb3952474:eskatt-klage",
@@ -7188,7 +7188,7 @@
    "dato": "2024-06-04",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-feiing."
   },
   {
    "id": "b48750442ae7:va-tilknytning",
@@ -7357,7 +7357,7 @@
    "dato": "2025-12-15",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "b99871d5d85d:skole-sfo",
@@ -7422,7 +7422,7 @@
    "dato": "2018-11-26",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "46bb6e9e18a5:vilt-fellingstillatelse",
@@ -7695,7 +7695,7 @@
    "dato": "2014-06-17",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "02014dc75676:skole-bortvising",
@@ -7773,7 +7773,7 @@
    "dato": "2022-10-26",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "b24ecceb038a:renovasjon",
@@ -7799,7 +7799,7 @@
    "dato": "2004-06-02",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "95df190b44b0:va-tilknytning",
@@ -7864,7 +7864,7 @@
    "dato": "2023-03-15",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "9511db7fd595:skole-bortvising",
@@ -7955,7 +7955,7 @@
    "dato": "2023-12-13",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "439fc81c87ae:skole-sfo",
@@ -7981,7 +7981,7 @@
    "dato": "2023-12-13",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "190f241a7780:brann-feiing",
@@ -8150,7 +8150,7 @@
    "dato": "2023-06-19",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "ec098d75820a:skole-sfo",
@@ -8202,7 +8202,7 @@
    "dato": "2023-06-19",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "e17c80250c13:vilt-fellingstillatelse",
@@ -8722,7 +8722,7 @@
    "dato": "2023-11-09",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "0e8e88d02a32:bhg-plass",
@@ -8852,7 +8852,7 @@
    "dato": "2024-11-21",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "8f96eaad00ea:pbl-tillatelse",
@@ -8943,7 +8943,7 @@
    "dato": "2010-09-01",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (annet) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (annet) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "227d0a68c168:alk-salg",
@@ -9086,7 +9086,7 @@
    "dato": "2024-06-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "9d561754c7e4:alk-skjenk",
@@ -9099,7 +9099,7 @@
    "dato": "2024-06-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "7acb3be7b1fc:skole-plass",
@@ -9294,7 +9294,7 @@
    "dato": "2024-06-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "e7a1517dc79a:skole-bortvising",
@@ -9307,7 +9307,7 @@
    "dato": "2024-06-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-bortvising."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-bortvising."
   },
   {
    "id": "6d72146bdafc:renovasjon",
@@ -9320,7 +9320,7 @@
    "dato": "2024-02-08",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "3867600b7c91:skole-sfo",
@@ -9372,7 +9372,7 @@
    "dato": "2025-06-16",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "553828ce6d1b:va-tilknytning",
@@ -9502,7 +9502,7 @@
    "dato": "2024-06-20",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "3b5d3a766aa2:renovasjon",
@@ -9554,7 +9554,7 @@
    "dato": "2024-10-08",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "fd8c7782499a:renovasjon",
@@ -9567,7 +9567,7 @@
    "dato": "2017-06-13",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:renovasjon."
   },
   {
    "id": "498a412e48f9:renovasjon",
@@ -9593,7 +9593,7 @@
    "dato": "2024-03-05",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "0942d16c8313:avl-utslipp",
@@ -9606,7 +9606,7 @@
    "dato": "2021-06-23",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "fe226f62765f:va-tilknytning",
@@ -10100,7 +10100,7 @@
    "dato": "2025-04-02",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "64df47bd48e8:pbl-tillatelse",
@@ -10113,7 +10113,7 @@
    "dato": "2023-12-20",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
   },
   {
    "id": "3d4ca790ae65:bhg-plass",
@@ -10165,7 +10165,7 @@
    "dato": "2025-02-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "dd4e246a3b11:bhg-plass",
@@ -10243,7 +10243,7 @@
    "dato": "2000-05-10",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "bbca898f8d46:alk-skjenk",
@@ -10256,7 +10256,7 @@
    "dato": "2000-05-10",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "48ebab83f79e:ho-langtid",
@@ -10425,7 +10425,7 @@
    "dato": "2025-02-20",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "4e447869101e:bhg-plass",
@@ -10789,7 +10789,7 @@
    "dato": "2012-03-07",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "e1490cd478af:seksjonering",
@@ -11166,7 +11166,7 @@
    "dato": "2021-02-16",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "e51e97b83526:vilt-fellingstillatelse",
@@ -11309,7 +11309,7 @@
    "dato": "2023-10-04",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "a40c2cb19810:ho-langtid",
@@ -11322,7 +11322,7 @@
    "dato": "2017-06-21",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
+   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
   },
   {
    "id": "6c4398d5a268:avl-utslipp",
@@ -11335,7 +11335,7 @@
    "dato": "2019-01-30",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "666dd067cf3d:skole-sfo",
@@ -11361,7 +11361,7 @@
    "dato": "2024-06-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "43b7d0d553eb:bhg-plass",
@@ -11426,7 +11426,7 @@
    "dato": "2024-06-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "d768f3fc22c4:eskatt-klage",
@@ -11517,7 +11517,7 @@
    "dato": "2025-02-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "4d47cd15c310:skole-bortvising",
@@ -12076,7 +12076,7 @@
    "dato": "2024-10-02",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "2a4778977efb:skole-permisjon",
@@ -12089,7 +12089,7 @@
    "dato": "2024-10-02",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "ad4a9c2ee7a4:brann-feiing",
@@ -12154,7 +12154,7 @@
    "dato": "2022-12-07",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "311945f9bdc0:va-tilknytning",
@@ -12167,7 +12167,7 @@
    "dato": "2000-11-30",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "9974d18c1ae4:renovasjon",
@@ -12323,7 +12323,7 @@
    "dato": "2024-12-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "3a0386dd50d2:skole-permisjon",
@@ -12336,7 +12336,7 @@
    "dato": "2024-12-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "efef7fc46b2b:skole-plass",
@@ -12375,7 +12375,7 @@
    "dato": "2025-12-18",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "34197df0285a:matr-deling",
@@ -12388,7 +12388,7 @@
    "dato": "2024-12-19",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "d7c6038bd8b2:va-tilknytning",
@@ -12440,7 +12440,7 @@
    "dato": "2024-10-14",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "9c8d280fa388:pbl-tillatelse",
@@ -12830,7 +12830,7 @@
    "dato": "2023-11-09",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "dc987bb7c8ea:bhg-plass",
@@ -13454,7 +13454,7 @@
    "dato": "2018-01-31",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "87f97a0b5391:bhg-plass",
@@ -13480,7 +13480,7 @@
    "dato": "2018-06-20",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "c1a5d0868592:oljetank",
@@ -13493,7 +13493,7 @@
    "dato": "2018-06-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (annet) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:oljetank."
+   "merknad": "Lokal forskrift (annet) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:oljetank."
   },
   {
    "id": "07036770d464:renovasjon",
@@ -13506,7 +13506,7 @@
    "dato": "2018-01-31",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "3e919663e440:va-tilknytning",
@@ -13519,7 +13519,7 @@
    "dato": "2018-01-31",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "e2bd7e8ae1dd:brann-feiing",
@@ -13532,7 +13532,7 @@
    "dato": "2026-02-11",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "d0596eae75fd:avl-slam",
@@ -13545,7 +13545,7 @@
    "dato": "2018-01-31",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "509c4f30833c:skole-sfo",
@@ -13922,7 +13922,7 @@
    "dato": "2020-03-05",
    "hjemmel": "helse- og omsorgstjenesteloven § 3-8 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
+   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
   },
   {
    "id": "87543aa68345:ho-langtid",
@@ -13987,7 +13987,7 @@
    "dato": "2023-10-24",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
   },
   {
    "id": "720cac5186f8:ho-langtid",
@@ -14442,7 +14442,7 @@
    "dato": "2025-12-18",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "f9266a107da0:oljetank",
@@ -14455,7 +14455,7 @@
    "dato": "2019-03-28",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (annet) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:oljetank."
+   "merknad": "Lokal forskrift (annet) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:oljetank."
   },
   {
    "id": "31b84b82af06:avl-utslipp",
@@ -14468,7 +14468,7 @@
    "dato": "2023-12-14",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "19216df3a06a:renovasjon",
@@ -14481,7 +14481,7 @@
    "dato": "2006-10-17",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "982232c45bb9:eskatt-klage",
@@ -14663,7 +14663,7 @@
    "dato": "2016-06-20",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-skjenk."
   },
   {
    "id": "0425bb8f21d4:alk-salg",
@@ -15469,7 +15469,7 @@
    "dato": "2024-10-15",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "45c7406bf28a:skole-sfo",
@@ -15482,7 +15482,7 @@
    "dato": "2024-10-15",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "41821ee09dbe:skole-sfo",
@@ -15729,7 +15729,7 @@
    "dato": "2025-12-17",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "fc17143ad13c:pbl-tillatelse",
@@ -16210,7 +16210,7 @@
    "dato": "2022-02-17",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "9a84e4f1f7ae:skole-bortvising",
@@ -16548,7 +16548,7 @@
    "dato": "2025-01-21",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "427f261e5a93:skole-permisjon",
@@ -16561,7 +16561,7 @@
    "dato": "2024-12-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "1a890831aca1:brann-feiing",
@@ -16587,7 +16587,7 @@
    "dato": "2025-06-19",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "dcc6b56773a8:avl-slam",
@@ -16821,7 +16821,7 @@
    "dato": "2024-09-04",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
   },
   {
    "id": "682f6fb8d5ae:va-tilknytning",
@@ -16925,7 +16925,7 @@
    "dato": "2015-05-28",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "d6eb83298c0b:va-tilknytning",
@@ -16977,7 +16977,7 @@
    "dato": "2021-04-29",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "5c8aeb2e03a2:skole-sfo",
@@ -17224,7 +17224,7 @@
    "dato": "2024-06-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:serv-bevilling."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:serv-bevilling."
   },
   {
    "id": "560ad8cbd3b5:serv-bevilling",
@@ -17250,7 +17250,7 @@
    "dato": "2020-11-26",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "f38e5e03a0a7:vilt-fellingstillatelse",
@@ -17263,7 +17263,7 @@
    "dato": "2009-05-22",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "ebc938664eff:va-tilknytning",
@@ -17276,7 +17276,7 @@
    "dato": "2022-11-24",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "6d6c2d3284db:skole-sfo",
@@ -17315,7 +17315,7 @@
    "dato": "2024-12-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "dd52b06944f4:skole-sfo",
@@ -17328,7 +17328,7 @@
    "dato": "2024-12-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "c6af747ae9f3:avl-utslipp",
@@ -17432,7 +17432,7 @@
    "dato": "2024-06-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "bf679597dffe:va-tilknytning",
@@ -17900,7 +17900,7 @@
    "dato": "2020-05-13",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
+   "merknad": "Lokal forskrift (avløp) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "929e39ef91e4:skole-plass",
@@ -18004,7 +18004,7 @@
    "dato": "2026-05-07",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "9ff0b3754fba:brann-feiing",
@@ -18043,7 +18043,7 @@
    "dato": "2025-03-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "225a84a4d8bf:bhg-plass",
@@ -18082,7 +18082,7 @@
    "dato": "2026-02-12",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "61ffd4750f3b:skole-sfo",
@@ -18095,7 +18095,7 @@
    "dato": "2024-02-21",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "d723d4b416bd:pbl-tillatelse",
@@ -18212,7 +18212,7 @@
    "dato": "2021-10-28",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:renovasjon."
   },
   {
    "id": "8dd34417af3a:va-tilknytning",
@@ -18316,7 +18316,7 @@
    "dato": "2020-10-15",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "179869718895:va-tilknytning",
@@ -18329,7 +18329,7 @@
    "dato": "2024-09-12",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "01a5d176101b:pbl-tillatelse",
@@ -18420,7 +18420,7 @@
    "dato": "2024-10-31",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "4b7f9206991a:avl-slam",
@@ -18472,7 +18472,7 @@
    "dato": "2013-12-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "e9e5860f7215:pbl-tillatelse",
@@ -18511,7 +18511,7 @@
    "dato": "2018-03-15",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "f1008020b533:vilt-fellingstillatelse",
@@ -18563,7 +18563,7 @@
    "dato": "2002-05-27",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "2568def0ad06:bhg-plass",
@@ -18680,7 +18680,7 @@
    "dato": "2026-03-19",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "e8ad8228e304:alk-skjenk",
@@ -18693,7 +18693,7 @@
    "dato": "2026-03-19",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "a70c4515fdb2:skole-sfo",
@@ -18784,7 +18784,7 @@
    "dato": "2025-06-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "285131fde779:skole-sfo",
@@ -18797,7 +18797,7 @@
    "dato": "2024-06-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "1c697a3c316c:skole-plass",
@@ -18836,7 +18836,7 @@
    "dato": "2019-12-11",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "4d02c2126d94:va-tilknytning",
@@ -18875,7 +18875,7 @@
    "dato": "2017-04-27",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "04f5020b9958:va-tilknytning",
@@ -18888,7 +18888,7 @@
    "dato": "2021-04-29",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "902d51459a0b:alk-skjenk",
@@ -18914,7 +18914,7 @@
    "dato": "2024-09-12",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "be35772a02df:alk-skjenk",
@@ -18927,7 +18927,7 @@
    "dato": "2024-09-12",
    "hjemmel": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:alk-salg+alk-skjenk."
   },
   {
    "id": "734f0d1c88bd:matr-deling",
@@ -18940,7 +18940,7 @@
    "dato": "2024-10-31",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "eb4ac4bcaee2:avl-utslipp",
@@ -19057,7 +19057,7 @@
    "dato": "2024-06-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "a35698edbf4f:skole-sfo",
@@ -19070,7 +19070,7 @@
    "dato": "2025-06-11",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "f96832056d42:skole-plass",
@@ -19083,7 +19083,7 @@
    "dato": "2025-12-18",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "ad9095efc5ca:pbl-tillatelse",
@@ -19590,7 +19590,7 @@
    "dato": "2022-09-26",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "d12b0444fddf:pbl-tillatelse",
@@ -19733,7 +19733,7 @@
    "dato": "2025-11-24",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "7afe3deb7ae0:serv-bevilling",
@@ -19876,7 +19876,7 @@
    "dato": "2007-12-12",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "3f9745fdc60b:avl-utslipp",
@@ -19954,7 +19954,7 @@
    "dato": "2024-09-30",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "77fa36cef112:skole-sfo",
@@ -19967,7 +19967,7 @@
    "dato": "2024-09-30",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "69622ceffa0f:skole-plass",
@@ -20084,7 +20084,7 @@
    "dato": "2011-12-15",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "7cdfb235c385:bhg-plass",
@@ -20227,7 +20227,7 @@
    "dato": "2016-09-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:motorferdsel."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:motorferdsel."
   },
   {
    "id": "bfb9ab7791d8:motorferdsel",
@@ -20240,7 +20240,7 @@
    "dato": "2017-01-26",
    "hjemmel": "motorferdselloven § 4a [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
+   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
   },
   {
    "id": "0cbbf85e07bd:va-tilknytning",
@@ -20266,7 +20266,7 @@
    "dato": "2020-12-15",
    "hjemmel": "helse- og omsorgstjenesteloven § 3-8 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
+   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
   },
   {
    "id": "a0bb9a0503d8:avl-slam",
@@ -20279,7 +20279,7 @@
    "dato": "2020-06-23",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "50dd6afdb5c2:renovasjon",
@@ -20292,7 +20292,7 @@
    "dato": "2020-02-18",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "099802aa7af1:motorferdsel",
@@ -20305,7 +20305,7 @@
    "dato": "2016-12-13",
    "hjemmel": "motorferdselloven § 4a [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
+   "merknad": "Lokal forskrift (motorferdsel) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:motorferdsel."
   },
   {
    "id": "da747075fc19:matr-adresse",
@@ -20318,7 +20318,7 @@
    "dato": "2012-12-11",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (navn/adresse) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:matr-adresse."
+   "merknad": "Lokal forskrift (navn/adresse) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:matr-adresse."
   },
   {
    "id": "246b333ce1a1:vilt-fellingstillatelse",
@@ -20331,7 +20331,7 @@
    "dato": "2022-11-08",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "567da679e9f8:ho-langtid",
@@ -20370,7 +20370,7 @@
    "dato": "2024-06-20",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "e32fad61e232:bhg-plass",
@@ -20435,7 +20435,7 @@
    "dato": "2017-10-24",
    "hjemmel": "helse- og omsorgstjenesteloven § 3-8 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
+   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
   },
   {
    "id": "fbce938acac1:bhg-plass",
@@ -20734,7 +20734,7 @@
    "dato": "2017-10-05",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "6eac7a7e8b55:avl-slam",
@@ -20773,7 +20773,7 @@
    "dato": "2008-12-11",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:renovasjon."
   },
   {
    "id": "c30efc0a5937:bhg-plass",
@@ -20981,7 +20981,7 @@
    "dato": "2025-11-18",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "affc0ebac180:brann-feiing",
@@ -21007,7 +21007,7 @@
    "dato": "2024-10-15",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "b7a63080ced0:skole-sfo",
@@ -21020,7 +21020,7 @@
    "dato": "2024-06-18",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "ee49e2e775b9:skole-permisjon",
@@ -21033,7 +21033,7 @@
    "dato": "2024-11-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "a1d84ea8b74c:va-tilknytning",
@@ -21059,7 +21059,7 @@
    "dato": "2019-11-20",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "314d5ef8e0dc:va-tilknytning",
@@ -21228,7 +21228,7 @@
    "dato": "2006-02-01",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:lb-konsesjon."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:lb-konsesjon."
   },
   {
    "id": "855160fa34e3:lb-konsesjon",
@@ -21254,7 +21254,7 @@
    "dato": "2025-12-16",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "25e8089df2ec:skole-plass",
@@ -21345,7 +21345,7 @@
    "dato": "2023-11-28",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "00d11f9fc14b:pbl-privat-plan",
@@ -21501,7 +21501,7 @@
    "dato": "2024-06-27",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "562056301bb4:va-tilknytning",
@@ -21514,7 +21514,7 @@
    "dato": "2019-12-17",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "7d183c3ac363:bhg-plass",
@@ -21553,7 +21553,7 @@
    "dato": "2018-01-31",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "5d4398897258:skole-plass",
@@ -21566,7 +21566,7 @@
    "dato": "2024-11-13",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "dd3f8f8f54b9:pbl-tillatelse",
@@ -21605,7 +21605,7 @@
    "dato": "2024-06-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-skjenk."
+   "merknad": "Lokal forskrift (politivedtekt/ordensforskrift) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-skjenk."
   },
   {
    "id": "44cec28fe9d5:va-tilknytning",
@@ -21644,7 +21644,7 @@
    "dato": "2025-09-25",
    "hjemmel": "eigedomsskattelova § 10 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:eskatt-klage."
+   "merknad": "Lokal forskrift (gebyr/betaling) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:eskatt-klage."
   },
   {
    "id": "cb2daa3a125e:skole-sfo",
@@ -21657,7 +21657,7 @@
    "dato": "2024-06-27",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "c436d26117ea:skole-permisjon",
@@ -21670,7 +21670,7 @@
    "dato": "2024-06-27",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "bf3f684a616f:vilt-fellingstillatelse",
@@ -21683,7 +21683,7 @@
    "dato": "2023-10-26",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
+   "merknad": "Lokal forskrift (landbruk/skog) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:vilt-fellingstillatelse."
   },
   {
    "id": "697384ca61f1:brann-feiing",
@@ -21696,7 +21696,7 @@
    "dato": "2022-12-08",
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+   "merknad": "Lokal forskrift (feiing/brann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
   },
   {
    "id": "8dd8cda62264:ho-langtid",
@@ -21709,7 +21709,7 @@
    "dato": "2021-09-30",
    "hjemmel": "helse- og omsorgstjenesteloven § 3-8 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
+   "merknad": "Lokal forskrift (helse og omsorg (tildeling, egenbetaling)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:ho-langtid."
   },
   {
    "id": "545e6030b2aa:skole-plass",
@@ -21722,7 +21722,7 @@
    "dato": "2021-06-24",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "d2f368c00a20:renovasjon",
@@ -21735,7 +21735,7 @@
    "dato": "2020-12-17",
    "hjemmel": "forurensningsloven § 30 og § 34 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:renovasjon."
   },
   {
    "id": "d5119fe3b92f:va-tilknytning",
@@ -21748,7 +21748,7 @@
    "dato": "2013-03-14",
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+   "merknad": "Lokal forskrift (vann) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
   },
   {
    "id": "b986789a1673:brann-bal",
@@ -21761,7 +21761,7 @@
    "dato": "2006-03-16",
    "hjemmel": "brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften) [utledet, usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
+   "merknad": "Lokal forskrift (renovasjon/avfall) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:brann-bal."
   },
   {
    "id": "98e6165d97ff:avl-slam",
@@ -21774,7 +21774,7 @@
    "dato": "2004-06-24",
    "hjemmel": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
+   "merknad": "Lokal forskrift (slam) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:avl-slam."
   },
   {
    "id": "6c94b67a8169:pbl-tillatelse",
@@ -21865,7 +21865,7 @@
    "dato": "2024-11-06",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "04fe05e93f40:skole-sfo",
@@ -21878,7 +21878,7 @@
    "dato": "2024-11-06",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "47f349a02d04:skole-plass",
@@ -21891,7 +21891,7 @@
    "dato": "2024-11-06",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "82e0ad228023:ho-langtid",
@@ -22151,7 +22151,7 @@
    "dato": "2024-06-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "4b55e5d38e2d:skole-permisjon",
@@ -22164,7 +22164,7 @@
    "dato": "2024-06-19",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "50365ec42131:skole-kulturskole",
@@ -22268,7 +22268,7 @@
    "dato": "2023-06-08",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "709ab0a371b7:va-tilknytning",
@@ -22398,7 +22398,7 @@
    "dato": "2024-12-05",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
    "id": "04da4de24033:skole-sfo",
@@ -22411,7 +22411,7 @@
    "dato": "2024-12-05",
    "hjemmel": null,
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
    "id": "cc0161cc2ec5:skole-plass",
@@ -22437,7 +22437,7 @@
    "dato": "2022-08-24",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "73282b4d3bda:skole-plass",
@@ -22450,7 +22450,7 @@
    "dato": "2025-12-04",
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
-   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-27). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+   "merknad": "Lokal forskrift (barnehage/skole (vedtekter, skolekretser, opptak)) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal forskrift 0,98 og kobling 0,95 (n=60, frø 20261228, 2026-12-24). Hjemmelen er ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
   },
   {
    "id": "ec171a807c3e:renovasjon",

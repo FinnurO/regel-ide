@@ -1,5 +1,5 @@
 {
- "beskrivelse": "Modellererens avgjørelser i hjemmelsrunden 2026-12-27: hva som er rettet i rettelser.json, per master. Juristenes vurderinger står i runde1-g1..g5.json og replikkene i runde2-g3.json. Felt: hjemmel, lf (hjemmel for lokal forskrift; null = fjernet), pris (lokal pris), fjern_pris, niva, skjonn (lokalt skjønn), merknad.",
+ "beskrivelse": "Modellererens avgjørelser i hjemmelsrunden 2026-12-24: hva som er rettet i rettelser.json, per master. Juristenes vurderinger står i runde1-g1..g5.json og replikkene i runde2-g3.json. Felt: hjemmel, lf (hjemmel for lokal forskrift; null = fjernet), pris (lokal pris), fjern_pris, niva, skjonn (lokalt skjønn), merknad.",
  "beslutninger": {
   "skole-heimeopplaering": {
    "hjemmel": "opplæringslova § 22-5"
@@ -67,14 +67,14 @@
   "bhg-disp-pedagognorm": {
    "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2",
    "lf": "barnehageloven, leddet om kommunens forskrift om pedagogisk bemanning (overskrevet ved en inkurie ved lov 19. juni 2026 nr. 59, jf. vakten, ingen hjemmel i kraft per 2026-12-24)",
-   "merknad": "Hjemmelsrunden 2026-12-27 (runde 2, enige): hjemmelen for lokal forskrift kobles ikke lenger til bhl. § 25 tredje ledd, som i korpuset gjelder klagenemnd for yrkeskvalifikasjoner. Nivået og vakten står etter juristrundens avgjørelse."
+   "merknad": "Hjemmelsrunden 2026-12-24 (runde 2, enige): hjemmelen for lokal forskrift kobles ikke lenger til bhl. § 25 tredje ledd, som i korpuset gjelder klagenemnd for yrkeskvalifikasjoner. Nivået og vakten står etter juristrundens avgjørelse."
   },
   "bhg-disp-grunnbemanning": {
    "hjemmel": "bhl § 26 tredje ledd"
   },
   "bolig-tilskudd": {
    "hjemmel": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)",
-   "merknad": "Hjemmelsrunden 2026-12-27 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning."
+   "merknad": "Hjemmelsrunden 2026-12-24 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning."
   },
   "bv-fosterhjem": {
    "hjemmel": "bvl § 9-5, § 9-6, § 9-10; fosterhjemsforskriften § 6, § 16, § 19"
@@ -110,7 +110,7 @@
     "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 9-2 andre ledd",
     "form": "forskrift"
    },
-   "merknad": "Hjemmelsrunden 2026-12-27: ingen hjemmel for lokal forskrift om selve handelstillatelsen (bevl. § 43 første ledd bokstav e gir departementet hjemmel, og gjelder bruk); den lokale gebyrforskriften er fasetten lokal pris."
+   "merknad": "Hjemmelsrunden 2026-12-24: ingen hjemmel for lokal forskrift om selve handelstillatelsen (bevl. § 43 første ledd bokstav e gir departementet hjemmel, og gjelder bruk); den lokale gebyrforskriften er fasetten lokal pris."
   },
   "brann-fyrverkeri-avfyring": {
    "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd",
@@ -155,12 +155,12 @@
   },
   "matr-sammenslaing": {
    "fjern_pris": true,
-   "merknad": "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav a (hjemmelsrunden 2026-12-27)."
+   "merknad": "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav a (hjemmelsrunden 2026-12-24)."
   },
   "matr-adresse": {
    "fjern_pris": true,
    "lf": "matrikkellova § 21 andre ledd; matrikkelforskriften § 59",
-   "merknad": "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav c (hjemmelsrunden 2026-12-27)."
+   "merknad": "Gebyrfritt: matrikkelforskriften § 16 andre ledd bokstav c (hjemmelsrunden 2026-12-24)."
   },
   "matr-eiendomsinfo": {
    "hjemmel": "matrikkellova § 29 første ledd, § 30, § 32 andre ledd; matrikkelforskriften § 11",
