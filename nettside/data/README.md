@@ -108,6 +108,16 @@ Lisens NLOD 2.0. Eksporteres med `python nettside/tools/eksporter-skjemakobling.
 | `skjema/register.json` | `eksporter-skjemakobling.py` | Kildene med tallene (`koblet`, `aktor` = aktøren sikker og hjemmelen usikker, `usikker` = aktøren usikker), presisjonen per lag fra `data/fasit/presisjon.json` (`skjemakobling-<kilde>-aktor/-hjemmel`), terskelen i klartekst og uklarhetene (`data/fasit/skjema/uklarheter.json`). |
 | `skjema/<kilde>.json` | samme | Ett element per skjema: navn, lenke, tema, art, `status`, aktørene (virksomhets-id, navn, orgnr; id-en lenker til `aktorer/`), hjemlene (full eId, etikett, rettskilde), grunnen til usikkerhet per lag, KI-ens begrunnelse og regelen. Kommunene (kilde 5) skal deles per aktør. |
 
+**Kommunenes tjenester** (`kommunetjenester/`, oppdraget 2026-12-24, docs/41) er komplett: alle masterne, tilleggstypene og kommunene.
+Lisens NLOD 2.0. Eksporteres med `python nettside/tools/eksporter-kommunetjenester.py`, som bare leser filer i repoet: fasitfila
+`data/fasit/tjenester/kommune-mastere.json`, kommunenes skjema i forarbeidet (tildelt med samme regler som importen, `tildeling.py`) og
+`data/fasit/tjenester/kommune-mastere/avvik/lokale-regler-oversikt.json`. Ingen database, ingen API.
+
+| Fil | Kilde | Innhold |
+|---|---|---|
+| `kommunetjenester/oversikt.json` | `eksporter-kommunetjenester.py` | Masterne (formål, resultat, målgruppe, hjemmel med ELI per paragraf, myndighetskilde, variasjonsnivå med hjemmel for lokal forskrift og lokalt skjønn, lokal pris, vakter, måling per dimensjon, ytre lister, dekning), tilleggstypene med antall kommuner, kandidatene som er tatt ut, uklarhetene, tellerne, de ytre listene («ca. 200») og kommunene (kommunenummer, navn, orgnr, antall skjema og mulige lokale regler, fil). |
+| `kommunetjenester/kommuner/<kommunenummer>.json` | samme | Kommunens skjema per master og tilleggstype (navn og lenke), og de mulige lokale reglene fra kommunens egne nettsider: bare tittel, kildetype, tjenesteområde, hjemmel, dato, kilde-URL og masterne de er koblet til. Teksten i reglene publiseres ikke, og gyldigheten er ikke kontrollert. |
+
 ## Slik legger du til en ny detaljfil
 
 1. Finn id-en til entiteten du vil legge til (fra den relevante katalogfilen, eller

@@ -1,0 +1,172 @@
+"""Eksporterer kommunenes tjenester (felles mastere for gruppen «kommunene», docs/41) til nettsiden.
+
+  python nettside/tools/eksporter-kommunetjenester.py
+
+Leser bare filer i repoet, ingen database og ingen API:
+- data/fasit/tjenester/kommune-mastere.json (masterne, tilleggstypene, uklarhetene, målingen og tallene);
+- data/fasit/skjema/forarbeid/kommune_tjeneste/eiere.json (kommunenes skjema), tildelt med samme regler som importen
+  (data/fasit/tjenester/kommune-mastere/tildeling.py);
+- data/fasit/tjenester/kommune-mastere/avvik/lokale-regler-oversikt.json (mulige lokale regler fra kommunenes egne nettsider, bare
+  metadata: tittel, dato, kildetype, hjemmel, tjenesteområde og kilde-URL; tekstene publiseres ikke).
+
+Skriver nettside/data/kommunetjenester/:
+- oversikt.json: masterne og tilleggstypene med formål, resultat, hjemmel, variasjonsnivå, måling og dekning; uklarhetene; tellerne og
+  sammenligningen med de ytre listene («ca. 200»); kommunene (antall skjema, mastere og mulige lokale regler, fil);
+- kommuner/<kommunenummer>.json: kommunens skjema per master og tilleggstype og de mulige lokale reglene.
+
+Ingen personnavn (samme sperre som de andre eksportene). Bare standardbiblioteket.
+"""
+import collections
+import json
+import re
+import sys
+from pathlib import Path
+
+ROT = Path(__file__).resolve().parents[2]
+MAPPE = ROT / "data" / "fasit" / "tjenester" / "kommune-mastere"
+FASIT = MAPPE.parent / "kommune-mastere.json"
+EIERE = ROT / "data" / "fasit" / "skjema" / "forarbeid" / "kommune_tjeneste" / "eiere.json"
+LOKALE = MAPPE / "avvik" / "lokale-regler-oversikt.json"
+UT = ROT / "nettside" / "data" / "kommunetjenester"
+LISENS = "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)"
+SPERRET = re.compile(r"johann|olafsson|finnur", re.IGNORECASE)
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(MAPPE))
+from tildeling import bygg_indeks, tildel  # noqa: E402
+
+# De ytre listene, fra forarbeidet (kommune-mastere/forarbeid/ytre-lister.md). Hva hver liste teller, og hvorfor tallet ikke er vårt.
+YTRE = [
+    {"kilde": "KF Tjenestebeskrivelser (tidligere Nasjonal tjenestekatalog), Stords uttrekk", "tall": "197 (over 220 i katalogen)",
+     "teller": "Innbyggerrettede beskrivelser, også statlige ordninger, frivillige tilbud og rene informasjonssider",
+     "forhold": "157 av 197 navn er koblet til en kandidat. Uten de statlige, frivillige og rene informasjonssidene er det ca. 155 kommunale, "
+                "lovregulerte beskrivelser. Dette er nok kilden til «ca. 200»."},
+    {"kilde": "NOU 2023: 9 Generalistkommunesystemet, vedlegg 3", "tall": "minst 450 i lov og 550 i forskrift",
+     "teller": "Plikter i lov og forskrift, også interne plikter uten innbyggertjeneste", "forhold": "Finere enn tjenester. Alle 15 områdene har minst én master."},
+    {"kilde": "Suomi.fi PTV (Finland), grunnbeskrivelser", "tall": "284 kommunale eller regionale",
+     "teller": "Nasjonale tjenestebeskrivelser med lovkobling, som kommunene knytter lokale beskrivelser til",
+     "forhold": "Samme modell som «master med lokale avvik». Helse og sosial ligger hos velferdsområdene, så innholdet avviker."},
+    {"kilde": "IPLOS/KPR-tjenestetyper (SSB)", "tall": "27 koder", "teller": "Vedtakstyper i helse og omsorg",
+     "forhold": "12 helse- og omsorgsmastere har en kode. Noen koder er slått sammen per vedtakstype."},
+    {"kilde": "KOSTRA-funksjoner (SSB)", "tall": "65", "teller": "Regnskapsfunksjoner", "forhold": "Bare et grovt økonomisk fasett."},
+    {"kilde": "Felles datakatalog (CPSV-AP-NO)", "tall": "135 kommunale av 1 613", "teller": "Publiserte tjenester, nesten alle fra to kommuner",
+     "forhold": "Viser hullet: det finnes ingen felles, publisert liste."},
+]
+
+# Uklarheter fra biblioteket over lokale regler (koordinatorens bindende rammer 2026-12-24, punkt 5).
+LOKALE_UKLARHETER = [
+    {"tema": "Lokale regler: kommuner uten treff", "tekst": "28 kommuner ga ingen treff, fordi sidene bygges med JavaScript eller sitemap mangler "
+     "trefford. Bærum svarte 403, og Vadsø ga SSL-feil. Mangler en lokal regel her, betyr det ikke at kommunen ikke har den.", "kilde": "biblioteket over lokale regler"},
+    {"tema": "Lokale regler: interkommunale selskaper", "tekst": "Felles forskrifter fra interkommunale selskaper (renovasjon, brann, vann) er ikke "
+     "dekket systematisk. De er bare med når kommunen lenker direkte til dem.", "kilde": "biblioteket over lokale regler"},
+    {"tema": "Lokale regler: gyldighet", "tekst": "Skriptet ser ikke om en regel er opphevet eller endret. Kommunene viser ofte også eldre regulativ. "
+     "Datoen er vedtaks- eller id-dato, ikke ikrafttredelse.", "kilde": "biblioteket over lokale regler"},
+]
+
+
+def sjekk(tekst):
+    if SPERRET.search(tekst):
+        raise SystemExit("Personnavn i eksporten. Stopper.")
+
+
+def main():
+    fasit = json.loads(FASIT.read_text(encoding="utf-8"))
+    eiere = json.loads(EIERE.read_text(encoding="utf-8"))
+    lokale = json.loads(LOKALE.read_text(encoding="utf-8")) if LOKALE.exists() else {"poster": [], "teller": {}, "per_master": {}}
+    indeks = bygg_indeks(fasit)
+
+    # Kommunene: SSB-navnene fra biblioteket og navnene og orgnr fra forarbeidet, med kommunenummeret som nøkkel.
+    kommuner = {}
+    for a in eiere["aktorer"].values():
+        if a.get("forvaltningsniva") == "kommune" and a.get("kommunenummer"):
+            kommuner[a["kommunenummer"]] = {"kommunenummer": a["kommunenummer"], "navn": a["navn"].title().replace(" Kommune", " kommune"),
+                                            "orgnr": a.get("organisasjonsnummer")}
+    for p in lokale["poster"]:
+        kommuner.setdefault(p["kommunenummer"], {"kommunenummer": p["kommunenummer"], "navn": p["kommune"], "orgnr": None})
+    aktor_knr = {aid: a.get("kommunenummer") for aid, a in eiere["aktorer"].items()}
+
+    per_kommune = collections.defaultdict(lambda: collections.defaultdict(list))
+    kommuner_per_mal = collections.defaultdict(set)
+    for s in eiere["skjema"]:
+        knr = aktor_knr.get(s["aktor_id"])
+        if not knr:
+            continue
+        mal, _, _ = tildel(indeks, s["handling_id"], s["navn"], s["klynge_id"])
+        for m in mal:
+            per_kommune[knr][m].append({"navn": s["navn"], "url": s["url"]})
+            kommuner_per_mal[m].add(knr)
+
+    regler_per_kommune = collections.defaultdict(list)
+    kommuner_med_regel = collections.defaultdict(set)
+    for p in lokale["poster"]:
+        regler_per_kommune[p["kommunenummer"]].append({k: p[k] for k in ("tittel", "kildetype", "tjenesteomrade", "hjemmel", "dato", "kilde_url", "mastere")})
+        for m in p["mastere"]:
+            kommuner_med_regel[m].add(p["kommunenummer"])
+
+    def lenker(hjemler):
+        """Hjemlene som ELI med paragraf (siden lager lenken til paragrafen med S.lovdataLenke). Uten kjent kilde: ingen lenke."""
+        ut = []
+        for h in hjemler:
+            eli = fasit["kilder"].get(h["kilde"])
+            if eli:
+                par = h["eid"].split("/")[0]
+                ut.append({"etikett": par.replace("§", "§ "), "eli": eli + "/" + par})
+        return ut
+
+    def master(m):
+        lv = m["lokal_variasjon"]
+        return {
+            "id": m["id"], "tittel": m["tittel"], "omrade": m["omrade"], "pliktart": m["pliktart"], "lovpalagt": m["lovpalagt"],
+            "myndighetskilde": m["myndighetskilde"], "formal": m["formal"], "resultat": m["resultat"], "malgruppe": m["malgruppe"],
+            "hjemmel": m["hjemmel_tekst"], "hjemler": lenker(m["hjemler"]), "niva": lv["niva"], "hjemmel_lokal_forskrift": lv["hjemmel_lokal_forskrift"],
+            "lokalt_skjonn": lv["lokalt_skjonn"], "styres_av_lokal_plan": lv["styres_av_lokal_plan"], "lokal_pris": m["lokal_pris"],
+            "betinget": m["betinget"], "vakter": m["vakter"], "maling": m["maling"], "ytre_lister": m["ytre_lister"], "merknader": m["merknader"],
+            "rettet": m["rettet_i_juristrunden"] or m["rettet_etter_maling"],
+            "kommuner_med_skjema": len(kommuner_per_mal[m["id"]]), "skjema": sum(len(per_kommune[k][m["id"]]) for k in kommuner_per_mal[m["id"]]),
+            "kommuner_med_lokal_regel": len(kommuner_med_regel[m["id"]]),
+        }
+
+    def tillegg(t):
+        return {"id": t["id"], "tittel": t["tittel"], "merke": t.get("merke", "ikke lovpålagt"), "merknader": t.get("merknader", []),
+                "kommuner_med_skjema": len(kommuner_per_mal[t["id"]]), "skjema": sum(len(per_kommune[k][t["id"]]) for k in kommuner_per_mal[t["id"]])}
+
+    UT.mkdir(parents=True, exist_ok=True)
+    (UT / "kommuner").mkdir(exist_ok=True)
+    for f in (UT / "kommuner").glob("*.json"):
+        f.unlink()
+    liste = []
+    for knr in sorted(kommuner):
+        k = kommuner[knr]
+        skjema = per_kommune.get(knr, {})
+        regler = regler_per_kommune.get(knr, [])
+        if skjema or regler:
+            data = {"kommunenummer": knr, "navn": k["navn"], "orgnr": k["orgnr"], "skjema": {m: v for m, v in sorted(skjema.items())}, "lokale_regler": regler}
+            tekst = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+            sjekk(tekst)
+            (UT / "kommuner" / f"{knr}.json").write_text(tekst + "\n", encoding="utf-8")
+        liste.append({**k, "mastere_med_skjema": len(skjema), "skjema": sum(len(v) for v in skjema.values()), "lokale_regler": len(regler),
+                      "fil": f"kommuner/{knr}.json" if (skjema or regler) else None})
+
+    t = fasit["teller"]
+    oversikt = {
+        "lisens": LISENS, "generert_fra": "data/fasit/tjenester/kommune-mastere.json", "beskrivelse": fasit["beskrivelse"],
+        "kornethetsregel": fasit["kornethetsregel"], "maling": fasit["maling"], "teller": t,
+        "mastere": [master(m) for m in fasit["mastere"]],
+        "tilleggstyper": [tillegg(x) for x in fasit["tilleggstyper"]],
+        "ikke_mastere": [{"id": x.get("id"), "tittel": x.get("tittel"), "kategori": x.get("pliktart"), "under": x.get("under"), "grunn": x.get("grunn")}
+                         for x in fasit["ikke_mastere"]],
+        "uklarheter": fasit["uklarheter"] + LOKALE_UKLARHETER,
+        "ytre_lister": YTRE,
+        "lokale_regler": {"teller": lokale.get("teller", {}), "per_master": lokale.get("per_master", {}), "kontroll": lokale.get("kontroll"),
+                          "mulige_nivafeil": lokale.get("mulige_nivafeil", {}), "poster": len(lokale["poster"])},
+        "kommuner": liste,
+    }
+    tekst = json.dumps(oversikt, ensure_ascii=False, separators=(",", ":"))
+    sjekk(tekst)
+    (UT / "oversikt.json").write_text(tekst + "\n", encoding="utf-8")
+    print(f"{len(oversikt['mastere'])} mastere, {len(oversikt['tilleggstyper'])} tilleggstyper, {len(liste)} kommuner, "
+          f"{sum(1 for x in liste if x['fil'])} kommunefiler, {len(lokale['poster'])} mulige lokale regler")
+
+
+if __name__ == "__main__":
+    main()

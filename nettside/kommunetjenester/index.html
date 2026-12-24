@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kommunenes tjenester — DigRett showcase</title>
+<meta name="description" content="Felles mastertjenester for alle kommunene: formål, resultat, hjemmel og hvor mye som kan variere lokalt, med kommunenes skjema, mulige lokale regler og tilleggstjenester.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/kommunetjenester/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../aktorer/">Aktører</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap page-head">
+    <span class="eyebrow">Kommunenes tjenester</span>
+    <h1>Hvilke tjenester skal alle kommunene tilby, og hva kan variere?</h1>
+    <p class="lead">Én felles beskrivelse per lovpålagt tjeneste, for hele gruppen «kommunene»: formålet, resultatet og hjemmelen er like over hele landet. Det som varierer, er vilkårene: noen tjenester er like i hele landet, noen gir kommunen et skjønn, og noen kan eller skal ha en lokal forskrift. Kommunene har også egne tilleggstjenester, som stipend og tilskudd, som ikke er lovpålagt. Alt her er maskinelle forslag, og ingenting er godkjent av et menneske.</p>
+  </div>
+
+  <!-- [Ny, kommunale mastertjenester 2026-12-24, docs/41] Data: nettside/data/kommunetjenester/ (nettside/tools/eksporter-kommunetjenester.py fra
+       data/fasit/tjenester/kommune-mastere.json, kommunenes skjema i forarbeidet og biblioteket over lokale regler, bare metadata). -->
+  <div class="wrap">
+    <p class="fine" id="eksportert">Laster eksporten …</p>
+    <div class="spor-banner" data-spor="ki" role="status">
+      <strong>KI-sporet: maskinelt laget, ikke kvalitetssikret.</strong>
+      <span class="meta" id="terskel"></span>
+    </div>
+  </div>
+  <style>
+    .spor-banner{ display:flex; flex-direction:column; gap: var(--ds-size-1); padding: var(--ds-size-3) var(--ds-size-4); margin-block: var(--ds-size-4);
+      border-radius: var(--ds-border-radius-md); background: var(--ds-color-warning-surface-tinted); border:1px solid var(--ds-color-warning-border-default); }
+    .kt-tabell td{ vertical-align: top; }
+    .kt-tabell .meta, .data-table .meta{ display:block; font-size: var(--ds-body-xs-font-size); color: var(--ds-color-text-subtle); }
+    .kt-tabell details{ margin-top: var(--ds-size-1); }
+    .kt-tabell details p{ margin: var(--ds-size-1) 0; font-size: var(--ds-body-sm-font-size); }
+    .pill[data-tone="stiplet"]{ border:1px dashed var(--ds-color-neutral-border-default); color: var(--ds-color-text-subtle); }
+    .tall-rad{ display:flex; flex-wrap:wrap; gap: var(--ds-size-4); margin: var(--ds-size-4) 0; }
+    .tall-rad div{ padding: var(--ds-size-3) var(--ds-size-4); border:1px solid var(--ds-color-neutral-border-subtle); border-radius: var(--ds-border-radius-md); min-width: 10rem; }
+    .tall-rad strong{ display:block; font-size: var(--ds-heading-md-font-size); }
+    .uklarhet{ margin: 0 0 var(--ds-size-4); padding: var(--ds-size-4); border:1px solid var(--ds-color-neutral-border-subtle); border-radius: var(--ds-border-radius-md); }
+    .uklarhet h3{ margin: 0 0 var(--ds-size-2); }
+  </style>
+
+  <section class="section" id="telleren">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Telleren</span>
+        <h2>Hvorfor ikke «ca. 200»?</h2>
+        <p id="teller-tekst"></p>
+      </div>
+      <div class="tall-rad" id="tall"></div>
+      <div class="table-scroll">
+        <table class="ds-table data-table kt-tabell" id="ytre-tabell">
+          <thead><tr><th scope="col">Ytre liste</th><th scope="col">Tall</th><th scope="col">Hva den teller</th><th scope="col">Mot våre mastere</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="presisjon">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Presisjonen</span>
+        <h2>Hvor sikre er forslagene?</h2>
+        <p>To juristagenter (KI) har vurdert et fast utvalg hver for seg, uten å se hverandres svar. Et forslag teller som riktig bare når begge sier riktig; «usikker» teller som feil. Terskelen for «sikker» er presisjon minst 0,9 og nedre grense (Wilson, 95 %) minst 0,8. Ingen av målene holder terskelen, så alt står som usikkert, og koblingen av skjema til mastere er et forslag, ikke en kobling.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table data-table" id="maling-tabell">
+          <thead><tr><th scope="col">Hva er målt</th><th scope="col">Presisjon (Wilson 95 %)</th><th scope="col">Riktige</th><th scope="col">Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mastere">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Masterne</span>
+        <h2>De felles tjenestene</h2>
+        <p>Én rad per lovpålagt tjeneste eller kompetanse (en ordning kommunen kan velge å ha). Variasjonen sier hvor mye vilkårene kan variere: «Lik i hele landet», «Lokalt skjønn» (kommunen vurderer innenfor loven), «Kan ha lokal forskrift» eller «Skal ha lokal forskrift». Lokal pris (gebyrregulativ) er et eget fasett og påvirker ikke variasjonsnivået. Dekningen er antallet kommuner med skjema som er foreslått koblet, og med en mulig lokal regel.</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" class="filter-input" id="q" placeholder="Søk i tjeneste, formål eller hjemmel …" aria-label="Søk i masterne">
+        <select class="filter-select" id="f-omrade" aria-label="Filtrer på område"><option value="">Alle områder</option></select>
+        <select class="filter-select" id="f-niva" aria-label="Filtrer på variasjon"><option value="">All variasjon</option></select>
+        <select class="filter-select" id="f-plikt" aria-label="Filtrer på pliktart">
+          <option value="">Lovpålagte og kompetanser</option><option value="plikt">Lovpålagte</option><option value="kompetanse">Kompetanser</option>
+        </select>
+        <span class="filter-count" id="m-antall"></span>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table data-table kt-tabell" id="m-tabell">
+          <thead><tr><th scope="col">Tjeneste</th><th scope="col">Hjemmel</th><th scope="col">Variasjon</th><th scope="col">Dekning</th><th scope="col">Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kommune">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Kommunen</span>
+        <h2>Velg en kommune</h2>
+        <p>Alle masterne gjelder alle kommunene. Her står de der kommunen har skjema som er foreslått koblet, eller en mulig lokal regel fra kommunens egne nettsider. De lokale reglene er bare metadata (tittel, dato, kildetype, hjemmel, tjenesteområde og lenke til kommunens side); gyldigheten er ikke kontrollert.</p>
+      </div>
+      <div class="filter-bar">
+        <select class="filter-select" id="k-velg" aria-label="Velg kommune"><option value="">Velg kommune …</option></select>
+        <span class="filter-count" id="k-antall"></span>
+      </div>
+      <div id="k-innhold"></div>
+    </div>
+  </section>
+
+  <section class="section" id="tillegg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Tilleggstjenester</span>
+        <h2>Kommunenes egne tjenester, ikke lovpålagt</h2>
+        <p>Stipend, tilskudd og andre tilbud kommunene har valgt selv, gruppert på tvers av kommunene etter skjemaenes navn. De er ikke lovpålagte.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table data-table kt-tabell" id="t-tabell">
+          <thead><tr><th scope="col">Type</th><th scope="col">Kommuner med skjema</th><th scope="col">Skjema</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="uklarheter">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Uklarheter</span>
+        <h2>Det som ikke er avgjort</h2>
+        <p>Spørsmål om modellen, loven eller dataene som er avgjort foreløpig eller ikke kan avgjøres maskinelt. Under står også kandidatene som ble tatt ut som egne mastere, og hvorfor.</p>
+      </div>
+      <div id="u-liste"></div>
+      <h3>Tatt ut som egne mastere</h3>
+      <div class="table-scroll">
+        <table class="ds-table data-table kt-tabell" id="ut-tabell">
+          <thead><tr><th scope="col">Kandidat</th><th scope="col">Hvorfor</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">Datakontrakt</a></li>
+      </ul>
+    </div>
+    <p class="fine">Data eksportert fra en kjørende lokal instans på et gitt tidspunkt — ikke sanntid.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = DigRettSite;
+  var NIVA = {
+    nasjonalt_lik: ['neutral', 'Lik i hele landet'], lokalt_skjonn: ['accent', 'Lokalt skjønn'],
+    lokal_forskrift_mulig: ['warning', 'Kan ha lokal forskrift'], lokal_forskrift_pakrevd: ['warning', 'Skal ha lokal forskrift']
+  };
+  var KILDE = { lov_direkte: 'Lagt til kommunen i loven', forskrift_tillagt: 'Lagt til kommunen i forskrift', delegert_statlig: 'Delegert fra staten' };
+  var KATEGORI = { handling: 'Handling under en annen master', dublett: 'Slått sammen med en annen', statlig: 'Statlig vedtak', uklarhet: 'Uklar ansvarlig',
+    aktorplikt: 'Plikt alle offentlige organer har', intern: 'Intern plikt uten innbyggertjeneste' };
+  var DIM = { hjemmel: 'Hjemmel', niva: 'Variasjonsnivå', formal_resultat: 'Formål og resultat' };
+  var data = null, perId = {};
+
+  function tall(x) { return x.toFixed(2).replace('.', ','); }
+  function maling(m) { return tall(m.presisjon) + ' (' + m.wilson95.map(tall).join('–') + ')'; }
+  function pill(tone, tekst, title) {
+    return '<span class="pill" data-tone="' + tone + '"' + (title ? ' title="' + S.esc(title) + '"' : '') + '>' + S.esc(tekst) + '</span>';
+  }
+  function hjemmelHtml(m) {
+    var lenker = (m.hjemler || []).map(function (h) {
+      var url = S.lovdataLenke(h.eli);
+      return url ? '<a href="' + S.esc(url) + '" target="_blank" rel="noopener">' + S.esc(h.etikett) + '</a>' : S.esc(h.etikett);
+    }).join(' · ');
+    return S.esc(m.hjemmel) + (lenker ? '<span class="meta">Lovdata: ' + lenker + '</span>' : '') +
+      '<span class="meta">' + S.esc(KILDE[m.myndighetskilde] || m.myndighetskilde) + '</span>';
+  }
+  function variasjonHtml(m) {
+    var n = NIVA[m.niva] || ['neutral', m.niva];
+    var h = pill(n[0], n[1]);
+    if (m.hjemmel_lokal_forskrift) h += '<span class="meta">Lokal forskrift: ' + S.esc(m.hjemmel_lokal_forskrift) + '</span>';
+    if (m.lokalt_skjonn) h += '<span class="meta">Skjønn: ' + S.esc(m.lokalt_skjonn) + '</span>';
+    if (m.styres_av_lokal_plan) h += '<span class="meta">Styres av lokal plan</span>';
+    if (m.lokal_pris) h += '<span class="meta">Lokal pris: ' + S.esc(m.lokal_pris.hjemmel) + '</span>';
+    if (m.betinget) h += '<span class="meta">Betinget: ' + S.esc(m.betinget) + '</span>';
+    return h;
+  }
+  function statusHtml(m) {
+    var h = Object.keys(DIM).map(function (d) {
+      var s = m.maling && m.maling[d];
+      var kontrollert = s && s.kontrollert ? (s.i_utvalget ? ', i utvalget' : ', kontrollert') : '';
+      return pill('warning', DIM[d] + ': usikker', 'Under terskelen for hele lista' + kontrollert);
+    }).join(' ');
+    if (m.rettet) h += '<span class="meta">Rettet etter juristrunden eller målingen</span>';
+    (m.vakter || []).forEach(function (v) { h += '<span class="meta">Vedtatt endring (' + S.esc(v.dato) + '): ' + S.esc(v.tekst) + '</span>'; });
+    return h;
+  }
+  function masterRad(m) {
+    var plikt = m.pliktart === 'kompetanse' ? pill('neutral', 'Kompetanse') : pill('accent', 'Lovpålagt');
+    return '<tr id="m-' + S.esc(m.id) + '"><td><strong>' + S.esc(m.tittel) + '</strong> ' + plikt +
+      '<span class="meta">' + S.esc(m.omrade) + (m.malgruppe && m.malgruppe.length ? ' · ' + S.esc(m.malgruppe.join(', ')) : '') + '</span>' +
+      '<details><summary>Formål og resultat</summary><p><strong>Formål:</strong> ' + S.esc(m.formal) + '</p><p><strong>Resultat:</strong> ' + S.esc(m.resultat) + '</p>' +
+      (m.merknader && m.merknader.length ? '<p><strong>Merknader:</strong> ' + S.esc(m.merknader.join(' ')) + '</p>' : '') +
+      (m.ytre_lister && m.ytre_lister.length ? '<p><strong>Finnes også i:</strong> ' + S.esc(m.ytre_lister.join('; ')) + '</p>' : '') + '</details></td>' +
+      '<td>' + hjemmelHtml(m) + '</td><td>' + variasjonHtml(m) + '</td>' +
+      '<td>' + m.kommuner_med_skjema + ' kommuner med skjema<span class="meta">' + m.skjema + ' skjema foreslått koblet</span>' +
+      '<span class="meta">' + m.kommuner_med_lokal_regel + ' kommuner med mulig lokal regel</span></td>' +
+      '<td>' + statusHtml(m) + '</td></tr>';
+  }
+  function tegnMastere() {
+    var q = document.getElementById('q').value, omr = document.getElementById('f-omrade').value,
+        niva = document.getElementById('f-niva').value, plikt = document.getElementById('f-plikt').value;
+    var rader = data.mastere.filter(function (m) {
+      if (omr && m.omrade !== omr) return false;
+      if (niva && m.niva !== niva) return false;
+      if (plikt && m.pliktart !== plikt) return false;
+      return S.matches(q, [m.tittel, m.formal, m.resultat, m.hjemmel, m.omrade]);
+    });
+    document.getElementById('m-antall').textContent = rader.length + ' av ' + data.mastere.length;
+    document.querySelector('#m-tabell tbody').innerHTML = rader.map(masterRad).join('') || '<tr><td colspan="5">Ingen passer filteret.</td></tr>';
+  }
+  function regelHtml(r) {
+    return '<li><a href="' + S.esc(r.kilde_url) + '" target="_blank" rel="noopener">' + S.esc(r.tittel) + '</a> ' +
+      pill('stiplet', 'Mulig lokal regel', 'Maskinelt foreslått fra kommunens egne nettsider. Gyldigheten er ikke kontrollert.') +
+      '<span class="meta">' + S.esc(r.kildetype) + ' · ' + S.esc(r.tjenesteomrade) + (r.dato ? ' · ' + S.esc(r.dato) : '') +
+      (r.hjemmel ? ' · ' + S.esc(r.hjemmel) : '') + ' · gyldighet ikke kontrollert</span></li>';
+  }
+  function tegnKommune(knr) {
+    var ut = document.getElementById('k-innhold');
+    var p = new URLSearchParams(location.search);
+    if (knr) p.set('kommune', knr); else p.delete('kommune');
+    history.replaceState(null, '', (p.toString() ? '?' + p.toString() : location.pathname) + location.hash);
+    var k = data.kommuner.filter(function (x) { return x.kommunenummer === knr; })[0];
+    if (!k) { ut.innerHTML = ''; document.getElementById('k-antall').textContent = ''; return; }
+    document.getElementById('k-antall').textContent = k.skjema + ' skjema, ' + k.lokale_regler + ' mulige lokale regler';
+    if (!k.fil) { ut.innerHTML = '<p>Ingen skjema eller lokale regler funnet for ' + S.esc(k.navn) + '.</p>'; return; }
+    ut.innerHTML = '<p>Laster …</p>';
+    S.fetchData('kommunetjenester/' + k.fil).then(function (d) {
+      var regler = {}, uten = [];
+      d.lokale_regler.forEach(function (r) {
+        if (!r.mastere.length) uten.push(r);
+        r.mastere.forEach(function (m) { (regler[m] = regler[m] || []).push(r); });
+      });
+      var ider = Object.keys(d.skjema).concat(Object.keys(regler)).filter(function (x, i, a) { return a.indexOf(x) === i; });
+      var lov = ider.filter(function (i) { return perId[i] && !perId[i]._tillegg; });
+      var till = ider.filter(function (i) { return perId[i] && perId[i]._tillegg; });
+      function rad(i) {
+        var m = perId[i], sk = d.skjema[i] || [], rg = regler[i] || [];
+        return '<tr><td><a href="#m-' + S.esc(i) + '">' + S.esc(m.tittel) + '</a>' +
+          (m.niva ? '<span class="meta">' + S.esc((NIVA[m.niva] || [0, m.niva])[1]) + '</span>' : '') + '</td>' +
+          '<td>' + (sk.length ? sk.length + ' ' + pill('warning', 'foreslått', 'Koblingen er et forslag; presisjonen er under terskelen.') +
+            '<details><summary>Vis skjemaene</summary><ul>' + sk.map(function (s) {
+              return '<li><a href="' + S.esc(s.url) + '" target="_blank" rel="noopener">' + S.esc(s.navn) + '</a></li>'; }).join('') + '</ul></details>' : '—') + '</td>' +
+          '<td>' + (rg.length ? '<ul>' + rg.map(regelHtml).join('') + '</ul>' : '—') + '</td></tr>';
+      }
+      var tabell = function (ider, tittel) {
+        return '<h3>' + tittel + ' (' + ider.length + ')</h3>' + (ider.length ? '<div class="table-scroll"><table class="ds-table data-table kt-tabell"><thead><tr>' +
+          '<th scope="col">Tjeneste</th><th scope="col">Skjema</th><th scope="col">Mulige lokale regler</th></tr></thead><tbody>' +
+          ider.map(rad).join('') + '</tbody></table></div>' : '<p>Ingen.</p>');
+      };
+      ut.innerHTML = tabell(lov, 'Lovpålagte tjenester og kompetanser') +
+        tabell(till, 'Tilleggstjenester ' + pill('neutral', 'ikke lovpålagt')) +
+        (uten.length ? '<h3>Mulige lokale regler uten master (' + uten.length + ')</h3><p>Ingen regel koblet dem til en master, for eksempel politivedtekter, ' +
+          'reglement for folkevalgte og gravplassvedtekter.</p><ul>' + uten.map(regelHtml).join('') + '</ul>' : '');
+    }).catch(function (e) { S.renderError(ut, e); });
+  }
+
+  S.fetchData('kommunetjenester/oversikt.json').then(function (d) {
+    data = d;
+    d.mastere.forEach(function (m) { perId[m.id] = m; });
+    d.tilleggstyper.forEach(function (t) { t._tillegg = true; perId[t.id] = t; });
+    document.getElementById('eksportert').textContent = 'Fra ' + d.generert_fra + '. Lisens: ' + d.lisens + '.';
+    var mm = d.maling.mastere, sk = d.maling.skjema;
+    document.getElementById('terskel').textContent = 'Målt av to juristagenter (KI), ikke av jurister. Terskelen for «sikker» er 0,9 med nedre grense 0,8. ' +
+      'Hjemmel ' + maling(mm.hjemmel) + ', variasjonsnivå ' + maling(mm.niva) + ', formål og resultat ' + maling(mm.formal_resultat) +
+      ', skjemakobling ' + maling(sk) + '. Alt er derfor usikkert.';
+
+    var t = d.teller, lov = d.mastere.filter(function (m) { return m.pliktart !== 'kompetanse'; }).length;
+    var komp = d.mastere.length - lov, ute = d.ikke_mastere.length;
+    document.getElementById('teller-tekst').textContent = 'Vi har ' + lov + ' lovpålagte tjenester og ' + komp + ' kompetanser. Tallet avhenger av hva som telles. ' +
+      'Én master er én vedtakstype eller ett lovfestet tilbud med egen hjemmel; endring, klage og vedlegg er handlinger under masteren. ' +
+      'Statlige vedtak, interne plikter og plikter alle offentlige organer har, er ikke med (' + ute + ' kandidater tatt ut). ' +
+      '«Ca. 200» stemmer med KF-katalogen, som også har statlige ordninger, frivillige tilbud og rene informasjonssider.';
+    document.getElementById('tall').innerHTML = [
+      [lov, 'lovpålagte tjenester'], [komp, 'kompetanser (kommunen velger)'], [d.tilleggstyper.length, 'typer tilleggstjenester'],
+      [ute, 'kandidater tatt ut'], [t.skjema_til_lovpalagt_eller_kompetanse, 'skjema foreslått koblet'], [d.lokale_regler.poster, 'mulige lokale regler']
+    ].map(function (x) { return '<div><strong>' + x[0].toLocaleString('nb-NO') + '</strong>' + S.esc(x[1]) + '</div>'; }).join('');
+    document.querySelector('#ytre-tabell tbody').innerHTML = d.ytre_lister.map(function (y) {
+      return '<tr><td>' + S.esc(y.kilde) + '</td><td>' + S.esc(y.tall) + '</td><td>' + S.esc(y.teller) + '</td><td>' + S.esc(y.forhold) + '</td></tr>';
+    }).join('');
+
+    var M = [['Hjemmel (masterne)', mm.hjemmel], ['Variasjonsnivå', mm.niva], ['Formål og resultat', mm.formal_resultat], ['Skjema til master', sk]];
+    document.querySelector('#maling-tabell tbody').innerHTML = M.map(function (r) {
+      return '<tr><td>' + r[0] + '</td><td>' + maling(r[1]) + '</td><td>' + r[1].riktige + ' av ' + r[1].n + '</td><td>' +
+        pill(r[1].over_terskel ? 'success' : 'warning', r[1].over_terskel ? 'Sikker' : 'Usikker') + '</td></tr>';
+    }).join('') + '<tr><td>Mulige lokale regler (kontroll ved skrapingen)</td><td>' +
+      (d.lokale_regler.kontroll ? tall(d.lokale_regler.kontroll.reell_lokal_regel[0] / d.lokale_regler.kontroll.reell_lokal_regel[1]) : '—') +
+      '<span class="meta">Ikke en uavhengig måling; koblingen til master er ikke målt</span></td><td>' +
+      (d.lokale_regler.kontroll ? d.lokale_regler.kontroll.reell_lokal_regel.join(' av ') : '') + '</td><td>' + pill('stiplet', 'Mulig lokal regel') + '</td></tr>';
+
+    var omr = {}; d.mastere.forEach(function (m) { omr[m.omrade] = 1; });
+    document.getElementById('f-omrade').innerHTML += Object.keys(omr).sort().map(function (o) { return '<option>' + S.esc(o) + '</option>'; }).join('');
+    document.getElementById('f-niva').innerHTML += Object.keys(NIVA).map(function (n) { return '<option value="' + n + '">' + NIVA[n][1] + '</option>'; }).join('');
+    ['q', 'f-omrade', 'f-niva', 'f-plikt'].forEach(function (id) {
+      document.getElementById(id).addEventListener(id === 'q' ? 'input' : 'change', S.debounce ? S.debounce(tegnMastere, 150) : tegnMastere);
+    });
+    tegnMastere();
+
+    document.querySelector('#t-tabell tbody').innerHTML = d.tilleggstyper.slice().sort(function (a, b) { return b.kommuner_med_skjema - a.kommuner_med_skjema; })
+      .map(function (x) {
+        return '<tr><td>' + S.esc(x.tittel) + ' ' + pill('neutral', x.merke) + (x.merknader.length ? '<span class="meta">' + S.esc(x.merknader.join(' ')) + '</span>' : '') +
+          '</td><td>' + x.kommuner_med_skjema + '</td><td>' + x.skjema + '</td></tr>';
+      }).join('');
+
+    document.getElementById('u-liste').innerHTML = d.uklarheter.map(function (u) {
+      return '<div class="uklarhet"><h3>' + S.esc(u.tema) + (u.kilde ? ' ' + pill('neutral', u.kilde) : '') + '</h3><p>' + S.esc(u.tekst) + '</p></div>';
+    }).join('');
+    document.querySelector('#ut-tabell tbody').innerHTML = d.ikke_mastere.map(function (x) {
+      return '<tr><td>' + S.esc(x.tittel) + '<span class="meta">' + S.esc(KATEGORI[x.kategori] || x.kategori || '') +
+        (x.under && perId[x.under] ? ' · under «' + S.esc(perId[x.under].tittel) + '»' : '') + '</span></td><td>' + S.esc(x.grunn || '') + '</td></tr>';
+    }).join('');
+
+    var velg = document.getElementById('k-velg');
+    velg.innerHTML += d.kommuner.slice().sort(function (a, b) { return a.navn.localeCompare(b.navn, 'nb'); }).map(function (k) {
+      return '<option value="' + k.kommunenummer + '">' + S.esc(k.navn) + ' (' + k.kommunenummer + ')</option>';
+    }).join('');
+    velg.addEventListener('change', function () { tegnKommune(velg.value); });
+    var fra = new URLSearchParams(location.search).get('kommune');
+    if (fra) { velg.value = fra; tegnKommune(fra); }
+    if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  }).catch(function (e) { S.renderError(document.getElementById('telleren'), e); });
+})();
+</script>
+<script src="../assets/js/feedback.js"></script>
+</body>
+</html>

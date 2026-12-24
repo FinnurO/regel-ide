@@ -570,14 +570,14 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
             var master = await db.Tjenester.AsNoTracking().FirstOrDefaultAsync(x => x.OppdagelsesKilde == kilde && x.Entitetsstatus == "gjeldende"
                                                                                      && x.Tjenestenivaa == Tjenestenivaer.Master, ct);
             if (master is null) { ikke++; hull.Add($"{p.Id}: masteren {p.Master} er ikke importert."); continue; }
-            var kommuneId = await db.Virksomheter.Where(v => v.Forvaltningsniva == Forvaltningsniva && v.Aktiv
+            var kommuneId = await db.Virksomheter.Where(v => v.Forvaltningsniva == Forvaltningsniva && v.Livsstatus != "nedlagt"
                     && ((p.Organisasjonsnummer != null && v.Organisasjonsnummer == p.Organisasjonsnummer)
                         || (p.Organisasjonsnummer == null && p.Kommunenummer != null && v.Kommunenummer == p.Kommunenummer)))
                 .Select(v => (Guid?)v.Id).ToListAsync(ct);
             if (kommuneId.Count != 1)
             {
                 ikke++;
-                hull.Add($"{p.Id}: kommunen ({p.Organisasjonsnummer ?? p.Kommunenummer}) gir {kommuneId.Count} treff blant aktive kommuner. Ingen er valgt.");
+                hull.Add($"{p.Id}: kommunen ({p.Organisasjonsnummer ?? p.Kommunenummer}) gir {kommuneId.Count} treff blant kommunene som ikke er nedlagt. Ingen er valgt.");
                 continue;
             }
             Guid? utfortAv = null;
@@ -661,7 +661,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     {
         var m = await db.Tjenester.AsNoTracking().FirstOrDefaultAsync(t => t.Id == masterId && t.Tjenestenivaa == Tjenestenivaer.Master, ct);
         if (m is null) return null;
-        var kommuner = await db.Virksomheter.CountAsync(v => v.Forvaltningsniva == Forvaltningsniva && v.Aktiv, ct);
+        var kommuner = await db.Virksomheter.CountAsync(v => v.Forvaltningsniva == Forvaltningsniva && v.Livsstatus != "nedlagt", ct);
         var inst = await db.Tjenester.AsNoTracking().Where(t => t.MasterTjenesteId == masterId && t.Entitetsstatus == "gjeldende" && t.VirksomhetId != null)
             .Join(db.Virksomheter, t => t.VirksomhetId, v => v.Id, (t, v) => new { t.Id, t.VirksomhetId, v.Navn, v.Kommunenummer, t.Godkjenning })
             .ToListAsync(ct);
