@@ -2361,6 +2361,50 @@
       "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
     },
     {
+      "id": "skjemakobling-kommune-tjeneste-aktor",
+      "navn": "Skjemakoblingen, kommunene: ansvarlig aktør (regellaget fra juristrunden, kilde 5, docs/40 §8)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 117,
+        "n": 120,
+        "presisjon": 0.975,
+        "wilson95": [
+          0.93,
+          0.99
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/skjema/kommune_tjeneste/presisjon/ (nokkel.json, runde1-a/b/c.json; mal.py, maling.json)",
+        "utvalg": "Stratifisert utvalg på 120 skjema (80 tilfeldig blant skjemaene med sikker aktør og hjemmel, 15 med en etat som ansvarlig fra regler per handling, 25 med sikker aktør og usikker hjemmel), fast frø; tre uavhengige juristagenter; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 5",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8). Feil: ett arrangementsskjema som sendes til politiet, og en lenke til et brann-IKS (om et IKS er egen aktør, er et modellspørsmål); TT-kort uavklart. Ingen nøkkel; nettside/skjema/ leser målingen på id."
+    },
+    {
+      "id": "skjemakobling-kommune-tjeneste-hjemmel",
+      "navn": "Skjemakoblingen, kommunene: hjemmel per klynge (regellaget fra juristrunden, kilde 5, docs/40 §8)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 75,
+        "n": 83,
+        "presisjon": 0.904,
+        "wilson95": [
+          0.82,
+          0.95
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/skjema/kommune_tjeneste/presisjon/ (nokkel.json, runde1-a/b/c.json; mal.py, maling.json)",
+        "utvalg": "Stratifisert utvalg på 120 skjema (80 tilfeldig blant skjemaene med sikker aktør og hjemmel, 15 med en etat som ansvarlig fra regler per handling, 25 med sikker aktør og usikker hjemmel), fast frø; tre uavhengige juristagenter; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 5",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8). «delvis» teller som ikke riktig. Feilene samlet seg i to klynger (feiing og fyringsanlegg; høringssvar), som etterpå er gjort usikre (presisjon/innsnevring.json); på det samme utvalget gir det 74 av 77 (0,89–0,99), men det tallet er optimistisk fordi utvalget avdekket feilen. Ingen nøkkel; nettside/skjema/ leser målingen på id."
+    },
+    {
       "id": "skjemakobling-statsforvalter-tjeneste-aktor",
       "navn": "Skjemakoblingen, statsforvalterne: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
       "art": "ki",
@@ -3022,50 +3066,6 @@
         }
       ],
       "merknad": "Gjelder bare de rene klassene (det som utelates fra funnreglene), ikke blandet, selvstendig og ukjent. Målt på v2; koden er nå 446-pr1-v3-2026-11-26 (Vedtaksform.Regelversjon), der feilen N40 er rettet. Per klasse: endring 34/34, ikrafttredelse 4/4, oppheving 6/7. Dato er commit-datoen til målefilene og PR #512 (flettet 2026-11-26); fila har ingen dato."
-    },
-    {
-      "id": "skjemakobling-kommune-tjeneste-aktor",
-      "navn": "Skjemakoblingen, kommunene: ansvarlig aktør (regellaget fra juristrunden, kilde 5, docs/40 §8)",
-      "art": "ki",
-      "nokler": [],
-      "maling": {
-        "riktige": 117,
-        "n": 120,
-        "presisjon": 0.975,
-        "wilson95": [
-          0.93,
-          0.99
-        ],
-        "dato": "2026-12-24",
-        "kilde": "data/fasit/skjema/kommune_tjeneste/presisjon/ (nokkel.json, runde1-a/b/c.json; mal.py, maling.json)",
-        "utvalg": "Stratifisert utvalg på 120 skjema (80 tilfeldig blant skjemaene med sikker aktør og hjemmel, 15 med en etat som ansvarlig fra regler per handling, 25 med sikker aktør og usikker hjemmel), fast frø; tre uavhengige juristagenter; målt på forslagene som var sikre i laget",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 5",
-        "malt_av": "ki-jurist"
-      },
-      "tidligere": [],
-      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8). Feil: ett arrangementsskjema som sendes til politiet, og en lenke til et brann-IKS (om et IKS er egen aktør, er et modellspørsmål); TT-kort uavklart. Ingen nøkkel; nettside/skjema/ leser målingen på id."
-    },
-    {
-      "id": "skjemakobling-kommune-tjeneste-hjemmel",
-      "navn": "Skjemakoblingen, kommunene: hjemmel per klynge (regellaget fra juristrunden, kilde 5, docs/40 §8)",
-      "art": "ki",
-      "nokler": [],
-      "maling": {
-        "riktige": 75,
-        "n": 83,
-        "presisjon": 0.904,
-        "wilson95": [
-          0.82,
-          0.95
-        ],
-        "dato": "2026-12-24",
-        "kilde": "data/fasit/skjema/kommune_tjeneste/presisjon/ (nokkel.json, runde1-a/b/c.json; mal.py, maling.json)",
-        "utvalg": "Stratifisert utvalg på 120 skjema (80 tilfeldig blant skjemaene med sikker aktør og hjemmel, 15 med en etat som ansvarlig fra regler per handling, 25 med sikker aktør og usikker hjemmel), fast frø; tre uavhengige juristagenter; målt på forslagene som var sikre i laget",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 5",
-        "malt_av": "ki-jurist"
-      },
-      "tidligere": [],
-      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8). «delvis» teller som ikke riktig. Feilene samlet seg i to klynger (feiing og fyringsanlegg; høringssvar), som etterpå er gjort usikre (presisjon/innsnevring.json); på det samme utvalget gir det 74 av 77 (0,89–0,99), men det tallet er optimistisk fordi utvalget avdekket feilen. Ingen nøkkel; nettside/skjema/ leser målingen på id."
     }
   ]
 }
