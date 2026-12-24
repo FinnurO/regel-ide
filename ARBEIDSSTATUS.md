@@ -16,19 +16,16 @@ Hovedlinjene, med PR-ene:
 - Forvaltningsdatabasen (docs/37): #543–#547, #554, #557–#560.
 - Pilot sykt barn og den åpne tjenestekatalogen (docs/38): #561, #567.
 - Aktørlista med lovkoblinger, tilhørighet, eierskap og «departementet»: #570–#573, #575.
+- Flettet 2026-12-23: tagging av alle lag (#574, docs/39, eksempelet eksportert fra den delte basen i #579), «departementet» på kantene (#580, #582) og sameloven kap. 3 (#581, #584). «kommunen» om et geografisk område tagges som område, ikke som klassen «kommune» (prosjekteierens avgjørelse 2026-12-23).
 
 **Målt i den delte basen 2026-12-23 (bare SELECT):** KI-sveipet for aktører uten hjemmel er kjørt (5 675 kanter med oppdagelseskilden
-`ki:…:aktorer-uten-hjemmel`, docs/37 §12.7). Domstolklassene fra #573 er skrevet (59 kanter `monster:domstolklasser`). Migrasjonen fra #574 var
-ikke kjørt da (`tekst_tagger.kilde` fantes ikke; #574 ble flettet samme dag).
+`ki:…:aktorer-uten-hjemmel`, docs/37 §12.7). Domstolklassene fra #573 er skrevet (59 kanter `monster:domstolklasser`).
 
 ## I gang
 
 | Spor | Gren og PR | Status | Verifisert hvordan |
 |---|---|---|---|
-| Tagging av alle lag (#572, docs/39) | PR #574 | **Flettet 2026-12-23** (af0202a6). Skrivekallene mot den delte basen (migrasjonen `TaggProveniens`, eierskap, så taggingen) gjøres av koordinatoren etter kallrekkefølgen i PR-en; ikke målt her. Avgjort 2026-12-23: «kommunen» om et geografisk område («i kommunen») tagges som område, ikke som klassen «kommune» | Testkopi 2026-12-19: 113 609 tagger, ny kjøring 0 nye. Juristmåling på 157 tilfeldige (tabellen i PR-en) |
-| Skjemakobling: cirka 17 400 høstede skjema kobles til riktig aktør med lovhjemmel | `skjemakobling-aktor-hjemmel` og `forarbeid/skjema-kilder` | **Startet 2026-12-23, ingen PR ennå.** Rekkefølgen er statsforvalterne, fylkesmennene, oppgaveregisteret, ressursregisteret og til slutt kommunene. Sikre koblinger publiseres på nettsiden, de usikre i en egen liste med det som er uklart | Ikke målt ennå |
-| «departementet»: bindingene føres over på koblingene, så hvert departement ser sine på aktørsiden (i dag bare Helse- og omsorgsdepartementet) | `573-departementet-kanter` | **Byggesak startet 2026-12-23, ingen PR ennå** | Ikke målt ennå |
-| Sameloven kap. 3: pliktene modelleres på språkkommunegruppene og forvaltningsområdet, så Kautokeino og de andre kommunene får dem på aktørsiden | `samelov-kap3-kanter` | **Byggesak startet 2026-12-23, ingen PR ennå** | Ikke målt ennå |
+| Skjemakobling: cirka 17 400 høstede skjema kobles til riktig aktør med lovhjemmel | `skjemakobling-aktor-hjemmel` | **I gang.** Statsforvalterne og fylkeskommunene er flettet (#583, 2026-12-23). Gjenstår: oppgaveregisteret, ressursregisteret og kommunene. Sikre koblinger publiseres på nettsiden, de usikre i en egen liste med det som er uklart | Se #583 (juristrunde) |
 | Korpusimport: trykt nummer, underledd og ny konvertering av den delte basen (#508) | PR #522, #524, #528 | **Åpne, ikke flettet.** Konverteringen av den delte basen kjøres etter fletting | Se PR-ene og docs/35 |
 | Trygderetten får navneform (#563) og denne fila (#564) | `fix/563-564-trygderetten-arbeidsstatus` | **PR åpen.** Kallene mot den delte basen gjør koordinatoren etter fletting (rekkefølgen står i PR-en) | Se PR-en |
 
@@ -36,5 +33,4 @@ Avhengighets-PR-ene #399, #523 og #569 er åpne (CLAUDE.md §11).
 
 ## Mot den delte basen etter fletting
 
-1. #574: kallrekkefølgen i PR-en (eierskap, så taggingen), hvis den ikke alt er kjørt.
-2. #563: navneformen for Trygderetten (to kall, rekkefølgen i PR-en). Eksporten 1.2.1 er alt med i PR-en, laget fra en kopi.
+#563: navneformen for Trygderetten (to kall, rekkefølgen i PR #577). Eksporten 1.2.1 er alt med i PR-en, laget fra en kopi.
