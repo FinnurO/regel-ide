@@ -38,7 +38,7 @@ viser hvilken regel oppslaget gir.
 | skjemakobling-altinn-ressurs-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (hjemmel fra KI, DeepSeek-V4.1-Flash-1214, to uavhengige juristagenter, riktig når begge sier riktig; før: fra kilden 0,48, 12/25) |
 | skjemakobling-altinn-skjemaoversikt-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (som over; før: fra kilden 0,16, 4/25) |
 | tjenestefasit-sykt-barn | 0,93 (0,86–0,96) | 103/111 | 2026-12-11 | tjenester/juristrunde/sykt-barn/runde2-utfordringer.json (før: 0,70, 69/98, runde 1) |
-| strukturfasit-sameloven-kap3 | 0,61 (0,51–0,70) | 57/94 | 2026-12-23 | strukturmodell/sameloven-kap3/juristrunde/runde1/utfordringer.json (før rettingene; 2 kontroller utenfor nevneren) |
+| strukturfasit-sameloven-kap3 | 0,98 (0,91–1,00) | 59/60 | 2026-12-24 | strukturmodell/sameloven-kap3/maling-2/maling.json (to nye agenter etter rettingene, 60 av 101 kanter i den delte basen, begge må si riktig; over terskelen; kommunene 22/22 riktig bundet; før: 0,61, 57/94, runde 1) |
 | tjenestefasit, kommunal-fasit, strukturfasit | ikke målt | | | gjennomgang i juristrunde, ikke måling |
 | hjemmel-opphevet | 0,75 (0,53–0,89) | 15/20 | 2026-11-24 | juristrunde-472/maling-2 (før: 0,58, 11/19) |
 | hjemmel-opphevet-uavklart | 0,69 (0,44–0,86) | 11/16 | 2026-11-25 | juristrunde-472/maling-3/b |

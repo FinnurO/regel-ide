@@ -1470,9 +1470,46 @@ Kjørt mot `regelide_test` (kopi av den delte basen 2026-12-23, etter #574), API
 - **Saltdal kommune** (språkstimuleringskommune): 4 via kategorien, 7 via «offentlig organ», 2 via forvaltningsområdet.
 - **Grupper med «Ikke modellert ennå» i hele eksporten:** fra 8 til 4. Språkutviklings-, språkvitaliserings- og språkstimuleringskommunene og
   forvaltningsområdet er ute; Lagmannsrettene, lokal barnehagemyndighet og reguleringsmyndighet (to) står igjen.
-- Merket på kantene er «KI-forslag, 0,61 (0,51–0,70), n=94, målt av KI-jurist 2026-12-23».
+- Merket på kantene var «KI-forslag, 0,61 (0,51–0,70), n=94, målt av KI-jurist 2026-12-23». [ENDRET 2026-12-24] Etter den nye målingen (§17.5)
+  er det «0,98 (0,91–1,00), n=60».
 
 Testkopien er slettet.
+
+### 17.5 Ny måling etter rettingene (2026-12-24)
+
+Runde 1 (0,61) målte forslaget før rettingene. Den rettede fila er målt på nytt slik kantene står i den delte basen, i
+`data/fasit/strukturmodell/sameloven-kap3/maling-2/` (README-en i mappa over har lista over filene).
+
+- **Utvalg:** 60 av de 101 kantene med oppdagelseskilden `fasit:sameloven-kap3:`, trukket med frø 20261224 (`lag_utvalg.py`) fra en eksport av
+  den delte basen med SELECT (`eksport.sql`). Kortene har feltene slik de står i basen, uten modellererens begrunnelse og kommentar.
+- **Vurdering:** to nye juristagenter (KI) som ikke hadde sett juristrundene, kantfila eller begrunnelsene. De brukte bare korpuset
+  (`korpusutdrag.json` og SELECT), ikke lovdata.no. Hvert kort ble vurdert i fem dimensjoner: aktør, rolle, område, kompetanse og hjemmel.
+  Et kort er riktig bare når begge sier riktig i alle fem; usikker teller som feil.
+- **Resultat:** 59 av 60, presisjon 0,98 (Wilson 95 %: 0,91–1,00). Agentene hver for seg: a1 59/60, a2 60/60. Over terskelen (0,9 og nedre
+  grense 0,8). `mal.py` regner tallene og skriver `maling.json`.
+- **Feilen:** k29b (retten godkjenner tolk, sameloven § 3-4 første ledd nr. 3) har kunnskapsstatus `normalisering`. Teksten forutsetter
+  kompetansen og gir den ikke, så den skulle vært `fortolkning` (a1). Mønsteret er bare dette ene kortet. Det er ikke rettet i basen: importen
+  skriver ikke en endret rad på nytt (§17.2), så rettingen krever en revisjon av kanten.
+- **Grensetilfeller begge godtok:** henvisningene i forskrift til samelovens språkregler § 3 til «§ 3-3 første/andre ledd» er lest etter
+  ordlyden da forskriften ble gitt (k69, k71, k75, k77; §17.3), og k56 binder tildelingen av midler til alle fylkeskommuner, slik § 3-12 lyder.
+- **Enkeltkommunene** (prosjekteierens vekt), for seg og utenfor nevneren: begge agentene kontrollerte alle 22 M-kantene fra enkeltkommuner og
+  fylkeskommuner til gruppene (`kommunebinding.json`) mot forskrift om forvaltningsområdet for samiske språk § 1. Alle er riktige: de fire
+  språkutviklingskommunene (Karasjok, Kautokeino, Nesseby, Tana), de ni språkvitaliseringskommunene (Porsanger, Kåfjord, Lavangen, Tjeldsund,
+  Hattfjelldal, Hamarøy, Røyrvik, Røros, Snåsa), Saltdal som språkstimuleringskommune og de fire fylkeskommunene. Kommunenumrene følger
+  inndelingen fra 2024, og ingen kommune har dublett. Ingen mangler, og ingen er med som ikke skal være det. De navngitte aktørene i utvalget
+  (de samiske skolene, Sametinget, UiT, Finnmarkskommisjonen, Husleietvistutvalget, Kongen i statsråd, fylkeskommunene) er bundet riktig.
+- **Status:** kantene står fortsatt som `maskinelt_foreslatt`. Tilliten er den målte presisjonen per regel (docs/33 §4.6), som nå er
+  0,98 i presisjonsregisteret (`strukturfasit-sameloven-kap3`). Bare et menneske flytter kantene til «Kvalitetssikret». Ingenting er skrevet
+  til basen.
+- **Utenfor målingen:** fasitkantene u280, u281 og u282 (§ 2-11) har en annen oppdagelseskilde og er ikke med. De venter på et menneske:
+  u280 og u281 avvises, og u282 revideres eller avvises (feil departement; den riktige kanten er s02, §17.1).
+- **Hull** (a1, teller ikke): Reindriftsforvaltningen og Direktoratet for naturforvaltning i forskriften § 3 er nedlagt og har ingen kanter
+  (§17.3). Om etterfølgerne arver plikten, er ikke avklart.
+- **Kallrekkefølge mot den delte basen:** bare lesing. (1) `eksport.sql` (kantene), (2) `kommunebinding.sql` (M-kantene til gruppene),
+  (3) korpusutdraget (nodene i de tolv rettskildene), (4) oppslag i `virksomheter` på kommunenavnene. Agentene leste korpuset med SELECT.
+  Ingen testkopi, ingen import og ingen API-kjøring trengtes, fordi målingen holdt terskelen.
+- **Nettsiden:** målingen i `nettside/data/aktorer/register.json` (`regler.strukturfasit-sameloven-kap3`) er byttet for hånd med tallene fra
+  registeret. Resten av eksporten er uendret (eksportert 2026-12-23), siden kantene og koblingene ikke er endret.
 
 ## Vedlegg: prioriteringslista 2026-12-10
 
