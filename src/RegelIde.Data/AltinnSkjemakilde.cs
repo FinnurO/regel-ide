@@ -46,7 +46,7 @@ public static class AltinnSkjemakilde
         var klasser = await AltinnHandlingImport.KlasserAsync(db, ct);
         var hIder = skjema.SelectMany(s => s.Utgivere.Select(u => u.HandlingId)).ToList();
         var refs = (await db.Set<HandlingKildereferanseEntitet>().AsNoTracking().Where(r => hIder.Contains(r.HandlingId))
-                .Join(db.EksterneKilder.AsNoTracking(), r => r.EksternKildeId, k => k.Id, (r, k) => new { r.HandlingId, r.Kildetype, k.RaaJson })
+                .Join(db.EksterneKilder.AsNoTracking(), r => r.EksternKildeId, k => k.Id, (r, k) => new { r.HandlingId, r.Kildetype, r.EksternId, k.RaaJson })
                 .ToListAsync(ct))
             .ToLookup(r => r.HandlingId);
         var eierRaa = (await db.EksterneKilder.AsNoTracking().Where(k => k.Kildetype == kilde).Select(k => new { k.Id, k.RaaJson }).ToListAsync(ct))
@@ -58,6 +58,7 @@ public static class AltinnSkjemakilde
         {
             var besk = s.Beskrivelse ?? Beskrivelse(eierRaa.GetValueOrDefault(s.EksternKildeId))
                        ?? s.Utgivere.SelectMany(u => refs[u.HandlingId]).OrderBy(r => r.Kildetype, StringComparer.Ordinal)
+                           .ThenBy(r => r.EksternId, StringComparer.Ordinal) // fast rekkefølge: beskrivelsen inngår i KI-nøkkelen
                            .Select(r => Beskrivelse(r.RaaJson)).FirstOrDefault(b => b is not null);
             if (!plan.TryGetValue(s.EksternId, out var p))
             {

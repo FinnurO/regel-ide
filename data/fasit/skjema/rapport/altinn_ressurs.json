@@ -41,9 +41,9 @@
  "KiInnTokens": 0,
  "KiUtTokens": 0,
  "KiKostnadEur": 0.0,
- "Nye": 608,
+ "Nye": 0,
  "Oppdatert": 0,
- "Uendret": 0,
+ "Uendret": 608,
  "Foreldet": 0,
  "Hull": [
   "Forarbeidet er lest: 0 handlinger fikk eieren fra eiere.json, 0 skjema fikk lovreferanser fra kilden.",
@@ -67,7 +67,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "7ecfe56b-d967-4c1f-b40c-6697e3b4a999"
+     "HandlingId": "afb9c3e2-0dab-44fb-8e6c-0c1a29d8b1f0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -107,7 +107,7 @@
      "Id": "6efae9ee-e791-423b-9f83-0221cd9a380b",
      "Navn": "Havforskningsinstituttet",
      "Orgnr": "971349077",
-     "HandlingId": "40e5cc51-93ad-4706-8be5-1115ff02312c"
+     "HandlingId": "d48a6c2e-150f-46fe-8138-49e1aea85f21"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -147,7 +147,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "f3e7d7ed-1f98-4397-8081-e3379a406a57"
+     "HandlingId": "81634d5f-8e01-4ec2-9ea5-e133e65094aa"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -187,7 +187,7 @@
      "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
      "Navn": "Utdanningsdirektoratet",
      "Orgnr": "970018131",
-     "HandlingId": "cf43fd11-b797-446f-90f3-059a2418afe9"
+     "HandlingId": "888300fc-a628-4beb-a2bd-5977320fb686"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -227,7 +227,7 @@
      "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
      "Navn": "Utdanningsdirektoratet",
      "Orgnr": "970018131",
-     "HandlingId": "596ca199-9f35-4390-aab8-ac2f3a25d06d"
+     "HandlingId": "c19552a6-8a17-426e-880f-88b63ff0d9df"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -267,7 +267,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "d852582c-ea8b-4b95-8901-8b87b313d47e"
+     "HandlingId": "2e5ae224-bd44-4e48-82d1-490227c38474"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -318,7 +318,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "b662f6e6-43b8-47eb-adbb-3653c542cbc7"
+     "HandlingId": "cd5f677d-1f76-4384-988a-6ad5e91c6613"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -358,7 +358,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "967cae71-a6bd-4c87-995a-2042214c93a4"
+     "HandlingId": "f9ad9e23-d3de-4c8f-8e0d-102d4061d671"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -398,7 +398,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "db796bd2-3dd2-48f0-bc96-1b1e465f14c4"
+     "HandlingId": "4aa49d0e-8c40-4b05-83e4-f66e7bdc16d9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -438,7 +438,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "40cbe1ee-fb8e-4853-a14a-5b54a00c8f5c"
+     "HandlingId": "35b42aec-7a26-4702-9b1b-e3594c0038e0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -478,7 +478,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "72924419-d025-422b-9ca7-299d47ea4065"
+     "HandlingId": "676a9677-1248-45a8-bf7e-93112e8f69b2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -518,7 +518,7 @@
      "Id": "e0c8afb6-1164-48a9-8c48-62b5caccc190",
      "Navn": "Statens arbeidsmiljøinstitutt",
      "Orgnr": "874761222",
-     "HandlingId": "470bf35b-80a6-4136-ac06-0ffe0b052629"
+     "HandlingId": "a5e87f3d-8db3-4fab-907c-3b5a43594344"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -558,7 +558,7 @@
      "Id": "e0c8afb6-1164-48a9-8c48-62b5caccc190",
      "Navn": "Statens arbeidsmiljøinstitutt",
      "Orgnr": "874761222",
-     "HandlingId": "a1fe4fb1-abf6-49f4-b945-0f97734c33ea"
+     "HandlingId": "90c61023-9a4c-41be-aa4c-8d87a4d2f190"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -598,7 +598,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "42212109-d402-43d7-8564-edaad868939a"
+     "HandlingId": "16fb7b4f-1294-4531-97ad-1476e84411ec"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -638,7 +638,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "2d82677b-cf31-42c2-a15a-d8333e28d05e"
+     "HandlingId": "eb59f8db-3d07-4db3-b1ca-da402196fc6b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -678,7 +678,7 @@
      "Id": "8fd4642e-b1bd-4f67-877f-92a037477b80",
      "Navn": "Tingretter",
      "Orgnr": null,
-     "HandlingId": "aedbfe4d-ff01-4887-969b-bb45bcbf97e7"
+     "HandlingId": "a8773385-83ab-4b3c-a7c6-72ab2636817c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -718,7 +718,7 @@
      "Id": "1ce6e7cf-316a-4772-96b3-05b3506760c3",
      "Navn": "Gjenopptakelseskommisjonen",
      "Orgnr": "985847215",
-     "HandlingId": "4600d9d0-f522-48b8-9099-01671b17ec56"
+     "HandlingId": "73e45ee7-6337-4c59-8d9b-d76614322721"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -758,7 +758,7 @@
      "Id": "8fd4642e-b1bd-4f67-877f-92a037477b80",
      "Navn": "Tingretter",
      "Orgnr": null,
-     "HandlingId": "8b377dbf-2da2-470e-bb79-d42223023586"
+     "HandlingId": "338a0fd4-629e-4413-9608-920f2800c46c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -798,7 +798,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "4aac0e2a-da53-498e-8a77-f9227b5cea10"
+     "HandlingId": "0ee03906-3cd3-4dc1-8b6c-127a8aa2e74f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -838,7 +838,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "9cdd77fc-70b2-4ff1-a2e5-5ce9a628c4e0"
+     "HandlingId": "d91208e2-8bd7-47fb-bf1d-6f8eb5ad1555"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -889,7 +889,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "bc48e886-a885-4204-8359-b722d972e889"
+     "HandlingId": "070db578-0f9e-4231-b006-8a87f35da2ac"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -929,7 +929,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "576d89e5-a459-4690-929b-cacdb0aafa7d"
+     "HandlingId": "caed604f-8580-46e4-aad8-400e191cb28a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -969,7 +969,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "1b3b7389-30f9-4d46-981f-8f50ed7a56b3"
+     "HandlingId": "2a89cce7-83a8-4f39-ba05-7e0b0c254265"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1009,7 +1009,7 @@
      "Id": "e0c8afb6-1164-48a9-8c48-62b5caccc190",
      "Navn": "Statens arbeidsmiljøinstitutt",
      "Orgnr": "874761222",
-     "HandlingId": "f70c07a3-9d11-4fde-90d3-f16621f33c50"
+     "HandlingId": "f9936a9c-85fa-4e7b-ac89-cf2d55de9340"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1049,7 +1049,7 @@
      "Id": "e0c8afb6-1164-48a9-8c48-62b5caccc190",
      "Navn": "Statens arbeidsmiljøinstitutt",
      "Orgnr": "874761222",
-     "HandlingId": "823df0f3-0ced-4708-b01b-a1c570ca2b96"
+     "HandlingId": "caaca9dd-7559-4f94-b497-a53015b6c0a4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1089,7 +1089,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "26b6687b-81f6-436e-8676-d860fb94b9a9"
+     "HandlingId": "e2536637-082e-4119-b252-6bdbb246999d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1129,7 +1129,7 @@
      "Id": "2adcac30-9d78-467c-86a3-6a53628a9e13",
      "Navn": "Kulturdirektoratet",
      "Orgnr": "971527412",
-     "HandlingId": "781acb34-d12d-4144-a4b3-3a89dc297bb2"
+     "HandlingId": "3eca694a-b294-4813-86e3-be0a21dca0ec"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1169,7 +1169,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "d1de83d5-49c2-4418-98f9-d098c5c49cfc"
+     "HandlingId": "3bbcf6e8-04dc-4215-9c6d-30e352cf5250"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1209,7 +1209,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "642d878d-f6fa-4290-b3e6-33405febc66e"
+     "HandlingId": "29c96716-9ed7-497f-8a28-653d0848f783"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1249,7 +1249,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "d5c08209-2223-4370-8585-4329c56f81b7"
+     "HandlingId": "fe83710e-80a3-4085-bd37-0a3389ed0229"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1289,7 +1289,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "f56f740d-552e-4845-812d-e3c312f2adf4"
+     "HandlingId": "d67fef24-796a-4a9f-a8fe-c8d22bc0e26b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1329,7 +1329,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "1c2c6c5f-166d-4491-81c3-a924f4a3550b"
+     "HandlingId": "c588aaf2-5b71-48f4-bec1-c156de1618de"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1369,7 +1369,7 @@
      "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
      "Navn": "Utdanningsdirektoratet",
      "Orgnr": "970018131",
-     "HandlingId": "68b9d963-c265-461d-8d0c-5ac0e088ed5e"
+     "HandlingId": "07f18efb-2cc7-4e9a-ae70-2dccd603abf6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1409,7 +1409,7 @@
      "Id": "8fd4642e-b1bd-4f67-877f-92a037477b80",
      "Navn": "Tingretter",
      "Orgnr": null,
-     "HandlingId": "470a0420-23d3-4bfe-b2c7-896ff74f430b"
+     "HandlingId": "4b64fdad-0a07-4c63-b342-713fbc33877f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1460,7 +1460,7 @@
      "Id": "aa196ce8-9d42-45fd-9e78-dfc00c686470",
      "Navn": "Nasjonalbiblioteket",
      "Orgnr": null,
-     "HandlingId": "fa106096-9272-4f82-8c82-22eb5242eaa4"
+     "HandlingId": "a8f0b795-b6f1-4985-b79a-55056bd31564"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1500,7 +1500,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "17c56028-ca7d-4b35-9ba9-8665d6853a6e"
+     "HandlingId": "a795db5a-efdc-4499-b279-3b765332b3cc"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1540,7 +1540,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "1ceb02ae-e75b-4452-9223-91b18b1105bc"
+     "HandlingId": "49486796-83b7-49e6-8901-7d82586e90fd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1580,7 +1580,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "98743aa6-9002-427a-9ffc-5b9b31910d1f"
+     "HandlingId": "bac12af1-4ee6-42be-a9ad-8e779cde3204"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1620,7 +1620,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "c837ec5d-b2a8-4e47-9f69-bd855dbc4c69"
+     "HandlingId": "9f13812a-a5b4-4af7-824e-e031f47787b2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1660,7 +1660,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "288dd732-4626-4d0e-aa8f-2cf131e31797"
+     "HandlingId": "565500ca-cd2e-4a92-abb8-8840dd76bbe1"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1700,7 +1700,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "02a61384-3a2f-4fd1-bdcc-36b8f015157a"
+     "HandlingId": "d3707c89-d5a5-4aeb-81ee-84a2e5ed83b5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1740,7 +1740,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "4d466088-786c-467d-9b59-bf2fc070f9fc"
+     "HandlingId": "f623485f-0fb5-46c5-80bb-8f010876d20b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1780,7 +1780,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "43954506-c4ab-4a1f-9689-5fb5de296dc6"
+     "HandlingId": "b2ae76a1-4d81-4a46-8ef8-ecd03bb420a0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1820,7 +1820,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "5665961c-d640-4f1e-81a0-104355bcb30a"
+     "HandlingId": "112f18b1-b2a7-47ca-9bcb-a2943bf29449"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1860,7 +1860,7 @@
      "Id": "d642df83-e105-4430-a010-4864b42ced1a",
      "Navn": "fylkeskommune",
      "Orgnr": null,
-     "HandlingId": "5370216a-96ab-4b48-93f8-b2ecadfa0e39"
+     "HandlingId": "975b8728-7b44-442b-88a2-c33c359d0948"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1900,7 +1900,7 @@
      "Id": "d642df83-e105-4430-a010-4864b42ced1a",
      "Navn": "fylkeskommune",
      "Orgnr": null,
-     "HandlingId": "19403e8a-660d-4d6c-896f-81ccdf436c14"
+     "HandlingId": "1ecf47c6-cdcf-4f1f-90d2-f654db549d0b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1940,7 +1940,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "232da19a-206b-4a36-a808-3d22d2522dd0"
+     "HandlingId": "0757682c-4a22-4693-beef-3e44ae45569a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -1980,7 +1980,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "acaf5c97-5713-422c-ae16-bc9e270131a7"
+     "HandlingId": "23db9a56-55d3-4d93-bbe0-1dc91d8b23b6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2031,7 +2031,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "a3d07d4e-0e78-471b-85cb-7e2493b2cebd"
+     "HandlingId": "fc2796ea-74e3-4810-9eef-f1c72e72f118"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2071,7 +2071,7 @@
      "Id": "aaf4157f-99d1-42f3-9e6c-d53e553db090",
      "Navn": "Barne-, ungdoms- og familiedirektoratet",
      "Orgnr": "986128433",
-     "HandlingId": "c2b0855e-7199-435b-8013-8cf79da22e5e"
+     "HandlingId": "403fde4e-328d-4a8f-aece-87c09187d228"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2111,7 +2111,7 @@
      "Id": "aaf4157f-99d1-42f3-9e6c-d53e553db090",
      "Navn": "Barne-, ungdoms- og familiedirektoratet",
      "Orgnr": "986128433",
-     "HandlingId": "4a1c3a72-b00c-4db0-9d56-be4f4eb500f2"
+     "HandlingId": "18f364ee-a8ff-4729-82dd-c6539992ce67"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2151,7 +2151,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "a38464ab-a39c-4b71-893c-02cc706a3a74"
+     "HandlingId": "2f40bd87-719b-4cf1-b55f-d624588aa399"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2191,7 +2191,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "c3e4ee0b-a0a6-4054-bec0-9dc1dc596e57"
+     "HandlingId": "c0a27e0e-c417-42ed-ab5d-aa19ea0ea950"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2231,7 +2231,7 @@
      "Id": "4e9a8193-1b2e-4337-90f6-52eac6332524",
      "Navn": "Nasjonal kommunikasjonsmyndighet",
      "Orgnr": "974446871",
-     "HandlingId": "d2f79bd2-3b66-43b8-8699-96f521cedb27"
+     "HandlingId": "b6d0302b-10e3-424e-8273-9e0bc6efc1c9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2271,7 +2271,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "ffcd4fd1-4319-41cb-93fe-bbfbb56e81cc"
+     "HandlingId": "0bf699a4-60a9-4218-81f1-97a47f9ef004"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2311,7 +2311,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "8a9c79f0-4a47-4918-b947-2527f84708c7"
+     "HandlingId": "32aadacb-486e-4096-9656-52ee3e8fac50"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2351,7 +2351,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "66f69a79-0945-44a5-bd5b-d660e19eaa43"
+     "HandlingId": "1e54d895-c1ca-4af2-a1c9-0f7586476fa0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2391,7 +2391,7 @@
      "Id": "423b6468-820e-4e9f-8633-fe68d303f366",
      "Navn": "NOKUT (Nasjonalt organ for kvalitet i utdanningen)",
      "Orgnr": "985042667",
-     "HandlingId": "7f78a830-811f-4640-bd0f-cef3f97e462c"
+     "HandlingId": "97c4c29a-01f2-45a9-bb3e-a84385e34288"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2442,7 +2442,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "08661ffb-68ec-4008-ac80-56d0c1ef0737"
+     "HandlingId": "663f6dcc-bdc5-463b-a8a1-a439917d001b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2482,7 +2482,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "ab55ff49-dd97-48de-ab0b-eba128c1eda4"
+     "HandlingId": "6a4ff939-3293-47d6-97c8-318441acb13e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2522,7 +2522,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "c19396df-4be6-4798-9cc1-a0ee5dbed387"
+     "HandlingId": "fcfced2c-ff60-474a-8aa9-a6421e73526f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2562,7 +2562,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "a16cea7f-3b40-4a4f-b6f5-fa1daa17476a"
+     "HandlingId": "718216b1-2a14-4931-8eb9-708c32529400"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2602,7 +2602,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "324eada8-2cd2-474c-8f7a-03df5fa33cb2"
+     "HandlingId": "e0eda511-98ff-4c7a-a036-ff1ec6ba3909"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2642,7 +2642,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "f69746f1-93b9-47c5-81f3-57745b1c2dac"
+     "HandlingId": "8a90d372-76a9-4fbc-9a42-e3bcb5e329a5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2682,7 +2682,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "b5cb045a-ce7c-42fe-b92f-5ba75c104f9d"
+     "HandlingId": "6e84a801-1c42-4518-ad1f-17d24a81f91c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2722,7 +2722,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "3769000e-ef1e-4e8c-98a3-661331746708"
+     "HandlingId": "9ead78ee-b65f-4572-a161-5741ba9c8b5e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2762,7 +2762,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "fddac7ec-20f5-4543-b6b9-89871e1471b1"
+     "HandlingId": "0a71a633-def4-4002-a15d-e5f2738937d7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2802,7 +2802,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "1f8b419a-c933-44b3-bbab-de5ba7cb22e4"
+     "HandlingId": "85ee5d14-52da-4f7e-a5d1-caf817bd4f5a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2842,7 +2842,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "ddcda617-9258-417d-96fa-ddb14a80a525"
+     "HandlingId": "5270f82d-ba4e-4e4b-8fc5-ecdfa9a9901f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2882,7 +2882,7 @@
      "Id": "076843c9-6d76-437e-a338-3d02e2bcc84b",
      "Navn": "Utlendingsdirektoratet",
      "Orgnr": "974760746",
-     "HandlingId": "70db338f-f34d-49f9-b473-4dfaf87d804b"
+     "HandlingId": "bbb882e6-4acf-4753-9932-19905c0d2431"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2922,7 +2922,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "6fd830b2-2148-4aff-9066-2f881edd9402"
+     "HandlingId": "ba712c49-633c-4aa2-8985-8098c3207ff4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -2962,7 +2962,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "7098e1b8-280f-4410-98cb-300624daa555"
+     "HandlingId": "4fc527df-bc87-4719-b5e0-752f60192c48"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3002,7 +3002,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "92b4a53a-d322-4911-9a19-9856b808c0ff"
+     "HandlingId": "aa97b233-73fc-4284-8806-affd055582f6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3042,7 +3042,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "d0d7508f-0300-4f67-a935-3c7e1df84e76"
+     "HandlingId": "dc299cf2-9dec-4f22-a319-0d64711c5f83"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3082,7 +3082,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "6127fc6b-5798-4e2a-95eb-84bd699e8fa8"
+     "HandlingId": "9f595099-c91f-46f6-b9e3-2b3efb73166b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3122,7 +3122,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "22ebbe33-d376-448b-b8cb-2ee31f5a9a50"
+     "HandlingId": "00cad6a2-295f-49e0-9d0c-16bb060fd0e5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3162,7 +3162,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "f88c1588-764a-48d7-9a1b-e774083119c0"
+     "HandlingId": "05b1790c-eb40-4158-910c-2a9d76a732e7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3202,7 +3202,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "143b64c7-6b45-4a31-8336-0f32f877c5e9"
+     "HandlingId": "a6ee89b3-50e2-4f76-97a5-fd35494b33b8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3242,7 +3242,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "63ab7974-d250-4c8e-986f-9081afcaadc3"
+     "HandlingId": "680e9bda-e6bc-472f-8a96-0f37cfdf6f9b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3282,7 +3282,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "c665e1aa-2f7a-4e3b-83f7-18f3bd81c5fa"
+     "HandlingId": "8d9bd9c8-6068-4463-ae30-7c8ff2d86690"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3322,7 +3322,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "1ef19661-1dc5-46a4-8a34-a62080bcc68a"
+     "HandlingId": "38df946a-632a-4af7-9476-db8276b054b2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3362,7 +3362,7 @@
      "Id": "45dc03d2-42ba-4c98-9bbf-b1404b1813bf",
      "Navn": "Energidepartementet",
      "Orgnr": "977161630",
-     "HandlingId": "e8db55ae-ccc7-45ca-8797-7a6a52dc027c"
+     "HandlingId": "dfdd3c4e-9fdb-4361-94eb-b1256e53a5e5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3402,7 +3402,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "21795624-8ac5-4207-bea9-f87051b61ad0"
+     "HandlingId": "43dacf1a-1e91-45fc-b0b9-a8d5c9537d45"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3442,7 +3442,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "ef17de35-2e9e-49b1-94f3-3df902aa7bde"
+     "HandlingId": "346d11e3-357b-4896-a54d-10439db05690"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3482,7 +3482,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "2c348e07-f0bd-43fe-8f81-5deb6e38e021"
+     "HandlingId": "bf64323d-0e90-4288-a651-422669420cca"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3522,7 +3522,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "a0e25633-bb22-4b8c-81bb-e0b9ec397cca"
+     "HandlingId": "c66789ad-0791-40a5-a554-f7c2bf6e2fba"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3573,7 +3573,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "d2139531-4f0c-49c4-aeaa-e0bcf26b3f37"
+     "HandlingId": "904a45d4-7934-406c-8c57-ec2c36ebea9a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3613,7 +3613,7 @@
      "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
      "Navn": "kommune",
      "Orgnr": null,
-     "HandlingId": "a1d54a72-789b-4109-aa29-d686f4759ddb"
+     "HandlingId": "ede94ea1-a6b8-46ce-90b4-f0e0f97a5b21"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3653,7 +3653,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "e3f02336-7633-4daf-8800-8f6ad780ce29"
+     "HandlingId": "857a49f2-9161-4e49-b876-d6bf2873d26f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3693,7 +3693,7 @@
      "Id": "8899ed70-07fd-4232-acbe-745b1369af83",
      "Navn": "Hemit HF",
      "Orgnr": "928033821",
-     "HandlingId": "a7b99c63-6343-478a-9ebc-42884972e439"
+     "HandlingId": "b2a2a04d-064d-4d44-b9c3-34f100399f37"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3733,7 +3733,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "e70508ff-d6b5-4c5e-89a7-304e4b1f6922"
+     "HandlingId": "bf49226c-25f3-444c-95bd-aac3388bfbdd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3773,7 +3773,7 @@
      "Id": "7ac592da-44ee-4624-84ba-6560615bacda",
      "Navn": "Valgdirektoratet",
      "Orgnr": "916132727",
-     "HandlingId": "aa3c577f-c64d-49fc-b376-a5cabfe86be0"
+     "HandlingId": "206ccaa2-b0fd-4a3e-bc87-72e2b3ba2937"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3813,7 +3813,7 @@
      "Id": "7ac592da-44ee-4624-84ba-6560615bacda",
      "Navn": "Valgdirektoratet",
      "Orgnr": "916132727",
-     "HandlingId": "56f94be9-0d7a-4cd9-8053-6fcdcec775e0"
+     "HandlingId": "bb02dc73-3bab-4109-9e9b-0f2049d6c985"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3853,7 +3853,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "240305f4-be30-4f66-b87b-b5dba2e6258b"
+     "HandlingId": "3afd8941-f28c-49ef-bd0e-fcf43e78688d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3893,7 +3893,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "f64a967f-c3a1-405f-b01b-e94e4e2e7893"
+     "HandlingId": "daa010d9-ab3c-4914-9979-b4895f2ed221"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3933,7 +3933,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "07d1dc4a-6a82-4306-b702-755f59fe6949"
+     "HandlingId": "dce4b267-0e6b-431e-abbc-3ccf7180a431"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -3973,7 +3973,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "65e4b3bc-d9ba-404a-a19f-1632e5169cff"
+     "HandlingId": "f2bab605-991a-4eb5-9903-395de69edb1c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4013,7 +4013,7 @@
      "Id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
      "Navn": "Skatteetaten",
      "Orgnr": "974761076",
-     "HandlingId": "ce0151bb-2b29-4d39-9ec3-896802dc9dfd"
+     "HandlingId": "46e165ee-12d2-4fe9-9183-bbb76a0c1162"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4053,7 +4053,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "680d814b-9e58-4b23-b6c1-d63654743e85"
+     "HandlingId": "0c75c239-643b-44f3-9eca-38d5242e6476"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4093,7 +4093,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "620144a5-e59d-4f65-b93a-9c9e686d2d1e"
+     "HandlingId": "f95d7685-8d25-4422-85f5-a2c7fa071ec2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4133,7 +4133,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "f2265073-93b9-40b4-9403-78e640841aea"
+     "HandlingId": "22c4a5bf-bac6-49d4-9f5a-366474044340"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4173,7 +4173,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "ad527024-eb74-4af1-b908-5c91f32b9878"
+     "HandlingId": "8b0872a8-e45a-4407-9c07-2599fbc86223"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4213,7 +4213,7 @@
      "Id": "8899ed70-07fd-4232-acbe-745b1369af83",
      "Navn": "Hemit HF",
      "Orgnr": "928033821",
-     "HandlingId": "79a26b14-2acb-49b6-bdf3-ba11a7e4fb83"
+     "HandlingId": "2e31a5fd-c38c-48f2-ab96-2dff767adf06"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4253,7 +4253,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "63e16047-b52a-47c2-a1e2-48f1d5da8362"
+     "HandlingId": "d0487fb4-bd3c-4995-ab7a-58aa7b29d305"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4293,7 +4293,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "287094ef-5861-4cfb-a8db-222998b6a925"
+     "HandlingId": "5aabfe3d-b8b7-4f45-9505-2e123f8525cd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4333,7 +4333,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "d62b2bcd-93b4-420c-a73a-9d1d82515773"
+     "HandlingId": "521a97d7-6166-447a-8f54-9ec799e4a225"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4373,7 +4373,7 @@
      "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
      "Navn": "kommune",
      "Orgnr": null,
-     "HandlingId": "97556831-5128-4811-8423-092cb8968e0f"
+     "HandlingId": "395966a1-c470-4324-ad42-0d526f79d6b9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4413,7 +4413,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "859166a1-8154-486c-8e6b-bd78c543bced"
+     "HandlingId": "2af4d904-003a-43e6-bee6-10e508740e5b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4453,7 +4453,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "e945d69d-7509-476f-afe7-a58159e990d3"
+     "HandlingId": "34a0b33f-f5b1-4ce4-a0c2-aa29252f83ab"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4493,7 +4493,7 @@
      "Id": "9cab8a09-b1b5-4103-9c73-201691d6922c",
      "Navn": "Folkehelseinstituttet",
      "Orgnr": "983744516",
-     "HandlingId": "317c6773-6400-4b92-93ca-82db01f66f21"
+     "HandlingId": "65078439-000b-467d-af79-2f81f4f2c7ac"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4533,7 +4533,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "a6aa6fbd-a755-42c1-b390-2e26489a2629"
+     "HandlingId": "4eebfd1b-503e-4cc0-848b-15b5b940d0bc"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4573,7 +4573,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "a86512e4-3a5d-4da2-8257-57005beeff9d"
+     "HandlingId": "03ea23ce-063c-4d7c-8194-4f718a0ce34b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4613,7 +4613,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "8af63e23-a4b4-4343-a29a-264b5bb35817"
+     "HandlingId": "427bf81e-8c58-4ef1-913c-4f691ccd3e07"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4653,7 +4653,7 @@
      "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
      "Navn": "Utdanningsdirektoratet",
      "Orgnr": "970018131",
-     "HandlingId": "19bed815-6779-4512-875c-9120f632386f"
+     "HandlingId": "69c93fd0-077a-4b80-a857-c1a787547848"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4693,7 +4693,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "315cc439-252b-450a-a688-adc1b6bfcf37"
+     "HandlingId": "d7294531-dfbc-4222-98a7-aee49f15b3a0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4733,7 +4733,7 @@
      "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
      "Navn": "LANDBRUKSDIREKTORATET",
      "Orgnr": "981544315",
-     "HandlingId": "26eac078-f0f1-4a6b-afcb-53a0e9a2c43a"
+     "HandlingId": "7e2da6c2-b488-4b2d-9cca-39377ff0c158"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4784,7 +4784,7 @@
      "Id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
      "Navn": "LANDBRUKSDIREKTORATET",
      "Orgnr": "981544315",
-     "HandlingId": "ca8fde95-67e0-48d5-bfe2-10d8b40d388e"
+     "HandlingId": "c049428a-d1ed-4e24-8881-526c06e72cd9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4824,7 +4824,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "12941f25-c001-47fb-9521-9ff1e5078f2a"
+     "HandlingId": "54486477-641e-461c-bbf1-9144582c9b80"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4864,7 +4864,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "74d1effd-39df-4a0a-b629-fada7cc94542"
+     "HandlingId": "bcd0f132-9365-4d9d-af66-73c172e6e2bb"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4904,7 +4904,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "c1ce693a-6aed-45f0-b7cc-9395d7a1d285"
+     "HandlingId": "cda38e8c-547f-4bc9-9ae9-bc1e7b3178a5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4944,7 +4944,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "e4ea4263-8fe3-4247-89d2-b163fd5a7e9c"
+     "HandlingId": "34180446-57a1-4389-875b-a901fb42557e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -4984,7 +4984,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "b6abfa42-4442-4f44-9ee6-e3e0cceb5bf0"
+     "HandlingId": "8f83eb2f-f2ed-4f5b-a72a-a4b7822d3d26"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5024,7 +5024,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "7c1872bd-6947-4964-a8c1-5f3c358f9808"
+     "HandlingId": "ca689ee5-fdee-4947-8ca1-199c2bcd7d20"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5064,7 +5064,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "3f5d9069-6a85-44f9-b2c8-565f8d8aabcb"
+     "HandlingId": "8a6f5fd5-b749-4db1-84a7-86b106d049da"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5104,7 +5104,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "fed30cfb-3bfc-4738-be01-aac29e62dcde"
+     "HandlingId": "a495eaa2-8be3-424f-8254-f6478163059f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5144,7 +5144,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "0bc67cb4-dd42-4b00-8991-89dc20edfc33"
+     "HandlingId": "665040b1-35be-4118-a661-38f59ec0ef08"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5184,7 +5184,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "e4614496-b439-427c-9666-7bc1b6cebf1c"
+     "HandlingId": "5d1aef18-ca3c-48c2-8ef6-46ac994d01f7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5235,7 +5235,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "fcb0fde0-c60f-4c00-a2fc-e79ef85b382c"
+     "HandlingId": "6807b2e9-6f94-4c67-917c-a109746d2b2d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5286,7 +5286,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "ad9ad923-4f25-4f8d-9bc7-3154dec31d0e"
+     "HandlingId": "382e7b7f-f4ce-4c3e-bbe5-a7c43ba65bd8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5326,7 +5326,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "3d6ae0b1-93a1-4837-be66-f2a2910bfb05"
+     "HandlingId": "76da54f1-9a7c-4a34-81d0-787d79afd7c3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5366,7 +5366,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "a232c8ba-211a-43a8-b67a-b121d06b75b6"
+     "HandlingId": "1e61e85a-939f-4d3f-83bb-32242d0b80e2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5406,7 +5406,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "33f42a62-0115-41ce-9c1f-2641fa2d18a6"
+     "HandlingId": "45e4733f-5cac-4656-82a5-c8b3d91b4be5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5457,7 +5457,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "98c91f7d-b546-431a-b760-667326c4b183"
+     "HandlingId": "92807508-cb13-4c21-a6ec-a39e8230059a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5497,7 +5497,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "703a4618-8edd-4741-82fb-5b55b9c98f89"
+     "HandlingId": "6a7228f2-060c-4be1-b99b-64551d5fc540"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5537,7 +5537,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "5fba34f0-299a-4f76-8754-d52f86a3abb8"
+     "HandlingId": "eb1af023-eb35-4dc5-8845-cd474484fd28"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5588,7 +5588,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "4dd302e0-1598-42cf-95f6-8a95aefd727d"
+     "HandlingId": "a8536957-5609-421e-a4a4-800da0a7f1d9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5639,7 +5639,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "d92c06fe-9c0a-4e0b-ba2a-9bf379d3ba9d"
+     "HandlingId": "3c208de7-0308-4249-9cc9-e95d009ec54e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5679,7 +5679,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "020aa1cb-a45c-420a-8c96-28a6f0f51b39"
+     "HandlingId": "57c361bc-6dcf-421d-bede-f3b5b933e0e4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5719,7 +5719,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "613ede03-6b40-439b-b0f5-3700e9cc9ec6"
+     "HandlingId": "a7b35a99-6b97-4c82-9b82-d7214dda4211"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5759,7 +5759,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "a526e27b-24cf-401f-8c4a-a2dcb41a571f"
+     "HandlingId": "24bf2a94-025b-4337-9626-6fb63a3a9f9f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5810,7 +5810,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "a393108a-1e44-484e-a424-ed8a3a7ba66e"
+     "HandlingId": "8414b70c-719a-4608-a704-f44ad53f2b37"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5871,7 +5871,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "53fc5410-27b0-4a3e-a540-4d73ad6b8bd8"
+     "HandlingId": "2c4de037-86d1-40c3-b7c4-18c706d02c1a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5911,7 +5911,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "6a29bf7f-5bc2-467c-b810-f5139eb9b003"
+     "HandlingId": "cf8947ec-1fad-4288-b37e-75211a7ec8a0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5951,7 +5951,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "ea8cd5cb-96e8-444c-8e8f-1fd09f65a7c7"
+     "HandlingId": "c685e8ca-d395-4cbb-8ab7-ccd8a8d50dcf"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -5991,7 +5991,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "2e9017f3-a038-43b3-b320-51173a89678c"
+     "HandlingId": "74173dc3-ee25-42b5-a1d1-6dc6c8855fdf"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6042,7 +6042,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "9a643bf3-3e4f-47f6-bb8a-02afaa3c5605"
+     "HandlingId": "76cc84b7-a8db-458b-8cb2-d5d1249aa895"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6093,7 +6093,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "be5fe608-899e-4587-8000-3a334a05876e"
+     "HandlingId": "5dbeaf32-cced-47b0-8f43-bcf0f2a64600"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6133,7 +6133,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "d0fe92d3-a14c-4e17-8a69-ead2990829f6"
+     "HandlingId": "12fb410e-11f2-4526-85da-38e14481e899"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6173,7 +6173,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "6b6f2901-84d9-4e08-8dc4-a5ea36f35362"
+     "HandlingId": "3396bff8-bf0e-4d60-b082-a0e3fc197b6d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6213,7 +6213,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "3e0c5c20-a55d-4d30-ba36-56a7954e0625"
+     "HandlingId": "be462eab-307e-468f-b7a9-8d5baa455ee1"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6253,7 +6253,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "fda7f582-6eee-47f7-a5ec-de295839cc52"
+     "HandlingId": "60b68b14-2f9c-43f0-ac6c-654e92fd3275"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6293,7 +6293,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "6a1562e9-8cff-4673-955e-8573f1e2ae08"
+     "HandlingId": "f49d1d33-c3d5-4848-a96f-8f0f462b1280"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6333,7 +6333,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "a69d67b3-b34a-4b77-b835-951109abb223"
+     "HandlingId": "0a41019f-a147-44d7-8e2e-99dd7094dd03"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6373,7 +6373,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "5ca69189-1900-47cc-a83c-726360936227"
+     "HandlingId": "ba6e6f73-575a-4605-b5c3-d515065c9ec5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6424,7 +6424,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "a3f0975e-7725-4364-9444-38436631f4e1"
+     "HandlingId": "4f066f73-96a0-4c0a-9f5f-d6a92231d1a6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6464,7 +6464,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "946dcf4e-074a-426a-8740-092e603b66c5"
+     "HandlingId": "c6e50d77-8eec-46ce-bc33-39fcb6fed828"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6504,7 +6504,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "88b11e46-8207-4b9d-acf8-31ee94e21d8e"
+     "HandlingId": "4c030863-2882-4b8f-adfc-b7315cdbdf01"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6544,7 +6544,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "d2e0fc7f-2012-45f8-8e6e-32c8e2aa248e"
+     "HandlingId": "d04a0c07-d857-46f9-b948-58eb5b995d33"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6584,7 +6584,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "176b6951-8d45-43d4-b79b-13e6ce292e8b"
+     "HandlingId": "99b7b197-4b56-4611-ab3b-52ed75b5e309"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6635,7 +6635,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "d13d400c-8cd8-45eb-9218-74157f4189f2"
+     "HandlingId": "20a9e2b1-6cae-4356-bf0e-677b6e8026ca"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6675,7 +6675,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "4084bd57-c21c-48cf-88f5-3fd044bb846a"
+     "HandlingId": "4c326ef1-240b-4798-a1a8-5f67270340a0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6715,7 +6715,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "47b89586-e08c-4f27-9b1e-b87e468f4c0a"
+     "HandlingId": "c7bb6eb8-b810-406b-a4c3-a84318e065d4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6755,7 +6755,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "a9b62e50-e28b-46dc-b95d-6d615d10426e"
+     "HandlingId": "a50c88be-b011-4add-9e76-24c4a77af80e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6795,7 +6795,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "733b5010-0fb4-4acc-955b-8aa648b12628"
+     "HandlingId": "e434df3b-54fc-4c96-a0e5-e673402e3718"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6835,7 +6835,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "28ed0f2e-9b14-4681-9bdb-fad152c8d223"
+     "HandlingId": "77bc395a-a4f2-4cf9-ac23-17ca23921a65"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6875,7 +6875,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "91373423-3b7c-4a44-b400-4c5ee803dc8d"
+     "HandlingId": "7e3ed498-3df8-48a5-9121-2ad95a174fd9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6915,7 +6915,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "c8cb274c-dbd0-4ce5-99ff-8aeb4db619ab"
+     "HandlingId": "96743b6d-f0b9-466f-b0c6-df8a91f772f2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6955,7 +6955,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "53f20d6a-1cd4-4078-8f08-aac3fc1ac8bf"
+     "HandlingId": "1c52ced7-a2f9-4b89-9652-846118c6e90f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -6995,7 +6995,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "dcfd9f7f-bdd8-44d3-9914-a61d1002391f"
+     "HandlingId": "90af6f53-0acc-4c6e-a34f-7d48096531a9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7035,7 +7035,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "d31d6980-94b4-4cc9-9a98-80ba21081d8f"
+     "HandlingId": "cfa94b9d-376a-40c2-be2b-d3c676a6dc2a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7075,7 +7075,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "a0b5a69d-c863-41c6-b3a7-ada27d5b9899"
+     "HandlingId": "22f183b8-9686-45e5-9648-d201aad02d6b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7115,7 +7115,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "30a9bec7-4810-4f77-b99a-d2c7f74432c4"
+     "HandlingId": "ec15c1b8-264a-4e24-ad86-51e445dfa271"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7155,7 +7155,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "2ea1ca31-ded7-40fa-a5da-b44386241695"
+     "HandlingId": "0a3e078e-412d-4d10-8a84-8079e9f408aa"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7195,7 +7195,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "5537117a-7247-4cc1-a19b-e1eea53b3bf0"
+     "HandlingId": "adb5d8ee-fdf1-42c3-ab35-9ff4b0398c71"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7235,7 +7235,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "3a9f1c49-1b0f-4517-8ffa-2475db2e019b"
+     "HandlingId": "d472ac8b-91e9-46b0-8da0-e8d70995c03e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7275,7 +7275,7 @@
      "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
      "Navn": "Utdanningsdirektoratet",
      "Orgnr": "970018131",
-     "HandlingId": "7fa6888f-87cc-4b74-9fcc-bb8e5029602b"
+     "HandlingId": "08e5c20b-a74f-43db-ba75-ab9111da4849"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7315,7 +7315,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "d53bb5f5-8a40-4fe0-b5e9-42cbbab54ba4"
+     "HandlingId": "3c711ebf-d193-45f7-b79e-2c61d4390c63"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7355,7 +7355,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "612d6c6a-da64-4747-bed0-658bf6f5318f"
+     "HandlingId": "2e63b764-e59f-46b4-aa93-b7e369be2a20"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7395,7 +7395,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "1afb264d-0c1b-47fd-9dc7-ad64526b7cd5"
+     "HandlingId": "50b481c5-7440-487e-887d-167f97e150ec"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7435,7 +7435,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "8443eb6b-ffc5-48be-a3e6-b41024df4eac"
+     "HandlingId": "a61cc085-ab5f-4c73-bc98-57d68924919e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7475,7 +7475,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "0e62ab21-031d-46c1-8e05-d304ebab0c8b"
+     "HandlingId": "411e98c6-c403-46e7-bb85-be9c47cb2354"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7515,7 +7515,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "cc50b60b-ed0c-4c98-8ec3-2d93518c3518"
+     "HandlingId": "33a594b9-cc56-4c5d-83e3-e9051c2f1265"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7555,7 +7555,7 @@
      "Id": "45dc03d2-42ba-4c98-9bbf-b1404b1813bf",
      "Navn": "Energidepartementet",
      "Orgnr": "977161630",
-     "HandlingId": "ac6f095e-652b-408a-b68d-63373cf63b69"
+     "HandlingId": "fa41eb12-0b2c-47c2-a0fb-74186d9d81e6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7595,7 +7595,7 @@
      "Id": "8fd4642e-b1bd-4f67-877f-92a037477b80",
      "Navn": "Tingretter",
      "Orgnr": null,
-     "HandlingId": "b7bc493c-ca66-4884-8a7c-7ed69aa9a26e"
+     "HandlingId": "f12ec67e-b923-4b52-93a3-b48f1ef69339"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7635,7 +7635,7 @@
      "Id": "8fd4642e-b1bd-4f67-877f-92a037477b80",
      "Navn": "Tingretter",
      "Orgnr": null,
-     "HandlingId": "d9b4b5de-7968-450e-9b77-567d748fd3df"
+     "HandlingId": "d6780a36-d82e-4df7-b062-d834f0cb652d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7675,7 +7675,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "5d7acb46-fa67-418b-93db-f4420a2601cc"
+     "HandlingId": "14a02f33-c514-4096-bbfa-fe1297f7d45a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7715,7 +7715,7 @@
      "Id": "64108f17-0101-4ac3-a760-b9df897257b7",
      "Navn": "Direktoratet for medisinske produkter",
      "Orgnr": "974761122",
-     "HandlingId": "3d0d3717-1518-43c5-a4dc-85c641dea70a"
+     "HandlingId": "20d6b810-b21a-4449-9b49-9ce13998750c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7755,7 +7755,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "b9833988-091f-4a76-84a0-bbbb1fc7e447"
+     "HandlingId": "a5216632-9d7b-49d4-9d88-95e92a649b14"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7795,7 +7795,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "6aa57cf8-c74e-43d8-bc4d-952ebf4bd27f"
+     "HandlingId": "b2defe3d-c5df-476d-8066-259895355468"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7835,7 +7835,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "b9b11bc1-d9bc-4372-b2a2-b2e127ea519e"
+     "HandlingId": "bb0f9011-e595-4864-b73e-4bf92bafb615"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7875,7 +7875,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "611a2ec8-1449-4969-87c2-714107969dfb"
+     "HandlingId": "bda25b8e-388a-479b-8c4c-54063a6a81ad"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7915,7 +7915,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "3b5daf23-3c2b-4b39-ae51-d3ff3bd7155b"
+     "HandlingId": "070cee05-74d3-42f5-9389-7c790d1610de"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7955,7 +7955,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "4eac51ab-2bf3-410f-b9a7-5aab80201f65"
+     "HandlingId": "619d504a-ebdc-4e6c-9120-70914c3b2692"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -7995,7 +7995,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "f6d55237-dc1a-4a52-88ba-10812206864a"
+     "HandlingId": "3a99c53b-b233-4d19-9dc5-60a3390ffd8c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8035,7 +8035,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "f039836a-d8a2-4c14-b6ce-d2f79495d1bc"
+     "HandlingId": "2e5fa4fd-6779-4ee2-9738-5ff83b8c06f3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8075,7 +8075,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "6fb130fe-1542-47de-b677-58291cc5e5a8"
+     "HandlingId": "d6c4c77e-4907-4fb5-9c9f-a8769be1e9c0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8115,7 +8115,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "bedca670-9314-437d-8e9c-2143e4b05ab8"
+     "HandlingId": "f1e13ec4-3a8c-41a3-917a-fef6bea9acf4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8155,7 +8155,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "857d6e56-314f-4ac8-b8a6-47ab2be03e28"
+     "HandlingId": "0af87ae4-e421-4c14-9074-9b3916789973"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8195,7 +8195,7 @@
      "Id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
      "Navn": "Skatteetaten",
      "Orgnr": "974761076",
-     "HandlingId": "2ce2350b-2d04-4566-855a-85471802bd05"
+     "HandlingId": "6dc471d7-0c04-4f99-8221-bfa0cb4be9b2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8235,7 +8235,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "b1146077-c58f-469c-b1be-dfff4bbf68b3"
+     "HandlingId": "3c8b6ba1-abdd-49bf-a9e2-d8fedbe1c8fe"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8275,7 +8275,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "dd38bfb3-be2f-4056-be17-f5002382690b"
+     "HandlingId": "7662adc4-7573-4caf-8a0f-f6c12737ae59"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8315,7 +8315,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "d65f697d-d1ce-4d5b-80d9-02a8fecabad2"
+     "HandlingId": "c96d2841-94ab-47ab-80d0-3fec75d716b0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8355,7 +8355,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "b81f4cd5-59c2-42e9-a2ba-99c9a09e0e1d"
+     "HandlingId": "6c3f11b3-02c9-4696-a1af-e4c9c4e8fff6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8395,7 +8395,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "f80dd5d1-2fa2-4577-9890-42d6640a75cd"
+     "HandlingId": "94e501b0-9189-4883-984b-ce5862b68400"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8435,7 +8435,7 @@
      "Id": "aa196ce8-9d42-45fd-9e78-dfc00c686470",
      "Navn": "Nasjonalbiblioteket",
      "Orgnr": null,
-     "HandlingId": "fa24c3bc-460b-4ce4-9858-748b3a939342"
+     "HandlingId": "f755776a-4276-4f3c-bf83-021687000d35"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8475,7 +8475,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "2d5a4368-642b-4d9f-a748-5e156335bd97"
+     "HandlingId": "a7f77677-f41e-4d2b-9dfb-5097fa3a43d5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8515,7 +8515,7 @@
      "Id": "ff8ad2ab-afb7-4a2d-8b71-decd12529996",
      "Navn": "Datatilsynet",
      "Orgnr": "974761467",
-     "HandlingId": "75dc5a1b-e2ad-4aed-a96e-c93174507677"
+     "HandlingId": "7d348ac1-8156-4d6b-9306-716605047d10"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8555,7 +8555,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "d8d452c6-4865-4c19-8c0c-b31d5f4e4819"
+     "HandlingId": "9efe84d7-abb4-4666-afb0-ddc0482e9510"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8595,7 +8595,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "47d69179-f66c-4269-a22b-104d90b9a34f"
+     "HandlingId": "f7190d7b-1cec-446a-8bd7-ac8d87b3b9c7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8635,7 +8635,7 @@
      "Id": "9150ef78-35c6-4f63-b2f3-df10e3b28cba",
      "Navn": "Helse Nord-Trøndelag HF",
      "Orgnr": "983974791",
-     "HandlingId": "7c7fadeb-8b06-4378-8415-d8fd962ff7ca"
+     "HandlingId": "39f827b0-c609-49ca-b0df-d220f21d8185"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8675,7 +8675,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "0bd12b91-5c1a-45fa-9c2e-78e54cc47281"
+     "HandlingId": "96bc1944-5c9e-44a5-a27e-573a75182ce5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8715,7 +8715,7 @@
      "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
      "Navn": "Statsforvalteren i Vestfold og Telemark",
      "Orgnr": "974762501",
-     "HandlingId": "4a47c4cc-feac-4fc2-8907-7db01a0d915f"
+     "HandlingId": "0508d33d-9b3a-4262-886b-a54ab580475b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8755,7 +8755,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "54c11494-e48f-4671-a22f-a5cbb57426db"
+     "HandlingId": "a490d344-9f65-4787-b9eb-37da91618897"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8795,7 +8795,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "729e0309-f975-4559-8e8d-14ba6ba1b758"
+     "HandlingId": "79173f87-48f8-4440-849b-1da814eb645e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8835,7 +8835,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "053195b9-c53b-4893-83de-12b99ac4b41e"
+     "HandlingId": "4f0bd063-3fcd-4c54-9334-78961a6ef034"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8875,7 +8875,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "d9abf1a4-8ef3-4e9e-9c4a-6f264a5f26e1"
+     "HandlingId": "2abb03d7-ad1c-4927-b72f-91bea11d47ed"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8915,7 +8915,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "c2de4f7e-d260-4b70-86f0-ff43b309f6e6"
+     "HandlingId": "7ba374d0-2fc0-472c-8575-2db135836165"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8955,7 +8955,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "024f20f7-ca3f-4b89-af4f-f6026a8c29a9"
+     "HandlingId": "b4b02ce4-7da6-439b-888e-b92f815afd1f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -8995,7 +8995,7 @@
      "Id": "5c729015-cee5-4b08-a01c-0cd0d49b121b",
      "Navn": "Fiskeridirektoratet",
      "Orgnr": "971203420",
-     "HandlingId": "6e7e2ed3-a090-44bd-abfc-e10ff4e356ea"
+     "HandlingId": "ee077281-4127-4ee3-8925-f1b9dc5f2158"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9035,7 +9035,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "9ac6bb45-c3a4-4726-8c45-6769ff39a97a"
+     "HandlingId": "4b005c6e-875b-45e8-96fe-dc4cdd369d5f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9075,7 +9075,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "d66ddc63-cc52-42cb-a788-c4548454be94"
+     "HandlingId": "3288531f-2dfd-4a4c-b127-b70fb5927725"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9115,7 +9115,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "7e6d78af-f254-41af-8d42-bb66d3b235fa"
+     "HandlingId": "fba7967d-bf1e-4866-a8bd-3165a47a2859"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9155,7 +9155,7 @@
      "Id": "9cab8a09-b1b5-4103-9c73-201691d6922c",
      "Navn": "Folkehelseinstituttet",
      "Orgnr": "983744516",
-     "HandlingId": "b0d51c59-110d-423e-bfe3-8fd043dbccf6"
+     "HandlingId": "59daa857-a017-4f03-82f5-dce3d4fcb8c6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9195,7 +9195,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "33cc9f80-7f30-443d-a6a5-b4bdfe36a333"
+     "HandlingId": "b5c42a5c-c02b-452b-a441-1c92ba9cf859"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9235,7 +9235,7 @@
      "Id": "2adcac30-9d78-467c-86a3-6a53628a9e13",
      "Navn": "Kulturdirektoratet",
      "Orgnr": "971527412",
-     "HandlingId": "3104474a-f1fe-4fd5-bd0e-5bfa4a0ad609"
+     "HandlingId": "04dcbe82-d2ec-4832-ac06-6027af2a6b65"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9275,7 +9275,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "c87be557-18e4-4a1f-b1fe-c1368fedb721"
+     "HandlingId": "f554b054-ba65-4e69-9c2b-dbbdf4fba443"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9326,7 +9326,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "20b7a8bc-44f6-4f5d-8f96-9da38739dabd"
+     "HandlingId": "eda96498-776b-4c57-8cfb-16da7094149f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9366,7 +9366,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "c79055c4-64fd-42a0-a2d6-5f6c911a92b1"
+     "HandlingId": "1288eaa9-7086-4104-9157-f0f617d8af63"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9406,7 +9406,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "336aef59-1d6b-4c74-b0e6-02ee3854046f"
+     "HandlingId": "4bd47cbf-b956-4172-99ad-fe7ee6280026"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9446,7 +9446,7 @@
      "Id": "423b6468-820e-4e9f-8633-fe68d303f366",
      "Navn": "NOKUT (Nasjonalt organ for kvalitet i utdanningen)",
      "Orgnr": "985042667",
-     "HandlingId": "5eb1a9a8-417f-4a40-9223-d95498d326d9"
+     "HandlingId": "922a6d9b-98cf-4a14-87eb-f59d2488b711"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9497,7 +9497,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "a85338e2-e2e6-43f1-b80e-6e2281d8d3f2"
+     "HandlingId": "70048756-7701-4190-a938-f5f0531220f7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9537,7 +9537,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "268f21bc-5e75-43f8-9a51-7ac208f318d3"
+     "HandlingId": "1205b941-31a3-465e-8e87-8e7bf814a49a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9588,7 +9588,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "47d8f9ae-5380-45fe-9a09-f8160503371f"
+     "HandlingId": "a8fbf6b2-1ce6-4c8a-854c-51703798dd1f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9628,7 +9628,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "65d4243f-f291-4c21-aa70-6da8be92b6ff"
+     "HandlingId": "3ac88b33-32ef-48e3-8acf-9d5fd9347f2c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9668,7 +9668,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "2c51004e-6c01-4bf2-9347-2dc982144cb8"
+     "HandlingId": "1015f7db-6662-4194-a583-94d16da7e007"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9708,7 +9708,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "75e1d9c4-b868-4e41-a54e-e949fb792677"
+     "HandlingId": "4d310b2b-ca84-476e-80d3-f03cc37cfb5d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9748,7 +9748,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "7c313bfc-1d10-4abf-b286-52a0284297d5"
+     "HandlingId": "1b2e49f2-26f7-461e-9f56-bee536d798cd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9788,7 +9788,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "43032353-7740-4d28-988a-c9ee7305517a"
+     "HandlingId": "671b3927-1a86-4798-bdbc-5ad61509850a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9828,7 +9828,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "7665c271-a9ba-4056-9cf2-66050b1cff87"
+     "HandlingId": "2259b3e2-916e-4a63-8685-4f2b9fe214ed"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9868,7 +9868,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "62ccca33-8ee7-4a44-8beb-16d79c1512ce"
+     "HandlingId": "8c40d5fd-0893-4651-bfb3-9d042b1a2bad"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9908,7 +9908,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "7ec8ef85-b4eb-4197-bcc6-c9f4dd8888be"
+     "HandlingId": "e75ec9f9-8433-4e6f-848b-5040635c1447"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9948,7 +9948,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "6af03ce4-3335-4e97-964c-7162e6e8e96a"
+     "HandlingId": "ad8dc718-b0e5-4dec-a8df-e913f8c173d7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -9988,7 +9988,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "03a2ddd6-36d5-4dbd-93d8-ce4a98584688"
+     "HandlingId": "1d1c8254-5b95-444f-8f47-9220615063ee"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10028,7 +10028,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "f6dcb417-f61d-470c-9b81-0a354d2949d1"
+     "HandlingId": "7737499f-1c90-4ebd-a81d-3ab15b055cc6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10068,7 +10068,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "0e7f4c33-d04c-4745-b6df-15e0b6f4f254"
+     "HandlingId": "74f4ae76-b97d-48bd-88d2-92a6c9b1c5d7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10119,7 +10119,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "d3ec3056-da11-4ed0-8a6c-d125b08c74c7"
+     "HandlingId": "055fd84c-871f-4d9f-b616-6acbf9101df1"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10170,7 +10170,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "504a9c53-69e8-414d-a947-42e9dd9dd5c1"
+     "HandlingId": "d2e70247-d7f9-470c-8fdd-3b7084223d75"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10221,7 +10221,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "a77985df-5fd6-4cd3-b9f1-bd7a5b6390c7"
+     "HandlingId": "b6b4ad38-e4db-4a43-ac02-2aa961ef9b99"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10272,7 +10272,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "da5575a9-e1c0-44d0-88c2-4090b547def8"
+     "HandlingId": "7908382a-9825-4820-9176-fb128da40e1a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10312,7 +10312,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "770f8a3c-cbf2-479a-9054-c0157adcf297"
+     "HandlingId": "d05bab17-a087-4147-aced-ed098813b73e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10352,7 +10352,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "6456fd51-587d-488b-a8a2-1916702face3"
+     "HandlingId": "40eee560-5728-45b3-b1da-50bafd7beaaf"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10392,7 +10392,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "e35517c8-e234-4de6-a5b2-a55c9ccdbccc"
+     "HandlingId": "0cb10e65-37b9-4b6b-9b2f-1750f704ca81"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10432,7 +10432,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "02ec9493-01fa-4732-bded-966f188d3700"
+     "HandlingId": "4a974840-14be-4789-acb9-f1146a9dab8b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10472,7 +10472,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "8e99a379-6d7c-44dc-a537-92bef1a39291"
+     "HandlingId": "e638690d-74c0-4e40-9f3d-db9b101a55ce"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10512,7 +10512,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "6795e7d3-3f04-499a-a5da-1485bef195d9"
+     "HandlingId": "65f14626-ef94-44c8-b2ae-8c7930126f60"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10552,7 +10552,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "11c2f03f-8ddd-40ab-978c-4c599dc32822"
+     "HandlingId": "ff4ac945-d0f5-4e9e-aa12-21429e563bd6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10603,7 +10603,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "5b85c49c-b21b-4246-bd87-57949da79e2f"
+     "HandlingId": "583428f7-371c-46ff-a399-ca8d055652ce"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10654,7 +10654,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "e6e12a4d-595b-4b2f-a8ca-84ebf4a145e9"
+     "HandlingId": "0f4adc0f-2ded-4eb6-9753-e3c9b71e558a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10694,7 +10694,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "3990cdea-f2ef-46dd-9aa1-f8f6bc24f957"
+     "HandlingId": "8382ae1b-531d-4817-ac88-94132a65675b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10734,7 +10734,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "0ccc66d6-dd58-4e56-912e-126b6739f11f"
+     "HandlingId": "0f7cf3ec-4ba0-47de-8022-9c41a2897414"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10785,7 +10785,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "9f7b4ce9-07ce-45cf-b7e5-2a7ea45e32be"
+     "HandlingId": "8cd45061-e012-47a3-8f97-588b37b16183"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10836,7 +10836,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "b92cfa4d-ec8d-4c33-95eb-92bdf461959c"
+     "HandlingId": "4ca7f686-7378-40df-a11a-a5c5cf155fa4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10876,7 +10876,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "462d8c0d-a87d-486c-8056-cd28cc3fa054"
+     "HandlingId": "e7d93a9b-873b-47b5-a316-c2b26fb2da69"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10916,7 +10916,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "0880321a-4616-4abf-96be-aa2a06417dd3"
+     "HandlingId": "db55d337-fcb5-4c41-b2b8-0727170c0224"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10956,7 +10956,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "81d5ae72-451f-4247-a82a-1e564a67a82f"
+     "HandlingId": "5b158f6d-b07f-42be-ab77-cb88782cbc53"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -10996,7 +10996,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "7e1f08de-6e27-4ef0-9f87-62f2b804acb1"
+     "HandlingId": "3b8226fe-43fd-4fe7-a47e-c8b740b3aa55"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11036,7 +11036,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "beec2637-6f0b-4957-9d09-1bf27404a99a"
+     "HandlingId": "1e12547e-f834-4c30-b0aa-309131524e1b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11076,7 +11076,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "7509fbba-40e7-491f-a4e3-1da36ed5d432"
+     "HandlingId": "e0b5a987-284d-4af7-8268-e42ee9798dc3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11116,7 +11116,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "283b723f-65bd-45af-b6f2-e0546cef5cf4"
+     "HandlingId": "8b0e2878-91ae-4f33-a8c0-be04349f13a8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11156,7 +11156,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "3c1a3ba1-1445-4704-98f6-3852199cdd7c"
+     "HandlingId": "e5d3f808-9867-42d5-8a49-caf21351935f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11196,7 +11196,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "715dc469-dc31-4c36-bc57-ec81f6b9ac11"
+     "HandlingId": "e4a7513b-8bcc-4ea3-adef-338f77fa51e8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11236,7 +11236,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "1bb5938e-82dd-416b-a163-8f4c610d70cd"
+     "HandlingId": "88c5e706-4a7d-4dda-918f-d7222717d608"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11276,7 +11276,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "255fa670-f8d2-4d80-9e04-19a313274867"
+     "HandlingId": "1665f783-1900-46fe-b44f-621ece1e90c2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11316,7 +11316,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "e6f2bb4d-a17b-4c52-9ed4-2c657aa0a611"
+     "HandlingId": "cdddb4dc-6578-46cd-95d9-771b28027676"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11356,7 +11356,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "b5fae050-1b28-447d-83d6-f38386c1aa7e"
+     "HandlingId": "cc2fbd62-8a5e-41a0-a536-6aafe6427112"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11396,7 +11396,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "2e3ead5f-0459-4454-8daf-cd0b0d5e5a59"
+     "HandlingId": "52f9dcdc-b6bd-4f73-b216-0a9e463a389e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11436,7 +11436,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "01aa9885-adec-4076-ab6c-f2ed99b0eda0"
+     "HandlingId": "cf37b2ca-95d6-4e0f-a276-559eeb25e53b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11476,7 +11476,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "007f8aaf-ca49-4e1b-8234-ed8905b25989"
+     "HandlingId": "369eceaa-7642-4f6b-8c05-caf023b5e7cc"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11516,7 +11516,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "4ad76ac9-3ac7-4c55-8beb-6870e8286a58"
+     "HandlingId": "1a9dc303-78a0-4e28-b4ba-664710307e4e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11556,7 +11556,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "d80bd97b-35f1-4040-be98-1eac98e9402a"
+     "HandlingId": "43cb9f08-8a89-48de-a5a1-d5fe44470d23"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11596,7 +11596,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "ef1e5652-e90b-420d-93de-beb10068a95b"
+     "HandlingId": "0b1324c3-4317-4d80-b166-5fe6ea6e55d7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11636,7 +11636,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "35e37bfa-a673-42df-96b2-7428ef23ed42"
+     "HandlingId": "20043ded-dfa9-4598-90a6-bc36df778b0b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11676,7 +11676,7 @@
      "Id": "8fd4642e-b1bd-4f67-877f-92a037477b80",
      "Navn": "Tingretter",
      "Orgnr": null,
-     "HandlingId": "626ba281-3265-442e-b143-6cb538b65585"
+     "HandlingId": "a5b6bb5c-9fa9-4220-a83d-afe85baa88f2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11716,7 +11716,7 @@
      "Id": "bb6f8bbf-c377-4751-8bde-caa8ef80291c",
      "Navn": "Sokkeldirektoratet",
      "Orgnr": "870917732",
-     "HandlingId": "5b222256-0509-4d42-8221-a6b3b140ebc6"
+     "HandlingId": "58b8a948-215b-43e2-a010-36d1cd0c1437"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11756,7 +11756,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "5bc042ca-1ab9-48e7-9378-dc74d0cf0ba6"
+     "HandlingId": "5b27fec4-e61a-44a6-9b9f-3e21bd825c70"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11796,7 +11796,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "78298219-d964-4989-9068-971407e509f9"
+     "HandlingId": "d06e08a2-f18f-44b8-ad22-d71c1fdd46b2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11836,7 +11836,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "37471d51-0153-4d3b-ac68-375d045f35e4"
+     "HandlingId": "f888100a-8886-45c1-ac66-e1b6b11ab88e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11876,7 +11876,7 @@
      "Id": "4e9a8193-1b2e-4337-90f6-52eac6332524",
      "Navn": "Nasjonal kommunikasjonsmyndighet",
      "Orgnr": "974446871",
-     "HandlingId": "bc386355-e54d-4635-a817-5e02457482fe"
+     "HandlingId": "2d9b61e9-bcaa-47a2-9a18-233c16323ce2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11927,7 +11927,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "2142c57a-0c97-4b12-b2a4-febcf70d7b54"
+     "HandlingId": "c2df4e06-2545-40c5-aba0-dbafa52c6675"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -11967,7 +11967,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "aa0bcf46-f2e0-4366-a785-1d8834208282"
+     "HandlingId": "64fd062e-6f56-4104-a6e9-c62d4e9554dd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12007,7 +12007,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "186eb024-2dec-4b9a-b6e0-cc14cceabeb4"
+     "HandlingId": "fc6c0fb1-8abb-49aa-88ba-8a422837317d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12047,7 +12047,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "7e8ebf41-6fa9-4467-b7cd-971a7247b71f"
+     "HandlingId": "efefcc32-8855-4b95-a7c6-95499cda8be4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12087,7 +12087,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "5f887cf3-f54d-4213-8318-4db937d50fe2"
+     "HandlingId": "c626231d-2adc-4b78-b226-e4d6ea0ff687"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12127,7 +12127,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "5b2cb87b-9186-4ac4-af62-eb259dd1e953"
+     "HandlingId": "6de2477a-1740-4cd8-9a1e-bc931c000989"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12167,7 +12167,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "4a0dae47-9ed8-4c12-aa77-0e6880b208ec"
+     "HandlingId": "d522cb4c-573b-4c4d-b5a6-1f1080a1644e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12207,7 +12207,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "7bf3756d-2448-408f-9bc1-4b0a0745625f"
+     "HandlingId": "3460704c-04a9-465b-a015-635773cabd1c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12247,7 +12247,7 @@
      "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
      "Navn": "Utdanningsdirektoratet",
      "Orgnr": "970018131",
-     "HandlingId": "e0d027f3-bc71-41d9-a8e0-5871fe307066"
+     "HandlingId": "4aac378b-2d5d-4504-8d5f-674346d906b6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12287,7 +12287,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "b5a03ec1-dc32-41ef-bfca-3dd2fa1c2565"
+     "HandlingId": "01ea2830-7bab-46fb-bbff-81e353ae57e0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12327,7 +12327,7 @@
      "Id": "8b788c7d-f760-48a1-b3a2-9621f962c2cd",
      "Navn": "Helse Møre og Romsdal",
      "Orgnr": "997005562",
-     "HandlingId": "50745d8b-a6b3-441c-9a43-6f35ffb008ff"
+     "HandlingId": "562e7922-59a1-469d-89c8-a09825028a75"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12367,7 +12367,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "f4c2e5e4-b416-4bae-b7cb-2ef67a191843"
+     "HandlingId": "53bed224-3629-4eac-ba62-889c24f1eaa3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12407,7 +12407,7 @@
      "Id": "b78936f5-a141-4499-b7fa-78338a7b7949",
      "Navn": "Sivil klareringsmyndighet",
      "Orgnr": "918929673",
-     "HandlingId": "955d7b5b-7b4b-4efa-bd02-1c3ab9be2bd5"
+     "HandlingId": "8b96772c-e4c8-4ca8-aea1-9b71e5ff9a6f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12447,7 +12447,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "6a3885a7-cfae-4b9a-acb1-0c86b20a22b1"
+     "HandlingId": "9192c9a9-87bf-4f56-9617-a81335329337"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12487,7 +12487,7 @@
      "Id": "2c5bf270-883a-4d8a-80de-04e934ad59f8",
      "Navn": "Lotteri- og stiftelsestilsynet",
      "Orgnr": "982391490",
-     "HandlingId": "00d12b6c-3acb-44fa-adf6-00f8475c154f"
+     "HandlingId": "802ee545-afee-498f-94f8-67c922f09a15"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12538,7 +12538,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "9542132f-4edd-4854-88e4-c39a425ad796"
+     "HandlingId": "87344911-e20e-40b4-8527-f07029e76af5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12578,7 +12578,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "6efa9728-48d7-4eca-8d23-24b6ac88bc00"
+     "HandlingId": "3932fba2-db9b-4c85-ad4b-5471464ea463"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12618,7 +12618,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "80e9db04-cb62-4af2-96f7-70bbd6d22a75"
+     "HandlingId": "bdf6bd8a-5f8a-4e93-a6ae-acbd243c4189"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12658,7 +12658,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "4cc78bce-e2b2-44f3-8fd1-de8fa8a6f09a"
+     "HandlingId": "69192264-7e95-40bc-a706-6a9e170c71ad"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12698,7 +12698,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "86e52b7a-ffad-430b-9832-cf7cdeda2169"
+     "HandlingId": "9b98d136-783e-401d-a434-ecf4134a3450"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12738,7 +12738,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "197a25b9-0b5d-4248-b6bf-7b1f7fced82f"
+     "HandlingId": "de78bfb3-9d8f-45ca-9a52-290fbcccbe45"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12778,7 +12778,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "068a6ab0-050f-4b26-ab3e-97c7ed7c38a3"
+     "HandlingId": "1a6b91e3-19b1-4405-8274-bd60a86121e1"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12818,7 +12818,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "2f31847f-739c-4327-b5db-2f3fe7362d25"
+     "HandlingId": "2097411e-2fb7-485f-a0b8-313c94ebf283"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12858,7 +12858,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "604ca7a7-e840-4213-82f3-e7860689d44a"
+     "HandlingId": "dc858ddb-c503-4d49-b3b9-99592e884e4a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12898,7 +12898,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "5b52eaaf-9c62-4ec8-94aa-dc1c6984056f"
+     "HandlingId": "a2570d96-1961-435c-9b0b-d4e3eea3d959"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12938,7 +12938,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "935cff2f-6dd8-4b3d-9aae-a9f5310f631a"
+     "HandlingId": "252689c3-79e1-4b4c-b25b-c4a0fce4926c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -12978,7 +12978,7 @@
      "Id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
      "Navn": "Skatteetaten",
      "Orgnr": "974761076",
-     "HandlingId": "df4b539f-a561-4a31-b71a-ed646f516382"
+     "HandlingId": "e22cff14-6a44-4414-9a4a-db37fd4aa2f6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13018,7 +13018,7 @@
      "Id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
      "Navn": "Skatteetaten",
      "Orgnr": "974761076",
-     "HandlingId": "fc80672a-7916-41da-95a2-511e3c1c4bdc"
+     "HandlingId": "0f9e8a51-51e9-437d-b581-f2fa8fde2a08"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13069,7 +13069,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "a4645107-e7d1-45e8-a21d-58a5d49f319f"
+     "HandlingId": "e4433a9e-9e2b-4d31-88a7-cea344702a40"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13120,7 +13120,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "54e7e394-e54b-4786-a41f-d92f3fb26103"
+     "HandlingId": "5cf4cffb-27ac-42c9-8243-3abc42184180"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13160,7 +13160,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "71754a74-0d96-40ee-91bf-5e0576033d86"
+     "HandlingId": "1945b999-5eb7-4f90-a68a-769b22268478"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13200,7 +13200,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "a60e5932-b6b7-40a7-bc8f-f15e32ee8744"
+     "HandlingId": "2036d150-7bb8-4ab6-a2d1-a4d47fd23389"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13240,7 +13240,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "4cb12a0d-92d7-43b4-b3e1-a37ceaab9e75"
+     "HandlingId": "d8372c73-532e-4ef3-b71b-029d278d875e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13280,7 +13280,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "ee4978d3-5ae4-474e-895e-41a843301373"
+     "HandlingId": "fcdb9c4c-3749-4a1d-a6af-07494bfa3b24"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13320,7 +13320,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "5c81773f-0379-4c89-9610-fc1850909ef8"
+     "HandlingId": "5507a28b-fc57-4fac-a608-fbfeb8e625cd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13360,7 +13360,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "b74074b3-f263-4dfb-9fba-6564071992bc"
+     "HandlingId": "f4b1075a-0786-4a73-8e42-1cf0a0eb23a7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13387,7 +13387,7 @@
    "EksternKildeId": "411b906a-5890-488c-a6af-e00e81e02ae4",
    "EksternId": "app_brg_virksomhetsregistrering",
    "Navn": "Registrering",
-   "Beskrivelse": "Tjenesten kan brukes av alle privatpersoner, men krever at du logger inn med ID-porten (sikkerhetsnivå 3 eller høyere).",
+   "Beskrivelse": "Tjenesten kan brukes av alle privatpersoner og virksomheter, men krever at du logger inn med ID-porten (sikkerhetsnivå 3 eller høyere).",
    "Tema": null,
    "Url": "https://brg.apps.altinn.no/brg/virksomhetsregistrering/",
    "Kilde": "altinn_ressurs",
@@ -13400,7 +13400,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "78823a98-dffa-479c-908a-9fb37a12a4dd"
+     "HandlingId": "5e211f4d-be36-44d6-8f7b-868bf9dfa1f6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13418,7 +13418,7 @@
    "UloesteLover": [],
    "UloestAktor": null,
    "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4-Flash:skjemakobling",
-   "Innholdsnokkel": "56a8709d0fc2fce5",
+   "Innholdsnokkel": "f65b2f50f5f75f28",
    "KildeSamsvar": false,
    "HjemmelFraKilden": false,
    "Koblet": false
@@ -13440,7 +13440,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "0bfa66f2-af15-41cc-ad28-807268437a11"
+     "HandlingId": "f5b0b438-7fc8-44b3-8bc1-916e304c569b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13480,7 +13480,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "0e5e7cb9-79a8-4ba3-b89c-4650f416b0c9"
+     "HandlingId": "d0810c68-2b78-475d-b440-be2894a9b32a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13520,7 +13520,7 @@
      "Id": "ff8ad2ab-afb7-4a2d-8b71-decd12529996",
      "Navn": "Datatilsynet",
      "Orgnr": "974761467",
-     "HandlingId": "ac4f0474-afa3-4b31-b651-6085870e696f"
+     "HandlingId": "42d1248f-7a7b-4d58-b8b0-d443e4ad0472"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13560,7 +13560,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "d15d2820-1d2f-4d27-a26e-69706239236f"
+     "HandlingId": "8aed946b-063f-4eff-a238-a6204eda6102"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13600,7 +13600,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "51654b9a-a1c1-45aa-9588-fe4b671e79fc"
+     "HandlingId": "16a758c6-2275-4657-905d-de81a71b781f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13640,7 +13640,7 @@
      "Id": "7ac592da-44ee-4624-84ba-6560615bacda",
      "Navn": "Valgdirektoratet",
      "Orgnr": "916132727",
-     "HandlingId": "bc8d3251-eebb-4475-ae09-fcd8d3b1855e"
+     "HandlingId": "cfde76b3-296d-4a1b-a302-72c465ef84b9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13680,7 +13680,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "490d141a-0c12-4122-b543-46b9156177d2"
+     "HandlingId": "25fb837b-9e97-47c5-be72-d1ee101aaacb"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13720,7 +13720,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "ae966dc1-f02b-4366-8d60-f8efea87a32d"
+     "HandlingId": "ca035b3e-1dd8-47f9-8e39-081ea03ca4d1"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13760,7 +13760,7 @@
      "Id": "bb6f8bbf-c377-4751-8bde-caa8ef80291c",
      "Navn": "Sokkeldirektoratet",
      "Orgnr": "870917732",
-     "HandlingId": "a8e34ca8-e107-49eb-828b-961908bc0716"
+     "HandlingId": "090e9857-c559-4eb5-85cf-6eb74c41381d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13800,7 +13800,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "96072a95-cbb2-4c6c-b799-8817bb2feb44"
+     "HandlingId": "182c91a9-6853-43a4-b154-959b71a8eafb"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13840,7 +13840,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "304e400e-c629-4004-8d06-21b80ba20702"
+     "HandlingId": "c834ec9b-c925-43d8-ad55-ad2f7b04cf3c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13880,7 +13880,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "b8abf7e0-355c-404b-8029-620da4bf40e7"
+     "HandlingId": "cfbbc372-53f3-4d07-9eec-e2feaa149841"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13920,7 +13920,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "9b4fc52e-2091-4777-ad65-47a6abb6d463"
+     "HandlingId": "fc3ec1af-6655-4081-b400-49253df0ada3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -13960,7 +13960,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "223ecb9a-92c7-4737-8e98-931018042c36"
+     "HandlingId": "85165428-e5ea-42fa-a0c8-4f3b04fe8fde"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14000,7 +14000,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "ed04a5b4-9c58-422d-8f60-56b73ca39b8c"
+     "HandlingId": "50df8a7f-d2c0-4824-9c02-52a0f910af75"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14040,7 +14040,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "e24335d1-2f4b-44b4-afb6-9be6f01c101e"
+     "HandlingId": "63d732dc-dfee-4bae-91e5-9ba39d6e7d14"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14080,7 +14080,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "1c60a432-47cd-41c6-b4e2-bdd13b97a203"
+     "HandlingId": "fb39e054-6cd2-4787-8b2f-7fa65bae3b31"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14120,7 +14120,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "daa01da8-023b-49c2-a9e6-96f86475cf6d"
+     "HandlingId": "2ce33f6c-acc7-4c1a-9d22-ffe4396aa0b8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14160,7 +14160,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "307ba13c-3ddd-4885-a7d3-0f6778acb0a3"
+     "HandlingId": "3c8c7250-d1d1-488c-8bd0-829843030d65"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14200,7 +14200,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "e5dfe800-1b50-4ca4-b4ef-6b1245fa3359"
+     "HandlingId": "0fdb10b7-e8bb-403e-b77b-e377593cce4d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14240,7 +14240,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "cd6c40c0-2359-4931-a264-8d0a24c3d951"
+     "HandlingId": "476dfce2-63ae-41b9-b308-5dfe6d4b177c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14280,7 +14280,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "e8920e3d-8170-4c2e-bc62-7fdf608fc0a6"
+     "HandlingId": "4ca1162f-bd76-4e73-8178-aafd724f716f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14320,7 +14320,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "1649bd1a-0ecf-4847-80bb-1f5aa0a5c3dc"
+     "HandlingId": "ab05378e-be1b-486d-b173-4180e0735e65"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14360,7 +14360,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "8dd74763-2e42-439c-bf86-ff065f663258"
+     "HandlingId": "2fafa188-37e3-4549-a7ed-b2a73834af31"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14400,7 +14400,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "edfb6616-a86b-488a-8d2b-c795d1df06a9"
+     "HandlingId": "3c69b32d-6ac9-442e-a77e-4f74d0d29813"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14440,7 +14440,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "faad5e06-9b8b-4d67-afe6-9e4da4d4a29a"
+     "HandlingId": "ca6c4a50-6b98-46e1-9ab6-a5f1b042a38c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14480,7 +14480,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "dd73c3ea-2001-4d93-9605-f5fc7ddb1727"
+     "HandlingId": "15498ee9-0a03-493a-9e3c-e477b5d94e50"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14531,7 +14531,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "8011cecc-7cb0-4b16-9a16-daac4c4970e8"
+     "HandlingId": "874a7e1a-111a-4e8c-bbb3-05c35f26ddb5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14571,7 +14571,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "da503bc9-0178-4dbd-9871-27311031b477"
+     "HandlingId": "6b811f95-9b26-43b6-8e90-35df74a54eec"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14611,7 +14611,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "7520268d-ac7f-4275-87b2-52ea6694aa0c"
+     "HandlingId": "b4011d17-84b6-4263-b5ab-7fd89be4d5c9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14651,7 +14651,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "824ac290-af61-4743-a48b-a1b6e8174f0e"
+     "HandlingId": "e76c22b5-59de-4a52-8988-27bd5cae1250"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14691,7 +14691,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "d2f05c84-f521-4723-b8db-e634c762f534"
+     "HandlingId": "81a8c7de-b78d-4463-825e-f650f0ee8121"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14731,7 +14731,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "c923183f-6e80-4ba3-a22a-6c85ae451903"
+     "HandlingId": "36e71355-6a57-4d12-be81-3c0918b7f788"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14771,7 +14771,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "45d6ef39-fcd0-4e70-b546-2fd6832e10b6"
+     "HandlingId": "b00fc5ca-8ab8-4f55-82be-420b9154b563"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14811,7 +14811,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "f85dfd00-5829-4648-9b84-e5f32335ee2e"
+     "HandlingId": "fc446f6c-93e5-4338-9fdd-6754d639fd9a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14851,7 +14851,7 @@
      "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
      "Navn": "kommune",
      "Orgnr": null,
-     "HandlingId": "fb97c9bc-51db-49f5-9e74-464226748d88"
+     "HandlingId": "ace1cf95-6131-4b81-860a-c6ecaf8203b3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14891,7 +14891,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "c5a60b71-301b-4e15-a406-0c338529f6df"
+     "HandlingId": "fa5a950d-d7d0-4d19-9642-076cc768640d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14931,7 +14931,7 @@
      "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
      "Navn": "Statsforvalteren i Vestfold og Telemark",
      "Orgnr": "974762501",
-     "HandlingId": "88682202-10ec-4827-8659-5681dccd726f"
+     "HandlingId": "c2321097-60c5-4526-b6f2-55b9bbbad922"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -14971,7 +14971,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "b67cbe27-a7fa-4a0f-afd4-a09c53936560"
+     "HandlingId": "98f9c2b4-9876-4bd1-b125-3aa4cc5b7d22"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15011,7 +15011,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "5938003d-a0b5-4f0b-adec-9ca387f522bf"
+     "HandlingId": "9d99a48d-7591-45b3-afee-3693807c07aa"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15051,7 +15051,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "2a37b229-949e-4d95-bb9d-fd99955330a9"
+     "HandlingId": "75e46d1b-005b-4f21-b637-7baf09c695e2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15091,7 +15091,7 @@
      "Id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
      "Navn": "Skatteetaten",
      "Orgnr": "974761076",
-     "HandlingId": "eb676afe-6367-4369-97da-00ab8f5f519a"
+     "HandlingId": "befb2d04-a19c-4bc3-8e2f-b604632445fc"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15131,7 +15131,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "9c0a2ef7-1b2c-44ea-89e3-d67f507a7f8f"
+     "HandlingId": "57121067-c75a-4192-9f81-5453e583beb6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15171,7 +15171,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "d23db916-1581-427f-b394-65b717c268f8"
+     "HandlingId": "6bb168cc-54c7-467c-83f8-8e0593a16cf4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15211,7 +15211,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "ba7b89c0-b14e-4214-bdc5-9819d2882fa4"
+     "HandlingId": "c69cc434-7d02-4bc9-a1f6-f0a395776e28"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15251,7 +15251,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "9f91823f-7973-447c-8136-5cacf48fead1"
+     "HandlingId": "111d378b-bb8d-41af-9128-e7792f30b32b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15291,7 +15291,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "2b562a5f-5bb3-4df7-83d0-e51bef7111ab"
+     "HandlingId": "2b8f5256-a3dc-45bd-aea0-a750af4b402d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15331,7 +15331,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "771ffa38-be34-444c-9a46-9c5d3cad80b9"
+     "HandlingId": "3cb9bbae-5997-48a9-bca3-e86f9ca71beb"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15371,7 +15371,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "99783262-00f3-445f-bdf8-960d27f5a0ed"
+     "HandlingId": "af27660a-923e-4b17-9038-5e184283eec5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15411,7 +15411,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "eabdafc0-4234-4d50-8606-2b4f907bff45"
+     "HandlingId": "c0a72fd2-6f4d-46de-a51d-6cfd50099838"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15451,7 +15451,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "4df5fea7-50b2-41c5-89c0-764673bd35b4"
+     "HandlingId": "4a1571d7-3068-4e38-8eaa-e631e0236292"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15491,7 +15491,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "67b5b90d-2b36-4e79-bf31-6329775dd923"
+     "HandlingId": "7bb19ebb-183c-4e5d-9339-32e35a95e77e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15531,7 +15531,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "ea981e4c-a184-43b3-971d-f2d981d7c260"
+     "HandlingId": "87184295-dbf5-42a4-bcee-e5fd7c85f48e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15571,7 +15571,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "c1bd6416-bf1c-4398-ab95-86eb56b8c796"
+     "HandlingId": "487ac674-f758-4663-8d62-014cd6e1892e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15611,7 +15611,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "1f1ce7a0-4fe9-4197-95f8-04fb94a83112"
+     "HandlingId": "bc578e45-a262-4414-b8e7-cc48a3038847"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15651,7 +15651,7 @@
      "Id": "2adcac30-9d78-467c-86a3-6a53628a9e13",
      "Navn": "Kulturdirektoratet",
      "Orgnr": "971527412",
-     "HandlingId": "a0f0e675-21b5-41d3-afe5-1453e5d3034d"
+     "HandlingId": "63289663-3430-452a-8171-ba11191edb82"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15691,7 +15691,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "cdaecb6e-ffc0-4c94-9edc-f80036a41c57"
+     "HandlingId": "7135066a-feaf-40ba-981f-57b178d9a761"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15731,7 +15731,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "b9f8038b-3f68-4c1d-8563-e289a17a1a56"
+     "HandlingId": "3e986f9d-101b-4232-8f98-ee4905d3685c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15771,7 +15771,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "9b37a63c-5e13-42e3-a232-8029b37b4a25"
+     "HandlingId": "1c54afe9-458e-47a1-94f7-d7de37efbff7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15811,7 +15811,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "7d9c394f-9355-4dfe-a49c-59d1ac1090e0"
+     "HandlingId": "d5fba1ba-7845-4743-b1fc-fcf712fdacf6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15851,7 +15851,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "a249e8ec-35f3-4d61-9cc6-a331b7019680"
+     "HandlingId": "2df22958-2a7d-49da-99ba-be85ae1494ac"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15891,7 +15891,7 @@
      "Id": "74916bac-82b3-4a8c-b116-decdb5d4a30d",
      "Navn": "Forsvaret",
      "Orgnr": "986105174",
-     "HandlingId": "88d84529-3500-4eb4-affa-65390acb84ae"
+     "HandlingId": "a88f8214-1237-4371-b40b-a44599b63b5e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15931,7 +15931,7 @@
      "Id": "423b6468-820e-4e9f-8633-fe68d303f366",
      "Navn": "NOKUT (Nasjonalt organ for kvalitet i utdanningen)",
      "Orgnr": "985042667",
-     "HandlingId": "55e34dc7-1b99-44a5-9286-74317a5165c2"
+     "HandlingId": "2d03f6fb-d464-4c14-9674-eb84110f8888"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -15971,7 +15971,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "bf01b11f-cf90-4294-8b04-208be4c70a71"
+     "HandlingId": "530a65c2-e401-4b57-bcd6-2efe0577c886"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16011,7 +16011,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "50f55fb0-f25c-45d9-859a-a1fef08a096d"
+     "HandlingId": "0ea9eda1-7b39-491f-83b5-9f4dd1016c47"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16051,7 +16051,7 @@
      "Id": "64108f17-0101-4ac3-a760-b9df897257b7",
      "Navn": "Direktoratet for medisinske produkter",
      "Orgnr": "974761122",
-     "HandlingId": "f7f3c793-4245-456d-8522-323ad62e828d"
+     "HandlingId": "b0189db1-aa6b-44ca-94e8-07379c798642"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16091,7 +16091,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "3c37eff1-ab5a-476b-9000-82de262e66b4"
+     "HandlingId": "04e993c3-0efd-4671-b33d-ee2eda4b2d4e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16131,7 +16131,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "d4799a97-8080-4fea-8c95-4fc0ca541cb9"
+     "HandlingId": "7eb87740-ea8c-4bd4-ab69-1182578d2725"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16171,7 +16171,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "08f3f37d-7253-4bce-a9ed-aa2378c3bac3"
+     "HandlingId": "0f625d3d-5193-4d15-bbee-ed7f9d12d43e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16211,7 +16211,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "f1de9b3d-e2ce-40f8-938b-0d906b876cd8"
+     "HandlingId": "3a6ee437-b8ae-44fc-a982-bef1f357b115"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16251,7 +16251,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "85147750-2147-4f8b-9ea7-3dd385b6b407"
+     "HandlingId": "c2502174-6570-4bd2-aa97-eddb753b9df7"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16291,7 +16291,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "8529d5cc-58f6-4f1e-a164-6f90b187d0d4"
+     "HandlingId": "3825aacb-4394-4e92-bb2c-4c5e144c43d0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16331,7 +16331,7 @@
      "Id": "076843c9-6d76-437e-a338-3d02e2bcc84b",
      "Navn": "Utlendingsdirektoratet",
      "Orgnr": "974760746",
-     "HandlingId": "7f9752f0-7da4-49be-9034-306481c5a7d0"
+     "HandlingId": "845f0367-e62c-405e-a1f9-f34d7b41e89a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16371,7 +16371,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "2de3fe27-4470-4bc4-aa0c-f45cabd510fb"
+     "HandlingId": "0d73b07e-1952-47da-baa8-2bbe0a889408"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16411,7 +16411,7 @@
      "Id": "4e9a8193-1b2e-4337-90f6-52eac6332524",
      "Navn": "Nasjonal kommunikasjonsmyndighet",
      "Orgnr": "974446871",
-     "HandlingId": "6f243c4b-3f14-4fea-8739-6ac9d7e0746a"
+     "HandlingId": "32d7e1e0-edd6-4b83-826e-57d106291e47"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16451,7 +16451,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "141fa51a-4c96-4a79-8d5b-63a2ce5e8c50"
+     "HandlingId": "258d1cad-594e-4d9a-9e23-0393bcb26c97"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16491,7 +16491,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "27681775-5da9-4c5e-a2a0-8bd621d0b36d"
+     "HandlingId": "cabd8598-8726-418f-abb4-b6416e818368"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16531,7 +16531,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "d7c6d0e7-31b4-46b7-a4c7-081b36cf251d"
+     "HandlingId": "e0a18893-5057-40be-972a-6e929af0ec65"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16571,7 +16571,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "16ea80dc-5b5a-48cf-8eea-b03a0f85a62d"
+     "HandlingId": "9c4d016f-3e43-4bd6-970b-35d459541b4c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16611,7 +16611,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "4ecc51d1-1688-488d-9380-d0f9ae33497e"
+     "HandlingId": "7d95c35b-dfc1-48e1-b19e-c30e63e3ceda"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16651,7 +16651,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "7e7c0523-8d33-4625-83c1-b3c34685ce31"
+     "HandlingId": "3b4dc08e-a7cc-412c-8863-33e4cb9d65ac"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16691,7 +16691,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "12563e58-5669-4c2c-87d9-8b8bcc0715b0"
+     "HandlingId": "69a9ccb4-2d20-4e15-92d4-4103b7568858"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16742,7 +16742,7 @@
      "Id": "c76e2f3a-a030-4002-8da8-07fef0e9f72c",
      "Navn": "Kartverket",
      "Orgnr": "971040238",
-     "HandlingId": "cd9b3ea1-3f07-48e1-a6f0-3acc104987f6"
+     "HandlingId": "8a21c8bf-0427-404b-a15a-05458e3a6ced"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16782,7 +16782,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "9c0a6852-1c8e-4cb0-966b-57c791d16bbc"
+     "HandlingId": "e718f88e-1f09-4570-8e8d-7809347c8e61"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16822,7 +16822,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "fae6ac3d-dd63-40cc-9be1-8da33e2853d8"
+     "HandlingId": "e88af336-ae74-4575-89d6-bcd4eda7370f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16862,7 +16862,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "ea09eb6f-cd91-4813-8a42-28b3dc680aee"
+     "HandlingId": "8e09377d-0070-49e7-a4bc-1b32323ab200"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16902,7 +16902,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "3fa37feb-4f3e-40b2-ab54-46e0d87072ab"
+     "HandlingId": "8894816a-7f0c-4fe8-840b-4c1b21b8ff18"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16942,7 +16942,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "f0f10c48-e16d-4c14-9517-7d721243a6f6"
+     "HandlingId": "dfd7be54-b847-4295-896d-2c3d0b9964cb"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -16982,7 +16982,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "22bd26a7-42e2-4141-8ec9-61f5c6f75da8"
+     "HandlingId": "79dd52ed-a862-4103-9498-7efa34650eee"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17022,7 +17022,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "6b304bc2-abac-4307-9143-6e56cb93e72b"
+     "HandlingId": "58ab148a-3538-4157-9e27-e0f5c504fe78"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17062,7 +17062,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "50268c28-ec52-43da-87a5-5ccf76f8e096"
+     "HandlingId": "976e604c-8d82-460c-bbab-a339913d8bda"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17102,7 +17102,7 @@
      "Id": "9cab8a09-b1b5-4103-9c73-201691d6922c",
      "Navn": "Folkehelseinstituttet",
      "Orgnr": "983744516",
-     "HandlingId": "688e0fc0-5b7c-4991-8b88-687a90c65d30"
+     "HandlingId": "99a51f0c-6117-494e-bd13-2fac8ac2c13c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17142,7 +17142,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "150804f6-610c-43d2-b983-791fa5312f6b"
+     "HandlingId": "d3dd0afb-6898-4a5e-8583-f8aec60aab01"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17182,7 +17182,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "1e85d7cf-d3c8-4c6e-9b78-22c4d0eb04c4"
+     "HandlingId": "ef586766-72b8-4084-ba5c-f7107fc970cf"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17222,7 +17222,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "9fe0375d-2479-4f85-a839-55e5f6cde18a"
+     "HandlingId": "986aa880-a123-4703-9e31-426b2237d7b3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17262,7 +17262,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "e198810a-2c36-4584-a1a4-e14d7511e85c"
+     "HandlingId": "ec379465-9d52-4121-be14-ce868bad98bd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17302,7 +17302,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "d85bdc3f-07c3-4fef-ad29-d7febcb22608"
+     "HandlingId": "a21af6f4-ac20-4de5-a056-a7b3a46d5f6f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17342,7 +17342,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "a18791e6-71b1-4cae-a351-0079f4fc2217"
+     "HandlingId": "73c53d58-93b2-4313-aeb6-0bfc5e11431b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17382,7 +17382,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "3f1d6b62-bfca-4018-8696-0de9d8c2e2d1"
+     "HandlingId": "c8c52ed7-c12c-4352-b1bb-3aa465c1ac96"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17422,7 +17422,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "122d046b-89d6-4a97-a5ed-a3165d7c232a"
+     "HandlingId": "0cccf3df-38cd-4e73-b40e-3920b268ad79"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17462,7 +17462,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "0ed2c811-04f2-41e3-84dd-218606cef6d3"
+     "HandlingId": "6dfe713b-83d0-4ab0-a82a-3b4ac10797d6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17502,7 +17502,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "df8e4604-5d30-4462-b221-7ae43f18a8cb"
+     "HandlingId": "c4573dc1-8ff2-42ed-b2e2-c6cfd1b13f08"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17542,7 +17542,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "a3d5cc10-9e13-4e61-9cee-e54a18606394"
+     "HandlingId": "ffa4be38-8917-47d2-9e55-66a41736fa6e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17582,7 +17582,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "15358e44-2621-40e6-837b-89ad1fb5b80f"
+     "HandlingId": "2a2d76c4-b6c8-413a-bbcf-62178175071e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17622,7 +17622,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "548bd6b8-f0f2-4c83-b594-bc059ad1822e"
+     "HandlingId": "00db9d49-e626-4772-967b-35ef2269ac7b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17662,7 +17662,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "91f57bdd-5bda-437b-a60a-d3a30d4a6612"
+     "HandlingId": "66a6d0b3-848e-4b6f-b72e-5a60f3bb72d2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17702,7 +17702,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "23c4856d-4a86-4ac8-b8e9-4dc45735cdf0"
+     "HandlingId": "ac365b70-9245-4302-8ab5-e31fbe7ce0e4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17742,7 +17742,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "5ecdc36d-a458-48d1-9aa4-d2b33917f493"
+     "HandlingId": "2772a4ed-1da1-412f-97d0-683ca4fc7bfa"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17782,7 +17782,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "806bdd19-ce84-4cc9-92ec-4fa33ddc8e87"
+     "HandlingId": "b6211512-3a4e-4bce-bac4-ae533d735a9e"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17822,7 +17822,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "e02b22af-556f-4be9-8be3-f411fad5fb79"
+     "HandlingId": "730e60bb-23a0-4b8c-bb33-024ed9e0febd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17862,7 +17862,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "b08f5ed0-1256-402e-8b9e-1157eb0c6875"
+     "HandlingId": "6730dbb5-3e40-40ec-8f73-e878c2a1ad56"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17902,7 +17902,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "be695501-8790-47a9-9041-495f5ce0027f"
+     "HandlingId": "3c201224-2255-4e0c-a908-b502643e569b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17942,7 +17942,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "f62529c9-7c2a-4672-8f5a-aa4bac7c27a0"
+     "HandlingId": "55ce383d-5746-4df1-aabd-0ff182f3540b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -17982,7 +17982,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "0ab554dd-eee0-4bd9-8837-4c0a308ef4a5"
+     "HandlingId": "4bd7aca3-0b75-42ec-846f-4c2394145322"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18022,7 +18022,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "58e8a14c-51aa-48e7-a016-35cfed1af82e"
+     "HandlingId": "c6fa8670-329a-48a5-aa9d-8420148a714b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18062,7 +18062,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "0497adac-f661-4e47-a6ab-802824b88067"
+     "HandlingId": "fe98db32-eadd-4318-852d-b66ce56dc4fd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18113,7 +18113,7 @@
      "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
      "Navn": "kommune",
      "Orgnr": null,
-     "HandlingId": "4283b739-5830-45a9-8e27-e049149b43fe"
+     "HandlingId": "7ea5b551-1687-4581-9619-66833b04a5c9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18153,7 +18153,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "f942df65-c4b6-4a31-8af9-45350816a287"
+     "HandlingId": "7d449d25-c03d-4356-97c6-aa34a4c84849"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18193,7 +18193,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "54b00f04-2dc6-4a94-860c-593509463951"
+     "HandlingId": "78a2a90e-46b0-43f6-b84e-cff4b5dcf6a9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18233,7 +18233,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "d5a31039-9f72-4457-9c8e-b42cf1bcf16c"
+     "HandlingId": "3aff4d8a-c0dd-43c8-ab2e-8779ee53ad86"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18273,7 +18273,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "a99a8314-2bc1-40c5-98da-8759c4b0be41"
+     "HandlingId": "a56d5e10-b602-4f9d-b807-b66f75a85e49"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18324,7 +18324,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "f6876430-6dca-4ddd-a9cf-1c3e0190967d"
+     "HandlingId": "18aceba9-2700-4616-b2fb-3c5c40cf9934"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18364,7 +18364,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "d38854a7-6a3e-47a3-af1b-63993921c2c8"
+     "HandlingId": "b464bc7c-7ff4-4fa3-8a47-48426adad534"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18404,7 +18404,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "3712bde2-59aa-4b80-a1e4-d6ffde96f279"
+     "HandlingId": "1b8b302a-bf76-4caa-ab84-f13c79720559"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18444,7 +18444,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "c807bad6-3f3e-40ef-b3ba-6a7d83e1b7a5"
+     "HandlingId": "a0b95a06-1ff7-4fc3-af2b-eb132b0f9d72"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18484,7 +18484,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "2717011e-2aed-41a5-9fcb-b0ad2563b7ed"
+     "HandlingId": "a628f83b-b5af-4b98-9f34-5f56236bf04c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18524,7 +18524,7 @@
      "Id": "376d1856-c9e7-44a6-b601-43a3d16e17a4",
      "Navn": "Digitale Helgeland",
      "Orgnr": "964983291",
-     "HandlingId": "5e58115f-951d-4a87-a264-9a62c092fda7"
+     "HandlingId": "1fec800b-44bc-4266-a7ff-641c7c226d09"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18564,7 +18564,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "8b070d15-9328-458b-9c8d-d7b7c3ef79ed"
+     "HandlingId": "6f944da2-8431-4c11-b11e-9267b3ddf5ee"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18604,7 +18604,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "f11e2c0b-996a-40ba-89a6-d128836ef7d6"
+     "HandlingId": "7b98a262-1eb1-4c6e-9361-f4587c6d45a1"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18644,7 +18644,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "378169e0-398c-4ed3-ab4b-4aa5c47f69b3"
+     "HandlingId": "957e101d-d911-42eb-82ca-9ceddd56123f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18684,7 +18684,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "a9bf0f6f-3a60-4319-b485-36e456a197b4"
+     "HandlingId": "59de1d94-a33e-45fb-8b4f-de075c66aaf3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18724,7 +18724,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "fa27a0c2-5fd1-4ade-9570-996e80e5074f"
+     "HandlingId": "63a00f8e-8e98-4202-9d9d-2bd571a745ba"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18764,7 +18764,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "679bdbee-9fc5-4d3e-9127-367fd77b43a6"
+     "HandlingId": "8e1e13d2-ed56-4fef-825d-770e79b643a5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18804,7 +18804,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "9aa4cebc-da9b-4bde-a212-97185fefcebc"
+     "HandlingId": "9c1a5a62-ef25-4fd6-a12b-577953f56e2d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18844,7 +18844,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "146427ac-f5fa-4100-aa0a-a8a10c3b4eff"
+     "HandlingId": "6676aa2a-5684-44e2-aed8-55a06d91ce41"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18884,7 +18884,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "36fd4ad6-6dbf-4ded-99c7-146fd3064fed"
+     "HandlingId": "9691ec25-526a-4b45-861b-144aef6532d1"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18924,7 +18924,7 @@
      "Id": "548dd129-7c5b-4cfd-9fb6-9b88b91dcbc1",
      "Navn": "Patentstyret",
      "Orgnr": "971526157",
-     "HandlingId": "ec4b3dfc-10a1-4447-9ca9-5394378ce2ab"
+     "HandlingId": "8fab7d6b-de77-4733-9f96-ad9a2941d226"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -18964,7 +18964,7 @@
      "Id": "45dc03d2-42ba-4c98-9bbf-b1404b1813bf",
      "Navn": "Energidepartementet",
      "Orgnr": "977161630",
-     "HandlingId": "80c92738-51cb-4f3f-9435-b63e37d2e85f"
+     "HandlingId": "65c44bbe-619d-4a25-8a68-8c5e5369a9f8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19004,7 +19004,7 @@
      "Id": "5d8b36bd-7ea3-4147-b89c-22e25c0326ef",
      "Navn": "Mattilsynet",
      "Orgnr": "985399077",
-     "HandlingId": "2258ec66-9222-461c-84e1-3fd52282be9a"
+     "HandlingId": "105894a2-d096-4868-84ef-031a1edb1a22"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19044,7 +19044,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "336e86b1-297b-4bf1-871b-6df6d0c9cb9a"
+     "HandlingId": "566ac7ed-58c9-448b-b8c4-0773e9150cd4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19084,7 +19084,7 @@
      "Id": "50be13b2-f85f-4bef-a35b-88dff01f0152",
      "Navn": "Norges vassdrags- og energidirektorat",
      "Orgnr": "970205039",
-     "HandlingId": "184e7074-dafb-420f-bf87-3b914143bd31"
+     "HandlingId": "afd6a775-d30f-4087-9e20-122262ee7432"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19124,7 +19124,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "0b438f83-203a-47b2-821e-a5ca4aba4156"
+     "HandlingId": "89c560ea-7714-4e32-82e1-66252fcc26cf"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19164,7 +19164,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "0c469c4e-66ec-440e-b18a-82953dba5644"
+     "HandlingId": "b65a6ffe-8b21-411e-ba57-eb19dd189d08"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19215,7 +19215,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "979da510-f537-4336-b5d7-e833806892c1"
+     "HandlingId": "5ffd7ef0-6553-4afb-b6f5-2c5ac2770065"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19255,7 +19255,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "906d6468-500a-4c2c-872e-c0a2555390fc"
+     "HandlingId": "632d4eae-1cc5-499e-86f3-e4b2fe297846"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19295,7 +19295,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "03b640b1-b1f8-4500-b0c1-75dc7fe1fabb"
+     "HandlingId": "d54ebbdc-f499-4c22-aa75-feb3d7cc2524"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19335,7 +19335,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "db2fbc14-dcbc-4871-af9d-f92c513ca8f8"
+     "HandlingId": "30225d03-7475-4dcc-bcd8-c9ea1d5e861d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19375,7 +19375,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "86b8e41b-4aa9-46e1-b626-c83269b08ce5"
+     "HandlingId": "f55b6d77-2585-4948-877c-b91785a51112"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19415,7 +19415,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "c568d0c9-6443-4dcc-9f29-596de3b90121"
+     "HandlingId": "416cc879-419f-4bd6-8470-9500e4a96c78"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19455,7 +19455,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "471921f7-129a-4f92-a286-bece8693ca79"
+     "HandlingId": "3bf581a6-1ffd-45a0-bc39-a78c938811d0"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19495,7 +19495,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "09d4d36d-726d-42d2-8f7e-2ba171131049"
+     "HandlingId": "44b11cf4-c59a-475a-a6ed-3ce78b95aaed"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19535,7 +19535,7 @@
      "Id": "2c5bf270-883a-4d8a-80de-04e934ad59f8",
      "Navn": "Lotteri- og stiftelsestilsynet",
      "Orgnr": "982391490",
-     "HandlingId": "fbfab642-6520-4b5c-aab3-09eb0fc45654"
+     "HandlingId": "792199a1-c8cf-4885-b35a-afcbaa45df1f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19575,7 +19575,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "408c402f-8764-4bbd-8afb-a94df4865061"
+     "HandlingId": "1e076b9a-9f6c-45ea-b00d-db0e9594d053"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19615,7 +19615,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "43d25142-e3f1-4d7e-a925-75a73bfa083b"
+     "HandlingId": "208343e8-d6ce-4a7f-807c-c7c338b5d200"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19655,7 +19655,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "caad5572-aaad-4087-b84f-344f495cb8de"
+     "HandlingId": "7fb3a28a-cc2f-46e2-aa0e-6ecf1efcc553"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19695,7 +19695,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "bf924844-c303-4a72-9de5-76ec8c79b0af"
+     "HandlingId": "2a8ac941-3f80-4a30-ac8f-a1c570a1da05"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19735,7 +19735,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "cdf2dd78-106b-488d-9502-3b218c8d2731"
+     "HandlingId": "9901520f-fcaa-46c5-a8d1-78b70a21fbed"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19775,7 +19775,7 @@
      "Id": "3bd9e303-7917-42de-8f3b-bd4f011066f2",
      "Navn": "Kystverket",
      "Orgnr": "874783242",
-     "HandlingId": "43d19fd7-735b-4f20-a7fd-020709627db2"
+     "HandlingId": "ce70e558-32fc-47a2-adf2-cd6d6ff01f06"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19815,7 +19815,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "2a2d1d24-eb84-4367-8628-ca1649cf00c2"
+     "HandlingId": "c7457ce1-50f6-4607-91c9-dcbe6536189b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19855,7 +19855,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "3aaa4db0-a78f-4b23-999f-e766f7300f48"
+     "HandlingId": "12ce913f-eb18-4e1d-84ae-16187ddb705c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19895,7 +19895,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "02a747dc-c1e5-4000-8fc2-9c1b8ebcca38"
+     "HandlingId": "59cc718e-e35b-4929-be02-e4422710b4ce"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19935,7 +19935,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "85e3b489-4cbf-49ff-aafd-d198f5d2f9de"
+     "HandlingId": "8617c8ec-5d5a-4f07-a3fa-21693112d226"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -19975,7 +19975,7 @@
      "Id": "932bdde4-49f8-4e1d-b1d6-a7b352e6f616",
      "Navn": "Statens vegvesen",
      "Orgnr": "971032081",
-     "HandlingId": "a1e055d4-1d33-46ed-93e9-aab530598237"
+     "HandlingId": "6c8dbc94-234d-422a-90e6-87964bc5f997"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20015,7 +20015,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "1adf0154-18f5-4560-990f-b8f688e5f2b8"
+     "HandlingId": "078d5d99-c0bf-4f5f-8ad6-4d94a55e2f2b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20055,7 +20055,7 @@
      "Id": "8fd4642e-b1bd-4f67-877f-92a037477b80",
      "Navn": "Tingretter",
      "Orgnr": null,
-     "HandlingId": "90177c14-f514-4f0d-9b6d-da16c427cd62"
+     "HandlingId": "a4997f71-d716-4783-9171-f0d6b367a598"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20095,7 +20095,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "f2ad3f98-b740-44a0-8337-102f6f5b33cf"
+     "HandlingId": "76015ec7-df11-4a3d-ab59-901f6c2affb5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20135,7 +20135,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "47332d7b-364d-46ca-b598-be6145446de0"
+     "HandlingId": "2901e5bb-eb91-4e15-b079-28befdb9ec96"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20175,7 +20175,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "d4ad616c-843d-421f-a063-74ff30d1d998"
+     "HandlingId": "de817186-a580-4736-b78b-d31343ed0225"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20215,7 +20215,7 @@
      "Id": "985627ce-7590-4854-94e8-be7857b33737",
      "Navn": "Direktoratet for samfunnssikkerhet og beredskap",
      "Orgnr": "974760983",
-     "HandlingId": "80505c79-95a0-477f-aef5-feb1a2f4891b"
+     "HandlingId": "b4fdc29f-9f8a-4773-9840-789415b8939a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20255,7 +20255,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "3d03eb38-08bb-42b3-89f7-3fcaa7fbaedc"
+     "HandlingId": "effdaf62-5105-45dd-9f78-8e88278872c4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20295,7 +20295,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "495c4967-97ac-4bc1-98c9-9c5a522f0be7"
+     "HandlingId": "c3ea11de-4d92-4f58-b39a-5065a31f2bcb"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20335,7 +20335,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "12949a4c-544e-455e-8677-aae4bd518a8b"
+     "HandlingId": "bc381fdb-00f3-4e89-a959-e5fab38b53ee"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20375,7 +20375,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "20312509-e3d0-4f56-974e-4c6706192cec"
+     "HandlingId": "a06b478d-6d34-45d3-a26e-6c193a6f7c26"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20415,7 +20415,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "0648cee9-2496-453e-b045-1d8d919b057a"
+     "HandlingId": "150810c8-2bb3-4a9b-b146-013ab170b965"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20455,7 +20455,7 @@
      "Id": "414ab527-3703-4b6c-acdf-75a443aa58a3",
      "Navn": "Norges Bank",
      "Orgnr": "937884117",
-     "HandlingId": "5c708450-0f39-4905-bcc5-00b4c3897b62"
+     "HandlingId": "b1addc2a-18bb-4190-b4cd-317bc1347ccc"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20495,7 +20495,7 @@
      "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
      "Navn": "kommune",
      "Orgnr": null,
-     "HandlingId": "e354dc79-8d55-4d88-8f9c-89aa848579f0"
+     "HandlingId": "ce081410-7d67-4f92-bd2e-23b02e790d65"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20535,7 +20535,7 @@
      "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
      "Navn": "kommune",
      "Orgnr": null,
-     "HandlingId": "863dfabc-4185-41e8-9ff0-a5ef0231ad15"
+     "HandlingId": "3b143e9b-9037-41e9-8c8b-a30c00c60266"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20575,7 +20575,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "15658611-bea9-4a6c-8dc6-cd05c4483e5e"
+     "HandlingId": "048d90e6-103f-4308-8479-b8fcf4a848dd"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20615,7 +20615,7 @@
      "Id": "b4ab5dc6-aabe-4ae5-8387-8769e2e9cb6d",
      "Navn": "Tolletaten",
      "Orgnr": "880455702",
-     "HandlingId": "4e32cc80-0691-4898-ac7b-a198e27a2017"
+     "HandlingId": "44bf9c5b-9096-4b08-b933-4a900afeb23b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20655,7 +20655,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "7ffc9194-c8a3-486e-8cd2-6a40fead7af1"
+     "HandlingId": "00d0ba66-afad-4704-baf6-5df0242b331d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20706,7 +20706,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "3b69bb71-8145-4e5d-bd07-f7c28d57d2dd"
+     "HandlingId": "4f29df0d-1c82-462c-8dd2-2e15dc22da8d"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20746,7 +20746,7 @@
      "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
      "Navn": "kommune",
      "Orgnr": null,
-     "HandlingId": "5adfe233-a546-4e0a-a6bc-5f1ec652c61d"
+     "HandlingId": "ece4f340-6edc-43b9-bd50-48d858d46884"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20786,7 +20786,7 @@
      "Id": "eb25cd79-007e-404d-9cd5-c85800b65272",
      "Navn": "kommune",
      "Orgnr": null,
-     "HandlingId": "e390702b-4b09-471b-9bcc-89cd3376f505"
+     "HandlingId": "4c5b4bd4-e77b-40ec-8745-14614c5a64be"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20837,7 +20837,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "734f0381-b224-4242-b26b-2ee0db758489"
+     "HandlingId": "b487fb6d-0835-47e1-b0be-cba1c09906c8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20888,7 +20888,7 @@
      "Id": "4d0f554c-4dcd-4b42-9fb1-81e6821d3f5d",
      "Navn": "Direktoratet for byggkvalitet",
      "Orgnr": "974760223",
-     "HandlingId": "716a8169-c8ce-458d-b99a-042c25fa3280"
+     "HandlingId": "efa937d8-d9b5-46c2-8f8b-d7aeb1a19828"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20928,7 +20928,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "8dbbd97e-547f-4095-bfae-8c2ee87e8b80"
+     "HandlingId": "756a0015-e169-4f48-908a-1a5432f7bae4"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -20968,7 +20968,7 @@
      "Id": "ec8ca393-c5cb-49d0-8936-279d00328f53",
      "Navn": "Luftfartstilsynet",
      "Orgnr": "981105516",
-     "HandlingId": "c6e17571-bedc-4dfd-bf9f-a059f1e975a1"
+     "HandlingId": "1d41501d-475e-4611-a33e-6cbfe3b510d9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21008,7 +21008,7 @@
      "Id": "c76e2f3a-a030-4002-8da8-07fef0e9f72c",
      "Navn": "Kartverket",
      "Orgnr": "971040238",
-     "HandlingId": "2536057a-3a80-4904-8db8-d7f893995073"
+     "HandlingId": "3b8ca659-634a-4a5b-8818-dfc5a4588291"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21048,7 +21048,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "837d3d60-0ef5-44ad-8911-9e178227f1de"
+     "HandlingId": "89d1ba31-fea7-426c-a522-5cfdac341370"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21088,7 +21088,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "bb8a4181-536f-46c6-8b69-3ccd582aa345"
+     "HandlingId": "6dd50869-30af-4b48-920f-67d4cd128464"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21128,7 +21128,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "cf43f555-d097-4ac2-bf02-3fa116d024d1"
+     "HandlingId": "0b188951-4252-4aaf-b831-41c33e16dcd3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21168,7 +21168,7 @@
      "Id": "58f9d1cf-9aef-4ca2-8477-aa88079186e7",
      "Navn": "Nordre Follo kommune",
      "Orgnr": "922092648",
-     "HandlingId": "48aa8fbf-15f2-4279-91c5-8a63d8e3dba9"
+     "HandlingId": "8188c036-ff5e-46d9-9353-1c6c353f5dbc"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21208,7 +21208,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "3ae7f3a8-4bd7-476a-9c43-ac88af6c0f2c"
+     "HandlingId": "c4fe0d0e-6c38-4573-8cbf-2b4ec9577230"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21248,7 +21248,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "bfa1c3f3-2fd2-40f7-a482-6684df5ef215"
+     "HandlingId": "24de8d54-4410-4ec9-9cbf-e929b250ecc1"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21288,7 +21288,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "ef877405-3902-4e9a-931a-ed0d82c32ecc"
+     "HandlingId": "b23ed36f-29ae-4f4f-9c62-5845cb7d2c64"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21328,7 +21328,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "1793294a-d09b-40fd-87dc-6964b5945a45"
+     "HandlingId": "92ba2941-3c0a-4997-a23b-9130ed572ecf"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21368,7 +21368,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "ffff2de8-088e-4eb1-b029-78eea06738ee"
+     "HandlingId": "33feb777-39bd-4bb3-ab5e-68523af70ce5"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21408,7 +21408,7 @@
      "Id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
      "Navn": "Utdanningsdirektoratet",
      "Orgnr": "970018131",
-     "HandlingId": "f9cf6e48-9e09-4079-96d1-f8ec8d259f5d"
+     "HandlingId": "2c97bc42-c5ad-4d8d-9527-dcbea5f9b782"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21448,7 +21448,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "3d5bc44c-586f-4725-bbeb-158f2246b176"
+     "HandlingId": "0861169c-915c-470d-a3ec-d09a8702d0be"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21488,7 +21488,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "a3c8a51a-a8a3-4b3e-ac1e-db372766ccc0"
+     "HandlingId": "61f537dc-3044-4c02-8c00-6cbf00178ad9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21528,7 +21528,7 @@
      "Id": "bbabbed0-d4d4-4f02-a9b7-69ad0aab4c2c",
      "Navn": "Helsedirektoratet",
      "Orgnr": "983544622",
-     "HandlingId": "b1c1e34e-fff4-45d9-9f61-51b7870a7787"
+     "HandlingId": "95f12c40-fd92-4d0b-b92e-205578426b56"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21568,7 +21568,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "c3bbd326-3327-4357-a89c-3af36e12af45"
+     "HandlingId": "4fac19a6-dc98-4357-94b5-b5fbe5869fe8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21608,7 +21608,7 @@
      "Id": "e0c8afb6-1164-48a9-8c48-62b5caccc190",
      "Navn": "Statens arbeidsmiljøinstitutt",
      "Orgnr": "874761222",
-     "HandlingId": "23534d6c-e3f6-40b0-b5c9-26bff68375ef"
+     "HandlingId": "df22a035-f1c0-4298-94af-face0b8b5552"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21648,7 +21648,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "2f126832-fbf6-4342-83b7-ae847c277eda"
+     "HandlingId": "38bfcfe4-5514-45d8-8844-7a30f9a35c33"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21688,7 +21688,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "b99b67e0-896b-40ca-b4d9-a8993fac22e8"
+     "HandlingId": "ccdf30a7-ef95-4353-864b-ada4b07fe768"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21728,7 +21728,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "305558bf-8611-42a7-9c70-1b3bb86464b3"
+     "HandlingId": "69b682fc-7d8f-4c01-91de-9d7a99225501"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21768,7 +21768,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "6a55fc0c-8a3c-47c1-8b33-6970dc72672b"
+     "HandlingId": "6d6f0edd-887a-4982-8cc2-79c02ef6bcbe"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21808,7 +21808,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "44bc735a-f72b-4ac4-8b88-ca87a8e26a48"
+     "HandlingId": "2324a6c8-43b1-418f-b037-9a7aff131bc2"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21848,7 +21848,7 @@
      "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
      "Navn": "Statsforvalteren i Vestfold og Telemark",
      "Orgnr": "974762501",
-     "HandlingId": "75f4814e-bc54-464d-8095-756c6c74ef47"
+     "HandlingId": "b324ee4c-d18f-4d29-9387-1185e0b91bf3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21888,7 +21888,7 @@
      "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
      "Navn": "Statsforvalteren i Vestfold og Telemark",
      "Orgnr": "974762501",
-     "HandlingId": "c656a636-d835-4c8f-bcaa-ba206cf7a71f"
+     "HandlingId": "c4bb095e-6977-4e06-8830-0949d3fccd2c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21928,7 +21928,7 @@
      "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
      "Navn": "Statsforvalteren i Vestfold og Telemark",
      "Orgnr": "974762501",
-     "HandlingId": "a9e94719-6165-4d24-97e7-80d9b628d670"
+     "HandlingId": "566740b5-8d93-4a33-b6fc-aebca02335a3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -21968,7 +21968,7 @@
      "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
      "Navn": "Statsforvalteren i Vestfold og Telemark",
      "Orgnr": "974762501",
-     "HandlingId": "b8a6789a-9ed0-4d09-9d80-444e58be60de"
+     "HandlingId": "73af5435-671c-4c96-87ca-cd10746717cb"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22008,7 +22008,7 @@
      "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
      "Navn": "Statsforvalteren i Vestfold og Telemark",
      "Orgnr": "974762501",
-     "HandlingId": "9e221d6b-4fb4-4813-a1eb-e01e6c7441c3"
+     "HandlingId": "e3866a1d-8c63-4fb5-ac3a-ec93e3f481f9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22048,7 +22048,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "d08dcc80-4e5b-4d06-aba7-1496a57f2711"
+     "HandlingId": "edf292f3-8595-4737-abc4-8715a8bf50d3"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22088,7 +22088,7 @@
      "Id": "9cab8a09-b1b5-4103-9c73-201691d6922c",
      "Navn": "Folkehelseinstituttet",
      "Orgnr": "983744516",
-     "HandlingId": "88ef7d38-d699-4743-984f-bface2330145"
+     "HandlingId": "2c450ea5-ae97-4ec4-be8b-06b47e40e926"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22128,7 +22128,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "5994f641-e0de-4c02-a9d2-b7177ce5d034"
+     "HandlingId": "6380e33e-387d-40c9-8464-40f0734579f9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22168,7 +22168,7 @@
      "Id": "a7b80f64-047b-4e3c-845b-4a69884940ad",
      "Navn": "Nasjonal sikkerhetsmyndighet",
      "Orgnr": "985165262",
-     "HandlingId": "6cc7907d-c964-46e9-b690-7078a478e49c"
+     "HandlingId": "9b709eaa-16a6-446f-b480-11f81cc03b4b"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22208,7 +22208,7 @@
      "Id": "014fb416-a6f5-45dd-bbc5-08857056f27d",
      "Navn": "Statens Sivilrettsforvaltning",
      "Orgnr": "986186999",
-     "HandlingId": "e43f698c-b8c1-48d9-b80d-bdcc9967861b"
+     "HandlingId": "f4b2e40f-0638-43b0-a3e2-d7ba27b45854"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22248,7 +22248,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "81abce01-95d1-4cb7-abcb-96722346f5f7"
+     "HandlingId": "058a07e0-2dab-4f3f-89cb-6f7e0230b5da"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22288,7 +22288,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "9f978c44-e241-4924-a6ac-573f740b809c"
+     "HandlingId": "8abba4dd-07cf-468b-8924-e5331d9f7be6"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22328,7 +22328,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "66ceb838-0d6a-4138-a793-d7bd8fc76c7b"
+     "HandlingId": "993b1753-48d9-4f79-8785-272a456758ee"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22368,7 +22368,7 @@
      "Id": "a182eea8-b18e-4cd7-97ee-9cb4384e9240",
      "Navn": "Finanstilsynet",
      "Orgnr": "840747972",
-     "HandlingId": "da82f8d2-91b5-4d2a-b8d4-e569b85fd7f6"
+     "HandlingId": "8bf85348-394c-40d7-a1ba-2a31f65ee304"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22408,7 +22408,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "e1052ac2-3c06-4e0e-9ce9-1c4ec21ee085"
+     "HandlingId": "490123ff-1987-4a0a-a2d2-60a6aa69b088"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22448,7 +22448,7 @@
      "Id": "5e69bca7-fd4a-4c6c-9d2e-3dcaf9cca1bb",
      "Navn": "Skatteetaten",
      "Orgnr": "974761076",
-     "HandlingId": "4344838f-321a-4c8a-a931-021ef96e9a32"
+     "HandlingId": "193510b6-7109-4856-a121-12b9fb6c1d78"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22488,7 +22488,7 @@
      "Id": "eba444db-eff1-4953-890d-6e3ac0c58516",
      "Navn": "Digitaliseringsdirektoratet",
      "Orgnr": "991825827",
-     "HandlingId": "c1fcc380-8c01-4878-9593-949dda05fd63"
+     "HandlingId": "d2aa37ac-2907-4769-8373-2fc2597dee95"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22528,7 +22528,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "9130390c-c499-42e9-b158-31a7498f4b9f"
+     "HandlingId": "fd8bc182-9d93-45c2-8527-aab6bc91a99a"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22568,7 +22568,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "4eb3239d-51d9-4375-ad84-e085f5af06ab"
+     "HandlingId": "18bc2ebb-ec82-4ebc-a823-a90abb6fd586"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22608,7 +22608,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "03ff3b5d-8046-4734-9a13-d549b156e82f"
+     "HandlingId": "067fa3a3-8e31-4422-95c4-f409cd2bfc3f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22648,7 +22648,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "44003eee-e396-4a50-9718-12d187fec335"
+     "HandlingId": "1a7f3cbd-39d1-4658-9606-58a995aba894"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22688,7 +22688,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "3531a19b-b9ea-4c39-9bb2-92ae06609167"
+     "HandlingId": "03b73087-cbc3-429d-a167-7508cd92d450"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22728,7 +22728,7 @@
      "Id": "8e81cad6-c897-4a04-ae12-8282cdfa91d4",
      "Navn": "Arbeidstilsynet",
      "Orgnr": "974761211",
-     "HandlingId": "6becb95c-16b1-461e-b3e2-d0d7337f7544"
+     "HandlingId": "f18c444a-c9e8-465c-9c49-5b3083a29be8"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22768,7 +22768,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "506f2ccd-f533-4017-8e1a-95521ac4ccca"
+     "HandlingId": "1369dcbe-d0f4-4395-ac29-95fc5a9ef996"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22808,7 +22808,7 @@
      "Id": "58bb1b9d-8732-424e-b014-c0d630b1de7d",
      "Navn": "Direktoratet for mineralforvaltning",
      "Orgnr": "974760282",
-     "HandlingId": "f4cd2905-1424-43d4-b5d7-683a14e1e93d"
+     "HandlingId": "13eb66fe-fe10-48db-ac4a-4bfcee25dbcb"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22848,7 +22848,7 @@
      "Id": "2adcac30-9d78-467c-86a3-6a53628a9e13",
      "Navn": "Kulturdirektoratet",
      "Orgnr": "971527412",
-     "HandlingId": "9d92658c-e7dd-4ff7-bacb-c5e54a811d96"
+     "HandlingId": "91e8be34-4c88-4e3d-a51c-4ca7c254996c"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22888,7 +22888,7 @@
      "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
      "Navn": "statsforvalter",
      "Orgnr": null,
-     "HandlingId": "262cb41a-96b2-4069-93e9-978048a9296f"
+     "HandlingId": "f61c0974-103c-46b1-87c7-fe39603541d9"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22928,7 +22928,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "4e4cd300-821e-4a47-9755-9fda6fe49118"
+     "HandlingId": "b93941a6-b4ec-4dfd-9ef1-9e1c8077a72f"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -22968,7 +22968,7 @@
      "Id": "e8d3c02c-ac3b-4806-bda4-8d8f0939b8eb",
      "Navn": "Brønnøysundregistrene",
      "Orgnr": "974760673",
-     "HandlingId": "b6e7d5a4-346b-4a8d-9cf3-36ecf05b46f8"
+     "HandlingId": "ad05ef3e-6713-4a94-90ae-0ee8c4429e42"
     }
    ],
    "AktorSikkerhet": "sikker",
@@ -23019,7 +23019,7 @@
      "Id": "035c42e6-5500-4ab0-9337-02cda1b0299a",
      "Navn": "Statistisk sentralbyrå",
      "Orgnr": "971526920",
-     "HandlingId": "819ad189-5481-48c3-b0ff-395872cbaa4e"
+     "HandlingId": "006057d9-a72a-4f38-b39d-a099b4345a43"
     }
    ],
    "AktorSikkerhet": "sikker",

@@ -879,6 +879,28 @@
     }
    ],
    "avgjort": "Hjemmelen fra kilden publiseres ikke som sikker. Hjemmelen for Altinn-skjemaene er usikker til KI-stegene kan kjøres, unntatt skjemaene juristen har gitt en regel."
+  },
+  {
+   "id": "k4-08-ulik-match-mot-oppgaveregisteret",
+   "type": "data",
+   "tittel": "Ni Altinn-poster er koblet til et annet skjema i Oppgaveregisteret enn i kilde 3",
+   "beskrivelse": "Kilde 3 (#586, duplikater.json) lister 415 skjema i Oppgaveregisteret som Altinn-kildene ikke skal publisere på nytt. Ingen av Altinn-postene blir publisert på nytt, og 580 av 590 par er referanser på samme handling. For ni poster valgte importplanen en annen handling i Oppgaveregisteret, den med best treff på tittel og lenke. Én post (app_ttd_rf-0002) er en testapp og er utelatt.",
+   "eksempler": [
+    "/skjemaoversikt/tolletaten/utforselsdeklarasjon-enhetsdokumentet/: TH (utførsel) i kilde 4, TJ (innførsel) i kilde 3",
+    "/skjemaoversikt/skatteetaten/aksjonarregisteroppgaven/: XO (hovedskjemaet) i kilde 4, XP (underskjema) i kilde 3",
+    "app_ssb_ra0689-01 (hytteformidling): P4 i kilde 4, 1U61 i kilde 3"
+   ],
+   "argumenter": [
+    {
+     "side": "kilde 4",
+     "tekst": "Hver Altinn-post får referanse på den beste partneren per kilde. Der tittelen sier utførsel, er utførselsdeklarasjonen riktigere enn innførselen."
+    },
+    {
+     "side": "kilde 3",
+     "tekst": "Duplikatlista bygger på alle par med høy eller middels sikkerhet, så én Altinn-post kan stå ved flere skjema i Oppgaveregisteret."
+    }
+   ],
+   "avgjort": "Ingen dobbel publisering. De ni parene må avstemmes når kildene samkjøres. KUZ, 10Y og 10Z, som kilde 3 fjerner, har også referanse til handlingen hos statsforvalterne."
   }
  ]
 }
