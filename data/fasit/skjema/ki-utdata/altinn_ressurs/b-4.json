@@ -1,0 +1,378 @@
+{
+  "svar": {
+    "402f8688ed38f224": {
+      "id": "402f8688ed38f224",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10/ledd-1 pålegger enhver å gi Statistisk sentralbyrå opplysninger som er nødvendige for offisiell statistikk."
+    },
+    "413419218c37d372": {
+      "id": "413419218c37d372",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Skjemaet «Annen informasjon» er en test uten tilknytning til noen bestemmelse i konkursloven, og Brønnøysundregistrene er ikke gitt kompetanse i utdraget."
+    },
+    "419fdc7ef6372bfa": {
+      "id": "419fdc7ef6372bfa",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§9c"
+      ],
+      "begrunnelse": "Skjemaet gjelder løyve til å drive drosjesentral, som er hjemlet i §9c og ikke i den foreslåtte §9 om drosjeløyve."
+    },
+    "429b210eedf1b0e5": {
+      "id": "429b210eedf1b0e5",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-4"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 første ledd pålegger opplysningsplikt overfor Statistisk sentralbyrå, og fjerde ledd gir byrået kompetanse til å fastsette måten opplysningene skal gis på."
+    },
+    "43a47b64b508d494": {
+      "id": "43a47b64b508d494",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§25"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§27",
+        "§29"
+      ],
+      "begrunnelse": "§25 viser til statsforvalterens bevilling, men retten til kopi av bevillingen følger trolig av saksbehandlingsreglene i §29 og myndighetsregelen i §27."
+    },
+    "4403a90d2ca556c1": {
+      "id": "4403a90d2ca556c1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§38",
+        "§39",
+        "§36"
+      ],
+      "begrunnelse": "§10 gjelder godkjenning av yrkeskvalifikasjoner og er ikke grunnlag for klage på parkeringsgebyr eller borttauing; klageordningen i forskriften er dessuten lagt til virksomheten og parkeringsklagenemnda, ikke kommunen."
+    },
+    "44e05dc30f48d848": {
+      "id": "44e05dc30f48d848",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§29 og §36 gjelder gebyrer og dataregistre, ikke kompetansebevis for personer som håndterer levende dyr ved slakting."
+    },
+    "45a4f17f75b4e350": {
+      "id": "45a4f17f75b4e350",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6-3/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§7-1"
+      ],
+      "begrunnelse": "§6-3/ledd-1 gjelder kontrollkommisjonens uavhengighet, men ikke innhenting av dokumentasjon til rettssak og legger ikke kompetansen til Helsedirektoratet."
+    },
+    "45e1ff9ceff1437c": {
+      "id": "45e1ff9ceff1437c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23-8",
+        "§23-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Kapittel 23 gjelder ansvarsrett for foretak, men erklæringen om ansvarsrett er regulert i forskrift gitt av departementet, ikke direkte i lovteksten."
+    },
+    "466f38a14b6bca10": {
+      "id": "466f38a14b6bca10",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§53/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 53 gir Helsedirektoratet kompetanse til autorisasjon og spesialistgodkjenning, mens vurdering av etterutdanningsprogram for allmennmedisin ikke er direkte regulert i utdraget."
+    },
+    "46b06fb5d25d5154": {
+      "id": "46b06fb5d25d5154",
+      "hjemmel": "ja",
+      "valgt": [
+        "§21-10/ledd-3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 21-10 tredje ledd gir kommunen kompetanse til å utstede midlertidig brukstillatelse når mindre vesentlig arbeid gjenstår."
+    },
+    "4717f17060a696a0": {
+      "id": "4717f17060a696a0",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8",
+        "§68"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§12",
+        "§82"
+      ],
+      "begrunnelse": "§8 og §68 gjelder søknad og gebyr til Patentstyret og er beslektet, men ingen bestemmelse i utdraget gir grunnlag for bestilling av WIPO DAS-kode, prioritetsdokument eller bekreftelse fra Patentstyret."
+    },
+    "478d95244c6d7213": {
+      "id": "478d95244c6d7213",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-2",
+        "§14-6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Tillatelse til bruk og endring av nummer fra nummerplanen gis av departementet etter § 12-2, og søknaden avgjøres etter § 14-6."
+    },
+    "494d8206bfad0f8f": {
+      "id": "494d8206bfad0f8f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13-5"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§13-5 om forsvarlig virksomhet er relevant, men gir ikke selv grunnlag for et tematilsyn om bærekraft."
+    },
+    "49f030d2d0e84a71": {
+      "id": "49f030d2d0e84a71",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Kvartalsvis rapportering til Finanstilsynet faller inn under foretakenes opplysnings- og rapporteringsplikt etter § 3-1 første ledd, og kompetansen ligger til Finanstilsynet, som utøves av utgiveren."
+    },
+    "4a37629d29e8a96b": {
+      "id": "4a37629d29e8a96b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§20-2 fastslår søknadsplikt til kommunen med krav om tillatelse for tiltak etter §20-1, som rammetillatelse gjelder."
+    },
+    "4a72a7427b24bd05": {
+      "id": "4a72a7427b24bd05",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§1-2/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§1-2/ledd-1 er en virkeområdebestemmelse som viser til kommunens helse- og omsorgstjenester, men gir ikke grunnlaget for søknaden."
+    },
+    "4c289175561cd6fb": {
+      "id": "4c289175561cd6fb",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Statistikkloven § 10 første ledd gir SSB rett til å pålegge opplysningsplikt for offisiell statistikk, og annet ledd gir SSB kompetanse til å gi forskrift om opplysningsplikten."
+    },
+    "4c6fee5159739fe1": {
+      "id": "4c6fee5159739fe1",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger etter pålegg, og skjemaet er SSBs rapportering av produsentpriser."
+    },
+    "4c7fdc5a8ac7170d": {
+      "id": "4c7fdc5a8ac7170d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§44",
+        "§56"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 44 gir grunnlag for melding om overdragelse og lisens av patent og § 56 for innføring av overdragelser og lisenser i varemerkeregistret, og Patentstyret er mottaker og registerfører."
+    },
+    "4c96303ab12585c7": {
+      "id": "4c96303ab12585c7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-10/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§12-10 første ledd gir grunnlaget for høring og offentlig ettersyn av reguleringsplanforslag, men ansvaret ligger hos kommunen/planmyndigheten, ikke Direktoratet for byggkvalitet."
+    },
+    "4d187b476eed279c": {
+      "id": "4d187b476eed279c",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13a-1/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 13 a-1 første ledd gir departementet, luftfartsmyndigheten eller andre som utfører oppgaver på deres vegne kompetanse til å pålegge opplysninger, og rapportering av flytimer faller under dette."
+    },
+    "4d3cb86f4f1f2391": {
+      "id": "4d3cb86f4f1f2391",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§41",
+        "§49",
+        "§46"
+      ],
+      "begrunnelse": "Skjemaet gjelder deponering av klient- og bomidler, men ingen av de oppførte paragrafene om advokaters håndtering av klientmidler eller forvaltning er foreslått, og ansvaret er lagt til Advokattilsynet, ikke Norges Bank."
+    },
+    "4d67f00ef9dea89a": {
+      "id": "4d67f00ef9dea89a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20-4/ledd-1",
+        "§21-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 20-4 første ledd gir grunnlaget for søknadspliktige tiltak som tiltakshaver kan forestå, og § 21-2 gjelder søknad til kommunen."
+    },
+    "4d9f3c9a448f1935": {
+      "id": "4d9f3c9a448f1935",
+      "hjemmel": "ja",
+      "valgt": [
+        "§35",
+        "§36"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Kvartalsvis rapportering til Finanstilsynet er hjemlet i Solvens II-forskriften § 35 om rapporteringsforpliktelser og § 36 om kvartalsvis rapportering, som utøves av utgiveren."
+    },
+    "4da24d687568740b": {
+      "id": "4da24d687568740b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 første ledd pålegger enhver å gi Statistisk sentralbyrå opplysninger, og SSB er den foreslåtte ansvarlige."
+    },
+    "4dbb2f850995f364": {
+      "id": "4dbb2f850995f364",
+      "hjemmel": "delvis",
+      "valgt": [
+        "a15"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Artikkel 15 gir den registrerte rett til innsyn, men retten gjelder overfor den behandlingsansvarlige og ikke den foreslåtte utgiveren, og § 16 gjelder bare unntak fra innsynsretten."
+    },
+    "4e12cc083f00bc8d": {
+      "id": "4e12cc083f00bc8d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§20/ledd-1 forutsetter en opplysningsplikt etter loven og gjelder tvangsmulkt, men er ikke selv grunnlaget for rapporteringsplikten."
+    },
+    "4e61885c1c840ba8": {
+      "id": "4e61885c1c840ba8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Finanstilsynsloven § 3-1 første ledd pålegger foretak under tilsyn å gi Finanstilsynet alle opplysninger det krever, noe som er grunnlaget for et åpent rapporteringsskjema til Finanstilsynet."
+    },
+    "4e7cc10d915df21d": {
+      "id": "4e7cc10d915df21d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§7",
+        "§35"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Årsrapportering av solvenskapitalkravet til Finanstilsynet er hjemlet i Solvens II-forskriften § 7 og rapporteringssystemene i § 35, og Finanstilsynets rapporteringskrav utøves av utgiveren."
+    },
+    "4ee9a85df272e1ec": {
+      "id": "4ee9a85df272e1ec",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13",
+        "§19"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Søknad om fri rettshjelp avgjøres etter §§13 og 19 av departementet eller den rett/forvaltningsorgan som har saken, og statsforvalteren utøver dette etter delegering."
+    },
+    "4f923d54b886e09a": {
+      "id": "4f923d54b886e09a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§128",
+        "§127",
+        "§129"
+      ],
+      "begrunnelse": "§ 147 gjelder avvisning av begjæring, ikke utlodning; utlodning ligger i §§ 127–129 og er tillagt tingretten/bostyreren."
+    },
+    "4fade33b90c16d65": {
+      "id": "4fade33b90c16d65",
+      "hjemmel": "ja",
+      "valgt": [
+        "a33/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Artikkel 33 første ledd pålegger den behandlingsansvarlige å melde brudd på personopplysningssikkerheten til tilsynsmyndigheten, men utdraget sier ikke hvem som er mottaker av meldingen."
+    },
+    "4fd74215ab7a68df": {
+      "id": "4fd74215ab7a68df",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-3"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§3-1"
+      ],
+      "begrunnelse": "§3-3 om personer med ledelsesansvar og meldeplikt er relevant, men selve meldeplikten følger av markedsmisbruksforordningen."
+    },
+    "4ffdd2abefd762c1": {
+      "id": "4ffdd2abefd762c1",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§15",
+        "§16",
+        "§17a"
+      ],
+      "begrunnelse": "Ingen av de oppgitte bestemmelsene gjelder varsling til varslingsombudet for politietaten; §17 om namsfogden er ikke relevant, og mulige bestemmelser må undersøkes videre."
+    }
+  }
+}

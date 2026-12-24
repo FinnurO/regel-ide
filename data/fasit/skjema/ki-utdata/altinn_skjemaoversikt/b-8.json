@@ -1,0 +1,334 @@
+{
+  "svar": {
+    "800f4432cb3c71a4": {
+      "id": "800f4432cb3c71a4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§6",
+        "§7",
+        "§11"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget hjemler søknad om godkjenning som faglig ansvarlig for bygging og vedlikehold; §6, §7 og §11 er relevante krav."
+    },
+    "8057d5633f21918f": {
+      "id": "8057d5633f21918f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2-4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§8-2-4 første ledd gir adgang til å levere skattemelding før midlertidig opphold opphører for skattepliktige etter skatteloven § 2-3 første ledd bokstav d og annet ledd, og kompetansen ligger til skattemyndighetene (Skatteetaten)."
+    },
+    "80638f832b0ad044": {
+      "id": "80638f832b0ad044",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 18 første ledd pålegger partene å informere Konkurransetilsynet om foretakssammenslutningen ved melding."
+    },
+    "809fbea0cd000f9b": {
+      "id": "809fbea0cd000f9b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§13-8"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 13-8 pålegger finansforetak å rapportere til Finanstilsynet om ansvarlig kapital, kapitalkrav og risiko, som er grunnlaget for IRRBB-rapporteringen."
+    },
+    "811a050e14e91382": {
+      "id": "811a050e14e91382",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§10",
+        "§27",
+        "§29"
+      ],
+      "begrunnelse": "§13 er en forskriftshjemmel om nasjonal kjernejournal, ikke selve grunnlaget for godkjenningsprøven, og kompetansen ligger til Kongen i statsråd."
+    },
+    "813ce9c9973ba6a4": {
+      "id": "813ce9c9973ba6a4",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 14 andre ledd gir produsenter og importører rett og plikt til å søke Mattilsynet om godkjenning av vannbehandlingskjemikalier, samme grunnlag som S1."
+    },
+    "81ca314a7da27dd7": {
+      "id": "81ca314a7da27dd7",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 6-14 i trafikkopplæringsforskriften er opphevet og gir derfor ikke grunnlag for godkjenningen."
+    },
+    "8291f36b88b8e5ae": {
+      "id": "8291f36b88b8e5ae",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§9-6",
+        "§9-9",
+        "§6-3"
+      ],
+      "begrunnelse": "Ingen av de utdragne bestemmelsene regulerer frigivelse av midler fra skattetrekkskonto; nærmest er søknad om refusjon av skatt fastsatt ved trekk."
+    },
+    "82b5902b9113444d": {
+      "id": "82b5902b9113444d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§44",
+        "§62",
+        "§82a"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder ajourhold av arealbrukskartet; det må ligge i distriktsstyrets oppgaver, distriktsplan eller forskrift."
+    },
+    "82e218e0ec81d836": {
+      "id": "82e218e0ec81d836",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2",
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§2 pålegger foreldreansvarlige å sende melding om barnets navn, og §11 legger avgjørelsen til skattekontoret, som er en del av Skatteetaten."
+    },
+    "84b6729cacb3bb72": {
+      "id": "84b6729cacb3bb72",
+      "hjemmel": "ja",
+      "valgt": [
+        "§17"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§17 pålegger vannverkseieren å registrere vannforsyningssystemet på skjema fastsatt av Mattilsynet, som er den foreslåtte ansvarlige."
+    },
+    "84e7ab72d29ea065": {
+      "id": "84e7ab72d29ea065",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 pålegger enhver å gi Statistisk sentralbyrå opplysninger etter pålegg, noe som dekker innrapporteringen av eiendomsskattedata."
+    },
+    "853ff12550f780ce": {
+      "id": "853ff12550f780ce",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-5/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Meldeplikten etter § 9-5 første ledd er relevant, men gjelder bygg eller endring av beredskapskritiske anlegg, ikke PlanNett-tjenesten for nettselskap med anleggskonsesjon over 46 kV, og myndigheten er beredskapsmyndigheten, ikke NVE."
+    },
+    "867460d98c2e58ee": {
+      "id": "867460d98c2e58ee",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 5-2 første ledd gir departementet kompetanse til å gi skjenkebevilling på skip, og denne utøves etter delegering av den foreslåtte ansvarlige."
+    },
+    "875b5a6e2c8895b9": {
+      "id": "875b5a6e2c8895b9",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-7"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 3-7 bestemmer at søknad om godkjenning som fagansvarlig sendes til NVE, og § 3-5/ledd-3 angir kvalifikasjonskravene."
+    },
+    "882204cb55d66e3e": {
+      "id": "882204cb55d66e3e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§56",
+        "§65"
+      ],
+      "begrunnelse": "Sesongarbeidstillatelse gis etter § 23, men søknads- og vedtaksreglene ligger i §§ 56 og 65."
+    },
+    "882fda6048f98ee6": {
+      "id": "882fda6048f98ee6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-18",
+        "§21-15"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 4-18 hjemler den særlige dagpengeordningen for fiskere og fangstmenn, og § 21-15 legger behandlingen til de organer departementet bestemmer."
+    },
+    "895cab3ef97c6615": {
+      "id": "895cab3ef97c6615",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§48/ledd-1 omfatter naprapat i autorisasjonsordningen, og §53 legger tildelingen til Helsedirektoratet."
+    },
+    "89bffbfebee5954f": {
+      "id": "89bffbfebee5954f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§22-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§22-1 gir departementet kompetanse til å godkjenne private grunnskoler, og godkjenningen utøves etter delegering av den foreslåtte utgiveren."
+    },
+    "89df65440c0bded4": {
+      "id": "89df65440c0bded4",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§35",
+        "§43",
+        "§46"
+      ],
+      "begrunnelse": "Ingen av de foreslåtte bestemmelsene gjelder kartlegging av etterlevelse; relevante bestemmelser om internkontroll og tilsyn ligger i oversikten."
+    },
+    "89e47b387364573e": {
+      "id": "89e47b387364573e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§9-4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Endring av tidligere levert skattemelding for formues- og inntektsskatt har grunnlag i § 9-4 første ledd, og kompetansen ligger til skattemyndighetene som Skatteetaten utøver etter delegering."
+    },
+    "8abfc95bc02dd62f": {
+      "id": "8abfc95bc02dd62f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§60",
+        "§61",
+        "§59"
+      ],
+      "begrunnelse": "§ 33 om dokumentinnsyn har ingen kobling til godkjenning av oppkrevings- og fordelingsorganisasjon for følgerett; reglene om følgerett ligger i §§ 59–61."
+    },
+    "8bbefece1e9f7f75": {
+      "id": "8bbefece1e9f7f75",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10/ledd-1 pålegger enhver å gi Statistisk sentralbyrå nødvendige opplysninger på nærmere opplegg, jf. også ledd-4."
+    },
+    "8bc609e4eb81f658": {
+      "id": "8bc609e4eb81f658",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§24",
+        "§23",
+        "§21"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget gir grunnlag for innhenting av lønnsomhetsopplysninger fra oppdrettsnæringen; § 24 om opplysningsplikt etter pålegg er nærmest."
+    },
+    "8bcc0716c12e0b2f": {
+      "id": "8bcc0716c12e0b2f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§19",
+        "§19a",
+        "§43"
+      ],
+      "begrunnelse": "Søknad om godkjenning som bergsprenger gjelder kompetansekrav til personell, og brann- og eksplosjonsvernloven inneholder ingen slik godkjenningsordning; nærmeste relevante bestemmelser er § 19 og § 19a om sikkerhet og politiattest ved håndtering av eksplosjonsfarlig stoff."
+    },
+    "8d5c34fb8e634498": {
+      "id": "8d5c34fb8e634498",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11-2",
+        "§2-1"
+      ],
+      "begrunnelse": "Verken § 2-7 om tillatelse til prosjektering og installasjon eller de øvrige paragrafene dekker søknad om PMR-nett; bruk av frekvenser etter § 11-2 er nærmest."
+    },
+    "8e94c4832e49d156": {
+      "id": "8e94c4832e49d156",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§10",
+        "§12",
+        "§17"
+      ],
+      "begrunnelse": "§11 gjelder meldeplikt til Statistisk sentralbyrå, men ikke rapporten om investeringer i utlandet; §10 om opplysningsplikt kan være nærmere grunnlag."
+    },
+    "8ee0202526b9a543": {
+      "id": "8ee0202526b9a543",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14",
+        "§20/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skogfondsordningen er hjemlet i § 14 og rapporterings-/kontrollplikten i § 20 første ledd, og oppgavene ligger til departementet/skogbruksstyresmakta som Landbruksdirektoratet utøver etter delegering."
+    },
+    "8f2b487ba83e8e77": {
+      "id": "8f2b487ba83e8e77",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 2-7 fastsetter at tillatelse til å drive virksomhet som bank gis etter loven, og etter § 3-2 gis tillatelsen av departementet, som Finanstilsynet utøver etter delegering."
+    },
+    "8fd3629c10b49f0a": {
+      "id": "8fd3629c10b49f0a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§18a",
+        "§12",
+        "§41"
+      ],
+      "begrunnelse": "§ 41 gjelder klage og § 18a krav til kvalifikasjoner generelt, men ingen bestemmelse i utdraget gir grunnlag for søknad om godkjenning som leder for beredskapsavdeling."
+    }
+  }
+}

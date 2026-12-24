@@ -1,0 +1,293 @@
+{
+  "svar": {
+    "f07cec07da5dbaad": {
+      "id": "f07cec07da5dbaad",
+      "hjemmel": "ja",
+      "valgt": [
+        "§21-2/ledd-1",
+        "§20-3/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Søknad om tillatelse etter plan- og bygningsloven skal sendes til kommunen, som er vedtaksmyndighet, jf. § 21-2 og § 20-3."
+    },
+    "f10e120240f447b0": {
+      "id": "f10e120240f447b0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5/ledd-1",
+        "§6/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder varsel om meldepliktig hendelse, og plikten til å varsle Mattilsynet eller tilsynsmyndigheten følger av dyrevelferdsloven § 5 første ledd og matloven § 6 første ledd."
+    },
+    "f1bc2c39b15d406a": {
+      "id": "f1bc2c39b15d406a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Vegtrafikkloven § 13 gjelder krav til kjøretøy og bruk, men utdraget inneholder ingen bestemmelse som gir grunnlag for melding om ombygging av bil."
+    },
+    "f20ac4d3bd53e9d7": {
+      "id": "f20ac4d3bd53e9d7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§43/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§43/ledd-1 gir departementet forskriftshjemmel om blant annet opplæring og sertifikater, men ikke selv grunnlaget for søknad om overordnet vakt."
+    },
+    "f2986d6b5c3de4ae": {
+      "id": "f2986d6b5c3de4ae",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§30a",
+        "§32",
+        "§40"
+      ],
+      "begrunnelse": "Verken § 7 om nedleggelse av veg eller de øvrige utdragene regulerer søknad om arbeidsvarsling, og ingen bestemmelse omtaler hvem som innvilger slikt."
+    },
+    "f29e5f783e195a4f": {
+      "id": "f29e5f783e195a4f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-13/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§10-13/ledd-1 fastsetter skatteplikten (kildeskatt) på utbytte til utenlandsk aksjonær og den som svarer skatten, og Skatteetaten utøver skattemyndigheten etter delegasjon."
+    },
+    "f313fb2f1d728323": {
+      "id": "f313fb2f1d728323",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§82a"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 82a er en forskriftshjemmel om tilskudd, men selve rapporterings- og tilskuddsgrunnlaget fremgår ikke av utdraget."
+    },
+    "f31ea848462d53a1": {
+      "id": "f31ea848462d53a1",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§9",
+        "§14"
+      ],
+      "begrunnelse": "§23/ledd-1 gir Mattilsynet generell vedtakskompetanse ved import, men selve plikten til å melde import av biprodukter følger trolig av forskrift med hjemmel i §9 og rapporteringsplikt i §14."
+    },
+    "f6ae3eca1dfba739": {
+      "id": "f6ae3eca1dfba739",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§4-12",
+        "§10-31",
+        "§10-32"
+      ],
+      "begrunnelse": "Ingen paragraf i utdraget fastsetter plikten til å levere aksjeoppgaven; den må følge av aksje- og verdsettelsesreglene eller skatteforvaltningsloven."
+    },
+    "f82c9b3f88f9adda": {
+      "id": "f82c9b3f88f9adda",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-13/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§16-27",
+        "§16-25"
+      ],
+      "begrunnelse": "§10-13 første ledd fastsetter kildeskatt på utbytte til utenlandske aksjonærer, men selve refusjonskravet etter skatteavtale følger av §16-27."
+    },
+    "f8db33f9aef007eb": {
+      "id": "f8db33f9aef007eb",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§2-1/ledd-2"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§5-2",
+        "§7-4",
+        "§15-5"
+      ],
+      "begrunnelse": "§2-1 definerer førerkort og digitalt førerkort, men selve grunnlaget for tjenesten 'Ditt førerkort' ligger i bestemmelser om utstedelse, utskifting og selvbetjeningsløsninger."
+    },
+    "f9ee76bcb07cb27b": {
+      "id": "f9ee76bcb07cb27b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§16-25/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 16-25/ledd-1 gir fristen for å fremsette krav om skattefradrag, som er grunnlaget for søknaden, men teksten sier ikke hvem kravet rettes til."
+    },
+    "fb42e331b04238da": {
+      "id": "fb42e331b04238da",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§12",
+        "§13a"
+      ],
+      "begrunnelse": "§ 13 forbyr markedsføring overfor reserverte, men verken Reservasjonsregisteret, plikten til å registrere reservasjon eller hvem som fører registeret er regulert her."
+    },
+    "fb4aeba019d43f84": {
+      "id": "fb4aeba019d43f84",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§12",
+        "§4"
+      ],
+      "begrunnelse": "El-tilsynsloven gir Kongen forskriftskompetanse om kvalifikasjoner, men inget av utdragene gjelder søknadsordningen for personer som utfører offentlig tilsyn."
+    },
+    "fb52cda7c2131f3e": {
+      "id": "fb52cda7c2131f3e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§4",
+        "§24"
+      ],
+      "begrunnelse": "Skjemaet gjelder godkjenning og registrering av tilsynsobjektet, men ingen av de oppgitte paragrafene gir selv grunnlaget for søknad om akvakulturtillatelse eller registrering; § 4 og § 24 er nærmest."
+    },
+    "fba229f54edb5dc2": {
+      "id": "fba229f54edb5dc2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 3-1 første ledd pålegger foretak under tilsyn å gi Finanstilsynet opplysninger og rapportere, noe som dekker kapitaldekningsoppgaven."
+    },
+    "fc43243afec87ab0": {
+      "id": "fc43243afec87ab0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1",
+        "§32"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Forvaltningsloven § 28 første ledd gir klagerett til nærmeste overordnede organ og § 32 fastsetter klagens form og adressat, og klageordningen utøves etter delegering av under-/klageinstansen."
+    },
+    "fc88ead3f214c5ab": {
+      "id": "fc88ead3f214c5ab",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§11",
+        "§12",
+        "§13"
+      ],
+      "begrunnelse": "Tillatelse til petroleumsvirksomhet til havs gis etter §11 med søknadsinnhold i §12 og meldeplikt i §13, og forurensningsmyndigheten omfatter Miljødirektoratet etter §81."
+    },
+    "fd0709e86ec40e2f": {
+      "id": "fd0709e86ec40e2f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2-7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 2-7 krever tillatelse fra departementet for virksomhet ansvarlig for prosjektering, installasjon, vedlikehold eller sammenkobling av elektroniske kommunikasjonsnett, en myndighet som er delegert til Nkom."
+    },
+    "fd862fef4c62bd1d": {
+      "id": "fd862fef4c62bd1d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§25"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§35",
+        "§15"
+      ],
+      "begrunnelse": "§ 25 gjelder tildeling av løyve, mens godkjenning av læresteder for yrkessjåføropplæring bygger på forskriftshjemmelen i § 35."
+    },
+    "fe3e9f20f20537dd": {
+      "id": "fe3e9f20f20537dd",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2-2",
+        "§10-7",
+        "§14-1"
+      ],
+      "begrunnelse": "Ingen av de viste bestemmelsene omhandler søknad om permisjon/fritak fra skolen for elever."
+    },
+    "fe7ae5cb59a95496": {
+      "id": "fe7ae5cb59a95496",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Revisorloven regulerer godkjenning av revisorer og revisjonsselskaper, men inneholder ikke bestemmelser om godkjenning av regnskapsførere."
+    },
+    "fee10656486b2296": {
+      "id": "fee10656486b2296",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§33/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§33 er en forskriftshjemmel for gjennomføring av matloven, ikke selve grunnlaget for godkjenning eller registrering av næringsmiddelvirksomhet."
+    },
+    "ff56ac470bf3579a": {
+      "id": "ff56ac470bf3579a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§2-9",
+        "§6-2"
+      ],
+      "begrunnelse": "Betalingssystemloven gjelder interbanksystemer og betalingstjenester, ikke MREL/TLAC-rapportering, og ingen bestemmelse retter seg mot Finanstilsynet."
+    },
+    "ff652c4566f864ca": {
+      "id": "ff652c4566f864ca",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§48a/ledd-1 gir retten til autorisasjon etter søknad for den som har bestått eksamen, og §53 legger tildelingen av autorisasjon til Helsedirektoratet."
+    },
+    "ffc730b8c0d8c63a": {
+      "id": "ffc730b8c0d8c63a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§43",
+        "§18b",
+        "§18d"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder søknad om godkjenning av forebyggende personell; klagebestemmelsen i §41 er bare relevant for vedtak."
+    }
+  }
+}

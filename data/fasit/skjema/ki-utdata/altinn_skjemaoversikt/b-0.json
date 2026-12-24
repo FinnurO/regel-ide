@@ -1,0 +1,253 @@
+{
+  "svar": {
+    "00458e8fe74d9aba": {
+      "id": "00458e8fe74d9aba",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§5 gjelder søknad til kommunen, ikke forhåndsmelding om produksjonssvikt, og vedtak fattes av statsforvalteren etter §11."
+    },
+    "005b2f5253471a12": {
+      "id": "005b2f5253471a12",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§5/ledd-1 pålegger opplysningsplikt om driftsansvarlig til departementet, men mannskapsliste er ikke selve grunnlaget."
+    },
+    "009cc8a7fefb113b": {
+      "id": "009cc8a7fefb113b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§48a/ledd-1 gir retten til autorisasjon etter søknad for den som har bestått eksamen, og §53 legger tildelingen av autorisasjon til Helsedirektoratet."
+    },
+    "0105b1ac437334d5": {
+      "id": "0105b1ac437334d5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Folkebibliotekloven inneholder ingen bestemmelse om søknad eller godkjenning av bibliotekfaglig leder; § 8 gjelder statlige bibliotekoppgaver generelt."
+    },
+    "01cb1cb3bb64c168": {
+      "id": "01cb1cb3bb64c168",
+      "hjemmel": "ja",
+      "valgt": [
+        "§38/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 38 første ledd gir departementet kompetanse til å tildele landmålarbrev etter søknad, og skjemaet gjelder en slik søknad."
+    },
+    "02f20f81a72c3846": {
+      "id": "02f20f81a72c3846",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§9",
+        "§21"
+      ],
+      "begrunnelse": "§23 første ledd gir Mattilsynet alminnelig tilsyns- og vedtakskompetanse, men selve godkjenningsgrunnlaget for rånestasjon ligger i forskrift med hjemmel i §9 og §21."
+    },
+    "0385d294915b4998": {
+      "id": "0385d294915b4998",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§36a/ledd-4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 36a/ledd-4 er en forskriftsfullmakt om gebyr og klage, ikke selve grunnlaget for refusjon av vektårsavgift, og departementet kan delegere til Skatteetaten."
+    },
+    "046002af965799c7": {
+      "id": "046002af965799c7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§38",
+        "§28"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Innkrevingsloven § 38 regulerer klage på utleggstrekk til tingretten, mens skjemaet gjelder klage til Innkrevingsmyndigheten, og § 28 viser at utleggstrekk etableres av namsfogd/Innrevingsmyndigheten."
+    },
+    "061120c4ef8de412": {
+      "id": "061120c4ef8de412",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder registrering av virksomhet (databehandling/datasenter), men utdraget har ingen foreslått paragraf; § 2-1 og § 3-7 om registrering av tilbyder og datasenteroperatør er nærmest, uten at noen av dem dekker skjemaet direkte."
+    },
+    "066ccfbe02d3b4b2": {
+      "id": "066ccfbe02d3b4b2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 20 pålegger tilbyder å registrere seg hos myndigheten, og etter § 5 utøves myndigheten av Nasjonal kommunikasjonsmyndighet etter delegering."
+    },
+    "08670edf50b4417d": {
+      "id": "08670edf50b4417d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Departementet kan gi særskilt tillatelse til anlegg og drift av innretninger etter § 4-3."
+    },
+    "088bfec04392fbcc": {
+      "id": "088bfec04392fbcc",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Næringsrapport skatt er en opplysningsrapport til skatteforvaltningen; § 8-1 om alminnelig opplysningsplikt er relevant men ikke det presise grunnlaget, og teksten viser til skattemyndighetene."
+    },
+    "09836371f5ec5daa": {
+      "id": "09836371f5ec5daa",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§11-2 fastslår at frekvenser ikke kan tas i bruk uten tillatelse fra departementet, men utdraget inneholder ingen bestemmelse om selve søknadsbehandlingen for radiolinjer; kompetansen er lagt til departementet."
+    },
+    "0994dd8205b4f044": {
+      "id": "0994dd8205b4f044",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§5/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§5 gjelder plikt til å sende opplysninger om driftsansvarlig, ikke dispensasjon; kompetansen til å gi unntak/dispensasjon framgår ikke av utdraget, og §5 retter seg mot skipets eier."
+    },
+    "0a37081dfbefe40a": {
+      "id": "0a37081dfbefe40a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Utdraget inneholder bare virkeområde, definisjoner og delegasjonsbestemmelser, ikke grunnlaget for godkjenning av petroleumslege eller dykkerlege."
+    },
+    "0b5cdd451b7e80ca": {
+      "id": "0b5cdd451b7e80ca",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 14 gir departementet kompetanse til å gi nærmere bestemmelser om godkjenning og typegodkjenning av kjøretøyer, som er relevant for samsvarserklæringen, men selve grunnlaget for erklæringen ligger i forskrift."
+    },
+    "0b86cf2aeeb303e3": {
+      "id": "0b86cf2aeeb303e3",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§15-4"
+      ],
+      "begrunnelse": "§15-4 gjelder internkontrollpålegg og dokumentasjon, ikke oppdatering av kundeinformasjon."
+    },
+    "0be89ad0e443c55f": {
+      "id": "0be89ad0e443c55f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§11",
+        "§12"
+      ],
+      "begrunnelse": "§ 14a gjelder bare gebyr for godkjenning av yrkeskvalifikasjoner; selve godkjenningsgrunnlaget ligger i § 11 og § 12."
+    },
+    "0c8cf5af0cd05c8e": {
+      "id": "0c8cf5af0cd05c8e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget gjelder registrering eller godkjenning av utstedere av kvalifiserte elektroniske sertifikater; ekomloven regulerer ikke sertifikatutstedere."
+    },
+    "0d5d11d237c27dba": {
+      "id": "0d5d11d237c27dba",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Utdraget om skatteloven § 4-51 gjelder forsømmelse av meldeplikt ved realisasjon av aksjer, ikke salg av bolig, fritidsbolig eller tomt."
+    },
+    "0e1eec30a44ec460": {
+      "id": "0e1eec30a44ec460",
+      "hjemmel": "ja",
+      "valgt": [
+        "§28/ledd-1",
+        "§32"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Forvaltningsloven § 28 første ledd gir klagerett til nærmeste overordnede organ og § 32 fastsetter klagens form og adressat, og klageordningen utøves etter delegering av under-/klageinstansen."
+    },
+    "0e45879f3f9b9f62": {
+      "id": "0e45879f3f9b9f62",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-5",
+        "§4-10a"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Godkjenning av metodeplan for eksisterende anlegg etter tildelingsforordningen artikkel 8 nr. 4 skjer etter § 4-5, jf. endring etter § 4-10a, og klimakvotemyndigheten er Miljødirektoratet etter § 13-1."
+    },
+    "0ef781004a255f5c": {
+      "id": "0ef781004a255f5c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-9/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 9-9/ledd-1 er en forskriftsfullmakt om registrerings- og dokumentasjonsplikt, ikke selve grunnlaget for refusjonssøknaden, og departementet kan delegere til Skatteetaten."
+    },
+    "0f08443a11dca02d": {
+      "id": "0f08443a11dca02d",
+      "hjemmel": "ja",
+      "valgt": [
+        "§11-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§11-2/ledd-1 krever tillatelse fra departementet for bruk av frekvenser, og kompetansen utøves etter delegering av Nkom."
+    },
+    "0f8a82eaad0ae1de": {
+      "id": "0f8a82eaad0ae1de",
+      "hjemmel": "ja",
+      "valgt": [
+        "a3",
+        "a94"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Artikkel 3 pålegger søknad om godkjenning av anlegg for avlsmateriale, herunder embryoinnsamlings- og embryoproduksjonsgrupper, og artikkel 94 gir vedkommende myndighet kompetansen."
+    }
+  }
+}

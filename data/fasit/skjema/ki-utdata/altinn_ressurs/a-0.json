@@ -1,0 +1,513 @@
+{
+  "svar": {
+    "00ef559678cbc252": {
+      "id": "00ef559678cbc252",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "21",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "SSB-skjema for oppgavepliktig statistikk om opplæring i foretak."
+    },
+    "01381a58ff37e4e6": {
+      "id": "01381a58ff37e4e6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Periodisk helseerklæring inngår i vurdering av tjenestepliktige."
+    },
+    "013cc449611dc916": {
+      "id": "013cc449611dc916",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "ressursforskriften",
+          "lovdata_id": "FOR-2024-06-21-1384",
+          "paragraf": "8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Meldingsplikt ved boreoperasjoner; usikker på konkret paragraf."
+    },
+    "0147738377a9b13f": {
+      "id": "0147738377a9b13f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "husdyravlsforskriften",
+          "lovdata_id": "FOR-2007-04-17-451",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om autorisasjon som semintekniker hos Mattilsynet; usikker på hjemmel."
+    },
+    "01635982f289b0fe": {
+      "id": "01635982f289b0fe",
+      "art": "annet",
+      "ansvarlig": "Utdanningsdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Anonym testapp uten beskrivelse; verken art eller hjemmel kan fastslås."
+    },
+    "01fa3f1f1ab02410": {
+      "id": "01fa3f1f1ab02410",
+      "art": "tilskudd",
+      "ansvarlig": "Norges vassdrags- og energidirektorat",
+      "hjemler": [
+        {
+          "lov": "forskrift om tilskudd til skred- og flomsikring",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til skred- og flomsikring."
+    },
+    "03dd1708e47382a6": {
+      "id": "03dd1708e47382a6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arbeidsmarkedsloven",
+          "lovdata_id": "LOV-2004-12-10-76",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig bekreftelse av godkjenning som bemanningsforetak til Arbeidstilsynet."
+    },
+    "03eac39b24105677": {
+      "id": "03eac39b24105677",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt oppgave til SSB for statistikk etter statistikkloven."
+    },
+    "04bea4ed046f9653": {
+      "id": "04bea4ed046f9653",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "21",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "SSB-skjema for oppgavepliktig statistikk om overnattingsvirksomhet i utleieenheter."
+    },
+    "04c569b3e64eb300": {
+      "id": "04c569b3e64eb300",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for byggkvalitet",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "24",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Kontrollerklæring for uavhengig kontroll etter plan- og bygningsloven."
+    },
+    "058007e384ca6416": {
+      "id": "058007e384ca6416",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "19",
+          "ledd": 1
+        },
+        {
+          "lov": "forskrift om håndtering av farlig stoff",
+          "lovdata_id": "FOR-2009-06-08-602",
+          "paragraf": "20",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Virksomheter og privatpersoner har meldeplikt ved oppbevaring og transport av farlig stoff."
+    },
+    "0661c4741daf4c83": {
+      "id": "0661c4741daf4c83",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": "9-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på støy fra luftfart inngår i Luftfartstilsynets tilsyn etter luftfartsloven."
+    },
+    "06e3a91e51ef0483": {
+      "id": "06e3a91e51ef0483",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "12",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "SSB har oppgaveplikt for næringsopplysninger etter statistikkloven."
+    },
+    "06e9ed166d3dbbe2": {
+      "id": "06e9ed166d3dbbe2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistisk sentralbyrås lov",
+          "lovdata_id": "LOV-1989-06-16-54",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "FoU-undersøkelsen er en oppgavepliktig statistikkinnrapportering til SSB."
+    },
+    "07003dd57f68f7be": {
+      "id": "07003dd57f68f7be",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Hemit HF",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "5-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Informasjon om hvem som har brukt journalen, knyttet til innsynsrett etter pasient- og brukerrettighetsloven, usikker på presis hjemmel."
+    },
+    "0753e0ba4911d3b0": {
+      "id": "0753e0ba4911d3b0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "securityforskriften",
+          "lovdata_id": "FOR-2022-11-28-2101",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om sertifisering av sikkerhetspersonell etter securityforskriften, behandles av Luftfartstilsynet."
+    },
+    "07542c36e7d4eab4": {
+      "id": "07542c36e7d4eab4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "23",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registreringsplikt for produksjon av algeprodukter etter matloven."
+    },
+    "079eb2d1452647c2": {
+      "id": "079eb2d1452647c2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "9",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "SSB har lovpålagt oppgaveplikt for statistikk etter statistikkloven."
+    },
+    "0803a21472a683e6": {
+      "id": "0803a21472a683e6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": "24",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bekreftelse på mottatt pålegg om tjenesteplikt i Sivilforsvaret."
+    },
+    "082a41bdf87e94a7": {
+      "id": "082a41bdf87e94a7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av informasjon til en pågående tollsak; hjemmelen er ikke angitt."
+    },
+    "082ae9647dde99e8": {
+      "id": "082ae9647dde99e8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "20",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Månedlig oppgaveplikt til SSB om utenrikshandel med skip og borerigger."
+    },
+    "084c81d0ed14f20f": {
+      "id": "084c81d0ed14f20f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Ettersending av dokumentasjon til Helsedirektoratet er ledd i saksbehandling, men det fremgår ikke hvilket regelverk som gir hjemmel."
+    },
+    "088c12e3e4a383be": {
+      "id": "088c12e3e4a383be",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": "46",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Driftsrapportering er rapporteringsplikt for mineralvirksomhet etter mineralloven."
+    },
+    "091addd3b6271940": {
+      "id": "091addd3b6271940",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "17",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på vedtak om autorisasjon, lisens eller spesialistgodkjenning etter helsepersonelloven."
+    },
+    "09739939ceaaa905": {
+      "id": "09739939ceaaa905",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "4-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Endring av forhåndsmelding om større bygge- eller anleggsarbeid er meldeplikt etter arbeidsmiljøloven, behandles av Arbeidstilsynet."
+    },
+    "0ae7c37b5f0beefe": {
+      "id": "0ae7c37b5f0beefe",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt oppgave til SSB for statistikk etter statistikkloven."
+    },
+    "0b19af117e5e8ec9": {
+      "id": "0b19af117e5e8ec9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Oppgaveplikt til SSB for oljeinvesteringsstatistikk etter statistikkloven."
+    },
+    "0b7d166a3d44c985": {
+      "id": "0b7d166a3d44c985",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Digitaliseringsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "arveloven",
+          "lovdata_id": "LOV-2019-06-14-21",
+          "paragraf": "115",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skifte av dødsbo etter arveloven, skjema formidlet via Digdir."
+    },
+    "0cdebc1671c78e2f": {
+      "id": "0cdebc1671c78e2f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "18",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av utenlandsk dykkerkompetanse ligger til Arbeidstilsynet etter arbeidsmiljøloven; kildehenvisningen til forvaltningsloven kap. VI er saksbehandlingsregler, ikke hjemmel."
+    },
+    "0e90ea012bcd1a1d": {
+      "id": "0e90ea012bcd1a1d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "28",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kopi av separasjons- eller skilsmissebevilling utstedes av statsforvalteren etter ekteskapsloven."
+    },
+    "0e94137ec19bc029": {
+      "id": "0e94137ec19bc029",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Veileder, ikke skjema."
+    },
+    "0ed2066abf3619df": {
+      "id": "0ed2066abf3619df",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "21-10",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Ferdigattest utstedes av kommunen etter søknad fra ansvarlig foretak."
+    },
+    "0f496453835f9d7d": {
+      "id": "0f496453835f9d7d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "16",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Obligatorisk oppgaveplikt til SSB for statistikkproduksjon."
+    },
+    "0fbc651794942b10": {
+      "id": "0fbc651794942b10",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Havforskningsinstituttet",
+      "hjemler": [
+        {
+          "lov": "akvakulturdriftsforskriften",
+          "lovdata_id": "FOR-2008-06-17-822",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av algeanalyser er en lovpålagt meldeplikt til forvaltningen, nærmere regulert i akvakulturdriftsforskriften."
+    },
+    "0ff184347cb54403": {
+      "id": "0ff184347cb54403",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "11-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om forhøyelse av aksjekapital krever Finanstilsynets godkjenning etter finansforetaksloven."
+    }
+  }
+}

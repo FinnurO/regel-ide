@@ -1,0 +1,572 @@
+{
+  "svar": {
+    "404312333366eca7": {
+      "id": "404312333366eca7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Kulturdirektoratet",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering av museumsstatistikk, trolig etter statistikkloven, men nøyaktig bestemmelse er usikker."
+    },
+    "4177186b6b09fbdf": {
+      "id": "4177186b6b09fbdf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "lov om eiendomsmegling",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Deponering av eiendomsmegleres klientmidler hos Norges Bank følger eiendomsmeglingsregelverket, men presis hjemmel er usikker."
+    },
+    "42887417371f9bae": {
+      "id": "42887417371f9bae",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Energidepartementet",
+      "hjemler": [
+        {
+          "lov": "havenergilova",
+          "lovdata_id": "LOV-2010-06-04-21",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Konkurranse om prosjektområde for havvind er en tildeling etter havenergilova og forskrift."
+    },
+    "42b7e0482e0458f3": {
+      "id": "42b7e0482e0458f3",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering til Finanstilsynet etter tilsynsregelverket for pensjonsforetak."
+    },
+    "42dd0f5a16db6463": {
+      "id": "42dd0f5a16db6463",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-05-21-21",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middel",
+      "begrunnelse": "Årlig balanseregnskap for spesialisthelsetjenesten er oppgavepliktig statistikkrapportering til SSB."
+    },
+    "42e46eb7c9092362": {
+      "id": "42e46eb7c9092362",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Pasient- og brukerombudet",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "7-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Henvendelse til pasient- og brukerombudet etter pasient- og brukerrettighetsloven."
+    },
+    "430a2a695178630d": {
+      "id": "430a2a695178630d",
+      "art": "annet",
+      "ansvarlig": "Nordre Follo kommune",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Innspill om trafikksikkerhetstiltak er et borgerforslag uten klar hjemmel i lov eller forskrift."
+    },
+    "4336240663c0864c": {
+      "id": "4336240663c0864c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "bergverksloven",
+          "lovdata_id": "LOV-2021-06-18-105",
+          "paragraf": "42",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om forlengelse av bergrettigheter etter bergverksloven."
+    },
+    "434089255e056741": {
+      "id": "434089255e056741",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finanstilsynsloven",
+          "lovdata_id": "LOV-2024-06-21-41",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering av sikkerhetsstillelser inngår i Finanstilsynets tilsyn, men innholdet er kort beskrevet."
+    },
+    "4397eab44b24563d": {
+      "id": "4397eab44b24563d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "forskrift om beredskap og sikkerhet ved eksplosiver m.m.",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Meldingsplikt til DSB om utgangsstoffer for eksplosiver, men presis forskriftsbestemmelse er usikker."
+    },
+    "44d8abdf405ae8a6": {
+      "id": "44d8abdf405ae8a6",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av tilgang til Medarbeiderundersøkelsen i staten er en administrativ tjeneste for offentlige virksomheter."
+    },
+    "459a74d555cc547b": {
+      "id": "459a74d555cc547b",
+      "art": "informasjon",
+      "ansvarlig": "Norges vassdrags- og energidirektorat",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Høringsinnspill er ikke en del av myndighetsutøvelse eller tilskudd, og er et internt/administrativt innspillsskjema for NVE."
+    },
+    "4628274a2ef57d78": {
+      "id": "4628274a2ef57d78",
+      "art": "tilskudd",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om stimuleringsmidler til barnevernsprosjekt er en tilskuddssøknad uten lovhjemmel."
+    },
+    "465dce2e452496cc": {
+      "id": "465dce2e452496cc",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Avviksmelding etter intern samhandlingsavtale i helseforetaket, ikke hjemlet i lov eller forskrift."
+    },
+    "4705488e5b3189e0": {
+      "id": "4705488e5b3189e0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "21",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "SSB-skjema for oppgavepliktig statistikk om overnattingsvirksomhet på hotell."
+    },
+    "474227dc9fd1fd19": {
+      "id": "474227dc9fd1fd19",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om særskilt økonomisk støtte er en støtteordning under tjeneste."
+    },
+    "4779a2b189da9648": {
+      "id": "4779a2b189da9648",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "rettshjelploven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Krav om salær for tolk er rapportering til statsforvalterens behandling av salærkrav i rettshjelpssaker."
+    },
+    "47da9954f30e2e3c": {
+      "id": "47da9954f30e2e3c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Ettersending av dokumentasjon for kommunal vielse hører til kommunens saksbehandling etter ekteskapsloven."
+    },
+    "47f027cf107cfe3a": {
+      "id": "47f027cf107cfe3a",
+      "art": "tilskudd",
+      "ansvarlig": "Kulturdirektoratet",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om budsjettstøtte fra Kulturrådet/Kulturdirektoratet bygger på budsjettvedtak, ikke lovhjemmel."
+    },
+    "47ff559f32ea337c": {
+      "id": "47ff559f32ea337c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "13-6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om brudd på gjenopprettingsindikatorer med henvisning til finansforetaksloven."
+    },
+    "489c874727542d1f": {
+      "id": "489c874727542d1f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "revisorforskriften",
+          "lovdata_id": "FOR-2020-12-18-2988",
+          "paragraf": "1-6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilleggsgodkjenning som bærekraftrevisor etter revisorforskriften, behandles av Finanstilsynet."
+    },
+    "494298f51db32106": {
+      "id": "494298f51db32106",
+      "art": "annet",
+      "ansvarlig": "Helse Møre og Romsdal",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Generell innsending av PDF til helseforetaket, primært knyttet til forskning, uten klar lovhjemmel."
+    },
+    "4aab7c3a6d097fdc": {
+      "id": "4aab7c3a6d097fdc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "tollloven",
+          "lovdata_id": "LOV-2007-12-21-119",
+          "paragraf": "2-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tolletaten utsteder opprinnelsesbevis som ledd i varekontroll."
+    },
+    "4aba7383c2c9d9c1": {
+      "id": "4aba7383c2c9d9c1",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "designloven",
+          "lovdata_id": "LOV-2003-03-14-15",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om registrering av design etter designloven."
+    },
+    "4abab44f290b97b8": {
+      "id": "4abab44f290b97b8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "lov om eigedomsregistrering",
+          "lovdata_id": "LOV-2005-06-17-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om autorisasjon som landmåler til Kartverket; usikker på nærmere hjemmel."
+    },
+    "4b2327cf672d6ec5": {
+      "id": "4b2327cf672d6ec5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nordre Follo kommune",
+      "hjemler": [
+        {
+          "lov": "domstolloven",
+          "lovdata_id": "LOV-1915-08-13-5",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Fritak fra verv som meddommer er en søknad om fritak etter domstolloven, behandlet av kommunen."
+    },
+    "4b3dc4a85a09a305": {
+      "id": "4b3dc4a85a09a305",
+      "art": "intern",
+      "ansvarlig": "Statsforvalteren i Vestfold og Telemark",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Intern app for hendelser i gravplassforvaltningen uten ekstern rapportplikt."
+    },
+    "4b7dbe7273386c37": {
+      "id": "4b7dbe7273386c37",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt oppgave til SSB for statistikk etter statistikkloven."
+    },
+    "4ba0c78d431cb093": {
+      "id": "4ba0c78d431cb093",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "16",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Obligatorisk oppgaveplikt til SSB for statistikkproduksjon."
+    },
+    "4bcd6018e3ceb755": {
+      "id": "4bcd6018e3ceb755",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Maskinelt vedleggsskjema til SSB er teknisk rapporteringsoppgave, hjemmelen er usikker."
+    },
+    "4c3848327eb8c59d": {
+      "id": "4c3848327eb8c59d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Barne-, ungdoms- og familiedirektoratet",
+      "hjemler": [
+        {
+          "lov": "barnevernsloven",
+          "lovdata_id": "LOV-2021-06-18-97",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Egenpresentasjon er del av rekrutteringen av fosterhjem etter barnevernsloven, men paragrafen er usikker."
+    },
+    "4d02c45ba3b52e60": {
+      "id": "4d02c45ba3b52e60",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Trekking av samtykke for bruk av data i SSBs PIAAC-undersøkelse etter statistikkloven."
+    },
+    "4d70e6ebc3838ab0": {
+      "id": "4d70e6ebc3838ab0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "20-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Rammetillatelse etter plan- og bygningsloven gis av kommunen, men skjemaet er tilpasset et nasjonalt søknadsskjema (DiBK)."
+    },
+    "4e1283b2c9205d46": {
+      "id": "4e1283b2c9205d46",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Sluttrapportering for mottakere av tilskudd fra Digdir; ingen sikker hjemmel i lov eller forskrift."
+    },
+    "4e17f2ea1fdb7811": {
+      "id": "4e17f2ea1fdb7811",
+      "art": "tilskudd",
+      "ansvarlig": "Digitaliseringsdirektoratet",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til kommunale opplæringstilbud, bygger på budsjettvedtak."
+    },
+    "4e5055ebc93d0968": {
+      "id": "4e5055ebc93d0968",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "bergverksloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om forlengelse av bergrettighet behandles av Direktoratet for mineralforvaltning etter bergverksloven."
+    },
+    "4e5c8a48632b2662": {
+      "id": "4e5c8a48632b2662",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "alkoholloven",
+          "lovdata_id": "LOV-1989-06-02-27",
+          "paragraf": "1-7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om serverings-, salgs- og skjenkebevilling behandles av kommunen etter alkoholloven."
+    },
+    "4e80a58326d1aea5": {
+      "id": "4e80a58326d1aea5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "kosmetikklova",
+          "lovdata_id": "LOV-2018-03-20-7",
+          "paragraf": "9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Mattilsynet fører register over virksomheter som importerer, distribuerer eller produserer kosmetikk og tatoveringsprodukter."
+    },
+    "4e9a01140a5cbe16": {
+      "id": "4e9a01140a5cbe16",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "lov om Norges Bank og pengevesenet",
+          "lovdata_id": "LOV-2019-06-21-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om utbetaling av deponerte bankinnskudd."
+    },
+    "4ee1734e46a409ec": {
+      "id": "4ee1734e46a409ec",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapporteringsplikt for operatører med operasjonstillatelse etter luftfartsloven."
+    },
+    "4f35448cde35bcff": {
+      "id": "4f35448cde35bcff",
+      "art": "intern",
+      "ansvarlig": "Digitaliseringsdirektoratet",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Godkjenning av bruksvilkår for Altinn-skytjenester er en administrativ tjeneste uten lovhjemmel."
+    },
+    "4fc9c1df33451c8f": {
+      "id": "4fc9c1df33451c8f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for medisinske produkter",
+      "hjemler": [
+        {
+          "lov": "apotekloven",
+          "lovdata_id": "LOV-2019-12-20-117",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Konsesjonsoppslag gir innsyn i apotekkonsesjoner, som forvaltes etter apotekloven."
+    },
+    "4fe4750eba90fcc6": {
+      "id": "4fe4750eba90fcc6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "yrkestransportloven",
+          "lovdata_id": "LOV-2002-06-21-45",
+          "paragraf": "9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av drosjesentral gis av fylkeskommunen etter yrkestransportloven."
+    }
+  }
+}

@@ -113,9 +113,9 @@
    "skjema": 563,
    "duplikater_fjernet": 0,
    "koblet": 44,
-   "aktor": 519,
-   "usikker": 0,
-   "aktor_sikker": 563,
+   "aktor": 431,
+   "usikker": 88,
+   "aktor_sikker": 475,
    "hjemmel_sikker": 44,
    "presisjon": {
     "aktor": {
@@ -129,12 +129,12 @@
      "dato": "2026-12-24"
     },
     "hjemmel": {
-     "riktige": 12,
-     "n": 25,
-     "presisjon": 0.48,
+     "riktige": 25,
+     "n": 50,
+     "presisjon": 0.5,
      "wilson95": [
-      0.3,
-      0.67
+      0.37,
+      0.63
      ],
      "dato": "2026-12-24"
     }
@@ -147,9 +147,9 @@
    "skjema": 649,
    "duplikater_fjernet": 0,
    "koblet": 39,
-   "aktor": 610,
-   "usikker": 0,
-   "aktor_sikker": 649,
+   "aktor": 577,
+   "usikker": 33,
+   "aktor_sikker": 616,
    "hjemmel_sikker": 39,
    "presisjon": {
     "aktor": {
@@ -163,12 +163,12 @@
      "dato": "2026-12-24"
     },
     "hjemmel": {
-     "riktige": 4,
-     "n": 25,
-     "presisjon": 0.16,
+     "riktige": 25,
+     "n": 50,
+     "presisjon": 0.5,
      "wilson95": [
-      0.06,
-      0.35
+      0.37,
+      0.63
      ],
      "dato": "2026-12-24"
     }

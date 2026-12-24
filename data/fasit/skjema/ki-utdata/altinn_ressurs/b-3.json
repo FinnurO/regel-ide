@@ -1,0 +1,323 @@
+{
+  "svar": {
+    "30c55f69a17f79b5": {
+      "id": "30c55f69a17f79b5",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§53"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§53 gir Kongen forskriftshjemmel om vergens og statsforvalterens rapporterings- og regnskapsplikt, men selve grunnlaget for avsluttende vergeregnskap ligger i forskrift, ikke i loven."
+    },
+    "31888b93ce91b5b0": {
+      "id": "31888b93ce91b5b0",
+      "hjemmel": "ja",
+      "valgt": [
+        "§12-10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 12-10 første ledd pålegger at forslag til reguleringsplan sendes på høring og legges ut til offentlig ettersyn, noe kommunen forestår."
+    },
+    "32b2a8ca00b75731": {
+      "id": "32b2a8ca00b75731",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Beskrivelsen viser at SSB krever opplysninger om omsetning, kostnader og investeringer, som er opplysningsplikt etter § 10 første ledd."
+    },
+    "3373f167ff3da693": {
+      "id": "3373f167ff3da693",
+      "hjemmel": "ja",
+      "valgt": [
+        "§14-12/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§14-12 annet ledd pålegger virksomheten og bemanningsforetaket å fremlegge dokumentasjon på tariffavtale og avtale med tillitsvalgte på forespørsel fra Arbeidstilsynet."
+    },
+    "3393dd8c9f925d36": {
+      "id": "3393dd8c9f925d36",
+      "hjemmel": "ja",
+      "valgt": [
+        "§52"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skjemaet gjelder utbetaling av midler ved opphør av vergemålet, som etter §52 skal gjøres av statsforvalteren (vergemålsmyndigheten), og Statens sivilrettsforvaltning er sentral vergemålsmyndighet etter §4."
+    },
+    "3447df240bba95ec": {
+      "id": "3447df240bba95ec",
+      "hjemmel": "ja",
+      "valgt": [
+        "§15-1/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§15-1 gir reglene for føring av skattemelding med merverdiavgift, og plikten til å innberette merverdiavgift er lagt til avgiftssubjektet under skattemyndighetenes forvaltning, ikke til utgiveren."
+    },
+    "34b302092997138f": {
+      "id": "34b302092997138f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§19e"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 19 e gir departementet myndighet til å gi dispensasjon fra taushetsplikten for helseopplysninger fra helseregistre, men skjemaet gjelder også pasientjournaler og ansvaret er foreslått lagt til Helsedirektoratet etter delegering."
+    },
+    "3504d679d88fda6e": {
+      "id": "3504d679d88fda6e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§4-6"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 4-6 gjelder undersøkelsesplanen, og direktoratet er myndighet etter § 4-3."
+    },
+    "3530a00dce6f184b": {
+      "id": "3530a00dce6f184b",
+      "hjemmel": "ja",
+      "valgt": [
+        "§20/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§20/ledd-1 gir ektefellen rett til å kreve separasjon, og myndigheten til å gi bevilling er lagt til statsforvalteren etter §27."
+    },
+    "36af0acf50c42a33": {
+      "id": "36af0acf50c42a33",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Skjemaet er et pålegg om å gi opplysninger til SSB, som er hjemlet i opplysningsplikten i § 10 første ledd og lagt til Statistisk sentralbyrå."
+    },
+    "37240503c470c20c": {
+      "id": "37240503c470c20c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§1",
+        "§2",
+        "§3"
+      ],
+      "begrunnelse": "Husdyravlsforskriften regulerer avl og handel med avlsdyr, men inneholder ingen bestemmelse om autorisasjon av seminteknikere/inseminører."
+    },
+    "378ef2996ffca082": {
+      "id": "378ef2996ffca082",
+      "hjemmel": "ja",
+      "valgt": [
+        "§26",
+        "§27"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Patentloven § 26 gir klageadgang på Patentstyrets avgjørelser til Klagenemnda og § 27 fastsetter klagefrist og gebyr til Patentstyret, som foreslått ansvarlig."
+    },
+    "37e2edd334f90052": {
+      "id": "37e2edd334f90052",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-4"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10/ledd-1 pålegger opplysningsplikt etter pålegg fra Statistisk sentralbyrå, og §10/ledd-4 gir byrået kompetanse til å fastsette måten opplysningene skal gis."
+    },
+    "382ab73ececd1199": {
+      "id": "382ab73ececd1199",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§16/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§20"
+      ],
+      "begrunnelse": "§ 16 gjelder SSBs databehandling på vegne av andre myndigheter, ikke innhenting av opplysninger fra foretak; grunnlaget ligger trolig i § 10 og tvangsmulkt i § 20."
+    },
+    "393276c6670d54a9": {
+      "id": "393276c6670d54a9",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§70/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§72",
+        "§73",
+        "§74"
+      ],
+      "begrunnelse": "§70 gjelder vilkår for valg til meddommer, ikke fritak, og fritaksbehandlingen hører under domstolledelsen, ikke kommunen alene."
+    },
+    "3951caca1533a15a": {
+      "id": "3951caca1533a15a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§3-1 første ledd gir Finanstilsynet kompetanse til å godkjenne statsautorisert revisor etter søknad, og den foreslåtte er Finanstilsynet."
+    },
+    "39a9e77f5261cbaa": {
+      "id": "39a9e77f5261cbaa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§22/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 22 første ledd gir ektefellene rett til å kreve skilsmisse etter to års samlivsbrudd, som er grunnlaget for søknaden, men utdraget sier ikke hvem som avgjør kravet."
+    },
+    "39febc5543f9157e": {
+      "id": "39febc5543f9157e",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§16-1",
+        "§9-1"
+      ],
+      "begrunnelse": "§ 16-1 og § 9-1 er forskriftsfullmakter og gir ikke selv grunnlaget for deklarasjonen, men kan være grunnlaget via forskrift."
+    },
+    "3a30a80534e24b80": {
+      "id": "3a30a80534e24b80",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§1-4",
+        "§2-10"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§1-4 og §2-10 gjelder konsesjonskrav og meldeplikt, men ikke den konkrete konsesjonsrapporten, og konsesjonsmyndigheten er departementet."
+    },
+    "3a345d5afee5f650": {
+      "id": "3a345d5afee5f650",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2-5",
+        "§4-1",
+        "§10-1"
+      ],
+      "begrunnelse": "§4-4 gjelder påslag i tariffen til energifondet og er ikke grunnlag for klage på nettselskap eller kraftleverandør; §2-5 om reguleringsmyndighet og klagenemnd kan være relevant."
+    },
+    "3ae418f9fc2056dc": {
+      "id": "3ae418f9fc2056dc",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "[§7]",
+        "[§9]"
+      ],
+      "begrunnelse": "Matloven § 23 gjelder Mattilsynets tilsyns- og vedtaksmyndighet, ikke registreringen eller godkjenningen av drikkevareproduksjon, som må følge av forskriftshjemlene i §§ 7 eller 9."
+    },
+    "3b523936bf1af32a": {
+      "id": "3b523936bf1af32a",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§9 regulerer innkalling til tjeneste, ikke svarskjemaet, og kompetansen ligger hos Sivilforsvarets myndigheter."
+    },
+    "3bc166b4de4c3857": {
+      "id": "3bc166b4de4c3857",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-1/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Finanstilsynsloven § 3-1 første ledd er en generell opplysnings- og rapporteringsplikt, men teksten i utdraget viser ikke at den gjelder registrering av sikkerhetsstillelser."
+    },
+    "3c4a06d94c60a719": {
+      "id": "3c4a06d94c60a719",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-5",
+        "§9-3"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Samme som S3: §9-5 og §9-3 er relevante for fosterhjemsgodkjenning, men grunnlaget for egenpresentasjonen finnes ikke i utdraget, og kompetansen ligger hos barnevernstjenesten i omsorgskommunen."
+    },
+    "3c5601d3ccfd3851": {
+      "id": "3c5601d3ccfd3851",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§19/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 19 første ledd er en forskriftshjemmel om registerføring og avlevering av offentlige bøker, ikke selv grunnlaget for den årlige statistikken."
+    },
+    "3c5fdb1d4dde5ef2": {
+      "id": "3c5fdb1d4dde5ef2",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§9-1",
+        "§15-3",
+        "§15-4"
+      ],
+      "begrunnelse": "Ingen av de viste bestemmelsene gir grunnlag for søknad om flyging i spesifikk kategori med ubemannet luftfartøy; det følger trolig av forskrift gitt med hjemmel i §9-1 eller §15-4."
+    },
+    "3d618daf7d5f3c8a": {
+      "id": "3d618daf7d5f3c8a",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§27"
+      ],
+      "begrunnelse": "Arbeidsmarkedsloven regulerer utleie av arbeidstakere i § 27, men ingen bestemmelse i utdraget gjelder årlig bekreftelse av godkjenning som bemanningsforetak."
+    },
+    "3e0a1d8d31449028": {
+      "id": "3e0a1d8d31449028",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§5-1/ledd-1 gir retten til innsyn i journal, men teksten legger retten til pasienten og brukeren, ikke til den foreslåtte ansvarlige."
+    },
+    "3eb11167ad0bdeef": {
+      "id": "3eb11167ad0bdeef",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§38"
+      ],
+      "begrunnelse": "Markedsføringsloven regulerer ikke tildeling av 5-sifrede numre; en slik ordning må bygge på annet regelverk enn det som er vist."
+    },
+    "3fee9a582b534714": {
+      "id": "3fee9a582b534714",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1",
+        "§10/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 10 gir Statistisk sentralbyrå hjemmel til å pålegge opplysningsplikt, som er grunnlaget for rapporteringsskjemaet."
+    }
+  }
+}

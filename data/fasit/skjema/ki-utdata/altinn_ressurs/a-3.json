@@ -1,0 +1,373 @@
+{
+  "svar": {
+    "30d0f4d44f327952": {
+      "id": "30d0f4d44f327952",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "16",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Obligatorisk oppgaveplikt til SSB for statistikkproduksjon."
+    },
+    "323a1fcc86fe7ae6": {
+      "id": "323a1fcc86fe7ae6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "ekteskapsloven",
+          "lovdata_id": "LOV-1991-07-04-47",
+          "paragraf": "20",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om separasjon fra ektefelle behandles av statsforvalteren etter ekteskapsloven."
+    },
+    "3321342f9d1c72ab": {
+      "id": "3321342f9d1c72ab",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering av opplysninger til SSB på lovpålagt grunnlag."
+    },
+    "33849bfd84de1455": {
+      "id": "33849bfd84de1455",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "verdipapirhandelloven",
+          "lovdata_id": "LOV-2007-06-29-75",
+          "paragraf": "17-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om unntak fra rapporteringsplikten med direkte lovhenvisning til verdipapirhandelloven § 17-1."
+    },
+    "339fa66abf026965": {
+      "id": "339fa66abf026965",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "18-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om Arbeidstilsynets samtykke til byggetiltak med arbeidsplasser."
+    },
+    "34b74b4f8d6fcb3b": {
+      "id": "34b74b4f8d6fcb3b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "foretaksregisterloven",
+          "lovdata_id": "LOV-1985-06-21-78",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Signeringsoppgave til Samordnet registermelding behandles av Brønnøysundregistrene etter foretaksregisterloven."
+    },
+    "35bdbb434f0b83bd": {
+      "id": "35bdbb434f0b83bd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nordre Follo kommune",
+      "hjemler": [
+        {
+          "lov": "barnehageloven",
+          "lovdata_id": "LOV-2005-06-17-64",
+          "paragraf": "46",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage over vedtak om barnehageplass etter barnehageloven."
+    },
+    "37b92a013ff35ecc": {
+      "id": "37b92a013ff35ecc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Oppgaveplikt til SSB om produksjon og omsetning."
+    },
+    "388b97ee32619885": {
+      "id": "388b97ee32619885",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "15",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Virksomheter skal melde inn helsepersonell til Helsedirektoratet etter helsepersonelloven."
+    },
+    "38a78edb78011bf0": {
+      "id": "38a78edb78011bf0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": "LOV-2023-06-09-30",
+          "paragraf": "6-31",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilrettelegging av eksamen for 10. klasse behandles av fylkeskommunen etter opplæringslova."
+    },
+    "398738cfb47a552b": {
+      "id": "398738cfb47a552b",
+      "art": "tilskudd",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering på tilskudd til svømming i barnehager bygger på tilskuddsordning, ikke lov eller forskrift."
+    },
+    "39d06281c2de5e48": {
+      "id": "39d06281c2de5e48",
+      "art": "tilskudd",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering på tilskudd til kompetanse- og tjenesteutvikling bygger typisk på tilskuddsordning og budsjettvedtak, ikke lovhjemmel."
+    },
+    "3b654fd9078a7cca": {
+      "id": "3b654fd9078a7cca",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "barnehageloven",
+          "lovdata_id": "LOV-2005-06-17-64",
+          "paragraf": "24",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Helseerklæring før barnehagestart er krav etter barnehageloven, behandles av kommunen."
+    },
+    "3bcf55b24e0e00a9": {
+      "id": "3bcf55b24e0e00a9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "fylkeskommunen",
+      "hjemler": [
+        {
+          "lov": "yrkestransportloven",
+          "lovdata_id": "LOV-2002-06-21-45",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Drosjeløyve gis av fylkeskommunen etter yrkestransportloven."
+    },
+    "3d27faa750febbf6": {
+      "id": "3d27faa750febbf6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "dyrevelferdsloven",
+          "lovdata_id": "LOV-2009-06-19-97",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning som dyretransportør eller av transportmiddel etter dyrevelferdsloven."
+    },
+    "3d3ccee24e1231e0": {
+      "id": "3d3ccee24e1231e0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "CRR-forskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Innrapportering av EBA/XBRL-regnskapsdata til Finanstilsynet, nærmere hjemmel usikker."
+    },
+    "3d76d988e6278063": {
+      "id": "3d76d988e6278063",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering av opplysninger til SSB på lovpålagt grunnlag."
+    },
+    "3d831aaf2504e1cd": {
+      "id": "3d831aaf2504e1cd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Spesialistgodkjenning gis av Helsedirektoratet med hjemmel i helsepersonelloven § 48."
+    },
+    "3d8dff305b861cf0": {
+      "id": "3d8dff305b861cf0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nordre Follo kommune",
+      "hjemler": [
+        {
+          "lov": "opplæringslova",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjema om logopedi ved kommunal skole gjelder kommunens ansvar for spesialundervisning etter opplæringslova."
+    },
+    "3da391bf519bd2a2": {
+      "id": "3da391bf519bd2a2",
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Kodebruker er en tilgangs- eller innloggingsressurs uten beskrivelse og uten kjent lovhjemmel."
+    },
+    "3dbca1d0ad852fe6": {
+      "id": "3dbca1d0ad852fe6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "dyrehelseforskriften",
+          "lovdata_id": "FOR-2017-04-19-465",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om autorisasjon som veterinær hos Mattilsynet; usikker på hjemmel."
+    },
+    "3e04d58aee7cccb5": {
+      "id": "3e04d58aee7cccb5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "konkursloven",
+          "lovdata_id": "LOV-1984-06-08-58",
+          "paragraf": "147",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innberetning av utlodning i konkursbo til Brønnøysundregistrene."
+    },
+    "3e59a8b7ba86943c": {
+      "id": "3e59a8b7ba86943c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for mineralforvaltning",
+      "hjemler": [
+        {
+          "lov": "mineralloven",
+          "lovdata_id": "LOV-2009-06-19-101",
+          "paragraf": "31",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Plikt til å varsle myndighetene om leting etter mineraler etter mineralloven."
+    },
+    "3eb3421348c9e828": {
+      "id": "3eb3421348c9e828",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "barnehageloven",
+          "lovdata_id": "LOV-2005-06-17-64",
+          "paragraf": "24",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Dokumentasjon til barnehageopptak inngår i kommunens opptaksbehandling etter barnehageloven."
+    },
+    "3edce0c4a78e8c63": {
+      "id": "3edce0c4a78e8c63",
+      "art": "tilskudd",
+      "ansvarlig": "Norges vassdrags- og energidirektorat",
+      "hjemler": [
+        {
+          "lov": "energiloven",
+          "lovdata_id": "LOV-1990-06-29-50",
+          "paragraf": "9",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om kostnadsdekning av FoU for nettselskaper behandles av NVE etter energiloven."
+    },
+    "3f4fc3b2d72343ae": {
+      "id": "3f4fc3b2d72343ae",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "2-4",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Arbeidstakeres rett til å varsle om kritikkverdige forhold på arbeidsplassen etter arbeidsmiljøloven kapittel 2A."
+    }
+  }
+}

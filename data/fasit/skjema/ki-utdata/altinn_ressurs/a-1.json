@@ -1,0 +1,449 @@
+{
+  "svar": {
+    "10bdbc66b2bdb308": {
+      "id": "10bdbc66b2bdb308",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "18",
+          "ledd": null
+        },
+        {
+          "lov": "brann- og redningsvesenforskriften",
+          "lovdata_id": "FOR-2021-09-15-2755",
+          "paragraf": "36",
+          "ledd": 2
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "DSB godkjenner utenlandske yrkeskvalifikasjoner for brann- og feiertjenester etter brann- og eksplosjonsvernloven med forskrift."
+    },
+    "10d183af308cc366": {
+      "id": "10d183af308cc366",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "5-6",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Egenerklæring for fullmektig i skatteforhold etter skatteforvaltningsloven."
+    },
+    "113a62cb1c728ffb": {
+      "id": "113a62cb1c728ffb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "forurensningsforskriften",
+          "lovdata_id": "FOR-2004-06-01-931",
+          "paragraf": "14-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Varsel om akutte utslipp fra avløpsanlegg er meldeplikt etter forurensningsforskriften kap. 14."
+    },
+    "117755d9d17b42ce": {
+      "id": "117755d9d17b42ce",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Svar på innkalling til sivilforsvarstjeneste etter sivilbeskyttelsesloven."
+    },
+    "11775aa9f19617ad": {
+      "id": "11775aa9f19617ad",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "4-5",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Ettersending av dokumentasjon til søknad om asbesttillatelse inngår i Arbeidstilsynets godkjenningsbehandling."
+    },
+    "1469b2f54d97e926": {
+      "id": "1469b2f54d97e926",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finanstilsynsloven",
+          "lovdata_id": "LOV-2024-06-21-41",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Engasjementsrapportering til Finanstilsynet med lovhenvisning til finanstilsynsloven § 3-1."
+    },
+    "1562771a80a5be02": {
+      "id": "1562771a80a5be02",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "12-11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av reguleringsplanforslag inngår i kommunens saksbehandling etter plan- og bygningsloven."
+    },
+    "16c334edc7d35edc": {
+      "id": "16c334edc7d35edc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "39",
+          "ledd": null
+        },
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Vergen søker statsforvalterens godkjenning av disposisjoner etter vergemålsloven § 39."
+    },
+    "16f00de81451c899": {
+      "id": "16f00de81451c899",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Henvendelse til godkjenningsordningen for renhold, knyttet til Arbeidstilsynets godkjenningsordning, men usikker på hjemmel."
+    },
+    "16f7c72d27c813cf": {
+      "id": "16f7c72d27c813cf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsetjenesteloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "5-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om refusjon av helseutgifter er en søknad om ytelse behandlet av Helfo under Helsedirektoratet."
+    },
+    "171032808435e9ae": {
+      "id": "171032808435e9ae",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens Sivilrettsforvaltning",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig vergeregnskap med fullstendighetserklæring inngår i vergemålsforvaltningen etter vergemålsloven."
+    },
+    "17a116e3bd614446": {
+      "id": "17a116e3bd614446",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "9",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "SSB har lovpålagt oppgaveplikt for statistikk etter statistikkloven."
+    },
+    "17ec1b4907a8c0ab": {
+      "id": "17ec1b4907a8c0ab",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges Bank",
+      "hjemler": [
+        {
+          "lov": "lov om Norges Bank og pengevesenet",
+          "lovdata_id": "LOV-2019-06-21-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om utbetaling av deponerte forsikringsoppgjør."
+    },
+    "18ee252961eff490": {
+      "id": "18ee252961eff490",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finanstilsynsloven",
+          "lovdata_id": "LOV-2024-06-21-41",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Kvartalsvis rapportering til Finanstilsynet etter tilsynslovgivningen, men hjemmelen er ikke presisert."
+    },
+    "18f202655f9f00c2": {
+      "id": "18f202655f9f00c2",
+      "art": "intern",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Registrering av tiltak i digitaliseringsstrategien er et internt/administrativt skjema uten rettslig hjemmel."
+    },
+    "193a2f397caba2b2": {
+      "id": "193a2f397caba2b2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "vergemålsloven",
+          "lovdata_id": "LOV-2010-03-26-9",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Endring i digital vergefullmakt gjelder vergemål og behandles av Statens sivilrettsforvaltning."
+    },
+    "198687b54bc29704": {
+      "id": "198687b54bc29704",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Energidepartementet",
+      "hjemler": [
+        {
+          "lov": "havenergilova",
+          "lovdata_id": "LOV-2010-06-04-21",
+          "paragraf": "13",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tildeling av prosjektområde er enkeltvedtak etter havenergilova."
+    },
+    "1ae6ca5dc20e19d9": {
+      "id": "1ae6ca5dc20e19d9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for byggkvalitet",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "23",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Ansvarsrett for tiltak etter plan- og bygningsloven."
+    },
+    "1bd8380dabdb66f5": {
+      "id": "1bd8380dabdb66f5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "18-6",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenningsordning for bilpleievirksomheter med plikt til jevnlig å bekrefte at kravene fortsatt oppfylles, etter arbeidsmiljøloven kapittel 18."
+    },
+    "1bfd260ee88f414b": {
+      "id": "1bfd260ee88f414b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "8-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering om roller og egnethetsvurderinger inngår i Finanstilsynets konsesjons- og tilsynsbehandling."
+    },
+    "1c8b68705ee6514e": {
+      "id": "1c8b68705ee6514e",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nordre Follo kommune",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "18",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om helsepersonell med autorisasjon i privat virksomhet er en rapporteringsplikt til kommunen etter helsepersonelloven."
+    },
+    "1cd679bc67320362": {
+      "id": "1cd679bc67320362",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Deklarasjon/melding om farlig gods til Luftfartstilsynet etter luftfartsregelverket."
+    },
+    "1ce18a040eb38d3c": {
+      "id": "1ce18a040eb38d3c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "SSB kan pålegge oppgaveplikt til statistikk etter statistikkloven."
+    },
+    "1dece696ca901a1f": {
+      "id": "1dece696ca901a1f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "tolloven",
+          "lovdata_id": "LOV-2007-12-21-119",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "merverdiavgiftsloven",
+          "lovdata_id": "LOV-2009-06-19-58",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om fritak for tollavgift og merverdiavgift ved innførsel av arvegods."
+    },
+    "1dfb4c03d0dbc5ad": {
+      "id": "1dfb4c03d0dbc5ad",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkvernsloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig oppgaveplikt til SSB for medlemstall og arbeidskonflikter følger av statistikkvernsloven."
+    },
+    "1e150975a59c9368": {
+      "id": "1e150975a59c9368",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "patentloven",
+          "lovdata_id": "LOV-1967-12-15-9",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "varemerkeloven",
+          "lovdata_id": "LOV-2010-03-26-8",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Bestilling av forundersøkelse og oppdrag er en avgiftsbelagt tjeneste fra Patentstyret knyttet til patent- og varemerkerettigheter."
+    },
+    "1eae3e02dd1e3d7f": {
+      "id": "1eae3e02dd1e3d7f",
+      "art": "informasjon",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Oppstartsveileder for aksjeselskap er en informasjonsside, ikke et søknadsskjema."
+    },
+    "1f0c6d89bbdc1851": {
+      "id": "1f0c6d89bbdc1851",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "tolloven",
+          "lovdata_id": "LOV-2007-12-21-119",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tollregistrert kunde-ID for deklarering hos Tolletaten."
+    },
+    "1f2a92667fff4c30": {
+      "id": "1f2a92667fff4c30",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens arbeidsmiljøinstitutt",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "22-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering til Arbeidstilsynets tilsynsdata, uklart hjemmelsgrunnlag."
+    }
+  }
+}

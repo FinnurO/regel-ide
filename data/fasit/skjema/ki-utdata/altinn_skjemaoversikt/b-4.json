@@ -1,0 +1,357 @@
+{
+  "svar": {
+    "4043bd0c2d141edc": {
+      "id": "4043bd0c2d141edc",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Tannpleier omfattes av autorisasjonsordningen i § 48 første ledd, og Helsedirektoratet gir autorisasjon etter § 53."
+    },
+    "40bc0221994dd1b4": {
+      "id": "40bc0221994dd1b4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§33"
+      ],
+      "begrunnelse": "§23/ledd-1 gir Mattilsynet tilsyns- og vedtakskompetanse, men selve godkjenningsplikten for virksomheter i fiskeindustrien følger av forskrift gitt med hjemmel i bl.a. §33."
+    },
+    "40f95ba99166570c": {
+      "id": "40f95ba99166570c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§6b",
+        "§4",
+        "§4b"
+      ],
+      "begrunnelse": "§5 gjelder opplysningsplikt etter pålegg, ikke melding om farlige produkter; meldeplikten ligger i §6b."
+    },
+    "40fdb94453e093ab": {
+      "id": "40fdb94453e093ab",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§30a"
+      ],
+      "begrunnelse": "§ 30a gjelder erstatningskrav ved byggegrenser, ikke søknad om arbeidsvarsling."
+    },
+    "423bdf3af5d3615d": {
+      "id": "423bdf3af5d3615d",
+      "hjemmel": "delvis",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§10",
+        "§11",
+        "§17"
+      ],
+      "begrunnelse": "Utdraget gir ikke grunnlaget for den årlige KOSTRA-rapporteringen; opplysnings- og meldeplikt samt Statistisk sentralbyrås oppgaver ligger i oversikten."
+    },
+    "42f1a7cb6f956219": {
+      "id": "42f1a7cb6f956219",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§31/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§31/ledd-1 gir Kongen kompetanse til å bestemme sentral tilsynsmyndighet, men utdraget inneholder ingen bestemmelse om godkjenning av profesjonelle pyroteknikere."
+    },
+    "433194ccb0e87fda": {
+      "id": "433194ccb0e87fda",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§48a/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Søknad om autorisasjon har grunnlag i vilkårene i § 48 a, og kompetansen til å gi autorisasjon ligger etter § 53 hos Helsedirektoratet."
+    },
+    "43b274c383841f29": {
+      "id": "43b274c383841f29",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§8",
+        "§11",
+        "§12"
+      ],
+      "begrunnelse": "§ 14a gjelder gebyr for søknadsbehandling, mens grunnlaget for godkjenning som elektroreparatør ligger i § 8 og § 11/§ 12."
+    },
+    "43f95d5439159fcf": {
+      "id": "43f95d5439159fcf",
+      "hjemmel": "ja",
+      "valgt": [
+        "§2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Forskriftens § 2 første ledd fastsetter gebyr for behandling av søknad om autorisasjon og lisens, og Helsedirektoratet er mottaker av gebyret etter § 5."
+    },
+    "4411b7ef1d32775d": {
+      "id": "4411b7ef1d32775d",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§14a/ledd-1",
+        "§14a/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§11",
+        "§12"
+      ],
+      "begrunnelse": "§14a gjelder bare gebyr for godkjenning og forhåndskontroll av yrkeskvalifikasjoner hos Direktoratet for samfunnssikkerhet og beredskap, mens selve godkjenningsgrunnlaget ligger i §11 og §12 i oversikten."
+    },
+    "44d2a5addaa38868": {
+      "id": "44d2a5addaa38868",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Ingen av bestemmelsene i forsikringsvirksomhetsloven omhandler beregning eller rapportering av solvensmarginkrav og -kapital for skadeforsikringsselskaper."
+    },
+    "4733c12f3ff253e8": {
+      "id": "4733c12f3ff253e8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Provisorfarmasøyt er nevnt i autorisasjonsordningen i § 48/ledd-1, og Helsedirektoratet gir autorisasjon etter § 53."
+    },
+    "47b1c3ac5082f758": {
+      "id": "47b1c3ac5082f758",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6-4/ledd-1"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 6-4 første ledd gir innholdskravene til søknad om driftskonsesjon, men utdraget sier ikke hvem som avgjør søknaden."
+    },
+    "4863211fed1944c2": {
+      "id": "4863211fed1944c2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13-1/ledd-1",
+        "§13-4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Skatteforvaltningsloven § 13-1 og § 13-4 regulerer klage over enkeltvedtak og klagefrist, men skjemaet gjelder klage over tvangsmulkt og overtredelsesgebyr som ikke er særskilt hjemlet i utdraget."
+    },
+    "495ac983efb4b909": {
+      "id": "495ac983efb4b909",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§18a"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§18d",
+        "§18b"
+      ],
+      "begrunnelse": "§ 18a stiller krav til kvalifikasjoner for brann- og redningspersonell, men utdraget inneholder ingen bestemmelse om søknad om godkjenning av brannkonstabel."
+    },
+    "49a603a5c54045f7": {
+      "id": "49a603a5c54045f7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9-2"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§9-13",
+        "§4-11",
+        "§2-1"
+      ],
+      "begrunnelse": "§9-2 definerer realisasjon, som er relevant for skjemaet, men utdraget inneholder ingen bestemmelse om opplysningsplikt ved realisasjon av landbrukseiendom eller om Skatteetatens kompetanse."
+    },
+    "4aed0d169732cc84": {
+      "id": "4aed0d169732cc84",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§28",
+        "§264",
+        "§329"
+      ],
+      "begrunnelse": "Straffeprosessloven har regler om oversendelse av saksdokumenter til parter og forsvarer, men ingen bestemmelse om elektronisk forsendelse via Altinn."
+    },
+    "4b20301a37a67c08": {
+      "id": "4b20301a37a67c08",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§1-4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§1-4/ledd-1 er en myndighetsforskriftshjemmel og sier ikke selv noe om oppsigelse av frekvenstillatelse."
+    },
+    "4ba8ee281e14e310": {
+      "id": "4ba8ee281e14e310",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [
+        "§36a"
+      ],
+      "begrunnelse": "Refusjon av vektårsavgift reguleres ikke i vegtrafikkloven; §36a gjelder gebyr for overtredelse av vektbestemmelser, ikke refusjon."
+    },
+    "4bace7f151aa42d2": {
+      "id": "4bace7f151aa42d2",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 48a gir vilkårene for autorisasjon etter søknad, og § 53 legger tildelingen til Helsedirektoratet."
+    },
+    "4bb51d1cc1098916": {
+      "id": "4bb51d1cc1098916",
+      "hjemmel": "ja",
+      "valgt": [
+        "§63/ledd-3"
+      ],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "§ 63 tredje ledd gir Patentstyret kompetanse til å godkjenne organisasjon som opptakssentral på grunnlag av representasjon og egnethet."
+    },
+    "4c5a9e08ad293995": {
+      "id": "4c5a9e08ad293995",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-31",
+        "§10-32"
+      ],
+      "begrunnelse": "Bestemmelsene regulerer skatteplikt og beregning av gevinst og tap, ikke plikten til å levere aksjeoppgave."
+    },
+    "4c645ed8d4b885a5": {
+      "id": "4c645ed8d4b885a5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§12"
+      ],
+      "begrunnelse": "Ingen av de oppgitte paragrafene omtaler fornyelse av tillatelse til 70/80 GHz radiolinje; §12 om punkt-til-punkt dataforbindelser er bare beslektet."
+    },
+    "4cb593215f1abed7": {
+      "id": "4cb593215f1abed7",
+      "hjemmel": "ja",
+      "valgt": [
+        "§32"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§32 hjemler dispensasjon fra bestemmelser etter matloven, og tilsynsmyndigheten utøves av Mattilsynet der dispenser gjelder dyrehelse ved import av kjæledyr."
+    },
+    "4d4283d42fac645b": {
+      "id": "4d4283d42fac645b",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§16/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§16/ledd-3 gir departementet forskriftshjemmel om bemanning og kvalifikasjoner ved nødalarmeringssentraler, men ikke selve søknadsgrunnlaget for operatører."
+    },
+    "4d4ee15ff4a8a6af": {
+      "id": "4d4ee15ff4a8a6af",
+      "hjemmel": "ja",
+      "valgt": [
+        "§19a"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§19a regulerer periodisk kjøretøykontroll og godkjenning av kontrollorganer, og ordningen er lagt under departementets forskriftskompetanse."
+    },
+    "4da808c2b7a0da6f": {
+      "id": "4da808c2b7a0da6f",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "Utdraget fra naturskadeloven gjelder kommunens tiltak mot naturskader og inneholder ingen bestemmelse om taksering eller Landbruksdirektoratets rolle."
+    },
+    "4ed2bbe63950c0b2": {
+      "id": "4ed2bbe63950c0b2",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11",
+        "§29a"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Bestemmelsene gir Kongen/forskrift regler om unntak for utrykningskjøretøys fører og om kompetansebevis for utrykningskjøring, men ikke selve søknadsgrunnlaget for førerbeviset, som fastsettes i forskrift."
+    },
+    "4f280fc25a090e62": {
+      "id": "4f280fc25a090e62",
+      "hjemmel": "ja",
+      "valgt": [
+        "§22-3/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 22-3 gir arbeidsgiver rett til å få ytelsen utbetalt til seg, og skjemaet brukes til å oppgi kontonummer for slik utbetaling fra Arbeids- og velferdsetaten."
+    },
+    "4f80f1878293c2e6": {
+      "id": "4f80f1878293c2e6",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§57",
+        "§36",
+        "§44"
+      ],
+      "begrunnelse": "Ingen bestemmelse i utdraget gir grunnlag for innhenting av lønnsomhetsopplysninger fra fiskeflåten; § 57 om opplysningsplikt om fartøysdrift er nærmest."
+    },
+    "4fb70b714db26cda": {
+      "id": "4fb70b714db26cda",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§10-4",
+        "§10-3",
+        "§10-18"
+      ],
+      "begrunnelse": "Petroleumsloven har ingen bestemmelse om aktivitetsrapport for bemannede undervannsoperasjoner; nærmest er opplysnings- og tilsynsbestemmelsene i § 10-4 og § 10-3."
+    },
+    "4fd4e041a35e1c1e": {
+      "id": "4fd4e041a35e1c1e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§1-8/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§6-2",
+        "§6-3",
+        "§6-4"
+      ],
+      "begrunnelse": "§1-8 gjelder samordning av saksbehandling og dialogmøte, mens selve grunnlaget for driftskonsesjon ved uttak over 10 000 m3 ligger i §6-2 og søknadsbestemmelsene."
+    }
+  }
+}

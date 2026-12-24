@@ -1,0 +1,483 @@
+{
+  "svar": {
+    "500133e82ca45ab8": {
+      "id": "500133e82ca45ab8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "politiet",
+      "hjemler": [
+        {
+          "lov": "våpenloven",
+          "lovdata_id": "LOV-2018-06-20-31",
+          "paragraf": "24",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering om kjøp, salg og utlån av kontrollpliktige våpen for forhandlere."
+    },
+    "507b6020e093a871": {
+      "id": "507b6020e093a871",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig rapportering til SSB med hjemmel i statistikkloven."
+    },
+    "50fb8f2f5d6de3d5": {
+      "id": "50fb8f2f5d6de3d5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon og lisens som helsepersonell etter helsepersonelloven."
+    },
+    "5214437f73680b0f": {
+      "id": "5214437f73680b0f",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til reindriftsanlegg; ordningen bygger på budsjettvedtak, ikke klar lovhjemmel."
+    },
+    "52d3123b5876d8de": {
+      "id": "52d3123b5876d8de",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "3-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse til å drive kredittforetak gis av Finanstilsynet etter finansforetaksloven."
+    },
+    "53ff6e943070c1ba": {
+      "id": "53ff6e943070c1ba",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "kornloven",
+          "lovdata_id": "LOV-2003-06-20-50",
+          "paragraf": "4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av korndata fra næringsaktører til Landbruksdirektoratet etter kornloven."
+    },
+    "544cf6bc95f1ddbd": {
+      "id": "544cf6bc95f1ddbd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeids- og velferdsetaten (Nav)",
+      "hjemler": [
+        {
+          "lov": "folketrygdloven",
+          "lovdata_id": "LOV-1997-02-28-19",
+          "paragraf": "13-14",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Arbeidsgivers meldeplikt om yrkesskade etter folketrygdloven."
+    },
+    "5524952ca5665a95": {
+      "id": "5524952ca5665a95",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "13-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på vedtak fra Skatteetaten knyttet til rapportering med organisasjonsnummer."
+    },
+    "5581d6f6be9c63ae": {
+      "id": "5581d6f6be9c63ae",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som lege behandles av Helsedirektoratet etter helsepersonelloven."
+    },
+    "5588173cd289c50d": {
+      "id": "5588173cd289c50d",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Refusjon av kommunale utgifter til jegerprøven er en søknad om tilskudd/refusjon, trolig på budsjettvedtak uten nærmere lovhjemmel."
+    },
+    "5632357ae173286e": {
+      "id": "5632357ae173286e",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "forskrift om tilskudd til tiltak i beiteområder",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tilskudd der vilkårene er angitt i forskrift om tilskudd til tiltak i beiteområder."
+    },
+    "570d83f5d4e2bd60": {
+      "id": "570d83f5d4e2bd60",
+      "art": "annet",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Kontaktskjema til Innkrevingsmyndigheten er en generell henvendelse uten egen hjemmel."
+    },
+    "57617e3b9ca9ae37": {
+      "id": "57617e3b9ca9ae37",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Bestilling av utskrift av skattemelding og skatteoppgjør fra Skatteetaten, hjemlet i skatteforvaltningsloven."
+    },
+    "58c08283a437802b": {
+      "id": "58c08283a437802b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Fiskeridirektoratet",
+      "hjemler": [
+        {
+          "lov": "akvakulturloven",
+          "lovdata_id": "LOV-2005-06-17-79",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Innrapportering av lønnsomhetsdata for et utvalg oppdrettsvirksomheter."
+    },
+    "58fa621a90b4cccc": {
+      "id": "58fa621a90b4cccc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "vegtrafikkloven",
+          "lovdata_id": "LOV-1965-06-18-4",
+          "paragraf": "19",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om personlig bilskilt er en tillatelse etter vegtrafikkloven."
+    },
+    "5933af81af6046eb": {
+      "id": "5933af81af6046eb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "revisorloven",
+          "lovdata_id": "LOV-2020-11-27-128",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om konsesjon som statsautorisert regnskapsfører behandles av Finanstilsynet etter regnskapsførerloven."
+    },
+    "5949985999c62c6f": {
+      "id": "5949985999c62c6f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges vassdrags- og energidirektorat (NVE)",
+      "hjemler": [
+        {
+          "lov": "energiloven",
+          "lovdata_id": "LOV-1990-06-29-50",
+          "paragraf": "7-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Plikt til energimerking av bygninger etter energiloven."
+    },
+    "59641d47ebf17a2b": {
+      "id": "59641d47ebf17a2b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "vegforskriftsforskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om personlig godkjenning som teknisk leder ved kjøretøyverksted hos Statens vegvesen."
+    },
+    "599fe8318fbb5f1a": {
+      "id": "599fe8318fbb5f1a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "tapsgarantiforskriften",
+          "lovdata_id": "FOR-1993-12-16-1250",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Rapportering av tapsavsetninger og tap på utlån og garantier til Finanstilsynet."
+    },
+    "5a74bc979cb54c47": {
+      "id": "5a74bc979cb54c47",
+      "art": "informasjon",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Innsynstjeneste for egne opplysninger i Jegerregisteret."
+    },
+    "5a80a4333b81c211": {
+      "id": "5a80a4333b81c211",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av bergsprengningsleder sendt til DSB etter brann- og eksplosjonsvernregelverket."
+    },
+    "5a80bfbfe124e80b": {
+      "id": "5a80bfbfe124e80b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om godkjenning av bergsprenger sendt til DSB etter brann- og eksplosjonsvernregelverket."
+    },
+    "5a951875d632eb40": {
+      "id": "5a951875d632eb40",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Klage på vedtak om tvangsmulkt og overtredelsesgebyr fra Skatteetaten; usikkert hvilken bestemmelse."
+    },
+    "5b0b79c5043c5f7c": {
+      "id": "5b0b79c5043c5f7c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "pasientskadeloven",
+          "lovdata_id": "LOV-2001-06-15-53",
+          "paragraf": "8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av private helsetjenester i NPEs register etter pasientskadeloven."
+    },
+    "5b0d1e88e9da892d": {
+      "id": "5b0d1e88e9da892d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "genteknologiloven",
+          "lovdata_id": "LOV-1993-04-02-38",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utsetting av GMO er en tillatelse etter genteknologiloven, men paragraf er usikker."
+    },
+    "5b786b66e894fdbe": {
+      "id": "5b786b66e894fdbe",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "dyrevelferdsloven",
+          "lovdata_id": "LOV-2009-06-19-97",
+          "paragraf": "5",
+          "ledd": null
+        },
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Meldepliktig hendelse med angitte hjemler i dyrevelferdsloven og matloven."
+    },
+    "5c9aa29b2dcfec5f": {
+      "id": "5c9aa29b2dcfec5f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "dyrevelferdsloven",
+          "lovdata_id": "LOV-2009-06-19-97",
+          "paragraf": "29",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om godkjenning som dyrepleier behandles av Mattilsynet, men hjemmelen er usikker."
+    },
+    "5cfc773e73072be0": {
+      "id": "5cfc773e73072be0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Energidepartementet",
+      "hjemler": [
+        {
+          "lov": "forskrift om leveringsberedskap for petroleumsprodukter",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering av råolieforsyningsomkostninger fra raffinerier er en rapporteringsplikt, men presis hjemmel er usikker."
+    },
+    "5dd246dbfe18f238": {
+      "id": "5dd246dbfe18f238",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om utsatt frist for skattemelding etter skatteforvaltningsloven, men paragraf er usikker."
+    },
+    "5ea5adfd4f430af5": {
+      "id": "5ea5adfd4f430af5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tredjepartsopplysninger som vedlegg er rapporteringsplikt etter skatteforvaltningsloven, levert til Skatteetaten."
+    },
+    "5f0a2eb149103c1d": {
+      "id": "5f0a2eb149103c1d",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om tilskudd til avløsning ved sykdom og fødsel m.m.",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd som bygger på egen tilskuddsforskrift."
+    },
+    "5f1c48e1bb1130e7": {
+      "id": "5f1c48e1bb1130e7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for strålevern og atomsikkerhet",
+      "hjemler": [
+        {
+          "lov": "strålevernloven",
+          "lovdata_id": "LOV-2000-05-12-36",
+          "paragraf": "5",
+          "ledd": null
+        },
+        {
+          "lov": "strålevernforskriften",
+          "lovdata_id": "FOR-2010-10-29-1380",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Meldeplikt for virksomheter som tilbyr solarier til kosmetisk bruk."
+    },
+    "5f1dcce99afda0c8": {
+      "id": "5f1dcce99afda0c8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalteren",
+      "hjemler": [
+        {
+          "lov": "steriliseringsloven",
+          "lovdata_id": "LOV-1977-06-03-57",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av private sykehus for sterilisering etter steriliseringsloven, behandles av statsforvalteren."
+    }
+  }
+}

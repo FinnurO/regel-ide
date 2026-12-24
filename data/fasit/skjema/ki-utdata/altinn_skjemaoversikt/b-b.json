@@ -1,0 +1,296 @@
+{
+  "svar": {
+    "b027ada2e299bdb1": {
+      "id": "b027ada2e299bdb1",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§14"
+      ],
+      "begrunnelse": "§6 er forskriftshjemmel for melding, mens selve meldingsplikten for solarier følger av strålevernforskriften (jf. §14-overskriften)."
+    },
+    "b120a6d439208330": {
+      "id": "b120a6d439208330",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§43"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i utdraget nevner scenepyrotekniker eller søknad om godkjenning; slikt virkeområde må trolig følge av forskrift gitt med hjemmel i §43, og teksten sier ikke hvem som utøver kompetansen."
+    },
+    "b1e329c92edc6805": {
+      "id": "b1e329c92edc6805",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7/ledd-1",
+        "§35/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Bestemmelsene om beregning og rapportering til Finanstilsynet er relevante, men den konkrete kvartalsrapporteringen for tredjelandsfilialer har ikke et uttrykkelig grunnlag i utdraget; Finanstilsynet er riktig mottaker."
+    },
+    "b21da8492e3aea81": {
+      "id": "b21da8492e3aea81",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-7/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 10-7/ledd-1 gir registermyndigheten rett til å utstede bostedsattest, som er grunnlaget for skattemessig bostedsbekreftelse, og registermyndigheten utøves etter delegering av Skatteetaten."
+    },
+    "b28e16304c222407": {
+      "id": "b28e16304c222407",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§11"
+      ],
+      "begrunnelse": "§12 annet ledd gir adgang til å fastsette meldeplikt i forskrift for vernskog, men kompetansen ligger hos statsforvaltaren, ikke Landbruksdirektoratet."
+    },
+    "b2ce258a8362bb69": {
+      "id": "b2ce258a8362bb69",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§4 om normpris er relevant for skattleggingen, men gir ikke selv grunnlag for opplysningsskjemaet om avtale- og salgsvilkår."
+    },
+    "b2e0700ae66963c3": {
+      "id": "b2e0700ae66963c3",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6-2"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§6-14"
+      ],
+      "begrunnelse": "§6-2 viser til godkjenning som trafikklærer etter trafikklærerforskriften, mens selve godkjenningsordningen for faglig leder og trafikklærer ligger i den forskriften; §6-14 er opphevet."
+    },
+    "b36e6cc189f392ef": {
+      "id": "b36e6cc189f392ef",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§7 gir Kongen forskriftskompetanse om plassering og drift av aktiviteter, men ingen direkte meldeplikt for flytting av bikuber, og Mattilsynet må utøve den etter delegering."
+    },
+    "b393dca7866511e7": {
+      "id": "b393dca7866511e7",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "delegert",
+      "se": [
+        "§11-2",
+        "§3-4",
+        "§11-4"
+      ],
+      "begrunnelse": "Skjemaet gjelder oppsigelse av prioritet i mobilnett, og utdraget fra ekomloven har ingen bestemmelse om slik prioritet eller oppsigelse av den."
+    },
+    "b4ad1c0d26335003": {
+      "id": "b4ad1c0d26335003",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§9/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§9/ledd-1 er en forskriftshjemmel om krav til innsatsvarer og næringsmidler, men ikke selve grunnlaget for å endre importopplysninger for fôrvarer."
+    },
+    "b525c370bf63d14f": {
+      "id": "b525c370bf63d14f",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§63/ledd-3"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§18",
+        "§21",
+        "§64"
+      ],
+      "begrunnelse": "§ 63 tredje ledd gjelder godkjenning av organisasjon for avtalelisens, mens godkjenning av organisasjon som oppkrever tilleggsvederlag etter § 18 bygger på annet grunnlag."
+    },
+    "b52e5ea3ea0bdb06": {
+      "id": "b52e5ea3ea0bdb06",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§48a"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 48 første ledd omfatter lege i autorisasjonsordningen, § 48 a gir søknadsretten, og § 53 legger tildelingen til Helsedirektoratet."
+    },
+    "b6029b8a5d64d31f": {
+      "id": "b6029b8a5d64d31f",
+      "hjemmel": "ja",
+      "valgt": [
+        "§21-3/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§21-3/ledd-1 pålegger søker plikten til nabovarsel, mens kommunen ikke er tillagt denne plikten utenfor varslingskravet i annet ledd."
+    },
+    "b7362f1d5b9d922e": {
+      "id": "b7362f1d5b9d922e",
+      "hjemmel": "ja",
+      "valgt": [
+        "§18/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 18 første ledd pålegger partene å melde foretakssammenslutningen til Konkurransetilsynet."
+    },
+    "b7364a74cb53b3b5": {
+      "id": "b7364a74cb53b3b5",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§3-4 gjelder pålegg til tilbyder om å levere tjenester, ikke søknad om prioritet i mobilnett."
+    },
+    "b783209b1e6cddc1": {
+      "id": "b783209b1e6cddc1",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 12 gjelder melding om innføring i skipsregisteret, men skjøte gjelder registrering av eiendomsrett og hjemmelen for registerføreren er generell."
+    },
+    "b7bd19256ad3e9d8": {
+      "id": "b7bd19256ad3e9d8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§29"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Mattilsynet som tilsynsmyndighet kan opprette og knytte seg til dataregistre etter § 29, og husdyrregisteret er et slikt register."
+    },
+    "bad6b735440098c7": {
+      "id": "bad6b735440098c7",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§6 gjelder tillatelse til å drive jernbanevirksomhet, men sikkerhetsgodkjenning av infrastrukturforvalter er ikke uttrykkelig regulert i utdraget, og tillatelsen legges til departementet (delegert til tilsynsmyndigheten)."
+    },
+    "bb255052982eacf4": {
+      "id": "bb255052982eacf4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [
+        "§10",
+        "§24",
+        "§27"
+      ],
+      "begrunnelse": "§ 11 gjelder saksbehandling og frister for en tillatelsesordning, men selve godkjenningsgrunnlaget for lokaler ligger i annen lovgivning og forskrifter."
+    },
+    "bcaa7847bc247589": {
+      "id": "bcaa7847bc247589",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§7-15",
+        "§8-16"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 7-15 og § 8-16 er forskriftshjemler for leveringsfrist, men selve adgangen til å gi utsatt frist for skattemelding følger av forskrift, ikke direkte av lovteksten."
+    },
+    "bcb1f2b033eea903": {
+      "id": "bcb1f2b033eea903",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§8"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8 om utlån og § 9 om ettergjeving viser at Husbanken forvalter lån og tilskudd, men loven inneholder ingen bestemmelse som selv hjemler søknadsordningen."
+    },
+    "bcfdc8d6aa9e11a4": {
+      "id": "bcfdc8d6aa9e11a4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10-80"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§10-80 om kildeskatt på renter er relevant, men kildeskatt på royalty/leiebetalinger er regulert i §10-81 som bare står i oversikten, og meldeplikten er ikke i den foreslåtte §2-2 eller §10-40."
+    },
+    "bd817ebfcdfcfd67": {
+      "id": "bd817ebfcdfcfd67",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§24/ledd-2"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 24 regulerer tilsynskompetanse, ikke godkjenning av lokaler, og legger kompetansen til 'ansvarlig myndighet', ikke uttrykkelig kommunen."
+    },
+    "bd9c243d564dc8c8": {
+      "id": "bd9c243d564dc8c8",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "begrunnelse": "§ 48 første ledd omfatter apotektekniker i autorisasjonsordningen, og § 53 legger tildelingen av autorisasjon til Helsedirektoratet."
+    },
+    "be4edd5f51827559": {
+      "id": "be4edd5f51827559",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§9",
+        "§21"
+      ],
+      "begrunnelse": "§23 første ledd gir Mattilsynet alminnelig tilsyns- og vedtakskompetanse, men godkjenning av slakteri bygger på forskriftshjemlene i §9 og §21."
+    },
+    "bf0e29b8ebd58e40": {
+      "id": "bf0e29b8ebd58e40",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§3-2/ledd-2"
+      ],
+      "aktor": "usikker",
+      "se": [
+        "§8-2"
+      ],
+      "begrunnelse": "§3-2 annet ledd om konsernregnskap er relevant for konsernstruktur, men selve innsendingsplikten til Regnskapsregisteret følger av §8-2."
+    },
+    "bf30fc74716543be": {
+      "id": "bf30fc74716543be",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§10-2/ledd-1 gir hjemmel for utlevering av taushetsbelagte folkeregisteropplysninger til virksomheter med lovhjemmel, og kompetansen ligger til registermyndigheten/den generelle myndigheten som Skatteetaten utøver etter delegering."
+    }
+  }
+}

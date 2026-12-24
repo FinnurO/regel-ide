@@ -31,6 +31,8 @@ viser hvilken regel oppslaget gir.
 | begrepsregister-forekomst-m11 | 1,00 (0,87–1,00) | 25/25 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra de egne definisjonsbestemmelsene) |
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
 | skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |
+| skjemakobling-altinn-ressurs-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (hjemmel fra KI, DeepSeek-V4.1-Flash-1214, to uavhengige juristagenter, riktig når begge sier riktig; før: fra kilden 0,48, 12/25) |
+| skjemakobling-altinn-skjemaoversikt-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (som over; før: fra kilden 0,16, 4/25) |
 | tjenestefasit-sykt-barn | 0,93 (0,86–0,96) | 103/111 | 2026-12-11 | tjenester/juristrunde/sykt-barn/runde2-utfordringer.json (før: 0,70, 69/98, runde 1) |
 | strukturfasit-sameloven-kap3 | 0,61 (0,51–0,70) | 57/94 | 2026-12-23 | strukturmodell/sameloven-kap3/juristrunde/runde1/utfordringer.json (før rettingene; 2 kontroller utenfor nevneren) |
 | tjenestefasit, kommunal-fasit, strukturfasit | ikke målt | | | gjennomgang i juristrunde, ikke måling |

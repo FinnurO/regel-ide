@@ -1,0 +1,474 @@
+{
+  "svar": {
+    "c02aac5315b15dcf": {
+      "id": "c02aac5315b15dcf",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "inkassoloven",
+          "lovdata_id": "LOV-1988-05-13-26",
+          "paragraf": "5",
+          "ledd": 1
+        },
+        {
+          "lov": "inkassoforskriften",
+          "lovdata_id": "FOR-1989-07-14-562",
+          "paragraf": "5-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Bevilling til inkassovirksomhet gis av Finanstilsynet etter inkassoloven § 5."
+    },
+    "c031e0dec0fbebc8": {
+      "id": "c031e0dec0fbebc8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens jernbanetilsyn",
+      "hjemler": [
+        {
+          "lov": "jernbaneloven",
+          "lovdata_id": "LOV-1993-06-11-100",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Sikkerhetsgodkjenning av infrastrukturforvalter er Statens jernbanetilsyns vedtak etter jernbaneloven, men paragraf er ikke sikkert kjent."
+    },
+    "c19476d27c6d387f": {
+      "id": "c19476d27c6d387f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Fiskeridirektoratet",
+      "hjemler": [
+        {
+          "lov": "deltakerloven",
+          "lovdata_id": "LOV-1999-03-26-15",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om ervervstillatelse og konsesjon for fartøy behandles av Fiskeridirektoratet etter deltakerloven."
+    },
+    "c1f50e0f015f883b": {
+      "id": "c1f50e0f015f883b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sjøfartsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "skipssikkerhetsloven",
+          "lovdata_id": "LOV-2007-02-16-9",
+          "paragraf": "5",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse til NIS-skip for last mellom norske havner gis av Sjøfartsdirektoratet etter skipssikkerhetsloven."
+    },
+    "c250478de2105f51": {
+      "id": "c250478de2105f51",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-20-32",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Vedleggsløsning for innrapportering til Statistisk sentralbyrå etter statistikkloven, men eksakt paragraf er usikker."
+    },
+    "c28e02e959ffdfa7": {
+      "id": "c28e02e959ffdfa7",
+      "art": "annet",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Kontaktskjema som svarbrev på elektronisk brev er en generell henvendelse uten egen hjemmel."
+    },
+    "c38a505abb9b89da": {
+      "id": "c38a505abb9b89da",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sjøfartsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "skipssikkerhetsloven",
+          "lovdata_id": "LOV-2007-02-16-9",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om påtegning av sertifikat fra rederiet, behandles av Sjøfartsdirektoratet etter skipssikkerhetsloven."
+    },
+    "c457e862d0a330e8": {
+      "id": "c457e862d0a330e8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Konkurransetilsynet",
+      "hjemler": [
+        {
+          "lov": "konkurranseloven",
+          "lovdata_id": "LOV-2004-03-05-12",
+          "paragraf": "18",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om foretakssammenslutning etter konkurranseloven § 18."
+    },
+    "c5351f4fff470854": {
+      "id": "c5351f4fff470854",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nasjonal kommunikasjonsmyndighet (Nkom)",
+      "hjemler": [
+        {
+          "lov": "fribruksforskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering av radiolinje er tillatelse hjemlet i fribruksforskriften."
+    },
+    "c54674f51ef05e2a": {
+      "id": "c54674f51ef05e2a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "forskrift om maritime elektriske anlegg",
+          "lovdata_id": null,
+          "paragraf": "6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Erklæring som inngår i DSBs tilsyn med maritime elektriske anlegg etter forskriften § 6."
+    },
+    "c554d67fe9f80d2d": {
+      "id": "c554d67fe9f80d2d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkeloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt kvartalsvis rapportering til SSB etter statistikkeloven."
+    },
+    "c5604aafc20f3e98": {
+      "id": "c5604aafc20f3e98",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-06-10-28",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årsrapport for forsikringsagentforetak er tilsynsrapportering til Finanstilsynet etter finansforetaksloven."
+    },
+    "c5aeebcfe3d09d30": {
+      "id": "c5aeebcfe3d09d30",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteloven",
+          "lovdata_id": "LOV-1999-03-26-14",
+          "paragraf": "10-60",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Opplysningsplikt om flernasjonale konserns inntektsfordeling (land-for-land-rapportering)."
+    },
+    "c5d7bd159523052d": {
+      "id": "c5d7bd159523052d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "vegtransportloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "forskrift om periodisk kontroll av kjøretøy",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av verksteder for periodisk kontroll etter vegtrafikklovgivningen, behandles av Statens vegvesen."
+    },
+    "c6a5ee75d92c8916": {
+      "id": "c6a5ee75d92c8916",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "kringkastingsloven",
+          "lovdata_id": "LOV-1992-12-04-127",
+          "paragraf": "null",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Årsmelding for lokalradio er rapporteringsplikt for konsesjonærer, men eksakt hjemmel er usikker."
+    },
+    "c70083ea2684824c": {
+      "id": "c70083ea2684824c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Energidepartementet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Rapporteringsskjema for raffinerier, men hjemmel i lov eller forskrift er ikke oppgitt."
+    },
+    "c7f887826a5e8a1b": {
+      "id": "c7f887826a5e8a1b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Kartverket",
+      "hjemler": [
+        {
+          "lov": "matrikkellova",
+          "lovdata_id": "LOV-2005-06-17-101",
+          "paragraf": "38",
+          "ledd": null
+        },
+        {
+          "lov": "yrkeskvalifikasjonsloven",
+          "lovdata_id": "LOV-2017-06-16-69",
+          "paragraf": "15",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om autorisasjon som eiendomslandsmåler etter matrikkellova og yrkeskvalifikasjonsloven."
+    },
+    "c874534bffe9026c": {
+      "id": "c874534bffe9026c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig rapportering til SSB med hjemmel i statistikkloven."
+    },
+    "c9ad3ac06f30d3fc": {
+      "id": "c9ad3ac06f30d3fc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "lov om oppfinnelser av betydning for rikets forsvar",
+          "lovdata_id": "LOV-1953-06-26-8",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tillatelse etter forsvarsoppfinnelsesloven gis av Forsvaret."
+    },
+    "cacd471d1a9c1be3": {
+      "id": "cacd471d1a9c1be3",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om tilskudd til reinbeitedistrikter og reinlag",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tilskuddssøknad etter egen tilskuddsforskrift."
+    },
+    "caf14910d4a98f22": {
+      "id": "caf14910d4a98f22",
+      "art": "tilskudd",
+      "ansvarlig": "Miljødirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om CO2-kompensasjon for industrien for perioden 2021-2030",
+          "lovdata_id": "FOR-2024-12-19-3395",
+          "paragraf": "14",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Årsrapportering for mottakere av CO2-kompensasjon, hjemlet i forskriften § 14."
+    },
+    "cb005b545075395c": {
+      "id": "cb005b545075395c",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om tilskudd til drenering av jordbruksjord",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd etter egen tilskuddsforskrift."
+    },
+    "cb786a9395726679": {
+      "id": "cb786a9395726679",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Tredjepartsopplysninger er rapporteringsplikt etter skatteforvaltningsloven, levert til Skatteetaten."
+    },
+    "cbf89833f026be74": {
+      "id": "cbf89833f026be74",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "foretaksregisterloven",
+          "lovdata_id": "LOV-1985-06-21-72",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Registrering og endring av foretak i Enhetsregisteret og Foretaksregisteret."
+    },
+    "cc5fe4bd95579f08": {
+      "id": "cc5fe4bd95579f08",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "5-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Innsending av skattekort på fil fra system er samme ordning som RF-1307, hjemlet i skatteforvaltningsloven, men presis paragraf er ikke oppgitt."
+    },
+    "cc61820443188c43": {
+      "id": "cc61820443188c43",
+      "art": "annet",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Kontaktskjema for næringsdrivende er en generell henvendelse uten egen hjemmel."
+    },
+    "cd6b08a2770f6f32": {
+      "id": "cd6b08a2770f6f32",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "matloven",
+          "lovdata_id": "LOV-2003-12-19-124",
+          "paragraf": "7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering av importør og første mottaker er en pliktig registrering etter matloven, men nøyaktig forskriftsbestemmelse er usikker."
+    },
+    "cd6f5908ebe5fa2f": {
+      "id": "cd6f5908ebe5fa2f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkforskriften",
+          "lovdata_id": "FOR-2007-10-12-1160",
+          "paragraf": "2-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Lov- og forskriftsfestet rapporteringsplikt til offisiell statistikk, mottatt av Statistisk sentralbyrå."
+    },
+    "cdd4a8ad8b167234": {
+      "id": "cdd4a8ad8b167234",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkeloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pålagt kvartalsvis rapportering til SSB etter statistikkeloven."
+    },
+    "cde89be7b51e9f5d": {
+      "id": "cde89be7b51e9f5d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteloven",
+          "lovdata_id": "LOV-1999-03-26-14",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Realisasjon av landbrukseiendom rapporteres til Skatteetaten etter skattelovgivningen."
+    },
+    "ced9ec74b7bc66e5": {
+      "id": "ced9ec74b7bc66e5",
+      "art": "informasjon",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Utskrift av skattemelding og skatteoppgjør er en selvbetjenings- og informasjonstjeneste, ikke et søknads- eller rapporteringsskjema."
+    },
+    "cf8f44260661b5ec": {
+      "id": "cf8f44260661b5ec",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "20",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om tillatelse til søknadspliktige tiltak etter plan- og bygningsloven, behandles av kommunen."
+    }
+  }
+}

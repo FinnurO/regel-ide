@@ -1,0 +1,545 @@
+{
+  "svar": {
+    "106a23d0e26c8624": {
+      "id": "106a23d0e26c8624",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "forskrift om prøveordning om teigbasert tilskudd mv. for utvalgte arealer i Nord-Norge",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd etter prøveordningsforskriften for arealer i Nord-Norge."
+    },
+    "106e717e68018845": {
+      "id": "106e717e68018845",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nasjonal kommunikasjonsmyndighet",
+      "hjemler": [
+        {
+          "lov": "kommunikasjonskontrolloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering av sertifikatklasse for person er en godkjenningsordning under ekomregelverket, men presis hjemmel er usikker."
+    },
+    "11186ea37ae438d4": {
+      "id": "11186ea37ae438d4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "naturskadeloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om statlig naturskadeerstatning er enkeltvedtak etter naturskadeloven."
+    },
+    "118218f71c3207fd": {
+      "id": "118218f71c3207fd",
+      "art": "informasjon",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Skjemaet er ikke lenger i bruk og viser til endring av kontonummer på skatteetaten.no."
+    },
+    "11aceda785e79f4d": {
+      "id": "11aceda785e79f4d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nasjonal kommunikasjonsmyndighet (Nkom)",
+      "hjemler": [
+        {
+          "lov": "ekomloven",
+          "lovdata_id": "LOV-2003-07-04-83",
+          "paragraf": "13-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Frekvenstillatelse for kringkastingsnett gis av Nkom etter ekomloven, men paragrafen er usikker."
+    },
+    "12692ab587271491": {
+      "id": "12692ab587271491",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "forskrift om elektroforetak og kvalifikasjonskrav for arbeid knyttet til elektriske anlegg og elektrisk utstyr",
+          "lovdata_id": "FOR-2013-06-19-739",
+          "paragraf": "14 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Søknad om godkjenning som elektroreparatør etter forskrift om elektroforetak § 14a."
+    },
+    "12dc5ffedbbd370c": {
+      "id": "12dc5ffedbbd370c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "fiskeridirektoratets forskrift om registrering av fiskefartøy",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Registrering i Fartøyregisteret hos Fiskeridirektoratet; eksakt forskriftshjemmel er usikker."
+    },
+    "134fc67712517e93": {
+      "id": "134fc67712517e93",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteloven",
+          "lovdata_id": "LOV-1999-03-26-14",
+          "paragraf": "2-2",
+          "ledd": 1
+        },
+        {
+          "lov": "skatteloven",
+          "lovdata_id": "LOV-1999-03-26-14",
+          "paragraf": "10-40",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Melding om kildeskatt på renter, royalty og leiebetalinger med angitte hjemler i skatteloven."
+    },
+    "13afe52ff68dd0d5": {
+      "id": "13afe52ff68dd0d5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Norges vassdrags- og energidirektorat (NVE)",
+      "hjemler": [
+        {
+          "lov": "energiloven",
+          "lovdata_id": "LOV-1990-06-29-50",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Rapportering av overføringstariffer fra konsesjonærer til NVE etter energiloven, men eksakt hjemmel er usikker."
+    },
+    "1498bd2ce2c475e4": {
+      "id": "1498bd2ce2c475e4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "merverdiavgiftsloven",
+          "lovdata_id": "LOV-2009-06-19-58",
+          "paragraf": "19-3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om refusjon av merverdiavgift til utenlandske næringsdrivende etter merverdiavgiftsloven, behandles av Skatteetaten."
+    },
+    "14a1f2b980308d40": {
+      "id": "14a1f2b980308d40",
+      "art": "tilskudd",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Prosjekttilskudd, ingen sikker hjemmel."
+    },
+    "14fa873deaafb2b4": {
+      "id": "14fa873deaafb2b4",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "DORA-forskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om betydelige cybertrusler fra finansforetak til Finanstilsynet etter DORA-regelverket."
+    },
+    "151847399b5c686d": {
+      "id": "151847399b5c686d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "akvakulturloven",
+          "lovdata_id": "LOV-2005-06-17-79",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Tillatelse til transport av akvatiske organismer gis av Mattilsynet etter dyrehelseregelverket; usikker på eksakt hjemmel."
+    },
+    "1558929ca6176621": {
+      "id": "1558929ca6176621",
+      "art": "informasjon",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Dine kjøretøy er en innsynstjeneste for kjøretøyregisteret, ikke et skjema for saksbehandling."
+    },
+    "15610daf3806a508": {
+      "id": "15610daf3806a508",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "vegtrafikkloven",
+          "lovdata_id": "LOV-1965-06-18-4",
+          "paragraf": "13",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Melding om ombygging av bil til myndighetene."
+    },
+    "15754ab0bbbeb515": {
+      "id": "15754ab0bbbeb515",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Landbruksdirektoratet",
+      "hjemler": [
+        {
+          "lov": "landbruks- og matdepartementet forskrift om kvoteordningen for melk",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Kvoteordningen for melk reguleres av forskrift, men eksakt hjemmel er usikker."
+    },
+    "16755a89ca21d407": {
+      "id": "16755a89ca21d407",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Sjøfartsdirektoratet",
+      "hjemler": [
+        {
+          "lov": "sjømannsloven",
+          "lovdata_id": "LOV-1973-06-30-18",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Supplerende dokumentasjon til søknad om personlig sertifikat inngår i Sjøfartsdirektoratets sertifiseringssak etter sjømannsloven, men sikker paragraf er ikke kjent."
+    },
+    "16d6a1668580501a": {
+      "id": "16d6a1668580501a",
+      "art": "tilskudd",
+      "ansvarlig": "Norsk pasientskadeerstatning",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Utmelding av en tilskuddsordning for privat helsetjeneste er en tilskuddsrelatert melding uten klar lovhjemmel i oppgitt materiale."
+    },
+    "17f0341719bfe37c": {
+      "id": "17f0341719bfe37c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "legemiddelloven",
+          "lovdata_id": "LOV-1992-12-04-132",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Skjema for utlevering og bruk av legemidler inngår i Mattilsynets saksbehandling etter legemiddelregelverket, men presis hjemmel er usikker."
+    },
+    "18345971bf58124b": {
+      "id": "18345971bf58124b",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "avlsmaterialeforskriften",
+          "lovdata_id": "FOR-2022-04-06-630",
+          "paragraf": "3",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av embryoinnsamlings- og embryoproduksjonsgruppe etter avlsmaterialeforskriften, behandles av Mattilsynet."
+    },
+    "1851515f3a559925": {
+      "id": "1851515f3a559925",
+      "art": "tilskudd",
+      "ansvarlig": "Medietilsynet",
+      "hjemler": [
+        {
+          "lov": "forskrift om tilskudd til lokalkringkasting",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Tilskuddssøknad, usikker på forskriftshjemmel."
+    },
+    "18ab71383f480adb": {
+      "id": "18ab71383f480adb",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Konkurransetilsynet",
+      "hjemler": [
+        {
+          "lov": "konkurranseloven",
+          "lovdata_id": "LOV-2004-03-05-12",
+          "paragraf": "18",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om foretakssammenslutning skal sendes Konkurransetilsynet etter konkurranseloven."
+    },
+    "18c27c93e90ce3ad": {
+      "id": "18c27c93e90ce3ad",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "innkrevingsloven",
+          "lovdata_id": "LOV-1989-06-17-53",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Klage på utleggstrekk eller beløp fra Innkrevingsmyndigheten; usikkert hvilken bestemmelse."
+    },
+    "1a266319386bc0f8": {
+      "id": "1a266319386bc0f8",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens jernbanetilsyn",
+      "hjemler": [
+        {
+          "lov": "fornøyelsesinnretningsloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Driftstillatelse for fornøyelsesinnretning er tillatelse gitt av tilsynsmyndigheten."
+    },
+    "1a30c19074050ddc": {
+      "id": "1a30c19074050ddc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "fribruksforskriften",
+          "lovdata_id": "FOR-2016-05-03-510",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Oppsigelse av registrering av radiolinje ved forenklet lisensiering etter fribruksforskriften."
+    },
+    "1a636c707092d5d0": {
+      "id": "1a636c707092d5d0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Mattilsynet",
+      "hjemler": [
+        {
+          "lov": "akvakulturloven",
+          "lovdata_id": "LOV-2005-06-17-79",
+          "paragraf": "11",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Tillatelse til import av levende fisk gis av Mattilsynet etter dyrehelseregelverket; usikker på eksakt hjemmel, derfor lav konfidens."
+    },
+    "1af28d099fc41348": {
+      "id": "1af28d099fc41348",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Utgått rapporteringsskjema (KRT-3203) til Finanstilsynet; hjemmel ikke presisert."
+    },
+    "1b2ed98ecb1823a4": {
+      "id": "1b2ed98ecb1823a4",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tilskudd til veterinærreiser, en budsjettordning uten påvist lovhjemmel."
+    },
+    "1b39c288af7d7e24": {
+      "id": "1b39c288af7d7e24",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for byggkvalitet",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om godkjenning som periodisk sikkerhetskontrollør for løfteinnretninger, hjemmel i plan- og bygningsloven er usikker."
+    },
+    "1b432d41ed525762": {
+      "id": "1b432d41ed525762",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Reisegarantifondet",
+      "hjemler": [
+        {
+          "lov": "reisegarantiloven",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Krav om garantistillelse er en plikt for reisearrangører etter reisegarantiloven, men paragrafen er usikker."
+    },
+    "1bc64d97febd13e7": {
+      "id": "1bc64d97febd13e7",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48 a",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om godkjenning av utenlandsk yrkeskvalifikasjon som kiropraktor etter helsepersonelloven § 48 a."
+    },
+    "1c0d2572ad45f5f5": {
+      "id": "1c0d2572ad45f5f5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Finanstilsynet",
+      "hjemler": [
+        {
+          "lov": "finansforetaksloven",
+          "lovdata_id": "LOV-2015-04-10-17",
+          "paragraf": "3-4",
+          "ledd": 3
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Tillatelse til etablering av forsikringsselskap etter finansforetaksloven § 3-4 tredje ledd."
+    },
+    "1c383f994f423d7a": {
+      "id": "1c383f994f423d7a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statens vegvesen",
+      "hjemler": [
+        {
+          "lov": "vegtrafikkloven",
+          "lovdata_id": "LOV-1965-06-18-4",
+          "paragraf": "13",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av kontrollører for periodisk kjøretøykontroll hører under Statens vegvesen etter vegtrafikkloven."
+    },
+    "1d896d17cde8c0be": {
+      "id": "1d896d17cde8c0be",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Energidepartementet",
+      "hjemler": [
+        {
+          "lov": "havenergilova",
+          "lovdata_id": "LOV-2010-06-04-21",
+          "paragraf": "2-2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om tildeling av prosjektområde for havvind etter havenergilova, behandles av Energidepartementet."
+    },
+    "1dd81a4bff2372e9": {
+      "id": "1dd81a4bff2372e9",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "transplantasjonsloven",
+          "lovdata_id": "LOV-2015-06-19-64",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Godkjenning av virksomheter for organdonasjon etter transplantasjonsloven, behandles av Helsedirektoratet."
+    },
+    "1e2a44278b52ac77": {
+      "id": "1e2a44278b52ac77",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "forskrift om luftfart med ubemannet luftfartøy (droner)",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Deklarering ved start av nyttebruk av drone er melding til Luftfartstilsynet etter droneforskriften."
+    },
+    "1e49b2c669033ffa": {
+      "id": "1e49b2c669033ffa",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "41",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Søknad om utrykningsleder knyttes til brann- og eksplosjonsvernloven § 41 og behandles av DSB."
+    },
+    "1fa207fdfed9c5bc": {
+      "id": "1fa207fdfed9c5bc",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "helsepersonelloven",
+          "lovdata_id": "LOV-1999-07-02-64",
+          "paragraf": "48",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Godkjenning av utenlandsk yrkeskvalifikasjon som manuellterapeut etter helsepersonelloven § 48."
+    }
+  }
+}

@@ -2317,6 +2317,124 @@
       "merknad": "Bare presisjon, ikke gjenfinning: av 25 ukoblede skjema burde 4 vært koblet (16 %, 4 tvilsomme). Målt på reglene FØR rettingene: regelfila ble rettet etter juristens fire regelforslag (t10 høring, t01 ny plass, SFO, t11–t13 som tillatt gruppe), og den rettede versjonen er ikke målt. Utvalget er stratifisert, så tallet er ikke vektet for alle 393 forslag. Per tjeneste (riktig/feil): t01 6/0, t02 1/0, t03 8/1 (+1 tvilsom), t04 6/0, t05 3/0, t06 6/0, t08 1/1, t09 1/0, t10 0/2, t11 5/0, t12 2/0, t13 1/0, t14 2/0. Vurdert av juristagenten (KI), ikke av et menneske."
     },
     {
+      "id": "skjemakobling-altinn-ressurs-aktor",
+      "navn": "Skjemakoblingen, ressursregisteret i Altinn: ansvarlig aktør fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 45,
+        "n": 48,
+        "presisjon": 0.938,
+        "wilson95": [
+          0.83,
+          0.98
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_ressurs/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
+        "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); to testapper tatt ut fordi testregelen utelater dem fra hele populasjonen (nokkel.json, utelatt_fra_maling); målt på eieren i kilden (kildelaget), uten KI",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): eieren i kilden publiseres som sikker aktør (aktor_fra_kilden i data/fasit/skjema/altinn/regler.json). Feilene juristagenten fant, er rettet i importplanen; rettelsene er ikke regnet med i målingen."
+    },
+    {
+      "id": "skjemakobling-altinn-ressurs-hjemmel",
+      "navn": "Skjemakoblingen, ressursregisteret i Altinn: hjemmel fra KI, før det fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 25,
+        "n": 50,
+        "presisjon": 0.5,
+        "wilson95": [
+          0.37,
+          0.63
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/skjema/altinn/ki-maling/ (utvalg.json, nokkel.json, runde1-a-*.json, runde1-b-*.json; mal.py, maling.json)",
+        "utvalg": "50 tilfeldige av de 286 skjemaene der KI ga hjemmel (ingen regel), fast frø (altinn/ki-maling/lag_utvalg.py). To uavhengige juristagenter fikk skjemaet, aktøren og den foreslåtte bestemmelsen med lovteksten, uten modellens begrunnelse, konfidens eller kontrollsvar. Riktig bare når begge sa «riktig»; delvis, feil og uavklart teller som feil",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4, KI-stegene",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 12,
+          "n": 25,
+          "presisjon": 0.48,
+          "wilson95": [
+            0.3,
+            0.67
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_ressurs/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
+          "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på bestemmelsene kilden selv viser til (kildelaget), de 25 med slike. Gjaldt hjemmelen fra kilden (kildelaget), før KI-stegene var kjørt",
+          "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Under målet (0,9, nedre Wilson-grense 0,8): hjemmelen fra KI publiseres som usikker, og hjemmelen fra kilden er fortsatt av. KI-svarene (steg A, B og B2) er fra deepseek-ai/DeepSeek-V4.1-Flash-1214 (HostYourAI), lagret i data/fasit/skjema/ki-utdata/altinn_ressurs/; modellen står også i oppdagelseskilden per rad. Juristene hver for seg: a 25/50, b 25/50. Delmengden der kontrollen sa ja er bare beskrivende (valgt etter resultatet, se maling.json) og er heller ikke over målet. De sikre hjemlene kommer bare fra juristreglene i data/fasit/skjema/altinn/regler.json."
+    },
+    {
+      "id": "skjemakobling-altinn-skjemaoversikt-aktor",
+      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: ansvarlig aktør fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 46,
+        "n": 50,
+        "presisjon": 0.92,
+        "wilson95": [
+          0.81,
+          0.97
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_skjemaoversikt/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
+        "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på eieren i kilden (kildelaget), uten KI",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): eieren i kilden publiseres som sikker aktør (aktor_fra_kilden i data/fasit/skjema/altinn/regler.json). Feilene juristagenten fant, er rettet i importplanen; rettelsene er ikke regnet med i målingen."
+    },
+    {
+      "id": "skjemakobling-altinn-skjemaoversikt-hjemmel",
+      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: hjemmel fra KI, før det fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 25,
+        "n": 50,
+        "presisjon": 0.5,
+        "wilson95": [
+          0.37,
+          0.63
+        ],
+        "dato": "2026-12-24",
+        "kilde": "data/fasit/skjema/altinn/ki-maling/ (utvalg.json, nokkel.json, runde1-a-*.json, runde1-b-*.json; mal.py, maling.json)",
+        "utvalg": "50 tilfeldige av de 266 skjemaene der KI ga hjemmel (ingen regel), fast frø (altinn/ki-maling/lag_utvalg.py). To uavhengige juristagenter fikk skjemaet, aktøren og den foreslåtte bestemmelsen med lovteksten, uten modellens begrunnelse, konfidens eller kontrollsvar. Riktig bare når begge sa «riktig»; delvis, feil og uavklart teller som feil",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4, KI-stegene",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 4,
+          "n": 25,
+          "presisjon": 0.16,
+          "wilson95": [
+            0.06,
+            0.35
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_skjemaoversikt/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
+          "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på bestemmelsene kilden selv viser til (kildelaget), de 25 med slike. Gjaldt hjemmelen fra kilden (kildelaget), før KI-stegene var kjørt",
+          "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Under målet (0,9, nedre Wilson-grense 0,8): hjemmelen fra KI publiseres som usikker, og hjemmelen fra kilden er fortsatt av. KI-svarene (steg A, B og B2) er fra deepseek-ai/DeepSeek-V4.1-Flash-1214 (HostYourAI), lagret i data/fasit/skjema/ki-utdata/altinn_skjemaoversikt/; modellen står også i oppdagelseskilden per rad. Juristene hver for seg: a 25/50, b 26/50. Delmengden der kontrollen sa ja er bare beskrivende (valgt etter resultatet, se maling.json) og er heller ikke over målet. De sikre hjemlene kommer bare fra juristreglene i data/fasit/skjema/altinn/regler.json."
+    },
+    {
       "id": "skjemakobling-fylkeskommune-dialogtjeneste-aktor",
       "navn": "Skjemakoblingen, fylkeskommunene: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
       "art": "ki",
@@ -2405,50 +2523,6 @@
       "merknad": "Over målet (0,9, nedre Wilson-grense 0,8). «delvis» teller som ikke riktig. Feilene samlet seg i to klynger (feiing og fyringsanlegg; høringssvar), som etterpå er gjort usikre (presisjon/innsnevring.json); på det samme utvalget gir det 74 av 77 (0,89–0,99), men det tallet er optimistisk fordi utvalget avdekket feilen. Ingen nøkkel; nettside/skjema/ leser målingen på id."
     },
     {
-      "id": "skjemakobling-statsforvalter-tjeneste-aktor",
-      "navn": "Skjemakoblingen, statsforvalterne: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
-      "art": "ki",
-      "nokler": [],
-      "maling": {
-        "riktige": 60,
-        "n": 63,
-        "presisjon": 0.952,
-        "wilson95": [
-          0.87,
-          0.98
-        ],
-        "dato": "2026-12-23",
-        "kilde": "data/fasit/skjema/juristrunde/statsforvalter_tjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
-        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
-        "malt_av": "ki-jurist"
-      },
-      "tidligere": [],
-      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): aktøren publiseres som sikker etter terskelen i data/fasit/skjema/skjemakobling.json. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
-    },
-    {
-      "id": "skjemakobling-statsforvalter-tjeneste-hjemmel",
-      "navn": "Skjemakoblingen, statsforvalterne: hjemmel fra KI (steg A og kontrollen mot lovteksten) (oppdraget 2026-12-23, docs/40)",
-      "art": "ki",
-      "nokler": [],
-      "maling": {
-        "riktige": 26,
-        "n": 45,
-        "presisjon": 0.578,
-        "wilson95": [
-          0.43,
-          0.71
-        ],
-        "dato": "2026-12-23",
-        "kilde": "data/fasit/skjema/juristrunde/statsforvalter_tjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
-        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
-        "malt_av": "ki-jurist"
-      },
-      "tidligere": [],
-      "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
-    },
-    {
       "id": "skjemakobling-oppgaveregister-skjema-aktor",
       "navn": "Skjemakoblingen, Oppgaveregisteret: ansvarlig aktør (oppdraget 2026-12-23, docs/40 §8.1)",
       "art": "ki",
@@ -2506,6 +2580,50 @@
         }
       ],
       "merknad": "Under målet: KI-valget publiseres som usikker hjemmel, som resten av registerhjemlene. Andre lesinger er også under målet: registerets lovhjemler alene 31 av 60 (Wilson [0.39, 0.64]), og alle KI-valg blant registerets bestemmelser 56 av 70 (Wilson [0.69, 0.88]). De sikre hjemlene kommer bare fra juristreglene (juristens egne svar for kortene i utvalg 1 og 2)."
+    },
+    {
+      "id": "skjemakobling-statsforvalter-tjeneste-aktor",
+      "navn": "Skjemakoblingen, statsforvalterne: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 60,
+        "n": 63,
+        "presisjon": 0.952,
+        "wilson95": [
+          0.87,
+          0.98
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/statsforvalter_tjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): aktøren publiseres som sikker etter terskelen i data/fasit/skjema/skjemakobling.json. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
+    },
+    {
+      "id": "skjemakobling-statsforvalter-tjeneste-hjemmel",
+      "navn": "Skjemakoblingen, statsforvalterne: hjemmel fra KI (steg A og kontrollen mot lovteksten) (oppdraget 2026-12-23, docs/40)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 26,
+        "n": 45,
+        "presisjon": 0.578,
+        "wilson95": [
+          0.43,
+          0.71
+        ],
+        "dato": "2026-12-23",
+        "kilde": "data/fasit/skjema/juristrunde/statsforvalter_tjeneste/ (nokkel.json, runde1-a.json, runde1-b.json; mal.py)",
+        "utvalg": "Stratifisert utvalg på 85 skjema per kilde (45 med hjemmelen over den første terskelen, 25 med aktøren sikker og hjemmelen usikker, 15 med aktøren usikker), fast frø; målt på forslagene som var sikre i laget",
+        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel»",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
     },
     {
       "id": "skjemakobling-sykt-barn",
@@ -3125,94 +3243,6 @@
         }
       ],
       "merknad": "Gjelder bare de rene klassene (det som utelates fra funnreglene), ikke blandet, selvstendig og ukjent. Målt på v2; koden er nå 446-pr1-v3-2026-11-26 (Vedtaksform.Regelversjon), der feilen N40 er rettet. Per klasse: endring 34/34, ikrafttredelse 4/4, oppheving 6/7. Dato er commit-datoen til målefilene og PR #512 (flettet 2026-11-26); fila har ingen dato."
-    },
-    {
-      "id": "skjemakobling-altinn-ressurs-aktor",
-      "navn": "Skjemakoblingen, ressursregisteret i Altinn: ansvarlig aktør fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
-      "art": "ki",
-      "nokler": [],
-      "maling": {
-        "riktige": 45,
-        "n": 48,
-        "presisjon": 0.938,
-        "wilson95": [
-          0.83,
-          0.98
-        ],
-        "dato": "2026-12-24",
-        "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_ressurs/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
-        "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); to testapper tatt ut fordi testregelen utelater dem fra hele populasjonen (nokkel.json, utelatt_fra_maling); målt på eieren i kilden (kildelaget), uten KI",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
-        "malt_av": "ki-jurist"
-      },
-      "tidligere": [],
-      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): eieren i kilden publiseres som sikker aktør (aktor_fra_kilden i data/fasit/skjema/altinn/regler.json). Feilene juristagenten fant, er rettet i importplanen; rettelsene er ikke regnet med i målingen."
-    },
-    {
-      "id": "skjemakobling-altinn-ressurs-hjemmel",
-      "navn": "Skjemakoblingen, ressursregisteret i Altinn: hjemmel fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
-      "art": "ki",
-      "nokler": [],
-      "maling": {
-        "riktige": 12,
-        "n": 25,
-        "presisjon": 0.48,
-        "wilson95": [
-          0.3,
-          0.67
-        ],
-        "dato": "2026-12-24",
-        "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_ressurs/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
-        "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på bestemmelsene kilden selv viser til (kildelaget), de 25 med slike",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
-        "malt_av": "ki-jurist"
-      },
-      "tidligere": [],
-      "merknad": "Under målet: hjemmelen fra kilden publiseres ikke som sikker (hjemmel_fra_kilden er av). Juristens hjemler er regler i data/fasit/skjema/altinn/regler.json."
-    },
-    {
-      "id": "skjemakobling-altinn-skjemaoversikt-aktor",
-      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: ansvarlig aktør fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
-      "art": "ki",
-      "nokler": [],
-      "maling": {
-        "riktige": 46,
-        "n": 50,
-        "presisjon": 0.92,
-        "wilson95": [
-          0.81,
-          0.97
-        ],
-        "dato": "2026-12-24",
-        "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_skjemaoversikt/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
-        "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på eieren i kilden (kildelaget), uten KI",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
-        "malt_av": "ki-jurist"
-      },
-      "tidligere": [],
-      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8): eieren i kilden publiseres som sikker aktør (aktor_fra_kilden i data/fasit/skjema/altinn/regler.json). Feilene juristagenten fant, er rettet i importplanen; rettelsene er ikke regnet med i målingen."
-    },
-    {
-      "id": "skjemakobling-altinn-skjemaoversikt-hjemmel",
-      "navn": "Skjemakoblingen, skjemaoversikten i Altinn: hjemmel fra kilden (oppdraget 2026-12-23, kilde 4, docs/40 §10)",
-      "art": "ki",
-      "nokler": [],
-      "maling": {
-        "riktige": 4,
-        "n": 25,
-        "presisjon": 0.16,
-        "wilson95": [
-          0.06,
-          0.35
-        ],
-        "dato": "2026-12-24",
-        "kilde": "data/fasit/skjema/altinn/juristrunde/altinn_skjemaoversikt/ (nokkel.json, runde1-a.json, runde1-b.json, runde2.json; altinn/mal.py)",
-        "utvalg": "Stratifisert utvalg på 50 skjema (25 der kilden selv viser til en paragraf eller et ledd, 25 andre), fast frø (altinn/lag_utvalg.py); målt på bestemmelsene kilden selv viser til (kildelaget), de 25 med slike",
-        "sak": "oppdraget 2026-12-23 «skjema til aktør og hjemmel», kilde 4",
-        "malt_av": "ki-jurist"
-      },
-      "tidligere": [],
-      "merknad": "Under målet: hjemmelen fra kilden publiseres ikke som sikker (hjemmel_fra_kilden er av). Juristens hjemler er regler i data/fasit/skjema/altinn/regler.json."
     }
   ]
 }

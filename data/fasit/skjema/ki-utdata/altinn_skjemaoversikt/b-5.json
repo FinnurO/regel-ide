@@ -1,0 +1,334 @@
+{
+  "svar": {
+    "50713279b7ccc10e": {
+      "id": "50713279b7ccc10e",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§12"
+      ],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 12 gir en part rett til å la seg bistå av fullmektig, men gjelder saksbehandling og ikke fullmaktsskjemaet til innkrevingsmyndigheten."
+    },
+    "50b840f50e7e9098": {
+      "id": "50b840f50e7e9098",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 8-2 første ledd pålegger petroleumsbeskattede selskaper å levere skattemelding, men etter § 2-2 er Oljeskattekontoret myndighet for petroleumsskatt og ikke Skatteetaten direkte."
+    },
+    "51a2f97b1f0f6fb6": {
+      "id": "51a2f97b1f0f6fb6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§53"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§48a/ledd-1 gir rett til autorisasjon etter søknad, og §53 legger tildelingen til Helsedirektoratet."
+    },
+    "51d12aec327172ba": {
+      "id": "51d12aec327172ba",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [],
+      "begrunnelse": "Skatteloven har ingen bestemmelse i utdraget om melding om offentlig støtte under Skatteetatens støtteordninger; de lignende paragrafene gjelder skatteplikt og fritak, ikke støtteordningen."
+    },
+    "51f179aac9fea3c8": {
+      "id": "51f179aac9fea3c8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§13/ledd-1",
+        "§48/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§13 og §48 gir kompetanse til å stille sertifikatkrav og kreve gebyr, men utdraget inneholder ingen bestemmelse om tillatelse til å føre last mellom norske havner."
+    },
+    "52b4f1820cb47495": {
+      "id": "52b4f1820cb47495",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§12",
+        "§11",
+        "§3"
+      ],
+      "begrunnelse": "Skjemaet gjelder oppsigelse av registrering av punkt-til-punkt radiolinje i 70/80 GHz-båndet etter fribruksforskriften, men utdraget har ingen bestemmelse om registrering eller oppsigelse av slik bruk; § 12 om punkt-til-punkt dataforbindelser gjelder andre frekvensbånd og er bare beslektet."
+    },
+    "52e793fff4fc37d4": {
+      "id": "52e793fff4fc37d4",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§42"
+      ],
+      "begrunnelse": "§ 4 første ledd nevner kryptoeiendelstjenesteytere som rapporteringspliktige, men registrerings-/søknadsgrunnlaget ligger trolig i bestemmelsen om autorisasjon."
+    },
+    "536802a043d7e36c": {
+      "id": "536802a043d7e36c",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§43/ledd-2"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 43 annet ledd gjør Finanstilsynet til tilsynsmyndighet for verdipapirfond og AIF-forvaltere, men utdraget inneholder ingen bestemmelse om opplysnings- eller rapporteringsplikt for virksomhetene."
+    },
+    "541eedcb376869f6": {
+      "id": "541eedcb376869f6",
+      "hjemmel": "ja",
+      "valgt": [
+        "§3"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§3 pålegger den som vil drive serveringssted næringsmessig å ha serveringsbevilling gitt av kommunen, som er den foreslåtte ansvarlige."
+    },
+    "54a6b223b26202e7": {
+      "id": "54a6b223b26202e7",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§6-4",
+        "§2-1",
+        "§2-13"
+      ],
+      "begrunnelse": "Ingen av bestemmelsene i kringkastingsloven gir grunnlag for tilskudd til lokalkringkastingsformål; §6-4 gjelder finansiering av NRK."
+    },
+    "54c3e730370dbae3": {
+      "id": "54c3e730370dbae3",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8 første ledd pålegger den som yter helsehjelp utenfor offentlig helsetjeneste å melde fra til Norsk Pasientskadeerstatning."
+    },
+    "5520c3a7a6cbf4b6": {
+      "id": "5520c3a7a6cbf4b6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§10"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§10 gir Statistisk sentralbyrå hjemmel til å pålegge opplysningsplikt, som vedleggsløsningen RA-1000 brukes til å innhente opplysninger etter, men skjemaet er ikke selv grunnlaget for et vedtak."
+    },
+    "5619d5be4e723917": {
+      "id": "5619d5be4e723917",
+      "hjemmel": "ja",
+      "valgt": [
+        "§6"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Taubaneloven § 6 krever driftstillatelse fra departementet før taubanen tas i bruk, og myndigheten etter § 4 utøves etter delegering av Statens jernbanetilsyn."
+    },
+    "56283b8071f74372": {
+      "id": "56283b8071f74372",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "nei",
+      "se": [],
+      "begrunnelse": "§ 7-13 angir hvem opplysningsplikten påhviler, men gir ikke grunnlag for innsending av filer til kontroll."
+    },
+    "57a709c9f81d9f84": {
+      "id": "57a709c9f81d9f84",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11-1"
+      ],
+      "begrunnelse": "Utdraget gjelder frekvensplanlegging og leveringsplikt, ikke lisens til radioamatør."
+    },
+    "583ab26f44fa850d": {
+      "id": "583ab26f44fa850d",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "ja",
+      "se": [
+        "§11",
+        "§12"
+      ],
+      "begrunnelse": "§ 14a gjelder bare gebyr for godkjenning av yrkeskvalifikasjoner; selve godkjenningsgrunnlaget ligger i § 11 og § 12."
+    },
+    "58a90aefa6e93a57": {
+      "id": "58a90aefa6e93a57",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§59"
+      ],
+      "begrunnelse": "§ 59 gjelder følgerettsvederlag, ikke godkjenning av oppkrevings- og fordelingsorganisasjoner."
+    },
+    "5a49151e449e2032": {
+      "id": "5a49151e449e2032",
+      "hjemmel": "ja",
+      "valgt": [
+        "§15/ledd-3"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 15 tredje ledd pålegger eierne å gi skriftlig melding til registreringsmyndigheten ved eierskifte, og registreringsmyndigheten er en generell myndighet som etter delegering utøves av utgiveren (Statens vegvesen)."
+    },
+    "5aca1a45e3827faa": {
+      "id": "5aca1a45e3827faa",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-2/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "§ 8-2 første ledd gir plikt til å levere skattemelding for formues- og inntektsskatt også for personer uten forhåndsutfylt skattemelding, og Skatteetaten er skattemyndighet etter § 2-1."
+    },
+    "5b398036dec40698": {
+      "id": "5b398036dec40698",
+      "hjemmel": "ja",
+      "valgt": [
+        "§48a/ledd-1",
+        "§48a/ledd-2"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "Søknad om autorisasjon har grunnlag i vilkårene i § 48 a, og kompetansen til å gi autorisasjon ligger etter § 53 hos Helsedirektoratet."
+    },
+    "5b6a1ff5eadf9b97": {
+      "id": "5b6a1ff5eadf9b97",
+      "hjemmel": "ja",
+      "valgt": [
+        "§5-1/ledd-1",
+        "§5-2/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§5-1 og §5-2 pålegger melding ved nyregistrering og endringer, og registerføreren – som etter delegering ivaretas av Brønnøysundregistrene – fører registeret etter §1-2."
+    },
+    "5c33e1104c3787a0": {
+      "id": "5c33e1104c3787a0",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§28-1/ledd-1"
+      ],
+      "aktor": "nei",
+      "se": [
+        "§2-4",
+        "§4-3",
+        "§1-4"
+      ],
+      "begrunnelse": "§28-1 om byggegrunn er relevant for kvikkleiresoner, men grunnlaget for innmelding av soner er nærmest § 2-4 om plikt til å melde inn data og rapporter om grunnundersøkelser og naturfareutredninger, og ansvaret ligger ikke hos NVE etter teksten."
+    },
+    "5c8a929e9a3909a8": {
+      "id": "5c8a929e9a3909a8",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§4/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 4 første ledd er en forskriftshjemmel om blant annet skipsfart på Svalbard, ikke selv grunnlaget for rapporteringsskjemaet, og kompetansen ligger hos Kongen, som etter delegering kan utøves av Sysselmannen."
+    },
+    "5d38e636720bae90": {
+      "id": "5d38e636720bae90",
+      "hjemmel": "ja",
+      "valgt": [
+        "§10/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [],
+      "begrunnelse": "Opplysningsplikten etter pålegg fra Statistisk sentralbyrå i § 10 første ledd gir grunnlaget for registerinnrapporteringen, og Statistisk sentralbyrå er påleggsmyndighet."
+    },
+    "5d48b9098dd0f09a": {
+      "id": "5d48b9098dd0f09a",
+      "hjemmel": "ja",
+      "valgt": [
+        "§8-20/ledd-1"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 8-20 første ledd gir arbeidsgiver rett til å søke om at trygden dekker sykepenger i arbeidsgiverperioden ved langvarig eller kronisk sykdom, og avgjørelsen treffes av Arbeids- og velferdsetaten."
+    },
+    "5d616211ba02293c": {
+      "id": "5d616211ba02293c",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§11-2",
+        "§11-5",
+        "§11-12"
+      ],
+      "begrunnelse": "§6-1 om sterk markedsstilling gjelder ikke radiolinje; endring av frekvenstillatelse reguleres trolig av §11-2, §11-5 og §11-12."
+    },
+    "5d65a002afa3e568": {
+      "id": "5d65a002afa3e568",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§ 11 regulerer registeret for klimakvoter og overføring av kvoter, men selve adgangen til å anmode om overføring følger av forskrift, og myndigheten er etter § 21 a delegert."
+    },
+    "5e266ccd537a2f81": {
+      "id": "5e266ccd537a2f81",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§11"
+      ],
+      "aktor": "delegert",
+      "se": [],
+      "begrunnelse": "§11 om særskilt tillatelse til forurensende tiltak er relevant for kvotepliktig industrivirksomhet, men skjemaet om kontorepresentant/fullmakt har ikke grunnlag der."
+    },
+    "5ec31ac4321ced73": {
+      "id": "5ec31ac4321ced73",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2-4",
+        "§10",
+        "§11"
+      ],
+      "begrunnelse": "Statistikkforskriften utdraget gjelder tilgang, betaling og tvangsmulkt, ikke plikt til å levere resultatrapportering; den bør ses i sammenheng med statistikklovens §§ 10–11 og påbyggingsreglen i § 2-4."
+    },
+    "5f36a7a91fbba591": {
+      "id": "5f36a7a91fbba591",
+      "hjemmel": "nei",
+      "valgt": [],
+      "aktor": "usikker",
+      "se": [
+        "§2-2",
+        "§2-9",
+        "§8-1"
+      ],
+      "begrunnelse": "Mineralloven inneholder ingen godkjenningsordning for bergteknisk ansvarlig; § 2-2 oppstiller bare et generelt kompetansekrav til tiltakshaver, mens forskriftshjemmelen i § 2-9 og internkontrollplikten i § 8-1 er beslektede bestemmelser."
+    },
+    "5fd624ac021306c6": {
+      "id": "5fd624ac021306c6",
+      "hjemmel": "delvis",
+      "valgt": [
+        "§23/ledd-1"
+      ],
+      "aktor": "ja",
+      "se": [
+        "§9",
+        "§14"
+      ],
+      "begrunnelse": "§23/ledd-1 gir Mattilsynet generell vedtakskompetanse ved import, men grunnlaget for melding av import av fôrvarer ligger trolig i forskrift etter §9 og rapporteringsplikten i §14."
+    }
+  }
+}

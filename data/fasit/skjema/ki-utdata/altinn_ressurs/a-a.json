@@ -1,0 +1,416 @@
+{
+  "svar": {
+    "a05c424c6a0f70dd": {
+      "id": "a05c424c6a0f70dd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Nasjonalbiblioteket",
+      "hjemler": [
+        {
+          "lov": "lov om pliktavlevering",
+          "lovdata_id": "LOV-1989-06-09-32",
+          "paragraf": "2",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Pliktavlevering av dokumenter til Nasjonalbiblioteket er pålagt ved lov."
+    },
+    "a0a31bb8378883c6": {
+      "id": "a0a31bb8378883c6",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "20",
+          "ledd": null
+        }
+      ],
+      "konfidens": "høy",
+      "begrunnelse": "Årlig statistikkrapportering fra samhandlingsleger til SSB etter statistikkloven."
+    },
+    "a13768d00a7eeb16": {
+      "id": "a13768d00a7eeb16",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Rapportering av opplysninger til SSB på lovpålagt grunnlag."
+    },
+    "a24a13abbbe0883f": {
+      "id": "a24a13abbbe0883f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finansforetaksforskriften",
+          "lovdata_id": "FOR-2016-12-09-1502",
+          "paragraf": "1-8",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om betalingstjenestevirksomhet etter finansforetaksforskriften, behandles av Finanstilsynet."
+    },
+    "a30dfd0cff199fb5": {
+      "id": "a30dfd0cff199fb5",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Helsedirektoratet",
+      "hjemler": [
+        {
+          "lov": "folketrygdloven",
+          "lovdata_id": "LOV-1997-02-28-19",
+          "paragraf": "22-7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Avtale om direkteoppgjør inngås med Helsedirektoratet som ledd i trygderefusjonsordningen etter folketrygdloven."
+    },
+    "a343188e3e437980": {
+      "id": "a343188e3e437980",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [
+        {
+          "lov": "brann- og eksplosjonsvernloven",
+          "lovdata_id": "LOV-2002-06-14-20",
+          "paragraf": "21",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding om uhell og feil med eksplosiver til DSB."
+    },
+    "a3717f91b7a64d75": {
+      "id": "a3717f91b7a64d75",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Skatteetaten",
+      "hjemler": [
+        {
+          "lov": "skatteforvaltningsloven",
+          "lovdata_id": "LOV-2016-05-27-14",
+          "paragraf": "8-1",
+          "ledd": 1
+        }
+      ],
+      "konfidens": "hoy",
+      "begrunnelse": "Skattemeldingen er en lovpålagt selvangivelsesplikt for formue og inntekt."
+    },
+    "a3b0111901e028cd": {
+      "id": "a3b0111901e028cd",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Patentstyret",
+      "hjemler": [
+        {
+          "lov": "patentloven",
+          "lovdata_id": "LOV-1967-12-15-9",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "varemerkeloven",
+          "lovdata_id": "LOV-2010-03-26-8",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Endrings-, overdragelses- og lisensmeldinger til Patentstyret etter patent- og varemerkeloven."
+    },
+    "a48e1244cbae72d2": {
+      "id": "a48e1244cbae72d2",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Brønnøysundregistrene",
+      "hjemler": [
+        {
+          "lov": "konkursloven",
+          "lovdata_id": "LOV-1984-06-08-58",
+          "paragraf": "63",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Melding til Konkursregisteret om konkursbo har hjemmel i konkursloven."
+    },
+    "a4f5988bb36036e0": {
+      "id": "a4f5988bb36036e0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "tolloven",
+          "lovdata_id": "LOV-2007-12-21-119",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om refusjon av tollavgift ved gjenutførsel eller destruksjon etter tolloven."
+    },
+    "a6ec17e66c06ca3c": {
+      "id": "a6ec17e66c06ca3c",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "21-10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Midlertidig brukstillatelse gis av kommunen etter plan- og bygningsloven."
+    },
+    "a7a36f6df46328f9": {
+      "id": "a7a36f6df46328f9",
+      "art": "informasjon",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "plan- og bygningsloven",
+          "lovdata_id": "LOV-2008-06-27-71",
+          "paragraf": "12-10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Høring og offentlig ettersyn av planforslag i kommunen, nærmest en informasjonsside."
+    },
+    "a7e98e3393b95a76": {
+      "id": "a7e98e3393b95a76",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "barnehageloven",
+          "lovdata_id": "LOV-2005-06-17-64",
+          "paragraf": "19",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om redusert foreldrebetaling behandles av kommunen; Digitale Helgeland er bare teknisk utgiver."
+    },
+    "a7f7cd1c8a3b541a": {
+      "id": "a7f7cd1c8a3b541a",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "statsforvalter",
+      "hjemler": [
+        {
+          "lov": "pasient- og brukerrettighetsloven",
+          "lovdata_id": "LOV-1999-07-02-63",
+          "paragraf": "4A-4",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Helsepersonells plikt til å melde vedtak om helsehjelp til pasient uten samtykkekompetanse som motsetter seg hjelpen etter kapittel 4A."
+    },
+    "a8189992b5460283": {
+      "id": "a8189992b5460283",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "finanstilsynsloven",
+          "lovdata_id": "LOV-2024-06-21-41",
+          "paragraf": null,
+          "ledd": null
+        },
+        {
+          "lov": "solvens II-forskriften",
+          "lovdata_id": null,
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Kvantitativ kvartalsrapportering under Solvens II til Finanstilsynet."
+    },
+    "a85cb6de34a45c56": {
+      "id": "a85cb6de34a45c56",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Jakt- og fangstrapporteringen er en obligatorisk statistikkundersøkelse med oppgaveplikt etter statistikkloven."
+    },
+    "a8cc7890da5c7864": {
+      "id": "a8cc7890da5c7864",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Luftfartstilsynet",
+      "hjemler": [
+        {
+          "lov": "luftfartsloven",
+          "lovdata_id": "LOV-1993-06-11-101",
+          "paragraf": "5-6",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om bakgrunnssjekk av personell er ledd i Luftfartstilsynets godkjennings- og tilsynsarbeid etter luftfartsloven."
+    },
+    "a9451ed4499136b0": {
+      "id": "a9451ed4499136b0",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "sivilbeskyttelsesloven",
+          "lovdata_id": "LOV-2010-06-25-45",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Taushetserklæring er en plikt for tjenestepliktige."
+    },
+    "a9b73b2229fb7e8f": {
+      "id": "a9b73b2229fb7e8f",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "smittevernloven",
+          "lovdata_id": "LOV-1994-08-05-55",
+          "paragraf": "4-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Egenerklæring om MRSA er knyttet til kommunens smittevernarbeid, men konkret hjemmel er usikker."
+    },
+    "a9e1d1aec95e8f06": {
+      "id": "a9e1d1aec95e8f06",
+      "art": "annet",
+      "ansvarlig": "Digitaliseringsdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Oppstartsskjema om digitaliseringsstrategien er et internt prosjektskjema uten lovhjemmel."
+    },
+    "ab376d7502c94073": {
+      "id": "ab376d7502c94073",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Statistisk sentralbyrå",
+      "hjemler": [
+        {
+          "lov": "statistikkloven",
+          "lovdata_id": "LOV-2019-06-21-32",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Obligatorisk rapportering av timeverk og omsetning til SSB etter statistikkloven."
+    },
+    "ab90b7865e898d44": {
+      "id": "ab90b7865e898d44",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "Arbeidstilsynet",
+      "hjemler": [
+        {
+          "lov": "arbeidsmiljøloven",
+          "lovdata_id": "LOV-2005-06-17-62",
+          "paragraf": "18-1",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Årlig melding til Arbeidstilsynet om bemanning og HMS."
+    },
+    "abeaf4b0be63cace": {
+      "id": "abeaf4b0be63cace",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "alkoholloven",
+          "lovdata_id": "LOV-1989-06-02-27",
+          "paragraf": "1-7",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Søknad om serverings-, salgs- og skjenkebevilling behandles av kommunen etter alkoholloven."
+    },
+    "ad3460b54f51521c": {
+      "id": "ad3460b54f51521c",
+      "art": "tilskudd",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "lov": "skogbrukslova",
+          "lovdata_id": "LOV-2005-05-27-31",
+          "paragraf": null,
+          "ledd": null
+        }
+      ],
+      "konfidens": "lav",
+      "begrunnelse": "Søknad om rentemidler fra skogfond er en støtteordning for skogbruk, men den konkrete hjemmelen er usikker."
+    },
+    "ad62bb6d0f84e48d": {
+      "id": "ad62bb6d0f84e48d",
+      "art": "myndighetsutovelse",
+      "ansvarlig": "kommunen",
+      "hjemler": [
+        {
+          "lov": "parkeringsforskriften",
+          "lovdata_id": "FOR-2016-03-18-301",
+          "paragraf": "10",
+          "ledd": null
+        }
+      ],
+      "konfidens": "middels",
+      "begrunnelse": "Klage på parkeringsgebyr og borttauing behandles av kommunen etter parkeringsforskriften."
+    },
+    "ad8854bab625e188": {
+      "id": "ad8854bab625e188",
+      "art": "informasjon",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "hoy",
+      "begrunnelse": "Veileder, ikke skjema."
+    },
+    "adb5c47157773ee7": {
+      "id": "adb5c47157773ee7",
+      "art": "intern",
+      "ansvarlig": "Direktoratet for samfunnssikkerhet og beredskap",
+      "hjemler": [],
+      "konfidens": "middel",
+      "begrunnelse": "Skjemaet fylles ut av statsforvalterens egen tilsynsgruppe og er et internt tilsynsskjema."
+    },
+    "adcc3ac573c28bed": {
+      "id": "adcc3ac573c28bed",
+      "art": "annet",
+      "ansvarlig": "Utdanningsdirektoratet",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Anonym QA-testapp uten beskrivelse; verken art eller hjemmel kan fastslås."
+    },
+    "adf36b723fb15e9b": {
+      "id": "adf36b723fb15e9b",
+      "art": "annet",
+      "ansvarlig": "utgiver",
+      "hjemler": [],
+      "konfidens": "lav",
+      "begrunnelse": "Generell meldingsapp fra Nasjonalbiblioteket uten klar lovhjemlet saksbehandling."
+    }
+  }
+}

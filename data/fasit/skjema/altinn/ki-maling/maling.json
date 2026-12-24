@@ -1,0 +1,162 @@
+{
+ "regel": "riktig bare når begge juristene sier «riktig»; delvis, feil og uavklart teller som feil",
+ "kilder": {
+  "altinn_ressurs": {
+   "vurdert": 50,
+   "hjemmel": {
+    "riktige": 25,
+    "n": 50,
+    "presisjon": 0.5,
+    "wilson95": [
+     0.37,
+     0.63
+    ]
+   },
+   "jurist_a": {
+    "riktige": 25,
+    "n": 50,
+    "presisjon": 0.5,
+    "wilson95": [
+     0.37,
+     0.63
+    ]
+   },
+   "jurist_b": {
+    "riktige": 25,
+    "n": 50,
+    "presisjon": 0.5,
+    "wilson95": [
+     0.37,
+     0.63
+    ]
+   },
+   "minst_en_jurist": {
+    "riktige": 25,
+    "n": 50,
+    "presisjon": 0.5,
+    "wilson95": [
+     0.37,
+     0.63
+    ]
+   },
+   "samsvar_riktig_ikke_riktig": 1.0,
+   "fordeling": {
+    "a": {
+     "riktig": 25,
+     "delvis": 18,
+     "feil": 6,
+     "uavklart": 1
+    },
+    "b": {
+     "riktig": 25,
+     "delvis": 14,
+     "feil": 10,
+     "uavklart": 1
+    }
+   },
+   "beskrivende_per_kontroll": {
+    "delvis": {
+     "riktige": 2,
+     "n": 22,
+     "presisjon": 0.091,
+     "wilson95": [
+      0.03,
+      0.28
+     ]
+    },
+    "ja": {
+     "riktige": 23,
+     "n": 28,
+     "presisjon": 0.821,
+     "wilson95": [
+      0.64,
+      0.92
+     ]
+    }
+   }
+  },
+  "altinn_skjemaoversikt": {
+   "vurdert": 50,
+   "hjemmel": {
+    "riktige": 25,
+    "n": 50,
+    "presisjon": 0.5,
+    "wilson95": [
+     0.37,
+     0.63
+    ]
+   },
+   "jurist_a": {
+    "riktige": 25,
+    "n": 50,
+    "presisjon": 0.5,
+    "wilson95": [
+     0.37,
+     0.63
+    ]
+   },
+   "jurist_b": {
+    "riktige": 26,
+    "n": 50,
+    "presisjon": 0.52,
+    "wilson95": [
+     0.39,
+     0.65
+    ]
+   },
+   "minst_en_jurist": {
+    "riktige": 26,
+    "n": 50,
+    "presisjon": 0.52,
+    "wilson95": [
+     0.39,
+     0.65
+    ]
+   },
+   "samsvar_riktig_ikke_riktig": 0.98,
+   "fordeling": {
+    "a": {
+     "riktig": 25,
+     "delvis": 21,
+     "feil": 4,
+     "uavklart": 0
+    },
+    "b": {
+     "riktig": 26,
+     "delvis": 19,
+     "feil": 5,
+     "uavklart": 0
+    }
+   },
+   "beskrivende_per_kontroll": {
+    "delvis": {
+     "riktige": 3,
+     "n": 18,
+     "presisjon": 0.167,
+     "wilson95": [
+      0.06,
+      0.39
+     ]
+    },
+    "ja": {
+     "riktige": 22,
+     "n": 32,
+     "presisjon": 0.688,
+     "wilson95": [
+      0.51,
+      0.82
+     ]
+    }
+   }
+  }
+ },
+ "samlet": {
+  "riktige": 50,
+  "n": 100,
+  "presisjon": 0.5,
+  "wilson95": [
+   0.4,
+   0.6
+  ]
+ }
+}
