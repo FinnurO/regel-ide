@@ -166,8 +166,8 @@ public class KiAgentKlientOpenAiKompatibelTests
     public async Task Parser_kostnaden_fra_usage_cost_i_svaret(string cost)
     {
         // [Ny 2026-12-24] HostYourAI oppgir kostnaden i euro i usage.cost.
-        var svarJson = $$"""
-            {"choices": [{"message": {"content": "[]"}}], "usage": {"prompt_tokens": 100, "completion_tokens": 20, "cost": {{cost}}}}
+        var svarJson = $$$"""
+            {"choices": [{"message": {"content": "[]"}}], "usage": {"prompt_tokens": 100, "completion_tokens": 20, "cost": {{{cost}}}}}
             """;
         using var http = new HttpClient(new StubHandler(HttpStatusCode.OK, svarJson));
         var resultat = await new KiAgentKlientOpenAiKompatibel(http, LagConfig()).GenererAsync("s", "k");
