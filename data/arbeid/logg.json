@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-arbeidslogg.py: gh pr list --state merged --repo FinnurO/regel-ide (nummer, tittel, flettetidspunkt, lenke) og de håndskrevne merknadene i arbeid/pr-merknader.json. Målingene er regnet fra k av n og kontrollert mot data/fasit/presisjon.json.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2026-12-25T13:58:08Z",
+ "eksportert": "2026-12-25T18:49:02Z",
  "repo": "FinnurO/regel-ide",
  "fra_pr": 583,
  "terskel": {
@@ -10,14 +10,84 @@
   "tekst": "Sikker betyr presisjon minst 0,9 og nedre grense i Wilson-intervallet (95 %) minst 0,8, målt av to uavhengige juristagenter (KI). Et svar er riktig bare når begge sier riktig, og usikker teller som feil."
  },
  "teller": {
-  "logg": 19,
+  "logg": 21,
   "andre": 6,
   "ikke_beskrevet": 0,
   "beslutninger": 19,
   "sporsmal": 10,
-  "pagar": 4
+  "pagar": 3
  },
  "logg": [
+  {
+   "nr": 609,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T18:44:08Z",
+   "tittel": "Skjema: sikker hjemmel fra åpne kilder for 190 skjema (SSB og helsepersonell), målt av to jurister (docs/40 §13)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/609",
+   "kategori": "data og metode",
+   "omrade": "Skjema, aktør og hjemmel",
+   "sammendrag": "190 skjema har fått sikker hjemmel fra åpne kilder: SSBs opplysningsplikt (statistikkloven § 10) og autorisasjon av helsepersonell med utdanning fra utlandet (helsepersonelloven § 48 a). Et tredje mønster, kildens egen pliktparagraf, holdt ikke og ble ikke tatt i bruk.",
+   "presisjon": [
+    {
+     "hva": "SSB: statistikkloven § 10 første ledd",
+     "riktige": 57,
+     "n": 60,
+     "presisjon": 0.95,
+     "wilson95": [
+      0.863,
+      0.983
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Helsepersonell med utdanning fra utlandet: hpl. § 48 a",
+     "riktige": 28,
+     "n": 28,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.879,
+      1.0
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Kildens egen pliktparagraf (ikke tatt i bruk)",
+     "riktige": 49,
+     "n": 84,
+     "presisjon": 0.583,
+     "wilson95": [
+      0.477,
+      0.683
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 608,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T14:11:45Z",
+   "tittel": "Arbeidssiden: hva som er gjort, beslutninger, åpne spørsmål og det som pågår",
+   "url": "https://github.com/FinnurO/regel-ide/pull/608",
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Denne arbeidssiden: hva som er gjort, beslutningene med begrunnelse, de åpne spørsmålene og det som pågår, som åpne data.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret, så det er ingenting å måle."
+  },
   {
    "nr": 607,
    "dato": "2026-12-25",

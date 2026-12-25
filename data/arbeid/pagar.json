@@ -1,33 +1,39 @@
 {
-  "_kilde": "Håndskrevet. Arbeidet som er satt i gang, men ikke flettet. Statusen oppdateres når arbeidet er flettet.",
-  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
-  "_vedlikehold": "Når et arbeid er flettet: fjern det her, legg merknaden for PR-en i pr-merknader.json og kjør nettside/tools/eksporter-arbeidslogg.py. Nytt arbeid legges til når det starter.",
-  "oppdatert": "2026-12-25",
-  "merknad": "Statusen oppdateres når arbeidet er flettet. Da flytter det til «Hva som er gjort».",
-  "arbeid": [
-    {
-      "id": "p-variasjonsniva", "tema": "Kommunenes tjenester", "startet": "2026-12-25",
-      "tittel": "Variasjonsnivået for kommunetjenestene",
-      "beskrivelse": "Variasjonsnivået sier om vilkårene for en kommunetjeneste er like i hele landet, gir kommunen et skjønn eller kan ha en lokal forskrift. Det ble sist målt til 0,85 (51 av 60) og holder ikke terskelen. Arbeidet skal rette nivåene og måle dem på nytt.",
-      "relatert": {"tekst": "Kommunenes tjenester", "sti": "kommunetjenester/"}
-    },
-    {
-      "id": "p-skjemahjemler", "tema": "Skjema", "startet": "2026-12-25",
-      "tittel": "Hjemlene for skjemaene, kontrollert mot åpne kilder",
-      "beskrivelse": "Mange skjema har en kjent aktør, men en usikker hjemmel. To mønsterregler fra åpne kilder (SSB og autorisasjon av helsepersonell) holdt terskelen i en måling med to juristagenter og gir sikker hjemmel for 190 skjema; en tredje holdt ikke. Venter på fletting og kjøring mot basen.",
-      "relatert": {"tekst": "Skjema, aktør og hjemmel", "sti": "skjema/"}
-    },
-    {
-      "id": "p-fksf-oppfolging", "tema": "Fylkeskommunenes og statsforvalternes tjenester", "startet": "2026-12-25",
-      "tittel": "Oppfølging av fylkeskommunenes og statsforvalternes tjenester",
-      "beskrivelse": "Uklarhetene fra byggesaken følges opp. Tjenesten for skilting på fylkesveg flyttes fra fylkeskommunene til Statens vegvesen (skiltforskriften § 29 nr. 1).",
-      "relatert": {"tekst": "Fylkeskommunenes og statsforvalternes tjenester", "sti": "gruppetjenester/"}
-    },
-    {
-      "id": "p-arbeidssiden", "tema": "Nettsiden", "startet": "2026-12-25",
-      "tittel": "Denne siden",
-      "beskrivelse": "En offentlig side som viser hva som er gjort, hvilke beslutninger som er tatt, hvilke spørsmål som er åpne, og hva som pågår.",
-      "relatert": null
-    }
-  ]
+ "_kilde": "Håndskrevet. Arbeidet som er satt i gang, men ikke flettet. Statusen oppdateres når arbeidet er flettet.",
+ "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
+ "_vedlikehold": "Når et arbeid er flettet: fjern det her, legg merknaden for PR-en i pr-merknader.json og kjør nettside/tools/eksporter-arbeidslogg.py. Nytt arbeid legges til når det starter.",
+ "oppdatert": "2026-12-25",
+ "merknad": "Statusen oppdateres når arbeidet er flettet. Da flytter det til «Hva som er gjort».",
+ "arbeid": [
+  {
+   "id": "p-variasjonsniva",
+   "tema": "Kommunenes tjenester",
+   "startet": "2026-12-25",
+   "tittel": "Variasjonsnivået for kommunetjenestene",
+   "beskrivelse": "Variasjonsnivået sier om vilkårene for en kommunetjeneste er like i hele landet, gir kommunen et skjønn eller kan ha en lokal forskrift. Det ble sist målt til 0,85 (51 av 60) og holder ikke terskelen. Arbeidet skal rette nivåene og måle dem på nytt.",
+   "relatert": {
+    "tekst": "Kommunenes tjenester",
+    "sti": "kommunetjenester/"
+   }
+  },
+  {
+   "id": "p-fksf-oppfolging",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "startet": "2026-12-25",
+   "tittel": "Oppfølging av fylkeskommunenes og statsforvalternes tjenester",
+   "beskrivelse": "Uklarhetene fra byggesaken følges opp. Tjenesten for skilting på fylkesveg flyttes fra fylkeskommunene til Statens vegvesen (skiltforskriften § 29 nr. 1).",
+   "relatert": {
+    "tekst": "Fylkeskommunenes og statsforvalternes tjenester",
+    "sti": "gruppetjenester/"
+   }
+  },
+  {
+   "id": "p-kh04",
+   "tema": "Skjema",
+   "startet": "2026-12-25",
+   "tittel": "Proveniensen for lagrede KI-svar",
+   "beskrivelse": "En ny kjøring uten KI-kall skal ikke skrive om hvilken modell som laget et lagret svar. I dag gjør den det, og da blir kjøringen ikke-idempotent og proveniensen feil.",
+   "relatert": []
+  }
+ ]
 }
