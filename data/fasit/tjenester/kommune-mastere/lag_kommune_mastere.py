@@ -387,6 +387,10 @@ def malestatus(mid, maling, maling_hjemmel=None, hjemmel_usikker=None, maling_ni
                       "i_utvalget": mid in set(d["begge_riktig"]) | set(d["ikke_riktig"]), "maling": f"nivårunde 2 {maling_niva2['dato']}"}
         if etter_niva2:
             ut["niva"]["grunn"] = "Rettet etter målingen i nivårunde 2; ikke målt på nytt."
+        elif mid in d["ikke_riktig"]:
+            # En master i utvalget som ikke fikk riktig av begge måleagentene, står som usikker selv om lista holder terskelen.
+            ut["niva"]["status"] = "usikker"
+            ut["niva"]["grunn"] = "I utvalget i nivårunde 2 og ikke riktig etter begge måleagentene; se uklarhetslista."
     return ut
 
 
@@ -510,7 +514,7 @@ def main():
                                      f"Wilson 95 % {tall[1]}–{tall[2]}; to juristagenter, KI).")
         if maling_niva2:
             mn = maling_niva2["dimensjoner"]["niva"]["begge"]
-            if mn["over_terskel"] and not r.get("etter_niva2"):
+            if mn["over_terskel"] and not r.get("etter_niva2") and mid not in maling_niva2["dimensjoner"]["niva"]["ikke_riktig"]:
                 tall = [f"{x:.2f}".replace(".", ",") for x in (mn["presisjon"], *mn["wilson95"])]
                 merknader.append(f"Variasjonsnivået er målt sikkert for lista {maling_niva2['dato']} (kommunemaster-niva, nivårunde 2: {mn['riktige']}/"
                                  f"{mn['n']} = {tall[0]}, Wilson 95 % {tall[1]}–{tall[2]}; to juristagenter, KI).")

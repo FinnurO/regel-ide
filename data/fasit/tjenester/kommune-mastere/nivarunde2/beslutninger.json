@@ -1624,5 +1624,27 @@
   "betinget": 3,
   "lokal_pris": 1,
   "mastere": 52
+ },
+ "etter_malingen": {
+  "beskrivelse": "Rettet etter den uavhengige målingen i nivårunde 2 (presisjon/maling-niva2.json); ikke målt på nytt (etter_niva2). Bare der begge måleagentene sa feil og nivået ikke er bindende.",
+  "beslutninger": {
+   "ho-skolehelse": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Omfanget av skolehelsetjenesten og helsestasjon for ungdom innenfor «nødvendige» og forsvarlige tjenester fastsetter kommunen (hol § 3-1 første ledd, § 3-2 første ledd nr. 1); innholdet er bundet av forskrift om helsestasjons- og skolehelsetjenesten § 5 og § 6"
+     }
+    },
+    "grunnlag": "Begge måleagentene (D1 og D2): omfanget fastsettes innenfor «nødvendige» tjenester etter hol § 3-1; brukeren har ikke rettskrav på et bestemt omfang."
+   }
+  },
+  "ikke_endret": {
+   "bhg-gratis-kjernetid": "Begge måleagentene sa feil (hjemmelen gjelder pris; retten er nasjonal etter foreldrebetalingsforskriften § 3c). Nivået er bindende fra juristrunden og står; på uklarhetslista.",
+   "valg": "Bare D1 sa feil (søndagsvalg og lengre åpningstid etter valgloven § 9-1 fjerde og femte ledd); D2 regnet det som organisering. Ikke endret; på uklarhetslista."
+  }
  }
 }

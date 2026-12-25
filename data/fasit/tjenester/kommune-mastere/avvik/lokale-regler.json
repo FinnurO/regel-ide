@@ -1445,6 +1445,19 @@
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-plass."
   },
   {
+   "id": "7cdc7133198c:skole-bortvising",
+   "kommunenummer": "1160",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skulereglar Vindafjord kommune (KS 007/25)",
+   "kilde_url": "https://www.vindafjord.kommune.no/_f/p14/iea246d87-8875-4e31-b0cd-a42879dd07a2/forskrift-om-skulereglar-mskuledemokrati.pdf",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskulen og den vidaregåande opplæringa (opplæringslova) §10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "566a1349c969:skole-permisjon",
    "kommunenummer": "1160",
    "organisasjonsnummer": null,
@@ -1794,6 +1807,19 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-kulturskole."
+  },
+  {
+   "id": "8ce1bde1b5f3:skole-bortvising",
+   "kommunenummer": "1514",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skuledemokrati og skulereglar",
+   "kilde_url": "https://www.sande.kommune.no/_f/p37/i5d96b805-994e-46f2-ba81-4dbd76948c12/forskrift-om-skuledemokrati-og-skulereglar.pdf",
+   "dato": "2024-06-18",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30, om grunnskulen og den vidaregåande opplæringa (opplæringslova) § 10-4, § 10-5, § 10-6, § 10-7, § 13-1, § 13-2 og § 27-2",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "a072b2f9a9af:skole-permisjon",
@@ -2470,6 +2496,19 @@
    "hjemmel": "hjemmel i lov av 9. juni 2023 nr. 30 om grunnskolen og den videregåande opplæring (Opplæringslova) § 4-5",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+  },
+  {
+   "id": "45eff4db3ad4:skole-bortvising",
+   "kommunenummer": "1539",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skulereglar i Rauma kommune",
+   "kilde_url": "https://www.rauma.kommune.no/tjenester/barnehage-skole-og-sfo/skole-og-sfo/skoleforskrifter/forskrift-om-skuleregler-i-rauma-kommune/",
+   "dato": "2011-05-10",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30; Lov om grunnskuleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "5ebb193011ae:bhg-plass",
@@ -3315,6 +3354,19 @@
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (gebyrregulativ, vann). Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+  },
+  {
+   "id": "1707550e526b:skole-bortvising",
+   "kommunenummer": "1578",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skulereglar i Fjord kommune",
+   "kilde_url": "https://www.fjord.kommune.no/_f/p51/id9f17612-f4ac-4de6-a967-9cdf07a81148/forskrift-om-skulereglar-i-fjord-kommune.pdf",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskuleopplæring og den vidaregåande opplæringa (Opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "64cca023dd45:skole-permisjon",
@@ -4318,19 +4370,6 @@
    "merknad": "Forskrift (barnehage/skole (vedtekter, skolekretser, opptak)). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
-   "id": "e8210399c3b5:skole-plass",
-   "kommunenummer": "1820",
-   "organisasjonsnummer": null,
-   "master": "skole-plass",
-   "type": "lokal_forskrift",
-   "tittel": "Forslag - Forskrift om skole- og feriedager 2027-2028 og 2028-2029",
-   "kilde_url": "https://www.alstahaug.kommune.no/download/18.2068c53e1a1f8913a6fe27/1795422525879/Forslag%20-%20Forskrift%20om%20skole-%20og%20feriedager%202027-2028%20og%202028-2029.pdf",
-   "dato": "2023-06-09",
-   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 14-1 andre ledd",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
-  },
-  {
    "id": "7a11023c5fb5:avl-slam",
    "kommunenummer": "1820",
    "organisasjonsnummer": null,
@@ -4355,19 +4394,6 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (retningslinje, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:renovasjon."
-  },
-  {
-   "id": "867cab2f8f70:skole-plass",
-   "kommunenummer": "1822",
-   "organisasjonsnummer": null,
-   "master": "skole-plass",
-   "type": "lokal_forskrift",
-   "tittel": "Forskrift om skole- og feriedager (skoleruta) skoleåret 2026",
-   "kilde_url": "https://www.leirfjord.kommune.no/download/18.211a366b19b5ab20c7c7de8/1768391513606/Forskrift%20om%20skolerute%202026%20%202027.docx",
-   "dato": "2023-06-09",
-   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 14-1 andre ledd, jf. delegasjonsreglementet vedtatt av kommunestyret 18.09.2024 i Leirfjord kommune",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "8c7c75972064:bhg-plass",
@@ -4498,6 +4524,19 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+  },
+  {
+   "id": "d6ba09c2ac7c:skole-bortvising",
+   "kommunenummer": "1826",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler for Hattfjelldal kommune",
+   "kilde_url": "https://hattfjelldal.kommune.no/_f/p1/i7bea2845-5efb-48b8-87c7-e6e7349cdf4a/forskrift-om-skoleregler-for-hattfjelldal-kommune.pdf",
+   "dato": null,
+   "hjemmel": "Opplæringsloven § 10-7 skoleregler",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "519fc201439b:bhg-plass",
@@ -4992,19 +5031,6 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (gebyrregulativ, gebyr/betaling). Gyldighet ikke kontrollert. Koblet med regelen tittel:matr-deling."
-  },
-  {
-   "id": "cc8b557d6f98:skole-plass",
-   "kommunenummer": "1835",
-   "organisasjonsnummer": null,
-   "master": "skole-plass",
-   "type": "lokal_forskrift",
-   "tittel": "Forskrift om skole- og feriedager skoleåret 2026",
-   "kilde_url": "https://www.trana.kommune.no/download/18.b60681719eb478d17f347d/1781607142768/Forskrift%20om%20skole-%20og%20feriedager%202026-2027%20-%20Skolerute.pdf",
-   "dato": "2023-06-09",
-   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 14-1 andre ledd",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "67afdd688b8e:bhg-plass",
@@ -6242,17 +6268,17 @@
    "merknad": "Mulig lokal regel (gebyrregulativ, havn). Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
   },
   {
-   "id": "4b49da751d25:pbl-ulovlighet",
+   "id": "4b49da751d25:matr-deling",
    "kommunenummer": "1875",
    "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
-   "type": "lokal_forskrift",
+   "master": "matr-deling",
+   "type": "egenbetaling",
    "tittel": "Forskrift om unntak fra tidsfrister i saker som krever oppmålingsforretning, Hamarøy kommune, Nordland - Lovdata",
    "kilde_url": "https://www.hamaroy.kommune.no/tjenester/byggesak-plan-kart-og-eiendom/oppmaling-og-deling",
    "dato": "2009-12-10",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Forskrift (annet). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
+   "merknad": "Forskrift (annet). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "871612ec79ee:brann-feiing",
@@ -6879,19 +6905,6 @@
    "merknad": "Mulig lokal regel (forskrift, renovasjon/avfall). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:renovasjon."
   },
   {
-   "id": "de7917ef00ff:oljetank",
-   "kommunenummer": "3107",
-   "organisasjonsnummer": null,
-   "master": "oljetank",
-   "type": "lokal_forskrift",
-   "tittel": "Lokal forskrift 2026-04-30-711 (lenketekst mangler)",
-   "kilde_url": "https://www.fredrikstad.kommune.no/tjenester/samfunn-planarbeid-medvirkning/hoeringer-og-kunngjoeringer/kunngjoeringer/revidert-gebyrforskrift-for-vann-og-avloep-er-vedtatt/",
-   "dato": "2026-04-30",
-   "hjemmel": "hjemmel i lov 6. juni 2025 nr. 26 om kommunale vass- og avløpsanlegg (vass- og avløpsanleggslova) § 4 første ledd og forskrift 1. juni 2004 nr. 931 om begrensning av forurensning (forurensningsforskriften) § 16-1 andre ledd og § 11-4",
-   "utfort_av": null,
-   "merknad": "Forskrift (avløp). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
-  },
-  {
    "id": "899e92a167a6:renovasjon",
    "kommunenummer": "3107",
    "organisasjonsnummer": null,
@@ -7306,6 +7319,32 @@
    "hjemmel": "opplæringslova (skoletilhørighet) [utledet, paragraf usikker]",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:skole-plass."
+  },
+  {
+   "id": "bc13bd434bfc:skole-bortvising",
+   "kommunenummer": "3118",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift for skoledemokrati og skoleregler for grunnskolene i Indre Østfold kommune",
+   "kilde_url": "https://www.io.kommune.no/tjenester/skole-og-utdanning/soknadsskjemaer-rutiner-og-reglement/forskrift-for-skoledemokrati-og-skoleregler/",
+   "dato": null,
+   "hjemmel": "hjemmel i opplæringsloven § 10-5 og § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
+   "id": "1e2aee6e4df6:skole-bortvising",
+   "kommunenummer": "3118",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "FORSKRIFT OM SKOLEDEMOKRATIET OG SKOLEREGLER",
+   "kilde_url": "https://www.io.kommune.no/_f/p1/i8eccd44d-fc9c-4abf-a085-2e44bc373533/forskrift-om-skoledemokrati-og-skoleregler-i-indre-ostfold-kommune.pdf",
+   "dato": null,
+   "hjemmel": "hjemmel i opplæringsloven § 10-5 og § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "58435e9ddafd:skole-plass",
@@ -8621,17 +8660,17 @@
    "merknad": "Mulig lokal regel (retningslinje, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:bhg-plass."
   },
   {
-   "id": "ec8555d0fb8a:pbl-ulovlighet",
+   "id": "ec8555d0fb8a:avl-utslipp",
    "kommunenummer": "3209",
    "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
-   "type": "egne_vilkar",
+   "master": "avl-utslipp",
+   "type": "egenbetaling",
    "tittel": "Private avløpsanlegg",
    "kilde_url": "https://www.ullensaker.kommune.no/virksomheter/vann-og-avlop/avlop-og-overvann2/private-avlopsanlegg/",
    "dato": null,
    "hjemmel": "hjemmel i forurensningsforskriften §16 og Plan- og bygningslovens § 33-1",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, avløp). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, avløp). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:avl-utslipp."
   },
   {
    "id": "506aabeb679a:alk-salg",
@@ -9113,6 +9152,32 @@
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den videregående opplæringa § 2-2",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-permisjon."
+  },
+  {
+   "id": "e1108502a9d3:skole-bortvising",
+   "kommunenummer": "3218",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler og skoledemokrati",
+   "kilde_url": "https://www.as.kommune.no/tjenester/barnehage-skole-og-utdanning/grunnskolen/grunnskolens-forskrifter/forskrift-om-skoleregler-og-skoledemokrati",
+   "dato": null,
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
+   "id": "ffee97d91b49:skole-bortvising",
+   "kommunenummer": "3218",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler og skoledemokrati for",
+   "kilde_url": "https://as2020.custompublish.com/getfile.php/5449001.2703.m7jzssubswmlli/Forskrift_om_skoleregler_og_skoledemokrati_i_As_kommune+%281%29.PDF",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "50e8ccaeb19b:skole-sfo",
@@ -9843,6 +9908,19 @@
    "merknad": "Forskrift (barnehage/skole (vedtekter, skolekretser, opptak)). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
+   "id": "9251592ee37a:bhg-gratis-kjernetid",
+   "kommunenummer": "3228",
+   "organisasjonsnummer": null,
+   "master": "bhg-gratis-kjernetid",
+   "type": "egne_vilkar",
+   "tittel": "Nye vedtekter fra 12.11.2025",
+   "kilde_url": "https://www.nes.kommune.no/siteassets/barnehage/vedtekter-for-kommunal-barnehager/vedtekter_og_betalingsreglement_for_kommunale_barnehager_revidert_h_sten_2025_679716_1_a_2592868.pdf",
+   "dato": "2025-11-12",
+   "hjemmel": "hjemmel i barnehageloven § 20",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "671688a212f8:va-tilknytning",
    "kommunenummer": "3228",
    "organisasjonsnummer": null,
@@ -10493,17 +10571,17 @@
    "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
-   "id": "03623b1f5e78:pbl-ulovlighet",
+   "id": "03623b1f5e78:matr-deling",
    "kommunenummer": "3238",
    "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
-   "type": "lokal_forskrift",
+   "master": "matr-deling",
+   "type": "egenbetaling",
    "tittel": "Nannestad kommune har vinterforskrift . Frist for gjennomføring av oppmålingsforretning løper ikke i vinterhalvåret i tiden mellom 1. november og 1. mai.",
    "kilde_url": "https://www.nannestad.kommune.no/tjenester/teknisk-naring-og-eiendom/eiendom/",
    "dato": "2010-09-01",
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Forskrift (annet). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
+   "merknad": "Forskrift (annet). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "8565bb383314:bhg-plass",
@@ -10818,10 +10896,10 @@
    "merknad": "Forskrift (politivedtekt/ordensforskrift). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Gyldighet ikke kontrollert. Koblet med regelen tittel:alk-salg+alk-skjenk."
   },
   {
-   "id": "f7f6eecb226f:pbl-ulovlighet",
+   "id": "f7f6eecb226f:pbl-refusjon",
    "kommunenummer": "3301",
    "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
+   "master": "pbl-refusjon",
    "type": "egne_vilkar",
    "tittel": "7. Bestemmelser og retningslinjer",
    "kilde_url": "https://www.drammen.kommune.no/tjenester/arealplan-kart-deling-seksjonering-oppmaaling/kommuneplaner-og-retningslinjer/planbeskrivelsen/7.-bestemmelser-og-retningslinjer",
@@ -10831,10 +10909,10 @@
    "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, annet). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
-   "id": "60b9ca3f52fc:pbl-ulovlighet",
+   "id": "60b9ca3f52fc:pbl-refusjon",
    "kommunenummer": "3301",
    "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
+   "master": "pbl-refusjon",
    "type": "egne_vilkar",
    "tittel": "2 Forholdet til vedtatte arealplaner",
    "kilde_url": "https://www.drammen.kommune.no/politikk-samfunn/planer/kommuneplanens-arealdel-2025-2037/bestemmelser-og-retningslinjer/del-1-generelle-bestemmelser/2-forholdet-til-vedtatte-arealplaner/",
@@ -10857,28 +10935,15 @@
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-plass."
   },
   {
-   "id": "3a0c8d98b88f:skole-plass",
+   "id": "513dc1d64af4:skole-bortvising",
    "kommunenummer": "3303",
    "organisasjonsnummer": null,
-   "master": "skole-plass",
+   "master": "skole-bortvising",
    "type": "lokal_forskrift",
-   "tittel": "Forskrift om skole og feriedager 2025-2026 og 2026-2027",
-   "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/1c44d7ad-74fe-43fd-b2ab-aab94c2116a3.pdf",
+   "tittel": "Forskrift om skoleregler for skolene i Kongsberg kommune",
+   "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/3ad172db-d7ca-4543-9cd0-a304820c7fa5.pdf",
    "dato": "2023-06-09",
-   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa, opplæringslova § 14-1 andre ledd",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
-  },
-  {
-   "id": "8cf443ce1365:skole-plass",
-   "kommunenummer": "3303",
-   "organisasjonsnummer": null,
-   "master": "skole-plass",
-   "type": "lokal_forskrift",
-   "tittel": "Forskrift om skole- og feriedager 2027-2028 og 2028-2029",
-   "kilde_url": "https://aimblob.blob.core.windows.net/aimfiles/30674076-5660-4ce1-85a4-211fb313c277.pdf",
-   "dato": "2023-06-09",
-   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa, opplæringslova § 14-1 andre ledd",
+   "hjemmel": "hjemmel i lov 9.juni 2023, nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa, opplæringslova § 10-7",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
@@ -11310,6 +11375,19 @@
    "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 2-2 fjerde ledd",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-permisjon."
+  },
+  {
+   "id": "a6d86066ae79:skole-bortvising",
+   "kommunenummer": "3320",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift skoleregler FLÅ SKOLE",
+   "kilde_url": "https://flaa.kommune.no/filer/siteassets/skole/forskrift-skoleregler-fla-skole.pdf",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "9774eae21885:skole-sfo",
@@ -12261,17 +12339,17 @@
    "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, feiing/brann). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
-   "id": "5fd602ce0036:pbl-ulovlighet",
+   "id": "5fd602ce0036:pbl-tillatelse",
    "kommunenummer": "3411",
    "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
-   "type": "egne_vilkar",
+   "master": "pbl-tillatelse",
+   "type": "egenbetaling",
    "tittel": "Byggesaksbehandling, bygningskontroll",
    "kilde_url": "https://www.ringsaker.kommune.no/prisregulativ-2026/byggesaksbehandling-bygningskontroll",
    "dato": null,
    "hjemmel": "Plan- og bygningsloven § 33-1",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, annet). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, annet). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:pbl-tillatelse."
   },
   {
    "id": "627abb06c287:seksjonering",
@@ -13873,6 +13951,32 @@
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
+   "id": "6bd39ce2e58d:skole-bortvising",
+   "kommunenummer": "3443",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler og skoledemokrati for grunnskolen",
+   "kilde_url": "https://vestre-toten.kommune.no/barnehage-skole-og-ppt/skole-og-sfo/forskrifter-og-retningslinjer/",
+   "dato": "2025-01-30",
+   "hjemmel": "hjemmel i lov av 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringsloven) § 10-7",
+   "utfort_av": null,
+   "merknad": "Forskrift (barnehage/skole (vedtekter, skolekretser, opptak)). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
+   "id": "cc6829615778:skole-bortvising",
+   "kommunenummer": "3443",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler og skoledemokrati for Vestre Toten kommune",
+   "kilde_url": "https://vestre-toten.kommune.no/_f/p1/i66640838-2dff-4d18-9d8d-ef508fa8c36f/forskrift-om-skoleregler-og-skoledemokrati-i-grunnskolen-i-vestre-toten-kommune.pdf",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov av 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringsloven) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "b271a6a5d746:skole-plass",
    "kommunenummer": "3443",
    "organisasjonsnummer": null,
@@ -14341,19 +14445,6 @@
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
   },
   {
-   "id": "21c991eb1235:skole-plass",
-   "kommunenummer": "3451",
-   "organisasjonsnummer": null,
-   "master": "skole-plass",
-   "type": "lokal_forskrift",
-   "tittel": "Forskrift om skole- og feriedager for skoleåret 2026-27",
-   "kilde_url": "https://www.nord-aurdal.kommune.no/_f/p1/ice977af8-1cbf-42cf-96b0-a68d7271d6d3/forskrift-om-skole-og-feriedager-2026-2027.pdf",
-   "dato": "2023-06-09",
-   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskolen og den vidaregåande opplæringa (opplæringslova) § 14-1 andre ledd",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
-  },
-  {
    "id": "ba08ac76bed5:va-tilknytning",
    "kommunenummer": "3452",
    "organisasjonsnummer": null,
@@ -14393,17 +14484,17 @@
    "merknad": "Mulig lokal regel (vedtekt, gebyr/betaling). Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:eskatt-klage."
   },
   {
-   "id": "4a9e868350af:pbl-ulovlighet",
+   "id": "4a9e868350af:matr-deling",
    "kommunenummer": "3452",
    "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
-   "type": "lokal_forskrift",
+   "master": "matr-deling",
+   "type": "egenbetaling",
    "tittel": "Lokal forskrift om unntak frå tidsfristar i oppmålingsaker",
    "kilde_url": "https://www.vestre-slidre.kommune.no/tenester/plan-bygg-og-eigedom/eigedom-og-oppmaling/lover-og-forskrifter/lokal-forskrift-om-unntak-fra-tidsfristar-i-oppmalingsaker/",
    "dato": null,
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, annet). Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet."
+   "merknad": "Mulig lokal regel (forskrift, annet). Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
    "id": "2a5f8306e8a2:eskatt-klage",
@@ -15251,17 +15342,17 @@
    "merknad": "Mulig lokal regel (gebyrregulativ, gebyr/betaling). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:pbl-tillatelse."
   },
   {
-   "id": "c516c44d2d96:pbl-ulovlighet",
+   "id": "c516c44d2d96:pbl-tillatelse",
    "kommunenummer": "3911",
    "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
-   "type": "lokal_forskrift",
+   "master": "pbl-tillatelse",
+   "type": "egenbetaling",
    "tittel": "Lokal forskrift for reguleringsplan, bygge- og delesaksbehandling, oppmåling og eierseksjonering",
    "kilde_url": "https://faerder.kommune.no/_f/p1/i9ae9bcd1-7ba1-45d9-a6c5-89d30b791801/gebyrregulativ_rbo_2026_1147353_1_a_2605962.pdf",
    "dato": "2025-12-10",
    "hjemmel": "Plan- og bygningsloven § 33-1, jf. også byggesaksforskriften, matrikkelloven § 32, jf. også",
    "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, annet). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+   "merknad": "Mulig lokal regel (forskrift, annet). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:pbl-tillatelse."
   },
   {
    "id": "c531b8af9bc1:va-tilknytning",
@@ -15418,6 +15509,19 @@
    "hjemmel": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
    "utfort_av": null,
    "merknad": "Forskrift (vann). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
+  },
+  {
+   "id": "0b073693c232:skole-bortvising",
+   "kommunenummer": "4005",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "egne_vilkar",
+   "tittel": "Skoleregler Notodden kommunes",
+   "kilde_url": "https://www.notodden.kommune.no/artikkel/Skoleregler-Notodden",
+   "dato": null,
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den videregående opplæring (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "2f732a378dc2:pbl-tillatelse",
@@ -15834,6 +15938,19 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (vedtekt, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-sfo."
+  },
+  {
+   "id": "eca612be6a11:skole-bortvising",
+   "kommunenummer": "4020",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler i grunnskolene i Midt-Telemark kommune",
+   "kilde_url": "https://midt-telemark.kommune.no/vare-tjenester/skole/planer-regler-og-retningslinjer/skoleregler/",
+   "dato": "2025-06-16",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "1956a7b5135e:va-tilknytning",
@@ -17318,6 +17435,19 @@
    "merknad": "Mulig lokal regel (gebyrregulativ, gebyr/betaling). Gyldighet ikke kontrollert. Koblet med regelen tittel:pbl-privat-plan."
   },
   {
+   "id": "5536ed72ebad:skole-bortvising",
+   "kommunenummer": "4212",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Lokal forskrift om skoleregler",
+   "kilde_url": "https://www.vegarshei.kommune.no/_f/p1/ief06abb0-339d-4a99-b1c6-01f7b2ca64ad/lokal-forskrift-om-skoleregler-for-vegarshei-skule.pdf",
+   "dato": null,
+   "hjemmel": "hjemmel i lov om grunnskoleopplæringa og den vidaregåande opplæringa (Opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "8e91652939bb:eskatt-klage",
    "kommunenummer": "4213",
    "organisasjonsnummer": null,
@@ -17537,6 +17667,19 @@
    "hjemmel": "hjemmel i opplæringslova § 4-5 femte ledd",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-sfo."
+  },
+  {
+   "id": "3aeff0125e3c:skole-bortvising",
+   "kommunenummer": "4214",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler i Froland kommune",
+   "kilde_url": "https://www.froland.kommune.no/_f/p1/i5e615b17-a795-48ff-aae2-9ae5baf61b7e/forskrift-om-skoleregler-i-froland-kommune.pdf",
+   "dato": null,
+   "hjemmel": "hjemmel i lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "15dfaf64609a:skole-permisjon",
@@ -18356,6 +18499,19 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (retningslinje, renovasjon/avfall). Gyldighet ikke kontrollert. Koblet med regelen tittel:renovasjon."
+  },
+  {
+   "id": "dc0276c5c72d:skole-bortvising",
+   "kommunenummer": "4225",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Lenke: Forskrift om skoleregler",
+   "kilde_url": "https://www.lyngdal.kommune.no/globalassets/skole-og-sfo/_dokumenter/reglement-og-forskrifter/forskrift-om-skoleregler-i-lyngdal-kommune.pdf",
+   "dato": "2024-09-19",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskolen og den vidaregåande opplæringa (opplæringslova), jfr. § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "04ec672ac138:va-tilknytning",
@@ -19983,6 +20139,19 @@
    "merknad": "Mulig lokal regel (gebyrregulativ, landbruk/skog). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:pbl-tillatelse."
   },
   {
+   "id": "0f0c6cf1579b:skole-bortvising",
+   "kommunenummer": "4626",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift skulereglar Ulveset skule",
+   "kilde_url": "https://www.oygarden.kommune.no/ulvesetskule/_f/p60/i171299e0-ff5e-4523-be93-f2142f569771/forskrift-skulereglar-ulveset-skule.pdf",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "165938ec3da3:skole-permisjon",
    "kommunenummer": "4626",
    "organisasjonsnummer": null,
@@ -20215,6 +20384,19 @@
    "hjemmel": "brann- og eksplosjonsvernloven § 28 [utledet]",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (gebyrregulativ, feiing/brann). Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:brann-feiing."
+  },
+  {
+   "id": "29ecc12806b7:skole-bortvising",
+   "kommunenummer": "4627",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Lokal forskrift om skoleregler for offentlige grunnskoler, Askøy kommune",
+   "kilde_url": "https://www.askoy.kommune.no/tjenester/skole-og-sfo/grunnskole/elevenes-velferd/reglement-og-vedtekter/skoleregler-i-askoyskolen",
+   "dato": "2024-09-12",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Forskrift (barnehage/skole (vedtekter, skolekretser, opptak)). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "1e58a55ccb73:skole-permisjon",
@@ -20696,19 +20878,6 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (gebyrregulativ, avløp). Gyldighet ikke kontrollert. Koblet med regelen tittel:va-tilknytning."
-  },
-  {
-   "id": "4c358f00819e:pbl-ulovlighet",
-   "kommunenummer": "4640",
-   "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
-   "type": "egne_vilkar",
-   "tittel": "Plan og forvaltning - Generelle føresegner",
-   "kilde_url": "https://www.sogndal.kommune.no/prisregulativ/plan-og-forvaltning---generelle-foresegner",
-   "dato": null,
-   "hjemmel": "hjemmel i plan- og bygningslova § 33-1",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, annet). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "c4fbc9fa6b72:motorferdsel",
@@ -21894,15 +22063,15 @@
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
   },
   {
-   "id": "50c2d4067551:skole-plass",
+   "id": "95b167642426:skole-bortvising",
    "kommunenummer": "5033",
    "organisasjonsnummer": null,
-   "master": "skole-plass",
+   "master": "skole-bortvising",
    "type": "lokal_forskrift",
-   "tittel": "Forskrift om skole- og feriedager skoleåret 2026-2027, Tydal kommune",
-   "kilde_url": "https://www.tydal.kommune.no/_f/p7/i0f39e14c-4e45-4de3-a4fd-1bd4d458c722/forskrift-om-skole-og-feriedager-skolearet-2026-2027-tydal-kommune.pdf",
+   "tittel": "Forskrift om skoleregler for grunnskolen i Tydal kommune",
+   "kilde_url": "https://www.tydal.kommune.no/_f/p7/iba015e21-3c61-431b-9e33-4bdd0604c88f/vedtatt-forskrift-om-skoleregler-for-grunnskolen-i-tydal-kommune-1.pdf",
    "dato": "2023-06-09",
-   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 14-1",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den videregåande opplæringa § 10-7",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
@@ -25313,6 +25482,32 @@
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-permisjon."
   },
   {
+   "id": "ee7bd3a72497:skole-bortvising",
+   "kommunenummer": "5546",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler, Kvænangen kommune",
+   "kilde_url": "https://www.kvanangen.kommune.no/download/18.6557886219a0f4388132f0d8/1762269376431/Forskrift%20om%20skoleregler%20Kv%C3%A6nangen%20barne-%20og%20ungdomsskole.pdf",
+   "dato": "2024-06-19",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
+   "id": "3392e8c1093d:skole-bortvising",
+   "kommunenummer": "5546",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skolefritidsordning, Kvænangen kommune",
+   "kilde_url": "https://www.kvanangen.kommune.no/tjenester/oppvekst-og-utdanning/skolefritidsordning-sfo",
+   "dato": "2024-12-18",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Forskrift (barnehage/skole (vedtekter, skolekretser, opptak)). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "824315af3665:va-tilknytning",
    "kommunenummer": "5546",
    "organisasjonsnummer": null,
@@ -25898,6 +26093,19 @@
    "merknad": "Mulig lokal regel (forskrift, feiing/brann). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:brann-feiing."
   },
   {
+   "id": "1260f84e890f:skole-bortvising",
+   "kommunenummer": "5614",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Forskrift om skoleregler",
+   "kilde_url": "https://www.loppa.kommune.no/tjenester/oppvekst-og-kultur/forskrift-om-skoleregler/",
+   "dato": "2023-06-09",
+   "hjemmel": "hjemmel i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
+  },
+  {
    "id": "ecca36c64761:havn-tiltak",
    "kommunenummer": "5614",
    "organisasjonsnummer": null,
@@ -26132,19 +26340,6 @@
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel+tittel:skole-permisjon."
   },
   {
-   "id": "911c69c0ba7f:skole-plass",
-   "kommunenummer": "5624",
-   "organisasjonsnummer": null,
-   "master": "skole-plass",
-   "type": "lokal_forskrift",
-   "tittel": "Forskrift om skole- og feriedager for skolene i Lebesby kommune",
-   "kilde_url": "https://www.lebesby.kommune.no/download/18.966840419c9860a77df752/1772628880565/Forskrift%20om%20skole-%20og%20feriedager%20for%20skolene%20i%20Lebesby%20kommune%5B1%5D.docx",
-   "dato": "2025-06-17",
-   "hjemmel": "hjemmel i opplæringsloven § 14-1",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
-  },
-  {
    "id": "d005feec07b7:skole-sfo",
    "kommunenummer": "5624",
    "organisasjonsnummer": null,
@@ -26275,19 +26470,6 @@
    "merknad": "Forskrift (gebyr/betaling). Målt sikker etter kriteriet «Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)»: reell lokal regel og kobling 0,93 (0,84–0,97), n=60, frø 20261233, to juristagenter, 2026-12-25. Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:matr-deling."
   },
   {
-   "id": "81f9a7dda29b:pbl-ulovlighet",
-   "kommunenummer": "5628",
-   "organisasjonsnummer": null,
-   "master": "pbl-ulovlighet",
-   "type": "egne_vilkar",
-   "tittel": "Plan-, kart- og eiendomsinformasjon 2026",
-   "kilde_url": "https://www.tana.kommune.no/prisregulativ/bygg-og-eiendom/bygge--og-plansaker-2026/plan--kart--og-eiendomsinformasjon-2026",
-   "dato": null,
-   "hjemmel": "hjemmel i plan- og bygningsloven § 33-1",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (tjenestebeskrivelse med hjemmel, annet). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
-  },
-  {
    "id": "00a903bb879b:havn-tiltak",
    "kommunenummer": "5628",
    "organisasjonsnummer": null,
@@ -26416,19 +26598,6 @@
    "hjemmel": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
    "utfort_av": null,
    "merknad": "Mulig lokal regel (gebyrregulativ, gebyr/betaling). Hjemmelen er utledet fra tittelen og er ikke sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel-utledet+tittel:pbl-tillatelse."
-  },
-  {
-   "id": "5863e53b860f:skole-plass",
-   "kommunenummer": "5632",
-   "organisasjonsnummer": null,
-   "master": "skole-plass",
-   "type": "lokal_forskrift",
-   "tittel": "Forskrift om skole- og feriedager 2026/2027 Båtsfjord kommune, Finnmark fylke",
-   "kilde_url": "https://www.batsfjord.kommune.no/alle-tjenester/skole-og-barnehage/skoleruta/forskrift-om-skole-og-feriedager",
-   "dato": null,
-   "hjemmel": "hjemmel i lov av 9. juni 2023 nr. 30 om grunnskolen og den videregående opplæring (opplæringsloven) herunder opplæringsloven § 14-1",
-   "utfort_av": null,
-   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "6d8ac632946e:brann-feiing",
@@ -26572,6 +26741,19 @@
    "hjemmel": null,
    "utfort_av": null,
    "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Gyldighet ikke kontrollert. Koblet med regelen tittel:skole-permisjon."
+  },
+  {
+   "id": "e188b308c963:skole-bortvising",
+   "kommunenummer": "5634",
+   "organisasjonsnummer": null,
+   "master": "skole-bortvising",
+   "type": "lokal_forskrift",
+   "tittel": "Lokal forskrift om skoleregler Vardø kommune",
+   "kilde_url": "https://www.vardo.kommune.no/download/18.4cfe530e19c47a2cb7799b/1770812767738/Lokal%20forskrift%20om%20skoleregler%20Vard%C3%B8%20kommune.pdf",
+   "dato": "2023-06-09",
+   "hjemmel": "Fastsatt av Bystyret i Vardø kommune 13.06.2024 med hjemmel lov 9.juni 2023 nr. 30 om grunnskoleopplæringa og den videregåande opplæringa (opplæringslova) § 10-7",
+   "utfort_av": null,
+   "merknad": "Mulig lokal regel (forskrift, barnehage/skole (vedtekter, skolekretser, opptak)). Hjemmelen er lest fra dokumentet, ikke målt sikker. Gyldighet ikke kontrollert. Koblet med regelen hjemmel."
   },
   {
    "id": "ad13c65df53a:havn-tiltak",

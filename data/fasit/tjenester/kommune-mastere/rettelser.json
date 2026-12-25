@@ -1044,7 +1044,17 @@
   },
   "ho-skolehelse": {
    "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten",
-   "rettet_i_hjemmelsrunden": true
+   "rettet_i_hjemmelsrunden": true,
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": "Omfanget av skolehelsetjenesten og helsestasjon for ungdom innenfor «nødvendige» og forsvarlige tjenester fastsetter kommunen (hol § 3-1 første ledd, § 3-2 første ledd nr. 1); innholdet er bundet av forskrift om helsestasjons- og skolehelsetjenesten § 5 og § 6"
+   },
+   "etter_niva2": true,
+   "rettet_etter_maling": true,
+   "merknader": [
+    "Rettet etter målingen i nivårunde 2 (2026-12-25): begge måleagentene mente at omfanget fastsettes av kommunen innenfor «nødvendige» tjenester (hol § 3-1), altså lokalt_skjonn, som for de andre helse- og omsorgstjenestene. Ikke målt på nytt."
+   ]
   },
   "ho-legevakt": {
    "hjemmel": "hol § 3-2 første ledd nr. 3, § 3-5 første ledd; akuttmedisinforskriften § 6",
@@ -2386,6 +2396,11 @@
    "tema": "Hjemmeltekster og korpus",
    "tekst": "Juristagentene i nivårunde 2 pekte på hjemmeltekster som bør utvides (ikke endret, hjemmelen er målt sikker): skoleskyss (opplæringslova § 4-1 andre ledd), koordinator og barnekoordinator (pbrl. § 2-5 b og § 2-5 c), svangerskapsomsorg (helsestasjonsforskriften § 5 bokstav a), fastlege (ny fastlegeforskrift 2025 nr. 2405 fra 1. januar 2026), redusert foreldrebetaling (foreldrebetalingsforskriften § 3, § 3b og § 3d). I korpuset står hol. § 3-2 a tredje ledd i hakeparentes, endringene i pbrl. kapittel 4 og 4 A fra 1. juni 2026 er ikke kontrollert, og den nye motorferdselloven (lov 19. juni 2026 nr. 53) ligger uten ikrafttredelse.",
    "kilde": "nivårunde 2"
+  },
+  {
+   "tema": "Målingen etter nivårunde 2",
+   "kilde": "nivårunde 2",
+   "tekst": "Målingen (60 av 177, frø 20261241) ga 57 av 60 der begge måleagentene sa riktig (0,95; Wilson 95 % 0,86–0,98). Ikke riktig: gratis kjernetid (begge: hjemmelen bhl. § 20 første ledd gjelder pris, og retten er nasjonal; nivået er bindende og står, se «Bindende nivå: gratis kjernetid»), skolehelsetjenesten (begge: lokalt_skjonn fordi omfanget fastsettes innenfor «nødvendige» tjenester; rettet etter målingen og ikke målt på nytt; helsestasjon 0–5 år og svangerskaps- og barselomsorg står fortsatt som nasjonalt_lik, og om de skal følge etter, er ikke avgjort) og valg (én agent: kommunestyret kan vedta søndagsvalg og lengre åpningstid etter valgloven § 9-1 fjerde og femte ledd, altså mulig lokal regel; den andre regnet det som organisering; ikke endret). Begge nevnte melding om brannfarlige forhold (bevl. § 13 fjerde ledd) og barnehagens driftsgodkjenning som grensetilfeller."
   }
  ]
 }
