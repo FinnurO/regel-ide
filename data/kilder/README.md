@@ -84,3 +84,10 @@ Resten av loven/forskriften er med for navigasjon og kryssreferanser, ikke fordi
 ## `referanser/` — ekte kommunal praksis, ikke Testkommunens egne rettskilder
 
 Se [`referanser/README.md`](referanser/README.md). Inneholder Helsedirektoratets veileder i salgs- og skjenkekontroll (IS-2038) og ekte, vedtatte alkoholpolitiske retningslinjer fra Vennesla og Tønsberg kommuner — brukt som empirisk sammenligningsgrunnlag for byggesteg 2/4/6/7 (`06-veikart.md`, "Funn fra reelle virksomhetsdokumenter"), ikke som noe som importeres som Testkommunens egne rettskilder.
+
+## Statlige dokumenter utenfor Lovdata (`raw-statlig/`, korpushull-runden 2026-12-25)
+
+Delegeringer og instrukser som ikke er kunngjort i Norsk Lovtidend, hentet fra åpne kilder (regjeringen.no) og aldri fra lovdata.no:
+KLDs rundskriv T-3/12 om statsforvalterens myndighet etter forurensningsloven (delegeringen etter § 81). Tekstfil, sidecar med identifikator,
+kildeangivelse og hentedato, og import med `POST /api/kilder/statlig-dokument/import`. Proveniens, lisens og hva som ikke er hentet (og
+hvorfor) står i `raw-statlig/README.md`.

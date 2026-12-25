@@ -3698,7 +3698,7 @@
     "verksemder som søkjer om serviceskilt eller vegvising langs fylkesveg"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "vegtrafikkloven § 5 andre ledd (forskrift om skiltmyndigheit, kan leggjast til fylkeskommunar) og tredje ledd (utgifter som vegutgifter); skiltforskriften § 29 nr. 1 (vedtak om andre offentlege trafikkskilt, mellom anna serviceskilt), §§ 38, 39 og 44 (eigendel som vegmyndigheita krev inn eller fråfell for fylkesveg)",
+   "hjemmel_tekst": "Skiltforskriften § 29 nr. 1 legger vedtak om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Vegtrafikkloven § 5 andre ledd andre punktum åpner for en forskrift som gir fylkeskommuner myndighet, men ingen slik forskrift er i korpuset. Fylkeskommunen er bare vegmyndighet for egenandelen (skiltforskriften §§ 38, 39 og 44). Masteren har dermed ikke hjemmel som fylkeskommunal tjeneste.",
    "hjemler": [
     {
      "kilde": "lov-1965-06-18-4",
@@ -3715,11 +3715,15 @@
     {
      "kilde": "forskrift-2005-10-07-1219",
      "eid": "§39"
+    },
+    {
+     "kilde": "forskrift-2005-10-07-1219",
+     "eid": "§44"
     }
    ],
    "hjemler_uloste": [],
-   "hjemmel_usikker": true,
-   "uklarhet_rettingsrunden": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39, 44). Det finst ingen endringsforskrift i korpuset som overfører skiltmyndigheita til fylkeskommunen etter vegtrafikkloven § 5 andre ledd andre punktum. Anten er korpusversjonen utdatert, eller masteren ligg hos feil myndigheit; heimelen er derfor sett som usikker.",
+   "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39 og 44). Det finst ingen forskrift i korpuset etter vegtrafikkloven § 5 andre ledd andre punktum som overfører skiltmyndigheita. Heimelen er feil for fylkeskommunen (korpushull-runden). Om masteren skal flyttast til Statens vegvesen eller takast ut, avgjer prosjekteigaren.",
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -3741,8 +3745,7 @@
    ],
    "merknader": [
     "Skiltforskrifta som legg mynde til fylkeskommunen, er ikkje kontrollert i korpuset. Skiltforskrifta er ikkje i korpuset.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Skiltforskriften er i korpuset. Vedtak om serviceskilt er «kan treffe vedtak» (§ 29 nr. 1) utan rett for søkjaren, altså kompetanse med fritt skjønn innanfor skiltnormalane. Veglova § 9 andre ledd gjeld vegstyremakt etter veglova, ikkje skiltmyndigheit etter vegtrafikkloven, og er ikkje heimel for regional forskrift om skilting; nivået blir regionalt skjønn. Eigendelen (§§ 38–44) er pris og tel ikkje.",
-    "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Skiltforskriften er i korpuset. Vedtak om serviceskilt er «kan treffe vedtak» (§ 29 nr. 1) utan rett for søkjaren, altså kompetanse med fritt skjønn innanfor skiltnormalane. Veglova § 9 andre ledd gjeld vegstyremakt etter veglova, ikkje skiltmyndigheit etter vegtrafikkloven, og er ikkje heimel for regional forskrift om skilting; nivået blir regionalt skjønn. Eigendelen (§§ 38–44) er pris og tel ikkje. Korpushull-runden: skiltforskriften er i korpuset, så ingen kilde mangler. § 29 nr. 1 legger vedtaket til Statens vegvesen, og korpuset har ingen forskrift etter vegtrafikkloven § 5 andre ledd som gir fylkeskommunen myndigheten. Hjemmelen er feil for fylkeskommunen, ikke usikker. To juristagenter sier det samme.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -3751,12 +3754,12 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "feil",
      "runde": "2",
      "i_utvalget": false,
      "begge_riktig": null,
-     "rettet_etter_malingen": false,
-     "grunn": "En kilde mangler i korpuset (avgjørelse 7)."
+     "rettet_etter_malingen": true,
+     "grunn": "Skiltforskriften § 29 nr. 1 legger vedtaket til Statens vegvesen; korpuset har ingen delegering til fylkeskommunen."
     },
     "formal_resultat": {
      "status": "sikker",
@@ -5797,7 +5800,7 @@
   },
   {
    "tema": "Serviceskilt og vegvising til verksemder ved fylkesveg (fk:veg-skilt)",
-   "tekst": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39, 44). Det finst ingen endringsforskrift i korpuset som overfører skiltmyndigheita til fylkeskommunen etter vegtrafikkloven § 5 andre ledd andre punktum. Anten er korpusversjonen utdatert, eller masteren ligg hos feil myndigheit; heimelen er derfor sett som usikker.",
+   "tekst": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39 og 44). Det finst ingen forskrift i korpuset etter vegtrafikkloven § 5 andre ledd andre punktum som overfører skiltmyndigheita. Heimelen er feil for fylkeskommunen (korpushull-runden). Om masteren skal flyttast til Statens vegvesen eller takast ut, avgjer prosjekteigaren.",
    "kilde": "rettingsrunden"
   },
   {
@@ -5881,7 +5884,7 @@
   "klager_som_handling": 0,
   "ikke_mastere": 7,
   "sentraliserte": 0,
-  "hjemmel_usikker": 1,
+  "hjemmel_usikker": 0,
   "mastere_uten_skjema": 15,
   "per_niva": {
    "lokal_forskrift_pakrevd": 2,

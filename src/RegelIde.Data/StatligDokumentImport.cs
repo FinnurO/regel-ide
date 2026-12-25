@@ -61,6 +61,8 @@ public sealed class StatligDokumentImport(RegelIdeDbContext db)
         CancellationToken ct = default)
     {
         var merknader = new List<string>();
+        // Linjeskiftene normaliseres, så hashen er den samme om fila er sjekket ut med CRLF (core.autocrlf på Windows) eller LF.
+        tekst = tekst.Replace("\r\n", "\n");
         var parset = HandbokTekstParser.Parse(tekst);
         var eider = parset.Noder.Select(n => n.Eid).ToList();
         var innhold = Encoding.UTF8.GetBytes(tekst);

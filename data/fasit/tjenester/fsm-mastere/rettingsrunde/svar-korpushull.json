@@ -1,0 +1,369 @@
+{
+ "agent": "korpushull-runden (modellerer + to uavhengige juristagenter, A og B)",
+ "kontrollert": "2026-12-25",
+ "om": "Rettinger etter at KLDs rundskriv T-3/12 ble lagt inn som rettskilde (data/kilder/raw-statlig) og mastere kan peke på noder uten paragraf (docs/42 §9). En retting er tatt med bare når begge juristagentene sa riktig. «kontroll» kan nå ha objekter {eli, eid}: eli er hele identifikatoren og eid nodens eId slik den står i korpuset. «uloste» erstatter de uløste hjemlene, «maling_hjemmel» overstyrer målestatusen for hjemmel, og «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.",
+ "rettinger": [
+  {
+   "id": "sf:forurensning-tillatelse",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/1981/03/13/6",
+      "11"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "16"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "81"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/08/1245/nor",
+      "eid": "punkt-2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.1"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.3"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.4"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap4"
+     }
+    ],
+    "hjemmel_tekst": "forurensningsloven § 11 (særskilt tillatelse, «kan»), § 16 (vilkår) og § 81 (første ledd: statsforvalteren er forurensningsmyndighet på fylkesnivå; andre ledd: Kongen fastsetter hvilken forurensningsmyndighet som kan treffe vedtak). Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). KLDs rundskriv T-3/12 pkt. 2 (2.1 landbasert industri, 2.2 avfallsanlegg, 2.3 vassdrag, 2.4 bl.a. utfylling, og mudring og dumping fra land) og pkt. 4 (§§ 11 og 16 innenfor saksområdene). Mudring og dumping som ikke utføres fra land (forurensningsforskriften kap. 22) og melding om avløpsutslipp (kap. 14) hviler på forurensningsforskriften, som ikke er i korpuset.",
+    "hjemmel_usikker": true,
+    "uloste": [
+     "forurensningsforskriften kap. 22 (mudring og dumping som ikke utføres fra land) og kap. 14 (melding om avløpsutslipp); bare en referanse i korpuset"
+    ]
+   },
+   "begrunnelse": "Korpushull-runden: KLDs rundskriv T-3/12 (regjeringen.no) er lagt inn som rettskilde. Kjeden er § 81 andre ledd, kgl.res. 8.7.1983 nr. 1245 punkt 2 (Kongen til KLD) og T-3/12 pkt. 2 og 4. Hjemmelen er fortsatt usikker: T-3/12 pkt. 2.4 dekker mudring og dumping bare når tiltaket utføres fra land, og resten hviler på forurensningsforskriften kap. 22 og 14, som ikke er i korpuset. To juristagenter sier riktig.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:avfallsanlegg",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/1981/03/13/6",
+      "11"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "29"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "81"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/08/1245/nor",
+      "eid": "punkt-2"
+     },
+     [
+      "forskrift/2004/06/01/930",
+      "4-7"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+      "eid": "§9-3/ledd-1/punkt-16"
+     },
+     [
+      "forskrift/2004/06/01/930",
+      "9-7"
+     ],
+     [
+      "forskrift/2004/06/01/930",
+      "11-6"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+      "eid": "§11-16/ledd-2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2/pkt2.2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap4"
+     }
+    ],
+    "hjemmel_tekst": "forurensningsloven § 11 (særskilt tillatelse, «kan»), § 29 første ledd (tillatelse til avfallsanlegg) og § 81. Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). Statsforvalteren er myndighet for avfallsanlegg etter § 29 første ledd etter KLDs rundskriv T-3/12 pkt. 2.2 og 4 (unntatt avfallsforbrenning etter avfallsforskriften kap. 10, behandlingsanlegg for farlig avfall og opphugging av offshoreinstallasjoner), og etter avfallsforskriften § 9-3 nr. 16 (deponi) og § 11-16 andre ledd (mottak og mellomlagring). Tillatelseskrav: avfallsforskriften § 4-7 (kasserte kjøretøy), § 9-7 (deponi) og § 11-6 (farlig avfall).",
+    "hjemmel_usikker": false,
+    "uloste": []
+   },
+   "begrunnelse": "Korpushull-runden: myndigheten følger av T-3/12 pkt. 2.2 og 4 (via kgl.res. 1983 nr. 1245 punkt 2) og av avfallsforskriften § 9-3 nr. 16 og § 11-16 andre ledd, ikke av forurensningsforskriften kap. 41 (som gjelder klage og straff). To juristagenter sier riktig.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:melding-bransje",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/1981/03/13/6",
+      "9"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "81"
+     ],
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap3/pkt3.1"
+     }
+    ],
+    "hjemmel_tekst": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30 og 33 (meldeplikt og statsforvalteren som myndighet; forskriften er ikke i korpuset), jf. forurensningsloven § 9 andre ledd (forskrift i stedet for tillatelse) og § 81. KLDs rundskriv T-3/12 pkt. 3.1 gir en oversikt over denne myndigheten, men oversikten er bare informasjon. Myndigheten følger av forskriften selv (T-3/12 pkt. 3 innledningsvis).",
+    "hjemmel_usikker": true,
+    "uloste": [
+     "forurensningsforskriften kap. 24, 26–30 og 33 (bare en referanse i korpuset)"
+    ]
+   },
+   "begrunnelse": "Korpushull-runden: T-3/12 pkt. 3.1 er bare en oversikt; myndigheten og meldeplikten følger av forurensningsforskriften selv, som ikke er i korpuset. Hjemmelen er fortsatt usikker. To juristagenter sier riktig.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:tilsyn-forurensning",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/1981/03/13/6",
+      "48"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "7"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "81"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/08/1245/nor",
+      "eid": "punkt-2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap2"
+     },
+     {
+      "eli": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "eid": "kap4"
+     }
+    ],
+    "hjemmel_tekst": "forurensningsloven § 48 (forurensningsmyndigheten skal føre tilsyn), § 7 fjerde ledd (pålegg) og § 81. Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). Etter KLDs rundskriv T-3/12 pkt. 2 og 4 kan statsforvalteren bruke § 7 fjerde ledd, § 48 og §§ 49–52 innenfor saksområdene i pkt. 2 og der myndigheten er lagt direkte i forskrift.",
+    "hjemmel_usikker": false,
+    "uloste": []
+   },
+   "begrunnelse": "Korpushull-runden: delegeringen er nå i korpuset (kgl.res. 1983 nr. 1245 punkt 2 og T-3/12 pkt. 2 og 4). To juristagenter sier riktig.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:verneomrade",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2009/06/19/100",
+      "48"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "62"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "77"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/26/1385/nor",
+      "eid": "kap-I/ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/26/1385/nor",
+      "eid": "kap-II/punkt-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/26/1385/nor",
+      "eid": "kap-II/punkt-2"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor",
+      "eid": "ledd-1"
+     }
+    ],
+    "hjemmel_tekst": "naturmangfoldloven § 48 (forvaltningsmyndigheten «kan» gjøre unntak) og § 62. For fredninger etter de eldre naturvernlovene er forvaltningsansvar og dispensasjonsmyndighet lagt til statsforvalteren ved kgl.res. 1983 (forskrift 1983 nr. 1385) kap. I og II, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven fastsettes forvaltningsmyndigheten i den enkelte verneforskriften (ikke i korpuset), eller Miljødirektoratet legger den til et nasjonalpark- eller verneområdestyre (§ 62 andre ledd tredje punktum, jf. delegering 2013 nr. 1223).",
+    "hjemmel_usikker": true,
+    "uloste": [
+     "verneforskriftene for områder vernet etter naturmangfoldloven kap. V (lokale forskrifter, ikke i korpuset)",
+     "Miljødirektoratets vedtak om særskilt forvaltningsmyndighet (nasjonalpark- og verneområdestyrer) per område"
+    ]
+   },
+   "begrunnelse": "Korpushull-runden: for eldre fredninger følger myndigheten av kgl.res. 1983 nr. 1385 kap. I og II, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven står forvaltningsmyndigheten i verneforskriften, som ikke er i korpuset, så hjemmelen er fortsatt usikker. To juristagenter sier riktig.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:veg-skilt",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/1965/06/18/4",
+      "5"
+     ],
+     [
+      "forskrift/2005/10/07/1219",
+      "29"
+     ],
+     [
+      "forskrift/2005/10/07/1219",
+      "38"
+     ],
+     [
+      "forskrift/2005/10/07/1219",
+      "39"
+     ],
+     [
+      "forskrift/2005/10/07/1219",
+      "44"
+     ]
+    ],
+    "hjemmel_tekst": "Skiltforskriften § 29 nr. 1 legger vedtak om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Vegtrafikkloven § 5 andre ledd andre punktum åpner for en forskrift som gir fylkeskommuner myndighet, men ingen slik forskrift er i korpuset. Fylkeskommunen er bare vegmyndighet for egenandelen (skiltforskriften §§ 38, 39 og 44). Masteren har dermed ikke hjemmel som fylkeskommunal tjeneste.",
+    "hjemmel_usikker": false,
+    "uloste": [],
+    "maling_hjemmel": {
+     "status": "feil",
+     "grunn": "Skiltforskriften § 29 nr. 1 legger vedtaket til Statens vegvesen; korpuset har ingen delegering til fylkeskommunen."
+    }
+   },
+   "begrunnelse": "Korpushull-runden: skiltforskriften er i korpuset, så ingen kilde mangler. § 29 nr. 1 legger vedtaket til Statens vegvesen, og korpuset har ingen forskrift etter vegtrafikkloven § 5 andre ledd som gir fylkeskommunen myndigheten. Hjemmelen er feil for fylkeskommunen, ikke usikker. To juristagenter sier det samme.",
+   "uklarhet": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39 og 44). Det finst ingen forskrift i korpuset etter vegtrafikkloven § 5 andre ledd andre punktum som overfører skiltmyndigheita. Heimelen er feil for fylkeskommunen (korpushull-runden). Om masteren skal flyttast til Statens vegvesen eller takast ut, avgjer prosjekteigaren.",
+   "uklarhet_erstatter": true
+  },
+  {
+   "id": "sf:lovlighetskontroll",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2018/06/22/83",
+      "27-1"
+     ],
+     [
+      "lov/2018/06/22/83",
+      "27-2"
+     ],
+     [
+      "lov/2018/06/22/83",
+      "27-3"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2019/08/30/1096/nor",
+      "eid": "kap-IX/ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2022/07/05/1304/nor",
+      "eid": "kap-I/ledd-1"
+     }
+    ]
+   },
+   "begrunnelse": "Korpushull-runden: delegeringene (2019 nr. 1096 kap. IX og 2022 nr. 1304 kap. I) står nå i kontrollista som noder uten paragraf. To juristagenter sier riktig.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:kommunal-garanti",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2018/06/22/83",
+      "14-19"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2019/08/30/1096/nor",
+      "eid": "kap-VII/ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2019/08/30/1096/nor",
+      "eid": "kap-VII/ledd-2"
+     }
+    ]
+   },
+   "begrunnelse": "Korpushull-runden: delegeringen (2019 nr. 1096 kap. VII) står nå i kontrollista som noder uten paragraf. To juristagenter sier riktig.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:grensejustering",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2001/06/15/70",
+      "6"
+     ],
+     [
+      "lov/2001/06/15/70",
+      "8"
+     ],
+     [
+      "lov/2001/06/15/70",
+      "9"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2019/08/30/1096/nor",
+      "eid": "kap-I/ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2017/03/10/313/nor",
+      "eid": "ledd-1/punkt-2"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2017/03/10/313/nor",
+      "eid": "ledd-1/punkt-4"
+     }
+    ]
+   },
+   "begrunnelse": "Korpushull-runden: delegeringene (2019 nr. 1096 kap. I og 2017 nr. 313 nr. 2 og 4) står nå i kontrollista som noder uten paragraf. To juristagenter sier riktig.",
+   "uklarhet": "Avgjerd 2 kan lesast slik at målgruppa berre skal vere «kommuner»; grensejustering er likevel ikkje tilsyn med kommunane.",
+   "uklarhet_erstatter": true
+  },
+  {
+   "id": "sf:kantvegetasjon",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2000/11/24/82",
+      "11"
+     ],
+     [
+      "lov/2000/11/24/82",
+      "64"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2025/08/29/1739/nor",
+      "eid": "kap-II/ledd-1/punkt-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2025/12/05/2429/nor",
+      "eid": "kap-I/ledd-1"
+     }
+    ]
+   },
+   "begrunnelse": "Korpushull-runden: delegeringene (2025 nr. 1739 kap. II nr. 1 og 2025 nr. 2429 kap. I) står nå i kontrollista som noder uten paragraf. To juristagenter sier riktig.",
+   "uklarhet": null,
+   "uklarhet_erstatter": true
+  }
+ ]
+}

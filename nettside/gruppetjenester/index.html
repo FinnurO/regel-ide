@@ -322,7 +322,7 @@
       var url = S.lovdataLenke(h.eli);
       return url ? '<a href="' + S.esc(url) + '" target="_blank" rel="noopener">' + S.esc(h.etikett) + '</a>' : S.esc(h.etikett);
     }).join(' · ');
-    return S.esc(m.hjemmel || '') + (lenker ? '<span class="meta">Lovdata: ' + lenker + '</span>' : '') +
+    return S.esc(m.hjemmel || '') + (lenker ? '<span class="meta">Kilder: ' + lenker + '</span>' : '') +
       (m.myndighetskilde ? '<span class="meta">' + S.esc(KILDE[m.myndighetskilde] || m.myndighetskilde) + '</span>' : '') +
       (m.hjemmel_usikker ? ' ' + pill('warning', 'Hjemmel usikker', 'En kilde mangler i korpuset, så hjemmelen kan ikke kontrolleres der.') : '');
   }
@@ -341,6 +341,7 @@
       var s = m.maling && m.maling[d];
       var i = s && s.i_utvalget ? ', i utvalget' : '';
       if (s && s.status === 'sikker') return pill('success', DIM[d] + ': sikker', 'Over terskelen for hele lista' + i);
+      if (s && s.status === 'feil') return pill('danger', DIM[d] + ': feil', s.grunn || 'Korpuset legger oppgaven til en annen myndighet');
       return pill('warning', DIM[d] + ': usikker', (s && s.grunn) || ((s && s.rettet_etter_malingen ? 'Rettet etter målingen' : 'Feil i utvalget eller under terskelen') + i));
     }).join(' ');
     (m.vakter || []).forEach(function (v) { h += '<span class="meta">Vedtatt endring (' + S.esc(v.dato || '') + '): ' + S.esc(v.tekst || '') + '</span>'; });

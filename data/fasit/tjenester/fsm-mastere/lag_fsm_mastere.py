@@ -24,14 +24,15 @@ MALING = json.load(open(HER / 'maling.json', encoding='utf-8')) if (HER / 'malin
 RR = HER / 'rettingsrunde'
 # [Ny, rettingsrunde 2] Etter måling 2 (nivå og skjemakobling under terskelen): svar-niva-2-*.json og svar-klynger-2.json. Senere runder går foran.
 RETT = {}
-for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json']:
+# [Ny, korpushull-runden 2026-12-25, docs/42 §9] svar-korpushull.json kommer sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
+for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json', RR / 'svar-korpushull.json']:
     if not _f.exists():
         continue
     for _r in json.load(open(_f, encoding='utf-8'))['rettinger']:
         _g = RETT.setdefault(_r['id'], {'id': _r['id'], 'endringer': {}, 'begrunnelse': '', 'uklarhet': None})
         _g['endringer'].update(_r['endringer'])
         _g['begrunnelse'] = (_g['begrunnelse'] + ' ' + _r['begrunnelse']).strip()
-        _g['uklarhet'] = ' '.join(x for x in (_g['uklarhet'], _r.get('uklarhet')) if x) or None
+        _g['uklarhet'] = _r.get('uklarhet') if _r.get('uklarhet_erstatter') else ' '.join(x for x in (_g['uklarhet'], _r.get('uklarhet')) if x) or None
 _K = {'rettinger': [], 'uklarheter': []}
 for _f in (RR / 'svar-klynger.json', RR / 'svar-klynger-2.json', RR / 'svar-klynger-3.json'):
     if _f.exists():
@@ -56,7 +57,25 @@ ETIKETT = {'nasjonalt_lik': 'lik i hele landet', 'lokalt_skjonn': 'regionalt skj
            'lokal_forskrift_pakrevd': 'regional forskrift påkrevd'}
 
 
+# [Ny, korpushull-runden 2026-12-25, docs/42 §9] Statlige dokumenter utenfor Lovdata (data/kilder/raw-statlig): identifikatoren er sidecarens
+# «identifikator», nøkkelen er «<kildetype>-<dokumentnummer>», og nodene finnes fra tekstfila med de samme reglene som HandbokTekstParser
+# (overskrift «N. STORE BOKSTAVER» -> kapN, punkt «N.M» -> kapN/pktN.M). De er ikke nødvendigvis importert i den delte basen ennå.
+RAW_STATLIG = {}
+for _s in sorted((REPO / 'data' / 'kilder' / 'raw-statlig').glob('*.json')):
+    _d = json.load(open(_s, encoding='utf-8'))
+    _eider = set()
+    for _l in (_s.parent / _d['fil']).read_text(encoding='utf-8').splitlines():
+        _l = _l.strip()
+        if _m := re.match(r'^(\d{1,2})\.\s+([A-ZÆØÅ][A-ZÆØÅ0-9,.\-\s]*)$', _l):
+            _eider.add(f'kap{_m[1]}')
+        elif _m := re.match(r'^((\d{1,2})(?:\.\d{1,2}){1,2})\.?(?:\s+(.*))?$', _l):
+            _eider.add(f'kap{_m[2]}/pkt{_m[1]}')
+    RAW_STATLIG[_d['identifikator']] = dict(nokkel=f"{_d['kildetype'].lower()}-{_d['dokumentnummer'].replace('/', '-')}", eider=_eider)
+
+
 def kildenokkel(eli):
+    if eli in RAW_STATLIG:
+        return RAW_STATLIG[eli]['nokkel']
     # https://lovdata.no/eli/lov/2023/06/09/30/nor -> lov-2023-06-09-30 (samme form som kommune-mastere.json)
     return re.sub(r'^https://lovdata\.no/eli/|/nor$', '', eli).replace('/', '-')
 
@@ -67,12 +86,22 @@ def eid_av(paragraf):
 
 
 def noder_finnes(par):
-    """Hvilke (eli, eid) som finnes som gjeldende node i korpuset. Bare SELECT."""
+    """Hvilke (eli, eid) som finnes som gjeldende node i korpuset, som «eli/eid». Bare SELECT.
+    [ENDRET, korpushull-runden 2026-12-25] Også noder med relativ eId (delegeringsvedtak med kapittel og ledd uten paragrafer), slik
+    KommunemasterTjeneste løser dem, og nodene i statlige dokumenter fra data/kilder/raw-statlig (fra tekstfila)."""
+    ut = {f'{eli}/{eid}' for eli, eid in par if eli in RAW_STATLIG and eid in RAW_STATLIG[eli]['eider']}
+    par = {(eli, eid) for eli, eid in par if eli not in RAW_STATLIG}
     if not par:
-        return set()
+        return ut
     full = sorted({f'{eli}/{eid}' for eli, eid in par})
     liste = ','.join("'" + f.replace("'", "''") + "'" for f in full)
-    return {r['eid'] for r in q(f"select distinct n.eid from rettskilde_noder n where n.entitetsstatus='gjeldende' and n.eid in ({liste})")}
+    ut |= {r['eid'] for r in q(f"select distinct n.eid from rettskilde_noder n where n.entitetsstatus='gjeldende' and n.eid in ({liste})")}
+    rel = sorted({(eli, eid) for eli, eid in par if f'{eli}/{eid}' not in ut})
+    if rel:
+        vilkar = ' or '.join("(r.eli='{}' and n.eid='{}')".format(e.replace("'", "''"), d.replace("'", "''")) for e, d in rel)
+        ut |= {r['eli'] + '/' + r['eid'] for r in q("select distinct r.eli, n.eid from rettskilde_noder n join rettskilder r on r.\"Id\" = n.rettskilde_id "
+                                                      f"where n.entitetsstatus='gjeldende' and r.entitetsstatus='gjeldende' and ({vilkar})")}
+    return ut
 
 
 def malgruppe(c):
@@ -80,13 +109,15 @@ def malgruppe(c):
     return m['malgruppe'], m['teller']
 
 
-def maling_for(mid, hjemmel_usikker):
+def maling_for(mid, hjemmel_usikker, overstyr=None):
     # [Ny, måling 3] Statusen per mål fra presisjon/samle_maling.py. En hjemmel som hviler på en kilde utenfor korpuset, er aldri sikker.
     m = json.loads(json.dumps(MALING.get('per_master', {}).get(mid) or dict(hjemmel=dict(status='ikke_malt'), niva=dict(status='ikke_malt'),
                                                                            formal_resultat=dict(status='ikke_malt'))))
     if hjemmel_usikker:
         m['hjemmel']['status'] = 'usikker'
         m['hjemmel']['grunn'] = 'En kilde mangler i korpuset (avgjørelse 7).'
+    if overstyr:  # [Ny, korpushull-runden] F.eks. hjemmel «feil» når korpuset legger oppgaven til en annen myndighet.
+        m['hjemmel'].update(overstyr)
     return m
 
 
@@ -122,8 +153,10 @@ def lag(gk):
     for c in mastere:
         e = RETT.get(c['id'], {}).get('endringer', {})
         if 'kontroll' in e:
-            c['hjemmel_kontroll'] = [dict(eli=f'https://lovdata.no/eli/{a}/nor', paragraf='§ ' + b, status='rettingsrunden') for a, b in e['kontroll']]
-    finnes = noder_finnes({(h['eli'], eid_av(h['paragraf'])) for c in mastere for h in c['hjemmel_kontroll']})
+            # [ENDRET, korpushull-runden] Et objekt {eli, eid} peker på en node uten paragraf eller i et dokument utenfor Lovdata.
+            c['hjemmel_kontroll'] = [dict(eli=k['eli'], paragraf=k['eid'], eid=k['eid'], status='rettingsrunden') if isinstance(k, dict)
+                                     else dict(eli=f'https://lovdata.no/eli/{k[0]}/nor', paragraf='§ ' + k[1], status='rettingsrunden') for k in e['kontroll']]
+    finnes = noder_finnes({(h['eli'], h.get('eid') or eid_av(h['paragraf'])) for c in mastere for h in c['hjemmel_kontroll']})
     kilder = {}
 
     # ---------------- Klynger og mål per skjemarad ----------------
@@ -186,7 +219,7 @@ def lag(gk):
         e = rett.get('endringer', {})
         hjemler, uloste = [], []
         for h in c['hjemmel_kontroll']:
-            eid = eid_av(h['paragraf'])
+            eid = h.get('eid') or eid_av(h['paragraf'])
             if f"{h['eli']}/{eid}" in finnes:
                 key = kildenokkel(h['eli'])
                 kilder[key] = h['eli']
@@ -194,7 +227,7 @@ def lag(gk):
                     hjemler.append({'kilde': key, 'eid': eid})
             else:
                 uloste.append(f"{kildenokkel(h['eli'])} {h['paragraf']} ({h['status']})")
-        uloste += o.get('uloste', [])
+        uloste += e['uloste'] if 'uloste' in e else o.get('uloste', [])  # [ENDRET, korpushull-runden] rettingen erstatter overstyringen
         mg, teller = malgruppe(c)
         if 'malgruppe' in e:
             # Telleren følger avgjørelse 2 og forarbeidets målgruppe; rettingsrunden gjør målgruppen konkret, men flytter ikke mellom tellerne
@@ -233,7 +266,7 @@ def lag(gk):
             betinget=None, vakter=[], sentralisert=sent, klynger=klynger_per_mal.get('master:' + c['id'], []),
             ytre_lister=[f"KOSTRA {c['ytre_lister']['kostra']}"] if (c.get('ytre_lister') or {}).get('kostra') else [],
             merknader=merknader, jurist_funn=c.get('jurist_funn', []),
-            maling=maling_for(c['id'], usikker),
+            maling=maling_for(c['id'], usikker, e.get('maling_hjemmel')),
             skjema=sum(len(r['raa_aktorer']) for r in skj), enheter_med_skjema=len({a for r in skj for a, _ in r['raa_aktorer']})))
 
     # ---------------- Tilleggstyper ----------------
@@ -380,7 +413,7 @@ UKLARHETER = {
         dict(tema='Tilsyn med institusjoner', tekst='Tilsynet med barnevernsinstitusjoner og omsorgssentre har målgruppen «institusjoner» og telles sammen med tjenestene mot kommunene, fordi det er tilsyn og ikke en tjeneste til en innbygger. Mange institusjoner er statlige eller private.', kilde='byggesaken'),
         dict(tema='Gravplassmyndigheten', tekst='Godkjenning av gravplassvedtekter og anlegg retter seg mot gravplassmyndigheten, som normalt er kirkelig fellesråd og ikke kommunen. Masteren har målgruppen «kommuner» etter avgjørelse 2.', kilde='avgjørelse 2'),
         dict(tema='Sentralisering uten kilde i korpuset', tekst='Fordelingen av sentraliserte oppgaver bygger mest på hovedinstruksen 2024, som ikke er i korpuset. For godkjenning av ugyldig ekteskap og for ekteskap etter tidligere ekteskap står embetet ikke i korpuset, og det er ikke laget instans.', kilde='avgjørelse 6'),
-        dict(tema='Huller i korpuset', tekst='Disse mangler: forurensningsforskriften (kap. 41 om statsforvalteren som forurensningsmyndighet og meldeplikten i kap. 24–33), delegeringen av vedtaksmyndigheten etter forurensningsloven § 81 og delegeringen etter naturmangfoldloven § 48. Masterne som hviler på dem, står med usikker hjemmel (avgjørelse 7). Flere delegeringsvedtak (kgl.res. 2019 nr. 1096 og 2025 nr. 1739) står i korpuset uten paragrafer; de står i hjemmelteksten, men kan ikke kobles til en node.', kilde='forarbeidet, spørsmål 5, og rettingsrunden'),
+        dict(tema='Huller i korpuset', tekst='Korpushull-runden (2026-12-25, bare åpne kilder): delegeringen etter forurensningsloven § 81 er hentet fra regjeringen.no som KLDs rundskriv T-3/12 (ikke kunngjøringsteksten), og delegeringsvedtakene uten paragrafer (2019 nr. 1096, 2022 nr. 1304, 2017 nr. 313, 2025 nr. 1739 og 2025 nr. 2429) er koblet til nodene sine. Disse mangler fortsatt: forurensningsforskriften (bare på Lovdata; meldeplikten i kap. 24–33, avløp i kap. 14 og mudring og dumping i kap. 22), hovedinstruksen for statsforvalteren 2026 (bare på Styringsportalen, som ikke tillater automatisk henting) og verneforskriftene for områder vernet etter naturmangfoldloven (det finnes ingen samlet delegering etter § 48). Masterne som hviler på dem, står med usikker hjemmel (avgjørelse 7).', kilde='forarbeidet, spørsmål 5, rettingsrunden og korpushull-runden'),
         dict(tema='Huller i kilden', tekst='Skjemaene mangler for Statsforvaltaren i Rogaland. Et skjema hos et embete beviser ikke at embetet utfører oppgaven: partistøtte og petroleumslege har skjema hos ni embeter.', kilde='forarbeidet, spørsmål 6'),
         dict(tema='Skjema hos feil gruppe', tekst='«Utgreiings- og tilretteleggingstiltak» publiseres av statsforvalteren, men ordningen forvaltes av fylkeskommunen. Regionalt miljøtilskudd publiseres av statsforvalteren, men kommunen treffer vedtaket. Skjemaene er lagt til tilleggstypen for landbrukstilskudd der kommunen treffer vedtaket.', kilde='forarbeidet, spørsmål 9'),
     ],

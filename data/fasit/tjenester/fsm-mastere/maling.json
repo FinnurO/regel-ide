@@ -1128,11 +1128,11 @@
   },
   "fk:veg-skilt": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -1496,11 +1496,11 @@
   },
   "sf:avfallsanlegg": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -1707,7 +1707,7 @@
     "runde": "2",
     "i_utvalget": true,
     "begge_riktig": false,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -1841,11 +1841,11 @@
   },
   "sf:grensejustering": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -1910,11 +1910,11 @@
   },
   "sf:kantvegetasjon": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -1933,11 +1933,11 @@
   },
   "sf:kommunal-garanti": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -1979,11 +1979,11 @@
   },
   "sf:lovlighetskontroll": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -2002,11 +2002,11 @@
   },
   "sf:melding-bransje": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -2397,7 +2397,7 @@
     "runde": "2",
     "i_utvalget": true,
     "begge_riktig": false,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -2692,11 +2692,11 @@
   },
   "sf:verneomrade": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",

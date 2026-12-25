@@ -39,7 +39,7 @@ public class StatligDokumentImportTests(EmbeddedPostgresFixture fixture)
         {
             EierOrganisasjonsnummer = orgnr, Identifikator = "https://example.test/rundskriv/" + orgnr, Tittel = "Rundskriv " + orgnr,
         };
-        return (kilde, await File.ReadAllTextAsync(Path.Combine(Mappe(), kilde.Fil)), eier);
+        return (kilde, (await File.ReadAllTextAsync(Path.Combine(Mappe(), kilde.Fil))).Replace("\r\n", "\n"), eier);
     }
 
     [Fact]
