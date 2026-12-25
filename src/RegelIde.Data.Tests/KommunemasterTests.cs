@@ -161,6 +161,17 @@ public class KommunemasterTests(EmbeddedPostgresFixture fixture)
         db.ChangeTracker.Clear();
         var faerre = await new KommunemasterTjeneste(db).AvvikAsync(fasit, avvik with { Avvik = avvik.Avvik.Take(1).ToList() }, true, "test");
         Assert.Equal(1, faerre.Historiske);
+        // [Ny, lokale regler runde 2 2026-12-25] Et historisk avvik som kommer tilbake i fila, gjenopprettes (samme rad), ikke en ny rad med
+        // samme nøkkel (unik på tjeneste og kilde).
+        db.ChangeTracker.Clear();
+        var tilbake = await new KommunemasterTjeneste(db).AvvikAsync(fasit, avvik, true, "test");
+        Assert.Equal(0, tilbake.Nye);
+        Assert.Equal(1, tilbake.Oppdaterte);
+        Assert.Equal(1, tilbake.Uendrede);
+        db.ChangeTracker.Clear();
+        Assert.Equal(2, await db.TjenesteAvvik.CountAsync(x => x.TjenesteId == inst.Id && x.Entitetsstatus == "gjeldende"));
+        var faerreIgjen = await new KommunemasterTjeneste(db).AvvikAsync(fasit, avvik with { Avvik = avvik.Avvik.Take(1).ToList() }, true, "test");
+        Assert.Equal(1, faerreIgjen.Historiske);
 
         // Visningene.
         db.ChangeTracker.Clear();

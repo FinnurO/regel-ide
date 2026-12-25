@@ -1,6 +1,6 @@
 """Kobler biblioteket over lokale regler fra kommunenes egne nettsider til kommunemasterne og skriver avviksfila (docs/41 §6).
 
-  python lag_avvik.py <sti til lf-lokale-forskrifter.json>
+  python lag_avvik.py <sti til lfx-lokale-regler.json>   (runde 1: lf-lokale-forskrifter.json)
 
 Biblioteket er laget av en skrapeagent fra kommunenes egne sider, uten lovdata.no (forarbeid 2026-12-24). Bare metadata brukes og skrives:
 tittel, dato, kildetype, hjemmel, tjenesteområde og kilde-URL. Tekstene publiseres ikke.
@@ -17,17 +17,35 @@ Koblingen er bare regler, ingen KI (prosjekteierens bindende rammer 2026-12-24):
 3. Gebyrregulativ går bare til mastere med fasetten lokal_pris, aldri til variasjonsnivået. Andre poster går ikke til en master som er
    «nasjonalt lik»; de telles som mulig nivåfeil i uklarhetene.
 Alle avvik er «maskinelt foreslått» og vises som «mulig lokal regel». Skriptet ser ikke om regelen er opphevet («gyldighet ikke kontrollert»).
+
+[Ny, runde 2 2026-12-25] Runde 2 av biblioteket (lfx-lokale-regler.json, 6 219 poster) har også poster fra 63 interkommunale selskaper (IKS),
+koblet til eierkommunene. Formatet er det samme, med `kilde_eier`, `iks`, `iks_kobling` og `hjemmel_status` (lest/utledet) i tillegg:
+- **Nøklene beholdes.** Avvik-id-en er <post-id i runde 1>:<master> når samme dokument finnes i runde 2 (samme id, eller samme kommune, URL
+  og Lovdata-id, også blant de sammenslåtte URL-ene). Nøklene fra runde 1 står i avvik/runde1-nokler.json. Importkilden er fortsatt
+  KILDE under, så importen gir oppdatert/uendret for dem, og et avvik fra runde 1 som ikke lenger er i fila, blir historisk.
+- **IKS:** avviket ligger på eierkommunen, og merknaden og oversikten sier at kilden er selskapet (navn og organisasjonsnummer).
+- **Hjemmel lest fra dokumentet** vurderes på nytt (`vurder_hjemmel`): en hjemmel fra et definisjonsavsnitt («som med hjemmel i pbl § 27-1
+  har krevd tilknyttet»), en intern henvisning («forskrifta § 6-2»), en tabellinje eller klageavsnitt er «lest, usikker» og teller ikke
+  som lest.
+- **Sikker** settes per kriterium fra målingene i presisjon/maling-lokale-r2.json (KRITERIER under): to juristagenter, riktig = begge sier
+  riktig om (a) reell lokal regel og (b) koblingen, terskel 0,9 og nedre Wilson 95 % 0,8.
 """
 import collections
+import datetime
 import json
 import re
 import sys
+import urllib.parse as up
 from pathlib import Path
 
 MAPPE = Path(__file__).resolve().parent
 FASIT = MAPPE.parent / "kommune-mastere.json"
 UT = MAPPE / "avvik"
+# Idempotensnøkkelen i basen er avvik:<KILDE>:<avvik-id>. Den endres ikke i runde 2: med en ny kilde ville avvikene fra runde 1 ligge igjen
+# som gjeldende ved siden av de nye (importen gjør bare avvik fra samme kilde historiske).
 KILDE = "lokale-regler-2026-12-24"
+RUNDE1 = UT / "runde1-nokler.json"
+MALING_R2 = MAPPE / "presisjon" / "maling-lokale-r2.json"
 
 TYPE = {"forskrift": "lokal_forskrift", "gebyrregulativ": "egenbetaling", "vedtekt": "egne_vilkar", "retningslinje": "egne_vilkar",
         "tjenestebeskrivelse med hjemmel": "egne_vilkar"}
@@ -68,12 +86,20 @@ TITTELREGLER = [
     (IKKE_GEBYR, r"kulturskole|kulturskule", ["skole-kulturskole"]),
     (IKKE_GEBYR, r"permisjon.*(skole|skule|elev|opplæring)|(elev|skole|skule).*permisjon", ["skole-permisjon"]),
     (IKKE_GEBYR, r"skoleskyss|skuleskyss|farlig skoleveg|farleg skuleveg", ["skole-skyss"]),
+    # [Ny, målingen av runde 2 2026-12-25] Satser for tilskudd til private barnehager er finansieringen, ikke barnehageplassen (Hol).
+    (IKKE_GEBYR, r"(tilskudd|tilskot).*barnehag|barnehag.*(tilskudd|tilskot)", ["bhg-tilskudd-private"]),
     (IKKE_GEBYR, r"barnehage", ["bhg-plass"]),
     (IKKE_GEBYR, r"langtidsopphold|sjukeheim|sykehjem|venteliste", ["ho-langtid"]),
-    (IKKE_GEBYR, r"salgs- og skjenke|sals- og skjenke|alkoholpolitisk|salgstid|salstid", ["alk-salg", "alk-skjenk"]),
+    # [ENDRET, målingen av runde 2 2026-12-25] En forskrift om salgstider gjelder salg, ikke skjenking (Lillestrøm); bare en felles
+    # forskrift eller plan for salg og skjenking går til begge.
+    (IKKE_GEBYR, r"salgs- og skjenke|sals- og skjenke|alkoholpolitisk", ["alk-salg", "alk-skjenk"]),
+    (IKKE_GEBYR, r"salgstid|salstid", ["alk-salg"]),
     (IKKE_GEBYR, r"skjenk", ["alk-skjenk"]),
     (IKKE_GEBYR, r"åpningstid.*servering|serveringsstad|serveringssted", ["serv-bevilling"]),
-    (IKKE_GEBYR, r"motorferdsel|snøskuter|snøscooter|scooterløyp|skuterløyp", ["motorferdsel"]),
+    # [ENDRET, målingen av runde 2 2026-12-25] Masteren er dispensasjonen. En løypeforskrift (motorferdselloven § 4 a) eller en forskrift om
+    # motorferdsel på vassdrag regulerer ikke dispensasjonen (Skjervøy, Alta, Røyrvik); snøskuterløyper står på uklarhetslista som egen master.
+    (IKKE_GEBYR, r"dispensasjon.*(motorferdsel|snøskuter|snøscooter)|(motorferdsel|snøskuter|snøscooter).*dispensasjon|"
+                 r"retningslinjer.*motorferdsel|motorferdsel.*retningslinjer", ["motorferdsel"]),
     (IKKE_GEBYR, r"beboerparkering|bebuarparkering", ["park-beboer"]),
     (IKKE_GEBYR, r"adressering|adresse|vegnavn|vegnamn|gatenavn", ["matr-adresse"]),
     (IKKE_GEBYR, r"konsesjonsfrihet|konsesjonsgrense|nedsatt konsesjon|boplikt|buplikt", ["lb-konsesjon"]),
@@ -82,7 +108,9 @@ TITTELREGLER = [
     (IKKE_GEBYR, r"spesielle miljøtiltak|\bsmil\b", ["lb-smil"]),
     (IKKE_GEBYR, r"nærings- og miljøtiltak i skog|\bnmsk\b", ["lb-nmsk"]),
     (IKKE_GEBYR, r"eiendomsskatt|eigedomsskatt", ["eskatt-klage"]),
-    (IKKE_GEBYR, r"slam|septik", ["avl-slam"]),
+    # [ENDRET, etter den uavhengige målingen 2026-12-25] Tømming av avløpsanlegg og tette tanker er slamtømming (Rakkestad og Voss gikk til
+    # vann og avløp). Rettet etter målingen og ikke målt på nytt.
+    (IKKE_GEBYR, r"slam|septik|tømming av (?:private? )?avløpsanlegg|tette tank", ["avl-slam"]),
     (IKKE_GEBYR, r"utslipp|separat|mindre avløp|private avløp|spredt avløp", ["avl-utslipp"]),
     (IKKE_GEBYR, r"oljetank|nedgravde (olje|tank)", ["oljetank"]),
     (IKKE_GEBYR, r"renovasjon|avfall|husholdningsavfall|hushaldsavfall", ["renovasjon"]),
@@ -97,12 +125,22 @@ TITTELREGLER = [
     # [Ny, målingen 2026-12-24] Gebyr for saksbehandling, kontroll og tilsyn med private (mindre) avløpsanlegg er prisen for utslippstillatelsen,
     # ikke for tilknytning til kommunalt vann og avløp (Gol og Stange i utvalget). Står foran slam og vann.
     (GEBYR, r"(saksbehandling|kontroll|tilsyn).*avløpsanlegg|utslippstillatelse|utsleppsløyve|private? avløp|mindre avløp|separate? avløp", ["avl-utslipp"]),
-    (GEBYR, r"slam|septik", ["avl-slam"]),
+    (GEBYR, r"slam|septik|tømming av (?:private? )?avløpsanlegg|tette tank", ["avl-slam"]),
     (GEBYR, r"renovasjon|avfall", ["renovasjon"]),
     (GEBYR, r"feiing|feie|tilsyn med fyring", ["brann-feiing"]),
     (GEBYR, r"\bvann|\bvatn|avløp|\bva\b|vass", ["va-tilknytning"]),
-    (GEBYR, r"\bhavn|\bhamn|kaiavgift|anløpsavgift", ["havn-tiltak"]),
+    # [ENDRET, runde 2 2026-12-25] Bare gebyr for saksbehandling av tiltak i sjø. Kaiavgift, anløpsavgift og havnas prislister er vederlag for
+    # bruk av havna (ofte kommersielle priser fra et havne-IKS, kontrollen av runde 2), ikke prisen for tillatelsen.
+    (GEBYR, r"(saksbehandling|søknad|tiltak).*(sjø|havn|hamn|farvann|farvatn)|havne- og farvannslov|hamne- og farvasslov", ["havn-tiltak"]),
 ]
+# [Ny, runde 2 2026-12-25] Prislister for næringskunder er ikke kommunens renovasjon av husholdningsavfall (kontrollen av runde 2).
+IKKE_REGEL = re.compile(r"næringsavfall|næringskund|næringsliv|bedriftskund|for bedrifter|containerleie|kanselleringsgebyr", re.IGNORECASE)
+# [Ny, målingen av runde 2 2026-12-25] Regler uten master: hovedmål og skolerute er ikke skoleplass (Melhus).
+UTEN_MASTER = re.compile(r"hovedmål|hovudmål|målform|skolerute|skulerute", re.IGNORECASE)
+# Utkast med plassholdere («Fastsatt av kommunestyret d. mmmm 202X», «xx.xx.2026», «Vedtatt XX.12.2019») og en versjon som «gjelder til» en
+# passert dato (Båtsfjord, Hol, Aurskog-Høland og Sandnes i målingen). Sjekkes i tittelen og i starten av den lagrede teksten.
+PLASSHOLDER = re.compile(r"\b20\d[xX]\b|\b[xX]{2}\.[xX]{2}\.|\b[xX]{2}\.\d{1,2}\.\d{4}|\bd\. ?mmmm\b|\bnr\.? ?[xX]{3}\b|sak [xX]{2}/\d\d", re.IGNORECASE)
+GJELDER_TIL = re.compile(r"gjelder til\s*(?:\d{1,2}\.\d{1,2}\.)?(\d{4})", re.IGNORECASE)
 # Samletitler for kommunale avgifter gir flere mastere (vann, avløp, renovasjon, feiing).
 SAMLEGEBYR = re.compile(r"kommunale avgifter|kommunale gebyr", re.IGNORECASE)
 ANNET_OMRADE = re.compile(r"kultursk|barnehage|\bsfo\b|skole|skule|bygg|plan|oppmåling|matrikkel|helse|omsorg", re.IGNORECASE)
@@ -113,6 +151,7 @@ GEBYRORD = re.compile(r"gebyr|avgift|betalingssats|prisliste|priser\b|egenbetali
 
 
 PRISHJEMLER = set()  # (kilde, paragraf) for lokal pris på en master; fylles i main()
+LFHJEMLER = set()  # (kilde, paragraf) for lokal forskrift på en master; fylles i main()
 
 
 def lov_og_paragrafer(tekst):
@@ -125,6 +164,10 @@ def er_gebyr(post):
     if post["kildetype"] == "gebyrregulativ" or GEBYRORD.search(post["tittel"]):
         return True
     lover, par = lov_og_paragrafer(post.get("hjemmel"))
+    # [ENDRET, målingen av runde 2 2026-12-25] En forskrift som også har hjemmelen for lokal forskrift (renovasjonsforskrift etter
+    # forurensningsloven § 30 og § 34), er en lokal forskrift med et gebyrkapittel, ikke et gebyrregulativ (Lyngdal og ni IKS-forskrifter).
+    if any((l, p) in LFHJEMLER for l in lover for p in par):
+        return False
     return any((l, p) in PRISHJEMLER for l in lover for p in par)
 
 
@@ -168,6 +211,10 @@ def tittelregel(post):
 
 
 def koble(post, mastere, per_id):
+    if IKKE_REGEL.search(post["tittel"]):
+        return [], "prisliste for næringskunder eller kommersiell pris, ikke en lokal regel for tjenesten"
+    if UTEN_MASTER.search(post["tittel"]):
+        return [], "regel uten master (hovedmål eller skolerute)"
     h, hregel = hjemmeltreff(post, mastere)
     t, tregel = tittelregel(post)
     if h and not t and post["kildetype"] == "retningslinje" and not er_gebyr(post):
@@ -176,6 +223,10 @@ def koble(post, mastere, per_id):
     # for tittelregelen. Før rettingen av hjemlene for lokal forskrift traff postene om bålbrenning riktig master via et galt ledd
     # (brann- og eksplosjonsvernloven § 7); nå avgjør tittelen. Et treff med paragraf beholdes (også et utledet), ellers ga regelen nye
     # feil (tømming av avløp til vann og avløp, «brannforebyggende» til byggesak).
+    # [Ny, målingen av runde 2 2026-12-25] For gebyr er hjemmelen ofte felles (pbl. § 33-1 dekker byggesak, plan og deling); peker tittelen på en
+    # annen master, avgjør tittelen.
+    if h and t and er_gebyr(post) and not set(h) & set(t):
+        h = []
     svak = not paragrafer(post.get("hjemmel"))
     if h and t and svak and not set(h) & set(t):
         h = []
@@ -212,6 +263,114 @@ def kort_hjemmel(h):
     return h if len(h) <= 240 else h[:237] + "…"
 
 
+# [Ny, runde 2 2026-12-25] Hjemmel lest fra dokumentet som ikke er hjemmelen for regelen. Kontrollen av runde 2 (lfx-kontroll-vurdering.json)
+# fant 8 + 4 feil i den leste hjemmelen: definisjonsavsnitt, interne henvisninger, linjer i gebyrtabeller og klagebehandling.
+DEFINISJON = re.compile(r"§\s*27-[12]\b.*(plan- og bygning|pbl)|(plan- og bygning\w*|pbl\.?)\s*§+\s*27-[12]\b|"
+                        r"\bhar krevd\b|\bkrevd tilknytt|\ber tilknytt|\bmenes\b|\bforstås\b|\bi denne forskrift(?:a|en)? (?:menes|tyder)", re.IGNORECASE)
+INTERN = re.compile(r"^(?:hjemmel i\s+)?(?:§+\s*[\d\- ]+[a-z]?\s*(?:[^,;]{0,40}?)\bi\s+(?:den(?:ne)?\s+)?(?:lokale\s+)?forskrift(?:a|en)\b|"
+                    r"(?:denne\s+)?(?:forskrift(?:a|en|ens)|vedtekten(?:e|s)?|regulativet)\s*§)", re.IGNORECASE)
+HALE = re.compile(r":\s*\S|\bkr\.?\s*\d|\d+\s*,-|\bå\s+(?:legge|gi|kreve|ta)\b|\bsom avgjøres\b|\bklage|\bankenemnd|\bvelger\b|"
+                  r"\bkan\b[^.]{0,40}\b(?:stanse|forby|pålegge)\b|\bfor følgande\b|\bfor følgende\b", re.IGNORECASE)
+SAMSVAR_UTLEDET = re.compile(r"\[utledet", re.IGNORECASE)
+
+
+def vurder_hjemmel(p):
+    """(hjemmel, status, grunn). Status: 'lest' (lest fra dokumentet og uten tegn på feil kontekst), 'lest_usikker' (lest, men fra et
+    definisjonsavsnitt, en intern henvisning, en tabellinje eller klageavsnitt), 'utledet' (utledet fra tittelen) eller None."""
+    h = kort_hjemmel(p.get("hjemmel"))
+    if not h:
+        return None, None, None
+    if p.get("hjemmel_status") == "utledet" or SAMSVAR_UTLEDET.search(h):
+        return h, "utledet", "utledet fra tittelen, ikke lest i dokumentet"
+    if p.get("hjemmel_status") != "lest":
+        return h, "utledet", "ukjent hvor hjemmelen er lest"
+    if DEFINISJON.search(h):
+        return h, "lest_usikker", "lest fra et definisjonsavsnitt (krav om tilknytning etter pbl. § 27-1/27-2 o.l.), ikke hjemmelen for regelen"
+    if INTERN.search(h):
+        return h, "lest_usikker", "intern henvisning i forskriften, ikke lovhjemmelen"
+    if HALE.search(h):
+        return h, "lest_usikker", "lest fra en tabellinje, et klageavsnitt eller en enkeltbestemmelse, ikke hjemmelen for hele regelen"
+    return h, "lest", None
+
+
+def norm_url(u):
+    """Samme normalisering som skrapeagenten (lfx-skraper.py): uten www., avsluttende skråstrek og sporingsparametere, små bokstaver."""
+    p = up.urlsplit(u or "")
+    q = "&".join(x for x in p.query.split("&") if x and not re.match(r"(?:utm_|ref=|sv\.|_=|lang=)", x))
+    return (re.sub(r"^www\.", "", (p.hostname or "").lower()) + p.path.rstrip("/") + ("?" + q if q else "")).lower()
+
+
+def nokler_fra_runde1(poster):
+    """{post-id i runde 2: post-id i runde 1} for dokumentene som også fantes i runde 1. Tre pass, så et eksakt treff vinner: samme id;
+    samme kommune, URL og Lovdata-id; samme kommune og URL blant de sammenslåtte URL-ene. Hver id fra runde 1 brukes én gang."""
+    if not RUNDE1.exists():
+        return {}, {}
+    r1 = json.loads(RUNDE1.read_text(encoding="utf-8"))["poster"]
+    per_id = {g["id"]: g for g in r1}
+    per_url = collections.defaultdict(list)
+    for g in r1:
+        per_url[(g["kommunenummer"], norm_url(g["kilde_url"]), g.get("lovdata_id"))].append(g["id"])
+        per_url[(g["kommunenummer"], norm_url(g["kilde_url"]), "*")].append(g["id"])
+    brukt, kart = set(), {}
+    for p in poster:
+        if p["id"] in per_id:
+            kart[p["id"]] = p["id"]
+            brukt.add(p["id"])
+    for pass_ in (1, 2):
+        for p in poster:
+            if p["id"] in kart:
+                continue
+            urler = [p["url"]] if pass_ == 1 else [p["url"]] + p.get("alternative_urler", [])
+            for u in urler:
+                kand = per_url.get((p["kommunenummer"], norm_url(u), p.get("lovdata_id_fra_lenke") if pass_ == 1 else "*"), [])
+                fri = [g for g in kand if g not in brukt]
+                if fri:
+                    # Et dokument med avvik i runde 1 foran et uten, så nøkkelen som finnes i basen, gjenbrukes.
+                    fri.sort(key=lambda g: (not per_id[g]["avvik"], g))
+                    kart[p["id"]] = fri[0]
+                    brukt.add(fri[0])
+                    break
+    return kart, per_id
+
+
+# [Ny, runde 2 2026-12-25] Kriteriene for «sikker». En post er sikker når den er koblet til en master og hører til populasjonen for et kriterium
+# som holder terskelen i presisjon/maling-lokale-r2.json (to juristagenter, begge riktig om reell lokal regel og koblingen).
+KRITERIER = {
+    "lovdata_id": "Forskrift med lokal Lovdata-id fra kommunens egen lenke (kilden er kommunens eget nettsted)",
+    "hjemmel_lest": "Hjemmel lest fra dokumentet på kommunens eller selskapets eget nettsted (ikke utledet, ikke usikker), uten lokal Lovdata-id",
+    "iks": "Regel fra et interkommunalt selskaps eget nettsted, koblet til eierkommunen",
+}
+
+
+def i_kriterium(k, p, hstatus):
+    if k == "lovdata_id":
+        return p.get("kilde_eier", "kommunen") == "kommunen" and bool(p.get("lovdata_id_fra_lenke"))
+    if k == "hjemmel_lest":
+        return hstatus == "lest" and not p.get("lovdata_id_fra_lenke") and p.get("kilde_eier", "kommunen") != "iks"
+    if k == "iks":
+        return p.get("kilde_eier") == "iks"
+    raise KeyError(k)
+
+
+def utkast_eller_utlopt(p, bibliotekmappe):
+    """Grunnen når posten er et utkast (plassholdere i tittelen eller i starten av den lagrede teksten) eller en versjon som «gjelder til» et
+    år før i år; ellers None. Teksten leses bare for å se etter plassholderne og publiseres ikke."""
+    m = GJELDER_TIL.search(p["tittel"])
+    if m and int(m.group(1)) < int(str(datetime.date.today().year)):
+        return f"versjonen gjaldt til {m.group(1)} (tittelen), ikke gjeldende"
+    if PLASSHOLDER.search(p["tittel"]):
+        return "utkast: plassholder i tittelen"
+    if p.get("tekst_fil"):
+        f = bibliotekmappe / p["tekst_fil"]
+        if f.exists() and PLASSHOLDER.search(f.read_text(encoding="utf-8", errors="replace")[:4000]):
+            return "utkast: plassholder for dato eller nummer i dokumentet"
+    return None
+
+
+def komma(x):
+    return f"{x:.2f}".replace(".", ",")
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -222,69 +381,134 @@ def main():
     for m in mastere:
         for h in (m["lokal_pris"] or {}).get("hjemler", []):
             PRISHJEMLER.add((h["kilde"], eid_paragraf(h["eid"])))
+        for h in m["lokal_variasjon"]["hjemler_lokal_forskrift"]:
+            LFHJEMLER.add((h["kilde"], eid_paragraf(h["eid"])))
     avvik, oversikt = [], []
     teller = collections.Counter()
     nivafeil = collections.Counter()
     # [Ny, målingen 2026-12-24] Skrapefeil funnet i målingen av de lokale forskriftene. www.valer.kommune.no er Våler i Østfold (3114); de samme
-    # postene ble også lagt på Våler i Innlandet (3419), og de dublettene tas ut. Kragerø-posten 76473e3975a5 har tittelen fra ordensreglementet
-    # for skolene, men id og dato fra politivedtekten (to lenker slått sammen), og kobles ikke.
+    # postene ble også lagt på Våler i Innlandet (3419), og de dublettene tas ut. [ENDRET, runde 2 2026-12-25] Runde 2 la igjen postene fra
+    # www.valer.kommune.no på 3419 (skrapeagentens domeneliste har det motsatte); de tas ut på domenet.
     vaaler_ostfold = {q["url"] for q in bibliotek["poster"] if q["kommunenummer"] == "3114"}
-    poster = [q for q in bibliotek["poster"] if not (q["kommunenummer"] == "3419" and q["url"] in vaaler_ostfold)]
+    poster = [q for q in bibliotek["poster"] if not (q["kommunenummer"] == "3419" and (q["url"] in vaaler_ostfold
+                                                                                        or q.get("kilde_domene") == "www.valer.kommune.no"))]
     teller["skrapefeil_vaaler_dublett"] = len(bibliotek["poster"]) - len(poster)
     ikke_koble = {"76473e3975a5": "tittel og Lovdata-id hører til to ulike dokumenter på kommunens side (målingen 2026-12-24)"}
-    maling_lokale = json.loads((MAPPE / "presisjon" / "maling-lokale.json").read_text(encoding="utf-8")) \
-        if (MAPPE / "presisjon" / "maling-lokale.json").exists() else None
-    lokale_sikre = bool(maling_lokale and maling_lokale["sikker"])
-
-    def komma(x):
-        return f"{x:.2f}".replace(".", ",")
+    maling = json.loads(MALING_R2.read_text(encoding="utf-8")) if MALING_R2.exists() else None
+    # Et kriterium er sikkert når målingen av det holder terskelen. Er reglene endret etter en måling, gjelder bare en ny måling på et
+    # uavhengig utvalg (`gjelder` peker på kriteriet den måler); første måling står da som historikk.
+    sikre_kriterier = {}
+    for k, v in ((maling or {}).get("kriterier") or {}).items():
+        if v.get("sikker") and (v.get("uavhengig") or not any(w.get("gjelder") == k for w in maling["kriterier"].values())):
+            sikre_kriterier[v.get("gjelder", k)] = k
+    kart, r1 = nokler_fra_runde1(poster)
     for p in poster:
-        mal, regel = koble(p, mastere, per_id)
+        hjemmel, hstatus, hgrunn = vurder_hjemmel(p)
+        teller[f"hjemmel_{hstatus or 'ingen'}"] += 1
+        # En lest hjemmel som er usikker, brukes ikke i koblingen (tittelregelen avgjør).
+        kp = p if hstatus != "lest_usikker" else {**p, "hjemmel": None}
+        mal, regel = koble(kp, mastere, per_id)
+        tp = kp
+        # Runde 2 erstatter en setningsaktig lenketekst med en generisk tittel («Lokal forskrift <id> (lenketekst mangler)», «Gebyr Eining
+        # Sats»). Gir den ingen regel, prøves lenketeksten fra runde 1 for samme dokument («Se forskrift om gebyrer etter plan- og
+        # bygningsloven»). Den beskriver dokumentet, men titlen som vises, er fortsatt runde 2 sin.
+        g1 = r1.get(kart.get(p["id"]))
+        if not mal and regel.startswith("ingen regel traff") and g1 and g1.get("tittel") and g1["tittel"] != p["tittel"]:
+            m1, r1regel = koble({**kp, "tittel": g1["tittel"]}, mastere, per_id)
+            if m1:
+                # Typen (gebyr eller ikke) følger også lenketeksten som ga koblingen (Asker: «Priser og beregninger for vann og avløp»).
+                mal, regel, tp = m1, r1regel + " (lenketeksten fra runde 1)", {**kp, "tittel": g1["tittel"]}
         if p["id"] in ikke_koble:
             mal, regel = [], ikke_koble[p["id"]]
+        # [Ny, målingen av runde 2 2026-12-25] Utkast med plassholdere og en versjon som bare gjaldt til en passert dato kobles ikke.
+        utkast = utkast_eller_utlopt(p, Path(sys.argv[1]).parent)
+        if utkast and mal:
+            mal, regel = [], utkast
+            teller["utkast_eller_utlopt"] += 1
         teller["koblet" if mal else "ikke_koblet"] += 1
-        # [Ny, målingen 2026-12-24] Delmengden «forskrift med lokal Lovdata-id lest fra kommunens egen lenke, koblet til en master» er målt
-        # (presisjon/maling-lokale.json): reell lokal forskrift og koblingen holder terskelen, så den er sikker. Hjemmelen i biblioteket er
-        # ikke målt sikker, og gyldigheten er ikke kontrollert.
-        sikker = lokale_sikre and bool(p.get("lovdata_id_fra_lenke")) and bool(mal)
+        nokkel = kart.get(p["id"], p["id"])
+        teller["nokkel_fra_runde1" if p["id"] in kart else "nokkel_ny"] += 1
+        iks = p.get("iks") if p.get("kilde_eier") == "iks" else None
+        kriterier = [k for k in KRITERIER if i_kriterium(k, p, hstatus)] if mal else []
+        sikker_etter = [k for k in kriterier if k in sikre_kriterier]
+        sikker = bool(sikker_etter)
         teller["sikker"] += 1 if sikker else 0
+        if iks:
+            teller["iks_poster"] += 1
+            teller["iks_koblet"] += 1 if mal else 0
         if "nasjonalt lik" in (regel or ""):
             for m in re.findall(r"([a-z0-9-]+) er nasjonalt lik", regel):
                 nivafeil[m] += 1
         dato = p.get("dato") if p.get("dato") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", p["dato"]) else None
         oversikt.append({
-            "id": p["id"], "kommunenummer": p["kommunenummer"], "kommune": p["kommune"], "tittel": p["tittel"], "kildetype": p["kildetype"],
-            "tjenesteomrade": p["tjenesteomrade"], "hjemmel": kort_hjemmel(p.get("hjemmel")), "dato": dato, "kilde_url": p["url"],
-            "lovdata_id": p.get("lovdata_id_fra_lenke"), "mastere": mal, "regel": regel, "sikker": sikker,
+            "id": p["id"], "nokkel": nokkel, "kommunenummer": p["kommunenummer"], "kommune": p["kommune"], "tittel": p["tittel"],
+            "kildetype": p["kildetype"], "tjenesteomrade": p["tjenesteomrade"], "hjemmel": hjemmel, "hjemmel_status": hstatus,
+            "hjemmel_grunn": hgrunn, "dato": dato, "kilde_url": p["url"], "kilde_eier": p.get("kilde_eier", "kommunen"),
+            "iks": {"navn": iks["navn"], "organisasjonsnummer": iks["organisasjonsnummer"], "kobling": p.get("iks_kobling")} if iks else None,
+            "lovdata_id": p.get("lovdata_id_fra_lenke"), "mastere": mal, "regel": regel, "kriterier": kriterier, "sikker": sikker,
+            "sikker_etter": sikker_etter, "endring": p.get("endring"),
         })
         for m in mal:
             teller["avvik"] += 1
+            teller["avvik_sikre" if sikker else "avvik_mulige"] += 1
+            teller["avvik_iks"] += 1 if iks else 0
+            deler = []
+            if sikker:
+                k = sikker_etter[0]
+                mk = maling["kriterier"][sikre_kriterier[k]]
+                deler.append(f"{p['kildetype'].capitalize()} ({p['tjenesteomrade']}). Målt sikker etter kriteriet «{KRITERIER[k]}»: reell lokal "
+                             f"regel og kobling {komma(mk['a_og_b']['presisjon'])} ({komma(mk['a_og_b']['wilson95'][0])}–"
+                             f"{komma(mk['a_og_b']['wilson95'][1])}), n={mk['n']}, frø {mk['fro']}, to juristagenter, {maling['dato']}.")
+            else:
+                deler.append(f"Mulig lokal regel ({p['kildetype']}, {p['tjenesteomrade']}).")
+            if iks:
+                deler.append(f"Kilden er {iks['navn']} (interkommunalt selskap, org.nr. {iks['organisasjonsnummer']}), koblet til eierkommunen "
+                             f"({p.get('iks_kobling') or 'alle eierkommuner'}).")
+            if hstatus == "lest":
+                hm = (maling or {}).get("kriterier", {}).get("hjemmel_lest", {}).get("c_hjemmel") or {}
+                deler.append("Hjemmelen er lest fra dokumentet" + (" og målt sikker." if hm.get("over_terskel") else ", ikke målt sikker."))
+            elif hstatus == "lest_usikker":
+                deler.append(f"En hjemmel er lest fra dokumentet, men er utelatt: {hgrunn}.")
+            elif hstatus == "utledet":
+                deler.append("Hjemmelen er utledet fra tittelen og er ikke sikker.")
+            deler.append(f"Gyldighet ikke kontrollert. Koblet med regelen {regel}.")
             avvik.append({
-                "id": f"{p['id']}:{m}", "kommunenummer": p["kommunenummer"], "organisasjonsnummer": None, "master": m,
-                "type": "egenbetaling" if er_gebyr(p) else TYPE[p["kildetype"]], "tittel": p["tittel"][:300], "kilde_url": p["url"], "dato": dato,
-                "hjemmel": kort_hjemmel(p.get("hjemmel")), "utfort_av": None,
-                "merknad": (f"Lokal forskrift ({p['tjenesteomrade']}) med lokal Lovdata-id fra kommunens egen lenke. Målt sikker: reell lokal "
-                            f"forskrift {komma(maling_lokale['a_reell']['presisjon'])} og kobling {komma(maling_lokale['b_kobling']['presisjon'])} "
-                            f"(n={maling_lokale['n']}, frø {maling_lokale['fro']}, {maling_lokale['dato']}). Hjemmelen er ikke målt sikker. "
-                            f"Gyldighet ikke kontrollert. Koblet med regelen {regel}.") if sikker else
-                           f"Mulig lokal regel ({p['kildetype']}, {p['tjenesteomrade']}). Gyldighet ikke kontrollert. Koblet med regelen {regel}.",
+                "id": f"{nokkel}:{m}", "kommunenummer": p["kommunenummer"], "organisasjonsnummer": None, "master": m,
+                "type": "egenbetaling" if er_gebyr(tp) else TYPE[p["kildetype"]], "tittel": p["tittel"][:300], "kilde_url": p["url"], "dato": dato,
+                "hjemmel": hjemmel if hstatus != "lest_usikker" else None, "utfort_av": None, "merknad": " ".join(deler),
             })
+    # Avvikene fra runde 1 som ikke lenger er i fila, blir historiske ved importen. Tellingen her er for rapporten.
+    nye_ider = {a["id"] for a in avvik}
+    gamle_ider = {f"{g['id']}:{m}" for g in r1.values() for m in g["avvik"]}
+    teller["runde1_avvik"] = len(gamle_ider)
+    teller["runde1_avvik_beholdt"] = len(gamle_ider & nye_ider)
+    teller["runde1_avvik_historiske"] = len(gamle_ider - nye_ider)
+    teller["avvik_nye_nokler"] = len(nye_ider - gamle_ider)
+    teller["kommuner_med_avvik"] = len({a["kommunenummer"] for a in avvik})
+    teller["kommuner_med_sikre_avvik"] = len({o["kommunenummer"] for o in oversikt if o["sikker"]})
+    teller["iks_selskaper"] = len({o["iks"]["organisasjonsnummer"] for o in oversikt if o["iks"]})
+    teller["iks_selskaper_koblet"] = len({o["iks"]["organisasjonsnummer"] for o in oversikt if o["iks"] and o["mastere"]})
+    assert len(nye_ider) == len(avvik), "dublett i avvik-id-ene"
     UT.mkdir(exist_ok=True)
     (UT / "lokale-regler.json").write_text(json.dumps({"kilde": KILDE, "avvik": avvik}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     per_master = collections.Counter(a["master"] for a in avvik)
     (UT / "lokale-regler-oversikt.json").write_text(json.dumps({
-        "beskrivelse": "Biblioteket over lokale regler fra kommunenes egne nettsider (uten lovdata.no), bare metadata, koblet til kommunemasterne "
-                       "med regler i lag_avvik.py. Alt er maskinelt foreslått og «mulig lokal regel», unntatt forskriftene med lokal Lovdata-id "
-                       "fra kommunens egen lenke som er koblet til en master (sikker = true): den delmengden er målt sikker 2026-12-24 "
-                       "(presisjon/maling-lokale.json). Gyldigheten er ikke kontrollert.",
-        "maling": maling_lokale and {k: maling_lokale[k] for k in ("dato", "fro", "populasjon", "n", "a_reell", "b_kobling", "a_og_b", "c_hjemmel", "sikker")},
-        "kilde": KILDE, "generert": bibliotek.get("generert"), "antall_poster": len(oversikt),
+        "beskrivelse": "Biblioteket over lokale regler fra kommunenes og de interkommunale selskapenes egne nettsider (uten lovdata.no), runde 2 "
+                       "(2026-12-25), bare metadata, koblet til kommunemasterne med regler i lag_avvik.py. Alt er maskinelt foreslått og «mulig "
+                       "lokal regel», unntatt postene i et kriterium som er målt sikkert (sikker = true, sikker_etter sier hvilket; "
+                       "presisjon/maling-lokale-r2.json). Gyldigheten er ikke kontrollert. Tekstene publiseres ikke.",
+        "maling": maling and {k: maling[k] for k in ("dato", "terskel", "metode", "kriterier")},
+        "maling_runde1": {"kilde": "presisjon/maling-lokale.json", "merknad": "Målingen fra hjemmelsrunden 2026-12-24 (én juristagent per post, "
+                          "populasjonen i runde 1). Erstattet av maling-lokale-r2.json for runde 2."},
+        "kriterier": KRITERIER,
+        "kilde": KILDE, "runde": 2, "generert": bibliotek.get("generert"), "antall_poster": len(oversikt),
         "teller": dict(teller), "per_master": dict(per_master.most_common()),
         "mulige_nivafeil": dict(nivafeil.most_common()),
         "ikke_koblet_per_grunn": dict(collections.Counter(re.sub(r"\(.*", "", o["regel"]).strip() for o in oversikt if not o["mastere"]).most_common(15)),
-        "kontroll": {"utvalg": 40, "fro": 20261224, "reell_lokal_regel": [32, 40], "tjenesteomrade": [34, 40], "hjemmel": [11, 15],
-                     "merknad": "Kontrollen er gjort av skrapeagenten selv på et utvalg den så etterpå (filteret ble strammet mot det); ikke en "
-                                "uavhengig måling. Koblingen til master er ikke målt."},
+        "kontroll": {"utvalg": 60, "fro": 20261225, "reell_lokal_regel": [48, 60], "riktig_kommune": [60, 60], "tjenesteomrade": [46, 60],
+                     "hjemmel_lest": [32, 40], "hjemmel_lest_fro": 20261226,
+                     "merknad": "Skrapeagentens egen kontroll av runde 2 (lfx-kontroll-vurdering.json), én agent; filteret ble etterpå strammet mot "
+                                "det samme utvalget. Ikke en uavhengig måling."},
         "poster": oversikt,
     }, ensure_ascii=False, separators=(",", ":")).replace("},{", "},\n{") + "\n", encoding="utf-8")
     print(json.dumps({"teller": dict(teller), "per_master": dict(per_master.most_common(25)), "nivafeil": dict(nivafeil.most_common())},

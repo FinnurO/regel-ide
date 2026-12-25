@@ -634,7 +634,10 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         var hull = new List<string>();
         int nye = 0, oppdaterte = 0, uendrede = 0, historiske = 0, nyeInst = 0, ikke = 0;
         var prefiks = $"avvik:{fil.Kilde}:";
-        var gamle = await db.Set<TjenesteAvvikEntitet>().Where(a => a.OppdagelsesKilde.StartsWith(prefiks) && a.Entitetsstatus == "gjeldende").ToListAsync(ct);
+        // [ENDRET, lokale regler runde 2 2026-12-25] Også de historiske, så et avvik som kommer tilbake i fila, gjenopprettes i stedet for å
+        // gi en ny rad med samme nøkkel (unik på tjeneste og kilde; seks avvik fra runde 1 som ble historiske i hjemmelsrunden, er med igjen).
+        var gamle = await db.Set<TjenesteAvvikEntitet>().Where(a => a.OppdagelsesKilde.StartsWith(prefiks)
+                                                                     && (a.Entitetsstatus == "gjeldende" || a.Entitetsstatus == "historisk")).ToListAsync(ct);
         var sett = new HashSet<string>();
         var nyeInstanser = new Dictionary<(Guid, Guid), TjenesteEntitet>();
         foreach (var p in fil.Avvik)
@@ -685,7 +688,9 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
             }
             var nokkel = prefiks + p.Id;
             sett.Add(nokkel);
-            var a = gamle.FirstOrDefault(x => x.OppdagelsesKilde == nokkel);
+            var a = gamle.FirstOrDefault(x => x.OppdagelsesKilde == nokkel && x.Entitetsstatus == "gjeldende")
+                    ?? gamle.FirstOrDefault(x => x.OppdagelsesKilde == nokkel && x.TjenesteId == instans.Id)
+                    ?? gamle.FirstOrDefault(x => x.OppdagelsesKilde == nokkel);
             if (a is null)
             {
                 nye++;
@@ -703,16 +708,17 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 continue;
             }
             if (a.Godkjenning is "godkjent" or "avvist") { uendrede++; continue; }
-            var lik = a.TjenesteId == instans.Id && a.Type == type && a.Tittel == p.Tittel && a.KildeUrl == p.KildeUrl && a.Dato == p.Dato
+            var lik = a.Entitetsstatus == "gjeldende" && a.TjenesteId == instans.Id && a.Type == type && a.Tittel == p.Tittel && a.KildeUrl == p.KildeUrl && a.Dato == p.Dato
                       && a.Hjemmel == p.Hjemmel && a.UtfortAvVirksomhetId == utfortAv && a.Merknad == p.Merknad;
             if (lik) { uendrede++; continue; }
             oppdaterte++;
             if (!skriv) continue;
             a.TjenesteId = instans.Id; a.Type = type; a.Tittel = p.Tittel; a.KildeUrl = p.KildeUrl; a.Dato = p.Dato; a.Hjemmel = p.Hjemmel;
             a.UtfortAvVirksomhetId = utfortAv; a.Merknad = p.Merknad; a.SistEndretAv = brukernavn; a.SistEndretTidspunkt = DateTimeOffset.UtcNow;
+            a.Entitetsstatus = "gjeldende";
             db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste_avvik", a.Id, kid, $"kommunemaster: avvik oppdatert ({fil.Kilde})", brukernavn));
         }
-        foreach (var g in gamle.Where(g => !sett.Contains(g.OppdagelsesKilde) && g.Godkjenning is not ("godkjent" or "avvist")))
+        foreach (var g in gamle.Where(g => g.Entitetsstatus == "gjeldende" && !sett.Contains(g.OppdagelsesKilde) && g.Godkjenning is not ("godkjent" or "avvist")))
         {
             historiske++;
             if (!skriv) continue;

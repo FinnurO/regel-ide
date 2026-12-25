@@ -1149,7 +1149,7 @@
     },
     {
       "id": "kommunemaster-lokale-forskrifter",
-      "navn": "Kommunale mastertjenester: lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke, koblet til en master (reell forskrift og kobling)",
+      "navn": "Kommunale mastertjenester: lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke, koblet til en master (reell forskrift og kobling), runde 2",
       "art": "maskinregel",
       "nokler": [],
       "maling": {
@@ -1160,14 +1160,87 @@
           0.84,
           0.97
         ],
-        "dato": "2026-12-24",
-        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale.json",
-        "utvalg": "60 av 239 poster, tilfeldig med frø 20261228 (utvalg-lokale.json), trukket etter hjemmelsrunden",
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r2.json",
+        "utvalg": "60 av 174 poster i runde 2 etter rettingen av koblingsreglene, uten de 60 i første måling, tilfeldig med frø 20261233 (utvalg-lokale-r2-lovdata_id_uavhengig.json); to juristagenter, riktig når begge sier riktig",
+        "sak": "docs/41",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 50,
+          "n": 60,
+          "presisjon": 0.833,
+          "wilson95": [
+            0.72,
+            0.91
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r2.json",
+          "utvalg": "60 av 236 poster i runde 2 før rettingen av koblingen, frø 20261230 (utvalg-lokale-r2.json); to juristagenter",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 56,
+          "n": 60,
+          "presisjon": 0.933,
+          "wilson95": [
+            0.84,
+            0.97
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale.json",
+          "utvalg": "60 av 239 poster, tilfeldig med frø 20261228 (utvalg-lokale.json), trukket etter hjemmelsrunden",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Riktig = begge juristagentene sier riktig både om (a) reell lokal forskrift fra kommunen og (b) koblingen til masteren (master og avvikstype); usikker teller som feil. Runde 2 (6 219 poster med IKS): første måling 50/60 = 0,83 under terskelen (feil avvikstype for gebyrforskrifter, løypeforskrifter til dispensasjon for motorferdsel, salgstider til skjenking); reglene ble rettet og kriteriet målt på nytt på et uavhengig utvalg: (a) 59/60, (b) 57/60, begge 56/60, over terskelen. Delmengden er sikker: 231 poster og 237 avvik. Slamtømming til vann og avløp (2 i utvalget) er rettet etter målingen og ikke målt på nytt. Hjemmelen i biblioteket er ikke sikker, og gyldigheten er ikke kontrollert. Kommunens egen side, aldri lovdata.no. Vurdert av KI, ikke av et menneske. Runde 1 (2026-12-24): 56/60, én juristagent per post."
+    },
+    {
+      "id": "kommunemaster-lokale-regler-hjemmel-lest",
+      "navn": "Kommunale mastertjenester: lokale regler med hjemmel lest fra dokumentet (runde 2), reell regel og kobling",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 48,
+        "n": 60,
+        "presisjon": 0.8,
+        "wilson95": [
+          0.68,
+          0.88
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r2.json",
+        "utvalg": "60 av 408 poster, tilfeldig med frø 20261231 (utvalg-lokale-r2.json); to juristagenter",
         "sak": "docs/41",
         "malt_av": "ki-jurist"
       },
       "tidligere": [],
-      "merknad": "Riktig = både (a) reell lokal forskrift fra kommunen og (b) riktig kobling til masteren. Hver for seg: (a) 59/60 = 0,98 (0,91–1,00), (b) 57/60 = 0,95 (0,86–0,98); begge holder terskelen, så delmengden er sikker (236 poster, 242 avvik). (c) Hjemmelen i biblioteket er ikke sikker: 6 av 31 bekreftet (alle 31 utledet fra tittelen; 23 usikre fordi kommunens side bare lenker til Lovdata). Én juristagent per post, mot kommunens egen side eller PDF, uten lovdata.no. De fire feilene er rettet etterpå (Våler-dubletter, Kragerø-tittel, gebyr for private avløpsanlegg). Gyldigheten (om forskriften er opphevet) er ikke kontrollert. Vurdert av KI, ikke av et menneske."
+      "merknad": "Under terskelen, så alle står som «mulig lokal regel». Hjemmelen selv: 51/60 = 0,85 (0.74–0.92), under terskelen, så en lest hjemmel er ikke sikker. Feil: utkast med plassholdere, nasjonale dokumenter, saksframlegg, utløpte versjoner og vide koblinger (noen rettet etter målingen, ikke målt på nytt). En hjemmel fra et definisjonsavsnitt, en tabellinje eller intern henvisning er utelatt før målingen (lag_avvik.py vurder_hjemmel). Vurdert av KI."
+    },
+    {
+      "id": "kommunemaster-lokale-regler-iks",
+      "navn": "Kommunale mastertjenester: lokale regler fra interkommunale selskaper koblet til eierkommunen (runde 2), reell regel og kobling",
+      "art": "maskinregel",
+      "nokler": [],
+      "maling": {
+        "riktige": 23,
+        "n": 60,
+        "presisjon": 0.383,
+        "wilson95": [
+          0.27,
+          0.51
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r2.json",
+        "utvalg": "60 av 617 poster, tilfeldig med frø 20261232 (utvalg-lokale-r2.json); to juristagenter",
+        "sak": "docs/41",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Langt under terskelen, så alle står som «mulig lokal regel». De fleste feilene er nyheter, informasjons- og samlesider og kommersielle havnepriser (a), og renovasjonsforskrifter med avvikstypen egenbetaling (b; rettet etter målingen, ikke målt på nytt). Vurdert av KI."
     },
     {
       "id": "kommunemaster-niva",

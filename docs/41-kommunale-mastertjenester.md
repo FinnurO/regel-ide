@@ -3,6 +3,8 @@
 [Ny, oppdraget 2026-12-24] Status: bygget, ikke flettet. Alt er maskinelt foreslått og ingenting er godkjent av et menneske.
 [ENDRET, hjemmelsrunden 2026-12-24] Hjemmelen er rettet på 48 mastere og målt på nytt over terskelen; den står som sikker per master (§7).
 Lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke som er koblet til en master, er målt sikre (§6).
+[ENDRET, lokale regler runde 2 2026-12-25] Biblioteket er tatt inn på nytt med 6 219 regler og 63 interkommunale selskaper (IKS); de lokale
+forskriftene med Lovdata-id er målt på nytt med to juristagenter og er fortsatt sikre (§6.1). Status: PR, ikke flettet.
 
 ## 1. Formål
 
@@ -141,8 +143,18 @@ kontroll):
 1. Migrasjonen `20261224213801_ForslagErstattet` (API-et kjører den ved oppstart).
 2. `POST /api/kommunetjenester/mastere` (ventet: 0 nye, 0 oppdaterte, 213 uendrede).
 3. `POST /api/kommunetjenester/instanser` (ventet: som over; tallene kan avvike hvis basen har endret seg).
-4. `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` (ventet: 1 740 uendrede).
+4. `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` (ventet: 1 740 uendrede). [ENDRET, lokale regler runde 2 2026-12-25] Etter
+   fletting av runde 2 er ventet utfall det samme som i testkopien under: 1 400 nye, 780 oppdaterte, 485 uendrede og 481 historiske; antall
+   nye instanser blir lavere når instansene fra skjemarunden finnes (700 i testkopien, som ikke hadde skjemarunden).
 5. Nettsiden: `python nettside/tools/eksporter-kommunetjenester.py` (leser bare repoet).
+
+[Ny, lokale regler runde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25, før
+skjemarunden var importert; `kommune-mastere/kjoring-testkopi/lokale-regler-r2/`), bare avvikskallet: tørrkjøring og skriving 2 665 poster,
+1 400 nye, 780 oppdaterte (774 med ny merknad, type eller tittel og 6 gjenopprettede), 485 uendrede, 481 historiske og 700 nye instanser,
+ingen hull; kontrollkjøringen 2 665 uendrede, 0 nye, 0 oppdaterte og 0 historiske. I basen etterpå: 2 665 gjeldende og 505 historiske avvik
+fra kilden. Importen er rettet (`AvvikAsync`): et avvik som var blitt historisk og kommer tilbake i fila, gjenopprettes på samme rad. Før
+rettingen feilet skrivingen på den unike indeksen (tjeneste, kilde) for seks avvik fra runde 1 som ble historiske i hjemmelsrunden. Testen
+`KommunemasterTests` dekker det. Kopien er slettet.
 
 ## 6. Lokale regler fra kommunenes egne nettsider
 
@@ -192,6 +204,57 @@ Resten av biblioteket er fortsatt «mulig lokal regel».
 skoleskyss og 1 motorferdselsforskrift er ikke lenger koblet, og Sandnes' vedtekt om frikjøp av parkeringsplass er ikke lenger koblet til
 beboerparkering (den var en av de sikre). De 3 retningslinjene for skoleskyss står som `mulige_nivafeil`, fordi skoleskyss nå er lik i hele
 landet.
+
+### 6.1 Runde 2 (2026-12-25)
+
+[Ny, lokale regler runde 2 2026-12-25] Skrapeagentens runde 2 (forarbeid 2026-12-24/25, ikke i repoet) har 6 219 poster: 1 665 forskrifter,
+2 842 gebyrregulativ, 927 retningslinjer, 636 vedtekter og 149 tjenestebeskrivelser med hjemmel. 355 av 357 kommuner har egne poster;
+Bærum (botvern) og Guovdageaidnu har bare IKS-poster. 1 175 poster kommer fra 63 interkommunale selskaper (renovasjon, brann, havn, vann og
+avløp), koblet til eierkommunene fra Enhetsregisteret. Hjemmelen er lest fra dokumentet for 1 072 poster og utledet fra tittelen for 1 085.
+Ingenting er hentet fra lovdata.no.
+
+`lag_avvik.py <lfx-lokale-regler.json>` er utvidet:
+- **Nøklene beholdes.** Importkilden er fortsatt `lokale-regler-2026-12-24`, så nøkkelen i basen er den samme. En post i runde 2 får nøkkelen
+  fra runde 1 når samme dokument finnes der (samme id, eller samme kommune, URL og Lovdata-id, også blant de sammenslåtte URL-ene;
+  `avvik/runde1-nokler.json`). 2 844 poster har nøkkel fra runde 1. Av de 1 740 avvikene fra runde 1 er 1 259 beholdt og 481 blir
+  historiske: 265 fordi skrapeagenten tok posten ut (høringer, nyheter, samlesider), 173 fordi to poster fra runde 1 er slått sammen til
+  én, og 43 fordi koblingen er endret. Gir tittelen i runde 2 ingen regel («Lokal forskrift <id> (lenketekst mangler)»), prøves
+  lenketeksten fra runde 1 for samme dokument (24 poster).
+- **IKS:** avviket ligger på eierkommunen, og merknaden sier «Kilden er <selskap> (interkommunalt selskap, org.nr. …)». Oversikten har `iks`
+  med navn, organisasjonsnummer og koblingen («alle eierkommuner» eller «tittel nevner eierkommunen»).
+- **Hjemmel lest fra dokumentet** (`vurder_hjemmel`): 95 er «lest, usikker» fordi de er lest fra et definisjonsavsnitt («som med hjemmel i
+  pbl. § 27-1 har krevd tilknyttet»), en intern henvisning («forskrifta § 6-2»), en tabellinje eller et klageavsnitt. De brukes ikke i
+  koblingen, og hjemmelen står ikke i avviket eller på nettsiden. 977 er «lest».
+- **Nye regler:** prislister for næringskunder kobles ikke; havnas kaiavgift og anløpsavgift går ikke til tillatelse til tiltak i sjø;
+  utkast med plassholdere og versjoner som «gjelder til» et tidligere år kobles ikke (12). Etter den første målingen (under): en forskrift
+  med hjemmelen for lokal forskrift er ikke et gebyrregulativ selv om den også nevner prishjemmelen (renovasjonsforskrifter fikk typen
+  egenbetaling); for gebyr avgjør tittelen når hjemmelen peker på en annen master; salgstider går bare til salgsbevilling; løypeforskrifter
+  og forskrifter om motorferdsel på vassdrag går ikke til dispensasjon for motorferdsel; tilskudd til private barnehager går til
+  tilskuddsmasteren; hovedmål og skolerute har ingen master; typen følger lenketeksten når den ga koblingen.
+
+**Målingen** (`presisjon/lag_utvalg_lokale_r2.py`, `mal_lokale_r2.py`, `maling-lokale-r2.json`): tre kriterier, definert før målingen i
+`KRITERIER`, 60 poster hver med eget frø. To uavhengige juristagenter vurderte hver post mot den lagrede teksten eller kommunens (selskapets)
+egen side, aldri lovdata.no: (a) reell lokal regel for kommunen, (b) koblingen (master og avvikstype), (c) hjemmelen. Riktig = begge sier
+riktig; usikker teller som feil. Kriteriet er sikkert når (a) og (b) sammen holder 0,9 / 0,8.
+
+| Kriterium | Utvalg (frø) | (a) | (b) | (a) og (b) | Hjemmelen (c) | Status |
+|---|---|---|---|---|---|---|
+| Lovdata-id fra kommunens egen lenke | 60 av 236 (20261230) | 59 | 51 | 50, 0,83 (0,72–0,91) | 13 av 32 | under terskelen |
+| Samme, nytt utvalg etter rettingen | 60 av 174, uten de første 60 (20261233) | 59 | 57 | **56, 0,93 (0,84–0,97)** | 23 av 32 | **sikker** |
+| Hjemmel lest fra dokumentet | 60 av 408 (20261231) | 52 | 55 | 48, 0,80 (0,68–0,88) | 51 av 60, 0,85 (0,74–0,92) | mulig |
+| Interkommunale selskaper | 60 av 617 (20261232) | 37 | 36 | 23, 0,38 (0,27–0,51) | 18 av 56 | mulig |
+
+Den første målingen av Lovdata-id-kriteriet holdt ikke terskelen. Feilene var i koblingen (avvikstype for gebyrforskrifter, løypeforskrifter,
+salgstider), og reglene ble rettet. Fordi rettingen er valgt etter at resultatet var sett, er kriteriet målt på nytt på et nytt, uavhengig
+utvalg (`utvalg-lokale-r2-lovdata_id_uavhengig.json`), og bare det tallet gjelder. To feil der (slamtømming koblet til vann og avløp) er
+rettet etterpå og ikke målt på nytt. Ikke rettet: Orklands opphevede konsesjonsforskrift (en høring om å oppheve den) og Hamarøys forskrift
+om frister for oppmålingsforretning koblet til ulovlighetsoppfølging. Hjemmel lest fra dokumentet og IKS holder ikke terskelen: feil er
+utkast, nasjonale dokumenter, saksframlegg og utløpte versjoner, og for IKS nyheter, informasjonssider og kommersielle havnepriser. Ingen
+delmengde av dem er valgt etter resultatet.
+
+**Resultat:** 2 492 poster er koblet og gir 2 665 avvik i 340 kommuner (runde 1: 1 561 og 1 740). 231 poster og 237 avvik er sikre (138
+kommuner); 2 428 avvik er «mulig lokal regel». 616 avvik kommer fra 46 av de 63 selskapene. Reglene er `kommunemaster-lokale-forskrifter`
+(nå runde 2), `kommunemaster-lokale-regler-hjemmel-lest` og `kommunemaster-lokale-regler-iks` i presisjonsregisteret.
 
 ## 7. Presisjonen
 
@@ -254,6 +317,9 @@ uklarhetslista og rettes i neste runde med ny måling.
   og tilleggstjenestene.
 - **Nettsiden** `nettside/kommunetjenester/` (`nettside/tools/eksporter-kommunetjenester.py`): telleren mot de ytre listene, presisjonen,
   masterne med variasjonsnivå og dekning, kommunevelgeren med skjema og mulige lokale regler, tilleggstypene og uklarhetene.
+  [ENDRET, lokale regler runde 2 2026-12-25] Tellere for sikre lokale forskrifter, mulige lokale regler, IKS og kommuner med avvik; målingen
+  per kriterium; kommunevelgeren viser avvikene med status, hjemmel med status og IKS med navn og organisasjonsnummer. Bare tittel, lenke,
+  hjemmel og status, aldri dokumentteksten.
 
 ## 9. Uklarheter
 
@@ -265,8 +331,10 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - Fritak fra opplæringsplikten (`skole-fritak-opplaering`) består ikke test 1 i målingen, men er beholdt etter avgjørelse 8.
 - Begge måleagentene sa at dispensasjon fra grunnbemanningen i barnehage ikke har hjemmel.
 - Gravplassmyndigheten er normalt kirkelig fellesråd; gravskjemaene er ikke koblet.
-- Lokale regler: 28 kommuner uten treff (JavaScript-sider), Bærum (403), Vadsø (SSL-feil), interkommunale selskaper ikke dekket, og
-  gyldigheten er ikke kontrollert.
+- [ENDRET, lokale regler runde 2 2026-12-25] Lokale regler: Bærum har bare IKS-poster (botvern), IKS organisert som AS er ikke med,
+  reglene fra IKS og hjemmelen lest fra dokumentet holder ikke terskelen, og gyldigheten er ikke kontrollert. Skrapeagentens domeneliste
+  har valer.kommune.no på Våler i Innlandet; juristen fant at det er Våler i Østfold, og postene tas ut på domenet. Om en renovasjons- eller
+  slamforskrift med gebyrkapittel er `lokal_forskrift` eller `egenbetaling`, vurderte agentene ulikt; skriptet bruker nå `lokal_forskrift`.
 - [Ny, hjemmelsrunden 2026-12-24] Fire mastere har hjemmel som ikke kan kontrolleres i korpuset (oljeholdig avløpsvann, tilskudd til
   etablering og tilpasning, hogst i vernskog, regionale miljøtilskudd). Inkurien i barnehageloven om kommunens forskrift om pedagogisk
   bemanning kan ikke kontrolleres i korpuset. Om kommunens vedtak om eiendomsskatt er forskrift, er uklart.

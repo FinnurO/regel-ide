@@ -1,0 +1,1713 @@
+{
+ "kriterier": {
+  "lovdata_id_uavhengig": {
+   "fro": 20261233,
+   "n": 60,
+   "populasjon": 174,
+   "gjelder": "lovdata_id",
+   "beskrivelse": "Forskrift med lokal Lovdata-id fra kommunens egen lenke, etter rettingen av koblingsreglene; nytt utvalg uten postene i det første",
+   "utvalg": [
+    {
+     "id": "0f977ad1a182",
+     "kommune": "Aurskog-Høland",
+     "kommunenummer": "3226",
+     "tittel": "Forskrift for vann- og avløpsgebyr, Aurskog-Høland kommune, Viken - Lovdata",
+     "kildetype": "forskrift",
+     "dato": "2023-06-19",
+     "kilde_url": "https://www.aurskog-holand.kommune.no/innhold/politikk-og-planer/kunngjoringer/",
+     "funnet_paa": "https://www.aurskog-holand.kommune.no/innhold/politikk-og-planer/kunngjoringer/",
+     "alternative_urler": [
+      "https://www.aurskog-holand.kommune.no/innhold/politikk-og-planer/kunngjoringer/",
+      "https://www.aurskog-holand.kommune.no/innhold/politikk-og-planer/kunngjoringer/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2023-06-19-999",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "01ed34a872d8",
+     "kommune": "Nordre Follo",
+     "kommunenummer": "3207",
+     "tittel": "Forskrift om husholdningsavfall, Frogn, Nesodden, Nordre Follo og Ås",
+     "kildetype": "forskrift",
+     "dato": "2026-02-11",
+     "kilde_url": "https://www.nordrefollo.kommune.no/tjenester/natur-klima-og-miljo/avfall-og-gjenvinning/renovasjonsgebyr/",
+     "funnet_paa": "https://www.nordrefollo.kommune.no/tjenester/natur-klima-og-miljo/avfall-og-gjenvinning/renovasjonsgebyr/",
+     "alternative_urler": [
+      "https://www.nordrefollo.kommune.no/tjenester/natur-klima-og-miljo/avfall-og-gjenvinning/renovasjonsgebyr/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2026-02-11-593",
+     "hjemmel_i_biblioteket": "forurensningsloven § 30 og § 34 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "renovasjon",
+       "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+       "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "c4f7d99b734a",
+     "kommune": "Rindal",
+     "kommunenummer": "5061",
+     "tittel": "Forskrift om vann- og avløpsgebyr for Rindal kommune",
+     "kildetype": "forskrift",
+     "dato": "2018-01-31",
+     "kilde_url": "https://www.rindal.kommune.no/tjenester/vei-vann-og-avlop/priser-og-gebyr-vann-og-avlop/",
+     "funnet_paa": "https://www.rindal.kommune.no/tjenester/vei-vann-og-avlop/priser-og-gebyr-vann-og-avlop/",
+     "alternative_urler": [
+      "https://www.rindal.kommune.no/tjenester/vei-vann-og-avlop/priser-og-gebyr-vann-og-avlop/",
+      "https://www.rindal.kommune.no/tjenester/vei-vann-og-avlop/priser-og-gebyr-vann-og-avlop/",
+      "https://www.rindal.kommune.no/tjenester/vei-vann-og-avlop/priser-og-gebyr-vann-og-avlop/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2018-01-31-120",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "a3d523a7ab93",
+     "kommune": "Vindafjord",
+     "kommunenummer": "1160",
+     "tittel": "Forskrift om vass- og avlaupsgebyr",
+     "kildetype": "forskrift",
+     "dato": "2023-03-28",
+     "kilde_url": "https://www.vindafjord.kommune.no/plan-bygg-og-eigedom/vatn-og-avlop/gebyr-for-vatn-og-avlop/",
+     "funnet_paa": "https://www.vindafjord.kommune.no/plan-bygg-og-eigedom/vatn-og-avlop/gebyr-for-vatn-og-avlop/",
+     "alternative_urler": [
+      "https://www.vindafjord.kommune.no/plan-bygg-og-eigedom/vatn-og-avlop/gebyr-for-vatn-og-avlop/",
+      "https://www.vindafjord.kommune.no/plan-bygg-og-eigedom/vatn-og-avlop/gebyr-for-vatn-og-avlop/",
+      "https://www.vindafjord.kommune.no/plan-bygg-og-eigedom/vatn-og-avlop/gebyr-for-vatn-og-avlop/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2023-03-28-1366",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "206730d0d66f",
+     "kommune": "Grimstad",
+     "kommunenummer": "4202",
+     "tittel": "Forskrift om åpningstider, salg og skjenking etter alkohol- og serveringsloven",
+     "kildetype": "forskrift",
+     "dato": "2016-06-20",
+     "kilde_url": "https://www.grimstad.kommune.no/tjenester/naring-bevilling-skatt-og-gebyrer/serverings-salgs-og-skjenkebevillinger/skjenkebevilling/",
+     "funnet_paa": "https://www.grimstad.kommune.no/tjenester/naring-bevilling-skatt-og-gebyrer/serverings-salgs-og-skjenkebevillinger/skjenkebevilling/",
+     "alternative_urler": [
+      "https://www.grimstad.kommune.no/tjenester/naring-bevilling-skatt-og-gebyrer/serverings-salgs-og-skjenkebevillinger/serveringsbevilling/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2016-06-20-882",
+     "hjemmel_i_biblioteket": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "alk-skjenk",
+       "tittel": "Skjenkebevilling (alminnelig)",
+       "formal": "Regulere skjenking av alkohol.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd (skjenketider, ofte i lokal forskrift)",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "b6bb5bff17bf",
+     "kommune": "Nannestad",
+     "kommunenummer": "3238",
+     "tittel": "Renovasjonsforskriften for Nannestad kommune",
+     "kildetype": "forskrift",
+     "dato": "2021-03-23",
+     "kilde_url": "https://www.nannestad.kommune.no/tjenester/vei-vann-og-avlop/avfall-og-gjenvinning/",
+     "funnet_paa": "https://www.nannestad.kommune.no/tjenester/vei-vann-og-avlop/avfall-og-gjenvinning/",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2021-03-23-1324",
+     "hjemmel_i_biblioteket": "forurensningsloven § 30 og § 34 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "renovasjon",
+       "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+       "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "671688a212f8",
+     "kommune": "Nes",
+     "kommunenummer": "3228",
+     "tittel": "Forskrift vann og avløpsgebyrer",
+     "kildetype": "forskrift",
+     "dato": "2020-11-03",
+     "kilde_url": "https://www.nes.kommune.no/tjenester/veg-vann-og-avlop/kommunale-avgifter/",
+     "funnet_paa": "https://www.nes.kommune.no/tjenester/veg-vann-og-avlop/kommunale-avgifter/",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2020-11-03-2571",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "60cdb60ab9dc",
+     "kommune": "Lunner",
+     "kommunenummer": "3234",
+     "tittel": "Forskrift om gebyrer etter plan- og bygningsloven, eierseksjonsloven og matrikkelloven, Lunner kommune, Akershus - Lovdata",
+     "kildetype": "forskrift",
+     "dato": "2023-11-09",
+     "kilde_url": "https://www.lunner.kommune.no/tjenester/plan-bygg-og-eiendom/aktuelt/arkiv-for-plan-bygg-og-eiendom/2024-02-22-forslag-til-endring-av-forskrift-om-gebyrer",
+     "funnet_paa": "https://www.lunner.kommune.no/tjenester/plan-bygg-og-eiendom/aktuelt/arkiv-for-plan-bygg-og-eiendom/2024-02-22-forslag-til-endring-av-forskrift-om-gebyrer",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2023-11-09-1926",
+     "hjemmel_i_biblioteket": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "matr-deling",
+       "tittel": "Deling eller oppretting av grunneiendom",
+       "formal": "Opprette nye eiendommer.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+       "lokal_pris_hjemmel": "pbl § 33-1; matrikkellova § 32"
+      }
+     ]
+    },
+    {
+     "id": "569306293509",
+     "kommune": "Haram",
+     "kommunenummer": "1580",
+     "tittel": "Grunnlaget for å kunne gi fritak finn du i § 19 i renovasjonsforskrifta",
+     "kildetype": "forskrift",
+     "dato": "2020-11-10",
+     "kilde_url": "https://www.haram.kommune.no/skatt-gebyr-og-okonomi/okonomi/faktura-til-og-fra-kommunen/fakturering-av-kommunale-avgifter/",
+     "funnet_paa": "https://www.haram.kommune.no/skatt-gebyr-og-okonomi/okonomi/faktura-til-og-fra-kommunen/fakturering-av-kommunale-avgifter/",
+     "alternative_urler": [
+      "https://www.haram.kommune.no/skatt-gebyr-og-okonomi/okonomi/faktura-til-og-fra-kommunen/fakturering-av-kommunale-avgifter/",
+      "https://www.haram.kommune.no/skatt-gebyr-og-okonomi/okonomi/faktura-til-og-fra-kommunen/fakturering-av-kommunale-avgifter/",
+      "https://www.haram.kommune.no/skatt-gebyr-og-okonomi/okonomi/faktura-til-og-fra-kommunen/fakturering-av-kommunale-avgifter/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2020-11-10-3225",
+     "hjemmel_i_biblioteket": "forurensningsloven § 30 og § 34 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "renovasjon",
+       "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+       "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "507dd5bcc7a2",
+     "kommune": "Drangedal",
+     "kommunenummer": "4016",
+     "tittel": "Felles avfallsforskrifter",
+     "kildetype": "forskrift",
+     "dato": "2003-11-27",
+     "kilde_url": "https://www.drangedal.kommune.no/navigasjon/vei-vann-og-avlop/renovasjon/",
+     "funnet_paa": "https://www.drangedal.kommune.no/navigasjon/vei-vann-og-avlop/renovasjon/",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2003-11-27-5010",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "renovasjon",
+       "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+       "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "233dd005c6ca",
+     "kommune": "Eidskog",
+     "kommunenummer": "3416",
+     "tittel": "Lokal forskrift om adgang til jakt og minsteareal for hjortevilt i Eidskog kommune på lovdata.no",
+     "kildetype": "forskrift",
+     "dato": "2021-02-16",
+     "kilde_url": "https://www.eidskog.kommune.no/tjenester/teknikk-plan-og-naring/skog-og-landbruk/vilt-og-utmark/forskrift-adgang-til-jakt-og-minsteareal-for-hjortevilt/",
+     "funnet_paa": "https://www.eidskog.kommune.no/tjenester/teknikk-plan-og-naring/skog-og-landbruk/vilt-og-utmark/forskrift-adgang-til-jakt-og-minsteareal-for-hjortevilt/",
+     "alternative_urler": [
+      "https://www.eidskog.kommune.no/tjenester/teknikk-plan-og-naring/skog-og-landbruk/vilt-og-utmark/forskrift-adgang-til-jakt-og-minsteareal-for-hjortevilt/",
+      "https://www.eidskog.kommune.no/tjenester/teknikk-plan-og-naring/skog-og-landbruk/vilt-og-utmark/forskrift-adgang-til-jakt-og-minsteareal-for-hjortevilt/",
+      "https://www.eidskog.kommune.no/tjenester/teknikk-plan-og-naring/skog-og-landbruk/vilt-og-utmark/forskrift-adgang-til-jakt-og-minsteareal-for-hjortevilt/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2021-02-16-667",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "vilt-fellingstillatelse",
+       "tittel": "Fellingstillatelse for hjortevilt",
+       "formal": "Forvalte bestandene av elg, hjort og rådyr.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5, § 6 første ledd",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "caca5a60fbad",
+     "kommune": "Bjørnafjorden",
+     "kommunenummer": "4624",
+     "tittel": "Forskrift om utslepp av sanitært avløpsvatn frå mindre avløpsanlegg",
+     "kildetype": "forskrift",
+     "dato": "2020-05-13",
+     "kilde_url": "https://www.bjornafjorden.kommune.no/faktura-kommunale-avgifter-gebyr-og-prisar/betalingssatsar-avgifter-og-gebyr-for-bjornafjorden-kommune/",
+     "funnet_paa": "https://www.bjornafjorden.kommune.no/faktura-kommunale-avgifter-gebyr-og-prisar/betalingssatsar-avgifter-og-gebyr-for-bjornafjorden-kommune/",
+     "alternative_urler": [
+      "https://www.bjornafjorden.kommune.no/faktura-kommunale-avgifter-gebyr-og-prisar/betalingssatsar-avgifter-og-gebyr-for-bjornafjorden-kommune/",
+      "https://www.bjornafjorden.kommune.no/plan-byggesak-eigedom-kpa-og-kart/plan/kommunal-planlegging/kommunale-normer-retningslinjer-forskrifter-og-skjema-for-plan-bygg-og-va/plan/",
+      "https://www.bjornafjorden.kommune.no/faktura-kommunale-avgifter-gebyr-og-prisar/betalingssatsar-avgifter-og-gebyr-for-bjornafjorden-kommune/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2020-05-13-1254",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "avl-utslipp",
+       "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+       "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav c",
+       "lokal_pris_hjemmel": "forskrift om kommunens myndighet etter forurensningsloven § 6"
+      }
+     ]
+    },
+    {
+     "id": "29f3a5e51892",
+     "kommune": "Lørenskog",
+     "kommunenummer": "3222",
+     "tittel": "Forskrift om vann- og avløpsgebyrer i Lørenskog kommune",
+     "kildetype": "forskrift",
+     "dato": "2022-10-26",
+     "kilde_url": "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/tilknytningsgebyr-vann-og-avlop/",
+     "funnet_paa": "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/tilknytningsgebyr-vann-og-avlop/",
+     "alternative_urler": [
+      "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/tilknytningsgebyr-vann-og-avlop/",
+      "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/tilknytningsgebyr-vann-og-avlop/",
+      "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/tilknytningsgebyr-vann-og-avlop/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2022-10-26-2035",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "8632dca257fe",
+     "kommune": "Lørenskog",
+     "kommunenummer": "3222",
+     "tittel": "Forskrift om gebyr for gjennomføring av feiing og tilsyn med fyringsanlegg, Lørenskog kommune",
+     "kildetype": "forskrift",
+     "dato": "2023-03-15",
+     "kilde_url": "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/kommunale-arsgebyrer/feie-og-tilsynsgebyr/",
+     "funnet_paa": "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/kommunale-arsgebyrer/feie-og-tilsynsgebyr/",
+     "alternative_urler": [
+      "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/kommunale-arsgebyrer/feie-og-tilsynsgebyr/",
+      "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/kommunale-arsgebyrer/feie-og-tilsynsgebyr/",
+      "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/priser-og-gebyrer/kommunale-arsgebyrer/feie-og-tilsynsgebyr/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2023-03-15-415",
+     "hjemmel_i_biblioteket": "brann- og eksplosjonsvernloven § 28 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "brann-feiing",
+       "tittel": "Feiing og tilsyn med fyringsanlegg",
+       "formal": "Forebygge brann i fyringsanlegg.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": null,
+       "lokal_pris_hjemmel": "brann- og eksplosjonsvernloven § 28 andre ledd"
+      }
+     ]
+    },
+    {
+     "id": "e08b0379e9cc",
+     "kommune": "Rakkestad",
+     "kommunenummer": "3120",
+     "tittel": "Forskrift om tømming av avløpsanlegg inkl. tette tanker og bestemmelser om betaling av gebyr - Lovdata",
+     "kildetype": "forskrift",
+     "dato": "2005-09-29",
+     "kilde_url": "https://www.rakkestad.kommune.no/kommunen-var/vei-vann-og-avlop/avlop",
+     "funnet_paa": "https://www.rakkestad.kommune.no/kommunen-var/vei-vann-og-avlop/avlop",
+     "alternative_urler": [
+      "https://www.rakkestad.kommune.no/kommunen-var/vei-vann-og-avlop/avlop"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2005-09-29-1334",
+     "hjemmel_i_biblioteket": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "7976c04e64f6",
+     "kommune": "Sauda",
+     "kommunenummer": "1135",
+     "tittel": "Lokal forskrift om vedtekter for SFO i Sauda kommune",
+     "kildetype": "forskrift",
+     "dato": "2025-02-19",
+     "kilde_url": "https://www.sauda.kommune.no/tjenester/oppvekst/grunnskule-og-sfo/sfo/vedtekter-for-sfo-i-sauda-kommune/",
+     "funnet_paa": "https://www.sauda.kommune.no/tjenester/oppvekst/grunnskule-og-sfo/sfo/vedtekter-for-sfo-i-sauda-kommune/",
+     "alternative_urler": [
+      "https://www.sauda.kommune.no/tjenester/oppvekst/grunnskule-og-sfo/sfo/vedtekter-for-sfo-i-sauda-kommune/",
+      "https://www.sauda.kommune.no/tjenester/oppvekst/grunnskule-og-sfo/sfo/vedtekter-for-sfo-i-sauda-kommune/",
+      "https://www.sauda.kommune.no/tjenester/oppvekst/grunnskule-og-sfo/sfo/vedtekter-for-sfo-i-sauda-kommune/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2025-02-19-276",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-sfo",
+       "tittel": "Skolefritidsordning (SFO)",
+       "formal": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 4-5 sjette ledd",
+       "lokal_pris_hjemmel": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)"
+      }
+     ]
+    },
+    {
+     "id": "64d238e2f8a4",
+     "kommune": "Elverum",
+     "kommunenummer": "3420",
+     "tittel": "Forskrift om vann- og avløpsgebyr i Elverum finner du på lovdata.no",
+     "kildetype": "forskrift",
+     "dato": "2023-10-04",
+     "kilde_url": "https://www.elverum.kommune.no/vare-tjenester/avfall-veg-vann-og-avlop/vann-og-avlop/forskrift-reglement-og-va-norm/",
+     "funnet_paa": "https://www.elverum.kommune.no/vare-tjenester/avfall-veg-vann-og-avlop/vann-og-avlop/forskrift-reglement-og-va-norm/",
+     "alternative_urler": [
+      "https://www.elverum.kommune.no/vare-tjenester/avfall-veg-vann-og-avlop/vann-og-avlop/forskrift-reglement-og-va-norm/",
+      "https://www.elverum.kommune.no/vare-tjenester/avfall-veg-vann-og-avlop/vann-og-avlop/forskrift-reglement-og-va-norm/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2023-10-04-1638",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "91f2f66a98d9",
+     "kommune": "Larvik",
+     "kommunenummer": "3909",
+     "tittel": "Forskrift om tømming av slam fra mindre avløpsanlegg, Larvik kommune, Vestfold og Telemark",
+     "kildetype": "forskrift",
+     "dato": "2021-05-12",
+     "kilde_url": "https://www.larvik.kommune.no/vann-vei-og-renovasjon/avloep/private-avloepsanlegg/",
+     "funnet_paa": "https://www.larvik.kommune.no/vann-vei-og-renovasjon/avloep/private-avloepsanlegg/",
+     "alternative_urler": [
+      "https://www.larvik.kommune.no/vann-vei-og-renovasjon/avloep/private-avloepsanlegg/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2021-05-12-2139",
+     "hjemmel_i_biblioteket": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "avl-slam",
+       "tittel": "Tømming av slamavskillere (slamtømming)",
+       "formal": "Sikre jevnlig tømming av private avløpsanlegg.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "79b6e16c93b6",
+     "kommune": "Rakkestad",
+     "kommunenummer": "3120",
+     "tittel": "Forskrift for vann-og avløpsgebyr Rakkestad kommune - Lovdata",
+     "kildetype": "forskrift",
+     "dato": "2010-12-16",
+     "kilde_url": "https://www.rakkestad.kommune.no/nyhetsarkiv/nyheter-forside/2026-12-14-vannmaleravlesning-2026",
+     "funnet_paa": "https://www.rakkestad.kommune.no/nyhetsarkiv/nyheter-forside/2026-12-14-vannmaleravlesning-2026",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2010-12-16-1868",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "e1b50aa97626",
+     "kommune": "Gulen",
+     "kommunenummer": "4635",
+     "tittel": "Forskrift for slamtømming, Gulen kommune",
+     "kildetype": "forskrift",
+     "dato": "2020-10-15",
+     "kilde_url": "https://www.gulen.kommune.no/artikkel/regelverk",
+     "funnet_paa": "https://www.gulen.kommune.no/artikkel/regelverk",
+     "alternative_urler": [
+      "https://www.gulen.kommune.no/artikkel/regelverk",
+      "https://www.gulen.kommune.no/artikkel/regelverk",
+      "https://www.gulen.kommune.no/artikkel/regelverk"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2020-10-15-2134",
+     "hjemmel_i_biblioteket": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "avl-slam",
+       "tittel": "Tømming av slamavskillere (slamtømming)",
+       "formal": "Sikre jevnlig tømming av private avløpsanlegg.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "572adfdf1a12",
+     "kommune": "Storfjord",
+     "kommunenummer": "5538",
+     "tittel": "Forskrift for renovasjon og slamtømming",
+     "kildetype": "forskrift",
+     "dato": "2013-06-19",
+     "kilde_url": "https://www.storfjord.kommune.no/tjenester/bolig-og-eiendom/renovasjon",
+     "funnet_paa": "https://www.storfjord.kommune.no/tjenester/bolig-og-eiendom/renovasjon",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2013-06-19-1113",
+     "hjemmel_i_biblioteket": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "avl-slam",
+       "tittel": "Tømming av slamavskillere (slamtømming)",
+       "formal": "Sikre jevnlig tømming av private avløpsanlegg.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "f38e5e03a0a7",
+     "kommune": "Fitjar",
+     "kommunenummer": "4615",
+     "tittel": "Forskrift om minsteareal for hjort i Fitjar kommune",
+     "kildetype": "forskrift",
+     "dato": "2009-05-22",
+     "kilde_url": "https://www.stord.kommune.no/om-kommunen/einingar---organisasjon/arealforvaltning",
+     "funnet_paa": "https://www.stord.kommune.no/om-kommunen/einingar---organisasjon/arealforvaltning",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2009-05-22-604",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "vilt-fellingstillatelse",
+       "tittel": "Fellingstillatelse for hjortevilt",
+       "formal": "Forvalte bestandene av elg, hjort og rådyr.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5, § 6 første ledd",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "71567149a0ce",
+     "kommune": "Nærøysund",
+     "kommunenummer": "5060",
+     "tittel": "Lenke til forskrift om permisjon fra grunnskolen",
+     "kildetype": "forskrift",
+     "dato": "2024-06-27",
+     "kilde_url": "https://www.naroysund.kommune.no/tjenester/skole-og-barnehage/skole/regelverk/",
+     "funnet_paa": "https://www.naroysund.kommune.no/tjenester/skole-og-barnehage/skole/regelverk/",
+     "alternative_urler": [
+      "https://www.naroysund.kommune.no/tjenester/skole-og-barnehage/skole/regelverk/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2024-06-27-1719",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-permisjon",
+       "tittel": "Permisjon fra opplæringen",
+       "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 2-2 fjerde ledd («Kommunen gir forskrift om permisjon»)",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "25acb332f3a0",
+     "kommune": "Rælingen",
+     "kommunenummer": "3224",
+     "tittel": "Forskrift om kommunal skolefritidsordning (SFO), Rælingen kommune, Akershus",
+     "kildetype": "forskrift",
+     "dato": "2023-12-13",
+     "kilde_url": "https://www.ralingen.kommune.no/artikkel/hoering-endringer-i-forskrift-om-skolefritidsordning-sfo-2026",
+     "funnet_paa": "https://www.ralingen.kommune.no/artikkel/hoering-endringer-i-forskrift-om-skolefritidsordning-sfo-2026",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2023-12-13-2055",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-sfo",
+       "tittel": "Skolefritidsordning (SFO)",
+       "formal": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 4-5 sjette ledd",
+       "lokal_pris_hjemmel": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)"
+      }
+     ]
+    },
+    {
+     "id": "6f26a9e4a10a",
+     "kommune": "Hemsedal",
+     "kommunenummer": "3326",
+     "tittel": "Forskrift om avfallsbehandling",
+     "kildetype": "forskrift",
+     "dato": "2017-05-04",
+     "kilde_url": "https://hemsedal.kommune.no/meny/teknisk-etat/renovasjon/renovasjon",
+     "funnet_paa": "https://hemsedal.kommune.no/meny/teknisk-etat/renovasjon/renovasjon",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2017-05-04-2490",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "renovasjon",
+       "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+       "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "5a64312ebb7c",
+     "kommune": "Trondheim",
+     "kommunenummer": "5001",
+     "tittel": "Forskrift for vann og avløpsgebyr, Trondheim",
+     "kildetype": "forskrift",
+     "dato": "2020-10-29",
+     "kilde_url": "https://www.trondheim.kommune.no/tema/veg-vann-og-avlop/vann-og-avlop/priserogvannmaler/vannmaler/",
+     "funnet_paa": "https://www.trondheim.kommune.no/tema/veg-vann-og-avlop/vann-og-avlop/priserogvannmaler/vannmaler/",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2020-10-29-2413",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "eb279eb9e6de",
+     "kommune": "Eidsvoll",
+     "kommunenummer": "3240",
+     "tittel": "Forskrift om vann- og avløpsgebyrer",
+     "kildetype": "forskrift",
+     "dato": "2023-03-07",
+     "kilde_url": "https://www.eidsvoll.kommune.no/tjenester/okonomi-skatt-og-avgifter/priser-og-eiendomsgebyrer/",
+     "funnet_paa": "https://www.eidsvoll.kommune.no/tjenester/okonomi-skatt-og-avgifter/priser-og-eiendomsgebyrer/",
+     "alternative_urler": [
+      "https://www.eidsvoll.kommune.no/tjenester/okonomi-skatt-og-avgifter/priser-og-eiendomsgebyrer/",
+      "https://www.eidsvoll.kommune.no/tjenester/okonomi-skatt-og-avgifter/priser-og-eiendomsgebyrer/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2023-03-07-486",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "d11844f20247",
+     "kommune": "Orkland",
+     "kommunenummer": "5059",
+     "tittel": "Forskrift om gebyrer etter plan- og bygningsloven, eierseksjoneringsloven og matrikkellova",
+     "kildetype": "forskrift",
+     "dato": "2023-11-28",
+     "kilde_url": "https://www.orkland.kommune.no/artikler/2024/q1/2024-01-16-betalingsregulativ-plan--og-byggesaker",
+     "funnet_paa": "https://www.orkland.kommune.no/artikler/2024/q1/2024-01-16-betalingsregulativ-plan--og-byggesaker",
+     "alternative_urler": [
+      "https://www.orkland.kommune.no/artikler/2024/q1/2024-01-16-betalingsregulativ-plan--og-byggesaker",
+      "https://www.orkland.kommune.no/artikler/2024/q1/2024-01-16-betalingsregulativ-plan--og-byggesaker"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2023-11-28-2385",
+     "hjemmel_i_biblioteket": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "matr-deling",
+       "tittel": "Deling eller oppretting av grunneiendom",
+       "formal": "Opprette nye eiendommer.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+       "lokal_pris_hjemmel": "pbl § 33-1; matrikkellova § 32"
+      }
+     ]
+    },
+    {
+     "id": "903614c39db5",
+     "kommune": "Fredrikstad",
+     "kommunenummer": "3107",
+     "tittel": "Forskriften regulerer åpnings- og lukningstider for alle serverings- og skjenkesteder samt skjenketider for skjenkesteder.",
+     "kildetype": "forskrift",
+     "dato": "2016-10-20",
+     "kilde_url": "https://www.fredrikstad.kommune.no/tjenester/naering-servering-landbruk/alkohol-og-servering/regelverk-og-planer/",
+     "funnet_paa": "https://www.fredrikstad.kommune.no/tjenester/naering-servering-landbruk/alkohol-og-servering/regelverk-og-planer/",
+     "alternative_urler": [
+      "https://www.fredrikstad.kommune.no/tjenester/naering-servering-landbruk/alkohol-og-servering/regelverk-og-planer/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2016-10-20-1921",
+     "hjemmel_i_biblioteket": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "alk-skjenk",
+       "tittel": "Skjenkebevilling (alminnelig)",
+       "formal": "Regulere skjenking av alkohol.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd (skjenketider, ofte i lokal forskrift)",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "b0fd2421389e",
+     "kommune": "Brønnøy",
+     "kommunenummer": "1813",
+     "tittel": "Forskrift om åpning av hjortejakt, Brønnøy kommune, Nordland",
+     "kildetype": "forskrift",
+     "dato": "2022-11-23",
+     "kilde_url": "https://www.somna.kommune.no/tjenester/landbruk-skogbruk-og-viltforvaltning/jakt-og-viltforvaltning/lokale-forskrifter-viltforvaltning-somna-bronnoy-og-vega/",
+     "funnet_paa": "https://www.somna.kommune.no/tjenester/landbruk-skogbruk-og-viltforvaltning/jakt-og-viltforvaltning/lokale-forskrifter-viltforvaltning-somna-bronnoy-og-vega/",
+     "alternative_urler": [
+      "https://www.somna.kommune.no/tjenester/landbruk-skogbruk-og-viltforvaltning/jakt-og-viltforvaltning/lokale-forskrifter-viltforvaltning-somna-bronnoy-og-vega/",
+      "https://www.somna.kommune.no/tjenester/landbruk-skogbruk-og-viltforvaltning/jakt-og-viltforvaltning/lokale-forskrifter-viltforvaltning-somna-bronnoy-og-vega/",
+      "https://www.somna.kommune.no/tjenester/landbruk-skogbruk-og-viltforvaltning/jakt-og-viltforvaltning/lokale-forskrifter-viltforvaltning-somna-bronnoy-og-vega/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2022-11-23-2588",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "vilt-fellingstillatelse",
+       "tittel": "Fellingstillatelse for hjortevilt",
+       "formal": "Forvalte bestandene av elg, hjort og rådyr.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5, § 6 første ledd",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "64d4d1d21680",
+     "kommune": "Eidsvoll",
+     "kommunenummer": "3240",
+     "tittel": "Forskrift om feie- og tilsynsgebyrer",
+     "kildetype": "forskrift",
+     "dato": "2024-09-17",
+     "kilde_url": "https://www.eidsvoll.kommune.no/tjenester/veg-vann-avlop-og-avfall/feiertjenesten/",
+     "funnet_paa": "https://www.eidsvoll.kommune.no/tjenester/veg-vann-avlop-og-avfall/feiertjenesten/",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2024-09-17-2294",
+     "hjemmel_i_biblioteket": "brann- og eksplosjonsvernloven § 28 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "brann-feiing",
+       "tittel": "Feiing og tilsyn med fyringsanlegg",
+       "formal": "Forebygge brann i fyringsanlegg.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": null,
+       "lokal_pris_hjemmel": "brann- og eksplosjonsvernloven § 28 andre ledd"
+      }
+     ]
+    },
+    {
+     "id": "efa845a9fa02",
+     "kommune": "Flå",
+     "kommunenummer": "3320",
+     "tittel": "Forskriften finnes på lovdata: https://lovdata.no/dokument/LF/forskrift/2026-06-18-1280?q=elg%20fl%C3%A5",
+     "kildetype": "forskrift",
+     "dato": "2026-06-18",
+     "kilde_url": "https://flaa.kommune.no/aktuelt/ny-forskrift-om-adgang-til-jakt-etter-elg-hjort-og-radyr-samt-fastsetting-av-minsteareal-og-fellingsavgifter-for-hjortevilt",
+     "funnet_paa": "https://flaa.kommune.no/aktuelt/ny-forskrift-om-adgang-til-jakt-etter-elg-hjort-og-radyr-samt-fastsetting-av-minsteareal-og-fellingsavgifter-for-hjortevilt",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2026-06-18-1280",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "vilt-fellingstillatelse",
+       "tittel": "Fellingstillatelse for hjortevilt",
+       "formal": "Forvalte bestandene av elg, hjort og rådyr.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5, § 6 første ledd",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "e7a1517dc79a",
+     "kommune": "Ringerike",
+     "kommunenummer": "3305",
+     "tittel": "Ordensregler for grunnskolen",
+     "kildetype": "forskrift",
+     "dato": "2024-06-20",
+     "kilde_url": "https://www.ringerike.kommune.no/innhold/skole/felles-for-skolene/planer-rutiner-og-vedtekter/ordensregler/",
+     "funnet_paa": "https://www.ringerike.kommune.no/innhold/skole/felles-for-skolene/planer-rutiner-og-vedtekter/ordensregler/",
+     "alternative_urler": [
+      "https://www.ringerike.kommune.no/innhold/skole/felles-for-skolene/planer-rutiner-og-vedtekter/ordensregler/",
+      "https://www.ringerike.kommune.no/innhold/skole/felles-for-skolene/planer-rutiner-og-vedtekter/ordensregler/",
+      "https://www.ringerike.kommune.no/innhold/skole/felles-for-skolene/planer-rutiner-og-vedtekter/ordensregler/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2024-06-20-1341",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-bortvising",
+       "tittel": "Bortvising fra undervisningen",
+       "formal": "Gi skolen et virkemiddel ved alvorlige brudd på skolereglene, innenfor rammene i forskriften om skolereglar.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 10-7 første og andre ledd, § 13-1 første ledd",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "aeea0950beb4",
+     "kommune": "Frogn",
+     "kommunenummer": "3214",
+     "tittel": "Forskrift for vann- og avløpsgebyrer 18.12.2023",
+     "kildetype": "forskrift",
+     "dato": "2018-11-26",
+     "kilde_url": "https://www.frogn.kommune.no/artikkel/Forskrift-for-vann--og-avloepsgebyrer",
+     "funnet_paa": "https://www.frogn.kommune.no/artikkel/Forskrift-for-vann--og-avloepsgebyrer",
+     "alternative_urler": [
+      "https://www.frogn.kommune.no/artikkel/Forskrift-for-vann--og-avloepsgebyrer",
+      "https://www.frogn.kommune.no/artikkel/Forskrift-for-vann--og-avloepsgebyrer",
+      "https://www.frogn.kommune.no/artikkel/Forskrift-for-vann--og-avloepsgebyrer"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2018-11-26-2021",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "48c6b7f3cae4",
+     "kommune": "Nes",
+     "kommunenummer": "3228",
+     "tittel": "Forskrift for SFO",
+     "kildetype": "forskrift",
+     "dato": "2025-12-16",
+     "kilde_url": "https://www.nes.kommune.no/tjenester/skole-og-oppvekst/sfo/",
+     "funnet_paa": "https://www.nes.kommune.no/tjenester/skole-og-oppvekst/sfo/",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2025-12-16-2669",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-sfo",
+       "tittel": "Skolefritidsordning (SFO)",
+       "formal": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 4-5 sjette ledd",
+       "lokal_pris_hjemmel": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)"
+      }
+     ]
+    },
+    {
+     "id": "ab57f68c26e7",
+     "kommune": "Orkland",
+     "kommunenummer": "5059",
+     "tittel": "Forskrift om vann- og avløpsgebyr",
+     "kildetype": "forskrift",
+     "dato": "2025-11-18",
+     "kilde_url": "https://www.orkland.kommune.no/tjenester/okonomi-priser-og-skatt/lokale-forskrifter",
+     "funnet_paa": "https://www.orkland.kommune.no/tjenester/okonomi-priser-og-skatt/lokale-forskrifter",
+     "alternative_urler": [
+      "https://www.orkland.kommune.no/tjenester/okonomi-priser-og-skatt/lokale-forskrifter"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2025-11-18-2393",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "91f1c981df27",
+     "kommune": "Porsanger",
+     "kommunenummer": "5622",
+     "tittel": "Forskrift om nedgravde oljetanker, Porsanger kommune",
+     "kildetype": "forskrift",
+     "dato": "2018-10-18",
+     "kilde_url": "https://www.porsanger.kommune.no/tjenester/naering-landbruk-og-naturforvaltning/oljetanker",
+     "funnet_paa": "https://www.porsanger.kommune.no/tjenester/naering-landbruk-og-naturforvaltning/oljetanker",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2018-10-18-2328",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "oljetank",
+       "tittel": "Nedgravde oljetanker: registrering og sanering",
+       "formal": "Hindre forurensning fra gamle oljetanker.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 4 første ledd bokstav a, § 7",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "4b49da751d25",
+     "kommune": "Hábmer",
+     "kommunenummer": "1875",
+     "tittel": "Forskrift om unntak fra tidsfrister i saker som krever oppmålingsforretning, Hamarøy kommune, Nordland - Lovdata",
+     "kildetype": "forskrift",
+     "dato": "2009-12-10",
+     "kilde_url": "https://www.hamaroy.kommune.no/tjenester/byggesak-plan-kart-og-eiendom/oppmaling-og-deling",
+     "funnet_paa": "https://www.hamaroy.kommune.no/tjenester/byggesak-plan-kart-og-eiendom/oppmaling-og-deling",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2009-12-10-1614",
+     "hjemmel_i_biblioteket": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "pbl-ulovlighet",
+       "tittel": "Oppfølging av ulovlige byggetiltak",
+       "formal": "Sikre at ulovlige forhold rettes.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "pbl § 33-1",
+       "lokal_pris_hjemmel": "pbl § 33-1"
+      }
+     ]
+    },
+    {
+     "id": "41164eed30ed",
+     "kommune": "Sarpsborg",
+     "kommunenummer": "3105",
+     "tittel": "Forskrift om utslipp av sanitært avløpsvann fra bolighus, hytter og lignende, Sarpsborg kommune, Østfold.",
+     "kildetype": "forskrift",
+     "dato": "2008-09-18",
+     "kilde_url": "https://www.sarpsborg.com/byggesak-og-teknisk/vann-og-avlop/avlop/",
+     "funnet_paa": "https://www.sarpsborg.com/byggesak-og-teknisk/vann-og-avlop/avlop/",
+     "alternative_urler": [
+      "https://www.sarpsborg.com/byggesak-og-teknisk/vann-og-avlop/avlop/",
+      "https://www.sarpsborg.com/byggesak-og-teknisk/vann-og-avlop/avlop/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2008-09-18-1085",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "avl-utslipp",
+       "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+       "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav c",
+       "lokal_pris_hjemmel": "forskrift om kommunens myndighet etter forurensningsloven § 6"
+      }
+     ]
+    },
+    {
+     "id": "815e76c4fbc9",
+     "kommune": "Gran",
+     "kommunenummer": "3446",
+     "tittel": "Lokal forskrift 2024-12-19-3564 (lenketekst mangler)",
+     "kildetype": "forskrift",
+     "dato": "2024-12-19",
+     "kilde_url": "https://www.gran.kommune.no/tjenester/skole-og-sfo/sfo/forskrift-om-den-kommunale-skolefritidsordningen",
+     "funnet_paa": "https://www.gran.kommune.no/tjenester/skole-og-sfo/sfo/forskrift-om-den-kommunale-skolefritidsordningen",
+     "alternative_urler": [
+      "https://www.gran.kommune.no/tjenester/skole-og-sfo/sfo/forskrift-om-den-kommunale-skolefritidsordningen",
+      "https://www.gran.kommune.no/tjenester/skole-og-sfo/sfo/forskrift-om-den-kommunale-skolefritidsordningen"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2024-12-19-3564",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-sfo",
+       "tittel": "Skolefritidsordning (SFO)",
+       "formal": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 4-5 sjette ledd",
+       "lokal_pris_hjemmel": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)"
+      }
+     ]
+    },
+    {
+     "id": "17fd36c2553f",
+     "kommune": "Hitra",
+     "kommunenummer": "5056",
+     "tittel": "Forskrift om vann- og avløpsgebyr, Hitra kommune",
+     "kildetype": "forskrift",
+     "dato": "2017-10-05",
+     "kilde_url": "https://www.hitra.kommune.no/var/vann-og-avlopsgebyr/",
+     "funnet_paa": "https://www.hitra.kommune.no/var/vann-og-avlopsgebyr/",
+     "alternative_urler": [
+      "https://www.hitra.kommune.no/var/vann-og-avlopsgebyr/",
+      "https://www.hitra.kommune.no/var/vann-og-avlopsgebyr/",
+      "https://www.hitra.kommune.no/var/vann-og-avlopsgebyr/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2017-10-05-2515",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "d2fcff2ce8ae",
+     "kommune": "Marker",
+     "kommunenummer": "3122",
+     "tittel": "Forskrift om tvungen tømming av slam fra mindre avløpsanlegg, Marker kommune, Østfold - Lovdata",
+     "kildetype": "forskrift",
+     "dato": "2026-06-16",
+     "kilde_url": "https://www.marker.kommune.no/tjenester/vann-avlop-og-renovasjon/vann-og-avlop/kommunale-eiendomsgebyrer",
+     "funnet_paa": "https://www.marker.kommune.no/tjenester/vann-avlop-og-renovasjon/vann-og-avlop/kommunale-eiendomsgebyrer",
+     "alternative_urler": [
+      "https://www.marker.kommune.no/tjenester/vann-avlop-og-renovasjon/vann-og-avlop/kommunale-eiendomsgebyrer",
+      "https://www.marker.kommune.no/tjenester/vann-avlop-og-renovasjon/vann-og-avlop/kommunale-eiendomsgebyrer",
+      "https://www.marker.kommune.no/tjenester/vann-avlop-og-renovasjon/vann-og-avlop/kommunale-eiendomsgebyrer",
+      "https://www.marker.kommune.no/tjenester/vann-avlop-og-renovasjon/vann-og-avlop/kommunale-eiendomsgebyrer"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2026-06-16-1333",
+     "hjemmel_i_biblioteket": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "avl-slam",
+       "tittel": "Tømming av slamavskillere (slamtømming)",
+       "formal": "Sikre jevnlig tømming av private avløpsanlegg.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "e503d5a8f72f",
+     "kommune": "Vinje",
+     "kommunenummer": "4036",
+     "tittel": "Lenke til lovdata - forskrift om vass- og avlaupsgebyr",
+     "kildetype": "forskrift",
+     "dato": "2012-12-13",
+     "kilde_url": "https://www.vinje.kommune.no/tenester/renovasjon-vatn-avlop-veg-brann-og-feiing/vatn-og-avlop",
+     "funnet_paa": "https://www.vinje.kommune.no/tenester/renovasjon-vatn-avlop-veg-brann-og-feiing/vatn-og-avlop",
+     "alternative_urler": [
+      "https://www.vinje.kommune.no/tenester/renovasjon-vatn-avlop-veg-brann-og-feiing/vatn-og-avlop",
+      "https://www.vinje.kommune.no/tenester/renovasjon-vatn-avlop-veg-brann-og-feiing/vatn-og-avlop"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2012-12-13-1310",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "5d071c839ae1",
+     "kommune": "Andøy",
+     "kommunenummer": "1871",
+     "tittel": "Forskrift for skolefritidsordning",
+     "kildetype": "forskrift",
+     "dato": "2024-06-17",
+     "kilde_url": "https://www.andoy.kommune.no/tjenester/skole-og-barnehage/skole/forskrifter-og-reglementer-i-skole/",
+     "funnet_paa": "https://www.andoy.kommune.no/tjenester/skole-og-barnehage/skole/forskrifter-og-reglementer-i-skole/",
+     "alternative_urler": [
+      "https://www.andoy.kommune.no/tjenester/skole-og-barnehage/skole/forskrifter-og-reglementer-i-skole/",
+      "https://www.andoy.kommune.no/tjenester/skole-og-barnehage/skole/forskrifter-og-reglementer-i-skole/",
+      "https://www.andoy.kommune.no/tjenester/skole-og-barnehage/skole/forskrifter-og-reglementer-i-skole/",
+      "https://www.andoy.kommune.no/tjenester/skole-og-barnehage/skole/forskrifter-og-reglementer-i-skole/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2024-06-17-1076",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-sfo",
+       "tittel": "Skolefritidsordning (SFO)",
+       "formal": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 4-5 sjette ledd",
+       "lokal_pris_hjemmel": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)"
+      }
+     ]
+    },
+    {
+     "id": "3cb41e9a63f8",
+     "kommune": "Hitra",
+     "kommunenummer": "5056",
+     "tittel": "Avfallsforskrift for kommuner tilknyttet Remidt",
+     "kildetype": "forskrift",
+     "dato": "2008-12-11",
+     "kilde_url": "https://www.hitra.kommune.no/var/renovasjon-og-slam/",
+     "funnet_paa": "https://www.hitra.kommune.no/var/renovasjon-og-slam/",
+     "alternative_urler": [
+      "https://www.hitra.kommune.no/var/renovasjon-og-slam/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2008-12-11-1670",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "renovasjon",
+       "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+       "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+       "lokal_pris_hjemmel": "forurensningsloven § 34"
+      }
+     ]
+    },
+    {
+     "id": "be35772a02df",
+     "kommune": "Stad",
+     "kommunenummer": "4649",
+     "tittel": "Lokal forskrift sals- og skjenketider for alkoholhaldig drikk og om opningstider for serveringsstadar",
+     "kildetype": "forskrift",
+     "dato": "2024-09-12",
+     "kilde_url": "https://www.stad.kommune.no/tenester/naring-landbruk-og-skatt/naring/loyve-alkohol-servering-og-tobakk/regelverk-og-lover/",
+     "funnet_paa": "https://www.stad.kommune.no/tenester/naring-landbruk-og-skatt/naring/loyve-alkohol-servering-og-tobakk/regelverk-og-lover/",
+     "alternative_urler": [
+      "https://www.stad.kommune.no/tenester/naring-landbruk-og-skatt/naring/loyve-alkohol-servering-og-tobakk/regelverk-og-lover/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2024-09-12-2310",
+     "hjemmel_i_biblioteket": "alkoholloven § 3-7 / § 4-4 / serveringsloven § 15 [utledet, usikker]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "alk-salg",
+       "tittel": "Salgsbevilling for alkohol",
+       "formal": "Regulere salg av alkohol i butikk.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "alkoholloven § 3-7 andre ledd",
+       "lokal_pris_hjemmel": null
+      },
+      {
+       "master": "alk-skjenk",
+       "tittel": "Skjenkebevilling (alminnelig)",
+       "formal": "Regulere skjenking av alkohol.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd (skjenketider, ofte i lokal forskrift)",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "ad5263342f71",
+     "kommune": "Oslo",
+     "kommunenummer": "0301",
+     "tittel": "Forskrift om gebyr for tilsyn og feiing av fyringsanlegg i Oslo kommune",
+     "kildetype": "forskrift",
+     "dato": "2020-12-16",
+     "kilde_url": "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/ildsted-og-skorstein/gebyr-for-tilsyn-og-feiing/",
+     "funnet_paa": "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/ildsted-og-skorstein/gebyr-for-tilsyn-og-feiing/",
+     "alternative_urler": [
+      "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/ildsted-og-skorstein/gebyr-for-tilsyn-og-feiing/",
+      "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/ildsted-og-skorstein/gebyr-for-tilsyn-og-feiing/",
+      "https://www.oslo.kommune.no/brannvern-ildsted-og-feiing/ildsted-og-skorstein/gebyr-for-tilsyn-og-feiing/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LTII/forskrift/2020-12-16-3221",
+     "hjemmel_i_biblioteket": "brann- og eksplosjonsvernloven § 28 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "brann-feiing",
+       "tittel": "Feiing og tilsyn med fyringsanlegg",
+       "formal": "Forebygge brann i fyringsanlegg.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": null,
+       "lokal_pris_hjemmel": "brann- og eksplosjonsvernloven § 28 andre ledd"
+      }
+     ]
+    },
+    {
+     "id": "a6d81bd8ebaf",
+     "kommune": "Orkland",
+     "kommunenummer": "5059",
+     "tittel": "Forskrift etter konsesjonsloven § 7 om nedsatt konsesjonsgrense for Meldal kommune, Sør-Trøndelag",
+     "kildetype": "forskrift",
+     "dato": "2006-02-01",
+     "kilde_url": "https://www.orkland.kommune.no/artikler/2020/q4/2020-12-17-kunngjoring-oppheving-av-forskrift-om-nedsatt-konsesjonsgrense-for-boligeiendommer-i-meldal",
+     "funnet_paa": "https://www.orkland.kommune.no/artikler/2020/q4/2020-12-17-kunngjoring-oppheving-av-forskrift-om-nedsatt-konsesjonsgrense-for-boligeiendommer-i-meldal",
+     "alternative_urler": [
+      "https://www.orkland.kommune.no/artikler/2020/q4/2020-12-17-kunngjoring-oppheving-av-forskrift-om-nedsatt-konsesjonsgrense-for-boligeiendommer-i-meldal"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2006-02-01-92",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "lb-konsesjon",
+       "tittel": "Konsesjon og boplikt",
+       "formal": "Verne landbrukets produksjonsarealer og sikre eier- og bruksforhold som er mest gagnlige for samfunnet (konsesjonsloven § 1).",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": null,
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "ccdd0cd3fee9",
+     "kommune": "Gjerdrum",
+     "kommunenummer": "3230",
+     "tittel": "Forskrift for skolefritidsordningen i Gjerdrum (ekstern side)",
+     "kildetype": "forskrift",
+     "dato": "2024-06-12",
+     "kilde_url": "https://www.gjerdrum.kommune.no/tjenester/skole-og-oppvekst/sfo-i-gjerdrum/",
+     "funnet_paa": "https://www.gjerdrum.kommune.no/tjenester/skole-og-oppvekst/sfo-i-gjerdrum/",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2024-06-12-1018",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-sfo",
+       "tittel": "Skolefritidsordning (SFO)",
+       "formal": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 4-5 sjette ledd",
+       "lokal_pris_hjemmel": "opplæringslova § 4-5 første ledd, § 4-5 sjette ledd (nr. 5 foreldrebetaling)"
+      }
+     ]
+    },
+    {
+     "id": "b64449ccfb71",
+     "kommune": "Sunnfjord",
+     "kommunenummer": "4647",
+     "tittel": "Forskrift om permisjon frå grunnskuleopplæring",
+     "kildetype": "forskrift",
+     "dato": "2025-06-19",
+     "kilde_url": "https://www.sunnfjord.kommune.no/tenester/barnehage-og-skule/skule/reglement-planar-og-styringsdokument/",
+     "funnet_paa": "https://www.sunnfjord.kommune.no/tenester/barnehage-og-skule/skule/reglement-planar-og-styringsdokument/",
+     "alternative_urler": [
+      "https://www.sunnfjord.kommune.no/tenester/barnehage-og-skule/skule/reglement-planar-og-styringsdokument/",
+      "https://www.sunnfjord.kommune.no/tenester/barnehage-og-skule/skule/reglement-planar-og-styringsdokument/",
+      "https://www.sunnfjord.kommune.no/tenester/barnehage-og-skule/skule/reglement-planar-og-styringsdokument/",
+      "https://www.sunnfjord.kommune.no/tenester/barnehage-og-skule/skule/reglement-planar-og-styringsdokument/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2025-06-19-1609",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-permisjon",
+       "tittel": "Permisjon fra opplæringen",
+       "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 2-2 fjerde ledd («Kommunen gir forskrift om permisjon»)",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "b75b8f248a39",
+     "kommune": "Hemsedal",
+     "kommunenummer": "3326",
+     "tittel": "F o rskrift om gebyr for saksbehandling og kontroll med avløpsanlegg i Hemsedal kommune",
+     "kildetype": "forskrift",
+     "dato": "2021-06-17",
+     "kilde_url": "https://hemsedal.kommune.no/meny/teknisk-etat/vei-vann-og-avlop/privat-vatn-og-avlop",
+     "funnet_paa": "https://hemsedal.kommune.no/meny/teknisk-etat/vei-vann-og-avlop/privat-vatn-og-avlop",
+     "alternative_urler": [
+      "https://hemsedal.kommune.no/meny/teknisk-etat/vei-vann-og-avlop/privat-vatn-og-avlop"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2021-06-17-2038",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "avl-utslipp",
+       "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+       "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav c",
+       "lokal_pris_hjemmel": "forskrift om kommunens myndighet etter forurensningsloven § 6"
+      }
+     ]
+    },
+    {
+     "id": "afc671b1d92e",
+     "kommune": "Vestvågøy",
+     "kommunenummer": "1860",
+     "tittel": "Forskrift for eiendomsskattetakst i Vestvågøy kommune",
+     "kildetype": "forskrift",
+     "dato": "2021-02-16",
+     "kilde_url": "https://www.vestvagoy.kommune.no/administrasjon/gebyrer-og-faktura/faktura-for-eiendom/",
+     "funnet_paa": "https://www.vestvagoy.kommune.no/administrasjon/gebyrer-og-faktura/faktura-for-eiendom/",
+     "alternative_urler": [
+      "https://www.vestvagoy.kommune.no/administrasjon/gebyrer-og-faktura/faktura-for-eiendom/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2021-02-16-2878",
+     "hjemmel_i_biblioteket": "eigedomsskattelova § 10 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "eskatt-klage",
+       "tittel": "Klage på eiendomsskatt og omtaksering",
+       "formal": "Sikre riktig takst og utskriving.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "eigedomsskattelova § 10",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "dbf5b4075510",
+     "kommune": "Meråker",
+     "kommunenummer": "5034",
+     "tittel": "Forskrift om gebyrer etter plan- og bygningsloven, eierseksjonsloven og matrikkellova",
+     "kildetype": "forskrift",
+     "dato": "2025-11-24",
+     "kilde_url": "https://www.meraker.kommune.no/tjenester/plan-bygg-og-eiendom/bygge-rive-eller-endre/priser-og-gebyrer/",
+     "funnet_paa": "https://www.meraker.kommune.no/tjenester/plan-bygg-og-eiendom/bygge-rive-eller-endre/priser-og-gebyrer/",
+     "alternative_urler": [
+      "https://www.meraker.kommune.no/tjenester/plan-bygg-og-eiendom/bygge-rive-eller-endre/priser-og-gebyrer/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2025-11-24-2421",
+     "hjemmel_i_biblioteket": "plan- og bygningsloven § 33-1 og matrikkellova § 32 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "matr-deling",
+       "tittel": "Deling eller oppretting av grunneiendom",
+       "formal": "Opprette nye eiendommer.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+       "lokal_pris_hjemmel": "pbl § 33-1; matrikkellova § 32"
+      }
+     ]
+    },
+    {
+     "id": "b66e0617f7c1",
+     "kommune": "Sørfold",
+     "kommunenummer": "1845",
+     "tittel": "Forskrift om tildeling for langtidsplass i sykehjem, Sørfold",
+     "kildetype": "forskrift",
+     "dato": "2017-06-15",
+     "kilde_url": "https://www.sorfold.kommune.no/tjenester/helse-omsorg-og-velferd/sorfold-sykehjem",
+     "funnet_paa": "https://www.sorfold.kommune.no/tjenester/helse-omsorg-og-velferd/sorfold-sykehjem",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2017-06-15-1735",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "ho-langtid",
+       "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+       "formal": "Gi plass når dette er det eneste forsvarlige tilbudet.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "hol § 3-2a andre ledd («Kommunen skal gi forskrift med kriterier»)",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "97d195c35f8d",
+     "kommune": "Skien",
+     "kommunenummer": "4003",
+     "tittel": "Forskrift vann- og avløpsgebyr i Skien kommune.",
+     "kildetype": "forskrift",
+     "dato": "2020-05-07",
+     "kilde_url": "https://www.skien.kommune.no/vei-vann-avloep-og-renovasjon/vann-og-avloepsgebyrer/",
+     "funnet_paa": "https://www.skien.kommune.no/vei-vann-avloep-og-renovasjon/vann-og-avloepsgebyrer/",
+     "alternative_urler": [
+      "https://www.skien.kommune.no/vei-vann-avloep-og-renovasjon/vann-og-avloepsgebyrer/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2020-05-07-3397",
+     "hjemmel_i_biblioteket": "vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "7655472c0158",
+     "kommune": "Porsanger",
+     "kommunenummer": "5622",
+     "tittel": "forskrift om permisjonsregler for elever i grunnskolen i Porsanger",
+     "kildetype": "forskrift",
+     "dato": "2025-04-24",
+     "kilde_url": "https://www.porsanger.kommune.no/tjenester/barn-unge-og-utdanning/skole-og-opplaering/retningslinjer",
+     "funnet_paa": "https://www.porsanger.kommune.no/tjenester/barn-unge-og-utdanning/skole-og-opplaering/retningslinjer",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2025-04-24-1049",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "skole-permisjon",
+       "tittel": "Permisjon fra opplæringen",
+       "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "opplæringslova § 2-2 fjerde ledd («Kommunen gir forskrift om permisjon»)",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "4ba8c9d08a11",
+     "kommune": "Gran",
+     "kommunenummer": "3446",
+     "tittel": "Lokal forskrift 2024-12-19-3535 (lenketekst mangler)",
+     "kildetype": "forskrift",
+     "dato": "2024-12-19",
+     "kilde_url": "https://www.gran.kommune.no/prisregulativ/plan-bygg-og-oppmaling/byggesoknader-som-krever-ansvarlig-soker",
+     "funnet_paa": "https://www.gran.kommune.no/prisregulativ/plan-bygg-og-oppmaling/byggesoknader-som-krever-ansvarlig-soker",
+     "alternative_urler": [
+      "https://www.gran.kommune.no/prisregulativ/plan-bygg-og-oppmaling/byggesoknader-som-krever-ansvarlig-soker",
+      "https://www.gran.kommune.no/nyheter/2026-01-12-dette-er-de-nye-prisene-og-gebyrene-i-gran-kommune"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2024-12-19-3535",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "matr-deling",
+       "tittel": "Deling eller oppretting av grunneiendom",
+       "formal": "Opprette nye eiendommer.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+       "lokal_pris_hjemmel": "pbl § 33-1; matrikkellova § 32"
+      }
+     ]
+    },
+    {
+     "id": "3a64138a2ba3",
+     "kommune": "Overhalla",
+     "kommunenummer": "5047",
+     "tittel": "Forskrift om tildeling av langtidsopphold i sykeheim eller tilsvarende bolig",
+     "kildetype": "forskrift",
+     "dato": "2017-10-24",
+     "kilde_url": "https://www.overhalla.kommune.no/politikk/reglementer",
+     "funnet_paa": "https://www.overhalla.kommune.no/politikk/reglementer",
+     "alternative_urler": [],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2017-10-24-1675",
+     "hjemmel_i_biblioteket": "helse- og omsorgstjenesteloven § 3-8 [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "ho-langtid",
+       "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+       "formal": "Gi plass når dette er det eneste forsvarlige tilbudet.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "hol § 3-2a andre ledd («Kommunen skal gi forskrift med kriterier»)",
+       "lokal_pris_hjemmel": null
+      }
+     ]
+    },
+    {
+     "id": "859d3833c9c2",
+     "kommune": "Voss",
+     "kommunenummer": "4621",
+     "tittel": "Forskrift om tømming av avløpsanlegg og betaling av gebyr",
+     "kildetype": "forskrift",
+     "dato": "2023-05-04",
+     "kilde_url": "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/",
+     "funnet_paa": "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/",
+     "alternative_urler": [
+      "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/",
+      "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/",
+      "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2023-05-04-1449",
+     "hjemmel_i_biblioteket": "forurensningsloven § 26 og § 34 (typisk; ev. også § 30) [utledet]",
+     "hjemmel_status": "utledet",
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "va-tilknytning",
+       "tittel": "Tilknytning til kommunalt vann og avløp",
+       "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+       "avvikstype": "egenbetaling",
+       "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+       "lokal_pris_hjemmel": "vass- og avløpsanleggslova § 4"
+      }
+     ]
+    },
+    {
+     "id": "95d9da066907",
+     "kommune": "Hamar",
+     "kommunenummer": "3403",
+     "tittel": "Forskrift om utslipp av sanitært avløpsvann fra mindre avløpsanlegg",
+     "kildetype": "forskrift",
+     "dato": "2025-04-02",
+     "kilde_url": "https://www.hamar.kommune.no/byggesak/lokale-forskrifter-og-retningslinjer-for-byggesaker/",
+     "funnet_paa": "https://www.hamar.kommune.no/byggesak/lokale-forskrifter-og-retningslinjer-for-byggesaker/",
+     "alternative_urler": [
+      "https://www.hamar.kommune.no/byggesak/lokale-forskrifter-og-retningslinjer-for-byggesaker/",
+      "https://www.hamar.kommune.no/byggesak/lokale-forskrifter-og-retningslinjer-for-byggesaker/",
+      "https://www.hamar.kommune.no/byggesak/lokale-forskrifter-og-retningslinjer-for-byggesaker/",
+      "https://www.hamar.kommune.no/byggesak/lokale-forskrifter-og-retningslinjer-for-byggesaker/"
+     ],
+     "lagret_tekst": null,
+     "lokal_id_fra_lenke": "LF/forskrift/2025-04-02-1421",
+     "hjemmel_i_biblioteket": null,
+     "hjemmel_status": null,
+     "iks": null,
+     "koblet_til": [
+      {
+       "master": "avl-utslipp",
+       "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+       "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+       "avvikstype": "lokal_forskrift",
+       "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav c",
+       "lokal_pris_hjemmel": "forskrift om kommunens myndighet etter forurensningsloven § 6"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
