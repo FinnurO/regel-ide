@@ -1,0 +1,970 @@
+{
+ "kriterium": "r3-sikre",
+ "jurist": "j1",
+ "deler": [
+  1,
+  2
+ ],
+ "vurderinger": [
+  {
+   "id": "f25a56c99c28",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Modalen kommune har en egen side om skulereglar for grunnskulen. Den lenker til LF/forskrift/2025-10-30-2154 og viser den som kommunens forskrift. Siden er verken en høring eller en nyhet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Etter opplæringslova § 10-7 skal kommunen gi forskrift om skoleregler, også om hvilke tiltak som kan brukes, blant dem bortvising. Det er en kommunal forskrift som regulerer rammene for selve tjenesten, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket. Siden oppgir heller ingen hjemmel."
+   },
+   "kilde_lest": "https://www.modalen.kommune.no/artikkel/forskrift-om-skulereglar-"
+  },
+  {
+   "id": "fa081ba7f05b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Tana kommunes side «Lover og forskrifter» (avløp) lister «Forskrift om vann- og avløpsgebyrer i Tana kommune» (LTII/forskrift/2025-06-12-1423) som den eneste lokale forskriften."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En gebyrforskrift for vann og avløp fastsetter gebyrene for tjenesten, også tilknytningsgebyret. Derfor passer egenbetaling på va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. Formelen «vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16» er vanlig, men for en forskrift fra 2025 kan paragrafhenvisningen ha endret seg. Jeg kan ikke bekrefte den uten forskriftsteksten."
+   },
+   "kilde_lest": "https://www.tana.kommune.no/tjenester/vann-avlop-og-renovasjon/avlop/lover-og-forskrifter"
+  },
+  {
+   "id": "af4b42004479",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Asker kommunes side om regelverk for salgs- og skjenkesteder har overskriften «Lokal forskrift om åpningstider» og lenker til LTII/forskrift/2020-09-08-1798. Forskriften gjelder åpningstider for serveringssteder og salgs- og skjenketider i Asker. Lenketeksten er bare «Forskrift», men innholdet går fram av teksten rundt."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En forskrift om salgs- og skjenketider (alkoholloven § 3-7 og § 4-4) regulerer både salgsbevilling, alminnelig skjenkebevilling og skjenking ved enkelt anledning, så alle tre masterne passer. Avvikstypen lokal_forskrift er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket."
+   },
+   "kilde_lest": "https://www.asker.kommune.no/naringsliv/serverings--salgs--og-skjenkebevillinger/regelverk-for-salgs--og-skjenkesteder/"
+  },
+  {
+   "id": "3c0d7eda0921",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Dønna kommunes side om vedtekter og forskrifter for barnehage og skole lister «Forskrift skolefritidsordningen» med lenke til LF/forskrift/2024-06-25-1426, sammen med kommunens andre skoleforskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Etter ny opplæringslov § 4-5 skal kommunen gi forskrift (vedtekter) for SFO. Det er en lokal forskrift om selve tjenesten, så lokal_forskrift på skole-sfo passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket."
+   },
+   "kilde_lest": "https://www.donna.kommune.no/tjenester/oppvekst-kultur-og-integrering/skoler-og-barnehager/vedtekter-og-forskrifter-barnehage-og-skole"
+  },
+  {
+   "id": "44b42df3cee9",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Dyrøy kommunes side «Priser og gebyrer» lister «Forskrift om feiing og tilsyn av fyringsanlegg» (LF/forskrift/2022-06-15-1124) under «Lover og forskrifter»."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Siden plasserer forskriften i en pris- og gebyrsammenheng. Etter 2016 er kommunens lokale forskriftskompetanse for feiing i praksis knyttet til gebyret (brann- og eksplosjonsvernloven § 28 andre ledd), så egenbetaling er sannsynligvis riktig. Svakhet: tittelen nevner ikke gebyr, og siden viser ikke innholdet."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. § 28 er den sannsynlige hjemmelen for et feiegebyr, men jeg har ikke sett hva dokumentet selv oppgir."
+   },
+   "kilde_lest": "https://www.dyroy.kommune.no/selvbetjening/priser-og-gebyrer"
+  },
+  {
+   "id": "ba92842943b5",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "kilde_url er en nyhetssak, men regelen kortet peker på (LF/forskrift/2024-10-08-2801, vedtatt i kommunestyret 08.10.2024, sak 66/2024) er en reell forskrift. Gol kommunes tjenesteside om kommunalt avløp (en av alternative_urler) lenker også til den som kommunens gebyrforskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Nyhetssaken sier at tilknytningsgebyret settes per bueining eller brukseining, og at midlertidige tilknytninger skal betale tilknytningsgebyr. Forskriften fastsetter altså gebyret for tilknytning, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Ingen av sidene oppgir hjemmel."
+   },
+   "kilde_lest": "https://gol.kommune.no/aktuelt/endringar-i-gebyr-for-vatn-og-avlop-pa-grunn-av-ny-forskrift/ ; https://gol.kommune.no/meny/vatn-veg-avlop-og-renovasjon/kommunalt-vatn-og-avlop/informasjon-om-kommunalt-vatn-og-avlop/kommunalt-avlop"
+  },
+  {
+   "id": "b0c596f8a014",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Færder kommunes forskriftsside lister «Forskrift om åpen brenning og brenning av avfall» (LF/forskrift/2018-06-20-1010) blant kommunens lokale forskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer åpen brenning, altså bålbrenning og brenning utendørs. lokal_forskrift på brann-bal passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Biblioteket oppgir «brann- og eksplosjonsvernloven / forurensningsloven (avhenger av forskriften)». Det er verken en bestemt lov eller en paragraf, men en usikker gjetning mellom to lover. Det oppfyller ikke kravet om riktig lov og paragraf. Siden viser ikke hjemmelen."
+   },
+   "kilde_lest": "https://faerder.kommune.no/tjenester/vann-avlop-renovasjon-natur-klima-og-forurensing/forskrifter/"
+  },
+  {
+   "id": "f00b95f0d0a2",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Alvdal kommunes side om lokale forskrifter om opplæring lister «Forskrift om skoleregler i grunnskolen» (LF/forskrift/2025-02-20-279)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften om skoleregler fastsetter rammene for tiltak, også bortvising, etter opplæringslova § 10-7. lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Biblioteket oppgir «opplæringslova (ordensreglement) [paragraf usikker]», uten paragraf. «Ordensreglement» er dessuten terminologien fra den gamle loven (§ 9A-10). En forskrift fra 2025 hjemles i opplæringslova (2023) § 10-7. Hjemmelen er ufullstendig."
+   },
+   "kilde_lest": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/skole/lokale-forskrifter-om-opplaring/"
+  },
+  {
+   "id": "ef54be44bee8",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Våler kommunes (Østfold) side om lover, forskrifter og retningslinjer lister «VANN- OG AVLØPSGEBYR» under lokale forskrifter, med lenke til LF/forskrift/2021-11-25-3367. Kortets tittel er en upresis lenketekst, men regelen er reell."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Det er gebyrforskriften for vann og avløp, som fastsetter gebyrene, også tilknytningsgebyret. egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. Biblioteksverdien er utledet."
+   },
+   "kilde_lest": "https://www.valer.kommune.no/min-eiendom-og-infrastruktur/vann-og-avlop/lover-forskrifter-og-retningslinjer"
+  },
+  {
+   "id": "31524a9a452b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Nordre Follo kommune omtaler forskriften om utslipp fra mindre avløpsanlegg (LF/forskrift/2021-09-29-2890) som sin egen lokale forskrift. Siden sier at den erstatter kravene i forurensningsforskriften § 12-13."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En lokal utslippsforskrift for mindre avløpsanlegg (forurensningsforskriften kap. 12) regulerer selve utslippstillatelsen. lokal_forskrift på avl-utslipp passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket."
+   },
+   "kilde_lest": "https://www.nordrefollo.kommune.no/tjenester/vann-og-avlop/private-avlopsanlegg/"
+  },
+  {
+   "id": "fc2f33ef2a85",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Drammen kommunes side «Lover og forskrifter» (vann og avløp) lister forskriften (LF/forskrift/2020-12-15-3056) under «Forskrifter og retningslinjer gjeldende fra 01.01.2021»."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En påslippsforskrift for olje-, fettholdig og industrielt avløpsvann regulerer akkurat det masteren avl-oljeholdig beskriver. lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket."
+   },
+   "kilde_lest": "https://www.drammen.kommune.no/tjenester/vann-avlop/lover-og-forskrifter/"
+  },
+  {
+   "id": "a3d523a7ab93",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vindafjord kommunes gebyrside lenker til «Forskrift om vass- og avlaupsgebyr» (LF/forskrift/2023-03-28-1366) og sier at den gjelder fra 01.01.2024 med arealbasert gebyrgrunnlag."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Det er gebyrforskriften for vann og avløp, som fastsetter gebyrgrunnlaget, også for tilknytning. egenbetaling passer (satsene står i gebyrlisten)."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket."
+   },
+   "kilde_lest": "https://www.vindafjord.kommune.no/plan-bygg-og-eigedom/vatn-og-avlop/gebyr-for-vatn-og-avlop/"
+  },
+  {
+   "id": "908579592329",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kinn kommunes side sier at kommunestyret vedtok forskriften 13.06.2024. Den gjelder fra 01.08.2024 for alle kommunale grunnskoler og ble sist endret 13.02.2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Siden sier at forskriften regulerer hvilke tiltak skolen kan bruke ved brudd på reglene. Det dekker bortvising. lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket. Kommunens side oppgir for øvrig opplæringslova § 10-7 som hjemmel."
+   },
+   "kilde_lest": "https://www.kinn.kommune.no/vare-tenester/oppvekst-og-utdanning/skule/skulemiljo/forskrift-om-skuledemokrati-og-skulereglar/"
+  },
+  {
+   "id": "c27682a87759",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stor-Elvdal kommunes side om regler og retningslinjer for skolen lister «Kommunal forskrift om skoleregler og skoledemokrati» (LF/forskrift/2024-06-19-1979)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften om skoleregler gir rammene for tiltak, også bortvising, etter opplæringslova § 10-7. lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Biblioteket oppgir bare «opplæringslova (ordensreglement) [paragraf usikker]», uten paragraf og med terminologien fra den gamle loven. En forskrift fra juni 2024 om skoleregler og skoledemokrati hjemles i opplæringslova (2023) § 10-7, ev. også kap. 11. Den oppgitte hjemmelen er ufullstendig."
+   },
+   "kilde_lest": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/skole/regler-og-retningslinjer/"
+  },
+  {
+   "id": "b239ba35f0db",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Bremanger kommunes side lister forskriften (LF/forskrift/2017-04-27-697) under «Regelverk». Det er kommunens egen forskrift om tømming, og gebyret administreres av Nordfjord Miljøverk IKS."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Masteren avl-slam stemmer, men ikke avvikstypen. Forskriften er først og fremst en tømmeforskrift som regulerer selve ordningen, med «vilkår om betaling av gebyr». Den fastsetter ikke prisen; satsene står i gebyrregulativet/hos IKS-et. Den burde vært typet lokal_forskrift, slik det tilsvarende Larvik-kortet er."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. Biblioteksverdien er selv forbeholden («typisk; ev. også § 30»)."
+   },
+   "kilde_lest": "https://www.bremanger.kommune.no/tenester/veg-vatn-avlaup-og-renovasjon/vatn/sokje-om-fritak-eller-reduksjon-av-vass-og-avlopsgebyr/"
+  },
+  {
+   "id": "d6b2bc264a2b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Fitjar kommunes side om feiing og tilsyn lenker til «Forskrift om gebyr for feiing og tilsyn med fyringsanlegg, Fitjar kommune, Vestland» (LF/forskrift/2024-05-02-744). Kontaktdelen nevner Stord kommune, men forskriften er Fitjars."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Det er en gebyrforskrift for feiing og tilsyn, så egenbetaling på brann-feiing passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. § 28 er sannsynlig, ev. sammen med brannforebyggingsforskriften § 17, men jeg har ikke sett det i dokumentet."
+   },
+   "kilde_lest": "https://www.fitjar.kommune.no/tenester/brann-og-redning---feiing/feiing-og-tilsyn"
+  },
+  {
+   "id": "64d32aabdc64",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Frogn kommunes side om gebyrsatser for vann og avløp lenker til forskriften (LF/forskrift/2018-11-26-2021) og viser tilknytningsgebyrene for 2024–2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrforskriften og satsene fastsetter tilknytningsgebyret, så egenbetaling på va-tilknytning passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel."
+   },
+   "kilde_lest": "https://www.frogn.kommune.no/artikkel/gebyrsatser-for-vann-og-avloep"
+  },
+  {
+   "id": "91f2f66a98d9",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Larvik kommunes side om private avløpsanlegg lenker til forskriften (LF/forskrift/2021-05-12-2139). Siden lister også en eldre slamforskrift fra 2018. Det er en mulig dublett eller en opphevet forskrift, men 2021-forskriften framstår som den gjeldende."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En forskrift om tømming av slam regulerer selve tømmeordningen, så lokal_forskrift på avl-slam passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. Biblioteksverdien er forbeholden («typisk; ev. også § 30»)."
+   },
+   "kilde_lest": "https://www.larvik.kommune.no/vann-vei-og-renovasjon/avloep/private-avloepsanlegg/"
+  },
+  {
+   "id": "206730d0d66f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Grimstad kommunes side om skjenkebevilling lenker til «Forskrift om åpningstider, salg og skjenking etter alkohol- og serveringsloven» (LF/forskrift/2016-06-20-882)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften fastsetter salgs- og skjenketider, som gjelder salgsbevilling, alminnelig skjenkebevilling og skjenking ved enkelt anledning. Alle tre koblingene og lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. Biblioteksverdien er markert som usikker, men kombinasjonen alkoholloven § 3-7 og § 4-4 og serveringsloven § 15 er plausibel ut fra tittelen."
+   },
+   "kilde_lest": "https://www.grimstad.kommune.no/tjenester/naring-bevilling-skatt-og-gebyrer/serverings-salgs-og-skjenkebevillinger/skjenkebevilling/"
+  },
+  {
+   "id": "5a729c8e4687",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Skiptvet kommunes side om vann og avløp (sist oppdatert 23.04.2025) viser til «Forskriften om vann- og avløpsgebyrer» med lenke til LTII/forskrift/2016-09-13-1081. Kortets tittel er en lenkesetning, men regelen er reell."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Det er gebyrforskriften for vann og avløp, så egenbetaling på va-tilknytning passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel."
+   },
+   "kilde_lest": "https://www.skiptvet.kommune.no/tjenester/plan-bygg-teknisk-og-landbruk/vann-og-avlop/vann-og-avlop-i-skiptvet"
+  },
+  {
+   "id": "a977a7059ee4",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Siden om abonnementsvilkår (sist endret 27.09.2021) lenker til renovasjonsforskriften LF/forskrift/2019-11-21-2247. Kommunens samleside «Lokale bestemmelser» viser i stedet «Renovasjonsforskrift for Lyngdal kommune» LF/forskrift/2025-06-19-3099 som den gjeldende. 2019-forskriften er dermed etter alt å dømme erstattet og ikke lenger gjeldende regel."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En renovasjonsforskrift regulerer innsamling av husholdningsavfall, så koblingen og lokal_forskrift passer i seg selv."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel."
+   },
+   "kilde_lest": "https://www.lyngdal.kommune.no/no/meny/vei-vann-avlop-og-renovasjon/abonnementsvilkar/ ; https://www.lyngdal.kommune.no/no/om-kommunen/lokale-bestemmelser/"
+  },
+  {
+   "id": "7e5b98db796f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lyngdal kommunes side «Lokale bestemmelser» lister «Renovasjonsforskrift for Lyngdal kommune» (LF/forskrift/2025-06-19-3099) blant kommunens gjeldende lokale bestemmelser."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En renovasjonsforskrift regulerer innsamling av husholdningsavfall, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel."
+   },
+   "kilde_lest": "https://www.lyngdal.kommune.no/no/om-kommunen/lokale-bestemmelser/"
+  },
+  {
+   "id": "3f3d637cfb1d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Drangedal kommunes side «Lover og forskrifter» (vann og avløp) lister «Forskrift om vann- og avløpsgebyr, Drangedal kommune» (LF/forskrift/2020-02-13-921) som lokal gebyrforskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Det er en gebyrforskrift, så egenbetaling på va-tilknytning passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel."
+   },
+   "kilde_lest": "https://www.drangedal.kommune.no/navigasjon/vei-vann-og-avlop/vann-og-avlop/lover-og-forskrifter/"
+  },
+  {
+   "id": "7b8c5f41802b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Ullensaker kommunes side om avløp fra nærings- og industrivirksomheter lenker til forskriften (LF/forskrift/2022-04-05-591). Siden sier at kommunens krav til påslipp står i den."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder olje- og fettholdig avløpsvann fra bensinstasjoner, vaskehaller og kantiner, som er det masteren avl-oljeholdig beskriver. lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket."
+   },
+   "kilde_lest": "https://www.ullensaker.kommune.no/virksomheter/vann-og-avlop/avlop-og-overvann2/avlop-fra-naring-og-industrivirksomheter/"
+  },
+  {
+   "id": "e8ad8228e304",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Luster kommunes side lister forskriften (LTII/forskrift/2026-03-19-2478) under «Lokale forskrifter for Luster kommune», ikke som høring eller utkast."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften fastsetter salgs- og skjenketider, som gjelder alle tre bevillingstypene. lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. Biblioteksverdien er markert som usikker."
+   },
+   "kilde_lest": "https://www.luster.kommune.no/tenester/naring-landbruk-og-natur/alkohol-og-servering/lover-og-forskrifter-for-sal-og-skjenking/"
+  },
+  {
+   "id": "285f88329ef4",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Fredrikstad kommunes side om gebyrer og vilkår lenker til «Gebyrforskrift vann og avløp, 2026» (LF/forskrift/2026-04-30-711). Den er ikke merket som forslag eller høring."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrforskriften fastsetter gebyrene. Siden viser tilknytningsgebyr per boenhet, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel. For en forskrift fra 2026 kan paragrafen i vass- og avløpsanleggslova være en annen enn § 3."
+   },
+   "kilde_lest": "https://www.fredrikstad.kommune.no/tjenester/vann-og-avloep/gebyrer-og-vilkaar/"
+  },
+  {
+   "id": "9278ee7f7353",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Levanger kommunes side om årsgebyr lenker to ganger til LF/forskrift/2007-12-12-1622, én gang med lenketeksten «Forskrift om vann- og avløpsgebyrer». Kommunen viser til den som gjeldende, blant annet for kravet om vannmåler."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Master va-tilknytning kan passe, men avvikstypen er feil. Forskriften er en gebyrforskrift (lenketeksten er «Forskrift om vann- og avløpsgebyrer»), og vannmålerkravet hører med til gebyrberegningen. Etter instruksen skulle den vært typet egenbetaling, ikke lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel_i_biblioteket."
+   },
+   "kilde_lest": "https://www.levanger.kommune.no/tjenester/parkering-veg-vann-avlop-og-avfall/vann-og-avlop/arsgebyr-faktura-og-betaling/"
+  },
+  {
+   "id": "00f2240bb875",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lørenskog kommunes side om renovasjonsgebyr lenker til «Renovasjonsforskriften» (LF/forskrift/2004-06-02-1915). Siden beskriver den kommunale renovasjonsordningen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En renovasjonsforskrift regulerer innsamling av husholdningsavfall, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel."
+   },
+   "kilde_lest": "https://www.lorenskog.kommune.no/tjenester/avfall-vei-vann-avlop-og-miljo/avfall-og-renovasjon/renovasjonsgebyr-og-priser/"
+  },
+  {
+   "id": "569306293509",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Haram kommunes side viser til § 19 i renovasjonsforskrifta (LTII/forskrift/2020-11-10-3225) som grunnlag for fritak, og sier at Attvin (tidligere ÅRIM) driver renovasjonen. Forbehold: forskriften er fra 2020, da Haram var en del av Ålesund. Den er derfor formelt sett Ålesunds/ÅRIM-kommunenes forskrift, som gjelder videre i Haram til en ny er fastsatt. Kommunen bruker den som gjeldende."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskriften regulerer innsamling av husholdningsavfall, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel."
+   },
+   "kilde_lest": "https://www.haram.kommune.no/skatt-gebyr-og-okonomi/okonomi/faktura-til-og-fra-kommunen/fakturering-av-kommunale-avgifter/"
+  },
+  {
+   "id": "77e8151ba858",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Moss kommunes side om regelverk lister «Forskrift husholdningsavfall» (LF/forskrift/2024-02-13-419), som gjelder kildesortering, oppbevaring, innsamling og transport av avfall fra alle husstander i Moss."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer innsamling av husholdningsavfall, så lokal_forskrift på renovasjon passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ikke hjemmel."
+   },
+   "kilde_lest": "https://www.moss.kommune.no/alle-tjenester/tekniske-tjenester/avfall-og-gjenvinning/for-innbyggere/regelverk-og-overordnede-planer/"
+  },
+  {
+   "id": "cea756a1a50d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Bømlos side sier at kommunestyret har vedteke forskrift om skulereglar, kunngjort i Lovtidend (LTII/2024-09-23-2286). Det er en vedtatt lokal forskrift for Bømlo."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En forskrift om skulereglar etter opplæringslova § 10-7 er rammen for bortvising (§ 13-1 krever hjemmel i skolereglane). Derfor passer koblingen til skole-bortvising som lokal_forskrift. Siden gjengir ikke selve bortvisingsreglene."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.bomlo.kommune.no/tenester/barnehage-og-skule/skule/forskrift-om-skulereglar/"
+  },
+  {
+   "id": "6bd39ce2e58d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vestre Totens side lister forskriften på Lovdata (LF/2025-01-30-135) og som kommunal PDF. PDF-en sier den er fastsatt av kommunestyret 30.01.2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften har egne regler om bortvisning (rektor fatter enkeltvedtak, grenser for 1.–7. og 8.–10. trinn, jf. opplæringsloven § 13-1). Det passer skole-bortvising som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens PDF av forskriften sier at den er fastsatt med hjemmel i lov av 9. juni 2023 nr. 30 (opplæringsloven) § 10-7. Det samsvarer med kortet."
+   },
+   "kilde_lest": "https://vestre-toten.kommune.no/barnehage-skole-og-ppt/skole-og-sfo/forskrifter-og-retningslinjer/ + kommunens PDF forskrift-om-skoleregler-og-skoledemokrati-i-grunnskolen-i-vestre-toten-kommune.pdf"
+  },
+  {
+   "id": "fb071c620d72",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Siden kortet peker til handler om skoleregler. Lenken «Plan, byggesak og oppmålingsgebyr» (LF/2023-10-24-1818, kapittel 4) står i Nome kommunes egen meny under «Skatt, gebyr og betaling». Kommunen viser den dermed som sin gjeldende gebyrforskrift. Kilden er svak: en menylenke på en side om et annet tema."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Ut fra lenketeksten fastsetter forskriften gebyr for byggesak (og plan og oppmåling). Det passer pbl-tillatelse med typen egenbetaling. Innholdet i kapittel 4 er ikke lest."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet, og kilden viser den ikke. Pbl § 33-1 og matrikkellova § 32 er de rettslig naturlige hjemlene for slike gebyr. Det kan likevel ikke bekreftes at dokumentet oppgir dem, særlig hvis forskriften har flere kapitler med andre gebyrer."
+   },
+   "kilde_lest": "https://www.nome.kommune.no/tjenester/barnehage-og-skole/skole/forskrift-til-ordensreglement/"
+  },
+  {
+   "id": "c726cc30a00c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stanges prisside for tømming av private avløpsanlegg lenker til forskrift om tvungen tømming av avløpsanlegg (LF/2012-03-07-290) som grunnlag for ordningen. Det er en vedtatt lokal forskrift for Stange."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En forskrift om tvungen tømming regulerer selve slamtømmingen. Det passer avl-slam som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet og vagt formulert («typisk; ev. også § 30»). Siden lenker til forurensningsloven §§ 26 og 34, men merker dem ikke som hjemmel for forskriften, og §26-lenken går faktisk til § 24a. Hjemmelen dokumentet selv oppgir, er ikke vist."
+   },
+   "kilde_lest": "https://www.stange.kommune.no/veg-vann-og-avlop/avlop/privat-avlop/for-bygningseier/tomming-av-private-avlopsanlegg/priser-tomming-av-private-avlopsanlegg-2026"
+  },
+  {
+   "id": "e935e8354d01",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Tysnes' side om forskrifter og reglement for skulen lister «Forskrift om skulereglar for skulane, Tysnes kommune» med Lovdata-lenke LF/2025-01-30-177. Det er en gjeldende lokal forskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skulereglar etter § 10-7 er rammen for bortvising etter § 13-1. Det passer skole-bortvising som lokal_forskrift. Siden gjengir ikke selve innholdet."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.tysnes.kommune.no/artikkel/forskrifter-og-reglement-for-skulen-"
+  },
+  {
+   "id": "682374ed06bf",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Ullensakers side om lover og regelverk for avløp lister «Forskrift om olje- og/eller fettholdig avløpsvann, Ullensaker kommune, Akershus» (LTII/2022-04-05-591) blant kommunens lokale forskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder olje- og fettholdig avløpsvann og påslipp. Det er nettopp temaet for masteren avl-oljeholdig (jf. forurensningsforskriften kap. 15/15A), og typen lokal_forskrift er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.ullensaker.kommune.no/virksomheter/vann-og-avlop/avlop-og-overvann2/lover-og-regelverk/"
+  },
+  {
+   "id": "ed0e5de0c9e7",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Randabergs side «Lover og forskrifter» lenker til «Renovasjonsforskrift for Randaberg kommune» (LF/2005-09-22-1206) som kommunens lokale forskrift. Status er ikke sagt uttrykkelig, men den vises som kommunens regel."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En renovasjonsforskrift regulerer innsamling av husholdningsavfall. Det passer renovasjon som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet, og siden oppgir ingen hjemmel. Forurensningsloven §§ 30 og 34 er den vanlige hjemmelen for renovasjonsforskrifter, men det kan ikke bekreftes at dokumentet selv oppgir akkurat dette."
+   },
+   "kilde_lest": "https://www.randaberg.kommune.no/artikkel/lover-og-forskrifter"
+  },
+  {
+   "id": "ccdd0cd3fee9",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Gjerdrums SFO-side lenker til «Forskrift for skolefritidsordningen i Gjerdrum» (LF/2024-06-12-1018) som kommunens forskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En SFO-forskrift (vedtekter etter opplæringslova § 4-5) regulerer skolefritidsordningen. Det passer skole-sfo som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.gjerdrum.kommune.no/tjenester/skole-og-oppvekst/sfo-i-gjerdrum/"
+  },
+  {
+   "id": "d49df929b047",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Askers side om kommunale gebyrer lenker to ganger til «Forskrift om gebyr for gjennomføring av feie- og tilsynstjenester, Asker kommune, Viken» (LF/2020-06-09-1215). Siden sier at gebyret fastsettes etter selvkost."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften fastsetter gebyr for feiing og tilsyn. Det passer brann-feiing som egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet, og siden nevner ingen hjemmel. Brann- og eksplosjonsvernloven § 28 er den eneste lovhjemmelen for feiegebyr og er derfor rimelig, men det dokumentet selv oppgir, er ikke vist."
+   },
+   "kilde_lest": "https://www.asker.kommune.no/om-asker-kommune/gebyrer-og-brukerbetalinger/ofte-stilte-sporsmal-om-kommunale-gebyrer/"
+  },
+  {
+   "id": "4e837884b19e",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kilden er en nyhetsartikkel, men regelen kortet gjelder, er selve forskriften den lenker til: revidert forskrift for SFO, vedtatt av kommunestyret 13. desember 2023, i kraft 1. januar 2024 (LTII/2023-12-13-2055). Det er en vedtatt forskrift for Rælingen. Tittelen på kortet mangler («lenketekst mangler»)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "SFO-forskriften (tidligere vedtekter) regulerer åpningstid, stengedager med mer. Det passer skole-sfo som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.ralingen.kommune.no/artikkel/ny-forskrift-for-sfo-i-raelingen-fra-1-januar-2024"
+  },
+  {
+   "id": "70ab3e46570f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Siden er en høringsnyhet om en ny forskrift om fellingsavgift. Kortet gjelder likevel den lenkede «dagens forskrift» om adgang til jakt etter elg, hjort og rådyr i Marker (LF/2013-03-12-301), som siden omtaler som gjeldende. Kortet er altså ikke høringsutkastet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En forskrift om adgang til jakt åpner for jakt og fastsetter minsteareal. Minstearealet er kriterium både for godkjenning av vald og for fellingstillatelse, så begge koblingene som lokal_forskrift passer. Siden beskriver ikke innholdet nærmere."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.marker.kommune.no/nyhetsarkiv/nyheter-forside/2026-03-23-horing-forslag-til-endring-av-forskrift-om-fellingsavgift-for-elg-og-hjort"
+  },
+  {
+   "id": "5a7b94afbc19",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stords skoleside lister «Forskrift om permisjon frå pliktig grunnskuleopplæring» med Lovdata-lenke LF/2024-05-30-1784 under «Lover og forskrifter», ved søknadsskjemaet for permisjon."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En forskrift om permisjon fra grunnskoleopplæringen regulerer permisjon fra opplæringen. Det passer skole-permisjon som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.stord.kommune.no/tenesteraa/norwegiannynorsk/demokratiogmedverknadiskulen.4.f48e3b519a0f6dc2c3142c8.html"
+  },
+  {
+   "id": "e972b5e70ae0",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Færders egen side om forskriften med veileder lenker til LF/2018-01-31-166 og beskriver innholdet: rensekrav, godkjente løsninger, drift og tilsyn. Den viser hjemmel i forurensningsforskriften § 12-6."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer utslipp fra mindre avløpsanlegg (inntil 50 pe) som ikke er tilknyttet kommunalt nett. Det passer avl-utslipp som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel. Siden viser for øvrig forurensningsforskriften § 12-6."
+   },
+   "kilde_lest": "https://faerder.kommune.no/tjenester/vann-avlop-renovasjon-natur-klima-og-forurensing/vann-og-avlop/avlop/forskrift-om-utslipp-av-sanitart-avlopsvann-fra-bolig-fritidsbolig-og-liknende-med-veileder/"
+  },
+  {
+   "id": "48c6b7f3cae4",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Nes' SFO-side lenker til «Forskrift for SFO» (LF/2025-12-16-2669) som kommunens forskrift. Vedtak og ikrafttredelse er ikke oppgitt på siden."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En SFO-forskrift regulerer skolefritidsordningen. Det passer skole-sfo som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.nes.kommune.no/tjenester/skole-og-oppvekst/sfo/"
+  },
+  {
+   "id": "9d561754c7e4",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Drammens regelverksside lister forskriften (LF/2024-06-17-1043) og sier at kommunestyret vedtok den 17.06.2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Ifølge siden regulerer forskriften salgstid i butikk, skjenketid og åpningstid. Det dekker alle tre masterne (salgsbevilling, alminnelig skjenkebevilling og skjenking ved enkelt anledning) som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.drammen.kommune.no/tjenester/naring/salg-servering-og-skjenking/regelverk/"
+  },
+  {
+   "id": "a770bc5b406d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Aurskog-Hølands side om tømming lenker til «Forskrift om avløpsvannutslipp» (LF/2019-09-23-1382) som kommunens forskrift. Merknad: lenkens title-attributt peker til en eldre ID (2006-12-04-1485), men selve lenken går til 2019-forskriften."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En forskrift om utslipp av avløpsvann (mindre anlegg) passer avl-utslipp som lokal_forskrift. Tømmingen er regulert i en egen forskrift (2019-09-23-1314)."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.aurskog-holand.kommune.no/innhold/vei-vann-og-avlop/avlop/tomming-av-septik-og-minirenseanlegg/"
+  },
+  {
+   "id": "e08b0379e9cc",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Rakkestads avløpsside lenker til forskriften om tømming av avløpsanlegg inkl. tette tanker og bestemmelser om betaling av gebyr (LF/2005-09-29-1334) blant kommunens forskrifter."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Masteren (slamtømming) er riktig, men avvikstypen er feil. Dette er en tømmeforskrift som regulerer selve tjenesten (tvungen tømming), med bestemmelser om gebyrplikt. Gebyrsatsene står i en egen prisliste (2026), ikke i forskriften. Typen burde vært lokal_forskrift, ikke egenbetaling; jf. tilsvarende Stange-forskrift, som er typet lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet og vagt formulert («typisk; ev. også § 30»). Siden oppgir ingen hjemmel, så det dokumentet selv oppgir, kan ikke bekreftes."
+   },
+   "kilde_lest": "https://www.rakkestad.kommune.no/kommunen-var/vei-vann-og-avlop/avlop"
+  },
+  {
+   "id": "e7a1517dc79a",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Ringerikes side om forskrift om skoleregler (tidligere ordensreglement) sier at forskriften er vedtatt av kommunestyret 20.06.2024 (KS-sak 98/24) og sist endret 26.03.2025. Den lenker til LF/2024-06-20-1341."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om skoleregler etter § 10-7 angir tiltak ved regelbrudd og er rammen for bortvising. Det passer skole-bortvising som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel. Siden viser for øvrig opplæringsloven § 10-7."
+   },
+   "kilde_lest": "https://www.ringerike.kommune.no/innhold/skole/felles-for-skolene/planer-rutiner-og-vedtekter/ordensregler/"
+  },
+  {
+   "id": "61a20755eaa3",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vangs side om vassmålar og gebyr lenker til «Lokal forskrift om gebyr for kommunalt vatn og avløp Vang kommune» (LF/2023-11-09-1864)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En VA-gebyrforskrift fastsetter tilknytingsgebyr og årsgebyr for kommunalt vann og avløp. Det passer va-tilknytning som egenbetaling. Siden nevner bare årsgebyr uttrykkelig."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet, og siden oppgir ingen hjemmel. Vass- og avløpsanleggslova § 3 med forurensningsforskriften kap. 16 er den vanlige hjemmelen, men det dokumentet selv oppgir, er ikke vist."
+   },
+   "kilde_lest": "https://www.vang.kommune.no/tenester/landbruk-og-teknisk/vatn-og-avlop/vassmalar-og-gebyr/"
+  },
+  {
+   "id": "903614c39db5",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Fredrikstads regelverksside lenker til lokal forskrift LF/2016-10-20-1921 med teksten om at forskriften regulerer åpnings- og lukningstider for serverings- og skjenkesteder og skjenketider. Kortets tittel er lenketeksten, ikke forskriftens formelle tittel."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften fastsetter skjenketider. Det regulerer både alminnelig skjenkebevilling og skjenking ved enkelt anledning (alkoholloven § 4-4), som lokal_forskrift. Salgsbevilling er riktig nok ikke koblet."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet og selv merket usikker, og siden oppgir ingen hjemmel. Alkoholloven § 4-4 og serveringsloven § 15 passer innholdet. Alkoholloven § 3-7 (salgstid) passer neppe, fordi siden ikke sier at forskriften regulerer salgstid."
+   },
+   "kilde_lest": "https://www.fredrikstad.kommune.no/tjenester/naering-servering-landbruk/alkohol-og-servering/regelverk-og-planer/"
+  },
+  {
+   "id": "075ca1aee771",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Harstads side «Forskrift om skolegrenser» lenker til forskrift om skolekretsgrenser (LF/2021-06-24-2327) og forklarer at skoleplass avgjøres etter folkeregistrert adresse."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolekretsgrensene avgjør skoletilhørighet/nærskole. Det passer skole-plass som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Kortets hjemmel er bare «opplæringslova (skoletilhørighet)», uten paragraf, og siden oppgir ingen hjemmel. Uten riktig paragraf er hjemmelen ikke riktig. En forskrift fra 2021 ville dessuten ha vært hjemlet i opplæringslova 1998 § 8-1, ikke i den nye loven."
+   },
+   "kilde_lest": "https://www.harstad.kommune.no/tjenester/oppvekst/skole/forskrift-om-skolegrenser"
+  },
+  {
+   "id": "3a64138a2ba3",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Overhallas reglementsside lenker til forskriften (LF/2017-10-24-1675) og sier at kommunestyret vedtok den 24.10.17."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om tildeling av langtidsopphold i sykehjem eller tilsvarende bolig er den lovpålagte kommunale forskriften for denne tjenesten. Det passer ho-langtid som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Kortet oppgir helse- og omsorgstjenesteloven § 3-8, men plikten og hjemmelen til å gi forskrift om tildeling av langtidsopphold står i hol § 3-2 a (jf. masteren). § 3-8 er feil paragraf. Siden oppgir ingen hjemmel."
+   },
+   "kilde_lest": "https://www.overhalla.kommune.no/politikk/reglementer"
+  },
+  {
+   "id": "fca0721064f3",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Harstads side om skolereglement gjengir forskriften (LF/2024-06-27-1943). Den er vedtatt 27.06.2024 og gjeldende fra 01.08.2024, og den opphever ordensreglementet fra 2017."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften har detaljerte regler om bortvisning (rektor avgjør, varsling av foresatte, enkeltvedtak, jf. § 13-1). Det passer skole-bortvising som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Kortets hjemmel er bare «opplæringslova (ordensreglement)», uten paragraf; riktig paragraf er § 10-7. Siden viser ingen hjemmel for forskriften som helhet, bare henvisninger til §§ 13-1 og 13-2 i enkeltbestemmelser."
+   },
+   "kilde_lest": "https://www.harstad.kommune.no/tjenester/oppvekst/skole/skolereglement"
+  },
+  {
+   "id": "5d071c839ae1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Andøys side om forskrifter og reglementer i skolen lister «Forskrift for skolefritidsordning» (LF/2024-06-17-1076). Siden sier at forskriftene er vedtatt i tråd med den nye opplæringsloven fra 01.08.2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En SFO-forskrift regulerer skolefritidsordningen. Det passer skole-sfo som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.andoy.kommune.no/tjenester/skole-og-barnehage/skole/forskrifter-og-reglementer-i-skole/"
+  },
+  {
+   "id": "940f47c537df",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Risørs side lister «Forskrift om vann og avløpsgebyr i Risør kommune» (LF/2025-12-18-2884) under lokale forskrifter. Status er ikke sagt uttrykkelig, men den vises som kommunens forskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En VA-gebyrforskrift fastsetter tilknytnings- og årsgebyr. Det passer va-tilknytning som egenbetaling. Siden nevner ikke tilknytningsgebyr uttrykkelig."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet, og siden oppgir ingen hjemmel. Vass- og avløpsanleggslova § 3 med forurensningsforskriften kap. 16 er vanlig, men det kan ikke bekreftes fra kilden."
+   },
+   "kilde_lest": "https://www.risor.kommune.no/tjenester/vann-avlop-og-renovasjon/lov-forskrift-bestemmelser-for-vann-og-avlop/"
+  },
+  {
+   "id": "a38dd6125e2b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Hammerfests prisside for SFO (2026) lenker til «Forskrift om vedtekter for skolefritidsordningen, Hammerfest kommune, Finnmark» (LF/2023-06-08-1108) som gjeldende henvisning. Forskriften er fra før den nye opplæringsloven, og det er ikke bekreftet om den er erstattet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "SFO-vedtekter gitt som forskrift regulerer skolefritidsordningen. Det passer skole-sfo som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://hammerfest.kommune.no/tjenester/okonomi/prisliste-kommunale-gebyrer-og-avgifter/r-t/skolefritidsordningen/"
+  },
+  {
+   "id": "e1a2c9d84a11",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stanges side om gebyrregulativet for utslippstillatelser, kontroll og tilsyn 2026 lister «Lokal forskrift om gebyrer for saksbehandling og kontroll av avløpsanlegg, 07.03.2012» (LF/2012-03-07-289), med satser for 2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder gebyr for saksbehandling av utslippstillatelser og kontroll av mindre avløpsanlegg. Det passer avl-utslipp som egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.stange.kommune.no/veg-vann-og-avlop/avlop/privat-avlop/for-bygningseier/gebyrregulativ-utstlippstillatelser-kontroll-og-tilsyn-2026"
+  },
+  {
+   "id": "97d195c35f8d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Skiens side om vann- og avløpsgebyrer lenker til «Forskrift vann- og avløpsgebyr i Skien kommune» (LF/2020-05-07-3397). Siden sier at satsene vedtas årlig av bystyret."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskriften fastsetter gebyrene (fast og mengdeavhengig del, med tilknytning). Det passer va-tilknytning som egenbetaling. Tilknytningsgebyr er ikke nevnt uttrykkelig på siden."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet, og siden oppgir ingen hjemmel. Den vanlige hjemmelen (vass- og avløpsanleggslova § 3, forurensningsforskriften kap. 16) kan ikke bekreftes fra kilden."
+   },
+   "kilde_lest": "https://www.skien.kommune.no/vei-vann-avloep-og-renovasjon/vann-og-avloepsgebyrer/"
+  },
+  {
+   "id": "c1114c8e990d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Porsgrunns side om fettholdig avløpsvann omtaler kommunens lokale forskrift om påslipp av fettholdig avløpsvann (LF/2017-05-19-1692), med formål og virkeområde."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Masteren gjelder oljeholdig avløpsvann og påslipp. Påslipp av fettholdig avløpsvann hører under samme regelsett (forurensningsforskriften kap. 15A om påslipp av olje- eller fettholdig avløpsvann), så lokal_forskrift passer. Oljeholdig vann er ikke nevnt på siden."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.porsgrunn.kommune.no/vann-vei-og-renovasjon/avloep/fettholdig-avloepsvann/"
+  },
+  {
+   "id": "668cda3b6c34",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Raumas side om feiegebyr viser satsene og lenker til «Lokal forskrift - gebyr feiing og tilsyn» (LF/2025-04-22-678)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder gebyr for feiing og tilsyn. Det passer brann-feiing som egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er utledet, og siden oppgir ingen hjemmel. Brann- og eksplosjonsvernloven § 28 er den rettslig naturlige hjemmelen, men det dokumentet selv oppgir, er ikke vist."
+   },
+   "kilde_lest": "https://www.rauma.kommune.no/tjenester/brannvern-og-feiing/feiegebyr/"
+  }
+ ]
+}

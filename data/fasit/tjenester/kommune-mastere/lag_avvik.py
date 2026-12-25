@@ -65,6 +65,8 @@ UT = MAPPE / "avvik"
 KILDE = "lokale-regler-2026-12-24"
 RUNDE1 = UT / "runde1-nokler.json"
 MALING_R2 = MAPPE / "presisjon" / "maling-lokale-r2.json"
+# [Ny, runde 3 2026-12-25] Målingen etter rettingen av koblingsreglene: delmengden «sikre» må holde terskelen for at «sikker» skal stå.
+MALING_R3 = MAPPE / "presisjon" / "maling-lokale-r3.json"
 
 TYPE = {"forskrift": "lokal_forskrift", "gebyrregulativ": "egenbetaling", "vedtekt": "egne_vilkar", "retningslinje": "egne_vilkar",
         "tjenestebeskrivelse med hjemmel": "egne_vilkar"}
@@ -236,7 +238,7 @@ IKKE_REGEL_R3 = [
 ]
 # [Ny, runde 3 2026-12-25] Tittel med navn på en privatperson («Spørsmål fra <navn> (parti)», «<navn> (27)»). Kobles ikke og publiseres ikke
 # på nettsiden (ingen personnavn på nettsiden).
-PERSONNAVN = re.compile(r"spørsmål fra [A-ZÆØÅ][a-zæøå]+ [A-ZÆØÅ]|\b[A-ZÆØÅ][a-zæøå]+ \(\d{2}\)")
+PERSONNAVN = re.compile(r"(?i:spørsmål fra) [A-ZÆØÅ][a-zæøå]+ [A-ZÆØÅ]|\b[A-ZÆØÅ][a-zæøå]+ \(\d{2}\)")
 # [Ny, målingen av runde 2 2026-12-25] Regler uten master: hovedmål og skolerute er ikke skoleplass (Melhus).
 UTEN_MASTER = re.compile(r"hovedmål|hovudmål|målform|skolerute|skulerute", re.IGNORECASE)
 # Utkast med plassholdere («Fastsatt av kommunestyret d. mmmm 202X», «xx.xx.2026», «Vedtatt XX.12.2019») og en versjon som «gjelder til» en
@@ -571,6 +573,7 @@ def main():
     for k, v in ((maling or {}).get("kriterier") or {}).items():
         if v.get("sikker") and (v.get("uavhengig") or not any(w.get("gjelder") == k for w in maling["kriterier"].values())):
             sikre_kriterier[v.get("gjelder", k)] = k
+    maling_r3 = json.loads(MALING_R3.read_text(encoding="utf-8")) if MALING_R3.exists() else None
     kart, r1 = nokler_fra_runde1(poster)
     for p in poster:
         hjemmel, hstatus, hgrunn = vurder_hjemmel(p)
@@ -608,6 +611,9 @@ def main():
         iks = p.get("iks") if p.get("kilde_eier") == "iks" else None
         kriterier = [k for k in KRITERIER if i_kriterium(k, p, hstatus)] if mal else []
         sikker_etter = [k for k in kriterier if k in sikre_kriterier]
+        # [Ny, runde 3 2026-12-25] Holder ikke delmengden «sikre» terskelen i målingen av runde 3, står ingen post som sikker.
+        if maling_r3 and not maling_r3["kriterier"]["sikre"]["sikker"]:
+            sikker_etter = []
         sikker = bool(sikker_etter)
         teller["sikker"] += 1 if sikker else 0
         if iks:
@@ -647,6 +653,10 @@ def main():
                              f"{komma(mk['a_og_b']['wilson95'][1])}), n={mk['n']}, frø {mk['fro']}, to juristagenter, {maling['dato']}.")
             else:
                 deler.append(f"Mulig lokal regel ({p['kildetype']}, {p['tjenesteomrade']}).")
+            if sikker and maling_r3:
+                r3 = maling_r3["kriterier"]["sikre"]
+                deler.append(f"Målt på nytt etter rettingen av koblingsreglene (runde 3): {komma(r3['a_og_b']['presisjon'])} "
+                             f"({komma(r3['a_og_b']['wilson95'][0])}–{komma(r3['a_og_b']['wilson95'][1])}), n={r3['n']}, frø {r3['fro']}.")
             if typer[m] == "egenbetaling":
                 deler.append("Gjelder prisen (lokal pris), ikke variasjonsnivået: en gebyrforskrift eller et gebyrregulativ er ikke en lokal "
                              "forskrift for tjenesten.")
@@ -689,12 +699,15 @@ def main():
                        "(2026-12-25), bare metadata, koblet til kommunemasterne med regler i lag_avvik.py. Alt er maskinelt foreslått og «mulig "
                        "lokal regel», unntatt postene i et kriterium som er målt sikkert (sikker = true, sikker_etter sier hvilket; "
                        "presisjon/maling-lokale-r2.json). Gyldigheten er ikke kontrollert. Tekstene publiseres ikke. Postene fra interkommunale "
-                       "selskaper kobles ikke til en master (prosjekteierens avgjørelse 2026-12-25); selskapene står som kilde i iks_kilder.",
+                       "selskaper kobles ikke til en master (prosjekteierens avgjørelse 2026-12-25); selskapene står som kilde i iks_kilder. "
+                       "Koblingsreglene er rettet i runde 3 (2026-12-25) og målt på nytt (maling_r3, presisjon/maling-lokale-r3.json): de sikre "
+                       "holder terskelen, helheten gjør det ikke. typer gir avvikstypen per master (egenbetaling = lokal pris).",
         "maling": maling and {k: maling[k] for k in ("dato", "terskel", "metode", "kriterier")},
+        "maling_r3": maling_r3 and {k: maling_r3[k] for k in ("beskrivelse", "dato", "terskel", "metode", "kriterier")},
         "maling_runde1": {"kilde": "presisjon/maling-lokale.json", "merknad": "Målingen fra hjemmelsrunden 2026-12-24 (én juristagent per post, "
                           "populasjonen i runde 1). Erstattet av maling-lokale-r2.json for runde 2."},
         "kriterier": KRITERIER,
-        "kilde": KILDE, "runde": 2, "generert": bibliotek.get("generert"), "antall_poster": len(oversikt),
+        "kilde": KILDE, "runde": 3, "generert": bibliotek.get("generert"), "antall_poster": len(oversikt),
         "teller": dict(teller), "per_master": dict(per_master.most_common()),
         "mulige_nivafeil": dict(nivafeil.most_common()),
         "iks_kilder": kilder,
