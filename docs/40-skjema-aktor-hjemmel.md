@@ -327,7 +327,7 @@ Hjemmelen for hver navneform er lov eller forskrift i korpuset.
 | Norsk helsenett SF | Ikke i katalogen. Statsforetak under Helse- og omsorgsdepartementet (Forvaltningsdatabasen enhet 39601), ikke nedlagt. Pasientjournalloven § 21 nevner det. | Aktør fra Enhetsregisteret (994598759) og navneform `gjeldende` |
 | Norges sjømatråd AS | Ikke i katalogen. Heleid statsaksjeselskap (enhet 6622), het Eksportutvalget for fisk AS til 2012-01-01. Fiskeeksportloven § 2 nevner det. | Aktør (988597627), navneformene `gjeldende`, `kortform` («Sjømatrådet») og `utgatt` («Eksportutvalget for fisk AS»), og R `eies_av` staten med hjemmel i § 2 første ledd |
 | REK | Ikke én aktør: forskningsetikkloven § 10 første ledd sier at departementet oppnevner «regionale komiteer for medisinsk og helsefaglig forskningsetikk». Ikke i Forvaltningsdatabasen. | Klasse med lovens ord som term |
-| KS Digitale fellestjenester | Driftsleverandør, ikke myndighet (juristrunden, k4-02). Skjemaet er alt koblet til klassen kommune. | Ingen. Morselskapet KS er heller ikke opprettet: spørsmål til prosjekteieren |
+| KS Digitale fellestjenester | Driftsleverandør, ikke myndighet (juristrunden, k4-02). Skjemaet er alt koblet til klassen kommune. | Ingen. Morselskapet KS er heller ikke opprettet: spørsmål til prosjekteieren. [Prosjekteierens avgjørelse 2026-12-25: KS blir aktør, §12] |
 
 Selskapene følger §11.6 punkt 1 i docs/37: de blir aktører fordi en lov nevner dem. Forvaltningsdatabasen er brukt til å verifisere.
 
@@ -364,3 +364,89 @@ https://forvaltningsdatabasen.sikt.no/
 - `tagging/alle-lag`: 56 nye tagger, alle for disse aktørene: 25 for Sjømatrådet, 18 for Norsk helsenett SF, 11 for Statsforvalteren i
   Rogaland og 2 for REK-klassen. Andre kjøring ga 0. Vestland og Møre og Romsdal har bare forekomsten kallsettet tagget. REK-klassen tagges bare
   i flertall. Entallsformen «den regionale komiteen …» tagges ikke.
+
+## 12. KS – Kommunesektorens organisasjon (prosjekteierens avgjørelse 2026-12-25)
+
+[Ny, KS-runden 2026-12-25] Prosjekteieren har bestemt at KS (Enhetsregisteret 971032146) blir aktør i katalogen, og at KS legges inn der en lov
+eller forskrift i korpuset nevner KS. Spørsmålet kom fra §11: KS Digitale fellestjenester er driftsleverandør, men morselskapet manglet.
+
+**Aktøren.** KS er en forening (organisasjonsform FLI, sektor 2500 private organisasjoner), en interesse- og arbeidsgiverorganisasjon for
+kommunesektoren, og ingen myndighet. Modellen har fire aktørtyper (rettssubjekt, organ, organisatorisk enhet, ordning) og ingen egen type for
+organisasjoner. Den minste riktige løsningen er `rettssubjekt`, som utsagn med kilde Enhetsregisteret (`eksternt_dokumentert`,
+`faglig_vurdert`), ikke hjemmel. Forvaltningsnivået står tomt. Det lages ingen organisatoriske kanter mot staten. En ny aktørtype for
+organisasjoner ville kreve migrasjon av CHECK-en og endringer i alt som leser aktørtypen, for én aktør. Forvaltningsdatabasen har ikke KS
+(søk på «Kommunesektorens organisasjon» og «Kommunenes Sentralforbund» ga 0 treff, 2026-12-25). Søket på «KS» ga 1388 treff, blant dem
+Kirkeseksjonen og Kulturmiljø- og samfunnsseksjonen med kortnavn KS.
+
+**Forekomstene** (SELECT mot den delte basen, gjeldende noder i gjeldende kilder, 2026-12-25):
+
+| Tekst | Forekomster | Viser til KS | Tagget |
+|---|---|---|---|
+| «KS» | 25 | 16 | 14 |
+| «Kommunesektorens organisasjon» (også «kommunesektorens organisasjon» i parentes) | 3 | 3 | 3 |
+| «Kommunenes Sentralforbund» | 3 | 3 | 2 |
+| «Kommunesektorens interesse- og arbeidsgiverorganisasjon» | 1 | 1 | 1 |
+
+Av de 25 forekomstene av «KS» er 9 ikke KS: kommandittselskap i foretaksnavneloven § 2-2 og i Stortingets verv-reglement § 9, og KS-ordningen,
+statens kvalitetssikringsordning, sju ganger i byggeinstruksen og endringene i den. To forekomster står i Stavangers delegeringsreglement. Det er
+en lokal regel uten ansvarlig departement som kan eie en tagg (uklarhet ks-03). «Kommunenes Sentralforbund» i matforvaltningsloven § 6 tredje
+ledd fikk ikke tagg: kildens ansvarlige departement står som «Landbruksdepartementet», som ikke finnes i katalogen (ks-02).
+
+**Navneformene**, hver med hjemmel i leddet der formen står:
+
+| Navneform | Grunn | Hjemmel | Kunnskapsstatus |
+|---|---|---|---|
+| Kommunesektorens organisasjon | `gjeldende` | forskrift 2026-06-23-1356 § 1 andre ledd nr. 4 | tekstfunn |
+| KS | `kortform` | forskrift 2021-09-10-2796 (instruks for Heimevernet) kap. 2 pkt. 1: «Kommunesektorens organisasjon (KS)» | tekstfunn |
+| Kommunenes Sentralforbund | `utgatt` | helseforetaksloven § 52 nr. 9 | normalisering |
+| Kommunesektorens interesse- og arbeidsgiverorganisasjon | `utgatt` | forskrift 1988-01-01-4458 § 6 fjerde ledd | normalisering |
+
+At de utgåtte formene er samme organisasjon, står ikke i korpuset. Det er dokumentert i SNL («tidligere Kommunenes sentralforbund og Norske
+kommuners sentralforbund», med orgnr 971032146 i faktaboksen) og i Riksmeklerens møtebok 2006-031. Juristagentene oppga også en
+navnehistorikk fra Enhetsregisteret. Den er ikke kontrollert: det åpne API-et har ikke noe historikkoppslag for enheten. Den siste formen har aldri vært registrert navn (ks-01).
+`fra-brreg` legger inn SNLs oppslagsord «KS» som gjeldende navneform uten grunnlag og godkjenning. Kallsettet sletter den raden så lenge den er
+akkurat slik, og lager «KS» på nytt som kortform med hjemmel. Grunnen er at grunnlaget ikke kan skrives på en navneform uten godkjenning.
+
+**Kortformen er tvetydig.** Taggingen av alle lag søker ikke former under tre tegn (`Navneformsok.MinLengde`), så «KS» blir aldri tagget av
+mønsteret. Kallsettet tagger forekomstene én for én. Testen `TaggingAlleLagTests.Kortformen_KS_soekes_ikke_av_taggingen` låser dette.
+Målt i testkopien: 14 tagger med teksten «KS», alle mot KS, og 0 tagger på kommandittselskap eller KS-ordningen. De fulle navnene har tre tegn
+eller mer og tagges av mønsteret som vanlig.
+
+**Rollene** er sporbare gjennom taggene, men ikke modellert som kanter: oppnevning (helseforetaksloven § 52 nr. 9, matforvaltningsloven § 6,
+forskriften om tvister mellom NAV og kommunene § 5), forslag til medlemmer (stadnamnforskriften § 12, e-helseforskriften § 18,
+yrkessykdomsforskriften § 1, pasientskadereglene § 6), avtalepart (fastlegeforskriften § 40), kopi til orientering og representasjon i
+Landsrådet for Heimevernet (ks-04).
+
+**Kallsettet:** `data/fasit/skjema/aktorrunden/kallsett_ks.py`, i fast rekkefølge:
+
+1. `POST /api/virksomheter/fra-brreg` for 971032146 (409 når orgnr finnes).
+2. `GET /api/virksomheter/{id}/aktortype-utsagn`, og `POST` samme sti (rettssubjekt) bare når utsagnet mangler.
+3. `GET /api/virksomheter/{id}/begrep`, og `DELETE /api/virksomhetsbegrep/{id}` for SNL-formen «KS» når den står uten grunnlag og godkjenning.
+4. 21 par med `POST /api/navnekandidater/manuell` og `POST /api/navnekandidater/{id}/kobl-til-virksomhet`. Grunnlaget sendes bare med den første
+   forekomsten av hver form, og bare når navneformen ikke alt har hjemmel. Ellers ville et nytt kall skrive hjemmelen om.
+
+**Prøvd på en testkopi 2026-12-25** (`regelide_test`, kopi av den delte basen):
+
+- Tørrkjøringen skrev 0 rader.
+- Skrivingen ga 1 ny aktør, 4 navneformer, 1 aktørtype-utsagn, 21 navnekandidater og 20 tagger. Strukturkanter: 0.
+- Kontrollkjøringen ga 0 nye rader og 0 nye proveniensrader. Den første versjonen av settet skrev grunnlaget på nytt ved hver kjøring
+  (5 proveniensrader). Den er rettet før målingen.
+- `POST /api/tagging/alle-lag` (tørrkjøring, skriving og en kjøring til) ga 0 nye tagger i alle lag. Alle forekomstene av de fulle navnene var
+  alt tagget av kallsettet.
+
+**Måling.** Alle 20 taggene gikk til to uavhengige juristagenter. En tagg teller som riktig bare når begge sier riktig, og usikker teller som feil.
+Resultat: 20 av 20, presisjon 1,00 (Wilson 95 %: 0,84–1,00). Begge mente at matforvaltningsloven § 6 og Stavanger § 5-1 b burde vært tagget (ks-02,
+ks-03), og begge pekte på at fullformen i pasientskadereglene aldri var registrert navn (ks-01). Kortene, dommene og tallene ligger i
+`data/fasit/skjema/aktorrunden/ks-jurist/`.
+
+**Kilder:** Enhetsregisteret, https://data.brreg.no/enhetsregisteret/api/enheter/971032146. Store norske leksikon, «KS – Kommunesektorens
+organisasjon», https://snl.no/KS_-_Kommunesektorens_organisasjon. Riksmeklerens møtebok i sak 2006-031. Sikt – Kunnskapssektorens
+tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 25. desember 2026, fra https://forvaltningsdatabasen.sikt.no/
+
+**Kallrekkefølge mot den delte basen:**
+
+1. `python -I data/fasit/skjema/aktorrunden/kallsett_ks.py --base <api> --bruker <id>` (tørrkjøring), så med `--skriv`, så med `--skriv` en gang
+   til (skal gi 0).
+2. `POST /api/tagging/alle-lag` (tørrkjøring), så `?skriv=true`, så det samme kallet en gang til (skal gi 0).
+
+Kjøres etter §11. Når settet er kjørt, oppdateres aktørlista på nettsiden.
