@@ -7,7 +7,54 @@
  "skjemakilde": "fylkeskommune_dialogtjeneste",
  "kornethetsregel": "Samme som for kommunene: én master per vedtakstype eller lovfestet tilbud med egen hjemmel, eget formål og resultat, og som kan oppstå selvstendig. Endring, klage, vedlegg og rapportering i samme sak er handlinger under masteren. Statsforvalteren som klageinstans er en handling under førsteinstansens master (avgjørelse 1).",
  "presisjon": "fylkeskommunemaster-skjemakobling",
- "maling": {},
+ "maling": {
+  "mal": {
+   "hjemmel": {
+    "runde": "2",
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "formal_resultat": {
+    "runde": "2",
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "niva": {
+    "runde": "3",
+    "riktige": 55,
+    "n": 60,
+    "presisjon": 0.917,
+    "wilson95": [
+     0.819,
+     0.964
+    ],
+    "over_terskel": true
+   },
+   "skjemakobling": {
+    "runde": "3",
+    "riktige": 54,
+    "n": 60,
+    "presisjon": 0.9,
+    "wilson95": [
+     0.799,
+     0.953
+    ],
+    "over_terskel": false
+   }
+  }
+ },
  "kilder": {
   "forskrift-1993-11-11-1020": "https://lovdata.no/eli/forskrift/1993/11/11/1020/nor",
   "forskrift-2004-11-15-1468": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
@@ -107,7 +154,6 @@
     "melding om mer opplæring for elever",
     "minoritetsspråklig søker - vedlegg til vigo-søknad",
     "nettskolen - påmelding til nettundervisning",
-    "nettundervisning ved trysil videregående skole",
     "permisjonssøknad for deltakere ved nettskolen i nordland",
     "påmelding til mer opplæring",
     "påmelding til programfag ved nettskolen i nordland",
@@ -159,16 +205,28 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
-   "skjema": 52,
+   "skjema": 51,
    "enheter_med_skjema": 10
   },
   {
@@ -235,13 +293,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -298,13 +368,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 3,
@@ -361,13 +443,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 1,
@@ -432,13 +526,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 6,
@@ -498,13 +604,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -554,8 +672,7 @@
    "klynger": [
     "melding om behov for tilrettelegging i vgo",
     "overgangsskjema om behov for tilrettelegging",
-    "samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring",
-    "samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs"
+    "samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring"
    ],
    "ytre_lister": [
     "KOSTRA 562"
@@ -566,16 +683,28 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
-   "skjema": 4,
+   "skjema": 3,
    "enheter_med_skjema": 3
   },
   {
@@ -642,13 +771,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 7,
@@ -731,13 +872,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "usikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": false,
+     "rettet_etter_malingen": true
+    },
+    "niva": {
+     "status": "usikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": false,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -808,13 +961,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 10,
@@ -876,13 +1041,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -939,13 +1116,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 2,
@@ -1057,13 +1246,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 28,
@@ -1139,13 +1340,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 12,
@@ -1218,13 +1431,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 7,
@@ -1286,13 +1511,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -1385,13 +1622,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 13,
@@ -1481,13 +1730,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 18,
@@ -1587,13 +1848,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 24,
@@ -1665,13 +1938,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 2,
@@ -1738,13 +2023,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 8,
@@ -1821,13 +2118,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 7,
@@ -1883,13 +2192,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -1964,13 +2285,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 1,
@@ -2039,13 +2372,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -2119,13 +2464,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 6,
@@ -2183,13 +2540,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -2258,13 +2627,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 5,
@@ -2342,13 +2723,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -2410,13 +2803,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -2464,7 +2869,6 @@
    "sentralisert": null,
    "klynger": [
     "kontaktskjema kollektiv - billettkontroll og gebyr",
-    "refusjon av reisepenger og periodekort",
     "skjema for refusjon"
    ],
    "ytre_lister": [
@@ -2480,17 +2884,29 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
-   "skjema": 2,
-   "enheter_med_skjema": 2
+   "skjema": 1,
+   "enheter_med_skjema": 1
   },
   {
    "id": "fk:drosjeloyve",
@@ -2559,13 +2975,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 3,
@@ -2634,13 +3062,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 3,
@@ -2707,13 +3147,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -2774,13 +3226,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -2845,13 +3309,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -2926,13 +3402,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -2996,13 +3484,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "usikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": false,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 6,
@@ -3069,13 +3569,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -3150,13 +3662,26 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "usikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false,
+     "grunn": "En kilde mangler i korpuset (avgjørelse 7)."
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 5,
@@ -3228,13 +3753,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -3299,13 +3836,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -3374,13 +3923,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -3448,13 +4009,25 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -3521,13 +4094,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 1,
@@ -3613,13 +4198,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 12,
@@ -3700,13 +4297,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -3777,13 +4386,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 7,
@@ -3858,13 +4479,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 1,
@@ -3931,13 +4564,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -4004,13 +4649,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -4069,10 +4726,10 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast.",
+   "uklarhet_rettingsrunden": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast. Pliktarten står som plikt; skjønnet taler for kompetanse (avgjørelse 3).",
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -4084,7 +4741,7 @@
    "klynger": [],
    "ytre_lister": [],
    "merknader": [
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Bærande er kravet om klarering (laksetildelingsforskriften § 8-1) og vilkåra (§ 8-3, andre arter-forskriften § 7); at fylkeskommunen er mynde følgjer av § 3-1 og andre arter-forskriften § 9, med heimel i akvakulturloven § 6 andre ledd. § 8-2 berre viser til § 3-1. Formålet gjentok resultatet; akvakulturloven §§ 1, 15, 16."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Bærande er kravet om klarering (laksetildelingsforskriften § 8-1) og vilkåra (§ 8-3, andre arter-forskriften § 7); at fylkeskommunen er mynde følgjer av § 3-1 og andre arter-forskriften § 9, med heimel i akvakulturloven § 6 andre ledd. § 8-2 berre viser til § 3-1. Formålet gjentok resultatet; akvakulturloven §§ 1, 15, 16. Begge måleagentene i måling 3: lokalitet «kan» klareres etter en avveining av arealinteresser (laksetildelingsforskriften § 8-3, akvakulturloven § 16); søkeren har ikke rettskrav."
    ],
    "jurist_funn": [
     "FK-12",
@@ -4092,13 +4749,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "usikker",
+     "runde": "3",
+     "i_utvalget": true,
+     "begge_riktig": false,
+     "rettet_etter_malingen": true
     }
    },
    "skjema": 0,
@@ -4169,13 +4838,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 2,
@@ -4229,13 +4910,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -4297,13 +4990,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "ikke_malt"
+     "status": "sikker",
+     "runde": "2",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "3",
+     "i_utvalget": false,
+     "begge_riktig": null,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -4672,9 +5377,12 @@
    "innsending av dokumentasjon til karriere agder": "Rettingsrunden: Navnet sier bare at dokumentasjon sendes til Karriere Agder, ikke hvilken sak (karriererettleiing, realkompetansevurdering eller inntak for vaksne). Ikke plassert.",
    "klage på gebyr": "Rettingsrunden: «Klage på gebyr» sier ikke hvilket gebyr eller hvilken sak det gjelder. Kollektivtransport følger ikke av navnet eller url-en. Ikke plassert.",
    "krav om refusjon": "Rettingsrunden: «Krav om refusjon» sier ikke hva som skal refunderes. Ikke plassert.",
+   "nettundervisning ved trysil videregående skole": "Rettingsrunden: Begge måleagentene i måling 3: uklart om det er inntak eller påmelding til enkeltfag på nett. Ikke plassert.",
    "oppfølgingsavtale": "Rettingsrunden: «Oppfølgingsavtale» sier ikke hva saken er. Det kan like gjerne være oppfølgingstenesta eller oppfølging i læreforhold som inntak. Ikke plassert.",
    "oppmelding easa part-66 eksamen versjon2": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
    "overgangsskjema": "Rettingsrunden: «Overgangsskjema» uten mer informasjon. Det kan gjelde tilrettelegging, ITO eller inntak, og navnet avgjør det ikke. Ikke plassert.",
+   "refusjon av reisepenger og periodekort": "Rettingsrunden: Begge måleagentene i måling 3: kan være skyssgodtgjøring for elever (oppll. § 9-1) eller refusjon til passasjerer, ikke yrkestransportlova § 22. Ikke plassert.",
+   "samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs": "Rettingsrunden: Begge måleagentene i måling 3: samtykket gjelder trolig sakkyndig vurdering for individuelt tilrettelagt opplæring (oppll. § 11-7 tredje ledd), ikke tilrettelegging etter §§ 11-4 og 11-5. Navnet avgjør ikke saken. Ikke plassert.",
    "søknad om tilskudd til verneverdige kulturminner": "Rettingsrunden: Tilskudd til verneverdige (ikke fredete) kulturminner er ikke kulturtilskudd og faller utenfor forskrift om tilskudd til fredete kulturminner i privat eie § 3. Ingen master passer. Ikke plassert.",
    "søknad om tilskudd til å tette tak": "Rettingsrunden: Tilskudd til istandsetting av bygninger er ikke kulturtilskudd. Forskrift om tilskudd til fredete kulturminner i privat eie § 3 gjelder bare fredete kulturminner, og navnet sier ikke at ordningen er begrenset til dem. Ikke plassert.",
    "søknad til fundament": "Rettingsrunden: «Søknad til Fundament» sier ikke hva ordningen er. Næringstilskudd følger ikke av navnet eller url-en. Ikke plassert.",
@@ -5015,7 +5723,7 @@
   },
   {
    "tema": "Klarering av lokalitet for akvakultur (fk:akvakultur-lokalitet)",
-   "tekst": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast.",
+   "tekst": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast. Pliktarten står som plikt; skjønnet taler for kompetanse (avgjørelse 3).",
    "kilde": "rettingsrunden"
   },
   {
@@ -5084,8 +5792,8 @@
   "per_niva": {
    "lokal_forskrift_pakrevd": 2,
    "lokal_forskrift_mulig": 10,
-   "nasjonalt_lik": 28,
-   "lokalt_skjonn": 15
+   "nasjonalt_lik": 27,
+   "lokalt_skjonn": 16
   },
   "per_myndighetskilde": {
    "lov_direkte": 38,
@@ -5094,12 +5802,12 @@
   },
   "skjema_i_kilden": 646,
   "skjemarader_i_rapporten": 655,
-  "skjema_til_master": 298,
+  "skjema_til_master": 295,
   "skjema_til_tillegg": 152,
   "skjema_til_klage": 0,
   "skjema_ikke_tjeneste": 179,
   "skjema_feil_gruppe": 4,
-  "skjema_ikke_plassert": 17,
+  "skjema_ikke_plassert": 20,
   "skjema_med_flere_mal": 4,
   "enheter_med_skjema": 11
  }

@@ -1,0 +1,97 @@
+{
+ "runde": "3",
+ "terskel": 0.9,
+ "nedre_grense": 0.8,
+ "regel": "Riktig = begge agentene sier riktig; usikker teller som feil.",
+ "mastere": {
+  "fro": 418093,
+  "populasjon": 110,
+  "n": 60,
+  "niva": {
+   "begge": {
+    "riktige": 55,
+    "n": 60,
+    "presisjon": 0.917,
+    "wilson95": [
+     0.819,
+     0.964
+    ],
+    "over_terskel": true
+   },
+   "e1": {
+    "riktige": 56,
+    "n": 60,
+    "presisjon": 0.933,
+    "wilson95": [
+     0.841,
+     0.974
+    ],
+    "over_terskel": true
+   },
+   "e2": {
+    "riktige": 56,
+    "n": 60,
+    "presisjon": 0.933,
+    "wilson95": [
+     0.841,
+     0.974
+    ],
+    "over_terskel": true
+   },
+   "enige_feil": [
+    "fk:akvakultur-lokalitet",
+    "sf:ekteskap-tidlegare",
+    "sf:privat-gravsted"
+   ],
+   "uenige": [
+    "fk:skoleskyss",
+    "fk:veg-reklame"
+   ]
+  }
+ },
+ "skjema": {
+  "fro": 660251,
+  "populasjon": 735,
+  "n": 60,
+  "begge": {
+   "riktige": 54,
+   "n": 60,
+   "presisjon": 0.9,
+   "wilson95": [
+    0.799,
+    0.953
+   ],
+   "over_terskel": false
+  },
+  "f1": {
+   "riktige": 54,
+   "n": 60,
+   "presisjon": 0.9,
+   "wilson95": [
+    0.799,
+    0.953
+   ],
+   "over_terskel": false
+  },
+  "f2": {
+   "riktige": 56,
+   "n": 60,
+   "presisjon": 0.933,
+   "wilson95": [
+    0.841,
+    0.974
+   ],
+   "over_terskel": true
+  },
+  "enige_feil": [
+   "59f4e6d2-f346-4133-8f23-12f915f77a13",
+   "a103f6ce-4e50-4d86-8a36-f909fff2ecaa",
+   "c991de7b-b7f5-4588-8884-b24b1d85aec4",
+   "f937cb22-c8f9-4c3d-a1a3-044cd3c88f41"
+  ],
+  "uenige": [
+   "3d7228e0-f43e-4dad-b869-27339ae0e9de",
+   "65078853-8548-46e2-af8e-faffb9f31817"
+  ]
+ }
+}

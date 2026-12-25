@@ -1,0 +1,27 @@
+{
+ "agent": "byggesaken (etter måling 3, enige feil)",
+ "kontrollert": [
+  "sf:privat-gravsted",
+  "fk:akvakultur-lokalitet"
+ ],
+ "rettinger": [
+  {
+   "id": "sf:privat-gravsted",
+   "endringer": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "begrunnelse": "Begge måleagentene i måling 3: gravplassloven § 20 første ledd («kan» ved «særlige grunner») er fritt skjønn, som askespredning etter andre ledd.",
+   "uklarhet": "Oppgaven er sentralisert til ett embete etter hovedinstruksen (utenfor korpus). Står sentraliseringen, er nasjonalt_lik riktig etter definisjonen."
+  },
+  {
+   "id": "fk:akvakultur-lokalitet",
+   "endringer": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "begrunnelse": "Begge måleagentene i måling 3: lokalitet «kan» klareres etter en avveining av arealinteresser (laksetildelingsforskriften § 8-3, akvakulturloven § 16); søkeren har ikke rettskrav.",
+   "uklarhet": "Pliktarten står som plikt; skjønnet taler for kompetanse (avgjørelse 3)."
+  }
+ ]
+}

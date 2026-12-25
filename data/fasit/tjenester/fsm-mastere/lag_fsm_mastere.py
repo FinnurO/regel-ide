@@ -24,7 +24,7 @@ MALING = json.load(open(HER / 'maling.json', encoding='utf-8')) if (HER / 'malin
 RR = HER / 'rettingsrunde'
 # [Ny, rettingsrunde 2] Etter måling 2 (nivå og skjemakobling under terskelen): svar-niva-2-*.json og svar-klynger-2.json. Senere runder går foran.
 RETT = {}
-for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json']:
+for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json']:
     if not _f.exists():
         continue
     for _r in json.load(open(_f, encoding='utf-8'))['rettinger']:
@@ -33,7 +33,7 @@ for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-ni
         _g['begrunnelse'] = (_g['begrunnelse'] + ' ' + _r['begrunnelse']).strip()
         _g['uklarhet'] = ' '.join(x for x in (_g['uklarhet'], _r.get('uklarhet')) if x) or None
 _K = {'rettinger': [], 'uklarheter': []}
-for _f in (RR / 'svar-klynger.json', RR / 'svar-klynger-2.json'):
+for _f in (RR / 'svar-klynger.json', RR / 'svar-klynger-2.json', RR / 'svar-klynger-3.json'):
     if _f.exists():
         _d = json.load(open(_f, encoding='utf-8'))
         _K['rettinger'] += _d['rettinger']
@@ -78,6 +78,16 @@ def noder_finnes(par):
 def malgruppe(c):
     m = R['malgruppe'].get(c.get('malgruppe') or 'null') or R['malgruppe']['null']
     return m['malgruppe'], m['teller']
+
+
+def maling_for(mid, hjemmel_usikker):
+    # [Ny, måling 3] Statusen per mål fra presisjon/samle_maling.py. En hjemmel som hviler på en kilde utenfor korpuset, er aldri sikker.
+    m = json.loads(json.dumps(MALING.get('per_master', {}).get(mid) or dict(hjemmel=dict(status='ikke_malt'), niva=dict(status='ikke_malt'),
+                                                                           formal_resultat=dict(status='ikke_malt'))))
+    if hjemmel_usikker:
+        m['hjemmel']['status'] = 'usikker'
+        m['hjemmel']['grunn'] = 'En kilde mangler i korpuset (avgjørelse 7).'
+    return m
 
 
 def n_skjema(rader, mal):
@@ -223,8 +233,7 @@ def lag(gk):
             betinget=None, vakter=[], sentralisert=sent, klynger=klynger_per_mal.get('master:' + c['id'], []),
             ytre_lister=[f"KOSTRA {c['ytre_lister']['kostra']}"] if (c.get('ytre_lister') or {}).get('kostra') else [],
             merknader=merknader, jurist_funn=c.get('jurist_funn', []),
-            maling=MALING.get('per_master', {}).get(c['id'], dict(hjemmel=dict(status='ikke_malt'), niva=dict(status='ikke_malt'),
-                                                                  formal_resultat=dict(status='ikke_malt'))),
+            maling=maling_for(c['id'], usikker),
             skjema=sum(len(r['raa_aktorer']) for r in skj), enheter_med_skjema=len({a for r in skj for a, _ in r['raa_aktorer']})))
 
     # ---------------- Tilleggstyper ----------------

@@ -1,0 +1,425 @@
+{
+ "agent": "e2",
+ "vurderinger": [
+  {
+   "id": "sf:helsekrav-petroleum",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Helsekravforskriften § 17 legg overprøvinga til Statsforvalteren i Rogaland for heile landet. Det er ingen heimel for regional forskrift, og når oppgåva ligg hos eitt embete, gir det ikkje variasjon. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:fisk-utsetting",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Utsettingsforskrifta § 2 fjerde ledd: fylkeskommunen «kan gi tillatelse». § 3 andre ledd: «andre vilkår» kan setjast. Dette er fritt skjønn. Forskriftsheimelen i lakse- og innlandsfiskloven § 10 andre ledd ligg hos departementet/Miljødirektoratet, ikkje hos fylkeskommunen. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:vaksne-vgo",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 18-3 og § 18-6 gir rett etter nasjonale vilkår. Forskriftsheimelen i § 18-3 fjerde ledd ligg hos departementet. Opplæringsforskrifta §§ 13-3 og 13-4 gir ei fast inntaksrekkjefølgje, og dei har ingen lokal forskrift tilsvarande § 4-5 eller § 7-2. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:teieplikt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Etter strpl. § 118 første ledd tredje punktum og tvisteloven § 22-3 andre ledd kan samtykke «bare nektes» på nærmare oppgitte, lovbundne vilkår. Det finst inga regional forskrift. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:partistotte",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Partiloven §§ 12 og 13 gir støtte etter faste nasjonale kriterium: likt kronebeløp per stemme og 4 %-grensa. Statsforvaltaren utbetaler berre. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:vergemal-voksen",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vergemålsloven § 20 har nasjonale vilkår (behov, årsak og samtykke). Statsforvaltaren er lokal vergemålsmyndigheit etter § 4 og § 6, men har ingen forskriftsheimel. Det som står att, er vanleg forvaltningsskjønn. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:drosjeloyve",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Yrkestransportlova § 9 tredje ledd: løyvestyresmakta (fylkeskommunen) «kan» påby utsleppsgrense og fastset forskrift om denne. § 9 b første ledd: fylkeskommunen «fastset avgjerda om bruk av einerett i forskrift». Begge er valfrie, så nivået er regional forskrift mogleg, og heimelen er riktig oppgitt."
+   }
+  },
+  {
+   "id": "fk:vgo-ppt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 11-13 pålegg tenesta og fastset oppgåvene. Forskriftsheimelen i fjerde ledd ligg hos departementet. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:privatist",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 23-1 og opplæringsforskrifta §§ 9-26 og 9-27 gir nasjonale reglar. Fylkeskommunen peikar berre ut kvar oppmeldinga skal skje (organisering). Prøveavgifta er pris og blir dessutan fastsett av Stortinget. Det finst inga regional forskrift. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:ekteskap-slekt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 3 første ledd tredje punktum: statsforvaltaren «kan gi samtykke … dersom sterke grunner taler for det». Dette er eit kan-vedtak med fritt skjønn hos alle embeta, og det finst ingen forskriftsheimel. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "sf:skilsmisse",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven §§ 21 og 22: «Hver av ektefellene kan kreve skilsmisse» når fristane er oppfylte, så søkjaren har rettskrav. § 27 legg saka til statsforvaltaren, og det finst inga regional forskrift. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:kantvegetasjon",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vannressursloven § 11 tredje ledd: vassdragsmyndigheita «kan i særlige tilfelle frita». Det er eit kan-vedtak med reelt skjønn og ingen heimel for regional forskrift. At kommunen fastset breidda etter andre ledd, er ikkje regional forskrift frå statsforvaltaren. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:godkjenning-bestatt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskrifta § 5-11 første og andre ledd: søknaden «skal godkjennast» dersom opplæringa er likeverdig. § 14-6 gjeld det same for vaksne, og forskriftsheimelen i oppll. § 5-4 tredje ledd ligg hos departementet. Søkjaren har rettskrav etter nasjonale vilkår. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:veg-skilt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Skiltforskriften § 29 nr. 1: vegmyndigheita «kan treffe vedtak» om andre offentlege trafikkskilt. Det er eit kan-vedtak, og det finst ingen heimel for regional forskrift. Eigendelen etter §§ 38 og 39 er pris og tel ikkje. Regionalt skjønn. Merknad til mål 1: etter korpusteksten av § 29 nr. 1 har Statens vegvesen vedtaksmynde også for fylkesveg."
+   }
+  },
+  {
+   "id": "sf:reindriftsmelding",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Reindriftsloven § 18 andre ledd gir forskriftsheimelen til departementet. Meldingsforskrifta §§ 2–5 har nasjonale krav og frist. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:ekteskap-verjemal",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 2: statsforvaltaren kan gi løyve «hvis det ikke er rimelig grunn for nektelsen». Det er ein rettsleg standard som bind avgjerda og lèt lite rom for fritt skjønn, og det finst ingen forskriftsheimel. Nasjonalt lik kan forsvarast."
+   }
+  },
+  {
+   "id": "sf:skogfond",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Skogfondsforskrifta § 14 fjerde ledd: rentemidlar «kan brukast» til tilskot. Etter § 15 andre ledd lagar statsforvaltaren sitt eige budsjett for fylket sine rentemidlar. Det gir tildeling etter eigne prioriteringar, men heimelen er ikkje ein regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:kystsel",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Selforskrifta § 6 sjette ledd: «Fylkeskommunen kan fastsette maksimalkvoter per jeger innenfor et nærmere angitt område.» Det er ein generell regel for eit område og dermed forskrift i realiteten (fvl. § 2 første ledd bokstav c). Han er valfri, så nivået er regional forskrift mogleg. Det står ikkje uttrykkeleg «forskrift» i teksten, så vurderinga byggjer på innhaldet."
+   }
+  },
+  {
+   "id": "fk:fagprove",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskrifta §§ 9-55 til 9-67 er nasjonale reglar for prøva. Fylkeskommunen organiserer og avgjer tilrettelegging (§ 9-62), men har ingen heimel for regional forskrift. Prøveavgifta er pris. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:laerebedrift",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 7-5 første ledd: fylkeskommunen «skal godkjenne» lærebedrifter som oppfyller krava i § 7-6, så søkjaren har rettskrav. Forskriftsheimlane i §§ 7-5, 7-9 og 7-12 ligg hos departementet. Opplæringsforskrifta §§ 6-13 og 6-18 har nasjonale vilkår. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:dokumentasjon",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 5-4 andre ledd: departementet gir forskrift om dokumentasjon. Opplæringsforskrifta §§ 9-51 og 9-54 gir nasjonale reglar om vitnemål og fag- og sveinebrev. Fylkeskommunen utferdar berre dokumenta og har inga regional forskrift. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:veg-avkjorsel",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Veglova § 40 andre ledd er eit løyve med skjønn. Etter § 9 andre ledd andre punktum kan fylkeskommunen «i forskrift» leggje vegstyremakta til Statens vegvesen og kommunen, og § 11 femte ledd gjer då fylkeskommunen til klageinstans. Det er heimel til å leggje myndigheita til eit anna organ ved forskrift. Regional forskrift mogleg, og heimelen er riktig oppgitt."
+   }
+  },
+  {
+   "id": "fk:ruteloyve",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Yrkestransportlova § 13 andre ledd og §§ 6 og 7 gir behovsprøvd løyve, altså skjønn. Fylkeskommunen har ingen heimel for regional forskrift. Overføring til kommunen skjer ved vedtak av Kongen i statsråd (lov om overføring av ansvar for kollektivtransport § 2), og det er ikkje regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:tannhelse-vaksne",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tannhelsetjenesteloven § 1-3 andre ledd: Den offentlige tannhelsetjenesten «kan» yte tenester til vaksne mot betaling. Om og i kva omfang er fritt skjønn. «Etter fylkeskommunens bestemmelser» gjeld betalinga, altså pris, som ikkje tel. Forskriftsheimelen ligg hos departementet. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:friluftsliv",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Friluftslivsforskrifta § 1: fylkeskommunen fordeler statlege tilskotsmidlar, og etter § 3 gir han fråsegn og avgjer saker om sikra område. Tildelinga skjer etter eigne prioriteringar, og fylkeskommunen har ingen heimel for regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:laerlingtilskudd",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 7-8: fylkeskommunen «skal gi» godkjende lærebedrifter tilskot. Opplæringsforskrifta § 6-15: tilskotet blir betalt etter retningslinjer og satsar fastsette av departementet. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:vgo-inntak",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskrifta § 4-5 første ledd: «Fylkeskommunen skal fastsetje ei lokal forskrift om inntak» med mellom anna inntaksområde og særskilde inntakskrav. Det er eit pålegg om regional forskrift, og forskrifta er gitt med heimel i oppll. § 5-1 sjuande ledd. Regional forskrift påkravd, og heimelen er riktig oppgitt."
+   }
+  },
+  {
+   "id": "fk:vgo-bortvising-skolebyte",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 13-1 første ledd og § 20-4 første ledd: fylkeskommunen «kan fastsetje i forskrift» (skolereglar etter § 10-7 og ordensreglar etter § 20-3) at elevar og deltakarar kan visast bort. Skolereglar er påbodne etter § 10-7, men om bortvising skal vere mogleg, er valfritt, så sterkaste nivå er mogleg. Heimelen er riktig oppgitt."
+   }
+  },
+  {
+   "id": "sf:tilsyn-kommune",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommuneloven §§ 30-3 og 30-4: statsforvaltaren «kan» krevje opplysningar og gi pålegg. Kva for tilsyn som blir gjennomførte, blir prioritert av kvart embete. Det finst ingen heimel for regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:tilretteleggingsmidler-landbruk",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om regionale tilretteleggingsmidler §§ 2 og 3: tilskot «kan gis». § 1 viser til føringar frå det regionale partnarskapet, og etter § 9 gjer fylkeskommunen vedtaket. Tildelinga skjer etter eigne prioriteringar, og fylkeskommunen har ingen heimel for regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:kml-automatisk-freda",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kulturminneloven § 8 første ledd: myndigheita «avgjør … om og i tilfelle på hvilken måte tiltaket kan iverksettes». Det er reelt skjønn og ingen rettskrav. Myndigheita ligg hos fylkeskommunen etter myndigheitsforskrifta § 3 andre ledd, og fylkeskommunen har inga regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "sf:skogfond-fritak",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Skogbrukslova § 14 tredje ledd: statsforvaltaren «kan frita» dersom det er urimeleg å krevje innbetaling. Det er eit kan-vedtak med skjønn, og statsforvaltaren har inga regional forskrift (forskriftsheimelen i femte ledd ligg hos departementet). Regionalt skjønn."
+   }
+  },
+  {
+   "id": "sf:verneomrade",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Etter definisjonen blir påkravd-nivået også brukt når Kongen gir verneforskrift for kvart område. Dispensasjon etter naturmangfoldloven § 48 skjer innanfor den enkelte verneforskrifta, og § 62 gjer Kongen til øvste myndigheit. Etiketten «områdeforskrift fra Kongen» og heimelen er riktig oppgitte."
+   }
+  },
+  {
+   "id": "sf:utenlandske-treslag",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om utsetting av utenlandske treslag § 7: tillating «kan gis» på føremålstenlege vilkår. Det er skjønn, og etter § 4 og delegeringa har statsforvaltaren inga regional forskrift. Naturmangfoldloven § 30 andre ledd gir forskriftsheimelen til Kongen. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:akvakultur-lokalitet",
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Laksetildelingsforskriften § 8-3 og andre arter-forskriften § 7: lokalitet «kan klareres» dersom mellom anna «det er foretatt en avveining av arealinteresser». Akvakulturloven § 16 krev at fylkeskommunen vektlegg alternativ og annan bruk av området. Det er ei reell interesseavveging, og søkjaren har ikkje rettskrav når vilkåra er oppfylte. Nivået bør vere regionalt skjønn, ikkje nasjonalt lik. Fylkeskommunen har ingen heimel for regional forskrift; forskriftsheimlane i §§ 6 og 16 ligg hos departementet."
+   }
+  },
+  {
+   "id": "fk:kollektiv",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Yrkestransportlova § 22 første ledd gjeld rutetransport som fylkeskommunen «vil opprette eller halde oppe». Omfang og tilbod blir prioriterte etter eigne planar og midlar, og etter femte ledd fastset fylkeskommunen kontraktsform. Takstar er pris og tel ikkje. Fylkeskommunen har ingen heimel for regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "sf:fremtidsfullmakt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vergemålsloven § 84 første og andre ledd: stadfesting «skal skje» når vilkåra er oppfylte, med uttømmande unntak. Søkjaren har rettskrav, og forskriftsheimelen i femte ledd ligg hos Kongen. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:produksjonssvikt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Produksjonssviktforskrifta §§ 2 og 3 har nasjonale vilkår. Etter § 11 fjerde ledd gir Landbruksdirektoratet reglane for utmåling, og dispensasjon ligg hos direktoratet. «Kan gis» blir i praksis praktisert som ei rettsordning. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:kml-dispensasjon",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kulturminneloven § 15a og § 19 tredje ledd: «kan i særlige tilfelle gjøre unntak». Det er eit kan-vedtak med fritt skjønn, og myndigheita ligg hos fylkeskommunen etter myndigheitsforskrifta § 3 fjerde ledd. Fylkeskommunen har inga regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "sf:anerkjenne-ekteskap",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 18 b tredje ledd og § 18 c andre ledd er kan-vedtak («sterke grunner»), men forskrift 2024/3300 § 2 legg alle saker til Statsforvalteren i Østfold, Buskerud, Oslo og Akershus. Når oppgåva ligg hos eitt embete for heile landet, gir det ikkje variasjon. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Helse- og omsorgstjenesteloven § 9-8: statsforvaltaren «skal» overprøve vedtaka og prøve alle sider av saka etter dei nasjonale vilkåra i kapittel 9. § 9-11 gir klage. Statsforvaltaren har ingen heimel for regional forskrift. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:grensejustering",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Inndelingslova § 6: Kongen «gjer vedtak» om grensejustering, og etter § 9 avgjer departementet om utgreiing skal setjast i gang. Lova har ingen materielle vilkår, så vedtaket er fritt skjønn, og den delegerte mynda ligg hos kvart embete. Det finst ingen heimel for regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "sf:tilsynssak-helse",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Pasient- og brukerrettighetsloven § 7-4 gir rett til vurdering, og etter § 7-4 a «skal» statsforvaltaren vurdere anmodninga mot nasjonale lovkrav. Valet av korleis saka blir følgd opp er saksbehandlingsskjønn. Forskriftsheimelen i § 7-4 a sjuande ledd ligg hos departementet. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:trossamfunn",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Trossamfunnsloven § 4 og § 5 første ledd: registrerte samfunn «kan kreve tilskudd» etter nasjonal sats. Nekting etter § 6 er styrt av trossamfunnsforskriften §§ 6 og 11 («særlig vekt», «skal … fullt ut nektes»). Kongen gir forskrifta. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:skoleskyss",
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Opplæringsforskrifta § 8-2 første ledd: «kan fylkeskommunen gi forskrift om ei rabattordning med subsidierte reisekort for ungdom framfor å tilby gratis skyss eller full skyssgodtgjersle etter opplæringslova § 9-1». Heimelen i lova er § 9-1 femte ledd. Ein elev i eitt fylke kan dermed få gratis skyss, og ein elev i eit anna fylke berre rabattert reisekort. Det endrar innhaldet i ytinga, ikkje berre prisen. Nivået skal vere regional forskrift mogleg, med heimel i opplæringsforskrifta § 8-2 jf. oppll. § 9-1 femte ledd."
+   }
+  },
+  {
+   "id": "sf:rovvilt-erstatning",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Naturmangfoldloven § 19: staten yter «full erstatning» etter forskrift frå Kongen. Rovviltforskrifta § 3 og tamreinforskrifta § 3: søkjaren har «krav på»/«rett til» erstatning. Statsforvaltaren behandlar og betaler ut. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:drosjesentral",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Yrkestransportlova § 9 c første ledd: løyve «skal tildelast søkjarar som oppfyller krava i § 4 andre ledd bokstav a til c». Søkjaren har rettskrav. § 9 b og § 9 tredje ledd gjeld drosjeløyva, ikkje sentralløyvet. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:kml-undersoking",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kulturminneloven § 9: undersøkingsplikt og fråsegn innan tre månader etter nasjonale reglar, og forskriftsheimelen i fjerde ledd ligg hos departementet. Kostnadsregelen i § 10 er pris. Vurderinga er fagleg, og fylkeskommunen har inga regional forskrift. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "fk:veg-bruk",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Veglova § 57 andre og tredje ledd: løyve frå vegstyremakta, med skjønn. Etter § 9 andre ledd andre punktum kan fylkeskommunen i forskrift leggje vegstyremakta til Statens vegvesen og kommunen, med fylkeskommunen som klageinstans etter § 11 femte ledd. Regional forskrift mogleg, og heimelen er riktig oppgitt."
+   }
+  },
+  {
+   "id": "fk:veg-byggegrense",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Veglova § 29 tredje og fjerde ledd: fylkeskommunen kan for særskilt fastsette strekningar setje byggegrensa mellom 15 og 50 meter. Det er ein generell regel for ein strekning og dermed forskrift i realiteten. I tillegg kjem § 9 andre ledd andre punktum. Løyve etter § 30 er skjønn. Regional forskrift mogleg, og heimelen er riktig oppgitt."
+   }
+  },
+  {
+   "id": "fk:formidling",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskrifta § 7-2 første ledd: «Fylkeskommunen skal fastsetje ei lokal forskrift om formidling». Det er eit pålegg om regional forskrift for denne tenesta. Regional forskrift påkravd, og heimelen er riktig oppgitt."
+   }
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Forurensningsloven § 11 første ledd: forureiningsmyndigheita «kan» gi løyve, og etter femte ledd skal fordelar og ulemper vegast. Det er reelt skjønn. I korpuset finn eg ingen heimel som gir statsforvaltaren regional forskriftsmakt; § 11 tredje ledd føreset delegering som ikkje kan kontrollerast, sidan forurensningsforskriften kap. 41 ikkje er i korpuset. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "sf:ekteskap-forlovarar",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 7 bokstav j siste punktum: «I særlige tilfeller kan statsforvalteren gi samtykke». Det er eit kan-vedtak med skjønn hos alle embeta, og det finst ingen forskriftsheimel. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:laerekontrakt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 7-2 og § 7-3: kontrakten «skal godkjennast» etter nasjonale krav, og forskriftsheimelen i § 7-2 femte ledd ligg hos departementet. Godkjenning av avvikande løp (§ 7-2 fjerde ledd, opplæringsforskrifta § 6-3) er eit avgrensa unntak innanfor nasjonale rammer. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:ekteskap-tidlegare",
+   "niva": {
+    "svar": "usikker",
+    "begrunnelse": "Ekteskapsloven § 4 andre ledd: statsforvaltaren «kan … gi tillatelse … når særlige grunner taler for det». Det isolert sett gir regionalt skjønn. Men etter siste punktum er det departementet som «fastsetter hvilke statsforvaltere som skal behandle slike begjæringer». Er saksfeltet samla hos eitt embete, slik det er gjort for § 18 b i forskrift 2024/3300 § 2, blir det nasjonalt lik. Fastsetjinga finn eg ikkje i korpuset."
+   }
+  },
+  {
+   "id": "fk:praksiskandidat",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 23-2: den som har praksis som er 25 % lengre enn opplæringsløpet, kan melde seg opp, og fylkeskommunen avgjer om praksisen kan godkjennast etter dette nasjonale kravet (opplæringsforskrifta §§ 9-56 og 9-58). Fylkeskommunen har inga regional forskrift. Unntaket for kortare praksis «i særlege tilfelle» er eit avgrensa dispensasjonsskjønn. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:askespredning",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Gravplassloven § 20 andre ledd: statsforvaltaren «kan» gi løyve og «kan sette vilkår». Det er eit kan-vedtak, og det finst ingen heimel for regional forskrift. Regionalt skjønn."
+   }
+  },
+  {
+   "id": "fk:veg-reklame",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Veglova § 33 andre og femte ledd: løyve «kan gjevast» etter vurdering av trafikkfare, og fylkeskommunen avgjer for fylkesveg. Etter § 9 andre ledd andre punktum kan fylkeskommunen i forskrift leggje vegstyremakta til Statens vegvesen og kommunen, jf. § 11 femte ledd. Regional forskrift mogleg, og heimelen er riktig oppgitt."
+   }
+  },
+  {
+   "id": "sf:representant-ema",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Utlendingsloven § 98 b første ledd: statsforvaltaren «skal oppnevne en representant» straks vilkåra i § 98 a er oppfylte. Det er ei lovbunden plikt, og statsforvaltaren har ingen heimel for regional forskrift. Nasjonalt lik."
+   }
+  },
+  {
+   "id": "sf:privat-gravsted",
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Gravplassloven § 20 første ledd: «Når særlige grunner foreligger, kan statsforvalteren gi tillatelse», og statsforvaltaren «kan sette vilkår». Det er eit kan-vedtak med reelt skjønn, og søkjaren har ikkje rettskrav. Nivået bør vere regionalt skjønn, ikkje nasjonalt lik. Pliktarten er òg sett til kompetanse, og askespreiing etter andre ledd i same paragraf er klassifisert som regionalt skjønn."
+   }
+  }
+ ]
+}

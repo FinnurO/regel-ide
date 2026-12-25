@@ -2080,10 +2080,8 @@
    "handling_id": "f937cb22-c8f9-4c3d-a1a3-044cd3c88f41",
    "navn": "Nettundervisning ved Trysil videregående skole",
    "klynge": "nettundervisning ved trysil videregående skole",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:nettundervisning ved trysil videregående skole"
+   "mal": [],
+   "regel": "fjernet:nettundervisning ved trysil videregående skole"
   },
   {
    "handling_id": "2f23f11d-b539-444c-8bf3-f874706137d9",
@@ -2816,10 +2814,8 @@
    "handling_id": "a103f6ce-4e50-4d86-8a36-f909fff2ecaa",
    "navn": "Refusjon av reisepenger og periodekort",
    "klynge": "refusjon av reisepenger og periodekort",
-   "mal": [
-    "fk:kollektiv"
-   ],
-   "regel": "klynge:refusjon av reisepenger og periodekort"
+   "mal": [],
+   "regel": "fjernet:refusjon av reisepenger og periodekort"
   },
   {
    "handling_id": "c14d81ec-3f66-425d-93f9-977cc5033171",
@@ -3134,10 +3130,8 @@
    "handling_id": "59f4e6d2-f346-4133-8f23-12f915f77a13",
    "navn": "Samtykkeerklæring - tilrettelegging og opplæring ved Mosjøen vgs",
    "klynge": "samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs",
-   "mal": [
-    "fk:vgo-tilrettelegging"
-   ],
-   "regel": "klynge:samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs"
+   "mal": [],
+   "regel": "fjernet:samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs"
   },
   {
    "handling_id": "2dc6793a-cba7-4e6d-aeb1-1da5dca5b56d",

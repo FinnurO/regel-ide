@@ -1,0 +1,2813 @@
+{
+ "skjemakobling_per_gruppe": {
+  "fylkeskommune": {
+   "riktige": 36,
+   "n": 41,
+   "presisjon": 0.878,
+   "wilson95": [
+    0.745,
+    0.947
+   ],
+   "over_terskel": false
+  },
+  "statsforvalter": {
+   "riktige": 18,
+   "n": 19,
+   "presisjon": 0.947,
+   "wilson95": [
+    0.754,
+    0.991
+   ],
+   "over_terskel": false
+  }
+ },
+ "beskrivelse": "Gjeldende måling per mål (docs/42 §7). Riktig = begge agentene sier riktig; usikker teller som feil. Wilson 95 %; terskel 0,9 og nedre grense 0,8.",
+ "mal": {
+  "hjemmel": {
+   "runde": "2",
+   "riktige": 58,
+   "n": 60,
+   "presisjon": 0.967,
+   "wilson95": [
+    0.886,
+    0.991
+   ],
+   "over_terskel": true
+  },
+  "formal_resultat": {
+   "runde": "2",
+   "riktige": 57,
+   "n": 60,
+   "presisjon": 0.95,
+   "wilson95": [
+    0.863,
+    0.983
+   ],
+   "over_terskel": true
+  },
+  "niva": {
+   "runde": "3",
+   "riktige": 55,
+   "n": 60,
+   "presisjon": 0.917,
+   "wilson95": [
+    0.819,
+    0.964
+   ],
+   "over_terskel": true
+  },
+  "skjemakobling": {
+   "runde": "3",
+   "riktige": 54,
+   "n": 60,
+   "presisjon": 0.9,
+   "wilson95": [
+    0.799,
+    0.953
+   ],
+   "over_terskel": false
+  }
+ },
+ "historikk": {
+  "1": {
+   "mastere": {
+    "hjemmel": {
+     "riktige": 34,
+     "n": 60,
+     "presisjon": 0.567,
+     "wilson95": [
+      0.441,
+      0.684
+     ],
+     "over_terskel": false
+    },
+    "niva": {
+     "riktige": 40,
+     "n": 60,
+     "presisjon": 0.667,
+     "wilson95": [
+      0.541,
+      0.773
+     ],
+     "over_terskel": false
+    },
+    "formal_resultat": {
+     "riktige": 32,
+     "n": 60,
+     "presisjon": 0.533,
+     "wilson95": [
+      0.409,
+      0.654
+     ],
+     "over_terskel": false
+    }
+   },
+   "skjema": {
+    "riktige": 44,
+    "n": 60,
+    "presisjon": 0.733,
+    "wilson95": [
+     0.61,
+     0.829
+    ],
+    "over_terskel": false
+   }
+  },
+  "2": {
+   "mastere": {
+    "hjemmel": {
+     "riktige": 58,
+     "n": 60,
+     "presisjon": 0.967,
+     "wilson95": [
+      0.886,
+      0.991
+     ],
+     "over_terskel": true
+    },
+    "niva": {
+     "riktige": 52,
+     "n": 60,
+     "presisjon": 0.867,
+     "wilson95": [
+      0.758,
+      0.931
+     ],
+     "over_terskel": false
+    },
+    "formal_resultat": {
+     "riktige": 57,
+     "n": 60,
+     "presisjon": 0.95,
+     "wilson95": [
+      0.863,
+      0.983
+     ],
+     "over_terskel": true
+    }
+   },
+   "skjema": {
+    "riktige": 54,
+    "n": 60,
+    "presisjon": 0.9,
+    "wilson95": [
+     0.799,
+     0.953
+    ],
+    "over_terskel": false
+   }
+  },
+  "3": {
+   "mastere": {
+    "niva": {
+     "riktige": 55,
+     "n": 60,
+     "presisjon": 0.917,
+     "wilson95": [
+      0.819,
+      0.964
+     ],
+     "over_terskel": true
+    }
+   },
+   "skjema": {
+    "riktige": 54,
+    "n": 60,
+    "presisjon": 0.9,
+    "wilson95": [
+     0.799,
+     0.953
+    ],
+    "over_terskel": false
+   }
+  }
+ },
+ "per_master": {
+  "fk:akvakultur": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:akvakultur-lokalitet": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "usikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
+   }
+  },
+  "fk:dokumentasjon": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:drosjeloyve": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:drosjesentral": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:fagprove": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:fagskole": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:fisk-utsetting": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:formidling": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:friluftsliv": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:godkjenning-bestatt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:innlandsfisk-uttak": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:integrering-norsk": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:karriere": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:kml-automatisk-freda": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:kml-dispensasjon": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:kml-tilskudd-freda": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:kml-undersoking": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:kollektiv": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:kystsel": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:laerebedrift": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:laerekontrakt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:laerlingtilskudd": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:opplaering-institusjon": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:ot": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:praksiskandidat": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:privatist": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:realkompetanse": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:ruteloyve": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:skoleskyss": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "usikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
+   },
+   "niva": {
+    "status": "usikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:tannhelse-prioritert": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:tannhelse-vaksne": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:tilretteleggingsmidler-landbruk": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vaksne-utan-rett": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vaksne-vgo": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vassdrag-tiltak": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:veg-avkjorsel": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:veg-bruk": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:veg-byggegrense": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:veg-leidning": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:veg-reklame": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "usikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:veg-skilt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-bortvising-skolebyte": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-bustad": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-innforing": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-inntak": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-ito": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-overgang": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-ppt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-samisk": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-skolemiljo": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-sprak": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-teiknsprak-punktskrift": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-tilrettelegging": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "fk:vgo-vurdering": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:anerkjenne-ekteskap": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:askespredning": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:avfallsanlegg": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:eksamen-utland": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:ekteskap-forlovarar": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:ekteskap-slekt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:ekteskap-tidlegare": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "usikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:ekteskap-verjemal": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:foreldreavtale-tvangskraft": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:forerkort-helse": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:forliksrad": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:forurensning-tillatelse": {
+   "hjemmel": {
+    "status": "usikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:fremtidsfullmakt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:fri-sakforsel": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:fritak-framandsprak": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:fritt-rettsrad": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:gravplass-styring": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:grensejustering": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:helsekrav-petroleum": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:innlandsfisk-loyve": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:kantvegetasjon": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:kommunal-garanti": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:laksefiske": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "usikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:lovlighetskontroll": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:melding-bransje": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:partistotte": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:privat-gravsted": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "usikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
+   }
+  },
+  "sf:produksjonssvikt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:reindriftsmelding": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:representant-ema": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:rovvilt-erstatning": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:rovvilt-ftt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:separasjon": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:siidaandel": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:skadefelling": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:skilsmisse": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:skogfond": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:skogfond-fritak": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:skolemiljo-handheving": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:teieplikt": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:tilskudd-natur": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:tilsyn-forurensning": {
+   "hjemmel": {
+    "status": "usikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:tilsyn-institusjon": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:tilsyn-kommune": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:tilsynssak-helse": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:trossamfunn": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:tvang-hol9": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:ugyldig-ekteskap-godkjenning": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:utenlandske-treslag": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:utl-skilsmisse": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:utsetting-fisk": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:vassdrag-tiltak": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:vergemal-mindrearig": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:vergemal-voksen": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "usikker",
+    "runde": "2",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:verneomrade": {
+   "hjemmel": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "2",
+    "i_utvalget": false,
+    "begge_riktig": null,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "3",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  }
+ },
+ "fk": {
+  "mal": {
+   "hjemmel": {
+    "runde": "2",
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "formal_resultat": {
+    "runde": "2",
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "niva": {
+    "runde": "3",
+    "riktige": 55,
+    "n": 60,
+    "presisjon": 0.917,
+    "wilson95": [
+     0.819,
+     0.964
+    ],
+    "over_terskel": true
+   },
+   "skjemakobling": {
+    "runde": "3",
+    "riktige": 54,
+    "n": 60,
+    "presisjon": 0.9,
+    "wilson95": [
+     0.799,
+     0.953
+    ],
+    "over_terskel": false
+   }
+  }
+ },
+ "sf": {
+  "mal": {
+   "hjemmel": {
+    "runde": "2",
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "formal_resultat": {
+    "runde": "2",
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "niva": {
+    "runde": "3",
+    "riktige": 55,
+    "n": 60,
+    "presisjon": 0.917,
+    "wilson95": [
+     0.819,
+     0.964
+    ],
+    "over_terskel": true
+   },
+   "skjemakobling": {
+    "runde": "3",
+    "riktige": 54,
+    "n": 60,
+    "presisjon": 0.9,
+    "wilson95": [
+     0.799,
+     0.953
+    ],
+    "over_terskel": false
+   }
+  }
+ }
+}
