@@ -101,6 +101,7 @@ builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 
 builder.Services.AddScoped<SkjemaAktorHjemmelTjeneste>(); // [Ny, oppdraget 2026-12-23, docs/40]
 builder.Services.AddScoped<KommuneskjemaDomeneretting>(); // [Ny, kilde 5, docs/40 §8: Herøy-skjemaene]
 builder.Services.AddScoped<KommunemasterTjeneste>(); // [Ny, kommunale mastertjenester 2026-12-24, docs/41]
+builder.Services.AddScoped<GruppemasterTjeneste>(); // [Ny, byggesaken 2026-12-25, docs/42] fylkeskommunene og statsforvalterne
 builder.Services.AddScoped<KommunaltReglementImport>(); // [Ny, barnehagedemoen PR 6]
 builder.Services.AddScoped<KommunaltOrganImport>(); // [Ny, barnehagedemoen PR 6] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
@@ -4758,6 +4759,46 @@ app.MapGet("/api/kommunetjenester/kommuner/{virksomhetId:guid}", async (Guid vir
     .WithName("KommunensTjenester")
     .WithSummary("Kommunale mastertjenester (docs/41): kommunens lovpålagte tjenester og tilleggstjenester (instansene), og hvor mange lovpålagte " +
         "mastere som gjelder kommunen uten egen instans.");
+
+// [Ny, byggesaken 2026-12-25, docs/42] Felles mastertjenester for fylkeskommunene og statsforvalterne: data/fasit/tjenester/<nivå>-mastere.json og
+// skjemaene i fsm-mastere/skjema-<nivå>.json (fra rapporten for skjemakoblingen). Rekkefølgen: POST /api/fasit/kantfil/import?fil=fsm-klager →
+// kommunemasterne → fylkeskommune/mastere → statsforvalter/mastere → instanser. Tørrkjøring er standard (?skriv=true skriver); idempotent.
+Masteroppsett? Gruppeoppsett(string niva) => niva is "fylkeskommune" or "statsforvalter" ? Masteroppsett.For(niva) : null;
+
+app.MapPost("/api/gruppetjenester/{niva}/mastere", async (string niva, bool? skriv, HttpRequest request, RegelIdeDbContext db, GruppemasterTjeneste tjeneste,
+        IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        if (Gruppeoppsett(niva) is not { } o) return Results.BadRequest(new { feil = "Nivået er fylkeskommune eller statsforvalter." });
+        var mappe = KommunemasterMappe(konfig, miljo);
+        var fil = Path.Combine(mappe, o.Fasitfil);
+        if (!File.Exists(fil)) return Results.BadRequest(new { feil = $"Fant ikke fasitfila ({fil})." });
+        return Results.Ok(await tjeneste.MastereAsync(o, KommunemasterTjeneste.Les(fil), GruppemasterTjeneste.LesTillegg(fil), mappe, skriv == true, bruker.Navn, ct));
+    })
+    .WithName("GruppemastereImport")
+    .WithSummary("Mastertjenester for fylkeskommunene eller statsforvalterne (docs/42): masterne og tilleggstypene fra <nivå>-mastere.json, statsforvalteren " +
+        "som klageinstans på førsteinstansens master (tjeneste_premisser) og instansene for sentraliserte oppgaver. Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
+
+app.MapPost("/api/gruppetjenester/{niva}/instanser", async (string niva, bool? skriv, HttpRequest request, RegelIdeDbContext db, GruppemasterTjeneste tjeneste,
+        IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        if (Gruppeoppsett(niva) is not { } o) return Results.BadRequest(new { feil = "Nivået er fylkeskommune eller statsforvalter." });
+        var mappe = KommunemasterMappe(konfig, miljo);
+        var fil = Path.Combine(mappe, o.Fasitfil);
+        var skjemafil = Path.Combine(mappe, "fsm-mastere", $"skjema-{o.Forvaltningsniva}.json");
+        if (!File.Exists(fil) || !File.Exists(skjemafil)) return Results.BadRequest(new { feil = $"Fant ikke fasitfila ({fil}) eller skjemalista ({skjemafil})." });
+        var fasit = KommunemasterTjeneste.Les(fil);
+        var (direkte, grunn) = KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, fasit.Presisjon);
+        return Results.Ok(await tjeneste.InstanserAsync(o, fasit, GruppemasterTjeneste.LesTillegg(fil), KommunemasterTjeneste.LesSkjema(skjemafil), direkte, grunn,
+            skriv == true, bruker.Navn, ct));
+    })
+    .WithName("GruppeinstanserFraSkjema")
+    .WithSummary("Mastertjenester for fylkeskommunene eller statsforvalterne (docs/42): instans per virksomhet × master der virksomheten har skjema. Over " +
+        "presisjonsterskelen kobles skjemaet direkte; ellers blir det et forslag. Sentraliserte oppgaver får ikke instans hos andre embeter. " +
+        "Tørrkjøring er standard, ?skriv=true skriver; idempotent.");
 
 // [Ny, oppdraget 2026-12-23, kilde 4, docs/40 §10] Ressursregisteret og skjemaoversikten i Altinn til handlinger, etter importplanen
 // (data/fasit/skjema/import/altinn/importplan.json). Kjøres før skjemakoblingen for altinn_ressurs og altinn_skjemaoversikt.

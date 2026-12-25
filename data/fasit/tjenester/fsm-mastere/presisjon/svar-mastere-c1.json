@@ -1,0 +1,905 @@
+{
+ "agent": "c1",
+ "vurderinger": [
+  {
+   "id": "sf:kantvegetasjon",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "vannressursloven § 11 tredje ledd («kan i særlige tilfelle frita») er bærende; statsforvalteren er vassdragsmyndighet etter § 11 ved forskrift 2025/1739 kap. II (jf. § 64 første ledd), oppfølging delegert ved forskrift 2025/2429. Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan i særlige tilfelle frita» i § 11 tredje ledd gir fritt skjønn uten hjemmel for regional forskrift, så det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet følger § 11 første ledd (motvirke avrenning, levested). Resultatet er fritak med vilkår eller avslag, og målgruppen er grunneiere og tiltakshavere."
+   }
+  },
+  {
+   "id": "sf:laksefiske",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Sjøforskriften § 6 første ledd og vassdragsforskriften § 5 første ledd («kan statsforvalteren ... gi tillatelse») og § 7 dekker det. Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vassdragsforskriften § 7 andre ledd («kan fastsette regler for fiske etter innlandsfisk på anadrom strekning») og tredje ledd (fredningssoner) gir statsforvalteren hjemmel for regionale regler, så forskrift er mulig."
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Resultatet beskriver myndighetens egen aktivitet: fastsetting av grensen for anadrom strekning (§ 7 første ledd), regionale fiskeregler og uttak av rømt fisk av eget tiltak (§ 5 andre ledd, § 6 andre ledd, «regnes ikke som enkeltvedtak»). Det er ikke det brukeren får. Brukerresultatet er bare tillatelse til annet fiske eller avslag."
+   }
+  },
+  {
+   "id": "sf:ekteskap-tidlegare",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 4 andre ledd tredje punktum: «kan ... gi tillatelse ... når særlige grunner taler for det». Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "usikker",
+    "begrunnelse": "§ 4 andre ledd er et «kan»-vedtak med «særlige grunner», altså fritt skjønn, som ellers gir regionalt skjønn (jf. § 7 j som er satt til regionalt skjønn). Nasjonalt lik kan bare forsvares hvis departementet har lagt sakene til ett embete for hele landet (§ 4 siste punktum), og den fastsettelsen finner jeg ikke i korpuset."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat (tillatelse eller avslag) og målgruppe stemmer med § 4 andre ledd."
+   }
+  },
+  {
+   "id": "sf:eksamen-utland",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskriften § 9-35: Statsforvalteren i Agder «kan innvilge». Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppgaven er lagt til ett embete (Statsforvalteren i Agder) for hele landet, og vilkårene i § 9-35 andre og tredje ledd er nasjonale."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen dekker de som bor fast i utlandet, militært personell og de som representerer Norge (§ 9-35 andre og tredje ledd). Resultatet er tillatelse eller avslag."
+   }
+  },
+  {
+   "id": "sf:utl-skilsmisse",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Anerkjennelsesloven § 4 første ledd (statsforvalteren avgjør), med vilkårene i §§ 1–2. Det er ikke fritt skjønn, så plikt er forsvarlig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vilkårene i §§ 1–2 er nasjonale, og det finnes ingen regional forskrift."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "§ 4 første ledd andre punktum: anerkjennelse kreves som bevis ved nytt ekteskap. Resultatet er et vedtak om anerkjennelse eller ikke."
+   }
+  },
+  {
+   "id": "fk:vgo-ppt",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 11-13 første ledd: fylkeskommunen «skal ha» PP-tjeneste. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppgavene følger nasjonalt av § 11-13 andre og tredje ledd, og forskrift gis av departementet (fjerde ledd)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål og resultat (sakkyndig vurdering og støtte til skolene) stemmer med § 11-13 andre og tredje ledd. Målgruppen er elever og skoler."
+   }
+  },
+  {
+   "id": "fk:vaksne-vgo",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 18-3 (rett), § 18-6, § 18-11 andre ledd (permisjon) og forskriften §§ 13-3 og 13-4 (fylkeskommunen skal behandle søknadene fortløpende). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten og inntaksrekkefølgen er nasjonale (§ 18-3, forskriften § 13-4), og forskrift gis av departementet (§ 18-3 fjerde ledd)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen stemmer med § 18-3 første ledd (fra skoleåret det året de fyller 19). Resultatet er vedtak om inntak og tilbud."
+   }
+  },
+  {
+   "id": "sf:rovvilt-erstatning",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Naturmangfoldloven § 19 og forskriftene 2014/677 § 3 og § 15 og 2001/468 § 3 og § 13: krav på erstatning, og statsforvalteren behandler og utbetaler. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten («har krav på») og vilkårene er nasjonale."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat (vedtak om erstatning med utbetaling) og målgruppe (dyreeiere og siidaandeler) stemmer med § 3 i begge forskriftene."
+   }
+  },
+  {
+   "id": "sf:lovlighetskontroll",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Kommuneloven §§ 27-1 til 27-3 gir departementet myndigheten. Den er delegert til statsforvalteren ved forskrift 2019/1096 kap. IX (unntatt kirke- og gravplass) og 2022/1304 kap. I (gravplass og trossamfunn), og begge er i korpuset. Når det er satt fram krav, plikter myndigheten å kontrollere."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kontrollinnholdet i § 27-3 er nasjonalt bundet."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet stemmer med § 27-3 fjerde ledd (oppheve ugyldig vedtak) og at vedtaket ellers blir stående. Målgruppen er kommuner."
+   }
+  },
+  {
+   "id": "sf:utenlandske-treslag",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift 2012/460 § 5 og § 7, med § 4 og delegeringen 2012/1493 til fylkesmannen (i korpuset), og naturmangfoldloven § 30. Søknaden vurderes skjønnsmessig (§ 7), så kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "§ 7 er en skjønnsmessig vurdering av uheldige følger, og det finnes ingen regional forskrift."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjelder naturmangfoldet (§ 7). Resultatet er tillatelse med vilkår eller avslag (§ 7 andre ledd), og juletre og pyntegrønt er med (§ 7 tredje ledd)."
+   }
+  },
+  {
+   "id": "fk:veg-leidning",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Veglova § 32 første ledd og § 9 andre ledd, og ledningsforskriften § 4 og § 5. Etter § 5 første ledd «skal» tillatelse gis når fordelene er større enn ulempene, så plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Etter veglova § 9 andre ledd kan fylkeskommunen i forskrift legge vegstyremakta til Statens vegvesen og kommunen, og § 32 første ledd lar vegstyremakta sette større avstand for særskilt fastsatte strekninger. Forskrift er derfor mulig."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat (tillatelse med vilkår eller avslag, § 5) og målgruppe (ledningseiere, § 4) stemmer."
+   }
+  },
+  {
+   "id": "sf:fritak-framandsprak",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskriften § 9-22: «har rett til fritak», og tredje ledd sier at statsforvalteren avgjør. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten og vilkårene i § 9-22 er nasjonale."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat (fritak og dispensasjon etter fjerde ledd) og målgruppe stemmer med § 9-22."
+   }
+  },
+  {
+   "id": "fk:tilretteleggingsmidler-landbruk",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift 2019/2082 § 2 og § 3 («kan gis»), § 6 og § 9 (fylkeskommunen vedtar). Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tilskuddet «kan gis» innenfor føringer fra det regionale partnerskapet (§ 1), og det finnes ingen regional forskrift. Det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet stemmer med § 1, målgruppen med § 2 og resultatet med § 6 (vedtak med vilkår)."
+   }
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Hol. § 9-8 («skal overprøve»), § 9-9 tredje ledd (dispensasjon) og § 9-11 første ledd. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vilkårene i kap. 9 er nasjonale, og statsforvalteren skal prøve alle sider av saken (§ 9-8). Dispensasjonen i § 9-9 er en underordnet handling."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet (godkjenning eller underkjenning, og dispensasjon) og målgruppen (kommuner og personene vedtaket gjelder) stemmer med §§ 9-8 og 9-9."
+   }
+  },
+  {
+   "id": "sf:fri-sakforsel",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Rettshjelpsloven § 16 fjerde ledd («kan unntaksvis innvilges») og § 19 andre ledd, og rettshjelpsforskriften § 17 andre ledd (statsforvalteren). Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Unntaksvis» og «særlig sterk grad» i § 16 fjerde ledd gir reelt skjønn uten regional forskrift."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen stemmer med det økonomiske vilkåret i § 16 fjerde ledd jf. andre og tredje ledd og andre saker enn de prioriterte. Resultatet er bevilling eller avslag."
+   }
+  },
+  {
+   "id": "fk:praksiskandidat",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 23-2 (fylkeskommunen avgjør om praksisen kan godkjennes) og opplæringsforskriften § 9-56 tredje ledd. Retten følger av at vilkårene er oppfylt, så plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vilkåret (25 prosent lengre praksis) er nasjonalt. At kortere praksis kan godkjennes «i særlege tilfelle», er et snevert unntak og gir ikke ulike regler."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat (godkjent praksis og oppmelding) og målgruppe stemmer med § 23-2."
+   }
+  },
+  {
+   "id": "fk:veg-byggegrense",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Veglova § 30 første ledd (særskilt løyve fra vegstyremakta), jf. § 29, og § 9 andre ledd. Det er ingen kriterier i loven, så kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Fylkeskommunen kan i forskrift legge vegstyremakta til Statens vegvesen og kommunen (§ 9 andre ledd), og den kan for særskilt fastsatte strekninger sette byggegrensa større eller mindre (§ 29 tredje og fjerde ledd). Det er hjemmel for regionale regler om omfanget, og det samme grunnlaget er brukt for fk:veg-leidning. Nivået skal være «regional forskrift mulig»."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet følger § 29 første ledd (vegsystemet, trafikken og miljøet på eiendommene langs vegen). Resultatet er løyve eller avslag."
+   }
+  },
+  {
+   "id": "sf:tilsyn-forurensning",
+   "hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "Forurensningsloven § 48 og § 7 fjerde ledd gir oppgavene til «forurensningsmyndigheten». Etter § 81 andre ledd fastsetter Kongen hvem som kan treffe vedtak, og den delegeringen til statsforvalteren står selv som ikke i korpuset. Jeg finner den heller ikke (bare delegeringer til kommunene og departementet)."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tilsyn og oppfølging av tips prioriteres etter egne planer, og pålegg etter § 7 fjerde ledd er et «kan»-vedtak. Det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet stemmer med §§ 1 og 48. Resultatet er svar og eventuelt pålegg (§ 7 fjerde ledd). Målgruppen er virksomheter og de som melder fra."
+   }
+  },
+  {
+   "id": "sf:vergemal-mindrearig",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Vergemålsloven § 16 («skal statsforvalteren oppnevne»), § 18 første ledd (avgjør ved uenighet) og § 48. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Reglene er nasjonale, og det finnes ingen regional forskrift."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultat og målgruppe stemmer med §§ 16, 18 og 48."
+   }
+  },
+  {
+   "id": "sf:ekteskap-verjemal",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 2: statsforvalteren kan gi tillatelse «hvis det ikke er rimelig grunn for nektelsen». Det er en rettslig standard og ikke fritt skjønn, så plikt er forsvarlig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Standarden «rimelig grunn» er nasjonal, og det finnes ingen regional forskrift."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 2."
+   }
+  },
+  {
+   "id": "fk:tannhelse-vaksne",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Tannhelsetjenesteloven § 1-3 andre ledd: tjenester til voksne betalende pasienter «kan» ytes. Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tilbudet er et «kan». Fylkeskommunens bestemmelser gjelder betalingen (prisen), som ikke teller, og forskrift i § 1-3 andre ledd gis av departementet. Det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet følger § 1-1 første ledd. Resultatet er behandling mot betaling, og målgruppen er voksne utenfor gruppene i § 1-3 første ledd."
+   }
+  },
+  {
+   "id": "fk:akvakultur",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Akvakulturloven § 6 (andre ledd: forskrift om hvilke søknader fylkeskommunene behandler) og § 16. Laksetildelingsforskriften § 3-1, § 7-1 og § 8-3, og forskrift 2004/1799 § 4 tredje ledd («fylkeskommunen kan tildele») og § 9. Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan»-tildeling og skjønnsmessig avveining av arealinteresser (§ 16 og § 8-3) uten regional forskrift gir regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet følger akvakulturloven § 1. Resultatet er løyve eller lokalitetsklarering, eller avslag."
+   }
+  },
+  {
+   "id": "sf:tilsyn-institusjon",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Barnevernsloven § 17-3 andre ledd, tilsynsforskriften § 3 og § 5, utlendingsloven § 95 tredje ledd og forskrift 2022/1193 § 3 og § 7 («skal føre tilsyn»). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Hyppigheten og innholdet er nasjonalt bundet (minst to eller fire stedlige tilsyn i året etter § 5, og kontrollpunktene i § 3 tredje ledd)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet stemmer med forskriften § 3 tredje ledd (forsvarlig omsorg og rettssikkerhet). Resultat og pålegg stemmer med § 95 tredje ledd."
+   }
+  },
+  {
+   "id": "fk:vgo-bortvising-skolebyte",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 13-1 (bortvising med hjemmel i skolereglene etter § 10-7), § 13-2 («kan gjere vedtak» om skolebytte) og § 20-4. Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Etter § 13-1 første ledd og § 20-4 første ledd «kan» fylkeskommunen fastsette bortvising i forskrift. Forskrift er mulig og ikke påbudt."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet stemmer med § 13-2 første ledd og § 13-1. Resultatet er enkeltvedtak, og målgruppen er elever og voksne deltakere."
+   }
+  },
+  {
+   "id": "sf:tilsynssak-helse",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Pasient- og brukerrettighetsloven § 7-4 og § 7-4 a (statsforvalteren «skal vurdere») og helsetilsynsloven § 4 andre ledd. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Saksbehandlingen er nasjonalt regulert i § 7-4 a, og det finnes ingen regional forskrift."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet stemmer med § 7-4 a femte og sjette ledd (informasjon, ikke klagerett). Målgruppen stemmer med § 7-4."
+   }
+  },
+  {
+   "id": "sf:gravplass-styring",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Gravplassloven § 21 første ledd (vedtektene «skal godkjennes» av statsforvalteren) og § 4 første ledd (tillatelse fra statsforvalteren)."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Godkjenningen er en kontroll mot nasjonale regler, og det finnes ingen regional forskrift."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet stemmer med § 4 og § 21. Målgruppen er kommuner, slik definisjonene sier for gravplassvedtekter."
+   }
+  },
+  {
+   "id": "sf:vergemal-voksen",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Vergemålsloven § 20, § 25, § 48, § 56, § 59 og § 6. Statsforvalteren «treffer vedtak» (§ 56). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vilkårene i § 20 er nasjonale."
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Målgruppen mangler «alvorlig spilleavhengighet», som er et eget grunnlag i § 20 første ledd. Den stemmer derfor ikke fullt med loven. Formål og resultat er ellers dekkende."
+   }
+  },
+  {
+   "id": "sf:tilskudd-natur",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift 2024/2408 § 4 og § 8 og forskrift 2024/2409 § 4 og § 10. Tildelingen skjer «etter en skjønnsmessig vurdering», så kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tildelingen er skjønnsmessig innenfor budsjettet (§ 8 andre ledd og § 10 andre ledd). Det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet stemmer med § 1 i begge forskriftene og målgruppen med § 3. Resultatet er tilskudd eller avslag."
+   }
+  },
+  {
+   "id": "fk:vgo-vurdering",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 5-4 andre ledd og opplæringsforskriften §§ 9-18, 9-19, 9-21, 9-23, 9-34, 9-36 og 9-37 («har rett til»). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Rettighetene er nasjonale, og forskriften gis av departementet."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet (fritak, tilrettelagt, utsatt og ny eksamen) stemmer med de nevnte paragrafene."
+   }
+  },
+  {
+   "id": "fk:vgo-teiknsprak-punktskrift",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 6-3 og § 6-4 («har rett til») og forskriften § 4-11. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten er nasjonal."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 6-3 og § 6-4."
+   }
+  },
+  {
+   "id": "sf:helsekrav-petroleum",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift 2010/1780 § 17 legger overprøving og dispensasjon til Statsforvalteren i Rogaland. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Oppgaven er lagt til ett embete, og kravene er nasjonale."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet stemmer med § 17 tredje ledd (helseerklæring, eller dispensasjon med vilkår)."
+   }
+  },
+  {
+   "id": "fk:vassdrag-tiltak",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift 2004/1468 § 1 fjerde ledd (fylkeskommunen) og § 2 («kan gis»), og lakse- og innlandsfiskloven § 7 andre ledd. Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan gis», og etter fylkesvise kultiveringsplaner (§ 2), men uten forskriftshjemmel. Det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet stemmer med § 1 første ledd. Resultatet er tillatelse med vilkår (§ 2 andre ledd), og målgruppen stemmer med § 1 fjerde ledd."
+   }
+  },
+  {
+   "id": "sf:ekteskap-forlovarar",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 7 bokstav j siste punktum: «I særlige tilfeller kan statsforvalteren gi samtykke». Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan» med «særlige tilfeller» er fritt skjønn uten regional forskrift."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultat og målgruppe stemmer med § 7 bokstav j."
+   }
+  },
+  {
+   "id": "sf:ugyldig-ekteskap-godkjenning",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 16 andre ledd: «kan ... godkjennes som gyldig når særlige grunner foreligger». Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "usikker",
+    "begrunnelse": "Fritt skjønn («kan», «særlige grunner») tilsier regionalt skjønn. Nasjonalt lik holder bare hvis departementet har lagt sakene til ett embete (§ 16 andre ledd siste punktum), og den fastsettelsen finner jeg ikke i korpuset."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen stemmer med § 16 første ledd (som viser til §§ 10–12). Resultatet er godkjenning eller avslag."
+   }
+  },
+  {
+   "id": "fk:realkompetanse",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 18-8 første og andre ledd («har rett til»), § 18-3 andre ledd og § 28-2, og opplæringsforskriften § 15-5 og § 15-29. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten er nasjonal, og vurderingen skjer mot nasjonale kompetansemål (§ 15-5)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen stemmer med § 18-8 første og andre ledd. Resultatet stemmer med § 15-29 (vitnemål og kompetansebevis)."
+   }
+  },
+  {
+   "id": "fk:vgo-skolemiljo",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 12-2 (rett), § 12-4 (aktivitetsplikt) og § 12-7. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Pliktene er nasjonale, og forskrift gis av departementet (§ 12-7 andre ledd)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet stemmer med § 12-4 andre og tredje ledd (undersøke, tiltak og plan) og § 12-7."
+   }
+  },
+  {
+   "id": "sf:produksjonssvikt",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift 2012/56 § 2, § 3 og § 11 (statsforvalteren vedtar). Det er en vilkårsbasert erstatningsordning der utmålingen fastsettes nasjonalt (§ 11 fjerde ledd), så plikt er forsvarlig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vilkårene og utmålingen er nasjonale, og dispensasjon gis av Landbruksdirektoratet."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, målgruppe og resultat stemmer med § 2 og § 3."
+   }
+  },
+  {
+   "id": "sf:skogfond",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Skogbrukslova § 16 andre ledd og forskrift 2006/881 § 14 fjerde ledd («kan brukast») og § 15 andre ledd (statsforvalterens budsjett for fylkets rentemidler). Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Fordelingen etter eget budsjett gir regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet stemmer med § 16 andre ledd. Resultat og målgruppe stemmer med § 14 fjerde ledd nr. 1–3."
+   }
+  },
+  {
+   "id": "fk:integrering-norsk",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Integreringsloven § 30 andre ledd og § 4 tredje ledd (fylkeskommunen «skal sørge for»). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten og innholdet er nasjonale (forskrift fra departementet, § 30 sjette ledd)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen stemmer med § 30 andre ledd. Formålet følger lovens § 1."
+   }
+  },
+  {
+   "id": "fk:vgo-sprak",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 6-5 («har rett til»). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten er nasjonal."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 6-5 første ledd."
+   }
+  },
+  {
+   "id": "fk:kollektiv",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Yrkestransportlova § 22 første ledd: ansvaret gjelder rutetransport «som fylkeskommunen vil opprette eller halde oppe». Kompetanse er forsvarlig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Omfanget av tilbudet velger fylkeskommunen selv. Takstene er pris og teller ikke. Det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 22."
+   }
+  },
+  {
+   "id": "sf:askespredning",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Gravplassloven § 20 andre ledd («kan ... gi tillatelse», og vilkår kan settes). Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan»-vedtak uten regional forskrift gir regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen stemmer med § 20 andre ledd (søker over 15 år og etterlatte). Resultatet er tillatelse med vilkår."
+   }
+  },
+  {
+   "id": "sf:partistotte",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Partiloven § 12 fjerde ledd og § 13 tredje ledd (søknad til og utbetaling fra statsforvalteren). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Støtten beregnes etter nasjonale regler (§ 12 andre ledd og § 13 andre ledd)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet (stemmestøtte og grunnstøtte) og målgruppen stemmer med §§ 12 og 13."
+   }
+  },
+  {
+   "id": "sf:representant-ema",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Utlendingsloven § 98 b («skal oppnevne»), § 98 a, § 98 f og § 98 g. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Reglene er nasjonale."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen stemmer med § 98 a. Resultatet stemmer med § 98 b (oppnevning) og § 98 f (godtgjøring)."
+   }
+  },
+  {
+   "id": "fk:godkjenning-bestatt",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskriften § 5-11 («skal godkjennast dersom») og § 14-6, jf. oppll. § 5-4 tredje ledd. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vilkåret om likeverdig opplæring er nasjonalt. Forhåndsgodkjenning er en underordnet handling."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultat og målgruppe stemmer med § 5-11 første til tredje ledd og § 14-6."
+   }
+  },
+  {
+   "id": "sf:tilsyn-kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Kommuneloven §§ 30-1, 30-3 og 30-4, og særlovene oppll. § 29-2, bhgl. § 54, sotjl. § 9, bvl. § 17-3, forurl. § 48 a og htil. § 4 andre ledd. Flere av dem sier «skal føre tilsyn», så plikt er forsvarlig."
+   },
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Oppll. § 29-2 og forurl. § 48 a sier «kan føre tilsyn», og pålegg etter koml. § 30-4 er et «kan»-vedtak. Valget av tilsynsobjekter skjer etter statsforvalterens egne risikovurderinger og ressurser. Det er «prioritering etter egne planer og midler», altså regionalt skjønn, slik også sf:tilsyn-forurensning er satt."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål og resultat (rapport og pålegg om retting, § 30-4) stemmer. Målgruppen er kommuner."
+   }
+  },
+  {
+   "id": "sf:separasjon",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Ekteskapsloven § 20 («kan kreve separasjon»), § 26, § 27 første ledd (statsforvalteren gir separasjon) og § 29. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten og vilkårene er nasjonale."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat (bevilling) og målgruppe stemmer med § 20 og § 27."
+   }
+  },
+  {
+   "id": "fk:opplaering-institusjon",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 28-2 andre ledd og §§ 28-3 til 28-5 («skal oppfylle retten»). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten er nasjonal."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Målgruppen stemmer med §§ 28-3 til 28-5, også barn og søsken til innlagte."
+   }
+  },
+  {
+   "id": "fk:vgo-samisk",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 6-2 («har rett til»). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten er nasjonal."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 6-2."
+   }
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "Forurensningsloven § 11 og § 16 legger myndigheten til «forurensningsmyndigheten». § 81 første ledd nr. 2 sier bare at statsforvalteren er en av myndighetene på fylkesnivå, og etter § 81 andre ledd fastsetter Kongen hvem som kan treffe vedtak. Delegeringen og forurensningsforskriften (2004/931) er ikke i korpuset, slik hjemmelteksten selv sier."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "§ 11 er et «kan»-vedtak med interesseavveining (femte ledd). Det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat (tillatelse med vilkår, § 16) og målgruppe stemmer med § 11."
+   }
+  },
+  {
+   "id": "fk:kml-dispensasjon",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Kulturminneloven § 15a og § 19 tredje ledd («departementet kan»). Myndigheten er lagt til fylkeskommunen ved forskrift 2019/127 § 3 fjerde ledd (ikke kirker, sjette ledd). Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan i særlige tilfelle» gir regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 15a."
+   }
+  },
+  {
+   "id": "sf:utsetting-fisk",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Lakse- og innlandsfiskloven § 10 og forskrift 1993/1020 § 2 tredje ledd («statsforvalteren kan gi tillatelse»), og naturmangfoldloven § 30. Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan»-vedtak uten regional forskrift gir regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet «Løyve» er knapt, men rettsvirkningen er riktig. Målgruppen stemmer med § 2 tredje ledd."
+   }
+  },
+  {
+   "id": "fk:skoleskyss",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 4-1, § 9-1, § 9-2, § 21-1 og § 28-7 første ledd, og forskriften § 8-1. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Rettene er nasjonale, og forskrift gis av departementet (§ 9-1 femte ledd og § 28-7 sjette ledd)."
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Formålet tar med elever med «farleg eller vanskeleg» skoleveg. Den retten finnes bare for grunnskoleelever (§ 4-1 andre ledd), og den oppfylles av kommunen og ikke av fylkeskommunen (§ 28-7 første ledd andre punktum). Formålet er dermed for vidt for fylkeskommunen."
+   }
+  },
+  {
+   "id": "sf:vassdrag-tiltak",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift 2004/1468 § 1 første og tredje ledd og § 2 («kan gis»). Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan»-vedtak uten regional forskrift gir regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 1 og § 2."
+   }
+  },
+  {
+   "id": "fk:kystsel",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift 2009/1745 § 6 («kan fylkeskommunen ... gi tillatelse»), § 8, § 9, § 10 og § 13. Kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "§ 6 sjette ledd: fylkeskommunen «kan fastsette maksimalkvoter per jeger innenfor et nærmere angitt område». Det er en generell regel for en ubestemt krets av jegere i et område, altså regional forskrift om tjenestens omfang. Nivået skal være «regional forskrift mulig» (på samme måte som sf:laksefiske § 7)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet stemmer med § 1. Resultatet stemmer med § 6 første ledd (tillatelse til bestemt person for bestemt område)."
+   }
+  },
+  {
+   "id": "fk:ruteloyve",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Yrkestransportlova § 13 andre ledd, § 6, § 7 og § 8. Løyvet er behovsprøvd, så kompetanse er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Behovsprøvingen er skjønnsmessig. Det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med §§ 6, 7 og 13."
+   }
+  },
+  {
+   "id": "fk:laerebedrift",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 7-5 («skal godkjenne lærebedrifter som oppfyller krava»), § 7-6, § 7-9 og § 7-12, og forskriften § 6-13, § 6-18 og § 6-19. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kravene er nasjonale (§ 7-6 og forskriften § 6-13)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet (godkjenning eller tap av godkjenning) og målgruppen stemmer med § 7-5, § 7-9 og forskriften § 6-18."
+   }
+  },
+  {
+   "id": "fk:vgo-overgang",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 9-6: fylkeskommunen «skal ha» tilbudet. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Loven sier ikke noe om innhold, omfang eller tildeling. Fylkeskommunen utformer tilbudet og tildeler etter egne kriterier, og det er regionalt skjønn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 9-6."
+   }
+  },
+  {
+   "id": "sf:skolemiljo-handheving",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 12-6 (statsforvalteren «skal avgjere»). Plikt er riktig."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Pliktene er nasjonale."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Resultatet stemmer med § 12-6 fjerde og femte ledd (enkeltvedtak, pålegg, frist og oppfølging). Målgruppen stemmer med første ledd."
+   }
+  },
+  {
+   "id": "fk:vgo-bustad",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 9-3 («skal hjelpe») og § 28-7 femte ledd. Plikt er riktig."
+   },
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Plikten utløses av et nasjonalt vilkår (eleven kan ikke bruke daglig skyss, § 9-3), og det er ingen «kan»-bestemmelse eller hjemmel for regional forskrift. Hvordan hjelpen gis, er alminnelig forvaltningsskjønn og organisering, som ikke teller. Nivået skal være «lik i hele landet», som for skoleskyss."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, resultat og målgruppe stemmer med § 9-3."
+   }
+  }
+ ]
+}

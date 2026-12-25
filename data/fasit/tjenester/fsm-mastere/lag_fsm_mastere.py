@@ -238,7 +238,10 @@ def lag(gk):
             assert not mangler, f'{c["id"]}: ukjente mastere {mangler}'
             fi = [dict(fasit='kommune-mastere.json', id=i, tittel=KOMMUNE_IDER[i]['tittel']) for i in d.get('kommune', [])]
             fi += [dict(fasit=GRUPPER['fk']['fil'], id=i, tittel=fk_ider[i]['tittel']) for i in d.get('fk', [])]
-            deler.append(dict(kant=d['kant'], grunn=d.get('grunn'), forsteinstans=fi))
+            # Kanten med begrepene, slik at importen kan slå den opp (kantfila fsm-klager for de nye, ellers hjemmel + begreper).
+            kant = dict(d['kant'], fra_begrep=R['begreper']['statsforvalter'], til_begrep=R['begreper'].get(d['kant'].get('til') or ''),
+                        kantfil_kilde=f"fasit:fsm-klager:{d['kant']['ny']}" if d['kant'].get('ny') else None) if d['kant'] else None
+            deler.append(dict(kant=kant, grunn=d.get('grunn'), forsteinstans=fi))
         klager.append(dict(id=c['id'], tittel=c['navn'], formal=c['formal'], resultat=c['resultat'], hjemmel_tekst=c['hjemmel'],
                            hjemmel_usikker=c['hjemmel_usikker'], deler=deler, ekstern=spec.get('ekstern'), unntak=spec.get('unntak'),
                            klynger=klynger_per_mal.get('master:' + c['id'], []), skjema=n_skjema(rader, 'master:' + c['id'])))

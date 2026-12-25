@@ -4281,7 +4281,10 @@
     {
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
-      "til": "kommune"
+      "til": "kommune",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": null
      },
      "grunn": null,
      "forsteinstans": [
@@ -4430,7 +4433,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-7/ledd-1",
       "til": null,
-      "ny": "k04"
+      "ny": "k04",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": null,
+      "kantfil_kilde": "fasit:fsm-klager:k04"
      },
      "grunn": null,
      "forsteinstans": [
@@ -4476,7 +4482,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
       "til": "kommune",
-      "ny": "k01"
+      "ny": "k01",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": "fasit:fsm-klager:k01"
      },
      "grunn": null,
      "forsteinstans": [
@@ -4527,7 +4536,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9/ledd-1",
       "til": "kommune",
-      "ny": "k02"
+      "ny": "k02",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": "fasit:fsm-klager:k02"
      },
      "grunn": null,
      "forsteinstans": [
@@ -4770,7 +4782,10 @@
     {
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
-      "til": "kommune"
+      "til": "kommune",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": null
      },
      "grunn": null,
      "forsteinstans": [
@@ -4919,7 +4934,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/1995/05/12/23/nor/§4/ledd-1",
       "til": "kommune",
-      "ny": "k08"
+      "ny": "k08",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": "fasit:fsm-klager:k08"
      },
      "grunn": null,
      "forsteinstans": [
@@ -4949,7 +4967,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/2005/05/27/31/nor/§21/ledd-1",
       "til": "kommune",
-      "ny": "k09"
+      "ny": "k09",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": "fasit:fsm-klager:k09"
      },
      "grunn": null,
      "forsteinstans": [
@@ -5013,7 +5034,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
       "til": "kommune",
-      "ny": "k03"
+      "ny": "k03",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": "fasit:fsm-klager:k03"
      },
      "grunn": null,
      "forsteinstans": [
@@ -5065,7 +5089,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§24/ledd-1",
       "til": "kommune",
-      "ny": "k07"
+      "ny": "k07",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": "fasit:fsm-klager:k07"
      },
      "grunn": null,
      "forsteinstans": [
@@ -5112,7 +5139,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/1983/06/03/54/nor/§2-3/ledd-1",
       "til": "fylkeskommune",
-      "ny": "k05"
+      "ny": "k05",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "d642df83-e105-4430-a010-4864b42ced1a",
+      "kantfil_kilde": "fasit:fsm-klager:k05"
      },
      "grunn": null,
      "forsteinstans": [
@@ -5154,7 +5184,10 @@
      "kant": {
       "hjemmel": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
       "til": null,
-      "ny": "k06"
+      "ny": "k06",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": null,
+      "kantfil_kilde": "fasit:fsm-klager:k06"
      },
      "grunn": null,
      "forsteinstans": [
