@@ -1,0 +1,1650 @@
+{
+ "beskrivelse": "Modellererens avgjørelser i nivårunde 2 (2026-12-25): hva som er rettet i rettelser.json, per master (fra, til, grunnlag og kilder: ledd i korpuset eller URL til en åpen kilde). Juristenes vurderinger står i runde1-g1..g6.json. Definisjonene står i ../presisjon/definisjoner-niva.md. Teller = antall mastere der feltet er endret.",
+ "dato": "2026-12-25",
+ "beslutninger": {
+  "skole-plass": {
+   "gruppe": 1,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_pakrevd",
+     "til": "lokal_forskrift_mulig"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "opplæringslova § 2-6 første ledd, § 10-7, § 14-1 andre ledd, § 15-2 første ledd",
+     "til": "opplæringslova § 2-6 første ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": "Skolekretsgrenser",
+     "til": "Tildeling av skoleplass kan vektlegge topografi, trafikkforhold, kapasitet og nabolag (opplæringslova § 2-6 første ledd); inntak på annen skole enn nærskolen etter søknad er et «kan»-vedtak uten rettskrav (§ 2-6 andre ledd)."
+    }
+   },
+   "grunnlag": "Tjenesten er tildeling av skoleplass (innskriving og skolebytte). Den eneste forskriftshjemmelen som gjelder vilkårene for tildelingen, er § 2-6 første ledd, og den er en kan-hjemmel; Udir bekrefter at kommunen kan velge enkeltvedtak i stedet for forskrift. Påbudene i § 10-7 (skolereglar), § 14-1 andre ledd (skolerute) og § 15-2 første ledd (hovudmål) gjelder gjennomføringen av opplæringen for elever som allerede har plass, ikke hvem som får plass hvor. Riktig nivå er derfor lokal_forskrift_mulig, med § 2-6 første ledd som eneste hjemmel.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §2-6/ledd-1",
+     "sitat": "Elevane har rett til å gå på ein skole i nærmiljøet. Kommunen kan gi forskrift om skolekrinsar."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §2-6/ledd-2",
+     "sitat": "Etter søknad kan eleven takast inn på ein annan skole enn den eleven har rett til å gå på."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §10-7/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen gir forskrift om organisering av skoledemokratiet og om rettar og plikter for elevane, mellom anna om orden og oppførsel (skolereglar)."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §14-1/ledd-2",
+     "sitat": "Kommunen og fylkeskommunen gir forskrift om skole- og feriedagar for elevane (skolerute)."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §15-2/ledd-1",
+     "sitat": "Kommunen gir forskrift om kva skriftspråk som skal vere hovudmålet på kvar skole, anten bokmål eller nynorsk."
+    },
+    {
+     "type": "url",
+     "url": "https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/andre-del--grunnskoleopplaring/kapittel-2-rett-og-plikt-til-grunnskoleopplaring/-2-6-kva-grunnskole-eleven-skal-ga-pa/",
+     "hva": "Udirs regelverkstolkning av § 2-6: kommunen kan velge mellom forskrift om skolekretser og enkeltvedtak for hver elev; søknad om annen skole avgjøres ved enkeltvedtak."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "7 sikre lokale forskrifter om skolekretser/skoletilhørighet (Frogn, Harstad, Lillestrøm, Midtre Gauldal, Orkland, Skaun, Tromsø) med hjemmel i § 2-6; flere «mulige» koblinger er egentlig skolerute-forskrifter etter § 14-1 andre ledd og gjelder ikke tildeling av plass."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": true
+  },
+  "skole-permisjon": {
+   "gruppe": 1,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "opplæringslova § 2-2 fjerde ledd («Kommunen gir forskrift om permisjon»)",
+     "til": "opplæringslova § 2-2 fjerde ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": "Vilkår og lengde fastsettes i lokal forskrift",
+     "til": "Vilkår og lengde for permisjon fastsettes i kommunens forskrift; permisjon er et «kan»-vedtak når opplæringen samlet er forsvarlig (opplæringslova § 2-2 fjerde ledd)."
+    }
+   },
+   "grunnlag": "§ 2-2 fjerde ledd andre punktum pålegger kommunen å gi forskrift om permisjon fra skolen, og forskriften regulerer vilkårene for brukerne. Det gir lokal_forskrift_pakrevd. Hjemmelsfeltet er normalisert (uten sitat i parentes); innholdet er uendret. Biblioteket bekrefter praksis.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §2-2/ledd-4",
+     "sitat": "Kommunen kan gi ein elev permisjon frå skolen dersom eleven får ei opplæring som samla sett er forsvarleg. Kommunen gir forskrift om permisjon frå skolen."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "9 sikre lokale forskrifter om permisjon fra grunnskolen, bl.a. Askøy, Hole, Modum og Nærøysund."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "skole-kvensk": {
+   "gruppe": 1,
+   "endret": {
+    "betinget": {
+     "fra": null,
+     "til": "Retten gjelder bare elever ved grunnskoler i Troms og Finnmark (opplæringslova § 3-3 første ledd)."
+    }
+   },
+   "grunnlag": "Nivået er riktig: retten følger av nasjonale vilkår og foreldrene velger, uten kommunal forskriftshjemmel. Endringen gjelder bare «betinget»: retten gjelder bare grunnskoler i Troms og Finnmark, og etter definisjonene skal geografisk avgrensning av en plikt stå i «betinget».",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-3/ledd-1",
+     "sitat": "Elevar med kvensk/norskfinsk bakgrunn som går på grunnskolar i Troms og Finnmark, har rett til opplæring i kvensk eller finsk."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "skole-sfo": {
+   "gruppe": 1,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Opptaksmyndighet, opptakskriterier, opptaksperiode og oppsigelse, åpningstid og daglig oppholdstid, arealer og bemanning fastsettes i kommunens forskrift",
+     "til": "Opptaksmyndighet, opptakskriterier, opptaksperiode og oppsigelse, åpningstid og daglig oppholdstid, arealer og bemanning fastsettes i kommunens forskrift (opplæringslova § 4-5 sjette ledd)."
+    }
+   },
+   "grunnlag": "§ 4-5 sjette ledd pålegger kommunen å gi forskrift om SFO med regler om bl.a. opptakskriterier, opptaksperiode, oppholdstid og åpningstid, som gjelder brukerne. Det er lokal_forskrift_pakrevd. Foreldrebetalingen (nr. 5) er pris og står riktig i lokal_pris, ikke som grunnlag for nivået. Biblioteket bekrefter praksis.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-5/ledd-6",
+     "sitat": "Kommunen gir forskrift om skolefritidsordninga. Forskrifta skal ha reglar om"
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-5/ledd-6/punkt-3",
+     "sitat": "opptakskriterium"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "25 sikre lokale forskrifter om skolefritidsordningen (bl.a. Alstahaug, Andøy, Askøy, Dønna) av 152 koblede poster i 110 kommuner."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "skole-leksehjelp": {
+   "gruppe": 1,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Omfang og organisering",
+     "til": "Kommunen fastsetter omfanget over minst åtte timer per uke og fordeler timene fritt på trinnene (opplæringsforskrifta § 2-1); ingen individuell rett til bestemte timer."
+    }
+   },
+   "grunnlag": "Kommunen skal ha et tilbud, men bestemmer selv omfang over den nasjonale minstestandarden og fordelingen på trinn; eleven har ikke rett til bestemte timer. Forskriftshjemmelen ligger hos departementet. lokalt_skjonn. Skjønnsfeltet er presisert med paragraf.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-4/ledd-1",
+     "sitat": "Kommunen skal ha tilbod om gratis leksehjelp til elevar i grunnskolen. Departementet kan gi forskrift om leksehjelptilbodet."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §2-1/ledd-1",
+     "sitat": "Kommunen skal ha eit tilbod om leksehjelp på minst åtte timar kvar veke. Kommunen fordeler timane fritt på alle trinna i grunnskolen."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "skole-kulturskole": {
+   "gruppe": 1,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunen fastsetter tilbudet (fag og omfang) og opptak; loven gir ingen rett til plass",
+     "til": "Kommunen fastsetter tilbudet (fag og omfang) og opptak; loven gir ingen rett til plass (opplæringslova § 26-1)."
+    }
+   },
+   "grunnlag": "§ 26-1 pålegger bare kommunen å ha et tilbud; innhold, omfang og opptak bestemmes lokalt, og det er ingen individuell rett til plass. Det finnes ingen hjemmel for lokal forskrift, og biblioteket viser bare vedtekter og retningslinjer. lokalt_skjonn.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §26-1/ledd-1",
+     "sitat": "Kommunen skal ha eit tilbod om kulturskole til barn og unge, organisert i tilknyting til skolen og kulturlivet."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "32 poster i 31 kommuner, bare vedtekter (20) og retningslinjer (12); ingen lokale forskrifter."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "skole-innforing": {
+   "gruppe": 1,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Om kommunen gir innføringsopplæring i særskilte grupper, klasser eller skoler, og for hvor lenge (høyst ett år om gangen og to år i alt)",
+     "til": "Om kommunen gir innføringsopplæring i særskilte grupper, klasser eller skoler, og for hvor lenge (høyst ett år om gangen og to år i alt) (opplæringslova § 3-7 første og andre ledd)"
+    }
+   },
+   "grunnlag": "Eleven har ingen rett til innføringsopplæring; kommunen velger om den vil ha et slikt tilbud og hvor lenge det gis innenfor lovens rammer, og vedtaket kan gjøre unntak fra læreplaner og fag- og timefordeling. Like elever i ulike kommuner kan derfor lovlig få ulikt tilbud. Det kan innvendes at dette er organisering av særskilt språkopplæring, men fordi vedtaket endrer elevens opplæringsinnhold og bare kan treffes med samtykke, er det et begunstigende kan-vedtak uten rettskrav. lokalt_skjonn.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-7/ledd-1",
+     "sitat": "Kommunen kan gi elevar som har budd kort tid i Noreg og har fått vedtak om særskild språkopplæring, heile eller delar av opplæringa"
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-7/ledd-2",
+     "sitat": "Kommunen kan gjere vedtak om innføringsopplæring for ein elev for opp til eitt år om gongen, i til saman opp til to år."
+    },
+    {
+     "type": "url",
+     "url": "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/innforingsopplaring/",
+     "hva": "Udir: ordningen med innføringsopplæring er frivillig for kommunen, og eleven eller foreldrene må samtykke."
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "skole-bortvising": {
+   "gruppe": 1,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Om bortvising kan brukes, for hvilke brudd på skolereglene og om lærere kan vise bort (§ 13-1 første og fjerde ledd)",
+     "til": "Om bortvising kan brukes, for hvilke brudd på skolereglene og om lærere kan vise bort (opplæringslova § 13-1 første og fjerde ledd)"
+    }
+   },
+   "grunnlag": "Kommunen er pålagt å gi forskrift om skolereglar for elevene (§ 10-7 første ledd), og bortvising kan bare brukes ved brudd på disse og når kommunen har fastsatt det i samme forskrift (§ 13-1 første ledd). Selve adgangen til bortvising er valgfri (kan), men den sterkeste hjemmelen som gjelder brukerne, er påbudet om skolereglar som definerer bruddene. lokal_forskrift_pakrevd står seg; hjemlene er riktig angitt.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §10-7/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen gir forskrift om organisering av skoledemokratiet og om rettar og plikter for elevane, mellom anna om orden og oppførsel (skolereglar)."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §13-1/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen kan fastsetje i forskrift om skolereglar etter § 10-7 at elevane kan visast bort frå opplæringa"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "2 sikre lokale forskrifter om ordensregler/skoleregler (Bokn, Ringerike); flere mulige (Tjeldsund, Grimstad, Lørenskog) med hjemmel i § 10-7 eller tidligere lov."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "ho-hjemmesykepleie": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Tildelingskriterier og omfang",
+     "til": "Tildelingskriterier, innhold og omfang av helsetjenester i hjemmet ut over det forsvarlige minstenivået av «nødvendige» tjenester (hol § 3-1 første ledd, § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd)"
+    }
+   },
+   "grunnlag": "Nivået lokalt_skjonn er riktig: rettskravet gjelder «nødvendige» tjenester på et forsvarlig minstenivå, mens kommunen fastsetter innhold og omfang over det og tildeler etter egne kriterier. Ingen hjemmel i hol eller forskrift for lokal forskrift om hjemmesykepleie (forskriftsplikten i hol § 3-2a andre ledd gjelder bare langtidsopphold). Bare lokalt_skjonn-teksten rettes: den manglet paragraf og nevnte ikke minstestandarden.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-1/punkt-6/punkt-1",
+     "sitat": "helsetjenester i hjemmet,"
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-1/ledd-1",
+     "sitat": "Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-2",
+     "sitat": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester",
+     "hva": "Helsedirektoratets kommentar til hol § 3-1: rett til et forsvarlig minstenivå (Fusa-dommen); kommunen avgjør nivå og innhold over minstenivået og prioriterer mellom brukere."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Ingen poster koblet til masteren. Søk i biblioteket viser at kommunene bruker retningslinjer, ikke forskrift, for tildeling av helse- og omsorgstjenester: «Tildelingskriterier for helse- og omsorgstjenester» (Løten, Søndre Land, Birkenes, Åsnes, Porsgrunn, Salangen, Skjervøy, Kárášjohka) – alle «retningslinje», ingen med lokal forskriftshjemmel."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "ho-omsorgsstonad": {
+   "gruppe": 2,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Satser fastsettes lokalt",
+     "til": "Tildeling og utmåling av omsorgsstønad hører under kommunens frie skjønn, bare med krav om et forsvarlig minstenivå når stønaden inngår i nødvendige tjenester (hol § 3-6 første ledd nr. 3; pbrl § 2-8)"
+    }
+   },
+   "grunnlag": "Nivået lokalt_skjonn er riktig: det er ingen rett til omsorgsstønad, og tildeling og utmåling er kommunens frie skjønn (Helsedirektoratet). Ingen lokal forskriftshjemmel; kommunale satser og retningslinjer for omsorgsstønad er ikke forskrift med hjemmel. Bare lokalt_skjonn-teksten rettes: «Satser fastsettes lokalt» manglet paragraf og beskrev bare satsene, ikke tildelingsskjønnet. Satsen er en ytelse kommunen betaler, ikke en pris, så lokal_pris skal fortsatt være null.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-6/ledd-1/punkt-3",
+     "sitat": "omsorgsstønad"
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-8/ledd-1",
+     "sitat": "kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-6-kommunens-ansvar-overfor-parorende",
+     "hva": "Helsedirektoratet om § 3-6: «Tildeling og utmåling av omsorgsstønad hører under kommunens frie skjønn»; i utgangspunktet ingen rett til omsorgsstønad."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "ho-langtid": {
+   "gruppe": 2,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "hol § 3-2a andre ledd («Kommunen skal gi forskrift med kriterier»)",
+     "til": "hol § 3-2a andre ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": "Tildelingskriterier og venteliste i lokal forskrift",
+     "til": "Kriterier for tildeling, venteliste og oppfølging av dem som venter fastsettes i kommunal forskrift (hol § 3-2a andre ledd); tildelingen skjer etter en helse- og omsorgsfaglig vurdering (hol § 3-2a første ledd)"
+    }
+   },
+   "grunnlag": "Nivået lokal_forskrift_pakrevd er riktig: hol § 3-2a andre ledd pålegger kommunen å gi forskrift med tildelingskriterier, og biblioteket har sju sikre lokale forskrifter. Bare feltene rettes: hjemmel_lokal_forskrift skal ha formen «hol § 3-2a andre ledd» uten innlimt sitat, og lokalt_skjonn-teksten får paragraf og nevner også oppfølgingen av ventende som forskriften skal regulere.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2a/ledd-2",
+     "sitat": "Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1e/ledd-2",
+     "sitat": "men som oppfyller kriteriene for tildeling av langtidsopphold etter helse- og omsorgstjenesteloven § 3-2 a andre ledd, har rett til vedtak om dette."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-2-a-kommunens-ansvar-for-tilbud-om-opphold-i-sykehjem-eller-tilsvarende-bolig-saerskilt-tilrettelagt-for-heldognstjenester",
+     "hva": "Helsedirektoratet: § 3-2 a «gir kommunen plikt til å gi forskrift med kriterier for tildeling av langtidsopphold»; plikten er avgrenset til langtidsopphold."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "25 poster, 7 SIKRE lokale forskrifter om tildeling av langtidsopphold: Kragerø, Namsskogan, Overhalla, Rana, Storfjord, Sørfold, Sørreisa; i tillegg mulige forskrifter i bl.a. Dyrøy, Fitjar, Grong, Levanger, Lillehammer, Salangen, Sirdal."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "ho-ohd": {
+   "gruppe": 2,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Plikten gjelder bare pasienter kommunen har mulighet til å utrede, behandle eller yte omsorg til, og kommunen bestemmer omfang og innhold av døgntilbudet (hol § 3-5 tredje ledd; forskrift om øyeblikkelig hjelp døgntilbud § 2 første ledd)"
+    }
+   },
+   "grunnlag": "Hvilke pasienter som får ØHD-opphold, avhenger etter lovteksten av hva den enkelte kommunen har mulighet til å gi, og Helsedirektoratet sier uttrykkelig at kommunen selv bestemmer omfang og innhold. To like pasienter kan derfor lovlig få ulikt utfall (ØHD i én kommune, sykehus i en annen), slik definisjonen av lokalt_skjonn beskriver. Den statlige forskriften avgrenser bare til somatikk og psykisk helse/rus. Ingen hjemmel for lokal forskrift. Usikker fordi det kan hevdes at variasjonen bare gjelder hvem som yter akutthjelpen (kommune eller sykehus), og at retten til øyeblikkelig hjelp (pbrl § 2-1 første ledd) er nasjonal.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-5/ledd-3",
+     "sitat": "Plikten gjelder kun for de pasienter og brukere som kommunen har mulighet til å utrede, behandle eller yte omsorg til."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om øyeblikkelig hjelp døgntilbud §2/ledd-1",
+     "sitat": "Kommunens plikt etter § 1 gjelder kun for de pasienter og brukere som kommunen har mulighet til å utrede, behandle eller yte omsorg til."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-5-kommunens-ansvar-for-oyeblikkelig-hjelp",
+     "hva": "Helsedirektoratets kommentar til § 3-5: «Det er opp til kommunen selv å bestemme omfanget og innholdet av tjenestene»; samarbeidsavtalen med helseforetaket skal beskrive kommunens ØHD-tilbud."
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "bhg-plass": {
+   "gruppe": 3,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "bhl § 20a (åpningstider), § 26 andre ledd (høyere bemanning)",
+     "til": "bhl § 20a, bhl § 26 andre ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": "Søknadsfrist (§ 16 fjerde ledd) og opptakskriterier i vedtektene (§ 8)",
+     "til": "Søknadsfrist fastsettes av kommunen (bhl § 16 fjerde ledd); opptakskriterier og åpningstid i vedtektene (bhl § 8)."
+    }
+   },
+   "grunnlag": "Retten til plass er nasjonal (bhl § 16), men § 20a og § 26 andre ledd tredje punktum lar kommunen gi forskrift om åpningstid og høyere bemanning, som er innholdet i plassen brukeren får. Det gir lokal_forskrift_mulig. Begge målerne var enige. Hjemmelen bør skrives uten parentesene.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §20a/ledd-1",
+     "sitat": "Kommunen kan gi forskrift om krav til åpningstider for barnehagene i kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §26/ledd-2",
+     "sitat": "Kommunen kan gi forskrift om krav til høyere bemanning enn det som følger av første punktum."
+    },
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/trondelag/barnehage-og-opplaring/barnehage/endringer-i-barnehageloven/",
+     "hva": "Statsforvalteren i Trøndelag: kommunen kan gi forskrift om åpningstid og feriestengning; private barnehager kan ha lengre åpningstid."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "274 poster (245 vedtekter), 1 sikker lokal forskrift (Asker 2019-12-10-1904, om vedtekter for kommunale barnehager); ingen sikker forskrift om åpningstid funnet"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "bhg-redusert-betaling": {
+   "gruppe": 3,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "nasjonalt_lik"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "bhl § 20 første ledd andre punktum (lavere betaling enn maks)",
+     "til": null
+    },
+    "lokalt_skjonn": {
+     "fra": "Kommunen kan gi lavere pris enn nasjonal maksimalpris",
+     "til": null
+    },
+    "lokal_pris": {
+     "fra": null,
+     "til": {
+      "hjemmel": "bhl § 20 første ledd andre punktum",
+      "form": "forskrift"
+     }
+    }
+   },
+   "grunnlag": "Retten til redusert betaling følger av en statlig forskrift med nasjonale vilkår (6 prosent av husholdningens inntekt, varig inntektsnedgang), og kommunen «skal» gi reduksjonen: rettskrav, nasjonalt_lik. Den eneste kommunale hjemmelen, bhl § 20 første ledd andre punktum, gjelder lavere foreldrebetaling, altså pris; etter definisjonene står den i lokal_pris-fasetten og skal verken løfte nivået eller oppgis som hjemmel for lokal forskrift. lokalt_skjonn-teksten («lavere pris enn maksimalpris») er også pris og skal bort.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om foreldrebetaling i barnehager §3b/ledd-1",
+     "sitat": "Kommunen skal gi reduksjon i foreldrebetalingen slik at den per barn utgjør maksimalt seks prosent av husholdningens samlede inntekter"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §20/ledd-1",
+     "sitat": "Kommunen kan gi forskrift om en lavere foreldrebetaling enn det som følger av forskrift gitt etter første punktum."
+    },
+    {
+     "type": "url",
+     "url": "https://www.udir.no/regelverkstolkninger/barnehage/lov-om-barnehager-barnehageloven/kapittel-iv-barnehagemyndighetens-oppgaver-mv/-20-foreldrebetaling/",
+     "hva": "Udirs regelverkstolkning av bhl § 20: departementet gir forskrift om foreldrebetaling (moderasjon, inntektsgradering, maksimalgrense); kommunen kan gi forskrift om lavere foreldrebetaling."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "ingen koblede poster; 15 «mulig»-poster om redusert foreldrebetaling er gebyrregulativ/prislister (Klepp, Kristiansand, Høyanger m.fl.)"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "bhg-etablering": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunen «kan godkjenne» og skal legge vekt på «behovet for nye barnehageplasser og barnehagestrukturen i kommunen» (§ 14 første ledd); den kan stille vilkår (§ 14 andre ledd).",
+     "til": "Kommunen «kan godkjenne» og skal legge vekt på «behovet for nye barnehageplasser og barnehagestrukturen i kommunen» (bhl § 14 første ledd); den kan stille vilkår (§ 14 andre ledd)."
+    }
+   },
+   "grunnlag": "Begunstigende kan-vedtak uten rettskrav, der utfallet styres av kommunens eget behov og barnehagestruktur. Det er lokalt_skjonn. Ingen kommunal forskriftshjemmel (§ 14 fjerde ledd gir bare departementet hjemmel).",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §14/ledd-1",
+     "sitat": "Kommunen kan godkjenne søknader om etablering av private barnehager ... Kommunen skal legge vekt på behovet for nye barnehageplasser og barnehagestrukturen i kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.oslo.kommune.no/barnehage/kvalitet-i-barnehagen/barnehagemyndighet-i-oslo/godkjenning-av-barnehager/",
+     "hva": "Oslo kommune: etableringsgodkjenning (§ 14) fra 1. august 2026 vurderes ut fra behovet for nye plasser og barnehagestrukturen i kommunen, med mulige vilkår; driftsgodkjenning (§ 14 a) gjelder egnethet ut fra formål og innhold, med mulige krav til antall barn, alder og oppholdstid."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "bhg-driftsgodkjenning": {
+   "gruppe": 3,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "bhl § 20 a, § 26 andre ledd",
+     "til": "bhl § 20a, bhl § 26 andre ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen «kan» ved godkjenningen sette krav om antall barn, barnas alder og oppholdstid (bhl § 14 a andre ledd)."
+    }
+   },
+   "grunnlag": "Brukerne er barnehageeierne. En lokal forskrift om åpningstider (§ 20a) eller høyere bemanning (§ 26 andre ledd) binder driften av barnehagene i kommunen, og den godkjente driften må holde seg innenfor dem. Det støtter lokal_forskrift_mulig. Men selve godkjenningsvurderingen etter § 14 a første ledd gjelder egnethet ut fra §§ 1, 1 a og 2, ikke de lokale kravene. Uten forskriftene ville nivået vært lokalt_skjonn (kan-krav i § 14 a andre ledd). Jeg lar nivået stå, men er usikker.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §14a/ledd-2",
+     "sitat": "Kommunen kan ved godkjenningen av barnehagedriften sette krav om antall barn, barnas alder og oppholdstid"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §20a/ledd-1",
+     "sitat": "Kommunen kan gi forskrift om krav til åpningstider for barnehagene i kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/trondelag/barnehage-og-opplaring/barnehage/endringer-i-barnehageloven/",
+     "hva": "Statsforvalteren i Trøndelag: kommunen kan gi forskrift om åpningstid og feriestengning; private barnehager kan ha lengre åpningstid."
+    },
+    {
+     "type": "url",
+     "url": "https://www.oslo.kommune.no/barnehage/kvalitet-i-barnehagen/barnehagemyndighet-i-oslo/godkjenning-av-barnehager/",
+     "hva": "Oslo kommune: etableringsgodkjenning (§ 14) fra 1. august 2026 vurderes ut fra behovet for nye plasser og barnehagestrukturen i kommunen, med mulige vilkår; driftsgodkjenning (§ 14 a) gjelder egnethet ut fra formål og innhold, med mulige krav til antall barn, alder og oppholdstid."
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "bhg-tilskudd-private": {
+   "gruppe": 3,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "finansieringsforskriften § 1",
+     "til": "finansieringsforskriften § 1 første ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": "Satsene beregnes fra kommunens egne utgifter",
+     "til": "Satsene beregnes ut fra kommunens egne driftsutgifter i kommunale barnehager (bhl § 19a første ledd); kommunen «kan» gi tilleggstilskudd med vilkår (§ 19a fjerde ledd)."
+    },
+    "betinget": {
+     "fra": null,
+     "til": "Påbudet om lokal satsforskrift gjelder kommuner med kommunale barnehager av samme type; kommuner uten slike gir tilskudd etter nasjonale satser (finansieringsforskriften § 7 og § 17 tredje til femte ledd)."
+    }
+   },
+   "grunnlag": "Finansieringsforskriften § 1 første ledd pålegger kommunen å gi forskrift om satsene for grunntilskudd, og om ekstra grunntilskudd når utgifter holdes utenfor (andre punktum: «skal kommunen gi forskrift»). Det er påkrevd lokal forskrift som gjelder brukerne (de private barnehagene), og tilskuddssatser er ikke pris i definisjonenes forstand. Nivået er riktig. Påbudet gjelder bare kommuner som har egne kommunale barnehager; andre bruker nasjonale satser (§ 7, § 17 tredje ledd). Det bør stå i «betinget».",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Finansieringsforskriften §1/ledd-1",
+     "sitat": "Kommunen gir forskrift om satser for beregning av grunntilskudd etter § 6, § 17 første ledd og § 18 første ledd til private barnehager."
+    },
+    {
+     "type": "korpus",
+     "ref": "Finansieringsforskriften §7/ledd-1",
+     "sitat": "Kommuner som ikke har kommunale ordinære barnehager, skal gi grunntilskudd ut fra følgende satser"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "6 poster, 1 sikker: Samnanger, forskrift om satsar for grunntilskot 2027 (2026-12-10-3128); mulige: Kvam og Skiptvet (satsforskrifter 2027, hjemmel finansieringsforskriften § 1)"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "bhg-tilsyn": {
+   "gruppe": 3,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "bhl § 20 a, § 26 andre ledd",
+     "til": "bhl § 20a, bhl § 26 andre ledd"
+    }
+   },
+   "grunnlag": "Tilsynsnormen er «loven med forskrifter», og det omfatter kommunens egne forskrifter om åpningstid (§ 20a) og høyere bemanning (§ 26 andre ledd). Barnehageeierne kan derfor møte ulike krav i ulike kommuner. Begge målerne var enige.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §53/ledd-1",
+     "sitat": "Kommunen fører tilsyn med at barnehagene drives i samsvar med denne loven med forskrifter og med rammene som er satt for godkjenningene"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §26/ledd-2",
+     "sitat": "Kommunen kan gi forskrift om krav til høyere bemanning enn det som følger av første punktum."
+    },
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/trondelag/barnehage-og-opplaring/barnehage/endringer-i-barnehageloven/",
+     "hva": "Statsforvalteren i Trøndelag: kommunen kan gi forskrift om åpningstid og feriestengning; private barnehager kan ha lengre åpningstid."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "bhg-disp-grunnbemanning": {
+   "gruppe": 3,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "lokalt_skjonn"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "bhl § 26 andre ledd (krav om høyere bemanning)",
+     "til": null
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen «kan gi dispensasjon» fra grunnbemanningsnormen for inntil ett år når «særlige hensyn tilsier det» (bhl § 26 tredje ledd)."
+    }
+   },
+   "grunnlag": "Dispensasjonen gjelder bare den nasjonale normen i § 26 andre ledd første punktum, og avgjøres etter en samlet vurdering av «særlige hensyn». Det er et begunstigende kan-vedtak uten rettskrav, altså lokalt_skjonn. Hjemmelen for lokal forskrift om høyere bemanning (andre ledd tredje punktum) gjelder ikke vilkårene for dispensasjonen, og kan ikke dispenseres fra etter tredje ledd. Den løfter derfor ikke nivået for denne tjenesten. Dette samsvarer med bhg-disp-pedagognorm og bhg-disp-utdanning (lokalt_skjonn).",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §26/ledd-3",
+     "sitat": "Kommunen kan gi dispensasjon fra kravet til grunnbemanning i andre ledd første punktum for inntil ett år av gangen når særlige hensyn tilsier det."
+    },
+    {
+     "type": "url",
+     "url": "https://www.oslo.kommune.no/barnehage/kvalitet-i-barnehagen/barnehagemyndighet-i-oslo/dispensasjon-i-barnehager/",
+     "hva": "Oslo kommune: krever «særlige hensyn», konkret vurdering av hver søknad; dispensasjonen gjelder bare den tallfestede minimumsnormen i § 26."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "ingen koblede forskrifter; én «mulig» tjenestebeskrivelse (Nissedal) med hjemmel bhl § 26 tredje ledd, ikke forskrift"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "sos-okonomisk": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunale satser (veiledende statlige retningslinjer)",
+     "til": "Kommunen fastsetter stønadsnivået; staten gir bare veiledende retningslinjer (sotjl § 18 fjerde ledd)."
+    }
+   },
+   "grunnlag": "Retten til stønad er nasjonal, men utmålingen fastsettes av kommunen; de statlige satsene er bare veiledende. Like tilfeller kan lovlig få ulik stønad i ulike kommuner, altså lokalt_skjonn. Loven gir kommunen ingen forskriftshjemmel. Begge målerne var enige. Feltet bør presiseres med paragraf (se forslaget).",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §18/ledd-1",
+     "sitat": "De som ikke kan sørge for sitt livsopphold gjennom arbeid eller ved å gjøre gjeldende økonomiske rettigheter, har krav på økonomisk stønad."
+    },
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §18/ledd-4",
+     "sitat": "Departementet kan gi veiledende retningslinjer om stønadsnivået."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "sos-sarlige": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Fullt skjønn",
+     "til": "Kommunen «kan» i særlige tilfeller yte økonomisk hjelp selv om vilkårene i § 18 ikke er til stede (sotjl § 19)."
+    }
+   },
+   "grunnlag": "Begunstigende kan-vedtak uten rettskrav, altså lokalt_skjonn. Ingen kommunal forskriftshjemmel. Feltet «Fullt skjønn» bør erstattes med en kort tekst med paragraf.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §19/ledd-1",
+     "sitat": "Kommunen kan i særlige tilfeller, selv om vilkårene i § 18 ikke er tilstede, yte økonomisk hjelp"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "sos-midlertidig-bolig": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Type, standard og varighet av det midlertidige botilbudet",
+     "til": "Kommunen velger type, standard og varighet av det midlertidige botilbudet innenfor kravet til forsvarlighet (sotjl § 27, jf. § 4)."
+    }
+   },
+   "grunnlag": "Retten til et midlertidig botilbud er nasjonal. Loven sier ingenting om innhold, og kravet er at tilbudet er forsvarlig (§ 4). Kommunen bestemmer selv type, standard og varighet over denne minstestandarden, og det plasserer tjenesten i lokalt_skjonn etter definisjonene. Ingen kommunal forskriftshjemmel. Grensen mot nasjonalt_lik er likevel tynn: det er rettskrav, og forsvarlighetskravet tolkes nasjonalt.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §27/ledd-1",
+     "sitat": "Kommunen er forpliktet til å finne midlertidig botilbud for dem som ikke klarer det selv."
+    },
+    {
+     "type": "url",
+     "url": "https://www.ks.no/fagomrader/velferd/navsosiale-tjenester/kraftig-okning-i-behovet-for-midlertidig-botilbud/",
+     "hva": "KS (30.06.2025) om økende behov for midlertidig botilbud og at det vurderes endringer i rundskrivet for å lempe kravene til botilbudet (krav fastsatt i rundskriv, ikke lov)."
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "bolig-startlan": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Lokale retningslinjer; kommunen velger om den vil ha ordningen",
+     "til": "Kommunen «kan gi startlån» etter behovsprøving og kan gi lån i særlige situasjoner selv om vilkårene ikke er oppfylt (forskrift om lån fra Husbanken § 5-2 andre ledd, § 5-4); kommunen velger om den vil ha ordningen."
+    }
+   },
+   "grunnlag": "Begunstigende kan-vedtak uten rettskrav. Forskriften er statlig, og kommunen har ingen egen forskriftshjemmel. Begge målerne var enige.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om lån fra Husbanken §5-2/ledd-2",
+     "sitat": "Kommunen kan gi startlån til personer som ikke får lån eller tilstrekkelig lånebeløp i ordinære kredittinstitusjoner."
+    },
+    {
+     "type": "url",
+     "url": "https://nedlasting.husbanken.no/Filer/7b19.pdf",
+     "hva": "Husbankens veileder om startlån for saksbehandlere i kommunene (oppdatert 19.08.2026)."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "bolig-tilskudd": {
+   "gruppe": 3,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunale rammer og prioriteringer",
+     "til": "Kommunen avgjør om det skal gis tilskudd og hvor stort det skal være, innenfor rammen fra Husbanken og egne prioriteringer (Husbankens veiledere; ingen rettskrav)."
+    }
+   },
+   "grunnlag": "Ingen lov- eller forskriftshjemmel; ordningen følger Husbankens retningslinjer. Tilskuddet er et begunstigende vedtak uten rettskrav, og kommunen avgjør om og hvor mye etter egne prioriteringer. Det er lokalt_skjonn. Begge målerne var enige.",
+   "kilder": [
+    {
+     "type": "url",
+     "url": "https://www.husbanken.no/kommune/startlaan/kommunale-boligtilskudd/veileder-tilskudd-til-tilpasning/",
+     "hva": "Husbankens rettleiar for tilskot til tilpassing: kommunen har ingen plikt til å gi tilskudd, men må behandle søknaden; den avgjør om og hvor mye, med betydelig skjønn."
+    },
+    {
+     "type": "url",
+     "url": "https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-etablering-og-tilpasning-distrikt/",
+     "hva": "Husbanken om tilskudd til etablering og tilpasning i distriktskommuner."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "oljetank": {
+   "gruppe": 4,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "forskrift om kommunens myndighet etter forurensningsloven § 4 første ledd bokstav a, § 7",
+     "til": "forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav a, § 7 bokstav b"
+    }
+   },
+   "grunnlag": "Nivået er riktig: kommunen kan gi lokal forskrift om nedgravde oljetanker. Bare feltet presiseres: § 4 har ett ledd, og forskriftshjemmelen i § 7 er andre punkt (bokstav b), ikke hele § 7, som også omfatter brenning, avløp og påslipp. Endringen gjelder bare hjemmelfeltet.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §4/ledd-1/punkt-1",
+     "sitat": "nedgravde oljetanker, og kan herunder fastsette forskrift i tråd med forskrift 1. juni 2004 nr. 931 om begrensning av forurensning kapittel 1"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §7/ledd-1/punkt-2",
+     "sitat": "§ 1-2 om tiltak for å motvirke fare for forurensning fra nedgravde oljetanker"
+    },
+    {
+     "type": "url",
+     "url": "https://www.miljodirektoratet.no/ansvarsomrader/forurensning/forurenset-grunn/for-myndigheter/nedgravne-oljetankar/myndigheit-etter-forureiningslova/",
+     "hva": "Miljødirektoratet: kommunen kan ikke bruke hjemlene i forurensningsforskriften kapittel 1 uten lokal forskrift."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "2 sikre: Porsanger (LF/2018-10-18-2328, forskrift om nedgravde oljetanker) og Fredrikstad (LTII/2026-04-30-711), men Fredrikstads er en gebyrforskrift for vann og avløp."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "forurenset-grunn": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "nasjonalt_lik"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "forskrift om kommunens myndighet etter forurensningsloven § 6",
+     "til": null
+    }
+   },
+   "grunnlag": "Kommunen er forurensningsmyndighet etter forurensningsforskriften kapittel 2 (§ 1), men forskriftsmyndigheten etter forurensningsloven § 9 er bare delegert for de sju områdene i § 7, og kapittel 2 er ikke blant dem. Den eneste hjemmelen som nevner forurenset grunn er § 6 bokstav c, som er gebyrforskrift (pris) og ikke løfter nivået. Godkjenning av tiltaksplan er kontroll mot nasjonale krav (§ 2-5 og § 2-6), og bare Miljødirektoratet kan dispensere; adgangen til å sette vilkår og kreve revidert plan er alminnelig forvaltningsskjønn innenfor nasjonale krav. Nivået blir nasjonalt_lik.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §7/ledd-1",
+     "sitat": "Kommunen har myndighet til å fastsette forskrifter i medhold av forurensingsloven § 9 på følgende områder:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §6/ledd-1/punkt-3",
+     "sitat": "for behandling av søknader og tilsyn i henhold til forurensningsforskriften § 2-12 vedrørende opprydding i forurenset grunn ved bygge- og gravearbeider."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §1/ledd-1/punkt-1/punkt-1",
+     "sitat": "Kapittel 2 om opprydding i forurenset grunn ved bygge- og gravearbeider"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forurensningsloven – forurl §9/ledd-1",
+     "sitat": "Forurensningsmyndigheten kan gi forskrifter om:"
+    },
+    {
+     "type": "url",
+     "url": "https://www.miljodirektoratet.no/globalassets/publikasjoner/M820/M820.pdf",
+     "hva": "Veileder M-820 til forurensningsforskriften kap. 2: tiltaksplanen skal være godkjent av kommunen før terrenginngrep; akseptkriterier etter § 2-5; bare Miljødirektoratet kan dispensere (§ 41-4)."
+    },
+    {
+     "type": "url",
+     "url": "https://www.miljodirektoratet.no/ansvarsomrader/forurensning/forurenset-grunn/for-naringsliv/forurenset-grunn-veileder/tiltak-i-forurenset-grunn/tiltaksplan/",
+     "hva": "Miljødirektoratet: tiltak kan gjennomføres etter at tiltaksplanen er vurdert og godkjent av kommunen; myndigheten kan sette vilkår og kreve revidert plan."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Søk «forurenset grunn|grunnforurensning»: 0 lokale regler i biblioteket; 0 poster koblet til masteren."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": true
+  },
+  "lb-smil": {
+   "gruppe": 4,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunal tiltaksstrategi styrer prioriteringene",
+     "til": "Tilskudd «kan innvilges» og prioriteres etter lokale målsettinger og strategier; kommunen fastsetter overordnede retningslinjer for prioritering av søknader (tiltaksstrategi) og kan fastsette søknadsfrist (forskrift om spesielle miljøtiltak i jordbruket § 1, § 5 første ledd, § 6 første ledd, § 8 andre ledd)."
+    }
+   },
+   "grunnlag": "Nivået er riktig: begunstigende kan-tilskudd uten rettskrav, prioritert etter kommunens egne retningslinjer. De kommunale retningslinjene er ikke forskrift. Endringen gjelder bare teksten i lokalt_skjonn, som manglet paragraf.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om spesielle miljøtiltak i jordbruket §8/ledd-2",
+     "sitat": "Kommunen skal fastsette overordnede retningslinjer for prioritering av søknader."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om spesielle miljøtiltak i jordbruket §1/ledd-1",
+     "sitat": "Prosjektene og tiltakene skal prioriteres ut fra lokale målsettinger og strategier."
+    },
+    {
+     "type": "url",
+     "url": "https://www.skien.kommune.no/media/ktwobh1r/tiltaksstrategier-tilskudd-i-landbruket-skien-og-porsgrunn-2023-2025.pdf",
+     "hva": "Tiltaksstrategi for Skien og Porsgrunn: høy, middels og lav prioritet for SMIL-tiltak; «Innenfor disse rammene kan kommunen foreta prioriteringer»."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "4 retningslinjer (tiltaksstrategier) i 3 kommuner, ingen forskrifter."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "lb-drenering": {
+   "gruppe": 4,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Tilskudd «kan gis» innenfor kommunens ramme; ved knapphet prioriterer kommunen søknadene etter nasjonal prioritet (§ 6) og egen tiltaksstrategi, og fastsetter søknadsfristen (forskrift om tilskudd til drenering av jordbruksjord § 3 første ledd, § 5 første ledd, § 6)."
+    }
+   },
+   "grunnlag": "Forskriften gir ikke rettskrav: tilskudd «kan gis», midlene er en ramme som fordeles til kommunen, og § 6 forutsetter prioritering når søknadene overstiger rammen. Kommunene prioriterer etter egne tiltaksstrategier og fastsetter frist, så like søknader kan få ulikt utfall. Etter definisjonene er dette et begunstigende kan-vedtak uten rettskrav med prioritering etter kommunens ressurser, altså lokalt_skjonn (samme mønster som SMIL). Satsen er nasjonal, men det endrer ikke utfallet om tilskudd blir gitt.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om tilskudd til drenering av jordbruksjord §3/ledd-1",
+     "sitat": "Tilskudd etter denne forskriften kan gis til eier av eller foretak som leier tidligere grøftet jordbruksareal og som drenerer dette arealet."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om tilskudd til drenering av jordbruksjord §6/ledd-1",
+     "sitat": "Tiltak der dreneringen både gir økt jordbruksproduksjon og reduserer faren for vannforurensing skal prioriteres."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om tilskudd til drenering av jordbruksjord §5/ledd-1",
+     "sitat": "Søknad om tilskudd skal sendes kommunen der arealet som skal dreneres ligger, innen den fristen kommunen bestemmer."
+    },
+    {
+     "type": "url",
+     "url": "https://www.skien.kommune.no/media/ktwobh1r/tiltaksstrategier-tilskudd-i-landbruket-skien-og-porsgrunn-2023-2025.pdf",
+     "hva": "Tiltaksstrategi Skien/Porsgrunn: «§ 6 angir mål og avgrensninger ... Innenfor disse rammene kan kommunen foreta prioriteringer.»"
+    },
+    {
+     "type": "url",
+     "url": "https://www.asker.kommune.no/natur-og-friluft/landbruk-jord--og-skogbruk/smil-og-tilskudd-til-drenering/",
+     "hva": "Asker: SMIL og drenering forvaltes med kommunal tiltaksstrategi og egne vilkår (minstebeløp 3000 kr)."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "lb-nmsk": {
+   "gruppe": 4,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunal tiltaksstrategi",
+     "til": "Tilskudd «kan» gis ut fra regionale og lokale prioriteringer, etter overordnede retningslinjer for prioritering av søknader utarbeidet med kommunene (forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3 andre ledd, § 4–§ 8)."
+    }
+   },
+   "grunnlag": "Nivået er riktig: begunstigende kan-tilskudd etter lokale prioriteringer, uten kommunal forskriftshjemmel (begge måleagentene var enige). Endringen gjelder bare teksten i lokalt_skjonn, som manglet paragraf («Kommunal tiltaksstrategi»).",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljøtiltak mv. i skogbruket §1/ledd-1",
+     "sitat": "at det ut fra regionale og lokale prioriteringer blir stimulert til økt verdiskaping i skogbruket"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljøtiltak mv. i skogbruket §3/ledd-2",
+     "sitat": "Det skal fastsettes overordnede retningslinjer for prioritering av søknader."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "6 retningslinjer (tiltaksstrategier) i 6 kommuner, ingen forskrifter."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "pbl-tillatelse": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommuneplan og reguleringsplaner styrer utfallet",
+     "til": "Kommuneplanens arealdel og reguleringsplaner styrer utfallet (pbl § 21-4 første ledd: tillatelse gis når tiltaket ikke strider mot bestemmelser gitt i eller i medhold av loven)"
+    }
+   },
+   "grunnlag": "Tillatelsen er i utgangspunktet et rettskrav etter nasjonale vilkår, men innholdet i vilkårene bestemmes av kommunens egne arealplaner, som etter definisjonene gir lokalt_skjonn. Den eneste kommunale forskriftshjemmelen i byggesaksreglene er gebyrhjemmelen i pbl § 33-1, som er pris og ikke løfter nivået. Bibliotekets sikre forskrifter er gebyrforskrifter eller feilkoblet.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §21-4/ledd-1",
+     "sitat": "gi tillatelse dersom tiltaket ikke er i strid med bestemmelser gitt i eller i medhold av denne loven"
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §33-1/ledd-1",
+     "sitat": "Kommunestyret selv kan gi forskrift om gebyr til kommunen for"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "6 sikre lokale forskrifter koblet, alle gebyrforskrifter (Kviteseid, Nome, Sandnes byggesaksgebyr) eller feilkoblet (Bergen feieforskrift, Sortland forurensningsgebyr); ingen gjelder vilkår for tillatelse"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "pbl-uten-ansvarsrett": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Planbestemmelser",
+     "til": "Kommunen avgjør etter skjønn om andre mindre tiltak kan forestås av tiltakshaver (pbl § 20-4 første ledd bokstav e); arealplanene styrer utfallet"
+    }
+   },
+   "grunnlag": "Nivået er riktig. Ingen kommunal forskriftshjemmel (§ 20-4 andre ledd gir departementet hjemmel). Skjønnet følger dessuten uttrykkelig av § 20-4 første ledd bokstav e («etter kommunens skjønn»), i tillegg til at planene styrer utfallet; feltet lokalt_skjonn bør si dette i stedet for bare «Planbestemmelser».",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §20-4/ledd-1/punkt-5",
+     "sitat": "andre mindre tiltak som etter kommunens skjønn kan forestås av tiltakshaver"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "pbl-dispensasjon": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Skjønn innenfor § 19-2",
+     "til": "Kommunen «kan» gi dispensasjon når vilkårene i pbl § 19-2 andre ledd er oppfylt; samlet skjønn uten rettskrav (pbl § 19-2 første og andre ledd)"
+    }
+   },
+   "grunnlag": "Dispensasjon er et begunstigende kan-vedtak uten rettskrav selv når vilkårene i § 19-2 andre ledd er oppfylt, og er etter definisjonene typisk lokalt_skjonn. Forskriftshjemmelen i § 19-2 fjerde ledd ligger hos departementet.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §19-2/ledd-1",
+     "sitat": "Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov."
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §19-2/ledd-4",
+     "sitat": "Departementet kan i forskrift gi regler for omfanget av dispensasjoner"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "pbl-ulovlighet": {
+   "gruppe": 5,
+   "endret": {
+    "niva": {
+     "fra": "lokal_forskrift_mulig",
+     "til": "lokalt_skjonn"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": "pbl § 33-1",
+     "til": null
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen kan avstå fra å forfølge overtredelser av mindre betydning (pbl § 32-1 andre ledd), velger reaksjon (§ 32-3, § 32-5, § 32-8) og kan nedsette eller frafalle ilagt tvangsmulkt (§ 32-5 andre ledd)"
+    }
+   },
+   "grunnlag": "Pbl. § 33-1 er en ren gebyrhjemmel og skal etter definisjonene verken løfte nivået eller oppgis som hjemmel. Jeg har gått gjennom hele kapittel 32 (§§ 32-1 til 32-10), § 25-1 og alle forekomster av «kommunestyret» og «forskrift» i pbl: alle forskriftshjemler om ulovlighetsoppfølging, tvangsmulkt og overtredelsesgebyr ligger hos departementet (§ 32-8 sjette ledd, byggesaksforskriften kap. 16). § 32-1 andre ledd overlater uttrykkelig til kommunen å la være å forfølge mindre overtredelser, og § 32-5 andre ledd lar kommunen nedsette eller frafalle tvangsmulkt; det er lokalt_skjonn etter definisjonene. Bibliotekets to sikre forskrifter er vinterforskrifter for oppmåling og gjelder ikke denne tjenesten.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §32-1/ledd-2",
+     "sitat": "Er overtredelsen av mindre betydning, kan kommunen avstå fra å forfølge ulovligheten. Beslutning om dette er ikke enkeltvedtak."
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §33-1/ledd-1",
+     "sitat": "Kommunestyret selv kan gi forskrift om gebyr til kommunen for"
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §32-8/ledd-6",
+     "sitat": "Departementet gir forskrift med nærmere regler om gjennomføring av denne bestemmelsen"
+    },
+    {
+     "type": "url",
+     "url": "https://www.dibk.no/saksbehandling-tilsyn-og-kontroll/veiledning-for-kommunalt-tilsyn/5.nar-tilsynet-avdekker-avvik",
+     "hva": "DiBKs veiledning: kommunen skal som hovedregel forfølge ulovligheter, men kan avstå ved overtredelser av mindre betydning (§ 32-1 andre ledd) og vurderer selv reaksjonene; ingenting om lokal forskrift"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "2 sikre forskrifter koblet (Hamarøy LF/2009-12-10-1614 og Nannestad LF/2010-09-01-1386), men begge er vinterforskrifter om oppmålingsfrist etter matrikkelforskriften § 18 tredje ledd; de øvrige er gebyrforskrifter"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": true
+  },
+  "pbl-privat-plan": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunen kan stoppe planinitiativ (§ 12-8)",
+     "til": "Kommunen kan stoppe et privat planinitiativ når den finner at det ikke bør føre fram (pbl § 12-8 andre ledd), og avgjør om forslaget skal fremmes (§ 12-11)"
+    }
+   },
+   "grunnlag": "Utfallet beror på kommunens planpolitiske skjønn (§ 12-8 andre ledd og § 12-11). Forskriften om behandling av private forslag er statlig. Bibliotekets eneste sikre forskrift er en gebyrforskrift etter § 33-1 første ledd bokstav c, som er pris.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §12-8/ledd-2",
+     "sitat": "Finner kommunen at et privat planinitiativ ikke bør føre frem, kan kommunen beslutte at initiativet skal stoppes."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "1 sikker forskrift koblet (Sandnes LF/2025-02-03-143), men den er gebyrforskrift for plansaker; ellers bare gebyrregulativer"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "veg-graving": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Lokale gravereglementer (ikke forskrift)",
+     "til": "Særskilt løyve fra kommunen som vegstyremakt uten lovfestede vilkår (veglova § 32 første ledd, § 57 andre ledd bokstav a); lokale gravereglementer er ikke forskrift"
+    }
+   },
+   "grunnlag": "Løyvet etter § 32 og § 57 er et kan-vedtak uten lovfestede vilkår, og kommunene stiller vilkår i egne gravereglementer; det gir lokalt_skjonn. Forskriftshjemmelen i § 32 andre ledd ligger hos departementet (ledningsforskriften), og kostnadsdekningen i ledningsforskriften § 18 er pris. Lokale gravereglementer har ingen forskriftshjemmel og løfter ikke nivået.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §32/ledd-1",
+     "sitat": "må ikkje utan særskilt løyve frå vegstyremakta leggast over, under, langs eller nærare offentlig veg enn 3 meter frå vegkant"
+    },
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §32/ledd-2",
+     "sitat": "Departementet kan gi forskrift om vilkår for løyve, sakshandsaming, utgiftsdeling og gebyr"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om ledninger i offentlig veg §1/ledd-1",
+     "sitat": "Forskriften skal sikre et ensartet og landsdekkende regelverk og øke graden av forutberegnelighet."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "veg-byggegrense": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Byggegrensen kan følge av kommuneplan eller reguleringsplan (veglova § 29 første og andre ledd); ellers gir kommunen som vegstyremakt særskilt løyve etter skjønn (§ 30 første ledd)",
+     "til": "Byggegrensen kan følge av kommuneplan eller reguleringsplan (veglova § 29 første ledd); ellers gir kommunen som vegstyremakt særskilt løyve etter skjønn (§ 30 første ledd)"
+    }
+   },
+   "grunnlag": "Løyvet er et kan-vedtak uten lovfestede vilkår, og byggegrensen kan følge av kommunens planer. Bare fylkeskommunen (for fylkesveg) og departementet kan fastsette andre avstander (§ 29 tredje og fjerde ledd); kommunen har ingen forskriftshjemmel. Feltet lokalt_skjonn bør vise til § 29 første ledd, ikke «første og andre ledd».",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §30/ledd-1",
+     "sitat": "Utan særskilt løyve frå vegstyremakta kan byggverk, her òg laus kiosk, opplag eller anna større innretning ikkje plasserast innafor byggegrenser"
+    },
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §29/ledd-1",
+     "sitat": "dersom ikkje anna følgjer av arealdel av kommuneplan eller reguleringsplan etter plan- og bygningsloven"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "park-gebyrklage": {
+   "gruppe": 5,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen kan ettergi ilagt parkeringsgebyr når særlige grunner knyttet til ileggelsen tilsier det (forskrift om offentlig parkeringsgebyr § 7 tredje ledd)"
+    }
+   },
+   "grunnlag": "Selve klagebehandlingen er rettsanvendelse etter nasjonale regler, med overprøving i Parkeringsklagenemnda eller tingretten. Men forskrift om offentlig parkeringsgebyr § 7 tredje ledd gir kommunen et begunstigende kan-vedtak (ettergivelse ved «særlige grunner») uten rettskrav, og etter definisjonene og regelen om sterkeste hjemmel gir det lokalt_skjonn, på linje med ettergivelse av eiendomsskatt. Ingen kommunal forskriftshjemmel.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om offentlig parkeringsgebyr §7/ledd-3",
+     "sitat": "Dersom særlige grunner knyttet til ileggelsen tilsier det, kan kommunen/politiet ettergi ilagt gebyr."
+    },
+    {
+     "type": "korpus",
+     "ref": "Parkeringsforskriften §44/ledd-4",
+     "sitat": "Alle klager skal realitetsbehandles."
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "havn-tiltak": {
+   "gruppe": 5,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "havne- og farvannsloven § 8 første ledd, § 9 første ledd",
+     "til": "havne- og farvannsloven § 9 første ledd, § 8 første ledd"
+    }
+   },
+   "grunnlag": "Kommunale forskrifter etter § 9 første ledd (ankring, snøtømming i sjø, dykking, sjøfly) og § 8 første ledd (ferdsel med fritidsfartøy) blir etter § 14 første ledd tredje punktum vilkår for tillatelsen, og aktiviteter regnes som tiltak. Kommunen kan altså ved lokal forskrift fastsette regler som binder søkerne. § 9 er den mest direkte hjemmelen og bør stå først; § 8 gjelder særlig arrangementer og aktiviteter med fritidsfartøy. Gebyr etter § 33 er pris.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Havne- og farvannsloven §14/ledd-1",
+     "sitat": "Det kan ikke gis tillatelse til tiltak som vil stride mot bestemmelser gitt i eller i medhold av denne loven."
+    },
+    {
+     "type": "korpus",
+     "ref": "Havne- og farvannsloven §9/ledd-1",
+     "sitat": "Kommunen kan fatte enkeltvedtak eller gi forskrift av hensyn til sikker ferdsel i kommunens sjøområde om"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Ingen sikre forskrifter koblet; 3 mulige forskrifter og 4 vedtekter (havnevedtekter/ordensforskrifter) i 22 kommuner, resten gebyrregulativer"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "brann-bal": {
+   "gruppe": 5,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "forskrift om brannforebygging § 3 tredje ledd bokstav b, § 3 fjerde ledd, § 3 femte ledd",
+     "til": "forskrift om brannforebygging § 3 tredje ledd bokstav b, § 3 fjerde ledd, § 3 femte ledd; forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav b"
+    },
+    "lokalt_skjonn": {
+     "fra": "Lokale forbud og meldeplikt",
+     "til": "Kommunen kan gi tillatelse til å gjøre opp ild i forbudsperioden (forskrift om brannforebygging § 3 tredje ledd bokstav a) og innføre forbud ved spesielt stor brannfare (§ 3 fjerde ledd)"
+    }
+   },
+   "grunnlag": "Nivået er riktig: kommunestyret kan ved lokal forskrift tillate bål i forbudsperioden (§ 3 tredje ledd bokstav b) og innføre forbud (§ 3 fjerde og femte ledd). Bibliotekets sikre forskrifter om åpen brenning (Færder, Rakkestad) har imidlertid en annen hjemmel, som også gjelder brenning utendørs: forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav b (lokal forskrift etter forurensningsloven § 9 med strengere krav til åpen brenning). Den bør føyes til hjemmelsfeltet. Feltet lokalt_skjonn («Lokale forbud og meldeplikt») bør beskrive kan-tillatelsen og forbudsadgangen; meldeplikt har ingen egen hjemmel i § 3.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om brannforebygging §3/ledd-3/punkt-2",
+     "sitat": "kommunestyret selv gjennom lokal forskrift har tillatt dette fordi lokale forhold tilsier det eller"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om brannforebygging §3/ledd-5",
+     "sitat": "Forbudet kan vedtas som forskrift uten forhåndsvarsling og kunngjøring"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §4/ledd-1/punkt-2",
+     "sitat": "Kommunen kan i lokal forskrift etter forurensningsloven § 9 fastsette strengere krav enn det som følger av forurensningsloven § 8."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "2 sikre forskrifter om åpen brenning: Færder (LF/2018-06-20-1010) og Rakkestad (LF/2006-02-16-575); mulige i Oslo, Sel, Kvæfjord og Sokndal, med hjemmel i forurensningsloven § 9"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "brann-fyrverkeri-handel": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Kommunen kan begrense tillatelsen (forskrift om håndtering av eksplosjonsfarlig stoff § 9-1 første ledd, § 9-4 tredje ledd)",
+     "til": "Tillatelse gis bare til den som anses skikket og kan begrenses slik kommunen bestemmer (forskrift om håndtering av eksplosjonsfarlig stoff § 9-1 første ledd); kommunen kan gjøre unntak for mindre kjøpesenter (§ 9-4 tredje ledd)"
+    }
+   },
+   "grunnlag": "Kommunen har et reelt skjønn ved tildeling og begrensning av handelstillatelsen (§ 9-1 første ledd) og ved unntak for mindre kjøpesenter (§ 9-4 tredje ledd). Den eneste kommunale forskriftshjemmelen om handel er gebyrhjemmelen i § 9-2 andre ledd (pris). Forbudssoner etter § 2-10A gjelder bruk, ikke handel.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om fyrverkeri og pyrotekniske varer §9-1/ledd-1",
+     "sitat": "Tillatelsen til handel kan bare gis til den som anses skikket ... Tillatelsen kan ellers begrenses slik vedkommende myndighet bestemmer."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om fyrverkeri og pyrotekniske varer §9-2/ledd-2",
+     "sitat": "Kommunestyret selv kan fastsette lokal forskrift om gebyr for dekning av faktiske utgifter"
+    },
+    {
+     "type": "url",
+     "url": "https://www.dsb.no/farlige-stoffer/fyrverkeri-og-pyroteknikk/informasjon-og-faktaark/kjop-salg-bruk-og-kontroll-av-fyrverkeri/",
+     "hva": "DSB: kommunen gir tillatelse til handel med fyrverkeri; nevner bare lokal forskrift om gebyr for saksbehandlingen og lokale forskrifter om begrensninger i bruk"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "brann-fyrverkeri-avfyring": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Leder av brannvesenet gir tillatelse etter skjønn, uten lovfestede vilkår (forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd)"
+    }
+   },
+   "grunnlag": "Kommunestyret kan etter § 2-10A første ledd gi forskrift om begrensninger i bruk av fyrverkeri og lokale forbudssoner, som avgrenser hvor tillatelse til avfyring kan gis. Hjemmelen er i kraft for pyrotekniske varer (forskriften er bare opphevet for andre eksplosiver fra 1. juli 2017). Feltet lokalt_skjonn kan i tillegg beskrive at brannsjefens tillatelse etter § 2-10 femte ledd er et skjønnsmessig kan-vedtak.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om fyrverkeri og pyrotekniske varer §2-10A/ledd-1",
+     "sitat": "kan kommunestyret selv fastsette forskrifter om begrensninger i bruk av fyrverkeri i spesifikt angitte områder"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om fyrverkeri og pyrotekniske varer §2-10/ledd-5",
+     "sitat": "må ikke finne sted i tettbebyggelse eller nær tørr skog eller andre brannfarlige omgivelser uten tillatelse fra leder av brannvesenet"
+    },
+    {
+     "type": "url",
+     "url": "https://www.levanger.kommune.no/_f/p1/i03afef40-817d-434e-9d0a-1c95b3a452cf/forskrift-om-lokale-forbudssoner-levanger-kommune.PDF",
+     "hva": "Levanger kommunes forskrift om lokale forbudssoner for fyrverkeri (eksempel på lokal forskrift etter § 2-10A); tilsvarende i Holmestrand og Moss"
+    },
+    {
+     "type": "url",
+     "url": "https://www.dsb.no/farlige-stoffer/fyrverkeri-og-pyroteknikk/informasjon-og-faktaark/kjop-salg-bruk-og-kontroll-av-fyrverkeri/",
+     "hva": "DSB: kommunen kan fastsette lokale forskrifter om begrensninger i bruk av fyrverkeri og forbudssoner, men ikke totalforbud"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "eskatt-fritak": {
+   "gruppe": 5,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Hvilke fritak som gjelder, vedtas lokalt",
+     "til": "Kommunestyret velger hvilke fritak etter § 7 bokstav a til e som skal gjelde (eigedomsskattelova § 7)"
+    }
+   },
+   "grunnlag": "Kommunestyret fastsetter generelle fritaksregler for kategorier av eiendom (§ 7) som del av de årlige reglene (§ 10); det er generelle regler om vilkårene for fritak som binder skattyterne, og nivået lokal_forskrift_mulig er riktig. Feltet lokalt_skjonn bør beskrive valget av fritak i stedet for den generelle teksten.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Eigedomsskattelova §7/ledd-1",
+     "sitat": "Kommunestyret kan fritaka desse eigedomane heilt eller delvis for eigedomsskatt:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Eigedomsskattelova §10/ledd-1",
+     "sitat": "Kommunestyret fastset kvart år i samband med budsjettet kva satsar og reglar som skal nyttast"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "pbl-refusjon": {
+   "gruppe": 5,
+   "endret": {
+    "niva": {
+     "fra": "lokalt_skjonn",
+     "til": "lokal_forskrift_mulig"
+    },
+    "hjemmel_lokal_forskrift": {
+     "fra": null,
+     "til": "pbl § 18-7 første ledd tredje punktum"
+    }
+   },
+   "grunnlag": "Pbl. § 18-7 første ledd tredje punktum lar kommunestyret, for hele eller deler av kommunen, fastsette en annen fordeling mellom tomteareal og tillatt utnytting og andre fordelingsfaktorer. Departementet sier at dette må gjøres som et generelt vedtak, ikke i den enkelte sak; et generelt vedtak som binder de refusjonspliktige, er forskrift (fvl. § 2 første ledd bokstav c). Fordelingsnøkkelen er innholdet i refusjonsvedtaket, ikke gebyr eller egenbetaling til kommunen, så pris-regelen gjelder ikke. Etter regelen om sterkeste hjemmel blir nivået lokal_forskrift_mulig; skjønnet etter § 18-6 og § 18-8 står fortsatt i lokalt_skjonn-feltet.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §18-7/ledd-1",
+     "sitat": "Kommunestyret kan for hele eller del av kommunen fastsette et annet forhold mellom faktorene og at andre faktorer skal anvendes."
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §18-8/ledd-2",
+     "sitat": "kan den foreta en skjønnsmessig reduksjon av refusjonskravet, eller la det bortfalle i sin helhet"
+    },
+    {
+     "type": "url",
+     "url": "https://www.regjeringen.no/no/dokumenter/-18-7-svar-pa-sporsmal-om-kommunestyrets-adgang-til-a-fastsette-et-annet-forhold-mellom-fordelingsfaktorene-og-andre-faktorer-for-fordeling-av-kostnader-enn-det-som-folger-av-pbl.-18-7-forste-ledd/id2960491/",
+     "hva": "Kommunal- og distriktsdepartementets tolkningsuttalelse om § 18-7 første ledd: kommunestyret kan fastsette en annen fordelingsnøkkel, men ikke i en konkret refusjonssak; det må gjøres som et generelt vedtak"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "alk-salg": {
+   "gruppe": 6,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Antall bevillinger, alkoholpolitisk handlingsplan (§ 1-7d)",
+     "til": "Om bevilling bør gis og antall bevillinger (alkoholloven § 1-7a første og andre ledd), vilkår (§ 3-2), innenfor alkoholpolitisk handlingsplan (§ 1-7d)"
+    }
+   },
+   "grunnlag": "§ 3-7 andre ledd lar kommunestyret «generelt for kommunen» innskrenke eller utvide salgstiden; en generell regel som binder bevillingshaverne er forskrift (fvl. § 2). Sju sikre lokale forskrifter om salgstider bekrefter praksis. I tillegg har kommunen reelt skjønn over om bevilling skal gis (§ 1-7a), som ikke endrer nivået. lokalt_skjonn-teksten er presisert med § 1-7a i stedet for bare handlingsplanen.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §3-7/ledd-2",
+     "sitat": "Kommunestyret kan generelt for kommunen eller for det enkelte salgssted innskrenke eller utvide tiden for salg"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §1-7a/ledd-2",
+     "sitat": "Kommunen kan beslutte at det ikke skal gis mer enn et bestemt antall bevillinger til salg eller skjenking."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "7 sikre lokale forskrifter om salgstider for alkohol: Asker, Drammen, Hamar, Lillestrøm (salgstider gruppe 1), Luster, Nes, Stad"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/alkoholloven",
+     "hva": "Helsedirektoratets rundskriv Alkoholloven med kommentarer; kommunen fastsetter salgs- og skjenketider innenfor lovens rammer, i forskrift eller i bevillingsvedtaket"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "alk-skjenk": {
+   "gruppe": 6,
+   "endret": {
+    "hjemmel_lokal_forskrift": {
+     "fra": "alkoholloven § 4-4 andre ledd (skjenketider, ofte i lokal forskrift)",
+     "til": "alkoholloven § 4-4 andre ledd"
+    },
+    "lokalt_skjonn": {
+     "fra": "Antall, skjenketider og vilkår",
+     "til": "Om bevilling bør gis og antall bevillinger (alkoholloven § 1-7a første og andre ledd), skjenketider (§ 4-4 andre og tredje ledd) og vilkår (§ 4-3)"
+    }
+   },
+   "grunnlag": "Nivået er riktig: § 4-4 andre ledd gir kommunestyret hjemmel til generelle regler om skjenketid for kommunen, dvs. lokal forskrift som binder bevillingshaverne, og biblioteket har 12 sikre slike forskrifter. Feltet hjemmel_lokal_forskrift må renses for parentesen «(skjenketider, ofte i lokal forskrift)» slik at det bare oppgir paragraf og ledd. lokalt_skjonn bør peke på paragrafer.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-4/ledd-2",
+     "sitat": "Kommunestyret kan generelt for kommunen eller for det enkelte skjenkested innskrenke eller utvide tiden for skjenking"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §1-7a/ledd-1",
+     "sitat": "Ved vurderingen av om bevilling bør gis, kan kommunen blant annet legge vekt på antallet salgs- og skjenkesteder"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "12 sikre lokale forskrifter koblet til skjenkebevilling, bl.a. Asker, Drammen, Hamar, Luster, Nes og Stad (salgs- og skjenketider)"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/alkoholloven/kapittel-4-kommunale-skjenkebevillinger/-4-4.tidsinnskrenkninger-for-skjenking-av-alkoholholdig-drikker",
+     "hva": "Helsedirektoratets kommentar til § 4-4: kommunen kan fastsette skjenketider i forskrift eller i bevillingsvedtaket, innenfor maksimaltidene"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "alk-enkelt": {
+   "gruppe": 6,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Bevilling for en enkelt anledning «kan» gis (alkoholloven § 1-6 andre ledd) etter kommunens skjønn (§ 1-7a); skjenketiden kan utvides for anledningen (§ 4-4 tredje ledd)"
+    }
+   },
+   "grunnlag": "Kommunale skjenketidsforskrifter etter § 4-4 andre ledd gjelder også bevillinger for en enkelt anledning, så nivået lokal_forskrift_mulig med denne hjemmelen er riktig. lokalt_skjonn-feltet er null, men bevillingen er et begunstigende «kan»-vedtak uten rettskrav (§ 1-6 andre ledd, § 1-7a), så feltet bør fylles ut.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §1-6/ledd-2",
+     "sitat": "Slike bevillinger kan dessuten gis for en bestemt del av året, og for en enkelt bestemt anledning."
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-4/ledd-2",
+     "sitat": "Kommunestyret kan generelt for kommunen eller for det enkelte skjenkested innskrenke eller utvide tiden for skjenking"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-4/ledd-3",
+     "sitat": "Fastsatt skjenketid kan utvides for en enkelt anledning."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "alk-ambulerende": {
+   "gruppe": 6,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Om kommunestyret oppretter ambulerende bevillinger, hvor mange, og om de tillates utøvd for en anledning (alkoholloven § 4-5 første ledd)"
+    },
+    "betinget": {
+     "fra": null,
+     "til": "Bare i kommuner der kommunestyret har opprettet ambulerende bevillinger (alkoholloven § 4-5 første ledd)."
+    }
+   },
+   "grunnlag": "§ 4-5 er en ren «kan»-ordning: kommunen velger om den vil ha ambulerende bevillinger og om bruk godkjennes for en anledning, så tjenesten har klart lokalt skjønn og bør ha lokalt_skjonn utfylt og betinget satt. Skjenketiden for ambulerende skjenking følger kommunens generelle skjenketidsforskrift etter § 4-4 andre ledd, som er den sterkeste hjemmelen; nivået står.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-5/ledd-1",
+     "sitat": "Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-4/ledd-2",
+     "sitat": "Kommunestyret kan generelt for kommunen eller for det enkelte skjenkested innskrenke eller utvide tiden for skjenking"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/alkoholloven/kapittel-4-kommunale-skjenkebevillinger",
+     "hva": "Helsedirektoratets kommentar til § 4-5: kommunestyret kan opprette et bestemt antall ambulerende bevillinger som først knyttes til person og sted ved bruk"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "serv-bevilling": {
+   "gruppe": 6,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Unntak fra åpningstidene for det enkelte serveringssted når særlige grunner foreligger, og utvidet åpningstid ved enkeltstående anledninger (serveringsloven § 15 andre og fjerde ledd)"
+    }
+   },
+   "grunnlag": "Bevillingen er et rettskrav (§ 3 andre ledd), men § 15 første ledd gir kommunen uttrykkelig hjemmel for lokal forskrift om åpningstider som binder bevillingshaverne, og den sterkeste hjemmelen avgjør. Begge måleagentene i forrige runde var enige. lokalt_skjonn-feltet kan fylles ut med unntaksadgangen i § 15 andre og fjerde ledd.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Serveringsloven §15/ledd-1",
+     "sitat": "Kommunen kan i forskrift fastsette åpningstider for de serveringsstedene som ligger i kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Serveringsloven §3/ledd-2",
+     "sitat": "Bevilling skal gis dersom kravene i §§ 4 til 6, jf § 7, er oppfylt"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "1 sikker lokal forskrift om åpningstider for serveringssteder (Stord, LF/forskrift/2024-06-17-1231); mulige i Aurskog-Høland, Eidsvoll og Stjørdal med lest hjemmel serveringsloven § 15"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "film-konsesjon": {
+   "gruppe": 6,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Løyve gis av kommunestyret for inntil fem år og kan nektes ved regelbrudd (film- og videogramlova § 2 første og andre ledd)"
+    }
+   },
+   "grunnlag": "Bindende avgjørelse (lokal_forskrift_mulig), og jeg er enig: § 2 fjerde ledd lar kommunene fastsette vilkår for løyve, også generelt for alle løyvehavere i kommunen (forskrift), med den ene grensen at vilkårene ikke kan innebære totalforbud. Biblioteket har ingen lokale forskrifter, så hjemmelen ser lite brukt ut i praksis.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Film- og videogramlova – filml §2/ledd-4",
+     "sitat": "Kommunane kan fastsetje vilkår for løyve til framsyning av film og videogram."
+    },
+    {
+     "type": "korpus",
+     "ref": "Film- og videogramlova – filml §2/ledd-1",
+     "sitat": "Framsyning av film eller videogram i næring må ikkje skje utan løyve frå kommunestyret"
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  },
+  "mhv-kjoletarn": {
+   "gruppe": 6,
+   "endret": {
+    "niva": {
+     "fra": "nasjonalt_lik",
+     "til": "lokalt_skjonn"
+    },
+    "lokalt_skjonn": {
+     "fra": null,
+     "til": "Kommunen kan gi unntak fra kravet om ny vurdering fra akkreditert inspeksjonsorgan hvert femte år når vurderingen viser at vekstbetingelsene for Legionella ikke er til stede (forskrift om miljørettet helsevern § 11c tredje ledd)"
+    }
+   },
+   "grunnlag": "Resultatet av tjenesten omfatter om virksomheten må legge fram ny vurdering hvert femte år. § 11c tredje ledd sier at kommunen «kan» gi unntak når det nasjonale vilkåret er oppfylt; det er et begunstigende kan-vedtak uten rettskrav, slik at to like anlegg lovlig kan få ulikt utfall i to kommuner. Det er lokalt_skjonn etter definisjonene. Ingen kommunal forskriftshjemmel.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljørettet helsevern §11c/ledd-3",
+     "sitat": "Kommunen kan gi unntak fra krav om ny vurdering hvert femte år for kjøletårn og luftskrubbere der vurderingen etter annet ledd viser"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljørettet helsevern §11c/ledd-2",
+     "sitat": "og deretter hvert femte år, legge frem for kommunen en vurdering av innretningen fra et akkreditert inspeksjonsorgan."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/veiledere/legionella",
+     "hva": "Helsedirektoratets legionellaveileder: unntak forutsetter grundig dokumentasjon av at prosess og konstruksjon hindrer vekst; kommunen avgjør"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "bibliotek": {
+   "gruppe": 6,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Tilbud, omfang og åpningstid fastsettes av kommunen, og kommunen fastsetter reglement for biblioteket (folkebibliotekloven § 4 første og tredje ledd)",
+     "til": "Loven setter ingen minstestandard for tilbud, omfang og åpningstid; kommunen fastsetter dette og reglement for folkebiblioteket (folkebibliotekloven § 4 første og tredje ledd)"
+    }
+   },
+   "grunnlag": "§ 4 tredje ledd pålegger kommunen å fastsette et reglement, men forarbeidene beskriver det som retningslinjer for bibliotekdriften, ikke forskrift med plikter for brukerne; loven sier ikke at reglementet skal gis som forskrift. Gratisprinsippet og målgruppen (§ 1) er nasjonale, mens tilbud og omfang er overlatt til kommunen uten minstestandard. lokalt_skjonn er da riktig, og påkrevd forskrift har ikke grunnlag i lovteksten.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Folkebibliotekloven §4/ledd-3",
+     "sitat": "Kommunen fastsetter reglement for folkebiblioteket."
+    },
+    {
+     "type": "korpus",
+     "ref": "Folkebibliotekloven §1/ledd-1",
+     "sitat": "ved å stille bøker og andre medier gratis til disposisjon for alle som bor i landet."
+    },
+    {
+     "type": "url",
+     "url": "https://www.regjeringen.no/no/dokumenter/prop-135-l-20122013/id724286/?ch=4",
+     "hva": "Prop. 135 L (2012–2013): kommunen som bibliotekeier skal fastsette retningslinjer for bibliotekdriften; endringen skulle gi kommunen friere rammer for bibliotekreglementet"
+    }
+   ],
+   "sikkerhet": "usikker",
+   "saerskilt": false
+  },
+  "vigsel": {
+   "gruppe": 6,
+   "endret": {
+    "lokalt_skjonn": {
+     "fra": "Tid og sted for vigsel innenfor kravet om å dekke etterspørselen (forskrift om kommunale vigsler § 1), og om kommunen tilbyr vigsel til andre kommuners innbyggere (§ 3)",
+     "til": "Tid og sted for vigsel innenfor kravet om å dekke etterspørselen på en god måte (forskrift om kommunale vigsler § 1), om kommunen tilbyr vigsel ut over det vanlige tilbudet (§ 2 andre ledd) og til andre kommuners innbyggere (§ 3)"
+    }
+   },
+   "grunnlag": "Plikten og gratisprinsippet er nasjonale (ekteskapsloven § 12 a, forskriften § 2 første ledd), men omfanget er bare bundet av en rettslig minstestandard («dekke etterspørselen ... på en god måte»), og tilbud ut over det vanlige og til andre kommuners innbyggere er begunstigende kan-tilbud. Det er lokalt_skjonn. Forskriftshjemmelen i § 12 a andre ledd er departementets; «egne bestemmelser» i forskriften § 4 gjelder betaling og er pris.",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunale vigsler §1/ledd-1",
+     "sitat": "Tilbudet skal dekke etterspørselen i kommunen på en god måte og tilrettelegges for personer med funksjonsnedsettelse"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunale vigsler §3/ledd-1",
+     "sitat": "Tilbyr kommunen vigsel for andre enn de som er nevnt i § 2, kan kommunen ta betaling for nødvendige kostnader til vigselen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Ekteskapsloven – el §12a/ledd-2",
+     "sitat": "Departementet kan gi forskrift om kommunalt vigselstilbud med regler om at vigselstilbudet skal være tilgjengelig og om betaling for vigsler."
+    }
+   ],
+   "sikkerhet": "sikker",
+   "saerskilt": false
+  }
+ },
+ "ikke_fulgt": {
+  "bhg-gratis-kjernetid": {
+   "forslag": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "grunn": "Bindende nivå (juristrunden); uenigheten står på uklarhetslista.",
+   "juristens_begrunnelse": "Gratis kjernetid er et rettskrav etter en statlig forskrift: kommunen «skal» gi fritak når husholdningens inntekt er under grensen Stortinget fastsetter (§ 3c), etter søknad (§ 3d). Alder, timetall og inntektsgrense er nasjonale. Den oppgitte hjemmelen, bhl § 20 første ledd, gjelder foreldrebetaling (andre punktum: kommunen kan gi forskrift om lavere foreldrebetaling), altså pris, som etter definisjonene står i lokal_pris og ikke løfter nivået. Lovteksten gir derfor nasjonalt_lik."
+  }
+ },
+ "teller": {
+  "niva": 10,
+  "hjemmel_lokal_forskrift": 16,
+  "lokalt_skjonn": 46,
+  "betinget": 3,
+  "lokal_pris": 1,
+  "mastere": 52
+ },
+ "etter_malingen": {
+  "beskrivelse": "Rettet etter den uavhengige målingen i nivårunde 2 (presisjon/maling-niva2.json); ikke målt på nytt (etter_niva2). Bare der begge måleagentene sa feil og nivået ikke er bindende.",
+  "beslutninger": {
+   "ho-skolehelse": {
+    "endret": {
+     "niva": {
+      "fra": "nasjonalt_lik",
+      "til": "lokalt_skjonn"
+     },
+     "lokalt_skjonn": {
+      "fra": null,
+      "til": "Omfanget av skolehelsetjenesten og helsestasjon for ungdom innenfor «nødvendige» og forsvarlige tjenester fastsetter kommunen (hol § 3-1 første ledd, § 3-2 første ledd nr. 1); innholdet er bundet av forskrift om helsestasjons- og skolehelsetjenesten § 5 og § 6"
+     }
+    },
+    "grunnlag": "Begge måleagentene (D1 og D2): omfanget fastsettes innenfor «nødvendige» tjenester etter hol § 3-1; brukeren har ikke rettskrav på et bestemt omfang."
+   }
+  },
+  "ikke_endret": {
+   "bhg-gratis-kjernetid": "Begge måleagentene sa feil (hjemmelen gjelder pris; retten er nasjonal etter foreldrebetalingsforskriften § 3c). Nivået er bindende fra juristrunden og står; på uklarhetslista.",
+   "valg": "Bare D1 sa feil (søndagsvalg og lengre åpningstid etter valgloven § 9-1 fjerde og femte ledd); D2 regnet det som organisering. Ikke endret; på uklarhetslista."
+  }
+ }
+}

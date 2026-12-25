@@ -1,0 +1,75 @@
+{
+ "beskrivelse": "De fire hjemlene som ikke kan kontrolleres i korpuset, målt mot åpne kilder (ikke lovdata.no) av to juristagenter 2026-12-25. Riktig = begge sier riktig. Status per master; fire elementer gir ingen presisjon for lista.",
+ "dato": "2026-12-25",
+ "per_master": {
+  "avl-oljeholdig": {
+   "h1": "riktig",
+   "h2": "riktig",
+   "begge_riktig": true,
+   "h1_foreslatt": null,
+   "h2_foreslatt": null,
+   "h1_begrunnelse": "Forurensningsforskriften kap. 15 krever tillatelse før utslipp av oljeholdig avløpsvann etableres (§ 15-3, søknad etter § 15-4, kommunen avgjør innen seks uker etter § 15-5), og kommunen er forurensningsmyndighet. § 15A-4 gir kommunen adgang til å stille krav til påslipp til offentlig nett fra virksomheter utenfor kap. 15. Forskrift om kommunens myndighet etter forurensningsloven (20.12.2024 nr. 3400, i kraft 1.1.2025) § 1 legger myndigheten etter kap. 15 og kap. 15A til kommunen. Hjemmelen dekker både regulering og myndighet. Merk at § 15A-4 ikke kan brukes på påslipp fra virksomheter som er omfattet av kap. 15; der gjelder kap. 15 alene.",
+   "h2_begrunnelse": "Forurensningsforskriften kap. 15 krever tillatelse fra kommunen før utslipp av oljeholdig avløpsvann etableres eller økes vesentlig (§§ 15-3 og 15-4), og § 15A-4 gir kommunen adgang til å stille krav til påslipp på offentlig nett. Forskrift 20. desember 2024 nr. 3400 om kommunens myndighet etter forurensningsloven (i kraft 1.1.2025) § 1 gjør kommunen til forurensningsmyndighet etter kap. 15 og kap. 15A. Begge ledd (a og b) er oppfylt. Merknad: kommunen er ikke påslippsmyndighet for virksomheter som har egen tillatelse fra statsforvalteren eller Miljødirektoratet.",
+   "kilder": [
+    "https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/oljeholdig-avlopsvann-kommentarer/",
+    "https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/kapittel-15a-kommentarer-paslipp/",
+    "https://www.ringerike.kommune.no/innhold/miljo-og-areal/skal-du-bygge/avlop/olje_paaslipp/",
+    "https://norskvann.no/tema/jus/rettskilder-og-regelverk/forskrifter/lokale-forskrifter/krav-til-paslipp-fra-virksomheter/",
+    "https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/oljeholdig-avlopsvann-kommentarer/",
+    "https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/kapittel-15a-kommentarer-paslipp/",
+    "https://faolex.fao.org/docs/pdf/nor236839.pdf"
+   ]
+  },
+  "bolig-tilskudd": {
+   "h1": "feil",
+   "h2": "feil",
+   "begge_riktig": false,
+   "h1_foreslatt": "Bustøttelova (lov 24. august 2012 nr. 64) § 14 og § 15, og kommunens egne retningslinjer for tilskudd til etablering og tilpasning",
+   "h2_foreslatt": "bustøttelova (lov 24. august 2012 nr. 64 om bustøtte og kommunale bustadtilskot) § 14 (tilskot til etablering) og § 15 (tilskot til tilpassing); eventuelt kommunens egne retningslinjer som utfylling",
+   "h1_begrunnelse": "Husbankens ordning med egen forskrift (hjemmel i husbankloven) ble avviklet fra 1.1.2020, og om lag 500 mill. kroner ble innlemmet i rammetilskuddet. Siden da gir kommunen tilskuddet med hjemmel i bustøttelova § 14 (etablering i egen bolig for vanskeligstilte) og § 15 (tilpasning av bolig), etter kommunens egne retningslinjer. Husbankens retningslinjer bærer derfor ikke tjenesten, og den hjemmelen som legger vedtaket til kommunen, mangler. Husbankens egen forskrift av 29.4.2025 gjelder bare distriktskommuner i Finnmark med bygdevekstavtale og er ikke den generelle ordningen.",
+   "h2_begrunnelse": "Tilskudd til etablering og tilskudd til tilpasning er ikke lenger en Husbank-ordning styrt av Husbankens retningslinjer. Fra 1.1.2020 ble ansvaret lagt til kommunene og midlene innlemmet i rammetilskuddet, og ordningene ble lovfestet i lov om bustøtte og kommunale bustadtilskot (bustøttelova) kap. II, § 14 (tilskot til etablering i eigen bustad for vanskelegstilte) og § 15 (tilskot til tilpassing). Det er kommunen som etter søknad treffer vedtaket. Den angitte hjemmelen peker derfor på en ordning som ikke bærer tjenesten i dag, og den mangler lovhjemmelen som gir kommunen myndigheten.",
+   "kilder": [
+    "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=61970",
+    "https://www.gildeskal.kommune.no/kf/norwegian-nynorsk/tilskot-til-tilpassing-av-bustad",
+    "https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-etablering-og-tilpasning-distrikt/",
+    "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2016-2017/inns-201617-376l/?all=true",
+    "https://www.husbanken.no/kommune/startlaan/kommunale-boligtilskudd/veileder-tilskudd-til-etablering/",
+    "https://www.husbanken.no/kommune/startlaan/veileder-tapsdeling/tapsfond/"
+   ]
+  },
+  "lb-rmp": {
+   "h1": "riktig",
+   "h2": "riktig",
+   "begge_riktig": true,
+   "h1_foreslatt": null,
+   "h2_foreslatt": null,
+   "h1_begrunnelse": "Regionalt miljøtilskudd reguleres i dag av regionale forskrifter fastsatt av statsforvalteren i hvert fylke etter Instruks for regionale miljøtilskudd i jordbruket 2023–2027 og gjeldende jordbruksavtale. Landbruksdirektoratets rundskriv 2026/23 viser at kommunen behandler søknadene og fatter vedtak, mens statsforvalteren fastsetter forskriften og satsene. Hjemmelen peker dermed på den ordningen som bærer tjenesten, og vedtaket er kommunens. Hjemmelen er generell; for en bestemt kommune bør den konkrete forskriften for fylket angis. Etter det jeg kjenner til er forskriftene gitt med hjemmel i jordlova §§ 3 og 18, men det har jeg ikke kunnet bekrefte i en åpen kilde.",
+   "h2_begrunnelse": "Regionalt miljøtilskudd i jordbruket er regulert i regionale forskrifter fastsatt av statsforvalteren for hvert fylke (tiltak og satser), supplert av Landbruksdirektoratets instruks for 2023–2027. Landbruksdirektoratet oppgir at det er kommunen som behandler søknadene og fatter vedtak om tilskudd etter de regionale forskriftene, med statsforvalteren som klageinstans. Hjemmelen peker dermed på riktig ordning, og kommunen er vedtaksorgan. Hjemmelen er generisk; i en konkret kommune bør den bli presisert til det aktuelle fylkets forskrift.",
+   "kilder": [
+    "https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/regionalt-miljotilskudd-i-jordbruket-rmp/tilskudd-til-regionalt-miljotilskudd-i-jordbruket--saksbehandling/8.vedtak-og-utbetaling",
+    "https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/regionalt-miljotilskudd-i-jordbruket-rmp/tilskudd-til-regionalt-miljotilskudd-i-jordbruket--saksbehandling/innledning",
+    "https://www.statsforvalteren.no/contentassets/7f7b2c780a794e009800b3c6c9e64585/veileder-regionale-miljotilskudd-trondelag-2025-23.06.25.pdf",
+    "https://www.landbruksdirektoratet.no/nb/jordbruk/ordninger-for-jordbruk/regionalt-miljotilskudd-rmb",
+    "https://www.statsforvalteren.no/agder/Landbruk-og-mat/Tilskudd-innen-jordbruk-og-skogbruk/Regionalt-miljoprogram-RMP"
+   ]
+  },
+  "lb-vernskog": {
+   "h1": "feil",
+   "h2": "feil",
+   "begge_riktig": false,
+   "h1_foreslatt": "Skogbrukslova § 12 (jf. § 3 første ledd) og den gjeldende vernskogforskriften for fylket eller kommunen, fastsatt av statsforvalteren (for eksempel ny vernskogforskrift for Innlandet fra 1.11.2025 og for Buskerud fra 1.1.2026), som fastsetter meldeplikt og kommunens behandling",
+   "h2_foreslatt": "skogbrukslova § 12 jf. regional forskrift om vernskog fastsatt av statsforvalteren for det aktuelle området (som fastsetter meldeplikt og kommunens behandling av hogstmeldinger)",
+   "h1_begrunnelse": "Skogbrukslova § 12 gir bare statsforvalteren adgang til å fastsette vernskog og regler om meldeplikt i forskrift. Paragrafen pålegger selv ingen meldeplikt, og den legger ikke behandlingen av meldinger til kommunen; tredje ledd gir kommunen bare informasjons- og kunngjøringsplikt. Meldeplikten, fristen og at kommunen behandler meldingen og kan nekte hogst eller sette vilkår, følger av den regionale vernskogforskriften fastsatt av statsforvalteren. Landbruksdirektoratet skriver at statsforvalteren i utgangspunktet har myndigheten, og at kommunen får oppgaven ved forskrift (jf. skogbrukslova § 3 første ledd). Hjemmelen mangler derfor den forskriften som faktisk bærer tjenesten.",
+   "h2_begrunnelse": "Skogbrukslova § 12 gir bare statsforvalteren hjemmel til å fastsette vernskogforskrift og sier at forskriften kan fastsette meldeplikt; loven selv gir ingen meldeplikt og legger ikke behandlingen av hogstmeldingen til kommunen. Meldeplikten, fristen og at kommunen tar imot og avklarer (godkjenner, setter vilkår for eller nekter) hogsten følger av den regionale vernskogforskriften for det aktuelle området. Forslaget om et nytt tredje ledd i § 12 som lovfester kommunens oppgave, ligger i Prop. 39 L (2026–2027), fremmet 11.12.2026 og ikke vedtatt per desember 2026. Hjemmelen mangler dermed den forskriften som faktisk bærer tjenesten.",
+   "kilder": [
+    "https://www.landbruksdirektoratet.no/nb/skogbruk/ordninger-for-skogbruk/melde-om-hogst-i-vernskog",
+    "https://www.landbruksdirektoratet.no/nb/filarkiv/rapporter/Forvaltning%20av%20vernskog%20Rapport%202025_3_22.pdf/_/attachment/inline/d9b0ef49-6868-4a7b-bbc0-bccad2226195:abcf5bb4e355dd135b05d6bc3a2fa6b14f093a6a/Forvaltning%20av%20vernskog%20Rapport%202025_3_22.pdf",
+    "https://norskog.no/ny-vernskogforskrift-for-innlandet/",
+    "https://www.landbruksdirektoratet.no/nb/skogbruk/vernskog-og-naturfare/1.vernskog-etter-skogbruksloven",
+    "https://www.tingvoll.kommune.no/tjenester/naring-landbruk-og-miljo/skogbruk/hogst-av-tommer/hogst-i-vernskog",
+    "https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/",
+    "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200586"
+   ]
+  }
+ }
+}

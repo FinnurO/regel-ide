@@ -1,0 +1,868 @@
+{
+ "gruppe": 5,
+ "vurderinger": [
+  {
+   "id": "pbl-tillatelse",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommuneplanens arealdel og reguleringsplaner styrer utfallet (pbl § 21-4 første ledd: tillatelse gis når tiltaket ikke strider mot bestemmelser gitt i eller i medhold av loven)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §21-4/ledd-1",
+     "sitat": "gi tillatelse dersom tiltaket ikke er i strid med bestemmelser gitt i eller i medhold av denne loven"
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §33-1/ledd-1",
+     "sitat": "Kommunestyret selv kan gi forskrift om gebyr til kommunen for"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "6 sikre lokale forskrifter koblet, alle gebyrforskrifter (Kviteseid, Nome, Sandnes byggesaksgebyr) eller feilkoblet (Bergen feieforskrift, Sortland forurensningsgebyr); ingen gjelder vilkår for tillatelse"
+    }
+   ],
+   "begrunnelse": "Tillatelsen er i utgangspunktet et rettskrav etter nasjonale vilkår, men innholdet i vilkårene bestemmes av kommunens egne arealplaner, som etter definisjonene gir lokalt_skjonn. Den eneste kommunale forskriftshjemmelen i byggesaksreglene er gebyrhjemmelen i pbl § 33-1, som er pris og ikke løfter nivået. Bibliotekets sikre forskrifter er gebyrforskrifter eller feilkoblet.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Biblioteket kobler Bergens feieforskrift (LF/forskrift/2024-09-04-2116) og Sortlands forurensningsgebyr (LTII/forskrift/2024-12-16-3514) til pbl-tillatelse; koblingene er feil."
+  },
+  {
+   "id": "pbl-uten-ansvarsrett",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen avgjør etter skjønn om andre mindre tiltak kan forestås av tiltakshaver (pbl § 20-4 første ledd bokstav e); arealplanene styrer utfallet",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §20-4/ledd-1/punkt-5",
+     "sitat": "andre mindre tiltak som etter kommunens skjønn kan forestås av tiltakshaver"
+    }
+   ],
+   "begrunnelse": "Nivået er riktig. Ingen kommunal forskriftshjemmel (§ 20-4 andre ledd gir departementet hjemmel). Skjønnet følger dessuten uttrykkelig av § 20-4 første ledd bokstav e («etter kommunens skjønn»), i tillegg til at planene styrer utfallet; feltet lokalt_skjonn bør si dette i stedet for bare «Planbestemmelser».",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan» gi dispensasjon når vilkårene i pbl § 19-2 andre ledd er oppfylt; samlet skjønn uten rettskrav (pbl § 19-2 første og andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §19-2/ledd-1",
+     "sitat": "Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov."
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §19-2/ledd-4",
+     "sitat": "Departementet kan i forskrift gi regler for omfanget av dispensasjoner"
+    }
+   ],
+   "begrunnelse": "Dispensasjon er et begunstigende kan-vedtak uten rettskrav selv når vilkårene i § 19-2 andre ledd er oppfylt, og er etter definisjonene typisk lokalt_skjonn. Forskriftshjemmelen i § 19-2 fjerde ledd ligger hos departementet.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "pbl-forhandskonferanse",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §21-1/ledd-1",
+     "sitat": "Forhåndskonferanse kan kreves av tiltakshaver eller plan- og bygningsmyndighetene."
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §21-1/ledd-2",
+     "sitat": "Departementet kan gi forskrifter om forberedelse, gjennomføring og referat fra forhåndskonferansen."
+    }
+   ],
+   "begrunnelse": "Tiltakshaver har rettskrav på forhåndskonferanse, og forberedelse, gjennomføring og referat er bundet nasjonalt i byggesaksforskriften § 6-1. Forskriftshjemmelen ligger hos departementet. Gebyr etter § 33-1 er pris.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "pbl-ulovlighet",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen kan avstå fra å forfølge overtredelser av mindre betydning (pbl § 32-1 andre ledd), velger reaksjon (§ 32-3, § 32-5, § 32-8) og kan nedsette eller frafalle ilagt tvangsmulkt (§ 32-5 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §32-1/ledd-2",
+     "sitat": "Er overtredelsen av mindre betydning, kan kommunen avstå fra å forfølge ulovligheten. Beslutning om dette er ikke enkeltvedtak."
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §33-1/ledd-1",
+     "sitat": "Kommunestyret selv kan gi forskrift om gebyr til kommunen for"
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §32-8/ledd-6",
+     "sitat": "Departementet gir forskrift med nærmere regler om gjennomføring av denne bestemmelsen"
+    },
+    {
+     "type": "url",
+     "url": "https://www.dibk.no/saksbehandling-tilsyn-og-kontroll/veiledning-for-kommunalt-tilsyn/5.nar-tilsynet-avdekker-avvik",
+     "hva": "DiBKs veiledning: kommunen skal som hovedregel forfølge ulovligheter, men kan avstå ved overtredelser av mindre betydning (§ 32-1 andre ledd) og vurderer selv reaksjonene; ingenting om lokal forskrift"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "2 sikre forskrifter koblet (Hamarøy LF/2009-12-10-1614 og Nannestad LF/2010-09-01-1386), men begge er vinterforskrifter om oppmålingsfrist etter matrikkelforskriften § 18 tredje ledd; de øvrige er gebyrforskrifter"
+    }
+   ],
+   "begrunnelse": "Pbl. § 33-1 er en ren gebyrhjemmel og skal etter definisjonene verken løfte nivået eller oppgis som hjemmel. Jeg har gått gjennom hele kapittel 32 (§§ 32-1 til 32-10), § 25-1 og alle forekomster av «kommunestyret» og «forskrift» i pbl: alle forskriftshjemler om ulovlighetsoppfølging, tvangsmulkt og overtredelsesgebyr ligger hos departementet (§ 32-8 sjette ledd, byggesaksforskriften kap. 16). § 32-1 andre ledd overlater uttrykkelig til kommunen å la være å forfølge mindre overtredelser, og § 32-5 andre ledd lar kommunen nedsette eller frafalle tvangsmulkt; det er lokalt_skjonn etter definisjonene. Bibliotekets to sikre forskrifter er vinterforskrifter for oppmåling og gjelder ikke denne tjenesten.",
+   "sikkerhet": "sikker",
+   "uklarhet": "SÆRSKILT pbl-ulovlighet: Juristrunden satte lokal_forskrift_mulig med pbl § 33-1 som hjemmel, men § 33-1 gjelder bare gebyr («Kommunestyret selv kan gi forskrift om gebyr»), og pris teller ikke. Ingen annen bestemmelse i pbl kapittel 32 eller byggesaksforskriften gir kommunen forskriftskompetanse om ulovlighetsoppfølging; hjemlene ligger hos departementet (§ 32-8 sjette ledd). Etter lovteksten er nivået lokalt_skjonn (§ 32-1 andre ledd: kommunen kan avstå fra å forfølge mindre overtredelser; § 32-5 andre ledd). Biblioteket kobler i tillegg to vinterforskrifter for oppmålingsforretning (Hamarøy, Nannestad, og «mulig» Vestre Slidre) til denne masteren; de hører til matrikkelmasterne (matrikkelforskriften § 18 tredje ledd)."
+  },
+  {
+   "id": "pbl-privat-plan",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen kan stoppe et privat planinitiativ når den finner at det ikke bør føre fram (pbl § 12-8 andre ledd), og avgjør om forslaget skal fremmes (§ 12-11)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §12-8/ledd-2",
+     "sitat": "Finner kommunen at et privat planinitiativ ikke bør føre frem, kan kommunen beslutte at initiativet skal stoppes."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "1 sikker forskrift koblet (Sandnes LF/2025-02-03-143), men den er gebyrforskrift for plansaker; ellers bare gebyrregulativer"
+    }
+   ],
+   "begrunnelse": "Utfallet beror på kommunens planpolitiske skjønn (§ 12-8 andre ledd og § 12-11). Forskriften om behandling av private forslag er statlig. Bibliotekets eneste sikre forskrift er en gebyrforskrift etter § 33-1 første ledd bokstav c, som er pris.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "pbl-medvirkning",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §5-2/ledd-2",
+     "sitat": "skal minst ett eksemplar av forslaget være lett tilgjengelig for alle, slik at enhver kan sette seg inn i det"
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §5-1/ledd-1",
+     "sitat": "Enhver som fremmer planforslag, skal legge til rette for medvirkning."
+    }
+   ],
+   "begrunnelse": "Resultatet for brukeren er adgang til å gi innspill og uttalelse under høring og offentlig ettersyn, som er bundet av nasjonale regler (§ 5-2 og bestemmelsene for den enkelte plantype). Ingen kommunal forskriftshjemmel. At kommunen kan legge opp til mer medvirkning enn minimum, er organisering og ikke et utfall for den enkelte.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "seksjonering",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Eierseksjonsloven – eiersl §7/ledd-1",
+     "sitat": "En søker har krav på tillatelse til å seksjonere en eiendom dersom"
+    },
+    {
+     "type": "korpus",
+     "ref": "Eierseksjonsloven – eiersl §15/ledd-1",
+     "sitat": "Kommunen kan fastsette et seksjoneringsgebyr for å behandle seksjoneringssøknaden."
+    }
+   ],
+   "begrunnelse": "Søkeren har rettskrav når de nasjonale vilkårene i § 7 er oppfylt, og kommunen skal avslå når de ikke er det (§ 12 andre ledd). Seksjoneringsgebyret etter § 15 er pris. Unntaket i § 7 fjerde ledd krever samtykke fra Kartverket og er snevert. Gjelder saken uteareal, kreves oppmålingsforretning der en vinterforskrift etter matrikkelforskriften § 18 tredje ledd kan gjelde, men det angår matrikkelføringen og ikke seksjoneringsvedtaket.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "matr-deling",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+   "lokalt_skjonn": "Delingstillatelsen etter pbl § 20-1 første ledd bokstav m styres av kommuneplan og reguleringsplaner",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Matrikkelforskriften §18/ledd-3",
+     "sitat": "Kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren."
+    },
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §6/ledd-1/punkt-1",
+     "sitat": "ny grunneigedom, ny anleggseigedom, ny festegrunn eller nytt jordsameige,"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Vinterforskrifter finnes i praksis: Hamarøy (LF/2009-12-10-1614) og Nannestad (LF/2010-09-01-1386), sikre, men feilkoblet til pbl-ulovlighet; Vardø og Vestre Slidre «mulig». De 12 sikre som er koblet hit, er gebyrforskrifter."
+    }
+   ],
+   "begrunnelse": "Ny grunneiendom krever oppmålingsforretning (matrikkellova § 6 første ledd bokstav a), og kommunestyret kan i forskrift bestemme at 16-ukersfristen ikke løper om vinteren. Det er en lokal forskrift om frister for brukerne, i kraft. Avgjørelsen er bindende, og jeg er enig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Biblioteket: de 12 sikre forskriftene koblet til matr-deling er gebyrforskrifter (pris); de reelle vinterforskriftene (Hamarøy, Nannestad, Vestre Slidre, Vardø) er koblet til pbl-ulovlighet eller ingen master og bør kobles til matr-deling, matr-arealoverforing, matr-grensejustering og matr-klarlegging."
+  },
+  {
+   "id": "matr-arealoverforing",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+   "lokalt_skjonn": "Løyve etter pbl (matrikkellova § 15 første ledd, pbl § 20-1 første ledd bokstav m) styres av kommuneplan og reguleringsplaner",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Matrikkelforskriften §18/ledd-3",
+     "sitat": "Kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren."
+    },
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §6/ledd-1/punkt-4",
+     "sitat": "opplysningar om matrikkelomforming, arealoverføring, endring av grenser for festegrunn, grensejustering og klarlegging av eksisterande grense"
+    }
+   ],
+   "begrunnelse": "Arealoverføring krever oppmålingsforretning (matrikkellova § 6 første ledd bokstav d), så vinterforskrift etter matrikkelforskriften § 18 tredje ledd gjelder brukerne. Løyvet etter § 15 første ledd gir i tillegg planstyrt skjønn. Bindende avgjørelse; enig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "matr-grensejustering",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Matrikkelforskriften §18/ledd-3",
+     "sitat": "Kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren."
+    },
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §6/ledd-1/punkt-4",
+     "sitat": "opplysningar om matrikkelomforming, arealoverføring, endring av grenser for festegrunn, grensejustering og klarlegging av eksisterande grense"
+    }
+   ],
+   "begrunnelse": "Grensejustering krever oppmålingsforretning (matrikkellova § 6 første ledd bokstav d), og fristen kan settes på vent om vinteren ved lokal forskrift. Ellers er vilkårene nasjonale (§ 16, departementets forskrift om areal- og verdigrenser). Bindende avgjørelse; enig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "matr-sammenslaing",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen kan gjøre unntak fra kravet om sammenhengende enhet når sammenslåing gir mer oversiktlige eiendomsforhold, og kan nekte sammenslåing ved ulike gårdsnummer (matrikkelforskriften § 43 andre og tredje ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Matrikkelforskriften §43/ledd-3",
+     "sitat": "Kommunen kan nekte sammenslåing av matrikkelenheter med forskjellig gårdsnummer."
+    },
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §6/ledd-3",
+     "sitat": "Oppmålingsforretning er ikkje nødvendig for å matrikkelføre samanslåing etter § 18"
+    }
+   ],
+   "begrunnelse": "Matrikkelforskriften § 43 andre ledd bokstav c og tredje ledd andre punktum gir kommunen et reelt skjønn over utfallet. Sammenslåing krever ikke oppmålingsforretning, så vinterforskriften etter § 18 tredje ledd gjelder ikke. Ingen annen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "matr-klarlegging",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 18 tredje ledd",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Matrikkelforskriften §18/ledd-3",
+     "sitat": "Kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren."
+    },
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §17/ledd-1",
+     "sitat": "utført som særskild forretning, kan krevjast av:"
+    }
+   ],
+   "begrunnelse": "Klarlegging av eksisterende grense er en særskilt oppmålingsforretning (matrikkellova § 6 første ledd bokstav d og § 17), og fristen i matrikkelforskriften § 18 kan stanses om vinteren ved lokal forskrift. Bindende avgjørelse; enig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "matr-retting",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §26/ledd-4",
+     "sitat": "Organet skal rette opplysningane når ein part set fram krav om det og kan dokumentere at det er grunnlag for å rette opplysningane."
+    },
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §26/ledd-7",
+     "sitat": "Departementet kan gi forskrift om rettingar, endringar og tilføyingar til matrikkelen"
+    }
+   ],
+   "begrunnelse": "Parten har rettskrav på retting når feilen dokumenteres, etter nasjonale vilkår. Kan-reglene om sletting (første ledd) og retting av eget tiltak er knyttet til faste vilkår. Forskriftshjemmelen ligger hos departementet.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "matr-adresse",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "matrikkelforskriften § 59",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Matrikkelforskriften §59/ledd-1",
+     "sitat": "Kommunen kan i forskrift fastsette utfyllende regler om adressetildeling og skilting"
+    },
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §21/ledd-2",
+     "sitat": "og om kommunen sitt høve til å fastsetje utfyllande lokale forskrifter"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "1 mulig lokal forskrift: Ulstein, «Lokal forskrift for namnsetting, adressering og adresseforvaltning» (kommunens egen side)"
+    }
+   ],
+   "begrunnelse": "Matrikkelforskriften § 59 gir kommunen hjemmel for lokal forskrift om adressetildeling og skilting, med grunnlag i matrikkellova § 21 andre ledd. Paragrafen har ett ledd, så henvisningen er presis. Nivået er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "matr-eiendomsinfo",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §29/ledd-1",
+     "sitat": "Alle har rett til innsyn i matrikkelen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Matrikkellova §29/ledd-3",
+     "sitat": "Departementet kan gi forskrift om innsyn i matrikkelen."
+    }
+   ],
+   "begrunnelse": "Innsyn er et rettskrav på nasjonale vilkår, og matrikkelbrev skal utferdes når en som nevnt i § 9 krever det (§ 29 andre ledd). Betalingsreglene (matrikkellova § 32, matrikkelforskriften § 16 fjerde ledd) er pris.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "veg-avkjorsel",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Reguleringsplan eller kommuneplanens arealdel avgjør; uten plan gir kommunen som vegstyremakt løyve etter skjønn (veglova § 40 første og andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §40/ledd-1",
+     "sitat": "Avkjørsle frå offentleg veg må berre byggast eller nyttast etter reguleringsplan eller arealdel av kommuneplan"
+    },
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §40/ledd-2",
+     "sitat": "må avkjørsle frå offentleg veg ikkje byggast eller nyttast utan løyve frå vegstyremakta."
+    }
+   ],
+   "begrunnelse": "Utfallet styres av kommunens arealplaner, og uten plan er løyvet et kan-vedtak uten lovfestede vilkår. Veglova gir bare departementet forskriftshjemmel (§ 62); ingen kommunal forskriftshjemmel for avkjørsler.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "veg-graving",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Særskilt løyve fra kommunen som vegstyremakt uten lovfestede vilkår (veglova § 32 første ledd, § 57 andre ledd bokstav a); lokale gravereglementer er ikke forskrift",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §32/ledd-1",
+     "sitat": "må ikkje utan særskilt løyve frå vegstyremakta leggast over, under, langs eller nærare offentlig veg enn 3 meter frå vegkant"
+    },
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §32/ledd-2",
+     "sitat": "Departementet kan gi forskrift om vilkår for løyve, sakshandsaming, utgiftsdeling og gebyr"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om ledninger i offentlig veg §1/ledd-1",
+     "sitat": "Forskriften skal sikre et ensartet og landsdekkende regelverk og øke graden av forutberegnelighet."
+    }
+   ],
+   "begrunnelse": "Løyvet etter § 32 og § 57 er et kan-vedtak uten lovfestede vilkår, og kommunene stiller vilkår i egne gravereglementer; det gir lokalt_skjonn. Forskriftshjemmelen i § 32 andre ledd ligger hos departementet (ledningsforskriften), og kostnadsdekningen i ledningsforskriften § 18 er pris. Lokale gravereglementer har ingen forskriftshjemmel og løfter ikke nivået.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "veg-byggegrense",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Byggegrensen kan følge av kommuneplan eller reguleringsplan (veglova § 29 første ledd); ellers gir kommunen som vegstyremakt særskilt løyve etter skjønn (§ 30 første ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §30/ledd-1",
+     "sitat": "Utan særskilt løyve frå vegstyremakta kan byggverk, her òg laus kiosk, opplag eller anna større innretning ikkje plasserast innafor byggegrenser"
+    },
+    {
+     "type": "korpus",
+     "ref": "Veglova – vegl §29/ledd-1",
+     "sitat": "dersom ikkje anna følgjer av arealdel av kommuneplan eller reguleringsplan etter plan- og bygningsloven"
+    }
+   ],
+   "begrunnelse": "Løyvet er et kan-vedtak uten lovfestede vilkår, og byggegrensen kan følge av kommunens planer. Bare fylkeskommunen (for fylkesveg) og departementet kan fastsette andre avstander (§ 29 tredje og fjerde ledd); kommunen har ingen forskriftshjemmel. Feltet lokalt_skjonn bør vise til § 29 første ledd, ikke «første og andre ledd».",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "park-forflytningshemmede",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om parkering for forflytningshemmede §3/ledd-1",
+     "sitat": "Bostedskommunen gir etter søknad parkeringstillatelse for forflytningshemmede til:"
+    },
+    {
+     "type": "url",
+     "url": "https://www.nordre-land.kommune.no/download/18.3b84deaf195b246453172aa/1742565779539/retningslinjer-til-forskrift-om-parkeringstillatelse-for-forflytningshemmede_01.07.pdf",
+     "hva": "Vegdirektoratets retningslinjer til forskriften (utgitt på vegne av Samferdselsdepartementet, lagt ut av Nordre Land kommune): tildelingen avgjøres ved skjønn innenfor forskriftens vilkår, men det «må tilstrebes en lik praksis ved tildeling av parkeringstillatelser i alle kommuner»"
+    }
+   ],
+   "begrunnelse": "Kommunen anvender nasjonale vilkår med rettslige standarder («særlig behov», «store vansker med å bevege seg»), og Vegdirektoratets retningslinjer krever lik praksis i alle kommuner. Det er rettsanvendelsesskjønn, ikke fritt skjønn. Forskriften er statlig og gir ingen kommunal forskriftshjemmel. Institusjonstillatelsen i § 5 («Det kan utstedes») er en sidedel av tjenesten.",
+   "sikkerhet": "sikker",
+   "uklarhet": "park-forflytningshemmede: institusjonstillatelsen i § 5 første ledd («Det kan utstedes parkeringstillatelse ...») er et begunstigende kan-vedtak; hvis den regnes som en del av tjenesten, kan regelen om sterkeste hjemmel tale for lokalt_skjonn. Retningslinjene omtaler tildelingen som skjønn, men krever lik praksis i alle kommuner."
+  },
+  {
+   "id": "park-beboer",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "parkeringsforskriften § 29 andre ledd",
+   "lokalt_skjonn": "Kommunen avgjør om ordningen innføres, avgrenser sonene og fastsetter tildelingsvilkårene i den lokale forskriften (parkeringsforskriften § 29 første og andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Parkeringsforskriften §29/ledd-2",
+     "sitat": "Innføring av boligsoneparkering skjer ved særskilt lokal forskrift. Forskriften skal fastsette på hvilke vilkår man får tildelt boligsoneparkering."
+    }
+   ],
+   "begrunnelse": "Ordningen er valgfri (første ledd «kan»), men innføres den, skal det skje ved lokal forskrift som fastsetter tildelingsvilkårene. Det er et påbud om lokal forskrift for tjenesten, og hjemmelen er riktig angitt med ledd. Betinget-feltet dekker at bare kommuner med ordningen har tjenesten.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "park-gebyrklage",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen kan ettergi ilagt parkeringsgebyr når særlige grunner knyttet til ileggelsen tilsier det (forskrift om offentlig parkeringsgebyr § 7 tredje ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om offentlig parkeringsgebyr §7/ledd-3",
+     "sitat": "Dersom særlige grunner knyttet til ileggelsen tilsier det, kan kommunen/politiet ettergi ilagt gebyr."
+    },
+    {
+     "type": "korpus",
+     "ref": "Parkeringsforskriften §44/ledd-4",
+     "sitat": "Alle klager skal realitetsbehandles."
+    }
+   ],
+   "begrunnelse": "Selve klagebehandlingen er rettsanvendelse etter nasjonale regler, med overprøving i Parkeringsklagenemnda eller tingretten. Men forskrift om offentlig parkeringsgebyr § 7 tredje ledd gir kommunen et begunstigende kan-vedtak (ettergivelse ved «særlige grunner») uten rettskrav, og etter definisjonene og regelen om sterkeste hjemmel gir det lokalt_skjonn, på linje med ettergivelse av eiendomsskatt. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "usikker",
+   "uklarhet": "park-gebyrklage: ettergivelsesadgangen i forskrift om offentlig parkeringsgebyr § 7 tredje ledd er snever («særlige grunner knyttet til ileggelsen») og gjelder bare offentlig parkeringsgebyr, ikke kontrollsanksjon på vilkårsparkering (parkeringsforskriften § 44 har ingen tilsvarende regel). Spørsmålet er om en slik snever kan-regel i en klageordning skal løfte hele masteren til lokalt_skjonn, eller om den bør regnes som nasjonalt bundet rimelighetsskjønn (nasjonalt_lik)."
+  },
+  {
+   "id": "havn-tiltak",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "havne- og farvannsloven § 9 første ledd, § 8 første ledd",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Havne- og farvannsloven §14/ledd-1",
+     "sitat": "Det kan ikke gis tillatelse til tiltak som vil stride mot bestemmelser gitt i eller i medhold av denne loven."
+    },
+    {
+     "type": "korpus",
+     "ref": "Havne- og farvannsloven §9/ledd-1",
+     "sitat": "Kommunen kan fatte enkeltvedtak eller gi forskrift av hensyn til sikker ferdsel i kommunens sjøområde om"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Ingen sikre forskrifter koblet; 3 mulige forskrifter og 4 vedtekter (havnevedtekter/ordensforskrifter) i 22 kommuner, resten gebyrregulativer"
+    }
+   ],
+   "begrunnelse": "Kommunale forskrifter etter § 9 første ledd (ankring, snøtømming i sjø, dykking, sjøfly) og § 8 første ledd (ferdsel med fritidsfartøy) blir etter § 14 første ledd tredje punktum vilkår for tillatelsen, og aktiviteter regnes som tiltak. Kommunen kan altså ved lokal forskrift fastsette regler som binder søkerne. § 9 er den mest direkte hjemmelen og bør stå først; § 8 gjelder særlig arrangementer og aktiviteter med fritidsfartøy. Gebyr etter § 33 er pris.",
+   "sikkerhet": "usikker",
+   "uklarhet": "havn-tiltak: kommunens forskrifter etter havne- og farvannsloven §§ 8 og 9 regulerer ferdsel og bruk av sjøområdet og knyttes til tillatelsesordningen i § 14 bare gjennom § 14 første ledd tredje punktum. Det kan diskuteres om dette er en hjemmel som «gjelder brukerne av tjenesten»; alternativet er lokalt_skjonn (tillatelsen etter § 14 er en skjønnsmessig vurdering av sikkerhet og ferdsel)."
+  },
+  {
+   "id": "brann-feiing",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen avgjør etter egen risikovurdering hvor ofte feiing og tilsyn skjer («ved behov», forskrift om brannforebygging § 17 første og andre ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om brannforebygging §17/ledd-1",
+     "sitat": "Kommunen skal sørge for at røykkanaler i fyringsanlegg som brukes til oppvarming av byggverk, blir feiet ved behov."
+    },
+    {
+     "type": "korpus",
+     "ref": "Brann- og eksplosjonsvernloven §28/ledd-2",
+     "sitat": "Kommunestyret selv kan fastsette lokal forskrift om gebyr for gjennomføring av feiing og tilsyn med fyringsanlegg."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "14 sikre forskrifter koblet, alle feie- og tilsynsgebyrforskrifter (Asker, Eidsvoll, Fitjar, Gjerdrum, Gol, Oslo, Rauma m.fl.); de «mulige» viser hjemmel i bevl. § 28 (gebyr)"
+    }
+   ],
+   "begrunnelse": "Behovet og hyppigheten fastsettes av kommunen etter risiko (§ 17, jf. § 15), som gir lokalt_skjonn. Den eneste kommunale forskriftshjemmelen er gebyrhjemmelen i bevl. § 28 andre ledd, som er pris. Bibliotekets mange sikre forskrifter er gebyrforskrifter og løfter ikke nivået.",
+   "sikkerhet": "sikker",
+   "uklarhet": "brann-feiing: noen kommuner har «feieforskrifter» med regler utover gebyr (f.eks. Ullensaker LTII/2024-06-04-1245, Dyrøy LF/2022-06-15-1124, Bergen LF/2024-09-04-2116 om feiing, kontroll av feiebehov og tilsyn). Den eneste kommunale hjemmelen er bevl. § 28 andre ledd om gebyr; eventuelle regler om plikter for eierne i slike forskrifter har ingen hjemmel som løfter nivået."
+  },
+  {
+   "id": "brann-bal",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "endre",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forskrift om brannforebygging § 3 tredje ledd bokstav b, § 3 fjerde ledd, § 3 femte ledd; forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav b",
+   "lokalt_skjonn": "Kommunen kan gi tillatelse til å gjøre opp ild i forbudsperioden (forskrift om brannforebygging § 3 tredje ledd bokstav a) og innføre forbud ved spesielt stor brannfare (§ 3 fjerde ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om brannforebygging §3/ledd-3/punkt-2",
+     "sitat": "kommunestyret selv gjennom lokal forskrift har tillatt dette fordi lokale forhold tilsier det eller"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om brannforebygging §3/ledd-5",
+     "sitat": "Forbudet kan vedtas som forskrift uten forhåndsvarsling og kunngjøring"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §4/ledd-1/punkt-2",
+     "sitat": "Kommunen kan i lokal forskrift etter forurensningsloven § 9 fastsette strengere krav enn det som følger av forurensningsloven § 8."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "2 sikre forskrifter om åpen brenning: Færder (LF/2018-06-20-1010) og Rakkestad (LF/2006-02-16-575); mulige i Oslo, Sel, Kvæfjord og Sokndal, med hjemmel i forurensningsloven § 9"
+    }
+   ],
+   "begrunnelse": "Nivået er riktig: kommunestyret kan ved lokal forskrift tillate bål i forbudsperioden (§ 3 tredje ledd bokstav b) og innføre forbud (§ 3 fjerde og femte ledd). Bibliotekets sikre forskrifter om åpen brenning (Færder, Rakkestad) har imidlertid en annen hjemmel, som også gjelder brenning utendørs: forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav b (lokal forskrift etter forurensningsloven § 9 med strengere krav til åpen brenning). Den bør føyes til hjemmelsfeltet. Feltet lokalt_skjonn («Lokale forbud og meldeplikt») bør beskrive kan-tillatelsen og forbudsadgangen; meldeplikt har ingen egen hjemmel i § 3.",
+   "sikkerhet": "usikker",
+   "uklarhet": "brann-bal: tilføyelsen av forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav b forutsetter at masteren dekker brenning av hageavfall o.l. utendørs (tittelen «brenning utendørs»), ikke bare tillatelsen til å gjøre opp ild nær skog og utmark (resultatfeltet). Resultatfeltet er snevrere enn tittelen."
+  },
+  {
+   "id": "brann-fyrverkeri-handel",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tillatelse gis bare til den som anses skikket og kan begrenses slik kommunen bestemmer (forskrift om håndtering av eksplosjonsfarlig stoff § 9-1 første ledd); kommunen kan gjøre unntak for mindre kjøpesenter (§ 9-4 tredje ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om fyrverkeri og pyrotekniske varer §9-1/ledd-1",
+     "sitat": "Tillatelsen til handel kan bare gis til den som anses skikket ... Tillatelsen kan ellers begrenses slik vedkommende myndighet bestemmer."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om fyrverkeri og pyrotekniske varer §9-2/ledd-2",
+     "sitat": "Kommunestyret selv kan fastsette lokal forskrift om gebyr for dekning av faktiske utgifter"
+    },
+    {
+     "type": "url",
+     "url": "https://www.dsb.no/farlige-stoffer/fyrverkeri-og-pyroteknikk/informasjon-og-faktaark/kjop-salg-bruk-og-kontroll-av-fyrverkeri/",
+     "hva": "DSB: kommunen gir tillatelse til handel med fyrverkeri; nevner bare lokal forskrift om gebyr for saksbehandlingen og lokale forskrifter om begrensninger i bruk"
+    }
+   ],
+   "begrunnelse": "Kommunen har et reelt skjønn ved tildeling og begrensning av handelstillatelsen (§ 9-1 første ledd) og ved unntak for mindre kjøpesenter (§ 9-4 tredje ledd). Den eneste kommunale forskriftshjemmelen om handel er gebyrhjemmelen i § 9-2 andre ledd (pris). Forbudssoner etter § 2-10A gjelder bruk, ikke handel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "brann-fyrverkeri-avfyring",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10A første ledd",
+   "lokalt_skjonn": "Leder av brannvesenet gir tillatelse etter skjønn, uten lovfestede vilkår (forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om fyrverkeri og pyrotekniske varer §2-10A/ledd-1",
+     "sitat": "kan kommunestyret selv fastsette forskrifter om begrensninger i bruk av fyrverkeri i spesifikt angitte områder"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om fyrverkeri og pyrotekniske varer §2-10/ledd-5",
+     "sitat": "må ikke finne sted i tettbebyggelse eller nær tørr skog eller andre brannfarlige omgivelser uten tillatelse fra leder av brannvesenet"
+    },
+    {
+     "type": "url",
+     "url": "https://www.levanger.kommune.no/_f/p1/i03afef40-817d-434e-9d0a-1c95b3a452cf/forskrift-om-lokale-forbudssoner-levanger-kommune.PDF",
+     "hva": "Levanger kommunes forskrift om lokale forbudssoner for fyrverkeri (eksempel på lokal forskrift etter § 2-10A); tilsvarende i Holmestrand og Moss"
+    },
+    {
+     "type": "url",
+     "url": "https://www.dsb.no/farlige-stoffer/fyrverkeri-og-pyroteknikk/informasjon-og-faktaark/kjop-salg-bruk-og-kontroll-av-fyrverkeri/",
+     "hva": "DSB: kommunen kan fastsette lokale forskrifter om begrensninger i bruk av fyrverkeri og forbudssoner, men ikke totalforbud"
+    }
+   ],
+   "begrunnelse": "Kommunestyret kan etter § 2-10A første ledd gi forskrift om begrensninger i bruk av fyrverkeri og lokale forbudssoner, som avgrenser hvor tillatelse til avfyring kan gis. Hjemmelen er i kraft for pyrotekniske varer (forskriften er bare opphevet for andre eksplosiver fra 1. juli 2017). Feltet lokalt_skjonn kan i tillegg beskrive at brannsjefens tillatelse etter § 2-10 femte ledd er et skjønnsmessig kan-vedtak.",
+   "sikkerhet": "sikker",
+   "uklarhet": "brann-fyrverkeri-avfyring: biblioteket har bare én mulig post (Askers forslag om forbudssone); de vedtatte forbudssoneforskriftene (f.eks. Levanger, Holmestrand, Moss, Bergen) mangler i biblioteket eller er ikke koblet til masteren."
+  },
+  {
+   "id": "brann-arrangement",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "brann- og eksplosjonsvernloven § 7 tredje ledd",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Brann- og eksplosjonsvernloven §7/ledd-3",
+     "sitat": "Kommunestyret selv kan gi lokale forskrifter med nærmere bestemmelser om meldeplikten."
+    },
+    {
+     "type": "korpus",
+     "ref": "Brann- og eksplosjonsvernloven §7/ledd-2",
+     "sitat": "kan kommunen kreve de opplysninger som er nødvendige for å vurdere faren for brann, og fastsette de nødvendige brannsikringstiltak og begrensninger"
+    }
+   ],
+   "begrunnelse": "Bevl. § 7 tredje ledd gir kommunestyret hjemmel for lokal forskrift om meldeplikten, altså om framgangsmåte og frister for brukerne. Hjemmelen er i kraft og riktig angitt. Kravene etter andre ledd er inngrep etter en nasjonal standard («nødvendige») og løfter ikke nivået i seg selv.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "eskatt-klage",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "eigedomsskattelova § 10",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Eigedomsskattelova §10/ledd-1",
+     "sitat": "Kommunestyret fastset kvart år i samband med budsjettet kva satsar og reglar som skal nyttast ved utskriving av eigedomsskatt"
+    },
+    {
+     "type": "korpus",
+     "ref": "Eigedomsskattelova §19/ledd-1",
+     "sitat": "Skattytaren kan klage på den utskrivne eigedomsskatten."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "1 sikker forskrift: Vestvågøy, «Forskrift for eiendomsskattetakst» (LF/2021-02-16-2878); i tillegg 41 skattevedtekter og 35 retningslinjer i 68 kommuner"
+    },
+    {
+     "type": "url",
+     "url": "https://www.ks.no/globalassets/fagomrader/okonomi/kse/Skattesatser-2022.pdf",
+     "hva": "KS Eiendomsskatteforum (2022): vedtaket om utskriving og skattesatsene etter § 10 må gjentas hvert år i budsjettbehandlingen"
+    },
+    {
+     "type": "url",
+     "url": "https://www.stange.kommune.no/getfile.php/137131-1736160000/Stange%20kommune/FILER%20OG%20DOKUMENTER/Eiendomsskatt/vedtatte%20vedtekter%202015%20-%202025_rev_okt2021.pdf",
+     "hva": "Stange kommunes vedtekter for skattetakster har egne regler om klage og klagenemnd (§§ 10-11), men oppgir eigedomsskattelova §§ 2 og 3 som grunnlag og gjentar i hovedsak lovens klageregler"
+    }
+   ],
+   "begrunnelse": "Klageordningen er nasjonal (§§ 19 og 20), men klagen prøves mot de «satsar og reglar» kommunestyret fastsetter etter § 10, og kommunene gir regler om taksering og klagebehandling i skattevedtekter, i noen kommuner kunngjort som forskrift (Vestvågøy), selv om vedtektene ofte bare gjentar lovens klageregler (Stange). Det er en kommunal hjemmel for generelle regler som gjelder skattyterne, og nivået lokal_forskrift_mulig holder. At kommunestyret velger klagenemnd (§ 20), er organisering og teller ikke.",
+   "sikkerhet": "usikker",
+   "uklarhet": "eskatt-klage: det er uavklart om skattevedtekter og årlig vedtak etter eigedomsskattelova § 10 er forskrift i forvaltningslovens forstand; de fleste kommuner kunngjør dem ikke i Norsk Lovtidend (41 vedtekter, 1 sikker forskrift i biblioteket). Hvis vedtektene ikke regnes som forskrift, og satsene regnes som pris, er alternativet lokalt_skjonn eller nasjonalt_lik for selve klagebehandlingen."
+  },
+  {
+   "id": "eskatt-ettergivelse",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Formannskapet «kan» sette ned eller ettergi skatten når særlige grunner gjør full innkreving «særs urimeleg» (eigedomsskattelova § 28).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Eigedomsskattelova §28/ledd-1",
+     "sitat": "Gjer særlege grunnar at det kom til å verta særs urimeleg om heile eigedomsskatten vart innkravd, kan skatten setjast ned eller ettergjevast av formannskapet."
+    }
+   ],
+   "begrunnelse": "Ettergivelse er et begunstigende kan-vedtak uten rettskrav, som etter definisjonene er lokalt_skjonn. Ingen kommunal forskriftshjemmel for selve ettergivelsen.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "eskatt-fritak",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "eigedomsskattelova § 7 første ledd; § 10",
+   "lokalt_skjonn": "Kommunestyret velger hvilke fritak etter § 7 bokstav a til e som skal gjelde (eigedomsskattelova § 7)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Eigedomsskattelova §7/ledd-1",
+     "sitat": "Kommunestyret kan fritaka desse eigedomane heilt eller delvis for eigedomsskatt:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Eigedomsskattelova §10/ledd-1",
+     "sitat": "Kommunestyret fastset kvart år i samband med budsjettet kva satsar og reglar som skal nyttast"
+    }
+   ],
+   "begrunnelse": "Kommunestyret fastsetter generelle fritaksregler for kategorier av eiendom (§ 7) som del av de årlige reglene (§ 10); det er generelle regler om vilkårene for fritak som binder skattyterne, og nivået lokal_forskrift_mulig er riktig. Feltet lokalt_skjonn bør beskrive valget av fritak i stedet for den generelle teksten.",
+   "sikkerhet": "usikker",
+   "uklarhet": "eskatt-fritak: samme spørsmål som for eskatt-klage, om fritaksvedtak etter eigedomsskattelova § 7 og § 10 er forskrift når de vedtas som del av det årlige budsjettvedtaket. Et alternativ er lokalt_skjonn (kommunestyrets frie valg av fritak)."
+  },
+  {
+   "id": "brann-bekymring",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen prioriterer tilsynet etter risiko (forskrift om brannforebygging § 15, § 18) og avgjør om forholdet skal følges opp med pålegg eller bruksforbud (bevl. § 37)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om brannforebygging §18/ledd-1",
+     "sitat": "Tilsyn etter brann- og eksplosjonsvernloven § 13 skal gjennomføres og prioriteres på bakgrunn av:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Brann- og eksplosjonsvernloven §13/ledd-4",
+     "sitat": "Kommunestyret selv kan fastsette lokal forskrift om tilsyn med andre byggverk m.m. enn de som er omfattet av første ledd."
+    },
+    {
+     "type": "korpus",
+     "ref": "Brann- og eksplosjonsvernloven §37/ledd-1",
+     "sitat": "Tilsynsmyndigheten gir de pålegg og treffer ellers de enkeltvedtak som er nødvendige"
+    }
+   ],
+   "begrunnelse": "Oppfølgingen av en melding er tilsyn som kommunen prioriterer etter risiko (§ 15 og § 18), og det er uttrykkelig lokalt_skjonn etter definisjonene. Bevl. § 13 fjerde ledd gir kommunestyret hjemmel for lokal forskrift om tilsyn med andre byggverk enn særskilte brannobjekter, men den forskriften utpeker tilsynsobjekter og binder eierne; den regulerer ikke hvordan en melding fra innbyggere behandles. Oppfølging av meldte forhold skjer etter § 32 og § 37 uavhengig av en slik forskrift. Jeg holder derfor på lokalt_skjonn.",
+   "sikkerhet": "usikker",
+   "uklarhet": "brann-bekymring: én måleagent mente bevl. § 13 fjerde ledd andre punktum (lokal forskrift om tilsyn med andre byggverk) løfter nivået til lokal_forskrift_mulig. Det avhenger av om en slik forskrift regnes som regel for brukerne av denne tjenesten (omfanget av tilsynet), eller bare som utpeking av tilsynsobjekter. Biblioteket har ingen slike forskrifter koblet."
+  },
+  {
+   "id": "pbl-refusjon",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "endre",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "pbl § 18-7 første ledd tredje punktum",
+   "lokalt_skjonn": "Refusjonspliktig areal følger av reguleringsplan (pbl § 18-6 fjerde ledd); kommunen avgjør etter skjønn om bebyggelse er saneringsmoden (§ 18-6 andre ledd) og kan foreta skjønnsmessig reduksjon (§ 18-8 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §18-7/ledd-1",
+     "sitat": "Kommunestyret kan for hele eller del av kommunen fastsette et annet forhold mellom faktorene og at andre faktorer skal anvendes."
+    },
+    {
+     "type": "korpus",
+     "ref": "Plan- og bygningsloven – pbl §18-8/ledd-2",
+     "sitat": "kan den foreta en skjønnsmessig reduksjon av refusjonskravet, eller la det bortfalle i sin helhet"
+    },
+    {
+     "type": "url",
+     "url": "https://www.regjeringen.no/no/dokumenter/-18-7-svar-pa-sporsmal-om-kommunestyrets-adgang-til-a-fastsette-et-annet-forhold-mellom-fordelingsfaktorene-og-andre-faktorer-for-fordeling-av-kostnader-enn-det-som-folger-av-pbl.-18-7-forste-ledd/id2960491/",
+     "hva": "Kommunal- og distriktsdepartementets tolkningsuttalelse om § 18-7 første ledd: kommunestyret kan fastsette en annen fordelingsnøkkel, men ikke i en konkret refusjonssak; det må gjøres som et generelt vedtak"
+    }
+   ],
+   "begrunnelse": "Pbl. § 18-7 første ledd tredje punktum lar kommunestyret, for hele eller deler av kommunen, fastsette en annen fordeling mellom tomteareal og tillatt utnytting og andre fordelingsfaktorer. Departementet sier at dette må gjøres som et generelt vedtak, ikke i den enkelte sak; et generelt vedtak som binder de refusjonspliktige, er forskrift (fvl. § 2 første ledd bokstav c). Fordelingsnøkkelen er innholdet i refusjonsvedtaket, ikke gebyr eller egenbetaling til kommunen, så pris-regelen gjelder ikke. Etter regelen om sterkeste hjemmel blir nivået lokal_forskrift_mulig; skjønnet etter § 18-6 og § 18-8 står fortsatt i lokalt_skjonn-feltet.",
+   "sikkerhet": "usikker",
+   "uklarhet": "pbl-refusjon: om kommunestyrets generelle vedtak etter pbl § 18-7 første ledd tredje punktum er en hjemmel for «lokal forskrift» som gjelder brukerne, eller om fordeling av refusjonsbeløp er å regne som pris og derfor ikke teller. Refusjonen er ikke et gebyr til kommunen, men en fordeling av anleggskostnader mellom grunneiere. Departementet krever generelt vedtak, men sier ikke uttrykkelig «forskrift»."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "beskrivelse": "Ny, uavhengig måling av variasjonsnivået etter nivårunde 2 (2026-12-25). To nye juristagenter som ikke så rettingsrunden, rettelser.json, merknadene eller tidligere målinger; de fikk utvalget (nivå, hjemmel for lokal forskrift, lokalt skjønn, betinget, lokal pris), definisjonene, korpuset og åpne kilder (ikke lovdata.no). Riktig = begge sier riktig; usikker teller som feil.",
+ "dato": "2026-12-25",
+ "fro": 20261241,
+ "populasjon": 177,
+ "n": 60,
+ "dimensjoner": {
+  "niva": {
+   "begge": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "d1": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "d2": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "begge_riktig": [
+    "alk-skjenk",
+    "avl-oljeholdig",
+    "bhg-ask",
+    "bhg-disp-grunnbemanning",
+    "bhg-disp-pedagognorm",
+    "bhg-driftsgodkjenning",
+    "bhg-etablering",
+    "bhg-plass",
+    "bhg-tilrettelegging",
+    "bolig-startlan",
+    "brann-arrangement",
+    "brann-bekymring",
+    "brann-feiing",
+    "brann-fyrverkeri-avfyring",
+    "bv-ettervern",
+    "bv-undersokelse",
+    "forurenset-grunn",
+    "gjodsel",
+    "ho-barnekoordinator",
+    "ho-dagaktivitet-demens",
+    "ho-helsehjelp-uten-samtykke",
+    "ho-hjelpemidler",
+    "ho-koordinator",
+    "ho-ohd",
+    "ho-vaksine",
+    "lb-drenering",
+    "lb-nmsk",
+    "lb-nydyrking",
+    "lb-rmp",
+    "matr-arealoverforing",
+    "matr-eiendomsinfo",
+    "matr-grensejustering",
+    "matr-retting",
+    "matr-sammenslaing",
+    "mhv-kjoletarn",
+    "mhv-klage",
+    "pbl-dispensasjon",
+    "pbl-forhandskonferanse",
+    "pbl-medvirkning",
+    "seksjonering",
+    "serv-bevilling",
+    "serv-etablererprove",
+    "skole-eksamen-tilrettelegging",
+    "skole-leksehjelp",
+    "skole-permisjon",
+    "skole-ppt",
+    "skole-samisk",
+    "skole-sfo-betaling",
+    "skole-skolebytte",
+    "skole-skolestart",
+    "skole-voksne",
+    "sos-kvp",
+    "sos-midlertidig-bolig",
+    "sos-sarlige",
+    "vigsel",
+    "vilt-fellingstillatelse",
+    "vilt-skadefelling"
+   ],
+   "ikke_riktig": {
+    "valg": {
+     "d1": "feil",
+     "d2": "riktig",
+     "d1_riktig_niva": "lokal_forskrift_mulig",
+     "d2_riktig_niva": null,
+     "d1_begrunnelse": "Valgloven § 9-1 fjerde ledd: kommunestyret kan selv bestemme at det skal holdes valg også søndagen før valgdagen. Femte ledd: valgstyret fastsetter åpningstidene, og kommunestyret kan vedta lengre åpningstid. §§ 7-1 første ledd, 7-2 andre ledd og 9-3 andre ledd overlater tid og sted for forhåndsstemming og valgting til valgstyret. Velgere i ulike kommuner møter altså lovlig ulike regler om når og hvor de kan stemme, og vedtaket om søndagsvalg er en generell regel fra kommunestyret om åpningstid. Stemmerett og manntall er nasjonale, men nivået blir minst lokalt_skjonn og etter definisjonen lokal_forskrift_mulig.",
+     "d2_begrunnelse": "Manntallsføring, retting av manntallet og retten til å stemme følger av nasjonale regler (valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3). Valgstyret bestemmer steder og åpningstider for stemmegivning (§ 7-1 første ledd, § 7-2 andre ledd, § 9-3 andre ledd), men det er organisering av gjennomføringen, ikke skjønn over velgerens rettigheter; ingen lokal forskriftshjemmel."
+    },
+    "ho-skolehelse": {
+     "d1": "feil",
+     "d2": "feil",
+     "d1_riktig_niva": "lokalt_skjonn",
+     "d2_riktig_niva": "lokalt_skjonn",
+     "d1_begrunnelse": "Hol § 3-1 og § 3-2 første ledd nr. 1 og forskrift om helsestasjons- og skolehelsetjenesten §§ 3, 5 og 6 fastsetter hva tilbudet skal inneholde, men ikke omfang, bemanning eller tilgjengelighet. Mye av innholdet gis «ved behov», og det er kommunen som fastsetter omfanget over minstestandarden. Det er nettopp eksemplet med «nødvendige og forsvarlige» helse- og omsorgstjenester i definisjonen av lokalt_skjonn. Det finnes ingen rettskrav på et bestemt omfang, og Helsedirektoratets retningslinje er ikke bindende. Kommunen har ingen forskriftshjemmel. Nivået er inkonsekvent med ho-dagaktivitet-demens og ho-hjelpemidler.",
+     "d2_begrunnelse": "Kommunen skal tilby helsestasjons- og skolehelsetjeneste til 0–20 år (hol § 3-2 første ledd nr. 1; forskrift om helsestasjons- og skolehelsetjenesten § 3), og forskriften §§ 5–6 lister innholdet, men omfang (for eksempel helsesykepleierressurs per skole, åpningstider for helsestasjon for ungdom, frekvens av konsultasjoner) fastsetter kommunen innenfor «nødvendige» og forsvarlige tjenester (hol § 3-1 første ledd). Det er et standardeksempel på lokalt_skjonn i definisjonene; brukeren har ikke rettskrav på et bestemt omfang. Ingen lokal forskriftshjemmel."
+    },
+    "bhg-gratis-kjernetid": {
+     "d1": "feil",
+     "d2": "feil",
+     "d1_riktig_niva": "nasjonalt_lik",
+     "d2_riktig_niva": "nasjonalt_lik",
+     "d1_begrunnelse": "Hjemmelen som er oppgitt for lokal forskrift, bhl § 20 første ledd andre punktum («Kommunen kan gi forskrift om en lavere foreldrebetaling»), gjelder pris. Etter definisjonene skal den verken løfte nivået eller oppgis som hjemmel; den hører i lokal_pris. Selve tjenesten er nasjonalt bundet: forskrift om foreldrebetaling § 3c sier at kommunen «skal» gi fritak for 20 timer når inntekten er under Stortingets grense, med søknad og behandling etter §§ 3d–3e. Det er et rettskrav.",
+     "d2_begrunnelse": "Retten til 20 timer gratis kjernetid når husholdningens inntekt er under Stortingets grense, er nasjonalt bundet (forskrift om foreldrebetaling i barnehager § 3c første ledd, § 3d). Den oppgitte hjemmelen, bhl § 20 første ledd andre punktum, gjelder bare kommunens adgang til å gi forskrift om lavere foreldrebetaling, altså pris, som etter definisjonene ikke teller i nivået og ikke kan oppgis som hjemmel for lokal forskrift."
+    }
+   }
+  }
+ }
+}

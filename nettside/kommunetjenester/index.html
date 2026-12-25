@@ -298,7 +298,7 @@
       if (s && s.status === 'sikker') return pill('success', DIM[d] + ': sikker', 'Over terskelen for hele lista' + kontrollert);
       return pill('warning', DIM[d] + ': usikker', (s && s.grunn) || ('Under terskelen for hele lista' + kontrollert));
     }).join(' ');
-    if (m.rettet) h += '<span class="meta">Rettet etter juristrunden, målingen, hjemmelsrunden eller nivårunden</span>';
+    if (m.rettet) h += '<span class="meta">Rettet etter juristrunden, målingen, hjemmelsrunden eller en av nivårundene</span>';
     (m.vakter || []).forEach(function (v) { h += '<span class="meta">Vedtatt endring (' + S.esc(v.dato) + '): ' + S.esc(v.tekst) + '</span>'; });
     return h;
   }

@@ -1,0 +1,723 @@
+{
+ "agent": "D2",
+ "vurderinger": [
+  {
+   "id": "bhg-plass",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten til plass er nasjonal (bhl § 16 første–tredje ledd), men kommunen kan gi forskrift om krav til åpningstider (bhl § 20a første ledd) og om høyere bemanning (bhl § 26 andre ledd tredje punktum), som gjelder innholdet i plassen brukeren får. Søknadsfristen fastsettes lokalt (§ 16 fjerde ledd). Sterkeste hjemmel er forskrift mulig.",
+    "riktig_niva": null,
+    "kilder": [
+     "bhl § 20a/ledd-1",
+     "bhl § 26/ledd-2",
+     "bhl § 16/ledd-4",
+     "bhl § 8/ledd-1"
+    ]
+   }
+  },
+  {
+   "id": "skole-samisk",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Språkutviklings- og språkvitaliseringskommuner kan gi forskrift om at elevene skal ha grunnleggende opplæring i samisk språk og kultur (opplæringslova § 3-2 andre ledd andre punktum). Hjemmelen gjelder elevene og er korrekt avgrenset i «betinget».",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringslova § 3-2/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "bv-undersokelse",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Plikten til å gjennomgå meldinger og undersøke når det er rimelig grunn til å anta at det foreligger forhold som kan gi grunnlag for tiltak (bvl § 2-1, § 2-2), er rettsanvendelse etter nasjonale vilkår. Ingen hjemmel for lokal forskrift.",
+    "riktig_niva": null,
+    "kilder": [
+     "bvl § 2-1",
+     "bvl § 2-2"
+    ]
+   }
+  },
+  {
+   "id": "skole-leksehjelp",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal ha gratis leksehjelp (opplæringslova § 4-4), minst åtte timer i uka, og fordeler timene fritt på trinnene (opplæringsforskrifta § 2-1). Omfang over minstestandard og fordeling er kommunens skjønn; ingen lokal forskriftshjemmel (forskriftshjemmelen i § 4-4 er departementets).",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringslova § 4-4/ledd-1",
+     "Opplæringsforskrifta § 2-1/ledd-1"
+    ]
+   }
+  },
+  {
+   "id": "bhg-etablering",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen «kan godkjenne» og skal legge vekt på behovet for plasser og barnehagestrukturen i kommunen, og kan legge vekt på flere valgfrie momenter (bhl § 14 første ledd); vilkår kan settes (andre ledd). Reelt skjønn uten rettskrav; forskriftshjemmelen i fjerde ledd er departementets.",
+    "riktig_niva": null,
+    "kilder": [
+     "bhl § 14/ledd-1",
+     "bhl § 14/ledd-2",
+     "bhl § 14/ledd-4"
+    ]
+   }
+  },
+  {
+   "id": "bhg-disp-grunnbemanning",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Begunstigende «kan»-vedtak: kommunen kan gi dispensasjon for inntil ett år når særlige hensyn tilsier det (bhl § 26 tredje ledd). Ingen lokal forskriftshjemmel for dispensasjonen.",
+    "riktig_niva": null,
+    "kilder": [
+     "bhl § 26/ledd-3"
+    ]
+   }
+  },
+  {
+   "id": "skole-voksne",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten er nasjonal (opplæringslova § 18-2), men kommunen kan gi forskrift om lokale regler for opplæringen for voksne, blant annet ordensregler (§ 20-3 første ledd). Ordensregler som gjelder deltakerne er etter definisjonen nok for lokal_forskrift_mulig.",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringslova § 18-2",
+     "Opplæringslova § 20-3/ledd-1"
+    ]
+   }
+  },
+  {
+   "id": "ho-hjelpemidler",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal sørge for formidling av «nødvendige» hjelpemidler etter en vurdering av den enkeltes samlede behov (forskrift om habilitering, rehabilitering og koordinator § 9; hol § 3-1 første ledd). Omfang over forsvarlighetsminimum er kommunens skjønn; ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om habilitering, rehabilitering og koordinator § 9/ledd-1",
+     "hol § 3-1/ledd-1"
+    ]
+   }
+  },
+  {
+   "id": "mhv-klage",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal prioritere tilsynet etter en vurdering av helserisiko (folkehelseloven § 7a første ledd), og retting «kan» pålegges etter en forholdsmessighetsvurdering (§ 14 første ledd). Uttrykkelig prioritering gir lokalt_skjonn; ingen kommunal forskriftshjemmel (§ 8 tredje ledd er departementets).",
+    "riktig_niva": null,
+    "kilder": [
+     "fhl § 7a/ledd-1",
+     "fhl § 14/ledd-1",
+     "fhl § 8/ledd-3"
+    ]
+   }
+  },
+  {
+   "id": "skole-skolestart",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Utsatt skolestart er en rett når vilkårene er oppfylt (opplæringslova § 2-4 første ledd), men tidlig skolestart er et begunstigende «kan»-vedtak uten rettskrav (andre ledd). Sterkeste nivå er lokalt_skjonn; ingen forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringslova § 2-4/ledd-1",
+     "Opplæringslova § 2-4/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "ho-vaksine",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal tilby vaksinasjon etter det nasjonale programmet (smittevernloven § 3-8 første ledd; forskrift om nasjonalt vaksinasjonsprogram); innholdet (vaksiner, alder) er fastsatt nasjonalt og gjennomføres i helsestasjons- og skolehelsetjenesten (forskrift om helsestasjons- og skolehelsetjenesten § 7). Ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "smittevernloven § 3-8/ledd-1",
+     "Forskrift om helsestasjons- og skolehelsetjenesten § 7"
+    ]
+   }
+  },
+  {
+   "id": "lb-nydyrking",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nydyrking krever plan godkjent av kommunen, og det kan settes vilkår (forskrift om nydyrking § 4 første og andre ledd). Avgjørelsen er en avveining av natur- og kulturlandskapsverdier mot ønsket om å styrke driftsgrunnlaget (§ 5 første og andre ledd), uten rettskrav og uten lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om nydyrking § 4",
+     "Forskrift om nydyrking § 5"
+    ]
+   }
+  },
+  {
+   "id": "brann-bekymring",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tilsyn skal prioriteres etter risiko (forskrift om brannforebygging § 18; § 15), og om et meldt forhold følges opp med tilsyn utenfor særskilte brannobjekter avgjøres ved enkeltvedtak (bevl. § 13 fjerde ledd første punktum). Kommunestyrets adgang til lokal forskrift om tilsyn med andre byggverk (§ 13 fjerde ledd andre punktum) gjelder den periodiske tilsynsordningen, ikke behandlingen av den enkelte meldingen, så lokalt_skjonn og null hjemmel kan forsvares.",
+    "riktig_niva": null,
+    "kilder": [
+     "bevl § 13/ledd-4",
+     "bevl § 37",
+     "Forskrift om brannforebygging § 18"
+    ]
+   }
+  },
+  {
+   "id": "valg",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Manntallsføring, retting av manntallet og retten til å stemme følger av nasjonale regler (valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3). Valgstyret bestemmer steder og åpningstider for stemmegivning (§ 7-1 første ledd, § 7-2 andre ledd, § 9-3 andre ledd), men det er organisering av gjennomføringen, ikke skjønn over velgerens rettigheter; ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Valgloven § 2-8",
+     "Valgloven § 7-1/ledd-1",
+     "Valgloven § 9-3/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "skole-permisjon",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kommunen gir forskrift om permisjon frå skolen» (opplæringslova § 2-2 fjerde ledd andre punktum) er et påbud om lokal forskrift som gjelder tjenesten; selve permisjonen er et «kan»-vedtak (fjerde ledd første punktum). Hjemmelen er riktig angitt.",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringslova § 2-2/ledd-4"
+    ]
+   }
+  },
+  {
+   "id": "ho-skolehelse",
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Kommunen skal tilby helsestasjons- og skolehelsetjeneste til 0–20 år (hol § 3-2 første ledd nr. 1; forskrift om helsestasjons- og skolehelsetjenesten § 3), og forskriften §§ 5–6 lister innholdet, men omfang (for eksempel helsesykepleierressurs per skole, åpningstider for helsestasjon for ungdom, frekvens av konsultasjoner) fastsetter kommunen innenfor «nødvendige» og forsvarlige tjenester (hol § 3-1 første ledd). Det er et standardeksempel på lokalt_skjonn i definisjonene; brukeren har ikke rettskrav på et bestemt omfang. Ingen lokal forskriftshjemmel.",
+    "riktig_niva": "lokalt_skjonn",
+    "kilder": [
+     "hol § 3-1/ledd-1",
+     "hol § 3-2/ledd-1 nr. 1",
+     "Forskrift om helsestasjons- og skolehelsetjenesten § 3, § 5, § 6"
+    ]
+   }
+  },
+  {
+   "id": "avl-oljeholdig",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen er forurensningsmyndighet for forurensningsforskriften kap. 15 og 15A (forskrift om kommunens myndighet etter forurensningsloven § 1 første ledd bokstav a nr. 6 og 7), og kan fastsette lokale forskrifter etter forurensningsloven § 9 om oljeholdig avløpsvann (§ 15-6) og påslipp (§ 15A-4), jf. forskriften § 7 bokstav e og f. Hjemmelen gjelder virksomhetene som søker, og er ikke pris.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om kommunens myndighet etter forurensningsloven § 7/ledd-1 bokstav e og f",
+     "Forskrift om kommunens myndighet etter forurensningsloven § 1"
+    ]
+   }
+  },
+  {
+   "id": "pbl-forhandskonferanse",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Forhåndskonferanse kan kreves av tiltakshaver (pbl § 21-1 første ledd), og innholdet og referatplikten er nasjonalt regulert (byggesaksforskriften § 6-1). Forskriftshjemmelen i § 21-1 andre ledd er departementets; gebyr står riktig i lokal_pris.",
+    "riktig_niva": null,
+    "kilder": [
+     "pbl § 21-1",
+     "SAK10 § 6-1"
+    ]
+   }
+  },
+  {
+   "id": "vilt-fellingstillatelse",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Jakt på elg, hjort og rådyr er bare tillatt når kommunen har gitt forskrift om åpning (viltressursloven § 42 første ledd; hjorteviltforskriften § 5), og der jakt er åpnet «fastsetter» kommunen minsteareal «i forskrift» (hjorteviltforskriften § 6 første ledd). Fellingstillatelse tildeles på grunnlag av minstearealet (§ 18, § 20), så den lokale forskriften er påbudt for tjenesten der den finnes; betinget er riktig avgrenset.",
+    "riktig_niva": null,
+    "kilder": [
+     "Viltressursloven § 42/ledd-1",
+     "Forskrift om forvaltning av hjortevilt § 5, § 6/ledd-1, § 18"
+    ]
+   }
+  },
+  {
+   "id": "gjodsel",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen «kan etter søknad» godkjenne innmarksbeite som spredeareal (forskrift om lagring og bruk av gjødsel § 17 andre ledd) og gi tidsavgrenset dispensasjon ved etablering av innmarksbeite (§ 32 første ledd), etter en samlet vurdering (§ 32 tredje ledd). Begunstigende kan-vedtak = lokalt_skjonn; forskriftshjemmelen i § 31 er statsforvalterens, ikke kommunens.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om lagring og bruk av gjødsel mv. § 17/ledd-2",
+     "§ 32/ledd-1 og ledd-3",
+     "§ 31"
+    ]
+   }
+  },
+  {
+   "id": "bhg-ask",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Barn som mangler funksjonell tale «skal få bruke» egnede kommunikasjonsformer og nødvendige kommunikasjonsmidler (bhl § 39 første ledd), og opplæring i ASK inngår i spesialpedagogisk hjelp (§ 39 andre ledd). Rettighet etter nasjonale vilkår, ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "bhl § 39/ledd-1",
+     "bhl § 39/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal sikre et egnet individuelt tilrettelagt tilbud og fatter vedtak (bhl § 37 første og andre ledd). Grensen «uforholdsmessig byrde» er en rettslig standard med lovfestede momenter, ikke fritt skjønn; ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "bhl § 37/ledd-1",
+     "bhl § 37/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "seksjonering",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Søkeren «har krav på» seksjonering når vilkårene i eierseksjonsloven § 7 er oppfylt, og kommunen skal avslå når de ikke er det (§ 12 andre ledd). Rettsanvendelse etter nasjonale vilkår; gebyret (§ 15) står riktig i lokal_pris.",
+    "riktig_niva": null,
+    "kilder": [
+     "eiersl § 7/ledd-1",
+     "eiersl § 12",
+     "eiersl § 13"
+    ]
+   }
+  },
+  {
+   "id": "pbl-dispensasjon",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen «kan» gi dispensasjon når de kumulative vilkårene i pbl § 19-2 andre ledd er oppfylt; det er ikke rettskrav, og utfallet bestemmes av kommunens egne planer. Begunstigende kan-vedtak = lokalt_skjonn; ingen lokal forskriftshjemmel ut over gebyr (pbl § 33-1, lokal_pris).",
+    "riktig_niva": null,
+    "kilder": [
+     "pbl § 19-2/ledd-1 og ledd-2",
+     "pbl § 33-1"
+    ]
+   }
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Driftsgodkjenning gis etter en egnethetsvurdering, og kommunen kan sette krav om antall barn, alder og oppholdstid (bhl § 14a første og andre ledd). Kommunale forskrifter om åpningstider (§ 20a) og høyere bemanning (§ 26 andre ledd tredje punktum) binder barnehageeierne som søker og driver, så lokal_forskrift_mulig er forsvarlig.",
+    "riktig_niva": null,
+    "kilder": [
+     "bhl § 14a",
+     "bhl § 20a/ledd-1",
+     "bhl § 26/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "serv-etablererprove",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Daglig leder må ha gjennomført etablererprøven (serveringsloven § 5 første ledd); innhold og gjennomføring er nasjonalt regulert (§ 5 andre ledd; forskrift om etablererprøve). Gebyret står riktig i lokal_pris.",
+    "riktig_niva": null,
+    "kilder": [
+     "Serveringsloven § 5",
+     "Forskrift om etablererprøve for daglig leder av serveringssted"
+    ]
+   }
+  },
+  {
+   "id": "bhg-gratis-kjernetid",
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Retten til 20 timer gratis kjernetid når husholdningens inntekt er under Stortingets grense, er nasjonalt bundet (forskrift om foreldrebetaling i barnehager § 3c første ledd, § 3d). Den oppgitte hjemmelen, bhl § 20 første ledd andre punktum, gjelder bare kommunens adgang til å gi forskrift om lavere foreldrebetaling, altså pris, som etter definisjonene ikke teller i nivået og ikke kan oppgis som hjemmel for lokal forskrift.",
+    "riktig_niva": "nasjonalt_lik",
+    "kilder": [
+     "Forskrift om foreldrebetaling i barnehager § 3c/ledd-1",
+     "§ 3d",
+     "bhl § 20/ledd-1"
+    ]
+   }
+  },
+  {
+   "id": "sos-midlertidig-bolig",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen er forpliktet til å finne midlertidig botilbud (sotjl § 27), men type, standard og varighet bestemmer kommunen innenfor forsvarlighetskravet (§ 4). Innhold over en nasjonal minstestandard = lokalt_skjonn; ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "sotjl § 27",
+     "sotjl § 4"
+    ]
+   }
+  },
+  {
+   "id": "brann-arrangement",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kommunestyret selv kan gi lokale forskrifter med nærmere bestemmelser om meldeplikten» (bevl. § 7 tredje ledd); dette gjelder arrangørene som er brukere av tjenesten. Hjemmelen er riktig angitt.",
+    "riktig_niva": null,
+    "kilder": [
+     "bevl § 7/ledd-3"
+    ]
+   }
+  },
+  {
+   "id": "bolig-startlan",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen «kan gi startlån» etter behovsprøving (forskrift om lån fra Husbanken § 5-2 andre ledd, § 5-4 første ledd) og kan gi lån i særlige situasjoner selv om vilkårene ikke er oppfylt (§ 5-4 andre ledd). Begunstigende kan-vedtak uten rettskrav; ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om lån fra Husbanken § 5-2/ledd-2",
+     "§ 5-4"
+    ]
+   }
+  },
+  {
+   "id": "mhv-kjoletarn",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Meldeplikten og kravet om vurdering fra akkreditert inspeksjonsorgan hvert femte år er nasjonale (forskrift om miljørettet helsevern § 11c første og andre ledd), men kommunen «kan gi unntak» fra kravet om ny vurdering (§ 11c tredje ledd). Begunstigende kan-vedtak = lokalt_skjonn; ingen kommunal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om miljørettet helsevern § 11c/ledd-2 og ledd-3"
+    ]
+   }
+  },
+  {
+   "id": "lb-drenering",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tilskudd «kan gis» (forskrift om tilskudd til drenering av jordbruksjord § 3 første ledd), søknadsfristen bestemmes av kommunen (§ 5 første ledd), og ved knapphet prioriteres søknadene (§ 6). Ingen rettskrav og ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om tilskudd til drenering av jordbruksjord § 3, § 5, § 6, § 12"
+    ]
+   }
+  },
+  {
+   "id": "ho-ohd",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Plikten gjelder bare pasienter kommunen har mulighet til å utrede, behandle eller yte omsorg til (hol § 3-5 tredje ledd; forskrift om øyeblikkelig hjelp døgntilbud § 2 første ledd), og omfang og innhold fastsettes lokalt innenfor forsvarlighet. Lokalt_skjonn; forskriftshjemmelen i § 3-5 fjerde ledd er statens.",
+    "riktig_niva": null,
+    "kilder": [
+     "hol § 3-5/ledd-3",
+     "Forskrift om øyeblikkelig hjelp døgntilbud § 1, § 2"
+    ]
+   }
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal tilby dagaktivitetstilbud (hol § 3-2 første ledd nr. 7), men tildeling, innhold og omfang fastsettes innenfor «nødvendige» tjenester (§ 3-1 første ledd). Påbudet om lokal forskrift i § 3-2a andre ledd gjelder bare langtidsopphold, ikke dagaktivitet.",
+    "riktig_niva": null,
+    "kilder": [
+     "hol § 3-2/ledd-1 nr. 7",
+     "hol § 3-1/ledd-1",
+     "hol § 3-2a/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "ho-helsehjelp-uten-samtykke",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tvungen helsehjelp etter pbrl. kap. 4 A er et inngrep med nasjonalt fastsatte, kumulative vilkår (pbrl. § 4A-3) og nasjonale saksbehandlingsregler (§ 4A-5). Etter definisjonene gjør «kan» i et inngrep ikke tjenesten til lokalt_skjonn; ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "pbrl § 4A-3",
+     "pbrl § 4A-5"
+    ]
+   }
+  },
+  {
+   "id": "vilt-skadefelling",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen «kan etter søknad gi tillatelse» til uttak av bestemte individ når vilkårene i § 3-3 er oppfylt og det er nødvendig for å avverge skade (viltforskriften § 3-5 første ledd). Begunstigende kan-vedtak uten rettskrav; forskriftshjemmelen i viltressursloven § 46 andre ledd er Kongens.",
+    "riktig_niva": null,
+    "kilder": [
+     "Viltforskriften § 3-5/ledd-1",
+     "Viltressursloven § 46/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "skole-ppt",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "PPT skal utarbeide sakkyndige vurderinger der loven krever det (opplæringslova § 11-13; bhl § 33); vurderingen er faglig og knyttet til nasjonale rettigheter. Ingen lokal forskriftshjemmel eller fritt skjønn; organiseringen (interkommunal PPT) teller ikke.",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringslova § 11-13",
+     "bhl § 33"
+    ]
+   }
+  },
+  {
+   "id": "bhg-disp-pedagognorm",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen «kan innvilge dispensasjon» fra pedagognormen for inntil ett år når særlige hensyn tilsier det (forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2 første ledd). Begunstigende kan-vedtak = lokalt_skjonn.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2"
+    ]
+   }
+  },
+  {
+   "id": "sos-kvp",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Rett til kvalifiseringsprogram når vilkårene i sotjl § 29 første og andre ledd er oppfylt, plikt til iverksetting innen seks måneder (§ 31) og stønadsnivå fastsatt i loven (§ 35). Unntaket i § 29 tredje ledd er en rettslig standard; forskriftshjemlene er departementets.",
+    "riktig_niva": null,
+    "kilder": [
+     "sotjl § 29",
+     "sotjl § 31",
+     "sotjl § 35"
+    ]
+   }
+  },
+  {
+   "id": "lb-rmp",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vilkår og satser fastsettes i statsforvalterens regionale forskrift, som etter definisjonene ikke er lokal forskrift; kommunen behandler søknadene etter disse vilkårene. Geografisk variasjon er riktig plassert i «betinget», og kommunen har ikke eget skjønn over tilskuddet.",
+    "riktig_niva": null,
+    "kilder": [
+     "Definisjonene: statlig/regional forskrift er ikke lokal forskrift",
+     "Regionale forskrifter om miljøtilskudd fastsatt av statsforvalteren (utenfor korpus, ikke kontrollert)"
+    ]
+   }
+  },
+  {
+   "id": "matr-sammenslaing",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Sammenslåing kan kreves av hjemmelshaver (matrikkellova § 18 andre ledd), men kommunen kan gjøre unntak fra kravet om sammenheng når den «finner» at det gir mer oversiktlige forhold, og kan nekte ved ulike gårdsnummer (matrikkelforskriften § 43 andre ledd bokstav c og tredje ledd). Fristforskriften i § 18 tredje ledd gjelder oppmålingssaker, ikke sammenslåing.",
+    "riktig_niva": null,
+    "kilder": [
+     "Matrikkellova § 18",
+     "Matrikkelforskriften § 43/ledd-2 og ledd-3"
+    ]
+   }
+  },
+  {
+   "id": "forurenset-grunn",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen er myndighet for forurensningsforskriften kap. 2 (forskrift om kommunens myndighet etter forurensningsloven § 1 første ledd bokstav a nr. 1) og godkjenner tiltaksplanen etter nasjonale krav. Kap. 2 er ikke med blant områdene der kommunen kan gi lokal forskrift (§ 7); § 6 gjelder bare gebyr (lokal_pris).",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om kommunens myndighet etter forurensningsloven § 1, § 6, § 7"
+    ]
+   }
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Elever «har rett til» særskilt tilrettelegging når de trenger det for å vise kompetansen (opplæringsforskrifta § 9-34 første ledd); kommunen avgjør tiltakene innenfor nasjonale grenser (andre og tredje ledd). Rettskrav, ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringsforskrifta § 9-34"
+    ]
+   }
+  },
+  {
+   "id": "serv-bevilling",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Bevilling «skal gis» når de nasjonale kravene er oppfylt (serveringsloven § 3 andre ledd), men kommunen «kan i forskrift fastsette åpningstider» for serveringsstedene (§ 15 første ledd), som binder bevillingshaverne. Hjemmelen er riktig angitt.",
+    "riktig_niva": null,
+    "kilder": [
+     "Serveringsloven § 3/ledd-2",
+     "Serveringsloven § 15/ledd-1"
+    ]
+   }
+  },
+  {
+   "id": "brann-fyrverkeri-avfyring",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Avfyring i tettbebyggelse eller nær brannfarlige omgivelser krever tillatelse fra leder av brannvesenet (forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd), og kommunestyret selv kan etter risikovurdering gi forskrift om begrensninger og forbudssoner (§ 2-10A første ledd). Bestemmelsene om pyrotekniske varer ble stående da resten av forskriften ble opphevet i 2017, og § 2-10A brukes fortsatt (for eksempel Holmestrand 2024).",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om håndtering av eksplosjonsfarlig stoff § 2-10/ledd-5, § 2-10A/ledd-1",
+     "https://holmestrand.kommune.no/_f/p1/i7229af10-ade1-416a-be72-8c87be7ccd68/forskrift-om-delvis-forbud-mot-bruk-av-fyrverkeri-i-holmestrand-kommune-vedtatt-18122024.pdf",
+     "https://www.dsb.no/farlige-stoffer/fyrverkeri-og-pyroteknikk/veiledninger/veiledning-om-handtering-av-fyrverkeri/"
+    ]
+   }
+  },
+  {
+   "id": "brann-feiing",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal sørge for feiing og tilsyn «ved behov» (forskrift om brannforebygging § 17 første og andre ledd), slik at hyppigheten fastsettes etter kommunens risikovurdering. Eneste lokale forskriftshjemmel er gebyr (bevl. § 28 andre ledd), som riktig står i lokal_pris.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om brannforebygging § 17",
+     "bevl § 28/ledd-2"
+    ]
+   }
+  },
+  {
+   "id": "lb-nmsk",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tilskudd «kan» gis ut fra regionale og lokale prioriteringer (forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 4), etter retningslinjer for prioritering laget i dialog med kommunene (§ 3 andre ledd). Kommunens prioritering gir lokalt_skjonn; ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "Forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3, § 4"
+    ]
+   }
+  },
+  {
+   "id": "matr-retting",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Organet «skal» rette opplysninger når en part krever det og dokumenterer grunnlaget (matrikkellova § 26 fjerde ledd andre punktum); grenseopplysninger kan bare endres på nasjonalt angitte grunnlag (tredje ledd). Rettsanvendelse; forskriftshjemmelen i sjuende ledd er departementets.",
+    "riktig_niva": null,
+    "kilder": [
+     "Matrikkellova § 26/ledd-3, ledd-4, ledd-7"
+    ]
+   }
+  },
+  {
+   "id": "skole-sfo-betaling",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Gratis SFO-timer følger av loven og forskriften (opplæringslova § 4-5 andre ledd; opplæringsforskrifta § 2-3), og kommunen «skal» redusere betalingen til høyst seks prosent av inntekten når vilkårene er oppfylt (§ 2-4). Kommunens forskrift om foreldrebetaling (§ 4-5 sjette ledd nr. 5) er pris og teller ikke.",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringslova § 4-5/ledd-2 og ledd-6",
+     "Opplæringsforskrifta § 2-3, § 2-4"
+    ]
+   }
+  },
+  {
+   "id": "ho-koordinator",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "For pasienter og brukere med behov for langvarige og koordinerte tjenester «skal» kommunen tilby koordinator (hol § 7-2 første ledd); vilkåret er en rettslig standard. Forskriftshjemmelen i andre ledd er Kongens.",
+    "riktig_niva": null,
+    "kilder": [
+     "hol § 7-2"
+    ]
+   }
+  },
+  {
+   "id": "matr-grensejustering",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Grensejustering krever oppmålingsforretning, og fristen på 16 uker gjelder (matrikkelforskriften § 18 første ledd); kommunestyret selv kan i forskrift vedta at fristen ikke løper i en bestemt tid om vinteren (§ 18 tredje ledd tredje punktum). Frister for brukerne er nevnt i definisjonen av lokal_forskrift_mulig, så hjemmelen holder.",
+    "riktig_niva": null,
+    "kilder": [
+     "Matrikkelforskriften § 18/ledd-1 og ledd-3",
+     "Matrikkellova § 16"
+    ]
+   }
+  },
+  {
+   "id": "bv-ettervern",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Tiltak «skal» videreføres eller erstattes når ungdommen samtykker og har behov for hjelp til en god overgang til voksenlivet (bvl § 3-6 første ledd), med enkeltvedtak (andre ledd) og aldersgrense 25 år (tredje ledd). Rettskrav etter nasjonale vilkår.",
+    "riktig_niva": null,
+    "kilder": [
+     "bvl § 3-6"
+    ]
+   }
+  },
+  {
+   "id": "skole-skolebytte",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Pålagt skolebytte er et inngrep som «kan» vedtas når oppførselen går alvorlig ut over tryggheten eller læringen til medelever, med lovfestede skranker (opplæringslova § 13-2 første og andre ledd). Etter definisjonene verner «kan» her eleven og gir ikke lokalt_skjonn.",
+    "riktig_niva": null,
+    "kilder": [
+     "Opplæringslova § 13-2"
+    ]
+   }
+  },
+  {
+   "id": "pbl-medvirkning",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Retten til å gi innspill og uttalelse under høring og offentlig ettersyn følger av nasjonale saksbehandlingsregler (pbl § 5-1, § 5-2). Hvordan kommunen legger til rette for medvirkning ut over dette, er organisering av planprosessen og endrer ikke brukerens rett; ingen lokal forskriftshjemmel.",
+    "riktig_niva": null,
+    "kilder": [
+     "pbl § 5-1",
+     "pbl § 5-2"
+    ]
+   }
+  },
+  {
+   "id": "sos-sarlige",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen «kan i særlige tilfeller» yte økonomisk hjelp selv om vilkårene i § 18 ikke er til stede (sotjl § 19). Begunstigende kan-vedtak uten rettskrav = lokalt_skjonn.",
+    "riktig_niva": null,
+    "kilder": [
+     "sotjl § 19"
+    ]
+   }
+  },
+  {
+   "id": "vigsel",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal ha et tilgjengelig vigselstilbud som dekker etterspørselen «på en god måte» (ekteskapsloven § 12a første ledd; forskrift om kommunale vigsler § 1), men tid, sted og om den tilbyr vigsel ut over det vanlige tilbudet eller til andre kommuners innbyggere, bestemmer kommunen (§ 2 andre ledd, § 3). Forskriftshjemmelen i § 12a andre ledd er departementets.",
+    "riktig_niva": null,
+    "kilder": [
+     "Ekteskapsloven § 12a",
+     "Forskrift om kommunale vigsler § 1–§ 3"
+    ]
+   }
+  },
+  {
+   "id": "matr-eiendomsinfo",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Innsynsretten er nasjonalt fastsatt og skal gis vederlagsfritt (matrikkelforskriften § 11 andre til sjuende ledd; matrikkellova § 30). Gebyr for utskrift (§ 16 fjerde ledd) er pris og står riktig i lokal_pris.",
+    "riktig_niva": null,
+    "kilder": [
+     "Matrikkelforskriften § 11",
+     "Matrikkelforskriften § 16/ledd-4"
+    ]
+   }
+  },
+  {
+   "id": "matr-arealoverforing",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Arealoverføring krever løyve som for ny matrikkelenhet (matrikkellova § 15 første ledd) og oppmålingsforretning med frist (matrikkelforskriften § 18 første ledd); kommunestyret kan i forskrift vedta vinterstopp i fristen (§ 18 tredje ledd). Hjemmelen holder, og styres_av_lokal_plan er riktig.",
+    "riktig_niva": null,
+    "kilder": [
+     "Matrikkellova § 15/ledd-1",
+     "Matrikkelforskriften § 18/ledd-3"
+    ]
+   }
+  },
+  {
+   "id": "alk-skjenk",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunestyret kan «generelt for kommunen» innskrenke eller utvide skjenketidene (alkoholloven § 4-4 andre ledd), en generell regel som binder bevillingshaverne; i tillegg er det bredt skjønn om bevilling skal gis og hvor mange (§ 1-7a). Sterkeste hjemmel er lokal_forskrift_mulig.",
+    "riktig_niva": null,
+    "kilder": [
+     "Alkoholloven § 4-4/ledd-2",
+     "Alkoholloven § 1-7a"
+    ]
+   }
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen «skal» oppnevne barnekoordinator når vilkårene er oppfylt og foreldrene ønsker det (hol § 7-2a første ledd), til barnet fyller 18 år (tredje ledd). Rettskrav etter nasjonale vilkår; forskriftshjemmelen i fjerde ledd er Kongens.",
+    "riktig_niva": null,
+    "kilder": [
+     "hol § 7-2a"
+    ]
+   }
+  }
+ ]
+}

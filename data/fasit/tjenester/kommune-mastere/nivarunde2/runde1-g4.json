@@ -1,0 +1,841 @@
+{
+ "gruppe": 4,
+ "vurderinger": [
+  {
+   "id": "va-tilknytning",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "vass- og avløpsanleggslova § 7 tredje ledd, § 8 tredje ledd, § 9",
+   "lokalt_skjonn": "Krav til bruk av vann og til påslipp ved enkeltvedtak (§ 7 tredje ledd, § 8 tredje ledd); abonnementsvilkår",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Vass- og avløpsanleggslova §7/ledd-3",
+     "sitat": "Kommunen kan gi forskrift eller gjere enkeltvedtak om krav til bruk av vatn frå kommunalt vassanlegg til anna enn drikkevatn."
+    },
+    {
+     "type": "korpus",
+     "ref": "Vass- og avløpsanleggslova §8/ledd-3",
+     "sitat": "Kommunen kan ved påslepp av avløpsvatn til kommunalt avløpsanlegg gi forskrift eller gjere enkeltvedtak om krav til tiltak"
+    },
+    {
+     "type": "korpus",
+     "ref": "Vass- og avløpsanleggslova §9/ledd-1",
+     "sitat": "Kommunen kan gi forskrift om unntak frå dette forbodet."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "355 poster, 64 sikre forskrifter i 184 kommuner; 216 er gebyrregulativ (pris etter § 4, teller ikke)."
+    }
+   ],
+   "begrunnelse": "Den nye loven (i kraft 2026-01-01) gir kommunen tre kan-hjemler for forskrift som binder abonnentene: bruk av vann til annet enn drikkevann (§ 7 tredje ledd), krav ved påslipp (§ 8 tredje ledd) og unntak fra forbudet mot kvernet matavfall (§ 9). Gebyrhjemmelen i § 4 er riktig holdt utenfor nivået. lokal_forskrift_mulig er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "avl-utslipp",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav c",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §7/ledd-1",
+     "sitat": "Kommunen har myndighet til å fastsette forskrifter i medhold av forurensingsloven § 9 på følgende områder:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §7/ledd-1/punkt-3",
+     "sitat": "§ 12-6 om krav til utslipp av sanitært avløpsvann fra bolighus, hytter og lignende"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "12 sikre forskrifter, bl.a. Færder, Hamar, Nordre Follo, Stavanger, Sarpsborg, Bjørnafjorden, Aurskog-Høland (lokale utslippsforskrifter etter forurensningsforskriften § 12-6)."
+    }
+   ],
+   "begrunnelse": "Forskriften om kommunens myndighet § 7 (tredje punkt, bokstav c) gir kommunen myndighet til lokal forskrift etter forurensningsforskriften § 12-6 om utslipp fra mindre avløpsanlegg; mange kommuner har slike forskrifter. Gebyrforskrift etter § 6 er riktig holdt som pris. Nivå og hjemmel er riktige.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Bibliotekkobling: blant de 12 «sikre» er Gol (2021-06-23-2532), Hemsedal (2021-06-17-2038) og Stange (2012-03-07-289) gebyrforskrifter (pris, ikke nivå), og Ringsaker (2021-11-24-4028) gjelder oljeholdig avløpsvann/påslipp og hører til avl-oljeholdig. Porsgrunn (2023-06-15-1434) gjelder tømming/tilsyn og bør vurderes mot avl-slam."
+  },
+  {
+   "id": "avl-oljeholdig",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav e og f",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §7/ledd-1/punkt-5",
+     "sitat": "forskrift 1. juni 2004 nr. 931 om begrensning av forurensning § 15-6 om oljeholdig avløpsvann"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §7/ledd-1/punkt-6",
+     "sitat": "forskrift 1. juni 2004 nr. 931 om begrensning av forurensning § 15A-4 om påslipp."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Søk «olje|fett|påslipp» (forskrift): forskrifter i ca. 15 kommuner, bl.a. Ringsaker (sikker, LF/2021-11-24-4028), Drammen, Ullensaker, Sarpsborg, Porsgrunn, Halden, Kvam, Alver, Lyngdal, Harstad; ingen er koblet til masteren."
+    }
+   ],
+   "begrunnelse": "§ 7 femte og sjette punkt (bokstav e og f) i forskriften om kommunens myndighet gir kommunen myndighet til lokal forskrift etter forurensningsforskriften § 15-6 og § 15A-4, og mange kommuner har forskrifter om påslipp av olje- og fettholdig avløpsvann. lokal_forskrift_mulig med denne hjemmelen er riktig, selv om forurensningsforskriften selv ikke ligger i korpuset.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Biblioteket har 0 poster koblet til avl-oljeholdig, men minst 15 kommuners forskrifter om olje-/fettholdig påslipp finnes (Ringsaker er feilkoblet til avl-utslipp). Koblingen bør rettes."
+  },
+  {
+   "id": "avl-slam",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forurensningsloven § 26 fjerde ledd, § 30 andre ledd, § 30 tredje ledd",
+   "lokalt_skjonn": "Tømmefrekvens og ordning for tømming fastsatt i lokal forskrift",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forurensningsloven – forurl §26/ledd-4",
+     "sitat": "Reglene i § 30 om kommunal avfallsinnsamling og i § 34 om avfallsgebyrer får tilsvarende anvendelse ved tømming av slamavskillere, privet m.v."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forurensningsloven – forurl §30/ledd-3",
+     "sitat": "Kommunen kan gi forskrifter som er nødvendig for å få til en hensiktsmessig og hygienisk oppbevaring, innsamling og transport av husholdningsavfall."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "10 sikre forskrifter av 73 poster; 49 er gebyrregulativ (pris)."
+    }
+   ],
+   "begrunnelse": "§ 26 fjerde ledd gjør forskriftshjemlene i § 30 andre og tredje ledd gjeldende for slamtømming, så kommunen kan gi forskrift om tømmefrekvens og ordning. Gebyret etter § 34 er pris. Nivå og hjemmel er riktige (begge måleagentene var enige).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "renovasjon",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forurensningsloven § 30 andre ledd, § 30 tredje ledd",
+   "lokalt_skjonn": "Innsamlingsområde, sortering, beholdere og tømmeordning fastsatt i lokal forskrift; fritak for bestemte eiendommer etter søknad (§ 30 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forurensningsloven – forurl §30/ledd-2",
+     "sitat": "Kommunen kan gi forskrifter om at den kommunale innsamling bare skal gjelde i tettbygd strøk"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forurensningsloven – forurl §30/ledd-3",
+     "sitat": "Kommunen kan gi forskrifter som er nødvendig for å få til en hensiktsmessig og hygienisk oppbevaring, innsamling og transport av husholdningsavfall."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "27 sikre forskrifter av 174 poster i 101 kommuner; 120 gebyrregulativ (pris)."
+    }
+   ],
+   "begrunnelse": "Forurensningsloven § 30 andre og tredje ledd gir kommunen kan-hjemmel for forskrift om innsamlingsområde, sortering og oppbevaring/innsamling. § 34 er pris og riktig holdt utenfor. lokal_forskrift_mulig er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "avfall-farlig",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Avfallsforskriften §11-10/ledd-1",
+     "sitat": "Kommunen skal sørge for at det eksisterer et tilstrekkelig tilbud for mottak av farlig avfall fra husholdninger"
+    },
+    {
+     "type": "korpus",
+     "ref": "Avfallsforskriften §11-10/ledd-2",
+     "sitat": "Ved mottak av farlig avfall fra husholdninger i henhold til plikten i første ledd, skal det ikke tas vederlag."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Søk «farlig avfall»: 0 treff i biblioteket."
+    }
+   ],
+   "begrunnelse": "Mottaksplikten, grensen på 1000 kg og gratis mottak er bundet nasjonalt (avfallsforskriften § 11-10, forurensningsloven § 29 tredje ledd). Hvordan kommunen organiserer et «tilstrekkelig tilbud» (stasjoner, innsamlingsrunder) er organisering, ikke skjønn overfor brukeren. Forskriftshjemlene i § 30 gjelder innsamling av husholdningsavfall, ikke mottaksplikten. nasjonalt_lik står.",
+   "sikkerhet": "usikker",
+   "uklarhet": "Kommunale renovasjonsforskrifter etter forurensningsloven § 30 tredje ledd regulerer ofte også hvordan farlig avfall fra husholdninger skal sorteres og leveres. Hvis slike regler regnes som regler for brukerne av denne tjenesten, kan nivået være lokal_forskrift_mulig; ingen slike forskrifter er funnet koblet i biblioteket."
+  },
+  {
+   "id": "oljetank",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "endre",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav a, § 7 bokstav b",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §4/ledd-1/punkt-1",
+     "sitat": "nedgravde oljetanker, og kan herunder fastsette forskrift i tråd med forskrift 1. juni 2004 nr. 931 om begrensning av forurensning kapittel 1"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §7/ledd-1/punkt-2",
+     "sitat": "§ 1-2 om tiltak for å motvirke fare for forurensning fra nedgravde oljetanker"
+    },
+    {
+     "type": "url",
+     "url": "https://www.miljodirektoratet.no/ansvarsomrader/forurensning/forurenset-grunn/for-myndigheter/nedgravne-oljetankar/myndigheit-etter-forureiningslova/",
+     "hva": "Miljødirektoratet: kommunen kan ikke bruke hjemlene i forurensningsforskriften kapittel 1 uten lokal forskrift."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "2 sikre: Porsanger (LF/2018-10-18-2328, forskrift om nedgravde oljetanker) og Fredrikstad (LTII/2026-04-30-711), men Fredrikstads er en gebyrforskrift for vann og avløp."
+    }
+   ],
+   "begrunnelse": "Nivået er riktig: kommunen kan gi lokal forskrift om nedgravde oljetanker. Bare feltet presiseres: § 4 har ett ledd, og forskriftshjemmelen i § 7 er andre punkt (bokstav b), ikke hele § 7, som også omfatter brenning, avløp og påslipp. Endringen gjelder bare hjemmelfeltet.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Bibliotekkobling: Fredrikstad LTII/forskrift/2026-04-30-711 er en gebyrforskrift for vann og avløp og er feilkoblet til oljetank."
+  },
+  {
+   "id": "forurenset-grunn",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "endre",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §7/ledd-1",
+     "sitat": "Kommunen har myndighet til å fastsette forskrifter i medhold av forurensingsloven § 9 på følgende områder:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §6/ledd-1/punkt-3",
+     "sitat": "for behandling av søknader og tilsyn i henhold til forurensningsforskriften § 2-12 vedrørende opprydding i forurenset grunn ved bygge- og gravearbeider."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunens myndighet etter forurensningsloven §1/ledd-1/punkt-1/punkt-1",
+     "sitat": "Kapittel 2 om opprydding i forurenset grunn ved bygge- og gravearbeider"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forurensningsloven – forurl §9/ledd-1",
+     "sitat": "Forurensningsmyndigheten kan gi forskrifter om:"
+    },
+    {
+     "type": "url",
+     "url": "https://www.miljodirektoratet.no/globalassets/publikasjoner/M820/M820.pdf",
+     "hva": "Veileder M-820 til forurensningsforskriften kap. 2: tiltaksplanen skal være godkjent av kommunen før terrenginngrep; akseptkriterier etter § 2-5; bare Miljødirektoratet kan dispensere (§ 41-4)."
+    },
+    {
+     "type": "url",
+     "url": "https://www.miljodirektoratet.no/ansvarsomrader/forurensning/forurenset-grunn/for-naringsliv/forurenset-grunn-veileder/tiltak-i-forurenset-grunn/tiltaksplan/",
+     "hva": "Miljødirektoratet: tiltak kan gjennomføres etter at tiltaksplanen er vurdert og godkjent av kommunen; myndigheten kan sette vilkår og kreve revidert plan."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Søk «forurenset grunn|grunnforurensning»: 0 lokale regler i biblioteket; 0 poster koblet til masteren."
+    }
+   ],
+   "begrunnelse": "Kommunen er forurensningsmyndighet etter forurensningsforskriften kapittel 2 (§ 1), men forskriftsmyndigheten etter forurensningsloven § 9 er bare delegert for de sju områdene i § 7, og kapittel 2 er ikke blant dem. Den eneste hjemmelen som nevner forurenset grunn er § 6 bokstav c, som er gebyrforskrift (pris) og ikke løfter nivået. Godkjenning av tiltaksplan er kontroll mot nasjonale krav (§ 2-5 og § 2-6), og bare Miljødirektoratet kan dispensere; adgangen til å sette vilkår og kreve revidert plan er alminnelig forvaltningsskjønn innenfor nasjonale krav. Nivået blir nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Forurenset grunn (særskilt): juristrunden avgjorde lokal_forskrift_mulig med hjemmel i forskrift om kommunens myndighet etter forurensningsloven § 6, men § 6 bokstav c gjelder bare gebyr for søknadsbehandling og tilsyn etter forurensningsforskriften § 2-12 (pris). § 7, som er den eneste delegasjonen av forskriftsmyndighet etter forurensningsloven § 9, omfatter brenning, oljetanker, sanitært avløp, planeringsfelt, oljeholdig avløpsvann, påslipp og bygge- og anleggsplasser, men ikke kapittel 2. Forurensningsloven § 82 første ledd lar Kongen gi kommunen myndighet for forurenset grunn, men det er gjort bare i § 1 (vedtaksmyndighet). Ingen lokal forskrift om forurenset grunn er funnet i biblioteket. Lovteksten gir nasjonalt_lik; lokal_pris (§ 6) står uendret. Forbehold: forurensningsforskriften kapittel 2 ligger ikke i korpuset og er lest via Miljødirektoratets veileder M-820."
+  },
+  {
+   "id": "gjodsel",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan etter søknad» godkjenne innmarksbeite som spredeareal og gi tidsavgrenset dispensasjon etter en vurdering der det legges «særlig vekt på» virkninger for natur- og kulturlandskapsverdier (forskrift om lagring og bruk av gjødsel § 17 andre ledd og § 32 første ledd), og dispensasjon krever en «samlet vurdering» (§ 32 tredje ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om lagring og bruk av gjødsel mv. §17/ledd-2",
+     "sitat": "Kommunen kan etter søknad godkjenne innmarksbeite som spredeareal"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "0 poster koblet til masteren."
+    }
+   ],
+   "begrunnelse": "Begge tjenestene (godkjenning av innmarksbeite som spredeareal og dispensasjon) er begunstigende kan-vedtak etter en samlet vurdering, altså lokalt_skjonn. Kommunen har ingen forskriftshjemmel etter gjødselbruksforskriften. Begge måleagentene var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-driveplikt",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Fritak er et «kan»-vedtak der kommunen vektlegger hevd, bruksstørrelse, avkastningsevne, behovet for tilleggsjord i området og søkerens livssituasjon (jordlova § 8a).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Jordlova – jl §8a/ledd-1",
+     "sitat": "Departementet kan etter søknad gi fritak frå driveplikta etter § 8 anten heilt ut eller for ei viss tid."
+    },
+    {
+     "type": "korpus",
+     "ref": "Jordlova – jl §8a/ledd-2",
+     "sitat": "Det skal òg leggjast vekt på søkjaren sin livssituasjon."
+    }
+   ],
+   "begrunnelse": "Fritak fra driveplikt er et begunstigende kan-vedtak etter en avveining av flere hensyn, blant dem behovet for tilleggsjord i området; det finnes ikke rettskrav. Jordlova har ingen kommunal forskriftshjemmel. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-deling",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Samtykke beror på en samlet vurdering av bruksstruktur, vern av arealressursene, driftsmessige løsninger og ulemper for landbruket i området, og kan gis av hensyn til «busetjinga i området» (jordlova § 12 tredje og fjerde ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Jordlova – jl §12/ledd-4",
+     "sitat": "kan samtykke givast dersom deling vil vareta omsynet til busetjinga i området."
+    },
+    {
+     "type": "korpus",
+     "ref": "Jordlova – jl §12/ledd-9",
+     "sitat": "Departementet kan gi forskrift om høve til frådeling av mindre areal utan godkjenning"
+    }
+   ],
+   "begrunnelse": "Delingssamtykke etter § 12 beror på en samlet avveining, og fjerde ledd gir et rent kan-skjønn av hensyn til bosettingen. Forskriftshjemmelen i niende ledd er departementets, ikke kommunens. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-omdisponering",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Dispensasjon gis «i særlege høve» etter «ei samla vurdering», der det skal takast omsyn til godkjende planar etter plan- og bygningslova og ulemper for landbruket i området (jordlova § 9 andre ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Jordlova – jl §9/ledd-2",
+     "sitat": "Departementet kan i særlege høve gi dispensasjon dersom det etter ei samla vurdering av tilhøva finn at jordbruksinteressene bør vika."
+    }
+   ],
+   "begrunnelse": "Dispensasjon fra omdisponeringsforbudet er et kan-vedtak etter samlet vurdering, og godkjente planer skal tas i betraktning (styres_av_lokal_plan er riktig satt). Ingen kommunal forskriftshjemmel. lokalt_skjonn er riktig (begge måleagentene var enige).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-konsesjon",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Ved konsesjon for landbrukseiendom skal kommunen legge særlig vekt på blant annet bosettingen i området, driftsmessig god løsning og helhetlig ressursforvaltning og kulturlandskap (konsesjonsloven § 9 første ledd), og ved søknad om fritak fra boplikt også søkerens tilknytning og livssituasjon (§ 9 fjerde ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Konsesjonsloven – konsl §7/ledd-6",
+     "sitat": "Forskrifter etter første ledd kan bare fastsettes etter anmodning fra kommunen"
+    },
+    {
+     "type": "korpus",
+     "ref": "Konsesjonsloven – konsl §7/ledd-1",
+     "sitat": "kan Kongen ved forskrift sette konsesjonsfriheten etter § 4 første ledd nr. 2 eller 4 og § 5 første ledd nr. 1 ut av kraft"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "4 poster: forskrifter om nedsatt konsesjonsgrense i Hol og tidligere Meldal (Orkland); dokumentene viser at Landbruksdirektoratet fastsatte og opphevet dem, altså statlige forskrifter."
+    }
+   ],
+   "begrunnelse": "Nedsatt konsesjonsgrense er statlig forskrift fastsatt etter anmodning fra kommunen, ikke kommunal forskrift; biblioteket bekrefter at Landbruksdirektoratet fastsetter og opphever dem. Konsesjonsvurderingen og fritak fra boplikt er skjønnsmessige. lokalt_skjonn uten hjemmel, med geografisk variasjon i betinget, er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-nydyrking",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Godkjenning etter en avveining av natur- og kulturlandskapsverdier og om det er ønskelig å styrke driftsgrunnlaget (forskrift om nydyrking § 5 første og andre ledd); kommunen kan sette vilkår (§ 4 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om nydyrking §4/ledd-1",
+     "sitat": "Nydyrking kan bare skje etter plan godkjent av kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om nydyrking §5/ledd-1",
+     "sitat": "Ved avgjørelsen skal det legges særlig vekt på hvilke virkninger tiltaket kan påregnes å få for natur- og kulturlandskapsverdiene"
+    }
+   ],
+   "begrunnelse": "Godkjenningen avgjøres etter en avveining av miljøverdier mot ønsket om å styrke driftsgrunnlaget (§ 5), uten rettskrav og med adgang til å sette vilkår. Det er samme mønster som gjødsel § 17. Ingen kommunal forskriftshjemmel. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-landbruksveg",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Godkjenning etter landbruksfaglige og miljøfaglige vurderinger; kommunen kan godkjenne, sette vilkår eller nekte (forskrift om planlegging og godkjenning av landbruksveier § 3-2, § 3-3)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Skogbrukslova §7/ledd-1",
+     "sitat": "Bygging og ombygging av vegar til skogbruksformål kan berre gjennomførast etter løyve frå kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om planlegging og godkjenning av landbruksveier §3-2/ledd-1",
+     "sitat": "Saker som behandles etter denne forskriften skal undergis landbruksfaglige og miljøfaglige vurderinger"
+    }
+   ],
+   "begrunnelse": "Godkjenning av landbruksveg er en samlet landbruks- og miljøfaglig avveining der kommunen kan godkjenne, sette vilkår eller nekte (§ 3-2 andre ledd). Forskriftshjemmelen i skogbrukslova § 7 tredje ledd er departementets. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-vernskog",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Skogbrukslova §12/ledd-1",
+     "sitat": "Statsforvaltaren kan gi forskrift om at skog skal vere vernskog"
+    },
+    {
+     "type": "korpus",
+     "ref": "Skogbrukslova §12/ledd-2",
+     "sitat": "Forskrifta skal leggje fast grensene for vernskogen og gi reglar for forvaltninga av skogen. Det kan også fastsetjast reglar om meldeplikt."
+    },
+    {
+     "type": "url",
+     "url": "https://www.landbruksdirektoratet.no/nb/skogbruk/vernskog-og-naturfare/1.vernskog-etter-skogbruksloven",
+     "hva": "Landbruksdirektoratet: statsforvalteren gir forskrift om vernskog, med grenser, forvaltningsregler og eventuell meldeplikt."
+    },
+    {
+     "type": "url",
+     "url": "https://www.balsfjord.kommune.no/tjenester/landbruk-miljo-og-naering/skogbruk/hogst---skogsdrift",
+     "hva": "Balsfjord: meldeplikt til kommunen for hogst i vernskog etter skogbrukslova § 12, senest 3 uker før hogst; kommunen viser til statsforvalterens skjema."
+    }
+   ],
+   "begrunnelse": "Vilkårene for hogst i vernskog står i statsforvalterens regionale forskrift, ikke i kommunal forskrift. Kommunens nei eller vilkår til en meldt hogst er et inngrep etter de statlige vilkårene (vernskogens funksjon), og det gjør ikke tjenesten til skjønn. Den geografiske variasjonen står riktig i betinget. nasjonalt_lik står, men de regionale forskriftene er ikke kontrollert ordrett.",
+   "sikkerhet": "usikker",
+   "uklarhet": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset. Hvis de gir kommunen et uttrykkelig fritt kan-skjønn (for eksempel å godkjenne eller nekte etter en samlet vurdering uten faste vilkår), bør nivået være lokalt_skjonn. Høringsnotatet fra 2025 om endringer i skogbrukslova foreslår å lovfeste at kommunen tar stilling til meldingen."
+  },
+  {
+   "id": "lb-smil",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tilskudd «kan innvilges» og prioriteres etter lokale målsettinger og strategier; kommunen fastsetter overordnede retningslinjer for prioritering av søknader (tiltaksstrategi) og kan fastsette søknadsfrist (forskrift om spesielle miljøtiltak i jordbruket § 1, § 5 første ledd, § 6 første ledd, § 8 andre ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om spesielle miljøtiltak i jordbruket §8/ledd-2",
+     "sitat": "Kommunen skal fastsette overordnede retningslinjer for prioritering av søknader."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om spesielle miljøtiltak i jordbruket §1/ledd-1",
+     "sitat": "Prosjektene og tiltakene skal prioriteres ut fra lokale målsettinger og strategier."
+    },
+    {
+     "type": "url",
+     "url": "https://www.skien.kommune.no/media/ktwobh1r/tiltaksstrategier-tilskudd-i-landbruket-skien-og-porsgrunn-2023-2025.pdf",
+     "hva": "Tiltaksstrategi for Skien og Porsgrunn: høy, middels og lav prioritet for SMIL-tiltak; «Innenfor disse rammene kan kommunen foreta prioriteringer»."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "4 retningslinjer (tiltaksstrategier) i 3 kommuner, ingen forskrifter."
+    }
+   ],
+   "begrunnelse": "Nivået er riktig: begunstigende kan-tilskudd uten rettskrav, prioritert etter kommunens egne retningslinjer. De kommunale retningslinjene er ikke forskrift. Endringen gjelder bare teksten i lokalt_skjonn, som manglet paragraf.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-drenering",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tilskudd «kan gis» innenfor kommunens ramme; ved knapphet prioriterer kommunen søknadene etter nasjonal prioritet (§ 6) og egen tiltaksstrategi, og fastsetter søknadsfristen (forskrift om tilskudd til drenering av jordbruksjord § 3 første ledd, § 5 første ledd, § 6).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om tilskudd til drenering av jordbruksjord §3/ledd-1",
+     "sitat": "Tilskudd etter denne forskriften kan gis til eier av eller foretak som leier tidligere grøftet jordbruksareal og som drenerer dette arealet."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om tilskudd til drenering av jordbruksjord §6/ledd-1",
+     "sitat": "Tiltak der dreneringen både gir økt jordbruksproduksjon og reduserer faren for vannforurensing skal prioriteres."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om tilskudd til drenering av jordbruksjord §5/ledd-1",
+     "sitat": "Søknad om tilskudd skal sendes kommunen der arealet som skal dreneres ligger, innen den fristen kommunen bestemmer."
+    },
+    {
+     "type": "url",
+     "url": "https://www.skien.kommune.no/media/ktwobh1r/tiltaksstrategier-tilskudd-i-landbruket-skien-og-porsgrunn-2023-2025.pdf",
+     "hva": "Tiltaksstrategi Skien/Porsgrunn: «§ 6 angir mål og avgrensninger ... Innenfor disse rammene kan kommunen foreta prioriteringer.»"
+    },
+    {
+     "type": "url",
+     "url": "https://www.asker.kommune.no/natur-og-friluft/landbruk-jord--og-skogbruk/smil-og-tilskudd-til-drenering/",
+     "hva": "Asker: SMIL og drenering forvaltes med kommunal tiltaksstrategi og egne vilkår (minstebeløp 3000 kr)."
+    }
+   ],
+   "begrunnelse": "Forskriften gir ikke rettskrav: tilskudd «kan gis», midlene er en ramme som fordeles til kommunen, og § 6 forutsetter prioritering når søknadene overstiger rammen. Kommunene prioriterer etter egne tiltaksstrategier og fastsetter frist, så like søknader kan få ulikt utfall. Etter definisjonene er dette et begunstigende kan-vedtak uten rettskrav med prioritering etter kommunens ressurser, altså lokalt_skjonn (samme mønster som SMIL). Satsen er nasjonal, men det endrer ikke utfallet om tilskudd blir gitt.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-nmsk",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tilskudd «kan» gis ut fra regionale og lokale prioriteringer, etter overordnede retningslinjer for prioritering av søknader utarbeidet med kommunene (forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3 andre ledd, § 4–§ 8).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljøtiltak mv. i skogbruket §1/ledd-1",
+     "sitat": "at det ut fra regionale og lokale prioriteringer blir stimulert til økt verdiskaping i skogbruket"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljøtiltak mv. i skogbruket §3/ledd-2",
+     "sitat": "Det skal fastsettes overordnede retningslinjer for prioritering av søknader."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "6 retningslinjer (tiltaksstrategier) i 6 kommuner, ingen forskrifter."
+    }
+   ],
+   "begrunnelse": "Nivået er riktig: begunstigende kan-tilskudd etter lokale prioriteringer, uten kommunal forskriftshjemmel (begge måleagentene var enige). Endringen gjelder bare teksten i lokalt_skjonn, som manglet paragraf («Kommunal tiltaksstrategi»).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-skogfond",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om skogfond o.a. §11/ledd-1",
+     "sitat": "Midlane frå skogfondet kan brukast til følgjande formål:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om skogfond o.a. §11/ledd-3",
+     "sitat": "kan kommunen avgrense utbetalingar frå skogfondet til andre formål for å sikre nok midlar til å finansiere skogkulturinvesteringane."
+    }
+   ],
+   "begrunnelse": "Skogfondet er skogeierens egne avsatte midler, og bruken er bundet til de nasjonale formålene i § 11. Kommunens adgang til å avgrense utbetalinger (§ 11 tredje ledd) er et inngrep etter et nasjonalt vilkår («klare behov for foryngingstiltak»). Ingen kommunal forskriftshjemmel. nasjonalt_lik er riktig (begge måleagentene var enige).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-produksjonstilskudd",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om produksjonstilskudd og avløsertilskudd i jordbruket §9/ledd-1",
+     "sitat": "Landbruksdirektoratet administrerer tilskuddene etter denne forskriften. Vedtak om tilskudd fattes av kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om produksjonstilskudd og avløsertilskudd i jordbruket §9/ledd-2",
+     "sitat": "Statsforvalteren og Landbruksdirektoratet kan i særlige tilfeller dispensere fra reglene"
+    }
+   ],
+   "begrunnelse": "Vilkår og satser er nasjonale, ordningen administreres av Landbruksdirektoratet, og det er ingen kommunal ramme eller prioritering; foretak som oppfyller vilkårene får tilskudd. Dispensasjon ligger hos statsforvalteren og direktoratet, ikke kommunen. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-avlosning",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om tilskot til avløysing ved sjukdom og fødsel mv. §9/ledd-1",
+     "sitat": "Landbruksdirektoratet administrerer tilskot etter denne forskrifta. Vedtak om tilskot gjerast av kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om tilskot til avløysing ved sjukdom og fødsel mv. §3/ledd-3",
+     "sitat": "Tilskotet kan gjevast til dekking av dokumenterte utgifter til avløysing."
+    }
+   ],
+   "begrunnelse": "Tilskuddet utmåles etter nasjonale vilkår og satser og dekker dokumenterte utgifter, uten kommunal ramme eller prioritering. Kommunen anvender nasjonale vilkår. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "vilt-fellingstillatelse",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5, § 6 første ledd",
+   "lokalt_skjonn": "Minsteareal og bestandsmål",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Viltressursloven §42/ledd-1",
+     "sitat": "Kommunen tildeler fellingstillatelse basert på et fastsatt minsteareal."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om forvaltning av hjortevilt §6/ledd-1",
+     "sitat": "Kommunen fastsetter minsteareal for elg, hjort og/eller rådyr i forskrift."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "11 sikre forskrifter om åpning av jakt og minsteareal, bl.a. Eidskog, Sømna, Brønnøy, Vega, Lærdal, Karlsøy, Marker, Stord, Flå; Larvik (2020-09-16-1800, boligsoneparkering) er feilkoblet."
+    }
+   ],
+   "begrunnelse": "Bindende avgjørelse, og jeg er enig: der jakt er åpnet (viltressursloven § 42 første ledd), skal kommunen fastsette minsteareal i forskrift (hjorteviltforskriften § 6 første ledd), og fellingstillatelsen tildeles på grunnlag av det. Hjorteviltforskriften er ikke opphevet ved overgangen til viltressursloven (forskrift 2026-06-22-1158 opphever bare forskriftene om sammenslåing).",
+   "sikkerhet": "sikker",
+   "uklarhet": "Bibliotekkobling: Larvik LF/forskrift/2020-09-16-1800 (boligsoneparkering i Stavern og Helgeroa) er feilkoblet til vilt-fellingstillatelse. lokalt_skjonn-feltet («Minsteareal og bestandsmål») mangler paragraf; forslag: «Minsteareal fastsatt i forskrift og fravik med inntil 50 prosent, bestandsmål (forskrift om forvaltning av hjortevilt § 3, § 6, § 7)»."
+  },
+  {
+   "id": "vilt-vald",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 5, § 6 første ledd",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om forvaltning av hjortevilt §5/ledd-1",
+     "sitat": "Kommunen fastsetter forskrift om åpning av jakt på elg, hjort og/eller rådyr i kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om forvaltning av hjortevilt §11/ledd-1",
+     "sitat": "Kommunen skal behandle søknad om godkjenning av nye vald eller endringer i eksisterende vald for jakt på elg, hjort og rådyr innen 15. juni."
+    }
+   ],
+   "begrunnelse": "Bindende avgjørelse, og jeg er enig: valdgodkjenning finnes bare der jakt er åpnet ved kommunal forskrift (§ 5), og tellende areal må ses mot minstearealet kommunen skal fastsette i forskrift (§ 6 første ledd). Selve godkjenningen er rettsanvendelse, men den sterkeste hjemmelen avgjør. Biblioteket har ingen poster koblet til vilt-vald; de samme forskriftene som under fellingstillatelse gjelder.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Biblioteket kobler forskriftene om åpning av jakt/minsteareal bare til vilt-fellingstillatelse; de gjelder også vilt-vald."
+  },
+  {
+   "id": "vilt-skadefelling",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan» etter søknad gi tillatelse til uttak av bestemte individ (viltforskriften § 3-5); et begunstigende «kan»-vedtak uten rettskrav",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Viltforskriften §3-5/ledd-1",
+     "sitat": "kan kommunen etter søknad gi tillatelse til uttak av bestemte individ av følgende arter:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Viltressursloven §46/ledd-2",
+     "sitat": "Kongen kan gi forskrift om gjennomføring av skadefelling"
+    }
+   ],
+   "begrunnelse": "Tillatelse til skadefelling er et begunstigende kan-vedtak; vilkårene i § 3-3 er minstevilkår, ikke rettskrav. Forskriftshjemmelen i viltressursloven § 46 andre ledd er Kongens. lokalt_skjonn er riktig (begge måleagentene var enige).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "motorferdsel",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tillatelse etter forskrift for bruk av motorkjøretøyer i utmark § 5 er et «kan»-vedtak, og § 6 gir tillatelse «I unntakstilfelle» der søkeren påviser «et særlig behov» som vurderes mot «et mål om å redusere motorferdselen til et minimum»; motorferdselloven § 6 krever «særlige grunner».",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Motorferdselloven (lov-1977-06-10-82) §6/ledd-1",
+     "sitat": "Når særlige grunner foreligger, kan kommunen gi tillatelse til bruk av motorfartøy eller luftfartøy"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift for bruk av motorkjøretøyer i utmark etc. §6/ledd-1",
+     "sitat": "I unntakstilfelle kan kommunen etter skriftlig søknad gi tillatelse til kjøring utover § 2–§ 5, dersom søkeren påviser et særlig behov"
+    },
+    {
+     "type": "korpus",
+     "ref": "Motorferdselloven (lov-1977-06-10-82) §4a/ledd-2",
+     "sitat": "Departementet kan gi kommunen myndighet til å gi forskrift om fastsetting av løyper for kjøring med snøscooter på vinterføre."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "10 retningslinjer i 8 kommuner (kommunale retningslinjer for dispensasjon), ingen forskrifter."
+    }
+   ],
+   "begrunnelse": "Dispensasjonene etter § 5 og § 6 er begunstigende kan-vedtak etter en avveining, og kommunene praktiserer egne retningslinjer. Kommunens forskriftshjemler (snøscooterløyper etter § 4a, landingsplasser etter lovens § 5) gjelder lovlig ferdsel i løyper og på steder, ikke vilkår for dispensasjon, og løfter derfor ikke nivået for denne tjenesten. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Ny motorferdsellov (lov 19. juni 2026 nr. 53) ligger i korpuset uten ikrafttredelse. Når den trer i kraft, må hjemlene byttes (tillatelser etter §§ 29–40, kommunale forskrifter etter § 17, § 19 og § 26), og det bør vurderes på nytt om kommunale forskrifter etter § 26/§ 27 om motorferdselsarealer gjelder brukerne av denne tjenesten."
+  },
+  {
+   "id": "va-privat-anlegg",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen kan stille særlige vilkår (§ 3 tredje ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Vass- og avløpsanleggslova §3/ledd-1",
+     "sitat": "Kommunen kan etter søknad gi løyve til samanslåing eller vesentleg utviding av eit eksisterande privat vass- og avløpsanlegg"
+    },
+    {
+     "type": "korpus",
+     "ref": "Vass- og avløpsanleggslova §3/ledd-3",
+     "sitat": "Kommunen avgjer om det elles skal stillast særlege vilkår for eit løyve etter første ledd."
+    }
+   ],
+   "begrunnelse": "Løyvet er et begunstigende kan-vedtak, og § 3 første ledd bokstav c («andre særlege omsyn») og tredje ledd (særlige vilkår) gir kommunen reelt skjønn. Loven har ingen forskriftshjemmel for dette. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "lokalt_skjonn-feltet bør også nevne kan-vedtaket og «andre særlege omsyn» i § 3 første ledd bokstav c, ikke bare vilkårsadgangen i tredje ledd."
+  },
+  {
+   "id": "vilt-ettersok",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen avgjør hvor langt ettersøksordningen strekker seg («i rimelig utstrekning», viltressursloven § 55 første ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Viltressursloven §55/ledd-1",
+     "sitat": "Kommunen skal i rimelig utstrekning sørge for ettersøk og om nødvendig avliving av sykt vilt og vilt som er skadd utenom jaktutøvelse"
+    },
+    {
+     "type": "korpus",
+     "ref": "Viltressursloven §55/ledd-5",
+     "sitat": "Kongen kan gi forskrift om varsling, viltmyndighetenes oppgaver ved ettersøk og avliving"
+    }
+   ],
+   "begrunnelse": "Plikten er nasjonal, men omfanget («i rimelig utstrekning») overlates til kommunens prioritering, så tilbudet kan lovlig variere. Forskriftshjemmelen er Kongens. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "vilt-fond",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen fordeler tilskudd fra viltfondet etter egne prioriteringer innenfor formålene i forskrift om kommunale og fylkeskommunale viltfond § 5.",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Viltressursloven §9/ledd-4",
+     "sitat": "Kommunen kan gi forskrift om fastsetting og innkreving av fellingsavgift for hvert dyr som felles av elg og hjort"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunale viltfond m.m. §5/punkt-1",
+     "sitat": "Fondet kan brukes til:"
+    }
+   ],
+   "begrunnelse": "Den kommunale forskriftshjemmelen i § 9 fjerde ledd gjelder bare fellingsavgiften, som er pris og står i lokal_pris. Tilskudd fra fondet er begunstigende kan-tildelinger etter kommunens prioriteringer. lokalt_skjonn uten hjemmel er riktig (begge måleagentene var enige).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "lb-rmp",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/siteassets/innlandet/landbruk-og-mat/miljotiltak/veileder-for-regionale-miljotilskudd-i-innlandet-20262.pdf",
+     "hva": "Statsforvalteren i Innlandet: veileder for regionale miljøtilskudd etter statsforvalterens regionale forskrift for Innlandet."
+    },
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/siteassets/agder/landbruk/jordbruk/rmp/veileder-agder-rmp.pdf",
+     "hva": "Statsforvalteren i Agder, veileder RMP: kommunen er vedtaksmyndighet etter den regionale forskriften."
+    },
+    {
+     "type": "korpus",
+     "ref": "Jordlova – jl §3/ledd-1",
+     "sitat": "Gjeld avgjerda tildeling av tilskot, kan departementet delegere myndigheit til kommunen og fylkeskommunen til å gi fråsegner og ta avgjerd."
+    }
+   ],
+   "begrunnelse": "RMP utmåles per areal eller dyr etter vilkår og satser i statsforvalterens regionale forskrift. Kommunen fatter vedtak etter disse vilkårene, uten egen ramme eller prioritering. Variasjonen mellom fylkene er statlig og står i betinget. nasjonalt_lik står, men de regionale forskriftene er ikke kontrollert ordrett.",
+   "sikkerhet": "usikker",
+   "uklarhet": "De regionale RMP-forskriftene er ikke i korpuset. Hvis noen av dem lar kommunen prioritere søknader eller fastsette lokale satser eller tiltak, bør nivået være lokalt_skjonn for de fylkene."
+  }
+ ]
+}
