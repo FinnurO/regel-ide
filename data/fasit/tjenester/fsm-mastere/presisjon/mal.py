@@ -12,7 +12,8 @@ from pathlib import Path
 MAPPE = Path(__file__).resolve().parent
 TERSKEL, NEDRE = 0.9, 0.8
 RUNDER = {'1': dict(m=('a1', 'a2'), s=('b1', 'b2'), um='utvalg-mastere.json', us='utvalg-skjema.json'),
-          '2': dict(m=('c1', 'c2'), s=('d1', 'd2'), um='utvalg-mastere-2.json', us='utvalg-skjema-2.json')}
+          '2': dict(m=('c1', 'c2'), s=('d1', 'd2'), um='utvalg-mastere-2.json', us='utvalg-skjema-2.json'),
+          '3': dict(m=('e1', 'e2'), s=('f1', 'f2'), um='utvalg-mastere-3.json', us='utvalg-skjema-3.json')}
 
 
 def wilson(k, n, z=1.96):
@@ -40,7 +41,8 @@ def main():
     ider = [m['id'] for m in um['utvalg']]
     assert set(ider) == set(x) == set(y), 'svarene dekker ikke utvalget'
     ut['mastere'] = {'fro': um['fro'], 'populasjon': um['populasjon'], 'n': len(ider)}
-    for dim in ('hjemmel', 'niva', 'formal_resultat'):
+    dimensjoner = [d for d in ('hjemmel', 'niva', 'formal_resultat') if d in next(iter(x.values()))]  # runde 3 måler bare nivå
+    for dim in dimensjoner:
         begge = [i for i in ider if x[i][dim]['svar'] == 'riktig' and y[i][dim]['svar'] == 'riktig']
         ut['mastere'][dim] = {'begge': maal(len(begge), len(ider)),
                               c['m'][0]: maal(sum(x[i][dim]['svar'] == 'riktig' for i in ider), len(ider)),
@@ -58,7 +60,7 @@ def main():
                     'enige_feil': sorted(i for i in sider if x[i]['svar'] != 'riktig' and y[i]['svar'] != 'riktig'),
                     'uenige': sorted(i for i in sider if (x[i]['svar'] == 'riktig') != (y[i]['svar'] == 'riktig'))}
     (MAPPE / f'maling-{r}.json').write_text(json.dumps(ut, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-    for dim in ('hjemmel', 'niva', 'formal_resultat'):
+    for dim in dimensjoner:
         d = ut['mastere'][dim]; print(dim, d['begge'], 'enige feil', len(d['enige_feil']), 'uenige', len(d['uenige']))
     print('skjema', ut['skjema']['begge'], 'enige feil', len(ut['skjema']['enige_feil']), 'uenige', len(ut['skjema']['uenige']))
 

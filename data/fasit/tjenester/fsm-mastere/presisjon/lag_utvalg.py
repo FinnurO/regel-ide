@@ -5,7 +5,8 @@
 A. 60 av alle masterne (lovpålagte og kompetanser) i fylkeskommune-mastere.json og statsforvalter-mastere.json (frø 734211): hjemmel,
    variasjonsnivå og formål/resultat.
 B. 60 av skjemaene som tildelingen gir en master eller en tilleggstype (frø 518377): er tildelingen riktig?
-Runde 2 (ny, uavhengig måling etter rettingsrunden) bruker frøene 902157 og 376640 og skriver utvalg-*-2.json. Frøene er faste tall, ikke datoer. Agentene får bare utvalget og korpuset (les.py), ikke forarbeidet, juristrunden eller rettelser.json.
+Runde 2 (ny, uavhengig måling etter rettingsrunden) bruker frøene 902157 og 376640 og skriver utvalg-*-2.json. Runde 3 (etter
+rettingsrunde 2, bare nivå og skjemakobling) bruker 418093 og 660251 og skriver utvalg-*-3.json. Frøene er faste tall, ikke datoer. Agentene får bare utvalget og korpuset (les.py), ikke forarbeidet, juristrunden eller rettelser.json.
 Tildelingen er den samme som i C# (kommune-mastere/tildeling.py, speilet i KommunemasterTjeneste.Tildel).
 """
 import json, random, sys
@@ -16,7 +17,7 @@ TJ = MAPPE.parents[1]
 sys.path.insert(0, str(TJ / 'kommune-mastere'))
 from tildeling import bygg_indeks, tildel  # noqa: E402
 
-FRO = {'1': (734211, 518377, ''), '2': (902157, 376640, '-2')}
+FRO = {'1': (734211, 518377, ''), '2': (902157, 376640, '-2'), '3': (418093, 660251, '-3')}
 N = 60
 GRUPPER = [('fylkeskommune', 'fylkeskommune-mastere.json'), ('statsforvalter', 'statsforvalter-mastere.json')]
 
