@@ -1,0 +1,966 @@
+{
+ "kriterium": "hjemmel_lest",
+ "jurist": "j1",
+ "vurderinger": [
+  {
+   "id": "50e8ccaeb19b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtatt forskrift (kommunestyret 25.09.2024) for Ås kommunes SFO."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer SFO og har eget kapittel 6 om foreldrebetaling, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova 2023 § 4-5, som i biblioteket."
+   },
+   "kilde_lest": "lfx-3218-f983e55f09.txt"
+  },
+  {
+   "id": "517350fbba19",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Ordensreglement vedtatt av Hovedutvalg for oppvekst 04.06.2020 for skolene i Kragerø, listet under gjeldende reglementer."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Reglementet har egne bestemmelser om bortvisning (§ 4-3 særlige sanksjoner), så egne_vilkar for bortvising passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir «Fastsatt med hjemmel i Opplæringsloven § 9A-10» (gammel lov), som i biblioteket."
+   },
+   "kilde_lest": "https://www.kragero.kommune.no/_f/p1/i77d33423-c7b3-445a-8851-fc562e6c1d85/forskrift-om-ordensreglement-for-skolene-i-kragero-kommune.pdf"
+  },
+  {
+   "id": "e1c7ac69ff36",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet er et utkast: «Forskrift [d. mmmm 202X nr. XXX]» og «Fastsatt av Båtsfjord kommunestyre d. mmmm 202X», funnet på en høringsnyhet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrforskriften dekker bygge-, dele- og dispensasjonssaker (kap. 3), så egenbetaling for byggesøknad passer innholdsmessig."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Utkastet oppgir pbl § 33-1, eierseksjonsloven § 15 og matrikkellova § 32 første ledd, som i biblioteket."
+   },
+   "kilde_lest": "lfx-5632-891ac69a5a.txt"
+  },
+  {
+   "id": "cb4ae929bcda",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtatt forskrift om skolerute 2025-2026, fastsatt av kommunestyret i Dønna 25.06.2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skoleruta fastsetter dagene elevene har rett og plikt til å møte, og masteren lister selv § 14-1 andre ledd som hjemmel for lokal forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova § 14-1 andre ledd, som i biblioteket."
+   },
+   "kilde_lest": "lfx-1827-016ec2f151.txt"
+  },
+  {
+   "id": "01b30eb2d558",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift fastsatt av kommunestyret i Hjartdal 12.06.2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulerer SFO; § 8 om foreldrebetaling og kostpengar (gratis SFO, men kostpengar etter gebyrregulativ), så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova § 4-5 (5); biblioteket har § 4-5 (med en uklar hale), riktig lov og paragraf."
+   },
+   "kilde_lest": "lfx-4024-e13fd64c96.txt"
+  },
+  {
+   "id": "8cf443ce1365",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om skole- og feriedager 2027-2029 fastsatt av kommunestyret i Kongsberg 16.12.2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skoleruta fastsetter dagene elevene har rett og plikt til å møte, og masteren lister selv § 14-1 andre ledd."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova § 14-1 andre ledd, som i biblioteket."
+   },
+   "kilde_lest": "https://aimblob.blob.core.windows.net/aimfiles/30674076-5660-4ce1-85a4-211fb313c277.pdf"
+  },
+  {
+   "id": "4ea6dd45cc02",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift fastsatt av kommunestyret i Kongsberg 11.02.2026, i kraft 12.02.2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om permisjon fra grunnskoleopplæringen er nettopp lokal forskrift for permisjonsmasteren."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova § 2-2 fjerde ledd, som i biblioteket."
+   },
+   "kilde_lest": "https://aimblob.blob.core.windows.net/aimfiles/93babbc9-47e9-4caa-943b-df5c058468dc.pdf"
+  },
+  {
+   "id": "2913150e7ae1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift fastsatt av kommunestyret i Nord-Fron 13.06.2023, sak 56/23."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskriften har engangsgebyr for tilknytning og årsgebyr, så egenbetaling for tilknytningsmasteren passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir lov om kommunale vass- og avløpsanlegg 16.03.2012 nr. 12 og forurensningsforskriften, som i biblioteket."
+   },
+   "kilde_lest": "lfx-3436-8d4ace6535.txt"
+  },
+  {
+   "id": "02c24f27735e",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Utkast lagt ut til offentlig ettersyn: «Fastsatt av Kommunestyret i Hol kommune, xx.xx.2026»."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften fastsetter satser for grunntilskudd til private barnehager (finansiering), ikke vilkår for barnehageplass for barn og foreldre."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir barnehageloven §§ 19 og 19a og finansieringsforskriften § 1, jf. § 6, som i biblioteket."
+   },
+   "kilde_lest": "lfx-3330-bac4d08ea4.txt"
+  },
+  {
+   "id": "6f9d7ac24b37",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om hovedmål for grunnskolen i Hattfjelldal (Aarborte er det samiske navnet på samme kommune 1826), vedtatt i kommunestyret 2024 og gjeldende fra 01.08.24, listet på kommunens forskriftsside."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Masteren lister selv opplæringslova § 15-2 første ledd som hjemmel for lokal forskrift; hovedmålet gjelder opplæringen på nærskolen. Koblingen er vid, men i tråd med masterens egen hjemmelsliste."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet sier «Forskrifta er hjemlet i opplæringsloven § 15-2», som i biblioteket."
+   },
+   "kilde_lest": "lfx-1826-5c5f604d2e.txt"
+  },
+  {
+   "id": "9f06234fe4cf",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift fastsatt av Trondheim bystyre 25.05.2023, publisert som gjeldende."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolekretsgrenser bestemmer hvilken skole eleven får plass ved (nærskoleretten), kjernen i skoleplassmasteren."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir lov 17. juli 1998 nr. 61 (opplæringslova) § 8-1, som i biblioteket (gammel lov, men det er det dokumentet oppgir)."
+   },
+   "kilde_lest": "lfx-5001-ad5371e98f.txt"
+  },
+  {
+   "id": "9b00660ff72e",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift fastsatt av kommunestyret i Marker 22.10.2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulerer SFO og har § 8 Betaling, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova § 4-5, som i biblioteket."
+   },
+   "kilde_lest": "lfx-3122-30117fb119.txt"
+  },
+  {
+   "id": "9ff0b3754fba",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lokal forskrift om feiing og tilsyn og feiegebyr, vedteke i Øygarden kommunestyre 22.06.23."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrifta er gebyrregulativ for feiing og tilsyn med fyringsanlegg, så egenbetaling for feiemasteren passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir brann- og eksplosjonsvernloven § 28; biblioteket har riktig lov og paragraf, men med en hale («5 § 12») fra sidetall og neste overskrift."
+   },
+   "kilde_lest": "lfx-4626-de8553ef15.txt"
+  },
+  {
+   "id": "a15d2129613c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om vass- og avløpsgebyr vedteke av kommunestyret i Fitjar 14.12.2005, oppdatert pr. 23.11.22 og publisert som gjeldende."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrifta fastset gebyr for vass- og avløpstenester, også for tilkoplingar, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir lov om kommunale vass- og kloakkavgifter § 3 og forurensningsforskriften, som i biblioteket."
+   },
+   "kilde_lest": "lfx-4615-f3c470c470.txt"
+  },
+  {
+   "id": "fcf7a41d69b3",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift fastsatt av kommunestyret i Nord-Aurdal 21.06.2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om permisjon fra grunnskoleopplæringa passer permisjonsmasteren."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova § 2-2 fjerde ledd, som i biblioteket."
+   },
+   "kilde_lest": "lfx-3451-8691e7bc11.txt"
+  },
+  {
+   "id": "15dfaf64609a",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift fastsatt av kommunestyret i Froland 10.10.24."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om elevpermisjoner passer permisjonsmasteren."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova § 2-2, som i biblioteket."
+   },
+   "kilde_lest": "lfx-4214-6dd6ad4f64.txt"
+  },
+  {
+   "id": "fb6d00462f21",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Eiendomsskattevedtekter for Hol kommune, gjeldende fra 2019, rev. 30.10.2019."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene regulerer sakkyndig nemnd, klagenemnd og klagebehandling over takst og utskriving, så egne_vilkar for klage/omtaksering passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "«§ 20 enten» er hentet fra § 1-1 om valg av klagenemnd, ikke hjemmel for vedtektene som helhet; dokumentet viser også til § 8 A-3 (4), og eiendomsskattevedtekter har hjemmel i eigedomsskattelova § 10."
+   },
+   "kilde_lest": "lfx-3330-32ebb40f39.txt"
+  },
+  {
+   "id": "5d6af218cf55",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtekter for de kommunale SFO-ene i Volda, vedteke i kommunestyret 27.11.2025 (lagret tekst; kilde_url-stien nevner kulturskule, men teksten er SFO-vedtektene)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulerer SFO med § 8 Foreldrebetaling, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir opplæringslova § 4-5, som i biblioteket."
+   },
+   "kilde_lest": "lfx-1577-eed2aa939f.txt"
+  },
+  {
+   "id": "1612322ecc14",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens side om eigedomsskatt viser vedtatt utskriving med hjemmel (sida heiter 2026, men teksten gjeld skatteåret 2025)."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Sida handlar om utskriving, satsar og terminar; ho seier ingenting om klage eller omtaksering."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Sida oppgir eigedomsskattelova av 6. juni 1975 nr. 29 § 3 fyrste ledd bokstav d, som i biblioteket."
+   },
+   "kilde_lest": "https://www.fyresdal.kommune.no/tenester/avgifter-og-gebyr/eigedomsskatt-2026"
+  },
+  {
+   "id": "e1669838d113",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtekter for barnehage vedtatt av kommunestyret i Høylandet 12.06.2025 (sak 36/2025), gjeldende fra 01.08.2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene regulerer opptak, åpningstid, oppholdstid og oppsigelse, så egne_vilkar for barnehageplass passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Vedtektene på sida oppgir ingen hjemmel (bare formålsparagrafen § 1). «§12» kommer fra den eldre 2021-PDF-en og er hjemmelen for den statlige forskriften om saksbehandling ved opptak, ikke for vedtektene."
+   },
+   "kilde_lest": "https://www.hoylandet.kommune.no/tjenester/barnehage-og-skole/hoylandet-barnehage/vedtekter-barnehage/"
+  },
+  {
+   "id": "b489fe6a4e03",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens tjenesteside om eiendomsskatt med hjemmel, klagefrist og omtaksering for Midtre Gauldal."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Sida beskriver klage over skattetaksten (seks ukers frist) og krav om omtaksering, så klagemasteren passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Sida oppgir eiendomsskatteloven §§ 3 og 4 for innføringen og § 19 for klageretten; biblioteket har bare «lov om eiendomsskatt» uten paragraf."
+   },
+   "kilde_lest": "https://www.mgk.no/tjenester/bygge-og-bo/eiendomsskatt"
+  },
+  {
+   "id": "3a213d443987",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Del av Ringsaker kommunes prisregulativ for 2026, med satser for feiing og tilsyn."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Satsene for feiing og tilsyn med fyringsanlegg passer egenbetaling for feiemasteren."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Sida oppgir «Lovhjemmel: ... brann- og eksplosjonsvernloven av 14. juni 2002, § 28», som i biblioteket."
+   },
+   "kilde_lest": "https://www.ringsaker.kommune.no/prisregulativ-2026/brannvern"
+  },
+  {
+   "id": "f6906276507b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtekter for Leka barnehage, vedtatt i kommunestyret (K.sak 23/2023) 23.03.2023 og lenket som gjeldende fra kommunens side."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene regulerer rett til plass, opptak, oppsigelse og åpningstid, så egne_vilkar for barnehageplass passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Vedtektene sier at de fastsettes etter barnehageloven § 8. § 16 er bare nevnt som hjemmel for retten til barnehageplass i punkt 7, ikke for vedtektene som helhet."
+   },
+   "kilde_lest": "https://www.leka.kommune.no/_f/p7/i98815420-8c14-41d8-863e-7a1d930bf8be/vedtatte-vedtekter-for-leka-barnehage-2023.pdf"
+  },
+  {
+   "id": "2a5f8306e8a2",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Rammer og retningslinjer for taksering, vedteke av sakkyndig nemnd i Vestre Slidre 19.02.2025 og korrigert 20.11.2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Takseringsretningslinjene er grunnlaget for taksten som klage og omtaksering gjelder, så masteren («sikre riktig takst») passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir bare «i medhald av Lov om eigedomsskatt» for helheten, uten paragraf, og det samsvarer med biblioteket (med en tekstrest bak)."
+   },
+   "kilde_lest": "https://www.vestre-slidre.kommune.no/tenester/plan-bygg-og-eigedom/eigedomsskatt-i-vestre-slidre/retningslinjer-for-taksering/"
+  },
+  {
+   "id": "b84beb068965",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Føresegn om vass- og avløpsgebyr for Seljord, vedtatt i kommunestyret 23.10.2014 (sak 60/14)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Føresegna gjeld mellom anna eingongsgebyr for tilknyting og årsgebyr, så egenbetaling for tilknytingsmasteren passar."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir lov 2012-03-16 nr 12 om kommunale vass- og avløpsanlegg § 5 og forurensningsforskriften, som i biblioteket (avkortet)."
+   },
+   "kilde_lest": "https://www.seljord.kommune.no/download/18.34951818193deb62ce12dda8/1737476148413/F%C3%B8resegn%20om%20vass%20og%20avl%C3%B8psgebyrer.pdf"
+  },
+  {
+   "id": "49eeee4891d7",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet er et saksframlegg/særutskrift (hovedutvalgssak 58/19) med innstilling om vannavgift for 2020, ikke et gjeldende gebyrregulativ."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Innholdet gjelder årsavgift og tilknytningsavgift for kommunalt vann, så egenbetaling for tilknytningsmasteren passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet sier «i medhold av Lov om kommunale vass- og kloakkavgifter § 3», som i biblioteket."
+   },
+   "kilde_lest": "https://www.flatanger.kommune.no/download/18.33a2660519545e0ea9138fee/1741780876518/S%C3%A6rutskrift%20Kommunal%20vannavgift%20Flatanger%20kommune%202020.PDF"
+  },
+  {
+   "id": "60dce60b794d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjer for eiendomsskattetaksering 2022-2031, godkjent av sakkyndig nemnd i Lillestrøm 21.02.2022."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjene styrer taksering og har eget punkt om grunnlaget for omtaksering, så masteren passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "«§ 2» er hjemmelen dokumentet viser til for kommunestyrets vedtekter fra 2019, ikke for retningslinjene som helhet. Retningslinjene bygger på sakkyndig nemnds myndighet etter vedtektene § 1-1, jf. § 8 A-3 (4)."
+   },
+   "kilde_lest": "https://www.lillestrom.kommune.no/globalassets/pdf/eiendomsskatt/vedtatte-retningslinjer.pdf"
+  },
+  {
+   "id": "28acfd1b91b5",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrregulativ for saker etter eierseksjonsloven i Etnedal, i kraft fra 1. januar 2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet har gebyr for seksjonering og reseksjonering, så egenbetaling for seksjoneringsmasteren passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet sier «Gebyrene er hjemlet i lov om eierseksjoner § 15», som i biblioteket (med en tekstrest bak)."
+   },
+   "kilde_lest": "https://www.etnedal.kommune.no/_f/p1/ia803bfef-5148-4c43-a78d-eb04ac04fc6f/betalingssatser-seksjonering.pdf"
+  },
+  {
+   "id": "2bf15381badc",
+   "a_reell": {
+    "dom": "usikker",
+    "begrunnelse": "Vedtektene ble vedtatt i 2004 og endret senest i 2016, men de er funnet via en høringsside fra 2023 om ny SFO-forskrift som skulle erstatte dem. Kilden viser ikke om de fortsatt gjelder eller er avløst."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene regulerer opptak, eierforhold og drift av SFO, så egne_vilkar for SFO-masteren passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir § 13-7 i opplæringsloven 17. juli 1998 nr. 61, som i biblioteket."
+   },
+   "kilde_lest": "https://aimblob.blob.core.windows.net/aimfiles/6be5fdeb-6917-422f-a662-1c6ccb0a2e11.pdf"
+  },
+  {
+   "id": "99f372100051",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lokal gebyrforskrift for Fjord, i kraft 1. januar 2020 og listet på kommunens side for gjeldende reglement og vedtekter. Vedtaksdatoen i dokumentet står som plassholder («dd. mmmm 2019»)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrifta dekker gebyr for byggje- og delesakshandsaming, så egenbetaling for byggesøknad passar."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir pbl § 33-1, byggesaksforskrifta, matrikkellova § 32, matrikkelforskrifta og eigarseksjoneringslova § 15; biblioteket har dette (avkortet før eierseksjonsloven)."
+   },
+   "kilde_lest": "lfx-1578-6a5f5354e0.txt"
+  },
+  {
+   "id": "2fec71b82f4c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Ringsakers prisregulativ 2026 for oppmålings- og matrikkelarbeid på kommunens nettside, med satser."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Dekker oppretting av grunneiendom og festegrunn, fradeling og arealoverføring; egenbetaling passer for matr-deling."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Siden oppgir «Lovhjemmel: Matrikkelloven § 32»."
+   },
+   "kilde_lest": "https://www.ringsaker.kommune.no/prisregulativ-2026/oppmalings--og-matrikkelarbeid"
+  },
+  {
+   "id": "a44b83d4b33e",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet er et veiledningsbrev fra DSB (11.10.2023) om kommunale feiegebyrforskrifter, ikke Valles egen forskrift eller gebyrregulativ."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Innholdet gjelder gebyr for feiing og tilsyn, altså samme tjeneste og avvikstype; at det ikke er en lokal regel er fanget under a."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Brevet sier at fastsetting av feiegebyr har hjemmel i brann- og eksplosjonsvernloven § 28 annet ledd. Strengen har påhengt støytekst, men lov og paragraf er riktige."
+   },
+   "kilde_lest": "lfx-tekster/lfx-4221-68066925b4.txt"
+  },
+  {
+   "id": "011718b29734",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Dette er den nasjonale rammeplanen for SFO (forskrift fastsatt av Kunnskapsdepartementet 31.05.2021), ikke en lokal forskrift fra Tysvær."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Innholdet gjelder SFO; at det ikke er et lokalt avvik er fanget under a."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Rammeplanen oppgir hjemmel i opplæringsloven (1998) § 13-7."
+   },
+   "kilde_lest": "lfx-tekster/lfx-1146-ef407b5cdd.txt"
+  },
+  {
+   "id": "82a9e61df382",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lokal forskrift om hovedmål i skolene i Melhus, vedtatt av kommunestyret 21.05.2024 og i kraft 01.08.2024."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften fastsetter hovedmål (bokmål) for skolene. Den regulerer ikke skoleplass, innskriving eller skolebytte."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir opplæringsloven (lov 9. juni 2023 nr. 30) § 15-2, slik biblioteket har."
+   },
+   "kilde_lest": "https://www.melhus.kommune.no/tjenester/barn-og-opplaering/skole/alle-vare-skoler/lokal-forskrift-om-hovedmal-i-skolene-i-melhus-kommune"
+  },
+  {
+   "id": "39a456546be3",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet er et forslag («gebyrforslag ... forslag», «Vedtatt av kommunestyret XX.12.2019 – sak XX/19») til gebyrregulativet for 2020. Det er altså et utkast og dessuten utdatert."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet dekker gebyr for byggesaksbehandling etter pbl, så egenbetaling og pbl-tillatelse passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir pbl § 33-1 jf. byggesaksforskriften og matrikkelloven § 32 jf. matrikkelforskriften, i tillegg til eierseksjonsloven § 15 og forskrift om utslipp § 6. Biblioteket har tatt med de to hovedhjemlene riktig, men er avkortet."
+   },
+   "kilde_lest": "https://www.aurskog-holand.kommune.no/globalassets/bilder-og-dokumenter/politikk-og-planer/okonomiplaner/okonomiplan-2020-2023/aurskog-holand---gebyrforslag-boser-2020---forslag-.pdf"
+  },
+  {
+   "id": "424ff121ca6f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Reviderte retningslinjer for salg og skjenking av alkohol i Måsøy, vedtatt av kommunestyret 20.06.24 for perioden 2024–2028."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjene har regler om skjenkebevilling, skjenketider (§ 4-4), ambulerende bevilling og kontroll, så egne_vilkar for alk-skjenk passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet sier: «Retningslinjene er utarbeidet med hjemmel i alkoholloven av 01.06.2021 samt veileder til skjenkebevilling utarbeidet av Helsedirektoratet». Biblioteket gjengir dette. Paragraf er ikke oppgitt."
+   },
+   "kilde_lest": "https://img2.custompublish.com/getfile.php/5327386.622.mppttqmqqwwttu/Reviderte%2Bretningslinjer%2Bfor%2Bsalg%2Bog%2Bskjenking%2Bav%2Balkohol%2Bi%2BM%C3%A5s%C3%B8y%2Bkommune.pdf (omdirigert fra kilde_url)"
+  },
+  {
+   "id": "7683eab41611",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om SFO i Løten, fastsatt av kommunestyret 12.02.2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder SFO og har § 6 om foreldrebetaling og § 7 om redusert betaling, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir opplæringslova (lov 9. juni 2023 nr. 30) § 4-5 femte ledd, slik biblioteket har."
+   },
+   "kilde_lest": "lfx-tekster/lfx-3412-e1e604ac1e.txt"
+  },
+  {
+   "id": "60b9ca3f52fc",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "§ 2 i de generelle bestemmelsene til kommuneplanens arealdel 2025–2037 for Drammen. Siden viser dette som gjeldende planbestemmelse, men oppgir ikke vedtaksdato."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Bestemmelsen gjelder forholdet mellom kommuneplanen og andre vedtatte planer (planhierarki), ikke oppfølging av ulovlige byggetiltak."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Strengen kommer fra setningen «Reguleringsplaner vedtatt med hjemmel i plan- og bygningsloven av 27.06.2008 gjelder i sin helhet». Det er innhold i regelen, ikke hjemmelen for den, og ingen paragraf er oppgitt."
+   },
+   "kilde_lest": "https://www.drammen.kommune.no/politikk-samfunn/planer/kommuneplanens-arealdel-2025-2037/bestemmelser-og-retningslinjer/del-1-generelle-bestemmelser/2-forholdet-til-vedtatte-arealplaner/"
+  },
+  {
+   "id": "03598b21475a",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om vedtekter for SFO i Lunner, vedtatt av kommunestyret 13.02.2025, endret 16.10.2025 og gjeldende fra 01.01.2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer SFO, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet oppgir bare «med hjemmel i opplæringsloven», uten paragraf. Bibliotekstrengen har fått med «Endret iht §13 ...» (vedtektenes egen § 13) og formålstekst fra § 1. Det kan leses som en falsk paragrafhenvisning."
+   },
+   "kilde_lest": "lfx-tekster/lfx-3234-e513fc5de7.txt"
+  },
+  {
+   "id": "affc0ebac180",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om feie- og tilsynsgebyr for Orkland, fastsatt av kommunestyret 18.12.2019."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder gebyr for feiing og tilsyn, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir brann- og eksplosjonsvernloven § 28 og forskrift om brannforebygging § 17, slik biblioteket har."
+   },
+   "kilde_lest": "lfx-tekster/lfx-5059-2455bacfb8.txt"
+  },
+  {
+   "id": "58ed21c817f9",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om skoletilhørighet i Ås, fastsatt av kommunestyret 21.10.2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer tildeling av skoleplass etter skolekretser og skolebytte, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir opplæringsloven (lov 9. juni 2023 nr. 30) § 2-6."
+   },
+   "kilde_lest": "lfx-tekster/lfx-3218-3757a6bfbf.txt"
+  },
+  {
+   "id": "3c625612b41f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om åpningstider for serveringssteder i Stjørdal (FOR-2008-12-18-1559), fastsatt av kommunestyret 18.12.2008. PDF-en ligger på kommunens side. At siden også lister høringer, endrer ikke dette."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder serverings- og åpningstider etter serveringsloven § 15, som er masterens lokale forskriftshjemmel."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir serveringsloven (lov 13. juni 1997 nr. 55) § 15."
+   },
+   "kilde_lest": "https://www.stjordal.kommune.no/_f/p3/i26d969c4-52f2-4667-bd23-05fc586742fe/forskrift-om-apningstider-for-serveringssteder-stjordal-kommune-nord-trondelag-lovdata.pdf"
+  },
+  {
+   "id": "13c6bf52fee2",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om vann- og avløpsgebyrer for Gausdal (FOR-2016-01-28-79), gjeldende. Kopien er utskrevet 13.02.2026 og har tilføyd hjemmel."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer vann- og avløpsgebyrer, også tilknytningsgebyr, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Hjemmelssetningen oppgir vass- og avløpsanleggslova 2012 § 3 og forurensningsforskriften, slik biblioteket har. Merk at kilden også har «Tilføyd hjemmel» i vass- og avløpsanleggslova 2025 § 19, som biblioteket mangler."
+   },
+   "kilde_lest": "https://gausdal.kommune.no/_f/p2/i388fa987-2056-4708-b973-6c9100021740/forskrift-om-vann-og-avlopsgebyrer-gausdal-kommune.pdf"
+  },
+  {
+   "id": "c066addad436",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Felles renovasjonsforskrift for kommunene i Hålogaland Ressursselskap IKS (FOR-2020-12-17-3198). Den gjelder blant annet Kvæfjord, der kommunestyret vedtok den 18.06.2020."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder innsamling av husholdningsavfall og har eget kapittel 3 om avfallsgebyr, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir forurensningsloven § 30, § 33, § 34, § 37, § 79, § 83 og § 85, nøyaktig som biblioteket."
+   },
+   "kilde_lest": "https://www.kvafjord.kommune.no/download/18.628541b919d9a49ccc2a643/1777278993232/Renovasjonsforskrift%20for%20kommunene%20til%20H%C3%A5logaland%20Ressursselskap%20IKS.pdf"
+  },
+  {
+   "id": "72a8ed2cc0e2",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift for husholdningsavfall i Stavanger, fastsatt av kommunestyret 14.12.2020."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer innsamling av husholdningsavfall, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir forurensningsloven (lov 13. mars 1981 nr. 6) uten paragraf, slik biblioteket har."
+   },
+   "kilde_lest": "lfx-tekster/lfx-1103-40100a52c8.txt"
+  },
+  {
+   "id": "5446b5a24dd6",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Alkoholpolitiske retningslinjer for Sveio for løyveperioden 2024–2028. Dette er del B av den alkoholpolitiske handlingsplanen etter alkoholloven § 1-7d."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjene har konkrete regler både for salsløyve og skjenkeløyve, så begge masterne og egne_vilkar passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Biblioteket har hentet setningen fra pkt. 2.4 om ambulerende skjenkeløyve («alkoholloven § 1-6, jf. § 4-5»). Det er hjemmel for én enkeltbestemmelse. For retningslinjene som helhet viser dokumentet til alkoholloven og alkoholforskrifta, og handlingsplanen til § 1-7d."
+   },
+   "kilde_lest": "https://aimblob.blob.core.windows.net/aimfiles/3bf7c2d2-2c04-48f4-a3fa-d2f583407f31.pdf"
+  },
+  {
+   "id": "56647b5d8fc1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om permisjon fra grunnskoleopplæringen i Flå, fastsatt av kommunestyret 19.06.2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften fastsetter vilkår for permisjon, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir opplæringslova (lov 9. juni 2023 nr. 30) § 2-2 fjerde ledd."
+   },
+   "kilde_lest": "lfx-tekster/lfx-3320-36e15700c4.txt"
+  },
+  {
+   "id": "f4aad2ccf415",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtekter for SFO i Ringebu, vedtatt av kommunestyret 25.10.2022 og revidert 09.06.2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene gjelder SFO og har pkt. 5 om foreldrebetaling og betalingssatser, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Pkt. 1 oppgir opplæringsloven §§ 4-5 og 12-1, forskrift til opplæringsloven § 2-2 til § 2-5 og rammeplanen, slik biblioteket har."
+   },
+   "kilde_lest": "lfx-tekster/lfx-3439-f0c80462bb.txt"
+  },
+  {
+   "id": "dcc6b56773a8",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lokal forskrift om slambehandling for Lyngdal, vedtatt av kommunestyret 12.05.2022."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer tvungen slamtømming og tømmefrekvens, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir forurensningsloven (lov 13. mars 1981 nr. 6) uten paragraf, slik biblioteket har."
+   },
+   "kilde_lest": "lfx-tekster/lfx-4225-5f3bfd8f29.txt"
+  },
+  {
+   "id": "b772db68446c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens egen side for gebyrregulativet for byggesaksbehandling i Stange. Den lenker til de gjeldende regulativene for 2026 (bygge- og delesaksbehandling) og 2025, ikke en bred samleside."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet gjelder gebyr for søknadspliktige tiltak etter pbl, så egenbetaling og pbl-tillatelse passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet for 2025 sier: «Bruk av gebyr er hjemlet i plan- og bygningsloven § 33-1». Strengen har påhengte kulepunkter, men lov og paragraf er riktige. Regulativet for 2026 viser bare generelt til plan- og bygningsloven."
+   },
+   "kilde_lest": "https://www.stange.kommune.no/plan-bygg-og-eiendom/oppmaling-og-seksjonering/arealoverforing/gebyrregulativ-byggesaksbehandling (+ PDF 2025 og 2026)"
+  },
+  {
+   "id": "b271a6a5d746",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Revidert forskrift om skoletilhørighet i Vestre Toten, fastsatt av kommunestyret 27.03.2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder opptaksområder og skoleplass, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir ny opplæringslov (lov 9. juni 2023 nr. 30) § 2-6. Tillegget om tilbakemelding fra Statsforvalteren står også i kilden."
+   },
+   "kilde_lest": "lfx-tekster/lfx-3443-7927f75dbf.txt"
+  },
+  {
+   "id": "13e194727a2d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om felles ordensreglement for Grimstadskolen, vedtatt av kommunestyret 26.02.2018. Den er eneste ordensreglement på kommunens side."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Reglementet regulerer reaksjoner ved regelbrudd, blant annet bortvisning, så lokal_forskrift passer for skole-bortvising."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir opplæringsloven 1998 § 9A-10, som var riktig hjemmel for ordensreglement etter gammel lov."
+   },
+   "kilde_lest": "lfx-tekster/lfx-4202-580eb6f237.txt"
+  },
+  {
+   "id": "930314fd8d5c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift for vann- og avløpsgebyr i Vevelstad, vedtatt av kommunestyret 03.02.2016 (PS 4/2016)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer vann- og avløpsgebyrer, også tilknytning, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir «Lov om kommunale vann- og kloakkavgifter § 3 og Forskrift om kommunale vann- og avløpsgebyrer, jf. kap. 16 i Forurensingsforskriften», slik biblioteket har. Loven var i realiteten avløst, men det er hjemmelen dokumentet oppgir."
+   },
+   "kilde_lest": "lfx-tekster/lfx-1816-b4c961ff49.txt"
+  },
+  {
+   "id": "02e34b6c7c54",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Felles forskrift om gebyr for tilsyn og feiing i Bardu, Salangen og Lavangen, fastsatt av de tre kommunestyrene. Den gjelder Salangen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder gebyr for feiing og tilsyn, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir brann- og eksplosjonsvernloven § 28 andre ledd."
+   },
+   "kilde_lest": "lfx-tekster/lfx-5522-1bef1e3162.txt"
+  },
+  {
+   "id": "1f56895dfa76",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om SFO i Nannestad, fastsatt av kommunestyret 18.06.2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder SFO og har § 5 om foreldrebetaling, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir opplæringslova (lov 9. juni 2023 nr. 30) § 4-5."
+   },
+   "kilde_lest": "lfx-tekster/lfx-3238-0a3bd5cd67.txt"
+  },
+  {
+   "id": "44f2cbf60b90",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lokal forskrift om permisjon fra skolen i Sømna, fastsatt av kommunestyret 20.06.24."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder permisjon fra grunnskoleopplæringen, så lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir «lov 9. juni 2023 nr. 30 om grunnskoleopplæringa» uten paragraf, slik biblioteket har."
+   },
+   "kilde_lest": "lfx-tekster/lfx-1812-724cb159ba.txt"
+  },
+  {
+   "id": "8f0b3ba4bbd9",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrregulativ for oppmåling, deling og seksjonering i Sarpsborg, vedtatt av bystyret og gjeldende fra 1. januar 2025."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Regulativet gjelder bare deling (fradeling), oppmåling og seksjonering, ikke byggesøknader. Det hører til matr-deling og ikke til pbl-tillatelse."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Regulativet oppgir tre hjemler: matrikkellova § 32, eierseksjonsloven § 15 og pbl § 33-1. Biblioteket har bare pbl § 33-1, som er hjemmelen for delingsgebyret (del B), ikke for regulativet som helhet."
+   },
+   "kilde_lest": "https://www.sarpsborg.com/globalassets/dokumenter/byggesak-og-teknisk/byggesak/gebyrregulativ-oppmaling-deling-og-seksjonering-2025.pdf"
+  },
+  {
+   "id": "478d79a7e9af",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens egen side for gebyrregulativet for byggesaksbehandling i Stange, med lenker til regulativene for 2026 og 2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet gjelder gebyr for søknadspliktige byggetiltak, så egenbetaling og pbl-tillatelse passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet for 2025 sier: «Bruk av gebyr er hjemlet i plan- og bygningsloven § 33-1». Strengen har påhengte kulepunkter, men lov og paragraf er riktige."
+   },
+   "kilde_lest": "https://www.stange.kommune.no/plan-bygg-og-eiendom/bygge-rive-eller-endre/gebyrregulativ-byggesaksbehandling (+ PDF 2025 og 2026)"
+  },
+  {
+   "id": "111963dcfa22",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Kommunens side merker denne versjonen «gjelder til 31.12.2023» og lister en ny forskrift som «gjelder fra 01.01.24». Kortet peker altså på en opphevet versjon."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer vann- og avløpsgebyrer, også tilknytningsgebyr (§ 8), så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir vass- og avløpsanleggslova 2012 § 5 og forurensningsforskriften § 16-1 annet ledd, slik biblioteket har."
+   },
+   "kilde_lest": "https://aimblob.blob.core.windows.net/aimfiles/61669199-b169-441e-b92c-9ff208718158.pdf + https://www.sandnes.kommune.no/artikkel/lover-og-forskrifter-1781523675383"
+  },
+  {
+   "id": "07b2654138a1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om SFO i Vegårshei, fastsatt av kommunestyret 15. oktober (sak 24/49) og i kraft fra vedtaket. Innledningen («foreslår») er bare en forklarende tekst foran den vedtatte forskriften."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften gjelder SFO og har regler om betaling etter vedtatte satser, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir opplæringslova § 4-5."
+   },
+   "kilde_lest": "lfx-tekster/lfx-4212-76d498dd3f.txt"
+  }
+ ]
+}

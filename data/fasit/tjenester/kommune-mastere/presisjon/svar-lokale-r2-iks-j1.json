@@ -1,0 +1,966 @@
+{
+ "kriterium": "iks",
+ "jurist": "j1",
+ "vurderinger": [
+  {
+   "id": "d0e935963d2c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Informasjonsside (spørsmål og svar) fra MHBR IKS om feie- og tilsynsgebyret, med regler om utsendelse, mva og fritak og henvisning til gebyrregulativ 2026; Stor-Elvdal er nevnt blant de 11 eierkommunene. Godtatt som tjenestebeskrivelse med hjemmel."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gjelder feie- og tilsynsgebyr, som passer brann-feiing med avvikstype egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Siden viser til brann- og eksplosjonsvernloven § 28 for selvkostgebyret, i samsvar med biblioteket."
+   },
+   "kilde_lest": "https://mhbr.no/om-feie-og-tilsynsgebyret/"
+  },
+  {
+   "id": "cbedc7a67505",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjer til renovasjonsforskriften fra SHMIL IKS, vedtatt i styremøte 17.10.2024 med fullmakt i renovasjonsforskriften. Vevelstad er nevnt blant kommunene i området."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulerer sortering, innsamling, tømming og fritak for husholdningsavfall, altså egne vilkår for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://shmil.no/wp-content/uploads/2024/10/Retningslinjer-til-renovasjonsforskriften-datert-17.10.24.pdf (PDF lastet ned og tekst trukket ut)"
+  },
+  {
+   "id": "aa87e7d57bf8",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "MGR IKS har prisliste for 2026 for levering av avfall fra husholdninger og privatpersoner på miljøstasjonene; næring har en egen prisliste. Kommuner er ikke nevnt, men MGR er felles for Nord-Fron, Ringebu og Sør-Fron."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Betalingssatsene gjelder bringeordningen for husholdningsavfall i den kommunale renovasjonsordningen, så egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.mgr.no/avfall-pa-hytta/priser-gjenvinningsstasjon/"
+  },
+  {
+   "id": "a6dc75b41578",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Lenken i kortet (uploads/2025/05) gir HTTP 404, og kortet har ingen lagret tekst. En gjeldende versjon (fra 01.07.2025, og den nevner Heim) ligger nå på en annen adresse (uploads/2026/10), men kortet viser ikke dit."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjer til renovasjonsforskriften regulerer renovasjon som egne vilkår. Det ble kontrollert i den nye versjonen."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url (404); https://www.remidt.no/2025/05/08/vi-justerer-regelverket-for-hytterenovasjon/; https://www.remidt.no/wp-content/uploads/2026/10/Retningslinjer_renovasjonsforskrift_ReMidt.pdf"
+  },
+  {
+   "id": "bac4f0fe902f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift for Innherred Renovasjon fra 01.01.2024, fastsatt av eierkommunene, deriblant Frosta kommunestyre. Den står under lokale forskrifter på regelverkssiden. PDF-en har en plassholder i stedet for vedtaksdato."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Renovasjonsforskriften gjelder renovasjonsmasteren, men det er en lokal forskrift (egne vilkår/lokal_forskrift); gebyrsatsene fastsettes i eget årlig kommunestyrevedtak. Avvikstypen egenbetaling passer derfor ikke."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir ordrett forurensningsloven §§ 30, 33, 34, 37, 79, 80, 83 og 85 og avfallsforskriften, slik biblioteket har det."
+   },
+   "kilde_lest": "lfx-IKS-971217391-dda9b68246.txt; https://innherredrenovasjon.no/regelverk/"
+  },
+  {
+   "id": "c92a0c117a82",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjer til renovasjonsforskriften for HRS, vedtatt i styremøtet til HRS Husholdning 09.02.21 og revidert 2023 og 2025. De gjelder kommunene som har vedtatt forskriften, deriblant Lavangen (Loabák)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulerer innsamling, sortering, gebyrmodell og fritak for husholdningsavfall, som er egne vilkår for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Retningslinjene har hjemmel i renovasjonsforskriften § 1-3. At forskriften er «hjemlet i forurensningsloven», står bare om forskriften. Biblioteket har dessuten ingen paragraf."
+   },
+   "kilde_lest": "https://hrs.no/wp-content/uploads/2026/01/Retningslinjer-til-renovasjonsforskriften-vedtatt-styremote-Husholdning-9.2.21-1.pdf (tekst trukket ut)"
+  },
+  {
+   "id": "2188bbb5eee9",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Informasjonsside fra 2020 om hva kunder med betalingsproblemer bør gjøre, med henvisning til korona. Den har ingen satser, og Smøla er ikke nevnt. Det er ikke en regel."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Siden regulerer verken tjenesten eller gebyret, den handler bare om kundeservice ved betaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel, bare selvkostprinsippet."
+   },
+   "kilde_lest": "https://www.remidt.no/2020/04/22/fakturering-av-renovasjonsgebyr/"
+  },
+  {
+   "id": "b88e39a7e21d",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Samleside for Trondheim Havns prisliste for 2027 med kai- og anløpsvederlag og cruise, altså en kommersiell prisliste for havnebrukere, og forretningsvilkår. Saksbehandlingsgebyret er en egen forskrift og vurderes i et eget kort. Selve havneregulativet er ikke lenket."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Vederlag for bruk av havneinfrastruktur regulerer ikke tillatelse til tiltak i sjø. Bare en liten del av prislisten viser til saksbehandlingsgebyret."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Biblioteket har ingen paragraf. Prislisten viser til forretningsvilkårene, og saksbehandlingsdelen har hjemmel i havne- og farvannsloven § 33."
+   },
+   "kilde_lest": "https://trondheimhavn.no/tjeneste/prisliste/; prisliste 2027 (PDF, tekst trukket ut)"
+  },
+  {
+   "id": "cd3309d6962b",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Kilde-URL-en er en samleside som omtaler retningslinjene kort og lenker til PDF-en med tekniske retningslinjer. Selve regelen står ikke på siden (den er vurdert under kortet for Lier)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjene for renovasjonsløsninger ved nybygging er egne vilkår for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Siden oppgir at retningslinjene er utarbeidet med hjemmel i § 2.6 i renovasjonsforskriften for kommunene i Drammensregionen, slik biblioteket har det."
+   },
+   "kilde_lest": "https://www.rfd.no/naering/nye_renovasjonslosninger/retningslinjer-for-renovasjonslosninger"
+  },
+  {
+   "id": "e7ebe2ccf120",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Nyhetssak under Aktuelt, publisert 7.4.2025, om utsendelse av gebyret og årlig fakturering av fritidsboliger. Den har ingen satser og ingen hjemmel, så den er ikke selve regulativet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Emnet er feie- og tilsynsgebyr, som passer brann-feiing og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel."
+   },
+   "kilde_lest": "https://mhbr.no/feie-og-tilsynsgebyr/"
+  },
+  {
+   "id": "d94e432b9c82",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Priser for innbyggere som leverer på Solgård avfallsplass, med innbyggerbevis og rabattklipp. Det er betalingssatser fra MOVAR IKS for husholdninger i eierkommunene, deriblant Moss. Siden oppgir verken år eller vedtak."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Betaling for levering av husholdningsavfall i bringeordningen passer renovasjon og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://movar.no/renovasjon/privat/gjenvinningsstasjoner/solgard-avfallsplass/apningstider-og-priser/"
+  },
+  {
+   "id": "7d91999f48d4",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsgebyret for 2026 med satser, vedtatt av representantskapet 8.11.2025. Det gjelder blant annet Sørfold kommune."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsgebyret for husholdninger passer renovasjon og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Dokumentet oppgir ingen hjemmel. Forurensningsloven § 34 er sannsynlig, men den står ikke der."
+   },
+   "kilde_lest": "https://iris-salten.no/wp-content/uploads/2025/12/Renovasjonsgebyr-2026-vedtatt-08.11.2025.pdf (tekst trukket ut)"
+  },
+  {
+   "id": "a86307dec31d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift for kommunene i HRS, fastsatt blant annet av Ibestad kommunestyre 5.11.20 (sak 40/20). HRS-siden omtaler den som den gjeldende renovasjonsforskriften."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Renovasjonsforskriften gjelder renovasjonsmasteren, men det er en lokal forskrift (egne vilkår/lokal_forskrift); gebyrsatsene fastsettes i eget årlig kommunestyrevedtak. Avvikstypen egenbetaling passer derfor ikke."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir forurensningsloven §§ 30, 33, 34, 37, 79, 83 og 85. §§ 30 og 34, som biblioteket har, er kjernehjemlene og står der, men biblioteket er ufullstendig."
+   },
+   "kilde_lest": "lfx-IKS-959019126-c4aa00a5a4.txt; https://www.hrs.no/om-hrs/dette-er-hrs/renovasjonsforskriften/"
+  },
+  {
+   "id": "7075b9cb7e1f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift 01.01.2025 om saksbehandlingsgebyr etter havne- og farvannsloven, fastsatt av kommunestyrene, deriblant Namsos 19.12.2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Den gjelder gebyr for å behandle søknader om tiltak i sjø etter havne- og farvannsloven § 14, så den passer havn-tiltak og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir havne- og farvannsloven § 33, i samsvar med biblioteket."
+   },
+   "kilde_lest": "https://trondheimhavn.no/wp-content/uploads/2025/05/forskrift-om-saksbehandlingsgebyr-etter-havne-og-farvannsloven-2025.pdf (tekst trukket ut)"
+  },
+  {
+   "id": "30382274181d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Valdres brannvesen IKS har vilkår for fritak fra feie- og tilsynsgebyr med oppgitt hjemmel og lokale bestemmelser, vedtatt av styret (sak 18/19). Etnedal er ikke nevnt, men er eierkommune i IKS-et."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Fritak fra feie- og tilsynsgebyret passer brann-feiing og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Siden oppgir brann- og eksplosjonsvernloven § 9 første ledd og § 28 annet ledd, og § 28 stemmer med biblioteket."
+   },
+   "kilde_lest": "https://www.valdresbrannvesen.no/tjenester/fritak-fra-feie-og-tilsynsgebyr/"
+  },
+  {
+   "id": "7fe1284d8e10",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Driftsmelding om at doble purringer ble sendt ved en feil. Det er en nyhet, ikke en regel."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Meldingen regulerer verken tjenesten eller gebyret."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel."
+   },
+   "kilde_lest": "https://him.as/driftsmeldinger/purring-pa-renovasjonsgebyr/"
+  },
+  {
+   "id": "29674af65501",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Siden «Renovasjonsforskrift med vedlegg» hos GLØR viser bare overskriften i den hentede versjonen. Forskriften fra 1. juli 2017 for Gausdal, Lillehammer og Øyer, fastsatt av Gausdal kommunestyre 15.6.2017, ligger på dokumentsiden til GLØR."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Renovasjonsforskriften gjelder renovasjonsmasteren, men det er en lokal forskrift (egne vilkår/lokal_forskrift); gebyrsatsene fastsettes i eget årlig kommunestyrevedtak. Avvikstypen egenbetaling passer derfor ikke."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir forurensningsloven kap. 5 og § 30, og gebyrparagrafen viser til forurensningsloven § 34, i samsvar med biblioteket."
+   },
+   "kilde_lest": "https://glor.no/renovasjonsforskrift-med-vedlegg; https://glor.no/om-oss/dokumenter; Forskrift-1.-juli-2017-GLØR.pdf (tekst trukket ut)"
+  },
+  {
+   "id": "7df5b284782b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Tekniske retningslinjer for renovasjonsløsninger fra RfD IKS, oppdatert 21.01.2026, utarbeidet med hjemmel i renovasjonsforskriften for kommunene i Drammensregionen. Lier er eierkommune."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Kravene til renovasjonsløsninger ved nybygging og rehabilitering er egne vilkår for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir § 2.6 i renovasjonsforskriften for kommunene i Drammensregionen, slik biblioteket har det."
+   },
+   "kilde_lest": "https://www.rfd.no/.../05-26%20VEDLEGG_Tekniske_retningslinjer_2026_01_23.pdf (tekst trukket ut)"
+  },
+  {
+   "id": "def271eaca9c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Innlegget av 12.1.2026 publiserer gebyrregulativet for 2026 (vedlegg til sak 13-25), og vedlegget har satser for feiing og tilsyn i MHBR IKS. Det gjelder alle eierkommunene, deriblant Tolga."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Satsene for feie- og tilsynsgebyr passer brann-feiing og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Verken siden eller regulativet oppgir hjemmel."
+   },
+   "kilde_lest": "https://mhbr.no/feie-og-tilsynsgebyr-2026/; Vedlegg-Sak-13-25-Gebyrregulativ-2026.docx (tekst trukket ut)"
+  },
+  {
+   "id": "0d99c4489069",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Taggside med ett nyhetsinnlegg om at gebyret er uendret i 2025. Den har ingen satser og er ikke en regel."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Siden regulerer ikke tjenesten og har ingen pris."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel."
+   },
+   "kilde_lest": "https://agderrenovasjon.no/tag/renovasjonsgebyr/"
+  },
+  {
+   "id": "50661fc0e394",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Informasjon om innføring av feie- og tilsynsgebyr for fritidsboliger i Asker, med fakturering i 4. termin 2020. Den har ingen satser og ingen vedtak og er sannsynligvis utdatert, så den er ikke selve regelen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Emnet er feie- og tilsynsgebyr, som passer brann-feiing og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden viser bare til forskrift om brannforebygging uten paragraf. Brann- og eksplosjonsvernloven § 28 er ikke oppgitt."
+   },
+   "kilde_lest": "https://abbr.no/feie-og-tilsynsgebyr-for-fritidsboliger-i-asker-kommune/"
+  },
+  {
+   "id": "83e2a6983fc7",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "SØIR viser renovasjonsforskriften for Åmot, Elverum og Trysil (01.01.05) som sin renovasjonsforskrift og lenker til PDF-en. Den er gammel, men vises som den gjeldende."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Renovasjonsforskriften gjelder renovasjonsmasteren, men det er en lokal forskrift (egne vilkår/lokal_forskrift); gebyrsatsene fastsettes i eget årlig kommunestyrevedtak. Avvikstypen egenbetaling passer derfor ikke."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Forskriften oppgir ingen samlet hjemmel, bare forurensningsloven § 79 for straff. Siden har heller ingen hjemmel."
+   },
+   "kilde_lest": "https://soir.no/renovasjonsforskriften/; https://soir.no/wp-content/uploads/2011/05/forskrift-010105.pdf (tekst trukket ut)"
+  },
+  {
+   "id": "c071e4587d97",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "ReMidt sin forskriftsside viser Slamforskrift for ReMidt (lenke til Lovdata, id 2020-12-16-3117) og retningslinjene til den som gjeldende lokale regler. Heim er blant kommunene som har vedtatt slamforskriften (jf. retningslinjene)."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Slamforskriften gjelder slamtømming (avl-slam), men det er en lokal forskrift med egne vilkår. Avvikstypen egenbetaling passer ikke for forskriften og retningslinjene."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Verken forskriftssiden eller retningslinjene oppgir hjemmel, og biblioteket er selv usikkert («typisk; ev. også § 30»). Lovdata ble ikke hentet."
+   },
+   "kilde_lest": "https://www.remidt.no/forskrifter/; Slamforskrift_ReMidt.pdf.pdf (retningslinjer, tekst trukket ut)"
+  },
+  {
+   "id": "610a888197ce",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "RfD har gebyrsatser for hytterenovasjon i 2026 med regler for redusert gebyr, fritak og fakturering, og gebyret fastsettes av kommunen. Siden nevner ingen kommune, men RfD er felles for eierkommunene, deriblant Modum."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsgebyret for fritidsboliger passer renovasjon og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel."
+   },
+   "kilde_lest": "https://www.rfd.no/hytte/renovasjonsgebyr"
+  },
+  {
+   "id": "8a4568b1a5cf",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift for kommunene i HRS, fastsatt blant annet av Gratangen kommunestyre 12.3.20 (sak 18/20). Den vises som gjeldende."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Renovasjonsforskriften gjelder renovasjonsmasteren, men det er en lokal forskrift (egne vilkår/lokal_forskrift); gebyrsatsene fastsettes i eget årlig kommunestyrevedtak. Avvikstypen egenbetaling passer derfor ikke."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir forurensningsloven §§ 30, 33, 34, 37, 79, 83 og 85. §§ 30 og 34, som biblioteket har, er kjernehjemlene, men biblioteket er ufullstendig."
+   },
+   "kilde_lest": "lfx-IKS-959019126-c4aa00a5a4.txt; https://www.hrs.no/om-hrs/dette-er-hrs/renovasjonsforskriften/"
+  },
+  {
+   "id": "0fcabc74fbf0",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinje nr. 7 om vei og fremkommelighet ved tømming, godkjent av styret i Agder Renovasjon IKS 26.09.2022 og gjeldende fra 01.01.2023. Den står under forskrift om husholdningsavfall for Arendal, Froland og Grimstad."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Kravene til kjørbar vei og vinterstasjon er egne vilkår for innsamling av husholdningsavfall."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Biblioteket har tatt en henvisning i punkt 2 om kjøring på gang- og sykkelvei (vegtrafikkloven, trafikkreglene § 4 nr. 1). Det er ikke hjemmelen for retningslinjen som helhet, og den er gitt i medhold av renovasjonsforskriften."
+   },
+   "kilde_lest": "https://agderrenovasjon.no/wp-content/media/retningslinjer/7-Retningslinjer-for-fremkommelighet-ved-tomming-av-avfallsbeholdere.pdf (tekst trukket ut)"
+  },
+  {
+   "id": "fc0006a58017",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift for Innherred Renovasjon fra 01.01.2024, fastsatt av eierkommunene, deriblant Stjørdal kommunestyre. Den står under lokale forskrifter på regelverkssiden, og PDF-en har en plassholder for vedtaksdato."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Renovasjonsforskriften gjelder renovasjonsmasteren, men det er en lokal forskrift (egne vilkår/lokal_forskrift); gebyrsatsene fastsettes i eget årlig kommunestyrevedtak. Avvikstypen egenbetaling passer derfor ikke."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir ordrett forurensningsloven §§ 30, 33, 34, 37, 79, 80, 83 og 85 og avfallsforskriften, slik biblioteket har det."
+   },
+   "kilde_lest": "lfx-IKS-971217391-dda9b68246.txt; https://innherredrenovasjon.no/regelverk/"
+  },
+  {
+   "id": "9adad14d8099",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrregulativ og betalingssatser for 2026 fra Valdres brann- og redningstjeneste IKS, vedtatt av blant andre Sør-Aurdal kommunestyre (sak 80/25)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Feie- og tilsynsgebyret passer brann-feiing og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir brann- og eksplosjonsvernloven § 28 andre ledd og den lokale gebyrforskriften, slik biblioteket har det."
+   },
+   "kilde_lest": "https://www.valdresbrannvesen.no/media/1453/gebyrregulativ-og-betalingssatser-vbr-iks-2026.pdf (tekst trukket ut)"
+  },
+  {
+   "id": "c67c22e2f7fa",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsgebyret for 2026 med satser, vedtatt av kommunestyrene i Lillesand og Birkenes."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsgebyret for husholdninger passer renovasjon og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Siden oppgir forurensningsloven § 34, i samsvar med biblioteket."
+   },
+   "kilde_lest": "https://www.libir.no/husholdninger"
+  },
+  {
+   "id": "e75a72c87c84",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Skjemaside fra GBI med vilkår for gebyrfritak og lenke til søknadsskjema. Den har ingen vedtak, satser eller hjemmel, så den er ikke en vedtatt regel eller et regulativ (Eidskog er nevnt)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Fritak fra feie- og tilsynsgebyret passer brann-feiing og egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel."
+   },
+   "kilde_lest": "https://gbi.no/skjema/soeknad-gebyrfritak-feiing-tilsyn/"
+  },
+  {
+   "id": "7d0789bb18e9",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Siden er et Aktuelt-innlegg (publisert 7.4.2025) om utsending av gebyret og fritidsboliger; ingen satser, ingen vedtaksorgan, ingen hjemmel. Nyhet, ikke selve regulativet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Temaet (feie- og tilsynsgebyr) og avvikstypen egenbetaling passer masteren brann-feiing."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kilden oppgir ingen hjemmel; § 28 er bare utledet."
+   },
+   "kilde_lest": "https://mhbr.no/feie-og-tilsynsgebyr/"
+  },
+  {
+   "id": "d38658f64883",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "GLØR-siden viser forskrift for kommunal renovasjon i Gausdal, Lillehammer og Øyer, gjeldende fra 1.7.2017; PDF-en lest: fastsatt av kommunestyret i Lillehammer 1.6.2017."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften regulerer renovasjonstjenesten (riktig master), men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "PDF-en oppgir hjemmel i forurensningsloven kap. 5 og § 30, og § 10 Gebyr viser til § 34 – samsvarer med «§ 30 og § 34»."
+   },
+   "kilde_lest": "https://glor.no/om-oss/renovasjonsforskrift-med-vedlegg + lenket PDF Forskrift-1.-juli-2017-GLØR.pdf"
+  },
+  {
+   "id": "afbf5b7081c6",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF lest (tekstuttrekk): Tekniske retningslinjer for renovasjonsløsninger ved nybygging og rehabilitering, RfD, oppdatert 21.01.2026, gjelder RfDs deltakerkommuner (inkl. Sigdal) og husholdningsavfall."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjer med detaljkrav til renovasjonsløsninger for husholdningsavfall = egne vilkår for renovasjonstjenesten."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet sier selv at det er utarbeidet med hjemmel i § 2.6 i Renovasjonsforskrift for kommunene i Drammensregionen – samsvarer."
+   },
+   "kilde_lest": "https://www.rfd.no/.../05-26 VEDLEGG_Tekniske_retningslinjer_2026_01_23.pdf"
+  },
+  {
+   "id": "ce49dd5929af",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Nyhetsartikkel fra HIM om prisøkning (standardgebyr nevnt), ikke selve gebyrregulativet; ingen vedtaksorgan eller kommuner nevnt. Gjelder dessuten 2024-priser som er erstattet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Temaet (renovasjonsgebyr, egenbetaling) passer masteren renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Artikkelen oppgir ingen lovhjemmel (bare selvkostprinsippet)."
+   },
+   "kilde_lest": "https://him.as/2024/01/nye-priser-2024/"
+  },
+  {
+   "id": "18feee7aa432",
+   "a_reell": {
+    "dom": "usikker",
+    "begrunnelse": "Siden med tittelen Renovasjonsforskriften hos Renovasjonen IKS lot seg hente, men innholdet var bare navigasjon/tom dialog; forskriftsteksten, kommunene og vedtaket vises ikke."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Temaet renovasjon passer, men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kilden viser ingen hjemmel; hjemmelen er utledet."
+   },
+   "kilde_lest": "https://renovasjonen.no/privat/husholdningsavfall/forskrifter/renovasjonsforskriften/"
+  },
+  {
+   "id": "cd480c598a63",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Sirkulas forskriftsside lister «Renovasjonsforskriften for Ringsaker, Hamar, Stange og Løten kommune» med Lovdata-lenke (LF/forskrift/2021-09-22-2907) som grunnlaget for renovasjonen – nok etter instruksen."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften regulerer renovasjon, men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden viser ingen hjemmel; Lovdata-lenken følges ikke, og hjemmelen er utledet."
+   },
+   "kilde_lest": "https://www.sirkula.no/om-sirkula/forskrifter/"
+  },
+  {
+   "id": "0e8d6d429277",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Nyhetsartikkel fra HIM om prisøkning (standardgebyr nevnt), ikke selve gebyrregulativet; ingen vedtaksorgan eller kommuner nevnt."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Temaet (renovasjonsgebyr, egenbetaling) passer masteren renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Artikkelen oppgir ingen lovhjemmel (bare selvkostprinsippet)."
+   },
+   "kilde_lest": "https://him.as/2025/01/nye-priser-2025/"
+  },
+  {
+   "id": "ccb91d6a9a09",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Søknadsside for gebyrfritak (Kongsvinger, Grue, Eidskog) med vilkår for fritak og lenke til skjema; ingen satser, vedtak eller hjemmel – ikke et gebyrregulativ."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gjelder fritak fra feie- og tilsynsgebyret, altså egenbetaling for brann-feiing."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel; § 28 er utledet."
+   },
+   "kilde_lest": "https://gbi.no/skjema/soeknad-gebyrfritak-feiing-tilsyn/"
+  },
+  {
+   "id": "b5b96bbb4641",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: felles renovasjonsforskrift for SHMIL-kommunene, vedtatt i kommunestyrene, bl.a. Brønnøy 15.12.2021 sak 97/21."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift for husholdningsavfall, avvikstype lokal_forskrift – passer masteren renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentets hjemmel: forurensningsloven §§ 27, 29, 30, 31, 33, 34, 79, 83. Biblioteket gjengir samme (avkuttet) liste med riktig lov og § 30."
+   },
+   "kilde_lest": "lfx-IKS-975824845-e9bf9939bb.txt"
+  },
+  {
+   "id": "fce5e8897ee1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: felles forskrifter for tvungen renovasjon og slamtømming i IATA-kommunene; Nome kommunestyre vedtok 27.11.2003, senere endringer; lagt ut som gjeldende på IATAs dokumentside."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskrift om renovasjon av husholdningsavfall (også slam), lokal_forskrift – passer renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet oppgir forureiningslova §§ 30, 31, 33, 34, 37 (m.fl.). Biblioteket har riktig lov, men paragrafen er avkuttet til «§2», som ikke er hjemmelen."
+   },
+   "kilde_lest": "lfx-IKS-977500303-4f481acc1d.txt"
+  },
+  {
+   "id": "aee37ec2ecb3",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "KBRs informasjonsside om nasjonale regler for bål; korttittelen er en setning fra siden. Lenken «kommunens forskrifter» (LTII/forskrift/2021-04-28-1383) knyttes ikke til Birkenes; én forskrift-ID for fire kommuner viser ikke at den gjelder Birkenes."
+   },
+   "b_kobling": {
+    "dom": "usikker",
+    "begrunnelse": "Kan ikke avgjøres hva den lenkede forskriften regulerer eller om den gjelder kommunen; Lovdata kan ikke leses."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kilden oppgir ingen hjemmel, og bibliotekets hjemmel er selv merket usikker."
+   },
+   "kilde_lest": "https://www.kbr.no/tjenester/soknader-og-meldinger/regler-for-bal-og-bratebrenning"
+  },
+  {
+   "id": "a4498bbf2420",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Informasjonsside om gebyr for feiing og tilsyn (fritidsboliger); ingen satser – viser til gebyrregulativene i hver eierkommune og en lenket kommunal gebyrforskrift. Samleside uten selve regelen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Temaet feie- og tilsynsgebyr passer brann-feiing/egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden nevner brann- og eksplosjonsvernloven uten paragraf; § 28 er utledet."
+   },
+   "kilde_lest": "https://www.sb-iks.no/gebyr-for-feiing-og-tilsyn.6203761-481405.html"
+  },
+  {
+   "id": "fb0b77ed338c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF lest (tekstuttrekk): Renovasjonsgebyr 2026, gjelder Beiarn, Bodø, Fauske, Hamarøy, Gildeskål, Meløy, Saltdal, Steigen og Sørfold; vedtatt av representantskapet 8.11.2025, med satser."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrsatser for husholdningsrenovasjon = egenbetaling for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Dokumentet oppgir ingen lovhjemmel; hjemmelen er utledet."
+   },
+   "kilde_lest": "https://iris-salten.no/wp-content/uploads/2025/12/Renovasjonsgebyr-2026-vedtatt-08.11.2025.pdf"
+  },
+  {
+   "id": "7d38aeb16fd1",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "KBRs informasjonsside om nasjonale regler for bål; korttittelen er en setning fra siden. Lenken «kommunens forskrifter» (LTII/forskrift/2021-04-28-1383) knyttes ikke til Vennesla; én forskrift-ID for fire kommuner viser ikke at den gjelder Vennesla."
+   },
+   "b_kobling": {
+    "dom": "usikker",
+    "begrunnelse": "Kan ikke avgjøres hva den lenkede forskriften regulerer eller om den gjelder kommunen; Lovdata kan ikke leses."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kilden oppgir ingen hjemmel, og bibliotekets hjemmel er selv merket usikker."
+   },
+   "kilde_lest": "https://www.kbr.no/tjenester/soknader-og-meldinger/regler-for-bal-og-bratebrenning"
+  },
+  {
+   "id": "4ecb869ac513",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Prisside som oppsummerer KNH IKS’ havneregulativ 2026 (farvannsavgift, kaivederlag, ISPS-vederlag) – i hovedsak kommersielle havnepriser for fartøy, ingen kommuner eller vedtak nevnt."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Havneregulativ for anløp og kaibruk regulerer ikke tillatelse til tiltak i sjø (havn-tiltak)."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel."
+   },
+   "kilde_lest": "https://knhavn.no/tjenester/priser"
+  },
+  {
+   "id": "b323bb4c69bc",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "ReMidts forskriftsside lister «Slamforskrift for ReMidt» med Lovdata-lenke (LF/forskrift/2020-12-16-3117) og sier kommunene innførte like slamforskrifter – vist som gjeldende for ReMidt-kommunene."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Slamforskriften regulerer slamtømming (riktig master), men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden viser ingen hjemmel for slamforskriften; bibliotekets hjemmel er utledet og hedget («typisk»)."
+   },
+   "kilde_lest": "https://www.remidt.no/forskrifter/"
+  },
+  {
+   "id": "47153eb59eb2",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: felles renovasjonsforskrift for SHMIL-kommunene, vedtatt i kommunestyrene, bl.a. Herøy 10.05.2022 sak 20/2022."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift for husholdningsavfall, avvikstype lokal_forskrift – passer masteren renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentets hjemmel: forurensningsloven §§ 27, 29, 30, 31, 33, 34, 79, 83. Biblioteket gjengir samme (avkuttet) liste med riktig lov og § 30."
+   },
+   "kilde_lest": "lfx-IKS-975824845-e9bf9939bb.txt"
+  },
+  {
+   "id": "8aded5645815",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: Renovasjonsforskrift for Rælingen kommune, vedtatt av kommunestyret 16.3.1994, endret 27.4.2005, lagt ut av ROAF."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften regulerer renovasjon, men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir forurensningsloven § 27 annet ledd, § 30 annet og tredje ledd, § 34 og § 52 a; bibliotekets § 30 og § 34 er riktig lov og de sentrale paragrafene."
+   },
+   "kilde_lest": "lfx-IKS-965075364-5667df5574.txt"
+  },
+  {
+   "id": "eede95d1015d",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Kunngjøring fra ReMidt (ca. april 2020) om betalingsproblemer under korona og selvkost; ingen satser, ingen kommuner, ingen regel."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Temaet renovasjonsgebyr passer renovasjon/egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "https://www.remidt.no/2020/04/22/fakturering-av-renovasjonsgebyr/"
+  },
+  {
+   "id": "58d01bbe5899",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF lest (tekstuttrekk): Retningslinjer til renovasjonsforskrift for kommunene i Drammensregionen (inkl. Øvre Eiker), revisjon 10.10.2026, behandlet på styremøte 6.10.2026, gjelder fra 1.1.2027 – vedtatt."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Utfyllende retningslinjer for renovasjonstjenesten = egne vilkår for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet oppgir at retningslinjene er fastsatt med hjemmel i renovasjonsforskriftens § 2-6; forurensningsloven nevnes bare som hjemmel for forskriften, og biblioteket har ingen paragraf."
+   },
+   "kilde_lest": "https://www.rfd.no/om-rfd/forskrift-og-retningslinjer/Retningslinjer_RfD_2027_gjelder fra 01.01.27.pdf"
+  },
+  {
+   "id": "d2f296ca5cba",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "PDF lest (tekstuttrekk): Havneregulativ 2026 for Helgeland havn IKS, godkjent av havnestyret 17.12.2025, gjelder sjøarealer i bl.a. Dønna; men prisene settes «forretningsmessig med resultateffekt» – kommersiell prisliste for havnebrukere."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Havneregulativet gjelder vederlag for havnetjenester og infrastruktur, ikke tillatelse til tiltak i sjø (havn-tiltak)."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet oppgir havne- og farvannsloven § 29 (vederlag); biblioteket har riktig lov, men ingen paragraf."
+   },
+   "kilde_lest": "https://www.helgelandhavn.no/getfile.php/133223-1769093268/Demo/Dokumenter/Havneregulativ 2026 vedtatt.pdf"
+  },
+  {
+   "id": "164ca589c984",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: renovasjonsforskrift fra 1.1.2024 fastsatt av eierkommunene inkl. Inderøy (vedtaksdato står som plassholder), men regelverkssiden sier den er vedtatt i representantskapet og i hver eierkommune."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften regulerer renovasjon, men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir forurensningsloven §§ 30, 33, 34, 37, 79, 80, 83 og 85 og avfallsforskriften – biblioteket gjengir det ordrett."
+   },
+   "kilde_lest": "lfx-IKS-971217391-dda9b68246.txt + https://innherredrenovasjon.no/regelverk/"
+  },
+  {
+   "id": "f0cb0faf3017",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Aktuelt-innlegg om feie- og tilsynsgebyr 2025 (representantskapet fastsetter, hjemmel oppgitt), men uten satser, og 2025-gebyret er erstattet av gebyrregulativ 2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Feie- og tilsynsgebyr passer brann-feiing/egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Siden oppgir selv brann- og eksplosjonsvernloven § 28 som hjemmel for gebyret."
+   },
+   "kilde_lest": "https://mhbr.no/feie-og-tilsynsgebyr-2025/"
+  },
+  {
+   "id": "27226a59b80b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF lest (tekstuttrekk): Renovasjonsgebyr 2026, gjelder Beiarn, Bodø, Fauske, Hamarøy, Gildeskål, Meløy, Saltdal, Steigen og Sørfold; vedtatt av representantskapet 8.11.2025, med satser."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrsatser for husholdningsrenovasjon = egenbetaling for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Dokumentet oppgir ingen lovhjemmel; hjemmelen er utledet."
+   },
+   "kilde_lest": "https://iris-salten.no/wp-content/uploads/2025/12/Renovasjonsgebyr-2026-vedtatt-08.11.2025.pdf"
+  },
+  {
+   "id": "6b4ddab17fbc",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Siden er et Aktuelt-innlegg (publisert 7.4.2025) om utsending av gebyret og fritidsboliger; ingen satser, ingen vedtaksorgan, ingen hjemmel. Nyhet, ikke selve regulativet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Temaet (feie- og tilsynsgebyr) og avvikstypen egenbetaling passer masteren brann-feiing."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kilden oppgir ingen hjemmel; § 28 er bare utledet."
+   },
+   "kilde_lest": "https://mhbr.no/feie-og-tilsynsgebyr/"
+  },
+  {
+   "id": "be944a6ecb64",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "HÅRs side lister «Felles slam- og renovasjonsforskrifter» under selskapsinformasjon for selskapet som er felles for Hægebostad og Åseral; PDF-en er skannet og kunne ikke leses."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften gjelder slamtømming (riktig master), men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "PDF-en er skannet uten tekst; hjemmelen kan ikke leses og er utledet."
+   },
+   "kilde_lest": "https://har-renovasjon.no/ + FELLES-SLAM-OG-RENOVASJONS-FORSKRIFTER.pdf (ulesbar)"
+  },
+  {
+   "id": "f6defb21fe7a",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Innlegg 12.1.2026 med vedlegget Gebyrregulativ 2026 (sak 13-25), lest: betalingsregulativ for feiing og tilsyn i MHBR IKS fra 1.1.2026 med satser, innkreves på vegne av eierkommunene."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Feie- og tilsynsgebyr = egenbetaling for brann-feiing."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Verken siden eller regulativet oppgir lovhjemmel; § 28 er utledet."
+   },
+   "kilde_lest": "https://mhbr.no/feie-og-tilsynsgebyr-2026/ + Vedlegg-Sak-13-25-Gebyrregulativ-2026.docx"
+  },
+  {
+   "id": "d0d4dae9ab7a",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "LAS-siden lister forskriften for husholdningsavfall og slam med Lovdata-lenke (LF/forskrift/2023-01-30-1377) og oppgir at Moskenes kommunestyre vedtok den 7.12.2021."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften omfatter slam (riktig master), men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Siden oppgir hjemmel i forurensningsloven kap. 5, 10 og 11; § 26 (kap. 4, avløp) er ikke nevnt, og bibliotekets hjemmel er utledet og hedget."
+   },
+   "kilde_lest": "https://las-lofoten.no/om-lofoten-avfallsselskap-iks/renovasjonsforskrifter/"
+  },
+  {
+   "id": "d05a952f3dd8",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Samleside for ROAFs renovasjonsforskrifter (en per kommune); siden ga HTTP 403, og kortet peker ikke på selve forskriften."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Temaet renovasjon passer, men Avvikstypen egenbetaling passer ikke: kilden er en lokal forskrift (lokal_forskrift), ikke et gebyrregulativ/prisliste, selv om forskriften har gebyrbestemmelser."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden kunne ikke leses; hjemmelen er utledet."
+   },
+   "kilde_lest": "https://roaf.no/om-roaf/renovasjonsforskrifter/ (403)"
+  },
+  {
+   "id": "26ca587e8e77",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Innlegg 12.1.2026 med vedlegget Gebyrregulativ 2026 (sak 13-25), lest: betalingsregulativ for feiing og tilsyn i MHBR IKS fra 1.1.2026 med satser, innkreves på vegne av eierkommunene."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Feie- og tilsynsgebyr = egenbetaling for brann-feiing."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Verken siden eller regulativet oppgir lovhjemmel; § 28 er utledet."
+   },
+   "kilde_lest": "https://mhbr.no/feie-og-tilsynsgebyr-2026/ + Vedlegg-Sak-13-25-Gebyrregulativ-2026.docx"
+  }
+ ]
+}

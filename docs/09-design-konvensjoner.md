@@ -1891,3 +1891,7 @@ egen variant.
   målingen (hjemmel, variasjonsnivå, formål og resultat) har sitt eget «usikker»-merke. En lokal regel fra kommunens egne sider er
   «Mulig lokal regel» med stiplet ramme og teksten «gyldighet ikke kontrollert». Kommunen velges med `?kommune=<kommunenummer>`, og en
   master åpnes med `#m-<id>`.
+- [ENDRET, lokale regler runde 2 2026-12-25] En lokal regel som er målt sikker, er «Lokal forskrift, sikker» (`success`). En regel fra et
+  interkommunalt selskap har merket «IKS» (`neutral`) og «kilde: <selskap> (org.nr. …)» i metateksten. Hjemmelen står med status i parentes
+  («lest fra dokumentet, ikke målt sikker» eller «utledet fra tittelen, usikker»); en hjemmel lest fra feil del av dokumentet vises ikke.
+  Presisjonstabellen har én rad per kriterium, også de som er under terskelen; en rad under terskelen har merket «Mulig lokal regel».
