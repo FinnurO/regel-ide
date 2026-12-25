@@ -352,5 +352,15 @@ https://forvaltningsdatabasen.sikt.no/
    samme kallene en gang til.
 4. `POST /api/tagging/alle-lag?skriv=true`, så det samme kallet en gang til.
 
-**Ikke prøvd på en testkopi ennå.** Kopien kunne ikke lages: disken hadde 9,2 GB ledig, under grensen på 10 GB (CLAUDE.md §25). Tallene
-for koblede skjema og nye tagger mangler derfor.
+**Prøvd på en testkopi 2026-12-25** (kopi av den delte basen):
+
+- Kallsettet: 2 nye aktører, 7 navneformer, 2 aktørtyper (`rettssubjekt`), 1 R-kant og 1 klasse. Andre og tredje kjøring ga 409 på
+  fra-brreg og 200 ellers, uten nye rader. `fra-brreg` la i tillegg inn navneformen «Norges sjømatråd» (`gjeldende`) som SNL bekreftet.
+- `koble-til-handlinger`: 5 nye handlinger og 3 nye plassholdere, så 0 nye og 0 endrede. Ingen eier mangler lenger (`utelattManglerEier` 0).
+- `aktor-hjemmel`: de fem skjemaene fikk sikker aktør, 3 apper hos Norsk helsenett SF, eksportørregisteret hos Norges sjømatråd AS og
+  forskningsbiobanken hos REK-klassen. Hjemmelen er usikker for alle fem: 3 lovkoblinger fra reglene (forskrift 1991-03-22-157 § 1 første
+  ledd og helseforskningsloven § 25 og § 29 første ledd) venter på juristen, og appene hos Norsk helsenett har ingen hjemmel. Andre kjøring
+  ga 0 nye og 0 oppdaterte. Første kjøring oppdaterte også 474 og 434 rader. Det er KI-svarene fra §10 som ligger i repoet, ikke denne runden.
+- `tagging/alle-lag`: 56 nye tagger, alle for disse aktørene: 25 for Sjømatrådet, 18 for Norsk helsenett SF, 11 for Statsforvalteren i
+  Rogaland og 2 for REK-klassen. Andre kjøring ga 0. Vestland og Møre og Romsdal har bare forekomsten kallsettet tagget. REK-klassen tagges bare
+  i flertall. Entallsformen «den regionale komiteen …» står i 80 noder og tagges ikke.
