@@ -100,12 +100,12 @@
    },
    "skjemakobling": {
     "runde": "4",
-    "riktige": 111,
-    "n": 120,
-    "presisjon": 0.925,
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
     "wilson95": [
-     0.864,
-     0.96
+     0.863,
+     0.983
     ],
     "over_terskel": true
    }
@@ -862,10 +862,10 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "Oppgaven er sentralisert til ett embete etter hovedinstruksen (utenfor korpus). Står sentraliseringen, er nasjonalt_lik riktig etter definisjonen.",
+   "uklarhet_rettingsrunden": "Oppgaven er sentralisert til ett embete etter hovedinstruksen (utenfor korpus). Står sentraliseringen, er nasjonalt_lik riktig etter definisjonen. Nivået for ei sentralisert «kan»-oppgåve: definisjonen seier at eitt embete for heile landet ikkje er variasjon, men nasjonalt_lik føreset elles rettskrav. J1 og J2 var ueinige.",
    "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "regionalt skjønn",
+    "niva": "nasjonalt_lik",
+    "etikett": "lik i hele landet",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -886,7 +886,7 @@
    "klynger": [],
    "ytre_lister": [],
    "merknader": [
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Gravplassloven § 20 første ledd gjeld løyve til at «private» anlegg gravstad for urne; målgruppa skal vere konkret. Heimel, pliktart, nivå og formål er i orden. Begge måleagentene i måling 3: gravplassloven § 20 første ledd («kan» ved «særlige grunner») er fritt skjønn, som askespredning etter andre ledd.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Gravplassloven § 20 første ledd gjeld løyve til at «private» anlegg gravstad for urne; målgruppa skal vere konkret. Heimel, pliktart, nivå og formål er i orden. Begge måleagentene i måling 3: gravplassloven § 20 første ledd («kan» ved «særlige grunner») er fritt skjønn, som askespredning etter andre ledd. Kontrollmåling 5: J2 sa at oppgåva berre blir løyst av Statsforvaltaren i Vestfold og Telemark for heile landet (regjeringen.no, https://www.regjeringen.no/no/tema/tro-og-livssyn/gravferd/innsiktsartikler/Gravplassradgiver/id2001952/), og etter definisjonen er det ikkje variasjon at ei oppgåve er lagd til eitt embete. Masteren er alt sentralisert til det embetet. J1 sa regionalt skjønn ut frå «kan» i gravplassloven § 20 første ledd utan å vurdere sentraliseringa. Retta etter definisjonen, slik uklarheita frå måling 3 sa.",
     "Sentralisert (avgjørelse 6): lagt til Statsforvalteren i Vestfold og Telemark. Kilde: hovedinstruksen 2024 (utenfor korpus).",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
@@ -896,21 +896,21 @@
    "maling": {
     "hjemmel": {
      "status": "sikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "formal_resultat": {
      "status": "sikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "niva": {
      "status": "usikker",
-     "runde": "3",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": false,
      "rettet_etter_malingen": true
@@ -1217,7 +1217,7 @@
    "formal": "Sikre at domstolane får nødvendige opplysningar i saka, samtidig som teieplikta blir halden der openberring kan skade allmenne interesser eller vere urimeleg overfor den som har krav på hemmeleghald.",
    "resultat": "Samtykke til at vitnet kan forklare seg eller beviset førast utan hinder av teieplikta, eller grunngitt avslag.",
    "malgruppe": [
-    "partar og domstolar som treng vitneprov eller bevis frå kommunalt tilsette med lovbestemt teieplikt"
+    "partar og domstolar som treng vitneprov eller bevis frå kommunalt eller fylkeskommunalt tilsette med lovbestemt teieplikt innanfor dei delegerte områda (barnevern, introduksjon og integrering, NAV, kommunal forvaltning)"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "straffeprosessloven § 118 og tvisteloven § 22-3 (departementet samtykkjer), delegert til statsforvaltaren ved delegeringsvedtak 05.10.2012 nr. 955 (barnevern), 19.06.2024 nr. 1377 (integrering og introduksjon), 05.07.2022 nr. 1304 kap. II og III og 31.05.2012 nr. 474 (kommunalt tilsette i NAV)",
@@ -1275,29 +1275,29 @@
    "ytre_lister": [],
    "merknader": [
     "Delegeringa 26.11.2024 nr. 2873 som stod her først gjeld Digitaliseringsdirektoratet, ikkje statsforvaltaren. Dei nye delegeringane har ingen paragrafstruktur i korpuset; titlane er prova.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Tvisteloven § 22-3 andre ledd er bærande for sivile saker og var nemnd i teksten, men mangla i kontrollen. Begge føresegnene avgrensar nekting («kan bare nektes»), så plikt stemmer. Kap. III i delegeringa 2022/1304 gjeld straffeprosessloven § 118. Målgruppa er dei som treng beviset, ikkje innbyggjarar generelt. Oppfølgingen av #607, spørsmål 1: begge juristagentene (G1, G2) sa ja. Straffeprosessloven § 118 og tvisteloven § 22-3 legger samtykket til departementet; det er delegeringsvedtakene som gjør statsforvalteren til myndighet, så de er bærende og står nå i hjemmellista. Alle nodene legger samtykkekompetansen til statsforvalteren eller fylkesmannen. Andre ledd i 1304 kap. II og III (redegjørelse for standpunktet) og 1377 kap. II (IMDi) er ikke med."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Tvisteloven § 22-3 andre ledd er bærande for sivile saker og var nemnd i teksten, men mangla i kontrollen. Begge føresegnene avgrensar nekting («kan bare nektes»), så plikt stemmer. Kap. III i delegeringa 2022/1304 gjeld straffeprosessloven § 118. Målgruppa er dei som treng beviset, ikkje innbyggjarar generelt. Oppfølgingen av #607, spørsmål 1: begge juristagentene (G1, G2) sa ja. Straffeprosessloven § 118 og tvisteloven § 22-3 legger samtykket til departementet; det er delegeringsvedtakene som gjør statsforvalteren til myndighet, så de er bærende og står nå i hjemmellista. Alle nodene legger samtykkekompetansen til statsforvalteren eller fylkesmannen. Andre ledd i 1304 kap. II og III (redegjørelse for standpunktet) og 1377 kap. II (IMDi) er ikke med. Kontrollmåling 5 (J1 og J2 einige): målgruppa var for snever. Delegeringa 19.06.2024 nr. 1377 kap. I gjeld «kommunalt og fylkeskommunalt ansatte»; 05.10.2012 nr. 955 er ikkje avgrensa til kommunalt tilsette. Hjemmelen var rett (begge)."
    ],
    "jurist_funn": [
     "SF-01"
    ],
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
-     "rettet_etter_malingen": true
+     "status": "sikker",
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "sikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
-     "rettet_etter_malingen": false
+     "status": "usikker",
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": false,
+     "rettet_etter_malingen": true
     },
     "niva": {
      "status": "sikker",
-     "runde": "3",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
@@ -1468,21 +1468,21 @@
    "maling": {
     "hjemmel": {
      "status": "sikker",
-     "runde": "2",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "usikker",
-     "runde": "2",
+     "status": "sikker",
+     "runde": "5",
      "i_utvalget": true,
-     "begge_riktig": false,
-     "rettet_etter_malingen": true
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "niva": {
      "status": "sikker",
-     "runde": "3",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
@@ -1864,24 +1864,24 @@
    "maling": {
     "hjemmel": {
      "status": "sikker",
-     "runde": "4",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "formal_resultat": {
      "status": "sikker",
-     "runde": "4",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "niva": {
-     "status": "usikker",
-     "runde": "4",
+     "status": "sikker",
+     "runde": "5",
      "i_utvalget": true,
-     "begge_riktig": false,
-     "rettet_etter_malingen": true
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 1,
@@ -2942,24 +2942,24 @@
    "maling": {
     "hjemmel": {
      "status": "usikker",
-     "runde": "4",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": false,
      "rettet_etter_malingen": false,
      "grunn": "En kilde mangler i korpuset (avgjørelse 7)."
     },
     "formal_resultat": {
-     "status": "usikker",
-     "runde": "4",
+     "status": "sikker",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
-     "rettet_etter_malingen": true
+     "rettet_etter_malingen": false
     },
     "niva": {
-     "status": "usikker",
-     "runde": "4",
+     "status": "sikker",
+     "runde": "5",
      "i_utvalget": true,
-     "begge_riktig": false,
+     "begge_riktig": true,
      "rettet_etter_malingen": false
     }
    },
@@ -3244,11 +3244,15 @@
     "tiltakshavarar, grunneigarar og andre som søkjer om tiltak eller motorferdsel i verneområde"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "naturmangfoldloven § 48 (forvaltningsmyndigheten «kan» gjøre unntak) og § 62. For fredninger etter de eldre naturvernlovene er forvaltningsansvar og dispensasjonsmyndighet lagt til statsforvalteren ved kgl.res. 1983 (forskrift 1983 nr. 1385) kap. I og II, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven fastsettes forvaltningsmyndigheten i den enkelte verneforskriften (ikke i korpuset), eller Miljødirektoratet legger den til et nasjonalpark- eller verneområdestyre (§ 62 andre ledd tredje punktum, jf. delegering 2013 nr. 1223).",
+   "hjemmel_tekst": "naturmangfoldloven § 48 (forvaltningsmyndigheten «kan» gjøre unntak), § 34 fjerde ledd andre punktum (særskilt tillatelse etter verneforskriften, blant annet til motorferdsel) og § 62. For fredninger etter de eldre naturvernlovene er forvaltningsansvar og dispensasjonsmyndighet lagt til statsforvalteren ved kgl.res. 1983 (forskrift 1983 nr. 1385) kap. I, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven fastsettes forvaltningsmyndigheten og de særskilte tillatelsesbestemmelsene i den enkelte verneforskriften (ikke i korpuset), eller Miljødirektoratet legger den til et nasjonalpark- eller verneområdestyre (§ 62 andre ledd tredje punktum, jf. delegering 2013 nr. 1223).",
    "hjemler": [
     {
      "kilde": "lov-2009-06-19-100",
      "eid": "§48"
+    },
+    {
+     "kilde": "lov-2009-06-19-100",
+     "eid": "§34"
     },
     {
      "kilde": "lov-2009-06-19-100",
@@ -3261,14 +3265,6 @@
     {
      "kilde": "forskrift-1983-07-26-1385",
      "eid": "kap-I/ledd-1"
-    },
-    {
-     "kilde": "forskrift-1983-07-26-1385",
-     "eid": "kap-II/punkt-1"
-    },
-    {
-     "kilde": "forskrift-1983-07-26-1385",
-     "eid": "kap-II/punkt-2"
     },
     {
      "kilde": "forskrift-2013-10-14-1223",
@@ -3299,7 +3295,7 @@
    "merknader": [
     "Statsforvaltaren er forvaltningsmynde berre der verneforskrifta eller delegering seier det; elles nasjonalpark-/verneområdestyre.",
     "Juristen foreslo verdien omradeforskrift_kongen. Modellen har bare de fire nivåene for kommunene (CHECK), og en ny verdi krever en migrasjon. Verneforskriften er påkrevd for at området er vernet og varierer per område, men gis av Kongen og ikke av statsforvalteren. Står på uklarhetslista.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Naturmangfoldloven § 48 første ledd er ein «kan»-heimel med skjønnsmessig avveging; søkjaren har inga rett, så pliktarten er kompetanse (avgjerd 3). Kven som er forvaltningsmyndigheit, følgjer av den enkelte verneforskrifta og vedtak frå Miljødirektoratet; delegeringsforskriftene i korpuset (21.01.14 nr. 97, 25.03.10 nr. 399) omfattar ikkje § 48. Heimelen er derfor usikker (avgjerd 7), og myndigheitskjelda er statleg delegering. Korpushull-runden: for eldre fredninger følger myndigheten av kgl.res. 1983 nr. 1385 kap. I og II, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven står forvaltningsmyndigheten i verneforskriften, som ikke er i korpuset, så hjemmelen er fortsatt usikker. To juristagenter sier riktig. Måling 4: begge juristagentene sa at grunnlaget for nivået er naturmangfoldloven § 34 første ledd («Kongen i statsråd fastsetter det enkelte verneområde … ved forskrift»), ikke § 62 (myndighet etter loven). Nivået står. Resultatet manglet avslag (G1).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Naturmangfoldloven § 48 første ledd er ein «kan»-heimel med skjønnsmessig avveging; søkjaren har inga rett, så pliktarten er kompetanse (avgjerd 3). Kven som er forvaltningsmyndigheit, følgjer av den enkelte verneforskrifta og vedtak frå Miljødirektoratet; delegeringsforskriftene i korpuset (21.01.14 nr. 97, 25.03.10 nr. 399) omfattar ikkje § 48. Heimelen er derfor usikker (avgjerd 7), og myndigheitskjelda er statleg delegering. Korpushull-runden: for eldre fredninger følger myndigheten av kgl.res. 1983 nr. 1385 kap. I og II, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven står forvaltningsmyndigheten i verneforskriften, som ikke er i korpuset, så hjemmelen er fortsatt usikker. To juristagenter sier riktig. Måling 4: begge juristagentene sa at grunnlaget for nivået er naturmangfoldloven § 34 første ledd («Kongen i statsråd fastsetter det enkelte verneområde … ved forskrift»), ikke § 62 (myndighet etter loven). Nivået står. Resultatet manglet avslag (G1). Kontrollmåling 5 (J1 og J2 einige): hjemmelen mangla naturmangfoldloven § 34 fjerde ledd andre punktum; motorferdsel blir i hovudsak avgjord etter dei særskilde løyvereglane i verneforskrifta, og § 48 skal berre unntaksvis brukast (Miljødirektoratets rundskriv M-106-2014, https://www.miljodirektoratet.no/globalassets/publikasjoner/m106/m106.pdf). J1: forskrift 1983 nr. 1385 kap. II er utan tekst i korpuset, så nodane er tekne ut. Nivå og formål var rette (begge). Hjemmelen er framleis usikker fordi verneforskriftene ikkje er i korpuset.",
     "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7).",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
@@ -3309,25 +3305,25 @@
    "maling": {
     "hjemmel": {
      "status": "usikker",
-     "runde": "4",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": false,
-     "rettet_etter_malingen": false,
+     "rettet_etter_malingen": true,
      "grunn": "En kilde mangler i korpuset (avgjørelse 7)."
     },
     "formal_resultat": {
-     "status": "usikker",
-     "runde": "4",
+     "status": "sikker",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
-     "rettet_etter_malingen": true
+     "rettet_etter_malingen": false
     },
     "niva": {
-     "status": "usikker",
-     "runde": "4",
+     "status": "sikker",
+     "runde": "5",
      "i_utvalget": true,
-     "begge_riktig": false,
-     "rettet_etter_malingen": true
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 9,
@@ -3407,22 +3403,22 @@
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "runde": "2",
+     "status": "sikker",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
-     "rettet_etter_malingen": true
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
      "status": "sikker",
-     "runde": "2",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "niva": {
      "status": "sikker",
-     "runde": "3",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
@@ -3441,7 +3437,7 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "melding",
    "type": "melding",
-   "formal": "Redusere innslaget av rømd oppdrettsfisk og verne bestandane av laks, sjøaure og sjørøye, og tilpasse fiskereglane på anadrom strekning til tilhøva i det enkelte vassdraget.",
+   "formal": "Gjere det mogleg å fiske ut rømd oppdrettsfisk ved fiske til andre tider og med andre reiskapar i område med stort innslag av rømd oppdrettsfisk, utan nemneverdig negativ verknad på bestandane av laks, sjøaure og sjørøye (sjøforskrifta § 6 første ledd, vassdragsforskrifta § 5 første ledd). Statsforvaltaren fastset òg grensa for anadrom strekning, reglar for fiske etter innlandsfisk på anadrom strekning og fredingssoner (vassdragsforskrifta § 7); dei anadrome fiskereglane i kvart vassdrag fastset Miljødirektoratet. Uttak av rømd fisk av eige tiltak (§ 6 andre ledd og § 5 andre ledd) er ikkje enkeltvedtak og ikkje ein del av tenesta.",
    "resultat": "Løyve til fiske til andre tider og med andre reiskapar i område med mykje rømd oppdrettsfisk (forskrift om fiske etter anadrome laksefisk i sjøen § 6, i vassdrag § 5).",
    "malgruppe": [
     "fiskarar og fiskerettshavarar i sjø og vassdrag med anadrom laksefisk"
@@ -3464,7 +3460,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "Dei regionale reglane etter forskrifta for vassdrag § 7 kan vere ei eiga oppgåve, men er ikkje ei teneste til ein brukar.",
+   "uklarhet_rettingsrunden": "Dei regionale reglane etter forskrifta for vassdrag § 7 kan vere ei eiga oppgåve, men er ikkje ei teneste til ein brukar. Nivået: J1 meiner regionalt skjønn fordi løyvet er eit «kan»-vedtak og § 7 ikkje gir forskrift om vilkåra for løyvet; J2 meiner regional forskrift mogleg fordi § 7 andre og tredje ledd gir regionale reglar for fiskarane i målgruppa. Ikkje endra; masteren omfattar § 7.",
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "regional forskrift mulig",
@@ -3480,7 +3476,7 @@
    "ytre_lister": [],
    "merknader": [
     "Registrering av kilenot og lakseverp går no til Miljødirektoratet (forskrift 18.05.2026 nr. 859 § 3); skjema for registrering og fangst er flytte til sf:laksefiske-registrering (statleg).",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Sjøfiskeforskrifta § 6 og vassdragsforskrifta § 5 gir løyve til anna fiske (kan, såframt bestandane ikkje blir nemneverdig skadde); § 7 gir statsforvaltaren mynde til å fastsetje anadrom strekning, reglar og fredingssoner. Formålet og resultatet («registrering og fangstrapport») skildra registreringsordninga, som no ligg hos Miljødirektoratet, ikkje denne masteren. Begge måleagentene i måling 2: regionale fiskereglar, fredingssoner og uttak av rømd fisk av eige tiltak er myndigheita si eiga verksemd, ikkje noko brukaren får.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Sjøfiskeforskrifta § 6 og vassdragsforskrifta § 5 gir løyve til anna fiske (kan, såframt bestandane ikkje blir nemneverdig skadde); § 7 gir statsforvaltaren mynde til å fastsetje anadrom strekning, reglar og fredingssoner. Formålet og resultatet («registrering og fangstrapport») skildra registreringsordninga, som no ligg hos Miljødirektoratet, ikkje denne masteren. Begge måleagentene i måling 2: regionale fiskereglar, fredingssoner og uttak av rømd fisk av eige tiltak er myndigheita si eiga verksemd, ikkje noko brukaren får. Kontrollmåling 5: J1 sa at formålet blanda inn uttak av eige tiltak (ikkje enkeltvedtak) og fastsetjing av fiskereglar; J2 sa riktig, men at «tilpasse fiskereglane» burde presiserast til det § 7 gir statsforvaltaren og at dei anadrome fiskereglane blir fastsette av Miljødirektoratet. Begge merka at uttak av eige tiltak ikkje er enkeltvedtak. Formålet er presisert; nivået er ikkje endra.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -3489,23 +3485,23 @@
    "maling": {
     "hjemmel": {
      "status": "sikker",
-     "runde": "2",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "formal_resultat": {
      "status": "usikker",
-     "runde": "2",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": false,
      "rettet_etter_malingen": true
     },
     "niva": {
-     "status": "sikker",
-     "runde": "3",
-     "i_utvalget": false,
-     "begge_riktig": null,
+     "status": "usikker",
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": false,
      "rettet_etter_malingen": false
     }
    },
@@ -4978,7 +4974,9 @@
    "formal": "Gjere det mogleg for etterlatne å løyse oppgåver og val etter gravplasslova digitalt, gjennom ei felles løysing som gravplassmyndigheiter, krematorium og gravferdsbyrå knyter seg til.",
    "resultat": "Godkjend tilknyting (avtale) med vilkår, eller avslag.",
    "malgruppe": [
-    "kommuner"
+    "lokale gravplassmyndigheiter (kyrkjelege fellesråd eller kommunar)",
+    "krematorium",
+    "gravferdsbyrå"
    ],
    "teller": "kommuner",
    "hjemmel_tekst": "gravplassloven § 25 første ledd; forskrift 5. juni 2024 nr. 940 om Digital gravferdsmelding § 3 første ledd (kommunar der gravplassmyndigheita brukar løysinga), § 4 første ledd (statsforvaltaren kan stille vilkår for tilknyting) og § 5 (behandlingsansvar)",
@@ -5029,6 +5027,7 @@
    "ytre_lister": [],
    "merknader": [
     "Avtaleskjemaet «Avtale om tilknyting til Digital gravferdsmelding» er søknaden i tenesta. Retta mot gravplassmyndigheiter, krematorium og gravferdsbyrå.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Kontrollmåling 5 (J1 og J2 einige): målgruppa «kommuner» var feil. Etter forskrift 2024/940 § 4 første ledd kan gravplassmyndigheiter, krematorium og gravferdsbyrå knyte seg til, og lokal gravplassmyndigheit er normalt kyrkjeleg fellesråd (gravplassloven § 23). Hjemmel og nivå var rette (begge).",
     "Sentralisert (avgjørelse 6): lagt til Statsforvalteren i Vestfold og Telemark. Kilde: digdir.no og statsforvalteren.no: Statsforvalteren i Vestfold og Telemark er tjenesteeier for Digital gravferdsmelding for hele landet etter oppdrag fra Barne- og familiedepartementet (lest 2026-12-25). Korpuset legger ikke oppgaven til ett embete (forskriften sier «Statsforvalteren»).. Sentraliseringen hviler på kilder utenfor korpuset.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
@@ -5037,25 +5036,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
-     "rettet_etter_malingen": true
+     "status": "sikker",
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
      "status": "usikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": false,
      "rettet_etter_malingen": true
     },
     "niva": {
-     "status": "usikker",
-     "runde": "3",
-     "i_utvalget": false,
-     "begge_riktig": null,
-     "rettet_etter_malingen": true
+     "status": "sikker",
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 2,
@@ -6440,7 +6439,7 @@
   },
   {
    "tema": "Løyve til privat gravstad for urne (sf:privat-gravsted)",
-   "tekst": "Oppgaven er sentralisert til ett embete etter hovedinstruksen (utenfor korpus). Står sentraliseringen, er nasjonalt_lik riktig etter definisjonen.",
+   "tekst": "Oppgaven er sentralisert til ett embete etter hovedinstruksen (utenfor korpus). Står sentraliseringen, er nasjonalt_lik riktig etter definisjonen. Nivået for ei sentralisert «kan»-oppgåve: definisjonen seier at eitt embete for heile landet ikkje er variasjon, men nasjonalt_lik føreset elles rettskrav. J1 og J2 var ueinige.",
    "kilde": "rettingsrunden"
   },
   {
@@ -6470,7 +6469,7 @@
   },
   {
    "tema": "Løyve til anna fiske etter anadrom laksefisk og til uttak av rømd oppdrettsfisk; lokale fiskereglar (sf:laksefiske)",
-   "tekst": "Dei regionale reglane etter forskrifta for vassdrag § 7 kan vere ei eiga oppgåve, men er ikkje ei teneste til ein brukar.",
+   "tekst": "Dei regionale reglane etter forskrifta for vassdrag § 7 kan vere ei eiga oppgåve, men er ikkje ei teneste til ein brukar. Nivået: J1 meiner regionalt skjønn fordi løyvet er eit «kan»-vedtak og § 7 ikkje gir forskrift om vilkåra for løyvet; J2 meiner regional forskrift mogleg fordi § 7 andre og tredje ledd gir regionale reglar for fiskarane i målgruppa. Ikkje endra; masteren omfattar § 7.",
    "kilde": "rettingsrunden"
   },
   {
@@ -6542,8 +6541,8 @@
   "hjemmel_usikker": 3,
   "mastere_uten_skjema": 20,
   "per_niva": {
-   "nasjonalt_lik": 29,
-   "lokalt_skjonn": 24,
+   "nasjonalt_lik": 30,
+   "lokalt_skjonn": 23,
    "lokal_forskrift_pakrevd": 1,
    "lokal_forskrift_mulig": 2
   },

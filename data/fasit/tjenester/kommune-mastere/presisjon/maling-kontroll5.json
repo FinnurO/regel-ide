@@ -1,0 +1,139 @@
+{
+ "runde": "kontroll5",
+ "dato": "2026-12-25",
+ "regel": "Riktig = begge agentene sier riktig; usikker teller som feil.",
+ "beskrivelse": "Kontrollmåling, ikke tilfeldig: kommunemasterne som var rettet etter en måling. Endrer ikke regelpresisjonen.",
+ "gjaldt": {
+  "n": 7,
+  "begge_riktig": 4
+ },
+ "alle_dimensjoner": {
+  "hjemmel": 4,
+  "niva": 6,
+  "formal_resultat": 2,
+  "n_per_dimensjon": 6
+ },
+ "per_master": {
+  "bolig-tilskudd": {
+   "gjaldt": [
+    "hjemmel"
+   ],
+   "hjemmel": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "niva": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "j1": "feil",
+    "j2": "feil",
+    "begge_riktig": false
+   }
+  },
+  "ho-skolehelse": {
+   "gjaldt": [
+    "niva"
+   ],
+   "hjemmel": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "niva": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "j1": "feil",
+    "j2": "feil",
+    "begge_riktig": false
+   }
+  },
+  "lb-konsesjon": {
+   "gjaldt": [
+    "formal_resultat"
+   ],
+   "hjemmel": {
+    "j1": "feil",
+    "j2": "feil",
+    "begge_riktig": false
+   },
+   "niva": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   }
+  },
+  "lb-skogfond": {
+   "gjaldt": [
+    "formal_resultat"
+   ],
+   "hjemmel": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "niva": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   }
+  },
+  "lb-vernskog": {
+   "gjaldt": [
+    "hjemmel",
+    "formal_resultat"
+   ],
+   "hjemmel": {
+    "j1": "usikker",
+    "j2": "riktig",
+    "begge_riktig": false
+   },
+   "niva": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "j1": "riktig",
+    "j2": "feil",
+    "begge_riktig": false
+   }
+  },
+  "mhv-klage": {
+   "gjaldt": [
+    "formal_resultat"
+   ],
+   "hjemmel": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "niva": {
+    "j1": "riktig",
+    "j2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "j1": "feil",
+    "j2": "feil",
+    "begge_riktig": false
+   }
+  }
+ }
+}

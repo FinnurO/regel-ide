@@ -132,13 +132,13 @@
     "over_terskel": true
    },
    "skjemakobling": {
-    "runde": "4",
-    "riktige": 111,
-    "n": 120,
-    "presisjon": 0.925,
+    "runde": "5",
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
     "wilson95": [
-     0.864,
-     0.96
+     0.886,
+     0.991
     ],
     "over_terskel": true
    }
@@ -735,7 +735,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": null,
+   "uklarhet_rettingsrunden": "Måling 5 (I1 og I2 einige): «Overgangsskjema om behov for tilrettelegging» (Finnmark) overfører informasjon frå grunnskolen om elevar med ulike behov (oppll. § 9-5), og er ikkje søknad etter §§ 11-4 og 11-5. Ikkje retta før neste runde.",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -882,19 +882,23 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Sikre at elevar i vidaregåande opplæring og vaksne deltakarar med lang skoleveg, eller som treng skyss på grunn av funksjonsnedsetjing, skade eller sjukdom, kjem seg gratis til og frå opplæringa; fylkeskommunen organiserer også grunnskoleskyssen som kommunen ikkje sjølv har ansvaret for.",
-   "resultat": "Vedtak om skyss, tilrettelagd skyss eller skyssgodtgjersle.",
+   "formal": "Sikre at elevar i grunnskolen og vidaregåande opplæring og deltakarar i opplæring for vaksne som bur langt frå skolen, treng båttransport eller treng skyss på grunn av nedsett funksjonsevne, skade eller sjukdom, kjem seg gratis og forsvarleg til og frå opplæringa (oppll. §§ 4-1, 9-1, 21-1 og 28-7 første ledd). Skyss i grunnskolen på grunn av særleg farleg eller vanskeleg skoleveg er kommunen sitt ansvar.",
+   "resultat": "Vedtak om skyss, tilrettelagd skyss eller skyssgodtgjersle, og for elevar i vidaregåande opplæring reisefølgje og tilsyn.",
    "malgruppe": [
+    "elevar i grunnskolen",
     "elevar i vidaregåande opplæring",
-    "elevar i grunnskolen (skyss som fylkeskommunen organiserer)",
     "deltakarar i opplæring for vaksne"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "oppll. § 4-1, § 9-1, § 28-7 første ledd; opplæringsforskrifta § 8-1; § 9-2 (reisefølgje og tilsyn), § 21-1 tredje ledd (skyss for vaksne); statsforvaltaren kan gi pålegg ved usemje (§ 28-7 fjerde ledd)",
+   "hjemmel_tekst": "oppll. § 28-7 første og andre ledd, jf. § 4-1 (grunnskolen, unnateke særleg farleg eller vanskeleg skoleveg, som kommunen har ansvaret for), § 4-3 første og andre ledd (forsvarleg skyss), § 9-1, § 9-2 (reisefølgje og tilsyn), § 21-1 første til tredje ledd og § 21-3 første og andre ledd (opplæring for vaksne); opplæringsforskrifta § 8-1 og § 8-2 (rabattordning); statsforvaltaren kan gi pålegg ved usemje (§ 28-7 fjerde ledd)",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
      "eid": "§4-1"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§4-3"
     },
     {
      "kilde": "lov-2023-06-09-30",
@@ -910,20 +914,28 @@
     },
     {
      "kilde": "lov-2023-06-09-30",
+     "eid": "§21-3"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
      "eid": "§28-7"
     },
     {
      "kilde": "forskrift-2024-06-03-900",
      "eid": "§8-1"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§8-2"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
    "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
-    "hjemmel_lokal_forskrift": null,
+    "niva": "lokal_forskrift_mulig",
+    "etikett": "regional forskrift mulig",
+    "hjemmel_lokal_forskrift": "Opplæringsforskrifta § 8-2 første ledd, jf. oppll. § 9-1 femte ledd: for område med godt utbygd kollektivtilbod kan fylkeskommunen gi forskrift om ei rabattordning med subsidierte reisekort for ungdom framfor gratis skyss eller full skyssgodtgjersle. Det avgjer innhaldet i retten, ikkje berre prisen.",
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -942,32 +954,32 @@
    ],
    "merknader": [
     "Kommunen har ansvaret ved særleg farleg eller vanskeleg skoleveg (§ 28-7); lokale skyssreglement er retningsliner, ikkje forskrift.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. §§ 4-1, 9-1, 9-2 og 21-1 gir rett til skyss når nasjonale vilkår (avstand, farleg veg, funksjonsnedsetjing) er oppfylte, og § 28-7 legg plikta på fylkeskommunen. Det finst ingen heimel for regional forskrift, og «særleg farleg eller vanskeleg» er rettsbruksskjønn, ikkje fritt skjønn; lokale skyssreglement er retningsliner. Nivået blir nasjonalt_lik. §§ 9-2 og 21-1 står i hjemmelteksten, men mangla i kontrolllista. Begge måleagentene i måling 2: retten ved farleg eller vanskeleg skoleveg gjeld berre grunnskolen (oppll. § 4-1 andre ledd), og den oppfyller kommunen (§ 28-7 første ledd andre punktum). Formålet var for vidt."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. §§ 4-1, 9-1, 9-2 og 21-1 gir rett til skyss når nasjonale vilkår (avstand, farleg veg, funksjonsnedsetjing) er oppfylte, og § 28-7 legg plikta på fylkeskommunen. Det finst ingen heimel for regional forskrift, og «særleg farleg eller vanskeleg» er rettsbruksskjønn, ikkje fritt skjønn; lokale skyssreglement er retningsliner. Nivået blir nasjonalt_lik. §§ 9-2 og 21-1 står i hjemmelteksten, men mangla i kontrolllista. Begge måleagentene i måling 2: retten ved farleg eller vanskeleg skoleveg gjeld berre grunnskolen (oppll. § 4-1 andre ledd), og den oppfyller kommunen (§ 28-7 første ledd andre punktum). Formålet var for vidt. Kontrollmåling 5 (J1 og J2 einige på alle tre): hjemmelen mangla § 21-1 første og andre ledd (førebuande opplæring for vaksne, som fylkeskommunen skal oppfylle etter § 28-7 første ledd) og § 28-7 andre ledd; J2 la til § 4-3 og § 21-3 (forsvarleg skyss) og forskrifta § 8-2. Nivået er regional forskrift mogleg etter forskrifta § 8-2 første ledd, jf. § 9-1 femte ledd (begge). Formålet sa at fylkeskommunen «organiserer» grunnskoleskyssen, men etter § 28-7 første ledd skal han oppfylle retten (begge); båttransport og reisefølgje og tilsyn mangla."
    ],
    "jurist_funn": [
     "FK-04"
    ],
    "maling": {
     "hjemmel": {
-     "status": "sikker",
-     "runde": "2",
+     "status": "usikker",
+     "runde": "5",
      "i_utvalget": true,
-     "begge_riktig": true,
-     "rettet_etter_malingen": false
+     "begge_riktig": false,
+     "rettet_etter_malingen": true
     },
     "formal_resultat": {
      "status": "usikker",
-     "runde": "2",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": false,
      "rettet_etter_malingen": true
     },
     "niva": {
      "status": "usikker",
-     "runde": "3",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": false,
-     "rettet_etter_malingen": false
+     "rettet_etter_malingen": true
     }
    },
    "skjema": 4,
@@ -1883,7 +1895,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": null,
+   "uklarhet_rettingsrunden": "Måling 5 (I1 og I2 einige): skjemaet «Samarbeidsavtale som Læreplassgarantist» (Nordland) er ein frivillig avtale om læreplassar, ikkje søknad om godkjenning som lærebedrift (oppll. § 7-5); det høyrer heller til rekruttering av lærebedrifter (§ 7-7). Ikkje retta før neste runde; ingen master passar i dag.",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -4661,8 +4673,8 @@
    "tittel": "Klarering av lokalitet for akvakultur",
    "gjenbruk": null,
    "omrade": "Havbruk",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
@@ -4672,7 +4684,7 @@
     "akvakulturverksemder (søkjarar om klarering av lokalitet)"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "akvakulturloven § 6 (andre ledd: forskrift om kva søknader fylkeskommunane behandlar), § 15 og § 16; laksetildelingsforskriften § 3-1 (søknaden blir behandla av fylkeskommunen), § 8-1, § 8-3 og § 8-10; andre arter-forskriften § 7 og § 9",
+   "hjemmel_tekst": "akvakulturloven § 6 (første ledd: «kan ... gi tillatelse ... dersom»; andre ledd: forskrift om kva søknader fylkeskommunane behandlar), § 15 og § 16; laksetildelingsforskriften § 3-1 (søknaden blir behandla av fylkeskommunen), § 8-1, § 8-3 og § 8-10; andre arter-forskriften § 4 tredje ledd, § 7 og § 9",
    "hjemler": [
     {
      "kilde": "lov-2005-06-17-79",
@@ -4700,6 +4712,10 @@
     },
     {
      "kilde": "forskrift-2004-12-22-1799",
+     "eid": "§4"
+    },
+    {
+     "kilde": "forskrift-2004-12-22-1799",
      "eid": "§7"
     },
     {
@@ -4709,7 +4725,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast. Pliktarten står som plikt; skjønnet taler for kompetanse (avgjørelse 3).",
+   "uklarhet_rettingsrunden": "Pliktarten er kompetanse etter kontrollmåling 5: begge juristagentene sa at § 8-3 og akvakulturloven § 6 («kan … dersom») og arealavveginga i § 16 gir fritt skjønn utan rettskrav (Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518). Forarbeida er ikkje i korpuset.",
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -4724,7 +4740,8 @@
    "klynger": [],
    "ytre_lister": [],
    "merknader": [
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Bærande er kravet om klarering (laksetildelingsforskriften § 8-1) og vilkåra (§ 8-3, andre arter-forskriften § 7); at fylkeskommunen er mynde følgjer av § 3-1 og andre arter-forskriften § 9, med heimel i akvakulturloven § 6 andre ledd. § 8-2 berre viser til § 3-1. Formålet gjentok resultatet; akvakulturloven §§ 1, 15, 16. Begge måleagentene i måling 3: lokalitet «kan» klareres etter en avveining av arealinteresser (laksetildelingsforskriften § 8-3, akvakulturloven § 16); søkeren har ikke rettskrav."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Bærande er kravet om klarering (laksetildelingsforskriften § 8-1) og vilkåra (§ 8-3, andre arter-forskriften § 7); at fylkeskommunen er mynde følgjer av § 3-1 og andre arter-forskriften § 9, med heimel i akvakulturloven § 6 andre ledd. § 8-2 berre viser til § 3-1. Formålet gjentok resultatet; akvakulturloven §§ 1, 15, 16. Begge måleagentene i måling 3: lokalitet «kan» klareres etter en avveining av arealinteresser (laksetildelingsforskriften § 8-3, akvakulturloven § 16); søkeren har ikke rettskrav. Kontrollmåling 5 (J1 og J2 einige): paragrafane er rette, men pliktarten er kompetanse. Akvakulturloven § 6 første ledd og laksetildelingsforskriften § 8-3 seier «kan ... dersom», og § 16 krev ei skjønnsmessig avveging; søkjaren har ikkje rettskrav (J2: Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518 (2019), https://www.sjorettsfondet.no/asset/journal/2019/518/Marius-518.pdf). Same pliktart som fk:akvakultur. J2 la til andre arter-forskriften § 4 tredje ledd.",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-12",
@@ -4732,25 +4749,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "sikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
-     "rettet_etter_malingen": false
-    },
-    "formal_resultat": {
-     "status": "sikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
-     "rettet_etter_malingen": false
-    },
-    "niva": {
      "status": "usikker",
-     "runde": "3",
+     "runde": "5",
      "i_utvalget": true,
      "begge_riktig": false,
      "rettet_etter_malingen": true
+    },
+    "formal_resultat": {
+     "status": "sikker",
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
+    },
+    "niva": {
+     "status": "sikker",
+     "runde": "5",
+     "i_utvalget": true,
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 0,
@@ -5808,8 +5825,18 @@
    "kilde": "rettingsrunden"
   },
   {
+   "tema": "Fysisk tilrettelegging, hjelpemiddel og personleg assistanse i vidaregåande opplæring (fk:vgo-tilrettelegging)",
+   "tekst": "Måling 5 (I1 og I2 einige): «Overgangsskjema om behov for tilrettelegging» (Finnmark) overfører informasjon frå grunnskolen om elevar med ulike behov (oppll. § 9-5), og er ikkje søknad etter §§ 11-4 og 11-5. Ikkje retta før neste runde.",
+   "kilde": "rettingsrunden"
+  },
+  {
    "tema": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod) (fk:vgo-overgang)",
    "tekst": "§ 9-7 (tilbod om meir grunnskoleopplæring, «kan») manglar no som eigen kompetanse-master for fylkeskommunen. Lova seier ikkje noko om omfang eller innhald i tilbodet; ein kan hevde at utforminga gir reelt skjønn. Vurdert som nasjonalt_lik fordi plikta og målgruppa er bundne.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor) (fk:laerebedrift)",
+   "tekst": "Måling 5 (I1 og I2 einige): skjemaet «Samarbeidsavtale som Læreplassgarantist» (Nordland) er ein frivillig avtale om læreplassar, ikkje søknad om godkjenning som lærebedrift (oppll. § 7-5); det høyrer heller til rekruttering av lærebedrifter (§ 7-7). Ikkje retta før neste runde; ingen master passar i dag.",
    "kilde": "rettingsrunden"
   },
   {
@@ -5859,7 +5886,7 @@
   },
   {
    "tema": "Klarering av lokalitet for akvakultur (fk:akvakultur-lokalitet)",
-   "tekst": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast. Pliktarten står som plikt; skjønnet taler for kompetanse (avgjørelse 3).",
+   "tekst": "Pliktarten er kompetanse etter kontrollmåling 5: begge juristagentene sa at § 8-3 og akvakulturloven § 6 («kan … dersom») og arealavveginga i § 16 gir fritt skjønn utan rettskrav (Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518). Forarbeida er ikkje i korpuset.",
    "kilde": "rettingsrunden"
   },
   {
@@ -5914,10 +5941,10 @@
   }
  ],
  "teller": {
-  "lovpalagte": 34,
-  "lovpalagte_mot_innbyggere_virksomheter": 34,
+  "lovpalagte": 33,
+  "lovpalagte_mot_innbyggere_virksomheter": 33,
   "lovpalagte_mot_kommunene": 0,
-  "kompetanser": 20,
+  "kompetanser": 21,
   "kompetanser_mot_kommunene": 0,
   "tilleggstyper": 11,
   "klager_som_handling": 0,
@@ -5927,8 +5954,8 @@
   "mastere_uten_skjema": 16,
   "per_niva": {
    "lokal_forskrift_pakrevd": 2,
-   "lokal_forskrift_mulig": 10,
-   "nasjonalt_lik": 27,
+   "lokal_forskrift_mulig": 11,
+   "nasjonalt_lik": 26,
    "lokalt_skjonn": 15
   },
   "per_myndighetskilde": {

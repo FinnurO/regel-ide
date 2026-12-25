@@ -1,6 +1,6 @@
 {
  "beskrivelse": "Navnet i hjemmelteksten → ELI i korpuset, slått opp av slaa_opp_lover.py (bare SELECT). Uløste navn har null eller flere treff.",
- "db": "regelide_test",
+ "db": "regelide",
  "lover": {
   "akuttmedisinforskriften": {
    "eli": "https://lovdata.no/eli/forskrift/2015/03/20/231/nor",
@@ -73,6 +73,10 @@
   "folkehelseloven": {
    "eli": "https://lovdata.no/eli/lov/2011/06/24/29/nor",
    "tittel": "Lov om folkehelsearbeid (folkehelseloven)"
+  },
+  "forskrift 8. desember 2003 nr. 1479": {
+   "eli": "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor",
+   "tittel": "Forskrift om overføring av myndighet til kommunen, statsforvalteren, Landbruksdirektoratet og Direktoratet for mineralforvaltning etter konsesjonsloven, jordlova og odelsloven"
   },
   "forskrift for badeanlegg": {
    "eli": "https://lovdata.no/eli/forskrift/1996/06/13/592/nor",

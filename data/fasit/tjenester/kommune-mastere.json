@@ -145,6 +145,7 @@
   "forskrift-2002-06-26-922": "https://lovdata.no/eli/forskrift/2002/06/26/922/nor",
   "forskrift-2003-04-25-486": "https://lovdata.no/eli/forskrift/2003/04/25/486/nor",
   "forskrift-2003-12-08-1434": "https://lovdata.no/eli/forskrift/2003/12/08/1434/nor",
+  "forskrift-2003-12-08-1479": "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor",
   "forskrift-2004-02-04-447": "https://lovdata.no/eli/forskrift/2004/02/04/447/nor",
   "forskrift-2004-02-04-448": "https://lovdata.no/eli/forskrift/2004/02/04/448/nor",
   "forskrift-2004-06-01-930": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
@@ -5175,7 +5176,7 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "ytelse",
-   "formal": "Fremme helse hos skoleelever og ungdom.",
+   "formal": "Fremme psykisk og fysisk helse og gode sosiale og miljømessige forhold, forebygge sykdom og skader, utjevne sosiale helseforskjeller og forebygge, avdekke og avverge vold, overgrep og omsorgssvikt hos elever og ungdom (forskrift om helsestasjons- og skolehelsetjenesten § 1).",
    "resultat": "Lavterskeltilbud i skolen og for ungdom.",
    "malgruppe": [
     "Elever og ungdom til 20 år"
@@ -5215,17 +5216,28 @@
      "maling": "hjemmelsrunden 2026-12-24"
     },
     "niva": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
      "i_utvalget": true,
      "maling": "nivårunde 2 2026-12-25",
-     "grunn": "Rettet etter målingen i nivårunde 2; ikke målt på nytt."
+     "grunn": "Rettet etter en tidligere måling; i kontrollmåling 5 (2026-12-25) sa begge juristagentene riktig.",
+     "kontroll5": {
+      "j1": "riktig",
+      "j2": "riktig",
+      "begge_riktig": true
+     }
     },
     "formal_resultat": {
-     "status": "sikker",
+     "status": "usikker",
      "kontrollert": false,
      "i_utvalget": false,
-     "maling": "nivårunden 2026-12-25"
+     "maling": "nivårunden 2026-12-25",
+     "grunn": "Rettet etter kontrollmåling 5 (2026-12-25); ikke målt på nytt.",
+     "kontroll5": {
+      "j1": "feil",
+      "j2": "feil",
+      "begge_riktig": false
+     }
     }
    },
    "hjemmel_usikker": null,
@@ -5247,8 +5259,9 @@
    },
    "merknader": [
     "Rettet etter målingen i nivårunde 2 (2026-12-25): begge måleagentene mente at omfanget fastsettes av kommunen innenfor «nødvendige» tjenester (hol § 3-1), altså lokalt_skjonn, som for de andre helse- og omsorgstjenestene. Ikke målt på nytt.",
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at nivået (lokalt skjønn) er riktig. Begge sa at formålet var for snevert etter forskriftens § 1; det er rettet.",
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
-    "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
+    "Kontrollmåling 5 (2026-12-25): variasjonsnivået var rettet etter en tidligere måling, og begge juristagentene sa riktig (to juristagenter, KI)."
    ],
    "skjema": 0,
    "kommuner_med_skjema": 0
@@ -6509,10 +6522,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "ytelse",
-   "formal": "Hjelpe vanskeligstilte å etablere seg eller tilpasse boligen.",
+   "formal": "Hjelpe vanskeligstilte på boligmarkedet med lav inntekt å etablere seg i egen bolig (bustøttelova § 14), og hjelpe personer som har eller vil få behov for tilpasset bolig, også eldre som vil bo hjemme, å finansiere nødvendig tilpasning (§ 15).",
    "resultat": "Tilskudd.",
    "malgruppe": [
-    "Vanskeligstilte og personer med funksjonsnedsettelse"
+    "Vanskeligstilte på boligmarkedet med lav inntekt (bustøttelova § 14)",
+    "Husstander der noen har eller vil få behov for tilpasset bolig, også eldre (§ 15)"
    ],
    "hjemmel_tekst": "bustøttelova § 14, § 15",
    "hjemler": [
@@ -6532,7 +6546,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunen avgjør om det skal gis tilskudd og hvor stort det skal være, innenfor rammen fra Husbanken og egne prioriteringer (Husbankens veiledere; ingen rettskrav).",
+    "lokalt_skjonn": "Kommunen avgjør om det skal gis tilskudd og hvor stort det skal være («kan», bustøttelova § 14 første ledd og § 15 første ledd), innenfor egne budsjettmidler og prioriteringer; ingen rettskrav. Siden 2020 er midlene en del av rammetilskuddet til kommunene (husbanken.no).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -6545,26 +6559,43 @@
    "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
      "i_utvalget": true,
      "maling": "hjemmelsrunden 2026-12-24",
-     "grunn": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at ordningen ble lagt til kommunene fra 2020 og lovfestet i bustøttelova § 14 (etablering) og § 15 (tilpasning) («Kommunen kan etter søknad gje tilskot»), ikke Husbankens retningslinjer. Hjemmelen står nå i korpuset, men er ikke målt på nytt."
+     "kontroll5": {
+      "j1": "riktig",
+      "j2": "riktig",
+      "begge_riktig": true
+     },
+     "grunn": "Rettet etter en tidligere måling; i kontrollmåling 5 (2026-12-25) sa begge juristagentene riktig."
     },
     "niva": {
-     "status": "sikker",
+     "status": "usikker",
      "kontrollert": false,
      "i_utvalget": false,
-     "maling": "nivårunde 2 2026-12-25"
+     "maling": "nivårunde 2 2026-12-25",
+     "grunn": "Rettet etter kontrollmåling 5 (2026-12-25); ikke målt på nytt.",
+     "kontroll5": {
+      "j1": "riktig",
+      "j2": "riktig",
+      "begge_riktig": true
+     }
     },
     "formal_resultat": {
-     "status": "sikker",
+     "status": "usikker",
      "kontrollert": true,
      "i_utvalget": true,
-     "maling": "nivårunden 2026-12-25"
+     "maling": "nivårunden 2026-12-25",
+     "grunn": "Rettet etter kontrollmåling 5 (2026-12-25); ikke målt på nytt.",
+     "kontroll5": {
+      "j1": "feil",
+      "j2": "feil",
+      "begge_riktig": false
+     }
     }
    },
-   "hjemmel_usikker": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at ordningen ble lagt til kommunene fra 2020 og lovfestet i bustøttelova § 14 (etablering) og § 15 (tilpasning) («Kommunen kan etter søknad gje tilskot»), ikke Husbankens retningslinjer. Hjemmelen står nå i korpuset, men er ikke målt på nytt.",
+   "hjemmel_usikker": null,
    "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
@@ -6584,9 +6615,9 @@
    },
    "merknader": [
     "Hjemmelsrunden 2026-12-24 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning.",
-    "Hjemmelen er usikker: Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at ordningen ble lagt til kommunene fra 2020 og lovfestet i bustøttelova § 14 (etablering) og § 15 (tilpasning) («Kommunen kan etter søknad gje tilskot»), ikke Husbankens retningslinjer. Hjemmelen står nå i korpuset, men er ikke målt på nytt.",
-    "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
-    "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at hjemmelen (bustøttelova § 14 og § 15) er riktig, så den er ikke lenger usikker. Begge sa at formålet og målgruppen var for snevre for § 15 (tilpasning gjelder også eldre og er ikke avgrenset til vanskeligstilte), og begge påpekte at «innenfor rammen fra Husbanken» er utdatert. Formål, målgruppe og teksten om lokalt skjønn er rettet; nivået er uendret.",
+    "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
+    "Kontrollmåling 5 (2026-12-25): hjemmelen var rettet etter en tidligere måling, og begge juristagentene sa riktig (to juristagenter, KI)."
    ],
    "skjema": 40,
    "kommuner_med_skjema": 36
@@ -11704,7 +11735,7 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tilsyn",
    "type": "myndighetsutovelse",
-   "formal": "Følge opp forhold som kan skade helsen.",
+   "formal": "Beskytte befolkningen mot faktorer i miljøet som direkte eller indirekte kan ha negativ innvirkning på helsen, slik at virksomheter og eiendommer ikke medfører fare for helseskade eller helsemessig ulempe (folkehelseloven § 1 andre ledd og § 8; forskrift om miljørettet helsevern § 1).",
    "resultat": "Avklaring av klagen, og eventuelt pålegg om retting overfor den ansvarlige.",
    "malgruppe": [
     "Alle innbyggere"
@@ -11766,7 +11797,12 @@
      "kontrollert": false,
      "i_utvalget": true,
      "maling": "nivårunden 2026-12-25",
-     "grunn": "Rettet etter målingen; ikke målt på nytt."
+     "grunn": "Rettet etter kontrollmåling 5 (2026-12-25); ikke målt på nytt.",
+     "kontroll5": {
+      "j1": "feil",
+      "j2": "feil",
+      "begge_riktig": false
+     }
     }
    },
    "hjemmel_usikker": null,
@@ -11787,6 +11823,7 @@
    },
    "merknader": [
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Måleagent C1: resultatet beskrev kommunens egen aktivitet. Ikke målt på nytt.",
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at formålet beskrev kommunens aktivitet, ikke hvorfor tjenesten finnes, og var snevrere enn loven. Det er rettet.",
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
    ],
@@ -12537,7 +12574,7 @@
    "malgruppe": [
     "Erververe av eiendom"
    ],
-   "hjemmel_tekst": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 fjerde ledd, § 12; forskrift om konsesjonsfrihet § 4",
+   "hjemmel_tekst": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 første og fjerde ledd, § 11, § 12; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet, unntatt konsesjon til selskaper med begrenset ansvar etter § 3 nr. 6, som statsforvalteren avgjør); forskrift om konsesjonsfrihet § 4",
    "hjemler": [
     {
      "kilde": "lov-2003-11-28-98",
@@ -12549,11 +12586,19 @@
     },
     {
      "kilde": "lov-2003-11-28-98",
-     "eid": "§9/ledd-4"
+     "eid": "§9"
+    },
+    {
+     "kilde": "lov-2003-11-28-98",
+     "eid": "§11"
     },
     {
      "kilde": "lov-2003-11-28-98",
      "eid": "§12"
+    },
+    {
+     "kilde": "forskrift-2003-12-08-1479",
+     "eid": "§1/ledd-1"
     },
     {
      "kilde": "forskrift-2003-12-08-1434",
@@ -12580,10 +12625,16 @@
    "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
-     "status": "sikker",
+     "status": "usikker",
      "kontrollert": false,
      "i_utvalget": false,
-     "maling": "hjemmelsrunden 2026-12-24"
+     "maling": "hjemmelsrunden 2026-12-24",
+     "grunn": "Rettet etter kontrollmåling 5 (2026-12-25); ikke målt på nytt.",
+     "kontroll5": {
+      "j1": "feil",
+      "j2": "feil",
+      "begge_riktig": false
+     }
     },
     "niva": {
      "status": "sikker",
@@ -12592,11 +12643,16 @@
      "maling": "nivårunde 2 2026-12-25"
     },
     "formal_resultat": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
      "i_utvalget": true,
      "maling": "nivårunden 2026-12-25",
-     "grunn": "Rettet etter målingen; ikke målt på nytt."
+     "grunn": "Rettet etter en tidligere måling; i kontrollmåling 5 (2026-12-25) sa begge juristagentene riktig.",
+     "kontroll5": {
+      "j1": "riktig",
+      "j2": "riktig",
+      "begge_riktig": true
+     }
     }
    },
    "hjemmel_usikker": null,
@@ -12615,8 +12671,9 @@
     "Forskriften etter § 7 er statlig, men gjelder én kommune.",
     "Forskriften om nedsatt konsesjonsgrense (konsesjonsloven § 7) er statlig, med lokalt virkeområde. Den må hentes som statlig forskrift per kommune.",
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet gjenga virkemiddelet, ikke formålet i § 1. Ikke målt på nytt.",
-    "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
-    "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at formål og resultat er riktige. Begge sa at hjemmelen manglet tildelingen til kommunen (konsesjonsloven § 2 første ledd legger myndigheten til Kongen; forskrift 8. desember 2003 nr. 1479 § 1 første ledd gir den til kommunen) og vurderingsreglene i § 9 første ledd og § 11. Det er lagt til.",
+    "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI).",
+    "Kontrollmåling 5 (2026-12-25): formål og resultat var rettet etter en tidligere måling, og begge juristagentene sa riktig (to juristagenter, KI)."
    ],
    "skjema": 60,
    "kommuner_med_skjema": 38
@@ -12800,12 +12857,12 @@
    "myndighetskilde": "delegert_statlig",
    "rolle": "melding",
    "type": "myndighetsutovelse",
-   "formal": "Verne skog som gir vern for annen skog eller mot naturskader (skogbrukslova § 12).",
+   "formal": "Verne skog som gir vern for annen skog eller mot naturskader, og sårbar skog opp mot fjellet eller ut mot havet som kan bli ødelagt ved feil skogbehandling (skogbrukslova § 12 første ledd).",
    "resultat": "Avklaring av hogsten etter melding til kommunen.",
    "malgruppe": [
     "Eiere av vernskog"
    ],
-   "hjemmel_tekst": "skogbrukslova § 12; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
+   "hjemmel_tekst": "skogbrukslova § 12 første og andre ledd; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
    "hjemler": [
     {
      "kilde": "lov-2005-05-27-31",
@@ -12838,7 +12895,12 @@
      "kontrollert": false,
      "i_utvalget": false,
      "maling": "hjemmelsrunden 2026-12-24",
-     "grunn": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at skogbrukslova § 12 bare gir statsforvalteren adgang til forskrift, og at meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften (https://www.landbruksdirektoratet.no/nb/skogbruk/ordninger-for-skogbruk/melde-om-hogst-i-vernskog). Forskriftene er ikke i korpuset, og rettingen er ikke målt på nytt. Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12."
+     "grunn": "Rettet etter en tidligere måling; i kontrollmåling 5 (2026-12-25) sa ikke begge juristagentene riktig.",
+     "kontroll5": {
+      "j1": "usikker",
+      "j2": "riktig",
+      "begge_riktig": false
+     }
     },
     "niva": {
      "status": "sikker",
@@ -12851,10 +12913,15 @@
      "kontrollert": false,
      "i_utvalget": true,
      "maling": "nivårunden 2026-12-25",
-     "grunn": "Rettet etter målingen; ikke målt på nytt."
+     "grunn": "Rettet etter kontrollmåling 5 (2026-12-25); ikke målt på nytt.",
+     "kontroll5": {
+      "j1": "riktig",
+      "j2": "feil",
+      "begge_riktig": false
+     }
     }
    },
-   "hjemmel_usikker": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at skogbrukslova § 12 bare gir statsforvalteren adgang til forskrift, og at meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften (https://www.landbruksdirektoratet.no/nb/skogbruk/ordninger-for-skogbruk/melde-om-hogst-i-vernskog). Forskriftene er ikke i korpuset, og rettingen er ikke målt på nytt. Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12.",
+   "hjemmel_usikker": "Kontrollmåling 5 2026-12-25: skogbrukslova § 12 andre ledd gir statsforvalteren adgang til forskrift med meldeplikt; meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften, som ikke er i korpuset. Én juristagent sa riktig ut fra kommunenes egne sider, den andre usikker (Landbruksdirektoratets rapport 2025 sier at statsforvalteren i utgangspunktet behandler meldingene, og kommunen må få oppgaven i forskriften). Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12.",
    "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
@@ -12868,7 +12935,8 @@
     "Juristen satte art «tilskudd»; trolig feil.",
     "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset.",
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: «bebyggelse» står ikke i § 12, og loven nevner bare meldeplikt, ikke godkjenning. Ikke målt på nytt.",
-    "Hjemmelen er usikker: Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at skogbrukslova § 12 bare gir statsforvalteren adgang til forskrift, og at meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften (https://www.landbruksdirektoratet.no/nb/skogbruk/ordninger-for-skogbruk/melde-om-hogst-i-vernskog). Forskriftene er ikke i korpuset, og rettingen er ikke målt på nytt. Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12.",
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): én juristagent sa at formålet manglet § 12 første ledd andre punktum (sårbar skog opp mot fjellet eller ut mot havet); det er lagt til. Begge sa at § 12 andre ledd (meldeplikt) bør stå i hjemmelen; det er lagt til.",
+    "Hjemmelen er usikker: Kontrollmåling 5 2026-12-25: skogbrukslova § 12 andre ledd gir statsforvalteren adgang til forskrift med meldeplikt; meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften, som ikke er i korpuset. Én juristagent sa riktig ut fra kommunenes egne sider, den andre usikker (Landbruksdirektoratets rapport 2025 sier at statsforvalteren i utgangspunktet behandler meldingene, og kommunen må få oppgaven i forskriften). Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12.",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
    ],
    "skjema": 26,
@@ -13234,11 +13302,16 @@
      "maling": "nivårunde 2 2026-12-25"
     },
     "formal_resultat": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
      "i_utvalget": true,
      "maling": "nivårunden 2026-12-25",
-     "grunn": "Rettet etter målingen; ikke målt på nytt."
+     "grunn": "Rettet etter en tidligere måling; i kontrollmåling 5 (2026-12-25) sa begge juristagentene riktig.",
+     "kontroll5": {
+      "j1": "riktig",
+      "j2": "riktig",
+      "begge_riktig": true
+     }
     }
    },
    "hjemmel_usikker": null,
@@ -13257,7 +13330,8 @@
    "merknader": [
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet var for snevert (forskriften § 1 og § 11). Ikke målt på nytt.",
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
-    "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
+    "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI).",
+    "Kontrollmåling 5 (2026-12-25): formål og resultat var rettet etter en tidligere måling, og begge juristagentene sa riktig (to juristagenter, KI)."
    ],
    "skjema": 10,
    "kommuner_med_skjema": 8
@@ -21450,6 +21524,16 @@
    "tekst": "Målingen (60 av 177, frø 20261241) ga 57 av 60 der begge måleagentene sa riktig (0,95; Wilson 95 % 0,86–0,98). Ikke riktig: gratis kjernetid (begge: hjemmelen bhl. § 20 første ledd gjelder pris, og retten er nasjonal; nivået er bindende og står, se «Bindende nivå: gratis kjernetid»), skolehelsetjenesten (begge: lokalt_skjonn fordi omfanget fastsettes innenfor «nødvendige» tjenester; rettet etter målingen og ikke målt på nytt; helsestasjon 0–5 år og svangerskaps- og barselomsorg står fortsatt som nasjonalt_lik, og om de skal følge etter, er ikke avgjort) og valg (én agent: kommunestyret kan vedta søndagsvalg og lengre åpningstid etter valgloven § 9-1 fjerde og femte ledd, altså mulig lokal regel; den andre regnet det som organisering; ikke endret). Begge nevnte melding om brannfarlige forhold (bevl. § 13 fjerde ledd) og barnehagens driftsgodkjenning som grensetilfeller."
   },
   {
+   "tema": "Kontrollmåling 5: tildelingen til kommunen i hjemmelteksten",
+   "kilde": "kontrollmåling 5 2026-12-26",
+   "tekst": "Begge juristagentene sa at hjemmelen for konsesjon manglet tildelingen til kommunen (konsesjonsloven § 2 første ledd legger myndigheten til Kongen; forskrift 8. desember 2003 nr. 1479 § 1 første ledd gir den til kommunen). Det er rettet. Jordlova-masterne (driveplikt, deling, omdisponering) bygger på samme forskrift, men tildelingen står bare som myndighetskilde «delegert_statlig», ikke i hjemmelteksten. De er ikke målt i kontrollmålingen og er ikke endret."
+  },
+  {
+   "tema": "Kontrollmåling 5: hjemmelen for vernskog",
+   "kilde": "kontrollmåling 5 2026-12-26",
+   "tekst": "Én juristagent sa riktig ut fra kommunenes egne sider (meldeplikt til kommunen, kommunen avgjør og kan sette vilkår); den andre usikker, fordi Landbruksdirektoratets rapport om forvaltning av vernskog (2025) sier at statsforvalteren i utgangspunktet behandler meldingene, og kommunen må få oppgaven i den regionale forskriften. Forskriftene er ikke i korpuset. Hjemmelen står som usikker."
+  },
+  {
    "tema": "Vann- og avløpsgebyr",
    "tekst": "Avlesning og registrering av vannmåler, fritak fra vann- og avløpsavgift og gebyrklager hører til gebyret, ikke til tilknytningen. Ingen master dekker VA-gebyr. Kjent feil fra målingen: «Registrering av vannmåler» står fortsatt på va-tilknytning og rettes i neste runde med ny måling.",
    "kilde": "skjemarunden"
@@ -21551,7 +21635,7 @@
    "ikke_tjeneste": 649
   },
   "lovpalagte_med_skjema": 139,
-  "hjemler_med_node": 363,
+  "hjemler_med_node": 365,
   "hjemler_uloste": 20,
   "storste_ikke_plasserte_klynger": {
    "k:skole-generell": 193,

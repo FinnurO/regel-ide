@@ -394,6 +394,34 @@ def malestatus(mid, maling, maling_hjemmel=None, hjemmel_usikker=None, maling_ni
     return ut
 
 
+DIM_NAVN = {"hjemmel": "hjemmelen", "niva": "variasjonsnivået", "formal_resultat": "formål og resultat"}
+
+
+def kontroll5(mid, ut, maling_k5, etter_k5):
+    """[Ny, måling 5 2026-12-25] Kontrollmåling 5 (presisjon/maling-kontroll5.json) av masterne som var rettet etter en måling. Ikke tilfeldig, så
+    den endrer ikke regelpresisjonen, bare statusen per master: en dimensjon som var rettet (gjaldt) og som begge juristagentene sa var riktig,
+    blir «sikker» når regelen holder terskelen. En dimensjon som er rettet etter kontrollmålingen (etter_kontroll5 i rettelser.json), er
+    «usikker» til den er målt på nytt, også når den var sikker før."""
+    if not ut or not maling_k5 or mid not in maling_k5["per_master"]:
+        return ut
+    pm = maling_k5["per_master"][mid]
+    for d in ("hjemmel", "niva", "formal_resultat"):
+        if d not in ut:
+            continue
+        if d in etter_k5:
+            ut[d] = {**ut[d], "status": "usikker", "grunn": "Rettet etter kontrollmåling 5 (2026-12-25); ikke målt på nytt.", "kontroll5": pm[d]}
+        elif d in pm["gjaldt"]:
+            ok = pm[d]["begge_riktig"]
+            ut[d] = {**ut[d], "kontroll5": pm[d]}
+            if ok:
+                ut[d]["status"] = "sikker"
+                ut[d]["grunn"] = "Rettet etter en tidligere måling; i kontrollmåling 5 (2026-12-25) sa begge juristagentene riktig."
+            else:
+                ut[d]["status"] = "usikker"
+                ut[d]["grunn"] = "Rettet etter en tidligere måling; i kontrollmåling 5 (2026-12-25) sa ikke begge juristagentene riktig."
+    return ut
+
+
 def myndighetskilde(tekst, lover):
     """lov_direkte, forskrift_tillagt eller delegert_statlig (juristrunden 2026-12-24). Delegert: jordlova, konsesjonsloven og skogbrukslova, der
     loven sier «departementet» og myndigheten er lagt til kommunen ved forskrift 8. desember 2003 nr. 1479. Forskrift: alle delene av hjemmelen
@@ -451,6 +479,9 @@ def main():
     # [Ny, nivårunde 2 2026-12-25] Ny måling av variasjonsnivået etter rettingsrunden i nivårunde 2.
     niva2fil = MAPPE / "presisjon" / "maling-niva2.json"
     maling_niva2 = json.loads(niva2fil.read_text(encoding="utf-8")) if niva2fil.exists() else None
+    # [Ny, måling 5 2026-12-25] Kontrollmåling av masterne som var rettet etter en måling (status per master, ikke regelpresisjon).
+    k5fil = MAPPE / "presisjon" / "maling-kontroll5.json"
+    maling_k5 = json.loads(k5fil.read_text(encoding="utf-8")) if k5fil.exists() else None
     kilder = {}
     mastere, ikke_mastere = [], []
     rm = rettelser.get("mastere", {})
@@ -497,7 +528,7 @@ def main():
             mh = maling_hjemmel["begge"]
             if r.get("hjemmel_usikker"):
                 merknader.append(f"Hjemmelen er usikker: {r['hjemmel_usikker']}")
-            elif mh["over_terskel"]:
+            elif mh["over_terskel"] and "hjemmel" not in r.get("etter_kontroll5", ()):
                 tall = [f"{x:.2f}".replace(".", ",") for x in (mh["presisjon"], *mh["wilson95"])]
                 merknader.append(f"Hjemmelen er målt sikker for lista {maling_hjemmel['dato']} (kommunemaster-hjemmel: {mh['riktige']}/{mh['n']} = "
                                  f"{tall[0]}, Wilson 95 % {tall[1]}–{tall[2]}; to juristagenter, KI).")
@@ -508,16 +539,24 @@ def main():
                 if navn == "niva" and maling_niva2:
                     continue  # [Ny, nivårunde 2] nivået følger den nye målingen under
                 mn = maling_niva["dimensjoner"][navn]["begge"]
-                if mn["over_terskel"] and navn not in r.get("etter_nivamaling", ()):
+                if mn["over_terskel"] and navn not in r.get("etter_nivamaling", ()) and navn not in r.get("etter_kontroll5", ()):
                     tall = [f"{x:.2f}".replace(".", ",") for x in (mn["presisjon"], *mn["wilson95"])]
                     merknader.append(f"{tekst} for lista {maling_niva['dato']} ({regel}: {mn['riktige']}/{mn['n']} = {tall[0]}, "
                                      f"Wilson 95 % {tall[1]}–{tall[2]}; to juristagenter, KI).")
         if maling_niva2:
             mn = maling_niva2["dimensjoner"]["niva"]["begge"]
-            if mn["over_terskel"] and not r.get("etter_niva2") and mid not in maling_niva2["dimensjoner"]["niva"]["ikke_riktig"]:
+            if (mn["over_terskel"] and not r.get("etter_niva2") and mid not in maling_niva2["dimensjoner"]["niva"]["ikke_riktig"]
+                    and "niva" not in r.get("etter_kontroll5", ())):
                 tall = [f"{x:.2f}".replace(".", ",") for x in (mn["presisjon"], *mn["wilson95"])]
                 merknader.append(f"Variasjonsnivået er målt sikkert for lista {maling_niva2['dato']} (kommunemaster-niva, nivårunde 2: {mn['riktige']}/"
                                  f"{mn['n']} = {tall[0]}, Wilson 95 % {tall[1]}–{tall[2]}; to juristagenter, KI).")
+        # [Ny, måling 5 2026-12-25] Utfallet av kontrollmåling 5 følger masteren inn i basen som merknad.
+        if maling_k5 and mid in maling_k5["per_master"]:
+            pm = maling_k5["per_master"][mid]
+            for d in pm["gjaldt"]:
+                if d not in r.get("etter_kontroll5", ()) and pm[d]["begge_riktig"]:
+                    merknader.append(f"Kontrollmåling 5 ({maling_k5['dato']}): {DIM_NAVN[d]} var rettet etter en tidligere måling, og begge "
+                                     "juristagentene sa riktig (to juristagenter, KI).")
         for under in ikke_mastere:
             if under.get("under") == mid:
                 merknader.append(f"Handling under denne masteren: {under['tittel']} ({under['grunn']})")
@@ -567,8 +606,8 @@ def main():
             "rettet_i_nivarunden": bool(r.get("rettet_i_nivarunden")),
             # [Ny, nivårunde 2 2026-12-25] Rettet i rettingsrunden i nivårunde 2 (nivarunde2/beslutninger.json), før den nye målingen.
             "rettet_i_nivarunde2": bool(r.get("rettet_i_nivarunde2")),
-            "maling": malestatus(mid, maling, maling_hjemmel, r.get("hjemmel_usikker"), maling_niva, r.get("etter_nivamaling", ()), maling_niva2,
-                                 bool(r.get("etter_niva2"))),
+            "maling": kontroll5(mid, malestatus(mid, maling, maling_hjemmel, r.get("hjemmel_usikker"), maling_niva, r.get("etter_nivamaling", ()),
+                                                maling_niva2, bool(r.get("etter_niva2"))), maling_k5, r.get("etter_kontroll5", ())),
             "hjemmel_usikker": r.get("hjemmel_usikker"),
             # [Ny, nivårunde 2 2026-12-25] Hjemmel utenfor korpuset som to juristagenter har kontrollert mot åpne kilder (presisjon/maling-hjemmel4.json).
             "hjemmel_kontrollert_apne_kilder": r.get("hjemmel_kontrollert_apne_kilder"),

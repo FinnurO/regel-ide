@@ -11,6 +11,9 @@ Tildelingen er den samme som i C# (kommune-mastere/tildeling.py, speilet i Kommu
 [Ny, oppfølgingen av #607 2026-12-25] Runde 4: skjemakoblingen etter mønsterrettingene, med nytt frø (583921) og 60 skjema PER GRUPPE (stratifisert,
 to uavhengige trekk), og en kontrollmåling av hjemmelen for de masterne som er rettet etter måling 3 (ikke tilfeldig: alle som er rettet; se
 KONTROLL nedenfor). Skriver utvalg-skjema-4.json og utvalg-mastere-4.json.
+[Ny, måling 5 2026-12-25] Runde 5: ny uavhengig måling av fylkeskommunenes skjemakobling etter rettingene M6–M12, med nytt frø 847263 (valgt og
+skrevet i repoet før trekningen, ikke brukt før) og 60 skjema bare for fylkeskommunene. I tillegg en kontrollmåling (ikke tilfeldig) av alle
+masterne som står som usikre fordi de er rettet etter en måling (KONTROLL5). Skriver utvalg-skjema-5.json og utvalg-mastere-5.json.
 """
 import json, random, sys
 from pathlib import Path
@@ -20,11 +23,14 @@ TJ = MAPPE.parents[1]
 sys.path.insert(0, str(TJ / 'kommune-mastere'))
 from tildeling import bygg_indeks, tildel  # noqa: E402
 
-FRO = {'1': (734211, 518377, ''), '2': (902157, 376640, '-2'), '3': (418093, 660251, '-3'), '4': (None, 583921, '-4')}
+FRO = {'1': (734211, 518377, ''), '2': (902157, 376640, '-2'), '3': (418093, 660251, '-3'), '4': (None, 583921, '-4'), '5': (None, 847263, '-5')}
 # [Ny, runde 4] Masterne som er rettet etter måling 3: de ti fra #607 (ni hos statsforvalterne og fk:veg-skilt, som nå er Statens vegvesens tjeneste
 # svv-serviceskilt i skiltforskriften.json) og to fra oppfølgingen (fk:dokumentasjon fikk § 9-49, sf:tvang-hol9 mistet klagedelen).
 KONTROLL = ['sf:forurensning-tillatelse', 'sf:avfallsanlegg', 'sf:melding-bransje', 'sf:tilsyn-forurensning', 'sf:verneomrade', 'sf:lovlighetskontroll',
             'sf:kommunal-garanti', 'sf:grensejustering', 'sf:kantvegetasjon', 'fk:dokumentasjon', 'sf:tvang-hol9']
+# [Ny, måling 5] Masterne som står som usikre i maling.json fordi de er rettet etter en måling (rettet_etter_malingen), lest før trekningen.
+KONTROLL5 = ['fk:akvakultur-lokalitet', 'fk:skoleskyss', 'sf:digital-gravferdsmelding', 'sf:laksefiske', 'sf:melding-bransje', 'sf:privat-gravsted',
+             'sf:teieplikt', 'sf:tvang-hol9', 'sf:utenlandske-treslag', 'sf:vergemal-voksen', 'sf:verneomrade']
 N = 60
 GRUPPER = [('fylkeskommune', 'fylkeskommune-mastere.json'), ('statsforvalter', 'statsforvalter-mastere.json')]
 
@@ -79,7 +85,38 @@ def runde4():
     print(f"Skjema: {len(ub)} ({pop_per}). Kontroll: {len(ua)} mastere.")
 
 
+def runde5():
+    """[Ny, måling 5] 60 skjema for fylkeskommunene (frø 847263) og kontrollutvalget KONTROLL5."""
+    _, FRO_B, SUFFIKS = FRO['5']
+    niva, fil = GRUPPER[0]
+    fasit = json.loads((TJ / fil).read_text(encoding='utf-8'))
+    indeks = bygg_indeks(fasit)
+    navn = {m['id']: m for m in fasit['mastere']} | {t['id']: t for t in fasit['tilleggstyper']}
+    pop = []
+    for s_ in json.loads((MAPPE.parent / f'skjema-{niva}.json').read_text(encoding='utf-8'))['skjema']:
+        mal, regel, _ = tildel(indeks, s_['handling_id'], s_['navn'], s_['klynge_id'])
+        if mal:
+            pop.append((s_, [navn[x] for x in mal], regel))
+    pop.sort(key=lambda x: (x[0]['handling_id'], x[0]['aktor_id']))
+    ub = [{'id': s_['handling_id'], 'gruppe': niva, 'skjemanavn': s_['navn'], 'url': s_.get('url'), 'regel': regel,
+           'tildelt': [{'id': t['id'], 'tittel': t['tittel'], 'lovpalagt': t.get('lovpalagt', False), 'formal': t.get('formal'),
+                        'hjemmel': t.get('hjemmel_tekst')} for t in mal]} for s_, mal, regel in random.Random(FRO_B).sample(pop, N)]
+    (MAPPE / f'utvalg-skjema{SUFFIKS}.json').write_text(json.dumps({'fro': FRO_B, 'n': len(ub), 'n_per_gruppe': N, 'populasjon': len(pop),
+        'populasjon_per_gruppe': {niva: len(pop)}, 'stratifisert': True, 'utvalg': ub}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    ua = []
+    for niva_, fil_ in GRUPPER:
+        f_ = json.loads((TJ / fil_).read_text(encoding='utf-8'))
+        ua += [kort(niva_, f_, m) for m in f_['mastere'] if m['id'] in KONTROLL5]
+    assert len(ua) == len(KONTROLL5), 'en master i kontrollutvalget finnes ikke'
+    (MAPPE / f'utvalg-mastere{SUFFIKS}.json').write_text(json.dumps({'fro': None, 'n': len(ua), 'populasjon': len(ua),
+        'populasjon_beskrivelse': 'Kontrollmåling, ikke tilfeldig: alle masterne som står som usikre fordi de er rettet etter en måling (maling.json).',
+        'utvalg': ua}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    print(f"Skjema: {len(ub)} av {len(pop)} ({niva}). Kontroll: {len(ua)} mastere.")
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == '5':
+        return runde5()
     if len(sys.argv) > 1 and sys.argv[1] == '4':
         return runde4()
     FRO_A, FRO_B, SUFFIKS = FRO[sys.argv[1] if len(sys.argv) > 1 else '1']
