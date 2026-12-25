@@ -1,0 +1,266 @@
+{
+  "del": "1",
+  "jurist": "a",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "kh001",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh002",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for en gruppe som er autorisasjonspliktig, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også på grunnlag av utenlandsk utdanning (bokstav b og c)."
+    },
+    {
+      "id": "kh003",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for en gruppe som er autorisasjonspliktig, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også på grunnlag av utenlandsk utdanning (bokstav b og c)."
+    },
+    {
+      "id": "kh004",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh005",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh006",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om tilskudd til spesielle miljøtiltak i jordbruket (FOR-2004-02-04-448) § 5 første ledd",
+      "grunnlag": "§ 6 er en saksbehandlingsregel om søknadsfrist, søknadsskjema og dokumentasjon. Selve tilskuddsordningen følger av §§ 4 og 5 (tilskudd til planlegging og til kulturlandskaps- og forurensningstiltak), med vilkår i § 3."
+    },
+    {
+      "id": "kh007",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for en gruppe som er autorisasjonspliktig, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også på grunnlag av utenlandsk utdanning (bokstav b og c)."
+    },
+    {
+      "id": "kh008",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh009",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh010",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh011",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for en gruppe som er autorisasjonspliktig, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også på grunnlag av utenlandsk utdanning (bokstav b og c)."
+    },
+    {
+      "id": "kh012",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk. Kortet oppgir SSB som ansvarlig, og det finnes ikke holdepunkter for annet grunnlag."
+    },
+    {
+      "id": "kh013",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Landingsforskriften § 14 pålegger mottaker og kjøper å overføre landings- og sluttseddelen straks etter undertegning, og den som lander ved landing i utlandet. Det er rapporteringsplikten for sedlene som utgjør registeret, mens § 8 regulerer utfyllingen."
+    },
+    {
+      "id": "kh014",
+      "hjemmel": "feil",
+      "riktig_hjemmel": "kringkastingsloven (LOV-1992-12-04-127) § 2-1 første ledd",
+      "grunnlag": "§ 2-11 gjelder opplysningsplikt overfor tilsynet og gir ikke grunnlag for å søke konsesjon. Konsesjonsplikten for kringkasting via konsesjonspliktige senderanlegg, herunder det digitale bakkenettet, følger av § 2-1 første ledd (jf. § 2-2 for selve senderanleggene)."
+    },
+    {
+      "id": "kh015",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 4 pålegger leverandører og radioforhandlere å registrere seg hos Nkom på fastsatt skjema, og angir innholdet i registreringen."
+    },
+    {
+      "id": "kh016",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "verdipapirfondloven (LOV-2011-11-25-44) § 2-1 første ledd",
+      "grunnlag": "§ 2-2 regulerer innholdet i og behandlingen av søknaden. Kravet om tillatelse fra Finanstilsynet for å drive verdipapirfondsforvaltning, som er det skjemaet søker om, følger av § 2-1 første ledd."
+    },
+    {
+      "id": "kh017",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 7-5-2 gir opplysningsplikt for den som formidler utleie av fast eiendom utenom digital plattform, som er nettopp det tredjepartsoppgaven gjelder."
+    },
+    {
+      "id": "kh018",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om Petroleumsregisteret (FOR-1997-06-19-618) § 2-3 første ledd",
+      "grunnlag": "Petroleumsloven § 6-1 oppretter registeret og gir forskriftshjemmel for meldeplikt. Plikten for rettighetshaver til å melde endringer til registerfører står i forskriften om Petroleumsregisteret § 2-3, mens § 4-2 regulerer innsending av dokumenter til registrering."
+    },
+    {
+      "id": "kh019",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "kringkastingsforskriften (FOR-1997-02-28-153) § 7-11 første ledd",
+      "grunnlag": "Kringkastingsloven § 2-11 er en generell opplysningsplikt overfor tilsynet. Den konkrete plikten for lokalradio- og lokalfjernsynskonsesjonærer til å sende årlig melding om virksomheten på digitalt skjema står i kringkastingsforskriften § 7-11 første ledd."
+    },
+    {
+      "id": "kh020",
+      "hjemmel": "feil",
+      "riktig_hjemmel": "skogbrukslova (LOV-2005-05-27-31) § 15 første ledd",
+      "grunnlag": "§ 11 gjelder meldeplikt for planlagt hogst og skogkulturtiltak etter vedtak fra kommunen og har ikke med skogfond eller tilskudd å gjøre. Bruk og utbetaling av skogfond følger av § 15 med forskrift om skogfond o.a. (FOR-2006-07-03-881), og tilskudd til skogkultur av forskrift om tilskudd til nærings- og miljøtiltak i skogbruket (FOR-2004-02-04-447)."
+    },
+    {
+      "id": "kh021",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": null,
+      "grunnlag": "Matloven § 14 gir en generell opplysningsplikt ved importkontroll, men plikten for den driftsansvarlige til å fylle ut og forhåndsmelde CHED følger av forordning (EU) 2017/625 artikkel 56, gjennomført i de norske forskriftene om offentlig kontroll ved grensekontroll. Den gjennomførende forskriftsbestemmelsen er ikke fastslått her."
+    },
+    {
+      "id": "kh022",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 4-6 pålegger AIF-forvaltere periodisk rapportering til Finanstilsynet om fondene de forvalter, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh023",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 7 første ledd bokstav f pålegger virksomheter som importerer sertifikatpliktige planter, å registrere seg hos Mattilsynet før oppstart, og annet ledd angir opplysningene."
+    },
+    {
+      "id": "kh024",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for en gruppe som er autorisasjonspliktig, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også på grunnlag av utenlandsk utdanning (bokstav b og c)."
+    },
+    {
+      "id": "kh025",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "klimakvoteloven (LOV-2004-12-17-99) § 14 første ledd",
+      "grunnlag": "§ 8 er bare en forskriftshjemmel for meldeplikt om planlagte endringer. Årlig utslippsrapportering følger av § 14 første ledd, og kravet om tillatelse av § 4a (jf. forurensningsloven § 11), med nærmere regler i klimakvoteforskriften."
+    },
+    {
+      "id": "kh026",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for en gruppe som er autorisasjonspliktig, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også på grunnlag av utenlandsk utdanning (bokstav b og c)."
+    },
+    {
+      "id": "kh027",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 7-10 første ledd bokstav b pålegger institusjoner som mottar betaling for pass og stell av barn, å gi skattemyndighetene opplysninger om foreldrenes kostnader."
+    },
+    {
+      "id": "kh028",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh029",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for en gruppe som er autorisasjonspliktig, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også på grunnlag av utenlandsk utdanning (bokstav b og c)."
+    },
+    {
+      "id": "kh030",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh031",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forurensningsloven § 49 gir opplysningsplikt etter pålegg, og pålegget treffes ved forskrift eller enkeltvedtak. Den løpende utslippsrapporteringen i EEH bygger på slike pålegg i tillatelser og forskrifter (for radioaktive utslipp jf. forskrift om forurensningslovens anvendelse på radioaktiv forurensning), og det konkrete grunnlaget er ikke fastslått."
+    },
+    {
+      "id": "kh032",
+      "hjemmel": "feil",
+      "riktig_hjemmel": null,
+      "grunnlag": "Verdipapirfondloven § 11-3 gjelder forvaltningsselskapers alminnelige opplysningsplikt og sier ingenting om klientmidler eller revisors uttalelse. Rapportering av revisors uttalelse om klientmidler har grunnlag i sektorregler, for eksempel forskrift om rapportering for forsikringsformidlingsforetak (FOR-2022-11-29-2044) § 3, men kortet sier ikke hvilken bransje skjemaet gjelder."
+    },
+    {
+      "id": "kh033",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 8-4 pålegger dem som er registrert etter særavgiftsloven, å levere skattemelding for særavgifter, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh034",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 11 gjør rapportering om kursvirksomheten til et vilkår for tilskudd og fastsetter rapporteringsplikt og frist for studieforbundene."
+    },
+    {
+      "id": "kh035",
+      "hjemmel": "feil",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forurensningsloven § 49 forutsetter pålegg fra forurensningsmyndigheten for gjøremål etter loven, mens skjemaet er en statistikkoppgave fra SSB. Grunnlaget er trolig statistikkloven § 10 eller, for kommunene, kommuneloven § 16-1 om rapportering til staten, men det kan ikke fastslås ut fra kortet."
+    },
+    {
+      "id": "kh036",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": null,
+      "grunnlag": "Sentralbankloven § 5-3 er en hjemmel for å pålegge opplysningsplikt overfor Norges Bank ved forskrift eller enkeltvedtak, og gir ikke i seg selv plikten. Kortet oppgir dessuten SSB som ansvarlig, og da kan statistikkloven § 10 være grunnlaget. Det konkrete grunnlaget er ikke fastslått."
+    },
+    {
+      "id": "kh037",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 5-2 første ledd pålegger arbeidsgiver å varsle Arbeidstilsynet og bekrefte skriftlig når en arbeidstaker omkommer eller blir alvorlig skadet ved en arbeidsulykke."
+    },
+    {
+      "id": "kh038",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh039",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh040",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh041",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh042",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkoppgave fra SSB, og statistikkloven § 10 første ledd gir plikten til å gi opplysninger etter pålegg fra SSB for offisiell statistikk."
+    },
+    {
+      "id": "kh043",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "skatteforvaltningsloven (LOV-2016-05-27-14) § 7-3 første ledd",
+      "grunnlag": "§ 7-3-4 første ledd regner opp innholdet i opplysningene om finansprodukter (blant annet utbytte og andre utbetalinger), men plikten til å gi opplysninger følger av skatteforvaltningsloven § 7-3. Etter den har banker og forsikringsforetak plikt til å gi opplysninger om utbetalinger, også om kundeutbytte."
+    }
+  ]
+}

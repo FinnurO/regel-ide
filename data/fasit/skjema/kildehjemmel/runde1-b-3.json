@@ -1,0 +1,266 @@
+{
+  "del": "3",
+  "jurist": "b",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "kh087",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Oppstillingsplanen samler regnskapstall fra filialer av utenlandske livsforsikringsselskaper til SSBs finansstatistikk."
+    },
+    {
+      "id": "kh088",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Innsamlingen brukes til å fastsette næringskode i SSBs bedrifts- og foretaksregister."
+    },
+    {
+      "id": "kh089",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som Sykepleier på grunnlag av utenlandsk utdanning, og helsepersonelloven § 48a første ledd gir rett til autorisasjon etter søknad, også for utdanning fra EØS og tredjeland. Sykepleier er en autorisert helsepersonellgruppe etter § 48."
+    },
+    {
+      "id": "kh090",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som Paramedisiner på grunnlag av utenlandsk utdanning, og helsepersonelloven § 48a første ledd gir rett til autorisasjon etter søknad, også for utdanning fra EØS og tredjeland. Paramedisiner er en autorisert helsepersonellgruppe etter § 48."
+    },
+    {
+      "id": "kh091",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Ressursforskriften § 18 pålegger rettighetshaver å rapportere bore- og brønnaktiviteter daglig til Sokkeldirektoratet, som er det DDRS-rapporteringen gjelder."
+    },
+    {
+      "id": "kh092",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-7-1 fastsetter at aksjeselskaper mv. skal gi opplysninger om aksjonærer etter §§ 7-7-2 og 7-7-3, i medhold av skatteforvaltningsloven § 7-7. Det er plikten aksjonærregisteroppgaven oppfyller."
+    },
+    {
+      "id": "kh093",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Ansettelsesbeviset dokumenterer arbeidsforhold ved registrering av EØS-borger med oppholdsrett etter § 112, og utlendingsloven § 117 andre ledd gir adgang til å kreve bekreftelse på ansettelse ved registreringen."
+    },
+    {
+      "id": "kh094",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som Ortopediingeniør på grunnlag av utenlandsk utdanning, og helsepersonelloven § 48a første ledd gir rett til autorisasjon etter søknad, også for utdanning fra EØS og tredjeland. Ortopediingeniør er en autorisert helsepersonellgruppe etter § 48."
+    },
+    {
+      "id": "kh095",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "kringkastingsforskriften (FOR-1997-02-28-153) § 1-3 andre ledd",
+      "grunnlag": "Melding om oppstart av kringkasting er registreringsmeldingen etter kringkastingsloven § 2-1 tredje ledd og kringkastingsforskriften § 1-3. Den generelle opplysningsplikten overfor tilsynet i § 2-11 er bare beslektet."
+    },
+    {
+      "id": "kh096",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Gjelder månedlig rapportering av utenrikshandel med skip og borerigger."
+    },
+    {
+      "id": "kh097",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om prøving og godkjenning av plantesorter (FOR-1999-10-01-1069) § 4a",
+      "grunnlag": "§ 6 er en saksbehandlingsregel om innsending av søknad om ny sort. Grunnlaget for å godkjenne tradisjonssorter av grønnsaker står i § 4a, særlig første og tredje ledd."
+    },
+    {
+      "id": "kh098",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "matloven (LOV-2003-12-19-124) § 7 andre ledd",
+      "grunnlag": "Skjemaet er melding/registrering av ny virksomhet i primærproduksjon og transport av fiskerivarer. Plikten følger av forskrifter om melding og registrering gitt i medhold av matloven § 7 andre ledd (næringsmiddelhygieneregelverket), ikke av den generelle opplysningsplikten i § 14."
+    },
+    {
+      "id": "kh099",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om fartøys meldeplikter etter havne- og farvannsloven (FOR-2015-12-21-1790) § 8 første ledd",
+      "grunnlag": "Havne- og farvannsloven § 39 er hjemmel for å pålegge meldeplikt i forskrift eller enkeltvedtak. Selve meldeplikten for fartøy og kravet om melding i SafeSeaNet Norway står i forskriften om fartøys meldeplikter (§§ 5 og 8 og kapitlene 2 til 4)."
+    },
+    {
+      "id": "kh100",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Årsstatistikken for Den norske kirke samles inn fra kirkelige enheter som opplysningspliktige."
+    },
+    {
+      "id": "kh101",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som Lege på grunnlag av utenlandsk utdanning, og helsepersonelloven § 48a første ledd gir rett til autorisasjon etter søknad, også for utdanning fra EØS og tredjeland. Lege er en autorisert helsepersonellgruppe etter § 48."
+    },
+    {
+      "id": "kh102",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Gjelder strukturstatistikk for næringslivet."
+    },
+    {
+      "id": "kh103",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Statens sentrale tjenestemannsregister samles inn av SSB fra statlige virksomheter."
+    },
+    {
+      "id": "kh104",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Kringkastingsforskriften § 1-3 andre ledd pålegger kringkastere, lokalkringkastere og tjenestetilbydere å registrere seg på fastsatt skjema hos Medietilsynet, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh105",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Nummerforskriften § 23 pålegger tilbydere med tildelte 8- og 12-sifrede nummerserier å rapportere bruken årlig til Nkom."
+    },
+    {
+      "id": "kh106",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som Klinisk ernæringsfysiolog på grunnlag av utenlandsk utdanning, og helsepersonelloven § 48a første ledd gir rett til autorisasjon etter søknad, også for utdanning fra EØS og tredjeland. Klinisk ernæringsfysiolog er en autorisert helsepersonellgruppe etter § 48."
+    },
+    {
+      "id": "kh107",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Beskrivelsen viser at opplysningene skal brukes til næringslivsstatistikk."
+    },
+    {
+      "id": "kh108",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Verdipapirhandelloven § 19-2 første ledd pålegger verdipapirforetak å gi Finanstilsynet de opplysninger som kreves om foretakets forretning og virksomhet, som er grunnlaget for den periodiske halvårsoppgaven."
+    },
+    {
+      "id": "kh109",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Gjelder strukturstatistikk for næringslivet."
+    },
+    {
+      "id": "kh110",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Arbeidsmiljøloven § 5-3 pålegger lege å melde yrkessykdom og arbeidsrelatert sykdom til Arbeidstilsynet, som er det meldingsskjemaet gjelder."
+    },
+    {
+      "id": "kh111",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som Helsesekretær på grunnlag av utenlandsk utdanning, og helsepersonelloven § 48a første ledd gir rett til autorisasjon etter søknad, også for utdanning fra EØS og tredjeland. Helsesekretær er en autorisert helsepersonellgruppe etter § 48."
+    },
+    {
+      "id": "kh112",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": null,
+      "grunnlag": "Kringkastingsloven § 2-11 er en generell opplysningsplikt overfor tilsynet. Plikten til å melde endringer i opplysninger om konsesjonær følger mer direkte av konsesjonsreglene og registreringsreglene i kringkastingsforskriften (jf. § 1-3 fjerde ledd og kapittel 7), men det lar seg ikke fastslå sikkert ut fra skjemaet hvilken bestemmelse som er grunnlaget."
+    },
+    {
+      "id": "kh113",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 8-2-4 første ledd gir skattepliktige etter skatteloven § 2-3 første ledd bokstav d og andre ledd adgang til å levere skattemelding i skattleggingsperioden før oppholdet opphører, som er det RF-1038 gjelder."
+    },
+    {
+      "id": "kh114",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Gjelder månedlig omsetningsstatistikk for varehandel."
+    },
+    {
+      "id": "kh115",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Produktkontrolloven § 6b pålegger produsent, importør og distributør å informere tilsynsmyndigheten straks om produkter som utgjør en uakseptabel risiko, som er det meldingen gjelder."
+    },
+    {
+      "id": "kh116",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Gjelder den europeiske undersøkelsen om opplæring i foretak (CVTS)."
+    },
+    {
+      "id": "kh117",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om tilsetning av vitaminer, mineraler og visse andre stoffer til næringsmidler (FOR-2010-02-26-247) §§ 4, 9 og 10",
+      "grunnlag": "§ 4 gir grunnlaget bare for meldingen om tilsetning av vitaminer og mineraler. Skjemaet omfatter også melding og søknad om tillatelse for «andre stoffer», som har grunnlag i §§ 9 og 10."
+    },
+    {
+      "id": "kh118",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Gjelder telling av veksthus og planteskoler."
+    },
+    {
+      "id": "kh119",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Vedleggsskjemaet er en del av SSBs statistikkinnsamling."
+    },
+    {
+      "id": "kh120",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Regnskapsloven § 8-2 første ledd pålegger regnskapspliktige å sende årsregnskap, årsberetning og revisjonsberetning til Regnskapsregisteret."
+    },
+    {
+      "id": "kh121",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "kommuneloven (LOV-2018-06-22-83) § 16-1 første ledd",
+      "grunnlag": "Skjema 17 er et KOSTRA-skjema. Rapporteringsplikten for kommunene følger av kommuneloven § 16-1 første ledd og KOSTRA-forskriften, med rapportering til SSB. Statistikkloven § 10 er bare en parallell og mer generell hjemmel."
+    },
+    {
+      "id": "kh122",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Gjelder strukturstatistikk for næringslivet."
+    },
+    {
+      "id": "kh123",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som Perfusjonist på grunnlag av utenlandsk utdanning, og helsepersonelloven § 48a første ledd gir rett til autorisasjon etter søknad, også for utdanning fra EØS og tredjeland. Perfusjonist er en autorisert helsepersonellgruppe etter § 48."
+    },
+    {
+      "id": "kh124",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som Apotektekniker på grunnlag av utenlandsk utdanning, og helsepersonelloven § 48a første ledd gir rett til autorisasjon etter søknad, også for utdanning fra EØS og tredjeland. Apotektekniker er en autorisert helsepersonellgruppe etter § 48."
+    },
+    {
+      "id": "kh125",
+      "hjemmel": "feil",
+      "riktig_hjemmel": "foretaksregisterloven (LOV-2025-06-20-106) § 2-1 andre ledd",
+      "grunnlag": "Blanketten gjelder registrering av norskregistrert utenlandsk foretak i Enhetsregisteret og Foretaksregisteret. Konkursloven § 79 om registrering av konkursåpning har ingen sammenheng med dette. Grunnlaget er registreringsplikten for utenlandske foretak i foretaksregisterloven § 2-1 andre ledd, jf. § 3-8."
+    },
+    {
+      "id": "kh126",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskriften § 6 andre ledd pålegger den avgiften kreves inn hos, å sende revisorbekreftet årsoppgave over mottatte varer og trukket avgift, som revisjons- og kontrollskjemaet gjelder. Forskningsavgiften har i tillegg grunnlag i forskrift om forskningsavgift på landbruksprodukter § 8."
+    },
+    {
+      "id": "kh127",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om prøving og godkjenning av plantesorter (FOR-1999-10-01-1069) § 4a",
+      "grunnlag": "§ 6 er en saksbehandlingsregel om innsending av søknad om ny sort. Grunnlaget for å godkjenne bevaringsverdige sorter står i § 4a, særlig første og andre ledd."
+    },
+    {
+      "id": "kh128",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Akvakulturdriftsforskriften § 38 første ledd pålegger straks å melde rømming eller mistanke om rømming til Fiskeridirektoratet."
+    },
+    {
+      "id": "kh129",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnsamling fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den generelle plikten til å gi SSB opplysninger etter pålegg for offisiell statistikk. Gjelder årlig produksjons- og omsetningsstatistikk."
+    }
+  ]
+}

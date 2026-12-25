@@ -1,0 +1,266 @@
+{
+  "del": "2",
+  "jurist": "a",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "kh044",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskriften § 16-10-7 er den særskilte bestemmelsen om hvilke opplysninger og hvilken dokumentasjon skattyter med BSU-konto i annen EØS-stat skal gi, jf. skatteloven § 16-10. Skjemaet er nettopp denne dokumentasjonen."
+    },
+    {
+      "id": "kh045",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en innrullering i produsentprisindeksen (PPI), og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh046",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en kvartalsvis prisundersøkelse til kostnadsindeksen for lastebiltransport, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh047",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en årlig regnskapsundersøkelse, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh048",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. (FOR-2014-12-19-1821) § 3 første ledd",
+      "grunnlag": "Forskriften § 8 regulerer bare søknadsskjema, frist og overdragelsesforbud, altså saksbehandling. Grunnlaget for tilskuddet og vilkårene står i § 3 (med §§ 4 til 7 for de enkelte fraværsgrunnene)."
+    },
+    {
+      "id": "kh049",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som ergoterapeut på grunnlag av utenlandsk utdanning. Ergoterapeut er en autorisert gruppe etter helsepersonelloven § 48 første ledd, og § 48a første ledd (bokstav b og c) gir rett til autorisasjon etter søknad for den som har anerkjent eller jevngod utenlandsk eksamen."
+    },
+    {
+      "id": "kh050",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forsikringsformidlingsloven § 3-3 første ledd pålegger forsikringsforetaket å påse at registreringsvilkårene er oppfylt og gi bekreftelse til agentforetaket, og annet ledd krever at bekreftelsen vedlegges søknaden til Finanstilsynet."
+    },
+    {
+      "id": "kh051",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Arbeidsmarkedsloven § 8 første ledd pålegger arbeidsgiver å melde masseoppsigelser og permitteringer til Arbeids- og velferdsetaten, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh052",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en statistikkundersøkelse om rørtransportsystemer i oljevirksomheten, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh053",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en næringsundersøkelse for Svalbard, og plikten følger av denne bestemmelsen etter pålegg fra SSB. Loven gjelder for Svalbard etter § 2."
+    },
+    {
+      "id": "kh054",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Regnskapsloven § 8-2 pålegger regnskapspliktige å sende årsregnskap, årsberetning, revisjonsberetning mv. til Regnskapsregisteret; vedleggene til årsregnskapet sendes inn etter denne plikten."
+    },
+    {
+      "id": "kh055",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "mineralloven (LOV-2025-06-20-107) § 6-3 første ledd",
+      "grunnlag": "Forskriften § 1-8 er en saksbehandlingsregel om skjema og innhold i søknaden, og forskriften fra 2009 er avløst av ny forskrift til mineralloven fra 1. juli 2026. Kravet om og kompetansen til å gi driftskonsesjon følger av ny minerallov §§ 6-2 og 6-3."
+    },
+    {
+      "id": "kh056",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskriften § 3 pålegger utleverere og rekvirenter å melde utlevering og bruk av legemidler til dyr til Mattilsynet, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh057",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om innkreving av omsetningsavgift og overproduksjonsavgift (FOR-1996-12-20-1343) § 6 andre ledd og forskrift om forskningsavgift på landbruksprodukter (FOR-2012-12-20-1417) § 8 første ledd",
+      "grunnlag": "§ 6 andre ledd gir plikten til revisorbekreftet årsoppgave for omsetningsavgift, men skjemaet gjelder også forskningsavgift, som har eget grunnlag i forskrift om forskningsavgift på landbruksprodukter § 8 første ledd. Bestemmelsen dekker derfor bare en del av skjemaet."
+    },
+    {
+      "id": "kh058",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-7-1 første ledd pålegger aksjeselskaper mv. å gi aksjonæropplysninger etter §§ 7-7-2 og 7-7-3, jf. skatteforvaltningsloven § 7-7; underskjemaet til aksjonærregisteroppgaven er en del av denne opplysningsplikten."
+    },
+    {
+      "id": "kh059",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en næringsundersøkelse om omsetning, kostnader og investeringer, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh060",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 8-8-2 regulerer nettopp meldingen om trekk av artistskatt, med plikt for den trekkpliktige til å levere den utfylt innen sju dager."
+    },
+    {
+      "id": "kh061",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en prisinnhenting til konsumprisindeksen, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh062",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en prisundersøkelse for produsentpriser for tjenester, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh063",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsloven § 8-2 første ledd pålegger den som har skattepliktig formue eller inntekt å levere skattemelding, og dette er grunnlaget for skattemeldingen for personlig næringsdrivende."
+    },
+    {
+      "id": "kh064",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskriften § 10 pålegger lagringspliktige å rapportere import, salg og beredskapslager til departementet på særskilt skjema, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh065",
+      "hjemmel": "feil",
+      "riktig_hjemmel": "enhetsregisterloven (LOV-2025-06-20-105) § 5-1 første ledd",
+      "grunnlag": "Konkursloven § 79 gjelder rettens og Konkursregisterets melding om konkursåpning, ikke enhetenes egen registermelding. Samordnet registermelding er meldingen om registrering og endring i Enhetsregisteret og tilknyttede registre."
+    },
+    {
+      "id": "kh066",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": null,
+      "grunnlag": "Det er uklart om kvalitetsrapporten fra registersamarbeidet hentes inn som pålagt opplysningsplikt etter § 10 eller som del av SSBs samordning av offisiell statistikk etter § 6. Statistikkloven er trolig riktig regelverk, men det er tvil om første ledd i § 10 er grunnlaget."
+    },
+    {
+      "id": "kh067",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Regnskapsloven § 8-2 pålegger regnskapspliktige, også banker og finansforetak, å sende årsregnskapet med vedlegg til Regnskapsregisteret."
+    },
+    {
+      "id": "kh068",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som bioingeniør på grunnlag av utenlandsk utdanning. Bioingeniør er en autorisert gruppe etter helsepersonelloven § 48 første ledd, og § 48a første ledd (bokstav b og c) gir rett til autorisasjon etter søknad for den som har anerkjent eller jevngod utenlandsk eksamen."
+    },
+    {
+      "id": "kh069",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som reseptarfarmasøyt på grunnlag av utenlandsk utdanning. Reseptarfarmasøyt er en autorisert gruppe etter helsepersonelloven § 48 første ledd, og § 48a første ledd (bokstav b og c) gir rett til autorisasjon etter søknad for den som har anerkjent eller jevngod utenlandsk eksamen."
+    },
+    {
+      "id": "kh070",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Ressursforskriften § 13 fjerde og femte ledd pålegger rettighetshaver å sende boreprogram til Sokkeldirektoratet før borestart, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh071",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som radiograf på grunnlag av utenlandsk utdanning. Radiograf er en autorisert gruppe etter helsepersonelloven § 48 første ledd, og § 48a første ledd (bokstav b og c) gir rett til autorisasjon etter søknad for den som har anerkjent eller jevngod utenlandsk eksamen."
+    },
+    {
+      "id": "kh072",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en næringsundersøkelse om omsetning, kostnader og investeringer, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh073",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en månedlig undersøkelse om produksjon og lager ved raffinerier, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh074",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som tanntekniker på grunnlag av utenlandsk utdanning. Tanntekniker er en autorisert gruppe etter helsepersonelloven § 48 første ledd, og § 48a første ledd (bokstav b og c) gir rett til autorisasjon etter søknad for den som har anerkjent eller jevngod utenlandsk eksamen."
+    },
+    {
+      "id": "kh075",
+      "hjemmel": "feil",
+      "riktig_hjemmel": "skatteforvaltningsloven (LOV-2016-05-27-14) § 8-2 første ledd",
+      "grunnlag": "Næringsoppgaven (nå næringsspesifikasjon) leveres som del av skattemeldingen, og plikten følger av skattelovgivningen, ikke av statistikkloven; at SSB bruker opplysningene, gjør ikke § 10 til grunnlaget for skjemaet."
+    },
+    {
+      "id": "kh076",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en næringsundersøkelse om omsetning, kostnader og investeringer, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh077",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som osteopat på grunnlag av utenlandsk utdanning. Osteopat er en autorisert gruppe etter helsepersonelloven § 48 første ledd, og § 48a første ledd (bokstav b og c) gir rett til autorisasjon etter søknad for den som har anerkjent eller jevngod utenlandsk eksamen."
+    },
+    {
+      "id": "kh078",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-5-1 pålegger leietakere å gi opplysninger om leie av fast eiendom på fastsatt melding innen 31. januar, jf. skatteforvaltningsloven § 7-5."
+    },
+    {
+      "id": "kh079",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som kiropraktor på grunnlag av utenlandsk utdanning. Kiropraktor er en autorisert gruppe etter helsepersonelloven § 48 første ledd, og § 48a første ledd (bokstav b og c) gir rett til autorisasjon etter søknad for den som har anerkjent eller jevngod utenlandsk eksamen."
+    },
+    {
+      "id": "kh080",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en næringsundersøkelse om omsetning, kostnader og investeringer, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh081",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en prisundersøkelse for laste- og lossetjenester, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh082",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en næringsundersøkelse om omsetning, kostnader og investeringer, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh083",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en prisundersøkelse for bedriftsrådgivning, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh084",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en prisundersøkelse for reklameformidling, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh085",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven § 10 første ledd pålegger enhver å gi SSB opplysninger som er nødvendige for offisiell statistikk; skjemaet er en kvartalsvis prisundersøkelse for nye flerboliger, og plikten følger av denne bestemmelsen etter pålegg fra SSB."
+    },
+    {
+      "id": "kh086",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om tidligpensjon i reindriften (FOR-2010-06-14-887) § 2 første ledd",
+      "grunnlag": "Forskriften § 12 regulerer skjema, innsending og behandling av søknaden, altså saksbehandling. Retten til tidligpensjon følger av virkeområdet i § 2 og vilkårene i §§ 4 til 9."
+    }
+  ]
+}

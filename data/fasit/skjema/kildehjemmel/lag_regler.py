@@ -86,7 +86,8 @@ def populasjon():
             refs[x["ekstern_kilde_id"]].append(x)
         d = json.loads((SKJEMA / "rapport" / f"{kilde}.json").read_text(encoding="utf-8"))
         for r in sorted(d["Resultater"], key=lambda r: r["EksternKildeId"]):
-            if r["AktorSikkerhet"] == "sikker" and r["HjemmelSikkerhet"] == "usikker":
+            # Etter kjøringen har skjemaene med en regel fra denne runden sikker hjemmel; de hører fortsatt til populasjonen.
+            if r["AktorSikkerhet"] == "sikker" and (r["HjemmelSikkerhet"] == "usikker" or (r["Regel"] or "").startswith("kildehjemmel-")):
                 ut.append((kilde, r, refs.get(r["EksternKildeId"], [])))
     return ut
 
@@ -146,15 +147,23 @@ def main():
     maling = MAPPE / "maling.json"
     if not maling.exists():
         return
-    godkjent = {m for m, v in json.loads(maling.read_text(encoding="utf-8"))["monstre"].items() if v["over_terskelen"]}
+    malt = json.loads(maling.read_text(encoding="utf-8"))["monstre"]
+    godkjent = {m for m, v in malt.items() if v["over_terskelen"]}
+    # Innsnevringen: skjema i utvalget som ikke fikk «riktig» av begge juristene, får ikke regelen (hjemmelen forblir usikker). Presisjonen
+    # som er oppgitt, gjelder mønsteret slik det ble målt, med dem.
+    nokkel = {x["id"]: x["ekstern_kilde_id"] for x in json.loads((MAPPE / "nokkel.json").read_text(encoding="utf-8"))["nokkel"]}
+    ute = {nokkel[x["id"]] for v in malt.values() for x in v["ikke_riktige"]}
     grupper = defaultdict(list)
     for k in kandidater:
-        if k["monster"] in godkjent:
-            grupper[(k["monster"], k["kilde"], k["art"], k["ansvarlig"], k["hjemmel"])].extend(k["handlinger"])
+        if k["monster"] in godkjent and k["ekstern_kilde_id"] not in ute:
+            grupper[(k["monster"], k["kilde"], k["art"], k["ansvarlig"], k["hjemmel"])].append(k)
     regler = []
-    for i, ((m, kilde, art, ans, h), hs) in enumerate(sorted(grupper.items()), 1):
+    for i, ((m, kilde, art, ans, h), ks) in enumerate(sorted(grupper.items()), 1):
         eli = h.split("/§")[0]
-        regler.append({"id": f"kildehjemmel-{m}-{i:03d}", "kilder": [kilde], "navn": None, "utelat": None, "art": art, "ansvarlig": ans,
+        hs = [x for k in ks for x in k["handlinger"]]
+        # Navnet må også treffe (samme vakt som registerreglene: noen navn står to ganger i Oppgaveregisteret, SkjemakoblingOppgaveregisterTests).
+        navn = r"^\s*(?:" + "|".join(sorted({re.escape(k["navn"]) for k in ks})) + r")\s*$"
+        regler.append({"id": f"kildehjemmel-{m}-{i:03d}", "kilder": [kilde], "navn": navn, "utelat": None, "art": art, "ansvarlig": ans,
                        "hjemler": [{"eli": eli, "eid": h}], "begrunnelse": MONSTRE[m]["begrunnelse"] + " Kildetype: " + MONSTRE[m]["kildetype"] + ".",
                        "handlinger": sorted(set(hs))})
     (MAPPE / "regler.json").write_text(json.dumps({"regler": regler}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
