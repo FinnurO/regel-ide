@@ -155,7 +155,7 @@ Reglene i `data/fasit/presisjon.json` og `PRESISJON.md`: `fsm-master-hjemmel`, `
   aktørsiden: «Kommunens tjenester» og «Fylkeskommunens tjenester», det siste med merkelappen «Også medlem av fylkeskommunene» og grunnen.
 - **Nettsiden** `gruppetjenester/` (én side med faner, `?gruppe=fylkeskommune|statsforvalter`, `?enhet=<orgnr>`, `#m-<id>`): tellere, de ytre
   listene, presisjonen, masterne, de sentraliserte oppgavene, klagene, velgeren for fylkeskommune eller embete, tilleggstjenestene og
-  uklarhetene. [ENDRET, 2026-12-25] Telleren «fylkeskommuner i gruppen» (15) og alle medlemmene i velgeren, også de uten skjema; Oslo
+  uklarhetene. [ENDRET, 2026-12-25] Telleren «medlemmer i gruppen» (15) og alle medlemmene i velgeren, også de uten skjema; Oslo
   kommune med grunnen og hjemmelen. JSON for andre prosjekter: `data/gruppetjenester/<nivå>/oversikt.json` og `enheter/<orgnr>.json` (datakontrakten i
   `nettside/data/README.md`).
 

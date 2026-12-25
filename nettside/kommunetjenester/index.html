@@ -357,7 +357,7 @@
     var k = data.kommuner.filter(function (x) { return x.kommunenummer === knr; })[0];
     if (!k) { ut.innerHTML = ''; document.getElementById('k-antall').textContent = ''; return; }
     document.getElementById('k-antall').textContent = k.skjema + ' skjema, ' + k.lokale_regler + ' lokale regler (' + (k.lokale_regler_koblet || 0) +
-      ' koblet til en master, ' + (k.lokale_regler_sikre || 0) + ' sikre), ' + (k.iks_kilder || 0) + ' interkommunale selskaper som kilde';
+      ' koblet til en master, ' + (k.lokale_regler_sikre || 0) + ' sikre), ' + (k.iks_kilder || 0) + (k.iks_kilder === 1 ? ' interkommunalt selskap' : ' interkommunale selskaper') + ' som kilde';
     if (!k.fil) { ut.innerHTML = '<p>Ingen skjema, lokale regler eller interkommunale selskaper funnet for ' + S.esc(k.navn) + '.</p>'; return; }
     ut.innerHTML = '<p>Laster …</p>';
     S.fetchData('kommunetjenester/' + k.fil).then(function (d) {

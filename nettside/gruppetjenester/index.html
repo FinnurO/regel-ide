@@ -457,11 +457,11 @@
       (GRUPPE === 'statsforvalter' ? t.klager_som_handling + ' klageoppgaver er handlinger under førsteinstansens master, og ' + t.sentraliserte +
         ' mastere er sentralisert til ett eller noen få embeter. ' : '') +
       t.ikke_mastere + ' kandidater er tatt ut (interne oppgaver, statlige vedtak og dubletter). ' +
-      'Gruppen har ' + t.medlemmer + ' medlemmer' + (d.enheter.some(function (e) { return e.ekstra_medlem; })
-        ? ', med ' + d.enheter.filter(function (e) { return e.ekstra_medlem; }).map(function (e) { return e.navn; }).join(' og ') +
-          ', som er kommune og har fylkeskommunens oppgaver (kommuneloven § 3-1).' : '.');
+      'Gruppen har ' + t.medlemmer + ' medlemmer.' + (d.enheter.some(function (e) { return e.ekstra_medlem; })
+        ? ' ' + d.enheter.filter(function (e) { return e.ekstra_medlem; }).map(function (e) { return e.navn; }).join(' og ') +
+          ' er med fordi den er kommune og har fylkeskommunens oppgaver (kommuneloven § 3-1).' : '');
     // [ENDRET, prosjekteierens avgjørelse 2026-12-25] Antall i gruppen (fylkeskommunene er 15 med Oslo kommune).
-    var boks = [[t.medlemmer, ORD.flertall + ' i gruppen'], [t.lovpalagte, 'lovpålagte tjenester'], [t.kompetanser, 'kompetanser'], [d.tilleggstyper.length, 'typer tilleggstjenester']];
+    var boks = [[t.medlemmer, 'medlemmer i gruppen'], [t.lovpalagte, 'lovpålagte tjenester'], [t.kompetanser, 'kompetanser'], [d.tilleggstyper.length, 'typer tilleggstjenester']];
     if (GRUPPE === 'statsforvalter') boks.push([t.klager_som_handling, 'klager som handling'], [t.sentraliserte, 'sentraliserte oppgaver']);
     boks.push([t.skjema_i_kilden, 'skjema i kilden'], [t.skjema_til_master, koblet() ? 'skjema koblet til en master' : 'skjema foreslått koblet til en master']);
     document.getElementById('tall').innerHTML = boks.map(function (x) {

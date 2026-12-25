@@ -1918,6 +1918,6 @@ egen variant.
 - [Ny, prosjekteierens avgjørelse 2026-12-25] **Medlem av flere grupper (Oslo kommune).** Gruppen er forvaltningsnivået og de ekstra
   medlemmene (`Masteroppsett.EkstraMedlemmer`). På aktørsiden får hver gruppe sitt eget kort, eget forvaltningsnivå først
   (`KommunensTjenesterKort` med `gruppe`); kortet for den ekstra gruppen har merket «Også medlem av fylkeskommunene» (`neutral`) og grunnen
-  med hjemmelen i metateksten. På nettsiden er telleren «fylkeskommuner i gruppen», velgeren har alle medlemmene, også de uten skjema, og et
+  med hjemmelen i metateksten. På nettsiden er telleren «medlemmer i gruppen», velgeren har alle medlemmene, også de uten skjema, og et
   ekstra medlem har samme merke og grunnen med lenke til hjemmelen. Et skjema hos et embete en
   sentralisert oppgave ikke er lagt til, står for seg under «Publisert, men oppgaven er lagt til et annet embete».
