@@ -1,0 +1,666 @@
+{
+ "agent": "k",
+ "kontrollert": 638,
+ "rettinger": [
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "avtale om betaling for realkompetansevurdering (rkv) for voksne uten rett til gratis videregående opplæring",
+   "nytt_mal": [
+    "fk:realkompetanse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Avtalen gjeld betaling for realkompetansevurdering (RKV), ikkje vgo-opplæringa."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "forslag til mottaker av fylkeskulturpris for finnmark",
+   "nytt_mal": [
+    "fk-t:prisar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Fylkeskulturpris er pris/nominasjon."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "fylkeskulturprisen - forslag til kandidat",
+   "nytt_mal": [
+    "fk-t:prisar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Fylkeskulturpris er pris/nominasjon."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "innlevering av bekreftelse på rett til gratis eksamen",
+   "nytt_mal": [
+    "fk:privatist"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Rett til gratis eksamen gjeld privatistar sin eksamen."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "klage på formelle feil under privatisteksamen",
+   "nytt_mal": [
+    "fk:vgo-vurdering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Klage på formelle feil ved eksamen er vurderingssak; privatistar høyrer til masteren for fritak og vurdering."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "kontaktskjema kollektiv - billetter og app",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Kontaktskjema om billettar og app."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "oppmelding til fagprøve - voksne - rkv og mfy",
+   "nytt_mal": [
+    "fk:fagprove"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Oppmelding til fagprøve høyrer til fagprøven."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "privatisteksamen - innrapportering av eksamensoppgavesett",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Intern innrapportering av eksamensoppgåvesett."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "rapportering – etablering og utvikling av kommunale frisklivs-, lærings- og meistringstilbod",
+   "nytt_mal": [
+    "fk-t:frivillig-folkehelse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Frisklivs- og meistringstilbod er folkehelse, ikkje kultur."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "registrering av medlemmer i prøvenemnder",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Rekruttering/registrering av medlemer i prøvenemnder er internt."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "samtykkeerklæring til bruk av bilder og video av studenter i studiesammenheng - fagskolen i agder",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Samtykke til bruk av bilete."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om fritak i kroppsøving for privatister",
+   "nytt_mal": [
+    "fk:vgo-vurdering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Fritak for privatistar høyrer til masteren for fritak og vurdering."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om tilskudd til frivillige organisasjoner",
+   "nytt_mal": [
+    "fk-t:frivillig-folkehelse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Tilskot til frivillige organisasjonar er frivilligheit."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om tilskudd til å tette tak",
+   "nytt_mal": [
+    "fk-t:kultur"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "«Tette tak» er tilskot til verneverdige bygg (kulturminnevern), ikkje næring."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "test - søknad om kryssing, framføring og graving i eller langs fylkesveg",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Testskjema."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "fri rettshjelp",
+   "nytt_mal": [
+    "sf:fritt-rettsrad",
+    "sf:fri-sakforsel"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Søknad om fri rettshjelp dekkjer både fritt rettsråd og fri sakførsel."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "grunntilskudd til autoriserte besøkssentre for natur",
+   "nytt_mal": [],
+   "ingen_mal": "feil_gruppe",
+   "begrunnelse": "Grunntilskot til autoriserte besøkssenter for natur blir tildelt av Miljødirektoratet."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "mdu - veiledning til søknadskjema",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Rettleiing til søknadsskjema."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "separasjon og skilsmisse",
+   "nytt_mal": [
+    "sf:separasjon",
+    "sf:skilsmisse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Skjemaet gjeld både separasjon og skilsmisse."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "vergemålsskjemaer",
+   "nytt_mal": [
+    "sf:vergemal-voksen",
+    "sf:vergemal-mindrearig"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Samleside for verjemålsskjema gjeld både vaksne og mindreårige."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "verjemål, bli fast verje eller representant for eninsleg mindreårig asylsøkjar",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Rekruttering av verjer og representantar."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "innmelding til kontrakt og oppmelding til prøve – kandidater som følger modulbasert opplæringsløp i skole",
+   "nytt_mal": [
+    "fk:laerekontrakt",
+    "fk:fagprove"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Skjemaet gjeld både innmelding til kontrakt og oppmelding til prøve."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "innsøking til moduler i stomi og i sår og sårbehandling for helsefagarbeidere",
+   "nytt_mal": [
+    "fk-t:fagskole-eigar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Modular i stomi og sårbehandling for helsefagarbeidarar er fagskolekurs, ikkje vgo for vaksne."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "nominasjon til folkehelseprisen",
+   "nytt_mal": [
+    "fk-t:prisar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Nominasjon til folkehelseprisen er pris."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "privatisteksamen - dokumentert fravær på eksamensdagen",
+   "nytt_mal": [
+    "fk:vgo-vurdering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Dokumentert fråvær på eksamen for privatistar høyrer til fritak og vurdering."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "rapport og regnskap for tilskudd til kultur og idrett",
+   "nytt_mal": [
+    "fk-t:kultur",
+    "fk-t:idrett"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Rapport gjeld tilskot til både kultur og idrett."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "rapportering på tilskudd til styrking av frivillig aktivitet og deltakelse",
+   "nytt_mal": [
+    "fk-t:frivillig-folkehelse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Tilskot til frivillig aktivitet er frivilligheit."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "rapportering – cowork møre og romsdal",
+   "nytt_mal": [
+    "fk-t:naering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Coworking-tilbod er næringsutvikling."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "rapportering – prosjektstøtte til allmennkultur og idrett",
+   "nytt_mal": [
+    "fk-t:kultur",
+    "fk-t:idrett"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Prosjektstøtte til allmennkultur og idrett."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "svar på tilbud om videregående opplæring for voksne",
+   "nytt_mal": [
+    "fk:vaksne-vgo"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Svar på tilbod om vgo for vaksne."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om fritak i norsk sidemål for privatister",
+   "nytt_mal": [
+    "fk:vgo-vurdering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Fritak i sidemål for privatistar høyrer til fritak og vurdering."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om tilskudd til rehabilitering av kunstgressbaner",
+   "nytt_mal": [
+    "fk-t:idrett"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Kunstgrasbanar er idrettsanlegg."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "test - søknad om lagring av tømmer langs fylkesveg",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Testskjema."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "utlånsavtale pc i vidaregåande opplæring for vaksne",
+   "nytt_mal": [
+    "fk:vaksne-vgo"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Utlånsavtale for PC i vgo for vaksne høyrer til vaksenopplæringa."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "årets lærling, praksisbrevkandidat, lærekandidat eller kandidat for fagbrev på jobb",
+   "nytt_mal": [
+    "fk-t:prisar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Kåring av årets lærling er pris."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "avtale om tilknyting til digital gravferdsmelding",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Avtale om teknisk tilknyting til digital gravferdsmelding er administrativ, ikkje vedtak."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "deponi rene masser / ikke-forurenset jord- og steinmasser - søknad",
+   "nytt_mal": [
+    "sf:forurensning-tillatelse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Deponi for reine massar ligg under løyve til forureinande verksemd."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "mdu - informasjon til søker",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Informasjon til søkjar."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "melding til verjemålsavdelinga hos statsforvaltaren",
+   "nytt_mal": [
+    "sf:vergemal-voksen",
+    "sf:vergemal-mindrearig"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Melding til verjemålsavdelinga gjeld både vaksne og mindreårige."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "separasjon og skilsmisse, kopi av løyve",
+   "nytt_mal": [
+    "sf:separasjon",
+    "sf:skilsmisse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Kopi av løyve gjeld både separasjon og skilsmisse."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "vidareutdanning under skuleutvikling",
+   "nytt_mal": [],
+   "ingen_mal": "feil_gruppe",
+   "begrunnelse": "Vidareutdanning for lærarar blir tildelt av Udir."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "avtale om opplæringstilbud - modulstrukturert læreplan for voksne",
+   "nytt_mal": [
+    "fk:vaksne-vgo"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Avtale om modulstrukturert opplæringstilbod for vaksne er vaksenopplæring, ikkje lærekontrakt."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "dialogmøte mellom havbruksnæringen og forvaltningen i nord 15.10.",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Påmelding til dialogmøte."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "forslag på prøvenemdsmedlem",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Forslag på prøvenemndsmedlem er rekruttering, ikkje tjeneste."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "innmelding av avvik fra operatører - demo: flere holdeplasser",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Demo/internt avviksskjema for operatørar."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "innsøkning til moduler i eldrehelse",
+   "nytt_mal": [
+    "fk-t:fagskole-eigar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Modular i eldrehelse for helsefagarbeidarar er fagskolekurs, ikkje vgo for vaksne."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "kandidat til årets tilgjengelighetspris",
+   "nytt_mal": [
+    "fk-t:prisar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Tilgjengelegheitspris er pris."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "klage på formelle feil privatister",
+   "nytt_mal": [
+    "fk:vgo-vurdering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Klage på formelle feil ved privatisteksamen høyrer til fritak og vurdering."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "kontaktskjema kollektiv - transportmiddel og stoppested",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Kontaktskjema om transportmiddel og stoppestad."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "leie av rom ved elevbolig, skoleåret . bardufoss videregående skole",
+   "nytt_mal": [
+    "fk:vgo-bustad"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Leige av rom i elevbustad er hjelp til bustad, ikkje inntak."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "nominasjon til fylkeskulturprisen",
+   "nytt_mal": [
+    "fk-t:prisar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Nominasjon til fylkeskulturprisen er pris."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "registrering av prøvenemndsmedlemmer",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Registrering av prøvenemndsmedlemer er internt."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om fritak fra norsk sidemål som privatist",
+   "nytt_mal": [
+    "fk:vgo-vurdering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Fritak i sidemål for privatistar høyrer til fritak og vurdering."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om tilbakebetaling av eksamensavgift",
+   "nytt_mal": [
+    "fk:privatist"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Eksamensavgift gjeld privatisteksamen."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om tilskot for kompetanseutvikling i lærebedrifter",
+   "nytt_mal": [
+    "fk-t:kompetanse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Tilskot til kompetanseutvikling i lærebedrifter er ikkje lovpålagt lærlingtilskot."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "deponi snø - søknad",
+   "nytt_mal": [
+    "sf:forurensning-tillatelse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Snødeponi krev løyve etter forureiningslova § 11, ikkje avfallsanlegg."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "verjemål, statsforvaltarens godkjenning, samleskjema",
+   "nytt_mal": [
+    "sf:vergemal-voksen",
+    "sf:vergemal-mindrearig"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Samleskjema for statsforvaltarens godkjenning gjeld både vaksne og mindreårige."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "vilttiltak",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Ikkje landbrukstilskot der kommunen gjer vedtak; tilskot til vilttiltak frå statleg viltfond blir avgjort av fylkeskommunen og/eller Miljødirektoratet. Uvisst om statsforvaltaren har vedtaksmynde (sjå uklarheiter)."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "avbruddsskjema for videregående skole",
+   "nytt_mal": [
+    "fk:ot"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Avbrot frå vgs blir meldt til oppfølgingstenesta (jf. melding om elev som avbryt)."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om stimuleringsmidler - fagopplæring",
+   "nytt_mal": [
+    "fk-t:kompetanse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Stimuleringsmidlar til fagopplæring er ikkje lovpålagt lærlingtilskot (jf. Vestfold-ordninga under kompetanse)."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "fagskolen - fagråd bygg og teknologi",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Fagråd ved fagskolen er eit internt rådgjevande organ, ikkje tjeneste."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "innsending av byggeplan - fysiske trafikksikkerhetstiltak",
+   "nytt_mal": [
+    "fk-t:trafikksikkerhet"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Byggeplan blir sendt inn i saka om tilskot til fysiske trafikktryggingstiltak."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "praksiskalkulator for praksiskandidater",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Kalkulator."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "rapportering på tilskudd til livsmestrings- og lavterskel rustiltak",
+   "nytt_mal": [
+    "fk-t:frivillig-folkehelse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Livsmeistring og lågterskel rustiltak er folkehelse, ikkje kultur."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "rapportering tilskudd kultur, miljø og folkehelse",
+   "nytt_mal": [
+    "fk-t:kultur",
+    "fk-t:frivillig-folkehelse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Rapporten gjeld tilskot til både kultur og folkehelse."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "registering av nytt medlem i prøvenemnd",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Registrering av prøvenemndsmedlem er internt."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om fritak for vurdering og/eller opplæring i fag for privatister",
+   "nytt_mal": [
+    "fk:vgo-vurdering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Fritak for privatistar høyrer til masteren for fritak og vurdering."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om godkjenning av yrkesfaglig fordypning (yff) for privatister",
+   "nytt_mal": [
+    "fk:vgo-vurdering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Godkjenning av YFF for privatistar er fritak/vurdering (jf. godkjenning av YFF for elevar)."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om støtte til stimuleringsmidler for opplæring i bedrift",
+   "nytt_mal": [
+    "fk-t:kompetanse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Stimuleringsmidlar til opplæring i bedrift er ikkje lovpålagt (jf. rapporteringa for same ordning under kompetanse)."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om utviklingsstipend som ambassadør for lokal mat",
+   "nytt_mal": [
+    "fk-t:naering"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Utviklingsstipend for lokalmat er næringsutvikling."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknadsskjema idrettsstipend",
+   "nytt_mal": [
+    "fk-t:idrett"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Idrettsstipend."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "årets lærebedrift i trøndelag",
+   "nytt_mal": [
+    "fk-t:prisar"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Kåring av årets lærebedrift er pris (jf. årets lærebedrift i Møre og Romsdal)."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "application for separation and divorce",
+   "nytt_mal": [
+    "sf:separasjon",
+    "sf:skilsmisse"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Skjemaet gjeld både separasjon og skilsmisse."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "free legal aid",
+   "nytt_mal": [
+    "sf:fritt-rettsrad",
+    "sf:fri-sakforsel"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Søknad om fri rettshjelp dekkjer både fritt rettsråd og fri sakførsel."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "rettshjelpskalkulator",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Kalkulator."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "spreieareal for husdyrgjødsel",
+   "nytt_mal": [],
+   "ingen_mal": "feil_gruppe",
+   "begrunnelse": "Spreieareal for husdyrgjødsel er ikkje tilskot; kommunen er myndigheit etter gjødselvareforskrifta."
+  }
+ ],
+ "uklarheter": [
+  "Tilskot til vilttiltak (statsforvaltaren, 9 skjema via Miljødirektoratets søknadssenter): feil tildelt landbrukstilskot. Ingen master passar sikkert; om statsforvaltaren avgjer for ikkje-haustbare artar, kunne sf:tilskudd-natur vere rett, elles høyrer det til fylkeskommunen (som manglar master/tilleggstype for vilttiltak).",
+  "Møre og Romsdal «prosjektstøtte til kulturmiljø og friluftsliv» er ei eiga fylkeskommunal ordning, ikkje statlege friluftslivsmidlar (fk:friluftsliv); det manglar ein tilleggstype for friluftsliv. Står uendra.",
+  "Fagskolemodular for helsefagarbeidarar (stomi/sår, eldrehelse, Telemark) er flytta til fk-t:fagskole-eigar ut frå namnet; bør stadfestast mot skjemaet.",
+  "«Hjelp til å fjerne krypsiv» (Agder) er truleg ei tilskots-/bistandsordning i vassforvaltninga, ikkje løyve til fysiske tiltak i vassdrag; det finst ingen passande tilleggstype. Står uendra.",
+  "«Petroleumslege og dykkerlege» (statsforvaltaren, 9 skjema): uvisst om dette er godkjenning av legar (anna myndigheit) eller overprøving/dispensasjon frå helsekrav. Står uendra.",
+  "«Kvalifiseringsprogram, aktivitetsplikt og tilgjengelegheit til dei sosiale tenestene» kan vere klage/rapportering heller enn tilsyn med kommunen. Står uendra.",
+  "Uklare namn som står uendra: «avgangselever med sterk nedsatt funksjonsevne» (ITO vs. inntak/fortrinnsrett), «minoritetsspråklig som søker vgo» (innføring vs. inntak), «refusjon av reisepenger og periodekort» (kollektiv vs. skoleskyss), «helseerklæring BUPA», «elevavtale – leieavtale», «oppfølgingsavtale» (inntak vs. OT), «avklaringsskjema skole/bedrift», «fundament» (Vestfold).",
+  "Melding om reindrift og overføring av siidaandel: reindriftsforvaltninga ligg delvis hos Landbruksdirektoratet; kontroller at statsforvaltaren er vedtaksmyndigheit."
+ ]
+}

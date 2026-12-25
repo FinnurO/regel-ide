@@ -12,8 +12,11 @@
   "forskrift-1993-11-11-1020": "https://lovdata.no/eli/forskrift/1993/11/11/1020/nor",
   "forskrift-2004-11-15-1468": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
   "forskrift-2004-12-22-1799": "https://lovdata.no/eli/forskrift/2004/12/22/1799/nor",
+  "forskrift-2005-10-07-1219": "https://lovdata.no/eli/forskrift/2005/10/07/1219/nor",
   "forskrift-2009-06-26-851": "https://lovdata.no/eli/forskrift/2009/06/26/851/nor",
   "forskrift-2009-12-22-1745": "https://lovdata.no/eli/forskrift/2009/12/22/1745/nor",
+  "forskrift-2013-10-08-1212": "https://lovdata.no/eli/forskrift/2013/10/08/1212/nor",
+  "forskrift-2019-02-15-127": "https://lovdata.no/eli/forskrift/2019/02/15/127/nor",
   "forskrift-2019-09-30-1310": "https://lovdata.no/eli/forskrift/2019/09/30/1310/nor",
   "forskrift-2019-12-20-2082": "https://lovdata.no/eli/forskrift/2019/12/20/2082/nor",
   "forskrift-2021-08-13-2508": "https://lovdata.no/eli/forskrift/2021/08/13/2508/nor",
@@ -25,6 +28,8 @@
   "lov-1983-06-03-54": "https://lovdata.no/eli/lov/1983/06/03/54/nor",
   "lov-1992-05-15-47": "https://lovdata.no/eli/lov/1992/05/15/47/nor",
   "lov-2002-06-21-45": "https://lovdata.no/eli/lov/2002/06/21/45/nor",
+  "lov-2005-06-17-79": "https://lovdata.no/eli/lov/2005/06/17/79/nor",
+  "lov-2009-06-19-100": "https://lovdata.no/eli/lov/2009/06/19/100/nor",
   "lov-2018-06-08-28": "https://lovdata.no/eli/lov/2018/06/08/28/nor",
   "lov-2020-11-06-127": "https://lovdata.no/eli/lov/2020/11/06/127/nor",
   "lov-2023-06-09-30": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
@@ -40,10 +45,10 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Oppfylle retten til vidaregåande opplæring for ungdom som bur i fylket.",
+   "formal": "Sikre at ungdom som har fullført grunnskolen, får vidaregåande opplæring som fører fram til studie- eller yrkeskompetanse, og at skoleplassane blir fordelte etter faste reglar.",
    "resultat": "Vedtak om inntak til utdanningsprogram, programområde og skole (inkl. individuell behandling, fortrinnsrett, gjesteelev, restplass, omval og meir opplæring).",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "søkjarar med rett til vidaregåande opplæring (oppll. § 5-1)"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 5-1, § 5-5, § 28-2 første ledd; opplæringsforskrifta §§ 4-1 til 4-28",
@@ -62,6 +67,14 @@
     },
     {
      "kilde": "forskrift-2024-06-03-900",
+     "eid": "§4-2"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§4-5"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
      "eid": "§4-14"
     },
     {
@@ -71,10 +84,11 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
     "etikett": "regional forskrift påkrevd",
-    "hjemmel_lokal_forskrift": "opplæringsforskrifta § 4-5 (lokal forskrift om inntak, «skal»); oppll. § 14-1 andre ledd (skolerute) og § 10-7 (skolereglar)",
+    "hjemmel_lokal_forskrift": "opplæringsforskrifta § 4-5 (fylkeskommunen «skal» fastsetje lokal forskrift om inntak: inntaksområde, seine søknader, særskilde inntakskrav m.m.), med heimel i oppll. § 5-1 sjuande ledd",
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -83,12 +97,10 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "avbruddsskjema for videregående skole",
     "elevavtale - leieavtale",
     "endring av søknad i vigo",
     "fullføringsplan",
     "individuell behandling",
-    "leie av rom ved elevbolig, skoleåret . bardufoss videregående skole",
     "lærekandidat - vedlegg til vigosøknad",
     "melde behov for mer opplæring i skole, fagopplæring eller voksenopplæring",
     "melding om avgangselev med fortrinnsrett til en skole som er særskilt tilrettelagt",
@@ -104,7 +116,6 @@
     "permisjonssøknad for deltakere ved nettskolen i nordland",
     "påmelding til mer opplæring",
     "påmelding til programfag ved nettskolen i nordland",
-    "svar på tilbud om videregående opplæring for voksne",
     "søknad - idrettskvote til vg1 idrettsfag med/uten spisset toppidrett",
     "søknad om bytte av fag, gruppe, klasse, programområde eller utdanningsprogram",
     "søknad om fag - nettskolen i agder",
@@ -136,7 +147,6 @@
     "søknadsskjema til mer opplæring i bedrift - for lærlinger som nettopp har avsluttet læretid",
     "tilgang til vigo for søkere med vitnemål fra utlandet",
     "tilleggsopplysninger - fordypning i musikk på vg1 musikk, dans og drama",
-    "utlånsavtale pc i vidaregåande opplæring for vaksne",
     "valg av et annet fremmedspråk enn det skolen tilbyr opplæring i",
     "vedlegg til individuell søknadsbehandling",
     "vedlegg til søknad om fortrinn eller individuell behandling i inntak til vidaregåande opplæring",
@@ -148,7 +158,8 @@
     "KOSTRA 511-590"
    ],
    "merknader": [
-    "Omval (§ 5-5), meir opplæring (forskrifta § 4-3/§ 5-2) og godkjenning av utvekslingsår (§ 5-11) er handlingar under masteren. Lokal forskrift om inntak er påkravd."
+    "Omval (§ 5-5), meir opplæring (forskrifta § 4-3/§ 5-2) og godkjenning av utvekslingsår (§ 5-11) er handlingar under masteren. Lokal forskrift om inntak er påkravd.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 5-1 (rett og forskriftsheimel i sjuande ledd), § 28-2 (fylkeskommunen oppfyller retten); forskr. § 4-2 og § 4-5 (påkravd lokal forskrift) mangla i kontrolllista. Skolerute (§ 14-1) og skolereglar (§ 10-7) gjeld ikkje inntak og er tekne ut av heimelen for regional forskrift. Målgruppa er dei med rett etter § 5-1."
    ],
    "jurist_funn": [],
    "maling": {
@@ -162,7 +173,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 61,
+   "skjema": 57,
    "enheter_med_skjema": 10
   },
   {
@@ -178,10 +189,11 @@
    "formal": "Verne tryggleik og læring for medelevar ved alvorlege brot.",
    "resultat": "Enkeltvedtak om bortvising for resten av skoleåret eller om skolebyte.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar i vidaregåande skole",
+    "vaksne deltakarar i vidaregåande opplæring"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "oppll. § 13-1 (bortvising, med heimel i skolereglane), § 13-2 (pålagt skolebyte); § 20-4 jf. § 20-3 (bortvising av vaksne deltakarar)",
+   "hjemmel_tekst": "oppll. § 13-1 (bortvising, med heimel i skolereglar gitt i forskrift etter § 10-7), § 13-2 (pålagt skolebyte); § 20-4 jf. § 20-3 (bortvising av vaksne deltakarar)",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
@@ -193,15 +205,20 @@
     },
     {
      "kilde": "lov-2023-06-09-30",
+     "eid": "§10-7"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
      "eid": "§20-4"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Kan diskuterast: skolereglar etter § 10-7 er pålagde, og bortvising kan ikkje skje utan forskrift. Vi les likevel «kan fastsetje» i § 13-1 som avgjerande.",
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_pakrevd",
-    "etikett": "regional forskrift påkrevd",
-    "hjemmel_lokal_forskrift": "oppll. § 13-1 første ledd jf. § 10-7",
+    "niva": "lokal_forskrift_mulig",
+    "etikett": "regional forskrift mulig",
+    "hjemmel_lokal_forskrift": "oppll. § 13-1 første ledd jf. § 10-7 og § 20-4 første ledd jf. § 20-3: fylkeskommunen «kan fastsetje i forskrift» at elevar og vaksne deltakarar kan visast bort",
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -215,6 +232,7 @@
    ],
    "merknader": [
     "Inngripande vedtak, ikkje søkt teneste; tas med fordi det er ein eigen vedtakstype med eigen heimel. Nivået lokal_forskrift_pakrevd gjeld berre bortvising (§ 13-1 krev heimel i skolereglane, § 20-4 i ordensreglane); pålagt skolebyte (§ 13-2) er nasjonalt likt.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 10-7 pålegg skolereglar, men om bortvising skal vere eit tiltak, er valfritt: § 13-1 første ledd og § 20-4 første ledd seier «kan fastsetje i forskrift». Det er heimel for regional forskrift, ikkje plikt (definisjonen av lokal_forskrift_pakrevd krev pålegg om forskrift om tenesta). Skolebyte (§ 13-2) er skjønnsmessig utan forskrift. § 10-7 er bærande for forskrifta og skal med i kontrollen. Målgruppa er elevar og vaksne deltakarar.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -247,7 +265,7 @@
    "formal": "Gi elevar med anna morsmål enn norsk og samisk nok norskferdigheiter til å følgje opplæringa.",
    "resultat": "Vedtak om særskild språkopplæring (forsterka norsk, morsmål, tospråkleg fagopplæring).",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar i vidaregåande opplæring med anna morsmål enn norsk og samisk"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 6-5",
@@ -259,6 +277,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -278,7 +297,9 @@
    "ytre_lister": [
     "KOSTRA 532"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 6-5 første ledd gir retten til elevar med anna morsmål enn norsk og samisk. Hjemmel, pliktart, nivå, formål og resultat er kontrollerte og står ved lag."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -304,10 +325,10 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Gi nykomne elevar eit særskilt organisert tilbod i ein overgangsperiode.",
+   "formal": "Gi elevar som har budd kort tid i Noreg, eit forsvarleg opplæringstilbod som førebur dei på å følgje den ordinære vidaregåande opplæringa.",
    "resultat": "Vedtak om innføringsopplæring (med samtykke).",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar i vidaregåande opplæring som har budd kort tid i Noreg og har vedtak om særskild språkopplæring"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 6-6",
@@ -319,6 +340,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -338,6 +360,7 @@
    ],
    "merknader": [
     "Fylkeskommunen «kan».",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Formålet gjentok resultatet; målgruppa følgjer av oppll. § 6-6 første ledd.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [],
@@ -368,7 +391,7 @@
    "formal": "Gi elevar som ikkje har tilfredsstillande utbytte, eit forsvarleg opplæringstilbod.",
    "resultat": "Vedtak om individuelt tilrettelagd opplæring etter sakkunnig vurdering.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar i vidaregåande opplæring som ikkje har eller kan få tilfredsstillande utbytte av den ordinære opplæringa"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 11-6, § 11-7",
@@ -384,6 +407,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -407,7 +431,8 @@
     "KOSTRA 562"
    ],
    "merknader": [
-    "Kommunemaster og FK-master skil seg berre i ansvarleg nivå."
+    "Kommunemaster og FK-master skil seg berre i ansvarleg nivå.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Retten etter oppll. § 11-6 gjeld elevar som treng individuelt tilrettelagd opplæring for å få tilfredsstillande utbytte; målgruppa er snevrare enn innbyggjarar og verksemder. Hjemmel (§§ 11-6, 11-7), plikt og nasjonalt likt nivå stemmer."
    ],
    "jurist_funn": [],
    "maling": {
@@ -434,10 +459,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Sakkunnig vurdering og støtte for elevar, lærlingar og vaksne med særskilde behov.",
+   "formal": "Gi elevar som kan ha behov for tilrettelegging, eit inkluderande og godt tilrettelagt opplæringstilbod, og sikre eit sakkunnig grunnlag for vedtak om individuell tilrettelegging (oppll. § 11-13).",
    "resultat": "Sakkunnig vurdering og rettleiing.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar, lærlingar og vaksne i vidaregåande opplæring med behov for tilrettelegging",
+    "vidaregåande skolar"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 11-13",
@@ -449,6 +475,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -470,7 +497,8 @@
     "KOSTRA 564"
    ],
    "merknader": [
-    "Sakkunnig vurdering er ikkje enkeltvedtak (same grensetilfelle som PPT i kommunelista)."
+    "Sakkunnig vurdering er ikkje enkeltvedtak (same grensetilfelle som PPT i kommunelista).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Formålet gjentok resultatet; § 11-13 andre ledd retter tenesta både mot skolane og mot elevane."
    ],
    "jurist_funn": [],
    "maling": {
@@ -497,10 +525,10 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Gi elevar med funksjonsnedsetjing like moglegheiter i opplæringa.",
-   "resultat": "Vedtak om personleg assistanse, fysisk tilrettelegging og tekniske hjelpemiddel.",
+   "formal": "Sikre at elevar som treng det, kan delta i opplæringa og få tilfredsstillande utbytte av ho.",
+   "resultat": "Vedtak om personleg assistanse, fysisk tilrettelegging, tekniske hjelpemiddel og opplæring i bruken av dei (for blinde og sterkt svaksynte også mobilitetsopplæring).",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar i vidaregåande opplæring som treng personleg assistanse, fysisk tilrettelegging eller tekniske hjelpemiddel"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 11-4, § 11-5",
@@ -516,6 +544,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -535,7 +564,9 @@
    "ytre_lister": [
     "KOSTRA 562"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 11-4 og § 11-5: retten gjeld elevar som treng tiltaka «for å kunne delta i opplæringa og få tilfredsstillande utbytte av ho»; § 11-5 andre ledd gir mobilitetsopplæring. Målgruppa er elevar, ikkje innbyggjarar og verksemder."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -562,9 +593,9 @@
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
    "formal": "Sikre at kvar elev har eit trygt og godt psykososialt og fysisk skolemiljø.",
-   "resultat": "Tiltak etter aktivitetsplikta, dokumentert i aktivitetsplan; saksbehandling om fysisk miljø.",
+   "resultat": "Undersøking og eigna tiltak når eleven ikkje har det trygt og godt, med skriftleg plan for tiltaka; vedtak i saker om det fysiske skolemiljøet.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar i vidaregåande skole"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 12-2, § 12-4, § 12-7",
@@ -584,6 +615,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -608,7 +640,8 @@
     "KOSTRA 515"
    ],
    "merknader": [
-    "Aktivitetsplikta gir ikkje enkeltvedtak etter ny lov; handhevinga ligg hos statsforvaltaren (sf:skolemiljo-handheving)."
+    "Aktivitetsplikta gir ikkje enkeltvedtak etter ny lov; handhevinga ligg hos statsforvaltaren (sf:skolemiljo-handheving).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 12-2 gir alle elevar retten; § 12-4 andre og tredje ledd pålegg skolen å undersøkje, setje inn tiltak og lage skriftleg plan; § 12-7 andre ledd gjeld saksbehandling for det fysiske miljøet. Resultatet skal vere det eleven får, ikkje «saksbehandling». Målgruppa er elevar."
    ],
    "jurist_funn": [],
    "maling": {
@@ -635,10 +668,12 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Sikre gratis og forsvarleg skyss til og frå skolen for elevar med lang eller farleg skoleveg.",
+   "formal": "Sikre at elevar og vaksne deltakarar med lang, farleg eller vanskeleg skoleveg, eller som treng skyss på grunn av funksjonsnedsetjing, skade eller sjukdom, kjem seg gratis til og frå opplæringa.",
    "resultat": "Vedtak om skyss, tilrettelagd skyss eller skyssgodtgjersle.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar i grunnskolen",
+    "elevar i vidaregåande opplæring",
+    "deltakarar i opplæring for vaksne"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 4-1, § 9-1, § 28-7 første ledd; opplæringsforskrifta § 8-1; § 9-2 (reisefølgje og tilsyn), § 21-1 tredje ledd (skyss for vaksne); statsforvaltaren kan gi pålegg ved usemje (§ 28-7 fjerde ledd)",
@@ -653,6 +688,14 @@
     },
     {
      "kilde": "lov-2023-06-09-30",
+     "eid": "§9-2"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§21-1"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
      "eid": "§28-7"
     },
     {
@@ -662,9 +705,10 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "regionalt skjønn",
+    "niva": "nasjonalt_lik",
+    "etikett": "lik i hele landet",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -683,7 +727,8 @@
     "KOSTRA 730"
    ],
    "merknader": [
-    "Kommunen har ansvaret ved særleg farleg eller vanskeleg skoleveg (§ 28-7); lokale skyssreglement er retningsliner, ikkje forskrift."
+    "Kommunen har ansvaret ved særleg farleg eller vanskeleg skoleveg (§ 28-7); lokale skyssreglement er retningsliner, ikkje forskrift.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. §§ 4-1, 9-1, 9-2 og 21-1 gir rett til skyss når nasjonale vilkår (avstand, farleg veg, funksjonsnedsetjing) er oppfylte, og § 28-7 legg plikta på fylkeskommunen. Det finst ingen heimel for regional forskrift, og «særleg farleg eller vanskeleg» er rettsbruksskjønn, ikkje fritt skjønn; lokale skyssreglement er retningsliner. Nivået blir nasjonalt_lik. §§ 9-2 og 21-1 står i hjemmelteksten, men mangla i kontrolllista."
    ],
    "jurist_funn": [
     "FK-04"
@@ -712,10 +757,10 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Hjelpe elevar som må bu borte for å gå på skole.",
+   "formal": "Sikre at elevar som ikkje kan nytte dagleg skyss, kan gjennomføre vidaregåande opplæring ved at dei har ein stad å bu.",
    "resultat": "Tildeling av internat-/elevheimplass eller hjelp til å skaffe bustad.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar i vidaregåande opplæring som ikkje kan nytte dagleg skyss til skolen"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 9-3, § 28-7 femte ledd",
@@ -731,6 +776,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -746,6 +792,7 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
+    "leie av rom ved elevbolig, skoleåret . bardufoss videregående skole",
     "leiekontrakt elevhybler i finnmark fylkeskommune - tana vgs",
     "søk om internatrom - jønsberg vgs",
     "søk om internatrom - lena-valle vgs",
@@ -759,7 +806,9 @@
    "ytre_lister": [
     "KOSTRA 590"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 9-3: vilkåret er at eleven ikkje kan nytte dagleg skyss. Målgruppa er desse elevane. Hjemmel, pliktart og nivå er kontrollerte og står ved lag; korleis fylkeskommunen hjelper (internat, elevheim, hybel), er regionalt skjønn."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -772,8 +821,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 9,
-   "enheter_med_skjema": 4
+   "skjema": 10,
+   "enheter_med_skjema": 5
   },
   {
    "id": "fk:ot",
@@ -785,10 +834,10 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Følgje opp ungdom som ikkje er i opplæring eller arbeid.",
+   "formal": "Sikre at ungdom som har rett til vidaregåande opplæring og ikkje er i opplæring eller arbeid, får tilbod om opplæring, andre kompetansefremjande tiltak eller arbeid (oppll. § 9-4).",
    "resultat": "Kontakt, rettleiing og tilbod om opplæring, arbeid eller anna sysselsetjing.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "ungdom til og med det året dei fyller 24 år, som har rett til vidaregåande opplæring og ikkje er i opplæring eller arbeid"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 9-4; opplæringsforskrifta § 8-3",
@@ -804,6 +853,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -816,6 +866,7 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
+    "avbruddsskjema for videregående skole",
     "melding om elev som avbryter opplæringen",
     "melding om elev som avbryter skolegang",
     "samtykke - oppfølgingstjenesten (ot)"
@@ -823,7 +874,9 @@
    "ytre_lister": [
     "KOSTRA 563"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Formålet var aktiviteten; målgruppa er avgrensa i § 9-4 første ledd. Heimel og nivå er rette."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -836,7 +889,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 3,
+   "skjema": 4,
    "enheter_med_skjema": 3
   },
   {
@@ -849,25 +902,22 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Gi dei som manglar faglege eller språklege føresetnader eit tilbod før vidaregåande trinn 1.",
-   "resultat": "Plass i førebuande tilbod / kombinasjonsklasse.",
+   "formal": "Sikre at ungdom med rett til vidaregåande opplæring som manglar faglege eller språklege føresetnader, kan delta i og fullføre vidaregåande opplæring.",
+   "resultat": "Plass i eit førebuande opplæringstilbod (til dømes kombinasjonsklasse) før vidaregåande trinn 1.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "ungdom med rett til vidaregåande opplæring etter § 5-1 som manglar faglege eller språklege føresetnader"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "oppll. § 9-6; § 9-7 (meir grunnskoleopplæring, «kan»)",
+   "hjemmel_tekst": "oppll. § 9-6",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
      "eid": "§9-6"
-    },
-    {
-     "kilde": "lov-2023-06-09-30",
-     "eid": "§9-7"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "§ 9-7 (tilbod om meir grunnskoleopplæring, «kan») manglar no som eigen kompetanse-master for fylkeskommunen.",
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -887,7 +937,8 @@
     "KOSTRA 590"
    ],
    "merknader": [
-    "§ 9-7 er kompetanse og kunne vore eigen master; slått saman fordi formål og resultat er det same."
+    "§ 9-7 er kompetanse og kunne vore eigen master; slått saman fordi formål og resultat er det same.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9-6 er plikta («skal ha eit opplæringstilbod»). § 9-7 er ein «kan»-kompetanse for kommunen og fylkeskommunen og skal etter avgjerd 3 teljast for seg; han er teken ut av denne plikt-masteren. Det gamle formålet gjentok resultatet."
    ],
    "jurist_funn": [],
    "maling": {
@@ -914,17 +965,29 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Sikre rettferdig vurdering og høve til fritak der forskrifta gir rett.",
-   "resultat": "Vedtak om fritak frå vurdering/eksamen, særskild tilrettelegging av eksamen, ny/utsett eksamen; klagebehandling før oversending.",
+   "formal": "Sikre at elevar og privatistar får vist kompetansen sin og blir vurderte på like vilkår, med fritak der vurdering med karakter ikkje er mogleg eller rimeleg.",
+   "resultat": "Vedtak om fritak frå vurdering med karakter, særskild tilrettelegging av eksamen, utsett eksamen og ny eksamen.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar og privatistar i vidaregåande opplæring"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "opplæringsforskrifta §§ 9-18 til 9-24, § 9-34, § 9-36, § 9-37; klagereglar §§ 10-4 til 10-8 (unnateke forskr. § 9-22 tredje ledd: fritak frå karakter i framandspråk blir avgjort av statsforvaltaren)",
+   "hjemmel_tekst": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-18, § 9-19 andre ledd, § 9-21, § 9-23 (fritak frå vurdering med karakter), § 9-34 (særskild tilrettelegging av eksamen), § 9-36 (utsett eksamen), § 9-37 (ny eksamen). Fritak frå karakter i framandspråk (§ 9-22) avgjer statsforvaltaren; klage på standpunkt og eksamen (§§ 10-4 til 10-8) går til statsforvaltaren og er handling under masteren.",
    "hjemler": [
     {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-4"
+    },
+    {
      "kilde": "forskrift-2024-06-03-900",
-     "eid": "§9-22"
+     "eid": "§9-18"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-19"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-21"
     },
     {
      "kilde": "forskrift-2024-06-03-900",
@@ -936,11 +999,16 @@
     },
     {
      "kilde": "forskrift-2024-06-03-900",
-     "eid": "§10-4"
+     "eid": "§9-36"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-37"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -955,10 +1023,11 @@
    "klynger": [
     "forhåndsgodkjenning av fraværsårsak",
     "godkjenning av yrkesfaglig fordypning (yff)",
-    "innlevering av bekreftelse på rett til gratis eksamen",
     "innlevering av dokumentasjon for gyldig fravær ved eksamen for privatister",
     "klage - vurdering/manglende vurdering",
+    "klage på formelle feil privatister",
     "klage på formelle feil under eleveksamen",
+    "klage på formelle feil under privatisteksamen",
     "klage på munnleg, munnleg-praktisk eller praktisk eksamen",
     "klage på muntlig, muntlig-praktisk og praktisk eksamen",
     "klage på sluttvurdering",
@@ -966,12 +1035,17 @@
     "klage på standpunktkarakterer i fag og i orden og oppførsel",
     "klage på vurdering",
     "klageskjema for muntlig, muntlig-praktisk eller praktisk eksamen",
+    "privatisteksamen - dokumentert fravær på eksamensdagen",
     "redegjørelse - klage på vurdering",
     "redegjørelse - klage på vurdering - privatister",
+    "søknad om fritak for vurdering og/eller opplæring i fag for privatister",
     "søknad om fritak fra eksamen i kroppsøving",
     "søknad om fritak fra faget yrkesfaglig fordypning (yff) på bakgrunn av relevant praksis",
+    "søknad om fritak fra norsk sidemål som privatist",
     "søknad om fritak fra vurdering i norsk sidemål for privatister",
-    "søknad om tilbakebetaling av eksamensavgift",
+    "søknad om fritak i kroppsøving for privatister",
+    "søknad om fritak i norsk sidemål for privatister",
+    "søknad om godkjenning av yrkesfaglig fordypning (yff) for privatister",
     "søknad om tilrettelegging av eksamen for privatister",
     "søknad om vurdering med udokumentert fravær mellom 10 og 15%"
    ],
@@ -979,7 +1053,8 @@
     "KOSTRA 511-559"
    ],
    "merknader": [
-    "Statsforvaltaren er klageinstans for standpunkt og munnleg eksamen (forskrifta §§ 10-4–10-8); sjå sf:klage-vurdering."
+    "Statsforvaltaren er klageinstans for standpunkt og munnleg eksamen (forskrifta §§ 10-4–10-8); sjå sf:klage-vurdering.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Kontrollen peikte på § 9-22, som statsforvaltaren avgjer (tredje ledd), og hjemmelteksten på § 9-24, som berre gjeld grunnskolen. § 10-4 legg klaga til statsforvaltaren og er ikkje fylkeskommunen sin heimel. Fylkeskommunen avgjer etter § 9-21 andre ledd, § 9-23 andre ledd og § 9-34 tredje ledd; rett til utsett og ny eksamen følgjer av §§ 9-36 og 9-37. Klagebehandling før oversending er myndigheitsaktivitet, ikkje resultat."
    ],
    "jurist_funn": [
     "FK-01"
@@ -995,7 +1070,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 22,
+   "skjema": 28,
    "enheter_med_skjema": 6
   },
   {
@@ -1008,25 +1083,30 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Dokumentere oppnådd kompetanse.",
+   "formal": "Oppfylle retten til dokumentasjon av vidaregåande opplæring, slik at kompetansen kan brukast i vidare utdanning og arbeidsliv.",
    "resultat": "Vitnemål, kompetansebevis, fag-/sveinebrev, praksisbrev og duplikat.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "elevar, lærlingar, praksisbrevkandidatar og privatistar i vidaregåande opplæring"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "opplæringsforskrifta § 9-54 (dokumentasjon); oppll. § 5-4",
+   "hjemmel_tekst": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-54 (ansvar for å utferde vitnemål, fag- og sveinebrev og praksisbrev) og § 9-51 tredje ledd (kompetansebevis for lærlingar, lærekandidatar og privatistar)",
    "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-4"
+    },
     {
      "kilde": "forskrift-2024-06-03-900",
      "eid": "§9-54"
     },
     {
-     "kilde": "lov-2023-06-09-30",
-     "eid": "§5-4"
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-51"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1055,7 +1135,9 @@
    "ytre_lister": [
     "KOSTRA 511-581"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Retten til dokumentasjon følgjer av oppll. § 5-4 andre ledd; forskrifta § 9-54 legg utferdinga til skolen/fylkeskommunen, og § 9-51 tredje ledd legg kompetansebevis for lærlingar, lærekandidatar og privatistar til fylkeskommunen. Målgruppa er dei som lova gir rett (§ 5-4 andre ledd), ikkje alle innbyggjarar og verksemder. Formålet gjentok resultatet."
+   ],
    "jurist_funn": [
     "FK-06"
    ],
@@ -1080,20 +1162,24 @@
    "omrade": "Vidaregåande opplæring",
    "pliktart": "plikt",
    "lovpalagt": true,
-   "myndighetskilde": "lov_direkte",
+   "myndighetskilde": "forskrift_tillagt",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
    "formal": "Gi høve til å ta eksamen utan å delta i opplæringa.",
    "resultat": "Godkjend oppmelding, gjennomført eksamen, tilrettelegging og fritak for privatistar.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "privatistar"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "oppll. § 23-1; opplæringsforskrifta § 9-27 femte ledd, § 9-39",
+   "hjemmel_tekst": "oppll. § 23-1 (privatistar); opplæringsforskrifta § 9-26 tredje ledd (fylkeskommunen gjennomfører eksamen), § 9-27 femte og sjette ledd (oppmelding til skolen eller instansen fylkeskommunen fastset, godkjenning av oppmeldinga, prøveavgift)",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
      "eid": "§23-1"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-26"
     },
     {
      "kilde": "forskrift-2024-06-03-900",
@@ -1102,6 +1188,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1118,25 +1205,19 @@
    "sentralisert": null,
    "klynger": [
     "avmelding privatisteksamen",
-    "klage på formelle feil privatister",
-    "klage på formelle feil under privatisteksamen",
-    "privatisteksamen - dokumentert fravær på eksamensdagen",
-    "privatisteksamen - innrapportering av eksamensoppgavesett",
+    "innlevering av bekreftelse på rett til gratis eksamen",
     "registrering av privatister under særskilt ordning",
-    "søknad om fritak for vurdering og/eller opplæring i fag for privatister",
-    "søknad om fritak fra norsk sidemål som privatist",
-    "søknad om fritak i kroppsøving for privatister",
-    "søknad om fritak i norsk sidemål for privatister",
-    "søknad om godkjenning av yrkesfaglig fordypning (yff) for privatister",
     "søknad om privatisteksamen i norsk for minoritetsspråklige med kort botid",
     "søknad om privatisteksamen i norsk for språklige minoriteter med kort botid",
+    "søknad om tilbakebetaling av eksamensavgift",
     "søknad om utsettelse av privatisteksamen"
    ],
    "ytre_lister": [
     "KOSTRA 590"
    ],
    "merknader": [
-    "At fylkeskommunen «skal» arrangere privatisteksamen, følgjer av forskrifta, ikkje direkte av § 23-1."
+    "At fylkeskommunen «skal» arrangere privatisteksamen, følgjer av forskrifta, ikkje direkte av § 23-1.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9-39 (bortvising) er ikkje ein bærande heimel for tenesta; plikta til å gjennomføre eksamen følgjer av forskrifta § 9-26 tredje ledd, og oppmelding og godkjenning av § 9-27 femte og sjette ledd. Sidan oppgåva er lagd til fylkeskommunen i forskrifta, ikkje i § 23-1, er myndigheitskjelda forskrift. Målgruppa er privatistar (§ 23-1)."
    ],
    "jurist_funn": [],
    "maling": {
@@ -1150,8 +1231,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 14,
-   "enheter_med_skjema": 4
+   "skjema": 7,
+   "enheter_med_skjema": 3
   },
   {
    "id": "fk:praksiskandidat",
@@ -1163,10 +1244,10 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Formalisere yrkeskompetanse opparbeidd gjennom praksis.",
+   "formal": "Gi den som har lang og allsidig praksis i eit lærefag, høve til å ta fag- eller sveineprøve utan opplæring i skole eller bedrift.",
    "resultat": "Vedtak om godkjend praksis og oppmelding til prøve.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "praksiskandidatar (personar med allsidig praksis i eit lærefag)"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 23-2; opplæringsforskrifta § 9-56 tredje ledd",
@@ -1182,6 +1263,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1197,13 +1279,14 @@
     "oppmelding til fag- og svenneprøve for praksiskandidater",
     "oppmelding til fag/svenneprøve for praksiskandidater som er realkompetansevurdert",
     "oppmelding til fagprøve - praksiskandidat",
-    "oppmelding til fagprøve for praksiskandidatar",
-    "praksiskalkulator for praksiskandidater"
+    "oppmelding til fagprøve for praksiskandidatar"
    ],
    "ytre_lister": [
     "KOSTRA 570"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 23-2: retten gjeld den som har allsidig praksis 25 prosent lengre enn opplæringsløpet; fylkeskommunen avgjer om praksisen kan godkjennast. Målgruppa er snevrare enn innbyggjarar og verksemder."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -1216,7 +1299,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 5,
+   "skjema": 4,
    "enheter_med_skjema": 4
   },
   {
@@ -1229,21 +1312,25 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Prøve kandidaten sin kompetanse i lærefaget.",
-   "resultat": "Gjennomført og vurdert prøve, tilrettelegging, ny/utsett prøve.",
+   "formal": "Dokumentere at kandidaten har nådd kompetansemåla i lærefaget, som grunnlag for fag- eller sveinebrev, praksisbrev eller kompetansebevis.",
+   "resultat": "Avlagd og vurdert prøve (bestått eller ikkje bestått), med fag- eller sveinebrev, praksisbrev eller kompetansebevis; vedtak om tilrettelegging, ny eller utsett prøve.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "lærlingar, lærekandidatar, praksisbrevkandidatar, elevar og praksiskandidatar som skal ta fag-, sveine-, praksisbrev- eller kompetanseprøve"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "opplæringsforskrifta §§ 9-55 til 9-69 (prøvenemnd § 9-59); klage § 10-9 (klagenemnd, oppll. § 8-3) og § 10-10",
+   "hjemmel_tekst": "oppll. § 5-4 (forskrift om vurdering og dokumentasjon); opplæringsforskrifta § 9-55 (fylkeskommunen har ansvaret for gjennomføringa), § 9-56, § 9-62 (tilrettelegging), § 9-63, § 9-64, § 9-66 og § 9-67; klage § 10-9 og § 10-10 er handlingar under masteren",
    "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-4"
+    },
     {
      "kilde": "forskrift-2024-06-03-900",
      "eid": "§9-55"
     },
     {
      "kilde": "forskrift-2024-06-03-900",
-     "eid": "§9-59"
+     "eid": "§9-56"
     },
     {
      "kilde": "forskrift-2024-06-03-900",
@@ -1251,15 +1338,20 @@
     },
     {
      "kilde": "forskrift-2024-06-03-900",
-     "eid": "§10-9"
+     "eid": "§9-63"
     },
     {
-     "kilde": "lov-2023-06-09-30",
-     "eid": "§8-3"
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-64"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-66"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1272,16 +1364,14 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "forslag på prøvenemdsmedlem",
+    "innmelding til kontrakt og oppmelding til prøve – kandidater som følger modulbasert opplæringsløp i skole",
     "klage på fag-, svenne- eller kompetanseprøve",
     "klage på ikke bestått fag-/svenne- eller kompetanseprøve",
     "klage på ikke bestått fag-/svenneprøve eller kompetanseprøve",
     "klage på ikkje bestått fag-/sveineprøve eller kompetanseprøve",
     "melding fra prøvenemd",
+    "oppmelding til fagprøve - voksne - rkv og mfy",
     "oppmelding til fagprøve for elev",
-    "registering av nytt medlem i prøvenemnd",
-    "registrering av medlemmer i prøvenemnder",
-    "registrering av prøvenemndsmedlemmer",
     "søknad om særskilt tilrettelagt fag-, svenne- eller kompetanseprøve",
     "søknad om særskilt tilrettelegging av fagprøve / svenneprøve",
     "søknad om tilrettelegging på fag-/ svenne eller kompetanseprøve",
@@ -1291,7 +1381,8 @@
     "KOSTRA 570"
    ],
    "merknader": [
-    "Oppnemning av prøvenemnder er intern; klage på ikkje bestått går til klagenemnd oppnemnd av departementet. Fylkestinget er klageinstans for formelle feil (forskr. § 10-9 femte ledd) og for praksisbrev- og kompetanseprøve (§ 10-10): handlingar under masteren."
+    "Oppnemning av prøvenemnder er intern; klage på ikkje bestått går til klagenemnd oppnemnd av departementet. Fylkestinget er klageinstans for formelle feil (forskr. § 10-9 femte ledd) og for praksisbrev- og kompetanseprøve (§ 10-10): handlingar under masteren.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 8-3 gjeld klagenemnda departementet nemner opp og ber ikkje fylkeskommunen si oppgåve; § 9-59 er intern oppnemning. Bærande er forskr. §§ 9-55, 9-56, 9-62 til 9-64 og 9-66 med heimel i oppll. § 5-4. Formålet var for snevert og resultatet beskreiv prøva, ikkje kva kandidaten oppnår."
    ],
    "jurist_funn": [
     "FK-07"
@@ -1307,7 +1398,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 15,
+   "skjema": 13,
    "enheter_med_skjema": 6
   },
   {
@@ -1320,10 +1411,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Sikre at læretida i bedrift har ein godkjend og lovleg kontrakt.",
+   "formal": "Sikre at den som har læretid i bedrift, får opplæring etter ein kontrakt som fylkeskommunen har kontrollert, med klare mål og ansvar for opplæringa.",
    "resultat": "Godkjend kontrakt, godkjende endringar, heving eller oppseiing, godskriving.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "lærlingar, lærekandidatar, praksisbrevkandidatar og kandidatar for fagbrev på jobb",
+    "lærebedrifter"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 7-2, § 7-3; opplæringsforskrifta § 6-1, § 6-3, §§ 6-5 til 6-12",
@@ -1338,11 +1430,20 @@
     },
     {
      "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-1"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-3"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
      "eid": "§6-5"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1357,7 +1458,6 @@
    "klynger": [
     "avbrudd, endring eller forlenging av læretiden",
     "avtale om opplæring i bedrift",
-    "avtale om opplæringstilbud - modulstrukturert læreplan for voksne",
     "bestilling av kontrakt til modulstrukturert opplæring",
     "bestilling av lærekontrakt eller opplæringskontrakt",
     "heving av lærekontrakt",
@@ -1373,14 +1473,14 @@
     "melding om oppstart etter avbrudd i læretiden",
     "søknad om kontrakt for fagbrev på jobb",
     "søknad om læretid i europa for lærlinger",
-    "søknadsskjema for utenlandsopphold gjennom erasmus+ for lærlinger",
-    "årets lærling, praksisbrevkandidat, lærekandidat eller kandidat for fagbrev på jobb"
+    "søknadsskjema for utenlandsopphold gjennom erasmus+ for lærlinger"
    ],
    "ytre_lister": [
     "KOSTRA 570"
    ],
    "merknader": [
-    "Heving (§ 7-3) har eigen heimel, men kan ikkje oppstå utan kontrakt; handling under masteren."
+    "Heving (§ 7-3) har eigen heimel, men kan ikkje oppstå utan kontrakt; handling under masteren.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 7-2 andre ledd (godkjenning og samtykke til endring), § 7-3 (heving); forskr. § 6-1 og § 6-3 står i hjemmelteksten, men mangla i kontrolllista. Partane i kontrakten er den som har læretid (oppll. § 7-1) og lærebedrifta, ikkje innbyggjarar og verksemder generelt."
    ],
    "jurist_funn": [],
    "maling": {
@@ -1394,7 +1494,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 20,
+   "skjema": 18,
    "enheter_med_skjema": 8
   },
   {
@@ -1407,17 +1507,22 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Sikre at bedrifter som tek inn lærlingar, oppfyller krava.",
-   "resultat": "Vedtak om godkjenning, nytt lærefag, tap av godkjenning; oppfølging.",
+   "formal": "Sikre at lærlingar, praksisbrevkandidatar og lærekandidatar får opplæring i bedrift i samsvar med læreplanen i lærefaget.",
+   "resultat": "Vedtak om godkjenning som lærebedrift (også for nytt lærefag) eller som samarbeidsorgan, eller om tap av godkjenning.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "lærebedrifter",
+    "samarbeidsorgan for lærebedrifter (opplæringskontor)"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "oppll. § 7-5, § 7-9, § 7-12; opplæringsforskrifta §§ 6-13, 6-17 til 6-19",
+   "hjemmel_tekst": "oppll. § 7-5, § 7-6, § 7-9, § 7-12; opplæringsforskrifta § 6-13, §§ 6-17 til 6-19",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
      "eid": "§7-5"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-6"
     },
     {
      "kilde": "lov-2023-06-09-30",
@@ -1429,11 +1534,20 @@
     },
     {
      "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-13"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
      "eid": "§6-18"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-19"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1467,13 +1581,14 @@
     "søknad om å bli godkjent lærebedrift eller godkjenning av nytt lærefag",
     "veiledning i bedrift faglig leder/ veileder",
     "veiledning i bedrift lærling",
-    "vigo bedrift - årlig rapportering",
-    "årets lærebedrift i trøndelag"
+    "vigo bedrift - årlig rapportering"
    ],
    "ytre_lister": [
     "KOSTRA 570"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Krava i § 7-6 og forskrifta § 6-13 og § 6-19 (godkjenning og tap av godkjenning for samarbeidsorgan) var ikkje i kontrollista. Oppfølging er fylkeskommunen sin aktivitet (§ 7-9), ikkje resultat."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -1486,8 +1601,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 26,
-   "enheter_med_skjema": 9
+   "skjema": 25,
+   "enheter_med_skjema": 8
   },
   {
    "id": "fk:formidling",
@@ -1499,10 +1614,10 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Sikre læreplass eller anna fullverdig tilbod til søkjarar som oppfyller vilkåra.",
-   "resultat": "Formidling til læreplass eller tilbod om Vg3 i skole.",
+   "formal": "Sikre at søkjarar som oppfyller vilkåra for læretid i bedrift, får fullføre vidaregåande opplæring, anten i lærebedrift eller i eit anna opplæringstilbod på vidaregåande trinn 3 (oppll. § 5-6).",
+   "resultat": "Formidling til læreplass, eller tilbod om anna opplæring på vidaregåande trinn 3.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "søkjarar til læreplass i vidaregåande opplæring"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 5-6, § 7-7; opplæringsforskrifta § 6-2, §§ 7-1 til 7-6",
@@ -1517,11 +1632,20 @@
     },
     {
      "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-2"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§7-1"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
      "eid": "§7-2"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
     "etikett": "regional forskrift påkrevd",
@@ -1541,7 +1665,9 @@
    "ytre_lister": [
     "KOSTRA 570"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Opplæringsforskrifta § 6-2 og § 7-1 er bærande (rett til anna tilbod; kven kan formidlast) og stod i hjemmelteksten, men ikkje i kontrollista. Nivået lokal_forskrift_pakrevd er rett (§ 7-2 «skal»)."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -1567,10 +1693,10 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tilskudd",
    "type": "tilskudd",
-   "formal": "Finansiere opplæringa i godkjende lærebedrifter.",
-   "resultat": "Basistilskot og særskilde tilskot (t.d. for kandidatar med særskilde behov).",
+   "formal": "Kompensere godkjende lærebedrifter for kostnadene med opplæringa, slik at det finst læreplassar for lærlingar, praksisbrevkandidatar, lærekandidatar og kandidatar for fagbrev på jobb.",
+   "resultat": "Vedtak om tilskot til lærebedrifta for kvar godkjend lærekontrakt, opplæringskontrakt eller kontrakt om fagbrev på jobb, etter satsar fastsette av departementet.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "godkjende lærebedrifter"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 7-8; opplæringsforskrifta § 6-15",
@@ -1586,6 +1712,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1603,9 +1730,6 @@
     "lærebedriftens rapport fra tilskuddsperiode",
     "søknad om ekstratilskudd for lærlinger og lærekandidater med kort botid",
     "søknad om ekstratilskudd til lærling/lærekandidat",
-    "søknad om stimuleringsmidler - fagopplæring",
-    "søknad om støtte til stimuleringsmidler for opplæring i bedrift",
-    "søknad om tilskot for kompetanseutvikling i lærebedrifter",
     "søknad om tilskudd til gjennomføring av 2. gangs fag-, svenne-, kompetanseprøve",
     "søknad om tilskudd til opplæring av lærlinger og lærekandidater med særskilte behov",
     "veiledningstilskudd for kandidater med særskilte behov og svake norskferdigheter"
@@ -1614,81 +1738,9 @@
     "KOSTRA 570"
    ],
    "merknader": [
-    "Lokale tilleggsordningar (t.d. stimuleringsmidlar) er tilleggstypar."
+    "Lokale tilleggsordningar (t.d. stimuleringsmidlar) er tilleggstypar.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 7-8 første ledd: fylkeskommunen «skal gi godkjende lærebedrifter tilskot»; forskrifta § 6-15 knyter plikta til godkjende kontraktar og nasjonale satsar. Målgruppa er godkjende lærebedrifter, ikkje innbyggjarar. Særskilde tilskot er ikkje heimla i § 6-15 og høyrer til tilleggsordningane, jf. merknaden. Formålet gjentok resultatet."
    ],
-   "jurist_funn": [],
-   "maling": {
-    "hjemmel": {
-     "status": "ikke_malt"
-    },
-    "niva": {
-     "status": "ikke_malt"
-    },
-    "formal_resultat": {
-     "status": "ikke_malt"
-    }
-   },
-   "skjema": 11,
-   "enheter_med_skjema": 6
-  },
-  {
-   "id": "fk:vaksne-vgo",
-   "tittel": "Vidaregåande opplæring for vaksne",
-   "gjenbruk": null,
-   "omrade": "Opplæring for vaksne",
-   "pliktart": "plikt",
-   "lovpalagt": true,
-   "myndighetskilde": "lov_direkte",
-   "rolle": "tjenesteyting",
-   "type": "tjenesteyting",
-   "formal": "Oppfylle retten til vidaregåande opplæring for vaksne.",
-   "resultat": "Vedtak om inntak og opplæringstilbod (modulstrukturert), permisjon.",
-   "malgruppe": [
-    "innbyggere og virksomheter"
-   ],
-   "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "oppll. § 18-3, § 18-6, § 18-11; opplæringsforskrifta §§ 13-1 til 13-6",
-   "hjemler": [
-    {
-     "kilde": "lov-2023-06-09-30",
-     "eid": "§18-3"
-    },
-    {
-     "kilde": "lov-2023-06-09-30",
-     "eid": "§18-11"
-    },
-    {
-     "kilde": "forskrift-2024-06-03-900",
-     "eid": "§13-3"
-    }
-   ],
-   "hjemler_uloste": [],
-   "hjemmel_usikker": false,
-   "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
-    "hjemmel_lokal_forskrift": null,
-    "lokalt_skjonn": null,
-    "styres_av_lokal_plan": false
-   },
-   "lokal_pris": null,
-   "betinget": null,
-   "vakter": [],
-   "sentralisert": null,
-   "klynger": [
-    "avtale om betaling for realkompetansevurdering (rkv) for voksne uten rett til gratis videregående opplæring",
-    "innsøking til moduler i stomi og i sår og sårbehandling for helsefagarbeidere",
-    "innsøkning til moduler i eldrehelse",
-    "midtveisvurdering for voksne deltakere i modulstrukturert videregående opplæring i nordland",
-    "oppmelding til fagprøve - voksne - rkv og mfy",
-    "søknad om mer opplæring - karriere innlandet",
-    "søknad om mer opplæring for voksne",
-    "søknad om permisjon videregående opplæring for voksne"
-   ],
-   "ytre_lister": [
-    "KOSTRA 581"
-   ],
-   "merknader": [],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -1702,6 +1754,89 @@
     }
    },
    "skjema": 8,
+   "enheter_med_skjema": 4
+  },
+  {
+   "id": "fk:vaksne-vgo",
+   "tittel": "Vidaregåande opplæring for vaksne",
+   "gjenbruk": null,
+   "omrade": "Opplæring for vaksne",
+   "pliktart": "plikt",
+   "lovpalagt": true,
+   "myndighetskilde": "lov_direkte",
+   "rolle": "tjenesteyting",
+   "type": "tjenesteyting",
+   "formal": "Gi vaksne utan studie- eller yrkeskompetanse høve til å oppnå relevant kompetanse for arbeid eller vidare utdanning så raskt som mogleg.",
+   "resultat": "Vedtak om inntak og opplæringstilbod (modulstrukturert), permisjon.",
+   "malgruppe": [
+    "vaksne frå det året dei fyller 19 år som har fullført grunnskolen, men ikkje har studie- eller yrkeskompetanse"
+   ],
+   "teller": "innbyggere_virksomheter",
+   "hjemmel_tekst": "oppll. § 18-3 (rett til vidaregåande opplæring for vaksne), § 18-6 (læreplass eller anna tilbod), § 18-11 andre ledd (permisjon); opplæringsforskrifta § 13-3 og § 13-4 (søknad og behandling av søknader)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-3"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-6"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-11"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§13-3"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§13-4"
+    }
+   ],
+   "hjemler_uloste": [],
+   "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "etikett": "lik i hele landet",
+    "hjemmel_lokal_forskrift": null,
+    "lokalt_skjonn": null,
+    "styres_av_lokal_plan": false
+   },
+   "lokal_pris": null,
+   "betinget": null,
+   "vakter": [],
+   "sentralisert": null,
+   "klynger": [
+    "avtale om opplæringstilbud - modulstrukturert læreplan for voksne",
+    "midtveisvurdering for voksne deltakere i modulstrukturert videregående opplæring i nordland",
+    "svar på tilbud om videregående opplæring for voksne",
+    "søknad om mer opplæring - karriere innlandet",
+    "søknad om mer opplæring for voksne",
+    "søknad om permisjon videregående opplæring for voksne",
+    "utlånsavtale pc i vidaregåande opplæring for vaksne"
+   ],
+   "ytre_lister": [
+    "KOSTRA 581"
+   ],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 18-6 stod i hjemmelteksten men mangla i kontrollen; § 13-4 er den bærande saksbehandlingsregelen (fortløpande behandling, inga venteliste, rekkjefølgje). Formålet følgjer av § 18-1 og skal ikkje gjenta at retten blir oppfylt. Målgruppa følgjer av § 18-3 første ledd."
+   ],
+   "jurist_funn": [],
+   "maling": {
+    "hjemmel": {
+     "status": "ikke_malt"
+    },
+    "niva": {
+     "status": "ikke_malt"
+    },
+    "formal_resultat": {
+     "status": "ikke_malt"
+    }
+   },
+   "skjema": 7,
    "enheter_med_skjema": 6
   },
   {
@@ -1714,10 +1849,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Gi opplæring til vaksne som har brukt opp retten.",
-   "resultat": "Tilbod om opplæring.",
+   "formal": "Gi vaksne som ikkje har rett til vidaregåande opplæring, høve til å fullføre opplæring som fører fram til studie- eller yrkeskompetanse.",
+   "resultat": "Vedtak om inntak til vidaregåande opplæring for vaksne, med dei same rettane og pliktene som vaksne med rett.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "vaksne som har brukt opp retten til vidaregåande opplæring",
+    "vaksne over opplæringspliktig alder som ikkje har fullført grunnskoleopplæring"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 18-5",
@@ -1729,6 +1865,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -1746,6 +1883,7 @@
    ],
    "merknader": [
     "«kan»",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 18-5 første og andre ledd avgrensar målgruppa; tredje ledd gir dei som blir tekne inn, same rettar og plikter som etter § 18-3. Formålet var for snevert (dekte berre første ledd).",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [],
@@ -1773,13 +1911,14 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Kartleggje og dokumentere kompetanse vaksne har skaffa seg.",
-   "resultat": "Kompetansebevis/vedtak om realkompetanse.",
+   "formal": "Gi vaksne høve til å få godkjent kompetanse dei har skaffa seg gjennom arbeid, utdanning og anna, slik at opplæringa byggjer på det dei kan og dei raskare når fram til arbeid eller vidare utdanning (oppll. § 18-1).",
+   "resultat": "Vedtak om realkompetanse med dokumentasjon (kompetansebevis eller vitnemål) for godkjende fag, modular eller skoleår.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "vaksne med rett til vidaregåande opplæring for vaksne",
+    "vaksne som kommunen eller Arbeids- og velferdsetaten tilrår realkompetansevurdering"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "opplæringslova § 18-8 andre ledd (vaksne utan rett, etter tilråding frå kommune eller NAV) og § 18-3 andre ledd",
+   "hjemmel_tekst": "opplæringslova § 18-8 (rett til realkompetansevurdering; andre ledd for vaksne utan rett etter tilråding frå kommunen eller NAV), § 18-3 andre ledd, § 28-2; opplæringsforskrifta § 15-5 (forsvarleg vurdering) og § 15-27/§ 15-29 (dokumentasjon)",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
@@ -1788,10 +1927,23 @@
     {
      "kilde": "lov-2023-06-09-30",
      "eid": "§18-3"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-2"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§15-5"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§15-29"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1803,12 +1955,15 @@
    "betinget": null,
    "vakter": [],
    "sentralisert": null,
-   "klynger": [],
+   "klynger": [
+    "avtale om betaling for realkompetansevurdering (rkv) for voksne uten rett til gratis videregående opplæring"
+   ],
    "ytre_lister": [
     "KOSTRA 581"
    ],
    "merknader": [
-    " RKV ved inntak er handling under fk:vaksne-vgo (forskr. § 13-5 tredje ledd)."
+    " RKV ved inntak er handling under fk:vaksne-vgo (forskr. § 13-5 tredje ledd).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Ansvaret for fylkeskommunen følgjer av § 28-2; forskrifta § 15-5 andre ledd og § 15-29 regulerer gjennomføring og dokumentasjon. Det gamle formålet («kartleggje og dokumentere») skildra aktiviteten; formålet følgjer av § 18-1."
    ],
    "jurist_funn": [
     "FK-08"
@@ -1824,8 +1979,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 0,
-   "enheter_med_skjema": 0
+   "skjema": 1,
+   "enheter_med_skjema": 1
   },
   {
    "id": "fk:karriere",
@@ -1837,10 +1992,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Gratis karriererettleiing for alle som bur i fylket.",
-   "resultat": "Rettleiingssamtale.",
+   "formal": "Hjelpe den enkelte til å ta informerte val om utdanning og arbeid, og for deltakarar i introduksjonsprogram til at programmet blir tilpassa behova deira.",
+   "resultat": "Gratis karriererettleiing; for deltakarar i introduksjonsprogram også tilråding om arbeid eller utdanning.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "personar som er folkeregistrerte som busette i fylket",
+    "deltakarar i introduksjonsprogram (integreringsloven § 8 første ledd)"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "oppll. § 28-9; integreringsloven § 4 tredje ledd og § 11 (karriererettleiing for deltakarar i introduksjonsprogram)",
@@ -1851,11 +2007,16 @@
     },
     {
      "kilde": "lov-2020-11-06-127",
+     "eid": "§4"
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
      "eid": "§11"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Oppll. § 28-9 regulerer ikkje innhald og omfang (forskrift er berre kan-heimel for departementet), så omfanget av tilbodet kan variere mellom fylka. Nivå nasjonalt_lik er halde.",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1877,7 +2038,9 @@
    "ytre_lister": [
     "KOSTRA 590"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 28-9 første ledd (dei som er folkeregistrerte som busette i fylket); integreringsloven § 4 tredje ledd og § 11 andre til fjerde ledd. § 4 står i hjemmelteksten, men mangla i kontrolllista. Formålet gjentok tilbodet."
+   ],
    "jurist_funn": [
     "MANGEL-FK2"
    ],
@@ -1905,14 +2068,19 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Oppfylle opplæringsretten for barn, unge og vaksne i institusjon.",
-   "resultat": "Opplæringstilbod.",
+   "formal": "Sikre at retten til opplæring blir oppfylt òg for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel, slik at opplæringa held fram under opphaldet.",
+   "resultat": "Grunnskoleopplæring, førebuande opplæring for vaksne eller vidaregåande opplæring under opphaldet.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "barn, unge og vaksne i barnevernsinstitusjon, helseinstitusjon eller fengsel",
+    "barn og søsken til innlagde i helseinstitusjon"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "oppll. § 28-3, § 28-4, § 28-5",
+   "hjemmel_tekst": "oppll. § 28-2 andre ledd, § 28-3, § 28-4, § 28-5",
    "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-2"
+    },
     {
      "kilde": "lov-2023-06-09-30",
      "eid": "§28-3"
@@ -1928,6 +2096,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1951,7 +2120,8 @@
     "KOSTRA 590"
    ],
    "merknader": [
-    "Tre heimlar med same formål og resultat; slått saman."
+    "Tre heimlar med same formål og resultat; slått saman.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 28-2 andre ledd legg ansvaret etter §§ 28-3 til 28-5 til fylkeskommunen. § 28-4 første ledd andre punktum omfattar òg barn og søsken til innlagde. Resultatet er opplæringa sjølv, og målgruppa er snevrare enn «innbyggere og virksomheter»."
    ],
    "jurist_funn": [],
    "maling": {
@@ -1978,21 +2148,26 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Sikre norsk- og samfunnskunnskapsopplæring for innvandrarar som tek vidaregåande opplæring.",
-   "resultat": "Opplæringstilbod.",
+   "formal": "Gi innvandrarar gode norskkunnskapar og kunnskap om norsk samfunnsliv, slik at dei tidleg blir integrerte og økonomisk sjølvstendige (integreringsloven § 1).",
+   "resultat": "Opplæring i norsk og samfunnskunnskap.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "innvandrarar i målgruppa etter integreringsloven § 26 første ledd som går i vidaregåande opplæring på fulltid"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "integreringsloven § 30 andre ledd",
+   "hjemmel_tekst": "integreringsloven § 30 andre ledd, jf. § 4 tredje ledd",
    "hjemler": [
     {
      "kilde": "lov-2020-11-06-127",
      "eid": "§30"
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§4"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -2009,7 +2184,8 @@
     "KOSTRA 590"
    ],
    "merknader": [
-    "Regionalt integreringsarbeid (§ 4) er intern."
+    "Regionalt integreringsarbeid (§ 4) er intern.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 4 tredje ledd pålegg fylkeskommunen å sørgje for opplæringa etter § 30 andre ledd. Målgruppa er avgrensa i § 30 andre ledd."
    ],
    "jurist_funn": [],
    "maling": {
@@ -2031,26 +2207,31 @@
    "tittel": "Tilskot til fagskolar",
    "gjenbruk": null,
    "omrade": "Høgare yrkesfagleg utdanning",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "lov_direkte",
    "rolle": "tilskudd",
    "type": "tilskudd",
-   "formal": "Finansiere fagskoleutdanning.",
+   "formal": "Sikre at det blir tilbydd akkreditert fagskoleutdanning i samsvar med kompetansebehovet lokalt, regionalt og nasjonalt.",
    "resultat": "Tilskotsvedtak til fagskolar.",
    "malgruppe": [
-    "virksomheter"
+    "fagskolar"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "fagskoleloven § 29",
+   "hjemmel_tekst": "fagskoleloven § 29 første ledd (tilskot frå fylkeskommunen), jf. § 3 (fylkeskommunalt ansvar for fagskoleutdanning)",
    "hjemler": [
     {
      "kilde": "lov-2018-06-08-28",
      "eid": "§29"
+    },
+    {
+     "kilde": "lov-2018-06-08-28",
+     "eid": "§3"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Plikta i § 3 er reell, og tilskot er hovudverkemiddelet for å oppfylle ho; men sjølve tildelingsvedtaket er skjønnsmessig, difor kompetanse.",
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -2075,7 +2256,9 @@
     "KOSTRA 553-554"
    ],
    "merknader": [
-    "Plikta til å sørgje for fagskoletilbod (§ 3) er intern (fk:fagskole-tilbod). Studentvedtak ved fylkeskommunalt eigde fagskolar er tilleggstype for eigarrolla."
+    "Plikta til å sørgje for fagskoletilbod (§ 3) er intern (fk:fagskole-tilbod). Studentvedtak ved fylkeskommunalt eigde fagskolar er tilleggstype for eigarrolla.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 29 første ledd gir fagskolane berre høve til å søkje; lova gir ingen rett til tilskot og fastset ingen vilkår, så fylkeskommunen har fritt skjønn ved tildelinga (avgjerd 3: tilskot med fritt skjønn er kompetanse). Plikta i § 3 er å sørgje for tilbod, ikkje å gi tilskot til ein bestemt søkjar. Formålet er henta frå § 3; målgruppa er fagskolar.",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-20"
@@ -2104,10 +2287,16 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Regelmessig og oppsøkjande tannhelsetilbod til prioriterte grupper.",
-   "resultat": "Undersøking og behandling (gratis eller med vederlag etter forskrift).",
+   "formal": "Sikre at gruppene lova prioriterer, får nødvendig tannhelsehjelp og eit førebyggjande tilbod.",
+   "resultat": "Regelmessig og oppsøkjande tilbod med undersøking og nødvendig tannhelsehjelp; gratis for gruppene i § 1-3 bokstav a, b, c, e og f (unnateke kjeveortopedi), elles vederlag etter forskrift.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "barn og unge til og med 18 år",
+    "unge vaksne 19–28 år",
+    "psykisk utviklingshemma",
+    "eldre, langtidssjuke og uføre i institusjon og heimesjukepleie",
+    "personar med rusmiddelavhengigheit som får tenester etter § 1-3 bokstav e",
+    "innsette i fengsel",
+    "andre grupper fylkeskommunen har vedteke å prioritere"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "tannhelsetjenesteloven § 1-3 første ledd, § 2-1; klage § 2-3",
@@ -2127,10 +2316,11 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_mulig",
-    "etikett": "regional forskrift mulig",
-    "hjemmel_lokal_forskrift": "Fylkeskommunen kan fastsetje forskrift om vederlag (tannhelsetjenesteloven § 2-2) og vedta fleire prioriterte grupper (§ 1-3 bokstav g).",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
+    "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -2153,7 +2343,8 @@
     "KOSTRA 660/665"
    ],
    "merknader": [
-    "Fylkeskommunen kan vedta fleire prioriterte grupper (§ 1-3 bokstav g). Klage på tannhelsetenesta (§ 2-3) er handling. Klageinstans i siste ledd er statsforvaltaren (§ 2-3), sjå sf:klage-tannhelse."
+    "Fylkeskommunen kan vedta fleire prioriterte grupper (§ 1-3 bokstav g). Klage på tannhelsetenesta (§ 2-3) er handling. Klageinstans i siste ledd er statsforvaltaren (§ 2-3), sjå sf:klage-tannhelse.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrift om vederlag (§ 2-2) gjeld pris og tel ikkje for variasjonsnivået. Ved § 1-3 første ledd bokstav g prioriterer fylkeskommunen fleire grupper ved vedtak, ikkje forskrift; det gir regionalt skjønn, ikkje heimel for regional forskrift. Rettane etter § 2-1 for gruppene a–f er elles nasjonale. Målgruppa er dei prioriterte gruppene i § 1-3; formålet gjentok resultatet."
    ],
    "jurist_funn": [
     "FK-17"
@@ -2182,21 +2373,26 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Tilby tannbehandling til vaksne utanfor prioriterte grupper.",
-   "resultat": "Behandling mot betaling.",
+   "formal": "Gjere tannhelsetenester tilgjengelege i rimeleg grad for alle i fylket, òg vaksne utanfor dei prioriterte gruppene (§ 1-1 første ledd).",
+   "resultat": "Tannbehandling mot betaling.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "vaksne betalande pasientar utanfor dei prioriterte gruppene"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "tannhelsetjenesteloven § 1-3 andre ledd",
+   "hjemmel_tekst": "tannhelsetjenesteloven § 1-3 andre ledd, jf. § 1-1 første ledd",
    "hjemler": [
     {
      "kilde": "lov-1983-06-03-54",
      "eid": "§1-3"
+    },
+    {
+     "kilde": "lov-1983-06-03-54",
+     "eid": "§1-1"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -2217,6 +2413,7 @@
    ],
    "merknader": [
     "«kan»",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 1-3 andre ledd: «kan … yte tjenester til voksne pasienter mot betaling» – kompetanse, regionalt skjønn; pris tel ikkje. Formålet gjentok resultatet; § 1-1 første ledd gir grunnen. Målgruppa er vaksne betalande pasientar.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [],
@@ -2244,25 +2441,22 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Sørgje for lokal rutetransport innan fylket.",
-   "resultat": "Rutetilbod som fylkeskommunen vel å opprette eller halde oppe, med takstar fastsette av fylkeskommunen; refusjon og klage som handlingar.",
+   "formal": "Sikre eit lokalt kollektivtransporttilbod i fylket som fylkeskommunen finn det rett å opprette eller halde oppe.",
+   "resultat": "Tilgang til lokal rutetransport med buss, båt, ferje eller bane som fylkeskommunen vel å opprette eller halde oppe, til takstar fylkeskommunen fastset.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "reisande med lokal rutetransport i fylket"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "yrkestransportlova § 22 (godtgjersle til lokal rutetransport); tilleggsavgift § 33",
+   "hjemmel_tekst": "yrkestransportlova § 22 første ledd (ansvar for å yte godtgjersle til rutetransport som fylkeskommunen vil opprette eller halde oppe); vedtak om ruteplan, takstar og godtgjersle kan ikkje klagast til departementet (§ 22 andre ledd)",
    "hjemler": [
     {
      "kilde": "lov-2002-06-21-45",
      "eid": "§22"
-    },
-    {
-     "kilde": "lov-2002-06-21-45",
-     "eid": "§33"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -2278,12 +2472,9 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "innmelding av avvik fra operatører - demo: flere holdeplasser",
     "innmelding av behov for leskur og busslomme",
     "klage på gebyr",
-    "kontaktskjema kollektiv - billetter og app",
     "kontaktskjema kollektiv - billettkontroll og gebyr",
-    "kontaktskjema kollektiv - transportmiddel og stoppested",
     "krav om refusjon",
     "refusjon av reisepenger og periodekort",
     "skjema for refusjon"
@@ -2293,6 +2484,7 @@
    ],
    "merknader": [
     "Lova seier «ansvar for å yte godtgjersle»; omfanget er lokalt skjønn. Ofte levert av eige administrasjonsselskap (Skyss, Kolumbus, AtB, Ruter, Brakar). Yrkestransportlova § 22 gir finansieringsansvar med fritt skjønn, ikkje ei teneste med rett for innbyggjaren. Tilleggsavgift (§ 33) er eit krav frå selskapet etter transportvedtekter godkjende av departementet, ikkje eit FK-vedtak.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 33 (transportvedtekter og tilleggsavgift) gir departementet myndigheit og er krav frå transportselskapet, ikkje ein heimel for fylkeskommunen – det seier også merknaden – og skal ut av hjemmelen. § 22 andre ledd avskjer klage til departementet, så «klage som handling» er misvisande i resultatet. Målgruppa er dei reisande; formålet gjentok resultatet.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -2309,7 +2501,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 8,
+   "skjema": 5,
    "enheter_med_skjema": 4
   },
   {
@@ -2323,12 +2515,13 @@
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
    "formal": "Sikre at persontransport utanfor rute med små motorvogner blir driven av løyvehavarar som fyller krava.",
-   "resultat": "Vedtak om løyve, tilbakekall og dispensasjon frå løyveplikta.",
+   "resultat": "Vedtak om drosjeløyve (eventuelt med vilkår) eller avslag; tilbakekalling av løyve; dispensasjon frå kravet om tilknyting til drosjesentral.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "søkjarar om drosjeløyve",
+    "drosjeløyvehavarar"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "yrkestransportlova § 9, § 12 andre ledd; einerett § 9 b",
+   "hjemmel_tekst": "yrkestransportlova § 9 (løyveplikt; dispensasjon frå krava i andre ledd), § 4 andre ledd (vilkår, jf. § 9 første ledd andre punktum), § 12 andre ledd (fylkeskommunen gir løyvet), § 29 (tilbakekalling); regional forskrift etter § 9 tredje ledd og § 9 b",
    "hjemler": [
     {
      "kilde": "lov-2002-06-21-45",
@@ -2336,7 +2529,15 @@
     },
     {
      "kilde": "lov-2002-06-21-45",
+     "eid": "§4"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
      "eid": "§12"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§29"
     },
     {
      "kilde": "lov-2002-06-21-45",
@@ -2345,10 +2546,11 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Einerett etter § 9 b er ein «kan»-kompetanse og kunne etter avgjerd 3 vore talt for seg; her er han berre brukt som heimel for regional forskrift.",
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "regional forskrift mulig",
-    "hjemmel_lokal_forskrift": "yrkestransportlova § 9 b første ledd (forskrift om einerett)",
+    "hjemmel_lokal_forskrift": "yrkestransportlova § 9 tredje ledd (forskrift om øvre grense for miljøskadeleg utslepp frå drosjer i ein kommune) og § 9 b første ledd (forskrift om einerett)",
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -2363,7 +2565,9 @@
    "ytre_lister": [
     "KOSTRA 730"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Vilkåra følgjer av § 9 første ledd jf. § 4 andre ledd («skal tildelast»), så plikt er rett. Tilbakekalling er § 29, ikkje § 9. Dispensasjonen i § 9 andre ledd gjeld kravet om tilknyting til sentral, ikkje løyveplikta. § 9 tredje ledd gir òg heimel for regional forskrift. Målgruppa er snevrare enn «innbyggere og virksomheter»."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -2389,10 +2593,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Kontroll med drosjesentralar.",
+   "formal": "Sikre at drosjesentralar blir drivne av aktørar med faktisk verksemd i Noreg, god vandel og tilfredsstillande økonomisk evne, og at drosjeverksemda følgjer regelverket gjennom internkontroll.",
    "resultat": "Løyve; pålegg om retting etter internkontrollreglane.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "søkjarar om løyve til drosjesentral",
+    "drosjesentralar"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "yrkestransportlova § 9 c, § 9 f, § 12 andre ledd",
@@ -2404,10 +2609,19 @@
     {
      "kilde": "lov-2002-06-21-45",
      "eid": "§9f"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§12"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§4"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -2426,7 +2640,9 @@
    "ytre_lister": [
     "KOSTRA 730"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 12 andre ledd legg løyvet til fylkeskommunen og var i hjemmelteksten, men ikkje i kontrollista; § 9 c viser til vilkåra i § 4 andre ledd a-c. Plikt er rett («skal tildelast»)."
+   ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
@@ -2447,29 +2663,42 @@
    "tittel": "Løyve til rutetransport innan fylket",
    "gjenbruk": null,
    "omrade": "Samferdsel / løyve",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Regulere persontransport i rute.",
-   "resultat": "Behovsprøvd løyve.",
+   "formal": "Sikre eit tenleg og samordna rutetilbod for persontransport ved at rutetransport berre kan drivast med løyve etter behovsprøving.",
+   "resultat": "Vedtak om behovsprøvd ruteløyve eller avslag.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "transportørar som søkjer løyve til rutetransport innan fylket"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "yrkestransportlova § 13 andre ledd",
+   "hjemmel_tekst": "yrkestransportlova § 13 andre ledd (fylkeskommunen gir løyve til rutetransport etter §§ 6 og 7), § 6 og § 7 (behovsprøvd ruteløyve), § 8 (konkurranse ved godtgjersle eller einerett)",
    "hjemler": [
     {
      "kilde": "lov-2002-06-21-45",
      "eid": "§13"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§6"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§7"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§8"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -2483,7 +2712,9 @@
     "KOSTRA 730"
    ],
    "merknader": [
-    "Ingen skjema i kjelda; ofte tildelt gjennom anbod."
+    "Ingen skjema i kjelda; ofte tildelt gjennom anbod.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Løyvet er behovsprøvd (§ 6, § 7): søkjaren har ikkje rett til løyve når vilkåra er oppfylte, fylkeskommunen vurderer behovet fritt -> kompetanse og regionalt skjønn (avgjerd 3, jf. avgjerd 4 om kollektivtransport). Vilkårsheimlane §§ 6-8 mangla.",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [],
    "maling": {
@@ -2505,15 +2736,15 @@
    "tittel": "Løyve til avkjørsle frå fylkesveg",
    "gjenbruk": null,
    "omrade": "Fylkesveg",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Trafikktryggleik og vegfunksjon.",
+   "formal": "Sikre trafikktryggleiken og ei god trafikkavvikling på fylkesvegen (veglova § 1 a).",
    "resultat": "Løyve til ny eller utvida bruk av avkjørsle.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "grunneigarar og andre som vil byggje eller utvide bruken av avkjørsle frå fylkesveg"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "veglova § 40, § 9 andre ledd (vegstyremakt)",
@@ -2529,6 +2760,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Grensetilfelle: avkjørslesaker blir i praksis avgjorde etter fylkeskommunale rammeplanar for avkjørsler, som ikkje er forskrift. Meiner prosjekteigaren at løyvet er bunde, blir pliktarten plikt.",
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "regional forskrift mulig",
@@ -2545,7 +2777,9 @@
     "KOSTRA 722"
    ],
    "merknader": [
-    "Ingen skjema i kjelda (søknaden går ofte via Statens vegvesen sitt skjema)."
+    "Ingen skjema i kjelda (søknaden går ofte via Statens vegvesen sitt skjema).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Veglova § 40 andre ledd krev løyve frå vegstyremakta utan å gi søkjaren rett når bestemte vilkår er oppfylte; vegstyremakta vurderer fritt (jf. § 41) -> kompetanse (avgjerd 3), slik som veg-reklame. Nivået lokal_forskrift_mulig (§ 9 andre ledd) står.",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-16"
@@ -2569,34 +2803,39 @@
    "tittel": "Løyve til tiltak innanfor byggegrensa langs fylkesveg",
    "gjenbruk": null,
    "omrade": "Fylkesveg",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Verne vegen og trafikktryggleiken.",
-   "resultat": "Dispensasjon/løyve.",
+   "formal": "Ta vare på vegsystemet, trafikktryggleiken og miljøet på eigedommane langs fylkesvegen.",
+   "resultat": "Vedtak om særskilt løyve (eventuelt med vilkår) eller avslag på å plassere byggverk eller innretningar innanfor byggegrensa langs fylkesveg.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "tiltakshavarar og grunneigarar langs fylkesveg"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "veglova § 29, § 30",
+   "hjemmel_tekst": "veglova § 30 første ledd (særskilt løyve frå vegstyremakta), jf. § 29 (byggegrenser) og § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg)",
    "hjemler": [
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§30"
+    },
     {
      "kilde": "lov-1963-06-21-23",
      "eid": "§29"
     },
     {
      "kilde": "lov-1963-06-21-23",
-     "eid": "§30"
+     "eid": "§9"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Om delegering etter veglova § 9 andre ledd også kan omfatte løyve etter § 30, er uklart etter ordlyden («utbygging, drift og vedlikehald»). Tolkar ein det vidt, blir nivået lokal_forskrift_mulig.",
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_mulig",
-    "etikett": "regional forskrift mulig",
-    "hjemmel_lokal_forskrift": "Fylkeskommunen kan i forskrift leggje vegstyremakta til Statens vegvesen eller kommunen; fylkeskommunen blir då klageinstans (veglova § 9 andre ledd, § 11 femte ledd).",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
+    "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -2609,7 +2848,9 @@
     "KOSTRA 722"
    ],
    "merknader": [
-    "Fylkeskommunen kan fastsetje anna byggegrense for strekningar (§ 29), men som vedtak, ikkje forskrift."
+    "Fylkeskommunen kan fastsetje anna byggegrense for strekningar (§ 29), men som vedtak, ikkje forskrift.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 30 set ingen vilkår som gir rett til løyve; vegstyremakta har fritt skjønn – kompetanse (avgjerd 3). Fylkeskommunen er vegstyremakt etter § 9 andre ledd, som må vere med i hjemmelen. Forskriftsheimelen i § 9 andre ledd gjeld berre styremakt for «utbygging, drift og vedlikehald», ikkje forvaltningsvedtak etter § 30, og anna byggegrense etter § 29 tredje og fjerde ledd blir fastsett ved vedtak. Nivået blir då regionalt skjønn (byggesakas regel).",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-16"
@@ -2638,21 +2879,34 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Verne vegen ved leidningsarbeid.",
-   "resultat": "Løyve med vilkår (gravemelding).",
+   "formal": "Sikre trygg framkomst og ta vare på tilstanden og kvaliteten til fylkesvegen, samstundes som veggrunnen kan nyttast til leidningar og annan infrastruktur (ledningsforskrifta § 1, veglova § 1 a).",
+   "resultat": "Løyve til leidningsarbeid over, under eller langs fylkesveg, med vilkår, eller avslag.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "leidningseigarar og entreprenørar som arbeider for dei"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "veglova § 32",
+   "hjemmel_tekst": "veglova § 32 (løyve frå vegstyremakta), § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg); forskrift om ledninger i offentlig veg § 4 (søknad) og § 5 (vilkår for løyve)",
    "hjemler": [
     {
      "kilde": "lov-1963-06-21-23",
      "eid": "§32"
+    },
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§9"
+    },
+    {
+     "kilde": "forskrift-2013-10-08-1212",
+     "eid": "§4"
+    },
+    {
+     "kilde": "forskrift-2013-10-08-1212",
+     "eid": "§5"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "regional forskrift mulig",
@@ -2671,13 +2925,14 @@
     "arbeid med ledningsanlegg over, under eller langs offentlig veg - søknad om tillatelse",
     "gravemelding",
     "søknad om gravetillatelse langs fylkesveg",
-    "søknad om graving, kryssing og nærføring på fylkesveg",
-    "test - søknad om kryssing, framføring og graving i eller langs fylkesveg"
+    "søknad om graving, kryssing og nærføring på fylkesveg"
    ],
    "ytre_lister": [
     "KOSTRA 722"
    ],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Ledningsforskrifta § 5 første ledd: vegmyndigheita «skal gi tillatelse» når fordelane er større enn ulempene – plikt, nasjonale vilkår. § 9 andre ledd gjer fylkeskommunen til vegstyremakt. Nivået «regional forskrift mogleg» står ved lag (§ 9 andre ledd andre punktum: fylkeskommunen kan i forskrift leggje styremakta til Statens vegvesen eller kommunen)."
+   ],
    "jurist_funn": [
     "FK-16"
    ],
@@ -2692,8 +2947,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 5,
-   "enheter_med_skjema": 5
+   "skjema": 4,
+   "enheter_med_skjema": 4
   },
   {
    "id": "fk:veg-reklame",
@@ -2708,7 +2963,7 @@
    "formal": "Hindre trafikkfarleg reklame.",
    "resultat": "Løyve eller pålegg om fjerning.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "verksemder og andre som vil setje opp reklameskilt langs fylkesveg"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "veglova § 33",
@@ -2720,6 +2975,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "regional forskrift mulig",
@@ -2743,6 +2999,7 @@
     "KOSTRA 722"
    ],
    "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Målgruppa skal vere konkret; § 33 og § 33 femte ledd (fylkeskommunen for fylkesveg) er elles rett heimel.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -2768,18 +3025,18 @@
    "tittel": "Løyve til bruk av vegareal (arrangement, lagring, inngrep)",
    "gjenbruk": null,
    "omrade": "Fylkesveg",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "lov_direkte",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Kontroll med inngrep og bruk av vegens eigedomsområde.",
-   "resultat": "Løyve.",
+   "formal": "Verne fylkesvegen og trafikken mot skade og ulemper frå inngrep og bruk av eigedomsområdet til vegen.",
+   "resultat": "Løyve, eventuelt med vilkår, til inngrep, innretningar eller lagring på eigedomsområdet til fylkesvegen.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "søkjarar om løyve til inngrep eller bruk av eigedomsområdet til fylkesveg"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "veglova § 57 andre ledd; teknisk plangodkjenning: § 40 tredje ledd",
+   "hjemmel_tekst": "veglova § 57 andre og tredje ledd (forbod utan løyve frå vegstyremakta); § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg)",
    "hjemler": [
     {
      "kilde": "lov-1963-06-21-23",
@@ -2787,11 +3044,12 @@
     },
     {
      "kilde": "lov-1963-06-21-23",
-     "eid": "§40"
+     "eid": "§9"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "regional forskrift mulig",
@@ -2806,16 +3064,16 @@
    "klynger": [
     "arrangement langs fylkesvei",
     "bruk av vei- og sideareal",
-    "innsending av byggeplan - fysiske trafikksikkerhetstiltak",
     "søknad om bruk av veg til arrangement",
-    "teknisk plangodkjenning",
-    "test - søknad om lagring av tømmer langs fylkesveg"
+    "teknisk plangodkjenning"
    ],
    "ytre_lister": [
     "KOSTRA 722"
    ],
    "merknader": [
-    "Teknisk plangodkjenning er lagd hit med usikker heimel."
+    "Teknisk plangodkjenning er lagd hit med usikker heimel.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Veglova § 57 andre ledd er eit forbod med løyveordning utan lovfesta vilkår, så vegstyremakta har fritt skjønn (kompetanse etter avgjerd 3). § 40 tredje ledd (plan for avkjørsle) høyrer til fk:veg-avkjorsel og er teken ut; § 9 andre ledd, som gjer fylkeskommunen til vegstyremakt, mangla. Nivået lokal_forskrift_mulig står (§ 9 andre ledd andre punktum).",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-16",
@@ -2832,38 +3090,51 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 6,
-   "enheter_med_skjema": 5
+   "skjema": 4,
+   "enheter_med_skjema": 3
   },
   {
    "id": "fk:veg-skilt",
    "tittel": "Serviceskilt og vegvising til verksemder ved fylkesveg",
    "gjenbruk": null,
    "omrade": "Fylkesveg",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
    "formal": "Einskapleg og trafikksikker skilting.",
-   "resultat": "Vedtak om skilt.",
+   "resultat": "Vedtak om oppsetjing av serviceskilt eller verksemdsvising, med vedtak om eigendel.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "verksemder som søkjer om serviceskilt eller vegvising langs fylkesveg"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "vegtrafikkloven § 5 andre ledd; skiltforskrifta (skiltmyndigheit)",
+   "hjemmel_tekst": "vegtrafikkloven § 5 andre ledd (forskrift om skiltmyndigheit, kan leggjast til fylkeskommunar) og tredje ledd (utgifter som vegutgifter); skiltforskriften § 29 nr. 1 (vedtak om andre offentlege trafikkskilt, mellom anna serviceskilt), §§ 38, 39 og 44 (eigendel som vegmyndigheita krev inn eller fråfell for fylkesveg)",
    "hjemler": [
     {
      "kilde": "lov-1965-06-18-4",
      "eid": "§5"
+    },
+    {
+     "kilde": "forskrift-2005-10-07-1219",
+     "eid": "§29"
+    },
+    {
+     "kilde": "forskrift-2005-10-07-1219",
+     "eid": "§38"
+    },
+    {
+     "kilde": "forskrift-2005-10-07-1219",
+     "eid": "§39"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": true,
+   "uklarhet_rettingsrunden": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39, 44). Det finst ingen endringsforskrift i korpuset som overfører skiltmyndigheita til fylkeskommunen etter vegtrafikkloven § 5 andre ledd andre punktum. Anten er korpusversjonen utdatert, eller masteren ligg hos feil myndigheit; heimelen er derfor sett som usikker.",
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_mulig",
-    "etikett": "regional forskrift mulig",
-    "hjemmel_lokal_forskrift": "Fylkeskommunen kan i forskrift leggje vegstyremakta til Statens vegvesen eller kommunen; fylkeskommunen blir då klageinstans (veglova § 9 andre ledd, § 11 femte ledd).",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
+    "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -2881,7 +3152,9 @@
    ],
    "merknader": [
     "Skiltforskrifta som legg mynde til fylkeskommunen, er ikkje kontrollert i korpuset. Skiltforskrifta er ikkje i korpuset.",
-    "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7)."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Skiltforskriften er i korpuset. Vedtak om serviceskilt er «kan treffe vedtak» (§ 29 nr. 1) utan rett for søkjaren, altså kompetanse med fritt skjønn innanfor skiltnormalane. Veglova § 9 andre ledd gjeld vegstyremakt etter veglova, ikkje skiltmyndigheit etter vegtrafikkloven, og er ikkje heimel for regional forskrift om skilting; nivået blir regionalt skjønn. Eigendelen (§§ 38–44) er pris og tel ikkje.",
+    "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7).",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-16",
@@ -2911,13 +3184,14 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Avklare om tiltak råkar automatisk freda kulturminne.",
-   "resultat": "Fråsegn, registrering/arkeologisk undersøking, varsel om kostnad.",
+   "formal": "Sikre at automatisk freda kulturminne blir avklarte og tekne omsyn til før offentlege og større private tiltak og reguleringsplanar blir gjennomførte.",
+   "resultat": "Fråsegn om tiltaket eller planen råkar automatisk freda kulturminne, eventuelt med krav om registrering og om at tiltakshavaren dekkjer kostnadene.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "tiltakshavarar for offentlege og større private tiltak",
+    "planstyresmakter (reguleringsplanar)"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "kulturminneloven § 9 (undersøkingsplikt), § 10 (kostnader); forskrift om fagleg ansvarsfordeling",
+   "hjemmel_tekst": "kulturminneloven § 9 (undersøkingsplikt; fråsegn innan tre månader), § 10 første ledd (tiltakshavaren ber kostnadene) og § 28; forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 andre ledd (fylkeskommunen har myndigheit etter § 9 andre ledd første og tredje punktum)",
    "hjemler": [
     {
      "kilde": "lov-1978-06-09-50",
@@ -2926,10 +3200,19 @@
     {
      "kilde": "lov-1978-06-09-50",
      "eid": "§10"
+    },
+    {
+     "kilde": "lov-1978-06-09-50",
+     "eid": "§28"
+    },
+    {
+     "kilde": "forskrift-2019-02-15-127",
+     "eid": "§3"
     }
    ],
    "hjemler_uloste": [],
-   "hjemmel_usikker": true,
+   "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -2952,7 +3235,7 @@
    ],
    "merknader": [
     "At fylkeskommunen er mynde, følgjer av forskrift om fagleg ansvarsfordeling, som ikkje er i korpuset (berre endringsforskrifter). Kven som er myndigheit følgjer av forskrift etter kml. § 28, som ikkje er i korpuset.",
-    "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7)."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Delegeringa finst i korpuset: forskrift 15.02.2019 nr. 127 § 3 andre ledd gir fylkeskommunen myndigheit etter kml. § 9 andre ledd første og tredje punktum, med heimel i kml. § 28. Avgjerda 7 gjeld ikkje. Kml. § 9 første og tredje ledd avgrensar målgruppa til offentlege og større private tiltak og reguleringsplanar."
    ],
    "jurist_funn": [
     "FK-19"
@@ -2981,24 +3264,33 @@
    "myndighetskilde": "delegert_statlig",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Avvege vern mot inngrep.",
+   "formal": "Ta vare på vedtaksfreda kulturminne og kulturmiljø som kulturarv, men opne for tiltak i særlege tilfelle når dei ikkje inneber vesentlege inngrep (kulturminneloven § 1 og § 15a).",
    "resultat": "Dispensasjon med vilkår eller avslag.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "eigarar og brukarar av vedtaksfreda kulturminne"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "kulturminneloven § 15a (departementet; delegert til fylkeskommunen ved forskrift 30.04.1990 nr. 351, som er tom i korpuset)",
+   "hjemmel_tekst": "kulturminneloven § 15a (og § 19 tredje ledd for fredningsområde) – departementet; lagt til fylkeskommunen ved forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 fjerde ledd (ikkje kyrkjer og ikkje kulturminne Riksantikvaren forvaltar, jf. § 2 femte og sjette ledd)",
    "hjemler": [
     {
      "kilde": "lov-1978-06-09-50",
      "eid": "§15a"
+    },
+    {
+     "kilde": "lov-1978-06-09-50",
+     "eid": "§19"
+    },
+    {
+     "kilde": "forskrift-2019-02-15-127",
+     "eid": "§3"
     }
    ],
    "hjemler_uloste": [],
-   "hjemmel_usikker": true,
+   "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -3013,7 +3305,7 @@
    ],
    "merknader": [
     "Fordelinga mellom Riksantikvaren og fylkeskommunen kan ikkje kontrollerast i korpuset (hjemmel_usikker).",
-    "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Delegeringa finst i korpuset: forskrift 15.02.2019 nr. 127 § 3 fjerde ledd gir fylkeskommunen myndigheit etter § 15a og § 19 tredje ledd; Riksantikvaren har saker etter § 2 sjette ledd og kyrkjer. Hjemmelen er dermed kontrollerbar. § 15a er «kan i særlige tilfelle» – fritt skjønn som alle fylkeskommunane utøver, altså regionalt skjønn.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -3038,22 +3330,30 @@
    "tittel": "Tilskot til freda kulturminne i privat eige",
    "gjenbruk": null,
    "omrade": "Kulturminne",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "tilskudd",
    "type": "tilskudd",
-   "formal": "Halde ved like freda kulturminne i privat eige.",
-   "resultat": "Tilskot.",
+   "formal": "Bevare freda kulturminne og kulturmiljø i privat eige og bidra til at dei blir sette i stand etter antikvariske retningsliner (forskrifta § 1).",
+   "resultat": "Vedtak om tilskot (tilskotsbrev med vilkår) eller avslag.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "private eigarar og forvaltarar av freda kulturminne"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 5, § 15",
+   "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 3 (kva det kan givast tilskot til), § 5 (søknad til fylkeskommunen), § 7 (fylkeskommunen avgjer etter skjønn), § 15 (klage til Riksantikvaren)",
    "hjemler": [
     {
      "kilde": "forskrift-2021-08-13-2508",
+     "eid": "§3"
+    },
+    {
+     "kilde": "forskrift-2021-08-13-2508",
      "eid": "§5"
+    },
+    {
+     "kilde": "forskrift-2021-08-13-2508",
+     "eid": "§7"
     },
     {
      "kilde": "forskrift-2021-08-13-2508",
@@ -3062,9 +3362,10 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -3078,7 +3379,9 @@
     "KOSTRA 750"
    ],
    "merknader": [
-    "Statlege midlar; Riksantikvaren er klageinstans."
+    "Statlege midlar; Riksantikvaren er klageinstans.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 3 «kan gis» og § 7: tilskotsgivaren «avgjør om det skal gis tilskudd ... etter en skjønnsmessig vurdering» med prioritering: fritt skjønn -> kompetanse og regionalt skjønn (avgjerd 3). § 7 er den bærande avgjerdsheimelen og mangla.",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-13/FK-14"
@@ -3102,22 +3405,26 @@
    "tittel": "Løyve til fysiske tiltak i vassdrag med innlandsfisk",
    "gjenbruk": null,
    "omrade": "Natur og vassdrag",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Verne produksjonsvilkåra for fisk og andre ferskvassorganismar.",
+   "formal": "Verne produksjonsvilkåra for innlandsfisk og andre ferskvassorganismar mot fysiske inngrep i vassdrag, og styre fiskekultiveringstiltak etter fylkesvise planar.",
    "resultat": "Løyve med vilkår.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "tiltakshavarar i vassdrag utan anadrom laksefisk eller kreps"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "forskrift om fysiske tiltak i vassdrag § 1 (fylkeskommunen for strekningar utan anadrom fisk), lakse- og innlandsfiskloven § 7",
+   "hjemmel_tekst": "forskrift om fysiske tiltak i vassdrag § 1 fjerde ledd (fylkeskommunen for strekningar utan anadrom laksefisk eller kreps), § 2 (løyve og vilkår); lakse- og innlandsfiskloven § 7 andre ledd",
    "hjemler": [
     {
      "kilde": "forskrift-2004-11-15-1468",
      "eid": "§1"
+    },
+    {
+     "kilde": "forskrift-2004-11-15-1468",
+     "eid": "§2"
     },
     {
      "kilde": "lov-1992-05-15-47",
@@ -3126,9 +3433,10 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -3148,7 +3456,9 @@
     "KOSTRA 716"
    ],
    "merknader": [
-    "Statsforvaltaren har strekningar med anadrom laksefisk og kreps (sf:vassdrag-tiltak)."
+    "Statsforvaltaren har strekningar med anadrom laksefisk og kreps (sf:vassdrag-tiltak).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrifta § 2: «Tillatelse … kan gis i enkeltsaker» og «bør gis i henhold til den fylkesvise kultiveringsplan» – fritt skjønn styrt av regionale planar, ikkje rettskrav. Då er det kompetanse og regionalt skjønn. § 2 mangla i hjemmelen.",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [],
    "maling": {
@@ -3175,24 +3485,33 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Hindre spreiing av sjukdom og uønskte artar.",
-   "resultat": "Løyve.",
+   "formal": "Sikre at kultivering ved utsetjing av innlandsfisk og andre ferskvassorganismar tek vare på dei naturlege, stadeigne bestandane og ikkje sprer sjukdom, framande artar eller framande stammar (lakse- og innlandsfiskloven § 1).",
+   "resultat": "Løyve til utsetjing for kultiveringsformål, med vilkår om stamme, opphav, tal, stad og tid, eller avslag.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "fiskerettshavarar og andre som vil setje ut innlandsfisk for kultivering"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "forskrift om utsetting av fisk og andre ferskvannsorganismer § 2",
+   "hjemmel_tekst": "forskrift om utsetting av fisk og andre ferskvannsorganismer § 2 fjerde ledd (fylkeskommunen), § 3 (vilkår); lakse- og innlandsfiskloven § 10",
    "hjemler": [
     {
      "kilde": "forskrift-1993-11-11-1020",
      "eid": "§2"
+    },
+    {
+     "kilde": "forskrift-1993-11-11-1020",
+     "eid": "§3"
+    },
+    {
+     "kilde": "lov-1992-05-15-47",
+     "eid": "§10"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -3209,6 +3528,7 @@
    ],
    "merknader": [
     "«Søknad om fisketillatelse» er lagd hit med usikker heimel (truleg fiske for kultivering etter lakse- og innlandsfiskloven § 13).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 2 fjerde ledd: «Fylkeskommunen kan gi tillatelse» – kompetanse med fritt skjønn som alle fylkeskommunane avgjer, utan heimel for regional forskrift, altså regionalt skjønn etter regelen for nivå. § 3 (vilkår) og lova § 10 (løyvekravet) er berande og mangla.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -3230,7 +3550,7 @@
   },
   {
    "id": "fk:kystsel",
-   "tittel": "Jakt på kystsel: lisens og fellingsløyve",
+   "tittel": "Løyve til jakt på kystsel",
    "gjenbruk": null,
    "omrade": "Natur / hausting",
    "pliktart": "kompetanse",
@@ -3238,13 +3558,13 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Regulere hausting av kystsel innan kvote.",
-   "resultat": "Fellingsløyve og rapportering.",
+   "formal": "Sikre livskraftige selbestandar og samstundes gi høve til berekraftig hausting av sel innanfor fastsette kvotar (forskrifta § 1).",
+   "resultat": "Løyve til seljakt for bestemt person og område innanfor totalkvoten, eventuelt med maksimalkvote per jeger, eller avslag.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "seljegerar (søkjarar om løyve til seljakt)"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "forskrift om regulering av sel på norskekysten § 6 (løyve til seljakt), § 8 (søknad til fylkeskommunen), § 9 (melding om felling), § 10 (stans), § 13 (rapportering)",
+   "hjemmel_tekst": "forskrift om regulering av sel på norskekysten § 6 (løyve til seljakt, maksimalkvote per jeger), § 8 (søknad til fylkeskommunen), § 9 (melding om felling), § 10 (stans), § 13 (rapportering)",
    "hjemler": [
     {
      "kilde": "forskrift-2009-12-22-1745",
@@ -3256,11 +3576,20 @@
     },
     {
      "kilde": "forskrift-2009-12-22-1745",
+     "eid": "§9"
+    },
+    {
+     "kilde": "forskrift-2009-12-22-1745",
      "eid": "§10"
+    },
+    {
+     "kilde": "forskrift-2009-12-22-1745",
+     "eid": "§13"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -3291,6 +3620,7 @@
    ],
    "merknader": [
     "Gjeld berre kystfylka. Fylkeskommunen kan setje maksimalkvotar (§ 6 sjette ledd).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9 og § 13 stod i hjemmelteksten men mangla i kontrollista. Forskrifta kallar det «tillatelse til seljakt»; lisens og fellingsløyve er ikkje omgrep i forskrifta. Rapportering er ei plikt for jegeren og høyrer ikkje til resultatet. Målgruppa er seljegerar.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -3315,19 +3645,27 @@
    "tittel": "Akvakulturløyve (sakshandsaming og tildeling)",
    "gjenbruk": null,
    "omrade": "Havbruk",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Tildele løyve til akvakultur.",
-   "resultat": "Løyve, registrering i akvakulturregisteret.",
+   "formal": "Fremje ei lønnsam og konkurransedyktig akvakulturnæring innanfor ramma av ei berekraftig utvikling, og bidra til verdiskaping langs kysten (akvakulturloven § 1).",
+   "resultat": "Vedtak om akvakulturløyve (andre artar) eller lokalitetsklarering, eller avslag.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "søkjarar om akvakulturløyve og lokalitetsklarering"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "laksetildelingsforskriften § 3-1 og § 7-1; forskrift om tildeling av tillatelse til akvakultur av andre arter § 9 (søknaden «sendes til og behandles av fylkeskommunen»)",
+   "hjemmel_tekst": "akvakulturloven § 4 og § 6 (departementet «kan etter søknad gi tillatelse»; § 6 andre ledd: forskrift om kva søknader fylkeskommunane skal behandle) og § 16 (avveging av arealinteresser); laksetildelingsforskriften § 3-1, § 7-1 og § 8-3 (søknad om løyve og lokalitetsklarering «sendes til og behandles av fylkeskommunen»); forskrift om tildeling av tillatelse til akvakultur av andre arter § 4 tredje ledd og § 9",
    "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-79",
+     "eid": "§6"
+    },
+    {
+     "kilde": "lov-2005-06-17-79",
+     "eid": "§16"
+    },
     {
      "kilde": "forskrift-2022-11-07-1929",
      "eid": "§3-1"
@@ -3337,15 +3675,24 @@
      "eid": "§7-1"
     },
     {
+     "kilde": "forskrift-2022-11-07-1929",
+     "eid": "§8-3"
+    },
+    {
+     "kilde": "forskrift-2004-12-22-1799",
+     "eid": "§4"
+    },
+    {
      "kilde": "forskrift-2004-12-22-1799",
      "eid": "§9"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Om «kan» i akvakulturloven § 6 gir fritt skjønn eller berre er ein kompetanseregel med rettskrav når vilkåra er oppfylte, kan ikkje avgjerast sikkert frå lovteksten åleine (forarbeida er ikkje i korpuset). Les prosjekteigaren det som rettskrav, skal masteren vere plikt og nasjonalt_lik.",
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -3354,14 +3701,14 @@
    "betinget": null,
    "vakter": [],
    "sentralisert": null,
-   "klynger": [
-    "dialogmøte mellom havbruksnæringen og forvaltningen i nord 15.10."
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KOSTRA 701"
    ],
    "merknader": [
-    "hjemmel_usikker: forskrifta som legg tildelinga til fylkeskommunen, er ikkje kontrollert."
+    "hjemmel_usikker: forskrifta som legg tildelinga til fylkeskommunen, er ikkje kontrollert.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Lova og forskriftene seier «kan» (akvakulturloven § 6 første ledd, andre arter-forskrifta § 4 tredje ledd, laksetildelingsforskriften § 8-3) og krev ei avveging av arealinteresser (§ 16): fritt skjønn, ingen rett når vilkåra er oppfylte -> kompetanse, regionalt skjønn (avgjerd 3). Lovheimelen § 6 og lokalitetsklareringa (§ 8-3) mangla; fylkeskommunen avgjer etter § 4 tredje ledd. Formålet var aktiviteten; registrering i akvakulturregisteret gjer Fiskeridirektoratet.",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-12"
@@ -3377,8 +3724,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 1,
-   "enheter_med_skjema": 1
+   "skjema": 0,
+   "enheter_med_skjema": 0
   },
   {
    "id": "fk:friluftsliv",
@@ -3390,10 +3737,12 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "tilskudd",
    "type": "tilskudd",
-   "formal": "Stimulere friluftsliv og sikre areal.",
-   "resultat": "Tilskot; fråsegn til Miljødirektoratet. I tillegg avgjer fylkeskommunen mellombels omdisponering og mindre grenseendringar for statleg sikra friluftsområde (§ 3 andre ledd).",
+   "formal": "Ta vare på og utvikle areal, ferdselsårer og anlegg for friluftsliv og stimulere til friluftsliv.",
+   "resultat": "Tilskot frå statlege friluftslivsmidlar; vedtak om mellombels omdisponering eller mindre grenseendring for statleg sikra friluftsområde; fråsegn om søknad om statleg sikring.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "kommuner",
+    "interkommunale friluftsråd",
+    "lag og organisasjonar som søkjer friluftslivsmidlar"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 1, § 3",
@@ -3409,6 +3758,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -3433,7 +3783,8 @@
     "KOSTRA 716"
    ],
    "merknader": [
-    "Grensa mot tilleggstypane er uklar: fylkeskommunane har også eigne friluftsmidlar."
+    "Grensa mot tilleggstypane er uklar: fylkeskommunane har også eigne friluftsmidlar.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 1 (formål og fordeling) og § 3 (søknader frå kommunar og interkommunale friluftsråd; avgjerd om omdisponering og grenseendring). Målgruppa er snevrare enn «innbyggere og virksomheter»; resultatet skal vere det søkjaren får."
    ],
    "jurist_funn": [
     "FK-13/FK-14",
@@ -3458,26 +3809,42 @@
    "tittel": "Regionale tilretteleggingsmidlar i landbruket",
    "gjenbruk": null,
    "omrade": "Næring / landbruk",
-   "pliktart": "plikt",
-   "lovpalagt": true,
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "tilskudd",
    "type": "tilskudd",
-   "formal": "Utviklingstiltak i landbruket.",
-   "resultat": "Tilskot.",
+   "formal": "Leggje til rette for regional næringsutvikling, rekruttering og kompetanseheving for å styrkje verdiskapinga i landbruket (forskrifta § 1).",
+   "resultat": "Vedtak om tilskot med vilkår, eller avslag.",
    "malgruppe": [
-    "innbyggere og virksomheter"
+    "kommuner",
+    "organisasjoner",
+    "forskings- og utviklingsinstitusjonar",
+    "føretak med tiltak for fellesgode i næringsutviklinga"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket; § 9 (vedtak av fylkeskommunen), § 10 (klage til Landbruksdirektoratet)",
+   "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket § 2 og § 3 (tilskot «kan gis»), § 6 (utmåling og tildeling), § 9 (vedtak av fylkeskommunen), § 10 (klage til Landbruksdirektoratet)",
    "hjemler": [
     {
      "kilde": "forskrift-2019-12-20-2082",
-     "eid": "§5"
+     "eid": "§2"
+    },
+    {
+     "kilde": "forskrift-2019-12-20-2082",
+     "eid": "§3"
+    },
+    {
+     "kilde": "forskrift-2019-12-20-2082",
+     "eid": "§6"
+    },
+    {
+     "kilde": "forskrift-2019-12-20-2082",
+     "eid": "§9"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -3496,7 +3863,9 @@
     "KOSTRA 701"
    ],
    "merknader": [
-    "Forskrifta nemner ikkje statsforvaltaren."
+    "Forskrifta nemner ikkje statsforvaltaren.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrifta § 2 og § 3: tilskot «kan gis» -> kompetanse (avgjerd 3); regionalt skjønn er alt rett. Kontrollista hadde berre § 5 (søknadskrav); dei bærande er §§ 2, 3, 6 og 9. Målgruppa følgjer av § 2.",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-13/FK-14",
@@ -3523,16 +3892,16 @@
    "omrade": "Vidaregåande opplæring",
    "pliktart": "plikt",
    "lovpalagt": true,
-   "myndighetskilde": "lov_direkte",
+   "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
    "formal": "Unngå at elevar, vaksne og privatistar må ta fag dei alt har bestått.",
-   "resultat": "Vedtak om godkjenning av fag som bestått.",
+   "resultat": "Vedtak om godkjenning av fag eller skoleår (i utlandet) som bestått, eventuelt førehandsgodkjenning på vilkår.",
    "malgruppe": [
-    "innbyggere"
+    "elevar, privatistar og vaksne deltakarar i vidaregåande opplæring"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "opplæringsforskrifta § 5-11 (elevar og privatistar), § 14-6 (vaksne)",
+   "hjemmel_tekst": "opplæringsforskrifta § 5-11 (elevar og privatistar), § 14-6 (vaksne), jf. oppll. § 5-4 tredje ledd",
    "hjemler": [
     {
      "kilde": "forskrift-2024-06-03-900",
@@ -3541,10 +3910,15 @@
     {
      "kilde": "forskrift-2024-06-03-900",
      "eid": "§14-6"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-4"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -3563,7 +3937,9 @@
     "søknad om godkjenning av utvekslingsår i utlandet"
    ],
    "ytre_lister": [],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Det er forskrifta § 5-11 (heimla i oppll. § 5-4 tredje ledd) som legg søknaden til fylkeskommunen; lova sjølv nemner ikkje fylkeskommunen, så myndigheitskjelda er forskrift. § 5-11 andre ledd gjeld også skoleår i utlandet og førehandsgodkjenning. Målgruppa er elevar og privatistar (§ 5-11) og vaksne deltakarar (§ 14-6)."
+   ],
    "jurist_funn": [
     "FK-02",
     "MANGEL-FK4"
@@ -3587,29 +3963,42 @@
    "tittel": "Avgjerd om inngrep i automatisk freda kulturminne",
    "gjenbruk": null,
    "omrade": "Kulturminne",
-   "pliktart": "plikt",
-   "lovpalagt": true,
-   "myndighetskilde": "delegert_statlig",
+   "pliktart": "kompetanse",
+   "lovpalagt": false,
+   "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
    "formal": "Avvege inngrep mot vernet av automatisk freda kulturminne.",
-   "resultat": "Løyve med vilkår eller avslag (klage til departementet).",
+   "resultat": "Vedtak om at tiltaket kan setjast i verk, eventuelt med vilkår, eller avslag (klage til Riksantikvaren).",
    "malgruppe": [
-    "innbyggere"
+    "tiltakshavarar som vil gjere inngrep i automatisk freda kulturminne"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "kulturminneloven § 8 («vedkommende myndighet avgjør») jf. § 28",
+   "hjemmel_tekst": "kulturminneloven § 8 første og andre ledd («vedkommende myndighet avgjør»), jf. § 28; forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 andre ledd (fylkeskommunen har myndigheit etter § 8); klage til Riksantikvaren (forskrifta § 13)",
    "hjemler": [
     {
      "kilde": "lov-1978-06-09-50",
      "eid": "§8"
+    },
+    {
+     "kilde": "lov-1978-06-09-50",
+     "eid": "§28"
+    },
+    {
+     "kilde": "forskrift-2019-02-15-127",
+     "eid": "§3"
+    },
+    {
+     "kilde": "forskrift-2019-02-15-127",
+     "eid": "§13"
     }
    ],
    "hjemler_uloste": [],
-   "hjemmel_usikker": true,
+   "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "Fylkeskommunen har plikt til å avgjere meldinga snarast, men utfallet er skjønnsmessig; vi har lagt vekt på at søkjaren ikkje har rett til løyve.",
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -3622,7 +4011,8 @@
    "ytre_lister": [],
    "merknader": [
     "Myndigheitsplasseringa (forskrift om ansvarsfordeling etter § 28) er ikkje i korpuset.",
-    "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7)."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Myndigheitsforskrifta (forskrift 15.02.2019 nr. 127) er i korpuset: § 3 andre ledd legg myndigheita etter kml. § 8 til fylkeskommunen (unnateke saker etter § 2 sjette ledd, kyrkjer og samiske kulturminne), og § 13 gjer Riksantikvaren til klageinstans, ikkje departementet. Hjemmelen er dermed kontrollerbar. § 8 gir ingen rett til inngrep når vilkår er oppfylte; fylkeskommunen avgjer «om og i tilfelle på hvilken måte» – fritt skjønn, altså kompetanse (avgjerd 3) med regionalt skjønn (byggesakas regel).",
+    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
     "FK-10"
@@ -3651,25 +4041,50 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Avgjere kvar akvakulturverksemd kan drivast.",
+   "formal": "Sikre at akvakultur blir lokalisert miljømessig forsvarleg og etter ei avveging av arealinteressene i sjø og ferskvatn.",
    "resultat": "Vedtak om klarering, endring eller utviding av lokalitet.",
    "malgruppe": [
-    "virksomheter"
+    "akvakulturverksemder (søkjarar om klarering av lokalitet)"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "laksetildelingsforskriften kap. 8, særleg § 8-2 og § 8-10",
+   "hjemmel_tekst": "akvakulturloven § 6 (andre ledd: forskrift om kva søknader fylkeskommunane behandlar), § 15 og § 16; laksetildelingsforskriften § 3-1 (søknaden blir behandla av fylkeskommunen), § 8-1, § 8-3 og § 8-10; andre arter-forskriften § 7 og § 9",
    "hjemler": [
     {
+     "kilde": "lov-2005-06-17-79",
+     "eid": "§6"
+    },
+    {
+     "kilde": "lov-2005-06-17-79",
+     "eid": "§16"
+    },
+    {
      "kilde": "forskrift-2022-11-07-1929",
-     "eid": "§8-2"
+     "eid": "§3-1"
+    },
+    {
+     "kilde": "forskrift-2022-11-07-1929",
+     "eid": "§8-1"
+    },
+    {
+     "kilde": "forskrift-2022-11-07-1929",
+     "eid": "§8-3"
     },
     {
      "kilde": "forskrift-2022-11-07-1929",
      "eid": "§8-10"
+    },
+    {
+     "kilde": "forskrift-2004-12-22-1799",
+     "eid": "§7"
+    },
+    {
+     "kilde": "forskrift-2004-12-22-1799",
+     "eid": "§9"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast.",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -3683,7 +4098,9 @@
    "sentralisert": null,
    "klynger": [],
    "ytre_lister": [],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Bærande er kravet om klarering (laksetildelingsforskriften § 8-1) og vilkåra (§ 8-3, andre arter-forskriften § 7); at fylkeskommunen er mynde følgjer av § 3-1 og andre arter-forskriften § 9, med heimel i akvakulturloven § 6 andre ledd. § 8-2 berre viser til § 3-1. Formålet gjentok resultatet; akvakulturloven §§ 1, 15, 16."
+   ],
    "jurist_funn": [
     "FK-12",
     "MANGEL-FK5"
@@ -3712,13 +4129,14 @@
    "myndighetskilde": "forskrift_tillagt",
    "rolle": "myndighetsutovelse",
    "type": "myndighetsutovelse",
-   "formal": "Regulere fiske etter innlandsfisk.",
-   "resultat": "Løyve; lokal forskrift om fiske og fangstrapportering (§ 4).",
+   "formal": "Sikre at uttak og fiske av innlandsfisk som fylkeskommunen forvaltar, ikkje trugar bestandane, samstundes som forsking og berekraftig hausting blir mogleg (naturmangfoldloven § 18 andre ledd, lakse- og innlandsfiskloven § 1).",
+   "resultat": "Løyve til uttak av fisk til vitskaplege formål, eller avslag; regionale reglar om fisket som gjeld for fiskarane (§ 4).",
    "malgruppe": [
-    "innbyggere"
+    "forskarar og institusjonar som søkjer om uttak av innlandsfisk",
+    "fiskarar i vassdrag med innlandsfisk som fylkeskommunen forvaltar"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "innlandsfiskeforskriften § 4, § 5",
+   "hjemmel_tekst": "innlandsfiskeforskriften § 5 andre punktum (løyve til uttak til vitskaplege formål), jf. naturmangfoldloven § 18 første ledd bokstav f; § 4 (regionale reglar om fisket og fangstrapportering), jf. lakse- og innlandsfiskloven § 34",
    "hjemler": [
     {
      "kilde": "forskrift-2009-06-26-851",
@@ -3727,14 +4145,23 @@
     {
      "kilde": "forskrift-2009-06-26-851",
      "eid": "§4"
+    },
+    {
+     "kilde": "lov-2009-06-19-100",
+     "eid": "§18"
+    },
+    {
+     "kilde": "lov-1992-05-15-47",
+     "eid": "§34"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": "§ 4 er forskriftskompetanse og ikkje ei teneste med eit eige vedtak til ein brukar; det kan vere betre å la masteren berre gjelde uttaksløyvet (§ 5) og bruke § 4 som grunnlag for variasjonsnivået.",
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "regional forskrift mulig",
-    "hjemmel_lokal_forskrift": "Fylkeskommunen kan gi lokal forskrift om fiske og fangstrapportering (innlandsfiskeforskriften § 4).",
+    "hjemmel_lokal_forskrift": "innlandsfiskeforskriften § 4: fylkeskommunen kan fastsetje nærare reglar om fisketid, reiskap, fangstmetodar, bifangst og fangstrapportering.",
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -3748,6 +4175,7 @@
    ],
    "ytre_lister": [],
    "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 5 andre punktum byggjer på naturmangfoldloven § 18 første ledd bokstav f, og § 4 på lova § 34; begge mangla. «Lokal forskrift» er regional forskrift frå fylkeskommunen.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -3778,10 +4206,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Oppfylle samiske elevar sin rett til opplæring i samisk.",
-   "resultat": "Opplæring i samisk (nordsamisk, sørsamisk eller lulesamisk).",
+   "formal": "Sikre at samiske elevar og elevar med samisk frå grunnskolen kan halde fram med og utvikle samiskopplæringa si i vidaregåande opplæring.",
+   "resultat": "Opplæring i nordsamisk, sørsamisk eller lulesamisk, ved behov delvis i eit samiskspråkleg miljø.",
    "malgruppe": [
-    "innbyggere"
+    "samiske elevar i vidaregåande opplæring",
+    "elevar som har hatt opplæring i eller på samisk i grunnskolen"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "opplæringslova § 6-2",
@@ -3793,6 +4222,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -3806,7 +4236,9 @@
    "sentralisert": null,
    "klynger": [],
    "ytre_lister": [],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 6-2 første og andre ledd avgrensar kven som har retten; tredje ledd gir rett til opplæring i samiskspråkleg miljø når det trengst. Formålet gjentok resultatet."
+   ],
    "jurist_funn": [
     "MANGEL-FK1"
    ],
@@ -3834,10 +4266,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Oppfylle retten til opplæring for elevar med høyrsels- eller synshemming.",
+   "formal": "Sikre at elevar med høyrselshemming og elevar som er blinde eller sterkt svaksynte, får likeverdig vidaregåande opplæring på teiknspråk eller i punktskrift.",
    "resultat": "Opplæring med teiknspråktolk, ved teiknspråkskole eller i punktskrift.",
    "malgruppe": [
-    "innbyggere"
+    "elevar i vidaregåande opplæring med høyrselshemming",
+    "blinde og sterkt svaksynte elevar i vidaregåande opplæring"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "opplæringslova § 6-3, § 6-4; opplæringsforskrifta § 4-11",
@@ -3849,10 +4282,15 @@
     {
      "kilde": "lov-2023-06-09-30",
      "eid": "§6-4"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§4-11"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -3866,7 +4304,9 @@
    "sentralisert": null,
    "klynger": [],
    "ytre_lister": [],
-   "merknader": [],
+   "merknader": [
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Opplæringsforskrifta § 4-11 stod i hjemmelteksten, men ikkje i kontrollista. Målgruppa følgjer av §§ 6-3 og 6-4."
+   ],
    "jurist_funn": [
     "MANGEL-FK1"
    ],
@@ -3894,25 +4334,18 @@
    "navn": null,
    "hele_klynger": [
     "figurteateret - søknad om samproduksjon",
-    "forslag til mottaker av fylkeskulturpris for finnmark",
-    "fylkeskulturprisen - forslag til kandidat",
     "kulturnæringsfondet finnmark",
     "musikk i nordland - søknad om samproduksjon",
-    "nominasjon til fylkeskulturprisen",
     "rapport - den kulturelle spaserstokken",
     "rapport og regnskap for tilskudd til kultur og idrett",
     "rapportering på festivaltilskudd",
     "rapportering på tilskudd fra regionalt kulturfond finnmark",
     "rapportering på tilskudd til kvenske/norskfinske formål i finnmark",
-    "rapportering på tilskudd til livsmestrings- og lavterskel rustiltak",
     "rapportering på tilskudd til samiske formål i finnmark",
-    "rapportering på tilskudd til styrking av frivillig aktivitet og deltakelse",
     "rapportering på tilskudd til tiltak for kulturarven i finnmark",
     "rapportering tilskudd kultur, miljø og folkehelse",
-    "rapportering – cowork møre og romsdal",
     "rapportering – den kulturelle spaserstokken",
     "rapportering – driftstilskot",
-    "rapportering – etablering og utvikling av kommunale frisklivs-, lærings- og meistringstilbod",
     "rapportering – kulturell og kreativ næring",
     "rapportering – kunstnarstipend",
     "rapportering – møremusikarordninga: tilskot til innleige av profesjonelle frilansmusikarar",
@@ -3937,21 +4370,19 @@
     "søknad om prosjektstøtte til kystkultur og uthavner",
     "søknad om stipend for kunstnere",
     "søknad om tilskudd - kulturtransport",
-    "søknad om tilskudd til frivillige organisasjoner",
     "søknad om tilskudd til kulturarv",
     "søknad om tilskudd til kulturtiltak",
-    "søknad om tilskudd til rehabilitering av kunstgressbaner",
     "søknad om tilskudd til verneverdige kulturminner",
+    "søknad om tilskudd til å tette tak",
     "søknad til regionalt kulturfond agder",
     "søknadsskjema for faste driftstilskudd - kulturminnevern og kulturturisme",
-    "søknadsskjema idrettsstipend",
     "tilskudd - ung kultur",
     "tilskudd til kunstproduksjon",
     "tilskudd til kunstproduksjon - rapportering",
     "tilskuddsordning for kulturell og kreativ næring"
    ],
    "merknader": [],
-   "skjema": 56
+   "skjema": 47
   },
   {
    "id": "fk-t:idrett",
@@ -3960,11 +4391,15 @@
    "merke": "ikke lovpålagt",
    "navn": null,
    "hele_klynger": [
+    "rapport og regnskap for tilskudd til kultur og idrett",
+    "rapportering – prosjektstøtte til allmennkultur og idrett",
     "søknad om idrettsstipend",
+    "søknad om tilskudd til rehabilitering av kunstgressbaner",
+    "søknadsskjema idrettsstipend",
     "toppidrettsstipend"
    ],
    "merknader": [],
-   "skjema": 2
+   "skjema": 6
   },
   {
    "id": "fk-t:frivillig-folkehelse",
@@ -3974,16 +4409,18 @@
    "navn": null,
    "hele_klynger": [
     "frivillighetsstipend",
-    "kandidat til årets tilgjengelighetspris",
-    "nominasjon til folkehelseprisen",
     "rapportering - fond for inkludering og redusert utenforskap",
     "rapportering - frivillighetsløyve",
     "rapportering på bruk av frivillighetstilskudd",
+    "rapportering på tilskudd til livsmestrings- og lavterskel rustiltak",
+    "rapportering på tilskudd til styrking av frivillig aktivitet og deltakelse",
+    "rapportering tilskudd kultur, miljø og folkehelse",
+    "rapportering – etablering og utvikling av kommunale frisklivs-, lærings- og meistringstilbod",
     "rapportskjema - tilskudd fra trøndelag fylkeskommune til sommerjobb for ungdom",
     "søknad - frivillighetsløyve",
     "søknad om tilskudd fra redningsplanken",
+    "søknad om tilskudd til frivillige organisasjoner",
     "søknad om tilskudd til liv og røre på egen skole",
-    "søknad om utviklingsstipend som ambassadør for lokal mat",
     "søknad til ungdomskassa troms",
     "tilskudd for lavterskeltiltak - rus og livsmestring",
     "tilskudd til frivilligsentraler",
@@ -3992,7 +4429,7 @@
     "ulf - ungdommens livskvalitetsfond"
    ],
    "merknader": [],
-   "skjema": 18
+   "skjema": 20
   },
   {
    "id": "fk-t:naering",
@@ -4003,17 +4440,18 @@
    "hele_klynger": [
     "melkekvotefondet finnmark – søknad",
     "rapportering - troms holding fokus møteplasser",
+    "rapportering – cowork møre og romsdal",
     "rekrutterings- og kvotefondet – søknad",
     "stimuleringsmidler for å fremme deltakelse i interreg-programmene fra kommuner og næringsliv i agder",
     "søknad om midler til mentor- og traineeordning for innvandrere",
     "søknad om tilskudd til etablereropplæring for innvandrere",
-    "søknad om tilskudd til å tette tak",
+    "søknad om utviklingsstipend som ambassadør for lokal mat",
     "søknad på kystutviklingsfondet",
     "søknad til etablereropplæring for innvandrere",
     "søknad til fundament"
    ],
    "merknader": [],
-   "skjema": 10
+   "skjema": 11
   },
   {
    "id": "fk-t:trafikksikkerhet",
@@ -4022,6 +4460,7 @@
    "merke": "ikke lovpålagt",
    "navn": null,
    "hele_klynger": [
+    "innsending av byggeplan - fysiske trafikksikkerhetstiltak",
     "rapport på tilskudd til vegetasjonsrydding langs fylkesveg av vilthensyn",
     "rapportering - trafikksikkerhetsmidler",
     "søknad om tilskudd til trafikksikkerhetstiltak i nærmiljøet",
@@ -4035,7 +4474,7 @@
     "tilskudd til skolevegtiltak på kommunale veger"
    ],
    "merknader": [],
-   "skjema": 11
+   "skjema": 12
   },
   {
    "id": "fk-t:kompetanse",
@@ -4051,10 +4490,13 @@
     "rapportering på hospiteringsordning for yrkesfaglærere",
     "søknad om flerårige samarbeidsavtaler og tilskudd",
     "søknad om kompetanseutvikling i yrkesfagene - dekomp-y",
-    "søknad om midler til utviklingsprosjekt for fleire læreplasser"
+    "søknad om midler til utviklingsprosjekt for fleire læreplasser",
+    "søknad om stimuleringsmidler - fagopplæring",
+    "søknad om støtte til stimuleringsmidler for opplæring i bedrift",
+    "søknad om tilskot for kompetanseutvikling i lærebedrifter"
    ],
    "merknader": [],
-   "skjema": 8
+   "skjema": 11
   },
   {
    "id": "fk-t:prisar",
@@ -4064,11 +4506,18 @@
    "navn": null,
    "hele_klynger": [
     "forslag til kandidat vestfold litteraturpris",
+    "forslag til mottaker av fylkeskulturpris for finnmark",
+    "fylkeskulturprisen - forslag til kandidat",
+    "kandidat til årets tilgjengelighetspris",
+    "nominasjon til folkehelseprisen",
+    "nominasjon til fylkeskulturprisen",
     "årets lærebedrift",
-    "årets lærling"
+    "årets lærebedrift i trøndelag",
+    "årets lærling",
+    "årets lærling, praksisbrevkandidat, lærekandidat eller kandidat for fagbrev på jobb"
    ],
    "merknader": [],
-   "skjema": 3
+   "skjema": 10
   },
   {
    "id": "fk-t:ombod",
@@ -4095,7 +4544,6 @@
    "hele_klynger": [
     "fagskolen - energirådgiver elektro",
     "fagskolen - ex - risiko i elektriske anlegg",
-    "fagskolen - fagråd bygg og teknologi",
     "fagskolen - industrifagskolen søknadskjema (ekomtekniker)",
     "fagskolen - industrifagskolen søknadskjema (energirådgiver bygg)",
     "fagskolen - itb i bygg og anlegg for entrepenører",
@@ -4111,8 +4559,9 @@
     "fagskolen fg kurs påmeldingskjema",
     "fagskolen helse - intensjonsavtale for hospitering",
     "fagskolen helse - intensjonsavtale for praksis",
+    "innsøking til moduler i stomi og i sår og sårbehandling for helsefagarbeidere",
+    "innsøkning til moduler i eldrehelse",
     "oppmelding til kontinueringseksamen ved bodø maritime fagskole",
-    "samtykkeerklæring til bruk av bilder og video av studenter i studiesammenheng - fagskolen i agder",
     "sluttmelding for student på fagskolen i agder",
     "studiekontrakt fagskolen i nord",
     "studiekontrakt fagskolen innlandet",
@@ -4164,7 +4613,68 @@
   }
  ],
  "skjemaregler": {
-  "delte_klynger": {},
+  "delte_klynger": {
+   "innmelding til kontrakt og oppmelding til prøve – kandidater som følger modulbasert opplæringsløp i skole": {
+    "modus": "alle",
+    "utelat": null,
+    "utelat_grunn": null,
+    "regler": [
+     {
+      "navn": "",
+      "mastere": [
+       "fk:laerekontrakt",
+       "fk:fagprove"
+      ],
+      "grunn": "Rettingsrunden: Skjemaet gjeld både innmelding til kontrakt og oppmelding til prøve."
+     }
+    ]
+   },
+   "rapport og regnskap for tilskudd til kultur og idrett": {
+    "modus": "alle",
+    "utelat": null,
+    "utelat_grunn": null,
+    "regler": [
+     {
+      "navn": "",
+      "mastere": [
+       "fk-t:kultur",
+       "fk-t:idrett"
+      ],
+      "grunn": "Rettingsrunden: Rapport gjeld tilskot til både kultur og idrett."
+     }
+    ]
+   },
+   "rapportering tilskudd kultur, miljø og folkehelse": {
+    "modus": "alle",
+    "utelat": null,
+    "utelat_grunn": null,
+    "regler": [
+     {
+      "navn": "",
+      "mastere": [
+       "fk-t:kultur",
+       "fk-t:frivillig-folkehelse"
+      ],
+      "grunn": "Rettingsrunden: Rapporten gjeld tilskot til både kultur og folkehelse."
+     }
+    ]
+   },
+   "rapportering – prosjektstøtte til allmennkultur og idrett": {
+    "modus": "alle",
+    "utelat": null,
+    "utelat_grunn": null,
+    "regler": [
+     {
+      "navn": "",
+      "mastere": [
+       "fk-t:kultur",
+       "fk-t:idrett"
+      ],
+      "grunn": "Rettingsrunden: Prosjektstøtte til allmennkultur og idrett."
+     }
+    ]
+   }
+  },
   "tillegg_klynger": [],
   "tillegg_til_master": [],
   "tillegg_utelat": null,
@@ -4202,6 +4712,7 @@
    "bestillingsskjema til reise for prøvenemnder": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "delegasjon": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "delegering av anvisningsmyndighet": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "dialogmøte mellom havbruksnæringen og forvaltningen i nord 15.10.": "Rettingsrunden: Påmelding til dialogmøte.",
    "din rett til innsyn i egne personopplysninger og andre rettigheter": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (fk:aktorplikter)",
    "dokumentasjonsskjema": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "egenerklæring for prøvenemndsmedlem i agder": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -4209,8 +4720,10 @@
    "elevavtale - låneavtale": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "elevkontrakt bardufoss vgs": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "erklæring om teieplikt for folkevalde i møre og romsdal fylkeskommune": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "fagskolen - fagråd bygg og teknologi": "Rettingsrunden: Fagråd ved fagskolen er eit internt rådgjevande organ, ikkje tjeneste.",
    "folkevalgt - tapt arbeidsfortjeneste": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "forespørsel om uttalelse til dispensasjon til spesialtransport": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "forslag på prøvenemdsmedlem": "Rettingsrunden: Forslag på prøvenemndsmedlem er rekruttering, ikkje tjeneste.",
    "forslag til fredning av kulturminne": "Statlig oppgave: et statlig organ treffer vedtaket. (fk:kml-fredingsforslag)",
    "gdpr - innsynskrav": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (fk:aktorplikter)",
    "henvendelse til nordland fylkeskommune": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (fk:aktorplikter)",
@@ -4224,6 +4737,7 @@
    "innkjøp: spørsmål": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "innkjøp: tilbud": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "innmelding av avvik fra operatører": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "innmelding av avvik fra operatører - demo: flere holdeplasser": "Rettingsrunden: Demo/internt avviksskjema for operatørar.",
    "innmelding av enkeltpersonfortak - yrkesskadeforsikring for yff/utplassering": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "innmelding av rekrutteringsbehov til bemanningsrådet": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "innmelding av sak til regionalt planforum": "Intern oppgave eller styring uten vedtak mot innbygger, virksomhet eller kommune. (fk:regional-plan)",
@@ -4236,10 +4750,12 @@
    "kart - demo": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "kartlegging av informasjon i digitale tjenester": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "kontakt bypakke tønsberg-regionen": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "kontaktskjema kollektiv - billetter og app": "Rettingsrunden: Kontaktskjema om billettar og app.",
    "kontaktskjema kollektiv - bysykkel": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "kontaktskjema kollektiv - chatbot": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "kontaktskjema kollektiv - hittegods": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "kontaktskjema kollektiv - refusjon": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "kontaktskjema kollektiv - transportmiddel og stoppested": "Rettingsrunden: Kontaktskjema om transportmiddel og stoppestad.",
    "krav om innsyn": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (fk:aktorplikter)",
    "lederstøtte - fylkesadministrasjon - tjenestetorget": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "læretid i europa/erasmus+ utveksling - registrering av deltakarar": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -4265,9 +4781,12 @@
    "partsinnsyn i tannlegejournal og andre saker hos tannhelsetjenesten": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (fk:aktorplikter)",
    "portering av mobilabonnement": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "ppt - systemsak og kursbestilling": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "praksiskalkulator for praksiskandidater": "Rettingsrunden: Kalkulator.",
+   "privatisteksamen - innrapportering av eksamensoppgavesett": "Rettingsrunden: Intern innrapportering av eksamensoppgåvesett.",
    "påmelding til eksamensforberedende kurs nettskolen innlandet": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "påmelding til nettkurs hos nettskolen i nordland": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "påmelding til nettskolen i nordland": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "registering av nytt medlem i prøvenemnd": "Rettingsrunden: Registrering av prøvenemndsmedlem er internt.",
    "registrere personalia/endre bankkontonummer": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "registrering av brukere i biblioteksystemet": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "registrering av droner og kamera": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -4275,8 +4794,10 @@
    "registrering av foresattinformasjon for elever over 18 år som gir foresatte tilgang til visma inschool": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "registrering av informasjon fra lærerstudenter": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "registrering av kontaktinformasjon til foresatte/pårørende": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "registrering av medlemmer i prøvenemnder": "Rettingsrunden: Rekruttering/registrering av medlemer i prøvenemnder er internt.",
    "registrering av personopplysninger - folkevalgte i nordland fylkeskommune": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "registrering av personopplysninger for nyansatte": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "registrering av prøvenemndsmedlemmer": "Rettingsrunden: Registrering av prøvenemndsmedlemer er internt.",
    "registrering av pårørende for elever over 18 år": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "registrering av pårørende i visma inschool": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "registrering av samarbeidsorgan i østfold": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -4298,6 +4819,7 @@
    "samtykkeerklæring og fullmakt - fritak fra taushetsplikten": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "samtykkeerklæring til bruk av bilder og video av elever i skolesammenheng - foreldre til barn under 15 år og barn uten samtykkekompetanse": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "samtykkeerklæring til bruk av bilder og video av elever i skolesammenheng – for elever over 15 år": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "samtykkeerklæring til bruk av bilder og video av studenter i studiesammenheng - fagskolen i agder": "Rettingsrunden: Samtykke til bruk av bilete.",
    "samtykkerklæring - helse": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "samtykkeskjema": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "send oss din innovasjons- og digitaliseringsidé": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -4319,6 +4841,8 @@
    "taushetserklæring telemark fylkeskommune": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "test - melding om foreldrepermisjon til arbeidsgiver": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "test - samtykke til skole-hjem samarbeid for elever over 18 år": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "test - søknad om kryssing, framføring og graving i eller langs fylkesveg": "Rettingsrunden: Testskjema.",
+   "test - søknad om lagring av tømmer langs fylkesveg": "Rettingsrunden: Testskjema.",
    "test - søknad om pleiepenger": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "test - tilmeldingsskjema": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "testexcelavlevering": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -4402,8 +4926,8 @@
  "uklarheter": [
   {
    "tema": "Kulturminnemyndigheten",
-   "tekst": "Fylkeskommunens myndighet etter kulturminneloven (§ 8, § 15a og undersøkelsesplikten) bygger på forskriften om faglig ansvarsfordeling og delegeringen 1990/351, som ikke kan kontrolleres i korpuset. Masterne står med usikker hjemmel og myndighetskilden delegert_statlig.",
-   "kilde": "forarbeidet, spørsmål 4"
+   "tekst": "Forarbeidet bygde på delegeringen 1990/351, som ikke kunne kontrolleres. Rettingsrunden fant myndighetsforskriften (forskrift 15. februar 2019 nr. 127 § 3) i korpuset, så kulturminnemasterne har nå kontrollert hjemmel. Klageinstansen er Riksantikvaren (forskriften § 13), ikke departementet.",
+   "kilde": "rettingsrunden"
   },
   {
    "tema": "Huller i kilden",
@@ -4417,8 +4941,8 @@
   },
   {
    "tema": "Plikt eller kompetanse for vegløyver",
-   "tekst": "Bare reklameskilt (veglova § 33 «kan») er kompetanse. De andre vegløyvene står som plikt etter regelen i avgjørelse 3, men juristen mente at flere kan være fritt skjønn.",
-   "kilde": "juristangrepet FK-16"
+   "tekst": "Etter rettingsrunden er løyve etter byggegrensen, bruk av vegen, avkjørsel og skilt kompetanse, fordi veglova ikke gir søkeren rett til løyve (avgjørelse 3). Løyve til leidning er plikt, fordi ledningsforskriften §§ 4–5 sier «skal gi tillatelse». Avkjørsel er et grensetilfelle: i praksis avgjøres sakene etter fylkeskommunale rammeplaner, som ikke er forskrift.",
+   "kilde": "måling 1 og rettingsrunden"
   },
   {
    "tema": "Viltfond",
@@ -4429,39 +4953,120 @@
    "tema": "Språk",
    "tekst": "Tittel, formål og resultat er skrevet på nynorsk i forarbeidet og er beholdt slik.",
    "kilde": "byggesaken"
+  },
+  {
+   "tema": "Bortvising og pålagt skolebyte i vidaregåande skole (fk:vgo-bortvising-skolebyte)",
+   "tekst": "Kan diskuterast: skolereglar etter § 10-7 er pålagde, og bortvising kan ikkje skje utan forskrift. Vi les likevel «kan fastsetje» i § 13-1 som avgjerande.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod) (fk:vgo-overgang)",
+   "tekst": "§ 9-7 (tilbod om meir grunnskoleopplæring, «kan») manglar no som eigen kompetanse-master for fylkeskommunen.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Karriererettleiing (fk:karriere)",
+   "tekst": "Oppll. § 28-9 regulerer ikkje innhald og omfang (forskrift er berre kan-heimel for departementet), så omfanget av tilbodet kan variere mellom fylka. Nivå nasjonalt_lik er halde.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Tilskot til fagskolar (fk:fagskole)",
+   "tekst": "Plikta i § 3 er reell, og tilskot er hovudverkemiddelet for å oppfylle ho; men sjølve tildelingsvedtaket er skjønnsmessig, difor kompetanse.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Drosjeløyve (fk:drosjeloyve)",
+   "tekst": "Einerett etter § 9 b er ein «kan»-kompetanse og kunne etter avgjerd 3 vore talt for seg; her er han berre brukt som heimel for regional forskrift.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Løyve til avkjørsle frå fylkesveg (fk:veg-avkjorsel)",
+   "tekst": "Grensetilfelle: avkjørslesaker blir i praksis avgjorde etter fylkeskommunale rammeplanar for avkjørsler, som ikkje er forskrift. Meiner prosjekteigaren at løyvet er bunde, blir pliktarten plikt.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Løyve til tiltak innanfor byggegrensa langs fylkesveg (fk:veg-byggegrense)",
+   "tekst": "Om delegering etter veglova § 9 andre ledd også kan omfatte løyve etter § 30, er uklart etter ordlyden («utbygging, drift og vedlikehald»). Tolkar ein det vidt, blir nivået lokal_forskrift_mulig.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Serviceskilt og vegvising til verksemder ved fylkesveg (fk:veg-skilt)",
+   "tekst": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39, 44). Det finst ingen endringsforskrift i korpuset som overfører skiltmyndigheita til fylkeskommunen etter vegtrafikkloven § 5 andre ledd andre punktum. Anten er korpusversjonen utdatert, eller masteren ligg hos feil myndigheit; heimelen er derfor sett som usikker.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Akvakulturløyve (sakshandsaming og tildeling) (fk:akvakultur)",
+   "tekst": "Om «kan» i akvakulturloven § 6 gir fritt skjønn eller berre er ein kompetanseregel med rettskrav når vilkåra er oppfylte, kan ikkje avgjerast sikkert frå lovteksten åleine (forarbeida er ikkje i korpuset). Les prosjekteigaren det som rettskrav, skal masteren vere plikt og nasjonalt_lik.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Avgjerd om inngrep i automatisk freda kulturminne (fk:kml-automatisk-freda)",
+   "tekst": "Fylkeskommunen har plikt til å avgjere meldinga snarast, men utfallet er skjønnsmessig; vi har lagt vekt på at søkjaren ikkje har rett til løyve.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Klarering av lokalitet for akvakultur (fk:akvakultur-lokalitet)",
+   "tekst": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Løyve til uttak av innlandsfisk til vitskaplege formål og lokale fiskereglar (fk:innlandsfisk-uttak)",
+   "tekst": "§ 4 er forskriftskompetanse og ikkje ei teneste med eit eige vedtak til ein brukar; det kan vere betre å la masteren berre gjelde uttaksløyvet (§ 5) og bruke § 4 som grunnlag for variasjonsnivået.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Møre og Romsdal «prosjektstøtte til kulturmiljø og friluftsliv» er ei eiga fylkeskommunal ordning, ikkje statlege friluftslivsmidlar (fk:friluftsliv); det manglar ein tilleggstype for friluftsliv. Står uendra.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Fagskolemodular for helsefagarbeidarar (stomi/sår, eldrehelse, Telemark) er flytta til fk-t:fagskole-eigar ut frå namnet; bør stadfestast mot skjemaet.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "«Hjelp til å fjerne krypsiv» (Agder) er truleg ei tilskots-/bistandsordning i vassforvaltninga, ikkje løyve til fysiske tiltak i vassdrag; det finst ingen passande tilleggstype. Står uendra.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Uklare namn som står uendra: «avgangselever med sterk nedsatt funksjonsevne» (ITO vs. inntak/fortrinnsrett), «minoritetsspråklig som søker vgo» (innføring vs. inntak), «refusjon av reisepenger og periodekort» (kollektiv vs. skoleskyss), «helseerklæring BUPA», «elevavtale – leieavtale», «oppfølgingsavtale» (inntak vs. OT), «avklaringsskjema skole/bedrift», «fundament» (Vestfold).",
+   "kilde": "rettingsrunden"
   }
  ],
  "teller": {
-  "lovpalagte": 45,
-  "lovpalagte_mot_innbyggere_virksomheter": 45,
+  "lovpalagte": 34,
+  "lovpalagte_mot_innbyggere_virksomheter": 34,
   "lovpalagte_mot_kommunene": 0,
-  "kompetanser": 10,
+  "kompetanser": 21,
   "kompetanser_mot_kommunene": 0,
   "tilleggstyper": 11,
   "klager_som_handling": 0,
   "ikke_mastere": 7,
   "sentraliserte": 0,
-  "hjemmel_usikker": 4,
+  "hjemmel_usikker": 1,
   "mastere_uten_skjema": 14,
   "per_niva": {
-   "lokal_forskrift_pakrevd": 3,
-   "nasjonalt_lik": 32,
-   "lokalt_skjonn": 11,
-   "lokal_forskrift_mulig": 9
+   "lokal_forskrift_pakrevd": 2,
+   "lokal_forskrift_mulig": 7,
+   "nasjonalt_lik": 26,
+   "lokalt_skjonn": 20
   },
   "per_myndighetskilde": {
-   "lov_direkte": 40,
-   "forskrift_tillagt": 13,
-   "delegert_statlig": 2
+   "lov_direkte": 38,
+   "forskrift_tillagt": 16,
+   "delegert_statlig": 1
   },
   "skjema_i_kilden": 646,
   "skjemarader_i_rapporten": 655,
-  "skjema_til_master": 331,
-  "skjema_til_tillegg": 146,
+  "skjema_til_master": 312,
+  "skjema_til_tillegg": 155,
   "skjema_til_klage": 0,
-  "skjema_ikke_tjeneste": 163,
+  "skjema_ikke_tjeneste": 177,
   "skjema_feil_gruppe": 4,
   "skjema_ikke_plassert": 2,
+  "skjema_med_flere_mal": 4,
   "enheter_med_skjema": 11
  }
 }

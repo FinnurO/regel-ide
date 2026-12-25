@@ -1,0 +1,715 @@
+{
+ "agent": "r1",
+ "kontrollert": [
+  "fk:akvakultur",
+  "fk:drosjesentral",
+  "fk:formidling",
+  "fk:integrering-norsk",
+  "fk:kml-tilskudd-freda",
+  "fk:laerebedrift",
+  "fk:ot",
+  "fk:ruteloyve",
+  "fk:tilretteleggingsmidler-landbruk",
+  "fk:veg-avkjorsel",
+  "fk:veg-reklame",
+  "fk:vgo-innforing",
+  "fk:vgo-ppt",
+  "fk:vgo-teiknsprak-punktskrift",
+  "sf:askespredning",
+  "sf:ekteskap-slekt",
+  "sf:forerkort-helse",
+  "sf:fri-sakforsel",
+  "sf:grensejustering",
+  "sf:kommunal-garanti",
+  "sf:partistotte",
+  "sf:representant-ema",
+  "sf:siidaandel",
+  "sf:skogfond-fritak",
+  "sf:tilsyn-forurensning",
+  "sf:trossamfunn",
+  "sf:utl-skilsmisse",
+  "sf:vergemal-voksen"
+ ],
+ "rettinger": [
+  {
+   "id": "fk:akvakultur",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "hjemmel_tekst": "akvakulturloven § 4 og § 6 (departementet «kan etter søknad gi tillatelse»; § 6 andre ledd: forskrift om kva søknader fylkeskommunane skal behandle) og § 16 (avveging av arealinteresser); laksetildelingsforskriften § 3-1, § 7-1 og § 8-3 (søknad om løyve og lokalitetsklarering «sendes til og behandles av fylkeskommunen»); forskrift om tildeling av tillatelse til akvakultur av andre arter § 4 tredje ledd og § 9",
+    "kontroll": [
+     [
+      "lov/2005/06/17/79",
+      "6"
+     ],
+     [
+      "lov/2005/06/17/79",
+      "16"
+     ],
+     [
+      "forskrift/2022/11/07/1929",
+      "3-1"
+     ],
+     [
+      "forskrift/2022/11/07/1929",
+      "7-1"
+     ],
+     [
+      "forskrift/2022/11/07/1929",
+      "8-3"
+     ],
+     [
+      "forskrift/2004/12/22/1799",
+      "4"
+     ],
+     [
+      "forskrift/2004/12/22/1799",
+      "9"
+     ]
+    ],
+    "niva": "lokalt_skjonn",
+    "formal": "Fremje ei lønnsam og konkurransedyktig akvakulturnæring innanfor ramma av ei berekraftig utvikling, og bidra til verdiskaping langs kysten (akvakulturloven § 1).",
+    "resultat": "Vedtak om akvakulturløyve (andre artar) eller lokalitetsklarering, eller avslag.",
+    "malgruppe": [
+     "søkjarar om akvakulturløyve og lokalitetsklarering"
+    ]
+   },
+   "begrunnelse": "Lova og forskriftene seier «kan» (akvakulturloven § 6 første ledd, andre arter-forskrifta § 4 tredje ledd, laksetildelingsforskriften § 8-3) og krev ei avveging av arealinteresser (§ 16): fritt skjønn, ingen rett når vilkåra er oppfylte -> kompetanse, regionalt skjønn (avgjerd 3). Lovheimelen § 6 og lokalitetsklareringa (§ 8-3) mangla; fylkeskommunen avgjer etter § 4 tredje ledd. Formålet var aktiviteten; registrering i akvakulturregisteret gjer Fiskeridirektoratet.",
+   "uklarhet": "Om «kan» i akvakulturloven § 6 gir fritt skjønn eller berre er ein kompetanseregel med rettskrav når vilkåra er oppfylte, kan ikkje avgjerast sikkert frå lovteksten åleine (forarbeida er ikkje i korpuset). Les prosjekteigaren det som rettskrav, skal masteren vere plikt og nasjonalt_lik."
+  },
+  {
+   "id": "fk:drosjesentral",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2002/06/21/45",
+      "9c"
+     ],
+     [
+      "lov/2002/06/21/45",
+      "9f"
+     ],
+     [
+      "lov/2002/06/21/45",
+      "12"
+     ],
+     [
+      "lov/2002/06/21/45",
+      "4"
+     ]
+    ],
+    "formal": "Sikre at drosjesentralar blir drivne av aktørar med faktisk verksemd i Noreg, god vandel og tilfredsstillande økonomisk evne, og at drosjeverksemda følgjer regelverket gjennom internkontroll.",
+    "malgruppe": [
+     "søkjarar om løyve til drosjesentral",
+     "drosjesentralar"
+    ]
+   },
+   "begrunnelse": "§ 12 andre ledd legg løyvet til fylkeskommunen og var i hjemmelteksten, men ikkje i kontrollista; § 9 c viser til vilkåra i § 4 andre ledd a-c. Plikt er rett («skal tildelast»).",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:formidling",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2023/06/09/30",
+      "5-6"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "7-7"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "6-2"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "7-1"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "7-2"
+     ]
+    ],
+    "formal": "Sikre at søkjarar som oppfyller vilkåra for læretid i bedrift, får fullføre vidaregåande opplæring, anten i lærebedrift eller i eit anna opplæringstilbod på vidaregåande trinn 3 (oppll. § 5-6).",
+    "resultat": "Formidling til læreplass, eller tilbod om anna opplæring på vidaregåande trinn 3.",
+    "malgruppe": [
+     "søkjarar til læreplass i vidaregåande opplæring"
+    ]
+   },
+   "begrunnelse": "Opplæringsforskrifta § 6-2 og § 7-1 er bærande (rett til anna tilbod; kven kan formidlast) og stod i hjemmelteksten, men ikkje i kontrollista. Nivået lokal_forskrift_pakrevd er rett (§ 7-2 «skal»).",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:integrering-norsk",
+   "endringer": {
+    "hjemmel_tekst": "integreringsloven § 30 andre ledd, jf. § 4 tredje ledd",
+    "kontroll": [
+     [
+      "lov/2020/11/06/127",
+      "30"
+     ],
+     [
+      "lov/2020/11/06/127",
+      "4"
+     ]
+    ],
+    "formal": "Gi innvandrarar gode norskkunnskapar og kunnskap om norsk samfunnsliv, slik at dei tidleg blir integrerte og økonomisk sjølvstendige (integreringsloven § 1).",
+    "resultat": "Opplæring i norsk og samfunnskunnskap.",
+    "malgruppe": [
+     "innvandrarar i målgruppa etter integreringsloven § 26 første ledd som går i vidaregåande opplæring på fulltid"
+    ]
+   },
+   "begrunnelse": "§ 4 tredje ledd pålegg fylkeskommunen å sørgje for opplæringa etter § 30 andre ledd. Målgruppa er avgrensa i § 30 andre ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:kml-tilskudd-freda",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 3 (kva det kan givast tilskot til), § 5 (søknad til fylkeskommunen), § 7 (fylkeskommunen avgjer etter skjønn), § 15 (klage til Riksantikvaren)",
+    "kontroll": [
+     [
+      "forskrift/2021/08/13/2508",
+      "3"
+     ],
+     [
+      "forskrift/2021/08/13/2508",
+      "5"
+     ],
+     [
+      "forskrift/2021/08/13/2508",
+      "7"
+     ],
+     [
+      "forskrift/2021/08/13/2508",
+      "15"
+     ]
+    ],
+    "niva": "lokalt_skjonn",
+    "formal": "Bevare freda kulturminne og kulturmiljø i privat eige og bidra til at dei blir sette i stand etter antikvariske retningsliner (forskrifta § 1).",
+    "resultat": "Vedtak om tilskot (tilskotsbrev med vilkår) eller avslag.",
+    "malgruppe": [
+     "private eigarar og forvaltarar av freda kulturminne"
+    ]
+   },
+   "begrunnelse": "§ 3 «kan gis» og § 7: tilskotsgivaren «avgjør om det skal gis tilskudd ... etter en skjønnsmessig vurdering» med prioritering: fritt skjønn -> kompetanse og regionalt skjønn (avgjerd 3). § 7 er den bærande avgjerdsheimelen og mangla.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:laerebedrift",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2023/06/09/30",
+      "7-5"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "7-6"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "7-9"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "7-12"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "6-13"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "6-18"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "6-19"
+     ]
+    ],
+    "hjemmel_tekst": "oppll. § 7-5, § 7-6, § 7-9, § 7-12; opplæringsforskrifta § 6-13, §§ 6-17 til 6-19",
+    "formal": "Sikre at lærlingar, praksisbrevkandidatar og lærekandidatar får opplæring i bedrift i samsvar med læreplanen i lærefaget.",
+    "resultat": "Vedtak om godkjenning som lærebedrift (også for nytt lærefag) eller som samarbeidsorgan, eller om tap av godkjenning.",
+    "malgruppe": [
+     "lærebedrifter",
+     "samarbeidsorgan for lærebedrifter (opplæringskontor)"
+    ]
+   },
+   "begrunnelse": "Krava i § 7-6 og forskrifta § 6-13 og § 6-19 (godkjenning og tap av godkjenning for samarbeidsorgan) var ikkje i kontrollista. Oppfølging er fylkeskommunen sin aktivitet (§ 7-9), ikkje resultat.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:ot",
+   "endringer": {
+    "formal": "Sikre at ungdom som har rett til vidaregåande opplæring og ikkje er i opplæring eller arbeid, får tilbod om opplæring, andre kompetansefremjande tiltak eller arbeid (oppll. § 9-4).",
+    "malgruppe": [
+     "ungdom til og med det året dei fyller 24 år, som har rett til vidaregåande opplæring og ikkje er i opplæring eller arbeid"
+    ]
+   },
+   "begrunnelse": "Formålet var aktiviteten; målgruppa er avgrensa i § 9-4 første ledd. Heimel og nivå er rette.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:ruteloyve",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "hjemmel_tekst": "yrkestransportlova § 13 andre ledd (fylkeskommunen gir løyve til rutetransport etter §§ 6 og 7), § 6 og § 7 (behovsprøvd ruteløyve), § 8 (konkurranse ved godtgjersle eller einerett)",
+    "kontroll": [
+     [
+      "lov/2002/06/21/45",
+      "13"
+     ],
+     [
+      "lov/2002/06/21/45",
+      "6"
+     ],
+     [
+      "lov/2002/06/21/45",
+      "7"
+     ],
+     [
+      "lov/2002/06/21/45",
+      "8"
+     ]
+    ],
+    "niva": "lokalt_skjonn",
+    "formal": "Sikre eit tenleg og samordna rutetilbod for persontransport ved at rutetransport berre kan drivast med løyve etter behovsprøving.",
+    "resultat": "Vedtak om behovsprøvd ruteløyve eller avslag.",
+    "malgruppe": [
+     "transportørar som søkjer løyve til rutetransport innan fylket"
+    ]
+   },
+   "begrunnelse": "Løyvet er behovsprøvd (§ 6, § 7): søkjaren har ikkje rett til løyve når vilkåra er oppfylte, fylkeskommunen vurderer behovet fritt -> kompetanse og regionalt skjønn (avgjerd 3, jf. avgjerd 4 om kollektivtransport). Vilkårsheimlane §§ 6-8 mangla.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:tilretteleggingsmidler-landbruk",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket § 2 og § 3 (tilskot «kan gis»), § 6 (utmåling og tildeling), § 9 (vedtak av fylkeskommunen), § 10 (klage til Landbruksdirektoratet)",
+    "kontroll": [
+     [
+      "forskrift/2019/12/20/2082",
+      "2"
+     ],
+     [
+      "forskrift/2019/12/20/2082",
+      "3"
+     ],
+     [
+      "forskrift/2019/12/20/2082",
+      "6"
+     ],
+     [
+      "forskrift/2019/12/20/2082",
+      "9"
+     ]
+    ],
+    "formal": "Leggje til rette for regional næringsutvikling, rekruttering og kompetanseheving for å styrkje verdiskapinga i landbruket (forskrifta § 1).",
+    "resultat": "Vedtak om tilskot med vilkår, eller avslag.",
+    "malgruppe": [
+     "kommuner",
+     "organisasjoner",
+     "forskings- og utviklingsinstitusjonar",
+     "føretak med tiltak for fellesgode i næringsutviklinga"
+    ]
+   },
+   "begrunnelse": "Forskrifta § 2 og § 3: tilskot «kan gis» -> kompetanse (avgjerd 3); regionalt skjønn er alt rett. Kontrollista hadde berre § 5 (søknadskrav); dei bærande er §§ 2, 3, 6 og 9. Målgruppa følgjer av § 2.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:veg-avkjorsel",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "formal": "Sikre trafikktryggleiken og ei god trafikkavvikling på fylkesvegen (veglova § 1 a).",
+    "malgruppe": [
+     "grunneigarar og andre som vil byggje eller utvide bruken av avkjørsle frå fylkesveg"
+    ]
+   },
+   "begrunnelse": "Veglova § 40 andre ledd krev løyve frå vegstyremakta utan å gi søkjaren rett når bestemte vilkår er oppfylte; vegstyremakta vurderer fritt (jf. § 41) -> kompetanse (avgjerd 3), slik som veg-reklame. Nivået lokal_forskrift_mulig (§ 9 andre ledd) står.",
+   "uklarhet": "Grensetilfelle: avkjørslesaker blir i praksis avgjorde etter fylkeskommunale rammeplanar for avkjørsler, som ikkje er forskrift. Meiner prosjekteigaren at løyvet er bunde, blir pliktarten plikt."
+  },
+  {
+   "id": "fk:veg-reklame",
+   "endringer": {
+    "malgruppe": [
+     "verksemder og andre som vil setje opp reklameskilt langs fylkesveg"
+    ]
+   },
+   "begrunnelse": "Målgruppa skal vere konkret; § 33 og § 33 femte ledd (fylkeskommunen for fylkesveg) er elles rett heimel.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:vgo-innforing",
+   "endringer": {
+    "formal": "Gi elevar som har budd kort tid i Noreg, eit forsvarleg opplæringstilbod som førebur dei på å følgje den ordinære vidaregåande opplæringa.",
+    "malgruppe": [
+     "elevar i vidaregåande opplæring som har budd kort tid i Noreg og har vedtak om særskild språkopplæring"
+    ]
+   },
+   "begrunnelse": "Formålet gjentok resultatet; målgruppa følgjer av oppll. § 6-6 første ledd.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:vgo-ppt",
+   "endringer": {
+    "formal": "Gi elevar som kan ha behov for tilrettelegging, eit inkluderande og godt tilrettelagt opplæringstilbod, og sikre eit sakkunnig grunnlag for vedtak om individuell tilrettelegging (oppll. § 11-13).",
+    "malgruppe": [
+     "elevar, lærlingar og vaksne i vidaregåande opplæring med behov for tilrettelegging",
+     "vidaregåande skolar"
+    ]
+   },
+   "begrunnelse": "Formålet gjentok resultatet; § 11-13 andre ledd retter tenesta både mot skolane og mot elevane.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:vgo-teiknsprak-punktskrift",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2023/06/09/30",
+      "6-3"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "6-4"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "4-11"
+     ]
+    ],
+    "formal": "Sikre at elevar med høyrselshemming og elevar som er blinde eller sterkt svaksynte, får likeverdig vidaregåande opplæring på teiknspråk eller i punktskrift.",
+    "malgruppe": [
+     "elevar i vidaregåande opplæring med høyrselshemming",
+     "blinde og sterkt svaksynte elevar i vidaregåande opplæring"
+    ]
+   },
+   "begrunnelse": "Opplæringsforskrifta § 4-11 stod i hjemmelteksten, men ikkje i kontrollista. Målgruppa følgjer av §§ 6-3 og 6-4.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:askespredning",
+   "endringer": {
+    "niva": "lokalt_skjonn",
+    "malgruppe": [
+     "personar som har fylt 15 år og ønskjer at oska skal spreiast",
+     "etterlatne som skal syte for gravferda"
+    ]
+   },
+   "begrunnelse": "Gravplassloven § 20 andre ledd: statsforvaltaren «kan» gi løyve og setje vilkår -> kompetanse med fritt skjønn som alle embeta avgjer, altså regionalt skjønn (byggjesaksregelen).",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:ekteskap-slekt",
+   "endringer": {
+    "niva": "lokalt_skjonn",
+    "formal": "Hindre ekteskap mellom nære slektningar, men opne for ekteskap mellom søskenbarn og i visse adoptivforhold når sterke grunnar talar for det (ekteskapsloven § 3).",
+    "resultat": "Vedtak om samtykke til ekteskap eller avslag.",
+    "malgruppe": [
+     "søskenbarn og andre nære slektningar eller adoptivslektningar som vil gifte seg"
+    ]
+   },
+   "begrunnelse": "§ 3 første ledd tredje punktum og andre ledd: «kan gi samtykke ... dersom sterke grunner» -> kompetanse som alle embeta avgjer, regionalt skjønn (byggjesaksregelen; § 3 er ikkje lagd til eitt embete, i motsetnad til § 4).",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:forerkort-helse",
+   "endringer": {
+    "hjemmel_tekst": "førerkortforskriften § 14-3 andre ledd jf. vedlegg 1 § 7 («Søknad om dispensasjon avgjøres av statsforvalteren på søkerens bosted»; dispensasjon berre når avslag vil vere «åpenbart urimelig»); klage til Helseklage",
+    "kontroll": [
+     [
+      "forskrift/2004/01/19/298",
+      "14-3"
+     ]
+    ],
+    "malgruppe": [
+     "personar som søkjer om førarett, men ikkje fyller helsekrava i førerkortforskriften vedlegg 1"
+    ]
+   },
+   "begrunnelse": "Vedlegg 1 § 7 finst i korpuset (les.py p ... 7), og § 14-3 andre ledd viser dit; § 14-3 kan koplast. Nivå og plikt står (nasjonal, streng terskel).",
+   "uklarhet": "Vedlegg 1 § 7 er ikkje lagd i kontrollista fordi paragrafnummeret 7 er tvetydig i korpuset (også eit anna vedlegg har § 7 «Førerett i klasse D2»)."
+  },
+  {
+   "id": "sf:fri-sakforsel",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "hjemmel_tekst": "rettshjelpsloven § 16 fjerde ledd (unntaksvis fri sakførsel i andre saker) og § 19 andre ledd; rettshjelpsforskriften § 17 andre ledd (statsforvaltaren kan innvilge i saker etter § 16 fjerde ledd)",
+    "niva": "lokalt_skjonn",
+    "formal": "Sikre nødvendig juridisk bistand i rettssak for personar som ikkje sjølve har økonomiske føresetnader, når saka rører ved dei i særleg sterk grad (rettshjelpsloven § 1).",
+    "resultat": "Vedtak om fri sakførsel (bevilling) eller avslag.",
+    "malgruppe": [
+     "personar under inntekts- og formuesgrensa som er part i ei rettssak utanfor dei prioriterte sakstypane"
+    ]
+   },
+   "begrunnelse": "Statsforvaltaren avgjer berre saker etter § 16 fjerde ledd (forskrifta § 17 andre ledd); der «kan det unntaksvis innvilges» når saka rører søkjaren i særleg sterk grad: fritt skjønn -> kompetanse og regionalt skjønn. Sakene etter § 16 første og andre ledd avgjer retten.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:grensejustering",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "hjemmel_tekst": "inndelingslova § 6 (Kongen gjer vedtak om grensejustering), § 8 (initiativrett, søknad til statsforvaltaren) og § 9 (avgjerd om utgreiing); Kongens mynde delegert til departementet ved forskrift 30.08.2019 nr. 1096 kap. I og vidare til statsforvaltaren ved forskrift 10.03.2017 nr. 313 nr. 2 og 4 (mindre saker om kommunegrenser når det er semje; ikkje når grensa er fylkesgrense)",
+    "kontroll": [
+     [
+      "lov/2001/06/15/70",
+      "6"
+     ],
+     [
+      "lov/2001/06/15/70",
+      "8"
+     ],
+     [
+      "lov/2001/06/15/70",
+      "9"
+     ]
+    ],
+    "niva": "lokalt_skjonn",
+    "formal": "Leggje til rette for ei formålstenleg kommuneinndeling som kan gi innbyggjarane og næringslivet tilfredsstillande tenester og forvaltning, med lokal medverknad og initiativrett (inndelingslova § 1).",
+    "resultat": "Vedtak om justering av kommunegrensa eller avslag (og avgjerd om utgreiing skal setjast i gang).",
+    "malgruppe": [
+     "kommuner",
+     "innbyggjarar, grunneigarar og næringsdrivande i områda saka gjeld"
+    ]
+   },
+   "begrunnelse": "Ingen har rett til grensejustering; § 6 gir fritt skjønn -> kompetanse og regionalt skjønn. Delegeringa frå Kongen til departementet (2019 nr. 1096) mangla; statsforvaltaren har berre mindre saker med semje (2017 nr. 313 nr. 2). Initiativretten i § 8 gjeld også innbyggjarar, grunneigarar og næringsdrivande, så målgruppa er ikkje berre kommunar.",
+   "uklarhet": "Delegeringsforskriftene har ingen paragrafnodar i korpuset og kan ikkje stå i kontrollista. Avgjerd 2 kan lesast slik at målgruppa berre skal vere «kommuner»; grensejustering er likevel ikkje tilsyn med kommunane."
+  },
+  {
+   "id": "sf:kommunal-garanti",
+   "endringer": {
+    "hjemmel_tekst": "kommuneloven § 14-19 (godkjenning av departementet); delegert til statsforvaltaren ved forskrift 30.08.2019 nr. 1096 kap. VII (kommunale garantiar; saker av særleg betydning eller prinsipiell art går til departementet)",
+    "formal": "Hindre at kommunen stiller garantiar som inneber vesentleg økonomisk risiko eller er stilte for næringsverksemd (kommuneloven § 14-19 første ledd).",
+    "resultat": "Vedtak om godkjenning eller nekting av godkjenning; garantien er ugyldig utan godkjenning."
+   },
+   "begrunnelse": "Lova legg godkjenninga til departementet; delegeringa til statsforvaltaren (2019 nr. 1096 kap. VII) var ikkje oppgitt. Godkjenninga er bunden (§ 14-19: «bare vurdere om garantien er i strid med første ledd») -> plikt og nasjonalt lik står.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:partistotte",
+   "endringer": {
+    "formal": "Sikre partia eit finansielt grunnlag gjennom offentlege tilskot og auke sjølvfinansieringsevna og uavhengigheita deira (partiloven § 1 første ledd nr. 2).",
+    "malgruppe": [
+     "kommune- og fylkesorganisasjonar og fylkesungdomsorganisasjonar til registrerte politiske parti"
+    ]
+   },
+   "begrunnelse": "Formålet gjentok resultatet; målgruppa følgjer av partiloven §§ 12 og 13. Heimel, plikt og sentralisering står.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:representant-ema",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2008/05/15/35",
+      "98a"
+     ],
+     [
+      "lov/2008/05/15/35",
+      "98b"
+     ],
+     [
+      "lov/2008/05/15/35",
+      "98f"
+     ],
+     [
+      "lov/2008/05/15/35",
+      "98g"
+     ]
+    ],
+    "hjemmel_tekst": "utlendingsloven § 98 a, § 98 b, § 98 f, § 98 g",
+    "formal": "Ivareta dei rettslege interessene til einslege mindreårige asylsøkjarar når ingen med foreldreansvar kan gjere det.",
+    "malgruppe": [
+     "einslege mindreårige asylsøkjarar",
+     "representantar for einslege mindreårige"
+    ]
+   },
+   "begrunnelse": "§ 98 f (godtgjering, i resultatet) stod i hjemmelteksten, men ikkje i kontrollista; § 98 a avgrensar målgruppa. Formålet gjentok resultatet.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:siidaandel",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2007/06/15/40",
+      "11"
+     ],
+     [
+      "lov/2007/06/15/40",
+      "12"
+     ],
+     [
+      "lov/2007/06/15/40",
+      "15"
+     ],
+     [
+      "lov/2007/06/15/40",
+      "16"
+     ]
+    ],
+    "hjemmel_tekst": "reindriftsloven § 11 (godkjenning av ny siidaandel), § 12 (melding om sideordna rekrutteringsandel), § 15 (overføring av leiaransvar, dispensasjon) og § 16 (avvikling)",
+    "formal": "Leggje til rette for ei økologisk, økonomisk og kulturelt berekraftig reindrift gjennom ei formålstenleg organisering av driftseiningane (reindriftsloven § 1).",
+    "resultat": "Godkjenning av ny eller overflytta siidaandel, registrert overføring av leiaransvar, dispensasjon eller vedtak om avvikling.",
+    "malgruppe": [
+     "leiarar av siidaandelar i reindrifta"
+    ]
+   },
+   "begrunnelse": "§ 16 (avvikling, i tittelen) mangla i kontrollista; § 12 gjeld same einingane. Formålet var for vagt; «virksomheter» er for vidt.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:skogfond-fritak",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "niva": "lokalt_skjonn",
+    "formal": "Unngå tvungen fondsavsetjing når det er urimeleg og skogeigaren sjølv sikrar investeringar i skogen som minst svarar til innbetalinga (skogbrukslova § 14).",
+    "resultat": "Vedtak om fritak frå plikta til å innbetale til skogfond, eller avslag.",
+    "malgruppe": [
+     "skogeigarar"
+    ]
+   },
+   "begrunnelse": "Skogbrukslova § 14 tredje ledd: statsforvaltaren «kan frita» når det er urimeleg å krevje innbetaling -> fritt skjønn, kompetanse og regionalt skjønn (avgjerd 3 om fritak).",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:tilsyn-forurensning",
+   "endringer": {
+    "hjemmel_tekst": "forurensningsloven § 48 (forureiningsstyresmakta skal føre tilsyn), § 81 (statsforvaltaren er forureiningsstyresmakt på fylkesnivå; Kongen fastset kven som kan gjere vedtak), § 7 fjerde ledd (pålegg); delegeringa av vedtaksmynde til statsforvaltaren er ikkje i korpuset",
+    "kontroll": [
+     [
+      "lov/1981/03/13/6",
+      "48"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "81"
+     ],
+     [
+      "lov/1981/03/13/6",
+      "7"
+     ]
+    ],
+    "hjemmel_usikker": true,
+    "niva": "lokalt_skjonn",
+    "myndighetskilde": "delegert_statlig",
+    "formal": "Verne det ytre miljøet mot forureining og sikre at reglane i forureiningslova og vedtak etter lova blir følgde (forurensningsloven §§ 1 og 48).",
+    "resultat": "Svar på tips eller klage; ved brot vedtak om pålegg om tiltak eller retting.",
+    "malgruppe": [
+     "verksemder med forureinande aktivitet",
+     "innbyggjarar og andre som melder frå om forureining"
+    ]
+   },
+   "begrunnelse": "§ 81 andre ledd: Kongen fastset kva forureiningsstyresmakt som kan gjere vedtak; delegeringa til statsforvaltaren finst ikkje i korpuset -> usikker (avgjerd 7) og delegert_statlig. Tilsynet blir prioritert etter eigne planar og midlar, og pålegg etter § 7 fjerde ledd er «kan» -> regionalt skjønn.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:trossamfunn",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2020/04/24/31",
+      "4"
+     ],
+     [
+      "lov/2020/04/24/31",
+      "5"
+     ],
+     [
+      "lov/2020/04/24/31",
+      "6"
+     ],
+     [
+      "forskrift/2020/12/18/2825",
+      "3"
+     ],
+     [
+      "forskrift/2020/12/18/2825",
+      "4"
+     ],
+     [
+      "forskrift/2020/12/18/2825",
+      "7"
+     ],
+     [
+      "forskrift/2020/12/18/2825",
+      "9"
+     ]
+    ],
+    "hjemmel_tekst": "trossamfunnsloven § 4 (registrering), § 5 (krav på tilskot) og § 6 (nekting og avkorting); trossamfunnsforskriften §§ 3-11 (søknad og krav til statsforvaltaren, statsforvaltaren si behandling, utrekning og utbetaling)",
+    "formal": "Understøtte tros- og livssynssamfunn og gi dei statstilskot per medlem på linje med det Den norske kyrkja får (trossamfunnsloven §§ 1 og 5).",
+    "malgruppe": [
+     "tros- og livssynssamfunn"
+    ]
+   },
+   "begrunnelse": "Tilskotet byggjer på trossamfunnsloven § 5 («kan kreve tilskudd»), som mangla; forskrifta § 4 (statsforvaltaren si behandling) og § 9 (utrekning og utbetaling) er bærande. Formålet var aktiviteten.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:utl-skilsmisse",
+   "endringer": {
+    "pliktart": "plikt",
+    "hjemmel_tekst": "lov om anerkjennelse av utenlandske skilsmisser og separasjoner § 4 (statsforvaltaren avgjer) jf. §§ 1-3 (vilkåra for at skilsmissa gjeld i Noreg)",
+    "kontroll": [
+     [
+      "lov/1978/06/02/38",
+      "4"
+     ],
+     [
+      "lov/1978/06/02/38",
+      "1"
+     ],
+     [
+      "lov/1978/06/02/38",
+      "2"
+     ]
+    ],
+    "formal": "Gi visse for om ei utanlandsk skilsmisse eller separasjon gjeld i Noreg, mellom anna som prov for at ekteskapet er oppløyst før nytt ekteskap.",
+    "resultat": "Vedtak om at den utanlandske skilsmissa eller separasjonen blir anerkjend eller ikkje.",
+    "malgruppe": [
+     "personar med skilsmisse eller separasjon frå utlandet"
+    ]
+   },
+   "begrunnelse": "«Kan avgjøre» i § 4 er ein kompetanseregel; utfallet er bunde av vilkåra i §§ 1-3 (skilsmissa «gjelder her i riket» når vilkåra er oppfylte), så søkjaren har krav på anerkjenning -> plikt (avgjerd 3). Vilkårsheimlane mangla.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:vergemal-voksen",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2010/03/26/9",
+      "6"
+     ],
+     [
+      "lov/2010/03/26/9",
+      "20"
+     ],
+     [
+      "lov/2010/03/26/9",
+      "56"
+     ],
+     [
+      "lov/2010/03/26/9",
+      "59"
+     ],
+     [
+      "lov/2010/03/26/9",
+      "25"
+     ],
+     [
+      "lov/2010/03/26/9",
+      "48"
+     ]
+    ],
+    "malgruppe": [
+     "vaksne som på grunn av sinnsliding, demens, utviklingshemming, rusmisbruk eller sterkt svekt helse ikkje kan ta vare på interessene sine"
+    ]
+   },
+   "begrunnelse": "§ 6 (statsforvaltaren er lokal vergemålsstyresmakt, tilsyn med verjer) og § 59 stod i hjemmelteksten, men ikkje i kontrollista. Målgruppa følgjer av § 20.",
+   "uklarhet": null
+  }
+ ]
+}
