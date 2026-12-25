@@ -34,6 +34,20 @@ koblet til eierkommunene. Formatet er det samme, med `kilde_eier`, `iks`, `iks_k
 60, (a) og (b)) og kobles ikke lenger til en master: de gir ingen avvik, og importen gjør de 616 avvikene fra runde 2 historiske. Oversikten har
 postene med `mastere = []` og grunnen, og `iks_kilder` med selskapets navn, organisasjonsnummer, lenke (domenet), antall dokumenter og
 eierkommunene. Nettsiden viser selskapene som kilde på kommunesiden, uten kobling til en tjeneste.
+
+[Ny, runde 3 2026-12-25] Feilkoblingene juristene fant i nivårunde 2, og mønstrene fra en gjennomlesning av de koblede postene og et tilfeldig
+utvalg av de ukoblede, er rettet som mønstre i reglene, ikke post for post (docs/41 §6.4). Hver regel har kilden ved seg (korpuset eller
+kommunens egen side). Kort fortalt:
+- nye tittelregler: vinterfrist for oppmålingsforretning (fire matrikkelmastere), olje- og fettholdig avløpsvann, skolereglar, åpning av jakt og
+  minsteareal (vald og fellingstillatelse), skjenketid også for en enkelt anledning, SFO-priser, gebyr for handel med fyrverkeri, boligsone;
+- ordgrenser og nynorsk: «elg», «hjort», «bygge», «vass», «barnehag», «skulefritidsordning», «kloakk»;
+- sider som ikke er regler (IKKE_REGEL_R3): informasjon om gebyr og faktura, saksdokumenter, «priser» som utmerkelse, støtte til gebyr og
+  sider om miljø, kosthold, IKT, utleie og utvalg;
+- hjemmelen alene kobler bare med paragraf og lest fra dokumentet; peker tittelen et annet sted, avgjør tittelen;
+- avvikstypen står per master i oversikten (`typer`), så en gebyrforskrift vises som lokal pris og ikke som lokal forskrift; nedsatt
+  konsesjonsgrense er statlig forskrift (type «annet»);
+- titler med navn på en privatperson kobles ikke og har `publiseres = false`.
+Målingen av runde 3 (presisjon/maling-lokale-r3.json) er gjort av to juristagenter som ikke så rettingene.
 """
 import collections
 import datetime
@@ -82,64 +96,147 @@ PARAGRAF = re.compile(r"§+\s*(\d+(?:-\d+)?\s?[a-z]?)\b", re.IGNORECASE)
 ALLE = set(TYPE)
 IKKE_GEBYR = ALLE - {"gebyrregulativ"}
 GEBYR = {"gebyrregulativ"}
+# [Ny, runde 3 2026-12-25] Mønstre fra juristene i nivårunde 2 og en gjennomlesning av 1 500 av de 2 063 koblede postene og et tilfeldig utvalg av
+# de ukoblede (docs/41 §6.4). Kildene for hver regel står ved regelen; korpuset er lest med SELECT i den delte basen, aldri lovdata.no.
+# Unntak fra tidsfristen for oppmålingsforretning om vinteren: matrikkelforskriften § 18 tredje ledd tredje punktum («Kommunestyret selv kan i
+# forskrift vedta at fristen ikke løper i en bestemt tid om vinteren»). Det er en lokal forskrift for alle fire masterne med den hjemmelen, ikke
+# et gebyr (Hamarøy, Nannestad og Vestre Slidre var typet som egenbetaling på deling; Gran og Vardø var ikke koblet).
+VINTERFRIST = re.compile(r"tidsfrist|unntak fr[aå] (?:tids)?frist|vinter\w*.*(?:oppmåling|matrikkel)|(?:oppmåling|matrikkel)\w*.*vinter", re.IGNORECASE)
+MATRIKKEL_FRIST = ["matr-deling", "matr-arealoverforing", "matr-grensejustering", "matr-klarlegging"]
+# Skolereglar: opplæringslova § 10-7 første og andre ledd (forskrift om skolereglar, tiltak ved brot), hjemmelen for lokal forskrift på
+# skole-bortvising. Over 30 skolereglar var ukoblet (hjemmelen utan paragraf traff alle masterane etter opplæringslova) eller gjekk til SFO
+# (Frogn). Gjeld ikkje vaksenopplæringa, den vidaregåande skolen (fylkeskommunen) eller SFO.
+SKOLEREGLER = re.compile(r"^(?!.*vaksen|.*voksen|.*videregående|.*vidaregåande)(?!(?!.*skolene|.*skulane).*(?:\bsfo\b|skolefritid|skulefritid)).*(?:skolereg|skulereg|ordensreg|ordensreglar|skoledemokrati|skuledemokrati)", re.IGNORECASE)
+# Hjortevilt: forskrift om forvaltning av hjortevilt § 5 (forskrift om åpning av jakt) og § 6 (minsteareal i forskrift), hjemmelen for lokal
+# forskrift på både vald og fellingstillatelse. «elg» og «hjort» med ordgrense: Helgeland og Helgeroa er ikke hjortevilt (Larvik
+# parkering, forliksråd og PPT på Helgeland gikk til fellingstillatelse).
+HJORTEVILT = re.compile(r"(?:åpning|opning|adgang|tilgang)\w* (?:av |til |for )?(?:\w+ )?(?:jakt|hjortejakt)|minsteareal|hjorteviltforskrift|"
+                        r"jakt (?:etter|på) (?:elg|hjort|rådyr)|\belgjakt|\bhjortejakt", re.IGNORECASE)
+BARE_BEVER_GAAS = re.compile(r"^(?!.*\b(?:elg|hjort|rådyr|hjortevilt)).*(?:bever|grågås|gås\b)", re.IGNORECASE)
+# Olje- og fettholdig avløpsvann og påslipp: forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav e (forurensningsforskriften
+# § 15-6) og bokstav f (§ 15A-4 om påslipp). 0 poster før; Ringsaker og Orkland gikk til utslippstillatelse, 14 kommuner var ukoblet.
+OLJEHOLDIG = re.compile(r"oljeholdig|oljehaldig|fettholdig|feitthaldig|feittholdig|olje- og|olje-/|fettutskil|feittutskil|oljeutskil|påslipp|påslepp",
+                        re.IGNORECASE)
+# Skjenketider: alkoholloven § 4-4 andre ledd gir kommunen forskrift om skjenketid for alle skjenkebevillinger, også for en enkelt anledning
+# (masteren alk-enkelt har samme hjemmel). Bare forskrifter; retningslinjene gjelder ofte bare de alminnelige bevillingene.
+SALG_OG_SKJENK = r"salgs-,? (?:og )?skjenke|sals-,? (?:og )?skjenke|salg og skjenk|sal og skjenk|salgs- og skjenkjetid|alkoholpolitisk"
+FORSKRIFT = {"forskrift"}
 TITTELREGLER = [
+    (IKKE_GEBYR, VINTERFRIST.pattern, MATRIKKEL_FRIST),
     (ALLE, r"\bbål|brenning|brenne", ["brann-bal"]),
-    (ALLE, r"fyrverkeri", ["brann-fyrverkeri-avfyring"]),
-    (IKKE_GEBYR, r"ordensreglement|ordensreglar|ordensregler for (grunn)?sk", ["skole-bortvising"]),
+    # [ENDRET, runde 3] Bare avfyring; handel med fyrverkeri har egen master og gebyrregel under.
+    (IKKE_GEBYR, r"fyrverkeri", ["brann-fyrverkeri-avfyring"]),
+    (IKKE_GEBYR, SKOLEREGLER.pattern, ["skole-bortvising"]),
     (IKKE_GEBYR, r"skolekrets|skulekrins|skolekrins|skoletilhørighet|skuletilhøyrsle|opptaksområde|skolegrense", ["skole-plass"]),
-    (IKKE_GEBYR, r"skolefritidsordning|\bsfo\b|\baks\b|aktivitetsskolen", ["skole-sfo"]),
+    (IKKE_GEBYR, r"skolefritidsordning|skulefritidsordning|\bsfo\b|\baks\b|aktivitetsskolen", ["skole-sfo"]),
     (IKKE_GEBYR, r"kulturskole|kulturskule", ["skole-kulturskole"]),
     (IKKE_GEBYR, r"permisjon.*(skole|skule|elev|opplæring)|(elev|skole|skule).*permisjon", ["skole-permisjon"]),
     (IKKE_GEBYR, r"skoleskyss|skuleskyss|farlig skoleveg|farleg skuleveg", ["skole-skyss"]),
     # [Ny, målingen av runde 2 2026-12-25] Satser for tilskudd til private barnehager er finansieringen, ikke barnehageplassen (Hol).
-    (IKKE_GEBYR, r"(tilskudd|tilskot).*barnehag|barnehag.*(tilskudd|tilskot)", ["bhg-tilskudd-private"]),
-    (IKKE_GEBYR, r"barnehage", ["bhg-plass"]),
-    (IKKE_GEBYR, r"langtidsopphold|sjukeheim|sykehjem|venteliste", ["ho-langtid"]),
+    # [ENDRET, runde 3] Retningslinjer for likebehandling av kommunale og private barnehager er finansieringen (forskrift om tilskudd til
+    # private barnehager § 1 første ledd), ikke opptak. Vedtekter for private barnehager er opptak og går fortsatt til barnehageplass.
+    (IKKE_GEBYR, r"(tilskudd|tilskot).*barnehag|barnehag.*(tilskudd|tilskot)|likebehandling.*barnehag", ["bhg-tilskudd-private"]),
+    # [ENDRET, runde 3] «barnehag» fanger også nynorsk «barnehagar» (Herøy i Møre og Romsdal var ukoblet).
+    (IKKE_GEBYR, r"barnehag", ["bhg-plass"]),
+    # [ENDRET, runde 3] Langtidsopphold og tildeling av sykehjemsplass (helse- og omsorgstjenesteloven § 3-2 a andre ledd), ikke enhver side
+    # om et sykehjem (kontaktutvalget, «Karlsøy sykehjem»).
+    (IKKE_GEBYR, r"langtidsopphold|langtidsplass|(?:tildeling|kriterier|rett til|venteliste).*(?:sykehjem|sjukeheim)|(?:sykehjem|sjukeheim)s?plass",
+     ["ho-langtid"]),
     # [ENDRET, målingen av runde 2 2026-12-25] En forskrift om salgstider gjelder salg, ikke skjenking (Lillestrøm); bare en felles
-    # forskrift eller plan for salg og skjenking går til begge.
-    (IKKE_GEBYR, r"salgs- og skjenke|sals- og skjenke|alkoholpolitisk", ["alk-salg", "alk-skjenk"]),
+    # forskrift eller plan for salg og skjenking går til begge. [ENDRET, runde 3] En forskrift om skjenketid gjelder også skjenking for en
+    # enkelt anledning (alkoholloven § 4-4 andre ledd).
+    (FORSKRIFT, SALG_OG_SKJENK, ["alk-salg", "alk-skjenk", "alk-enkelt"]),
+    (IKKE_GEBYR, SALG_OG_SKJENK, ["alk-salg", "alk-skjenk"]),
     (IKKE_GEBYR, r"salgstid|salstid", ["alk-salg"]),
+    (FORSKRIFT, r"skjenk", ["alk-skjenk", "alk-enkelt"]),
     (IKKE_GEBYR, r"skjenk", ["alk-skjenk"]),
-    (IKKE_GEBYR, r"åpningstid.*servering|serveringsstad|serveringssted", ["serv-bevilling"]),
+    (IKKE_GEBYR, r"åpningstid.*servering|opningstid.*servering|serveringsstad|serveringssted", ["serv-bevilling"]),
     # [ENDRET, målingen av runde 2 2026-12-25] Masteren er dispensasjonen. En løypeforskrift (motorferdselloven § 4 a) eller en forskrift om
     # motorferdsel på vassdrag regulerer ikke dispensasjonen (Skjervøy, Alta, Røyrvik); snøskuterløyper står på uklarhetslista som egen master.
     (IKKE_GEBYR, r"dispensasjon.*(motorferdsel|snøskuter|snøscooter)|(motorferdsel|snøskuter|snøscooter).*dispensasjon|"
                  r"retningslinjer.*motorferdsel|motorferdsel.*retningslinjer", ["motorferdsel"]),
-    (IKKE_GEBYR, r"beboerparkering|bebuarparkering", ["park-beboer"]),
+    # [ENDRET, runde 3] Boligsone er beboerparkering (Larvik: «boligesone parkering i Stavern og Helgeroa» gikk til fellingstillatelse).
+    (IKKE_GEBYR, r"beboerparkering|bebuarparkering|boligs?one ?parkering|boligesone", ["park-beboer"]),
     (IKKE_GEBYR, r"adressering|adresse|vegnavn|vegnamn|gatenavn", ["matr-adresse"]),
     (IKKE_GEBYR, r"konsesjonsfrihet|konsesjonsgrense|nedsatt konsesjon|boplikt|buplikt", ["lb-konsesjon"]),
     (IKKE_GEBYR, r"viltfond", ["vilt-fond"]),
-    (IKKE_GEBYR, r"hjortevilt|elg|hjort|minsteareal|fellingskvote|beverjakt", ["vilt-fellingstillatelse"]),
+    # [ENDRET, runde 3] Forskrift om åpning av jakt og minsteareal går til både vald og fellingstillatelse (hjorteviltforskriften §§ 5 og 6);
+    # andre regler om hjortevilt (retningslinjer, bestandsmål) bare til fellingstillatelsen. Ordgrense på elg og hjort; bever er ikke hjortevilt.
+    (FORSKRIFT, HJORTEVILT.pattern, ["vilt-vald", "vilt-fellingstillatelse"]),
+    (IKKE_GEBYR, r"hjortevilt|\belg\b|\belgjakt|\bhjort|\brådyr|minsteareal|fellingskvote", ["vilt-fellingstillatelse"]),
     (IKKE_GEBYR, r"spesielle miljøtiltak|\bsmil\b", ["lb-smil"]),
     (IKKE_GEBYR, r"nærings- og miljøtiltak i skog|\bnmsk\b", ["lb-nmsk"]),
-    (IKKE_GEBYR, r"eiendomsskatt|eigedomsskatt", ["eskatt-klage"]),
+    # [ENDRET, runde 3] Bare vedtekter, takseringsregler og nemnder (eigedomsskattelova § 10), ikke enhver side om eiendomsskatt.
+    (IKKE_GEBYR, r"(?:ettergiv|ettergjev).*(?:eiendomsskatt|eigedomsskatt)|(?:eiendomsskatt|eigedomsskatt).*(?:ettergiv|ettergjev)", ["eskatt-ettergivelse"]),
+    (IKKE_GEBYR, r"(?:eiendomsskatt|eigedomsskatt)\w*.*(?:vedtekt|takst|takser|nemnd|nemd|forskrift|retningslin|reglement|rammer)|"
+                 r"(?:vedtekt|takst|takser|nemnd|nemd|forskrift|retningslin|reglement|rammer)\w*.*(?:eiendomsskatt|eigedomsskatt)|"
+                 r"eiendomsskatte?(?:vedtekt|takst)|eigedomsskatte?(?:vedtekt|takst)", ["eskatt-klage"]),
     # [ENDRET, etter den uavhengige målingen 2026-12-25] Tømming av avløpsanlegg og tette tanker er slamtømming (Rakkestad og Voss gikk til
     # vann og avløp). Rettet etter målingen og ikke målt på nytt.
     (IKKE_GEBYR, r"slam|septik|tømming av (?:private? )?avløpsanlegg|tette tank", ["avl-slam"]),
-    (IKKE_GEBYR, r"utslipp|separat|mindre avløp|private avløp|spredt avløp", ["avl-utslipp"]),
+    # [Ny, runde 3] Står foran utslipp: påslipp av olje- og fettholdig avløpsvann er en egen master.
+    (IKKE_GEBYR, OLJEHOLDIG.pattern, ["avl-oljeholdig"]),
+    (IKKE_GEBYR, r"utslipp|utslepp|separat|mindre avløp|private avløp|spredt avløp|spreidd avløp", ["avl-utslipp"]),
     (IKKE_GEBYR, r"oljetank|nedgravde (olje|tank)", ["oljetank"]),
     (IKKE_GEBYR, r"renovasjon|avfall|husholdningsavfall|hushaldsavfall", ["renovasjon"]),
     (IKKE_GEBYR, r"vann og avløp|vatn og avløp|vass- og avløp|vann- og avløp|abonnementsvilkår|sanitærreglement|\bva-", ["va-tilknytning"]),
-    (IKKE_GEBYR, r"feiing|feie|tilsyn med fyring", ["brann-feiing"]),
-    (IKKE_GEBYR, r"\bhavn|\bhamn|småbåthavn|kai\b", ["havn-tiltak"]),
+    (IKKE_GEBYR, r"feiing|\bfeie|tilsyn med fyring", ["brann-feiing"]),
+    # [ENDRET, runde 3] Bare forskrifter om ferdsel og bruk av sjøområdet (havne- og farvannsloven § 8 første ledd og § 9 første ledd). Leie av
+    # båtplass, reglement for drift av havna og vedtekter for et havnevesen er ikke regler for tillatelse til tiltak i sjø.
+    (IKKE_GEBYR, r"(?:fartsgrense|ferdsel)\w*.*\b(?:sjø|sjøområde|farvann|farvatn|hamn|havn|fjord)|oppankring|ankring|snøtømming", ["havn-tiltak"]),
     # Gebyrregulativ: bare til mastere med lokal_pris. En samletittel kan gi flere.
-    (GEBYR, r"byggesak|plan- og bygg|plan, bygg|bygge", ["pbl-tillatelse"]),
+    # [ENDRET, runde 3] «\bbygge» med ordgrense: «brannforebyggende» er ikke byggesak (Bergen, Hol).
+    (GEBYR, r"byggesak|plan- og bygg|plan, bygg|\bbygge", ["pbl-tillatelse"]),
     (GEBYR, r"oppmåling|matrikkel|delesak|kart- og oppmåling", ["matr-deling"]),
     (GEBYR, r"seksjonering|eierseksjon|eigarseksjon", ["seksjonering"]),
     (GEBYR, r"reguleringsplan|private plan|planforslag|plansak", ["pbl-privat-plan"]),
     # [Ny, målingen 2026-12-24] Gebyr for saksbehandling, kontroll og tilsyn med private (mindre) avløpsanlegg er prisen for utslippstillatelsen,
     # ikke for tilknytning til kommunalt vann og avløp (Gol og Stange i utvalget). Står foran slam og vann.
-    (GEBYR, r"(saksbehandling|kontroll|tilsyn).*avløpsanlegg|utslippstillatelse|utsleppsløyve|private? avløp|mindre avløp|separate? avløp", ["avl-utslipp"]),
+    # [ENDRET, runde 3] Også «utslepp», «spredt/spreidd avløp» og utslipp av sanitært avløpsvann (Fyresdal, Våler, Vardø, Askøy gikk til vann).
+    (GEBYR, r"(saksbehandling|kontroll|tilsyn).*avløpsanlegg|utslipp|utslepp|utsleppsløyve|private? avløp|mindre avløp|separate? avløp|"
+            r"spredt avløp|spreidd avløp", ["avl-utslipp"]),
     (GEBYR, r"slam|septik|tømming av (?:private? )?avløpsanlegg|tette tank", ["avl-slam"]),
     (GEBYR, r"renovasjon|avfall", ["renovasjon"]),
-    (GEBYR, r"feiing|feie|tilsyn med fyring", ["brann-feiing"]),
-    (GEBYR, r"\bvann|\bvatn|avløp|\bva\b|vass", ["va-tilknytning"]),
+    (GEBYR, r"feiing|\bfeie|tilsyn med fyring", ["brann-feiing"]),
+    # [Ny, runde 3] Foreldrebetaling i SFO: opplæringslova § 4-5 første ledd siste punktum og sjette ledd (lokal pris på skole-sfo).
+    (GEBYR, r"skolefritid|skulefritid|\bsfo\b|\baks\b", ["skole-sfo"]),
+    # [Ny, runde 3] Gebyr for søknad om handel med fyrverkeri (lokal pris på brann-fyrverkeri-handel; Porsgrunn, Orkland, Østre Toten).
+    (GEBYR, r"(?:handel|salg|utsalg|oppbevaring)\w*.*fyrverkeri|fyrverkeri.*(?:handel|salg\b|utsalg)", ["brann-fyrverkeri-handel"]),
+    # [ENDRET, runde 3] «\bvass» med ordgrense: «farvassavgift» er ikke vann (Hareid). Kloakk er avløp (Gol).
+    (GEBYR, r"\bvann|\bvatn|avløp|\bva\b|\bvass|\bkloakk", ["va-tilknytning"]),
     # [ENDRET, runde 2 2026-12-25] Bare gebyr for saksbehandling av tiltak i sjø. Kaiavgift, anløpsavgift og havnas prislister er vederlag for
     # bruk av havna (ofte kommersielle priser fra et havne-IKS, kontrollen av runde 2), ikke prisen for tillatelsen.
-    (GEBYR, r"(saksbehandling|søknad|tiltak).*(sjø|havn|hamn|farvann|farvatn)|havne- og farvannslov|hamne- og farvasslov", ["havn-tiltak"]),
+    (GEBYR, r"(saksbehandling|sakshandsaming|søknad|tiltak).*(sjø|havn|hamn|farvann|farvatn)|havne- og farvannslov|hamne- og farvasslov", ["havn-tiltak"]),
 ]
 # [Ny, runde 2 2026-12-25] Prislister for næringskunder er ikke kommunens renovasjon av husholdningsavfall (kontrollen av runde 2).
 IKKE_REGEL = re.compile(r"næringsavfall|næringskund|næringsliv|bedriftskund|for bedrifter|containerleie|kanselleringsgebyr", re.IGNORECASE)
+# [Ny, runde 3 2026-12-25] Sider som ikke er en regel: informasjon om faktura og gebyr, spørsmål og svar, budsjett og selvkost, forklaringer og
+# eksempler (samlegebyr-sidene ga tre avvik hver); saksdokumenter og prosess (forslag, høring, revisjon, anmodning, svar, vedtak om oppheving);
+# priser i betydningen pris og statistikk (byggeskikkpris, kulturpris, boligpriser); støtte til gebyr og nyheter om gebyr. Rekkefølgen er uten
+# betydning; første treff gir grunnen.
+IKKE_REGEL_R3 = [
+    ("informasjonsside om gebyr eller faktura, ikke selve regelen", re.compile(
+        r"faktura|fakturer|forfall|ofte stilte|spørsmål og svar|spørsmål fra|vanlege spørsmål|vanlige spørsmål|utfyllende svar|"
+        r"kva er inkludert|hva er inkludert|hva betaler|kva betalar|forklaring|derfor øker|slik endr|eksempel på|eksempler på|^(?:veiledning|rettleiing)|og rettleiing|"
+        r"budsjettnotat|budsjettforslag|selvkostmodell|sjølvkost va|selvkost va|beregningsgrunnlag|berekningsgrunnlag|grunnlag kommunale|politisk vedtak|gå til oversikt|om fritak fra|"
+        r"^(?!forskrift)\w*\s*kommentar(?:er|ar)? (?:til|og)|økonomi og kommunale|eiendomsskatt og kommunale|gebyrutvikling|gebyrutiklinga|viktig om nye|"
+        r"oversikt over endringer|gebyrgrunnlag|^beregning av|^økonomi,|eiendomsutvikler|entreprenør", re.IGNORECASE)),
+    ("saksdokument eller prosess (forslag, høring, revisjon, anmodning, svar), ikke en vedtatt regel", re.compile(
+        r"(?<!plan)(?<!plan-)forslag(?:et)?\b|endringsforslag|høring|høyring|revidering|revisjon av|vedlikehold av|innledning til sak|tilråding|"
+        r"anmodning|direktoratets svar|\bsvar på|oppheving|opphevelse|ønske om|utarbeidelse av|utarbeiding av|følgeskriv|\bnotat\b|saksframlegg|saksfremlegg|"
+        r"dokument nr\.", re.IGNORECASE)),
+    ("pris i betydningen utmerkelse eller statistikk, ikke en betalingssats", re.compile(
+        r"byggeskikkpris|kulturpris|innsatspris|lovpris|boligpris|tomtepris|bolystpris|\bprisvinn", re.IGNORECASE)),
+    ("støtte til gebyr eller nyhet om gebyr, ikke gebyrsatsen", re.compile(
+        r"(?:tilskudd|tilskot|støtte|refusjon)\w*.*gebyr|gebyr\w*.*(?:tilskudd|tilskot|støtte|refusjon)|lavere satser|pengene kommer", re.IGNORECASE)),
+    ("ingen kommunal tjenesteregel (miljø, kosthold, IKT, utleie, utvalg)", re.compile(
+        r"psykososial|mobbing|krenk|mat og måltid|fysisk aktivitet|trafikksikker|digitale verktøy|\bikt\b|romjul|påskeuke|samarbeidsutval|"
+        r"foreldreutval|kontaktutval|\butleie|leiepris|helse og miljø|lov om barnehager med|planer, regler og forskrifter|planerforskrift|"
+        r"barnehagelov, forskrift", re.IGNORECASE)),
+]
+# [Ny, runde 3 2026-12-25] Tittel med navn på en privatperson («Spørsmål fra <navn> (parti)», «<navn> (27)»). Kobles ikke og publiseres ikke
+# på nettsiden (ingen personnavn på nettsiden).
+PERSONNAVN = re.compile(r"spørsmål fra [A-ZÆØÅ][a-zæøå]+ [A-ZÆØÅ]|\b[A-ZÆØÅ][a-zæøå]+ \(\d{2}\)")
 # [Ny, målingen av runde 2 2026-12-25] Regler uten master: hovedmål og skolerute er ikke skoleplass (Melhus).
 UTEN_MASTER = re.compile(r"hovedmål|hovudmål|målform|skolerute|skulerute", re.IGNORECASE)
 # Utkast med plassholdere («Fastsatt av kommunestyret d. mmmm 202X», «xx.xx.2026», «Vedtatt XX.12.2019») og en versjon som «gjelder til» en
@@ -152,7 +249,9 @@ ANNET_OMRADE = re.compile(r"kultursk|barnehage|\bsfo\b|skole|skule|bygg|plan|opp
 
 
 # En forskrift eller retningslinje om gebyr eller betaling er et prisregulativ og går til fasetten lokal_pris.
-GEBYRORD = re.compile(r"gebyr|avgift|betalingssats|prisliste|priser\b|egenbetaling|eigenbetaling", re.IGNORECASE)
+GEBYRORD = re.compile(r"gebyr|avgift|betalingssats|prisliste|priser\b|egenbetaling|eigenbetaling|"
+                      # [Ny, runde 3 2026-12-25] Betalingsvedtekter og -reglement er foreldrebetaling, ikke opptak (Eidsvoll, Moss, Luster).
+                      r"betalingsvedtekt|betalingsreglement|betalingsregulativ|betaling i (?:kommunale )?barnehag|foreldrebetaling", re.IGNORECASE)
 
 
 PRISHJEMLER = set()  # (kilde, paragraf) for lokal pris på en master; fylles i main()
@@ -166,6 +265,15 @@ def lov_og_paragrafer(tekst):
 
 def er_gebyr(post):
     """Et gebyrregulativ, en tittel om gebyr eller betaling, eller en hjemmel som er hjemmelen for lokal pris (pbl. § 33-1 o.l.)."""
+    # [Ny, runde 3 2026-12-25] En forskrift om vinterfrist for oppmålingsforretning eller om åpning av jakt er ikke et gebyr, selv om den
+    # nevner fellingsavgiften eller har en utledet hjemmel som også er hjemmel for pris (Hamarøy, Bjørnafjorden, Tysnes, Samnanger).
+    if post["kildetype"] != "gebyrregulativ" and (VINTERFRIST.search(post["tittel"]) or HJORTEVILT.search(post["tittel"])):
+        return False
+    # En forskrift om vedtekter og betalingssatser for SFO er forskriften opplæringslova § 4-5 sjette ledd krever (med foreldrebetaling som ett
+    # av punktene), ikke et gebyrregulativ (Fitjar).
+    if post["kildetype"] in ("forskrift", "vedtekt") and re.search(r"vedtekt", post["tittel"], re.IGNORECASE) and \
+            re.search(r"skolefritid|skulefritid|\bsfo\b", post["tittel"], re.IGNORECASE):
+        return False
     if post["kildetype"] == "gebyrregulativ" or GEBYRORD.search(post["tittel"]):
         return True
     lover, par = lov_og_paragrafer(post.get("hjemmel"))
@@ -210,20 +318,40 @@ def tittelregel(post):
     if gebyr and SAMLEGEBYR.search(t) and not ANNET_OMRADE.search(t):
         return ["va-tilknytning", "renovasjon", "brann-feiing"], "tittel:samlegebyr"
     for typer, mønster, mal in TITTELREGLER:
-        if (typer is GEBYR) == gebyr and re.search(mønster, t, re.IGNORECASE):
+        # [Ny, runde 3 2026-12-25] Regler merket FORSKRIFT gjelder bare kildetypen forskrift.
+        if (typer is GEBYR) == gebyr and (typer is not FORSKRIFT or post["kildetype"] == "forskrift") and re.search(mønster, t, re.IGNORECASE):
             return mal, "tittel:" + "+".join(mal)
     return [], None
 
 
 def koble(post, mastere, per_id):
-    if IKKE_REGEL.search(post["tittel"]):
+    t0 = post["tittel"]
+    if PERSONNAVN.search(t0):
+        return [], "tittelen har navn på en privatperson; ikke en regel og publiseres ikke"
+    if IKKE_REGEL.search(t0):
         return [], "prisliste for næringskunder eller kommersiell pris, ikke en lokal regel for tjenesten"
-    if UTEN_MASTER.search(post["tittel"]):
-        return [], "regel uten master (hovedmål eller skolerute)"
+    # [Ny, runde 3 2026-12-25] Skolereglar går foran unntakene (Hole: «skoleregler, skoledemokratiet og målform»; Ås: «ordensregler og IKT-regler»).
+    if not SKOLEREGLER.search(t0):
+        for grunn, mønster in IKKE_REGEL_R3:
+            if mønster.search(t0):
+                return [], grunn
+        if UTEN_MASTER.search(t0):
+            return [], "regel uten master (hovedmål eller skolerute)"
+        if BARE_BEVER_GAAS.search(t0):
+            return [], "regel uten master (bever eller gås er ikke hjortevilt)"
     h, hregel = hjemmeltreff(post, mastere)
     t, tregel = tittelregel(post)
     if h and not t and post["kildetype"] == "retningslinje" and not er_gebyr(post):
         return [], f"hjemmel alene for en retningslinje ({', '.join(h)}), ingen tittelregel"
+    # [Ny, runde 3 2026-12-25] Hjemmelen alene kobler bare når den er lest fra dokumentet og har paragraf. En hjemmel utledet fra tittelen eller
+    # uten paragraf («havne- og farvannsloven [utledet, paragraf usikker]», «lov om vern mot brann ...») traff havneregulativ, «Gebyrforskriften»,
+    # «Lokal forskrift» og to avsnitt i en refusjonsveileder (Drammen) uten at tittelen sa hvilken tjeneste regelen gjelder.
+    if h and not t and (hregel == "hjemmel-utledet" or not paragrafer(post.get("hjemmel"))):
+        return [], f"{hregel} uten paragraf eller utledet ({', '.join(h)}), ingen tittelregel"
+    # [ENDRET, runde 3 2026-12-25] Peker tittelen på en annen master enn hjemmelen, avgjør tittelen alltid (Kvænangen: SFO-forskriften med
+    # «§ 10-7» gikk til bortvising; Frogn: skolereglane med «§ 4-5» gikk til SFO).
+    if h and t and not set(h) & set(t):
+        h = []
     # [Ny, hjemmelsrunden 2026-12-24] Et hjemmeltreff på loven alene (posten nevner ingen paragraf) som tittelregelen ikke støtter, viker
     # for tittelregelen. Før rettingen av hjemlene for lokal forskrift traff postene om bålbrenning riktig master via et galt ledd
     # (brann- og eksplosjonsvernloven § 7); nå avgjør tittelen. Et treff med paragraf beholdes (også et utledet), ellers ga regelen nye
@@ -259,6 +387,17 @@ def koble(post, mastere, per_id):
         else:
             ok.append(m)
     return ok, regel if ok else "; ".join(grunner)
+
+
+# [Ny, runde 3 2026-12-25] Avvikstypen for en master der kildetypen gir feil type. Nedsatt konsesjonsgrense fastsettes av departementet
+# (Landbruksdirektoratet) i forskrift etter konsesjonsloven § 7 for kommunen; det er ikke en kommunal forskrift (masteren er lokalt skjønn).
+TYPE_PER_MASTER = {"lb-konsesjon": "annet"}
+
+
+def avvikstype(tp, kildetype, master):
+    if er_gebyr(tp):
+        return "egenbetaling"
+    return TYPE_PER_MASTER.get(master, TYPE[kildetype])
 
 
 def kort_hjemmel(h):
@@ -478,13 +617,21 @@ def main():
             for m in re.findall(r"([a-z0-9-]+) er nasjonalt lik", regel):
                 nivafeil[m] += 1
         dato = p.get("dato") if p.get("dato") and re.fullmatch(r"\d{4}-\d{2}-\d{2}", p["dato"]) else None
+        # [Ny, runde 3 2026-12-25] Avvikstypen per master, så nettsiden kan skille en gebyrforskrift (lokal pris) fra en lokal forskrift.
+        typer = {m: avvikstype(tp, p["kildetype"], m) for m in mal}
+        if sikker:
+            teller["sikker_pris" if all(v == "egenbetaling" for v in typer.values()) else "sikker_regel"] += 1
+            teller["sikker_lokal_forskrift"] += 1 if "lokal_forskrift" in typer.values() else 0
+        publiseres = not PERSONNAVN.search(p["tittel"])
+        teller["ikke_publisert_personnavn"] += 0 if publiseres else 1
         oversikt.append({
             "id": p["id"], "nokkel": nokkel, "kommunenummer": p["kommunenummer"], "kommune": p["kommune"], "tittel": p["tittel"],
             "kildetype": p["kildetype"], "tjenesteomrade": p["tjenesteomrade"], "hjemmel": hjemmel, "hjemmel_status": hstatus,
             "hjemmel_grunn": hgrunn, "dato": dato, "kilde_url": p["url"], "kilde_eier": p.get("kilde_eier", "kommunen"),
             "iks": {"navn": iks["navn"], "organisasjonsnummer": iks["organisasjonsnummer"], "kobling": p.get("iks_kobling"), "domene": iks.get("domene"),
                     "omrade": iks.get("omrade")} if iks else None,
-            "lovdata_id": p.get("lovdata_id_fra_lenke"), "mastere": mal, "regel": regel, "kriterier": kriterier, "sikker": sikker,
+            "lovdata_id": p.get("lovdata_id_fra_lenke"), "mastere": mal, "typer": typer, "publiseres": publiseres, "regel": regel,
+            "kriterier": kriterier, "sikker": sikker,
             "sikker_etter": sikker_etter, "endring": p.get("endring"),
         })
         for m in mal:
@@ -500,6 +647,9 @@ def main():
                              f"{komma(mk['a_og_b']['wilson95'][1])}), n={mk['n']}, frø {mk['fro']}, to juristagenter, {maling['dato']}.")
             else:
                 deler.append(f"Mulig lokal regel ({p['kildetype']}, {p['tjenesteomrade']}).")
+            if typer[m] == "egenbetaling":
+                deler.append("Gjelder prisen (lokal pris), ikke variasjonsnivået: en gebyrforskrift eller et gebyrregulativ er ikke en lokal "
+                             "forskrift for tjenesten.")
             if iks:
                 deler.append(f"Kilden er {iks['navn']} (interkommunalt selskap, org.nr. {iks['organisasjonsnummer']}), koblet til eierkommunen "
                              f"({p.get('iks_kobling') or 'alle eierkommuner'}).")
@@ -513,7 +663,7 @@ def main():
             deler.append(f"Gyldighet ikke kontrollert. Koblet med regelen {regel}.")
             avvik.append({
                 "id": f"{nokkel}:{m}", "kommunenummer": p["kommunenummer"], "organisasjonsnummer": None, "master": m,
-                "type": "egenbetaling" if er_gebyr(tp) else TYPE[p["kildetype"]], "tittel": p["tittel"][:300], "kilde_url": p["url"], "dato": dato,
+                "type": avvikstype(tp, p["kildetype"], m), "tittel": p["tittel"][:300], "kilde_url": p["url"], "dato": dato,
                 "hjemmel": hjemmel if hstatus != "lest_usikker" else None, "utfort_av": None, "merknad": " ".join(deler),
             })
     # Avvikene fra runde 1 som ikke lenger er i fila, blir historiske ved importen. Tellingen her er for rapporten.
