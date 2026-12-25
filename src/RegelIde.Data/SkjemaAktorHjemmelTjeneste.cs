@@ -107,6 +107,10 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         var lovreg = await Lovregister.LesAsync(db, ct);
         var noder = new Nodelager(db);
         var lager = new SkjemaKiLager(Path.Combine(utdatamappe, kilde));
+        // [ENDRET, kh-04] Oppdagelseskilden for KI-rader lages av modellen som laget det lagrede svaret (feltet «modell» i svaret, se
+        // Oppdagelse under), ikke av modellen som er konfigurert nå. Den konfigurerte brukes bare for svar uten lagret modell, og skrivingen beholder
+        // da det som står i basen (SkjemaResultat.KiModellUkjent). Før endringen ga en ny kjøring uten KI-kall, men med en annen konfigurert modell,
+        // 450 «oppdaterte» rader for fylkeskommunene og 183 for statsforvalterne, uten at sikkerheten endret seg.
         var oppdagelseKi = $"ki:{modell}{Skjemakoblinger.KiSuffiks}";
 
         // 1. Regellaget, per skjema.
@@ -144,6 +148,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     var el = svar!.FirstOrDefault(x => (string?)x?["id"] == $"S{i + 1}");
                     if (el is null) { hull.Add($"KI steg A svarte ikke for «{b[i].Navn}»."); continue; }
                     el["id"] = nokkel[b[i].EksternKildeId];
+                    el["modell"] = modell; // [Ny, kh-04] modellen som laget svaret, lagret med svaret
                     lager.A[nokkel[b[i].EksternKildeId]] = el.DeepClone();
                 }
                 lager.LoggKall("A", b.Length, usage);
@@ -187,6 +192,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     if (el is null) { hull.Add($"KI steg B svarte ikke for «{b[i].Navn}»."); continue; }
                     var bn = bNokkel[nokkel[b[i].EksternKildeId]];
                     el["id"] = bn;
+                    el["modell"] = modell;
                     lager.B[bn] = el.DeepClone();
                 }
                 lager.LoggKall("B", b.Length, usage);
@@ -221,6 +227,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     if (el is null) { hull.Add($"KI steg B2 svarte ikke for «{b[i].Navn}»."); continue; }
                     var bn = b2Nokkel[nokkel[b[i].EksternKildeId]];
                     el["id"] = bn;
+                    el["modell"] = modell;
                     lager.B[bn] = el.DeepClone();
                 }
                 lager.LoggKall("B2", b.Length, usage);
@@ -258,7 +265,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     kontroll = k2;
                     pakke = pakker2[k];
                 }
-                r = ResultatFraKi(s, f, pakke, kontroll, kk, konfig.Terskel, aktoroppslag, stotte, klasseId, k, oppdagelseKi, lovreg);
+                r = ResultatFraKi(s, f, pakke, kontroll, kk, konfig.Terskel, aktoroppslag, stotte, klasseId, k, Oppdagelse(f, oppdagelseKi), lovreg)
+                    with { KiModellUkjent = string.IsNullOrWhiteSpace(f?.Modell) };
             }
             resultater.Add(r);
             if (r.UloestAktor is { } ua) ukjenteAktorer[ua] = ukjenteAktorer.GetValueOrDefault(ua) + 1;
@@ -288,6 +296,11 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             KiKostnadGrunnlag = kallGjort == 0 ? null : kostnad.Grunnlag,
         };
     }
+
+    /// <summary>[Ny, kh-04] Oppdagelseskilden for et KI-svar: «ki:&lt;modellen som laget svaret&gt;:skjemakobling». Svar uten lagret modell (laget
+    /// før modellen ble lagret med svaret) får den konfigurerte, og skrivingen beholder da det som står i basen.</summary>
+    internal static string Oppdagelse(KiSkjemaforslag? f, string konfigurert) =>
+        string.IsNullOrWhiteSpace(f?.Modell) ? konfigurert : $"ki:{f.Modell.Trim()}{Skjemakoblinger.KiSuffiks}";
 
     private static int Rang(string? hjemmel) => hjemmel switch { "ja" => 2, "delvis" => 1, _ => 0 };
 
@@ -823,6 +836,9 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     if (perNokkel.TryGetValue((ny.HandlingId, ny.Lag, ny.Nokkel), out var gml))
                     {
                         if (gml.Godkjenning != Strukturkanter.MaskineltForeslatt) { uendret++; continue; } // et menneske har tatt stilling: rør ikke
+                        // [Ny, kh-04] Svaret har ingen lagret modell: behold KI-oppdagelseskilden i basen, ikke skriv den om til modellen som er
+                        // konfigurert nå. Gjelder bare når både den gamle og den nye raden er KI-rader.
+                        if (r.KiModellUkjent && ErKiKilde(ny.OppdagelsesKilde) && ErKiKilde(gml.OppdagelsesKilde)) ny.OppdagelsesKilde = gml.OppdagelsesKilde;
                         var endret = gml.Sikkerhet != ny.Sikkerhet || gml.Grunn != ny.Grunn || gml.Grunnlag != ny.Grunnlag || gml.Art != ny.Art
                                      || gml.OppdagelsesKilde != ny.OppdagelsesKilde || gml.Regel != ny.Regel || gml.StotteKantId != ny.StotteKantId
                                      || gml.Konfidens != ny.Konfidens || gml.Proveniens != ny.Proveniens || gml.Entitetsstatus != "gjeldende";
@@ -858,6 +874,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             Grunn = grunn, Grunnlag = lag == Skjemakoblinger.LagAktor ? r.Begrunnelse : r.KontrollBegrunnelse ?? r.Begrunnelse, Konfidens = r.Konfidens,
             Regel = r.Regel, OppdagelsesKilde = oppdagelse, Proveniens = proveniens, OpprettetAv = "", Godkjenning = Strukturkanter.MaskineltForeslatt,
         };
+
+        static bool ErKiKilde(string? k) => k is not null && k.StartsWith("ki:", StringComparison.Ordinal) && k.EndsWith(Skjemakoblinger.KiSuffiks, StringComparison.Ordinal);
 
         static string Proveniens(SkjemaResultat r, SkjemaAktorUt? a)
         {
