@@ -5,6 +5,62 @@
  "gjelder_forvaltningsniva": "statsforvalter",
  "gruppe": "statsforvalterne",
  "skjemakilde": "statsforvalter_tjeneste",
+ "gruppe_medlemmer": {
+  "regel": "Forvaltningsnivå statsforvalter i registeret (ikke nedlagt), og de ekstra medlemmene på organisasjonsnummer (avgjørelse 8). Lest fra den delte basen da fila ble laget.",
+  "ekstra": [],
+  "medlemmer": [
+   {
+    "navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "organisasjonsnummer": "974764067",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTAREN I ROGALAND",
+    "organisasjonsnummer": "974763230",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTAREN I VESTLAND",
+    "organisasjonsnummer": "974760665",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTEREN I AGDER",
+    "organisasjonsnummer": "974762994",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTEREN I INNLANDET",
+    "organisasjonsnummer": "974761645",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTEREN I NORDLAND",
+    "organisasjonsnummer": "974764687",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+    "organisasjonsnummer": "974761319",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "organisasjonsnummer": "967311014",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTEREN I TRØNDELAG",
+    "organisasjonsnummer": "974764350",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "organisasjonsnummer": "974762501",
+    "grunnlag": "forvaltningsnivå"
+   }
+  ]
+ },
  "kornethetsregel": "Samme som for kommunene: én master per vedtakstype eller lovfestet tilbud med egen hjemmel, eget formål og resultat, og som kan oppstå selvstendig. Endring, klage, vedlegg og rapportering i samme sak er handlinger under masteren. Statsforvalteren som klageinstans er en handling under førsteinstansens master (avgjørelse 1).",
  "presisjon": "statsforvaltermaster-skjemakobling",
  "maling": {
@@ -6171,6 +6227,7 @@
   "skjema_feil_gruppe": 6,
   "skjema_ikke_plassert": 22,
   "skjema_med_flere_mal": 27,
-  "enheter_med_skjema": 13
+  "enheter_med_skjema": 13,
+  "medlemmer": 10
  }
 }

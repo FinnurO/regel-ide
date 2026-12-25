@@ -75,7 +75,86 @@ public class GruppemasterTests(EmbeddedPostgresFixture fixture)
                 Assert.Equal(11, tillegg.SentralisertOrgnr.Count);
                 Assert.Equal(20, tillegg.Klager.Count);
             }
+            // [Ny, prosjekteierens avgjørelse 2026-12-25] De ekstra medlemmene i fasitfila (generert fra rettelser.json) er de samme som i koden.
+            using var dok = JsonDocument.Parse(File.ReadAllText(sti));
+            var ekstra = dok.RootElement.GetProperty("gruppe_medlemmer").GetProperty("ekstra").EnumerateArray()
+                .Select(e => e.GetProperty("organisasjonsnummer").GetString()!).ToList();
+            Assert.Equal(o.EkstraMedlemmer.Select(e => e.Organisasjonsnummer), ekstra);
         }
+        // 14 med forvaltningsnivå fylkeskommune og Oslo kommune.
+        using var fkDok = JsonDocument.Parse(File.ReadAllText(Path.Combine(mappe, Masteroppsett.Fylkeskommune.Fasitfil)));
+        Assert.Equal(15, fkDok.RootElement.GetProperty("gruppe_medlemmer").GetProperty("medlemmer").GetArrayLength());
+    }
+
+    /// <summary>
+    /// [Ny, prosjekteierens avgjørelse 2026-12-25, docs/42 §3] Oslo kommune er medlem av både kommunene og fylkeskommunene:
+    /// <list type="bullet">
+    /// <item>Hvilke grupper er Oslo kommune medlem av? Kommunene (eget forvaltningsnivå) først, så fylkeskommunene, ikke statsforvalterne.</item>
+    /// <item>Tildeles et skjema Oslo eier i kilden for fylkeskommunene, til fylkeskommunemasteren (ikke «utenfor gruppen»)?</item>
+    /// <item>Teller dekningen Oslo med blant fylkeskommunene, og viser aktørsiden begge gruppene?</item>
+    /// </list>
+    /// </summary>
+    [Fact]
+    public async Task Oslo_kommune_er_medlem_av_fylkeskommunene_i_tillegg_til_kommunene()
+    {
+        var osloRegister = new Virksomhet { Id = Guid.NewGuid(), Navn = "OSLO KOMMUNE", Organisasjonsnummer = "958935420", Forvaltningsniva = "kommune" };
+        Assert.Equal(["kommune", "fylkeskommune"], Masteroppsett.GrupperFor(osloRegister).Select(g => g.Forvaltningsniva));
+        Assert.False(Masteroppsett.Statsforvalter.ErMedlem(osloRegister));
+        Assert.Equal(Klasseregler.KommunelovenFylkeskommuneEid, Masteroppsett.OsloKommune.HjemmelEid);
+
+        var sfx = Guid.NewGuid().ToString("N")[..8];
+        await using var db = fixture.NyDbContext();
+        // Oslo kommune fra organisasjonsregisterseeden; finnes den ikke i testbasen, legges den inn slik seeden gjør (på organisasjonsnummeret).
+        var oslo = await db.Virksomheter.FirstOrDefaultAsync(v => v.Organisasjonsnummer == Masteroppsett.OsloKommune.Organisasjonsnummer);
+        if (oslo is null)
+        {
+            oslo = new Virksomhet { Id = Guid.NewGuid(), Navn = "OSLO KOMMUNE", Organisasjonsnummer = Masteroppsett.OsloKommune.Organisasjonsnummer,
+                Forvaltningsniva = "kommune", Aktiv = false, OpprettetTidspunkt = DateTimeOffset.UtcNow };
+            db.Virksomheter.Add(oslo);
+        }
+        var plass = new TjenesteEntitet { Id = Guid.NewGuid(), VirksomhetId = oslo.Id, Tittel = "Plassholder " + sfx, Status = "utkast", OpprettetAv = "test", Kanaler = [], Sprak = [] };
+        db.Tjenester.Add(plass);
+        var h = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = plass.Id, Navn = "Søknad om skoleskyss " + sfx, Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        db.Handlinger.Add(h);
+        await db.SaveChangesAsync();
+
+        var o = Masteroppsett.Fylkeskommune with { Fasitfil = $"test-{sfx}-mastere.json", Forslagsregel = $"test-{sfx}:", Instansprefiks = $"test-{sfx}:instans:" };
+        Assert.Single(o.EkstraMedlemmer);
+        var fasit = new KommunemasterFil(new Dictionary<string, string>(), [Rad($"f-{sfx}", "Test: fylkeskommunens vedtak", $"kf-{sfx}")], [],
+            new KommuneSkjemaregler(new Dictionary<string, KommuneDeltKlynge>(), [], null, "", new Dictionary<string, string>(), new Dictionary<string, string>(), null, null), null);
+        var tillegg = new GruppemasterTillegg(new Dictionary<string, IReadOnlyList<string>>(), []);
+        db.ChangeTracker.Clear();
+        await new GruppemasterTjeneste(db, new KommunemasterTjeneste(db)).MastereAsync(o, fasit, tillegg, Path.GetTempPath(), true, "test");
+
+        var skjema = new List<KommuneSkjemapost> { new(h.Id, h.Navn, null, oslo.Id, $"kf-{sfx}") };
+        db.ChangeTracker.Clear();
+        var uten = await new GruppemasterTjeneste(db, new KommunemasterTjeneste(db))
+            .InstanserAsync(o with { EkstraMedlemmer = [] }, fasit, tillegg, skjema, false, "ikke målt", false, "test");
+        Assert.Equal(1, uten.Instanser.UtenforKommunene);
+        db.ChangeTracker.Clear();
+        var med = await new GruppemasterTjeneste(db, new KommunemasterTjeneste(db)).InstanserAsync(o, fasit, tillegg, skjema, false, "ikke målt", true, "test");
+        Assert.Equal(0, med.Instanser.UtenforKommunene);
+        Assert.Equal(1, med.Instanser.Tildelt);
+        Assert.Equal(1, med.Instanser.NyeForslag);
+
+        db.ChangeTracker.Clear();
+        var master = await db.Tjenester.AsNoTracking().SingleAsync(t => t.OppdagelsesKilde == o.Kildeprefiks + $"f-{sfx}");
+        Assert.Equal("fylkeskommune", master.GjelderForvaltningsniva);
+        var dekning = await new KommunemasterTjeneste(db).DekningAsync(master.Id);
+        var fylkeskommuner = await db.Virksomheter.CountAsync(v => v.Forvaltningsniva == "fylkeskommune" && v.Livsstatus != "nedlagt");
+        Assert.Equal(fylkeskommuner + 1, dekning!.KommunerIAlt);
+        Assert.Contains(dekning.Foreslatte, f => f.VirksomhetId == oslo.Id);
+
+        var somKommune = await new KommunemasterTjeneste(db).KommuneAsync(oslo.Id);
+        Assert.Equal("kommune", somKommune!.Gruppe);
+        Assert.Equal(["kommune", "fylkeskommune"], somKommune.Grupper);
+        Assert.Null(somKommune.Medlemsgrunn);
+        var somFylkeskommune = await new KommunemasterTjeneste(db).KommuneAsync(oslo.Id, gruppenavn: "fylkeskommune");
+        Assert.Equal("fylkeskommune", somFylkeskommune!.Gruppe);
+        Assert.NotNull(somFylkeskommune.Medlemsgrunn);
+        Assert.Contains(somFylkeskommune.Tjenester, t => t.MasterId == master.Id && t.ForeslatteSkjema == 1);
+        // En gruppe virksomheten ikke er medlem av, gir gruppen for eget forvaltningsnivå.
+        Assert.Equal("kommune", (await new KommunemasterTjeneste(db).KommuneAsync(oslo.Id, gruppenavn: "statsforvalter"))!.Gruppe);
     }
 
     private static KommunemasterRad Rad(string id, string tittel, string klynge) => new(id, tittel, null, "Test", "plikt", true, "lov_direkte", "tjenesteyting", "ytelse",

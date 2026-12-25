@@ -9,6 +9,8 @@ og ingen API:
 - data/fasit/tjenester/fsm-mastere/skjema-<nivå>.json (skjemaene i kilden med eier og klynge), tildelt med samme regler som importen
   (data/fasit/tjenester/kommune-mastere/tildeling.py);
 - data/fasit/skjema/rapport/<kilde>.json (bare navn og organisasjonsnummer for eierne).
+[ENDRET, prosjekteierens avgjørelse 2026-12-25] Enhetene er gruppens medlemmer fra fasitfila (`gruppe_medlemmer`: forvaltningsnivået og de ekstra
+medlemmene, Oslo kommune blant fylkeskommunene), også de uten skjema, og de andre eierne i kilden.
 
 Skriver nettside/data/gruppetjenester/<nivå>/ for nivå = fylkeskommune og statsforvalter:
 - oversikt.json: masterne og kompetansene (formål, resultat, hjemmel, variasjonsnivå, måling, dekning, sentralisert til), tilleggstypene,
@@ -94,6 +96,13 @@ def eksporter(niva):
         for a in r.get("Aktorer") or []:
             if a.get("Id"):
                 aktorer[a["Id"]] = {"navn": pent_navn(a["Navn"]), "orgnr": a.get("Orgnr"), "i_gruppen": g["gruppetegn"] in (a["Navn"] or "").upper()}
+    # [Ny, prosjekteierens avgjørelse 2026-12-25] Gruppens medlemmer fra fasitfila (forvaltningsnivået og de ekstra medlemmene, avgjørelse 8):
+    # Oslo kommune er med blant fylkeskommunene. En eier i kilden er i gruppen når organisasjonsnummeret er et medlem.
+    medlemmer = {m["organisasjonsnummer"]: m for m in fasit.get("gruppe_medlemmer", {}).get("medlemmer", [])}
+    ekstra = {e["organisasjonsnummer"]: e for e in fasit.get("gruppe_medlemmer", {}).get("ekstra", [])}
+    if medlemmer:
+        for a in aktorer.values():
+            a["i_gruppen"] = a["orgnr"] in medlemmer
     indeks = bygg_indeks(fasit)
     mastere = {m["id"]: m for m in fasit["mastere"]}
     tillegg = {t["id"]: t for t in fasit["tilleggstyper"]}
@@ -167,18 +176,26 @@ def eksporter(niva):
     for m in mastere.values():  # Embeter en sentralisert oppgave er lagt til, også uten skjema i kilden.
         for e in (m.get("sentralisert") or {}).get("embeter", []):
             enheter.setdefault(e["orgnr"], {"navn": e["navn"], "orgnr": e["orgnr"], "i_gruppen": True})
+    for orgnr, m in medlemmer.items():  # [Ny, 2026-12-25] Alle medlemmene, også de uten skjema i kilden (Akershus, Rogaland, Vestland og Oslo).
+        enheter.setdefault(orgnr, {"navn": pent_navn(m["navn"]), "orgnr": orgnr, "i_gruppen": True})
+    for orgnr, e in ekstra.items():
+        if orgnr in enheter:
+            enheter[orgnr]["navn"] = e["navn"]
+            enheter[orgnr]["ekstra_medlem"] = {"grunn": e["grunn"], "hjemmel": e.get("hjemmel_tekst"), "eli": e.get("hjemmel")}
     liste = []
     for orgnr, e in sorted(enheter.items(), key=lambda x: x[1]["navn"]):
         sk, utenfor = per_enhet.get(orgnr, {}), utenfor_oppgaven.get(orgnr, {})
         sentral = sorted(mid for mid, emb in embeter_for.items() if orgnr in emb)
         har = bool(sk or utenfor or sentral)
         if har:
-            data = {"orgnr": orgnr, "navn": e["navn"], "i_gruppen": e["i_gruppen"], "skjema": dict(sorted(sk.items())),
+            data = {"orgnr": orgnr, "navn": e["navn"], "i_gruppen": e["i_gruppen"], **({"ekstra_medlem": e["ekstra_medlem"]} if e.get("ekstra_medlem") else {}),
+                    "skjema": dict(sorted(sk.items())),
                     "sentraliserte_oppgaver": sentral, "publisert_uten_oppgaven": dict(sorted(utenfor.items()))}
             tekst = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
             sjekk(tekst)
             (ut / "enheter" / f"{orgnr}.json").write_text(tekst + "\n", encoding="utf-8")
-        liste.append({"orgnr": orgnr, "navn": e["navn"], "i_gruppen": e["i_gruppen"], "mastere_med_skjema": len(sk),
+        liste.append({"orgnr": orgnr, "navn": e["navn"], "i_gruppen": e["i_gruppen"], **({"ekstra_medlem": e["ekstra_medlem"]} if e.get("ekstra_medlem") else {}),
+                      "mastere_med_skjema": len(sk),
                       "skjema": sum(len(v) for v in sk.values()), "sentraliserte_oppgaver": len(sentral),
                       "publisert_uten_oppgaven": sum(len(v) for v in utenfor.values()), "fil": f"enheter/{orgnr}.json" if har else None})
 
@@ -190,7 +207,9 @@ def eksporter(niva):
         "lisens": LISENS, "generert_fra": f"data/fasit/tjenester/{niva}-mastere.json", "gruppe": niva, "tittel": g["tittel"],
         "beskrivelse": fasit["beskrivelse"], "kornethetsregel": fasit["kornethetsregel"], "maling": fasit["maling"]["mal"],
         "presisjonsregel": fasit.get("presisjon"),
-        "skjemakobling_per_gruppe": MALING.get("skjemakobling_per_gruppe", {}).get(niva), "teller": {**t, "skjema_ikke_tildelt_i_eksporten": ikke_tildelt,
+        "skjemakobling_per_gruppe": MALING.get("skjemakobling_per_gruppe", {}).get(niva),
+        "medlemsregel": fasit.get("gruppe_medlemmer", {}).get("regel"),
+        "teller": {**t, "skjema_ikke_tildelt_i_eksporten": ikke_tildelt, "medlemmer": sum(1 for x in liste if x["i_gruppen"]),
                                                              "skjema_publisert_uten_oppgaven": sum(len(v) for e in utenfor_oppgaven.values() for v in e.values())},
         "mastere": [master(m) for m in fasit["mastere"]],
         "tilleggstyper": [{"id": x["id"], "tittel": x["tittel"], "merke": x.get("merke", "ikke lovpålagt"), "merknader": x.get("merknader", []), **dekning(x["id"])}

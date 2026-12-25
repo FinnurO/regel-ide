@@ -3,6 +3,8 @@
 [Ny, byggesaken 2026-12-25] Status: bygget, ikke flettet. Alt er maskinelt foreslått og ingenting er godkjent av et menneske. Samme modell
 som kommunemasterne i [docs/41](41-kommunale-mastertjenester.md), generalisert til `gjelder_forvaltningsniva` = `fylkeskommune` og
 `statsforvalter`.
+[ENDRET, prosjekteierens avgjørelse 2026-12-25] Oslo kommune er medlem av gruppen «fylkeskommunene» i tillegg til «kommunene», så gruppen har
+15 medlemmer (§3).
 
 ## 1. Formål
 
@@ -25,6 +27,8 @@ lagt til ett eller noen få embeter for hele landet.
 6. **Sentraliserte oppgaver** får én master og en liste over embetene oppgaven er lagt til (`sentralisert.embeter`). Bare de embetene får
    instans. Et annet embete som publiserer skjemaet, får ikke instans.
 7. **Kilder som mangler i korpuset:** hjemmelen settes som usikker (`hjemmel_usikker`), og den er aldri sikker i målingen.
+8. [Ny, prosjekteierens avgjørelse 2026-12-25] **Oslo kommune i begge grupper.** Oslo kommune er medlem av fylkeskommunene i tillegg til
+   kommunene. Hjemmelen er kommuneloven § 3-1 første ledd.
 
 Der juristagenten er uenig i en avgjørelse ut fra lovteksten, står det på uklarhetslista (§8). Ingenting er endret stille.
 
@@ -45,14 +49,30 @@ tildelingen er lik i C# og Python (`kommune-mastere/tildeling.py`).
 **Variasjonsnivå:** samme fire verdier som for kommunene, men i visningene heter de «Lik i hele landet», «Regionalt skjønn», «Kan ha regional
 forskrift» og «Skal ha regional forskrift». FK: 27 lik, 16 skjønn, 10 mulig, 2 påkrevd. SF: 29 lik, 23 skjønn, 2 mulig, 1 påkrevd.
 
-**Oslo kommune** har fylkeskommunale oppgaver, men står med forvaltningsnivået `kommune` i registeret. Gruppen «fylkeskommunene» har derfor
-14 medlemmer i basen, og Oslo telles ikke i dekningen.
+**Oslo kommune** [ENDRET, prosjekteierens avgjørelse 2026-12-25, avgjørelse 8] har fylkeskommunale oppgaver, men står med forvaltningsnivået
+`kommune` i registeret, og det er ikke endret. Oslo er i stedet et **ekstra gruppemedlem** på organisasjonsnummeret (958935420): gruppen
+«fylkeskommunene» er forvaltningsnivået `fylkeskommune` (14) og Oslo kommune, i alt 15. Oslo er fortsatt i gruppen «kommunene».
+- Hjemmelen er kommuneloven § 3-1 første ledd («Hvert fylke unntatt Oslo utgjør en fylkeskommune»). At Oslo kommune har fylkeskommunens
+  oppgaver, står i særlovene, ikke i kommuneloven (#464).
+- **Ikke en M-kant til klassen fylkeskommune.** Kompetanse via klasse (`KompetanseViaKlasseTjeneste`) følger alle M-kanter uten å lese
+  avgrensningen, så en M-kant ville gitt Oslo kommune alle fylkeskommunens kompetanser i hele korpuset. Det er spørsmålet i #464, som ikke
+  er avgjort. Medlemsregelen for klassen (`omraderegister_fylkeskommune`, Oslo som unntak) er uendret. Tilhørigheten gjelder bare
+  mastergruppen.
+- Forvaltningsdatabasen er ikke hjemmel, og den har ingen egen klasse for Oslo som fylkeskommune.
+- Listen står i koden (`Masteroppsett.EkstraMedlemmer`, `Masteroppsett.OsloKommune`) og i `rettelser.json` (`gruppe_ekstra_medlemmer`). Generatoren
+  skriver `gruppe_medlemmer` (regel, ekstra medlemmer og alle medlemmer lest fra den delte basen) og `teller.medlemmer` i fasitfilene.
+  `GruppemasterTests` sjekker at listene er like.
+- **Skjema:** et skjema Oslo kommune eier i kilden for fylkeskommunene, tildeles fylkeskommunemasterne (ikke «utenfor gruppen»). Ingen av
+  kildene har skjema fra Oslo kommune i dag (Oslo er et hull i kilden), så ingen skjema er tildelt.
 
 ## 4. Koden
 
 - `Masteroppsett` (`src/RegelIde.Data/Kommunemastere.cs`) samler det som skiller gruppene: forvaltningsnivå, fasitfil, forslagsregel,
   instansprefiks, tilleggsområde og endepunkt (`Masteroppsett.Kommune`, `.Fylkeskommune`, `.Statsforvalter`, `For(niva)`).
   `KommunemasterTjeneste.MastereAsync` og `InstanserAsync` tar oppsettet som valgfri parameter; uten oppsett gjelder kommunene som før.
+  [ENDRET, prosjekteierens avgjørelse 2026-12-25] `EkstraMedlemmer` er medlemmer utover forvaltningsnivået (Oslo kommune i fylkeskommunene).
+  `Medlemmer(...)`, `ErMedlem(...)` og `GrupperFor(virksomhet)` brukes i instansene (eier i gruppen), dekningen (antall i gruppen) og
+  aktørsiden.
 - `GruppemasterTjeneste` (`src/RegelIde.Data/Gruppemastere.cs`) legger til det som er nytt:
   - **Klageinstans:** for hver klage og hver del finnes klagekanten (på `kantfil_kilde`, ellers typekode `klage` + fra- og til-begrep +
     `hjemmel_eid`). Er det ikke nøyaktig ett treff, blir det et hull. Premisset legges på hver av førsteinstansens mastere (også kommunemastere).
@@ -62,6 +82,9 @@ forskrift» og «Skal ha regional forskrift». FK: 27 lik, 16 skjønn, 10 mulig,
     nøyaktig ett embete er tildelt.
 - `GET /api/kommunetjenester/mastere/{id}/dekning` og `GET /api/kommunetjenester/kommuner/{virksomhetId}` gjelder nå alle tre gruppene.
   Svaret for en virksomhet har feltet `gruppe`. Sentraliserte mastere telles ikke som manglende hos et embete de ikke er lagt til.
+  [ENDRET, prosjekteierens avgjørelse 2026-12-25] Svaret har også `grupper` (alle gruppene, eget forvaltningsnivå først) og `medlemsgrunn`
+  (for et ekstra medlem). `?gruppe=fylkeskommune` velger gruppen for en virksomhet som er medlem av flere. Dekningen for en
+  fylkeskommunemaster teller 15.
 
 ## 5. Endepunktene og kallrekkefølgen
 
@@ -90,6 +113,10 @@ kontroll). Kjørt i testkopien `regelide_test` 2026-12-25 (API på 5391), med ta
 7. `POST /api/gruppetjenester/statsforvalter/instanser`: modus forslag, 424 skjema (16 utelatt fordi oppgaven er lagt til et annet embete),
    266 tildelt, 151 ikke tildelt, 7 utenfor gruppen, 293 nye forslag; kontroll 293 finnes.
 8. Nettsiden: `python nettside/tools/eksporter-gruppetjenester.py` (leser bare repoet).
+9. [Ny, prosjekteierens avgjørelse 2026-12-25, Oslo i fylkeskommunene] Ingen migrasjon og ingen nye mastere. `POST /api/gruppetjenester/fylkeskommune/instanser`
+   som tørrkjøring: ventet 0 nye forslag og 0 utenfor gruppen, fordi kilden ikke har skjema fra Oslo kommune. Skriv bare hvis tørrkjøringen
+   viser noe nytt. Kontroll: `GET /api/kommunetjenester/mastere/{id}/dekning` for en fylkeskommunemaster gir `kommunerIAlt` 15, og
+   `GET /api/kommunetjenester/kommuner/{Oslo kommune}?gruppe=fylkeskommune` gir gruppen `fylkeskommune`.
 
 ## 6. Skjemakoblingen
 
@@ -124,10 +151,12 @@ Reglene i `data/fasit/presisjon.json` og `PRESISJON.md`: `fsm-master-hjemmel`, `
 ## 8. Visningene
 
 - **Appen** ([docs/09 §69](09-design-konvensjoner.md)): kortet «Fylkeskommunene» eller «Statsforvalterne» på masterens oversikt og «Fylkeskommunens
-  tjenester» eller «Statsforvalterens tjenester» på aktørsiden, med ordene for gruppen.
+  tjenester» eller «Statsforvalterens tjenester» på aktørsiden, med ordene for gruppen. [ENDRET, 2026-12-25] Oslo kommune får to kort på
+  aktørsiden: «Kommunens tjenester» og «Fylkeskommunens tjenester», det siste med merkelappen «Også medlem av fylkeskommunene» og grunnen.
 - **Nettsiden** `gruppetjenester/` (én side med faner, `?gruppe=fylkeskommune|statsforvalter`, `?enhet=<orgnr>`, `#m-<id>`): tellere, de ytre
   listene, presisjonen, masterne, de sentraliserte oppgavene, klagene, velgeren for fylkeskommune eller embete, tilleggstjenestene og
-  uklarhetene. JSON for andre prosjekter: `data/gruppetjenester/<nivå>/oversikt.json` og `enheter/<orgnr>.json` (datakontrakten i
+  uklarhetene. [ENDRET, 2026-12-25] Telleren «fylkeskommuner i gruppen» (15) og alle medlemmene i velgeren, også de uten skjema; Oslo
+  kommune med grunnen og hjemmelen. JSON for andre prosjekter: `data/gruppetjenester/<nivå>/oversikt.json` og `enheter/<orgnr>.json` (datakontrakten i
   `nettside/data/README.md`).
 
 ## 9. Uklarheter
@@ -137,6 +166,8 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
 - **fk:veg-skilt:** skiltforskriften § 29 legger skiltmyndigheten for fylkesveg til Statens vegvesen. Hjemmelen er usikker.
 - **fk:akvakultur og fk:akvakultur-lokalitet:** plikt eller kompetanse. Lovteksten alene avgjør det ikke; forarbeidene er ikke i korpuset.
 - **sf:grensejustering:** målgruppen mot avgjørelse 2. Grensejustering er ikke tilsyn med kommunene.
+- [Ny, 2026-12-25] **Oslo kommune:** kommuneloven § 3-1 sier etter ordlyden at Oslo fylke ikke er en fylkeskommune; at Oslo kommune har
+  oppgavene, følger av særlovene. Hjemmelen for tilhørigheten er derfor indirekte. Ingen skjema fra Oslo kommune finnes i kildene.
 - **Sentralisert uten embete i korpuset:** `sf:ekteskap-tidlegare` og `sf:ugyldig-ekteskap-godkjenning` (lokalt skjønn til embetet er kjent).
 - **sf:verneomrade:** nivået står som «Skal ha regional forskrift» («områdeforskrift fra Kongen»). Juristagenten er uenig: forskriften er ikke
   gitt av statsforvalteren.

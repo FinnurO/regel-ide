@@ -143,7 +143,7 @@
       <div class="section-head">
         <span class="kicker">Kommunen</span>
         <h2>Velg en kommune</h2>
-        <p>Alle masterne gjelder alle kommunene. Her står de der kommunen har skjema som er koblet til masteren, eller en lokal regel (et lokalt avvik) fra kommunens egne nettsider eller fra et interkommunalt selskap kommunen eier. De lokale reglene er bare metadata (tittel, dato, kildetype, hjemmel, tjenesteområde og lenke til kommunens eller selskapets side); teksten er ikke gjengitt, og gyldigheten er ikke kontrollert. «Sikker» betyr at to juristagenter har målt at slike regler er reelle og riktig koblet; «mulig lokal regel» er ikke målt sikker.</p>
+        <p>Alle masterne gjelder alle kommunene. Her står de der kommunen har skjema som er koblet til masteren, eller en lokal regel (et lokalt avvik) fra kommunens egne nettsider. De lokale reglene er bare metadata (tittel, dato, kildetype, hjemmel, tjenesteområde og lenke til kommunens side); teksten er ikke gjengitt, og gyldigheten er ikke kontrollert. Interkommunale selskaper kommunen eier, står som kilde med navn, organisasjonsnummer, lenke og antall dokumenter, uten kobling til en tjeneste. «Sikker» betyr at to juristagenter har målt at slike regler er reelle og riktig koblet; «mulig lokal regel» er ikke målt sikker.</p>
       </div>
       <div class="filter-bar">
         <select class="filter-select" id="k-velg" aria-label="Velg kommune"><option value="">Velg kommune …</option></select>
@@ -326,17 +326,28 @@
     document.getElementById('m-antall').textContent = rader.length + ' av ' + data.mastere.length;
     document.querySelector('#m-tabell tbody').innerHTML = rader.map(masterRad).join('') || '<tr><td colspan="5">Ingen passer filteret.</td></tr>';
   }
-  // [ENDRET, lokale regler runde 2 2026-12-25] IKS som kilde (navn og organisasjonsnummer), hjemmelen med status, og «sikker» etter målingen.
+  // [ENDRET, lokale regler runde 2 2026-12-25] Hjemmelen med status, og «sikker» etter målingen. [ENDRET, prosjekteierens avgjørelse 2026-12-25]
+  // Regler fra interkommunale selskaper er ikke lokale regler her; selskapene står for seg som kilde (iksHtml).
   var HJEMMEL = { lest: 'lest fra dokumentet, ikke målt sikker', utledet: 'utledet fra tittelen, usikker' };
   function regelHtml(r) {
     return '<li><a href="' + S.esc(r.kilde_url) + '" target="_blank" rel="noopener">' + S.esc(r.tittel) + '</a> ' +
       (r.sikker ? pill('success', 'Lokal forskrift, sikker', 'Lokal forskrift med Lovdata-id fra kommunens egen lenke: at den er reell og koblingen til masteren er målt over terskelen av to juristagenter. Hjemmelen og gyldigheten er ikke kontrollert.')
-        : pill('stiplet', 'Mulig lokal regel', 'Maskinelt foreslått fra ' + (r.iks ? 'selskapets' : 'kommunens') + ' egne nettsider, ikke målt sikker. Gyldigheten er ikke kontrollert.')) +
-      (r.iks ? ' ' + pill('neutral', 'IKS', 'Kilden er et interkommunalt selskap som kommunen eier') : '') +
+        : pill('stiplet', 'Mulig lokal regel', 'Maskinelt foreslått fra kommunens egne nettsider, ikke målt sikker. Gyldigheten er ikke kontrollert.')) +
       '<span class="meta">' + S.esc(r.kildetype) + ' · ' + S.esc(r.tjenesteomrade) + (r.dato ? ' · ' + S.esc(r.dato) : '') +
-      (r.iks ? ' · kilde: ' + S.esc(r.iks.navn) + ' (org.nr. ' + S.esc(r.iks.organisasjonsnummer) + ')' : '') +
       (r.hjemmel ? ' · hjemmel: ' + S.esc(r.hjemmel.replace(/\s*\[utledet[^\]]*\]/, '')) + ' (' + S.esc(HJEMMEL[r.hjemmel_status] || 'usikker') + ')' : '') +
       ' · gyldighet ikke kontrollert</span></li>';
+  }
+  // [Ny, prosjekteierens avgjørelse 2026-12-25] Interkommunale selskaper kommunen eier, som kilde: navn med lenke til selskapets nettsted,
+  // organisasjonsnummer og antall dokumenter i biblioteket. Ikke koblet til en tjeneste (målt 0,38 for reell regel og kobling).
+  function iksHtml(liste) {
+    if (!liste.length) return '';
+    return '<h3>Interkommunale selskaper som kilde (' + liste.length + ')</h3><p>Selskaper kommunen eier. Dokumentene deres er ikke koblet til en tjeneste, ' +
+      'fordi målingen viste at mange er nyheter, informasjonssider eller kommersielle prislister.</p><ul>' + liste.map(function (x) {
+        return '<li>' + (x.lenke ? '<a href="' + S.esc(x.lenke) + '" target="_blank" rel="noopener">' + S.esc(x.navn) + '</a>' : S.esc(x.navn)) + ' ' +
+          pill('neutral', 'IKS', 'Interkommunalt selskap kommunen eier') + '<span class="meta">org.nr. ' + S.esc(x.organisasjonsnummer) +
+          (x.omrade ? ' · ' + S.esc(x.omrade) : '') + ' · ' + x.dokumenter + (x.dokumenter === 1 ? ' dokument' : ' dokumenter') +
+          (x.dokumenter_i_alt > x.dokumenter ? ' for kommunen (' + x.dokumenter_i_alt + ' i alt)' : '') + ' · ikke koblet til en tjeneste</span></li>';
+      }).join('') + '</ul>';
   }
   function tegnKommune(knr) {
     var ut = document.getElementById('k-innhold');
@@ -346,8 +357,8 @@
     var k = data.kommuner.filter(function (x) { return x.kommunenummer === knr; })[0];
     if (!k) { ut.innerHTML = ''; document.getElementById('k-antall').textContent = ''; return; }
     document.getElementById('k-antall').textContent = k.skjema + ' skjema, ' + k.lokale_regler + ' lokale regler (' + (k.lokale_regler_koblet || 0) +
-      ' koblet til en master, ' + (k.lokale_regler_sikre || 0) + ' sikre, ' + (k.lokale_regler_iks || 0) + ' fra interkommunale selskaper)';
-    if (!k.fil) { ut.innerHTML = '<p>Ingen skjema eller lokale regler funnet for ' + S.esc(k.navn) + '.</p>'; return; }
+      ' koblet til en master, ' + (k.lokale_regler_sikre || 0) + ' sikre), ' + (k.iks_kilder || 0) + ' interkommunale selskaper som kilde';
+    if (!k.fil) { ut.innerHTML = '<p>Ingen skjema, lokale regler eller interkommunale selskaper funnet for ' + S.esc(k.navn) + '.</p>'; return; }
     ut.innerHTML = '<p>Laster …</p>';
     S.fetchData('kommunetjenester/' + k.fil).then(function (d) {
       var regler = {}, uten = [];
@@ -376,7 +387,8 @@
       ut.innerHTML = tabell(lov, 'Lovpålagte tjenester og kompetanser') +
         tabell(till, 'Tilleggstjenester ' + pill('neutral', 'ikke lovpålagt')) +
         (uten.length ? '<h3>Mulige lokale regler uten master (' + uten.length + ')</h3><p>Ingen regel koblet dem til en master, for eksempel politivedtekter, ' +
-          'reglement for folkevalgte, gravplassvedtekter, prislister for næringskunder og utkast.</p><ul>' + uten.map(regelHtml).join('') + '</ul>' : '');
+          'reglement for folkevalgte, gravplassvedtekter, prislister for næringskunder og utkast.</p><ul>' + uten.map(regelHtml).join('') + '</ul>' : '') +
+        iksHtml(d.iks_kilder || []);
     }).catch(function (e) { S.renderError(ut, e); });
   }
 
@@ -403,7 +415,7 @@
       [lov, 'lovpålagte tjenester'], [komp, 'kompetanser (kommunen velger)'], [d.tilleggstyper.length, 'typer tilleggstjenester'],
       [ute, 'kandidater tatt ut'], [t.skjema_til_lovpalagt_eller_kompetanse, sk.over_terskel ? 'skjema koblet til en lovpålagt tjeneste' : 'skjema foreslått koblet'],
       [lt.sikker || 0, 'lokale forskrifter målt sikre'], [(lt.koblet || 0) - (lt.sikker || 0), 'mulige lokale regler koblet til en master'],
-      [lt.iks_selskaper_koblet || 0, 'interkommunale selskaper med regler'], [lt.kommuner_med_avvik || 0, 'kommuner med lokale avvik']
+      [d.lokale_regler.iks_kilder || 0, 'interkommunale selskaper som kilde'], [lt.kommuner_med_avvik || 0, 'kommuner med lokale avvik']
     ].map(function (x) { return '<div><strong>' + x[0].toLocaleString('nb-NO') + '</strong>' + S.esc(x[1]) + '</div>'; }).join('');
     document.querySelector('#ytre-tabell tbody').innerHTML = d.ytre_lister.map(function (y) {
       return '<tr><td>' + S.esc(y.kilde) + '</td><td>' + S.esc(y.tall) + '</td><td>' + S.esc(y.teller) + '</td><td>' + S.esc(y.forhold) + '</td></tr>';
@@ -419,7 +431,7 @@
         ['Lokale forskrifter med Lovdata-id, første måling (før rettingen av koblingen)', 'lovdata_id', 'a_og_b', 'reell regel og koblingen'],
         ['Lokale regler med hjemmel lest fra dokumentet', 'hjemmel_lest', 'a_og_b', 'reell regel og koblingen'],
         ['Hjemmel lest fra dokumentet', 'hjemmel_lest', 'c_hjemmel', 'hjemmelen'],
-        ['Lokale regler fra interkommunale selskaper', 'iks', 'a_og_b', 'reell regel og koblingen']
+        ['Lokale regler fra interkommunale selskaper (vises nå bare som kilde)', 'iks', 'a_og_b', 'reell regel og koblingen']
       ].filter(function (r) { return lm.kriterier[r[1]] && lm.kriterier[r[1]][r[2]]; }).map(function (r) {
         var k = lm.kriterier[r[1]], m = k[r[2]];
         return '<tr><td>' + r[0] + '<span class="meta">Mål: ' + r[3] + '. ' + k.n + ' av ' + k.populasjon + ' regler, frø ' + k.fro +

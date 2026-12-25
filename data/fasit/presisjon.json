@@ -1416,7 +1416,7 @@
         "malt_av": "ki-jurist"
       },
       "tidligere": [],
-      "merknad": "Langt under terskelen, så alle står som «mulig lokal regel». De fleste feilene er nyheter, informasjons- og samlesider og kommersielle havnepriser (a), og renovasjonsforskrifter med avvikstypen egenbetaling (b; rettet etter målingen, ikke målt på nytt). Vurdert av KI."
+      "merknad": "Langt under terskelen. De fleste feilene er nyheter, informasjons- og samlesider og kommersielle havnepriser (a), og renovasjonsforskrifter med avvikstypen egenbetaling (b). Vurdert av KI. Etter prosjekteierens avgjørelse 2026-12-25 kobles postene ikke lenger til en master: selskapene vises bare som kilde (navn, organisasjonsnummer, lenke og antall dokumenter), og de 616 avvikene fra runde 2 blir historiske ved importen."
     },
     {
       "id": "kommunemaster-niva",

@@ -29,6 +29,11 @@ koblet til eierkommunene. Formatet er det samme, med `kilde_eier`, `iks`, `iks_k
   som lest.
 - **Sikker** settes per kriterium fra målingene i presisjon/maling-lokale-r2.json (KRITERIER under): to juristagenter, riktig = begge sier
   riktig om (a) reell lokal regel og (b) koblingen, terskel 0,9 og nedre Wilson 95 % 0,8.
+
+[ENDRET, prosjekteierens avgjørelse 2026-12-25] **IKS-postene vises bare som kilde.** Postene fra interkommunale selskaper målte 0,38 (23 av
+60, (a) og (b)) og kobles ikke lenger til en master: de gir ingen avvik, og importen gjør de 616 avvikene fra runde 2 historiske. Oversikten har
+postene med `mastere = []` og grunnen, og `iks_kilder` med selskapets navn, organisasjonsnummer, lenke (domenet), antall dokumenter og
+eierkommunene. Nettsiden viser selskapene som kilde på kommunesiden, uten kobling til en tjeneste.
 """
 import collections
 import datetime
@@ -342,6 +347,32 @@ KRITERIER = {
 }
 
 
+# [Ny, prosjekteierens avgjørelse 2026-12-25] Grunnen i oversikten for en post fra et interkommunalt selskap.
+IKS_BARE_KILDE = ("interkommunalt selskap: vises bare som kilde, ikke koblet til en tjeneste (prosjekteierens avgjørelse 2026-12-25; "
+                  "målt 0,38 for reell regel og kobling)")
+
+
+def iks_kilder(oversikt):
+    """[Ny, prosjekteierens avgjørelse 2026-12-25] Selskapene som kilde: navn, organisasjonsnummer, lenke til selskapets nettsted (domenet i
+    biblioteket), antall dokumenter (ulike kilde-URL-er) og eierkommunene med antall dokumenter per kommune. Ingen kobling til en tjeneste."""
+    per = {}
+    for o in oversikt:
+        i = o.get("iks")
+        if not i:
+            continue
+        s = per.setdefault(i["organisasjonsnummer"], {"navn": i["navn"], "organisasjonsnummer": i["organisasjonsnummer"],
+                                                      "lenke": f"https://{i['domene']}" if i.get("domene") else None,
+                                                      "omrade": i.get("omrade"), "_url": set(), "_kommuner": collections.defaultdict(set)})
+        s["_url"].add(o["kilde_url"])
+        s["_kommuner"][o["kommunenummer"]].add(o["kilde_url"])
+    ut = []
+    for s in sorted(per.values(), key=lambda x: x["navn"]):
+        url, kom = s.pop("_url"), s.pop("_kommuner")
+        ut.append({**s, "dokumenter": len(url), "poster": sum(len(v) for v in kom.values()),
+                   "eierkommuner": {k: len(v) for k, v in sorted(kom.items())}})
+    return ut
+
+
 def i_kriterium(k, p, hstatus):
     if k == "lovdata_id":
         return p.get("kilde_eier", "kommunen") == "kommunen" and bool(p.get("lovdata_id_fra_lenke"))
@@ -425,6 +456,13 @@ def main():
         if utkast and mal:
             mal, regel = [], utkast
             teller["utkast_eller_utlopt"] += 1
+        # [Ny, prosjekteierens avgjørelse 2026-12-25] En post fra et interkommunalt selskap kobles ikke til en master (målt 0,38). Regelen som
+        # ville gitt koblingen, står i grunnen for sporbarhet; posten vises bare som kilde (iks_kilder).
+        if p.get("kilde_eier") == "iks" and mal:
+            teller["iks_ville_vaert_koblet"] += 1
+            mal, regel = [], IKS_BARE_KILDE + f" (regelen ville gitt {', '.join(mal)})"
+        elif p.get("kilde_eier") == "iks":
+            regel = IKS_BARE_KILDE + (f" ({regel})" if regel else "")
         teller["koblet" if mal else "ikke_koblet"] += 1
         nokkel = kart.get(p["id"], p["id"])
         teller["nokkel_fra_runde1" if p["id"] in kart else "nokkel_ny"] += 1
@@ -444,7 +482,8 @@ def main():
             "id": p["id"], "nokkel": nokkel, "kommunenummer": p["kommunenummer"], "kommune": p["kommune"], "tittel": p["tittel"],
             "kildetype": p["kildetype"], "tjenesteomrade": p["tjenesteomrade"], "hjemmel": hjemmel, "hjemmel_status": hstatus,
             "hjemmel_grunn": hgrunn, "dato": dato, "kilde_url": p["url"], "kilde_eier": p.get("kilde_eier", "kommunen"),
-            "iks": {"navn": iks["navn"], "organisasjonsnummer": iks["organisasjonsnummer"], "kobling": p.get("iks_kobling")} if iks else None,
+            "iks": {"navn": iks["navn"], "organisasjonsnummer": iks["organisasjonsnummer"], "kobling": p.get("iks_kobling"), "domene": iks.get("domene"),
+                    "omrade": iks.get("omrade")} if iks else None,
             "lovdata_id": p.get("lovdata_id_fra_lenke"), "mastere": mal, "regel": regel, "kriterier": kriterier, "sikker": sikker,
             "sikker_etter": sikker_etter, "endring": p.get("endring"),
         })
@@ -488,6 +527,9 @@ def main():
     teller["kommuner_med_sikre_avvik"] = len({o["kommunenummer"] for o in oversikt if o["sikker"]})
     teller["iks_selskaper"] = len({o["iks"]["organisasjonsnummer"] for o in oversikt if o["iks"]})
     teller["iks_selskaper_koblet"] = len({o["iks"]["organisasjonsnummer"] for o in oversikt if o["iks"] and o["mastere"]})
+    kilder = iks_kilder(oversikt)
+    teller["iks_dokumenter"] = sum(k["dokumenter"] for k in kilder)
+    teller["kommuner_med_iks_kilde"] = len({kn for k in kilder for kn in k["eierkommuner"]})
     assert len(nye_ider) == len(avvik), "dublett i avvik-id-ene"
     UT.mkdir(exist_ok=True)
     (UT / "lokale-regler.json").write_text(json.dumps({"kilde": KILDE, "avvik": avvik}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -496,7 +538,8 @@ def main():
         "beskrivelse": "Biblioteket over lokale regler fra kommunenes og de interkommunale selskapenes egne nettsider (uten lovdata.no), runde 2 "
                        "(2026-12-25), bare metadata, koblet til kommunemasterne med regler i lag_avvik.py. Alt er maskinelt foreslått og «mulig "
                        "lokal regel», unntatt postene i et kriterium som er målt sikkert (sikker = true, sikker_etter sier hvilket; "
-                       "presisjon/maling-lokale-r2.json). Gyldigheten er ikke kontrollert. Tekstene publiseres ikke.",
+                       "presisjon/maling-lokale-r2.json). Gyldigheten er ikke kontrollert. Tekstene publiseres ikke. Postene fra interkommunale "
+                       "selskaper kobles ikke til en master (prosjekteierens avgjørelse 2026-12-25); selskapene står som kilde i iks_kilder.",
         "maling": maling and {k: maling[k] for k in ("dato", "terskel", "metode", "kriterier")},
         "maling_runde1": {"kilde": "presisjon/maling-lokale.json", "merknad": "Målingen fra hjemmelsrunden 2026-12-24 (én juristagent per post, "
                           "populasjonen i runde 1). Erstattet av maling-lokale-r2.json for runde 2."},
@@ -504,6 +547,7 @@ def main():
         "kilde": KILDE, "runde": 2, "generert": bibliotek.get("generert"), "antall_poster": len(oversikt),
         "teller": dict(teller), "per_master": dict(per_master.most_common()),
         "mulige_nivafeil": dict(nivafeil.most_common()),
+        "iks_kilder": kilder,
         "ikke_koblet_per_grunn": dict(collections.Counter(re.sub(r"\(.*", "", o["regel"]).strip() for o in oversikt if not o["mastere"]).most_common(15)),
         "kontroll": {"utvalg": 60, "fro": 20261225, "reell_lokal_regel": [48, 60], "riktig_kommune": [60, 60], "tjenesteomrade": [46, 60],
                      "hjemmel_lest": [32, 40], "hjemmel_lest_fro": 20261226,

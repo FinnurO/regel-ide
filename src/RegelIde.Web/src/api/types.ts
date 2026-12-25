@@ -3510,4 +3510,9 @@ export interface KommunensTjenesterDto {
   tjenester: KommunensTjenesteDto[];
   /** [Ny, docs/42] Forvaltningsnivået virksomheten har mastere for (kommune, fylkeskommune, statsforvalter), ellers null. */
   gruppe?: string | null;
+  /** [Ny, prosjekteierens avgjørelse 2026-12-25] Alle gruppene virksomheten er medlem av, eget forvaltningsnivå først (Oslo kommune:
+   * kommune og fylkeskommune). */
+  grupper?: string[];
+  /** [Ny, 2026-12-25] Grunnen når virksomheten er ekstra medlem av `gruppe` (kommuneloven § 3-1 for Oslo), ellers null. */
+  medlemsgrunn?: string | null;
 }

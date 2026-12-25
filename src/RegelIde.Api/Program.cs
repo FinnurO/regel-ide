@@ -4754,11 +4754,14 @@ app.MapGet("/api/kommunetjenester/mastere/{id:guid}/dekning", async (Guid id, Ko
     .WithName("KommunemasterDekning")
     .WithSummary("Kommunale mastertjenester (docs/41): kommunene som har en instans av masteren, med antall skjema og avvikene.");
 
-app.MapGet("/api/kommunetjenester/kommuner/{virksomhetId:guid}", async (Guid virksomhetId, KommunemasterTjeneste tjeneste, CancellationToken ct) =>
-        await tjeneste.KommuneAsync(virksomhetId, ct) is { } k ? Results.Ok(k) : Results.NotFound(new { feil = $"Ingen virksomhet med id '{virksomhetId}'." }))
+// [ENDRET, prosjekteierens avgjørelse 2026-12-25] ?gruppe= velger gruppen når virksomheten er medlem av flere (Oslo kommune: kommune og
+// fylkeskommune); svaret har alle gruppene i «grupper».
+app.MapGet("/api/kommunetjenester/kommuner/{virksomhetId:guid}", async (Guid virksomhetId, string? gruppe, KommunemasterTjeneste tjeneste, CancellationToken ct) =>
+        await tjeneste.KommuneAsync(virksomhetId, ct, gruppe) is { } k ? Results.Ok(k) : Results.NotFound(new { feil = $"Ingen virksomhet med id '{virksomhetId}'." }))
     .WithName("KommunensTjenester")
     .WithSummary("Kommunale mastertjenester (docs/41): kommunens lovpålagte tjenester og tilleggstjenester (instansene), og hvor mange lovpålagte " +
-        "mastere som gjelder kommunen uten egen instans.");
+        "mastere som gjelder kommunen uten egen instans. ?gruppe=kommune|fylkeskommune|statsforvalter velger gruppen når virksomheten er medlem av " +
+        "flere (Oslo kommune er også medlem av fylkeskommunene, docs/42 §3); «grupper» sier hvilke.");
 
 // [Ny, byggesaken 2026-12-25, docs/42] Felles mastertjenester for fylkeskommunene og statsforvalterne: data/fasit/tjenester/<nivå>-mastere.json og
 // skjemaene i fsm-mastere/skjema-<nivå>.json (fra rapporten for skjemakoblingen). Rekkefølgen: POST /api/fasit/kantfil/import?fil=fsm-klager →

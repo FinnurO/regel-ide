@@ -5,6 +5,8 @@
 Lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke som er koblet til en master, er målt sikre (§6).
 [ENDRET, lokale regler runde 2 2026-12-25] Biblioteket er tatt inn på nytt med 6 219 regler og 63 interkommunale selskaper (IKS); de lokale
 forskriftene med Lovdata-id er målt på nytt med to juristagenter og er fortsatt sikre (§6.1). Status: PR, ikke flettet.
+[ENDRET, prosjekteierens avgjørelse 2026-12-25] Reglene fra interkommunale selskaper (målt 0,38) kobles ikke lenger til en master; selskapene
+vises bare som kilde, og de 616 IKS-avvikene blir historiske ved importen (§6.2).
 [Ny, 2026-12-25] Samme modell for fylkeskommunene og statsforvalterne, med klage som handling og sentraliserte oppgaver: [docs/42](42-fylkeskommune-og-statsforvaltermastere.md).
 
 ## 1. Formål
@@ -148,6 +150,8 @@ kontroll):
    fletting av runde 2 er ventet utfall det samme som i testkopien under: 1 400 nye, 780 oppdaterte, 485 uendrede og 481 historiske; antall
    nye instanser blir lavere når instansene fra skjemarunden finnes (700 i testkopien, som ikke hadde skjemarunden).
 5. Nettsiden: `python nettside/tools/eksporter-kommunetjenester.py` (leser bare repoet).
+6. [Ny, prosjekteierens avgjørelse 2026-12-25, IKS bare som kilde] `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` på nytt etter
+   fletting (tørrkjøring, `skriv=true`, kontroll). Ventet: de 616 IKS-avvikene blir historiske, de 2 049 andre er uendrede, ingen nye (§6.2).
 
 [Ny, lokale regler runde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25, før
 skjemarunden var importert; `kommune-mastere/kjoring-testkopi/lokale-regler-r2/`), bare avvikskallet: tørrkjøring og skriving 2 665 poster,
@@ -257,6 +261,33 @@ delmengde av dem er valgt etter resultatet.
 kommuner); 2 428 avvik er «mulig lokal regel». 616 avvik kommer fra 46 av de 63 selskapene. Reglene er `kommunemaster-lokale-forskrifter`
 (nå runde 2), `kommunemaster-lokale-regler-hjemmel-lest` og `kommunemaster-lokale-regler-iks` i presisjonsregisteret.
 
+### 6.2 IKS bare som kilde (prosjekteierens avgjørelse 2026-12-25)
+
+[Ny, prosjekteierens avgjørelse 2026-12-25] Reglene fra interkommunale selskaper målte 0,38 (23 av 60) for reell regel og kobling, og
+kommersielle prislister og gebyrer havnet ofte på feil tjeneste. Prosjekteieren avgjorde at de bare skal vises som kilde.
+- `lag_avvik.py` kobler ikke en post fra et selskap til en master (`mastere = []`). Grunnen i oversikten sier «interkommunalt selskap: vises
+  bare som kilde …» og hvilken master regelen ville gitt. `iks_kilder` i oversikten har per selskap navn, organisasjonsnummer, lenke
+  (selskapets domene i biblioteket), område, antall dokumenter (ulike kilde-URL-er), antall poster og eierkommunene med antall dokumenter.
+- Avviksfila har ingen IKS-poster, så importen gjør de 616 IKS-avvikene historiske (samme nøkkel, `avvik:lokale-regler-2026-12-24:<id>`).
+- Nettsiden viser postene ikke som lokale regler. Kommunesiden har avsnittet «Interkommunale selskaper som kilde» med navn (lenke),
+  organisasjonsnummer, område og antall dokumenter, uten kobling til en tjeneste. Telleren er «interkommunale selskaper som kilde».
+- Målingen står uendret i presisjonsregisteret (`kommunemaster-lokale-regler-iks`), med en merknad om avgjørelsen.
+
+| Teller (`lokale-regler-oversikt.json`) | Før | Etter |
+|---|---|---|
+| Avvik | 2 665 | 2 049 |
+| Avvik fra IKS | 616 | 0 |
+| Mulige avvik | 2 428 | 1 812 |
+| Koblede poster | 2 492 | 1 876 |
+| IKS-poster koblet | 616 | 0 (`iks_ville_vaert_koblet` 616) |
+| Selskaper koblet | 46 | 0 |
+| Kommuner med avvik | 340 | 325 |
+| Ikke koblet | 3 717 | 4 333 |
+| Avvik fra runde 1 beholdt / historiske | 1 259 / 481 | 1 255 / 485 |
+| Selskaper som kilde / dokumenter / eierkommuner | – | 63 / 234 / 238 |
+
+Sikre poster og avvik (231 og 237, 138 kommuner) er uendret. Nettsiden har 5 034 lokale regler (før 6 209 med IKS).
+
 ## 7. Presisjonen
 
 To juristagenter per utvalg, uten tilgang til juristrundens filer. Riktig = begge sier riktig; usikker teller som feil. Utvalgene og
@@ -320,7 +351,9 @@ uklarhetslista og rettes i neste runde med ny måling.
   masterne med variasjonsnivå og dekning, kommunevelgeren med skjema og mulige lokale regler, tilleggstypene og uklarhetene.
   [ENDRET, lokale regler runde 2 2026-12-25] Tellere for sikre lokale forskrifter, mulige lokale regler, IKS og kommuner med avvik; målingen
   per kriterium; kommunevelgeren viser avvikene med status, hjemmel med status og IKS med navn og organisasjonsnummer. Bare tittel, lenke,
-  hjemmel og status, aldri dokumentteksten.
+  hjemmel og status, aldri dokumentteksten. [ENDRET, prosjekteierens avgjørelse 2026-12-25] IKS står ikke lenger ved en regel: kommunevelgeren
+  har avsnittet «Interkommunale selskaper som kilde» (navn med lenke, organisasjonsnummer, antall dokumenter), og telleren er selskaper som
+  kilde (§6.2).
 
 ## 9. Uklarheter
 
@@ -332,6 +365,8 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - Fritak fra opplæringsplikten (`skole-fritak-opplaering`) består ikke test 1 i målingen, men er beholdt etter avgjørelse 8.
 - Begge måleagentene sa at dispensasjon fra grunnbemanningen i barnehage ikke har hjemmel.
 - Gravplassmyndigheten er normalt kirkelig fellesråd; gravskjemaene er ikke koblet.
+- [Ny, prosjekteierens avgjørelse 2026-12-25] Instanser som bare hadde IKS-avvik, blir stående uten gjeldende avvik etter importen. De slettes
+  ikke (importen sletter aldri), og visningen viser dem som instans uten avvik.
 - [ENDRET, lokale regler runde 2 2026-12-25] Lokale regler: Bærum har bare IKS-poster (botvern), IKS organisert som AS er ikke med,
   reglene fra IKS og hjemmelen lest fra dokumentet holder ikke terskelen, og gyldigheten er ikke kontrollert. Skrapeagentens domeneliste
   har valer.kommune.no på Våler i Innlandet; juristen fant at det er Våler i Østfold, og postene tas ut på domenet. Om en renovasjons- eller

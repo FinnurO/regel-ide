@@ -44,17 +44,17 @@ function Rader({ rader, niva }: { rader: KommunensTjenesteDto[]; niva: string })
  * tilleggstjenestene (kommunens egne tilbud, merket «ikke lovpålagt»). Bare der kommunen har en instans eller ventende skjemaforslag; de
  * øvrige lovpålagte masterne gjelder kommunen likevel, og antallet står i metateksten. Vises bare for kommuner. Ren lesing.
  */
-export function KommunensTjenesterKort({ virksomhetId }: { virksomhetId: string }) {
+export function KommunensTjenesterKort({ virksomhetId, gruppe }: { virksomhetId: string; gruppe?: string }) {
   const [d, setD] = useState<KommunensTjenesterDto | null>(null);
   const [feil, setFeil] = useState<string | null>(null);
 
   useEffect(() => {
     let aktiv = true;
-    api.hentKommunensTjenester(virksomhetId)
+    api.hentKommunensTjenester(virksomhetId, gruppe)
       .then((r) => { if (aktiv) setD(r); })
       .catch((e) => { if (aktiv) setFeil(e instanceof ApiError ? e.message : 'Kunne ikke hente tjenestene.'); });
     return () => { aktiv = false; };
-  }, [virksomhetId]);
+  }, [virksomhetId, gruppe]);
 
   // [Endret, docs/42] Også fylkeskommunene og statsforvalterne (gruppe fra API-et).
   const niva = d?.gruppe ?? (d?.erKommune ? 'kommune' : null);
@@ -62,13 +62,22 @@ export function KommunensTjenesterKort({ virksomhetId }: { virksomhetId: string 
   const g = GRUPPER[niva ?? 'kommune'] ?? GRUPPER.kommune;
   const lovpalagte = d?.tjenester.filter((t) => t.pliktart !== 'tillegg') ?? [];
   const tillegg = d?.tjenester.filter((t) => t.pliktart === 'tillegg') ?? [];
+  // [Ny, prosjekteierens avgjørelse 2026-12-25, docs/09 §69] Er virksomheten medlem av flere grupper (Oslo kommune: kommunene og
+  // fylkeskommunene), får hver av de andre gruppene sitt eget kort under dette. Bare det første kortet (uten `gruppe`) lager dem.
+  const andre = !gruppe && d ? (d.grupper ?? []).filter((x) => x !== niva) : [];
   return (
+    <>
     <Card style={{ padding: '1rem', marginBottom: '1rem' }}>
       <Heading level={2} data-size="sm" style={{ marginBottom: '0.35rem' }}>{g.egne}</Heading>
       {feil && <Alert data-color="danger" data-size="sm">{feil}</Alert>}
       {!d && !feil && <Spinner aria-label="Laster tjenestene …" data-size="sm" />}
       {d && (
         <>
+          {d.medlemsgrunn && (
+            <Metatekst style={{ marginBottom: '0.35rem' }}>
+              <Tag data-size="sm" data-color="neutral">Også medlem av {g.flertall}</Tag> {d.medlemsgrunn}
+            </Metatekst>
+          )}
           <Metatekst style={{ marginBottom: '0.75rem' }}>
             {d.lovpalagteMastere} lovpålagte mastertjenester gjelder {niva === 'statsforvalter' ? 'embetet' : `alle ${g.flertall}`}. Her står de der
             {` ${g.myndighet}`} har skjema, et forslag eller et avvik; de andre {d.lovpalagteUtenInstans} gjelder {g.myndighet} likevel.
@@ -83,5 +92,7 @@ export function KommunensTjenesterKort({ virksomhetId }: { virksomhetId: string 
         </>
       )}
     </Card>
+    {andre.map((x) => <KommunensTjenesterKort key={x} virksomhetId={virksomhetId} gruppe={x} />)}
+    </>
   );
 }
