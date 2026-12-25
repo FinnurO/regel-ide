@@ -7,7 +7,8 @@
   "4": "TT er ikke lovfestet og er en tilleggstype. Kollektivtransport er en kompetanse (yrkestransportlova § 22).",
   "5": "Skjema fra fagskoler og andre institusjoner registreres på institusjonen hvis den finnes som egen virksomhet i registeret, ellers på fylkeskommunen med en merknad.",
   "6": "Sentraliserte statsforvalteroppgaver: én master og en minimal mekanisme for hvilke embeter oppgaven er lagt til. Andre embeter får ikke instans fordi de publiserer skjemaet.",
-  "7": "Kilder som mangler i korpuset: hjemmelen settes som usikker."
+  "7": "Kilder som mangler i korpuset: hjemmelen settes som usikker.",
+  "8": "Oslo kommune er medlem av gruppen fylkeskommunene i tillegg til gruppen kommunene (prosjekteierens avgjørelse 2026-12-25). Forvaltningsnivået i registeret er fortsatt kommune; tilhørigheten er en ekstra gruppetilhørighet på organisasjonsnummeret (gruppe_ekstra_medlemmer), ikke et nytt forvaltningsnivå og ikke en M-kant til klassen fylkeskommune (#464). Hjemmelen er kommuneloven § 3-1 første ledd. Oslos skjema i kilden for fylkeskommunene tildeles fylkeskommunemasterne."
  },
  "embeter": {
   "OBOA": {
@@ -608,5 +609,18 @@
   "sjekket": "2026-12-25",
   "funnet": [],
   "merknad": "Avgjørelse 5: skjemaene er registrert på fylkeskommunen fordi fagskolene (Fagskolen Vestfold og Telemark, i Agder, Innlandet, i Nord, i Nordland, Bodø maritime fagskole og Trøndelag høyere yrkesfagskole) ikke finnes som egne virksomheter i registeret (søk på «fagskol» 2026-12-25 gir bare Norges grønne fagskole – Vea, som ikke har skjema her)."
+ },
+ "gruppe_ekstra_medlemmer": {
+  "beskrivelse": "Medlemmer av gruppen utover forvaltningsnivået (avgjørelse 8). Samme liste står i koden (Masteroppsett.EkstraMedlemmer); testen GruppemasterTests sjekker at de er like. Nøkkelen er organisasjonsnummeret. Forvaltningsdatabasen er ikke hjemmel.",
+  "fk": [
+   {
+    "organisasjonsnummer": "958935420",
+    "navn": "Oslo kommune",
+    "hjemmel": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-1/ledd-1",
+    "hjemmel_tekst": "kommuneloven § 3-1 første ledd",
+    "grunn": "Kommuneloven § 3-1 første ledd: hvert fylke unntatt Oslo utgjør en fylkeskommune. Oslo kommune har fylkeskommunens oppgaver i Oslo, og er medlem av gruppen i tillegg til gruppen «kommunene» (prosjekteierens avgjørelse 2026-12-25)."
+   }
+  ],
+  "sf": []
  }
 }

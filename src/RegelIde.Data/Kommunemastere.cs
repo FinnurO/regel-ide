@@ -140,7 +140,15 @@ public sealed record KommunensTjeneste(Guid MasterId, Guid? TjenesteId, string T
     string? LokalVariasjonNiva, string? Godkjenning, int Skjema, int ForeslatteSkjema, IReadOnlyList<AvvikDto> Avvik);
 
 public sealed record KommunensTjenester(Guid VirksomhetId, string Navn, bool ErKommune, int LovpalagteMastere, int LovpalagteUtenInstans,
-    IReadOnlyList<KommunensTjeneste> Tjenester, string? Gruppe = null);
+    IReadOnlyList<KommunensTjeneste> Tjenester, string? Gruppe = null)
+{
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-25] Alle gruppene virksomheten er medlem av, eget forvaltningsnivå først
+    /// (Oslo kommune: <c>kommune</c> og <c>fylkeskommune</c>).</summary>
+    public IReadOnlyList<string> Grupper { get; init; } = [];
+
+    /// <summary>[Ny, 2026-12-25] Grunnen når virksomheten er ekstra medlem av <see cref="Gruppe"/> (kommuneloven § 3-1 for Oslo), ellers null.</summary>
+    public string? Medlemsgrunn { get; init; }
+}
 
 /// <summary>Inngangen for avvik (docs/41 §5): én post per avvik. Laget av konverteringen fra lf-biblioteket eller for hånd.</summary>
 public sealed record KommuneAvvikFil(string Kilde, IReadOnlyList<KommuneAvvikPost> Avvik);
@@ -153,10 +161,27 @@ public sealed record KommuneAvvikPost(string Id, string? Kommunenummer, string? 
 /// mastere og instanser: forvaltningsnivået, fasitfila, kildene og teksten for tilleggstypene. <see cref="Kommune"/> er standarden, slik at
 /// kommuneimporten er uendret; <see cref="GruppemasterTjeneste"/> bruker de to andre.
 /// </summary>
+/// <summary>[Ny, prosjekteierens avgjørelse 2026-12-25, docs/42 §3] Et medlem av en mastergruppe utover forvaltningsnivået, med hjemmelen (eId i
+/// korpuset) og grunnen i klartekst.</summary>
+public sealed record EkstraGruppemedlem(string Organisasjonsnummer, string Navn, string HjemmelEid, string Grunn);
+
 public sealed record Masteroppsett(string Forvaltningsniva, string Fasitfil, string Forslagsregel, string Instansprefiks, string TilleggOmrade,
     string TilleggMerknad, string Endepunkt)
 {
     public string Kildeprefiks => "fasit:" + TjenestefasitImport.Mappe + "/" + Fasitfil + ":";
+
+    /// <summary>
+    /// [Ny, prosjekteierens avgjørelse 2026-12-25, docs/42 §3] Oslo kommune er medlem av gruppen «fylkeskommunene» i tillegg til gruppen
+    /// «kommunene». Registeret har forvaltningsnivået <c>kommune</c>, og det endres ikke: Oslo er én kommune, og et nytt forvaltningsnivå ville
+    /// tatt Oslo ut av kommunegruppen. Hjemmelen er kommuneloven § 3-1 første ledd («Hvert fylke unntatt Oslo utgjør en fylkeskommune»): Oslo
+    /// er et fylke uten fylkeskommune, og Oslo kommune har fylkeskommunens oppgaver der. Forvaltningsdatabasen er ikke hjemmel.
+    /// <para>[LÅST, prosjekteierens avgjørelse 2026-12-25] Tilhørigheten gjelder bare mastergruppen (mastere, instanser, dekning og visning). Den
+    /// er ikke en M-kant til klassen «fylkeskommune»: kompetanseoppslaget via klasse leser ikke avgrensningen på M-kanter, og en slik kant ville
+    /// gitt Oslo alle fylkeskommunens kompetanser i hele korpuset (#464). Klassens medlemsregel er uendret.</para>
+    /// </summary>
+    public static readonly EkstraGruppemedlem OsloKommune = new("958935420", "Oslo kommune", Klasseregler.KommunelovenFylkeskommuneEid,
+        "Kommuneloven § 3-1 første ledd: hvert fylke unntatt Oslo utgjør en fylkeskommune. Oslo kommune har fylkeskommunens oppgaver i Oslo, og "
+        + "er medlem av gruppen i tillegg til gruppen «kommunene» (prosjekteierens avgjørelse 2026-12-25).");
 
     public static readonly Masteroppsett Kommune = new(KommunemasterTjeneste.Forvaltningsniva, KommunemasterTjeneste.Fasitfil,
         KommunemasterTjeneste.Forslagsregel, KommunemasterTjeneste.Instansprefiks, "Kommunens egne tilbud",
@@ -164,12 +189,39 @@ public sealed record Masteroppsett(string Forvaltningsniva, string Fasitfil, str
 
     public static readonly Masteroppsett Fylkeskommune = new("fylkeskommune", "fylkeskommune-mastere.json", "fylkeskommune-mastere:",
         "fylkeskommune-mastere:instans:", "Fylkeskommunens egne tilbud",
-        "Ikke lovpålagt: fylkeskommunens eget tilbud, gruppert på tvers av fylkeskommunene.", "/api/gruppetjenester/fylkeskommune");
+        "Ikke lovpålagt: fylkeskommunens eget tilbud, gruppert på tvers av fylkeskommunene.", "/api/gruppetjenester/fylkeskommune")
+    {
+        EkstraMedlemmer = [OsloKommune],
+    };
 
     public static readonly Masteroppsett Statsforvalter = new("statsforvalter", "statsforvalter-mastere.json", "statsforvalter-mastere:",
         "statsforvalter-mastere:instans:", "Statsforvalterens tilleggsoppgaver",
         "Ikke lovpålagt: tilskudd og oppgaver som statsforvalteren forvalter uten lovpålagt vedtak, gruppert på tvers av embetene.",
         "/api/gruppetjenester/statsforvalter");
+
+    /// <summary>[Ny, prosjekteierens avgjørelse 2026-12-25] Virksomheter som er medlem av gruppen uten å ha gruppens forvaltningsnivå (Oslo
+    /// kommune i fylkeskommunene). Nøkkelen er organisasjonsnummeret (den stabile nøkkelen, CLAUDE.md §4), aldri navnet.</summary>
+    public IReadOnlyList<EkstraGruppemedlem> EkstraMedlemmer { get; init; } = [];
+
+    /// <summary>[Ny, 2026-12-25] Gruppens medlemmer: forvaltningsnivået, og de ekstra medlemmene på organisasjonsnummer.</summary>
+    public IQueryable<Virksomhet> Medlemmer(IQueryable<Virksomhet> virksomheter)
+    {
+        var ekstra = EkstraMedlemmer.Select(e => e.Organisasjonsnummer).ToList();
+        var niva = Forvaltningsniva;
+        return virksomheter.Where(v => v.Forvaltningsniva == niva || (v.Organisasjonsnummer != null && ekstra.Contains(v.Organisasjonsnummer)));
+    }
+
+    /// <summary>[Ny, 2026-12-25] Er virksomheten medlem av gruppen (på forvaltningsnivået eller som ekstra medlem)?</summary>
+    public bool ErMedlem(Virksomhet v) =>
+        v.Forvaltningsniva == Forvaltningsniva || (v.Organisasjonsnummer is { } nr && EkstraMedlemmer.Any(e => e.Organisasjonsnummer == nr));
+
+    /// <summary>[Ny, 2026-12-25] Alle gruppene med mastere.</summary>
+    public static readonly IReadOnlyList<Masteroppsett> Alle = [Kommune, Fylkeskommune, Statsforvalter];
+
+    /// <summary>[Ny, 2026-12-25] Gruppene virksomheten er medlem av: først gruppen for eget forvaltningsnivå, så gruppene den er ekstra medlem av
+    /// (Oslo kommune: kommunene og fylkeskommunene).</summary>
+    public static IReadOnlyList<Masteroppsett> GrupperFor(Virksomhet v) =>
+        Alle.Where(o => o.ErMedlem(v)).OrderBy(o => o.Forvaltningsniva == v.Forvaltningsniva ? 0 : 1).ToList();
 
     /// <summary>Oppsettet for et forvaltningsnivå, eller null når nivået ikke har mastere.</summary>
     public static Masteroppsett? For(string? forvaltningsniva) => forvaltningsniva switch
@@ -534,7 +586,9 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 .Join(db.Tjenester, h => h.TjenesteId, t => t.Id, (h, t) => new { h.Id, t.VirksomhetId }).ToListAsync(ct);
             foreach (var r in rader) handlinger[r.Id] = r.VirksomhetId;
         }
-        var kommuner = (await db.Virksomheter.Where(v => v.Forvaltningsniva == o.Forvaltningsniva).Select(v => v.Id).ToListAsync(ct)).ToHashSet();
+        // [ENDRET, prosjekteierens avgjørelse 2026-12-25] Gruppens medlemmer, også de ekstra (Oslo kommune i fylkeskommunene): et skjema Oslo eier
+        // i kilden for fylkeskommunene, tildeles fylkeskommunemasterne i stedet for å telles som «utenfor gruppen».
+        var kommuner = (await o.Medlemmer(db.Virksomheter).Select(v => v.Id).ToListAsync(ct)).ToHashSet();
         var instanser = (await db.Tjenester.Where(t => t.MasterTjenesteId != null && masterIder.Contains(t.MasterTjenesteId.Value)
                                                        && t.Entitetsstatus == "gjeldende" && t.VirksomhetId != null)
                 .ToListAsync(ct))
@@ -798,8 +852,9 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         var m = await db.Tjenester.AsNoTracking().FirstOrDefaultAsync(t => t.Id == masterId && t.Tjenestenivaa == Tjenestenivaer.Master, ct);
         if (m is null) return null;
         // [Endret, byggesaken 2026-12-25] Antallet i gruppen masteren gjelder (kommunene, fylkeskommunene eller statsforvalterne).
-        var niva = Masteroppsett.For(m.GjelderForvaltningsniva)?.Forvaltningsniva ?? Forvaltningsniva;
-        var kommuner = await db.Virksomheter.CountAsync(v => v.Forvaltningsniva == niva && v.Livsstatus != "nedlagt", ct);
+        // [ENDRET, prosjekteierens avgjørelse 2026-12-25] Med de ekstra medlemmene: fylkeskommunene er 15 med Oslo kommune.
+        var gruppe = Masteroppsett.For(m.GjelderForvaltningsniva) ?? Masteroppsett.Kommune;
+        var kommuner = await gruppe.Medlemmer(db.Virksomheter).CountAsync(v => v.Livsstatus != "nedlagt", ct);
         var inst = await db.Tjenester.AsNoTracking().Where(t => t.MasterTjenesteId == masterId && t.Entitetsstatus == "gjeldende" && t.VirksomhetId != null)
             .Join(db.Virksomheter, t => t.VirksomhetId, v => v.Id, (t, v) => new { t.Id, t.VirksomhetId, v.Navn, v.Kommunenummer, t.Godkjenning })
             .ToListAsync(ct);
@@ -826,14 +881,19 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
 
     /// <summary>En kommunes tjenester fra masterne: instansene (lovpålagte, kompetanse og tilleggstyper) og hvor mange lovpålagte mastere som gjelder
     /// kommunen uten egen instans. Bare lesing.</summary>
-    public async Task<KommunensTjenester?> KommuneAsync(Guid virksomhetId, CancellationToken ct = default)
+    /// <param name="gruppenavn">[Ny, prosjekteierens avgjørelse 2026-12-25] Gruppen (forvaltningsnivået til masterne) når virksomheten er medlem av
+    /// flere: Oslo kommune er både kommune og fylkeskommune. Uten den, eller når virksomheten ikke er medlem av den, gjelder gruppen for eget
+    /// forvaltningsnivå. <see cref="KommunensTjenester.Grupper"/> sier alle gruppene virksomheten er medlem av.</param>
+    public async Task<KommunensTjenester?> KommuneAsync(Guid virksomhetId, CancellationToken ct = default, string? gruppenavn = null)
     {
         var v = await db.Virksomheter.AsNoTracking().FirstOrDefaultAsync(x => x.Id == virksomhetId, ct);
         if (v is null) return null;
         var erKommune = v.Forvaltningsniva == Forvaltningsniva;
         // [Endret, byggesaken 2026-12-25] Også fylkeskommunene og statsforvalterne: masterne for virksomhetens eget nivå (kommune for de andre).
-        var gruppe = Masteroppsett.For(v.Forvaltningsniva) ?? Masteroppsett.Kommune;
-        var erMedlem = Masteroppsett.For(v.Forvaltningsniva) is not null;
+        // [ENDRET, prosjekteierens avgjørelse 2026-12-25] Og de gruppene virksomheten er ekstra medlem av (Oslo kommune i fylkeskommunene).
+        var grupper = Masteroppsett.GrupperFor(v);
+        var gruppe = grupper.FirstOrDefault(g => g.Forvaltningsniva == gruppenavn) ?? grupper.FirstOrDefault() ?? Masteroppsett.Kommune;
+        var erMedlem = grupper.Count > 0;
         var mastere = await db.Tjenester.AsNoTracking().Where(t => t.Tjenestenivaa == Tjenestenivaer.Master && t.GjelderForvaltningsniva == gruppe.Forvaltningsniva
                                                                    && t.Entitetsstatus == "gjeldende")
             .Select(t => new { t.Id, t.Tittel, t.Lovpalagt, t.Pliktart, t.LokalVariasjonNiva, t.Tjenesteomrade, t.Merknader }).ToListAsync(ct);
@@ -867,7 +927,11 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         var lovpalagte = mastere.Count(m => m.Lovpalagt == true && (harInstans.Contains(m.Id) || !m.Merknader.Any(x => x.StartsWith(Sentralmerknad, StringComparison.Ordinal))));
         var medInstans = rader.Count(r => r.Lovpalagt == true);  // instans eller forslag
         return new KommunensTjenester(v.Id, v.Navn, erKommune, erMedlem ? lovpalagte : 0, erMedlem ? Math.Max(0, lovpalagte - medInstans) : 0, rader,
-            erMedlem ? gruppe.Forvaltningsniva : null);
+            erMedlem ? gruppe.Forvaltningsniva : null)
+        {
+            Grupper = grupper.Select(g => g.Forvaltningsniva).ToList(),
+            Medlemsgrunn = gruppe.EkstraMedlemmer.FirstOrDefault(e => e.Organisasjonsnummer == v.Organisasjonsnummer)?.Grunn,
+        };
     }
 
     // -------------------------------------------------------------- Modell ---------------------------------------------------------------

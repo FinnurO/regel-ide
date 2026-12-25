@@ -5,6 +5,95 @@
  "gjelder_forvaltningsniva": "fylkeskommune",
  "gruppe": "fylkeskommunene",
  "skjemakilde": "fylkeskommune_dialogtjeneste",
+ "gruppe_medlemmer": {
+  "regel": "Forvaltningsnivå fylkeskommune i registeret (ikke nedlagt), og de ekstra medlemmene på organisasjonsnummer (avgjørelse 8). Lest fra den delte basen da fila ble laget.",
+  "ekstra": [
+   {
+    "organisasjonsnummer": "958935420",
+    "navn": "Oslo kommune",
+    "hjemmel": "https://lovdata.no/eli/lov/2018/06/22/83/nor/§3-1/ledd-1",
+    "hjemmel_tekst": "kommuneloven § 3-1 første ledd",
+    "grunn": "Kommuneloven § 3-1 første ledd: hvert fylke unntatt Oslo utgjør en fylkeskommune. Oslo kommune har fylkeskommunens oppgaver i Oslo, og er medlem av gruppen i tillegg til gruppen «kommunene» (prosjekteierens avgjørelse 2026-12-25)."
+   }
+  ],
+  "medlemmer": [
+   {
+    "navn": "AGDER FYLKESKOMMUNE",
+    "organisasjonsnummer": "921707134",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "AKERSHUS FYLKESKOMMUNE",
+    "organisasjonsnummer": "930580783",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "BUSKERUD FYLKESKOMMUNE",
+    "organisasjonsnummer": "930580260",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "FINNMARK FYLKESKOMMUNE",
+    "organisasjonsnummer": "830090282",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "INNLANDET FYLKESKOMMUNE",
+    "organisasjonsnummer": "920717152",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "MØRE OG ROMSDAL FYLKESKOMMUNE",
+    "organisasjonsnummer": "944183779",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "NORDLAND FYLKESKOMMUNE",
+    "organisasjonsnummer": "964982953",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "OSLO KOMMUNE",
+    "organisasjonsnummer": "958935420",
+    "grunnlag": "ekstra medlem (avgjørelse 8)"
+   },
+   {
+    "navn": "ØSTFOLD FYLKESKOMMUNE",
+    "organisasjonsnummer": "930580694",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "ROGALAND FYLKESKOMMUNE",
+    "organisasjonsnummer": "971045698",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "TELEMARK FYLKESKOMMUNE",
+    "organisasjonsnummer": "929882989",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "TROMS FYLKESKOMMUNE",
+    "organisasjonsnummer": "930068128",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "TRØNDELAG FYLKESKOMMUNE",
+    "organisasjonsnummer": "817920632",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "VESTFOLD FYLKESKOMMUNE",
+    "organisasjonsnummer": "929882385",
+    "grunnlag": "forvaltningsnivå"
+   },
+   {
+    "navn": "VESTLAND FYLKESKOMMUNE",
+    "organisasjonsnummer": "821311632",
+    "grunnlag": "forvaltningsnivå"
+   }
+  ]
+ },
  "kornethetsregel": "Samme som for kommunene: én master per vedtakstype eller lovfestet tilbud med egen hjemmel, eget formål og resultat, og som kan oppstå selvstendig. Endring, klage, vedlegg og rapportering i samme sak er handlinger under masteren. Statsforvalteren som klageinstans er en handling under førsteinstansens master (avgjørelse 1).",
  "presisjon": "fylkeskommunemaster-skjemakobling",
  "maling": {
@@ -5662,6 +5751,11 @@
    "kilde": "byggesaken"
   },
   {
+   "tema": "Oslo kommune",
+   "tekst": "Oslo kommune er medlem av gruppen i tillegg til kommunene (avgjørelse 8), så gruppen har 15 medlemmer. Hjemmelen er kommuneloven § 3-1 første ledd, som sier at Oslo fylke ikke utgjør en fylkeskommune. At Oslo kommune har fylkeskommunens oppgaver, står i særlovene («Oslo kommune i fylkeskommunens sted», minst 23 noder i 9 kilder, #464), ikke i kommuneloven. Tilhørigheten gjelder bare mastergruppen; Oslo er ikke gjort til medlem av klassen fylkeskommune. Ingen av kildene har skjema fra Oslo kommune, så ingen skjema er tildelt.",
+   "kilde": "avgjørelse 8"
+  },
+  {
    "tema": "Bortvising og pålagt skolebyte i vidaregåande skole (fk:vgo-bortvising-skolebyte)",
    "tekst": "Kan diskuterast: skolereglar etter § 10-7 er pålagde, og bortvising kan ikkje skje utan forskrift. Vi les likevel «kan fastsetje» i § 13-1 som avgjerande.",
    "kilde": "rettingsrunden"
@@ -5809,6 +5903,7 @@
   "skjema_feil_gruppe": 4,
   "skjema_ikke_plassert": 20,
   "skjema_med_flere_mal": 4,
-  "enheter_med_skjema": 11
+  "enheter_med_skjema": 11,
+  "medlemmer": 15
  }
 }

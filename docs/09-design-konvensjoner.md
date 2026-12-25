@@ -1895,6 +1895,10 @@ egen variant.
   interkommunalt selskap har merket «IKS» (`neutral`) og «kilde: <selskap> (org.nr. …)» i metateksten. Hjemmelen står med status i parentes
   («lest fra dokumentet, ikke målt sikker» eller «utledet fra tittelen, usikker»); en hjemmel lest fra feil del av dokumentet vises ikke.
   Presisjonstabellen har én rad per kriterium, også de som er under terskelen; en rad under terskelen har merket «Mulig lokal regel».
+- [ENDRET, prosjekteierens avgjørelse 2026-12-25] **IKS bare som kilde.** Reglene fra interkommunale selskaper vises ikke lenger som lokale
+  regler, og merket «IKS» står ikke ved en regel. Kommunen har avsnittet «Interkommunale selskaper som kilde»: navnet med lenke til
+  selskapets nettsted, merket «IKS» (`neutral`), organisasjonsnummer, område, antall dokumenter og «ikke koblet til en tjeneste». Telleren
+  er «interkommunale selskaper som kilde». Et selskap uten kobling skal aldri se ut som en regel for en tjeneste.
 
 ## 69. Fylkeskommunenes og statsforvalternes mastere (byggesaken 2026-12-25, docs/42)
 
@@ -1910,5 +1914,10 @@ egen variant.
   `aria-current="page"`, `?gruppe=`), fordi de to gruppene har samme struktur. Statsforvalterfanen har i tillegg «Sentraliserte oppgaver»
   (embetene og kilden for fordelingen, «Embetet står ikke i korpuset» som `warning`) og «Klager» (førsteinstansens mastere i `details`).
   Merkene på en master: «Lovpålagt» eller «Kompetanse», «Mot kommunene» (`neutral`), «Sentralisert» (`info`, embetene i `title`) og «Hjemmel
-  usikker» (`warning`). Velgeren grupperer enhetene i gruppen og «Andre eiere i kilden» med `optgroup`. Et skjema hos et embete en
+  usikker» (`warning`). Velgeren grupperer enhetene i gruppen og «Andre eiere i kilden» med `optgroup`.
+- [Ny, prosjekteierens avgjørelse 2026-12-25] **Medlem av flere grupper (Oslo kommune).** Gruppen er forvaltningsnivået og de ekstra
+  medlemmene (`Masteroppsett.EkstraMedlemmer`). På aktørsiden får hver gruppe sitt eget kort, eget forvaltningsnivå først
+  (`KommunensTjenesterKort` med `gruppe`); kortet for den ekstra gruppen har merket «Også medlem av fylkeskommunene» (`neutral`) og grunnen
+  med hjemmelen i metateksten. På nettsiden er telleren «medlemmer i gruppen», velgeren har alle medlemmene, også de uten skjema, og et
+  ekstra medlem har samme merke og grunnen med lenke til hjemmelen. Et skjema hos et embete en
   sentralisert oppgave ikke er lagt til, står for seg under «Publisert, men oppgaven er lagt til et annet embete».

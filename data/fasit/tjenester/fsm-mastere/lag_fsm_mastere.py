@@ -277,6 +277,16 @@ def lag(gk):
         for aktor, handling in r['raa_aktorer']:
             skjema.append(dict(handling_id=handling, navn=r['navn'], url=r.get('url'), aktor_id=aktor, klynge_id=bygg.norm(r['navn'])))
 
+    # [Ny, prosjekteierens avgjørelse 2026-12-25, avgjørelse 8] Gruppens medlemmer: forvaltningsnivået i registeret (ikke nedlagt) og de ekstra
+    # medlemmene på organisasjonsnummer (Oslo kommune i fylkeskommunene). Samme regel som Masteroppsett.Medlemmer i C#. Bare lesing.
+    ekstra = R.get('gruppe_ekstra_medlemmer', {}).get(gk, [])
+    reg = q(f"select navn, organisasjonsnummer, forvaltningsniva from virksomheter where (forvaltningsniva = '{g['niva']}' "
+            f"or organisasjonsnummer in ({','.join(repr(e['organisasjonsnummer']) for e in ekstra) or 'null'})) "
+            "and livsstatus is distinct from 'nedlagt' order by navn")
+    assert all(any(r['organisasjonsnummer'] == e['organisasjonsnummer'] for r in reg) for e in ekstra), 'et ekstra medlem finnes ikke i registeret'
+    medlemmer = [dict(navn=r['navn'], organisasjonsnummer=r['organisasjonsnummer'],
+                      grunnlag='forvaltningsnivå' if r['forvaltningsniva'] == g['niva'] else 'ekstra medlem (avgjørelse 8)') for r in reg]
+
     lp = [m for m in ut_mastere if m['pliktart'] == 'plikt']
     ko = [m for m in ut_mastere if m['pliktart'] == 'kompetanse']
     teller = dict(
@@ -294,7 +304,7 @@ def lag(gk):
         skjema_ikke_tjeneste=n_skjema(rader, 'intern') + sum(n_skjema(rader, 'master:' + i) for i in ikke_ider),
         skjema_feil_gruppe=n_skjema(rader, 'feil_gruppe'), skjema_ikke_plassert=n_skjema(rader, 'ikke_plassert'),
         skjema_med_flere_mal=sum(len(r['raa_aktorer']) for r in rader if len(r['maler']) > 1),
-        enheter_med_skjema=len({s['aktor_id'] for s in skjema}))
+        enheter_med_skjema=len({s['aktor_id'] for s in skjema}), medlemmer=len(medlemmer))
 
     ut = dict(
         beskrivelse=f"Mastertjenester for gruppen «{g['gruppe']}» (docs/42). Masteren gjelder hele gruppen (gjelder_forvaltningsniva = {g['niva']}). "
@@ -302,6 +312,8 @@ def lag(gk):
         generert_av='data/fasit/tjenester/fsm-mastere/lag_fsm_mastere.py (ikke rediger fila for hånd: rett forarbeidet eller rettelser.json og kjør skriptet)',
         annotert_av='KI-agent (Claude) 2026-12-25, fra forarbeidet (fsm-mastere/forarbeid/) og juristangrepet (forarbeid/fsm-jurist.md).',
         gjelder_forvaltningsniva=g['niva'], gruppe=g['gruppe'], skjemakilde=g['kilde'],
+        gruppe_medlemmer=dict(regel=f"Forvaltningsnivå {g['niva']} i registeret (ikke nedlagt), og de ekstra medlemmene på organisasjonsnummer "
+                                    "(avgjørelse 8). Lest fra den delte basen da fila ble laget.", ekstra=ekstra, medlemmer=medlemmer),
         kornethetsregel='Samme som for kommunene: én master per vedtakstype eller lovfestet tilbud med egen hjemmel, eget formål og resultat, og som kan oppstå '
                         'selvstendig. Endring, klage, vedlegg og rapportering i samme sak er handlinger under masteren. Statsforvalteren som klageinstans er en '
                         'handling under førsteinstansens master (avgjørelse 1).',
@@ -354,6 +366,12 @@ UKLARHETER = {
         dict(tema='Plikt eller kompetanse for vegløyver', tekst='Etter rettingsrunden er løyve etter byggegrensen, bruk av vegen, avkjørsel og skilt kompetanse, fordi veglova ikke gir søkeren rett til løyve (avgjørelse 3). Løyve til leidning er plikt, fordi ledningsforskriften §§ 4–5 sier «skal gi tillatelse». Avkjørsel er et grensetilfelle: i praksis avgjøres sakene etter fylkeskommunale rammeplaner, som ikke er forskrift.', kilde='måling 1 og rettingsrunden'),
         dict(tema='Viltfond', tekst='Viltfondet (viltressursloven § 9) er ikke tatt inn, fordi disponeringsreglene ikke er lest.', kilde='juristangrepet MANGEL-FK7'),
         dict(tema='Språk', tekst='Tittel, formål og resultat er skrevet på nynorsk i forarbeidet og er beholdt slik.', kilde='byggesaken'),
+        # [Ny, prosjekteierens avgjørelse 2026-12-25] Oslo kommune i gruppen (avgjørelse 8).
+        dict(tema='Oslo kommune', tekst='Oslo kommune er medlem av gruppen i tillegg til kommunene (avgjørelse 8), så gruppen har 15 medlemmer. '
+             'Hjemmelen er kommuneloven § 3-1 første ledd, som sier at Oslo fylke ikke utgjør en fylkeskommune. At Oslo kommune har fylkeskommunens '
+             'oppgaver, står i særlovene («Oslo kommune i fylkeskommunens sted», minst 23 noder i 9 kilder, #464), ikke i kommuneloven. Tilhørigheten '
+             'gjelder bare mastergruppen; Oslo er ikke gjort til medlem av klassen fylkeskommune. Ingen av kildene har skjema fra Oslo kommune, så '
+             'ingen skjema er tildelt.', kilde='avgjørelse 8'),
     ],
     'sf': [
         dict(tema='Klage som handling', tekst='Avgjørelse 1: de 20 klageinstansoppgavene er ikke mastere. Der loven sier at statsforvalteren er klageinstans for kommunens eller fylkeskommunens vedtak, er klageinstansen markert på førsteinstansens master (tjeneste_premisser via en klagekant). For opplæringslova, plan- og bygningsloven, matrikkellova og individuell vurdering er departementet klageinstans etter loven, og delegeringen er ikke i korpuset. Der står markeringen bare i fasitfila og på nettsiden.', kilde='avgjørelse 1'),

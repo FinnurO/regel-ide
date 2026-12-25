@@ -1371,8 +1371,9 @@ export const api = {
   hentKommunemasterDekning: (masterId: string) =>
     kall<KommunemasterDekningDto>(`/api/kommunetjenester/mastere/${masterId}/dekning`),
   /** [Ny, docs/41] Kommunens lovpålagte tjenester og tilleggstjenester fra masterne. */
-  hentKommunensTjenester: (virksomhetId: string) =>
-    kall<KommunensTjenesterDto>(`/api/kommunetjenester/kommuner/${virksomhetId}`),
+  /** [ENDRET, prosjekteierens avgjørelse 2026-12-25] `gruppe` velger gruppen når virksomheten er medlem av flere (Oslo kommune). */
+  hentKommunensTjenester: (virksomhetId: string, gruppe?: string) =>
+    kall<KommunensTjenesterDto>(`/api/kommunetjenester/kommuner/${virksomhetId}${gruppe ? `?gruppe=${encodeURIComponent(gruppe)}` : ''}`),
   /** [Ny, PR 4] Godkjenn (knytter skjemaet til kommunens instans av masteren) eller avvis et skjemaforslag. */
   behandleMasterforslag: (id: string, handling: 'godkjenn' | 'avvis') =>
     kall<{ id: string; status: string }>(`/api/tjenester-masterforslag/${id}/${handling}`, { method: 'POST' }),
