@@ -6,8 +6,9 @@ Leser bare filer i repoet, ingen database og ingen API:
 - data/fasit/tjenester/kommune-mastere.json (masterne, tilleggstypene, uklarhetene, målingen og tallene);
 - data/fasit/skjema/forarbeid/kommune_tjeneste/eiere.json (kommunenes skjema), tildelt med samme regler som importen
   (data/fasit/tjenester/kommune-mastere/tildeling.py);
-- data/fasit/tjenester/kommune-mastere/avvik/lokale-regler-oversikt.json (mulige lokale regler fra kommunenes egne nettsider, bare
-  metadata: tittel, dato, kildetype, hjemmel, tjenesteområde og kilde-URL; tekstene publiseres ikke).
+- data/fasit/tjenester/kommune-mastere/avvik/lokale-regler-oversikt.json (lokale regler fra kommunenes og de interkommunale selskapenes egne
+  nettsider, bare metadata: tittel, dato, kildetype, hjemmel med status, tjenesteområde, kilde-URL, IKS og om regelen er målt sikker;
+  tekstene publiseres aldri). [ENDRET, runde 2 2026-12-25] Runde 2 med IKS og målingen i presisjon/maling-lokale-r2.json.
 
 Skriver nettside/data/kommunetjenester/:
 - oversikt.json: masterne og tilleggstypene med formål, resultat, hjemmel, variasjonsnivå, måling og dekning; uklarhetene; tellerne og
@@ -53,15 +54,29 @@ YTRE = [
      "forhold": "Viser hullet: det finnes ingen felles, publisert liste."},
 ]
 
-# Uklarheter fra biblioteket over lokale regler (koordinatorens bindende rammer 2026-12-24, punkt 5).
+# Uklarheter fra biblioteket over lokale regler (koordinatorens bindende rammer 2026-12-24, punkt 5). [ENDRET, runde 2 2026-12-25]
 LOKALE_UKLARHETER = [
-    {"tema": "Lokale regler: kommuner uten treff", "tekst": "28 kommuner ga ingen treff, fordi sidene bygges med JavaScript eller sitemap mangler "
-     "trefford. Bærum svarte 403, og Vadsø ga SSL-feil. Mangler en lokal regel her, betyr det ikke at kommunen ikke har den.", "kilde": "biblioteket over lokale regler"},
-    {"tema": "Lokale regler: interkommunale selskaper", "tekst": "Felles forskrifter fra interkommunale selskaper (renovasjon, brann, vann) er ikke "
-     "dekket systematisk. De er bare med når kommunen lenker direkte til dem.", "kilde": "biblioteket over lokale regler"},
+    {"tema": "Lokale regler: kommuner uten treff", "tekst": "355 av 357 kommuner har regler fra egne nettsider. Bærum har bare regler fra "
+     "interkommunale selskaper, fordi nettstedet stopper automatiske besøk (botvern), og det er ikke forsøkt omgått. Guovdageaidnu har også bare "
+     "regler fra selskaper. Mangler en lokal regel her, betyr det ikke at kommunen ikke har den.", "kilde": "biblioteket over lokale regler"},
+    {"tema": "Lokale regler: interkommunale selskaper", "tekst": "Regler fra 63 interkommunale selskaper (renovasjon, brann, havn, vann og avløp) "
+     "er koblet til eierkommunene. Målingen viste at mange er nyheter, informasjonssider eller kommersielle prislister (0,38 riktige), så alle står "
+     "som mulige. Selskaper organisert som aksjeselskap er ikke med, fordi eierne ikke står åpent i Enhetsregisteret.", "kilde": "biblioteket over lokale regler"},
+    {"tema": "Lokale regler: hjemmel", "tekst": "Hjemmelen er lest fra dokumentet for 977 regler. Den holdt ikke terskelen (0,85), og en hjemmel lest "
+     "fra et definisjonsavsnitt, en tabellinje eller en intern henvisning er utelatt. Hjemmel utledet fra tittelen er ikke sikker.", "kilde": "biblioteket over lokale regler"},
     {"tema": "Lokale regler: gyldighet", "tekst": "Skriptet ser ikke om en regel er opphevet eller endret. Kommunene viser ofte også eldre regulativ. "
-     "Datoen er vedtaks- eller id-dato, ikke ikrafttredelse.", "kilde": "biblioteket over lokale regler"},
+     "Utkast med plassholdere og versjoner som bare gjaldt til et tidligere år, er tatt ut. Datoen er vedtaks- eller id-dato, ikke ikrafttredelse.",
+     "kilde": "biblioteket over lokale regler"},
 ]
+
+
+def maling_kort(m):
+    """Målingen av de lokale reglene uten begrunnelsene (bare tallene per kriterium)."""
+    if not m:
+        return None
+    felt = ("fro", "populasjon", "n", "beskrivelse", "a_reell", "b_kobling", "a_og_b", "c_hjemmel", "c_hjemmel_lest", "sikker", "uavhengig", "gjelder")
+    return {"dato": m.get("dato"), "terskel": m.get("terskel"), "metode": m.get("metode"),
+            "kriterier": {k: {f: v.get(f) for f in felt if f in v} for k, v in (m.get("kriterier") or {}).items()}}
 
 
 def sjekk(tekst):
@@ -99,8 +114,13 @@ def main():
     regler_per_kommune = collections.defaultdict(list)
     kommuner_med_regel = collections.defaultdict(set)
     for p in lokale["poster"]:
-        regler_per_kommune[p["kommunenummer"]].append({**{k: p[k] for k in ("tittel", "kildetype", "tjenesteomrade", "hjemmel", "dato", "kilde_url", "mastere")},
-                                                 "sikker": bool(p.get("sikker"))})
+        # Bare metadata. En hjemmel lest fra feil del av dokumentet (lest_usikker) publiseres ikke.
+        regler_per_kommune[p["kommunenummer"]].append({
+            **{k: p.get(k) for k in ("tittel", "kildetype", "tjenesteomrade", "dato", "kilde_url", "mastere")},
+            "hjemmel": p.get("hjemmel") if p.get("hjemmel_status") != "lest_usikker" else None,
+            "hjemmel_status": p.get("hjemmel_status") if p.get("hjemmel_status") != "lest_usikker" else None,
+            "iks": {"navn": p["iks"]["navn"], "organisasjonsnummer": p["iks"]["organisasjonsnummer"]} if p.get("iks") else None,
+            "sikker": bool(p.get("sikker"))})
         for m in p["mastere"]:
             kommuner_med_regel[m].add(p["kommunenummer"])
 
@@ -148,6 +168,8 @@ def main():
             sjekk(tekst)
             (UT / "kommuner" / f"{knr}.json").write_text(tekst + "\n", encoding="utf-8")
         liste.append({**k, "mastere_med_skjema": len(skjema), "skjema": sum(len(v) for v in skjema.values()), "lokale_regler": len(regler),
+                      "lokale_regler_koblet": sum(1 for r in regler if r["mastere"]), "lokale_regler_sikre": sum(1 for r in regler if r["sikker"]),
+                      "lokale_regler_iks": sum(1 for r in regler if r["iks"]),
                       "fil": f"kommuner/{knr}.json" if (skjema or regler) else None})
 
     t = fasit["teller"]
@@ -161,7 +183,7 @@ def main():
         "uklarheter": fasit["uklarheter"] + LOKALE_UKLARHETER,
         "ytre_lister": YTRE,
         "lokale_regler": {"teller": lokale.get("teller", {}), "per_master": lokale.get("per_master", {}), "kontroll": lokale.get("kontroll"),
-                          "maling": lokale.get("maling"),
+                          "maling": maling_kort(lokale.get("maling")), "kriterier": lokale.get("kriterier"), "runde": lokale.get("runde"),
                           "mulige_nivafeil": lokale.get("mulige_nivafeil", {}), "poster": len(lokale["poster"])},
         "kommuner": liste,
     }
