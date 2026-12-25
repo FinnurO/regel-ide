@@ -86,7 +86,7 @@
       <div class="section-head">
         <span class="kicker">Kildene</span>
         <h2>Hvor mange skjema er koblet?</h2>
-        <p>«Koblet» betyr at både aktøren og hjemmelen er over terskelen for sikker. Presisjonen for aktøren er andelen riktige i juristagentens utvalg blant de sikre forslagene fra KI, med usikkerheten (Wilson, 95 %) i parentes. Hjemmelen fra KI holdt ikke målet om 0,9 og er aldri sikker; de sikre hjemlene kommer fra reglene juristagenten har gitt eller bekreftet, så de er ikke målt som presisjon.</p>
+        <p>«Koblet» betyr at både aktøren og hjemmelen er over terskelen for sikker. Presisjonen for aktøren er andelen riktige i juristagentens utvalg blant de sikre forslagene fra KI, med usikkerheten (Wilson, 95 %) i parentes. Hjemmelen fra KI holdt ikke målet om 0,9 og er aldri sikker. De sikre hjemlene kommer fra reglene juristagenten har gitt eller bekreftet (ikke målt som presisjon), og fra mønsterregler bygget på åpne kilder, som er målt (se under).</p>
       </div>
       <div class="table-scroll">
         <table class="ds-table data-table" id="kilde-tabell">
@@ -94,6 +94,29 @@
           <tbody></tbody>
         </table>
       </div>
+    </div>
+  </section>
+
+  <!-- [Ny, kildehjemmel-runden 2026-12-25, docs/40 §13] Mønsterreglene fra åpne kilder og målingen av dem. Tallene står i
+       data/fasit/skjema/kildehjemmel/maling.json og data/fasit/presisjon.json (skjemakobling-kildehjemmel-*). -->
+  <section class="section" id="kildehjemmel">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Hjemmel fra åpne kilder</span>
+        <h2>Mønsterregler for hjemmelen, målt av to jurister</h2>
+        <p>Mange skjema hadde sikker aktør, men usikker hjemmel. Vi så etter åpne kilder som sier hjemmelen direkte: etatens egen skjemaside, tjenestesiden i Altinn og lovhenvisningene i Oppgaveregisteret. Hver regel gjelder et helt mønster, ikke ett skjema. Hjemmelen er alltid en bestemmelse i korpuset; teksten fra nettet er bare grunnlaget. To juristagenter (KI) vurderte et tilfeldig utvalg uavhengig av hverandre, uten å se regelen. Et skjema teller som riktig bare når begge sier riktig. Bare regler med presisjon minst 0,9 og nedre Wilson-grense minst 0,8 gir sikker hjemmel. Målt 25. desember 2026.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table data-table">
+          <thead><tr><th scope="col">Mønster</th><th scope="col">Kildetype</th><th scope="col">Hjemmel</th><th scope="col">Presisjon</th><th scope="col">Utfall</th></tr></thead>
+          <tbody>
+            <tr><td>Statistisk sentralbyrås undersøkelser, når kilden ikke viser til annet regelverk</td><td>SSBs side om opplysningsplikt (ssb.no/innrapportering) og kildens egen lovhenvisning</td><td>statistikkloven § 10 første ledd</td><td>0,95 <span class="meta">(0,86–0,98; 57 av 60)</span></td><td><span class="pill" data-tone="success">sikker</span> 162 skjema</td></tr>
+            <tr><td>Autorisasjon for helsepersonell med utenlandske yrkeskvalifikasjoner</td><td>Tjenestesiden i Altinns skjemaoversikt («Lovhjemler for det aktuelle yrket»)</td><td>helsepersonelloven § 48 a første ledd</td><td>1,00 <span class="meta">(0,88–1,00; 28 av 28)</span></td><td><span class="pill" data-tone="success">sikker</span> 28 skjema</td></tr>
+            <tr><td>Kilden viser til nøyaktig én bestemmelse med en pliktoverskrift</td><td>Kildens egen lovhenvisning</td><td>bestemmelsen kilden viser til</td><td>0,58 <span class="meta">(0,48–0,68; 49 av 84)</span></td><td><span class="pill" data-tone="warning">usikker</span> under terskelen</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="meta">Etter kjøringen har 271 skjema i Oppgaveregisteret sikker hjemmel (før 185), 110 i ressursregisteret i Altinn (før 44) og 77 i skjemaoversikten (før 39). De tre SSB-skjemaene juristene ikke fant riktige, har ikke fått regelen. For fylkeskommunene og statsforvalterne fant vi ingen åpen kilde som oppgir hjemmelen: statsforvalteren.no tillater ikke KI-innhenting, og 54 av statsforvalternes skjema gjelder forurensningsforskriften, som ikke er i korpuset ennå. Se uklarhetene under.</p>
     </div>
   </section>
 
