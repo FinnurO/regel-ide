@@ -8,6 +8,9 @@ Gjeldende måling per mål er den siste: hjemmel og formål/resultat fra runde 2
 endrer ikke presisjonen for reglene; den avgjør bare statusen per master for de masterne som var med. En master er «sikker» for et mål
 når målet er over terskelen og masteren ikke er rettet etter målingen (rettingsrunde/svar-maling-*.json); ellers «usikker». Mastere som er
 med i utvalget, får også hva begge agentene sa.
+[Ny, måling 5 2026-12-26] Runde 5: fylkeskommunenes skjemakobling på nytt (frø 847263) og en ny kontrollmåling av masterne som var usikre fordi
+de var rettet etter en måling. Fylkeskommunenes skjemakobling tas fra runde 5, statsforvalternes fortsatt fra runde 4. En master i kontrollmåling 5
+får statusen derfra; rettinger etter den (rettingsrunde/svar-maling-5.json) gjør dimensjonen usikker igjen.
 """
 import json, sys
 from pathlib import Path
@@ -16,13 +19,15 @@ HER = Path(__file__).resolve().parent
 FSM = HER.parent
 REG = FSM.parents[1] / 'presisjon.json'
 DATO = sys.argv[1] if len(sys.argv) > 1 else '2026-12-25'
-M = {r: json.loads((HER / f'maling-{r}.json').read_text(encoding='utf-8')) for r in ('1', '2', '3', '4')}
+M = {r: json.loads((HER / f'maling-{r}.json').read_text(encoding='utf-8')) for r in ('1', '2', '3', '4', '5')}
 KONTROLL = '4'
+KONTROLLER = ('5', '4')  # [Ny, måling 5] den nyeste kontrollmålingen en master er med i, gjelder
+SKJEMA_RUNDE = {'fylkeskommune': '5', 'statsforvalter': '4'}  # [Ny, måling 5] siste skjemamåling per gruppe
 GJELDENDE = {'hjemmel': '2', 'formal_resultat': '2', 'niva': '3'}
 RETTET = {}
 # [ENDRET, korpushull-runden 2026-12-25] svar-korpushull.json kom etter måling 3 og teller som en retting etter alle målingene.
 # [ENDRET, oppfølgingen av #607] svar-oppfolging-607.json kom etter måling 3 (før kontrollmåling 4); svar-maling-4.json etter måling 4.
-for r, f in ([(r, FSM / 'rettingsrunde' / f'svar-maling-{r}.json') for r in ('2', '3', '4')] + [('3', FSM / 'rettingsrunde' / 'svar-korpushull.json'),
+for r, f in ([(r, FSM / 'rettingsrunde' / f'svar-maling-{r}.json') for r in ('2', '3', '4', '5')] + [('3', FSM / 'rettingsrunde' / 'svar-korpushull.json'),
                                                                                            ('3', FSM / 'rettingsrunde' / 'svar-oppfolging-607.json')]):
     if f.exists():
         for x in json.loads(f.read_text(encoding='utf-8'))['rettinger']:
@@ -32,8 +37,10 @@ for r, f in ([(r, FSM / 'rettingsrunde' / f'svar-maling-{r}.json') for r in ('2'
                 RETTET.setdefault(x['id'], set()).add((dim, r))
 
 # [Ny, oppfølgingen av #607] En master som er lagt til etter målingene (rettelser.json «nye_mastere»), er ikke målt og aldri «sikker».
+# [ENDRET, måling 5] Er masteren med i kontrollmåling 5, er den målt der, og bare rettingene etter den gjør den usikker.
+_K5 = {u['id'] for u in json.loads((HER / 'utvalg-mastere-5.json').read_text(encoding='utf-8'))['utvalg']}
 for mid in json.loads((FSM / 'rettelser.json').read_text(encoding='utf-8')).get('nye_mastere', {}):
-    if mid != 'beskrivelse':
+    if mid != 'beskrivelse' and mid not in _K5:
         RETTET.setdefault(mid, set()).update({('hjemmel', '9'), ('niva', '9'), ('formal_resultat', '9')})
 
 
@@ -60,8 +67,11 @@ def main():
         for dim, r in GJELDENDE.items():
             over = M[r]['mastere'][dim]['begge']['over_terskel']
             # [ENDRET, runde 4] En master i kontrollmålingen får statusen derfra (regelens presisjon er fortsatt fra runde r).
-            if mid in utvalg(KONTROLL, 'mastere') and dim in M[KONTROLL]['mastere']:
-                r = KONTROLL
+            # [ENDRET, måling 5] Den nyeste kontrollmålingen masteren er med i (5 før 4).
+            for kr in KONTROLLER:
+                if mid in utvalg(kr, 'mastere') and dim in M[kr]['mastere']:
+                    r = kr
+                    break
             mm = M[r]['mastere'][dim]
             rettet = any(x[0] == dim and x[1] >= r for x in RETTET.get(mid, set()))
             i_utvalg = mid in utvalg(r, 'mastere')
@@ -74,16 +84,22 @@ def main():
     statlige = {'svv-serviceskilt': dict(hjemmel=dict(status='usikker' if 'svv-serviceskilt' in k4['enige_feil'] + k4['uenige'] else 'begge_riktig', runde=KONTROLL,
                                                        merknad='Én statlig tjeneste; ingen regelpresisjon. Begge agentene sa riktig om hjemmelen (skiltforskriften § 29 nr. 1).'))}
     sk = M['4']['skjema']
-    samlet = dict(skjemakobling_per_gruppe={n: per_gruppe('4', n) for n in ('fylkeskommune', 'statsforvalter')}, beskrivelse='Gjeldende måling per mål (docs/42 §7). Riktig = begge agentene sier riktig; usikker teller som feil. Wilson 95 %; '
+    per_gr = {n: dict(runde=r, **per_gruppe(r, n)) for n, r in SKJEMA_RUNDE.items()}
+    samlet = dict(skjemakobling_per_gruppe=per_gr, beskrivelse='Gjeldende måling per mål (docs/42 §7). Riktig = begge agentene sier riktig; usikker teller som feil. Wilson 95 %; '
                               'terskel 0,9 og nedre grense 0,8.',
                   mal={dim: dict(runde=r, **M[r]['mastere'][dim]['begge']) for dim, r in GJELDENDE.items()} | {'skjemakobling': dict(runde='4', **sk['begge'])},
                   kontrollmaling={'runde': KONTROLL, 'beskrivelse': 'Alle masterne rettet etter måling 3 (ikke tilfeldig); endrer ikke regelpresisjonen.',
                                   **{dim: dict(begge=v['begge'], enige_feil=v['enige_feil'], uenige=v['uenige']) for dim, v in M[KONTROLL]['mastere'].items() if isinstance(v, dict) and 'begge' in v}},
+                  kontrollmaling_5={'runde': '5', 'beskrivelse': 'Masterne som var usikre fordi de var rettet etter en måling (ikke tilfeldig); endrer ikke regelpresisjonen. '
+                                    'Kommunemasterne i samme kontrollmåling står i kommune-mastere/presisjon/maling-kontroll5.json.',
+                                    **{dim: dict(begge=v['begge'], enige_feil=v['enige_feil'], uenige=v['uenige']) for dim, v in M['5']['mastere'].items() if isinstance(v, dict) and 'begge' in v}},
                   statlige=statlige,
                   historikk={r: {k: (v['begge'] if k == 'skjema' else {d: v[d]['begge'] for d in v if isinstance(v[d], dict) and 'begge' in v[d]})
                                  for k, v in M[r].items() if k in ('mastere', 'skjema')} for r in M},
                   per_master=per)
-    samlet['fk'] = samlet['sf'] = {'mal': samlet['mal']}
+    # [ENDRET, måling 5] Skjemakoblingen er per gruppe: fylkeskommunene fra runde 5, statsforvalterne fra runde 4.
+    samlet['fk'] = {'mal': samlet['mal'] | {'skjemakobling': per_gr['fylkeskommune']}}
+    samlet['sf'] = {'mal': samlet['mal'] | {'skjemakobling': per_gr['statsforvalter']}}
     (FSM / 'maling.json').write_text(json.dumps(samlet, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
     reg = json.loads(REG.read_text(encoding='utf-8'))
@@ -113,15 +129,22 @@ def main():
     # Skjemakoblingen er en regel per gruppe; tallet er delmengden av det felles utvalget for gruppen (bestemt av utvalget, ikke av resultatet).
     for rid, niva, gruppe in (('fylkeskommunemaster-skjemakobling', 'fylkeskommune', 'fylkeskommunene'),
                               ('statsforvaltermaster-skjemakobling', 'statsforvalter', 'statsforvalterne')):
-        per_runde = [(r, per_gruppe(r, niva)) for r in ('1', '2', '3', '4')]
+        per_runde = [(r, per_gruppe(r, niva)) for r in ('1', '2', '3', '4', '5') if r <= SKJEMA_RUNDE[niva]]
         siste = per_runde[-1][1]
         konklusjon = ('Over terskelen, så /instanser lager direkte koblinger og instanser.' if siste['over_terskel'] else
                       'Under terskelen (nedre grense regnet eksakt; registeret viser to desimaler), så koblingene er fortsatt forslag i handling_masterforslag, '
                       'ikke direkte koblinger.')
-        nye.append(rad(rid, f'Mastertjenester for {gruppe}: skjema koblet til master eller tilleggstype (tildelingen)', siste, '4', 'skjema',
-                       f'[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for {gruppe} '
-                       f'(stratifisert), to nye agenter per gruppe, begge må si riktig. {konklusjon} Feilene i målingen er rettet etter den (mønster M6–M11), '
-                       'og det teller ikke i målingen. Vurdert av KI, ikke av et menneske.', per_runde[:-1], niva))
+        if SKJEMA_RUNDE[niva] == '5':
+            merk = (f'[ENDRET, måling 5 2026-12-26, docs/42 §7] Måling 5 etter rettingene M6–M12: nytt frø 847263 (skrevet i repoet før trekningen), '
+                    f'60 skjema for {gruppe}, to nye juristagenter (I1, I2) uten tilgang til rettingene, tidligere målinger eller hverandres svar, '
+                    f'begge må si riktig, usikker teller som feil. {konklusjon} Måling 4 (54/60, nedre grense eksakt 0,7985) var rett under. '
+                    'De to feilene i målingen er ikke rettet før neste måling. Vurdert av KI, ikke av et menneske.')
+        else:
+            merk = (f'[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for {gruppe} '
+                    f'(stratifisert), to nye agenter per gruppe, begge må si riktig. {konklusjon} Feilene i målingen er rettet etter den (mønster M6–M12), '
+                    'og det teller ikke i målingen. Vurdert av KI, ikke av et menneske.')
+        nye.append(rad(rid, f'Mastertjenester for {gruppe}: skjema koblet til master eller tilleggstype (tildelingen)', siste, SKJEMA_RUNDE[niva], 'skjema',
+                       merk, per_runde[:-1], niva))
     ider = {n['id'] for n in nye}
     reg['regler'] = sorted([r for r in reg['regler'] if r['id'] not in ider] + nye, key=lambda r: r['id'])
     REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

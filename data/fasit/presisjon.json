@@ -350,16 +350,16 @@
       "art": "fasit",
       "nokler": [],
       "maling": {
-        "riktige": 54,
+        "riktige": 58,
         "n": 60,
-        "presisjon": 0.9,
+        "presisjon": 0.967,
         "wilson95": [
-          0.8,
-          0.95
+          0.89,
+          0.99
         ],
         "dato": "2026-12-25",
-        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-4.json",
-        "utvalg": "60 av 428, tilfeldig per gruppe med frø 583921 (utvalg-skjema-4.json)",
+        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-5.json",
+        "utvalg": "60 av 421, tilfeldig per gruppe med frø 847263 (utvalg-skjema-5.json)",
         "sak": "docs/42",
         "malt_av": "ki-jurist"
       },
@@ -405,9 +405,23 @@
           "utvalg": "runde 3",
           "sak": "docs/42",
           "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 54,
+          "n": 60,
+          "presisjon": 0.9,
+          "wilson95": [
+            0.8,
+            0.95
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-4.json",
+          "utvalg": "runde 4",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for fylkeskommunene (stratifisert), to nye agenter per gruppe, begge må si riktig. Under terskelen (nedre grense regnet eksakt; registeret viser to desimaler), så koblingene er fortsatt forslag i handling_masterforslag, ikke direkte koblinger. Feilene i målingen er rettet etter den (mønster M6–M11), og det teller ikke i målingen. Vurdert av KI, ikke av et menneske."
+      "merknad": "[ENDRET, måling 5 2026-12-26, docs/42 §7] Måling 5 etter rettingene M6–M12: nytt frø 847263 (skrevet i repoet før trekningen), 60 skjema for fylkeskommunene, to nye juristagenter (I1, I2) uten tilgang til rettingene, tidligere målinger eller hverandres svar, begge må si riktig, usikker teller som feil. Over terskelen, så /instanser lager direkte koblinger og instanser. Måling 4 (54/60, nedre grense eksakt 0,7985) var rett under. De to feilene i målingen er ikke rettet før neste måling. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "generisk-departementet-binding",
@@ -3333,7 +3347,7 @@
           "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for statsforvalterne (stratifisert), to nye agenter per gruppe, begge må si riktig. Over terskelen, så /instanser lager direkte koblinger og instanser. Feilene i målingen er rettet etter den (mønster M6–M11), og det teller ikke i målingen. Vurdert av KI, ikke av et menneske."
+      "merknad": "[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for statsforvalterne (stratifisert), to nye agenter per gruppe, begge må si riktig. Over terskelen, så /instanser lager direkte koblinger og instanser. Feilene i målingen er rettet etter den (mønster M6–M12), og det teller ikke i målingen. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "statsrad-ordlydsregler",

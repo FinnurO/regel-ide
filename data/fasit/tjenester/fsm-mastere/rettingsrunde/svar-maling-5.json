@@ -1,0 +1,182 @@
+{
+ "agent": "rettinger etter kontrollmåling 5 (modellerer; grunnlaget er svarene fra de to juristagentene J1 og J2, presisjon/svar-mastere-j1.json og -j2.json)",
+ "kontrollert": "2026-12-26",
+ "om": "Rettinger etter måling 5 (docs/42 §7). Masterne her står som rettet etter målingen og er ikke «sikre» før de er målt på nytt. Leses etter svar-maling-4.json.",
+ "rettinger": [
+  {
+   "id": "fk:skoleskyss",
+   "endringer": {
+    "hjemmel_tekst": "oppll. § 28-7 første og andre ledd, jf. § 4-1 (grunnskolen, unnateke særleg farleg eller vanskeleg skoleveg, som kommunen har ansvaret for), § 4-3 første og andre ledd (forsvarleg skyss), § 9-1, § 9-2 (reisefølgje og tilsyn), § 21-1 første til tredje ledd og § 21-3 første og andre ledd (opplæring for vaksne); opplæringsforskrifta § 8-1 og § 8-2 (rabattordning); statsforvaltaren kan gi pålegg ved usemje (§ 28-7 fjerde ledd)",
+    "kontroll": [
+     [
+      "lov/2023/06/09/30",
+      "4-1"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "4-3"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "9-1"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "9-2"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "21-1"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "21-3"
+     ],
+     [
+      "lov/2023/06/09/30",
+      "28-7"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "8-1"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "8-2"
+     ]
+    ],
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "Opplæringsforskrifta § 8-2 første ledd, jf. oppll. § 9-1 femte ledd: for område med godt utbygd kollektivtilbod kan fylkeskommunen gi forskrift om ei rabattordning med subsidierte reisekort for ungdom framfor gratis skyss eller full skyssgodtgjersle. Det avgjer innhaldet i retten, ikkje berre prisen.",
+    "formal": "Sikre at elevar i grunnskolen og vidaregåande opplæring og deltakarar i opplæring for vaksne som bur langt frå skolen, treng båttransport eller treng skyss på grunn av nedsett funksjonsevne, skade eller sjukdom, kjem seg gratis og forsvarleg til og frå opplæringa (oppll. §§ 4-1, 9-1, 21-1 og 28-7 første ledd). Skyss i grunnskolen på grunn av særleg farleg eller vanskeleg skoleveg er kommunen sitt ansvar.",
+    "resultat": "Vedtak om skyss, tilrettelagd skyss eller skyssgodtgjersle, og for elevar i vidaregåande opplæring reisefølgje og tilsyn.",
+    "malgruppe": [
+     "elevar i grunnskolen",
+     "elevar i vidaregåande opplæring",
+     "deltakarar i opplæring for vaksne"
+    ]
+   },
+   "begrunnelse": "Kontrollmåling 5 (J1 og J2 einige på alle tre): hjemmelen mangla § 21-1 første og andre ledd (førebuande opplæring for vaksne, som fylkeskommunen skal oppfylle etter § 28-7 første ledd) og § 28-7 andre ledd; J2 la til § 4-3 og § 21-3 (forsvarleg skyss) og forskrifta § 8-2. Nivået er regional forskrift mogleg etter forskrifta § 8-2 første ledd, jf. § 9-1 femte ledd (begge). Formålet sa at fylkeskommunen «organiserer» grunnskoleskyssen, men etter § 28-7 første ledd skal han oppfylle retten (begge); båttransport og reisefølgje og tilsyn mangla.",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:akvakultur-lokalitet",
+   "endringer": {
+    "pliktart": "kompetanse",
+    "hjemmel_tekst": "akvakulturloven § 6 (første ledd: «kan ... gi tillatelse ... dersom»; andre ledd: forskrift om kva søknader fylkeskommunane behandlar), § 15 og § 16; laksetildelingsforskriften § 3-1 (søknaden blir behandla av fylkeskommunen), § 8-1, § 8-3 og § 8-10; andre arter-forskriften § 4 tredje ledd, § 7 og § 9",
+    "kontroll": [
+     [
+      "lov/2005/06/17/79",
+      "6"
+     ],
+     [
+      "lov/2005/06/17/79",
+      "16"
+     ],
+     [
+      "forskrift/2022/11/07/1929",
+      "3-1"
+     ],
+     [
+      "forskrift/2022/11/07/1929",
+      "8-1"
+     ],
+     [
+      "forskrift/2022/11/07/1929",
+      "8-3"
+     ],
+     [
+      "forskrift/2022/11/07/1929",
+      "8-10"
+     ],
+     [
+      "forskrift/2004/12/22/1799",
+      "4"
+     ],
+     [
+      "forskrift/2004/12/22/1799",
+      "7"
+     ],
+     [
+      "forskrift/2004/12/22/1799",
+      "9"
+     ]
+    ]
+   },
+   "begrunnelse": "Kontrollmåling 5 (J1 og J2 einige): paragrafane er rette, men pliktarten er kompetanse. Akvakulturloven § 6 første ledd og laksetildelingsforskriften § 8-3 seier «kan ... dersom», og § 16 krev ei skjønnsmessig avveging; søkjaren har ikkje rettskrav (J2: Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518 (2019), https://www.sjorettsfondet.no/asset/journal/2019/518/Marius-518.pdf). Same pliktart som fk:akvakultur. J2 la til andre arter-forskriften § 4 tredje ledd.",
+   "uklarhet": "Uklarheten om plikt eller kompetanse er avgjort for lokalitetsklareringa (kompetanse etter avgjerd 3); forarbeida er ikkje i korpuset."
+  },
+  {
+   "id": "sf:privat-gravsted",
+   "endringer": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "begrunnelse": "Kontrollmåling 5: J2 sa at oppgåva berre blir løyst av Statsforvaltaren i Vestfold og Telemark for heile landet (regjeringen.no, https://www.regjeringen.no/no/tema/tro-og-livssyn/gravferd/innsiktsartikler/Gravplassradgiver/id2001952/), og etter definisjonen er det ikkje variasjon at ei oppgåve er lagd til eitt embete. Masteren er alt sentralisert til det embetet. J1 sa regionalt skjønn ut frå «kan» i gravplassloven § 20 første ledd utan å vurdere sentraliseringa. Retta etter definisjonen, slik uklarheita frå måling 3 sa.",
+   "uklarhet": "Nivået for ei sentralisert «kan»-oppgåve: definisjonen seier at eitt embete for heile landet ikkje er variasjon, men nasjonalt_lik føreset elles rettskrav. J1 og J2 var ueinige."
+  },
+  {
+   "id": "sf:teieplikt",
+   "endringer": {
+    "malgruppe": [
+     "partar og domstolar som treng vitneprov eller bevis frå kommunalt eller fylkeskommunalt tilsette med lovbestemt teieplikt innanfor dei delegerte områda (barnevern, introduksjon og integrering, NAV, kommunal forvaltning)"
+    ]
+   },
+   "begrunnelse": "Kontrollmåling 5 (J1 og J2 einige): målgruppa var for snever. Delegeringa 19.06.2024 nr. 1377 kap. I gjeld «kommunalt og fylkeskommunalt ansatte»; 05.10.2012 nr. 955 er ikkje avgrensa til kommunalt tilsette. Hjemmelen var rett (begge).",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:laksefiske",
+   "endringer": {
+    "formal": "Gjere det mogleg å fiske ut rømd oppdrettsfisk ved fiske til andre tider og med andre reiskapar i område med stort innslag av rømd oppdrettsfisk, utan nemneverdig negativ verknad på bestandane av laks, sjøaure og sjørøye (sjøforskrifta § 6 første ledd, vassdragsforskrifta § 5 første ledd). Statsforvaltaren fastset òg grensa for anadrom strekning, reglar for fiske etter innlandsfisk på anadrom strekning og fredingssoner (vassdragsforskrifta § 7); dei anadrome fiskereglane i kvart vassdrag fastset Miljødirektoratet. Uttak av rømd fisk av eige tiltak (§ 6 andre ledd og § 5 andre ledd) er ikkje enkeltvedtak og ikkje ein del av tenesta."
+   },
+   "begrunnelse": "Kontrollmåling 5: J1 sa at formålet blanda inn uttak av eige tiltak (ikkje enkeltvedtak) og fastsetjing av fiskereglar; J2 sa riktig, men at «tilpasse fiskereglane» burde presiserast til det § 7 gir statsforvaltaren og at dei anadrome fiskereglane blir fastsette av Miljødirektoratet. Begge merka at uttak av eige tiltak ikkje er enkeltvedtak. Formålet er presisert; nivået er ikkje endra.",
+   "uklarhet": "Nivået: J1 meiner regionalt skjønn fordi løyvet er eit «kan»-vedtak og § 7 ikkje gir forskrift om vilkåra for løyvet; J2 meiner regional forskrift mogleg fordi § 7 andre og tredje ledd gir regionale reglar for fiskarane i målgruppa. Ikkje endra; masteren omfattar § 7."
+  },
+  {
+   "id": "sf:digital-gravferdsmelding",
+   "endringer": {
+    "malgruppe": [
+     "lokale gravplassmyndigheiter (kyrkjelege fellesråd eller kommunar)",
+     "krematorium",
+     "gravferdsbyrå"
+    ]
+   },
+   "begrunnelse": "Kontrollmåling 5 (J1 og J2 einige): målgruppa «kommuner» var feil. Etter forskrift 2024/940 § 4 første ledd kan gravplassmyndigheiter, krematorium og gravferdsbyrå knyte seg til, og lokal gravplassmyndigheit er normalt kyrkjeleg fellesråd (gravplassloven § 23). Hjemmel og nivå var rette (begge).",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:verneomrade",
+   "endringer": {
+    "hjemmel_tekst": "naturmangfoldloven § 48 (forvaltningsmyndigheten «kan» gjøre unntak), § 34 fjerde ledd andre punktum (særskilt tillatelse etter verneforskriften, blant annet til motorferdsel) og § 62. For fredninger etter de eldre naturvernlovene er forvaltningsansvar og dispensasjonsmyndighet lagt til statsforvalteren ved kgl.res. 1983 (forskrift 1983 nr. 1385) kap. I, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven fastsettes forvaltningsmyndigheten og de særskilte tillatelsesbestemmelsene i den enkelte verneforskriften (ikke i korpuset), eller Miljødirektoratet legger den til et nasjonalpark- eller verneområdestyre (§ 62 andre ledd tredje punktum, jf. delegering 2013 nr. 1223).",
+    "kontroll": [
+     [
+      "lov/2009/06/19/100",
+      "48"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "34"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "62"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "77"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/26/1385/nor",
+      "eid": "kap-I/ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2013/10/14/1223/nor",
+      "eid": "ledd-1"
+     }
+    ]
+   },
+   "begrunnelse": "Kontrollmåling 5 (J1 og J2 einige): hjemmelen mangla naturmangfoldloven § 34 fjerde ledd andre punktum; motorferdsel blir i hovudsak avgjord etter dei særskilde løyvereglane i verneforskrifta, og § 48 skal berre unntaksvis brukast (Miljødirektoratets rundskriv M-106-2014, https://www.miljodirektoratet.no/globalassets/publikasjoner/m106/m106.pdf). J1: forskrift 1983 nr. 1385 kap. II er utan tekst i korpuset, så nodane er tekne ut. Nivå og formål var rette (begge). Hjemmelen er framleis usikker fordi verneforskriftene ikkje er i korpuset.",
+   "uklarhet": null
+  }
+ ]
+}

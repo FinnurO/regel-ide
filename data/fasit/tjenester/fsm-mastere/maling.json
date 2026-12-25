@@ -1,16 +1,18 @@
 {
  "skjemakobling_per_gruppe": {
   "fylkeskommune": {
-   "riktige": 54,
+   "runde": "5",
+   "riktige": 58,
    "n": 60,
-   "presisjon": 0.9,
+   "presisjon": 0.967,
    "wilson95": [
-    0.799,
-    0.953
+    0.886,
+    0.991
    ],
-   "over_terskel": false
+   "over_terskel": true
   },
   "statsforvalter": {
+   "runde": "4",
    "riktige": 57,
    "n": 60,
    "presisjon": 0.95,
@@ -120,6 +122,68 @@
    },
    "enige_feil": [],
    "uenige": []
+  }
+ },
+ "kontrollmaling_5": {
+  "runde": "5",
+  "beskrivelse": "Masterne som var usikre fordi de var rettet etter en måling (ikke tilfeldig); endrer ikke regelpresisjonen. Kommunemasterne i samme kontrollmåling står i kommune-mastere/presisjon/maling-kontroll5.json.",
+  "hjemmel": {
+   "begge": {
+    "riktige": 7,
+    "n": 11,
+    "presisjon": 0.636,
+    "wilson95": [
+     0.354,
+     0.848
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:akvakultur-lokalitet",
+    "fk:skoleskyss",
+    "sf:melding-bransje",
+    "sf:verneomrade"
+   ],
+   "uenige": []
+  },
+  "niva": {
+   "begge": {
+    "riktige": 8,
+    "n": 11,
+    "presisjon": 0.727,
+    "wilson95": [
+     0.434,
+     0.903
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:skoleskyss"
+   ],
+   "uenige": [
+    "sf:laksefiske",
+    "sf:privat-gravsted"
+   ]
+  },
+  "formal_resultat": {
+   "begge": {
+    "riktige": 7,
+    "n": 11,
+    "presisjon": 0.636,
+    "wilson95": [
+     0.354,
+     0.848
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:skoleskyss",
+    "sf:digital-gravferdsmelding",
+    "sf:teieplikt"
+   ],
+   "uenige": [
+    "sf:laksefiske"
+   ]
   }
  },
  "statlige": {
@@ -287,6 +351,50 @@
     ],
     "over_terskel": true
    }
+  },
+  "5": {
+   "mastere": {
+    "hjemmel": {
+     "riktige": 7,
+     "n": 11,
+     "presisjon": 0.636,
+     "wilson95": [
+      0.354,
+      0.848
+     ],
+     "over_terskel": false
+    },
+    "niva": {
+     "riktige": 8,
+     "n": 11,
+     "presisjon": 0.727,
+     "wilson95": [
+      0.434,
+      0.903
+     ],
+     "over_terskel": false
+    },
+    "formal_resultat": {
+     "riktige": 7,
+     "n": 11,
+     "presisjon": 0.636,
+     "wilson95": [
+      0.354,
+      0.848
+     ],
+     "over_terskel": false
+    }
+   },
+   "skjema": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   }
   }
  },
  "per_master": {
@@ -315,25 +423,25 @@
   },
   "fk:akvakultur-lokalitet": {
    "hjemmel": {
-    "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": false
-   },
-   "formal_resultat": {
-    "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": false
-   },
-   "niva": {
     "status": "usikker",
-    "runde": "3",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": false,
     "rettet_etter_malingen": true
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    }
   },
   "fk:dokumentasjon": {
@@ -959,25 +1067,25 @@
   },
   "fk:skoleskyss": {
    "hjemmel": {
-    "status": "sikker",
-    "runde": "2",
+    "status": "usikker",
+    "runde": "5",
     "i_utvalget": true,
-    "begge_riktig": true,
-    "rettet_etter_malingen": false
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "usikker",
-    "runde": "2",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": false,
     "rettet_etter_malingen": true
    },
    "niva": {
     "status": "usikker",
-    "runde": "3",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": false,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    }
   },
   "fk:tannhelse-prioritert": {
@@ -1603,25 +1711,25 @@
   },
   "sf:digital-gravferdsmelding": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": true
+    "status": "sikker",
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "usikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": false,
     "rettet_etter_malingen": true
    },
    "niva": {
-    "status": "usikker",
-    "runde": "3",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": true
+    "status": "sikker",
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    }
   },
   "sf:eksamen-utland": {
@@ -2064,23 +2172,23 @@
   "sf:laksefiske": {
    "hjemmel": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "usikker",
-    "runde": "2",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": false,
     "rettet_etter_malingen": true
    },
    "niva": {
-    "status": "sikker",
-    "runde": "3",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "status": "usikker",
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": false,
     "rettet_etter_malingen": false
    }
   },
@@ -2110,23 +2218,23 @@
   "sf:melding-bransje": {
    "hjemmel": {
     "status": "usikker",
-    "runde": "4",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": false,
     "rettet_etter_malingen": false
    },
    "formal_resultat": {
-    "status": "usikker",
-    "runde": "4",
+    "status": "sikker",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": true
+    "rettet_etter_malingen": false
    },
    "niva": {
-    "status": "usikker",
-    "runde": "4",
+    "status": "sikker",
+    "runde": "5",
     "i_utvalget": true,
-    "begge_riktig": false,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    }
   },
@@ -2156,21 +2264,21 @@
   "sf:privat-gravsted": {
    "hjemmel": {
     "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "usikker",
-    "runde": "3",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": false,
     "rettet_etter_malingen": true
@@ -2454,22 +2562,22 @@
   },
   "sf:teieplikt": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": true
+    "status": "sikker",
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
-    "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "status": "usikker",
+    "runde": "5",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
@@ -2616,24 +2724,24 @@
   "sf:tvang-hol9": {
    "hjemmel": {
     "status": "sikker",
-    "runde": "4",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "4",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
-    "status": "usikker",
-    "runde": "4",
+    "status": "sikker",
+    "runde": "5",
     "i_utvalget": true,
-    "begge_riktig": false,
-    "rettet_etter_malingen": true
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    }
   },
   "sf:ugyldig-ekteskap-godkjenning": {
@@ -2661,22 +2769,22 @@
   },
   "sf:utenlandske-treslag": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
+    "status": "sikker",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": true
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
@@ -2777,21 +2885,21 @@
   "sf:vergemal-voksen": {
    "hjemmel": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "formal_resultat": {
-    "status": "usikker",
-    "runde": "2",
+    "status": "sikker",
+    "runde": "5",
     "i_utvalget": true,
-    "begge_riktig": false,
-    "rettet_etter_malingen": true
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
@@ -2800,24 +2908,24 @@
   "sf:verneomrade": {
    "hjemmel": {
     "status": "usikker",
-    "runde": "4",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": false,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
-    "status": "usikker",
-    "runde": "4",
+    "status": "sikker",
+    "runde": "5",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": true
+    "rettet_etter_malingen": false
    },
    "niva": {
-    "status": "usikker",
-    "runde": "4",
+    "status": "sikker",
+    "runde": "5",
     "i_utvalget": true,
-    "begge_riktig": false,
-    "rettet_etter_malingen": true
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    }
   }
  },
@@ -2857,13 +2965,13 @@
     "over_terskel": true
    },
    "skjemakobling": {
-    "runde": "4",
-    "riktige": 111,
-    "n": 120,
-    "presisjon": 0.925,
+    "runde": "5",
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
     "wilson95": [
-     0.864,
-     0.96
+     0.886,
+     0.991
     ],
     "over_terskel": true
    }
@@ -2906,12 +3014,12 @@
    },
    "skjemakobling": {
     "runde": "4",
-    "riktige": 111,
-    "n": 120,
-    "presisjon": 0.925,
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
     "wilson95": [
-     0.864,
-     0.96
+     0.863,
+     0.983
     ],
     "over_terskel": true
    }
