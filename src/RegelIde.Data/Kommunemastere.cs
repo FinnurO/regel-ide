@@ -455,9 +455,11 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     /// Bare kommuner (forvaltningsnivå kommune) får instanser.
     /// <para>[Ny, skjemarunden, docs/41 §5] Forslagene fra denne regelen (<c>Regel</c> begynner med <c>kommune-mastere:</c>) ryddes, men et
     /// menneskes avgjørelse står alltid: et forslag som venter, settes til <c>Erstattet</c> (av maskinen, <c>BehandletAv</c> er null) når
-    /// koblingen er laget direkte, eller når regelen ikke lenger gir det (trukket). Et forslag et menneske har avvist, gir aldri en direkte
+    /// koblingen er laget direkte (også et ventende forslag fra en annen regel for samme skjema og master, siden koblingen oppfyller det), eller
+    /// når regelen ikke lenger gir det (trukket; bare forslag fra denne regelen). Et forslag et menneske har avvist, gir aldri en direkte
     /// kobling. Et godkjent forslag røres ikke; avviker det fra regelen, står det som hull. Et erstattet forslag som regelen gir igjen i
-    /// forslagsmodus, venter på nytt. Ingenting avvises av maskinen.</para>
+    /// forslagsmodus, venter på nytt (også et fra en annen regel, siden bare maskinen
+    /// setter «Erstattet»). Ingenting avvises av maskinen.</para>
     /// </summary>
     public async Task<KommuneinstansRapport> InstanserAsync(KommunemasterFil fil, IReadOnlyList<KommuneSkjemapost> skjema, bool direkte,
         string? presisjonGrunn, bool skriv, string brukernavn, CancellationToken ct = default)
@@ -531,7 +533,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 forslagPer.TryGetValue((s.HandlingId, master.Id), out var eksisterendeForslag);
                 if (!direkte)
                 {
-                    if (eksisterendeForslag is { Status: "Erstattet" } && VaarRegel(eksisterendeForslag))
+                    if (eksisterendeForslag is { Status: "Erstattet" })
                     {
                         // Regelen gir forslaget igjen: det venter på et menneske på nytt.
                         gjenapnet++;
@@ -554,7 +556,9 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 }
                 // Et menneske har avvist koblingen: den lages ikke direkte.
                 if (eksisterendeForslag is { Status: "Avvist" }) { avvistAvMenneske++; continue; }
-                if (eksisterendeForslag is { Status: "Venter" } && VaarRegel(eksisterendeForslag))
+                // [Endret, skjemarunden] Også et ventende forslag fra en annen regel (skjemaregler, docs/17 §12) for samme skjema og master er
+                // oppfylt av den direkte koblingen og erstattes; et godkjent eller avvist forslag røres ikke.
+                if (eksisterendeForslag is { Status: "Venter" })
                 {
                     erstattet++;
                     if (skriv) { eksisterendeForslag.Status = "Erstattet"; eksisterendeForslag.BehandletTidspunkt = naa; }

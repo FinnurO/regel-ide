@@ -210,16 +210,25 @@ public class KommunemasterTests(EmbeddedPostgresFixture fixture)
         var a = await new KommunemasterTjeneste(db).AvvikAsync(fasit, avvik, true, "test");
         Assert.Equal(1, a.NyeInstanser);
 
-        // Forslagsmodus: tre forslag. Et menneske avviser forslaget for h2.
+        // Et ventende forslag fra en annen regel (skjemaregler, docs/17 §12) for h1 og samme master.
+        db.HandlingMasterforslag.Add(new HandlingMasterforslagEntitet
+        {
+            Id = Guid.NewGuid(), HandlingId = h1.Id, MasterTjenesteId = master.Id, Regel = "skjemaregler:test", Grunnlag = "test", OpprettetAv = "test",
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        });
+        await db.SaveChangesAsync();
+
+        // Forslagsmodus: to nye forslag (h1 har ett fra før). Et menneske avviser forslaget for h2.
         db.ChangeTracker.Clear();
-        Assert.Equal(3, (await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, false, "under", true, "test")).NyeForslag);
+        Assert.Equal(2, (await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, false, "under", true, "test")).NyeForslag);
         db.ChangeTracker.Clear();
         var avvist = await db.HandlingMasterforslag.SingleAsync(f => f.HandlingId == h2.Id);
         avvist.Status = "Avvist";
         avvist.BehandletAv = "menneske";
         await db.SaveChangesAsync();
 
-        // Instansmodus: h1 og h3 kobles til den samme instansen avviket laget; forslagene deres erstattes; h2 kobles ikke.
+        // Instansmodus: h1 og h3 kobles til den samme instansen avviket laget; forslagene deres erstattes (også det fra den andre regelen);
+        // h2 kobles ikke.
         db.ChangeTracker.Clear();
         var direkte = await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, true, "over", true, "test");
         Assert.Equal(0, direkte.NyeInstanser);
