@@ -2270,12 +2270,12 @@
   },
   {
    "tema": "Uenighet mellom juristrunden og målingen",
-   "tekst": "Den uavhengige målingen mener at vinterfristen i matrikkelforskriften § 18 tredje ledd er en saksbehandlingsregel og ikke gir lokal_forskrift_mulig for arealoverføring og klarlegging, og at forurenset grunn er nasjonalt lik fordi den lokale heimelen bare gjelder gebyr. Nivåene står etter avgjørelsen i juristrunden til prosjekteieren har tatt stilling. [Nivårunden 2026-12-24] Definisjonen av nivåene er gjort eksplisitt og regner frister og ordensregler med. Juristen i nivårunden fant at vinterfristen gir lokal_forskrift_mulig for de fire matrikkelsakene. For forurenset grunn står konflikten fortsatt (se «Bindende nivå: forurenset grunn»).",
+   "tekst": "Den uavhengige målingen mener at vinterfristen i matrikkelforskriften § 18 tredje ledd er en saksbehandlingsregel og ikke gir lokal_forskrift_mulig for arealoverføring og klarlegging, og at forurenset grunn er nasjonalt lik fordi den lokale heimelen bare gjelder gebyr. Nivåene står etter avgjørelsen i juristrunden til prosjekteieren har tatt stilling. [Nivårunden 2026-12-24] Definisjonen av nivåene er gjort eksplisitt og regner frister og ordensregler med. Juristen i nivårunden fant at vinterfristen gir lokal_forskrift_mulig for de fire matrikkelsakene. For forurenset grunn står konflikten fortsatt (se «Bindende nivå: forurenset grunn»). [Nivårunde 2 2026-12-25] Forurenset grunn er nå nasjonalt_lik etter lovteksten (se «Nivå: forurenset grunn»).",
    "kilde": "målingen"
   },
   {
    "tema": "Dispensasjon i barnehagen",
-   "tekst": "Begge juristagentene i skjemamålingen mente at det ikke er adgang til å dispensere fra grunnbemanningen (bhl. § 26), og at masteren for dispensasjon fra grunnbemanningen derfor bør vurderes. Masteren er gjenbrukt fra barnehageloven.json og er ikke endret her.",
+   "tekst": "Begge juristagentene i skjemamålingen mente at det ikke er adgang til å dispensere fra grunnbemanningen (bhl. § 26), og at masteren for dispensasjon fra grunnbemanningen derfor bør vurderes. Masteren er gjenbrukt fra barnehageloven.json og er ikke endret her. [Nivårunde 2 2026-12-25] Nivået er rettet fra lokal_forskrift_mulig til lokalt_skjonn: bhl. § 26 tredje ledd lar kommunen dispensere fra grunnbemanningen når særlige hensyn tilsier det, og hjemmelen for lokal forskrift om høyere bemanning gjelder ikke dispensasjonen.",
    "kilde": "målingen"
   },
   {
@@ -2314,14 +2314,14 @@
    "kilde": "målingen av lokale forskrifter"
   },
   {
-   "tema": "Bindende nivå: ulovlighetsoppfølging",
-   "kilde": "nivårunden",
-   "tekst": "Juristen: det bindende nivået lokal_forskrift_mulig for oppfølging av ulovlige byggetiltak hviler bare på pbl. § 33-1, som gjelder «forskrift om gebyr». Pris teller ikke i nivået. Uten § 33-1 er det ingen hjemmel for lokal forskrift, og skjønnet i § 32-1 andre ledd («kan kommunen avstå fra å forfølge») peker mot lokalt_skjonn, likt med de andre pbl-masterne. Mot: avgjørelsen er bindende fra juristrunden. Nivået er ikke endret; prosjekteieren avgjør. I den nye målingen 2026-12-25 sa begge måleagentene feil av samme grunn: pbl § 33-1 er gebyr (pris), og § 32-1 andre ledd lar kommunen avstå fra å forfølge, altså lokalt_skjonn."
+   "tema": "Nivå: ulovlighetsoppfølging (avgjort etter lovteksten)",
+   "kilde": "nivårunde 2",
+   "tekst": "Juristrunden avgjorde lokal_forskrift_mulig med pbl. § 33-1 som hjemmel. I nivårunde 2 avgjør lovteksten (oppdraget fra koordinatoren 2026-12-25): § 33-1 første ledd sier «Kommunestyret selv kan gi forskrift om gebyr», og pris teller ikke i nivået. Juristagenten gikk gjennom hele kapittel 32, § 25-1 og alle forskriftshjemlene i pbl.; de ligger hos departementet (blant annet § 32-8 sjette ledd). Skjønnet følger av § 32-1 andre ledd (kommunen kan avstå fra å forfølge overtredelser av mindre betydning) og § 32-5 andre ledd (nedsette eller frafalle tvangsmulkt). Nivået er nå lokalt_skjonn, og § 33-1 står bare i lokal_pris. Begge måleagentene i nivårunden sa det samme. Biblioteket kobler to vinterforskrifter for oppmålingsforretning (Hamarøy, Nannestad) til masteren; de hører til matrikkelmasterne. Prosjekteieren kan avvise endringen."
   },
   {
-   "tema": "Bindende nivå: forurenset grunn",
-   "kilde": "nivårunden",
-   "tekst": "Juristen: den eneste hjemmelen for lokal forskrift er forskrift om kommunens myndighet etter forurensningsloven § 6 første ledd nr. 3, som gjelder gebyr (pris). § 7, som lister områdene for lokal forskrift, nevner ikke kapittel 2. Lovteksten peker mot nasjonalt_lik, og gebyrhjemmelen hører bare i lokal_pris. Mot: avgjørelsen er bindende fra juristrunden. Nivået og hjemmelen er ikke endret; prosjekteieren avgjør."
+   "tema": "Nivå: forurenset grunn (avgjort etter lovteksten)",
+   "kilde": "nivårunde 2",
+   "tekst": "Juristrunden avgjorde lokal_forskrift_mulig med forskrift om kommunens myndighet etter forurensningsloven § 6 som hjemmel. I nivårunde 2 avgjør lovteksten: § 6 gjelder bare gebyr for behandling og tilsyn etter forurensningsforskriften kapittel 2 (pris). § 7, den eneste delegasjonen av kommunal forskriftsmyndighet etter forurensningsloven § 9, gjelder brenning, oljetanker, sanitært avløp, planeringsfelt, oljeholdig avløpsvann, påslipp og bygge- og anleggsplasser, men ikke forurenset grunn. Godkjenning av tiltaksplan er kontroll mot nasjonale krav, og bare Miljødirektoratet kan dispensere (Miljødirektoratets veileder M-820). Nivået er nå nasjonalt_lik, og § 6 står i lokal_pris. Forbehold: forurensningsforskriften kapittel 2 ligger ikke i korpuset og er lest via veilederen. Biblioteket har ingen lokale regler om forurenset grunn. Prosjekteieren kan avvise endringen."
   },
   {
    "tema": "Bibliotekreglementet",
@@ -2339,14 +2339,44 @@
    "tekst": "Juristene pekte på ting som ikke er endret i denne runden: ambulerende skjenkebevilling er en kompetanse («kan gi»), ikke en plikt; fyrverkeri i tettbebyggelse er en tillatelse (rollen bør være myndighetsutøvelse); myndighetskilden for landbruksveg, skogfond og skadefelling bør være forskrift_tillagt; lokal_pris mangler for voksenvaksiner, korttidsopphold og langtidsopphold (egenandelsforskriften); renovasjon står under vann og avløp; snøscooterløyper og lokal forskrift om motorferdsel på vann kan være egne mastere; hjemmelen for klage på parkeringsgebyr blander to ordninger; hjemmelen for skoleskyss, SFO-betaling og bortvising kan presiseres (opplæringslova § 4-1 andre ledd; § 4-5 andre ledd og opplæringsforskrifta §§ 2-2 til 2-5; § 13-1)."
   },
   {
-   "tema": "Bindende nivå: skoleplass",
-   "kilde": "nivårunden",
-   "tekst": "Begge måleagentene var usikre på nivået lokal_forskrift_pakrevd for skoleplass: for innskriving og skolebytte er hjemmelen opplæringslova § 2-6 første ledd («kan gi forskrift om skolekrinsar»), altså mulig. Påbudene i § 10-7, § 14-1 og § 15-2 gjelder opplæringen, ikke tildelingen av plass. Mot: juristen i nivårunden mente påkrevd står seg, og avgjørelsen er bindende fra juristrunden. Nivået er ikke endret; prosjekteieren avgjør."
+   "tema": "Nivå: skoleplass (avgjort etter lovteksten)",
+   "kilde": "nivårunde 2",
+   "tekst": "Juristrunden avgjorde lokal_forskrift_pakrevd. I nivårunde 2 avgjør lovteksten: opplæringslova § 2-6 første ledd sier «Kommunen kan gi forskrift om skolekrinsar», altså mulig. Påbudene i § 10-7 (skolereglar), § 14-1 andre ledd (skolerute) og § 15-2 første ledd (hovudmål) gjelder skoledriften for elever som har plass, ikke innskriving eller skolebytte; skolereglene står alt under bortvising. Udir sier at kommunen kan velge enkeltvedtak i stedet for forskrift. Biblioteket har sju sikre forskrifter om skolekretser, alle med hjemmel i § 2-6. Nivået er nå lokal_forskrift_mulig med hjemmel § 2-6 første ledd. Prosjekteieren kan avvise endringen."
   },
   {
    "tema": "Målingen av nivået: står uendret",
    "kilde": "nivårunden",
-   "tekst": "To mastere der én måleagent var usikker og den andre sa riktig, står uendret. Barnehagens driftsgodkjenning: barnehageloven § 20 a (åpningstid) og § 26 andre ledd (høyere bemanning) regulerer driften, men er ikke vilkår for godkjenningen etter § 14 a; for: kravene må være oppfylt for at driften skal være lovlig. Tillatelse til tiltak i sjø: forskrifter etter havne- og farvannsloven § 8 og § 9 regulerer ferdsel og bruk av sjøområdet, ikke tillatelsen etter § 14; for: § 14 første ledd tredje punktum sier at det ikke kan gis tillatelse i strid med bestemmelser gitt i medhold av loven."
+   "tekst": "To mastere der én måleagent var usikker og den andre sa riktig, står uendret. Barnehagens driftsgodkjenning: barnehageloven § 20 a (åpningstid) og § 26 andre ledd (høyere bemanning) regulerer driften, men er ikke vilkår for godkjenningen etter § 14 a; for: kravene må være oppfylt for at driften skal være lovlig. Tillatelse til tiltak i sjø: forskrifter etter havne- og farvannsloven § 8 og § 9 regulerer ferdsel og bruk av sjøområdet, ikke tillatelsen etter § 14; for: § 14 første ledd tredje punktum sier at det ikke kan gis tillatelse i strid med bestemmelser gitt i medhold av loven. [Nivårunde 2 2026-12-25] Juristagenten i rettingsrunden lot begge stå (driftsgodkjenning usikker, tiltak i sjø med § 9 først i hjemmelen)."
+  },
+  {
+   "tema": "Bindende nivå: gratis kjernetid",
+   "tekst": "Juristagenten i nivårunde 2 er uenig i det bindende nivået lokal_forskrift_mulig: hjemmelen bhl. § 20 første ledd andre punktum gjelder bare lavere foreldrebetaling (pris), og retten til gratis kjernetid er nasjonal («skal», foreldrebetalingsforskriften § 3c). Etter lovteksten blir nivået nasjonalt_lik, med § 20 i lokal_pris. Nivået står etter avgjørelsen i juristrunden; prosjekteieren avgjør. Samme grunn ga redusert foreldrebetaling nasjonalt_lik i nivårunde 2 (ikke bindende).",
+   "kilde": "nivårunde 2"
+  },
+  {
+   "tema": "Dispensasjon og unntak i statlige forskrifter",
+   "tekst": "Badeanleggsforskriften § 20 andre ledd og frisørforskriften § 9 gir kommunen en generell kan-adgang til dispensasjon. Etter definisjonene er et begunstigende kan-vedtak lokalt_skjonn, men badeanlegg er bindende nasjonalt_lik, og frisør står likt. Kjøletårn er endret til lokalt_skjonn fordi unntaket fra ny vurdering hvert femte år (forskrift om miljørettet helsevern § 11c tredje ledd) er en del av selve meldeordningen. Prosjekteieren bør avgjøre om en generell dispensasjonsadgang gjør en meldetjeneste til skjønn, eller om dispensasjon er en egen tjeneste.",
+   "kilde": "nivårunde 2"
+  },
+  {
+   "tema": "Lokale forskrifter uten hjemmel som gjelder tjenesten",
+   "tekst": "Flere kommuner har forskrifter om tildeling av kommunal bolig og omsorgsbolig (blant andre Oslo, Tromsø, Moss og Trysil) med hjemmel bare i kommuneloven § 5-3 eller boligsosialloven § 6, forskrifter om institusjonsopphold som også omfatter korttidsopphold, og feieforskrifter med regler ut over gebyr (Ullensaker, Dyrøy, Bergen). Etter definisjonene løfter de ikke nivået. Om begunstigende tildelingsforskrifter uten særskilt lovhjemmel skal gi lokal_forskrift_mulig, er ikke avgjort.",
+   "kilde": "nivårunde 2"
+  },
+  {
+   "tema": "Grensetilfeller i rettingsrunden",
+   "tekst": "Satt med sikkerhet «usikker» av juristagenten: øyeblikkelig hjelp døgnopphold (lokalt_skjonn fordi plikten gjelder pasienter kommunen «har mulighet til» å behandle, hol § 3-5 tredje ledd; mot: retten til øyeblikkelig hjelp er nasjonal), klage på parkeringsgebyr (lokalt_skjonn etter § 7 tredje ledd i forskrift om offentlig parkeringsgebyr, en snever kan-regel), refusjon for opparbeidet infrastruktur (lokal_forskrift_mulig etter pbl. § 18-7 første ledd tredje punktum; tvilen er om fordelingen er pris), bålbrenning (hjemmelen for lokal forskrift om brenning i forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav b er lagt til; resultatfeltet er snevrere enn tittelen), kjøletårn (se over). Satt som riktig, men usikre: innføringsopplæring, barnehagens driftsgodkjenning, økonomisk rådgivning, midlertidig botilbud, tiltak i sjø, eiendomsskatt (om vedtak etter eigedomsskattelova § 7 og § 10 er forskrift), ambulerende skjenkebevilling (om skjenketidsforskrifter treffer sluttet selskap), folkebibliotek (reglementet), melding om brannfarlige forhold (bevl. § 13 fjerde ledd), farlig avfall, vernskog og RMP (regionale forskrifter utenfor korpuset). Introduksjonsprogram og norskopplæring er nasjonalt_lik for rett- og pliktgruppene; kommunens kan-tilbud til andre grupper (integreringsloven § 8 tredje ledd, § 26 sjuende ledd) er ikke med i masterne.",
+   "kilde": "nivårunde 2"
+  },
+  {
+   "tema": "Feilkoblinger i biblioteket over lokale regler",
+   "tekst": "Funnet i rettingsrunden, ikke rettet i lag_avvik.py (egen runde med ny måling): vinterforskrifter for oppmålingsforretning (Hamarøy, Nannestad, Vestre Slidre) er koblet til ulovlighetsoppfølging og ikke til matrikkelmasterne; flere sikre forskrifter koblet til deling, tillatelse til tiltak, feiing og utslippstillatelse er gebyrforskrifter (Gol, Hemsedal, Stange); Ringsakers forskrift om påslipp av olje- og fettholdig avløpsvann er koblet til utslippstillatelse og ikke til oljeholdig avløpsvann (som har 0 poster, men minst 15 kommuner har slike forskrifter); Fredrikstads VA-gebyrforskrift er koblet til oljetank; Larviks parkeringsforskrift er koblet til fellingstillatelse; Bergens feieforskrift og Sortlands forurensningsgebyr er koblet til tillatelse til tiltak; forskriftene om åpning av jakt er ikke koblet til vald; skjenketidsforskriftene er ikke koblet til skjenking for en enkelt anledning; vedtatte forbudssoner for fyrverkeri mangler i biblioteket.",
+   "kilde": "nivårunde 2"
+  },
+  {
+   "tema": "Hjemmeltekster og korpus",
+   "tekst": "Juristagentene i nivårunde 2 pekte på hjemmeltekster som bør utvides (ikke endret, hjemmelen er målt sikker): skoleskyss (opplæringslova § 4-1 andre ledd), koordinator og barnekoordinator (pbrl. § 2-5 b og § 2-5 c), svangerskapsomsorg (helsestasjonsforskriften § 5 bokstav a), fastlege (ny fastlegeforskrift 2025 nr. 2405 fra 1. januar 2026), redusert foreldrebetaling (foreldrebetalingsforskriften § 3, § 3b og § 3d). I korpuset står hol. § 3-2 a tredje ledd i hakeparentes, endringene i pbrl. kapittel 4 og 4 A fra 1. juni 2026 er ikke kontrollert, og den nye motorferdselloven (lov 19. juni 2026 nr. 53) ligger uten ikrafttredelse.",
+   "kilde": "nivårunde 2"
   }
  ]
 }
