@@ -566,6 +566,8 @@ def main():
             "maling": malestatus(mid, maling, maling_hjemmel, r.get("hjemmel_usikker"), maling_niva, r.get("etter_nivamaling", ()), maling_niva2,
                                  bool(r.get("etter_niva2"))),
             "hjemmel_usikker": r.get("hjemmel_usikker"),
+            # [Ny, nivårunde 2 2026-12-25] Hjemmel utenfor korpuset som to juristagenter har kontrollert mot åpne kilder (presisjon/maling-hjemmel4.json).
+            "hjemmel_kontrollert_apne_kilder": r.get("hjemmel_kontrollert_apne_kilder"),
             "klynger": [x["klynge"] for x in k.get("skjemaklynger", [])] + flytt_klynger.get(mid, []),
             "ytre_lister": k.get("ytre_lister", []),
             "ytre_navn": k.get("ytre_navn", {}),

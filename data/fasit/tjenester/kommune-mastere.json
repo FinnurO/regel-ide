@@ -208,6 +208,7 @@
   "lov-2010-06-25-45": "https://lovdata.no/eli/lov/2010/06/25/45/nor",
   "lov-2011-06-24-29": "https://lovdata.no/eli/lov/2011/06/24/29/nor",
   "lov-2011-06-24-30": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+  "lov-2012-08-24-64": "https://lovdata.no/eli/lov/2012/08/24/64/nor",
   "lov-2017-06-16-65": "https://lovdata.no/eli/lov/2017/06/16/65/nor",
   "lov-2018-06-15-38": "https://lovdata.no/eli/lov/2018/06/15/38/nor",
   "lov-2018-06-22-83": "https://lovdata.no/eli/lov/2018/06/22/83/nor",
@@ -302,6 +303,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:endring-overflytting-plass"
    ],
@@ -400,6 +402,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -488,6 +491,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -569,6 +573,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:barnehage-pedagogisk-rapport"
    ],
@@ -655,6 +660,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:barn-funksjonsevne-nedsatt-tilrettelegging"
    ],
@@ -738,6 +744,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -819,6 +826,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:barnehage-skyss"
    ],
@@ -906,6 +914,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -987,6 +996,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -1081,6 +1091,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -1186,6 +1197,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -1276,6 +1288,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:barnehage-arsrapport"
    ],
@@ -1357,6 +1370,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -1441,6 +1455,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -1520,6 +1535,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -1606,6 +1622,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -1692,6 +1709,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -1774,6 +1792,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -1858,6 +1877,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -1958,6 +1978,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -2040,6 +2061,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:skole-sarskilt-sprakopplaring"
    ],
@@ -2132,6 +2154,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:opplaering-samisk"
    ],
@@ -2217,6 +2240,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -2298,6 +2322,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -2375,6 +2400,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -2477,6 +2503,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -2568,6 +2595,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -2645,6 +2673,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:leksehjelp"
    ],
@@ -2727,6 +2756,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -2816,6 +2846,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -2896,6 +2927,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -2977,6 +3009,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:fritak-opplaering"
    ],
@@ -3078,6 +3111,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3158,6 +3192,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:skole-eksamen-tilrettelegging",
     "t:eksamen-tid-utvida"
@@ -3238,6 +3273,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -3315,6 +3351,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3395,6 +3432,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3480,6 +3518,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3599,6 +3638,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:egenbetaling-inntektsforhold-oppgave-over",
     "t:eigenbetaling-inntekstforhold-oppgave-over",
@@ -3718,6 +3758,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:bpa"
    ],
@@ -3805,6 +3846,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3893,6 +3935,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3983,6 +4026,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4067,6 +4111,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4165,6 +4210,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4255,6 +4301,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4339,6 +4386,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4422,6 +4470,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -4511,6 +4560,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4605,6 +4655,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -4695,6 +4746,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -4791,6 +4843,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:eining-koordinerande"
    ],
@@ -4874,6 +4927,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Helse- og omsorgstjenester"
@@ -4951,6 +5005,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5033,6 +5088,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -5116,6 +5172,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5200,6 +5257,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5287,6 +5345,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -5376,6 +5435,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5467,6 +5527,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5563,6 +5624,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5645,6 +5707,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5736,6 +5799,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5818,6 +5882,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -5901,6 +5966,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Sosialtjeneste"
@@ -5978,6 +6044,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6072,6 +6139,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:kvalifiseringsprogram",
     "t:egenmelding-fravaer-kvalifiseringsprogram"
@@ -6155,6 +6223,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6239,6 +6308,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6335,6 +6405,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:husbanken-lan"
    ],
@@ -6372,11 +6443,18 @@
    "malgruppe": [
     "Vanskeligstilte og personer med funksjonsnedsettelse"
    ],
-   "hjemmel_tekst": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)",
-   "hjemler": [],
-   "hjemler_uloste": [
-    "«Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)»: kan ikke tolkes til en paragraf"
+   "hjemmel_tekst": "bustøttelova § 14, § 15",
+   "hjemler": [
+    {
+     "kilde": "lov-2012-08-24-64",
+     "eid": "§14"
+    },
+    {
+     "kilde": "lov-2012-08-24-64",
+     "eid": "§15"
+    }
    ],
+   "hjemler_uloste": [],
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "lokalt skjønn",
@@ -6390,7 +6468,7 @@
    "betinget": null,
    "vakter": [],
    "rettet_i_juristrunden": true,
-   "rettet_etter_maling": false,
+   "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
    "rettet_i_nivarunde2": true,
@@ -6400,7 +6478,7 @@
      "kontrollert": false,
      "i_utvalget": true,
      "maling": "hjemmelsrunden 2026-12-24",
-     "grunn": "Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-24)."
+     "grunn": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at ordningen ble lagt til kommunene fra 2020 og lovfestet i bustøttelova § 14 (etablering) og § 15 (tilpasning) («Kommunen kan etter søknad gje tilskot»), ikke Husbankens retningslinjer. Hjemmelen står nå i korpuset, men er ikke målt på nytt."
     },
     "niva": {
      "status": "usikker",
@@ -6415,7 +6493,8 @@
      "maling": "nivårunden 2026-12-25"
     }
    },
-   "hjemmel_usikker": "Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-24).",
+   "hjemmel_usikker": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at ordningen ble lagt til kommunene fra 2020 og lovfestet i bustøttelova § 14 (etablering) og § 15 (tilpasning) («Kommunen kan etter søknad gje tilskot»), ikke Husbankens retningslinjer. Hjemmelen står nå i korpuset, men er ikke målt på nytt.",
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6434,7 +6513,7 @@
    },
    "merknader": [
     "Hjemmelsrunden 2026-12-24 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning.",
-    "Hjemmelen er usikker: Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-24).",
+    "Hjemmelen er usikker: Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at ordningen ble lagt til kommunene fra 2020 og lovfestet i bustøttelova § 14 (etablering) og § 15 (tilpasning) («Kommunen kan etter søknad gje tilskot»), ikke Husbankens retningslinjer. Hjemmelen står nå i korpuset, men er ikke målt på nytt.",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
    "skjema": 40,
@@ -6506,6 +6585,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6598,6 +6678,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6682,6 +6763,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6785,6 +6867,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -6870,6 +6953,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -6962,6 +7046,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:introduksjonsprogram"
    ],
@@ -7051,6 +7136,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -7131,6 +7217,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:norsk-samfunnskunnskap-fritak"
    ],
@@ -7223,6 +7310,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:salgsbevilling-gardssalg",
     "t:alkohol-her-salsoyve-sokje-trykk"
@@ -7317,6 +7405,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -7406,6 +7495,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -7491,6 +7581,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -7579,6 +7670,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -7672,6 +7764,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -7761,6 +7854,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:serveringsbevilling"
    ],
@@ -7846,6 +7940,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:filmfremvisning-konsesjon"
    ],
@@ -7959,6 +8054,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:riving",
     "k:gjennomforingsplan",
@@ -8070,6 +8166,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -8163,6 +8260,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -8256,6 +8354,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -8345,6 +8444,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:ulovlig-tiltak-tips"
    ],
@@ -8440,6 +8540,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:oppstartsmote"
    ],
@@ -8529,6 +8630,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:din-mening-plansake-si"
    ],
@@ -8640,6 +8742,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:seksjonering"
    ],
@@ -8744,6 +8847,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:matrikkelskjema"
    ],
@@ -8840,6 +8944,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -8935,6 +9040,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:matrikkel-grensejustering"
    ],
@@ -9021,6 +9127,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:matrikkel-sammenslaing"
    ],
@@ -9119,6 +9226,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:matrikkel-klarlegging-grense"
    ],
@@ -9199,6 +9307,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:boligspesifikasjon-matrikkel"
    ],
@@ -9286,6 +9395,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -9392,6 +9502,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:eiendomsinformasjon"
    ],
@@ -9473,6 +9584,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:avkjorsel"
    ],
@@ -9572,6 +9684,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -9652,6 +9765,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -9736,6 +9850,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -9826,6 +9941,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Samferdsel"
@@ -9908,6 +10024,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:parkeringsgebyr-klage"
    ],
@@ -10009,6 +10126,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -10124,6 +10242,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:kontrollskjema-tilbakestroymingsvern-vk4",
     "t:tilbakestroymingsvern",
@@ -10239,6 +10358,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -10312,11 +10432,10 @@
    "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
      "i_utvalget": true,
-     "maling": "hjemmelsrunden 2026-12-24",
-     "grunn": "Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-24)."
+     "maling": "hjemmelsrunden 2026-12-24"
     },
     "niva": {
      "status": "usikker",
@@ -10331,7 +10450,8 @@
      "maling": "nivårunden 2026-12-25"
     }
    },
-   "hjemmel_usikker": "Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-24).",
+   "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": "Kontrollert mot åpne kilder 2026-12-25 (presisjon/maling-hjemmel4.json, to juristagenter, begge riktig): Miljødirektoratets kommentarer til forurensningsforskriften kap. 15 (https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/oljeholdig-avlopsvann-kommentarer/); forskrift om kommunens myndighet etter forurensningsloven § 1 legger kap. 15 og 15A til kommunen.",
    "klynger": [
     "t:eksisterande-fettutskiljara-nye"
    ],
@@ -10343,7 +10463,8 @@
     "ptv": []
    },
    "merknader": [
-    "Hjemmelen er usikker: Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-24).",
+    "Hjemmelen er kontrollert mot åpne kilder 2026-12-25 (presisjon/maling-hjemmel4.json, to juristagenter, begge riktig): Miljødirektoratets kommentarer til forurensningsforskriften kap. 15 (https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/oljeholdig-avlopsvann-kommentarer/); forskrift om kommunens myndighet etter forurensningsloven § 1 legger kap. 15 og 15A til kommunen.",
+    "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
    "skjema": 64,
@@ -10441,6 +10562,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Vann, avløp og renovasjon"
@@ -10540,6 +10662,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -10629,6 +10752,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -10727,6 +10851,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:oljetank"
    ],
@@ -10818,6 +10943,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:forurenset-grunn"
    ],
@@ -10905,6 +11031,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -10988,6 +11115,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11068,6 +11196,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11148,6 +11277,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11233,6 +11363,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11316,6 +11447,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:kjoletarn"
    ],
@@ -11415,6 +11547,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -11511,6 +11644,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11611,6 +11745,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11711,6 +11846,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -11807,6 +11943,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:fyrverkeri-handel"
    ],
@@ -11898,6 +12035,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
@@ -11983,6 +12121,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:overnatting-brann",
     "k:store-arrangement-brann"
@@ -12067,6 +12206,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -12147,6 +12287,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:deling-landbruk"
    ],
@@ -12229,6 +12370,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Landbruk"
@@ -12323,6 +12465,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:boplikt-konsesjon"
    ],
@@ -12404,6 +12547,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -12488,6 +12632,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -12522,14 +12667,16 @@
    "malgruppe": [
     "Eiere av vernskog"
    ],
-   "hjemmel_tekst": "skogbrukslova § 12",
+   "hjemmel_tekst": "skogbrukslova § 12; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
    "hjemler": [
     {
      "kilde": "lov-2005-05-27-31",
      "eid": "§12"
     }
    ],
-   "hjemler_uloste": [],
+   "hjemler_uloste": [
+    "«statsforvalterens regionale vernskogforskrift for området (utenfor korpus)»: kan ikke tolkes til en paragraf"
+   ],
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -12553,7 +12700,7 @@
      "kontrollert": false,
      "i_utvalget": false,
      "maling": "hjemmelsrunden 2026-12-24",
-     "grunn": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-24)."
+     "grunn": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at skogbrukslova § 12 bare gir statsforvalteren adgang til forskrift, og at meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften (https://www.landbruksdirektoratet.no/nb/skogbruk/ordninger-for-skogbruk/melde-om-hogst-i-vernskog). Forskriftene er ikke i korpuset, og rettingen er ikke målt på nytt. Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12."
     },
     "niva": {
      "status": "usikker",
@@ -12569,7 +12716,8 @@
      "grunn": "Rettet etter målingen; ikke målt på nytt."
     }
    },
-   "hjemmel_usikker": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-24).",
+   "hjemmel_usikker": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at skogbrukslova § 12 bare gir statsforvalteren adgang til forskrift, og at meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften (https://www.landbruksdirektoratet.no/nb/skogbruk/ordninger-for-skogbruk/melde-om-hogst-i-vernskog). Forskriftene er ikke i korpuset, og rettingen er ikke målt på nytt. Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12.",
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Landbruk"
@@ -12582,7 +12730,7 @@
     "Juristen satte art «tilskudd»; trolig feil.",
     "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset.",
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: «bebyggelse» står ikke i § 12, og loven nevner bare meldeplikt, ikke godkjenning. Ikke målt på nytt.",
-    "Hjemmelen er usikker: Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-24)."
+    "Hjemmelen er usikker: Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at skogbrukslova § 12 bare gir statsforvalteren adgang til forskrift, og at meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften (https://www.landbruksdirektoratet.no/nb/skogbruk/ordninger-for-skogbruk/melde-om-hogst-i-vernskog). Forskriftene er ikke i korpuset, og rettingen er ikke målt på nytt. Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12."
    ],
    "skjema": 26,
    "kommuner_med_skjema": 24
@@ -12661,6 +12809,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -12750,6 +12899,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -12854,6 +13004,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -12949,6 +13100,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -13049,6 +13201,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -13151,6 +13304,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -13255,6 +13409,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -13352,6 +13507,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "t:godkjenning-natur-vald",
     "t:godkjenning-vald"
@@ -13440,6 +13596,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Plan, byggesak og miljø"
@@ -13536,6 +13693,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -13625,6 +13783,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:bibliotek",
     "t:bokkasse"
@@ -13709,6 +13868,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -13807,6 +13967,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:vigsel",
     "k:vigsel-provingsattest"
@@ -13907,6 +14068,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -13987,6 +14149,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -14088,6 +14251,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -14170,6 +14334,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -14260,6 +14425,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Annet"
@@ -14346,6 +14512,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [
     "k:brannfarlige-forhold-bekymring"
    ],
@@ -14437,6 +14604,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -14509,6 +14677,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -14594,6 +14763,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -14666,6 +14836,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -14738,6 +14909,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -14810,6 +14982,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -14882,6 +15055,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -14967,6 +15141,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15040,6 +15215,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15117,6 +15293,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15194,6 +15371,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15270,6 +15448,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15343,6 +15522,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15437,6 +15617,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15510,6 +15691,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15582,6 +15764,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15671,6 +15854,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15748,6 +15932,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15831,6 +16016,7 @@
     }
    },
    "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": null,
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
@@ -15881,11 +16067,10 @@
    "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
-     "status": "usikker",
+     "status": "sikker",
      "kontrollert": false,
      "i_utvalget": false,
-     "maling": "hjemmelsrunden 2026-12-24",
-     "grunn": "De regionale forskriftene om miljøtilskudd er ikke i korpuset; at kommunen er vedtaksmyndighet, kan ikke kontrolleres (hjemmelsrunden 2026-12-24)."
+     "maling": "hjemmelsrunden 2026-12-24"
     },
     "niva": {
      "status": "usikker",
@@ -15900,13 +16085,15 @@
      "maling": "nivårunden 2026-12-25"
     }
    },
-   "hjemmel_usikker": "De regionale forskriftene om miljøtilskudd er ikke i korpuset; at kommunen er vedtaksmyndighet, kan ikke kontrolleres (hjemmelsrunden 2026-12-24).",
+   "hjemmel_usikker": null,
+   "hjemmel_kontrollert_apne_kilder": "Kontrollert mot åpne kilder 2026-12-25 (presisjon/maling-hjemmel4.json, to juristagenter, begge riktig): Landbruksdirektoratets rundskriv 2026/23 kap. 8 (https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/regionalt-miljotilskudd-i-jordbruket-rmp/tilskudd-til-regionalt-miljotilskudd-i-jordbruket--saksbehandling/8.vedtak-og-utbetaling): kommunen fatter vedtak etter statsforvalterens regionale forskrift. Fylkets egen forskrift bør angis per kommune.",
    "klynger": [],
    "ytre_lister": [],
    "ytre_navn": {},
    "merknader": [
     "Juristen: lav sikkerhet. Forskriftene er ikke i korpuset. Vilkårene varierer per fylke, ikke per kommune; modellen har ikke et nivå for regional variasjon.",
-    "Hjemmelen er usikker: De regionale forskriftene om miljøtilskudd er ikke i korpuset; at kommunen er vedtaksmyndighet, kan ikke kontrolleres (hjemmelsrunden 2026-12-24).",
+    "Hjemmelen er kontrollert mot åpne kilder 2026-12-25 (presisjon/maling-hjemmel4.json, to juristagenter, begge riktig): Landbruksdirektoratets rundskriv 2026/23 kap. 8 (https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/regionalt-miljotilskudd-i-jordbruket-rmp/tilskudd-til-regionalt-miljotilskudd-i-jordbruket--saksbehandling/8.vedtak-og-utbetaling): kommunen fatter vedtak etter statsforvalterens regionale forskrift. Fylkets egen forskrift bør angis per kommune.",
+    "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
    "skjema": 7,
@@ -20984,7 +21171,7 @@
   },
   {
    "tema": "Hjemmel som ikke kan kontrolleres i korpuset",
-   "tekst": "Fire mastere har en hjemmel juristagentene ikke kunne kontrollere: oljeholdig avløpsvann (forurensningsforskriften ligger bare som metadata), tilskudd til etablering og tilpasning (Husbankens retningslinjer, ikke forskrift), hogst i vernskog og regionale miljøtilskudd i jordbruket (regionale forskrifter er ikke i korpuset). De står som usikre for hjemmelen selv om lista holder terskelen.",
+   "tekst": "Fire mastere har en hjemmel juristagentene ikke kunne kontrollere: oljeholdig avløpsvann (forurensningsforskriften ligger bare som metadata), tilskudd til etablering og tilpasning (Husbankens retningslinjer, ikke forskrift), hogst i vernskog og regionale miljøtilskudd i jordbruket (regionale forskrifter er ikke i korpuset). De står som usikre for hjemmelen selv om lista holder terskelen. [Nivårunde 2 2026-12-25] De fire er kontrollert mot åpne kilder av to juristagenter (presisjon/maling-hjemmel4.json). Oljeholdig avløpsvann og regionale miljøtilskudd er riktige og står nå som sikre. Tilskudd til etablering og tilpasning er rettet til bustøttelova § 14 og § 15, og vernskog har fått statsforvalterens regionale vernskogforskrift i hjemmelen; begge er rettet etter målingen og står som usikre til de er målt på nytt.",
    "kilde": "hjemmelsrunden"
   },
   {
@@ -21152,9 +21339,9 @@
   },
   "nye_fra_juristrunden": 20,
   "rettet_i_juristrunden": 107,
-  "rettet_etter_maling": 25,
+  "rettet_etter_maling": 26,
   "rettet_i_hjemmelsrunden": 48,
-  "hjemmel_sikker": 173,
+  "hjemmel_sikker": 175,
   "rettet_i_nivarunden": 101,
   "rettet_i_nivarunde2": 52,
   "niva_sikker": 0,
@@ -21184,7 +21371,7 @@
    "ikke_tjeneste": 649
   },
   "lovpalagte_med_skjema": 139,
-  "hjemler_med_node": 361,
+  "hjemler_med_node": 363,
   "hjemler_uloste": 20,
   "storste_ikke_plasserte_klynger": {
    "k:skole-generell": 193,

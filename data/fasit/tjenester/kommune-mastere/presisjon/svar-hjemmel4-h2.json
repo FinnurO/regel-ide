@@ -1,0 +1,34 @@
+{"agent": "H2", "vurderinger": [
+  {"id": "avl-oljeholdig", "svar": "riktig",
+   "begrunnelse": "Forurensningsforskriften kap. 15 krever tillatelse fra kommunen før utslipp av oljeholdig avløpsvann etableres eller økes vesentlig (§§ 15-3 og 15-4), og § 15A-4 gir kommunen adgang til å stille krav til påslipp på offentlig nett. Forskrift 20. desember 2024 nr. 3400 om kommunens myndighet etter forurensningsloven (i kraft 1.1.2025) § 1 gjør kommunen til forurensningsmyndighet etter kap. 15 og kap. 15A. Begge ledd (a og b) er oppfylt. Merknad: kommunen er ikke påslippsmyndighet for virksomheter som har egen tillatelse fra statsforvalteren eller Miljødirektoratet.",
+   "foreslatt_hjemmel": null,
+   "kilder": [
+     {"url": "https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/oljeholdig-avlopsvann-kommentarer/", "hva": "Miljødirektoratets kommentarer til kap. 15: søknadsplikt etter § 15-3, kommunen er forurensningsmyndighet, kommunen kan stille påslippskrav etter § 15A-4"},
+     {"url": "https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/kapittel-15a-kommentarer-paslipp/", "hva": "Miljødirektoratets kommentarer til kap. 15A om påslipp"},
+     {"url": "https://faolex.fao.org/docs/pdf/nor236839.pdf", "hva": "Forskrift om kommunens myndighet etter forurensningsloven, FOR-2024-12-20-3400, i kraft 01.01.2025, omfatter kap. 15 og 15A"}
+   ]},
+  {"id": "bolig-tilskudd", "svar": "feil",
+   "begrunnelse": "Tilskudd til etablering og tilskudd til tilpasning er ikke lenger en Husbank-ordning styrt av Husbankens retningslinjer. Fra 1.1.2020 ble ansvaret lagt til kommunene og midlene innlemmet i rammetilskuddet, og ordningene ble lovfestet i lov om bustøtte og kommunale bustadtilskot (bustøttelova) kap. II, § 14 (tilskot til etablering i eigen bustad for vanskelegstilte) og § 15 (tilskot til tilpassing). Det er kommunen som etter søknad treffer vedtaket. Den angitte hjemmelen peker derfor på en ordning som ikke bærer tjenesten i dag, og den mangler lovhjemmelen som gir kommunen myndigheten.",
+   "foreslatt_hjemmel": "bustøttelova (lov 24. august 2012 nr. 64 om bustøtte og kommunale bustadtilskot) § 14 (tilskot til etablering) og § 15 (tilskot til tilpassing); eventuelt kommunens egne retningslinjer som utfylling",
+   "kilder": [
+     {"url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2016-2017/inns-201617-376l/?all=true", "hva": "Innst. 376 L (2016–2017): endringer i bustøttelova, ansvaret for tilskudd til etablering og tilpasning overføres fra Husbanken til kommunene med nye §§ 14 og 15"},
+     {"url": "https://www.husbanken.no/kommune/startlaan/kommunale-boligtilskudd/veileder-tilskudd-til-etablering/", "hva": "Husbankens veileder for kommunale boligtilskudd: kommunen avgjør om tilskot skal ytes, avslag er enkeltvedtak"},
+     {"url": "https://www.husbanken.no/kommune/startlaan/veileder-tapsdeling/tapsfond/", "hva": "Husbanken: fra 2020 er tilskudd til etablering overført til kommunerammen"}
+   ]},
+  {"id": "lb-vernskog", "svar": "feil",
+   "begrunnelse": "Skogbrukslova § 12 gir bare statsforvalteren hjemmel til å fastsette vernskogforskrift og sier at forskriften kan fastsette meldeplikt; loven selv gir ingen meldeplikt og legger ikke behandlingen av hogstmeldingen til kommunen. Meldeplikten, fristen og at kommunen tar imot og avklarer (godkjenner, setter vilkår for eller nekter) hogsten følger av den regionale vernskogforskriften for det aktuelle området. Forslaget om et nytt tredje ledd i § 12 som lovfester kommunens oppgave, ligger i Prop. 39 L (2026–2027), fremmet 11.12.2026 og ikke vedtatt per desember 2026. Hjemmelen mangler dermed den forskriften som faktisk bærer tjenesten.",
+   "foreslatt_hjemmel": "skogbrukslova § 12 jf. regional forskrift om vernskog fastsatt av statsforvalteren for det aktuelle området (som fastsetter meldeplikt og kommunens behandling av hogstmeldinger)",
+   "kilder": [
+     {"url": "https://www.landbruksdirektoratet.no/nb/skogbruk/vernskog-og-naturfare/1.vernskog-etter-skogbruksloven", "hva": "Landbruksdirektoratet: statsforvalteren gir vernskogforskrift etter § 12, og forskriften kan bestemme meldeplikt"},
+     {"url": "https://www.tingvoll.kommune.no/tjenester/naring-landbruk-og-miljo/skogbruk/hogst-av-tommer/hogst-i-vernskog", "hva": "Kommuneside: meldeplikten følger av statsforvalterens vernskogforskrift, kommunen godkjenner hogsten og kan sette vilkår"},
+     {"url": "https://www.regjeringen.no/no/dokumenter/prop.-39-l-20262027/id3196539/", "hva": "Prop. 39 L (2026–2027) med endring i skogbrukslova § 12 om kommunens oppgaver, fremmet 11.12.2026"},
+     {"url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200586", "hva": "Stortingssaken: proposisjonen er ikke ferdig behandlet"}
+   ]},
+  {"id": "lb-rmp", "svar": "riktig",
+   "begrunnelse": "Regionalt miljøtilskudd i jordbruket er regulert i regionale forskrifter fastsatt av statsforvalteren for hvert fylke (tiltak og satser), supplert av Landbruksdirektoratets instruks for 2023–2027. Landbruksdirektoratet oppgir at det er kommunen som behandler søknadene og fatter vedtak om tilskudd etter de regionale forskriftene, med statsforvalteren som klageinstans. Hjemmelen peker dermed på riktig ordning, og kommunen er vedtaksorgan. Hjemmelen er generisk; i en konkret kommune bør den bli presisert til det aktuelle fylkets forskrift.",
+   "foreslatt_hjemmel": null,
+   "kilder": [
+     {"url": "https://www.landbruksdirektoratet.no/nb/jordbruk/ordninger-for-jordbruk/regionalt-miljotilskudd-rmb", "hva": "Landbruksdirektoratet: kommunen behandler søknadene og fatter vedtak etter de regionale forskriftene, statsforvalteren er klageinstans"},
+     {"url": "https://www.statsforvalteren.no/agder/Landbruk-og-mat/Tilskudd-innen-jordbruk-og-skogbruk/Regionalt-miljoprogram-RMP", "hva": "Statsforvalteren i Agder: ordningen styres av regional forskrift om regionale miljøtilskudd i jordbruket"}
+   ]}
+]}

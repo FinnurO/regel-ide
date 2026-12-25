@@ -894,7 +894,7 @@
    "rettet_i_nivarunde2": true
   },
   "lb-vernskog": {
-   "hjemmel": "skogbrukslova § 12",
+   "hjemmel": "skogbrukslova § 12; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "hjemmel_lokal_forskrift": null,
@@ -906,7 +906,7 @@
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: «bebyggelse» står ikke i § 12, og loven nevner bare meldeplikt, ikke godkjenning. Ikke målt på nytt."
    ],
    "rettet_etter_maling": true,
-   "hjemmel_usikker": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-24).",
+   "hjemmel_usikker": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at skogbrukslova § 12 bare gir statsforvalteren adgang til forskrift, og at meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften (https://www.landbruksdirektoratet.no/nb/skogbruk/ordninger-for-skogbruk/melde-om-hogst-i-vernskog). Forskriftene er ikke i korpuset, og rettingen er ikke målt på nytt. Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12.",
    "betinget": "Bare skog som statsforvalteren har fastsatt som vernskog (skogbrukslova § 12); vilkårene står i den regionale forskriften.",
    "rettet_i_nivarunden": true,
    "formal": "Verne skog som gir vern for annen skog eller mot naturskader (skogbrukslova § 12).",
@@ -1107,16 +1107,17 @@
    "rettet_i_nivarunde2": true
   },
   "bolig-tilskudd": {
-   "hjemmel": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)",
+   "hjemmel": "bustøttelova § 14, § 15",
    "merknader": [
     "Hjemmelsrunden 2026-12-24 (runde 2, enige): ingen hjemmel i korpuset. Boligsosialloven § 6 tredje ledd gir bare bistand til å søke. Distriktsforskriften (2025-04-29-709) er en annen ordning."
    ],
    "rettet_i_hjemmelsrunden": true,
-   "hjemmel_usikker": "Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-24).",
+   "hjemmel_usikker": "Rettet etter målingen mot åpne kilder 2026-12-25: begge juristagentene fant at ordningen ble lagt til kommunene fra 2020 og lovfestet i bustøttelova § 14 (etablering) og § 15 (tilpasning) («Kommunen kan etter søknad gje tilskot»), ikke Husbankens retningslinjer. Hjemmelen står nå i korpuset, men er ikke målt på nytt.",
    "lokal_variasjon": {
     "lokalt_skjonn": "Kommunen avgjør om det skal gis tilskudd og hvor stort det skal være, innenfor rammen fra Husbanken og egne prioriteringer (Husbankens veiledere; ingen rettskrav)."
    },
-   "rettet_i_nivarunde2": true
+   "rettet_i_nivarunde2": true,
+   "rettet_etter_maling": true
   },
   "vigsel": {
    "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3",
@@ -1272,18 +1273,26 @@
    "rettet_i_nivarunden": true
   },
   "avl-oljeholdig": {
-   "hjemmel_usikker": "Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-24).",
+   "hjemmel_usikker": null,
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 7 bokstav e og f",
     "lokalt_skjonn": null
    },
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "hjemmel_kontrollert_apne_kilder": "Kontrollert mot åpne kilder 2026-12-25 (presisjon/maling-hjemmel4.json, to juristagenter, begge riktig): Miljødirektoratets kommentarer til forurensningsforskriften kap. 15 (https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/oljeholdig-avlopsvann-kommentarer/); forskrift om kommunens myndighet etter forurensningsloven § 1 legger kap. 15 og 15A til kommunen.",
+   "merknader": [
+    "Hjemmelen er kontrollert mot åpne kilder 2026-12-25 (presisjon/maling-hjemmel4.json, to juristagenter, begge riktig): Miljødirektoratets kommentarer til forurensningsforskriften kap. 15 (https://www.miljodirektoratet.no/regelverk/forskrifter/forurensningsforskriften/oljeholdig-avlopsvann-kommentarer/); forskrift om kommunens myndighet etter forurensningsloven § 1 legger kap. 15 og 15A til kommunen."
+   ]
   },
   "lb-rmp": {
-   "hjemmel_usikker": "De regionale forskriftene om miljøtilskudd er ikke i korpuset; at kommunen er vedtaksmyndighet, kan ikke kontrolleres (hjemmelsrunden 2026-12-24).",
+   "hjemmel_usikker": null,
    "betinget": "Vilkår og satser fastsettes i statsforvalterens regionale forskrift og varierer mellom fylkene.",
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "hjemmel_kontrollert_apne_kilder": "Kontrollert mot åpne kilder 2026-12-25 (presisjon/maling-hjemmel4.json, to juristagenter, begge riktig): Landbruksdirektoratets rundskriv 2026/23 kap. 8 (https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/regionalt-miljotilskudd-i-jordbruket-rmp/tilskudd-til-regionalt-miljotilskudd-i-jordbruket--saksbehandling/8.vedtak-og-utbetaling): kommunen fatter vedtak etter statsforvalterens regionale forskrift. Fylkets egen forskrift bør angis per kommune.",
+   "merknader": [
+    "Hjemmelen er kontrollert mot åpne kilder 2026-12-25 (presisjon/maling-hjemmel4.json, to juristagenter, begge riktig): Landbruksdirektoratets rundskriv 2026/23 kap. 8 (https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/regionalt-miljotilskudd-i-jordbruket-rmp/tilskudd-til-regionalt-miljotilskudd-i-jordbruket--saksbehandling/8.vedtak-og-utbetaling): kommunen fatter vedtak etter statsforvalterens regionale forskrift. Fylkets egen forskrift bør angis per kommune."
+   ]
   },
   "skole-skolestart": {
    "lokal_variasjon": {
@@ -2280,7 +2289,7 @@
   },
   {
    "tema": "Hjemmel som ikke kan kontrolleres i korpuset",
-   "tekst": "Fire mastere har en hjemmel juristagentene ikke kunne kontrollere: oljeholdig avløpsvann (forurensningsforskriften ligger bare som metadata), tilskudd til etablering og tilpasning (Husbankens retningslinjer, ikke forskrift), hogst i vernskog og regionale miljøtilskudd i jordbruket (regionale forskrifter er ikke i korpuset). De står som usikre for hjemmelen selv om lista holder terskelen.",
+   "tekst": "Fire mastere har en hjemmel juristagentene ikke kunne kontrollere: oljeholdig avløpsvann (forurensningsforskriften ligger bare som metadata), tilskudd til etablering og tilpasning (Husbankens retningslinjer, ikke forskrift), hogst i vernskog og regionale miljøtilskudd i jordbruket (regionale forskrifter er ikke i korpuset). De står som usikre for hjemmelen selv om lista holder terskelen. [Nivårunde 2 2026-12-25] De fire er kontrollert mot åpne kilder av to juristagenter (presisjon/maling-hjemmel4.json). Oljeholdig avløpsvann og regionale miljøtilskudd er riktige og står nå som sikre. Tilskudd til etablering og tilpasning er rettet til bustøttelova § 14 og § 15, og vernskog har fått statsforvalterens regionale vernskogforskrift i hjemmelen; begge er rettet etter målingen og står som usikre til de er målt på nytt.",
    "kilde": "hjemmelsrunden"
   },
   {
