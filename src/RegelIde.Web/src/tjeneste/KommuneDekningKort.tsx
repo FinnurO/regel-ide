@@ -53,8 +53,10 @@ export function KommuneDekningKort({ masterId }: { masterId: string }) {
             {d.myndighetskilde && <Tag data-size="sm" data-color="neutral">{MYNDIGHETSKILDE_TEKST[d.myndighetskilde] ?? d.myndighetskilde}</Tag>}
           </div>
           <Metatekst as="div" style={{ marginBottom: '0.5rem' }}>
-            Masteren gjelder alle {d.kommunerIAlt} kommunene. {d.instanser.length} har en egen instans, og {d.foreslatte.length} har skjema som er
-            foreslått koblet ({d.ventendeForslag} forslag venter i køen).
+            Masteren gjelder alle {d.kommunerIAlt} kommunene. {d.instanser.length} har en egen instans
+            {d.foreslatte.length > 0 || d.ventendeForslag > 0
+              ? <>, og {d.foreslatte.length} har skjema som er foreslått koblet ({d.ventendeForslag} forslag venter i køen).</>
+              : <>. Ingen skjema venter på en avgjørelse.</>}
             {d.lokalForskriftHjemmel && <> Hjemmel for lokal forskrift: {d.lokalForskriftHjemmel}.</>}
             {d.lokalPrisHjemmel && <> Lokal pris: {d.lokalPrisHjemmel}{d.lokalPrisForm ? ` (${d.lokalPrisForm})` : ''}.</>}
           </Metatekst>

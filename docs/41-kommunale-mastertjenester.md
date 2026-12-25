@@ -126,6 +126,24 @@ forskrift, formål, resultat, målgruppe og merknader (lokalt skjønn, betinget 
 uendret, fordi skjemakoblingen fortsatt er under terskelen; avvik endres for postene som er koblet på nytt (§6). Kjøringen mot
 testkopien er ikke gjort: disken hadde under 10 GB ledig (CLAUDE.md §25). Testen `Den_ekte_fasitfila_leses...` leser den nye fasitfila.
 
+[Ny, skjemarunden 2026-12-25] Kjøringen mot en fersk testkopi av den delte basen etter skjemarunden, med skjemakoblingen over terskelen
+(`kommune-mastere/kjoring-testkopi/skjemarunden/`). Migrasjonen `20261224213801_ForslagErstattet` (status «Erstattet») ble kjørt ved
+oppstart. Mastere: 213 uendrede (nivårunden var allerede importert). Instanser, modus kobling: 10 181 skjema tildelt, 7 991 nye
+instanser, 321 eksisterende (fra avvikene) brukt, 11 485 nye koblinger, 303 kommuner med instans fra skjema; 10 143 ventende forslag
+erstattet (9 657 fra denne regelen og 486 fra skjemareglene i docs/17 §12 for samme skjema og master), 1 787 trukket fordi regelen ikke
+lenger gir dem, ingen avvist av et menneske, ingen hull; kontroll 0 nye og 11 485 koblinger som fantes. Avvik: 1 740 uendrede. 37
+forslag fra skjemareglene venter fortsatt, der den regelen gir en annen master enn denne (et menneske avgjør). Kontrollen i basen etterpå:
+9 105 instanser, ingen dubletter per master og kommune, alle eid av en kommune, ingen kobling til en annen kommunes instans, 315
+instanser har både avvik og skjema (én instans), og nettsidens tall per kommune er like basens.
+
+**Kallrekkefølgen mot den delte basen** (av koordinatoren etter fletting; API mot `regelide`, hvert kall som tørrkjøring, `skriv=true` og
+kontroll):
+1. Migrasjonen `20261224213801_ForslagErstattet` (API-et kjører den ved oppstart).
+2. `POST /api/kommunetjenester/mastere` (ventet: 0 nye, 0 oppdaterte, 213 uendrede).
+3. `POST /api/kommunetjenester/instanser` (ventet: som over; tallene kan avvike hvis basen har endret seg).
+4. `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` (ventet: 1 740 uendrede).
+5. Nettsiden: `python nettside/tools/eksporter-kommunetjenester.py` (leser bare repoet).
+
 ## 6. Lokale regler fra kommunenes egne nettsider
 
 Biblioteket (forarbeid 2026-12-24, skrapeagent) har 3 881 poster fra 327 kommuner: 1 427 forskrifter, 1 367 gebyrregulativ, 585 vedtekter,
@@ -252,10 +270,11 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - [Ny, hjemmelsrunden 2026-12-24] Fire mastere har hjemmel som ikke kan kontrolleres i korpuset (oljeholdig avløpsvann, tilskudd til
   etablering og tilpasning, hogst i vernskog, regionale miljøtilskudd). Inkurien i barnehageloven om kommunens forskrift om pedagogisk
   bemanning kan ikke kontrolleres i korpuset. Om kommunens vedtak om eiendomsskatt er forskrift, er uklart.
-- [Ny, skjemarunden 2026-12-24] Ti uklarheter fra skjemarunden står i fasitfila med `kilde: skjemarunden`: VA-gebyr og vannmåler (kjent
+- [Ny, skjemarunden 2026-12-24] Elleve uklarheter fra skjemarunden står i fasitfila med `kilde: skjemarunden`: VA-gebyr og vannmåler (kjent
   feil fra målingen), TT-ordningen (kjent feil), arbeidsvarsling, tilbud uten master (matombringing, trygghetsalarm, dag- og
   arbeidstilbud, salg av kommunale boliger og leie-til-eie, spørretime, forsøpling), melding om tiltak unntatt søknadsplikt, tilsyn og
-  prøver, «norm om bemanning», motorferdsel i verneområder, samleskjema med flere mulige mål og tre spørsmål om tilleggstypene.
+  prøver, «norm om bemanning», motorferdsel i verneområder, samleskjema med flere mulige mål, vertskommune (fem skjema som gjelder flere kommuner, men bare gir
+  instans hos kommunen som har skjemaet; ingen avvik har utfører ennå) og tre spørsmål om tilleggstypene.
 - Hjemmelen i biblioteket over lokale forskrifter er utledet fra tittelen og er ikke sikker (6 av 31 bekreftet); for sykehjemsforskrifter
   er den sannsynligvis feil. Tre eldre lokale forskrifter i utvalget kan være erstattet.
 - [Ny, nivårunden 2026-12-24] Tre bindende nivåer står mot lovteksten eller målingen, uendret til prosjekteieren avgjør: ulovlighetsoppfølging

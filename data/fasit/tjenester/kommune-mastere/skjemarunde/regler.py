@@ -858,6 +858,10 @@ UKLARHETER = [
     U("Motorferdsel i verneområder", "Søknader etter verneforskriften behandles av verneområdestyret, ikke av kommunen. Står utildelt."),
     U("Samleskjema", "Generelle høringsskjema (ikke bare planer), samleskjema i voksenopplæringen (norsk og samfunnskunnskap eller grunnskole "
       "for voksne) og generelle meldeskjema for arrangement (brann, areal, skjenking) har flere mulige mål og står utildelt."),
+    U("Vertskommune", "Fem tildelte skjema gjelder flere kommuner, men ligger hos vertskommunen (motorferdsel i Ringebu og Sør-Fron, "
+      "eiendomsskatt i Lillesand og Birkenes, interkommunalt planprogram i Tønsberg og Færder m.fl.). Instansen eies av kommunen som har "
+      "skjemaet; den andre kommunen får ingen instans fra skjemaet. Ingen avvik har utfører (utfort_av) ennå, så vertskommunen som utfører "
+      "er ikke registrert."),
     U("Tilleggstypene", "Foreldreveiledningskurs står både på tl-familiens-hus og tl-pamelding. Stipend til helsefagstudenter med bindingstid "
       "står på tl-rekruttering, men er rekruttering av framtidige ansatte. Tilskudd til sosiale entreprenører står utildelt (barn og unge?)."),
 ]
