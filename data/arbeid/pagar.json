@@ -6,34 +6,35 @@
  "merknad": "Statusen oppdateres når arbeidet er flettet. Da flytter det til «Hva som er gjort».",
  "arbeid": [
   {
-   "id": "p-variasjonsniva",
-   "tema": "Kommunenes tjenester",
-   "startet": "2026-12-25",
-   "tittel": "Variasjonsnivået for kommunetjenestene",
-   "beskrivelse": "Variasjonsnivået sier om vilkårene for en kommunetjeneste er like i hele landet, gir kommunen et skjønn eller kan ha en lokal forskrift. Det ble målt til 0,85 (51 av 60) og holdt ikke terskelen. Nivåene er rettet mot lovteksten og åpne kilder og målt på nytt til 0,95 (57 av 60). Endringen venter på fletting.",
-   "relatert": {
-    "tekst": "Kommunenes tjenester",
-    "sti": "kommunetjenester/"
-   }
-  },
-  {
-   "id": "p-fksf-oppfolging",
+   "id": "p-fk-maling",
    "tema": "Fylkeskommunenes og statsforvalternes tjenester",
    "startet": "2026-12-25",
-   "tittel": "Oppfølging av fylkeskommunenes og statsforvalternes tjenester",
-   "beskrivelse": "Uklarhetene fra byggesaken følges opp. Tjenesten for skilting på fylkesveg flyttes fra fylkeskommunene til Statens vegvesen (skiltforskriften § 29 nr. 1).",
-   "relatert": {
-    "tekst": "Fylkeskommunenes og statsforvalternes tjenester",
-    "sti": "gruppetjenester/"
-   }
+   "tittel": "Ny måling av fylkeskommunenes skjemakobling, og kontroll av det som er rettet",
+   "beskrivelse": "Fylkeskommunenes skjemakobling var rett under terskelen. Feilene er rettet, og et nytt utvalg måles av to nye juristagenter. Tjenester som er rettet etter en måling, kontrolleres mot korpuset og åpne kilder før de kan bli sikre.",
+   "relatert": [
+    612,
+    613
+   ]
   },
   {
-   "id": "p-kh04",
-   "tema": "Skjema",
+   "id": "p-forurensningsforskriften",
+   "tema": "Rettskildene",
    "startet": "2026-12-25",
-   "tittel": "Proveniensen for lagrede KI-svar",
-   "beskrivelse": "En ny kjøring uten KI-kall skal ikke skrive om hvilken modell som laget et lagret svar. I dag gjør den det, og da blir kjøringen ikke-idempotent og proveniensen feil.",
-   "relatert": []
+   "tittel": "Forurensningsforskriften i korpuset",
+   "beskrivelse": "Forskriften mangler fordi importen feilet. Uten den står mange av statsforvalternes skjema og noen tjenester med usikker hjemmel. Den hentes fra Lovdatas åpne datasett for sentrale forskrifter (NLOD 2.0), som allerede er lastet ned.",
+   "relatert": [
+    609
+   ]
+  },
+  {
+   "id": "p-lokale-regler",
+   "tema": "Kommunenes tjenester",
+   "startet": "2026-12-25",
+   "tittel": "Feilkoblinger i biblioteket over lokale regler",
+   "beskrivelse": "Juristene fant lokale forskrifter koblet til feil tjeneste, for eksempel vinterforskrifter koblet til ulovlighetsoppfølging og gebyrforskrifter koblet som lokal forskrift. Hele mønstre rettes, og koblingen måles på nytt.",
+   "relatert": [
+    613
+   ]
   }
  ]
 }

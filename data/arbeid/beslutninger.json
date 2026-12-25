@@ -1,164 +1,372 @@
 {
-  "_kilde": "Håndskrevet. Beslutningene er hentet fra docs/40, docs/41, docs/42 og docs/09 §62, PR-ene som er lenket, og prosjekteierens avgjørelser 2026-12-25. Ingen personnavn.",
-  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
-  "_vedlikehold": "Legg til en beslutning når den er tatt. `tatt_av` er «prosjekteieren» eller «modelleringen (KI-agent og juristagent)». En beslutning som erstattes, får `erstattet_av` med id-en til den nye og blir stående. Kjør nettside/tools/eksporter-arbeidslogg.py etterpå; skriptet kontrollerer feltene og at det ikke står personnavn eller e-postadresser her.",
-  "oppdatert": "2026-12-25",
-  "hvem": {
-    "prosjekteieren": "Den som eier prosjektet og avgjør retningen. Et menneske.",
-    "modelleringen (KI-agent og juristagent)": "KI-agenten som modellerer, og juristagenten (også KI) som angriper forslaget før det legges fram. Valgene står til prosjekteieren eventuelt overprøver dem."
-  },
-  "beslutninger": [
+ "_kilde": "Håndskrevet. Beslutningene er hentet fra docs/40, docs/41, docs/42 og docs/09 §62, PR-ene som er lenket, og prosjekteierens avgjørelser 2026-12-25. Ingen personnavn.",
+ "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
+ "_vedlikehold": "Legg til en beslutning når den er tatt. `tatt_av` er «prosjekteieren» eller «modelleringen (KI-agent og juristagent)». En beslutning som erstattes, får `erstattet_av` med id-en til den nye og blir stående. Kjør nettside/tools/eksporter-arbeidslogg.py etterpå; skriptet kontrollerer feltene og at det ikke står personnavn eller e-postadresser her.",
+ "oppdatert": "2026-12-25",
+ "hvem": {
+  "prosjekteieren": "Den som eier prosjektet og avgjør retningen. Et menneske.",
+  "modelleringen (KI-agent og juristagent)": "KI-agenten som modellerer, og juristagenten (også KI) som angriper forslaget før det legges fram. Valgene står til prosjekteieren eventuelt overprøver dem."
+ },
+ "beslutninger": [
+  {
+   "id": "b-veiskilt",
+   "dato": "2026-12-25",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Tjenesten for skilting på fylkesveg flyttes fra fylkeskommunene til Statens vegvesen.",
+   "begrunnelse": "Skiltforskriften § 29 nr. 1 legger skiltmyndigheten for fylkesveg til Statens vegvesen, og korpuset har ingen forskrift som gir den til fylkeskommunen. Hjemmelen var ikke usikker, men lagt til feil aktør.",
+   "kilder": [
     {
-      "id": "b-veiskilt", "dato": "2026-12-25", "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Tjenesten for skilting på fylkesveg flyttes fra fylkeskommunene til Statens vegvesen.",
-      "begrunnelse": "Skiltforskriften § 29 nr. 1 legger skiltmyndigheten for fylkesveg til Statens vegvesen, og korpuset har ingen forskrift som gir den til fylkeskommunen. Hjemmelen var ikke usikker, men lagt til feil aktør.",
-      "kilder": [{"tekst": "docs/42 §9", "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#9-uklarheter"}],
-      "pr": [607]
-    },
-    {
-      "id": "b-korpushull", "dato": "2026-12-25", "tema": "Rettskildene",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Rettskilder som mangler i korpuset, hentes fra åpne kilder.",
-      "begrunnelse": "Uten kilden kan ikke hjemmelen kontrolleres, og den står da som usikker. Det som bare finnes på lovdata.no eller på et nettsted som stenger for automatisk henting, er ikke hentet, og grunnen står ved kilden.",
-      "kilder": [{"tekst": "docs/42 §9", "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#9-uklarheter"}, {"tekst": "Proveniens for de hentede dokumentene", "sti": "data/kilder/raw-statlig/README.md"}],
-      "pr": [607]
-    },
-    {
-      "id": "b-ks", "dato": "2026-12-25", "tema": "Aktører",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "KS – Kommunesektorens organisasjon er aktør i katalogen, der en lov eller forskrift i korpuset nevner KS.",
-      "begrunnelse": "Lovtekst nevner KS, blant annet ved tvisteløsning mellom NAV og kommunen. KS er en organisasjon og ikke en myndighet, så KS får navneformer og tagger der teksten nevner KS, men ingen myndighet i modellen.",
-      "kilder": [{"tekst": "docs/40 §12", "sti": "docs/40-skjema-aktor-hjemmel.md#12-ks--kommunesektorens-organisasjon-prosjekteierens-avgjørelse-2026-12-25"}],
-      "pr": [606]
-    },
-    {
-      "id": "b-iks", "dato": "2026-12-25", "tema": "Kommunenes tjenester",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Interkommunale selskaper vises bare som kilde, ikke som lokale avvik på kommunenes tjenester.",
-      "begrunnelse": "Reglene fra selskapene målte 0,38: bare 23 av 60 var en reell regel som var koblet til riktig tjeneste. Prislister og gebyrer havnet ofte på feil tjeneste.",
-      "kilder": [{"tekst": "docs/41 §6.2", "sti": "docs/41-kommunale-mastertjenester.md#62-iks-bare-som-kilde-prosjekteierens-avgjørelse-2026-12-25"}],
-      "pr": [605]
-    },
-    {
-      "id": "b-oslo", "dato": "2026-12-25", "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Oslo kommune er med både i kommunegruppen og i fylkeskommunegruppen.",
-      "begrunnelse": "Oslo kommune har både kommunens og fylkeskommunens oppgaver (kommuneloven § 3-1 første ledd). Det er ikke et nytt forvaltningsnivå, og Oslo arver ikke alle fylkeskommunens kompetanser i hele lovverket.",
-      "kilder": [{"tekst": "docs/42 §2 punkt 8", "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"}],
-      "pr": [605]
-    },
-    {
-      "id": "b-klage", "dato": "2026-12-25", "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "Klage til statsforvalteren er en handling under tjenesten til den som fattet vedtaket, ikke en egen tjeneste. Unntaket er saker der statsforvalteren selv er første instans.",
-      "begrunnelse": "Klagen gjelder det samme vedtaket som første instans fattet. Som egne tjenester ville de 20 klageoppgavene ha gjort statsforvalterens tjenester til cirka 54 i stedet for 34.",
-      "kilder": [{"tekst": "docs/42 §2 punkt 1", "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"}],
-      "pr": [604]
-    },
-    {
-      "id": "b-mot-kommunene", "dato": "2026-12-25", "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "Tjenester mot kommunene, som tilsyn og lovlighetskontroll, telles for seg.",
-      "begrunnelse": "Målgruppen er kommunene, ikke innbyggere og virksomheter. Tallet på tjenester for innbyggere og virksomheter blir da ikke blandet med det statsforvalteren gjør overfor kommunene.",
-      "kilder": [{"tekst": "docs/42 §2 punkt 2", "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"}],
-      "pr": [604]
-    },
-    {
-      "id": "b-loyve", "dato": "2026-12-25", "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "Et løyve er en plikt når søkeren har rett på det når vilkårene er oppfylt, og en kompetanse når myndigheten har fritt skjønn.",
-      "begrunnelse": "Det som avgjør, er om loven gir søkeren et krav, ikke hva tjenesten heter. Kompetansene telles for seg.",
-      "kilder": [{"tekst": "docs/42 §2 punkt 3", "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"}],
-      "pr": [604]
-    },
-    {
-      "id": "b-sentralisert", "dato": "2026-12-25", "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "En oppgave som er lagt til ett eller noen få statsforvalterembeter for hele landet, får én tjeneste, og bare de embetene får en instans.",
-      "begrunnelse": "Et annet embete som publiserer det samme skjemaet, er ikke den som har oppgaven.",
-      "kilder": [{"tekst": "docs/42 §2 punkt 6", "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"}],
-      "pr": [604]
-    },
-    {
-      "id": "b-dublett", "dato": "2026-12-25", "tema": "Begreper",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "To begreper er en dublett bare når de har samme eier og samme ord og står i samme rettskilde.",
-      "begrunnelse": "Det er den samme regelen som taggingen bruker for å knytte et ord i loven til registeret. Om dubletter også skal gjelde på tvers av rettskilder, er et åpent spørsmål.",
-      "kilder": [{"tekst": "docs/39 §10", "sti": "docs/39-tagging-alle-lag.md"}],
-      "pr": [599]
-    },
-    {
-      "id": "b-presisjon-forst", "dato": "2026-12-24", "tema": "Kommunenes tjenester",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "Et skjema som ikke sikkert hører til én tjeneste, står utildelt med grunnen i stedet for å bli koblet til den mest sannsynlige.",
-      "begrunnelse": "Ingen gjettede verdier: en feil kobling er verre enn et synlig hull. 5 075 av 15 256 kommuneskjema står derfor utildelt.",
-      "kilder": [{"tekst": "docs/41 §4", "sti": "docs/41-kommunale-mastertjenester.md#4-fasitfila-og-reglene"}],
-      "pr": [600]
-    },
-    {
-      "id": "b-kommunemaster", "dato": "2026-12-24", "tema": "Kommunenes tjenester",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Kommunale tjenester beskrives som én felles tjeneste for hele kommunegruppen, med det lokale som avvik. Kommunenes egne tilleggstjenester grupperes på tvers av kommunene og merkes som frivillige («ikke lovpålagt»).",
-      "begrunnelse": "De lovpålagte tjenestene har i prinsippet samme formål og resultat i hele landet. Det som varierer, er vilkårene. En kommune får derfor en egen instans bare der den har skjema, en lokal forskrift eller et annet avvik, og en kommune uten instans er ikke et hull.",
-      "kilder": [{"tekst": "docs/41 §1 og §2", "sti": "docs/41-kommunale-mastertjenester.md#2-bindende-valg-prosjekteieren-og-koordinatoren-2026-12-24"}],
-      "pr": [592]
-    },
-    {
-      "id": "b-ikke-lovdata", "dato": "2026-12-24", "tema": "Kommunenes tjenester",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Lokale forskrifter hentes aldri fra lovdata.no. Bare kommunenes egne sider og andre åpne kilder brukes.",
-      "begrunnelse": "Brukeravtalen til Lovdata forbyr massenedlasting. Biblioteket over lokale regler er derfor bygget fra kommunenes egne nettsider, og juristagentene kontrollerer mot kommunens egen side.",
-      "kilder": [{"tekst": "docs/41 §2 punkt 2 og §6", "sti": "docs/41-kommunale-mastertjenester.md#6-lokale-regler-fra-kommunenes-egne-nettsider"}, {"tekst": "Proveniens", "sti": "data/kilder/raw-statlig/README.md"}],
-      "pr": [592]
-    },
-    {
-      "id": "b-mulig-lokal-regel", "dato": "2026-12-24", "tema": "Kommunenes tjenester",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "En lokal regel fra kommunens nettsider vises som «mulig lokal regel» med «gyldighet ikke kontrollert» til den er målt sikker. Bare tittel, lenke, hjemmel og status publiseres, ikke teksten.",
-      "begrunnelse": "Gyldigheten er ikke kontrollert mot kunngjøringen. Etter målingen står 231 lokale forskrifter med Lovdata-id fra kommunens egen lenke som sikre.",
-      "kilder": [{"tekst": "docs/41 §2 punkt 5", "sti": "docs/41-kommunale-mastertjenester.md#2-bindende-valg-prosjekteieren-og-koordinatoren-2026-12-24"}],
-      "pr": [592, 593, 603]
-    },
-    {
-      "id": "b-begrepsutkast", "dato": "2026-12-24", "tema": "Begreper",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Begrepene som taggingen fant i definisjonsbestemmelsene, publiseres i begrepsregisteret, merket «maskinelt foreslått», når presisjonen er målt.",
-      "begrunnelse": "Det maskinelle vises i sammenheng med den målte presisjonen, i stedet for å vente på at et menneske har godkjent over 4 000 begreper.",
-      "kilder": [{"tekst": "docs/39 §9", "sti": "docs/39-tagging-alle-lag.md"}],
-      "pr": [587]
-    },
-    {
-      "id": "b-ki-hjemmel", "dato": "2026-12-23", "tema": "Skjema",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "Hjemmel som KI har foreslått for et skjema, publiseres aldri som sikker. Sikker hjemmel kommer bare fra regler som juristagenten har gitt eller bekreftet.",
-      "begrunnelse": "Juristagenten fant at bare 0,58 og 0,42 av KI-forslagene var riktige, og ingen delmengde nådde målet.",
-      "kilder": [{"tekst": "docs/40 §4", "sti": "docs/40-skjema-aktor-hjemmel.md#4-terskelen"}],
-      "pr": [583]
-    },
-    {
-      "id": "b-terskel", "dato": "2026-12-23", "tema": "Målingene",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Et maskinelt forslag står som «sikkert» bare når presisjonen er minst 0,9 og nedre grense i Wilson-intervallet (95 %) er minst 0,8.",
-      "begrunnelse": "Kravet til nedre grense hindrer at et lite utvalg med flaks gir «sikker». Under terskelen står forslaget som usikkert eller mulig, med grunnen.",
-      "kilder": [{"tekst": "docs/40 §4", "sti": "docs/40-skjema-aktor-hjemmel.md#4-terskelen"}, {"tekst": "Presisjonsregisteret", "sti": "data/fasit/presisjon.json"}],
-      "pr": [583]
-    },
-    {
-      "id": "b-malemetode", "dato": "2026-12-24", "tema": "Målingene",
-      "tatt_av": "modelleringen (KI-agent og juristagent)",
-      "beslutning": "Presisjonen måles av to uavhengige juristagenter på et tilfeldig utvalg med fast frø. De ser ikke modellens begrunnelser. Et svar er riktig bare når begge sier riktig, og usikker teller som feil.",
-      "begrunnelse": "Det gir et forsiktig tall: tvil trekker presisjonen ned i stedet for å forsvinne. Juristagentene er KI, ikke mennesker, og det står ved hvert tall.",
-      "kilder": [{"tekst": "docs/41 §7", "sti": "docs/41-kommunale-mastertjenester.md#7-presisjonen"}, {"tekst": "Presisjonsregisteret", "sti": "data/fasit/presisjon.json"}],
-      "pr": [593, 597, 600, 603, 604]
-    },
-    {
-      "id": "b-ki-sporet", "dato": "2026-12-07", "tema": "Målingene",
-      "tatt_av": "prosjekteieren",
-      "beslutning": "Det maskinelle vises i «KI-sporet» med målt presisjon. Bare et menneske flytter noe til «Kvalitetssikret».",
-      "begrunnelse": "Én modell med to linser: KI-sporet viser alt i sammenheng, også forslagene, og «Kvalitetssikret» viser bare det et menneske har godkjent, med hullene synlige.",
-      "kilder": [{"tekst": "docs/09 §62", "sti": "docs/09-design-konvensjoner.md#62-ki-sporet-og-kvalitetssikret-prosjekteierens-avgjørelser-2026-12-07"}],
-      "pr": []
+     "tekst": "docs/42 §9",
+     "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#9-uklarheter"
     }
-  ]
+   ],
+   "pr": [
+    607
+   ]
+  },
+  {
+   "id": "b-korpushull",
+   "dato": "2026-12-25",
+   "tema": "Rettskildene",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Rettskilder som mangler i korpuset, hentes fra åpne kilder.",
+   "begrunnelse": "Uten kilden kan ikke hjemmelen kontrolleres, og den står da som usikker. Det som bare finnes på lovdata.no eller på et nettsted som stenger for automatisk henting, er ikke hentet, og grunnen står ved kilden.",
+   "kilder": [
+    {
+     "tekst": "docs/42 §9",
+     "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#9-uklarheter"
+    },
+    {
+     "tekst": "Proveniens for de hentede dokumentene",
+     "sti": "data/kilder/raw-statlig/README.md"
+    }
+   ],
+   "pr": [
+    607
+   ]
+  },
+  {
+   "id": "b-ks",
+   "dato": "2026-12-25",
+   "tema": "Aktører",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "KS – Kommunesektorens organisasjon er aktør i katalogen, der en lov eller forskrift i korpuset nevner KS.",
+   "begrunnelse": "Lovtekst nevner KS, blant annet ved tvisteløsning mellom NAV og kommunen. KS er en organisasjon og ikke en myndighet, så KS får navneformer og tagger der teksten nevner KS, men ingen myndighet i modellen.",
+   "kilder": [
+    {
+     "tekst": "docs/40 §12",
+     "sti": "docs/40-skjema-aktor-hjemmel.md#12-ks--kommunesektorens-organisasjon-prosjekteierens-avgjørelse-2026-12-25"
+    }
+   ],
+   "pr": [
+    606
+   ]
+  },
+  {
+   "id": "b-iks",
+   "dato": "2026-12-25",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Interkommunale selskaper vises bare som kilde, ikke som lokale avvik på kommunenes tjenester.",
+   "begrunnelse": "Reglene fra selskapene målte 0,38: bare 23 av 60 var en reell regel som var koblet til riktig tjeneste. Prislister og gebyrer havnet ofte på feil tjeneste.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §6.2",
+     "sti": "docs/41-kommunale-mastertjenester.md#62-iks-bare-som-kilde-prosjekteierens-avgjørelse-2026-12-25"
+    }
+   ],
+   "pr": [
+    605
+   ]
+  },
+  {
+   "id": "b-oslo",
+   "dato": "2026-12-25",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Oslo kommune er med både i kommunegruppen og i fylkeskommunegruppen.",
+   "begrunnelse": "Oslo kommune har både kommunens og fylkeskommunens oppgaver (kommuneloven § 3-1 første ledd). Det er ikke et nytt forvaltningsnivå, og Oslo arver ikke alle fylkeskommunens kompetanser i hele lovverket.",
+   "kilder": [
+    {
+     "tekst": "docs/42 §2 punkt 8",
+     "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"
+    }
+   ],
+   "pr": [
+    605
+   ]
+  },
+  {
+   "id": "b-klage",
+   "dato": "2026-12-25",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Klage til statsforvalteren er en handling under tjenesten til den som fattet vedtaket, ikke en egen tjeneste. Unntaket er saker der statsforvalteren selv er første instans.",
+   "begrunnelse": "Klagen gjelder det samme vedtaket som første instans fattet. Som egne tjenester ville de 20 klageoppgavene ha gjort statsforvalterens tjenester til cirka 54 i stedet for 34.",
+   "kilder": [
+    {
+     "tekst": "docs/42 §2 punkt 1",
+     "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"
+    }
+   ],
+   "pr": [
+    604
+   ]
+  },
+  {
+   "id": "b-mot-kommunene",
+   "dato": "2026-12-25",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Tjenester mot kommunene, som tilsyn og lovlighetskontroll, telles for seg.",
+   "begrunnelse": "Målgruppen er kommunene, ikke innbyggere og virksomheter. Tallet på tjenester for innbyggere og virksomheter blir da ikke blandet med det statsforvalteren gjør overfor kommunene.",
+   "kilder": [
+    {
+     "tekst": "docs/42 §2 punkt 2",
+     "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"
+    }
+   ],
+   "pr": [
+    604
+   ]
+  },
+  {
+   "id": "b-loyve",
+   "dato": "2026-12-25",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Et løyve er en plikt når søkeren har rett på det når vilkårene er oppfylt, og en kompetanse når myndigheten har fritt skjønn.",
+   "begrunnelse": "Det som avgjør, er om loven gir søkeren et krav, ikke hva tjenesten heter. Kompetansene telles for seg.",
+   "kilder": [
+    {
+     "tekst": "docs/42 §2 punkt 3",
+     "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"
+    }
+   ],
+   "pr": [
+    604
+   ]
+  },
+  {
+   "id": "b-sentralisert",
+   "dato": "2026-12-25",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "En oppgave som er lagt til ett eller noen få statsforvalterembeter for hele landet, får én tjeneste, og bare de embetene får en instans.",
+   "begrunnelse": "Et annet embete som publiserer det samme skjemaet, er ikke den som har oppgaven.",
+   "kilder": [
+    {
+     "tekst": "docs/42 §2 punkt 6",
+     "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md#2-bindende-avgjørelser-koordinatoren-2026-12-25"
+    }
+   ],
+   "pr": [
+    604
+   ]
+  },
+  {
+   "id": "b-dublett",
+   "dato": "2026-12-25",
+   "tema": "Begreper",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "To begreper er en dublett bare når de har samme eier og samme ord og står i samme rettskilde.",
+   "begrunnelse": "Det er den samme regelen som taggingen bruker for å knytte et ord i loven til registeret. Om dubletter også skal gjelde på tvers av rettskilder, er et åpent spørsmål.",
+   "kilder": [
+    {
+     "tekst": "docs/39 §10",
+     "sti": "docs/39-tagging-alle-lag.md"
+    }
+   ],
+   "pr": [
+    599
+   ]
+  },
+  {
+   "id": "b-presisjon-forst",
+   "dato": "2026-12-24",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Et skjema som ikke sikkert hører til én tjeneste, står utildelt med grunnen i stedet for å bli koblet til den mest sannsynlige.",
+   "begrunnelse": "Ingen gjettede verdier: en feil kobling er verre enn et synlig hull. 5 075 av 15 256 kommuneskjema står derfor utildelt.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §4",
+     "sti": "docs/41-kommunale-mastertjenester.md#4-fasitfila-og-reglene"
+    }
+   ],
+   "pr": [
+    600
+   ]
+  },
+  {
+   "id": "b-kommunemaster",
+   "dato": "2026-12-24",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Kommunale tjenester beskrives som én felles tjeneste for hele kommunegruppen, med det lokale som avvik. Kommunenes egne tilleggstjenester grupperes på tvers av kommunene og merkes som frivillige («ikke lovpålagt»).",
+   "begrunnelse": "De lovpålagte tjenestene har i prinsippet samme formål og resultat i hele landet. Det som varierer, er vilkårene. En kommune får derfor en egen instans bare der den har skjema, en lokal forskrift eller et annet avvik, og en kommune uten instans er ikke et hull.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §1 og §2",
+     "sti": "docs/41-kommunale-mastertjenester.md#2-bindende-valg-prosjekteieren-og-koordinatoren-2026-12-24"
+    }
+   ],
+   "pr": [
+    592
+   ]
+  },
+  {
+   "id": "b-ikke-lovdata",
+   "dato": "2026-12-24",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Lokale forskrifter hentes aldri fra lovdata.no. Bare kommunenes egne sider og andre åpne kilder brukes.",
+   "begrunnelse": "Brukeravtalen til Lovdata forbyr massenedlasting. Biblioteket over lokale regler er derfor bygget fra kommunenes egne nettsider, og juristagentene kontrollerer mot kommunens egen side.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §2 punkt 2 og §6",
+     "sti": "docs/41-kommunale-mastertjenester.md#6-lokale-regler-fra-kommunenes-egne-nettsider"
+    },
+    {
+     "tekst": "Proveniens",
+     "sti": "data/kilder/raw-statlig/README.md"
+    }
+   ],
+   "pr": [
+    592
+   ]
+  },
+  {
+   "id": "b-mulig-lokal-regel",
+   "dato": "2026-12-24",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "En lokal regel fra kommunens nettsider vises som «mulig lokal regel» med «gyldighet ikke kontrollert» til den er målt sikker. Bare tittel, lenke, hjemmel og status publiseres, ikke teksten.",
+   "begrunnelse": "Gyldigheten er ikke kontrollert mot kunngjøringen. Etter målingen står 231 lokale forskrifter med Lovdata-id fra kommunens egen lenke som sikre.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §2 punkt 5",
+     "sti": "docs/41-kommunale-mastertjenester.md#2-bindende-valg-prosjekteieren-og-koordinatoren-2026-12-24"
+    }
+   ],
+   "pr": [
+    592,
+    593,
+    603
+   ]
+  },
+  {
+   "id": "b-begrepsutkast",
+   "dato": "2026-12-24",
+   "tema": "Begreper",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Begrepene som taggingen fant i definisjonsbestemmelsene, publiseres i begrepsregisteret, merket «maskinelt foreslått», når presisjonen er målt.",
+   "begrunnelse": "Det maskinelle vises i sammenheng med den målte presisjonen, i stedet for å vente på at et menneske har godkjent over 4 000 begreper.",
+   "kilder": [
+    {
+     "tekst": "docs/39 §9",
+     "sti": "docs/39-tagging-alle-lag.md"
+    }
+   ],
+   "pr": [
+    587
+   ]
+  },
+  {
+   "id": "b-ki-hjemmel",
+   "dato": "2026-12-23",
+   "tema": "Skjema",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Hjemmel som KI har foreslått for et skjema, publiseres aldri som sikker. Sikker hjemmel kommer bare fra regler som juristagenten har gitt eller bekreftet.",
+   "begrunnelse": "Juristagenten fant at bare 0,58 og 0,42 av KI-forslagene var riktige, og ingen delmengde nådde målet.",
+   "kilder": [
+    {
+     "tekst": "docs/40 §4",
+     "sti": "docs/40-skjema-aktor-hjemmel.md#4-terskelen"
+    }
+   ],
+   "pr": [
+    583
+   ]
+  },
+  {
+   "id": "b-terskel",
+   "dato": "2026-12-23",
+   "tema": "Målingene",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Et maskinelt forslag står som «sikkert» bare når presisjonen er minst 0,9 og nedre grense i Wilson-intervallet (95 %) er minst 0,8.",
+   "begrunnelse": "Kravet til nedre grense hindrer at et lite utvalg med flaks gir «sikker». Under terskelen står forslaget som usikkert eller mulig, med grunnen.",
+   "kilder": [
+    {
+     "tekst": "docs/40 §4",
+     "sti": "docs/40-skjema-aktor-hjemmel.md#4-terskelen"
+    },
+    {
+     "tekst": "Presisjonsregisteret",
+     "sti": "data/fasit/presisjon.json"
+    }
+   ],
+   "pr": [
+    583
+   ]
+  },
+  {
+   "id": "b-malemetode",
+   "dato": "2026-12-24",
+   "tema": "Målingene",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Presisjonen måles av to uavhengige juristagenter på et tilfeldig utvalg med fast frø. De ser ikke modellens begrunnelser. Et svar er riktig bare når begge sier riktig, og usikker teller som feil.",
+   "begrunnelse": "Det gir et forsiktig tall: tvil trekker presisjonen ned i stedet for å forsvinne. Juristagentene er KI, ikke mennesker, og det står ved hvert tall.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §7",
+     "sti": "docs/41-kommunale-mastertjenester.md#7-presisjonen"
+    },
+    {
+     "tekst": "Presisjonsregisteret",
+     "sti": "data/fasit/presisjon.json"
+    }
+   ],
+   "pr": [
+    593,
+    597,
+    600,
+    603,
+    604
+   ]
+  },
+  {
+   "id": "b-ki-sporet",
+   "dato": "2026-12-07",
+   "tema": "Målingene",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Det maskinelle vises i «KI-sporet» med målt presisjon. Bare et menneske flytter noe til «Kvalitetssikret».",
+   "begrunnelse": "Én modell med to linser: KI-sporet viser alt i sammenheng, også forslagene, og «Kvalitetssikret» viser bare det et menneske har godkjent, med hullene synlige.",
+   "kilder": [
+    {
+     "tekst": "docs/09 §62",
+     "sti": "docs/09-design-konvensjoner.md#62-ki-sporet-og-kvalitetssikret-prosjekteierens-avgjørelser-2026-12-07"
+    }
+   ],
+   "pr": []
+  },
+  {
+   "id": "b-tre-niva",
+   "dato": "2026-12-25",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Tre omstridte nivåer er avgjort etter lovteksten. Skoleplass: kan ha lokal forskrift. Ulovlighetsoppfølging: lokalt skjønn. Forurenset grunn: lik i hele landet.",
+   "begrunnelse": "Opplæringslova § 2-6 første ledd er en kan-hjemmel. Plan- og bygningsloven § 33-1 gjelder bare gebyr, mens skjønnet følger av § 32-1 andre ledd og § 32-5 andre ledd. Forurensningsforskriften gir ingen lokal forskrift for forurenset grunn. En uavhengig måling etterpå ga 57 av 60 riktige for nivået.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §6.3",
+     "sti": "docs/41-kommunale-mastertjenester.md"
+    }
+   ],
+   "pr": [
+    613
+   ]
+  }
+ ]
 }

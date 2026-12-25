@@ -466,6 +466,57 @@
      "n": 84
     }
    ]
+  },
+  {
+   "nr": 610,
+   "med": true,
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #608 og #609.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
+  {
+   "nr": 611,
+   "med": true,
+   "kategori": "retting",
+   "omrade": "Skjema, aktør og hjemmel",
+   "sammendrag": "En ny kjøring skrev om hvilken KI-modell som hadde laget et lagret svar. Nå lagres modellen med svaret, og en ny kjøring lar den stå. 1 050 rader i basen hadde fått feil modellnavn og er satt tilbake til modellen som faktisk laget svaret.",
+   "presisjon": [],
+   "ikke_malt": "En kodefeil, låst med tester. Ingen innhold er endret."
+  },
+  {
+   "nr": 612,
+   "med": true,
+   "kategori": "data og metode",
+   "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+   "sammendrag": "Serviceskilt langs veg er flyttet fra fylkeskommunene til Statens vegvesen (skiltforskriften § 29 nr. 1). Statsforvalternes skjema er koblet til tjenestene etter en uavhengig måling. Fylkeskommunenes skjemakobling var rett under terskelen og står fortsatt som forslag. Klagen over tvang etter helse- og omsorgstjenesteloven kapittel 9 er nå en del av kommunens tjeneste, og digital gravferdsmelding er en egen tjeneste.",
+   "presisjon": [
+    {
+     "hva": "Statsforvalternes skjemakobling",
+     "riktige": 57,
+     "n": 60
+    },
+    {
+     "hva": "Fylkeskommunenes skjemakobling (under terskelen)",
+     "riktige": 54,
+     "n": 60
+    }
+   ]
+  },
+  {
+   "nr": 613,
+   "med": true,
+   "kategori": "data og metode",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Variasjonsnivået for de 177 kommunetjenestene er gått gjennom mot lovteksten og åpne kilder. 52 er rettet, og 11 har fått nytt nivå. En uavhengig måling viser at nivået nå holder terskelen. Fire hjemler utenfor korpuset er kontrollert mot åpne kilder, og to av dem er rettet.",
+   "presisjon": [
+    {
+     "hva": "Variasjonsnivå (før: 51 av 60)",
+     "riktige": 57,
+     "n": 60
+    }
+   ]
   }
  ]
 }
