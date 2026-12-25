@@ -1,78 +1,108 @@
 {
-  "_kilde": "Håndskrevet. Spørsmålene til prosjekteieren som ikke er besvart per oppdatert-datoen, omskrevet så en utenforstående kan forstå dem. Interne id-er er holdt igjen. Besvarte spørsmål flyttes til beslutninger.json.",
-  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
-  "_vedlikehold": "Når et spørsmål er besvart: fjern det her og legg svaret inn som en beslutning i beslutninger.json. Kjør nettside/tools/eksporter-arbeidslogg.py etterpå.",
-  "oppdatert": "2026-12-25",
-  "sporsmal": [
-    {
-      "id": "s-avvisninger", "tema": "Strukturmodellen",
-      "tittel": "Fire maskinelle forslag som bare et menneske kan avvise",
-      "bakgrunn": "I forskriften om delegering av myndighet etter sameloven § 2-11 (2004) er ordet «departementet» koblet til Arbeids- og inkluderingsdepartementet. Riktig er departementet forskriften delegerer til, Kommunal- og regionaldepartementet, i dag Kommunal- og distriktsdepartementet. I sameloven kapittel 3 skal to foreslåtte koblinger avvises, og en tredje har feil departement og skal rettes eller avvises.",
-      "sporsmal": "Kan prosjekteieren avvise eller rette de fire forslagene? I DigRett er det bare et menneske som kan avvise eller godkjenne.",
-      "pr": [595]
-    },
-    {
-      "id": "s-variasjonsniva", "tema": "Kommunenes tjenester",
-      "tittel": "Hvor mye kan tre kommunetjenester variere lokalt?",
-      "bakgrunn": "Juristrunden avgjorde nivået for tre tjenester, men de to juristagentene som målte etterpå, leser lovteksten annerledes. Ulovlighetsoppfølging etter plan- og bygningsloven står som «Kan ha lokal forskrift», men begge måleagentene sier «Lokalt skjønn», fordi § 33-1 bare gir hjemmel for gebyr. Skoleplass står som «Skal ha lokal forskrift», men måleagentene er usikre, fordi bestemmelsen bare sier at kommunen kan gi forskrift. Forurenset grunn står som «Kan ha lokal forskrift», men hjemmelen gjelder bare forskrift om gebyr.",
-      "sporsmal": "Skal nivået følge avgjørelsen fra juristrunden eller måleagentenes lesning av lovteksten?",
-      "pr": [597]
-    },
-    {
-      "id": "s-dublett", "tema": "Begreper",
-      "tittel": "Er samme ord i to forskrifter samme begrep?",
-      "bakgrunn": "I dag er to begreper en dublett bare når de har samme eier og samme ord og står i samme rettskilde. Med samme eier uansett rettskilde ville 26 par i ulike forskrifter blitt slått sammen.",
-      "sporsmal": "Skal en dublett bety samme eier i samme rettskilde, eller samme eier uansett rettskilde?",
-      "pr": [599]
-    },
-    {
-      "id": "s-kortform", "tema": "Begreper",
-      "tittel": "Skal et begrep kunne ha en kortform?",
-      "bakgrunn": "Begrepsregisteret har ikke et felt for en alternativ betegnelse, som en forkortelse. Derfor finner ikke taggingen kortformer som SOLAS og PFSP når loven bruker dem. Et nytt felt krever en endring i databasen og er en egen sak.",
-      "sporsmal": "Skal det lages en egen sak for et felt for kortform?",
-      "pr": [599]
-    },
-    {
-      "id": "s-fksf-modellvalg", "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-      "tittel": "Transport og fagskoler i fylkeskommunenes tjenester",
-      "bakgrunn": "Modelleringen har valgt at tilrettelagt transport (TT) er en tilleggstjeneste, at kollektivtransport er en kompetanse etter yrkestransportlova § 22, og at skjema fra en fagskole registreres på skolen når den er en egen virksomhet. Valgene står til prosjekteieren eventuelt overprøver dem.",
-      "sporsmal": "Er prosjekteieren enig i de tre valgene?",
-      "pr": [604]
-    },
-    {
-      "id": "s-dykkerlege", "tema": "Skjema",
-      "tittel": "Hvem godkjenner petroleums- og dykkerleger?",
-      "bakgrunn": "Skjemaet er koblet til ni statsforvalterembeter, med § 7 i helsekravforskriften som hjemmel. Andre ledd sier «Helsedirektoratet eller den det bemyndiger», og korpuset sier ikke at oppgaven er gitt til et bestemt embete.",
-      "sporsmal": "Skal koblingen endres, og i så fall til Helsedirektoratet eller til ett embete?",
-      "pr": [602]
-    },
-    {
-      "id": "s-baerum", "tema": "Kommunenes tjenester",
-      "tittel": "Bærum kommunes lokale regler",
-      "bakgrunn": "Bærum kommunes nettsted stenger for automatisk henting, så kommunens lokale regler er ikke hentet.",
-      "sporsmal": "Skal vi be kommunen om tilgang, eller la Bærum stå uten lokale regler?",
-      "pr": [592]
-    },
-    {
-      "id": "s-to-mastere", "tema": "Kommunenes tjenester",
-      "tittel": "37 skjema som peker mot to ulike tjenester",
-      "bakgrunn": "For 37 kommuneskjema gir de eldre skjemareglene én tjeneste og den nye koblingen en annen. Forslagene venter.",
-      "sporsmal": "Kan et menneske avgjøre hvilken tjeneste hvert av de 37 skjemaene hører til?",
-      "pr": [600]
-    },
-    {
-      "id": "s-landbrukstilskudd", "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-      "tittel": "Hvem eier avløsningstilskuddet og landbrukstilskudd som kommunen avgjør?",
-      "bakgrunn": "For avløsningstilskuddet og for tilskudd i landbruket der kommunen fatter vedtaket, er det ikke avgjort om tjenesten hører til kommunene, fylkeskommunene eller statsforvalterne.",
-      "sporsmal": "Hvem skal eie disse tjenestene?",
-      "pr": [604]
-    },
-    {
-      "id": "s-tomme-instanser", "tema": "Kommunenes tjenester",
-      "tittel": "338 kommuneinstanser uten innhold",
-      "bakgrunn": "Etter at reglene fra interkommunale selskaper ble tatt ut, står 338 instanser av kommunetjenester uten lokale avvik og uten skjema. 222 av dem hadde bare regler fra selskapene. Importen sletter ikke instanser.",
-      "sporsmal": "Skal de tomme instansene trekkes tilbake?",
-      "pr": [605]
-    }
-  ]
+ "_kilde": "Håndskrevet. Spørsmålene til prosjekteieren som ikke er besvart per oppdatert-datoen, omskrevet så en utenforstående kan forstå dem. Interne id-er er holdt igjen. Besvarte spørsmål flyttes til beslutninger.json.",
+ "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
+ "_vedlikehold": "Når et spørsmål er besvart: fjern det her og legg svaret inn som en beslutning i beslutninger.json. Kjør nettside/tools/eksporter-arbeidslogg.py etterpå.",
+ "oppdatert": "2026-12-25",
+ "sporsmal": [
+  {
+   "id": "s-avvisninger",
+   "tema": "Strukturmodellen",
+   "tittel": "Fire maskinelle forslag som bare et menneske kan avvise",
+   "bakgrunn": "I forskriften om delegering av myndighet etter sameloven § 2-11 (2004) er ordet «departementet» koblet til Arbeids- og inkluderingsdepartementet. Riktig er departementet forskriften delegerer til, Kommunal- og regionaldepartementet, i dag Kommunal- og distriktsdepartementet. I sameloven kapittel 3 skal to foreslåtte koblinger avvises, og en tredje har feil departement og skal rettes eller avvises.",
+   "sporsmal": "Kan prosjekteieren avvise eller rette de fire forslagene? I DigRett er det bare et menneske som kan avvise eller godkjenne.",
+   "pr": [
+    595
+   ]
+  },
+  {
+   "id": "s-dublett",
+   "tema": "Begreper",
+   "tittel": "Er samme ord i to forskrifter samme begrep?",
+   "bakgrunn": "I dag er to begreper en dublett bare når de har samme eier og samme ord og står i samme rettskilde. Med samme eier uansett rettskilde ville 26 par i ulike forskrifter blitt slått sammen.",
+   "sporsmal": "Skal en dublett bety samme eier i samme rettskilde, eller samme eier uansett rettskilde?",
+   "pr": [
+    599
+   ]
+  },
+  {
+   "id": "s-kortform",
+   "tema": "Begreper",
+   "tittel": "Skal et begrep kunne ha en kortform?",
+   "bakgrunn": "Begrepsregisteret har ikke et felt for en alternativ betegnelse, som en forkortelse. Derfor finner ikke taggingen kortformer som SOLAS og PFSP når loven bruker dem. Et nytt felt krever en endring i databasen og er en egen sak.",
+   "sporsmal": "Skal det lages en egen sak for et felt for kortform?",
+   "pr": [
+    599
+   ]
+  },
+  {
+   "id": "s-fksf-modellvalg",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "tittel": "Transport og fagskoler i fylkeskommunenes tjenester",
+   "bakgrunn": "Modelleringen har valgt at tilrettelagt transport (TT) er en tilleggstjeneste, at kollektivtransport er en kompetanse etter yrkestransportlova § 22, og at skjema fra en fagskole registreres på skolen når den er en egen virksomhet. Valgene står til prosjekteieren eventuelt overprøver dem.",
+   "sporsmal": "Er prosjekteieren enig i de tre valgene?",
+   "pr": [
+    604
+   ]
+  },
+  {
+   "id": "s-dykkerlege",
+   "tema": "Skjema",
+   "tittel": "Hvem godkjenner petroleums- og dykkerleger?",
+   "bakgrunn": "Skjemaet er koblet til ni statsforvalterembeter, med § 7 i helsekravforskriften som hjemmel. Andre ledd sier «Helsedirektoratet eller den det bemyndiger», og korpuset sier ikke at oppgaven er gitt til et bestemt embete.",
+   "sporsmal": "Skal koblingen endres, og i så fall til Helsedirektoratet eller til ett embete?",
+   "pr": [
+    602
+   ]
+  },
+  {
+   "id": "s-baerum",
+   "tema": "Kommunenes tjenester",
+   "tittel": "Bærum kommunes lokale regler",
+   "bakgrunn": "Bærum kommunes nettsted stenger for automatisk henting, så kommunens lokale regler er ikke hentet.",
+   "sporsmal": "Skal vi be kommunen om tilgang, eller la Bærum stå uten lokale regler?",
+   "pr": [
+    592
+   ]
+  },
+  {
+   "id": "s-to-mastere",
+   "tema": "Kommunenes tjenester",
+   "tittel": "37 skjema som peker mot to ulike tjenester",
+   "bakgrunn": "For 37 kommuneskjema gir de eldre skjemareglene én tjeneste og den nye koblingen en annen. Forslagene venter.",
+   "sporsmal": "Kan et menneske avgjøre hvilken tjeneste hvert av de 37 skjemaene hører til?",
+   "pr": [
+    600
+   ]
+  },
+  {
+   "id": "s-landbrukstilskudd",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "tittel": "Hvem eier avløsningstilskuddet og landbrukstilskudd som kommunen avgjør?",
+   "bakgrunn": "For avløsningstilskuddet og for tilskudd i landbruket der kommunen fatter vedtaket, er det ikke avgjort om tjenesten hører til kommunene, fylkeskommunene eller statsforvalterne.",
+   "sporsmal": "Hvem skal eie disse tjenestene?",
+   "pr": [
+    604
+   ]
+  },
+  {
+   "id": "s-tomme-instanser",
+   "tema": "Kommunenes tjenester",
+   "tittel": "338 kommuneinstanser uten innhold",
+   "bakgrunn": "Etter at reglene fra interkommunale selskaper ble tatt ut, står 338 instanser av kommunetjenester uten lokale avvik og uten skjema. 222 av dem hadde bare regler fra selskapene. Importen sletter ikke instanser.",
+   "sporsmal": "Skal de tomme instansene trekkes tilbake?",
+   "pr": [
+    605
+   ]
+  },
+  {
+   "id": "s-gratis-kjernetid",
+   "tema": "Kommunenes tjenester",
+   "tittel": "Kan gratis kjernetid i barnehagen variere lokalt?",
+   "bakgrunn": "Juristrunden satte at kommunen kan ha lokal forskrift om gratis kjernetid. Begge måleagentene og juristen i nivårunden mener hjemmelen bare gjelder prisen, slik at vilkårene er like i hele landet. Nivået er ikke endret, fordi den første avgjørelsen var satt som bindende.",
+   "sporsmal": "Skal gratis kjernetid stå som «kan ha lokal forskrift» eller som «lik i hele landet»?",
+   "pr": [
+    613
+   ]
+  }
+ ]
 }

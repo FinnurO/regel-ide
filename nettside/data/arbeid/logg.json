@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-arbeidslogg.py: gh pr list --state merged --repo FinnurO/regel-ide (nummer, tittel, flettetidspunkt, lenke) og de håndskrevne merknadene i arbeid/pr-merknader.json. Målingene er regnet fra k av n og kontrollert mot data/fasit/presisjon.json.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2026-12-25T18:49:02Z",
+ "eksportert": "2026-12-25T19:27:52Z",
  "repo": "FinnurO/regel-ide",
  "fra_pr": 583,
  "terskel": {
@@ -10,14 +10,109 @@
   "tekst": "Sikker betyr presisjon minst 0,9 og nedre grense i Wilson-intervallet (95 %) minst 0,8, målt av to uavhengige juristagenter (KI). Et svar er riktig bare når begge sier riktig, og usikker teller som feil."
  },
  "teller": {
-  "logg": 21,
+  "logg": 25,
   "andre": 6,
   "ikke_beskrevet": 0,
-  "beslutninger": 19,
+  "beslutninger": 20,
   "sporsmal": 10,
   "pagar": 3
  },
  "logg": [
+  {
+   "nr": 613,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T19:21:37Z",
+   "tittel": "Kommunemastere nivårunde 2: variasjonsnivået over terskelen (0,95; 0,86–0,98)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/613",
+   "kategori": "data og metode",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Variasjonsnivået for de 177 kommunetjenestene er gått gjennom mot lovteksten og åpne kilder. 52 er rettet, og 11 har fått nytt nivå. En uavhengig måling viser at nivået nå holder terskelen. Fire hjemler utenfor korpuset er kontrollert mot åpne kilder, og to av dem er rettet.",
+   "presisjon": [
+    {
+     "hva": "Variasjonsnivå (før: 51 av 60)",
+     "riktige": 57,
+     "n": 60,
+     "presisjon": 0.95,
+     "wilson95": [
+      0.863,
+      0.983
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 612,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T19:09:41Z",
+   "tittel": "Serviceskilt til Statens vegvesen, måling 4 og oppfølging av #607 (docs/42)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/612",
+   "kategori": "data og metode",
+   "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+   "sammendrag": "Serviceskilt langs veg er flyttet fra fylkeskommunene til Statens vegvesen (skiltforskriften § 29 nr. 1). Statsforvalternes skjema er koblet til tjenestene etter en uavhengig måling. Fylkeskommunenes skjemakobling var rett under terskelen og står fortsatt som forslag. Klagen over tvang etter helse- og omsorgstjenesteloven kapittel 9 er nå en del av kommunens tjeneste, og digital gravferdsmelding er en egen tjeneste.",
+   "presisjon": [
+    {
+     "hva": "Statsforvalternes skjemakobling",
+     "riktige": 57,
+     "n": 60,
+     "presisjon": 0.95,
+     "wilson95": [
+      0.863,
+      0.983
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Fylkeskommunenes skjemakobling (under terskelen)",
+     "riktige": 54,
+     "n": 60,
+     "presisjon": 0.9,
+     "wilson95": [
+      0.799,
+      0.953
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 611,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T18:58:51Z",
+   "tittel": "Skjemakobling: ny kjøring skriver ikke om modellnavnet på lagrede KI-svar (kh-04)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/611",
+   "kategori": "retting",
+   "omrade": "Skjema, aktør og hjemmel",
+   "sammendrag": "En ny kjøring skrev om hvilken KI-modell som hadde laget et lagret svar. Nå lagres modellen med svaret, og en ny kjøring lar den stå. 1 050 rader i basen hadde fått feil modellnavn og er satt tilbake til modellen som faktisk laget svaret.",
+   "presisjon": [],
+   "ikke_malt": "En kodefeil, låst med tester. Ingen innhold er endret."
+  },
+  {
+   "nr": 610,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T18:52:39Z",
+   "tittel": "Arbeidssiden: #608 og #609 i loggen",
+   "url": "https://github.com/FinnurO/regel-ide/pull/610",
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #608 og #609.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
   {
    "nr": 609,
    "dato": "2026-12-25",
