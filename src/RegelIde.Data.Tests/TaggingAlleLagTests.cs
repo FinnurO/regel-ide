@@ -79,6 +79,22 @@ public class TaggingAlleLagTests
         Assert.Equal(["Oslo kommune"], TaggingRegler.Varianter("Oslo kommune", TaggLag.Aktor).ToArray());
     }
 
+    /// <summary>[Ny, KS-runden 2026-12-25, docs/40 §12] Kortformen «KS» er tvetydig (kommandittselskap, KS-ordningen). Taggingen søker ikke former
+    /// under tre tegn, så «KS» tagges bare forekomst for forekomst av kallsettet. Det fulle navnet tagges som vanlig, også i genitiv.</summary>
+    [Theory]
+    [InlineData("organisert som kommandittselskap (KS).")]
+    [InlineData("eller forkortelsen KS.")]
+    [InlineData("kvalitetssikret gjennom KS-ordningen")]
+    [InlineData("KS og Arbeids- og velferdsdirektoratet oppnevner ett medlem hver.")]
+    public void Kortformen_KS_soekes_ikke_av_taggingen(string tekst)
+    {
+        Assert.Null(TaggingRegler.Monster(["KS"]));
+        var monster = TaggingRegler.Monster(["KS", "Kommunesektorens organisasjon"])!;
+        Assert.False(monster.IsMatch(tekst));
+        Assert.Equal("Kommunesektorens organisasjon",
+            monster.Match("innstilling fra Kommunesektorens organisasjons styre").Groups["form"].Value);
+    }
+
     [Fact]
     public void Klasseformene_er_boyningsformene_uten_bestemt_entall()
     {

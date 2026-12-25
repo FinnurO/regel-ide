@@ -1,0 +1,31 @@
+{
+ "dato": "2026-12-25",
+ "base": "regelide_test (kopi av den delte basen)",
+ "tagger": 20,
+ "utvalg": "alle (under 60)",
+ "regel": "riktig bare når begge juristagentene sier riktig; usikker teller som feil",
+ "begge_riktig": 20,
+ "presisjon": 1.0,
+ "wilson95": [
+  0.84,
+  1
+ ],
+ "per_form": {
+  "Kommunenes Sentralforbund": [
+   2,
+   2
+  ],
+  "Kommunesektorens organisasjon": [
+   3,
+   3
+  ],
+  "KS": [
+   14,
+   14
+  ],
+  "Kommunesektorens interesse- og arbeidsgiverorganisasjon": [
+   1,
+   1
+  ]
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "pastand": "Hver tagg sier at teksten i [[ ]] viser til KS – Kommunesektorens organisasjon (Enhetsregisteret 971032146), gjennom navneformen og navneformgrunnen som er oppgitt.",
+ "tagger": [
+  {
+   "id": "t01",
+   "rettskilde": "Delegering av myndighet og overføring av oppgaver etter lov om laksefisk og innlandsfisk m.v. til kommunene",
+   "eid": "https://lovdata.no/eli/forskrift/1996/01/19/1480/nor/ledd-2",
+   "tekst_i_spennet": "Kommunenes Sentralforbund",
+   "navneform": "Kommunenes Sentralforbund",
+   "navneformgrunn": "utgatt",
+   "utdrag": "…l styrke forvaltningen ved at en del beslutninger tas i de lokalmiljøer som er direkte berørt. Vi ser det imidlertid som ønskelig at det holdes nær kontakt med fylkesmennenes miljøvernavdelinger. I den forbindelse vises til pågående arbeid med utvikling av rapporteringsrutiner fra kommunene til fylkesmennene innenfor miljøvern. Vi vil i samråd med [[Kommunenes Sentralforbund]] komme tilbake til dette."
+  },
+  {
+   "id": "t02",
+   "rettskilde": "Forskrift om et rådgivende yrkessykdomsutvalg for regelmessig revisjon av forskrift over sykdommer som skal likestilles med yrkesskade",
+   "eid": "https://lovdata.no/eli/forskrift/2026/06/23/1356/nor/§1/ledd-2/punkt-4",
+   "tekst_i_spennet": "Kommunesektorens organisasjon",
+   "navneform": "Kommunesektorens organisasjon",
+   "navneformgrunn": "gjeldende",
+   "utdrag": "Fire medlemmer etter innstilling fra Arbeidsgiverforeningen Spekter, Hovedorganisasjonen Virke, [[Kommunesektorens organisasjon]] KS, og Næringslivets Hovedorganisasjon."
+  },
+  {
+   "id": "t03",
+   "rettskilde": "Forskrift om et rådgivende yrkessykdomsutvalg for regelmessig revisjon av forskrift over sykdommer som skal likestilles med yrkesskade",
+   "eid": "https://lovdata.no/eli/forskrift/2026/06/23/1356/nor/§1/ledd-2/punkt-4",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Fire medlemmer etter innstilling fra Arbeidsgiverforeningen Spekter, Hovedorganisasjonen Virke, Kommunesektorens organisasjon [[KS]], og Næringslivets Hovedorganisasjon."
+  },
+  {
+   "id": "t04",
+   "rettskilde": "Forskrift om fastlegeordning i kommunene (fastlegeforskriften)",
+   "eid": "https://lovdata.no/eli/forskrift/2025/12/02/2405/nor/§40/ledd-1",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Den norske legeforening skal ha avtale med henholdsvis [[KS]] og Oslo kommune om hvilke korrigerende tiltak kommunen kan be om ved manglende oppfyllelse av forskrift eller individuell avtale, hvilke sanksjoner kommunen kan ilegge fastlegen og regler for hvordan dette skal gjennomføres."
+  },
+  {
+   "id": "t05",
+   "rettskilde": "Forskrift om fastlegeordning i kommunene (fastlegeforskriften)",
+   "eid": "kap-merknader-til-forskrift-om-fastlegeordning-i-kommunene-mv/rom-til-16-krav-om-a-sorge-for-tilgjengelighet-og-oyeblikkelig-hjelp/ledd-7",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "…drivende fastlege skal innrette sin praksis slik at listeinnbyggere som må ha øyeblikkelig hjelp kan mottas og vurderes. Dette innebærer at øyeblikkelig hjelp til egne listeinnbyggere er en del av fastlegenes ansvar. Bestemmelsen er en videreføring av hvordan plikten til å tilrettelegge for øyeblikkelig hjelp har vært regulert i rammeavtale mellom [[KS]] og Legeforeningen, jf. avtalens pkt. 10.1 og 10.4. Fastlegen har et særskilt ansvar for å tilrettelegge for at listeinnbyggere kan få øyeblikkelig hjelp i åpningstiden. Dette kan for eksempel være å skjerme noen timer av åpningstiden hver dag til slike henvendelser. Bestemmelsen gjelder kun for fastlegens åpningstid. Dette innebærer at pasienter s…"
+  },
+  {
+   "id": "t06",
+   "rettskilde": "Forskrift om fastlegeordning i kommunene (fastlegeforskriften)",
+   "eid": "kap-merknader-til-forskrift-om-fastlegeordning-i-kommunene-mv/rom-til-18-elektronisk-pasientjournal-m-m/ledd-1",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Bestemmelsen er en videreføring av tidligere fastlegeforskrift § 27. Bestemmelsen er delvis en forskriftsfesting av punkt 5.1 i avtalen mellom Staten ved Helse- og omsorgsdepartementet, [[KS]] og de regionale helseforetakene på den ene siden og Legeforeningen på den andre siden, om økonomiske vilkår for allmennleger med kommunal fastlegeavtale m.m. (statsavtalen)."
+  },
+  {
+   "id": "t07",
+   "rettskilde": "Forskrift om fastlegeordning i kommunene (fastlegeforskriften)",
+   "eid": "kap-merknader-til-forskrift-om-fastlegeordning-i-kommunene-mv/rom-til-40-korrigerende-tiltak-ved-manglende-oppfyllelse-av-forskrift-og-individuell-avtale/ledd-2",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Legeforeningen, [[KS]] og Oslo kommune må ha avtale om hvilke korrigerende tiltak kommunen kan iverksette overfor fastleger som ikke oppfyller kravene som stilles i fastlegeforskriften eller i individuell avtale. De må videre være enige om hvordan disse korrigerende tiltakene skal gjennomføres."
+  },
+  {
+   "id": "t08",
+   "rettskilde": "Forskrift om fastlegeordning i kommunene (fastlegeforskriften)",
+   "eid": "kap-merknader-til-forskrift-om-fastlegeordning-i-kommunene-mv/rom-til-8-fastlegeavtale/ledd-8",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "…kriften. Når det gjelder forholdet til avtaler inngått forut for ikrafttredelse av forskriftsendringene er ikke dette spesielt regulert. Det har sammenheng med at inngåtte avtaler er inngått innenfor rammene av de til enhver tid gjeldende av lover og forskrifter. Dette følger også av utkast til individuell avtale som er vedlagt rammeavtalen mellom [[KS]] og Legeforeningen (ASA 4310). For inngåtte fastlegeavtaler vil typisk ny helse- og omsorgstjenestelov og en revisjon av fastlegeforskriften være av betydning. I den grad inngåtte avtaler strider mot ny lov eller revidert forskrift, vil avtalen på dette punktet være ugyldig. Utover en retting av slike uoverensstemmelser mellom avtale og nytt regelv…"
+  },
+  {
+   "id": "t09",
+   "rettskilde": "Forskrift om løsning av tvister mellom Arbeids- og velferdsetaten og kommunene etter arbeids- og velferdsforvaltningsloven",
+   "eid": "https://lovdata.no/eli/forskrift/2007/03/12/294/nor/§4/ledd-2",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Saken sendes senest innen tre uker til tvisteløsningsnemnda for avgjørelse. Dersom statsforvalteren har fremmet forslag til meklingsløsning, skal dette forslaget legges ved saken. Det sendes samtidig kopi av saksdokumentene til [[KS]] og Arbeids- og velferdsdirektoratet til orientering."
+  },
+  {
+   "id": "t10",
+   "rettskilde": "Forskrift om løsning av tvister mellom Arbeids- og velferdsetaten og kommunene etter arbeids- og velferdsforvaltningsloven",
+   "eid": "https://lovdata.no/eli/forskrift/2007/03/12/294/nor/§5/ledd-2",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Departementet oppnevner nemndas leder med stedfortreder. [[KS]] og Arbeids- og velferdsdirektoratet oppnevner ett medlem hver med stedfortredere. Nemnda oppnevnes for fire år av gangen."
+  },
+  {
+   "id": "t11",
+   "rettskilde": "Forskrift om pasient- og brukerrettigheter i fastlegeordningen",
+   "eid": "kap-merknader-til-forskrift-om-pasient-og-brukerrettigheter-i-fastlegeordningen/rom-til-4-tilgang-til-lukkede-lister/ledd-1",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Bestemmelsen er en forskriftsfesting av punkt 2.3.3 i Avtale mellom staten ved Helse- og omsorgsdepartementet, [[KS]] og de regionale helseforetakene på den ene siden og Legeforeningen på den andre siden om de økonomiske vilkår for allmennlegetjenester med kommunal fastlegeavtale og legespesialister med avtalepraksis (Statsavtalen)."
+  },
+  {
+   "id": "t12",
+   "rettskilde": "Forskrift om stadnamn",
+   "eid": "https://lovdata.no/eli/forskrift/2017/05/23/638/nor/§12/ledd-2",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Klagenemnda for stadnamnsaker skal ha ein fast leiar som er jurist, to faste medlemmer peika ut etter forslag frå [[KS]] (kommunesektorens organisasjon) og ein representant språkkunnig i bokmål, ein i nynorsk, ein i samiske språk og ein i kvensk."
+  },
+  {
+   "id": "t13",
+   "rettskilde": "Forskrift om stadnamn",
+   "eid": "https://lovdata.no/eli/forskrift/2017/05/23/638/nor/§12/ledd-2",
+   "tekst_i_spennet": "kommunesektorens organisasjon",
+   "navneform": "Kommunesektorens organisasjon",
+   "navneformgrunn": "gjeldende",
+   "utdrag": "Klagenemnda for stadnamnsaker skal ha ein fast leiar som er jurist, to faste medlemmer peika ut etter forslag frå KS ([[kommunesektorens organisasjon]]) og ein representant språkkunnig i bokmål, ein i nynorsk, ein i samiske språk og ein i kvensk."
+  },
+  {
+   "id": "t14",
+   "rettskilde": "Forskrift om standarder og nasjonale e-helseløsninger",
+   "eid": "https://lovdata.no/eli/forskrift/2015/07/01/853/nor/§18/ledd-3",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Medlemmene oppnevnes av departementet og skal inkludere medlemmer som er foreslått av [[KS]], regionale helseforetak, Legeforeningen og Apotekforeningen. Departementet kan også inkludere medlemmer som er foreslått av andre. Medlemmene i utvalget oppnevnes for to år av gangen. Departementet fastsetter utvalgets mandat."
+  },
+  {
+   "id": "t15",
+   "rettskilde": "Forskrift om tilskudd til kollektiv kompetanseutvikling i barnehage og grunnskole",
+   "eid": "https://lovdata.no/eli/forskrift/2026/01/12/23/nor/§8/ledd-2",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Andre aktører kan inviteres til å delta, som for eksempel representanter fra Statped, pedagogisk-psykologisk tjeneste, [[KS]], Private Barnehagers Landsforbund (PBL) og andre fagorganisasjoner."
+  },
+  {
+   "id": "t16",
+   "rettskilde": "Forskrift om veiledet tjeneste for å få adgang til å praktisere som allmennlege med rett til trygderefusjon",
+   "eid": "kap-merknader-til-de-enkelte-bestemmelsene/ledd-69",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "…lskudd for inntil 30 måneder (2 ½ år) veiledning per lege. For leger utdannet i Norge vil grensen være 18 måneder (1 ½ år). Som hovedregel gis det tilskudd til kommunen for utgiftene til veiledning per lege tilsvarende to timer i uken i 40 uker per år. Tilskuddet til kommunen beregnes ut fra timesats avtalt i forhandlinger mellom Legeforeningen og [[KS]]. For å få en større forutsigbarhet for kommunene utbetales tilskuddet med bakgrunn i antall måneder legen har vært under veiledning i kommunen. Utbetaling per måned er summen av 80 veiledningstimer delt på 12. Når legen har deltidsarbeid må perioden forlenges og veiledningstimene fordeles i forhold til stillingsbrøken. Kommunene får ikke refusjon …"
+  },
+  {
+   "id": "t17",
+   "rettskilde": "Instruks for råd, utvalg og nemnder i Heimevernet",
+   "eid": "kap-2/punkt-1/punkt-2",
+   "tekst_i_spennet": "Kommunesektorens organisasjon",
+   "navneform": "Kommunesektorens organisasjon",
+   "navneformgrunn": "gjeldende",
+   "utdrag": "[[Kommunesektorens organisasjon]] (KS)"
+  },
+  {
+   "id": "t18",
+   "rettskilde": "Instruks for råd, utvalg og nemnder i Heimevernet",
+   "eid": "kap-2/punkt-1/punkt-2",
+   "tekst_i_spennet": "KS",
+   "navneform": "KS",
+   "navneformgrunn": "kortform",
+   "utdrag": "Kommunesektorens organisasjon ([[KS]])"
+  },
+  {
+   "id": "t19",
+   "rettskilde": "Lov om helseforetak m.m. (helseforetaksloven)",
+   "eid": "https://lovdata.no/eli/lov/2001/06/15/93/nor/§52/punkt-9",
+   "tekst_i_spennet": "Kommunenes Sentralforbund",
+   "navneform": "Kommunenes Sentralforbund",
+   "navneformgrunn": "utgatt",
+   "utdrag": "…g annet ledd, skal avgjøres av en nemnd. Nemnda vurderer ikke hvilke konkrete gjeldsforpliktelser staten har rett og plikt til å tre inn i. Hvilke regionale helseforetak som skal overta de enkelte formuesposisjoner besluttes av departementet. Nemnda skal ha syv medlemmer. Departementet oppnevner tre medlemmer og varamedlemmer for disse til nemnda. [[Kommunenes Sentralforbund]] oppnevner tre medlemmer og varamedlemmer for disse til nemnda. I tillegg utpeker førstelagmannen i Borgarting leder for nemnda og leders varamedlem. Nemndas leder og leders varamedlem skal ha de egenskapene som er foreskrevet for dommere, se domstolsloven § 53, jf. § 54 annet ledd. Nemndas avgjørelse, som treffes ved kjennelse, skal være begrunnet…"
+  },
+  {
+   "id": "t20",
+   "rettskilde": "Regler for midlertidig ordning med pasientskadeerstatning for somatiske sykehus/poliklinikker",
+   "eid": "https://lovdata.no/eli/forskrift/1988/01/01/4458/nor/§6/ledd-4",
+   "tekst_i_spennet": "Kommunesektorens interesse- og arbeidsgiverorganisasjon",
+   "navneform": "Kommunesektorens interesse- og arbeidsgiverorganisasjon",
+   "navneformgrunn": "utgatt",
+   "utdrag": "Ett medlem med vararepresentant oppnevnes etter at det er innhentet forslag fra [[Kommunesektorens interesse- og arbeidsgiverorganisasjon]] på vegne av fylkeskommunene."
+  }
+ ],
+ "ikke_tagget": [
+  {
+   "rettskilde": "Reglement om register for stortingsrepresentantenes verv og økonomiske interesser",
+   "eid": "https://lovdata.no/eli/forskrift/2008/12/18/1617/nor/§9/ledd-4",
+   "tekst": "KS",
+   "utdrag": "(ANS eller DA) eller kommandittselskap ([[KS]])."
+  },
+  {
+   "rettskilde": "Endringer i instruks for håndtering av bygge- og leiesaker i statlig sivil sektor 20. januar 2012 nr. 39",
+   "eid": "kap-I/ledd-35",
+   "tekst": "KS",
+   "utdrag": "m ikke har vært kvalitetssikret gjennom [[KS]]-ordningen, skal godkjenn"
+  },
+  {
+   "rettskilde": "Endringer i instruks for håndtering av bygge- og leiesaker i statlig sivil sektor av 20. januar 2012 nr. 39",
+   "eid": "kap-I/ledd-7",
+   "tekst": "KS",
+   "utdrag": "r. For prosjekter over terskelverdien i [[KS]]-ordningen skal det gjenn"
+  },
+  {
+   "rettskilde": "Endringer i instruks for håndtering av bygge- og leiesaker i statlig sivil sektor av 20. januar 2012 nr. 39",
+   "eid": "kap-I/ledd-7",
+   "tekst": "KS",
+   "utdrag": "utredning (KVU), som må følge kravene i [[KS]]-ordningen. For prosjekte"
+  },
+  {
+   "rettskilde": "Endringer i instruks for håndtering av bygge- og leiesaker i statlig sivil sektor av 20. januar 2012 nr. 39",
+   "eid": "kap-I/ledd-39",
+   "tekst": "KS",
+   "utdrag": "m ikke har vært kvalitetssikret gjennom [[KS]]-ordningen, skal godkjenn"
+  },
+  {
+   "rettskilde": "Delegeringsreglement for Stavanger kommune",
+   "eid": "§5-1/ledd-b",
+   "tekst": "KS",
+   "utdrag": "onalt vedtatte reformer, resultater fra [[KS]] sine kontakter med statl"
+  },
+  {
+   "rettskilde": "Delegeringsreglement for Stavanger kommune",
+   "eid": "§4-20/ledd-b",
+   "tekst": "KS",
+   "utdrag": "tteringsprosesser», og Hovedavtalen for [[KS]] området."
+  },
+  {
+   "rettskilde": "Lov om enerett til foretaksnavn og andre forretningskjennetegn mv. (foretaksnavneloven)",
+   "eid": "https://lovdata.no/eli/lov/1985/06/21/79/nor/§2-2/ledd-3",
+   "tekst": "KS",
+   "utdrag": "et kommandittselskap eller forkortelsen [[KS]]."
+  },
+  {
+   "rettskilde": "Instruks om håndtering av bygge- og leiesaker i statlig sivil sektor",
+   "eid": "kap-2/ledd-4",
+   "tekst": "KS",
+   "utdrag": "r. For prosjekter over terskelverdien i [[KS]]-ordningen skal det gjenn"
+  },
+  {
+   "rettskilde": "Instruks om håndtering av bygge- og leiesaker i statlig sivil sektor",
+   "eid": "kap-2/ledd-4",
+   "tekst": "KS",
+   "utdrag": "utredning (KVU), som må følge kravene i [[KS]]-ordningen. For prosjekte"
+  },
+  {
+   "rettskilde": "Instruks om håndtering av bygge- og leiesaker i statlig sivil sektor",
+   "eid": "kap-4/ledd-17",
+   "tekst": "KS",
+   "utdrag": "m ikke har vært kvalitetssikret gjennom [[KS]]-ordningen, skal godkjenn"
+  },
+  {
+   "rettskilde": "Lov om overtakelse av formuesposisjoner mv. ved endret ansvarsfordeling i matforvaltningen.",
+   "eid": "https://lovdata.no/eli/lov/2003/09/12/94/nor/§6/ledd-3",
+   "tekst": "Kommunenes Sentralforbund",
+   "utdrag": " og varamedlemmer for disse til nemnda. [[Kommunenes Sentralforbund]] oppnevner to medlemmer o"
+  }
+ ]
+}

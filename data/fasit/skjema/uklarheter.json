@@ -731,6 +731,101 @@
         }
       ],
       "avgjort": "Ingen dobbel publisering. KUZ, 10Y og 10Z, som kilde 3 fjerner, har også referanse til handlingen hos statsforvalterne. Avstemt i kilde 3 (2026-12-24): modellereren for kilde 3 er enig i alle ni. Det er ulike skjema i Oppgaveregisteret (for eksempel innførsel og utførsel, hovedskjema og underskjema), og en Altinn-post svarer til ett av dem. duplikater.json i kilde 3 bruker nå parene fra importplanen, så begge kildene har de samme 608 parene."
+    },
+    {
+      "id": "ks-01-utgatt-fullform",
+      "type": "modell",
+      "tittel": "«Kommunesektorens interesse- og arbeidsgiverorganisasjon» er lagt inn som utgått navn på KS, men har aldri vært registrert navn",
+      "beskrivelse": "Regler for midlertidig ordning med pasientskadeerstatning § 6 fjerde ledd bruker formen. Navnet ble endret fra Kommunenes Sentralforbund til KS i 2004 (SNL). Fullformen er brukt om KS som part, blant annet i Riksmeklerens møtebok 2006-031, men står verken i SNL eller som registrert navn. Den er lagt inn med grunn «utgatt» og kunnskapsstatus normalisering (docs/40 §12).",
+      "eksempler": [
+        "forskrift 1988-01-01-4458 § 6 fjerde ledd: «forslag fra Kommunesektorens interesse- og arbeidsgiverorganisasjon på vegne av fylkeskommunene»"
+      ],
+      "argumenter": [
+        {
+          "side": "modellen",
+          "tekst": "Referenten er KS, og «utgatt» er den grunnen i det lukkede vokabularet som passer best: formen er et tidligere navn, ikke dagens."
+        },
+        {
+          "side": "juristene",
+          "tekst": "Begge sa riktig, men pekte på at vokabularet ikke skiller et tidligere registrert navn fra en tidligere beskrivende fullform. Det er et modellspørsmål."
+        }
+      ],
+      "avgjort": "Ikke avgjort. Taggen står, med grunn «utgatt». Spørsmålet er om navneformgrunnen trenger en verdi for en beskrivende fullform."
+    },
+    {
+      "id": "ks-02-tagg-uten-eier",
+      "type": "data",
+      "tittel": "«Kommunenes Sentralforbund» i matforvaltningsloven § 6 er ikke tagget, fordi kilden ikke har noen eier i katalogen",
+      "beskrivelse": "Kallsettet godkjenner kandidaten og kobler den til KS, men taggen lages ikke: rettskildens ansvarlige departement står som «Landbruksdepartementet», som ikke finnes i katalogen (bare Landbruks- og matdepartementet). Taggingen av alle lag teller den som uten eier. Begge juristagentene sa at forekomsten skal tagges.",
+      "eksempler": [
+        "lov 2003-09-12-94 § 6 tredje ledd: «Kommunenes Sentralforbund oppnevner to medlemmer»"
+      ],
+      "argumenter": [
+        {
+          "side": "modellen",
+          "tekst": "En tagg må ha en eier, og eieren gjettes ikke (CLAUDE.md §8)."
+        },
+        {
+          "side": "juristene",
+          "tekst": "Forekomsten viser til KS og hører med."
+        }
+      ],
+      "avgjort": "Ikke avgjort. Rettingen er å koble det gamle departementsnavnet til etterfølgeren for kilden, ikke noe i KS-runden."
+    },
+    {
+      "id": "ks-03-lokalt-reglement",
+      "type": "data",
+      "tittel": "To forekomster av «KS» i Stavangers delegeringsreglement er ikke tagget",
+      "beskrivelse": "Delegeringsreglementet for Stavanger kommune nevner KS to ganger. Det er en lokal regel, ikke lov eller forskrift, og kilden har ikke noe ansvarlig departement som kan eie en tagg. Kallsettet tar dem derfor ikke med.",
+      "eksempler": [
+        "§ 5-1 bokstav b: «resultater fra KS sine kontakter med statlige myndigheter»",
+        "§ 4-20 bokstav b: «Hovedavtalen for KS området»"
+      ],
+      "argumenter": [
+        {
+          "side": "modellen",
+          "tekst": "Oppdraget gjelder der en lov eller forskrift gir KS en rolle. Reglementet gir KS ingen rolle."
+        },
+        {
+          "side": "juristene",
+          "tekst": "§ 5-1 b viser til KS og bør tagges. § 4-20 b viser til tariffområdet og bare indirekte til KS (én jurist: bør tagges, den andre: usikker)."
+        }
+      ],
+      "avgjort": "Ikke avgjort. Krever en eier for lokale kilder i taggingen."
+    },
+    {
+      "id": "ks-04-rollene-som-kanter",
+      "type": "modell",
+      "tittel": "KS' roller er sporbare gjennom taggene, men ikke modellert som kanter",
+      "beskrivelse": "Korpuset gir KS roller: oppnevning (helseforetaksloven § 52 nr. 9, matforvaltningsloven § 6, forskriften om tvister mellom NAV og kommunene § 5), forslagsrett til medlemmer (stadnamnforskriften § 12, e-helseforskriften § 18, yrkessykdomsforskriften § 1, pasientskadereglene § 6), avtalepart (fastlegeforskriften § 40), kopi til orientering (NAV-tvistforskriften § 4) og representasjon i Landsrådet for Heimevernet. KS-runden har bare lagt inn aktøren, navneformene og taggene.",
+      "eksempler": [
+        "K oppnevning: KS → tvisteløsningsnemnda (forskrift 2007-03-12-294 § 5 andre ledd)",
+        "P avtale: Den norske legeforening ↔ KS (fastlegeforskriften § 40 første ledd)"
+      ],
+      "argumenter": [
+        {
+          "side": "modellen",
+          "tekst": "Kantene trenger egne juristrunder og motparter som ikke alle finnes i katalogen (nemndene, Legeforeningen). Forslagsrett har ingen egen type i dag."
+        }
+      ],
+      "avgjort": "Ikke avgjort. Egen runde hvis prosjekteieren vil ha kantene."
+    },
+    {
+      "id": "ks-05-to-versjoner-hv-instruks",
+      "type": "data",
+      "tittel": "Instruks for råd, utvalg og nemnder i Heimevernet står to ganger som gjeldende",
+      "beskrivelse": "To rettskilder med samme tittel er gjeldende, og begge har noden kap-2/punkt-1/punkt-2. I den ene er punktet KS, i den andre DSB. Taggen står på noden med KS-teksten. Funnet av en juristagent i KS-runden.",
+      "eksempler": [
+        "ed0c4a03-6c87-471f-badc-a04a08069051 kap-2/punkt-1/punkt-2: «Kommunesektorens organisasjon (KS)»",
+        "6d0a469b-c0f4-47b1-a9ac-cc8ec200dcfa kap-2/punkt-1/punkt-2: «Direktoratet for samfunnssikkerhet og beredskap»"
+      ],
+      "argumenter": [
+        {
+          "side": "modellen",
+          "tekst": "Hvilken versjon som gjelder, avgjøres av importen, ikke av KS-runden."
+        }
+      ],
+      "avgjort": "Ikke avgjort. Utenfor omfanget."
     }
   ]
 }
