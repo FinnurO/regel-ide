@@ -177,6 +177,17 @@ fra kilden. Importen er rettet (`AvvikAsync`): et avvik som var blitt historisk 
 rettingen feilet skrivingen på den unike indeksen (tjeneste, kilde) for seks avvik fra runde 1 som ble historiske i hjemmelsrunden. Testen
 `KommunemasterTests` dekker det. Kopien er slettet.
 
+[Ny, nivårunde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25 kl. 20.00, API på 5392
+uten KI; `kommune-mastere/kjoring-testkopi/nivarunde2/`), alle tre kallene som tørrkjøring, skriving og kontroll:
+1. `POST /api/kommunetjenester/mastere`: 175 oppdaterte og 38 uendrede (av 213: 166 lovpålagte, 11 kompetanser og 36 tilleggstyper; nytt
+   nivå, nye hjemler og målestatus i merknaden), 331 regelverksreferanser; kontroll 213 uendrede.
+2. `POST /api/kommunetjenester/instanser`: modus kobling (115/120), 0 nye instanser, 0 nye koblinger og 11 485 som fantes; kontroll uendret.
+3. `POST /api/kommunetjenester/avvik?fil=lokale-regler.json`: 2 063 poster, 32 nye, 2 oppdaterte, 2 029 uendrede, 20 historiske og 22 nye
+   instanser (§6.3); kontroll 2 063 uendrede, 0 nye, 0 oppdaterte og 0 historiske.
+4. `python nettside/tools/eksporter-kommunetjenester.py` (gjort i PR-en).
+
+Samme rekkefølge mot den delte basen etter fletting; ventet utfall er det samme. Kopien er slettet etter omtrent åtte minutter.
+
 ## 6. Lokale regler fra kommunenes egne nettsider
 
 Biblioteket (forarbeid 2026-12-24, skrapeagent) har 3 881 poster fra 327 kommuner: 1 427 forskrifter, 1 367 gebyrregulativ, 585 vedtekter,
