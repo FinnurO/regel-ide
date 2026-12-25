@@ -114,6 +114,13 @@
    "embeter": [],
    "kilde": "ekteskapsloven § 16 (departementet fastsetter embetet); ifølge hovedinstruksen 2024 ØBOA (utenfor korpus)",
    "merknad": "Embetet står bare i hovedinstruksen, som ikke er i korpuset, og i forarbeidet er det ikke koblet til et embete. Ingen instans er laget."
+  },
+  "sf:digital-gravferdsmelding": {
+   "embeter": [
+    "VT"
+   ],
+   "kilde": "digdir.no og statsforvalteren.no: Statsforvalteren i Vestfold og Telemark er tjenesteeier for Digital gravferdsmelding for hele landet etter oppdrag fra Barne- og familiedepartementet (lest 2026-12-25). Korpuset legger ikke oppgaven til ett embete (forskriften sier «Statsforvalteren»).",
+   "merknad": "Sentraliseringen hviler på kilder utenfor korpuset."
   }
  },
  "malgruppe": {
@@ -670,6 +677,62 @@
    },
    "avgjort": "prosjekteierens avgjørelse 2026-12-25",
    "grunn": "Flyttet til Statens vegvesen (prosjekteierens avgjørelse 2026-12-25). Skiltforskriften § 29 nr. 1 legger vedtaket om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Fylkeskommunen tar imot søknaden og forbereder saken etter Statens vegvesens saksbehandlingsrutine fra 2020, men treffer ikke vedtaket. Skjemaet er fylkeskommunens mottak, ikke en fylkeskommunal tjeneste."
+  }
+ },
+ "nye_mastere": {
+  "beskrivelse": "[Ny, oppfølgingen av #607 2026-12-25] Mastere som ikke finnes i forarbeidet, lagt til etter at begge juristagentene i måling 4 sa ja (presisjon/svar-mastere-g1.json og -g2.json, spørsmål 3). Samme felt som kandidatene i forarbeid/fsm-*-kandidater.json.",
+  "sf:digital-gravferdsmelding": {
+   "id": "sf:digital-gravferdsmelding",
+   "navn": "Tilknyting til Digital gravferdsmelding",
+   "omrade": "Gravferd",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "gravplassmyndighet",
+   "formal": "Gjere det mogleg for etterlatne å løyse oppgåver og val etter gravplasslova digitalt, gjennom ei felles løysing som gravplassmyndigheiter, krematorium og gravferdsbyrå knyter seg til.",
+   "resultat": "Godkjend tilknyting (avtale) med vilkår, eller avslag.",
+   "hjemmel": "gravplassloven § 25 første ledd; forskrift 5. juni 2024 nr. 940 om Digital gravferdsmelding § 3 første ledd (kommunar der gravplassmyndigheita brukar løysinga), § 4 første ledd (statsforvaltaren kan stille vilkår for tilknyting) og § 5 (behandlingsansvar)",
+   "sentralisert": "Statsforvaltaren i Vestfold og Telemark",
+   "merknad": "Avtaleskjemaet «Avtale om tilknyting til Digital gravferdsmelding» er søknaden i tenesta. Retta mot gravplassmyndigheiter, krematorium og gravferdsbyrå.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+     "paragraf": "§ 25",
+     "status": "rettingsrunden"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/05/940/nor",
+     "paragraf": "§ 3",
+     "status": "rettingsrunden"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/05/940/nor",
+     "paragraf": "§ 4",
+     "status": "rettingsrunden"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/05/940/nor",
+     "paragraf": "§ 5",
+     "status": "rettingsrunden"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "måling 4, spørsmål 3 (G1, G2)"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
   }
  }
 }

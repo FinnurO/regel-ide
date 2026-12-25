@@ -1,0 +1,195 @@
+{
+ "agent": "g1",
+ "dato": "2026-12-25",
+ "vurderinger": [
+  {
+   "id": "fk:dokumentasjon",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 5-4 andre ledd gir retten til dokumentasjon og forskriftshjemmelen. Opplæringsforskrifta § 9-54 fjerde ledd: fylkeskommunen skal utferde fag-/sveinebrev og praksisbrev; andre og tredje ledd: fylkeskommunen utferdar vitnemål til lærlingar og privatistar (elles skolen, som fylkeskommunen eig); sjuande ledd: ny dokumentasjon (duplikat) ved tap. § 9-51 tredje ledd andre punktum: fylkeskommunen utferdar kompetansebevis for lærlingar, lærekandidatar og privatistar. § 9-49 tredje ledd: fylkeskommunen avgjer søknader etter paragrafen. Plikt er rett: «skal utferde», rett etter § 5-4 andre ledd."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vilkår og innhald følgjer av oppll. § 5-4 og forskrifta kap. 9 (nasjonal forskrift frå departementet); skjema fastsette av Utdanningsdirektoratet (§ 9-54 sjette ledd). Ingen heimel for regional forskrift; brukaren har rettskrav når vilkåra er oppfylte. nasjonalt_lik."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet speglar retten i § 5-4 andre ledd. Resultatet er dokumentet brukaren får (vitnemål, kompetansebevis, fag-/sveinebrev, praksisbrev, duplikat etter § 9-54 sjuande ledd). Målgruppa samsvarer med § 5-4 andre ledd (elevar, privatistar, praksiskandidatar, lærlingar)."
+   }
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Hol. § 9-8 første ledd: «Statsforvalteren skal overprøve vedtak etter § 9-5 tredje ledd bokstav b og c» og prøve alle sider av saka. § 9-9 tredje ledd siste punktum: statsforvaltaren «kan i særlige tilfeller gi dispensasjon fra utdanningskravet». Myndigheita følgjer direkte av lova. Plikt er rett for hovudavgjerda (overprøving er obligatorisk); dispensasjonen er ein kan-del under same master. Klage etter § 9-11 første ledd er rett skild ut."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Overprøvinga skjer etter nasjonale vilkår i §§ 9-5 til 9-7; ingen heimel for regional forskrift. Dispensasjon etter § 9-9 tredje ledd er snever («i særlige tilfeller») og endrar ikkje hovudtenesta. nasjonalt_lik."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet følgjer § 9-1 første ledd (hindre vesentleg skade, førebyggje og avgrense tvang). Resultatet (godkjenning/underkjenning, dispensasjon) er det kommunen og brukaren får; § 9-11 andre ledd stadfester at statsforvaltaren kan nekte å godkjenne. Målgruppa kommunar + personane vedtaka gjeld er rett."
+   }
+  },
+  {
+   "id": "sf:lovlighetskontroll",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Koml. § 27-1 (krav frå tre medlemer, departementet skal kontrollere; andre ledd eige tiltak), § 27-2 (kva som kan kontrollerast), § 27-3 (innhald, fjerde ledd: skal oppheve ugyldig vedtak). Delegering: forskrift 2019/1096 kap. IX første ledd gir statsforvaltaren fullmakt for kommunale vedtak med unntak av kyrkje- og gravplasslovgjevinga; forskrift 2022/1304 kap. I første ledd gir fullmakt også for kommunale vedtak etter gravplassloven og trossamfunnsloven (og kap. I andre ledd erstattar unntaket i 1096). Kap. IX andre ledd: fagdepartementa for fylkeskommunale vedtak – rett skildra. Plikt er rett: når krav etter § 27-1 første ledd blir oppretthalde, «skal» saka sendast og kontrollerast."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kontrollen er ein rettsbunden lovlegkontroll etter §§ 27-2 og 27-3; ingen regional forskrift og ikkje fritt skjønn i realitetsavgjerda. Eige-initiativ-kontrollen (§ 27-1 andre ledd) er eit tilleggsalternativ som ikkje gir ulike reglar for den som krev kontroll. nasjonalt_lik."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet er dei tre kontrollpunkta i § 27-3 første ledd. Resultatet (stadfesta/oppheva) følgjer av § 27-3 fjerde ledd. Målgruppa «kommuner» er rett etter definisjonane."
+   }
+  },
+  {
+   "id": "sf:kommunal-garanti",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Koml. § 14-19 første ledd: garanti er berre gyldig om vedtaket er godkjent av departementet, som berre skal vurdere om garantien er i strid med første ledd. Forskrift 2019/1096 kap. VII første ledd gir statsforvaltaren fullmakt til å godkjenne kommunale garantivedtak og nekte godkjenning; andre ledd: saker av særleg betydning går til departementet; tredje ledd: fylkeskommunale garantiar hjå departementet. Plikt er rett: godkjenning er rettsbunden («skal bare vurdere»)."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vurderingstemaet er bunde av § 14-19 første ledd og nasjonal forskrift; ingen regional forskrift eller fritt skjønn. nasjonalt_lik."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir vilkåra i § 14-19 første ledd første punktum. Resultatet og rettsverknaden (ugyldig utan godkjenning) følgjer av § 14-19 første ledd andre punktum; unntaket for små beløp (andre ledd) er ikkje nemnt, men endrar ikkje resultatet. Målgruppe kommunar er rett."
+   }
+  },
+  {
+   "id": "sf:grensejustering",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Inndelingslova § 6 (Kongen gjer vedtak om grensejustering), § 8 fjerde ledd (søknad til statsforvaltaren), § 9 første ledd (avgjerd om utgreiing). Kongens mynde etter § 6 delegert til departementet ved forskrift 2019/1096 kap. I; departementet har delegert vidare ved forskrift 2017/313 nr. 2 (mindre saker ved semje, ikkje fylkesgrense) og nr. 4 (avgjerd om utgreiing). Kjeda held. Kompetanse er rett: avgjerda er skjønnsmessig og ingen har krav på grensejustering."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen heimel for regional forskrift, men reelt skjønn om grensa skal justerast og om utgreiing skal setjast i gang (§ 9, 2017/313 nr. 2 og 4). lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet byggjer på inndelingslova § 1 (formålstenlege einingar, lokal medverknad og initiativrett). Resultatet (vedtak om justering/avslag, avgjerd om utgreiing) er rett. Målgruppa samsvarer med initiativretten i § 8 første ledd (innbyggjarar, grunneigarar, næringsdrivande, kommunestyret)."
+   }
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forurl. § 11 første ledd («kan etter søknad gi tillatelse»), § 16 (vilkår), § 81 første ledd nr. 2 og andre ledd. Forskrift 1983/1245 punkt 2 (i korpuset): Kongens mynde etter § 81 andre ledd delegert til KLD. T-3/12 kap. 1 stadfester at KLD fastset forureiningsmyndigheita; kap. 2 med pkt. 2.1–2.4 legg saksområda (industri, avfall, vassdrag, utfylling, mudring/dumping frå land, industrielt avløp m.m.) til statsforvaltaren, og kap. 4 gir mynde etter §§ 11 og 16. Kompetanse er rett (§ 11 er ein kan-regel med interesseavveging i femte ledd). Merknad: mudring/dumping som ikkje skjer frå land hviler på forurensningsforskriften kap. 22, som ikkje er i korpuset; dette er opplyst i heimelteksten og gjeld ein mindre del. «Slam» og «deponi for reine massar» i namnet er avfallsanlegg etter § 29 (T-3/12 pkt. 2.2) og overlappar sf:avfallsanlegg – vurder å flytte dei dit."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Statsforvaltaren har ikkje forskriftsmynde (T-3/12 kap. 4: «gjelder ikke myndighet til å fastsette forskrifter»), men § 11 gir reelt skjønn (femte ledd: avveging av ulemper og fordelar). lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet (verne ytre miljø mot forureining) samsvarer med forurl. § 1 og § 11. Resultatet er løyve med vilkår eller avslag. Merknad: «eigenrapportering og melding om avløpsutslepp som handlingar» høyrer ikkje heime i resultatfeltet, men gjer det ikkje feil."
+   }
+  },
+  {
+   "id": "sf:avfallsanlegg",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forurl. § 11 første ledd (kan gi løyve), § 29 første ledd (opplagsplass/anlegg for behandling av avfall må ha løyve etter kap. 3), § 81. Forskrift 1983/1245 punkt 2 (Kongens mynde etter § 81 andre ledd til KLD). T-3/12 pkt. 2.2: statsforvaltaren er myndigheit for avfallsanlegg etter § 29 første ledd med unntak for avfallsforbrenning (avfallsforskriften kap. 10), behandlingsanlegg for farleg avfall og opphogging av offshoreinstallasjonar; kap. 4 gir mynde etter §§ 11 og 16. Avfallsforskriften § 9-3 første ledd nr. 16 (statsforvaltaren er forureiningsmyndigheit for deponi), § 9-7 (løyvekrav deponi), § 4-7 (løyvekrav behandlingsanlegg for kasserte køyretøy, jf. § 4-16 om tilsyn), § 11-6 (løyvekrav farleg avfall) og § 11-16 andre ledd (statsforvaltaren gir løyve til mottak og mellomlagring). Unntaka er rett skildra. Kompetanse er rett (§ 11 kan; § 9-7 andre ledd set berre minstekrav)."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen regional forskriftsheimel (T-3/12 kap. 4 gir ikkje forskriftsmynde), men reelt skjønn etter § 11 femte ledd og § 16 om løyve og vilkår. lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet samsvarer med forurl. § 1 og avfallsforskriften § 9-1 / § 4-1. Resultatet (løyve med vilkår eller avslag) er det verksemda får. Målgruppa er rett."
+   }
+  },
+  {
+   "id": "sf:melding-bransje",
+   "hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "Det bærande grunnlaget – meldeplikta og at statsforvaltaren er myndigheit – står i forurensningsforskriften kap. 24, 26–30 og 33, som heimelteksten sjølv seier ikkje er i korpuset; eg finn heller ikkje teksten (forskrift/2004/06/01/931 er registrert utan tekst). Forurl. § 9 andre ledd (forskrift i staden for løyve) og § 81 er rett som rammeheimlar. T-3/12 pkt. 3.1 lister kapitla, men pkt. 3 seier sjølv at oversikta er teken med av informasjonsomsyn. Ikkje kontrollerbart → usikker. Pliktart plikt verkar rett (motta og registrere melding)."
+   },
+   "niva": {
+    "svar": "usikker",
+    "begrunnelse": "Meldeplikta og standardkrava er nasjonale (forskrift frå departementet). Men resultatfeltet tek med «eventuelt krav om løyve», og T-3/12 pkt. 3.1 seier at statsforvaltaren «kan likevel vurdere å konsesjonsbehandle» verksemda (unnateke kap. 25) – ein kan-regel med skjønn som etter regelen om sterkaste heimel peikar mot lokalt_skjonn. Sjølve forskriftsteksten er ikkje i korpuset, så dette kan ikkje avgjerast. Anten bør «eventuelt krav om løyve» takast ut (det er sf:forurensning-tillatelse), eller nivået bør vere lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet (forskrift i staden for individuelt løyve, jf. forurl. § 9 andre ledd, og at verksemdene skal vere kjende for oppfølging) er dekkjande. Resultatet «registrert melding» er det verksemda oppnår. Målgruppa er rett."
+   }
+  },
+  {
+   "id": "sf:tilsyn-forurensning",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forurl. § 48 første ledd («skal føre tilsyn»), § 7 fjerde ledd (kan påleggje tiltak), § 81. Forskrift 1983/1245 punkt 2 og T-3/12 kap. 2 og kap. 4 (statsforvaltaren kan bruke § 7 fjerde ledd, § 48 og §§ 49–52 innanfor saksområda i pkt. 2 og der myndigheita er lagd direkte i forskrift). Plikt er rett for tilsynet (§ 48 «skal»). Lista har § 7 utan ledd; teksten presiserer fjerde ledd."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen regional forskrift, men tilsynet blir prioritert etter eigne planar og ressursar og pålegg etter § 7 fjerde ledd er kan-vedtak. lokalt_skjonn er rett etter definisjonen."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet byggjer på forurl. § 1 og § 48 andre ledd («se til at reglene ... blir fulgt»). Resultatet (svar, eventuelt pålegg) er rett, og målgruppa dekkjer både verksemdene og dei som melder."
+   }
+  },
+  {
+   "id": "sf:kantvegetasjon",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Vannressursloven § 11 tredje ledd: «Vassdragsmyndigheten kan i særlige tilfelle frita for kravet i første ledd.» § 64 første ledd: Kongen fastset kven som er vassdragsmyndigheit. Kgl.res. 29.08.2025 (forskrift 2025/1739) kap. II nr. 1: «Statsforvalteren skal være vassdragsmyndighet etter §§ 11 og 15 tredje ledd.» Forskrift 2025/2429 kap. I (i kraft 1.1.2026) gir oppfølgingsmynde (§§ 53, 55, 59–60b) for saker etter § 11 – ikkje bærande for fritaket, men rett som handlingar. Kompetanse er rett."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen heimel for regional forskrift (kommunen kan fastsetje breidda etter § 11 andre ledd, men det er ikkje statsforvaltarens tenesta); fritak «i særlige tilfelle» er eit kan-skjønn. lokalt_skjonn."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir § 11 første ledd (motverke avrenning, levestad for planter og dyr) og unntaket i tredje ledd. Resultatet (fritak med vilkår eller avslag) og målgruppa (grunneigarar og tiltakshavarar, jf. § 11 andre ledd) er rette."
+   }
+  },
+  {
+   "id": "sf:verneomrade",
+   "hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "Nml. § 48 første ledd (forvaltningsmyndigheita «kan» gjere unntak) og § 77 første ledd (eldre delegeringar står ved lag; § 48 gjeld eldre vernevedtak) er rette. For fredingar etter dei eldre naturvernlovene er kjeda kontrollerbar: kgl.res. 1983/1385 kap. I første ledd legg forvaltningsansvaret til statsforvaltaren, kap. II nr. 1 og 2 gir fullmakt og dispensasjonsmynde (med unntak for nokre nasjonalparkar hos Statskog). Men for område verna etter nml. (og verneforskrifter etter 1983) følgjer forvaltningsmyndigheita av den einskilde verneforskrifta, som heimelteksten seier ikkje er i korpuset – her kan det ikkje kontrollerast at statsforvaltaren er den som avgjer, og for mange område er det nasjonalpark-/verneområdestyre. 2013/1223 gjeld berre Miljødirektoratets mynde til å oppnemne styre, ikkje statsforvaltaren. Pliktart kompetanse er rett. Samla: usikker."
+   },
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Nivåverdien lokal_forskrift_pakrevd med etiketten «områdeforskrift fra Kongen» er i seg sjølv rett etter definisjonen. Men heimelfeltet for regional forskrift viser til nml. § 62; det rette er § 34 første ledd («Kongen i statsråd fastsetter det enkelte verneområde ... ved forskrift») og § 34 fjerde ledd (forbod, regulering og søknadsplikt i forskrifta). § 62 gjeld myndigheit etter lova. Feil paragraf for rettsgrunnlaget → feil (rett nivå, feil heimel)."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir vilkåra i § 48 første ledd. Resultatet «Dispensasjon med vilkår» er det søkjaren får; «eller avslag» manglar samanlikna med dei andre masterane, men det gjer ikkje resultatet feil. Målgruppa er rett."
+   }
+  },
+  {
+   "id": "svv-serviceskilt",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Skiltforskriften § 29 nr. 1 første punktum: «Statens vegvesen kan treffe vedtak om å sette opp eller ta ned andre offentlige trafikkskilt enn dem som omfattes av bestemmelsene i § 26–§ 28 for riksveg, fylkesveg og privat veg.» Serviceskilt (§ 13–14, skiltgruppe 6) og virksomhetsvisning er ikkje omfatta av §§ 26–28, så § 29 nr. 1 gjeld. Vtrl. § 5 andre ledd gir departementet heimel til å fastsetje kva myndigheit som treffer vedtak, og til å leggje mynde til fylkeskommunane – det er ikkje gjort for § 29 i korpuset. Statens vegvesen er altså rett vedtaksmyndigheit for serviceskilt ved fylkesveg. Kompetanse («kan») er rett. Skildringa av at fylkeskommunen tek imot søknaden og førebur saka står ikkje i korpuset, men samsvarer med vegvesen.no; det er eit framlegg på høyring (24-54309) om å overføre skiltmynde på fylkesveg til fylkeskommunane, men ikkje noko vedteke i korpuset. Eigendel etter §§ 38–44 er «vegmyndigheten» sitt vedtak, for fylkesveg fylkeskommunen."
+   }
+  }
+ ],
+ "sporsmal": [
+  {
+   "id": "teieplikt-delegering",
+   "svar": "ja",
+   "begrunnelse": "Strpl. § 118 første ledd og tvl. § 22-3 andre ledd legg samtykkekompetansen til «departementet». Utan delegeringsvedtaka har statsforvaltaren inga mynde, så nodane er bærande og må stå i hjemmellista (elles held ikkje lista, berre teksten). Kontroll av kvar node: (1) forskrift/2012/10/05/955 kap-I/ledd-1: BLDs mynde etter § 118 og § 22-3 «delegeres ... til landets statsforvaltere», avgrensa til teieplikt etter barnevernsloven § 13-1 – ja. (2) forskrift/2024/06/19/1377 kap-I/ledd-1/punkt-1 (strpl. § 118, og i tillegg § 230 forklaring til politiet) og punkt-2 (tvl. § 22-3) til statsforvaltaren for kommunalt og fylkeskommunalt tilsette etter introduksjons- og integreringslova – ja; punkt-3 (avgrensinga) og innleiinga kap-I/ledd-1 bør takast med for samanhengen. Kap. II i same vedtak går til IMDi, ikkje statsforvaltaren, og skal ikkje med. (3) forskrift/2022/07/05/1304 kap-II/ledd-1 (tvl. § 22-3 andre ledd) og kap-III/ledd-1 (strpl. § 118 første ledd) – ja; ledd-2 i begge kapitla gjeld berre retten til å gjere greie for standpunktet (§ 118 andre ledd / § 22-3 tredje ledd) og er ikkje samtykkekompetanse. (4) forskrift/2012/05/31/474 ledd-1: Arbeidsdepartementets mynde for kommunalt tilsette i arbeids- og velferdsforvaltninga «delegeres herved til Fylkesmannen» – ja. Ingen av dei oppgitte nodane manglar delegering til statsforvaltaren/fylkesmannen. Pliktart «plikt» er rett: § 118 første ledd tredje punktum og § 22-3 andre ledd andre punktum seier at samtykke «kan bare nektes» når openberring kan skade staten/allmenne interesser eller vere urimeleg – samtykke er hovudregelen og avgjerda er rettsbunden, så etter løyveregelen er det plikt."
+  },
+  {
+   "id": "treslag-delegering",
+   "svar": "ja",
+   "begrunnelse": "Forskrift 2012/460 § 4 første ledd gjer Miljødirektoratet til ansvarleg myndigheit; andre ledd gir berre høve til å delegere. Det er delegeringsvedtaket forskrift/2012/06/26/1493 ledd-1 («delegerer ... forvaltningsmyndighet etter forskriftens § 5 og § 13 til Fylkesmannen») som gjer statsforvaltaren til vedtaksorgan; ledd-2 stadfester at Fylkesmannen «treffer enkeltvedtak» og at direktoratet er klageinstans. Begge nodane er bærande (ledd-1 klart, ledd-2 støttande) og skal stå i lista. § 13 seier at ansvarleg myndigheit kan oppheve eller endre vilkår, setje nye vilkår eller kalle løyvet tilbake, jf. nml. § 67; § 13 er delegert saman med § 5. Han er ikkje bærande for sjølve løyvet, men er heimelen for endring/tilbakekall, som er handlingar under same master. Sidan teksten nemner § 13, bør § 13 stå i lista òg (tekst og liste skal halde begge); alternativt fjernast frå teksten. Pliktart kompetanse er rett (§ 7 andre ledd «kan gis», og nml. § 30 tredje ledd)."
+  },
+  {
+   "id": "digital-gravferdsmelding",
+   "svar": "ja",
+   "begrunnelse": "Ikkje som teneste til etterlatne: valet av gravferd og ansvaret for gravlegging ligg hos gravplassmyndigheita/kommunen (gravplassloven § 9, forskrift 2024/940 § 6), og DGM er berre kanalen. Men tilknytinga av verksemder er ei eiga statsforvaltaroppgåve med eiga avgjerd: master «Tilknyting til Digital gravferdsmelding». Pliktart: kompetanse – gravplassloven § 25 første ledd første punktum («Statsforvalteren kan legge til rette ...») og forskrifta § 4 første ledd («Statsforvalteren kan stille vilkår for at gravplassmyndigheter, krematorier og gravferdsbyråer kan knytte seg til ...»). Målgruppe: gravplassmyndigheiter (kyrkjeleg fellesråd/kommune), godkjende krematorium og gravferdsbyrå. Resultat: godkjend tilknytingsavtale med vilkår (tilgang til å utveksle opplysningar i DGM), eller avslag. Bærande: gravplassloven § 25 første ledd første og andre punktum; forskrift 2024/940 § 2 første ledd, § 3 første ledd (DGM kan brukast der gravplassmyndigheita brukar det), § 4 første ledd og § 5 første ledd (statsforvaltaren er behandlingsansvarleg for løysinga); støttande gravplassloven § 26 andre ledd og forskrifta § 8 (deling utan hinder av teieplikt, berre gravferdsbyrå og krematorium av private). Avtaleskjemaet er søknaden i denne tenesta (handling under masteren). Korpuset legg ikkje oppgåva til ei bestemt statsforvaltar: lova og forskrifta seier berre «Statsforvalteren». Etter opne kjelder (statsforvalteren.no) er Statsforvaltaren i Vestfold og Telemark gitt ansvaret av departementet, men det står ikkje i korpuset; at éi embete løyser oppgåva for heile landet er uansett ikkje variasjon (nasjonalt_lik)."
+  }
+ ]
+}

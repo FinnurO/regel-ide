@@ -88,6 +88,81 @@
    "beskrivelse": "Samleside med skjemaer for mange saker.",
    "funnet_i": "måling 1 (vergemålsskjemaer, begge usikre)",
    "begrunnelse": "Mønster M5: lenken er en samleside (vergemal.no/skjema eller miljodirektoratet.no/verktoy/skjema) for mange sakstyper og myndigheter, ikke ett skjema i én sak."
+  },
+  {
+   "id": "M6",
+   "gruppe": "fylkeskommune",
+   "regex": "^redegjørelse - klage på vurdering|^oppfølgingsskjema bedrift$",
+   "ingen_mal": "intern",
+   "beskrivelse": "Interne blanketter for skolen eller fagopplæringen, tildelt en tjeneste til brukeren.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M6: redegjørelsen fylles ut av faglærer, sensor eller eksaminator og sendes med klagen (opplæringsforskrifta § 10-4 andre ledd), og oppfølgingsskjemaet er et møtereferat som arkiveres i elevmappa. Begge er interne blanketter, ikke en handling fra brukeren. Ikke en tjeneste."
+  },
+  {
+   "id": "M7",
+   "gruppe": "fylkeskommune",
+   "regex": "erasmus",
+   "fra_mal": [
+    "master:fk:laerekontrakt"
+   ],
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Søknad om utenlandsopphold gjennom Erasmus+ tildelt lærekontraktmasteren.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M7: Erasmus+ er et frivillig EU-mobilitetsprosjekt. Søknaden er ikke inngåelse eller endring av lærekontrakt (opplæringslova §§ 7-2 og 7-3), og ordningen er ikke lovpålagt."
+  },
+  {
+   "id": "M8",
+   "gruppe": "fylkeskommune",
+   "regex": "yrkesfaglig fordypning \\(yff\\) for privatister",
+   "nytt_mal": [
+    "fk:privatist"
+   ],
+   "beskrivelse": "Godkjenning av yrkesfaglig fordypning for privatister tildelt vurderingsmasteren.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M8: skjemaet hører til privatistordningen (opplæringslova § 23-1) og er merket «Privatisteksamen» i skjemaportalen. Det er ikke fritak, tilrettelegging eller vurdering etter opplæringsforskrifta kap. 9."
+  },
+  {
+   "id": "M9",
+   "gruppe": "fylkeskommune",
+   "regex": "mentor- og traineeordning for innvandrere",
+   "nytt_mal": [
+    "fk-t:frivillig-folkehelse"
+   ],
+   "beskrivelse": "Integreringstilskudd tildelt næringstilskudd.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M9: ordningen er et tilskudd til inkludering og integrering av innvandrere (overført fra IMDi), ikke næringsutvikling."
+  },
+  {
+   "id": "M10",
+   "gruppe": "fylkeskommune",
+   "regex": "^fagskolen helse - intensjonsavtale for (hospitering|praksis)",
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Samarbeidsavtale mellom fagskolen og en helseinstitusjon.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): én måleagent sa feil, den andre riktig",
+   "begrunnelse": "Mønster M10: avtalen gjelder hospiterings- eller praksisplasser mellom fagskolen og en virksomhet. Den er ikke et vedtak om eller et tilbud til en student, og ikke en tjeneste til brukeren."
+  },
+  {
+   "id": "M11",
+   "gruppe": "statsforvalter",
+   "regex": "^fisketillatelse$",
+   "fra_mal": [
+    "master:sf:laksefiske"
+   ],
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Søknad om fisketillatelse i Miljødirektoratets søknadssenter tildelt masteren for fiske i områder med rømt oppdrettsfisk.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M11: skjemaet gjelder tillatelse etter lakse- og innlandsfiskloven § 13 (stamfisk, settefisk, forskning, fiskekultur) eller naturmangfoldloven § 18. Det er en annen vedtakstype enn masteren (anadromforskriftene § 5 og § 6). Hvem som avgjør etter § 13, er ikke kontrollert, så skjemaet er ikke plassert."
+  },
+  {
+   "id": "M12",
+   "gruppe": "statsforvalter",
+   "regex": "digital gravferdsmelding",
+   "nytt_mal": [
+    "sf:digital-gravferdsmelding"
+   ],
+   "beskrivelse": "Avtale om tilknyting til Digital gravferdsmelding, tidligere ikke en tjeneste.",
+   "funnet_i": "oppfølgingen av #607, spørsmål 3 i måling 4 (begge juristagentene)",
+   "begrunnelse": "Mønster M12: avtaleskjemaet er søknaden om tilknyting i den nye masteren sf:digital-gravferdsmelding (forskrift 2024/940 § 4 første ledd)."
   }
  ]
 }

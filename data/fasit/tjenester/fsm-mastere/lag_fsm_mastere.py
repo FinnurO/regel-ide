@@ -25,9 +25,10 @@ RR = HER / 'rettingsrunde'
 # [Ny, rettingsrunde 2] Etter måling 2 (nivå og skjemakobling under terskelen): svar-niva-2-*.json og svar-klynger-2.json. Senere runder går foran.
 RETT = {}
 # [Ny, korpushull-runden 2026-12-25, docs/42 §9] svar-korpushull.json kommer etter målingene. [ENDRET, oppfølgingen av #607 2026-12-25]
-# svar-oppfolging-607.json kommer sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
+# svar-oppfolging-607.json kommer etter dem, og svar-maling-4.json (rettinger etter kontrollmåling 4) sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
 for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json', RR / 'svar-korpushull.json',
-                                                                                                                                 RR / 'svar-oppfolging-607.json']:
+                                                                                                                                 RR / 'svar-oppfolging-607.json',
+                                                                                                                                 RR / 'svar-maling-4.json']:
     if not _f.exists():
         continue
     for _r in json.load(open(_f, encoding='utf-8'))['rettinger']:
@@ -139,6 +140,9 @@ def lag(gk):
     with contextlib.redirect_stdout(io.StringIO()):
         doc, rader = bygg.bygg(gk, g['kilde'], g['modul'], g['kand'])
     kand = doc['kandidater']
+    # [Ny, oppfølgingen av #607 2026-12-25] Mastere som ikke finnes i forarbeidet (rettelser.json «nye_mastere»), for eksempel
+    # sf:digital-gravferdsmelding etter spørsmål 3 i måling 4.
+    kand = kand + [dict(c) for k, c in R.get('nye_mastere', {}).items() if k != 'beskrivelse' and k.startswith(gk + ':') and k not in {x['id'] for x in kand}]
     klager_r = R['klager'] if gk == 'sf' else {}
 
     # ---------------- Klassifisering ----------------

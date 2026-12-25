@@ -132,15 +132,15 @@
     "over_terskel": true
    },
    "skjemakobling": {
-    "runde": "3",
-    "riktige": 54,
-    "n": 60,
-    "presisjon": 0.9,
+    "runde": "4",
+    "riktige": 111,
+    "n": 120,
+    "presisjon": 0.925,
     "wilson95": [
-     0.799,
-     0.953
+     0.864,
+     0.96
     ],
-    "over_terskel": false
+    "over_terskel": true
    }
   }
  },
@@ -1298,8 +1298,6 @@
     "klage på vurdering",
     "klageskjema for muntlig, muntlig-praktisk eller praktisk eksamen",
     "privatisteksamen - dokumentert fravær på eksamensdagen",
-    "redegjørelse - klage på vurdering",
-    "redegjørelse - klage på vurdering - privatister",
     "søknad om fritak for vurdering og/eller opplæring i fag for privatister",
     "søknad om fritak fra eksamen i kroppsøving",
     "søknad om fritak fra faget yrkesfaglig fordypning (yff) på bakgrunn av relevant praksis",
@@ -1307,7 +1305,6 @@
     "søknad om fritak fra vurdering i norsk sidemål for privatister",
     "søknad om fritak i kroppsøving for privatister",
     "søknad om fritak i norsk sidemål for privatister",
-    "søknad om godkjenning av yrkesfaglig fordypning (yff) for privatister",
     "søknad om tilrettelegging av eksamen for privatister",
     "søknad om vurdering med udokumentert fravær mellom 10 og 15%"
    ],
@@ -1344,7 +1341,7 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 28,
+   "skjema": 25,
    "enheter_med_skjema": 6
   },
   {
@@ -1426,21 +1423,21 @@
    "maling": {
     "hjemmel": {
      "status": "sikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
+     "runde": "4",
+     "i_utvalget": true,
+     "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "formal_resultat": {
      "status": "sikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
+     "runde": "4",
+     "i_utvalget": true,
+     "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "niva": {
      "status": "sikker",
-     "runde": "3",
+     "runde": "4",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
@@ -1501,6 +1498,7 @@
     "avmelding privatisteksamen",
     "innlevering av bekreftelse på rett til gratis eksamen",
     "registrering av privatister under særskilt ordning",
+    "søknad om godkjenning av yrkesfaglig fordypning (yff) for privatister",
     "søknad om privatisteksamen i norsk for minoritetsspråklige med kort botid",
     "søknad om privatisteksamen i norsk for språklige minoriteter med kort botid",
     "søknad om tilbakebetaling av eksamensavgift",
@@ -1537,7 +1535,7 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 7,
+   "skjema": 8,
    "enheter_med_skjema": 3
   },
   {
@@ -1791,7 +1789,6 @@
     "heving av lærekontrakt",
     "heving av lærekontrakt / opplæringskontrakt / kontrakt for fagbrev på jobb",
     "innmelding til kontrakt og oppmelding til prøve – kandidater som følger modulbasert opplæringsløp i skole",
-    "læretid i europa/erasmus+ utveksling - søknad om å delta",
     "melding om avbrudd i læretiden",
     "melding om endring av stillingsprosent i læretiden",
     "melding om endring i læreforhold",
@@ -1800,8 +1797,7 @@
     "melding om modulstrukturert videregående opplæring",
     "melding om oppstart etter avbrudd i læretiden",
     "søknad om kontrakt for fagbrev på jobb",
-    "søknad om læretid i europa for lærlinger",
-    "søknadsskjema for utenlandsopphold gjennom erasmus+ for lærlinger"
+    "søknad om læretid i europa for lærlinger"
    ],
    "ytre_lister": [
     "KOSTRA 570"
@@ -1834,8 +1830,8 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 18,
-   "enheter_med_skjema": 8
+   "skjema": 16,
+   "enheter_med_skjema": 7
   },
   {
    "id": "fk:laerebedrift",
@@ -1906,7 +1902,6 @@
     "godkjenning av lærebedrift, nytt lærefag og samarbeidsorgan",
     "godkjenning som lærebedrift",
     "melding om ny faglig leder",
-    "oppfølgingsskjema bedrift",
     "rapport for samarbeidsorgan for lærebedrifter",
     "samarbeidsavtale som læreplassgarantist",
     "søknad om godkjenning av nytt lærefag",
@@ -1952,7 +1947,7 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 24,
+   "skjema": 23,
    "enheter_med_skjema": 8
   },
   {
@@ -5094,6 +5089,7 @@
     "rapportering – etablering og utvikling av kommunale frisklivs-, lærings- og meistringstilbod",
     "rapportskjema - tilskudd fra trøndelag fylkeskommune til sommerjobb for ungdom",
     "søknad - frivillighetsløyve",
+    "søknad om midler til mentor- og traineeordning for innvandrere",
     "søknad om tilskudd fra redningsplanken",
     "søknad om tilskudd til frivillige organisasjoner",
     "søknad om tilskudd til liv og røre på egen skole",
@@ -5105,7 +5101,7 @@
     "ulf - ungdommens livskvalitetsfond"
    ],
    "merknader": [],
-   "skjema": 20
+   "skjema": 21
   },
   {
    "id": "fk-t:naering",
@@ -5119,14 +5115,13 @@
     "rapportering – cowork møre og romsdal",
     "rekrutterings- og kvotefondet – søknad",
     "stimuleringsmidler for å fremme deltakelse i interreg-programmene fra kommuner og næringsliv i agder",
-    "søknad om midler til mentor- og traineeordning for innvandrere",
     "søknad om tilskudd til etablereropplæring for innvandrere",
     "søknad om utviklingsstipend som ambassadør for lokal mat",
     "søknad på kystutviklingsfondet",
     "søknad til etablereropplæring for innvandrere"
    ],
    "merknader": [],
-   "skjema": 10
+   "skjema": 9
   },
   {
    "id": "fk-t:trafikksikkerhet",
@@ -5232,8 +5227,6 @@
     "fagskolen - søknad om tilpasset studieløp",
     "fagskolen - søknad om tilrettelegging",
     "fagskolen fg kurs påmeldingskjema",
-    "fagskolen helse - intensjonsavtale for hospitering",
-    "fagskolen helse - intensjonsavtale for praksis",
     "innsøking til moduler i stomi og i sår og sårbehandling for helsefagarbeidere",
     "innsøkning til moduler i eldrehelse",
     "oppmelding til kontinueringseksamen ved bodø maritime fagskole",
@@ -5252,7 +5245,7 @@
    "merknader": [
     "Avgjørelse 5: skjemaene er registrert på fylkeskommunen fordi fagskolene (Fagskolen Vestfold og Telemark, i Agder, Innlandet, i Nord, i Nordland, Bodø maritime fagskole og Trøndelag høyere yrkesfagskole) ikke finnes som egne virksomheter i registeret (søk på «fagskol» 2026-12-25 gir bare Norges grønne fagskole – Vea, som ikke har skjema her)."
    ],
-   "skjema": 23
+   "skjema": 21
   },
   {
    "id": "fk-t:leige",
@@ -5359,6 +5352,8 @@
    "bekreftelse på gjennomført opplæring i yrkessjåførfaget": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
    "dokumentasjon av verneverdige bygninger": "Rettingsrunden: Dokumentasjon av verneverdige (ikke automatisk fredete) bygninger hører ikke under undersøkelsesplikten i kulturminneloven § 9. Navnet sier ikke hvilken sak det gjelder. Ikke plassert.",
    "elevavtale - leieavtale": "Rettingsrunden: «Elevavtale - leieavtale» er en leieavtale (PC, utstyr eller hybel), ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det gjelder. Ikke plassert.",
+   "fagskolen helse - intensjonsavtale for hospitering": "Mønster M10: avtalen gjelder hospiterings- eller praksisplasser mellom fagskolen og en virksomhet. Den er ikke et vedtak om eller et tilbud til en student, og ikke en tjeneste til brukeren. Ikke plassert.",
+   "fagskolen helse - intensjonsavtale for praksis": "Mønster M10: avtalen gjelder hospiterings- eller praksisplasser mellom fagskolen og en virksomhet. Den er ikke et vedtak om eller et tilbud til en student, og ikke en tjeneste til brukeren. Ikke plassert.",
    "fullføringsplan": "Rettingsrunden: «Fullføringsplan» er ikke en inntakssak etter opplæringsforskrifta kap. 4. Navnet sier ikke hvilken sak det gjelder. Ikke plassert.",
    "helseerklæring bupa": "Rettingsrunden: «Helseerklæring BUPA» sier ikke at den gjelder tannhelsetenesta (tannhelsetjenesteloven § 2-1). Saken følger ikke av navnet eller url-en. Ikke plassert.",
    "hjelp til å fjerne krypsiv": "Rettingsrunden: En anmodning om hjelp til å fjerne krypsiv er ikke en søknad om løyve til fysiske tiltak etter forskrift om fysiske tiltak i vassdrag § 1. Bistandsordningen har ingen master. Ikke plassert.",
@@ -5366,6 +5361,7 @@
    "klage på gebyr": "Rettingsrunden: «Klage på gebyr» sier ikke hvilket gebyr eller hvilken sak det gjelder. Kollektivtransport følger ikke av navnet eller url-en. Ikke plassert.",
    "kontaktskjema kollektiv - billettkontroll og gebyr": "Mønster M2: masteren er fylkeskommunens ansvar for å yte godtgjøring til rutetransport (yrkestransportlova § 22). Billettkontroll, gebyr og refusjon til passasjerer er forholdet mellom passasjer og operatør eller administrasjonsselskap, ikke et vedtak etter § 22. Ikke plassert.",
    "krav om refusjon": "Rettingsrunden: «Krav om refusjon» sier ikke hva som skal refunderes. Ikke plassert.",
+   "læretid i europa/erasmus+ utveksling - søknad om å delta": "Mønster M7: Erasmus+ er et frivillig EU-mobilitetsprosjekt. Søknaden er ikke inngåelse eller endring av lærekontrakt (opplæringslova §§ 7-2 og 7-3), og ordningen er ikke lovpålagt. Ikke plassert.",
    "nettskolen - påmelding til nettundervisning": "Mønster M2: påmelding til fag eller kurs i en nettskole er organisering av opplæringstilbudet, ofte for elever som alt har skoleplass eller for voksne. Det er ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det er. Ikke plassert.",
    "nettundervisning ved trysil videregående skole": "Rettingsrunden: Begge måleagentene i måling 3: uklart om det er inntak eller påmelding til enkeltfag på nett. Ikke plassert.",
    "oppfølgingsavtale": "Rettingsrunden: «Oppfølgingsavtale» sier ikke hva saken er. Det kan like gjerne være oppfølgingstenesta eller oppfølging i læreforhold som inntak. Ikke plassert.",
@@ -5385,6 +5381,7 @@
    "søknad om tilskudd til å tette tak": "Rettingsrunden: Tilskudd til istandsetting av bygninger er ikke kulturtilskudd. Forskrift om tilskudd til fredete kulturminner i privat eie § 3 gjelder bare fredete kulturminner, og navnet sier ikke at ordningen er begrenset til dem. Ikke plassert.",
    "søknad til fundament": "Rettingsrunden: «Søknad til Fundament» sier ikke hva ordningen er. Næringstilskudd følger ikke av navnet eller url-en. Ikke plassert.",
    "søknad yrkessjåfør": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
+   "søknadsskjema for utenlandsopphold gjennom erasmus+ for lærlinger": "Mønster M7: Erasmus+ er et frivillig EU-mobilitetsprosjekt. Søknaden er ikke inngåelse eller endring av lærekontrakt (opplæringslova §§ 7-2 og 7-3), og ordningen er ikke lovpålagt. Ikke plassert.",
    "valg av annen skole enn nærskole": "Skjema hos feil gruppe: en annen aktør treffer vedtaket."
   },
   "tillegg_rest": "",
@@ -5480,6 +5477,7 @@
    "nettskolen samtykkeskjema for opptak av fellesundervisning": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "nils test": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "nytt skjema - samtykke fra elever over 18 år om kontaktperson og deling av informasjon": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "oppfølgingsskjema bedrift": "Mønster M6: redegjørelsen fylles ut av faglærer, sensor eller eksaminator og sendes med klagen (opplæringsforskrifta § 10-4 andre ledd), og oppfølgingsskjemaet er et møtereferat som arkiveres i elevmappa. Begge er interne blanketter, ikke en handling fra brukeren. Ikke en tjeneste.",
    "partsinnsyn i elevdokumentasjon": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (fk:aktorplikter)",
    "partsinnsyn i personaldokumentasjon": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (fk:aktorplikter)",
    "partsinnsyn i saker hos agder fylkeskommune": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (fk:aktorplikter)",
@@ -5491,6 +5489,8 @@
    "påmelding til eksamensforberedende kurs nettskolen innlandet": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "påmelding til nettkurs hos nettskolen i nordland": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "påmelding til nettskolen i nordland": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "redegjørelse - klage på vurdering": "Mønster M6: redegjørelsen fylles ut av faglærer, sensor eller eksaminator og sendes med klagen (opplæringsforskrifta § 10-4 andre ledd), og oppfølgingsskjemaet er et møtereferat som arkiveres i elevmappa. Begge er interne blanketter, ikke en handling fra brukeren. Ikke en tjeneste.",
+   "redegjørelse - klage på vurdering - privatister": "Mønster M6: redegjørelsen fylles ut av faglærer, sensor eller eksaminator og sendes med klagen (opplæringsforskrifta § 10-4 andre ledd), og oppfølgingsskjemaet er et møtereferat som arkiveres i elevmappa. Begge er interne blanketter, ikke en handling fra brukeren. Ikke en tjeneste.",
    "registering av nytt medlem i prøvenemnd": "Rettingsrunden: Registrering av prøvenemndsmedlem er internt.",
    "registrere personalia/endre bankkontonummer": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "registrering av brukere i biblioteksystemet": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -5622,6 +5622,55 @@
     "klynger": [
      "melding fra prøvenemd",
      "tilleggsprotokoll ved en ikke bestått fag-/ svenne- eller kompetanseprøve"
+    ],
+    "skjema": 2
+   },
+   {
+    "id": "M6",
+    "beskrivelse": "Interne blanketter for skolen eller fagopplæringen, tildelt en tjeneste til brukeren.",
+    "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+    "klynger": [
+     "oppfølgingsskjema bedrift",
+     "redegjørelse - klage på vurdering",
+     "redegjørelse - klage på vurdering - privatister"
+    ],
+    "skjema": 3
+   },
+   {
+    "id": "M7",
+    "beskrivelse": "Søknad om utenlandsopphold gjennom Erasmus+ tildelt lærekontraktmasteren.",
+    "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+    "klynger": [
+     "læretid i europa/erasmus+ utveksling - søknad om å delta",
+     "søknadsskjema for utenlandsopphold gjennom erasmus+ for lærlinger"
+    ],
+    "skjema": 2
+   },
+   {
+    "id": "M8",
+    "beskrivelse": "Godkjenning av yrkesfaglig fordypning for privatister tildelt vurderingsmasteren.",
+    "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+    "klynger": [
+     "søknad om godkjenning av yrkesfaglig fordypning (yff) for privatister"
+    ],
+    "skjema": 1
+   },
+   {
+    "id": "M9",
+    "beskrivelse": "Integreringstilskudd tildelt næringstilskudd.",
+    "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+    "klynger": [
+     "søknad om midler til mentor- og traineeordning for innvandrere"
+    ],
+    "skjema": 1
+   },
+   {
+    "id": "M10",
+    "beskrivelse": "Samarbeidsavtale mellom fagskolen og en helseinstitusjon.",
+    "funnet_i": "måling 4 (presisjon/maling-4.json): én måleagent sa feil, den andre riktig",
+    "klynger": [
+     "fagskolen helse - intensjonsavtale for hospitering",
+     "fagskolen helse - intensjonsavtale for praksis"
     ],
     "skjema": 2
    }
@@ -5879,12 +5928,12 @@
   },
   "skjema_i_kilden": 646,
   "skjemarader_i_rapporten": 655,
-  "skjema_til_master": 280,
-  "skjema_til_tillegg": 152,
+  "skjema_til_master": 275,
+  "skjema_til_tillegg": 150,
   "skjema_til_klage": 0,
-  "skjema_ikke_tjeneste": 181,
+  "skjema_ikke_tjeneste": 184,
   "skjema_feil_gruppe": 9,
-  "skjema_ikke_plassert": 28,
+  "skjema_ikke_plassert": 32,
   "skjema_med_flere_mal": 4,
   "enheter_med_skjema": 11,
   "medlemmer": 15,
