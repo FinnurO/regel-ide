@@ -50,6 +50,14 @@ der den avviker fra handlingen, som Herøy) og `lovreferanser.json` (referanser 
 `X-Bruker-Id`. Uten `skriv=true` er det en tørrkjøring. Uten `kiKall=true` brukes bare lagrede svar; skjema uten svar blir usikre med
 grunnen «ikke vurdert av KI». Rapporten har tallene per lag, per art og per grunn, og resultatet per skjema.
 
+**Modellen i oppdagelseskilden** ([Ny, kh-04, #611]). KI-rader har oppdagelseskilden `ki:<modell>:skjemakobling`. Modellen er den som laget
+svaret, ikke den som er konfigurert når kjøringen går (`RegelIde:KiAgent:Modell`). Steg A, B og B2 lagrer derfor modellen med svaret i
+`ki-utdata/<kilde>/` (feltet `modell`), og oppdagelseskilden lages av modellen i svaret fra steg A. Svar som ble laget før modellen ble lagret,
+har ikke feltet. For dem beholder skrivingen oppdagelseskilden som står i basen. En ny rad fra et slikt svar får den konfigurerte modellen,
+fordi det ikke finnes noen annen kilde for modellen. En ny kjøring uten `kiKall` gir dermed 0 oppdaterte rader, også når den konfigurerte modellen
+er endret. Det låses av `SkjemakoblingModellproveniensTests`. Før rettingen ga en slik kjøring på testkopien 450 oppdaterte rader for
+fylkeskommunene og 183 for statsforvalterne, uten at sikkerheten endret seg.
+
 Nettsiden eksporteres med `python nettside/tools/eksporter-skjemakobling.py` fra rapportene i `data/fasit/skjema/rapport/`.
 
 ## 4. Terskelen
@@ -518,9 +526,10 @@ Tellingen er skjema med minst én sikker hjemmelrad som ikke er foreldet. I nett
 fordi de tre skjemaene som publiseres hos statsforvalteren, ikke har sikker hjemmel. Aktøren og arten er de samme som før for alle 190 skjemaene
 med en ny regel. Ingen andre skjema endret sikkerhet. De foreldede radene er KI-forslagene til hjemmel som regelen erstatter.
 
-For fylkeskommunene og statsforvalterne endret ingen sikkerhet seg. Oppdateringene der kommer av at modellnavnet i oppdagelseskilden skrives om
-etter modellen som er konfigurert nå, og ikke etter modellen som laget svaret (kh-04). Disse kildene skal derfor ikke kjøres mot den delte basen
-i denne runden.
+For fylkeskommunene og statsforvalterne endret ingen sikkerhet seg. Oppdateringene der kom av at modellnavnet i oppdagelseskilden ble skrevet om
+etter modellen som var konfigurert, og ikke etter modellen som laget svaret (kh-04). Disse kildene skal derfor ikke kjøres mot den delte basen
+i denne runden. [ENDRET, kh-04 løst i #611] Feilen er rettet (§3). Tallene i tabellen er målt før rettingen. Kjøres kallene under etter at #611
+er flettet, ventes færre oppdaterte rader for Oppgaveregisteret, fordi de lagrede svarene beholder modellnavnet som står i basen (ikke målt).
 
 **Kallrekkefølge mot den delte basen** (etter §12):
 
@@ -531,4 +540,4 @@ i denne runden.
 
 Alle kallene er uten `kiKall`. Etterpå eksporteres nettsiden med `python -I nettside/tools/eksporter-skjemakobling.py`.
 
-**Uklarheter:** kh-01 til kh-04 i `uklarheter.json`.
+**Uklarheter:** kh-01 til kh-04 i `uklarheter.json`. kh-04 er løst i #611 (§3).

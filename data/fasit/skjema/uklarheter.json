@@ -889,9 +889,13 @@
         {
           "side": "",
           "tekst": "Modellen bør lagres med svaret (ki-utdata) og brukes i oppdagelseskilden. Det er en egen kodeendring."
+        },
+        {
+          "side": "",
+          "tekst": "Rettet i #611: steg A, B og B2 lagrer modellen med svaret (\"modell\" i ki-utdata), og oppdagelseskilden lages av den. Et svar som ble laget før modellen ble lagret, beholder oppdagelseskilden som står i basen. En ny rad fra et slikt svar får den konfigurerte modellen, fordi det ikke finnes noen annen kilde for modellen."
         }
       ],
-      "avgjort": "Ikke rettet her. Kallrekkefølgen for denne runden kjører bare de tre kildene som får nye regler."
+      "avgjort": "Løst i #611. En ny kjøring uten kiKall gir 0 oppdaterte rader, også når den konfigurerte modellen er endret (SkjemakoblingModellproveniensTests)."
     }
   ]
 }

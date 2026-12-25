@@ -278,14 +278,16 @@ public sealed record KiHjemmelforslag(
     [property: JsonPropertyName("ledd")] int? Ledd,
     [property: JsonPropertyName("lovdata_id")] string? LovdataId = null);
 
-/// <summary>Svaret i steg A (forslaget) for ett skjema.</summary>
+/// <summary>Svaret i steg A (forslaget) for ett skjema. [Ny, kh-04] <see cref="Modell"/> er modellen som laget svaret, lagret med svaret i ki-utdata
+/// (<c>RegelIde:KiAgent:Modell</c> da kallet ble gjort). Null for svar som ble laget før modellen ble lagret.</summary>
 public sealed record KiSkjemaforslag(
     [property: JsonPropertyName("id")] string Id,
     [property: JsonPropertyName("art")] string? Art,
     [property: JsonPropertyName("ansvarlig")] string? Ansvarlig,
     [property: JsonPropertyName("hjemler")] IReadOnlyList<KiHjemmelforslag>? Hjemler,
     [property: JsonPropertyName("konfidens")] string? Konfidens,
-    [property: JsonPropertyName("begrunnelse")] string? Begrunnelse);
+    [property: JsonPropertyName("begrunnelse")] string? Begrunnelse,
+    [property: JsonPropertyName("modell")] string? Modell = null);
 
 /// <summary>Svaret i steg B (kontrollen mot lovteksten) for ett skjema.</summary>
 public sealed record KiSkjemakontroll(
@@ -311,6 +313,10 @@ public sealed record SkjemaResultat(
     string? Konfidens, string? Kontroll, string? KontrollAktor, string? Begrunnelse, string? KontrollBegrunnelse, string? Regel,
     IReadOnlyList<string> UloesteLover, string? UloestAktor, string Oppdagelseskilde, string Innholdsnokkel, bool KildeSamsvar = false, bool HjemmelFraKilden = false)
 {
+    /// <summary>[Ny, kh-04] Sann når KI-oppdagelseskilden ikke kommer fra det lagrede svaret (svaret ble laget før modellen ble lagret med det), men
+    /// fra modellen som er konfigurert nå. Skrivingen beholder da oppdagelseskilden som står i basen, så en ny kjøring ikke skriver om proveniensen.</summary>
+    public bool KiModellUkjent { get; init; }
+
     /// <summary>Publiseres i lista over koblede skjema når begge lag er sikre.</summary>
     public bool Koblet => AktorSikkerhet == Skjemakoblinger.Sikker && HjemmelSikkerhet == Skjemakoblinger.Sikker;
 }
