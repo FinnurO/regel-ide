@@ -124,6 +124,9 @@ public sealed class HandbokImportTjeneste(RegelIdeDbContext db)
         DateOnly? gyldigTil = null,
         string? normativVirkning = null,
         DateTimeOffset? hentet = null,
+        string? eli = null,
+        string? annetOmDokumentet = null,
+        byte[]? innhold = null,
         CancellationToken ct = default)
     {
         if (string.IsNullOrWhiteSpace(tittel))
@@ -162,6 +165,12 @@ public sealed class HandbokImportTjeneste(RegelIdeDbContext db)
             GyldigTil = gyldigTil,
             NormativVirkning = normativVirkning,
             Hentet = hentet,
+            // [Ny, korpushull-runden 2026-12-25, docs/42 §9] For statlige dokumenter uten ELI (StatligDokumentImport): identifikatoren
+            // (utstederens stabile adresse), kildeangivelsen og tekstlaget med hash. Tomme for håndbøkene som før.
+            Eli = eli,
+            AnnetOmDokumentet = annetOmDokumentet,
+            Innhold = innhold,
+            InnholdsHash = innhold is null ? null : Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(innhold)).ToLowerInvariant(),
             OpprettetAv = attribuertTil,
             OpprettetTidspunkt = DateTimeOffset.UtcNow,
         };

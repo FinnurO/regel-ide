@@ -405,13 +405,20 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                         rid = await db.Rettskilder.Where(r => r.Eli == eli && r.Entitetsstatus == "gjeldende").Select(r => (Guid?)r.Id).FirstOrDefaultAsync(ct);
                         rettskilder[eli] = rid;
                     }
+                    // [ENDRET, korpushull-runden 2026-12-25, docs/42 §9] Paragrafnoder har eId med ELI foran («…/nor/§5-1»). Noder uten paragraf
+                    // har relativ eId: kapittel og ledd i delegeringsvedtak med romertall («kap-IX/ledd-1», forskrift 2019 nr. 1096) og nodene i
+                    // statlige dokumenter uten ELI («kap2/pkt2.2», StatligDokumentImport). Finnes ikke den fulle formen, prøves den relative i
+                    // samme rettskilde; referansen får nodens egen eId. Begge krever at noden finnes; ellers er det et hull som før.
                     var full = $"{eli}/{h.Eid}";
-                    if (rid is null || !await db.RettskildeNoder.AnyAsync(n => n.RettskildeId == rid && n.Eid == full && n.Entitetsstatus == "gjeldende", ct))
+                    var nodeEid = rid is null ? null : await db.RettskildeNoder
+                        .Where(n => n.RettskildeId == rid && (n.Eid == full || n.Eid == h.Eid) && n.Entitetsstatus == "gjeldende")
+                        .OrderBy(n => n.Eid == full ? 0 : 1).Select(n => n.Eid).FirstOrDefaultAsync(ct);
+                    if (nodeEid is null)
                     {
                         hull.Add($"Hjemmelen {h.Eid} i {eli} finnes ikke som node i korpuset.");
                         continue;
                     }
-                    hjemler.Add((rid.Value, full));
+                    hjemler.Add((rid!.Value, nodeEid));
                 }
                 hull.AddRange((m.HjemlerUloste ?? []).Select(u => $"Hjemmel ikke koblet: {u}."));
             }
