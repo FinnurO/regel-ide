@@ -220,6 +220,182 @@
       "merknad": "Aktør 24/24 og departement 24/24. Navneformen er ikke med i tallet: to av 24 var feil (H04 «Norsk kulturminnefond, Sekretariatet», S15 bindestrek for tankestrek), og to hadde hjemmel i en opphevet instruks som står som Gjeldende i korpuset (H03, H05). Hjemmelsfunnene (H1 instruks, H2 oppretting, H3 navnevedtak) lagres ikke og har ingen nøkkel: 9 av 19 funngrupper var et gjeldende grunnlag for aktøren av den oppgitte typen, 0,47 (0,27–0,68), 3 usikre; typen alene 16/22. Avstemmingen: 6 av 10 c-er var riktig holdt tilbake (C01–C04 kunne vært koblet: orgnr i Forvaltningsdatabasen er en underenhet av aktørens orgnr). Koblingene i virksomhet_eksterne_referanser (a) er ikke målt."
     },
     {
+      "id": "fsm-master-formal-resultat",
+      "navn": "Mastertjenester for fylkeskommunene og statsforvalterne: formål, resultat og målgruppe",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 57,
+        "n": 60,
+        "presisjon": 0.95,
+        "wilson95": [
+          0.86,
+          0.98
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-2.json",
+        "utvalg": "60 av 110, tilfeldig med frø 902157 (utvalg-mastere-2.json)",
+        "sak": "docs/42",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 32,
+          "n": 60,
+          "presisjon": 0.533,
+          "wilson95": [
+            0.41,
+            0.65
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-1.json",
+          "utvalg": "runde 1",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "[Ny, byggesaken 2026-12-25, docs/42] Over terskelen etter rettingsrunden. Tre mastere er rettet etter målingen og står som usikre. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "fsm-master-hjemmel",
+      "navn": "Mastertjenester for fylkeskommunene og statsforvalterne: hjemmel og pliktart",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 58,
+        "n": 60,
+        "presisjon": 0.967,
+        "wilson95": [
+          0.89,
+          0.99
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-2.json",
+        "utvalg": "60 av 110, tilfeldig med frø 902157 (utvalg-mastere-2.json)",
+        "sak": "docs/42",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 34,
+          "n": 60,
+          "presisjon": 0.567,
+          "wilson95": [
+            0.44,
+            0.68
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-1.json",
+          "utvalg": "runde 1",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "[Ny, byggesaken 2026-12-25, docs/42] Over terskelen etter rettingsrunden. To nye agenter (C1, C2), begge må si riktig. Felles utvalg for begge gruppene. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "fsm-master-niva",
+      "navn": "Mastertjenester for fylkeskommunene og statsforvalterne: variasjonsnivå",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 55,
+        "n": 60,
+        "presisjon": 0.917,
+        "wilson95": [
+          0.82,
+          0.96
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-3.json",
+        "utvalg": "60 av 110, tilfeldig med frø 418093 (utvalg-mastere-3.json)",
+        "sak": "docs/42",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 40,
+          "n": 60,
+          "presisjon": 0.667,
+          "wilson95": [
+            0.54,
+            0.77
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-1.json",
+          "utvalg": "runde 1",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 52,
+          "n": 60,
+          "presisjon": 0.867,
+          "wilson95": [
+            0.76,
+            0.93
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-2.json",
+          "utvalg": "runde 2",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "[Ny, byggesaken 2026-12-25, docs/42] Over terskelen etter rettingsrunde 2 (bare nivå målt i runde 3, to nye agenter E1, E2). To mastere rettet etter målingen står som usikre. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "fylkeskommunemaster-skjemakobling",
+      "navn": "Mastertjenester for fylkeskommunene: skjema koblet til master eller tilleggstype (tildelingen)",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 36,
+        "n": 41,
+        "presisjon": 0.878,
+        "wilson95": [
+          0.74,
+          0.95
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-3.json",
+        "utvalg": "60 av 735, tilfeldig med frø 660251 (utvalg-skjema-3.json)",
+        "sak": "docs/42",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 23,
+          "n": 32,
+          "presisjon": 0.719,
+          "wilson95": [
+            0.55,
+            0.84
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-1.json",
+          "utvalg": "runde 1",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 38,
+          "n": 41,
+          "presisjon": 0.927,
+          "wilson95": [
+            0.81,
+            0.97
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-2.json",
+          "utvalg": "runde 2",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "[Ny, byggesaken 2026-12-25, docs/42] Skjemaene for fylkeskommunene i det felles utvalget på 60 (felles: 54/60). Under nedre grense (0,8), så koblingene er forslag i handling_masterforslag, ikke direkte koblinger. Tre klynger er rettet etter målingen. Vurdert av KI, ikke av et menneske."
+    },
+    {
       "id": "generisk-departementet-binding",
       "navn": "«departementet» bundet til ansvarlig departement (docs/37 §14, #573)",
       "art": "maskinregel",
@@ -2970,6 +3146,57 @@
       },
       "tidligere": [],
       "merknad": "Mange kort er samme nasjonale mal i ulike kommuner (alle fem riktige BPA-kort er skjema.no 701198), så utvalget er smalere enn 36 tilsier. De to mønstrene juristen ikke kunne avgjøre («henvisning», «Bu og miljø …») er holdt tilbake i reglene etter målingen; de er ikke målt på nytt. Forslagene står som Venter (maskinelt forslag i KI-sporet), ikke godkjent."
+    },
+    {
+      "id": "statsforvaltermaster-skjemakobling",
+      "navn": "Mastertjenester for statsforvalterne: skjema koblet til master eller tilleggstype (tildelingen)",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 18,
+        "n": 19,
+        "presisjon": 0.947,
+        "wilson95": [
+          0.75,
+          0.99
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-3.json",
+        "utvalg": "60 av 735, tilfeldig med frø 660251 (utvalg-skjema-3.json)",
+        "sak": "docs/42",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 21,
+          "n": 28,
+          "presisjon": 0.75,
+          "wilson95": [
+            0.57,
+            0.87
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-1.json",
+          "utvalg": "runde 1",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 16,
+          "n": 19,
+          "presisjon": 0.842,
+          "wilson95": [
+            0.62,
+            0.94
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-2.json",
+          "utvalg": "runde 2",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "[Ny, byggesaken 2026-12-25, docs/42] Skjemaene for statsforvalterne i det felles utvalget på 60 (felles: 54/60). Under nedre grense (0,8), så koblingene er forslag i handling_masterforslag, ikke direkte koblinger. Tre klynger er rettet etter målingen. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "statsrad-ordlydsregler",

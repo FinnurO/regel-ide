@@ -1,0 +1,248 @@
+{
+ "runde": "1",
+ "terskel": 0.9,
+ "nedre_grense": 0.8,
+ "regel": "Riktig = begge agentene sier riktig; usikker teller som feil.",
+ "mastere": {
+  "fro": 734211,
+  "populasjon": 110,
+  "n": 60,
+  "hjemmel": {
+   "begge": {
+    "riktige": 34,
+    "n": 60,
+    "presisjon": 0.567,
+    "wilson95": [
+     0.441,
+     0.684
+    ],
+    "over_terskel": false
+   },
+   "a1": {
+    "riktige": 35,
+    "n": 60,
+    "presisjon": 0.583,
+    "wilson95": [
+     0.457,
+     0.699
+    ],
+    "over_terskel": false
+   },
+   "a2": {
+    "riktige": 38,
+    "n": 60,
+    "presisjon": 0.633,
+    "wilson95": [
+     0.507,
+     0.744
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:akvakultur-lokalitet",
+    "fk:kml-automatisk-freda",
+    "fk:kml-dispensasjon",
+    "fk:ruteloyve",
+    "fk:veg-avkjorsel",
+    "fk:veg-bruk",
+    "fk:veg-byggegrense",
+    "fk:veg-leidning",
+    "fk:veg-skilt",
+    "sf:avfallsanlegg",
+    "sf:forliksrad",
+    "sf:grensejustering",
+    "sf:melding-bransje",
+    "sf:reindriftsmelding",
+    "sf:rovvilt-ftt",
+    "sf:skogfond",
+    "sf:skogfond-fritak",
+    "sf:tilskudd-natur",
+    "sf:tilsyn-forurensning",
+    "sf:utl-skilsmisse",
+    "sf:verneomrade"
+   ],
+   "uenige": [
+    "fk:realkompetanse",
+    "fk:vgo-vurdering",
+    "sf:gravplass-styring",
+    "sf:kommunal-garanti",
+    "sf:tilsyn-kommune"
+   ]
+  },
+  "niva": {
+   "begge": {
+    "riktige": 40,
+    "n": 60,
+    "presisjon": 0.667,
+    "wilson95": [
+     0.541,
+     0.773
+    ],
+    "over_terskel": false
+   },
+   "a1": {
+    "riktige": 41,
+    "n": 60,
+    "presisjon": 0.683,
+    "wilson95": [
+     0.558,
+     0.787
+    ],
+    "over_terskel": false
+   },
+   "a2": {
+    "riktige": 41,
+    "n": 60,
+    "presisjon": 0.683,
+    "wilson95": [
+     0.558,
+     0.787
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:akvakultur-lokalitet",
+    "fk:kml-automatisk-freda",
+    "fk:kml-dispensasjon",
+    "fk:ruteloyve",
+    "fk:veg-skilt",
+    "sf:avfallsanlegg",
+    "sf:ekteskap-slekt",
+    "sf:ekteskap-tidlegare",
+    "sf:ekteskap-verjemal",
+    "sf:grensejustering",
+    "sf:innlandsfisk-loyve",
+    "sf:melding-bransje",
+    "sf:privat-gravsted",
+    "sf:skogfond",
+    "sf:skogfond-fritak",
+    "sf:tilskudd-natur",
+    "sf:ugyldig-ekteskap-godkjenning",
+    "sf:utsetting-fisk"
+   ],
+   "uenige": [
+    "fk:tannhelse-prioritert",
+    "sf:gravplass-styring"
+   ]
+  },
+  "formal_resultat": {
+   "begge": {
+    "riktige": 32,
+    "n": 60,
+    "presisjon": 0.533,
+    "wilson95": [
+     0.409,
+     0.654
+    ],
+    "over_terskel": false
+   },
+   "a1": {
+    "riktige": 34,
+    "n": 60,
+    "presisjon": 0.567,
+    "wilson95": [
+     0.441,
+     0.684
+    ],
+    "over_terskel": false
+   },
+   "a2": {
+    "riktige": 47,
+    "n": 60,
+    "presisjon": 0.783,
+    "wilson95": [
+     0.664,
+     0.869
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:kml-automatisk-freda",
+    "sf:forliksrad",
+    "sf:gravplass-styring",
+    "sf:grensejustering",
+    "sf:laksefiske",
+    "sf:melding-bransje",
+    "sf:rovvilt-ftt",
+    "sf:skogfond",
+    "sf:tilskudd-natur",
+    "sf:tilsyn-forurensning",
+    "sf:ugyldig-ekteskap-godkjenning"
+   ],
+   "uenige": [
+    "fk:dokumentasjon",
+    "fk:drosjeloyve",
+    "fk:kystsel",
+    "fk:laerlingtilskudd",
+    "fk:opplaering-institusjon",
+    "fk:ot",
+    "fk:realkompetanse",
+    "fk:tannhelse-prioritert",
+    "fk:vaksne-utan-rett",
+    "fk:vaksne-vgo",
+    "fk:vgo-innforing",
+    "fk:vgo-ito",
+    "fk:vgo-overgang",
+    "fk:vgo-vurdering",
+    "sf:fritak-framandsprak",
+    "sf:innlandsfisk-loyve",
+    "sf:verneomrade"
+   ]
+  }
+ },
+ "skjema": {
+  "fro": 518377,
+  "populasjon": 808,
+  "n": 60,
+  "begge": {
+   "riktige": 44,
+   "n": 60,
+   "presisjon": 0.733,
+   "wilson95": [
+    0.61,
+    0.829
+   ],
+   "over_terskel": false
+  },
+  "b1": {
+   "riktige": 45,
+   "n": 60,
+   "presisjon": 0.75,
+   "wilson95": [
+    0.628,
+    0.842
+   ],
+   "over_terskel": false
+  },
+  "b2": {
+   "riktige": 46,
+   "n": 60,
+   "presisjon": 0.767,
+   "wilson95": [
+    0.646,
+    0.856
+   ],
+   "over_terskel": false
+  },
+  "enige_feil": [
+   "28946518-7d02-424f-b0a3-4175d4c8ca4b",
+   "2b45f7e9-eaca-4f2d-81d1-22f1cde8a918",
+   "2cdc2533-1243-4fca-a91f-2a593f6b2cd4",
+   "377ca0af-888c-4f95-b637-6b0e40973d99",
+   "3ada1a8c-ce81-406a-b6ad-3d0910a35d98",
+   "8314bd89-163a-4772-a513-7f682cdcdfda",
+   "a12602dd-e9fd-47a0-a82e-44ec2642c355",
+   "c0664252-f13e-4792-b197-6684f817be62",
+   "c5c07ef5-5ecc-4bfa-b29d-30886bbeca6a",
+   "d473d7cd-a931-46ec-90f9-c45388c400c7",
+   "e5862d10-8a98-478c-bfbf-6d68e0fa526c",
+   "eacf5214-2b98-45be-a9ea-b85264d357dd",
+   "fa2515df-6806-465b-9833-ba77382ef1b1"
+  ],
+  "uenige": [
+   "3f147958-d0b6-4802-b31f-825bdd923f08",
+   "4d588263-974a-4e1e-b951-bc07e8c46c36",
+   "96146217-15c7-42b7-9d2b-c20cea70949a"
+  ]
+ }
+}

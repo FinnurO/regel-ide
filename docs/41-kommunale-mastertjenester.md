@@ -5,6 +5,7 @@
 Lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke som er koblet til en master, er målt sikre (§6).
 [ENDRET, lokale regler runde 2 2026-12-25] Biblioteket er tatt inn på nytt med 6 219 regler og 63 interkommunale selskaper (IKS); de lokale
 forskriftene med Lovdata-id er målt på nytt med to juristagenter og er fortsatt sikre (§6.1). Status: PR, ikke flettet.
+[Ny, 2026-12-25] Samme modell for fylkeskommunene og statsforvalterne, med klage som handling og sentraliserte oppgaver: [docs/42](42-fylkeskommune-og-statsforvaltermastere.md).
 
 ## 1. Formål
 

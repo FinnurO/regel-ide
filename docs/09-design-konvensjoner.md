@@ -1895,3 +1895,20 @@ egen variant.
   interkommunalt selskap har merket «IKS» (`neutral`) og «kilde: <selskap> (org.nr. …)» i metateksten. Hjemmelen står med status i parentes
   («lest fra dokumentet, ikke målt sikker» eller «utledet fra tittelen, usikker»); en hjemmel lest fra feil del av dokumentet vises ikke.
   Presisjonstabellen har én rad per kriterium, også de som er under terskelen; en rad under terskelen har merket «Mulig lokal regel».
+
+## 69. Fylkeskommunenes og statsforvalternes mastere (byggesaken 2026-12-25, docs/42)
+
+- **Samme kort som §68, ordene følger gruppen.** `KommuneDekningKort` og `KommunensTjenesterKort` tar forvaltningsnivået og henter ordene fra
+  `GRUPPER` i `tjeneste/kommunetjenester.ts`: overskriften («Fylkeskommunene», «Statsforvalterne»), kolonnen («Fylkeskommune», «Embete»),
+  «Fylkeskommunens tjenester» eller «Statsforvalterens tjenester», og myndigheten i pliktart og myndighetskilde («Kompetanse
+  (statsforvalteren velger)», «Lagt til fylkeskommunen i loven»).
+- **Regionalt, ikke lokalt.** For fylkeskommunene og statsforvalterne heter nivåene «Regionalt skjønn», «Kan ha regional forskrift» og «Skal ha
+  regional forskrift» (`nivaTekst`), og hjemmelen står som «Hjemmel for regional forskrift». «Lik i hele landet» er felles.
+- **Aktørsiden:** kortet vises for virksomheter med forvaltningsnivå kommune, fylkeskommune eller statsforvalter; API-et sier gruppen
+  (`gruppe`). For et embete sier metateksten at sentraliserte oppgaver bare telles hos embetet de er lagt til.
+- **Nettsiden** (`gruppetjenester/`) følger §66 og §68: KI-sporet uten bryter, banner med målingene og terskelen. Én side med faner (lenker med
+  `aria-current="page"`, `?gruppe=`), fordi de to gruppene har samme struktur. Statsforvalterfanen har i tillegg «Sentraliserte oppgaver»
+  (embetene og kilden for fordelingen, «Embetet står ikke i korpuset» som `warning`) og «Klager» (førsteinstansens mastere i `details`).
+  Merkene på en master: «Lovpålagt» eller «Kompetanse», «Mot kommunene» (`neutral`), «Sentralisert» (`info`, embetene i `title`) og «Hjemmel
+  usikker» (`warning`). Velgeren grupperer enhetene i gruppen og «Andre eiere i kilden» med `optgroup`. Et skjema hos et embete en
+  sentralisert oppgave ikke er lagt til, står for seg under «Publisert, men oppgaven er lagt til et annet embete».

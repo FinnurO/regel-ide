@@ -1,0 +1,105 @@
+"""Samler målingene (maling-1/2/3.json) til fsm-mastere/maling.json og registrerer reglene i data/fasit/presisjon.json (docs/42 §7).
+
+  python data/fasit/tjenester/fsm-mastere/presisjon/samle_maling.py [dato]      (dato fra `date +%Y-%m-%d`; standard er datoen i maling-3)
+  python data/fasit/presisjon.py --skriv                                          (regner Wilson og sorterer etterpå)
+
+Gjeldende måling per mål er den siste: hjemmel og formål/resultat fra runde 2, nivå og skjemakobling fra runde 3. En master er «sikker» for et mål
+når målet er over terskelen og masteren ikke er rettet etter målingen (rettingsrunde/svar-maling-*.json); ellers «usikker». Mastere som er
+med i utvalget, får også hva begge agentene sa.
+"""
+import json, sys
+from pathlib import Path
+
+HER = Path(__file__).resolve().parent
+FSM = HER.parent
+REG = FSM.parents[1] / 'presisjon.json'
+DATO = sys.argv[1] if len(sys.argv) > 1 else '2026-12-25'
+M = {r: json.loads((HER / f'maling-{r}.json').read_text(encoding='utf-8')) for r in ('1', '2', '3')}
+GJELDENDE = {'hjemmel': '2', 'formal_resultat': '2', 'niva': '3'}
+RETTET = {}
+for r in ('2', '3'):
+    f = FSM / 'rettingsrunde' / f'svar-maling-{r}.json'
+    if f.exists():
+        for x in json.loads(f.read_text(encoding='utf-8'))['rettinger']:
+            for k in x['endringer']:
+                dim = 'niva' if k in ('niva', 'hjemmel_lokal_forskrift') else 'hjemmel' if k in ('hjemmel_tekst', 'kontroll', 'pliktart') else 'formal_resultat'
+                RETTET.setdefault(x['id'], set()).add((dim, r))
+
+
+def utvalg(r, typ):
+    return {u['id'] for u in json.loads((HER / f"utvalg-{typ}{'' if r == '1' else '-' + r}.json").read_text(encoding='utf-8'))['utvalg']}
+
+
+def per_gruppe(r, niva):
+    """Skjemamålingen for én gruppe: skjemaene i runde r sitt utvalg som gruppen publiserer, riktig når begge agentene sier riktig."""
+    from mal import RUNDER, maal
+    c = RUNDER[r]
+    u = [x for x in json.loads((HER / c['us']).read_text(encoding='utf-8'))['utvalg'] if x['gruppe'] == niva]
+    svar = [{v['id']: v['svar'] for v in json.loads((HER / f'svar-skjema-{a}.json').read_text(encoding='utf-8'))['vurderinger']} for a in c['s']]
+    return maal(sum(all(s[x['id']] == 'riktig' for s in svar) for x in u), len(u))
+
+
+def main():
+    per = {}
+    alle = set()
+    for niva in ('fylkeskommune', 'statsforvalter'):
+        alle |= {m['id'] for m in json.loads((FSM.parent / f'{niva}-mastere.json').read_text(encoding='utf-8'))['mastere']}
+    for mid in sorted(alle):
+        d = {}
+        for dim, r in GJELDENDE.items():
+            mm = M[r]['mastere'][dim]
+            over = mm['begge']['over_terskel']
+            rettet = any(x[0] == dim and x[1] >= r for x in RETTET.get(mid, set()))
+            i_utvalg = mid in utvalg(r, 'mastere')
+            feil = mid in mm['enige_feil'] or mid in mm['uenige']
+            d[dim] = dict(status='sikker' if over and not rettet and not (i_utvalg and feil) else 'usikker', runde=r,
+                          i_utvalget=i_utvalg, begge_riktig=(not feil) if i_utvalg else None, rettet_etter_malingen=rettet)
+        per[mid] = d
+    sk = M['3']['skjema']
+    samlet = dict(skjemakobling_per_gruppe={n: per_gruppe('3', n) for n in ('fylkeskommune', 'statsforvalter')}, beskrivelse='Gjeldende måling per mål (docs/42 §7). Riktig = begge agentene sier riktig; usikker teller som feil. Wilson 95 %; '
+                              'terskel 0,9 og nedre grense 0,8.',
+                  mal={dim: dict(runde=r, **M[r]['mastere'][dim]['begge']) for dim, r in GJELDENDE.items()} | {'skjemakobling': dict(runde='3', **sk['begge'])},
+                  historikk={r: {k: (v['begge'] if k == 'skjema' else {d: v[d]['begge'] for d in v if isinstance(v[d], dict) and 'begge' in v[d]})
+                                 for k, v in M[r].items() if k in ('mastere', 'skjema')} for r in M},
+                  per_master=per)
+    samlet['fk'] = samlet['sf'] = {'mal': samlet['mal']}
+    (FSM / 'maling.json').write_text(json.dumps(samlet, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+    reg = json.loads(REG.read_text(encoding='utf-8'))
+    def rad(rid, navn, b, r, typ, merknad, tidligere):
+        u = json.loads((HER / f"utvalg-{typ}{'' if r == '1' else '-' + r}.json").read_text(encoding='utf-8'))
+        return dict(id=rid, navn=navn, art='fasit', nokler=[], maling=dict(riktige=b['riktige'], n=b['n'], presisjon=b['presisjon'], wilson95=b['wilson95'],
+                    dato=DATO, kilde=f'data/fasit/tjenester/fsm-mastere/presisjon/maling-{r}.json',
+                    utvalg=f"{u['n']} av {u['populasjon']}, tilfeldig med frø {u['fro']} (utvalg-{typ}{'' if r == '1' else '-' + r}.json)", sak='docs/42', malt_av='ki-jurist'),
+                    tidligere=[dict(riktige=t['riktige'], n=t['n'], presisjon=t['presisjon'], wilson95=t['wilson95'], dato=DATO,
+                                    kilde=f'data/fasit/tjenester/fsm-mastere/presisjon/maling-{tr}.json', utvalg=f'runde {tr}', sak='docs/42', malt_av='ki-jurist')
+                               for tr, t in tidligere], merknad=merknad)
+    m1, m2, m3 = M['1']['mastere'], M['2']['mastere'], M['3']['mastere']
+    nye = [
+        rad('fsm-master-hjemmel', 'Mastertjenester for fylkeskommunene og statsforvalterne: hjemmel og pliktart', m2['hjemmel']['begge'], '2', 'mastere',
+            '[Ny, byggesaken 2026-12-25, docs/42] Over terskelen etter rettingsrunden. To nye agenter (C1, C2), begge må si riktig. Felles utvalg for begge gruppene. Vurdert av KI, ikke av et menneske.',
+            [('1', m1['hjemmel']['begge'])]),
+        rad('fsm-master-formal-resultat', 'Mastertjenester for fylkeskommunene og statsforvalterne: formål, resultat og målgruppe', m2['formal_resultat']['begge'], '2', 'mastere',
+            '[Ny, byggesaken 2026-12-25, docs/42] Over terskelen etter rettingsrunden. Tre mastere er rettet etter målingen og står som usikre. Vurdert av KI, ikke av et menneske.',
+            [('1', m1['formal_resultat']['begge'])]),
+        rad('fsm-master-niva', 'Mastertjenester for fylkeskommunene og statsforvalterne: variasjonsnivå', m3['niva']['begge'], '3', 'mastere',
+            '[Ny, byggesaken 2026-12-25, docs/42] Over terskelen etter rettingsrunde 2 (bare nivå målt i runde 3, to nye agenter E1, E2). To mastere rettet etter målingen står som usikre. Vurdert av KI, ikke av et menneske.',
+            [('1', m1['niva']['begge']), ('2', m2['niva']['begge'])]),
+    ]
+    # Skjemakoblingen er en regel per gruppe; tallet er delmengden av det felles utvalget for gruppen (bestemt av utvalget, ikke av resultatet).
+    for rid, niva, gruppe in (('fylkeskommunemaster-skjemakobling', 'fylkeskommune', 'fylkeskommunene'),
+                              ('statsforvaltermaster-skjemakobling', 'statsforvalter', 'statsforvalterne')):
+        per_runde = [(r, per_gruppe(r, niva)) for r in ('1', '2', '3')]
+        nye.append(rad(rid, f'Mastertjenester for {gruppe}: skjema koblet til master eller tilleggstype (tildelingen)', per_runde[-1][1], '3', 'skjema',
+                       f'[Ny, byggesaken 2026-12-25, docs/42] Skjemaene for {gruppe} i det felles utvalget på 60 (felles: '
+                       f"{sk['begge']['riktige']}/{sk['begge']['n']}). Under nedre grense (0,8), så koblingene er forslag i handling_masterforslag, ikke "
+                       'direkte koblinger. Tre klynger er rettet etter målingen. Vurdert av KI, ikke av et menneske.', per_runde[:-1]))
+    ider = {n['id'] for n in nye}
+    reg['regler'] = sorted([r for r in reg['regler'] if r['id'] not in ider] + nye, key=lambda r: r['id'])
+    REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    for n in nye:
+        print(n['id'], n['maling']['riktige'], '/', n['maling']['n'], n['maling']['wilson95'])
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,1398 @@
+[
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:drosjeloyve",
+  "tittel": "Drosjeløyve",
+  "omrade": "Samferdsel / løyve",
+  "pliktart": "plikt",
+  "rolle": "myndighetsutovelse",
+  "formal": "Sikre at persontransport utanfor rute med små motorvogner blir driven av løyvehavarar som fyller krava.",
+  "resultat": "Vedtak om drosjeløyve (eventuelt med vilkår) eller avslag; tilbakekalling av løyve; dispensasjon frå kravet om tilknyting til drosjesentral.",
+  "malgruppe": [
+   "søkjarar om drosjeløyve",
+   "drosjeløyvehavarar"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "yrkestransportlova § 9 (løyveplikt; dispensasjon frå krava i andre ledd), § 4 andre ledd (vilkår, jf. § 9 første ledd andre punktum), § 12 andre ledd (fylkeskommunen gir løyvet), § 29 (tilbakekalling); regional forskrift etter § 9 tredje ledd og § 9 b",
+  "hjemler": [
+   {
+    "kilde": "lov-2002-06-21-45",
+    "eid": "§9"
+   },
+   {
+    "kilde": "lov-2002-06-21-45",
+    "eid": "§4"
+   },
+   {
+    "kilde": "lov-2002-06-21-45",
+    "eid": "§12"
+   },
+   {
+    "kilde": "lov-2002-06-21-45",
+    "eid": "§29"
+   },
+   {
+    "kilde": "lov-2002-06-21-45",
+    "eid": "§9b"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_lokal_forskrift": "yrkestransportlova § 9 tredje ledd (forskrift om øvre grense for miljøskadeleg utslepp frå drosjer i ein kommune) og § 9 b første ledd (forskrift om einerett)",
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Vilkåra følgjer av § 9 første ledd jf. § 4 andre ledd («skal tildelast»), så plikt er rett. Tilbakekalling er § 29, ikkje § 9. Dispensasjonen i § 9 andre ledd gjeld kravet om tilknyting til sentral, ikkje løyveplikta. § 9 tredje ledd gir òg heimel for regional forskrift. Målgruppa er snevrare enn «innbyggere og virksomheter»."
+  ],
+  "hjemler_eli": [
+   "lov/2002/06/21/45 §9",
+   "lov/2002/06/21/45 §4",
+   "lov/2002/06/21/45 §12",
+   "lov/2002/06/21/45 §29",
+   "lov/2002/06/21/45 §9b"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:fisk-utsetting",
+  "tittel": "Løyve til utsetjing av innlandsfisk",
+  "omrade": "Natur og vassdrag",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Sikre at kultivering ved utsetjing av innlandsfisk og andre ferskvassorganismar tek vare på dei naturlege, stadeigne bestandane og ikkje sprer sjukdom, framande artar eller framande stammar (lakse- og innlandsfiskloven § 1).",
+  "resultat": "Løyve til utsetjing for kultiveringsformål, med vilkår om stamme, opphav, tal, stad og tid, eller avslag.",
+  "malgruppe": [
+   "fiskerettshavarar og andre som vil setje ut innlandsfisk for kultivering"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "forskrift om utsetting av fisk og andre ferskvannsorganismer § 2 fjerde ledd (fylkeskommunen), § 3 (vilkår); lakse- og innlandsfiskloven § 10",
+  "hjemler": [
+   {
+    "kilde": "forskrift-1993-11-11-1020",
+    "eid": "§2"
+   },
+   {
+    "kilde": "forskrift-1993-11-11-1020",
+    "eid": "§3"
+   },
+   {
+    "kilde": "lov-1992-05-15-47",
+    "eid": "§10"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "forskrift_tillagt",
+  "sentralisert": null,
+  "merknader": [
+   "«Søknad om fisketillatelse» er lagd hit med usikker heimel (truleg fiske for kultivering etter lakse- og innlandsfiskloven § 13).",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 2 fjerde ledd: «Fylkeskommunen kan gi tillatelse» – kompetanse med fritt skjønn som alle fylkeskommunane avgjer, utan heimel for regional forskrift, altså regionalt skjønn etter regelen for nivå. § 3 (vilkår) og lova § 10 (løyvekravet) er berande og mangla.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "forskrift/1993/11/11/1020 §2",
+   "forskrift/1993/11/11/1020 §3",
+   "lov/1992/05/15/47 §10"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:innlandsfisk-uttak",
+  "tittel": "Løyve til uttak av innlandsfisk til vitskaplege formål og lokale fiskereglar",
+  "omrade": "Natur",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Sikre at uttak og fiske av innlandsfisk som fylkeskommunen forvaltar, ikkje trugar bestandane, samstundes som forsking og berekraftig hausting blir mogleg (naturmangfoldloven § 18 andre ledd, lakse- og innlandsfiskloven § 1).",
+  "resultat": "Løyve til uttak av fisk til vitskaplege formål, eller avslag; regionale reglar om fisket som gjeld for fiskarane (§ 4).",
+  "malgruppe": [
+   "forskarar og institusjonar som søkjer om uttak av innlandsfisk",
+   "fiskarar i vassdrag med innlandsfisk som fylkeskommunen forvaltar"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "innlandsfiskeforskriften § 5 andre punktum (løyve til uttak til vitskaplege formål), jf. naturmangfoldloven § 18 første ledd bokstav f; § 4 (regionale reglar om fisket og fangstrapportering), jf. lakse- og innlandsfiskloven § 34",
+  "hjemler": [
+   {
+    "kilde": "forskrift-2009-06-26-851",
+    "eid": "§5"
+   },
+   {
+    "kilde": "forskrift-2009-06-26-851",
+    "eid": "§4"
+   },
+   {
+    "kilde": "lov-2009-06-19-100",
+    "eid": "§18"
+   },
+   {
+    "kilde": "lov-1992-05-15-47",
+    "eid": "§34"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_lokal_forskrift": "innlandsfiskeforskriften § 4: fylkeskommunen kan fastsetje nærare reglar om fisketid, reiskap, fangstmetodar, bifangst og fangstrapportering.",
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "forskrift_tillagt",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 5 andre punktum byggjer på naturmangfoldloven § 18 første ledd bokstav f, og § 4 på lova § 34; begge mangla. «Lokal forskrift» er regional forskrift frå fylkeskommunen.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "forskrift/2009/06/26/851 §5",
+   "forskrift/2009/06/26/851 §4",
+   "lov/2009/06/19/100 §18",
+   "lov/1992/05/15/47 §34"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:kml-dispensasjon",
+  "tittel": "Dispensasjon for inngrep i vedtaksfreda kulturminne",
+  "omrade": "Kulturminne",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Ta vare på vedtaksfreda kulturminne og kulturmiljø som kulturarv, men opne for tiltak i særlege tilfelle når dei ikkje inneber vesentlege inngrep (kulturminneloven § 1 og § 15a).",
+  "resultat": "Dispensasjon med vilkår eller avslag.",
+  "malgruppe": [
+   "eigarar og brukarar av vedtaksfreda kulturminne"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "kulturminneloven § 15a (og § 19 tredje ledd for fredningsområde) – departementet; lagt til fylkeskommunen ved forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 fjerde ledd (ikkje kyrkjer og ikkje kulturminne Riksantikvaren forvaltar, jf. § 2 femte og sjette ledd)",
+  "hjemler": [
+   {
+    "kilde": "lov-1978-06-09-50",
+    "eid": "§15a"
+   },
+   {
+    "kilde": "lov-1978-06-09-50",
+    "eid": "§19"
+   },
+   {
+    "kilde": "forskrift-2019-02-15-127",
+    "eid": "§3"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "delegert_statlig",
+  "sentralisert": null,
+  "merknader": [
+   "Fordelinga mellom Riksantikvaren og fylkeskommunen kan ikkje kontrollerast i korpuset (hjemmel_usikker).",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Delegeringa finst i korpuset: forskrift 15.02.2019 nr. 127 § 3 fjerde ledd gir fylkeskommunen myndigheit etter § 15a og § 19 tredje ledd; Riksantikvaren har saker etter § 2 sjette ledd og kyrkjer. Hjemmelen er dermed kontrollerbar. § 15a er «kan i særlige tilfelle» – fritt skjønn som alle fylkeskommunane utøver, altså regionalt skjønn.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "lov/1978/06/09/50 §15a",
+   "lov/1978/06/09/50 §19",
+   "forskrift/2019/02/15/127 §3"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:kystsel",
+  "tittel": "Løyve til jakt på kystsel",
+  "omrade": "Natur / hausting",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Sikre livskraftige selbestandar og samstundes gi høve til berekraftig hausting av sel innanfor fastsette kvotar (forskrifta § 1).",
+  "resultat": "Løyve til seljakt for bestemt person og område innanfor totalkvoten, eventuelt med maksimalkvote per jeger, eller avslag.",
+  "malgruppe": [
+   "seljegerar (søkjarar om løyve til seljakt)"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "forskrift om regulering av sel på norskekysten § 6 (løyve til seljakt, maksimalkvote per jeger), § 8 (søknad til fylkeskommunen), § 9 (melding om felling), § 10 (stans), § 13 (rapportering)",
+  "hjemler": [
+   {
+    "kilde": "forskrift-2009-12-22-1745",
+    "eid": "§6"
+   },
+   {
+    "kilde": "forskrift-2009-12-22-1745",
+    "eid": "§8"
+   },
+   {
+    "kilde": "forskrift-2009-12-22-1745",
+    "eid": "§9"
+   },
+   {
+    "kilde": "forskrift-2009-12-22-1745",
+    "eid": "§10"
+   },
+   {
+    "kilde": "forskrift-2009-12-22-1745",
+    "eid": "§13"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "forskrift_tillagt",
+  "sentralisert": null,
+  "merknader": [
+   "Gjeld berre kystfylka. Fylkeskommunen kan setje maksimalkvotar (§ 6 sjette ledd).",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9 og § 13 stod i hjemmelteksten men mangla i kontrollista. Forskrifta kallar det «tillatelse til seljakt»; lisens og fellingsløyve er ikkje omgrep i forskrifta. Rapportering er ei plikt for jegeren og høyrer ikkje til resultatet. Målgruppa er seljegerar.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "forskrift/2009/12/22/1745 §6",
+   "forskrift/2009/12/22/1745 §8",
+   "forskrift/2009/12/22/1745 §9",
+   "forskrift/2009/12/22/1745 §10",
+   "forskrift/2009/12/22/1745 §13"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:opplaering-institusjon",
+  "tittel": "Opplæring for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel",
+  "omrade": "Opplæring",
+  "pliktart": "plikt",
+  "rolle": "tjenesteyting",
+  "formal": "Sikre at retten til opplæring blir oppfylt òg for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel, slik at opplæringa held fram under opphaldet.",
+  "resultat": "Grunnskoleopplæring, førebuande opplæring for vaksne eller vidaregåande opplæring under opphaldet.",
+  "malgruppe": [
+   "barn, unge og vaksne i barnevernsinstitusjon, helseinstitusjon eller fengsel",
+   "barn og søsken til innlagde i helseinstitusjon"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "oppll. § 28-2 andre ledd, § 28-3, § 28-4, § 28-5",
+  "hjemler": [
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§28-2"
+   },
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§28-3"
+   },
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§28-4"
+   },
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§28-5"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Tre heimlar med same formål og resultat; slått saman.",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 28-2 andre ledd legg ansvaret etter §§ 28-3 til 28-5 til fylkeskommunen. § 28-4 første ledd andre punktum omfattar òg barn og søsken til innlagde. Resultatet er opplæringa sjølv, og målgruppa er snevrare enn «innbyggere og virksomheter»."
+  ],
+  "hjemler_eli": [
+   "lov/2023/06/09/30 §28-2",
+   "lov/2023/06/09/30 §28-3",
+   "lov/2023/06/09/30 §28-4",
+   "lov/2023/06/09/30 §28-5"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:realkompetanse",
+  "tittel": "Realkompetansevurdering",
+  "omrade": "Opplæring for vaksne",
+  "pliktart": "plikt",
+  "rolle": "myndighetsutovelse",
+  "formal": "Gi vaksne høve til å få godkjent kompetanse dei har skaffa seg gjennom arbeid, utdanning og anna, slik at opplæringa byggjer på det dei kan og dei raskare når fram til arbeid eller vidare utdanning (oppll. § 18-1).",
+  "resultat": "Vedtak om realkompetanse med dokumentasjon (kompetansebevis eller vitnemål) for godkjende fag, modular eller skoleår.",
+  "malgruppe": [
+   "vaksne med rett til vidaregåande opplæring for vaksne",
+   "vaksne som kommunen eller Arbeids- og velferdsetaten tilrår realkompetansevurdering"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "opplæringslova § 18-8 (rett til realkompetansevurdering; andre ledd for vaksne utan rett etter tilråding frå kommunen eller NAV), § 18-3 andre ledd, § 28-2; opplæringsforskrifta § 15-5 (forsvarleg vurdering) og § 15-27/§ 15-29 (dokumentasjon)",
+  "hjemler": [
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§18-8"
+   },
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§18-3"
+   },
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§28-2"
+   },
+   {
+    "kilde": "forskrift-2024-06-03-900",
+    "eid": "§15-5"
+   },
+   {
+    "kilde": "forskrift-2024-06-03-900",
+    "eid": "§15-29"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   " RKV ved inntak er handling under fk:vaksne-vgo (forskr. § 13-5 tredje ledd).",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Ansvaret for fylkeskommunen følgjer av § 28-2; forskrifta § 15-5 andre ledd og § 15-29 regulerer gjennomføring og dokumentasjon. Det gamle formålet («kartleggje og dokumentere») skildra aktiviteten; formålet følgjer av § 18-1."
+  ],
+  "hjemler_eli": [
+   "lov/2023/06/09/30 §18-8",
+   "lov/2023/06/09/30 §18-3",
+   "lov/2023/06/09/30 §28-2",
+   "forskrift/2024/06/03/900 §15-5",
+   "forskrift/2024/06/03/900 §15-29"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:tannhelse-vaksne",
+  "tittel": "Tannhelsetenester til vaksne betalande pasientar",
+  "omrade": "Tannhelse",
+  "pliktart": "kompetanse",
+  "rolle": "tjenesteyting",
+  "formal": "Gjere tannhelsetenester tilgjengelege i rimeleg grad for alle i fylket, òg vaksne utanfor dei prioriterte gruppene (§ 1-1 første ledd).",
+  "resultat": "Tannbehandling mot betaling.",
+  "malgruppe": [
+   "vaksne betalande pasientar utanfor dei prioriterte gruppene"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "tannhelsetjenesteloven § 1-3 andre ledd, jf. § 1-1 første ledd",
+  "hjemler": [
+   {
+    "kilde": "lov-1983-06-03-54",
+    "eid": "§1-3"
+   },
+   {
+    "kilde": "lov-1983-06-03-54",
+    "eid": "§1-1"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": {
+   "hjemmel": "fylkeskommunens bestemmingar (§ 1-3 andre ledd)",
+   "form": null
+  },
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "«kan»",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 1-3 andre ledd: «kan … yte tjenester til voksne pasienter mot betaling» – kompetanse, regionalt skjønn; pris tel ikkje. Formålet gjentok resultatet; § 1-1 første ledd gir grunnen. Målgruppa er vaksne betalande pasientar.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "lov/1983/06/03/54 §1-3",
+   "lov/1983/06/03/54 §1-1"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:vassdrag-tiltak",
+  "tittel": "Løyve til fysiske tiltak i vassdrag med innlandsfisk",
+  "omrade": "Natur og vassdrag",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Verne produksjonsvilkåra for innlandsfisk og andre ferskvassorganismar mot fysiske inngrep i vassdrag, og styre fiskekultiveringstiltak etter fylkesvise planar.",
+  "resultat": "Løyve med vilkår.",
+  "malgruppe": [
+   "tiltakshavarar i vassdrag utan anadrom laksefisk eller kreps"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "forskrift om fysiske tiltak i vassdrag § 1 fjerde ledd (fylkeskommunen for strekningar utan anadrom laksefisk eller kreps), § 2 (løyve og vilkår); lakse- og innlandsfiskloven § 7 andre ledd",
+  "hjemler": [
+   {
+    "kilde": "forskrift-2004-11-15-1468",
+    "eid": "§1"
+   },
+   {
+    "kilde": "forskrift-2004-11-15-1468",
+    "eid": "§2"
+   },
+   {
+    "kilde": "lov-1992-05-15-47",
+    "eid": "§7"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "forskrift_tillagt",
+  "sentralisert": null,
+  "merknader": [
+   "Statsforvaltaren har strekningar med anadrom laksefisk og kreps (sf:vassdrag-tiltak).",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrifta § 2: «Tillatelse … kan gis i enkeltsaker» og «bør gis i henhold til den fylkesvise kultiveringsplan» – fritt skjønn styrt av regionale planar, ikkje rettskrav. Då er det kompetanse og regionalt skjønn. § 2 mangla i hjemmelen.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "forskrift/2004/11/15/1468 §1",
+   "forskrift/2004/11/15/1468 §2",
+   "lov/1992/05/15/47 §7"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:veg-leidning",
+  "tittel": "Løyve til leidningar og graving i eller langs fylkesveg",
+  "omrade": "Fylkesveg",
+  "pliktart": "plikt",
+  "rolle": "myndighetsutovelse",
+  "formal": "Sikre trygg framkomst og ta vare på tilstanden og kvaliteten til fylkesvegen, samstundes som veggrunnen kan nyttast til leidningar og annan infrastruktur (ledningsforskrifta § 1, veglova § 1 a).",
+  "resultat": "Løyve til leidningsarbeid over, under eller langs fylkesveg, med vilkår, eller avslag.",
+  "malgruppe": [
+   "leidningseigarar og entreprenørar som arbeider for dei"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "veglova § 32 (løyve frå vegstyremakta), § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg); forskrift om ledninger i offentlig veg § 4 (søknad) og § 5 (vilkår for løyve)",
+  "hjemler": [
+   {
+    "kilde": "lov-1963-06-21-23",
+    "eid": "§32"
+   },
+   {
+    "kilde": "lov-1963-06-21-23",
+    "eid": "§9"
+   },
+   {
+    "kilde": "forskrift-2013-10-08-1212",
+    "eid": "§4"
+   },
+   {
+    "kilde": "forskrift-2013-10-08-1212",
+    "eid": "§5"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_lokal_forskrift": "Fylkeskommunen kan i forskrift leggje vegstyremakta til Statens vegvesen eller kommunen; fylkeskommunen blir då klageinstans (veglova § 9 andre ledd, § 11 femte ledd).",
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": {
+   "hjemmel": "gebyr etter forskrift (§ 32 andre ledd)",
+   "form": null
+  },
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Ledningsforskrifta § 5 første ledd: vegmyndigheita «skal gi tillatelse» når fordelane er større enn ulempene – plikt, nasjonale vilkår. § 9 andre ledd gjer fylkeskommunen til vegstyremakt. Nivået «regional forskrift mogleg» står ved lag (§ 9 andre ledd andre punktum: fylkeskommunen kan i forskrift leggje styremakta til Statens vegvesen eller kommunen)."
+  ],
+  "hjemler_eli": [
+   "lov/1963/06/21/23 §32",
+   "lov/1963/06/21/23 §9",
+   "forskrift/2013/10/08/1212 §4",
+   "forskrift/2013/10/08/1212 §5"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:vgo-bustad",
+  "tittel": "Hjelp til bustad (internat, elevheim, hybel) for elevar i vidaregåande opplæring",
+  "omrade": "Vidaregåande opplæring",
+  "pliktart": "plikt",
+  "rolle": "tjenesteyting",
+  "formal": "Sikre at elevar som ikkje kan nytte dagleg skyss, kan gjennomføre vidaregåande opplæring ved at dei har ein stad å bu.",
+  "resultat": "Tildeling av internat-/elevheimplass eller hjelp til å skaffe bustad.",
+  "malgruppe": [
+   "elevar i vidaregåande opplæring som ikkje kan nytte dagleg skyss til skolen"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "oppll. § 9-3, § 28-7 femte ledd",
+  "hjemler": [
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§9-3"
+   },
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§28-7"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": {
+   "hjemmel": "fylkeskommunen fastset husleige (ikkje lovregulert)",
+   "form": null
+  },
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 9-3: vilkåret er at eleven ikkje kan nytte dagleg skyss. Målgruppa er desse elevane. Hjemmel, pliktart og nivå er kontrollerte og står ved lag; korleis fylkeskommunen hjelper (internat, elevheim, hybel), er regionalt skjønn."
+  ],
+  "hjemler_eli": [
+   "lov/2023/06/09/30 §9-3",
+   "lov/2023/06/09/30 §28-7"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:vgo-overgang",
+  "tittel": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod)",
+  "omrade": "Vidaregåande opplæring",
+  "pliktart": "plikt",
+  "rolle": "tjenesteyting",
+  "formal": "Sikre at ungdom med rett til vidaregåande opplæring som manglar faglege eller språklege føresetnader, kan delta i og fullføre vidaregåande opplæring.",
+  "resultat": "Plass i eit førebuande opplæringstilbod (til dømes kombinasjonsklasse) før vidaregåande trinn 1.",
+  "malgruppe": [
+   "ungdom med rett til vidaregåande opplæring etter § 5-1 som manglar faglege eller språklege føresetnader"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "oppll. § 9-6",
+  "hjemler": [
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§9-6"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "§ 9-7 er kompetanse og kunne vore eigen master; slått saman fordi formål og resultat er det same.",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9-6 er plikta («skal ha eit opplæringstilbod»). § 9-7 er ein «kan»-kompetanse for kommunen og fylkeskommunen og skal etter avgjerd 3 teljast for seg; han er teken ut av denne plikt-masteren. Det gamle formålet gjentok resultatet."
+  ],
+  "hjemler_eli": [
+   "lov/2023/06/09/30 §9-6"
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "id": "fk:vgo-sprak",
+  "tittel": "Særskild språkopplæring i vidaregåande opplæring",
+  "omrade": "Vidaregåande opplæring",
+  "pliktart": "plikt",
+  "rolle": "tjenesteyting",
+  "formal": "Gi elevar med anna morsmål enn norsk og samisk nok norskferdigheiter til å følgje opplæringa.",
+  "resultat": "Vedtak om særskild språkopplæring (forsterka norsk, morsmål, tospråkleg fagopplæring).",
+  "malgruppe": [
+   "elevar i vidaregåande opplæring med anna morsmål enn norsk og samisk"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "oppll. § 6-5",
+  "hjemler": [
+   {
+    "kilde": "lov-2023-06-09-30",
+    "eid": "§6-5"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 6-5 første ledd gir retten til elevar med anna morsmål enn norsk og samisk. Hjemmel, pliktart, nivå, formål og resultat er kontrollerte og står ved lag."
+  ],
+  "hjemler_eli": [
+   "lov/2023/06/09/30 §6-5"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:anerkjenne-ekteskap",
+  "tittel": "Anerkjenning av ekteskap inngått i utlandet",
+  "omrade": "Familie",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Motverke tvangsekteskap, barneekteskap, fleirgifte og nærslektsekteskap inngått i utlandet, men opne for anerkjenning når sterke grunnar talar for det.",
+  "resultat": "Vedtak om at ekteskapet blir anerkjent i Noreg, eller avslag.",
+  "malgruppe": [
+   "partar i ekteskap inngått i utlandet som ikkje blir anerkjende etter ekteskapsloven § 18 b eller § 18 c"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "ekteskapsloven § 18 b tredje ledd og § 18 c andre ledd; forskrift 20.12.2024 nr. 3300 § 2 (lagt til Statsforvalteren i Østfold, Buskerud, Oslo og Akershus)",
+  "hjemler": [
+   {
+    "kilde": "lov-1991-07-04-47",
+    "eid": "§18b"
+   },
+   {
+    "kilde": "forskrift-2024-12-20-3300",
+    "eid": "§2"
+   },
+   {
+    "kilde": "lov-1991-07-04-47",
+    "eid": "§18c"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": {
+   "embeter": [
+    {
+     "orgnr": "974761319",
+     "navn": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus"
+    }
+   ],
+   "kilde": "ekteskapsloven § 18 b (departementet peker ut embetet); hovedinstruksen 2024 (utenfor korpus)",
+   "merknad": null
+  },
+  "merknader": [
+   "Rapporten frå skjemakoplinga peikar på § 18 a; korpuset viser at heimelen for statsforvaltaren er § 18 b.",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Hjemmel, pliktart («kan … dersom sterke grunner taler for det») og nivå (eitt embete for heile landet) er kontrollerte og står ved lag. Det gamle formålet skildra avgjerda; § 18 b første ledd viser kva ekteskap lova vil motverke.",
+   "Sentralisert (avgjørelse 6): lagt til Statsforvalteren i Østfold, Buskerud, Oslo og Akershus. Kilde: ekteskapsloven § 18 b (departementet peker ut embetet); hovedinstruksen 2024 (utenfor korpus).",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "lov/1991/07/04/47 §18b",
+   "forskrift/2024/12/20/3300 §2",
+   "lov/1991/07/04/47 §18c"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:ekteskap-forlovarar",
+  "tittel": "Samtykke til ekteskap utan forlovarar",
+  "omrade": "Familie",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Hindre at kravet om forlovarar stengjer for ekteskap i særlege tilfelle der partane ikkje kan stille forlovarar, utan å svekkje prøvinga av ekteskapsvilkåra.",
+  "resultat": "Samtykke til at ekteskap blir inngått utan forlovarar eller med berre éin forlovar for begge partane, eller avslag.",
+  "malgruppe": [
+   "brudefolk"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "ekteskapsloven § 7 bokstav j siste punktum",
+  "hjemler": [
+   {
+    "kilde": "lov-1991-07-04-47",
+    "eid": "§7"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 7 bokstav j: «I særlige tilfeller kan statsforvalteren gi samtykke til at ekteskap blir inngått uten forlovere». Dette er fritt skjønn som alle embeta utøver, altså regionalt skjønn, ikkje nasjonalt likt. Formålet var for vidt.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "lov/1991/07/04/47 §7"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:foreldreavtale-tvangskraft",
+  "tittel": "Tvangskraft for foreldreavtale om foreldreansvar, bustad og samvær",
+  "omrade": "Familie",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Gi foreldre som er samde om foreldreansvar, bustad og samvær, ein enkel veg til ein avtale som kan tvangsfullførast utan rettssak, når avtalen er til beste for barnet.",
+  "resultat": "Vedtak om at avtalen får tvangskraft, eller avslag.",
+  "malgruppe": [
+   "foreldre som er samde om foreldreansvar, bustad og samvær"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "barnelova (1981) § 55; ny barnelova (2025) § 14-1 når ho tek til å gjelde",
+  "hjemler": [
+   {
+    "kilde": "lov-1981-04-08-7",
+    "eid": "§55"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 55: «kan statsforvaltaren fastsetje» – kompetanse som alle embeta utøver, altså regionalt skjønn etter regelen for nivå. Ny barnelova (lov/2025/06/20/40) har ikkje kjent ikrafttreding i korpuset (§ 17-1: frå den tid Kongen fastset); § 14-1 er difor teken ut av kontrollista. Det gamle formålet var resultatet.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "lov/1981/04/08/7 §55"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:fremtidsfullmakt",
+  "tittel": "Stadfesting av framtidsfullmakt",
+  "omrade": "Verjemål",
+  "pliktart": "plikt",
+  "rolle": "myndighetsutovelse",
+  "formal": "Gi fullmektigen eit sikkert grunnlag for å handle for fullmaktsgivaren, og sikre at berre gyldig oppretta framtidsfullmakter med eigna fullmektig blir sette i verk.",
+  "resultat": "Stadfesting av at framtidsfullmakta har tredd i kraft, med attest, eller avslag.",
+  "malgruppe": [
+   "fullmektigar etter framtidsfullmakt"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "vergemålsloven § 84",
+  "hjemler": [
+   {
+    "kilde": "lov-2010-03-26-9",
+    "eid": "§84"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Vergemålsloven § 84: «Stadfesting skal skje» når vilkåra er oppfylte, så plikt og nasjonalt likt er rett. Det gamle formålet var resultatet. Det er fullmektigen som søkjer (§ 84 første ledd)."
+  ],
+  "hjemler_eli": [
+   "lov/2010/03/26/9 §84"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:gravplass-styring",
+  "tittel": "Godkjenning av gravplassvedtekter og løyve til anlegg og endring av gravplass",
+  "omrade": "Gravferd",
+  "pliktart": "plikt",
+  "rolle": "styring",
+  "formal": "Sikre at gravplassane blir anlagde og forvalta i samsvar med gravplasslova, med respekt for tru og livssyn og med føreseielege reglar for dei som nyttar gravplassen (§ 1).",
+  "resultat": "Godkjende gravplassvedtekter; løyve med vilkår til anlegg, utviding, nedlegging eller vesentleg endring av gravplass, eller avslag.",
+  "malgruppe": [
+   "kommuner"
+  ],
+  "teller": "kommuner",
+  "hjemmel_tekst": "gravplassloven § 21 første ledd (godkjenning av vedtekter), § 4 første ledd (løyve til anlegg, utviding, nedlegging eller vesentleg endring av gravplass)",
+  "hjemler": [
+   {
+    "kilde": "lov-1996-06-07-32",
+    "eid": "§21"
+   },
+   {
+    "kilde": "lov-1996-06-07-32",
+    "eid": "§4"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": {
+   "embeter": [
+    {
+     "orgnr": "974762501",
+     "navn": "Statsforvalteren i Vestfold og Telemark"
+    }
+   ],
+   "kilde": "hovedinstruksen 2024 (utenfor korpus)",
+   "merknad": null
+  },
+  "merknader": [
+   "Retta mot gravplassmyndigheita; teljast for seg. Sentraliseringa til Vestfold og Telemark kan ikkje kontrollerast i korpuset.",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Klage etter § 24 er ei handling under førsteinstansen sin master (avgjerd 1) og er teken ut av tittelen. Digital gravferdsmelding etter § 25 er ein «kan»-kompetanse retta mot etterlatne, ikkje mot gravplassmyndigheita, og er teken ut (avgjerd 3). § 4 og § 21 er dei berande paragrafane mot kommunen og gravplassmyndigheita.",
+   "Sentralisert (avgjørelse 6): lagt til Statsforvalteren i Vestfold og Telemark. Kilde: hovedinstruksen 2024 (utenfor korpus)."
+  ],
+  "hjemler_eli": [
+   "lov/1996/06/07/32 §21",
+   "lov/1996/06/07/32 §4"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:kantvegetasjon",
+  "tittel": "Fritak frå kravet om kantvegetasjon langs vassdrag",
+  "omrade": "Miljø",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Ta vare på kantvegetasjonen langs vassdrag, som motverkar avrenning og gir leveområde for planter og dyr, men opne for unntak i særlege tilfelle.",
+  "resultat": "Vedtak om fritak frå kravet om kantvegetasjon, eventuelt med vilkår, eller avslag.",
+  "malgruppe": [
+   "grunneigarar og tiltakshavarar langs vassdrag"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "vannressursloven § 11 tredje ledd; statsforvaltaren er vassdragsmyndigheit etter § 11 (kgl.res. 29.08.2025, forskrift 2025/1739 kap. II, jf. § 64 første ledd); oppfølging og sanksjonar etter delegering 05.12.2025 nr. 2429",
+  "hjemler": [
+   {
+    "kilde": "lov-2000-11-24-82",
+    "eid": "§11"
+   },
+   {
+    "kilde": "lov-2000-11-24-82",
+    "eid": "§64"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "delegert_statlig",
+  "sentralisert": null,
+  "merknader": [
+   "Delegeringa 2025/2429 dekkjer oppfølging og sanksjonar, ikkje fritaket etter § 11 tredje ledd. At statsforvaltaren er vassdragsmyndigheit for fritaket, er ikkje kontrollert (kgl.res. ikkje i korpuset).",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrift 29.08.2025 nr. 1739 kap. II nr. 1 (i korpuset): «Statsforvalteren skal være vassdragsmyndighet etter §§ 11 og 15 tredje ledd». Heimelen er dermed kontrollerbar. § 11 tredje ledd: «kan i særlige tilfelle frita» – kompetanse og regionalt skjønn, ikkje plikt. Oppfølging og sanksjonar er myndigheita sine handlingar og ikkje resultat for brukaren.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "lov/2000/11/24/82 §11",
+   "lov/2000/11/24/82 §64"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:melding-bransje",
+  "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+  "omrade": "Miljø",
+  "pliktart": "plikt",
+  "rolle": "melding",
+  "formal": "Sikre at verksemder som er regulerte med standardkrav i forskrift i staden for individuelt løyve, er kjende for forureiningsmyndigheita, slik at krava kan følgjast opp og forureininga blir avgrensa.",
+  "resultat": "Registrert melding; eventuelt krav om løyve.",
+  "malgruppe": [
+   "verksemder med meldeplikt etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk og grus, betong)"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30, 33 (meldeplikt til statsforvaltaren; forskrifta er ikkje i korpuset), jf. forurensningsloven § 9 andre ledd (forskrift i staden for løyve) og § 81",
+  "hjemler": [
+   {
+    "kilde": "lov-1981-03-13-6",
+    "eid": "§9"
+   },
+   {
+    "kilde": "lov-1981-03-13-6",
+    "eid": "§81"
+   }
+  ],
+  "hjemler_uloste": [
+   "forurensningsforskriften kap. 24, 26–30 og 33 (bare en referanse i korpuset)"
+  ],
+  "hjemmel_usikker": true,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "forskrift_tillagt",
+  "sentralisert": null,
+  "merknader": [
+   "hjemmel_usikker: forurensningsforskriften er berre ein referanse i korpuset. Møre og Romsdal har 40 slike skjema; dei andre embeta har dei truleg på fagsider.",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Forurensningsforskriften (forskrift/2004/06/01/931) er ikkje i korpuset, så hjemmel_usikker står (avgjerd 7). Lova § 9 andre ledd er den berande heimelen for standardkrav i staden for løyve etter § 11 og er lagd til. Det gamle formålet skildra myndigheita sin aktivitet.",
+   "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7)."
+  ],
+  "hjemler_eli": [
+   "lov/1981/03/13/6 §9",
+   "lov/1981/03/13/6 §81"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:reindriftsmelding",
+  "tittel": "Melding om reindrift",
+  "omrade": "Reindrift",
+  "pliktart": "plikt",
+  "rolle": "melding",
+  "formal": "Gi reindriftsmyndigheitene oversikt over kven som driv reindrift og kor mange rein dei har, som grunnlag for ressurskontroll og ei økologisk, økonomisk og kulturelt berekraftig reindrift (forskrifta § 1).",
+  "resultat": "Registrert melding.",
+  "malgruppe": [
+   "leiarar av siidaandelar"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "reindriftsloven § 18 (melding til statsforvaltaren); forskrift om melding om reindrift § 2, § 3, § 4 og § 5",
+  "hjemler": [
+   {
+    "kilde": "lov-2007-06-15-40",
+    "eid": "§18"
+   },
+   {
+    "kilde": "forskrift-2023-12-19-2180",
+    "eid": "§2"
+   },
+   {
+    "kilde": "forskrift-2023-12-19-2180",
+    "eid": "§4"
+   },
+   {
+    "kilde": "forskrift-2023-12-19-2180",
+    "eid": "§5"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": {
+   "embeter": [
+    {
+     "orgnr": "967311014",
+     "navn": "Statsforvalteren i Troms og Finnmark"
+    },
+    {
+     "orgnr": "974764687",
+     "navn": "Statsforvalteren i Nordland"
+    },
+    {
+     "orgnr": "974764350",
+     "navn": "Statsforvalteren i Trøndelag"
+    }
+   ],
+   "kilde": "forskrift om melding om reindrift; hovedinstruksen 2024 (utenfor korpus)",
+   "merknad": null
+  },
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Reindriftsloven § 18 første ledd legg meldinga direkte til statsforvaltaren; forskrifta § 2 (meldeplikt og frist) og § 5 (sanksjonar) mangla. Meldeplikta ligg på leiaren av siidaandelen.",
+   "Sentralisert (avgjørelse 6): lagt til Statsforvalteren i Troms og Finnmark, Statsforvalteren i Nordland, Statsforvalteren i Trøndelag. Kilde: forskrift om melding om reindrift; hovedinstruksen 2024 (utenfor korpus)."
+  ],
+  "hjemler_eli": [
+   "lov/2007/06/15/40 §18",
+   "forskrift/2023/12/19/2180 §2",
+   "forskrift/2023/12/19/2180 §4",
+   "forskrift/2023/12/19/2180 §5"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:separasjon",
+  "tittel": "Separasjon",
+  "omrade": "Familie",
+  "pliktart": "plikt",
+  "rolle": "myndighetsutovelse",
+  "formal": "Gi ektefeller som ikkje vil halde fram samlivet, rett til separasjon.",
+  "resultat": "Separasjonsbevilling.",
+  "malgruppe": [
+   "ektefellar"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "ekteskapsloven § 20, § 26 (mekling), § 27 første ledd, § 29 (saksbehandling hos statsforvaltaren)",
+  "hjemler": [
+   {
+    "kilde": "lov-1991-07-04-47",
+    "eid": "§20"
+   },
+   {
+    "kilde": "lov-1991-07-04-47",
+    "eid": "§26"
+   },
+   {
+    "kilde": "lov-1991-07-04-47",
+    "eid": "§27"
+   },
+   {
+    "kilde": "lov-1991-07-04-47",
+    "eid": "§29"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Skjemaet er felles for separasjon og skilsmisse (delt klynge).",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 26 stod i hjemmelteksten men mangla i kontrollista; § 29 regulerer saksbehandlinga hos statsforvaltaren. § 20 gir rett til separasjon («kan kreve»), så plikt og nasjonalt likt er rett."
+  ],
+  "hjemler_eli": [
+   "lov/1991/07/04/47 §20",
+   "lov/1991/07/04/47 §26",
+   "lov/1991/07/04/47 §27",
+   "lov/1991/07/04/47 §29"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:skogfond",
+  "tittel": "Tilskot av rentemidlar frå skogfondet",
+  "omrade": "Landbruk",
+  "pliktart": "kompetanse",
+  "rolle": "tilskudd",
+  "formal": "Nytte rentene av skogfondet som ikkje går til administrasjon, til å fremje skogfagleg informasjon, opplæring og utvikling av skogbruket (skogbrukslova § 16 andre ledd).",
+  "resultat": "Tilskot av rentemidlar til skogfagleg informasjon og opplæring, konkrete tiltak i skogfaglege organisasjonar og felleskostnader ved områdevise takstar, eller avslag.",
+  "malgruppe": [
+   "skogeigarar, skogeigarorganisasjonar og andre organisasjonar og institusjonar som arbeider for skogbruket"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "skogbrukslova § 16 andre ledd; forskrift om skogfond o.a. § 14 fjerde ledd (tilskot av rentemidlar) og § 15 andre ledd (budsjett for fylket sine rentemidlar)",
+  "hjemler": [
+   {
+    "kilde": "lov-2005-05-27-31",
+    "eid": "§16"
+   },
+   {
+    "kilde": "forskrift-2006-07-03-881",
+    "eid": "§14"
+   },
+   {
+    "kilde": "forskrift-2006-07-03-881",
+    "eid": "§15"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "forskrift_tillagt",
+  "sentralisert": null,
+  "merknader": [
+   "Innbetaling (forskrift § 8) er administrasjon; godkjenning av bruk og utbetaling er kommunen sitt vedtak (§ 11, § 12). Rentemidlane er handsama her som SF-tilskot; heimelen er ikkje endeleg vurdert.",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Innkrevjinga (forskrifta § 8) er administrasjon og ikkje ei teneste; ho er teken ut. Tilskot etter § 14 fjerde ledd «kan» bli gitt etter budsjett som statsforvaltaren sjølv lagar for fylket (§ 15 andre ledd) – kompetanse og regionalt skjønn. Alle kjeldene er i korpuset, så hjemmelen er ikkje usikker.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "lov/2005/05/27/31 §16",
+   "forskrift/2006/07/03/881 §14",
+   "forskrift/2006/07/03/881 §15"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:tilskudd-natur",
+  "tittel": "Tilskot til tiltak for å ta vare på natur og til vassmiljøtiltak (kalking)",
+  "omrade": "Miljø",
+  "pliktart": "kompetanse",
+  "rolle": "tilskudd",
+  "formal": "Bidra til å ta vare på trua artar og naturtypar, utvalde naturtypar, ville pollinerande insekt og verdfulle kulturlandskap, hindre skade frå framande artar, nå miljømåla i vassforskrifta, motverke forsuring og ta vare på villaksen (forskriftene § 1).",
+  "resultat": "Vedtak om tilskot, eller avslag.",
+  "malgruppe": [
+   "grunneigarar, privatpersonar, organisasjonar, verksemder og kommunar som gjennomfører natur- og vassmiljøtiltak"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "forskrift om tilskudd til tiltak for å ivareta natur § 4 og § 8; forskrift om tilskudd til vannmiljøtiltak, kalking og anadrom laksefisk § 4 og § 10",
+  "hjemler": [
+   {
+    "kilde": "forskrift-2024-10-04-2408",
+    "eid": "§8"
+   },
+   {
+    "kilde": "forskrift-2024-10-04-2408",
+    "eid": "§4"
+   },
+   {
+    "kilde": "forskrift-2024-10-04-2409",
+    "eid": "§10"
+   },
+   {
+    "kilde": "forskrift-2024-10-04-2409",
+    "eid": "§4"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "forskrift_tillagt",
+  "sentralisert": null,
+  "merknader": [
+   "Forskrifta om vassmiljøtiltak er ikkje kontrollert i korpuset.",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Begge forskriftene er i korpuset. Den berande paragrafen i vassmiljøforskrifta er § 10, ikkje § 7, som gjeld kravet til søknaden. Tildeling skjer «etter en skjønnsmessig vurdering» innanfor årlege prioriteringar (2408 § 8 andre ledd, 2409 § 10 andre ledd) og gir ikkje rettskrav: kompetanse og regionalt skjønn. Søkjarkrinsen er vid (2408 § 3, 2409 § 3), ikkje berre innbyggjarar.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "forskrift/2024/10/04/2408 §8",
+   "forskrift/2024/10/04/2408 §4",
+   "forskrift/2024/10/04/2409 §10",
+   "forskrift/2024/10/04/2409 §4"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:tilsynssak-helse",
+  "tittel": "Tilsynssak etter anmodning om vurdering av pliktbrot i helse- og omsorgstenesta",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "rolle": "tilsyn",
+  "formal": "Styrkje pasient- og brukartryggleiken og tilliten til helse- og omsorgstenesta ved at pasientar, brukarar og pårørande kan få mogleg pliktbrot vurdert av tilsynsmyndigheita (helsetilsynsloven § 1).",
+  "resultat": "Tilsynsvurdering med informasjon om korleis saka er følgd opp og eventuelt om det er konstatert pliktbrot (ikkje enkeltvedtak og ikkje klagerett, § 7-4 a sjette ledd).",
+  "malgruppe": [
+   "pasientar, brukarar og pårørande"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-4 og § 7-4 a; helsetilsynsloven § 4 andre ledd",
+  "hjemler": [
+   {
+    "kilde": "lov-1999-07-02-63",
+    "eid": "§7-4"
+   },
+   {
+    "kilde": "lov-1999-07-02-63",
+    "eid": "§7-4a"
+   },
+   {
+    "kilde": "lov-2017-12-15-107",
+    "eid": "§4"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Skjemaet «Klage på helsehjelp» kan gjelde både § 7-2 og § 7-4 (delt klynge); fordelt hit.",
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 7-4 a er sjølve saksbehandlingsregelen for statsforvaltaren og mangla. Retten til å be om tilsyn gjeld pasientar, brukarar og nærmaste pårørande (§ 7-4). Det gamle formålet skildra aktiviteten."
+  ],
+  "hjemler_eli": [
+   "lov/1999/07/02/63 §7-4",
+   "lov/1999/07/02/63 §7-4a",
+   "lov/2017/12/15/107 §4"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:utenlandske-treslag",
+  "tittel": "Løyve til utsetjing av utanlandske treslag",
+  "omrade": "Miljø / skog",
+  "pliktart": "kompetanse",
+  "rolle": "myndighetsutovelse",
+  "formal": "Hindre at utsetjing av utanlandske treslag i skogbruket får uheldige følgjer for naturmangfaldet (forskrifta § 1).",
+  "resultat": "Løyve til utsetjing med vilkår, eller avslag.",
+  "malgruppe": [
+   "skogeigarar og andre tiltakshavarar som vil plante utanlandske treslag, òg til juletre og pyntegrønt"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "forskrift om utsetting av utenlandske treslag til skogbruksformål § 5, § 7 og § 13, jf. § 4 og delegering 26.06.2012 nr. 1493 til statsforvaltaren; naturmangfoldloven § 30",
+  "hjemler": [
+   {
+    "kilde": "forskrift-2012-05-25-460",
+    "eid": "§4"
+   },
+   {
+    "kilde": "forskrift-2012-05-25-460",
+    "eid": "§5"
+   },
+   {
+    "kilde": "forskrift-2012-05-25-460",
+    "eid": "§7"
+   },
+   {
+    "kilde": "lov-2009-06-19-100",
+    "eid": "§30"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "delegert_statlig",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): Delegeringa 2012/1493 (i korpuset, utan paragrafar) legg § 5 og § 13 til statsforvaltaren. § 7: løyve «kan gis», og skal ikkje givast ved vesentlege uheldige følgjer – søkjaren har ikkje rettskrav. Då er det kompetanse og regionalt skjønn. § 5, § 7 og naturmangfoldloven § 30 mangla.",
+   "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
+  ],
+  "hjemler_eli": [
+   "forskrift/2012/05/25/460 §4",
+   "forskrift/2012/05/25/460 §5",
+   "forskrift/2012/05/25/460 §7",
+   "lov/2009/06/19/100 §30"
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "id": "sf:vergemal-mindrearig",
+  "tittel": "Verjemål for mindreårige (ny eller mellombels verje, forvaltning av midlar)",
+  "omrade": "Verjemål",
+  "pliktart": "plikt",
+  "rolle": "myndighetsutovelse",
+  "formal": "Sikre at mindreårige utan fungerande verje får verje, og at midlane deira blir forvalta.",
+  "resultat": "Oppnemning av ny eller mellombels verje; avgjerd ved usemje mellom verjene; forvaltning av finansielle eigedelar til den mindreårige hos statsforvaltaren.",
+  "malgruppe": [
+   "mindreårige og verjene deira"
+  ],
+  "teller": "innbyggere_virksomheter",
+  "hjemmel_tekst": "vergemålsloven § 16, § 18, § 48",
+  "hjemler": [
+   {
+    "kilde": "lov-2010-03-26-9",
+    "eid": "§16"
+   },
+   {
+    "kilde": "lov-2010-03-26-9",
+    "eid": "§18"
+   },
+   {
+    "kilde": "lov-2010-03-26-9",
+    "eid": "§48"
+   }
+  ],
+  "hjemler_uloste": [],
+  "hjemmel_usikker": false,
+  "lokal_variasjon": {
+   "niva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false
+  },
+  "lokal_pris": null,
+  "myndighetskilde": "lov_direkte",
+  "sentralisert": null,
+  "merknader": [
+   "Rettingsrunden (juristagent, kontrollert mot korpuset): § 48 stod i hjemmelteksten men mangla i kontrollista. § 16 andre punktum og § 18 første ledd er «skal»/«treffer», så plikt og nasjonalt likt er rett. Målgruppa er mindreårige og verjene deira."
+  ],
+  "hjemler_eli": [
+   "lov/2010/03/26/9 §16",
+   "lov/2010/03/26/9 §18",
+   "lov/2010/03/26/9 §48"
+  ]
+ }
+]

@@ -140,13 +140,46 @@ public sealed record KommunensTjeneste(Guid MasterId, Guid? TjenesteId, string T
     string? LokalVariasjonNiva, string? Godkjenning, int Skjema, int ForeslatteSkjema, IReadOnlyList<AvvikDto> Avvik);
 
 public sealed record KommunensTjenester(Guid VirksomhetId, string Navn, bool ErKommune, int LovpalagteMastere, int LovpalagteUtenInstans,
-    IReadOnlyList<KommunensTjeneste> Tjenester);
+    IReadOnlyList<KommunensTjeneste> Tjenester, string? Gruppe = null);
 
 /// <summary>Inngangen for avvik (docs/41 §5): én post per avvik. Laget av konverteringen fra lf-biblioteket eller for hånd.</summary>
 public sealed record KommuneAvvikFil(string Kilde, IReadOnlyList<KommuneAvvikPost> Avvik);
 
 public sealed record KommuneAvvikPost(string Id, string? Kommunenummer, string? Organisasjonsnummer, string Master, string Type, string Tittel,
     string? KildeUrl, DateOnly? Dato, string? Hjemmel, string? UtfortAv, string? Merknad);
+
+/// <summary>
+/// [Ny, byggesaken 2026-12-25, docs/42] Hva som skiller en gruppe av virksomheter (kommunene, fylkeskommunene, statsforvalterne) i importen av
+/// mastere og instanser: forvaltningsnivået, fasitfila, kildene og teksten for tilleggstypene. <see cref="Kommune"/> er standarden, slik at
+/// kommuneimporten er uendret; <see cref="GruppemasterTjeneste"/> bruker de to andre.
+/// </summary>
+public sealed record Masteroppsett(string Forvaltningsniva, string Fasitfil, string Forslagsregel, string Instansprefiks, string TilleggOmrade,
+    string TilleggMerknad, string Endepunkt)
+{
+    public string Kildeprefiks => "fasit:" + TjenestefasitImport.Mappe + "/" + Fasitfil + ":";
+
+    public static readonly Masteroppsett Kommune = new(KommunemasterTjeneste.Forvaltningsniva, KommunemasterTjeneste.Fasitfil,
+        KommunemasterTjeneste.Forslagsregel, KommunemasterTjeneste.Instansprefiks, "Kommunens egne tilbud",
+        "Ikke lovpålagt: kommunens eget tilbud, gruppert på tvers av kommunene.", "/api/kommunetjenester");
+
+    public static readonly Masteroppsett Fylkeskommune = new("fylkeskommune", "fylkeskommune-mastere.json", "fylkeskommune-mastere:",
+        "fylkeskommune-mastere:instans:", "Fylkeskommunens egne tilbud",
+        "Ikke lovpålagt: fylkeskommunens eget tilbud, gruppert på tvers av fylkeskommunene.", "/api/gruppetjenester/fylkeskommune");
+
+    public static readonly Masteroppsett Statsforvalter = new("statsforvalter", "statsforvalter-mastere.json", "statsforvalter-mastere:",
+        "statsforvalter-mastere:instans:", "Statsforvalterens tilleggsoppgaver",
+        "Ikke lovpålagt: tilskudd og oppgaver som statsforvalteren forvalter uten lovpålagt vedtak, gruppert på tvers av embetene.",
+        "/api/gruppetjenester/statsforvalter");
+
+    /// <summary>Oppsettet for et forvaltningsnivå, eller null når nivået ikke har mastere.</summary>
+    public static Masteroppsett? For(string? forvaltningsniva) => forvaltningsniva switch
+    {
+        KommunemasterTjeneste.Forvaltningsniva => Kommune,
+        "fylkeskommune" => Fylkeskommune,
+        "statsforvalter" => Statsforvalter,
+        _ => null,
+    };
+}
 
 /// <summary>
 /// [Ny, oppdraget 2026-12-24, docs/41] Importen av kommune-mastere.json og instansene per kommune. Bare regler, ingen KI. Alle tre kallene er
@@ -162,6 +195,9 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     public const string Instansprefiks = "kommune-mastere:instans:";
     public const string Forvaltningsniva = "kommune";
     public const double Terskel = 0.9;
+
+    /// <summary>[Ny, byggesaken 2026-12-25] Starten på merknaden en sentralisert statsforvaltermaster har (lag_fsm_mastere.py, avgjørelse 6).</summary>
+    public const string Sentralmerknad = "Sentralisert (avgjørelse 6)";
     public const double NedreGrense = 0.8;
 
     public static readonly string[] Nivaer = ["nasjonalt_lik", "lokalt_skjonn", "lokal_forskrift_mulig", "lokal_forskrift_pakrevd"];
@@ -186,9 +222,14 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
             s.TryGetProperty("url", out var u) ? u.GetString() : null, s.GetProperty("aktor_id").GetGuid(), s.GetProperty("klynge_id").GetString() ?? "")).ToList();
     }
 
-    public static string KildeFor(KommunemasterRad m) => m.Gjenbruk is { } g ? $"fasit:{TjenestefasitImport.Mappe}/{g}" : Kildeprefiks + m.Id;
+    public static string KildeFor(KommunemasterRad m) => KildeFor(m, Masteroppsett.Kommune);
 
-    public static string KildeFor(KommuneTilleggstype t) => Kildeprefiks + t.Id;
+    public static string KildeFor(KommuneTilleggstype t) => KildeFor(t, Masteroppsett.Kommune);
+
+    // [Ny, byggesaken 2026-12-25] Samme kilde for en annen gruppe (fylkeskommunene, statsforvalterne).
+    public static string KildeFor(KommunemasterRad m, Masteroppsett o) => m.Gjenbruk is { } g ? $"fasit:{TjenestefasitImport.Mappe}/{g}" : o.Kildeprefiks + m.Id;
+
+    public static string KildeFor(KommuneTilleggstype t, Masteroppsett o) => o.Kildeprefiks + t.Id;
 
     /// <summary>
     /// Ren funksjon: tildelingen av ett skjema. Samme regel som <c>data/fasit/tjenester/kommune-mastere/tildeling.py</c> (rekkefølgen står der).
@@ -278,8 +319,11 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     /// fila. Finnes den ikke, opprettes den ikke her (det ville gitt en dublett); den står som hull. Nye mastere skrives som
     /// <c>maskinelt_foreslatt</c>; et menneskes godkjenning eller avvisning står.
     /// </summary>
-    public async Task<KommunemasterImportRapport> MastereAsync(KommunemasterFil fil, bool skriv, string brukernavn, CancellationToken ct = default)
+    public async Task<KommunemasterImportRapport> MastereAsync(KommunemasterFil fil, bool skriv, string brukernavn, CancellationToken ct = default,
+        Masteroppsett? oppsett = null)
     {
+        // [Endret, byggesaken 2026-12-25] Gruppen er en parameter; standarden er kommunene.
+        var o = oppsett ?? Masteroppsett.Kommune;
         var rader = new List<KommunemasterRadRapport>();
         int opprettet = 0, oppdatert = 0, uendret = 0, ikkeFunnet = 0, refs = 0;
         var rettskilder = new Dictionary<string, Guid?>();
@@ -288,7 +332,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
             var hull = new List<string>();
             if (!Nivaer.Contains(m.LokalVariasjon.Niva)) hull.Add($"Ukjent nivå for lokal variasjon «{m.LokalVariasjon.Niva}».");
             if (!Pliktarter.Contains(m.Pliktart)) hull.Add($"Ukjent pliktart «{m.Pliktart}».");
-            var kilde = KildeFor(m);
+            var kilde = KildeFor(m, o);
             var t = await db.Tjenester.FirstOrDefaultAsync(x => x.OppdagelsesKilde == kilde && x.Entitetsstatus == "gjeldende"
                                                                  && x.Tjenestenivaa == Tjenestenivaer.Master, ct);
             if (m.Gjenbruk is not null && t is null)
@@ -326,7 +370,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 {
                     Id = Guid.NewGuid(), Tittel = m.Tittel, Status = "utkast", OpprettetAv = brukernavn, OpprettetTidspunkt = DateTimeOffset.UtcNow,
                     OppdagelsesKilde = kilde, Godkjenning = "maskinelt_foreslatt", Kanaler = [], Sprak = ["nb"],
-                    Tjenestenivaa = Tjenestenivaer.Master, GjelderForvaltningsniva = Forvaltningsniva,
+                    Tjenestenivaa = Tjenestenivaer.Master, GjelderForvaltningsniva = o.Forvaltningsniva,
                 };
             }
             var endret = SettFelt(t!, m, hull);
@@ -351,7 +395,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                         Id = Guid.NewGuid(), TjenesteId = t.Id, TilRettskildeId = h.RettskildeId, TilEid = h.Eid,
                     });
                 }
-                db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste", t.Id, null, $"kommunemaster ({utfall}, {Fasitfil}:{m.Id})", brukernavn));
+                db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste", t.Id, null, $"{Ord(o)} ({utfall}, {o.Fasitfil}:{m.Id})", brukernavn));
             }
             else if (!skriv && !ny)
             {
@@ -362,16 +406,16 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         }
         foreach (var tl in fil.Tilleggstyper)
         {
-            var kilde = KildeFor(tl);
+            var kilde = KildeFor(tl, o);
             var t = await db.Tjenester.FirstOrDefaultAsync(x => x.OppdagelsesKilde == kilde && x.Entitetsstatus == "gjeldende", ct);
             var ny = t is null;
             t ??= new TjenesteEntitet
             {
                 Id = Guid.NewGuid(), Tittel = tl.Tittel, Status = "utkast", OpprettetAv = brukernavn, OpprettetTidspunkt = DateTimeOffset.UtcNow,
                 OppdagelsesKilde = kilde, Godkjenning = "maskinelt_foreslatt", Kanaler = [], Sprak = ["nb"],
-                Tjenestenivaa = Tjenestenivaer.Master, GjelderForvaltningsniva = Forvaltningsniva,
+                Tjenestenivaa = Tjenestenivaer.Master, GjelderForvaltningsniva = o.Forvaltningsniva,
             };
-            var endret = SettTillegg(t, tl);
+            var endret = SettTillegg(t, tl, o);
             var utfall = ny ? "opprettet" : endret ? "oppdatert" : "uendret";
             if (utfall == "opprettet") opprettet++; else if (utfall == "oppdatert") oppdatert++; else uendret++;
             if (skriv && utfall != "uendret")
@@ -379,7 +423,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 if (ny) db.Tjenester.Add(t);
                 t.SistEndretAv = brukernavn;
                 t.SistEndretTidspunkt = DateTimeOffset.UtcNow;
-                db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste", t.Id, null, $"kommunemaster, tilleggstype ({utfall}, {Fasitfil}:{tl.Id})", brukernavn));
+                db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste", t.Id, null, $"{Ord(o)}, tilleggstype ({utfall}, {o.Fasitfil}:{tl.Id})", brukernavn));
             }
             else if (!skriv && !ny)
             {
@@ -433,14 +477,17 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         return endret;
     }
 
-    private static bool SettTillegg(TjenesteEntitet t, KommuneTilleggstype tl)
+    /// <summary>Ordet i proveniensen: «kommunemaster», «fylkeskommunemaster» eller «statsforvaltermaster».</summary>
+    internal static string Ord(Masteroppsett o) => o.Forvaltningsniva + "master";
+
+    private static bool SettTillegg(TjenesteEntitet t, KommuneTilleggstype tl, Masteroppsett o)
     {
         var endret = false;
         if (t.Tittel != tl.Tittel) { t.Tittel = tl.Tittel; endret = true; }
         if (t.Lovpalagt != false) { t.Lovpalagt = false; endret = true; }
         if (t.Pliktart != "tillegg") { t.Pliktart = "tillegg"; endret = true; }
-        if (t.Tjenesteomrade != "Kommunens egne tilbud") { t.Tjenesteomrade = "Kommunens egne tilbud"; endret = true; }
-        List<string> merknader = ["Ikke lovpålagt: kommunens eget tilbud, gruppert på tvers av kommunene.", .. tl.Merknader ?? []];
+        if (t.Tjenesteomrade != o.TilleggOmrade) { t.Tjenesteomrade = o.TilleggOmrade; endret = true; }
+        List<string> merknader = [o.TilleggMerknad, .. tl.Merknader ?? []];
         if (!t.Merknader.SequenceEqual(merknader)) { t.Merknader = merknader; endret = true; }
         return endret;
     }
@@ -462,16 +509,18 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     /// setter «Erstattet»). Ingenting avvises av maskinen.</para>
     /// </summary>
     public async Task<KommuneinstansRapport> InstanserAsync(KommunemasterFil fil, IReadOnlyList<KommuneSkjemapost> skjema, bool direkte,
-        string? presisjonGrunn, bool skriv, string brukernavn, CancellationToken ct = default)
+        string? presisjonGrunn, bool skriv, string brukernavn, CancellationToken ct = default, Masteroppsett? oppsett = null)
     {
+        // [Endret, byggesaken 2026-12-25] Gruppen er en parameter; standarden er kommunene.
+        var o = oppsett ?? Masteroppsett.Kommune;
         var hull = new List<string>();
         // Masterne i basen, per id i fasiten.
         var maler = new Dictionary<string, TjenesteEntitet>();
-        foreach (var (id, kilde) in fil.Mastere.Select(m => (m.Id, KildeFor(m))).Concat(fil.Tilleggstyper.Select(t => (t.Id, KildeFor(t)))))
+        foreach (var (id, kilde) in fil.Mastere.Select(m => (m.Id, KildeFor(m, o))).Concat(fil.Tilleggstyper.Select(t => (t.Id, KildeFor(t, o)))))
         {
             var t = await db.Tjenester.AsNoTracking().FirstOrDefaultAsync(x => x.OppdagelsesKilde == kilde && x.Entitetsstatus == "gjeldende"
                                                                                 && x.Tjenestenivaa == Tjenestenivaer.Master, ct);
-            if (t is null) hull.Add($"Masteren {id} ({kilde}) finnes ikke. Kjør POST /api/kommunetjenester/mastere?skriv=true først.");
+            if (t is null) hull.Add($"Masteren {id} ({kilde}) finnes ikke. Kjør POST {o.Endepunkt}/mastere?skriv=true først.");
             else maler[id] = t;
         }
         var masterIder = maler.Values.Select(m => m.Id).ToList();
@@ -485,7 +534,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 .Join(db.Tjenester, h => h.TjenesteId, t => t.Id, (h, t) => new { h.Id, t.VirksomhetId }).ToListAsync(ct);
             foreach (var r in rader) handlinger[r.Id] = r.VirksomhetId;
         }
-        var kommuner = (await db.Virksomheter.Where(v => v.Forvaltningsniva == Forvaltningsniva).Select(v => v.Id).ToListAsync(ct)).ToHashSet();
+        var kommuner = (await db.Virksomheter.Where(v => v.Forvaltningsniva == o.Forvaltningsniva).Select(v => v.Id).ToListAsync(ct)).ToHashSet();
         var instanser = (await db.Tjenester.Where(t => t.MasterTjenesteId != null && masterIder.Contains(t.MasterTjenesteId.Value)
                                                        && t.Entitetsstatus == "gjeldende" && t.VirksomhetId != null)
                 .ToListAsync(ct))
@@ -500,7 +549,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         var iSkjema = skjema.Select(x => x.HandlingId).ToHashSet();
         int erstattet = 0, trukket = 0, gjenapnet = 0, avvistAvMenneske = 0, godkjentAvviker = 0;
         var naa = DateTimeOffset.UtcNow;
-        bool VaarRegel(HandlingMasterforslagEntitet f) => f.Regel.StartsWith(Forslagsregel, StringComparison.Ordinal);
+        bool VaarRegel(HandlingMasterforslagEntitet f) => f.Regel.StartsWith(o.Forslagsregel, StringComparison.Ordinal);
 
         int tildelt = 0, ikkeTildelt = 0, utenfor = 0, ukjent = 0, nyeInst = 0, nyeKobl = 0, koblFantes = 0, nyeForsl = 0, forslFantes = 0, eierAvvik = 0;
         var perMal = new SortedDictionary<string, int>();
@@ -547,8 +596,8 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                     {
                         db.HandlingMasterforslag.Add(new HandlingMasterforslagEntitet
                         {
-                            Id = Guid.NewGuid(), HandlingId = s.HandlingId, MasterTjenesteId = master.Id, Regel = Forslagsregel + t.Regel,
-                            Grunnlag = $"Klyngen «{s.KlyngeId}» og regelen {t.Regel} i {Fasitfil}. {presisjonGrunn}", OpprettetAv = brukernavn,
+                            Id = Guid.NewGuid(), HandlingId = s.HandlingId, MasterTjenesteId = master.Id, Regel = o.Forslagsregel + t.Regel,
+                            Grunnlag = $"Klyngen «{s.KlyngeId}» og regelen {t.Regel} i {o.Fasitfil}. {presisjonGrunn}", OpprettetAv = brukernavn,
                             OpprettetTidspunkt = DateTimeOffset.UtcNow,
                         });
                     }
@@ -569,7 +618,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                     {
                         Id = Guid.NewGuid(), VirksomhetId = s.AktorId, Tittel = master.Tittel, Status = "utkast", OpprettetAv = brukernavn,
                         OpprettetTidspunkt = DateTimeOffset.UtcNow, Tjenestenivaa = Tjenestenivaer.Instans, MasterTjenesteId = master.Id,
-                        OppdagelsesKilde = Instansprefiks + malId, Godkjenning = "maskinelt_foreslatt", Kanaler = [], Sprak = [],
+                        OppdagelsesKilde = o.Instansprefiks + malId, Godkjenning = "maskinelt_foreslatt", Kanaler = [], Sprak = [],
                         Lovpalagt = master.Lovpalagt, Pliktart = master.Pliktart,
                     };
                     instanser[(master.Id, s.AktorId)] = instans;
@@ -578,7 +627,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                     {
                         db.Tjenester.Add(instans);
                         db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste", instans.Id, s.AktorId,
-                            $"kommunemaster: instans opprettet fra skjema ({Fasitfil}:{malId})", brukernavn));
+                            $"{Ord(o)}: instans opprettet fra skjema ({o.Fasitfil}:{malId})", brukernavn));
                     }
                 }
                 brukteInstanser.Add(instans.Id);
@@ -590,7 +639,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                     var kobling = new HandlingTjenesteEntitet { Id = Guid.NewGuid(), HandlingId = s.HandlingId, TjenesteId = instans.Id };
                     db.HandlingTjenester.Add(kobling);
                     db.Proveniens.Add(ProveniensHjelper.NyRad("handling_tjeneste", kobling.Id, s.AktorId,
-                        $"kommunemaster: skjema koblet til instans ({t.Regel})", brukernavn));
+                        $"{Ord(o)}: skjema koblet til instans ({t.Regel})", brukernavn));
                 }
             }
         }
@@ -611,7 +660,11 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         if (skriv) await db.SaveChangesAsync(ct);
         var eksisterende = direkte ? brukteInstanser.Count - nyeInst : 0;
         var kommunerMedInstans = direkte ? instanser.Values.Where(i => brukteInstanser.Contains(i.Id)).Select(i => i.VirksomhetId).Distinct().Count() : 0;
-        if (eierAvvik > 0)
+        if (eierAvvik > 0 && o != Masteroppsett.Kommune)
+        {
+            hull.Add($"{eierAvvik} skjema ligger under en annen virksomhet i basen enn i rapporten fra skjemakoblingen. Instansen er lagt på aktøren i rapporten.");
+        }
+        else if (eierAvvik > 0)
         {
             hull.Add($"{eierAvvik} skjema ligger under en annen kommune i basen enn i forarbeidet (Herøy). Instansen er lagt på kommunen i forarbeidet; "
                      + "kjør POST /api/skjema/kommune-tjeneste/domeneretting?skriv=true for å flytte handlingene.");
@@ -744,7 +797,9 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     {
         var m = await db.Tjenester.AsNoTracking().FirstOrDefaultAsync(t => t.Id == masterId && t.Tjenestenivaa == Tjenestenivaer.Master, ct);
         if (m is null) return null;
-        var kommuner = await db.Virksomheter.CountAsync(v => v.Forvaltningsniva == Forvaltningsniva && v.Livsstatus != "nedlagt", ct);
+        // [Endret, byggesaken 2026-12-25] Antallet i gruppen masteren gjelder (kommunene, fylkeskommunene eller statsforvalterne).
+        var niva = Masteroppsett.For(m.GjelderForvaltningsniva)?.Forvaltningsniva ?? Forvaltningsniva;
+        var kommuner = await db.Virksomheter.CountAsync(v => v.Forvaltningsniva == niva && v.Livsstatus != "nedlagt", ct);
         var inst = await db.Tjenester.AsNoTracking().Where(t => t.MasterTjenesteId == masterId && t.Entitetsstatus == "gjeldende" && t.VirksomhetId != null)
             .Join(db.Virksomheter, t => t.VirksomhetId, v => v.Id, (t, v) => new { t.Id, t.VirksomhetId, v.Navn, v.Kommunenummer, t.Godkjenning })
             .ToListAsync(ct);
@@ -776,9 +831,12 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         var v = await db.Virksomheter.AsNoTracking().FirstOrDefaultAsync(x => x.Id == virksomhetId, ct);
         if (v is null) return null;
         var erKommune = v.Forvaltningsniva == Forvaltningsniva;
-        var mastere = await db.Tjenester.AsNoTracking().Where(t => t.Tjenestenivaa == Tjenestenivaer.Master && t.GjelderForvaltningsniva == Forvaltningsniva
+        // [Endret, byggesaken 2026-12-25] Også fylkeskommunene og statsforvalterne: masterne for virksomhetens eget nivå (kommune for de andre).
+        var gruppe = Masteroppsett.For(v.Forvaltningsniva) ?? Masteroppsett.Kommune;
+        var erMedlem = Masteroppsett.For(v.Forvaltningsniva) is not null;
+        var mastere = await db.Tjenester.AsNoTracking().Where(t => t.Tjenestenivaa == Tjenestenivaer.Master && t.GjelderForvaltningsniva == gruppe.Forvaltningsniva
                                                                    && t.Entitetsstatus == "gjeldende")
-            .Select(t => new { t.Id, t.Tittel, t.Lovpalagt, t.Pliktart, t.LokalVariasjonNiva, t.Tjenesteomrade }).ToListAsync(ct);
+            .Select(t => new { t.Id, t.Tittel, t.Lovpalagt, t.Pliktart, t.LokalVariasjonNiva, t.Tjenesteomrade, t.Merknader }).ToListAsync(ct);
         var masterIder = mastere.Select(m => m.Id).ToList();
         var inst = await db.Tjenester.AsNoTracking().Where(t => t.VirksomhetId == virksomhetId && t.MasterTjenesteId != null
                                                                 && masterIder.Contains(t.MasterTjenesteId.Value) && t.Entitetsstatus == "gjeldende")
@@ -804,9 +862,12 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
             var m = perMaster[f.Key];
             return new KommunensTjeneste(m.Id, null, m.Tittel, m.Tjenesteomrade, m.Lovpalagt, m.Pliktart, m.LokalVariasjonNiva, null, 0, f.N, []);
         })).OrderBy(r => r.Pliktart == "tillegg").ThenBy(r => r.Omrade).ThenBy(r => r.Tittel).ToList();
-        var lovpalagte = mastere.Count(m => m.Lovpalagt == true);
+        // [Endret, byggesaken 2026-12-25] En sentralisert statsforvalteroppgave (docs/42, avgjørelse 6) gjelder bare embetene den er lagt til, og
+        // telles ikke som manglende hos de andre.
+        var lovpalagte = mastere.Count(m => m.Lovpalagt == true && (harInstans.Contains(m.Id) || !m.Merknader.Any(x => x.StartsWith(Sentralmerknad, StringComparison.Ordinal))));
         var medInstans = rader.Count(r => r.Lovpalagt == true);  // instans eller forslag
-        return new KommunensTjenester(v.Id, v.Navn, erKommune, erKommune ? lovpalagte : 0, erKommune ? lovpalagte - medInstans : 0, rader);
+        return new KommunensTjenester(v.Id, v.Navn, erKommune, erMedlem ? lovpalagte : 0, erMedlem ? Math.Max(0, lovpalagte - medInstans) : 0, rader,
+            erMedlem ? gruppe.Forvaltningsniva : null);
     }
 
     // -------------------------------------------------------------- Modell ---------------------------------------------------------------

@@ -777,6 +777,8 @@ uten å røre eksisterende rader.
 
 > [Ny, 2026-12-24] Kommunale mastertjenester for hele gruppen «kommunene», med variasjonsnivå, lokal pris og avvik på kommunens instans
 > (`tjeneste_avvik`), står i [docs/41](41-kommunale-mastertjenester.md).
+> [Ny, 2026-12-25] Mastere for gruppene «fylkeskommunene» og «statsforvalterne», med statsforvalteren som klageinstans (`tjeneste_premisser`)
+> og sentraliserte oppgaver, står i [docs/42](42-fylkeskommune-og-statsforvaltermastere.md).
 
 - **«Organisasjonstype» i dette notatet leses som `Virksomhet.Forvaltningsniva`.** docs/20 §0 punkt 2 (2026-08-22) slo de to aksene
   sammen og opphevet §3 her. Kodelista §11 krever, er KL-FORVALTNINGSNIVA (en `KodelisteEntitet`, seedet i `OrganisasjonsregisterSeed`).

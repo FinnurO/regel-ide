@@ -4,6 +4,7 @@ import type { RegelnodeDto, TjenesteDto } from '../api/types';
 import type { SeksjonNokkel } from '../api/tjenesteFelt';
 import { Metatekst } from '../entitet/Metatekst';
 import { KommuneDekningKort } from './KommuneDekningKort';
+import { gruppeFor } from './kommunetjenester';
 
 function StatKort({ etikett, verdi, onClick }: { etikett: string; verdi: number; onClick: () => void }) {
   return (
@@ -86,7 +87,10 @@ export function OversiktFane({
       </Card>
 
       {/* [Ny, kommunale mastertjenester 2026-12-24, docs/41 §7] En kommunemaster viser dekningen: kommunene med instans, forslag og avvik. */}
-      {tjeneste.tjenestenivaa === 'master' && tjeneste.gjelderForvaltningsniva === 'kommune' && <KommuneDekningKort masterId={tjeneste.id} />}
+      {/* [Endret, docs/42] Også mastere for fylkeskommunene og statsforvalterne. */}
+      {tjeneste.tjenestenivaa === 'master' && gruppeFor(tjeneste.gjelderForvaltningsniva) && (
+        <KommuneDekningKort masterId={tjeneste.id} forvaltningsniva={tjeneste.gjelderForvaltningsniva ?? 'kommune'} />
+      )}
 
       <Card style={{ padding: '1rem 1.25rem' }}>
         <Heading level={2} data-size="xs" style={{ marginBottom: '0.4rem' }}>Vilkårstre</Heading>

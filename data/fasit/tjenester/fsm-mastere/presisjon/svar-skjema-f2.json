@@ -1,0 +1,305 @@
+{
+ "agent": "f2",
+ "vurderinger": [
+  {
+   "id": "33ed4198-8d77-481b-9ffe-35004da2ef26",
+   "svar": "riktig",
+   "begrunnelse": "Melding om bekymring for skolemiljøet går til skolen/fylkeskommunen som skoleeigar og utløyser aktivitetsplikta etter oppll. § 12-4; hører til masteren."
+  },
+  {
+   "id": "6efa411d-7616-4c1a-a941-90ecf7c7eebf",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til mudring, dumping og utfylling er søknad om særskilt løyve etter forurensningsloven § 11 hos statsforvaltaren; masteren nemner dette eksplisitt."
+  },
+  {
+   "id": "2fb34fd0-88bc-42c5-bc49-22c91eb63031",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på prosjektstøtte til allmennkultur og idrett er rapportering i tilskotssaka; begge tilleggstypane (kultur og idrett) dekkjer ordninga, ingen lovpålagd master."
+  },
+  {
+   "id": "7c65a02a-797f-4cce-a024-c82c1442ffd8",
+   "svar": "riktig",
+   "begrunnelse": "Melding om meir opplæring i fag som ikkje er bestått skal sendast fylkeskommunen etter opplæringsforskrifta § 4-3, jf. § 5-2; ligg innanfor inntaksmasteren (§§ 4-1 til 4-28)."
+  },
+  {
+   "id": "e9f8ee2f-255c-46ba-8fb3-d90c7d544ca4",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema for pukk, grus, sand og singel er meldinga etter forurensningsforskriften kap. 30 til statsforvaltaren; hører til meldemasteren."
+  },
+  {
+   "id": "bcec0e55-3e73-4d4f-b15f-a657c593a8d5",
+   "svar": "riktig",
+   "begrunnelse": "Skjema ved Fagskolen Vestfold og Telemark (kurs/tilgang til Simien Pro) gjeld kurs/studenttenester ved fylkeskommunalt eigd fagskole; ikkje lovpålagd, tilleggstypen passar. Noko uklart kva skjemaet eksakt gjeld."
+  },
+  {
+   "id": "cd8b0271-48e3-41d5-a8f9-65c2c1da769c",
+   "svar": "riktig",
+   "begrunnelse": "Melding til statsforvaltaren om utrygt skolemiljø er meldinga som opnar handhevingssaka etter oppll. § 12-6 første ledd."
+  },
+  {
+   "id": "799038d8-8ea8-48f3-be73-f820968541e0",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om meir opplæring etter ikkje bestått fag-/sveineprøve eller Vg3-eksamen er rett til meir opplæring etter opplæringsforskrifta § 5-2 tredje ledd, meld etter § 4-3; ligg under inntaksmasteren."
+  },
+  {
+   "id": "889f7f36-5a25-4e24-81e1-0255f8517d19",
+   "svar": "riktig",
+   "begrunnelse": "Oppmelding til fagprøve for praksiskandidatar er søknaden i praksiskandidatsaka (oppll. § 23-2, forskrifta § 9-56)."
+  },
+  {
+   "id": "7ce34b46-4b8d-4221-aaef-5a325e72b720",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering for festivaltilskot er rapportering i ei ikkje lovpålagd kulturtilskotssak; tilleggstypen kultur passar."
+  },
+  {
+   "id": "82b428d3-8ad5-4718-86f0-7576e029367a",
+   "svar": "riktig",
+   "begrunnelse": "Bytte av programområde/utdanningsprogram er nytt inntak (oppll. § 5-1 sjette ledd, § 5-5 omval, forskrifta kap. 4); bytte av fag/gruppe er organisering utan eigen master, så inntaksmasteren er rett."
+  },
+  {
+   "id": "db9ff6f0-ae40-4298-83b0-42e69300431f",
+   "svar": "riktig",
+   "begrunnelse": "Status som prioritert gjesteelev gjeld inntak i Innlandet etter lokal inntaksforskrift (opplæringsforskrifta § 4-5, jf. oppll. § 29-1 om inntak av gjesteelevar); hører til inntaksmasteren."
+  },
+  {
+   "id": "3f612c36-1707-4e7c-b90b-df8d0590238b",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter forurensningsforskriften kap. 30 (pukk, grus, sand og singel) er meldinga til statsforvaltaren; hører til meldemasteren."
+  },
+  {
+   "id": "d44985fe-adbc-4a1c-8065-6a86cfcb1551",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om verjegodtgjering avgjer statsforvaltaren etter vergemålsloven § 30, som er med i masteren; skjemaet hører til oppfølginga av verjemålet."
+  },
+  {
+   "id": "48f07e53-e3a0-46e9-a0c6-2e209b0f3856",
+   "svar": "riktig",
+   "begrunnelse": "Bruk av fylkesveg til arrangement krev løyve frå vegstyremakta (veglova § 57, § 9 andre ledd); masteren nemner arrangement, kompetanse (ikkje lovpålagd) er rett type."
+  },
+  {
+   "id": "f45174a2-52ae-4bc4-b3fb-1c09a9b2c833",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om planting av framande treslag er søknad om løyve etter forskrift om utsetting av utenlandske treslag; hører til masteren."
+  },
+  {
+   "id": "902617ac-afbf-476f-bfc8-9ec7dd529c1f",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av vitnemål/kompetansebevis for privatistar gjeld dokumentasjon etter opplæringsforskrifta § 9-51 tredje ledd og § 9-54."
+  },
+  {
+   "id": "0a6b3c45-b478-4b2d-bedb-9de7fbd7dd3f",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til fysiske tiltak i vassdrag til fylkeskommunen er søknad etter forskrift om fysiske tiltak i vassdrag § 1 fjerde ledd og § 2 («kan gis»); riktig master og type."
+  },
+  {
+   "id": "95aa6152-bc10-4f3f-bb62-b878f6ea6666",
+   "svar": "riktig",
+   "begrunnelse": "Søknad til bransjeprogram ved Fagskolen Vestfold og Telemark er kurs ved fylkeskommunalt eigd fagskole, ikkje lovpålagd; tilleggstypen passar."
+  },
+  {
+   "id": "7b349500-71fd-4cb9-b8d5-f0d8bad2f265",
+   "svar": "riktig",
+   "begrunnelse": "Prosjektskjønn er statsforvaltaren si tildeling av skjønnsmidlar til kommunale prosjekt etter budsjettvedtak, ikkje lovpålagd; tilleggstypen for statlege tilskot til kommunar passar."
+  },
+  {
+   "id": "1fb06be4-25db-4c17-9ead-c41e79b550a7",
+   "svar": "riktig",
+   "begrunnelse": "Tilskot til enkle tiltak for gåande og syklande er ei ikkje lovpålagd fylkeskommunal ordning som i hovudsak tener trafikktryggleik (jf. vegtrafikkloven § 40 a); tilleggstypen passar, sjølv om ordninga òg har klima-/mobilitetsformål."
+  },
+  {
+   "id": "879719a5-7711-42a3-a270-549b866fac05",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering for tilskotsordninga økt inkludering hører til tilleggstypen for frivilligheit, folkehelse og inkludering."
+  },
+  {
+   "id": "b573661e-e80a-4566-9541-76eca374436c",
+   "svar": "riktig",
+   "begrunnelse": "Mottak og mellomlagring av brukt asfalt/betong er avfallshandtering som krev løyve etter forurensningsloven § 11, jf. § 29; skjemaet (informasjonsbehov til søknad) hører til masteren."
+  },
+  {
+   "id": "d27cd592-13a2-4012-a052-d8bef110db9e",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om sentralløyve er søknad om løyve til å drive drosjesentral etter yrkestransportlova § 9 c; «skal tildelast» gir plikt-master."
+  },
+  {
+   "id": "59f4e6d2-f346-4133-8f23-12f915f77a13",
+   "svar": "usikker",
+   "begrunnelse": "Samtykke til «tilrettelegging og opplæring» er etter oppll. § 11-7 tredje ledd vilkår for sakkunnig vurdering og vedtak om individuelt tilrettelagd opplæring (§ 11-6), ikkje for §§ 11-4/11-5; uklart om skjemaet hører til tilretteleggings- eller ITO-masteren."
+  },
+  {
+   "id": "38994bcd-b091-410b-8cb6-411a3659bec4",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fritak frå kravet om kantvegetasjon er søknad etter vannressursloven § 11 tredje ledd til statsforvaltaren som vassdragsmyndigheit."
+  },
+  {
+   "id": "af969bf7-c408-4c7c-90db-efc8539924a9",
+   "svar": "riktig",
+   "begrunnelse": "Klage på ikkje bestått fag-/sveine- eller kompetanseprøve er klage innanfor saka (opplæringsforskrifta §§ 10-9, 10-10, fylkeskommunen førebur); handling under masteren."
+  },
+  {
+   "id": "275e3735-8683-4db0-9509-3558039968bb",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om hogst av kantvegetasjon langs vassdrag er fritak etter vannressursloven § 11 tredje ledd; hører til masteren."
+  },
+  {
+   "id": "adcb378d-0a1e-464b-bae8-b83424d591c3",
+   "svar": "riktig",
+   "begrunnelse": "Klage på vedtak om TT-kort er klage innanfor TT-saka; TT-ordninga er ikkje lovpålagd, så ikkje-lovpålagd type er rett."
+  },
+  {
+   "id": "ab5814ba-6109-4342-9e92-9c1011834a81",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om meir opplæring for fagopplæring gjeld rett til meir opplæring etter opplæringsforskrifta § 5-2 tredje ledd, meld etter § 4-3; ligg under inntaksmasteren."
+  },
+  {
+   "id": "bd66dfe6-b91d-40ef-978a-8d151ae54efe",
+   "svar": "riktig",
+   "begrunnelse": "Rapport og rekneskap for tilskot til kultur og idrett er rapportering i tilskotssaka; begge tilleggstypane er relevante og riktige."
+  },
+  {
+   "id": "44e81e1f-be68-4c2a-bf90-8f4ae2a706e6",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tilskot til naturforvaltningstiltak gjeld forskrift om tilskudd til tiltak for å ivareta natur (statsforvaltaren gjer vedtak); hører til masteren."
+  },
+  {
+   "id": "7dadc484-b3bc-499a-aa3a-32c4ac5e7138",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om inntak på tvers av tilbodsstrukturen etter lokal inntaksforskrift er inntakssak (oppll. § 5-1, opplæringsforskrifta § 4-5)."
+  },
+  {
+   "id": "ddccfd76-f95e-48b5-badc-9d56de0ea023",
+   "svar": "riktig",
+   "begrunnelse": "Melding om at ein takkar nei til særskild språkopplæring gjeld saka om særskild språkopplæring etter oppll. § 6-5."
+  },
+  {
+   "id": "a103f6ce-4e50-4d86-8a36-f909fff2ecaa",
+   "svar": "usikker",
+   "begrunnelse": "«Refusjon av reisepengar og periodekort» kan gjelde skoleskyss for elevar (oppll. § 28-7) eller kundeoppgjer/reisegaranti i kollektivtrafikken; masterhjemmelen (yrkestransportlova § 22) gjeld godtgjersle til operatør, ikkje refusjon til passasjer."
+  },
+  {
+   "id": "dc3351f9-bec6-4f3f-9875-b93fbce373f0",
+   "svar": "riktig",
+   "begrunnelse": "Innrapportering av val av forliksrådsmedlemmer til statsforvaltaren er meldinga etter domstolloven § 58, som masteren byggjer på."
+  },
+  {
+   "id": "4a6f5efb-6e92-4ad9-8a0a-70102cc4a3ea",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til slambehandling er søknad om særskilt løyve etter forurensningsloven § 11; masteren nemner slam eksplisitt."
+  },
+  {
+   "id": "3d7228e0-f43e-4dad-b869-27339ae0e9de",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om dispensasjon frå krav om drosjeløyve avgjer løyvemyndigheita (fylkeskommunen) etter yrkestransportforskriften § 48 e, jf. yrkestransportlova § 9; masteren dekkjer dispensasjon i drosjeløyveregimet."
+  },
+  {
+   "id": "ce6d838c-a826-4a2d-9447-1385a6c8f544",
+   "svar": "riktig",
+   "begrunnelse": "Nynorsk-versjonen av informasjonsbehov for mottak/mellomlagring av asfalt og betong hører til avfallsløyvet (forurensningsloven § 11, § 29)."
+  },
+  {
+   "id": "3636b6c7-fc03-47ab-9978-21f18e986628",
+   "svar": "riktig",
+   "begrunnelse": "Klage på formelle feil ved eksamen for privatistar er klage etter opplæringsforskrifta § 10-8 i eksamenssaka; masteren seier uttrykkeleg at klage §§ 10-4 til 10-8 er handling under han."
+  },
+  {
+   "id": "ce01338d-a76d-41d9-843a-7e57a4ce59fa",
+   "svar": "riktig",
+   "begrunnelse": "Innsøking til modular i stomi og sårbehandling for helsefagarbeidarar er kurs/fagskolemodul ved fylkeskommunalt eigd fagskole; ikkje lovpålagd, tilleggstypen passar."
+  },
+  {
+   "id": "64fcbeb8-cc54-411f-8ef3-149b40c445d0",
+   "svar": "riktig",
+   "begrunnelse": "Arrangement langs fylkesveg krev løyve frå vegstyremakta etter veglova § 57; hører til masteren for bruk av vegareal."
+  },
+  {
+   "id": "b6bab544-9896-43ab-ade7-5fae5ef2610e",
+   "svar": "riktig",
+   "begrunnelse": "Kontakt med NAV-ombodet i Agder er ei ikkje lovpålagd ombodsteneste; tilleggstypen ombod passar."
+  },
+  {
+   "id": "83e66c16-e7c5-4d8b-877c-054b83841267",
+   "svar": "riktig",
+   "begrunnelse": "Tilskotsordning for kulturell og kreativ næring er eit ikkje lovpålagt kulturtilskot (kulturlova § 4 gir berre generelt ansvar); tilleggstypen kultur passar, sjølv om ordninga grensar mot næringsutvikling."
+  },
+  {
+   "id": "130b5715-3f83-4336-9007-0aad71fde165",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om utsetting av utanlandske treslag er søknad etter forskrift om utsetting av utenlandske treslag til skogbruksformål § 5; hører til masteren."
+  },
+  {
+   "id": "3f978085-4613-45f4-93f3-dd3cd1d630fd",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til reklameskilt ved fylkesveg er søknad etter veglova § 33 («kan gjevast»); riktig master og type."
+  },
+  {
+   "id": "65078853-8548-46e2-af8e-faffb9f31817",
+   "svar": "riktig",
+   "begrunnelse": "Heimfylket gjer vedtak om individuell tilrettelegging for elevar i privatskole etter privatskolelova § 3-6, jf. oppll. §§ 11-6 og 11-7; ITO-masteren passar (skjemaet kan òg omfatte §§ 11-4/11-5)."
+  },
+  {
+   "id": "f5dd70ab-8b68-454a-bf76-8ae39d62f3c9",
+   "svar": "riktig",
+   "begrunnelse": "Heimfylket gjer vedtak om særskild språkopplæring for privatskoleelevar etter privatskolelova § 3-5, som speglar oppll. § 6-5; melding frå privatskolen hører til masteren."
+  },
+  {
+   "id": "9551477f-8b0c-4c32-9d86-bdee3ef4e1fb",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering for masterstipend er rapportering i ei ikkje lovpålagd stipendordning for høgare utdanning; tilleggstypen kompetanse- og utviklingsmidlar passar."
+  },
+  {
+   "id": "5c18d02d-a470-4a73-91dc-56ecc5a705e4",
+   "svar": "riktig",
+   "begrunnelse": "Klage på ikkje bestått fag-/sveineprøve eller kompetanseprøve er klage innanfor saka (opplæringsforskrifta §§ 10-9, 10-10)."
+  },
+  {
+   "id": "f937cb22-c8f9-4c3d-a1a3-044cd3c88f41",
+   "svar": "usikker",
+   "begrunnelse": "Nettundervisning ved Trysil vgs kan vere påmelding til programfag/fag via nett for elevar ved andre skolar eller vaksne (oppll. § 18-3); det er ikkje klart at dette er ei inntakssak etter § 5-1 og forskrifta kap. 4."
+  },
+  {
+   "id": "b0b8a962-dadf-4233-9dc3-61639d80ae6a",
+   "svar": "riktig",
+   "begrunnelse": "Timebestilling hos karrieresenteret er bruk av det lovpålagde karriererettleiingstilbodet etter oppll. § 28-9."
+  },
+  {
+   "id": "89c39110-2951-40cc-8f51-95c5e269cd63",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om rentemidlar frå skogfondet gjeld tilskot etter forskrift om skogfond § 14 fjerde ledd, jf. skogbrukslova § 16; hører til masteren."
+  },
+  {
+   "id": "628d4817-0e65-4fed-81d2-3c09c30e2f89",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til fysiske tiltak i vassdrag til fylkeskommunen gjeld forskrift om fysiske tiltak i vassdrag § 1 fjerde ledd og § 2; hører til masteren."
+  },
+  {
+   "id": "be72876d-6b29-42d6-b4ea-3e286beed1e6",
+   "svar": "riktig",
+   "begrunnelse": "Melding om utrygt skolemiljø til fylkeskommunen utløyser aktivitetsplikta etter oppll. § 12-4; hører til masteren (lærlingar er utanfor kap. 12, men hovuddelen er elevar)."
+  },
+  {
+   "id": "c991de7b-b7f5-4588-8884-b24b1d85aec4",
+   "svar": "feil",
+   "begrunnelse": "Etter forskrift om tilskot til avløysing ved sjukdom og fødsel § 9 gjer kommunen vedtak, og statsforvaltaren er berre klageinstans og dispensasjonsmyndigheit; skjemaet hører til ei anna myndigheit si lovregulerte sak, ikkje til ei statsforvaltarteneste."
+  },
+  {
+   "id": "73bab3f7-76a3-44d0-a325-9db0e7c39c1a",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tilskot til tiltak for å ta vare på naturen gjeld forskrift om tilskudd til tiltak for å ivareta natur; hører til masteren."
+  },
+  {
+   "id": "653f31de-f33f-4eac-9eee-7eb74bc53667",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tilskot til fagskoleutdanning frå fylkeskommunen er søknaden etter fagskoleloven § 29 første ledd («kan søke»); riktig master og type."
+  },
+  {
+   "id": "b74bd39d-4f77-4aaa-ae8e-ed874ea75d29",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om motorferdsel i verneområde er søknad om dispensasjon frå verneforskrifta etter naturmangfoldloven § 48; masteren nemner motorferdsel eksplisitt."
+  },
+  {
+   "id": "acd61e96-2a81-40c8-8353-7ad2e39f226a",
+   "svar": "riktig",
+   "begrunnelse": "Rapport for Regionalt kulturfond er rapportering i ei ikkje lovpålagd kulturtilskotssak; tilleggstypen kultur nemner kulturfond eksplisitt."
+  }
+ ]
+}

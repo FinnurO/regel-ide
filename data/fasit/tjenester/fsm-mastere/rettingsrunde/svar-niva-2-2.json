@@ -1,0 +1,107 @@
+{
+ "agent": "n2",
+ "kontrollert": [
+  "fk:akvakultur-lokalitet",
+  "fk:drosjeloyve",
+  "fk:fagprove",
+  "fk:fisk-utsetting",
+  "fk:friluftsliv",
+  "fk:innlandsfisk-uttak",
+  "fk:karriere",
+  "fk:kml-dispensasjon",
+  "fk:kml-undersoking",
+  "fk:kystsel",
+  "fk:laerekontrakt",
+  "fk:opplaering-institusjon",
+  "fk:praksiskandidat",
+  "fk:realkompetanse",
+  "fk:skoleskyss",
+  "fk:tannhelse-vaksne",
+  "fk:vaksne-utan-rett",
+  "fk:vassdrag-tiltak",
+  "fk:veg-bruk",
+  "fk:veg-leidning",
+  "fk:veg-skilt",
+  "fk:vgo-bustad",
+  "fk:vgo-inntak",
+  "fk:vgo-overgang",
+  "fk:vgo-samisk",
+  "fk:vgo-sprak",
+  "fk:vgo-tilrettelegging",
+  "sf:anerkjenne-ekteskap",
+  "sf:avfallsanlegg",
+  "sf:ekteskap-forlovarar",
+  "sf:ekteskap-tidlegare",
+  "sf:foreldreavtale-tvangskraft",
+  "sf:forliksrad",
+  "sf:fremtidsfullmakt",
+  "sf:fritak-framandsprak",
+  "sf:gravplass-styring",
+  "sf:helsekrav-petroleum",
+  "sf:kantvegetasjon",
+  "sf:laksefiske",
+  "sf:melding-bransje",
+  "sf:privat-gravsted",
+  "sf:reindriftsmelding",
+  "sf:rovvilt-erstatning",
+  "sf:separasjon",
+  "sf:skadefelling",
+  "sf:skogfond",
+  "sf:skolemiljo-handheving",
+  "sf:tilskudd-natur",
+  "sf:tilsyn-institusjon",
+  "sf:tilsynssak-helse",
+  "sf:tvang-hol9",
+  "sf:utenlandske-treslag",
+  "sf:utsetting-fisk",
+  "sf:vergemal-mindrearig",
+  "sf:verneomrade"
+ ],
+ "rettinger": [
+  {
+   "id": "fk:vgo-bustad",
+   "endringer": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "begrunnelse": "oppll. § 9-3: fylkeskommunen «skal» hjelpe eleven med bustad når eleven ikkje kan nytte dagleg skyss, og skal sørgje for elevheim om det ikkje går på annan måte. Nasjonalt vilkår og plikt; at fylkeskommunen vel korleis hjelpa blir gitt, er ikkje regionalt skjønn (mønster a). Ingen heimel for regional forskrift (§ 28-7 sjette ledd gir berre departementet forskriftsheimel).",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:vgo-overgang",
+   "endringer": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null
+   },
+   "begrunnelse": "oppll. § 9-6: fylkeskommunen «skal» ha eit opplæringstilbod for dei som har rett etter § 5-1, men manglar faglege eller språklege føresetnader. Plikta og målgruppa er nasjonalt fastsette; innhaldet i tilbodet er organisering, ikkje fritt skjønn (mønster a, same vurdering som karriererettleiing etter § 28-9). Ingen heimel for regional forskrift.",
+   "uklarhet": "Lova seier ikkje noko om omfang eller innhald i tilbodet; ein kan hevde at utforminga gir reelt skjønn. Vurdert som nasjonalt_lik fordi plikta og målgruppa er bundne."
+  },
+  {
+   "id": "sf:ekteskap-tidlegare",
+   "endringer": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "begrunnelse": "ekteskapsloven § 4 andre ledd tredje punktum: statsforvaltaren «kan» gi løyve «når særlige grunner taler for det» (fritt skjønn). Fjerde punktum: departementet fastset «hvilke statsforvaltere» som behandlar sakene; vedtaket er ikkje i korpuset, og sentralisert.embeter er tom. Då er det ikkje vist at oppgåva ligg hos eitt embete for heile landet, og skjønnet kan utøvast ulikt hos fleire embete (mønster c).",
+   "uklarhet": null
+  },
+  {
+   "id": "fk:kystsel",
+   "endringer": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "forskrift om regulering av sel på norskekysten § 6 sjette ledd"
+   },
+   "begrunnelse": "Selforskrifta § 6 sjette ledd: fylkeskommunen «kan fastsette maksimalkvoter per jeger innenfor et nærmere angitt område». Det er ein generell regel for alle jegerar i området om omfanget av løyvet (forskrift i forvaltningslovens forstand), ikkje eit enkeltvedtak, og gir heimel for ulike regionale reglar (mønster d). Sterkaste heimel avgjer (mulig > skjønn).",
+   "uklarhet": "Føresegna seier ikkje uttrykkeleg «i forskrift». Maksimalkvoten kunne òg setjast som vilkår i kvart enkelt løyve; då ville nivået vere lokalt_skjonn. Vurdert som generell regel fordi han gjeld eit angitt område og alle jegerar der."
+  },
+  {
+   "id": "sf:tilsyn-institusjon",
+   "endringer": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "begrunnelse": "For omsorga for einslege mindreårige i asylmottak skal statsforvaltaren «vurdere behovet for tilsyn på grunnlag av en risikovurdering» og «kan undersøke» alle sider av drifta (forskrift om tilsyn med omsorgen for enslige mindreårige i asylmottak § 3 andre og fjerde ledd); kva embete som har oppgåva avgjer Helsetilsynet (§ 3 første ledd), ikkje i korpuset. Òg tilsynsforskriften for barnevernsinstitusjonar § 5 fjerde ledd lèt statsforvaltaren sjølv vurdere talet på tilsyn ved omsorgssenter. Tilsyn som myndigheita prioriterer sjølv, er regionalt skjønn (mønster e), og sterkaste heimel avgjer.",
+   "uklarhet": "Kjernen i masteren, tilsyn med barnevernsinstitusjonar (barnevernsloven § 17-3 andre ledd, tilsynsforskriften § 3 og § 5 første ledd med minst to/fire stadlege tilsyn i året), er nasjonalt bunden. Skil ein ut asylmottakstilsynet som eigen master, er nasjonalt_lik rett for resten."
+  }
+ ]
+}

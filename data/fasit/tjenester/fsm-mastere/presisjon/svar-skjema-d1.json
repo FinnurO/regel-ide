@@ -1,0 +1,305 @@
+{
+ "agent": "d1",
+ "vurderinger": [
+  {
+   "id": "fe909f07-2e58-4d8e-ac97-6392253fbeeb",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om serviceskilt/virksomhetsvisning ved fylkesveg er søknaden i skiltsaken; skiltforskriften §§ 13–14, 29 nr. 1 og 38 (serviceskilting og virksomhetsvisning)."
+  },
+  {
+   "id": "470b7ea6-9f6b-46f2-8d9b-218663bc0229",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om studieplass ved fylkeskommunalt eid fagskole er studentvedtak i eierrollen; fagskoleloven § 3 pålegger bare å sørge for tilbud, opptaket gjør fagskolen, så tilleggstypen passer."
+  },
+  {
+   "id": "168d57e0-0cc6-4566-aa1a-8234f9078c54",
+   "svar": "riktig",
+   "begrunnelse": "Nominasjon til litteraturpris er ikke lovpålagt og hører til tilleggstypen prisar og nominasjonar."
+  },
+  {
+   "id": "18235a92-0c67-4aaf-8030-f966f711046f",
+   "svar": "riktig",
+   "begrunnelse": "Institusjonens orientering til statsforvalteren om barns kontakt med politiet er melding inn i tilsynet med barnevernsinstitusjoner; tilsynsforskriften §§ 3–4 (oppfølging av hendelser), bvl. § 17-3."
+  },
+  {
+   "id": "ee2bf2c6-de1e-45e2-85ef-7ce6b95170a1",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av nytt vitnemål/kompetansebevis hører til dokumentasjonsmasteren; opplæringsforskrifta § 9-54 og § 9-51."
+  },
+  {
+   "id": "b6bab544-9896-43ab-ade7-5fae5ef2610e",
+   "svar": "riktig",
+   "begrunnelse": "NAV-ombud er ikke lovpålagt for fylkeskommunen; tilleggstypen ombod er riktig."
+  },
+  {
+   "id": "9957ce0b-aaf4-462b-b6e3-be47df84b0a3",
+   "svar": "riktig",
+   "begrunnelse": "Melding om opphør av kommunale helse- og omsorgstjenester avgjør om pasienten er i prioritert gruppe; tannhelsetjenesteloven § 1-3 første ledd bokstav c."
+  },
+  {
+   "id": "f937cb22-c8f9-4c3d-a1a3-044cd3c88f41",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fag på nettundervisning ved en videregående skole gjelder plass i et opplæringstilbud innenfor retten til vgo; oppll. § 5-1, opplæringsforskrifta kap. 4. Noe usikkert om tilbudet også retter seg mot voksne (kap. 18)."
+  },
+  {
+   "id": "90740cde-7423-4aa6-87a1-584bb983df43",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning som lærebedrift; oppll. § 7-5, opplæringsforskrifta § 6-13."
+  },
+  {
+   "id": "78eadb2a-7d78-4a4d-802f-9a1997cd04b1",
+   "svar": "riktig",
+   "begrunnelse": "Melding om akutt utslipp av avløpsvann fra anlegg med utslippstillatelse fra statsforvalteren er rapportering under tillatelsen; forurensningsloven § 11, forurensningsforskriften kap. 14 (ikke i korpuset)."
+  },
+  {
+   "id": "ec5019cc-3905-4c2d-8546-001b693dbbd7",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fag ved Nettskolen er søknad om opplæringsplass/fag innenfor elevens rett til vgo; oppll. § 5-1, opplæringsforskrifta § 4-2."
+  },
+  {
+   "id": "44e81e1f-be68-4c2a-bf90-8f4ae2a706e6",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tilskudd til naturforvaltningstiltak; forskrift om tilskudd til tiltak for å ivareta natur § 4 og § 8 (statsforvalter tildeler etter skjønn)."
+  },
+  {
+   "id": "db0a4805-3f8e-4b50-b000-0461f6d907b1",
+   "svar": "feil",
+   "begrunnelse": "Skjemaet er søknad om godkjenning som petroleumslege/dykkerlege, som er en egen sak etter helsekravforskriften § 7 (Helsedirektoratet eller den det bemyndiger), ikke overprøving/dispensasjon etter § 17."
+  },
+  {
+   "id": "7592f5d3-aa2f-4e76-9c81-12026dddba19",
+   "svar": "riktig",
+   "begrunnelse": "Søknadsportalen for fri rettshjelp dekker både fritt rettsråd (rettshjelpsforskriften § 13) og fri sakførsel som statsforvalteren avgjør (rhjl. § 16 fjerde ledd, forskriften § 17 andre ledd); begge mål passer og har riktig type."
+  },
+  {
+   "id": "a8f89ff5-8846-4667-81f9-42e79495f9ce",
+   "svar": "riktig",
+   "begrunnelse": "Samme som det andre eksemplaret: melding til statsforvalteren i tilsynet med barnevernsinstitusjoner; tilsynsforskriften §§ 3–4."
+  },
+  {
+   "id": "edd1d85a-e833-402b-93cd-151f1c4a975c",
+   "svar": "riktig",
+   "begrunnelse": "Melding om meir opplæring etter ikke bestått fag-/sveineprøve hører til retten til vgo og inntaket; opplæringsforskrifta § 5-2 tredje ledd og § 4-3."
+  },
+  {
+   "id": "877e64fd-458a-4147-8fd9-3e96f09e8ac4",
+   "svar": "riktig",
+   "begrunnelse": "Klage på formelle feil ved privatisteksamen er klage innenfor vurderingssaken; opplæringsforskrifta kap. 10 (jf. § 10-8), masteren omfatter privatister."
+  },
+  {
+   "id": "377ca0af-888c-4f95-b637-6b0e40973d99",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på fylkeskommunalt tilskudd til frisklivstilbud er ikke lovpålagt og hører til tilleggstypen frivilligheit/folkehelse."
+  },
+  {
+   "id": "53cd2c85-9fda-4860-9042-d8a234ec5c68",
+   "svar": "riktig",
+   "begrunnelse": "Henvisning til PPT for elev i vgo; oppll. § 11-13."
+  },
+  {
+   "id": "378c9eaf-5c8a-4f0c-bca9-04bfe51289f6",
+   "svar": "usikker",
+   "begrunnelse": "Uklart hva sjekklisten er: den kan være vedlegg til søknad om avfallsanlegg (forurensningsloven § 29), men like gjerne en egenkontroll eller tilsynssjekkliste om avfallssortering hos virksomheter, som ikke er søknad i den saken."
+  },
+  {
+   "id": "71be4987-29e4-4853-bec1-da1991c5fbac",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter forurensningsforskriften kap. 33 (betong) er nettopp meldingen masteren beskriver."
+  },
+  {
+   "id": "ad95b932-2089-4508-881d-ef9a659eeb20",
+   "svar": "riktig",
+   "begrunnelse": "Erklæring om varsling av fullmaktsgiver og pårørende er det påkrevde vedlegget i stadfestingssaken; vergemålsloven § 84 tredje ledd, jf. § 83 andre ledd."
+  },
+  {
+   "id": "cebe953f-7cd6-47cd-bdd5-b142a2b7d864",
+   "svar": "riktig",
+   "begrunnelse": "Nominasjon til fylkeskulturpris hører til tilleggstypen prisar."
+  },
+  {
+   "id": "def4c592-fe54-454a-9242-728b9c456ad0",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på frivillighetstilskudd hører til tilleggstypen tilskot til frivilligheit."
+  },
+  {
+   "id": "889f7f36-5a25-4e24-81e1-0255f8517d19",
+   "svar": "riktig",
+   "begrunnelse": "Oppmelding til fagprøve for praksiskandidater; oppll. § 23-2."
+  },
+  {
+   "id": "91526d0d-7f45-4463-8f70-eb8acd6b4fff",
+   "svar": "riktig",
+   "begrunnelse": "Oppmelding til fag-/svenneprøve for praksiskandidater; oppll. § 23-2."
+  },
+  {
+   "id": "64250ccd-f29a-4191-9ece-148b459881f5",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om reservert skoleplass etter avbrudd gjelder inntak og retten til vgo; oppll. § 5-1, opplæringsforskrifta kap. 4."
+  },
+  {
+   "id": "ac645524-c8dd-47b9-adcf-0ab5ad574271",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på statlige friluftslivsmidler (ferdselsårer) som fylkeskommunen fordeler; forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 1."
+  },
+  {
+   "id": "2177a93d-cd7c-4cb6-a657-1620b1616455",
+   "svar": "riktig",
+   "begrunnelse": "Lærebedriftens rapport fra tilskuddsperioden; opplæringsforskrifta § 6-15 og § 6-16."
+  },
+  {
+   "id": "d0b380a9-3524-4b90-ab85-6e3309ba23a9",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering om kystseljakt til fylkeskommunen; selforskriften § 13."
+  },
+  {
+   "id": "d961037e-4133-4f23-a387-3f017a677b91",
+   "svar": "riktig",
+   "begrunnelse": "Veiledning av lærebedrift/lærling hører til fylkeskommunens oppfølging av lærebedrifter; oppll. § 7-9 første ledd (rettleie lærebedriftene), som er i masterens hjemmel."
+  },
+  {
+   "id": "4c47091a-fd22-44de-aabe-8ebf32092e84",
+   "svar": "riktig",
+   "begrunnelse": "Heving av lærekontrakt er vedtak etter oppll. § 7-3, som er i masterens hjemmel."
+  },
+  {
+   "id": "cd8b0271-48e3-41d5-a8f9-65c2c1da769c",
+   "svar": "riktig",
+   "begrunnelse": "Melding om utrygt skolemiljø til statsforvalteren; oppll. § 12-6."
+  },
+  {
+   "id": "ce3bb022-2d02-45fa-bf18-f2dc74ba6dd0",
+   "svar": "riktig",
+   "begrunnelse": "Årlig egenrapportering for virksomheter med forurensningstillatelse er rapportering under tillatelsen; forurensningsloven § 11 og § 16. (Skjemasiden dekker også deponi/avfallsanlegg, men den tildelte masteren er riktig.)"
+  },
+  {
+   "id": "719c4472-7336-4336-8a08-e9c070c626e3",
+   "svar": "riktig",
+   "begrunnelse": "Samtykkeskjema for oppvekstombudet hører til tilleggstypen ombod."
+  },
+  {
+   "id": "6c90ccdf-e36e-4432-a8c0-1378985abbcb",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fysiske tiltak i vassdrag; forskrift om fysiske tiltak i vassdrag § 1 (fylkeskommunen for innlandsfisk)."
+  },
+  {
+   "id": "7ce34b46-4b8d-4221-aaef-5a325e72b720",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på festivaltilskudd hører til kulturtilskudd (tilleggstype)."
+  },
+  {
+   "id": "b7494d6f-9a0d-4cb1-a672-90efc6787471",
+   "svar": "riktig",
+   "begrunnelse": "Rapport på tilskudd til vegetasjonsrydding mot viltpåkjørsler er et frivillig trafikksikkerhetstilskudd; tilleggstypen passer."
+  },
+  {
+   "id": "18b72570-9efe-4865-b9cb-67acb757a479",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om studiepermisjon ved fylkeskommunal fagskole er studentvedtak i eierrollen."
+  },
+  {
+   "id": "62f24029-cc81-457f-b134-7299522907f9",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om kompetanse- og tjenesteutviklingstilskudd er statlig tilskudd forvaltet av statsforvalteren, ikke lovpålagt; tilleggstypen passer."
+  },
+  {
+   "id": "033aaa0e-1244-46ee-808a-0a41d726a415",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om inntak til neste trinn uten bestått fellesfag avgjøres etter opplæringsforskrifta § 4-13 andre ledd bokstav c, som er i inntaksmasteren."
+  },
+  {
+   "id": "f653a14d-82fc-4cbc-8b70-aab1c7c787a7",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning av kommunal garanti; kommuneloven § 14-19, delegert til statsforvalteren."
+  },
+  {
+   "id": "9551477f-8b0c-4c32-9d86-bdee3ef4e1fb",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på masterstipend hører til tilleggstypen kompetanse- og utviklingsmidler."
+  },
+  {
+   "id": "4a6f5efb-6e92-4ad9-8a0a-70102cc4a3ea",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tillatelse til slambehandling; forurensningsloven § 11, og slam er nevnt i masteren."
+  },
+  {
+   "id": "012012f7-96da-4b49-a8eb-dee7a091c31c",
+   "svar": "usikker",
+   "begrunnelse": "Tilskudd til å tette tak gjelder kulturminner og verneverdige bygninger, ikke kulturtilskudd eller kunstnerstipend; tilskuddet hører trolig til kulturarv/kulturminnevern og ikke til den tildelte tilleggstypen."
+  },
+  {
+   "id": "294a89fc-6564-4f15-91b4-cae1fcbb4ff7",
+   "svar": "riktig",
+   "begrunnelse": "Kulturnæringsfond er en frivillig kulturfondsordning; tilleggstypen kultur passer."
+  },
+  {
+   "id": "bf3f74e5-a98f-4f20-9794-0701b59ba4e0",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av kompetansebevis/vitnemål/fagbrev; opplæringsforskrifta § 9-54."
+  },
+  {
+   "id": "e37850c1-f28c-4597-95b8-e524283d6cd4",
+   "svar": "riktig",
+   "begrunnelse": "Samtykkeerklæring i vergemålssak for voksen; vergemålsloven § 20 (samtykke til vergemål) og §§ 38–40."
+  },
+  {
+   "id": "b38b0ae8-3177-4891-aabb-19a0ebc0d5f3",
+   "svar": "riktig",
+   "begrunnelse": "Samtykke til særskilt språkopplæring i vgo; oppll. § 6-5."
+  },
+  {
+   "id": "2204bb54-51f8-4692-bcca-0a1c4d0e74c5",
+   "svar": "riktig",
+   "begrunnelse": "Sluttrapport for kystseljakt; selforskriften § 13."
+  },
+  {
+   "id": "528a70bd-5fbc-418c-8404-f41c2557b2a6",
+   "svar": "riktig",
+   "begrunnelse": "Melding om overføring av siidaandel; reindriftsloven § 15."
+  },
+  {
+   "id": "78cd1ce7-f869-4c95-894b-e3fae06e6fed",
+   "svar": "riktig",
+   "begrunnelse": "Klage på standpunkt/eksamen er klage innenfor vurderingssaken; opplæringsforskrifta §§ 10-4 til 10-8."
+  },
+  {
+   "id": "17732d76-3094-4c80-a9e5-95368aae7399",
+   "svar": "riktig",
+   "begrunnelse": "Felles rapporteringsskjema for tilskudd til kultur og folkehelse; begge tildelte tilleggstyper passer (miljødelen er ikke tildelt, men det gjør ikke tildelingene feil)."
+  },
+  {
+   "id": "6d65600e-74b9-407e-ac90-59c5f21d5e3d",
+   "svar": "feil",
+   "begrunnelse": "Forbedringsrapport etter alvorlig hendelse er virksomhetens rapport etter helsetilsynsloven § 6 tredje ledd (jf. § 4 fjerde ledd), ikke en del av tilsynssaken etter pasientens anmodning etter pbrl. § 7-4."
+  },
+  {
+   "id": "6fa8efb3-f353-40ef-a4eb-6aea02fc7025",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på trafikksikkerhetsmidler hører til tilleggstypen tilskot til trafikktryggleik."
+  },
+  {
+   "id": "c2d45099-3ce2-424c-b5cb-19ec7a6faaca",
+   "svar": "riktig",
+   "begrunnelse": "Utviklingsstipend for lokalmatsambassadør er et frivillig næringstilskudd; tilleggstypen næring passer."
+  },
+  {
+   "id": "3b712a64-aaaa-42e1-aac4-6c0959fb23c1",
+   "svar": "riktig",
+   "begrunnelse": "Heving av lærekontrakt/opplæringskontrakt/fagbrev på jobb; oppll. § 7-3."
+  },
+  {
+   "id": "fc122bac-7c54-4d15-83ff-464fcbe1488f",
+   "svar": "usikker",
+   "begrunnelse": "«Krav om refusjon» sier ikke hva som refunderes (reisegaranti, skyss, tannhelse eller annet); at det hører til fylkeskommunens kollektivtransport etter yrkestransportlova § 22, går ikke fram."
+  },
+  {
+   "id": "79d1d1c4-bd0b-4724-bf14-6cc342e1e526",
+   "svar": "riktig",
+   "begrunnelse": "Prosjektskjønn er skjønnsmidler til kommuner som statsforvalteren fordeler; tilleggstypen statlige tilskudd til kommuner passer."
+  },
+  {
+   "id": "d7da1fe0-ca9d-4eda-975b-0981799226f9",
+   "svar": "riktig",
+   "begrunnelse": "Melding om utrygt skolemiljø til statsforvalteren; oppll. § 12-6."
+  }
+ ]
+}

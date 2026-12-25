@@ -1,0 +1,176 @@
+{
+ "runde": "2",
+ "terskel": 0.9,
+ "nedre_grense": 0.8,
+ "regel": "Riktig = begge agentene sier riktig; usikker teller som feil.",
+ "mastere": {
+  "fro": 902157,
+  "populasjon": 110,
+  "n": 60,
+  "hjemmel": {
+   "begge": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "c1": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "c2": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "enige_feil": [
+    "sf:forurensning-tillatelse",
+    "sf:tilsyn-forurensning"
+   ],
+   "uenige": []
+  },
+  "niva": {
+   "begge": {
+    "riktige": 52,
+    "n": 60,
+    "presisjon": 0.867,
+    "wilson95": [
+     0.758,
+     0.931
+    ],
+    "over_terskel": false
+   },
+   "c1": {
+    "riktige": 54,
+    "n": 60,
+    "presisjon": 0.9,
+    "wilson95": [
+     0.799,
+     0.953
+    ],
+    "over_terskel": false
+   },
+   "c2": {
+    "riktige": 55,
+    "n": 60,
+    "presisjon": 0.917,
+    "wilson95": [
+     0.819,
+     0.964
+    ],
+    "over_terskel": true
+   },
+   "enige_feil": [
+    "fk:vgo-bustad",
+    "sf:ekteskap-tidlegare",
+    "sf:ugyldig-ekteskap-godkjenning"
+   ],
+   "uenige": [
+    "fk:kystsel",
+    "fk:veg-byggegrense",
+    "fk:veg-leidning",
+    "sf:gravplass-styring",
+    "sf:tilsyn-kommune"
+   ]
+  },
+  "formal_resultat": {
+   "begge": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "c1": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "c2": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "enige_feil": [
+    "fk:skoleskyss",
+    "sf:laksefiske"
+   ],
+   "uenige": [
+    "sf:vergemal-voksen"
+   ]
+  }
+ },
+ "skjema": {
+  "fro": 376640,
+  "populasjon": 766,
+  "n": 60,
+  "begge": {
+   "riktige": 54,
+   "n": 60,
+   "presisjon": 0.9,
+   "wilson95": [
+    0.799,
+    0.953
+   ],
+   "over_terskel": false
+  },
+  "d1": {
+   "riktige": 55,
+   "n": 60,
+   "presisjon": 0.917,
+   "wilson95": [
+    0.819,
+    0.964
+   ],
+   "over_terskel": true
+  },
+  "d2": {
+   "riktige": 54,
+   "n": 60,
+   "presisjon": 0.9,
+   "wilson95": [
+    0.799,
+    0.953
+   ],
+   "over_terskel": false
+  },
+  "enige_feil": [
+   "012012f7-96da-4b49-a8eb-dee7a091c31c",
+   "378c9eaf-5c8a-4f0c-bca9-04bfe51289f6",
+   "6d65600e-74b9-407e-ac90-59c5f21d5e3d",
+   "db0a4805-3f8e-4b50-b000-0461f6d907b1",
+   "fc122bac-7c54-4d15-83ff-464fcbe1488f"
+  ],
+  "uenige": [
+   "033aaa0e-1244-46ee-808a-0a41d726a415"
+  ]
+ }
+}

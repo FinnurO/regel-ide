@@ -4,7 +4,7 @@ import { Alert, Card, Heading, Link, Spinner, Table, Tag } from '@digdir/designs
 import { ApiError, api } from '../api/client';
 import type { KommunemasterDekningDto, TjenesteAvvikDto } from '../api/types';
 import { Metatekst } from '../entitet/Metatekst';
-import { AVVIK_TEKST, MYNDIGHETSKILDE_TEKST, NIVA_TEKST, pliktartTekst } from './kommunetjenester';
+import { AVVIK_TEKST, GRUPPER, myndighetskildeTekst, nivaTekst, pliktartTekst } from './kommunetjenester';
 
 /** Avvikene for én kommune, som merker med kilden i `title` og lenke når kilden har en adresse. */
 export function AvvikListe({ avvik }: { avvik: TjenesteAvvikDto[] }) {
@@ -27,7 +27,9 @@ export function AvvikListe({ avvik }: { avvik: TjenesteAvvikDto[] }) {
  * kommunene som har en instans (med antall skjema og avvik) eller bare ventende skjemaforslag. Masteren gjelder hele gruppen «kommunene»;
  * en kommune uten instans er ikke et hull, den har bare ikke skjema eller avvik ennå. Ren lesing.
  */
-export function KommuneDekningKort({ masterId }: { masterId: string }) {
+export function KommuneDekningKort({ masterId, forvaltningsniva = 'kommune' }: { masterId: string; forvaltningsniva?: string }) {
+  // [Endret, docs/42] Også fylkeskommunene og statsforvalterne: ordene følger gruppen masteren gjelder.
+  const g = GRUPPER[forvaltningsniva] ?? GRUPPER.kommune;
   const [d, setD] = useState<KommunemasterDekningDto | null>(null);
   const [feil, setFeil] = useState<string | null>(null);
 
@@ -41,24 +43,24 @@ export function KommuneDekningKort({ masterId }: { masterId: string }) {
 
   return (
     <Card style={{ padding: '1rem 1.25rem' }}>
-      <Heading level={2} data-size="xs" style={{ marginBottom: '0.4rem' }}>Kommunene</Heading>
+      <Heading level={2} data-size="xs" style={{ marginBottom: '0.4rem' }}>{g.overskrift}</Heading>
       {feil && <Alert data-color="danger" data-size="sm">{feil}</Alert>}
       {!d && !feil && <Spinner aria-label="Laster dekningen …" data-size="sm" />}
       {d && (
         <>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', marginBottom: '0.5rem' }}>
-            <Tag data-size="sm" data-color={d.lovpalagt ? 'accent' : 'neutral'}>{pliktartTekst(d.pliktart, d.lovpalagt)}</Tag>
-            {d.lokalVariasjonNiva && <Tag data-size="sm" data-color="neutral">{NIVA_TEKST[d.lokalVariasjonNiva]}</Tag>}
+            <Tag data-size="sm" data-color={d.lovpalagt ? 'accent' : 'neutral'}>{pliktartTekst(d.pliktart, d.lovpalagt, forvaltningsniva)}</Tag>
+            {d.lokalVariasjonNiva && <Tag data-size="sm" data-color="neutral">{nivaTekst(d.lokalVariasjonNiva, forvaltningsniva)}</Tag>}
             {d.styresAvLokalPlan && <Tag data-size="sm" data-color="neutral">Styres av lokal plan</Tag>}
-            {d.myndighetskilde && <Tag data-size="sm" data-color="neutral">{MYNDIGHETSKILDE_TEKST[d.myndighetskilde] ?? d.myndighetskilde}</Tag>}
+            {d.myndighetskilde && <Tag data-size="sm" data-color="neutral">{myndighetskildeTekst(d.myndighetskilde, forvaltningsniva)}</Tag>}
           </div>
           <Metatekst as="div" style={{ marginBottom: '0.5rem' }}>
-            Masteren gjelder alle {d.kommunerIAlt} kommunene. {d.instanser.length} har en egen instans
+            Masteren gjelder alle {d.kommunerIAlt} {g.flertall}. {d.instanser.length} har en egen instans
             {d.foreslatte.length > 0 || d.ventendeForslag > 0
               ? <>, og {d.foreslatte.length} har skjema som er foreslått koblet ({d.ventendeForslag} forslag venter i køen).</>
               : <>. Ingen skjema venter på en avgjørelse.</>}
-            {d.lokalForskriftHjemmel && <> Hjemmel for lokal forskrift: {d.lokalForskriftHjemmel}.</>}
-            {d.lokalPrisHjemmel && <> Lokal pris: {d.lokalPrisHjemmel}{d.lokalPrisForm ? ` (${d.lokalPrisForm})` : ''}.</>}
+            {d.lokalForskriftHjemmel && <> Hjemmel for {forvaltningsniva === 'kommune' ? 'lokal' : 'regional'} forskrift: {d.lokalForskriftHjemmel}.</>}
+            {d.lokalPrisHjemmel && <> {forvaltningsniva === 'kommune' ? 'Lokal' : 'Regional'} pris: {d.lokalPrisHjemmel}{d.lokalPrisForm ? ` (${d.lokalPrisForm})` : ''}.</>}
           </Metatekst>
           {d.merknader.length > 0 && (
             <ul style={{ margin: '0 0 0.75rem 1.1rem', padding: 0 }}>
@@ -66,12 +68,12 @@ export function KommuneDekningKort({ masterId }: { masterId: string }) {
             </ul>
           )}
           {d.instanser.length === 0 && d.foreslatte.length === 0 ? (
-            <Metatekst>Ingen kommune har skjema eller avvik på denne masteren ennå.</Metatekst>
+            <Metatekst>Ingen av {g.flertall} har skjema eller avvik på denne masteren ennå.</Metatekst>
           ) : (
             <Table data-size="sm">
               <Table.Head>
                 <Table.Row>
-                  <Table.HeaderCell>Kommune</Table.HeaderCell>
+                  <Table.HeaderCell>{g.enhet}</Table.HeaderCell>
                   <Table.HeaderCell>Skjema</Table.HeaderCell>
                   <Table.HeaderCell>Avvik</Table.HeaderCell>
                 </Table.Row>

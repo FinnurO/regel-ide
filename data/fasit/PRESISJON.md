@@ -30,6 +30,11 @@ viser hvilken regel oppslaget gir.
 | begrepsregister-forekomst-m1 | 0,99 (0,95–1,00) | 102/103 | 2026-12-25 | begrepsregister-utkast/runde2-haleparentes/runde2-jurist.md (etter rettingen av hale-parentesen: 59/60 rettede termer og de 43 uendrede fra runde 1; før: 0,96, 43/45) |
 | begrepsregister-forekomst-m11 | 1,00 (0,87–1,00) | 25/25 | 2026-12-24 | begrepsregister-utkast/runde1-jurist.md (begrepene fra de egne definisjonsbestemmelsene) |
 | skjemakobling | 0,91 (0,80–0,97) | 42/46 | 2026-12-03 | tjenester/juristrunde/skjemakobling-jurist.json (før rettingene) |
+| fsm-master-hjemmel | 0,97 (0,89–0,99) | 58/60 | 2026-12-25 | tjenester/fsm-mastere/presisjon/maling-2.json (fylkeskommunene og statsforvalterne, felles utvalg; to nye agenter etter rettingsrunden; over terskelen; før: 0,57, 34/60) |
+| fsm-master-formal-resultat | 0,95 (0,86–0,98) | 57/60 | 2026-12-25 | samme fil (over terskelen; tre rettet etter målingen står som usikre; før: 0,53, 32/60) |
+| fsm-master-niva | 0,92 (0,82–0,96) | 55/60 | 2026-12-25 | tjenester/fsm-mastere/presisjon/maling-3.json (etter rettingsrunde 2; over terskelen; før: 0,67 og 0,87) |
+| fylkeskommunemaster-skjemakobling | 0,88 (0,74–0,95) | 36/41 | 2026-12-25 | samme fil (fylkeskommunenes del av det felles utvalget på 60, 54/60; under nedre grense, så forslag) |
+| statsforvaltermaster-skjemakobling | 0,95 (0,75–0,99) | 18/19 | 2026-12-25 | samme fil (statsforvalternes del; under nedre grense, så forslag) |
 | kommunemaster-skjemakobling | 0,96 (0,91–0,98) | 115/120 | 2026-12-24 | tjenester/kommune-mastere/presisjon/maling-skjema2.json (etter skjemarunden; to nye agenter, begge må si riktig; over terskelen, så koblinger. Før: 0,85, 51/60) |
 | kommunemaster-liste (nivå) | 0,85 (0,74–0,92) | 51/60 | 2026-12-25 | tjenester/kommune-mastere/presisjon/maling-niva.json; den svakeste dimensjonen etter nivårunden; under terskelen (før: 0,82, 49/60) |
 | kommunemaster-niva | 0,85 (0,74–0,92) | 51/60 | 2026-12-25 | samme fil (to nye agenter etter nivårunden, 60 av 177, frø 20261229; under terskelen, usikker; ni rettet etter målingen; før: 0,82, 49/60) |

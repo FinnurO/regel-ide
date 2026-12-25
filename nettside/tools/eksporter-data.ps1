@@ -408,6 +408,14 @@ Write-Host "`n[Kommunetjenester] eksporter-kommunetjenester.py" -ForegroundColor
 & python -I (Join-Path $PSScriptRoot "eksporter-kommunetjenester.py")
 if ($LASTEXITCODE -ne 0) { throw "eksporter-kommunetjenester.py feilet (exit $LASTEXITCODE)" }
 
+# ---------------------------------------------------------------------------------------------
+# [Ny, byggesaken 2026-12-25, docs/42] Fylkeskommunenes og statsforvalternes tjenester (gruppetjenester/). Leser bare filer i repoet
+# (data/fasit/tjenester/<nivå>-mastere.json, fsm-mastere/skjema-<nivå>.json og maling.json), ikke API-et.
+# ---------------------------------------------------------------------------------------------
+Write-Host "`n[Gruppetjenester] eksporter-gruppetjenester.py" -ForegroundColor Cyan
+& python -I (Join-Path $PSScriptRoot "eksporter-gruppetjenester.py")
+if ($LASTEXITCODE -ne 0) { throw "eksporter-gruppetjenester.py feilet (exit $LASTEXITCODE)" }
+
 # Personnavnsperre: ingen fil under nettside/data skal inneholde prosjekteierens navn.
 $navnetreff = Get-ChildItem -Path $DataRoot -Recurse -Filter *.json |
     Select-String -Pattern "Johann", "Olafsson", "Ólafsson" -SimpleMatch -List

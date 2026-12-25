@@ -1,0 +1,141 @@
+{
+ "id": "fsm-klager",
+ "tittel": "Statsforvalteren som klageinstans for vedtak under kommune- og fylkeskommunemasterne (docs/42, avgjørelse 1)",
+ "annotert_av": "KI-agent (Claude), 2026-12-25. Sitatene kontrolleres mot korpuset av importen. Ikke menneskelig verifisert.",
+ "status": "maskinelt_foreslatt",
+ "rettskilder": {
+  "sotjl": "https://lovdata.no/eli/lov/2009/12/18/131/nor",
+  "bvl": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+  "alkl": "https://lovdata.no/eli/lov/1989/06/02/27/nor",
+  "pbrl": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+  "thl": "https://lovdata.no/eli/lov/1983/06/03/54/nor",
+  "intl": "https://lovdata.no/eli/lov/2020/11/06/127/nor",
+  "gpl": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+  "jl": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
+  "sbl": "https://lovdata.no/eli/lov/2005/05/27/31/nor"
+ },
+ "noder": {
+  "statsforvalter": {
+   "begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+   "term": "statsforvalter"
+  },
+  "kommune": {
+   "begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+   "term": "kommune"
+  },
+  "fylkeskommune": {
+   "begrep": "d642df83-e105-4430-a010-4864b42ced1a",
+   "term": "fylkeskommune"
+  }
+ },
+ "kanter": [
+  {
+   "id": "k01",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "sotjl:§47/ledd-1",
+   "sitat": "Enkeltvedtak som kommunen har truffet etter denne loven, kan påklages til statsforvalteren.",
+   "objekt": "kommunens enkeltvedtak etter sosialtjenesteloven",
+   "kunnskapsstatus": "tekstfunn",
+   "til": "kommune"
+  },
+  {
+   "id": "k02",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "bvl:§12-9/ledd-1",
+   "sitat": "Barnevernstjenestens vedtak kan påklages til statsforvalteren.",
+   "objekt": "barnevernstjenestens vedtak",
+   "kunnskapsstatus": "fortolkning",
+   "til": "kommune",
+   "begrunnelse": "Barnevernstjenesten er kommunens (barnevernsloven § 15-1). Klagekanten går derfor til kommunen. Saker for barneverns- og helsenemnda er unntatt (tredje ledd).",
+   "tolkningsargumenter": [
+    "ordlyd",
+    "kontekst_system"
+   ]
+  },
+  {
+   "id": "k03",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "alkl:§1-16/ledd-1",
+   "sitat": "Kommunens enkeltvedtak etter § 1-8 og kap. 3, 4 og 7 kan påklages til statsforvalteren.",
+   "objekt": "kommunens enkeltvedtak etter alkoholloven § 1-8 og kapittel 3, 4 og 7",
+   "kunnskapsstatus": "tekstfunn",
+   "til": "kommune"
+  },
+  {
+   "id": "k04",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "pbrl:§4A-7/ledd-1",
+   "sitat": "Vedtak om helsehjelp etter § 4A-5 kan påklages til statsforvalteren",
+   "objekt": "vedtak om helsehjelp etter pasient- og brukerrettighetsloven § 4A-5",
+   "kunnskapsstatus": "tekstfunn"
+  },
+  {
+   "id": "k05",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "thl:§2-3/ledd-1",
+   "sitat": "Går avgjørelsen klageren imot eller avvises klagen, kan avgjørelsen klages til statsforvalteren.",
+   "objekt": "avgjørelse om hjelp etter tannhelsetjenesteloven, etter fylkeskommunens egen klagebehandling",
+   "kunnskapsstatus": "fortolkning",
+   "til": "fylkeskommune",
+   "begrunnelse": "Klagen går først til det organet fylkeskommunen bestemmer (første punktum) og deretter til statsforvalteren (andre punktum). Avgjørelsen statsforvalteren prøver, er fylkeskommunens.",
+   "tolkningsargumenter": [
+    "ordlyd",
+    "kontekst_system"
+   ]
+  },
+  {
+   "id": "k06",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "intl:§47/ledd-1",
+   "sitat": "Enkeltvedtak truffet etter loven kan påklages til statsforvalteren.",
+   "objekt": "enkeltvedtak etter integreringsloven",
+   "kunnskapsstatus": "tekstfunn"
+  },
+  {
+   "id": "k07",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "gpl:§24/ledd-1",
+   "sitat": "Enkeltvedtak som er truffet av gravplassmyndigheten eller kommunen etter loven eller etter regler i medhold av loven, kan påklages til statsforvalteren.",
+   "objekt": "enkeltvedtak fra gravplassmyndigheten eller kommunen etter gravplassloven",
+   "kunnskapsstatus": "tekstfunn",
+   "til": "kommune"
+  },
+  {
+   "id": "k08",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "jl:§4/ledd-1",
+   "sitat": "Vedtak kommunen gjer etter denne lova eller forskrift med heimel i lova, kan påklagast til statsforvaltaren.",
+   "objekt": "kommunens vedtak etter jordlova og forskrifter med hjemmel i den",
+   "kunnskapsstatus": "tekstfunn",
+   "til": "kommune"
+  },
+  {
+   "id": "k09",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "sbl:§21/ledd-1",
+   "sitat": "Vedtak kommunen gjer etter denne lova eller forskrift gitt med heimel i lova, kan påklagast til statsforvaltaren om ikkje departementet har fastsett annan klageinstans.",
+   "objekt": "kommunens vedtak etter skogbrukslova og forskrifter med hjemmel i den",
+   "kunnskapsstatus": "tekstfunn",
+   "til": "kommune"
+  }
+ ],
+ "ikke_modellert": []
+}

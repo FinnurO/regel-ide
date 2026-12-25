@@ -1,0 +1,1314 @@
+{
+ "fro": 734211,
+ "n": 60,
+ "populasjon": 110,
+ "populasjon_beskrivelse": "Alle masterne (lovpålagte og kompetanser) for fylkeskommunene og statsforvalterne.",
+ "utvalg": [
+  {
+   "id": "sf:privat-gravsted",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til privat gravstad for urne",
+   "omrade": "Gravferd",
+   "pliktart": "kompetanse",
+   "formal": "Gi høve til gravlegging utanfor gravplass når særlege grunnar ligg føre.",
+   "resultat": "Løyve med vilkår.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "gravplassloven § 20 første ledd",
+   "hjemler_i_korpuset": [
+    "lov/1996/06/07/32 §20"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:tannhelse-prioritert",
+   "gruppe": "fylkeskommune",
+   "navn": "Offentleg tannhelseteneste for prioriterte grupper",
+   "omrade": "Tannhelse",
+   "pliktart": "plikt",
+   "formal": "Regelmessig og oppsøkjande tannhelsetilbod til prioriterte grupper.",
+   "resultat": "Undersøking og behandling (gratis eller med vederlag etter forskrift).",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "tannhelsetjenesteloven § 1-3 første ledd, § 2-1; klage § 2-3",
+   "hjemler_i_korpuset": [
+    "lov/1983/06/03/54 §1-3",
+    "lov/1983/06/03/54 §2-1",
+    "lov/1983/06/03/54 §2-3"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Fylkeskommunen kan fastsetje forskrift om vederlag (tannhelsetjenesteloven § 2-2) og vedta fleire prioriterte grupper (§ 1-3 bokstav g).",
+   "regional_pris": "tannhelsetjenesteloven § 2-2 og vederlagsforskrifta § 4 (fylkeskommunen fastset vederlaget for grupper etter § 1-3 bokstav g)",
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:helsekrav-petroleum",
+   "gruppe": "statsforvalter",
+   "navn": "Overprøving og dispensasjon frå helsekrav i petroleumsverksemda",
+   "omrade": "Helse",
+   "pliktart": "plikt",
+   "formal": "Avgjere om arbeidstakarar offshore oppfyller helsekrava.",
+   "resultat": "Vedtak om helseerklæring/dispensasjon.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "forskrift om helsekrav for personer i arbeid på innretninger i petroleumsvirksomheten § 17",
+   "hjemler_i_korpuset": [
+    "forskrift/2010/12/20/1780 §17"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:utsetting-fisk",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til utsetjing av anadrom laksefisk og andre ferskvassorganismar",
+   "omrade": "Miljø / fiske",
+   "pliktart": "kompetanse",
+   "formal": "Hindre spreiing av sjukdom og genetisk påverknad.",
+   "resultat": "Løyve.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "forskrift om utsetting av fisk § 2 tredje ledd",
+   "hjemler_i_korpuset": [
+    "forskrift/1993/11/11/1020 §2"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:ugyldig-ekteskap-godkjenning",
+   "gruppe": "statsforvalter",
+   "navn": "Godkjenning av ugyldig ekteskap som gyldig",
+   "omrade": "Familie",
+   "pliktart": "kompetanse",
+   "formal": "Reparere ekteskap inngått i strid med vilkåra.",
+   "resultat": "Vedtak.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "ekteskapsloven § 16 andre ledd",
+   "hjemler_i_korpuset": [
+    "lov/1991/07/04/47 §16"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:kml-automatisk-freda",
+   "gruppe": "fylkeskommune",
+   "navn": "Avgjerd om inngrep i automatisk freda kulturminne",
+   "omrade": "Kulturminne",
+   "pliktart": "plikt",
+   "formal": "Avvege inngrep mot vernet av automatisk freda kulturminne.",
+   "resultat": "Løyve med vilkår eller avslag (klage til departementet).",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "kulturminneloven § 8 («vedkommende myndighet avgjør») jf. § 28",
+   "hjemler_i_korpuset": [
+    "lov/1978/06/09/50 §8"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:gravplass-styring",
+   "gruppe": "statsforvalter",
+   "navn": "Godkjenning av gravplassvedtekter og klage etter gravplasslova",
+   "omrade": "Gravferd",
+   "pliktart": "plikt",
+   "formal": "Statleg kontroll med gravplassforvaltninga.",
+   "resultat": "Godkjende vedtekter, vedtak i klagesaker, digital gravferdsmelding.",
+   "malgruppe": [
+    "kommuner"
+   ],
+   "hjemmel": "gravplassloven § 4 (løyve til anlegg og utviding av gravplass), § 21 (vedtekter), § 25 (digital gravferdsmelding)",
+   "hjemler_i_korpuset": [
+    "lov/1996/06/07/32 §4",
+    "lov/1996/06/07/32 §21",
+    "lov/1996/06/07/32 §25"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:laksefiske",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til anna fiske etter anadrom laksefisk og til uttak av rømd oppdrettsfisk; lokale fiskereglar",
+   "omrade": "Miljø / fiske",
+   "pliktart": "kompetanse",
+   "formal": "Regulere og registrere fiske etter laks, sjøaure og sjørøye.",
+   "resultat": "Registrering og fangstrapport.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "forskrift om fiske etter anadrome laksefisk i sjøen § 6; forskrift om fiske etter anadrome laksefisk i vassdrag § 5 og § 7",
+   "hjemler_i_korpuset": [
+    "forskrift/2021/03/15/797 §6",
+    "forskrift/2021/03/15/798 §5",
+    "forskrift/2021/03/15/798 §7"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Statsforvaltaren fastset anadrom strekning, reglar for innlandsfisk på anadrom strekning og fredingssoner (vassdragsforskrifta § 7).",
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:vaksne-utan-rett",
+   "gruppe": "fylkeskommune",
+   "navn": "Vidaregåande opplæring for vaksne utan rett",
+   "omrade": "Opplæring for vaksne",
+   "pliktart": "kompetanse",
+   "formal": "Gi opplæring til vaksne som har brukt opp retten.",
+   "resultat": "Tilbod om opplæring.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 18-5",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §18-5"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:laerlingtilskudd",
+   "gruppe": "fylkeskommune",
+   "navn": "Tilskot til lærebedrifter",
+   "omrade": "Fag- og yrkesopplæring",
+   "pliktart": "plikt",
+   "formal": "Finansiere opplæringa i godkjende lærebedrifter.",
+   "resultat": "Basistilskot og særskilde tilskot (t.d. for kandidatar med særskilde behov).",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 7-8; opplæringsforskrifta § 6-15",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §7-8",
+    "forskrift/2024/06/03/900 §6-15"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:skogfond",
+   "gruppe": "statsforvalter",
+   "navn": "Rentemidlar frå skogfondet",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "formal": "Forvalte skogfondet og fordele rentemidlar.",
+   "resultat": "Innkrevjing, utbetaling, tilskot av rentemidlar.",
+   "malgruppe": [
+    "virksomheter"
+   ],
+   "hjemmel": "forskrift om skogfond o.a. § 8, § 14",
+   "hjemler_i_korpuset": [
+    "forskrift/2006/07/03/881 §8",
+    "forskrift/2006/07/03/881 §14"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:vaksne-vgo",
+   "gruppe": "fylkeskommune",
+   "navn": "Vidaregåande opplæring for vaksne",
+   "omrade": "Opplæring for vaksne",
+   "pliktart": "plikt",
+   "formal": "Oppfylle retten til vidaregåande opplæring for vaksne.",
+   "resultat": "Vedtak om inntak og opplæringstilbod (modulstrukturert), permisjon.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 18-3, § 18-6, § 18-11; opplæringsforskrifta §§ 13-1 til 13-6",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §18-3",
+    "lov/2023/06/09/30 §18-11",
+    "forskrift/2024/06/03/900 §13-3"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:veg-byggegrense",
+   "gruppe": "fylkeskommune",
+   "navn": "Løyve til tiltak innanfor byggegrensa langs fylkesveg",
+   "omrade": "Fylkesveg",
+   "pliktart": "plikt",
+   "formal": "Verne vegen og trafikktryggleiken.",
+   "resultat": "Dispensasjon/løyve.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "veglova § 29, § 30",
+   "hjemler_i_korpuset": [
+    "lov/1963/06/21/23 §29",
+    "lov/1963/06/21/23 §30"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Fylkeskommunen kan i forskrift leggje vegstyremakta til Statens vegvesen eller kommunen; fylkeskommunen blir då klageinstans (veglova § 9 andre ledd, § 11 femte ledd).",
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:grensejustering",
+   "gruppe": "statsforvalter",
+   "navn": "Grensejustering mellom kommunar",
+   "omrade": "Kommunal styring",
+   "pliktart": "plikt",
+   "formal": "Justere kommunegrenser etter søknad.",
+   "resultat": "Vedtak om grensejustering.",
+   "malgruppe": [
+    "kommuner"
+   ],
+   "hjemmel": "inndelingslova § 6 jf. delegering 10.03.2017 nr. 313",
+   "hjemler_i_korpuset": [
+    "lov/2001/06/15/70 §6"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:forliksrad",
+   "gruppe": "statsforvalter",
+   "navn": "Forliksråd: forsikring, stadfortredar og medlemmer",
+   "omrade": "Rettsvesen",
+   "pliktart": "plikt",
+   "formal": "Administrative oppgåver for forliksråda.",
+   "resultat": "-",
+   "malgruppe": [
+    "kommuner"
+   ],
+   "hjemmel": "domstolloven § 57, § 60",
+   "hjemler_i_korpuset": [
+    "lov/1915/08/13/5 §57",
+    "lov/1915/08/13/5 §60"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "gruppe": "statsforvalter",
+   "navn": "Overprøving av tvang og makt overfor personar med psykisk utviklingshemming",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "formal": "Rettstryggleik ved bruk av tvang.",
+   "resultat": "Godkjenning/overprøving av vedtak; dispensasjon frå utdanningskravet.",
+   "malgruppe": [
+    "kommuner"
+   ],
+   "hjemmel": "helse- og omsorgstjenesteloven § 9-8, § 9-9; § 9-11 første ledd (klage på avgjerd etter § 9-5 tredje ledd bokstav a)",
+   "hjemler_i_korpuset": [
+    "lov/2011/06/24/30 §9-8",
+    "lov/2011/06/24/30 §9-9",
+    "lov/2011/06/24/30 §9-11"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:produksjonssvikt",
+   "gruppe": "statsforvalter",
+   "navn": "Tilskot ved produksjonssvikt i plante- og honningproduksjon",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "formal": "Kompensere avlingssvikt.",
+   "resultat": "Tilskot.",
+   "malgruppe": [
+    "virksomheter"
+   ],
+   "hjemmel": "forskrift om tilskudd ved produksjonssvikt i plante- og honningproduksjon § 11",
+   "hjemler_i_korpuset": [
+    "forskrift/2012/01/17/56 §11"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:reindriftsmelding",
+   "gruppe": "statsforvalter",
+   "navn": "Melding om reindrift",
+   "omrade": "Reindrift",
+   "pliktart": "plikt",
+   "formal": "Årleg oversikt over reintal og drift.",
+   "resultat": "Registrert melding.",
+   "malgruppe": [
+    "virksomheter"
+   ],
+   "hjemmel": "forskrift om melding om reindrift § 4, § 5",
+   "hjemler_i_korpuset": [
+    "forskrift/2023/12/19/2180 §4"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:realkompetanse",
+   "gruppe": "fylkeskommune",
+   "navn": "Realkompetansevurdering",
+   "omrade": "Opplæring for vaksne",
+   "pliktart": "plikt",
+   "formal": "Kartleggje og dokumentere kompetanse vaksne har skaffa seg.",
+   "resultat": "Kompetansebevis/vedtak om realkompetanse.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "opplæringslova § 18-8 andre ledd (vaksne utan rett, etter tilråding frå kommune eller NAV) og § 18-3 andre ledd",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §18-8",
+    "lov/2023/06/09/30 §18-3"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:vgo-teiknsprak-punktskrift",
+   "gruppe": "fylkeskommune",
+   "navn": "Opplæring i og på teiknspråk og i punktskrift i vidaregåande opplæring",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "plikt",
+   "formal": "Oppfylle retten til opplæring for elevar med høyrsels- eller synshemming.",
+   "resultat": "Opplæring med teiknspråktolk, ved teiknspråkskole eller i punktskrift.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "opplæringslova § 6-3, § 6-4; opplæringsforskrifta § 4-11",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §6-3",
+    "lov/2023/06/09/30 §6-4"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:skolemiljo-handheving",
+   "gruppe": "statsforvalter",
+   "navn": "Handheving av retten til trygt og godt skolemiljø (mobbeombodet hos statsforvaltaren)",
+   "omrade": "Opplæring",
+   "pliktart": "plikt",
+   "formal": "Sikre eleven eit trygt skolemiljø når skolen ikkje har gjort nok.",
+   "resultat": "Enkeltvedtak om tiltak, med frist og oppfølging.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "opplæringslova § 12-6",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §12-6"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:vergemal-voksen",
+   "gruppe": "statsforvalter",
+   "navn": "Verjemål for vaksne (oppretting, endring og oppfølging)",
+   "omrade": "Verjemål",
+   "pliktart": "plikt",
+   "formal": "Sikre at vaksne som ikkje kan ta vare på interessene sine, får verje.",
+   "resultat": "Vedtak om verjemål og oppnemning av verje; forvaltning av midlar, samtykke til disposisjonar, godtgjering og kontroll som handlingar.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "vergemålsloven § 20, § 56, § 59; § 25 (oppnemning), § 30 (godtgjering), §§ 38–40 (samtykke), § 48 (forvaltning), § 6 (tilsyn med verjer)",
+   "hjemler_i_korpuset": [
+    "lov/2010/03/26/9 §20",
+    "lov/2010/03/26/9 §56",
+    "lov/2010/03/26/9 §25",
+    "lov/2010/03/26/9 §48"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": "godtgjering og vederlag etter vergemålsforskriften (nasjonal)",
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:opplaering-institusjon",
+   "gruppe": "fylkeskommune",
+   "navn": "Opplæring for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel",
+   "omrade": "Opplæring",
+   "pliktart": "plikt",
+   "formal": "Oppfylle opplæringsretten for barn, unge og vaksne i institusjon.",
+   "resultat": "Opplæringstilbod.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 28-3, § 28-4, § 28-5",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §28-3",
+    "lov/2023/06/09/30 §28-4",
+    "lov/2023/06/09/30 §28-5"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:trossamfunn",
+   "gruppe": "statsforvalter",
+   "navn": "Registrering av og tilskot til tros- og livssynssamfunn",
+   "omrade": "Tro og livssyn",
+   "pliktart": "plikt",
+   "formal": "Registrere samfunn og utbetale statstilskot per medlem.",
+   "resultat": "Vedtak om registrering og tilskot.",
+   "malgruppe": [
+    "organisasjoner"
+   ],
+   "hjemmel": "trossamfunnsloven § 4; trossamfunnsforskriften §§ 3–11",
+   "hjemler_i_korpuset": [
+    "lov/2020/04/24/31 §4",
+    "forskrift/2020/12/18/2825 §3",
+    "forskrift/2020/12/18/2825 §7"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:kml-dispensasjon",
+   "gruppe": "fylkeskommune",
+   "navn": "Dispensasjon for inngrep i vedtaksfreda kulturminne",
+   "omrade": "Kulturminne",
+   "pliktart": "kompetanse",
+   "formal": "Avvege vern mot inngrep.",
+   "resultat": "Dispensasjon med vilkår eller avslag.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "kulturminneloven § 15a (departementet; delegert til fylkeskommunen ved forskrift 30.04.1990 nr. 351, som er tom i korpuset)",
+   "hjemler_i_korpuset": [
+    "lov/1978/06/09/50 §15a"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:fritt-rettsrad",
+   "gruppe": "statsforvalter",
+   "navn": "Fritt rettsråd",
+   "omrade": "Rettshjelp",
+   "pliktart": "plikt",
+   "formal": "Gi økonomisk hjelp til advokatbistand utanfor rettssak.",
+   "resultat": "Bevilling til fritt rettsråd.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "rettshjelpsloven § 11, § 13; rettshjelpsforskriften § 13",
+   "hjemler_i_korpuset": [
+    "lov/1980/06/13/35 §11",
+    "lov/1980/06/13/35 §13",
+    "forskrift/2025/09/26/1961 §13"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": "eigendel etter forskrift (nasjonal)",
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:godkjenning-bestatt",
+   "gruppe": "fylkeskommune",
+   "navn": "Godkjenning av tidlegare bestått opplæring",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "plikt",
+   "formal": "Unngå at elevar, vaksne og privatistar må ta fag dei alt har bestått.",
+   "resultat": "Vedtak om godkjenning av fag som bestått.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "opplæringsforskrifta § 5-11 (elevar og privatistar), § 14-6 (vaksne)",
+   "hjemler_i_korpuset": [
+    "forskrift/2024/06/03/900 §5-11",
+    "forskrift/2024/06/03/900 §14-6"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:kommunal-garanti",
+   "gruppe": "statsforvalter",
+   "navn": "Godkjenning av kommunale garantiar",
+   "omrade": "Kommunal styring",
+   "pliktart": "plikt",
+   "formal": "Kontroll med at kommunen ikkje garanterer ulovleg.",
+   "resultat": "Godkjenning.",
+   "malgruppe": [
+    "kommuner"
+   ],
+   "hjemmel": "kommuneloven § 14-19 (departementet; delegert)",
+   "hjemler_i_korpuset": [
+    "lov/2018/06/22/83 §14-19"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:ekteskap-slekt",
+   "gruppe": "statsforvalter",
+   "navn": "Samtykke til ekteskap mellom nære slektningar",
+   "omrade": "Familie",
+   "pliktart": "kompetanse",
+   "formal": "Opne for ekteskap der lova krev særskilt løyve.",
+   "resultat": "Løyve/samtykke eller avslag.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "ekteskapsloven § 3",
+   "hjemler_i_korpuset": [
+    "lov/1991/07/04/47 §3"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:vgo-ito",
+   "gruppe": "fylkeskommune",
+   "navn": "Individuelt tilrettelagd opplæring i vidaregåande opplæring",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "plikt",
+   "formal": "Gi elevar som ikkje har tilfredsstillande utbytte, eit forsvarleg opplæringstilbod.",
+   "resultat": "Vedtak om individuelt tilrettelagd opplæring etter sakkunnig vurdering.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 11-6, § 11-7",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §11-6",
+    "lov/2023/06/09/30 §11-7"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:akvakultur-lokalitet",
+   "gruppe": "fylkeskommune",
+   "navn": "Klarering av lokalitet for akvakultur",
+   "omrade": "Havbruk",
+   "pliktart": "plikt",
+   "formal": "Avgjere kvar akvakulturverksemd kan drivast.",
+   "resultat": "Vedtak om klarering, endring eller utviding av lokalitet.",
+   "malgruppe": [
+    "virksomheter"
+   ],
+   "hjemmel": "laksetildelingsforskriften kap. 8, særleg § 8-2 og § 8-10",
+   "hjemler_i_korpuset": [
+    "forskrift/2022/11/07/1929 §8-2",
+    "forskrift/2022/11/07/1929 §8-10"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:vgo-innforing",
+   "gruppe": "fylkeskommune",
+   "navn": "Innføringsopplæring for nykomne i vidaregåande opplæring",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "kompetanse",
+   "formal": "Gi nykomne elevar eit særskilt organisert tilbod i ein overgangsperiode.",
+   "resultat": "Vedtak om innføringsopplæring (med samtykke).",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 6-6",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §6-6"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:rovvilt-ftt",
+   "gruppe": "statsforvalter",
+   "navn": "Tilskot til førebyggjande og konfliktdempande tiltak mot rovviltskadar",
+   "omrade": "Miljø / landbruk",
+   "pliktart": "plikt",
+   "formal": "Redusere tap og konfliktar.",
+   "resultat": "Tilskot.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "forskrift om tilskudd til forebyggende tiltak mot rovviltskader og konfliktdempende tiltak § 10, § 13",
+   "hjemler_i_korpuset": [
+    "forskrift/2024/12/12/3074 §10",
+    "forskrift/2024/12/12/3074 §13"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:fremtidsfullmakt",
+   "gruppe": "statsforvalter",
+   "navn": "Stadfesting av framtidsfullmakt",
+   "omrade": "Verjemål",
+   "pliktart": "plikt",
+   "formal": "Stadfeste at ei framtidsfullmakt har tredd i kraft.",
+   "resultat": "Stadfesting og attest.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "vergemålsloven § 84",
+   "hjemler_i_korpuset": [
+    "lov/2010/03/26/9 §84"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:veg-skilt",
+   "gruppe": "fylkeskommune",
+   "navn": "Serviceskilt og vegvising til verksemder ved fylkesveg",
+   "omrade": "Fylkesveg",
+   "pliktart": "plikt",
+   "formal": "Einskapleg og trafikksikker skilting.",
+   "resultat": "Vedtak om skilt.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "vegtrafikkloven § 5 andre ledd; skiltforskrifta (skiltmyndigheit)",
+   "hjemler_i_korpuset": [
+    "lov/1965/06/18/4 §5"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Fylkeskommunen kan i forskrift leggje vegstyremakta til Statens vegvesen eller kommunen; fylkeskommunen blir då klageinstans (veglova § 9 andre ledd, § 11 femte ledd).",
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:avfallsanlegg",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til avfallsanlegg og mottak (inkl. kasserte køyretøy)",
+   "omrade": "Miljø",
+   "pliktart": "plikt",
+   "formal": "Kontroll med anlegg for behandling av avfall.",
+   "resultat": "Løyve; årsrapportering som handling.",
+   "malgruppe": [
+    "virksomheter"
+   ],
+   "hjemmel": "forurensningsloven § 29; avfallsforskriften § 4-7, § 9-13",
+   "hjemler_i_korpuset": [
+    "lov/1981/03/13/6 §29"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:verneomrade",
+   "gruppe": "statsforvalter",
+   "navn": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde)",
+   "omrade": "Miljø",
+   "pliktart": "plikt",
+   "formal": "Avvege tiltak mot verneformålet.",
+   "resultat": "Dispensasjon med vilkår.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "naturmangfoldloven § 48; verneforskrifta for området",
+   "hjemler_i_korpuset": [
+    "lov/2009/06/19/100 §48"
+   ],
+   "variasjonsniva": "lokal_forskrift_pakrevd",
+   "etikett": "områdeforskrift fra Kongen",
+   "hjemmel_regional_forskrift": "Verneforskrift fastsett av Kongen for kvart område (naturmangfoldloven § 62), ikkje av statsforvaltaren.",
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:skadefelling",
+   "gruppe": "statsforvalter",
+   "navn": "Skadefelling av rovvilt (iverksetjing)",
+   "omrade": "Miljø",
+   "pliktart": "kompetanse",
+   "formal": "Avgrense skade frå rovvilt.",
+   "resultat": "Vedtak om skadefelling.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "forskrift om forvaltning av rovvilt § 9",
+   "hjemler_i_korpuset": [
+    "forskrift/2005/03/18/242 §9"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:veg-bruk",
+   "gruppe": "fylkeskommune",
+   "navn": "Løyve til bruk av vegareal (arrangement, lagring, inngrep)",
+   "omrade": "Fylkesveg",
+   "pliktart": "plikt",
+   "formal": "Kontroll med inngrep og bruk av vegens eigedomsområde.",
+   "resultat": "Løyve.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "veglova § 57 andre ledd; teknisk plangodkjenning: § 40 tredje ledd",
+   "hjemler_i_korpuset": [
+    "lov/1963/06/21/23 §57",
+    "lov/1963/06/21/23 §40"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Fylkeskommunen kan i forskrift leggje vegstyremakta til Statens vegvesen eller kommunen; fylkeskommunen blir då klageinstans (veglova § 9 andre ledd, § 11 femte ledd).",
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:innlandsfisk-loyve",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til fiske etter gjørs, asp, flire og edelkreps og uttak til vitskaplege formål",
+   "omrade": "Miljø / fiske",
+   "pliktart": "kompetanse",
+   "formal": "Regulere fiske etter sårbare artar.",
+   "resultat": "Løyve.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "innlandsfiskeforskriften § 3 andre ledd, § 5",
+   "hjemler_i_korpuset": [
+    "forskrift/2009/06/26/851 §3",
+    "forskrift/2009/06/26/851 §5"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:vgo-overgang",
+   "gruppe": "fylkeskommune",
+   "navn": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod)",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "plikt",
+   "formal": "Gi dei som manglar faglege eller språklege føresetnader eit tilbod før vidaregåande trinn 1.",
+   "resultat": "Plass i førebuande tilbod / kombinasjonsklasse.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 9-6; § 9-7 (meir grunnskoleopplæring, «kan»)",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §9-6",
+    "lov/2023/06/09/30 §9-7"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:veg-avkjorsel",
+   "gruppe": "fylkeskommune",
+   "navn": "Løyve til avkjørsle frå fylkesveg",
+   "omrade": "Fylkesveg",
+   "pliktart": "plikt",
+   "formal": "Trafikktryggleik og vegfunksjon.",
+   "resultat": "Løyve til ny eller utvida bruk av avkjørsle.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "veglova § 40, § 9 andre ledd (vegstyremakt)",
+   "hjemler_i_korpuset": [
+    "lov/1963/06/21/23 §40",
+    "lov/1963/06/21/23 §9"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Fylkeskommunen kan i forskrift leggje vegstyremakta til Statens vegvesen eller kommunen; fylkeskommunen blir då klageinstans (veglova § 9 andre ledd, § 11 femte ledd).",
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:fritak-framandsprak",
+   "gruppe": "statsforvalter",
+   "navn": "Fritak frå vurdering med karakter i framandspråk",
+   "omrade": "Opplæring",
+   "pliktart": "plikt",
+   "formal": "Fritak for elevar som oppfyller vilkåra.",
+   "resultat": "Vedtak om fritak.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "opplæringsforskrifta § 9-22 tredje ledd",
+   "hjemler_i_korpuset": [
+    "forskrift/2024/06/03/900 §9-22"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:teieplikt",
+   "gruppe": "statsforvalter",
+   "navn": "Fritak frå teieplikt for vitneprov",
+   "omrade": "Rettsvesen",
+   "pliktart": "plikt",
+   "formal": "Opne for at tenestemenn kan vitne om forhold underlagt teieplikt.",
+   "resultat": "Samtykke til fritak.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "straffeprosessloven § 118 og tvisteloven § 22-3, jf. delegering 05.10.2012 nr. 955 (barnevern), 19.06.2024 nr. 1377 (integrering og introduksjon), 05.07.2022 nr. 1304 kap. II og 31.05.2012 nr. 474 (kommunalt tilsette i NAV)",
+   "hjemler_i_korpuset": [
+    "lov/1981/05/22/25 §118"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:ekteskap-tidlegare",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til ekteskap når tidlegare ekteskap ikkje er oppløyst i Noreg",
+   "omrade": "Familie",
+   "pliktart": "kompetanse",
+   "formal": "Opne for ekteskap der lova krev særskilt løyve.",
+   "resultat": "Løyve/samtykke eller avslag.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "ekteskapsloven § 4",
+   "hjemler_i_korpuset": [
+    "lov/1991/07/04/47 §4"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:melding-bransje",
+   "gruppe": "statsforvalter",
+   "navn": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+   "omrade": "Miljø",
+   "pliktart": "plikt",
+   "formal": "Registrere og følgje opp verksemder med standardkrav.",
+   "resultat": "Registrert melding; eventuelt krav om løyve.",
+   "malgruppe": [
+    "virksomheter"
+   ],
+   "hjemmel": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30, 33",
+   "hjemler_i_korpuset": [],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:ot",
+   "gruppe": "fylkeskommune",
+   "navn": "Oppfølgingstenesta",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "plikt",
+   "formal": "Følgje opp ungdom som ikkje er i opplæring eller arbeid.",
+   "resultat": "Kontakt, rettleiing og tilbod om opplæring, arbeid eller anna sysselsetjing.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 9-4; opplæringsforskrifta § 8-3",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §9-4",
+    "forskrift/2024/06/03/900 §8-3"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:vgo-vurdering",
+   "gruppe": "fylkeskommune",
+   "navn": "Fritak, tilrettelegging og vurdering i vidaregåande opplæring (eksamen og standpunkt)",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "plikt",
+   "formal": "Sikre rettferdig vurdering og høve til fritak der forskrifta gir rett.",
+   "resultat": "Vedtak om fritak frå vurdering/eksamen, særskild tilrettelegging av eksamen, ny/utsett eksamen; klagebehandling før oversending.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "opplæringsforskrifta §§ 9-18 til 9-24, § 9-34, § 9-36, § 9-37; klagereglar §§ 10-4 til 10-8 (unnateke forskr. § 9-22 tredje ledd: fritak frå karakter i framandspråk blir avgjort av statsforvaltaren)",
+   "hjemler_i_korpuset": [
+    "forskrift/2024/06/03/900 §9-22",
+    "forskrift/2024/06/03/900 §9-23",
+    "forskrift/2024/06/03/900 §9-34",
+    "forskrift/2024/06/03/900 §10-4"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:ruteloyve",
+   "gruppe": "fylkeskommune",
+   "navn": "Løyve til rutetransport innan fylket",
+   "omrade": "Samferdsel / løyve",
+   "pliktart": "plikt",
+   "formal": "Regulere persontransport i rute.",
+   "resultat": "Behovsprøvd løyve.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "yrkestransportlova § 13 andre ledd",
+   "hjemler_i_korpuset": [
+    "lov/2002/06/21/45 §13"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:veg-leidning",
+   "gruppe": "fylkeskommune",
+   "navn": "Løyve til leidningar og graving i eller langs fylkesveg",
+   "omrade": "Fylkesveg",
+   "pliktart": "plikt",
+   "formal": "Verne vegen ved leidningsarbeid.",
+   "resultat": "Løyve med vilkår (gravemelding).",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "veglova § 32",
+   "hjemler_i_korpuset": [
+    "lov/1963/06/21/23 §32"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Fylkeskommunen kan i forskrift leggje vegstyremakta til Statens vegvesen eller kommunen; fylkeskommunen blir då klageinstans (veglova § 9 andre ledd, § 11 femte ledd).",
+   "regional_pris": "gebyr etter forskrift (§ 32 andre ledd)",
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:tilskudd-natur",
+   "gruppe": "statsforvalter",
+   "navn": "Tilskot til tiltak for å ta vare på natur og til vassmiljøtiltak (kalking)",
+   "omrade": "Miljø",
+   "pliktart": "plikt",
+   "formal": "Statleg tilskot til naturtiltak.",
+   "resultat": "Tilskot.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "forskrift om tilskudd til tiltak for å ivareta natur § 8; forskrift om tilskudd til vannmiljøtiltak § 7",
+   "hjemler_i_korpuset": [
+    "forskrift/2024/10/04/2408 §8"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "fk:dokumentasjon",
+   "gruppe": "fylkeskommune",
+   "navn": "Vitnemål, kompetansebevis og fag-/sveinebrev",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "plikt",
+   "formal": "Dokumentere oppnådd kompetanse.",
+   "resultat": "Vitnemål, kompetansebevis, fag-/sveinebrev, praksisbrev og duplikat.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "opplæringsforskrifta § 9-54 (dokumentasjon); oppll. § 5-4",
+   "hjemler_i_korpuset": [
+    "forskrift/2024/06/03/900 §9-54",
+    "lov/2023/06/09/30 §5-4"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:tilsyn-kommune",
+   "gruppe": "statsforvalter",
+   "navn": "Tilsyn med kommunar og fylkeskommunar (opplæring, barnehage, helse, sosial, barnevern, forureining m.m.)",
+   "omrade": "Tilsyn",
+   "pliktart": "plikt",
+   "formal": "Kontrollere at kommunane oppfyller lovpålagde plikter.",
+   "resultat": "Tilsynsrapport, pålegg om retting.",
+   "malgruppe": [
+    "kommuner"
+   ],
+   "hjemmel": "kommuneloven kap. 30; opplæringslova § 29-2; barnehageloven § 55; sosialtjenesteloven § 9; barnevernsloven § 17-3 første ledd; forurensningsloven § 48 a; helsetilsynsloven § 4",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §29-2",
+    "lov/2005/06/17/64 §55",
+    "lov/2009/12/18/131 §9",
+    "lov/2021/06/18/97 §17-3",
+    "lov/1981/03/13/6 §48a"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:laerekontrakt",
+   "gruppe": "fylkeskommune",
+   "navn": "Kontrakt om opplæring i bedrift (lærekontrakt, opplæringskontrakt, fagbrev på jobb)",
+   "omrade": "Fag- og yrkesopplæring",
+   "pliktart": "plikt",
+   "formal": "Sikre at læretida i bedrift har ein godkjend og lovleg kontrakt.",
+   "resultat": "Godkjend kontrakt, godkjende endringar, heving eller oppseiing, godskriving.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "oppll. § 7-2, § 7-3; opplæringsforskrifta § 6-1, § 6-3, §§ 6-5 til 6-12",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §7-2",
+    "lov/2023/06/09/30 §7-3",
+    "forskrift/2024/06/03/900 §6-5"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:kystsel",
+   "gruppe": "fylkeskommune",
+   "navn": "Jakt på kystsel: lisens og fellingsløyve",
+   "omrade": "Natur / hausting",
+   "pliktart": "kompetanse",
+   "formal": "Regulere hausting av kystsel innan kvote.",
+   "resultat": "Fellingsløyve og rapportering.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "forskrift om regulering av sel på norskekysten § 6 (løyve til seljakt), § 8 (søknad til fylkeskommunen), § 9 (melding om felling), § 10 (stans), § 13 (rapportering)",
+   "hjemler_i_korpuset": [
+    "forskrift/2009/12/22/1745 §6",
+    "forskrift/2009/12/22/1745 §8",
+    "forskrift/2009/12/22/1745 §10"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:ekteskap-verjemal",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til ekteskap for person under verjemål",
+   "omrade": "Familie",
+   "pliktart": "kompetanse",
+   "formal": "Opne for ekteskap der lova krev særskilt løyve.",
+   "resultat": "Løyve/samtykke eller avslag.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "ekteskapsloven § 2",
+   "hjemler_i_korpuset": [
+    "lov/1991/07/04/47 §2"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:skogfond-fritak",
+   "gruppe": "statsforvalter",
+   "navn": "Fritak frå skogfondsplikt",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "formal": "Unnta skogeigar frå plikta til avsetjing.",
+   "resultat": "Vedtak om fritak.",
+   "malgruppe": [
+    "virksomheter"
+   ],
+   "hjemmel": "skogbrukslova § 14",
+   "hjemler_i_korpuset": [
+    "lov/2005/05/27/31 §14"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:tilsyn-forurensning",
+   "gruppe": "statsforvalter",
+   "navn": "Tips, klage og tilsyn med forureining",
+   "omrade": "Miljø",
+   "pliktart": "plikt",
+   "formal": "Følgje opp ulovleg forureining.",
+   "resultat": "Tilsyn, pålegg.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "forurensningsloven § 48",
+   "hjemler_i_korpuset": [
+    "lov/1981/03/13/6 §48"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:utl-skilsmisse",
+   "gruppe": "statsforvalter",
+   "navn": "Godkjenning av utanlandsk skilsmisse eller separasjon",
+   "omrade": "Familie",
+   "pliktart": "kompetanse",
+   "formal": "Avgjere om ei utanlandsk skilsmisse eller separasjon gjeld i Noreg.",
+   "resultat": "Vedtak om anerkjenning.",
+   "malgruppe": [
+    "innbyggere"
+   ],
+   "hjemmel": "lov om anerkjennelse av utenlandske skilsmisser og separasjoner § 4",
+   "hjemler_i_korpuset": [
+    "lov/1978/06/02/38 §4"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:drosjeloyve",
+   "gruppe": "fylkeskommune",
+   "navn": "Drosjeløyve",
+   "omrade": "Samferdsel / løyve",
+   "pliktart": "plikt",
+   "formal": "Sikre at persontransport utanfor rute med små motorvogner blir driven av løyvehavarar som fyller krava.",
+   "resultat": "Vedtak om løyve, tilbakekall og dispensasjon frå løyveplikta.",
+   "malgruppe": [
+    "innbyggere og virksomheter"
+   ],
+   "hjemmel": "yrkestransportlova § 9, § 12 andre ledd; einerett § 9 b",
+   "hjemler_i_korpuset": [
+    "lov/2002/06/21/45 §9",
+    "lov/2002/06/21/45 §12",
+    "lov/2002/06/21/45 §9b"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "yrkestransportlova § 9 b første ledd (forskrift om einerett)",
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  }
+ ]
+}

@@ -1,0 +1,5180 @@
+{
+ "beskrivelse": "Forarbeid: mastertjenester for gruppen «sf». Maskinelt foreslått og kontrollert mot korpuset (bare lesing). Ikke godkjent.",
+ "kilde": "statsforvalter_tjeneste",
+ "dato": "2026-12-25",
+ "sammendrag": {
+  "kandidater": 79,
+  "per_art": {
+   "plikt": 59,
+   "kompetanse": 15,
+   "intern": 3,
+   "aktorplikt": 1,
+   "statlig": 1
+  },
+  "per_rolle_lovpalagt": {
+   "myndighetsutovelse": 25,
+   "klageinstans": 20,
+   "tilskudd": 5,
+   "tilsyn": 2,
+   "melding": 2
+  },
+  "sentralisert": 11,
+  "lovpalagte_tjenester": 54,
+  "kompetansetjenester": 15,
+  "skjema_feil_gruppe": 1,
+  "per_niva": {
+   "nasjonalt_lik": 70,
+   "omradeforskrift_kongen": 1,
+   "lokal_forskrift_mulig": 1,
+   "lokalt_skjonn": 2
+  },
+  "per_myndighetskilde": {
+   "lov_direkte": 43,
+   "forskrift_tillagt": 23,
+   "delegert_statlig": 8
+  },
+  "hjemmel_usikker": 6,
+  "skjema_i_kilden": 231,
+  "skjema_til_master": 185,
+  "skjema_til_intern_eller_aktorplikt": 28,
+  "skjema_til_tillegg": 16,
+  "skjema_ikke_plassert": 1,
+  "plikter_uten_skjema": 32
+ },
+ "kandidater": [
+  {
+   "id": "sf:separasjon",
+   "navn": "Separasjon",
+   "omrade": "Familie",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Gi ektefeller som ikkje vil halde fram samlivet, rett til separasjon.",
+   "resultat": "Separasjonsbevilling.",
+   "hjemmel": "ekteskapsloven § 20, § 26 (mekling), § 27 første ledd",
+   "sentralisert": null,
+   "merknad": "Skjemaet er felles for separasjon og skilsmisse (delt klynge).",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 20",
+     "status": "funnet",
+     "utdrag": "§ 20Separasjon.1En ektefelle som ikke finner å kunne fortsette samlivet, kan kreve separasjon.2En separasjon blir uten rettsvirkning dersom ektefellene fortsetter eller gjenopptar "
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 27",
+     "status": "funnet",
+     "utdrag": "§ 27Hvilken myndighet som avgjør saken.1Separasjon og skilsmisse gis av statsforvalteren når ikke annet følger av andre eller tredje ledd.2Avgjørelsen treffes av en domstol: 1når s"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "separasjon og skilsmisse",
+     "skjema": 2,
+     "enheter": 9,
+     "eksempel": "Separasjon og skilsmisse",
+     "hjemmel_rapport": [
+      "Ekteskapsloven – el § 20 første ledd"
+     ]
+    },
+    {
+     "klynge": "application for separation and divorce",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Application for separation and divorce",
+     "hjemmel_rapport": [
+      "Ekteskapsloven – el § 20 første ledd"
+     ]
+    },
+    {
+     "klynge": "separasjon og skilsmisse, kopi av løyve",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Separasjon og skilsmisse, kopi av løyve",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 4,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:skilsmisse",
+   "navn": "Skilsmisse",
+   "omrade": "Familie",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Oppløyse ekteskapet etter separasjon eller samlivsbrot.",
+   "resultat": "Skilsmissebevilling.",
+   "hjemmel": "ekteskapsloven § 21, § 22, § 27",
+   "sentralisert": null,
+   "merknad": "Eigen master: kan oppstå utan separasjon (§ 22). Same skjema som separasjon (delt klynge, talt under sf:separasjon).",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 21",
+     "status": "funnet",
+     "utdrag": "§ 21Skilsmisse etter separasjon.1Hver av ektefellene kan kreve skilsmisse når de har vært separert i minst ett år."
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 22",
+     "status": "funnet",
+     "utdrag": "§ 22Skilsmisse etter samlivsbrudd.1Hver av ektefellene kan kreve skilsmisse dersom samlivet har vært brutt i minst to år."
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 27",
+     "status": "funnet",
+     "utdrag": "§ 27Hvilken myndighet som avgjør saken.1Separasjon og skilsmisse gis av statsforvalteren når ikke annet følger av andre eller tredje ledd.2Avgjørelsen treffes av en domstol: 1når s"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:utl-skilsmisse",
+   "navn": "Godkjenning av utanlandsk skilsmisse eller separasjon",
+   "omrade": "Familie",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Avgjere om ei utanlandsk skilsmisse eller separasjon gjeld i Noreg.",
+   "resultat": "Vedtak om anerkjenning.",
+   "hjemmel": "lov om anerkjennelse av utenlandske skilsmisser og separasjoner § 4",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1978/06/02/38/nor",
+     "paragraf": "§ 4",
+     "status": "funnet",
+     "utdrag": "§ 41Statsforvalteren kan avgjøre om en utenlandsk skilsmisse eller separasjon gjelder her i riket. Slik anerkjennelse kreves såframt skilsmissen skal tjene som bevis for ekteskapet"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-10"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "application form approval of foreign divorce",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Application form approval of foreign divorce",
+     "hjemmel_rapport": [
+      "Lov om utenlandske skilsmisser § 4 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 1,
+   "enheter": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:anerkjenne-ekteskap",
+   "navn": "Anerkjenning av ekteskap inngått i utlandet",
+   "omrade": "Familie",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Avgjere om ekteskap inngått i utlandet av partar med tilknyting til Noreg skal anerkjennast.",
+   "resultat": "Vedtak om anerkjenning.",
+   "hjemmel": "ekteskapsloven § 18 b; forskrift 20.12.2024 nr. 3300 § 2; § 18 c",
+   "sentralisert": "Statsforvaltaren i Østfold, Buskerud, Oslo og Akershus (departementet peikar ut embete, § 18 b)",
+   "merknad": "Rapporten frå skjemakoplinga peikar på § 18 a; korpuset viser at heimelen for statsforvaltaren er § 18 b.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 18 b",
+     "status": "funnet",
+     "utdrag": "§ 18 bAnerkjennelse av visse ekteskap for parter med tilknytning til Norge på vigselstidspunktet1Et ekteskap som er gyldig inngått etter utenlandsk rett, anerkjennes ikke her i rik"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor",
+     "paragraf": "§ 2",
+     "status": "funnet",
+     "utdrag": "§ 2Behandling og utforming av begjæringer om anerkjennelse1Begjæringer om anerkjennelse som nevnt i § 1 behandles av Statsforvalteren i Østfold, Buskerud, Oslo og Akershus og skal "
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 18 c",
+     "status": "funnet",
+     "utdrag": "§ 18 cAnerkjennelse av visse ekteskap for parter uten tilknytning til Norge på vigselstidspunktet1Et ekteskap som er gyldig inngått etter utenlandsk rett mellom parter som verken v"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-09"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "anerkjennelse av ekteskap inngått i utlandet",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Anerkjennelse av ekteskap inngått i utlandet",
+     "hjemmel_rapport": [
+      "Ekteskapsloven – el § 18 a første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 2,
+   "antall_enheter": 1,
+   "enheter": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:ekteskap-verjemal",
+   "navn": "Løyve til ekteskap for person under verjemål",
+   "omrade": "Familie",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Opne for ekteskap der lova krev særskilt løyve.",
+   "resultat": "Løyve/samtykke eller avslag.",
+   "hjemmel": "ekteskapsloven § 2",
+   "sentralisert": null,
+   "merknad": "Skjemaet om fritak frå skiftedokumentasjon har ingen SF-heimel i § 8 og er flytt til ikkje plassert.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 2",
+     "status": "funnet",
+     "utdrag": "§ 2Adgangen til å inngå ekteskap for personer som er satt under vergemål1Den som er satt under vergemål, må ha samtykke fra vergen for å inngå ekteskap dersom det faller innenfor v"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-08"
+   ],
+   "id_opphavleg": "sf:ekteskap-samtykke",
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-navnesak",
+   "navn": "Klage i navnesaker",
+   "omrade": "Familie",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve vedtak om å godta eller nekte ei navnemelding.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "navneloven § 11 første ledd",
+   "sentralisert": null,
+   "merknad": "Ingen skjema i kjelda; Skatteetaten er førsteinstans. Hovudinstruksen (2024) merkjer oppgåva for alle embete.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2002/06/07/19/nor",
+     "paragraf": "§ 11",
+     "status": "funnet",
+     "utdrag": "§ 11Meldeplikt og forvaltningsorgan for navnesaker1Den som vil ta, endre eller sløyfe navn, må gi melding om det til skattekontoret, som avgjør om meldingen skal godtas. For enkelt"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:fritt-rettsrad",
+   "navn": "Fritt rettsråd",
+   "omrade": "Rettshjelp",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Gi økonomisk hjelp til advokatbistand utanfor rettssak.",
+   "resultat": "Bevilling til fritt rettsråd.",
+   "hjemmel": "rettshjelpsloven § 11, § 13; rettshjelpsforskriften § 13",
+   "sentralisert": null,
+   "merknad": "Skjemaet er felles for fritt rettsråd og fri sakførsel (delt klynge).",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1980/06/13/35/nor",
+     "paragraf": "§ 11",
+     "status": "funnet",
+     "utdrag": "§ 11Vilkår for fritt rettsråd1Søknad om fritt rettsråd kan innvilges uten behovsprøving i følgende tilfeller: 1for utlending som har rett til fri rettshjelp etter utlendingsloven §"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1980/06/13/35/nor",
+     "paragraf": "§ 13",
+     "status": "funnet",
+     "utdrag": "§ 13Hvem avgjør søknad om fritt rettsråd.1Søknad om fritt rettsråd avgjøres av departementet.2Departementet kan i forskrift gi bestemmelser om advokaters adgang til selv å innvilge"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2025/09/26/1961/nor",
+     "paragraf": "§ 13",
+     "status": "funnet",
+     "utdrag": "§ 13Hvilke organer som avgjør søknader om fritt rettsråd1I saker etter rettshjelpsloven § 11 og § 12, avgjøres en søknad om fritt rettsråd av statsforvalteren. Det samme gjelder en"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": "eigendel etter forskrift (nasjonal)"
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "rettshjelpskalkulator",
+     "skjema": 2,
+     "enheter": 9,
+     "eksempel": "Rettshjelpskalkulator",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "free legal aid",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Free legal aid",
+     "hjemmel_rapport": [
+      "Rettshjelploven – rhjl § 13"
+     ]
+    },
+    {
+     "klynge": "fri rettshjelp",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Fri rettshjelp",
+     "hjemmel_rapport": [
+      "Rettshjelploven – rhjl § 13 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 4,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:fri-sakforsel",
+   "navn": "Fri sakførsel (når statsforvaltaren avgjer)",
+   "omrade": "Rettshjelp",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Gi økonomisk hjelp til advokat i rettssak.",
+   "resultat": "Bevilling til fri sakførsel.",
+   "hjemmel": "rettshjelpsloven § 16, § 19; rettshjelpsforskriften § 17",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1980/06/13/35/nor",
+     "paragraf": "§ 16",
+     "status": "funnet",
+     "utdrag": "§ 16Vilkår for fri sakførsel.1Fri sakførsel innvilges uten behovsprøving i saker som nevnt i § 11 første ledd nr. 4 og 6, samt i følgende tilfeller: 1for den vernepliktige i saker "
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1980/06/13/35/nor",
+     "paragraf": "§ 19",
+     "status": "funnet",
+     "utdrag": "§ 19Hvem kan innvilge fri sakførsel.1Fri sakførsel etter § 16 første ledd og § 17 innvilges av eget tiltak av den rett eller det forvaltningsorgan som har saken til behandling. I a"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2025/09/26/1961/nor",
+     "paragraf": "§ 17",
+     "status": "funnet",
+     "utdrag": "§ 17Hvilke organer som avgjør søknader om fri sakførsel1I saker etter rettshjelpsloven § 16 første og andre ledd, § 17 og § 22 fjerde og femte ledd kan fri sakførsel innvilges av d"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:askespredning",
+   "navn": "Løyve til spreiing av oske",
+   "omrade": "Gravferd",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Gi høve til å spreie oska etter avdøde sitt ønske.",
+   "resultat": "Løyve med vilkår.",
+   "hjemmel": "gravplassloven § 20 andre ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+     "paragraf": "§ 20",
+     "status": "funnet",
+     "utdrag": "§ 20Privat gravsted og spredning av aske.1Når særlige grunner foreligger, kan statsforvalteren gi tillatelse til at private får anlegge gravsted for gravlegging av askeurne på egne"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-10"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "søknad om askespredning",
+     "skjema": 2,
+     "enheter": 2,
+     "eksempel": "Søknad om askespredning (papirskjema)",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "askespredning etter min død",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Askespredning etter min død",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "askespredning søknad fra pårørende",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Askespredning søknad fra pårørende",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "oskespreiing",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Oskespreiing",
+     "hjemmel_rapport": [
+      "Gravplassloven § 20"
+     ]
+    },
+    {
+     "klynge": "søknad om askespredning pårørende",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Søknad om askespredning pårørende (papirskjema)",
+     "hjemmel_rapport": [
+      "Gravplassloven § 20 andre ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 6,
+   "antall_enheter": 5,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:privat-gravsted",
+   "navn": "Løyve til privat gravstad for urne",
+   "omrade": "Gravferd",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Gi høve til gravlegging utanfor gravplass når særlege grunnar ligg føre.",
+   "resultat": "Løyve med vilkår.",
+   "hjemmel": "gravplassloven § 20 første ledd",
+   "sentralisert": "Statsforvaltaren i Vestfold og Telemark (hovudinstruksen 2024)",
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+     "paragraf": "§ 20",
+     "status": "funnet",
+     "utdrag": "§ 20Privat gravsted og spredning av aske.1Når særlige grunner foreligger, kan statsforvalteren gi tillatelse til at private får anlegge gravsted for gravlegging av askeurne på egne"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-10"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:gravplass-styring",
+   "navn": "Godkjenning av gravplassvedtekter og klage etter gravplasslova",
+   "omrade": "Gravferd",
+   "art": "plikt",
+   "rolle": "styring",
+   "malgruppe": "gravplassmyndighet",
+   "formal": "Statleg kontroll med gravplassforvaltninga.",
+   "resultat": "Godkjende vedtekter, vedtak i klagesaker, digital gravferdsmelding.",
+   "hjemmel": "gravplassloven § 4 (løyve til anlegg og utviding av gravplass), § 21 (vedtekter), § 25 (digital gravferdsmelding)",
+   "sentralisert": "Statsforvaltaren i Vestfold og Telemark",
+   "merknad": "Retta mot gravplassmyndigheita; teljast for seg. Sentraliseringa til Vestfold og Telemark kan ikkje kontrollerast i korpuset.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+     "paragraf": "§ 4",
+     "status": "funnet",
+     "utdrag": "§ 4Anlegg m.v. av gravplass og krematorium.1Anlegg, utvidelse, nedleggelse eller annen vesentlig endring av gravplass og bygninger på gravplass kan ikke skje uten etter tilslutning"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+     "paragraf": "§ 21",
+     "status": "funnet",
+     "utdrag": "§ 21Vedtekter og avgifter.1Gravplassmyndigheten fastsetter vedtektene for gravplasser. Vedtektene skal godkjennes av statsforvalteren.2Avgifter for bruk av gravkapell, anonym minne"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+     "paragraf": "§ 25",
+     "status": "funnet",
+     "utdrag": "§ 25Digital gravferdsmelding1Statsforvalteren kan legge til rette for at etterlattes oppgaver og valg etter loven her, samt valg om gjennomføring av gravferdsseremoni, kan løses di"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-11"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "avtale om tilknyting til digital gravferdsmelding",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Avtale om tilknyting til Digital Gravferdsmelding",
+     "hjemmel_rapport": [
+      "Gravplassloven § 25 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:trossamfunn",
+   "navn": "Registrering av og tilskot til tros- og livssynssamfunn",
+   "omrade": "Tro og livssyn",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "organisasjon",
+   "formal": "Registrere samfunn og utbetale statstilskot per medlem.",
+   "resultat": "Vedtak om registrering og tilskot.",
+   "hjemmel": "trossamfunnsloven § 4; trossamfunnsforskriften §§ 3–11",
+   "sentralisert": "Statsforvaltaren i Agder og i Østfold, Buskerud, Oslo og Akershus (deler landet)",
+   "merknad": "Registrering og tilskot har eigne heimlar og kunne vore to masterar; slått saman fordi same søknadsløysing og same samfunn. Forskrifta § 3 seier «statsforvalteren med forvaltningsansvaret for fylket»; fordelinga mellom Agder og ØBOA står ikkje i forskrifta (frå hovudinstruksen).",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2020/04/24/31/nor",
+     "paragraf": "§ 4",
+     "status": "funnet",
+     "utdrag": "§ 4Registrering av tros- og livssynssamfunn1Et tros- eller livssynssamfunn kan bli registrert når det er fast organisert og har minst 100 medlemmer som 1selv har meldt seg inn, ell"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2020/12/18/2825/nor",
+     "paragraf": "§ 3",
+     "status": "funnet",
+     "utdrag": "§ 3Søknad om registrering1Tros- og livssynssamfunn som ønsker å bli registrert etter trossamfunnsloven § 4, skal sende søknad til statsforvalteren med forvaltningsansvaret for fylk"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2020/12/18/2825/nor",
+     "paragraf": "§ 7",
+     "status": "funnet",
+     "utdrag": "§ 7Krav om tilskudd1Registrerte tros- og livssynsamfunn kan kreve årlige tilskudd fra staten. Kravet skal sendes til statsforvalteren ved bruk av den særskilte digitale løsningen f"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-20"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "trus- og livssynssamfunn",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Trus- og livssynssamfunn",
+     "hjemmel_rapport": [
+      "Trossamfunnsloven § 4 sjette ledd; Trossamfunnsloven § 8"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:partistotte",
+   "navn": "Statleg tilskot til partia sine kommune- og fylkesorganisasjonar",
+   "omrade": "Demokrati",
+   "art": "plikt",
+   "rolle": "tilskudd",
+   "malgruppe": "organisasjon",
+   "formal": "Partistøtte til lokale partiledd.",
+   "resultat": "Stemmestøtte og grunnstøtte.",
+   "hjemmel": "partiloven § 13; § 12 fjerde ledd (fylkesorganisasjonar og ungdomsorganisasjonar)",
+   "sentralisert": "Statsforvaltaren i Vestland (partiportalen)",
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2005/06/17/102/nor",
+     "paragraf": "§ 13",
+     "status": "funnet",
+     "utdrag": "§ 13Statlig tilskudd til politiske partiers organisasjoner i kommunene1(1) En kommuneorganisasjon for et parti kan søke om støtte. Støtten ytes som stemmestøtte og grunnstøtte. Par"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2005/06/17/102/nor",
+     "paragraf": "§ 12",
+     "status": "funnet",
+     "utdrag": "§ 12Statlig tilskudd til politiske partiers organisasjoner og ungdomsorganisasjoner i fylkene1(1) En fylkesorganisasjon for et parti kan søke om støtte. Støtten ytes som stemmestøt"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-12"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "politiske partier",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Politiske partier",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:teieplikt",
+   "navn": "Fritak frå teieplikt for vitneprov",
+   "omrade": "Rettsvesen",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Opne for at tenestemenn kan vitne om forhold underlagt teieplikt.",
+   "resultat": "Samtykke til fritak.",
+   "hjemmel": "straffeprosessloven § 118 og tvisteloven § 22-3, jf. delegering 05.10.2012 nr. 955 (barnevern), 19.06.2024 nr. 1377 (integrering og introduksjon), 05.07.2022 nr. 1304 kap. II og 31.05.2012 nr. 474 (kommunalt tilsette i NAV)",
+   "sentralisert": null,
+   "merknad": "Delegeringa 26.11.2024 nr. 2873 som stod her først gjeld Digitaliseringsdirektoratet, ikkje statsforvaltaren. Dei nye delegeringane har ingen paragrafstruktur i korpuset; titlane er prova.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/05/22/25/nor",
+     "paragraf": "§ 118",
+     "status": "funnet",
+     "utdrag": "§ 1181Uten samtykke fra departementet må retten ikke ta imot forklaring som vitnet ikke kan gi uten å krenke lovbestemt taushetsplikt han har som følge av tjeneste eller arbeid for"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-01"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [
+    {
+     "klynge": "fritak frå teieplikt",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Fritak frå teieplikt",
+     "hjemmel_rapport": [
+      "Straffeprosessloven – strpl § 118 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:forliksrad",
+   "navn": "Forliksråd: forsikring, stadfortredar og medlemmer",
+   "omrade": "Rettsvesen",
+   "art": "intern",
+   "rolle": "styring",
+   "malgruppe": "kommune",
+   "formal": "Administrative oppgåver for forliksråda.",
+   "resultat": "-",
+   "hjemmel": "domstolloven § 57, § 60",
+   "sentralisert": null,
+   "merknad": "Ikkje innbyggjarteneste.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1915/08/13/5/nor",
+     "paragraf": "§ 57",
+     "status": "funnet",
+     "utdrag": "§ 571Forliksrådsmedlemmer med varamedlemmer velges av kommunestyret selv. Valget foregår innen 15. oktober året etter hvert kommunestyrevalg og gjelder for fire år fra 1. januar de"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1915/08/13/5/nor",
+     "paragraf": "§ 60",
+     "status": "funnet",
+     "utdrag": "§ 601Alle dommere unntatt meddommere og skjønnsmedlemmer skal gi skriftlig forsikring om at de samvittighetsfullt vil oppfylle sine plikter. Forsikringen sendes til domstoladminist"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "intern",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "forliksråd, dommarforsikring",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Forliksråd, dommarforsikring",
+     "hjemmel_rapport": [
+      "Domstolloven – dl § 60 første ledd"
+     ]
+    },
+    {
+     "klynge": "forliksråd, stadfortredar for ein kort periode",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Forliksråd, stadfortredar for ein kort periode",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forliksrådsmedlemmer",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Forliksrådsmedlemmer",
+     "hjemmel_rapport": [
+      "Domstolloven – dl § 57"
+     ]
+    }
+   ],
+   "antall_skjema": 3,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:vergemal-voksen",
+   "navn": "Verjemål for vaksne (oppretting, endring og oppfølging)",
+   "omrade": "Verjemål",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Sikre at vaksne som ikkje kan ta vare på interessene sine, får verje.",
+   "resultat": "Vedtak om verjemål og oppnemning av verje; forvaltning av midlar, samtykke til disposisjonar, godtgjering og kontroll som handlingar.",
+   "hjemmel": "vergemålsloven § 20, § 56, § 59; § 25 (oppnemning), § 30 (godtgjering), §§ 38–40 (samtykke), § 48 (forvaltning), § 6 (tilsyn med verjer)",
+   "sentralisert": null,
+   "merknad": "Oppnemning, godtgjering, samtykke og forvaltning har eigne heimlar, men kan ikkje oppstå utan verjemål; handlingar.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "paragraf": "§ 20",
+     "status": "funnet",
+     "utdrag": "§ 20Vilkår for alminnelig vergemål1Hvis det er behov for det, kan det opprettes vergemål for den som har fylt 18 år, og som på grunn av sinnslidelse, herunder demens, psykisk utvik"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "paragraf": "§ 56",
+     "status": "funnet",
+     "utdrag": "§ 56Rett til å begjære vergemål1Statsforvalteren treffer vedtak om opprettelse eller endring av vergemål av eget tiltak eller etter begjæring fra 1personen selv,2personens ektefell"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "paragraf": "§ 25",
+     "status": "funnet",
+     "utdrag": "§ 25Oppnevning av verge1Når det er truffet vedtak om vergemål, eller retten har avsagt dom om fratakelse av rettslig handleevne, oppnevnes vergen av den statsforvalteren som har my"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "paragraf": "§ 48",
+     "status": "funnet",
+     "utdrag": "§ 48Finansielle eiendeler som skal forvaltes av statsforvalteren1Finansielle eiendeler som eies av personer under vergemål, forvaltes av statsforvalteren, hvis ikke noe annet følge"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": "godtgjering og vederlag etter vergemålsforskriften (nasjonal)"
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "melding til verjemålsavdelinga hos statsforvaltaren",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Melding til verjemålsavdelinga hos Statsforvaltaren",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 5"
+     ]
+    },
+    {
+     "klynge": "vergemålsskjemaer",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Vergemålsskjemaer",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 55 første ledd; Vergemålsloven – vgml § 56 første ledd"
+     ]
+    },
+    {
+     "klynge": "verjeerklæring",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Verjeerklæring",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 28 første ledd"
+     ]
+    },
+    {
+     "klynge": "verjegodtgjering",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Verjegodtgjering",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 30"
+     ]
+    },
+    {
+     "klynge": "verjemål, samtykkeerklæring",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Verjemål, samtykkeerklæring",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 20"
+     ]
+    },
+    {
+     "klynge": "verjemål, statsforvaltarens godkjenning, samleskjema",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Verjemål, statsforvaltarens godkjenning, samleskjema",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 38; Vergemålsloven – vgml § 40"
+     ]
+    },
+    {
+     "klynge": "verjemål, søk om å få oppretta",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Verjemål, søk om å få oppretta",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 56"
+     ]
+    },
+    {
+     "klynge": "verjemål, årleg verjerapport",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Verjemål, årleg verjerapport",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 53"
+     ]
+    },
+    {
+     "klynge": "økonomisk status for person med verje",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Økonomisk status for person med verje",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 53 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 9,
+   "antall_enheter": 3,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:vergemal-mindrearig",
+   "navn": "Verjemål for mindreårige (ny eller mellombels verje, forvaltning av midlar)",
+   "omrade": "Verjemål",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Sikre at mindreårige utan fungerande verje får verje, og at midlane deira blir forvalta.",
+   "resultat": "Oppnemning av verje; avgjerd ved usemje mellom verjer; forvaltning.",
+   "hjemmel": "vergemålsloven § 16, § 18, § 48",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "paragraf": "§ 16",
+     "status": "funnet",
+     "utdrag": "§ 16Hvem som er verge for den mindreårige1Verge for en mindreårig er den som har foreldreansvar for den mindreårige etter reglene i barneloven, og som er myndig. Er den mindreårige"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "paragraf": "§ 18",
+     "status": "funnet",
+     "utdrag": "§ 18Forholdet mellom vergene1Når ikke annet er særskilt bestemt, skal den mindreåriges verger handle i fellesskap. Blir vergene ikke enige i et spørsmål av betydning for den mindre"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "verjemål for mindreårig person",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Verjemål for mindreårig person",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 16"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:fremtidsfullmakt",
+   "navn": "Stadfesting av framtidsfullmakt",
+   "omrade": "Verjemål",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Stadfeste at ei framtidsfullmakt har tredd i kraft.",
+   "resultat": "Stadfesting og attest.",
+   "hjemmel": "vergemålsloven § 84",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2010/03/26/9/nor",
+     "paragraf": "§ 84",
+     "status": "funnet",
+     "utdrag": "§ 84Stadfesting1Fullmektigen kan be statsforvalteren om å stadfeste ikrafttredelsen av en fremtidsfullmakt. Stadfesting skal skje hvis fullmakten er opprettet i samsvar med § 81 fø"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "erklæring for varsling av fullmaktsgiver og fullmaktsgivers pårørende",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Erklæring for varsling av fullmaktsgiver og fullmaktsgivers pårørende",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 84"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 1,
+   "enheter": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:representant-ema",
+   "navn": "Representant for einslege mindreårige asylsøkjarar",
+   "omrade": "Verjemål / utlending",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Sikre at einslege mindreårige asylsøkjarar har ein representant.",
+   "resultat": "Oppnemning av representant; godtgjering.",
+   "hjemmel": "utlendingsloven § 98 b, § 98 f, § 98 g",
+   "sentralisert": null,
+   "merknad": "Opplæring av representantar er sentralisert til Statsforvaltaren i Østfold, Buskerud, Oslo og Akershus.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2008/05/15/35/nor",
+     "paragraf": "§ 98 b",
+     "status": "funnet",
+     "utdrag": "§ 98 bOppnevning, opplæring mv.1Statsforvalteren skal oppnevne en representant for den mindreårige straks statsforvalteren er blitt kjent med at den mindreårige befinner seg i en s"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2008/05/15/35/nor",
+     "paragraf": "§ 98 g",
+     "status": "funnet",
+     "utdrag": "§ 98 gOpphør av representantoppdraget1Representantens oppdrag opphører når 1den mindreårige fyller 18 år eller anses å være over 18 år i vedtak fra Utlendingsdirektoratet,2den mind"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "godtgjøring og utgiftsdekning for representanter og verger for enslige mindreårige asylsøkere og flyktninger",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Godtgjøring og utgiftsdekning for representanter og verger for enslige mindreårige asylsøkere og flyktninger",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 30"
+     ]
+    },
+    {
+     "klynge": "godtgjøringsskjema for representanter og verger for enslige mindreåringe asylsøkere og flyktninger",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Godtgjøringsskjema for representanter og verger for enslige mindreåringe asylsøkere og flyktninger",
+     "hjemmel_rapport": [
+      "Utlendingsloven – utlendl § 98 f første ledd"
+     ]
+    },
+    {
+     "klynge": "melding om behov for representant/verge for enslige mindreårige flyktninger",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding om behov for representant/verge for enslige mindreårige flyktninger",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "verjemål, bli fast verje eller representant for eninsleg mindreårig asylsøkjar",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Verjemål, bli fast verje eller representant for eninsleg mindreårig asylsøkjar",
+     "hjemmel_rapport": [
+      "Vergemålsloven – vgml § 28 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 4,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-pasient-bruker",
+   "navn": "Klage over brot på pasient- og brukarrettar",
+   "omrade": "Helse og omsorg",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve vedtak og avgjerder om rett til helse- og omsorgstenester (også pasientreiser).",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "pasient- og brukerrettighetsloven § 7-2",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "paragraf": "§ 7-2",
+     "status": "funnet",
+     "utdrag": "§ 7-2Klage mv.1Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, "
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "klage på helsehjelp",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Klage på helsehjelp",
+     "hjemmel_rapport": [
+      "Pasient- og brukerrettighetsloven – pbrl § 7-2 første ledd"
+     ]
+    },
+    {
+     "klynge": "klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (word-format)",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (Word-format)",
+     "hjemmel_rapport": [
+      "Pasient- og brukerrettighetsloven – pbrl § 7-2 første ledd"
+     ]
+    },
+    {
+     "klynge": "klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (pdf-format)",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (pdf-format)",
+     "hjemmel_rapport": [
+      "Pasient- og brukerrettighetsloven – pbrl § 7-2 første ledd"
+     ]
+    },
+    {
+     "klynge": "pasientreise – oversendelse av klage",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Pasientreise – oversendelse av klage",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 4,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:tilsynssak-helse",
+   "navn": "Tilsynssak etter anmodning om vurdering av pliktbrot i helse- og omsorgstenesta",
+   "omrade": "Helse og omsorg",
+   "art": "plikt",
+   "rolle": "tilsyn",
+   "malgruppe": "innbygger",
+   "formal": "Vurdere om helsepersonell eller verksemd har brote plikter.",
+   "resultat": "Tilsynsvurdering.",
+   "hjemmel": "pasient- og brukerrettighetsloven § 7-4; helsetilsynsloven § 4",
+   "sentralisert": null,
+   "merknad": "Skjemaet «Klage på helsehjelp» kan gjelde både § 7-2 og § 7-4 (delt klynge); fordelt hit.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "paragraf": "§ 7-4",
+     "status": "funnet",
+     "utdrag": "§ 7-4Anmodning om tilsyn1Pasienten, brukeren, eller andre som har rett til det, kan be tilsynsmyndigheten om en vurdering dersom vedkommende mener bestemmelser om plikter fastsatt "
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2017/12/15/107/nor",
+     "paragraf": "§ 4",
+     "status": "funnet",
+     "utdrag": "§ 4Tilsynsmyndighetens oppgaver1Statens helsetilsyn har det overordnede faglige tilsyn med helse- og omsorgstjenesten i landet og skal utøve myndighet i samsvar med det som er best"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "forbetringsrapport etter alvorleg hending",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Forbetringsrapport etter alvorleg hending",
+     "hjemmel_rapport": [
+      "Spesialisthelsetjenesteloven – sphl § 3-3 a andre ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:tvang-4a",
+   "navn": "Klage og overprøving: helsehjelp til pasient som motset seg",
+   "omrade": "Helse og omsorg",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Rettstryggleik ved tvungen helsehjelp.",
+   "resultat": "Klagevedtak eller overprøving.",
+   "hjemmel": "pasient- og brukerrettighetsloven § 4A-7, § 4A-8",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "paragraf": "§ 4A-7",
+     "status": "funnet",
+     "utdrag": "§ 4A-7Klage1Vedtak om helsehjelp etter § 4A-5 kan påklages til statsforvalteren av pasienten eller pasientens nærmeste pårørende.2Bestemmelsene i § 7-3 gjelder tilsvarende for klag"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "paragraf": "§ 4A-8",
+     "status": "funnet",
+     "utdrag": "§ 4A-8Overprøving og etterfølgende kontroll1Statsforvalteren kan av eget tiltak overprøve vedtak som er truffet etter § 4A-5.2Dersom et vedtak om helsehjelp etter dette kapitlet ik"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "vedtak om helsehjelp som pasienten motset seg",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Vedtak om helsehjelp som pasienten motset seg",
+     "hjemmel_rapport": [
+      "Pasient- og brukerrettighetsloven – pbrl § 4"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "navn": "Overprøving av tvang og makt overfor personar med psykisk utviklingshemming",
+   "omrade": "Helse og omsorg",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger/kommune",
+   "formal": "Rettstryggleik ved bruk av tvang.",
+   "resultat": "Godkjenning/overprøving av vedtak; dispensasjon frå utdanningskravet.",
+   "hjemmel": "helse- og omsorgstjenesteloven § 9-8, § 9-9; § 9-11 første ledd (klage på avgjerd etter § 9-5 tredje ledd bokstav a)",
+   "sentralisert": null,
+   "merknad": "Dispensasjon frå utdanningskravet (§ 9-9) er handling under masteren.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "paragraf": "§ 9-8",
+     "status": "funnet",
+     "utdrag": "§ 9-8Statsforvalterens overprøving1Statsforvalteren skal overprøve vedtak etter § 9-5 tredje ledd bokstav b og c, jf. § 9-7 fjerde ledd. Statsforvalteren skal prøve alle sider av s"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "paragraf": "§ 9-9",
+     "status": "funnet",
+     "utdrag": "§ 9-9Krav til gjennomføring og evaluering1Spesialisthelsetjenesten skal bistå ved gjennomføringen av tiltak etter § 9-5 tredje ledd bokstav b og c.2Brukeren eller pasienten har ret"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "paragraf": "§ 9-11",
+     "status": "funnet",
+     "utdrag": "§ 9-11Klage1Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider a"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-18"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "psykisk utviklingshemming",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Psykisk utviklingshemming",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 1,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-phvl",
+   "navn": "Klage over vedtak etter psykisk helsevernloven (statsforvaltaren som klageinstans)",
+   "omrade": "Helse og omsorg",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Rettstryggleik i tvungent psykisk helsevern.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "psykisk helsevernloven § 3-1 (vedtak om legeundersøking) og § 4-4 a tredje ledd",
+   "sentralisert": null,
+   "merknad": "Klager etter §§ 4-3, 4-7 a, 4-8, 4-10 og 4A-6 a går til kontrollkommisjonen, ikkje statsforvaltaren.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/62/nor",
+     "paragraf": "§ 3-1",
+     "status": "funnet",
+     "utdrag": "§ 3-1Legeundersøkelse1Tvungent psykisk helsevern kan ikke etableres uten at en lege personlig har undersøkt vedkommende for å bringe på det rene om lovens vilkår for slikt vern er "
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/62/nor",
+     "paragraf": "§ 4-4 a",
+     "status": "funnet",
+     "utdrag": "§ 4-4 aVedtak om undersøkelse og behandling uten eget samtykke1Den faglig ansvarlige treffer vedtak om undersøkelse og behandling uten eget samtykke etter samråd med annet kvalifis"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-06"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "klage på vedtak om behandling utan eige samtykke – psykisk helsevernlova §4-4",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Klage på vedtak om behandling utan eige samtykke – psykisk helsevernlova §4-4",
+     "hjemmel_rapport": [
+      "Psykisk helsevernloven – phvl § 5-4 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-sosial",
+   "navn": "Klage over vedtak etter sosialtenestelova",
+   "omrade": "Sosiale tenester",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve NAV-kontoret sine vedtak om sosiale tenester.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "sosialtjenesteloven § 47, § 48",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2009/12/18/131/nor",
+     "paragraf": "§ 48",
+     "status": "funnet",
+     "utdrag": "§ 48Statsforvalterens kompetanse i klagesaker1Statsforvalteren kan prøve alle sider av vedtaket. Når det gjelder prøvingen av det frie skjønn, kan statsforvalteren likevel bare end"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "klagesaker etter sosialtjenesteloven",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Klagesaker etter sosialtjenesteloven",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 1,
+   "enheter": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-barnevern",
+   "navn": "Klage over vedtak frå barnevernstenesta (også barn sin klage)",
+   "omrade": "Barnevern",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve barnevernstenesta sine vedtak.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "barnevernsloven § 12-9",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+     "paragraf": "§ 12-9",
+     "status": "funnet",
+     "utdrag": "§ 12-9Klage til statsforvalteren over barnevernstjenestens og barne-, ungdoms- og familieetatens vedtak1Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gje"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "barn og unges rett til å klage på barnevernet",
+     "skjema": 2,
+     "enheter": 9,
+     "eksempel": "Barn og unges rett til å klage på barnevernet",
+     "hjemmel_rapport": [
+      "Barnevernsloven – bvl § 12-9"
+     ]
+    }
+   ],
+   "antall_skjema": 2,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:helsekrav-petroleum",
+   "navn": "Overprøving og dispensasjon frå helsekrav i petroleumsverksemda",
+   "omrade": "Helse",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Avgjere om arbeidstakarar offshore oppfyller helsekrava.",
+   "resultat": "Vedtak om helseerklæring/dispensasjon.",
+   "hjemmel": "forskrift om helsekrav for personer i arbeid på innretninger i petroleumsvirksomheten § 17",
+   "sentralisert": "Statsforvaltaren i Rogaland",
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor",
+     "paragraf": "§ 17",
+     "status": "funnet",
+     "utdrag": "§ 17Overprøving, dispensasjon og klage1Legens utstedelse av helseerklæring for et begrenset tidsrom eller erklæring om ikke oppfylte helsekrav kan bringes inn for Statsforvalteren "
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "petroleumslege og dykkerlege",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Petroleumslege og dykkerlege",
+     "hjemmel_rapport": [
+      "Forskrift om helsekrav for personer til havs § 7"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:forerkort-helse",
+   "navn": "Dispensasjon frå helsekrav for førarkort",
+   "omrade": "Helse / samferdsel",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Gi førarett når helsekrava ikkje er heilt oppfylte, men det er trafikksikkert.",
+   "resultat": "Dispensasjon.",
+   "hjemmel": "førerkortforskriften vedlegg 1 § 7 («Søknad om dispensasjon avgjøres av statsforvalteren på søkerens bosted»); klage til Helseklage",
+   "sentralisert": null,
+   "merknad": "Kontrollert ved grep i vedlegg 1 (forskrift/2004/01/19/298); paragrafkontrollen i bygg.py les berre hovudforskrifta.",
+   "hjemmel_kontroll": [],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-05"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:skolemiljo-handheving",
+   "navn": "Handheving av retten til trygt og godt skolemiljø (mobbeombodet hos statsforvaltaren)",
+   "omrade": "Opplæring",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Sikre eleven eit trygt skolemiljø når skolen ikkje har gjort nok.",
+   "resultat": "Enkeltvedtak om tiltak, med frist og oppfølging.",
+   "hjemmel": "opplæringslova § 12-6",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "paragraf": "§ 12-6",
+     "status": "funnet",
+     "utdrag": "§ 12-6Statsforvaltaren si handheving av plikta til å sikre eit trygt og godt psykososialt skolemiljø i enkeltsaker1Dersom ein elev ikkje har eit trygt og godt skolemiljø, kan eleve"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "mobbing eller dårleg skulemiljø (skjema for føresette og born som har eid)",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Mobbing eller dårleg skulemiljø (skjema for føresette og born som har eID)",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "mobbing eller dårleg skulemiljø - (skjema for born utan eid)",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Mobbing eller dårleg skulemiljø - (skjema for born utan eID)",
+     "hjemmel_rapport": [
+      "Opplæringslova § 12-6 første ledd"
+     ]
+    },
+    {
+     "klynge": "mobbing eller dårlig skolemiljø - (skjema for barn uten eid)",
+     "skjema": 1,
+     "enheter": 7,
+     "eksempel": "Mobbing eller dårlig skolemiljø - (skjema for barn uten eID)",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 3,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-vurdering",
+   "navn": "Klage på standpunktkarakter og munnleg eksamen (statsforvaltaren som klageinstans)",
+   "omrade": "Opplæring",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve karakterfastsetjing.",
+   "resultat": "Klagevedtak; klagenemnd for skriftleg eksamen.",
+   "hjemmel": "opplæringsforskrifta §§ 10-4 til 10-8, § 16-4, § 16-5",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "paragraf": "§ 10-4",
+     "status": "funnet",
+     "utdrag": "§ 10-4Klage på fastsetjing av standpunktkarakter i fag1Elevar kan klage på korleis standpunktkarakteren i eit fag er fastsett. Statsforvaltaren er klageinstans.2Dersom skolen ikkje"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "paragraf": "§ 10-7",
+     "status": "funnet",
+     "utdrag": "§ 10-7Klage på karakter ved skriftleg eksamen1Dei som har vore oppe til skriftleg eksamen, kan klage på karakteren. Ei klagenemnd som er oppnemnd av statsforvaltaren, er klageinsta"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "paragraf": "§ 10-8",
+     "status": "funnet",
+     "utdrag": "§ 10-8Klage på gjennomføringa av munnleg eksamen og eksamen som ikkje berre er skriftleg eller munnleg1Dei som har vore oppe til munnleg eksamen eller eksamen som ikkje berre er sk"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "klage på gjennomføring av lokal gitt eksamen",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Klage på gjennomføring av lokal gitt eksamen",
+     "hjemmel_rapport": [
+      "Opplæringslova § 29-1"
+     ]
+    },
+    {
+     "klynge": "standpunktkarakter, oversending av klagar frå skulen",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Standpunktkarakter, oversending av klagar frå skulen",
+     "hjemmel_rapport": [
+      "Opplæringslova § 29-1 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 2,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-opplaering",
+   "navn": "Klage over enkeltvedtak etter opplæringslova",
+   "omrade": "Opplæring",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve kommunen og fylkeskommunen sine enkeltvedtak om opplæring og skyss.",
+   "resultat": "Klagevedtak. Unnateke: inntak av gjesteelevar og vedtak om utdanningsprogram, programområde og skole, som går til fylkeskommunal klagenemnd (§ 29-1 andre ledd, fvl. § 28).",
+   "hjemmel": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+   "sentralisert": null,
+   "merknad": "Delegeringsvedtaket er ikkje kontrollert i korpuset.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "paragraf": "§ 29-1",
+     "status": "funnet",
+     "utdrag": "§ 29-1Klageinstans for enkeltvedtak1Departementet er klageinstans for enkeltvedtak etter opplæringslova.2For enkeltvedtak som ikkje gjeld opplæring eller skoleskyss, reisefølge og "
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-17"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-barnehage",
+   "navn": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+   "omrade": "Barnehage",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger/barnehageeigar",
+   "formal": "Overprøve kommunen sine vedtak om tilskot, godkjenning og spesialpedagogisk hjelp m.m.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "barnehageloven § 12",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor",
+     "paragraf": "§ 12",
+     "status": "funnet",
+     "utdrag": "§ 12Særlige regler om klageinstans1Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:tilsyn-kommune",
+   "navn": "Tilsyn med kommunar og fylkeskommunar (opplæring, barnehage, helse, sosial, barnevern, forureining m.m.)",
+   "omrade": "Tilsyn",
+   "art": "plikt",
+   "rolle": "tilsyn",
+   "malgruppe": "kommune",
+   "formal": "Kontrollere at kommunane oppfyller lovpålagde plikter.",
+   "resultat": "Tilsynsrapport, pålegg om retting.",
+   "hjemmel": "kommuneloven kap. 30; opplæringslova § 29-2; barnehageloven § 55; sosialtjenesteloven § 9; barnevernsloven § 17-3 første ledd; forurensningsloven § 48 a; helsetilsynsloven § 4",
+   "sentralisert": null,
+   "merknad": "Ikkje innbyggjarteneste; éin samlemaster for tilsyn. Kan delast per lov om byggjesaka ønskjer det.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "paragraf": "§ 29-2",
+     "status": "funnet",
+     "utdrag": "§ 29-2Statleg tilsyn1Statsforvaltaren kan føre tilsyn med at kommunane og fylkeskommunane oppfyller plikter som dei er pålagde i §§ 1-4 til 1-6, §§ 2-1 til 2-6, kapittel 3 til 4, §"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor",
+     "paragraf": "§ 55",
+     "status": "funnet",
+     "utdrag": "§ 55Statsforvalterens tilsyn med barnehagene1Statsforvalteren kan i særlige tilfeller føre tilsyn med at barnehagene drives i samsvar med denne loven med forskrifter, med unntak av"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2009/12/18/131/nor",
+     "paragraf": "§ 9",
+     "status": "funnet",
+     "utdrag": "§ 9Statsforvalterens tilsynsvirksomhet1Statsforvalteren skal føre tilsyn med at kommunen oppfyller sine plikter etter kapittel 4, § 13 andre ledd første punktum, tredje ledd, fjerd"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+     "paragraf": "§ 17-3",
+     "status": "funnet",
+     "utdrag": "§ 17-3Statsforvalterens tilsynsansvar1Statsforvalteren skal føre tilsyn med lovligheten av kommunens oppfyllelse av plikter etter kapittel 1 til 15 i denne loven og plikter etter k"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "paragraf": "§ 48 a",
+     "status": "funnet",
+     "utdrag": "§ 48 aStatlig tilsyn med kommunene1Statsforvalteren kan føre tilsyn med lovligheten av kommunens oppfyllelse av plikter pålagt i eller i medhold av §§ 9, 22, 23, 24, 26, 29, 30, 31"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "kvalifiseringsprogram, aktivitetsplikt og tilgjengelegheit til dei sosiale tenestene",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Kvalifiseringsprogram, aktivitetsplikt og tilgjengelegheit til dei sosiale tenestene",
+     "hjemmel_rapport": [
+      "Sosialtjenesteloven – sotjl § 9 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:tilsyn-institusjon",
+   "navn": "Tilsyn med barnevernsinstitusjonar og omsorgssenter",
+   "omrade": "Barnevern",
+   "art": "plikt",
+   "rolle": "tilsyn",
+   "malgruppe": "institusjon",
+   "formal": "Rettstryggleik for barn i institusjon.",
+   "resultat": "Tilsyn, melding om politikontakt.",
+   "hjemmel": "barnevernsloven § 17-3 andre ledd; utlendingsloven § 95 tredje ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+     "paragraf": "§ 17-3",
+     "status": "funnet",
+     "utdrag": "§ 17-3Statsforvalterens tilsynsansvar1Statsforvalteren skal føre tilsyn med lovligheten av kommunens oppfyllelse av plikter etter kapittel 1 til 15 i denne loven og plikter etter k"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2008/05/15/35/nor",
+     "paragraf": "§ 95",
+     "status": "funnet",
+     "utdrag": "§ 95Innkvartering ved søknad om beskyttelse1En utlending som søker beskyttelse, skal gis tilbud om innkvartering. En utlending som har fått avslag på søknad om beskyttelse, kan gis"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+     "hjemmel_rapport": [
+      "Barnevernsloven – bvl § 17-3 andre ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:lovlighetskontroll",
+   "navn": "Lovlegkontroll av kommunale vedtak",
+   "omrade": "Kommunal styring",
+   "art": "plikt",
+   "rolle": "styring",
+   "malgruppe": "folkevalde",
+   "formal": "Kontrollere at vedtak i kommunestyre og fylkesting er lovlege.",
+   "resultat": "Vedtak om at vedtaket er lovleg eller ugyldig.",
+   "hjemmel": "kommuneloven § 27-1 (departementet; delegert)",
+   "sentralisert": null,
+   "merknad": "Kan berre krevjast av tre eller fleire medlemmer av kommunestyret; ikkje innbyggjarteneste.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2018/06/22/83/nor",
+     "paragraf": "§ 27-1",
+     "status": "funnet",
+     "utdrag": "§ 27-1Lovlighetskontroll1Tre eller flere medlemmer av kommunestyret eller fylkestinget kan sammen kreve at departementet kontrollerer om et vedtak er lovlig. Et slikt krav må fremm"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-16"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:kommunal-garanti",
+   "navn": "Godkjenning av kommunale garantiar",
+   "omrade": "Kommunal styring",
+   "art": "plikt",
+   "rolle": "styring",
+   "malgruppe": "kommune",
+   "formal": "Kontroll med at kommunen ikkje garanterer ulovleg.",
+   "resultat": "Godkjenning.",
+   "hjemmel": "kommuneloven § 14-19 (departementet; delegert)",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2018/06/22/83/nor",
+     "paragraf": "§ 14-19",
+     "status": "funnet",
+     "utdrag": "§ 14-19Garantier1Kommuner og fylkeskommuner kan ikke stille kausjon eller annen økonomisk garanti for virksomhet som drives av andre enn kommunen eller fylkeskommunen selv, hvis ga"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [
+    {
+     "klynge": "kommunal garanti",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Kommunal garanti",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:grensejustering",
+   "navn": "Grensejustering mellom kommunar",
+   "omrade": "Kommunal styring",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger/kommune",
+   "formal": "Justere kommunegrenser etter søknad.",
+   "resultat": "Vedtak om grensejustering.",
+   "hjemmel": "inndelingslova § 6 jf. delegering 10.03.2017 nr. 313",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2001/06/15/70/nor",
+     "paragraf": "§ 6",
+     "status": "funnet",
+     "utdrag": "§ 6Vedtak om grensejustering1Kongen gjer vedtak om justering av grenser mellom kommunar og mellom fylke. Dersom grensejustering mellom fylke inneber at ein eller fleire heile kommu"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-plan-bygg",
+   "navn": "Klage over kommunale vedtak etter plan- og bygningslova og matrikkellova",
+   "omrade": "Plan og bygg",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve byggjesaker, dispensasjonar, reguleringsvedtak og matrikkelføring.",
+   "resultat": "Klagevedtak. Unnateke: klager på områderegulering og dispensasjon for konsesjonspliktig vindkraft, der departementet er klageinstans.",
+   "hjemmel": "pbl. § 1-9 jf. fvl. § 28 andre ledd og tildeling av mynde (forskrift 01.06.2026 nr. 976); matrikkellova § 46 andre ledd",
+   "sentralisert": null,
+   "merknad": "Ingen skjema i kjelda (klaga går via kommunen).",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+     "paragraf": "§ 1-9",
+     "status": "funnet",
+     "utdrag": "§ 1-9Forholdet til forvaltningsloven og klage1Forvaltningsloven gjelder med de særlige bestemmelser som er gitt i denne loven.2Det kan i byggesaken ikke klages på forhold som er av"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2005/06/17/101/nor",
+     "paragraf": "§ 46",
+     "status": "funnet",
+     "utdrag": "§ 46Klage, førehandsvarsel og underretning om vedtak m.m.1Det kan klagast over følgjande avgjerder etter denne lova: 1matrikkelføring av saker som krev oppmålingsforretning etter §"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-19"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-landbruk",
+   "navn": "Klage over kommunale vedtak i landbrukssaker (jordlova, konsesjonslova, tilskot)",
+   "omrade": "Landbruk",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve kommunen sine landbruksvedtak.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "jordlova § 4; konsesjonsloven § 2 (siste ledd); skogbrukslova § 21",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
+     "paragraf": "§ 4",
+     "status": "funnet",
+     "utdrag": "§ 4Klage og omgjering av kommunale eller fylkeskommunale avgjerder1Vedtak kommunen gjer etter denne lova eller forskrift med heimel i lova, kan påklagast til statsforvaltaren. Depa"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+     "paragraf": "§ 2",
+     "status": "funnet",
+     "utdrag": "§ 2(virkemiddel)1Med de unntak som følger av loven, kan fast eiendom ikke erverves uten tillatelse av Kongen (konsesjon). Kongen kan gi forskrift om at myndigheten til å treffe avg"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
+     "paragraf": "§ 21",
+     "status": "funnet",
+     "utdrag": "§ 21Klage1Vedtak kommunen gjer etter denne lova eller forskrift gitt med heimel i lova, kan påklagast til statsforvaltaren om ikkje departementet har fastsett annan klageinstans.2D"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-13"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-miljo",
+   "navn": "Klage over kommunale vedtak etter miljølovene (forureining, motorferdsel, vassdrag, vilt)",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve kommunen sine miljøvedtak.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "naturmangfoldloven § 18; motorferdselloven (2026) § 48; viltressursloven § 7 andre ledd; forureining: berre klage etter § 47 og eventuelt forurensningsforskriften kap. 41 (ikkje i korpuset)",
+   "sentralisert": null,
+   "merknad": "Forurensningsloven § 85 legg kommunale vedtak til kommunal klagenemnd (fvl. § 28 andre ledd), og vannressursloven § 64 ber ikkje ei SF-klage; begge er tekne ut. Motorferdsellova 2026: sjå ikraftsetjingsvakta i kommunelista.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2009/06/19/100/nor",
+     "paragraf": "§ 18",
+     "status": "funnet",
+     "utdrag": "§ 18(annet uttak av vilt og lakse- og innlandsfisk etter vurdering av myndighetene)1Kongen kan ved forskrift eller enkeltvedtak tillate uttak av vilt og lakse- og innlandsfisk 1for"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2026/06/19/53/nor",
+     "paragraf": "§ 48",
+     "status": "funnet",
+     "utdrag": "§ 48Klagemyndighet1Statsforvalteren er klageinstans for kommunens enkeltvedtak etter denne loven.2Departementet er klageinstans for statsforvalterens enkeltvedtak etter denne loven"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2025/06/20/102/nor",
+     "paragraf": "§ 7",
+     "status": "funnet",
+     "utdrag": "§ 7Fylkeskommunens og kommunens oppgaver etter loven, klagerett og omgjøring1Fylkeskommunen og kommunen skal arbeide for å fremme formålet med loven og gi råd og veiledning i saker"
+    }
+   ],
+   "hjemmel_usikker": true,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-02"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-alkohol",
+   "navn": "Klage over kommunale vedtak etter alkohollova",
+   "omrade": "Næring",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "virksomhet",
+   "formal": "Lovlegkontroll av bevillingsvedtak.",
+   "resultat": "Klagevedtak (avgrensa prøving).",
+   "hjemmel": "alkoholloven § 1-16",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1989/06/02/27/nor",
+     "paragraf": "§ 1-16",
+     "status": "funnet",
+     "utdrag": "§ 1-16Klage og søksmål om gyldighet av vedtak i klagesak1Kommunens enkeltvedtak etter § 1-8 og kap. 3, 4 og 7 kan påklages til statsforvalteren.2Statsforvalteren kan prøve om vedta"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:plan-samordning",
+   "navn": "Motsegn, mekling og samordning i plansaker",
+   "omrade": "Plan",
+   "art": "intern",
+   "rolle": "styring",
+   "malgruppe": "kommune",
+   "formal": "Samordne statlege interesser i planar.",
+   "resultat": "Motsegn, mekling.",
+   "hjemmel": "pbl. § 3-2, § 5-6",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+     "paragraf": "§ 5-6",
+     "status": "funnet",
+     "utdrag": "§ 5-6Mekling og avgjørelse av departementet1Finner kommunen ikke å kunne ta hensyn til innsigelsen, skal det ordinært foretas mekling mellom partene. Dersom enighet ikke oppnås, tr"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "intern",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "arealforvaltning - skjema og veilededere",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Arealforvaltning - skjema og veilededere",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding om eigengodkjent arealplan",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding om eigengodkjent arealplan",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "sjekkliste for vurdering av risiko og sårbarheit i saker etter plan- og bygningslova",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Sjekkliste for vurdering av risiko og sårbarheit i saker etter plan- og bygningslova",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 3,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTEREN I AGDER"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "navn": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "virksomhet",
+   "formal": "Regulere utslepp frå verksemder.",
+   "resultat": "Utsleppsløyve med vilkår; eigenrapportering og melding om avløpsutslepp som handlingar.",
+   "hjemmel": "forurensningsloven § 11, § 16; forurensningsforskriften kap. 22 (mudring/dumping) og kap. 14 (avløp)",
+   "sentralisert": null,
+   "merknad": "At statsforvaltaren er forureiningsmynde, følgjer av forurensningsforskriften kap. 41, som ikkje er importert (hjemmel_usikker for mynde).",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "paragraf": "§ 11",
+     "status": "funnet",
+     "utdrag": "§ 11(særskilt tillatelse til forurensende tiltak)1Forurensningsmyndigheten kan etter søknad gi tillatelse til virksomhet som kan medføre forurensning. Forurensningsmyndigheten kan "
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "paragraf": "§ 16",
+     "status": "funnet",
+     "utdrag": "§ 16(vilkår i tillatelse)1I tillatelse etter loven eller forskrift i medhold av loven kan det settes nærmere vilkår for å motvirke at forurensning fører til skader eller ulemper, o"
+    }
+   ],
+   "hjemmel_usikker": true,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": "gebyr etter forurensningsforskriften kap. 39 (nasjonalt)"
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "mdu - rapporteringsskjema - sfvt",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "MDU - Rapporteringsskjema - SFVT - bokmål",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "mdu - søknadsskjema - sfvt",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "MDU - Søknadsskjema - SFVT - bokmål",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "søknadsskjema for slambehandling",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Søknadsskjema for slambehandling (bokmål)",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "søknadsskjema, mudring, dumping og utfylling",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Søknadsskjema, mudring, dumping og utfylling (bokmål)",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "avløp - årlig rapportering",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Avløp - årlig rapportering",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 49 første ledd"
+     ]
+    },
+    {
+     "klynge": "forureining - søknad om løyve til landbasert industri",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - Søknad om løyve til landbasert industri",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "forureining - søknadsskjema for mudring, dumping og utfylling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - søknadsskjema for mudring, dumping og utfylling",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "forureining, akutt utslepp av avløpsvatn",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Forureining, akutt utslepp av avløpsvatn",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forureining, planlagt utslepp av avløpsvatn",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Forureining, planlagt utslepp av avløpsvatn",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forureining, årleg rapportering for industri",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining, årleg rapportering for industri",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 49 første ledd"
+     ]
+    },
+    {
+     "klynge": "forurensning - miljødirektoratets skjemaer for årlig rapportering",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forurensning - Miljødirektoratets skjemaer for årlig rapportering",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forurensning - skjema fra statsforvalteren i agder (flere tema)",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forurensning - skjema fra Statsforvalteren i Agder (flere tema)",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forurensningsloven - informasjon og søknader",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forurensningsloven - informasjon og søknader",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "mdu - informasjon til søker",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "MDU - Informasjon til søker",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "mdu - veiledning til søknadskjema",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "MDU - Veiledning til søknadskjema",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "mottak og mellomlagring av brukt asfalt og/eller betongrestar",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Mottak og mellomlagring av brukt asfalt og/eller betongrestar – nynorsk",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "mottak og mellomlagring av brukt asfalt og/eller betongrester",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Mottak og mellomlagring av brukt asfalt og/eller betongrester – bokmål",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "mudring , dumping og utfylling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Mudring , dumping og utfylling",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "mudring og dumping av masser i sjø",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Mudring og dumping av masser i sjø",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "mudring, dumping og utfylling - søknadsskjema",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Mudring, dumping og utfylling - søknadsskjema",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "mudring, dumping og utfylling i sjø",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Mudring, dumping og utfylling i sjø",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "søknad om mottak av jord og steinmasser som ikke er forurenset",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Søknad om mottak av jord og steinmasser som ikke er forurenset",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "søknad om utslippstillatelse",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Søknad om utslippstillatelse",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "søknadsskjema utsleppsløyve",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Søknadsskjema utsleppsløyve (nynorsk)",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "søknadsskjema utslippstillatelse",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Søknadsskjema utslippstillatelse (bokmål)",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "søknadsskjema, returasfalt og/eller betong",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Søknadsskjema, returasfalt og/eller betong",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 27 tredje ledd"
+     ]
+    },
+    {
+     "klynge": "utfylling i sjø",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Utfylling i sjø",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "årsrapport til statsforvaltaren for brukt asfalt og/eller brukt betong",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Årsrapport til Statsforvaltaren for brukt asfalt og/eller brukt betong",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 32,
+   "antall_enheter": 10,
+   "enheter": [
+    "MILJØDIREKTORATET",
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:avfallsanlegg",
+   "navn": "Løyve til avfallsanlegg og mottak (inkl. kasserte køyretøy)",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "virksomhet",
+   "formal": "Kontroll med anlegg for behandling av avfall.",
+   "resultat": "Løyve; årsrapportering som handling.",
+   "hjemmel": "forurensningsloven § 29; avfallsforskriften § 4-7, § 9-13",
+   "sentralisert": null,
+   "merknad": "Avfallsforskrifta seier «forurensningsmyndigheten»; at det er statsforvaltaren, følgjer av forurensningsforskriften kap. 41, som ikkje er i korpuset.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "paragraf": "§ 29",
+     "status": "funnet",
+     "utdrag": "§ 29(krav til anlegg for behandling av avfall)1Den som driver opplagsplass eller anlegg for behandling av avfall som kan medføre forurensning eller virke skjemmende, må ha tillatel"
+    }
+   ],
+   "hjemmel_usikker": true,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-14"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "søknadsskjema for avfall",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Søknadsskjema for avfall",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 29 første ledd"
+     ]
+    },
+    {
+     "klynge": "avfall - søknad",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Avfall - søknad",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 29 første ledd"
+     ]
+    },
+    {
+     "klynge": "avfall - søknadsskjema for avfallsanlegg",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Avfall - søknadsskjema for avfallsanlegg",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 29 første ledd"
+     ]
+    },
+    {
+     "klynge": "avfall - årlig rapportering for avfallsanlegg - del 1",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Avfall - årlig rapportering for avfallsanlegg - del 1",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "avfall - årlig rapportering for avfallsanlegg - del 2",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Avfall - årlig rapportering for avfallsanlegg - del 2",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "avfall - årlig rapportering for avfallsanlegg - del 3",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Avfall - årlig rapportering for avfallsanlegg - del 3",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "avfall, årleg rapportering for deponi",
+     "skjema": 1,
+     "enheter": 0,
+     "eksempel": "Avfall, årleg rapportering for deponi",
+     "hjemmel_rapport": [
+      "Avfallsforskriften § 9-13 første ledd"
+     ]
+    },
+    {
+     "klynge": "deponi rene masser / ikke-forurenset jord- og steinmasser - søknad",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Deponi rene masser / ikke-forurenset jord- og steinmasser - søknad",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "deponi snø - søknad",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Deponi snø - søknad",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 11 første ledd"
+     ]
+    },
+    {
+     "klynge": "sjekkliste avfallssortering",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Sjekkliste avfallssortering",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "årsrapport kasserte kjøretøy",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Årsrapport kasserte kjøretøy 2018 (Word)",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "årsrapport ordinært avfall",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Årsrapport ordinært avfall (Word)",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "årsrapport til statsforvaltaren for kasserte køyretøy",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Årsrapport til Statsforvaltaren for kasserte køyretøy",
+     "hjemmel_rapport": [
+      "Avfallsforskriften § 4-7"
+     ]
+    },
+    {
+     "klynge": "årsrapport til statsforvaltaren for ordinært avfall",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Årsrapport til Statsforvaltaren for ordinært avfall",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "årsrapporteringsskjema for omlastings- og sorteringsanlegg",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Årsrapporteringsskjema for omlastings- og sorteringsanlegg",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 16,
+   "antall_enheter": 5,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:melding-bransje",
+   "navn": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "melding",
+   "malgruppe": "virksomhet",
+   "formal": "Registrere og følgje opp verksemder med standardkrav.",
+   "resultat": "Registrert melding; eventuelt krav om løyve.",
+   "hjemmel": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30, 33",
+   "sentralisert": null,
+   "merknad": "hjemmel_usikker: forurensningsforskriften er berre ein referanse i korpuset. Møre og Romsdal har 40 slike skjema; dei andre embeta har dei truleg på fagsider.",
+   "hjemmel_kontroll": [],
+   "hjemmel_usikker": true,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "meldeskjema - kap. 24 – asfaltverk",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kap. 24 – asfaltverk - bokmål",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kap. 27 - mellomstore forbrenningsanlegg",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kap. 27 - mellomstore forbrenningsanlegg - bokmål",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - bokmål",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kap. 30 - pukkverk",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kap. 30 - pukkverk - bokmål",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema – kap. 33 – betong",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Meldeskjema – kap. 33 – betong - bokmål",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 49 første ledd"
+     ]
+    },
+    {
+     "klynge": "forureining - meldeskjema for asfaltverk",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - meldeskjema for asfaltverk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forureining - meldeskjema for betongproduksjon",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - meldeskjema for betongproduksjon",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forureining - meldeskjema for fiskeforedlingsverksemder",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - meldeskjema for fiskeforedlingsverksemder",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forureining - meldeskjema for kjemisk og elektrolytisk overflatebehandling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - meldeskjema for kjemisk og elektrolytisk overflatebehandling",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forureining - meldeskjema for mellomstore forbrenningsanlegg",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - meldeskjema for mellomstore forbrenningsanlegg",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kap. 26 - fiskeforedlingsverksemder",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kap. 26 - fiskeforedlingsverksemder - nynorsk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kap. 26 – fiskeforedlingsbedrifter",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kap. 26 – fiskeforedlingsbedrifter - bokmål",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar - nynorsk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner - bokmål",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kapittel 24 - asfaltverk",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kapittel 24 - asfaltverk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kapittel 26 - fiskeforedlingsbedrifter",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kapittel 26 - fiskeforedlingsbedrifter",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kapittel 28 - kjemisk elektrolytisk overflatebehandling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kapittel 28 - kjemisk elektrolytisk overflatebehandling",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kapittel 30 - pukkverk",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kapittel 30 - pukkverk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema - kapittel 33 - betongproduksjon",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema - kapittel 33 - betongproduksjon",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema kap. 24 - asfaltverk",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema kap. 24 - asfaltverk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema kap. 26 - fiskeforedling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema kap. 26 - fiskeforedling",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema kap. 27 – forbrenningsanlegg",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema kap. 27 – forbrenningsanlegg",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema kap. 28 - kjemisk overflatebehandling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema kap. 28 - kjemisk overflatebehandling",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema kap. 29 - mekanisk overflatebehandling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema kap. 29 - mekanisk overflatebehandling",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema kap. 30: pukkverk",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema kap. 30: Pukkverk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema kap. 33 – betongverk",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema kap. 33 – betongverk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "meldeskjema kapittel - 29 - mekanisk overflatebehandling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Meldeskjema kapittel - 29 - mekanisk overflatebehandling",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter forurensningsforskriften kapittel 24",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter forurensningsforskriften kapittel 24",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter forurensningsforskriften kapittel 27",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter forurensningsforskriften kapittel 27",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter forurensningsforskriften kapittel 30",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter forurensningsforskriften kapittel 30",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter forurensningsforskriften kapittel 33",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter forurensningsforskriften kapittel 33",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter kapittel 24, asfaltverk",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter kapittel 24, asfaltverk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter kapittel 26, fiskeforedlingsbedrifter",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter kapittel 26, fiskeforedlingsbedrifter",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter kapittel 27, forbrenning av rene brensler",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter kapittel 27, forbrenning av rene brensler",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter kapittel 29, mekanisk overflatebehandling inkludert skipsverft",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter kapittel 29, mekanisk overflatebehandling inkludert skipsverft",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter kapittel 30 - pukk, grus, sand & singel",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter kapittel 30 - pukk, grus, sand & singel",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding etter kapittel 33 - fabrikkbetong, betongvarer og betongelementer",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding etter kapittel 33 - fabrikkbetong, betongvarer og betongelementer",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding, forurensningsforskriften kap. 24 - asfaltverk",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding, forurensningsforskriften kap. 24 - asfaltverk",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 mw",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 MW",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding, forurensningsforskriften kap. 33 - forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding, forurensningsforskriften kap. 33 - Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 53,
+   "antall_enheter": 7,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:tilsyn-forurensning",
+   "navn": "Tips, klage og tilsyn med forureining",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "tilsyn",
+   "malgruppe": "innbygger",
+   "formal": "Følgje opp ulovleg forureining.",
+   "resultat": "Tilsyn, pålegg.",
+   "hjemmel": "forurensningsloven § 48",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/03/13/6/nor",
+     "paragraf": "§ 48",
+     "status": "funnet",
+     "utdrag": "§ 48(forurensningsmyndighetens oppgaver)1Forurensningsmyndigheten skal føre tilsyn med den alminnelige forurensningssituasjon og med forurensninger fra de enkelte kilder. Forurensn"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "forureining – tips, bekymringsmelding eller klage",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forureining – tips, bekymringsmelding eller klage – nynorsk",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 48 første ledd"
+     ]
+    },
+    {
+     "klynge": "forurensning – tips, bekymringsmelding eller klage",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Forurensning – tips, bekymringsmelding eller klage – bokmål",
+     "hjemmel_rapport": [
+      "Forurensningsloven – forurl § 48 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 2,
+   "antall_enheter": 1,
+   "enheter": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:vassdrag-tiltak",
+   "navn": "Løyve til fysiske tiltak i vassdrag med anadrom laksefisk eller kreps",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Verne fiskebestandar.",
+   "resultat": "Løyve med vilkår.",
+   "hjemmel": "forskrift om fysiske tiltak i vassdrag § 1 tredje ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
+     "paragraf": "§ 1",
+     "status": "funnet",
+     "utdrag": "§ 1Forbud mot iverksettelse av tiltak i vassdrag1Uten tillatelse fra statsforvalteren eller fylkeskommunen er det forbudt å sette i verk: 1fysiske tiltak som medfører eller kan med"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "fysiske tiltak i vassdrag",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Fysiske tiltak i vassdrag",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "fysiske tiltak i vassdrag - søknadsskjema",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Fysiske tiltak i vassdrag - Søknadsskjema",
+     "hjemmel_rapport": [
+      "Forskrift om fysiske tiltak i vassdrag § 1"
+     ]
+    },
+    {
+     "klynge": "fysiske tiltak i vassdrag - søknad om tillatelse",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Fysiske tiltak i vassdrag - søknad om tillatelse",
+     "hjemmel_rapport": [
+      "Forskrift om fysiske tiltak i vassdrag § 1"
+     ]
+    },
+    {
+     "klynge": "vassdrag",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Vassdrag",
+     "hjemmel_rapport": [
+      "Forskrift om fysiske tiltak i vassdrag § 1"
+     ]
+    }
+   ],
+   "antall_skjema": 4,
+   "antall_enheter": 4,
+   "enheter": [
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:kantvegetasjon",
+   "navn": "Fritak frå kravet om kantvegetasjon langs vassdrag",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Avvege kantvegetasjon mot andre omsyn.",
+   "resultat": "Fritak; oppfølging, pålegg om retting og sanksjonar som handlingar.",
+   "hjemmel": "vannressursloven § 11 tredje ledd («vassdragsmyndigheten»); oppfølging, retting og sanksjonar etter delegering 05.12.2025 nr. 2429 (§ 35 nr. 9, §§ 53, 55, 59, 60, 60a, 60b)",
+   "sentralisert": null,
+   "merknad": "Delegeringa 2025/2429 dekkjer oppfølging og sanksjonar, ikkje fritaket etter § 11 tredje ledd. At statsforvaltaren er vassdragsmyndigheit for fritaket, er ikkje kontrollert (kgl.res. ikkje i korpuset).",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2000/11/24/82/nor",
+     "paragraf": "§ 11",
+     "status": "funnet",
+     "utdrag": "§ 11(kantvegetasjon)1Langs bredden av vassdrag med årssikker vannføring skal det opprettholdes et begrenset naturlig vegetasjonsbelte som motvirker avrenning og gir levested for pl"
+    }
+   ],
+   "hjemmel_usikker": true,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-03"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [
+    {
+     "klynge": "fritak fra kravet om opprettholdelse av vegetasjonsbelte langs vassdrag (hugst av kantvegetasjon)",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Fritak fra kravet om opprettholdelse av vegetasjonsbelte langs vassdrag (hugst av kantvegetasjon)",
+     "hjemmel_rapport": [
+      "Vannressursloven – vrl § 11 tredje ledd"
+     ]
+    },
+    {
+     "klynge": "hogst av kantvegetasjon langs vassdrag",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Hogst av kantvegetasjon langs vassdrag",
+     "hjemmel_rapport": [
+      "Vannressursloven – vrl § 11 tredje ledd"
+     ]
+    },
+    {
+     "klynge": "kantvegetasjon - søknadsskjema for fjerning av kantvegetasjon",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Kantvegetasjon - Søknadsskjema for fjerning av kantvegetasjon",
+     "hjemmel_rapport": [
+      "Vannressursloven – vrl § 11 tredje ledd"
+     ]
+    },
+    {
+     "klynge": "kantvegetasjon langs vassdrag",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Kantvegetasjon langs vassdrag",
+     "hjemmel_rapport": [
+      "Vannressursloven – vrl § 11 tredje ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 4,
+   "antall_enheter": 4,
+   "enheter": [
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:verneomrade",
+   "navn": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde)",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Avvege tiltak mot verneformålet.",
+   "resultat": "Dispensasjon med vilkår.",
+   "hjemmel": "naturmangfoldloven § 48; verneforskrifta for området",
+   "sentralisert": null,
+   "merknad": "Statsforvaltaren er forvaltningsmynde berre der verneforskrifta eller delegering seier det; elles nasjonalpark-/verneområdestyre.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2009/06/19/100/nor",
+     "paragraf": "§ 48",
+     "status": "funnet",
+     "utdrag": "§ 48(dispensasjon fra vernevedtak)1Forvaltningsmyndigheten kan gjøre unntak fra et vernevedtak dersom det ikke strider mot vernevedtakets formål og ikke kan påvirke verneverdiene n"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-15"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "omradeforskrift_kongen",
+    "hjemmel_lokal_forskrift": "Verneforskrift fastsett av Kongen for kvart område (naturmangfoldloven § 62), ikkje av statsforvaltaren.",
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "motorferdsel i verneområde - søknad",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Motorferdsel i verneområde - søknad",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:utenlandske-treslag",
+   "navn": "Løyve til utsetjing av utanlandske treslag",
+   "omrade": "Miljø / skog",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Hindre spreiing av framande treslag.",
+   "resultat": "Løyve.",
+   "hjemmel": "forskrift om utsetting av utenlandske treslag til skogbruksformål § 4 jf. delegering 26.06.2012 nr. 1493",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2012/05/25/460/nor",
+     "paragraf": "§ 4",
+     "status": "funnet",
+     "utdrag": "§ 4Ansvarlig myndighet og delegasjon1Miljødirektoratet er ansvarlig myndighet etter forskriften.2Miljødirektoratet kan delegere myndighet etter denne forskriften til statsforvalter"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [
+    {
+     "klynge": "løyve etter forskrift om utsetjing av utanlandske treslag",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Løyve etter forskrift om utsetjing av utanlandske treslag",
+     "hjemmel_rapport": [
+      "Skogbrukslova § 6 femte ledd"
+     ]
+    },
+    {
+     "klynge": "planting av fremmende treslag",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Planting av fremmende treslag",
+     "hjemmel_rapport": [
+      "Skogbrukslova § 6 fjerde ledd"
+     ]
+    },
+    {
+     "klynge": "søknad om utsetting av utenlandske treslag til skogbruksformål",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Søknad om utsetting av utenlandske treslag til skogbruksformål",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 3,
+   "antall_enheter": 4,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:laksefiske",
+   "navn": "Løyve til anna fiske etter anadrom laksefisk og til uttak av rømd oppdrettsfisk; lokale fiskereglar",
+   "omrade": "Miljø / fiske",
+   "art": "kompetanse",
+   "rolle": "melding",
+   "malgruppe": "innbygger",
+   "formal": "Regulere og registrere fiske etter laks, sjøaure og sjørøye.",
+   "resultat": "Registrering og fangstrapport.",
+   "hjemmel": "forskrift om fiske etter anadrome laksefisk i sjøen § 6; forskrift om fiske etter anadrome laksefisk i vassdrag § 5 og § 7",
+   "sentralisert": null,
+   "merknad": "Registrering av kilenot og lakseverp går no til Miljødirektoratet (forskrift 18.05.2026 nr. 859 § 3); skjema for registrering og fangst er flytte til sf:laksefiske-registrering (statleg).",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2021/03/15/797/nor",
+     "paragraf": "§ 6",
+     "status": "funnet",
+     "utdrag": "§ 6Annet fiske og uttak av rømt oppdrettsfisk i sjøen1I områder med stort innslag av rømt oppdrettsfisk av anadrome laksefisk, kan statsforvalteren, gjennom enkeltvedtak, gi tillat"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2021/03/15/798/nor",
+     "paragraf": "§ 5",
+     "status": "funnet",
+     "utdrag": "§ 5Annet fiske og uttak av av anadrome laksefisk i vassdrag1I områder med stort innslag av rømt oppdrettsfisk av anadrome laksefisk, kan statsforvalteren, gjennom enkeltvedtak, gi "
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2021/03/15/798/nor",
+     "paragraf": "§ 7",
+     "status": "funnet",
+     "utdrag": "§ 7Annen myndighet tillagt statsforvalteren1Statsforvalteren fastsetter grensen for anadrom strekning i det enkelte vassdrag, jf. lakse- og innlandsfiskloven § 31 første ledd, boks"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-04"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_mulig",
+    "hjemmel_lokal_forskrift": "Statsforvaltaren fastset anadrom strekning, reglar for innlandsfisk på anadrom strekning og fredingssoner (vassdragsforskrifta § 7).",
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "fisketillatelse",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Fisketillatelse",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 1,
+   "enheter": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:rovvilt-erstatning",
+   "navn": "Erstatning for husdyr og tamrein drepne av freda rovvilt",
+   "omrade": "Miljø / landbruk",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Kompensere tap.",
+   "resultat": "Erstatning.",
+   "hjemmel": "forskrift om erstatning når husdyr blir drept eller skadet av rovvilt § 15; forskrift om erstatning for tamrein § 13",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2014/05/30/677/nor",
+     "paragraf": "§ 15",
+     "status": "funnet",
+     "utdrag": "§ 15Om søknad1Søknad om erstatning skal fremmes elektronisk gjennom Elektronisk søknadssenter senest 1. november i tapsåret.2Statsforvalteren behandler søknadene og utbetaler ersta"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2001/05/04/468/nor",
+     "paragraf": "§ 13",
+     "status": "funnet",
+     "utdrag": "§ 13Administrative bestemmelser1Søknad om erstatning skal fremmes elektronisk gjennom Elektronisk søknadssenter hos Miljødirektoratet.2Frist for innlevering av søknad om erstatning"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "rovvilt, erstatning for sau drepne av freda rovvilt",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Rovvilt, erstatning for sau drepne av freda rovvilt",
+     "hjemmel_rapport": [
+      "Forskrift om rovvilterstatning for husdyr § 3 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:rovvilt-ftt",
+   "navn": "Tilskot til førebyggjande og konfliktdempande tiltak mot rovviltskadar",
+   "omrade": "Miljø / landbruk",
+   "art": "plikt",
+   "rolle": "tilskudd",
+   "malgruppe": "innbygger",
+   "formal": "Redusere tap og konfliktar.",
+   "resultat": "Tilskot.",
+   "hjemmel": "forskrift om tilskudd til forebyggende tiltak mot rovviltskader og konfliktdempende tiltak § 10, § 13",
+   "sentralisert": null,
+   "merknad": "Regionale prioriteringar etter forvaltningsplanen til rovviltnemnda.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor",
+     "paragraf": "§ 10",
+     "status": "funnet",
+     "utdrag": "§ 10Krav til søknaden1Søknad om tilskudd skal leveres i Miljødirektoratets elektroniske søknadssenter. Søknadsfristen er 1. februar. Statsforvalteren kan i enkelte tilfeller utsett"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/12/12/3074/nor",
+     "paragraf": "§ 13",
+     "status": "funnet",
+     "utdrag": "§ 13Behandling av søknad om tilskudd1Statsforvalteren/Miljødirektoratet avgjør søknaden etter en faglig skjønnsmessig vurdering. I vurderingen skal det sikres at tiltaket er i sams"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "rovvilt, akutte førebyggjande tiltak mot rovviltskadar",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Rovvilt, akutte førebyggjande tiltak mot rovviltskadar",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "rovvilt, førebyggjande tiltak mot rovviltskadar",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Rovvilt, førebyggjande tiltak mot rovviltskadar",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "rovvilt, konfliktdempande tiltak",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Rovvilt, konfliktdempande tiltak",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 3,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:skadefelling",
+   "navn": "Skadefelling av rovvilt (iverksetjing)",
+   "omrade": "Miljø",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Avgrense skade frå rovvilt.",
+   "resultat": "Vedtak om skadefelling.",
+   "hjemmel": "forskrift om forvaltning av rovvilt § 9",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2005/03/18/242/nor",
+     "paragraf": "§ 9",
+     "status": "funnet",
+     "utdrag": "§ 9Statsforvalterens myndighet til iverksetting av betinget skadefelling1Statsforvalteren kan av eget tiltak eller etter søknad fatte vedtak om iverksetting av felling for å forhin"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-10"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:tilskudd-natur",
+   "navn": "Tilskot til tiltak for å ta vare på natur og til vassmiljøtiltak (kalking)",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "tilskudd",
+   "malgruppe": "innbygger",
+   "formal": "Statleg tilskot til naturtiltak.",
+   "resultat": "Tilskot.",
+   "hjemmel": "forskrift om tilskudd til tiltak for å ivareta natur § 8; forskrift om tilskudd til vannmiljøtiltak § 7",
+   "sentralisert": null,
+   "merknad": "Forskrifta om vassmiljøtiltak er ikkje kontrollert i korpuset.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/10/04/2408/nor",
+     "paragraf": "§ 8",
+     "status": "funnet",
+     "utdrag": "§ 8Behandling av søknad om tilskudd1Miljødirektoratet og statsforvalter gir tilskudd i samsvar med Klima- og miljødepartementets årlige budsjettproposisjon.2Miljødirektoratet og st"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "grunntilskudd til autoriserte besøkssentre for natur",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Grunntilskudd til autoriserte besøkssentre for natur",
+     "hjemmel_rapport": [
+      "Forskrift om tilskudd til besøkssenter for natur § 3"
+     ]
+    },
+    {
+     "klynge": "tilskot til naturforvaltningstiltak",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Tilskot til naturforvaltningstiltak",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "tilskot til tiltak for å ta vare på naturen",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Tilskot til tiltak for å ta vare på naturen",
+     "hjemmel_rapport": [
+      "Forskrift om tilskudd til tiltak for å ivareta natur § 8"
+     ]
+    },
+    {
+     "klynge": "vassmiljø, kalking og anadrome laksefisk",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Vassmiljø, kalking og anadrome laksefisk",
+     "hjemmel_rapport": [
+      "Forskrift om tilskudd til vannmiljøtiltak, kalking og anadrom laksefisk § 7"
+     ]
+    }
+   ],
+   "antall_skjema": 4,
+   "antall_enheter": 3,
+   "enheter": [
+    "MILJØDIREKTORATET",
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:produksjonssvikt",
+   "navn": "Tilskot ved produksjonssvikt i plante- og honningproduksjon",
+   "omrade": "Landbruk",
+   "art": "plikt",
+   "rolle": "tilskudd",
+   "malgruppe": "virksomhet",
+   "formal": "Kompensere avlingssvikt.",
+   "resultat": "Tilskot.",
+   "hjemmel": "forskrift om tilskudd ved produksjonssvikt i plante- og honningproduksjon § 11",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2012/01/17/56/nor",
+     "paragraf": "§ 11",
+     "status": "funnet",
+     "utdrag": "§ 11Administrasjon, klage og dispensasjon1Vedtak om tilskudd fattes av statsforvalteren. Kommunen skal gi en uttalelse til søknaden før saken oversendes statsforvalteren.2Statsforv"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "tilskot ved produksjonssvikt",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Tilskot ved produksjonssvikt",
+     "hjemmel_rapport": [
+      "Forskrift om tilskudd ved produksjonssvikt i plante- og honningproduksjon § 5"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 2,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:skogfond",
+   "navn": "Rentemidlar frå skogfondet",
+   "omrade": "Landbruk",
+   "art": "plikt",
+   "rolle": "tilskudd",
+   "malgruppe": "virksomhet",
+   "formal": "Forvalte skogfondet og fordele rentemidlar.",
+   "resultat": "Innkrevjing, utbetaling, tilskot av rentemidlar.",
+   "hjemmel": "forskrift om skogfond o.a. § 8, § 14",
+   "sentralisert": null,
+   "merknad": "Innbetaling (forskrift § 8) er administrasjon; godkjenning av bruk og utbetaling er kommunen sitt vedtak (§ 11, § 12). Rentemidlane er handsama her som SF-tilskot; heimelen er ikkje endeleg vurdert.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor",
+     "paragraf": "§ 8",
+     "status": "funnet",
+     "utdrag": "§ 8Nærmare om innbetaling til skogfond1Kjøparar som etter § 7 skal innbetale til skogfond skal gi seljar melding om beløpet som vil bli innbetalt samtidig som seljar får oppgjer. B"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor",
+     "paragraf": "§ 14",
+     "status": "funnet",
+     "utdrag": "§ 14Bruk av rentene av skogfond1Skogeigaren har ikkje krav på renter av inneståande beløp på skogfondet, jf. § 16 i skogbrukslova.2Departementet eller den det gir fullmakt skal kva"
+    }
+   ],
+   "hjemmel_usikker": true,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-13"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "rentemidlar skogfond - søknad",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Rentemidlar skogfond - søknad",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "skogfondssystemet",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Skogfondssystemet",
+     "hjemmel_rapport": [
+      "Forskrift om skogfond o.a. § 12 første ledd"
+     ]
+    }
+   ],
+   "antall_skjema": 2,
+   "antall_enheter": 3,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "kommune"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:siidaandel",
+   "navn": "Siidaandel: etablering, overføring og avvikling",
+   "omrade": "Reindrift",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "virksomhet",
+   "formal": "Regulere reindrifta sine einingar.",
+   "resultat": "Godkjenning, dispensasjon.",
+   "hjemmel": "reindriftsloven § 11, § 15, § 16",
+   "sentralisert": "Embeta i reinbeiteområda (Troms og Finnmark, Nordland, Trøndelag)",
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2007/06/15/40/nor",
+     "paragraf": "§ 11",
+     "status": "funnet",
+     "utdrag": "§ 11Etablering av siidaandel1Driftsenhet som ved lovens ikrafttredelse er registrert hos statsforvalteren, anses som siidaandel i forhold til reglene i denne lov. Den som ved loven"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2007/06/15/40/nor",
+     "paragraf": "§ 15",
+     "status": "funnet",
+     "utdrag": "§ 15Overføring av ansvaret som leder av siidaandel1Er sideordnet rekrutteringsandel ikke etablert, kan lederen av en siidaandel overføre lederansvaret til sin ektefelle eller sambo"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "reindrift, overføring av siidaandel",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Reindrift, overføring av siidaandel",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:reindriftsmelding",
+   "navn": "Melding om reindrift",
+   "omrade": "Reindrift",
+   "art": "plikt",
+   "rolle": "melding",
+   "malgruppe": "virksomhet",
+   "formal": "Årleg oversikt over reintal og drift.",
+   "resultat": "Registrert melding.",
+   "hjemmel": "forskrift om melding om reindrift § 4, § 5",
+   "sentralisert": "Embeta i reinbeiteområda",
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2023/12/19/2180/nor",
+     "paragraf": "§ 4",
+     "status": "funnet",
+     "utdrag": "§ 4Særskilte krav til siidaandelenes reindriftsmelding1Personer som har eget reinmerke, og som i samsvar med reindriftsloven § 10 annet ledd er en del av siidaandelen, skal føres o"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [
+    {
+     "klynge": "melding om reindrift",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Melding om reindrift",
+     "hjemmel_rapport": [
+      "Reindriftsloven § 18"
+     ]
+    }
+   ],
+   "antall_skjema": 1,
+   "antall_enheter": 1,
+   "enheter": [
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:rmp-forskrift",
+   "navn": "Regional forskrift om regionale miljøtilskot i jordbruket",
+   "omrade": "Landbruk",
+   "art": "intern",
+   "rolle": "styring",
+   "malgruppe": "innbygger",
+   "formal": "Fastsetje regionale tiltak og satsar.",
+   "resultat": "Regional forskrift (kvart embete).",
+   "hjemmel": "jordlova § 18 jf. delegering til statsforvaltaren (forskrift 23.11.2018 nr. 1751)",
+   "sentralisert": null,
+   "merknad": "Søknadene blir avgjorde av kommunen (kommunemaster); statsforvaltaren gir forskrifta og er klageinstans. Hovudkjelde til regional variasjon.",
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
+     "paragraf": "§ 18",
+     "status": "funnet",
+     "utdrag": "§ 18Føresegner om tilskot1Etter retningsliner fastsett av Stortinget, kan departementet fastsetja føresegner om fordeling og vilkår for utbetaling og formidling av tilskot etter jo"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "intern",
+   "jurist_funn": [
+    "SF-07"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "lokal_forskrift_pakrevd",
+    "hjemmel_lokal_forskrift": "regional forskrift per embete",
+    "lokal_pris": null
+   },
+   "myndighetskilde": "delegert_statlig",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:aktorplikter",
+   "navn": "Aktørplikter og generelle skjema (fullmakt, melding, varsling, klage etter fvl.)",
+   "omrade": "Felles",
+   "art": "aktorplikt",
+   "rolle": "styring",
+   "malgruppe": "innbygger",
+   "formal": "-",
+   "resultat": "-",
+   "hjemmel": "forvaltningsloven § 12, § 28; aml. § 2 A",
+   "sentralisert": null,
+   "merknad": "Ikkje mastertenester.",
+   "hjemmel_kontroll": [],
+   "hjemmel_usikker": true,
+   "pliktart": "aktorplikt",
+   "jurist_funn": [],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "klage på forvaltningsvedtak",
+     "skjema": 2,
+     "enheter": 1,
+     "eksempel": "Klage på forvaltningsvedtak",
+     "hjemmel_rapport": [
+      "Forvaltningsloven – fvl § 32 første ledd"
+     ]
+    },
+    {
+     "klynge": "fullmakt",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Fullmakt",
+     "hjemmel_rapport": [
+      "Forvaltningsloven – fvl § 12"
+     ]
+    },
+    {
+     "klynge": "meld fra om kritikkverdig forhold",
+     "skjema": 1,
+     "enheter": 7,
+     "eksempel": "Meld fra om kritikkverdig forhold",
+     "hjemmel_rapport": [
+      "Arbeidsmiljøloven – aml § 2"
+     ]
+    },
+    {
+     "klynge": "meld frå om kritikkverdig forhold",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Meld frå om kritikkverdig forhold",
+     "hjemmel_rapport": [
+      "Arbeidsmiljøloven – aml § 2"
+     ]
+    },
+    {
+     "klynge": "melding frå bedrift/organisasjon til statsforvaltaren",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Melding frå bedrift/organisasjon til Statsforvaltaren",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "melding frå privatperson til statsforvaltaren",
+     "skjema": 1,
+     "enheter": 2,
+     "eksempel": "Melding frå privatperson til Statsforvaltaren",
+     "hjemmel_rapport": []
+    },
+    {
+     "klynge": "skjema for fullmakt",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Skjema for fullmakt",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 8,
+   "antall_enheter": 9,
+   "enheter": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:laksefiske-registrering",
+   "navn": "Registrering av reiskap og fangstoppgåve for anadrom laksefisk (statleg, Miljødirektoratet)",
+   "omrade": "Miljø / fiske",
+   "art": "statlig",
+   "rolle": "melding",
+   "malgruppe": "innbygger",
+   "formal": "Registrere og følgje opp fiske.",
+   "resultat": "Registrering og fangstrapport.",
+   "hjemmel": "lakse- og innlandsfiskloven § 43, § 44; forskrift 18.05.2026 nr. 859 § 3",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1992/05/15/47/nor",
+     "paragraf": "§ 43",
+     "status": "funnet",
+     "utdrag": "§ 43Registrering1Den som i sjø eller vassdrag fisker anadrome laksefisk med andre redskap enn stang, håndsnøre, dorg og oter, plikter å registrere redskapet før fisket tar til. Er "
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2026/05/18/859/nor",
+     "paragraf": "§ 3",
+     "status": "funnet",
+     "utdrag": "§ 3Registreringsplikt ved fiske med kilenot og lakseverp1Den som skal fiske etter anadrome laksefisk med kilenot eller lakseverp i sjøen, skal, seinest 15. mai det året vedkommende"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "statlig",
+   "jurist_funn": [
+    "SF-04"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [
+    {
+     "klynge": "elvefiske",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Elvefiske",
+     "hjemmel_rapport": [
+      "Lakse- og innlandsfiskloven – laksfl § 44"
+     ]
+    },
+    {
+     "klynge": "rapporteringsskjema elvefangst",
+     "skjema": 1,
+     "enheter": 1,
+     "eksempel": "Rapporteringsskjema elvefangst",
+     "hjemmel_rapport": [
+      "Vannressursloven – vrl § 54 første ledd"
+     ]
+    },
+    {
+     "klynge": "sjølaksefiske",
+     "skjema": 1,
+     "enheter": 9,
+     "eksempel": "Sjølaksefiske",
+     "hjemmel_rapport": []
+    }
+   ],
+   "antall_skjema": 3,
+   "antall_enheter": 10,
+   "enheter": [
+    "MILJØDIREKTORATET",
+    "STATSFORVALTAREN I MØRE OG ROMSDAL",
+    "STATSFORVALTAREN I VESTLAND",
+    "STATSFORVALTEREN I AGDER",
+    "STATSFORVALTEREN I INNLANDET",
+    "STATSFORVALTEREN I NORDLAND",
+    "STATSFORVALTEREN I TROMS OG FINNMARK",
+    "STATSFORVALTEREN I TRØNDELAG",
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:ekteskap-slekt",
+   "navn": "Samtykke til ekteskap mellom nære slektningar",
+   "omrade": "Familie",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Opne for ekteskap der lova krev særskilt løyve.",
+   "resultat": "Løyve/samtykke eller avslag.",
+   "hjemmel": "ekteskapsloven § 3",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 3",
+     "status": "funnet",
+     "utdrag": "§ 3Forbud mot ekteskap mellom nære slektninger.1Ekteskap kan ikke inngås mellom slektninger i rett opp- eller nedstigende linje eller mellom søsken. Ekteskap kan heller ikke inngås"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-08"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:ekteskap-tidlegare",
+   "navn": "Løyve til ekteskap når tidlegare ekteskap ikkje er oppløyst i Noreg",
+   "omrade": "Familie",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Opne for ekteskap der lova krev særskilt løyve.",
+   "resultat": "Løyve/samtykke eller avslag.",
+   "hjemmel": "ekteskapsloven § 4",
+   "sentralisert": "Utpeikte embete (departementet fastset, § 4)",
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 4",
+     "status": "funnet",
+     "utdrag": "§ 4Forbud mot ekteskap når tidligere ekteskap består.1Ingen kan inngå ekteskap så lenge et tidligere ekteskap eller registrert partnerskap består.2Når et ekteskap inngått etter ute"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-08"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:ekteskap-forlovarar",
+   "navn": "Samtykke til ekteskap utan forlovarar",
+   "omrade": "Familie",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Opne for ekteskap der lova krev særskilt løyve.",
+   "resultat": "Løyve/samtykke eller avslag.",
+   "hjemmel": "ekteskapsloven § 7",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 7",
+     "status": "funnet",
+     "utdrag": "§ 7Bevis for at ekteskapsvilkårene er oppfylt.1Til bruk for prøvingen av om ekteskapvilkårene er oppfylt, skal brudefolkene skaffe følgende bevis: 1Hver av dem skal legge fram føds"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "SF-08"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-provingsattest",
+   "navn": "Klage over nekta prøvingsattest",
+   "omrade": "Familie",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve nekta prøving av ekteskapsvilkåra.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "ekteskapsloven § 10 andre ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 10",
+     "status": "funnet",
+     "utdrag": "§ 10Attest om at ekteskapsvilkårene er prøvet.1Har folkeregistermyndigheten eller norsk utenrikstjenesteansatt funnet at brudefolkene fyller ekteskapsvilkårene etter loven, og det "
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-08"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-gravplass",
+   "navn": "Klage over vedtak frå gravplassmyndigheita (feste, gravminne m.m.)",
+   "omrade": "Gravferd",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve gravplassmyndigheita sine enkeltvedtak.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "gravplassloven § 24 første ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
+     "paragraf": "§ 24",
+     "status": "funnet",
+     "utdrag": "§ 24Klageadgang1Enkeltvedtak som er truffet av gravplassmyndigheten eller kommunen etter loven eller etter regler i medhold av loven, kan påklages til statsforvalteren.2Enkeltvedta"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-11",
+    "MANGEL-SF13"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:skogfond-fritak",
+   "navn": "Fritak frå skogfondsplikt",
+   "omrade": "Landbruk",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "virksomhet",
+   "formal": "Unnta skogeigar frå plikta til avsetjing.",
+   "resultat": "Vedtak om fritak.",
+   "hjemmel": "skogbrukslova § 14",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
+     "paragraf": "§ 14",
+     "status": "funnet",
+     "utdrag": "§ 14Innbetaling til skogfond1Skogfond er ei tvungen fondsavsetjing som skal gi skogeigaren eit betre grunnlag for å finansiere tiltak med sikte på ei berekraftig forvaltning av sko"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "SF-13"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:foreldreavtale-tvangskraft",
+   "navn": "Tvangskraft for foreldreavtale om foreldreansvar, bustad og samvær",
+   "omrade": "Familie",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Gi foreldreavtalen same tvangskraft som ei avgjerd.",
+   "resultat": "Vedtak om tvangskraft.",
+   "hjemmel": "barnelova (1981) § 55; ny barnelova (2025) § 14-1",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/04/08/7/nor",
+     "paragraf": "§ 55",
+     "status": "funnet",
+     "utdrag": "§ 55Vedtak om tvangskraft for avtaler1Når begge foreldra ber om det, kan statsforvaltaren fastsetje at ei skriftleg avtale om foreldreansvar, bustad og samvær skal kunne tvangsfull"
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2025/06/20/40/nor",
+     "paragraf": "§ 14-1",
+     "status": "funnet",
+     "utdrag": "§ 14-1Vedtak om tvangskraft for avtalar1Når begge foreldra ber om det, kan statsforvaltaren vedta at ein skriftleg avtale om foreldreansvar, bustad og samvær skal få tvangskraft. B"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-opplysningsrett",
+   "navn": "Klage over avslag på opplysningar om barnet",
+   "omrade": "Familie",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Sikre opplysningsretten til forelder utan foreldreansvar.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "barnelova (1981) § 47 andre ledd; ny barnelova (2025) § 6-12",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1981/04/08/7/nor",
+     "paragraf": "§ 47",
+     "status": "funnet",
+     "utdrag": "§ 47Rett til opplysningar om barnet1Foreldre som har foreldreansvar, har rett til opplysningar om barnet når dei bed om det. Har den eine av foreldra foreldreansvaret aleine, skal "
+    },
+    {
+     "eli": "https://lovdata.no/eli/lov/2025/06/20/40/nor",
+     "paragraf": "§ 6-12",
+     "status": "funnet",
+     "utdrag": "§ 6-12Rett til opplysningar om barnet1Personar med foreldreansvar har etter førespurnad rett til opplysningar om barnet. Har den eine av foreldra foreldreansvaret aleine, skal denn"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-tannhelse",
+   "navn": "Klage over vedtak i den offentlege tannhelsetenesta",
+   "omrade": "Helse",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve avgjerder om rett til tannhelsehjelp.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "tannhelsetjenesteloven § 2-3",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1983/06/03/54/nor",
+     "paragraf": "§ 2-3",
+     "status": "funnet",
+     "utdrag": "§ 2-3(Klage)1Den som ikke får den hjelp som er bestemt i denne lov og godkjent plan, kan klage til det organ fylkeskommunen bestemmer. Går avgjørelsen klageren imot eller avvises k"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-avkjorsel-riksveg",
+   "navn": "Klage i avkøyrslesaker for riksveg",
+   "omrade": "Samferdsel",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve vedtak om avkøyrsle frå riksveg.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "veglova § 11 tredje ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
+     "paragraf": "§ 11",
+     "status": "funnet",
+     "utdrag": "§ 111For forvaltningsavgjerder etter denne lova gjeld reglane i forvaltningslova.2Vegdirektoratet er klageinstans for vedtak gjort av eit statleg utbyggingsselskap for veg dersom i"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-integrering",
+   "navn": "Klage over vedtak etter integreringslova",
+   "omrade": "Integrering",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve kommunen sine vedtak om introduksjonsprogram og opplæring.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "integreringsloven § 47",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/2020/11/06/127/nor",
+     "paragraf": "§ 47",
+     "status": "funnet",
+     "utdrag": "§ 47Klage1Enkeltvedtak truffet etter loven kan påklages til statsforvalteren.2Statsforvalteren kan prøve alle sider av vedtaket. Når det gjelder prøvingen av det frie skjønn, kan s"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:fritak-framandsprak",
+   "navn": "Fritak frå vurdering med karakter i framandspråk",
+   "omrade": "Opplæring",
+   "art": "plikt",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Fritak for elevar som oppfyller vilkåra.",
+   "resultat": "Vedtak om fritak.",
+   "hjemmel": "opplæringsforskrifta § 9-22 tredje ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "paragraf": "§ 9-22",
+     "status": "funnet",
+     "utdrag": "§ 9-22Fritak frå vurdering med karakter i framandspråk i vidaregåande opplæring1Ein elev eller tidlegare elev på studieførebuande utdanningsprogram har rett til fritak frå vurderin"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:eksamen-utland",
+   "navn": "Skriftleg eksamen i utlandet for elevar og privatistar",
+   "omrade": "Opplæring",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Opne for eksamen utanfor Noreg.",
+   "resultat": "Løyve.",
+   "hjemmel": "opplæringsforskrifta § 9-35",
+   "sentralisert": "Statsforvaltaren i Agder (§ 9-35)",
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
+     "paragraf": "§ 9-35",
+     "status": "funnet",
+     "utdrag": "§ 9-35Eksamen i utlandet for elevar og privatistar i vidaregåande opplæring1Elevar og privatistar i vidaregåande opplæring kan søkje Statsforvaltaren i Agder om å få avleggje skrif"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:ugyldig-ekteskap-godkjenning",
+   "navn": "Godkjenning av ugyldig ekteskap som gyldig",
+   "omrade": "Familie",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Reparere ekteskap inngått i strid med vilkåra.",
+   "resultat": "Vedtak.",
+   "hjemmel": "ekteskapsloven § 16 andre ledd",
+   "sentralisert": "Utpeikte embete (departementet fastset, § 16)",
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+     "paragraf": "§ 16",
+     "status": "funnet",
+     "utdrag": "§ 16Ugyldighet.1Ekteskap er ikke inngått dersom bestemmelsene i § 11 første ledd, jf. § 12, ikke er overholdt. Det samme gjelder dersom ekteskapet ble inngått uten at det forelå gy"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:utsetting-fisk",
+   "navn": "Løyve til utsetjing av anadrom laksefisk og andre ferskvassorganismar",
+   "omrade": "Miljø / fiske",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Hindre spreiing av sjukdom og genetisk påverknad.",
+   "resultat": "Løyve.",
+   "hjemmel": "forskrift om utsetting av fisk § 2 tredje ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/1993/11/11/1020/nor",
+     "paragraf": "§ 2",
+     "status": "funnet",
+     "utdrag": "§ 2Tillatelse til utsetting i vassdrag for kultiveringsformål1Uten særskilt tillatelse er det forbudt å sette ut fisk eller andre ferskvannsorganismer for kultiveringsformål. Forbu"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:innlandsfisk-loyve",
+   "navn": "Løyve til fiske etter gjørs, asp, flire og edelkreps og uttak til vitskaplege formål",
+   "omrade": "Miljø / fiske",
+   "art": "kompetanse",
+   "rolle": "myndighetsutovelse",
+   "malgruppe": "innbygger",
+   "formal": "Regulere fiske etter sårbare artar.",
+   "resultat": "Løyve.",
+   "hjemmel": "innlandsfiskeforskriften § 3 andre ledd, § 5",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2009/06/26/851/nor",
+     "paragraf": "§ 3",
+     "status": "funnet",
+     "utdrag": "§ 3Fiske etter andre arter1Miljødirektoratet kan tillate fiske og fangst av andre arter i samsvar med vilkårene angitt i naturmangfoldloven § 16 tredje og fjerde ledd.2Statsforvalt"
+    },
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2009/06/26/851/nor",
+     "paragraf": "§ 5",
+     "status": "funnet",
+     "utdrag": "§ 5Særskilt uttak av fisk1Miljødirektoratet kan tillate uttak av fisk i samsvar med naturmangfoldloven § 18. Fylkeskommunen kan gi tillatelse til uttak av fisk til vitenskapelige f"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "kompetanse",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": true,
+   "teller_som_lovpalagt_tjeneste": false,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "forskrift_tillagt",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  },
+  {
+   "id": "sf:klage-friluftsliv",
+   "navn": "Klage over kommunale vedtak etter friluftslova",
+   "omrade": "Miljø",
+   "art": "plikt",
+   "rolle": "klageinstans",
+   "malgruppe": "innbygger",
+   "formal": "Overprøve vedtak om ferdsel, stengsel og opphald.",
+   "resultat": "Klagevedtak.",
+   "hjemmel": "friluftsloven § 24 andre ledd",
+   "sentralisert": null,
+   "merknad": null,
+   "hjemmel_kontroll": [
+    {
+     "eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor",
+     "paragraf": "§ 24",
+     "status": "funnet",
+     "utdrag": "§ 24(Forholdet til forvaltningsloven, herunder om kunngjøring og klage)1Når ikke annet er bestemt, gjelder forvaltningsloven for behandling av saker etter denne lov.2For behandling"
+    }
+   ],
+   "hjemmel_usikker": false,
+   "pliktart": "plikt",
+   "jurist_funn": [
+    "MANGEL-SF"
+   ],
+   "teller_som_kompetansetjeneste": false,
+   "teller_som_lovpalagt_tjeneste": true,
+   "lokal_variasjon": {
+    "niva": "nasjonalt_lik",
+    "hjemmel_lokal_forskrift": null,
+    "lokal_pris": null
+   },
+   "myndighetskilde": "lov_direkte",
+   "skjemaklynger": [],
+   "antall_skjema": 0,
+   "antall_enheter": 0,
+   "enheter": [],
+   "ytre_lister": {}
+  }
+ ],
+ "tilleggstyper": [
+  {
+   "id": "sf-t:tilskudd-kommune",
+   "navn": "Statlege tilskot til kommunar og prosjekt (barnevern, helse, rus, kompetanse, skjønnsmidlar)",
+   "ikke_lovpalagt": true,
+   "antall_skjema": 8,
+   "antall_enheter": 10,
+   "eksempler": [
+    "Barnevern - rapportering på stimuleringsmidlar til gjennomføring av utviklingsprosjekt",
+    "Barnevern - stimuleringsmidlar til gjennomføring av utviklingsprosjekt - søknad",
+    "Kompetanse- og tenesteutviklingstilskot - søknad",
+    "Kompetanse- og tenesteutviklingstilskot – rapportering",
+    "Prosjektskjønn",
+    "Stimuleringsmidlar til utviklingsprosjekt - barnevern - rapportering",
+    "Tilskotsordningar på landbruksområdet",
+    "Vidareutdanning under skuleutvikling"
+   ]
+  },
+  {
+   "id": "sf-t:landbrukstilskudd",
+   "navn": "Landbrukstilskot der kommunen gjer vedtaket (statsforvaltaren informerer)",
+   "ikke_lovpalagt": true,
+   "antall_skjema": 8,
+   "antall_enheter": 11,
+   "eksempler": [
+    "Regionalt miljøtilskot",
+    "Skogskader",
+    "Spreieareal for husdyrgjødsel",
+    "Tilskot til avløysing ved sjukdom og fødsel m.m. (NN)",
+    "Tilskot til drift av beitelag (organisert beitebruk)",
+    "Tilskudd til avløsning ved sykdom og fødsel m.m. (BM)",
+    "Utgreiings- og tilretteleggingstiltak",
+    "Vilttiltak"
+   ]
+  }
+ ],
+ "ikke_tjeneste_skjema": [
+  "Brukartilgang til Landbruksdirektoratet sine fagsystem",
+  "Evaluering av turnustjeneste for kandidat i fysioterapi",
+  "Godtgjering til ekstern mottakar",
+  "Godtgjering til eksterne, registrer ny brukar",
+  "Opplæring til barn og unge som søker opphold i Norge",
+  "Rettssikkerhet ved bruk av tvang og makt overfor enkelte personer med psykisk utviklingshemming",
+  "Sensitive arter - Innmelding av behov",
+  "Sikkerhetserklæring - Beredskap",
+  "Tvang kapittel 9: Signeringsprotokoll veiledning og trening",
+  "Tvang kapittel 9: skjema for deltakelse, veiledning og opptrening",
+  "Verjegodtgjersle via DFØ-portalen"
+ ],
+ "skjema_feil_gruppe": [
+  {
+   "navn": "Snøskuterløyper",
+   "aktorer": [
+    "STATSFORVALTEREN I TROMS OG FINNMARK"
+   ]
+  }
+ ],
+ "ikke_plassert": [
+  {
+   "navn": "Fritak for å dokumentere skifte i forbindelse med dødsfall",
+   "tema": "Folk og samfunn",
+   "art": "myndighetsutovelse"
+  }
+ ]
+}

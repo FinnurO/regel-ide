@@ -1,0 +1,30 @@
+{
+ "agent": "byggesaken (etter måling 3, enige feil)",
+ "kontrollert": 4,
+ "rettinger": [
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Begge måleagentene i måling 3: samtykket gjelder trolig sakkyndig vurdering for individuelt tilrettelagt opplæring (oppll. § 11-7 tredje ledd), ikke tilrettelegging etter §§ 11-4 og 11-5. Navnet avgjør ikke saken."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "refusjon av reisepenger og periodekort",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Begge måleagentene i måling 3: kan være skyssgodtgjøring for elever (oppll. § 9-1) eller refusjon til passasjerer, ikke yrkestransportlova § 22."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "nettundervisning ved trysil videregående skole",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Begge måleagentene i måling 3: uklart om det er inntak eller påmelding til enkeltfag på nett."
+  }
+ ],
+ "uklarheter": [
+  "Tilskudd til avløsning ved sykdom og fødsel: kommunen treffer vedtaket (forskriften § 9), og statsforvalteren er klageinstans. Skjemaet står under tilleggstypen for landbrukstilskudd der kommunen treffer vedtaket, som var laget for slike skjema, men begge måleagentene regner det som feil myndighet. Et menneske må avgjøre om tilleggstypen skal finnes."
+ ]
+}

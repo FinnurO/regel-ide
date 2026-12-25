@@ -3508,4 +3508,6 @@ export interface KommunensTjenesterDto {
   lovpalagteMastere: number;
   lovpalagteUtenInstans: number;
   tjenester: KommunensTjenesteDto[];
+  /** [Ny, docs/42] Forvaltningsnivået virksomheten har mastere for (kommune, fylkeskommune, statsforvalter), ellers null. */
+  gruppe?: string | null;
 }
