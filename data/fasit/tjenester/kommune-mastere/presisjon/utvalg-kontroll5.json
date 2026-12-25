@@ -1,0 +1,122 @@
+{
+ "fro": null,
+ "n": 6,
+ "populasjon": 6,
+ "populasjon_beskrivelse": "Kontrollmåling, ikke tilfeldig: kommunemasterne som er rettet etter en måling og ikke målt på nytt.",
+ "utvalg": [
+  {
+   "id": "bolig-tilskudd",
+   "gruppe": "kommune",
+   "navn": "Tilskudd til etablering og tilpasning av bolig",
+   "omrade": "Bolig",
+   "pliktart": "kompetanse",
+   "hjemmel": "bustøttelova § 14, § 15",
+   "formal": "Hjelpe vanskeligstilte å etablere seg eller tilpasse boligen.",
+   "resultat": "Tilskudd.",
+   "malgruppe": [
+    "Vanskeligstilte og personer med funksjonsnedsettelse"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen avgjør om det skal gis tilskudd og hvor stort det skal være, innenfor rammen fra Husbanken og egne prioriteringer (Husbankens veiledere; ingen rettskrav).",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "ho-skolehelse",
+   "gruppe": "kommune",
+   "navn": "Skolehelsetjeneste og helsestasjon for ungdom",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten",
+   "formal": "Fremme helse hos skoleelever og ungdom.",
+   "resultat": "Lavterskeltilbud i skolen og for ungdom.",
+   "malgruppe": [
+    "Elever og ungdom til 20 år"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Omfanget av skolehelsetjenesten og helsestasjon for ungdom innenfor «nødvendige» og forsvarlige tjenester fastsetter kommunen (hol § 3-1 første ledd, § 3-2 første ledd nr. 1); innholdet er bundet av forskrift om helsestasjons- og skolehelsetjenesten § 5 og § 6",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-konsesjon",
+   "gruppe": "kommune",
+   "navn": "Konsesjon og boplikt",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 fjerde ledd, § 12; forskrift om konsesjonsfrihet § 4",
+   "formal": "Verne landbrukets produksjonsarealer og sikre eier- og bruksforhold som er mest gagnlige for samfunnet (konsesjonsloven § 1).",
+   "resultat": "Konsesjon eller fritak fra boplikt.",
+   "malgruppe": [
+    "Erververe av eiendom"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Ved konsesjon for landbrukseiendom skal kommunen legge særlig vekt på blant annet bosettingen i området, driftsmessig god løsning og helhetlig ressursforvaltning og kulturlandskap (konsesjonsloven § 9 første ledd), og ved søknad om fritak fra boplikt også søkerens tilknytning og livssituasjon (§ 9 fjerde ledd).",
+   "styres_av_lokal_plan": false,
+   "betinget": "Nedsatt konsesjonsgrense gjelder bare i kommuner med statlig forskrift etter konsesjonsloven § 7.",
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-skogfond",
+   "gruppe": "kommune",
+   "navn": "Skogfond",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "forskrift om skogfond o.a. § 11, § 12, § 17; skogbrukslova § 14",
+   "formal": "Sikre finansiering av en bærekraftig forvaltning av skogressursene.",
+   "resultat": "Utbetaling fra skogfond.",
+   "malgruppe": [
+    "Skogeiere"
+   ],
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-vernskog",
+   "gruppe": "kommune",
+   "navn": "Melding om hogst i vernskog",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "skogbrukslova § 12; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
+   "formal": "Verne skog som gir vern for annen skog eller mot naturskader (skogbrukslova § 12).",
+   "resultat": "Avklaring av hogsten etter melding til kommunen.",
+   "malgruppe": [
+    "Eiere av vernskog"
+   ],
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "betinget": "Bare skog som statsforvalteren har fastsatt som vernskog (skogbrukslova § 12); vilkårene står i den regionale forskriften.",
+   "lokal_pris": null
+  },
+  {
+   "id": "mhv-klage",
+   "gruppe": "kommune",
+   "navn": "Klage på helseskadelige miljøforhold",
+   "omrade": "Miljørettet helsevern",
+   "pliktart": "plikt",
+   "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern",
+   "formal": "Følge opp forhold som kan skade helsen.",
+   "resultat": "Avklaring av klagen, og eventuelt pålegg om retting overfor den ansvarlige.",
+   "malgruppe": [
+    "Alle innbyggere"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  }
+ ]
+}
