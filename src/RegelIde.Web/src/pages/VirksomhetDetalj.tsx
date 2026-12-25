@@ -359,7 +359,8 @@ export default function VirksomhetDetalj() {
             onEndret={() => { lastAlt(); oppdaterVirksomheter(); setAktortypeOverstyrt(undefined); }} />
           <AktorRettskilder virksomhetId={id} svar={aktorRettskilder} feil={aktorRettskilderFeil} onEndret={lastAlt} />
           {/* [Ny, kommunale mastertjenester 2026-12-24, docs/41 §7] Kommunens lovpålagte tjenester og tilleggstjenester fra masterne. */}
-          {forvaltningsniva === 'kommune' && <KommunensTjenesterKort virksomhetId={id} />}
+          {/* [Endret, docs/42] Også fylkeskommunene og statsforvalterne. */}
+          {(forvaltningsniva === 'kommune' || forvaltningsniva === 'fylkeskommune' || forvaltningsniva === 'statsforvalter') && <KommunensTjenesterKort virksomhetId={id} />}
         </>
       )}
 
