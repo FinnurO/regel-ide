@@ -329,9 +329,18 @@
   // [ENDRET, lokale regler runde 2 2026-12-25] Hjemmelen med status, og «sikker» etter målingen. [ENDRET, prosjekteierens avgjørelse 2026-12-25]
   // Regler fra interkommunale selskaper er ikke lokale regler her; selskapene står for seg som kilde (iksHtml).
   var HJEMMEL = { lest: 'lest fra dokumentet, ikke målt sikker', utledet: 'utledet fra tittelen, usikker' };
+  // [Ny, lokale regler runde 3 2026-12-25] Avvikstypen per master: en gebyrforskrift er lokal pris, ikke en lokal forskrift for variasjonsnivået.
+  function sikkerPill(r) {
+    var typer = Object.keys(r.typer || {}).map(function (m) { return r.typer[m]; });
+    var forklaring = 'Forskrift med Lovdata-id fra kommunens egen lenke: at den er reell og koblingen til masteren er målt over terskelen av to juristagenter. Hjemmelen og gyldigheten er ikke kontrollert.';
+    if (typer.length && typer.every(function (t) { return t === 'egenbetaling'; }))
+      return pill('success', 'Lokal pris (gebyrforskrift), sikker', 'Gebyrforskrift: fastsetter prisen for tjenesten, ikke en lokal forskrift for variasjonsnivået. ' + forklaring);
+    if (typer.indexOf('lokal_forskrift') >= 0) return pill('success', 'Lokal forskrift, sikker', forklaring);
+    return pill('success', 'Lokal regel, sikker', forklaring);
+  }
   function regelHtml(r) {
     return '<li><a href="' + S.esc(r.kilde_url) + '" target="_blank" rel="noopener">' + S.esc(r.tittel) + '</a> ' +
-      (r.sikker ? pill('success', 'Lokal forskrift, sikker', 'Lokal forskrift med Lovdata-id fra kommunens egen lenke: at den er reell og koblingen til masteren er målt over terskelen av to juristagenter. Hjemmelen og gyldigheten er ikke kontrollert.')
+      (r.sikker ? sikkerPill(r)
         : pill('stiplet', 'Mulig lokal regel', 'Maskinelt foreslått fra kommunens egne nettsider, ikke målt sikker. Gyldigheten er ikke kontrollert.')) +
       '<span class="meta">' + S.esc(r.kildetype) + ' · ' + S.esc(r.tjenesteomrade) + (r.dato ? ' · ' + S.esc(r.dato) : '') +
       (r.hjemmel ? ' · hjemmel: ' + S.esc(r.hjemmel.replace(/\s*\[utledet[^\]]*\]/, '')) + ' (' + S.esc(HJEMMEL[r.hjemmel_status] || 'usikker') + ')' : '') +
@@ -414,7 +423,9 @@
     document.getElementById('tall').innerHTML = [
       [lov, 'lovpålagte tjenester'], [komp, 'kompetanser (kommunen velger)'], [d.tilleggstyper.length, 'typer tilleggstjenester'],
       [ute, 'kandidater tatt ut'], [t.skjema_til_lovpalagt_eller_kompetanse, sk.over_terskel ? 'skjema koblet til en lovpålagt tjeneste' : 'skjema foreslått koblet'],
-      [lt.sikker || 0, 'lokale forskrifter målt sikre'], [(lt.koblet || 0) - (lt.sikker || 0), 'mulige lokale regler koblet til en master'],
+      // [ENDRET, lokale regler runde 3 2026-12-25] Gebyrforskrifter (lokal pris) telles for seg, ikke som lokale forskrifter.
+      [lt.sikker_regel !== undefined ? lt.sikker_regel : (lt.sikker || 0), 'lokale forskrifter og regler målt sikre'],
+      [lt.sikker_pris || 0, 'gebyrforskrifter (lokal pris) målt sikre'], [(lt.koblet || 0) - (lt.sikker || 0), 'mulige lokale regler koblet til en master'],
       [d.lokale_regler.iks_kilder || 0, 'interkommunale selskaper som kilde'], [lt.kommuner_med_avvik || 0, 'kommuner med lokale avvik']
     ].map(function (x) { return '<div><strong>' + x[0].toLocaleString('nb-NO') + '</strong>' + S.esc(x[1]) + '</div>'; }).join('');
     document.querySelector('#ytre-tabell tbody').innerHTML = d.ytre_lister.map(function (y) {
@@ -426,7 +437,16 @@
     document.querySelector('#maling-tabell tbody').innerHTML = M.map(function (r) {
       return '<tr><td>' + r[0] + '</td><td>' + maling(r[1]) + '</td><td>' + r[1].riktige + ' av ' + r[1].n + '</td><td>' +
         pill(r[1].over_terskel ? 'success' : 'warning', r[1].over_terskel ? 'Sikker' : 'Usikker') + '</td></tr>';
-    }).join('') + (lm ? [
+    }).join('') + (d.lokale_regler.maling_r3 ? [
+        // [Ny, lokale regler runde 3 2026-12-25] Målt etter rettingen av koblingsreglene; begge delmengdene var skrevet inn før trekningen.
+        ['Lokale regler målt sikre, ny måling etter rettingen av koblingen (runde 3)', 'sikre'],
+        ['Alle lokale regler koblet til en tjeneste, etter rettingen av koblingen (runde 3)', 'alle']
+      ].filter(function (r) { return d.lokale_regler.maling_r3.kriterier[r[1]]; }).map(function (r) {
+        var k = d.lokale_regler.maling_r3.kriterier[r[1]], m = k.a_og_b;
+        return '<tr><td>' + r[0] + '<span class="meta">Mål: reell regel og koblingen med avvikstype. ' + k.n + ' av ' + k.populasjon + ' regler, frø ' + k.fro +
+          ', to juristagenter som ikke så rettingen, mot kommunens egen side</span></td><td>' + maling(m) + '</td><td>' + m.riktige + ' av ' + m.n + '</td><td>' +
+          (m.over_terskel ? pill('success', 'Sikker') : pill('stiplet', 'Mulig lokal regel', 'Under terskelen')) + '</td></tr>';
+      }).join('') : '') + (lm ? [
         ['Lokale forskrifter med Lovdata-id fra kommunens egen lenke, ny måling etter rettingen', 'lovdata_id_uavhengig', 'a_og_b', 'reell regel og koblingen'],
         ['Lokale forskrifter med Lovdata-id, første måling (før rettingen av koblingen)', 'lovdata_id', 'a_og_b', 'reell regel og koblingen'],
         ['Lokale regler med hjemmel lest fra dokumentet', 'hjemmel_lest', 'a_og_b', 'reell regel og koblingen'],

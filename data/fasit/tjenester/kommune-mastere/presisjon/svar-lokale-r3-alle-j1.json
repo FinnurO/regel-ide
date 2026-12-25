@@ -1,0 +1,970 @@
+{
+ "kriterium": "r3-alle",
+ "jurist": "j1",
+ "deler": [
+  1,
+  2
+ ],
+ "vurderinger": [
+  {
+   "id": "3ab3da05655e",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Word-dokumentet er «Vann og avløpsgebyr for 2026», vedtatt i kommunestyret i Sirdal 11.12.2025, sak 25/97, med satser for 2026. Det er et reelt gebyrregulativ for kommunen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet fastsetter tilkoplingsavgift for vann og kloakk (bolig og hytter) og årsgebyr. Da passer egenbetaling på masteren for tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Dokumentet oppgir ingen hjemmel. Hjemmelen i biblioteket er bare utledet og kan ikke kontrolleres mot kilden."
+   },
+   "kilde_lest": "kilde_url (docx, tekst hentet ut)"
+  },
+  {
+   "id": "b16e9669fe85",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene gjelder for den private Stiftelsen Vestvikheia barnehage og har vært gjeldende siden 01.08.2018. Opptakskretsen er Rana kommune, og kommunen publiserer vedtektene på sin side om barnehagevedtekter. Vedtektene er reelle, men de er en privat eiers vedtekter og ikke kommunale."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene har opptaksmyndighet, opptakskrets, prioriterte opptakskriterier, oppsigelse og foreldrebetaling. Det er egne vilkår for barnehageplass."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "lfx-1833-5b85b1aec1.txt"
+  },
+  {
+   "id": "4e4d8130afd5",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Kommunens side har bare tittelen «Vedtekter for barnehagane i Aukra». Den har ingen vedtektstekst, ikke noe vedlegg og ingen vedtaksdato. Det er en tom side uten selve regelen, og det finnes ingen lagret tekst."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Ut fra tittelen er dette barnehagevedtekter, og slike vedtekter regulerer opptak, jf. bhl. Den typen regel passer til barnehageplass og egne vilkår. Innholdet kunne likevel ikke kontrolleres."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url (hentet to ganger, uten innhold)"
+  },
+  {
+   "id": "510f74763aab",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "PDF-en er en Lovdata-utskrift fra 07.02.2023 av en forskrift som Fylkesmannen i Vestfold fastsatte i 2001. Den er lagt ved som bakgrunnsdokument på en arkivert høringsside om å endre minstearealene i Larvik, med frist 08.03.2023. Kommunen viser den ikke som gjeldende regel, og etter høringen er den sannsynligvis utdatert."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "§ 1 gir kommunene adgang til å gi fellingstillatelse ut fra minsteareal. Minstearealet styrer også godkjenning av vald. Da passer begge mastere og lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url (PDF, tekst hentet ut) og funnet_paa"
+  },
+  {
+   "id": "4a6a21218e69",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften om feiing og tilsyn i fritidsboliger ble fastsatt av kommunestyret i Sirdal 24.06.2010 og trådte i kraft 01.01.2011. Kommunen publiserer den på siden for brann og redning. Den kan være delvis utdatert etter at forskrift om brannforebygging kom i 2016, men kommunen viser den som sin."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer hyppigheten av feiing og tilsyn i fritidsboliger og fastsetter et gebyr. Den er en lokal forskrift om tjenesten feiing og tilsyn."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Hjemmelen i biblioteket er ordrett den forskriften selv oppgir: brann- og eksplosjonsvernloven 2002 § 13 fjerde ledd. Gebyret i § 4 har egen hjemmel i § 28."
+   },
+   "kilde_lest": "lfx-4228-74cf16c942.txt"
+  },
+  {
+   "id": "062948a1d017",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene for de kommunale barnehagene i Sør-Aurdal ble vedtatt av kommunestyret i sak KS-036/25 den 22.05.2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene har opptak, søknadsfrist 1. februar, opptakskrets, opptakskriterier og foreldrebetaling. Det er egne vilkår for barnehageplass."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "lfx-3449-be5b915757.txt"
+  },
+  {
+   "id": "49c7df7cabfb",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Moss kommunes side har gebyrsatsene for vann og avløp for 2026 og 2027 (fastbeløp, m3-pris og tilknytning per m2 BRA). Dette er kommunale gebyrer for abonnentene. Siden oppgir ikke noe vedtak."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Siden fastsetter tilknytningsgebyret per m2 BRA og årsgebyrene. Da passer egenbetaling på masteren for tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "34040e3fb491",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften om skoleregler for grunnskolene i Tjeldsund ble vedtatt av kommunestyret 06.11.2024 i sak 116/24. Datoen 1998-07-17 på kortet er feil, for det er datoen for loven."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "§ 7 har egne regler om bortvisning: inntil tre dager for 8.–10. trinn og enkelttimer eller resten av dagen for 1.–7. trinn. Reglene sier også at rektor vedtar bortvisning og at foresatte skal varsles. Det er en lokal forskrift om bortvisning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir selv hjemmel i lov 17. juli 1998 nr. 61 (opplæringslova) § 10-7, og biblioteket gjengir den ordrett. Merk at § 10-7 hører til opplæringslova 2023 og ikke til 1998-loven, så forskriften kombinerer dem feil."
+   },
+   "kilde_lest": "lfx-5512-f12472f8d9.txt"
+  },
+  {
+   "id": "1746b05020e8",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Røyrvik kommunes side har betalingssatser for behandling av private regulerings- og detaljplaner, gitt med hjemmel i pbl § 33-1. Siden ble sist endret 26.01.2024 og oppgir ikke vedtaksorgan."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Satsene gjelder behandlingsgebyr for private planforslag, så egenbetaling passer på masteren for private planer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "db1d7e96c86c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens side lenker til «Lokal forskrift for separate avløpsanlegg for Austrheim kommune» (PDF fra oktober 2018). PDF-en viser forskriften som gjeldende for Austrheim. Men datoen for ikrafttredelse står åpen («frå kommunestyret sitt vedtak den: »), og innholdslista sier «XXX kommune», så dokumentet bærer preg av en mal."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften fastsetter rensekrav, forbudssoner og krav til utslippssted for mindre avløpsanlegg og erstatter forurensningsforskriften §§ 12-7 til 12-13. Den er en lokal forskrift om utslippstillatelse."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Den lokale forskriften oppgir selv hjemmel i forurensningsforskriften § 12-6, jf. forurensningsloven § 9. Hjemmelen i biblioteket (forurensningsloven §§ 9, 52a, 81 og 86) er hjemmelen for den sentrale forurensningsforskriften, hentet fra utdraget i dokumentet."
+   },
+   "kilde_lest": "kilde_url (PDF, tekst hentet ut) og funnet_paa"
+  },
+  {
+   "id": "2b739685c5bc",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Siden om bevillinger lister «Lokal forskrift om åpnings- og skjenketider» under lover og forskrifter med Lovdata-id LF/2016-04-28-492. Siden viser den som kommunens gjeldende lokale forskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skjenketidene etter alkoholloven § 4-4 gjelder både alminnelig skjenkebevilling og skjenking ved en enkelt anledning. Da passer lokal_forskrift for begge."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kommunens side viser ingen hjemmel. Hjemmelen i biblioteket er utledet og merket usikker, og § 3-7 om salgstid passer neppe til en forskrift om skjenketider."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "b4d9a59bf03c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene for de offentlige barnehagene i Tjeldsund er endret i tråd med vedtak i KST 05-25."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene har opptaksmyndighet, søknadsfrist 1. mars, rett til plass og en prioriteringsliste. Det er egne vilkår for barnehageplass."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "lfx-5512-b45a1f8ac2.txt"
+  },
+  {
+   "id": "dbdebd3f0767",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens side har Balsfjord kommunes alkoholpolitiske retningslinjer for perioden 01.10.24–30.09.28. Dette er en gjeldende kommunal retningslinje, men PDF-en oppgir ingen vedtaksdato."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjene har egne kapitler om skjenkebevillinger og skjenketider (3.1–3.4) og om salgsbevillinger og salgstid for øl (3.5–3.6). Da passer begge masterne og egne_vilkar."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url og alternativ PDF (tekst hentet ut)"
+  },
+  {
+   "id": "95df190b44b0",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lørenskogs side forklarer hvordan årsgebyret beregnes (stipulert 1,2 m3 per m2 BRA eller målt forbruk) og lenker til den gjeldende lokale forskriften om vann- og avløpsgebyrer, LTII/2022-10-26-2035."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Siden fastsetter ingen pris, men viser videre til «gjeldende priser». Den nevner ikke tilknytningsgebyr og gjelder bare årsgebyret. Derfor passer verken egenbetaling eller masteren for tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden viser ingen hjemmel, og hjemmelen i biblioteket er utledet."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "80b66dd9ff69",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kristiansand kommunes alkoholpolitiske retningslinjer gjelder fra 1. oktober 2024 til og med 30. september 2028, med delegering etter bystyresak 12/23."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjene har et eget kapittel om skjenkebevillinger (kap. 3) og et om salgsbevillinger (kap. 4). Da passer begge masterne og egne_vilkar."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url (PDF, tekst hentet ut)"
+  },
+  {
+   "id": "88b54b7bb099",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Siden «Priser og gebyrer for byggesak» har ingen satser, ingen vedtaksopplysninger og ingen hjemmel. Den har bare én lenke til kommunens generelle prisside. Det er en samleside uten selve regulativet."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Siden fastsetter ingen gebyrer for byggesak, så den kan ikke være egenbetaling for byggesøknad."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kilden viser ingen hjemmel, og hjemmelen i biblioteket er utledet."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "771bcecd00ca",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften om vann- og avløpsgebyr for Jevnaker ble fastsatt av kommunestyret 17.09.2020."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "§ 8 og videre regulerer tilknytningsgebyret, og forskriften regulerer også årsgebyret. Satsene står i det årlige regulativet. En gebyrforskrift for tjenesten passer med egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Hjemmelen i biblioteket stemmer ordrett med den forskriften selv oppgir: vass- og avløpsanleggslova § 3 og forurensningsforskriften § 16-1 annet ledd."
+   },
+   "kilde_lest": "lfx-3236-c16d7a3093.txt"
+  },
+  {
+   "id": "694f360178f1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften om skolefritidsordningen i Froland ble fastsatt av kommunestyret 19.06.25."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften har opptak, opptakskriterier, oppsigelse og foreldrebetaling for SFO. Det er en lokal forskrift om SFO."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften oppgir selv hjemmel i opplæringslova § 4-5 femte ledd, og biblioteket gjengir den. Masteren viser til sjette ledd, men biblioteket gjengir riktig det dokumentet sier."
+   },
+   "kilde_lest": "lfx-4214-cd45e6a197.txt"
+  },
+  {
+   "id": "d1cd181dacd5",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lier vei, vann og avløp KF lister «Lokal forskrift for vann og avløpsgebyr - Lier kommune» med en Lovdata-lenke (LF/2018-06-12-869) under nyttige lenker. Den vises som kommunens gebyrforskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En lokal gebyrforskrift for vann og avløp fastsetter tilknytnings- og årsgebyr, så egenbetaling passer på masteren for tilknytning. Innholdet kunne ikke leses fordi Lovdata er sperret."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kommunens side viser ingen hjemmel, og hjemmelen i biblioteket er utledet."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "71fdfbb008f3",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften om endring av forskriften om adgang til jakt etter elg, hjort og rådyr i Orkland ble fastsatt av kommunestyret 27. oktober 2026 og trådte i kraft straks. Den er en reell, vedtatt endringsforskrift."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Endringen legger bare til et nytt IV, som åpner for restlysforsterkende og termiske siktemidler ved jakt på hjort, med rapportering. Det er en regel om utøvelse av jakt og regulerer verken godkjenning av vald eller fellingstillatelse."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Hjemmelen i biblioteket stemmer ordrett med den forskriften selv oppgir: viltressursloven § 26 og forskrift om utøvelse av jakt § 29 a fjerde ledd."
+   },
+   "kilde_lest": "lfx-5059-66da9b26f0.txt"
+  },
+  {
+   "id": "088de4579ca6",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene for de kommunale barnehagene i Fitjar er publisert på kommunens side. Endringer krever vedtak i kommunestyret, men dokumentet oppgir ingen vedtaksdato."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene har opptaksmyndighet, opptakskrets, opptakskriterier, hovedopptak og regler om betaling og mislighold. Det er egne vilkår for barnehageplass."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "lfx-4615-a8f4a79493.txt"
+  },
+  {
+   "id": "1932f87c012b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften om skoleregler for de kommunale grunnskolene i Nærøysund trådte i kraft 1. august 2024."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften har egne regler om bortvisning, med vedtak av rektor, varsling av foresatte og enkeltvedtak ved bortvisning i en til tre dager. Det er en lokal forskrift om bortvisning."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Biblioteket gjengir § 1 uten paragraf: opplæringslova 2023 «og rundskrivet Ordensreglement Udir-8-2014». Dokumentet forankrer forskriften i opplæringslova § 10-7, men den paragrafen mangler i biblioteket, og et rundskriv er ingen hjemmel."
+   },
+   "kilde_lest": "lfx-5060-24f6e37b89.txt"
+  },
+  {
+   "id": "b00b08920d98",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene for Værøy kommunale barnehage ble vedtatt av kommunestyret 13.11.2018."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene har opptak, to hovedopptak, opptakskriterier og prioritering. Det er egne vilkår for barnehageplass."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "lfx-1857-598d1d93d0.txt"
+  },
+  {
+   "id": "493a4d9b6f8b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Teksten heter forskrift, men er reelt kapittel 12 i Aremarks prisregulativ. Det fastsetter gebyr for feiing og tilsyn (kr 541 per pipeløp, timepris kr 1 063). Det er et reelt gebyrregulativ for kommunen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Teksten fastsetter prisen for lovpålagt feiing og tilsyn for boliger og fritidsboliger. Da passer egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Dokumentet (§ 12-1 HJEMMEL) viser til brann- og eksplosjonsvernloven og forskrift om brannforebygging kap. 4 og § 6, ikke § 28. Hjemmelen i biblioteket (§ 28) er utledet og ikke den dokumentet selv oppgir, selv om § 28 er den riktige gebyrhjemmelen."
+   },
+   "kilde_lest": "lfx-3124-ceba196a7a.txt"
+  },
+  {
+   "id": "86252d13852e",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "PDF-en er forslaget til forskrift om adgang til jakt på elg, hjort og rådyr i Frogn som ble sendt på høring med frist 17. oktober 2025. Funnet_paa er høringssiden, som omtaler den som «forslag til forskrift». Det er et høringsutkast og ikke en vedtatt regel."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "§ 2 fastsetter minsteareal «for godkjenning av vald og fellingstillatelse». Da passer begge masterne og lokal_forskrift, selv om dokumentet bare er et utkast."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url (PDF, tekst hentet ut) og funnet_paa"
+  },
+  {
+   "id": "1608c0d4312e",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Ullensaker kommunes VA-side lister «Forskrift om olje-/fettholdig avløpsvann» under «Lovverket» med Lovdata-id LTII/2016-11-08-1351, sammen med kommunens andre lokale VA-forskrifter. Siden viser den som gjeldende lokal forskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En lokal forskrift om olje- og fettholdig avløpsvann regulerer påslipp og utslipp av slikt avløpsvann. Da passer masteren for oljeholdig avløpsvann og lokal_forskrift. Innholdet kunne ikke leses fordi Lovdata er sperret."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "c726cc30a00c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stanges side med priser for tømming av private avløpsanlegg i 2026 har øverst «Forskrift om tvungen tømming av avløpsanlegg», med Lovdata-id LF/2012-03-07-290, som det regelverket prisene bygger på. Siden viser den som kommunens gjeldende lokale forskrift."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "En forskrift om tvungen tømming regulerer tvungen slamtømming for private avløpsanlegg. Da passer masteren for slamtømming og lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Kommunens side lister forurensningsloven § 26 og § 34 som lenker, men viser ikke hjemmelsfeltet i selve forskriften. Hjemmelen i biblioteket er utledet og merket «typisk»."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "c44212ac4ff3",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Indre Fosens side har bare tittelen «Forskrift om skolefritidsordningen». Den har ingen forskriftstekst, ingen vedtaksopplysninger, ikke noe vedlegg og ingen Lovdata-lenke. Det finnes heller ingen lagret tekst, så siden er tom og uten selve regelen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Ut fra tittelen er dette en lokal forskrift om SFO, og den typen regel passer til masteren for SFO og lokal_forskrift. Innholdet kunne ikke kontrolleres."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "609ee80cd783",
+   "a_reell": {
+    "dom": "usikker",
+    "begrunnelse": "Vadsø kommunes nettsted svarte ikke (tidsavbrudd ved tre forsøk). Derfor fikk jeg ikke bekreftet at siden viser LF/2024-10-10-3596 som gjeldende forskrift for Vadsø, og det finnes ingen lagret tekst."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Ut fra tittelen og Lovdata-id-en fra 2024 er dette en kommunal forskrift om permisjon fra opplæringen etter den nye opplæringslova. Den passer til masteren for permisjon og lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "kilde_url (utilgjengelig, tidsavbrudd)"
+  },
+  {
+   "id": "c141bb53cf9f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Arendal kommunes side har årsgebyrene for vann og avløp: abonnementsgebyr for bolig og hytte og forbruksgebyr per m3. Dette er reelle kommunale satser, men siden oppgir verken år eller vedtak."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Siden fastsetter bare årsgebyrene. For tilkobling og tilknytningsgebyr viser den uttrykkelig videre til en annen side. Den fastsetter altså ikke prisen for tilknytning, som er det masteren gjelder."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel, og hjemmelen i biblioteket er utledet."
+   },
+   "kilde_lest": "kilde_url"
+  },
+  {
+   "id": "fe348cb6be77",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF-en (lest med tekstuttrekk) er retningslinjer for SMIL-tilskudd, fastsatt av Planutvalget i Evje og Hornnes 8.2.2024 sak 17/24 (Iveland står med plassholder x.x.2024, men for Evje og Hornnes er de vedtatt)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Retningslinjene gir lokale prioriteringer, tilskuddssatser og vilkår for SMIL; egne_vilkar passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel; dokumentet viser bare til SMIL-forskriften."
+   },
+   "kilde_lest": "https://www.e-h.kommune.no/_f/p1/i5326037a-6d49-460c-a9d9-9a24458fcafb/retningslinjer-for-spesielle-miljotiltak-i-landbruket-evje-og-hornnes-og-iveland-2024doc.pdf"
+  },
+  {
+   "id": "bee216bfac5c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst er Forskrift om vann- og avløpsgebyrer i Sarpsborg kommune (2018), lenket fra kommunens prisside."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften regulerer engangsgebyr for tilknytning og årsgebyr; egenbetaling er riktig for gebyrforskrift."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Bibliotekets hjemmel (pbl §§ 27-1 og 27-2) er hentet fra definisjonen av abonnent i § 1-2, ikke forskriftens hjemmel. Dokumentet viser til vass- og avløpsanleggslova og forurensningsforskriften del 4A."
+   },
+   "kilde_lest": "lfx-3105-6f0245516a.txt"
+  },
+  {
+   "id": "42760b98e0aa",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens side viser avløpsgebyr (abonnement, forbruk) og tilknytningsgebyr for 2026, publisert som gjeldende priser."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Fastsetter pris for tilknytning og avløp; egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.stange.kommune.no/veg-vann-og-avlop/avlop/offentlig-avlop/priser-avlop-2026"
+  },
+  {
+   "id": "09a996b8b49e",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF-en (tekstuttrekk) er Vedtekter for eiendomsskatt i Hurdal, og kommunens side omtaler dem som kommunens egne takstvedtekter. Vedtaksdato mangler i dokumentet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene har eget kapittel om omtaksering (kap. IV) og klage/klagenemnd (kap. V); egne_vilkar passer for klage og omtaksering."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Esktl. § 20 er bare oppgitt som hjemmel for å velge klagenemnd (§ 1-1), ikke for vedtektene som helhet (det ville vært esktl. § 10). Dokumentet oppgir ingen samlet hjemmel."
+   },
+   "kilde_lest": "https://www.hurdal.kommune.no/siteassets/nye-hurdal/bilder/okonomi-skatt-og-avgifter/eskt---vedtekter.pdf"
+  },
+  {
+   "id": "b0518975ca7d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens betalingssatsside viser avløpsgebyr for næringsbygg 2026 (abonnement og forbruk). Dette er et kommunalt VA-gebyr, ikke en kommersiell prisliste."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Fastsetter avløpsgebyr (årsgebyr) for næringsbygg; egenbetaling for VA-masteren passer, men det gjelder bare næringsbygg og ikke tilknytningsgebyr."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.heroy.kommune.no/betalingssatsar-pris/samfunnsutvikling/veg-vatn-og-miljo-var/avlopsgebyr-naringsbygg/"
+  },
+  {
+   "id": "937b547d5d51",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Siden er gebyrregulativ for plan- og byggesaksbehandling, «Gebyrer vedtatt i Kommunestyret»."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Dekker gebyr for tiltakssaker (byggesøknad); egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Siden oppgir pbl § 33-1 og eierseksjonsloven § 15. Matrikkellova § 32 er ikke oppgitt, og regulativet har ikke oppmålingsgebyr, så den utledede hjemmelen er feil."
+   },
+   "kilde_lest": "https://www.rennebu.kommune.no/artikkel/priser-og-gebyrer-for-plan--og-byggesaksbehandling"
+  },
+  {
+   "id": "e32fad61e232",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Fulltekst-vedtekter for de kommunale barnehagene i Grong, vedtatt av formannskapet 7.11.2023 og gjeldende fra 10.11.2023."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Vedtektene har opptakskriterier, oppsigelse og foreldrebetaling; egne_vilkar for barnehageplass passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.grong.kommune.no/tjenester/barnehage-og-skole/barnehage/kommunale-vedtekter/"
+  },
+  {
+   "id": "6d8ac632946e",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: Forskrift om feie- og tilsynsgebyr, fastsatt av Båtsfjord kommunestyre 16.12.2021."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften fastsetter gebyrplikt og beregningsgrunnlag for feiing og tilsyn; egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Samsvarer med hjemmelsangivelsen: brann- og eksplosjonsvernloven § 28 og forskrift om brannforebygging § 17."
+   },
+   "kilde_lest": "lfx-5632-44037f1f39.txt"
+  },
+  {
+   "id": "39f4700d299d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Siden har fulltekst-betalingsreglar for byggesaksgebyr («Luster kommunestyre har fastsett følgjande forskrift»), og satsene ligger i en lenket gebyrliste."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Byggesaksgebyr hører til tillatelse til tiltak; egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Siden viser bare til «lova» og saksbehandlingsforskriften (pbl), ikke til matrikkellova § 32. For betalingsregler for byggesak er matrikkellova § 32 feil hjemmel."
+   },
+   "kilde_lest": "https://www.luster.kommune.no/tenester/min-eigedom/byggesak/byggesaksgebyr-og-prisar/"
+  },
+  {
+   "id": "390de8077762",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF-en (tekstuttrekk) er saksframlegg med protokoll, men inneholder kommunestyrets vedtak KO 81/24 (27.06.2024) med gebyrsatsene. Kommunens gebyrside viser til den som grunnlaget for gjeldende byggesaksgebyr."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Fastsetter gebyr for byggesøknader; egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Vedtaket oppgir ingen hjemmel. Det gjelder bare byggesak, så den utledede matrikkellova § 32 passer ikke."
+   },
+   "kilde_lest": "https://www.vanylven.kommune.no/_f/p38/ib0c1abd4-a02b-4e27-96bd-3f757d3fa6ed/110541_7_a.pdf"
+  },
+  {
+   "id": "f26a4fd392fb",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Siden er en lenkeside med lenken «Byggesaksgebyrer 2026» til ekstern Framsikt-side. Den har ingen satser, vedtak eller regeltekst (samleside uten selve regelen)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Hvis regelen er byggesaksgebyrene 2026, gjelder den tillatelse til tiltak som egenbetaling."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden viser ingen hjemmel."
+   },
+   "kilde_lest": "https://www.lillesand.kommune.no/1376.html"
+  },
+  {
+   "id": "7c2ea4a5b139",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens prisregulativ, kap. 6 «Gebyr for arbeid etter matrikkelloven», har satser for oppretting av grunneiendom m.m. Siden oppgir ikke år eller vedtak."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Satser for oppretting av grunneiendom og oppmålingsforretning; egenbetaling for deling passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.kafjord.kommune.no/prisregulativ/gebyr-for-arbeid-etter-matrikkelloven"
+  },
+  {
+   "id": "bb1c2cc66c2c",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Lenken gir HTTP 404, og kortet har ingen lagret tekst. Filen er dessuten et «Momentum Budsjettnotat» (konsulentnotat i budsjettprosessen), ikke et vedtatt regulativ."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Det er ikke vist at dokumentet fastsetter priser for VA, renovasjon og feiing. Et budsjettnotat fastsetter ikke gebyr."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.heroy-no.kommune.no/download/18.3316d72d19684e48391b07e/1745565366913/Momentum%20Budsjettnotat%20-%20Her%C3%B8y%20kommune%202022.pdf (404)"
+  },
+  {
+   "id": "f4895e7c11df",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: vedtekter for skolefritidsordningen i Midt-Telemark (eierforhold, opptak, oppsigelse, betaling)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulerer opptak og vilkår for SFO; egne_vilkar passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "lfx-4020-078a8e0626.txt"
+  },
+  {
+   "id": "d955697511db",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Siden er Porsanger kommunes gebyrregulativ etter pbl, matrikkelloven og eierseksjonsloven («Kommunestyret har fastsatt forskrift om gebyrer»). Satsene for deling og oppmåling ligger på undersider."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet dekker oppmålingsforretning og delingssaker; egenbetaling for deling passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen konkret lov eller paragraf, bare «med hjemmel i denne forskriften»."
+   },
+   "kilde_lest": "https://www.porsanger.kommune.no/prisregulativ/gebyrregulativ-etter-plan--og-bygningsloven-matrikkelloven-og-eierseksjonsloven-for-porsanger-kommune"
+  },
+  {
+   "id": "cd231709694e",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: lokal forskrift om utslipp av sanitært avløpsvann i Gran, vedtatt av kommunestyret sak 140/08 den 21.10.2008."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften fastsetter utslippskrav for mindre avløpsanlegg (≤50 pe); lokal_forskrift for utslippstillatelse passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Samsvarer med dokumentet: forurensningsforskriften § 12-6, jf. forurensningsloven § 9."
+   },
+   "kilde_lest": "lfx-3446-feadeafdad.txt"
+  },
+  {
+   "id": "c68cbe7e0b95",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Lenken gir HTTP 404, og kortet har ingen lagret tekst. Budsjettsiden viser at «Kommunale gebyrer 2023» er et Momentum-budsjettnotat under kommunedirektørens forslag, ikke et vedtatt regulativ."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Et budsjettnotat på forslagsstadiet fastsetter ikke priser for VA, renovasjon og feiing."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.heroy-no.kommune.no/tjenester/politikk/budsjett-og-okonomiplan/budsjett-2023.-okonomiplan-2023-2026 (PDF 404)"
+  },
+  {
+   "id": "c00bfff6b85d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens side sier at Porsgrunn har vedtatt lokal forskrift for tømming og tilsyn av mindre avløpsanlegg (Lovdata-id LF/2023-06-15-1434). Det er nok etter instruksen."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften gjelder tømming av slam og tilsyn med mindre avløpsanlegg, ikke utslippstillatelse. Siden nevner ingen lokal utslippsforskrift, så koblingen til avl-utslipp som lokal_forskrift er feil tjeneste."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.porsgrunn.kommune.no/vann-vei-og-renovasjon/avloep/private-avloepsanlegg/"
+  },
+  {
+   "id": "f9e511b1f0c0",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "PDF-en (tekstuttrekk) er Regulativ for VA-gebyr gjeldende fra 1.1.2025, vedtatt 12.12.2024. Kommunens side har nå et eget regulativ for 2026, så 2025-regulativet er utløpt og ikke lenger gjeldende."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet fastsetter årsgebyr og tilkoblingsgebyr; egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Samsvarer med dokumentets hjemmelsangivelse (vass- og avløpsanleggslova 2012 og rammeforskrifter)."
+   },
+   "kilde_lest": "https://hol.kommune.no/filer/dokumenter-hol/administrasjon/avgifter-og-gebyrer/2025/regulativ-for-vann-og-avlop-hol-kommune-2025-2.0.pdf"
+  },
+  {
+   "id": "cc8bf76fb71b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF-en (tekstuttrekk) er vedtekter for kommunale barnehager i Lunner, vedtatt av kommunestyret 24.02.2023 og oppdatert 2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulerer oppsigelse, opptak og betaling; egne_vilkar passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.lunner.kommune.no/download/18.19f4f22519ed4658eeb5f36/1782802680291/vedtekter%20kommunale%20bhg,%20etter%20behandling%20k-styret%20februar%202023,%20oppdatert%20iht%20pkt%2019%20v%C3%A5r%202026%201.pdf"
+  },
+  {
+   "id": "e503d5a8f72f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens VA-side lister «forskrift om vass- og avlaupsgebyr - Vinje kommune» med Lovdata-id LF/2012-12-13-1310 (lenken ble ikke fulgt). Det er nok etter instruksen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrforskrift for VA; egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.vinje.kommune.no/tenester/renovasjon-vatn-avlop-veg-brann-og-feiing/vatn-og-avlop"
+  },
+  {
+   "id": "43b7d0d553eb",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Lagret tekst er vedtektene til Hakkebakkeskogen Naturbarnehage SA, et privat samvirkeforetak, vedtatt av eierne. Det er ikke en kommunal regel for Elverum kommune."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Vedtektene til én privat barnehage gir ikke kommunens vilkår for barnehageplass."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "lfx-3420-05d9b70da4.txt"
+  },
+  {
+   "id": "87543aa68345",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: Kragerøs forskrift om tildeling av langtidsopphold, fastsatt av kommunestyret 15.6.2017."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Forskriften etter hol. § 3-2 a regulerer langtidsopphold; lokal_forskrift passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Samsvarer: helse- og omsorgstjenesteloven § 3-2 a annet ledd."
+   },
+   "kilde_lest": "lfx-4014-f773fbf860.txt"
+  },
+  {
+   "id": "affc0ebac180",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lagret tekst: Forskrift om feie- og tilsynsgebyr, fastsatt av Orkland kommunestyre 18.12.2019."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Fastsetter gebyrplikt og beregningsgrunnlag for feiing og tilsyn; egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Samsvarer med dokumentet: brann- og eksplosjonsvernloven § 28 og brannforebyggingsforskriften § 17."
+   },
+   "kilde_lest": "lfx-5059-2455bacfb8.txt"
+  },
+  {
+   "id": "42c9493d0bae",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens side lenker til PDF-en «Gebyrregulativ 2026» (tekstuttrekk), vedteke av kommunestyret og gjeldande frå 01.01.2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Regulativet har eget kapittel om byggesøknader (pbl kap. 20); egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Dokumentet oppgir pbl § 33-1 og matrikkellova § 32 (i tillegg til matrikkelforskrifta § 16, eigarseksjonslova § 15, forureiningslova § 52a, hamne- og farvasslova § 33, fvl. § 27 a). Kortets hjemmel er korrekt for bygg og matrikkel, men ufullstendig for regulativet som helhet."
+   },
+   "kilde_lest": "https://aimblob.blob.core.windows.net/aimfiles/1b864846-bdd8-41c1-9925-1271ae6e2e56_202601061015395596.pdf (lenket fra austevoll.kommune.no)"
+  },
+  {
+   "id": "abbe391c5333",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kommunens side for vedtektene sier at de er gitt av kommunestyret med hjemmel i barnehageloven og gjelder fra 01.05.2021. Selve teksten ligger i en vedlagt PDF på samme side."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Barnehagevedtekter gir vilkår for barnehageplass; egne_vilkar passer."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.bardu.kommune.no/tjenester/barnehage-og-skole/barnehage/vedtekter-for-de-kommunale-barnehagene/"
+  },
+  {
+   "id": "ebb719df9998",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Dette er et høringsutkast. Lagret tekst har «Fastsatt av Asker kommunestyre (dato)» og «trer i kraft [straks/dato]». Funnet_paa er høringssiden, som sier at forslaget er på høring (frist 25.3.2026) og ennå ikke vedtatt."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Ordensregler for voksenopplæringen gjelder tjenesten; lokal_forskrift passer (men utkastet er ikke vedtatt)."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Samsvarer med utkastets hjemmelsangivelse: opplæringslova (2023) § 20-3."
+   },
+   "kilde_lest": "lfx-3203-d7494eca6a.txt"
+  },
+  {
+   "id": "d76a849f7def",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "PDF-en (tekstuttrekk, 97 ord) er bare vedtaksbrevet om at kommunestyret 18.06.2024 sak 043/24 vedtok retningslinjene. Selve retningslinjene ligger i en egen PDF på kommunens side, så kortets kilde inneholder ikke regelen."
+   },
+   "b_kobling": {
+    "dom": "usikker",
+    "begrunnelse": "Retningslinjeteksten er ikke lest, så det kan ikke bekreftes at de dekker både salgs- og skjenkebevilling."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Kortet har ingen hjemmel."
+   },
+   "kilde_lest": "https://www.salangen.kommune.no/download/18.6ca3585b19980e967c06eebd/1759756054130/Vedtak%20-%20Alkoholpolitiske%20retningslinjer%20Salangen%20kommune.pdf"
+  },
+  {
+   "id": "6370d431f20b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "PDF-en (via kommunens CMS-vert, tekstuttrekk) er reviderte alkoholpolitiske retningslinjer for 2024–2028, behandlet i formannskap og kommunestyre og lenket fra kommunens reglementsside."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Har egne punkter om salgstid (§ 3-7) og skjenketid (§ 4-4), behandling og kontroll av salgs- og skjenkebevillinger; begge koblingene passer."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Samsvarer med dokumentets egen angivelse: «hjemmel i alkoholloven av 01.06.2021 samt veileder…». Ingen paragraf er oppgitt, og datoen er feil (loven er fra 1989)."
+   },
+   "kilde_lest": "https://www.masoy.kommune.no/getfile.php/5373795.622.ntknznapliukql/Reviderte+retningslinjer+for+salg+og+skjenking+av+alkohol+i+M%C3%A5s%C3%B8y+kommune.pdf"
+  },
+  {
+   "id": "5d1950a49cfe",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Siden oppgir bare at oppmålingsgebyr er vedtatt av kommunestyret 18.12.2025 og gjelder fra 1.1.2026. Satser og regler ligger i et eksternt Framsikt-dokument, så siden er en lenkeside uten selve regelen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Oppmålingsgebyr etter matrikkelloven gjelder deling og oppretting; egenbetaling passer."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Siden oppgir ingen hjemmel, bare overskriften «(matrikkelloven)»."
+   },
+   "kilde_lest": "https://www.sandefjord.kommune.no/eiendom-planarbeid-kart/priser-og-gebyrer/oppmalingsgebyr/"
+  }
+ ]
+}

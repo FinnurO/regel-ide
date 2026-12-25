@@ -168,6 +168,9 @@ kontroll):
 5. Nettsiden: `python nettside/tools/eksporter-kommunetjenester.py` (leser bare repoet).
 6. [Ny, prosjekteierens avgjørelse 2026-12-25, IKS bare som kilde] `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` på nytt etter
    fletting (tørrkjøring, `skriv=true`, kontroll). Ventet: de 616 IKS-avvikene blir historiske, de 2 049 andre er uendrede, ingen nye (§6.2).
+7. [Ny, lokale regler runde 3 2026-12-25] `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` etter fletting (tørrkjøring,
+   `skriv=true`, kontroll), så eksporten. Ventet som i testkopien (§6.4): 270 nye, 1 034 oppdaterte, 792 uendrede, 239 historiske; kontroll
+   2 096 uendrede. Tallene kan avvike hvis basen har endret seg.
 
 [Ny, lokale regler runde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25, før
 skjemarunden var importert; `kommune-mastere/kjoring-testkopi/lokale-regler-r2/`), bare avvikskallet: tørrkjøring og skriving 2 665 poster,
@@ -330,6 +333,71 @@ skoleplass, vinterforskriftene for oppmålingsforretning (Hamarøy og Nannestad,
 ulovlighetsoppfølging, og Fredrikstads VA-gebyrforskrift er ikke lenger koblet til oljetank. To tjenestebeskrivelser fra Drammen går nå til
 refusjon og én vedtekt fra Nes til gratis kjernetid (mulige). De andre feilkoblingene juristene fant, står på uklarhetslista (§9).
 
+### 6.4 Runde 3: feilkoblingene rettet som mønstre (2026-12-25)
+
+[Ny, lokale regler runde 3 2026-12-25] Juristene i nivårunde 2 fant feilkoblinger i biblioteket som ikke ble rettet (§9). I runde 3 er et bredt
+tilfeldig utvalg lest, og feilene er rettet som hele mønstre i `lag_avvik.py`, ikke post for post. Hvert mønster har en kilde i korpuset eller på
+kommunens egen side, aldri lovdata.no. 400 poster og 523 avvik er endret (`lokale-regler-oversikt.json`, `grunn` per post).
+
+| Mønster | Poster | Avvik | Retting og kilde |
+|---|---|---|---|
+| M01 vinterforskrift for oppmålingsforretning | 6 | 27 | De fire matrikkelmasterne, type lokal forskrift (matrikkelforskriften § 18 tredje ledd) |
+| M02 olje- og fettholdig avløpsvann | 18 | 20 | `avl-oljeholdig` før utslipp (forskrift om kommunens myndighet etter forurensningsloven § 7) |
+| M03 åpning av jakt og minsteareal | 18 | 21 | Vald og fellingstillatelse (hjorteviltforskriften § 5 og § 6) |
+| M04 skjenketid | 22 | 27 | Også enkelt anledning (alkoholloven § 4-4 andre ledd) |
+| M05 skolereglar og ordensreglement | 53 | 54 | Bortvising (opplæringslova § 10-7), ikke voksenopplæring eller SFO |
+| M06 delord («elg» i Helgeland, «bygge», «vass») | 6 | 9 | Ordgrenser i reglene |
+| M07 informasjonssider om gebyr, faktura og selvkost | 51 | 115 | Ikke koblet |
+| M08 saksdokumenter (forslag, høring, revisjon, svar, saksframlegg) | 23 | 26 | Ikke koblet |
+| M09 «pris» som utmerkelse | 3 | 3 | Ikke koblet |
+| M10 støtte til gebyr og nyheter om gebyr | 6 | 8 | Ikke koblet |
+| M11 navn på en privatperson i tittelen | 2 | 2 | Ikke koblet og ikke publisert (5 poster i alt) |
+| M12 ikke en tjenesteregel (miljø, kosthold, IKT, utleie, utvalg, nasjonale lover) | 19 | 19 | Ikke koblet |
+| M13 hjemmel alene uten paragraf (havneregulativ o.l.) | 27 | 27 | Ikke koblet uten paragraf eller tittelregel |
+| M14 eiendomsskatt | 11 | 14 | Klage bare for vedtekter, takst og nemnd; ettergivelse egen regel |
+| M15 utslipp | 9 | 12 | Utslipp, utslepp og spredt avløp til utslippstillatelse |
+| M16 hjemmel og tittel peker ulikt | 7 | 14 | Tittelen avgjør |
+| M17 SFO-priser | 52 | 52 | `skole-sfo` som lokal pris (opplæringslova § 4-5 sjette ledd) |
+| M18 nynorsk «skulefritidsordning» og «barnehagar» | 47 | 47 | SFO, barnehageplass og tilskudd |
+| M19 likebehandling i barnehage | 1 | 2 | Tilskudd til private barnehager |
+| M20 betalingsvedtekter for barnehage | 4 | 4 | Pris; barnehageplass har ingen lokal pris, så ukoblet |
+| M21 nedsatt konsesjonsgrense | 2 | 4 | Type «annet» (statlig forskrift) |
+| M22 sykehjem | 2 | 2 | Bare langtidsopphold og tildeling |
+| M23 «kloakk» | 4 | 4 | Vann og avløp |
+| M24 handel med fyrverkeri | 2 | 2 | `brann-fyrverkeri-handel` som lokal pris |
+| M25 fartsgrense i sjø | 1 | 1 | Havne- og farvannsloven § 8 |
+| M26 betalingsreglement for SFO | 1 | 2 | Lokal pris |
+| M27 sikre gebyrforskrifter | 101 | – | Vises som «Lokal pris (gebyrforskrift), sikker», ikke som lokal forskrift |
+
+Tre poster er endret av andre grunner. Etter rettingen: 1 928 poster koblet og 2 096 avvik (før 1 890 og 2 063), 271 sikre poster (233) med 309
+sikre avvik, 101 av dem gebyrforskrifter (lokal pris) og 170 lokale forskrifter og regler, 329 kommuner med avvik (326). Fem poster med navn på
+en privatperson i tittelen publiseres ikke (`publiseres: false`).
+
+**Målingen** (`presisjon/lag_utvalg_lokale_r3.py`, `utvalg-lokale-r3.json`, `mal_lokale_r3.py`, `maling-lokale-r3.json`). To delmengder og frø
+ble skrevet inn i repoet før trekningen: de sikre (frø 20261251, 60 av 271) og alle koblede (frø 20261252, 60 av 1 928). To juristagenter per
+kort som ikke så rettingene, mot kommunens egen side eller den lagrede teksten, aldri lovdata.no. Riktig når begge sier riktig om reell regel og
+kobling med avvikstype; usikker teller som feil.
+
+| Delmengde | Reell regel | Kobling | Begge | Wilson 95 % | Terskel |
+|---|---|---|---|---|---|
+| Sikre | 59/60 | 57/60 | **56/60 = 0,93** | 0,84–0,97 | holder |
+| Alle koblede | 45/60 | 49/60 | **42/60 = 0,70** | 0,57–0,80 | holder ikke |
+
+De sikre står fortsatt som sikre; `lag_avvik.py` fjerner «sikker» hvis delmengden ikke holder terskelen. Alle de andre står som «mulig lokal
+regel». Ikke riktig blant de sikre: tre tømme- og VA-forskrifter der agentene mener avvikstypen er feil (lokal forskrift eller lokal pris) og en
+renovasjonsforskrift fra 2019 som er erstattet av en fra 2025. Ikke riktig i helheten: sider uten selve regelen (tomme sider og lenkesider, 6),
+høringsutkast (2), utløpte versjoner og budsjettnotater (3), vedtekter for en privat barnehage, en forskrift fastsatt av fylkesmannen, en
+endringsforskrift om jaktutøvelse, en tømmeforskrift koblet til utslippstillatelse, VA-gebyrsider uten tilknytningsgebyr og en side som ikke
+svarte. Ingen av dem er rettet etter målingen. Hjemmelen er ikke sikker (sikre: 1 av 35 bekreftet; alle: 12 av 31).
+
+**Kjøringen i testkopien** (`regelide_test`, pg_dump av den delte basen 2026-12-26 kl. 00.29 med 2 063 gjeldende og 1 139 historiske avvik
+fra kilden, API på 5397 uten KI; `kommune-mastere/kjoring-testkopi/lokale-regler-r3/`), bare avvikskallet:
+`POST /api/kommunetjenester/avvik?fil=lokale-regler.json` som tørrkjøring og med `skriv=true` ga likt: 2 096 poster, 270 nye, 1 034
+oppdaterte (ny merknad eller type, og 2 historiske gjenopprettet), 792 uendrede, 239 historiske og 148 nye instanser, ingen hull og 0 ikke
+importert. Kontrollkjøringen: 2 096 uendrede, 0 nye, 0 oppdaterte, 0 historiske. I basen etterpå: 2 096 gjeldende avvik fra kilden (919
+egenbetaling, 659 egne vilkår, 516 lokal forskrift, 2 annet; 309 med merknaden «målt sikker») og 1 376 historiske. Kopien er slettet etter
+omtrent ti minutter. `kommune-mastere.json` er endret bare i uklarhetslista, så mastere- og instanskallet er ikke kjørt.
+
 ## 7. Presisjonen
 
 To juristagenter per utvalg, uten tilgang til juristrundens filer. Riktig = begge sier riktig; usikker teller som feil. Utvalgene og
@@ -440,12 +508,20 @@ uklarhetslista og rettes i neste runde med ny måling.
   hjemmel og status, aldri dokumentteksten. [ENDRET, prosjekteierens avgjørelse 2026-12-25] IKS står ikke lenger ved en regel: kommunevelgeren
   har avsnittet «Interkommunale selskaper som kilde» (navn med lenke, organisasjonsnummer, antall dokumenter), og telleren er selskaper som
   kilde (§6.2).
+  [ENDRET, lokale regler runde 3 2026-12-25] En sikker gebyrforskrift vises som «Lokal pris (gebyrforskrift), sikker», tellerne skiller
+  sikre forskrifter og regler fra sikre gebyrforskrifter, tabellen viser målingen i runde 3 for begge delmengdene, og poster med navn på en
+  privatperson eksporteres ikke (§6.4).
 
 ## 9. Uklarheter
 
 Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - [Ny, måling 5 2026-12-26] Tildelingen til kommunen etter forskrift 8. desember 2003 nr. 1479 står nå i hjemmelen for konsesjon, men bare som
   `myndighetskilde` for jordlova-masterne (driveplikt, deling, omdisponering). Hjemmelen for vernskog er fortsatt usikker (J1 og J2 uenige, §7).
+- [Ny, lokale regler runde 3 2026-12-25] Feilkoblingene fra nivårunde 2 er rettet (§6.4). Helheten holder ikke terskelen (0,70). Gjenstår:
+  sider uten selve regelen, høringsutkast, utløpte versjoner, vedtekter for private barnehager, om en tømme- eller renovasjonsforskrift med
+  gebyrkapittel er lokal forskrift eller lokal pris (agentene er uenige), og VA-gebyrsider uten tilknytningsgebyr. Uten master eller lokal pris:
+  forbudssoner for fyrverkeri (bare et forslag funnet), gebyr for skjenking ved en enkelt anledning, foreldrebetaling i barnehage og forskrifter
+  om bever og grågås. Biblioteket har tittelen fra lenketeksten; for Tjeldsunds skoleregler er datoen lovens, ikke forskriftens.
 - Tallet 166 mot juristrundens 150–158 (§4).
 - Målingen sier noe annet enn de bindende avgjørelsene for nivået på matrikkelsakene (arealoverføring, klarlegging) og forurenset grunn.
   Nivået følger avgjørelsen, med en merknad.

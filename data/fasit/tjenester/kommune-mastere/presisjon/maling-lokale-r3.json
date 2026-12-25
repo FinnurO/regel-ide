@@ -1,0 +1,411 @@
+{
+ "beskrivelse": "Måling av runde 3 av koblingen av lokale regler til kommunemasterne 2026-12-25, etter rettingen av koblingsreglene som mønstre. To delmengder skrevet inn i repoet før trekningen (sikre og alle), 60 kort hver, to uavhengige juristagenter per kort som ikke så rettingene, mot kommunens egen side eller den lagrede teksten, aldri lovdata.no. Riktig = begge sier riktig om reell lokal regel og koblingen (master og avvikstype); usikker teller som feil.",
+ "dato": "2026-12-26",
+ "terskel": {
+  "presisjon": 0.9,
+  "nedre_wilson95": 0.8
+ },
+ "metode": "to juristagenter (KI), Agent-verktøyet; usikker = feil",
+ "kriterier": {
+  "sikre": {
+   "fro": 20261251,
+   "populasjon": 271,
+   "n": 60,
+   "beskrivelse": "Postene som er målt sikre (sikker = true) etter rettingen av koblingsreglene i runde 3",
+   "a_reell": {
+    "riktige": 59,
+    "n": 60,
+    "presisjon": 0.983,
+    "wilson95": [
+     0.911,
+     0.997
+    ],
+    "over_terskel": true
+   },
+   "b_kobling": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "a_og_b": {
+    "riktige": 56,
+    "n": 60,
+    "presisjon": 0.933,
+    "wilson95": [
+     0.841,
+     0.974
+    ],
+    "over_terskel": true
+   },
+   "per_jurist": {
+    "j1": {
+     "a_og_b": 56
+    },
+    "j2": {
+     "a_og_b": 56
+    }
+   },
+   "c_hjemmel": {
+    "riktige": 1,
+    "n": 35,
+    "presisjon": 0.029,
+    "wilson95": [
+     0.005,
+     0.145
+    ],
+    "over_terskel": false
+   },
+   "c_hjemmel_lest": {
+    "riktige": 1,
+    "n": 1,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.207,
+     1.0
+    ],
+    "over_terskel": false
+   },
+   "ikke_riktig": {
+    "b239ba35f0db": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Masteren avl-slam stemmer, men ikke avvikstypen. Forskriften er først og fremst en tømmeforskrift som regulerer selve ordningen, med «vilkår om betaling av gebyr». Den fastsetter ikke prisen; satsene står i gebyrregulativet/hos IKS-et. Den burde vært typet lokal_forskrift, slik det tilsvarende Larvik-kortet er.",
+     "begrunnelse_j2": "Riktig master (slamtømming), men feil avvikstype. Etter tittelen er dette først og fremst en forskrift om tømmeplikt og tømmeordning, med vilkår for betaling av gebyr. Den regulerer selve tjenesten og bør være lokal_forskrift, slik det tilsvarende Larvik-kortet er. Siden viser ikke at forskriften fastsetter selve prisen (satsene), så egenbetaling passer ikke."
+    },
+    "a977a7059ee4": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Siden om abonnementsvilkår (sist endret 27.09.2021) lenker til renovasjonsforskriften LF/forskrift/2019-11-21-2247. Kommunens samleside «Lokale bestemmelser» viser i stedet «Renovasjonsforskrift for Lyngdal kommune» LF/forskrift/2025-06-19-3099 som den gjeldende. 2019-forskriften er dermed etter alt å dømme erstattet og ikke lenger gjeldende regel.",
+     "begrunnelse_j2": "Siden «Abonnementsvilkår» (sist endret 27.09.2021) lenker til Renovasjonsforskrift LF/forskrift/2019-11-21-2247. Kommunens oversikt «Lokale bestemmelser» viser nå bare «Renovasjonsforskrift for Lyngdal kommune» LF/forskrift/2025-06-19-3099 (eget kort), og 2019-ID-en står ikke der. 2019-forskriften er etter alt å dømme erstattet og gjelder ikke lenger."
+    },
+    "9278ee7f7353": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Master va-tilknytning kan passe, men avvikstypen er feil. Forskriften er en gebyrforskrift (lenketeksten er «Forskrift om vann- og avløpsgebyrer»), og vannmålerkravet hører med til gebyrberegningen. Etter instruksen skulle den vært typet egenbetaling, ikke lokal_forskrift.",
+     "begrunnelse_j2": "Koblingen til VA-tilknytning er i orden, men avvikstypen er feil. Kommunens side presenterer dette som en gebyrforskrift, og vannmålerkravet er en del av gebyrberegningen. Den bør være egenbetaling, slik de andre VA-gebyrforskriftene er, ikke lokal_forskrift."
+    },
+    "e08b0379e9cc": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Masteren (slamtømming) er riktig, men avvikstypen er feil. Dette er en tømmeforskrift som regulerer selve tjenesten (tvungen tømming), med bestemmelser om gebyrplikt. Gebyrsatsene står i en egen prisliste (2026), ikke i forskriften. Typen burde vært lokal_forskrift, ikke egenbetaling; jf. tilsvarende Stange-forskrift, som er typet lokal_forskrift.",
+     "begrunnelse_j2": "Masteren (slamtømming) stemmer, men forskriften er først og fremst en tømmeforskrift som regulerer selve ordningen, med gebyrbestemmelser i tillegg. Prisene fastsettes separat («Det fastsettes følgende priser ... fra 1. januar 2026»). Riktig type er lokal_forskrift, ikke egenbetaling."
+    }
+   },
+   "sikker": true,
+   "avvik_i_populasjonen": 309
+  },
+  "alle": {
+   "fro": 20261252,
+   "populasjon": 1928,
+   "n": 60,
+   "beskrivelse": "Alle postene som er koblet til minst én master etter rettingen av koblingsreglene i runde 3 (helheten)",
+   "a_reell": {
+    "riktige": 45,
+    "n": 60,
+    "presisjon": 0.75,
+    "wilson95": [
+     0.628,
+     0.842
+    ],
+    "over_terskel": false
+   },
+   "b_kobling": {
+    "riktige": 49,
+    "n": 60,
+    "presisjon": 0.817,
+    "wilson95": [
+     0.701,
+     0.894
+    ],
+    "over_terskel": false
+   },
+   "a_og_b": {
+    "riktige": 42,
+    "n": 60,
+    "presisjon": 0.7,
+    "wilson95": [
+     0.575,
+     0.801
+    ],
+    "over_terskel": false
+   },
+   "per_jurist": {
+    "j1": {
+     "a_og_b": 42
+    },
+    "j2": {
+     "a_og_b": 47
+    }
+   },
+   "c_hjemmel": {
+    "riktige": 12,
+    "n": 31,
+    "presisjon": 0.387,
+    "wilson95": [
+     0.237,
+     0.562
+    ],
+    "over_terskel": false
+   },
+   "c_hjemmel_lest": {
+    "riktige": 12,
+    "n": 14,
+    "presisjon": 0.857,
+    "wilson95": [
+     0.601,
+     0.96
+    ],
+    "over_terskel": false
+   },
+   "ikke_riktig": {
+    "4e4d8130afd5": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Kommunens side har bare tittelen «Vedtekter for barnehagane i Aukra». Den har ingen vedtektstekst, ikke noe vedlegg og ingen vedtaksdato. Det er en tom side uten selve regelen, og det finnes ingen lagret tekst.",
+     "begrunnelse_j2": "Siden har bare tittel og brødsmuler; ingen vedtektstekst, ingen dokumentlenke (sjekket både WebFetch og rå HTML). Ingen lagret tekst. Selve regelen finnes ikke i kilden. / Tittelen tilsier barnehagevedtekter (som ville passe bhg-plass/egne_vilkar), men innholdet kan ikke kontrolleres."
+    },
+    "510f74763aab": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "PDF-en er en Lovdata-utskrift fra 07.02.2023 av en forskrift som Fylkesmannen i Vestfold fastsatte i 2001. Den er lagt ved som bakgrunnsdokument på en arkivert høringsside om å endre minstearealene i Larvik, med frist 08.03.2023. Kommunen viser den ikke som gjeldende regel, og etter høringen er den sannsynligvis utdatert.",
+     "begrunnelse_j2": "PDF-en er en Lovdata-utskrift (07.02.2023) av FOR-2001-05-02-485, fastsatt av Fylkesmannen i Vestfold (ikke kommunen), lagt ut som vedlegg på en arkivert høringsside om forslag til endring av minstearealet (elg 2000->3000 daa, hjort 5000->2000 daa). Høringsvedlegg/øyeblikksbilde, ikke vist som gjeldende kommunal regel; innholdet er sannsynligvis endret etter høringen."
+    },
+    "95df190b44b0": {
+     "a_reell": [
+      "riktig",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Siden fastsetter ingen pris, men viser videre til «gjeldende priser». Den nevner ikke tilknytningsgebyr og gjelder bare årsgebyret. Derfor passer verken egenbetaling eller masteren for tilknytning.",
+     "begrunnelse_j2": "Infoside om hvordan årsgebyret beregnes. Den har ingen satser (viser til 'Gjeldende priser') og lenker til gebyrforskriften på Lovdata. Samleside uten selve regelen/prisene. / Siden omtaler bare årsgebyr, ikke tilknytningsgebyr, og fastsetter ingen pris; koblingen som egenbetaling for va-tilknytning kan ikke bekreftes."
+    },
+    "88b54b7bb099": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Siden «Priser og gebyrer for byggesak» har ingen satser, ingen vedtaksopplysninger og ingen hjemmel. Den har bare én lenke til kommunens generelle prisside. Det er en samleside uten selve regulativet. / Siden fastsetter ingen gebyrer for byggesak, så den kan ikke være egenbetaling for byggesøknad.",
+     "begrunnelse_j2": "Siden har bare en overskrift og en lenke til kommunens generelle prisside; ingen satser, intet regulativ, intet vedtak. Samleside uten selve regelen. / Tittelen passer for gebyr på byggesøknad, men ingen regel med pris finnes i kilden."
+    },
+    "71fdfbb008f3": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Endringen legger bare til et nytt IV, som åpner for restlysforsterkende og termiske siktemidler ved jakt på hjort, med rapportering. Det er en regel om utøvelse av jakt og regulerer verken godkjenning av vald eller fellingstillatelse.",
+     "begrunnelse_j2": "Endringen gjelder bare bruk av restlysforsterkende og termiske siktemidler ved jakt på hjort og rapportering. Det er jaktutøvelse etter utøvelsesforskriften § 29 a, ikke godkjenning av vald og ikke tildeling av fellingstillatelse. Koblingen til vilt-vald er klart feil."
+    },
+    "c141bb53cf9f": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Siden fastsetter bare årsgebyrene. For tilkobling og tilknytningsgebyr viser den uttrykkelig videre til en annen side. Den fastsetter altså ikke prisen for tilknytning, som er det masteren gjelder.",
+     "begrunnelse_j2": ""
+    },
+    "86252d13852e": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "PDF-en er forslaget til forskrift om adgang til jakt på elg, hjort og rådyr i Frogn som ble sendt på høring med frist 17. oktober 2025. Funnet_paa er høringssiden, som omtaler den som «forslag til forskrift». Det er et høringsutkast og ikke en vedtatt regel.",
+     "begrunnelse_j2": "PDF-en er utkastet som ble sendt på høring (HMPB 26.08.2025, frist 17.10.2025). Kommunens side sier at forskriften skal til politisk behandling og vedtak etter høringen. Utkastet har verken vedtaksdato eller hjemmel."
+    },
+    "c44212ac4ff3": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Indre Fosens side har bare tittelen «Forskrift om skolefritidsordningen». Den har ingen forskriftstekst, ingen vedtaksopplysninger, ikke noe vedlegg og ingen Lovdata-lenke. Det finnes heller ingen lagret tekst, så siden er tom og uten selve regelen.",
+     "begrunnelse_j2": "Siden har bare tittel og brødsmuler; ingen forskriftstekst, ingen dokument- eller Lovdata-lenke (sjekket både WebFetch og rå HTML). Ingen lagret tekst. / Tittelen tilsier SFO-forskrift (som ville passe skole-sfo/lokal_forskrift), men innholdet kan ikke kontrolleres."
+    },
+    "609ee80cd783": {
+     "a_reell": [
+      "usikker",
+      "usikker"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Vadsø kommunes nettsted svarte ikke (tidsavbrudd ved tre forsøk). Derfor fikk jeg ikke bekreftet at siden viser LF/2024-10-10-3596 som gjeldende forskrift for Vadsø, og det finnes ingen lagret tekst.",
+     "begrunnelse_j2": "Kommunens nettsted svarte ikke (tidsavbrudd ved gjentatte forsøk med WebFetch og curl), og kortet har ingen lagret tekst. Lovdata-id LF/forskrift/2024-10-10-3596 kommer fra kortet, men det kan ikke bekreftes at siden viser den som gjeldende for Vadsø."
+    },
+    "f26a4fd392fb": {
+     "a_reell": [
+      "feil",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Siden er en lenkeside med lenken «Byggesaksgebyrer 2026» til ekstern Framsikt-side. Den har ingen satser, vedtak eller regeltekst (samleside uten selve regelen).",
+     "begrunnelse_j2": ""
+    },
+    "bb1c2cc66c2c": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Lenken gir HTTP 404, og kortet har ingen lagret tekst. Filen er dessuten et «Momentum Budsjettnotat» (konsulentnotat i budsjettprosessen), ikke et vedtatt regulativ. / Det er ikke vist at dokumentet fastsetter priser for VA, renovasjon og feiing. Et budsjettnotat fastsetter ikke gebyr.",
+     "begrunnelse_j2": "PDF-en gir 404 og kortet har ingen lagret tekst (død lenke). Ut fra filnavnet er det et budsjettnotat for 2022 fra en konsulent (Momentum), lagt ut på budsjettsiden. Det er ikke et vedtatt gebyrregulativ, og det er uansett utdatert. / Innholdet kan ikke leses, så det kan ikke bekreftes at dokumentet fastsetter priser for VA, renovasjon og feiing."
+    },
+    "c68cbe7e0b95": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Lenken gir HTTP 404, og kortet har ingen lagret tekst. Budsjettsiden viser at «Kommunale gebyrer 2023» er et Momentum-budsjettnotat under kommunedirektørens forslag, ikke et vedtatt regulativ. / Et budsjettnotat på forslagsstadiet fastsetter ikke priser for VA, renovasjon og feiing.",
+     "begrunnelse_j2": "PDF-en gir 404 og kortet har ingen lagret tekst (død lenke). På budsjettsiden for 2023 står lenken «Kommunale gebyrer 2023» under «Kommunedirektørens forslag», og filen er et budsjettnotat fra en konsulent (Momentum). Det er et forslag, ikke et vedtatt regulativ, og er dessuten utdatert. / Innholdet kan ikke leses, så det kan ikke bekreftes at dokumentet gjelder VA, renovasjon og feiing."
+    },
+    "c00bfff6b85d": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften gjelder tømming av slam og tilsyn med mindre avløpsanlegg, ikke utslippstillatelse. Siden nevner ingen lokal utslippsforskrift, så koblingen til avl-utslipp som lokal_forskrift er feil tjeneste.",
+     "begrunnelse_j2": "En tømme- og tilsynsforskrift regulerer slamtømming og tilsyn med anleggene, ikke utslippstillatelsen for mindre avløpsanlegg. Selve tillatelsen gis etter forurensningsforskriften kap. 12, og siden nevner ingen lokal utslippsforskrift. Koblingen til masteren for utslippstillatelse er derfor feil."
+    },
+    "f9e511b1f0c0": {
+     "a_reell": [
+      "feil",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "PDF-en (tekstuttrekk) er Regulativ for VA-gebyr gjeldende fra 1.1.2025, vedtatt 12.12.2024. Kommunens side har nå et eget regulativ for 2026, så 2025-regulativet er utløpt og ikke lenger gjeldende.",
+     "begrunnelse_j2": ""
+    },
+    "43b7d0d553eb": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Lagret tekst er vedtektene til Hakkebakkeskogen Naturbarnehage SA, et privat samvirkeforetak, vedtatt av eierne. Det er ikke en kommunal regel for Elverum kommune. / Vedtektene til én privat barnehage gir ikke kommunens vilkår for barnehageplass.",
+     "begrunnelse_j2": "Lagret tekst: PDF-en er vedtektene for Hakkebakkeskogen Naturbarnehage SA, en privat barnehage eid av et samvirkeforetak. Den er ikke en kommunal regel, selv om kommunen lenker til den. Kortet framstiller den som Elverums «Barnehagevedtekter»."
+    },
+    "ebb719df9998": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Dette er et høringsutkast. Lagret tekst har «Fastsatt av Asker kommunestyre (dato)» og «trer i kraft [straks/dato]». Funnet_paa er høringssiden, som sier at forslaget er på høring (frist 25.3.2026) og ennå ikke vedtatt.",
+     "begrunnelse_j2": "Høringsutkast. Funnet_paa er Askers høringsside («Høring – forskrift om ordensregler for voksenopplæringen», frist 25.3.2026, sluttbehandling planlagt i mai 2026). PDF-en har «Fastsatt av Asker kommunestyre (dato)» og «trer i kraft [straks/dato]». Det er ikke en vedtatt forskrift."
+    },
+    "d76a849f7def": {
+     "a_reell": [
+      "feil",
+      "riktig"
+     ],
+     "b_kobling": [
+      "usikker",
+      "riktig"
+     ],
+     "begrunnelse_j1": "PDF-en (tekstuttrekk, 97 ord) er bare vedtaksbrevet om at kommunestyret 18.06.2024 sak 043/24 vedtok retningslinjene. Selve retningslinjene ligger i en egen PDF på kommunens side, så kortets kilde inneholder ikke regelen. / Retningslinjeteksten er ikke lest, så det kan ikke bekreftes at de dekker både salgs- og skjenkebevilling.",
+     "begrunnelse_j2": ""
+    },
+    "5d1950a49cfe": {
+     "a_reell": [
+      "feil",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Siden oppgir bare at oppmålingsgebyr er vedtatt av kommunestyret 18.12.2025 og gjelder fra 1.1.2026. Satser og regler ligger i et eksternt Framsikt-dokument, så siden er en lenkeside uten selve regelen.",
+     "begrunnelse_j2": ""
+    }
+   },
+   "sikker": false,
+   "avvik_i_populasjonen": 2096
+  }
+ }
+}

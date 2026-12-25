@@ -127,9 +127,12 @@ def main():
     for p in lokale["poster"]:
         if p.get("kilde_eier") == "iks":
             continue
+        # [Ny, lokale regler runde 3 2026-12-25] En tittel med navn på en privatperson publiseres ikke (publiseres = false i oversikten).
+        if p.get("publiseres") is False:
+            continue
         # Bare metadata. En hjemmel lest fra feil del av dokumentet (lest_usikker) publiseres ikke.
         regler_per_kommune[p["kommunenummer"]].append({
-            **{k: p.get(k) for k in ("tittel", "kildetype", "tjenesteomrade", "dato", "kilde_url", "mastere")},
+            **{k: p.get(k) for k in ("tittel", "kildetype", "tjenesteomrade", "dato", "kilde_url", "mastere", "typer")},
             "hjemmel": p.get("hjemmel") if p.get("hjemmel_status") != "lest_usikker" else None,
             "hjemmel_status": p.get("hjemmel_status") if p.get("hjemmel_status") != "lest_usikker" else None,
             "sikker": bool(p.get("sikker"))})
@@ -197,8 +200,10 @@ def main():
         "ytre_lister": YTRE,
         "lokale_regler": {"teller": lokale.get("teller", {}), "per_master": lokale.get("per_master", {}), "kontroll": lokale.get("kontroll"),
                           "maling": maling_kort(lokale.get("maling")), "kriterier": lokale.get("kriterier"), "runde": lokale.get("runde"),
+                          # [Ny, lokale regler runde 3 2026-12-25] Målingen etter rettingen av koblingsreglene: de sikre og helheten.
+                          "maling_r3": maling_kort(lokale.get("maling_r3")),
                           "mulige_nivafeil": lokale.get("mulige_nivafeil", {}),
-                          "poster": sum(1 for p in lokale["poster"] if p.get("kilde_eier") != "iks"),
+                          "poster": sum(1 for p in lokale["poster"] if p.get("kilde_eier") != "iks" and p.get("publiseres") is not False),
                           "iks_kilder": len(lokale.get("iks_kilder", [])), "iks_dokumenter": sum(k["dokumenter"] for k in lokale.get("iks_kilder", []))},
         "kommuner": liste,
     }
