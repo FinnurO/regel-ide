@@ -1,0 +1,182 @@
+{
+ "runde": "5",
+ "terskel": 0.9,
+ "nedre_grense": 0.8,
+ "regel": "Riktig = begge agentene sier riktig; usikker teller som feil.",
+ "mastere": {
+  "fro": null,
+  "populasjon": 11,
+  "n": 11,
+  "hjemmel": {
+   "begge": {
+    "riktige": 7,
+    "n": 11,
+    "presisjon": 0.636,
+    "wilson95": [
+     0.354,
+     0.848
+    ],
+    "over_terskel": false
+   },
+   "j1": {
+    "riktige": 7,
+    "n": 11,
+    "presisjon": 0.636,
+    "wilson95": [
+     0.354,
+     0.848
+    ],
+    "over_terskel": false
+   },
+   "j2": {
+    "riktige": 7,
+    "n": 11,
+    "presisjon": 0.636,
+    "wilson95": [
+     0.354,
+     0.848
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:akvakultur-lokalitet",
+    "fk:skoleskyss",
+    "sf:melding-bransje",
+    "sf:verneomrade"
+   ],
+   "uenige": []
+  },
+  "niva": {
+   "begge": {
+    "riktige": 8,
+    "n": 11,
+    "presisjon": 0.727,
+    "wilson95": [
+     0.434,
+     0.903
+    ],
+    "over_terskel": false
+   },
+   "j1": {
+    "riktige": 9,
+    "n": 11,
+    "presisjon": 0.818,
+    "wilson95": [
+     0.523,
+     0.949
+    ],
+    "over_terskel": false
+   },
+   "j2": {
+    "riktige": 9,
+    "n": 11,
+    "presisjon": 0.818,
+    "wilson95": [
+     0.523,
+     0.949
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:skoleskyss"
+   ],
+   "uenige": [
+    "sf:laksefiske",
+    "sf:privat-gravsted"
+   ]
+  },
+  "formal_resultat": {
+   "begge": {
+    "riktige": 7,
+    "n": 11,
+    "presisjon": 0.636,
+    "wilson95": [
+     0.354,
+     0.848
+    ],
+    "over_terskel": false
+   },
+   "j1": {
+    "riktige": 7,
+    "n": 11,
+    "presisjon": 0.636,
+    "wilson95": [
+     0.354,
+     0.848
+    ],
+    "over_terskel": false
+   },
+   "j2": {
+    "riktige": 8,
+    "n": 11,
+    "presisjon": 0.727,
+    "wilson95": [
+     0.434,
+     0.903
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "fk:skoleskyss",
+    "sf:digital-gravferdsmelding",
+    "sf:teieplikt"
+   ],
+   "uenige": [
+    "sf:laksefiske"
+   ]
+  }
+ },
+ "skjema": {
+  "fro": 847263,
+  "populasjon": 421,
+  "n": 60,
+  "begge": {
+   "riktige": 58,
+   "n": 60,
+   "presisjon": 0.967,
+   "wilson95": [
+    0.886,
+    0.991
+   ],
+   "over_terskel": true
+  },
+  "i1": {
+   "riktige": 58,
+   "n": 60,
+   "presisjon": 0.967,
+   "wilson95": [
+    0.886,
+    0.991
+   ],
+   "over_terskel": true
+  },
+  "i2": {
+   "riktige": 58,
+   "n": 60,
+   "presisjon": 0.967,
+   "wilson95": [
+    0.886,
+    0.991
+   ],
+   "over_terskel": true
+  },
+  "enige_feil": [
+   "55b35c9a-0629-47ca-a4ea-b69f90f5be68",
+   "6c3e1ab2-38e5-4949-b4b2-98070997f63b"
+  ],
+  "uenige": [],
+  "per_gruppe": {
+   "fylkeskommune": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true,
+    "populasjon": 421
+   }
+  }
+ }
+}

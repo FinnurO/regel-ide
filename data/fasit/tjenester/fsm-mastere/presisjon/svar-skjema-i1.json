@@ -1,0 +1,426 @@
+{
+ "agent": "i1",
+ "dato": "2026-12-25",
+ "vurderinger": [
+  {
+   "id": "95aa6152-bc10-4f3f-bb62-b878f6ea6666",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Opptak til bransjeprogram/kurs ved fylkeskommunalt eigd fagskole; vedtaket tas av fagskolen (fagskoleloven, styret), ikkje lovpålagt individtjeneste for fylkeskommunen – tilleggstypen eigarrolle passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "600279d5-b42c-490e-b741-b56c0ec3f1b2",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning av samarbeidsorgan (opplæringskontor), oppll. § 7-12, opplæringsforskrifta §§ 6-17 og 6-18 – nettopp denne vedtakstypen.",
+   "riktig_mal": null
+  },
+  {
+   "id": "e5eadba1-92db-47a3-9e00-88e084ec7c6f",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Studiekontrakt mellom student og fylkeskommunalt eigd fagskole hører til fagskolens studentforhold, ikkje til lovpålagt fylkeskommunal master – tilleggstypen passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "b6bab544-9896-43ab-ade7-5fae5ef2610e",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Kontaktskjema til NAV-ombodet; ombodsordninga er ikkje lovpålagd for fylkeskommunen – tilleggstypen ombod passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "b444ff6c-0dde-4f45-b4ff-d1c38a7b8bd6",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Melding om avbrot i læretida gjeld oppseiing/heving av kontrakt om opplæring, oppll. § 7-3 (og endring § 7-2) – handling i kontraktsaka.",
+   "riktig_mal": null
+  },
+  {
+   "id": "909ab0c0-69ac-4b0c-86e8-a3286e692f66",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på fylkeskommunalt tilskot til friluftslivsaktivitet (MRFK-retningslinjer 2024); forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 1 pålegg fylkeskommunen å stimulere til friluftsliv gjennom eigne tiltak og fordeling av tilskot – rapportering i tilskotssaka.",
+   "riktig_mal": null
+  },
+  {
+   "id": "82ba8b13-5672-4277-96fd-500d32ec039f",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Studiekontrakt ved fylkeskommunalt eigd fagskole – som kort 3, tilleggstypen eigarrolle passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "6c3e1ab2-38e5-4949-b4b2-98070997f63b",
+   "gruppe": "fylkeskommune",
+   "svar": "feil",
+   "begrunnelse": "Samarbeidsavtale om å bli «Læreplassgarantist» er ei frivillig fylkeskommunal partnarskapsordning (Nordland 2019) om å ta inn lærlingar, ikkje søknad om godkjenning som lærebedrift etter oppll. § 7-5 jf. § 7-6 eller samarbeidsorgan § 7-12.",
+   "riktig_mal": "Rekruttering av lærebedrifter og formidling til læreplass (oppll. § 7-7) / ikkje-lovpålagd samarbeidsavtale"
+  },
+  {
+   "id": "62d0fb1b-3322-4c07-b88b-80237f0f51fa",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Melding om kontrakt for fagbrev på jobb: kontrakt om opplæring skal godkjennast av fylkeskommunen, oppll. § 7-1 fjerde ledd og § 7-2 andre ledd.",
+   "riktig_mal": null
+  },
+  {
+   "id": "af969bf7-c408-4c7c-90db-efc8539924a9",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Klage på ikkje bestått fag-/sveine-/kompetanseprøve, opplæringsforskrifta §§ 10-9 og 10-10 – klage i prøvesaka er handling under masteren.",
+   "riktig_mal": null
+  },
+  {
+   "id": "3d0e7397-5eec-4150-a50d-4a098947d9ca",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Rektor kan gi karakter ved opptil 15 % eigenmeldt/udokumentert fråvær, opplæringsforskrifta § 9-8 fjerde ledd – vurdering/standpunkt i vgo. (§ 9-8 manglar i masterens hjemmel, men det gjeld mål 1.)",
+   "riktig_mal": null
+  },
+  {
+   "id": "44ad8063-cfb8-4f2b-b203-c09e5c2892de",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Påmelding/oppfølging av fagleg leiar og instruktør i lærebedrift er fylkeskommunens rettleiing av lærebedrifter, oppll. § 7-9 første ledd, jf. § 7-6 andre ledd – § 7-9 inngår i masteren.",
+   "riktig_mal": null
+  },
+  {
+   "id": "5078a026-0ae9-49da-bec3-d83e8de1dbb6",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Nominasjon til Tilgjengelighetsprisen; prisar er ikkje lovpålagde – tilleggstypen passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "e7ef4bc5-cb40-4fae-932b-36f52283ccec",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Samtykke frå elev/føresette før vedtak om individuelt tilrettelagd opplæring, oppll. § 11-7 (jf. § 11-6) – del av ITO-saka.",
+   "riktig_mal": null
+  },
+  {
+   "id": "55b35c9a-0629-47ca-a4ea-b69f90f5be68",
+   "gruppe": "fylkeskommune",
+   "svar": "feil",
+   "begrunnelse": "Overgangsskjemaet frå grunnskole til vgo gjeld elevar med behov for tilrettelegging og oppfølging generelt (lærevanskar, sjukdom, sosiale vanskar, fråvær) og er informasjonsoverføring i overgangen, oppll. § 9-5; det er ikkje søknad om fysisk tilrettelegging/hjelpemiddel/personleg assistanse etter §§ 11-4 og 11-5.",
+   "riktig_mal": "Overgangen frå grunnskolen til vidaregåande opplæring (oppll. § 9-5), evt. inntak med fortrinnsrett (opplæringsforskrifta §§ 4-21, 4-22)"
+  },
+  {
+   "id": "d873c229-1862-48ab-bb3d-d2026ac27477",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Eigenerklæring om driftsvilkår er vedlegg til søknad om drosjeløyve, yrkestransportlova § 9 jf. § 4 og § 12 andre ledd.",
+   "riktig_mal": null
+  },
+  {
+   "id": "3bde6807-12ea-4dc3-b44a-5abe71906308",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Karriererettleiing for flyktningar: fylkeskommunen skal sørgje for karriererettleiing, integreringsloven § 4 tredje ledd og § 11 tredje ledd, jf. oppll. § 28-9.",
+   "riktig_mal": null
+  },
+  {
+   "id": "02f1726c-bdd0-4ccb-9ada-4472ee997ac8",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Vedlegg til søknad om inntak til utdanningsprogram tilrettelagt for toppidrett, opplæringsforskrifta § 4-6 – inntakssaka.",
+   "riktig_mal": null
+  },
+  {
+   "id": "fc2dc145-a074-488e-b278-4bbb87e62602",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Tilrettelagd skoleskyss for vgo-elevar (funksjonsnedsetting), oppll. § 9-1 og § 28-7 første ledd.",
+   "riktig_mal": null
+  },
+  {
+   "id": "62f7bb94-b454-4424-b7fc-d8feeb367094",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Innmelding av grunnskoleelev til opplæring ved sjukehusskole (SMI-skolen) – fylkeskommunen oppfyller retten for innlagde i helseinstitusjon, oppll. § 28-4.",
+   "riktig_mal": null
+  },
+  {
+   "id": "7d1c2a88-f524-4ed0-9d3e-014c101e03a4",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Etablereropplæring for innvandrarar er eit ikkje-lovpålagt næringsretta tiltak (regional utvikling); integreringsloven § 4 gir berre eit generelt planansvar – tilleggstypen næring er rimeleg.",
+   "riktig_mal": null
+  },
+  {
+   "id": "294a89fc-6564-4f15-91b4-cae1fcbb4ff7",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Kulturnæringsfondet Finnmark er eit eige fylkeskommunalt fond, ikkje lovpålagt – tilleggstypen kulturfond passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "3636b6c7-fc03-47ab-9978-21f18e986628",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Klage på formelle feil ved eksamen for privatistar – klage i eksamenssaka (opplæringsforskrifta kap. 10, jf. kap. 9 eksamen) er handling under masteren.",
+   "riktig_mal": null
+  },
+  {
+   "id": "6c606066-9433-4453-bacc-6ec32b16cf48",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om skoleskyss for grunnskoleelevar – fylkeskommunen oppfyller retten, oppll. § 28-7 første ledd, jf. § 4-1 (unntak for særleg farleg veg som kommunen har).",
+   "riktig_mal": null
+  },
+  {
+   "id": "d57c06d6-e15c-43e1-9a8d-69671e83ea8c",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Tilskot til skolevegtiltak på kommunale vegar er ei frivillig tilskotsordning; vegtrafikkloven § 40 a gir berre tilrådings-/samordningsansvar – tilleggstypen trafikktryggleik passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "cb7f4834-c7f0-488a-bc04-58293558b10a",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Vedlegg til VIGO-søknad for minoritetsspråklege/nyleg komne søkjarar (individuell behandling, tidleg frist), opplæringsforskrifta § 4-9 andre ledd og § 4-20 – inntakssaka.",
+   "riktig_mal": null
+  },
+  {
+   "id": "8c85b190-3b57-4e3e-96b0-feeebf1a5b47",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på tilskot til fysisk tilrettelegging for friluftsliv i nærmiljøet; forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 1 (eigne tiltak og tilskot til ferdselsårer og anlegg) – rapportering i tilskotssaka.",
+   "riktig_mal": null
+  },
+  {
+   "id": "2ebc7ef7-f6e2-4e1c-b884-c98b4b847b4b",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på fylkeskommunalt tilskot til kulturarvtiltak; ikkje lovpålagd tilskotsordning – tilleggstypen kulturtilskot er dekkjande.",
+   "riktig_mal": null
+  },
+  {
+   "id": "35cb80c6-66bf-48ba-a1ff-440e286f616f",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av lærekontrakt/opplæringskontrakt, oppll. § 7-2, opplæringsforskrifta § 6-1 (Udir-skjema).",
+   "riktig_mal": null
+  },
+  {
+   "id": "db9ff6f0-ae40-4298-83b0-42e69300431f",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om status som prioritert gjesteelev gjeld inntak til skole i anna fylke, oppll. § 28-2, opplæringsforskrifta § 4-8 tredje ledd og lokal forskrift om inntak § 4-5.",
+   "riktig_mal": null
+  },
+  {
+   "id": "ac5de4cc-0d5d-4e2c-9053-a67027c88425",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Tilvising til PP-tenesta for vgo-elevar, oppll. § 11-13.",
+   "riktig_mal": null
+  },
+  {
+   "id": "d15f7180-315c-464f-9157-d1526882698f",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av dokumentasjon (vitnemål, kompetansebevis, fag-/sveinebrev) for privatistar og elevar, opplæringsforskrifta § 9-54.",
+   "riktig_mal": null
+  },
+  {
+   "id": "513ae87f-1a15-432e-b9f0-7a9e6cfb8431",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om utsetjing av innlandsfisk til fylkeskommunen, utsettingsforskrifta § 2 fjerde ledd og § 3, jf. lakse- og innlandsfiskloven § 10.",
+   "riktig_mal": null
+  },
+  {
+   "id": "6d174872-6a9c-43f1-abd2-d0b2fb9160cf",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fag-/sveinebrev eller vitnemål trass i ikkje bestått fellesfag (store lærevanskar), opplæringsforskrifta § 9-49 tredje ledd.",
+   "riktig_mal": null
+  },
+  {
+   "id": "a84a926b-fa45-4b44-b028-b9339920d1b3",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning som lærebedrift, oppll. § 7-5, opplæringsforskrifta § 6-13.",
+   "riktig_mal": null
+  },
+  {
+   "id": "64250ccd-f29a-4191-9ece-148b459881f5",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Reservasjon av skoleplass for elev som må avbryte – inntakssak etter opplæringsforskrifta kap. 4 (lokal forskrift om inntak § 4-5), oppll. § 5-1.",
+   "riktig_mal": null
+  },
+  {
+   "id": "d37374af-3123-432a-81d9-cac470bd6731",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Melding/søknad om meir opplæring i fag som ikkje er bestått, opplæringsforskrifta § 4-3 jf. § 5-2 – rett og inntak.",
+   "riktig_mal": null
+  },
+  {
+   "id": "4b257681-43ae-45af-bd8a-079ee5cf8738",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Tilskot til «Liv og røre» (folkehelse i skolen) er ikkje lovpålagt tilskot – tilleggstypen folkehelse passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "ac645524-c8dd-47b9-adcf-0ab5ad574271",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på stimuleringsmidlar til friluftslivets ferdselsårer (statleg prosjekt), forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 1 (fordeling av statlege midlar, ferdselsårer, statlege prosjekt).",
+   "riktig_mal": null
+  },
+  {
+   "id": "7cc9f04f-1981-4a88-9018-fe12feba8217",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Skjemaet dekkjer både innmelding til kontrakt om opplæring (oppll. § 7-2) og oppmelding til fag-/sveineprøve (opplæringsforskrifta § 9-56, § 9-55) for modulkandidatar – begge mål er riktige.",
+   "riktig_mal": null
+  },
+  {
+   "id": "9551477f-8b0c-4c32-9d86-bdee3ef4e1fb",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på masterstipend (fylkeskommunal kompetansesatsing, ikkje lovpålagt) – tilleggstypen kompetanse passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "dfab1fc3-65b6-49e1-bacf-ef34b291d473",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om unntak frå krav om bestått fellesfag for dokumentasjon ved store lærevanskar, opplæringsforskrifta § 9-49.",
+   "riktig_mal": null
+  },
+  {
+   "id": "c22fa29e-c483-49d2-ba34-3a5b258f3eb3",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Den kulturelle spaserstokken er ei statleg/fylkeskommunal tilskotsordning utan lovplikt – rapportering under tilleggstypen kultur passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "f23ec831-5b2a-4d22-ade9-6da3bf4cd9c0",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Melding om felt sel, forskrift om regulering av sel på norskekysten § 9 (og § 13) – handling under løyvet.",
+   "riktig_mal": null
+  },
+  {
+   "id": "e233ed13-9ee5-4144-8bd1-efa8bd709291",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til reklame langs (fylkes)veg, veglova § 33 med fylkeskommunen som vegstyresmakt for fylkesveg.",
+   "riktig_mal": null
+  },
+  {
+   "id": "43c3c03e-8cbd-4c09-98fc-b16e005dcbd4",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Dokumentasjon av gyldig fråvær ved eksamen gir rett til utsett eksamen, opplæringsforskrifta § 9-36 andre ledd.",
+   "riktig_mal": null
+  },
+  {
+   "id": "1425d216-ac27-47a1-a211-aea9eebc3235",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om meir opplæring for vaksne (Karriere Innlandet), oppll. § 18-3, opplæringsforskrifta § 14-2 og §§ 13-3/13-4.",
+   "riktig_mal": null
+  },
+  {
+   "id": "fbb25b96-774c-4c0a-989e-f305af7d7fb4",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Stimuleringsmidlar til fagopplæring er fylkeskommunale ekstramidlar utover lovpålagt lærlingtilskot (§ 7-8) – tilleggstypen kompetanse passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "1582fdf7-12c5-49ea-b536-71435681b4f4",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Legeerklæring er vedlegg til søknad om TT-kort – tilleggstypen TT-ordninga (ikkje lovpålagt).",
+   "riktig_mal": null
+  },
+  {
+   "id": "b7494d6f-9a0d-4cb1-a672-90efc6787471",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Rapport på tilskot til vegetasjonsrydding mot viltpåkøyrslar – frivillig trafikktryggleikstilskot, tilleggstypen passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "e3af3b93-c727-4f32-9b9d-6cf6d0ea5632",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Melding om flytting til/frå barnevernsinstitusjon, oppll. § 28-3.",
+   "riktig_mal": null
+  },
+  {
+   "id": "14165e9c-4a9f-41f5-9a69-03b9c9499ac9",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Tilskot til førebyggjande trafikktryggleiksarbeid – ikkje lovpålagt tilskot (vegtrafikkloven § 40 a gir berre samordningsansvar).",
+   "riktig_mal": null
+  },
+  {
+   "id": "11f2fe5c-d09d-4f10-b098-fc7d6fab8d50",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om kontrakt for fagbrev på jobb, oppll. § 7-1 fjerde ledd og § 7-2.",
+   "riktig_mal": null
+  },
+  {
+   "id": "6f8eab96-9621-4a78-9d01-482aaf520ca7",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om elevbustad – fylkeskommunen skal hjelpe med bustad/elevheim, oppll. § 9-3 og § 28-7 femte ledd.",
+   "riktig_mal": null
+  },
+  {
+   "id": "65078853-8548-46e2-af8e-faffb9f31817",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Heimfylket gjer vedtak om individuelt tilrettelagd opplæring for elevar i privatskolar etter oppll. § 11-6 jf. § 11-7, privatskolelova § 3-6 andre ledd – same vedtakstype (privatskolelova § 3-6 burde stå i hjemmelen, mål 1).",
+   "riktig_mal": null
+  },
+  {
+   "id": "f031c6f1-4941-4d4d-97f2-753c5374f312",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Tilskot til lågterskeltiltak rus og livsmeistring er ikkje lovpålagt tilskot – tilleggstypen folkehelse passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "edd1d85a-e833-402b-93cd-151f1c4a975c",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Kandidatar som ikkje har bestått fag-/sveineprøve, har rett til meir opplæring på vg3 og søkjer inntak, opplæringsforskrifta § 5-2 tredje ledd og § 4-9 femte ledd, jf. oppll. § 5-1.",
+   "riktig_mal": null
+  },
+  {
+   "id": "9a53f720-a83d-4e8e-b09a-fc25a5a896e9",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til jakt på kystsel til fylkeskommunen, forskrift om regulering av sel på norskekysten §§ 6 og 8.",
+   "riktig_mal": null
+  },
+  {
+   "id": "be0f3156-6ecb-4e5f-85ac-1f72cb0d11cb",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tilskot til kulturtiltak – ikkje lovpålagt, tilleggstypen kultur passer.",
+   "riktig_mal": null
+  },
+  {
+   "id": "6733ab4d-f9e8-4a50-b8b6-98ae32dc91e4",
+   "gruppe": "fylkeskommune",
+   "svar": "riktig",
+   "begrunnelse": "Klage på standpunktkarakter i fag og i orden og oppførsel, opplæringsforskrifta §§ 10-4 og 10-6 (statsforvaltaren klageinstans) – klage i vurderingssaka er handling under masteren.",
+   "riktig_mal": null
+  }
+ ]
+}

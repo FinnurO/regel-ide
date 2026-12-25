@@ -1,0 +1,180 @@
+{
+ "agent": "j2",
+ "dato": "2026-12-25",
+ "om": "Kontrollmåling 5, delen for kommunene (samme agent og instruks som delen for fylkeskommunene og statsforvalterne).",
+ "vurderinger": [
+  {
+   "id": "bolig-tilskudd",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Bustøttelova § 14 første ledd og § 15 første ledd: «Kommunen kan etter søknad gje tilskot». Bestemmelsene er rette og i kraft, og kompetanse er rett pliktart (ingen rettskrav).",
+    "kilder": [
+     "korpus (les.py): lov/2012/08/24/64 §§ 14, 15"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Nivået er rett: begunstigande «kan»-vedtak utan rettskrav, og kommunen prioriterer innanfor eigne midlar. Ingen hjemmel for kommunal forskrift. Grunngivinga bør rettast. «Innanfor rammen frå Husbanken» gjeld ikkje kommunane generelt: Husbanken-ramma etter forskrift 2025 nr. 709 gjeld berre Finnmark-kommunar med bygdevekstavtale (§ 2). Rettsgrunnlaget for skjønnet er «kan» i § 14 første ledd og § 15 første ledd.",
+    "kilder": [
+     "korpus (les.py): lov/2012/08/24/64 §§ 14, 15; forskrift/2025/04/29/709 § 2"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Formålet og målgruppa dekkjer ikkje § 15. Tilskot til tilpassing er ikkje avgrensa til vanskelegstilte. Det gjeld «personar med behov for tilpassa bustad no eller i framtida», også «eldre» som treng å tilpasse bustaden for å bu heime, og det «kan vere» behovsprøvd (§ 15 første og andre ledd). § 14 gjeld vanskelegstilte med låg inntekt, også reetablering, og personar med langvarige økonomiske problem skal prioriterast. Resultatet «Tilskudd» er rett.",
+    "kilder": [
+     "korpus (les.py): lov/2012/08/24/64 §§ 14, 15"
+    ],
+    "forslag": "Formål: Hjelpe vanskelegstilte på bustadmarknaden med låg inntekt å etablere seg i eigen bustad (§ 14), og hjelpe personar som no eller i framtida treng tilpassa bustad, også eldre, å finansiere nødvendig tilpassing (§ 15). Målgruppe: vanskelegstilte på bustadmarknaden med låg inntekt; husstandar der nokon har eller vil få behov for tilpassa bustad, også eldre."
+   }
+  },
+  {
+   "id": "ho-skolehelse",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Hol § 3-2 første ledd nr. 1 bokstav a (helsetenester i skolar) og bokstav b (helsestasjonsteneste). Bokstavane er falne ut av korpusteksten, men Helsedirektoratets kommentar til § 3-2 stadfestar dei. Forskrifta om helsestasjons- og skolehelsetjenesten er i kraft; dei bærande paragrafane er § 3 første ledd nr. 2, § 5 og § 6. Plikt er rett.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/30 §§ 3-1, 3-2; forskrift/2018/10/19/1584 §§ 2, 3, 5, 6",
+     "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-2-kommunens-ansvar-for-helse-og-omsorgstjenester"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen hjemmel for lokal forskrift. Kommunen fastset omfanget over minstekrava i forskrifta §§ 5 og 6 innanfor «nødvendige» og forsvarlege tenester (hol § 3-1 første ledd). Definisjonen nemner det uttrykkeleg som lokalt skjønn.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/30 § 3-1; forskrift/2018/10/19/1584 §§ 5, 6"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Formålet «Fremme helse hos skoleelever og ungdom» er for snevert. Etter forskrifta § 1 skal tenesta også fremje gode sosiale og miljømessige forhold, førebyggje sjukdom og skadar, utjamne sosiale helseforskjellar og førebyggje, avdekkje og avverje vald, overgrep og omsorgssvikt. Det siste er eit sjølvstendig og sentralt formål, jf. §§ 5 og 6 nr. 4. Resultatet og målgruppa stemmer (forskrifta § 2 og § 3 første ledd nr. 2).",
+    "kilder": [
+     "korpus (les.py): forskrift/2018/10/19/1584 §§ 1, 2, 3, 5, 6"
+    ],
+    "forslag": "Formål: Fremme psykisk og fysisk helse og gode sosiale og miljømessige forhold, forebygge sykdom og skader, utjevne sosiale helseforskjeller og forebygge, avdekke og avverge vold, overgrep og omsorgssvikt hos elever og ungdom (forskrift om helsestasjons- og skolehelsetjenesten § 1)."
+   }
+  },
+  {
+   "id": "lb-konsesjon",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Konsesjonsloven § 2 første ledd legg konsesjonsmyndigheita til «Kongen». Kongen «kan gi forskrift om at myndigheten ... tildeles kommunen». Sjølve tildelinga til kommunen står i forskrift 8. desember 2003 nr. 1479 § 1 første ledd («Kommunen avgjør saker i henhold til konsesjonsloven §§ 2 første ledd ...»), men den er ikkje oppgitt. Forskrifta om konsesjonsfrihet § 4 gjeld registrering av eigenfråsegn om konsesjonsfridom i matrikkelen og ber verken konsesjon eller boplikt. Vurderingsmomenta i § 9 første ledd og vilkåra i § 11 manglar òg. Pliktarten «plikt» er rett.",
+    "kilder": [
+     "korpus (les.py): lov/2003/11/28/98 §§ 2, 5, 9, 11, 12; forskrift/2003/12/08/1479 § 1; forskrift/2003/12/08/1434 § 4"
+    ],
+    "forslag": "konsesjonsloven § 2 første ledd, jf. forskrift 8. desember 2003 nr. 1479 § 1 første ledd (tildeling til kommunen); § 5 andre ledd, § 9 første og fjerde ledd, § 11 og § 12; plikt"
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Konsesjonsvurderinga etter § 9 første ledd (bosetjing i området, driftsmessig god løysing, heilskapleg ressursforvaltning og kulturlandskap) og § 9 fjerde ledd (tilknyting og livssituasjon «kan tillegges vekt») er ei samla skjønnsvurdering utan rettskrav. Det er lokalt skjønn. Nedsett konsesjonsgrense er statleg forskrift (§ 7, Landbruksdirektoratet etter forskrift 1479 § 6) og står rett under «betinget».",
+    "kilder": [
+     "korpus (les.py): lov/2003/11/28/98 §§ 7, 9; forskrift/2003/12/08/1479 § 6"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet følgjer § 1. Resultatet «konsesjon eller fritak frå boplikt» er rett nok: «fritak» er i realiteten konsesjon etter § 9 fjerde ledd for den som ikkje skal oppfylle boplikta etter § 5 andre ledd, eller lemping av vilkår etter § 11 første ledd. Avslag og konsesjon på vilkår kan nemnast. Målgruppa (erververar) stemmer.",
+    "kilder": [
+     "korpus (les.py): lov/2003/11/28/98 §§ 1, 5, 9, 11"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "lb-skogfond",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Skogbrukslova § 14 (skogfond og forskriftsheimel i femte ledd), og forskrift om skogfond § 11 (formål), § 12 (krav om utbetaling sendast kommunen) og § 17 (kommunen kontrollerer før utbetaling). Bestemmelsene er i kraft og legg oppgåva direkte til kommunen. Plikt er rett.",
+    "kilder": [
+     "korpus (les.py): lov/2005/05/27/31 § 14; forskrift/2006/07/03/881 §§ 11, 12, 17"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Utbetaling skjer etter nasjonale vilkår (§ 11 første ledd), og skogeigaren har krav på midlane når tiltaket er dokumentert. «Kan» i § 11 tredje ledd (avgrense utbetaling når det er klare behov for skogkultur) er eit inngrep på nasjonale vilkår og gjer det ikkje til lokalt skjønn. Ingen hjemmel for lokal forskrift.",
+    "kilder": [
+     "korpus (les.py): forskrift/2006/07/03/881 §§ 11, 12"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet følgjer forskrifta § 1 og skogbrukslova § 14 første ledd. Resultatet er utbetaling frå skogfond, og målgruppa er skogeigarar.",
+    "kilder": [
+     "korpus (les.py): forskrift/2006/07/03/881 § 1; lov/2005/05/27/31 § 14"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "lb-vernskog",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Skogbrukslova § 12 første og andre ledd: statsforvaltaren gir forskrift om vernskog, og forskrifta kan fastsetje reglar om meldeplikt. Dei regionale vernskogforskriftene er ikkje i korpuset. Kommunale kjelder viser kva dei seier: hogst i vernskog skal meldast til kommunen, og kommunen avgjer om hogsten kan gjennomførast og kan setje vilkår (Oppdal, Bygland; ny Buskerud-forskrift frå 2026). Plikt er rett. Andre ledd bør oppgjevast.",
+    "kilder": [
+     "korpus (les.py): lov/2005/05/27/31 § 12",
+     "https://www.oppdal.kommune.no/tjenester/naring-og-landbruk/landbruk/skog-og-utmark/meldeplikt-for-hogst-i-vernskog/",
+     "https://www.bygland.kommune.no/tenester/naring-landbruk-og-naturforvaltning/landbruk/skogbruk/hogst-i-vernskog/",
+     "https://www.krodsherad.kommune.no/aktuelt/ny-forskrift-om-vernskog-opp-mot-fjellet-trer-i-kraft-1-januar-2026.33608.aspx"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Reglane står i regional forskrift frå statsforvaltaren. Det er ikkje kommunal forskrift, og den geografiske variasjonen er rett plassert i «betinget». Kommunen kan ikkje gi forskrift, og at kommunen kan nekte eller setje vilkår, er eit inngrep på vilkår fastsette av staten, som etter definisjonen ikkje gjer tenesta til lokalt skjønn.",
+    "kilder": [
+     "korpus (les.py): lov/2005/05/27/31 § 12"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Formålet gjengir berre første punktum i § 12 første ledd. Andre punktum («område opp mot fjellet eller ut mot havet der skogen er sårbar og kan bli øydelagt ved feil skogbehandling») manglar, og det er den vanlegaste vernskogtypen (t.d. Buskerud-forskrifta om vernskog opp mot fjellet). Resultatet (avklaring av hogsten) og målgruppa (eigarar av vernskog) stemmer, men resultatet bør nemne godkjenning med eller utan vilkår eller nekting.",
+    "kilder": [
+     "korpus (les.py): lov/2005/05/27/31 § 12",
+     "https://www.krodsherad.kommune.no/aktuelt/ny-forskrift-om-vernskog-opp-mot-fjellet-trer-i-kraft-1-januar-2026.33608.aspx"
+    ],
+    "forslag": "Formål: Verne skog som gir vern for annen skog eller mot naturskader, og sårbar skog opp mot fjellet eller ut mot havet som kan bli ødelagt ved feil skogbehandling (skogbrukslova § 12 første ledd). Resultat: avklaring av meldt hogst – godkjenning, eventuelt med vilkår, eller nekting."
+   }
+  },
+  {
+   "id": "mhv-klage",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Folkehelseloven § 7 a første ledd (kommunen «skal føre tilsyn» og treffe enkeltvedtak), § 8 (krav til verksemder og eigedommar), § 13 (gransking) og § 14 (retting). Forskrift om miljørettet helsevern er i kraft; § 4 andre ledd og §§ 7–10 er dei bærande. Plikt er rett.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/29 §§ 7a, 8, 13, 14; forskrift/2003/04/25/486 §§ 4, 7-10"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "§ 7 a første ledd tredje punktum: kommunen «skal prioritere sin tilsynsvirksomhet etter en vurdering av helserisiko». Definisjonen nemner nettopp risikobasert prioritering av tilsyn som lokalt skjønn. Ingen hjemmel for lokal forskrift i lova eller forskrifta.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/29 § 7a; forskrift/2003/04/25/486"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Formålet «Følge opp forhold som kan skade helsen» skildrar kommunen si aktivitet og er snevrare enn lova. § 8 gjeld «helseskade eller helsemessig ulempe», og § 14 gjeld forhold som «direkte eller indirekte kan ha negativ innvirkning på helsen». Etter § 1 andre ledd og forskrifta § 1 er formålet å verne befolkninga mot miljøfaktorar som kan ha negativ innverknad på helsa. Resultatet og målgruppa stemmer.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/29 §§ 1, 8, 14; forskrift/2003/04/25/486 § 1"
+    ],
+    "forslag": "Formål: Beskytte befolkningen mot faktorer i miljøet som direkte eller indirekte kan ha negativ innvirkning på helsen, slik at virksomheter og eiendommer ikke medfører fare for helseskade eller helsemessig ulempe (folkehelseloven § 1 andre ledd og § 8; forskrift om miljørettet helsevern § 1)."
+   }
+  }
+ ]
+}

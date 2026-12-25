@@ -16,7 +16,10 @@ RUNDER = {'1': dict(m=('a1', 'a2'), s=('b1', 'b2'), um='utvalg-mastere.json', us
           '3': dict(m=('e1', 'e2'), s=('f1', 'f2'), um='utvalg-mastere-3.json', us='utvalg-skjema-3.json'),
           # [Ny, oppfølgingen av #607 2026-12-25] Runde 4: kontrollmåling av de rettede masterne (ikke tilfeldig) og skjemakoblingen med nytt frø,
           # 60 per gruppe. Skjemaagentene er to per gruppe (h1 og h2 for hver gruppe), samlet i svar-skjema-h1/h2.json.
-          '4': dict(m=('g1', 'g2'), s=('h1', 'h2'), um='utvalg-mastere-4.json', us='utvalg-skjema-4.json')}
+          '4': dict(m=('g1', 'g2'), s=('h1', 'h2'), um='utvalg-mastere-4.json', us='utvalg-skjema-4.json'),
+          # [Ny, måling 5 2026-12-25] Fylkeskommunenes skjemakobling på nytt (frø 847263, 60 skjema, agentene I1 og I2) og en kontrollmåling (ikke
+          # tilfeldig) av masterne som var usikre fordi de er rettet etter en måling (J1 og J2; kommunedelen måles i kommune-mastere/presisjon).
+          '5': dict(m=('j1', 'j2'), s=('i1', 'i2'), um='utvalg-mastere-5.json', us='utvalg-skjema-5.json')}
 
 
 def wilson(k, n, z=1.96):
