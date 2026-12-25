@@ -1,0 +1,305 @@
+{
+ "agent": "b1",
+ "vurderinger": [
+  {
+   "id": "175b1c67-9960-4677-a5c1-e40981955fb3",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fritak fra taushetsplikt for vitneforklaring hører til saken (strpl. § 118 / tvl. § 22-3 med delegering til statsforvalteren)."
+  },
+  {
+   "id": "29ab3f09-8c2e-48da-869c-23fa8617f0d2",
+   "svar": "riktig",
+   "begrunnelse": "Søknaden om TT-kort er søknaden i TT-ordningen; ikke lovpålagt, målet er riktig."
+  },
+  {
+   "id": "ba352614-d64f-47e3-8b31-500f2614f2c2",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av ny/kopi av fagdokumentasjon hører til dokumentasjonssaken (opplæringsforskrifta § 9-54 sjuande ledd: ny dokumentasjon når den går tapt)."
+  },
+  {
+   "id": "377ca0af-888c-4f95-b637-6b0e40973d99",
+   "svar": "feil",
+   "begrunnelse": "Rapportering på tilskudd til kommunale frisklivs-, lærings- og mestringstilbud er folkehelse, ikke kultur; hører til tilleggstypen for frivillighet/folkehelse/inkludering."
+  },
+  {
+   "id": "2b45f7e9-eaca-4f2d-81d1-22f1cde8a918",
+   "svar": "feil",
+   "begrunnelse": "Tilskudd til vilttiltak er en egen viltordning (forskrift om tilskudd til viltformål §§ 2-4, søknad til Landbruksdirektoratet), ikke landbrukstilskudd der kommunen vedtar."
+  },
+  {
+   "id": "3f147958-d0b6-4802-b31f-825bdd923f08",
+   "svar": "usikker",
+   "begrunnelse": "Nominasjon til en folkehelsepris er ikke søknad om tilskudd og knapt en tjeneste for innsenderen; feltet (folkehelse) stemmer, men tilleggstypen gjelder tilskudd."
+  },
+  {
+   "id": "4709fc6f-6ae8-43eb-93f4-39c92f312b88",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter forurensningsforskriften kap. 27 (forbrenning av rene brensler) er meldingen i bransjemasteren."
+  },
+  {
+   "id": "72ef3b81-0ccb-4595-acee-9070f8f9d499",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om idrettsstipend hører til tilleggstypen for idrettstilskudd og -stipend."
+  },
+  {
+   "id": "064cdd93-b141-477a-af8f-dc16a6678b55",
+   "svar": "riktig",
+   "begrunnelse": "Egenerklæring er vedlegg til søknaden om TT-kort i samme sak."
+  },
+  {
+   "id": "a01aacfd-b474-4068-8ca4-ffa8153890a5",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter kap. 27 er meldingen i bransjemasteren."
+  },
+  {
+   "id": "d873c229-1862-48ab-bb3d-d2026ac27477",
+   "svar": "riktig",
+   "begrunnelse": "Egenerklæring om driftsvilkår er vedlegg/oppfølging i saken om drosjeløyve (yrkestransportlova § 9, driftsvilkår ved einerett § 9 b)."
+  },
+  {
+   "id": "93ad8f7b-51fb-485a-9d7a-1600e8482b65",
+   "svar": "riktig",
+   "begrunnelse": "Søknaden er løyvesaken etter forskrift om utsetting av utenlandske treslag § 4."
+  },
+  {
+   "id": "2dbe8bf4-8097-45f6-9f5f-77bbf9501355",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på kunstproduksjonstilskudd er rapportering i kulturtilskuddssaken."
+  },
+  {
+   "id": "a12602dd-e9fd-47a0-a82e-44ec2642c355",
+   "svar": "usikker",
+   "begrunnelse": "Skjemaet («bli fast verge eller representant») er rekruttering og dekker også faste verger etter vergemålsloven § 26, ikke bare representant etter utl. § 98 b; koblingen er bare delvis."
+  },
+  {
+   "id": "fc79f114-8045-4b7c-a0cd-7ed6197bb900",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på Møremusikar-tilskudd hører til kulturtilskudd."
+  },
+  {
+   "id": "3422110c-b58d-463a-94e3-069f79c2af8c",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter kap. 29 hører til bransjemasteren."
+  },
+  {
+   "id": "71f96f19-4461-473c-918d-e80c78748d7a",
+   "svar": "riktig",
+   "begrunnelse": "Veiledningssiden om innholdet i søknad om tillatelse etter forurensningsloven § 11 hører til tillatelsessaken."
+  },
+  {
+   "id": "48bfc132-7ca8-41e3-aae8-49844b0b1db0",
+   "svar": "riktig",
+   "begrunnelse": "Godkjenning av lærebedrift, nytt lærefag og samarbeidsorgan er nettopp oppll. § 7-5 og § 7-12."
+  },
+  {
+   "id": "d473d7cd-a931-46ec-90f9-c45388c400c7",
+   "svar": "usikker",
+   "begrunnelse": "Samlesiden vergemal.no/skjema dekker også vergemål for mindreårige (forvaltning av midler, samtykke), mens målet bare er vergemål for voksne; koblingen er ufullstendig."
+  },
+  {
+   "id": "f5c7ac38-e241-463f-8f85-a32dd6fb4012",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om askespredning er søknaden etter gravplassloven § 20 andre ledd."
+  },
+  {
+   "id": "96146217-15c7-42b7-9d2b-c20cea70949a",
+   "svar": "usikker",
+   "begrunnelse": "Innholdet hører til veglova § 32, men skjemaet er merket «Test» og er trolig ikke en reell publisert tjeneste."
+  },
+  {
+   "id": "2cdc2533-1243-4fca-a91f-2a593f6b2cd4",
+   "svar": "feil",
+   "begrunnelse": "Tilskudd til styrking av frivillig aktivitet og deltakelse hører til tilleggstypen for frivillighet/folkehelse/inkludering, ikke kulturtilskudd."
+  },
+  {
+   "id": "9c0b9427-2627-4c35-87d2-825c1eac626e",
+   "svar": "riktig",
+   "begrunnelse": "Melding om elev som avbryter opplæringen går til oppfølgingstjenesten (oppll. § 9-4)."
+  },
+  {
+   "id": "93312ae0-b77f-4134-b5b8-0672a91f7ac3",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter kap. 29 hører til bransjemasteren."
+  },
+  {
+   "id": "84bb0088-4010-4e1d-9d4b-c23627f33cf9",
+   "svar": "riktig",
+   "begrunnelse": "Mottak/gjenvinning av brukt asfalt og betong krever tillatelse etter forurensningsloven § 11 (jf. avfallsforskriften § 14a-6); årsrapporten er rapportering i tillatelsessaken."
+  },
+  {
+   "id": "c7991707-5d8b-437c-bad0-58a35032168e",
+   "svar": "riktig",
+   "begrunnelse": "Gravemelding for arbeid i eller langs fylkesveg hører til saken etter veglova § 32."
+  },
+  {
+   "id": "c5c07ef5-5ecc-4bfa-b29d-30886bbeca6a",
+   "svar": "usikker",
+   "begrunnelse": "Bestilling av kopi av bevilling er dokumentbestilling og gjelder både separasjons- og skilsmissebevilling; bare separasjon er tildelt."
+  },
+  {
+   "id": "bcf13602-c997-4d2d-84a7-5ed5167b272f",
+   "svar": "riktig",
+   "begrunnelse": "Statsforvalteren fatter vedtak om tilskudd ved produksjonssvikt (forskriften § 11 første ledd)."
+  },
+  {
+   "id": "128b292a-0144-4aa4-a2fd-a6e68cd3d852",
+   "svar": "riktig",
+   "begrunnelse": "Melding om valg av forliksrådsmedlemmer hører til forliksrådsmasteren (domstolloven § 57, § 60)."
+  },
+  {
+   "id": "f71501de-55b9-4f38-ac33-30bc8ac8210b",
+   "svar": "riktig",
+   "begrunnelse": "Søknad fra fagskoler om tilskudd fra fylkeskommunen (fagskoleloven § 29)."
+  },
+  {
+   "id": "7e060018-450a-4a70-9590-50696bd9ddd8",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tillatelse til fysiske tiltak i vassdrag etter forskrift om fysiske tiltak i vassdrag."
+  },
+  {
+   "id": "1425d216-ac27-47a1-a211-aea9eebc3235",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om mer opplæring gjennom Karriere Innlandet (voksenopplæringen) hører til videregående opplæring for voksne (oppll. § 18-3)."
+  },
+  {
+   "id": "b6fd385c-ee5a-4e12-a3bd-82ce922f2949",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om mudring, dumping og utfylling er tillatelse etter forurensningsloven § 11 / forskr. kap. 22, som masteren dekker."
+  },
+  {
+   "id": "8314bd89-163a-4772-a513-7f682cdcdfda",
+   "svar": "feil",
+   "begrunnelse": "Fritak fra vurdering for privatister er fritakssak etter opplæringsforskrifta §§ 9-18 til 9-24 (og § 5-10), som hører til masteren for fritak og vurdering, ikke privatistmasteren (§ 9-27, § 9-39)."
+  },
+  {
+   "id": "eacf5214-2b98-45be-a9ea-b85264d357dd",
+   "svar": "feil",
+   "begrunnelse": "Unntak fra krav om bestått i fellesfag er søknad om dokumentasjon etter opplæringsforskrifta § 9-49 (store lærevansker), ikke inntakssak etter kap. 4."
+  },
+  {
+   "id": "6c606066-9433-4453-bacc-6ec32b16cf48",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om skoleskyss for grunnskoleelever (oppll. § 4-1)."
+  },
+  {
+   "id": "3ada1a8c-ce81-406a-b6ad-3d0910a35d98",
+   "svar": "feil",
+   "begrunnelse": "Fritak fra vurdering i sidemål for privatister er fritak etter opplæringsforskrifta § 9-21, som hører til masteren for fritak og vurdering, ikke privatistmasteren."
+  },
+  {
+   "id": "c14d81ec-3f66-425d-93f9-977cc5033171",
+   "svar": "riktig",
+   "begrunnelse": "Regionalt kulturfond hører til kulturtilskudd og kulturfond."
+  },
+  {
+   "id": "64fcbeb8-cc54-411f-8ef3-149b40c445d0",
+   "svar": "riktig",
+   "begrunnelse": "Bruk av vegareal til arrangement langs fylkesveg (veglova § 57) er dekket av masteren."
+  },
+  {
+   "id": "3c9aa226-c328-4f5a-bcf7-f78080788a94",
+   "svar": "riktig",
+   "begrunnelse": "Tips/bekymringsmelding/klage om forurensning hører til tilsyn med forurensning (forurensningsloven § 48)."
+  },
+  {
+   "id": "382ff00b-7371-4554-8a79-15d2db977de2",
+   "svar": "riktig",
+   "begrunnelse": "Kontaktskjema til oppvekstombudet hører til ombudstilleggstypen."
+  },
+  {
+   "id": "7d1c2a88-f524-4ed0-9d3e-014c101e03a4",
+   "svar": "riktig",
+   "begrunnelse": "Etablereropplæring er et ikke-lovpålagt næringsutviklingstiltak; næringstilleggstypen er den nærmeste."
+  },
+  {
+   "id": "bcec0e55-3e73-4d4f-b15f-a657c593a8d5",
+   "svar": "riktig",
+   "begrunnelse": "Kurs ved fylkeskommunalt eid fagskole hører til eierrolle-tilleggstypen."
+  },
+  {
+   "id": "13b0b064-c7ac-4d35-8811-c21135ac37f9",
+   "svar": "riktig",
+   "begrunnelse": "Tilskudd til kulturarv er et skjønnsmessig kulturtilskudd, ikke lovpålagt."
+  },
+  {
+   "id": "fa2515df-6806-465b-9833-ba77382ef1b1",
+   "svar": "usikker",
+   "begrunnelse": "Rettshjelpskalkulatoren er et veiledningsverktøy for det økonomiske vilkåret, ikke søknad i saken, og gjelder også fri sakførsel (rettshjelpsloven § 16)."
+  },
+  {
+   "id": "e5862d10-8a98-478c-bfbf-6d68e0fa526c",
+   "svar": "usikker",
+   "begrunnelse": "Navnet «Avklaringsskjema bedrift» sier ikke hvilken sak det gjelder; kan være lærebedrift, men også formidling/lærekontrakt eller annen bedriftsordning."
+  },
+  {
+   "id": "c0664252-f13e-4792-b197-6684f817be62",
+   "svar": "usikker",
+   "begrunnelse": "Samme kalkulator (bokmål): veiledningsverktøy, ikke søknad, og dekker også fri sakførsel."
+  },
+  {
+   "id": "cb7f4834-c7f0-488a-bc04-58293558b10a",
+   "svar": "riktig",
+   "begrunnelse": "Vedlegg for minoritetsspråklig søker til inntakssøknaden (opplæringsforskrifta § 4-9 andre ledd)."
+  },
+  {
+   "id": "fbecff5b-e7dc-4a32-8dcd-f9c53a66244b",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter kap. 30 (pukkverk) hører til bransjemasteren."
+  },
+  {
+   "id": "28946518-7d02-424f-b0a3-4175d4c8ca4b",
+   "svar": "usikker",
+   "begrunnelse": "Samme som tvillingskjemaet: kopi av bevilling gjelder både separasjon og skilsmisse og er dokumentbestilling."
+  },
+  {
+   "id": "c248638d-c20c-4a4a-a1c2-e2df626b58a4",
+   "svar": "riktig",
+   "begrunnelse": "Rapport om økonomisk status for person med verge er oppfølging i vergemålssaken (vergemålsloven § 48)."
+  },
+  {
+   "id": "275e3735-8683-4db0-9509-3558039968bb",
+   "svar": "riktig",
+   "begrunnelse": "Hogst i kantvegetasjon langs vassdrag krever fritak etter vannressursloven § 11 tredje ledd."
+  },
+  {
+   "id": "6026992e-5b4e-4c4f-9a34-2b2006066f0e",
+   "svar": "riktig",
+   "begrunnelse": "Klage på formelle feil ved eksamen er klage innenfor vurderingssaken (opplæringsforskrifta § 10-8)."
+  },
+  {
+   "id": "aa8805a7-f2ba-4c25-bb1b-991429db1285",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter kap. 30 hører til bransjemasteren."
+  },
+  {
+   "id": "4d588263-974a-4e1e-b951-bc07e8c46c36",
+   "svar": "riktig",
+   "begrunnelse": "Oppmelding til fagprøve for voksne etter realkompetansevurdering hører til videregående opplæring for voksne (oppll. § 18-3 andre ledd, § 18-8)."
+  },
+  {
+   "id": "75f6c2e2-c28b-407f-aece-704573d321fc",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om regionalt miljøtilskudd avgjøres av kommunen; tilleggstypen passer."
+  },
+  {
+   "id": "e2d3141f-ece7-4c46-8fd3-e2866fe27343",
+   "svar": "riktig",
+   "begrunnelse": "Melding om endring i læreforholdet er endring av kontrakt (oppll. § 7-2)."
+  },
+  {
+   "id": "493af902-f7b9-41c4-b608-84a8ecde035e",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om slambehandling er tillatelse etter forurensningsloven § 11, dekket av masteren."
+  },
+  {
+   "id": "ce6d838c-a826-4a2d-9447-1385a6c8f544",
+   "svar": "riktig",
+   "begrunnelse": "Opplysninger til søknad om mottak og mellomlagring av brukt asfalt/betong hører til tillatelse etter forurensningsloven § 11."
+  },
+  {
+   "id": "799038d8-8ea8-48f3-be73-f820968541e0",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om mer opplæring etter ikke bestått fag-/svenneprøve eller Vg3-eksamen er inntakssak (opplæringsforskrifta § 4-3, § 4-9 femte ledd; oppll. § 5-1)."
+  }
+ ]
+}

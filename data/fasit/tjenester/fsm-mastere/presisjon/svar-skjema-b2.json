@@ -1,0 +1,305 @@
+{
+ "agent": "b2",
+ "vurderinger": [
+  {
+   "id": "799038d8-8ea8-48f3-be73-f820968541e0",
+   "svar": "riktig",
+   "begrunnelse": "Meir opplæring etter ikkje bestått fag-/sveineprøve eller eksamen er ein del av retten til vidaregåande opplæring: forskrifta § 5-2 og § 4-3 (melding til fylkeskommunen), som ligg i kap. 4 som masteren dekkjer."
+  },
+  {
+   "id": "ce6d838c-a826-4a2d-9447-1385a6c8f544",
+   "svar": "riktig",
+   "begrunnelse": "Mottak og mellomlagring av brukt asfalt/betong krev løyve etter forurensningsloven § 11; skjemaet er informasjonskrav til søknaden om løyve (forurensningsforskriften er ikkje i korpuset, men løyvesaka er § 11)."
+  },
+  {
+   "id": "493af902-f7b9-41c4-b608-84a8ecde035e",
+   "svar": "riktig",
+   "begrunnelse": "Slambehandlingsanlegg krev løyve frå statsforvaltaren etter forurensningsloven § 11; skjemaet er søknaden. Masteren nemner slam eksplisitt."
+  },
+  {
+   "id": "e2d3141f-ece7-4c46-8fd3-e2866fe27343",
+   "svar": "riktig",
+   "begrunnelse": "Melding om endring i læreforholdet er endring av kontrakt om opplæring etter oppll. § 7-2 (og heving § 7-3) – handling i lærekontraktsaka."
+  },
+  {
+   "id": "75f6c2e2-c28b-407f-aece-704573d321fc",
+   "svar": "riktig",
+   "begrunnelse": "Regionalt miljøtilskot i jordbruket blir søkt til og avgjort av kommunen; statsforvaltaren gir regional forskrift og er klageinstans. Ikkje-lovpålagd tilleggstype «landbrukstilskot der kommunen gjer vedtaket» passar."
+  },
+  {
+   "id": "4d588263-974a-4e1e-b951-bc07e8c46c36",
+   "svar": "usikker",
+   "begrunnelse": "Oppmelding til fag-/sveineprøve er ei eiga sak etter opplæringsforskrifta § 9-56, og vaksne med realkompetansevurdering går ofte opp som praksiskandidat (oppll. § 23-2). Masteren for vaksenopplæring (§ 18-3 mfl.) dekkjer ikkje § 9-56, så det er uklart om dette er rett mål."
+  },
+  {
+   "id": "aa8805a7-f2ba-4c25-bb1b-991429db1285",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter forurensningsforskriften kap. 30 (pukk, grus, sand) ligg innanfor masteren for meldingar etter kap. 24–33."
+  },
+  {
+   "id": "6026992e-5b4e-4c4f-9a34-2b2006066f0e",
+   "svar": "riktig",
+   "begrunnelse": "Klage på formelle feil ved eksamen er klage innanfor eksamens-/vurderingssaka. Masteren omfattar klagereglane i opplæringsforskrifta kap. 10 (jf. også § 9-40)."
+  },
+  {
+   "id": "275e3735-8683-4db0-9509-3558039968bb",
+   "svar": "riktig",
+   "begrunnelse": "Hogst av kantvegetasjon langs vassdrag krev fritak etter vannressursloven § 11 tredje ledd; skjemaet høyrer til fritakssaka."
+  },
+  {
+   "id": "c248638d-c20c-4a4a-a1c2-e2df626b58a4",
+   "svar": "riktig",
+   "begrunnelse": "Økonomisk status for person med verje inngår i statsforvaltaren si oppfølging og avgjerd om godtgjering og forvaltning (vergemålsloven § 30 og § 48) for vaksne under verjemål."
+  },
+  {
+   "id": "28946518-7d02-424f-b0a3-4175d4c8ca4b",
+   "svar": "usikker",
+   "begrunnelse": "Kopi av separasjons- eller skilsmisseløyve gjeld begge sakstypane (ekteskapsloven § 20 og §§ 21–22), men er kopla berre til separasjon. Det er også uklart om ei kopibestilling er ei teneste."
+  },
+  {
+   "id": "fbecff5b-e7dc-4a32-8dcd-f9c53a66244b",
+   "svar": "riktig",
+   "begrunnelse": "Melding for pukkverk etter forurensningsforskriften kap. 30 ligg innanfor masteren for meldingar etter kap. 24–33."
+  },
+  {
+   "id": "cb7f4834-c7f0-488a-bc04-58293558b10a",
+   "svar": "riktig",
+   "begrunnelse": "Vedlegg til inntakssøknaden for minoritetsspråklege søkjarar (individuell behandling, opplæringsforskrifta § 4-20 og § 4-26) høyrer til inntakssaka."
+  },
+  {
+   "id": "c0664252-f13e-4792-b197-6684f817be62",
+   "svar": "feil",
+   "begrunnelse": "Ein rettshjelpskalkulator er eit rettleiingsverktøy, ikkje ein søknad eller handling i saka. Han gjeld dessutan dei økonomiske vilkåra for all fri rettshjelp (rettshjelpsloven), ikkje berre fritt rettsråd (§ 11)."
+  },
+  {
+   "id": "e5862d10-8a98-478c-bfbf-6d68e0fa526c",
+   "svar": "usikker",
+   "begrunnelse": "Kva «avklaringsskjema bedrift» gjeld, er uklart. Det kan vere godkjenning av lærebedrift (oppll. § 7-5), men også inngåing av lærekontrakt (§ 7-2) eller formidling (§ 7-7), og innhaldet kan ikkje kontrollerast."
+  },
+  {
+   "id": "fa2515df-6806-465b-9833-ba77382ef1b1",
+   "svar": "feil",
+   "begrunnelse": "Same som nynorskversjonen: kalkulatoren er eit rettleiingsverktøy for dei økonomiske grensene for fri rettshjelp, ikkje søknad i saka om fritt rettsråd (rettshjelpsloven § 11)."
+  },
+  {
+   "id": "13b0b064-c7ac-4d35-8811-c21135ac37f9",
+   "svar": "riktig",
+   "begrunnelse": "Tilskot til kulturarv er eit ikkje-lovpålagt fylkeskommunalt tilskot. Tilleggstypen for kulturtilskot er den næraste, og det finst ingen lovbestemt plikt til tildeling."
+  },
+  {
+   "id": "bcec0e55-3e73-4d4f-b15f-a657c593a8d5",
+   "svar": "riktig",
+   "begrunnelse": "Kurs eller programvaretilbod (Simien Pro) ved fylkeskommunalt eigd fagskole høyrer til eigarrolla. Tilleggstypen for studentvedtak og kurs ved fagskolar passar."
+  },
+  {
+   "id": "7d1c2a88-f524-4ed0-9d3e-014c101e03a4",
+   "svar": "riktig",
+   "begrunnelse": "Etablerarkurs for innvandrarar er eit frivillig næringsutviklingstiltak frå fylkeskommunen; tilleggstypen næringstilskot og regional utvikling er rett."
+  },
+  {
+   "id": "382ff00b-7371-4554-8a79-15d2db977de2",
+   "svar": "riktig",
+   "begrunnelse": "Oppvekstombodet er ikkje lovpålagt for fylkeskommunen; kontaktskjemaet høyrer til tilleggstypen for ombod."
+  },
+  {
+   "id": "3c9aa226-c328-4f5a-bcf7-f78080788a94",
+   "svar": "riktig",
+   "begrunnelse": "Tips, bekymringsmelding og klage om forureining er innspel til statsforvaltaren sitt tilsyn og oppfølging etter forurensningsloven § 48, slik masteren beskriv."
+  },
+  {
+   "id": "64fcbeb8-cc54-411f-8ef3-149b40c445d0",
+   "svar": "riktig",
+   "begrunnelse": "Arrangement langs fylkesveg med innretningar eller lagring på vegarealet krev løyve frå vegstyresmakta etter veglova § 57 andre ledd, som masteren dekkjer."
+  },
+  {
+   "id": "c14d81ec-3f66-425d-93f9-977cc5033171",
+   "svar": "riktig",
+   "begrunnelse": "Regionalt kulturfond er eit ikkje-lovpålagt kulturtilskot; tilleggstypen er rett."
+  },
+  {
+   "id": "3ada1a8c-ce81-406a-b6ad-3d0910a35d98",
+   "svar": "feil",
+   "begrunnelse": "Fritak frå vurdering i sidemål er ei fritaksak etter opplæringsforskrifta § 9-21, som gjeld også privatistar. Det høyrer til masteren for fritak/vurdering (§§ 9-18–9-24), ikkje privatistmasteren (oppll. § 23-1, forskr. § 9-27 femte ledd)."
+  },
+  {
+   "id": "6c606066-9433-4453-bacc-6ec32b16cf48",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om skoleskyss i grunnskolen: oppll. § 4-1 og § 28-7 (fylkeskommunen skal organisere skyssen). Høyrer til skyssmasteren."
+  },
+  {
+   "id": "eacf5214-2b98-45be-a9ea-b85264d357dd",
+   "svar": "feil",
+   "begrunnelse": "Unntak frå kravet om bestått fellesfag er ein søknad om dokumentasjon etter opplæringsforskrifta § 9-49 (store lærevanskar), som fylkeskommunen avgjer. Det høyrer til dokumentasjon eller vurdering, ikkje inntak. Inntak utan bestått (§ 4-13 andre ledd) heiter ikkje «unntak frå krav om bestått i fellesfag»."
+  },
+  {
+   "id": "8314bd89-163a-4772-a513-7f682cdcdfda",
+   "svar": "feil",
+   "begrunnelse": "Fritak frå vurdering eller opplæring i fag er fritaksaker etter opplæringsforskrifta §§ 9-18–9-24, som også gjeld privatistar. Dei høyrer til masteren for fritak og vurdering, ikkje til privatistmasteren (oppmelding til eksamen, § 9-27)."
+  },
+  {
+   "id": "b6fd385c-ee5a-4e12-a3bd-82ce922f2949",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om mudring, dumping og utfylling (MDU) krev løyve etter forurensningsloven § 11, jf. forurensningsforskriften kap. 22, som masteren nemner."
+  },
+  {
+   "id": "1425d216-ac27-47a1-a211-aea9eebc3235",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om meir opplæring for vaksne (Karriere Innlandet er vaksenopplæringa) høyrer til vidaregåande opplæring for vaksne, oppll. § 18-3 og forskrifta § 14-2."
+  },
+  {
+   "id": "7e060018-450a-4a70-9590-50696bd9ddd8",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til fysiske tiltak i vassdrag etter forskrift om fysiske tiltak i vassdrag høyrer direkte til masteren."
+  },
+  {
+   "id": "f71501de-55b9-4f38-ac33-30bc8ac8210b",
+   "svar": "riktig",
+   "begrunnelse": "Fagskolar søkjer om offentleg tilskot frå fylkeskommunen etter fagskoleloven § 29; skjemaet er tilskotssøknaden."
+  },
+  {
+   "id": "128b292a-0144-4aa4-a2fd-a6e68cd3d852",
+   "svar": "riktig",
+   "begrunnelse": "Kommunen rapporterer val av forliksrådsmedlemmer (domstolloven § 57) til statsforvaltaren; masteren dekkjer forsikring og medlemmer i forliksråd (§ 57, § 60)."
+  },
+  {
+   "id": "bcf13602-c997-4d2d-84a7-5ed5167b272f",
+   "svar": "riktig",
+   "begrunnelse": "Statsforvaltaren gjer vedtak om tilskot ved produksjonssvikt etter forskrifta § 11 første ledd; søknaden høyrer til masteren."
+  },
+  {
+   "id": "c5c07ef5-5ecc-4bfa-b29d-30886bbeca6a",
+   "svar": "usikker",
+   "begrunnelse": "Same skjema som nynorskversjonen: kopi av separasjons- eller skilsmisseløyve gjeld begge sakstypane (ekteskapsloven § 20 og §§ 21–22), men er kopla berre til separasjon."
+  },
+  {
+   "id": "c7991707-5d8b-437c-bad0-58a35032168e",
+   "svar": "riktig",
+   "begrunnelse": "Gravemelding for arbeid i eller langs fylkesveg gjeld løyve frå vegstyresmakta til leidningsarbeid og graving (veglova § 32, jf. § 57 andre ledd nr. 1). Masteren dekkjer graving."
+  },
+  {
+   "id": "84bb0088-4010-4e1d-9d4b-c23627f33cf9",
+   "svar": "riktig",
+   "begrunnelse": "Årsrapport frå anlegg for mottak av brukt asfalt og betong er rapportering etter løyve gitt etter forurensningsloven § 11 og høyrer til løyvesaka."
+  },
+  {
+   "id": "93312ae0-b77f-4134-b5b8-0672a91f7ac3",
+   "svar": "riktig",
+   "begrunnelse": "Melding for mekanisk overflatebehandling etter forurensningsforskriften kap. 29 ligg innanfor meldemasteren for kap. 24–33."
+  },
+  {
+   "id": "9c0b9427-2627-4c35-87d2-825c1eac626e",
+   "svar": "riktig",
+   "begrunnelse": "Melding om elev som avbryt opplæringa går til oppfølgingstenesta, som skal følgje opp ungdom utan opplæring eller arbeid (oppll. § 9-4)."
+  },
+  {
+   "id": "2cdc2533-1243-4fca-a91f-2a593f6b2cd4",
+   "svar": "feil",
+   "begrunnelse": "Tilskot til frivillig aktivitet og deltaking høyrer til tilleggstypen for frivilligheit, folkehelse og inkludering, ikkje til kulturtilskot og kunstnarstipend."
+  },
+  {
+   "id": "96146217-15c7-42b7-9d2b-c20cea70949a",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om kryssing, framføring og graving i eller langs fylkesveg er løyvesaka etter veglova § 32. Merk at dette er eit testskjema, men koplinga er rett."
+  },
+  {
+   "id": "f5c7ac38-e241-463f-8f85-a32dd6fb4012",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om oskespreiing: gravplassloven § 20 andre ledd («Statsforvalteren kan … gi tillatelse»). Den er rett kopla og merkt som ikkje-plikt."
+  },
+  {
+   "id": "d473d7cd-a931-46ec-90f9-c45388c400c7",
+   "svar": "usikker",
+   "begrunnelse": "Ei samleside for alle verjemålsskjema dekkjer også verjemål for mindreårige (vergemålsloven §§ 8–19) og andre saker, ikkje berre verjemål for vaksne. Det er ei samleside, ikkje eitt skjema."
+  },
+  {
+   "id": "48bfc132-7ca8-41e3-aae8-49844b0b1db0",
+   "svar": "riktig",
+   "begrunnelse": "Godkjenning av lærebedrift, nytt lærefag og samarbeidsorgan: oppll. § 7-5 og § 7-12, som er det masteren dekkjer."
+  },
+  {
+   "id": "71f96f19-4461-473c-918d-e80c78748d7a",
+   "svar": "riktig",
+   "begrunnelse": "Rettleiings- og søknadssida om løyve etter forurensningsloven høyrer til løyvesaka etter § 11."
+  },
+  {
+   "id": "3422110c-b58d-463a-94e3-069f79c2af8c",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 29 ligg innanfor meldemasteren for kap. 24–33."
+  },
+  {
+   "id": "fc79f114-8045-4b7c-a0cd-7ed6197bb900",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på eit ikkje-lovpålagt fylkeskommunalt musikktilskot høyrer til tilleggstypen for kulturtilskot."
+  },
+  {
+   "id": "a12602dd-e9fd-47a0-a82e-44ec2642c355",
+   "svar": "usikker",
+   "begrunnelse": "Skjemaet gjeld både «fast verje» (vergemålsloven § 26) og representant for einsleg mindreårig asylsøkjar (utlendingsloven § 98 b), men er berre kopla til representant. Det er dessutan ein rekrutteringssøknad frå den som vil ta oppdraget, ikkje frå brukaren."
+  },
+  {
+   "id": "2dbe8bf4-8097-45f6-9f5f-77bbf9501355",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på tilskot til kunstproduksjon høyrer til tilleggstypen for kulturtilskot."
+  },
+  {
+   "id": "93ad8f7b-51fb-485a-9d7a-1600e8482b65",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til utsetjing av utanlandske treslag etter forskrifta § 4 høyrer direkte til masteren."
+  },
+  {
+   "id": "d873c229-1862-48ab-bb3d-d2026ac27477",
+   "svar": "riktig",
+   "begrunnelse": "Eigenerklæring om driftsvilkår (vandel, økonomi, fagkompetanse) er vedlegg til søknad om drosjeløyve etter yrkestransportlova § 9."
+  },
+  {
+   "id": "a01aacfd-b474-4068-8ca4-ffa8153890a5",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter forurensningsforskriften kap. 27 (forbrenning av reine brensel) ligg innanfor meldemasteren."
+  },
+  {
+   "id": "064cdd93-b141-477a-af8f-dc16a6678b55",
+   "svar": "riktig",
+   "begrunnelse": "Eigenerklæring til søknad om TT-kort er vedlegg i TT-saka; TT-ordninga er ikkje lovpålagd og rett kopla."
+  },
+  {
+   "id": "72ef3b81-0ccb-4595-acee-9070f8f9d499",
+   "svar": "riktig",
+   "begrunnelse": "Idrettsstipend er eit ikkje-lovpålagt fylkeskommunalt tilbod; tilleggstypen er rett."
+  },
+  {
+   "id": "4709fc6f-6ae8-43eb-93f4-39c92f312b88",
+   "svar": "riktig",
+   "begrunnelse": "Melding etter forurensningsforskriften kap. 27 (forbrenning 1–50 MW) ligg innanfor meldemasteren."
+  },
+  {
+   "id": "3f147958-d0b6-4802-b31f-825bdd923f08",
+   "svar": "riktig",
+   "begrunnelse": "Nominasjon til folkehelseprisen er eit ikkje-lovpålagt fylkeskommunalt tiltak innanfor folkehelse. Tilleggstypen for frivilligheit, folkehelse og inkludering er den næraste, sjølv om ein pris ikkje er eit tilskot i snever forstand."
+  },
+  {
+   "id": "2b45f7e9-eaca-4f2d-81d1-22f1cde8a918",
+   "svar": "feil",
+   "begrunnelse": "Tilskot til vilttiltak (Miljødirektoratet sitt søknadssenter, viltfondet) er ikkje eit landbrukstilskot, og vedtaket blir ikkje gjort av kommunen. Tilleggstypen for landbrukstilskot er feil."
+  },
+  {
+   "id": "377ca0af-888c-4f95-b637-6b0e40973d99",
+   "svar": "feil",
+   "begrunnelse": "Rapportering på tilskot til kommunale frisklivs-, lærings- og meistringstilbod er folkehelse og høyrer til tilleggstypen for frivilligheit, folkehelse og inkludering, ikkje til kulturtilskot."
+  },
+  {
+   "id": "ba352614-d64f-47e3-8b31-500f2614f2c2",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av fagdokumentasjon (kopi eller ny utferding av fag-/sveinebrev) høyrer til dokumentasjonsmasteren, opplæringsforskrifta § 9-54 fjerde og sjuande ledd."
+  },
+  {
+   "id": "29ab3f09-8c2e-48da-869c-23fa8617f0d2",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om TT-kort høyrer til TT-ordninga, som er ikkje lovpålagd og rett merkt."
+  },
+  {
+   "id": "175b1c67-9960-4677-a5c1-e40981955fb3",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fritak frå teieplikt for vitneprov høyrer til masteren (straffeprosessloven § 118, tvisteloven § 22-3, med delegering til statsforvaltaren)."
+  }
+ ]
+}
