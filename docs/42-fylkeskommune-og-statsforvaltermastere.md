@@ -105,7 +105,10 @@ kontroll). Kjørt i testkopien `regelide_test` 2026-12-25 (API på 5391), med ta
 
 1. Ingen ny migrasjon (siste er `20261224213801_ForslagErstattet`, som alt er på master).
    - Korpushull-runden: `POST /api/kilder/statlig-dokument/import?fil=kld-rundskriv-T-3-12.json` (tørrkjøring), så `&torrkjoring=false`
-     (rundskriv T-3/12, 20 noder; se §9). Kjøres før trinn 5, ellers står hjemlene til rundskrivet som hull.
+     (rundskriv T-3/12, 20 noder; se §9). Kjøres før trinn 5, ellers står hjemlene til rundskrivet som hull. Prøvd i testkopien
+     2026-12-25 (API på 5394), der masterne fantes fra før: importen «opprettet», 20 noder, kontroll «uendret». Deretter trinn 4 med
+     1 oppdatert og 65 uendret (190 regelverksreferanser), og trinn 5 med 9 oppdatert og 48 uendret (181 regelverksreferanser, 11 til
+     T-3/12). Kontrollen gir 0 oppdatert for begge.
 2. `POST /api/fasit/kantfil/import?fil=fsm-klager`: 9 nye; kontroll 9 finnes.
 3. `POST /api/kommunetjenester/mastere` (tørrkjøring er nok): 0 nye, 0 oppdaterte, 213 uendrede. Kommunemasterne må finnes før
    klageinstans-premissene.
