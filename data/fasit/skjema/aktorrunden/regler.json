@@ -1,0 +1,47 @@
+{
+  "beskrivelse": "[Ny, aktørrunden 2026-12-24, docs/40 §11] Regler for de fem Altinn-skjemaene som var utelatt fordi eieren manglet i katalogen (k4-02). Aktøren kommer fra kilden (kildelaget). Hjemmelen er et forslag fra lovteksten og er usikker til juristen har vurdert den.",
+  "regler": [
+    {
+      "id": "aktorrunden-rek-forskningsbiobank",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Krav\\ om\\ melding\\ og\\ vurdering\\ før\\ opprettelse\\ av\\ forskningsbiobank\\.\\ Krav\\ om\\ godkjenning\\ før\\ biobankmateriale\\ overføres\\ til\\ utlandet$",
+      "utelat": null,
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/lov/2008/06/20/44/nor",
+          "eid": "https://lovdata.no/eli/lov/2008/06/20/44/nor/§25/ledd-1"
+        },
+        {
+          "eli": "https://lovdata.no/eli/lov/2008/06/20/44/nor",
+          "eid": "https://lovdata.no/eli/lov/2008/06/20/44/nor/§29/ledd-1"
+        }
+      ],
+      "begrunnelse": "Helseforskningsloven § 25 første ledd: en forskningsbiobank kan bare opprettes etter godkjenning av den regionale komiteen; § 29 første ledd: materiale kan bare sendes ut av landet etter godkjenning fra den regionale komiteen.",
+      "hjemmel_sikkerhet": "usikker",
+      "hjemmel_grunn": "Forslag fra aktørrunden 2026-12-24: bestemmelsen nevner organet ved navn, men koblingen er ikke vurdert av juristagenten (CLAUDE.md §23). Den er derfor usikker."
+    },
+    {
+      "id": "aktorrunden-sjomatradet-eksportorregister",
+      "kilder": [
+        "altinn_skjemaoversikt"
+      ],
+      "navn": "^Registrering\\ av\\ eksportør\\ av\\ fisk\\ og\\ fiskeprodukter$",
+      "utelat": null,
+      "art": "myndighetsutovelse",
+      "ansvarlig": "utgiver",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/1991/03/22/157/nor",
+          "eid": "https://lovdata.no/eli/forskrift/1991/03/22/157/nor/§1/ledd-1"
+        }
+      ],
+      "begrunnelse": "Forskrift om eksport av fisk, fiskevarer og marine produkter § 1 første ledd: eksportøren skal være registrert i Norges sjømatråd AS sitt register, og Sjømatrådet fatter enkeltvedtak etter paragrafen (fiskeeksportloven § 3 andre ledd gir hjemmelen for fullmakten).",
+      "hjemmel_sikkerhet": "usikker",
+      "hjemmel_grunn": "Forslag fra aktørrunden 2026-12-24: bestemmelsen nevner organet ved navn, men koblingen er ikke vurdert av juristagenten (CLAUDE.md §23). Den er derfor usikker."
+    }
+  ]
+}

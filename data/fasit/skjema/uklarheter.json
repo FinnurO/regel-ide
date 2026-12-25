@@ -607,7 +607,7 @@
       "id": "k4-02-eiere-utenfor-katalogen",
       "type": "data",
       "tittel": "Fem Altinn-skjema har en eier som ikke finnes i katalogen",
-      "beskrivelse": "Eieren finnes ikke i aktørkatalogen, og vi oppretter ingen aktører. Utelatt til eieren er i katalogen: REK – regionale komiteer for medisinsk og helsefaglig forskningsetikk (forskningsbiobank, helseforskningsloven §§ 25 og 29), Norges sjømatråd (registrering av eksportør, fiskeeksportloven § 3), Statsforvalteren i Rogaland (godkjenning av petroleums- og dykkerleger, landsdekkende oppgave) og tre tekniske apper fra Norsk helsenett. Katalogen mangler også Statsforvalteren i Vestland og i Møre og Romsdal.",
+      "beskrivelse": "Eieren finnes ikke i aktørkatalogen, og vi oppretter ingen aktører. Utelatt til eieren er i katalogen: REK – regionale komiteer for medisinsk og helsefaglig forskningsetikk (forskningsbiobank, helseforskningsloven §§ 25 og 29), Norges sjømatråd (registrering av eksportør, fiskeeksportloven § 3), Statsforvalteren i Rogaland (godkjenning av petroleums- og dykkerleger, landsdekkende oppgave) og tre tekniske apper fra Norsk helsenett.",
       "eksempler": [
         "Krav om melding og vurdering før opprettelse av forskningsbiobank (REK)",
         "Registrering av eksportør av fisk og fiskeprodukter (Norges sjømatråd)",
@@ -623,7 +623,7 @@
           "tekst": "REK og Norges sjømatråd er reelle myndigheter med vedtakskompetanse. De skal stå som hull i katalogen, ikke forsvinne. Driftsleverandørene (IKT Agder IKS, KS Digitale fellestjenester, Novari IKS) er derimot ikke myndigheter: skjemaene deres hører til klassen kommune eller fylkeskommune."
         }
       ],
-      "avgjort": "Juristen fikk medhold. IKT Agder (skjenkebevilling) og KS Digitale fellestjenester (ledsagerbevis) gir klassen kommune, og Novari (drosjeløyve, drosjesentral) gir klassen fylkeskommune. Kjernejournal-prøven er bundet til Helsedirektoratet. Dataansvaret ligger der etter kjernejournalforskriften § 2, og Helsedirektoratet er etterfølgeren til Direktoratet for e-helse i Forvaltningsdatabasen. Fem skjema står igjen som hull. Sysselmannen (nå Sysselmesteren), Pensjonstrygden for sjømenn (nå Maritim pensjonskasse), Høyesterett og Høgskulen på Vestlandet er løst gjennom Forvaltningsdatabasen. Der brukes bare registrerte navneendringer, ikke fusjon eller fisjon."
+      "avgjort": "Juristen fikk medhold. IKT Agder (skjenkebevilling) og KS Digitale fellestjenester (ledsagerbevis) gir klassen kommune, og Novari (drosjeløyve, drosjesentral) gir klassen fylkeskommune. Kjernejournal-prøven er bundet til Helsedirektoratet. Dataansvaret ligger der etter kjernejournalforskriften § 2, og Helsedirektoratet er etterfølgeren til Direktoratet for e-helse i Forvaltningsdatabasen. Fem skjema står igjen som hull. Sysselmannen (nå Sysselmesteren), Pensjonstrygden for sjømenn (nå Maritim pensjonskasse), Høyesterett og Høgskulen på Vestlandet er løst gjennom Forvaltningsdatabasen. Der brukes bare registrerte navneendringer, ikke fusjon eller fisjon. [Aktørrunden 2026-12-24, docs/40 §11] Statsforvalterne i Rogaland, Vestland og Møre og Romsdal fantes, men bare med nynorsk navneform. De får bokmålsformen korpuset bruker. Norsk helsenett SF og Norges sjømatråd AS legges inn fordi en lov nevner dem, og REK blir en klasse. De fem skjemaene blir handlinger. Statsforvalteren i Rogaland som godkjenner petroleums- og dykkerleger står ikke i korpuset: § 7 sier Helsedirektoratet eller den det bemyndiger."
     },
     {
       "id": "k4-03-appeier-er-ikke-vedtaksorgan",

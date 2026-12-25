@@ -11,12 +11,12 @@
    "altinn_ressurs": 822,
    "altinn_skjemaoversikt": 1401
   },
-  "nye_handlinger": 1212,
+  "nye_handlinger": 1217,
   "nye_per_eierkilde": {
-   "altinn_ressurs": 563,
-   "altinn_skjemaoversikt": 649
+   "altinn_ressurs": 566,
+   "altinn_skjemaoversikt": 651
   },
-  "nye_med_klasse": 83,
+  "nye_med_klasse": 84,
   "referanser_paa_nye": 323,
   "sammenslatt_med_tidligere": 630,
   "sammenslatt_per_kilde": {
@@ -29,7 +29,7 @@
   },
   "sammenslatt_flertydig": 25,
   "utelatt_test": 53,
-  "utelatt_mangler_eier": 5,
+  "utelatt_mangler_eier": 0,
   "felles_portal_par": 5,
   "reelle_skjema_med_flere_poster": 684
  },
@@ -8052,6 +8052,54 @@
     "orgnr": "922092648",
     "koblingsregel": "orgnr",
     "merknad": null
+   },
+   "referanser": []
+  },
+  {
+   "eier_kildetype": "altinn_ressurs",
+   "eier_ekstern_id": "app_nhn_altinn-svarskjema",
+   "navn": "Altinn svarskjema NHN",
+   "url": "https://nhn.apps.altinn.no/nhn/altinn-svarskjema/",
+   "eier": {
+    "type": "aktor",
+    "aktor_id": null,
+    "navn": "Norsk helsenett",
+    "registernavn": "NORSK HELSENETT SF",
+    "orgnr": "994598759",
+    "koblingsregel": "orgnr",
+    "merknad": "Lagt inn i aktørrunden 2026-12-24 (Forvaltningsdatabasen enhet 39601, statsforetak under Helse- og omsorgsdepartementet)."
+   },
+   "referanser": []
+  },
+  {
+   "eier_kildetype": "altinn_ressurs",
+   "eier_ekstern_id": "app_nhn_mottak-adapter",
+   "navn": "mottak-adapter",
+   "url": "https://nhn.apps.altinn.no/nhn/mottak-adapter/",
+   "eier": {
+    "type": "aktor",
+    "aktor_id": null,
+    "navn": "Norsk helsenett",
+    "registernavn": "NORSK HELSENETT SF",
+    "orgnr": "994598759",
+    "koblingsregel": "orgnr",
+    "merknad": "Lagt inn i aktørrunden 2026-12-24 (Forvaltningsdatabasen enhet 39601, statsforetak under Helse- og omsorgsdepartementet)."
+   },
+   "referanser": []
+  },
+  {
+   "eier_kildetype": "altinn_ressurs",
+   "eier_ekstern_id": "app_nhn_nhn-pvo-skjema",
+   "navn": "nhn-pvo-skjema",
+   "url": "https://nhn.apps.altinn.no/nhn/nhn-pvo-skjema/",
+   "eier": {
+    "type": "aktor",
+    "aktor_id": null,
+    "navn": "Norsk helsenett",
+    "registernavn": "NORSK HELSENETT SF",
+    "orgnr": "994598759",
+    "koblingsregel": "orgnr",
+    "merknad": "Lagt inn i aktørrunden 2026-12-24 (Forvaltningsdatabasen enhet 39601, statsforetak under Helse- og omsorgsdepartementet)."
    },
    "referanser": []
   },
@@ -19256,6 +19304,22 @@
   },
   {
    "eier_kildetype": "altinn_skjemaoversikt",
+   "eier_ekstern_id": "/skjemaoversikt/norges-sjomatrad/registrering-av-eksportor-av-fisk-og-fiskeprodukter/",
+   "navn": "Registrering av eksportør av fisk og fiskeprodukter",
+   "url": "https://info.altinn.no/skjemaoversikt/norges-sjomatrad/registrering-av-eksportor-av-fisk-og-fiskeprodukter/",
+   "eier": {
+    "type": "aktor",
+    "aktor_id": null,
+    "navn": "Norges sjømatråd",
+    "registernavn": "NORGES SJØMATRÅD AS",
+    "orgnr": "988597627",
+    "koblingsregel": "orgnr",
+    "merknad": "Lagt inn i aktørrunden 2026-12-24 (fiskeeksportloven § 2; Forvaltningsdatabasen enhet 6622, heleid statsaksjeselskap)."
+   },
+   "referanser": []
+  },
+  {
+   "eier_kildetype": "altinn_skjemaoversikt",
    "eier_ekstern_id": "/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/energimerking-av-boliger-og-bygninger/",
    "navn": "Energimerking av boliger og bygninger",
    "url": "https://info.altinn.no/skjemaoversikt/norges-vassdrags-og-energidirektorat-nve/energimerking-av-boliger-og-bygninger/",
@@ -19784,6 +19848,19 @@
     "orgnr": "975421333",
     "koblingsregel": "navneform",
     "merknad": null
+   },
+   "referanser": []
+  },
+  {
+   "eier_kildetype": "altinn_skjemaoversikt",
+   "eier_ekstern_id": "/skjemaoversikt/rek-regionale-komiteer-for-medisinsk-og-helsefaglig-forskningsetikk/krav-om-melding-og-vurdering-for-opprettelse-av-forskningsbiobank-krav-om-godkjenning-for-biobankmateriale-overfores-til-utlandet/",
+   "navn": "Krav om melding og vurdering før opprettelse av forskningsbiobank. Krav om godkjenning før biobankmateriale overføres til utlandet",
+   "url": "https://info.altinn.no/skjemaoversikt/rek-regionale-komiteer-for-medisinsk-og-helsefaglig-forskningsetikk/krav-om-melding-og-vurdering-for-opprettelse-av-forskningsbiobank-krav-om-godkjenning-for-biobankmateriale-overfores-til-utlandet/",
+   "eier": {
+    "type": "klasse",
+    "klasse": "regionale komiteer for medisinsk og helsefaglig forskningsetikk",
+    "grunn": "REK er flere komiteer som departementet oppnevner (forskningsetikkloven § 10 første ledd), ikke én aktør: klassen er eieren (aktørrunden 2026-12-24).",
+    "kilde_eier": "REK - Regionale komiteer for medisinsk og helsefaglig forskningsetikk"
    },
    "referanser": []
   },
@@ -41636,76 +41713,6 @@
     "grunn": "Testapp hos en ordinær eier: identifikatoren eller tittelen sier test, demo, dummy, dev eller mal (k4-06)."
    },
    "grunn": "Testapp hos en ordinær eier: identifikatoren eller tittelen sier test, demo, dummy, dev eller mal (k4-06)."
-  },
-  {
-   "kildetype": "altinn_ressurs",
-   "ekstern_id": "app_nhn_altinn-svarskjema",
-   "navn": "Altinn svarskjema NHN",
-   "url": "https://nhn.apps.altinn.no/nhn/altinn-svarskjema/",
-   "eier": {
-    "type": "mangler",
-    "grunn": "Eieren «Norsk helsenett» finnes ikke i aktørkatalogen.",
-    "kilde_eier": "Norsk helsenett",
-    "orgnr": "994598759"
-   },
-   "grunn": "Eieren «Norsk helsenett» finnes ikke i aktørkatalogen.",
-   "andre_poster": []
-  },
-  {
-   "kildetype": "altinn_ressurs",
-   "ekstern_id": "app_nhn_mottak-adapter",
-   "navn": "mottak-adapter",
-   "url": "https://nhn.apps.altinn.no/nhn/mottak-adapter/",
-   "eier": {
-    "type": "mangler",
-    "grunn": "Eieren «Norsk helsenett» finnes ikke i aktørkatalogen.",
-    "kilde_eier": "Norsk helsenett",
-    "orgnr": "994598759"
-   },
-   "grunn": "Eieren «Norsk helsenett» finnes ikke i aktørkatalogen.",
-   "andre_poster": []
-  },
-  {
-   "kildetype": "altinn_ressurs",
-   "ekstern_id": "app_nhn_nhn-pvo-skjema",
-   "navn": "nhn-pvo-skjema",
-   "url": "https://nhn.apps.altinn.no/nhn/nhn-pvo-skjema/",
-   "eier": {
-    "type": "mangler",
-    "grunn": "Eieren «Norsk helsenett» finnes ikke i aktørkatalogen.",
-    "kilde_eier": "Norsk helsenett",
-    "orgnr": "994598759"
-   },
-   "grunn": "Eieren «Norsk helsenett» finnes ikke i aktørkatalogen.",
-   "andre_poster": []
-  },
-  {
-   "kildetype": "altinn_skjemaoversikt",
-   "ekstern_id": "/skjemaoversikt/norges-sjomatrad/registrering-av-eksportor-av-fisk-og-fiskeprodukter/",
-   "navn": "Registrering av eksportør av fisk og fiskeprodukter",
-   "url": "https://info.altinn.no/skjemaoversikt/norges-sjomatrad/registrering-av-eksportor-av-fisk-og-fiskeprodukter/",
-   "eier": {
-    "type": "mangler",
-    "grunn": "Eieren «Norges sjømatråd» finnes ikke i aktørkatalogen.",
-    "kilde_eier": "Norges sjømatråd",
-    "orgnr": null
-   },
-   "grunn": "Eieren «Norges sjømatråd» finnes ikke i aktørkatalogen.",
-   "andre_poster": []
-  },
-  {
-   "kildetype": "altinn_skjemaoversikt",
-   "ekstern_id": "/skjemaoversikt/rek-regionale-komiteer-for-medisinsk-og-helsefaglig-forskningsetikk/krav-om-melding-og-vurdering-for-opprettelse-av-forskningsbiobank-krav-om-godkjenning-for-biobankmateriale-overfores-til-utlandet/",
-   "navn": "Krav om melding og vurdering før opprettelse av forskningsbiobank. Krav om godkjenning før biobankmateriale overføres til utlandet",
-   "url": "https://info.altinn.no/skjemaoversikt/rek-regionale-komiteer-for-medisinsk-og-helsefaglig-forskningsetikk/krav-om-melding-og-vurdering-for-opprettelse-av-forskningsbiobank-krav-om-godkjenning-for-biobankmateriale-overfores-til-utlandet/",
-   "eier": {
-    "type": "mangler",
-    "grunn": "Eieren «REK - Regionale komiteer for medisinsk og helsefaglig forskningsetikk» finnes ikke i aktørkatalogen.",
-    "kilde_eier": "REK - Regionale komiteer for medisinsk og helsefaglig forskningsetikk",
-    "orgnr": null
-   },
-   "grunn": "Eieren «REK - Regionale komiteer for medisinsk og helsefaglig forskningsetikk» finnes ikke i aktørkatalogen.",
-   "andre_poster": []
   }
  ]
 }

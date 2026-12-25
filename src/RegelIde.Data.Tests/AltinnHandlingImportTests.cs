@@ -88,6 +88,32 @@ public class AltinnHandlingImportTests(EmbeddedPostgresFixture fixture)
             andre.OppdaterteReferanser, andre.NyePlassholdere));
     }
 
+    /// <summary>[Ny, aktørrunden 2026-12-24] En eier uten aktør-id slås opp på orgnr; et orgnr ingen aktør har, gir et hull.</summary>
+    [Fact]
+    public async Task Eier_uten_aktor_id_slaas_opp_paa_organisasjonsnummeret()
+    {
+        await using var db = fixture.NyDbContext();
+        var id = Guid.NewGuid().ToString("N")[..10];
+        var orgnr = "9" + Random.Shared.Next(10_000_000, 99_999_999);
+        var v = new Virksomhet { Id = Guid.NewGuid(), Navn = "SELSKAPET " + id, Organisasjonsnummer = orgnr, OpprettetTidspunkt = DateTimeOffset.UtcNow };
+        db.Virksomheter.Add(v);
+        var r1 = Kilde("altinn_ressurs", "app_" + id, """{"title":{"nb":"Skjema"}}""");
+        var r2 = Kilde("altinn_ressurs", "app_ukjent_" + id, """{"title":{"nb":"Annet"}}""");
+        db.EksterneKilder.AddRange(r1, r2);
+        await db.SaveChangesAsync();
+
+        var plan = new AltinnImportplan(
+            [new AltinnPlanNy("altinn_ressurs", r1.EksternId, "Skjema", null, new AltinnPlanEier("aktor", null, Navn: "Selskapet", Orgnr: orgnr), []),
+             new AltinnPlanNy("altinn_ressurs", r2.EksternId, "Annet", null, new AltinnPlanEier("aktor", null, Navn: "Ukjent", Orgnr: "800000001"), [])],
+            [], []);
+        var rapport = await new AltinnHandlingImport(db).KjorAsync(plan, AltinnLovreferanser.Tom, skriv: true);
+        Assert.Equal(1, rapport.NyeHandlinger);
+        await using var les = fixture.NyDbContext();
+        var h = await les.Handlinger.SingleAsync(x => x.EksternKildeId == r1.Id);
+        Assert.Equal(v.Id, (await les.Tjenester.SingleAsync(x => x.Id == h.TjenesteId)).VirksomhetId);
+        Assert.False(await les.Handlinger.AnyAsync(x => x.EksternKildeId == r2.Id));
+    }
+
     private static readonly SkjemaTerskel Terskel = new("test", ["ja"], ["hoy", "middels"], ["ja", "delvis"], ["intern", "informasjon"], ["hoy"],
         ["hoy", "middels"], ["hoy"]);
 

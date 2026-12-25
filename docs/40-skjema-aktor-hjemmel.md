@@ -314,3 +314,53 @@ Art: 956 myndighetsutøvelse, 102 annet, 90 tilskudd, 33 intern og 31 informasjo
 4. Etter KI-stegene: de samme to kallene, fortsatt uten `kiKall`. Svarene ligger i repoet. Så kalles de en gang til. På testkopien,
    som var en kopi av den delte basen etter trinn 3, ga det første kallet 474 nye, 482 oppdaterte og 37 foreldede rader for
    `altinn_ressurs`, og 434 nye, 595 oppdaterte og 15 foreldede for `altinn_skjemaoversikt`. Det andre kallet ga 0 nye og 0 oppdaterte.
+
+## 11. Aktørrunden: eierne som manglet (oppdraget 2026-12-24)
+
+[Ny, aktørrunden 2026-12-24] Sju aktører ga usikker aktør eller ingen aktør, fordi de manglet i katalogen eller ikke hadde en navneform
+korpuset bruker. Organisasjonsforholdet er sjekket i Forvaltningsdatabasen og Enhetsregisteret, som aldri er hjemmel (CLAUDE.md §24).
+Hjemmelen for hver navneform er lov eller forskrift i korpuset.
+
+| Aktør | Hva var galt | Rettingen |
+|---|---|---|
+| Statsforvalteren i Rogaland, Vestland og Møre og Romsdal | Aktørene finnes (seedet med orgnr). Registernavnet og navneformen er nynorsk («Statsforvaltaren i …»), men korpuset skriver bokmål. Ingen tagger i korpuset. k4-02 sa feilaktig at Vestland og Møre og Romsdal manglet. | Navneform `parallellnavn` på bokmål, `tekstfunn` |
+| Norsk helsenett SF | Ikke i katalogen. Statsforetak under Helse- og omsorgsdepartementet (Forvaltningsdatabasen enhet 39601), ikke nedlagt. Pasientjournalloven § 21 nevner det. | Aktør fra Enhetsregisteret (994598759) og navneform `gjeldende` |
+| Norges sjømatråd AS | Ikke i katalogen. Heleid statsaksjeselskap (enhet 6622), het Eksportutvalget for fisk AS til 2012-01-01. Fiskeeksportloven § 2 nevner det. | Aktør (988597627), navneformene `gjeldende`, `kortform` («Sjømatrådet») og `utgatt` («Eksportutvalget for fisk AS»), og R `eies_av` staten med hjemmel i § 2 første ledd |
+| REK | Ikke én aktør: forskningsetikkloven § 10 første ledd sier at departementet oppnevner «regionale komiteer for medisinsk og helsefaglig forskningsetikk». Ikke i Forvaltningsdatabasen. | Klasse med lovens ord som term |
+| KS Digitale fellestjenester | Driftsleverandør, ikke myndighet (juristrunden, k4-02). Skjemaet er alt koblet til klassen kommune. | Ingen. Morselskapet KS er heller ikke opprettet: spørsmål til prosjekteieren |
+
+Selskapene følger §11.6 punkt 1 i docs/37: de blir aktører fordi en lov nevner dem. Forvaltningsdatabasen er brukt til å verifisere.
+
+**Skjemaene.** Importplanen (`lag_importplan.py`, `NYE_AKTORER` og `NYE_KLASSER`) gjør de fem utelatte skjemaene til nye handlinger. De nye
+aktørene har ulik id i hver base, så planen har orgnr, og importen slår opp aktøren på orgnr når `aktor_id` mangler. REK-klassen fikk
+forvaltningsnivå stat i `NivaaForKlasse`. To regler i `aktorrunden/regler.json` foreslår hjemmel for REK-skjemaet (helseforskningsloven §§ 25
+og 29) og eksportørregisteret (forskrift 1991-03-22-157 § 1). Hjemmelen er usikker til juristen har vurdert den. Aktøren er eieren i kilden.
+
+**Kilde:** Sikt – Kunnskapssektorens tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 24. desember 2026, fra
+https://forvaltningsdatabasen.sikt.no/
+
+**Kallrekkefølge mot den delte basen:**
+
+1. `python -I data/fasit/skjema/aktorrunden/kallsett.py --base <api> --bruker <id>` (tørrkjøring), så med `--skriv`. Settet gjør i rekkefølge:
+   `POST /api/virksomheter/fra-brreg` for 994598759 og 988597627 (409 når orgnr finnes), sju par med `POST /api/navnekandidater/manuell` og
+   `POST /api/navnekandidater/{id}/kobl-til-virksomhet` (de tre statsforvalterne, Norsk helsenett SF og tre former for Sjømatrådet),
+   `POST /api/strukturkanter` (R `eies_av` staten), og for REK `manuell`, `PATCH /api/navnekandidater/{id}` til kategori klasse og
+   `POST /api/navnekandidater/{id}/godkjenn-som-fast-gruppebegrep?nodetype=klasse`. Alt er idempotent, så settet kan kjøres en gang til.
+2. `POST /api/eksterne-kilder/altinn/koble-til-handlinger` (tørrkjøring), så `?skriv=true`, så det samme kallet en gang til. Det skal gi
+   5 nye handlinger, så 0 nye og 0 endrede.
+3. `POST /api/skjema/aktor-hjemmel?kilde=altinn_ressurs&skriv=true` og `?kilde=altinn_skjemaoversikt&skriv=true` (uten `kiKall`), så de
+   samme kallene en gang til.
+4. `POST /api/tagging/alle-lag?skriv=true`, så det samme kallet en gang til.
+
+**Prøvd på en testkopi 2026-12-25** (kopi av den delte basen):
+
+- Kallsettet: 2 nye aktører, 7 navneformer, 2 aktørtyper (`rettssubjekt`), 1 R-kant og 1 klasse. Andre og tredje kjøring ga 409 på
+  fra-brreg og 200 ellers, uten nye rader. `fra-brreg` la i tillegg inn navneformen «Norges sjømatråd» (`gjeldende`) som SNL bekreftet.
+- `koble-til-handlinger`: 5 nye handlinger og 3 nye plassholdere, så 0 nye og 0 endrede. Ingen eier mangler lenger (`utelattManglerEier` 0).
+- `aktor-hjemmel`: de fem skjemaene fikk sikker aktør, 3 apper hos Norsk helsenett SF, eksportørregisteret hos Norges sjømatråd AS og
+  forskningsbiobanken hos REK-klassen. Hjemmelen er usikker for alle fem: 3 lovkoblinger fra reglene (forskrift 1991-03-22-157 § 1 første
+  ledd og helseforskningsloven § 25 og § 29 første ledd) venter på juristen, og appene hos Norsk helsenett har ingen hjemmel. Andre kjøring
+  ga 0 nye og 0 oppdaterte. Første kjøring oppdaterte også 474 og 434 rader. Det er KI-svarene fra §10 som ligger i repoet, ikke denne runden.
+- `tagging/alle-lag`: 56 nye tagger, alle for disse aktørene: 25 for Sjømatrådet, 18 for Norsk helsenett SF, 11 for Statsforvalteren i
+  Rogaland og 2 for REK-klassen. Andre kjøring ga 0. Vestland og Møre og Romsdal har bare forekomsten kallsettet tagget. REK-klassen tagges bare
+  i flertall. Entallsformen «den regionale komiteen …» tagges ikke.
