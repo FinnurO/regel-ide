@@ -22,9 +22,22 @@ MALING = json.load(open(HER / 'maling.json', encoding='utf-8')) if (HER / 'malin
 # [Ny, rettingsrunden 2026-12-25, docs/42 §7] Rettingene fra de parallelle juristagentene etter måling 1. Hver master er kontrollert mot korpuset;
 # feltene her erstatter forarbeidets verdier. «kontroll» er hele den nye lista over bærende paragrafer. Klyngerettingene gir nye mål for skjema.
 RR = HER / 'rettingsrunde'
-RETT = {r['id']: r for i in range(1, 5) if (RR / f'svar-mastere-{i}.json').exists()
-        for r in json.load(open(RR / f'svar-mastere-{i}.json', encoding='utf-8'))['rettinger']}
-_K = json.load(open(RR / 'svar-klynger.json', encoding='utf-8')) if (RR / 'svar-klynger.json').exists() else {'rettinger': [], 'uklarheter': []}
+# [Ny, rettingsrunde 2] Etter måling 2 (nivå og skjemakobling under terskelen): svar-niva-2-*.json og svar-klynger-2.json. Senere runder går foran.
+RETT = {}
+for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json']:
+    if not _f.exists():
+        continue
+    for _r in json.load(open(_f, encoding='utf-8'))['rettinger']:
+        _g = RETT.setdefault(_r['id'], {'id': _r['id'], 'endringer': {}, 'begrunnelse': '', 'uklarhet': None})
+        _g['endringer'].update(_r['endringer'])
+        _g['begrunnelse'] = (_g['begrunnelse'] + ' ' + _r['begrunnelse']).strip()
+        _g['uklarhet'] = ' '.join(x for x in (_g['uklarhet'], _r.get('uklarhet')) if x) or None
+_K = {'rettinger': [], 'uklarheter': []}
+for _f in (RR / 'svar-klynger.json', RR / 'svar-klynger-2.json'):
+    if _f.exists():
+        _d = json.load(open(_f, encoding='utf-8'))
+        _K['rettinger'] += _d['rettinger']
+        _K['uklarheter'] += _d.get('uklarheter', [])
 RETT_KLYNGE = {(r['gruppe'], r['klynge']): r for r in _K['rettinger']}
 
 GRUPPER = {

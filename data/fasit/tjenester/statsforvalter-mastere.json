@@ -1093,7 +1093,7 @@
    "formal": "Sikre at vaksne som ikkje kan ta vare på interessene sine, får verje.",
    "resultat": "Vedtak om verjemål og oppnemning av verje; forvaltning av midlar, samtykke til disposisjonar, godtgjering og kontroll som handlingar.",
    "malgruppe": [
-    "vaksne som på grunn av sinnsliding, demens, utviklingshemming, rusmisbruk eller sterkt svekt helse ikkje kan ta vare på interessene sine"
+    "vaksne som på grunn av sinnsliding, demens, utviklingshemming, rusmisbruk, alvorleg spelavhengigheit eller sterkt svekt helse ikkje kan ta vare på interessene sine"
    ],
    "teller": "innbyggere_virksomheter",
    "hjemmel_tekst": "vergemålsloven § 20, § 56, § 59; § 25 (oppnemning), § 30 (godtgjering), §§ 38–40 (samtykke), § 48 (forvaltning), § 6 (tilsyn med verjer)",
@@ -1154,7 +1154,7 @@
    "ytre_lister": [],
    "merknader": [
     "Oppnemning, godtgjering, samtykke og forvaltning har eigne heimlar, men kan ikkje oppstå utan verjemål; handlingar.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 6 (statsforvaltaren er lokal vergemålsstyresmakt, tilsyn med verjer) og § 59 stod i hjemmelteksten, men ikkje i kontrollista. Målgruppa følgjer av § 20."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 6 (statsforvaltaren er lokal vergemålsstyresmakt, tilsyn med verjer) og § 59 stod i hjemmelteksten, men ikkje i kontrollista. Målgruppa følgjer av § 20. Ein måleagent i måling 2: alvorleg spelavhengigheit er eit eige grunnlag i vergemålsloven § 20 første ledd."
    ],
    "jurist_funn": [],
    "maling": {
@@ -1420,9 +1420,7 @@
    "betinget": null,
    "vakter": [],
    "sentralisert": null,
-   "klynger": [
-    "forbetringsrapport etter alvorleg hending"
-   ],
+   "klynger": [],
    "ytre_lister": [],
    "merknader": [
     "Skjemaet «Klage på helsehjelp» kan gjelde både § 7-2 og § 7-4 (delt klynge); fordelt hit.",
@@ -1440,8 +1438,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 2,
-   "enheter_med_skjema": 2
+   "skjema": 0,
+   "enheter_med_skjema": 0
   },
   {
    "id": "sf:tvang-hol9",
@@ -1560,9 +1558,7 @@
     "kilde": "hovedinstruksen 2024 (utenfor korpus)",
     "merknad": null
    },
-   "klynger": [
-    "petroleumslege og dykkerlege"
-   ],
+   "klynger": [],
    "ytre_lister": [],
    "merknader": [
     "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrift om helsekrav i petroleumsverksemda § 1 (formål) og § 17 (overprøving og dispensasjon). Målgruppa er dei som har fått erklæring frå petroleums- eller dykkarlege, ikkje innbyggjarar generelt. NB: § 17 namngir sjølv Statsforvaltaren i Rogaland; kjelda for sentraliseringa er forskrifta i korpuset, ikkje hovudinstruksen.",
@@ -1580,8 +1576,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 9,
-   "enheter_med_skjema": 9
+   "skjema": 0,
+   "enheter_med_skjema": 0
   },
   {
    "id": "sf:forerkort-helse",
@@ -1766,8 +1762,8 @@
    "hjemmel_usikker": false,
    "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -1782,7 +1778,7 @@
    "ytre_lister": [],
    "merknader": [
     "Ikkje innbyggjarteneste; éin samlemaster for tilsyn. Kan delast per lov om byggjesaka ønskjer det.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Barnehageloven § 55 gjeld tilsyn med barnehagane, ikkje med kommunen; rett føresegn er § 54. Kommuneloven kap. 30 (§ 30-1 verkeområde, § 30-3 innsyn, § 30-4 pålegg om retting) og helsetilsynsloven § 4 andre ledd stod i teksten men mangla i kontrollen. Formålet skildra aktiviteten."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Barnehageloven § 55 gjeld tilsyn med barnehagane, ikkje med kommunen; rett føresegn er § 54. Kommuneloven kap. 30 (§ 30-1 verkeområde, § 30-3 innsyn, § 30-4 pålegg om retting) og helsetilsynsloven § 4 andre ledd stod i teksten men mangla i kontrollen. Formålet skildra aktiviteten. Etter kommuneloven § 30-2 «kan» statsforvalteren føre lovlighetstilsyn. Pålegg om retting etter § 30-4 er også en «kan»-hjemmel. Embetet prioriterer selv hva det fører tilsyn med (feilmønster e). Det finnes ingen hjemmel for regional forskrift."
    ],
    "jurist_funn": [],
    "maling": {
@@ -1845,10 +1841,10 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": null,
+   "uklarhet_rettingsrunden": "Kjernen i masteren, tilsyn med barnevernsinstitusjonar (barnevernsloven § 17-3 andre ledd, tilsynsforskriften § 3 og § 5 første ledd med minst to/fire stadlege tilsyn i året), er nasjonalt bunden. Skil ein ut asylmottakstilsynet som eigen master, er nasjonalt_lik rett for resten.",
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -1862,7 +1858,7 @@
    ],
    "ytre_lister": [],
    "merknader": [
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Barnevernsloven § 17-3 andre ledd og utlendingsloven § 95 tredje ledd er bærande; tilsynsforskriftene (forskrift 16.12.2022 nr. 2272 § 3 og 26.06.2022 nr. 1193) gjennomfører tilsynet og mangla. Utlendingsloven § 95 gjeld asylmottak, ikkje omsorgssenter; tittelen er retta. «Melding om politikontakt» har ikkje grunnlag i heimlane; resultatet er retta. Formål frå tilsynsforskriftene § 1."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Barnevernsloven § 17-3 andre ledd og utlendingsloven § 95 tredje ledd er bærande; tilsynsforskriftene (forskrift 16.12.2022 nr. 2272 § 3 og 26.06.2022 nr. 1193) gjennomfører tilsynet og mangla. Utlendingsloven § 95 gjeld asylmottak, ikkje omsorgssenter; tittelen er retta. «Melding om politikontakt» har ikkje grunnlag i heimlane; resultatet er retta. Formål frå tilsynsforskriftene § 1. For omsorga for einslege mindreårige i asylmottak skal statsforvaltaren «vurdere behovet for tilsyn på grunnlag av en risikovurdering» og «kan undersøke» alle sider av drifta (forskrift om tilsyn med omsorgen for enslige mindreårige i asylmottak § 3 andre og fjerde ledd); kva embete som har oppgåva avgjer Helsetilsynet (§ 3 første ledd), ikkje i korpuset. Òg tilsynsforskriften for barnevernsinstitusjonar § 5 fjerde ledd lèt statsforvaltaren sjølv vurdere talet på tilsyn ved omsorgssenter. Tilsyn som myndigheita prioriterer sjølv, er regionalt skjønn (mønster e), og sterkaste heimel avgjer."
    ],
    "jurist_funn": [],
    "maling": {
@@ -2131,12 +2127,9 @@
     "forureining, planlagt utslepp av avløpsvatn",
     "forureining, årleg rapportering for industri",
     "forurensning - miljødirektoratets skjemaer for årlig rapportering",
-    "forurensning - skjema fra statsforvalteren i agder (flere tema)",
     "forurensningsloven - informasjon og søknader",
     "mdu - rapporteringsskjema - sfvt",
     "mdu - søknadsskjema - sfvt",
-    "mottak og mellomlagring av brukt asfalt og/eller betongrestar",
-    "mottak og mellomlagring av brukt asfalt og/eller betongrester",
     "mudring , dumping og utfylling",
     "mudring og dumping av masser i sjø",
     "mudring, dumping og utfylling - søknadsskjema",
@@ -2147,9 +2140,7 @@
     "søknadsskjema utsleppsløyve",
     "søknadsskjema utslippstillatelse",
     "søknadsskjema, mudring, dumping og utfylling",
-    "søknadsskjema, returasfalt og/eller betong",
-    "utfylling i sjø",
-    "årsrapport til statsforvaltaren for brukt asfalt og/eller brukt betong"
+    "utfylling i sjø"
    ],
    "ytre_lister": [],
    "merknader": [
@@ -2170,8 +2161,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 35,
-   "enheter_med_skjema": 10
+   "skjema": 30,
+   "enheter_med_skjema": 9
   },
   {
    "id": "sf:avfallsanlegg",
@@ -2237,10 +2228,13 @@
     "avfall - årlig rapportering for avfallsanlegg - del 2",
     "avfall - årlig rapportering for avfallsanlegg - del 3",
     "avfall, årleg rapportering for deponi",
-    "sjekkliste avfallssortering",
+    "mottak og mellomlagring av brukt asfalt og/eller betongrestar",
+    "mottak og mellomlagring av brukt asfalt og/eller betongrester",
     "søknadsskjema for avfall",
+    "søknadsskjema, returasfalt og/eller betong",
     "årsrapport kasserte kjøretøy",
     "årsrapport ordinært avfall",
+    "årsrapport til statsforvaltaren for brukt asfalt og/eller brukt betong",
     "årsrapport til statsforvaltaren for kasserte køyretøy",
     "årsrapport til statsforvaltaren for ordinært avfall",
     "årsrapporteringsskjema for omlastings- og sorteringsanlegg"
@@ -2266,8 +2260,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 13,
-   "enheter_med_skjema": 5
+   "skjema": 16,
+   "enheter_med_skjema": 6
   },
   {
    "id": "sf:melding-bransje",
@@ -2744,7 +2738,7 @@
    "rolle": "melding",
    "type": "melding",
    "formal": "Redusere innslaget av rømd oppdrettsfisk og verne bestandane av laks, sjøaure og sjørøye, og tilpasse fiskereglane på anadrom strekning til tilhøva i det enkelte vassdraget.",
-   "resultat": "Løyve til fiske til andre tider og med andre reiskapar i område med mykje rømd oppdrettsfisk; regionale reglar om anadrom strekning, innlandsfiske på anadrom strekning og fredingssoner.",
+   "resultat": "Løyve til fiske til andre tider og med andre reiskapar i område med mykje rømd oppdrettsfisk (forskrift om fiske etter anadrome laksefisk i sjøen § 6, i vassdrag § 5).",
    "malgruppe": [
     "fiskarar og fiskerettshavarar i sjø og vassdrag med anadrom laksefisk"
    ],
@@ -2766,7 +2760,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": null,
+   "uklarhet_rettingsrunden": "Dei regionale reglane etter forskrifta for vassdrag § 7 kan vere ei eiga oppgåve, men er ikkje ei teneste til ein brukar.",
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "regional forskrift mulig",
@@ -2784,7 +2778,7 @@
    "ytre_lister": [],
    "merknader": [
     "Registrering av kilenot og lakseverp går no til Miljødirektoratet (forskrift 18.05.2026 nr. 859 § 3); skjema for registrering og fangst er flytte til sf:laksefiske-registrering (statleg).",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Sjøfiskeforskrifta § 6 og vassdragsforskrifta § 5 gir løyve til anna fiske (kan, såframt bestandane ikkje blir nemneverdig skadde); § 7 gir statsforvaltaren mynde til å fastsetje anadrom strekning, reglar og fredingssoner. Formålet og resultatet («registrering og fangstrapport») skildra registreringsordninga, som no ligg hos Miljødirektoratet, ikkje denne masteren.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Sjøfiskeforskrifta § 6 og vassdragsforskrifta § 5 gir løyve til anna fiske (kan, såframt bestandane ikkje blir nemneverdig skadde); § 7 gir statsforvaltaren mynde til å fastsetje anadrom strekning, reglar og fredingssoner. Formålet og resultatet («registrering og fangstrapport») skildra registreringsordninga, som no ligg hos Miljødirektoratet, ikkje denne masteren. Begge måleagentene i måling 2: regionale fiskereglar, fredingssoner og uttak av rømd fisk av eige tiltak er myndigheita si eiga verksemd, ikkje noko brukaren får.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -3496,8 +3490,8 @@
    "hjemmel_usikker": false,
    "uklarhet_rettingsrunden": "§ 4 andre ledd siste punktum seier at departementet fastset «hvilke statsforvaltere» (fleirtal) som skal behandle saka, og det står ikkje i korpuset. Er det fleire embete, gir byggesaksregelen regionalt skjønn; er det eitt, nasjonalt_lik. Nivået er halde.",
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -3513,7 +3507,7 @@
    "klynger": [],
    "ytre_lister": [],
    "merknader": [
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Ekteskapsloven § 4 andre ledd tredje punktum gjeld berre ekteskap etter utanlandsk rett som ikkje blir anerkjent her; tittelen («ikkje er oppløyst i Noreg») og formålet var upresise. Kompetanse («kan … når særlige grunner taler for det») er rett.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Ekteskapsloven § 4 andre ledd tredje punktum gjeld berre ekteskap etter utanlandsk rett som ikkje blir anerkjent her; tittelen («ikkje er oppløyst i Noreg») og formålet var upresise. Kompetanse («kan … når særlige grunner taler for det») er rett. ekteskapsloven § 4 andre ledd tredje punktum: statsforvaltaren «kan» gi løyve «når særlige grunner taler for det» (fritt skjønn). Fjerde punktum: departementet fastset «hvilke statsforvaltere» som behandlar sakene; vedtaket er ikkje i korpuset, og sentralisert.embeter er tom. Då er det ikkje vist at oppgåva ligg hos eitt embete for heile landet, og skjønnet kan utøvast ulikt hos fleire embete (mønster c).",
     "Sentralisert (avgjørelse 6): lagt til et embete som ikke er fastslått i korpuset. Kilde: ekteskapsloven § 4 (departementet fastsetter embetet). Hvilket embete departementet har pekt ut, står ikke i korpuset. Ingen instans er laget (ingen gjetning).",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
@@ -3870,8 +3864,8 @@
    "hjemmel_usikker": false,
    "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "regionalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -3887,7 +3881,7 @@
    "klynger": [],
    "ytre_lister": [],
    "merknader": [
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Ekteskapsloven § 16 andre ledd: godkjenning etter krav frå ein av partane «når særlige grunner foreligger», også etter dødsfall. Hjemmel, kompetanse og nasjonalt likt nivå (eitt embete, avgjerd 6) stemmer. Resultatet var berre «Vedtak», og målgruppa var for vid.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Ekteskapsloven § 16 andre ledd: godkjenning etter krav frå ein av partane «når særlige grunner foreligger», også etter dødsfall. Hjemmel, kompetanse og nasjonalt likt nivå (eitt embete, avgjerd 6) stemmer. Resultatet var berre «Vedtak», og målgruppa var for vid. Etter ekteskapsloven § 16 andre ledd «kan» ekteskapet godkjennes «når særlige grunner foreligger», så det er fritt skjønn. Etter tredje punktum fastsetter departementet «hvilke statsforvaltere» som behandler slike begjæringer, men det vedtaket er ikke i korpuset (sentralisert.kilde viser til hovedinstruksen, som er utenfor korpuset). Korpuset viser altså ikke at oppgaven ligger hos ett embete for hele landet (feilmønster c).",
     "Sentralisert (avgjørelse 6): lagt til et embete som ikke er fastslått i korpuset. Kilde: ekteskapsloven § 16 (departementet fastsetter embetet); ifølge hovedinstruksen 2024 ØBOA (utenfor korpus). Embetet står bare i hovedinstruksen, som ikke er i korpuset, og i forarbeidet er det ikke koblet til et embete. Ingen instans er laget.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
@@ -4072,11 +4066,10 @@
     "skogskader",
     "tilskot til avløysing ved sjukdom og fødsel m.m.",
     "tilskot til drift av beitelag (organisert beitebruk)",
-    "tilskudd til avløsning ved sykdom og fødsel m.m.",
-    "utgreiings- og tilretteleggingstiltak"
+    "tilskudd til avløsning ved sykdom og fødsel m.m."
    ],
    "merknader": [],
-   "skjema": 6
+   "skjema": 5
   }
  ],
  "skjemaregler": {
@@ -4207,6 +4200,8 @@
   "tillegg_utelat": null,
   "fjernede_klynger": {
    "barn og unges rett til å klage på barnevernet": "Klage: handling under førsteinstansens master (sf:klage-barnevern); statsforvalteren er klageinstans (avgjørelse 1).",
+   "forbetringsrapport etter alvorleg hending": "Rettingsrunden: Forbedringsrapport etter alvorlig hendelse er virksomhetens melding i statsforvalterens tilsyn med virksomheten, ikke en tilsynssak etter anmodning fra pasient (pasient- og brukerrettighetsloven § 7-4). Ingen master dekker tilsyn med helsevirksomheter generelt. Ikke plassert.",
+   "forurensning - skjema fra statsforvalteren i agder (flere tema)": "Rettingsrunden: Samleside for flere skjematema om forurensning: meldinger, søknader og rapportering. Den er ikke ett skjema i én sak. Ikke plassert.",
    "grunntilskudd til autoriserte besøkssentre for natur": "Rettingsrunden: Grunntilskot til autoriserte besøkssenter for natur blir tildelt av Miljødirektoratet.",
    "klage på gjennomføring av lokal gitt eksamen": "Klage: handling under førsteinstansens master (sf:klage-vurdering); statsforvalteren er klageinstans (avgjørelse 1).",
    "klage på helsehjelp": "Klage: handling under førsteinstansens master (sf:klage-pasient-bruker); statsforvalteren er klageinstans (avgjørelse 1).",
@@ -4215,9 +4210,11 @@
    "klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (word-format)": "Klage: handling under førsteinstansens master (sf:klage-pasient-bruker); statsforvalteren er klageinstans (avgjørelse 1).",
    "klagesaker etter sosialtjenesteloven": "Klage: handling under førsteinstansens master (sf:klage-sosial); statsforvalteren er klageinstans (avgjørelse 1).",
    "pasientreise – oversendelse av klage": "Klage: handling under førsteinstansens master (sf:klage-pasient-bruker); statsforvalteren er klageinstans (avgjørelse 1).",
+   "petroleumslege og dykkerlege": "Rettingsrunden: Søknad om godkjenning som petroleumslege eller dykkerlege er en sak etter helsekravforskriften § 7 (Helsedirektoratet eller den det bemyndiger), ikke overprøving eller dispensasjon etter § 17. Ingen master dekker § 7. Ikke plassert.",
    "snøskuterløyper": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
    "spreieareal for husdyrgjødsel": "Rettingsrunden: Spreieareal for husdyrgjødsel er ikkje tilskot; kommunen er myndigheit etter gjødselvareforskrifta.",
    "standpunktkarakter, oversending av klagar frå skulen": "Klage: handling under førsteinstansens master (sf:klage-vurdering); statsforvalteren er klageinstans (avgjørelse 1).",
+   "utgreiings- og tilretteleggingstiltak": "Rettingsrunden: Utrednings- og tilretteleggingsmidler i landbruket er nå regionale tilretteleggingsmidler, og fylkeskommunen gir dem (forskrift om regionale tilretteleggingsmidler i landbruket § 2 og § 3; fk:tilretteleggingsmidler-landbruk). Kommunen gjør ikke vedtaket.",
    "vedtak om helsehjelp som pasienten motset seg": "Klage: handling under førsteinstansens master (sf:tvang-4a); statsforvalteren er klageinstans (avgjørelse 1).",
    "vidareutdanning under skuleutvikling": "Rettingsrunden: Vidareutdanning for lærarar blir tildelt av Udir.",
    "vilttiltak": "Rettingsrunden: Ikkje landbrukstilskot der kommunen gjer vedtak; tilskot til vilttiltak frå statleg viltfond blir avgjort av fylkeskommunen og/eller Miljødirektoratet. Uvisst om statsforvaltaren har vedtaksmynde (sjå uklarheiter). Ikke plassert."
@@ -4246,6 +4243,7 @@
    "rettssikkerhet ved bruk av tvang og makt overfor enkelte personer med psykisk utviklingshemming": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "sensitive arter - innmelding av behov": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "sikkerhetserklæring - beredskap": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "sjekkliste avfallssortering": "Rettingsrunden: Sjekkliste for avfallssortering er en veileder eller egenkontroll og ikke en del av søknaden om løyve til avfallsanlegg.",
    "sjekkliste for vurdering av risiko og sårbarheit i saker etter plan- og bygningslova": "Intern oppgave eller styring uten vedtak mot innbygger, virksomhet eller kommune. (sf:plan-samordning)",
    "sjølaksefiske": "Statlig oppgave: et statlig organ treffer vedtaket. (sf:laksefiske-registrering)",
    "skjema for fullmakt": "Aktørplikt (innsyn, fullmakt, varsling, klage etter forvaltningsloven), ikke en tjeneste. (sf:aktorplikter)",
@@ -5344,6 +5342,11 @@
    "kilde": "rettingsrunden"
   },
   {
+   "tema": "Tilsyn med barnevernsinstitusjonar, omsorgssenter og omsorga for einslege mindreårige i asylmottak (sf:tilsyn-institusjon)",
+   "tekst": "Kjernen i masteren, tilsyn med barnevernsinstitusjonar (barnevernsloven § 17-3 andre ledd, tilsynsforskriften § 3 og § 5 første ledd med minst to/fire stadlege tilsyn i året), er nasjonalt bunden. Skil ein ut asylmottakstilsynet som eigen master, er nasjonalt_lik rett for resten.",
+   "kilde": "rettingsrunden"
+  },
+  {
    "tema": "Grensejustering mellom kommunar (sf:grensejustering)",
    "tekst": "Delegeringsforskriftene har ingen paragrafnodar i korpuset og kan ikkje stå i kontrollista. Avgjerd 2 kan lesast slik at målgruppa berre skal vere «kommuner»; grensejustering er likevel ikkje tilsyn med kommunane.",
    "kilde": "rettingsrunden"
@@ -5356,6 +5359,11 @@
   {
    "tema": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde) (sf:verneomrade)",
    "tekst": "Nivået lokal_forskrift_pakrevd («områdeforskrift fra Kongen») er halde etter definisjonane, sjølv om forskrifta ikkje er gitt av statsforvaltaren.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Løyve til anna fiske etter anadrom laksefisk og til uttak av rømd oppdrettsfisk; lokale fiskereglar (sf:laksefiske)",
+   "tekst": "Dei regionale reglane etter forskrifta for vassdrag § 7 kan vere ei eiga oppgåve, men er ikkje ei teneste til ein brukar.",
    "kilde": "rettingsrunden"
   },
   {
@@ -5397,6 +5405,16 @@
    "tema": "Skjemakobling",
    "tekst": "Melding om reindrift og overføring av siidaandel: reindriftsforvaltninga ligg delvis hos Landbruksdirektoratet; kontroller at statsforvaltaren er vedtaksmyndigheit.",
    "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Petroleumslege og dykkerlege: helsekravforskriften § 7 lar Helsedirektoratet «eller den det bemyndiger» godkjenne. Skjemaet ligger hos statsforvalteren, så oppgaven kan være delegert til Statsforvalteren i Rogaland. I så fall trengs en egen master eller en utvidelse av sf:helsekrav-petroleum.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Forbedringsrapport etter alvorlig hendelse og rapportering om kvalifiseringsprogrammet (sf:tilsyn-kommune) er rapportering til statsforvalterens tilsyn. Det trengs en avklaring av om slik tilsynsrapportering skal kobles til tilsynsmasterne (slik det er gjort for barnevernsinstitusjoners melding om politikontakt) eller holdes utenfor.",
+   "kilde": "rettingsrunden"
   }
  ],
  "teller": {
@@ -5410,10 +5428,10 @@
   "ikke_mastere": 4,
   "sentraliserte": 11,
   "hjemmel_usikker": 5,
-  "mastere_uten_skjema": 17,
+  "mastere_uten_skjema": 19,
   "per_niva": {
-   "nasjonalt_lik": 34,
-   "lokalt_skjonn": 18,
+   "nasjonalt_lik": 30,
+   "lokalt_skjonn": 22,
    "lokal_forskrift_pakrevd": 1,
    "lokal_forskrift_mulig": 2
   },
@@ -5424,12 +5442,12 @@
   },
   "skjema_i_kilden": 440,
   "skjemarader_i_rapporten": 231,
-  "skjema_til_master": 303,
-  "skjema_til_tillegg": 27,
+  "skjema_til_master": 290,
+  "skjema_til_tillegg": 26,
   "skjema_til_klage": 45,
-  "skjema_ikke_tjeneste": 77,
-  "skjema_feil_gruppe": 5,
-  "skjema_ikke_plassert": 10,
+  "skjema_ikke_tjeneste": 78,
+  "skjema_feil_gruppe": 6,
+  "skjema_ikke_plassert": 22,
   "skjema_med_flere_mal": 27,
   "enheter_med_skjema": 13
  }

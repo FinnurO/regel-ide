@@ -10,7 +10,7 @@
    "id": "fk:vgo-bortvising-skolebyte",
    "tittel": "Bortvising og pålagt skolebyte i vidaregåande skole",
    "pliktart": "kompetanse",
-   "hjemmel": "oppll. § 13-1 (bortvising, med heimel i skolereglane), § 13-2 (pålagt skolebyte); § 20-4 jf. § 20-3 (bortvising av vaksne deltakarar)"
+   "hjemmel": "oppll. § 13-1 (bortvising, med heimel i skolereglar gitt i forskrift etter § 10-7), § 13-2 (pålagt skolebyte); § 20-4 jf. § 20-3 (bortvising av vaksne deltakarar)"
   },
   {
    "id": "fk:vgo-sprak",
@@ -70,25 +70,25 @@
    "id": "fk:vgo-overgang",
    "tittel": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod)",
    "pliktart": "plikt",
-   "hjemmel": "oppll. § 9-6; § 9-7 (meir grunnskoleopplæring, «kan»)"
+   "hjemmel": "oppll. § 9-6"
   },
   {
    "id": "fk:vgo-vurdering",
    "tittel": "Fritak, tilrettelegging og vurdering i vidaregåande opplæring (eksamen og standpunkt)",
    "pliktart": "plikt",
-   "hjemmel": "opplæringsforskrifta §§ 9-18 til 9-24, § 9-34, § 9-36, § 9-37; klagereglar §§ 10-4 til 10-8 (unnateke forskr. § 9-22 tredje ledd: fritak frå karakter i framandspråk blir avgjort av statsforvaltaren)"
+   "hjemmel": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-18, § 9-19 andre ledd, § 9-21, § 9-23 (fritak frå vurdering med karakter), § 9-34 (særskild tilrettelegging av eksamen), § 9-36 (utsett eksamen), § 9-37 (ny eksamen). Fritak frå karakter i framandspråk (§ 9-22) avgjer statsforvaltaren; klage på standpunkt og eksamen (§§ 10-4 til 10-8) går til statsforvaltaren og er handling under masteren."
   },
   {
    "id": "fk:dokumentasjon",
    "tittel": "Vitnemål, kompetansebevis og fag-/sveinebrev",
    "pliktart": "plikt",
-   "hjemmel": "opplæringsforskrifta § 9-54 (dokumentasjon); oppll. § 5-4"
+   "hjemmel": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-54 (ansvar for å utferde vitnemål, fag- og sveinebrev og praksisbrev) og § 9-51 tredje ledd (kompetansebevis for lærlingar, lærekandidatar og privatistar)"
   },
   {
    "id": "fk:privatist",
    "tittel": "Eksamen som privatist",
    "pliktart": "plikt",
-   "hjemmel": "oppll. § 23-1; opplæringsforskrifta § 9-27 femte ledd, § 9-39"
+   "hjemmel": "oppll. § 23-1 (privatistar); opplæringsforskrifta § 9-26 tredje ledd (fylkeskommunen gjennomfører eksamen), § 9-27 femte og sjette ledd (oppmelding til skolen eller instansen fylkeskommunen fastset, godkjenning av oppmeldinga, prøveavgift)"
   },
   {
    "id": "fk:praksiskandidat",
@@ -100,7 +100,7 @@
    "id": "fk:fagprove",
    "tittel": "Fag-, sveine-, praksisbrev- og kompetanseprøve",
    "pliktart": "plikt",
-   "hjemmel": "opplæringsforskrifta §§ 9-55 til 9-69 (prøvenemnd § 9-59); klage § 10-9 (klagenemnd, oppll. § 8-3) og § 10-10"
+   "hjemmel": "oppll. § 5-4 (forskrift om vurdering og dokumentasjon); opplæringsforskrifta § 9-55 (fylkeskommunen har ansvaret for gjennomføringa), § 9-56, § 9-62 (tilrettelegging), § 9-63, § 9-64, § 9-66 og § 9-67; klage § 10-9 og § 10-10 er handlingar under masteren"
   },
   {
    "id": "fk:laerekontrakt",
@@ -112,7 +112,7 @@
    "id": "fk:laerebedrift",
    "tittel": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor)",
    "pliktart": "plikt",
-   "hjemmel": "oppll. § 7-5, § 7-9, § 7-12; opplæringsforskrifta §§ 6-13, 6-17 til 6-19"
+   "hjemmel": "oppll. § 7-5, § 7-6, § 7-9, § 7-12; opplæringsforskrifta § 6-13, §§ 6-17 til 6-19"
   },
   {
    "id": "fk:formidling",
@@ -130,7 +130,7 @@
    "id": "fk:vaksne-vgo",
    "tittel": "Vidaregåande opplæring for vaksne",
    "pliktart": "plikt",
-   "hjemmel": "oppll. § 18-3, § 18-6, § 18-11; opplæringsforskrifta §§ 13-1 til 13-6"
+   "hjemmel": "oppll. § 18-3 (rett til vidaregåande opplæring for vaksne), § 18-6 (læreplass eller anna tilbod), § 18-11 andre ledd (permisjon); opplæringsforskrifta § 13-3 og § 13-4 (søknad og behandling av søknader)"
   },
   {
    "id": "fk:vaksne-utan-rett",
@@ -142,7 +142,7 @@
    "id": "fk:realkompetanse",
    "tittel": "Realkompetansevurdering",
    "pliktart": "plikt",
-   "hjemmel": "opplæringslova § 18-8 andre ledd (vaksne utan rett, etter tilråding frå kommune eller NAV) og § 18-3 andre ledd"
+   "hjemmel": "opplæringslova § 18-8 (rett til realkompetansevurdering; andre ledd for vaksne utan rett etter tilråding frå kommunen eller NAV), § 18-3 andre ledd, § 28-2; opplæringsforskrifta § 15-5 (forsvarleg vurdering) og § 15-27/§ 15-29 (dokumentasjon)"
   },
   {
    "id": "fk:karriere",
@@ -154,19 +154,19 @@
    "id": "fk:opplaering-institusjon",
    "tittel": "Opplæring for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel",
    "pliktart": "plikt",
-   "hjemmel": "oppll. § 28-3, § 28-4, § 28-5"
+   "hjemmel": "oppll. § 28-2 andre ledd, § 28-3, § 28-4, § 28-5"
   },
   {
    "id": "fk:integrering-norsk",
    "tittel": "Opplæring i norsk og samfunnskunnskap for deltakarar i vidaregåande opplæring",
    "pliktart": "plikt",
-   "hjemmel": "integreringsloven § 30 andre ledd"
+   "hjemmel": "integreringsloven § 30 andre ledd, jf. § 4 tredje ledd"
   },
   {
    "id": "fk:fagskole",
    "tittel": "Tilskot til fagskolar",
-   "pliktart": "plikt",
-   "hjemmel": "fagskoleloven § 29"
+   "pliktart": "kompetanse",
+   "hjemmel": "fagskoleloven § 29 første ledd (tilskot frå fylkeskommunen), jf. § 3 (fylkeskommunalt ansvar for fagskoleutdanning)"
   },
   {
    "id": "fk:tannhelse-prioritert",
@@ -178,19 +178,19 @@
    "id": "fk:tannhelse-vaksne",
    "tittel": "Tannhelsetenester til vaksne betalande pasientar",
    "pliktart": "kompetanse",
-   "hjemmel": "tannhelsetjenesteloven § 1-3 andre ledd"
+   "hjemmel": "tannhelsetjenesteloven § 1-3 andre ledd, jf. § 1-1 første ledd"
   },
   {
    "id": "fk:kollektiv",
    "tittel": "Lokal kollektivtransport (rutetransport med buss, båt, ferje og bane)",
    "pliktart": "kompetanse",
-   "hjemmel": "yrkestransportlova § 22 (godtgjersle til lokal rutetransport); tilleggsavgift § 33"
+   "hjemmel": "yrkestransportlova § 22 første ledd (ansvar for å yte godtgjersle til rutetransport som fylkeskommunen vil opprette eller halde oppe); vedtak om ruteplan, takstar og godtgjersle kan ikkje klagast til departementet (§ 22 andre ledd)"
   },
   {
    "id": "fk:drosjeloyve",
    "tittel": "Drosjeløyve",
    "pliktart": "plikt",
-   "hjemmel": "yrkestransportlova § 9, § 12 andre ledd; einerett § 9 b"
+   "hjemmel": "yrkestransportlova § 9 (løyveplikt; dispensasjon frå krava i andre ledd), § 4 andre ledd (vilkår, jf. § 9 første ledd andre punktum), § 12 andre ledd (fylkeskommunen gir løyvet), § 29 (tilbakekalling); regional forskrift etter § 9 tredje ledd og § 9 b"
   },
   {
    "id": "fk:drosjesentral",
@@ -201,26 +201,26 @@
   {
    "id": "fk:ruteloyve",
    "tittel": "Løyve til rutetransport innan fylket",
-   "pliktart": "plikt",
-   "hjemmel": "yrkestransportlova § 13 andre ledd"
+   "pliktart": "kompetanse",
+   "hjemmel": "yrkestransportlova § 13 andre ledd (fylkeskommunen gir løyve til rutetransport etter §§ 6 og 7), § 6 og § 7 (behovsprøvd ruteløyve), § 8 (konkurranse ved godtgjersle eller einerett)"
   },
   {
    "id": "fk:veg-avkjorsel",
    "tittel": "Løyve til avkjørsle frå fylkesveg",
-   "pliktart": "plikt",
+   "pliktart": "kompetanse",
    "hjemmel": "veglova § 40, § 9 andre ledd (vegstyremakt)"
   },
   {
    "id": "fk:veg-byggegrense",
    "tittel": "Løyve til tiltak innanfor byggegrensa langs fylkesveg",
-   "pliktart": "plikt",
-   "hjemmel": "veglova § 29, § 30"
+   "pliktart": "kompetanse",
+   "hjemmel": "veglova § 30 første ledd (særskilt løyve frå vegstyremakta), jf. § 29 (byggegrenser) og § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg)"
   },
   {
    "id": "fk:veg-leidning",
    "tittel": "Løyve til leidningar og graving i eller langs fylkesveg",
    "pliktart": "plikt",
-   "hjemmel": "veglova § 32"
+   "hjemmel": "veglova § 32 (løyve frå vegstyremakta), § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg); forskrift om ledninger i offentlig veg § 4 (søknad) og § 5 (vilkår for løyve)"
   },
   {
    "id": "fk:veg-reklame",
@@ -231,56 +231,56 @@
   {
    "id": "fk:veg-bruk",
    "tittel": "Løyve til bruk av vegareal (arrangement, lagring, inngrep)",
-   "pliktart": "plikt",
-   "hjemmel": "veglova § 57 andre ledd; teknisk plangodkjenning: § 40 tredje ledd"
+   "pliktart": "kompetanse",
+   "hjemmel": "veglova § 57 andre og tredje ledd (forbod utan løyve frå vegstyremakta); § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg)"
   },
   {
    "id": "fk:veg-skilt",
    "tittel": "Serviceskilt og vegvising til verksemder ved fylkesveg",
-   "pliktart": "plikt",
-   "hjemmel": "vegtrafikkloven § 5 andre ledd; skiltforskrifta (skiltmyndigheit)"
+   "pliktart": "kompetanse",
+   "hjemmel": "vegtrafikkloven § 5 andre ledd (forskrift om skiltmyndigheit, kan leggjast til fylkeskommunar) og tredje ledd (utgifter som vegutgifter); skiltforskriften § 29 nr. 1 (vedtak om andre offentlege trafikkskilt, mellom anna serviceskilt), §§ 38, 39 og 44 (eigendel som vegmyndigheita krev inn eller fråfell for fylkesveg)"
   },
   {
    "id": "fk:kml-undersoking",
    "tittel": "Kulturminnefagleg vurdering og undersøking ved planar og tiltak",
    "pliktart": "plikt",
-   "hjemmel": "kulturminneloven § 9 (undersøkingsplikt), § 10 (kostnader); forskrift om fagleg ansvarsfordeling"
+   "hjemmel": "kulturminneloven § 9 (undersøkingsplikt; fråsegn innan tre månader), § 10 første ledd (tiltakshavaren ber kostnadene) og § 28; forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 andre ledd (fylkeskommunen har myndigheit etter § 9 andre ledd første og tredje punktum)"
   },
   {
    "id": "fk:kml-dispensasjon",
    "tittel": "Dispensasjon for inngrep i vedtaksfreda kulturminne",
    "pliktart": "kompetanse",
-   "hjemmel": "kulturminneloven § 15a (departementet; delegert til fylkeskommunen ved forskrift 30.04.1990 nr. 351, som er tom i korpuset)"
+   "hjemmel": "kulturminneloven § 15a (og § 19 tredje ledd for fredningsområde) – departementet; lagt til fylkeskommunen ved forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 fjerde ledd (ikkje kyrkjer og ikkje kulturminne Riksantikvaren forvaltar, jf. § 2 femte og sjette ledd)"
   },
   {
    "id": "fk:kml-tilskudd-freda",
    "tittel": "Tilskot til freda kulturminne i privat eige",
-   "pliktart": "plikt",
-   "hjemmel": "forskrift om tilskudd til fredete kulturminner i privat eie § 5, § 15"
+   "pliktart": "kompetanse",
+   "hjemmel": "forskrift om tilskudd til fredete kulturminner i privat eie § 3 (kva det kan givast tilskot til), § 5 (søknad til fylkeskommunen), § 7 (fylkeskommunen avgjer etter skjønn), § 15 (klage til Riksantikvaren)"
   },
   {
    "id": "fk:vassdrag-tiltak",
    "tittel": "Løyve til fysiske tiltak i vassdrag med innlandsfisk",
-   "pliktart": "plikt",
-   "hjemmel": "forskrift om fysiske tiltak i vassdrag § 1 (fylkeskommunen for strekningar utan anadrom fisk), lakse- og innlandsfiskloven § 7"
+   "pliktart": "kompetanse",
+   "hjemmel": "forskrift om fysiske tiltak i vassdrag § 1 fjerde ledd (fylkeskommunen for strekningar utan anadrom laksefisk eller kreps), § 2 (løyve og vilkår); lakse- og innlandsfiskloven § 7 andre ledd"
   },
   {
    "id": "fk:fisk-utsetting",
    "tittel": "Løyve til utsetjing av innlandsfisk",
    "pliktart": "kompetanse",
-   "hjemmel": "forskrift om utsetting av fisk og andre ferskvannsorganismer § 2"
+   "hjemmel": "forskrift om utsetting av fisk og andre ferskvannsorganismer § 2 fjerde ledd (fylkeskommunen), § 3 (vilkår); lakse- og innlandsfiskloven § 10"
   },
   {
    "id": "fk:kystsel",
-   "tittel": "Jakt på kystsel: lisens og fellingsløyve",
+   "tittel": "Løyve til jakt på kystsel",
    "pliktart": "kompetanse",
-   "hjemmel": "forskrift om regulering av sel på norskekysten § 6 (løyve til seljakt), § 8 (søknad til fylkeskommunen), § 9 (melding om felling), § 10 (stans), § 13 (rapportering)"
+   "hjemmel": "forskrift om regulering av sel på norskekysten § 6 (løyve til seljakt, maksimalkvote per jeger), § 8 (søknad til fylkeskommunen), § 9 (melding om felling), § 10 (stans), § 13 (rapportering)"
   },
   {
    "id": "fk:akvakultur",
    "tittel": "Akvakulturløyve (sakshandsaming og tildeling)",
-   "pliktart": "plikt",
-   "hjemmel": "laksetildelingsforskriften § 3-1 og § 7-1; forskrift om tildeling av tillatelse til akvakultur av andre arter § 9 (søknaden «sendes til og behandles av fylkeskommunen»)"
+   "pliktart": "kompetanse",
+   "hjemmel": "akvakulturloven § 4 og § 6 (departementet «kan etter søknad gi tillatelse»; § 6 andre ledd: forskrift om kva søknader fylkeskommunane skal behandle) og § 16 (avveging av arealinteresser); laksetildelingsforskriften § 3-1, § 7-1 og § 8-3 (søknad om løyve og lokalitetsklarering «sendes til og behandles av fylkeskommunen»); forskrift om tildeling av tillatelse til akvakultur av andre arter § 4 tredje ledd og § 9"
   },
   {
    "id": "fk:friluftsliv",
@@ -291,32 +291,32 @@
   {
    "id": "fk:tilretteleggingsmidler-landbruk",
    "tittel": "Regionale tilretteleggingsmidlar i landbruket",
-   "pliktart": "plikt",
-   "hjemmel": "forskrift om regionale tilretteleggingsmidler i landbruket; § 9 (vedtak av fylkeskommunen), § 10 (klage til Landbruksdirektoratet)"
+   "pliktart": "kompetanse",
+   "hjemmel": "forskrift om regionale tilretteleggingsmidler i landbruket § 2 og § 3 (tilskot «kan gis»), § 6 (utmåling og tildeling), § 9 (vedtak av fylkeskommunen), § 10 (klage til Landbruksdirektoratet)"
   },
   {
    "id": "fk:godkjenning-bestatt",
    "tittel": "Godkjenning av tidlegare bestått opplæring",
    "pliktart": "plikt",
-   "hjemmel": "opplæringsforskrifta § 5-11 (elevar og privatistar), § 14-6 (vaksne)"
+   "hjemmel": "opplæringsforskrifta § 5-11 (elevar og privatistar), § 14-6 (vaksne), jf. oppll. § 5-4 tredje ledd"
   },
   {
    "id": "fk:kml-automatisk-freda",
    "tittel": "Avgjerd om inngrep i automatisk freda kulturminne",
-   "pliktart": "plikt",
-   "hjemmel": "kulturminneloven § 8 («vedkommende myndighet avgjør») jf. § 28"
+   "pliktart": "kompetanse",
+   "hjemmel": "kulturminneloven § 8 første og andre ledd («vedkommende myndighet avgjør»), jf. § 28; forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 andre ledd (fylkeskommunen har myndigheit etter § 8); klage til Riksantikvaren (forskrifta § 13)"
   },
   {
    "id": "fk:akvakultur-lokalitet",
    "tittel": "Klarering av lokalitet for akvakultur",
    "pliktart": "plikt",
-   "hjemmel": "laksetildelingsforskriften kap. 8, særleg § 8-2 og § 8-10"
+   "hjemmel": "akvakulturloven § 6 (andre ledd: forskrift om kva søknader fylkeskommunane behandlar), § 15 og § 16; laksetildelingsforskriften § 3-1 (søknaden blir behandla av fylkeskommunen), § 8-1, § 8-3 og § 8-10; andre arter-forskriften § 7 og § 9"
   },
   {
    "id": "fk:innlandsfisk-uttak",
    "tittel": "Løyve til uttak av innlandsfisk til vitskaplege formål og lokale fiskereglar",
    "pliktart": "kompetanse",
-   "hjemmel": "innlandsfiskeforskriften § 4, § 5"
+   "hjemmel": "innlandsfiskeforskriften § 5 andre punktum (løyve til uttak til vitskaplege formål), jf. naturmangfoldloven § 18 første ledd bokstav f; § 4 (regionale reglar om fisket og fangstrapportering), jf. lakse- og innlandsfiskloven § 34"
   },
   {
    "id": "fk:vgo-samisk",
@@ -426,7 +426,7 @@
    "id": "sf:separasjon",
    "tittel": "Separasjon",
    "pliktart": "plikt",
-   "hjemmel": "ekteskapsloven § 20, § 26 (mekling), § 27 første ledd"
+   "hjemmel": "ekteskapsloven § 20, § 26 (mekling), § 27 første ledd, § 29 (saksbehandling hos statsforvaltaren)"
   },
   {
    "id": "sf:skilsmisse",
@@ -437,19 +437,19 @@
   {
    "id": "sf:utl-skilsmisse",
    "tittel": "Godkjenning av utanlandsk skilsmisse eller separasjon",
-   "pliktart": "kompetanse",
-   "hjemmel": "lov om anerkjennelse av utenlandske skilsmisser og separasjoner § 4"
+   "pliktart": "plikt",
+   "hjemmel": "lov om anerkjennelse av utenlandske skilsmisser og separasjoner § 4 (statsforvaltaren avgjer) jf. §§ 1-3 (vilkåra for at skilsmissa gjeld i Noreg)"
   },
   {
    "id": "sf:anerkjenne-ekteskap",
    "tittel": "Anerkjenning av ekteskap inngått i utlandet",
    "pliktart": "kompetanse",
-   "hjemmel": "ekteskapsloven § 18 b; forskrift 20.12.2024 nr. 3300 § 2; § 18 c"
+   "hjemmel": "ekteskapsloven § 18 b tredje ledd og § 18 c andre ledd; forskrift 20.12.2024 nr. 3300 § 2 (lagt til Statsforvalteren i Østfold, Buskerud, Oslo og Akershus)"
   },
   {
    "id": "sf:ekteskap-verjemal",
    "tittel": "Løyve til ekteskap for person under verjemål",
-   "pliktart": "kompetanse",
+   "pliktart": "plikt",
    "hjemmel": "ekteskapsloven § 2"
   },
   {
@@ -461,8 +461,8 @@
   {
    "id": "sf:fri-sakforsel",
    "tittel": "Fri sakførsel (når statsforvaltaren avgjer)",
-   "pliktart": "plikt",
-   "hjemmel": "rettshjelpsloven § 16, § 19; rettshjelpsforskriften § 17"
+   "pliktart": "kompetanse",
+   "hjemmel": "rettshjelpsloven § 16 fjerde ledd (unntaksvis fri sakførsel i andre saker) og § 19 andre ledd; rettshjelpsforskriften § 17 andre ledd (statsforvaltaren kan innvilge i saker etter § 16 fjerde ledd)"
   },
   {
    "id": "sf:askespredning",
@@ -478,15 +478,15 @@
   },
   {
    "id": "sf:gravplass-styring",
-   "tittel": "Godkjenning av gravplassvedtekter og klage etter gravplasslova",
+   "tittel": "Godkjenning av gravplassvedtekter og løyve til anlegg og endring av gravplass",
    "pliktart": "plikt",
-   "hjemmel": "gravplassloven § 4 (løyve til anlegg og utviding av gravplass), § 21 (vedtekter), § 25 (digital gravferdsmelding)"
+   "hjemmel": "gravplassloven § 21 første ledd (godkjenning av vedtekter), § 4 første ledd (løyve til anlegg, utviding, nedlegging eller vesentleg endring av gravplass)"
   },
   {
    "id": "sf:trossamfunn",
    "tittel": "Registrering av og tilskot til tros- og livssynssamfunn",
    "pliktart": "plikt",
-   "hjemmel": "trossamfunnsloven § 4; trossamfunnsforskriften §§ 3–11"
+   "hjemmel": "trossamfunnsloven § 4 (registrering), § 5 (krav på tilskot) og § 6 (nekting og avkorting); trossamfunnsforskriften §§ 3-11 (søknad og krav til statsforvaltaren, statsforvaltaren si behandling, utrekning og utbetaling)"
   },
   {
    "id": "sf:partistotte",
@@ -498,13 +498,13 @@
    "id": "sf:teieplikt",
    "tittel": "Fritak frå teieplikt for vitneprov",
    "pliktart": "plikt",
-   "hjemmel": "straffeprosessloven § 118 og tvisteloven § 22-3, jf. delegering 05.10.2012 nr. 955 (barnevern), 19.06.2024 nr. 1377 (integrering og introduksjon), 05.07.2022 nr. 1304 kap. II og 31.05.2012 nr. 474 (kommunalt tilsette i NAV)"
+   "hjemmel": "straffeprosessloven § 118 og tvisteloven § 22-3 (departementet samtykkjer), delegert til statsforvaltaren ved delegeringsvedtak 05.10.2012 nr. 955 (barnevern), 19.06.2024 nr. 1377 (integrering og introduksjon), 05.07.2022 nr. 1304 kap. II og III og 31.05.2012 nr. 474 (kommunalt tilsette i NAV)"
   },
   {
    "id": "sf:forliksrad",
-   "tittel": "Forliksråd: forsikring, stadfortredar og medlemmer",
+   "tittel": "Forliksråd: lovlegkontroll av val og oppnemning av medlemmer, stadfortredarar og forsikring",
    "pliktart": "plikt",
-   "hjemmel": "domstolloven § 57, § 60"
+   "hjemmel": "domstolloven § 58 (valet blir innberetta til statsforvaltaren, som oppnemner dei valde eller pålegg nytt val, og fører tilsyn), § 59 tredje ledd (stadfortredarar) og § 60 (forsikring); § 57 (kommunestyret vel) er bakgrunn"
   },
   {
    "id": "sf:vergemal-voksen",
@@ -528,13 +528,13 @@
    "id": "sf:representant-ema",
    "tittel": "Representant for einslege mindreårige asylsøkjarar",
    "pliktart": "plikt",
-   "hjemmel": "utlendingsloven § 98 b, § 98 f, § 98 g"
+   "hjemmel": "utlendingsloven § 98 a, § 98 b, § 98 f, § 98 g"
   },
   {
    "id": "sf:tilsynssak-helse",
    "tittel": "Tilsynssak etter anmodning om vurdering av pliktbrot i helse- og omsorgstenesta",
    "pliktart": "plikt",
-   "hjemmel": "pasient- og brukerrettighetsloven § 7-4; helsetilsynsloven § 4"
+   "hjemmel": "pasient- og brukerrettighetsloven § 7-4 og § 7-4 a; helsetilsynsloven § 4 andre ledd"
   },
   {
    "id": "sf:tvang-hol9",
@@ -552,11 +552,11 @@
    "id": "sf:forerkort-helse",
    "tittel": "Dispensasjon frå helsekrav for førarkort",
    "pliktart": "plikt",
-   "hjemmel": "førerkortforskriften vedlegg 1 § 7 («Søknad om dispensasjon avgjøres av statsforvalteren på søkerens bosted»); klage til Helseklage"
+   "hjemmel": "førerkortforskriften § 14-3 andre ledd jf. vedlegg 1 § 7 («Søknad om dispensasjon avgjøres av statsforvalteren på søkerens bosted»; dispensasjon berre når avslag vil vere «åpenbart urimelig»); klage til Helseklage"
   },
   {
    "id": "sf:skolemiljo-handheving",
-   "tittel": "Handheving av retten til trygt og godt skolemiljø (mobbeombodet hos statsforvaltaren)",
+   "tittel": "Handheving av retten til trygt og godt skolemiljø i enkeltsaker (skolemiljøsaker hos statsforvaltaren)",
    "pliktart": "plikt",
    "hjemmel": "opplæringslova § 12-6"
   },
@@ -564,79 +564,79 @@
    "id": "sf:tilsyn-kommune",
    "tittel": "Tilsyn med kommunar og fylkeskommunar (opplæring, barnehage, helse, sosial, barnevern, forureining m.m.)",
    "pliktart": "plikt",
-   "hjemmel": "kommuneloven kap. 30; opplæringslova § 29-2; barnehageloven § 55; sosialtjenesteloven § 9; barnevernsloven § 17-3 første ledd; forurensningsloven § 48 a; helsetilsynsloven § 4"
+   "hjemmel": "kommuneloven kap. 30 (§ 30-1, § 30-3, § 30-4); opplæringslova § 29-2; barnehageloven § 54; sosialtjenesteloven § 9; barnevernsloven § 17-3 første ledd; forurensningsloven § 48 a; helsetilsynsloven § 4 andre ledd"
   },
   {
    "id": "sf:tilsyn-institusjon",
-   "tittel": "Tilsyn med barnevernsinstitusjonar og omsorgssenter",
+   "tittel": "Tilsyn med barnevernsinstitusjonar, omsorgssenter og omsorga for einslege mindreårige i asylmottak",
    "pliktart": "plikt",
-   "hjemmel": "barnevernsloven § 17-3 andre ledd; utlendingsloven § 95 tredje ledd"
+   "hjemmel": "barnevernsloven § 17-3 andre ledd; tilsynsforskriften (barnevernsinstitusjonar) § 3 og § 5; utlendingsloven § 95 tredje ledd; forskrift om tilsyn med omsorgen for enslige mindreårige som bor i asylmottak § 3 og § 7"
   },
   {
    "id": "sf:lovlighetskontroll",
    "tittel": "Lovlegkontroll av kommunale vedtak",
    "pliktart": "plikt",
-   "hjemmel": "kommuneloven § 27-1 (departementet; delegert)"
+   "hjemmel": "kommuneloven § 27-1, § 27-2 og § 27-3 (departementet), delegert til statsforvaltaren for kommunale vedtak ved kgl.res. 30.08.2019 nr. 1096 kap. IX og 05.07.2022 nr. 1304 kap. I (også vedtak etter gravplassloven og trossamfunnsloven); fylkeskommunale vedtak blir kontrollerte av fagdepartementa"
   },
   {
    "id": "sf:kommunal-garanti",
    "tittel": "Godkjenning av kommunale garantiar",
    "pliktart": "plikt",
-   "hjemmel": "kommuneloven § 14-19 (departementet; delegert)"
+   "hjemmel": "kommuneloven § 14-19 (godkjenning av departementet); delegert til statsforvaltaren ved forskrift 30.08.2019 nr. 1096 kap. VII (kommunale garantiar; saker av særleg betydning eller prinsipiell art går til departementet)"
   },
   {
    "id": "sf:grensejustering",
    "tittel": "Grensejustering mellom kommunar",
-   "pliktart": "plikt",
-   "hjemmel": "inndelingslova § 6 jf. delegering 10.03.2017 nr. 313"
+   "pliktart": "kompetanse",
+   "hjemmel": "inndelingslova § 6 (Kongen gjer vedtak om grensejustering), § 8 (initiativrett, søknad til statsforvaltaren) og § 9 (avgjerd om utgreiing); Kongens mynde delegert til departementet ved forskrift 30.08.2019 nr. 1096 kap. I og vidare til statsforvaltaren ved forskrift 10.03.2017 nr. 313 nr. 2 og 4 (mindre saker om kommunegrenser når det er semje; ikkje når grensa er fylkesgrense)"
   },
   {
    "id": "sf:forurensning-tillatelse",
    "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
-   "pliktart": "plikt",
-   "hjemmel": "forurensningsloven § 11, § 16; forurensningsforskriften kap. 22 (mudring/dumping) og kap. 14 (avløp)"
+   "pliktart": "kompetanse",
+   "hjemmel": "forurensningsloven § 11 (særskilt løyve), § 16 (vilkår), § 81 første ledd bokstav b (statsforvaltaren er forureiningsmynde på fylkesnivå); forurensningsforskriften kap. 22 (mudring/dumping), kap. 14 (avløp) og kap. 41 (myndigheitsfordeling) er ikkje i korpuset"
   },
   {
    "id": "sf:avfallsanlegg",
    "tittel": "Løyve til avfallsanlegg og mottak (inkl. kasserte køyretøy)",
-   "pliktart": "plikt",
-   "hjemmel": "forurensningsloven § 29; avfallsforskriften § 4-7, § 9-13"
+   "pliktart": "kompetanse",
+   "hjemmel": "forurensningsloven § 11 (særskild løyve, «kan»), § 29 (løyveplikt for avfallsanlegg) og § 81; avfallsforskriften § 4-7 (kasserte køyretøy), § 9-7 (deponi) og § 11-6 (farleg avfall); at statsforvaltaren er forureiningsmynde, følgjer av forurensningsforskriften kap. 41, som ikkje er i korpuset"
   },
   {
    "id": "sf:melding-bransje",
    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
    "pliktart": "plikt",
-   "hjemmel": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30, 33"
+   "hjemmel": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30, 33 (meldeplikt til statsforvaltaren; forskrifta er ikkje i korpuset), jf. forurensningsloven § 9 andre ledd (forskrift i staden for løyve) og § 81"
   },
   {
    "id": "sf:tilsyn-forurensning",
    "tittel": "Tips, klage og tilsyn med forureining",
    "pliktart": "plikt",
-   "hjemmel": "forurensningsloven § 48"
+   "hjemmel": "forurensningsloven § 48 (forureiningsstyresmakta skal føre tilsyn), § 81 (statsforvaltaren er forureiningsstyresmakt på fylkesnivå; Kongen fastset kven som kan gjere vedtak), § 7 fjerde ledd (pålegg); delegeringa av vedtaksmynde til statsforvaltaren er ikkje i korpuset"
   },
   {
    "id": "sf:vassdrag-tiltak",
    "tittel": "Løyve til fysiske tiltak i vassdrag med anadrom laksefisk eller kreps",
-   "pliktart": "plikt",
-   "hjemmel": "forskrift om fysiske tiltak i vassdrag § 1 tredje ledd"
+   "pliktart": "kompetanse",
+   "hjemmel": "forskrift om fysiske tiltak i vassdrag § 1 første og tredje ledd (forbod og statsforvaltaren sitt ansvar på strekningar med anadrom laksefisk eller kreps), § 2 (løyve og vilkår)"
   },
   {
    "id": "sf:kantvegetasjon",
    "tittel": "Fritak frå kravet om kantvegetasjon langs vassdrag",
-   "pliktart": "plikt",
-   "hjemmel": "vannressursloven § 11 tredje ledd («vassdragsmyndigheten»); oppfølging, retting og sanksjonar etter delegering 05.12.2025 nr. 2429 (§ 35 nr. 9, §§ 53, 55, 59, 60, 60a, 60b)"
+   "pliktart": "kompetanse",
+   "hjemmel": "vannressursloven § 11 tredje ledd; statsforvaltaren er vassdragsmyndigheit etter § 11 (kgl.res. 29.08.2025, forskrift 2025/1739 kap. II, jf. § 64 første ledd); oppfølging og sanksjonar etter delegering 05.12.2025 nr. 2429"
   },
   {
    "id": "sf:verneomrade",
    "tittel": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde)",
-   "pliktart": "plikt",
-   "hjemmel": "naturmangfoldloven § 48; verneforskrifta for området"
+   "pliktart": "kompetanse",
+   "hjemmel": "naturmangfoldloven § 48 (forvaltningsmyndigheita «kan» gjere unntak) og § 62; verneforskrifta for det enkelte området, der Miljødirektoratet fastset forvaltningsmyndigheita (ikkje i korpuset)"
   },
   {
    "id": "sf:utenlandske-treslag",
    "tittel": "Løyve til utsetjing av utanlandske treslag",
-   "pliktart": "plikt",
-   "hjemmel": "forskrift om utsetting av utenlandske treslag til skogbruksformål § 4 jf. delegering 26.06.2012 nr. 1493"
+   "pliktart": "kompetanse",
+   "hjemmel": "forskrift om utsetting av utenlandske treslag til skogbruksformål § 5, § 7 og § 13, jf. § 4 og delegering 26.06.2012 nr. 1493 til statsforvaltaren; naturmangfoldloven § 30"
   },
   {
    "id": "sf:laksefiske",
@@ -648,49 +648,49 @@
    "id": "sf:rovvilt-erstatning",
    "tittel": "Erstatning for husdyr og tamrein drepne av freda rovvilt",
    "pliktart": "plikt",
-   "hjemmel": "forskrift om erstatning når husdyr blir drept eller skadet av rovvilt § 15; forskrift om erstatning for tamrein § 13"
+   "hjemmel": "naturmangfoldloven § 19 (staten yter full erstatning); forskrift om erstatning når husdyr blir drept eller skadet av rovvilt § 3 (krav på erstatning) og § 15 (statsforvaltaren behandlar og betaler ut); forskrift om erstatning for tamrein § 3 og § 13"
   },
   {
    "id": "sf:rovvilt-ftt",
    "tittel": "Tilskot til førebyggjande og konfliktdempande tiltak mot rovviltskadar",
-   "pliktart": "plikt",
+   "pliktart": "kompetanse",
    "hjemmel": "forskrift om tilskudd til forebyggende tiltak mot rovviltskader og konfliktdempende tiltak § 10, § 13"
   },
   {
    "id": "sf:skadefelling",
    "tittel": "Skadefelling av rovvilt (iverksetjing)",
    "pliktart": "kompetanse",
-   "hjemmel": "forskrift om forvaltning av rovvilt § 9"
+   "hjemmel": "naturmangfoldloven § 18 første ledd bokstav b og andre ledd; rovviltforskriften § 9 (iverksetjing av skadefelling innanfor kvote) og § 12 (skadefelling av kongeørn)"
   },
   {
    "id": "sf:tilskudd-natur",
    "tittel": "Tilskot til tiltak for å ta vare på natur og til vassmiljøtiltak (kalking)",
-   "pliktart": "plikt",
-   "hjemmel": "forskrift om tilskudd til tiltak for å ivareta natur § 8; forskrift om tilskudd til vannmiljøtiltak § 7"
+   "pliktart": "kompetanse",
+   "hjemmel": "forskrift om tilskudd til tiltak for å ivareta natur § 4 og § 8; forskrift om tilskudd til vannmiljøtiltak, kalking og anadrom laksefisk § 4 og § 10"
   },
   {
    "id": "sf:produksjonssvikt",
    "tittel": "Tilskot ved produksjonssvikt i plante- og honningproduksjon",
    "pliktart": "plikt",
-   "hjemmel": "forskrift om tilskudd ved produksjonssvikt i plante- og honningproduksjon § 11"
+   "hjemmel": "forskrift om tilskudd ved produksjonssvikt i plante- og honningproduksjon § 2 (vilkår), § 3 (tilskot), § 11 (statsforvaltaren gjer vedtak, klage til Landbruksdirektoratet)"
   },
   {
    "id": "sf:skogfond",
-   "tittel": "Rentemidlar frå skogfondet",
-   "pliktart": "plikt",
-   "hjemmel": "forskrift om skogfond o.a. § 8, § 14"
+   "tittel": "Tilskot av rentemidlar frå skogfondet",
+   "pliktart": "kompetanse",
+   "hjemmel": "skogbrukslova § 16 andre ledd; forskrift om skogfond o.a. § 14 fjerde ledd (tilskot av rentemidlar) og § 15 andre ledd (budsjett for fylket sine rentemidlar)"
   },
   {
    "id": "sf:siidaandel",
    "tittel": "Siidaandel: etablering, overføring og avvikling",
    "pliktart": "plikt",
-   "hjemmel": "reindriftsloven § 11, § 15, § 16"
+   "hjemmel": "reindriftsloven § 11 (godkjenning av ny siidaandel), § 12 (melding om sideordna rekrutteringsandel), § 15 (overføring av leiaransvar, dispensasjon) og § 16 (avvikling)"
   },
   {
    "id": "sf:reindriftsmelding",
    "tittel": "Melding om reindrift",
    "pliktart": "plikt",
-   "hjemmel": "forskrift om melding om reindrift § 4, § 5"
+   "hjemmel": "reindriftsloven § 18 (melding til statsforvaltaren); forskrift om melding om reindrift § 2, § 3, § 4 og § 5"
   },
   {
    "id": "sf:ekteskap-slekt",
@@ -700,7 +700,7 @@
   },
   {
    "id": "sf:ekteskap-tidlegare",
-   "tittel": "Løyve til ekteskap når tidlegare ekteskap ikkje er oppløyst i Noreg",
+   "tittel": "Løyve til ekteskap for part i utanlandsk ekteskap som ikkje blir anerkjent i Noreg",
    "pliktart": "kompetanse",
    "hjemmel": "ekteskapsloven § 4"
   },
@@ -708,19 +708,19 @@
    "id": "sf:ekteskap-forlovarar",
    "tittel": "Samtykke til ekteskap utan forlovarar",
    "pliktart": "kompetanse",
-   "hjemmel": "ekteskapsloven § 7"
+   "hjemmel": "ekteskapsloven § 7 bokstav j siste punktum"
   },
   {
    "id": "sf:skogfond-fritak",
    "tittel": "Fritak frå skogfondsplikt",
-   "pliktart": "plikt",
+   "pliktart": "kompetanse",
    "hjemmel": "skogbrukslova § 14"
   },
   {
    "id": "sf:foreldreavtale-tvangskraft",
    "tittel": "Tvangskraft for foreldreavtale om foreldreansvar, bustad og samvær",
    "pliktart": "kompetanse",
-   "hjemmel": "barnelova (1981) § 55; ny barnelova (2025) § 14-1"
+   "hjemmel": "barnelova (1981) § 55; ny barnelova (2025) § 14-1 når ho tek til å gjelde"
   },
   {
    "id": "sf:fritak-framandsprak",
@@ -744,7 +744,7 @@
    "id": "sf:utsetting-fisk",
    "tittel": "Løyve til utsetjing av anadrom laksefisk og andre ferskvassorganismar",
    "pliktart": "kompetanse",
-   "hjemmel": "forskrift om utsetting av fisk § 2 tredje ledd"
+   "hjemmel": "lakse- og innlandsfiskloven § 10 (løyve til kultiveringstiltak); forskrift om utsetting av fisk og andre ferskvannsorganismer § 2 første ledd (forbod) og tredje ledd (statsforvaltaren kan gi løyve for anadrom laksefisk og organismar som ikkje er forvalta av fylkeskommunen); naturmangfoldloven § 30"
   },
   {
    "id": "sf:innlandsfisk-loyve",

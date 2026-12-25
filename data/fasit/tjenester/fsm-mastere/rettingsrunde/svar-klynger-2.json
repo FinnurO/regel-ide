@@ -1,0 +1,214 @@
+{
+ "agent": "k2",
+ "kontrollert": 615,
+ "rettinger": [
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "innsending av dokumentasjon til karriere agder",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Navnet sier bare at dokumentasjon sendes til Karriere Agder, ikke hvilken sak (karriererettleiing, realkompetansevurdering eller inntak for vaksne)."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om tilskudd til å tette tak",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Tilskudd til istandsetting av bygninger er ikke kulturtilskudd. Forskrift om tilskudd til fredete kulturminner i privat eie § 3 gjelder bare fredete kulturminner, og navnet sier ikke at ordningen er begrenset til dem."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad om tilskudd til verneverdige kulturminner",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Tilskudd til verneverdige (ikke fredete) kulturminner er ikke kulturtilskudd og faller utenfor forskrift om tilskudd til fredete kulturminner i privat eie § 3. Ingen master passer."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "avklaringsskjema bedrift",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Avklaringsskjema bedrift»: navnet og url-en sier ikke hva saken er."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "avklaringsskjema skole",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Avklaringsskjema skole»: navnet og url-en sier ikke hva saken er. Formidling til læreplass (oppll. § 7-7) følger ikke av navnet."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "klage på gebyr",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Klage på gebyr» sier ikke hvilket gebyr eller hvilken sak det gjelder. Kollektivtransport følger ikke av navnet eller url-en."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "krav om refusjon",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Krav om refusjon» sier ikke hva som skal refunderes."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "oppfølgingsavtale",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Oppfølgingsavtale» sier ikke hva saken er. Det kan like gjerne være oppfølgingstenesta eller oppfølging i læreforhold som inntak."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "elevavtale - leieavtale",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Elevavtale - leieavtale» er en leieavtale (PC, utstyr eller hybel), ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det gjelder."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "dokumentasjon av verneverdige bygninger",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Dokumentasjon av verneverdige (ikke automatisk fredete) bygninger hører ikke under undersøkelsesplikten i kulturminneloven § 9. Navnet sier ikke hvilken sak det gjelder."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "helseerklæring bupa",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Helseerklæring BUPA» sier ikke at den gjelder tannhelsetenesta (tannhelsetjenesteloven § 2-1). Saken følger ikke av navnet eller url-en."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "hjelp til å fjerne krypsiv",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "En anmodning om hjelp til å fjerne krypsiv er ikke en søknad om løyve til fysiske tiltak etter forskrift om fysiske tiltak i vassdrag § 1. Bistandsordningen har ingen master."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "overgangsskjema",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Overgangsskjema» uten mer informasjon. Det kan gjelde tilrettelegging, ITO eller inntak, og navnet avgjør det ikke."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "overgangsskjema om behov for tilrettelegging",
+   "nytt_mal": [
+    "fk:vgo-tilrettelegging"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Overgangsskjemaet melder behov for tilrettelegging (oppll. § 11-4, § 11-5), ikke inntak."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "søknad til fundament",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Søknad til Fundament» sier ikke hva ordningen er. Næringstilskudd følger ikke av navnet eller url-en."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "tannhelse - ansvarsbekreftelse - sikret sone og klinisk fotografering",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Ansvarsbekreftelsen for sikret sone og klinisk fotografering er en intern bekreftelse om informasjonssikkerhet, ikke en del av pasientens sak etter tannhelsetjenesteloven."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "fullføringsplan",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "«Fullføringsplan» er ikke en inntakssak etter opplæringsforskrifta kap. 4. Navnet sier ikke hvilken sak det gjelder."
+  },
+  {
+   "gruppe": "fylkeskommune",
+   "klynge": "innmelding av behov for leskur og busslomme",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Innmelding av behov for leskur og busslomme er et innspill til fylkeskommunens egen planlegging av infrastruktur, ikke en sak om kollektivtilbudet (yrkestransportlova § 22)."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "mottak og mellomlagring av brukt asfalt og/eller betongrestar",
+   "nytt_mal": [
+    "sf:avfallsanlegg"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Mottak og mellomlagring av brukt asfalt og betong er mottak av avfall, som krever løyve til avfallsanlegg (forurensningsloven § 29, jf. § 11)."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "mottak og mellomlagring av brukt asfalt og/eller betongrester",
+   "nytt_mal": [
+    "sf:avfallsanlegg"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Mottak og mellomlagring av brukt asfalt og betong er mottak av avfall, som krever løyve til avfallsanlegg (forurensningsloven § 29, jf. § 11)."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "søknadsskjema, returasfalt og/eller betong",
+   "nytt_mal": [
+    "sf:avfallsanlegg"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Søknad om mottak av returasfalt og betong er søknad om avfallsanlegg (forurensningsloven § 29)."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "årsrapport til statsforvaltaren for brukt asfalt og/eller brukt betong",
+   "nytt_mal": [
+    "sf:avfallsanlegg"
+   ],
+   "ingen_mal": null,
+   "begrunnelse": "Årsrapport for mottak av brukt asfalt og betong er rapportering under løyve til avfallsanlegg (forurensningsloven § 29)."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "forurensning - skjema fra statsforvalteren i agder (flere tema)",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Samleside for flere skjematema om forurensning: meldinger, søknader og rapportering. Den er ikke ett skjema i én sak."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "petroleumslege og dykkerlege",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Søknad om godkjenning som petroleumslege eller dykkerlege er en sak etter helsekravforskriften § 7 (Helsedirektoratet eller den det bemyndiger), ikke overprøving eller dispensasjon etter § 17. Ingen master dekker § 7."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "forbetringsrapport etter alvorleg hending",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_plassert",
+   "begrunnelse": "Forbedringsrapport etter alvorlig hendelse er virksomhetens melding i statsforvalterens tilsyn med virksomheten, ikke en tilsynssak etter anmodning fra pasient (pasient- og brukerrettighetsloven § 7-4). Ingen master dekker tilsyn med helsevirksomheter generelt."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "utgreiings- og tilretteleggingstiltak",
+   "nytt_mal": [],
+   "ingen_mal": "feil_gruppe",
+   "begrunnelse": "Utrednings- og tilretteleggingsmidler i landbruket er nå regionale tilretteleggingsmidler, og fylkeskommunen gir dem (forskrift om regionale tilretteleggingsmidler i landbruket § 2 og § 3; fk:tilretteleggingsmidler-landbruk). Kommunen gjør ikke vedtaket."
+  },
+  {
+   "gruppe": "statsforvalter",
+   "klynge": "sjekkliste avfallssortering",
+   "nytt_mal": [],
+   "ingen_mal": "ikke_tjeneste",
+   "begrunnelse": "Sjekkliste for avfallssortering er en veileder eller egenkontroll og ikke en del av søknaden om løyve til avfallsanlegg."
+  }
+ ],
+ "uklarheter": [
+  "Tilskudd til kulturminner (tette tak, verneverdige kulturminner): hvis ordningen også gjelder fredete kulturminner i privat eie, er fk:kml-tilskudd-freda riktig. Fylkeskommunale ordninger for verneverdige, ikke fredete kulturminner har ingen master. Tilskudd til kulturarv, kystkultur og uthavner og drift av kulturminnevern (klyngene 56, 100, 359, 391, 400) er beholdt som fk-t:kultur fordi de gjelder prosjekter og organisasjoner, ikke istandsetting av fredete objekter.",
+  "Petroleumslege og dykkerlege: helsekravforskriften § 7 lar Helsedirektoratet «eller den det bemyndiger» godkjenne. Skjemaet ligger hos statsforvalteren, så oppgaven kan være delegert til Statsforvalteren i Rogaland. I så fall trengs en egen master eller en utvidelse av sf:helsekrav-petroleum.",
+  "Forbedringsrapport etter alvorlig hendelse og rapportering om kvalifiseringsprogrammet (sf:tilsyn-kommune) er rapportering til statsforvalterens tilsyn. Det trengs en avklaring av om slik tilsynsrapportering skal kobles til tilsynsmasterne (slik det er gjort for barnevernsinstitusjoners melding om politikontakt) eller holdes utenfor.",
+  "Brukt asfalt og betong: tildelingen er flyttet fra sf:forurensning-tillatelse til sf:avfallsanlegg fordi massene er avfall. Begge mastere bygger på forurensningsloven § 11, så grensen bør ligge fast i fasiten. Rene jord- og steinmasser (deponi) er beholdt under sf:forurensning-tillatelse.",
+  "Permisjon (klynge 44, nettskolen, fk:vgo-inntak, og klynge 544, fk:vaksne-vgo): ingen bestemmelse om permisjon i vidaregåande opplæring er funnet i korpuset. Begge er beholdt, men koblingen er svak.",
+  "Erasmus+ og læretid i Europa (fk:laerekontrakt) og veiledning i bedrift (fk:laerebedrift): korpuset har ingen hjemmel for læretid i utlandet. Tildelingene er beholdt som handlinger i læreforholdet.",
+  "Kollektiv: «kontaktskjema – billettkontroll og gebyr» og «refusjon av reisepenger og periodekort» er beholdt under fk:kollektiv. Kontrollgebyr og refusjon er strengt tatt privatrettslige kundeforhold under transportavtalen, ikke vedtak etter yrkestransportlova § 22."
+ ]
+}

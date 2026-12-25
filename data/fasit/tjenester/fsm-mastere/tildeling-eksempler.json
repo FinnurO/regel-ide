@@ -49,19 +49,15 @@
    "handling_id": "e5862d10-8a98-478c-bfbf-6d68e0fa526c",
    "navn": "Avklaringsskjema bedrift",
    "klynge": "avklaringsskjema bedrift",
-   "mal": [
-    "fk:laerebedrift"
-   ],
-   "regel": "klynge:avklaringsskjema bedrift"
+   "mal": [],
+   "regel": "fjernet:avklaringsskjema bedrift"
   },
   {
    "handling_id": "698561ae-9d59-460c-8257-29f557bd9f40",
    "navn": "Avklaringsskjema skole",
    "klynge": "avklaringsskjema skole",
-   "mal": [
-    "fk:formidling"
-   ],
-   "regel": "klynge:avklaringsskjema skole"
+   "mal": [],
+   "regel": "fjernet:avklaringsskjema skole"
   },
   {
    "handling_id": "1240d769-168f-4795-b3d3-24fe9b763317",
@@ -448,10 +444,8 @@
    "handling_id": "d32789cf-fcb6-429e-a293-55566b08d22b",
    "navn": "Dokumentasjon av verneverdige bygninger",
    "klynge": "dokumentasjon av verneverdige bygninger",
-   "mal": [
-    "fk:kml-undersoking"
-   ],
-   "regel": "klynge:dokumentasjon av verneverdige bygninger"
+   "mal": [],
+   "regel": "fjernet:dokumentasjon av verneverdige bygninger"
   },
   {
    "handling_id": "fe97e046-2c32-401a-8484-ef722f96a3cb",
@@ -514,10 +508,8 @@
    "handling_id": "c8f0cc60-b2a1-4146-803a-95ea01aaf239",
    "navn": "Elevavtale - leieavtale",
    "klynge": "elevavtale - leieavtale",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:elevavtale - leieavtale"
+   "mal": [],
+   "regel": "fjernet:elevavtale - leieavtale"
   },
   {
    "handling_id": "5d99dc76-844c-42c0-8783-eca4209a10b0",
@@ -795,10 +787,8 @@
    "handling_id": "16338e74-5434-49df-bb22-c2136f6c00c9",
    "navn": "Fullføringsplan",
    "klynge": "fullføringsplan",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:fullføringsplan"
+   "mal": [],
+   "regel": "fjernet:fullføringsplan"
   },
   {
    "handling_id": "b9880cbe-48ed-4385-933c-301b07ec9c4d",
@@ -865,10 +855,8 @@
    "handling_id": "59ac97c1-0126-46a7-a806-7cc109c423b6",
    "navn": "Helseerklæring BUPA",
    "klynge": "helseerklæring bupa",
-   "mal": [
-    "fk:tannhelse-prioritert"
-   ],
-   "regel": "klynge:helseerklæring bupa"
+   "mal": [],
+   "regel": "fjernet:helseerklæring bupa"
   },
   {
    "handling_id": "1205492d-b868-478b-96d4-63df1a309007",
@@ -944,10 +932,8 @@
    "handling_id": "db229f11-8aa1-49bc-90f6-4899b1705770",
    "navn": "Hjelp til å fjerne krypsiv",
    "klynge": "hjelp til å fjerne krypsiv",
-   "mal": [
-    "fk:vassdrag-tiltak"
-   ],
-   "regel": "klynge:hjelp til å fjerne krypsiv"
+   "mal": [],
+   "regel": "fjernet:hjelp til å fjerne krypsiv"
   },
   {
    "handling_id": "f5b1dd2b-fa4c-4be1-ad61-c229f96176aa",
@@ -1066,10 +1052,8 @@
    "handling_id": "0004e71b-72b4-49ce-b24f-50bc3f66be2b",
    "navn": "Innmelding av behov for leskur og busslomme",
    "klynge": "innmelding av behov for leskur og busslomme",
-   "mal": [
-    "fk:kollektiv"
-   ],
-   "regel": "klynge:innmelding av behov for leskur og busslomme"
+   "mal": [],
+   "regel": null
   },
   {
    "handling_id": "62f7bb94-b454-4424-b7fc-d8feeb367094",
@@ -1140,10 +1124,8 @@
    "handling_id": "f882adf0-aa8c-4431-9094-486ea64e0c4a",
    "navn": "Innsending av dokumentasjon til Karriere Agder",
    "klynge": "innsending av dokumentasjon til karriere agder",
-   "mal": [
-    "fk:karriere"
-   ],
-   "regel": "klynge:innsending av dokumentasjon til karriere agder"
+   "mal": [],
+   "regel": "fjernet:innsending av dokumentasjon til karriere agder"
   },
   {
    "handling_id": "1169664b-cd19-4ef0-87e4-371e3e802f6b",
@@ -1313,10 +1295,8 @@
    "handling_id": "a3408dd8-408d-4bfe-86ee-6a0e571f5969",
    "navn": "Klage på gebyr",
    "klynge": "klage på gebyr",
-   "mal": [
-    "fk:kollektiv"
-   ],
-   "regel": "klynge:klage på gebyr"
+   "mal": [],
+   "regel": "fjernet:klage på gebyr"
   },
   {
    "handling_id": "af969bf7-c408-4c7c-90db-efc8539924a9",
@@ -1558,10 +1538,8 @@
    "handling_id": "fc122bac-7c54-4d15-83ff-464fcbe1488f",
    "navn": "Krav om refusjon",
    "klynge": "krav om refusjon",
-   "mal": [
-    "fk:kollektiv"
-   ],
-   "regel": "klynge:krav om refusjon"
+   "mal": [],
+   "regel": "fjernet:krav om refusjon"
   },
   {
    "handling_id": "294a89fc-6564-4f15-91b4-cae1fcbb4ff7",
@@ -2143,10 +2121,8 @@
    "handling_id": "48cb5480-050a-4608-bf7a-cfa73dcd2e4f",
    "navn": "Oppfølgingsavtale",
    "klynge": "oppfølgingsavtale",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:oppfølgingsavtale"
+   "mal": [],
+   "regel": "fjernet:oppfølgingsavtale"
   },
   {
    "handling_id": "a472cab9-5842-4f7b-97d1-27f9f131eec7",
@@ -2231,17 +2207,15 @@
    "handling_id": "54130926-d98b-4724-9890-716772d7a1d6",
    "navn": "Overgangsskjema",
    "klynge": "overgangsskjema",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:overgangsskjema"
+   "mal": [],
+   "regel": "fjernet:overgangsskjema"
   },
   {
    "handling_id": "55b35c9a-0629-47ca-a4ea-b69f90f5be68",
    "navn": "Overgangsskjema om behov for tilrettelegging",
    "klynge": "overgangsskjema om behov for tilrettelegging",
    "mal": [
-    "fk:vgo-inntak"
+    "fk:vgo-tilrettelegging"
    ],
    "regel": "klynge:overgangsskjema om behov for tilrettelegging"
   },
@@ -4551,19 +4525,15 @@
    "handling_id": "430206c5-4b56-4d97-8ee8-839f8d04ce72",
    "navn": "Søknad om tilskudd til verneverdige kulturminner",
    "klynge": "søknad om tilskudd til verneverdige kulturminner",
-   "mal": [
-    "fk-t:kultur"
-   ],
-   "regel": "tillegg-klynge:søknad om tilskudd til verneverdige kulturminner"
+   "mal": [],
+   "regel": "fjernet:søknad om tilskudd til verneverdige kulturminner"
   },
   {
    "handling_id": "012012f7-96da-4b49-a8eb-dee7a091c31c",
    "navn": "Søknad om tilskudd til å tette tak",
    "klynge": "søknad om tilskudd til å tette tak",
-   "mal": [
-    "fk-t:kultur"
-   ],
-   "regel": "tillegg-klynge:søknad om tilskudd til å tette tak"
+   "mal": [],
+   "regel": "fjernet:søknad om tilskudd til å tette tak"
   },
   {
    "handling_id": "dfab1fc3-65b6-49e1-bacf-ef34b291d473",
@@ -4695,10 +4665,8 @@
    "handling_id": "656bddd3-baf5-4117-89a3-5d65ce77f041",
    "navn": "Søknad til Fundament",
    "klynge": "søknad til fundament",
-   "mal": [
-    "fk-t:naering"
-   ],
-   "regel": "tillegg-klynge:søknad til fundament"
+   "mal": [],
+   "regel": "fjernet:søknad til fundament"
   },
   {
    "handling_id": "2190c7b6-661d-4697-866c-bd476a9a5da8",
@@ -4853,10 +4821,8 @@
    "handling_id": "1f93e303-6db6-43b7-a881-bb8db26957dc",
    "navn": "Tannhelse - ansvarsbekreftelse - Sikret sone og klinisk fotografering",
    "klynge": "tannhelse - ansvarsbekreftelse - sikret sone og klinisk fotografering",
-   "mal": [
-    "fk:tannhelse-prioritert"
-   ],
-   "regel": "klynge:tannhelse - ansvarsbekreftelse - sikret sone og klinisk fotografering"
+   "mal": [],
+   "regel": null
   },
   {
    "handling_id": "3b3b4849-4814-4ee3-a4fb-86d05c9ae480",
@@ -5897,19 +5863,15 @@
    "handling_id": "6d65600e-74b9-407e-ac90-59c5f21d5e3d",
    "navn": "Forbetringsrapport etter alvorleg hending",
    "klynge": "forbetringsrapport etter alvorleg hending",
-   "mal": [
-    "sf:tilsynssak-helse"
-   ],
-   "regel": "klynge:forbetringsrapport etter alvorleg hending"
+   "mal": [],
+   "regel": "fjernet:forbetringsrapport etter alvorleg hending"
   },
   {
    "handling_id": "8dab9db7-0960-4b90-a328-e341aec39478",
    "navn": "Forbetringsrapport etter alvorleg hending",
    "klynge": "forbetringsrapport etter alvorleg hending",
-   "mal": [
-    "sf:tilsynssak-helse"
-   ],
-   "regel": "klynge:forbetringsrapport etter alvorleg hending"
+   "mal": [],
+   "regel": "fjernet:forbetringsrapport etter alvorleg hending"
   },
   {
    "handling_id": "31d1d461-c9b7-4367-b553-9abc935c7ad3",
@@ -6185,10 +6147,8 @@
    "handling_id": "4bb54e6d-7b05-499e-ac73-7a70c0e85065",
    "navn": "Forurensning - skjema fra Statsforvalteren i Agder (flere tema)",
    "klynge": "forurensning - skjema fra statsforvalteren i agder (flere tema)",
-   "mal": [
-    "sf:forurensning-tillatelse"
-   ],
-   "regel": "klynge:forurensning - skjema fra statsforvalteren i agder (flere tema)"
+   "mal": [],
+   "regel": "fjernet:forurensning - skjema fra statsforvalteren i agder (flere tema)"
   },
   {
    "handling_id": "3c9aa226-c328-4f5a-bcf7-f78080788a94",
@@ -7616,7 +7576,7 @@
    "navn": "Mottak og mellomlagring av brukt asfalt og/eller betongrestar – nynorsk",
    "klynge": "mottak og mellomlagring av brukt asfalt og/eller betongrestar",
    "mal": [
-    "sf:forurensning-tillatelse"
+    "sf:avfallsanlegg"
    ],
    "regel": "klynge:mottak og mellomlagring av brukt asfalt og/eller betongrestar"
   },
@@ -7625,7 +7585,7 @@
    "navn": "Mottak og mellomlagring av brukt asfalt og/eller betongrester – bokmål",
    "klynge": "mottak og mellomlagring av brukt asfalt og/eller betongrester",
    "mal": [
-    "sf:forurensning-tillatelse"
+    "sf:avfallsanlegg"
    ],
    "regel": "klynge:mottak og mellomlagring av brukt asfalt og/eller betongrester"
   },
@@ -7757,82 +7717,64 @@
    "handling_id": "65c8579c-f6fe-44d1-b3f8-0de8e328854f",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "6e63b107-5d50-4c69-84a1-95420fa7be0f",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "7e2ea43f-3838-4235-b012-a8b09f87c719",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "7dcd2adb-f997-45ab-bd44-d7bff0d2f5eb",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "db0a4805-3f8e-4b50-b000-0461f6d907b1",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "5d0521ce-9620-4bdb-b556-e6cc43349bf9",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "d8b6aa50-cee5-4072-8f96-52bfcf13b0b7",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "95b33390-2b2d-4fe0-bb79-11cc009b1c69",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "4f871760-ab24-4794-ad2f-acfc3cb686b4",
    "navn": "Petroleumslege og dykkerlege",
    "klynge": "petroleumslege og dykkerlege",
-   "mal": [
-    "sf:helsekrav-petroleum"
-   ],
-   "regel": "klynge:petroleumslege og dykkerlege"
+   "mal": [],
+   "regel": "fjernet:petroleumslege og dykkerlege"
   },
   {
    "handling_id": "f45174a2-52ae-4bc4-b3fb-1c09a9b2c833",
@@ -8408,10 +8350,8 @@
    "handling_id": "378c9eaf-5c8a-4f0c-bca9-04bfe51289f6",
    "navn": "Sjekkliste avfallssortering",
    "klynge": "sjekkliste avfallssortering",
-   "mal": [
-    "sf:avfallsanlegg"
-   ],
-   "regel": "klynge:sjekkliste avfallssortering"
+   "mal": [],
+   "regel": null
   },
   {
    "handling_id": "6f470d68-1abe-4f44-8ad2-4e16744ddc2a",
@@ -8667,7 +8607,7 @@
    "navn": "Søknadsskjema, returasfalt og/eller betong",
    "klynge": "søknadsskjema, returasfalt og/eller betong",
    "mal": [
-    "sf:forurensning-tillatelse"
+    "sf:avfallsanlegg"
    ],
    "regel": "klynge:søknadsskjema, returasfalt og/eller betong"
   },
@@ -8806,10 +8746,8 @@
    "handling_id": "ce0b01c0-c35b-4f63-b9f5-b3ea0d39485a",
    "navn": "Utgreiings- og tilretteleggingstiltak",
    "klynge": "utgreiings- og tilretteleggingstiltak",
-   "mal": [
-    "sf-t:landbrukstilskudd"
-   ],
-   "regel": "tillegg-klynge:utgreiings- og tilretteleggingstiltak"
+   "mal": [],
+   "regel": "fjernet:utgreiings- og tilretteleggingstiltak"
   },
   {
    "handling_id": "e34db05f-3a68-49fd-8f95-436b5823feaf",
@@ -9118,7 +9056,7 @@
    "navn": "Årsrapport til Statsforvaltaren for brukt asfalt og/eller brukt betong",
    "klynge": "årsrapport til statsforvaltaren for brukt asfalt og/eller brukt betong",
    "mal": [
-    "sf:forurensning-tillatelse"
+    "sf:avfallsanlegg"
    ],
    "regel": "klynge:årsrapport til statsforvaltaren for brukt asfalt og/eller brukt betong"
   },

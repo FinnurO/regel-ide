@@ -13,7 +13,7 @@
    {
     "id": "fk:veg-bruk",
     "tittel": "Løyve til bruk av vegareal (arrangement, lagring, inngrep)",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
@@ -121,53 +121,35 @@
    {
     "id": "fk:veg-bruk",
     "tittel": "Løyve til bruk av vegareal (arrangement, lagring, inngrep)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "egenerklæring til søknad om tt-kort",
-  "eksempler": [
-   {
-    "navn": "Egenerklæring til søknad om TT-kort",
-    "url": "https://dialog.ofk.no/dialogue/OFK-76"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:tt",
-    "tittel": "Tilrettelagd transport (TT-ordninga)",
     "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "erklæringsskjema for lærebedrifter",
+  "klynge": "ekstra veiledningstilskudd til lærling/lærekandidat",
   "eksempler": [
    {
-    "navn": "Erklæringsskjema for lærebedrifter",
-    "url": "https://dialog.nfk.no/dialogue/NFK-136"
+    "navn": "Ekstra veiledningstilskudd til lærling/lærekandidat",
+    "url": "https://dialog.trondelagfylke.no/dialogue/TFK-10"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:laerebedrift",
-    "tittel": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor)",
+    "id": "fk:laerlingtilskudd",
+    "tittel": "Tilskot til lærebedrifter",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "fagskolen - industrifagskolen søknadskjema (energirådgiver bygg)",
+  "klynge": "fagskolen - energirådgiver elektro",
   "eksempler": [
    {
-    "navn": "Fagskolen - Industrifagskolen søknadskjema (Energirådgiver bygg)",
-    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-199"
+    "navn": "Fagskolen - Energirådgiver elektro",
+    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-117"
    }
   ],
   "antall": 1,
@@ -181,11 +163,11 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "fagskolen - søknad om fritak/godskriving",
+  "klynge": "fagskolen - påmelding til mattekurs",
   "eksempler": [
    {
-    "navn": "Fagskolen - Søknad om fritak/godskriving",
-    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-127"
+    "navn": "Fagskolen - Påmelding til mattekurs",
+    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-217"
    }
   ],
   "antall": 1,
@@ -199,11 +181,11 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "fagskolen - søknad om permisjon",
+  "klynge": "fagskolen - søknad om studiepermisjon",
   "eksempler": [
    {
-    "navn": "Fagskolen - søknad om permisjon",
-    "url": "https://dialog.agderfk.no/dialogue/AFK-122"
+    "navn": "Fagskolen - Søknad om studiepermisjon",
+    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-125"
    }
   ],
   "antall": 1,
@@ -217,101 +199,101 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "felt sel",
+  "klynge": "fagskolen helse - intensjonsavtale for hospitering",
   "eksempler": [
    {
-    "navn": "Felt sel",
-    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-48"
+    "navn": "Fagskolen Helse - Intensjonsavtale for hospitering",
+    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-204"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:kystsel",
-    "tittel": "Jakt på kystsel: lisens og fellingsløyve",
+    "id": "fk-t:fagskole-eigar",
+    "tittel": "Studentvedtak og kurs ved fylkeskommunalt eigde fagskolar (eigarrolle)",
     "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "forhåndsgodkjenning av fraværsårsak",
+  "klynge": "figurteateret - søknad om samproduksjon",
   "eksempler": [
    {
-    "navn": "Forhåndsgodkjenning av fraværsårsak",
-    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-241"
+    "navn": "Figurteateret - søknad om samproduksjon",
+    "url": "https://dialog.nfk.no/dialogue/NFK-59"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:vgo-vurdering",
-    "tittel": "Fritak, tilrettelegging og vurdering i vidaregåande opplæring (eksamen og standpunkt)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "frivillighetsstipend",
-  "eksempler": [
-   {
-    "navn": "Frivillighetsstipend",
-    "url": "https://dialog.agderfk.no/dialogue/AFK-129"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk-t:frivillig-folkehelse",
-    "tittel": "Tilskot til frivilligheit, folkehelse og inkludering",
+    "id": "fk-t:kultur",
+    "tittel": "Kulturtilskot, kulturfond og stipend til kunstnarar",
     "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "godkjenning av lærebedrift, nytt lærefag og samarbeidsorgan",
+  "klynge": "forslag til mottaker av fylkeskulturpris for finnmark",
   "eksempler": [
    {
-    "navn": "Godkjenning av lærebedrift, nytt lærefag og samarbeidsorgan",
-    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-69"
+    "navn": "Forslag til mottaker av fylkeskulturpris for Finnmark 2026",
+    "url": "https://dialog.ffk.no/dialogue/FFK-130"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:laerebedrift",
-    "tittel": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor)",
+    "id": "fk-t:prisar",
+    "tittel": "Prisar og nominasjonar",
+    "lovpalagt": false
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "fylkeskulturprisen - forslag til kandidat",
+  "eksempler": [
+   {
+    "navn": "Fylkeskulturprisen 2026 - forslag til kandidat",
+    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-207"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "fk-t:prisar",
+    "tittel": "Prisar og nominasjonar",
+    "lovpalagt": false
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "gravemelding",
+  "eksempler": [
+   {
+    "navn": "Gravemelding",
+    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-34"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "fk:veg-leidning",
+    "tittel": "Løyve til leidningar og graving i eller langs fylkesveg",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "helseerklæring bupa",
+  "klynge": "henvisning til pedagogisk psykologisk tjeneste (ppt)",
   "eksempler": [
    {
-    "navn": "Helseerklæring BUPA",
-    "url": "https://dialog.bfk.no/dialogue/BFK-105"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:tannhelse-prioritert",
-    "tittel": "Offentleg tannhelseteneste for prioriterte grupper",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "henvisning til pedagogisk-psykologisk tjeneste for elever i videregående opplæring",
-  "eksempler": [
-   {
-    "navn": "Henvisning til pedagogisk-psykologisk tjeneste for elever i videregående opplæring",
-    "url": "https://dialog.ofk.no/dialogue/OFK-118"
+    "navn": "Henvisning til pedagogisk psykologisk tjeneste (PPT)",
+    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-109"
    }
   ],
   "antall": 1,
@@ -325,36 +307,36 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "hjelp til å fjerne krypsiv",
+  "klynge": "heving av lærekontrakt / opplæringskontrakt / kontrakt for fagbrev på jobb",
   "eksempler": [
    {
-    "navn": "Hjelp til å fjerne krypsiv",
-    "url": "https://dialog.agderfk.no/dialogue/AFK-88"
+    "navn": "Heving av lærekontrakt / opplæringskontrakt / kontrakt for fagbrev på jobb",
+    "url": "https://dialog.ffk.no/dialogue/FFK-28"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:vassdrag-tiltak",
-    "tittel": "Løyve til fysiske tiltak i vassdrag med innlandsfisk",
+    "id": "fk:laerekontrakt",
+    "tittel": "Kontrakt om opplæring i bedrift (lærekontrakt, opplæringskontrakt, fagbrev på jobb)",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "innlevering av dokumentasjon for gyldig fravær ved eksamen for privatister",
+  "klynge": "innlevering av bekreftelse på rett til gratis eksamen",
   "eksempler": [
    {
-    "navn": "Innlevering av dokumentasjon for gyldig fravær ved eksamen for privatister",
-    "url": "https://dialog.nfk.no/dialogue/NFK-91"
+    "navn": "Innlevering av bekreftelse på rett til gratis eksamen",
+    "url": "https://dialog.nfk.no/dialogue/NFK-9"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:vgo-vurdering",
-    "tittel": "Fritak, tilrettelegging og vurdering i vidaregåande opplæring (eksamen og standpunkt)",
+    "id": "fk:privatist",
+    "tittel": "Eksamen som privatist",
     "lovpalagt": true
    }
   ]
@@ -374,6 +356,11 @@
     "id": "fk:laerekontrakt",
     "tittel": "Kontrakt om opplæring i bedrift (lærekontrakt, opplæringskontrakt, fagbrev på jobb)",
     "lovpalagt": true
+   },
+   {
+    "id": "fk:fagprove",
+    "tittel": "Fag-, sveine-, praksisbrev- og kompetanseprøve",
+    "lovpalagt": true
    }
   ]
  },
@@ -389,9 +376,9 @@
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:vaksne-vgo",
-    "tittel": "Vidaregåande opplæring for vaksne",
-    "lovpalagt": true
+    "id": "fk-t:fagskole-eigar",
+    "tittel": "Studentvedtak og kurs ved fylkeskommunalt eigde fagskolar (eigarrolle)",
+    "lovpalagt": false
    }
   ]
  },
@@ -408,7 +395,7 @@
   "tildelt": [
    {
     "id": "fk:kystsel",
-    "tittel": "Jakt på kystsel: lisens og fellingsløyve",
+    "tittel": "Løyve til jakt på kystsel",
     "lovpalagt": false
    }
   ]
@@ -523,11 +510,11 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "kontaktskjema kollektiv - billettkontroll og gebyr",
+  "klynge": "krav om refusjon",
   "eksempler": [
    {
-    "navn": "Kontaktskjema Kollektiv - Billettkontroll og gebyr",
-    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-131"
+    "navn": "Krav om refusjon",
+    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-190"
    }
   ],
   "antall": 1,
@@ -541,65 +528,83 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "kystsel - rapportering",
+  "klynge": "landbruksløftet i finnmark",
   "eksempler": [
    {
-    "navn": "Kystsel - rapportering",
-    "url": "https://dialog.mrfylke.no/dialogue/MRFK-74"
+    "navn": "Landbruksløftet i Finnmark",
+    "url": "https://dialog.ffk.no/dialogue/FFK-132"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:kystsel",
-    "tittel": "Jakt på kystsel: lisens og fellingsløyve",
+    "id": "fk:tilretteleggingsmidler-landbruk",
+    "tittel": "Regionale tilretteleggingsmidlar i landbruket",
     "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "leie av fylkeskommunal bolig",
+  "klynge": "leiekontrakt elevhybler i finnmark fylkeskommune - tana vgs",
   "eksempler": [
    {
-    "navn": "Leie av fylkeskommunal bolig",
-    "url": "https://dialog.ffk.no/dialogue/FFK-99"
+    "navn": "Leiekontrakt elevhybler i Finnmark fylkeskommune - Tana vgs",
+    "url": "https://dialog.ffk.no/dialogue/FFK-129"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk-t:leige",
-    "tittel": "Utleige av bustad og lokale",
-    "lovpalagt": false
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "lærebedriftens rapport fra tilskuddsperiode",
-  "eksempler": [
-   {
-    "navn": "Lærebedriftens rapport fra tilskuddsperiode",
-    "url": "https://dialog.nfk.no/dialogue/NFK-99"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:laerlingtilskudd",
-    "tittel": "Tilskot til lærebedrifter",
+    "id": "fk:vgo-bustad",
+    "tittel": "Hjelp til bustad (internat, elevheim, hybel) for elevar i vidaregåande opplæring",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "melde behov for mer opplæring i skole, fagopplæring eller voksenopplæring",
+  "klynge": "læretid i europa/erasmus+ utveksling - søknad om å delta",
   "eksempler": [
    {
-    "navn": "Melde behov for mer opplæring i skole, fagopplæring eller voksenopplæring",
-    "url": "https://dialog.telemarkfylke.no/dialogue/TFK-134"
+    "navn": "Læretid i Europa/Erasmus+ utveksling - søknad om å delta",
+    "url": "https://dialog.mrfylke.no/dialogue/MRFK-106"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "fk:laerekontrakt",
+    "tittel": "Kontrakt om opplæring i bedrift (lærekontrakt, opplæringskontrakt, fagbrev på jobb)",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "meldeskjema - flytting til/fra barneverninstitusjon, jf.oppll. § 28-3",
+  "eksempler": [
+   {
+    "navn": "Meldeskjema - Flytting til/fra barneverninstitusjon, jf.oppll. § 28-3",
+    "url": "https://dialog.ffk.no/dialogue/FFK-124"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "fk:opplaering-institusjon",
+    "tittel": "Opplæring for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "melding om avgangselever med fortrinnsrett til et særlig utdanningsprogram",
+  "eksempler": [
+   {
+    "navn": "Melding om avgangselever med fortrinnsrett til et særlig utdanningsprogram",
+    "url": "https://dialog.ffk.no/dialogue/FFK-93"
    }
   ],
   "antall": 1,
@@ -613,11 +618,29 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "melding om avbrudd i læretiden",
+  "klynge": "melding om bekymring for skolemiljø kapittel 12",
   "eksempler": [
    {
-    "navn": "Melding om avbrudd i læretiden",
-    "url": "https://dialog.ofk.no/dialogue/OFK-127"
+    "navn": "Melding om bekymring for skolemiljø kapittel 12",
+    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-58"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "fk:vgo-skolemiljo",
+    "tittel": "Trygt og godt skolemiljø i vidaregåande skole (aktivitetsplikt)",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "melding om endring av stillingsprosent i læretiden",
+  "eksempler": [
+   {
+    "navn": "Melding om endring av stillingsprosent i læretiden",
+    "url": "https://dialog.ofk.no/dialogue/OFK-103"
    }
   ],
   "antall": 1,
@@ -631,47 +654,11 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "melding om behov for tilrettelegging i vgo",
+  "klynge": "melding om kontrakt for fagbrev på jobb",
   "eksempler": [
    {
-    "navn": "Melding om behov for tilrettelegging i vgo 2026/2027",
-    "url": "https://dialog.mrfylke.no/dialogue/MRFK-75"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:vgo-tilrettelegging",
-    "tittel": "Fysisk tilrettelegging, hjelpemiddel og personleg assistanse i vidaregåande opplæring",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "melding om elev som avbryter opplæringen",
-  "eksempler": [
-   {
-    "navn": "Melding om elev som avbryter opplæringen",
-    "url": "https://dialog.ofk.no/dialogue/OFK-117"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:ot",
-    "tittel": "Oppfølgingstenesta",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "melding om endring i læreforholdet",
-  "eksempler": [
-   {
-    "navn": "Melding om endring i læreforholdet",
-    "url": "https://dialog.ffk.no/dialogue/FFK-78"
+    "navn": "Melding om kontrakt for fagbrev på jobb",
+    "url": "https://dialog.agderfk.no/dialogue/AFK-25"
    }
   ],
   "antall": 1,
@@ -685,47 +672,65 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "melding om modulstrukturert videregående opplæring",
+  "klynge": "melding om opplæringsbehov for barn og unge i barnevernsinstitusjoner",
   "eksempler": [
    {
-    "navn": "Melding om modulstrukturert videregående opplæring",
-    "url": "https://dialog.agderfk.no/dialogue/AFK-166"
+    "navn": "Melding om opplæringsbehov for barn og unge i barnevernsinstitusjoner",
+    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-214"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:laerekontrakt",
-    "tittel": "Kontrakt om opplæring i bedrift (lærekontrakt, opplæringskontrakt, fagbrev på jobb)",
+    "id": "fk:opplaering-institusjon",
+    "tittel": "Opplæring for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "melding til den offentlige tannhelsetjenesten om opphør av kommunale helse- og omsorgstjenester",
+  "klynge": "midtveisvurdering for voksne deltakere i modulstrukturert videregående opplæring i nordland",
   "eksempler": [
    {
-    "navn": "Melding til den offentlige tannhelsetjenesten om opphør av kommunale helse- og omsorgstjenester",
-    "url": "https://dialog.nfk.no/dialogue/NFK-30"
+    "navn": "Midtveisvurdering for voksne deltakere i modulstrukturert videregående opplæring i Nordland",
+    "url": "https://dialog.nfk.no/dialogue/NFK-46"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:tannhelse-prioritert",
-    "tittel": "Offentleg tannhelseteneste for prioriterte grupper",
+    "id": "fk:vaksne-vgo",
+    "tittel": "Vidaregåande opplæring for vaksne",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "minoritetsspråklig søker - vedlegg til vigo-søknad",
+  "klynge": "nettskolen - påmelding til nettundervisning",
   "eksempler": [
    {
-    "navn": "Minoritetsspråklig søker - vedlegg til VIGO-søknad",
-    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-72"
+    "navn": "Nettskolen - påmelding til nettundervisning",
+    "url": "https://dialog.tromsfylke.no/dialogue/TFK-45"
+   }
+  ],
+  "antall": 2,
+  "tildelt": [
+   {
+    "id": "fk:vgo-inntak",
+    "tittel": "Vidaregåande opplæring: rett og inntak",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "oppfølgingsavtale",
+  "eksempler": [
+   {
+    "navn": "Oppfølgingsavtale",
+    "url": "https://dialog.ffk.no/dialogue/FFK-114"
    }
   ],
   "antall": 1,
@@ -739,29 +744,11 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "nominasjon til folkehelseprisen",
+  "klynge": "oppmelding til fagprøve - praksiskandidat",
   "eksempler": [
    {
-    "navn": "Nominasjon til folkehelseprisen 2026",
-    "url": "https://dialog.ffk.no/dialogue/FFK-135"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk-t:frivillig-folkehelse",
-    "tittel": "Tilskot til frivilligheit, folkehelse og inkludering",
-    "lovpalagt": false
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "oppmelding til fag- og svenneprøve for praksiskandidater",
-  "eksempler": [
-   {
-    "navn": "Oppmelding til fag- og svenneprøve for praksiskandidater",
-    "url": "https://dialog.agderfk.no/dialogue/AFK-214"
+    "navn": "Oppmelding til fagprøve - Praksiskandidat",
+    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-47"
    }
   ],
   "antall": 1,
@@ -775,37 +762,19 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "oppmelding til fagprøve for elev",
+  "klynge": "oppmelding til kontinueringseksamen ved bodø maritime fagskole",
   "eksempler": [
    {
-    "navn": "Oppmelding til fagprøve for elev",
-    "url": "https://dialog.mrfylke.no/dialogue/MRFK-119"
+    "navn": "Oppmelding til kontinueringseksamen ved Bodø Maritime fagskole",
+    "url": "https://dialog.nfk.no/dialogue/NFK-66"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:fagprove",
-    "tittel": "Fag-, sveine-, praksisbrev- og kompetanseprøve",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "overgangsskjema om behov for tilrettelegging",
-  "eksempler": [
-   {
-    "navn": "Overgangsskjema om behov for tilrettelegging",
-    "url": "https://dialog.ffk.no/dialogue/FFK-100"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:vgo-inntak",
-    "tittel": "Vidaregåande opplæring: rett og inntak",
-    "lovpalagt": true
+    "id": "fk-t:fagskole-eigar",
+    "tittel": "Studentvedtak og kurs ved fylkeskommunalt eigde fagskolar (eigarrolle)",
+    "lovpalagt": false
    }
   ]
  },
@@ -821,8 +790,8 @@
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:privatist",
-    "tittel": "Eksamen som privatist",
+    "id": "fk:vgo-vurdering",
+    "tittel": "Fritak, tilrettelegging og vurdering i vidaregåande opplæring (eksamen og standpunkt)",
     "lovpalagt": true
    }
   ]
@@ -859,6 +828,11 @@
    {
     "id": "fk-t:kultur",
     "tittel": "Kulturtilskot, kulturfond og stipend til kunstnarar",
+    "lovpalagt": false
+   },
+   {
+    "id": "fk-t:idrett",
+    "tittel": "Idrettstilskot og idrettsstipend",
     "lovpalagt": false
    }
   ]
@@ -912,7 +886,7 @@
   "tildelt": [
    {
     "id": "fk:kystsel",
-    "tittel": "Jakt på kystsel: lisens og fellingsløyve",
+    "tittel": "Løyve til jakt på kystsel",
     "lovpalagt": false
    }
   ]
@@ -947,8 +921,8 @@
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk-t:kultur",
-    "tittel": "Kulturtilskot, kulturfond og stipend til kunstnarar",
+    "id": "fk-t:frivillig-folkehelse",
+    "tittel": "Tilskot til frivilligheit, folkehelse og inkludering",
     "lovpalagt": false
    }
   ]
@@ -965,8 +939,8 @@
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk-t:kultur",
-    "tittel": "Kulturtilskot, kulturfond og stipend til kunstnarar",
+    "id": "fk-t:naering",
+    "tittel": "Næringstilskot og regionale utviklingsfond",
     "lovpalagt": false
    }
   ]
@@ -1003,6 +977,11 @@
    {
     "id": "fk-t:kultur",
     "tittel": "Kulturtilskot, kulturfond og stipend til kunstnarar",
+    "lovpalagt": false
+   },
+   {
+    "id": "fk-t:idrett",
+    "tittel": "Idrettstilskot og idrettsstipend",
     "lovpalagt": false
    }
   ]
@@ -1081,54 +1060,36 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "registrering av privatister under særskilt ordning",
+  "klynge": "smi agder samtykke til innhenting av informasjon",
   "eksempler": [
    {
-    "navn": "Registrering av privatister under særskilt ordning",
-    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-81"
+    "navn": "SMI Agder samtykke til innhenting av informasjon",
+    "url": "https://dialog.agderfk.no/dialogue/AFK-109"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:privatist",
-    "tittel": "Eksamen som privatist",
+    "id": "fk:opplaering-institusjon",
+    "tittel": "Opplæring for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "samarbeidsavtale som læreplassgarantist",
+  "klynge": "samtykke til individuelt tilrettelagt opplæring",
   "eksempler": [
    {
-    "navn": "Samarbeidsavtale som Læreplassgarantist",
-    "url": "https://dialog.nfk.no/dialogue/NFK-152"
+    "navn": "Samtykke til individuelt tilrettelagt opplæring",
+    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-57"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:laerebedrift",
-    "tittel": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "samtykke til særskilt språkopplæring",
-  "eksempler": [
-   {
-    "navn": "Samtykke til særskilt språkopplæring",
-    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-70"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:vgo-sprak",
-    "tittel": "Særskild språkopplæring i vidaregåande opplæring",
+    "id": "fk:vgo-ito",
+    "tittel": "Individuelt tilrettelagd opplæring i vidaregåande opplæring",
     "lovpalagt": true
    }
   ]
@@ -1164,7 +1125,7 @@
   "tildelt": [
    {
     "id": "fk:kystsel",
-    "tittel": "Jakt på kystsel: lisens og fellingsløyve",
+    "tittel": "Løyve til jakt på kystsel",
     "lovpalagt": false
    }
   ]
@@ -1199,8 +1160,8 @@
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:vgo-inntak",
-    "tittel": "Vidaregåande opplæring: rett og inntak",
+    "id": "fk:vaksne-vgo",
+    "tittel": "Vidaregåande opplæring for vaksne",
     "lovpalagt": true
    }
   ]
@@ -1255,7 +1216,7 @@
    {
     "id": "fk:veg-bruk",
     "tittel": "Løyve til bruk av vegareal (arrangement, lagring, inngrep)",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
@@ -1273,7 +1234,7 @@
    {
     "id": "fk:fagskole",
     "tittel": "Tilskot til fagskolar",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
@@ -1343,8 +1304,8 @@
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:privatist",
-    "tittel": "Eksamen som privatist",
+    "id": "fk:vgo-vurdering",
+    "tittel": "Fritak, tilrettelegging og vurdering i vidaregåande opplæring (eksamen og standpunkt)",
     "lovpalagt": true
    }
   ]
@@ -1434,7 +1395,7 @@
   "tildelt": [
    {
     "id": "fk:kystsel",
-    "tittel": "Jakt på kystsel: lisens og fellingsløyve",
+    "tittel": "Løyve til jakt på kystsel",
     "lovpalagt": false
    }
   ]
@@ -1579,7 +1540,7 @@
    {
     "id": "fk:veg-skilt",
     "tittel": "Serviceskilt og vegvising til verksemder ved fylkesveg",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
@@ -1613,9 +1574,9 @@
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:laerlingtilskudd",
-    "tittel": "Tilskot til lærebedrifter",
-    "lovpalagt": true
+    "id": "fk-t:kompetanse",
+    "tittel": "Kompetanse- og utviklingsmidlar (fag- og yrkesopplæring, høgare utdanning)",
+    "lovpalagt": false
    }
   ]
  },
@@ -1721,8 +1682,8 @@
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk-t:kultur",
-    "tittel": "Kulturtilskot, kulturfond og stipend til kunstnarar",
+    "id": "fk-t:idrett",
+    "tittel": "Idrettstilskot og idrettsstipend",
     "lovpalagt": false
    }
   ]
@@ -1873,65 +1834,29 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "test - søknad om lagring av tømmer langs fylkesveg",
+  "klynge": "tilleggsopplysninger - fordypning i musikk på vg1 musikk, dans og drama",
   "eksempler": [
    {
-    "navn": "Test - Søknad om lagring av tømmer langs fylkesveg",
-    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-120"
+    "navn": "Tilleggsopplysninger - fordypning i musikk på Vg1 Musikk, dans og drama",
+    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-25"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:veg-bruk",
-    "tittel": "Løyve til bruk av vegareal (arrangement, lagring, inngrep)",
+    "id": "fk:vgo-inntak",
+    "tittel": "Vidaregåande opplæring: rett og inntak",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "tilrettelagt skoleskyss for elever i videregående skole",
+  "klynge": "tilskudd - forebyggende trafikksikkerhetstiltak",
   "eksempler": [
    {
-    "navn": "Tilrettelagt skoleskyss for elever i videregående skole",
-    "url": "https://dialog.nfk.no/dialogue/NFK-151"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:skoleskyss",
-    "tittel": "Skoleskyss for elevar i grunnskolen og vidaregåande opplæring",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "tilskudd - tilbydere av høyere yrkesfaglig utdanning",
-  "eksempler": [
-   {
-    "navn": "Tilskudd - tilbydere av høyere yrkesfaglig utdanning",
-    "url": "https://dialog.nfk.no/dialogue/NFK-119"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:fagskole",
-    "tittel": "Tilskot til fagskolar",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "tilskudd til enkle tiltak for gående og syklende",
-  "eksempler": [
-   {
-    "navn": "Tilskudd til enkle tiltak for gående og syklende",
-    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-132"
+    "navn": "Tilskudd - forebyggende trafikksikkerhetstiltak",
+    "url": "https://dialog.nfk.no/dialogue/NFK-27"
    }
   ],
   "antall": 1,
@@ -1945,65 +1870,101 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "tilskudd til kunstproduksjon - rapportering",
+  "klynge": "tilskudd for lavterskeltiltak - rus og livsmestring",
   "eksempler": [
    {
-    "navn": "Tilskudd til kunstproduksjon - rapportering",
-    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-184"
+    "navn": "Tilskudd for lavterskeltiltak - rus og livsmestring",
+    "url": "https://dialog.agderfk.no/dialogue/AFK-154"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk-t:kultur",
-    "tittel": "Kulturtilskot, kulturfond og stipend til kunstnarar",
+    "id": "fk-t:frivillig-folkehelse",
+    "tittel": "Tilskot til frivilligheit, folkehelse og inkludering",
     "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "tilskuddsordning for kulturell og kreativ næring",
+  "klynge": "tilskudd til kjøp og sikring av viktige arealer for friluftsliv",
   "eksempler": [
    {
-    "navn": "Tilskuddsordning for kulturell og kreativ næring",
-    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-229"
+    "navn": "Tilskudd til kjøp og sikring av viktige arealer for friluftsliv",
+    "url": "https://dialog.agderfk.no/dialogue/AFK-227"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk-t:kultur",
-    "tittel": "Kulturtilskot, kulturfond og stipend til kunstnarar",
-    "lovpalagt": false
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "timebestilling karrieresenteret finnmark",
-  "eksempler": [
-   {
-    "navn": "Timebestilling Karrieresenteret Finnmark",
-    "url": "https://dialog.ffk.no/dialogue/FFK-77"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:karriere",
-    "tittel": "Karriererettleiing",
+    "id": "fk:friluftsliv",
+    "tittel": "Fordeling av statlege friluftslivsmidlar og fråsegn om statleg sikring",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "utlånsavtale pc i vidaregåande opplæring for vaksne",
+  "klynge": "tilskudd til skolevegtiltak på kommunale veger",
   "eksempler": [
    {
-    "navn": "Utlånsavtale PC i vidaregåande opplæring for vaksne",
-    "url": "https://dialog.mrfylke.no/dialogue/MRFK-147"
+    "navn": "Tilskudd til skolevegtiltak på kommunale veger",
+    "url": "https://dialog.innlandetfylke.no/dialogue/IFK-131"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "fk-t:trafikksikkerhet",
+    "tittel": "Tilskot til trafikktryggleik",
+    "lovpalagt": false
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "tilskuddsordning økt inkludering - rapportering",
+  "eksempler": [
+   {
+    "navn": "Tilskuddsordning økt inkludering - rapportering",
+    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-169"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "fk-t:frivillig-folkehelse",
+    "tittel": "Tilskot til frivilligheit, folkehelse og inkludering",
+    "lovpalagt": false
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "trøndelag høyere yrkesfagskole - søknad om tilrettelegging av eksamen, prøver, undervisning og fasiliteter",
+  "eksempler": [
+   {
+    "navn": "Trøndelag høyere yrkesfagskole - Søknad om tilrettelegging av eksamen, prøver, undervisning og fasiliteter",
+    "url": "https://dialog.trondelagfylke.no/dialogue/TFK-137"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "fk-t:fagskole-eigar",
+    "tittel": "Studentvedtak og kurs ved fylkeskommunalt eigde fagskolar (eigarrolle)",
+    "lovpalagt": false
+   }
+  ]
+ },
+ {
+  "gruppe": "fylkeskommune",
+  "klynge": "valg av et annet fremmedspråk enn det skolen tilbyr opplæring i",
+  "eksempler": [
+   {
+    "navn": "Valg av et annet fremmedspråk enn det skolen tilbyr opplæring i",
+    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-69"
    }
   ],
   "antall": 1,
@@ -2017,29 +1978,11 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "varsel om skolemiljø - rektor/ass.rektor",
+  "klynge": "vedlegg til søknad om fortrinn eller individuell behandling i inntak til vidaregåande opplæring",
   "eksempler": [
    {
-    "navn": "Varsel om skolemiljø - rektor/ass.rektor",
-    "url": "https://dialog.mrfylke.no/dialogue/MRFK-45"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "fk:vgo-skolemiljo",
-    "tittel": "Trygt og godt skolemiljø i vidaregåande skole (aktivitetsplikt)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "fylkeskommune",
-  "klynge": "vedleggsskjema for søkarar til studiespes. m/toppidrett v/molde vgs",
-  "eksempler": [
-   {
-    "navn": "Vedleggsskjema for søkarar til studiespes. m/toppidrett v/Molde vgs",
-    "url": "https://dialog.mrfylke.no/dialogue/MRFK-51"
+    "navn": "Vedlegg til søknad om fortrinn eller individuell behandling i inntak til vidaregåande opplæring 2026/2027",
+    "url": "https://dialog.mrfylke.no/dialogue/MRFK-52"
    }
   ],
   "antall": 1,
@@ -2053,65 +1996,70 @@
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "veiledningstilskudd for kandidater med særskilte behov og svake norskferdigheter",
+  "klynge": "veiledning i bedrift faglig leder/ veileder",
   "eksempler": [
    {
-    "navn": "Veiledningstilskudd for kandidater med særskilte behov og svake norskferdigheter",
-    "url": "https://dialog.nfk.no/dialogue/NFK-96"
+    "navn": "Veiledning i bedrift faglig leder/ veileder",
+    "url": "https://dialog.vestfoldfylke.no/dialogue/VFK-98"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:laerlingtilskudd",
-    "tittel": "Tilskot til lærebedrifter",
+    "id": "fk:laerebedrift",
+    "tittel": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor)",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "fylkeskommune",
-  "klynge": "årets lærling, praksisbrevkandidat, lærekandidat eller kandidat for fagbrev på jobb",
+  "klynge": "årets lærebedrift i trøndelag",
   "eksempler": [
    {
-    "navn": "Årets lærling, praksisbrevkandidat, lærekandidat eller kandidat for fagbrev på jobb",
-    "url": "https://dialog.trondelagfylke.no/dialogue/TFK-28"
+    "navn": "Årets lærebedrift i Trøndelag",
+    "url": "https://dialog.trondelagfylke.no/dialogue/TFK-29"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "fk:laerekontrakt",
-    "tittel": "Kontrakt om opplæring i bedrift (lærekontrakt, opplæringskontrakt, fagbrev på jobb)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "askespredning etter min død",
-  "eksempler": [
-   {
-    "navn": "Askespredning etter min død",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/folk-og-samfunn/sf-askespredning-forhandssoknad.pdf"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:askespredning",
-    "tittel": "Løyve til spreiing av oske",
+    "id": "fk-t:prisar",
+    "tittel": "Prisar og nominasjonar",
     "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "avfall - årlig rapportering for avfallsanlegg - del 1",
+  "klynge": "application for separation and divorce",
   "eksempler": [
    {
-    "navn": "Avfall - årlig rapportering for avfallsanlegg - del 1",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/avfall---arlig-rapportering-for-avfallsanlegg---del-1.docx"
+    "navn": "Application for separation and divorce",
+    "url": "https://signform.no/dss/index.php?view=forms&id=9"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:separasjon",
+    "tittel": "Separasjon",
+    "lovpalagt": true
+   },
+   {
+    "id": "sf:skilsmisse",
+    "tittel": "Skilsmisse",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "avfall - søknad",
+  "eksempler": [
+   {
+    "navn": "Avfall - søknad",
+    "url": "https://www.statsforvalteren.no/contentassets/3a8c916c366a4bc7a863f9c2ee7a4339/avfall---mottak--mellomlagring-og-behandling-av-avfall---oppdatert-16-01-2024.docx"
    }
   ],
   "antall": 1,
@@ -2119,35 +2067,17 @@
    {
     "id": "sf:avfallsanlegg",
     "tittel": "Løyve til avfallsanlegg og mottak (inkl. kasserte køyretøy)",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "avtale om tilknyting til digital gravferdsmelding",
+  "klynge": "avfall - årlig rapportering for avfallsanlegg - del 3",
   "eksempler": [
    {
-    "navn": "Avtale om tilknyting til Digital Gravferdsmelding",
-    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avtale-om-tilknytning-til-digital-gravferdsmelding/"
-   }
-  ],
-  "antall": 2,
-  "tildelt": [
-   {
-    "id": "sf:gravplass-styring",
-    "tittel": "Godkjenning av gravplassvedtekter og klage etter gravplasslova",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "deponi rene masser / ikke-forurenset jord- og steinmasser - søknad",
-  "eksempler": [
-   {
-    "navn": "Deponi rene masser / ikke-forurenset jord- og steinmasser - søknad",
-    "url": "https://www.statsforvalteren.no/contentassets/203b6c5e58be4da3aa58aadc5d7ef122/deponi---rene-masser.docx"
+    "navn": "Avfall - årlig rapportering for avfallsanlegg - del 3",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/avfall---arlig-rapportering-for-avfallsanlegg---del-3.docx"
    }
   ],
   "antall": 1,
@@ -2155,53 +2085,71 @@
    {
     "id": "sf:avfallsanlegg",
     "tittel": "Løyve til avfallsanlegg og mottak (inkl. kasserte køyretøy)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "fisketillatelse",
-  "eksempler": [
-   {
-    "navn": "Fisketillatelse",
-    "url": "https://soknadssenter.miljodirektoratet.no/FisketillatelseSkjema/Startside/Index?id=59"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:laksefiske",
-    "tittel": "Løyve til anna fiske etter anadrom laksefisk og til uttak av rømd oppdrettsfisk; lokale fiskereglar",
     "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "forliksrådsmedlemmer",
+  "klynge": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
   "eksempler": [
    {
-    "navn": "Forliksrådsmedlemmer",
-    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/"
+    "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi"
    }
   ],
   "antall": 9,
   "tildelt": [
    {
+    "id": "sf:tilsyn-institusjon",
+    "tittel": "Tilsyn med barnevernsinstitusjonar, omsorgssenter og omsorga for einslege mindreårige i asylmottak",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
+  "eksempler": [
+   {
+    "navn": "Fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-nordland/dokument-fmno/miljo-og-klima-dokumenter/forurensning/skjema/meldeskjema-til-fm-fra-fiskeforedlingsbedrifter-2021.pdf"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:melding-bransje",
+    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "forliksråd, stadfortredar for ein kort periode",
+  "eksempler": [
+   {
+    "navn": "Forliksråd, stadfortredar for ein kort periode",
+    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/forliksrad-midlertidig-stedfortreder/"
+   }
+  ],
+  "antall": 2,
+  "tildelt": [
+   {
     "id": "sf:forliksrad",
-    "tittel": "Forliksråd: forsikring, stadfortredar og medlemmer",
+    "tittel": "Forliksråd: lovlegkontroll av val og oppnemning av medlemmer, stadfortredarar og forsikring",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "forureining - meldeskjema for fiskeforedlingsverksemder",
+  "klynge": "forureining - meldeskjema for betongproduksjon",
   "eksempler": [
    {
-    "navn": "Forureining - meldeskjema for fiskeforedlingsverksemder",
-    "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-fiskeforedling/"
+    "navn": "Forureining - meldeskjema for betongproduksjon",
+    "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-fabrikkbetong-betongvarer-og-betongelement/"
    }
   ],
   "antall": 1,
@@ -2215,11 +2163,11 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
+  "klynge": "forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
   "eksempler": [
    {
-    "navn": "Forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
-    "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-skipsverft-og-andre-anlegg-for-mekanisk-overflatebehandling-av-metallkonstruksjonar/"
+    "navn": "Forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
+    "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-pukk-grus-sand-og-singel/"
    }
   ],
   "antall": 1,
@@ -2233,11 +2181,11 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "forureining, planlagt utslepp av avløpsvatn",
+  "klynge": "forureining, akutt utslepp av avløpsvatn",
   "eksempler": [
    {
-    "navn": "Forureining, planlagt utslepp av avløpsvatn",
-    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avlopsvann--planlagt-utslipp/"
+    "navn": "Forureining, akutt utslepp av avløpsvatn",
+    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avlopsvann--akutt-utslipp/"
    }
   ],
   "antall": 2,
@@ -2245,53 +2193,58 @@
    {
     "id": "sf:forurensning-tillatelse",
     "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "forurensning – tips, bekymringsmelding eller klage",
+  "klynge": "forurensning - skjema fra statsforvalteren i agder (flere tema)",
   "eksempler": [
    {
-    "navn": "Forurensning – tips, bekymringsmelding eller klage – bokmål",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema_nov2023/2023-skjema---tips-bekymringsmelding-og-klager---bokmal.docx"
+    "navn": "Forurensning - skjema fra Statsforvalteren i Agder (flere tema)",
+    "url": "https://www.statsforvalteren.no/nb/agder/Miljo-og-klima/Forurensning/Skjemaveiledere---skjult-container/Skjemaveiledere-/"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "sf:tilsyn-forurensning",
-    "tittel": "Tips, klage og tilsyn med forureining",
-    "lovpalagt": true
+    "id": "sf:forurensning-tillatelse",
+    "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
+    "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "fritak fra kravet om opprettholdelse av vegetasjonsbelte langs vassdrag (hugst av kantvegetasjon)",
+  "klynge": "fri rettshjelp",
   "eksempler": [
    {
-    "navn": "Fritak fra kravet om opprettholdelse av vegetasjonsbelte langs vassdrag (hugst av kantvegetasjon)",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-agder/dokument-agder/miljo-og-klima/skjemaer/skjemaer-natur/sfag_soknadsskjema---hogst-av-kantsone-vassdrag-ver-0.2.docx"
+    "navn": "Fri rettshjelp",
+    "url": "https://rettshjelp.statsforvalteren.no/"
    }
   ],
-  "antall": 1,
+  "antall": 9,
   "tildelt": [
    {
-    "id": "sf:kantvegetasjon",
-    "tittel": "Fritak frå kravet om kantvegetasjon langs vassdrag",
+    "id": "sf:fritt-rettsrad",
+    "tittel": "Fritt rettsråd",
     "lovpalagt": true
+   },
+   {
+    "id": "sf:fri-sakforsel",
+    "tittel": "Fri sakførsel (når statsforvaltaren avgjer)",
+    "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "fysiske tiltak i vassdrag - søknad om tillatelse",
+  "klynge": "fysiske tiltak i vassdrag - søknadsskjema",
   "eksempler": [
    {
-    "navn": "Fysiske tiltak i vassdrag - søknad om tillatelse",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-agder/dokument-agder/miljo-og-klima/skjemaer/skjemaer-natur/sfag_soknadsskjema-fysiske-tiltak-i-vassdrag---v.-0.3.docx"
+    "navn": "Fysiske tiltak i vassdrag - Søknadsskjema",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/vann/dokumenter/2021/soknadsskjema_fys-tilt_v5.pdf"
    }
   ],
   "antall": 1,
@@ -2299,7 +2252,7 @@
    {
     "id": "sf:vassdrag-tiltak",
     "tittel": "Løyve til fysiske tiltak i vassdrag med anadrom laksefisk eller kreps",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
@@ -2317,7 +2270,7 @@
    {
     "id": "sf:kantvegetasjon",
     "tittel": "Fritak frå kravet om kantvegetasjon langs vassdrag",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
@@ -2341,36 +2294,36 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "mdu - informasjon til søker",
+  "klynge": "mdu - rapporteringsskjema - sfvt",
   "eksempler": [
    {
-    "navn": "MDU - Informasjon til søker",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-informasjon-til-soker-mdu.pdf"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:forurensning-tillatelse",
-    "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "meldeskjema - kap. 24 – asfaltverk",
-  "eksempler": [
-   {
-    "navn": "Meldeskjema - kap. 24 – asfaltverk - bokmål",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-bok.docx"
+    "navn": "MDU - Rapporteringsskjema - SFVT - bokmål",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-rapporteringsskjema-mdu-sfvt_bokmal.docx"
    },
    {
-    "navn": "Meldeskjema - kap. 24 – asfaltverk - nynorsk",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-nyn.docx"
+    "navn": "MDU - Rapporteringsskjema - SFVT - nynorsk",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-rapporteringsskjema-mdu-sfvt_nynorsk.docx"
    }
   ],
   "antall": 2,
+  "tildelt": [
+   {
+    "id": "sf:forurensning-tillatelse",
+    "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
+    "lovpalagt": false
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "meldeskjema - kap. 26 – fiskeforedlingsbedrifter",
+  "eksempler": [
+   {
+    "navn": "Meldeskjema - kap. 26 – fiskeforedlingsbedrifter - bokmål",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsbedrifter-bok.docx"
+   }
+  ],
+  "antall": 1,
   "tildelt": [
    {
     "id": "sf:melding-bransje",
@@ -2381,15 +2334,87 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling",
+  "klynge": "meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
   "eksempler": [
    {
-    "navn": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - bokmål",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-bok.docx"
+    "navn": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner - bokmål",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-bok.docx"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:melding-bransje",
+    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
+  "eksempler": [
+   {
+    "navn": "Meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-27---mellomstore-forbrenningsanlegg.odt"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:melding-bransje",
+    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "meldeskjema kap. 24 - asfaltverk",
+  "eksempler": [
+   {
+    "navn": "Meldeskjema kap. 24 - asfaltverk",
+    "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-24---asfaltverk.docx"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:melding-bransje",
+    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "meldeskjema kap. 29 - mekanisk overflatebehandling",
+  "eksempler": [
+   {
+    "navn": "Meldeskjema kap. 29 - mekanisk overflatebehandling",
+    "url": "https://www.statsforvalteren.no/contentassets/61abdbcdf3fc4445b92a121168dbf4ee/meldeskjema-kap.-29---mekanisk-overflatebehandling.docx"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:melding-bransje",
+    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "meldeskjema – kap. 33 – betong",
+  "eksempler": [
+   {
+    "navn": "Meldeskjema – kap. 33 – betong - bokmål",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-bok.docx"
    },
    {
-    "navn": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - nynorsk",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-nyn.docx"
+    "navn": "Meldeskjema – kap. 33 – betong - nynorsk",
+    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-nyn.docx"
    }
   ],
   "antall": 2,
@@ -2403,11 +2428,11 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "meldeskjema - kapittel 24 - asfaltverk",
+  "klynge": "melding etter forurensningsforskriften kapittel 33",
   "eksempler": [
    {
-    "navn": "Meldeskjema - kapittel 24 - asfaltverk",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-24---asfaltverk.docx"
+    "navn": "Melding etter forurensningsforskriften kapittel 33",
+    "url": "https://www.statsforvalteren.no/contentassets/0f7943e213334814bd9290566c3b5545/meldeskjema-kapittel-33.pdf"
    }
   ],
   "antall": 1,
@@ -2421,11 +2446,11 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "meldeskjema - kapittel 30 - pukkverk",
+  "klynge": "melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
   "eksempler": [
    {
-    "navn": "Meldeskjema - kapittel 30 - pukkverk",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-30---pukkverk.docx"
+    "navn": "Melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
+    "url": "https://www.statsforvalteren.no/contentassets/bb0c5d0235fb4388b912c2bfb17bf88f/melding-etter-kapittel-28---kjemisk-og-elektrolytisk-overflatebehandling.docx"
    }
   ],
   "antall": 1,
@@ -2439,11 +2464,29 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "meldeskjema kap. 27 – forbrenningsanlegg",
+  "klynge": "melding om behov for representant/verge for enslige mindreårige flyktninger",
   "eksempler": [
    {
-    "navn": "Meldeskjema kap. 27 – forbrenningsanlegg",
-    "url": "https://www.statsforvalteren.no/contentassets/6f3d484548b14542aadb39f54b1286b9/meldeskjema-kap.-27---forbrenningsanlegg.docx"
+    "navn": "Melding om behov for representant/verge for enslige mindreårige flyktninger",
+    "url": "https://www.statsforvalteren.no/contentassets/e2732d89ce69492b9728ecce51ac8d53/melding-om-behov-for-representant-skjema.docx"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:representant-ema",
+    "tittel": "Representant for einslege mindreårige asylsøkjarar",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 mw",
+  "eksempler": [
+   {
+    "navn": "Melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 MW",
+    "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-27---forbrenning-av-rene-brensler/"
    }
   ],
   "antall": 1,
@@ -2457,11 +2500,11 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "meldeskjema kap. 33 – betongverk",
+  "klynge": "melding, forurensningsforskriften kap. 33 - forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
   "eksempler": [
    {
-    "navn": "Meldeskjema kap. 33 – betongverk",
-    "url": "https://www.statsforvalteren.no/contentassets/24b752d72a1646df8105bf31e5bbb107/sftl---meldeskjema-kap-33-betongproduksjon.docx"
+    "navn": "Melding, forurensningsforskriften kap. 33 - Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+    "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/melding-etter-forurensningsforskriften-kap.-33---forurensning-fra-produksjon-av-fabrikkbetong-betongvarer-og-betongelementer"
    }
   ],
   "antall": 1,
@@ -2475,216 +2518,113 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "melding etter forurensningsforskriften kapittel 27",
+  "klynge": "motorferdsel i verneområde - søknad",
   "eksempler": [
    {
-    "navn": "Melding etter forurensningsforskriften kapittel 27",
-    "url": "https://www.statsforvalteren.no/contentassets/bd147224e7e64541a6b344503122470e/meldeskjema-kapittel-27---statsforvalteren-i-nordland.pdf"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:melding-bransje",
-    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "melding etter kapittel 26, fiskeforedlingsbedrifter",
-  "eksempler": [
-   {
-    "navn": "Melding etter kapittel 26, fiskeforedlingsbedrifter",
-    "url": "https://www.statsforvalteren.no/contentassets/64b10add6aae4d889e4f2eb0c13a8939/melding-etter-kapittel-26---fiskeforedlingsbedrifter.docx"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:melding-bransje",
-    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "melding etter kapittel 30 - pukk, grus, sand & singel",
-  "eksempler": [
-   {
-    "navn": "Melding etter kapittel 30 - pukk, grus, sand & singel",
-    "url": "https://www.statsforvalteren.no/contentassets/12b981391c6b4a5ba8108565773ae726/melding-etter-kapittel-30---pukk-grus-sand-og-singel2.doc"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:melding-bransje",
-    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "melding til verjemålsavdelinga hos statsforvaltaren",
-  "eksempler": [
-   {
-    "navn": "Melding til verjemålsavdelinga hos Statsforvaltaren",
-    "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/melding-til-statsforvalteren-vergemal/"
-   }
-  ],
-  "antall": 2,
-  "tildelt": [
-   {
-    "id": "sf:vergemal-voksen",
-    "tittel": "Verjemål for vaksne (oppretting, endring og oppfølging)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
-  "eksempler": [
-   {
-    "navn": "Melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
-    "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-29---mekanisk-overflatebehandling-og-vedlikehold-av-metallkonstruksjoner/"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:melding-bransje",
-    "tittel": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "mobbing eller dårleg skulemiljø - (skjema for born utan eid)",
-  "eksempler": [
-   {
-    "navn": "Mobbing eller dårleg skulemiljø - (skjema for born utan eID)",
-    "url": "https://www.statsforvalteren.no/nn/portal/Barnehage-og-opplaring/retten-til-eit-trygt-og-godt-skulemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/"
-   }
-  ],
-  "antall": 2,
-  "tildelt": [
-   {
-    "id": "sf:skolemiljo-handheving",
-    "tittel": "Handheving av retten til trygt og godt skolemiljø (mobbeombodet hos statsforvaltaren)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "mottak og mellomlagring av brukt asfalt og/eller betongrester",
-  "eksempler": [
-   {
-    "navn": "Mottak og mellomlagring av brukt asfalt og/eller betongrester – bokmål",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/mottak_mellomlagring_des2024/2024-informasjonsbehov-mellomlagring-av-betong-og-asfaltmasse-bok.docx"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:forurensning-tillatelse",
-    "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "mudring, dumping og utfylling i sjø",
-  "eksempler": [
-   {
-    "navn": "Mudring, dumping og utfylling i sjø",
-    "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/sf-nye-skjema/soknadsskjema-tiltak-i-sjo-statsforvalteren-i-oslo-og-viken-word.docx"
-   }
-  ],
-  "antall": 1,
-  "tildelt": [
-   {
-    "id": "sf:forurensning-tillatelse",
-    "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "politiske partier",
-  "eksempler": [
-   {
-    "navn": "Politiske partier",
-    "url": "https://www.partiportalen.no/"
+    "navn": "Motorferdsel i verneområde - søknad",
+    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad"
    }
   ],
   "antall": 9,
   "tildelt": [
    {
-    "id": "sf:partistotte",
-    "tittel": "Statleg tilskot til partia sine kommune- og fylkesorganisasjonar",
-    "lovpalagt": true
+    "id": "sf:verneomrade",
+    "tittel": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde)",
+    "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "reindrift, overføring av siidaandel",
+  "klynge": "mudring og dumping av masser i sjø",
   "eksempler": [
    {
-    "navn": "Reindrift, overføring av siidaandel",
-    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/"
+    "navn": "Mudring og dumping av masser i sjø",
+    "url": "https://www.statsforvalteren.no/contentassets/8a354ee7463b423b8ef18e4d3c5b291f/soknadsskjema-mudring-dumping-og-utfylling-av-masser-2022.docx"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:forurensning-tillatelse",
+    "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
+    "lovpalagt": false
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "petroleumslege og dykkerlege",
+  "eksempler": [
+   {
+    "navn": "Petroleumslege og dykkerlege",
+    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning"
    }
   ],
   "antall": 9,
   "tildelt": [
    {
-    "id": "sf:siidaandel",
-    "tittel": "Siidaandel: etablering, overføring og avvikling",
+    "id": "sf:helsekrav-petroleum",
+    "tittel": "Overprøving og dispensasjon frå helsekrav i petroleumsverksemda",
     "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "rovvilt, erstatning for sau drepne av freda rovvilt",
+  "klynge": "psykisk utviklingshemming",
   "eksempler": [
    {
-    "navn": "Rovvilt, erstatning for sau drepne av freda rovvilt",
-    "url": "https://soknadssenter.miljodirektoratet.no/ErstatningSauDreptAvFredetRovviltSkjema/Startside/Index?id=1"
+    "navn": "Psykisk utviklingshemming",
+    "url": "https://www.statsforvalteren.no/nn/More-og-Romsdal/Helse-omsorg-og-sosialtenester/Tvang/h/"
+   }
+  ],
+  "antall": 1,
+  "tildelt": [
+   {
+    "id": "sf:tvang-hol9",
+    "tittel": "Overprøving av tvang og makt overfor personar med psykisk utviklingshemming",
+    "lovpalagt": true
+   }
+  ]
+ },
+ {
+  "gruppe": "statsforvalter",
+  "klynge": "rovvilt, akutte førebyggjande tiltak mot rovviltskadar",
+  "eksempler": [
+   {
+    "navn": "Rovvilt, akutte førebyggjande tiltak mot rovviltskadar",
+    "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=21&soknadsaar=2016&Menyvalg=SOKNADSSENTER"
    }
   ],
   "antall": 2,
   "tildelt": [
    {
-    "id": "sf:rovvilt-erstatning",
-    "tittel": "Erstatning for husdyr og tamrein drepne av freda rovvilt",
-    "lovpalagt": true
+    "id": "sf:rovvilt-ftt",
+    "tittel": "Tilskot til førebyggjande og konfliktdempande tiltak mot rovviltskadar",
+    "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "separasjon og skilsmisse, kopi av løyve",
+  "klynge": "separasjon og skilsmisse",
   "eksempler": [
    {
-    "navn": "Separasjon og skilsmisse, kopi av løyve",
-    "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/separasjon-og-skilsmisse--kopi-av-bevilling"
+    "navn": "Separasjon og skilsmisse",
+    "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/"
    }
   ],
-  "antall": 2,
+  "antall": 9,
   "tildelt": [
    {
     "id": "sf:separasjon",
     "tittel": "Separasjon",
+    "lovpalagt": true
+   },
+   {
+    "id": "sf:skilsmisse",
+    "tittel": "Skilsmisse",
     "lovpalagt": true
    }
   ]
@@ -2721,7 +2661,7 @@
    {
     "id": "sf:forurensning-tillatelse",
     "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
@@ -2739,7 +2679,7 @@
    {
     "id": "sf:forurensning-tillatelse",
     "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
-    "lovpalagt": true
+    "lovpalagt": false
    }
   ]
  },
@@ -2817,11 +2757,11 @@
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "verjemål, samtykkeerklæring",
+  "klynge": "verjemål, statsforvaltarens godkjenning, samleskjema",
   "eksempler": [
    {
-    "navn": "Verjemål, samtykkeerklæring",
-    "url": "https://www.altinn.no/nn/skjemaoversikt/statens-sivilrettsforvaltning/samtykkeerklaring/"
+    "navn": "Verjemål, statsforvaltarens godkjenning, samleskjema",
+    "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/soknad-om-statsforvalterens-godkjenning--samleskjema/"
    }
   ],
   "antall": 2,
@@ -2830,60 +2770,47 @@
     "id": "sf:vergemal-voksen",
     "tittel": "Verjemål for vaksne (oppretting, endring og oppfølging)",
     "lovpalagt": true
+   },
+   {
+    "id": "sf:vergemal-mindrearig",
+    "tittel": "Verjemål for mindreårige (ny eller mellombels verje, forvaltning av midlar)",
+    "lovpalagt": true
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "vidareutdanning under skuleutvikling",
+  "klynge": "årsrapport ordinært avfall",
   "eksempler": [
    {
-    "navn": "Vidareutdanning under skuleutvikling",
-    "url": "http://www.udir.no/kvalitet-og-kompetanse/etter-og-videreutdanning/"
+    "navn": "Årsrapport ordinært avfall (Word)",
+    "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/forurensning/m-712--u-arsrapport-ordinart-avfall.doc"
    }
   ],
-  "antall": 2,
+  "antall": 1,
   "tildelt": [
    {
-    "id": "sf-t:tilskudd-kommune",
-    "tittel": "Statlege tilskot til kommunar og prosjekt (barnevern, helse, rus, kompetanse, skjønnsmidlar)",
+    "id": "sf:avfallsanlegg",
+    "tittel": "Løyve til avfallsanlegg og mottak (inkl. kasserte køyretøy)",
     "lovpalagt": false
    }
   ]
  },
  {
   "gruppe": "statsforvalter",
-  "klynge": "årsrapport til statsforvaltaren for brukt asfalt og/eller brukt betong",
+  "klynge": "årsrapporteringsskjema for omlastings- og sorteringsanlegg",
   "eksempler": [
    {
-    "navn": "Årsrapport til Statsforvaltaren for brukt asfalt og/eller brukt betong",
-    "url": "https://www.statsforvalteren.no/contentassets/69cb1029a94e439593d4541eca702280/2025-04-14-rapportskjema-brukt-asfalt-og-betong.docx"
+    "navn": "Årsrapporteringsskjema for omlastings- og sorteringsanlegg",
+    "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/arsrapporteringsskjema-for-omlastings--og-sorteringsanlegg/"
    }
   ],
   "antall": 1,
   "tildelt": [
    {
-    "id": "sf:forurensning-tillatelse",
-    "tittel": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
-    "lovpalagt": true
-   }
-  ]
- },
- {
-  "gruppe": "statsforvalter",
-  "klynge": "økonomisk status for person med verje",
-  "eksempler": [
-   {
-    "navn": "Økonomisk status for person med verje",
-    "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/okonomisk-status-for-person-med-verge/"
-   }
-  ],
-  "antall": 2,
-  "tildelt": [
-   {
-    "id": "sf:vergemal-voksen",
-    "tittel": "Verjemål for vaksne (oppretting, endring og oppfølging)",
-    "lovpalagt": true
+    "id": "sf:avfallsanlegg",
+    "tittel": "Løyve til avfallsanlegg og mottak (inkl. kasserte køyretøy)",
+    "lovpalagt": false
    }
   ]
  }

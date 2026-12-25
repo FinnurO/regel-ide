@@ -1,0 +1,41 @@
+{
+ "agent": "byggesaken (etter måling 2, enige feil)",
+ "kontrollert": [
+  "fk:skoleskyss",
+  "sf:laksefiske",
+  "sf:vergemal-voksen"
+ ],
+ "rettinger": [
+  {
+   "id": "fk:skoleskyss",
+   "endringer": {
+    "formal": "Sikre at elevar i vidaregåande opplæring og vaksne deltakarar med lang skoleveg, eller som treng skyss på grunn av funksjonsnedsetjing, skade eller sjukdom, kjem seg gratis til og frå opplæringa; fylkeskommunen organiserer også grunnskoleskyssen som kommunen ikkje sjølv har ansvaret for.",
+    "malgruppe": [
+     "elevar i vidaregåande opplæring",
+     "elevar i grunnskolen (skyss som fylkeskommunen organiserer)",
+     "deltakarar i opplæring for vaksne"
+    ]
+   },
+   "begrunnelse": "Begge måleagentene i måling 2: retten ved farleg eller vanskeleg skoleveg gjeld berre grunnskolen (oppll. § 4-1 andre ledd), og den oppfyller kommunen (§ 28-7 første ledd andre punktum). Formålet var for vidt.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:laksefiske",
+   "endringer": {
+    "resultat": "Løyve til fiske til andre tider og med andre reiskapar i område med mykje rømd oppdrettsfisk (forskrift om fiske etter anadrome laksefisk i sjøen § 6, i vassdrag § 5)."
+   },
+   "begrunnelse": "Begge måleagentene i måling 2: regionale fiskereglar, fredingssoner og uttak av rømd fisk av eige tiltak er myndigheita si eiga verksemd, ikkje noko brukaren får.",
+   "uklarhet": "Dei regionale reglane etter forskrifta for vassdrag § 7 kan vere ei eiga oppgåve, men er ikkje ei teneste til ein brukar."
+  },
+  {
+   "id": "sf:vergemal-voksen",
+   "endringer": {
+    "malgruppe": [
+     "vaksne som på grunn av sinnsliding, demens, utviklingshemming, rusmisbruk, alvorleg spelavhengigheit eller sterkt svekt helse ikkje kan ta vare på interessene sine"
+    ]
+   },
+   "begrunnelse": "Ein måleagent i måling 2: alvorleg spelavhengigheit er eit eige grunnlag i vergemålsloven § 20 første ledd.",
+   "uklarhet": null
+  }
+ ]
+}

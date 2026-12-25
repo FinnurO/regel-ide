@@ -97,9 +97,7 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "elevavtale - leieavtale",
     "endring av søknad i vigo",
-    "fullføringsplan",
     "individuell behandling",
     "lærekandidat - vedlegg til vigosøknad",
     "melde behov for mer opplæring i skole, fagopplæring eller voksenopplæring",
@@ -110,9 +108,6 @@
     "minoritetsspråklig søker - vedlegg til vigo-søknad",
     "nettskolen - påmelding til nettundervisning",
     "nettundervisning ved trysil videregående skole",
-    "oppfølgingsavtale",
-    "overgangsskjema",
-    "overgangsskjema om behov for tilrettelegging",
     "permisjonssøknad for deltakere ved nettskolen i nordland",
     "påmelding til mer opplæring",
     "påmelding til programfag ved nettskolen i nordland",
@@ -173,7 +168,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 57,
+   "skjema": 52,
    "enheter_med_skjema": 10
   },
   {
@@ -558,6 +553,7 @@
    "sentralisert": null,
    "klynger": [
     "melding om behov for tilrettelegging i vgo",
+    "overgangsskjema om behov for tilrettelegging",
     "samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring",
     "samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs"
    ],
@@ -579,8 +575,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 3,
-   "enheter_med_skjema": 2
+   "skjema": 4,
+   "enheter_med_skjema": 3
   },
   {
    "id": "fk:vgo-skolemiljo",
@@ -668,11 +664,11 @@
    "myndighetskilde": "lov_direkte",
    "rolle": "tjenesteyting",
    "type": "tjenesteyting",
-   "formal": "Sikre at elevar og vaksne deltakarar med lang, farleg eller vanskeleg skoleveg, eller som treng skyss på grunn av funksjonsnedsetjing, skade eller sjukdom, kjem seg gratis til og frå opplæringa.",
+   "formal": "Sikre at elevar i vidaregåande opplæring og vaksne deltakarar med lang skoleveg, eller som treng skyss på grunn av funksjonsnedsetjing, skade eller sjukdom, kjem seg gratis til og frå opplæringa; fylkeskommunen organiserer også grunnskoleskyssen som kommunen ikkje sjølv har ansvaret for.",
    "resultat": "Vedtak om skyss, tilrettelagd skyss eller skyssgodtgjersle.",
    "malgruppe": [
-    "elevar i grunnskolen",
     "elevar i vidaregåande opplæring",
+    "elevar i grunnskolen (skyss som fylkeskommunen organiserer)",
     "deltakarar i opplæring for vaksne"
    ],
    "teller": "innbyggere_virksomheter",
@@ -728,7 +724,7 @@
    ],
    "merknader": [
     "Kommunen har ansvaret ved særleg farleg eller vanskeleg skoleveg (§ 28-7); lokale skyssreglement er retningsliner, ikkje forskrift.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. §§ 4-1, 9-1, 9-2 og 21-1 gir rett til skyss når nasjonale vilkår (avstand, farleg veg, funksjonsnedsetjing) er oppfylte, og § 28-7 legg plikta på fylkeskommunen. Det finst ingen heimel for regional forskrift, og «særleg farleg eller vanskeleg» er rettsbruksskjønn, ikkje fritt skjønn; lokale skyssreglement er retningsliner. Nivået blir nasjonalt_lik. §§ 9-2 og 21-1 står i hjemmelteksten, men mangla i kontrolllista."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. §§ 4-1, 9-1, 9-2 og 21-1 gir rett til skyss når nasjonale vilkår (avstand, farleg veg, funksjonsnedsetjing) er oppfylte, og § 28-7 legg plikta på fylkeskommunen. Det finst ingen heimel for regional forskrift, og «særleg farleg eller vanskeleg» er rettsbruksskjønn, ikkje fritt skjønn; lokale skyssreglement er retningsliner. Nivået blir nasjonalt_lik. §§ 9-2 og 21-1 står i hjemmelteksten, men mangla i kontrolllista. Begge måleagentene i måling 2: retten ved farleg eller vanskeleg skoleveg gjeld berre grunnskolen (oppll. § 4-1 andre ledd), og den oppfyller kommunen (§ 28-7 første ledd andre punktum). Formålet var for vidt."
    ],
    "jurist_funn": [
     "FK-04"
@@ -778,8 +774,8 @@
    "hjemmel_usikker": false,
    "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "regionalt skjønn",
+    "niva": "nasjonalt_lik",
+    "etikett": "lik i hele landet",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -807,7 +803,7 @@
     "KOSTRA 590"
    ],
    "merknader": [
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 9-3: vilkåret er at eleven ikkje kan nytte dagleg skyss. Målgruppa er desse elevane. Hjemmel, pliktart og nivå er kontrollerte og står ved lag; korleis fylkeskommunen hjelper (internat, elevheim, hybel), er regionalt skjønn."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Oppll. § 9-3: vilkåret er at eleven ikkje kan nytte dagleg skyss. Målgruppa er desse elevane. Hjemmel, pliktart og nivå er kontrollerte og står ved lag; korleis fylkeskommunen hjelper (internat, elevheim, hybel), er regionalt skjønn. oppll. § 9-3: fylkeskommunen «skal» hjelpe eleven med bustad når eleven ikkje kan nytte dagleg skyss, og skal sørgje for elevheim om det ikkje går på annan måte. Nasjonalt vilkår og plikt; at fylkeskommunen vel korleis hjelpa blir gitt, er ikkje regionalt skjønn (mønster a). Ingen heimel for regional forskrift (§ 28-7 sjette ledd gir berre departementet forskriftsheimel)."
    ],
    "jurist_funn": [],
    "maling": {
@@ -917,10 +913,10 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "§ 9-7 (tilbod om meir grunnskoleopplæring, «kan») manglar no som eigen kompetanse-master for fylkeskommunen.",
+   "uklarhet_rettingsrunden": "§ 9-7 (tilbod om meir grunnskoleopplæring, «kan») manglar no som eigen kompetanse-master for fylkeskommunen. Lova seier ikkje noko om omfang eller innhald i tilbodet; ein kan hevde at utforminga gir reelt skjønn. Vurdert som nasjonalt_lik fordi plikta og målgruppa er bundne.",
    "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "regionalt skjønn",
+    "niva": "nasjonalt_lik",
+    "etikett": "lik i hele landet",
     "hjemmel_lokal_forskrift": null,
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -938,7 +934,7 @@
    ],
    "merknader": [
     "§ 9-7 er kompetanse og kunne vore eigen master; slått saman fordi formål og resultat er det same.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9-6 er plikta («skal ha eit opplæringstilbod»). § 9-7 er ein «kan»-kompetanse for kommunen og fylkeskommunen og skal etter avgjerd 3 teljast for seg; han er teken ut av denne plikt-masteren. Det gamle formålet gjentok resultatet."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9-6 er plikta («skal ha eit opplæringstilbod»). § 9-7 er ein «kan»-kompetanse for kommunen og fylkeskommunen og skal etter avgjerd 3 teljast for seg; han er teken ut av denne plikt-masteren. Det gamle formålet gjentok resultatet. oppll. § 9-6: fylkeskommunen «skal» ha eit opplæringstilbod for dei som har rett etter § 5-1, men manglar faglege eller språklege føresetnader. Plikta og målgruppa er nasjonalt fastsette; innhaldet i tilbodet er organisering, ikkje fritt skjønn (mønster a, same vurdering som karriererettleiing etter § 28-9). Ingen heimel for regional forskrift."
    ],
    "jurist_funn": [],
    "maling": {
@@ -1560,7 +1556,6 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "avklaringsskjema bedrift",
     "bekymringsmelding for lærlinger og lærebedrifter",
     "erklæringsskjema for lærebedrifter",
     "fullmaktsskjema - godkjenning som lærebedrift",
@@ -1601,7 +1596,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 25,
+   "skjema": 24,
    "enheter_med_skjema": 8
   },
   {
@@ -1658,7 +1653,6 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "avklaringsskjema skole",
     "forhåndsavtale om læreplass",
     "manuell søknad om læreplass"
    ],
@@ -1680,8 +1674,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 3,
-   "enheter_med_skjema": 3
+   "skjema": 2,
+   "enheter_med_skjema": 2
   },
   {
    "id": "fk:laerlingtilskudd",
@@ -2029,7 +2023,6 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "innsending av dokumentasjon til karriere agder",
     "karriereveiledning for flyktninger",
     "kontaktskjema - karriere agder - kristiansand",
     "timebestilling karriere troms",
@@ -2055,7 +2048,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 5,
+   "skjema": 4,
    "enheter_med_skjema": 3
   },
   {
@@ -2316,11 +2309,11 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": null,
+   "uklarhet_rettingsrunden": "Loven sier «vedtatt», ikke «forskrift». Regnes nr. 7 ikke som hjemmel for regional forskrift, er kjernen (nr. 1–6 og § 2-1) nasjonalt_lik etter feilmønster (a). Regionalt skjønn er feil i begge tilfeller.",
    "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "regionalt skjønn",
-    "hjemmel_lokal_forskrift": null,
+    "niva": "lokal_forskrift_mulig",
+    "etikett": "regional forskrift mulig",
+    "hjemmel_lokal_forskrift": "tannhelsetjenesteloven § 1-3 første ledd nr. 7 («andre grupper som fylkeskommunen har vedtatt å prioritere»), jf. § 2-1 første ledd",
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -2332,19 +2325,17 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "helseerklæring bupa",
     "innmeldingsskjema for pasienter med rettigheter i den offentlige tannhelsetjenesten",
     "klage på tannhelsetjenesten",
     "melding til den offentlige tannhelsetjenesten om opphør av kommunale helse- og omsorgstjenester",
-    "tannbehandling - oversendelse/ettersendelse av dokumentasjon",
-    "tannhelse - ansvarsbekreftelse - sikret sone og klinisk fotografering"
+    "tannbehandling - oversendelse/ettersendelse av dokumentasjon"
    ],
    "ytre_lister": [
     "KOSTRA 660/665"
    ],
    "merknader": [
     "Fylkeskommunen kan vedta fleire prioriterte grupper (§ 1-3 bokstav g). Klage på tannhelsetenesta (§ 2-3) er handling. Klageinstans i siste ledd er statsforvaltaren (§ 2-3), sjå sf:klage-tannhelse.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrift om vederlag (§ 2-2) gjeld pris og tel ikkje for variasjonsnivået. Ved § 1-3 første ledd bokstav g prioriterer fylkeskommunen fleire grupper ved vedtak, ikkje forskrift; det gir regionalt skjønn, ikkje heimel for regional forskrift. Rettane etter § 2-1 for gruppene a–f er elles nasjonale. Målgruppa er dei prioriterte gruppene i § 1-3; formålet gjentok resultatet."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Forskrift om vederlag (§ 2-2) gjeld pris og tel ikkje for variasjonsnivået. Ved § 1-3 første ledd bokstav g prioriterer fylkeskommunen fleire grupper ved vedtak, ikkje forskrift; det gir regionalt skjønn, ikkje heimel for regional forskrift. Rettane etter § 2-1 for gruppene a–f er elles nasjonale. Målgruppa er dei prioriterte gruppene i § 1-3; formålet gjentok resultatet. Gruppene i § 1-3 første ledd nr. 1–6 har rett til nødvendig tannhelsehjelp etter § 2-1 (nasjonale vilkår, «skal»), så regionalt skjønn er feil. Men § 1-3 første ledd nr. 7 lar fylkeskommunen vedta flere prioriterte grupper, og de får da den samme retten etter § 2-1. Et slikt vedtak er en generell regel om hvor langt tjenesten rekker, og gjelder et ubestemt antall personer. Det er derfor en regional forskrift i realiteten. Den sterkeste hjemmelen avgjør."
    ],
    "jurist_funn": [
     "FK-17"
@@ -2360,8 +2351,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 6,
-   "enheter_med_skjema": 3
+   "skjema": 4,
+   "enheter_med_skjema": 2
   },
   {
    "id": "fk:tannhelse-vaksne",
@@ -2472,10 +2463,7 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "innmelding av behov for leskur og busslomme",
-    "klage på gebyr",
     "kontaktskjema kollektiv - billettkontroll og gebyr",
-    "krav om refusjon",
     "refusjon av reisepenger og periodekort",
     "skjema for refusjon"
    ],
@@ -2501,8 +2489,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 5,
-   "enheter_med_skjema": 4
+   "skjema": 2,
+   "enheter_med_skjema": 2
   },
   {
    "id": "fk:drosjeloyve",
@@ -2831,11 +2819,11 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "Om delegering etter veglova § 9 andre ledd også kan omfatte løyve etter § 30, er uklart etter ordlyden («utbygging, drift og vedlikehald»). Tolkar ein det vidt, blir nivået lokal_forskrift_mulig.",
+   "uklarhet_rettingsrunden": "Om delegering etter veglova § 9 andre ledd også kan omfatte løyve etter § 30, er uklart etter ordlyden («utbygging, drift og vedlikehald»). Tolkar ein det vidt, blir nivået lokal_forskrift_mulig. § 29 sjette ledd behandler byggegrensevedtaket som et vedtak med skriftlig melding til de berørte eierne. Om det rettslig er forskrift eller enkeltvedtak, kan diskuteres. Selv om det regnes som enkeltvedtak, gir § 9 andre ledd alene nivået lokal_forskrift_mulig, slik det er gjort for de andre vegmasterne.",
    "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "regionalt skjønn",
-    "hjemmel_lokal_forskrift": null,
+    "niva": "lokal_forskrift_mulig",
+    "etikett": "regional forskrift mulig",
+    "hjemmel_lokal_forskrift": "veglova § 29 tredje og fjerde ledd (fylkeskommunen kan for særskilt fastsett strekning av fylkesveg setje byggegrensa mellom 15 og 50 meter); § 9 andre ledd andre punktum (forskrift om å leggje vegstyremakta til Statens vegvesen eller kommunen)",
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -2849,7 +2837,7 @@
    ],
    "merknader": [
     "Fylkeskommunen kan fastsetje anna byggegrense for strekningar (§ 29), men som vedtak, ikkje forskrift.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 30 set ingen vilkår som gir rett til løyve; vegstyremakta har fritt skjønn – kompetanse (avgjerd 3). Fylkeskommunen er vegstyremakt etter § 9 andre ledd, som må vere med i hjemmelen. Forskriftsheimelen i § 9 andre ledd gjeld berre styremakt for «utbygging, drift og vedlikehald», ikkje forvaltningsvedtak etter § 30, og anna byggegrense etter § 29 tredje og fjerde ledd blir fastsett ved vedtak. Nivået blir då regionalt skjønn (byggesakas regel).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 30 set ingen vilkår som gir rett til løyve; vegstyremakta har fritt skjønn – kompetanse (avgjerd 3). Fylkeskommunen er vegstyremakt etter § 9 andre ledd, som må vere med i hjemmelen. Forskriftsheimelen i § 9 andre ledd gjeld berre styremakt for «utbygging, drift og vedlikehald», ikkje forvaltningsvedtak etter § 30, og anna byggegrense etter § 29 tredje og fjerde ledd blir fastsett ved vedtak. Nivået blir då regionalt skjønn (byggesakas regel). Byggegrensa avgjør hvor det trengs løyve etter § 30, altså hvor langt tjenesten rekker. Fylkeskommunen kan sette byggegrensa per strekning (§ 29 tredje og fjerde ledd). Det er en generell regel for alle eiendommer langs strekningen, ikke et enkeltvedtak. I tillegg gir § 9 andre ledd den samme hjemmelen til å legge vegstyremakta til et annet organ ved forskrift som avkjørsel (fk:veg-avkjorsel) og reklame (fk:veg-reklame) er satt til.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -3227,9 +3215,7 @@
    "betinget": null,
    "vakter": [],
    "sentralisert": null,
-   "klynger": [
-    "dokumentasjon av verneverdige bygninger"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KOSTRA 750"
    ],
@@ -3251,8 +3237,8 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 1,
-   "enheter_med_skjema": 1
+   "skjema": 0,
+   "enheter_med_skjema": 0
   },
   {
    "id": "fk:kml-dispensasjon",
@@ -3446,7 +3432,6 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "hjelp til å fjerne krypsiv",
     "søknad om fysiske tiltak i vassdrag",
     "søknad om løyve til fysiske tiltak i vassdrag",
     "søknad om tillatelse til fysiske tiltak i vassdrag",
@@ -3472,7 +3457,7 @@
      "status": "ikke_malt"
     }
    },
-   "skjema": 5,
+   "skjema": 4,
    "enheter_med_skjema": 4
   },
   {
@@ -3589,11 +3574,11 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": null,
+   "uklarhet_rettingsrunden": "Føresegna seier ikkje uttrykkeleg «i forskrift». Maksimalkvoten kunne òg setjast som vilkår i kvart enkelt løyve; då ville nivået vere lokalt_skjonn. Vurdert som generell regel fordi han gjeld eit angitt område og alle jegerar der.",
    "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "regionalt skjønn",
-    "hjemmel_lokal_forskrift": null,
+    "niva": "lokal_forskrift_mulig",
+    "etikett": "regional forskrift mulig",
+    "hjemmel_lokal_forskrift": "forskrift om regulering av sel på norskekysten § 6 sjette ledd",
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
    },
@@ -3620,7 +3605,7 @@
    ],
    "merknader": [
     "Gjeld berre kystfylka. Fylkeskommunen kan setje maksimalkvotar (§ 6 sjette ledd).",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9 og § 13 stod i hjemmelteksten men mangla i kontrollista. Forskrifta kallar det «tillatelse til seljakt»; lisens og fellingsløyve er ikkje omgrep i forskrifta. Rapportering er ei plikt for jegeren og høyrer ikkje til resultatet. Målgruppa er seljegerar.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 9 og § 13 stod i hjemmelteksten men mangla i kontrollista. Forskrifta kallar det «tillatelse til seljakt»; lisens og fellingsløyve er ikkje omgrep i forskrifta. Rapportering er ei plikt for jegeren og høyrer ikkje til resultatet. Målgruppa er seljegerar. Selforskrifta § 6 sjette ledd: fylkeskommunen «kan fastsette maksimalkvoter per jeger innenfor et nærmere angitt område». Det er ein generell regel for alle jegerar i området om omfanget av løyvet (forskrift i forvaltningslovens forstand), ikkje eit enkeltvedtak, og gir heimel for ulike regionale reglar (mønster d). Sterkaste heimel avgjer (mulig > skjønn).",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [
@@ -4372,8 +4357,6 @@
     "søknad om tilskudd - kulturtransport",
     "søknad om tilskudd til kulturarv",
     "søknad om tilskudd til kulturtiltak",
-    "søknad om tilskudd til verneverdige kulturminner",
-    "søknad om tilskudd til å tette tak",
     "søknad til regionalt kulturfond agder",
     "søknadsskjema for faste driftstilskudd - kulturminnevern og kulturturisme",
     "tilskudd - ung kultur",
@@ -4382,7 +4365,7 @@
     "tilskuddsordning for kulturell og kreativ næring"
    ],
    "merknader": [],
-   "skjema": 47
+   "skjema": 45
   },
   {
    "id": "fk-t:idrett",
@@ -4447,11 +4430,10 @@
     "søknad om tilskudd til etablereropplæring for innvandrere",
     "søknad om utviklingsstipend som ambassadør for lokal mat",
     "søknad på kystutviklingsfondet",
-    "søknad til etablereropplæring for innvandrere",
-    "søknad til fundament"
+    "søknad til etablereropplæring for innvandrere"
    ],
    "merknader": [],
-   "skjema": 11
+   "skjema": 10
   },
   {
    "id": "fk-t:trafikksikkerhet",
@@ -4679,8 +4661,23 @@
   "tillegg_til_master": [],
   "tillegg_utelat": null,
   "fjernede_klynger": {
+   "avklaringsskjema bedrift": "Rettingsrunden: «Avklaringsskjema bedrift»: navnet og url-en sier ikke hva saken er. Ikke plassert.",
+   "avklaringsskjema skole": "Rettingsrunden: «Avklaringsskjema skole»: navnet og url-en sier ikke hva saken er. Formidling til læreplass (oppll. § 7-7) følger ikke av navnet. Ikke plassert.",
    "bekreftelse på gjennomført opplæring i yrkessjåførfaget": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
+   "dokumentasjon av verneverdige bygninger": "Rettingsrunden: Dokumentasjon av verneverdige (ikke automatisk fredete) bygninger hører ikke under undersøkelsesplikten i kulturminneloven § 9. Navnet sier ikke hvilken sak det gjelder. Ikke plassert.",
+   "elevavtale - leieavtale": "Rettingsrunden: «Elevavtale - leieavtale» er en leieavtale (PC, utstyr eller hybel), ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det gjelder. Ikke plassert.",
+   "fullføringsplan": "Rettingsrunden: «Fullføringsplan» er ikke en inntakssak etter opplæringsforskrifta kap. 4. Navnet sier ikke hvilken sak det gjelder. Ikke plassert.",
+   "helseerklæring bupa": "Rettingsrunden: «Helseerklæring BUPA» sier ikke at den gjelder tannhelsetenesta (tannhelsetjenesteloven § 2-1). Saken følger ikke av navnet eller url-en. Ikke plassert.",
+   "hjelp til å fjerne krypsiv": "Rettingsrunden: En anmodning om hjelp til å fjerne krypsiv er ikke en søknad om løyve til fysiske tiltak etter forskrift om fysiske tiltak i vassdrag § 1. Bistandsordningen har ingen master. Ikke plassert.",
+   "innsending av dokumentasjon til karriere agder": "Rettingsrunden: Navnet sier bare at dokumentasjon sendes til Karriere Agder, ikke hvilken sak (karriererettleiing, realkompetansevurdering eller inntak for vaksne). Ikke plassert.",
+   "klage på gebyr": "Rettingsrunden: «Klage på gebyr» sier ikke hvilket gebyr eller hvilken sak det gjelder. Kollektivtransport følger ikke av navnet eller url-en. Ikke plassert.",
+   "krav om refusjon": "Rettingsrunden: «Krav om refusjon» sier ikke hva som skal refunderes. Ikke plassert.",
+   "oppfølgingsavtale": "Rettingsrunden: «Oppfølgingsavtale» sier ikke hva saken er. Det kan like gjerne være oppfølgingstenesta eller oppfølging i læreforhold som inntak. Ikke plassert.",
    "oppmelding easa part-66 eksamen versjon2": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
+   "overgangsskjema": "Rettingsrunden: «Overgangsskjema» uten mer informasjon. Det kan gjelde tilrettelegging, ITO eller inntak, og navnet avgjør det ikke. Ikke plassert.",
+   "søknad om tilskudd til verneverdige kulturminner": "Rettingsrunden: Tilskudd til verneverdige (ikke fredete) kulturminner er ikke kulturtilskudd og faller utenfor forskrift om tilskudd til fredete kulturminner i privat eie § 3. Ingen master passer. Ikke plassert.",
+   "søknad om tilskudd til å tette tak": "Rettingsrunden: Tilskudd til istandsetting av bygninger er ikke kulturtilskudd. Forskrift om tilskudd til fredete kulturminner i privat eie § 3 gjelder bare fredete kulturminner, og navnet sier ikke at ordningen er begrenset til dem. Ikke plassert.",
+   "søknad til fundament": "Rettingsrunden: «Søknad til Fundament» sier ikke hva ordningen er. Næringstilskudd følger ikke av navnet eller url-en. Ikke plassert.",
    "søknad yrkessjåfør": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
    "valg av annen skole enn nærskole": "Skjema hos feil gruppe: en annen aktør treffer vedtaket."
   },
@@ -4738,6 +4735,7 @@
    "innkjøp: tilbud": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "innmelding av avvik fra operatører": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "innmelding av avvik fra operatører - demo: flere holdeplasser": "Rettingsrunden: Demo/internt avviksskjema for operatørar.",
+   "innmelding av behov for leskur og busslomme": "Rettingsrunden: Innmelding av behov for leskur og busslomme er et innspill til fylkeskommunens egen planlegging av infrastruktur, ikke en sak om kollektivtilbudet (yrkestransportlova § 22).",
    "innmelding av enkeltpersonfortak - yrkesskadeforsikring for yff/utplassering": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "innmelding av rekrutteringsbehov til bemanningsrådet": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "innmelding av sak til regionalt planforum": "Intern oppgave eller styring uten vedtak mot innbygger, virksomhet eller kommune. (fk:regional-plan)",
@@ -4836,6 +4834,7 @@
    "søknad om studiedag før eksamen": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "søknad til kkg om å få godkjent utdanning tatt i utlandet": "Statlig oppgave: et statlig organ treffer vedtaket. (fk:utl-fagopplaering)",
    "søknadsskjema - dyrehold på tana vgs": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "tannhelse - ansvarsbekreftelse - sikret sone og klinisk fotografering": "Rettingsrunden: Ansvarsbekreftelsen for sikret sone og klinisk fotografering er en intern bekreftelse om informasjonssikkerhet, ikke en del av pasientens sak etter tannhelsetjenesteloven.",
    "taushetserklæring for ekstern konsulent": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "taushetserklæring for leveranse av it-tjenester": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "taushetserklæring telemark fylkeskommune": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -4961,7 +4960,7 @@
   },
   {
    "tema": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod) (fk:vgo-overgang)",
-   "tekst": "§ 9-7 (tilbod om meir grunnskoleopplæring, «kan») manglar no som eigen kompetanse-master for fylkeskommunen.",
+   "tekst": "§ 9-7 (tilbod om meir grunnskoleopplæring, «kan») manglar no som eigen kompetanse-master for fylkeskommunen. Lova seier ikkje noko om omfang eller innhald i tilbodet; ein kan hevde at utforminga gir reelt skjønn. Vurdert som nasjonalt_lik fordi plikta og målgruppa er bundne.",
    "kilde": "rettingsrunden"
   },
   {
@@ -4972,6 +4971,11 @@
   {
    "tema": "Tilskot til fagskolar (fk:fagskole)",
    "tekst": "Plikta i § 3 er reell, og tilskot er hovudverkemiddelet for å oppfylle ho; men sjølve tildelingsvedtaket er skjønnsmessig, difor kompetanse.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Offentleg tannhelseteneste for prioriterte grupper (fk:tannhelse-prioritert)",
+   "tekst": "Loven sier «vedtatt», ikke «forskrift». Regnes nr. 7 ikke som hjemmel for regional forskrift, er kjernen (nr. 1–6 og § 2-1) nasjonalt_lik etter feilmønster (a). Regionalt skjønn er feil i begge tilfeller.",
    "kilde": "rettingsrunden"
   },
   {
@@ -4986,12 +4990,17 @@
   },
   {
    "tema": "Løyve til tiltak innanfor byggegrensa langs fylkesveg (fk:veg-byggegrense)",
-   "tekst": "Om delegering etter veglova § 9 andre ledd også kan omfatte løyve etter § 30, er uklart etter ordlyden («utbygging, drift og vedlikehald»). Tolkar ein det vidt, blir nivået lokal_forskrift_mulig.",
+   "tekst": "Om delegering etter veglova § 9 andre ledd også kan omfatte løyve etter § 30, er uklart etter ordlyden («utbygging, drift og vedlikehald»). Tolkar ein det vidt, blir nivået lokal_forskrift_mulig. § 29 sjette ledd behandler byggegrensevedtaket som et vedtak med skriftlig melding til de berørte eierne. Om det rettslig er forskrift eller enkeltvedtak, kan diskuteres. Selv om det regnes som enkeltvedtak, gir § 9 andre ledd alene nivået lokal_forskrift_mulig, slik det er gjort for de andre vegmasterne.",
    "kilde": "rettingsrunden"
   },
   {
    "tema": "Serviceskilt og vegvising til verksemder ved fylkesveg (fk:veg-skilt)",
    "tekst": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39, 44). Det finst ingen endringsforskrift i korpuset som overfører skiltmyndigheita til fylkeskommunen etter vegtrafikkloven § 5 andre ledd andre punktum. Anten er korpusversjonen utdatert, eller masteren ligg hos feil myndigheit; heimelen er derfor sett som usikker.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Løyve til jakt på kystsel (fk:kystsel)",
+   "tekst": "Føresegna seier ikkje uttrykkeleg «i forskrift». Maksimalkvoten kunne òg setjast som vilkår i kvart enkelt løyve; då ville nivået vere lokalt_skjonn. Vurdert som generell regel fordi han gjeld eit angitt område og alle jegerar der.",
    "kilde": "rettingsrunden"
   },
   {
@@ -5033,6 +5042,31 @@
    "tema": "Skjemakobling",
    "tekst": "Uklare namn som står uendra: «avgangselever med sterk nedsatt funksjonsevne» (ITO vs. inntak/fortrinnsrett), «minoritetsspråklig som søker vgo» (innføring vs. inntak), «refusjon av reisepenger og periodekort» (kollektiv vs. skoleskyss), «helseerklæring BUPA», «elevavtale – leieavtale», «oppfølgingsavtale» (inntak vs. OT), «avklaringsskjema skole/bedrift», «fundament» (Vestfold).",
    "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Tilskudd til kulturminner (tette tak, verneverdige kulturminner): hvis ordningen også gjelder fredete kulturminner i privat eie, er fk:kml-tilskudd-freda riktig. Fylkeskommunale ordninger for verneverdige, ikke fredete kulturminner har ingen master. Tilskudd til kulturarv, kystkultur og uthavner og drift av kulturminnevern (klyngene 56, 100, 359, 391, 400) er beholdt som fk-t:kultur fordi de gjelder prosjekter og organisasjoner, ikke istandsetting av fredete objekter.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Brukt asfalt og betong: tildelingen er flyttet fra sf:forurensning-tillatelse til sf:avfallsanlegg fordi massene er avfall. Begge mastere bygger på forurensningsloven § 11, så grensen bør ligge fast i fasiten. Rene jord- og steinmasser (deponi) er beholdt under sf:forurensning-tillatelse.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Permisjon (klynge 44, nettskolen, fk:vgo-inntak, og klynge 544, fk:vaksne-vgo): ingen bestemmelse om permisjon i vidaregåande opplæring er funnet i korpuset. Begge er beholdt, men koblingen er svak.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Erasmus+ og læretid i Europa (fk:laerekontrakt) og veiledning i bedrift (fk:laerebedrift): korpuset har ingen hjemmel for læretid i utlandet. Tildelingene er beholdt som handlinger i læreforholdet.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Skjemakobling",
+   "tekst": "Kollektiv: «kontaktskjema – billettkontroll og gebyr» og «refusjon av reisepenger og periodekort» er beholdt under fk:kollektiv. Kontrollgebyr og refusjon er strengt tatt privatrettslige kundeforhold under transportavtalen, ikke vedtak etter yrkestransportlova § 22.",
+   "kilde": "rettingsrunden"
   }
  ],
  "teller": {
@@ -5046,12 +5080,12 @@
   "ikke_mastere": 7,
   "sentraliserte": 0,
   "hjemmel_usikker": 1,
-  "mastere_uten_skjema": 14,
+  "mastere_uten_skjema": 15,
   "per_niva": {
    "lokal_forskrift_pakrevd": 2,
-   "lokal_forskrift_mulig": 7,
-   "nasjonalt_lik": 26,
-   "lokalt_skjonn": 20
+   "lokal_forskrift_mulig": 10,
+   "nasjonalt_lik": 28,
+   "lokalt_skjonn": 15
   },
   "per_myndighetskilde": {
    "lov_direkte": 38,
@@ -5060,12 +5094,12 @@
   },
   "skjema_i_kilden": 646,
   "skjemarader_i_rapporten": 655,
-  "skjema_til_master": 312,
-  "skjema_til_tillegg": 155,
+  "skjema_til_master": 298,
+  "skjema_til_tillegg": 152,
   "skjema_til_klage": 0,
-  "skjema_ikke_tjeneste": 177,
+  "skjema_ikke_tjeneste": 179,
   "skjema_feil_gruppe": 4,
-  "skjema_ikke_plassert": 2,
+  "skjema_ikke_plassert": 17,
   "skjema_med_flere_mal": 4,
   "enheter_med_skjema": 11
  }
