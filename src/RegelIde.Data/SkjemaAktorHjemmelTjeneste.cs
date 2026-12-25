@@ -743,7 +743,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
     private async Task<SkjemaResultat> ResultatFraRegelAsync(SkjemaInn s, SkjemaRegel regel, SkjemaKildeKonfig kk, Lovregister lovreg, Nodelager noder,
         Aktoroppslag ao, Stottelager stotte, Guid? klasseId, string nokkel, List<string> hull, CancellationToken ct)
     {
-        var (aktorer, erUtgiver, uloestAktor) = LosAktor(s, regel.Ansvarlig, kk, ao);
+        var (aktorer, erUtgiver, uloestAktor) = LosAktor(s, regel.Ansvarlig, kk, ao, fraRegel: true);
         var hjemler = new List<SkjemaHjemmelUt>();
         foreach (var h in regel.Hjemler)
         {
@@ -775,16 +775,21 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
     }
 
     /// <summary>Den ansvarlige som aktører: utgiverne (én per handling) når forslaget er utgiveren, ellers aktøren eller klassen navnet peker på.
-    /// Uløst navn gir tom liste og navnet tilbake.</summary>
-    internal static (List<SkjemaAktorUt> Aktorer, bool ErUtgiver, string? Uloest) LosAktor(SkjemaInn s, string? ansvarlig, SkjemaKildeKonfig kk, Aktoroppslag ao)
+    /// Uløst navn gir tom liste og navnet tilbake.
+    /// <para>[Endret, avgjørelsesrunden 2026-12-26] <paramref name="fraRegel"/>: en regel som navngir én bestemt aktør som ikke er blant utgiverne
+    /// («Statsforvalteren i Rogaland» for et skjema alle embetene publiserer), binder den aktøren. Utgiverformene («statsforvalteren …») gjør den
+    /// ikke til utgiveren. KI-svarene vurderes som før.</para></summary>
+    internal static (List<SkjemaAktorUt> Aktorer, bool ErUtgiver, string? Uloest) LosAktor(SkjemaInn s, string? ansvarlig, SkjemaKildeKonfig kk, Aktoroppslag ao,
+        bool fraRegel = false)
     {
         var a = (ansvarlig ?? "").Trim();
         var treff = a.Length == 0 ? null : ao.Finn(a);
+        var navngittAnnen = fraRegel && treff is { } tr && tr.Utfall == Skjemakoblinger.UtfallAktor && s.Utgivere.All(u => u.VirksomhetId != tr.Id);
         // Er utgiveren en klasse (kilde 4: eieren i Altinn er «Kommunene» eller Statsforvalterens fellestjenester), er klassen selv utgiveren.
-        var erUtgiver = a.Length == 0 || a.Equals("utgiver", StringComparison.OrdinalIgnoreCase)
+        var erUtgiver = !navngittAnnen && (a.Length == 0 || a.Equals("utgiver", StringComparison.OrdinalIgnoreCase)
                         || kk.Utgiverformer.Any(f => a.StartsWith(f, StringComparison.OrdinalIgnoreCase))
                         || s.Utgivere.Any(u => u.Navn.Equals(a, StringComparison.OrdinalIgnoreCase))
-                        || (treff is { } tk && s.Utgivere.Any(u => u.Utfall == Skjemakoblinger.UtfallKlasse && u.VirksomhetId == tk.Id));
+                        || (treff is { } tk && s.Utgivere.Any(u => u.Utfall == Skjemakoblinger.UtfallKlasse && u.VirksomhetId == tk.Id)));
         if (erUtgiver)
             return (s.Utgivere.Select(u => new SkjemaAktorUt(u.Utfall, u.VirksomhetId, u.Navn, u.Orgnr, u.HandlingId)).ToList(), true, null);
         if (treff is null) return ([], false, a);

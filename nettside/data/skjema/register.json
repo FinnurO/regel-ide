@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-skjemakobling.py fra data/fasit/skjema/ (rapportene, uklarhetene) og data/fasit/presisjon.json",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2026-12-25",
+ "eksportert": "2026-12-26",
  "terskel": "Aktøren er sikker når den er utgiveren og kontrollen mot lovteksten ikke sier at kompetansen ligger hos en annen, og KI-ens konfidens er høy eller middels (eller kontrollen sier ja eller delegert); en annen aktør enn utgiveren krever at den finnes i katalogen, at kontrollen sier ja og at konfidensen er høy. Målt av juristagenten: 0,95 for statsforvalterne og 0,94 for fylkeskommunene. Hjemmelen fra KI er aldri sikker: juristagenten fant bare 0,58 (statsforvalterne) og 0,42 (fylkeskommunene) riktige blant de beste KI-forslagene, også etter kontrollen mot lovteksten. Hjemmelen er sikker bare når den kommer fra regellaget: reglene juristagenten har gitt eller bekreftet (regler-jurist.json), med bestemmelsen funnet i korpuset. Alt annet står som usikkert, med forslaget og grunnen.",
  "kilder": [
   {
@@ -146,11 +146,11 @@
    "fil": "skjema/altinn_skjemaoversikt.json",
    "skjema": 651,
    "duplikater_fjernet": 0,
-   "koblet": 77,
-   "aktor": 541,
+   "koblet": 78,
+   "aktor": 540,
    "usikker": 33,
    "aktor_sikker": 618,
-   "hjemmel_sikker": 77,
+   "hjemmel_sikker": 78,
    "presisjon": {
     "aktor": {
      "riktige": 46,
@@ -528,7 +528,7 @@
      "tekst": "Myndigheten skal komme fra loven og delegeringen, ikke fra hvem som eier eller drifter skjemaet."
     }
    ],
-   "avgjort": "Utgiveren står når juristagenten godtar den, ellers embetet juristagenten oppga."
+   "avgjort": "Utgiveren står når juristagenten godtar den, ellers embetet juristagenten oppga. [LØST i avgjørelsesrunden 2026-12-26, #AVG-PR] En regel som navngir ett bestemt embete, binder det embetet også når navnet starter som utgiverformen («statsforvalteren …»). Petroleums- og dykkerleger: Statsforvalteren i Rogaland (helsekravforskriften § 7 andre ledd, delegering fra Helsedirektoratet, IS-1879 kap. 4.1). Digital gravferdsmelding: Statsforvalteren i Vestfold og Telemark, ikke embetene som publiserer skjemaet. Begge juristagentene var enige."
   },
   {
    "id": "u17-utkast-uten-paragrafer",
@@ -831,7 +831,7 @@
      "tekst": "REK og Norges sjømatråd er reelle myndigheter med vedtakskompetanse. De skal stå som hull i katalogen, ikke forsvinne. Driftsleverandørene (IKT Agder IKS, KS Digitale fellestjenester, Novari IKS) er derimot ikke myndigheter: skjemaene deres hører til klassen kommune eller fylkeskommune."
     }
    ],
-   "avgjort": "Juristen fikk medhold. IKT Agder (skjenkebevilling) og KS Digitale fellestjenester (ledsagerbevis) gir klassen kommune, og Novari (drosjeløyve, drosjesentral) gir klassen fylkeskommune. Kjernejournal-prøven er bundet til Helsedirektoratet. Dataansvaret ligger der etter kjernejournalforskriften § 2, og Helsedirektoratet er etterfølgeren til Direktoratet for e-helse i Forvaltningsdatabasen. Fem skjema står igjen som hull. Sysselmannen (nå Sysselmesteren), Pensjonstrygden for sjømenn (nå Maritim pensjonskasse), Høyesterett og Høgskulen på Vestlandet er løst gjennom Forvaltningsdatabasen. Der brukes bare registrerte navneendringer, ikke fusjon eller fisjon. [Aktørrunden 2026-12-24, docs/40 §11] Statsforvalterne i Rogaland, Vestland og Møre og Romsdal fantes, men bare med nynorsk navneform. De får bokmålsformen korpuset bruker. Norsk helsenett SF og Norges sjømatråd AS legges inn fordi en lov nevner dem, og REK blir en klasse. De fem skjemaene blir handlinger. Statsforvalteren i Rogaland som godkjenner petroleums- og dykkerleger står ikke i korpuset: § 7 sier Helsedirektoratet eller den det bemyndiger."
+   "avgjort": "Juristen fikk medhold. IKT Agder (skjenkebevilling) og KS Digitale fellestjenester (ledsagerbevis) gir klassen kommune, og Novari (drosjeløyve, drosjesentral) gir klassen fylkeskommune. Kjernejournal-prøven er bundet til Helsedirektoratet. Dataansvaret ligger der etter kjernejournalforskriften § 2, og Helsedirektoratet er etterfølgeren til Direktoratet for e-helse i Forvaltningsdatabasen. Fem skjema står igjen som hull. Sysselmannen (nå Sysselmesteren), Pensjonstrygden for sjømenn (nå Maritim pensjonskasse), Høyesterett og Høgskulen på Vestlandet er løst gjennom Forvaltningsdatabasen. Der brukes bare registrerte navneendringer, ikke fusjon eller fisjon. [Aktørrunden 2026-12-24, docs/40 §11] Statsforvalterne i Rogaland, Vestland og Møre og Romsdal fantes, men bare med nynorsk navneform. De får bokmålsformen korpuset bruker. Norsk helsenett SF og Norges sjømatråd AS legges inn fordi en lov nevner dem, og REK blir en klasse. De fem skjemaene blir handlinger. Statsforvalteren i Rogaland som godkjenner petroleums- og dykkerleger står ikke i korpuset: § 7 sier Helsedirektoratet eller den det bemyndiger. [LØST for petroleumslegene i avgjørelsesrunden 2026-12-26, #AVG-PR] Helsedirektoratets veileder IS-1879 (kap. 4.1) sier at Statsforvalteren i Rogaland godkjenner petroleums- og dykkerleger etter delegasjon fra Helsedirektoratet. Altinn-skjemaet og de ni radene fra statsforvalterne er koblet til Statsforvalteren i Rogaland med hjemmel i § 7 andre ledd (regelen avg-petroleumslege)."
   },
   {
    "id": "k4-03-appeier-er-ikke-vedtaksorgan",
@@ -1104,6 +1104,51 @@
     }
    ],
    "avgjort": "Løst i #611. En ny kjøring uten kiKall gir 0 oppdaterte rader, også når den konfigurerte modellen er endret (SkjemakoblingModellproveniensTests)."
+  },
+  {
+   "id": "av-01-petroleumslege",
+   "type": "modell",
+   "tittel": "Hvem godkjenner petroleums- og dykkerleger?",
+   "beskrivelse": "Skjemaet «Petroleumslege og dykkerlege» publiseres av alle ni statsforvalterembeter og står i Altinn under Statsforvaltarens fellestenester. Det var koblet til alle ni embeter med hele § 7 som hjemmel, og i Altinn-oversikten til klassen statsforvalter. Helsekravforskriften § 7 andre ledd: «Godkjenning som petroleumslege og dykkerlege gis av Helsedirektoratet eller den det bemyndiger.»",
+   "eksempler": [
+    "Petroleumslege og dykkerlege (statsforvalterne, 9 rader)",
+    "Petroleumslege/dykkerlege – søknad om godkjenning (Altinn)"
+   ],
+   "argumenter": [
+    {
+     "side": "modellen",
+     "tekst": "Helsedirektoratets veileder IS-1879 kap. 4.1 (https://www.helsedirektoratet.no/veiledere/helsekrav-for-arbeidstakere-pa-petroleumsfeltet): godkjenningen gis av Statsforvalteren i Rogaland etter delegasjon fra Helsedirektoratet. Ett embete, landsdekkende oppgave."
+    },
+    {
+     "side": "juristagent A",
+     "tekst": "Enig. Også Helse Bergens kurssider for petroleumsleger viser søknaden til Statsforvalteren i Rogaland. Selve delegeringsvedtaket er ikke funnet; kilden er veilederen, ikke forskriften."
+    },
+    {
+     "side": "juristagent B",
+     "tekst": "Enig. At ni embeter publiserer skjemaet og fellestenestene drifter appen, gir dem ingen myndighet. Delegeringen er bare dokumentert indirekte (veileder fra 2015)."
+    }
+   ],
+   "avgjort": "[AVGJORT 2026-12-26, #AVG-PR] Statsforvalteren i Rogaland, hjemmel helsekravforskriften § 7 andre ledd (regelen avg-petroleumslege i skjemakobling.json, for statsforvalter_tjeneste, altinn_skjemaoversikt og altinn_ressurs). Åpent: selve delegeringsvedtaket er ikke funnet, og godkjenningen etter § 7 har ingen statsforvaltermaster ennå (docs/42 §9)."
+  },
+  {
+   "id": "av-02-gravferdsmelding-kilde",
+   "type": "data",
+   "tittel": "Digital gravferdsmelding: kilden for embetet og hjemmelen for tilknytningsavtalen",
+   "beskrivelse": "Juristregelen jurist-st077 binder «Avtale om tilknyting til Digital Gravferdsmelding» til Statsforvalteren i Vestfold og Telemark med gravplassloven § 25 første ledd. Begge juristagentene godtok embetet, men påpekte at loven bare sier «Statsforvalteren».",
+   "eksempler": [
+    "Avtale om tilknyting til Digital Gravferdsmelding"
+   ],
+   "argumenter": [
+    {
+     "side": "juristagent A",
+     "tekst": "Embetet følger av departementets tildeling av tjenesteeieransvaret (https://www.digdir.no/sammenhengende-tjenester/unikt-samarbeid-om-digital-gravferdsmelding/5475). Avtalen er tilrettelegging, ikke myndighetsutøvelse."
+    },
+    {
+     "side": "juristagent B",
+     "tekst": "Hjemmelen for tilknytningsavtalen er forskrift om Digital gravferdsmelding § 4 første ledd, med gravplassloven § 25 første ledd som lovgrunnlag. Embetet går fram av Altinn-siden og BFDs rundskriv Q-05/2024 (https://www.regjeringen.no/no/dokumenter/rundskendringar-i-gravplassregelverket-forskrift-om-digital-gravferdsmelding-mv/id3047061/). En regel bør bare binde et navngitt embete når navnet har en dokumentert kilde."
+    }
+   ],
+   "avgjort": "[ÅPEN] Embetet er avgjort (Vestfold og Telemark). Kilden for embetet, hjemmelen (forskriften § 4 første ledd) og arten (avtale) føres inn i juristregelen ved neste juristrunde."
   },
   {
    "id": "u-or01-registerhjemmel",

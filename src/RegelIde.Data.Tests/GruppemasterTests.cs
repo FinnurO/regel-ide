@@ -266,7 +266,11 @@ public class GruppemasterTests(EmbeddedPostgresFixture fixture)
         Assert.Equal("Statens vegvesen", veg.Til);
         Assert.Contains("§ 29", veg.Grunn);
         Assert.DoesNotContain(KommunemasterTjeneste.Les(Path.Combine(mappe, Masteroppsett.Fylkeskommune.Fasitfil)).Mastere, m => m.Id == "fk:veg-skilt");
-        Assert.Empty(GruppemasterTjeneste.LesTillegg(Path.Combine(mappe, Masteroppsett.Statsforvalter.Fasitfil)).Flyttede!);
+        // [Endret, avgjørelsesrunden 2026-12-26] Tilleggstypen for landbrukstilskudd kommunen vedtar, er tatt ut av statsforvalteren
+        // (forskrift 2014/1821 § 9 første ledd): kommunen eier tjenesten.
+        var landbruk = Assert.Single(GruppemasterTjeneste.LesTillegg(Path.Combine(mappe, Masteroppsett.Statsforvalter.Fasitfil)).Flyttede!);
+        Assert.Equal("sf-t:landbrukstilskudd", landbruk.Id);
+        Assert.Contains("§ 9", landbruk.Grunn);
     }
 
     /// <summary>

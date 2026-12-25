@@ -55,6 +55,7 @@ G_MENY = "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
 G_VAGEBYR = "Vann- og avløpsgebyr (avlesning, fritak, reduksjon, klage) har ingen master i lista (uklarhet)."
 G_FORSOPLING = "Melding om forsøpling og forurensning (forurensningsloven §§ 28 og 37) har ingen master i lista (uklarhet)."
 G_INGEN = "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+G_KLAGE = "Plikt alle offentlige organer har (klage, innsyn, personvern); ikke en egen kommunemaster."
 
 NAVN_UTELAT = [
     {"navn": r"timelist|timeregistrering|reiseregning|sykefrav|sjukefråv|\bAFP\b|vikarliste|internpost|onboarding|ringevikar|ekstravakt"
@@ -67,6 +68,33 @@ NAVN_UTELAT = [
 ]
 
 DELTE = {
+    # [Ny, avgjørelsesrunden 2026-12-26, #600] Klage er en handling under masteren for vedtaket (docs/41 §4, kornethet). Klynga med generelle
+    # klageskjema var tatt ut i sin helhet; en klage som navngir vedtaket, hører til masteren. Resten er fortsatt tatt ut med samme grunn.
+    "k:klage-enkeltvedtak": delt(
+        r(r"barnehageplass|tildelt plass|tildeling av plass", ["bhg-plass"]),
+        r(r"kvalifiseringsprogram", ["sos-kvp"]),
+        r(r".", [], G_KLAGE),
+    ),
+    # [Ny, avgjørelsesrunden 2026-12-26, #600] Overstyrer DELTE i lag_kommune_mastere.py: et samleskjema for å søke, endre eller si opp plass og
+    # søke redusert betaling gjelder både plassen og betalingen (de to første reglene er nye; resten er som før).
+    "k:barnehage-redusert-betaling": delt(
+        r(r"kulturskol|kulturskule|friplass", ["skole-kulturskole"]),
+        r(r"\bsfo\b|skolefritid", ["skole-sfo-betaling"]),
+        r(r"(?=.*(s(ø|o)kj?e,? (om )?plass|s(ø|o)kj?e, endre|si opp|seie opp))(?=.*kjernetid)",
+          ["bhg-plass", "bhg-redusert-betaling", "bhg-gratis-kjernetid"]),
+        r(r"s(ø|o)kj?e,? (om )?plass|s(ø|o)kj?e, endre|si opp|seie opp", ["bhg-plass", "bhg-redusert-betaling"]),
+        r(r"(?=.*kjernetid)(?=.*(redus|reduksjon|betaling))", ["bhg-redusert-betaling", "bhg-gratis-kjernetid"]),
+        r(r"kjernetid", ["bhg-gratis-kjernetid"]),
+        r(r"redus|reduksjon", ["bhg-redusert-betaling"]),
+        utelat=r"refusjon|oppgjørsskjema|private barnehager",
+        utelat_grunn="Oppgjør og refusjon til private barnehager, ikke søknad fra foreldrene.",
+    ),
+    # [Ny, avgjørelsesrunden 2026-12-26, #600] Klynga er ikke en tjeneste (feil og tips), men tilbakemelding på kommunens tilsynsrapport for en
+    # barnehage er en handling i tilsynet (barnehageloven § 53). Resten står utildelt som før («ikke en tjeneste»).
+    "k:feilmelding-tips": delt(
+        r(r"(?=.*tilsyn)(?=.*barnehag)(?!.*(miljø|helsevern|statsforvalt))", ["bhg-tilsyn"]),
+        r(r".", [], "Melding om feil og tips (drift og vedlikehold)."),
+    ),
     # ------------------------------------------------------------------------------------------------ g1: barnehage og skole
     "k:barnehage-dispensasjon": delt(
         r(r"grunnbemanning", ["bhg-disp-grunnbemanning"]),
@@ -129,6 +157,8 @@ DELTE = {
         r(r"medisin", [], G_SAMTYKKE),
         r(r"godkjenning av barnehagar", ["mhv-skole-bhg"]),
         r(r"betalingsreduksjon|rabatt", ["skole-sfo-betaling"]),
+        # [Ny, avgjørelsesrunden 2026-12-26, #600] Felles foresattportal for barnehage og SFO: søknad om plass i begge.
+        r(r"(?=.*(foresattportal|foreldreportal))(?=.*barnehage)(?=.*(s(ø|o)k|plass))", ["bhg-plass", "@"]),
         r(r"lokal forskrift|høyring|kvalitetsplan|tidsskjema|hva koster|registrering av personell|videreutdanning|henting"
           r"|overføringsskjema|styrket bemanning|slik søker", [], G_SAMTYKKE),
         r(r".", ["@"]),
@@ -828,6 +858,9 @@ UPLASSERT_REGLER = [
     r(r"ledsagerbe(v|b)is", ["tl-ledsagerbevis"]),
     r(r"løyve - hamnelova", ["havn-tiltak"]),
     r(r"tilsyn i barnehage \(kf-250\)", ["bhg-tilsyn"]),
+    # [Ny, avgjørelsesrunden 2026-12-26, #600] Kommunens tilsyn med barnehagene (barnehageloven § 53), ikke miljørettet helsevern.
+    r(r"(?=.*tilsyn)(?=.*barnehag)(?!.*(miljø|helsevern|statsforvalt))", ["bhg-tilsyn"]),
+    r(r"samarbeidsavtale for § ?37", ["bhg-tilrettelegging"]),
     r(r"feie- og tilsynstjenesten - melding|søknad om feiefritak", ["brann-feiing"]),
     r(r"grunnskule for vaksne", ["skole-voksne"]),
     r(r"privat grunnskuleopplæring i heimen", ["skole-heimeopplaering"]),
@@ -840,6 +873,7 @@ UPLASSERT_REGLER = [
 # Uklarhetslista fra skjemarunden (docs/41 §9). Skjemaene det gjelder, står utildelt med grunnen i reglene over, med to unntak fra målingen
 # som er merket «kjent feil».
 U = lambda tema, tekst: {"tema": tema, "tekst": tekst, "kilde": "skjemarunden"}
+A = lambda tema, tekst: {"tema": tema, "tekst": tekst, "kilde": "avgjørelsesrunden 2026-12-26"}
 UKLARHETER = [
     U("Vann- og avløpsgebyr", "Avlesning og registrering av vannmåler, fritak fra vann- og avløpsavgift og gebyrklager hører til gebyret, ikke til "
       "tilknytningen. Ingen master dekker VA-gebyr. Kjent feil fra målingen: «Registrering av vannmåler» står fortsatt på va-tilknytning og "
@@ -853,7 +887,8 @@ UKLARHETER = [
     U("Melding om tiltak unntatt søknadsplikt", "Melding om plassering av et tiltak etter ferdigstillelse (pbl. § 20-5, byggesaksforskriften "
       "§ 4-1) har ingen master. Skjemaene står utildelt."),
     U("Tilsyn og prøver", "Kommunens tilsyn med barnehager og skoler (miljørettet helsevern) og fritak fra nasjonale prøver og kartleggingsprøver "
-      "har ingen master. Skjemaene står utildelt, unntatt tilsyn i barnehage (KF-250), som er koblet til bhg-tilsyn."),
+      "har ingen master. Skjemaene står utildelt, unntatt tilsyn i barnehage (KF-250, og fra avgjørelsesrunden 2026-12-26 navn med tilsyn og "
+      "barnehage uten miljørettet helsevern eller statsforvalteren), som er koblet til bhg-tilsyn (bhl. § 53)."),
     U("Norm om bemanning", "«Norm om bemanning» i barnehagen kan være grunnbemanningen eller pedagognormen; navnet avgjør ikke. Står utildelt."),
     U("Motorferdsel i verneområder", "Søknader etter verneforskriften behandles av verneområdestyret, ikke av kommunen. Står utildelt."),
     U("Samleskjema", "Generelle høringsskjema (ikke bare planer), samleskjema i voksenopplæringen (norsk og samfunnskunnskap eller grunnskole "
@@ -864,4 +899,30 @@ UKLARHETER = [
       "er ikke registrert."),
     U("Tilleggstypene", "Foreldreveiledningskurs står både på tl-familiens-hus og tl-pamelding. Stipend til helsefagstudenter med bindingstid "
       "står på tl-rekruttering, men er rekruttering av framtidige ansatte. Tilskudd til sosiale entreprenører står utildelt (barn og unge?)."),
+    # [Ny, avgjørelsesrunden 2026-12-26, #600] Det som ble avgjort og det som står åpent etter de 37 skjemaforslagene i konflikt (modelleren og
+    # to uavhengige juristagenter; avgjørelsene og svarene står i data/fasit/skjema/avgjorelser/2026-12-26.json).
+    A("Skjemaforslag i konflikt (#600)", "[AVGJORT] De 37 forslagene fra barnehagereglene som pekte mot en annen master: klage på tildelt plass, "
+      "samleskjema for plass og betaling, foresattportaler med søknad om plass, tilsyn med barnehager og samarbeidsavtale om § 37-vedtak er nå "
+      "koblet direkte av kommunereglene (14). Skyss (bhl. § 36 tredje ledd, bhg-skyss), samlesider for plass, testskjema, refusjon til private "
+      "barnehager, tilskudd ved etablering, grunnbemanning (t13, ikke t12), tilsyn med fosterhjem og en prisside gir ikke lenger forslaget, "
+      "som er trukket (20). Tre forslag står og venter på et menneske. Begge juristagentene var enige, unntatt i søskenmoderasjon og tilskudd "
+      "ved etablering (under)."),
+    A("Klage på barnehageplass", "[AVGJORT] Klagen er en handling under bhg-plass. Klageinstansen er kommunens eget klageorgan "
+      "(opptaksforskriften § 8; forvaltningsloven kap. IV–VI gjelder ikke, bhl. § 17 andre ledd), ikke statsforvalteren, så det er ingen "
+      "klagekant til statsforvalteren for opptak."),
+    A("Søskenmoderasjon i barnehage og SFO", "[ÅPEN] «Søknad om søskenmoderasjon for familiar med barn i barnehage og SFO» (Austevoll) har "
+      "forslaget t02 Søskenmoderasjon, som venter på et menneske. Modelleren og den ene juristagenten: t02 er riktig for barnehagedelen "
+      "(forskrift om foreldrebetaling § 3a); SFO-delen er lokal. Den andre juristagenten: § 3a gjelder bare søsken i barnehager i samme "
+      "kommune og gis uten søknad (§ 3d nevner søknad bare for § 3b og § 3c), så skjemaet gjelder trolig en lokal ordning og bør stå "
+      "utildelt; og det er uklart om søskenmoderasjon er en egen vedtakstype eller del av fastsettingen av foreldrebetalingen (§ 5). "
+      "Kommunemasterlista har ingen master for søskenmoderasjon."),
+    A("Tilskudd ved etablering og utvidelse av private barnehager", "[ÅPEN] «Tilskot ved etablering og ved utviding av private barnehagar» "
+      "(Volda) er ikke etableringsgodkjenning (t08), og forslaget er trukket; skjemaet står utildelt. Begge juristagentene avviste "
+      "begrunnelsen «frivillig kommunalt tilskudd». Den ene: trolig t08/bhg-etablering, fordi § 14 første ledd også gjelder endringer i "
+      "godkjenningen og § 19 første ledd gir tilskuddsrett; kontroller innholdet og om skjemaet er utdatert. Den andre: navnet svarer til "
+      "kapitaltilskuddet for ny barnehage eller stor økning i areal (forskrift om tilskudd til private barnehager § 6 andre ledd, jf. bhl. § 19), "
+      "som mangler master."),
+    A("Refusjon til private barnehager", "[ÅPEN] «Refusjon - Redusert foreldrebetaling og gratis kjernetid» er barnehageeierens krav på å "
+      "få moderasjonene dekket av kommunen (forskrift om foreldrebetaling § 3f første ledd), ikke foreldrenes søknad (§ 3d). Forslagene t03 og "
+      "t04 er trukket. Det finnes ingen master for kompensasjonen til barnehageeier."),
 ]

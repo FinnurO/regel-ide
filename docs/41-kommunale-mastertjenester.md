@@ -191,6 +191,29 @@ uten KI; `kommune-mastere/kjoring-testkopi/nivarunde2/`), alle tre kallene som t
 
 Samme rekkefølge mot den delte basen etter fletting; ventet utfall er det samme. Kopien er slettet etter omtrent åtte minutter.
 
+[Ny, avgjørelsesrunden 2026-12-26, #600, #AVG-PR] **De 37 skjemaforslagene i konflikt.** Modelleren og to uavhengige juristagenter avgjorde
+hvert mønster (`data/fasit/skjema/avgjorelser/2026-12-26.json`, med begge svarene og kildene). Reglene er rettet for mønstrene, ikke per
+post: i kommunereglene (`skjemarunde/regler.py`) går klage på tildelt barnehageplass til `bhg-plass` og klage på kvalifiseringsprogram til
+`sos-kvp` (delt klynge `k:klage-enkeltvedtak`; klageinstansen for opptak er kommunens klageorgan, opptaksforskriften § 8), samleskjema for
+plass og betaling får begge masterne, foresattportaler med søknad om plass får `bhg-plass` ved siden av SFO, tilsyn med barnehager går til
+`bhg-tilsyn` (bhl. § 53; ikke miljørettet helsevern eller statsforvalteren), og samarbeidsavtale om § 37-vedtak til `bhg-tilrettelegging`.
+I barnehagereglene (`barnehageloven-skjemaregler.json`) gir skyss (`bhg-skyss`, bhl. § 36 tredje ledd), samlesider for plass, testskjema,
+refusjon og oppgjør med private barnehager (forskrift om foreldrebetaling § 3f), tilskudd ved etablering, grunnbemanning under t12, tilsyn
+med fosterhjem og prissider ikke lenger forslag. Skjemakoblingen (docs/17 §12) trekker nå ventende forslag fra samme regelfil som reglene ikke
+lenger gir (status «Erstattet» med grunnen, `trukket` i rapporten; aldri «Avvist»).
+
+Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-26, API på 5398 uten KI;
+`kommune-mastere/kjoring-testkopi/avgjorelser/`), hvert kall som tørrkjøring, skriving og kontroll:
+1. `POST /api/kommunetjenester/mastere`: 213 uendrede.
+2. `POST /api/kommunetjenester/instanser`: 10 195 tildelt (før 10 181), 4 nye instanser, 18 nye koblinger, 14 ventende skjemaforslag erstattet
+   av direkte kobling; kontroll 0 nye.
+3. `POST /api/fasit/tjenester/skjemakobling?fil=barnehageloven-skjemaregler.json&torrkjoring=false`: 0 nye forslag, 20 trukket; kontroll 0
+   trukket. Tre forslag venter på et menneske: Drammen og Kristiansund (søke plass, t01, riktig etter begge juristagentene) og søskenmoderasjon
+   i Austevoll (t02, juristagentene uenige, se uklarhetene).
+4. Skjemakoblingen for statsforvalterne og Altinn (docs/40 §14), klagekanten k11 og statsforvaltermasterne (docs/42 §9).
+
+Samme rekkefølge mot den delte basen etter fletting; ventet utfall er det samme. Kopien er slettet.
+
 ## 6. Lokale regler fra kommunenes egne nettsider
 
 Biblioteket (forarbeid 2026-12-24, skrapeagent) har 3 881 poster fra 327 kommuner: 1 427 forskrifter, 1 367 gebyrregulativ, 585 vedtekter,
@@ -528,6 +551,9 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - PPT og ITO, og oljeholdig avløp og påslipp, er ikke slått sammen, etter juristens egen anbefaling.
 - Fritak fra opplæringsplikten (`skole-fritak-opplaering`) består ikke test 1 i målingen, men er beholdt etter avgjørelse 8.
 - Begge måleagentene sa at dispensasjon fra grunnbemanningen i barnehage ikke har hjemmel.
+- [Ny, avgjørelsesrunden 2026-12-26] Fem uklarheter med `kilde: avgjørelsesrunden 2026-12-26`: de 37 skjemaforslagene (avgjort), klage på
+  barnehageplass (avgjort), søskenmoderasjon (åpen; juristagentene uenige om t02), tilskudd ved etablering og utvidelse av private barnehager
+  (åpen; hvilken master) og refusjon til private barnehager (åpen; ingen master for § 3f).
 - Gravplassmyndigheten er normalt kirkelig fellesråd; gravskjemaene er ikke koblet.
 - [Ny, prosjekteierens avgjørelse 2026-12-25] 222 instanser hadde bare IKS-avvik og blir stående uten gjeldende avvik og uten skjema etter
   importen (i alt 338 med de 116 fra før). De slettes ikke (importen sletter aldri), og visningen viser dem som instans uten avvik. Om de
