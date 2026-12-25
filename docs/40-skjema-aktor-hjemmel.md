@@ -363,4 +363,4 @@ https://forvaltningsdatabasen.sikt.no/
   ga 0 nye og 0 oppdaterte. Første kjøring oppdaterte også 474 og 434 rader. Det er KI-svarene fra §10 som ligger i repoet, ikke denne runden.
 - `tagging/alle-lag`: 56 nye tagger, alle for disse aktørene: 25 for Sjømatrådet, 18 for Norsk helsenett SF, 11 for Statsforvalteren i
   Rogaland og 2 for REK-klassen. Andre kjøring ga 0. Vestland og Møre og Romsdal har bare forekomsten kallsettet tagget. REK-klassen tagges bare
-  i flertall. Entallsformen «den regionale komiteen …» står i 80 noder og tagges ikke.
+  i flertall. Entallsformen «den regionale komiteen …» tagges ikke.
