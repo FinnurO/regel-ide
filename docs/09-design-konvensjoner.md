@@ -1921,3 +1921,27 @@ egen variant.
   med hjemmelen i metateksten. På nettsiden er telleren «medlemmer i gruppen», velgeren har alle medlemmene, også de uten skjema, og et
   ekstra medlem har samme merke og grunnen med lenke til hjemmelen. Et skjema hos et embete en
   sentralisert oppgave ikke er lagt til, står for seg under «Publisert, men oppgaven er lagt til et annet embete».
+
+## 70. Arbeidssiden: hva vi gjør, og hvorfor (2026-12-25)
+
+[Ny, arbeidssiden 2026-12-25] `nettside/arbeid/` viser arbeidet åpent, fordi prosjekteieren vil at «alle kan se hva vi gjør». Data:
+`data/arbeid/` (se datakontrakten). Loggen bygges av `nettside/tools/eksporter-arbeidslogg.py`; beslutningene, spørsmålene og det som pågår, er
+håndskrevne filer.
+- **Fire deler i fast rekkefølge:** «Hva som er gjort», «Beslutninger», «Åpne spørsmål» og «Pågår nå», med hopplenker og antall øverst. Over
+  hopplenkene står terskelen i klartekst (`purpose-box`) og at juristagentene er KI.
+- **Loggen** er en tabell med Dato | Endringen | Målt presisjon, nyeste først. PR-nummeret og tittelen lenker til PR-en på GitHub, så kommer én
+  setning om hva den gjør, og område og kategori som metatekst. Hver måling er én linje: hva som er målt, presisjonen med Wilson 95 % og k av n,
+  og pillen «holder terskelen» (`success`) eller «under terskelen» (`warning`). `title` har hvem som målte, datoen, regelen og kilden.
+- **Tall med to desimaler, tre når avrundingen ville krysset grensen.** 54 av 60 har nedre grense 0,7985; det står «0,799», ikke «0,80», fordi
+  «0,80» ville sett ut som at terskelen holder.
+- **Ingen gjettet setning.** En flettet PR uten merknad står med tittel og lenke og pillen «Ikke beskrevet ennå» (`neutral`). En PR uten måling
+  har grunnen som metatekst («Ikke målt. …»), ikke en tom celle. PR-er som ikke endrer data eller metode (verktøy, tester, ny eksport), står i en
+  lukket `details` under tabellen med grunnen.
+- **Beslutninger og spørsmål er kort** (`kort-liste`). Overskriften er beslutningen eller spørsmålets tittel. Metalinjen har pillen «Tatt av
+  prosjekteieren» eller «Tatt av modelleringen (KI-agent og juristagent)», begge `neutral`: teksten skiller dem, og ingen farge får en ny
+  betydning. Kildene lenker til dokumentet på GitHub, og PR-ene til PR-en. Et åpent spørsmål har «Venter på prosjekteieren» (`neutral`), og et
+  arbeid som pågår, har «Pågår» (`neutral`) og startdatoen. Hvert kort har id-en som anker (`#b-…`, `#s-…`, `#p-…`).
+- **Ingen personnavn, e-postadresser eller interne id-er.** Beslutningstakerne heter bare «prosjekteieren» og «modelleringen (KI-agent og
+  juristagent)». Skriptet stopper uten å skrive hvis det finner et navn, en e-postadresse eller en UUID i de fire filene.
+- **Ikke i hovedmenyen ennå.** Siden lenkes fra «Siste nytt» på forsiden. Hovedmenyen står i hver side, og den ble ikke endret i samme runde fordi
+  flere andre endret nettsiden samtidig.
