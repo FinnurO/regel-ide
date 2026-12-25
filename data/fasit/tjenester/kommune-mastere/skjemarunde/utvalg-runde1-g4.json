@@ -1,0 +1,1512 @@
+{
+ "fro": 20261229,
+ "gruppe": "g4",
+ "n": 93,
+ "utvalg": [
+  {
+   "id": "39d09912-c5b2-416a-9c86-c06b43876f14",
+   "skjemanavn": "Omsetningsoppgave for alkohol (KF-134)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=233&externalId=5028&languageCode=nb",
+   "kommune": "MELHUS KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "4f6dea9f-5287-46cf-b339-315e8ed3a1ad",
+   "skjemanavn": "Omsetningsoppgave for alkoholholdig drikk",
+   "url": "https://skjema.tvedestrand.kommune.no/skjema/TVE0026/Omsetningsoppgave_for_alkoholholdig_drikk",
+   "kommune": "TVEDESTRAND KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "511acff1-83ad-427e-993e-81463cee147c",
+   "skjemanavn": "Omsetningsoppgave for alkohol",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=233&externalId=1866",
+   "kommune": "HADSEL KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "645da3e1-9ad0-4578-b001-b9d215f62add",
+   "skjemanavn": "Omsetningsoppgave for alkohol",
+   "url": "https://www.sunndal.kommune.no/Handlers/Skjema.ashx?skjemaid=87&MId1=709",
+   "kommune": "SUNNDAL KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "9e3252f6-d7ac-4eef-b88a-1cbe82e72f40",
+   "skjemanavn": "Omsetningsoppgave for alkohol",
+   "url": "https://dialog.modum.kommune.no/dialogue/MKO-81",
+   "kommune": "MODUM KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d1942354-7361-4f95-8751-0601e933e077",
+   "skjemanavn": "Omsetningsoppgåve for alkohol",
+   "url": "https://dialog.oygarden.kommune.no/dialogue/OKO-57",
+   "kommune": "ØYGARDEN KOMMUNE",
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "regel": "klynge:k:alkohol-omsetningsoppgave",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6773d52d-80be-439c-a412-3cbc330d658f",
+   "skjemanavn": "Bevilling - melding om endringer",
+   "url": "https://skjema.no/gol/702441",
+   "kommune": "GOL KOMMUNE",
+   "klynge": "k:bevilling-endring",
+   "regel": "klynge:k:bevilling-endring",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "edb9281d-5523-4fff-8eb1-919970ab3adb",
+   "skjemanavn": "Bevilling - melding om endringer",
+   "url": "https://skjema.no/hitra/702441",
+   "kommune": "HITRA KOMMUNE",
+   "klynge": "k:bevilling-endring",
+   "regel": "klynge:k:bevilling-endring",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "3fa7d08f-4c35-4729-a582-286ce22687e6",
+   "skjemanavn": "Endring av salgs-/skjenkebevilling, styrer/stedfortreder/daglig leder",
+   "url": "https://dialog.levanger.kommune.no/dialogue/LEK-102",
+   "kommune": "LEVANGER KOMMUNE",
+   "klynge": "k:bevilling-styrer-stedfortreder",
+   "regel": "klynge:k:bevilling-styrer-stedfortreder",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8360f167-82fe-4999-adde-34881df37a9e",
+   "skjemanavn": "Ditt skreddersydde bibliotek",
+   "url": "https://skjema.no/sarpsborg/3003_28",
+   "kommune": "SARPSBORG KOMMUNE",
+   "klynge": "k:bibliotek",
+   "regel": "klynge:k:bibliotek",
+   "tildelt": [
+    {
+     "id": "bibliotek",
+     "tittel": "Folkebibliotek",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "490622ab-0732-4bb5-a559-1c5b916aa620",
+   "skjemanavn": "Eigenfråsegn om konsesjonsfridom ved kjøp av fast eigedom",
+   "url": "https://www.landbruksdirektoratet.no/nb/filarkiv/skjema/LDIR-360_N_Eigenfr%C3%A5segn%20om%20konsesjonsfridom%20ved%20tileigning_kj%C3%B8p%20av%20fast%20eigedom%20mv..pdf",
+   "kommune": "TOKKE KOMMUNE",
+   "klynge": "k:boplikt-konsesjon",
+   "regel": "klynge:k:boplikt-konsesjon",
+   "tildelt": [
+    {
+     "id": "lb-konsesjon",
+     "tittel": "Konsesjon og boplikt",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f50d3550-b6fc-482e-ad1a-cfaa497fe434",
+   "skjemanavn": "Søknad om godkjenning av deling av driftseining etter jordlova",
+   "url": "https://dialog.kinn.kommune.no/dialogue/KKO-29",
+   "kommune": "KINN KOMMUNE",
+   "klynge": "k:deling-landbruk",
+   "regel": "klynge:k:deling-landbruk",
+   "tildelt": [
+    {
+     "id": "lb-deling",
+     "tittel": "Deling av landbrukseiendom",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b592eff6-c16d-411c-9345-286dec0e1e10",
+   "skjemanavn": "Driveplikt - søknad om fritak",
+   "url": "https://skjema.no/fitjar/700941",
+   "kommune": "FITJAR KOMMUNE",
+   "klynge": "k:driveplikt-fritak",
+   "regel": "klynge:k:driveplikt-fritak",
+   "tildelt": [
+    {
+     "id": "lb-driveplikt",
+     "tittel": "Fritak fra driveplikt",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "03af63c7-5f18-45da-a7e7-3f90b7fea510",
+   "skjemanavn": "Eiendomsskatt - nedsettelse, utsettelse eller ettergivelse av eiendomsskatt av rimelighetshensyn",
+   "url": "https://skjema.no/loppa/700584",
+   "kommune": "LOPPA KOMMUNE",
+   "klynge": "k:eiendomsskatt-ettergivelse",
+   "regel": "klynge:k:eiendomsskatt-ettergivelse",
+   "tildelt": [
+    {
+     "id": "eskatt-ettergivelse",
+     "tittel": "Nedsettelse eller ettergivelse av eiendomsskatt",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "55008cae-9f83-404d-a97d-0aaa726690ed",
+   "skjemanavn": "Søknad om fritak for eiendomsskatt",
+   "url": "https://dialog.eidsvoll.kommune.no/dialogue/EKO-75",
+   "kommune": "EIDSVOLL KOMMUNE",
+   "klynge": "k:eiendomsskatt-fritak",
+   "regel": "klynge:k:eiendomsskatt-fritak",
+   "tildelt": [
+    {
+     "id": "eskatt-fritak",
+     "tittel": "Fritak for eiendomsskatt",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "eb4a1674-67a3-45e4-b9ca-23740f0c50ad",
+   "skjemanavn": "Klage på eiendomsskatt",
+   "url": "https://dialog.rauma.kommune.no/dialogue/RKO-13",
+   "kommune": "RAUMA KOMMUNE",
+   "klynge": "k:eiendomsskatt-klage",
+   "regel": "klynge:k:eiendomsskatt-klage",
+   "tildelt": [
+    {
+     "id": "eskatt-klage",
+     "tittel": "Klage på eiendomsskatt og omtaksering",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "e39ff01f-e66a-4ef8-a994-115d954bde62",
+   "skjemanavn": "Søknad om tillatelse til spredning av husdyrgjødsel på eng uten nedmolding utenom tillatt periode i Sør-Fron kommune",
+   "url": "https://dialog.sor-fron.kommune.no/dialogue/SFK-31",
+   "kommune": "SØR-FRON KOMMUNE",
+   "klynge": "k:husdyrgjodsel",
+   "regel": "klynge:k:husdyrgjodsel",
+   "tildelt": [
+    {
+     "id": "gjodsel",
+     "tittel": "Husdyrgjødsel: spredeareal og unntak",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "176d1e39-e9f2-4190-817b-52ac3b090157",
+   "skjemanavn": "Kunnskapsprøve/etablerarprøve - oppmelding",
+   "url": "https://skjema.hareid.kommune.no/skjema/HAR124/Kunnskapsprveetablerarprve__oppmelding",
+   "kommune": "HAREID KOMMUNE",
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "regel": "delt:k:kunnskapsprove-etablererprove:0+1",
+   "tildelt": [
+    {
+     "id": "alk-kunnskapsprove",
+     "tittel": "Kunnskapsprøven etter alkoholloven",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "serv-etablererprove",
+     "tittel": "Etablererprøven for serveringsvirksomhet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "47eb22ad-ca5d-4ab5-8f24-2da8dea48ef5",
+   "skjemanavn": "Kunnskapsprøve/etablerarprøve - oppmelding",
+   "url": "https://skjema.sande.kommune.no/skjema/SAN021/Kunnskapsprveetablerarprve__oppmelding",
+   "kommune": "SANDE KOMMUNE",
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "regel": "delt:k:kunnskapsprove-etablererprove:0+1",
+   "tildelt": [
+    {
+     "id": "alk-kunnskapsprove",
+     "tittel": "Kunnskapsprøven etter alkoholloven",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "serv-etablererprove",
+     "tittel": "Etablererprøven for serveringsvirksomhet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6aeeebd6-850c-4694-8616-21ce2c001aad",
+   "skjemanavn": "Etablererprøven - påmelding",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=1768&externalId=3301",
+   "kommune": "DRAMMEN KOMMUNE",
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "regel": "delt:k:kunnskapsprove-etablererprove:1",
+   "tildelt": [
+    {
+     "id": "serv-etablererprove",
+     "tittel": "Etablererprøven for serveringsvirksomhet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "83afd89d-deca-4fef-bb6d-138f90c570d1",
+   "skjemanavn": "Etablererprøven for serveringsvirksomhet - Påmelding",
+   "url": "https://skjema.lillesand.kommune.no/skjema/LKO062/Etablererprven_for_serveringsvirksomhet__Pmelding",
+   "kommune": "LILLESAND KOMMUNE",
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "regel": "delt:k:kunnskapsprove-etablererprove:1",
+   "tildelt": [
+    {
+     "id": "serv-etablererprove",
+     "tittel": "Etablererprøven for serveringsvirksomhet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a664093c-7498-48f6-9517-fcd46b555ea3",
+   "skjemanavn": "Kunnskapsprøven/etablererprøven - oppmelding",
+   "url": "https://skjema.no/lom/702439",
+   "kommune": "LOM KOMMUNE",
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "regel": "delt:k:kunnskapsprove-etablererprove:0+1",
+   "tildelt": [
+    {
+     "id": "alk-kunnskapsprove",
+     "tittel": "Kunnskapsprøven etter alkoholloven",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "serv-etablererprove",
+     "tittel": "Etablererprøven for serveringsvirksomhet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b958adf9-95c3-4bfe-829f-dce9279fd2c5",
+   "skjemanavn": "Søknad om kunnskapsprøve/etablererprøve",
+   "url": "https://dialog.sykkylven.kommune.no/dialogue/SYK-86",
+   "kommune": "SYKKYLVEN KOMMUNE",
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "regel": "delt:k:kunnskapsprove-etablererprove:0+1",
+   "tildelt": [
+    {
+     "id": "alk-kunnskapsprove",
+     "tittel": "Kunnskapsprøven etter alkoholloven",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "serv-etablererprove",
+     "tittel": "Etablererprøven for serveringsvirksomhet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d97c6edd-ae76-437b-adae-7d879ee3a5b6",
+   "skjemanavn": "Kunnskapsprøve om alkoholloven - Påmelding",
+   "url": "https://skjema.lillesand.kommune.no/skjema/LKO063/Kunnskapsprve_om_alkoholloven__Pmelding",
+   "kommune": "LILLESAND KOMMUNE",
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "regel": "delt:k:kunnskapsprove-etablererprove:0",
+   "tildelt": [
+    {
+     "id": "alk-kunnskapsprove",
+     "tittel": "Kunnskapsprøven etter alkoholloven",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ff9ec138-b73e-4b6a-9816-e8dd0846adef",
+   "skjemanavn": "Kunnskapsprøve alkoholloven og/eller serveringsloven",
+   "url": "https://dialog.sor-varanger.kommune.no/dialogue/SKO-5",
+   "kommune": "SØR-VARANGER KOMMUNE",
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "regel": "delt:k:kunnskapsprove-etablererprove:0",
+   "tildelt": [
+    {
+     "id": "alk-kunnskapsprove",
+     "tittel": "Kunnskapsprøven etter alkoholloven",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "03d61675-2c6e-483c-87f8-d169c5d61eb6",
+   "skjemanavn": "Spesielle miljøtiltak i jordbruket (SMIL)",
+   "url": "https://info.altinn.no/nn/skjemaoversikt/landbruksdirektoratet/tilskudd-til-spesielle-miljotiltak-i-jordbruket-smil/",
+   "kommune": "MODALEN KOMMUNE",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:0",
+   "tildelt": [
+    {
+     "id": "lb-smil",
+     "tittel": "Tilskudd til spesielle miljøtiltak i jordbruket (SMIL)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "03e5b20a-a405-47cc-8275-bd18a653a3c2",
+   "skjemanavn": "Regionalt miljøtilskudd",
+   "url": "https://skjema.lund.kommune.no/skjema/LUN038/Regionalt_miljtilskudd",
+   "kommune": "LUND KOMMUNE",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:5",
+   "tildelt": [
+    {
+     "id": "lb-rmp",
+     "tittel": "Regionale miljøtilskudd i jordbruket (RMP)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "08979d5d-3335-44c3-8099-3cf094e20128",
+   "skjemanavn": "Søknad produksjonstilskudd",
+   "url": "https://www.landbruksdirektoratet.no/nb/jordbruk/ordninger-for-jordbruk/produksjonstilskudd-og-avlosertilskudd-i-jordbruket",
+   "kommune": "HADSEL KOMMUNE",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:3",
+   "tildelt": [
+    {
+     "id": "lb-produksjonstilskudd",
+     "tittel": "Produksjonstilskudd og avløsertilskudd",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "43debf17-6170-4816-ade2-e6b15fc31c98",
+   "skjemanavn": "Søknad om SMIL-midler",
+   "url": "https://www.altinn.no/skjemaoversikt/landbruksdirektoratet/tilskudd-til-spesielle-miljotiltak-i-jordbruket-smil/",
+   "kommune": "LYNGEN KOMMUNE IVGU SUOHKAN YYKEÄN KUNTA",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:0",
+   "tildelt": [
+    {
+     "id": "lb-smil",
+     "tittel": "Tilskudd til spesielle miljøtiltak i jordbruket (SMIL)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "5c3ad1d5-3823-42e5-9b67-dae6b3e11ec6",
+   "skjemanavn": "Produksjonstilskot og avløysartilskot i jordbruket",
+   "url": "https://info.altinn.no/skjemaoversikt/landbruksdirektoratet/produksjonstilskudd-og-avlosertilskudd-i-jordbruket/",
+   "kommune": "MODALEN KOMMUNE",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:3",
+   "tildelt": [
+    {
+     "id": "lb-produksjonstilskudd",
+     "tittel": "Produksjonstilskudd og avløsertilskudd",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "9036b2e1-bcf5-457e-9cf7-cf38fbbdd34f",
+   "skjemanavn": "Tilskudd til avløsning ved sykdom og fødsel",
+   "url": "https://www.e-h.kommune.no/Handlers/Skjema.ashx?skjemaid=46&MId1=407",
+   "kommune": "EVJE OG HORNNES KOMMUNE",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:2",
+   "tildelt": [
+    {
+     "id": "lb-avlosning",
+     "tittel": "Tilskudd til avløsning ved sykdom og fødsel",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "9870d897-6939-4d7d-aae8-cc757a394f52",
+   "skjemanavn": "Skogkultur inkl. underskudd tynning Lenke til et annet nettsted.",
+   "url": "https://www.landbruksdirektoratet.no/nb/filarkiv/skjema/LDIR-909_B_Utbetaling%20fra%20skogfond%20og%20s%C3%B8knad%20om%20tilskudd%20til%20skogkultur..pdf/_/attachment/inline/63fc4123-2ff1-4001-b570-59df81b7027a:ad978cf7a79df1e118cba91facfebdbab9b5f289/LDIR-909_B_Utbetaling%20fra%20skogfond%20og%20s%C3%B8knad%20om%20tilskudd%20til%20skogkultur.pdf",
+   "kommune": "FAUSKE KOMMUNE",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:4",
+   "tildelt": [
+    {
+     "id": "lb-nmsk",
+     "tittel": "Tilskudd til nærings- og miljøtiltak i skogbruket (NMSK)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "dee7cd63-48d9-4216-a4e9-437539df914f",
+   "skjemanavn": "Søknad om tilskudd til drenering av jordbruksjord",
+   "url": "https://www.altinn.no/skjemaoversikt/landbruksdirektoratet/tilskudd-til-drenering-av-jordbruksjord/",
+   "kommune": "LYNGEN KOMMUNE IVGU SUOHKAN YYKEÄN KUNTA",
+   "klynge": "k:landbruk-tilskudd",
+   "regel": "delt:k:landbruk-tilskudd:1",
+   "tildelt": [
+    {
+     "id": "lb-drenering",
+     "tittel": "Tilskudd til drenering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b39f7074-10fb-4f9c-ba7d-22a2f0ab419b",
+   "skjemanavn": "Landbruksvei Lenke til et annet nettsted.",
+   "url": "https://www.landbruksdirektoratet.no/no/eiendom-og-skog/infrastruktur/landbruksveier/skjema",
+   "kommune": "SØRREISA KOMMUNE",
+   "klynge": "k:landbruksveg",
+   "regel": "klynge:k:landbruksveg",
+   "tildelt": [
+    {
+     "id": "lb-landbruksveg",
+     "tittel": "Bygging av landbruksveg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0405e51e-b4cc-4fe7-a875-f0f0671624fe",
+   "skjemanavn": "Motorferdsel i utmark og vassdrag (ikkje leigekøyring)",
+   "url": "https://dialog.amli.kommune.no/dialogue/AMK-2",
+   "kommune": "ÅMLI KOMMUNE",
+   "klynge": "k:motorferdsel",
+   "regel": "klynge:k:motorferdsel",
+   "tildelt": [
+    {
+     "id": "motorferdsel",
+     "tittel": "Dispensasjon for motorferdsel i utmark",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "19f2415a-2bcc-4122-9f28-2d4d50698ef1",
+   "skjemanavn": "Motorferdsel i utmark - søknad",
+   "url": "https://skjema.no/hemsedal/702110",
+   "kommune": "HEMSEDAL KOMMUNE",
+   "klynge": "k:motorferdsel",
+   "regel": "klynge:k:motorferdsel",
+   "tildelt": [
+    {
+     "id": "motorferdsel",
+     "tittel": "Dispensasjon for motorferdsel i utmark",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2555b2a6-7800-4bce-bc50-87568e7e6bf4",
+   "skjemanavn": "Motorferdsel i utmark - søknad",
+   "url": "https://skjema.no/tinn/702110",
+   "kommune": "TINN KOMMUNE",
+   "klynge": "k:motorferdsel",
+   "regel": "klynge:k:motorferdsel",
+   "tildelt": [
+    {
+     "id": "motorferdsel",
+     "tittel": "Dispensasjon for motorferdsel i utmark",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d70f83c5-fd7c-4cb7-8eb0-3e643769fe74",
+   "skjemanavn": "Motorferdsel i utmark - søknad",
+   "url": "https://skjema.no/fitjar/702110",
+   "kommune": "FITJAR KOMMUNE",
+   "klynge": "k:motorferdsel",
+   "regel": "klynge:k:motorferdsel",
+   "tildelt": [
+    {
+     "id": "motorferdsel",
+     "tittel": "Dispensasjon for motorferdsel i utmark",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "e96cbaf2-edd4-457d-8178-2acac3805c24",
+   "skjemanavn": "Motorferdsel i utmark - søknad",
+   "url": "https://skjema.no/aremark/702110",
+   "kommune": "AREMARK KOMMUNE",
+   "klynge": "k:motorferdsel",
+   "regel": "klynge:k:motorferdsel",
+   "tildelt": [
+    {
+     "id": "motorferdsel",
+     "tittel": "Dispensasjon for motorferdsel i utmark",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "5a201c80-835d-4db8-9dce-bd6423cc8e03",
+   "skjemanavn": "Skjema for søknad om godkjenning av plan for nydyrking",
+   "url": "https://namsos.kommune.no/Handlers/Skjema.ashx?skjemaid=95&MId1=3752",
+   "kommune": "NAMSOS KOMMUNE",
+   "klynge": "k:nydyrking",
+   "regel": "klynge:k:nydyrking",
+   "tildelt": [
+    {
+     "id": "lb-nydyrking",
+     "tittel": "Godkjenning av nydyrking",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "1a27d7df-4cf7-4ea2-9547-8d81bcd30cc7",
+   "skjemanavn": "Omdisponering og deling etter jordlova",
+   "url": "https://dialog.etne.kommune.no/dialogue/EKO-54",
+   "kommune": "ETNE KOMMUNE",
+   "klynge": "k:omdisponering-jord",
+   "regel": "klynge:k:omdisponering-jord",
+   "tildelt": [
+    {
+     "id": "lb-omdisponering",
+     "tittel": "Omdisponering av dyrka jord",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "839cb9ec-e643-4aa1-a448-3f6d8e137141",
+   "skjemanavn": "Salgsbevilling",
+   "url": "https://skjema.no/ahk/confirmprivacylogin?shortname=702437&returnUrl=https%3A%2F%2Fskjema.no%2Fahk%2F702437&userLoggedInWithSecurityLevel=0&requiredSecurityLevel=3",
+   "kommune": "AURSKOG-HØLAND KOMMUNE",
+   "klynge": "k:salgsbevilling",
+   "regel": "klynge:k:salgsbevilling",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a7008951-58ca-4779-b1d9-041d95cd0a57",
+   "skjemanavn": "Søknad om salgsbevilling",
+   "url": "https://skjema.porsgrunn.kommune.no/skjema/POR0123/Sknad_om_salgsbevilling",
+   "kommune": "PORSGRUNN KOMMUNE",
+   "klynge": "k:salgsbevilling",
+   "regel": "klynge:k:salgsbevilling",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ae35c258-a393-4a31-9d2f-57a5ca540ee7",
+   "skjemanavn": "Søknad om salgsbevilling for alkoholgruppe 1",
+   "url": "https://dialog.marker.kommune.no/dialogue/MAK-41",
+   "kommune": "MARKER KOMMUNE",
+   "klynge": "k:salgsbevilling",
+   "regel": "klynge:k:salgsbevilling",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "e2403ff8-44d0-439c-8a91-6b9bf0084b7f",
+   "skjemanavn": "Salgsbevilling for alkohol - søknadsskjema",
+   "url": "https://skjema.haegebostad.kommune.no/skjema/HKO029/Salgsbevilling_for_alkohol__sknadsskjema",
+   "kommune": "HÆGEBOSTAD KOMMUNE",
+   "klynge": "k:salgsbevilling",
+   "regel": "klynge:k:salgsbevilling",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "fee99ed3-e778-45e7-9117-4d6318595131",
+   "skjemanavn": "Søk om salgsbevilling for alkohol",
+   "url": "https://dialog.bodo.kommune.no/dialogue/BODO-62",
+   "kommune": "BODØ KOMMUNE",
+   "klynge": "k:salgsbevilling",
+   "regel": "klynge:k:salgsbevilling",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "1c12b288-138d-485c-8bac-7a0040456fc7",
+   "skjemanavn": "Salgsbevilling - søknad om utvidet bevilling for gårdssalg (alkohol gr. 2)",
+   "url": "https://multiform.kf.no/cng/Randaberg/samtykkesalgsbevillinggruppe2",
+   "kommune": "RANDABERG KOMMUNE",
+   "klynge": "k:salgsbevilling-gardssalg",
+   "regel": "klynge:k:salgsbevilling-gardssalg",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "00ca8e8c-4d31-4951-b1e2-69602eabe4f1",
+   "skjemanavn": "Serverings- og/eller skjenkebevilling (KF-301)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=808&externalId=1827&languageCode=nb",
+   "kommune": "DØNNA KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "141b81a9-1f69-4f6f-95c7-1e39084f242c",
+   "skjemanavn": "Serverings- og/eller skjenkebevilling (KF-123)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=247&externalId=5534&languageCode=nb",
+   "kommune": "KARLSØY KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "38cc2f18-55a0-433d-b8e7-5a1be88b371f",
+   "skjemanavn": "Servering- og skjenkeløyve - fast løyve",
+   "url": "https://dialog.vanylven.kommune.no/dialogue/VKO-29",
+   "kommune": "VANYLVEN KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "83358b63-78eb-47a1-a37a-f482d24caeba",
+   "skjemanavn": "Søknad om skjenke-, salgs- og serveringsbevilling",
+   "url": "https://dialog.verdal.kommune.no/dialogue/VEK-47",
+   "kommune": "VERDAL KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1+2",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "947d7882-ad37-49d9-85e3-7c7828c33012",
+   "skjemanavn": "Søknadsskjema om skjenkebevilling og serveringsbevilling",
+   "url": "https://dialog.namsskogan.kommune.no/dialogue/NKO-7",
+   "kommune": "NAMSSKOGAN KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "96271ac5-05f2-4a36-91f2-260f6fa0dac7",
+   "skjemanavn": "Skjenke-, serverings- og salgbevilling - søknad",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK593/Skjenke_serverings_og_salgbevilling__sknad",
+   "kommune": "BÆRUM KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1+2",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "e32a39d9-c5c0-47c3-8402-feb53cdd05f8",
+   "skjemanavn": "Serverings- og/eller skjenkebevilling",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=247&externalId=1573",
+   "kommune": "SMØLA KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f5869a31-4325-4404-8baa-7b3ae4fbfbfd",
+   "skjemanavn": "Søknad om fast bevilling (servering, skjenking og salg)",
+   "url": "https://dialog.arendal.kommune.no/dialogue/AKO-87",
+   "kommune": "ARENDAL KOMMUNE",
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "regel": "delt:k:serverings-og-skjenkebevilling:0+1+2",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "31162653-c8a4-4816-a95e-5d2501262d3b",
+   "skjemanavn": "Serveringsbevilling - søknad",
+   "url": "https://skjema.no/fredrikstad/702429",
+   "kommune": "FREDRIKSTAD KOMMUNE",
+   "klynge": "k:serveringsbevilling",
+   "regel": "klynge:k:serveringsbevilling",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "747dfc0d-0d4a-465b-babd-959bddce8cd0",
+   "skjemanavn": "Serveringsbevilling",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK730/Serveringsbevilling",
+   "kommune": "BÆRUM KOMMUNE",
+   "klynge": "k:serveringsbevilling",
+   "regel": "klynge:k:serveringsbevilling",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8b380ca7-8cd4-4ab7-8809-1525af7b94af",
+   "skjemanavn": "Serveringsbevilling - søknad",
+   "url": "https://skjema.no/tinn/702429",
+   "kommune": "TINN KOMMUNE",
+   "klynge": "k:serveringsbevilling",
+   "regel": "klynge:k:serveringsbevilling",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "28a67bd3-44d2-47c1-9986-03aa0d919a1c",
+   "skjemanavn": "Søknad om salgs- og/eller skjenkebevilling",
+   "url": "https://www.loten.kommune.no/naering-miljo-og-landbruk/alkohol-og-servering/soknad-om-salgs-og-eller-skjenkebevilling/",
+   "kommune": "LØTEN KOMMUNE",
+   "klynge": "k:skjenkebevilling",
+   "regel": "klynge:k:skjenkebevilling",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "96752372-c7bb-4051-90b9-da0d0d6f14d4",
+   "skjemanavn": "Skjenkebevilling - søknad",
+   "url": "https://dialog.asnes.kommune.no/dialogue/AKO-49",
+   "kommune": "ÅSNES KOMMUNE",
+   "klynge": "k:skjenkebevilling",
+   "regel": "klynge:k:skjenkebevilling",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "fa04f18b-535c-4cab-b582-705da0db692c",
+   "skjemanavn": "Søk om skjenkebevilling for et arrangement",
+   "url": "https://dialog.bodo.kommune.no/dialogue/BODO-52",
+   "kommune": "BODØ KOMMUNE",
+   "klynge": "k:skjenkebevilling",
+   "regel": "klynge:k:skjenkebevilling",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "06040e42-cfeb-499b-b8cf-3c76120d5115",
+   "skjemanavn": "Søknad om ambulerende skjenkebevilling",
+   "url": "https://dialog.sandnes.kommune.no/dialogue/SAK-67",
+   "kommune": "SANDNES KOMMUNE",
+   "klynge": "k:skjenkebevilling-ambulerende",
+   "regel": "klynge:k:skjenkebevilling-ambulerende",
+   "tildelt": [
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "443abb0e-ab9d-4416-8336-b1e03a0a620f",
+   "skjemanavn": "Søknad om skjenkebevilling - Ambulerende",
+   "url": "https://dialog.sokndal.kommune.no/dialogue/SOK-21",
+   "kommune": "SOKNDAL KOMMUNE",
+   "klynge": "k:skjenkebevilling-ambulerende",
+   "regel": "klynge:k:skjenkebevilling-ambulerende",
+   "tildelt": [
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "071771ff-e256-4b54-9639-e121fabe0468",
+   "skjemanavn": "Søknad om skjenkebevilling for enkelthøve - opent arrangement",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0032/Sknad_om_skjenkebevilling_for_enkelthve__opent_arrangement",
+   "kommune": "ÅLESUND KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning",
+   "regel": "klynge:k:skjenkebevilling-enkelt-anledning",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6d6c72e3-f3ed-4cb5-92eb-37c6fe4a81be",
+   "skjemanavn": "Skjenkebevilling - søknad om endrede vilkår for én enkelt anledning (når søker allerede har bevilling)",
+   "url": "https://skjema.no/rakkestad/702433",
+   "kommune": "RAKKESTAD KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning",
+   "regel": "klynge:k:skjenkebevilling-enkelt-anledning",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6f37691b-c28d-45c8-af60-02a49e7276d4",
+   "skjemanavn": "Bevilling - søknad om skjenkebevilling for en enkelt anledning",
+   "url": "https://dialog.hurdal.kommune.no/dialogue/HKO-30",
+   "kommune": "HURDAL KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning",
+   "regel": "klynge:k:skjenkebevilling-enkelt-anledning",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d42d830f-1c88-4385-882b-83ff8fc849c8",
+   "skjemanavn": "Skjenkebevilling - søknad om bevilling for enkeltanledning",
+   "url": "https://skjema.no/notodden/702434",
+   "kommune": "NOTODDEN KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning",
+   "regel": "klynge:k:skjenkebevilling-enkelt-anledning",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "04acfd91-15ca-46fc-a506-002fa99a538d",
+   "skjemanavn": "Søknad om ambulerende skjenkebevilling / skjenking ved enkeltanledninger",
+   "url": "https://dialog.oyer.kommune.no/dialogue/OYK-10",
+   "kommune": "ØYER KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "delt:k:skjenkebevilling-enkelt-anledning-ambulerende:0+1",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "11fc244e-401b-4b38-9540-9554006c496a",
+   "skjemanavn": "Skjenkebevilling - ambulerende eller enkeltanledning",
+   "url": "https://skjema.midtre-gauldal.kommune.no/skjema/MGK011/Skjenkebevilling__ambulerende_eller_enkeltanledning",
+   "kommune": "MIDTRE GAULDAL KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "delt:k:skjenkebevilling-enkelt-anledning-ambulerende:0+1",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "1b24c2dc-b9b5-48a8-9c9c-e4c014ad1952",
+   "skjemanavn": "Skjenkebevilling - enkelt anledning/ambulerende (KF-112)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=208&externalId=5538&languageCode=nb&auth=BANKID",
+   "kommune": "STORFJORD KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "delt:k:skjenkebevilling-enkelt-anledning-ambulerende:0+1",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "29a6adad-7533-407f-abb8-8f67e79ce6d6",
+   "skjemanavn": "Skjenkeløyve - enkelthøve/ambulerande",
+   "url": "https://skjema.aseral.kommune.no/skjema/AKO010/Skjenkelyve__enkelthveambulerande",
+   "kommune": "ÅSERAL KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "delt:k:skjenkebevilling-enkelt-anledning-ambulerende:0+1",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "5c9f1560-2781-487e-9711-87fffeca1030",
+   "skjemanavn": "Skjenkebevilling - enkelt anledning/ambulerende",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=208&externalId=1828",
+   "kommune": "NESNA KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "delt:k:skjenkebevilling-enkelt-anledning-ambulerende:0+1",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8f8a345e-58a6-4aa1-ac6a-19f29fd77fbb",
+   "skjemanavn": "Skjenkebevilling - ambulerende eller enkeltanledning",
+   "url": "https://skjema.meraker.kommune.no/skjema/MER090/Skjenkebevilling__ambulerende_eller_enkeltanledning",
+   "kommune": "MERÅKER KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "delt:k:skjenkebevilling-enkelt-anledning-ambulerende:0+1",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "97b69c11-7e80-4dc4-9716-134920d93323",
+   "skjemanavn": "Søknad om skjenkeløyve ope arrangement/ ambulerande skjenkeløyve",
+   "url": "https://dialog.stryn.kommune.no/dialogue/SKO-81",
+   "kommune": "STRYN KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "delt:k:skjenkebevilling-enkelt-anledning-ambulerende:1",
+   "tildelt": [
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f2ab6201-c822-4489-b5ff-6eec8a24e855",
+   "skjemanavn": "Skjenkebevilling - ambulerende eller enkeltanledning (Jevnaker)",
+   "url": "https://dialog.jevnaker.kommune.no/dialogue/JKO-22",
+   "kommune": "JEVNAKER KOMMUNE",
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "regel": "delt:k:skjenkebevilling-enkelt-anledning-ambulerende:0+1",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "34969c3c-1954-4eef-be82-577756ff2bb3",
+   "skjemanavn": "Fotball VM - Søknad om utvida skjenketid",
+   "url": "https://dialog.kinn.kommune.no/dialogue/KKO-85",
+   "kommune": "KINN KOMMUNE",
+   "klynge": "k:skjenkebevilling-utvidelse",
+   "regel": "klynge:k:skjenkebevilling-utvidelse",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2167b782-be9d-41be-8996-89788a84b22b",
+   "skjemanavn": "Spørsmål til spørretimen",
+   "url": "https://dialog.namsskogan.kommune.no/dialogue/NKO-12",
+   "kommune": "NAMSSKOGAN KOMMUNE",
+   "klynge": "k:sporsmal-politikere",
+   "regel": "klynge:k:sporsmal-politikere",
+   "tildelt": [
+    {
+     "id": "innbyggerforslag",
+     "tittel": "Innbyggerforslag",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "491044ec-a7c5-437c-991a-6ff8594d9f32",
+   "skjemanavn": "Tilskott frå kommunalt viltfond",
+   "url": "https://dialog.nord-fron.kommune.no/dialogue/NFK-36",
+   "kommune": "NORD-FRON KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg-til-master:vilt-fond",
+   "tildelt": [
+    {
+     "id": "vilt-fond",
+     "tittel": "Kommunalt viltfond og fellingsavgift",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "174855c0-5658-47d0-9d87-f3bd97151015",
+   "skjemanavn": "Manntal - Krav om retting",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL029/Manntal__Krav_om_retting_",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "k:valg-manntall",
+   "regel": "klynge:k:valg-manntall",
+   "tildelt": [
+    {
+     "id": "valg",
+     "tittel": "Stemmegivning ved valg (forhåndsstemmer, manntall)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "dc8292db-d8df-4d99-b112-c25aae29998c",
+   "skjemanavn": "Søknad om tilskudd til manuell hogst",
+   "url": "https://dialog.iveland.kommune.no/dialogue/IVK-33",
+   "kommune": "IVELAND KOMMUNE",
+   "klynge": "k:vernskog-hogst",
+   "regel": "klynge:k:vernskog-hogst",
+   "tildelt": [
+    {
+     "id": "lb-vernskog",
+     "tittel": "Melding om hogst i vernskog",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "43f4ef4f-554a-4cab-b1e7-66854eff7468",
+   "skjemanavn": "Kommunal vigsel - registrering",
+   "url": "https://skjema.no/rennebu/701310",
+   "kommune": "RENNEBU KOMMUNE",
+   "klynge": "k:vigsel",
+   "regel": "klynge:k:vigsel",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a75ed606-b433-4e08-8047-4676eb8e2ee3",
+   "skjemanavn": "Vielse - søknad om borgerlig vielse",
+   "url": "https://dialog.grimstad.kommune.no/dialogue/GRK-22",
+   "kommune": "GRIMSTAD KOMMUNE",
+   "klynge": "k:vigsel",
+   "regel": "klynge:k:vigsel",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "fe2aaef4-1d01-4ba4-af60-4a8b43367fab",
+   "skjemanavn": "Kommunal vigsel - registrering",
+   "url": "https://skjema.no/drangedal/701310",
+   "kommune": "DRANGEDAL KOMMUNE",
+   "klynge": "k:vigsel",
+   "regel": "klynge:k:vigsel",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "35494a8d-5fbc-4124-a077-bb263d7b582b",
+   "skjemanavn": "Kommunal vigsel – ettersending av prøvingsattest",
+   "url": "https://dialog.oppdal.kommune.no/dialogue/OPK-15",
+   "kommune": "OPPDAL KOMMUNE",
+   "klynge": "k:vigsel-provingsattest",
+   "regel": "klynge:k:vigsel-provingsattest",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6ecf447d-d08d-4a7d-8467-146fd112f670",
+   "skjemanavn": "Søknad om skadefelling av gås",
+   "url": "https://dialog.haram.kommune.no/dialogue/HKO-14",
+   "kommune": "HARAM KOMMUNE",
+   "klynge": "k:vilt-felling",
+   "regel": "klynge:k:vilt-felling",
+   "tildelt": [
+    {
+     "id": "vilt-skadefelling",
+     "tittel": "Skadefelling av vilt",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "fdb92377-830c-448c-89eb-f93e83f60513",
+   "skjemanavn": "Trykk her for å søkje salsøyve for alkohol.",
+   "url": "https://multiform.kf.no/cng/IKTNH/Salgsloyve-AL",
+   "kommune": "ALVER KOMMUNE",
+   "klynge": "t:alkohol-her-salsoyve-sokje-trykk",
+   "regel": "klynge:t:alkohol-her-salsoyve-sokje-trykk",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "e67c8ffd-9f01-4f77-886e-7247305fe14f",
+   "skjemanavn": "Søknad om bevilling",
+   "url": "https://skjema.skien.kommune.no/skjema/SKI0032/",
+   "kommune": "SKIEN KOMMUNE",
+   "klynge": "t:bevilling",
+   "regel": "klynge:t:bevilling",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "fe3164f7-769e-4c38-9534-a88221bd98fa",
+   "skjemanavn": "Godkjenning av endrede vilkår for eksisterende bevillinger",
+   "url": "https://skjema.grimstad.kommune.no/skjema/GKO040/Godkjenning_av_endrede_vilkr_for_eksisterende_bevillinger",
+   "kommune": "GRIMSTAD KOMMUNE",
+   "klynge": "t:bevillinge-eksisterende-endrede-godkjenning-vilkar",
+   "regel": "klynge:t:bevillinge-eksisterende-endrede-godkjenning-vilkar",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "3f3af2a5-6157-4fb9-a997-21c238e41833",
+   "skjemanavn": "Bestilling av bokkasse",
+   "url": "https://dialog.oygarden.kommune.no/dialogue/OKO-100",
+   "kommune": "ØYGARDEN KOMMUNE",
+   "klynge": "t:bokkasse",
+   "regel": "klynge:t:bokkasse",
+   "tildelt": [
+    {
+     "id": "bibliotek",
+     "tittel": "Folkebibliotek",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "366fa432-f7d9-4db8-8fdc-bfe1ed01164e",
+   "skjemanavn": "Filmfremvisning - søknad om konsesjon",
+   "url": "https://skjema.no/rennebu/702126",
+   "kommune": "RENNEBU KOMMUNE",
+   "klynge": "t:filmfremvisning-konsesjon",
+   "regel": "klynge:t:filmfremvisning-konsesjon",
+   "tildelt": [
+    {
+     "id": "film-konsesjon",
+     "tittel": "Konsesjon for filmfremvisning",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "5d232376-1a06-432c-b996-f30648b64bcb",
+   "skjemanavn": "Natur - Søknad om godkjenning av vald",
+   "url": "https://dialog.gjerdrum.kommune.no/dialogue/GKO-54",
+   "kommune": "GJERDRUM KOMMUNE",
+   "klynge": "t:godkjenning-natur-vald",
+   "regel": "klynge:t:godkjenning-natur-vald",
+   "tildelt": [
+    {
+     "id": "vilt-vald",
+     "tittel": "Godkjenning av vald",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0a582c34-c0c5-4bee-8842-640d5fc73ea7",
+   "skjemanavn": "Søknad om godkjenning av vald (PDF, 439 kB)",
+   "url": "https://www.averoy.kommune.no/_f/p1/i2963af4c-f838-4ca2-9e10-4f65e548fb66/vald.pdf",
+   "kommune": "AVERØY KOMMUNE",
+   "klynge": "t:godkjenning-vald",
+   "regel": "klynge:t:godkjenning-vald",
+   "tildelt": [
+    {
+     "id": "vilt-vald",
+     "tittel": "Godkjenning av vald",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "db39c485-362b-4f65-9190-2c88330f0571",
+   "skjemanavn": "Søknad om nødforing av rådyr",
+   "url": "https://dialog.amot.kommune.no/dialogue/AMK-12",
+   "kommune": "ÅMOT KOMMUNE",
+   "klynge": "t:nodforing-radyr",
+   "regel": "klynge:t:nodforing-radyr",
+   "tildelt": [
+    {
+     "id": "vilt-skadefelling",
+     "tittel": "Skadefelling av vilt",
+     "pliktart": "plikt"
+    }
+   ]
+  }
+ ]
+}

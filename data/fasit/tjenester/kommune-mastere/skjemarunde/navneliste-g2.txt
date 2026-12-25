@@ -1,0 +1,929 @@
+# Navneliste g2: alle distinkte skjemanavn per klynge (antall, navn). Tildelingen står i overskriften; et navn med en annen tildeling enn klyngens vanligste har den i hakeparentes.
+
+## k:avlastning (tildelt: ho-avlastning; 17 skjema)
+6	Bolig og avlastning for funksjonshemmede - søknad
+3	Avlastning ved tyngende omsorgsoppgaver (KF-127)
+1	Avlastning barn og unge
+1	Avlastning for barn og unge med funksjonshemming - til utskrift
+1	Avlastning ved tyngende omsorgsoppgaver
+1	Henvendelse vedr avlastning
+1	Private avlastere
+1	Søknad om arbeid som støttekontakt, fritidskontakt eller avlastingsfamilie
+1	Søknad om avlasting/støttekontakt
+1	Søknad om avlastning
+
+## k:barnevern-bekymring (tildelt: bv-undersokelse; 114 skjema)
+9	Bekymringsmelding til barnevernet
+4	Barnevernet - bekymringsmelding
+3	Barnevern, tilsynsperson - registrering
+2	Bekymringsmelding
+2	Bekymringsmelding til barneverntjenesten fra privat melder (word)
+1	Barnevern - Bekymringsmelding til barnevernstjenesten - Offentlig ansatte
+1	Barnevern - Rapport fra miljøarbeider
+1	Barnevern - bekymringsmelding til barnevernet
+1	Barnevern - meldeskjema
+1	Barnevern - melding til barneverntenesta
+1	Barnevern - rapport fra tilsynsperson
+1	Barnevern -bekymringsmelding
+1	Barnevern søknad om å bli tilsynsfører
+1	Barnevern tilsynsførerrapport - Fosterhjem
+1	Barnevernet - Registreringsskjema for støtteperson/-familie
+1	Barnevernet - Tilsynsrapport
+1	Barnevernet -Meldeskjema - papir
+1	Barnevernsak - søknad om innsyn
+1	Barnevernssak - søknad om innsyn
+1	Barnevernstjenesten i Trysil og Engerdal - Timeliste
+1	Barneverntjenesten - Rapport fra tilsyn i fosterhjem
+1	Barneverntjenesten - Tilsyn under samvær
+1	Barneverntjenesten-Rapportskjema - Brobygger
+1	Barneverntjenesten-Rapportskjema - Miljøarbeider, barn/ungdom
+1	Barneverntjenesten-Rapportskjema for miljøarbeider
+1	Bekymringsmelding - barnevern
+1	Bekymringsmelding - samfunnssikkerhet og voldsrisiko
+1	Bekymringsmelding - til kommuneoverlegen
+1	Bekymringsmelding barn, for offentlige ansatte
+1	Bekymringsmelding barn, for privatpersoner
+1	Bekymringsmelding barnevern
+1	Bekymringsmelding barnevern - offentlig ansatte og fagpersoner med taushetsplikt og meldeplikt
+1	Bekymringsmelding barnevern - privatperson
+1	Bekymringsmelding for offentlig ansatte og fagpersoner med meldeplikt
+1	Bekymringsmelding for offentligansatte (DOCX, 21 kB)
+1	Bekymringsmelding for privatpersoner
+1	Bekymringsmelding innen helse
+1	Bekymringsmelding offentleg tilsette
+1	Bekymringsmelding offentlig ansatt
+1	Bekymringsmelding offentlig ansatte (ks.no)
+1	Bekymringsmelding om grunnforhold
+1	Bekymringsmelding om naturfare
+1	Bekymringsmelding om rusmisbruk
+1	Bekymringsmelding privat meldar
+1	Bekymringsmelding privat person
+1	Bekymringsmelding privat person (ks.no)
+1	Bekymringsmelding til barnevernet for offentleg tilsette og fagpersonar med meldeplikt
+1	Bekymringsmelding til barnevernet for privatpersonar
+1	Bekymringsmelding til barnevernet fra privatperson (PDF, 227 kB)
+1	Bekymringsmelding til barnevernet i Bjørnafjorden kommune
+1	Bekymringsmelding til barnevernet pdf, 153 kB, åpnes i nytt vindu.
+1	Bekymringsmelding til barnevernstjenesten
+1	Bekymringsmelding til barneverntjenesten
+1	Bekymringsmelding til barneverntjenesten - Offentlig melder
+1	Bekymringsmelding til barneverntjenesten - Privat melder
+1	Bekymringsmelding til barneverntjenesten fra offentlig melder (PDF)
+1	Bekymringsmelding til barneverntjenesten fra offentlig melder (word)
+1	Bekymringsmelding til kommunen
+1	Bekymringsmelding voksne
+1	Bekymringsmelding – Offentlig melder
+1	Bekymringsmelding – Privat melder
+1	Bekymringsmeldinger
+1	Bekymringsmeldingsskjema til TryggEst i Sola kommune
+1	Bli beredskapshjem for barneverntjenesten i Holmestrand
+1	Bli oppdragstaker for barnevernstjenesten
+1	Botiltak - Lister barnevern
+1	Innsynsbegjæring for Barneverntjenesten
+1	Internt skjema - Bekymringsmelding - Helse og velferd
+1	Klageskjema - Barnevernstjenesten
+1	Krev innsyn i barnevernsak
+1	Meldeskjema bekymringsmelding til barnvernet
+1	Melding til barnevern
+1	Melding til barneverntjenesten
+1	Melding til barneverntjenesten docx, 20 kB, åpnes i nytt vindu.
+1	Melding til barneverntjenesten Åpnes i nytt vindu.
+1	Oppdrag for barneverntjenesten
+1	Oppdragstaker barneverntjenesten
+1	Personalia - oppdragstakere i barneverntjenesten
+1	Rapport - Sogn barnevern
+1	Rapport etter oppdrag for barneverntenesta
+1	Rapport etter oppdrag frå barnevernet
+1	Regningsskjema for utført oppdrag - barnevernstjenesten
+1	Reiseregning Barnevern
+1	Reiseregning barnevern
+1	Send bekymringsmelding til barnevernet
+1	Send inn bekymringsmelding til barnevernet
+1	Skjema barnevern
+1	Søk om hjelpetiltak frå barnevernstenesta (.pdf)
+1	Søknad om oppdrag for barneverntjenesten – EK0062
+1	Taushetserklæring – Gjøvik og Land barneverntjeneste
+1	Tilsynsperson barneverntjenesten - rapport pdf, 24 kB, åpnes i nytt vindu.
+1	Tilsynsrapport barnevern
+1	Timeliste for barnevernet(utkast)
+1	Timeliste/køyreliste barnevern
+1	Timeliste/reiseregning for oppdragstakere i barneverntjenesten
+1	Timeregistrering for barnevernstjenesten
+1	TryggEst - Digital bekymringsmelding
+1	TryggEst - skjema for bekymringsmelding
+1	eDialog - Barnevern
+
+## k:bpa (tildelt: ho-bpa; 7 skjema)
+5	Brukerstyrt personlig assistanse (BPA) - søknad
+1	Bu og miljø - Avlastning/BPA (4640)
+1	Tilsetting av nær familie som brukarstyrt personleg assistent (BPA)
+
+## k:fosterhjem (tildelt: bv-fosterhjem; 25 skjema)
+6	Rapport etter tilsyn med barn i fosterhjem
+2	Rapport fra tilsyn i fosterhjem
+2	Rapport frå tilsynsførar
+1	Barn og familie - rapport - tilsynsførar
+1	Bli fosterhjem - registrering
+1	Fosterhjemsveileder - søknad
+1	Oversikt over tilsynsbesøk i fosterheimen
+1	Rapport etter tilsyn med barn i fosterheim
+1	Rapport etter tilsynsbesøk i fosterheim
+1	Rapport fra fosterhjemmet
+1	Rapport fra tilsynsbesøk i fosterhjem
+1	Rapport fra tilsynsfører
+1	Rapport fra tilsynsfører - fosterhjem
+1	Tilsynsfører - rapport
+1	Tilsynsfører - rapport fra tilsyn under samvær
+1	Tilsynsrapport etter tilsyn med barn i fosterheim
+1	Tilsynsrapport for barn i fosterhjem
+1	Tilsynsrapport for fosterhjem
+
+## k:fysio-ergo-logoped (tildelt: ho-rehab; 71 skjema)
+2	Tilvising fysio- og ergoterapi
+1	Ergo- /fysioterapi for barn og unge (0-18 år) - henvisning
+1	Ergoterapeut henvendelse (PDF)
+1	Ergoterapi - søknad
+1	Fysio- og ergoterapi for barn og ungdom - henvisningsskjema
+1	Fysio- og ergoterapi til barn - henvisningsskjema
+1	Fysio- og ergoterapitjenesten for barn og unge - Henvisning
+1	Fysioterapi henvisning
+1	Fysioterapi og ergoterapi for barn og unge - henvisning og samtykke
+1	Fysioterapi og ergoterapi for voksne - søknad
+1	Fysioterapi ved Follo barne- og ungdomsskole
+1	Henvendelse - Ergoterapi og synskontakt for voksne
+1	Henvendelse for psykomotorisk fysioterapi
+1	Henvendelse om fysioterapi i hjemmet
+1	Henvendelse til Fysio- og ergoterapitjenester for barn og unge
+1	Henvendelse til ergoterapeut
+1	Henvendelse til kommunal fysio-/ ergoterapitjeneste (barn 0-18 år)
+1	Henvendelse til virksomhet fysio- og ergoterapi
+1	Henvendelser til Ergo-fysio barn og unge
+1	Henvendelser til ergoterapi voksen, barn og syn-hørselkontakt
+1	Henvendelsesskjema ergo- og fysioterapi for barn under 18 år
+1	Henvisning Fysioterapi barn og unge.pdf pdf, 67 kB, åpnes i nytt vindu.
+1	Henvisning til Ergoterapeut og Fysioterapeut
+1	Henvisning til Fysio- og ergoterapitjenesten
+1	Henvisning til enhet for ergoterapitjeneste
+1	Henvisning til ergo- og fysioterapi, barn og unge
+1	Henvisning til ergo- og fysioterapi-voksne
+1	Henvisning til ergo- og fysioterapitjenesten for barn og unge
+1	Henvisning til ergo-/fysioterapeut i barneteamet
+1	Henvisning til ergoterapi - barn
+1	Henvisning til ergoterapi - voksne
+1	Henvisning til ergoterapi, fysioterapi, hørsels- og synskontakt
+1	Henvisning til ergoterapi- og fysioterapi til barn og unge
+1	Henvisning til fysio- og ergoterapi 0 til 18 år
+1	Henvisning til fysio- og ergoterapi 0-18 år
+1	Henvisning til fysio- og ergoterapi for voksne
+1	Henvisning til fysio- og ergoterapitenesta/Barn
+1	Henvisning til fysio- og ergoterapitjenesten
+1	Henvisning til fysio- og ergoterapitjenesten for barn og unge
+1	Henvisning til fysio- og ergoterapitjenesten for barn og unge (0-18 år) i Nittedal kommune
+1	Henvisning til fysio-/ergoterapi
+1	Henvisning til fysioterapi og ergoterapi for barn og unge
+1	Henvisning til fysioterapitjenesten for barn/unge EK0066
+1	Henvisningskjema - Ergoterapi for barn og unge (PDF, 51 kB)
+1	Henvisningskjema - Ergoterapi for voksne og eldre (PDF, 53 kB)
+1	Henvisningsskjema - Ergoterapi
+1	Henvisningsskjema ergo- og fysioterapitjenesten for voksne
+1	Henvisningsskjema fysio- og ergoterapitjenesten
+1	Henvisningsskjema til fysio- og ergoterapitjenesten
+1	Kommunal ergoterapitjeneste for voksne - henvisning
+1	Kommunal fysioterapi - kontaktskjema
+1	Kontaktskjema ergo-/fysioterapi
+1	Kontaktskjema ergoterapi
+1	Kontaktskjema fysioterapi
+1	Kontaktskjema om fysioterapi
+1	Melde behov for ergo- og fysioterapitenester
+1	Påmelding til ridefysioterapi høst 2026
+1	Samtykke til henvisning til fysio- og ergoterapi barn og unge
+1	Skjemapakke for turnusfysioterapeuter
+1	Søknad om ergoterapi og fysioterapi
+1	Søknad om ergoterapitjenester
+1	Søknad om fysio/ergoterapi
+1	Søknad om fysioterapi
+1	Søknad om helse- og omsorgstjenester - Fysio- og ergoterapitjenester
+1	Søknad til Fysio- og ergoterapitjenesten, avdeling barn og unge
+1	Tilvising til ergo- og fysioterapitenesta
+1	Tilvising til ergo- og fysioterapitenesta for barn
+1	Tilvising til fysio- og ergoterapitenesta
+1	Vurdering av Fysio- og ergoterapitjeneste for barn
+1	Vurdering av Fysio- og ergoterapitjenesten
+
+## k:helse-omsorgstjenester (tildelt: ho-hjemmesykepleie,ho-praktisk-bistand; 243 skjema)
+41	Søknad om helse- og omsorgstjenester
+38	Helse- og omsorgstjenester - søknad
+13	Søknad om helse- og omsorgstenester
+11	Helse- og omsorgstjenester
+6	Helse- og omsorgstenester - søknad
+5	Søknad om helse og omsorgstenester
+5	Søknad om helse- og omsorgsteneste
+4	Søknad om helse og omsorgstjenester
+3	Pleie- og omsorgstjenester - Søknad om (KF-158)
+3	Søknad om kommunale helse- og omsorgstjenester
+3	Søknadsskjema for helse- og omsorgstjenester
+2	Helse og omsorgstjenester - søknad
+2	Helse- og omsorgstenester
+2	Helse- og omsorgstjenester (KF-834)
+2	Helse- og omsorgstjenester - digitalt søknadsskjema
+2	Helse- og omsorgstjenester - elektronisk søknadsskjema
+2	Pleie- og omsorgstjenester (KF-208)
+2	Søk helse- og omsorgstjenester
+2	Søknad om Helse- og omsorgstjenester
+2	Søknad om pleie og omsorgstenester
+2	Søknad om pleie og omsorgstjenester
+2	Søknadsskjema for helse- og omsorgtjenester
+2	Søknadsskjema helse- og omsorgstjenester
+1	Avlastningshjem - søknadskjema Helse og omsorg
+1	Avviksmelding - helse og omsorgstjenesten
+1	Avviksmelding Helse, omsorg og velferd
+1	Egensøknad helse og omsorgstjenester.pdf
+1	Ekstravakter/helgevakter i pleie og omsorg
+1	Felles henvendelse til Oppvekst, Helse, Pleie- og omsorgstjenesten
+1	Forbedringsmelding til Helse og omsorgstjenesten
+1	Helse - og omsorgstjenester (PDF)
+1	Helse - søknad om helse- og omsorgstjenester
+1	Helse og omsorg
+1	Helse og omsorg - søknad om tjenester
+1	Helse og omsorg, Søknad om støtte til utdanning
+1	Helse og omsorgstenester - søknadsskjema
+1	Helse og omsorgstjenester - Wordversjon
+1	Helse og omsorgstjenester - søke (pdf)
+1	Helse og omsorgstjenester - søke digitalt
+1	Helse og omsorgstjenester for barn
+1	Helse og omsorgstjenester, søknadsskjema pdf, 596 kB, åpnes i nytt vindu.
+1	Helse- og omsorgsplan
+1	Helse- og omsorgstenester, søknad
+1	Helse- og omsorgstjenester (pdf)
+1	Helse- og omsorgstjenester (utskriftsversjon) pdf, 616 kB, åpnes i nytt vindu.
+1	Helse- og omsorgstjenester - NYTT elektronisk søknadsskjema
+1	Helse- og omsorgstjenester - Søknad (5540)
+1	Helse- og omsorgstjenester - elektronisk
+1	Helse- og omsorgstjenester - kartlegging av bistandsbehov/funksjonsnivå
+1	Helse- og omsorgstjenester - papirskjema til utskrift (word)
+1	Helse- og omsorgstjenester - samtykkeskjema
+1	Helse- og omsorgstjenester - søknad (internt)
+1	Helse- og omsorgstjenester - søknad om tjenester
+1	Helse- og omsorgstjenester - søknad pdf, 266 kB, åpnes i nytt vindu.
+1	Helse- og omsorgstjenester - søknadsskjema
+1	Helse- og omsorgstjenester pdf, 117 kB, åpnes i nytt vindu.
+1	Helse- og omsorgstjenester søknadsskjema
+1	Helse- og omsorgstjenester – søknad
+1	Helse- og omsorgtjenester
+1	Helse-og omsorgstjenester, søknadsskjema
+1	Hvordan søke helse- og omsorgstjenester
+1	Kontaktskjema forvaltningskontoret helse og omsorg
+1	Papirskjema helse og omsorgtjenester (pdf, 148 kB)
+1	Pleie og omsorg
+1	Pleie- og omsorgstenester
+1	Pleie- og omsorgstenester - Søknad om (KF-158-4640)
+1	Pleie- og omsorgstenester - søknad
+1	Pleie- og omsorgstenester - søknad om (KF-158-4036)
+1	Pleie- og omsorgstjenester
+1	Pleie- og omsorgstjenester (KF-158-4022)
+1	Pleie- og omsorgstjenester (NY - utskriftsvennlig versjon)
+1	Pleie- og omsorgstjenester - Søknad om (KF-158-5047)
+1	Pleie- og omsorgstjenester Lenke til et annet nettsted.
+1	Skjema for helse og omsorgtenesta
+1	Skjema ved nyansatte i Helse og omsorg
+1	Slik søker du helse- og omsorgstjenester
+1	Søk om helse- og omsorgstenester
+1	Søke om helse- og omsorgstjenester
+1	Søknad Helse- og omsorgstjenester
+1	Søknad om helse- og omsorgstenester (.pdf)
+1	Søknad om helse- og omsorgstjenester (KF-158-1840)
+1	Søknad om helse- og omsorgstjenester - Helse- og omsorgstjenester
+1	Søknad om helse- og omsorgstjenester - Psykiske helseutfordringer og/eller rusutfordringer for voksne	[ho-psykisk-rus]
+1	Søknad om helse- og omsorgstjenester for barn og unge
+1	Søknad om helse- og omsorgstjenester for barn og unge (0-18 år)
+1	Søknad om helse- og omsorgstjenester for voksne
+1	Søknad om helse- og omsorgstjenester i Flakstad kommune
+1	Søknad om helse- og omsorgstjenester i Moskenes kommune
+1	Søknad om koordinerte tjenester i helse og omsorg
+1	Søknad om omsorgstenester
+1	Søknad om pleie- og omsorgstenester
+1	Søknad om tilskudd til frivillige lag og organisasjoner innen helse- og omsorgsformål
+1	Søknad om tjenester - helse og omsorg
+1	Søknad om tjenester innen pleie og omsorg
+1	Søknad på helse- og omsorgstjenester - papirversjon (PDF, 195 kB)
+1	Søknad på tjenester fra Helse og mestring
+1	Søknadskjema Helse og omsorgstjenester
+1	Søknadskjema Helse og omsorgstjenester (PDF) (DOCX, 38 kB)
+1	Søknadsskjema - helse- og omsorgstjenester
+1	Søknadsskjema for pleie og omsorgstjenester pdf, 242 kB.
+1	Søknadsskjema helse- og omsorgstenester (.pdf)
+1	Søknadsskjema helse- og omsorgstjenester - papirsøknad
+1	Søknadsskjema omsorgstjenester (PDF, 225 kB)
+1	Søknadsskjema pleie og omsorgsteneste
+1	Søknadssskjema for helse og omsorg
+1	Tildelingskriterier for helse- og omsorgstjenester (PDF)
+1	Tilfeldige søknader helse- og omsorg
+1	Tilskot til frivillig arbeid innan helse og omsorg
+1	Veileder for tildeling av Helse- og omsorgstjenester (PDF, 341 kB) (PDF, 341 kB)
+1	Åpen søknad om helse- og omsorgstjenester
+
+## k:helsestasjon (tildelt: ho-vaksine; 21 skjema)
+2	Helseopplysingsskjema - helsestasjonen	[ho-helsestasjon]
+2	Vaksine - samtykkeskjema
+1	Bestilling av time - covid-19 vaksine for barn
+1	Egeneklæring for registrering til deg som ønsker koronavaksine
+1	Egenerklæring i forhold til smitte og vaksinasjon
+1	Forespørsel om vaksinering - Covid-19 (KF-683)
+1	Helsestasjon - Helsepplysningar frå heimen (KF-824-FK)	[ho-helsestasjon]
+1	Kanseller time for vaksine mot covid-19
+1	Kontaktskjema - Oppfølging, råd og veiledning - Frosta helsestasjon	[ho-helsestasjon]
+1	Min jordmor - søke om å bli med i prosjektet	[ho-svangerskap]
+1	Påmelding til COS-P kurs - helsestasjonen	[ho-helsestasjon]
+1	Registrere ønske om koronavaksine
+1	Registrering hos jordmortjenesten	[ho-svangerskap]
+1	Reisevaksine kontaktskjema
+1	Samtykke til covid-19 vaksine
+1	Samtykkeskjema - vaksinasjon mot difteri, stivkrampe, kikhoste og polio - 2. klasse
+1	Samtykkeskjema for foresatte ved vaksinering av barn under 16 år
+1	Svangerskapskontroll	[ho-svangerskap]
+1	Timebestilling vaksine mot Covid 19
+
+## k:hjemmetjenester (tildelt: ho-praktisk-bistand; 26 skjema)
+3	Bestilling - matombringing (KF-227)
+2	Matombringing (KF-135)
+2	Omsorgs- og hjemmetjenester - søknad	[ho-hjemmesykepleie,ho-praktisk-bistand]
+1	Bestilling - matombringing
+1	Bestilling - matombringing (KF-227) Lenke til et annet nettsted.
+1	Dag- og heimerehabilitering - søknad	[ho-rehab]
+1	Fullmakt i forbindelse med søknad om hjelpemidler	[ho-hjelpemidler]
+1	Henvising til ergoterapi, hjelpemiddel, innsatsteam	[ho-hjelpemidler]
+1	Henvisning til hverdagsrehabilitering, ergoterapi og fysioterapi	[ho-rehab]
+1	Kontakt Hjelpemiddelteamet	[ho-hjelpemidler]
+1	Kontakt Rehabiliteringstjenesten	[ho-rehab]
+1	Matombringing
+1	Melding om bytte til privat leverandør av praktisk bistand
+1	Melding om feil eller mangler på hjelpemidler	[ho-hjelpemidler]
+1	Overføring digital hjelpemiddelsøknad	[ho-hjelpemidler]
+1	Rehabiliteringsopphold i Altea - legeerklæring	[ho-rehab]
+1	Rehabiliteringsopphold i Altea - legeerklæring - pdf	[ho-rehab]
+1	Skjema for reparasjon av hjelpemidler	[ho-hjelpemidler]
+1	Søknad om fysisk tilrettelegging og tekniske hjelpemidler	[ho-hjelpemidler]
+1	Søknad om hjelpemidler og tilrettelegging for voksne	[ho-hjelpemidler]
+1	Trykk her for å søkje om kvardagsrehabilitering (.docx)	[ho-rehab]
+1	Tverrfaglig rehabilitering - søknad om	[ho-rehab]
+
+## k:individuell-plan-koordinator (tildelt: ho-barnekoordinator,ho-koordinator,ho-ip; 43 skjema)
+3	Søknad om koordinator, barnekoordinator og individuell plan
+2	Søknad om koordinator og individuell plan	[ho-koordinator,ho-ip]
+1	Bytte av koordinator	[ho-koordinator]
+1	Henvendelse og koordinator, barnekoordinator og individuell plan (pdf)
+1	Henvendelse og koordinator, barnekoordinator og individuell plan - digitalt
+1	Henvendelse om Barnekoordinator/Koordinator/Individuell plan
+1	Henvendelse om Barnekoordinator/Koordinator/Individuell plan v2
+1	Henvendelse om Individuell plan/ koordinator	[ho-koordinator,ho-ip]
+1	Henvendelse om barnekoordinator	[ho-barnekoordinator]
+1	Henvendelse om barnekoordinator/koordinator og individuell plan
+1	Henvendelse om individuell plan/koordinator	[ho-koordinator,ho-ip]
+1	Henvendelse om individuell plan/koordinator/barnekoordinator
+1	Henvendelse om koordinator og individuell plan.pdf pdf, 142 kB, åpnes i nytt vindu.	[ho-koordinator,ho-ip]
+1	Henvendelse om koordinator/barnekordinator/individuell plan
+1	Henvisning om barnekoordinator/ koordinator	[ho-barnekoordinator,ho-koordinator]
+1	Individuell plan	[ho-ip]
+1	Individuell plan (pdf)	[ho-ip]
+1	Individuell plan med samtykkeerklæring (PDF, 450 kB)	[ho-ip]
+1	Individuell plan og koordinator - søknad om	[ho-koordinator,ho-ip]
+1	Individuell plan og/eller brukarkoordinator - søknad	[ho-koordinator,ho-ip]
+1	Individuell plan – søknad pdf, 34 kB.	[ho-ip]
+1	Koordinator - søknad/bytte	[ho-koordinator]
+1	Koordinator, barnekoordinator og individuell plan (IP)
+1	Koordinator/Individuell plan - Søknad	[ho-koordinator,ho-ip]
+1	Melding om behov for individuell plan og koordinator, eller barnekoordinator
+1	Melding om behov for individuell plan og/eller koordinator/barnekoordinator
+1	Melding om koordinator, barnekoordinator og individuell plan
+1	Samtykkeerklæring for utarbeidelse av individuell plan	[ho-ip]
+1	Skjema for søknad om individuell plan (.pdf)	[ho-ip]
+1	Søknad om barnekoordinator Kvam herad	[ho-barnekoordinator]
+1	Søknad om barnekoordinator, koordinator og individuell plan
+1	Søknad om individuell plan	[ho-ip]
+1	Søknad om individuell plan (KF-665-FK)	[ho-ip]
+1	Søknad om individuell plan/ brukerkoordinator	[ho-koordinator,ho-ip]
+1	Søknad om individuell plan/barnekoordinator og koordinerende enhet	[ho-barnekoordinator,ho-ip]
+1	Søknad om koordinator / individuell plan, Kvam herad	[ho-koordinator,ho-ip]
+1	Søknad om koordinator, barnekoordinator og/eller individuell plan
+1	Søknad om koordinator/individuell plan	[ho-koordinator,ho-ip]
+1	Søknadsskjema for barnekoordinator, koordinator og individuelle planer
+1	Søknadsskjema for individuell plan	[ho-ip]
+
+## k:introduksjonsprogram (tildelt: int-intro; 27 skjema)
+7	Introduksjonsprogram - påmelding
+1	Deltaking i introduksjonsprogrammet
+1	Digital ettersendelse til introduksjonsprogram
+1	Egenmelding introduksjonsprogrammet
+1	Egenmelding ved fravær fra introduksjonsprogram
+1	Flyktningstjenesten - Søknad om deltakelse på Modum kommunes Introduksjonsprogram
+1	Fødsels- og omsorgspermisjon introduksjonsprogrammet
+1	Introduksjonsprogram for nyankomne flyktningar og innvandrarar - søknad om deltaking
+1	Introduksjonsprogram-påmelding
+1	Introduksjonsprogrammet: klage på vedtak
+1	Klage på introduksjonsprogram
+1	Kontaktskjema for tidligere deltakere i introduksjonsprogram
+1	Påmelding introduksjonsprogram
+1	Religiøse høytidsdager introduksjonsprogrammet
+1	Søke om deltagelse i introduksjonsprogram
+1	Søknad om introduksjonsprogram
+1	Søknad om permisjon fra introduksjonsprogram
+1	Søknad om utvida introduksjonsprogram
+1	Trykk på denne lenka for å melde deg på introduksjonsprogrammet
+1	Velferdspermisjon introduksjonsprogrammet
+1	Voksenopplæring - permisjon fra introduksjonsprogram
+
+## k:kommunal-bolig (tildelt: bolig-bistand; 235 skjema)
+27	Kommunal bolig - søknad
+14	Søknad om kommunal bolig
+10	Utleiebolig - registrering
+7	Leie av kommunal bolig
+7	Oppseiing av leigeforhold
+6	Kommunal bustad
+6	Søknad om leie av kommunal bolig
+5	Kommunal bolig - leie (KF-459)
+4	Kommunal bolig - leie (KF-138)
+4	Søknad om kommunal bustad
+3	Hjelp til å skaffe eller beholde bolig
+3	Kommunal bolig
+3	Oppsigelse av kommunal bolig
+3	Søknad om hjelp til å skaffe eller beholde bolig
+2	Kommunal bolig - leie
+2	Kommunal bolig - leie (KF-694)
+2	Kommunal bolig - søknad om
+2	Kommunal bolig - søknad om leie
+2	Kommunal bustadtomt (VT-5)
+2	Oppseiing av kommunal bustad
+2	Oppsigelsesskjema for kommunal bolig
+2	Søknad om bytte av bolig eller fornyelse av leiekontrakt
+2	Søknad om dyrehold i kommunal bolig
+2	Søknad om leige av kommunal bustad
+1	Avvik/klage i leieforhold i bolig - Tromsøbolig KF
+1	Bistand til å skaffe eller beholde bolig
+1	Bolig - Søknad om kommunal bolig
+1	Bolig - Søknad om leie av kommunal bolig/leilighet
+1	Bolig for unge på Fornebu - søknad
+1	Bustad til utleige
+1	Dyrehold i kommunal bolig - søknad
+1	Feilmeldingsskjema for kommunal bolig
+1	Forlenge leie av kommunal bolig
+1	Har bustad å tilby for utleige
+1	Hjelp til å skaffe eller behalde bustad
+1	Hjelp til å skaffe eller behalde bustad - søknasskjema
+1	Innmelding av bolig til utleie Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Kartleggingsskjema for hjelp til å finne bolig
+1	Kjøp av bolig i borettslag - søknad
+1	Kjøp av bolig i forbindelse med GammelHeim-prosjektet - Søknad (5055)
+1	Kjøp av kommunal boligtomt
+1	Klage på bumiljø i kommunal bustad
+1	Klageskjema - kommunal bolig
+1	Kommal bustad
+1	Kommunal bolig - Oppsigelse Lenke til et annet nettsted.
+1	Kommunal bolig - Søknad
+1	Kommunal bolig - eie/leie
+1	Kommunal bolig - erklæring etterlatte gjenstander
+1	Kommunal bolig - klage på bomiljø
+1	Kommunal bolig - leie (KF-459-1838)
+1	Kommunal bolig - leie (KF-459-5055)
+1	Kommunal bolig - leie Lenke til et annet nettsted.
+1	Kommunal bolig - leie pdf, 106 kB.
+1	Kommunal bolig - melding om mangel på bolig
+1	Kommunal bolig - søke
+1	Kommunal bolig - søke om ekstra nøkkel
+1	Kommunal bolig - søknad om leie, forlengelse eller oppsigelse
+1	Kommunal bolig - søknadsskjema
+1	Kommunal bolig -søknad om å utvide antall hustandsmedlemmer
+1	Kommunal bolig pdf, 217 kB.
+1	Kommunal bolig pdf, 37 kB.
+1	Kommunal bolig søknadsskjema pdf, 124 kB, åpnes i nytt vindu.
+1	Kommunal bolig, søknad
+1	Kommunal bolig-søknad
+1	Kommunal bustad (multiform)
+1	Kommunal bustad - leige
+1	Kommunal bustad - leige (KF-P138-FK)
+1	Kommunal bustad - søknadsskjema
+1	Kommunal bustad i Årdal kommune - søknad
+1	Kommunal bustadtomt
+1	Kommunal husleiestøtte
+1	Kommunal utleiebolig: søknadsskjema om dyrehold
+1	Kommunale boliger
+1	Kommunale utleigebustader - søknad om leige
+1	Kultur - refusjon for drift av anlegg/husleige
+1	Ledig bolig
+1	Leie av kommunal bolig - elektronisk skjema
+1	Leie av kommunal bolig - pdf
+1	Leie av kommunal bolig - søknadsskjema
+1	Leie av kommunal leilighet i Montenegro
+1	Leie av kommunal utleiebolig
+1	Leie ut bolig
+1	Leige av kommunal bustad
+1	Meld avvik i bolig
+1	Melde interesse for omdisponering fra fritidsbolig til bolig
+1	Melding om bolig til leie
+1	OS - kommunal bolig
+1	Oppsigelse av leieforhold kommunal bolig
+1	Oppsigelse av leiekontrakt
+1	Registrering av mulige utleieboliger
+1	Registrering av tilgjengelig bolig
+1	Registrering av utleiebolig
+1	Si opp en kommunal bolig
+1	Sjekkliste for rydding og reingjering når du flyttar frå kommunal bustad
+1	Skaffe eller behalde bustad
+1	Skjema for naboklage - kommunale boliger
+1	Sosiale tjenester og bolig
+1	Spørjeskjema om potensielle utleigebustadar
+1	Stadfesting om delt bustad (PDF, 137 kB)
+1	Strynesoga: Bustad og familieskjema
+1	Søk om kjøp av kommunal bolig
+1	Søk om leie av kommunal bolig
+1	Søke om kommunal bolig
+1	Søknad om bistand til å skaffe eller beholde bolig
+1	Søknad om bolig
+1	Søknad om endring / tilpasning i kommunal bolig
+1	Søknad om endring av bygningstype for bolig i Matrikkelen (PDF, 216 kB)
+1	Søknad om fritak fra husleie på Tretten og Øyer samfunnshus
+1	Søknad om hjelp til å skaffe bolig
+1	Søknad om kommunal bolig (PDF, 41 kB)
+1	Søknad om kommunal bolig (utskriftsskjema-pdf)
+1	Søknad om kommunal bustad, Kvam herad
+1	Søknad om kommunal utleiebolig (pdf)
+1	Søknad om kommunal utleigebustad
+1	Søknad om leie av bolig
+1	Søknad om leie av bolig - Ordinær utleie
+1	Søknad om leie av kommunal bolig - papirsøknad
+1	Søknad om leie av kommunal bolig eller boligbistand
+1	Søknad om leie av kommunal leilighet
+1	Søknad om leige av bustad
+1	Søknad om leige av kommunal bolig
+1	Søknad om leige av privat bustad med kommunal tildeling/tilvising
+1	Søknad om subsidiert bolig
+1	Søknad om subsidiert bolig for 1.-års lærlinger
+1	Søknad om tildeling av kommunal bustadtomt i Bykle kommune
+1	Søknad om utleiebolig med eller uten tilrettelegging
+1	Søknad om utleigebustad med eller utan tilrettelegging
+1	Søknad om å leie kommunal bolig
+1	Søknad om å leige kommunal bustad
+1	Søknadskjema for kommunal bolig og bistand for de med boligsosiale utfordringer
+1	Tidligere brukt skjema - Leie av kommunal bolig
+1	Tilbod på utleigebustader for tilvisingsavtale med Husbanken
+1	Tilsynsrapport kommunal bustad
+1	Utleie av bolig til flykninger
+1	Utleige av bustad til Sogndal kommune (4640)
+1	Utleige av bustad til flykningar
+1	Utleigebustadar med tilvisningsavtale
+
+## k:legevakt-lege (tildelt: ho-legevakt; 4 skjema)
+1	Tilbakemelding om fastlege	[ho-fastlege]
+1	Tilbakemelding om fastlege - ettersende sensitiv informasjon	[ho-fastlege]
+1	Tilbakemelding til Drammen legevakt
+1	Tilbakemelding, klage eller ønsket vurdering - Legevakt (skjema.kf.no)
+
+## k:norsk-samfunnskunnskap (tildelt: int-norsk; 101 skjema)
+11	Opplæring i norsk og samfunnskunnskap for voksne innvandrere - påmelding
+6	Norsk
+4	Søknad om opplæring i norsk og samfunnskunnskap
+3	Søknad om kurs i norsk og 75 timer samfunnskunnskap
+3	Søknadsskjema om norskopplæring for voksne innvandrere
+2	Kveldskurs i norsk - påmelding
+2	Norskopplæring
+2	Norskopplæring for vaksne innvandrarar - søknad
+2	Påmelding til opplæring i norsk og samfunnskunnskap for vaksne innvandrarar
+2	Søknad om norskopplæring
+2	Søknad om opplæring i norsk og samfunnsfag
+1	75 timers samfunnskunnskapskurs
+1	Avtale om deltagelse på kurs i norsk og sammfunnskunnskap for voksne innvandrere
+1	Edinburgh Postnatal Depression Scale - Norsk
+1	Introduksjonsprogrammet med norskopplæring - søknadsskjema
+1	Kommunal utleiebolig for personer uten norsk bank ID
+1	Krav/søknad om opplæring i norsk og samfunnskunnskap
+1	Krav/søknad om opplæring i norsk og/eller samfunnsfag
+1	Kurs i samfunnskunnskap etter bestilling fra andre kommuner - påmelding
+1	Kurs i samfunnskunnskap for voksne - påmelding
+1	Kurs i samfunnskunnskap hybrid - påmelding
+1	Kurs i samfunnskunnskap med oppdatte datoer - påmelding
+1	Norsk for innvandrarar
+1	Norskkurs - søknad om dag- eller kveldskurs
+1	Norskkurs A1/A2, Påmelding
+1	Norskkurs og norskopplæring for fremmedspråklige
+1	Norskopplæring for minoritetsspråklige
+1	Norskopplæring for vaksne innvandrarar
+1	Norskopplæring for vaksne innvandrarar. Søknad
+1	Norskopplæring for voksne innvandrere
+1	Norskopplæring for voksne innvandrere - PDF
+1	Norskopplæring for voksne innvandrere - digitalt skjema
+1	Norskopplæring/Application for Norwegian language course - søknad
+1	Norskprøve. Samfunnskunnskapsprøve. Statsborgerskapsprøve
+1	Opplæring i norsk og samfunnsfag - søknadsskjema engelsk.pdf
+1	Opplæring i norsk og samfunnsfag - søknadsskjema norsk.pdf
+1	Opplæring i norsk og samfunnskunnskap
+1	Opplæring i norsk og samfunnskunnskap - Tution - Norwegian and social studies
+1	Opplæring i norsk og samfunnskunnskap for vaksne innvandrarar
+1	Opplæring i norsk og samfunnskunnskap for voksne innvandrere
+1	Påmelding til norskkurs
+1	Påmelding til norskkurs / Registration form for Norwegian courses
+1	Påmelding til opplæring i norsk språk og samfunnskunnskap for asylsøkere
+1	Påmelding til statsborgeskapsprøven eller prøve i samfunnskunnskap - EK0143
+1	Registrering 75 timer kurs i samfunnskunnskap
+1	Registrering til norskkurs
+1	Registrering til norskkurs for nåværende deltakere
+1	Registreringsskjema - Norskkurs
+1	Registreringsskjema - Norskopplæring
+1	Self-Compassion Scale Short Form - Norsk
+1	Skjema for kveldsundervisning i norsk
+1	Studiespesialiserende norsk og engelsk
+1	Studiespesialiserende norsk/norsk B2 og engelsk
+1	SØKNAD OM OPPLÆRING I NORSK FOR VOKSNE INNVANDRERE
+1	Søknad gratis norskkurs (VVO)
+1	Søknad om kurs i norsk som andrespråk
+1	Søknad om norsk og samfunnskunnskap for voksne minoritetsspråklige
+1	Søknad om norskkurs
+1	Søknad om norskopplæring (4640)
+1	Søknad om norskopplæring (KF-816)
+1	Søknad om norskopplæring VO
+1	Søknad om opplæring i norsk og / eller samfunnskunnskap
+1	Søknad om opplæring i norsk og samfunnskunnskap for voksne innvandrere
+1	Søknad om opplæring i norsk og sammfunnskunnskap
+1	Søknad om opplæring i norsk og/eller samfunnskunnskap
+1	Søknad om opplæring utover 600 timer - norsk skjema.doc
+1	Søknad om utvidelse av introduksjonsprogram og / eller utvidet norskopplæring
+1	Søknadsskjema Norsk med samfunnskunnskap
+1	Søknadsskjema for kurs i norsk og samfunnsfag
+1	Søknadsskjema gratis norskopplæring arbeidsinnvandrere
+1	The State Self-Compassion Scale Short Form - Norsk
+1	Voksenopplæring - Søknad om opplæring i norsk og samfunnskunnskap for voksne innvandrere - påmelding
+1	Ås læringssenter - Norskopplæring søknadsskjema (PDF)
+
+## k:norsk-samfunnskunnskap-fritak (tildelt: int-fritak; 37 skjema)
+8	Norskopplæring - fritak fra plikt til opplæring i norsk og samfunnskunnskap - søknad
+3	Norskopplæring - søknad om fritak frå plikt til opplæring i norsk og samfunnskunnskap
+2	Søknad om fritak fra plikt til opplæring i norsk og samfunnskunnskap
+2	Søknad om fritak fra plikt til opplæring i norsk/samfunnskunnskap
+2	Søknad om fritak fra plikt til å avlegge avsluttende prøve i norsk og samfunnskunnskap
+1	Fritak fra plikt til norsk og samfunnskunnskap for personer med oppholdstillatelse før 01.01.2016
+1	Fritak fra plikt til norskopplæring for personer med oppholdstillatelse etter 01.01.2016
+1	Fritak fra plikt til opplæring i norsk og samfunnskunnskap
+1	Fritak fra plikt til opplæring i norsk og/eller samfunnskunnskap
+1	Fritak fra plikt til samfunnskunnskap for personer med oppholdstillatelse etter 01.01.2016
+1	Fritak frå plikt til opplæring Norsk og samfunnsfag 010116-010121
+1	Fritak frå plikt til opplæring Norsk og samfunnsfag før 01.01.2016
+1	Fritak frå plikt til opplæring i Norsk og samfunnsfag etter 01.01.2021
+1	Søknad om fritak fra opplæring i norsk og samfunnskunnskap
+1	Søknad om fritak fra plikt til opplæring i norsk og/eller samfunnskunnskap
+1	Søknad om fritak frå plikt til opplæring og eller prøver i norsk og samfunnskunnskap
+1	Søknad om fritak i norsk og samfunnskunnskap
+1	Søknad om fritak i norsk og samfunnskunnskap (KF-695)
+1	Søknad om fritak til norsk og samfunnskunnskap 600 timer
+1	Søknad om fritak til opplæring i norsk og samfunnskunnskap
+1	Voksenopplæring - Søknad om fritak fra plikt til opplæring i norsk og samfunnskunnskap
+1	Voksenopplæring - søknad om fritak fra plikt til opplæring i norsk og samfunnskunnskap
+1	Ås læringssenter - Fritak fra plikt til norsk i henhold til integreringsloven (PDF)
+1	Ås læringssenter - Fritak fra plikt til norsk i henhold til introduksjonsloven (PDF)
+1	Ås læringssenter - Fritak fra plikt til samfunnskunnskap i henhold til introduksjonsloven (PDF)
+
+## k:okonomisk-sosialhjelp (tildelt: sos-okonomisk; 28 skjema)
+2	Kontakt- og kravskjema fra utleiere til Nav
+2	Søknad om økonomisk sosialhjelp
+2	Økonomisk stønad - søknad
+1	Innmelding av KVP deltakar NAV Nordfjord
+1	NAV - Søknad om økonomisk sosialstønad
+1	NAV Fauske - søknadsskjema økonomisk sosialhjelp pdf, 1 MB, åpnes i nytt vindu.
+1	NAV søknad og skjemaside (nav.no)
+1	NAV: søknad om kommunale tjenester i NAV
+1	NAV: søknad om økonomisk sosialhjelp (digitalt skjema)
+1	Sosialhjelp
+1	Sosialhjelp (NAV) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Søk om sosialhjelp på Nav.no
+1	Søknad om forlenga økonomisk stønad
+1	Søknad om sosialhjelp
+1	Søknad om økonomisk sosialhjelp (PDF, 213 kB)
+1	Søknad om økonomisk sosialhjelp - til utskrift
+1	Søknad om økonomisk stønad
+1	Søknad om økonomisk stønad/sosialhjelp
+1	Søknad økonomisk sosialhjelp
+1	Søknadsskjema for opplysning, råd og veiledning hos NAV
+1	Økonomisk rådgjeving/gjeldsrådgjeving NAV
+1	Økonomisk sosialhjelp (KF-113)
+1	Økonomisk sosialhjelp - søknad
+1	Økonomisk stønad
+1	Økonomisk stønad - søknad sosial
+
+## k:omsorgsbolig (tildelt: ho-omsorgsbolig; 27 skjema)
+7	Trygde-/omsorgsbolig - søknad
+4	Omsorgsbustad
+2	Søknad om omsorgsbolig
+2	Søknad om omsorgsbustad
+1	Henvendelse om kjøp av tilrettelagt bolig (pdf)
+1	Innspill navn omsorgsboliger på Borre
+1	Livsoppholdskonto - bofellesskap
+1	Omsorgsbolig - søknad om
+1	Omsorgsbolig - søknad pdf, 165 kB, åpnes i nytt vindu.
+1	Omsorgsbolig, søknadsskjema pdf, 160 kB.
+1	Omsorgsbustad - søknad
+1	Søknad om leie av kommunal bolig/omsorgsbolig
+1	Søknad om omsorgsbolig med og uten bemanning
+1	Søknad om omsorgsteneste, omsorgsbustad eller anna kommunal bustad
+1	Søknad om tilrettelagt bolig
+1	Søknadsskjema trygde og omsorgsbustad
+
+## k:omsorgsstonad (tildelt: ho-omsorgsstonad; 22 skjema)
+9	Omsorgsstønad - søknad
+4	Omsorgsstønad
+2	Omsorgslønn (KF-133)
+2	Søknad om omsorgsstønad
+1	Melding om utbetaling av omsorgslønn
+1	Omsorgsstønad og kartlegginsskjema
+1	Omsorgsstønad-søknad
+1	Søknad om avlastning, personleg assistanse og omsorgsstønad
+1	Søknadsskjema for omsorgsstønad
+
+## k:psykisk-helse-rus (tildelt: ho-psykisk-rus; 64 skjema)
+4	Rask psykisk helsehjelp
+3	Henvendelse til Rask psykisk helsehjelp
+2	Henvendelse til psykisk helsetjeneste for barn og unge
+2	Kontaktskjema for psykisk helse barn og unge
+2	Kontaktskjema for psykisk helseteam for barn og unge
+2	Rask psykisk helsehjelp - kontaktskjema
+1	Bekymringsmelding om innbyggers helse, rus eller boforhold
+1	Bekymringsmelding til Helse og Mestring
+1	Book-In - Rask psykisk helsehjelp
+1	Etikkrådet for helse og mestring - Henvendelse (3218)
+1	Forebyggende psykisk helseteam for voksne (FPH)
+1	Helse og mestring - Påmelding til allmøter for dialog og utvikling
+1	Henvendelse familiestøtte og psykisk helsetjeneste
+1	Henvendelse for kontakt med Psykisk helse og avhengighet
+1	Henvendelse om veiledning fra Psykisk helse
+1	Henvendelse til Mestringteam
+1	Henvendelse til psykisk helse
+1	Henvendelse til psykisk helse, barn og unge
+1	Henvendelse til psykisk helsetjeneste for barn og unge med familie (0 – 18 år)
+1	Henvendelsesskjema - rask psykisk helsehjelp
+1	Henvendelsesskjema Rustjenesten
+1	Høringsinnspill til Temaplan for Helse og Mestring
+1	Inn på Tunet for psykisk helse og livsmestring
+1	Kartlegging - Psykisk helsehjelp (KF-820-4640)
+1	Kontaktskjema - Psykisk helse- og rustjeneste
+1	Kontaktskjema - psykisk helseteneste for vaksne
+1	Kontaktskjema psykisk helse og rus
+1	Kontaktskjema psykisk helseteam for barn og unge
+1	Kontaktskjema til enhet Helse barn og unge - Forebyggende psykisk helseteam
+1	Koronavirus - Registrering av arrangement
+1	Koronavirus - Registrering av frivillige
+1	Koronavirus - Registrering av helsefaglig kompetanse
+1	Kurs i rask psykisk helsehjelp
+1	Psykisk helse og rus - Skjema for selvhenvisning
+1	Psykisk helsearbeid, barn og unge - henvisning
+1	Psykisk helsetilbod for barn og unge
+1	Påmelding Temakveld om rus
+1	Påmelding legemiddelkurs helse og mestring
+1	Påmelding til kurs - Rask Psykisk helsehjelp (4022)
+1	Påmelding til stressmestringskurs (nov/des 2026)
+1	Påmelding til ulike kurs og undervisningstilbud for rus og psykisk helse
+1	Rask psykisk helsehjelp - skjema for selvhenvisning
+1	Rus-og psykiatritjeneste - søknadskjema pdf, 216 kB.
+1	Samtykke - psykisk helsehjelp
+1	Samtykke til henvendelse til psykisk helse barn og unge
+1	Sinnemestringskurs - påmelding
+1	Skjema for personalteam - helse og mestring
+1	Søknad om Rask psykisk helsehjelp
+1	Søknad om boligsosial bistand i avdelingen for forebygging, mestring og boligtiltak, psykisk helse og rus
+1	Søknad om hjelp - psykisk helseteam barn og unge
+1	Søknad om rask psykisk helsehjelp - Eidsvoll
+1	Søknad om tjenester - Psykisk helse og rus
+1	Søknad psykisk helsetjeneste, barn og unge fra 0 til 23 år
+1	Tankevirus
+1	Timebestilling - Rask Psykisk helsehjelp (4022)
+
+## k:startlan (tildelt: bolig-startlan; 30 skjema)
+3	Startlån
+3	Startlån og tilskudd
+3	Søknad om startlån
+2	Startlån (KF-205)
+2	Startlån - endring av lånevilkår
+1	Bolig - Søknad om startlån/tilskudd, Husbanken
+1	Endre lånebetingelser på Startlån
+1	Forespørsel om avdragsfri periode - startlån
+1	Førespurnad om avdragsutsetting – Startlån
+1	Startlån (Husbanken)
+1	Startlån bolig - informasjon og søknadsskjema
+1	Startlån fra kommunen (husbanken.no)
+1	Startlån og tilskudd - søknadsskjema
+1	Startlån og tilskudd fra kommunen (Husbanken) - søknad om
+1	Startlån og tilskudd til bolig
+1	Startlån, tilskudd til etablering og tilpasning
+1	Startlån/tilskudd fra kommunen
+1	Søk om startlån (husbanken)
+1	Søknad om endring av lånevilkår for startlån
+1	Søknad om startlån og tilskudd
+1	Søknad om startlån og tilskudd fra kommunen
+1	Søknad om startlån/tilskudd til kjøp av bolig
+
+## k:stottekontakt (tildelt: ho-stottekontakt; 36 skjema)
+4	Søknad om støttekontakt
+2	Bli støttekontakt
+1	Aktivitetskontakt - rapport på oppdrag fra Moss barneverntjeneste
+1	Barnevern, miljøarbeider/støttekontakt/tilsynsfører - søknad
+1	Behov for støttekontakt
+1	Bli avlastningshjem eller støttekontakt for personer med funksjonsnedsettelser
+1	Bli fritidskontakt (støttekontakt)
+1	Eg melder meg som støttekontakt
+1	Eg vil gjerne vere støttekontakt
+1	Egenpresentasjon for deg som ønsker å jobbe som støttekontakt
+1	Egenpresentasjonsskjema for fritidskontakter
+1	Engasjement som støttekontakt
+1	Fritids- og støttekontakt
+1	Fritidskontakt
+1	Fritidskontakttjeneste - søknad
+1	Interesseskjema - støttekontakt for barneverntenesta
+1	Interesseskjema for deg som vil bli støttekontakt
+1	Intervjuskjema for støttekontaktar
+1	Open søknad på stilling som fritidskontakt
+1	Oppdragsavtale støttekontakt
+1	Personalskjema for støttekontaktar
+1	Reiseregning fritidskontakt
+1	Stadfesting av rettar og plikter - støttekontakt
+1	Støttekontakt - Helse og omsorg
+1	Støttekontakt/fritidskontakt - regning
+1	Søk om å få støttekontakt eller fritidskontakt
+1	Søknad om støttekontakt - aktivitetskontakt - treningskontakt
+1	Søknad om å få fritidskontakt
+1	Søknad om å få støttekontakt
+1	Søknad om å få støttekontakt - til utskrift
+1	Søknad som fritidskontakt
+1	Vil du bli fritidskontakt?
+
+## k:sykehjem (tildelt: ho-langtid; 4 skjema)
+1	Kartleggingsskjema institusjonsplass
+1	Svar på tilbod om bustad/langtidsopphald
+1	Søknad om fradrag for boutgifter i egenbetaling for institusjonsplass
+1	Søknad om heldøgns omsorgsbolig
+
+## k:tilskudd-bolig (tildelt: bolig-tilskudd; 42 skjema)
+10	Tilskudd til utredning og prosjektering av bolig - søknad
+3	Søknad om tilskudd til utredning og prosjektering av bolig
+2	Søknad om boligtilskudd
+2	Tilskudd til tilpasning av bolig - søknad
+2	Tilskudd til utredning og prosjektering for tilpasning av bolig
+1	Boligtilskudd
+1	Boligtilskudd - Søknad om (1838)
+1	Boligtilskudd - søknad, Husbanken
+1	Boligtilskudd til etablering av bolig - informasjon og søknadsskjema
+1	Kommunalt tilskot til utbetring av bustad - søknad om (VT-4)
+1	Krav til søknad om tilskudd, boligbygging i Bardu 2018-2021
+1	Stimuleringstilskudd og reglement for tilskudd til oppføring av ny bolig
+1	Søk om tilskudd til utbedring og prosjektering av bolig
+1	Søknad om bustadtilskot
+1	Søknad om bustadtilskot til utgreiing og prosjektering
+1	Søknad om kommunalt tilskot til ENØK-tiltak i bustader - 2026
+1	Søknad om lån/tilskot for kommunalt tilsette med kjøp av eigen bustad
+1	Søknad om tilskot til bustadbyggjing / kjøp av leilegheit
+1	Søknad om tilskot til oppgradering av utleigebustad
+1	Søknad om tilskot til renovering av bustad
+1	Søknad om tilskudd til boligbygging
+1	Søknad om tilskudd til bygging av helårsbolig
+1	Søknadsskjema tilskudd til prosjektering og tilpasning
+1	Tilskot til bygging av heilårsbustad
+1	Tilskot til bygging av utleigebustad
+1	Tilskudd til boligbygging utenfor boligfelt i Beiarn kommune
+1	Tilskudd til bygging av bolig
+1	Tilskudd til utredning og prosjektering av bolig
+
+## k:trygghetsalarm (tildelt: ho-praktisk-bistand; 27 skjema)
+6	Trygghetsalarm - søknad
+2	Kontrakt/bestilling av alarmtjenester
+2	Søknad om trygghetsalarm
+2	Trygghetsalarm
+2	Trygghetsalarm (KF-126)
+1	Alarm - Bestilling av kontroll for driftsetting
+1	Alarm - Endre varslingspersoner
+1	Alarm - Kundeskjema
+1	Alarm - Oppsigelse
+1	Bestill tilgang til velferdsteknologi
+1	Endring av kontaktliste for alarmavtale
+1	Førespurnad om tryggleiksalarm
+1	Kontrakt - Levering av alarmtjenester
+1	Leie av trygghetsalarm
+1	Oppsigelse av alarmkunde
+1	Svarslipp tryggleiksalarm
+1	Ønske om aksjon fra 110-sentralen ved annet enn brannalarm
+1	Ønske om heisalarm
+
+## t:egenbetaling-inntektsforhold-oppgave-over (tildelt: ho-praktisk-bistand; 2 skjema)
+2	Egenbetaling - oppgave over inntektsforhold
+
+## t:egenmelding-fravaer-kvalifiseringsprogram (tildelt: sos-kvp; 2 skjema)
+2	Egenmelding ved fravær fra kvalifiseringsprogram
+
+## t:eigenbetaling-inntekstforhold-oppgave-over (tildelt: ho-praktisk-bistand; 2 skjema)
+2	Eigenbetaling - Oppgåve over inntekstforhold
+
+## t:eigenbetaling-inntektsforhold-oppgave-over (tildelt: ho-praktisk-bistand; 2 skjema)
+2	Eigenbetaling - Oppgåve over inntektsforhold
+
+## t:eining-koordinerande (tildelt: ho-ip; 3 skjema)
+2	Melding til koordinerande eining
+1	Koordinerande eining
+
+## t:husbanken-lan (tildelt: bolig-startlan; 1 skjema)
+1	Søknad om lån fra Husbanken
+
+## t:kvalifiseringsprogram (tildelt: sos-kvp; 2 skjema)
+2	Søknad om kvalifiseringsprogram

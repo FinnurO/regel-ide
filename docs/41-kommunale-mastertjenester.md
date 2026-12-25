@@ -73,6 +73,19 @@ Migrasjonen er `20261224104304_KommunemasterLokalVariasjon`. Koden står i `src/
   plan 4, betinget 7 og lokal pris 1. Uenighetene ble avgjort i runde 2 (`runde2-g1..g4.json`); ingen står igjen, men fem spørsmål står på
   uklarhetslista (§9). De bindende nivåene er fulgt. Ni mastere er rettet etter målingen (§7). `beslutninger.json` har hver endring med
   fra, til og grunnlag. Lovpålagte per nivå: lik i hele landet 73 (før 87), lokalt skjønn 56 (39), lokal forskrift mulig 29 (31), påkrevd 8 (9).
+- [Ny, skjemarunden 2026-12-24] **Skjemarunden** (2026-12-24, `kommune-mastere/skjemarunde/`): fem juristagenter vurderte et stratifisert utvalg på 429 tildelte skjema
+  (frø 20261229; delte klynger overrepresentert) og gikk gjennom navnelistene for hele klynger. Svarene: 338 riktig, 60 feil, 31 usikker.
+  Reglene er rettet for hele mønstre, ikke enkeltkort, i `skjemarunde/regler.py`, som generatoren leser: 111 delte klynger med
+  navneregler (der «@» er klyngens mål), to navneregler for skjema som ikke er handlinger i en tjeneste (personal og rekruttering av
+  oppdragstakere), 33 navneregler for tilskuddsklyngene (`tillegg_regler`, før typenes egne navneregler) og 31 navneregler for skjema i
+  klynger uten master (`uplassert_regler`). Tildelingen i C# (`KommunemasterTjeneste.Tildel`) har de samme stegene. Prinsippet er presisjon
+  først: et navn som ikke sikkert hører til én master, står utildelt med grunnen, og havner på uklarhetslista (§9) når ingen master passer.
+  2 304 skjema fikk et annet mål. Etter runden er 10 181 av 15 256 skjema tildelt (8 162 til lovpålagte og kompetanser, 2 019 til
+  tilleggstyper); 5 075 står utildelt (før 4 164): 1 482 i klynger uten master, 1 476 i fjernede klynger, 1 153 utelatt av en delt
+  klynges regel, 649 i klynger som ikke er tjenester, 194 personal og rekruttering, 75 i tilskuddsklyngene og 46 med en annen ansvarlig.
+  Modellerersvaret på hver vurdering står i `skjemarunde/modeller-svar.json`: 79 av 91 feil eller usikre er rettet som juristen foreslo,
+  og 12 er tatt ut (utildelt) fordi juristen selv mente at ingen master passer eller ikke kunne avgjøre det. Fem som juristen sa var
+  riktige, har fått målene juristen la til. Ingen uenighet sto igjen, så ingen gikk til runde 2.
 - **Tallene:** 166 lovpålagte, 11 kompetanser og 36 tilleggstyper. 40 kandidater er tatt ut (handling 10, dublett 4, statlig 1, uklarhet 2,
   aktørplikt 3, intern 20). 11 092 av 15 256 skjema er tildelt (8 941 til lovpålagte og kompetanser, 2 151 til tilleggstyper).
 
@@ -176,6 +189,7 @@ svarene ligger i `kommune-mastere/presisjon/` (`lag_utvalg.py`, `mal.py`, `malin
 | Variasjonsnivå, etter nivårunden | 60 av alle 177 (20261229), to nye agenter | 51 | 0,85 (0,74–0,92) |
 | Formål og resultat, etter nivårunden | samme | 56 | 0,93 (0,84–0,97) |
 | Skjema til master | 60 av 11 092 tildelte (20261226) | 51 | 0,85 (0,74–0,92) |
+| Skjema til master, etter skjemarunden | 120 av 10 181 tildelte (20261230), to nye agenter | 115 | 0,96 (0,91–0,98) |
 
 Ingen holdt terskelen (0,9 og nedre grense 0,8) i den første målingen. 18 feil som begge agentene var enige om, er rettet etter målingen
 (`rettet_etter_maling`); tallene for nivå og formål er fra før rettingen.
@@ -206,6 +220,15 @@ skjønn, formål og resultat, definisjonene og korpuset (`presisjon/lag_utvalg_n
 Reglene `kommunemaster-niva` og `kommunemaster-formal-resultat` er nye; `kommunemaster-liste` er nivået, 51/60, som fortsatt er den
 svakeste dimensjonen.
 
+[Ny, skjemarunden 2026-12-24] Skjemakoblingen er målt på nytt etter skjemarunden (§4): et enkelt tilfeldig utvalg på 120 av alle
+10 181 tildelte skjema (`presisjon/lag_utvalg_skjema2.py`, frø 20261230), trukket etter rettingene og før svarene, vurdert av to nye
+juristagenter som ikke hadde sett skjemarunden, rettelsene eller de tidligere målingene (`svar-skjema2-c1.json`, `svar-skjema2-c2.json`,
+`mal_skjema2.py`, `maling-skjema2.json`). C1 sa riktig på 119, C2 på 115; begge riktig på 115: 0,96 (Wilson 95 % 0,91–0,98). Den holder
+terskelen, så `POST /api/kommunetjenester/instanser` lager instanser per kommune og master og kobler skjemaene, og ventende forslag fra
+regelen settes til «Erstattet» (§5). Ikke riktig: to «registrering av vannmåler» og én vannmåler til (gebyr, ikke tilknytning), et
+TT-skjema på fylkeskommunens domene og en plan for arbeidsvarsling. Ingen delmengde er valgt etter svarene; de kjente feilene står på
+uklarhetslista og rettes i neste runde med ny måling.
+
 ## 8. Visningene
 
 - **Appen** (docs/09 §68): oversikten for en kommunemaster har kortet «Kommunene» (variasjon, pris, myndighetskilde, merknader, instanser
@@ -229,6 +252,10 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - [Ny, hjemmelsrunden 2026-12-24] Fire mastere har hjemmel som ikke kan kontrolleres i korpuset (oljeholdig avløpsvann, tilskudd til
   etablering og tilpasning, hogst i vernskog, regionale miljøtilskudd). Inkurien i barnehageloven om kommunens forskrift om pedagogisk
   bemanning kan ikke kontrolleres i korpuset. Om kommunens vedtak om eiendomsskatt er forskrift, er uklart.
+- [Ny, skjemarunden 2026-12-24] Ti uklarheter fra skjemarunden står i fasitfila med `kilde: skjemarunden`: VA-gebyr og vannmåler (kjent
+  feil fra målingen), TT-ordningen (kjent feil), arbeidsvarsling, tilbud uten master (matombringing, trygghetsalarm, dag- og
+  arbeidstilbud, salg av kommunale boliger og leie-til-eie, spørretime, forsøpling), melding om tiltak unntatt søknadsplikt, tilsyn og
+  prøver, «norm om bemanning», motorferdsel i verneområder, samleskjema med flere mulige mål og tre spørsmål om tilleggstypene.
 - Hjemmelen i biblioteket over lokale forskrifter er utledet fra tittelen og er ikke sikker (6 av 31 bekreftet); for sykehjemsforskrifter
   er den sannsynligvis feil. Tre eldre lokale forskrifter i utvalget kan være erstattet.
 - [Ny, nivårunden 2026-12-24] Tre bindende nivåer står mot lovteksten eller målingen, uendret til prosjekteieren avgjør: ulovlighetsoppfølging

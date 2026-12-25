@@ -1,0 +1,1368 @@
+# Navneliste g1: alle distinkte skjemanavn per klynge (antall, navn). Tildelingen står i overskriften; et navn med en annen tildeling enn klyngens vanligste har den i hakeparentes.
+
+## k:barnehage-dispensasjon (tildelt: bhg-disp-utdanning; 113 skjema)
+10	Barnehage - søknad om midlertidig dispensasjon fra krav til personale
+7	Barnehage – søknad om dispensasjon fra kravet om norskferdigheter for personer med yrkeskvalifikasjoner som styrer eller pedagogisk leder, jfr. 28 i barnehageloven
+7	Barnehage – søknad om dispensasjon fra utdanningskravet i barnehageloven 25
+7	Barnehage – søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning - jfr. forskrift om pedagogisk bemanning og dispensasjon i barnehager	[bhg-disp-pedagognorm]
+5	Barnehage-søknad om mellombels dispensasjon frå utdanningskrav, norskkrav eller minimumsnorm	[bhg-disp-utdanning,bhg-disp-pedagognorm]
+3	Mellombels dispensasjon frå utdanningskrav for pedagogisk leiar, barnehagelærar eller styrar - søknad
+3	Søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning	[bhg-disp-pedagognorm]
+3	Søknad om midlertidig dispensasjon fra utdanningskravet
+3	Søknad om midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder i barnehage
+2	Barnehage - dispensasjonar	[bhg-disp-utdanning,bhg-disp-pedagognorm,bhg-disp-grunnbemanning]
+2	Barnehage - søknad om midlertidig dispensasjon fra utdanningskrav for pedagogisk leder/styrer
+2	Søknad om dispensasjon fra utdanningskravet
+1	Barnehage - Midlertidig dispensasjon fra norm for pedagogisk bemanning	[bhg-disp-pedagognorm]
+1	Barnehage - Midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder - søknad
+1	Barnehage - Søknad om mellombels dispensasjon frå utdanningskrav, norskkrav eller minimumsnorm	[bhg-disp-utdanning,bhg-disp-pedagognorm]
+1	Barnehage - Søknad om midlertidig dispensasjon fra krav til personalet i barnehage
+1	Barnehage - Søknad om midlertidig dispensasjon fra utdanningskravet
+1	Barnehage - midlertidig dispensasjon	[bhg-disp-utdanning,bhg-disp-pedagognorm,bhg-disp-grunnbemanning]
+1	Barnehage - midlertidig dispensasjon fra utdanningskrav
+1	Barnehage - midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder
+1	Barnehage - søknad om midlertidig dispensasjon for krav til personale
+1	Barnehage - søknad om midlertidig dispensasjon fra minimumsnorm for grunnbemanning	[bhg-disp-grunnbemanning]
+1	Barnehage - søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning	[bhg-disp-pedagognorm]
+1	Barnehage - søknad om midlertidig dispensasjon fra norskkrav
+1	Barnehage - søknad om midlertidig dispensasjon fra utdanningskrav
+1	Barnehage - søknad om midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder i barnehage
+1	Barnehage – søknad om dispensasjon fra kravet om norskferdigheter for personer med yrkeskvalifikasjoner som styrer eller pedagogisk leder
+1	Barnehage – søknad om dispensasjon fra utdanningskravet
+1	Barnehage – søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning	[bhg-disp-pedagognorm]
+1	Barnehagedrift - søknad om dispensasjon frå krav om utdanning
+1	Barnehagedrift - søknad om dispensasjon frå norm for pedagogisk bemanning	[bhg-disp-pedagognorm]
+1	Dispensasjon fra norm for pedagogisk bemanning	[bhg-disp-pedagognorm]
+1	Dispensasjon fra norm om bemanning i barnehage	[bhg-disp-grunnbemanning]
+1	Dispensasjon fra utdanningskravet i barnehage
+1	Dispensasjon fra utdanningskravet i stilling som styrer og pedagogisk leder - KF skjema
+1	Dispensasjon fra utdanningskravet i stilling som styrer og pedagogisk leder - søknad (KF-805)
+1	Dispensasjon fra utdanningskravet som barnehagelærer
+1	Dispensasjon frå utdanningskrav som styrar og pedagogisk leiar (multiform)
+1	Dispensasjon frå utdanningskravet i barnehagar
+1	Kartlegging av pedagogisk bemanning – dispensasjon frå utdanningskravet
+1	Mellombels dispensasjon for pedagogisk bemanning	[bhg-disp-utdanning,bhg-disp-pedagognorm,bhg-disp-grunnbemanning]
+1	Mellombels dispensasjon frå pedagogisk bemanning	[bhg-disp-utdanning,bhg-disp-pedagognorm,bhg-disp-grunnbemanning]
+1	Mellombels dispensasjon frå utdanningskravet for styrar og pedagogisk leiar
+1	Midlertidig dispensasjon fra grunnbemanningen i barnehage - søknad	[bhg-disp-grunnbemanning]
+1	Midlertidig dispensasjon fra utdanningskrav pedagogisk leder og styrer i barnehage - søknad
+1	Midlertidig dispensasjon fra utdanningskravet
+1	Midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder
+1	Søknad om dispensasjon - utdanningskrav for barnehagepersonale
+1	Søknad om dispensasjon fra krav til norm for personale i barnehage	[bhg-disp-utdanning,bhg-disp-pedagognorm,bhg-disp-grunnbemanning]
+1	Søknad om dispensasjon fra norm for pedagogisk bemanning	[bhg-disp-pedagognorm]
+1	Søknad om dispensasjon fra utdanningskrav - barnehage
+1	Søknad om dispensasjon frå norm for pedagogisk bemanning	[bhg-disp-pedagognorm]
+1	Søknad om dispensasjon frå utdanningskravet
+1	Søknad om dispensasjon frå utdanningskravet for styrar og pedagogisk leiar
+1	Søknad om mellombels dispensasjon frå utdanningskravet
+1	Søknad om mellombels dispensasjon frå utdanningskravet for pedagogisk leiar
+1	Søknad om midlertidig dispensasjon for utdanningskravet
+1	Søknad om midlertidig dispensasjon fra forskrift om pedagogisk bemanning	[bhg-disp-pedagognorm]
+1	Søknad om midlertidig dispensasjon fra norm for grunnbemanning	[bhg-disp-grunnbemanning]
+1	Søknad om midlertidig dispensasjon fra utdanningskrav, norskkrav eller minimumsnorm for ansatte i barnehager	[bhg-disp-utdanning,bhg-disp-pedagognorm]
+1	Søknad om midlertidig dispensasjon fra utdanningskrav/pedagognorm	[bhg-disp-utdanning,bhg-disp-pedagognorm]
+1	Søknad om midlertidig dispensasjon fra utdanningskravet for pedagogisk leder/styrer
+1	Søknad om midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder
+1	Søknad om midlertidig dispensasjon fra utdanningskravet for styrer/pedagogisk leder
+1	Søknad om midlertidig dispensasjon frå utdanningskrav for pedagogisk personal i barnehage
+1	Søknad om midlertidig dispensasjon frå utdanningskravet
+1	Søknad om midlertidig dispensasjon frå utdanningskravet for styrar og pedagogisk leiar i barnehage
+1	Søknadsskjema om midlertidig dispensasjon fra norskferdigheter for personer med utenlandske yrkeskvalifikasjoner som styrer eller pedagogisk leder
+1	Søknadsskjema om midlertidig dispensasjon fra utdanningskravet
+1	Søknadsskjema – midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder
+1	Utkast - Søknad om midlertidig dispensasjon fra utdanningskrav for styrer eller pedagogisk leder
+
+## k:barnehage-godkjenning (tildelt: bhg-etablering,bhg-driftsgodkjenning; 30 skjema)
+10	Barnehage - søknad om godkjenning (barnehageloven)
+3	Barnehage - søknad om godkjenning (barnehagelova)
+3	Godkjenning av barnehage
+3	Søknad om godkjenning av barnehage
+2	Søknad om godkjenning av barnehage og søknad om tilskot
+1	Barnehage - Godkjenning av ordinær barnehage i Harstad kommune etter Barnehagelovens § 6 og § 14
+1	Barnehage - Søknad om godkjenning av barnehage etter barnehageloven
+1	Barnehage - Søknad om godkjenning av tilleggslokale for barnehage	[bhg-etablering]
+1	Barnehage - søknad om godkjenning av etablering/utvidelse	[bhg-etablering]
+1	Barnehage – søknad om godkjenning etter Barnehageloven § 14
+1	Godkjenning av barnehage - søknad
+1	Godkjenning av familiebarnehage	[bhg-driftsgodkjenning]
+1	OU - Søknad om godkjenning av barnehage
+1	Søknad om kommunal godkjenning av barnehagedrift	[bhg-driftsgodkjenning]
+
+## k:barnehage-miljo (tildelt: bhg-miljo; 7 skjema)
+1	Barnehage - Melding om bekymring for trygt og godt barnehagemiljø i barnehagen - Til barnehagemyndighet
+1	Barnehage - Melding om bekymring for trygt og godt barnehagemiljø i barnehagen -Til styrer av barnehagen
+1	Klage på psykososialt barnehagemiljø
+1	Meld frå om barnehagemiljø, trivsel og tryggleik
+1	Registrering av systemsak - Kap. 8 - Trygt og godt barnehagemiljø
+1	Varsling til barnehageeigar om psykososialt miljø i barnehagen
+1	§§41-43 Melding om sak - Barnehagemiljø - Selbu
+
+## k:barnehage-plass (tildelt: bhg-plass; 230 skjema)
+7	Barnehageplass - søknad
+5	Søknad om barnehageplass
+4	Barnehageplass
+4	Melding til barnehagemyndigheten
+3	Barnehageplass - overføring, endring, permisjon, oppsigelse
+3	Melding til barnehagemynde
+3	Søk barnehageplass
+2	Barnehage - Ny plass, endring og overflytting (KF-101)
+2	Barnehage - Ny plass, overflytting og endring av oppholdstid
+2	Barnehage - Permisjon og oppsigelse (KF-121)
+2	Egenvurderingsskjema for barnehager
+2	Helseerklæring barnehage
+2	Helseerklæring for kommunal barnehage
+2	Melding til barnehagemyndighet
+2	Oppsigelse av barnehageplass
+1	Alternativt tilbud til sommerstengte barnehager
+1	Barnehage
+1	Barnehage - Egenvurderingsskjema for barnehager
+1	Barnehage - Erklæring om helsetilstand
+1	Barnehage - Helseerklæringer og tilstand for barn i barnehage
+1	Barnehage - Ny plass (KF-181)
+1	Barnehage - Ny plass (søknad i Visma Flyt Barnehage)
+1	Barnehage - Ny plass og endring (KF-399)
+1	Barnehage - Ny plass, endring og oppsigelse
+1	Barnehage - Ny plass, endring og overflytting (KF-101F)
+1	Barnehage - Ny plass, endring og overflytting (MF-11)
+1	Barnehage - Ny plass, endring og overflytting Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Barnehage - Ny plass, endring og overflytting Lenke til et annet nettsted.
+1	Barnehage - Ny plass, overflytting, endring av oppholdstid og oppsigelse
+1	Barnehage - Ny plass, utvidelse, ekstra timer, reduksjon, permisjon og oppsigelse
+1	Barnehage - Oppsigelse (KF-102)
+1	Barnehage - Permisjon
+1	Barnehage - Permisjon (KF-103)
+1	Barnehage - Samtykke til informasjonsoverføring mellom barnehagar
+1	Barnehage - Samtykke til utdeling av jodtabletter ved en atomhendelse
+1	Barnehage - Søknad om permisjon utover to uker
+1	Barnehage - Søknad om plass. Oppsigelse av plass.
+1	Barnehage - Tillatelses- og reservasjon for barn i kommunale barnehager
+1	Barnehage - erklæring om barnets helsetilstand
+1	Barnehage - foresattportal for barnehage - her søkjer du om barnehageplass!
+1	Barnehage - kontaktinformasjon og samtykke fra foreldre
+1	Barnehage - kontaktinformasjon og samtykke fra foresatte
+1	Barnehage - kontaktinformasjon og samtykkeerklæring
+1	Barnehage - kontaktopplysninger om foresatte (NKO-89)
+1	Barnehage - kontroll av barnehagens regeletterlevelse
+1	Barnehage - ny plass, endring og overflytting.
+1	Barnehage - ny plass, overflytting, permisjon, endring av oppholdstid eller oppsigelse
+1	Barnehage - opplysninger om organisasjonen
+1	Barnehage - oppsigelse.
+1	Barnehage - samtaleskjema
+1	Barnehage - søk om plass (Vigilo)
+1	Barnehage - søkje plass, endre
+1	Barnehage - søkje plass, endring, oppseiing
+1	Barnehage - søknad om lavere pris
+1	Barnehage - søknad om plass
+1	Barnehage - søknad om plass, endring eller oppseiing
+1	Barnehage - søknad om refusjon av vesentlig høyere pensjonsutgifter for private barnehager
+1	Barnehage - søknad om sommarbarnehage og registrering av ferie
+1	Barnehage - søknadsskjema
+1	Barnehage -søknadsskjema i Foreldreportalen
+1	Barnehage Søkje eller endre plass, barnehagen, pris, barnehageruta, tilpassa tilbod.
+1	Barnehage egenvurderingsskjema
+1	Barnehage foreldre portal (søknader mm)
+1	Barnehage kommunal - endre regningsmottaker
+1	Barnehage søknad - Ny plass, endring og overflytting
+1	Barnehage søknad - Sommerbarnehage
+1	Barnehage – ny plass, permisjon, endring og oppsigelse
+1	Barnehage, opplysninger og samtykker
+1	Barnehagen sitt samarbeid med foreldre som ikkje bur saman
+1	Barnehageopptak - søknad
+1	Barnehageplass - Svar på tilbud (KF-634)
+1	Barnehageplass - grunngjeving
+1	Barnehageplass - søke uten norsk personnummer
+1	Barnehageplass - søknad om plass/endring
+1	Barnehageplass - søknad om plass/endring Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Barnehageplass - søknad, endring og oppsigelse
+1	Barnehageplass - søknad, oppsigelse, endring
+1	Barnehageplass - søknadsskjema
+1	Barnehageplass - valg av plass
+1	Barnehagesøknad Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Barnehagesøknad for personer /flyktninger uten norsk personnummer
+1	Bestillie bokkasser til barnehager
+1	Bestilling av tilgang - IST barnehage
+1	Bestilling drøftingsmøte barnehage
+1	Bokkasser for barnehage
+1	Egenerklæring fra søker om godkjenning etter annet lovverk - barnehage
+1	Egenkontrollskjema barnehage (KF-682)
+1	Egenvurderingsskjema for barnehagene
+1	Endring av barnehageplass Lenke til et annet nettsted.
+1	Erklæring om barnets helse til barnehagen
+1	Erklæring om helsetilstand for barn i kommunal barnehage
+1	Evalueringsskjema om individuelt barnehagetilbud for barn med nedsatt funksjonsevne
+1	Flytting og barnehageplass
+1	Foreldresamtykke til overføring av barnehagemappe - KF skjema
+1	Forespørsel om veiledning fra tverrfaglig veiledningsteam (barnehage)
+1	Godkjenning av ordinær barnehage
+1	Helseerklæring for barn i barnehage
+1	Helseerklæring ved oppstart i barnehage
+1	Helseskjema i barnehagen
+1	Henvisning til PP-tjenesten (barnehage)
+1	Henvisning til PP-tjenesten for barn 0-6 år som ikke går i barnehagen
+1	Henvisning til PPT barnehage
+1	Henvisning til PPT for kommunale barnehager
+1	Henvisning til PPT for private barnehager
+1	Henvisning til PPT i Kongsvinger kommune - barnehage
+1	Henvisning til Pedagogisk-psykologisk tjeneste - systemsak barnehage
+1	Hva koster barnehageplass?
+1	Høring - Lokal forskrift om satser for beregning av grunntilskudd til private barnehager
+1	Høring om lokal forskrift om regler for tilskudd til private barnehager i Sandnes kommune
+1	Høring om lokal forskrift om satser for beregning av grunntilskudd til private barnehager i Sandnes kommune
+1	Høring – Forslag til lokal forskrift om satser for beregning av tilskudd til private barnehager
+1	Høring: Endring av fremtidig barnehagestruktur og organisering av støttetjenester
+1	Høring: Forslag til forskrift om satser for beregning av grunntilskudd til private barnehager i Porsgrunn kommune for tilskuddsåret 2027
+1	Høring: Forslag til forskrift om satser for beregning av grunntilskudd til private barnehager i Skien kommune for tilskuddsåret 2027
+1	Høyring - Kvalitet og kapasitet i Sunnfjordbarnehagen
+1	Informasjon og kartlegging - opptak barnehageåret 2024-2025
+1	Innlevering av årsplan for barnehagene i Sandnes kommune
+1	Innmelding til Ressursteam for barnehage
+1	Innmelding til ressursteam - barnehage
+1	Innmeldingsskjema til tverrfaglig barnehageteam
+1	Innsending av informasjon til barnehagemappe
+1	Innsending til barnemappe for private barnehager
+1	Innspill - samlokalisering av barnehagene på Sand
+1	Klag på tildelt barnehageplass
+1	Kommunal bolig/omsorgsbolig - opptak av nye husstandsmedlemmer
+1	Kompetanseplan for Løtenbarnehagene
+1	Løyve til henting i barnehage
+1	Melding om barnehagens behov for ressurser
+1	Melding om behov for styrka tiltak etter lov om barnehage
+1	Melding om eierskifte barnehage
+1	Melding om trygt og godt-saker til barnehageeier
+1	Melding til PPT - barnehage
+1	Melding til barnehagemyndigheit
+1	Møteprotokoll barnehager ( FAU, SU osv)
+1	Ny plass, endring og oppsigelse av barnehageplass
+1	OU - Melding om endring av drift av barnehage
+1	Oppseiing av barnehageplass i Vik kommune
+1	Oppsigelse av barnehageplass Lenke til et annet nettsted.
+1	Oppstartsamtale i barnehagen – Beiarn kommune
+1	Oppvekstteam 0-6 år - meld sak til drøfting (kun for ledere i barnehager)
+1	PPT - Henvisning barnehage
+1	PPT - Henvisning barnehage systemrettet bistand
+1	Prioritet av særlige grunner ved tildeling av barnehageplass
+1	Prioritet ved opptak etter barnehageloven § 18
+1	Private barnehager - Oppgjørsskjema for refusjon av lønnskostnader
+1	Referat fra drøftingsmøte i offentlig barnehage
+1	Referat fra drøftingsmøte i privat barnehage
+1	Registrering av barn og foreldre Åpen internasjonal kulturbarnehage
+1	Registrering av skade på barn i barnehage
+1	Registrering av skader og ulykker i barnehagen
+1	Registrering av ulykke i barnehage
+1	Rett til barnehageplass
+1	Samarbeidsavtale for §37 vedtak med barnehagen og §37 ekstraressurs
+1	Samtykke fra foresatte - filmopptak
+1	Samtykke til lagring av lydopptak, foto og video
+1	Samtykke til utveksling av barnehageopplysninger i ressursteam - KF skjema
+1	Samtykke til utveksling av informasjon - barnehage
+1	Samtykkeerklæring for oversendelse av barnehagemappe ved bytte av barnehage
+1	Skademeldingsskjema - barnehage
+1	Skademeldingsskjema for elever og barnehagebarn
+1	Skadeskjema for barn i barnehage
+1	Skjema - søke barnehageplass
+1	Skjema for søknad utan personnummer (barnehage)
+1	Svar på barnehageplass
+1	Søk barnehageplass (Vigilo bhg)
+1	Søk, endre eller si opp barnehageplass
+1	Søke barnehageplass
+1	Søke eller bytte barnehageplass
+1	Søke eller endre barnehageplass
+1	Søke og endre barnehageplass
+1	Søke om barnehageplass
+1	Søke, endre eller si opp barnehageplass
+1	Søke, endre, bytte eller si opp plass barnehage
+1	Søknad eller endring barnehageplass
+1	Søknad og opptak
+1	Søknad om alternativt barnehagetilbud - sommeren 2026
+1	Søknad om barnehageplass (fra faginstans)
+1	Søknad om barnehageplass for søkere uten norsk personnummer
+1	Søknad om barnehageplass i Vik kommune
+1	Søknad om barnehageplass til Varatun mottaksavdeling
+1	Søknad om barnehageplass u.fnr.
+1	Søknad om barnehageplass- Lødingen kommune
+1	Søknad om dispensasjon barnehage
+1	Søknad om dispensasjon fra barnehageloven
+1	Søknad om dispensasjon frå krav om utdanning - barnehage
+1	Søknad om endring stillingsprosent barnehage
+1	Søknad om godkjenning av ordinær barnehage
+1	Søknad om godkjenning av ordinær barnehage og utvidelse av eksisterende barnehage
+1	Søknad om kompetansemidlar til utdanning som barnehagelærar på deltid eller styrarutdanning
+1	Søknad om prioritert barnehageplass
+1	Søknad om reduksjon av betaling i barnehage
+1	Søknad om støtte til barnehagelærerutdanning
+1	Søknad/oppseiing/endring av barnehageplass
+1	Tillatelsesskjema i barnehagen
+1	Tilmelding til PPT - barnehage (multiform)
+1	Tilmeldingsskjema barnehage
+1	Utdanning søknad om kompetansemidler som barnehagelærer deltid, styrerutdanning, praksiskandidat fagbrev
+1	Utvikling - Oppstartssamtale i barnehagen
+1	Varsling ved hendelser i barnehagen
+1	Varslingsskjema - Skjerpa aktivitetsplikt (Barnehagelova §43)
+
+## k:barnehage-redusert-betaling (tildelt: bhg-redusert-betaling,bhg-gratis-kjernetid; 101 skjema)
+20	Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid
+7	Barnehage - Søknad om redusert foreldrebetaling	[bhg-redusert-betaling]
+5	Søknad om redusert foreldrebetaling og gratis kjernetid i barnehage
+4	Søknad om redusert foreldrebetaling i barnehage	[bhg-redusert-betaling]
+3	Redusert foreldrebetaling / gratis kjernetid i barnehage - søknad (KF-574)
+3	Søknad om redusert foreldrebetaling/gratis kjernetid i barnehage
+2	Barnehage - redusert foreldrebetaling og gratis kjernetid
+2	Friplass på kulturskolen	[skole-kulturskole]
+2	Redusert foreldrebetaling barnehage	[bhg-redusert-betaling]
+2	Redusert foreldrebetaling og gratis kjernetid i barnehage
+2	Søknad om betalingsreduksjon og/eller gratis kjernetid i barnehage på økonomisk grunnlag
+1	Barnehage - Redusert foreldrebetaling	[bhg-redusert-betaling]
+1	Barnehage - redusert foreldrebetaling	[bhg-redusert-betaling]
+1	Barnehage - redusert foreldrebetaling/gratis kjernetid
+1	Barnehage - søkje plass, endre, redusert foreldrebetaling	[bhg-redusert-betaling]
+1	Barnehage - søknad om redusert betaling	[bhg-redusert-betaling]
+1	Barnehage - søknad om redusert foreldrebetaling / gratis kjernetid
+1	Barnehage- Foreldreportalen - søke, endre, seie opp plass, redusert betaling/gratis kjernetid
+1	Barnehageplass i annan kommune - søknad om redusert foreldrebetaling/gratis kjernetid
+1	Barnehageplass: Søke, endre, si opp, redusert betaling	[bhg-redusert-betaling]
+1	Betalingsreduksjon og/eller gratis kjernetid i barnehage på økonomisk grunnlag
+1	Foreldrebetaling - søknad om redusert betaling pdf, 194 kB, åpnes i nytt vindu.	[bhg-redusert-betaling]
+1	Friplass hjå Vinje kulturskule - Søknad (4036)	[skole-kulturskole]
+1	Friplass i kulturskolen - søknadsskjema og retningslinjer (PDF, 726 kB) (PDF, 726 kB)	[skole-kulturskole]
+1	Friplass og redusert betaling kulturskolen - søknad	[skole-kulturskole]
+1	Gratis kjernetid/redusert foreldrebetaling i barnehage Lenke til et annet nettsted.
+1	Horten kulturskole - søknad om friplass	[skole-kulturskole]
+1	Kulturskole - Friplass	[skole-kulturskole]
+1	Kulturskole - søknad om redusert betaling/friplass	[skole-kulturskole]
+1	Kulturskolen - søknad om friplass	[skole-kulturskole]
+1	Kulturskule, søknad om redusert foreldrebetaling (multiform)	[skole-kulturskole]
+1	Reduksjon av foreldrebetaling i barnehage og gratis kjernetid
+1	Redusert foreldrebetaling	[bhg-redusert-betaling]
+1	Redusert foreldrebetaling i barnehage	[bhg-redusert-betaling]
+1	Redusert foreldrebetaling i barnehage - søknad (KF-630B-3218)	[bhg-redusert-betaling]
+1	Redusert foreldrebetaling i barnehage. Søknad	[bhg-redusert-betaling]
+1	Redusert foreldrebetaling og gratis kjernetid - Barnehage
+1	Redusert foreldrebetaling/ gratis kjernetid i barnehage
+1	Redusert foreldrebetaling/gratis kjernetid i barnehage
+1	Redusert oppholdsbetaling i barnehage (KF-244)	[bhg-redusert-betaling]
+1	Slik søkjer du om redusert foreldrebetaling (PDF, 462 kB)	[bhg-redusert-betaling]
+1	Søk om friplass på kulturskolen	[skole-kulturskole]
+1	Søk om redusert foreldrebetaling	[bhg-redusert-betaling]
+1	Søknad om friplass - Ålesund kulturskole	[skole-kulturskole]
+1	Søknad om gratis kjernetid og redusert foreldrebetaling
+1	Søknad om redusert betaling i barnehage	[bhg-redusert-betaling]
+1	Søknad om redusert betaling i kulturskolen	[skole-kulturskole]
+1	Søknad om redusert betaling/ gratis kjernetid i barnehage
+1	Søknad om redusert betaling/gratis kjernetid i barnehage
+1	Søknad om redusert foreldrebetaling	[bhg-redusert-betaling]
+1	Søknad om redusert foreldrebetaling Barnehage	[bhg-redusert-betaling]
+1	Søknad om redusert foreldrebetaling i SFO 2026/2027	[skole-sfo-betaling]
+1	Søknad om redusert foreldrebetaling i barnehage 2026/2027	[bhg-redusert-betaling]
+1	Søknad om redusert foreldrebetaling i barnehagen	[bhg-redusert-betaling]
+1	Søknad om redusert foreldrebetaling og gratis kjernetid barnehage
+1	Søknad om redusert foreldrebetaling og kjernetid
+1	Søknad om redusert foreldrebetaling/gratis kjernetid
+1	Søknad om redusert foreldrebetaling/gratis kjernetid (barnehage)
+1	Søknad om redusert foreldrebetaling/gratis kjernetid - barnehage
+1	Søknadsskjema friplass - Lyngdal kulturskole	[skole-kulturskole]
+
+## k:barnehage-skyss (tildelt: bhg-skyss; 3 skjema)
+1	Søknad om skyss til barnehage
+1	Søknad om skyss til og fra barnehagen
+1	Søknad om skyss til skole og barnehage
+
+## k:barnehage-spesialpedagogisk (tildelt: bhg-spesped; 121 skjema)
+8	Tilrettelagt barnehagetilbud - melding om behov
+8	Tilrettelegging/spesialpedagogikk - samtykke til sakkyndig vurdering
+5	Melding om behov for individuell tilrettelegging i barnehage
+5	Skyss for barn med rett til spesialpedagogisk hjelp i barnehage - søknad
+5	Tilrettelegging/spesialpedagogikk - uttalelse om sakkyndig vurdering før vedtak
+2	Melding om behov for individuelt tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne, jf Barnehagelova §37
+2	Melding om behov for kommunal tilrettelegging i barnehage
+2	Melding om behov for tilrettelagt barnehagetilbod for born med nedsett funksjonsevne frå barnehagen
+2	Melding om behov for tilrettelagt barnehagetilbod for born med nedsett funksjonsevne frå føresette
+2	Søknad om spesialpedagogisk hjelp
+2	Søknad om tilrettelegging for barn med nedsett funksjonsevne - for barnehage
+2	Tilrettelegging i barnehage
+2	Årsrapport for tilretteleggingstilskot i barnehage
+1	Barnehage - Melding om behov for individuelt tilrettelagt barnehagetilbud
+1	Barnehage - Melding om behov for kommunal tilrettelegging i barnehage
+1	Barnehage - Melding om behov for kommunal tilrettelegging i barnehage - foreldreskjema
+1	Barnehage - melding om behov for individuell tilrettelegging
+1	Barnehage - søknad om skyss for barnehagebarn med vedtak om spesialpedagogisk hjelp
+1	Barnehage - søknad om spesialpedagogisk hjelp og teiknspråkopplæring
+1	Barnehage Søke eller endre plass, barnehagane, pris, barnehagerute, tilrettelegging og spesialpedagogisk hjelp, barnehagemynde
+1	Barnehage Søke eller endre plass, barnehagane, pris, barnehagerute, tilrettelegging og tilpassing
+1	Barnehage Søke eller endre plass, barnehagane, pris, barnehagerute, tilrettelegging, spesialpedagogisk hjelp
+1	Barnehage Søkje eller endre plass, barnehagane våre, pris, barnehagerute, tilrettelegging, spesialpedagogisk hjelp.
+1	Barnehage Søkje eller endre plass, barnehagane, pris, barnehageruta, tilrettelegging, spesialpedagogisk hjelp.
+1	Barnehage melding om behov for individuell tilrettelegging
+1	Behov for spesialpedagogiske- (§31) eller tilretteleggingsressurser (§37)
+1	Evaluering av tilretteleggingstilskudd i barnehage
+1	For føresette: Melding om behov for kommunal tilrettelegging i barnehage
+1	For føresette: Søknad og samtykke til spesialpedagogisk hjelp (barn under skulealder)
+1	Halvårsvurdering/årsrapport Spesialpedagogisk hjelp i barnehagen
+1	Halvårsvurdering/årsrapport Spesialpedagogisk undervisning i skolen
+1	Individuell tilrettelegging - søknad
+1	Informasjon fra barnehage til søknad om individuelt tilrettelagt barnehagetilbud
+1	Informasjon om barnet frå barnehagen ved melding om behov for tilrettelegging av tilbodet
+1	Kartlegging av behov for individuelt tilrettelagt barnehagetilbud - § 37
+1	Klage på enkeltvedtak om spesialpedagogisk hjelp
+1	Melding om behov for Individuelt tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne
+1	Melding om behov for et individuelt tilrettelagt barnehagetilbud
+1	Melding om behov for individuell tilrettelegging i barnehage (skjema.kf.no)
+1	Melding om behov for individuell tilrettelegging i barnehage - KF skjema
+1	Melding om behov for individuelt tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne - for privat barnehage
+1	Melding om behov for individuelt tilrettelagt barnehagetilbud (pdf, 225 kB)
+1	Melding om behov for tilrettelagt barnehagetilbud for barn med nedsatt funksjonsevne (fra barnehage)
+1	Melding om behov for tilrettelagt barnehagetilbud for barn med nedsatt funksjonsevne (fra foreldre)
+1	Melding om behov for tilrettelagt barnehagetilbud for barn med nedsatt funksjonsevne (jf. barnehageloven § 37 barn med nedsatt funksjonsevne)
+1	Melding om skolebyttesøknad til Spesialpedagogisk enhet
+1	Plan for gjennomføring av individuell tilrettelegging for barn med nedsatt funksjonsevne - § 37
+1	Rapport med evaluering av individuell tilrettelegging for barn med nedsatt funksjonsevne i barnehage - § 37
+1	Rapport om tilrettelegging av barnehagetilbudet for barn med nedsatt funksjonsevne etter barnehageloven § 37
+1	Refusjonskrav - spesialpedagogisk hjelp
+1	Registrer saker til Eldrerådet eller Kommunalt råd for menneske med nedsett funksjonsevne
+1	Samtykke til enkeltvedtak om spesialpedagogisk hjelp
+1	Samtykke til enkeltvedtak om spesialpedagogisk hjelp - KF skjema
+1	Samtykke til spesialpedagogisk hjelp
+1	Samtykke til spesialpedagogisk hjelp i barnehagen
+1	Samtykke til spesialpedagogisk hjelp i barnehagen (multiform)
+1	Samtykke til vedtak om spesialpedagogisk hjelp i barnehage
+1	Skyss for barn med rett til spesialpedagogisk hjelp
+1	Skyss for barn med vedtak om spesialpedagogisk hjelp
+1	Spesialpedagogisk hjelp - søknad
+1	Spesialpedagogisk hjelp i barnehage - samtykke
+1	Spesialpedagogisk tiltak i grunnskulen - samtykke
+1	Søk om å bli valt til medlem i rådet for menneske med nedsett funksjonsevne
+1	Søknad om egnet individuelt tilrettelagt barnehagetilbud for barn med nedsatt funksjonsevne i barnehagen. § 37
+1	Søknad om individuell tilrettelegging for barn med helserelaterte utfordringer
+1	Søknad om individuell tilrettelegging for barn med nedsatt funksjonsevne - § 37
+1	Søknad om individuell tilrettelegging for barnehagebarn §37 - Foresatte
+1	Søknad om individuell tilrettelegging i barnehage for barn med nedsett funksjonsevne
+1	Søknad om inntak ved forsterka spesialpedagogisk avdeling TOA
+1	Søknad om justering eller videreføring av enkeltvedtak om individuell tilrettelegging i barnehagen - § 37
+1	Søknad om kommunalt individuelt tilrettelagt barnehagetilbud
+1	Søknad om plass ved Spesialpedagogisk enhet
+1	Søknad om skyss til barn med spesialpedagogisk hjelp
+1	Søknad om spesialpedagogisk hjelp til førskulebarn
+1	Søknad om spesialpedagogiske tiltak / spesialundervisning
+1	Søknad om tilrettelegging for barn med nedsatt funksjonsevne iht. lov om barnehager §37
+1	Søknad om tilrettelegging for barn med nedsett funksjonsevne
+1	Søknad om tilrettelegging for barn med nedsett funksjonsevne - § 37
+1	Tilpassa opplæring og individuell tilrettelegging
+1	Tilrettelagt barnehagetilbod
+1	Tilrettelagt barnehagetilbod - melding om behov
+1	Tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne - melding om behov (frå føresette)
+1	Tilrettelegging for barn med nedsatt funksjonsevne ihht. barnehagelovens § 37
+1	Tilrettelegging i barnehage - Søknad
+1	Tilvisningskjema ved behov for vurdering av spesialpedagogisk hjelp
+1	Vedlegg til søknad om individuelt tilrettelagt barnehagetilbod §37 - del 2
+1	Årsrapport - Spesialpedagogisk arbeid
+
+## k:barnehage-tilskudd-private (tildelt: bhg-tilskudd-private; 7 skjema)
+2	Søknad om tilskudd til toppet bemanning i barnehagene
+1	Barnehagetilskudd, engangstilskudd, nyankomne flyktninger
+1	Private barnehager - søknad om tilskudd
+1	Rapport - bruk av tilskot til tiltak for å styrka språkutviklinga for minoritetsspråklege barn i barnehage
+1	Søknad om tilskudd til videreutdanning i barnehage
+1	Søknad om tilskudd – språkforståelse for minoritetsspråklige barn i barnehagen
+
+## k:kulturskole (tildelt: skole-kulturskole; 92 skjema)
+7	Kulturskole - oppsigelse av plass
+4	Kulturskole - søknad om inntak
+3	Musikk-/kulturskole - Opptak og utmelding (KF-172)
+3	Musikk-/kulturskole - Opptak, fornyelse og utmelding (KF-259)
+2	Kulturskole - søknad om plass
+2	Musikk-/kulturskole - Opptak, fornying og utmelding (VT-2)
+2	Søk plass i kulturskolen
+2	Søknad om plass på kulturskolen
+1	Avtale – Kulturskoleundervisning i skoletida (5538)
+1	Brukerundersøkelse | Ringerike kulturskole
+1	Kulturskole - Opptak og fornyelse
+1	Kulturskole - Opptak og utmelding
+1	Kulturskole - Opptak, endring av plass og utmelding
+1	Kulturskole - Opptak, fornyelse og utmelding
+1	Kulturskole - Søknad og utmelding
+1	Kulturskole - Søknad om inntak - oppsigelse
+1	Kulturskole - opptak, endring av plass og utmelding
+1	Kulturskole - påmelding
+1	Kulturskole - søknad
+1	Kulturskole - søknad om ny plass
+1	Kulturskole - søknad om opptak
+1	Kulturskole - søknad om plass/utmelding Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Kulturskole - søknad om videreføring av plass
+1	Kulturskole pdf, 57 kB, åpnes i nytt vindu.
+1	Kulturskolen - Oppsigelse av elevplass
+1	Kulturskolen - Søknad om elevplass
+1	Kulturskolen - søke plass
+1	Kulturskolen - søknad om inntak
+1	Kulturskolen - søknad om utveksling
+1	Kulturskolen - søknadsskjema
+1	Kulturskolen for Alstahaug og Leirfjord - felles opptak Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Kulturskolen registrering og søknad for nye elever
+1	Kulturskolen-søknad om redusert egenandel
+1	Kulturskoleplass Lenke til et annet nettsted.
+1	Kulturskule - Innmelding/utmelding
+1	Kulturskule - søknad om plass
+1	Kulturskule søknad
+1	Kulturskule, søknad om plass eller utmelding (multiform)
+1	Kulturskule- søknad om plass eller utmelding
+1	Kulturskulen - søknad, opptak, fornying og utmelding VTD-2
+1	Kulturskulestipend
+1	Musikk-/kulturskole - Innmelding, endring og utmelding
+1	Musikk-/kulturskole - Opptak og utmelding (KF-382)
+1	Musikk-/kulturskole - Opptak, fornyelse og utmelding
+1	Musikk-/kulturskole - Opptak, fornyelse og utmelding (KF-1027FK)
+1	Musikk-/kulturskole - Opptak, fornying og utmelding
+1	Musikk/kulturskole - Opptak, fornyelse og utmelding
+1	Oppseiing av plass i kulturskulen
+1	Oppsigelse av plass i kulturskolen
+1	Påmelding - Surnadal og Rindal Kulturskole
+1	Påmelding til kulturskolen
+1	Samtykkeskjema - behandling av helseopplysninger (kulturskole)
+1	Søk musikk- og kulturskolen (speedadmin)
+1	Søk om elevplass på kulturskolen (peedadmin.dk)
+1	Søk om plass i kulturskulen
+1	Søk plass i kulturskolen (Speedadmin.no)
+1	Søk plass i kulturskulen
+1	Søke eller endre plass i Kulturskolen
+1	Søke om plass til kulturskulen
+1	Søknad kulturskola
+1	Søknad kulturskulen
+1	Søknad om kulturskulestipend
+1	Søknad om opptak i kulturskulen
+1	Søknad om plass i kulturskolen
+1	Søknad om plass på Kulturskolen
+1	Søknad om skulefri til undervisning i Stad Kulturskule, skuleåret 2026/2027
+1	Søknad til kulturskole
+1	Søknad til kulturskulen
+1	Søknad/oppsigelse/endring av kulturskoleplass
+1	Søknadsskjema Kvæfjord kulturskole
+1	Søknadsskjema for gratisplass i kulturskolen
+1	Søknadsskjema for undervisning og skjema for utmelding i Beiarn kulturskole
+1	Tillatelse bildebruk i kulturskolen docx, 43 kB, åpnes i nytt vindu.
+1	Trykk her for å søkje om redusert eigenandel ved sjukdom - kulturskulen
+1	Trykk her for å søkje om redusert eigenbetaling i kulturskulen.
+
+## k:leksehjelp (tildelt: skole-leksehjelp; 13 skjema)
+8	Skole - Leksehjelp - påmelding/endring/avmelding
+2	Leksehjelp - Påmelding/endring/avmelding
+1	Leksehjelp 2026 - 2027
+1	Skole - Leksehjelp
+1	Skule - Leksehjelp
+
+## k:sfo-plass (tildelt: skole-sfo; 115 skjema)
+8	SFO - Innmelding, endring, oppsigelse
+6	SFO - påmelding til SFO for feriedager
+4	Søknad om betalingsreduksjon i SFO på økonomisk grunnlag
+3	Skolefritidsordning (SFO) - Ny plass, endring og utmelding (KF-273)
+3	Skolefritidsordning (SFO) - Ny plass, permisjon og utmelding (KF-105)
+3	Søknad om SFO-plass
+2	Avtale om å medisinere barn i barnehage, grunnskole og SFO
+2	Godkjenning av barnehagar, skular og SFO – Meldeskjema
+2	SFO - Søknad/oppsigelse/endring av plass
+2	SFO - endring, oppsigelse
+2	SFO søknad
+2	Søk SFO-plass
+1	Avtale og instruks for medisinering i skoler/SFO/barnehager
+1	Avtale om medisinering av barn i barnehage/sfo/skule
+1	Endring av SFO-plass
+1	Foresattportalen for barnehage, skole og SFO - søk plass
+1	Godkjenning av barnehagar, skular og skulefritidsordningar (trinn 1) - Søknad (KF-842)
+1	Godkjenning av barnehagar, skular og skulefritidsordningar (trinn 2) - Søknad (KF-843)
+1	Hva koster SFO-plass?
+1	Kvalitetsplan for skolefritidsordningen (SFO)
+1	Lokal forskrift om skulefritidsordning i Ulvik herad
+1	Løyve til henting på SFO
+1	NY - Høyring om skulefritidsordninga i Ulvik herad
+1	Ny plass/endring/oppsigelse SFO
+1	Oppseiing av SFO-plass
+1	Overføringsskjema fra barnehage til SFO og skole
+1	Påmelding til ferieopen SFO
+1	Registrer deg som ringevikar i barnehage, SFO eller skule
+1	Registrering av personell til Skule, SFO og barnehage
+1	SFO - Endring og oppsigelse av plass
+1	SFO - Ny plass og endring (KF-351)
+1	SFO - Ny plass og endring (KF-351-5622)
+1	SFO - Ny plass og oppsigelse
+1	SFO - Ny plass, endring av oppholdstid eller oppsigelse
+1	SFO - Ny plass, endring og utmelding
+1	SFO - Ny plass/endring/oppsigelse
+1	SFO - Skolefritidsordning - ny plass - utmelding
+1	SFO - Søknad om ny plass
+1	SFO - innmelding, endring eller oppsigelse av plass
+1	SFO - ny plass, ending i Namsskogan kommune
+1	SFO - søknad ferieplass 2020
+1	SFO - søknad om ny eller endring av plass
+1	SFO - søknad om plass
+1	SFO - søknad om plass i SFO/ oppsigelse i SFO
+1	SFO - søknad, endring og oppsigelse
+1	SFO Ferieplass - søknad
+1	SFO søknad - Ny plass eller endring
+1	SFO- Søknad til Brakanes skule/SFO
+1	SFO- endring og oppsigelse
+1	SFO- ny plass/endringer
+1	SFO- søk på plass
+1	SFO-plass - søknad om ny plass
+1	SFO-plass - søknad om plass/endring/oppsigelse Lenke til et annet nettsted, åpnes i nytt vindu.
+1	SFO-plass i feriar - søknad
+1	SFO-rabatt for barn med søsken i barnehage – søknad
+1	Samtykke til å oppbevare og gje medisin - Barnehage/skule/SFO (kortvarig bruk)
+1	Samtykke til å oppbevare og gje medisin - Barnehage/skule/SFO (langvarig bruk)
+1	Skole - Skjema for mottak av medisiner fra foresatte/elev til barnehage/skole/SFO pdf, 62 kB.
+1	Skole - Søknad om SFO for barn med særlige behov 5. - 7. trinn
+1	Skolefritidsordning (SFO) - Ny plass (KF-122-5528)
+1	Skolefritidsordning (SFO) - Ny plass, endring og utmelding
+1	Skolefritidsordning (SFO) - Ny plass, endring og utmelding (KF-1028FK-1838)
+1	Skolefritidsordning (SFO) - Ny plass, endring og utmelding Lenke til et annet nettsted.
+1	Skolefritidsordning - SFO-plass/endring/oppsigelse
+1	Skolefritidsordning - ny plass, permisjon og utmelding
+1	Skolefritidsordningen (SFO) ny plass/flytte/utvidet åpningstid
+1	Skulefritidsordning (SFO) - Ny plass, endring og utmelding (KF-278)
+1	Slik søker om plass på SFO (PDF, 623 kB)
+1	Svar på melding om plass ved SFO
+1	Søk om SFO-plass
+1	Søk plass i SFO
+1	Søke om SFO-plass
+1	Søknad SFO
+1	Søknad om SFO-plass (fra faginstans)
+1	Søknad om SFO-plass for elever med særskilte behov på 5.-7. trinn
+1	Søknad om SFO-plass for søkere uten norsk personnummer
+1	Søknad om plass i SFO
+1	Søknad om plass i ferieåpen SFO
+1	Søknad om styrket bemanning i SFO
+1	Søknad om videreutdanning for ansatte i barnehage, skole og SFO
+1	Søknad/endring/oppsigelse av SFO-plass
+1	Søknad/oppsigelse/endring/permisjon av SFO-plass
+1	Søknader skole og SFO
+1	Søknadsskjema for SFO
+1	Søknadsskjema for SFO-plass ved Mehamn skole
+1	Tidsskjema skulefritidsordning for skulane i indre Stad
+1	Tidsskjema skulefritidsordning for skulane i ytre Stad
+1	Visma Foresattportal (barnehage, skole og SFO)
+
+## k:sfo-redusert-betaling (tildelt: skole-sfo-betaling; 102 skjema)
+23	SFO - søknad om redusert foreldrebetaling
+8	Søknad om redusert foreldrebetaling i SFO
+4	Redusert foreldrebetaling i SFO - søknad (KF-630A)
+4	Søknad om redusert foreldrebetaling for SFO
+4	Søknad om redusert foreldrebetaling i barnehage og SFO
+3	Redusert foreldrebetaling i barnehage / SFO - søknad (KF-630)
+3	Søknad om redusert foreldrebetaling - SFO
+2	Redusert foreldrebetaling SFO
+2	Redusert foreldrebetaling i barnehage/SFO
+2	SFO - Redusert foreldrebetaling
+2	SFO - Søknad om redusert foreldrebetaling
+2	Søknad om redusert foreldrebetaling SFO
+2	Søknad om redusert foreldrebetaling i barnehage / SFO
+1	Barnehage og SFO - redusert foreldrebetaling
+1	Barnehage/SFO - søknad om redusert foreldrebetaling/gratis kjernetid
+1	Gratis SFO for barn med spesielle behov
+1	Gratis SFO i kommunale skoler - søknad
+1	Næringsfondet - anmodning om utbetaling
+1	Redusert betaling for Barnehage/SFO
+1	Redusert betaling i barnehage og/eller SFO - søknad
+1	Redusert foreldrebetaling Sfo
+1	Redusert foreldrebetaling for elever ved Bergerbakken SFO
+1	Redusert foreldrebetaling for elever ved Toso SFO
+1	Redusert foreldrebetaling i SFO - søknad (KF-630-3218)
+1	Redusert foreldrebetaling i SFO - søknad (KF-630A-FK)
+1	Redusert foreldrebetaling i barnehage og SFO
+1	Redusert foreldrebetaling i barnehage og SFO - skjema til utskrift
+1	Redusert foreldrebetaling/gratis SFO - søknad
+1	Redusert foreldrebetaling/gratis kjernetid i barnehage og SFO
+1	Redusert foreldrebetaling/gratis kjernetid i barnehage og SFO for deg uten bankID
+1	Redusert oppholdsbetaling - SFO (KF-287)
+1	SFO - Redusert foreldrebetaling - søknad
+1	SFO - Søknad om inntektsgradert foreldrebetaling
+1	SFO - redusert oppholdsbetaling
+1	SFO - redusert oppholdsbetaling (brukere uten norsk fødselsnummer)
+1	SFO/barnehage - søknad om redusert foreldrebetaling
+1	Skolefritidsordning - Søknad om redusert foreldrebetaling
+1	Skulefritidsordning - SFO -Foreldreportalen- søknad, endring, utmelding, redusert betaling
+1	Søknad - redusert foreldrebetaling SFO
+1	Søknad om betalingsfritak i barnehage eller SFO
+1	Søknad om friplass SFO
+1	Søknad om redusert betaling i SFO
+1	Søknad om redusert betaling i SFO (Skolefritidsordningen)
+1	Søknad om redusert betaling på SFO
+1	Søknad om redusert foreldrebetaling (SFO)
+1	Søknad om redusert foreldrebetaling SFO - Skoleåret 2026/2027
+1	Søknad om redusert foreldrebetaling for SFO 1.-4. trinn
+1	Søknad om redusert foreldrebetaling i SFO / barnehage, og evt. gratis kjernetid
+1	Søknad om redusert foreldrebetaling i barnehage og SFO - For utfylling av kommunalt tilsette
+1	Søknad om redusert foreldrebetaling i barnehage/SFO
+1	Søknad om redusert foreldrebetaling i barnehage/SFO og gratis kjernetid i barnehage
+1	Søknad om redusert foreldrebetaling og/eller gratis SFO
+1	Søknad om redusert foreldrebetaling/gratis kjernetid barnehage/sfo
+1	Søknad om søskenmoderasjon for familiar med barn i barnehage og SFO
+
+## k:skole-bytte (tildelt: skole-plass; 105 skjema)
+19	Skole - Søknad om bytte av skole
+19	Skole - melding om skolebytte ved flytting
+8	Søknad om skolebytte
+7	Søknad om bytte av skole
+4	Skolebytte
+3	Skole - informasjon om utmelding og flytting fra kommunen (KF-651)
+2	Melding om skolebytte ved flytting
+2	Skole - Melding om skolebytte ved flytting
+2	Søknad om byte av skule
+2	Søknad om å gå på annen skole enn nærskolen
+1	Beholde skoleplass etter flytting
+1	Bytte av skole
+1	Bytte av skole i Trysil - søknad
+1	Bytte av skoleplass eller opprettholde skoleplass
+1	Flytting og/eller skolebytte
+1	Grunnskole - melding om skolebytte
+1	Innskriving i skolen ved tilflytting
+1	Klage til fagstab skole på avslag om skolebytte
+1	Melding om flytting til ny skole
+1	Overføring av elevopplysningar ved skolebytte - Samtykkeskjema for føresette
+1	Samtykkeerklæring for oversendelse av elevmappe ved skolebytte
+1	Skole - Klage på tildelt skoleplass
+1	Skole - Søknad om bytte av skole (5028)
+1	Skole - Søknad om bytte av skole internt i Modum kommune
+1	Skole - Søknad om å beholde skoleplass etter flytting
+1	Skole - innmelding 1. trinn/flytting fra annen kommune/fra utlandet
+1	Skole - melding om skolebytte ved flytting (SK-015)
+1	Skole - overflytting innen kommunen
+1	Skolebytte for elever på barnetrinnet
+1	Skolebytte for elever på kommende 1. trinn
+1	Skolebytte for elever på ungdomsskole
+1	Skolebytte innenfor Rana kommune
+1	Skoleplass
+1	Skoleplass for introduksjonsdeltakere
+1	Skoleplass ved Furulunden Pluss - søknadsskjema
+1	Svarskjema skoleplass
+1	Svarskjema skoleplass for deg som ikke har ID
+1	Søknad om bytte av skole-VFSS
+1	Søknad om bytte av skolested
+1	Søknad om bytte eller beholde skoleplass
+1	Søknad om skolebytte / beholde skoleplass
+1	Søknad om skolebytte for elever på ungdomstrinnet
+1	Søknad om skoleplass på Nes ressursavdeling
+1	Søknad om skulebyte innad i kommunen
+1	Søknad om skulebyte/halda fram ved same skule
+1	Søknad om å fortsetta på skule ved bytte/ flytting til ny skulekrins
+1	Søknad skoleplass ATO
+
+## k:skole-eksamen-tilrettelegging (tildelt: skole-eksamen-tilrettelegging; 41 skjema)
+12	Skole - særskilt tilrettelegging av eksamen/heldagsprøve - søknad
+2	Særskilt tilrettelegging av eksamen
+2	Søknad om særskilt tilrettelegging av eksamen
+2	Søknad om særskilt tilrettelegging ved eksamen
+1	Eksamen - søknad om særskilt tilrettelegging
+1	Grunnskole - Søknad om særskilt tilrettelegging ved eksamen/heldagsprøve
+1	Skole - Særskilt tilrettelegging ved eksamen
+1	Skole - Søknad om særskilt tilrettelegging av eksamen/heldagsprøve
+1	Skole - særskilt tilrettelegging av eksamen
+1	Skole - særskilt tilrettelegging av eksamen - søknad
+1	Skole søknad om særskilt tilrettelegging ved eksamen
+1	Skriftlig eksamen - søknad om tilrettelegging
+1	Særskilt tilrettelegging av eksamen eller heldagsprøve
+1	Særskilt tilrettelegging av eksamen/heldagsprøve
+1	Særskilt tilrettelegging ved eksamen
+1	Søknad om særleg tilrettelegging ved eksamen (KF-697)
+1	Søknad om særskild tilrettelegging av eksamen etter opplæringsforskrifta
+1	Søknad om særskild tilrettelegging på eksamen
+1	Søknad om særskilt tilrettelegging av eksamen grunnskole
+1	Søknad om særskilt tilrettelegging av samfunnskunnskaps-/statsborgerprøven
+1	Søknad om særskilt tilrettelegging på eksamen/heldagsprøve
+1	Søknad om særskilt tilrettelegging ved eksamen (KF-697)
+1	Søknad om tilrettelegging av eksamen
+1	Søknad om tilrettelegging under eksamen - grunnskule
+1	Søknad om utvidet tid eller tilrettelegging av eksamen
+1	Tilrettelegging av eksamen
+1	Tilrettelegging ved eksamen
+
+## k:skole-fravaer-vitnemal (tildelt: skole-fravaer; 61 skjema)
+17	Skole - Krav om fjerning av fravær på vitnemål
+2	Fravær - krav om sletting av gyldig fravær (grunnskole)
+2	Søknad om fratrekk av fravær på vitnemålet
+2	Timeregistrering og fraværsliste (KF-711)
+1	Dokumentering av fravær og ønske om føring på vitnemål grunnskole
+1	Fratrekk av fravær på vitnemål - søknad
+1	Fravær - Søknad om sletting av gyldig fravær
+1	Fravær - krav om sletting av gyldig fravær
+1	Fravær med AFP / UFP
+1	Fravær vedrørende barn (sykt barn, syk barnepasser)
+1	Fråværsskjema - deltakar opplæring og integrering
+1	Grunnskole - Krav om sletting av gyldig fravær
+1	Henvendelse til Skolefraværsteamet
+1	Internpost i forbindelse med sykefravær
+1	Krav om fratrekk av fravær på vitnemål
+1	Krav om sletting av fravær - bokmål (PDF, 290 kB)
+1	Krav om sletting av gyldig fravær
+1	Krav om sletting av gyldig fravær i grunnskole
+1	Krav om sletting av gyldig fravær i grunnskolen
+1	Krav om unntak fra føring av fravær på vitnemål
+1	Plan for å hindre skulefråvær
+1	Rapportering på økonomi og sjukefråvær 1. halvår
+1	Samtale ved hyppig korttidsfravær
+1	Samtykke til vurdering hos Skolefraværsteamet
+1	Skole - Søknad om sletting av fravær (KF-647)
+1	Skole - Søknad om sletting av gyldig fravær
+1	Skole - krav om sletting av gyldig fravær
+1	Skole utskriving fra skolen (fravær over 2 uker)
+1	Skule - Søknad om fråvær utover 14 dagar/10 skuledagar
+1	Skule - Søknad om sletting av fravær (KF-647)
+1	Skulefråvær, felles forståing
+1	Sletting av fravær fra vitnemål
+1	Sletting av gyldig fravær
+1	Sykefravær og vikar for fysioterapeut med driftstilskudd
+1	Søknad om fråtrekk av fråvær på vitnemål - grunnskule
+1	Søknad om fråtrekk for fråvær
+1	Søknad om sletting av fravær
+1	Søknad om sletting av fråvær
+1	Søknad om ulønnet permisjon etter ett års sykefravær
+1	Søknad om å slette skolefravær
+1	Timeregistrering og fraværsliste
+1	Utskriving ved fravær utover 10 skoledager
+
+## k:skole-fritak-livssyn (tildelt: skole-fritak-livssyn; 18 skjema)
+13	Skole - Fritak fra aktiviteter i opplæringen pga. livssyn - melding
+1	Fritak fra religionspregede aktiviteter i skolen
+1	Kultur, idrett og fritid Kulturtilbud, frivilligsentralen, idrett, livssyn, foreninger, stipend, tilskudd, utleie av lokaler
+1	Religionsprega aktivitetar i skulen - melding om fritak
+1	Religionspregede aktiviteter i skolen - melding om fritak
+1	Søknad om fritak fra aktiviteter i opplæringen på grunn av livssyn
+
+## k:skole-fritak-vurdering (tildelt: skole-fritak-vurdering; 56 skjema)
+14	Skole - fritak fra vurdering i enkeltfag - søknad
+2	Grunnskole - Fritak fra vurdering i enkeltfag
+2	Grunnskule - fritak frå vurdering i enkelte fag
+2	Søknad om fritak for vurdering med karakterer i grunnskole
+2	Søknad om fritak fra vurdering med karakter
+2	Søknad om fritak fra vurdering med karakter i fag
+2	Søknad om fritak fra vurdering med karakter i skriftlig sidemål
+1	Fritak for vurdering med karakter i sidemål
+1	Fritak for vurdering med karakter i sidemål - søknad
+1	Fritak fra eksamen
+1	Fritak fra vurdering i enkeltfag - søknad
+1	Fritak fra vurdering med karakter
+1	Fritak fra vurdering med karakter - Elever med IOP (individuell opplæringsplan) - søknad
+1	Fritak fra vurdering med karakter - Kroppsøving - Søknad
+1	Fritak fra vurdering med karakter - Minoritetspråkelige elever i grunnskolen - søknad
+1	Fritak fra vurdering med karakter - Skriftlig sidemål - søknad
+1	Fritak fra vurdering med karakter - Søknad om (KF-834)
+1	Fritak fra vurdering med karakter og/eller eksamen
+1	Fritak i nasjonale prøver og/eller kartleggingsprøver
+1	Grunnkole - Søknad om fritak fra vurdering i enkeltfag
+1	IKKE I BRUK Svar på førehandsvarsel om fritak på nasjonale prøver og obligatoriske kartleggingsprøver
+1	Melding om fritak for vurdering med karakter Giske ungdomsskule
+1	Samtykke om fritak av gjennomføring av nasjonale prøver
+1	Samtykke til fritak fra nasjonale prøver
+1	Skole - Søknad om fritak fra vurdering i enkeltfag
+1	Søknad om fritak for karakter
+1	Søknad om fritak for vudering med karakter
+1	Søknad om fritak for vurdering med karakter
+1	Søknad om fritak for vurdering med karakter - Sokndal skole
+1	Søknad om fritak for vurdering med karakter i Norsk sidemål
+1	Søknad om fritak for vurdering med karakter i fag
+1	Søknad om fritak for vurdering/aktivitetar, tilrettelegging eksamen, nasjonale prøver og kartleggingsprøver
+1	Søknad om fritak fra vurdering med karakter i enkeltfag
+1	Søknad om fritak frå eksamen
+1	Søknad om fritak frå eksamen etter opplæringsforskrifta
+1	Søknad om fritak om vurdering med karakter for elever med IOP
+1	Vurdering med karakterer - søknad om fritak
+
+## k:skole-innmelding (tildelt: skole-plass; 100 skjema)
+18	Skole - Innmelding 1. trinn
+10	Innmelding skole
+6	Innmelding skole (KF-130)
+3	Innmelding skole (KF-455)
+3	Skole - innmelding 1. trinn
+2	Finse skulehus - innmelding av manglar, feil eller skade
+2	Innskriving av elevar i grunnskulen
+2	Innskriving av elever i grunnskolen
+2	Innskriving grunnskule
+1	Grunnskole - innmelding 1. trinn
+1	Grunnskole - innmelding 1.trinn
+1	Grunnskole - innmelding Hurdal skole og kultursenter
+1	Innmelding - utmelding frå skulen
+1	Innmelding Moan skole (1.-7.klasse)
+1	Innmelding Rotsundelv skole (1.-7.klasse)
+1	Innmelding Skole
+1	Innmelding Storslett skole (8.-10.klasse)
+1	Innmelding av 1. trinn og nye elever
+1	Innmelding av elever i grunnskole
+1	Innmelding av tilflyttet elev til grunnskolen i Moss kommune
+1	Innmelding for 1.skuleår/nytilflytta elev
+1	Innmelding grunnskole
+1	Innmelding grunnskolen
+1	Innmelding i skolen etter folkeregistrert adresse (KF-434-3218)
+1	Innmelding privat grunnskoleopplæring i hjemmet
+1	Innmelding skole (5536)
+1	Innmelding skole (KF-1038-5528)
+1	Innmelding skole (KF-130) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Innmelding skole (KF-130-5538)
+1	Innmelding skole (KF-434)
+1	Innmelding skole (KF-434-3216)
+1	Innmelding skole (KF-434-5520)
+1	Innmelding skole (MF-5)
+1	Innmelding skole - KF skjema
+1	Innmelding skole Froland
+1	Innmelding skole Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Innmelding skule
+1	Innmelding skule (KF-434)
+1	Innmelding skule (KF-434-FK)
+1	Innmelding til grunnskole Bardu kommune
+1	Innmelding til kommunal grunnskole
+1	Innmelding til skolen
+1	Innskriving
+1	Innskriving - registrering av elev i første klasse i grunnskulen
+1	Innskriving av elev i Færder kommune
+1	Innskriving av nye skoleelever
+1	Innskriving barneskule
+1	Innskriving i skolen
+1	Innskriving skole
+1	Innskriving til 10-årig grunnskole i Gjøvik
+1	Innskriving til grunnskulen
+1	Innskriving ungdomsskule
+1	Innskriving/innmelding av nye elever
+1	Innskrivingsskjema for elev - Fåvang skole
+1	Innskrivingsskjema for elev - Ringebu skole
+1	Opplysningar og samtykke nye elevar i skulen.
+1	Registrering av ny elev i grunnskolen
+1	Skole innmelding
+1	Skule - Innmelding skule
+1	Søknadsskjema nye elever
+1	Utdanningsprakis - innmelding av elevere/studenter
+
+## k:skole-permisjon (tildelt: skole-permisjon; 93 skjema)
+17	Skole - Permisjon fra undervisning - søknad
+6	Permisjon fra undervisning
+4	Fri fra undervisning
+4	Søknad om permisjon fra undervisning
+3	Søknad om permisjon/fri frå skulen
+2	Elevpermisjon
+2	Permisjon frå undervisning
+2	Permisjon frå undervisning (KF-255)
+2	Søknad om elevpermisjon
+2	Søknad om permisjon fra pliktig undervisning i grunnskolen
+1	Elevpermisjon (KF-516)
+1	Elevpermisjon søknad (Visma)
+1	Fri fra undervisning (MF-3)
+1	Fri fra undervisning - over 3 dager
+1	Fri frå undervisning
+1	Grunnskole - søknad om permisjon fra undervisning
+1	Inkluderingsenheten - Søknad om inntak, fritak, prøver og permisjon, voksenopplæringen
+1	Lokal forskrift om permisjon frå opplæringa i Ulvik herad
+1	Melding om utskriving av grunnskolen / permisjon over 2 uker / flytting
+1	Permisjon
+1	Permisjon (KF-343B)
+1	Permisjon (KF-343D)
+1	Permisjon fra pliktig undervisning - Søknad om (KF-255B-3218)
+1	Permisjon fra skole
+1	Permisjon fra skolen
+1	Permisjon fra undervisning -KF skjema
+1	Permisjon fra undervisningen
+1	Permisjonssøknad - deltakar opplæring og integrering
+1	Permisjonssøknad for ansatte i skolen
+1	Permisjonssøknad for skoleelev
+1	Permisjonssøknad voksenopplæring
+1	Skole - Permisjon (over to dager)
+1	Skole - Permisjon fra skole
+1	Skole - Permisjon fra undervisning (KF-255)
+1	Skole - Søknad om permisjon fra grunnskolen
+1	Skole - Søknad om permisjon fra grunnskoleopplæring
+1	Skole - Søknad om permisjon fra pliktig opplæring pdf, 11 kB.
+1	Skule - Permisjon frå undervisning
+1	Søke fri fra skolen
+1	Søknad om elevpermisjon fra den pliktige opplæringen
+1	Søknad om elevpermisjon frå skule
+1	Søknad om elevpermisjon over en dag
+1	Søknad om permisjon - Voksenopplæring og introduksjonsprogrammet
+1	Søknad om permisjon for elev
+1	Søknad om permisjon fra norskopplæring eller introduksjonsprogram
+1	Søknad om permisjon fra opplæring
+1	Søknad om permisjon fra opplæringen
+1	Søknad om permisjon fra opplæringen - Voksenopplæring
+1	Søknad om permisjon fra pliktig opplæring
+1	Søknad om permisjon fra pliktig undervisning
+1	Søknad om permisjon fra skolen ut over tre dager
+1	Søknad om permisjon fra undervisning i skolen
+1	Søknad om permisjon frå grunnskulen
+1	Søknad om permisjon frå grunnskuleopplæringa
+1	Søknad om permisjon integreringsprogram og/eller opplæring i norsk
+1	Søknad om permisjon, skule
+1	Søknad om permisjon/fri fra opplæring i grunnskolen
+1	Søknad om permisjon/utskriving for elever i grunnskolen
+1	Søknadsskjema om permisjon fra skolen utover 1 dag
+
+## k:skole-sarskilt-sprakopplaring (tildelt: skole-sprak; 6 skjema)
+2	Samtykke til særskilt språkopplæring
+2	Særskilt språkopplæring for elevar frå språklege minoritetar - samtykke
+1	Søknad om særskild språkopplæring i grunnskulen § 3-6
+1	Søknad om tilskudd til morsmålsopplæring
+
+## k:skole-skolemiljo (tildelt: skole-skolemiljo; 40 skjema)
+3	Skolemiljø
+2	Meld fra om skolemiljøet er utrygt
+2	Meld fra om utrygt skolemiljø
+2	Melde frå om utrygt skulemiljø § 12-2
+2	Melding om mobbing
+1	Klage på psykososialt skulemiljø
+1	Meld fra om mobbing/krenking i Sandnesskolen
+1	Meld fra om skolemiljø på Hope oppvekstsenter
+1	Meld fra om skolemiljø på Risør barneskole
+1	Meld fra om skolemiljø på Risør ungdomsskole
+1	Meld fra om skolemiljø på Søndeled barneskole
+1	Meld fra til skolesjef hvis en voksen har krenket en elev
+1	Meld frå om mobbing eller krenking
+1	Meld frå om skulemiljø
+1	Meld frå om skulemiljø, trivsel og tryggleik
+1	Melde fra om mobbing eller dårlig skolemiljø - Statsforvalteren
+1	Melde fra til skolesjef hvis en i ledelsen har krenket en elev
+1	Melde sak om skulemiljø
+1	Meldeskjema om utrygt skolemiljø
+1	Melding etter opplæringslova §12-4 og 5 - kunnskap eller mistanke om at ein elev ikkje har eit trygt og godt skulemiljø
+1	Melding om alvorlige tilfeller eller ansatte som krenker
+1	Melding om kap. 12 sak - Skolemiljø
+1	Melding om mobbing i skulen
+1	Melding om uro kring skulemiljøet
+1	Melding om utrygt skolemiljø
+1	Melding om §12 sak - Skolemiljø - Selbu
+1	Registrering av systemsak - Kap. 12 - Trygt og godt skolemiljø
+1	Skole - Varslingsskjema skolemiljø
+1	Skolemiljø – varslingsskjema
+1	Varsel om hendelse i skolemiljø
+1	Varsel om skolemiljø
+1	Varsling til skoleeier om skolemiljø
+1	Varslingsskjema - skolemiljø (KF-814)
+1	Varslingsskjema for mobbing i skolen (skjema.kf.no)
+
+## k:skole-spesialundervisning-ppt (tildelt: skole-ppt; 125 skjema)
+5	PP-tjenesten - henvisning
+3	Henvisning til Pedagogisk psykologisk tjeneste
+3	Voksenopplæring - Spesialundervisning (KF-225)	[skole-voksne]
+2	Grunnskuleopplæring vaksen - spesialundervisning	[skole-voksne]
+2	Henvisning til PP-tjenesten - Systemarbeid
+2	Samtykke til individuelt tilrettelagt opplæring	[skole-ito]
+2	Voksenopplæring - Individuell tilrettelagt opplæring (KF-225)	[skole-voksne]
+1	Barnehage - Pedagogisk rapport ved henvisning til PPT
+1	Bestilling av saksdokumenter fra PP-tjenesten
+1	Digitalt skjema for oppmelding til PPT for elevar i Austevoll kommune.
+1	EKSEMPEL- Henvisningsskjema PPT - Førskolesaker - Fylles ut av foresatte
+1	Elevens vurdering av egen situasjon og samtykke til henvisning (PPT)
+1	Enkeltvedtak om individuelt tilrettelagt opplæring - Samtykke - Skole	[skole-ito]
+1	For PPT og barnehage: Pedagogisk rapport barnehage
+1	Foreldreinformasjon/henvisningsskjema til pedagogisk-psykologisk tjeneste
+1	Forespørsel om sakkyndig vurdering til PPT
+1	Forespørsel om veiledning eller kurs med PP-tjenesten (systemsak)
+1	Forespørsel til til PP-tjenesten i Stavanger kommune
+1	Henvisning - PP-tjenesten
+1	Henvisning PPT
+1	Henvisning av systemsak - PP-tjenesten
+1	Henvisning skole (PPT)
+1	Henvisning til PP-tjenesten
+1	Henvisning til PP-tjenesten Lenke til et annet nettsted.
+1	Henvisning til PP-tjenesten grunnskole
+1	Henvisning til PP-tjenesten i Stavanger
+1	Henvisning til PP-tjenesten systemarbeid
+1	Henvisning til PPT
+1	Henvisning til PPT (fra foresatte, ungdom over 15 år eller andre hjelpeinstanser) – EK0102
+1	Henvisning til PPT (melding fra barnehage, grunnskole og voksenopplæring) – EK0101	[skole-voksne]
+1	Henvisning til PPT (systemrettet oppdrag, barnehage/skole) – EK0100
+1	Henvisning til PPT for kommunale barnehager og skoler - Systemsak
+1	Henvisning til PPT for private barnehager og skoler - Systemsak
+1	Henvisning til PPT for private skoler
+1	Henvisning til PPT i Horten kommune
+1	Henvisning til PPT i Kongsvinger kommune - skole
+1	Henvisning til PPT – individuelle oppdrag, gjelder kun lese/skrivevansker (skole) – EK0112
+1	Henvisning til Pedagogisk-psykologisk tjeneste - systemsak skole
+1	Henvisning til pedagogisk psykologisk tjeneste
+1	Henvisning til pedagogisk psykologisk tjeneste - Samtykke - Skole
+1	Henvisning til pedagogisk-psykologisk tjeneste (PPT)
+1	Henvisning til pedagogisk-psykologisk tjeneste (pdf)
+1	Henvisningsskjema Kongsvinger PPT - Systemarbeid i barnehage og skole
+1	Henvisningsskjema PPT
+1	Henvisningsskjema PPT - barnehage, skole og foresatt
+1	Henvisningsskjema for Færder PPT
+1	Individuell tilrettelagt opplæring - søknad	[skole-ito]
+1	Individuelt tilrettelagt opplæring (spesialundervisning)	[skole-ito]
+1	Innsyn i egen dokumentasjon fra skole, PPT, barnevern etc
+1	Melding om nye/videre behov til PP-tjenesten
+1	Melding til PPT - grunnskulen
+1	Melding til PPT - testing av lese- og skrivefunksjon
+1	Ny bestilling av sakkyndig vurdering/utredning i PP-tjenesten
+1	OU - PPT - Spør oss
+1	Opplysningar frå føresette til PPT
+1	Opplysninger fra foresatte ved henvisning til PPT
+1	Oppmelding til PPT
+1	PP-tjeneste henvisning
+1	PP-tjenesten barn og unge - henvisning
+1	PPT - Henvisning samarbeid grunnskole
+1	PPT - henvisning (for foresatte)
+1	PPT - henvisningsskjema
+1	PPT Kartlegging og dokumentasjon skole docx, 42 kB, åpnes i nytt vindu.
+1	PPT Systemarbeid barnehage og skole docx, 30 kB, åpnes i nytt vindu.
+1	PPT henvisning.docx docx, 42 kB, åpnes i nytt vindu.
+1	PPT – Søknad om systemtjenester
+1	PPT-sikker digital post
+1	Pedagogisk rapport for barnehage - PPT
+1	Pedagogisk rapport for skole - PPT
+1	Samlet henvisningsskjema – PPT Grimstad
+1	Samtykke om iverksetting av spesialundervisning	[skole-ito]
+1	Samtykke til ITO - Individuelt tilrettelagt opplæring	[skole-ito]
+1	Samtykke til PPT - skjema for barnets foresatte
+1	Samtykke til individuelt tilrettelagt opplæring i Skien kommunale voksenopplæring	[skole-voksne]
+1	Samtykke til informasjonsutveksling mellom Indre Fosen PPT og andre enheter
+1	Samtykke til informasjonsutveksling mellom PPT grunnskole og PPT videregående
+1	Samtykke til samarbeid med PPT
+1	Samtykke til tverrfaglig samhandling i forbindelse med henvisning til PP-tjenesten fra Skien kommunale voksenopplæring	[skole-voksne]
+1	Samtykke til vedtak om individuell tilrettelagt opplæring	[skole-ito]
+1	Samtykkeerklæring - enkeltvedtak om individuell tilrettelagt opplæring (ITO)	[skole-ito]
+1	Samtykkeerklæring til tverrfaglig samarbeid og fritak fra taushetsplikt for PPT
+1	Samtykkeskjema - PPT
+1	Samtykkeskjema - PPT Sande
+1	Skjema for henvisning til PPT
+1	Skole - Henvisningsskjema til PPT
+1	Skole - Pedagogisk rapport ved henvisning til PPT
+1	Spesialundervisning	[skole-ito]
+1	Spesialundervisning (KF-225)	[skole-ito]
+1	Spesialundervisning - friskoler og andre kommuner	[skole-ito]
+1	Spesialundervisning 1. og 2. ledd vaksenopplæring - søknad	[skole-voksne]
+1	Spesialundervisning etter opplæringslova §4A-2 andre ledd	[skole-ito]
+1	Spesialundervisning på grunnskolens område etter Opplæringslova §4a-2	[skole-ito]
+1	Systemsak til PPT - Barnehage og skule
+1	Søknad om bistand frå PPT
+1	Søknad om inntak til særskilt tilrettelagt opplæringstilbud	[skole-ito]
+1	Søknad om spesialundervisning	[skole-ito]
+1	Søknad om spesialundervisning - Arendal voksenopplæring	[skole-voksne]
+1	Søknad systemsak PPT
+1	Søknad til skole med særskilt tilrettelagt opplæringstilbud	[skole-ito]
+1	Søknadsskjema spesialundervisning/Individuelt tilrettelagt opplæring	[skole-ito]
+1	Tilbakemelding PPT - EK0138
+1	Tilmelding PPT - skule (multiform)
+1	Tilmelding til PPT (individsak)
+1	Tilmelding til PPT (systemsak)
+1	Tilvising PPT
+1	Tilvisingsskjema PPT
+1	Tilvisning til PPT - Barn og Elev
+1	Vaksenopplæring - spesialundervisning	[skole-voksne]
+1	Voksenopplæring - Spesialundervisning	[skole-voksne]
+1	Voksenopplæring - Spesialundervisning (KF-225) Lenke til et annet nettsted, åpnes i nytt vindu.	[skole-voksne]
+1	Voksenopplæring - Spesialundervisning Lenke til et annet nettsted, åpnes i nytt vindu.	[skole-voksne]
+1	Voksenopplæring - spesialundervisning (SK-011)	[skole-voksne]
+1	Voksenopplæring – Spesialundervisning	[skole-voksne]
+
+## k:skoleskyss (tildelt: skole-skyss; 94 skjema)
+16	Skole - skoleskyss - søknad
+9	Søknad om skoleskyss
+5	Skoleskyss
+5	Søknad skoleskyss
+3	Søknad om fri skoleskyss
+3	Søknad om skoleskyss - særlig farlig eller vanskelig skolevei
+2	Kommunal skoleskyss
+2	Skoleskyss - Søknad om (KF-165)
+2	Skoleskyss - søknad
+2	Søknad om skoleskyss ved særlig farlig eller vanskelig skolevei
+1	Avtale om delt bustad ifbm søknad om skuleskyss
+1	Bistand til flyktninger: Registrering av husrom og skysstjenester
+1	Fullmakt skyssgodtgjøring/erstatning for tapt inntekt
+1	Grunnskole - søknad om skoleskyss
+1	Klage på skoleskyss
+1	Reisefølge/ledsager ved skoleskyss
+1	Skole - Søknad om grunnskoleskyss
+1	Skole - Søknad om skoleskyss
+1	Skole - Søknad om skoleskyss (KF-165-3216)
+1	Skoleskyss - Søknad om (KF-165-1838)
+1	Skoleskyss - Søknad om (KF-165-3218)
+1	Skoleskyss - Søknad om skoleskyss
+1	Skoleskyss - farlig skolevei - søknad
+1	Skoleskyss - søknad om skyss på grunn av særlig farlig skoleveg
+1	Skoleskyss - søknadsskjema
+1	Skoleskyss for elev som bor skiftvis hos mor og far - søknad
+1	Skoleskyss for elever som har delt bosted - søknad om
+1	Skoleskyss på grunn av farlig skoleveg
+1	Skoleskyss på grunn av særlig farlig skolevei
+1	Skoleskyss ved delt bosted
+1	Skoleskyss ved farlig skolevei
+1	Skoleskyss ved sykdom eller funksjonshemming
+1	Skoleskyss, tilrettelagt og ved delt omsorg
+1	Skuleskyss
+1	Skuleskyss - Søknad om
+1	Skuleskyss grunna særleg farleg skuleveg
+1	Spørsmål vedrørande skuleskyss
+1	Søknad om fri skoleskyss grunnet farlig skolevei
+1	Søknad om fri skuleskyss - særleg farleg eller vanskleg skuleveg
+1	Søknad om kommunal skuleskyss grunna særskilt farleg eller vanskeleg skuleveg
+1	Søknad om ledsager ved skoleskyss
+1	Søknad om skoleskyss - særskild farleg skoleveg
+1	Søknad om skoleskyss grunnet farlig eller særlig vanskelig skoleveg (SK-030)
+1	Søknad om skoleskyss ved farlig eller vanskelig skolevei
+1	Søknad om skuleskyss - på grunnlag av avstand - for føresette
+1	Søknad om skuleskyss - særleg farleg skuleveg - for føresette
+1	Søknad om skuleskyss - særleg farleg skuleveg - for skulen
+1	Søknad om skuleskyss grunna farleg skuleveg, funksjonshemming m.m
+1	Søknad om skuleskyss grunna særleg farleg eller vanskeleg skuleveg
+1	Søknad om skuleskyss grunna særleg farleg skuleveg
+1	Søknad om skuleskyss knytt til særleg farleg eller vanskeleg skuleveg
+1	Søknad om skuleskyss på grunn av vanskeleg eller farleg skuleveg
+1	Søknad om skuleskyss til 1. og 8. trinn
+1	Søknad om skuleskyss ved delt omsorg (PDF, 51 kB)
+1	Søknadsskjema - skuleskyss grunna farleg skuleveg
+
+## k:skolestart-utsatt-tidlig (tildelt: skole-skolestart; 41 skjema)
+14	Skole - Utsatt eller tidlig skolestart
+3	Søknad om utsatt eller fremskutt skolestart
+2	Utsett eller tidleg skulestart
+1	Informasjonsskjema om barnet før skolestart
+1	Skole - Fremskyndet eller utsatt skolestart
+1	Skole - Søknad om fremskyndet skolestart
+1	Skole - Søknad om utsatt skolestart
+1	Skole - nærmere informasjon om barnet/enkel vurdering av barnet før skolestart pdf, 8 kB.
+1	Skole søknad om utsatt/fremskutt skolestart
+1	Skolestartundersøkelse
+1	Skule - Søknad om utsett eller framskunda skulestart
+1	Søkand om tidlig elller utsatt skolestart
+1	Søknad om tidleg/utsett skulestart
+1	Søknad om tidlig skolestart, utsatt skolestart eller utvidet grunnskole
+1	Søknad om tidlig/utsatt skolestart
+1	Søknad om utsatt eller tidlig skolestart
+1	Søknad om utsatt eller tidligere skolestart
+1	Søknad om utsatt/fremskutt skolestart (KF-632)
+1	Søknadsskjema om utsatt skolestart
+1	Søknadsskjema utsatt/framskyndet skolestart
+1	Tidlig skolestart
+1	Tidlig/utsatt skolestart - Søknad
+1	Utsatt - fremskutt skolestart
+1	Utsatt eller tidlig skolestart
+1	Utsatt skolestart
+
+## k:voksen-grunnskole (tildelt: skole-voksne; 153 skjema)
+15	Forberedende opplæring (ordinær) for voksne - søknad
+10	Individuelt tilpasset opplæring for voksne - søknad
+5	Grunnskuleopplæring vaksen - ordinær
+4	Søknad om grunnskoleopplæring for voksne
+4	Søknad om individuelt tilrettelagt opplæring for voksne
+3	Søknad om forberedende opplæring for voksne
+3	Søknad om spesialundervisning for voksne
+3	Voksenopplæring - Grunnskole (KF-226)
+2	Forberedende opplæring for voksne (FOV) - (KF-226)
+2	Grunnskole for voksne
+2	Grunnskoleopplæring for vaksne
+2	Grunnskoleopplæring for voksne
+2	Søknad om realkompetansevurdering
+2	Søknad om voksenopplæring
+2	Vaksenopplæring - grunnskule
+2	Voksenopplæring - egenmelding
+1	Eigenmelding Vaksenopplæring (multiform)
+1	Forberedende opplæring for voksne
+1	Forberedende opplæring for voksne (FOV)
+1	Forberedende opplæring for voksne - søknad
+1	Grunnskoleopplæring for voksne - søknad
+1	Grunnskoleopplæring for voksne - søknad om realkompetansevurdering
+1	Grunnskoleopplæring for voksne etter Opplæringslova §4a-1
+1	Grunnskoleopplæring for voksne etter Opplæringslova §4a-1 (5055)
+1	Grunnskule og / eller spesialundervisning for vaksne
+1	Grunnskuleopplæring for vaksne
+1	Grunnskuleopplæring for vaksne - ordinær
+1	Grunnskuleopplæring for vaksne - spesialundervisning
+1	Henvendelser til Bodø voksenopplæring
+1	Horten kommunale voksenopplæring - søknad om norskkurs
+1	Individuelt tilrettelagt opplæring for voksne
+1	Individuelt tilrettelagt opplæring for voksne - ITO
+1	Melding til PPT - førebuande opplæring for vaksne
+1	Norsk med samfunnskunnskap eller forberedende opplæring for voksne (FOV)
+1	Opplasting av dokumentasjon til Skien kommunale voksenopplæring
+1	Opplæring ved Voksenopplæringen Øvre Romerike - Søknad
+1	Ordinær vaksenopplæring på grunnskulen sitt område - søknad
+1	Påmelding til digital opplæring i norsk ved Luster vaksenopplæring
+1	Påmelding til forberedende opplæring for voksne - FOV
+1	Realkompetansevurdering
+1	Realkompetansevurdering - Søknad (4640)
+1	Realkompetansevurdering av grunnskolefag
+1	Skjema Grunnskole/Forberedende opplæring voksne (FOV)
+1	Spesialundervisning for vaksne
+1	Søknad - Voksenopplæringen
+1	Søknad grunnskoleopplæring for voksne
+1	Søknad om FOV etter opplæringsloven § 18-2. Rett til forberedende opplæring til voksne
+1	Søknad om forberedende grunnskoleopplæring for voksne
+1	Søknad om forberedende opplæring for voksne (FOV)
+1	Søknad om forberedende opplæring voksne (FOV) eller realkompetansevurdering
+1	Søknad om forberedende voksenopplæring
+1	Søknad om forberedende/individuelt tilrettelagt opplæring for voksne
+1	Søknad om førebuande opplæring for vaksne
+1	Søknad om førebuande opplæring for vaksne (grunnskuleopplæring)
+1	Søknad om førebuande opplæring for vaksne i Askvoll kommune
+1	Søknad om grunnskole for voksne
+1	Søknad om grunnskoleopplæring for ungdom og voksne
+1	Søknad om grunnskuleopplæring for vaksne
+1	Søknad om grunnskuleopplæring/grunnskulefag for vaksne
+1	Søknad om individuelt tilrettelagt opplæring for voksne (ITO)
+1	Søknad om rett til individuelt tilrettelagt opplæring for voksne
+1	Søknad om spesialundervisning for vaksne
+1	Søknad om spesialundervisning for vaksne på grunnskulens område
+1	Søknad om vaksenopplæring
+1	Søknad om voksenopplæringstiltak for særlige målgrupper
+1	Søknad om vurdering av realkompetanse på grunnskolenivå
+1	Søknad voksenopplæring
+1	Søknadskjema for Individuelt tilrettelagt opplæring for vaksne (ITO)
+1	Søknadskjema realkompetansevurdering
+1	Søknadsskjema - grunnskoleopplæring - Arendal voksenopplæring
+1	Søknadsskjema for Lingu-kursprogram for voksenopplæring
+1	Vaksenopplæring (KF-P619-FK)
+1	Vaksenopplæring - Grunnskole
+1	Vaksenopplæring - Grunnskole (KF-226)
+1	Vaksenopplæring etter opplæringslova - søknad
+1	Vikarliste for barneskular, ungdomsskular og vaksenopplæringa
+1	Voksenopplæring
+1	Voksenopplæring (KF-619)
+1	Voksenopplæring - Bestille timebekreftelse/deltagerbekreftelse
+1	Voksenopplæring - Grunnskole (KF-226) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Voksenopplæring - Grunnskole Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Voksenopplæring - Søknad
+1	Voksenopplæring - Søknad om fritak fra plikt til opplæring i norsk/samfunnskunnskap
+1	Voksenopplæring - Søknad om grunnskoleopplæring (ordinær) for voksne
+1	Voksenopplæring - Søknad om spesialundervisning for voksne på grunnskolens område
+1	Voksenopplæring - grunnskole (SK-012)
+1	Voksenopplæring - norsk og/eller samfunnskunnskap 75 timer (SK-013)
+1	Voksenopplæring - søknad
+1	Voksenopplæring - søknad om fritak (SK-024)
+1	Voksenopplæring - søknad om inntak, fritak, prøver og permisjon
+1	Voksenopplæring - søknad om norskkurs eller grunnskoleopplæring
+1	Voksenopplæring - søknad om permisjon
+1	Voksenopplæring - søknad om realkompetansevurdering
+1	Voksenopplæring norskundervisning
+1	Voksenopplæring – Grunnskole
+1	Voksenopplæring – søknad om inntak, fritak, prøver og permisjon
+1	Voksenopplæring- søke plass, påmelding norskkurs og søknad om fritak
+1	Voksenopplæringa
+1	Voksenopplæringssenteret - Påmelding til kortere digitalt norskkurs
+1	Voksenopplæringssenteret - Påmelding til norskkurs dagtid
+1	Voksenopplæringssenteret - Påmelding til norskkurs for akademikere
+1	Voksenopplæringssenteret - Påmelding til norskkurs kveld
+1	Voksenopplæringssenteret - Påmelding til norskkurs med praksis
+1	Voksenopplæringssenteret - Påmelding til norskkurs nett
+1	Ås læringssenter - Forberedende opplæring for voksne søknadsskjema (PDF)
+1	Ås læringssenter - Realkompetansevurdering
+
+## t:barn-funksjonsevne-nedsatt-tilrettelegging (tildelt: bhg-tilrettelegging; 2 skjema)
+2	Søknad om tilrettelegging for barn med nedsatt funksjonsevne
+
+## t:barnehage-arsrapport (tildelt: bhg-tilsyn; 2 skjema)
+1	Årsrapport - barnehage
+1	Årsrapport barnehage
+
+## t:barnehage-pedagogisk-rapport (tildelt: bhg-spesped; 7 skjema)
+2	Pedagogisk rapport - barnehage
+2	Pedagogisk rapport for barnehage
+1	Pedagogisk rapport - Barnehage
+1	Pedagogisk rapport barnehage
+1	Pedagogisk rapport, barnehage – EK0107
+
+## t:eksamen-tid-utvida (tildelt: skole-eksamen-tilrettelegging; 2 skjema)
+2	Søknad om utvida tid ved eksamen
+
+## t:endring-overflytting-plass (tildelt: bhg-plass; 3 skjema)
+1	Ny plass, endring og overflytting
+1	Søknad om ny plass, endring eller overflytting
+1	Søknad om ny plass, endring og overflytting
+
+## t:fritak-opplaering (tildelt: skole-fritak-livssyn; 2 skjema)
+1	Melding om fritak fra opplæring
+1	Melding om fritak frå opplæring (PDF, 68 kB)
+
+## t:opplaering-samisk (tildelt: skole-samisk; 3 skjema)
+1	Melding om samisk opplæring
+1	Samisk opplæring
+1	Søknad om opplæring i samisk

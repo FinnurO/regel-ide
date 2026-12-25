@@ -1,0 +1,1915 @@
+# Navneliste g3: alle distinkte skjemanavn per klynge (antall, navn). Tildelingen står i overskriften; et navn med en annen tildeling enn klyngens vanligste har den i hakeparentes.
+
+## k:ansvarsrett (tildelt: pbl-tillatelse; 42 skjema)
+11	Ansvarsrett - erklæring
+9	Personlig ansvarsrett som selvbygger av egen bolig eller fritidsbolig - søknad
+6	Ansvarsrett - melding om endring
+2	Ansvarsrett
+2	Erklæring om ansvarsrett
+1	Ansvarsrett med personlig godkjenning - søknad
+1	Ansvarsrett selvbygger
+1	Egenerklæring for selvbygger
+1	Egenerklæring selvbygger
+1	Erklæring om ansvar for barn i barnehage
+1	Erklæring om ansvar for barn i skolen
+1	Erklæring om ansvar for fakturering og intern fordeling av variabelt vann- og avløpsgebyr
+1	Melding om endring av ansvarsrett
+1	Opphør av ansvarsrett
+1	Opphør av ansvarsrett før ansvarsområdet er ferdigstilt
+1	Søknad om personlig ansvarsrett som selvbygger av egen bolig eller fritidsbolig
+1	Vedlegg til søknad om ansvarsrett
+
+## k:avkjorsel (tildelt: veg-avkjorsel; 51 skjema)
+18	Avkjørsel til kommunal vei - søknad
+7	Søknad om avkøyrsle
+3	Avkjørsel fra kommunal veg
+3	Avkjørsel fra offentlig vei - søknad (KF-455)
+2	Søknad om avkjørsel fra kommunal vei
+1	Avkjørsel
+1	Avkjørsel - krav til avkjørsel pdf, 261 kB, åpnes i nytt vindu.
+1	Avkjørsel - søknad om avkjærseltillatelse kommunal vei pdf, 168 kB, åpnes i nytt vindu.
+1	Avkjørsel fra kommunal veg - Søknad
+1	Avkjørsel fra kommunal vei
+1	Avkjørsel fra offentlig vei (KF-455) Lenke til et annet nettsted.
+1	Avkjørsel fra offentlig vei - søknad
+1	Avkjørsel fra offentlig vei - søknad (MF-9)
+1	Avkjørsel kommunal vei
+1	Avkjørsel offentlig veg
+1	Avkjørsel til kommunal veg
+1	Avkøyrsle frå offentleg veg - søknad (KF-455)
+1	Ferdigmelding - Avkjørsel fra offentlig vei
+1	Søknad om avkjørsel fra offentlig veg
+1	Søknad om avkjørsel fra offentlig vei
+1	Søknad om etablering av avkjørsel
+1	Veg - søknad om avkøyrsle - kommunal veg
+1	Vei - Avkjørsel til kommunal vei
+
+## k:badeanlegg (tildelt: mhv-badeanlegg; 43 skjema)
+8	Badeanlegg, basseng, badstu - meldeskjema
+6	Badeanlegg, basseng, badstove - meldeskjema
+3	Meldeskjema for badeanlegg
+2	Meldeskjema badstue
+2	Meldeskjema for badstove
+2	Meldeskjema for badstu
+2	Søknadsskjema for leie av basseng på Berge gård senter
+1	Badeanlegg - melding miljørettet helsevern
+1	Badeanlegg for allmennheten - meldeskjema
+1	Badeanlegg, basseng, badstue - meldeskjema
+1	Ergoterapi for barn og vaksne, fysioterapi for vaksne, og basseng - søknad
+1	Leie av basseng på Berge gård senter
+1	Meldeskjema badeanlegg, bassengbad og badstue
+1	Meldeskjema for badeanlegg - Miljørettet helsevern
+1	Meldeskjema for badstue - Miljørettet helsevern
+1	Meldeskjema for boblebad
+1	Melding om badeanlegg, basseng og badstu
+1	Melding om badstue
+1	Meldingsskjema for badeanlegg (KF-290)
+1	Miljørettet helsevern - Badeanlegg, basseng, badstu - meldeskjema
+1	Miljørettet helsevern: Melding om badeanlegg, bassengbad og badstu
+1	Søknad om bruk av basseng
+1	Søknad om gruppetilbud til barn - Basseng og klatregruppe
+1	Søknad om leie av basseng og gymsal (ÅOA)
+1	Søknad til bassengterapi
+
+## k:bal-brenning (tildelt: brann-bal; 60 skjema)
+17	Bålbrenning - søknad om tillatelse
+4	Bålbrenning
+4	Melding om bålbrenning
+4	Søknad om bålbrenning
+2	Søknad om tillatelse til bålbrenning
+1	Avbrenning/oppskyting av fyrverkeri - søknad
+1	Brenne sankthansbål
+1	Bålbrenning - melding om bålbrenning
+1	Bålbrenning - søknad
+1	Bålbrenning - søknad om løyve
+1	Bålbrenning - søknad om tillatelse til
+1	Bålbrenning-søknad om tillatelse
+1	Dispensasjonssøknad fra forskrift om åpen brenning
+1	Fyrverkeri - Søknad om avbrenning
+1	Melding om St. Hans-bål
+1	Melding om brenning av St. Hansbål
+1	Melding om bål, fakkeltog, eller arrangement
+1	Melding om lyngbrenning (beitesviing)
+1	Melding om utendørs brenning til brannvesenet
+1	Melding om åpen brenning i skog- og landbruket og av St. Hans bål
+1	Meldingsskjema for sankthansbål i Ålesund, Sula, Giske og Haram
+1	Registrering av bålbrenning
+1	Skjema for dispensasjonssøknad om åpen brenning og brenning av avfall i småovner
+1	Søknad om brenning
+1	Søknad om brenning til beiteføremål (.pdf)
+1	Søknad om bålbrenning i forbodssone
+1	Søknad om lyngbrenning
+1	Søknad om tillatelse til bålbrenning-Hvaler
+1	Søknad om å brenne bål
+1	Søknad om åpen brenning
+1	Søknad om åpen brenning - Gausdal kommune
+1	Søknad om åpen brenning - Lillehammer, Øyer og Gausdal kommune
+1	Søknad om åpen brenning i Marker kommune
+1	Søknadsskjema tenning av bål
+
+## k:barnehage-godkjenning (tildelt: mhv-skole-bhg; 12 skjema)
+2	Godkjenning av barnehager, skoler og SFO - meldeskjema
+1	Godkjenning av barnehager, skoler og skolefritidsordninger (trinn 1) - Søknad (KF-842)
+1	Godkjenning av barnehager, skoler og skolefritidsordninger (trinn 2) - Søknad (KF-843)
+1	Skjema for søknad om godkjenning av barnehager eller skoler (Trinn II av II)
+1	Søke om godkjenning av barnehager, skoler og skolefritidsordninger trinn 1
+1	Søke om godkjenning av barnehager, skoler og skolefritidsordninger trinn 2
+1	Søknad om driftsgodkjenning - Trinn 2
+1	Søknad om godkjenning av barnehage, skole og SFO
+1	Søknad om godkjenning av barnehager og skoler
+1	Søknad om godkjenning av barnehager og skoler - Trinn 1
+1	Søknad om helsegodkjenning av barnehage
+
+## k:beboerparkering (tildelt: park-beboer; 19 skjema)
+2	Beboerparkering - Søknad om beboerkort
+1	Beboerparkering
+1	Klage på P-App, parkeringsavtaler eller fakturering av parkering
+1	Legeerklæring - parkering
+1	Parkering - KLAGESKJEMA.pdf pdf, 90 kB, åpnes i nytt vindu.
+1	Parkering - Søknad parkeringstillatelse for beboere
+1	Parkering - klage på ilagt parkeringsavgift eller -gebyr
+1	Parkering - søknad måneds- / kvartals eller årskort
+1	Parkeringstillatelse for næringsdrivende
+1	Reservering av parkeringsplasser for beboere - Tenvik
+1	Sesongkort til parkeringsplassen på Tenvik
+1	Støtte til sykkelparkering ved borettslag og sameier - ferdigmeldingsskjema
+1	Støtte til sykkelparkering ved borettslag og sameier - søknad
+1	Søknad om beboerparkering
+1	Søknad om leie av parkeringsplass
+1	Søknad om parkeringstilllatelse for forlytningshemmede
+1	Søknadsskjema parkering
+1	Vei, trafikk og parkering
+
+## k:boligspesifikasjon-matrikkel (tildelt: matr-retting; 15 skjema)
+11	Boligspesifikasjon i matrikkelen
+1	Boligspesifikasjon i Matrikkelen
+1	Innrapportering av bruksareal
+1	Meld feil på bruksareal (BRA)
+1	Registrering av korrigert bruksareal (BRA)
+
+## k:brannfarlige-forhold-bekymring (tildelt: brann-bekymring; 16 skjema)
+8	Brannfarlige forhold - bekymringsmelding
+3	Bekymringsmelding - brannfarlege tilhøve
+1	Bekymringsmelding - Brannfarleg tilhøve
+1	Bekymringsmelding om brannsikkerhet
+1	Brann - bekymringsmelding om brannsikkerheit
+1	Egenmelding brannsikkerhet for særskilte brannobjekt
+1	Egenvurdering brannsikkerhet for særskilte brannobjekt
+
+## k:bruksendring (tildelt: pbl-tillatelse; 12 skjema)
+2	Søknad om bruksendring
+1	Bruksendring
+1	Byggesak - Søknad om bruksendring
+1	Førehandsuttale Bruksendring/nye bueiningar/tilbygg/påbygg
+1	Hybelbygg
+1	Hybelformidling - søk om hybel
+1	Hybelhus, Inndyr (Myrvang) (1838)
+1	Melding om midlertidig bruksendring
+1	Melding om overnatting / mellombels bruksendring
+1	Rapport fra hybelvert
+1	Skjema for søknad om bruksendring fra fritidsbolig til helårsbolig.pdf
+
+## k:byggegrense-veg-dispensasjon (tildelt: veg-byggegrense; 20 skjema)
+10	Dispensasjon fra byggegrense til kommunal vei - søknad
+2	Avkjørsel eller dispensasjon fra byggegrenser - søknad om
+1	Avkjørsel, byggegrense etter vegloven
+1	Byggesak - Dispensasjon fra byggegrense til kommunal veg - søknad
+1	Dispensasjon fra veglovens byggegrense
+1	Dispensasjon frå byggegrense
+1	Fylkesveg: Dispensasjon fra byggegrense (Møre og Romsdal fylkeskommune.no)
+1	Søknad om avkjørsel / byggegrense etter vegloven
+1	Søknad om avkjørsel eller dispensasjon fra byggegrenser etter vegloven
+1	Søknad om avkjørsel fra kommunal veg/dispensasjon fra byggegrense langs kommunal veg (PDF, 667 kB)
+
+## k:byggesoknad (tildelt: pbl-tillatelse; 114 skjema)
+13	Tiltak - søknad om tillatelse til tiltak
+10	Tillatelse - søknad om endring av gitt tillatelse
+8	Tiltak - Opplysninger om tiltakets ytre rammer og bygningsspesifikasjon
+3	Byggesaksblankettar
+3	Byggesaksblanketter
+3	Byggesøknad
+3	Digital byggesøknad
+3	Innsyn i byggesaksdokumentasjon (KF-293)
+3	Søknadsskjemaer for byggesak
+3	Tillatelse til tiltak - søknad om (KF-418)
+2	Byggesaksskjema
+2	Byggesøknader
+2	Innsending av byggesøknadsdokument
+2	Søknad om tillatelse til tiltak
+2	Søknad om tiltak i sjø
+1	Alle skjemaer for byggesøknader
+1	Blanketter for byggesaker og fradeling - Ekstern link
+1	Blanketter fra direktoratet - søknadsskjema for byggesaker
+1	Bolig, bygg og eiendom Byggesøknad, eiendomsportal,byggeregler, eiendomsskatt, kommunale avgifter, byggeprosjekter, brann og tilsyn
+1	Byggesak - Bestilling av møte med saksbehandler
+1	Byggesak - Bygging nær eigedomsgrense
+1	Byggesak - Samtykkeerklæring nabo - byggverk/mur
+1	Byggesak - alle skjema
+1	Byggesak - bestilling av oppstartsmøte
+1	Byggesak - bestilling av tid hos saksbehandler
+1	Byggesak - blanketter fra Direktoratet for byggkvalitet Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Byggesak - skjemaer hos dibk.no
+1	Byggesak - søknadsskjema
+1	Byggesak - søknadsskjemaer
+1	Byggesak – søknad og skjema
+1	Byggesak: blanketter fra Statens bygningstekniske etat Lenke til et annet nettsted.
+1	Byggesaksblanketter Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Byggesaksblanketter til utskrift
+1	Byggeskjema-skjemaportal
+1	Byggesøknad (Byggsøk)
+1	Byggesøknad digital
+1	Byggesøknad digital løysing
+1	Byggesøknad elektronisk
+1	Byggesøknad om sanitærteknisk installasjon
+1	Byggetillatelse
+1	Dette trenger ikke byggesøknad
+1	Eiendom - Søknad om endring av gitt tillatelse eller godkjenning
+1	Forespørsel til byggesak
+1	Generell førespurnad til byggesak
+1	Generell førespurnad til plan og byggesak
+1	Innsyn i byggesaker
+1	Oppgradering av privat avløpsrenseanlegg - Søknad om tillatelse til tiltak eSkjema
+1	Opplysninger om tiltakets ytre rammer
+1	Opplysninger om tiltakets ytre rammer og bygningsspesifikasjon
+1	Send byggesøknaden digitalt
+1	Skjema for å avslutte byggesaker fra før 01.07.2010
+1	Søknad og skjema til byggesak
+1	Søknad om byggesak
+1	Søknad om endring av gitt tillatelse
+1	Søknad om endring av tillatelse
+1	Søknad om tillatelse til tiltak - fradeling / arealoverføring
+1	Søknad om tillatelse til tiltak i sjø i henhold til lov om havner og farvann mm
+1	Søknad om tiltak Bu og Miljø
+1	Søknad om tiltak etter hamne- og farvasslova
+1	Søknad om tiltak etter havne- og farvannsloven
+1	Søknad om tiltak for å styrke språkutviklingen blant minoritetsspråklige barn
+1	Søknad om tiltak i sjø - Arendal havn
+1	Søknad om tiltak på hol eik
+1	Søknader om tillatelse til tiltak etter havne- og farvannsloven (PDF, 191 kB)
+1	Søknadsskjemaer og blanketter til byggesaken
+1	Tillatelse til tiltak, søknad om
+1	Tiltak - søknad om løyve til tiltak
+
+## k:dispensasjon-pbl (tildelt: pbl-dispensasjon; 68 skjema)
+9	Søknad om dispensasjon
+2	Dispensasjon
+2	Dispensasjon - søknad
+2	Dispensasjon etter plan og bygningsloven §19-1
+2	Dispensasjon, søknad om
+2	Dispensasjonssøknad
+2	Renovasjon - Søknad om dispensasjon for fritak/endring av abonnement (KF-502)
+2	Søknad om deling/dispensasjon og rekvisisjon av oppmåling - uten byggesaksbehandling
+2	Søknad om dispensasjon etter plan og bygningslova
+2	Søknad om dispensasjon etter plan- og bygningslova
+2	Søknad om dispensasjon etter plan- og bygningsloven
+2	Søknad om dispensasjon fra plan (KF-635)
+2	Søknad om mellombels dispensasjon frå kravet om norskferdigheiter
+1	Avkøyrsel/dispensasjon - kommunal veg
+1	Dispensasjon (PDF, 43 kB)
+1	Dispensasjon - sjekkliste med hensyn til kommuneplanen
+1	Dispensasjon bygge- eller anleggstiltak - søknad
+1	Dispensasjon byggesak
+1	Dispensasjon byggesaker
+1	Dispensasjon etter plan- og bygningslova §19-1
+1	Dispensasjon etter plan- og bygningsloven
+1	Dispensasjon for tiltak på eiendom, søknad om
+1	Dispensasjon fra byggeregler - Søknad om (KF-837)
+1	Dispensasjon fra kommuneplanens arealdel
+1	Dispensasjon fra lova om ferdsel i utmark - søke (pdf)
+1	Dispensasjon fra plan og bygningsloven
+1	Dispensasjonssøknad pdf, 73 kB, åpnes i nytt vindu.
+1	Gjenfylling av nedgravd oljetank, søknad om dispensasjon
+1	Kommunal veg - Søknad om avkøyrsle / dispensasjon frå byggjegrense
+1	Oljetank - Søknad om dispensasjon til gjenfylling
+1	Søknad om deling/dispensasjon av tomt/eigedom
+1	Søknad om dispensasjon (benyttes når det kun søkes om disp, ikke som del av byggesak)
+1	Søknad om dispensasjon etter plan og bygningsloven §19-1
+1	Søknad om dispensasjon etter plan- og bygningsloven (5622)
+1	Søknad om dispensasjon for tiltak
+1	Søknad om dispensasjon fra Regionale miljøkrav 3 pkt. 5 og 6
+1	Søknad om dispensasjon fra fartsbegrensning - Arendal havn
+1	Søknad om dispensasjon fra klausuleringsbestemmelsene Stakkastadvatnet
+1	Søknad om dispensasjon fra ordinær renovasjonsordning
+1	Søknad om dispensasjon fra å grave opp oljetank med kapasitet til å oppbevare mer enn 3200 liter olje
+1	Søknad om dispensasjon frå byggjegrensa
+1	Søknad om dispensasjon frå pedagognorm
+1	Søknad om dispensasjon jfr. plan og- bygningsloven (PDF)
+1	Søknad om dispensasjon til gjenfylling av nedgravd oljetank
+1	Søknad om midlertidig dispensasjon fra krav til personale
+1	Søknad om midlertidig dispensasjon fra kravet om norskferdigheter
+1	Vatn og avløp - søknad om dispensasjon frå VA-norm
+1	Veg - Søknad om avkøyring frå offentleg kommunal veg/dispensasjon frå byggjegrensa langs offentleg kommunal veg
+
+## k:eiendomsinformasjon (tildelt: matr-eiendomsinfo; 8 skjema)
+8	Matrikkel - utlevering av eiendomsopplysninger
+
+## k:feiing-fyringsanlegg (tildelt: brann-feiing; 179 skjema)
+19	Fyringsanlegg - registrering
+17	Skorstein som ikke er i bruk - melding
+9	Avvik ved feiing eller boligtilsyn - tilbakemelding
+9	Fyringsanlegg - egenerklæring for fritidsbolig
+6	Melding om montering av eldstad
+4	Melding om montering av ildsted
+3	Avvik ved feiing eller bustadtilsyn - tilbakemelding
+3	Melding om endring på fyringsanlegg
+3	Melding om installering/vesentlig endring/omplassering av ildsted
+3	Piper/ildsted - Endringsmelding (KF-162)
+3	Registrere fyringsanlegg
+2	Feiervesenet - melding om installering/vesentlig endring/omplassering av ildsted
+2	Fjerne eller plombere fyringsanlegg
+2	Fritak for feiing og tilsyn
+2	Ildsted - melding om innstallasjon
+2	Melding om frakoblet ildsted
+2	Melding om ildsted
+2	Melding om installasjon av eldstad
+2	Melding om installasjon av ny eldstad
+2	Melding til brannvesenet ved arrangementer
+2	Registrere eller endre fyringsanlegg
+2	Registrere ny eldstad
+2	Sjekkliste og kontrollerklæring for installasjon av eldstad
+2	Skorstein som ikkje er i bruk
+2	Søknad om fritak for feiing og tilsyn
+2	Søknad om rehabilitering / montering av skorstein
+2	Søknad om rehabilitering av skorstein
+1	Brann - Melding om montering av ildsted
+1	Brann - kontrollerklæring for installasjon av eldstad
+1	Eigedomsgebyr for vatn, avlaup, slam og feiing - spørsmål
+1	Eigenmelding fyringsanlegg i fritidsbustad
+1	Eldstad: melding om installering/utskifting av eldstad
+1	Erklæring om teieplikt for tilsette i Brannvesenet og 110-sentralen
+1	Feiervesenet - melding om endring av ildsted
+1	Feiing på hytter og fritidsbolig - tilbakemeldingsskjema
+1	Fritak for feiing og tilsyn av fyringsanlegg
+1	Gebyr for feiing
+1	Ildsted – meldeskjema for montering
+1	Ildsted- melding om
+1	Innmelding av nytt ildsted
+1	Innmelding av nytt ildsted Åpnes i nytt vindu.
+1	Innmelding av vesentlig endring ved fyringsanlegget/Dieđihit stuorit rievdadusaid liggenrusttegiin
+1	Innrapportering av ildsted
+1	Innstallasjon av eldstad
+1	Installasjon av nytt ildsted
+1	Kartlegging av fyringsanlegg i Hardangervidda Nasjonalpark
+1	Kontroll av montert ildsted
+1	Kontrollerklæring for installasjon av ildsted
+1	Meldeskjema for endring av ildsted/fyringsanlegg
+1	Meldeskjema for ildsted
+1	Meldeskjema og sjekkliste for montering av ildsted
+1	Meldeskjema og sjekkliste for montering av ildsteder/Dieđihanskovvi ja fuomášumit go ásaha dolastansajiid
+1	Melding om endring av fyringsanlegg
+1	Melding om fråkopla eldstad
+1	Melding om ildsted 2026
+1	Melding om installasjon/fjerning av eldstad
+1	Melding om kontrollplan - eldstad
+1	Melding om mellombels campingplass til brannvesen
+1	Melding om montering av ny eldstad
+1	Melding om nyinstallasjon av ildsted (PDF)
+1	Melding om nytt ildsted
+1	Melding om vesentlig endring av fyringsanlegg
+1	Montering og rehabilitering av eldstad - Endring på fyringsanlegg
+1	Ny eldstad
+1	Oppføring/rehabilitering av skorstein - Søknad (5634)
+1	Piper – installasjon eller endring av ildsted - Ofoten Brann og redning
+1	Piper/Ildsted - Endringsmelding Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Piper/ildsted - Endringsmelding
+1	Piper/ildsted - Endringsmelding (KF-162) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Piper/ildsted - Søknad om gebyrfritak etter fjerning
+1	Piper/ildsted - Søknad om gebyrfritak etter fjerning (KF-811-FK) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Reduksjon av kommunale gebyr - vatn, avløp og feiing
+1	Registrering av fyringsanlegg i fritidsbustad
+1	Registrering av ny eldstad eller skorstein
+1	Rehabilitering av skorstein
+1	Sjekkliste for montering av ildsted
+1	Sjekkliste/kontrollerklæring for installasjon av ildsted (PDF, 42 kB)
+1	Skjema for fakturering av oppdrag - Østre Agder brannvesen
+1	Skorstein - søknad om oppføring og rehabilitering
+1	Skorstein eller eldstad som ikkje er i bruk
+1	Skorstein som ikkje er i bruk - søknad om fritak
+1	Søknad om fritak for feiing og tilsyn av skorstein (.pdf)
+1	Søknad om fritak for feiing og tilsyn/Ohcamuš beassat ruhttemis ja bearráigeahčus
+1	Søknad om fritak/sjeldnare slamtømming, feiing og vatn- og avløpsgebyr
+1	Søknad om gebyrfritak (ved fjerning av ildsted)
+1	Søknad om gebyrfritak ved fjerning av ildsted - Aukra, Molde, Gjemnes, Rauma, Sunndal og Tingvoll
+1	Søknad om installasjon av eldstad
+1	Søknad om løyve til oppføring eller tiltak på skorstein
+1	Søknad om oppføring / rehabilitering av skorstein (.pdf)
+1	Søknad om oppføring, endring og rehabilitering av skorstein
+1	Søknad om oppføring/endring/reparasjon av skorstein/ildsted etter plan- og bygningslova §20 - 1
+1	Søknad om utbetaling – panteordning nytt ildsted
+1	Utbetalingsskjema etter kjøp av ny vedovn 2026
+1	Utrykningsrapport (for internt bruk i brannvesenet)
+1	Varsel om feiing av fyringsanlegg
+
+## k:ferdigattest-brukstillatelse (tildelt: pbl-tillatelse; 65 skjema)
+18	Ferdigattest - Søknad om ferdigattest
+15	Midlertidig brukstillatelse - søknad
+5	Anmodning om ferdigattest eller midlertidig brukstillatelse (KF-416)
+3	Ferdigattest (søknad)
+3	Søknad om ferdigattest
+2	Ferdigattest
+2	Mellombels bruksløyve
+2	Søknad om midlertidig brukstillatelse
+1	Anmodning om ferdigattest eller midlertidig brukstillatelse
+1	Byggesak - Ferdigattest (søknad)
+1	Byggesak - Søknad om ferdigattest
+1	Byggesak - søknad om ferdigattest
+1	Byggesaksblanketter - med og uten ansvarsrett, naabovarsel, ferdigattest
+1	Ferdigattest - Søknad
+1	Ferdigattest - byggesaker
+1	Ferdigattest - skorstein
+1	Ferdigattest - søknad om ferdigattest
+1	Gå til skjem for anmodning om ferdigattest eller midlertidig brukstillatelse
+1	Midlertidig brukstillatelse
+1	Midlertidig brukstillatelse Lenke til et annet nettsted.
+1	Oppmoding om ferdigattest eller mellombels bruksløyve (KF-416)
+1	Søknad om ferdigattest - kapittel 12 - privat avløpsanlegg
+1	Søknad om ferdigattest for private utslepp
+
+## k:forhandskonferanse (tildelt: pbl-forhandskonferanse; 87 skjema)
+23	Forhåndskonferanse - bestilling
+11	Byggesak - bestilling av forhåndskonferanse
+10	Anmodning om forhåndskonferanse
+8	Anmodning om forhåndskonferanse (KF-414)
+5	Bestilling av forhåndskonferanse
+2	Bestilling av førehandskonferanse
+2	Byggesak - bestilling av førehandskonferanse
+2	Forhåndskonferanse byggesaker
+1	Bestill forhåndskonferanse
+1	Bestill forhåndskonferanse med byggesak
+1	Bestille førehandskonferanse
+1	Bestilling av forhåndskonferanse (byggesak)
+1	Bestilling av forhåndskonferanse for byggesak
+1	Bestilling forhåndskonferanse
+1	Byggesak - Førehandskonferanse
+1	Byggesak - Tinging av førehandskonferanse
+1	Forespørsel om forhåndskonferanse
+1	Forhåndskonferanse - Anmodning om
+1	Forhåndskonferanse - Bestilling
+1	Forhåndskonferanse - be om
+1	Forhåndskonferanse byggesak
+1	Forhåndskonferanse før byggesaksbehandling
+1	Forhåndskonferanse i byggesak - Timebestilling (5028)
+1	Førehandskonferanse - bestilling
+1	Førehandskonferanse - tinging
+1	Førespurnad om førehandskonferanse
+1	Innsending av informasjon i forbindelse med forhåndskonferanse
+1	Oppmoding om førehandskonferanse (KF-414)
+1	Planforhåndskonferanse
+1	Planforhåndskonferanse - bestilling
+1	Tinging av førehandskonferanse
+1	Trykk her for å bestille førehandskonferanse.
+
+## k:forurenset-grunn (tildelt: forurenset-grunn; 3 skjema)
+1	Forurenset grunn - sluttrapport
+1	Godkjenning av tiltaksplan for forurenset grunn etter forurensingsforskriften kapittel 2
+1	Søknad om godkjenning av tiltaksplan for forurenset grunn
+
+## k:frisor-tatovering (tildelt: mhv-frisor; 57 skjema)
+16	Lokaler til frisør, hudpleie, tatovering, hulltaking - melding/søknad om godkjenning
+3	Søknad om godkjenning av lokaler til tatoverings- og/eller hulltakingsvirksomhet
+3	Tatovering- og hulltakingsvirksomheter - søknad om godkjenning av lokaler
+2	Melde- og søknadsskjema for frisør-, hudpleie-, tatoverings- og holtakingsverksemder
+2	Meldeskjema for frisør-, hud-, fotpleie-, tatoverings og piercing-/holtakingsverksemd mv.
+2	Meldeskjema for frisør-, hud-, fotpleievirksomhet
+1	Etablering av frisør- hudpleie-, tatoverings- og holtakingsverksemd m.v. (KF-490)
+1	Etablering av frisør- hudpleie-, tatoverings- og hulltakingsvirksomhet
+1	Etablering av frisør- hudpleie-, tatoverings- og hulltakingsvirksomhet m.v.
+1	Etablering av frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v.
+1	Etablering av frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet mv.
+1	Frisør og hudpleievirksomheter - meldeskjema
+1	Frisør- og hudpleievirksomheter – melding om nytt lokale
+1	Frisør/hudpleie/solarium o.l - melding
+1	Lokale til frisør, hudpleie, tatovering, holtaking - melding/søknad om godkjenning
+1	Lokaler til frisør, hudpleie, tatovering, hulltaking - søknad om godkjenning
+1	Melde- og søknadsskjema for hudpleie-, frisør-, tatoverings- og hulltakingsvirksomheter
+1	Meldeplikt for frisør- og hudpleievirksomhet
+1	Meldeskjema - frisør-, hudpleie-, tatoverings- og holtakingsverksemd
+1	Meldeskjema for frisør- og hudpleievirksomhet - Miljørettet helsevern
+1	Meldeskjema for frisør-, hud-, fotpleievirksomhet EK0036
+1	Meldeskjema for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Meldeskjema for frisører og hudpleiere
+1	Meldeskjema for solarium - Miljørettet helsevern
+1	Meldeskjema hudpleie og frisørvirksomhet
+1	Melding for frisør, hudpleie, tatovering og piercing (hulltaking)
+1	Melding og søknad om lokaler for frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet
+1	Miljøretta helsevern - Frisør, hudpleie, holtaking og tatovering - Melding/godkjenning
+1	Miljørettet helsevern - Lokaler til frisør, hudpleie, tatovering, hulltaking - melding/søknad om godkjenning
+1	Miljørettet helsevern: Melding om frisør-, hudpleie-, tatoverings- og hulltakingsvirksomhet m.v
+1	Miljørettet helsevern: solarium
+1	Søknad om godkjenning av lokaler for hulltaking og tatovering
+1	Søknad om godkjenning av lokaler til tatoverings- og/eller hulltakingsvirksomhet – EK0037
+1	Tatovering- og hulltakingsverksemd - søknad om godkjenning av lokale
+1	Tatovering- og hulltakingsvirksomheter - Søknad om godkjenning av lokaler
+
+## k:fyrverkeri-avfyring (tildelt: brann-fyrverkeri-avfyring; 45 skjema)
+16	Fyrverkeri (pyroteknisk vare) - melding om oppskyting
+3	Søknad om avfyring av fyrverkeri
+2	Fyrverkeri - avfyring
+2	Oppskyting av fyrverkeri
+2	Søknad om oppskyting av fyrverkeri
+1	Avfyring av pyroshow/scenefyrverkeri
+1	Brann - avfyring av fyrverkeri
+1	Fyrverkeri (pyroteknisk vare) - Søknad om oppskyting
+1	Fyrverkeri - avfyring Lenke til et annet nettsted.
+1	Fyrverkeri - avfyring utenom nyttårsaften
+1	Fyrverkeri - tillatelse til avfyring
+1	Løyve til bruk av fyrverkeri
+1	Søk om løyve til bruk av fyrverkeri
+1	Søk om løyve til sal av fyrverkeri
+1	Søknad om bruk av fyrverkeri - Østre Agder brannvesen
+1	Søknad om fyrverkeri
+1	Søknad om løyve til avfyring av fyrverkeri
+1	Søknad om løyve til avfyring av fyrverkeri for forbrukarar
+1	Søknad om løyve til avfyring av fyrverkeri for pyroteknikarar
+1	Søknad om løyve til sal av fyrverkeri
+1	Søknad om løyve til å avfyre fyrverkeri for sertifiserte pyroteknikere (.pdf)
+1	Søknad om sal av fyrverkeri
+1	Søknad om tillatelse til avfyring av fyrverkeri, privatpersoner (Lhmr., Øyer og Gausdal)
+1	Søknad om tillatelse til å selge fyrverkeri
+1	Søknad om tillating til oppskyting av fyrverkeri
+
+## k:fyrverkeri-handel (tildelt: brann-fyrverkeri-handel; 79 skjema)
+22	Fyrverkeri - søknad om tillatelse til handel
+5	Fyrverkeri (pyroteknisk vare) søknad om løyve til handel
+5	Fyrverkeri - handel og oppbevaring
+5	Fyrverkeri - handel og oppbevaring (KF-114)
+5	Søknad om salg av fyrverkeri
+3	Søknad om tillatelse til handel med pyroteknisk vare
+2	Fyrverkeri (pyroteknisk vare) - Søknad om løyve til handel
+2	Fyrverkeri (pyroteknisk vare) - søknad om løyve til handel
+2	Fyrverkeri (pyroteknisk vare) - søknad om tillatelse til handel
+2	Fyrverkeri - Handel og oppbevaring (KF-649)
+2	Søknad om sal og oppbevaring av fyrverkeri
+1	Brann - fyrverkeri - handel og oppbevaring
+1	Fyrverkeri - (pyroteknisk vare) Søknad om lyve til handel
+1	Fyrverkeri - Handel og oppbevaring Lenke til et annet nettsted.
+1	Fyrverkeri - handel med pyroteknisk vare
+1	Fyrverkeri - handel og oppbevaring (MF-4)
+1	Fyrverkeri - handel og oppbevaring Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Fyrverkeri - oppbevaring og handel
+1	Fyrverkeri - søknad om tillatelse til handel med pyrotekniske varer
+1	Fyrverkeri søknad om salg (Pyroteknisk vare)
+1	Handel med fyrverkeri
+1	Handel og oppbevaring av pyroteknisk vare (fyrverkeri)
+1	Lagring pyroteknisk vare - søknad
+1	Salg av fyrverkeri
+1	Søknad og melding om salg av fyrverkeri 2026
+1	Søknad om handel med fyrverkeri
+1	Søknad om handel med fyrverkeri (PDF, 15 kB)
+1	Søknad om handel med fyrverkeri - Østre Agder brannvesen
+1	Søknad om handel med pyroteknisk vare
+1	Søknad om løyve til oppbevaring og handel med pyroteknisk vare/fyrverkeri
+1	Søknad om sal og oppbevaring av fyrverkeri/pyroteknisk vare
+1	Søknad om salg og oppbevaring av fyrverkeri / pyroteknisk vare
+1	Søknad om salg og oppbevaring av pyroteknisk vare (fyrverkeri)
+1	Søknad om tillatelse til handel med fyrverkeri (pyroteknisk vare) - elektronisk skjema
+1	Søknad om tillatelse til salg og oppbevaring av fyrverkeri
+
+## k:gjennomforingsplan (tildelt: pbl-tillatelse; 15 skjema)
+15	Gjennomføringsplan
+
+## k:graving-kommunal-veg (tildelt: veg-graving; 172 skjema)
+20	Gravetillatelse i kommunal vei eller grunn - søknad
+15	Gravemelding
+11	Plan for varsling og sikring av vegarbeid
+10	Graving i kommunal vei/grunn - egenkontroll for istandsetting
+9	Gravetillatelse/gravemelding
+7	Arbeids-/gravetillatelse og leieavtale i offentlig vei og grunn (KF-324)
+7	Søknad om graveløyve / gravemelding
+5	Gravemelding, sanitærmelding og varslingsplan
+4	Gravemelding, sanitærmelding og varslingsplan (KF-141)
+3	Arbeidsvarsling
+3	Gravemelding, sanitærmelding og varslingsplan (KF-196)
+3	Søknad om gravetillatelse, arbeidstillatelse eller gravemelding
+2	Graveløyve - søknad
+2	Gravesøknad
+2	Gravetillatelse
+2	Gravetillatelse i offentlig veg og gategrunn
+2	Søknad om graveløyve
+2	Søknad om graveløyve/gravemelding
+2	Søknad om gravetillatelse
+2	Søknad om gravetillatelse - godkjenning av nytt anlegg
+1	Arbeid i kommunal veg/gate - arbeidsvarsling
+1	Arbeids-/graveløyve og leigeavtale i offentleg veg og grunn (KF-324)
+1	Arbeids-/gravetillatelse i offentlig vei og grunn - søknad (SK-026)
+1	Arbeids-/gravetillatelse og leieavtale i offentlig vei og grunn
+1	Arbeids-/gravetillatelse og leieavtale i offentlig vei og grunn (MF-8)
+1	Arbeids-/gravetillatelse og leieavtale i offentlig vei og grunn - Loggbok
+1	Arbeidsvarsling - arbeid i kommunal veg/gate
+1	Arbeidsvarsling -veg
+1	Ferdigmelding på arbeid - graving og sanitærinnstallasjon
+1	Gravearbeid - ferdigmelding (SK-027)
+1	Graveløyve i kommunal veg/grunn eller bruk av kommunal grunn
+1	Graveløyve i offentleg/privat grunn - søknad
+1	Graveløyve kommunal veg eller grunn - søknad
+1	Gravemelding (KF-600-1840)
+1	Gravemelding (PDF, 417 kB)
+1	Gravemelding (elektronisk pdf)
+1	Gravemelding - anmodning om påvisning for vei, vann og avløp
+1	Gravemelding - varslingsplan_veg pdf, 296 kB, åpnes i nytt vindu.
+1	Gravemelding Kvænangen (PDF)
+1	Gravemelding egenerklæring
+1	Gravemelding for Skjervøy kommune
+1	Gravemelding kabelanlegg
+1	Gravemelding kommunal eiendom pdf, 519 kB.
+1	Gravemelding og kabelpåvisning
+1	Gravemelding pdf, 298 kB, åpnes i nytt vindu.
+1	Gravemelding pdf, 501 kB, åpnes i nytt vindu.
+1	Gravemelding privat eiendom Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Gravemelding, sanitæranlegg og varslingsplan
+1	Gravemelding, sanitærmelding og varslingsplan (KF-196B)
+1	Gravemelding/ arbeidsvarsling - søknad
+1	Gravemelding/ gravetillatelse
+1	Gravetillatelse - søknad
+1	Gravetillatelse i kommunal veg
+1	Gravetillatelse i kommunal veg eller grunn
+1	Gravetillatelse i kommunal vei eller grunn – ettersending av skilt- /varslingsplan
+1	Gravetillatelse på kommunal eiendom
+1	Gravetillatelse på kommunal veg eller grunn - søknad
+1	Graving
+1	Graving i kommunal veg - søknad
+1	Kostnad ved gravemelding
+1	Send gravemelding
+1	Søk om gravetillatelse på kommunal veg eller grunn
+1	Søknad om arbeid på kommunal veg og fortau for privatpersoner
+1	Søknad om arbeids og /eller gravetillatelse i kommunal vei og grunn
+1	Søknad om attfylling av nedgravd oljetank uten oppgraving
+1	Søknad om graveløyve i kommunal veg eller grunn.
+1	Søknad om graveløyve i offentleg veg og gategrunn
+1	Søknad om graveløyve langs kommunal veg
+1	Søknad om graveløyve, og/eller framføringsløyve
+1	Søknad om gravetillatelse i kommunal vei eller grunn
+1	Søknad om gravetillatelse på kommunal vei eller grunn
+1	Søknad om graving
+1	Tilskudd til sikring og istandsetting av vernede fartøy
+1	Vatn og avløp - gravemelding - påvisning av leidningar
+1	Vedlegg til gravemelding pdf, 156 kB, åpnes i nytt vindu.
+1	Veg - Arbeid på veg: Entreprenøren sin eigenkontroll og ferdigmelding
+1	Veg - Søknad om løyve til framføring av kablar, leidningar og graving i offentleg veg
+1	Veg - arbeidsvarsling
+1	Veg - graveløyve (framføring av kablar, leidningar og graving i offentlig veg)
+
+## k:horingssvar (tildelt: pbl-medvirkning; 217 skjema)
+30	Offentlig høring - høringssvar
+28	Høringsuttalelse
+12	Høyringsuttale
+6	Høyringssvar
+5	Høringsuttalelse (KF-239)
+4	Innspill til trafikksikkerhetstiltak
+3	Prosjekt felles sentralbord - Uttalelse fra ledere og hovedtillitsvalgte
+2	Digitaliseringsinnspill
+2	Fråsegn til høyring
+2	Høringssvar
+2	Høringsuttalelse (KF-118)
+2	Innspel til kommunal plan eller prosjekt
+1	Alkoholpolitiske retningsliner- høyring 2024
+1	Anmodning om forhåndsuttalelse for adkomst
+1	Arealinnspill til kommuneplanens arealdel - Kvænangen
+1	Arealinnspill til kommuneplanens arealdel Grue kommune
+1	Arealinnspill til kommuneplanens arealdel for Sola 2027-2040
+1	Brukermedvirkning
+1	Dine natur- innspel
+1	E-skjema for høringer
+1	Gje innspel til arbeidet med ny samfunnsdel til kommuneplanen
+1	Høring - Fremtidens 17.mai
+1	Høring - Offentlig ettersyn av reguleringsplanforslag for Nordbyveien 1
+1	Høring - Utvidelse av planområde for detaljregulering av Kolbotnveien
+1	Høring på Handlingsplan mot vold i nære relasjoner i Sandnes kommune
+1	Høring: Forslag til lokal forskrift om rapportering og telletidspunkt i private barnehager i Skien kommune
+1	Høring: Temaplan for naturmangfold 2025-2037
+1	Høringsinnspill
+1	Høringsinnspill - kommuneplan for Sandnes 2027-2042
+1	Høringsinnspill - politisk organisering fra perioden 2027-2031
+1	Høringsinnspill – Boligpolitisk plan 2026–2038
+1	Høringsuttale
+1	Høringsuttale til Arbeidsgiverstrategi, Sør-Fron kommune
+1	Høringsuttale til kommuneplanen
+1	Høringsuttale til kommuneplanens arealdel 2035 for Sør-Fron kommune
+1	Høringsuttalelse (KF-118-1875)
+1	Høringsuttalelse (KF-239) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Høringsuttalelse (KF-340)
+1	Høringsuttalelse (MF-27)
+1	Høringsuttalelse (SK-028)
+1	Høringsuttalelse - Fastsettelse av Kvenske stedsnavn
+1	Høringsuttalelse - Plan, bygg og geodata (3218)
+1	Høringsuttalelse - kopi
+1	Høringsuttalelse - plan
+1	Høringsuttalelse - planprogram for kommunedelplan for forebyggende arbeid
+1	Høringsuttalelse KOA strategiplan
+1	Høringsuttalelse Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Høringsuttalelse ved offentlig ettersyn
+1	Høyring - revidering - samfunnsdel og arealdel
+1	Høyringar
+1	Høyringssvar - Framlegg til budsjett
+1	Høyringssvar/Innspel
+1	Høyringssvarskjema-Handlingsplan mot vald i nære relasjonar
+1	Høyringsuttale (KF-239)
+1	Høyringsuttale (KF-239-FK)
+1	Høyringsuttale - Trafikksikringsplan 2023-2026
+1	Høyringsuttale arealplan
+1	Innbyggermedvirkning - Digitalt besøkssystem Nord-Odal kommune
+1	Innspel arealplan 2025
+1	Innspel eller framlegg til endringar
+1	Innspel eller framlegg til endringar i Websak
+1	Innspel og merknadar kommuneplanen sin arealdel
+1	Innspel til arealdel
+1	Innspel til klima- og miljøpåverknaden i Bremanger kommune
+1	Innspel til klima- og miljøpåverknaden i Stad kommune
+1	Innspel til kommunedelplan
+1	Innspel til kommuneplanen sin arealdel
+1	Innspel til kommuneplanens arealdel i Bykle
+1	Innspel til naturmangfaldplanen i Stad kommune
+1	Innspel til naturmangfaldsplanen i Stryn kommune
+1	Innspel til ny administrativ organisering
+1	Innspel til samfunnsutviklinga i Bjørnafjorden
+1	Innspel til sektorplan for kultur, idrett og friluftsliv
+1	Innspel Økonomiplan 2026 - 2029
+1	Innspelskjema til KPA, andre innspelsrunde
+1	Innspill - Framtidas helse- og omsorgstjenester i Nord-Odal
+1	Innspill - Fylkestilhørighet
+1	Innspill Boligpolitisk handlingsplan
+1	Innspill eller merknader (KF-239E)
+1	Innspill kommuneplanens samfunnsdel
+1	Innspill til Gjesdal kommunes kulturmiljøplan høringsutkast
+1	Innspill til Kommuneplanens arealdel
+1	Innspill til Vennesborg friområder
+1	Innspill til arbeidet med Robek
+1	Innspill til arealplan Borre
+1	Innspill til arealplan Horten
+1	Innspill til arealplan Nykirke
+1	Innspill til arealplan Skoppum
+1	Innspill til arealplan Åsgårdstrand
+1	Innspill til bærekraftig kommuneøkonomi
+1	Innspill til handlingsplan for kjønns og seksualitetsmangfold
+1	Innspill til høring av planprogram for kommuneplanens arealdel
+1	Innspill til interkommunalt planprogram for Kaldnes vest i Tønsberg og Færder kommune.
+1	Innspill til kommunal plan
+1	Innspill til kommunedelplan for Rygg
+1	Innspill til kommuneplanen og/ eller omstillingsprosessen
+1	Innspill til kommuneplanens arealdel
+1	Innspill til kulturplan 2026-2030 for Horten kommune
+1	Innspill til planprogram
+1	Innspill til renovering av Brunholmen leikeplass
+1	Innspill til trafikksikkerhetsplanen 2025-2028
+1	Innspill til økonomiplanen
+1	Kommuneplanens arealdel - Innspill (5028)
+1	Kompetanseløftet - Leders uttalelse - Bekreftelse på enhetens kompetansebehov
+1	Lokal transportplan - Innspel
+1	Medvirkning friluftslivets ferdselsåre
+1	Medvirkningsundersøkelse 2026 - Alleen/Kirkegata
+1	Miljøfyrtårn - innspill klima- og miljøpåvirkning
+1	Offentlig høring - Høringssvar
+1	Oppvekstplan for Gloppen Kommune - høyringsspørsmål
+1	Plan - Innspel og merknad (4617)
+1	Revisjon av arealdelen til kommuneplan 2025-2037 - merknad
+1	Revisjon av kommuneplanens arealdel – innspill
+1	Send inn høringsuttalelse
+1	Send inn høyringssvar
+1	Si din mening - navnesaker på høring
+1	Si din mening - saker til høring
+1	Skjema for elektroniske høringer
+1	Skjema for høringsinnspill
+1	Skjema for høringsuttalelse/innspill til planer
+1	Skjema for innspel til 2. gongs høyring av kommuneplanen sin arealdel
+1	Spørsmål, uttalelser og interpellasjoner
+1	Stikk UT! - Innspel
+1	Stikk UT! - turinnspel
+1	Trafikksikkerhetstiltak - innspill
+1	Trafikktryggleik - Innspel til tiltak
+1	Uttale / innspel til sak på høyring
+1	Uttale til høyring
+1	Uttalelse om kommunens økonomi (anonym innsender)
+1	Uttalelse om kommunens økonomi (navngitt innsender)
+1	VVA førehandsuttale
+
+## k:igangsettingstillatelse (tildelt: pbl-tillatelse; 19 skjema)
+13	Igangsettingstillatelse - søknad
+1	Igangsettingsløyve - søknad
+1	Igangsettingstillatelse
+1	Kvalitetskontroll og igangsetting av nye ledninger
+1	Melding om igangsetting - byggesak
+1	Melding om igangsetting av gravearbeid
+1	Søknad om igangsettingstillatelse
+
+## k:kartbestilling (tildelt: matr-eiendomsinfo; 27 skjema)
+8	Kartbestilling
+6	Forenklet situasjonskart med naboliste / kartutsnitt (KF-335)
+3	Kartbestilling (KF-275)
+1	Bestill nabolister
+1	Bestill situasjonskart
+1	Bestilling av VA kartdata
+1	Bestilling av kartdata
+1	Bestilling av naboliste
+1	Forenkla situasjonskart med naboliste / kartutsnitt (KF-335)
+1	Forenklet situasjonskart med naboliste / kartutsnitt Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Kartbestilling (KF-325)
+1	Kartbestilling Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Naboliste - utlevering av personopplysninger fra matrikkelen
+
+## k:kjoletarn (tildelt: mhv-kjoletarn; 28 skjema)
+9	Kjøletårn/luftskrubbere - melding
+2	Meldeskjema for kjøletårn og luftskrubbar
+2	Meldeskjema for virksomheter med kjøletårn eller luftskrubbere.
+1	Innretninger som kan spre legionellaforurenset aerosol - meldeskjema (KF-148) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Internkontroll legionella
+1	Kjøletårn - innmelding (KF-146)
+1	Kjøletårn - innmelding Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Kjøletårn og luftskrubbere - melding
+1	Meldeskjema for kjøletårn og luftskrubbere - Miljørettet helsevern
+1	Meldeskjema for virksomheter med kjøletårn eller luftskrubbere
+1	Meldeskjema for virksomheter med kjøletårn og luftskrubbere
+1	Meldeskjema kjøletårn og luftskrubbere
+1	Melding for innretninger som kan spre legionella
+1	Melding om anlegg med fare for legionellaspredning (KF-148)
+1	Melding om kjøletårn eller luftskrubbere
+1	Melding om kjøletårn/luftskrubbere
+1	Miljørettet helsevern - Meldeskjema for virksomheter med kjøletårn eller luftskrubbere
+1	Miljørettet helsevern: kjøletårn og luftskrubbere
+
+## k:klage-forhold (tildelt: mhv-klage; 2 skjema)
+1	Klage på bomiljø
+1	Klage på forureining og forsøpling
+
+## k:matrikkel-arealoverforing (tildelt: matr-arealoverforing; 9 skjema)
+4	Arealoverføring
+2	Erklæring om arealoverføring
+2	Synfaring i samband med omdisponering/deling/arealoverføring
+1	Erklæring om arealoverføring (utskriftsskjema)
+
+## k:matrikkel-deling (tildelt: matr-deling; 58 skjema)
+11	Deling/justering av eiendom - søknad
+6	Deling av grunneiendom (KF-415)
+2	Fradeling av eiendom
+2	Rekvisisjon av oppmålingsforretning / deling av grunneiendom (KF-234)
+2	Søknad om deling av eiendom - Rekvisisjon av oppmålingsforretning
+2	Søknad om deling av grunneiendom / rekvisisjon av oppmålingsforretning
+2	Søknad om deling og rekvisisjon av oppmåling
+1	Deling - rekvisisjon av oppmålingsforretning
+1	Deling av eiendom
+1	Deling av eigedom
+1	Deling av eigedom og bestilling av oppmåling
+1	Deling av grunneiendom - informasjon og søknadsskjema
+1	Deling av grunneiendom/rekvisisjon av oppmålingsforretning
+1	Deling av grunneigedom
+1	Deling av grunneigedom (KF-415)
+1	Deling av grunneigedom og rekvisisjon av oppmålingsforretnin... (.pdf)
+1	Deling eiendom - rekvisisjon av oppmålingsforretning og krav om matrikkelføring
+1	Deling eller justering av grunneiendom
+1	Deling etter plan- og bygningsloven Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Deling og oppmåling av tomt (PDF, 160 kB)
+1	Deling og/eller rekvisisjon av oppmålingsforretning pdf, 187 kB, åpnes i nytt vindu.
+1	Deling/rekvisisjon av oppmålingsforretning - Søknad (5028)
+1	Eiendom - Søknad om deling/rekvisisjon av oppmålingsforretning
+1	Eiendom: fradeling (Rekvisisjon av oppmålingsforretning)
+1	Kommunal barnehage/SFO - Bekreftelse på endring av betaler eller deling på betaling
+1	Oppmåling og deling av eiendom
+1	Oppmåling og deling av eigedom
+1	Rekvisisjon av kartforretning / deling av grunneiendom (KF-234B)
+1	Rekvisisjon av oppmålingsforretning / deling av grunneiendom (KF-234-3310)
+1	Rekvisisjon av oppmålingsforretning / deling av grunneigedom (KF-648)
+1	Rekvisisjon av oppmålingsforretning/deling av grunneiendom
+1	Rekvisisjon deling/oppmåling
+1	Samtykke til deling av opplysninger om eleven, og tilgang til digitale tjenester, til andre enn foresatte
+1	Søknad om deling av eiendom
+1	Søknad om deling av grunneiendom Lenke til et annet nettsted.
+1	Søknad om deling etter plan- og bygningslova
+1	Søknad om deling/rekvisisjon av oppmålingsforretning
+1	Veiledning til utfylling av rekvisisjon deling og oppmåling av tomt (PDF, 176 kB)
+
+## k:matrikkel-grensejustering (tildelt: matr-grensejustering; 3 skjema)
+1	Grensejustering
+1	Grensejustering - informasjon og søknadsskjema
+1	Oppmålingsforretning/grensejustering m.m
+
+## k:matrikkel-klarlegging-grense (tildelt: matr-klarlegging; 10 skjema)
+5	Grunneiendommen uten deling / grensepåvisning etter målebrev (KF-282)
+1	Bestilling av grensepåvisning
+1	Grensepåvisning
+1	Grunneiendommen uten deling/grensepåvisning etter målebrev
+1	Klarlegging av eksisterende grenser
+1	Påvisning eller justering av eiendomsgrenser - rekvisisjon av oppmålingsforretning og matrikkelføring
+
+## k:matrikkel-retting (tildelt: matr-retting; 31 skjema)
+13	Matrikkel - krav om retting
+5	Krav om retting av feil og mangler i matrikkelen
+2	Krav om retting av feil og manglar i matrikkelen
+2	Retting av opplysninger i matrikkelen
+1	Eiendom: krav om retting av matrikkel (PDF, 58 kB)
+1	Krav om retting av eiendomsgrenser i matrikkelen
+1	Krav om retting av feil og manglar i matrikkelen... (.pdf)
+1	Krav om retting av feil og mangler i matrikkelen (KF-626)
+1	Krav om retting av feil og mangler i matrikkelen (KF-626-5532)
+1	Krav om retting av matrikkel
+1	Krav om retting i matrikkelen (PDF, 52 kB)
+1	Retting av feil og manglar om matrikkelinformasjon
+1	Søknad om oppretting eller endring av matrikkeleining (PDF, 61 kB)
+
+## k:matrikkel-sammenslaing (tildelt: matr-sammenslaing; 34 skjema)
+12	Tinglyste matrikkelenheter - krav om sammenslåing
+3	Krav om sammenslåing av tinglyste matrikkelenheter
+2	Krav om sammenslåing
+2	Krav om sammenslåing av eiendommer
+2	Sammenslåing av tinglyste matrikkelenheter
+1	Krav om samanslåing av tinglyste matrikkeleiningar
+1	Krav om sammenslåing (kartverket.no)
+1	Krav om sammenslåing av matrikkelenheter (PDF, 997 kB)
+1	Krav om sammenslåing av tinglyste matrikkelenheter (KF-246)
+1	Krav om sammenslåing av tinglyste matrikkelenheter (PDF, 997 kB)
+1	Matrikkel - krav om sammenslåing Lenke til et annet nettsted.
+1	Rekvisisjon -Sammenslåing av tinglyste matrikkelenheter
+1	Samanslåing av eigedomar
+1	Sammenslåing av eiendommer
+1	Sammenslåing av eiendommer - informasjon og skjema
+1	Sammenslåing av eiendommer - krav om
+1	Sammenslåing av matrikkelenheter
+1	Tinglyste matrikkeleiningar - krav om samanslåing
+
+## k:meldepliktig-virksomhet-mhv (tildelt: mhv-meldeplikt; 43 skjema)
+11	Asylmottak/ hospits/ campingplass/ forsamlingslokale - meldeskjema
+2	Meldeskjema asylmottak, hospits, annet bofellesskap
+2	Meldeskjema for asylmottak etter forskrift om miljøretta helsevern
+2	Meldeskjema for campingplassar etter forskrift om miljøretta helsevern
+1	Asylmottak og hospits - melding om lokale (eller virksomhet)
+1	Asylmottak/ hospits/ campingplass/forsamlingslokale - meldeskjema
+1	Henvendelse - miljørettet helsevern
+1	Meldeskjema - Asylmottak og hospits (4640)
+1	Meldeskjema asylmottak
+1	Meldeskjema for asylmottak
+1	Meldeskjema for asylmottak og hospits etter forskrift om miljørettet helsevern
+1	Meldeskjema for campingplass
+1	Meldeskjema for campingplassar og andre overnattingsstader (KF-826-FK)
+1	Meldeskjema for hospitser, campingplasser og undervisnings- og forsamlingslokaler
+1	Meldeskjema miljørettet helsevern
+1	Meldeskjema – Miljørettet helsevern
+1	Melding om asylmottak, hospits, campingplass og forsamlingslokale
+1	Melding om miljørettet helsevern
+1	Melding om virksomhet - miljørettet helsevern
+1	Melding til miljørettet helsevern
+1	Miljøretta helsevern - Søknad om godkjenning - Skule/barnehage
+1	Miljøretta helsevern i skular og barnehagar
+1	Miljørettet helsevern - Campingplass - meldeskjema
+1	Miljørettet helsevern - Egenrapportering sykehjem
+1	Miljørettet helsevern - Generelle henvendelser
+1	Miljørettet helsevern - Meldeskjema for asylmottak/hospits
+1	Miljørettet helsevern - Solarievirksomheter - meldeskjema
+1	Miljørettet helsevern - Støygrenser ved bygg-/anleggsvirksomhet - behandling av overskridelse
+1	Skjema for meldepliktige virksomheter
+1	Spørreskjema om campingplasser
+
+## k:nabovarsel (tildelt: pbl-tillatelse; 39 skjema)
+7	Nabovarsel
+4	Kvittering for nabovarsel
+2	Nabovarsel (KF-208)
+2	Nabovarsel Lenke til et annet nettsted, åpnes i nytt vindu.
+2	Opplysninger gitt i nabovarsel
+1	Bestill naboliste for nabovarsling
+1	Byggesak - Kvittering for nabovarsel
+1	Byggesak - Nabovarsel
+1	Byggesak - Opplysninger gitt i nabovarsel
+1	Gjenpart av nabovarsel (KF-207)
+1	Gjenpart av nabovarsel med kvittering (PDF, 416 kB)
+1	Kvittering for nabovarsel - Levert personlig
+1	Kvittering for nabovarsel - Sende på e-post eller sms
+1	Kvittering for nabovarsel - Sende rekommandert
+1	Kvittering-for-nabovarsel (PDF, 226 kB) (PDF, 226 kB)
+1	Nabovarsel (PDF, 329 kB)
+1	Nabovarsel - kvittering til kommunen
+1	Nabovarsel / Gjenpart av nabovarsel (KF-370)
+1	Nabovarsel bolig - Tromsøbolig KF
+1	Nabovarsel for privatpersoner
+1	Nabovarsel med gjenpart
+1	Nabovarsel, Kvittering
+1	Nabovarsel, Opplysninger i
+1	Nabovarsel/erklæring - søknadsskjema for byggesaker
+1	Opplysning gitt i nabovarsel
+1	Opplysninger-gitt-i-nabovarsel (PDF) (PDF, 92 kB)
+1	Plan og bygningsloven - nabovarsel pdf, 120 kB.
+
+## k:oljetank (tildelt: oljetank; 45 skjema)
+18	Oljetank - registrering/sanering av nedgravd tank
+4	Sanering av oljetank
+3	Registrering/sanering av nedgravd oljetank
+2	Melding om sanering av oljetank
+2	Nedgravd oljetank
+1	Eiendom - Registrering/sanering av nedgravd oljetank
+1	Melding om sanert oljetank
+1	Nedgravd oljetank – registrering
+1	Olje- og parafintanker - registrering og kartlegging
+1	Oljetank - Melding om fjerning eller gjenfylling
+1	Oljetank - melding om (KF-639-5634)
+1	Oljetank - melding om installasjon/sanering av nedgravd tank
+1	Oljetank – melding om sanering av nedgravd tank
+1	Oljetanker - registrering og kartlegging
+1	Registering av oljetank for fossilt brensel
+1	Registrering av nedgravde oljetanker
+1	Registrering av oljefyr og oljetank
+1	Sanering av oljetank 202
+1	Skjema for fjerning eller sanering av nedgravde oljetanker
+1	Skjema for registrering eller sanering av nedgravde oljetanker
+1	Utskiftning og sanering av nedgravde oljetanker - melding
+
+## k:overnatting-brann (tildelt: brann-arrangement; 54 skjema)
+20	Overnatting - melding til brannvesenet
+5	Overnatting - Melding
+3	Melding om overnatting
+2	Melding til brannvernet om overnatting
+2	Melding til brannvesenet om overnatting
+2	Overnatting i kommunale bygg - melding til brannvesenet
+1	Melde fra om overnatting
+1	Melding om arrangement med eller utan overnatting
+1	Melding om arrangement/overnatting
+1	Melding om overnatting (KF-531)
+1	Melding om overnatting - Østre Agder brannvesen
+1	Melding om overnatting i ikkje godkjende lokale
+1	Melding om overnatting på bygg som ikkje er godkjent for overnatting
+1	Melding om overnatting på skoler, barnehager og andre midlertidige overnattingssteder
+1	Melding om overnatting1
+1	Melding om sporadisk overnatting
+1	Melding til brannvernet om overnatting - § 7 i brann- og eksplosjonsvernlova
+1	Melding til brannvernet om overnatting i kommunale bygg
+1	Overnatting i bygninger beregnet for våkne personer
+1	Overnatting i kommunale bygg
+1	Overnatting i offentlege bygg
+1	Skjema for registrering av overnatting
+1	Søknad om bruk av skole og barnehager til overnatting
+1	Søknad om overnatting
+1	Søknad om overnatting (PDF)
+1	Søknad om overnatting/Ohcamuš ijastallamii
+
+## k:parkering-forflytningshemmede (tildelt: park-forflytningshemmede; 258 skjema)
+47	Parkeringstillatelse for forflytningshemmede - søknad
+27	Parkeringstillatelse for forflytningshemmede
+25	Søknad om parkeringstillatelse for forflytningshemmede
+7	Parkeringskort for institusjon med forflytningshemmede - søknad
+7	Parkeringsløyve for forflyttingshemma
+6	Legeerklæring - vedlegg til søknad om parkeringstillatelse for forflytningshemmede
+6	Parkeringsløyve for forflytningshemma
+5	Parkeringstillatelse for forflytningshemmede (KF-299)
+5	Søknad om parkeringsløyve for forflytningshemma
+4	Parkeringsløyve for rørslehemma
+4	Søknad om parkeringsløyve
+3	Parkeringskort for institusjon med forflyttingshemma
+2	Parkeringsbevis for forflytningshemmede (KF-125b)
+2	Parkeringskort for forflytningshemmede - tap av kort
+2	Parkeringsløyve for forflyttingshemma - søknad
+2	Parkeringstillatelse for forflytningshemmede (HC-kort)
+2	Parkeringstillatelse for forflytningshemmede - legeerklæring
+2	Søk om parkeringsløyve for forflyttingshemma
+2	Søk om parkeringstillatelse for forflytningshemmede
+2	Søknad om parkeringskort
+2	Søknad om parkeringsløyve for rørslehemma
+2	Søknad om parkeringstillatelse
+2	Søknad om parkeringstillatelse for institusjon
+1	HC-parkering for institusjon - søke
+1	HC-parkering for person - søke
+1	Legeerklæring (vedlegg til søknad om parkeringstillatelse)
+1	Legeerklæring - søknad om parkeringstillatelse for forflytningshemmede
+1	Legeerklæring - vedlegg parkeringstillatelse for forflytningshemmede 2026
+1	Legeerklæring - vedlegg til søknad om parkeringsløyve
+1	Legeerklæring - vedlegg til søknad om transportteneste for forflytningshemma (TT-kort)
+1	Legeerklæring for parkeringsløyve
+1	Legeerklæring parkeringsbevis
+1	Legeerklæring parkeringstillatelse for forflytningshemmede
+1	Legeerklæring til parkeringsløyve for funksjonshemma
+1	Legeerklæring til parkeringstillatelse for forflytningshemmede
+1	Legeerklæring til søknad om parkeringsløyve
+1	Legeerklæring til søknad om parkeringstillatelse for forflytningshemmede pdf, 253 kB, åpnes i nytt vindu.
+1	Midlertidig parkeringstillatelse
+1	Parkering - søknad for forflytningshemmede
+1	Parkeringsbevis for forflytningshemmede (KF-447)
+1	Parkeringsbevis for forflytningshemmede (MF-43)
+1	Parkeringsbevis for rørslehemma (KF-125C)
+1	Parkeringsbevis for rørslehemma (KF-P299-FK)
+1	Parkeringskort (HC-kort) - søknadsskjema for parkeringstillatelse
+1	Parkeringskort - søknad
+1	Parkeringskort for forflyningshemmede
+1	Parkeringskort for forflytningshemmede - søknadsskjema
+1	Parkeringskort for insitusjon med forflyttingshemma
+1	Parkeringskort for institusjon med forflytningshemmede - digital søknad
+1	Parkeringsløyve
+1	Parkeringsløyve - erklæring frå lege
+1	Parkeringsløyve for forflytningshemma - søknad
+1	Parkeringsløyve for forflytningshemma - til utskrift
+1	Parkeringsløyve for institusjon
+1	Parkeringsløyve for rørslehemma (KF-299)
+1	Parkeringsløyve for rørslehemma (multiform)
+1	Parkeringsløyve for rørslehemma - Legeerklæring
+1	Parkeringsløyve for rørslehemma - søknad
+1	Parkeringsløyve for rørslehemma til institusjon
+1	Parkeringsløyve for røyrslehemma
+1	Parkeringstillatelse for forflytninghemmede - søknad
+1	Parkeringstillatelse for forflytninghemmede - søknad - pdf
+1	Parkeringstillatelse for forflytningshemmede (KF-125)
+1	Parkeringstillatelse for forflytningshemmede (KF-299-5028)
+1	Parkeringstillatelse for forflytningshemmede (KF-663-3310)
+1	Parkeringstillatelse for forflytningshemmede (digitalt søknadsskjema)
+1	Parkeringstillatelse for forflytningshemmede (søknadsskjema for utskrift)
+1	Parkeringstillatelse for forflytningshemmede - Søknad
+1	Parkeringstillatelse for forflytningshemmede - elektronisk skjema
+1	Parkeringstillatelse for forflytningshemmede - legeerklæring (PDF)
+1	Parkeringstillatelse for forflytningshemmede - legeerklæring - PDF
+1	Parkeringstillatelse for forflytningshemmede - søknad (SK-010)
+1	Parkeringstillatelse for forflytningshemmede - søknad om
+1	Parkeringstillatelse for forflytningshemmede - søknadskjema
+1	Parkeringstillatelse for forflytningshemmede - søknadsskjema
+1	Parkeringstillatelse for forflytningshemmede - søknadsskjema - PDF
+1	Parkeringstillatelse for forflytningshemmede - veiledning
+1	Parkeringstillatelse for forflytningshemmede pdf, 115 kB, åpnes i nytt vindu.
+1	Parkeringstillatelse for forflytningshemmede pdf, 755 kB, åpnes i nytt vindu.
+1	Parkeringstillatelse for forflytningshemmede pdf, 85 kB, åpnes i nytt vindu.
+1	Parkeringstillatelse for institusjon
+1	Parkeringstillatelse for institusjon med forflytningshemmede
+1	Parkeringstillatelse for institusjon med forflytningshemmede (KF-667-3310)
+1	Parkeringstillatelse institusjon
+1	Parkeringstillatelse pdf, 75 kB.
+1	Parkeringstillatelse, legeerklæring (vedlegg til søknad om parkeringstillatelse for forflytningshemmede)
+1	Parkeringtillatelse for forflytningshemmede
+1	Søk om parkeringsbevis (PDF, 2 MB)
+1	Søk om parkeringsbevis - legeerklæring (PDF, 2 MB)
+1	Søk om parkeringstillatelse (PDF, 298 kB)
+1	Søknad - parkering for forflytningshemmede
+1	Søknad - parkeringstillatelse for institusjon som transporterer forflytningshemmede brukere
+1	Søknad om ordinært parkeringskort
+1	Søknad om parkering for forflytningshemmede
+1	Søknad om parkeringsbevis for forflytningshemmede
+1	Søknad om parkeringsbevis for forflytningshemmede (PDF, 2 MB)
+1	Søknad om parkeringskort for institusjon med forflytningshemmede
+1	Søknad om parkeringsløyve for forflyttingshemma
+1	Søknad om parkeringsløyve for forflyttingshemma - Kvam herad
+1	Søknad om parkeringsløyve for funksjonshemma
+1	Søknad om parkeringstillatelse - papir (pdf, 48 kB)
+1	Søknad om parkeringstillatelse for forflytningshemmede (HC-kort)
+1	Søknad om parkeringstillatelse for forflytningshemmede - institusjon
+1	Søknad om parkeringstillatelse for forflytningshemmede 2026
+1	Søknad om parkeringstillatelse for forflytningshemmede.pdf pdf, 224 kB.
+1	Søknad om parkeringstillatelse for forflyttingshemmede
+1	Søknad om parkeringstillatelse for institusjon med forflytningshemmede
+1	Søknad om parkeringstillatelse for institusjon som transporterer forflytningshemmede brukere
+1	Søknad om transporttjeneste for forflytningshemmede
+1	Transportteneste for forflyttingshemma (TT-kort) - søknad
+1	Transporttjeneste for forflytningshemmede (TT-kort) - søknad
+1	UNDER ARBEID - Parkeringskort for institusjon med forflyttingshemma
+1	Vedlegg til søknad om parkeringsløyve for rørslehemma
+
+## k:parkeringsgebyr-klage (tildelt: park-gebyrklage; 37 skjema)
+8	Parkering – klage på gebyr, kontrollsanksjon eller borttauing
+4	Klage på parkeringsgebyr
+3	Klage på parkeringsgebyr/kontrollsanksjon
+2	Klage på ilagt parkeringsgebyr og kontrollsanksjon (KF-339)
+2	Klage på parkeringsbot
+1	Klage over ilagt parkeringsgebyr/kontrollsanksjon
+1	Klage på gebyr, kontrollsanksjon eller borttauing
+1	Klage på kontrollavgift parkeringsgebyr (PDF)
+1	Klage på kontrollsanksjon / parkeringsgebyr
+1	Klage på kontrollsanksjon 2026
+1	Klage på kontrollsanksjon parkeringsgebyr
+1	Klage på parkeringsbot (parkeringsgebyr/kontrollsanksjon)
+1	Klage på parkeringsgebyr 2026
+1	Klage på parkeringsgebyr eller borttauing
+1	Klage på parkeringsgebyr eller kontrollavgift
+1	Klage på parkeringsgebyr eller kontrollsanksjon
+1	Klage på parkeringsgebyr eller kontrollsanksjon (bot)
+1	Klage på parkeringsgebyr og offentlig/privat kontrollsanksjon
+1	Klage på parkeringsgebyr, kontrollsanksjon eller inntauing
+1	Klage på parkeringsileggelse
+1	Kontrollsanksjon - klage
+1	Parkeringsgebyr, tilleggsavgift eller inntauing - klage - pdf
+1	Søknad om ettergivelse av parkeringsgebyr/kontrollsanksjon
+
+## k:plassering-ferdigstilt-tiltak (tildelt: pbl-uten-ansvarsrett; 22 skjema)
+9	Melding om plassering av enkelt byggetiltak etter ferdigstillelse
+2	Melding om bygning eller tilbygg som er unntatt søknadsplikt
+2	SOSI - Innmåling av grunnmur
+1	Byggesak - Melding om bygning eller tilbygg som er unntatt søknadsplikt
+1	Kontrollskjema for innmåling og dokumentasjon
+1	Melding om bygging eller tilbygg som er unntatt søknadsplikt Lenke til et annet nettsted.
+1	Melding om bygning og tilbygg som er unntatt søknadsplikt
+1	Melding om frittliggende bygning eller tilbygg som er unntatt søknadsplikt-
+1	Melding om plassering av tiltak unntatt søknadsplikt
+1	Rekvisisjon av oppmålingsforretning for ikke søknadspliktige tiltak
+1	SOSI – Innmåling av vann og avløp
+1	SOSI – Innmåling av veg
+
+## k:reguleringsplan-oppstart (tildelt: pbl-privat-plan; 19 skjema)
+3	Bestilling av oppstartsmøte- reguleringsplan
+2	Oppstartsmøte reguleringssaker
+1	Bestilling av oppstartsmøte - plan og byggesak
+1	Bestilling av oppstartsmøte - reguleringsplan
+1	Bestilling av oppstartsmøte og planinitiativ - Reguleringsplan
+1	Byggesak, arealplan og eiendom Kart og eiendomsdata, byggesøknad, tomter, oppmåling, seksjonering, areal- og reguleringsplan
+1	Endre reguleringsplan ved forenkla prosess
+1	Innsending av planforslag
+1	Innsending av planforslag til reguleringsplan
+1	Oppstart og avslutning av ansvarsgruppe, individuell plan og koordinator
+1	Oppstartsmøte for reguleringsplan - tinging
+1	Plan - Tinging av oppstartsmøte for reguleringsplan
+1	Planarbeid - Bestilling av oppstartsmøte (5028)
+1	Planiniativ og forespørsel om oppstartmøte
+1	Planinitiativ
+1	Planinitiativ - Skjema for bestilling av oppstartsmøte for private reguleringsforslag
+
+## k:renovasjon (tildelt: renovasjon; 83 skjema)
+9	Renovasjon - bestilling/endring/deling av avfallsbeholder
+8	Renovasjon - klage
+3	Klage på renovasjon (KF-276)
+2	Avtale om heimekompostering
+2	Klage på renovasjon
+2	Renovasjon (KF-263)
+2	Renovasjon - søknad om fritak
+2	Søknad om fritak for renovasjonsgebyr
+1	Adgangskort for levering av avfall - Isi
+1	Asbest - melding om innlevering til Isi avfallsanlegg
+1	Avfall og gjenvinning
+1	Avfallsdunk - søknad om deling
+1	Avtale om hjemmekompostering i Sandnes kommune
+1	Bestille eller bytte avfallsbeholder/søppeldunk
+1	Bestille eller endre avfallsbeholdere
+1	Bestilling av avfallstaxi
+1	Bestilling av næringsavfall
+1	Bestilling eller endring av bossdunkar
+1	Bestilling/endring/deling av avfallsbeholder
+1	Brikke til nedgravd container
+1	Fritak for renovasjon
+1	Fritak for renovasjonsgebyr
+1	Fritak fra hytterenovasjon
+1	Fritak fra krav om henteavstand - avfallsbeholdere
+1	Fritak fra krav om kildesortering - renovasjon
+1	Frivillig hjemmekompostering med gebyrreduksjon
+1	Gebyr for renovasjon
+1	Henting av søppeldunk ved vegg
+1	Hjelp til håndtering av avfallsdunk
+1	Hjelp til å trille frem avfallsbeholderne
+1	Hjemmekompostering
+1	Hjemmekompostering - avtale/oppsigelse
+1	Hjemmekompostering - søknad om avtale
+1	Innsamling av husholdningsavfall
+1	Innsamling av husholdningsavfall - søknad om samtykke
+1	Klage på avfall
+1	Kontrakt hjemmekompostering
+1	Levering av hageavfall fra Velforbund og sameier
+1	Manglande søppeltømming
+1	Midlertidig henting av søppelsekk ved bolig
+1	Nedgravde containere - søknad om tilskudd
+1	Næringskunder - søknad om kreditt for levering av avfall på Isi avfallsanlegg
+1	Refusjon ved kjøp av godkjent varmkompostbeholder eller bokashibeholder - søknad
+1	Renovasjon - avvik/leie/bytte avfallsbeholder
+1	Renovasjonsavgift - søknadsskjema for midlertidig fritak fra renovasjonsavgift
+1	Renovasjonsskjema
+1	Skjema for søknad om hytterenovasjonsordning på bolig/våningshus brukt som fritidsbolig
+1	Sluttrapport med avfallsplan - nybygg
+1	Sluttrapport med avfallsplan for nybygg
+1	Sluttrapport om avfallsplan nybygg
+1	Støtteordning for tiltak som reduserer avfallsmengden
+1	Søk om å samle inn husholdningsavfall
+1	Søknad om fritak for fastdelen av renovasjonsgebyret
+1	Søknad om fritak fra renovasjonsordningen (PDF, 188 kB)
+1	Søknad om hjemmekompostering
+1	Søknad om reduksjon av renovasjonsgebyr - hjemmekompostering
+1	Søknad om redusert renovasjonsgebyr
+1	Søknad om større avfallsbeholder av helsemessige årsaker
+1	Søknad om utvidet kvote for levering til Isi avfallsanlegg
+1	Søknad om å slippe fremsetting av avfallsbeholdere til vei
+1	Øydelagt bossdunk? Meld frå her
+
+## k:riving (tildelt: pbl-tillatelse; 6 skjema)
+2	Byggesøknad for deg som ønsker å bygge eller rive
+2	Sluttrapport med avfallsplan for rehabilitering og riving
+1	Miljøsanering ved bygging og riving
+1	Sluttrapport med avfallsplan - rehabilitering/riving
+
+## k:seksjonering (tildelt: seksjonering; 27 skjema)
+4	Søknad om seksjonering
+1	Begjæring om oppdeling i eierseksjoner eller reseksjonerin (PDF, 3 MB)
+1	Begjæring om oppdeling i eierseksjoner eller reseksjonering
+1	Begjæring om sletting av seksjonering (PDF, 37 kB)
+1	Begjæring-om-seksjonering-eller-reseksjonering
+1	Gebyrer 2026- plan byggesak oppmåling eierseksjonering spredt avløp.pdf
+1	Oppheving av seksjonering -søknadsskjema
+1	Reseksjonering
+1	Reseksjonering - informasjon og skjema
+1	Reseksjonering - søknadsskjema
+1	Seksjonering
+1	Seksjonering - søknad om
+1	Seksjonering - søknadsskjema
+1	Seksjonering - veiledning til utfylling av skjema
+1	Seksjonering av eiendom - informasjon og skjema
+1	Seksjonering og reseksjonering
+1	Seksjonering/reseksjonering
+1	Søknad om reseksjonering
+1	Søknad om reseksjonering (PDF, 899 kB)
+1	Søknad om seksjonering (PDF, 2 MB)
+1	Søknad om seksjonering og reseksjonering
+1	Søknadskjema for seksjonering Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Veileder til utfylling av søknadsskjema for reseksjonering (PDF, 656 kB)
+1	Veileder til utfylling av søknadsskjema for seksjonering (PDF, 626 kB)
+
+## k:skadedyr (tildelt: mhv-klage; 2 skjema)
+1	Klage på skadedyr
+1	Melding om forsøpling/forureining/skadedyr
+
+## k:skole-barnehage-godkjenning-miljo (tildelt: mhv-skole-bhg; 49 skjema)
+14	Skole/barnehage/skolefritidsordning - Søknad om godkjenning (helse og miljø)
+2	Godkjenning etter miljøretta helsevern – barnehagar, skular og SFO
+2	Tilsyn med miljørettet helsevern i barnehager
+1	Barnehagegodkjenning, miljøretta helsevern - søknadskjema
+1	Familiebarnehage og dagmamma - godkjenning etter miljørettet helsevern
+1	Godkjenning av helse og miljø i barnehage, skoler og SFO
+1	Godkjenning ved ny-/ ombygging av barnehager - miljørettet helsevern - trinn 1
+1	Godkjenning ved ny-/ ombygging av barnehager - miljørettet helsevern - trinn 2
+1	Godkjenning ved ny-/ombygging av skole eller skolefritidsordning – miljørettet helsevern – trinn 1
+1	Godkjenning ved ny-/ombygging av skole eller skolefritidsordning – miljørettet helsevern – trinn 2
+1	Helse og miljø i barnehager og skoler – spørreskjema
+1	Miljørettet helsevern - Egenrapportering barnehage og skole
+1	Miljørettet helsevern - Melding om forhold ved barnehagen som kan ha negativ helseinnvirkning
+1	Miljørettet helsevern - Samtykke til planer for lokaler og uteområder til barnehager og skoler - trinn 1 - søknad
+1	Miljørettet helsevern - Skole/barnehage - Søknad om godkjenning - trinn 2
+1	Miljørettet helsevern - egenmelding for barnehager
+1	Miljørettet helsevern - egenmelding for skoler
+1	Miljørettet helsevern - søknad om godkjenning av skole eller barnehage etter forskrift
+1	Miljørettet helsevern egenmelding for skole
+1	Miljørettet helsevern: Samtykke til planer for lokaler og uteområder til barnehager og skoler
+1	Miljørettet helsevern: barnehage og skole, trinn 1
+1	Miljørettet helsevern: barnehage og skole, trinn 2
+1	Skjema for søknad om miljørettet helsevern-godkjenning av planer for barnehager og skoler (Trinn I av II)
+1	Skole/barnehage - godkjenning etter miljørettet helsevern - trinn 1 - samtykke til planer
+1	Skole/barnehage - godkjenning etter miljørettet helsevern - trinn 2
+1	Søknad om endret godkjenning av barnehage etter § 15 i forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger
+1	Søknad om endret godkjenning av skole etter § 15 i forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger
+1	Søknad om godkjenning av barnehage etter forskrift om helse og miljø i barnehager, skoler og fritidsordninger
+1	Søknad om godkjenning av barnehage etter § 15 i forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger (trinn 2)
+1	Søknad om godkjenning av skole etter forskrift om helse og miljø i barnehager, skoler og fritidsordninger
+1	Søknad om godkjenning av skole etter § 15 i forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger (trinn 2)
+1	Søknad om vurdering av planer for barnehage (planuttalelse) etter § 15 i forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger (trinn 1)
+1	Søknad om vurdering av planer for skole (planuttalelse) etter § 15 i forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger (trinn 1)
+1	Trinn 1 - Søknad om planuttalelse fra Miljørettet helsevern etter Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger
+
+## k:slamtomming (tildelt: avl-slam; 28 skjema)
+4	Melding om bruk av avløpsslam
+3	Søknad om fritak for renovasjon og septikslamgebyr
+2	Årsrapport for slamtømming av avløpsanlegg med eigen tømmeavtale
+1	Bestill tømming av septiktank
+1	Bestilling av septiktømming
+1	Bestilling av slamtømming i Bykle
+1	Bestillingsskjema - Slamtømming
+1	Bruk av slam i jordbruket - Meldeskjema (KF-809-FK)
+1	Eiendomsavgifter - klage på vann, kloakk eller slamtømming
+1	Fritak for betaling for slamtømming
+1	Kloakkslam - meldeskjema
+1	Meldeskjema for bruk av avløpsslam til kommunen
+1	Melding om bruk av avløpsslam Kongsvinger og Odalen
+1	Melding om lokal bruk og lagring av avløpsslam
+1	Melding om lokal lagring og bruk av slam
+1	Melding om mottak og bruk av avløpsslam
+1	Registrering av septiktank
+1	Spredning av avløpsslam - melding
+1	Søknad om fritak for septikavgift
+1	Søknad om fritak for slam-, feie-, vass- og avløpsgebyr
+1	Søknad om midlertidig fritak fra slamtømming
+1	Vei, vann og avløp Driftsmeldinger, vakttelefoner, septik, vannforsyning
+
+## k:store-arrangement-brann (tildelt: brann-arrangement; 49 skjema)
+21	Store arrangement - melding til brannvesenet
+4	Store arrangement - Melding til brannvesenet
+2	Melding til brannvernet om større arrangement
+2	Sikkerhetsplan ved store arrangement
+1	Arrangementstillatelse (store arrangementer)
+1	Førehandsmelding av publikumsarrangement ved kommunale bygg
+1	Innmelding av store arrangementer
+1	Innmelding av store arrangementer/Dieđihit stuorit doaluid birra
+1	Meld arrangement - Østre Agder brannvesen
+1	Melding om arrangement til Nordmøre og Romsdal brann og redning
+1	Melding om arrangement til brannvesen
+1	Melding om arrangement til brannvesenet
+1	Melding om overnatting og store arrangemente
+1	Melding om større arrangement
+1	Melding til brannvesenet om arrangement
+1	Sikkerheitsplan ved store arrangement
+1	Skjema - Sikkerhetsplan ved store arrangement i Hallingdal
+1	Store arrangement
+1	Store arrangement- vedlegg til søknad
+1	Stort arrangement - Søknad
+1	Stort arrangement - Vedlegg til søknad
+1	Stort arrangement- søknad
+1	Søknad om store arrangement (PDF)
+1	Tryggleiksplan ved store arrangement
+
+## k:stoy-anlegg (tildelt: mhv-stoy; 12 skjema)
+7	Støygrenser ved bygg-/anleggsvirksomhet - søknad om overskridelse
+1	Bygg- og anleggsvirksomhet- melding om overskridelse av støygrenser
+1	Bygge- og anleggsverksemd – Melding om støy (KF-847)
+1	Bygge- og anleggsvirksomhet - Melding om støy
+1	Klage på støy
+1	Varsel om støyende bygge- og anleggsvirksomhet
+
+## k:tiltak-i-sjo (tildelt: havn-tiltak; 11 skjema)
+1	Check form - Øksnes Havnevesen KF
+1	Diverse skjema til bruk i akvakultur-forvaltningen - Fiskeridirektoratet
+1	Fosen kysthavn
+1	Kartlegging av småbåthavner
+1	Kontrollskjema - Øksnes Havnevesen KF
+1	Spørsmål om bygge- og deleforbud Fjordveien, Melløs og Moss havn
+1	Søknad om arrangement - Arendal havn
+1	Søknad om bruk av offentlige kaier - Arendal havn
+1	Søknad om etablering av flytende badstue i Kittelsbukt ved Arendal gjestehavn
+1	Søknad om langtidsleie i Lillesand Gjestehavn
+1	Søknadsskjema - Tiltak i sjø etter havne og farvannsloven §14
+
+## k:tiltak-uten-ansvarsrett (tildelt: pbl-uten-ansvarsrett; 33 skjema)
+14	Tiltak - søknad om tillatelse til tiltak uten ansvarsrett
+8	Tiltak - søknad om tillatelse til tiltak uten ansvarsrett med dispensasjonssøknad
+3	Søknad om tillatelse til tiltak uten ansvarsrett
+1	Byggesak - Deling av eigedom - søknad om løyve til tiltak utan ansvarsrett
+1	Byggesak - Søknad om tillatelse til tiltak uten ansvarsrett
+1	Byggesøknad (uten ansvarsrett)
+1	Fradeling eller arealoverføring -tiltak uten ansvarsrett
+1	Søknad om løyve til tiltak utan ansvarsrett
+1	Søknad om løyve til tiltak utan ansvarsrett og krav om matrikulering og oppmålingsforretning
+1	Søknad om tiltak uten ansvarsrett
+1	Tiltak uten ansvarsrett, søknad om
+
+## k:ulovlig-tiltak-tips (tildelt: pbl-ulovlighet; 40 skjema)
+10	Tiltak - melding om antatt ulovlig tiltak etter plan- og bygningsloven
+4	Melding om ulovlege byggetiltak
+3	Melde mulig ulovlig byggetiltak
+3	Melding om antatt ulovlig tiltak etter plan- og bygningsloven
+2	Bekymringsmelding om mulig ulovlighet etter Plan- og bygningsloven
+2	Melding om mogleg ulovleg byggetiltak
+2	Melding om ulovlig byggetiltak
+1	Byggesak - Melding om mulig ulovlig tiltak
+1	Melde mulig ulovlig tiltak
+1	Melde ulovlig byggetiltak
+1	Melding om mulig ulovlig forhold
+1	Melding om mulig ulovlig tiltak
+1	Melding om mulig ulovlig tiltak etter plan- og bygningsloven
+1	Melding om mulig ulovlige forhold
+1	Melding om mulige ulovlige forhold
+1	Melding om ulovleg byggjetiltak
+1	Opplysningar om mogeleg ulovleg tiltak etter plan- og bygningslova
+1	Opplysninger om mulig ulovlig tiltak etter plan- og bygningsloven
+1	Opplysninger om mulig ulovlighet
+1	Trykk her for å melde ifrå om du har mistanke om ulovleg bygging.
+1	Ulovleg byggetiltak
+
+## k:utslipp-oljeholdig (tildelt: avl-oljeholdig; 46 skjema)
+3	Søknad om utslipp av oljeholdig avløpsvann
+2	Fettutskilleranlegg - registrering
+2	Oljeutskilleranlegg - årsrapport
+2	Oljeutskilleranlegg - årsrapport (KF-473)
+2	Oljeutskillere - oppfølging (KF-471)
+2	Søknad om påslepp av feitthaldig avløpsvatn – registrering av feittutskiljar
+1	Fettholdig avløpsvann - Søknad i forbindelse med fettutskiller
+1	Fettutskiller - årsrapport
+1	Fettutskilleranlegg - årsrapport
+1	Kommunalt vann og avløp – søknad om tilkobling og/eller påslipp
+1	Midlertidig påslippstillatelse - søknad
+1	Oljeholdig avløpsvann - Søknad i forbindelse med oljeutskiller
+1	Oljeholdig avløpsvann - Tilbakemelding om utskillerstatus
+1	Oljeutskiljarar - oppfølging (KF-471)
+1	Oljeutskiller – søknad om utslipp
+1	Oljeutskillere - oppfølging
+1	Påslipp av oljeholdig avløpsvann - Søknad
+1	Påslipp av oljeholdig avløpsvann til kommunalt spillvannsnett
+1	Påslipp/utslipp tillatelse av olje- og/eller fettholdig avløpsvann - søknad
+1	Påslipp/utslippstillatelse av olje- og/eller fettholdig avløpsvann - søknad
+1	Påslippstillatelse - søknad
+1	Registrering av fettutskilleranlegg
+1	Registrering av nye og eksisterande fettutskillere
+1	Registrering av nye og eksisterende fettutskillere (KF-572)
+1	Registreringsskjema - oljeholdig avløpsvann
+1	Søknad - utslipp av oljeholdig avløpsvann
+1	Søknad for utslipp av oljeholdig avløpsvann (KF-571)
+1	Søknad om påslipp av fettholdig avløpsvann til kommunalt avløpsnett
+1	Søknad om påslipp av oljeholdig avløpsvann
+1	Søknad om påslippstillatelse for næring og industriavløp til kommunal avløpsnett
+1	Søknad om påslippstillatelse til kommunalt avløpsnett
+1	Søknad om påslippstillatelse til kommunalt spillvann og/eller overvannsnett
+1	Søknad om utsettelse på kravet om påslippsavtale for fett og fettutskiller
+1	Søknad om utslipp av oljeholdig avløpsvann.pdf
+1	Søknadsskjema for utslipp av oljeholdig avløpsvann
+1	Trykk her for å søkje om ferdigmelding for olje- og feittutskiljar.
+1	Utslepp av oljeholdig avløpsvatn
+1	Utslippstillatelse oljeholdig avløpsvann pdf, 154 kB, åpnes i nytt vindu.
+1	VA - Søknad om installasjon av feittutskiljar
+
+## k:utslippstillatelse-avlop (tildelt: avl-utslipp; 151 skjema)
+27	Utslippstillatelse - søknad
+9	Vann-/avløpsanlegg – registrering av privat anlegg
+7	Søknad om utsleppsløyve
+6	Søknad om utslippstillatelse
+6	Utslippstillatelse
+4	Sanitæranlegg - avløp / utslipp spredt bebyggelse (KF-363)
+3	Søknad om utslipp av sanitært avløpsvann fra hus og hytter
+3	Utslipp av sanitært og kommunalt avløpsvann
+2	Sanitæranlegg - avløp/utslipp spredt bebyggelse
+2	Skjema for registrering av slamavskiljarar / tette tankar
+2	Søknad om utslepp av oljehaldig avløpsvatn
+2	Søknad om utslepp av sanitært og kommunalt avløpsvatn frå hus og hytter
+2	Søknad om utslepps-/påsleppstillatelse for oljehaldig avløpsvatn
+2	Søknad om utsleppsløyve for bustad, fritidsbustad og annan busetnad
+2	Søknad om utslipp av sanitært og kommunalt avløpsvann fra hus og hytter
+1	A-1. Søknad om utslipp av sanitært avløpsvann fra hus og hytter
+1	Beregning av infiltrasjon og fordrøyning
+1	Byggesak - Søknad om utslippstillatelse
+1	Div. skjemaer til søknad om utslippstillatelse
+1	Ferdigmelding på privat avløpsanlegg
+1	Mal, vedlegg A til utslippssøknad, bokmål (4) (PDF) (PDF, 68 kB)
+1	Mal, vedlegg C til utslippssøknad, bokmål (6) (PDF) (PDF, 181 kB)
+1	Mal, vedlegg F til utslippssøknad, bokmål (6) (PDF, 87 kB)
+1	Rettleiing til søknad om sanitært avløpsvatn (PDF, 161 kB)
+1	Sanitæranlegg - avløp / utslipp spredt bebyggelse
+1	Sanitæranlegg - avløp/utslepp spreidd busetnad (KF-363)
+1	Sanitæranlegg – avløp /utslipp spredt bebyggelse
+1	Sjekkliste til utslippssøknader
+1	Skjema for sanitæranlegg - avløp / utslipp spredt bebyggelse
+1	Søk om utslippstillatelse - Avlopnorge.no
+1	Søke om utslippstillatelse
+1	Søknad om privat avløpsanlegg
+1	Søknad om privat avløpsanlegg og utsleppsløyve
+1	Søknad om utslepp av oljehaldig avlaupsvatn
+1	Søknad om utslepp av sanitært avlaupsvatn frå hus og hytter
+1	Søknad om utslepp av sanitært avløpsvatn
+1	Søknad om utslepp av sanitært avløpsvatn frå bustadhus og hytter o.l. mindre enn 50 pe
+1	Søknad om utslepp av sanitært avløpsvatn frå hus og hytte
+1	Søknad om utslepp av sanitært avløpsvatn frå hus og hytter
+1	Søknad om utslepp frå avløpsanlegg > 50 pe
+1	Søknad om utslepp frå mindre avløpsanlegg < 50 pe
+1	Søknad om utsleppsløyve (KF-320-1224)
+1	Søknad om utsleppsløyve - bustadar og fritidsbustadar
+1	Søknad om utsleppsløyve/bygging av privat avløpsanlegg
+1	Søknad om utslipp av sanitært avløpsvann
+1	Søknad om utslipp av sanitært avløpsvann (PDF, 905 kB)
+1	Søknad om utslipp fra mindre avløpsrensesanlegg
+1	Søknad om utslipp fra spredt bebyggelse mindre enn 50 pe
+1	Søknad om utslippstillalse
+1	Søknad om utslippstillatelse (elektronisk skjema)
+1	Søknad om utslippstillatelse (pdf)
+1	Søknad om utslippstillatelse (utskriftsskjema)
+1	Søknad om utslippstillatelse for gråvann fra hytte
+1	Søknad om utslippstillatelse fra avløpsanlegg (PDF, 682 kB)
+1	Søknad om utslippstillatelse i spredt bebyggelse
+1	Søknad om utslippstillatelse med veiledning (PDF, 155 kB)
+1	Søknad om utslippstillatelse pdf, 117 kB, åpnes i nytt vindu.
+1	Søknadskjema om utslippstilatelse hus og hytter.pdf
+1	Søknadskjema om utslippstillatelse på Jacuzzi, Boblebad, Spabad etc.pdf
+1	Søknadsskjema for utslippstillatelse
+1	Trykk her for å søkje om utslepp av oljehaldig avløpsvatn.
+1	Trykk her for å søkje om utsleppsløyve.
+1	Utslepp - Avløpsvatn større enn 50 pe/mindre enn 2000 pe
+1	Utslepp - avløpsvatn mindre enn 50 pe frå hus og hytter
+1	Utslepp av kommunalt avløpsvatn frå mindre tettbygd område - søknad
+1	Utsleppsløyve
+1	Utsleppsløyve - søknad
+1	Utsleppsløyve - søknadsskjema for slamavskillar PDF
+1	Utsleppsløyve for oljehaldig avløpsvatn - søknad
+1	Utsleppsløyve mindre avløpsanlegg - tett tank PDF
+1	Utsleppsløyve søknadsskjema
+1	Utslipp av sanitær og kommunalt avløpsvann frå hus og hytte
+1	Utslipp av sanitært avløpsvann fra hus og hytter - søknad
+1	Utslipp av sanitært og kommunalt avløpsvann fra hus og hytter
+1	Utslipp fra mindre avløpsanlegg - informasjon og søknad
+1	Utslippssøknad
+1	Utslippstillatelse (KF-320)
+1	Utslippstillatelse (KF-320-5622)
+1	Utslippstillatelse - søknad om
+1	Utslippstillatelse avløp - søknad
+1	Utslippstillatelse for mindre avløpsanlegg (PDF)
+1	Utslippstillatelse og bygging av mindre avløpsanlegg
+1	Utslippstillatelse og bygging av renseanlegg for mindre enn 50 PE
+1	Utslippstillatelse – Søknad
+1	VA - Søknad om utslepp og påslepp av oljehaldig avløpsvatn
+1	Veiledning søknad utslippstillatelse mindre avløpsanlegg (PDF)
+1	Veiledning til søker - utslipp av sanitært og kommunalt avløpsvann (PDF, 310 kB)
+
+## k:va-tilknytning (tildelt: va-tilknytning; 263 skjema)
+15	Vann-/avløpsanlegg - ferdigmelding av arbeid
+15	Vann-/avløpsledning - frakobling
+14	Vann-/avløpsanlegg - nytt abonnement/melding om endring
+10	Sanitærabonnement
+6	Sanitærabonnement - søknad/melding om endring
+4	Sanitærabonnement - avløp (KF-364)
+4	Søknad om sanitærabonnement
+3	Ferdigmelding av sanitæranlegg
+2	Ferdigmelding av arbeid på vann-/avløpsanlegg
+2	Ferdigmelding av private avløpsanlegg
+2	Ferdigmelding om utbetra avløpsanlegg
+2	Ferdigmelding vass- og avløpsanlegg
+2	Forhåndsuttalelse fra virksomhet vatn og avløp
+2	Sanitærmelding
+2	Søknad om tilknytning til kommunalt anlegg for vann/avløp
+2	Søknad om tilknytningsløype
+2	Tilknytning til kommunalt vann- og avløpsanlegg
+2	Vann og avløp
+1	Abonnementbestilling av mat og drikke i Rådhuskantina
+1	Anmodning om forhåndsuttalelse for overvann
+1	Anmodning om forhåndsuttalelse for vann og avløp
+1	Avløp - arbeid med sanitæranlegg
+1	Avslutte privat mobilabonnement med kommunale vilkår
+1	Avtale om bredbåndsabonnement i nettbrett betalt av Skien kommune
+1	Bestill vann- og avløpsledningskart
+1	Bestille mobil og abonnement til tilsette
+1	Bestilling av VA-data
+1	Bestilling av VA-kart
+1	Bestilling av privat mobilabonnement med kommunale vilkår
+1	Bestilling av telefonabonnement
+1	Bestilling og endring av renovasjonsabonnement
+1	Bestillinger og endringer knyttet til telefon og abonnement Phonero
+1	Driftsmelding vei, vann avløp
+1	Egenerklæring for håndtering av overvann fra privat eiendom
+1	Egenerklæring om vann- og avløpsanlegg
+1	Endring av kommunalteknisk abonnement (KF-494)
+1	Endring av renovasjonsabonnement
+1	Entreprenørportalen (VA) Vann-/avløpsanlegg - ferdigmelding av arbeid, nytt abonnement/melding om endring, frakobling
+1	Entreprenørportalen (søknadsportal for vann og avløp)
+1	Feilmelding vatn og avløp
+1	Ferdigmelding - Tilknytning kommunalt vann- og avløpsnett
+1	Ferdigmelding Olje- og fettutskiljar
+1	Ferdigmelding VA
+1	Ferdigmelding av arbeid på vann- / avløpsanlegg
+1	Ferdigmelding av arbeid på vann- og avløpsanlegg
+1	Ferdigmelding av arbeid på vann- og eller avløpsanlegg
+1	Ferdigmelding av arbeid på vann- og/eller avløpsanlegg (KF-569B)
+1	Ferdigmelding av arbeid på vass- og/eller avløupsanlegg
+1	Ferdigmelding offentleg og privat vatn og avløp
+1	Ferdigmelding om arbeid på vann- og avløpsanlegg
+1	Ferdigmelding om sanitærabonnement
+1	Ferdigmelding om tilkobling til VA-nett i Tolga kommune
+1	Ferdigmelding på sanitærabonnement
+1	Ferdigmelding sanitærabonnement (PDF) (PDF, 180 kB)
+1	Ferdigmelding sanitærinstallasjoner
+1	Forespørsel om forhåndsuttalelse - tilknytning vann- og avløpsnett
+1	Forespørsel om sanitærkontroll av skip - SSCEC (skjema.kf.no
+1	Forhåndsuttalelser vann og avløp - søknad
+1	Frakobling av vann- og/eller avløpsledning (KF-442)
+1	Frakobling av vann-/avløpsledning
+1	Fritak for vann- og avløpsgebyr
+1	Godkjenning av røyrleggararbeid (Skjema nr. 4)
+1	Innmelding av privat mobilabonnement
+1	Kapasitetsbekreftelse for tilknytning til kommunalt vann og/eller avløpsnett
+1	Kommunedelplan for vann og avløp
+1	Kontroll av mindre avløpsanlegg
+1	Lenke til prisoversikt for vann og avløp
+1	Meld feil og mangler på kommunale veier, veilys, vann- og avløpsanlegg og kommunale grøntområder
+1	Meld inn feil på vann og avløp
+1	Melding om røyrleggararbeid
+1	Melding om utført arbeid på privat vann- og avløpsanlegg
+1	Midlertidig tilknytning til vann og avløp - søknad
+1	Miljørapportering for vann- og avløpsprosjekter
+1	Mobilabonnement og sim kort
+1	Mobilabonnement og sim kort bestilling
+1	Mobilnummer og abonnement (bestille, overføre, endre eller si opp)
+1	Registrering av avløpsanlegg
+1	Registrering av vann- og avløpsforhold
+1	Registreringsskjema for mindre avløpsanlegg (<50 pe)
+1	Rengjøring av vannledninger
+1	Renovasjon - bestilling av nytt abonnement
+1	Rørleggeranmeldelser
+1	Røyrleggarmelding
+1	Sanitærabonnement (KF-565)
+1	Sanitærabonnement (testfase)
+1	Sanitærabonnement - avløp
+1	Sanitærabonnement - søknad om nytt og melding om endring
+1	Sanitærabonnement - søknad om tilknytning vatn og avlaup
+1	Sanitærabonnement søknad/melding om endring
+1	Sanitærabonnement, søknad om
+1	Sanitærabonnement/rørleggermelding
+1	Sanitæranlegg - Søknad om tilkobling og utføring av utvendig sanitæranlegg
+1	Sanitærmelding - Søknad (4640)
+1	Sanitærmelding – Ferdigmelding (4640)
+1	Sikring mot tilbakestrømning av forurenset vann eller andre væsker til offentlig vannledningsnett
+1	Skjema for anmodning/søknad om VA-uttalelse - Vann og avløp
+1	Skjema for beregning av vann og avløpsgebyr
+1	Skjema for frakobling av vann-/ avløpsledninger (PDF, 392 kB)
+1	Spørreskjema for kartlegging av avløpsanlegg
+1	Spørreskjema vann og avløp Lillesand
+1	Spørreundersøkelse om tilkobling offentlig vann og avløp
+1	Standard abonnementsvilkår for vatn/kloakk, administrative bestemmelsar (PDF, 987 kB)
+1	Standard abonnementsvilkår for vatn/kloakk, tekniske bestemmelsar (PDF, 5 MB)
+1	Søk om vanntilknytning (PDF, 189 kB)
+1	Søknad om brøyteabonnement
+1	Søknad om endring av abonnement eller fritak for renovasjonsgebyr
+1	Søknad om ferdigmelding for sanitærabonnement
+1	Søknad om frakobling fra offentlig vann- og avløpsnett
+1	Søknad om frakobling kommunalt vann-/avløpsnett
+1	Søknad om godkjenning av røyrleggararbeid (Skjema nr. 2)
+1	Søknad om midlertidig fritak for vann- og avløpsgebyrer
+1	Søknad om nytt abonnement til offentlig vann/avløpsanlegg
+1	Søknad om nytt, endring eller oppseiing av renovasjonsabonnement
+1	Søknad om opphøyr av sanitærabonnement
+1	Søknad om private vass- og avløpsanlegg etter vass og avløpsanleggslova
+1	Søknad om reduksjon i faktura - vann og avløp
+1	Søknad om sanitærabonnement for enkelteiendom
+1	Søknad om sanitærabonnement-avløp
+1	Søknad om sanitærabonnement/melding om endring
+1	Søknad om sanitærabonnement/rørleggjarmelding
+1	Søknad om sanitærabonnemnet (PDF) (PDF, 202 kB)
+1	Søknad om sanitærtilkopling/ førehandsuttale privat VA
+1	Søknad om tilgang til VA anlegg eksternt personell
+1	Søknad om tilknyting til kommunalt avløp
+1	Søknad om tilknytning til kommunal ledningsanlegg
+1	Søknad om tilknytning til kommunale vann- og avløpsanlegg pdf, 107 kB, åpnes i nytt vindu.
+1	Søknad om tilknytning til kommunalt avløpsanlegg og vannanlegg
+1	Søknad om tilknytning til kommunalt vann- og avløpsanlegg (PDF, 308 kB)
+1	Søknad om tilknytning til kommunalt vann-eller avløpsnett
+1	Søknad om tilknytning til offentlig vann og avløpsnett
+1	Søknad om tilknytning til offentlig vann- og avløpsanlegg (PDF, 142 kB)
+1	Søknad om tilknytning til vatn og/eller avløp - meldingsskjema for endringar på eksisterande tilknytningar
+1	Søknad om tilknytting til kommunalt vann/ avløpsnett
+1	Søknad om tilknyttning til vatn og/eller avløp - meldingsskjema for endringar på eksisterande tilknytningar
+1	Søknad om tilkobling av vatn, avløp og overvatn til kommunalt anlegg
+1	Søknad om tilkobling til kommunal vann- og avløpsledning
+1	Søknad om tilkobling til kommunal vann- og avløpsledninger
+1	Søknad om tilkobling til offentlig vann- og avløpsanlegg
+1	Søknad om tilkobling til offentlig vann- og avløpsnett
+1	Søknad om tilkopling og utføring av sanitæranlegg/ rørleggjarmelding
+1	Søknad om tilkopling til kommunal VA-leidning (Skjema nr. 3)
+1	Søknad om tilkopling til kommunal vatn- og avløpsleidning (Skjema nr. 1)
+1	Søknad om tilkopling til kommunal vatn- og avløpsleidning i Bykle kommune
+1	Søknad om tilkopling til kommunalt vatn og avløp
+1	Søknad om tilskudd til omlegging av avløpsanlegg
+1	Søknad om tilskudd til tilknytning av bolighus til offentlig avløpsnett
+1	Søknad om tilskudd til vann- og/eller avløpsanlegg
+1	Søknad refusjon av matabonnement
+1	Søknad/melding om endring av sanitærabonnement
+1	Teknisk plan – førehandsuttale frå Samferdsel og VA
+1	Telefon og abonnement
+1	Telefonabonnement undervisningspersonale
+1	Tilbakemelding om utført arbeid - VA
+1	Tilgang til Mport (mobilkjøp) og Telenor MBN (mobilabonnement)
+1	Tilknyting til kommunalt vatn og avløp – Søknad (4034)
+1	Tilknyting til kommunalt vatn og avløp – Søknad (4036)
+1	Tilknytning til kommunale vann- og avløpsledninger
+1	Tilknytning til kommunalt vann- /avløpsanlegg - rekvisisjon
+1	Tilknytning til kommunalt vann- eller avløpsnett
+1	Tilknytning til kommunalt vann- og avløpsanlegg - søknad om
+1	Tilkobling til kommunalt vann- og avløpsnett - søknad om
+1	Tilkobling til offentlig vann- og avløpsledning - Registrering (KF-308)
+1	Tilkobling, vann- og avløpsnett, Søknad
+1	Tilkobling, vann- og avløpsnett, ferdigmelding
+1	Tilkoblingsgebyr
+1	Tilskotsordning oppgradering private avløpsanlegg
+1	Tilskudd for separering av private stikkledninger til offentlig avløpsledning (eksisterende abonnenter)
+1	Tilsyn av private avløpsanlegg
+1	Tilsynsrapport mindre avløpsanlegg
+1	Trykk her for å gå til ferdigmelding for vatn og avløp.
+1	Utført tilsyn av spredt vann- og avløpsanlegg
+1	Utlån av VA-kart
+1	VA - Ferdigmelding for sanitærabonnement
+1	VA - Fråkopling av vatn- og/eller avløpsleidning
+1	VA - Kontrollskjema - bruk av vann fra Gjerdrums vannledningsnett
+1	VA - Søknad om sanitærabonnement eller melding om reparasjon/endring/supplerande tiltak
+1	VA - Vann- og avløpsanlegg - ferdigmelding av arbeid
+1	VA-kart til private
+1	Vann og avløp - Regneark for fordrøyningsberegning (Excel)
+1	Vann og avløp - Sjekkliste for overvannsnotat (Små tiltak - 4 eller færre boenheter)
+1	Vann og avløp - ferdigmelding av arbeid
+1	Vann og avløp tilknytningsskjema
+1	Vann og avløp-tilkobling
+1	Vann, avløp og renovasjonssavgifter - klage og fritak
+1	Vann- og avløp - søknad Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Vann- og avløp - tilbakemelding på utført arbeid
+1	Vann-/avløpsanlegg - melding om endring eller nytt abonnement
+1	Vannkobling - søknad om godjenning av tilkobling pdf, 110 kB, åpnes i nytt vindu.
+1	Vass- og avløpsanlegg - ferdigmelding
+1	Vatn og avlaup - tilkobling til kommunalt anlegg
+
+## k:vannmaler (tildelt: va-tilknytning; 142 skjema)
+14	Vannmåler - registrering
+10	Registrering av vassmålar
+7	Registrering av vannmåler
+6	Melding om montering av vannmåler
+4	Avlesing vassmålar - registrering målarstand
+4	Vannmåleravlesning
+3	Vannmåler - Registrering (KF-463)
+3	Vannmåleravlesning (KF-224)
+2	Avlesning av vannmåler
+2	Avlesning vannmåler
+2	Skjema for bekreftelse på installasjon av vannmåler - Vann og avløp
+2	Skjema for bytte/retur av vannmåler - Vann og avløp
+2	Skjema for utlevering av vannmåler - vann og avløp
+2	Søknad om vannmåler
+2	Vannmåleravlesning (KF-262)
+2	Vannmålerbestilling - for rørleggere
+2	Vannmålerskjema
+1	Avlesing av vassmålar
+1	Bestill vannmåler
+1	Bestilling av vannmåler
+1	Bestilling av vannmåler - rørleggere
+1	Bestilling av vannmålere
+1	Bestilling vannmåler (for rørleggere)
+1	Ferdigmelding - installasjon av vannmåler
+1	Ferdigmelding for vannmåler
+1	Ferdigmelding vannmåler
+1	Ferdigmelding vannmåler og inntaksinstallasjon
+1	Ferdigmeldingsskjema vassmålar
+1	Fjernavleste vannmålere - samtykke personopplysninger
+1	Innmelding av installert vassmålar
+1	Installasjon av vannmåler
+1	Installasjon av vassmålar
+1	Installasjon/bytting av vannmåler
+1	Installasjon/demontering av vannmåler
+1	Melding om installasjon av vannmåler
+1	Melding om montering / demontering av vannmåler
+1	Melding om montering/ utskifting av vassmålar
+1	Melding om montert vannmåler
+1	Montering og/ eller demontering av vannmåler
+1	Montering og/eller demontering av vannmåler
+1	Oppfylging - avlesing av vassmålar med stipulert forbruk.
+1	Rapport vannmåleravlesing
+1	Registrering av målarstand
+1	Registrering av vannmålere
+1	Registrering av vassmålarstand
+1	Registreringsskjema for vannmåler (PDF, 87 kB)
+1	Registreringsskjema for vassmålar
+1	Rekvisisjon for utlevering av vannmåler
+1	Rekvisisjon vassmålar
+1	Servicerapport vannmålere – EK0122
+1	Skjema for avlesing av vannmåler
+1	Skjema for installasjon av vannmåler (PDF, 26 kB)
+1	Søknad om installasjon av vannmåler
+1	Søknad om installering av vannmåler
+1	Søknad om tilkopling til kommunal VA-leidning (Vassmålar)
+1	Tilbakemeldingsskjema vannmåler
+1	Trykk her for å registrere vassmålar.
+1	Utlevering av vannmåler
+1	Utlevering av vannmålere
+1	Utleveringsskjema vannmåler
+1	VA - Registrering av ny vassmålar
+1	Vann - Bytte/retur av vannmåler
+1	Vann - Utlevering av vannmåler
+1	Vann og avløp- bestillingsskjema for større vannmåler (PDF)
+1	Vannmåler
+1	Vannmåler - Ferdigmelding
+1	Vannmåler - bestilling
+1	Vannmåler - ferdigmelding
+1	Vannmåler - installasjon, endring, demontering
+1	Vannmåler - montering/demontering
+1	Vannmåler - registreringsskjema
+1	Vannmåler - søknad om
+1	Vannmåler -Søknad om avtale om vannmåler med Bardu Kommune
+1	Vannmåler Synnfjellet - ferdigstilling installasjon
+1	Vannmåleravlesing
+1	Vannmåleravlesning Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Vannmåleravlesning på web
+1	Vannmålerrekvisisjon
+1	Vannmålerskjema - Nesna kommune (PDF, 43 kB)
+1	Vassmålar - Ferdigmelding (KF-604)
+1	Vassmålar - Registrering
+1	Vassmålar - Registrering (KF-463)
+1	Vassmålar - Sjekkliste
+1	Vassmålar - Utlevering
+1	Vassmålar - innmelding av montering
+1	Vassmålar - melding om montering
+1	Vassmålaravlesing
+1	Vassmålaravlesing (KF-262)
+1	Vassmålarskjema
+1	‏Ferdigmelding vassmålar
+
+## t:avstandserklaering (tildelt: pbl-tillatelse; 4 skjema)
+3	Avstandserklæring
+1	Avstandserklæring (PDF, 15 kB)
+
+## t:avstandserklaering-nabosamtykke (tildelt: pbl-tillatelse; 5 skjema)
+3	Avstandserklæring/Nabosamtykke
+2	Avstandserklæring/nabosamtykke
+
+## t:din-mening-plansake-si (tildelt: pbl-medvirkning; 2 skjema)
+2	Si din mening - plansaker
+
+## t:eksisterande-fettutskiljara-nye (tildelt: avl-oljeholdig; 2 skjema)
+2	Registrering av nye og eksisterande fettutskiljarar
+
+## t:ferdigstillelse-oppstart-tiltak (tildelt: pbl-tillatelse; 5 skjema)
+5	Melding om oppstart / ferdigstillelse av tiltak (KF-417)
+
+## t:komplettering-mangelfull (tildelt: pbl-tillatelse; 2 skjema)
+2	Komplettering ved mangelfull søknad
+
+## t:kontrollerklaering-sluttrapport (tildelt: pbl-tillatelse; 2 skjema)
+2	Kontrollerklæring med sluttrapport
+
+## t:kontrollskjema-tilbakestroymingsvern-vk4 (tildelt: va-tilknytning; 2 skjema)
+2	Kontrollskjema for tilbakestrøymingsvern VK4
+
+## t:matrikkelskjema (tildelt: matr-deling; 3 skjema)
+3	Matrikkelskjema
+
+## t:naboerklaering (tildelt: pbl-tillatelse; 4 skjema)
+3	Naboerklæring
+1	Naboerklæring (PDF, 174 kB)
+
+## t:nabosamtykke (tildelt: pbl-tillatelse; 2 skjema)
+2	Nabosamtykke
+
+## t:oppstartsmote (tildelt: pbl-privat-plan; 3 skjema)
+2	Bestilling av oppstartsmøte
+1	Oppstartsmøte - bestilling
+
+## t:tilbakestroymingsvern (tildelt: va-tilknytning; 2 skjema)
+2	Melding om tilbakestrøymingsvern
+
+## t:vannabonnente (tildelt: va-tilknytning; 3 skjema)
+3	Registrering av vannabonnenter (KF-463)
+
+## t:vannavstengning (tildelt: va-tilknytning; 3 skjema)
+2	Vannavstengning - bestilling (KF-470)
+1	Vannavstengning - bestilling

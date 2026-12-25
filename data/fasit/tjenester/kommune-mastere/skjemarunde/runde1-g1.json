@@ -1,0 +1,1418 @@
+{
+ "gruppe": "g1",
+ "agent": "jurist runde 1",
+ "vurderinger": [
+  {
+   "id": "0f196eed-f938-48d6-af42-221d0191e08d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-disp-pedagognorm"
+   ],
+   "begrunnelse": "Søknad fra barnehageeier om dispensasjon fra norm for pedagogisk bemanning; passer masteren.",
+   "hentet_side": false
+  },
+  {
+   "id": "2c1fedc8-5a0b-4c10-bbc2-0a0221444fff",
+   "svar": "usikker",
+   "riktig_mal": [
+    "bhg-disp-utdanning",
+    "bhg-disp-pedagognorm"
+   ],
+   "begrunnelse": "Skjemaet dekker utdanningskrav og norskkrav (bhg-disp-utdanning) og «minimumsnorm». Siden definerer ikke «minimumsnorm»; betyr det grunnbemanningen (bhl. § 26) og ikke pedagognormen, er bhg-disp-pedagognorm feil og bhg-disp-grunnbemanning riktig.",
+   "hentet_side": true
+  },
+  {
+   "id": "30433dd0-a0ec-4bb0-a01e-537d01ff72c6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-disp-utdanning"
+   ],
+   "begrunnelse": "Dispensasjon fra utdanningskravet; passer masteren.",
+   "hentet_side": false
+  },
+  {
+   "id": "73083e02-0c0f-4f67-8889-42fc00fab2a9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-disp-utdanning"
+   ],
+   "begrunnelse": "Dispensasjon fra utdanningskravet i barnehager; passer masteren.",
+   "hentet_side": false
+  },
+  {
+   "id": "bd9af17e-0399-41ea-8c5b-6bf3f474f043",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-disp-utdanning"
+   ],
+   "begrunnelse": "Dispensasjon fra utdanningskravet for styrer og pedagogisk leder; passer masteren.",
+   "hentet_side": false
+  },
+  {
+   "id": "c7f1755f-3f36-43bd-8103-3c363b42f70d",
+   "svar": "usikker",
+   "riktig_mal": [
+    "bhg-disp-grunnbemanning"
+   ],
+   "begrunnelse": "«Norm om bemanning» peker mot grunnbemanningen (bhl. § 26), men kommuner bruker ordet også om pedagognormen. Acos-siden ga ikke innhold, så det kan ikke avgjøres.",
+   "hentet_side": true
+  },
+  {
+   "id": "d06410e7-01fd-4dc8-b7f4-b6bf4a29616e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-disp-utdanning"
+   ],
+   "begrunnelse": "Dispensasjon fra utdanningskravet; passer masteren.",
+   "hentet_side": false
+  },
+  {
+   "id": "f5ca367d-12f7-4a04-adbb-0d76213dd9fb",
+   "svar": "feil",
+   "riktig_mal": [
+    "bhg-disp-utdanning",
+    "bhg-disp-pedagognorm"
+   ],
+   "begrunnelse": "«Pedagogisk bemanning» viser til forskrift om pedagogisk bemanning og dispensasjon (pedagognorm § 2 og utdanningskrav § 3), ikke grunnbemanningen i bhl. § 26. Målet bhg-disp-grunnbemanning er feil. Acos-siden ga ikke innhold.",
+   "hentet_side": true
+  },
+  {
+   "id": "0d980115-7470-48a5-8039-827bde7cbb32",
+   "svar": "usikker",
+   "riktig_mal": [
+    "bhg-driftsgodkjenning"
+   ],
+   "begrunnelse": "Godkjenning av et tilleggslokale er i første rekke godkjenning av driften i lokalet (bhl. § 14 a). Etableringsgodkjenning (§ 14) er bare aktuell hvis utvidelsen gir nye tilskuddsberettigede plasser i en privat barnehage. Acos-siden ga ikke innhold.",
+   "hentet_side": true
+  },
+  {
+   "id": "87a41d17-773e-44c7-831c-a1ac80f1a5b5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-etablering",
+    "bhg-driftsgodkjenning"
+   ],
+   "begrunnelse": "Et generelt skjema for godkjenning etter barnehageloven, brukt både for etablering og drift; samleskjema til begge masterne. Siden ga ikke innhold.",
+   "hentet_side": true
+  },
+  {
+   "id": "a853f747-d8a3-4e04-837f-2eeafc31c4fa",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-etablering",
+    "bhg-driftsgodkjenning"
+   ],
+   "begrunnelse": "Et generelt skjema for godkjenning etter barnehageloven; samleskjema til begge masterne.",
+   "hentet_side": false
+  },
+  {
+   "id": "bc0c3db6-f0b1-4f9e-8fa8-8c5f3d85cd9b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-etablering",
+    "bhg-driftsgodkjenning"
+   ],
+   "begrunnelse": "Søknad om godkjenning av barnehage; samleskjema til begge masterne.",
+   "hentet_side": false
+  },
+  {
+   "id": "d141d676-e5b9-4063-86c4-cd64cf94c2ae",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-driftsgodkjenning"
+   ],
+   "begrunnelse": "Siden gjelder godkjenning av driften av familiebarnehagen etter barnehageloven. Tilskudd og etableringsgodkjenning nevnes ikke.",
+   "hentet_side": true
+  },
+  {
+   "id": "d2332cd6-21e8-44fa-bec1-27b8a8c92589",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Internt varsel fra styrer eller ansatte til barnehageeier etter bhl. §§ 42–43, ikke en melding fra barn eller foreldre. Skjemaet er et internt skjema for ansatte.",
+   "hentet_side": true
+  },
+  {
+   "id": "139ffca9-8158-440f-8bb1-c68d11b1bcc3",
+   "svar": "feil",
+   "riktig_mal": [
+    "bhg-tilsyn"
+   ],
+   "begrunnelse": "Egenvurdering fylles ut av barnehagen som ledd i kommunens tilsyn som barnehagemyndighet, ikke i en sak om barnehageplass.",
+   "hentet_side": false
+  },
+  {
+   "id": "1424313e-23dd-4870-bc1e-52ba98fc6f62",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Samtykke fra foresatte til at skolen filmer undervisning for å veilede ansatte. Det gjelder skole, ikke barnehageplass, og er ingen tjeneste til innbyggeren.",
+   "hentet_side": true
+  },
+  {
+   "id": "8358dfdd-e77b-4655-a9a3-84c2df0fffe3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-plass"
+   ],
+   "begrunnelse": "Søknad om barnehageplass for søkere uten norsk personnummer.",
+   "hentet_side": false
+  },
+  {
+   "id": "84a0eda3-e955-4688-aa97-3b3f949438f4",
+   "svar": "feil",
+   "riktig_mal": [
+    "bhg-tilsyn"
+   ],
+   "begrunnelse": "Et egenkontrollskjema for barnehager er barnehagens rapport til barnehagemyndigheten (tilsyn), ikke en sak om plass. Siden viste bare tittelen.",
+   "hentet_side": true
+  },
+  {
+   "id": "a3080f79-e7f3-4b9c-a8b7-297af961f4fe",
+   "svar": "feil",
+   "riktig_mal": [
+    "bhg-tilsyn"
+   ],
+   "begrunnelse": "En melding til kommunen som barnehagemyndighet (bhl. § 10) gjelder myndighetsrollen, ikke barnehageplass. Siden viser bare avsenderfelter; trolig bhg-tilsyn, men det kan også være driftsgodkjenning ved endringer.",
+   "hentet_side": true
+  },
+  {
+   "id": "2ebe3bd9-8e07-4db9-92c1-42ec0266fa01",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-redusert-betaling",
+    "bhg-gratis-kjernetid"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling og gratis kjernetid; samleskjema til begge.",
+   "hentet_side": false
+  },
+  {
+   "id": "58ec186a-68d6-4b18-9fe5-28c68a8c18c3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-kulturskole"
+   ],
+   "begrunnelse": "Friplass i kulturskolen gjelder prisen på kulturskoleplassen og er en handling under masteren (kornethetsregelen). Friplass er ikke lovregulert, men det finnes ingen egen master for den.",
+   "hentet_side": false
+  },
+  {
+   "id": "7fae7151-9143-4353-aecb-8a983396c47e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-redusert-betaling",
+    "bhg-gratis-kjernetid"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling og gratis kjernetid.",
+   "hentet_side": false
+  },
+  {
+   "id": "8b658c66-b947-4b1d-8885-3bac732798dd",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-redusert-betaling",
+    "bhg-gratis-kjernetid"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling og gratis kjernetid.",
+   "hentet_side": false
+  },
+  {
+   "id": "a904077a-f5ac-4afd-88d3-70765783f69e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-redusert-betaling"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling i barnehage.",
+   "hentet_side": false
+  },
+  {
+   "id": "bafb55b3-285c-4829-b3c1-4a82cbb2928c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-kulturskole"
+   ],
+   "begrunnelse": "Friplass i kulturskolen er en handling under kulturskolemasteren, se 58ec186a.",
+   "hentet_side": false
+  },
+  {
+   "id": "d757b6a8-8683-4fe9-85fd-3671639c0a8e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-redusert-betaling",
+    "bhg-gratis-kjernetid"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling og gratis kjernetid.",
+   "hentet_side": false
+  },
+  {
+   "id": "db0c03fd-259b-465e-b354-b2ced6d68176",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sfo-betaling"
+   ],
+   "begrunnelse": "Redusert foreldrebetaling i SFO.",
+   "hentet_side": false
+  },
+  {
+   "id": "dd994dd3-4036-4a75-b808-19798a480ac2",
+   "svar": "usikker",
+   "riktig_mal": [
+    "bhg-skyss"
+   ],
+   "begrunnelse": "bhg-skyss gjelder bare skyss til spesialpedagogisk hjelp (bhl. § 36); vanlig skyss til barnehage er ikke lovpålagt. Siden var tom, så det kan ikke avgjøres hvilken skyss det gjelder.",
+   "hentet_side": true
+  },
+  {
+   "id": "8b88adc1-86c5-4cb1-84d2-9ac59933531d",
+   "svar": "feil",
+   "riktig_mal": [
+    "bhg-tilrettelegging"
+   ],
+   "begrunnelse": "Individuell tilrettelegging for barn med nedsatt funksjonsevne etter bhl. § 37 er masteren bhg-tilrettelegging, ikke spesialpedagogisk hjelp etter § 31.",
+   "hentet_side": false
+  },
+  {
+   "id": "ee62fc10-c6a4-4116-9954-87df9007e272",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-spesped",
+    "bhg-tegnsprak"
+   ],
+   "begrunnelse": "PDF-en er en melding om behov for spesialpedagogisk hjelp og tegnspråkopplæring (begge kan krysses av). bhg-spesped er riktig, men bhg-tegnsprak mangler.",
+   "hentet_side": true
+  },
+  {
+   "id": "fdb19271-58c8-440e-96f8-d4f454969378",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Et søknadsbasert lokalt tilskudd til bemanning over normen er ikke det lovpålagte driftstilskuddet etter bhl. §§ 19 a–c, men en frivillig kommunal ordning. Acos-siden ble ikke hentet.",
+   "hentet_side": false
+  },
+  {
+   "id": "0783e6e3-6a00-4e61-b6fe-2c6b6b4a2a25",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Samtykke til bildebruk i kulturskolen er et driftsskjema (personvern), ikke en sak om kulturskoleplass.",
+   "hentet_side": false
+  },
+  {
+   "id": "d7c03c0a-5e7b-492e-a4b7-1ed89e744199",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-kulturskole"
+   ],
+   "begrunnelse": "Søknad om inntak i kulturskolen.",
+   "hentet_side": false
+  },
+  {
+   "id": "ed78e793-81a7-4b85-9332-6416ddbc1b38",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-leksehjelp"
+   ],
+   "begrunnelse": "Påmelding til leksehjelp ut fra navnet; siden ga parsefeil.",
+   "hentet_side": true
+  },
+  {
+   "id": "5a7d62ee-f49d-4e34-b23d-73fbc94d0e0d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sfo"
+   ],
+   "begrunnelse": "Siden forklarer rett til SFO-plass og søknad i Visma Flyt Skole.",
+   "hentet_side": true
+  },
+  {
+   "id": "7e6748c9-b49d-4a47-a6b4-f52aee1ae720",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sfo"
+   ],
+   "begrunnelse": "Påmelding til SFO på feriedager er en del av SFO-tilbudet.",
+   "hentet_side": false
+  },
+  {
+   "id": "4c27b1e1-0d87-4fe2-b27d-8de980ac8e26",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sfo-betaling"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling i SFO.",
+   "hentet_side": false
+  },
+  {
+   "id": "632b865c-cbad-4d97-9ec1-381c50db00ae",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sfo-betaling"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling i SFO.",
+   "hentet_side": false
+  },
+  {
+   "id": "32fa9a5d-bbec-4e3f-9895-19cf6a7e2e4d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-plass"
+   ],
+   "begrunnelse": "Søknad om skolebytte hører til masteren (innskriving og skolebytte).",
+   "hentet_side": false
+  },
+  {
+   "id": "8f0fd158-0fc1-47a3-a72e-c6423206242b",
+   "svar": "usikker",
+   "riktig_mal": [
+    "skole-plass",
+    "skole-ito"
+   ],
+   "begrunnelse": "Søknad om skoleplass ved ATO (trolig en avdeling med alternativ/tilrettelagt opplæring). Plassering ved en særskilt avdeling henger sammen med vedtak om individuelt tilrettelagt opplæring. Acos-siden ble ikke hentet.",
+   "hentet_side": false
+  },
+  {
+   "id": "be6375dc-a5d1-47bf-a266-c2ccf8d46049",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-eksamen-tilrettelegging"
+   ],
+   "begrunnelse": "Særskilt tilrettelegging av eksamen.",
+   "hentet_side": false
+  },
+  {
+   "id": "dec5105e-c9b4-47a4-ab54-c74a4c0409fd",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-fravaer"
+   ],
+   "begrunnelse": "Krav om at fravær ikke føres på vitnemålet.",
+   "hentet_side": false
+  },
+  {
+   "id": "78771599-b51e-45b5-b430-ca332043e7ae",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-fritak-livssyn"
+   ],
+   "begrunnelse": "Melding om fritak av livssynsgrunner (opplæringslova § 14-6).",
+   "hentet_side": false
+  },
+  {
+   "id": "597d7d76-67b2-4565-983b-10234e5f5f36",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-fritak-vurdering",
+    "skole-eksamen-tilrettelegging",
+    "skole-fritak-livssyn"
+   ],
+   "begrunnelse": "Samleskjema: fritak for vurdering er riktig, men skjemaet gjelder også tilrettelegging av eksamen og fritak fra aktiviteter (§ 14-6), og bør ha disse målene i tillegg. Nasjonale prøver og kartleggingsprøver har ingen master.",
+   "hentet_side": false
+  },
+  {
+   "id": "8c4e4d01-81c6-4312-9570-6fb6267283ed",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-plass"
+   ],
+   "begrunnelse": "Innmelding i skolen.",
+   "hentet_side": false
+  },
+  {
+   "id": "ac40794c-8296-4138-8e4f-ba00ef4c6e66",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-plass"
+   ],
+   "begrunnelse": "Innmelding i skolen.",
+   "hentet_side": false
+  },
+  {
+   "id": "46aa7fcc-0a36-4641-9d64-89c6d327f811",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-permisjon"
+   ],
+   "begrunnelse": "Elevpermisjon fra undervisningen.",
+   "hentet_side": false
+  },
+  {
+   "id": "ea193ada-2454-4952-a60f-c97edab7b634",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-permisjon"
+   ],
+   "begrunnelse": "Elevpermisjon fra undervisningen.",
+   "hentet_side": false
+  },
+  {
+   "id": "e5d0ae8f-fcb6-4b4e-a1d1-140fa7a39df6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sprak"
+   ],
+   "begrunnelse": "Siden viser til særskilt språkopplæring etter opplæringslova § 3-6.",
+   "hentet_side": true
+  },
+  {
+   "id": "5f202032-5506-4820-b8e8-b5170601c8b1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-skolemiljo"
+   ],
+   "begrunnelse": "Melding om utrygt skolemiljø.",
+   "hentet_side": false
+  },
+  {
+   "id": "247f41ff-94c8-44e0-8461-af743728681a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-ito"
+   ],
+   "begrunnelse": "Individuelt tilrettelagt opplæring (spesialundervisning).",
+   "hentet_side": false
+  },
+  {
+   "id": "34bbd2d0-7cfc-4287-8397-e5910c561a83",
+   "svar": "usikker",
+   "riktig_mal": [
+    "skole-plass",
+    "skole-ito"
+   ],
+   "begrunnelse": "Søknad om skoleplass ved en skole/avdeling med særskilt tilrettelagt tilbud. Inntaket er en plasseringssak (skole-plass) som bygger på vedtak om individuelt tilrettelagt opplæring; skole-ito alene er neppe dekkende. Acos-siden ble ikke hentet.",
+   "hentet_side": false
+  },
+  {
+   "id": "523322f6-0c81-4e8c-93a8-d1eb4884d036",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-voksne"
+   ],
+   "begrunnelse": "Spesialundervisning (individuelt tilrettelagt opplæring) for voksne hører under voksenopplæringsmasteren.",
+   "hentet_side": false
+  },
+  {
+   "id": "75ef769e-3fec-474c-858e-181f22772cd8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-voksne"
+   ],
+   "begrunnelse": "Spesialundervisning for voksne hører under voksenopplæringsmasteren.",
+   "hentet_side": false
+  },
+  {
+   "id": "948c74ca-91e0-4021-a7ab-ddaff2bc1a01",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-ppt"
+   ],
+   "begrunnelse": "Henvisning til PPT.",
+   "hentet_side": false
+  },
+  {
+   "id": "a3df97d7-0849-47a3-ac0a-502ea12ba6bc",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-ito"
+   ],
+   "begrunnelse": "Søknad om individuelt tilrettelagt opplæring.",
+   "hentet_side": false
+  },
+  {
+   "id": "df3146ad-e6a1-4f08-ad37-2bcbff8305ba",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-ppt"
+   ],
+   "begrunnelse": "Tilvising til PPT.",
+   "hentet_side": false
+  },
+  {
+   "id": "f4974584-6c89-4aac-b06d-8889bfec554f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-ppt"
+   ],
+   "begrunnelse": "Samtykke til informasjonsutveksling i en PPT-sak er en handling i saken. Lenken går til Acos-siden, som ga ikke innhold.",
+   "hentet_side": true
+  },
+  {
+   "id": "0b0c6a02-1836-41ea-87ba-c126c27b6ce2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-skyss"
+   ],
+   "begrunnelse": "Skolens variant av søknaden om skyss ved særlig farlig skolevei, i samme sak.",
+   "hentet_side": false
+  },
+  {
+   "id": "be9bef8d-e9c6-40fa-bdd1-4095dc915f6a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-skyss"
+   ],
+   "begrunnelse": "Skyss ved særlig farlig skolevei.",
+   "hentet_side": false
+  },
+  {
+   "id": "2500a69a-0808-4ede-9c51-fbae0a42362c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-skolestart"
+   ],
+   "begrunnelse": "Utsatt eller tidlig skolestart.",
+   "hentet_side": false
+  },
+  {
+   "id": "9b16342a-4a4e-4626-98c0-08bcc3c0ce50",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-voksne"
+   ],
+   "begrunnelse": "Realkompetansevurdering i grunnskoleopplæring for voksne.",
+   "hentet_side": false
+  },
+  {
+   "id": "9b627305-6a02-4f29-a566-022bd9740b37",
+   "svar": "usikker",
+   "riktig_mal": [
+    "int-norsk",
+    "int-fritak",
+    "skole-voksne"
+   ],
+   "begrunnelse": "Inntak, fritak, prøver og permisjon er typiske handlinger i opplæring i norsk og samfunnskunnskap etter integreringsloven (§§ 26, 29); skjemaet kan også dekke grunnskole for voksne. skole-voksne alene er trolig ikke dekkende. Acos-siden ble ikke hentet.",
+   "hentet_side": false
+  },
+  {
+   "id": "cc4ce8b5-2693-4e2e-905e-ae99fde5c28e",
+   "svar": "feil",
+   "riktig_mal": [
+    "int-norsk"
+   ],
+   "begrunnelse": "Norskundervisning ved voksenopplæringen er opplæring i norsk etter integreringsloven, ikke grunnskoleopplæring for voksne.",
+   "hentet_side": false
+  },
+  {
+   "id": "038e6ed3-00fa-4d96-a699-8ba35ee63f4d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-tilrettelegging"
+   ],
+   "begrunnelse": "Søknad om tilrettelegging for barn med nedsatt funksjonsevne; ordlyden følger bhl. § 37.",
+   "hentet_side": false
+  },
+  {
+   "id": "a8269184-f3b3-4164-83d3-17cd67204a0a",
+   "svar": "usikker",
+   "riktig_mal": [
+    "bhg-tilsyn"
+   ],
+   "begrunnelse": "«Årsrapport barnehage» kan være barnehagens rapportering til barnehagemyndigheten, eller en årsrapport om tilrettelegging eller spesialpedagogisk hjelp. Lenken går til Acos-siden, som ga ikke innhold.",
+   "hentet_side": true
+  },
+  {
+   "id": "125596ed-9384-419a-b706-19ba7e8a4108",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-spesped",
+    "skole-ppt"
+   ],
+   "begrunnelse": "Pedagogisk rapport er vedlegg til henvisning til PPT for sakkyndig vurdering (bhl. § 34). Den hører til bhg-spesped, men like godt til skole-ppt, som samme navn har i ppt-klyngen.",
+   "hentet_side": false
+  },
+  {
+   "id": "08abf19b-2546-435e-8177-6bec7a17cc07",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-eksamen-tilrettelegging"
+   ],
+   "begrunnelse": "Utvidet tid er særskilt tilrettelegging av eksamen.",
+   "hentet_side": false
+  },
+  {
+   "id": "c3dd29c3-b3e3-412e-8ad9-213b194c7cfb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-plass"
+   ],
+   "begrunnelse": "Ny plass, endring eller overflytting i barnehageportalen (Visma barnehage).",
+   "hentet_side": false
+  },
+  {
+   "id": "12eb8041-7faa-4410-b852-29ccdee1f533",
+   "svar": "usikker",
+   "riktig_mal": [
+    "skole-fritak-livssyn"
+   ],
+   "begrunnelse": "«Melding om fritak» passer med meldingsordningen i § 14-6, men «fritak frå opplæring» kan også gjelde fritak fra sidemål eller fremmedspråk (skole-fritak-opplaering). KF-skjemaet finnes ikke lenger.",
+   "hentet_side": true
+  },
+  {
+   "id": "99ce4c31-29cc-4590-bc07-7427da331fb5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-samisk"
+   ],
+   "begrunnelse": "Opplæring i samisk.",
+   "hentet_side": false
+  }
+ ],
+ "monstre": [
+  {
+   "klynge": "k:barnehage-dispensasjon",
+   "monster": "^Mellombels dispensasjon (for|frå) pedagogisk bemanning",
+   "eksempler": [
+    "Mellombels dispensasjon for pedagogisk bemanning",
+    "Mellombels dispensasjon frå pedagogisk bemanning"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "bhg-disp-utdanning",
+    "bhg-disp-pedagognorm"
+   ],
+   "begrunnelse": "«Pedagogisk bemanning» viser til forskrift om pedagogisk bemanning (pedagognorm og utdanningskrav), ikke grunnbemanningen i bhl. § 26. Fjern bhg-disp-grunnbemanning fra disse navnene."
+  },
+  {
+   "klynge": "k:barnehage-dispensasjon",
+   "monster": "krav til personale",
+   "eksempler": [
+    "Barnehage - søknad om midlertidig dispensasjon fra krav til personale",
+    "Barnehage - Søknad om midlertidig dispensasjon fra krav til personalet i barnehage",
+    "Barnehage - søknad om midlertidig dispensasjon for krav til personale"
+   ],
+   "antall": 12,
+   "riktig_mal": [
+    "bhg-disp-utdanning",
+    "bhg-disp-pedagognorm"
+   ],
+   "begrunnelse": "«Krav til personale» er en mal som dekker både utdanningskrav og pedagognorm. Klyngetildelingen gir bare bhg-disp-utdanning, så pedagognormen mangler trolig. Sjekk malen før regelen endres."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "PPT|PP-tjenesten|[Pp]edagogisk-psykologisk",
+   "eksempler": [
+    "Henvisning til PP-tjenesten (barnehage)",
+    "Henvisning til PP-tjenesten for barn 0-6 år som ikke går i barnehagen",
+    "Henvisning til PPT barnehage",
+    "Henvisning til PPT for kommunale barnehager"
+   ],
+   "antall": 11,
+   "riktig_mal": [
+    "skole-ppt"
+   ],
+   "begrunnelse": "Henvisninger og meldinger til PPT for barnehagebarn gjelder sakkyndig vurdering, ikke barnehageplass."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "[Ee]genvurdering|[Ee]genkontroll|regeletterlevelse|opplysninger om organisasjonen",
+   "eksempler": [
+    "Egenvurderingsskjema for barnehager",
+    "Barnehage - Egenvurderingsskjema for barnehager",
+    "Barnehage - kontroll av barnehagens regeletterlevelse",
+    "Barnehage - opplysninger om organisasjonen"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "bhg-tilsyn"
+   ],
+   "begrunnelse": "Barnehagens rapportering til kommunen som barnehagemyndighet i tilsyn."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "barnehagemyndighe|barnehagemynde",
+   "eksempler": [
+    "Melding til barnehagemyndigheten",
+    "Melding til barnehagemynde",
+    "Melding til barnehagemyndighet",
+    "Melding til barnehagemyndigheit"
+   ],
+   "antall": 10,
+   "riktig_mal": [
+    "bhg-tilsyn"
+   ],
+   "begrunnelse": "Meldinger til kommunen som barnehagemyndighet (bhl. § 10) gjelder myndighetsrollen, ikke plass. Trolig bhg-tilsyn; noen kan være endringsmeldinger under driftsgodkjenning."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "[Gg]odkjenning av ordinær|godkjenning etter annet lovverk|eierskifte|endring av drift",
+   "eksempler": [
+    "Egenerklæring fra søker om godkjenning etter annet lovverk - barnehage",
+    "Godkjenning av ordinær barnehage",
+    "Melding om eierskifte barnehage",
+    "OU - Melding om endring av drift av barnehage"
+   ],
+   "antall": 6,
+   "riktig_mal": [
+    "bhg-etablering",
+    "bhg-driftsgodkjenning"
+   ],
+   "begrunnelse": "Godkjenning av barnehager og meldinger om eierskifte eller endret drift er godkjenningssaker, ikke plass. Eierskifte og endring av drift: bhg-driftsgodkjenning alene."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "[Dd]ispensasjon",
+   "eksempler": [
+    "Søknad om dispensasjon barnehage",
+    "Søknad om dispensasjon fra barnehageloven",
+    "Søknad om dispensasjon frå krav om utdanning - barnehage"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "bhg-disp-utdanning"
+   ],
+   "begrunnelse": "Dispensasjonssøknader fra barnehageeier; «frå krav om utdanning» er bhg-disp-utdanning, de generelle kan også gjelde pedagognormen."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "lavere pris|reduksjon av betaling",
+   "eksempler": [
+    "Barnehage - søknad om lavere pris",
+    "Søknad om reduksjon av betaling i barnehage"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "bhg-redusert-betaling"
+   ],
+   "begrunnelse": "Søknader om redusert betaling."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "pensjonsutgifter|grunntilskudd|tilskudd til private",
+   "eksempler": [
+    "Barnehage - søknad om refusjon av vesentlig høyere pensjonsutgifter for private barnehager",
+    "Høring - Lokal forskrift om satser for beregning av grunntilskudd til private barnehager",
+    "Høring om lokal forskrift om regler for tilskudd til private barnehager i Sandnes kommune",
+    "Høring om lokal forskrift om satser for beregning av grunntilskudd til private barnehager i Sandnes kommune"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "bhg-tilskudd-private"
+   ],
+   "begrunnelse": "Refusjon av høyere pensjonsutgifter er en del av tilskuddet til private barnehager. Høringene om lokal forskrift om satser er høringer, ikke skjema i en sak, og skal ikke tildeles (tom liste)."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "[Hh]øring|[Hh]øyring|[Ii]nnspill",
+   "eksempler": [
+    "Høring - Lokal forskrift om satser for beregning av grunntilskudd til private barnehager",
+    "Høring om lokal forskrift om regler for tilskudd til private barnehager i Sandnes kommune",
+    "Høring om lokal forskrift om satser for beregning av grunntilskudd til private barnehager i Sandnes kommune",
+    "Høring – Forslag til lokal forskrift om satser for beregning av tilskudd til private barnehager"
+   ],
+   "antall": 9,
+   "riktig_mal": [],
+   "begrunnelse": "Høringer og innspill til kommunale planer eller forskrifter er ikke en tjeneste til innbyggeren."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "[Ff]ilmopptak|lydopptak|[Jj]odtablett|[Ll]øyve til henting|[Tt]illatelses|[Bb]okkass|[Bb]estillie|IST barnehage",
+   "eksempler": [
+    "Barnehage - Samtykke til utdeling av jodtabletter ved en atomhendelse",
+    "Barnehage - Tillatelses- og reservasjon for barn i kommunale barnehager",
+    "Bestillie bokkasser til barnehager",
+    "Bestilling av tilgang - IST barnehage"
+   ],
+   "antall": 9,
+   "riktig_mal": [],
+   "begrunnelse": "Samtykker og driftsskjema i hverdagen (opptak, henting, jodtabletter, bokkasser, systemtilgang) er ikke en sak om barnehageplass."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "[Ss]kade|[Uu]lykke|[Vv]arsling ved hendelser",
+   "eksempler": [
+    "Registrering av skade på barn i barnehage",
+    "Registrering av skader og ulykker i barnehagen",
+    "Registrering av ulykke i barnehage",
+    "Skademeldingsskjema - barnehage"
+   ],
+   "antall": 7,
+   "riktig_mal": [],
+   "begrunnelse": "Registrering av skader og ulykker er barnehagens interne avviks- og HMS-skjema. Skademelding for elever kan høre til skole-forsikring."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "[Kk]ompetansemid|barnehagelærerutdanning|stillingsprosent|[Kk]ompetanseplan|årsplan|[Mm]øteprotokoll|[Dd]røftingsmøte|[Rr]essursteam|tverrfaglig barnehageteam|[Oo]ppvekstteam",
+   "eksempler": [
+    "Bestilling drøftingsmøte barnehage",
+    "Innlevering av årsplan for barnehagene i Sandnes kommune",
+    "Innmelding til Ressursteam for barnehage",
+    "Innmelding til ressursteam - barnehage"
+   ],
+   "antall": 15,
+   "riktig_mal": [],
+   "begrunnelse": "Skjema for ansatte og ledere (kompetanse, stillinger, planer, interne team og drøftingsmøter); ingen tjeneste til innbyggeren."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "§ ?37|nedsatt funksjonsevne",
+   "eksempler": [
+    "Evalueringsskjema om individuelt barnehagetilbud for barn med nedsatt funksjonsevne",
+    "Samarbeidsavtale for §37 vedtak med barnehagen og §37 ekstraressurs"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "bhg-tilrettelegging"
+   ],
+   "begrunnelse": "Evaluering og samarbeidsavtale om § 37-vedtak gjelder individuelt tilrettelagt barnehagetilbud."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "[Kk]ommunal bolig",
+   "eksempler": [
+    "Kommunal bolig/omsorgsbolig - opptak av nye husstandsmedlemmer"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Opptak av husstandsmedlemmer i kommunal bolig har ingenting med barnehage å gjøre; feil klynge."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "monster": "trygt og godt-saker|[Ss]kjerpa aktivitetsplikt",
+   "eksempler": [
+    "Melding om trygt og godt-saker til barnehageeier",
+    "Varslingsskjema - Skjerpa aktivitetsplikt (Barnehagelova §43)"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Interne varsler fra ansatte eller styrer til barnehageeier (bhl. §§ 42–43); i alle fall ikke barnehageplass. Se også k:barnehage-miljo."
+  },
+  {
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "monster": "^(?!.*(spesialpedagogikk|rådet|Eldrerådet)).*(§ ?37|tilrettelegging av tilbodet|nedsatt funksjonsevne|nedsett funksjonsevne|[Tt]ilrettelagt barnehagetilb|individuell tilrettelegging|ndividuelt tilrettelagt|kommunal tilrettelegging|[Tt]ilrettelegging i barnehage|tilretteleggingstils|tilretteleggingstilsk|[Tt]ilrettelegging - søknad|[Tt]ilrettelegging - [Ss]øknad|[Ii]ndividuell tilrettelegging)",
+   "eksempler": [
+    "Tilrettelagt barnehagetilbud - melding om behov",
+    "Melding om behov for individuell tilrettelegging i barnehage",
+    "Melding om behov for individuelt tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne, jf Barnehagelova §37",
+    "Melding om behov for kommunal tilrettelegging i barnehage"
+   ],
+   "antall": 68,
+   "riktig_mal": [
+    "bhg-tilrettelegging"
+   ],
+   "begrunnelse": "Melding, søknad, plan, evaluering og rapport om individuelt tilrettelagt barnehagetilbud for barn med nedsatt funksjonsevne (bhl. § 37) er en egen master. Navn som nevner både § 31 og § 37, skal ha begge målene."
+  },
+  {
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "monster": "[Ss]kyss",
+   "eksempler": [
+    "Skyss for barn med rett til spesialpedagogisk hjelp i barnehage - søknad",
+    "Barnehage - søknad om skyss for barnehagebarn med vedtak om spesialpedagogisk hjelp",
+    "Skyss for barn med rett til spesialpedagogisk hjelp",
+    "Skyss for barn med vedtak om spesialpedagogisk hjelp"
+   ],
+   "antall": 9,
+   "riktig_mal": [
+    "bhg-skyss"
+   ],
+   "begrunnelse": "Skyss for barn med vedtak om spesialpedagogisk hjelp har en egen master (bhl. § 36)."
+  },
+  {
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "monster": "[Tt]eiknspråk|[Tt]egnspråk",
+   "eksempler": [
+    "Barnehage - søknad om spesialpedagogisk hjelp og teiknspråkopplæring"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "bhg-spesped",
+    "bhg-tegnsprak"
+   ],
+   "begrunnelse": "Skjemaet gjelder også tegnspråkopplæring (bhl. § 38); legg til bhg-tegnsprak."
+  },
+  {
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "monster": "i skolen|grunnskulen|spesialundervisning|skolebytte",
+   "eksempler": [
+    "Halvårsvurdering/årsrapport Spesialpedagogisk undervisning i skolen",
+    "Melding om skolebyttesøknad til Spesialpedagogisk enhet",
+    "Spesialpedagogisk tiltak i grunnskulen - samtykke",
+    "Søknad om spesialpedagogiske tiltak / spesialundervisning"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "skole-ito"
+   ],
+   "begrunnelse": "Spesialundervisning i skolen gjelder individuelt tilrettelagt opplæring. Skolebyttesøknaden hører til skole-plass, og spesialpedagogiske tiltak/spesialundervisning trolig til både bhg-spesped og skole-ito."
+  },
+  {
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "monster": "[Ee]ldrerådet|rådet for menneske",
+   "eksempler": [
+    "Registrer saker til Eldrerådet eller Kommunalt råd for menneske med nedsett funksjonsevne",
+    "Søk om å bli valt til medlem i rådet for menneske med nedsett funksjonsevne"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Saker til og valg av medlemmer i kommunale medvirkningsråd; ingen tjeneste i denne gruppen."
+  },
+  {
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "monster": "S[øo]k(j)?e eller endre plass",
+   "eksempler": [
+    "Barnehage Søke eller endre plass, barnehagane, pris, barnehagerute, tilrettelegging og spesialpedagogisk hjelp, barnehagemynde",
+    "Barnehage Søke eller endre plass, barnehagane, pris, barnehagerute, tilrettelegging og tilpassing",
+    "Barnehage Søke eller endre plass, barnehagane, pris, barnehagerute, tilrettelegging, spesialpedagogisk hjelp",
+    "Barnehage Søkje eller endre plass, barnehagane våre, pris, barnehagerute, tilrettelegging, spesialpedagogisk hjelp."
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "bhg-plass"
+   ],
+   "begrunnelse": "Samlesider («søke eller endre plass, pris, barnehagerute …») er hovedsakelig barnehageplass. Der spesialpedagogisk hjelp og tilrettelegging er nevnt, kan de være samleskjema til flere mastere, men bhg-spesped alene er feil."
+  },
+  {
+   "klynge": "k:barnehage-tilskudd-private",
+   "monster": "toppet bemanning",
+   "eksempler": [
+    "Søknad om tilskudd til toppet bemanning i barnehagene"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Søknadsbasert lokalt tilskudd til bemanning over normen er en frivillig ordning, ikke driftstilskuddet etter bhl. §§ 19 a–c."
+  },
+  {
+   "klynge": "k:barnehage-tilskudd-private",
+   "monster": "minoritetsspråklig|nyankomne flyktninger|videreutdanning",
+   "eksempler": [
+    "Barnehagetilskudd, engangstilskudd, nyankomne flyktninger",
+    "Søknad om tilskudd til videreutdanning i barnehage",
+    "Søknad om tilskudd – språkforståelse for minoritetsspråklige barn i barnehagen"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Statlige øremerkede tilskudd som kommunen fordeler (språk for minoritetsspråklige barn, engangstilskudd for flyktninger) og kompetansetilskudd er ikke det lovpålagte driftstilskuddet. Videreutdanning kan alternativt være tl-digitalisering."
+  },
+  {
+   "klynge": "k:kulturskole",
+   "monster": "[Kk]ultursk[uo]lestipend",
+   "eksempler": [
+    "Kulturskulestipend",
+    "Søknad om kulturskulestipend"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-kulturstipend"
+   ],
+   "begrunnelse": "Kulturskolestipend er et stipend, ikke kulturskoleplass."
+  },
+  {
+   "klynge": "k:kulturskole",
+   "monster": "[Bb]ildebruk|helseopplysninger|[Bb]rukerundersøkelse",
+   "eksempler": [
+    "Brukerundersøkelse | Ringerike kulturskole",
+    "Samtykkeskjema - behandling av helseopplysninger (kulturskole)",
+    "Tillatelse bildebruk i kulturskolen docx, 43 kB, åpnes i nytt vindu."
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Personvernsamtykker og brukerundersøkelser er ikke saker om kulturskoleplass."
+  },
+  {
+   "klynge": "k:kulturskole",
+   "monster": "skulefri",
+   "eksempler": [
+    "Søknad om skulefri til undervisning i Stad Kulturskule, skuleåret 2026/2027"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "skole-permisjon"
+   ],
+   "begrunnelse": "Søknad om fri fra grunnskolen for å gå i kulturskolen er elevpermisjon."
+  },
+  {
+   "klynge": "k:sfo-plass",
+   "monster": "[Mm]edisin",
+   "eksempler": [
+    "Avtale om å medisinere barn i barnehage, grunnskole og SFO",
+    "Avtale og instruks for medisinering i skoler/SFO/barnehager",
+    "Avtale om medisinering av barn i barnehage/sfo/skule",
+    "Samtykke til å oppbevare og gje medisin - Barnehage/skule/SFO (kortvarig bruk)"
+   ],
+   "antall": 7,
+   "riktig_mal": [],
+   "begrunnelse": "Avtaler om medisinering i barnehage, skole og SFO er et driftsskjema, ikke SFO-plass."
+  },
+  {
+   "klynge": "k:sfo-plass",
+   "monster": "Godkjenning av barnehagar, skular",
+   "eksempler": [
+    "Godkjenning av barnehagar, skular og SFO – Meldeskjema",
+    "Godkjenning av barnehagar, skular og skulefritidsordningar (trinn 1) - Søknad (KF-842)",
+    "Godkjenning av barnehagar, skular og skulefritidsordningar (trinn 2) - Søknad (KF-843)"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "mhv-skole-bhg"
+   ],
+   "begrunnelse": "Godkjenning etter forskrift om miljø og helse i barnehager, skoler og SFO."
+  },
+  {
+   "klynge": "k:sfo-plass",
+   "monster": "betalingsreduksjon",
+   "eksempler": [
+    "Søknad om betalingsreduksjon i SFO på økonomisk grunnlag"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "skole-sfo-betaling"
+   ],
+   "begrunnelse": "Søknad om redusert betaling i SFO."
+  },
+  {
+   "klynge": "k:sfo-plass",
+   "monster": "[Ll]okal forskrift|[Hh]øyring|[Kk]valitetsplan|[Tt]idsskjema|Hva koster|ringevikar|[Rr]egistrering av personell|videreutdanning for ansatte|[Ll]øyve til henting",
+   "eksempler": [
+    "Hva koster SFO-plass?",
+    "Kvalitetsplan for skolefritidsordningen (SFO)",
+    "Lokal forskrift om skulefritidsordning i Ulvik herad",
+    "Løyve til henting på SFO"
+   ],
+   "antall": 10,
+   "riktig_mal": [],
+   "begrunnelse": "Forskrifter, høringer, planer, prisinformasjon, vikar- og personellregistrering og hentefullmakter er ikke søknader om SFO-plass."
+  },
+  {
+   "klynge": "k:sfo-redusert-betaling",
+   "monster": "[Bb]arnehage",
+   "eksempler": [
+    "Søknad om redusert foreldrebetaling i barnehage og SFO",
+    "Redusert foreldrebetaling i barnehage / SFO - søknad (KF-630)",
+    "Redusert foreldrebetaling i barnehage/SFO",
+    "Søknad om redusert foreldrebetaling i barnehage / SFO"
+   ],
+   "antall": 27,
+   "riktig_mal": [
+    "skole-sfo-betaling",
+    "bhg-redusert-betaling"
+   ],
+   "begrunnelse": "Felles skjema for barnehage og SFO må også ha bhg-redusert-betaling (og bhg-gratis-kjernetid når kjernetid nevnes). Søskenmoderasjon i barnehage og SFO er en egen vurdering."
+  },
+  {
+   "klynge": "k:sfo-redusert-betaling",
+   "monster": "[Nn]æringsfond",
+   "eksempler": [
+    "Næringsfondet - anmodning om utbetaling"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Næringsfondet hører ikke til SFO; feil klynge."
+  },
+  {
+   "klynge": "k:skole-fravaer-vitnemal",
+   "monster": "[Ss]ykefravær|[Ss]jukefråvær|korttidsfravær|AFP|[Ss]ykt barn|[Tt]imeregistrering|[Ii]nternpost|ulønnet permisjon",
+   "eksempler": [
+    "Timeregistrering og fraværsliste (KF-711)",
+    "Fravær med AFP / UFP",
+    "Fravær vedrørende barn (sykt barn, syk barnepasser)",
+    "Internpost i forbindelse med sykefravær"
+   ],
+   "antall": 10,
+   "riktig_mal": [],
+   "begrunnelse": "Sykefravær, AFP, permisjon og timelister for ansatte er personalskjema."
+  },
+  {
+   "klynge": "k:skole-fravaer-vitnemal",
+   "monster": "[Ss]kolefraværsteam|hindre skulefråvær|felles forståing",
+   "eksempler": [
+    "Henvendelse til Skolefraværsteamet",
+    "Plan for å hindre skulefråvær",
+    "Samtykke til vurdering hos Skolefraværsteamet",
+    "Skulefråvær, felles forståing"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Oppfølging av skolefravær (fraværsteam, planer) gjelder ikke føring av fravær på vitnemålet; ingen master for dette."
+  },
+  {
+   "klynge": "k:skole-fravaer-vitnemal",
+   "monster": "[Uu]tskriving|utover 14 dagar",
+   "eksempler": [
+    "Skole utskriving fra skolen (fravær over 2 uker)",
+    "Skule - Søknad om fråvær utover 14 dagar/10 skuledagar",
+    "Utskriving ved fravær utover 10 skoledager"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "skole-permisjon"
+   ],
+   "begrunnelse": "Utskriving eller fri ved lengre fravær gjelder permisjon eller utmelding, ikke vitnemålet."
+  },
+  {
+   "klynge": "k:skole-fravaer-vitnemal",
+   "monster": "deltakar opplæring og integrering",
+   "eksempler": [
+    "Fråværsskjema - deltakar opplæring og integrering"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "int-intro"
+   ],
+   "begrunnelse": "Fraværsskjema for deltakere i introduksjonsprogram eller norskopplæring (integreringsloven)."
+  },
+  {
+   "klynge": "k:skole-fritak-livssyn",
+   "monster": "Kultur, idrett og fritid",
+   "eksempler": [
+    "Kultur, idrett og fritid Kulturtilbud, frivilligsentralen, idrett, livssyn, foreninger, stipend, tilskudd, utleie av lokaler"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "En menyside for kultur og fritid, ikke et skjema om fritak."
+  },
+  {
+   "klynge": "k:skole-fritak-vurdering",
+   "monster": "nasjonale prøver|kartleggingsprøver",
+   "eksempler": [
+    "Fritak i nasjonale prøver og/eller kartleggingsprøver",
+    "IKKE I BRUK Svar på førehandsvarsel om fritak på nasjonale prøver og obligatoriske kartleggingsprøver",
+    "Samtykke om fritak av gjennomføring av nasjonale prøver",
+    "Samtykke til fritak fra nasjonale prøver"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "ny: Fritak fra nasjonale prøver og kartleggingsprøver (lovpålagt; master mangler)"
+   ],
+   "begrunnelse": "Fritak fra nasjonale prøver og kartleggingsprøver er ikke fritak fra vurdering med karakter. Samleskjemaet hos Stad har i tillegg riktige mål."
+  },
+  {
+   "klynge": "k:skole-innmelding",
+   "monster": "Finse skulehus|[Uu]tdanningsprakis",
+   "eksempler": [
+    "Finse skulehus - innmelding av manglar, feil eller skade",
+    "Utdanningsprakis - innmelding av elevere/studenter"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Innmelding av skader på et skolehus og innmelding av praksisstudenter er ikke innskriving av elever."
+  },
+  {
+   "klynge": "k:skole-innmelding",
+   "monster": "hjemmet",
+   "eksempler": [
+    "Innmelding privat grunnskoleopplæring i hjemmet"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "skole-heimeopplaering"
+   ],
+   "begrunnelse": "Melding om privat opplæring i hjemmet har en egen master (§ 22-5)."
+  },
+  {
+   "klynge": "k:skole-permisjon",
+   "monster": "ansatte",
+   "eksempler": [
+    "Permisjonssøknad for ansatte i skolen"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Permisjonssøknad for ansatte er et personalskjema."
+  },
+  {
+   "klynge": "k:skole-permisjon",
+   "monster": "[Vv]oksenopplæring|[Ii]ntroduksjonsprogram|norskopplæring|integrering|deltakar|[Ii]nkluderingsenheten",
+   "eksempler": [
+    "Inkluderingsenheten - Søknad om inntak, fritak, prøver og permisjon, voksenopplæringen",
+    "Permisjonssøknad - deltakar opplæring og integrering",
+    "Permisjonssøknad voksenopplæring",
+    "Søknad om permisjon - Voksenopplæring og introduksjonsprogrammet"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "int-intro",
+    "int-norsk",
+    "skole-voksne"
+   ],
+   "begrunnelse": "Permisjon fra introduksjonsprogram, norskopplæring eller voksenopplæring er ikke elevpermisjon fra grunnskolen (§ 2-2). Velg målet ut fra ordningen som er nevnt."
+  },
+  {
+   "klynge": "k:skole-permisjon",
+   "monster": "[Ll]okal forskrift",
+   "eksempler": [
+    "Lokal forskrift om permisjon frå opplæringa i Ulvik herad"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "En lokal forskrift, ikke et skjema."
+  },
+  {
+   "klynge": "k:skole-sarskilt-sprakopplaring",
+   "monster": "morsmålsopplæring",
+   "eksempler": [
+    "Søknad om tilskudd til morsmålsopplæring"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Et tilskudd til morsmålsopplæring er ikke vedtak om særskilt språkopplæring; trolig en frivillig ordning."
+  },
+  {
+   "klynge": "k:skole-skolemiljo",
+   "monster": "Statsforvalteren",
+   "eksempler": [
+    "Melde fra om mobbing eller dårlig skolemiljø - Statsforvalteren"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Melding til Statsforvalteren er den statlige håndhevingsordningen, ikke kommunens aktivitetsplikt."
+  },
+  {
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "monster": "(PPT|PP-tjenesten).*voksenopplæring|voksenopplæring.*(PPT|PP-tjenesten)|EK0101",
+   "eksempler": [
+    "Henvisning til PPT (melding fra barnehage, grunnskole og voksenopplæring) – EK0101",
+    "Samtykke til tverrfaglig samhandling i forbindelse med henvisning til PP-tjenesten fra Skien kommunale voksenopplæring"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "skole-ppt"
+   ],
+   "begrunnelse": "Henvisning eller samtykke til PPT fra voksenopplæringen gjelder PPT. Regelen «voksenopplæring → skole-voksne» fanger dem feil."
+  },
+  {
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "monster": "Innsyn i egen dokumentasjon|PPT-sikker digital post|Spør oss",
+   "eksempler": [
+    "Innsyn i egen dokumentasjon fra skole, PPT, barnevern etc",
+    "OU - PPT - Spør oss",
+    "PPT-sikker digital post"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Generell innsynsbegjæring, sikker post og kontaktskjema er ikke saker om sakkyndig vurdering."
+  },
+  {
+   "klynge": "k:skoleskyss",
+   "monster": "[Ll]edsager|[Rr]eisefølge",
+   "eksempler": [
+    "Reisefølge/ledsager ved skoleskyss",
+    "Søknad om ledsager ved skoleskyss"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "skole-reisefolge"
+   ],
+   "begrunnelse": "Reisefølge og ledsager har en egen master (§ 4-2, § 28-7 andre ledd)."
+  },
+  {
+   "klynge": "k:skoleskyss",
+   "monster": "[Ff]lyktninger|[Ff]ullmakt skyssgodtgjøring",
+   "eksempler": [
+    "Bistand til flyktninger: Registrering av husrom og skysstjenester",
+    "Fullmakt skyssgodtgjøring/erstatning for tapt inntekt"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Registrering av husrom og skyss for flyktninger og fullmakt om skyssgodtgjøring/tapt inntekt gjelder ikke skoleskyss. Husrom kan være tl-utleie-bosetting."
+  },
+  {
+   "klynge": "k:skolestart-utsatt-tidlig",
+   "monster": "Informasjonsskjema om barnet|[Ss]kolestartundersøkelse",
+   "eksempler": [
+    "Informasjonsskjema om barnet før skolestart",
+    "Skolestartundersøkelse"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Overføringsinformasjon og undersøkelse før skolestart er ikke søknad om utsatt eller tidlig skolestart."
+  },
+  {
+   "klynge": "k:voksen-grunnskole",
+   "monster": "[Nn]orsk|samfunnskunnskap|Lingu",
+   "eksempler": [
+    "Horten kommunale voksenopplæring - søknad om norskkurs",
+    "Norsk med samfunnskunnskap eller forberedende opplæring for voksne (FOV)",
+    "Påmelding til digital opplæring i norsk ved Luster vaksenopplæring",
+    "Søknadsskjema for Lingu-kursprogram for voksenopplæring"
+   ],
+   "antall": 15,
+   "riktig_mal": [
+    "int-norsk"
+   ],
+   "begrunnelse": "Norskkurs, norsk og samfunnskunnskap er opplæring etter integreringsloven, ikke grunnskole for voksne. Fritak fra plikt til norsk/samfunnskunnskap er int-fritak; samleskjema «norskkurs eller grunnskoleopplæring» skal ha både int-norsk og skole-voksne."
+  },
+  {
+   "klynge": "k:voksen-grunnskole",
+   "monster": "[Vv]ikarliste",
+   "eksempler": [
+    "Vikarliste for barneskular, ungdomsskular og vaksenopplæringa"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "En vikarliste for ansatte."
+  },
+  {
+   "klynge": "k:voksen-grunnskole",
+   "monster": "Melding til PPT",
+   "eksempler": [
+    "Melding til PPT - førebuande opplæring for vaksne"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "skole-ppt",
+    "skole-voksne"
+   ],
+   "begrunnelse": "Melding til PPT om voksne gjelder sakkyndig vurdering."
+  },
+  {
+   "klynge": "k:barnehage-miljo",
+   "monster": "[Vv]arsling til barnehageeigar|[Rr]egistrering av systemsak",
+   "eksempler": [
+    "Registrering av systemsak - Kap. 8 - Trygt og godt barnehagemiljø",
+    "Varsling til barnehageeigar om psykososialt miljø i barnehagen"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Interne varsler og registreringsskjema for ansatte og styrer etter bhl. §§ 42–43. Siden til Sande bekrefter at varselet fylles ut av styrer eller ansatte."
+  },
+  {
+   "klynge": "k:skole-skolemiljo",
+   "monster": "[Rr]egistrering av systemsak|[Vv]arsling til skoleeier",
+   "eksempler": [
+    "Registrering av systemsak - Kap. 12 - Trygt og godt skolemiljø",
+    "Varsling til skoleeier om skolemiljø"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Interne skjema for ansatte og rektor (registrering, varsel til skoleeier), ikke meldinger fra elev eller foreldre."
+  }
+ ],
+ "klynger_tvilsomme": [
+  {
+   "klynge": "k:barnehage-tilskudd-private",
+   "begrunnelse": "Bare «Private barnehager - søknad om tilskudd» (1 av 7) er det lovpålagte driftstilskuddet. Resten er lokale eller statlige øremerkede tilskudd (bemanning, språk, flyktninger, videreutdanning). Klyngetildelingen bør erstattes med regler per navn."
+  },
+  {
+   "klynge": "k:barnehage-plass",
+   "begrunnelse": "En stor restklynge (230): omtrent en tredjedel er ikke barnehageplass (PPT, tilsyn, godkjenning, høringer, ansattskjema, driftssamtykker, skader). Klyngetildelingen bør bare gjelde navn med plass, søk, opptak, endring, oppsigelse, permisjon, overflytting, helseerklæring eller sommerbarnehage."
+  },
+  {
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "begrunnelse": "Over halvparten av navnene gjelder individuelt tilrettelagt barnehagetilbud etter bhl. § 37 (bhg-tilrettelegging), ikke spesialpedagogisk hjelp etter § 31."
+  },
+  {
+   "klynge": "t:barnehage-arsrapport",
+   "begrunnelse": "«Årsrapport barnehage» kan være barnehagens rapport til barnehagemyndigheten, eller en årsrapport om tilrettelegging eller spesialpedagogisk hjelp. Siden kunne ikke leses, så bhg-tilsyn er ikke bekreftet."
+  },
+  {
+   "klynge": "t:barnehage-pedagogisk-rapport",
+   "begrunnelse": "Pedagogisk rapport er vedlegg til henvisning til PPT. Samme navn i ppt-klyngen har skole-ppt; tildelingen bør samordnes til skole-ppt eller til både bhg-spesped og skole-ppt."
+  },
+  {
+   "klynge": "t:fritak-opplaering",
+   "begrunnelse": "«Melding om fritak frå opplæring» kan være fritak av livssynsgrunner (§ 14-6) eller fritak fra sidemål eller fremmedspråk (skole-fritak-opplaering). Det er ikke avgjort."
+  },
+  {
+   "klynge": "k:skoleskyss",
+   "begrunnelse": "Navn med avstand, delt bosted eller funksjonshemming gjelder skyss som etter opplæringslova er fylkeskommunens ansvar (kommunen tar ofte imot søknaden), mens masteren gjelder farlig eller vanskelig skolevei. Grensetilfelle, ikke rettet her."
+  },
+  {
+   "klynge": "k:skole-bytte",
+   "begrunnelse": "Skoleplass ved ressurs- og forsterkede avdelinger (ATO, Nes ressursavdeling, Furulunden Pluss) er plasseringssaker som bygger på vedtak om individuelt tilrettelagt opplæring; de kan trenge skole-ito i tillegg."
+  }
+ ]
+}

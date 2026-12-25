@@ -172,12 +172,95 @@ public class KommunemasterTests(EmbeddedPostgresFixture fixture)
         Assert.Contains(kommunens!.Tjenester, t => t.MasterId == master.Id && t.TjenesteId == inst.Id);
     }
 
+    /// <summary>
+    /// [Ny, skjemarunden, docs/41 §5] Instansmodusen: ventende forslag fra regelen blir «Erstattet» når koblingen lages direkte; et forslag et
+    /// menneske har avvist, gir ingen kobling og står urørt; et erstattet forslag venter på nytt i forslagsmodus; et forslag regelen ikke lenger
+    /// gir, trekkes (Erstattet, ikke Avvist). En kommune med et avvik og skjema får én instans per master, eid av kommunen.
+    /// </summary>
+    [Fact]
+    public async Task Instansmodusen_rydder_forslag_og_gir_en_instans_per_master_og_kommune()
+    {
+        var sfx = Guid.NewGuid().ToString("N")[..8];
+        var fasit = Liten(sfx);
+        await using var db = fixture.NyDbContext();
+        var kommune = new Virksomhet
+        {
+            Id = Guid.NewGuid(), Navn = "TEST KOMMUNE " + sfx, Organisasjonsnummer = "8" + sfx, Kommunenummer = "L" + sfx[..3], Forvaltningsniva = "kommune",
+            OpprettetTidspunkt = DateTimeOffset.UtcNow,
+        };
+        db.Virksomheter.Add(kommune);
+        var plass = new TjenesteEntitet { Id = Guid.NewGuid(), VirksomhetId = kommune.Id, Tittel = "Plassholder", Status = "utkast", OpprettetAv = "test", Kanaler = [], Sprak = [] };
+        db.Tjenester.Add(plass);
+        HandlingEntitet Ny(string navn) => new() { Id = Guid.NewGuid(), TjenesteId = plass.Id, Navn = navn, Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        var (h1, h2, h3) = (Ny("Søknad a"), Ny("Søknad b"), Ny("Endring a"));
+        db.Handlinger.AddRange(h1, h2, h3);
+        await db.SaveChangesAsync();
+        var skjema = new List<KommuneSkjemapost>
+        {
+            new(h1.Id, "Søknad a", null, kommune.Id, $"k:a-{sfx}"), new(h2.Id, "Søknad b", null, kommune.Id, $"k:b-{sfx}"),
+            new(h3.Id, "Endring a", null, kommune.Id, $"k:a-{sfx}"),
+        };
+        await new KommunemasterTjeneste(db).MastereAsync(fasit, true, "test");
+        db.ChangeTracker.Clear();
+        var master = await db.Tjenester.AsNoTracking().SingleAsync(t => t.OppdagelsesKilde == KommunemasterTjeneste.Kildeprefiks + $"m1-{sfx}");
+
+        // Avviket kommer først og lager instansen.
+        var avvik = new KommuneAvvikFil("test2-" + sfx,
+            [new KommuneAvvikPost("a1", null, kommune.Organisasjonsnummer, $"m1-{sfx}", "egne_vilkår", "Egne vilkår", null, null, null, null, null)]);
+        var a = await new KommunemasterTjeneste(db).AvvikAsync(fasit, avvik, true, "test");
+        Assert.Equal(1, a.NyeInstanser);
+
+        // Forslagsmodus: tre forslag. Et menneske avviser forslaget for h2.
+        db.ChangeTracker.Clear();
+        Assert.Equal(3, (await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, false, "under", true, "test")).NyeForslag);
+        db.ChangeTracker.Clear();
+        var avvist = await db.HandlingMasterforslag.SingleAsync(f => f.HandlingId == h2.Id);
+        avvist.Status = "Avvist";
+        avvist.BehandletAv = "menneske";
+        await db.SaveChangesAsync();
+
+        // Instansmodus: h1 og h3 kobles til den samme instansen avviket laget; forslagene deres erstattes; h2 kobles ikke.
+        db.ChangeTracker.Clear();
+        var direkte = await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, true, "over", true, "test");
+        Assert.Equal(0, direkte.NyeInstanser);
+        Assert.Equal(2, direkte.NyeKoblinger);
+        Assert.Equal(2, direkte.ForslagErstattet);
+        Assert.Equal(1, direkte.AvvistAvMenneske);
+        Assert.Equal(1, direkte.KommunerMedInstans);
+        db.ChangeTracker.Clear();
+        var inst = await db.Tjenester.AsNoTracking().SingleAsync(t => t.MasterTjenesteId == master.Id && t.Entitetsstatus == "gjeldende");
+        Assert.Equal(kommune.Id, inst.VirksomhetId);
+        Assert.Equal(1, await db.TjenesteAvvik.CountAsync(x => x.TjenesteId == inst.Id));
+        Assert.Equal(2, await db.HandlingTjenester.CountAsync(x => x.TjenesteId == inst.Id && (x.HandlingId == h1.Id || x.HandlingId == h3.Id)));
+        Assert.False(await db.HandlingTjenester.AnyAsync(x => x.HandlingId == h2.Id));
+        Assert.Equal("Avvist", (await db.HandlingMasterforslag.SingleAsync(f => f.HandlingId == h2.Id)).Status);
+        Assert.All(await db.HandlingMasterforslag.Where(f => f.HandlingId == h1.Id || f.HandlingId == h3.Id).ToListAsync(),
+            f => { Assert.Equal("Erstattet", f.Status); Assert.Null(f.BehandletAv); });
+
+        // Forslagsmodus igjen: de erstattede venter på nytt; det avviste røres ikke.
+        db.ChangeTracker.Clear();
+        var igjen = await new KommunemasterTjeneste(db).InstanserAsync(fasit, skjema, false, "under", true, "test");
+        Assert.Equal(2, igjen.ForslagGjenapnet);
+        Assert.Equal(0, igjen.NyeForslag);
+        db.ChangeTracker.Clear();
+        Assert.Equal("Avvist", (await db.HandlingMasterforslag.SingleAsync(f => f.HandlingId == h2.Id)).Status);
+
+        // Regelen gir ikke lenger h3 (klyngen er ikke plassert): forslaget trekkes, men avvises ikke.
+        db.ChangeTracker.Clear();
+        var flyttet = skjema.Select(s => s.HandlingId == h3.Id ? s with { KlyngeId = $"k:ingen-{sfx}" } : s).ToList();
+        var trukket = await new KommunemasterTjeneste(db).InstanserAsync(fasit, flyttet, false, "under", true, "test");
+        Assert.Equal(1, trukket.ForslagTrukket);
+        db.ChangeTracker.Clear();
+        Assert.Equal("Erstattet", (await db.HandlingMasterforslag.SingleAsync(f => f.HandlingId == h3.Id)).Status);
+        Assert.False(await db.HandlingMasterforslag.AnyAsync(f => (f.HandlingId == h1.Id || f.HandlingId == h2.Id || f.HandlingId == h3.Id) && f.Status == "Avvist" && f.BehandletAv == null));
+    }
+
     [Fact]
     public void Presisjonsporten_slipper_bare_maalinger_over_terskelen_gjennom()
     {
         Assert.False(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "finnes-ikke").Ok);
-        // Målingen 2026-12-24 (51/60, nedre grense 0,74) er under terskelen.
-        Assert.False(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "kommunemaster-skjemakobling").Ok);
+        // [Skjemarunden] Den uavhengige målingen etter skjemarunden (115/120, nedre grense 0,91) er over terskelen; den første (51/60) var under.
+        Assert.True(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "kommunemaster-skjemakobling").Ok);
         Assert.Equal("egne_vilkar", KommunemasterTjeneste.NormaliserType("egne_vilkår"));
         Assert.Null(KommunemasterTjeneste.NormaliserType("noe annet"));
     }

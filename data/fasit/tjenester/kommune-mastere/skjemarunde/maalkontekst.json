@@ -1,0 +1,2165 @@
+{
+ "bhg-plass": {
+  "tittel": "Barnehageplass",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Sikre at barn under skolealder får et barnehagetilbud i kommunen de bor i.",
+  "resultat": "Plass i barnehage fra august (eller innen fødselsmåneden), endring og oppsigelse.",
+  "hjemmel": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak",
+  "malgruppe": [
+   "Foreldre til barn 1–5 år"
+  ]
+ },
+ "bhg-redusert-betaling": {
+  "tittel": "Redusert foreldrebetaling ved lav inntekt",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Gjøre barnehage økonomisk tilgjengelig for familier med lav inntekt.",
+  "resultat": "Lavere foreldrebetaling (maks 6 % av inntekten).",
+  "hjemmel": "bhl § 20; forskrift om foreldrebetaling i barnehager § 3b",
+  "malgruppe": [
+   "Foreldre med lav inntekt"
+  ]
+ },
+ "bhg-gratis-kjernetid": {
+  "tittel": "Gratis kjernetid i barnehage",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Øke barnehagedeltakelsen blant barn i familier med lav inntekt.",
+  "resultat": "20 timer gratis per uke for 2–5-åringer.",
+  "hjemmel": "forskrift om foreldrebetaling i barnehager § 3c, § 3d",
+  "malgruppe": [
+   "Foreldre med lav inntekt"
+  ]
+ },
+ "bhg-spesped": {
+  "tittel": "Spesialpedagogisk hjelp",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Gi barn under skolealder med særlige behov hjelp til utvikling og læring.",
+  "resultat": "Enkeltvedtak om spesialpedagogisk hjelp.",
+  "hjemmel": "bhl § 31, § 34 (sakkyndig vurdering)",
+  "malgruppe": [
+   "Barn under skolealder med særlige behov"
+  ]
+ },
+ "bhg-tilrettelegging": {
+  "tittel": "Individuelt tilrettelagt barnehagetilbud",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Sikre at barn med nedsatt funksjonsevne kan nyttiggjøre seg barnehagetilbudet.",
+  "resultat": "Tilrettelegging av barnehagetilbudet.",
+  "hjemmel": "bhl § 37",
+  "malgruppe": [
+   "Barn med nedsatt funksjonsevne"
+  ]
+ },
+ "bhg-tegnsprak": {
+  "tittel": "Tegnspråkopplæring i barnehage",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Gi døve og hørselshemmede barn tegnspråkopplæring.",
+  "resultat": "Enkeltvedtak om tegnspråkopplæring.",
+  "hjemmel": "bhl § 38",
+  "malgruppe": [
+   "Barn under skolealder med tegnspråk som førstespråk eller behov"
+  ]
+ },
+ "bhg-skyss": {
+  "tittel": "Skyss til spesialpedagogisk hjelp",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Sikre at barn kommer seg til spesialpedagogisk hjelp.",
+  "resultat": "Gratis skyss, og reisefølge, tilsyn og innlosjering ved behov (bhl. § 36 andre ledd).",
+  "hjemmel": "bhl § 36",
+  "malgruppe": [
+   "Barn med rett til spesialpedagogisk hjelp"
+  ]
+ },
+ "bhg-miljo": {
+  "tittel": "Trygt og godt barnehagemiljø (aktivitetsplikt)",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Sikre at barn som opplever krenkelser får hjelp.",
+  "resultat": "Tiltak etter melding om barnehagemiljø.",
+  "hjemmel": "bhl §§ 41–43",
+  "malgruppe": [
+   "Barn i barnehage og foreldre"
+  ]
+ },
+ "bhg-etablering": {
+  "tittel": "Etableringsgodkjenning av privat barnehage",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Avgjøre om en ny privat barnehage får rett til tilskudd.",
+  "resultat": "Vedtak om etableringsgodkjenning.",
+  "hjemmel": "bhl § 14",
+  "malgruppe": [
+   "Private barnehageeiere"
+  ]
+ },
+ "bhg-driftsgodkjenning": {
+  "tittel": "Godkjenning av barnehagedriften",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Sikre at barnehager drives forsvarlig.",
+  "resultat": "Driftsgodkjenning.",
+  "hjemmel": "bhl § 14 a; forskrift om familiebarnehager",
+  "malgruppe": [
+   "Barnehageeiere"
+  ]
+ },
+ "bhg-tilskudd-private": {
+  "tittel": "Tilskudd til private barnehager",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Likebehandle private og kommunale barnehager.",
+  "resultat": "Driftstilskudd til private barnehager.",
+  "hjemmel": "bhl § 19 a, § 19 b, § 19 c; finansieringsforskriften § 1; forskrift om tildeling av tilskudd til private barnehager",
+  "malgruppe": [
+   "Private barnehager"
+  ]
+ },
+ "bhg-tilsyn": {
+  "tittel": "Kommunens tilsyn med barnehager",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Kontrollere at barnehagene følger loven.",
+  "resultat": "Tilsynsrapport og eventuelle pålegg.",
+  "hjemmel": "bhl § 10 første ledd, § 53",
+  "malgruppe": [
+   "Barnehageeiere"
+  ]
+ },
+ "bhg-disp-utdanning": {
+  "tittel": "Dispensasjon fra utdannings- og norskkravet",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+  "resultat": "Vedtak om dispensasjon.",
+  "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3",
+  "malgruppe": [
+   "Barnehageeiere"
+  ]
+ },
+ "bhg-disp-pedagognorm": {
+  "tittel": "Dispensasjon fra pedagognormen",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Åpne for midlertidige unntak fra pedagognormen.",
+  "resultat": "Vedtak om dispensasjon.",
+  "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2",
+  "malgruppe": [
+   "Barnehageeiere"
+  ]
+ },
+ "bhg-disp-grunnbemanning": {
+  "tittel": "Dispensasjon fra grunnbemanningen",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Åpne for midlertidige unntak fra bemanningsnormen.",
+  "resultat": "Vedtak om dispensasjon.",
+  "hjemmel": "bhl § 26 tredje ledd",
+  "malgruppe": [
+   "Barnehageeiere"
+  ]
+ },
+ "skole-plass": {
+  "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Oppfylle retten og plikten til grunnskoleopplæring på nærskolen.",
+  "resultat": "Vedtak om skoleplass.",
+  "hjemmel": "opplæringslova § 2-1, § 2-6",
+  "malgruppe": [
+   "Barn 6–16 år og foreldre"
+  ]
+ },
+ "skole-skolestart": {
+  "tittel": "Utsatt eller tidlig skolestart",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Tilpasse skolestarten til barnets utvikling.",
+  "resultat": "Vedtak om utsatt eller tidlig skolestart.",
+  "hjemmel": "opplæringslova § 2-4",
+  "malgruppe": [
+   "Foreldre til barn ved skolestart"
+  ]
+ },
+ "skole-permisjon": {
+  "tittel": "Permisjon fra opplæringen",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+  "resultat": "Vedtak om permisjon.",
+  "hjemmel": "opplæringslova § 2-2 fjerde ledd",
+  "malgruppe": [
+   "Elever og foreldre"
+  ]
+ },
+ "skole-ito": {
+  "tittel": "Individuelt tilrettelagt opplæring (spesialundervisning)",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever som ikke får tilfredsstillende utbytte, tilrettelagt opplæring.",
+  "resultat": "Enkeltvedtak om individuelt tilrettelagt opplæring.",
+  "hjemmel": "opplæringslova § 11-6, § 11-7",
+  "malgruppe": [
+   "Elever med særlige behov"
+  ]
+ },
+ "skole-ppt": {
+  "tittel": "Pedagogisk-psykologisk tjeneste (sakkyndig vurdering)",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Utrede barn og elever og hjelpe skoler og barnehager.",
+  "resultat": "Sakkyndig vurdering og råd.",
+  "hjemmel": "opplæringslova § 11-13, § 11-7, § 11-8; bhl § 33",
+  "malgruppe": [
+   "Barn, elever og foreldre"
+  ]
+ },
+ "skole-sprak": {
+  "tittel": "Særskilt språkopplæring",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever med annet morsmål norsk god nok til vanlig opplæring.",
+  "resultat": "Vedtak om særskilt språkopplæring.",
+  "hjemmel": "opplæringslova § 3-6",
+  "malgruppe": [
+   "Elever med annet morsmål enn norsk og samisk"
+  ]
+ },
+ "skole-samisk": {
+  "tittel": "Opplæring i og på samisk",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Ivareta samiske elevers rett til samisk opplæring.",
+  "resultat": "Opplæring i samisk.",
+  "hjemmel": "opplæringslova § 3-2",
+  "malgruppe": [
+   "Samiske elever"
+  ]
+ },
+ "skole-kvensk": {
+  "tittel": "Opplæring i kvensk/norskfinsk",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Ivareta retten til kvensk opplæring i Troms og Finnmark.",
+  "resultat": "Opplæring i kvensk.",
+  "hjemmel": "opplæringslova § 3-3",
+  "malgruppe": [
+   "Elever med kvensk-finsk bakgrunn i Troms og Finnmark"
+  ]
+ },
+ "skole-tegnsprak": {
+  "tittel": "Opplæring i og på tegnspråk (grunnskole)",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever med tegnspråk som førstespråk opplæring på tegnspråk.",
+  "resultat": "Vedtak om tegnspråkopplæring.",
+  "hjemmel": "opplæringslova § 3-4",
+  "malgruppe": [
+   "Døve og hørselshemmede elever"
+  ]
+ },
+ "skole-skyss": {
+  "tittel": "Skoleskyss (farlig eller vanskelig skolevei)",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Sikre trygg skolevei.",
+  "resultat": "Vedtak om skyss eller reisegodtgjøring.",
+  "hjemmel": "opplæringslova § 28-7 første ledd (delt ansvar med fylkeskommunen)",
+  "malgruppe": [
+   "Grunnskoleelever"
+  ]
+ },
+ "skole-sfo": {
+  "tittel": "Skolefritidsordning (SFO)",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi omsorg og tilsyn før og etter skoletid.",
+  "resultat": "Plass i SFO.",
+  "hjemmel": "opplæringslova § 4-5",
+  "malgruppe": [
+   "Elever 1.–4. trinn og elever med særlige behov 1.–7. trinn"
+  ]
+ },
+ "skole-sfo-betaling": {
+  "tittel": "Redusert foreldrebetaling og gratis SFO",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gjøre SFO tilgjengelig uavhengig av inntekt.",
+  "resultat": "Redusert pris eller gratis timer.",
+  "hjemmel": "opplæringsforskrifta § 2-3, § 2-4; opplæringslova § 4-5 andre ledd",
+  "malgruppe": [
+   "Foreldre med lav inntekt; elever på 1.–2. trinn"
+  ]
+ },
+ "skole-leksehjelp": {
+  "tittel": "Gratis leksehjelp",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever hjelp med skolearbeid.",
+  "resultat": "Tilbud om leksehjelp.",
+  "hjemmel": "opplæringslova § 4-4",
+  "malgruppe": [
+   "Grunnskoleelever"
+  ]
+ },
+ "skole-kulturskole": {
+  "tittel": "Kulturskole",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi barn og unge opplæring i kunst- og kulturfag.",
+  "resultat": "Plass i kulturskolen.",
+  "hjemmel": "opplæringslova § 26-1",
+  "malgruppe": [
+   "Barn og unge"
+  ]
+ },
+ "skole-voksne": {
+  "tittel": "Grunnskole og forberedende opplæring for voksne",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi voksne uten fullført grunnskole forberedende opplæring.",
+  "resultat": "Vedtak om opplæring.",
+  "hjemmel": "opplæringslova § 18-2, § 28-1 første ledd",
+  "malgruppe": [
+   "Voksne som trenger førebuande opplæring i fag eller grunnleggjande ferdigheiter"
+  ]
+ },
+ "skole-skolemiljo": {
+  "tittel": "Trygt og godt skolemiljø (aktivitetsplikt)",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Sikre at elever som ikke har det trygt, får hjelp.",
+  "resultat": "Tiltak etter melding om skolemiljø.",
+  "hjemmel": "opplæringslova § 12-4",
+  "malgruppe": [
+   "Elever og foreldre"
+  ]
+ },
+ "skole-fritak-livssyn": {
+  "tittel": "Fritak fra aktiviteter i opplæringen",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Ivareta foreldres rett til fritak av livssynsgrunner.",
+  "resultat": "Fritak etter skriftlig melding.",
+  "hjemmel": "opplæringslova § 14-6",
+  "malgruppe": [
+   "Foreldre og elever"
+  ]
+ },
+ "skole-fritak-vurdering": {
+  "tittel": "Fritak fra vurdering med karakter",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Unnta elever med særlige behov fra karaktervurdering.",
+  "resultat": "Vedtak om fritak.",
+  "hjemmel": "opplæringsforskrifta § 9-19, § 9-20, § 9-21, § 9-23, § 9-24",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-eksamen-tilrettelegging": {
+  "tittel": "Særskilt tilrettelegging av eksamen",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever med særlige behov likeverdig eksamen.",
+  "resultat": "Vedtak om tilrettelegging.",
+  "hjemmel": "opplæringsforskrifta § 9-34",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-fravaer": {
+  "tittel": "Fravær som ikke føres på vitnemålet",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Unnta dokumentert fravær fra vitnemålet.",
+  "resultat": "Vedtak om at fravær ikke føres.",
+  "hjemmel": "opplæringsforskrifta § 9-44 tredje ledd",
+  "malgruppe": [
+   "Elever i ungdomsskolen"
+  ]
+ },
+ "skole-heimeopplaering": {
+  "tittel": "Privat grunnskoleopplæring i hjemmet",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Føre kontroll med hjemmeundervisning.",
+  "resultat": "Mottak av melding og tilsyn.",
+  "hjemmel": "opplæringslova § 22-5",
+  "malgruppe": [
+   "Foreldre"
+  ]
+ },
+ "skole-forsikring": {
+  "tittel": "Ulykkesforsikring for elever",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Sikre elever ved ulykker.",
+  "resultat": "Forsikringsdekning.",
+  "hjemmel": "opplæringslova § 28-8",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "ho-hjemmesykepleie": {
+  "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi nødvendig helsehjelp i hjemmet.",
+  "resultat": "Vedtak om hjemmesykepleie.",
+  "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd",
+  "malgruppe": [
+   "Personer som oppholder seg i kommunen"
+  ]
+ },
+ "ho-praktisk-bistand": {
+  "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi hjelp til daglige gjøremål.",
+  "resultat": "Vedtak om praktisk bistand.",
+  "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav b; forskrift om egenandel § 8–§ 10",
+  "malgruppe": [
+   "Personer med behov for bistand"
+  ]
+ },
+ "ho-bpa": {
+  "tittel": "Brukerstyrt personlig assistanse (BPA)",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi brukeren styring over egen praktisk bistand.",
+  "resultat": "Vedtak om BPA.",
+  "hjemmel": "hol § 3-8; pbrl § 2-1d",
+  "malgruppe": [
+   "Personer under 67 år med stort behov for bistand"
+  ]
+ },
+ "ho-stottekontakt": {
+  "tittel": "Støttekontakt",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi personer en meningsfull fritid.",
+  "resultat": "Vedtak om støttekontakt.",
+  "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav b",
+  "malgruppe": [
+   "Personer med behov for bistand i fritiden"
+  ]
+ },
+ "ho-avlastning": {
+  "tittel": "Avlastning",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi pårørende med særlig tyngende omsorgsarbeid fri.",
+  "resultat": "Vedtak om avlastning.",
+  "hjemmel": "hol § 3-6 første ledd nr. 2; pbrl § 2-8",
+  "malgruppe": [
+   "Pårørende med tyngende omsorgsarbeid"
+  ]
+ },
+ "ho-omsorgsstonad": {
+  "tittel": "Omsorgsstønad",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi godtgjøring for særlig tyngende omsorgsarbeid.",
+  "resultat": "Vedtak om omsorgsstønad.",
+  "hjemmel": "hol § 3-6 første ledd nr. 3; pbrl § 2-8",
+  "malgruppe": [
+   "Pårørende med tyngende omsorgsarbeid"
+  ]
+ },
+ "ho-parorende-veiledning": {
+  "tittel": "Opplæring og veiledning til pårørende",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Støtte pårørende med tyngende omsorgsarbeid.",
+  "resultat": "Opplæring og veiledning.",
+  "hjemmel": "hol § 3-6 første ledd nr. 1",
+  "malgruppe": [
+   "Pårørende"
+  ]
+ },
+ "ho-langtid": {
+  "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi plass når dette er det eneste forsvarlige tilbudet.",
+  "resultat": "Vedtak om langtidsopphold.",
+  "hjemmel": "hol § 3-2a; pbrl § 2-1e; forskrift om egenandel § 3",
+  "malgruppe": [
+   "Personer med behov for heldøgns tjenester"
+  ]
+ },
+ "ho-korttid": {
+  "tittel": "Korttidsopphold i institusjon",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi tidsbegrenset opphold for utredning, behandling eller rehabilitering.",
+  "resultat": "Vedtak om korttidsopphold.",
+  "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav c; forskrift om egenandel § 1",
+  "malgruppe": [
+   "Personer med behov for tidsbegrenset opphold"
+  ]
+ },
+ "ho-ohd": {
+  "tittel": "Øyeblikkelig hjelp døgnopphold (ØHD)",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi akutt døgnopphold i kommunen i stedet for sykehus.",
+  "resultat": "Døgnopphold.",
+  "hjemmel": "hol § 3-5 tredje ledd; forskrift om øyeblikkelig hjelp døgntilbud",
+  "malgruppe": [
+   "Pasienter med akutt behov"
+  ]
+ },
+ "ho-dagaktivitet-demens": {
+  "tittel": "Dagaktivitetstilbud for hjemmeboende med demens",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi aktivitet og avlastning for hjemmeboende med demens.",
+  "resultat": "Plass i dagaktivitetstilbud.",
+  "hjemmel": "hol § 3-2 første ledd nr. 7",
+  "malgruppe": [
+   "Hjemmeboende personer med demens"
+  ]
+ },
+ "ho-hjelpemidler": {
+  "tittel": "Korttidsutlån av tekniske hjelpemidler",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi hjelpemidler ved midlertidig behov.",
+  "resultat": "Utlån av hjelpemiddel.",
+  "hjemmel": "hol § 3-1, § 3-2 første ledd nr. 5; forskrift om habilitering, rehabilitering og koordinator § 9",
+  "malgruppe": [
+   "Personer med midlertidig funksjonsnedsettelse"
+  ]
+ },
+ "ho-rehab": {
+  "tittel": "Habilitering og rehabilitering",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi hjelp til å gjenvinne eller utvikle funksjonsevne.",
+  "resultat": "Rehabiliteringstilbud (også i hjemmet).",
+  "hjemmel": "hol § 3-1, § 3-2 første ledd nr. 5, § 3-2 andre ledd; forskrift om habilitering, rehabilitering og koordinator",
+  "malgruppe": [
+   "Personer med nedsatt funksjonsevne"
+  ]
+ },
+ "ho-psykisk-rus": {
+  "tittel": "Psykiske helse- og rustjenester",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi hjelp ved psykiske plager og rusproblemer.",
+  "resultat": "Samtaler, oppfølging og vedtak om tjenester.",
+  "hjemmel": "hol § 3-1, § 3-2 første ledd, § 3-2 andre ledd (psykolog)",
+  "malgruppe": [
+   "Barn, unge og voksne med psykiske plager eller rusproblemer"
+  ]
+ },
+ "ho-ip": {
+  "tittel": "Individuell plan",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Samordne langvarige og koordinerte tjenester.",
+  "resultat": "Individuell plan.",
+  "hjemmel": "hol § 7-1; pbrl § 2-5; sotjl § 28; forskrift om individuell plan",
+  "malgruppe": [
+   "Personer med behov for langvarige, koordinerte tjenester"
+  ]
+ },
+ "ho-koordinator": {
+  "tittel": "Koordinator",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi én fast kontaktperson ved behov for langvarige tjenester.",
+  "resultat": "Oppnevnt koordinator.",
+  "hjemmel": "hol § 7-2",
+  "malgruppe": [
+   "Personer med behov for langvarige, koordinerte tjenester"
+  ]
+ },
+ "ho-barnekoordinator": {
+  "tittel": "Barnekoordinator",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi familier med barn med alvorlig sykdom eller funksjonsnedsettelse én koordinator.",
+  "resultat": "Oppnevnt barnekoordinator.",
+  "hjemmel": "hol § 7-2 a",
+  "malgruppe": [
+   "Familier med barn med alvorlig sykdom eller funksjonsnedsettelse"
+  ]
+ },
+ "ho-helsestasjon": {
+  "tittel": "Helsestasjonstjeneste 0–5 år",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Fremme helse og forebygge sykdom hos små barn.",
+  "resultat": "Konsultasjoner, vaksiner og oppfølging.",
+  "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav b; forskrift om helsestasjons- og skolehelsetjenesten",
+  "malgruppe": [
+   "Barn 0–5 år og foreldre"
+  ]
+ },
+ "ho-skolehelse": {
+  "tittel": "Skolehelsetjeneste og helsestasjon for ungdom",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Fremme helse hos skoleelever og ungdom.",
+  "resultat": "Lavterskeltilbud i skolen og for ungdom.",
+  "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten",
+  "malgruppe": [
+   "Elever og ungdom til 20 år"
+  ]
+ },
+ "ho-svangerskap": {
+  "tittel": "Svangerskaps- og barselomsorg (jordmor)",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Følge opp gravide og nybakte foreldre.",
+  "resultat": "Svangerskapskontroller og barseloppfølging.",
+  "hjemmel": "hol § 3-2 første ledd nr. 2",
+  "malgruppe": [
+   "Gravide og foreldre"
+  ]
+ },
+ "ho-fastlege": {
+  "tittel": "Fastlegeordning",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Sikre at alle innbyggere har en fast allmennlege.",
+  "resultat": "Fastlege på liste.",
+  "hjemmel": "hol § 3-2 første ledd nr. 4; fastlegeforskriften",
+  "malgruppe": [
+   "Alle innbyggere"
+  ]
+ },
+ "ho-legevakt": {
+  "tittel": "Legevakt",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi akutt medisinsk hjelp hele døgnet.",
+  "resultat": "Legevakthjelp.",
+  "hjemmel": "hol § 3-2 første ledd nr. 3, § 3-5 første ledd; akuttmedisinforskriften § 6",
+  "malgruppe": [
+   "Alle som oppholder seg i kommunen"
+  ]
+ },
+ "ho-vaksine": {
+  "tittel": "Vaksinasjon i nasjonalt program",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Beskytte befolkningen mot smittsomme sykdommer.",
+  "resultat": "Vaksine.",
+  "hjemmel": "smittevernloven § 3-8 første ledd; forskrift om nasjonalt vaksinasjonsprogram § 2",
+  "malgruppe": [
+   "Barn, unge og risikogrupper"
+  ]
+ },
+ "ho-tuberkulose": {
+  "tittel": "Tuberkuloseundersøkelse",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Forebygge spredning av tuberkulose.",
+  "resultat": "Undersøkelse og oppfølging.",
+  "hjemmel": "tuberkuloseforskriften § 3-1, § 3-2, § 4-1, § 4-9",
+  "malgruppe": [
+   "Personer med plikt til undersøkelse (f.eks. innvandrere)"
+  ]
+ },
+ "ho-innsatte": {
+  "tittel": "Helse- og omsorgstjenester til innsatte",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi innsatte i fengsel likeverdige tjenester.",
+  "resultat": "Helsetjenester i fengselet.",
+  "hjemmel": "hol § 3-9",
+  "malgruppe": [
+   "Innsatte"
+  ]
+ },
+ "ho-omsorgsbolig": {
+  "tittel": "Omsorgsbolig",
+  "omrade": "Helse og omsorg",
+  "pliktart": "kompetanse",
+  "formal": "Gi tilrettelagt bolig til personer med omsorgsbehov.",
+  "resultat": "Leiekontrakt for omsorgsbolig.",
+  "hjemmel": "boligsosialloven § 6, § 7; hol § 3-2a (heldøgns)",
+  "malgruppe": [
+   "Personer med omsorgsbehov"
+  ]
+ },
+ "sos-okonomisk": {
+  "tittel": "Økonomisk stønad (sosialhjelp)",
+  "omrade": "Sosiale tjenester",
+  "pliktart": "plikt",
+  "formal": "Sikre livsopphold for dem som ikke kan forsørge seg selv.",
+  "resultat": "Vedtak om økonomisk stønad.",
+  "hjemmel": "sotjl § 18",
+  "malgruppe": [
+   "Personer uten midler til livsopphold"
+  ]
+ },
+ "sos-sarlige": {
+  "tittel": "Stønad i særlige tilfeller",
+  "omrade": "Sosiale tjenester",
+  "pliktart": "kompetanse",
+  "formal": "Hjelpe personer gjennom en vanskelig livssituasjon.",
+  "resultat": "Vedtak om økonomisk hjelp.",
+  "hjemmel": "sotjl § 19",
+  "malgruppe": [
+   "Personer i vanskelig livssituasjon"
+  ]
+ },
+ "sos-midlertidig-bolig": {
+  "tittel": "Midlertidig botilbud",
+  "omrade": "Sosiale tjenester",
+  "pliktart": "plikt",
+  "formal": "Sikre tak over hodet for dem som ikke klarer det selv.",
+  "resultat": "Vedtak om midlertidig botilbud.",
+  "hjemmel": "sotjl § 27",
+  "malgruppe": [
+   "Bostedsløse"
+  ]
+ },
+ "sos-kvp": {
+  "tittel": "Kvalifiseringsprogram",
+  "omrade": "Sosiale tjenester",
+  "pliktart": "plikt",
+  "formal": "Hjelpe personer med svak tilknytning til arbeidslivet i arbeid.",
+  "resultat": "Vedtak om program og kvalifiseringsstønad.",
+  "hjemmel": "sotjl § 29, § 30, § 31, § 35; forskrift om kvalifiseringsprogram",
+  "malgruppe": [
+   "Personer 18–67 år med vesentlig nedsatt arbeidsevne"
+  ]
+ },
+ "sos-radgivning": {
+  "tittel": "Opplysning, råd og veiledning (økonomisk rådgivning)",
+  "omrade": "Sosiale tjenester",
+  "pliktart": "plikt",
+  "formal": "Forebygge og løse sosiale og økonomiske problemer.",
+  "resultat": "Råd og veiledning, også gjeldsrådgivning.",
+  "hjemmel": "sotjl § 17",
+  "malgruppe": [
+   "Alle med behov"
+  ]
+ },
+ "bolig-bistand": {
+  "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+  "omrade": "Bolig",
+  "pliktart": "plikt",
+  "formal": "Hjelpe vanskeligstilte å skaffe og beholde en egnet bolig.",
+  "resultat": "Vedtak om bistand, f.eks. kommunal bolig.",
+  "hjemmel": "boligsosialloven § 6, § 7",
+  "malgruppe": [
+   "Vanskeligstilte på boligmarkedet"
+  ]
+ },
+ "bolig-startlan": {
+  "tittel": "Startlån",
+  "omrade": "Bolig",
+  "pliktart": "kompetanse",
+  "formal": "Hjelpe personer med langvarige finansieringsproblemer inn i egen bolig.",
+  "resultat": "Lån til kjøp eller refinansiering.",
+  "hjemmel": "forskrift om lån fra Husbanken §§ 5-1–5-4",
+  "malgruppe": [
+   "Personer med langvarige boligfinansieringsproblemer"
+  ]
+ },
+ "bolig-tilskudd": {
+  "tittel": "Tilskudd til etablering og tilpasning av bolig",
+  "omrade": "Bolig",
+  "pliktart": "kompetanse",
+  "formal": "Hjelpe vanskeligstilte å etablere seg eller tilpasse boligen.",
+  "resultat": "Tilskudd.",
+  "hjemmel": "Husbankens retningslinjer for tilskudd til etablering og tilpasning (ikke forskrift, utenfor korpus)",
+  "malgruppe": [
+   "Vanskeligstilte og personer med funksjonsnedsettelse"
+  ]
+ },
+ "krisesenter": {
+  "tittel": "Krisesentertilbud",
+  "omrade": "Sosiale tjenester",
+  "pliktart": "plikt",
+  "formal": "Gi beskyttelse og hjelp til personer utsatt for vold i nære relasjoner.",
+  "resultat": "Rådgivning, botilbud og oppfølging.",
+  "hjemmel": "krisesenterlova § 2, § 3",
+  "malgruppe": [
+   "Personer utsatt for vold i nære relasjoner"
+  ]
+ },
+ "bv-undersokelse": {
+  "tittel": "Bekymringsmelding og undersøkelse",
+  "omrade": "Barnevern",
+  "pliktart": "plikt",
+  "formal": "Avklare om et barn trenger tiltak fra barnevernet.",
+  "resultat": "Undersøkelse og konklusjon.",
+  "hjemmel": "bvl § 2-1, § 2-2; § 13-2 (opplysningsplikt)",
+  "malgruppe": [
+   "Barn og familier; alle som melder bekymring"
+  ]
+ },
+ "bv-hjelpetiltak": {
+  "tittel": "Hjelpetiltak fra barnevernet",
+  "omrade": "Barnevern",
+  "pliktart": "plikt",
+  "formal": "Bidra til positiv endring for barnet og familien.",
+  "resultat": "Vedtak om hjelpetiltak.",
+  "hjemmel": "bvl § 3-1",
+  "malgruppe": [
+   "Barn og familier"
+  ]
+ },
+ "bv-fosterhjem": {
+  "tittel": "Fosterhjem: godkjenning, tilsyn og oppfølging",
+  "omrade": "Barnevern",
+  "pliktart": "plikt",
+  "formal": "Sikre barn som bor i fosterhjem.",
+  "resultat": "Godkjent fosterhjem, oppfølging og tilsynsfører.",
+  "hjemmel": "bvl § 9-5, § 9-6, § 9-10; fosterhjemsforskriften § 6, § 16, § 19",
+  "malgruppe": [
+   "Fosterforeldre og barn i fosterhjem"
+  ]
+ },
+ "bv-ettervern": {
+  "tittel": "Ettervern",
+  "omrade": "Barnevern",
+  "pliktart": "plikt",
+  "formal": "Hjelpe unge voksne som har hatt barnevernstiltak.",
+  "resultat": "Vedtak om hjelpetiltak for ungdom over 18 år (enkeltvedtak).",
+  "hjemmel": "bvl § 3-6",
+  "malgruppe": [
+   "Ungdom 18–25 år"
+  ]
+ },
+ "int-intro": {
+  "tittel": "Introduksjonsprogram",
+  "omrade": "Integrering",
+  "pliktart": "plikt",
+  "formal": "Gi nyankomne flyktninger grunnleggende kvalifisering for arbeid og utdanning.",
+  "resultat": "Vedtak om program og stønad.",
+  "hjemmel": "integreringsloven § 8, § 12, § 13, § 19",
+  "malgruppe": [
+   "Flyktninger 18–55 år bosatt etter avtale"
+  ]
+ },
+ "int-norsk": {
+  "tittel": "Opplæring i norsk og samfunnskunnskap",
+  "omrade": "Integrering",
+  "pliktart": "plikt",
+  "formal": "Gi innvandrere norskferdigheter og samfunnskunnskap.",
+  "resultat": "Vedtak om opplæring.",
+  "hjemmel": "integreringsloven § 26, § 30",
+  "malgruppe": [
+   "Innvandrere 18–67 år med rett eller plikt"
+  ]
+ },
+ "int-fritak": {
+  "tittel": "Fritak fra opplæring i norsk og samfunnskunnskap",
+  "omrade": "Integrering",
+  "pliktart": "plikt",
+  "formal": "Unnta personer som har tilstrekkelige ferdigheter eller særlige grunner.",
+  "resultat": "Vedtak om fritak.",
+  "hjemmel": "integreringsloven § 29",
+  "malgruppe": [
+   "Innvandrere med plikt til opplæring"
+  ]
+ },
+ "alk-salg": {
+  "tittel": "Salgsbevilling for alkohol",
+  "omrade": "Næring og bevilling",
+  "pliktart": "plikt",
+  "formal": "Regulere salg av alkohol i butikk.",
+  "resultat": "Salgsbevilling (vanligvis for fire år).",
+  "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)",
+  "malgruppe": [
+   "Næringsdrivende"
+  ]
+ },
+ "alk-skjenk": {
+  "tittel": "Skjenkebevilling (alminnelig)",
+  "omrade": "Næring og bevilling",
+  "pliktart": "plikt",
+  "formal": "Regulere skjenking av alkohol.",
+  "resultat": "Skjenkebevilling.",
+  "hjemmel": "alkoholloven § 1-7, § 4-2",
+  "malgruppe": [
+   "Serveringssteder"
+  ]
+ },
+ "alk-enkelt": {
+  "tittel": "Skjenkebevilling for en enkelt anledning",
+  "omrade": "Næring og bevilling",
+  "pliktart": "plikt",
+  "formal": "Tillate skjenking ved ett arrangement.",
+  "resultat": "Bevilling for én anledning.",
+  "hjemmel": "alkoholloven § 1-6 andre ledd",
+  "malgruppe": [
+   "Arrangører"
+  ]
+ },
+ "alk-ambulerende": {
+  "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+  "omrade": "Næring og bevilling",
+  "pliktart": "plikt",
+  "formal": "Tillate skjenking i sluttet selskap på ulike steder.",
+  "resultat": "Godkjenning av skjenking etter kommunens ambulerende bevilling for en enkelt anledning.",
+  "hjemmel": "alkoholloven § 4-5",
+  "malgruppe": [
+   "Arrangører av sluttede selskap"
+  ]
+ },
+ "alk-kunnskapsprove": {
+  "tittel": "Kunnskapsprøven etter alkoholloven",
+  "omrade": "Næring og bevilling",
+  "pliktart": "plikt",
+  "formal": "Dokumentere at styrer og stedfortreder kjenner regelverket.",
+  "resultat": "Bestått prøve.",
+  "hjemmel": "alkoholloven § 1-7c tredje ledd; alkoholforskriften § 5-2 første ledd, § 5-2 fjerde ledd",
+  "malgruppe": [
+   "Styrere og stedfortredere"
+  ]
+ },
+ "serv-etablererprove": {
+  "tittel": "Etablererprøven for serveringsvirksomhet",
+  "omrade": "Næring og bevilling",
+  "pliktart": "plikt",
+  "formal": "Dokumentere at daglig leder kjenner regelverket.",
+  "resultat": "Bestått prøve.",
+  "hjemmel": "serveringsloven § 5; forskrift om etablererprøve § 3",
+  "malgruppe": [
+   "Daglige ledere av serveringssteder"
+  ]
+ },
+ "serv-bevilling": {
+  "tittel": "Serveringsbevilling",
+  "omrade": "Næring og bevilling",
+  "pliktart": "plikt",
+  "formal": "Sikre at serveringssteder drives av skikkede personer.",
+  "resultat": "Serveringsbevilling.",
+  "hjemmel": "serveringsloven § 3, § 8",
+  "malgruppe": [
+   "Serveringssteder"
+  ]
+ },
+ "film-konsesjon": {
+  "tittel": "Konsesjon for filmfremvisning",
+  "omrade": "Næring og bevilling",
+  "pliktart": "plikt",
+  "formal": "Regulere offentlig filmfremvisning.",
+  "resultat": "Konsesjon.",
+  "hjemmel": "film- og videogramlova § 2",
+  "malgruppe": [
+   "Kinoer og arrangører"
+  ]
+ },
+ "pbl-tillatelse": {
+  "tittel": "Tillatelse til tiltak (byggesøknad)",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Sikre at byggetiltak følger plan og regelverk.",
+  "resultat": "Ett-trinns- eller rammetillatelse.",
+  "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften",
+  "malgruppe": [
+   "Tiltakshavere"
+  ]
+ },
+ "pbl-uten-ansvarsrett": {
+  "tittel": "Tillatelse til tiltak uten ansvarsrett",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Forenkle mindre tiltak som tiltakshaver kan stå for selv.",
+  "resultat": "Tillatelse.",
+  "hjemmel": "pbl § 20-4",
+  "malgruppe": [
+   "Private tiltakshavere"
+  ]
+ },
+ "pbl-dispensasjon": {
+  "tittel": "Dispensasjon etter plan- og bygningsloven",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Åpne for unntak fra plan eller lov når vilkårene er oppfylt.",
+  "resultat": "Vedtak om dispensasjon.",
+  "hjemmel": "pbl § 19-1, § 19-2",
+  "malgruppe": [
+   "Tiltakshavere"
+  ]
+ },
+ "pbl-forhandskonferanse": {
+  "tittel": "Forhåndskonferanse i byggesak",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Avklare rammer før søknad sendes.",
+  "resultat": "Møte og referat.",
+  "hjemmel": "pbl § 21-1; byggesaksforskriften § 6-1",
+  "malgruppe": [
+   "Tiltakshavere"
+  ]
+ },
+ "pbl-ulovlighet": {
+  "tittel": "Oppfølging av ulovlige byggetiltak",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Sikre at ulovlige forhold rettes.",
+  "resultat": "Pålegg, tvangsmulkt eller annen reaksjon.",
+  "hjemmel": "pbl § 32-1",
+  "malgruppe": [
+   "Alle som melder; eiere"
+  ]
+ },
+ "pbl-privat-plan": {
+  "tittel": "Privat forslag til reguleringsplan (planinitiativ og oppstartsmøte)",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Gi forslagsstilleren oppstartsmøte og behandling av private planforslag innen lovens frister.",
+  "resultat": "Oppstartsmøte, referat og vedtak om planen.",
+  "hjemmel": "pbl § 12-8, § 12-11; forskrift om behandling av private forslag til detaljregulering",
+  "malgruppe": [
+   "Forslagsstillere"
+  ]
+ },
+ "pbl-medvirkning": {
+  "tittel": "Medvirkning og innspill i planprosesser",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Sikre at innbyggere kan påvirke planene.",
+  "resultat": "Høring og offentlig ettersyn.",
+  "hjemmel": "pbl § 5-1, § 5-2",
+  "malgruppe": [
+   "Alle innbyggere og berørte"
+  ]
+ },
+ "seksjonering": {
+  "tittel": "Seksjonering og reseksjonering",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Dele en eiendom i eierseksjoner.",
+  "resultat": "Seksjoneringsvedtak og tinglysing.",
+  "hjemmel": "eierseksjonsloven § 7, § 11, § 12, § 13, § 20",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "matr-deling": {
+  "tittel": "Deling eller oppretting av grunneiendom",
+  "omrade": "Matrikkel og geodata",
+  "pliktart": "plikt",
+  "formal": "Opprette nye eiendommer.",
+  "resultat": "Tillatelse og matrikkelføring.",
+  "hjemmel": "matrikkellova § 9; pbl § 20-1 første ledd bokstav m",
+  "malgruppe": [
+   "Grunneiere"
+  ]
+ },
+ "matr-arealoverforing": {
+  "tittel": "Arealoverføring",
+  "omrade": "Matrikkel og geodata",
+  "pliktart": "plikt",
+  "formal": "Overføre areal mellom eiendommer.",
+  "resultat": "Matrikkelført arealoverføring.",
+  "hjemmel": "matrikkellova § 15",
+  "malgruppe": [
+   "Grunneiere"
+  ]
+ },
+ "matr-grensejustering": {
+  "tittel": "Grensejustering",
+  "omrade": "Matrikkel og geodata",
+  "pliktart": "plikt",
+  "formal": "Justere grenser mellom eiendommer.",
+  "resultat": "Matrikkelført grensejustering.",
+  "hjemmel": "matrikkellova § 16",
+  "malgruppe": [
+   "Grunneiere"
+  ]
+ },
+ "matr-sammenslaing": {
+  "tittel": "Sammenslåing av matrikkelenheter",
+  "omrade": "Matrikkel og geodata",
+  "pliktart": "plikt",
+  "formal": "Slå sammen eiendommer.",
+  "resultat": "Matrikkelført sammenslåing.",
+  "hjemmel": "matrikkellova § 18; matrikkelforskriften § 43",
+  "malgruppe": [
+   "Grunneiere"
+  ]
+ },
+ "matr-klarlegging": {
+  "tittel": "Klarlegging av eksisterende grense",
+  "omrade": "Matrikkel og geodata",
+  "pliktart": "plikt",
+  "formal": "Klarlegge grenser som er usikre.",
+  "resultat": "Matrikkelført grense.",
+  "hjemmel": "matrikkellova § 17",
+  "malgruppe": [
+   "Grunneiere"
+  ]
+ },
+ "matr-retting": {
+  "tittel": "Retting av matrikkelen",
+  "omrade": "Matrikkel og geodata",
+  "pliktart": "plikt",
+  "formal": "Rette feil i matrikkelen.",
+  "resultat": "Rettet matrikkel.",
+  "hjemmel": "matrikkellova § 26",
+  "malgruppe": [
+   "Eiere og andre berørte"
+  ]
+ },
+ "matr-adresse": {
+  "tittel": "Tildeling av offisiell adresse",
+  "omrade": "Matrikkel og geodata",
+  "pliktart": "plikt",
+  "formal": "Gi alle bygninger og eiendommer en entydig adresse.",
+  "resultat": "Adressevedtak.",
+  "hjemmel": "matrikkellova § 21",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "matr-eiendomsinfo": {
+  "tittel": "Innsyn i matrikkel og eiendomsinformasjon",
+  "omrade": "Matrikkel og geodata",
+  "pliktart": "plikt",
+  "formal": "Gi tilgang til opplysninger om eiendommer.",
+  "resultat": "Innsyn i matrikkelopplysninger (gratis innsyn etter § 32 andre ledd).",
+  "hjemmel": "matrikkellova § 29 første ledd, § 30, § 32 andre ledd; matrikkelforskriften § 11",
+  "malgruppe": [
+   "Eiere, meglere og andre"
+  ]
+ },
+ "veg-avkjorsel": {
+  "tittel": "Avkjørsel fra kommunal veg",
+  "omrade": "Samferdsel",
+  "pliktart": "plikt",
+  "formal": "Sikre trafikksikre avkjørsler.",
+  "resultat": "Avkjørselstillatelse.",
+  "hjemmel": "veglova § 40",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "veg-graving": {
+  "tittel": "Gravetillatelse i kommunal veg og grunn",
+  "omrade": "Samferdsel",
+  "pliktart": "plikt",
+  "formal": "Ivareta veg og ledninger ved graving.",
+  "resultat": "Gravetillatelse.",
+  "hjemmel": "veglova § 32, § 57 andre ledd bokstav a",
+  "malgruppe": [
+   "Entreprenører og ledningseiere"
+  ]
+ },
+ "veg-byggegrense": {
+  "tittel": "Dispensasjon fra byggegrense mot kommunal veg",
+  "omrade": "Samferdsel",
+  "pliktart": "plikt",
+  "formal": "Åpne for bygging nær veg når trafikksikkerheten tillater det.",
+  "resultat": "Dispensasjon.",
+  "hjemmel": "veglova § 30",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "park-forflytningshemmede": {
+  "tittel": "Parkeringstillatelse for forflytningshemmede",
+  "omrade": "Samferdsel",
+  "pliktart": "plikt",
+  "formal": "Gi personer med nedsatt gangfunksjon tilgang til parkering.",
+  "resultat": "Parkeringskort.",
+  "hjemmel": "forskrift om parkering for forflytningshemmede § 3, § 5",
+  "malgruppe": [
+   "Personer med nedsatt gangfunksjon"
+  ]
+ },
+ "park-beboer": {
+  "tittel": "Beboerparkering",
+  "omrade": "Samferdsel",
+  "pliktart": "kompetanse",
+  "formal": "Reservere parkering for beboere.",
+  "resultat": "Parkeringstillatelse.",
+  "hjemmel": "vegtrafikkloven § 8 andre ledd; parkeringsforskriften § 29",
+  "malgruppe": [
+   "Beboere i ordningens område"
+  ]
+ },
+ "park-gebyrklage": {
+  "tittel": "Klage på parkeringsgebyr",
+  "omrade": "Samferdsel",
+  "pliktart": "kompetanse",
+  "formal": "Overprøve parkeringsgebyr fra kommunal parkeringsmyndighet.",
+  "resultat": "Vedtak i klagesaken.",
+  "hjemmel": "parkeringsforskriften § 44; forskrift om offentlig parkeringsgebyr § 7",
+  "malgruppe": [
+   "Bilførere"
+  ]
+ },
+ "havn-tiltak": {
+  "tittel": "Tillatelse til tiltak i sjø",
+  "omrade": "Samferdsel",
+  "pliktart": "plikt",
+  "formal": "Sikre ferdsel og forsvarlig bruk av farvannet.",
+  "resultat": "Tillatelse.",
+  "hjemmel": "havne- og farvannsloven § 14",
+  "malgruppe": [
+   "Tiltakshavere"
+  ]
+ },
+ "va-tilknytning": {
+  "tittel": "Tilknytning til kommunalt vann og avløp",
+  "omrade": "Vann og avløp",
+  "pliktart": "plikt",
+  "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+  "resultat": "Tilknytning og abonnement.",
+  "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "avl-utslipp": {
+  "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+  "omrade": "Vann og avløp",
+  "pliktart": "plikt",
+  "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+  "resultat": "Utslippstillatelse.",
+  "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5",
+  "malgruppe": [
+   "Eiere i spredt bebyggelse"
+  ]
+ },
+ "avl-oljeholdig": {
+  "tittel": "Utslipp av oljeholdig avløpsvann og påslipp",
+  "omrade": "Vann og avløp",
+  "pliktart": "plikt",
+  "formal": "Hindre forurensning fra verksteder, vaskehaller m.m.",
+  "resultat": "Tillatelse.",
+  "hjemmel": "forurensningsforskriften kap. 15 og § 15A-4; forskrift om kommunens myndighet § 1",
+  "malgruppe": [
+   "Virksomheter"
+  ]
+ },
+ "avl-slam": {
+  "tittel": "Tømming av slamavskillere (slamtømming)",
+  "omrade": "Vann og avløp",
+  "pliktart": "plikt",
+  "formal": "Sikre jevnlig tømming av private avløpsanlegg.",
+  "resultat": "Tømming og gebyr.",
+  "hjemmel": "forurensningsloven § 26 første ledd, § 26 fjerde ledd, § 34",
+  "malgruppe": [
+   "Eiere med slamavskiller"
+  ]
+ },
+ "renovasjon": {
+  "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+  "omrade": "Vann og avløp",
+  "pliktart": "plikt",
+  "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+  "resultat": "Avfallsabonnement og tømming.",
+  "hjemmel": "forurensningsloven § 30, § 34",
+  "malgruppe": [
+   "Husholdninger"
+  ]
+ },
+ "avfall-farlig": {
+  "tittel": "Mottak av farlig avfall fra husholdninger",
+  "omrade": "Vann og avløp",
+  "pliktart": "plikt",
+  "formal": "Sikre forsvarlig håndtering av farlig avfall.",
+  "resultat": "Mottak.",
+  "hjemmel": "forurensningsloven § 29 tredje ledd; avfallsforskriften § 11-10 første ledd",
+  "malgruppe": [
+   "Husholdninger"
+  ]
+ },
+ "oljetank": {
+  "tittel": "Nedgravde oljetanker: registrering og sanering",
+  "omrade": "Miljø",
+  "pliktart": "kompetanse",
+  "formal": "Hindre forurensning fra gamle oljetanker.",
+  "resultat": "Registrering eller godkjent sanering.",
+  "hjemmel": "forurensningsforskriften kap. 1; forskrift om kommunens myndighet § 4, § 7",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "forurenset-grunn": {
+  "tittel": "Tiltaksplan for forurenset grunn",
+  "omrade": "Miljø",
+  "pliktart": "plikt",
+  "formal": "Hindre spredning av forurensning ved graving.",
+  "resultat": "Godkjent tiltaksplan.",
+  "hjemmel": "forurensningsforskriften kap. 2; forskrift om kommunens myndighet etter forurensningsloven § 1",
+  "malgruppe": [
+   "Tiltakshavere"
+  ]
+ },
+ "gjodsel": {
+  "tittel": "Husdyrgjødsel: spredeareal og unntak",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Hindre forurensning fra gjødsel.",
+  "resultat": "Godkjenning av innmarksbeite som spredeareal (§ 17 andre ledd) og vedtak om unntak.",
+  "hjemmel": "forskrift om lagring og bruk av gjødsel § 17 andre ledd, § 32 første ledd",
+  "malgruppe": [
+   "Gårdbrukere"
+  ]
+ },
+ "mhv-skole-bhg": {
+  "tittel": "Godkjenning av skoler og barnehager (helse og miljø)",
+  "omrade": "Miljørettet helsevern",
+  "pliktart": "plikt",
+  "formal": "Sikre helsemessig forsvarlige skoler og barnehager.",
+  "resultat": "Godkjenning.",
+  "hjemmel": "forskrift om helse og miljø i barnehager, skoler og SFO § 15",
+  "malgruppe": [
+   "Skoleeiere og barnehageeiere"
+  ]
+ },
+ "mhv-frisor": {
+  "tittel": "Melding om frisør-, hudpleie- og tatoveringsvirksomhet",
+  "omrade": "Miljørettet helsevern",
+  "pliktart": "plikt",
+  "formal": "Forebygge smitte ved hudbehandling.",
+  "resultat": "Mottatt melding eller godkjenning.",
+  "hjemmel": "forskrift om hygienekrav for frisørvirksomhet m.v. § 5",
+  "malgruppe": [
+   "Virksomheter"
+  ]
+ },
+ "mhv-badeanlegg": {
+  "tittel": "Melding om badeanlegg, basseng og badstu",
+  "omrade": "Miljørettet helsevern",
+  "pliktart": "plikt",
+  "formal": "Sikre hygieniske badeanlegg.",
+  "resultat": "Mottatt melding og tilsyn.",
+  "hjemmel": "forskrift for badeanlegg, bassengbad og badstu § 6",
+  "malgruppe": [
+   "Eiere av badeanlegg"
+  ]
+ },
+ "mhv-meldeplikt": {
+  "tittel": "Melding om virksomhet som kan påvirke helsen",
+  "omrade": "Miljørettet helsevern",
+  "pliktart": "plikt",
+  "formal": "Forebygge helseskader fra virksomheter.",
+  "resultat": "Mottatt melding og eventuell godkjenning.",
+  "hjemmel": "forskrift om miljørettet helsevern § 14; folkehelseloven § 10",
+  "malgruppe": [
+   "Virksomheter (asylmottak, camping, forsamlingslokaler m.m.)"
+  ]
+ },
+ "mhv-kjoletarn": {
+  "tittel": "Melding om kjøletårn og luftskrubbere",
+  "omrade": "Miljørettet helsevern",
+  "pliktart": "plikt",
+  "formal": "Forebygge legionellasmitte.",
+  "resultat": "Mottatt melding, eventuelt krav om ny vurdering.",
+  "hjemmel": "forskrift om miljørettet helsevern § 11c",
+  "malgruppe": [
+   "Virksomheter med kjøletårn og luftskrubbere"
+  ]
+ },
+ "mhv-stoy": {
+  "tittel": "Vurdering av støy fra bygge- og anleggsvirksomhet",
+  "omrade": "Miljørettet helsevern",
+  "pliktart": "plikt",
+  "formal": "Hindre at støy fra bygge- og anleggsarbeid skader helsen.",
+  "resultat": "Vurdering etter folkehelseloven, eventuelt pålegg om retting.",
+  "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern § 9",
+  "malgruppe": [
+   "Entreprenører"
+  ]
+ },
+ "mhv-klage": {
+  "tittel": "Klage på helseskadelige miljøforhold",
+  "omrade": "Miljørettet helsevern",
+  "pliktart": "plikt",
+  "formal": "Følge opp forhold som kan skade helsen.",
+  "resultat": "Undersøkelse og eventuelt retting.",
+  "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern",
+  "malgruppe": [
+   "Alle innbyggere"
+  ]
+ },
+ "brann-feiing": {
+  "tittel": "Feiing og tilsyn med fyringsanlegg",
+  "omrade": "Brann og redning",
+  "pliktart": "plikt",
+  "formal": "Forebygge brann i fyringsanlegg.",
+  "resultat": "Feiing, tilsyn og registrering av ildsted.",
+  "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28",
+  "malgruppe": [
+   "Eiere av byggverk med fyringsanlegg"
+  ]
+ },
+ "brann-bal": {
+  "tittel": "Bålbrenning og brenning utendørs",
+  "omrade": "Brann og redning",
+  "pliktart": "kompetanse",
+  "formal": "Forebygge brann i naturen.",
+  "resultat": "Melding eller tillatelse.",
+  "hjemmel": "forskrift om brannforebygging § 3 tredje ledd",
+  "malgruppe": [
+   "Innbyggere"
+  ]
+ },
+ "brann-fyrverkeri-handel": {
+  "tittel": "Tillatelse til handel med og oppbevaring av fyrverkeri",
+  "omrade": "Brann og redning",
+  "pliktart": "plikt",
+  "formal": "Sikre trygg handel med fyrverkeri.",
+  "resultat": "Tillatelse.",
+  "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 9-2 andre ledd, § 7-1 andre ledd",
+  "malgruppe": [
+   "Forhandlere"
+  ]
+ },
+ "brann-fyrverkeri-avfyring": {
+  "tittel": "Tillatelse til avfyring av fyrverkeri",
+  "omrade": "Brann og redning",
+  "pliktart": "plikt",
+  "formal": "Forebygge brann og skade.",
+  "resultat": "Tillatelse fra leder av brannvesenet.",
+  "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd",
+  "malgruppe": [
+   "Arrangører"
+  ]
+ },
+ "brann-arrangement": {
+  "tittel": "Melding om store arrangement og overnatting i lokaler",
+  "omrade": "Brann og redning",
+  "pliktart": "plikt",
+  "formal": "Sikre brannsikkerhet ved arrangement og overnatting.",
+  "resultat": "Mottatt melding og eventuelle krav.",
+  "hjemmel": "brann- og eksplosjonsvernloven § 7",
+  "malgruppe": [
+   "Arrangører"
+  ]
+ },
+ "lb-driveplikt": {
+  "tittel": "Fritak fra driveplikt",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Sikre at jordbruksareal holdes i drift.",
+  "resultat": "Vedtak om fritak.",
+  "hjemmel": "jordlova § 8a",
+  "malgruppe": [
+   "Eiere av jordbruksareal"
+  ]
+ },
+ "lb-deling": {
+  "tittel": "Deling av landbrukseiendom",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Hindre oppstykking av landbruksressurser.",
+  "resultat": "Samtykke til deling.",
+  "hjemmel": "jordlova § 12",
+  "malgruppe": [
+   "Eiere av landbrukseiendom"
+  ]
+ },
+ "lb-omdisponering": {
+  "tittel": "Omdisponering av dyrka jord",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Verne dyrka jord.",
+  "resultat": "Samtykke til omdisponering.",
+  "hjemmel": "jordlova § 9",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "lb-konsesjon": {
+  "tittel": "Konsesjon og boplikt",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Regulere erverv av fast eiendom.",
+  "resultat": "Konsesjon eller fritak fra boplikt.",
+  "hjemmel": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 fjerde ledd, § 12; forskrift om konsesjonsfrihet § 4",
+  "malgruppe": [
+   "Erververe av eiendom"
+  ]
+ },
+ "lb-nydyrking": {
+  "tittel": "Godkjenning av nydyrking",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Sikre at nydyrking skjer forsvarlig.",
+  "resultat": "Godkjenning.",
+  "hjemmel": "forskrift om nydyrking § 4",
+  "malgruppe": [
+   "Gårdbrukere"
+  ]
+ },
+ "lb-landbruksveg": {
+  "tittel": "Bygging av landbruksveg",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Sikre at landbruksveier planlegges forsvarlig.",
+  "resultat": "Tillatelse.",
+  "hjemmel": "forskrift om planlegging og godkjenning av landbruksveier § 2-1; skogbrukslova § 7",
+  "malgruppe": [
+   "Gårdbrukere og skogeiere"
+  ]
+ },
+ "lb-vernskog": {
+  "tittel": "Melding om hogst i vernskog",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Verne skog som beskytter annen skog eller bebyggelse.",
+  "resultat": "Godkjent hogst.",
+  "hjemmel": "skogbrukslova § 12",
+  "malgruppe": [
+   "Eiere av vernskog"
+  ]
+ },
+ "lb-smil": {
+  "tittel": "Tilskudd til spesielle miljøtiltak i jordbruket (SMIL)",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Fremme natur- og kulturminneverdier og redusere forurensning i jordbruket.",
+  "resultat": "Tilskudd.",
+  "hjemmel": "forskrift om spesielle miljøtiltak i jordbruket § 1, § 4, § 5, § 8",
+  "malgruppe": [
+   "Gårdbrukere"
+  ]
+ },
+ "lb-drenering": {
+  "tittel": "Tilskudd til drenering",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Øke avlingene og redusere avrenning.",
+  "resultat": "Tilskudd.",
+  "hjemmel": "forskrift om tilskudd til drenering av jordbruksjord § 3, § 4, § 12",
+  "malgruppe": [
+   "Gårdbrukere"
+  ]
+ },
+ "lb-nmsk": {
+  "tittel": "Tilskudd til nærings- og miljøtiltak i skogbruket (NMSK)",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Fremme skogbruk og miljøverdier.",
+  "resultat": "Tilskudd.",
+  "hjemmel": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3 første ledd, § 4–8",
+  "malgruppe": [
+   "Skogeiere"
+  ]
+ },
+ "lb-skogfond": {
+  "tittel": "Skogfond",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Sikre midler til foryngelse og stell av skog.",
+  "resultat": "Utbetaling fra skogfond.",
+  "hjemmel": "forskrift om skogfond o.a. § 11, § 12, § 17; skogbrukslova § 14",
+  "malgruppe": [
+   "Skogeiere"
+  ]
+ },
+ "lb-produksjonstilskudd": {
+  "tittel": "Produksjonstilskudd og avløsertilskudd",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Opprettholde aktivt jordbruk.",
+  "resultat": "Tilskudd.",
+  "hjemmel": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket § 2–6, § 9 første ledd",
+  "malgruppe": [
+   "Gårdbrukere"
+  ]
+ },
+ "lb-avlosning": {
+  "tittel": "Tilskudd til avløsning ved sykdom og fødsel",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Sikre drift når gårdbrukeren er syk.",
+  "resultat": "Tilskudd.",
+  "hjemmel": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. § 3–7, § 9 første ledd",
+  "malgruppe": [
+   "Gårdbrukere"
+  ]
+ },
+ "vilt-fellingstillatelse": {
+  "tittel": "Fellingstillatelse for hjortevilt",
+  "omrade": "Vilt",
+  "pliktart": "plikt",
+  "formal": "Forvalte bestandene av elg, hjort og rådyr.",
+  "resultat": "Fellingstillatelse og kvote.",
+  "hjemmel": "viltressursloven § 42 første ledd; forskrift om forvaltning av hjortevilt § 18, § 20",
+  "malgruppe": [
+   "Vald og jaktrettshavere"
+  ]
+ },
+ "vilt-vald": {
+  "tittel": "Godkjenning av vald",
+  "omrade": "Vilt",
+  "pliktart": "plikt",
+  "formal": "Organisere hjorteviltjakten.",
+  "resultat": "Godkjent vald.",
+  "hjemmel": "forskrift om forvaltning av hjortevilt § 10, § 11",
+  "malgruppe": [
+   "Grunneiere"
+  ]
+ },
+ "vilt-skadefelling": {
+  "tittel": "Skadefelling av vilt",
+  "omrade": "Vilt",
+  "pliktart": "plikt",
+  "formal": "Avverge skade fra vilt.",
+  "resultat": "Tillatelse til skadefelling.",
+  "hjemmel": "viltforskriften § 3-5; viltressursloven § 46 andre ledd",
+  "malgruppe": [
+   "Grunneiere"
+  ]
+ },
+ "motorferdsel": {
+  "tittel": "Dispensasjon for motorferdsel i utmark",
+  "omrade": "Natur og friluftsliv",
+  "pliktart": "plikt",
+  "formal": "Begrense motorferdsel i utmark.",
+  "resultat": "Dispensasjon.",
+  "hjemmel": "motorferdselloven § 6, § 4a; forskrift for bruk av motorkjøretøyer i utmark § 5, § 6",
+  "malgruppe": [
+   "Innbyggere og næringsdrivende"
+  ]
+ },
+ "bibliotek": {
+  "tittel": "Folkebibliotek",
+  "omrade": "Kultur",
+  "pliktart": "plikt",
+  "formal": "Gi alle gratis tilgang til kunnskap og kultur.",
+  "resultat": "Lån av bøker og medier, møteplass.",
+  "hjemmel": "folkebibliotekloven § 1, § 4",
+  "malgruppe": [
+   "Alle innbyggere"
+  ]
+ },
+ "gravferd-kommune": {
+  "tittel": "Gravferd når ingen andre sørger for den",
+  "omrade": "Gravferd",
+  "pliktart": "plikt",
+  "formal": "Sikre gravferd for alle.",
+  "resultat": "Gravferd besørget av kommunen.",
+  "hjemmel": "gravplassloven § 9 femte ledd",
+  "malgruppe": [
+   "Avdøde uten etterlatte som besørger"
+  ]
+ },
+ "vigsel": {
+  "tittel": "Borgerlig vigsel",
+  "omrade": "Sivile rettigheter",
+  "pliktart": "plikt",
+  "formal": "Gi alle et tilgjengelig vigselstilbud.",
+  "resultat": "Vigsel.",
+  "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3",
+  "malgruppe": [
+   "Brudepar"
+  ]
+ },
+ "valg": {
+  "tittel": "Stemmegivning ved valg (forhåndsstemmer, manntall)",
+  "omrade": "Demokrati",
+  "pliktart": "plikt",
+  "formal": "Sikre at alle stemmeberettigede kan stemme.",
+  "resultat": "Stemmegivning og retting av manntall.",
+  "hjemmel": "valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3",
+  "malgruppe": [
+   "Velgere"
+  ]
+ },
+ "innbyggerforslag": {
+  "tittel": "Innbyggerforslag",
+  "omrade": "Demokrati",
+  "pliktart": "plikt",
+  "formal": "La innbyggerne sette saker på dagsordenen.",
+  "resultat": "Behandling i kommunestyret.",
+  "hjemmel": "kommuneloven § 12-1",
+  "malgruppe": [
+   "Innbyggere"
+  ]
+ },
+ "eskatt-klage": {
+  "tittel": "Klage på eiendomsskatt og omtaksering",
+  "omrade": "Eiendomsskatt",
+  "pliktart": "kompetanse",
+  "formal": "Sikre riktig takst og utskriving.",
+  "resultat": "Ny behandling av takst eller skatt.",
+  "hjemmel": "eigedomsskattelova § 19, § 20, § 8A-3 femte ledd, § 8A-3 sjette ledd",
+  "malgruppe": [
+   "Eiere i kommuner med eiendomsskatt"
+  ]
+ },
+ "eskatt-ettergivelse": {
+  "tittel": "Nedsettelse eller ettergivelse av eiendomsskatt",
+  "omrade": "Eiendomsskatt",
+  "pliktart": "kompetanse",
+  "formal": "Unngå særlig urimelig skatt.",
+  "resultat": "Vedtak om nedsettelse eller ettergivelse.",
+  "hjemmel": "eigedomsskattelova § 28",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "eskatt-fritak": {
+  "tittel": "Fritak for eiendomsskatt",
+  "omrade": "Eiendomsskatt",
+  "pliktart": "kompetanse",
+  "formal": "Frita eiendommer kommunestyret har valgt å frita.",
+  "resultat": "Vedtak om fritak.",
+  "hjemmel": "eigedomsskattelova § 7",
+  "malgruppe": [
+   "Eiere (stiftelser, nye boliger, historiske bygg m.m.)"
+  ]
+ },
+ "brann-bekymring": {
+  "tittel": "Melding om brannfarlige forhold",
+  "omrade": "Brann og redning",
+  "pliktart": "plikt",
+  "formal": "Følge opp forhold som kan gi fare for brann.",
+  "resultat": "Undersøkelse, tilsyn og eventuelt pålegg.",
+  "hjemmel": "brann- og eksplosjonsvernloven § 32, § 37, § 13 fjerde ledd",
+  "malgruppe": [
+   "Alle innbyggere"
+  ]
+ },
+ "skole-punktskrift": {
+  "tittel": "Opplæring i punktskrift",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi blinde og sterkt svaksynte elever nødvendig opplæring i punktskrift.",
+  "resultat": "Enkeltvedtak om opplæring i punktskrift.",
+  "hjemmel": "opplæringslova § 3-5, § 28-1 første ledd",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-innforing": {
+  "tittel": "Innføringsopplæring i særskilt gruppe eller skole",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi nyankomne elever et tilpasset opplæringstilbud i en overgangsperiode.",
+  "resultat": "Vedtak om innføringsopplæring (med samtykke).",
+  "hjemmel": "opplæringslova § 3-7",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-reisefolge": {
+  "tittel": "Reisefølge, tilsyn og losji for grunnskoleelever",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Sikre at elever som trenger det, får reisefølge, tilsyn i ventetid eller losji.",
+  "resultat": "Vedtak om reisefølge, tilsyn eller losji.",
+  "hjemmel": "opplæringslova § 4-2, § 4-3 fjerde ledd, § 4-3 femte ledd, § 28-7 andre ledd",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-assistanse": {
+  "tittel": "Personlig assistanse i opplæringen",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever den personlige assistansen de trenger for å delta i opplæringen.",
+  "resultat": "Enkeltvedtak om personlig assistanse.",
+  "hjemmel": "opplæringslova § 11-4",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-fysisk-tilrettelegging": {
+  "tittel": "Fysisk tilrettelegging, tekniske hjelpemidler og mobilitetsopplæring",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever med funksjonsnedsettelse fysisk tilrettelegging og hjelpemidler, og blinde elever mobilitetsopplæring.",
+  "resultat": "Enkeltvedtak om tilrettelegging, hjelpemidler eller mobilitetsopplæring.",
+  "hjemmel": "opplæringslova § 11-5",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-ask": {
+  "tittel": "Alternativ og supplerende kommunikasjon (ASK) i skolen",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi elever som trenger det, ASK og opplæring i å bruke den.",
+  "resultat": "Enkeltvedtak om ASK.",
+  "hjemmel": "opplæringslova § 11-12",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "bhg-ask": {
+  "tittel": "Alternativ og supplerende kommunikasjon (ASK) i barnehagen",
+  "omrade": "Barnehage",
+  "pliktart": "plikt",
+  "formal": "Gi barn som trenger det, ASK og opplæring i å bruke den.",
+  "resultat": "Enkeltvedtak om ASK.",
+  "hjemmel": "bhl § 39",
+  "malgruppe": [
+   "Barn i barnehagealder"
+  ]
+ },
+ "skole-bortvising": {
+  "tittel": "Bortvising fra undervisningen",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Gi skolen et virkemiddel ved alvorlige brudd på skolereglene, innenfor rammene i forskriften om skolereglar.",
+  "resultat": "Vedtak om bortvising.",
+  "hjemmel": "opplæringslova § 13-1, § 10-7",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-skolebytte": {
+  "tittel": "Pålagt skolebytte",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Skjerme medelever når en elev alvorlig eller gjentatt krenker andre.",
+  "resultat": "Vedtak om skolebytte.",
+  "hjemmel": "opplæringslova § 13-2",
+  "malgruppe": [
+   "Elever"
+  ]
+ },
+ "skole-fritak-opplaering": {
+  "tittel": "Fritak fra opplæring i fremmedspråk, sidemål og lignende",
+  "omrade": "Grunnskole",
+  "pliktart": "plikt",
+  "formal": "Frita elever som får opplæring i samisk, kvensk eller finsk, tegnspråk eller særskilt språkopplæring, fra deler av den ordinære opplæringen.",
+  "resultat": "Fritak som følger direkte av forskriften («er fritatt»); kommunen treffer ikke vedtak.",
+  "hjemmel": "opplæringsforskrifta § 1-10, § 1-11",
+  "malgruppe": [
+   "Elever med samisk, kvensk eller finsk, tegnspråk eller særskilt språkopplæring"
+  ]
+ },
+ "ho-tvang-utviklingshemming": {
+  "tittel": "Tvang og makt overfor personer med utviklingshemming",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Hindre vesentlig skade og begrense bruk av tvang og makt.",
+  "resultat": "Vedtak om bruk av tvang og makt, som statsforvalteren overprøver.",
+  "hjemmel": "hol § 9-5, § 9-7",
+  "malgruppe": [
+   "Personer med utviklingshemming"
+  ]
+ },
+ "ho-helsehjelp-uten-samtykke": {
+  "tittel": "Helsehjelp til pasient uten samtykkekompetanse som motsetter seg",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Gi nødvendig helsehjelp for å hindre vesentlig helseskade når pasienten mangler samtykkekompetanse og motsetter seg.",
+  "resultat": "Vedtak om helsehjelp etter pbrl. kap. 4 A.",
+  "hjemmel": "pbrl § 4A-3, § 4A-5",
+  "malgruppe": [
+   "Pasienter"
+  ]
+ },
+ "ho-utlendingsinternat": {
+  "tittel": "Helse- og omsorgstjenester til internerte på utlendingsinternat",
+  "omrade": "Helse og omsorg",
+  "pliktart": "plikt",
+  "formal": "Sikre internerte nødvendige helse- og omsorgstjenester.",
+  "resultat": "Helse- og omsorgstjenester på internatet.",
+  "hjemmel": "hol § 3-9 a",
+  "malgruppe": [
+   "Internerte"
+  ]
+ },
+ "bv-akutt": {
+  "tittel": "Akuttvedtak i barnevernet",
+  "omrade": "Barnevern",
+  "pliktart": "plikt",
+  "formal": "Beskytte barn i akutte situasjoner.",
+  "resultat": "Akuttvedtak.",
+  "hjemmel": "bvl § 4-1, § 4-2, § 4-3, § 4-4, § 4-5, § 4-6",
+  "malgruppe": [
+   "Barn"
+  ]
+ },
+ "va-privat-anlegg": {
+  "tittel": "Løyve til private vass- og avløpsanlegg",
+  "omrade": "Vann og avløp",
+  "pliktart": "plikt",
+  "formal": "Sikre at private vann- og avløpsanlegg er forsvarlige.",
+  "resultat": "Løyve, eventuelt med særlige vilkår.",
+  "hjemmel": "vass- og avløpsanleggslova § 3",
+  "malgruppe": [
+   "Eiere"
+  ]
+ },
+ "vilt-ettersok": {
+  "tittel": "Ettersøk og avliving av sykt eller skadd vilt",
+  "omrade": "Vilt",
+  "pliktart": "plikt",
+  "formal": "Hindre unødig lidelse hos påkjørt eller skadd vilt.",
+  "resultat": "Ettersøk og eventuell avliving.",
+  "hjemmel": "viltressursloven § 55",
+  "malgruppe": [
+   "Alle innbyggere"
+  ]
+ },
+ "vilt-fond": {
+  "tittel": "Kommunalt viltfond og fellingsavgift",
+  "omrade": "Vilt",
+  "pliktart": "plikt",
+  "formal": "Finansiere viltforvaltning med fellingsavgiftene.",
+  "resultat": "Tilskudd fra viltfondet og fastsatt fellingsavgift.",
+  "hjemmel": "viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 5, § 6",
+  "malgruppe": [
+   "Jaktrettshavere"
+  ]
+ },
+ "gravferd-uenighet": {
+  "tittel": "Avgjørelse ved uenighet om gravferd",
+  "omrade": "Gravferd",
+  "pliktart": "plikt",
+  "formal": "Avgjøre hvem som skal sørge for gravferden når de pårørende er uenige.",
+  "resultat": "Avgjørelse om hvem som sørger for gravferden.",
+  "hjemmel": "gravplassloven § 9 tredje ledd, § 9 fjerde ledd",
+  "malgruppe": [
+   "Pårørende"
+  ]
+ },
+ "pbl-refusjon": {
+  "tittel": "Fastsetting av refusjon for opparbeidet infrastruktur",
+  "omrade": "Plan og bygg",
+  "pliktart": "plikt",
+  "formal": "Fordele kostnadene ved opparbeidet infrastruktur mellom grunneierne.",
+  "resultat": "Vedtak om refusjon.",
+  "hjemmel": "pbl § 18-8, § 18-9",
+  "malgruppe": [
+   "Grunneiere"
+  ]
+ },
+ "lb-rmp": {
+  "tittel": "Regionale miljøtilskudd i jordbruket (RMP)",
+  "omrade": "Landbruk",
+  "pliktart": "plikt",
+  "formal": "Redusere miljøbelastningen fra jordbruket.",
+  "resultat": "Vedtak om regionalt miljøtilskudd.",
+  "hjemmel": "regionale forskrifter om miljøtilskudd fastsatt av statsforvalteren (utenfor korpus)",
+  "malgruppe": [
+   "Gårdbrukere"
+  ]
+ },
+ "tl-legat": {
+  "tittel": "Legat",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-rekruttering": {
+  "tittel": "Rekrutterings- og bosettingsstipend",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-barn-unge": {
+  "tittel": "Forebyggende og inkluderende tiltak for barn og unge",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-miljo-fiske": {
+  "tittel": "Miljø-, fiske- og kalkingstilskudd",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-portaler": {
+  "tittel": "Generelle tilskuddsordninger og prosjektmidler",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-beredskap": {
+  "tittel": "Beredskaps- og hjertestartertilskudd",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-kulturstipend": {
+  "tittel": "Kulturstipend",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-idrettsstipend": {
+  "tittel": "Idrettsstipend",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-utdanningsstipend": {
+  "tittel": "Utdanningsstipend",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-fritidskasse": {
+  "tittel": "Fritidskasse og kontingentstøtte",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-arrangement": {
+  "tittel": "Arrangementstilskudd og underskuddsgaranti",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-integrering": {
+  "tittel": "Integreringstilskudd til frivillige",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-ungdomsmidler": {
+  "tittel": "Ungdomsmidler",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-seniormidler": {
+  "tittel": "Seniormidler",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-folkehelsemidler": {
+  "tittel": "Folkehelsemidler",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-helse-velferd": {
+  "tittel": "Helse- og velferdstilskudd til frivillige",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-naermiljo": {
+  "tittel": "Nærmiljø- og grendetilskudd",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-idrett": {
+  "tittel": "Idrettstilskudd og anleggsstøtte",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-kulturmidler": {
+  "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-naeringsfond": {
+  "tittel": "Næringsfond og næringstilskudd",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-private-veier": {
+  "tittel": "Tilskudd til private veier og brøyting",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-kulturpris": {
+  "tittel": "Kulturpris og andre priser",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-digitalisering": {
+  "tittel": "Digitaliserings- og kompetansemidler",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": ""
+ },
+ "tl-andre-tilskudd": {
+  "tittel": "Andre lokale tilskudd",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Restgruppe: tilskudd i tilskuddsklyngene som ingen av de andre typene passer."
+ },
+ "tl-spillemidler": {
+  "tittel": "Spillemidler til idrettsanlegg og nærmiljøanlegg",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Statlig ordning (Kultur- og likestillingsdepartementet); kommunen prioriterer søknadene, men tilskuddet er ikke en kommunal plikt."
+ },
+ "tl-ledsagerbevis": {
+  "tittel": "Ledsagerbevis",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Frivillig nasjonal ordning anbefalt av Helsedirektoratet; ingen lovplikt."
+ },
+ "tl-leie-lokaler": {
+  "tittel": "Leie av kommunale lokaler og anlegg",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Privatrettslig utleie."
+ },
+ "tl-pamelding": {
+  "tittel": "Påmelding til kurs og arrangementer",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Frivillige tilbud."
+ },
+ "tl-felling-traer": {
+  "tittel": "Felling av trær på kommunal grunn",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Kommunen som grunneier, ikke myndighet."
+ },
+ "tl-torg": {
+  "tittel": "Salgsplass og torgplass",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Kommunen som grunneier; eventuelt politivedtekt."
+ },
+ "tl-frivillighet": {
+  "tittel": "Frivilligsentral og frivillighetsregister",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Frivillig tilbud."
+ },
+ "tl-tt-kort": {
+  "tittel": "TT-kort (tilrettelagt transport)",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Fylkeskommunal ordning; kommunen behandler ofte søknaden."
+ },
+ "tl-utleie-bosetting": {
+  "tittel": "Utleie av private boliger til bosetting",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Avtalebasert; bosettingen skjer etter avtale med IMDi."
+ },
+ "tl-familiens-hus": {
+  "tittel": "Familiens hus og lavterskeltilbud til familier",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Lavterskeltilbud; delvis dekket av helsestasjon og barnevern."
+ },
+ "tl-fiske": {
+  "tittel": "Fiskekort",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Kommunen som grunneier."
+ },
+ "tl-tomt": {
+  "tittel": "Tildeling av kommunal tomt",
+  "omrade": "Tilleggstype (ikke lovpålagt)",
+  "pliktart": "tillegg",
+  "merknad": "Kommunen som grunneier."
+ }
+}

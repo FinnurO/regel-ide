@@ -1,0 +1,2043 @@
+{
+ "gruppe": "g3",
+ "agent": "jurist runde 1",
+ "vurderinger": [
+  {
+   "id": "228308f6-6278-48c6-94a4-371ba83eed9f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Personlig ansvarsrett som selvbygger (byggesaksforskriften § 6-8) er en del av søknaden om tillatelse til tiltak med ansvarsrett etter pbl § 20-3.",
+   "hentet_side": false
+  },
+  {
+   "id": "bc0f9e32-1462-4eea-824e-bf0a5c03c97b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "veg-avkjorsel"
+   ],
+   "begrunnelse": "Søknad om avkjørsel fra kommunal veg, veglova § 40.",
+   "hentet_side": false
+  },
+  {
+   "id": "39538a41-aebf-4f2f-b258-b42a104aa465",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-badeanlegg"
+   ],
+   "begrunnelse": "Melding om badstue etter forskrift for badeanlegg, bassengbad og badstu § 6.",
+   "hentet_side": false
+  },
+  {
+   "id": "ad0bbc79-a9fe-42ed-bfb9-04c98d996b92",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-bal"
+   ],
+   "begrunnelse": "Melding om bålbrenning etter forskrift om brannforebygging § 3.",
+   "hentet_side": false
+  },
+  {
+   "id": "1f056a6d-7b9a-4095-8caf-6eb6f212906d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-skole-bhg"
+   ],
+   "begrunnelse": "Melding/søknad om godkjenning av barnehager, skoler og SFO etter forskrift om helse og miljø § 15.",
+   "hentet_side": false
+  },
+  {
+   "id": "a42b93b5-96cd-4d69-b64b-83f7d3c368c0",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-skole-bhg"
+   ],
+   "begrunnelse": "Søknad om godkjenning etter forskrift om helse og miljø i barnehager og skoler (miljørettet helsevern).",
+   "hentet_side": false
+  },
+  {
+   "id": "c74205d0-6573-4384-a6fc-e5db3b56de69",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-skole-bhg"
+   ],
+   "begrunnelse": "Trinn 1 i godkjenningen etter forskrift om helse og miljø § 15.",
+   "hentet_side": false
+  },
+  {
+   "id": "e80f427b-c84a-4f1d-ae25-d63c37f3e1f1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-beboer"
+   ],
+   "begrunnelse": "Søknad om beboerparkering.",
+   "hentet_side": false
+  },
+  {
+   "id": "6b82a855-766b-4183-b4cb-a96266df67bd",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-retting"
+   ],
+   "begrunnelse": "Eier melder boligspesifikasjon (bruksenheter, BRA) for å få matrikkelen oppdatert/rettet; nærmeste master er retting av matrikkelen.",
+   "hentet_side": false
+  },
+  {
+   "id": "41f69eb5-3059-4239-8abe-eabea3ac4f5a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-bekymring"
+   ],
+   "begrunnelse": "Egenmelding fra eier av særskilt brannobjekt inngår i brannvesenets tilsyn etter brann- og eksplosjonsvernloven § 13, som er med i masterens hjemmel.",
+   "hentet_side": false
+  },
+  {
+   "id": "d34780e6-7978-4263-bbf5-673e0511429e",
+   "svar": "usikker",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Førehandsuttale før søknad om bruksendring/nye bueiningar/tilbygg. Siden (lest) sier ikke hvem som uttaler seg eller etter hvilket regelverk; kan være VA/veg-uttale (va-tilknytning) eller en forhåndsavklaring i byggesaken.",
+   "hentet_side": true
+  },
+  {
+   "id": "8b296d48-ba70-4882-8e54-e1db911dc0d4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "veg-byggegrense"
+   ],
+   "begrunnelse": "Dispensasjon fra byggegrense mot kommunal veg, veglova § 30.",
+   "hentet_side": false
+  },
+  {
+   "id": "1d7225af-2f8f-4f9d-9d5a-b44c03789659",
+   "svar": "feil",
+   "riktig_mal": [
+    "havn-tiltak"
+   ],
+   "begrunnelse": "Tiltak i sjø i havneområdet behandles etter havne- og farvannsloven § 14, ikke som byggesøknad etter pbl.",
+   "hentet_side": false
+  },
+  {
+   "id": "ca4aa79a-b2d3-498c-8272-b44783db72b3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse",
+    "pbl-uten-ansvarsrett"
+   ],
+   "begrunnelse": "Lenke til DiBKs samleside for byggesaksblanketter; dekker søknad med og uten ansvarsrett. Ikke et eget skjema, men tildelingen er ikke feil.",
+   "hentet_side": false
+  },
+  {
+   "id": "54468ebb-bd16-41bb-b8db-f4fbe6a540fc",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-dispensasjon"
+   ],
+   "begrunnelse": "Søknad om dispensasjon etter pbl § 19-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "22cb7c8e-78b7-4b99-85d2-8c8122c74a3f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-eiendomsinfo"
+   ],
+   "begrunnelse": "Utlevering av eiendomsopplysninger fra matrikkelen, matrikkellova § 30.",
+   "hentet_side": false
+  },
+  {
+   "id": "26c45ea9-f306-4344-a236-26da6fc884a5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Melding om ildsted gir registrering for feiing og tilsyn, forskrift om brannforebygging § 17.",
+   "hentet_side": false
+  },
+  {
+   "id": "930d132c-1ec5-463d-adf2-a02b0af9be48",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Egenerklæring om fyringsanlegg i fritidsbolig inngår i feiing og tilsyn.",
+   "hentet_side": false
+  },
+  {
+   "id": "afde7983-54d2-4dbf-b952-a3ee8267c296",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Melding om skorstein som ikke er i bruk gir fritak fra feiing/tilsyn i samme sak.",
+   "hentet_side": false
+  },
+  {
+   "id": "f031a237-33e1-4e9a-9ff3-aba36eb1f779",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Melding om installasjon av ildsted til feiervesenet.",
+   "hentet_side": false
+  },
+  {
+   "id": "ab760ae3-3000-4ff9-a065-78b9de139c6c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Søknad om ferdigattest avslutter byggesaken (pbl § 21-10), handling under tillatelse til tiltak.",
+   "hentet_side": false
+  },
+  {
+   "id": "26054d0a-aeea-4948-8a07-14dc41fad8e6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-forhandskonferanse"
+   ],
+   "begrunnelse": "Bestilling av forhåndskonferanse, pbl § 21-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "cf95115c-7009-4424-bca8-550ede889954",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-forhandskonferanse"
+   ],
+   "begrunnelse": "Bestilling av forhåndskonferanse, pbl § 21-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "8282925f-8714-489f-829b-6a1ad7316997",
+   "svar": "riktig",
+   "riktig_mal": [
+    "forurenset-grunn"
+   ],
+   "begrunnelse": "Tiltaksplan etter forurensningsforskriften kap. 2.",
+   "hentet_side": false
+  },
+  {
+   "id": "5b8b8318-4096-4514-a328-073b172f6270",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-frisor"
+   ],
+   "begrunnelse": "Melding/søknad om godkjenning av lokaler etter hygieneforskriften for frisør, hudpleie og tatovering.",
+   "hentet_side": false
+  },
+  {
+   "id": "d94ef342-9890-4f2c-be87-c65d1cd62931",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-fyrverkeri-avfyring"
+   ],
+   "begrunnelse": "Melding/søknad om oppskyting av fyrverkeri.",
+   "hentet_side": false
+  },
+  {
+   "id": "84bc1c8c-fb90-4fcf-9e8b-e069e765b4f4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-fyrverkeri-handel"
+   ],
+   "begrunnelse": "Søknad om løyve til handel med fyrverkeri.",
+   "hentet_side": false
+  },
+  {
+   "id": "ac13e6c3-1036-413d-a8db-99b4d18a0cd1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-fyrverkeri-handel"
+   ],
+   "begrunnelse": "Søknad om handel med pyroteknisk vare.",
+   "hentet_side": false
+  },
+  {
+   "id": "b6cbd6d9-2f43-4ef6-8640-25ba729ba9d8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Gjennomføringsplan er obligatorisk vedlegg i byggesak med ansvarsrett (byggesaksforskriften § 5-3).",
+   "hentet_side": false
+  },
+  {
+   "id": "07c1b556-6692-49e2-8de3-fd0159b0c3ac",
+   "svar": "riktig",
+   "riktig_mal": [
+    "veg-graving"
+   ],
+   "begrunnelse": "Gravetillatelse/gravemelding for kommunal veg og grunn.",
+   "hentet_side": false
+  },
+  {
+   "id": "247a20a2-0ec5-4f6d-ace8-dbeb4b85c8a0",
+   "svar": "riktig",
+   "riktig_mal": [
+    "veg-graving",
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Samleskjema: gravemelding/varslingsplan (veg-graving) og sanitærmelding (tilknytning til kommunalt VA). Tildelingen er riktig, men va-tilknytning mangler.",
+   "hentet_side": false
+  },
+  {
+   "id": "f61f482e-2a7c-496e-92f9-390139d923e8",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Kundeportalen gravemelding.no gjelder ledningspåvisning ved graving på privat eiendom; ikke gravetillatelse i kommunal veg eller grunn (veglova § 32). Siden kunne ikke leses (JavaScript).",
+   "hentet_side": true
+  },
+  {
+   "id": "6642482a-28e0-4187-b108-e445106d361e",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Uttalelse om kommunens økonomi (budsjett/omstilling) er ikke medvirkning i en planprosess etter pbl kap. 5. Skjemasiden var stengt.",
+   "hentet_side": true
+  },
+  {
+   "id": "816a0e41-5459-4f2e-9ea2-7ebb55b48e73",
+   "svar": "usikker",
+   "riktig_mal": [
+    "pbl-medvirkning"
+   ],
+   "begrunnelse": "Generelt høringsskjema som brukes for alle typer høringer, ikke bare planer. Siden kunne ikke leses (JavaScript).",
+   "hentet_side": true
+  },
+  {
+   "id": "bfdf025d-fd06-4d11-9420-3096ea3a3b80",
+   "svar": "usikker",
+   "riktig_mal": [
+    "pbl-medvirkning"
+   ],
+   "begrunnelse": "Samleskjema for innspill til kommuneplanen (pbl) og/eller omstillingsprosessen (økonomi); bare den første delen er planmedvirkning. Siden kunne ikke leses (Acos).",
+   "hentet_side": true
+  },
+  {
+   "id": "f1ee5344-cb75-4150-a09b-dfba327c60d8",
+   "svar": "usikker",
+   "riktig_mal": [
+    "pbl-medvirkning"
+   ],
+   "begrunnelse": "Generelt høyringsskjema; navnet avgjør ikke om det bare gjelder planhøyringar. Siden kunne ikke leses (omdirigeringsløkke).",
+   "hentet_side": true
+  },
+  {
+   "id": "c9aad7d3-0cc9-457e-bc0a-f87638e44db8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Igangsettingstillatelse er del av rammetillatelsen etter pbl § 21-2/§ 21-4.",
+   "hentet_side": false
+  },
+  {
+   "id": "1e219b9c-d1da-40d0-90dd-68bccadc86d4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-eiendomsinfo"
+   ],
+   "begrunnelse": "Bestilling av kart/situasjonskart med eiendomsgrenser; tilgang til eiendomsinformasjon.",
+   "hentet_side": false
+  },
+  {
+   "id": "256e42fa-4cfe-48a9-8ccf-6ae4a890cc97",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-kjoletarn"
+   ],
+   "begrunnelse": "Melding om kjøletårn og luftskrubber etter forskrift om miljørettet helsevern § 11c.",
+   "hentet_side": false
+  },
+  {
+   "id": "a8567698-0d2f-4e96-8435-c434be0f36c6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-klage"
+   ],
+   "begrunnelse": "Klage på bomiljø (helseskadelige miljøforhold), folkehelseloven § 8/§ 14.",
+   "hentet_side": false
+  },
+  {
+   "id": "d2b83469-d6cc-4ae3-bdbb-78f07bc0f260",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-arealoverforing"
+   ],
+   "begrunnelse": "Kartverkets erklæring om arealoverføring er et dokument i arealoverføringssaken (matrikkellova § 15).",
+   "hentet_side": false
+  },
+  {
+   "id": "35a3c65f-1604-4aff-9c59-cce91945d3d3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-deling"
+   ],
+   "begrunnelse": "Søknad om deling av grunneiendom (KF-415).",
+   "hentet_side": false
+  },
+  {
+   "id": "f2f4edbf-99ea-4b31-b72c-002655310190",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-grensejustering"
+   ],
+   "begrunnelse": "Grensejustering etter matrikkellova § 16.",
+   "hentet_side": false
+  },
+  {
+   "id": "d6623c79-62f4-4d3d-b8ce-cec5d804112f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-klarlegging"
+   ],
+   "begrunnelse": "Oppmålingsforretning over eksisterende grunneiendom/grensepåvisning etter målebrev er klarlegging av grense (matrikkellova § 17).",
+   "hentet_side": false
+  },
+  {
+   "id": "7a24f763-1cdd-4987-9e08-8b3c5f4effe4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-retting"
+   ],
+   "begrunnelse": "Krav om retting av matrikkelen, matrikkellova § 26.",
+   "hentet_side": false
+  },
+  {
+   "id": "4492d929-1533-4243-a47e-37ace855dbb2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-sammenslaing"
+   ],
+   "begrunnelse": "Krav om sammenslåing av tinglyste matrikkelenheter.",
+   "hentet_side": false
+  },
+  {
+   "id": "279033b2-fdb6-4cb5-a798-64d91a171696",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-meldeplikt"
+   ],
+   "begrunnelse": "Meldeplikt for campingplasser etter forskrift om miljørettet helsevern § 14.",
+   "hentet_side": false
+  },
+  {
+   "id": "306fbd76-de3e-4c91-8a93-aa4876007583",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Kvittering for nabovarsel er vedlegg til byggesøknaden (pbl § 21-3).",
+   "hentet_side": false
+  },
+  {
+   "id": "736e197e-f16b-49c4-b681-3763e3e40e56",
+   "svar": "riktig",
+   "riktig_mal": [
+    "oljetank"
+   ],
+   "begrunnelse": "Melding om sanering av oljetank.",
+   "hentet_side": false
+  },
+  {
+   "id": "f78b9de6-c908-4d99-ac6f-2eeb58875d49",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-arrangement"
+   ],
+   "begrunnelse": "Melding om overnatting til brannvesenet, brann- og eksplosjonsvernloven § 7.",
+   "hentet_side": false
+  },
+  {
+   "id": "26601276-f441-4ff6-8bf5-83ba649d6150",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Søknad om parkeringstillatelse for forflytningshemmede.",
+   "hentet_side": false
+  },
+  {
+   "id": "35c4b45a-51f0-46e8-8a34-b50e21e8e87d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Parkeringsbevis for rørslehemma.",
+   "hentet_side": false
+  },
+  {
+   "id": "44036abe-ee45-4e22-8d3b-53605b9cecba",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Parkeringsløyve for forflyttingshemma.",
+   "hentet_side": false
+  },
+  {
+   "id": "c0aa2782-3244-4d9d-873b-5b9a6645f753",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Parkeringstillatelse for institusjon med forflytningshemmede (KF-667); samme ordning etter forskrift om parkering for forflytningshemmede. Siden nevner ikke hjemmel.",
+   "hentet_side": true
+  },
+  {
+   "id": "ee4a608b-cf3e-4e64-9d67-0675b2027605",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Søknad om parkeringstillatelse for forflytningshemmede.",
+   "hentet_side": false
+  },
+  {
+   "id": "58c57085-8c88-4413-bdfc-edd1a7214a8d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-gebyrklage"
+   ],
+   "begrunnelse": "Klage på parkeringsgebyr/kontrollsanksjon.",
+   "hentet_side": false
+  },
+  {
+   "id": "dcb1bb5f-8f3a-4dea-a12d-61a7d1728c71",
+   "svar": "feil",
+   "riktig_mal": [
+    "ny: Melding om tiltak unntatt søknadsplikt (pbl § 20-5, byggesaksforskriften § 4-1)"
+   ],
+   "begrunnelse": "Melding om plassering etter ferdigstillelse er meldingen for oppdatering av kartgrunnlaget for tiltak unntatt søknadsplikt (pbl § 20-5, byggesaksforskriften § 4-1), ikke søknad om tillatelse uten ansvarsrett (§ 20-4). Siden kunne ikke leses.",
+   "hentet_side": true
+  },
+  {
+   "id": "b76cec0a-f6f3-4df6-8539-e2da0528622e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-privat-plan"
+   ],
+   "begrunnelse": "Privat forslag om endring av reguleringsplan (pbl § 12-14 med § 12-11); behandles som privat planforslag.",
+   "hentet_side": false
+  },
+  {
+   "id": "0c200f1d-c3f1-4431-acbe-d003e9f3b441",
+   "svar": "feil",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Sluttrapport med avfallsplan for nybygg er dokumentasjon i byggesaken (byggteknisk forskrift § 9-9, ferdigattest), ikke renovasjon av husholdningsavfall.",
+   "hentet_side": false
+  },
+  {
+   "id": "81110058-7be2-40c7-a233-c120f1058ba2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "renovasjon"
+   ],
+   "begrunnelse": "Søknad om fritak fra renovasjonsordningen.",
+   "hentet_side": false
+  },
+  {
+   "id": "14a5861b-0f88-4dc9-a66e-dacce9abf87d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Miljøsaneringsbeskrivelse (byggteknisk forskrift § 9-7) er vedlegg til søknad om tiltak/riving.",
+   "hentet_side": false
+  },
+  {
+   "id": "42847309-4e57-463a-88ab-44f2f1964f0a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "seksjonering"
+   ],
+   "begrunnelse": "Departementets søknadsskjema om seksjonering, brukt i kommunens seksjoneringssak.",
+   "hentet_side": false
+  },
+  {
+   "id": "bb79ca95-0ae7-44e1-aa75-8dcb1ba3e2c8",
+   "svar": "feil",
+   "riktig_mal": [
+    "ny: Melding om forsøpling og forurensning (forurensningsloven § 28, § 37)"
+   ],
+   "begrunnelse": "Siden viser tre kategorier: forsøpling (behandles av BIR), forureining (brannvesenet) og skadedyr (særlig rotter i avløp og på kommunal eiendom). Ingen av dem er klage på helseskadelige miljøforhold etter folkehelseloven.",
+   "hentet_side": true
+  },
+  {
+   "id": "7fad19ce-072a-43a9-a560-f784ce601085",
+   "svar": "feil",
+   "riktig_mal": [
+    "mhv-klage"
+   ],
+   "begrunnelse": "Melding om helseskadelige forhold i en barnehage er ikke søknad om godkjenning etter § 15, men melding om miljøforhold.",
+   "hentet_side": false
+  },
+  {
+   "id": "37403c99-c209-408a-812f-d8f9723d59ef",
+   "svar": "riktig",
+   "riktig_mal": [
+    "avl-slam"
+   ],
+   "begrunnelse": "Årsrapport om slamtømming for anlegg med egen tømmeavtale, del av slamtømmingsordningen.",
+   "hentet_side": false
+  },
+  {
+   "id": "e88b4804-5090-4f77-b065-8b19b8d13a11",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-arrangement"
+   ],
+   "begrunnelse": "Melding om større arrangement til brannvesenet.",
+   "hentet_side": false
+  },
+  {
+   "id": "4ed2977d-6029-43ea-a941-9207c15e23cb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-stoy"
+   ],
+   "begrunnelse": "Melding om overskridelse av støygrenser ved bygg- og anleggsvirksomhet.",
+   "hentet_side": false
+  },
+  {
+   "id": "aa6c0888-5772-453c-8920-0748001f3a70",
+   "svar": "usikker",
+   "riktig_mal": [],
+   "begrunnelse": "Kontrollskjema fra havnevesenet; uklart om det gjelder tiltak i sjø.",
+   "hentet_side": false
+  },
+  {
+   "id": "d62f55a2-8d51-4ca7-baf1-c0f158aaa7e1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-uten-ansvarsrett"
+   ],
+   "begrunnelse": "DiBK-blankett 5153, søknad om tiltak uten ansvarsrett (pbl § 20-4).",
+   "hentet_side": false
+  },
+  {
+   "id": "d16a70b9-39da-4b72-8e6c-43713a564e27",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-ulovlighet"
+   ],
+   "begrunnelse": "Melding om mulig ulovlig byggetiltak.",
+   "hentet_side": false
+  },
+  {
+   "id": "8170c584-8575-435c-a696-0aa4b787eb33",
+   "svar": "riktig",
+   "riktig_mal": [
+    "avl-oljeholdig"
+   ],
+   "begrunnelse": "Ferdigmelding for olje- og fettutskiller i påslippssaken (forurensningsforskriften kap. 15). Lenken gav feilside.",
+   "hentet_side": true
+  },
+  {
+   "id": "162a5d18-dcf2-41bf-afa0-6e7688bac0c5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "avl-utslipp"
+   ],
+   "begrunnelse": "Avløp/utslipp i spredt bebyggelse, forurensningsforskriften kap. 12.",
+   "hentet_side": false
+  },
+  {
+   "id": "21227227-b6b4-4ac4-b523-d97150e5433f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "avl-utslipp"
+   ],
+   "begrunnelse": "Søknad om utslippstillatelse.",
+   "hentet_side": false
+  },
+  {
+   "id": "452312df-5abb-4366-a5b1-8ec7fd0b68c7",
+   "svar": "feil",
+   "riktig_mal": [
+    "avl-oljeholdig"
+   ],
+   "begrunnelse": "Utslipp og påslipp av oljeholdig avløpsvann er forurensningsforskriften kap. 15/§ 15A-4, ikke mindre avløpsanlegg (kap. 12).",
+   "hentet_side": false
+  },
+  {
+   "id": "064ce7fb-b100-4f40-8692-f97737f5d701",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Frakobling avslutter tilknytningen/abonnementet.",
+   "hentet_side": false
+  },
+  {
+   "id": "7d0d575a-d63b-4c01-b643-9cfbeb03ef51",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Nytt abonnement eller melding om endring.",
+   "hentet_side": false
+  },
+  {
+   "id": "c6f588f2-aab1-47d9-8825-0571a849da05",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Søknad om tilknytning og endringsmelding.",
+   "hentet_side": false
+  },
+  {
+   "id": "de3d8e25-40db-4437-a805-c669a534ba17",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Sanitærabonnement (søknad om tilknytning) og melding om endring.",
+   "hentet_side": false
+  },
+  {
+   "id": "de665245-5c77-4507-bae4-959c1ef9d7bb",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-miljo-fiske"
+   ],
+   "begrunnelse": "Kommunal tilskotsordning for oppgradering av private avløpsanlegg; ikke lovpålagt og ikke tilknytning til kommunalt nett. Miljøtilskudd (ev. tl-andre-tilskudd). Siden kunne ikke leses.",
+   "hentet_side": true
+  },
+  {
+   "id": "16c6cd3b-c2c4-4d4c-86c7-79ea36448cf0",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Bestilling av vannmåler ved installasjon er del av tilknytning og abonnement.",
+   "hentet_side": false
+  },
+  {
+   "id": "18946932-84be-417d-b2b2-a72991900fca",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Melding om installasjon av vannmåler i abonnementet.",
+   "hentet_side": false
+  },
+  {
+   "id": "bb2a53f2-2170-47df-9b5f-26a8c05e522a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Registrering av installert vannmåler i abonnementet.",
+   "hentet_side": false
+  },
+  {
+   "id": "5846bbb4-4a1c-4910-a6a1-e42ccbfe684a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Avstandserklæring (nabosamtykke, pbl § 29-4) er vedlegg i byggesaken.",
+   "hentet_side": false
+  },
+  {
+   "id": "71bcad4a-6aeb-4e95-90be-e85766324442",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Avstandserklæring/nabosamtykke er vedlegg i byggesaken.",
+   "hentet_side": false
+  },
+  {
+   "id": "2315b7db-413e-4b14-b5dc-b3c31660c905",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-medvirkning"
+   ],
+   "begrunnelse": "Innspill til plansaker på høring, pbl § 5-2.",
+   "hentet_side": false
+  },
+  {
+   "id": "c65e5bb5-b1f8-4e43-b5cb-214dc43ef456",
+   "svar": "riktig",
+   "riktig_mal": [
+    "avl-oljeholdig"
+   ],
+   "begrunnelse": "Registrering av fettutskillere i påslippsregimet.",
+   "hentet_side": false
+  },
+  {
+   "id": "f1d9b171-e33e-4c8d-a89a-b00115ddf260",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Melding om oppstart/ferdigstillelse av tiltak i byggesak.",
+   "hentet_side": false
+  },
+  {
+   "id": "4b4ddb15-98c7-4690-82ae-8292f3d07487",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Siden bekrefter at skjemaet er for å laste opp dokument som manglar i byggesøknaden (situasjonskart, ansvarsrett, gjennomføringsplan osv.).",
+   "hentet_side": true
+  },
+  {
+   "id": "f53434b4-a4d3-41a9-9daf-0a032d1788c7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "DiBK-blankett 5149, kontrollerklæring med sluttrapport i byggesak.",
+   "hentet_side": false
+  },
+  {
+   "id": "0faf851c-47ad-4df1-a6cd-fb0652116fc5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Kontroll av tilbakestrømningsvern er vilkår for tilknytningen (abonnementsvilkår).",
+   "hentet_side": false
+  },
+  {
+   "id": "75a68760-b0cd-401c-90a8-b4a94fc3afd2",
+   "svar": "usikker",
+   "riktig_mal": [
+    "matr-deling"
+   ],
+   "begrunnelse": "Generelt matrikkelskjema; uklart om det bare gjelder deling.",
+   "hentet_side": false
+  },
+  {
+   "id": "4c4ec55a-d4b2-49f5-95b3-4ea4b59f440f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Naboerklæring er vedlegg i byggesak.",
+   "hentet_side": false
+  },
+  {
+   "id": "2aaf4b77-71a2-4714-9750-0b3cae947adc",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Nabosamtykke er vedlegg i byggesak.",
+   "hentet_side": false
+  },
+  {
+   "id": "7f7adf89-54fa-44e4-b431-b1714c8b3eeb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-privat-plan"
+   ],
+   "begrunnelse": "Bestilling av oppstartsmøte for privat planforslag, pbl § 12-8.",
+   "hentet_side": false
+  },
+  {
+   "id": "3fc15f08-3190-4a90-a659-a4b9fe7f48c6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Melding om tilbakestrømningsvern er del av tilknytningsvilkårene.",
+   "hentet_side": false
+  },
+  {
+   "id": "0106cfd8-3bd5-4152-a1e6-d0352e3bd0ab",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "KF-463 er kommunenes vannmålerregistrering (samme KF-nummer som «Vannmåler - Registrering») i abonnementet. Siden viste bare innledning.",
+   "hentet_side": true
+  },
+  {
+   "id": "3a48c086-1b6c-41cd-beaa-e03c278ddbb7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Bestilling av vannavstengning for arbeid på stikkledning, del av tilknytning/abonnement.",
+   "hentet_side": false
+  }
+ ],
+ "monstre": [
+  {
+   "klynge": "k:ansvarsrett",
+   "monster": "ansvar for barn",
+   "eksempler": [
+    "Erklæring om ansvar for barn i barnehage",
+    "Erklæring om ansvar for barn i skolen"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "bhg-plass",
+    "skole-plass"
+   ],
+   "begrunnelse": "Erklæring om foreldreansvar/hvem som har ansvar for barnet i barnehage eller skole; ikke ansvarsrett i byggesak."
+  },
+  {
+   "klynge": "k:ansvarsrett",
+   "monster": "fakturering",
+   "eksempler": [
+    "Erklæring om ansvar for fakturering og intern fordeling av variabelt vann- og avløpsgebyr"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ny: Vann- og avløpsgebyr (måleravlesning, fritak, reduksjon, klage) – forurensningsforskriften kap. 16 og lokal gebyrforskrift"
+   ],
+   "begrunnelse": "Gjelder fordeling av vann- og avløpsgebyr mellom abonnenter, ikke ansvarsrett (se gebyrmønsteret i k:vannmaler; alternativt va-tilknytning)."
+  },
+  {
+   "klynge": "k:bruksendring",
+   "monster": "[Hh]ybel",
+   "eksempler": [
+    "Hybelformidling - søk om hybel",
+    "Hybelhus, Inndyr (Myrvang) (1838)",
+    "Rapport fra hybelvert",
+    "Hybelbygg"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "ny: Hybelformidling og utleie av kommunale hybler"
+   ],
+   "begrunnelse": "Formidling og utleie av hybler er ikke bruksendring etter pbl § 20-1."
+  },
+  {
+   "klynge": "k:bruksendring",
+   "monster": "overnatting",
+   "eksempler": [
+    "Melding om overnatting / mellombels bruksendring"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "brann-arrangement"
+   ],
+   "begrunnelse": "Melding om overnatting i lokaler går til brannvesenet etter brann- og eksplosjonsvernloven § 7."
+  },
+  {
+   "klynge": "k:byggesoknad",
+   "monster": "sjø|havn|hamne|farvann|farvass",
+   "eksempler": [
+    "Søknad om tiltak i sjø",
+    "Søknad om tiltak etter havne- og farvannsloven",
+    "Søknad om tiltak i sjø - Arendal havn",
+    "Søknad om tiltak etter hamne- og farvasslova"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "havn-tiltak"
+   ],
+   "begrunnelse": "Tiltak i sjø etter havne- og farvannsloven § 14 er egen master; pbl-tillatelse i tillegg bare når skjemaet også er byggesøknad."
+  },
+  {
+   "klynge": "k:byggesoknad",
+   "monster": "[Ii]nnsyn",
+   "eksempler": [
+    "Innsyn i byggesaksdokumentasjon (KF-293)",
+    "Innsyn i byggesaker"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Innsyn etter offentleglova er ikke en handling i søknaden om tillatelse."
+  },
+  {
+   "klynge": "k:byggesoknad",
+   "monster": "førespurnad|[Ff]orespørsel til",
+   "eksempler": [
+    "Forespørsel til byggesak",
+    "Generell førespurnad til plan og byggesak"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Generelle henvendelser til byggesaksavdelingen."
+  },
+  {
+   "klynge": "k:byggesoknad",
+   "monster": "saksbehandler|oppstartsmøte",
+   "eksempler": [
+    "Byggesak - Bestilling av møte med saksbehandler",
+    "Byggesak - bestilling av tid hos saksbehandler",
+    "Byggesak - bestilling av oppstartsmøte"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "pbl-forhandskonferanse"
+   ],
+   "begrunnelse": "Møte med byggesaksbehandler før søknad er forhåndskonferanse (pbl § 21-1). «Oppstartsmøte» kan også være oppstartsmøte før igangsetting; usikkert."
+  },
+  {
+   "klynge": "k:byggesoknad",
+   "monster": "fradeling|arealoverføring",
+   "eksempler": [
+    "Søknad om tillatelse til tiltak - fradeling / arealoverføring",
+    "Blanketter for byggesaker og fradeling - Ekstern link"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "matr-deling",
+    "matr-arealoverforing"
+   ],
+   "begrunnelse": "Deling (pbl § 20-1 m) og arealoverføring har egne mastere."
+  },
+  {
+   "klynge": "k:byggesoknad",
+   "monster": "avløpsrenseanlegg",
+   "eksempler": [
+    "Oppgradering av privat avløpsrenseanlegg - Søknad om tillatelse til tiltak eSkjema"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "avl-utslipp",
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Privat avløpsanlegg krever utslippstillatelse (forurensningsforskriften kap. 12) i tillegg til tiltakstillatelse."
+  },
+  {
+   "klynge": "k:byggesoknad",
+   "monster": "språkutvikling|hol eik|[Dd]ette trenger ikke|^Bolig, bygg og eiendom",
+   "eksempler": [
+    "Søknad om tiltak for å styrke språkutviklingen blant minoritetsspråklige barn",
+    "Søknad om tiltak på hol eik",
+    "Dette trenger ikke byggesøknad"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Språktilskuddet er en statlig tilskuddsordning til barnehager; hul eik gjelder naturmangfoldloven (utvalgt naturtype); resten er informasjonssider."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "[Rr]enovasjon",
+   "eksempler": [
+    "Renovasjon - Søknad om dispensasjon for fritak/endring av abonnement (KF-502)",
+    "Søknad om dispensasjon fra ordinær renovasjonsordning"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "renovasjon"
+   ],
+   "begrunnelse": "Fritak/endring i renovasjonsordningen etter lokal renovasjonsforskrift, ikke pbl § 19-2."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "norskferdighe|personale",
+   "eksempler": [
+    "Søknad om mellombels dispensasjon frå kravet om norskferdigheiter",
+    "Søknad om midlertidig dispensasjon fra kravet om norskferdigheter",
+    "Søknad om midlertidig dispensasjon fra krav til personale"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "bhg-disp-utdanning"
+   ],
+   "begrunnelse": "Dispensasjon fra norsk- og utdanningskravet i barnehage. «Krav til personale» er trolig samme ordning, men usikkert."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "pedagognorm",
+   "eksempler": [
+    "Søknad om dispensasjon frå pedagognorm"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "bhg-disp-pedagognorm"
+   ],
+   "begrunnelse": "Dispensasjon fra pedagognormen i barnehage."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "[Oo]ljetank",
+   "eksempler": [
+    "Gjenfylling av nedgravd oljetank, søknad om dispensasjon",
+    "Søknad om dispensasjon fra å grave opp oljetank med kapasitet til å oppbevare mer enn 3200 liter olje"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "oljetank"
+   ],
+   "begrunnelse": "Unntak fra krav om opptak av nedgravd oljetank etter lokal forskrift/forurensningsforskriften kap. 1, ikke pbl."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "[Aa]vk[øo]y?r|byggjegrens",
+   "eksempler": [
+    "Avkøyrsel/dispensasjon - kommunal veg",
+    "Kommunal veg - Søknad om avkøyrsle / dispensasjon frå byggjegrense",
+    "Søknad om dispensasjon frå byggjegrensa"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "veg-avkjorsel",
+    "veg-byggegrense"
+   ],
+   "begrunnelse": "Avkjørsel og dispensasjon fra byggegrense mot kommunal veg (veglova § 40 og § 30). «Dispensasjon frå byggjegrensa» alene kan også gjelde byggegrense i plan; da usikkert."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "[Dd]eling",
+   "eksempler": [
+    "Søknad om deling/dispensasjon og rekvisisjon av oppmåling - uten byggesaksbehandling",
+    "Søknad om deling/dispensasjon av tomt/eigedom"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "matr-deling",
+    "pbl-dispensasjon"
+   ],
+   "begrunnelse": "Samleskjema; dispensasjon er riktig, men deling mangler."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "utmark",
+   "eksempler": [
+    "Dispensasjon fra lova om ferdsel i utmark - søke (pdf)"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "motorferdsel"
+   ],
+   "begrunnelse": "Dispensasjon etter motorferdselloven."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "VA-norm",
+   "eksempler": [
+    "Vatn og avløp - søknad om dispensasjon frå VA-norm"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Avvik fra kommunens VA-norm gjelder tilknytningen, ikke pbl § 19-2."
+  },
+  {
+   "klynge": "k:dispensasjon-pbl",
+   "monster": "[Rr]egionale miljøkrav|fartsbegrensning|klausulering",
+   "eksempler": [
+    "Søknad om dispensasjon fra Regionale miljøkrav 3 pkt. 5 og 6",
+    "Søknad om dispensasjon fra fartsbegrensning - Arendal havn",
+    "Søknad om dispensasjon fra klausuleringsbestemmelsene Stakkastadvatnet"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Andre hjemler (regionale miljøkrav i jordbruket, fartsforskrift i havn, klausulering av drikkevannskilde) uten egen master; ikke pbl-dispensasjon."
+  },
+  {
+   "klynge": "k:ferdigattest-brukstillatelse",
+   "monster": "avløp|utslepp",
+   "eksempler": [
+    "Søknad om ferdigattest - kapittel 12 - privat avløpsanlegg",
+    "Søknad om ferdigattest for private utslepp"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "avl-utslipp"
+   ],
+   "begrunnelse": "Ferdigattest/ferdigmelding for privat avløpsanlegg i utslippssaken etter forurensningsforskriften kap. 12."
+  },
+  {
+   "klynge": "k:forhandskonferanse",
+   "monster": "^Planforhåndskonferanse",
+   "eksempler": [
+    "Planforhåndskonferanse",
+    "Planforhåndskonferanse - bestilling"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "pbl-privat-plan"
+   ],
+   "begrunnelse": "Forhåndskonferanse om planarbeid hører til private planforslag (pbl § 12-8), ikke byggesak."
+  },
+  {
+   "klynge": "k:igangsettingstillatelse",
+   "monster": "ledninger|gravearbeid",
+   "eksempler": [
+    "Kvalitetskontroll og igangsetting av nye ledninger",
+    "Melding om igangsetting av gravearbeid"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "va-tilknytning",
+    "veg-graving"
+   ],
+   "begrunnelse": "Ledninger: VA-tilknytning; gravearbeid: gravetillatelse. Ikke igangsettingstillatelse etter pbl § 21-2."
+  },
+  {
+   "klynge": "k:nabovarsel",
+   "monster": "[Nn]aboliste|Tromsøbolig",
+   "eksempler": [
+    "Bestill naboliste for nabovarsling",
+    "Nabovarsel bolig - Tromsøbolig KF"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "matr-eiendomsinfo"
+   ],
+   "begrunnelse": "Naboliste er utlevering fra matrikkelen. Tromsøbolig-varselet er et varsel fra kommunens boligforetak om eget tiltak, ikke et skjema for innbyggeren (riktig mål: ingen)."
+  },
+  {
+   "klynge": "k:plassering-ferdigstilt-tiltak",
+   "monster": "SOSI|[Ii]nnmåling",
+   "eksempler": [
+    "SOSI - Innmåling av grunnmur",
+    "SOSI – Innmåling av vann og avløp",
+    "SOSI – Innmåling av veg",
+    "Kontrollskjema for innmåling og dokumentasjon"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Innmåling av grunnmur er dokumentasjon i byggesak med ansvarsrett; VA-innmåling hører til va-tilknytning; veg-innmåling er usikker. Ingen av dem gjelder tiltak uten ansvarsrett."
+  },
+  {
+   "klynge": "k:plassering-ferdigstilt-tiltak",
+   "monster": "oppmålingsforretning",
+   "eksempler": [
+    "Rekvisisjon av oppmålingsforretning for ikke søknadspliktige tiltak"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "matr-deling"
+   ],
+   "begrunnelse": "Rekvisisjon av oppmålingsforretning er matrikkelsak."
+  },
+  {
+   "klynge": "k:reguleringsplan-oppstart",
+   "monster": "individuell plan|ansvarsgruppe",
+   "eksempler": [
+    "Oppstart og avslutning av ansvarsgruppe, individuell plan og koordinator"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ho-ip",
+    "ho-koordinator"
+   ],
+   "begrunnelse": "Individuell plan og koordinator i helse og omsorg; treff på ordet «plan»."
+  },
+  {
+   "klynge": "k:reguleringsplan-oppstart",
+   "monster": "^Byggesak, arealplan og eiendom",
+   "eksempler": [
+    "Byggesak, arealplan og eiendom Kart og eiendomsdata, byggesøknad, tomter, ..."
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Temaside, ikke skjema."
+  },
+  {
+   "klynge": "k:tiltak-uten-ansvarsrett",
+   "monster": "dispensasjon",
+   "eksempler": [
+    "Tiltak - søknad om tillatelse til tiltak uten ansvarsrett med dispensasjonssøknad"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "pbl-uten-ansvarsrett",
+    "pbl-dispensasjon"
+   ],
+   "begrunnelse": "Samleskjema; tiltak uten ansvarsrett er riktig, men dispensasjon mangler."
+  },
+  {
+   "klynge": "k:tiltak-uten-ansvarsrett",
+   "monster": "[Dd]eling|arealoverføring|matrikulering",
+   "eksempler": [
+    "Byggesak - Deling av eigedom - søknad om løyve til tiltak utan ansvarsrett",
+    "Fradeling eller arealoverføring -tiltak uten ansvarsrett",
+    "Søknad om løyve til tiltak utan ansvarsrett og krav om matrikulering og oppmålingsforretning"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "matr-deling",
+    "matr-arealoverforing"
+   ],
+   "begrunnelse": "Deling etter pbl § 20-1 m og arealoverføring har egne mastere (matr-deling har pbl § 20-1 m i hjemmelen)."
+  },
+  {
+   "klynge": "k:renovasjon",
+   "monster": "avfallsplan|[Ss]luttrapport",
+   "eksempler": [
+    "Sluttrapport med avfallsplan - nybygg",
+    "Sluttrapport om avfallsplan nybygg"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Sluttrapport for byggavfall (byggteknisk forskrift § 9-9) leveres for ferdigattest i byggesaken; ikke husholdningsrenovasjon."
+  },
+  {
+   "klynge": "k:matrikkel-arealoverforing",
+   "monster": "[Ss]ynfaring|omdisponering",
+   "eksempler": [
+    "Synfaring i samband med omdisponering/deling/arealoverføring"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "lb-omdisponering",
+    "lb-deling"
+   ],
+   "begrunnelse": "Synfaring ved omdisponering/deling er landbrukssak etter jordlova § 9 og § 12."
+  },
+  {
+   "klynge": "k:matrikkel-deling",
+   "monster": "[Bb]arnehage|SFO|elev",
+   "eksempler": [
+    "Kommunal barnehage/SFO - Bekreftelse på endring av betaler eller deling på betaling",
+    "Samtykke til deling av opplysninger om eleven, og tilgang til digitale tjenester, til andre enn foresatte"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "bhg-plass",
+    "skole-sfo"
+   ],
+   "begrunnelse": "Treff på ordet «deling». Betalerendring gjelder barnehageplass/SFO; elevsamtykket er ikke en tjeneste (riktig mål: ingen)."
+  },
+  {
+   "klynge": "k:matrikkel-retting",
+   "monster": "oppretting",
+   "eksempler": [
+    "Søknad om oppretting eller endring av matrikkeleining (PDF, 61 kB)"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "matr-deling"
+   ],
+   "begrunnelse": "Oppretting av ny matrikkelenhet er deling/oppretting (matrikkellova § 9), ikke retting (§ 26)."
+  },
+  {
+   "klynge": "k:kartbestilling",
+   "monster": "VA kartdata",
+   "eksempler": [
+    "Bestilling av VA kartdata"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Ledningskart, ikke eiendomsinformasjon fra matrikkelen."
+  },
+  {
+   "klynge": "k:byggegrense-veg-dispensasjon",
+   "monster": "[Aa]vkjørsel|[Aa]vkøyr",
+   "eksempler": [
+    "Avkjørsel eller dispensasjon fra byggegrenser - søknad om",
+    "Søknad om avkjørsel / byggegrense etter vegloven"
+   ],
+   "antall": 6,
+   "riktig_mal": [
+    "veg-avkjorsel",
+    "veg-byggegrense"
+   ],
+   "begrunnelse": "Samleskjema for avkjørsel og byggegrense; avkjørsel mangler."
+  },
+  {
+   "klynge": "k:byggegrense-veg-dispensasjon",
+   "monster": "[Ff]ylkesveg",
+   "eksempler": [
+    "Fylkesveg: Dispensasjon fra byggegrense (Møre og Romsdal fylkeskommune.no)"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Fylkeskommunen er vegmyndighet; ikke kommunens tjeneste."
+  },
+  {
+   "klynge": "k:graving-kommunal-veg",
+   "monster": "[Ss]anitær",
+   "eksempler": [
+    "Gravemelding, sanitærmelding og varslingsplan (KF-141)",
+    "Ferdigmelding på arbeid - graving og sanitærinnstallasjon"
+   ],
+   "antall": 15,
+   "riktig_mal": [
+    "veg-graving",
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Samleskjema; sanitærmelding er melding om tilknytning/arbeid på VA-anlegg. Gravetillatelse er riktig, men va-tilknytning mangler."
+  },
+  {
+   "klynge": "k:graving-kommunal-veg",
+   "monster": "oljetank|vernede fartøy|privat eiendom",
+   "eksempler": [
+    "Søknad om attfylling av nedgravd oljetank uten oppgraving",
+    "Tilskudd til sikring og istandsetting av vernede fartøy",
+    "Gravemelding privat eiendom"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "oljetank"
+   ],
+   "begrunnelse": "Oljetank: oljetank-masteren. Vernede fartøy er Riksantikvarens tilskudd, og privat-eiendom-portalen er ledningspåvisning (riktig mål: ingen for de to)."
+  },
+  {
+   "klynge": "k:beboerparkering",
+   "monster": "(?i)klage",
+   "eksempler": [
+    "Parkering - klage på ilagt parkeringsavgift eller -gebyr",
+    "Parkering - KLAGESKJEMA.pdf",
+    "Klage på P-App, parkeringsavtaler eller fakturering av parkering"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "park-gebyrklage"
+   ],
+   "begrunnelse": "Klage på parkeringsgebyr. Klage på P-App/avtaler/fakturering er ikke gebyrklage (riktig mål: ingen)."
+  },
+  {
+   "klynge": "k:beboerparkering",
+   "monster": "forfl?y?t?ningshemmede|forlytningshemmede|[Ll]egeerklæring",
+   "eksempler": [
+    "Søknad om parkeringstilllatelse for forlytningshemmede",
+    "Legeerklæring - parkering"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Parkeringstillatelse for forflytningshemmede."
+  },
+  {
+   "klynge": "k:beboerparkering",
+   "monster": "sykkelparkering",
+   "eksempler": [
+    "Støtte til sykkelparkering ved borettslag og sameier - søknad"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Kommunalt tilskudd, ikke beboerparkering."
+  },
+  {
+   "klynge": "k:beboerparkering",
+   "monster": "leie av parkeringsplass|årskort|[Ss]esongkort|næringsdrivende",
+   "eksempler": [
+    "Søknad om leie av parkeringsplass",
+    "Parkering - søknad måneds- / kvartals eller årskort",
+    "Sesongkort til parkeringsplassen på Tenvik",
+    "Parkeringstillatelse for næringsdrivende"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av parkeringsplass/periodekort er privatrettslig utleie, ikke beboerparkering etter parkeringsforskriften § 29. Næringsparkering er usikker."
+  },
+  {
+   "klynge": "k:parkering-forflytningshemmede",
+   "monster": "TT-kort|[Tt]ransport(tj|t)eneste",
+   "eksempler": [
+    "Søknad om transporttjeneste for forflytningshemmede",
+    "Transporttjeneste for forflytningshemmede (TT-kort) - søknad",
+    "Legeerklæring - vedlegg til søknad om transportteneste for forflytningshemma (TT-kort)"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "tl-tt-kort"
+   ],
+   "begrunnelse": "TT-kort er fylkeskommunal ordning, ikke parkeringstillatelse. (Mønsteret treffer ikke «institusjon som transporterer».)"
+  },
+  {
+   "klynge": "k:parkering-forflytningshemmede",
+   "monster": "ordinært parkeringskort",
+   "eksempler": [
+    "Søknad om ordinært parkeringskort"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Ordinært parkeringskort er ikke tillatelse for forflytningshemmede."
+  },
+  {
+   "klynge": "k:tiltak-i-sjo",
+   "monster": "leie|kaier|[Aa]rrangement",
+   "eksempler": [
+    "Søknad om langtidsleie i Lillesand Gjestehavn",
+    "Søknad om bruk av offentlige kaier - Arendal havn",
+    "Søknad om arrangement - Arendal havn"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av havneplass/kai er privatrettslig, ikke tillatelse etter havne- og farvannsloven § 14."
+  },
+  {
+   "klynge": "k:tiltak-i-sjo",
+   "monster": "Fiskeridirektoratet|kysthavn|[Kk]artlegging|deleforbud|Check form|Kontrollskjema",
+   "eksempler": [
+    "Diverse skjema til bruk i akvakultur-forvaltningen - Fiskeridirektoratet",
+    "Fosen kysthavn",
+    "Kartlegging av småbåthavner",
+    "Spørsmål om bygge- og deleforbud Fjordveien, Melløs og Moss havn",
+    "Kontrollskjema - Øksnes Havnevesen KF"
+   ],
+   "antall": 6,
+   "riktig_mal": [],
+   "begrunnelse": "Statlig (Fiskeridirektoratet), lenker, kartlegging, generelle spørsmål og havnevesenets kontrollskjema; ingen er søknad om tiltak i sjø."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "mobil|[Tt]elefon|bredbånd|[Kk]antin|matabonnement|sim kort|Mport",
+   "eksempler": [
+    "Bestilling av privat mobilabonnement med kommunale vilkår",
+    "Telefonabonnement undervisningspersonale",
+    "Abonnementbestilling av mat og drikke i Rådhuskantina",
+    "Søknad refusjon av matabonnement"
+   ],
+   "antall": 14,
+   "riktig_mal": [],
+   "begrunnelse": "Interne skjema for ansatte (mobil, telefon, kantine); treff på ordet «abonnement»."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "renovasjon",
+   "eksempler": [
+    "Bestilling og endring av renovasjonsabonnement",
+    "Søknad om nytt, endring eller oppseiing av renovasjonsabonnement"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "renovasjon"
+   ],
+   "begrunnelse": "Renovasjonsabonnement. «Vann, avløp og renovasjonssavgifter - klage og fritak» er samleskjema og bør ha både gebyrmålet og renovasjon."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "brøyte",
+   "eksempler": [
+    "Søknad om brøyteabonnement"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-private-veier"
+   ],
+   "begrunnelse": "Brøyting av private veier."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "SSCEC|skip",
+   "eksempler": [
+    "Forespørsel om sanitærkontroll av skip - SSCEC"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Skipssanitærsertifikat (internasjonal helseberedskap), ikke VA."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "[Ff]eil|[Dd]riftsmelding",
+   "eksempler": [
+    "Feilmelding vatn og avløp",
+    "Meld feil og mangler på kommunale veier, veilys, vann- og avløpsanlegg og kommunale grøntområder",
+    "Driftsmelding vei, vann avløp"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Feil- og driftsmeldinger er ikke en handling i tilknytningssaken."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "VA-kart|ledningskart|VA-data",
+   "eksempler": [
+    "Bestill vann- og avløpsledningskart",
+    "Bestilling av VA-kart",
+    "Utlån av VA-kart",
+    "VA-kart til private"
+   ],
+   "antall": 5,
+   "riktig_mal": [],
+   "begrunnelse": "Utlevering av ledningskart; ikke tilknytning. Ingen master (eventuelt samme behandling som kartbestilling)."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "[Tt]ilsk(udd|ot)",
+   "eksempler": [
+    "Tilskotsordning oppgradering private avløpsanlegg",
+    "Søknad om tilskudd til tilknytning av bolighus til offentlig avløpsnett",
+    "Tilskudd for separering av private stikkledninger til offentlig avløpsledning (eksisterende abonnenter)"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "tl-miljo-fiske"
+   ],
+   "begrunnelse": "Kommunale tilskuddsordninger, ikke lovpålagt (eventuelt tl-andre-tilskudd)."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "mindre avløpsanlegg|private? avløpsanlegg|utbetra avløpsanlegg|[Rr]egistrering av avløpsanlegg|kartlegging av avløpsanlegg|spredt",
+   "eksempler": [
+    "Tilsyn av private avløpsanlegg",
+    "Tilsynsrapport mindre avløpsanlegg",
+    "Ferdigmelding av private avløpsanlegg",
+    "Utført tilsyn av spredt vann- og avløpsanlegg"
+   ],
+   "antall": 11,
+   "riktig_mal": [
+    "avl-utslipp"
+   ],
+   "begrunnelse": "Private/mindre avløpsanlegg (forurensningsforskriften kap. 12), ikke tilknytning til kommunalt nett. Unntak: tilskuddsskjemaet i mønsteret over (treffer 12, hvorav 1 er tilskudd)."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "vass og avløpsanleggslova|[Oo]lje- og fettutskil",
+   "eksempler": [
+    "Søknad om private vass- og avløpsanlegg etter vass og avløpsanleggslova",
+    "Ferdigmelding Olje- og fettutskiljar"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "va-privat-anlegg",
+    "avl-oljeholdig"
+   ],
+   "begrunnelse": "Den første er løyve til privat anlegg (vass- og avløpsanleggslova § 3); den andre er påslipp av oljeholdig avløpsvann."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "eksternt personell|Miljørapportering|[Kk]ommunedelplan|prisoversikt",
+   "eksempler": [
+    "Søknad om tilgang til VA anlegg eksternt personell",
+    "Miljørapportering for vann- og avløpsprosjekter",
+    "Kommunedelplan for vann og avløp",
+    "Lenke til prisoversikt for vann og avløp"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Entreprenør-/interne skjema, plandokument og prisliste."
+  },
+  {
+   "klynge": "k:va-tilknytning",
+   "monster": "avløpsgebyr|faktura",
+   "eksempler": [
+    "Fritak for vann- og avløpsgebyr",
+    "Søknad om midlertidig fritak for vann- og avløpsgebyrer",
+    "Søknad om reduksjon i faktura - vann og avløp",
+    "Skjema for beregning av vann og avløpsgebyr"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "ny: Vann- og avløpsgebyr (måleravlesning, fritak, reduksjon, klage) – forurensningsforskriften kap. 16 og lokal gebyrforskrift"
+   ],
+   "begrunnelse": "Samme gebyrgruppe som avlesningsmønsteret i k:vannmaler. Unntak: «Tilkoblingsgebyr» kan bli i tilknytningen."
+  },
+  {
+   "klynge": "k:vannmaler",
+   "monster": "[Aa]vles|målarstand|målerstand|stipulert|[Ff]jernavleste",
+   "eksempler": [
+    "Avlesing vassmålar - registrering målarstand",
+    "Vannmåleravlesning (KF-224)",
+    "Oppfylging - avlesing av vassmålar med stipulert forbruk.",
+    "Fjernavleste vannmålere - samtykke personopplysninger"
+   ],
+   "antall": 29,
+   "riktig_mal": [
+    "ny: Vann- og avløpsgebyr (måleravlesning, fritak, reduksjon, klage) – forurensningsforskriften kap. 16 og lokal gebyrforskrift"
+   ],
+   "begrunnelse": "Måleravlesning er grunnlaget for forbruksgebyret, ikke en handling i tilknytningen etter vass- og avløpsanleggslova § 7/§ 8. Alternativ: utvide va-tilknytning med gebyrhjemmel. Installasjon, bestilling, utlevering og ferdigmelding av vannmåler kan bli i va-tilknytning (abonnementsvilkår)."
+  },
+  {
+   "klynge": "k:feiing-fyringsanlegg",
+   "monster": "vatn|vass|avløp",
+   "eksempler": [
+    "Eigedomsgebyr for vatn, avlaup, slam og feiing - spørsmål",
+    "Reduksjon av kommunale gebyr - vatn, avløp og feiing",
+    "Søknad om fritak/sjeldnare slamtømming, feiing og vatn- og avløpsgebyr"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "brann-feiing",
+    "avl-slam",
+    "ny: Vann- og avløpsgebyr (måleravlesning, fritak, reduksjon, klage) – forurensningsforskriften kap. 16 og lokal gebyrforskrift"
+   ],
+   "begrunnelse": "Samlede gebyrskjema; feiing er riktig, men slam og VA-gebyr mangler."
+  },
+  {
+   "klynge": "k:slamtomming",
+   "monster": "avløpsslam|[Kk]loakkslam|slam i jordbruket|bruk og lagring|lagring og bruk|bruk av slam|[Ss]predning av",
+   "eksempler": [
+    "Melding om bruk av avløpsslam",
+    "Bruk av slam i jordbruket - Meldeskjema (KF-809-FK)",
+    "Melding om lokal lagring og bruk av slam",
+    "Spredning av avløpsslam - melding"
+   ],
+   "antall": 12,
+   "riktig_mal": [
+    "ny: Melding om bruk av avløpsslam (gjødselvareforskriften)"
+   ],
+   "begrunnelse": "Melding om disponering av avløpsslam som gjødsel er ikke slamtømming etter forurensningsloven § 26; ingen eksisterende master (gjodsel gjelder husdyrgjødsel)."
+  },
+  {
+   "klynge": "k:slamtomming",
+   "monster": "renovasjon|vann|vass",
+   "eksempler": [
+    "Søknad om fritak for renovasjon og septikslamgebyr",
+    "Eiendomsavgifter - klage på vann, kloakk eller slamtømming",
+    "Søknad om fritak for slam-, feie-, vass- og avløpsgebyr"
+   ],
+   "antall": 6,
+   "riktig_mal": [
+    "avl-slam",
+    "renovasjon",
+    "brann-feiing",
+    "ny: Vann- og avløpsgebyr (måleravlesning, fritak, reduksjon, klage) – forurensningsforskriften kap. 16 og lokal gebyrforskrift"
+   ],
+   "begrunnelse": "Samleskjema; slam er riktig, men renovasjon/feiing/VA-gebyr mangler etter innholdet. «Vei, vann og avløp Driftsmeldinger...» er en temaside (riktig mål: ingen)."
+  },
+  {
+   "klynge": "k:renovasjon",
+   "monster": "[Aa]sbest",
+   "eksempler": [
+    "Asbest - melding om innlevering til Isi avfallsanlegg"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "avfall-farlig"
+   ],
+   "begrunnelse": "Asbest er farlig avfall."
+  },
+  {
+   "klynge": "k:renovasjon",
+   "monster": "[Nn]æringsavfall|[Nn]æringskunder|kvote",
+   "eksempler": [
+    "Bestilling av næringsavfall",
+    "Næringskunder - søknad om kreditt for levering av avfall på Isi avfallsanlegg",
+    "Søknad om utvidet kvote for levering til Isi avfallsanlegg"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Næringsavfall er ikke kommunens lovpålagte husholdningsrenovasjon (forurensningsloven § 30); kvoten er usikker."
+  },
+  {
+   "klynge": "k:renovasjon",
+   "monster": "tilskudd|[Rr]efusjon ved kjøp|[Ss]tøtteordning",
+   "eksempler": [
+    "Nedgravde containere - søknad om tilskudd",
+    "Refusjon ved kjøp av godkjent varmkompostbeholder eller bokashibeholder - søknad",
+    "Støtteordning for tiltak som reduserer avfallsmengden"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Kommunale tilskudd, ikke lovpålagt."
+  },
+  {
+   "klynge": "k:utslippstillatelse-avlop",
+   "monster": "oljeh[ae]ldig|påslepp",
+   "eksempler": [
+    "Søknad om utslepp av oljehaldig avløpsvatn",
+    "Søknad om utslepps-/påsleppstillatelse for oljehaldig avløpsvatn",
+    "VA - Søknad om utslepp og påslepp av oljehaldig avløpsvatn"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "avl-oljeholdig"
+   ],
+   "begrunnelse": "Oljeholdig avløpsvann er forurensningsforskriften kap. 15/§ 15A-4, egen master."
+  },
+  {
+   "klynge": "k:utslipp-oljeholdig",
+   "monster": "tilkobling",
+   "eksempler": [
+    "Kommunalt vann og avløp – søknad om tilkobling og/eller påslipp"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "va-tilknytning",
+    "avl-oljeholdig"
+   ],
+   "begrunnelse": "Samleskjema; tilkobling mangler."
+  },
+  {
+   "klynge": "k:badeanlegg",
+   "monster": "[Ll]eie|bruk av basseng",
+   "eksempler": [
+    "Søknadsskjema for leie av basseng på Berge gård senter",
+    "Søknad om leie av basseng og gymsal (ÅOA)",
+    "Søknad om bruk av basseng"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av kommunalt basseng, ikke melding etter badeanleggsforskriften."
+  },
+  {
+   "klynge": "k:badeanlegg",
+   "monster": "terapi|[Gg]ruppetilbud",
+   "eksempler": [
+    "Søknad til bassengterapi",
+    "Ergoterapi for barn og vaksne, fysioterapi for vaksne, og basseng - søknad",
+    "Søknad om gruppetilbud til barn - Basseng og klatregruppe"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Fysioterapi/rehabilitering i basseng. Gruppetilbudet til barn er usikkert (kan være fritidstilbud)."
+  },
+  {
+   "klynge": "k:frisor-tatovering",
+   "monster": "[Ss]olari",
+   "eksempler": [
+    "Meldeskjema for solarium - Miljørettet helsevern",
+    "Miljørettet helsevern: solarium",
+    "Frisør/hudpleie/solarium o.l - melding"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "mhv-meldeplikt"
+   ],
+   "begrunnelse": "Solarium er ikke omfattet av hygieneforskriften for frisør/hudpleie/tatovering; eventuelt melding etter forskrift om miljørettet helsevern § 14. Det blandede skjemaet bør ha begge."
+  },
+  {
+   "klynge": "k:meldepliktig-virksomhet-mhv",
+   "monster": "[Ss]kul|[Bb]arnehag",
+   "eksempler": [
+    "Miljøretta helsevern - Søknad om godkjenning - Skule/barnehage",
+    "Miljøretta helsevern i skular og barnehagar"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "mhv-skole-bhg"
+   ],
+   "begrunnelse": "Godkjenning av skoler og barnehager har egen master."
+  },
+  {
+   "klynge": "k:meldepliktig-virksomhet-mhv",
+   "monster": "[Ss]tøy",
+   "eksempler": [
+    "Miljørettet helsevern - Støygrenser ved bygg-/anleggsvirksomhet - behandling av overskridelse"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "mhv-stoy"
+   ],
+   "begrunnelse": "Støy fra bygg og anlegg."
+  },
+  {
+   "klynge": "k:meldepliktig-virksomhet-mhv",
+   "monster": "[Hh]envendelse",
+   "eksempler": [
+    "Henvendelse - miljørettet helsevern",
+    "Miljørettet helsevern - Generelle henvendelser"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Generelle kontaktskjema."
+  },
+  {
+   "klynge": "k:skole-barnehage-godkjenning-miljo",
+   "monster": "[Ee]genmelding|[Ee]genrapportering|[Ss]pørreskjema|[Tt]ilsyn",
+   "eksempler": [
+    "Tilsyn med miljørettet helsevern i barnehager",
+    "Miljørettet helsevern - Egenrapportering barnehage og skole",
+    "Miljørettet helsevern - egenmelding for skoler",
+    "Helse og miljø i barnehager og skoler – spørreskjema"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "ny: Tilsyn med helse og miljø i barnehager og skoler (folkehelseloven § 9, forskrift om helse og miljø)"
+   ],
+   "begrunnelse": "Egenmelding/egenrapportering er tilsyn, en annen myndighetsrolle enn godkjenning etter § 15."
+  },
+  {
+   "klynge": "k:skole-barnehage-godkjenning-miljo",
+   "monster": "negativ helseinnvirkning",
+   "eksempler": [
+    "Miljørettet helsevern - Melding om forhold ved barnehagen som kan ha negativ helseinnvirkning"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "mhv-klage"
+   ],
+   "begrunnelse": "Melding om helseskadelige forhold, ikke godkjenning."
+  },
+  {
+   "klynge": "k:stoy-anlegg",
+   "monster": "^Klage på støy",
+   "eksempler": [
+    "Klage på støy"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "mhv-klage"
+   ],
+   "begrunnelse": "Generell støyklage, ikke vurdering av bygge- og anleggsstøy."
+  },
+  {
+   "klynge": "k:skadedyr",
+   "monster": "forsøpling",
+   "eksempler": [
+    "Melding om forsøpling/forureining/skadedyr"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ny: Melding om forsøpling og forurensning (forurensningsloven § 28, § 37)"
+   ],
+   "begrunnelse": "Bjørnafjorden-siden: forsøpling behandles av renovasjonsselskapet, forureining av brannvesenet, skadedyr gjelder rotter i avløp/kommunal eiendom. Ikke folkehelseloven."
+  },
+  {
+   "klynge": "k:klage-forhold",
+   "monster": "forureining og forsøpling",
+   "eksempler": [
+    "Klage på forureining og forsøpling"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ny: Melding om forsøpling og forurensning (forurensningsloven § 28, § 37)"
+   ],
+   "begrunnelse": "Forurensningsloven, ikke miljørettet helsevern."
+  },
+  {
+   "klynge": "k:bal-brenning",
+   "monster": "[Ff]yrverkeri",
+   "eksempler": [
+    "Avbrenning/oppskyting av fyrverkeri - søknad",
+    "Fyrverkeri - Søknad om avbrenning"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "brann-fyrverkeri-avfyring"
+   ],
+   "begrunnelse": "Avfyring av fyrverkeri, ikke bålbrenning."
+  },
+  {
+   "klynge": "k:fyrverkeri-avfyring",
+   "monster": "\\bsal\\b|salg|selge",
+   "eksempler": [
+    "Søknad om løyve til sal av fyrverkeri",
+    "Søknad om sal av fyrverkeri",
+    "Søknad om tillatelse til å selge fyrverkeri"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "brann-fyrverkeri-handel"
+   ],
+   "begrunnelse": "Salg er handel/oppbevaring, ikke avfyring."
+  },
+  {
+   "klynge": "k:feiing-fyringsanlegg",
+   "monster": "[Ss]korstein.*(oppføring|rehabiliter|montering|tiltak|reparasjon)|[Rr]ehabilitering.*skorstein|[Oo]ppføring.*skorstein",
+   "eksempler": [
+    "Søknad om rehabilitering / montering av skorstein",
+    "Skorstein - søknad om oppføring og rehabilitering",
+    "Søknad om oppføring/endring/reparasjon av skorstein/ildsted etter plan- og bygningslova §20 - 1"
+   ],
+   "antall": 11,
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Oppføring og rehabilitering av skorstein er søknadspliktig tiltak etter pbl § 20-1/§ 20-3; melding om ildsted (unntatt søknadsplikt) blir i brann-feiing."
+  },
+  {
+   "klynge": "k:feiing-fyringsanlegg",
+   "monster": "arrangement|campingplass",
+   "eksempler": [
+    "Melding til brannvesenet ved arrangementer",
+    "Melding om mellombels campingplass til brannvesen"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "brann-arrangement"
+   ],
+   "begrunnelse": "Melding om arrangement/overnatting, brann- og eksplosjonsvernloven § 7."
+  },
+  {
+   "klynge": "k:feiing-fyringsanlegg",
+   "monster": "teieplikt|internt bruk|fakturering av oppdrag",
+   "eksempler": [
+    "Erklæring om teieplikt for tilsette i Brannvesenet og 110-sentralen",
+    "Utrykningsrapport (for internt bruk i brannvesenet)",
+    "Skjema for fakturering av oppdrag - Østre Agder brannvesen"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Interne skjema for brannvesenet."
+  },
+  {
+   "klynge": "k:feiing-fyringsanlegg",
+   "monster": "panteordning|vedovn",
+   "eksempler": [
+    "Søknad om utbetaling – panteordning nytt ildsted",
+    "Utbetalingsskjema etter kjøp av ny vedovn 2026"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Kommunal tilskudds-/panteordning for rentbrennende ovner, ikke feiing."
+  },
+  {
+   "klynge": "k:horingssvar",
+   "monster": "økonomi|budsjett|Robek|organisering|sentralbord|[Dd]igitalisering|17\\.mai|v[oa]ld i nære|forskrift|Arbeidsgiver|stedsnavn|navnesak|Websak|Kompetanseløftet|Miljøfyrtårn|Stikk UT|helse- og omsorg|Fylkestilhørighet|interpellasjon|[Aa]lkohol|leikeplass|[Tt]rafikk|Oppvekstplan|kjønns|klima- og miljø|[Bb]oligpolitisk|kulturplan|transportplan|besøkssystem",
+   "eksempler": [
+    "Uttalelse om kommunens økonomi (anonym innsender)",
+    "Prosjekt felles sentralbord - Uttalelse fra ledere og hovedtillitsvalgte",
+    "Høring: Forslag til lokal forskrift om rapportering og telletidspunkt i private barnehager i Skien kommune",
+    "Høyringssvar - Framlegg til budsjett",
+    "Innspill til trafikksikkerhetstiltak",
+    "Høringsuttalelse - Fastsettelse av Kvenske stedsnavn"
+   ],
+   "antall": 47,
+   "riktig_mal": [],
+   "begrunnelse": "Høringer og innspill om budsjett, organisering, forskrifter, stedsnavn, temaplaner og interne saker er ikke medvirkning i planprosess etter pbl kap. 5. Temaplaner for trafikksikkerhet, bolig og kultur er sjelden kommunedelplaner etter pbl § 11-1. Flere er interne (sentralbord, arbeidsgiverstrategi, kompetanseløftet, Websak)."
+  },
+  {
+   "klynge": "k:horingssvar",
+   "monster": "forhåndsuttalelse|førehandsuttale",
+   "eksempler": [
+    "Anmodning om forhåndsuttalelse for adkomst",
+    "VVA førehandsuttale"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "veg-avkjorsel",
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Forhåndsuttale om adkomst (avkjørsel) og om veg/vann/avløp før byggesøknad; ikke høring."
+  }
+ ],
+ "klynger_tvilsomme": [
+  {
+   "klynge": "k:horingssvar",
+   "begrunnelse": "Rundt halvparten er generiske høringsskjema («Offentlig høring - høringssvar», «Høringsuttalelse (KF-239)», «Høyringsuttale») som kommunene bruker for alle høringer, også forskrifter, budsjett og temaplaner. Koble til pbl-medvirkning bare når navnet viser plan: plan|areal|regulering|planprogram|kommuneplan|kommunedelplan|samfunnsdel|KPA|ettersyn. De generiske bør stå ukoblet (eller få en ny felles «høring»-type)."
+  },
+  {
+   "klynge": "k:tiltak-i-sjo",
+   "begrunnelse": "Bare 1 av 11 («Søknadsskjema - Tiltak i sjø etter havne og farvannsloven §14») er klart tiltak i sjø; flytende badstue er trolig også det. Resten er leie av havneplass, statlige lenker, kartlegging og havnevesenets kontrollskjema."
+  },
+  {
+   "klynge": "k:beboerparkering",
+   "begrunnelse": "Mindre enn halvparten (beboerkort/beboerparkering, ca. 7 av 19) er beboerparkering; resten er gebyrklage, HC-parkering, leie/periodekort og sykkeltilskudd. Positiv regel: beboer."
+  },
+  {
+   "klynge": "k:plassering-ferdigstilt-tiltak",
+   "begrunnelse": "Klyngen gjelder melding om tiltak unntatt søknadsplikt (pbl § 20-5, byggesaksforskriften § 4-1: melding for oppdatering av kartgrunnlaget), ikke søknad om tillatelse uten ansvarsrett (§ 20-4). Masteren er feil for hele klyngen; trenger ny master eller å stå ukoblet."
+  },
+  {
+   "klynge": "k:vannmaler",
+   "begrunnelse": "Hjemmelen til va-tilknytning (vass- og avløpsanleggslova § 7, § 8; pbl § 27) dekker installasjon av vannmåler som abonnementsvilkår, men ikke avlesning og gebyr. Rundt 29 av 142 er avlesning (se mønster). Enten må va-tilknytning få gebyrhjemmel (forurensningsforskriften kap. 16, lokal gebyrforskrift), eller avlesning og gebyr må få egen master."
+  },
+  {
+   "klynge": "k:byggesoknad",
+   "begrunnelse": "Rundt 30 av 114 er lenkesamlinger til DiBKs blanketter eller byggesaksportaler («Byggesaksblanketter», «Alle skjemaer for byggesøknader»). Kobling til pbl-tillatelse er greit, men de dekker også tiltak uten ansvarsrett, ferdigattest og dispensasjon."
+  },
+  {
+   "klynge": "k:kartbestilling",
+   "begrunnelse": "Situasjonskart og kartdata er kommunens kartgrunnlag, ikke direkte innsyn i matrikkelen etter matrikkellova § 29/§ 30. Naboliste og eiendomskart passer; ren kartbestilling er et grensetilfelle."
+  },
+  {
+   "klynge": "t:matrikkelskjema",
+   "begrunnelse": "Generelt «Matrikkelskjema» (Lærdal); siden kunne ikke leses, så tildelingen til matr-deling er ikke bekreftet."
+  }
+ ]
+}

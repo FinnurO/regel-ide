@@ -81,7 +81,10 @@ public sealed record KommuneSkjemaregler(
     IReadOnlyDictionary<string, string> IkkeTjenesteKlynger,
     IReadOnlyDictionary<string, string> UtelatHandlinger,
     IReadOnlyDictionary<string, string>? FjernedeKlynger,
-    IReadOnlyList<KommuneTilleggTilMaster>? TilleggTilMaster);
+    IReadOnlyList<KommuneTilleggTilMaster>? TilleggTilMaster,
+    IReadOnlyList<KommuneTilleggUtelat>? NavnUtelat = null,
+    IReadOnlyList<KommuneDeltRegel>? UplassertRegler = null,
+    IReadOnlyList<KommuneDeltRegel>? TilleggRegler = null);
 
 public sealed record KommuneTilleggTilMaster(string Navn, string Master);
 
@@ -107,7 +110,8 @@ public sealed record KommunemasterImportRapport(bool Skrevet, int Opprettet, int
 public sealed record KommuneinstansRapport(
     bool Skrevet, string Modus, string? PresisjonGrunn, int Skjema, int Tildelt, int IkkeTildelt, int UtenforKommunene, int UkjentHandling,
     int NyeInstanser, int EksisterendeInstanser, int NyeKoblinger, int KoblingerFantes, int NyeForslag, int ForslagFantes, int KommunerMedInstans,
-    int EierAvvikerFraBasen, IReadOnlyDictionary<string, int> PerMal, IReadOnlyDictionary<string, int> IkkeTildeltPerGrunn, IReadOnlyList<string> Hull);
+    int EierAvvikerFraBasen, IReadOnlyDictionary<string, int> PerMal, IReadOnlyDictionary<string, int> IkkeTildeltPerGrunn, IReadOnlyList<string> Hull,
+    int ForslagErstattet = 0, int ForslagTrukket = 0, int ForslagGjenapnet = 0, int AvvistAvMenneske = 0, int GodkjentAvvikerFraRegelen = 0);
 
 public sealed record KommuneAvvikRapport(bool Skrevet, int Poster, int Nye, int Oppdaterte, int Uendrede, int Historiske, int NyeInstanser,
     int IkkeImportert, IReadOnlyList<string> Hull);
@@ -193,6 +197,12 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     {
         var sr = fil.Skjemaregler;
         if (sr.UtelatHandlinger.TryGetValue(handlingId.ToString(), out var utelatGrunn)) return new([], "utelat-handling", utelatGrunn);
+        // [Ny, skjemarunden] Utelat-mønstre som gjelder alle klynger (rekruttering, interne skjema og lignende).
+        if (sr.NavnUtelat is { } nu)
+        {
+            for (var i = 0; i < nu.Count; i++)
+                if (Regex.IsMatch(navn, nu[i].Navn, Flagg)) return new([], $"navn-utelat:{i}", nu[i].Grunn);
+        }
         if (sr.DelteKlynger.TryGetValue(klynge, out var d))
         {
             if (d.Utelat is { } u && Regex.IsMatch(navn, u, Flagg)) return new([], $"delt:{klynge}:utelat", d.UtelatGrunn);
@@ -221,12 +231,30 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         if (hel is not null) return new([hel.Id], $"tillegg-klynge:{klynge}", null);
         if (sr.TilleggKlynger.Contains(klynge))
         {
+            // [Ny, skjemarunden] Navneregler for tilskuddsklyngene går foran resten; første treff gjelder, tom liste = ikke tildelt.
+            if (sr.TilleggRegler is { } tr)
+            {
+                for (var i = 0; i < tr.Count; i++)
+                {
+                    if (!Regex.IsMatch(navn, tr[i].Navn, Flagg)) continue;
+                    return tr[i].Mastere.Count == 0 ? new([], $"tillegg-regel:{i}", tr[i].Grunn) : new(tr[i].Mastere.ToList(), $"tillegg-regel:{i}", null);
+                }
+            }
             var tilMaster = sr.TilleggTilMaster?.FirstOrDefault(x => Regex.IsMatch(navn, x.Navn, Flagg));
             if (tilMaster is not null) return new([tilMaster.Master], $"tillegg-til-master:{tilMaster.Master}", null);
             if (sr.TilleggUtelat is { } tu && Regex.IsMatch(navn, tu.Navn, Flagg)) return new([], "tillegg:utelat", tu.Grunn);
             var t = fil.Tilleggstyper.FirstOrDefault(x => x.Navn is { } rx && Regex.IsMatch(navn, rx, Flagg));
             var id = t?.Id ?? sr.TilleggRest;
             return new([id], $"tillegg:{id}", null);
+        }
+        // [Ny, skjemarunden] Uplasserte klynger (ikke «ikke tjeneste»): navnereglene, første treff gjelder.
+        if (sr.UplassertRegler is { } ur && !sr.IkkeTjenesteKlynger.ContainsKey(klynge))
+        {
+            for (var i = 0; i < ur.Count; i++)
+            {
+                if (!Regex.IsMatch(navn, ur[i].Navn, Flagg)) continue;
+                return ur[i].Mastere.Count == 0 ? new([], $"uplassert:{i}", ur[i].Grunn) : new(ur[i].Mastere.ToList(), $"uplassert:{i}", null);
+            }
         }
         return new([], null, null);
     }
@@ -425,6 +453,11 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     /// forslag i <c>handling_masterforslag</c> (status «Venter»), og ingen instans opprettes; et menneske godkjenner forslaget, som før
     /// (docs/17 §12). Instansen finnes på (master, kommune), så en instans et menneske har laget ved å godkjenne et forslag, gjenbrukes.
     /// Bare kommuner (forvaltningsnivå kommune) får instanser.
+    /// <para>[Ny, skjemarunden, docs/41 §5] Forslagene fra denne regelen (<c>Regel</c> begynner med <c>kommune-mastere:</c>) ryddes, men et
+    /// menneskes avgjørelse står alltid: et forslag som venter, settes til <c>Erstattet</c> (av maskinen, <c>BehandletAv</c> er null) når
+    /// koblingen er laget direkte, eller når regelen ikke lenger gir det (trukket). Et forslag et menneske har avvist, gir aldri en direkte
+    /// kobling. Et godkjent forslag røres ikke; avviker det fra regelen, står det som hull. Et erstattet forslag som regelen gir igjen i
+    /// forslagsmodus, venter på nytt. Ingenting avvises av maskinen.</para>
     /// </summary>
     public async Task<KommuneinstansRapport> InstanserAsync(KommunemasterFil fil, IReadOnlyList<KommuneSkjemapost> skjema, bool direkte,
         string? presisjonGrunn, bool skriv, string brukernavn, CancellationToken ct = default)
@@ -458,8 +491,14 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         var instansIder = instanser.Values.Select(t => t.Id).ToList();
         var koblinger = (await db.HandlingTjenester.Where(x => instansIder.Contains(x.TjenesteId)).Select(x => new { x.HandlingId, x.TjenesteId })
             .ToListAsync(ct)).Select(x => (x.HandlingId, x.TjenesteId)).ToHashSet();
-        var forslag = (await db.HandlingMasterforslag.Where(f => masterIder.Contains(f.MasterTjenesteId)).Select(f => new { f.HandlingId, f.MasterTjenesteId })
-            .ToListAsync(ct)).Select(f => (f.HandlingId, f.MasterTjenesteId)).ToHashSet();
+        var forslagRader = await db.HandlingMasterforslag.Where(f => masterIder.Contains(f.MasterTjenesteId)).ToListAsync(ct);
+        var forslag = forslagRader.Select(f => (f.HandlingId, f.MasterTjenesteId)).ToHashSet();
+        var forslagPer = forslagRader.GroupBy(f => (f.HandlingId, f.MasterTjenesteId)).ToDictionary(g => g.Key, g => g.First());
+        var produsert = new HashSet<(Guid, Guid)>();
+        var iSkjema = skjema.Select(x => x.HandlingId).ToHashSet();
+        int erstattet = 0, trukket = 0, gjenapnet = 0, avvistAvMenneske = 0, godkjentAvviker = 0;
+        var naa = DateTimeOffset.UtcNow;
+        bool VaarRegel(HandlingMasterforslagEntitet f) => f.Regel.StartsWith(Forslagsregel, StringComparison.Ordinal);
 
         int tildelt = 0, ikkeTildelt = 0, utenfor = 0, ukjent = 0, nyeInst = 0, nyeKobl = 0, koblFantes = 0, nyeForsl = 0, forslFantes = 0, eierAvvik = 0;
         var perMal = new SortedDictionary<string, int>();
@@ -473,7 +512,10 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 ikkeTildelt++;
                 var grunn = fil.Skjemaregler.IkkeTjenesteKlynger.ContainsKey(s.KlyngeId) ? "ikke en tjeneste"
                     : t.Regel is null ? "klyngen er ikke plassert" : t.Regel.StartsWith("utelat-handling") ? "annen ansvarlig enn kommunen"
-                    : t.Regel.StartsWith("tillegg:utelat") ? "statlig ordning i en tilskuddsklynge" : "utelatt av regelen for en delt klynge";
+                    : t.Regel.StartsWith("tillegg:utelat") ? "statlig ordning i en tilskuddsklynge"
+                    : t.Regel.StartsWith("navn-utelat") ? "ikke en handling i tjenesten (navneregel)"
+                    : t.Regel.StartsWith("uplassert") ? "utelatt av navneregelen for uplasserte skjema"
+                    : t.Regel.StartsWith("fjernet") ? "klyngen er tatt ut (intern, handling eller ikke kommunal)" : "utelatt av regelen for en delt klynge";
                 perGrunn[grunn] = perGrunn.GetValueOrDefault(grunn) + 1;
                 continue;
             }
@@ -485,8 +527,17 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
             {
                 if (!maler.TryGetValue(malId, out var master)) continue;
                 perMal[malId] = perMal.GetValueOrDefault(malId) + 1;
+                produsert.Add((s.HandlingId, master.Id));
+                forslagPer.TryGetValue((s.HandlingId, master.Id), out var eksisterendeForslag);
                 if (!direkte)
                 {
+                    if (eksisterendeForslag is { Status: "Erstattet" } && VaarRegel(eksisterendeForslag))
+                    {
+                        // Regelen gir forslaget igjen: det venter på et menneske på nytt.
+                        gjenapnet++;
+                        if (skriv) { eksisterendeForslag.Status = "Venter"; eksisterendeForslag.BehandletTidspunkt = null; }
+                        continue;
+                    }
                     if (forslag.Contains((s.HandlingId, master.Id))) { forslFantes++; continue; }
                     nyeForsl++;
                     forslag.Add((s.HandlingId, master.Id));
@@ -500,6 +551,13 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                         });
                     }
                     continue;
+                }
+                // Et menneske har avvist koblingen: den lages ikke direkte.
+                if (eksisterendeForslag is { Status: "Avvist" }) { avvistAvMenneske++; continue; }
+                if (eksisterendeForslag is { Status: "Venter" } && VaarRegel(eksisterendeForslag))
+                {
+                    erstattet++;
+                    if (skriv) { eksisterendeForslag.Status = "Erstattet"; eksisterendeForslag.BehandletTidspunkt = naa; }
                 }
                 if (!instanser.TryGetValue((master.Id, s.AktorId), out var instans))
                 {
@@ -532,6 +590,20 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                 }
             }
         }
+        // Forslag fra regelen som regelen ikke lenger gir (skjemaet er flyttet eller ikke tildelt): trukket, ikke avvist.
+        foreach (var f in forslagRader.Where(f => VaarRegel(f) && iSkjema.Contains(f.HandlingId) && !produsert.Contains((f.HandlingId, f.MasterTjenesteId))))
+        {
+            if (f.Status == "Venter")
+            {
+                trukket++;
+                if (skriv) { f.Status = "Erstattet"; f.BehandletTidspunkt = naa; }
+            }
+            else if (f.Status == "Godkjent") godkjentAvviker++;
+        }
+        if (godkjentAvviker > 0)
+            hull.Add($"{godkjentAvviker} forslag er godkjent av et menneske, men regelen gir nå en annen master eller ingen. De er ikke endret; et menneske må se på dem.");
+        if (avvistAvMenneske > 0)
+            hull.Add($"{avvistAvMenneske} koblinger er ikke laget fordi et menneske har avvist forslaget.");
         if (skriv) await db.SaveChangesAsync(ct);
         var eksisterende = direkte ? brukteInstanser.Count - nyeInst : 0;
         var kommunerMedInstans = direkte ? instanser.Values.Where(i => brukteInstanser.Contains(i.Id)).Select(i => i.VirksomhetId).Distinct().Count() : 0;
@@ -541,7 +613,8 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
                      + "kjør POST /api/skjema/kommune-tjeneste/domeneretting?skriv=true for å flytte handlingene.");
         }
         return new KommuneinstansRapport(skriv, direkte ? "kobling" : "forslag", presisjonGrunn, skjema.Count, tildelt, ikkeTildelt, utenfor, ukjent,
-            nyeInst, eksisterende, nyeKobl, koblFantes, nyeForsl, forslFantes, kommunerMedInstans, eierAvvik, perMal, perGrunn, hull);
+            nyeInst, eksisterende, nyeKobl, koblFantes, nyeForsl, forslFantes, kommunerMedInstans, eierAvvik, perMal, perGrunn, hull,
+            erstattet, trukket, gjenapnet, avvistAvMenneske, godkjentAvviker);
     }
 
     // -------------------------------------------------------------- Avvik ----------------------------------------------------------------

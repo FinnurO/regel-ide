@@ -1,0 +1,1865 @@
+{
+ "gruppe": "g4",
+ "agent": "jurist runde 1",
+ "vurderinger": [
+  {
+   "id": "39d09912-c5b2-416a-9c86-c06b43876f14",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Omsetningsoppgaven etter alkoholforskriften kap. 6 er grunnlag for bevillingsgebyret for både salgs- og skjenkebevilling; et felles skjema uten presisering gjelder begge, så bare alk-skjenk er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "4f6dea9f-5287-46cf-b339-315e8ed3a1ad",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Siden sier at skjemaet gjelder bevillingsgebyr «for bevilling til salg og skjenking av alkoholholdig drikk», uten valg av type; gjelder begge, så bare alk-skjenk er ufullstendig.",
+   "hentet_side": true
+  },
+  {
+   "id": "511acff1-83ad-427e-993e-81463cee147c",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Omsetningsoppgaven etter alkoholforskriften kap. 6 er grunnlag for bevillingsgebyret for både salgs- og skjenkebevilling; et felles skjema uten presisering gjelder begge, så bare alk-skjenk er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "645da3e1-9ad0-4578-b001-b9d215f62add",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Omsetningsoppgaven etter alkoholforskriften kap. 6 er grunnlag for bevillingsgebyret for både salgs- og skjenkebevilling; et felles skjema uten presisering gjelder begge, så bare alk-skjenk er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "9e3252f6-d7ac-4eef-b88a-1cbe82e72f40",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Omsetningsoppgaven etter alkoholforskriften kap. 6 er grunnlag for bevillingsgebyret for både salgs- og skjenkebevilling; et felles skjema uten presisering gjelder begge, så bare alk-skjenk er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "d1942354-7361-4f95-8751-0601e933e077",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Omsetningsoppgaven etter alkoholforskriften kap. 6 er grunnlag for bevillingsgebyret for både salgs- og skjenkebevilling; et felles skjema uten presisering gjelder begge, så bare alk-skjenk er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "6773d52d-80be-439c-a412-3cbc330d658f",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Generell endringsmelding for bevilling: gjelder salgs-, skjenke- og serveringsbevilling, ikke bare skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "edb9281d-5523-4fff-8eb1-919970ab3adb",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Generell endringsmelding for bevilling: gjelder salgs-, skjenke- og serveringsbevilling, ikke bare skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "3fa7d08f-4c35-4729-a582-286ce22687e6",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Styrer/stedfortreder (alkoholloven § 1-7c) finnes både for salgs- og skjenkebevilling, og daglig leder gjelder serveringsbevillingen (serveringsloven); bare alk-skjenk er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "8360f167-82fe-4999-adde-34881df37a9e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bibliotek"
+   ],
+   "begrunnelse": "Bibliotekets eget bestillingsskjema (tilpasset utvalg av lånemedier); hører til folkebibliotektjenesten. Siden lot seg ikke lese (skjema.no krever JavaScript).",
+   "hentet_side": false
+  },
+  {
+   "id": "490622ab-0732-4bb5-a559-1c5b916aa620",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-konsesjon"
+   ],
+   "begrunnelse": "Egenerklæring om konsesjonsfrihet sendes kommunen ved erverv og er en handling i konsesjonssaken (konsesjonsloven); at skjemaet ligger hos Landbruksdirektoratet endrer ikke det.",
+   "hentet_side": false
+  },
+  {
+   "id": "f50d3550-b6fc-482e-ad1a-cfaa497fe434",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-deling"
+   ],
+   "begrunnelse": "Søknad om deling etter jordlova § 12.",
+   "hentet_side": false
+  },
+  {
+   "id": "b592eff6-c16d-411c-9345-286dec0e1e10",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-driveplikt"
+   ],
+   "begrunnelse": "Søknad om fritak fra driveplikt, jordlova § 8a.",
+   "hentet_side": false
+  },
+  {
+   "id": "03af63c7-5f18-45da-a7e7-3f90b7fea510",
+   "svar": "riktig",
+   "riktig_mal": [
+    "eskatt-ettergivelse"
+   ],
+   "begrunnelse": "Nedsettelse/ettergivelse av rimelighetshensyn er eigedomsskattelova § 28; utsettelse er et tilgrensende virkemiddel i samme sak.",
+   "hentet_side": false
+  },
+  {
+   "id": "55008cae-9f83-404d-a97d-0aaa726690ed",
+   "svar": "riktig",
+   "riktig_mal": [
+    "eskatt-fritak"
+   ],
+   "begrunnelse": "Søknad om fritak for eiendomsskatt (eigedomsskattelova § 7).",
+   "hentet_side": false
+  },
+  {
+   "id": "eb4a1674-67a3-45e4-b9ca-23740f0c50ad",
+   "svar": "riktig",
+   "riktig_mal": [
+    "eskatt-klage"
+   ],
+   "begrunnelse": "Klage på eiendomsskatt.",
+   "hentet_side": false
+  },
+  {
+   "id": "e39ff01f-e66a-4ef8-a994-115d954bde62",
+   "svar": "riktig",
+   "riktig_mal": [
+    "gjodsel"
+   ],
+   "begrunnelse": "Søknad om unntak fra spredetidspunkt for husdyrgjødsel er vedtak om unntak etter gjødselforskriften (§ 32).",
+   "hentet_side": false
+  },
+  {
+   "id": "176d1e39-e9f2-4190-817b-52ac3b090157",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-kunnskapsprove",
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Felles oppmelding til kunnskapsprøven (alkoholloven) og etablererprøven (serveringsloven); begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "47eb22ad-ca5d-4ab5-8f24-2da8dea48ef5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-kunnskapsprove",
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Felles oppmelding til kunnskapsprøven (alkoholloven) og etablererprøven (serveringsloven); begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "6aeeebd6-850c-4694-8616-21ce2c001aad",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Påmelding til etablererprøven for serveringsvirksomhet.",
+   "hentet_side": false
+  },
+  {
+   "id": "83afd89d-deca-4fef-bb6d-138f90c570d1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Påmelding til etablererprøven for serveringsvirksomhet.",
+   "hentet_side": false
+  },
+  {
+   "id": "a664093c-7498-48f6-9517-fcd46b555ea3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-kunnskapsprove",
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Felles oppmelding til kunnskapsprøven (alkoholloven) og etablererprøven (serveringsloven); begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "b958adf9-95c3-4bfe-829f-dce9279fd2c5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-kunnskapsprove",
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Felles oppmelding til kunnskapsprøven (alkoholloven) og etablererprøven (serveringsloven); begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "d97c6edd-ae76-437b-adae-7d879ee3a5b6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-kunnskapsprove"
+   ],
+   "begrunnelse": "Påmelding til kunnskapsprøven om alkoholloven.",
+   "hentet_side": false
+  },
+  {
+   "id": "ff9ec138-b73e-4b6a-9816-e8dd0846adef",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-kunnskapsprove",
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Navnet «alkoholloven og/eller serveringsloven» viser at skjemaet også gjelder etablererprøven; bare alk-kunnskapsprove er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "03d61675-2c6e-483c-87f8-d169c5d61eb6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-smil"
+   ],
+   "begrunnelse": "SMIL-søknad; kommunen er vedtaksmyndighet etter SMIL-forskriften, selv om skjemaet ligger i Altinn.",
+   "hentet_side": false
+  },
+  {
+   "id": "03e5b20a-a405-47cc-8275-bd18a653a3c2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-rmp"
+   ],
+   "begrunnelse": "Søknad om regionalt miljøtilskudd; kommunen behandler søknaden.",
+   "hentet_side": false
+  },
+  {
+   "id": "08979d5d-3335-44c3-8099-3cf094e20128",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-produksjonstilskudd"
+   ],
+   "begrunnelse": "Produksjonstilskudd; kommunen behandler søknaden i første instans.",
+   "hentet_side": false
+  },
+  {
+   "id": "43debf17-6170-4816-ade2-e6b15fc31c98",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-smil"
+   ],
+   "begrunnelse": "SMIL-søknad (Altinn), kommunen er vedtaksmyndighet.",
+   "hentet_side": false
+  },
+  {
+   "id": "5c3ad1d5-3823-42e5-9b67-dae6b3e11ec6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-produksjonstilskudd"
+   ],
+   "begrunnelse": "Produksjons- og avløsertilskudd i jordbruket.",
+   "hentet_side": false
+  },
+  {
+   "id": "9036b2e1-bcf5-457e-9cf7-cf38fbbdd34f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-avlosning"
+   ],
+   "begrunnelse": "Tilskudd til avløsning ved sykdom og fødsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "9870d897-6939-4d7d-aae8-cc757a394f52",
+   "svar": "feil",
+   "riktig_mal": [
+    "lb-skogfond",
+    "lb-nmsk"
+   ],
+   "begrunnelse": "URL-en er LDIR-909 «Utbetaling fra skogfond og søknad om tilskudd til skogkultur»: samleskjema for både skogfond og NMSK-tilskudd.",
+   "hentet_side": false
+  },
+  {
+   "id": "dee7cd63-48d9-4216-a4e9-437539df914f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-drenering"
+   ],
+   "begrunnelse": "Søknad om dreneringstilskudd (Altinn), kommunen behandler.",
+   "hentet_side": false
+  },
+  {
+   "id": "b39f7074-10fb-4f9c-ba7d-22a2f0ab419b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-landbruksveg"
+   ],
+   "begrunnelse": "Lenke til Landbruksdirektoratets skjema for landbruksveier (søknad om bygging); kommunen behandler.",
+   "hentet_side": false
+  },
+  {
+   "id": "0405e51e-b4cc-4fe7-a875-f0f0671624fe",
+   "svar": "riktig",
+   "riktig_mal": [
+    "motorferdsel"
+   ],
+   "begrunnelse": "Søknad om dispensasjon for motorferdsel i utmark (motorferdselloven § 6 / nasjonal forskrift § 6).",
+   "hentet_side": false
+  },
+  {
+   "id": "19f2415a-2bcc-4122-9f28-2d4d50698ef1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "motorferdsel"
+   ],
+   "begrunnelse": "Søknad om dispensasjon for motorferdsel i utmark (motorferdselloven § 6 / nasjonal forskrift § 6).",
+   "hentet_side": false
+  },
+  {
+   "id": "2555b2a6-7800-4bce-bc50-87568e7e6bf4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "motorferdsel"
+   ],
+   "begrunnelse": "Søknad om dispensasjon for motorferdsel i utmark (motorferdselloven § 6 / nasjonal forskrift § 6).",
+   "hentet_side": false
+  },
+  {
+   "id": "d70f83c5-fd7c-4cb7-8eb0-3e643769fe74",
+   "svar": "riktig",
+   "riktig_mal": [
+    "motorferdsel"
+   ],
+   "begrunnelse": "Søknad om dispensasjon for motorferdsel i utmark (motorferdselloven § 6 / nasjonal forskrift § 6).",
+   "hentet_side": false
+  },
+  {
+   "id": "e96cbaf2-edd4-457d-8178-2acac3805c24",
+   "svar": "riktig",
+   "riktig_mal": [
+    "motorferdsel"
+   ],
+   "begrunnelse": "Søknad om dispensasjon for motorferdsel i utmark (motorferdselloven § 6 / nasjonal forskrift § 6).",
+   "hentet_side": false
+  },
+  {
+   "id": "5a201c80-835d-4db8-9dce-bd6423cc8e03",
+   "svar": "riktig",
+   "riktig_mal": [
+    "lb-nydyrking"
+   ],
+   "begrunnelse": "Søknad om godkjenning av plan for nydyrking, forskrift om nydyrking § 4.",
+   "hentet_side": false
+  },
+  {
+   "id": "1a27d7df-4cf7-4ea2-9547-8d81bcd30cc7",
+   "svar": "feil",
+   "riktig_mal": [
+    "lb-omdisponering",
+    "lb-deling"
+   ],
+   "begrunnelse": "Samleskjema for omdisponering (jordlova § 9) og deling (jordlova § 12); bare lb-omdisponering er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "839cb9ec-e643-4aa1-a448-3f6d8e137141",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Søknad om salgsbevilling for alkohol, alkoholloven § 3-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "a7008951-58ca-4779-b1d9-041d95cd0a57",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Søknad om salgsbevilling for alkohol, alkoholloven § 3-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "ae35c258-a393-4a31-9d2f-57a5ca540ee7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Søknad om salgsbevilling for alkohol, alkoholloven § 3-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "e2403ff8-44d0-439c-8a91-6b9bf0084b7f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Søknad om salgsbevilling for alkohol, alkoholloven § 3-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "fee99ed3-e778-45e7-9117-4d6318595131",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Søknad om salgsbevilling for alkohol, alkoholloven § 3-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "1c12b288-138d-485c-8bac-7a0040456fc7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Utvidet salgsbevilling for gårdssalg av gruppe 2, alkoholloven § 3-1b (inngår i masterens hjemmel).",
+   "hentet_side": false
+  },
+  {
+   "id": "00ca8e8c-4d31-4951-b1e2-69602eabe4f1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Felles søknad om serverings- og/eller skjenkebevilling; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "141b81a9-1f69-4f6f-95c7-1e39084f242c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Felles søknad om serverings- og/eller skjenkebevilling; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "38cc2f18-55a0-433d-b8e7-5a1be88b371f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Felles søknad om serverings- og/eller skjenkebevilling; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "83358b63-78eb-47a1-a37a-f482d24caeba",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling",
+    "alk-skjenk",
+    "alk-salg"
+   ],
+   "begrunnelse": "Samleskjema for skjenke-, salgs- og serveringsbevilling; alle tre mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "947d7882-ad37-49d9-85e3-7c7828c33012",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Felles søknad om serverings- og/eller skjenkebevilling; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "96271ac5-05f2-4a36-91f2-260f6fa0dac7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling",
+    "alk-skjenk",
+    "alk-salg"
+   ],
+   "begrunnelse": "Samleskjema for skjenke-, serverings- og salgsbevilling; alle tre mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "e32a39d9-c5c0-47c3-8402-feb53cdd05f8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Felles søknad om serverings- og/eller skjenkebevilling; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "f5869a31-4325-4404-8baa-7b3ae4fbfbfd",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling",
+    "alk-skjenk",
+    "alk-salg"
+   ],
+   "begrunnelse": "Samleskjema for fast bevilling til servering, skjenking og salg.",
+   "hentet_side": false
+  },
+  {
+   "id": "31162653-c8a4-4816-a95e-5d2501262d3b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Søknad om serveringsbevilling, serveringsloven § 3.",
+   "hentet_side": false
+  },
+  {
+   "id": "747dfc0d-0d4a-465b-babd-959bddce8cd0",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Søknad om serveringsbevilling, serveringsloven § 3.",
+   "hentet_side": false
+  },
+  {
+   "id": "8b380ca7-8cd4-4ab7-8809-1525af7b94af",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Søknad om serveringsbevilling, serveringsloven § 3.",
+   "hentet_side": false
+  },
+  {
+   "id": "28a67bd3-44d2-47c1-9986-03aa0d919a1c",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Siden «Søknad om salgs- og/eller skjenkebevilling» er en oversiktsside som lenker videre til salgs-, skjenke-, serverings- og arrangementsbevilling; den gjelder minst salg og skjenking, så bare alk-skjenk er ufullstendig.",
+   "hentet_side": true
+  },
+  {
+   "id": "96752372-c7bb-4051-90b9-da0d0d6f14d4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Søknad om alminnelig skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "fa04f18b-535c-4cab-b582-705da0db692c",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Skjenkebevilling for et arrangement er bevilling for en enkelt anledning (§ 1-6) eller ambulerende for lukket selskap (§ 4-5), ikke alminnelig skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "06040e42-cfeb-499b-b8cf-3c76120d5115",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Søknad om ambulerende skjenkebevilling, alkoholloven § 4-5.",
+   "hentet_side": false
+  },
+  {
+   "id": "443abb0e-ab9d-4416-8336-b1e03a0a620f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Søknad om ambulerende skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "071771ff-e256-4b54-9639-e121fabe0468",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Skjenkebevilling for enkelthøve, åpent arrangement (alkoholloven § 1-6).",
+   "hentet_side": false
+  },
+  {
+   "id": "6d6c72e3-f3ed-4cb5-92eb-37c6fe4a81be",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Endrede vilkår for én enkelt anledning for den som har bevilling, er bevilling for en enkelt anledning (§ 1-6) knyttet til eksisterende bevilling; godtas under alk-enkelt.",
+   "hentet_side": false
+  },
+  {
+   "id": "6f37691b-c28d-45c8-af60-02a49e7276d4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Skjenkebevilling for en enkelt anledning.",
+   "hentet_side": false
+  },
+  {
+   "id": "d42d830f-1c88-4385-882b-83ff8fc849c8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Skjenkebevilling for enkeltanledning.",
+   "hentet_side": false
+  },
+  {
+   "id": "04acfd91-15ca-46fc-a506-002fa99a538d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Felles søknad om ambulerende bevilling og bevilling for enkelt anledning; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "11fc244e-401b-4b38-9540-9554006c496a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Felles søknad om ambulerende bevilling og bevilling for enkelt anledning; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "1b24c2dc-b9b5-48a8-9c9c-e4c014ad1952",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Felles søknad om ambulerende bevilling og bevilling for enkelt anledning; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "29a6adad-7533-407f-abb8-8f67e79ce6d6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Felles søknad om ambulerende bevilling og bevilling for enkelt anledning; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "5c9f1560-2781-487e-9711-87fffeca1030",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Felles søknad om ambulerende bevilling og bevilling for enkelt anledning; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "8f8a345e-58a6-4aa1-ac6a-19f29fd77fbb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Felles søknad om ambulerende bevilling og bevilling for enkelt anledning; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "97b69c11-7e80-4dc4-9716-134920d93323",
+   "svar": "feil",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "«Ope arrangement» er skjenkeløyve for einskildhøve (§ 1-6), «ambulerande» er lukka selskap (§ 4-5); skjemaet gjelder begge, så bare alk-ambulerende er ufullstendig.",
+   "hentet_side": false
+  },
+  {
+   "id": "f2ab6201-c822-4489-b5ff-6eec8a24e855",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Felles søknad om ambulerende bevilling og bevilling for enkelt anledning; begge mål stemmer.",
+   "hentet_side": false
+  },
+  {
+   "id": "34969c3c-1954-4eef-be82-577756ff2bb3",
+   "svar": "usikker",
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Midlertidig utvidet skjenketid under fotball-VM er en endring av vilkår for en avgrenset anledning, som andre kommuner behandler som «endrede vilkår for en enkelt anledning» (alk-enkelt); er det i stedet en melding etter en generell forskriftsendring, hører den under alk-skjenk.",
+   "hentet_side": false
+  },
+  {
+   "id": "2167b782-be9d-41be-8996-89788a84b22b",
+   "svar": "feil",
+   "riktig_mal": [
+    "ny: Innbyggerspørsmål til kommunestyrets spørretime"
+   ],
+   "begrunnelse": "Spørsmål til spørretimen er ikke et innbyggerforslag etter kommuneloven § 12-1 (krever underskrifter og plikt til behandling); en åpen spørretime er et frivillig kommunalt tilbud.",
+   "hentet_side": false
+  },
+  {
+   "id": "491044ec-a7c5-437c-991a-6ff8594d9f32",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vilt-fond"
+   ],
+   "begrunnelse": "Søknad om tilskudd fra kommunalt viltfond.",
+   "hentet_side": false
+  },
+  {
+   "id": "174855c0-5658-47d0-9d87-f3bd97151015",
+   "svar": "riktig",
+   "riktig_mal": [
+    "valg"
+   ],
+   "begrunnelse": "Krav om retting av manntallet, valgloven.",
+   "hentet_side": false
+  },
+  {
+   "id": "dc8292db-d8df-4d99-b112-c25aae29998c",
+   "svar": "feil",
+   "riktig_mal": [
+    "lb-nmsk"
+   ],
+   "begrunnelse": "Tilskudd til manuell hogst er et skogbrukstilskudd (trolig kommunens NMSK-midler, ev. et eget kommunalt tilskudd), ikke melding om hogst i vernskog (skogbrukslova § 12). Siden (Acos) lot seg ikke lese.",
+   "hentet_side": false
+  },
+  {
+   "id": "43f4ef4f-554a-4cab-b1e7-66854eff7468",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Bestilling/registrering av borgerlig (kommunal) vigsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "a75ed606-b433-4e08-8047-4676eb8e2ee3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Bestilling/registrering av borgerlig (kommunal) vigsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "fe2aaef4-1d01-4ba4-af60-4a8b43367fab",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Bestilling/registrering av borgerlig (kommunal) vigsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "35494a8d-5fbc-4124-a077-bb263d7b582b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Ettersending av prøvingsattest er vedlegg i vigselssaken (kornethetsregelen).",
+   "hentet_side": false
+  },
+  {
+   "id": "6ecf447d-d08d-4a7d-8467-146fd112f670",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vilt-skadefelling"
+   ],
+   "begrunnelse": "Søknad om skadefelling av gås, viltforskriften § 3-5.",
+   "hentet_side": false
+  },
+  {
+   "id": "fdb92377-830c-448c-89eb-f93e83f60513",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Lenke til søknad om salsløyve for alkohol.",
+   "hentet_side": false
+  },
+  {
+   "id": "e67c8ffd-9f01-4f77-886e-7247305fe14f",
+   "svar": "usikker",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Generisk «Søknad om bevilling» hos Skien; trolig samleskjema for salgs-, skjenke- og serveringsbevilling, ikke bare skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "fe3164f7-769e-4c38-9534-a88221bd98fa",
+   "svar": "usikker",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Godkjenning av endrede vilkår for eksisterende bevillinger gjelder trolig alle bevillingstypene, ikke bare skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "3f3af2a5-6157-4fb9-a997-21c238e41833",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bibliotek"
+   ],
+   "begrunnelse": "Bokkasse er utlån fra folkebiblioteket (typisk til barnehager, institusjoner eller hjemmelånere).",
+   "hentet_side": false
+  },
+  {
+   "id": "366fa432-f7d9-4db8-8fdc-bfe1ed01164e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "film-konsesjon"
+   ],
+   "begrunnelse": "Søknad om konsesjon for filmfremvisning.",
+   "hentet_side": false
+  },
+  {
+   "id": "5d232376-1a06-432c-b996-f30648b64bcb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vilt-vald"
+   ],
+   "begrunnelse": "Søknad om godkjenning av vald.",
+   "hentet_side": false
+  },
+  {
+   "id": "0a582c34-c0c5-4bee-8842-640d5fc73ea7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vilt-vald"
+   ],
+   "begrunnelse": "Søknad om godkjenning av vald.",
+   "hentet_side": false
+  },
+  {
+   "id": "db39c485-362b-4f65-9190-2c88330f0571",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Kommunens side sier at man «må søke Mattilsynet via kommunen om tillatelse til kortvarig nødfôring»: statlig tillatelse (fôringsforbud for hjortevilt), ikke skadefelling og ingen kommunal master.",
+   "hentet_side": true
+  }
+ ],
+ "monstre": [
+  {
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "monster": ".  (unntatt: sal[gs]?s?(bevilling|løyve)|salsløyve|sal av|alkoholsalg|butikk|skjenk|enkelth|enkeltanl|ankeltanl|ambuler)",
+   "eksempler": [
+    "Omsetningsoppgave for alkohol",
+    "Omsetningsoppgave for alkoholholdig drikk",
+    "Omsetningsoppgave for alkohol (KF-134)",
+    "Bevilling - omsetningsoppgave for alkoholholdig drikk",
+    "Omsetningsoppgåve for alkoholhaldig drikk"
+   ],
+   "antall": 153,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Hele klyngen: omsetningsoppgaven (alkoholforskriften kap. 6, bevillingsgebyr) gjelder både salgs- og skjenkebevilling. Standardtildelingen bør være alk-salg+alk-skjenk; unntakene under snevrer inn."
+  },
+  {
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "monster": "sal[gs]?s?bevilling|salsløyve|sal av alkohol|alkoholsalg\\b|butikk|salg av alkohol  (unntatt: skjenk|servering|sal og|salg og)",
+   "eksempler": [
+    "Omsetningsoppgave for alkohol - salgsbevilling",
+    "Omsetningsoppgåve for alkohol (salsløyve)",
+    "Omsetningsoppgave for salgsbevilling alkohol",
+    "Omsetningsoppgave for alkohol (Salgsbevilling)",
+    "Omsetningsoppgave for alkohol (salgsbevilling)"
+   ],
+   "antall": 58,
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Navnet nevner bare salg/salgsbevilling (butikk): bare alk-salg, ikke alk-skjenk."
+  },
+  {
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "monster": "skjenk  (unntatt: sal[gs]|salg|enkelth|enkeltanl)",
+   "eksempler": [
+    "Omsetningsoppgave for alkohol - skjenkebevilling",
+    "Omsetningsoppgåve for alkohol (skjenkeløyve)",
+    "Alkoholomsetning - sal/skjenking - innrapportering",
+    "Omsetningsoppgave for skjenkebevilling alkohol",
+    "Oppgåve over vareliter alkohol som grunnlag for utrekning av skjenkegebyr"
+   ],
+   "antall": 62,
+   "riktig_mal": [
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Navnet nevner bare skjenking/skjenkebevilling: alk-skjenk stemmer."
+  },
+  {
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "monster": "(sal[gs]?|salg)\\w*[- ]*(og|eller|/)[- ]*skjenk|skjenk\\w*[- ]*(og|eller|/)[- ]*(sal|salg)|sals- og skjenke|salgs- og skjenke|skjenke-/sals|skjenke/salg|sal/skjenk",
+   "eksempler": [
+    "Alkoholomsetning - sal/skjenking - innrapportering",
+    "Omsetningsoppgåve for faste skjenke-/salsbevillingar",
+    "Omsetningsoppgave - skjenke/salgsbevilling",
+    "Omsetningsoppgave for ordinære salgs- og skjenkebevillinger",
+    "Omsetningsoppgave for salg og skjenking"
+   ],
+   "antall": 13,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Navnet nevner både salg og skjenking: begge mål."
+  },
+  {
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "monster": "enkelth|enkeltanl|ankeltanl|ambuler",
+   "eksempler": [
+    "Omsetningsoppgåve for enkelthøve",
+    "Bevilling - omsetningsoppgave av alkoholholdig drikk ved enkeltanledninger",
+    "Omsetningsoppgave alkoholholdig drikk ambulerende/ankeltanledning",
+    "Omsetningsrapport for enkeltanledninger"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Omsetningsoppgave for enkeltanledninger/ambulerende: gjelder bevilling etter § 1-6/§ 4-5, ikke alminnelig skjenkebevilling (ambulerende bare der det står)."
+  },
+  {
+   "klynge": "k:bevilling-endring",
+   "monster": ".  (unntatt: servering|sal[gs]?s?bevilling|salsløyve|skjenkebevilling|skjenkeløyve|enkelt anledning|fotball)",
+   "eksempler": [
+    "Bevilling - melding om endringer",
+    "Bevilling - endring av eksisterende bevilling",
+    "Bevilling - melding om endring",
+    "Melding om endringer i bevilling",
+    "Endring av eksisterende bevilling"
+   ],
+   "antall": 53,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Hele klyngen: generelle endringsmeldinger for bevilling gjelder salgs-, skjenke- og serveringsbevilling (det største navnet, «Bevilling - melding om endringer», 37 stk., er felles). Standard bør være alle tre; unntakene under snevrer inn."
+  },
+  {
+   "klynge": "k:bevilling-endring",
+   "monster": "serveringsbevilling  (unntatt: skjenk|sal[gs]|salg|servering, skjenke|serverings-, skjenke)",
+   "eksempler": [
+    "Endringsmelding for serveringsbevilling",
+    "Endring av serveringsbevilling",
+    "Serveringsbevilling - midlertidig endring (enkelt anledning)",
+    "Søknad om endring av serveringsbevilling"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Endring av serveringsbevilling alene: serv-bevilling, ikke alk-skjenk."
+  },
+  {
+   "klynge": "k:bevilling-endring",
+   "monster": "sal[gs]s?bevilling|salgsbevilling  (unntatt: skjenk|servering)",
+   "eksempler": [
+    "Endringsmelding for salsbevilling for alkohol",
+    "Endring av eksisterende salgsbevilling",
+    "Endring av salgsbevilling for alkohol (salg i dagligvare)"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Endring av salgsbevilling alene: alk-salg, ikke alk-skjenk."
+  },
+  {
+   "klynge": "k:bevilling-endring",
+   "monster": "(sal[gs]?|salgs)[-,]?\\s*(og|eller|/)?\\s*(skjenke|serverings)|skjenke-, sals|skjenking, salg|salgs-, serverings|serverings-, skjenke",
+   "eksempler": [
+    "Salgs-, serverings- og/eller skjenkebevilling - Endring (KF-712)",
+    "Endring av sals- og skjenkeløyve",
+    "Endring i fast bevilling (skjenking, salg og servering)",
+    "Melding om endringer hos bevillingshaver - salgs, skjenke,- eller tilvirkningsbevilling",
+    "Sals- og skjenkeløyve - melding om endring"
+   ],
+   "antall": 12,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Navnet nevner flere bevillingstyper (salg/skjenking/servering): alle nevnte typer, ikke bare alk-skjenk."
+  },
+  {
+   "klynge": "k:bevilling-endring",
+   "monster": "midlertidig endring \\(enkelt anledning\\)|fotball VM",
+   "eksempler": [
+    "Bevilling - melding om endring i forbindelse med fotball VM",
+    "Serveringsbevilling - midlertidig endring (enkelt anledning)"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Midlertidig endring for en anledning (fotball-VM) er bevilling/endrede vilkår for en enkelt anledning; serveringsvarianten bør i tillegg ha serv-bevilling."
+  },
+  {
+   "klynge": "k:bevilling-styrer-stedfortreder",
+   "monster": "styr(er|ar)|stedfortred|stadfortred|avløysar|daglig leder|dagleg leiar  (unntatt: råd og utval|råd og utvalg|folkevald)",
+   "eksempler": [
+    "Endring av salgs- eller skjenkebevilling, styrer/stedfortreder",
+    "Endring av sals- og skjenkeløyve, styrar/stedfortredar",
+    "Bevilling - endring av styrer/stedfortreder/daglig leder",
+    "Endring av dagleg leiar, styrar, stedfortredar og andre endringar i løyvet",
+    "Endring av salgs-/skjenkebevilling, styrer/stedfortreder/daglig leder"
+   ],
+   "antall": 40,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Styrer og stedfortreder (alkoholloven § 1-7c) finnes for både salgs- og skjenkebevilling; der navnet også nevner daglig leder eller serveringsloven, skal serv-bevilling med (serveringsloven § 4/§ 8). Bare alk-skjenk er ufullstendig."
+  },
+  {
+   "klynge": "k:bevilling-styrer-stedfortreder",
+   "monster": "daglig leder|dagleg leiar|servering",
+   "eksempler": [
+    "Bevilling - endring av styrer/stedfortreder/daglig leder",
+    "Endring av dagleg leiar, styrar, stedfortredar og andre endringar i løyvet",
+    "Endring av salgs-/skjenkebevilling, styrer/stedfortreder/daglig leder",
+    "Endring av styrar/avløysar etter serverings- og alkohollova",
+    "Søknad om godkjenning av ny styrar/styrarvikar for sals- og skjenkebevilling, samt ny styrar for serveringsbevilling"
+   ],
+   "antall": 24,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Nevner daglig leder eller serveringsbevilling/serveringslova: også serv-bevilling."
+  },
+  {
+   "klynge": "k:bevilling-styrer-stedfortreder",
+   "monster": "råd og utval|råd og utvalg|folkevald",
+   "eksempler": [
+    "Samtykke til val - styrer, råd og utval 2023-2027",
+    "Kommunestyrerepresentantar og andre folkevalde i perioden 2023-2027",
+    "Samtykke til å la seg velge til styrer, råd og utvalg i Ringerike kommune"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Folkevalgtes samtykke til å la seg velge til styrer, råd og utvalg: politisk/internt, ingen tjeneste. Fanget av «styrer»."
+  },
+  {
+   "klynge": "k:driveplikt-fritak",
+   "monster": "bo- og driveplikt",
+   "eksempler": [
+    "Fritak fra bo- og driveplikt (KF-147)",
+    "Fritak fra bo- og driveplikt",
+    "Fritak fra bo- og driveplikt (KF-147) Lenke til et annet nettsted, åpnes i nytt vindu."
+   ],
+   "antall": 10,
+   "riktig_mal": [
+    "lb-driveplikt",
+    "lb-konsesjon"
+   ],
+   "begrunnelse": "Fritak fra bo- OG driveplikt (KF-147): boplikt er konsesjonsloven (lb-konsesjon), driveplikt jordlova § 8a; samleskjema for begge."
+  },
+  {
+   "klynge": "k:eiendomsskatt-fritak",
+   "monster": "§ ?28|paragraf 28",
+   "eksempler": [
+    "Fritak for eiendomsskatt jf. § 28 i eiendomsskatteloven - søknad",
+    "Fritak for eiendomsskatt - §28",
+    "Søknad om fritak etter eiendomsskatteloven §28",
+    "Søknad om fritak for eigedomsskatt etter § 28"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "eskatt-ettergivelse"
+   ],
+   "begrunnelse": "«Fritak» etter eigedomsskattelova § 28 er nedsettelse/ettergivelse av rimelighetshensyn, ikke fritak etter § 7."
+  },
+  {
+   "klynge": "k:eiendomsskatt-ettergivelse",
+   "monster": "klage, fritak",
+   "eksempler": [
+    "Klage, fritak eller ettergivelse av eiendomsskatt"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "eskatt-klage",
+    "eskatt-fritak",
+    "eskatt-ettergivelse"
+   ],
+   "begrunnelse": "Samleskjema for klage, fritak og ettergivelse."
+  },
+  {
+   "klynge": "k:eiendomsskatt-klage",
+   "monster": "teieplikt|teiing|taushet",
+   "eksempler": [
+    "Erklæring om teieplikt - Sakkunnig nemnd eigedomsskatt og klagenemnd for eigedomsskatt",
+    "Erklæring om teieplikt - takstnemnd/klagenemnd eigedomsskatt"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Taushetserklæring for medlemmer av sakkyndig nemnd/klagenemnd: internt skjema for nemndmedlemmer."
+  },
+  {
+   "klynge": "k:eiendomsskatt-klage",
+   "monster": "^Inntaksteam|tiltaksteam|tilskudd for betaling|Søk i eiendomsskattelistene",
+   "eksempler": [
+    "Inntaksteam søknad",
+    "Søk i eiendomsskattelistene",
+    "Søknad om tilskudd for betaling av eiendomsskatt og kommunalegebyrer",
+    "Søknad om tiltak - Førebyggjande tiltaksteam for barn og unge"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Klart feil i klyngen: «Inntaksteam søknad» og «Førebyggjande tiltaksteam for barn og unge» gjelder ikke eiendomsskatt (trolig helse/barn og unge); innsyn i skattelister er ingen klage; «tilskudd for betaling av eiendomsskatt og kommunale gebyrer» er en lokal tilskuddsordning (tl-andre-tilskudd)."
+  },
+  {
+   "klynge": "k:eiendomsskatt-klage",
+   "monster": "utsettelse eller reduksjon",
+   "eksempler": [
+    "Utsettelse eller reduksjon av eiendomsskatt – EK0129"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "eskatt-ettergivelse"
+   ],
+   "begrunnelse": "Utsettelse/reduksjon av eiendomsskatt er § 28-sak, ikke klage."
+  },
+  {
+   "klynge": "k:eiendomsskatt-klage",
+   "monster": "opplysning(ar|er) til taksering|taksering av næring",
+   "eksempler": [
+    "Eigedomsskatt - opplysningar til taksering",
+    "Eiendomsskatt - taksering av næringseiendommer"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Opplysninger fra eier til (allmenn) taksering er ikke klage eller omtaksering; ingen egen master for taksering. Grensetilfelle: «endring av opplysninger» kan være krav om omtaksering og kan bli stående."
+  },
+  {
+   "klynge": "k:husdyrgjodsel",
+   "monster": "plantevern",
+   "eksempler": [
+    "Melding om spredning av plantevernmidler i utmark",
+    "Spredning av plantevernmidler fra luftfartøy (PDF, 592 kB)",
+    "Spredning av plantevernmidler i kantsoner og på åkerholmer (PDF, 548 kB)",
+    "Spredning av plantevernmidler i utmark - melding (PDF, 447 kB)",
+    "Spredning av plantevernmilder i utmark - søknad (PDF, 892 kB)"
+   ],
+   "antall": 6,
+   "riktig_mal": [],
+   "begrunnelse": "Spredning av plantevernmidler (plantevernmiddelforskriften) er ikke gjødsel; ingen master i katalogen."
+  },
+  {
+   "klynge": "k:husdyrgjodsel",
+   "monster": "legionella",
+   "eksempler": [
+    "Melding om anlegg med fare for legionellaspreiing (KF-148)"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "mhv-kjoletarn"
+   ],
+   "begrunnelse": "Melding om anlegg med fare for legionellaspredning er miljørettet helsevern § 11c (kjøletårn/luftskrubbere)."
+  },
+  {
+   "klynge": "k:husdyrgjodsel",
+   "monster": "kunstgjødsel",
+   "eksempler": [
+    "Søknad om attest for kjøp av kunstgjødsel"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Attest for kjøp av (ammoniumnitrat-)kunstgjødsel er ikke gjødselforskriften; ingen master."
+  },
+  {
+   "klynge": "k:kunnskapsprove-etablererprove",
+   "monster": "alkoholloven og/eller serveringsloven",
+   "eksempler": [
+    "Kunnskapsprøve alkoholloven og/eller serveringsloven"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "alk-kunnskapsprove",
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Navnet nevner både alkoholloven og serveringsloven: begge prøvene, ikke bare kunnskapsprøven."
+  },
+  {
+   "klynge": "k:landbruk-tilskudd",
+   "monster": "Gammelofvatn|kraftverk|opphjelp av fisk",
+   "eksempler": [
+    "Tilskuddsmilder til opphjelp av fisk, vilttiltak og friluftsliv - Gammelofvatn til Sørfjord kraftverk"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-miljo-fiske"
+   ],
+   "begrunnelse": "Tilskudd fra kraftverksfond til fisk, vilt og friluftsliv er en lokal tilskuddsordning, ikke SMIL."
+  },
+  {
+   "klynge": "k:landbruk-tilskudd",
+   "monster": "Skogkultur",
+   "eksempler": [
+    "Skogkultur inkl. underskudd tynning Lenke til et annet nettsted."
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "lb-skogfond",
+    "lb-nmsk"
+   ],
+   "begrunnelse": "LDIR-909 er samleskjema «utbetaling fra skogfond og søknad om tilskudd til skogkultur»."
+  },
+  {
+   "klynge": "k:landbruk-tilskudd",
+   "monster": "synfaring|sjekkliste",
+   "eksempler": [
+    "Sjekkliste - synfaring SMIL",
+    "Synfaring - drenering"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Synfarings-/sjekklister er kommunens interne saksbehandlingsskjema."
+  },
+  {
+   "klynge": "k:nydyrking",
+   "monster": "synfaring",
+   "eksempler": [
+    "Synfaring - Nydyrking"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Synfaringsskjema er internt saksbehandlingsskjema."
+  },
+  {
+   "klynge": "k:nydyrking",
+   "monster": "tilskudd|tilskot|landbruksfond",
+   "eksempler": [
+    "Landbruksfondet - søknad om tilskudd til nydyrking",
+    "Landbruksfondet i Ringebu kommune - søknad om tilskudd til nydyrking",
+    "Landbruksfondet i Sør-Fron kommune - søknad om tilskudd til nydyrking",
+    "Nydyrkingstilskudd",
+    "Nydyrkning - søknad om kommunalt tilskudd"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Kommunalt tilskudd til nydyrking (kommunalt landbruks-/næringsfond) er en lokal tilskuddsordning, ikke godkjenning av nydyrkingsplan etter forskrift om nydyrking § 4."
+  },
+  {
+   "klynge": "k:landbruksveg",
+   "monster": "vedlikehold",
+   "eksempler": [
+    "Vedlikehold av skogsbilveger",
+    "Vedlikehold av skogsbilveg - søknad om forhåndsgodkjenning for bruk av skogfond"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "lb-skogfond"
+   ],
+   "begrunnelse": "Vedlikehold av skogsbilveg krever ikke byggetillatelse; skjemaene gjelder bruk av skogfond (forhåndsgodkjenning)."
+  },
+  {
+   "klynge": "k:landbruksveg",
+   "monster": "tilskudd til vegbygging",
+   "eksempler": [
+    "Landbruksveg - søknad om tilskudd til vegbygging"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "lb-landbruksveg",
+    "lb-nmsk"
+   ],
+   "begrunnelse": "Tilskudd til skogsvegbygging gis etter NMSK-forskriften; samleskjema med byggesøknaden."
+  },
+  {
+   "klynge": "k:landbruksveg",
+   "monster": "vurderingsskjema|handsaming",
+   "eksempler": [
+    "Vurderingsskjema - handsaming av landbruksveg"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Internt vurderingsskjema for saksbehandler."
+  },
+  {
+   "klynge": "k:motorferdsel",
+   "monster": "nasjonalpark|verneområd|verneforskrift|SVR  (unntatt: utanfor nasjonalpark)",
+   "eksempler": [
+    "Motorferdsel i verneområder (Må skrives ut og sendes)",
+    "Søknad om motorferdsel innan Hardangervidda nasjonalpark",
+    "Søknad om motorferdsel innanfor nasjonalparken",
+    "Søknad om tillatelse om motorferdsel etter verneforskriften for Hardangervidda nasjonalpark",
+    "Søknadsskjema for motorferdsel i verneområda - SVR"
+   ],
+   "antall": 5,
+   "riktig_mal": [],
+   "begrunnelse": "Motorferdsel i verneområder avgjøres av verneområdestyret/nasjonalparkstyret etter verneforskriften (naturmangfoldloven), ikke av kommunen etter motorferdselloven. Unntak: «utanfor nasjonalpark» er riktig."
+  },
+  {
+   "klynge": "k:motorferdsel",
+   "monster": "^Næring og landbruk|^🍀|Bålregler",
+   "eksempler": [
+    "Næring og landbruk Informasjon om næringsutvikling, bevillinger, motorferdsel i utmark og jord- og skogbruk.",
+    "🍀 Landbruk, natur og miljø Skogbruk | Bålregler | Jakt- og viltforvaltning | Fiskekort | Tilskudd | Motorferdsel | Båndtvangsbestemmelser | Åpen ild | Erstatningsordninger"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Menylenker/oversiktssider, ikke skjema."
+  },
+  {
+   "klynge": "k:omdisponering-jord",
+   "monster": "deling",
+   "eksempler": [
+    "Deling/omdisponering - søknad etter jordlova (SK-031)",
+    "Omdisponering og deling etter jordlova",
+    "Søknad om omdisponering og deling etter jordlova"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "lb-omdisponering",
+    "lb-deling"
+   ],
+   "begrunnelse": "Samleskjema for omdisponering og deling etter jordlova: begge mål."
+  },
+  {
+   "klynge": "k:salgsbevilling",
+   "monster": "skjenke|skjenkeløyve|omsetjingsoppgåve",
+   "eksempler": [
+    "Fonyelse av salgsbevillinger og skjenkebevillinger",
+    "Omsetjingsoppgåve for skjenke- eller salsløyve",
+    "Oppdatert informasjon om virksomheten ifm. fornyelse av skjenke- eller salgsbevilling",
+    "Salsløyve og skjenkeløyve for alkohol",
+    "Videreføring av skjenke- eller salgsbevilling"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Navnet nevner også skjenkebevilling (fornyelse/videreføring/omsetningsoppgave for salgs- og skjenkebevilling): begge mål, ikke bare alk-salg."
+  },
+  {
+   "klynge": "k:salgsbevilling",
+   "monster": "enkelt anledning",
+   "eksempler": [
+    "Salgsbevilling - en enkelt anledning",
+    "Søknad om salgssbevilling for en enkelt anledning"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Salgsbevilling for en enkelt anledning er bevilling etter alkoholloven § 1-6 (samme hjemmel som alk-enkelt), ikke alminnelig salgsbevilling."
+  },
+  {
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "monster": "kunnskapstest",
+   "eksempler": [
+    "Påmelding til kunnskapstest for alkohol/skjenking/serveringstest"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "alk-kunnskapsprove",
+    "serv-etablererprove"
+   ],
+   "begrunnelse": "Påmelding til kunnskaps-/etablererprøve, ikke søknad om bevilling."
+  },
+  {
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "monster": "for virksomhet som har serveringsbevilling",
+   "eksempler": [
+    "Skjenkebevilling - søknad for virksomhet som har serveringsbevilling"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Gjelder bare skjenkebevilling for den som allerede har serveringsbevilling."
+  },
+  {
+   "klynge": "k:serverings-og-skjenkebevilling",
+   "monster": "^🏡",
+   "eksempler": [
+    "🏡 Teknisk, eiendom og næring Tilskudd - Salg, servering & skjenking - Skal du bygge? - Betalingssatser - Ledige hyttetomter - Ledige boligtomter - Renovasjon - Skjema"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Menylenke, ikke skjema."
+  },
+  {
+   "klynge": "k:skjenkebevilling",
+   "monster": "sal[gs]|salg  (unntatt: ^Næring)",
+   "eksempler": [
+    "Fornying av sals- og skjenkeløyver",
+    "Fornying av sals- og skjenkeløyve",
+    "Salg/skjenking - bekreftelse for videreføring av bevilling i 4 nye år",
+    "Fornyelse av bevillingssøknader for salg og skjenking av alkoholholdige drikker",
+    "Fornyelse av salgs- eller skjenkebevilling"
+   ],
+   "antall": 15,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Fornyelse/videreføring/søknad/rapport for «salgs- og/eller skjenkebevilling»: også alk-salg."
+  },
+  {
+   "klynge": "k:skjenkebevilling",
+   "monster": "arrangement|lukka lag|einskild",
+   "eksempler": [
+    "Skjenkebevilling - åpent eller lukket arrangement",
+    "Skjenkebevilling for åpent og lukket arrangement",
+    "Skjenkeløyve for eit arrangement",
+    "Søk om skjenkebevilling for et arrangement",
+    "Søk om skjenkebevilling for åpent og lukket arrangement"
+   ],
+   "antall": 9,
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Skjenkebevilling for arrangement (åpent = enkelt anledning § 1-6, lukket = ambulerende § 4-5) er ikke alminnelig skjenkebevilling. Lukket-varianten bare der den nevnes."
+  },
+  {
+   "klynge": "k:skjenkebevilling",
+   "monster": "VM",
+   "eksempler": [
+    "Skjenkebevilling for alkohol under fotball VM 2026",
+    "Skjenkebevilling- VM i fotball 2026"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Midlertidig skjenkebevilling/utvidelse under fotball-VM er bevilling eller endrede vilkår for en enkelt anledning, slik k:skjenkebevilling-enkelt-anledning behandler tilsvarende skjema."
+  },
+  {
+   "klynge": "k:skjenkebevilling",
+   "monster": "^Næring og landbruk",
+   "eksempler": [
+    "Næring og landbruk Landbruk, viltforvaltning, næring, etablere bedrift, søke skjenkebevilling, ungjobb"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Menylenke, ikke skjema."
+  },
+  {
+   "klynge": "k:skjenkebevilling-ambulerende",
+   "monster": "Avlastning|miljøtjeneste",
+   "eksempler": [
+    "Avlastning - Evalueringsskjema til deg som mottar avlastning fra Ambulerende miljøtjeneste"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ho-avlastning"
+   ],
+   "begrunnelse": "Evalueringsskjema fra mottakere av avlastning (Ambulerende miljøtjeneste): fanget av ordet «ambulerende»; gjelder avlastning, ikke skjenkebevilling."
+  },
+  {
+   "klynge": "k:skjenkebevilling-ambulerende",
+   "monster": "einskild|enkeltløyve|enkeltanledninger og|Enkeltanledning og|åpne arrang",
+   "eksempler": [
+    "Ambulerande og enkeltløyve for skjenking av alkohol",
+    "Skjenkeløyve - einskildløyve / ambulerande",
+    "Skjenkeløyve: ambulerande- og einskildløyve",
+    "Søknad om ambulerande skjenkeløyve / einskildarrangement",
+    "Søknad om skjenkebevilling - Enkeltanledning og lukket selskap"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Navnet omfatter også enkeltanledning/åpent arrangement: begge mål."
+  },
+  {
+   "klynge": "k:skjenkebevilling-enkelt-anledning",
+   "monster": "Leige av rom",
+   "eksempler": [
+    "Leige av rom - enkeltanledning (KF-562-4036)"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av kommunale rom for en enkeltanledning: utleie, ikke skjenkebevilling."
+  },
+  {
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "monster": "ope arrangement/ ambulerande",
+   "eksempler": [
+    "Søknad om skjenkeløyve ope arrangement/ ambulerande skjenkeløyve"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Regelen per navn gir bare alk-ambulerende, men «ope arrangement» er einskildhøve: begge mål."
+  },
+  {
+   "klynge": "k:skjenkebevilling-enkelt-anledning-ambulerende",
+   "monster": "utvida skjenkeløyve|for ein periode",
+   "eksempler": [
+    "Ambulerande-, enkelthøve eller utvida skjenkeløyve",
+    "Skjenkeløyve - einskildhøve/ambulerande eller for ein periode"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende",
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Omfatter også utvidet/periodisk skjenkeløyve; grensetilfelle, alk-skjenk bør med."
+  },
+  {
+   "klynge": "k:skjenkebevilling-utvidelse",
+   "monster": "uteservering",
+   "eksempler": [
+    "Leie av kommunal grunn til uteservering",
+    "Søknad om uteservering på kommunal grunn",
+    "Uteservering - søknad om tillatelse"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "tl-torg"
+   ],
+   "begrunnelse": "Leie/bruk av kommunal grunn til uteservering: kommunen som grunneier (privatrettslig), ikke skjenkebevilling. Har skjemaet også skjenkeareal, bør alk-skjenk med."
+  },
+  {
+   "klynge": "k:skjenkebevilling-utvidelse",
+   "monster": "VM",
+   "eksempler": [
+    "Søknad om utvidet skjenketid under fotball-VM 2026",
+    "Fotball VM - Søknad om utvida skjenketid",
+    "Meldeskjema for utvidet skjenketid under fotball-VM 2026",
+    "Melding om utvidet skjenketid – Fotball-VM",
+    "Søknad om midlertidig utvidelse av skjenketid under fotball-VM"
+   ],
+   "antall": 10,
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Midlertidig utvidet skjenketid under fotball-VM er endrede vilkår for en enkelt anledning (§ 1-6), slik tilsvarende skjema behandles i k:skjenkebevilling-enkelt-anledning. Unntak: rene «meldeskjema» der kommunen har endret forskriften generelt, hører under alk-skjenk."
+  },
+  {
+   "klynge": "k:skjenkebevilling-utvidelse",
+   "monster": "sal[gs]|salg",
+   "eksempler": [
+    "Salgs-, skjenke-, serveringsbevilling / utvidet salgs- og skjenkebevilling",
+    "Søknad om salgs-/skjenkebevilling, utvidet skjenkebevilling"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Nevner salgs- (og serverings-)bevilling: også alk-salg (og serv-bevilling der servering nevnes)."
+  },
+  {
+   "klynge": "k:sporsmal-politikere",
+   "monster": "teie|taushet|møtegodtgj|reiseregning|tapt arbeid|kontakt(info|opplysning)|registreringsskjema for politik|politikarinformasjon|opplysning(ar|er) fr(å|a) politik|databrukar|personalia|forfall|interpellasjon|grunngitt|framlegg|innhenting av opplysninger|Internt|\\bHR\\b",
+   "eksempler": [
+    "Databrukaravtale for politikarar i Aukra kommune",
+    "Erklæring om teieplikt for politikarar",
+    "Forfall til UMS, REF og ungdomsråd",
+    "Forslagskassen - Internt",
+    "Grunngitt spørsmål for politikere"
+   ],
+   "antall": 27,
+   "riktig_mal": [],
+   "begrunnelse": "Interne skjema for folkevalgte og ansatte (taushetserklæring, godtgjøring, kontaktdata, forfall, interpellasjoner og spørsmål fra representanter): ingen tjeneste til innbyggere."
+  },
+  {
+   "klynge": "k:sporsmal-politikere",
+   "monster": "ungdomsråd|eldreråd|eldrerådet  (unntatt: Registrer saker)",
+   "eksempler": [
+    "Forfall til UMS, REF og ungdomsråd",
+    "Medlem i eldrerådet (råd for eldre og funksjonshemma)",
+    "Meld din interesse - verv i ungdomsrådet",
+    "Registrering av kontaktopplysninger til representanter og vararepresentanter i ungdomsrådet",
+    "Samtykkeerklæring ungdomsrådet"
+   ],
+   "antall": 16,
+   "riktig_mal": [],
+   "begrunnelse": "Søknad om å bli medlem av ungdomsråd/eldreråd, samtykke og kontaktskjema: rekruttering til verv, ikke innbyggerforslag. «Registrer saker til Eldrerådet» er grensetilfelle."
+  },
+  {
+   "klynge": "k:sporsmal-politikere",
+   "monster": "spørretim|spørjetim|spørrehalvtim|spørsmål til (kommunestyret|formannskapet|de folkevalgte)  (unntatt: interpellasjon)",
+   "eksempler": [
+    "Kommunestyret - spørsmål til spørretimen",
+    "Kommunestyret - Spørsmål til spørjetimen",
+    "Spørsmål til formannskapet (KF-241)",
+    "Spørsmål til kommunestyret",
+    "Spørretimen i kommunestyret - innsending av spørsmål"
+   ],
+   "antall": 22,
+   "riktig_mal": [
+    "ny: Innbyggerspørsmål til kommunestyrets spørretime"
+   ],
+   "begrunnelse": "Spørsmål fra innbyggere til åpen spørretime er ikke innbyggerforslag etter kommuneloven § 12-1 (krever underskrifter fra 2 % / 300 / 500 og gir plikt til behandling); spørretime er et frivillig lokalt tilbud."
+  },
+  {
+   "klynge": "k:sporsmal-politikere",
+   "monster": "forslagskass",
+   "eksempler": [
+    "Forslagskasse - Forslag til politikarane",
+    "BUA Gloppen - forslagskasse",
+    "Forslagskassen - Internt"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "ny: Forslagskasse / innspill til kommunen"
+   ],
+   "begrunnelse": "Forslagskasse er en uformell innspillskanal, ikke innbyggerforslag etter § 12-1. «Forslagskassen - Internt» er for ansatte og skal ha tom liste."
+  },
+  {
+   "klynge": "k:sporsmal-politikere",
+   "monster": "Spørsmål til kommunen",
+   "eksempler": [
+    "Spørsmål til kommunen"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Generelt kontaktskjema."
+  },
+  {
+   "klynge": "k:valg-manntall",
+   "monster": "ungdomsråd|valgfag|tilvalgsfag|brukervalg|stille til valg",
+   "eksempler": [
+    "Samtykke til å stille til valg - Folkevalgte",
+    "Valg av ungdomsråd",
+    "Bytte av valg- eller tilvalgsfag - søknad",
+    "Valg av leverandør - fritt brukervalg",
+    "Valg av nytt ungdomsråd"
+   ],
+   "antall": 8,
+   "riktig_mal": [],
+   "begrunnelse": "Fanget av ordet «valg»: valg til ungdomsråd, valgfag i skolen, fritt brukervalg (helse) og folkevalgtes samtykke til å stille til valg gjelder ikke stemmegivning/manntall etter valgloven. Fritt brukervalg hører til ho-praktisk-bistand/ho-hjemmesykepleie."
+  },
+  {
+   "klynge": "k:vernskog-hogst",
+   "monster": "tilskudd|tilskot|skogsdrift  (unntatt: skogbruksplanlegging|Søk om tilskudd landbruk og skogbruk)",
+   "eksempler": [
+    "Forhåndsgodkjenning av tilskudd til skogsdrift",
+    "Anmoding om utbetaling av tilskot til manuell hogst",
+    "Kontrollskjema refusjonskrav skogfond og søknad om tilskudd til skogbrukstiltak",
+    "Søknad om førehandsgodkjenning av tilskot til skogsdrift i Vestnes kommune",
+    "Søknad om kommunalt tilskot til manuell hogst"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "lb-nmsk"
+   ],
+   "begrunnelse": "Tilskudd til skogsdrift/manuell hogst/skogbrukstiltak er NMSK (ev. kommunale skogmidler), ikke melding om hogst i vernskog. «Kontrollskjema refusjonskrav skogfond» bør i tillegg ha lb-skogfond; «skogbruksplanlegging» er en egen statlig ordning."
+  },
+  {
+   "klynge": "k:vernskog-hogst",
+   "monster": "alle skjema|diverse skjema|Skjemaer om skogbruk|^Næring, etablering|Søk om tilskudd landbruk og skogbruk|skogbruksplanlegging|Resultatkartlegging",
+   "eksempler": [
+    "Landbruksdirektoratet - alle skjema skogbruk",
+    "Næring, etablering og landbruk Gründere, bevillinger, næringsutvikling, skogbruk, jordbruk, næringsarealer",
+    "Resultatkartlegging for miljø og skogbrukstiltak",
+    "Skjemaer om skogbruk Lenke til et annet nettsted.",
+    "Skogbruk - diverse skjema"
+   ],
+   "antall": 7,
+   "riktig_mal": [],
+   "begrunnelse": "Lenkesamlinger/menysider, statlige ordninger eller kommunens kontrollarbeid: ikke melding om hogst i vernskog."
+  },
+  {
+   "klynge": "k:vernskog-hogst",
+   "monster": "endring av treslag",
+   "eksempler": [
+    "Søknad om endring av treslag etter hogst"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Treslagsskifte etter hogst (forskrift om bærekraftig skogbruk) er ikke vernskog; ingen master."
+  },
+  {
+   "klynge": "k:vilt-felling",
+   "monster": "skadet vilt|påskutt|skadeskutt|ettersøk",
+   "eksempler": [
+    "Skadet vilt - Melding om (KF-164)",
+    "Melding om påskutt hjortevilt som ikke faller",
+    "Rapportskjema for ettersøk",
+    "Rapportskjema for påskutt/skadeskutt elg pdf, 56 kB."
+   ],
+   "antall": 6,
+   "riktig_mal": [
+    "vilt-ettersok"
+   ],
+   "begrunnelse": "Melding om skadet/påskutt vilt og ettersøksrapport gjelder ettersøk (viltressursloven § 55), ikke skadefelling."
+  },
+  {
+   "klynge": "k:vilt-felling",
+   "monster": "jaktrapport|kvotefri|skudd mot|Sett hjort|felte og sette",
+   "eksempler": [
+    "Jaktrapport",
+    "Rapportering av felte og sette bever",
+    "Registrering av kvotefri jakt - hjortekalv",
+    "Registrering av skudd mot elg",
+    "Registrering av skudd mot rådyr og hjort"
+   ],
+   "antall": 6,
+   "riktig_mal": [
+    "vilt-fellingstillatelse"
+   ],
+   "begrunnelse": "Jaktrapportering (sett/skutt hjortevilt) hører til fellingstillatelse/kvote for hjortevilt; bever-rapporten er grensetilfelle."
+  },
+  {
+   "klynge": "k:vilt-felling",
+   "monster": "Elgjakt|Rådyrjakt|Søknad om elgjakt|Grunneiertillatelse til jakt",
+   "eksempler": [
+    "Elgjakt Gusli skog",
+    "Grunneiertillatelse til jakt på rovvilt (KF-407)",
+    "Rådyrjakt i kommuneskogen",
+    "Søknad om elgjakt"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "ny: Jakt på kommunal grunn (kommunen som grunneier)"
+   ],
+   "begrunnelse": "Kommunen som grunneier som tilbyr/tillater jakt: privatrettslig, ikke skadefelling."
+  },
+  {
+   "klynge": "k:vilt-felling",
+   "monster": "Erstatning for sau|Mannskap til|viltnemnd",
+   "eksempler": [
+    "Erstatning for sau drept av freda rovvilt",
+    "Mannskap til kommunalt skadefellingslag",
+    "Søk om å bli valt til medlem i viltnemnda"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Rovvilterstatning er statlig (Statsforvalteren/Miljødirektoratet); rekruttering til skadefellingslag og viltnemnd er verv, ikke tjeneste."
+  },
+  {
+   "klynge": "k:vilt-felling",
+   "monster": "grevlingfeller",
+   "eksempler": [
+    "Vilt - utlån av grevlingfeller"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ny: Utlån av viltfeller"
+   ],
+   "begrunnelse": "Utlån av feller er et frivillig kommunalt tilbud, ikke vedtak om skadefelling."
+  },
+  {
+   "klynge": "t:nodforing-radyr",
+   "monster": ".",
+   "eksempler": [
+    "Nødforing av rådyr - søknad",
+    "Søknad om nødforing av rådyr"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Nødforing av rådyr: tillatelse fra Mattilsynet (via kommunen), statlig ordning, ikke skadefelling (bekreftet på Åmot kommunes side)."
+  },
+  {
+   "klynge": "t:bevilling",
+   "monster": ".",
+   "eksempler": [
+    "Søknad om bevilling"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Generisk «Søknad om bevilling»: trolig samleskjema for alle bevillingstypene, ikke bare skjenkebevilling (siden ikke publisert, kunne ikke leses)."
+  },
+  {
+   "klynge": "t:bevillinge-eksisterende-endrede-godkjenning-vilkar",
+   "monster": ".",
+   "eksempler": [
+    "Godkjenning av endrede vilkår for eksisterende bevillinger"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Endrede vilkår for eksisterende bevillinger gjelder alle bevillingstypene, som k:bevilling-endring."
+  }
+ ],
+ "klynger_tvilsomme": [
+  {
+   "klynge": "k:sporsmal-politikere",
+   "begrunnelse": "Hele klyngen er tvilsom: nesten ingen skjema er innbyggerforslag etter kommuneloven § 12-1. Klyngen består av interne skjema for folkevalgte, verv i ungdomsråd/eldreråd, innbyggerspørsmål til spørretimen og forslagskasser. Tildelingen til innbyggerforslag bør fjernes som standard og bare gis der navnet sier «innbyggerforslag»."
+  },
+  {
+   "klynge": "k:vernskog-hogst",
+   "begrunnelse": "Bare 2 av 18 skjema (meldeplikt ved hogst) gjelder hogstmelding; resten er skogbrukstilskudd (NMSK/skogfond), lenkesamlinger og interne skjema. Standardtildelingen lb-vernskog bør bare gis ved «hogst» + «meld», ellers lb-nmsk eller tom."
+  },
+  {
+   "klynge": "k:vilt-felling",
+   "begrunnelse": "Under halvparten (om lag 15 av 36) gjelder skadefelling; resten er ettersøk, jaktrapportering, jakt på kommunal grunn, rovvilterstatning og verv. Tildel vilt-skadefelling bare ved «skadefelling|felling av vilt som gjør skade|skadedyr|skadefellingsløyve»."
+  },
+  {
+   "klynge": "k:alkohol-omsetningsoppgave",
+   "begrunnelse": "Feil standardtildeling, ikke tvilsom klynge: omsetningsoppgaven gjelder gebyr for både salgs- og skjenkebevilling, så alk-skjenk alene er feil for de fleste av de 289. Standard bør være alk-salg+alk-skjenk, med snevring etter navn."
+  },
+  {
+   "klynge": "k:bevilling-endring",
+   "begrunnelse": "Feil standardtildeling: endringsmeldinger gjelder salgs-, skjenke- og serveringsbevilling; alk-skjenk alene er for snevert."
+  },
+  {
+   "klynge": "k:bevilling-styrer-stedfortreder",
+   "begrunnelse": "Feil standardtildeling: styrer/stedfortreder gjelder både salgs- og skjenkebevilling (alk-salg+alk-skjenk, + serv-bevilling ved daglig leder). Inneholder også 4 politiske samtykkeskjema."
+  }
+ ]
+}

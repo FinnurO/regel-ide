@@ -1,0 +1,1302 @@
+# Navneliste g4: alle distinkte skjemanavn per klynge (antall, navn). Tildelingen står i overskriften; et navn med en annen tildeling enn klyngens vanligste har den i hakeparentes.
+
+## k:alkohol-omsetningsoppgave (tildelt: alk-skjenk; 289 skjema)
+46	Omsetningsoppgave for alkohol - skjenkebevilling
+45	Omsetningsoppgave for alkohol - salgsbevilling
+38	Omsetningsoppgave for alkohol
+24	Omsetningsoppgave for alkoholholdig drikk
+23	Omsetningsoppgave for alkohol (KF-134)
+12	Bevilling - omsetningsoppgave for alkoholholdig drikk
+11	Omsetningsoppgåve for alkoholhaldig drikk
+6	Omsetnadsrapport for alkohol
+3	Omsetningsoppgåve for alkohol (salsløyve)
+3	Omsetningsoppgåve for alkohol (skjenkeløyve)
+2	Alkoholomsetning - sal/skjenking - innrapportering
+2	Omsetnadsoppgåve for alkohol
+2	Omsetnadsoppgåve for alkohol(KF-134)
+2	Omsetningsoppgave
+2	Omsetningsoppgave alkohol - 2025
+2	Omsetningsoppgave for alkoholholdig drikke
+2	Omsetningsoppgave for alkoholsalg og -servering
+2	Omsetningsoppgave for salgsbevilling alkohol
+2	Omsetningsoppgave for skjenkebevilling alkohol
+2	Omsetningsoppgåve
+2	Omsetningsoppgåve for alkohol
+2	Omsetningsoppgåve for enkelthøve
+2	Omsetningsoppgåve for faste skjenke-/salsbevillingar
+2	Oppgåve over vareliter alkohol som grunnlag for utrekning av skjenkegebyr
+1	Alkohol - Omsetnadsoppgåve for alkohol
+1	Bevilling - Omsetningsoppgave
+1	Bevilling - omsetningsoppgave av alkoholholdig drikk ved enkeltanledninger
+1	Bevilling - omsetningsoppgave for alkoholholdig drikk 2025/2026
+1	Bevilling - omsetningsoppgave for alkoholholdig drikke
+1	Innrapportering av omsatt mengde alkohol
+1	Omsetnadsoppgåve for alkohol - rapport
+1	Omsetningsoppgave - skjenke/salgsbevilling
+1	Omsetningsoppgave 2026
+1	Omsetningsoppgave alkohol
+1	Omsetningsoppgave alkohol (Må skrives ut og sendes)
+1	Omsetningsoppgave alkohol 2025 og 2026
+1	Omsetningsoppgave alkoholholdig drikk ambulerende/ankeltanledning
+1	Omsetningsoppgave for alkohol (MF-37)
+1	Omsetningsoppgave for alkohol (Salgsbevilling)
+1	Omsetningsoppgave for alkohol (Skjenkebevilling)
+1	Omsetningsoppgave for alkohol (salgsbevilling)
+1	Omsetningsoppgave for alkohol (skjenkebevilling)
+1	Omsetningsoppgave for alkohol Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Omsetningsoppgave for alkohol Stjørdal kommune
+1	Omsetningsoppgave for alkoholsalg
+1	Omsetningsoppgave for bevillingshavere
+1	Omsetningsoppgave for butikker med salgsbevilling
+1	Omsetningsoppgave for ordinære salgs- og skjenkebevillinger
+1	Omsetningsoppgave for salg av alkohol
+1	Omsetningsoppgave for salg og skjenking
+1	Omsetningsoppgave for salg og skjenking av alkoholholdig drikke
+1	Omsetningsoppgave for serveringssteder med skjenkebevilling
+1	Omsetningsoppgave for skjenk og salg
+1	Omsetningsoppgave ved salgsbevilling
+1	Omsetningsoppgave ved skjenkebevilling
+1	Omsetningsoppgaver for salgs- og skjenkebevillinger
+1	Omsetningsoppgåve - sal av alkohol
+1	Omsetningsoppgåve - skjenking av alkohol
+1	Omsetningsoppgåve for alkohol - rapport
+1	Omsetningsoppgåve for alkohol - salsløyve
+1	Omsetningsoppgåve for alkohol - skjenkeløyve
+1	Omsetningsoppgåve for alkoholhaldige drikke
+1	Omsetningsoppgåve for sal og skjenking av alkoholhaldig drikk
+1	Omsetningsoppgåve for sals- og skjenkeløyve (multiform)
+1	Omsetningsoppgåve for skjenke- eller salsløyve
+1	Omsetningsrapport for alkohol
+1	Omsetningsrapport for enkeltanledninger
+1	Oppgave for alkoholomsetning 2025
+1	Oppgave over alkoholomsetning
+1	Oppgave over alkoholomsetningen i kalenderåret 2025 og forventet omsetning 2026
+1	Rapportering omsetningsoppgåve alkohol
+1	Skjema for omsetning av alkoholholdig drikke
+1	Skjema til innsending av omsetningsoppgave for alkohol - Skjema.kf.no
+1	Sluttavregning - omsetningsoppgave for alkoholholdig drikk
+
+## k:bevilling-endring (tildelt: alk-skjenk; 81 skjema)
+37	Bevilling - melding om endringer
+4	Salgs-, serverings- og/eller skjenkebevilling - Endring (KF-712)
+3	Bevilling - endring av eksisterende bevilling
+2	Bevilling - melding om endring
+2	Endringsmelding for salsbevilling for alkohol
+2	Endringsmelding for serveringsbevilling
+2	Melding om endringer i bevilling
+1	Bevilling - melding om endring i forbindelse med fotball VM
+1	Endring av eksisterende bevilling
+1	Endring av eksisterende salgsbevilling
+1	Endring av salgsbevilling for alkohol (salg i dagligvare)
+1	Endring av sals- og skjenkeløyve
+1	Endring av serveringsbevilling
+1	Endring i bevillingsperioden
+1	Endring i eksisterende bevilling
+1	Endring i fast bevilling (skjenking, salg og servering)
+1	Endring i salsløyve eller skjenkeløyve
+1	Endringer i bevilling
+1	Endringsmelding for allminneleg skjenkebevilling
+1	Endringsmelding for alminneleg skjenkebevilling
+1	Løyve - søknad om endring av gitt løyve eller godkjenning
+1	Melding om endring i bevilling
+1	Melding om endringer hos bevillingshaver - salgs, skjenke,- eller tilvirkningsbevilling
+1	Sals- og skjenkeløyve - melding om endring
+1	Serveringsbevilling - midlertidig endring (enkelt anledning)
+1	Skjenkebevilling - Ny bevilling, fornyelse og/eller endring
+1	Søknad - endringer i eksisterende bevillinger
+1	Søknad om endring av serveringsbevilling
+1	Søknad om endring i eksisterende bevilling
+1	Søknad om endring i løyve (skjenke-, sals- og serveringsløyve)
+1	Søknad om fast skjenkebevilling - ny eller endring
+1	Søknad om godkjenning av endringer som gjelder serverings-, skjenke- eller salgsbevilling
+1	Søknad om ny/endring av skjenkebevilling
+1	Søknad om salgs- eller skjenkebevilling, endring av eksisterende bevilling
+1	Søknadsskjema for Salgs-, serverings- og/eller skjenkebevilling - Endring
+1	Søknadsskjema skjenkeløyve og serveringsløyve eller endringar i løyve
+
+## k:bevilling-styrer-stedfortreder (tildelt: alk-skjenk; 44 skjema)
+3	Endring av salgs- eller skjenkebevilling, styrer/stedfortreder
+3	Endring av sals- og skjenkeløyve, styrar/stedfortredar
+2	Bevilling - endring av styrer/stedfortreder/daglig leder
+2	Endring av dagleg leiar, styrar, stedfortredar og andre endringar i løyvet
+2	Endring av salgs-/skjenkebevilling, styrer/stedfortreder/daglig leder
+2	Endring av styrar/avløysar etter serverings- og alkohollova
+2	Samtykke til val - styrer, råd og utval 2023-2027
+2	Søknad om godkjenning av ny styrar/styrarvikar for sals- og skjenkebevilling, samt ny styrar for serveringsbevilling
+2	Søknad om godkjenning av ny styrer/stedfortreder på salg-, skjenking- eller serveringsbevilling
+1	Bevilling - bytte av styrer/stedfortreder/daglig leder
+1	Endring av salgs- og skjenkebevilling, styrer/stedfortreder
+1	Endring av sals- og skjenkeløyve, styrar/stadfortredar
+1	Endring av styrar eller avløysar for sals- eller skjenkeløyve
+1	Endring av styrar/avløysar etter serverings - og alkohollova
+1	Endring av styrer, stedfortreder eller daglig leder
+1	Endring av styrer/stedfortreder i bevillingssaker
+1	Endring av styrer/stedfortreder/daglig leder
+1	Godkjenning - ny styrer, stedsfortreder eller daglig leder for salgsbevilling, skjenkebevilling eller serveringsbevilling
+1	Godkjenning av ny dagleg leiar, styrar og/eller avløysar
+1	Godkjenning av ny styrar/avløysar etter serverings - og alkohollova
+1	Kommunestyrerepresentantar og andre folkevalde i perioden 2023-2027
+1	Salgs- og skjenkesteder - endring av styrer/stedfortreder
+1	Samtykke til å la seg velge til styrer, råd og utvalg i Ringerike kommune
+1	Skifte av styrer og/eller stedfortreder for salgs- og skjenkebevilling
+1	Søknad om endring av daglig leder, styrer og/eller stedfortreder
+1	Søknad om endring av styrer eller stedsfortreder
+1	Søknad om godkjenning av ny styrar og/eller avløysar etter serverings- og /eller alkohollova
+1	Søknad om godkjenning av ny styrar/stedfortreder for skjenke-eller salsbevilling
+1	Søknad om godkjenning av ny styrar/styrarvikar for sals- og skjenkebevilling, ev ny styrar for serveringsbevilling
+1	Søknad om godkjenning av ny styrar/varastyrar – sals/skjenkebevilling
+1	Søknad om godkjenning av ny styrer/ stedfortreder/ daglig leder
+1	Søknad om godkjenning av ny styrer/stedfortreder
+1	Søknad om godkjenning av ny styrer/stedfortreder eller daglig leder
+
+## k:bibliotek (tildelt: bibliotek; 11 skjema)
+1	Bestilling av klassebesøk på biblioteket
+1	Ditt skreddersydde bibliotek
+1	Kontrakt for bruk av eit utvida bibliotektilbod
+1	Kontrakt for bruk av meråpent bibliotek på Gjesdal folkebibliotek
+1	Kontrakt for meråpent bibliotek
+1	Lokalt bibliotekkort for Gloppen folkebibliotek
+1	Lokalt bibliotekkort for Stryn bibliotek
+1	Mine lån og bestillinger på Lillestrømbibliotekene
+1	Registering av lånekort
+1	Registrering av ny låner. Bibliotek
+1	Registreringsskjema for ny låner under 15 år. Bibliotek
+
+## k:boplikt-konsesjon (tildelt: lb-konsesjon; 50 skjema)
+6	Egenerklæring om konsesjonsfrihet ved erverv av fast eiendom mv.
+5	Egenerklæring om konsesjonsfrihet
+3	Egenerklæring om konsesjonsfrihet ved erverv av fast eiendom
+2	Egenerklæring om konsesjonsfrihet Lenke til et annet nettsted.
+2	Egenerklæring om konsesjonsfrihet for bebygd eiendom med nedsatt konsesjonsgrense (KF-217)
+2	Eigenfråsegn om konsesjonsfridom i kommunar med nedsett konsesjonsgrense
+2	Søknad om konsesjon på erverv av fast eiendom
+1	Egenerklære konsesjonsfri overtakelse av eiendom
+1	Egenerklæring om konsesjonsfrihet (landbruksdirektoratet.no
+1	Egenerklæring om konsesjonsfrihet - Innsending
+1	Egenerklæring om konsesjonsfrihet - nedsatt konsesjonsgrense (utskriftsskjema)
+1	Egenerklæring om konsesjonsfrihet ved erverv av fast eiendom (LDIR-360 B) (PDF, 227 kB)
+1	Egenerklæring om konsesjonsfrihet ved erverv av fast eiendom (LDIR-360 B) - Ekstern link
+1	Egenerklæring om konsesjonsfrihet ved erverv av fast eiendom mv. Lenke til et annet nettsted.
+1	Egenerklæring om konsesjonsfrihet ved erverv av fast eigedom mv. SLF-360
+1	Eiendom - Egenerklæring om konsesjonsfrihet ved erverv av fast eiendom mv.
+1	Eiendom: egenerklæring om konsesjonsfrihet (skjema LDIR-360B)
+1	Eiendom: søknad om konsesjon
+1	Eigenfråsegn om konsesjon ved overtaking av fast eigedom
+1	Eigenfråsegn om konsesjonsfridom
+1	Eigenfråsegn om konsesjonsfridom ved kjøp av fast eigedom
+1	Eigenfråsegn om konsesjonsfritak
+1	Innsending av utfylt skjema Egenerklæring om konsesjonsfrihet
+1	Konsesjon - SLF-359 Søknad om konsesjon på erverv av fast eiendom mv. Lenke til et annet nettsted.
+1	Konsesjon på eiendom
+1	Konsesjonsfrihet for fast eiendom
+1	Konsesjonssøknad fast eigedom
+1	Søknad om konsesjon (landbruksdirektoratet.no)
+1	Søknad om konsesjon og skjema for egenerklæring om konsesjonsfrihet
+1	Søknad om konsesjon på erverv av fast eiendom (LDIR-359 B) (PDF, 163 kB)
+1	Søknad om konsesjon på erverv av fast eiendom (LDIR-359 B) - Ekstern link
+1	Søknad om konsesjon på erverv av fast eiendom (utskriftsskjema-pdf)
+1	Søknad om konsesjon på erverv av fast eiendom Lenke til et annet nettsted.
+1	Søknad om konsesjon ved overtaking av fast eigedom
+1	Tilbakemelding - konsesjon
+
+## k:deling-landbruk (tildelt: lb-deling; 6 skjema)
+1	Jordloven - deling etter §12 doc, 36 kB.
+1	Søknad om deling etter jordlova
+1	Søknad om deling etter jordloven § 12 doc, 36 kB, åpnes i nytt vindu.
+1	Søknad om fradeling etter jordloven
+1	Søknad om godkjenning av deling av driftseining etter jordlova
+1	Søknad om samtykke til deling etter jordlova
+
+## k:driveplikt-fritak (tildelt: lb-driveplikt; 31 skjema)
+15	Driveplikt - søknad om fritak
+8	Fritak fra bo- og driveplikt (KF-147)
+1	Driveplikt på landbrukseigedom - melding om oppfylling
+1	Egenerklæring om driveplikt
+1	Egenerklæring om oppfylling av driveplikt (5528)
+1	Fritak fra bo- og driveplikt
+1	Fritak fra bo- og driveplikt (KF-147) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Fritak frå driveplikt (KF-147B)
+1	Spørjeskjema om driveplikt og jordleige
+1	Søknad om fritak fra driveplikten på jordbruksareal
+
+## k:eiendomsskatt-ettergivelse (tildelt: eskatt-ettergivelse; 39 skjema)
+9	Eiendomsskatt - nedsettelse, utsettelse eller ettergivelse av eiendomsskatt av rimelighetshensyn
+5	Eiendomsskatt - søke om nedsettelse, utsettelse eller ettergivelse av eiendomsskatt av rimelighetshensyn etter Eiendomsskatteloven § 28
+2	Eiendomsskatt - søknad om ettergivelse eller nedsettelse
+1	Eiendomsskatt - ettergivelse/nedsettelse
+1	Eiendomsskatt - nedsettelse eller ettergivelse
+1	Eiendomsskatt - nedsettelse, utsettelse eller ettergivelse
+1	Eiendomsskatt - søke om nedsettelse eller ettergivelse
+1	Eiendomsskatt - søknad om ettergivelse eller nedsettelse (KF-496-3218)
+1	Eiendomsskatt - søknad om nedsettelse eller ettergivelse
+1	Eiendomsskatt - søknad om nedsettelse, utsettelse eller ettergivelse
+1	Eiendomsskatt - utsettelse, nedsettelse eller ettergivelse
+1	Eiendomsskatt – søknad om nedsettelse eller ettergivelse
+1	Eigedomsskatt - søke om nedsetting eller ettergjeving av eigedomsskatt av rimelegheitomsyn etter Eigedomsskatteloven § 28
+1	Klage, fritak eller ettergivelse av eiendomsskatt
+1	Kommunal eigedomsskatt- søknad om nedsetting eller ettergjeving av eigedomskatten etter § 28
+1	Nedsettelse / ettergivelse av eiendomsskatt
+1	Nedsettelse/ettergivelse av eiendomsskatt (KF-496)
+1	Søknad om ettergivelse eller nedsettelse av utlignet eiendomsskatt
+1	Søknad om nedsetjing/ ettergiving av utlikna eigedomsskatt
+1	Søknad om nedsettelse eller ettergivelse av eiendomsskatt for næringsdrivende
+1	Søknad om nedsettelse eller ettergivelse av eiendomsskatt for private
+1	Søknad om nedsettelse, utsettelse eller ettergivelse av eiendomsskatt av rimelighetshensyn
+1	Søknad om nedsettelse/ettergivelse av eiendomsskatt
+1	Søknad om nedsettelse/fritak for eiendomsskatt
+1	Søknad om nedsetting eller ettergjeving av eigedomskatt etter § 28 i eigedomsskattelova
+1	Søknad om nedsetting eller ettergjeving av eigedomsskatt for private
+
+## k:eiendomsskatt-fritak (tildelt: eskatt-fritak; 44 skjema)
+4	Søknad om fritak frå eigedomsskatt
+3	Eiendomsskatt - søknad om fritak
+2	Eiendomsskatt - fritak
+2	Eigedomsskatt - søknad om fritak
+2	Fritak for eiendomsskatt for frivillige lag og foreninger §7a - søknad
+2	Fritak for eiendomsskatt jf. § 28 i eiendomsskatteloven - søknad
+2	Søknad om fritak for eiendomsskatt
+2	Søknad om fritak for eiendomsskatt etter § 7a i eiendomsskatteloven
+2	Søknad om fritak frå eigedomsskatt 2026
+1	Bekreftelse på at vilkår for fritak av eiendomsskatt fortsatt er gyldig
+1	Eiendomsskatt - søknad om fritak etter § 5 eller § 7
+1	Eiendomsskatt - søknad om fritak for 2026
+1	Eiendomsskatt - søknad om fritak paragraf 7
+1	Fritak for eiendomsskatt
+1	Fritak for eiendomsskatt - §28
+1	Fritak for eiendomsskatt - §7
+1	Fritak for eiendomsskatt etter § 7a i eiendomsskatteloven
+1	Fritak fra eiendomsskatt - søknad (KF-584)
+1	Fritak frå eigedomsskatt for institusjonar og historiske bygg
+1	Søk om fritak for eiendomsskatt
+1	Søknad om fritak etter eiendomsskatteloven §28
+1	Søknad om fritak etter eiendomsskatteloven §7 a og b
+1	Søknad om fritak etter § 7a, b, og c i eigedomsskattelova
+1	Søknad om fritak for eiendomsskatt – EK0128
+1	Søknad om fritak for eigedomsskatt etter § 28
+1	Søknad om fritak for eigedomsskatt etter § 7a i eigedomsskattelova
+1	Søknad om fritak fra eiendomsskatt
+1	Søknad om fritak fra eiendomsskatt - stiftelser, organisasjoner o.l
+1	Søknad om fritak fra eiendomsskatt for institusjoner og historiske bygg
+1	Søknad om fritak frå eigedomsskatt etter §7
+1	Søknadsskjema for fritak av eiendomsskatt
+1	Søknadsskjema for fritak for eigedomsskatt for institusjonar eller historiske bygg (.pdf)
+
+## k:eiendomsskatt-klage (tildelt: eskatt-klage; 70 skjema)
+20	Klage på eiendomsskatt
+3	Klage på eigedomsskatt
+2	Eiendomsskatt - klage
+2	Eigedomsskatt - opplysningar til taksering
+2	Klage på eiendomsskatt (KF-500)
+2	Klage på eigedomsskatt 2026
+2	Klage på eigedomsskatt, kommunal takst
+2	Klage på eigedomsskattetakst
+2	Klage på takstgrunnlag for eienddomsskatt
+2	Klage på takstgrunnlag for eigedomsskatt
+1	Eiendomsskatt - Klage
+1	Eiendomsskatt - endring
+1	Eiendomsskatt - endring av opplysninger
+1	Eiendomsskatt - klage over takstgrunnlag
+1	Eiendomsskatt - klage på skattevedtak
+1	Eiendomsskatt - klage på takst
+1	Eiendomsskatt - klage/begjæring av overtakst
+1	Eiendomsskatt - klage/endring
+1	Eiendomsskatt - klageskjema pdf, 223 kB, åpnes i nytt vindu.
+1	Eiendomsskatt - taksering av næringseiendommer
+1	Eiendomsskatt i Lillesand og Birkenes kommuner: Klage på takst satt av kommunen
+1	Eiendomsskatt – klage på takst
+1	Eigedomsskatt - klage
+1	Eigedomsskatt - klage på kommunal takst
+1	Eigedomsskattetakst - klage
+1	Erklæring om teieplikt - Sakkunnig nemnd eigedomsskatt og klagenemnd for eigedomsskatt
+1	Erklæring om teieplikt - takstnemnd/klagenemnd eigedomsskatt
+1	Formell klage på takst for eiendomsskatt
+1	Inntaksteam søknad
+1	Klage på kommunal eigedomsskattetakst
+1	Klage på utskrevet eiendomsskatt
+1	Klage på utskriving av eigedomsskatt
+1	Klage på vedtak om eigedomsskatt
+1	Klage/tilbakemelding på eiendomsskatt
+1	Klageskjema for eiendomsskatt
+1	Klageskjema på eiendomsskatt
+1	Skjema for klage på eiendomsskattetakst - fritidsboliger, våningshus, ubebygde tomter og næringseiendom
+1	Søk i eiendomsskattelistene
+1	Søknad om tilskudd for betaling av eiendomsskatt og kommunalegebyrer
+1	Søknad om tiltak - Førebyggjande tiltaksteam for barn og unge
+1	Utsettelse eller reduksjon av eiendomsskatt – EK0129
+
+## k:husdyrgjodsel (tildelt: gjodsel; 29 skjema)
+3	Søknad om godkjenning av innmarksbeite som spreieareal
+3	Søknad om godkjenning av innmarksbeite som spreieareal – gjødselvarer
+1	Avtale om spredning av husdyrgjødsel
+1	Godkjenning av innmarksbeite som spreieareal
+1	Godkjenning av spredeareal for mineral- og husdyrgjødsel
+1	Husdyrgjødsel - rapport etter godkjent utsatt frist for spredning
+1	Husdyrgjødsel - søknad om utsatt frist for spredning
+1	Landbruk – Godkjenning av spreieareal for gjødsel på innmarksbeite
+1	Melding om anlegg med fare for legionellaspreiing (KF-148)
+1	Melding om spredning av plantevernmidler i utmark
+1	Sekundær knapp Søknad om utsetting av spreiefrist gjødsel
+1	Spredeareal for husdyrgjødsel - avtale om leie
+1	Spredning av plantevernmidler fra luftfartøy (PDF, 592 kB)
+1	Spredning av plantevernmidler i kantsoner og på åkerholmer (PDF, 548 kB)
+1	Spredning av plantevernmidler i utmark - melding (PDF, 447 kB)
+1	Spredning av plantevernmilder i utmark - søknad (PDF, 892 kB)
+1	Spreiing husdyrgjødsel - utsetje spreiefrist
+1	Spreiing husgjødsel - utsette spreiefrist
+1	Søk om godkjenning av innmarksbeite som spredeareal
+1	Søknad om attest for kjøp av kunstgjødsel
+1	Søknad om spredning av plantevernmidler
+1	Søknad om tillatelse til spredning av husdyrgjødsel på eng uten nedmolding utenom tillatt periode i Ringebu kommune
+1	Søknad om tillatelse til spredning av husdyrgjødsel på eng uten nedmolding utenom tillatt periode i Sør-Fron kommune
+1	Unntak for spreiing av husdyrgjødsel/silopressaft
+1	Utsetting av frist for spreiing av husdyrgjødsel (utsetting spreiefrist)
+
+## k:kunnskapsprove-etablererprove (tildelt: alk-kunnskapsprove,serv-etablererprove; 42 skjema)
+17	Kunnskapsprøven/etablererprøven - oppmelding
+4	Kunnskapsprøve/etablerarprøve - oppmelding
+2	Kunnskapsprøve om alkoholloven - Påmelding	[alk-kunnskapsprove]
+2	Kunnskapsprøve om alkoholloven / etablererprøve - Oppmelding
+1	Bestilling av tid til etablerarprøve/kunnskapsprøve
+1	Bestilling av tid til etablerarprøve/kunnskapsprøve (for skjenkebevilling) på Sjøholt
+1	Bestilling av tid til etablerarprøve/kunnskapsprøve (for skjenkebevilling) på Steinshamn
+1	Bestilling av tid til etablererprøve/kunnskapsprøve
+1	Bevilling - kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet – oppmelding
+1	Etablererprøven - påmelding	[serv-etablererprove]
+1	Etablererprøven for serveringsvirksomhet - Påmelding	[serv-etablererprove]
+1	Kunnskapsprøva / etablerarprøva - oppmelding
+1	Kunnskapsprøve alkoholloven og/eller serveringsloven	[alk-kunnskapsprove]
+1	Kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet
+1	Kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet – oppmelding
+1	Kunnskapsprøve om alkohollova / etablerarprøve - Oppmelding
+1	Kunnskapsprøve/ etablerarprøve- oppmelding
+1	Oppmelding til etablererprøve/kunnskapsprøve - elektronisk skjema
+1	Oppmelding til kunnskapsprøve/etablererprøve
+1	Påmelding til kunnskapsprøve/etablererprøve om alkoholloven
+1	Søknad om kunnskapsprøve/etablererprøve
+
+## k:landbruk-tilskudd (tildelt: lb-drenering; 50 skjema)
+3	Tilskudd til drenering av jordbruksjord
+2	Produksjonstilskot og avløysartilskot i jordbruket	[lb-produksjonstilskudd]
+2	Spesielle miljøtiltak i jordbruket (SMIL)	[lb-smil]
+2	Tilskudd til spesielle miljøtiltak i jordbruket (SMIL)	[lb-smil]
+1	Avløsning ved sykdom mv	[lb-avlosning]
+1	Drenering - søknad om tilskudd til midler
+1	Drenering av landbruksjord Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Landbruk - Drenering av jordbruksjord – statleg ordning
+1	Landbruk - RMP	[lb-rmp]
+1	Landbruk - SMIL	[lb-smil]
+1	Landbruk - SMIL - tilskudd til spesielle miljøtiltak i jordbruket	[lb-smil]
+1	Produksjonstilskot i jordbruket og tilskot til avløysing ved ferie og fritid	[lb-produksjonstilskudd]
+1	Produksjonstilskudd	[lb-produksjonstilskudd]
+1	Produksjonstilskudd Lenke til et annet nettsted.	[lb-produksjonstilskudd]
+1	Produksjonstilskudd i jordbruket - informasjon og skjemaer	[lb-produksjonstilskudd]
+1	Produksjonstilskudd i jordbruket og tilskudd til avløsning ved ferie og fritid	[lb-produksjonstilskudd]
+1	Produksjonstilskudd i landbruket	[lb-produksjonstilskudd]
+1	Produksjonstilskudd og avløsertilskudd	[lb-produksjonstilskudd]
+1	Produksjonstilskudd og avløsertilskudd i jordbruket (LDIR-060) (altinn.no)	[lb-produksjonstilskudd]
+1	Regionalt Miljøprogram - RMP Lenke til et annet nettsted.	[lb-rmp]
+1	Regionalt miljøprogram	[lb-rmp]
+1	Regionalt miljøtilskot	[lb-rmp]
+1	Regionalt miljøtilskudd	[lb-rmp]
+1	Sjekkliste - synfaring SMIL	[lb-smil]
+1	Skjema drenering
+1	Skjema for dreneringsplan
+1	Skjema regionalt miljøtilskudd	[lb-rmp]
+1	Skjema sykdomsavløsning	[lb-avlosning]
+1	Skogkultur inkl. underskudd tynning Lenke til et annet nettsted.	[lb-nmsk]
+1	Spesielle miljøtiltak i Landbruket - SMIL Lenke til et annet nettsted.	[lb-smil]
+1	Synfaring - drenering
+1	Søknad om SMIL-midler	[lb-smil]
+1	Søknad om regionalt miljøtilskudd (altin.no)	[lb-rmp]
+1	Søknad om tilskudd til avløsning ved sykdom og fødsel Lenke til et annet nettsted.	[lb-avlosning]
+1	Søknad om tilskudd til drenering av jordbruksjord
+1	Søknad om tilskudd til ekstraordinære tiltak for drenering i landbruket
+1	Søknad produksjonstilskudd	[lb-produksjonstilskudd]
+1	Søknad til tiltak om drenering av jordbruksjord Lenke til et annet nettsted.
+1	Søknadsskjema for SMIL-midler (altinn.no)	[lb-smil]
+1	Søknadsskjema for tilskudd til drenering av jordbruksjord (altinn.no)
+1	Tilskot til spesielle miljøtiltak i jordbruket - SMIL	[lb-smil]
+1	Tilskudd til avløsning av jordbrukere ved sykdom og fødsel	[lb-avlosning]
+1	Tilskudd til avløsning av jordbrukere ved sykdom og fødsel mv.	[lb-avlosning]
+1	Tilskudd til avløsning ved sykdom og fødsel	[lb-avlosning]
+1	Tilskuddsmilder til opphjelp av fisk, vilttiltak og friluftsliv - Gammelofvatn til Sørfjord kraftverk	[lb-smil]
+
+## k:landbruksveg (tildelt: lb-landbruksveg; 15 skjema)
+2	Vedlikehold av skogsbilveger
+1	Bygging av landbruksveg
+1	Bygging av landbruksveg - søknad
+1	Bygging av landbruksvei
+1	Landbruk - Bygging av landbruksveg
+1	Landbruksveg - søknad om bygging
+1	Landbruksveg - søknad om tilskudd til vegbygging
+1	Landbruksvei Lenke til et annet nettsted.
+1	Skjema landbruksvei
+1	Søknad om bygging av landbruksveg
+1	Søknad om bygging av landbruksveg (LDIR 902)
+1	Traktorveg i skogbruket - søknad om bygging
+1	Vedlikehold av skogsbilveg - søknad om forhåndsgodkjenning for bruk av skogfond
+1	Vurderingsskjema - handsaming av landbruksveg
+
+## k:motorferdsel (tildelt: motorferdsel; 246 skjema)
+44	Motorferdsel i utmark - søknad
+30	Motorferdsel i utmark og vassdrag
+19	Motorferdsel i utmark
+13	Motorferdsel i utmark og vassdrag (KF-195)
+12	Motorferdsel i utmark - melding
+12	Søknad om motorferdsel i utmark
+12	Søknad om motorferdsel i utmark og vassdrag
+6	Motorferdsel i utmark - Søknad
+4	Motorferdsel i utmark og vassdrag (KF-115)
+3	Motorferdsel i utmark - Melding
+3	Søknad om dispensasjon fra lov om motorferdsel i utmark og vassdrag
+2	Fritid - Søknad om motorferdsel i utmark og vassdrag
+2	Leiekjøring med snøskuter
+2	Motorferdsel i utmark og vassdrag - søknad
+2	Motorferdsel i utmark og vassdrag/søknad om skuterløyve
+2	Søknad om dispensasjon for motorferdsel i utmark
+1	Dispensasjon fra Lov om motorisert ferdsel (skjema.kf.no)
+1	Dispensasjon fra lov om motorferdsel i utmark og vassdrag
+1	Dispensasjon fra motorferdselloven Lenke til et annet nettsted.
+1	Dispensasjon motorferdsel i utmark - Søknad (5528)
+1	Grunneiers tillatelse - motorisert ferdsel i utmark
+1	Kjørebok - motorferdsel i utmark
+1	Kjørebok- motorferdsel i utmark
+1	Køyrelogg for motorferdsel
+1	Motorferdsel - dispensasjon
+1	Motorferdsel - søknad
+1	Motorferdsel Fossane - Høgahæ - Låghellerbotn
+1	Motorferdsel disp vedlegg lege-erklæring
+1	Motorferdsel i utmark - Automatisk saksbehandling
+1	Motorferdsel i utmark - Legeerklæring
+1	Motorferdsel i utmark - dispensasjon pdf, 83 kB, åpnes i nytt vindu.
+1	Motorferdsel i utmark - enkeltsøknad
+1	Motorferdsel i utmark - grunneiertillatelse
+1	Motorferdsel i utmark - søknad gjeld kun Lærdal kommune
+1	Motorferdsel i utmark - søknad og melding
+1	Motorferdsel i utmark - søknad om dispensasjon
+1	Motorferdsel i utmark - søknad om dispensasjon pdf, 363 kB, åpnes i nytt vindu.
+1	Motorferdsel i utmark - søknad om løyve (KF-195-3824)
+1	Motorferdsel i utmark - søknadsskjema
+1	Motorferdsel i utmark med ATV, helikopter, båt m.m.
+1	Motorferdsel i utmark og på vassdrag - Søknad om tillatelse
+1	Motorferdsel i utmark og vassdrag (KF-115-5520)
+1	Motorferdsel i utmark og vassdrag (KF-195) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Motorferdsel i utmark og vassdrag (KF-195-1840)
+1	Motorferdsel i utmark og vassdrag (KF-195D)
+1	Motorferdsel i utmark og vassdrag (KF-195G)
+1	Motorferdsel i utmark og vassdrag (ikkje leigekøyring)
+1	Motorferdsel i utmark og vassdrag (multiform)
+1	Motorferdsel i utmark og vassdrag - Ordinær søknad
+1	Motorferdsel i utmark og vassdrag - Vennesla kommune
+1	Motorferdsel i utmark og vassdrag - søknadsskjema
+1	Motorferdsel i utmark og vassdrag. Søknad
+1	Motorferdsel i utmark utanfor nasjonalpark
+1	Motorferdsel i utmark, skjema for legerklæring PDF
+1	Motorferdsel i utmark, søknad om dispensasjon
+1	Motorferdsel i utmark/vassdrag
+1	Motorferdsel i verneområder (Må skrives ut og sendes)
+1	Motorisert ferdsel i utmark og vassdrag - søknadsskjema
+1	Næring og landbruk Informasjon om næringsutvikling, bevillinger, motorferdsel i utmark og jord- og skogbruk.
+1	Rapportskjema for motorferdsel i utmark (PDF, 207 kB)
+1	Snøscooter, legeerklæring
+1	Søk om motorferdsel i utmark og vassdrag
+1	Søknad om bruk av helikopter, ATV og anna motorferdsel i utmark
+1	Søknad om dispensasjon for bruk av snøscooter (PDF, 213 kB)
+1	Søknad om dispensasjon fra forbud mot motorferdsel i utmark
+1	Søknad om dispensasjon fra forbud mot motorferdsel i utmark og vassdrag
+1	Søknad om dispensasjon fra lov om motorferdsel - Vinter
+1	Søknad om dispensasjon fra lov om motorferdsel - sommer
+1	Søknad om dispensasjon fra lov om motorferdsel - vinter
+1	Søknad om dispensasjon fra lov om motorisert ferdsel i utmark
+1	Søknad om dispensasjon fra motorferdselloven
+1	Søknad om kjøring til hytta med snøscooter - automatisk vedtak
+1	Søknad om leigekøyring med snøscooter
+1	Søknad om løyve for motorferdsel
+1	Søknad om løyve til bruk av snøskuter for leiekjøring i Ringebu kommune 2026-2030
+1	Søknad om løyve til bruk av snøskuter for leiekjøring i Sør-Fron kommune
+1	Søknad om motorferdsel for vinter- og barmarkskjøring
+1	Søknad om motorferdsel i utmark (elektronisk skjema)
+1	Søknad om motorferdsel i utmark (utskriftsskjema)
+1	Søknad om motorferdsel i utmark - Utenom kjøreområder, og all annen motorferdsel
+1	Søknad om motorferdsel i utmark og vasssdrag
+1	Søknad om motorferdsel innan Hardangervidda nasjonalpark
+1	Søknad om motorferdsel innanfor nasjonalparken
+1	Søknad om motorisert ferdsel i utmark
+1	Søknad om motorisert ferdsel i utmark og vassdrag i Bykle kommune
+1	Søknad om tillatelse om motorferdsel etter verneforskriften for Hardangervidda nasjonalpark
+1	Søknad om å kjøre med snøscooter i utmark og på islagte vassdrag
+1	Søknad om åpning av snøscooterløype i Åsnes
+1	Søknadsskjema dispensasjon motorferdsel i utmark doc, 60 kB.
+1	Søknadsskjema for motorferdsel i verneområda - SVR
+1	Søknadsskjema motorferdsel i utmark i Ringebu og Sør-Fron kommuner
+1	Til: Digitalt søknadsskjema - Motorisert ferdsel i utmark (scooter)
+1	Underskrifter grunneiere (motorferdsel)
+1	🍀 Landbruk, natur og miljø Skogbruk | Bålregler | Jakt- og viltforvaltning | Fiskekort | Tilskudd | Motorferdsel | Båndtvangsbestemmelser | Åpen ild | Erstatningsordninger
+
+## k:nydyrking (tildelt: lb-nydyrking; 19 skjema)
+1	Godkjenning av plan for nydyrking
+1	Landbruk - Søknad om godkjenning av plan for nydyrking
+1	Landbruk - Søknad om nydyrking
+1	Landbruksfondet - søknad om tilskudd til nydyrking
+1	Landbruksfondet i Ringebu kommune - søknad om tilskudd til nydyrking
+1	Landbruksfondet i Sør-Fron kommune - søknad om tilskudd til nydyrking
+1	Nydyrking - godkjenning av plan
+1	Nydyrking - søknad om godkjenning av plan
+1	Nydyrking Lenke til et annet nettsted.
+1	Nydyrkingstilskudd
+1	Nydyrkning - søknad om kommunalt tilskudd
+1	Skjema for søknad om godkjenning av plan for nydyrking
+1	Skjema nydyrking
+1	Synfaring - Nydyrking
+1	Søke om nydyrking
+1	Søknad om godkjenning av plan for nydyrking Lenke til et annet nettsted.
+1	Søknad om nydyrkingstilskudd
+1	Søknad om tilskudd til nydyrking
+1	Tilbakemelding/status på bakkeplanering/nydyrking
+
+## k:omdisponering-jord (tildelt: lb-omdisponering; 7 skjema)
+1	Deling/omdisponering - søknad etter jordlova (SK-031)
+1	Jordbruksareal - søknad om omdisponering (KF-687)
+1	Jordloven - omdisponering etter §8 pdf, 372 kB.
+1	Omdisponering av dyrka og dyrkbar jord
+1	Omdisponering av dyrka og dyrkbar jord på landbrukseigedom
+1	Omdisponering og deling etter jordlova
+1	Søknad om omdisponering og deling etter jordlova
+
+## k:salgsbevilling (tildelt: alk-salg; 253 skjema)
+50	Salgsbevilling - søknad om bevilling til salg av alkoholholdig drikk gruppe 1
+32	Søknad om salgsbevilling
+25	Salsløyve for alkohol
+21	Salgsbevilling for alkohol
+21	Salgsbevilling for alkohol (KF-124)
+12	Salgsbevilling
+4	Salgsbevilling - søknad
+3	Salsløyve - alkohol
+3	Søknad om salgsbevilling for alkohol
+3	Søknad om salsløyve for alkohol
+2	Fast salsløyve
+2	Salgsbevilling (KF-656)
+2	Salgsbevilling - alkohol
+2	Salgsbevilling for alkoholholdig drikk
+2	Salgsbevilling for alkoholholdig drikk gruppe 1
+2	Salgsbevilling for salg av alkohol inntil 4,7 %
+2	Søknad om bevilling til salg av alkoholholdig drikk
+2	Søknad om løyve til sal av alkohol under 4,7%
+2	Søknad om salsløyve
+1	Alkohol - Søknad om bevilling til salg av alkohol
+1	Alkohol – søknad om salgsbevilling pdf, 64 kB.
+1	Alvdal Kommune Søknad om salgsbevilling
+1	Bevilling - søknad om bevilling til salg av alkoholholdig drikk gruppe 1
+1	Bevilling - søknad om salgsbevilling til salg av alkoholholdig drikk gruppe 1
+1	Bevilling for salg av alkohol - søknadsskjema
+1	Bevilling til salg av alkohol
+1	Bevilling til salg av alkohol (høyst 4,7 prosent)
+1	Fonyelse av salgsbevillinger og skjenkebevillinger
+1	Fornyelse av salgsbevilling
+1	OS Salgsbevilling for alkohol
+1	Omsetjingsoppgåve for skjenke- eller salsløyve
+1	Oppdatert informasjon om virksomheten ifm. fornyelse av skjenke- eller salgsbevilling
+1	Salg av alkoholholdig drikk høyst 4,7 volumprosent alkohol
+1	Salgsbevilling (skjema.kf.no)
+1	Salgsbevilling - Fornyelse av salgsbevilling
+1	Salgsbevilling - Søknad om bevilling til salg av alkoholholdig drikke - gruppe 1
+1	Salgsbevilling - en enkelt anledning
+1	Salgsbevilling - søknad (PDF, 8 kB)
+1	Salgsbevilling - søknad (alminnelig)
+1	Salgsbevilling - søknad om bevilling til salg
+1	Salgsbevilling - søknad om bevilling til salg av alkoholholdig drikke - gruppe 1
+1	Salgsbevilling - søknad om bevilling til salg av alkoholholdig drikke gruppe 1
+1	Salgsbevilling alkohol
+1	Salgsbevilling for alkohol (KF-124-0612)
+1	Salgsbevilling for alkohol (MF-53)
+1	Salgsbevilling for alkohol (salg i dagligvare)
+1	Salgsbevilling for alkohol - søknadsskjema
+1	Salgsbevilling for alkohol Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Salgsbevilling for alkohol gruppe 1 - søknad
+1	Salgsbevilling til alkoholholdig drikk gruppe 1
+1	Salsbevilling for alkohol - søknad
+1	Salsløyve - søknad om løyve til sal av alkoholhaldig drikk gruppe 1
+1	Salsløyve alkohol
+1	Salsløyve alkohol - Fast løyve
+1	Salsløyve for alkohol (multiform)
+1	Salsløyve for alkoholhaldig drikk med mindre enn 4.7 volumprosent alkohol (gruppe 1)
+1	Salsløyve for alkoholhaldige drikkevarer
+1	Salsløyve og skjenkeløyve for alkohol
+1	Skjema for søknad om salgsbevilling
+1	Stadfesting ved forlenging av salsløyve for alkoholhaldig drikk
+1	Søk om salgsbevilling for alkohol
+1	Søknad om bevilling til salg av alkoholholdig drikk gruppe 1 (elektronisk skjema)
+1	Søknad om bevilling til salg av alkoholholdig drikk gruppe 1 (utskriftsskjema-pdf)
+1	Søknad om forlenga fast salsbevilling
+1	Søknad om salgsbevilling - fast
+1	Søknad om salgsbevilling Gruppe 1
+1	Søknad om salgsbevilling alkohol
+1	Søknad om salgsbevilling alkoholgruppe 2
+1	Søknad om salgsbevilling for alkoholgruppe 1
+1	Søknad om salgsbevilling for perioden 2024 - 2028
+1	Søknad om salgssbevilling (fast)
+1	Søknad om salgssbevilling for en enkelt anledning
+1	Søknad om salsbevilling
+1	Søknad om salsløyve for alkoholhaldig drikk
+1	Søknad om salsløyve for alkoholhaldig drikke
+1	Søknad om å fornye salgsbevilling
+1	Søknadskjema - salgsbevilling
+1	Søknadsskjema salgsløyve
+1	Utvida salsløyve for alkohol
+1	Videreføring av skjenke- eller salgsbevilling
+
+## k:salgsbevilling-gardssalg (tildelt: alk-salg; 15 skjema)
+15	Salgsbevilling - søknad om utvidet bevilling for gårdssalg (alkohol gr. 2)
+
+## k:serverings-og-skjenkebevilling (tildelt: serv-bevilling,alk-skjenk; 172 skjema)
+27	Serverings- og/eller skjenkebevilling - søknad
+20	Serverings- og/eller skjenkebevilling (KF-123)
+17	Serverings- og skjenkebevilling
+8	Søknad om serverings- og skjenkebevilling
+7	Serverings- og/eller skjenkebevilling
+6	Skjenke- og serveringsbevilling
+5	Søknad om serveringsløyve eller skjenke- og serveringsløyve
+4	Servering- og /eller skjenkebevilling
+4	Servering- og skjenkeløyve - fast løyve
+4	Serverings- og/eller skjenkjeløyve
+3	Serverings- og/eller skjenkebevilling (KF-301)
+3	Søknad om serverings- og skjenkeløyve
+2	Salgs-, serverings- og/eller skjenkebevilling - Tilleggsinformasjon (KF-713)	[serv-bevilling,alk-skjenk,alk-salg]
+2	Serverings og/eller skjenkebevilling
+2	Serverings- og skjenkebevilling - søknad
+2	Serverings- og/eller skjenkeløyve
+2	Skjenke- og serveringsbevilling (Fast bevilling)
+2	Søknad om bevilling for sal, skjenking, servering
+2	Søknad om skjenke- og serveringsbevilling
+2	Søknad om skjenke-, salgs- og serveringsbevilling	[serv-bevilling,alk-skjenk,alk-salg]
+1	Alkohol - servering og skjenkebevilling
+1	Alminneleg skjenkeløyve og serveringsløyve (multiform)
+1	Alminnelig serverings- og/eller skjenkebevilling (KF-123)
+1	Bevilling - serverings- og/eller skjenkebevilling
+1	Bevilling - søknad om servering- og skjenkebevilling
+1	Bevilling - søknad om serverings- og skjenkebevilling
+1	Bevilling for skjenking, servering eller salg av alkohol	[serv-bevilling,alk-skjenk,alk-salg]
+1	Fast serverings- og skjenkebevilling
+1	OS serverings - og skjenkebevilling
+1	Påmelding til kunnskapstest for alkohol/skjenking/serveringstest
+1	Servering- og/eller skjenkeløyve - fast løyve
+1	Servering-, salgs- og skjenkebevilling	[serv-bevilling,alk-skjenk,alk-salg]
+1	Serverings og/eller skjenkebevilling fornyelse
+1	Serverings- og /eller skjenkebevilling
+1	Serverings- og skjenkebeviling pdf, 50 kB, åpnes i nytt vindu.
+1	Serverings- og skjenkebevilling - søknadsskjema
+1	Serverings- og/eller skjenkebevilling (KF-123b)
+1	Serverings- og/eller skjenkebevilling - tilleggsinformasjon
+1	Serverings- og/eller skjenkebevilling Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Serverings- og/eller skjenkebevilling Lenke til et annet nettsted.
+1	Serverings- og/eller skjenkjeløyve (KF-P123)
+1	Serverings- og/eller skjenkjeløyve (fast)
+1	Serverings-, salgs- og skjenkebevillinger	[serv-bevilling,alk-skjenk,alk-salg]
+1	Serverings-/skjenkebevilling
+1	Serveringsløyve eller skjenke- og serveringsløyve
+1	Skjenk, servering og salgsbevilling Lenke til et annet nettsted, åpnes i nytt vindu.	[serv-bevilling,alk-skjenk,alk-salg]
+1	Skjenke-, salgs- og serveringsbevilling	[serv-bevilling,alk-skjenk,alk-salg]
+1	Skjenke-, serverings- og salgbevilling - søknad	[serv-bevilling,alk-skjenk,alk-salg]
+1	Skjenkebevilling - søknad for virksomhet som har serveringsbevilling
+1	Søknad om alminnelig skjenke-, salgs- og serveringsbevilling	[serv-bevilling,alk-skjenk,alk-salg]
+1	Søknad om bevilling for skjenk, salg og servering – EK0135	[serv-bevilling,alk-skjenk,alk-salg]
+1	Søknad om fast bevilling (servering, skjenking og salg)	[serv-bevilling,alk-skjenk,alk-salg]
+1	Søknad om fast bevilling (skjenking, salg og servering)	[serv-bevilling,alk-skjenk,alk-salg]
+1	Søknad om fornyelse av serverings- og skjenkebevilling 2024 - 2028
+1	Søknad om serverings- og eller skjenkebevilling
+1	Søknad om serverings- og skjenkebevilling, evt. kun skjenkebevilling
+1	Søknad om serverings- og/eller skjenkebevilling
+1	Søknad om serverings- og/eller skjenkebevilling - alle grupper
+1	Søknad om serverings-, skjenke - og/eller salgsbevilling	[serv-bevilling,alk-skjenk,alk-salg]
+1	Søknad om serveringsbevilling og/eller skjenkebevilling
+1	Søknad om serveringsbevilling/skjenkebevilling
+1	Søknad om serveringsløyve eller fast skjenkeløyve
+1	Søknad om serveringsløyve og/eller skjenkeløyve
+1	Søknad om skjenke-, sals- og serveringsløyve	[serv-bevilling,alk-skjenk,alk-salg]
+1	Søknad om skjenke-/serveringsbevilling
+1	Søknadsskjema om skjenkebevilling og serveringsbevilling
+1	Trykk her for å søkje skjenkeløyve (serveringsløyve for mat og drikke).
+1	🏡 Teknisk, eiendom og næring Tilskudd - Salg, servering & skjenking - Skal du bygge? - Betalingssatser - Ledige hyttetomter - Ledige boligtomter - Renovasjon - Skjema	[serv-bevilling,alk-skjenk,alk-salg]
+
+## k:serveringsbevilling (tildelt: serv-bevilling; 148 skjema)
+48	Serveringsbevilling - søknad
+38	Søknad om serveringsbevilling
+23	Serveringsbevilling
+9	Serveringsløyve
+9	Søknad om serveringsløyve
+3	Serveringsbevilling (KF-267)
+2	Bevilling - søknad om serveringsbevilling
+2	Serveringsløyve - søknad
+1	Fast serveringsløyve
+1	Midlertidig serveringsbevilling
+1	Serveringsbevilling - Revisjon av registrerte opplysninger
+1	Serveringsbevilling - Søknad om serveringsbevilling
+1	Serveringsbevilling - søknad (alminnelig)
+1	Serveringsløyve for sal av mat og drikke
+1	Serveringsløyve. Søknad
+1	Søk om serveringsbevilling
+1	Søknad om serveringsbevilling (MAK-36)
+1	Søknad om serveringsbevilling (elektronisk skjema)
+1	Søknad om serveringsbevilling - Folldal kommune
+1	Søknad om serveringsbevilling - fast
+1	Søknad om serveringsbevilling.pdf pdf, 505 kB.
+1	Søknad om serveringsløyve mat
+
+## k:skjenkebevilling (tildelt: alk-skjenk; 167 skjema)
+45	Skjenkebevilling - søknad
+23	Søknad om skjenkebevilling
+8	Skjenkebevilling
+7	Søknad om skjenkeløyve
+5	Alminnelig skjenkebevilling
+3	Fornying av sals- og skjenkeløyver
+3	Skjenkebevilling (KF-423)
+2	Fast skjenkeløyve
+2	Fornying av sals- og skjenkeløyve
+2	Salg/skjenking - bekreftelse for videreføring av bevilling i 4 nye år
+2	Skjenkeløyve - søknad
+2	Søk om skjenkebevilling
+2	Søknad om fast skjenkeløyve
+1	Alkohol – søknad om skjenkebevilling pdf, 65 kB.
+1	Alminneleg skjenkebevilling - søknad
+1	Alminneleg skjenkebevilling for alkohol - søknad
+1	Alminnelig skjenkebevilling - søknad
+1	Alminnelig skjenkebevilling for alkohol
+1	Forlenging av skjenkeløyve i Voss herad
+1	Fornyelse av bevillingssøknader for salg og skjenking av alkoholholdige drikker
+1	Fornyelse av salgs- eller skjenkebevilling
+1	Fornyelse av skjenkebevilling
+1	Næring og landbruk Landbruk, viltforvaltning, næring, etablere bedrift, søke skjenkebevilling, ungjobb
+1	Omsettingsoppgåve - Sal og skjenking av alkohol (KF-379-4640)
+1	Rapportering - sal og skjenking av alkoholhaldig drikk
+1	Salgs- eller skjenkebevilling - søknad om fornyelse (SK-029)
+1	Skjenkebevilling (KF-652)
+1	Skjenkebevilling - Fornyelse av skjenkebevilling
+1	Skjenkebevilling - søknad (PDF, 12 kB)
+1	Skjenkebevilling - søknad (alminnelig)
+1	Skjenkebevilling - søknad om alminnelig skjenkebevilling
+1	Skjenkebevilling - søknad om utvidet bevilling
+1	Skjenkebevilling - søknadsskjema (KF-112)
+1	Skjenkebevilling - åpent eller lukket arrangement
+1	Skjenkebevilling alkohol
+1	Skjenkebevilling fast - søknad
+1	Skjenkebevilling for alkohol
+1	Skjenkebevilling for alkohol - (fast bevilling)
+1	Skjenkebevilling for alkohol under fotball VM 2026
+1	Skjenkebevilling for alkoholholdig drikk
+1	Skjenkebevilling for åpent og lukket arrangement
+1	Skjenkebevilling- VM i fotball 2026
+1	Skjenkeløyve - Alkohol
+1	Skjenkeløyve - utvida vilkår
+1	Skjenkeløyve alkohol
+1	Skjenkeløyve alkohol - Fast løyve
+1	Skjenkeløyve alkohol - fast løyve
+1	Skjenkeløyve for alkohol
+1	Skjenkeløyve for alkohol- allminneleg skjenkerett
+1	Skjenkeløyve for eit arrangement
+1	Skjenkjeløyve
+1	Skjenkjeløyve (KF-423)
+1	Søk om skjenkebevilling for et arrangement
+1	Søk om skjenkebevilling for åpent og lukket arrangement
+1	Søknad om alminnelig bevilling til skjenking av alkohol i tidsrommet 1.7.2024-30.6.2028
+1	Søknad om fast skjenkebevilling
+1	Søknad om salgs- og/eller skjenkebevilling
+1	Søknad om salgs-og skjenkebevilling
+1	Søknad om sals- og skjenkeløyver (gjeld og fornying)
+1	Søknad om skjenkebevilling (KF-269)
+1	Søknad om skjenkebevilling (elektronisk skjema)
+1	Søknad om skjenkebevilling (fast)
+1	Søknad om skjenkebevilling - Alminnelig
+1	Søknad om skjenkebevilling - fast
+1	Søknad om skjenkebevilling alkohol (fast)
+1	Søknad om skjenkebevilling for perioden 2024 - 2028
+1	Søknad om skjenkebevilling til arrangement
+1	Søknad om skjenkeløyve (einskild- og utvida løyve)
+1	Søknad om skjenkeløyve for alkoholhaldig drikk
+1	Søknad om skjenkeløyve på endra vilkår
+1	Søknad om skjenkeløyve til arrangement og lukka lag
+1	Trykk her for å søkje skjenkeløyve for opne og lukka arrangement.
+1	Vidareføring av sals- eller skjenkebevilling - søknad
+1	Videreføring av salgs- og skjenkebevilling
+
+## k:skjenkebevilling-ambulerende (tildelt: alk-ambulerende; 83 skjema)
+48	Skjenkebevilling - søknad om bevilling for lukket selskap (ambulerende)
+3	Ambulerende skjenkebevilling
+2	Skjenkebevilling ambulerende (lukket selskap) - søknad
+2	Søknad om ambulerande skjenkeløyve
+2	Søknad om ambulerende skjenkebevilling
+1	Ambulerande og enkeltløyve for skjenking av alkohol
+1	Ambulerande skjenkeløyve
+1	Ambulerande skjenkeløyve. Søknad
+1	Ambulerende skjenkebevilling (RKO-12)
+1	Ambulerende skjenkebevilling (lukket arrangement)
+1	Ambulerende skjenkebevilling - 177
+1	Ambulerende skjenkebevillinger
+1	Avlastning - Evalueringsskjema til deg som mottar avlastning fra Ambulerende miljøtjeneste
+1	Skjenkebevilling - Søknad om bevilling for lukket selskap
+1	Skjenkebevilling - lukket selskap (ambulerende)
+1	Skjenkebevilling til lukket selskap (ambulerende)
+1	Skjenkeløyve - einskildløyve / ambulerande
+1	Skjenkeløyve - søknad om løyve for lukka selskap
+1	Skjenkeløyve - søknad om løyve for lukka selskap (ambulerande)
+1	Skjenkeløyve: ambulerande- og einskildløyve
+1	Søknad om ambulerande skjekeløyve
+1	Søknad om ambulerande skjenkeløyve / einskildarrangement
+1	Søknad om ambulerende skjenkebevilling - lukket arrangement
+1	Søknad om skjenkebeviling for lukket selskap (ambulerende)
+1	Søknad om skjenkebevilling - Ambulerende
+1	Søknad om skjenkebevilling - Enkeltanledning og lukket selskap
+1	Søknad om skjenkebevilling - enkeltanledning (lukket selskap)
+1	Søknad om skjenkebevilling for åpne arrangment og lukket arrangemt (ambulerende).pdf pdf, 83 kB.
+1	Søknad om skjenkebevilling ved enkeltanledninger og lukket selskap
+1	Søknad om skjenkeløyve - ambulerande løyve
+1	lukket selskap pdf, 67 kB, åpnes i nytt vindu.
+
+## k:skjenkebevilling-enkelt-anledning (tildelt: alk-enkelt; 186 skjema)
+49	Skjenkebevilling - søknad om bevilling for åpent arrangement (enkelt, bestemt anledning)
+35	Skjenkebevilling - søknad om endrede vilkår for én enkelt anledning (når søker allerede har bevilling)
+18	Skjenkebevilling - søknad om bevilling for enkeltanledning
+4	Søknad om skjenkebevilling for enkeltanledning
+3	Skjenkeløyve for einskildhøve
+2	Bevilling - søknad om endrede vilkår for en enkeltanledning når søker allerede har skjenkebevilling
+2	Bevilling - søknad om skjenkebevilling for en enkelt anledning
+2	Skjenkebevilling - Søknad om enkeltanledning
+2	Skjenkebevilling - enkelt anledning
+2	Skjenkebevilling - enkeltanledning
+2	Skjenkebevilling - utvidelse av skjenketid eller -areal for enkeltanledning - søknad
+2	Skjenkebevilling for ei enkelt anledning
+2	Skjenkebevilling for en enkelt anledning
+2	Søknad om skjenkebevilling - Enkel anledning
+2	Søknad om skjenkebevilling for en enkelt anledning
+2	Søknad om skjenkebevilling for en enkeltanledning
+2	Søknad om skjenkebevilling for enkelthøve - opent arrangement
+2	Utvidet skjenkebevilling for enkelt anledning -utekonsert, skjenkeområde m.m.
+1	Alkohol - skjenkebevilling - enkeltanledninger
+1	Bevilling - søknad om endrede vilkår for skjenkebevilling - enkelt anledning
+1	Endring av fast skjenkebevilling for enkeltanledning
+1	Enkeltanledning skjenkebevilling
+1	Leige av rom - enkeltanledning (KF-562-4036)
+1	OS Skjenkebevilling - enkeltanledning
+1	Salgs- og skjenkebevilling - enkeltanledning
+1	Salgsbevilling for enkeltanledning
+1	Salsløyve alkohol, enkelthøve
+1	Skjenkebevilling - Søknad om bevilling for åpent arrangement
+1	Skjenkebevilling - Søknad om endrede vilkår for en enkelt anledning (når søker allerede har bevilling)
+1	Skjenkebevilling - Søknad om endrede vilkår for enkeltanledning
+1	Skjenkebevilling - Søknad om skjenkebevilling for åpent arrangement
+1	Skjenkebevilling - søknad om endrede vilkår for en enkelt anledning (når søker allerede har bevilling)
+1	Skjenkebevilling - søknad om endrede vilkår for èn enkelt anledning (for søker som allerede har bevilling)
+1	Skjenkebevilling - åpent arrangement (enkelt, bestemt anledning)
+1	Skjenkebevilling for en enkelt bestemt anledning (skjema.kf.no)
+1	Skjenkebevilling for en enkeltanledning
+1	Skjenkebevilling for enkeltanledning - elektronisk skjema
+1	Skjenkebevilling for enkeltanledning - åpent eller lukket arrangement
+1	Skjenkebevilling for enkeltanledninger
+1	Skjenkebevilling for lukket arrangement (enkelt, bestemt anledning)
+1	Skjenkebevilling for åpent arrangement (enkelt, bestemt anledning)
+1	Skjenkebevilling til åpent arrangement
+1	Skjenkebevilling-søknad om bevilling for åpent arrangement (enkelt bestemt anledning)
+1	Skjenkeløyve - endra vilkår ved einskildhøve
+1	Skjenkeløyve - søknad om endra vilkår for éit enkelt høve (når søkjar har løyve frå før)
+1	Skjenkeløyve - søknad om løyve for ope arrangement (enkelt, bestemt høve)
+1	Søknad om endrede vilkår for en enkeltanledning når søker allerede har skjenkebevilling
+1	Søknad om endring av eksisterende bevilling eller skjenkebevilling for enkeltanledning under fotball-VM 2026
+1	Søknad om skjenkebevilling - Enkeltanledning
+1	Søknad om skjenkebevilling - enkeltanledning
+1	Søknad om skjenkebevilling - enkeltarrangement
+1	Søknad om skjenkebevilling alkohol - enkeltanledning
+1	Søknad om skjenkebevilling enkeltanledning (åpent arrangement)
+1	Søknad om skjenkebevilling for arrangement (enkeltanledning)
+1	Søknad om skjenkebevilling for en bestemt anledning
+1	Søknad om skjenkebevilling for en enkelt bestemt anledning
+1	Søknad om skjenkebevilling for en enkeltanledning - åpent arrangement
+1	Søknad om skjenkebevilling for åpent arrangement (enkel, bestemt anledning)
+1	Søknad om skjenkebevilling til en bestemt anledning
+1	Søknad om skjenkebevilling/enkeltanledning
+1	Søknad om skjenkeløyve - enkelthøve
+1	Søknad om skjenkeløyve - enkelthøve, utvida løyve
+1	Søknad om skjenkeløyve einskild høve
+1	Søknad om skjenkeløyve for ei enkel anledning
+1	Søknad om skjenkeløyve ved einskildhøve
+1	Søknad om utvidelse av skjenkebevilling for en enkelt anledning
+1	Søknad om utvidelse av skjenkebevillingen for en enkelt anledning
+1	Søknad om utvidet skjenkeareal for en enkelt anledning
+1	Utvida skjenkeløyve for eit enkelt høve
+
+## k:skjenkebevilling-enkelt-anledning-ambulerende (tildelt: alk-enkelt,alk-ambulerende; 141 skjema)
+22	Skjenkebevilling - enkelt anledning/ambulerende (KF-112)
+13	Skjenkebevilling - enkeltanledning/ambulerende
+9	Skjenkebevilling - ambulerende eller enkeltanledning
+4	Skjenkebevilling - enkelt anledning/ambulerende
+4	Skjenkeløyve for enkelthøve/ambulerande
+3	Skjenkebevilling - enkelt anledning og ambulerende
+3	Skjenkjeløyve - einskild høve / ambulerande (KF-112)
+3	Søknad om skjenkebevilling - ambulerende eller enkeltanledning
+2	Skjenkebevilling - Enkeltanledning og ambulerende
+2	Skjenkebevilling - ambulerende eller enkelt anledning
+2	Skjenkebevilling - ambulerende eller enkeltanledning (Jevnaker)
+2	Skjenkebevilling for enkeltanledning/ambulerende
+2	Søknad om skjenkebevilling for enkelthøve – lukka arrangement (ambulerande skjenkebevilling)
+1	Ambulerande skjenkeløyve /skjema for enkelthøve
+1	Ambulerande-, enkelthøve eller utvida skjenkeløyve
+1	Ambulerende skjenkebevilling/skjenkebevilling for enkeltanledninger
+1	Bevilling - skjenkebevilling for ambulerende eller enkelt anledning
+1	Skjenkebevilling (enkeltanledning, ambulerende)
+1	Skjenkebevilling - Ambulerende/enkeltanledning
+1	Skjenkebevilling - Enkeltanledning/ambulerende
+1	Skjenkebevilling - ambulerende/enkelt anledning
+1	Skjenkebevilling - enkelt anledning/ ambulerende
+1	Skjenkebevilling - enkelt anledning/ambulerende (KF-1022FK)
+1	Skjenkebevilling - enkelt anledning/ambulerende (KF-112-3019)
+1	Skjenkebevilling - enkelt anledning/ambulerende (KF-303)
+1	Skjenkebevilling - enkelt anledning/ambulerende (KF-P112)
+1	Skjenkebevilling - enkelt anledning/ambulerende (Må skrives ut og sendes)
+1	Skjenkebevilling - enkelt anledning/ambulerende Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Skjenkebevilling - enkeltanledning eller ambulerende
+1	Skjenkebevilling - søknad om bevilling for åpent arrangement/lukket selskap (ambulerende) (SK-002)
+1	Skjenkebevilling ambulerende eller enkeltanledning
+1	Skjenkebevilling ambulerende/enkeltanledning - søknad
+1	Skjenkebevilling enkelt anledning eller ambulerende/utvidelse for en enkelt anledning
+1	Skjenkebevilling enkelt anledning eller ambulerende/utvidelse for en enkeltanledning
+1	Skjenkebevilling enkeltanledning og ambulerende
+1	Skjenkebevilling enkeltanledning/ambulerende (åpent arrangement) - søknad
+1	Skjenkebevilling enkeltanledning/ambulerende NB! 3 ukers behandlingstid
+1	Skjenkebevilling for alkohol - (enkeltanledning/ambulerende)
+1	Skjenkebevilling for en enkelt anledning / ambulerende bevilling
+1	Skjenkebevilling for enkelt anledning og ambulerende bevilling - søknad om
+1	Skjenkebevilling for enkeltanledning (Ambulerende skjenkebevilling)
+1	Skjenkebevilling for enkeltanledning - søknad for åpent eller lukket arrangement (ambulerende)
+1	Skjenkebevilling – ambulerende/enkeltanledning
+1	Skjenkebevilling, enkeltanledning/ambulerende - søknadsskjema
+1	Skjenkeløyve - einskildhøve/ambulerande eller for ein periode
+1	Skjenkeløyve - enkelt høve/ambulerande
+1	Skjenkeløyve - enkelthøve/ambulerande
+1	Skjenkeløyve alkohol, enkelthøve eller ambulerande
+1	Skjenkeløyve ambulerande/enkelt anledning
+1	Skjenkeløyve einskildhøve (ope arrangement) eller ambulerende skjenkeløyve (lukka arrangement)
+1	Skjenkeløyve enkelthøve (ope arrangement) eller ambulerande skjenkeløyve (lukka arrangement)
+1	Skjenkeløyve enkelthøve og ambulerande (multiform)
+1	Skjenkeløyve for einskildhøve eller ambulerande løyve
+1	Skjenkeløyve for einskildhøve eller ambulerende løyve
+1	Skjenkeløyve for einskildhøve og ambulerande løyve
+1	Skjenkeløyve for enkelthøve / Ambulerandre skjenkeløyve
+1	Skjenkeløyve for enkelthøve /ambulerande
+1	Skjenkeløyve ved einskildhøve (ope arrangement) og ambulerande løyve (lukka arrangement)
+1	Skjenkjeløyve - einskild høve / ambulerande
+1	Skjenkjeløyve - einskild høve / ambulerande (KF-P112)
+1	SØKNAD OM SKJENKEBEVILLING FOR EN ENKELT ANLEDNING/ AMBULERENDE SKJENKEBEVILLING
+1	Søknad om ambulerende skjenkebevilling / skjenkebevilling for en enkeltanledning
+1	Søknad om ambulerende skjenkebevilling / skjenking ved enkeltanledninger
+1	Søknad om ambulerende skjenkebevilling/enkeltanledning
+1	Søknad om ambulerende skjenkebevilling/skjenkebevilling for enkeltanledning
+1	Søknad om skjenkebevilling - Enkeltanledning/ambulerende
+1	Søknad om skjenkebevilling - ambulerende eller for bestemt anledning
+1	Søknad om skjenkebevilling - ambulerende/enkelt anledning
+1	Søknad om skjenkebevilling - ambulerende/enkeltanledning
+1	Søknad om skjenkebevilling - enkeltanledning/ambulerende
+1	Søknad om skjenkebevilling enkeltanledning/ambulerende
+1	Søknad om skjenkebevilling for en enkelt anledning eller ambulerende bevilling
+1	Søknad om skjenkebevilling for en enkelt anledning/ambulerende
+1	Søknad om skjenkebevilling for en enkelt anledning/ambulerende bevilling
+1	Søknad om skjenkebevilling for enkelt anledning eller ambulerende
+1	Søknad om skjenkebevilling for enkeltanledning, lukket selskap (ambulerende skjenkebevilling)
+1	Søknad om skjenkebevilling for åpent arrangement/ambulerende skjenkebevilling
+1	Søknad om skjenkebevilling – enkeltanledning/ambulerende
+1	Søknad om skjenkeløyve - ambulerande og ved enkelthøve
+1	Søknad om skjenkeløyve ambulerande / enkelthøve
+1	Søknad om skjenkeløyve for enkelthøve/ambulerande
+1	Søknad om skjenkeløyve ope arrangement/ ambulerande skjenkeløyve	[alk-ambulerende]
+1	Søknad om skjenkeløyve ved enkelthøve eller ambulerande skjenkeløyve
+
+## k:skjenkebevilling-utvidelse (tildelt: alk-skjenk; 30 skjema)
+3	Søknad om utvidet skjenketid under fotball-VM 2026
+2	Salgs-, skjenke-, serveringsbevilling / utvidet salgs- og skjenkebevilling
+2	Søknad om utvidet skjenkeareal
+1	Bevilling - utvidelse av skjenketid eller skjenkeareal
+1	Fotball VM - Søknad om utvida skjenketid
+1	Leie av kommunal grunn til uteservering
+1	Meldeskjema for utvidet skjenketid under fotball-VM 2026
+1	Melding om utvidet skjenketid – Fotball-VM
+1	Søknad om midlertidig utvidelse av skjenketid under fotball-VM
+1	Søknad om salgs-/skjenkebevilling, utvidet skjenkebevilling
+1	Søknad om uteservering på kommunal grunn
+1	Søknad om utvida skjenkeareal
+1	Søknad om utvida skjenkeløyve
+1	Søknad om utvida skjenkeområde
+1	Søknad om utvida skjenketid ifm. fotball-VM for herrer
+1	Søknad om utvida skjenketid under VM
+1	Søknad om utvidet skjenkeområde og/eller utvidet skjenketid
+1	Søknad om utvidet skjenkeområde/skjenketid
+1	Søknad om utvidet skjenkeområde/utvidet skjenketid
+1	Søknad om utvidet skjenketid
+1	Søknad om utvidet skjenketid og skjenkeområde
+1	Søknad om utvidet skjenketid under Fotball VM
+1	Uteservering - søknad om tillatelse
+1	Utvidelse av skjenkeområde
+1	Utvidet skjenke- og serveringstillatelse
+1	Utvidet skjenketid
+
+## k:sporsmal-politikere (tildelt: innbyggerforslag; 72 skjema)
+9	Kommunestyret - spørsmål til spørretimen
+5	Forslagskasse - Forslag til politikarane
+3	Kommunestyret - Spørsmål til spørjetimen
+2	Spørsmål til formannskapet (KF-241)
+2	Spørsmål til kommunestyret
+1	BUA Gloppen - forslagskasse
+1	Databrukaravtale for politikarar i Aukra kommune
+1	Erklæring om teieplikt for politikarar
+1	Forfall til UMS, REF og ungdomsråd
+1	Forslagskassen - Internt
+1	Grunngitt spørsmål for politikere
+1	Henvendelser/spørsmål til HR
+1	Innhenting av opplysninger fra politiker
+1	Interpellasjon for politikere
+1	Interpellasjon kommunestyret (KF-696)
+1	Interpellasjon til kommunestyret
+1	Kommunestyret - Skjema til framlegg
+1	Kontaktinformasjon og teieplikt - politikar
+1	Kontaktopplysninger politikere
+1	Medlem i eldrerådet (råd for eldre og funksjonshemma)
+1	Meld din interesse - verv i ungdomsrådet
+1	Møtegodtgjøring for politikere
+1	Opplysningar frå politikar
+1	Personalia og taushetserklæring - politikere
+1	Politikarinformasjon
+1	Registrer saker til Eldrerådet eller Kommunalt råd for menneske med nedsett funksjonevne
+1	Registrering av kontaktopplysninger til representanter og vararepresentanter i ungdomsrådet
+1	Registreringsskjema for politikarar
+1	Registreringsskjema for politikarar i Haram
+1	Reiseregning/kjørebok for politikere
+1	Samtykkeerklæring ungdomsrådet
+1	Spørretimen i kommunestyret - innsending av spørsmål
+1	Spørsmål og interpellasjoner til kommunestyret
+1	Spørsmål til Formannskapet
+1	Spørsmål til de folkevalgte
+1	Spørsmål til kommunen
+1	Spørsmål til spørrehalvtimen
+1	Spørsmål til spørretimen
+1	Spørsmål til spørretimen (KF-150)
+1	Søk om å bli medlem i ungdomsrådet
+1	Søk om å bli valt til medlem i eldrerådet
+1	Søk om å bli valt til medlem i ungdomsrådet
+1	Søknad om å bli medlem i ungdomsrådet (multiform)
+1	Søknad som medlem i Vindafjord ungdomsråd
+1	Tapt arbeidsfortjeneste (for politikere)
+1	Taushetserklæring og kontaktskjema for politikere
+1	Taushetsplikt for politikere / andre som utfører tjeneste eller arbeid for kommunen
+1	Teieplikt og innhenting av opplysningar - politikarar
+1	Teiepliktskjema for politikarar/andre som utfører teneste eller arbeid for kommunen
+1	Teiingslovnad politikar
+1	Ungdomsråd - Foresattes samtykke ved søknad om å bli medlem
+1	Ungdomsråd - kandidater
+1	Ungdomsråd - søk om å bli medlem
+1	Ungdomsrådet
+1	Ungdomsrådet - kontaktskjema
+1	Volda ungdomsråd
+
+## k:tilskudd-annet (tildelt: vilt-fond; 8 skjema)
+2	Søknad om tilskot frå det kommunale viltfondet til hjortegjerding
+1	Søknad om stønad frå kommunalt viltfond
+1	Søknad om støtte fra kommunalt viltfond
+1	Søknad om tilskot frå kommunalt viltfond
+1	Søknad om tilskudd fra Viltfondet, tiltaksfond for Øverdalen og Berildfondet
+1	Tilskott frå kommunalt viltfond
+1	Viltfondet - søknad om tilskudd
+
+## k:valg-manntall (tildelt: valg; 26 skjema)
+6	Manntal - Søknad om innføring frå person busett i utlandet
+5	Manntal - Krav om retting
+3	Samtykke til å stille til valg - Folkevalgte
+2	Manntall - krav om retting
+2	Valg av ungdomsråd
+1	Bestilling av utskrift av papirmanntall
+1	Bytte av valg- eller tilvalgsfag - søknad
+1	Forhåndsstemming ved sykdom
+1	Manntall - søknad om innføring fra person
+1	Manntall - søknad om innføring fra person bosatt i utlandet
+1	Søknad om å forhåndsstemme hjemmefra
+1	Valg av leverandør - fritt brukervalg
+1	Valg av nytt ungdomsråd
+
+## k:vernskog-hogst (tildelt: lb-vernskog; 18 skjema)
+2	Forhåndsgodkjenning av tilskudd til skogsdrift
+1	Anmoding om utbetaling av tilskot til manuell hogst
+1	Kontrollskjema refusjonskrav skogfond og søknad om tilskudd til skogbrukstiltak
+1	Landbruksdirektoratet - alle skjema skogbruk
+1	Meldeplikt ved hogst
+1	Melding om hogst i område med meldeplikt
+1	Næring, etablering og landbruk Gründere, bevillinger, næringsutvikling, skogbruk, jordbruk, næringsarealer
+1	Resultatkartlegging for miljø og skogbrukstiltak
+1	Skjemaer om skogbruk Lenke til et annet nettsted.
+1	Skogbruk - diverse skjema
+1	Søk om tilskudd landbruk og skogbruk
+1	Søknad om endring av treslag etter hogst
+1	Søknad om førehandsgodkjenning av tilskot til skogsdrift i Vestnes kommune
+1	Søknad om kommunalt tilskot til manuell hogst
+1	Søknad om tilskudd til manuell hogst
+1	Søknad om utbetaling av innvilget tilskudd til manuell hogst
+1	Tilskudd til skogbruksplanlegging og miljøregistreringer Lenke til et annet nettsted.
+
+## k:vigsel (tildelt: vigsel; 163 skjema)
+32	Kommunal vigsel - registrering
+19	Bestilling av borgerlig vigsel
+8	Bestilling av borgarleg vigsel
+6	Vielse - bestilling (KF-620)
+4	Bestilling av kommunal vigsel
+4	Borgerlig vigsel
+4	Kommunal vielse - registrering
+4	Vigsel
+3	Bestilling av borgerlig vielse
+2	Bestille tidspunkt for vigsel
+2	Bestilling av vielse
+2	Borgarleg vigsel
+2	Borgarleg vigsel - Registrering
+2	Borgerlig vielse
+2	Kommunal vigsel - Registrering
+2	Vielse - søknad om borgerlig vielse
+2	Vielse - søknad om vielsessermoni
+2	Vigsel - borgarleg
+2	Vigsel i Sortland kommune
+1	Bestill tid for borgerlig vigsel
+1	Bestill tid til vielse
+1	Bestille borgerlig vielse
+1	Bestille tid til vielse
+1	Bestille vigsel (med ID-porten)
+1	Bestilling av borgelig vielse
+1	Bestilling av borgelig vigsel
+1	Bestilling av borgerlig vigsel / giftemål
+1	Bestilling av borgerlig vigsel i Halden kommune 2026
+1	Bestilling av kommunal/borgerlig vielse
+1	Borgarleg vigsel (multiform)
+1	Borgarleg vigsel - Bestilling av tid for seremoni
+1	Borgarleg vigsel - bestilling av tid for seremoni
+1	Borgelig vigsel
+1	Borgerlig vielse - søknad
+1	Borgerlig vielse i Nesodden kommune
+1	Borgerlig vigsel - Søknad
+1	Borgerlig vigsel - bestilling
+1	Borgerlig vigsel i Sør-Varanger kommune
+1	Då kan du bestille vigsel - utan ID pålogging
+1	EKSEMPEL - Søknad om borgerlig vigsel
+1	Ettersending av dokumentasjon til borgarleg vigsel
+1	Ettersending av dokumentasjon til borgerlig vigsel
+1	Forespørsel om borgerlig vielse
+1	Forespørsel om borgerlig vielse i Aure
+1	Forespørsel om vigsel
+1	Henvendelse om borgerlig vigsel
+1	Henvendelse om vigsel
+1	Innsending av dokumentasjon til vigsel
+1	Kommunal vielse - ettersending av prøvingattest
+1	Kommunal vielse - søknad
+1	Kommunal vigsel
+1	Kommunal vigsel - søknad
+1	Kommunal vigsle
+1	Kommunal/borgerlig vielse - bestilling
+1	Melde fra om planlagte vigsler
+1	Registrer kommunal vielse
+1	Registrering av kommunal vielse
+1	Søk om borgarleg vigsel (med innlogging via ID-porten)
+1	Søk om borgarleg vigsel (utan innlogging via ID-porten)
+1	Søknad om borgarleg vigsle i Stranda kommune
+1	Søknad om borgerlig vigsel
+1	Søknad om kommunal vigsel
+1	Søknad om kommunal vigsel i Grane
+1	Søknad om vielse
+1	Søknad om vielsesseremoni
+1	Søknad om vielsestidspunkt i Ringerike rådhus
+1	Tinging av borgarleg vigsle
+1	Trykk her for å gå til søknadsskjema for vigsel.
+1	Vielse - bestilling (KF-620-FK)
+1	Vielse - bestilling (MF-2)
+1	Vielse - bestilling (SK-018)
+1	Vigsel - Borgarleg
+1	Vigsel - Søknad om å gifte seg
+1	Vigsel - bestilling
+1	Vigsel - bestilling (KF-620-FK)
+1	Vigsel - bestilling av vigsel
+1	Vigsel - søknad om borgerlig vigsel
+1	Vigsler
+
+## k:vigsel-provingsattest (tildelt: vigsel; 51 skjema)
+26	Kommunal vigsel - ettersending av prøvingsattest
+4	Ettersending av prøvingsattest til borgerlig vigsel
+2	Borgarleg vigsel - Ettersending av prøvingsattest
+2	Ettersending av prøvingsattest
+2	Kommunal vigsel - Ettersending av prøvingsattest
+2	Vigsel - Ettersendelse av prøvingsattest
+1	Borgaleg vigsel - Ettersending av prøvingsattest
+1	Borgarleg vigsel - Registrering og ettersending prøvingsattest
+1	Borgerlig vigsel - Ettersending av prøvingsattest og opplysninger
+1	Ettersendelse av prøvingsattest
+1	Ettersendelse av prøvingsattest – borgerlig vigsel
+1	Ettersending av prøvingsattest - vigsel
+1	Ettersending av prøvingsattest for kommunal vielse
+1	Innsending av prøvingsattest for vigsel 2026
+1	Kommunal vielse – ettersending av prøvingsattest
+1	Kommunal vigsel – ettersending av prøvingsattest
+1	Prøvingsattest
+1	Sende inn prøvingsattest
+1	Vigsel - ettersendelse av prøvingsattest
+
+## k:vilt-felling (tildelt: vilt-skadefelling; 36 skjema)
+3	Skadet vilt - Melding om (KF-164)
+1	Elgjakt Gusli skog
+1	Erstatning for sau drept av freda rovvilt
+1	Felling av skadedyr - hjort (multiform)
+1	Felling av vilt som gjør skade
+1	Felling av vilt som gjør skade - søknad
+1	Fellingsrapport for felling av vilt som gjør skade
+1	Grunneiertillatelse til jakt på rovvilt (KF-407)
+1	Grågås - jakt og skadefelling
+1	Innrapportering - skadefelling av gås
+1	Jaktrapport
+1	Mannskap til kommunalt skadefellingslag
+1	Melding om påskutt hjortevilt som ikke faller
+1	Rapportering av felte og sette bever
+1	Rapportskjema for ettersøk
+1	Rapportskjema for påskutt/skadeskutt elg pdf, 56 kB.
+1	Registrering av kvotefri jakt - hjortekalv
+1	Registrering av skudd mot elg
+1	Registrering av skudd mot rådyr og hjort
+1	Rådyrjakt i kommuneskogen
+1	Skadefelling av gås
+1	Skjema - Sett hjort (PDF, 250 kB)
+1	Søk om å bli valt til medlem i viltnemnda
+1	Søknad for skadefelling av grågås
+1	Søknad om elgjakt
+1	Søknad om skadefelling
+1	Søknad om skadefelling av dyr
+1	Søknad om skadefelling av gjess
+1	Søknad om skadefelling av grågås
+1	Søknad om skadefelling av grågås - Sandnes kommune eller Kvitsøy kommune
+1	Søknad om skadefelling av gås
+1	Søknad om skadefellingsløyve (hjort/grågås/skarv/hegre/anna)
+1	Søknad om skadefellingsløyve - hjort/grågås
+1	Vilt - utlån av grevlingfeller
+
+## t:alkohol-her-salsoyve-sokje-trykk (tildelt: alk-salg; 1 skjema)
+1	Trykk her for å søkje salsøyve for alkohol.
+
+## t:bevilling (tildelt: alk-skjenk; 3 skjema)
+3	Søknad om bevilling
+
+## t:bevillinge-eksisterende-endrede-godkjenning-vilkar (tildelt: alk-skjenk; 2 skjema)
+2	Godkjenning av endrede vilkår for eksisterende bevillinger
+
+## t:bokkasse (tildelt: bibliotek; 3 skjema)
+2	Bestilling av bokkasse
+1	Bokkasse - bestilling
+
+## t:filmfremvisning-konsesjon (tildelt: film-konsesjon; 8 skjema)
+7	Filmfremvisning - søknad om konsesjon
+1	Konsesjon om filmfremvisning
+
+## t:godkjenning-natur-vald (tildelt: vilt-vald; 2 skjema)
+2	Natur - Søknad om godkjenning av vald
+
+## t:godkjenning-vald (tildelt: vilt-vald; 2 skjema)
+1	Søknad om godkjenning av vald (PDF, 439 kB)
+1	Vald - søknad om godkjenning
+
+## t:nodforing-radyr (tildelt: vilt-skadefelling; 2 skjema)
+1	Nødforing av rådyr - søknad
+1	Søknad om nødforing av rådyr

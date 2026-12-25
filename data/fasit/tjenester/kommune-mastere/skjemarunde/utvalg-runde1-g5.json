@@ -1,0 +1,1342 @@
+{
+ "fro": 20261229,
+ "gruppe": "g5",
+ "n": 89,
+ "utvalg": [
+  {
+   "id": "659a5bb4-6268-4d10-9cde-cc026f563a22",
+   "skjemanavn": "Bolig til flyktninger",
+   "url": "https://dialog.vennesla.kommune.no/dialogue/VKO-53",
+   "kommune": "VENNESLA KOMMUNE",
+   "klynge": "k:bosetting-flyktninger",
+   "regel": "tillegg-klynge:k:bosetting-flyktninger",
+   "tildelt": [
+    {
+     "id": "tl-utleie-bosetting",
+     "tittel": "Utleie av private boliger til bosetting",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "fcb55d83-762c-496f-9657-e9ac2bf43bc9",
+   "skjemanavn": "Foreldreveiledning  - ICDP, påmelding",
+   "url": "https://dialog.hammerfest.kommune.no/dialogue/HAM-45",
+   "kommune": "HAMMERFEST KOMMUNE",
+   "klynge": "k:familie-henvendelse",
+   "regel": "tillegg-klynge:k:familie-henvendelse",
+   "tildelt": [
+    {
+     "id": "tl-familiens-hus",
+     "tittel": "Familiens hus og lavterskeltilbud til familier",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "6094bc07-d22a-4bc5-b5e6-1e434c456958",
+   "skjemanavn": "Trefelling på kommunalt friområde - Søknad",
+   "url": "https://skjema.no/vefsn/1824_4",
+   "kommune": "VEFSN KOMMUNE",
+   "klynge": "k:felling-traer-kommunal-grunn",
+   "regel": "tillegg-klynge:k:felling-traer-kommunal-grunn",
+   "tildelt": [
+    {
+     "id": "tl-felling-traer",
+     "tittel": "Felling av trær på kommunal grunn",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "d5184bf2-58e1-458a-8d13-df3e3296a3cc",
+   "skjemanavn": "Melding om hogst i vernskog",
+   "url": "https://skjema.selbu.kommune.no/skjema/SEL019/Melding_om_hogst_i_vernskog",
+   "kommune": "SELBU KOMMUNE",
+   "klynge": "k:felling-traer-kommunal-grunn",
+   "regel": "tillegg-klynge:k:felling-traer-kommunal-grunn",
+   "tildelt": [
+    {
+     "id": "tl-felling-traer",
+     "tittel": "Felling av trær på kommunal grunn",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "4eb1ab85-d93d-498d-94d4-193ffd1a8079",
+   "skjemanavn": "Fangstrapport garnfiske",
+   "url": "https://dialog.eidfjord.kommune.no/dialogue/EIK-14",
+   "kommune": "EIDFJORD KOMMUNE",
+   "klynge": "k:fiske",
+   "regel": "tillegg-klynge:k:fiske",
+   "tildelt": [
+    {
+     "id": "tl-fiske",
+     "tittel": "Fiskekort",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "add152bb-87fd-4256-b3d0-3211862e41fb",
+   "skjemanavn": "Kommunedelplan for kultur, frivillighet, idrett og friluftsliv",
+   "url": "https://www.stange.kommune.no/getfile.php/1369635-1707213322/Stange%20kommune/FILER%20OG%20DOKUMENTER/Sentrale%20planer%20og%20styringsdokumenter/Kommunedelplan%20for%20kultur%2C%20frivillighet%2C%20idrett%20og%20friluftsliv%202023-2035%20-UU.pdf",
+   "kommune": "STANGE KOMMUNE",
+   "klynge": "k:frivillighet-registrering",
+   "regel": "tillegg-klynge:k:frivillighet-registrering",
+   "tildelt": [
+    {
+     "id": "tl-frivillighet",
+     "tittel": "Frivilligsentral og frivillighetsregister",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "051de2a3-52f5-4126-aa26-180b840c6c1c",
+   "skjemanavn": "Søknad om kulturmidler",
+   "url": "https://dialog.sokndal.kommune.no/dialogue/ACOS-2",
+   "kommune": "SOKNDAL KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "0a3b80c0-54f9-4b1b-b072-b772ad41f5da",
+   "skjemanavn": "2025 - Rapport og regnskap for støtte til drift av innvandrerorganisasjoner",
+   "url": "https://dialog.moss.kommune.no/dialogue/MKO-109",
+   "kommune": "MOSS KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-portaler",
+   "tildelt": [
+    {
+     "id": "tl-portaler",
+     "tittel": "Generelle tilskuddsordninger og prosjektmidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "13f3f9e9-891b-4e49-adc2-fbe3111a46ee",
+   "skjemanavn": "Lokal fritidskasse - søke",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6511&externalid=3301",
+   "kommune": "DRAMMEN KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-fritidskasse",
+   "tildelt": [
+    {
+     "id": "tl-fritidskasse",
+     "tittel": "Fritidskasse og kontingentstøtte",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "1daf78e4-e772-4efc-bd19-39b124598adc",
+   "skjemanavn": "Idrettsstipend for ungdom",
+   "url": "https://www.e-h.kommune.no/Handlers/Skjema.ashx?skjemaid=31&MId1=407",
+   "kommune": "EVJE OG HORNNES KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-idrettsstipend",
+   "tildelt": [
+    {
+     "id": "tl-idrettsstipend",
+     "tittel": "Idrettsstipend",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "22dd00a5-841f-45df-8ad7-d160acf00e40",
+   "skjemanavn": "Tilskudd til frivillige og ideelle organisasjoner på helse- og sosialområdet (1-3 år) - søke",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6602&externalId=3301",
+   "kommune": "DRAMMEN KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-helse-velferd",
+   "tildelt": [
+    {
+     "id": "tl-helse-velferd",
+     "tittel": "Helse- og velferdstilskudd til frivillige",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "2d918528-e2c0-4aac-bea4-11eedb8a4683",
+   "skjemanavn": "Tilskudd til ungdomstiltak - søknad",
+   "url": "https://skjema.no/hitra/701781",
+   "kommune": "HITRA KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-ungdomsmidler",
+   "tildelt": [
+    {
+     "id": "tl-ungdomsmidler",
+     "tittel": "Ungdomsmidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "31ccc50c-1baa-4b2d-bea0-eaac5e5b014f",
+   "skjemanavn": "Tilskudd til integreringsarbeid i regi av frivillige organisasjoner (IMDi-midler)",
+   "url": "https://skjema.no/sarpsborg/3003_701782",
+   "kommune": "SARPSBORG KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-integrering",
+   "tildelt": [
+    {
+     "id": "tl-integrering",
+     "tittel": "Integreringstilskudd til frivillige",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "37d33431-c50e-44e4-a73b-70bd657bdbb4",
+   "skjemanavn": "Driftsstøtte til innvandrerorganisasjoner",
+   "url": "https://skjema.stjordal.kommune.no/skjema/STJ268/Driftssttte_til_innvandrerorganisasjoner",
+   "kommune": "STJØRDAL KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-andre-tilskudd",
+   "tildelt": [
+    {
+     "id": "tl-andre-tilskudd",
+     "tittel": "Andre lokale tilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "3bcb5a15-fffc-4625-80da-5c4291abfd09",
+   "skjemanavn": "Kulturmidler (KF-109B) Lenke til et annet nettsted, åpnes i nytt vindu.",
+   "url": "https://skjema.kf.no/more/wizard/wizard.jsp?wizardid=3041&ouref=1820",
+   "kommune": "ALSTAHAUG KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "3cbc7c5b-517f-4a2c-a1cd-0c8634da3016",
+   "skjemanavn": "Søknad om stipend til kompetanseutvikling - Intern",
+   "url": "https://skjema.ardal.kommune.no/skjema/AK101/Sknad_om_stipend_til_kompetanseutvikling__Intern",
+   "kommune": "ÅRDAL KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-digitalisering",
+   "tildelt": [
+    {
+     "id": "tl-digitalisering",
+     "tittel": "Digitaliserings- og kompetansemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "3dcfaaf2-b3dc-4d4d-bda8-e367f5ca7098",
+   "skjemanavn": "Tilskudd til utendørsaktivitet i lokalsamfunnet",
+   "url": "https://skjema.tydal.kommune.no/skjema/TYD162/Tilskudd_til_utendrsaktivitet_i_lokalsamfunnet",
+   "kommune": "TYDAL KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-naermiljo",
+   "tildelt": [
+    {
+     "id": "tl-naermiljo",
+     "tittel": "Nærmiljø- og grendetilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "4a0c579c-26c3-4323-90aa-721364d2e58a",
+   "skjemanavn": "Folkehelsemidler til frivilligheten",
+   "url": "https://dialog.nes.kommune.no/dialogue/NKO-129",
+   "kommune": "NES KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-folkehelsemidler",
+   "tildelt": [
+    {
+     "id": "tl-folkehelsemidler",
+     "tittel": "Folkehelsemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "59c60fc0-1e3e-4e1d-8553-83b7eb77f006",
+   "skjemanavn": "Idrettsmidler",
+   "url": "https://www5.ringsaker.kommune.no/skjema/skjema/RKO064/",
+   "kommune": "RINGSAKER KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-idrett",
+   "tildelt": [
+    {
+     "id": "tl-idrett",
+     "tittel": "Idrettstilskudd og anleggsstøtte",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "6a890132-6d6f-4814-8ba1-bebd8239eeec",
+   "skjemanavn": "Ungdommen sitt kommunestyre i Luster si stipendordning - søknad",
+   "url": "https://dialog.luster.kommune.no/dialogue/LKO-43",
+   "kommune": "LUSTER KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-utdanningsstipend",
+   "tildelt": [
+    {
+     "id": "tl-utdanningsstipend",
+     "tittel": "Utdanningsstipend",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "6e52f103-7646-4323-ad34-78927f0f1ed4",
+   "skjemanavn": "Tilskudd, priser, legater, stipender",
+   "url": "https://www.bardu.kommune.no/tilskudd-priser-legater-stipender.544731.no.html",
+   "kommune": "BARDU KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-legat",
+   "tildelt": [
+    {
+     "id": "tl-legat",
+     "tittel": "Legat",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "6ede540e-130c-4cd9-810a-514f8118c2bf",
+   "skjemanavn": "Tilskudd til idretts- og sportseventer",
+   "url": "https://skjema.no/fredrikstad/3004_700918",
+   "kommune": "FREDRIKSTAD KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-arrangement",
+   "tildelt": [
+    {
+     "id": "tl-arrangement",
+     "tittel": "Arrangementstilskudd og underskuddsgaranti",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "751a2be8-3746-4b8e-8181-a3cec6cbc4ef",
+   "skjemanavn": "Seniormidler - aktivitetsmidler for seniorer",
+   "url": "https://namsos.kommune.no/Handlers/Skjema.ashx?skjemaid=168&MId1=3752",
+   "kommune": "NAMSOS KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-seniormidler",
+   "tildelt": [
+    {
+     "id": "tl-seniormidler",
+     "tittel": "Seniormidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "75ced485-72b4-4391-98b0-28ac54a908bc",
+   "skjemanavn": "Tilskudd til frivillige organisasjoners kulturarrangementer",
+   "url": "https://dialog.lindesnes.kommune.no/dialogue/LIK-123",
+   "kommune": "LINDESNES KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-arrangement",
+   "tildelt": [
+    {
+     "id": "tl-arrangement",
+     "tittel": "Arrangementstilskudd og underskuddsgaranti",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "79cf3e3c-30ea-4aa3-9efd-ec932be89dd8",
+   "skjemanavn": "Priser og stipender",
+   "url": "https://dialog.bamble.kommune.no/dialogue/BAM-76",
+   "kommune": "BAMBLE KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturpris",
+   "tildelt": [
+    {
+     "id": "tl-kulturpris",
+     "tittel": "Kulturpris og andre priser",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "8b534a77-c45e-47ef-8fac-dd11a6d62a8b",
+   "skjemanavn": "Fritidskassen",
+   "url": "https://dialog.harstad.kommune.no/dialogue/HKO-41",
+   "kommune": "HARSTAD KOMMUNE / HÁRSTTÁID SUOHKAN",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-fritidskasse",
+   "tildelt": [
+    {
+     "id": "tl-fritidskasse",
+     "tittel": "Fritidskasse og kontingentstøtte",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "8bcbff6d-9bc5-4289-a363-b9ca525ce04c",
+   "skjemanavn": "Kulturformål - Søknad om tilskot",
+   "url": "https://skjema.hareid.kommune.no/skjema/HAR181/Kulturforml__Sknad_om_tilskot",
+   "kommune": "HAREID KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "a05b9a64-ef1d-4aba-ab8d-add80b9f06be",
+   "skjemanavn": "Søknad om fritidsstipend for barn og unge i Ringebu kommune",
+   "url": "https://dialog.ringebu.kommune.no/dialogue/RKO-56",
+   "kommune": "RINGEBU KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-barn-unge",
+   "tildelt": [
+    {
+     "id": "tl-barn-unge",
+     "tittel": "Forebyggende og inkluderende tiltak for barn og unge",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "ba6a003a-b6f3-4bfd-a269-ccdfb8c3b5e9",
+   "skjemanavn": "Stipend til studenter som melder flytting til Haugesund kommune",
+   "url": "https://dialog.haugesund.kommune.no/dialogue/HKO-21",
+   "kommune": "HAUGESUND KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-rekruttering",
+   "tildelt": [
+    {
+     "id": "tl-rekruttering",
+     "tittel": "Rekrutterings- og bosettingsstipend",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "c3c79832-a65f-4216-91e8-6555b1ba6774",
+   "skjemanavn": "Lierne kommunes kulturstipend",
+   "url": "https://dialog.lierne.kommune.no/dialogue/LKO-34",
+   "kommune": "LIERNE KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturstipend",
+   "tildelt": [
+    {
+     "id": "tl-kulturstipend",
+     "tittel": "Kulturstipend",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "d202bae2-f3ef-419c-a74d-ebeef9d87e54",
+   "skjemanavn": "Driftstilskudd til frivillige organisasjoner - søknad",
+   "url": "https://eur05.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmultiform.kf.no%2Fcng%2FRandaberg%2Fsamtykkedriftstilskuddfrivillighet&data=05%7C02%7CMarita.Raustein.Larsen%40randaberg.kommune.no%7Cc459ad9cbd8049037aa608dd0ec2531a%7Ca58a19496188410fa9cd3223c752b035%7C0%7C0%7C638682949948657325%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2B9UeODjcqJ5mhHm3WtPa0YPOY4WbK20kt2xfsF66apo%3D&reserved=0",
+   "kommune": "RANDABERG KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "dad0c25c-ce77-4da6-8fce-2e03ee1abb48",
+   "skjemanavn": "Rapportering for tilskudd til frivillige lag, organisasjoner og stiftelser innenfor helse og velferdsområdet  tilskuddsåret 2025",
+   "url": "https://skjema.no/stavanger/1103_193",
+   "kommune": "STAVANGER KOMMUNE",
+   "klynge": "k:kultur-tilskudd",
+   "regel": "tillegg:tl-portaler",
+   "tildelt": [
+    {
+     "id": "tl-portaler",
+     "tittel": "Generelle tilskuddsordninger og prosjektmidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "21f7b620-1b50-499d-b2c0-1ba6c65e5b1e",
+   "skjemanavn": "Kandidat til Kultur- og frivilligprisen",
+   "url": "https://dialog.etne.kommune.no/dialogue/EKO-32",
+   "kommune": "ETNE KOMMUNE",
+   "klynge": "k:kulturpris-forslag",
+   "regel": "tillegg-klynge:k:kulturpris-forslag",
+   "tildelt": [
+    {
+     "id": "tl-kulturpris",
+     "tittel": "Kulturpris og andre priser",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "9725b72a-1dbc-4aec-bc00-1f907407f2d2",
+   "skjemanavn": "Forslag til kandidat for frivillighetspris",
+   "url": "https://skjema.no/tinn/3818_701786_3",
+   "kommune": "TINN KOMMUNE",
+   "klynge": "k:kulturpris-forslag",
+   "regel": "tillegg-klynge:k:kulturpris-forslag",
+   "tildelt": [
+    {
+     "id": "tl-kulturpris",
+     "tittel": "Kulturpris og andre priser",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "c82f6b90-f506-40ba-8346-38c1cf6c34ee",
+   "skjemanavn": "Nomineringsskjema for byggeskikkspris - Hå kommune",
+   "url": "https://skjema.ha.kommune.no/skjema/ha134/Nomineringsskjema_for_byggeskikkspris__H_kommune",
+   "kommune": "HÅ KOMMUNE",
+   "klynge": "k:kulturpris-forslag",
+   "regel": "tillegg-klynge:k:kulturpris-forslag",
+   "tildelt": [
+    {
+     "id": "tl-kulturpris",
+     "tittel": "Kulturpris og andre priser",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "2cca66e8-6cf4-4f1f-8d7f-22224d737205",
+   "skjemanavn": "Søknad om ledsagerbevis",
+   "url": "https://dialog.amli.kommune.no/dialogue/AMK-4",
+   "kommune": "ÅMLI KOMMUNE",
+   "klynge": "k:ledsagerbevis",
+   "regel": "tillegg-klynge:k:ledsagerbevis",
+   "tildelt": [
+    {
+     "id": "tl-ledsagerbevis",
+     "tittel": "Ledsagerbevis",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "87eb2071-a534-4291-a645-6ca6f8558789",
+   "skjemanavn": "Søknad om følgekort",
+   "url": "https://dialog.sunnfjord.kommune.no/dialogue/SKO-9",
+   "kommune": "SUNNFJORD KOMMUNE",
+   "klynge": "k:ledsagerbevis",
+   "regel": "tillegg-klynge:k:ledsagerbevis",
+   "tildelt": [
+    {
+     "id": "tl-ledsagerbevis",
+     "tittel": "Ledsagerbevis",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "acf5bd2a-9494-4f7d-8ffe-c419c57db3e6",
+   "skjemanavn": "Trykk her for å gå til elektronisk søknadsskjema for følgjekort.",
+   "url": "https://multiform.kf.no/cng/enterWorkFlow.action",
+   "kommune": "ALVER KOMMUNE",
+   "klynge": "k:ledsagerbevis",
+   "regel": "tillegg-klynge:k:ledsagerbevis",
+   "tildelt": [
+    {
+     "id": "tl-ledsagerbevis",
+     "tittel": "Ledsagerbevis",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "ff247b92-e416-4431-8ec7-3cc3aa9f3e58",
+   "skjemanavn": "Ledsagerbevis",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6214&externalId=5028&languageCode=nb",
+   "kommune": "MELHUS KOMMUNE",
+   "klynge": "k:ledsagerbevis",
+   "regel": "tillegg-klynge:k:ledsagerbevis",
+   "tildelt": [
+    {
+     "id": "tl-ledsagerbevis",
+     "tittel": "Ledsagerbevis",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "2315ad49-2e6d-4b0d-8ce9-f8ae369ce265",
+   "skjemanavn": "Sjekkliste for kontroll av elektriske anlegg/utstyr",
+   "url": "https://skjema.grue.kommune.no/skjema/GRU097/Sjekkliste_for_kontroll_av_elektriske_anleggutstyr",
+   "kommune": "GRUE KOMMUNE",
+   "klynge": "k:leie-lokaler-anlegg",
+   "regel": "tillegg-klynge:k:leie-lokaler-anlegg",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "294d0816-7f72-4f59-8a21-d0c2cf9edf97",
+   "skjemanavn": "Kultur - Søknad om refusjon av strømutgifter på idrettsanlegg",
+   "url": "https://dialog.modum.kommune.no/dialogue/MKO-19",
+   "kommune": "MODUM KOMMUNE",
+   "klynge": "k:leie-lokaler-anlegg",
+   "regel": "tillegg-klynge:k:leie-lokaler-anlegg",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "367a0964-4f52-461f-9f4a-dd75965b6c4b",
+   "skjemanavn": "Leie av lokale i Kjærra Fossepark",
+   "url": "https://dialog.larvik.kommune.no/dialogue/LKO-104",
+   "kommune": "LARVIK KOMMUNE",
+   "klynge": "k:leie-lokaler-anlegg",
+   "regel": "tillegg-klynge:k:leie-lokaler-anlegg",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "7594c6c0-47c8-432b-833a-5263ce543b7c",
+   "skjemanavn": "Søknadsskjema for leie av Sogndalstrand amfi med amfibygg",
+   "url": "https://dialog.sokndal.kommune.no/dialogue/SOK-26",
+   "kommune": "SOKNDAL KOMMUNE",
+   "klynge": "k:leie-lokaler-anlegg",
+   "regel": "tillegg-klynge:k:leie-lokaler-anlegg",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "4e6eb8f9-b147-4a57-8eaa-e2702cfc18ec",
+   "skjemanavn": "Eidsvoll kommunes næringsfond",
+   "url": "https://dialog.eidsvoll.kommune.no/dialogue/EKO-125",
+   "kommune": "EIDSVOLL KOMMUNE",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "5fd86de5-171c-45e9-bece-14ac73bd40f7",
+   "skjemanavn": "Næringsfond - søknadsskjema",
+   "url": "https://skjema.farsund.kommune.no/skjema/FKO090/Nringsfond__sknadsskjema",
+   "kommune": "FARSUND KOMMUNE",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "63626d1d-6b4a-4849-87b5-ce858bb1c4ad",
+   "skjemanavn": "Kommunalt næringsfond",
+   "url": "https://dialog.oyer.kommune.no/dialogue/OYK-37",
+   "kommune": "ØYER KOMMUNE",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "7b6f3e03-a40c-4671-ad1a-27a56830a02b",
+   "skjemanavn": "Næringsfond -søknad",
+   "url": "https://regionalforvaltning.no/Startside/VelkommenStotteordning.aspx?Forvalter=Evenes%20kommune",
+   "kommune": "EVENES KOMMUNE / EVENÁSSI SUOHKAN",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "a02e24d8-7d9e-4501-8ebb-32039bc68d7f",
+   "skjemanavn": "Næringsfondet - søknad",
+   "url": "https://dialog.ulvik.kommune.no/dialogue/UKO-41",
+   "kommune": "ULVIK HERAD",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "c82b32bd-8c5b-432f-9bb2-5ed39d843158",
+   "skjemanavn": "Næringsfondet - søknadsskjema",
+   "url": "https://dialog.sor-varanger.kommune.no/dialogue/SKO-21",
+   "kommune": "SØR-VARANGER KOMMUNE",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "db89a270-3ea0-465f-b828-5b4fc817b518",
+   "skjemanavn": "Inderøy Næringsfond for 2026",
+   "url": "https://dialog.inderoy.kommune.no/dialogue/INK-41",
+   "kommune": "INDERØY KOMMUNE",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "dbebc388-1279-4987-9f46-8e10a99d661e",
+   "skjemanavn": "Rapporteringsskjema - Anmodning om utbetaling (kommunalt næringsfond)",
+   "url": "https://dialog.sokndal.kommune.no/dialogue/SOK-48",
+   "kommune": "SOKNDAL KOMMUNE",
+   "klynge": "k:naeringsfond",
+   "regel": "tillegg:tl-portaler",
+   "tildelt": [
+    {
+     "id": "tl-portaler",
+     "tittel": "Generelle tilskuddsordninger og prosjektmidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "7a2c70a6-228c-439d-bf60-212bd532989b",
+   "skjemanavn": "Erstatning for kostnader til tiltak som følge av radioaktivitet",
+   "url": "https://www.e-h.kommune.no/Handlers/Skjema.ashx?skjemaid=42&MId1=407",
+   "kommune": "EVJE OG HORNNES KOMMUNE",
+   "klynge": "k:pamelding-arrangement",
+   "regel": "tillegg-klynge:k:pamelding-arrangement",
+   "tildelt": [
+    {
+     "id": "tl-pamelding",
+     "tittel": "Påmelding til kurs og arrangementer",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "89dfa5e6-b83e-487a-ab8c-21c938de9e13",
+   "skjemanavn": "Aktiv på dagtid - påmelding",
+   "url": "https://dialog.aukra.kommune.no/dialogue/AKO-4",
+   "kommune": "AUKRA KOMMUNE",
+   "klynge": "k:pamelding-arrangement",
+   "regel": "tillegg-klynge:k:pamelding-arrangement",
+   "tildelt": [
+    {
+     "id": "tl-pamelding",
+     "tittel": "Påmelding til kurs og arrangementer",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "d7036dab-81db-44a6-a38d-d7235b342e7d",
+   "skjemanavn": "Kurs i Tryggleikssirkelen (COS-P)",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL175/Kurs_i_Tryggleikssirkelen_COSP_",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "k:pamelding-arrangement",
+   "regel": "tillegg-klynge:k:pamelding-arrangement",
+   "tildelt": [
+    {
+     "id": "tl-pamelding",
+     "tittel": "Påmelding til kurs og arrangementer",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "0799a2d2-503d-4e1f-acc5-8a42e51bdeda",
+   "skjemanavn": "Spillemidler - søknad om",
+   "url": "https://www.anleggsregisteret.no/anlegg-for-idrett-og-fysisk-aktivitet/send-inn-soknad/",
+   "kommune": "OVERHALLA KOMMUNE",
+   "klynge": "k:spillemidler",
+   "regel": "tillegg-klynge:k:spillemidler",
+   "tildelt": [
+    {
+     "id": "tl-spillemidler",
+     "tittel": "Spillemidler til idrettsanlegg og nærmiljøanlegg",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "15a96539-73ee-407a-a222-b082de153f2b",
+   "skjemanavn": "Kommunalt tilskudd",
+   "url": "https://www.bardu.kommune.no/kommunalt-tilskudd.533574.no.html",
+   "kommune": "BARDU KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-portaler",
+   "tildelt": [
+    {
+     "id": "tl-portaler",
+     "tittel": "Generelle tilskuddsordninger og prosjektmidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "171990fe-f831-4af8-8542-a30d6d83475a",
+   "skjemanavn": "Ungdomsrådet - Økonomisk støtte",
+   "url": "https://dialog.afjord.kommune.no/dialogue/AKO-8",
+   "kommune": "ÅFJORD KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-ungdomsmidler",
+   "tildelt": [
+    {
+     "id": "tl-ungdomsmidler",
+     "tittel": "Ungdomsmidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "2e91b7ed-3c70-4950-8fc1-8d52f3f15bdf",
+   "skjemanavn": "Vedlikeholdstilskudd grendehus/samfunnshus",
+   "url": "https://dialog.steinkjer.kommune.no/dialogue/STK-21",
+   "kommune": "STEINKJER KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-naermiljo",
+   "tildelt": [
+    {
+     "id": "tl-naermiljo",
+     "tittel": "Nærmiljø- og grendetilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "35e2ffad-17dd-4b7e-ba0a-e5ab528953bf",
+   "skjemanavn": "Integreringsarbeid i regi av frivillige organisasjoner (IMDi-midler) - søknad om tilskudd",
+   "url": "https://dialog.skien.kommune.no/dialogue/SKK-76",
+   "kommune": "SKIEN KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-integrering",
+   "tildelt": [
+    {
+     "id": "tl-integrering",
+     "tittel": "Integreringstilskudd til frivillige",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "4868fb5c-3d3a-44b2-8ee0-5e2b3abbe77b",
+   "skjemanavn": "Kultur- og idrettstilskudd - søknad",
+   "url": "https://skjema.no/hjartdal/701785",
+   "kommune": "HJARTDAL KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-idrett",
+   "tildelt": [
+    {
+     "id": "tl-idrett",
+     "tittel": "Idrettstilskudd og anleggsstøtte",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "498e6ab0-6de7-4b98-96cd-ce6618e718bd",
+   "skjemanavn": "Søke om støtte til kompetanseheving Helse og velferd",
+   "url": "https://dialog.gjesdal.kommune.no/dialogue/GJK-18",
+   "kommune": "GJESDAL KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-digitalisering",
+   "tildelt": [
+    {
+     "id": "tl-digitalisering",
+     "tittel": "Digitaliserings- og kompetansemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "4b5396e4-e01d-4cb3-93df-d403594bc1ea",
+   "skjemanavn": "Søknadsskjema innflyttertilskudd til studenter",
+   "url": "https://dialog.midt-telemark.kommune.no/dialogue/MTK-10",
+   "kommune": "MIDT-TELEMARK KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-rekruttering",
+   "tildelt": [
+    {
+     "id": "tl-rekruttering",
+     "tittel": "Rekrutterings- og bosettingsstipend",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "4da7bceb-b8e8-4163-9aa1-d525fcbeb2fb",
+   "skjemanavn": "Lilly og Jacob Jacobsens legat - søknad",
+   "url": "https://skjema.no/stavanger/1103_70",
+   "kommune": "STAVANGER KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-legat",
+   "tildelt": [
+    {
+     "id": "tl-legat",
+     "tittel": "Legat",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "58dbb66d-7412-42bc-8e61-db52321d28d7",
+   "skjemanavn": "Femund-/Trysilvassdraget fiskefond - søknad om tilskudd",
+   "url": "https://dialog.trysil.kommune.no/dialogue/TRK-38",
+   "kommune": "TRYSIL KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-miljo-fiske",
+   "tildelt": [
+    {
+     "id": "tl-miljo-fiske",
+     "tittel": "Miljø-, fiske- og kalkingstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "5c0da0e5-667d-4b35-891a-9467df1990c1",
+   "skjemanavn": "Søknad om støtte til utdanning",
+   "url": "https://dialog.midt-telemark.kommune.no/dialogue/MTK-23",
+   "kommune": "MIDT-TELEMARK KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-utdanningsstipend",
+   "tildelt": [
+    {
+     "id": "tl-utdanningsstipend",
+     "tittel": "Utdanningsstipend",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "5d2bc7ab-787f-4636-90e8-7e9a066b3bee",
+   "skjemanavn": "17. mai-tilskudd",
+   "url": "https://dialog.karmoy.kommune.no/dialogue/KAK-130",
+   "kommune": "KARMØY KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-arrangement",
+   "tildelt": [
+    {
+     "id": "tl-arrangement",
+     "tittel": "Arrangementstilskudd og underskuddsgaranti",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "705f027b-dff0-420f-b003-ef31c4c561b8",
+   "skjemanavn": "Tilskudd til innlevering av piggtråd",
+   "url": "https://dialog.gjovik.kommune.no/dialogue/GKO-96",
+   "kommune": "GJØVIK KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-andre-tilskudd",
+   "tildelt": [
+    {
+     "id": "tl-andre-tilskudd",
+     "tittel": "Andre lokale tilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "75b164e8-f1e5-4f10-844c-a11f3e7f5b01",
+   "skjemanavn": "Tilskudd og priser",
+   "url": "https://www.loten.kommune.no/kultur-og-aktivitet/tilskudd-og-priser/",
+   "kommune": "LØTEN KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-kulturpris",
+   "tildelt": [
+    {
+     "id": "tl-kulturpris",
+     "tittel": "Kulturpris og andre priser",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "7d73aa68-8927-4e65-a1ed-2c20a61c1245",
+   "skjemanavn": "Tilskudd til private veier",
+   "url": "https://dialog.hurdal.kommune.no/dialogue/HKO-61",
+   "kommune": "HURDAL KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-private-veier",
+   "tildelt": [
+    {
+     "id": "tl-private-veier",
+     "tittel": "Tilskudd til private veier og brøyting",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "84464df1-ab05-4707-869a-a4978bd7bf9a",
+   "skjemanavn": "Søknad om kompetansetilskudd – studier innen helse- og sosialfag 2026/2027",
+   "url": "https://dialog.nordreisa.kommune.no/dialogue/NOK-76",
+   "kommune": "NORDREISA KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-helse-velferd",
+   "tildelt": [
+    {
+     "id": "tl-helse-velferd",
+     "tittel": "Helse- og velferdstilskudd til frivillige",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "98c375c2-f239-4bc4-82b4-dd21ee272b8e",
+   "skjemanavn": "Folkehelse - Søknad om tilskudd",
+   "url": "https://skjema.no/vefsn/1824_5",
+   "kommune": "VEFSN KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-folkehelsemidler",
+   "tildelt": [
+    {
+     "id": "tl-folkehelsemidler",
+     "tittel": "Folkehelsemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "9c3827a7-9486-43b2-b2af-dcc8b966b8cf",
+   "skjemanavn": "Rapporteringsskjema - tilskudd til sosiale entreprenører",
+   "url": "https://dialog.skien.kommune.no/dialogue/SKK-28",
+   "kommune": "SKIEN KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-barn-unge",
+   "tildelt": [
+    {
+     "id": "tl-barn-unge",
+     "tittel": "Forebyggende og inkluderende tiltak for barn og unge",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "c767cb0c-2134-4158-9305-6fe6122180bb",
+   "skjemanavn": "Søknad om tilskudd til hjertestarter",
+   "url": "https://dialog.bjerkreim.kommune.no/dialogue/BKO-11",
+   "kommune": "BJERKREIM KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-beredskap",
+   "tildelt": [
+    {
+     "id": "tl-beredskap",
+     "tittel": "Beredskaps- og hjertestartertilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "d5bae4e0-2f3e-49ca-8e30-40f5c7245ee8",
+   "skjemanavn": "Næringsstøtte",
+   "url": "https://multiform.kf.no/cng/IndigoIKT/naringsstottesoknadforStange",
+   "kommune": "STANGE KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-naeringsfond",
+   "tildelt": [
+    {
+     "id": "tl-naeringsfond",
+     "tittel": "Næringsfond og næringstilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "d75266bc-466e-4b78-abb1-d86cf7a3c07f",
+   "skjemanavn": "Kultur- og frivillighetsmidler - driftstilskudd",
+   "url": "https://www.e-h.kommune.no/Handlers/Skjema.ashx?skjemaid=11&MId1=407",
+   "kommune": "EVJE OG HORNNES KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-kulturmidler",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "e5f20874-a96e-4c2c-ba34-365a2edc4505",
+   "skjemanavn": "Tilskot frå kontantkassa - søknad",
+   "url": "https://dialog.aukra.kommune.no/dialogue/AKO-47",
+   "kommune": "AUKRA KOMMUNE",
+   "klynge": "k:tilskudd-annet",
+   "regel": "tillegg:tl-fritidskasse",
+   "tildelt": [
+    {
+     "id": "tl-fritidskasse",
+     "tittel": "Fritidskasse og kontingentstøtte",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "416b4fff-8253-45ca-aae7-b1de39a732ff",
+   "skjemanavn": "Søknad om bruk av offentlig areal (Type A)",
+   "url": "https://dialog.flekkefjord.kommune.no/dialogue/FLK-47",
+   "kommune": "FLEKKEFJORD KOMMUNE",
+   "klynge": "k:torg-salgsplass",
+   "regel": "tillegg-klynge:k:torg-salgsplass",
+   "tildelt": [
+    {
+     "id": "tl-torg",
+     "tittel": "Salgsplass og torgplass",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "152946da-fef8-4ce4-8016-c87d8f37fe5b",
+   "skjemanavn": "Søknad om TT-kort",
+   "url": "https://dialog.vagan.kommune.no/dialogue/VKO-42",
+   "kommune": "VÅGAN KOMMUNE",
+   "klynge": "k:tt-kort",
+   "regel": "tillegg-klynge:k:tt-kort",
+   "tildelt": [
+    {
+     "id": "tl-tt-kort",
+     "tittel": "TT-kort (tilrettelagt transport)",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "bd96f6d3-5346-47c8-8a3d-a55dd54a8cf2",
+   "skjemanavn": "Gratis busskort for studenter som melder flytting til Grimstad kommune",
+   "url": "https://skjema.grimstad.kommune.no/skjema/GKO079/Gratis_busskort_for_studenter_som_melder_flytting_til_Grimstad_kommune",
+   "kommune": "GRIMSTAD KOMMUNE",
+   "klynge": "t:busskort-flytting-gratis-grimstad-melder-som-studente",
+   "regel": "tillegg:tl-rekruttering",
+   "tildelt": [
+    {
+     "id": "tl-rekruttering",
+     "tittel": "Rekrutterings- og bosettingsstipend",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "cf2f3b09-29f2-4f83-8473-c500441e3bde",
+   "skjemanavn": "Gratis busskort for studenter som melder flytting til Grimstad kommune",
+   "url": "https://dialog.grimstad.kommune.no/dialogue/GRK-46",
+   "kommune": "GRIMSTAD KOMMUNE",
+   "klynge": "t:busskort-flytting-gratis-grimstad-melder-som-studente",
+   "regel": "tillegg:tl-rekruttering",
+   "tildelt": [
+    {
+     "id": "tl-rekruttering",
+     "tittel": "Rekrutterings- og bosettingsstipend",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "0aebf977-b56d-4bba-aaf7-b22fd046ef8a",
+   "skjemanavn": "Søknad om digitaliseringsmidler",
+   "url": "https://skjema.no/malvik/000_19",
+   "kommune": "MALVIK KOMMUNE",
+   "klynge": "t:digitaliseringsmidle",
+   "regel": "tillegg:tl-digitalisering",
+   "tildelt": [
+    {
+     "id": "tl-digitalisering",
+     "tittel": "Digitaliserings- og kompetansemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "bbed4538-8dc3-4533-94de-357dd2c82e11",
+   "skjemanavn": "Søknad om digitaliseringsmidler",
+   "url": "https://dialog.gjesdal.kommune.no/dialogue/GJK-88",
+   "kommune": "GJESDAL KOMMUNE",
+   "klynge": "t:digitaliseringsmidle",
+   "regel": "tillegg:tl-digitalisering",
+   "tildelt": [
+    {
+     "id": "tl-digitalisering",
+     "tittel": "Digitaliserings- og kompetansemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "012b8e40-25e6-48b4-a79d-7025f47cb140",
+   "skjemanavn": "Folkehelsemidler - søknad",
+   "url": "https://skjema.no/stavanger/1103_39",
+   "kommune": "STAVANGER KOMMUNE",
+   "klynge": "t:folkehelsemidle",
+   "regel": "tillegg:tl-folkehelsemidler",
+   "tildelt": [
+    {
+     "id": "tl-folkehelsemidler",
+     "tittel": "Folkehelsemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "8f278be2-8b5f-43a8-8ed8-1d88b9d0f735",
+   "skjemanavn": "Søknad om folkehelsemidler",
+   "url": "https://dialog.sola.kommune.no/dialogue/SKO-107",
+   "kommune": "SOLA KOMMUNE",
+   "klynge": "t:folkehelsemidle",
+   "regel": "tillegg:tl-folkehelsemidler",
+   "tildelt": [
+    {
+     "id": "tl-folkehelsemidler",
+     "tittel": "Folkehelsemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "e433c774-cd2b-4ccf-88c1-3476a5e6c131",
+   "skjemanavn": "Folkehelsemidler - søknad",
+   "url": "https://dialog.nannestad.kommune.no/dialogue/NKO-67",
+   "kommune": "NANNESTAD KOMMUNE",
+   "klynge": "t:folkehelsemidle",
+   "regel": "tillegg:tl-folkehelsemidler",
+   "tildelt": [
+    {
+     "id": "tl-folkehelsemidler",
+     "tittel": "Folkehelsemidler",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "4459a22a-0078-49c3-a5b7-a543c81a8616",
+   "skjemanavn": "Skjema for utbetaling av skuddpremie (PDF, 107 kB)",
+   "url": "https://www.rodoy.kommune.no/_f/p2/i22375c61-cb98-48d4-af39-40effd199b62/skjema-for-utbetaling-av-skuddpremie.pdf",
+   "kommune": "RØDØY KOMMUNE",
+   "klynge": "t:skuddpremie-utbetaling",
+   "regel": "tillegg:tl-andre-tilskudd",
+   "tildelt": [
+    {
+     "id": "tl-andre-tilskudd",
+     "tittel": "Andre lokale tilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "96a5e0b2-c3f6-4f1e-99ef-a53899b1a0d2",
+   "skjemanavn": "Skjema for utbetaling av skuddpremie",
+   "url": "https://www.hamaroy.kommune.no/download/18.e6106cc19936f872c421bc3/1757594249817/Skuddpremie+Hamar%C3%B8y+kommune+skjema.pdf",
+   "kommune": "HAMARØY KOMMUNE",
+   "klynge": "t:skuddpremie-utbetaling",
+   "regel": "tillegg:tl-andre-tilskudd",
+   "tildelt": [
+    {
+     "id": "tl-andre-tilskudd",
+     "tittel": "Andre lokale tilskudd",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "6625a88e-3649-4ff8-84a5-d2ef81898d42",
+   "skjemanavn": "Søknad om tildeling av tomt",
+   "url": "https://dialog.stryn.kommune.no/dialogue/SKO-33",
+   "kommune": "STRYN KOMMUNE",
+   "klynge": "t:tildeling-tomt",
+   "regel": "tillegg-klynge:t:tildeling-tomt",
+   "tildelt": [
+    {
+     "id": "tl-tomt",
+     "tittel": "Tildeling av kommunal tomt",
+     "pliktart": "tillegg"
+    }
+   ]
+  },
+  {
+   "id": "b5302142-e641-4aed-bcd2-1489db222c2c",
+   "skjemanavn": "Søknad om treningstider",
+   "url": "https://dialog.stranda.kommune.no/dialogue/SKO-11",
+   "kommune": "STRANDA KOMMUNE",
+   "klynge": "t:treningstide",
+   "regel": "tillegg-klynge:t:treningstide",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "pliktart": "tillegg"
+    }
+   ]
+  }
+ ]
+}

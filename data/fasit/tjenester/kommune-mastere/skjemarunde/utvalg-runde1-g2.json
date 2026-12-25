@@ -1,0 +1,1277 @@
+{
+ "fro": 20261229,
+ "gruppe": "g2",
+ "n": 79,
+ "utvalg": [
+  {
+   "id": "e4a81d3a-daf2-4551-99f1-afd9ab53a069",
+   "skjemanavn": "Avlastning ved tyngende omsorgsoppgaver (KF-127)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=237&externalId=5538&languageCode=nb&auth=BANKID",
+   "kommune": "STORFJORD KOMMUNE",
+   "klynge": "k:avlastning",
+   "regel": "klynge:k:avlastning",
+   "tildelt": [
+    {
+     "id": "ho-avlastning",
+     "tittel": "Avlastning",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b889a3f0-1f41-4420-ae63-0a51db08d854",
+   "skjemanavn": "Bekymringsmelding voksne",
+   "url": "https://dialog.midt-telemark.kommune.no/dialogue/MTK-7",
+   "kommune": "MIDT-TELEMARK KOMMUNE",
+   "klynge": "k:barnevern-bekymring",
+   "regel": "klynge:k:barnevern-bekymring",
+   "tildelt": [
+    {
+     "id": "bv-undersokelse",
+     "tittel": "Bekymringsmelding og undersøkelse",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f3a5b57e-01bc-41d7-b827-9d5f1d8d8342",
+   "skjemanavn": "Meldeskjema bekymringsmelding til barnvernet",
+   "url": "https://aurland.kommune.no/artikkel/Barnevernet#bekymringsmelding_til_barnevernet",
+   "kommune": "AURLAND KOMMUNE",
+   "klynge": "k:barnevern-bekymring",
+   "regel": "klynge:k:barnevern-bekymring",
+   "tildelt": [
+    {
+     "id": "bv-undersokelse",
+     "tittel": "Bekymringsmelding og undersøkelse",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b787fc08-a048-4ecb-afa0-e19ac17145b9",
+   "skjemanavn": "Brukerstyrt personlig assistanse (BPA) - søknad",
+   "url": "https://skjema.no/hasvik/701198",
+   "kommune": "HASVIK KOMMUNE",
+   "klynge": "k:bpa",
+   "regel": "klynge:k:bpa",
+   "tildelt": [
+    {
+     "id": "ho-bpa",
+     "tittel": "Brukerstyrt personlig assistanse (BPA)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2df6efa9-51f7-496b-8613-cb4aae2280b8",
+   "skjemanavn": "Tilsynsrapport for barn i fosterhjem",
+   "url": "https://dialog.rauma.kommune.no/dialogue/RKO-16",
+   "kommune": "RAUMA KOMMUNE",
+   "klynge": "k:fosterhjem",
+   "regel": "klynge:k:fosterhjem",
+   "tildelt": [
+    {
+     "id": "bv-fosterhjem",
+     "tittel": "Fosterhjem: godkjenning, tilsyn og oppfølging",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0bda75a7-cd70-4471-b726-c030fad3d1df",
+   "skjemanavn": "Henvisning til ergoterapi - barn",
+   "url": "https://skjema.no/sarpsborg/3003_3107_165",
+   "kommune": "SARPSBORG KOMMUNE",
+   "klynge": "k:fysio-ergo-logoped",
+   "regel": "delt:k:fysio-ergo-logoped:2",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2d1a6d78-203d-455f-9c4d-22c1ee1068b9",
+   "skjemanavn": "Henvisning til fysio- og ergoterapitjenesten",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=4661&externalId=5634&languageCode=nb",
+   "kommune": "VARDØ KOMMUNE",
+   "klynge": "k:fysio-ergo-logoped",
+   "regel": "delt:k:fysio-ergo-logoped:0",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "45aa16cd-cf61-4513-93d3-bd1f0f2f3715",
+   "skjemanavn": "Vurdering av Fysio- og ergoterapitjenesten",
+   "url": "https://dialog.karmoy.kommune.no/dialogue/KAK-46",
+   "kommune": "KARMØY KOMMUNE",
+   "klynge": "k:fysio-ergo-logoped",
+   "regel": "delt:k:fysio-ergo-logoped:0",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6190d31c-ee7f-4f81-954d-7f40097d2484",
+   "skjemanavn": "Henvendelser til ergoterapi voksen, barn og syn-hørselkontakt",
+   "url": "https://dialog.grimstad.kommune.no/dialogue/GRK-98",
+   "kommune": "GRIMSTAD KOMMUNE",
+   "klynge": "k:fysio-ergo-logoped",
+   "regel": "delt:k:fysio-ergo-logoped:2",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "69ab3219-fb72-498e-8d4a-8898547e915e",
+   "skjemanavn": "Henvisningsskjema - Ergoterapi",
+   "url": "https://dialog.kautokeino.kommune.no/dialogue/KAU-20",
+   "kommune": "GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE",
+   "klynge": "k:fysio-ergo-logoped",
+   "regel": "delt:k:fysio-ergo-logoped:2",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8a3613f1-3fe9-4a81-b7f3-efdfe337bb74",
+   "skjemanavn": "Søknad om fysio/ergoterapi",
+   "url": "https://dialog.bjornafjorden.kommune.no/dialogue/BFK-93",
+   "kommune": "BJØRNAFJORDEN KOMMUNE",
+   "klynge": "k:fysio-ergo-logoped",
+   "regel": "delt:k:fysio-ergo-logoped:0",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "dbb4ae20-8e0a-4930-aba0-731993b4ccbe",
+   "skjemanavn": "Henvisning Fysioterapi barn og unge.pdf pdf, 67 kB, åpnes i nytt vindu.",
+   "url": "https://www.fauske.kommune.no/download/18.a7711141976258400612eb3/1749633880313/Henvisning%20Fysioterapi%20barn%20og%20unge.pdf",
+   "kommune": "FAUSKE KOMMUNE",
+   "klynge": "k:fysio-ergo-logoped",
+   "regel": "delt:k:fysio-ergo-logoped:1",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "fc690e46-4fba-4ae8-9187-5976ef2e2a19",
+   "skjemanavn": "Henvisning til fysio- og ergoterapi 0 til 18 år",
+   "url": "https://dialog.gjovik.kommune.no/dialogue/GKO-108",
+   "kommune": "GJØVIK KOMMUNE",
+   "klynge": "k:fysio-ergo-logoped",
+   "regel": "delt:k:fysio-ergo-logoped:0",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "060efe41-c668-4184-b008-e6a64ae55ac8",
+   "skjemanavn": "Søknadskjema Helse og omsorgstjenester (PDF) (DOCX, 38 kB)",
+   "url": "https://www.gjemnes.kommune.no/_f/p1/id0dee7e1-d1e3-4f14-9827-22a768c08895/soknad-om-helse-og-omsorgstjenester-oppdatert-21012025.docx",
+   "kommune": "GJEMNES KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "10d41855-e5e9-4d63-8e47-4d4c2bb03dcf",
+   "skjemanavn": "Helse og omsorg, Søknad om støtte til utdanning",
+   "url": "https://dialog.nordre-land.kommune.no/dialogue/NLK-67",
+   "kommune": "NORDRE LAND KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2d1a6284-8aaa-4e73-9c75-1c7f1c715fec",
+   "skjemanavn": "Søknad om helse og omsorgstjenester",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=4497&externalId=1853",
+   "kommune": "EVENES KOMMUNE / EVENÁSSI SUOHKAN",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2f1971d1-6c5d-46e4-9aee-545b11869e5e",
+   "skjemanavn": "Helse- og omsorgstjenester – søknad",
+   "url": "https://skjema.kautokeino.kommune.no/skjema/KAU061/Helse_og_omsorgstjenester__sknad",
+   "kommune": "GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2fad8049-f758-43fb-8829-a4c7b01ca131",
+   "skjemanavn": "Søknad om helse- og omsorgstjenester - Psykiske helseutfordringer og/eller rusutfordringer for voksne",
+   "url": "https://dialog.sandnes.kommune.no/dialogue/SAK-123",
+   "kommune": "SANDNES KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:0",
+   "tildelt": [
+    {
+     "id": "ho-psykisk-rus",
+     "tittel": "Psykiske helse- og rustjenester",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "37cc9dd0-3dac-4aaa-85f9-53043a979547",
+   "skjemanavn": "Søknad om helse og omsorgstjenester",
+   "url": "https://dialog.elverum.kommune.no/dialogue/EK-12",
+   "kommune": "ELVERUM KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "505b6cad-8764-44a2-acf9-533710d0a494",
+   "skjemanavn": "Helse- og omsorgstjenester - søknad",
+   "url": "https://skjema.no/rennebu/701195",
+   "kommune": "RENNEBU KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b3679fde-790c-4814-94e0-e34486ba20da",
+   "skjemanavn": "Søknad om helse- og omsorgstjenester",
+   "url": "https://skjema.no/nordrefollo/NFK027",
+   "kommune": "NORDRE FOLLO KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b676495f-1d56-4aa7-80a4-554e578a542d",
+   "skjemanavn": "Søknad om helse- og omsorgstjenester",
+   "url": "https://dialog.gamvik.kommune.no/dialogue/GK-14",
+   "kommune": "GAMVIK KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d5ced627-5f27-4632-8750-cfced377dec3",
+   "skjemanavn": "Søknad om helse- og omsorgstjenester",
+   "url": "https://dialog.bjerkreim.kommune.no/dialogue/BKO-52",
+   "kommune": "BJERKREIM KOMMUNE",
+   "klynge": "k:helse-omsorgstjenester",
+   "regel": "delt:k:helse-omsorgstjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0b1d74ff-ad2b-4b06-a835-4fd1c6eebcf6",
+   "skjemanavn": "Helsestasjon - Helsepplysningar frå heimen (KF-824-FK)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6110&externalId=4640&languageCode=nn",
+   "kommune": "SOGNDAL KOMMUNE",
+   "klynge": "k:helsestasjon",
+   "regel": "delt:k:helsestasjon:2",
+   "tildelt": [
+    {
+     "id": "ho-helsestasjon",
+     "tittel": "Helsestasjonstjeneste 0–5 år",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "246ea3e8-c0fd-4b9a-80ec-b360db74ac1a",
+   "skjemanavn": "Påmelding til COS-P kurs - helsestasjonen",
+   "url": "https://dialog.gjesdal.kommune.no/dialogue/GJK-113",
+   "kommune": "GJESDAL KOMMUNE",
+   "klynge": "k:helsestasjon",
+   "regel": "delt:k:helsestasjon:2",
+   "tildelt": [
+    {
+     "id": "ho-helsestasjon",
+     "tittel": "Helsestasjonstjeneste 0–5 år",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "36ea3a1e-db9f-4d47-9b58-a2e0119aee65",
+   "skjemanavn": "Kanseller time for vaksine mot covid-19",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK563/Kanseller_time_for_vaksine_mot_covid19",
+   "kommune": "BÆRUM KOMMUNE",
+   "klynge": "k:helsestasjon",
+   "regel": "delt:k:helsestasjon:0",
+   "tildelt": [
+    {
+     "id": "ho-vaksine",
+     "tittel": "Vaksinasjon i nasjonalt program",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6620b229-bd0c-42d1-8255-999115c9c7fb",
+   "skjemanavn": "Helseopplysingsskjema - helsestasjonen",
+   "url": "https://dialog.luster.kommune.no/dialogue/LKO-90",
+   "kommune": "LUSTER KOMMUNE",
+   "klynge": "k:helsestasjon",
+   "regel": "delt:k:helsestasjon:2",
+   "tildelt": [
+    {
+     "id": "ho-helsestasjon",
+     "tittel": "Helsestasjonstjeneste 0–5 år",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6b06c014-91d5-4324-903c-5544c2692ea8",
+   "skjemanavn": "Timebestilling vaksine mot Covid 19",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK559/Timebestilling_vaksine_mot_Covid_19",
+   "kommune": "BÆRUM KOMMUNE",
+   "klynge": "k:helsestasjon",
+   "regel": "delt:k:helsestasjon:0",
+   "tildelt": [
+    {
+     "id": "ho-vaksine",
+     "tittel": "Vaksinasjon i nasjonalt program",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "912044c2-219f-4be6-ae67-374c358f54ea",
+   "skjemanavn": "Min jordmor - søke om å bli med i prosjektet",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6462&externalid=3301",
+   "kommune": "DRAMMEN KOMMUNE",
+   "klynge": "k:helsestasjon",
+   "regel": "delt:k:helsestasjon:1",
+   "tildelt": [
+    {
+     "id": "ho-svangerskap",
+     "tittel": "Svangerskaps- og barselomsorg (jordmor)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bdff4ca5-5b83-40c5-9619-1ac329901506",
+   "skjemanavn": "Svangerskapskontroll",
+   "url": "https://dialog.bjornafjorden.kommune.no/dialogue/BFK-105",
+   "kommune": "BJØRNAFJORDEN KOMMUNE",
+   "klynge": "k:helsestasjon",
+   "regel": "delt:k:helsestasjon:1",
+   "tildelt": [
+    {
+     "id": "ho-svangerskap",
+     "tittel": "Svangerskaps- og barselomsorg (jordmor)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ed0cf5f0-8d8e-40b9-8aef-41ddb94f0697",
+   "skjemanavn": "Samtykke til covid-19 vaksine",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK562/Samtykke_til_covid19_vaksine",
+   "kommune": "BÆRUM KOMMUNE",
+   "klynge": "k:helsestasjon",
+   "regel": "delt:k:helsestasjon:0",
+   "tildelt": [
+    {
+     "id": "ho-vaksine",
+     "tittel": "Vaksinasjon i nasjonalt program",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "20dfffd1-38d3-4b7b-b0d7-85285e824942",
+   "skjemanavn": "Bestilling - matombringing (KF-227) Lenke til et annet nettsted.",
+   "url": "http://skjema.kf.no/more/wizard/wizard.jsp?wizardid=585&ouref=1820",
+   "kommune": "ALSTAHAUG KOMMUNE",
+   "klynge": "k:hjemmetjenester",
+   "regel": "delt:k:hjemmetjenester:2",
+   "tildelt": [
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "4fca70d6-6573-4411-b005-3382a8dc744a",
+   "skjemanavn": "Matombringing (KF-135)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=236&externalId=5538&languageCode=nb",
+   "kommune": "STORFJORD KOMMUNE",
+   "klynge": "k:hjemmetjenester",
+   "regel": "delt:k:hjemmetjenester:2",
+   "tildelt": [
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "65a7369e-7dad-41e6-b861-f956e525a9cd",
+   "skjemanavn": "Melding om bytte til privat leverandør av praktisk bistand",
+   "url": "https://skjema.sandefjord.kommune.no/skjema/SAN236/Melding_om_bytte_til_privat_leverandr_av_praktisk_bistand",
+   "kommune": "SANDEFJORD KOMMUNE",
+   "klynge": "k:hjemmetjenester",
+   "regel": "delt:k:hjemmetjenester:2",
+   "tildelt": [
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "87326cb6-1702-4a00-805c-2cc43cfec1a0",
+   "skjemanavn": "Fullmakt i forbindelse med søknad om hjelpemidler",
+   "url": "https://dialog.sandnes.kommune.no/dialogue/SAK-72",
+   "kommune": "SANDNES KOMMUNE",
+   "klynge": "k:hjemmetjenester",
+   "regel": "delt:k:hjemmetjenester:0",
+   "tildelt": [
+    {
+     "id": "ho-hjelpemidler",
+     "tittel": "Korttidsutlån av tekniske hjelpemidler",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b12c5887-69bf-4996-9a1e-be54e7ff3216",
+   "skjemanavn": "Henvisning til hverdagsrehabilitering, ergoterapi og fysioterapi",
+   "url": "https://skjema.bodo.kommune.no/skjema/BKO292/Henvisning_til_hverdagsrehabilitering_ergoterapi_og_fysioterapi",
+   "kommune": "BODØ KOMMUNE",
+   "klynge": "k:hjemmetjenester",
+   "regel": "delt:k:hjemmetjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b78f2e15-b68a-4602-b717-2aabc9cb3f9c",
+   "skjemanavn": "Omsorgs- og hjemmetjenester - søknad",
+   "url": "https://skjema.no/loppa/701195_2",
+   "kommune": "LOPPA KOMMUNE",
+   "klynge": "k:hjemmetjenester",
+   "regel": "delt:k:hjemmetjenester:3",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bcc4fce3-c6bd-47ae-b537-b67c50a9e851",
+   "skjemanavn": "Søknad om fysisk tilrettelegging og tekniske hjelpemidler",
+   "url": "https://multiform.kf.no/cng/IndigoIKT/fysiskTilretteleggelseStange",
+   "kommune": "STANGE KOMMUNE",
+   "klynge": "k:hjemmetjenester",
+   "regel": "delt:k:hjemmetjenester:0",
+   "tildelt": [
+    {
+     "id": "ho-hjelpemidler",
+     "tittel": "Korttidsutlån av tekniske hjelpemidler",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d172bccf-1f5b-4c9b-8175-c9093727c2e7",
+   "skjemanavn": "Tverrfaglig rehabilitering - søknad om",
+   "url": "https://skjema.no/fredrikstad/3107_163",
+   "kommune": "FREDRIKSTAD KOMMUNE",
+   "klynge": "k:hjemmetjenester",
+   "regel": "delt:k:hjemmetjenester:1",
+   "tildelt": [
+    {
+     "id": "ho-rehab",
+     "tittel": "Habilitering og rehabilitering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0158bc51-0625-46e7-bc23-245105ba05eb",
+   "skjemanavn": "Søknad om individuell plan (KF-665-FK)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5890&externalId=4640&languageCode=nn&auth=KFPORTEN",
+   "kommune": "SOGNDAL KOMMUNE",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "delt:k:individuell-plan-koordinator:2",
+   "tildelt": [
+    {
+     "id": "ho-ip",
+     "tittel": "Individuell plan",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "247d6a80-3f39-4217-a434-d88f39e75faf",
+   "skjemanavn": "Søknadsskjema for barnekoordinator, koordinator og individuelle planer",
+   "url": "https://www.kvafjord.kommune.no/download/18.628541b919d9a49ccc2a645/1777278992845/S%C3%B8knad%20om%20barnekoordinator%20koordinator%20og%20Individuelle%20plan.docx",
+   "kommune": "KVÆFJORD KOMMUNE",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "delt:k:individuell-plan-koordinator:0+1+2",
+   "tildelt": [
+    {
+     "id": "ho-barnekoordinator",
+     "tittel": "Barnekoordinator",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-koordinator",
+     "tittel": "Koordinator",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-ip",
+     "tittel": "Individuell plan",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "622d376b-e4ea-4bc4-8c6e-3431d5a1b807",
+   "skjemanavn": "Melding om behov for individuell plan og koordinator, eller barnekoordinator",
+   "url": "https://dialog.ulvik.kommune.no/dialogue/UKO-63",
+   "kommune": "ULVIK HERAD",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "delt:k:individuell-plan-koordinator:0+1+2",
+   "tildelt": [
+    {
+     "id": "ho-barnekoordinator",
+     "tittel": "Barnekoordinator",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-koordinator",
+     "tittel": "Koordinator",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-ip",
+     "tittel": "Individuell plan",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "68411b5c-1877-4968-abfe-cbb17295dbe0",
+   "skjemanavn": "Bytte av koordinator",
+   "url": "https://dialog.stad.kommune.no/dialogue/SKO-92",
+   "kommune": "STAD KOMMUNE",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "delt:k:individuell-plan-koordinator:1",
+   "tildelt": [
+    {
+     "id": "ho-koordinator",
+     "tittel": "Koordinator",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a95930be-e64a-4fb9-ab71-2224bb0c19c6",
+   "skjemanavn": "Søknad om individuell plan/barnekoordinator og koordinerende enhet",
+   "url": "https://dialog.steinkjer.kommune.no/dialogue/STK-37",
+   "kommune": "STEINKJER KOMMUNE",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "delt:k:individuell-plan-koordinator:0+2",
+   "tildelt": [
+    {
+     "id": "ho-barnekoordinator",
+     "tittel": "Barnekoordinator",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-ip",
+     "tittel": "Individuell plan",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "aa9b3082-6cbb-4a25-8de0-e6834e0024f6",
+   "skjemanavn": "Henvisning om barnekoordinator/ koordinator",
+   "url": "https://skjema.bodo.kommune.no/skjema/BKO281/Henvisning_om_barnekoordinator_koordinator",
+   "kommune": "BODØ KOMMUNE",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "delt:k:individuell-plan-koordinator:0+1",
+   "tildelt": [
+    {
+     "id": "ho-barnekoordinator",
+     "tittel": "Barnekoordinator",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-koordinator",
+     "tittel": "Koordinator",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ed3dccbc-777b-446b-8df4-f21e0d1d1d01",
+   "skjemanavn": "Individuell plan og/eller brukarkoordinator - søknad",
+   "url": "https://skjema.ardal.kommune.no/skjema/AK047/Individuell_plan_ogeller_brukarkoordinator__sknad",
+   "kommune": "ÅRDAL KOMMUNE",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "delt:k:individuell-plan-koordinator:1+2",
+   "tildelt": [
+    {
+     "id": "ho-koordinator",
+     "tittel": "Koordinator",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "ho-ip",
+     "tittel": "Individuell plan",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "facf580e-ae53-476c-bb0a-912d816a0372",
+   "skjemanavn": "Henvendelse om barnekoordinator",
+   "url": "https://skjema.no/senja/Barnekoordinator",
+   "kommune": "SENJA KOMMUNE",
+   "klynge": "k:individuell-plan-koordinator",
+   "regel": "delt:k:individuell-plan-koordinator:0",
+   "tildelt": [
+    {
+     "id": "ho-barnekoordinator",
+     "tittel": "Barnekoordinator",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "cb42161b-6bc5-4677-b277-3f10d0b002af",
+   "skjemanavn": "Søke om deltagelse i introduksjonsprogram",
+   "url": "https://dialog.nes.kommune.no/dialogue/NKO-137",
+   "kommune": "NES KOMMUNE",
+   "klynge": "k:introduksjonsprogram",
+   "regel": "klynge:k:introduksjonsprogram",
+   "tildelt": [
+    {
+     "id": "int-intro",
+     "tittel": "Introduksjonsprogram",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "1652ec03-cb01-4508-871f-a284fad97eda",
+   "skjemanavn": "Kjøp av bolig i forbindelse med GammelHeim-prosjektet - Søknad (5055)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6515&externalId=5055&languageCode=nb",
+   "kommune": "HEIM KOMMUNE",
+   "klynge": "k:kommunal-bolig",
+   "regel": "klynge:k:kommunal-bolig",
+   "tildelt": [
+    {
+     "id": "bolig-bistand",
+     "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "92cd2a38-7d21-4338-916f-9c7eb493a5f9",
+   "skjemanavn": "Kommunal bolig - leie (KF-138)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=231&externalId=1867&languageCode=nb",
+   "kommune": "BØ KOMMUNE",
+   "klynge": "k:kommunal-bolig",
+   "regel": "klynge:k:kommunal-bolig",
+   "tildelt": [
+    {
+     "id": "bolig-bistand",
+     "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bef45cd7-86f0-453b-9f3c-d07af1a167f1",
+   "skjemanavn": "Oppsigelse av kommunal bolig",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0056/Oppsigelse_av_kommunal_bolig",
+   "kommune": "ÅLESUND KOMMUNE",
+   "klynge": "k:kommunal-bolig",
+   "regel": "klynge:k:kommunal-bolig",
+   "tildelt": [
+    {
+     "id": "bolig-bistand",
+     "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d8cb83af-29de-4262-b453-08c78dd643d3",
+   "skjemanavn": "Kommunal bolig - søknad",
+   "url": "https://skjema.no/meloy/700251",
+   "kommune": "MELØY KOMMUNE",
+   "klynge": "k:kommunal-bolig",
+   "regel": "klynge:k:kommunal-bolig",
+   "tildelt": [
+    {
+     "id": "bolig-bistand",
+     "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f84cbce3-67a7-44ee-bc1e-0c13cedca8c1",
+   "skjemanavn": "Bolig - Søknad om leie av kommunal bolig/leilighet",
+   "url": "https://www.flatanger.kommune.no/download/18.33a2660519545e0ea91391b3/1741780913736/S%C3%B8knad%20om%20leie%20av%20kommunal%20bolig.pdf",
+   "kommune": "FLATANGER KOMMUNE",
+   "klynge": "k:kommunal-bolig",
+   "regel": "klynge:k:kommunal-bolig",
+   "tildelt": [
+    {
+     "id": "bolig-bistand",
+     "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "032acdfd-a196-499d-82d1-bb7b378aece3",
+   "skjemanavn": "Tilbakemelding til Drammen legevakt",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6524&externalid=3301",
+   "kommune": "DRAMMEN KOMMUNE",
+   "klynge": "k:legevakt-lege",
+   "regel": "delt:k:legevakt-lege:1",
+   "tildelt": [
+    {
+     "id": "ho-legevakt",
+     "tittel": "Legevakt",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "1379fd5b-0d29-4f59-82e6-9f7adb02a82d",
+   "skjemanavn": "Tilbakemelding, klage eller ønsket vurdering - Legevakt (skjema.kf.no)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6659&externalid=1505",
+   "kommune": "KRISTIANSUND KOMMUNE",
+   "klynge": "k:legevakt-lege",
+   "regel": "delt:k:legevakt-lege:1",
+   "tildelt": [
+    {
+     "id": "ho-legevakt",
+     "tittel": "Legevakt",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6232e299-f5e1-424f-a391-8902c96a7bb9",
+   "skjemanavn": "Tilbakemelding om fastlege - ettersende sensitiv informasjon",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6491&externalid=3301",
+   "kommune": "DRAMMEN KOMMUNE",
+   "klynge": "k:legevakt-lege",
+   "regel": "delt:k:legevakt-lege:0",
+   "tildelt": [
+    {
+     "id": "ho-fastlege",
+     "tittel": "Fastlegeordning",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "9b390025-6d7c-46fc-8152-795d2b487d39",
+   "skjemanavn": "Tilbakemelding om fastlege",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6415&externalid=3301",
+   "kommune": "DRAMMEN KOMMUNE",
+   "klynge": "k:legevakt-lege",
+   "regel": "delt:k:legevakt-lege:0",
+   "tildelt": [
+    {
+     "id": "ho-fastlege",
+     "tittel": "Fastlegeordning",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c1637f85-86ee-438b-a278-be0cbc7846ab",
+   "skjemanavn": "Voksenopplæring - Søknad om opplæring i norsk og samfunnskunnskap for voksne innvandrere - påmelding",
+   "url": "https://dialog.modum.kommune.no/dialogue/MKO-48",
+   "kommune": "MODUM KOMMUNE",
+   "klynge": "k:norsk-samfunnskunnskap",
+   "regel": "klynge:k:norsk-samfunnskunnskap",
+   "tildelt": [
+    {
+     "id": "int-norsk",
+     "tittel": "Opplæring i norsk og samfunnskunnskap",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c5cece78-d889-4a11-bac9-4c57da0abb24",
+   "skjemanavn": "Søknad om opplæring i norsk og / eller samfunnskunnskap",
+   "url": "https://dialog.gloppen.kommune.no/dialogue/GKO-70",
+   "kommune": "GLOPPEN KOMMUNE",
+   "klynge": "k:norsk-samfunnskunnskap",
+   "regel": "klynge:k:norsk-samfunnskunnskap",
+   "tildelt": [
+    {
+     "id": "int-norsk",
+     "tittel": "Opplæring i norsk og samfunnskunnskap",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8f6cf94a-1c2d-43cb-8a39-ba8f7e496606",
+   "skjemanavn": "Norskopplæring - fritak fra plikt til opplæring i norsk og samfunnskunnskap - søknad",
+   "url": "https://skjema.no/meloy/701648",
+   "kommune": "MELØY KOMMUNE",
+   "klynge": "k:norsk-samfunnskunnskap-fritak",
+   "regel": "klynge:k:norsk-samfunnskunnskap-fritak",
+   "tildelt": [
+    {
+     "id": "int-fritak",
+     "tittel": "Fritak fra opplæring i norsk og samfunnskunnskap",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "4f91ecc9-0e8d-4354-9c22-047d832a894f",
+   "skjemanavn": "Økonomisk stønad - søknad",
+   "url": "https://dialog.vik.kommune.no/dialogue/VKO-37",
+   "kommune": "VIK KOMMUNE",
+   "klynge": "k:okonomisk-sosialhjelp",
+   "regel": "klynge:k:okonomisk-sosialhjelp",
+   "tildelt": [
+    {
+     "id": "sos-okonomisk",
+     "tittel": "Økonomisk stønad (sosialhjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2d1a94f0-91f9-4a8e-8e62-f295b9d48fe3",
+   "skjemanavn": "Søknad om omsorgsbolig",
+   "url": "https://dialog.faerder.kommune.no/dialogue/FKO-55",
+   "kommune": "FÆRDER KOMMUNE",
+   "klynge": "k:omsorgsbolig",
+   "regel": "klynge:k:omsorgsbolig",
+   "tildelt": [
+    {
+     "id": "ho-omsorgsbolig",
+     "tittel": "Omsorgsbolig",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "fb147260-e7c6-4d78-8298-2e3b52c5d25e",
+   "skjemanavn": "Søknad om avlastning, personleg assistanse og omsorgsstønad",
+   "url": "https://dialog.gloppen.kommune.no/dialogue/GKO-27",
+   "kommune": "GLOPPEN KOMMUNE",
+   "klynge": "k:omsorgsstonad",
+   "regel": "klynge:k:omsorgsstonad",
+   "tildelt": [
+    {
+     "id": "ho-omsorgsstonad",
+     "tittel": "Omsorgsstønad",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "fe70beb2-9903-4eb5-b4e2-2e592a9af653",
+   "skjemanavn": "Henvendelsesskjema - rask psykisk helsehjelp",
+   "url": "https://dialog.modum.kommune.no/dialogue/MKO-94",
+   "kommune": "MODUM KOMMUNE",
+   "klynge": "k:psykisk-helse-rus",
+   "regel": "klynge:k:psykisk-helse-rus",
+   "tildelt": [
+    {
+     "id": "ho-psykisk-rus",
+     "tittel": "Psykiske helse- og rustjenester",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "038797d7-2c75-4892-aae5-7ace006f3b5e",
+   "skjemanavn": "Startlån og tilskudd",
+   "url": "https://www.storfjord.kommune.no/startlaan-og-tilskudd.575587.no.html",
+   "kommune": "STORFJORD KOMMUNE",
+   "klynge": "k:startlan",
+   "regel": "klynge:k:startlan",
+   "tildelt": [
+    {
+     "id": "bolig-startlan",
+     "tittel": "Startlån",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "4b4f4671-11d6-488a-a1df-9d71767870c1",
+   "skjemanavn": "Eg melder meg som støttekontakt",
+   "url": "https://dialog.stryn.kommune.no/dialogue/SKO-36",
+   "kommune": "STRYN KOMMUNE",
+   "klynge": "k:stottekontakt",
+   "regel": "klynge:k:stottekontakt",
+   "tildelt": [
+    {
+     "id": "ho-stottekontakt",
+     "tittel": "Støttekontakt",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "055eaadc-ae0b-4a11-aa41-39982f0d363a",
+   "skjemanavn": "Kartleggingsskjema institusjonsplass",
+   "url": "https://skjema.stjordal.kommune.no/skjema/STJ308/Kartleggingsskjema_institusjonsplass",
+   "kommune": "STJØRDAL KOMMUNE",
+   "klynge": "k:sykehjem",
+   "regel": "delt:k:sykehjem:0",
+   "tildelt": [
+    {
+     "id": "ho-langtid",
+     "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "296a04ee-e90d-4915-ac0a-ef1f681b1e19",
+   "skjemanavn": "Søknad om fradrag for boutgifter i egenbetaling for institusjonsplass",
+   "url": "https://dialog.harstad.kommune.no/dialogue/HKO-36",
+   "kommune": "HARSTAD KOMMUNE / HÁRSTTÁID SUOHKAN",
+   "klynge": "k:sykehjem",
+   "regel": "delt:k:sykehjem:0",
+   "tildelt": [
+    {
+     "id": "ho-langtid",
+     "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a51c066a-3446-4041-991d-1d1a26dea525",
+   "skjemanavn": "Søknad om heldøgns omsorgsbolig",
+   "url": "https://skjema.birkenes.kommune.no/skjema/BIR0062/Sknad_om_heldgns_omsorgsbolig",
+   "kommune": "BIRKENES KOMMUNE",
+   "klynge": "k:sykehjem",
+   "regel": "delt:k:sykehjem:0",
+   "tildelt": [
+    {
+     "id": "ho-langtid",
+     "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ee6d25c5-4c51-42d6-82e4-3cc90e51dc35",
+   "skjemanavn": "Svar på tilbod om bustad/langtidsopphald",
+   "url": "https://dialog.stad.kommune.no/dialogue/SKO-6",
+   "kommune": "STAD KOMMUNE",
+   "klynge": "k:sykehjem",
+   "regel": "delt:k:sykehjem:0",
+   "tildelt": [
+    {
+     "id": "ho-langtid",
+     "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f8e44a30-fb89-4b8f-9a98-87752c71228d",
+   "skjemanavn": "Tilskudd til utredning og prosjektering av bolig - søknad",
+   "url": "https://skjema.no/fitjar/700322",
+   "kommune": "FITJAR KOMMUNE",
+   "klynge": "k:tilskudd-bolig",
+   "regel": "klynge:k:tilskudd-bolig",
+   "tildelt": [
+    {
+     "id": "bolig-tilskudd",
+     "tittel": "Tilskudd til etablering og tilpasning av bolig",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "79ef7164-c5f3-44d3-95a2-4de1eac640fb",
+   "skjemanavn": "Trygghetsalarm - søknad",
+   "url": "https://skjema.no/rennebu/700247",
+   "kommune": "RENNEBU KOMMUNE",
+   "klynge": "k:trygghetsalarm",
+   "regel": "klynge:k:trygghetsalarm",
+   "tildelt": [
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8876ecc0-90ba-4376-bfb3-167efb73d0eb",
+   "skjemanavn": "Egenbetaling - oppgave over inntektsforhold",
+   "url": "https://skjema.no/rennebu/701172",
+   "kommune": "RENNEBU KOMMUNE",
+   "klynge": "t:egenbetaling-inntektsforhold-oppgave-over",
+   "regel": "klynge:t:egenbetaling-inntektsforhold-oppgave-over",
+   "tildelt": [
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "888f4a2f-47d3-4875-b897-3cc5020ef9b1",
+   "skjemanavn": "Egenmelding ved fravær fra kvalifiseringsprogram",
+   "url": "https://dialog.larvik.kommune.no/dialogue/LKO-111",
+   "kommune": "LARVIK KOMMUNE",
+   "klynge": "t:egenmelding-fravaer-kvalifiseringsprogram",
+   "regel": "klynge:t:egenmelding-fravaer-kvalifiseringsprogram",
+   "tildelt": [
+    {
+     "id": "sos-kvp",
+     "tittel": "Kvalifiseringsprogram",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f058961e-a8b1-42cc-8a40-f95ea5309c3d",
+   "skjemanavn": "Eigenbetaling - Oppgåve over inntekstforhold",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL019/Eigenbetaling__Oppgve_over_inntekstforhold",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "t:eigenbetaling-inntekstforhold-oppgave-over",
+   "regel": "klynge:t:eigenbetaling-inntekstforhold-oppgave-over",
+   "tildelt": [
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "be4d6a41-3157-4233-86b8-8d16185b8778",
+   "skjemanavn": "Eigenbetaling - Oppgåve over inntektsforhold",
+   "url": "https://dialog.vanylven.kommune.no/dialogue/VKO-50",
+   "kommune": "VANYLVEN KOMMUNE",
+   "klynge": "t:eigenbetaling-inntektsforhold-oppgave-over",
+   "regel": "klynge:t:eigenbetaling-inntektsforhold-oppgave-over",
+   "tildelt": [
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ccea7bd0-1aa2-4020-a330-371b58ceef00",
+   "skjemanavn": "Melding til koordinerande eining",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL205/Melding_til_koordinerande_eining",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "t:eining-koordinerande",
+   "regel": "klynge:t:eining-koordinerande",
+   "tildelt": [
+    {
+     "id": "ho-ip",
+     "tittel": "Individuell plan",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "90ed31ae-6485-4881-8701-b9e597f82867",
+   "skjemanavn": "Søknad om lån fra Husbanken",
+   "url": "https://www.strand.kommune.no/handlers/skjema.ashx?skjemaid=203&MId1=4560",
+   "kommune": "STRAND KOMMUNE",
+   "klynge": "t:husbanken-lan",
+   "regel": "klynge:t:husbanken-lan",
+   "tildelt": [
+    {
+     "id": "bolig-startlan",
+     "tittel": "Startlån",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "80496d2f-3313-4ecf-8849-3534e87a79f7",
+   "skjemanavn": "Søknad om kvalifiseringsprogram",
+   "url": "https://dialog.larvik.kommune.no/dialogue/LKO-110",
+   "kommune": "LARVIK KOMMUNE",
+   "klynge": "t:kvalifiseringsprogram",
+   "regel": "klynge:t:kvalifiseringsprogram",
+   "tildelt": [
+    {
+     "id": "sos-kvp",
+     "tittel": "Kvalifiseringsprogram",
+     "pliktart": "plikt"
+    }
+   ]
+  }
+ ]
+}

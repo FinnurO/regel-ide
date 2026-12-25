@@ -1,0 +1,72 @@
+{
+ "beskrivelse": "Uavhengig måling av skjemakoblingen etter skjemarunden. Enkelt tilfeldig utvalg blant alle tildelte skjema; to nye juristagenter (C1, C2) som ikke hadde sett skjemarunden, rettelsene eller tidligere målinger. Riktig = begge sier riktig; usikker teller som feil.",
+ "fro": 20261230,
+ "populasjon": 10181,
+ "begge": {
+  "riktige": 115,
+  "n": 120,
+  "presisjon": 0.958,
+  "wilson95": [
+   0.906,
+   0.982
+  ],
+  "over_terskel": true
+ },
+ "c1": {
+  "riktige": 119,
+  "n": 120,
+  "presisjon": 0.992,
+  "wilson95": [
+   0.954,
+   0.999
+  ],
+  "over_terskel": true
+ },
+ "c2": {
+  "riktige": 115,
+  "n": 120,
+  "presisjon": 0.958,
+  "wilson95": [
+   0.906,
+   0.982
+  ],
+  "over_terskel": true
+ },
+ "ikke_riktig": [
+  {
+   "id": "2058644e-02d3-411e-85cb-708c5ff14a0f",
+   "skjemanavn": "Plan for varsling og sikring av vegarbeid",
+   "c1": "riktig",
+   "c2": "feil",
+   "begrunnelse": "Plan for varsling og sikring av vegarbeid (arbeidsvarslingsplan) godkjennes av vegmyndigheten etter skiltforskriften/vegtrafikkloven og gjelder alt arbeid på veg, ikke bare graving; det er en annen myndighetsrolle enn gravetillatelse etter veglova § 32. Siden kunne ikke leses (tom)."
+  },
+  {
+   "id": "29f91a92-daeb-42a8-8227-3966c3c233af",
+   "skjemanavn": "Registrering av vassmålar",
+   "c1": "riktig",
+   "c2": "feil",
+   "begrunnelse": "Registrering av vannmåler gjelder forbruksmåling og gebyrgrunnlag (abonnement/vanngebyr), ikke selve tilknytningen. Burde vært en gebyr-/abonnementstjeneste for vann og avløp hvis den finnes. Siden kunne ikke leses (ugyldig URL)."
+  },
+  {
+   "id": "a78cff04-76eb-4ce4-82eb-7067fcdfa5c4",
+   "skjemanavn": "Registrering av vannmåler",
+   "c1": "riktig",
+   "c2": "feil",
+   "begrunnelse": "Registrering av vannmåler gjelder forbruksmåling og gebyrgrunnlag, ikke tilknytning til kommunalt vann og avløp. Burde vært en gebyr-/abonnementstjeneste hvis den finnes."
+  },
+  {
+   "id": "c542804c-3a84-4508-9483-4b6dc2d6894a",
+   "skjemanavn": "Vannmåler Synnfjellet - ferdigstilling installasjon",
+   "c1": "riktig",
+   "c2": "usikker",
+   "begrunnelse": "Ferdigstilling av vannmålerinstallasjon i Synnfjellet kan være en del av ny tilknytning i et nytt utbygd hytteområde, men kan like gjerne gjelde forbruksmåling/gebyr. Navnet avgjør ikke."
+  },
+  {
+   "id": "d3d72e41-58c2-4f66-a1ec-67524390d25c",
+   "skjemanavn": "TT-ordning søknadskjema",
+   "c1": "feil",
+   "c2": "feil",
+   "begrunnelse": "Skjemaet ligger hos Vestfold og Telemark fylkeskommune; TT-ordningen er fylkeskommunal, og kommunen er ikke ansvarlig."
+  }
+ ]
+}
