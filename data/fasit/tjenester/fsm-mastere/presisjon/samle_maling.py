@@ -17,12 +17,13 @@ DATO = sys.argv[1] if len(sys.argv) > 1 else '2026-12-25'
 M = {r: json.loads((HER / f'maling-{r}.json').read_text(encoding='utf-8')) for r in ('1', '2', '3')}
 GJELDENDE = {'hjemmel': '2', 'formal_resultat': '2', 'niva': '3'}
 RETTET = {}
-for r in ('2', '3'):
-    f = FSM / 'rettingsrunde' / f'svar-maling-{r}.json'
+# [ENDRET, korpushull-runden 2026-12-25] svar-korpushull.json kom etter måling 3 og teller som en retting etter alle målingene.
+for r, f in [(r, FSM / 'rettingsrunde' / f'svar-maling-{r}.json') for r in ('2', '3')] + [('3', FSM / 'rettingsrunde' / 'svar-korpushull.json')]:
     if f.exists():
         for x in json.loads(f.read_text(encoding='utf-8'))['rettinger']:
             for k in x['endringer']:
-                dim = 'niva' if k in ('niva', 'hjemmel_lokal_forskrift') else 'hjemmel' if k in ('hjemmel_tekst', 'kontroll', 'pliktart') else 'formal_resultat'
+                dim = ('niva' if k in ('niva', 'hjemmel_lokal_forskrift') else
+                       'hjemmel' if k in ('hjemmel_tekst', 'kontroll', 'pliktart', 'hjemmel_usikker', 'uloste', 'maling_hjemmel') else 'formal_resultat')
                 RETTET.setdefault(x['id'], set()).add((dim, r))
 
 

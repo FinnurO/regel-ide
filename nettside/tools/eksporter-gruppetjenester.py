@@ -77,6 +77,25 @@ KLAGE_GRUNN = re.compile(r"^Klage: handling under førsteinstansens master \(([^
 SMAAORD = {"I": "i", "Og": "og", "Fylkeskommune": "fylkeskommune"}
 
 
+
+def kildenavn(kilde):
+    """forskrift-2019-08-30-1096 -> «forskrift 2019 nr. 1096», rundskriv-T-3-12 -> «rundskriv T-3/12»."""
+    if m := re.match(r"^(lov|forskrift)-(\d{4})-\d{2}-\d{2}-(\d+)$", kilde):
+        return f"{m[1]} {m[2]} nr. {m[3]}"
+    if m := re.match(r"^rundskriv-([A-ZÆØÅ])-(\d+)-(\d+)$", kilde):
+        return f"rundskriv {m[1]}-{m[2]}/{m[3]}"
+    return kilde
+
+
+def nodenavn(eid):
+    """kap-IX/ledd-1 -> «kap. IX ledd 1», ledd-1/punkt-2 -> «ledd 1 punkt 2», kap2/pkt2.2 -> «pkt. 2.2», kap4 -> «pkt. 4»."""
+    deler = eid.split("/")
+    if m := re.match(r"^kap(\d+)$", deler[0]):  # statlige dokumenter (HandbokTekstParser): punktnummeret står i den siste delen
+        siste = deler[-1]
+        return "pkt. " + (siste[3:] if siste.startswith("pkt") else m[1])
+    ord_ = {"kap": "kap.", "ledd": "ledd", "punkt": "punkt"}
+    return " ".join(f"{ord_.get(d.split('-', 1)[0], d.split('-', 1)[0])} {d.split('-', 1)[1]}" if "-" in d else d for d in deler)
+
 def pent_navn(navn):
     return " ".join(SMAAORD.get(o, o) for o in navn.title().split())
 
@@ -137,9 +156,15 @@ def eksporter(niva):
         ut = []
         for h in hjemler:
             eli = fasit["kilder"].get(h["kilde"])
-            if eli:
+            if not eli:
+                continue
+            if h["eid"].startswith("§"):
                 par = h["eid"].split("/")[0]
                 ut.append({"etikett": par.replace("§", "§ "), "eli": eli + "/" + par})
+            else:
+                # [Ny, korpushull-runden 2026-12-25, docs/42 §9] Node uten paragraf (delegeringsvedtak med kapittel og ledd) eller i et
+                # dokument utenfor Lovdata (rundskriv T-3/12): lenke til hele dokumentet, etikett med kilden og nodens plass.
+                ut.append({"etikett": kildenavn(h["kilde"]) + " " + nodenavn(h["eid"]), "eli": eli})
         return ut
 
     def dekning(mid):

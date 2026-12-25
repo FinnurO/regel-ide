@@ -103,6 +103,7 @@ builder.Services.AddScoped<KommuneskjemaDomeneretting>(); // [Ny, kilde 5, docs/
 builder.Services.AddScoped<KommunemasterTjeneste>(); // [Ny, kommunale mastertjenester 2026-12-24, docs/41]
 builder.Services.AddScoped<GruppemasterTjeneste>(); // [Ny, byggesaken 2026-12-25, docs/42] fylkeskommunene og statsforvalterne
 builder.Services.AddScoped<KommunaltReglementImport>(); // [Ny, barnehagedemoen PR 6]
+builder.Services.AddScoped<StatligDokumentImport>(); // [Ny, korpushull-runden 2026-12-25, docs/42 §9]
 builder.Services.AddScoped<KommunaltOrganImport>(); // [Ny, barnehagedemoen PR 6] // [Ny, barnehagedemoen PR 2] kjeden rettskilde → virksomhet → tjeneste
 builder.Services.AddScoped<OmradeTilhorighetTjeneste>(); // [Ny, issue #390] «Område og tilhørighet» sett fra aktøren
 builder.Services.AddScoped<KompetanseViaKlasseTjeneste>(); // [Ny, issue #418] kompetanse via klasse og rolle, avledet
@@ -1537,6 +1538,26 @@ app.MapPost("/api/kilder/kommunalt-reglement/import", async (string fil, bool? t
     .WithName("ImporterKommunaltReglement")
     .WithSummary("Barnehagedemoen PR 6 — et kommunalt reglement (HTML) som virksomhetseid rettskilde av typen Reglement: paragraf, ledd og punkt, " +
         "AKN og rå-HTML. Tørrkjøring er standard.");
+
+// [Ny, korpushull-runden 2026-12-25, docs/42 §9] Et statlig dokument som ikke er kunngjort i Lovdata (først rundskriv T-3/12), fra tekstlaget i
+// data/kilder/raw-statlig/<fil> med sidefila ved siden av. Ingen nettverkskall: fila er hentet på forhånd (README.md der). Tørrkjøring er standard.
+app.MapPost("/api/kilder/statlig-dokument/import", async (string fil, bool? torrkjoring, HttpRequest request, RegelIdeDbContext db,
+        StatligDokumentImport import, IConfiguration konfig, IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        var mappe = konfig["RegelIde:StatligKildemappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "kilder", "raw-statlig"));
+        var sti = Path.Combine(mappe, Path.GetFileName(fil));
+        if (!File.Exists(sti)) return Results.NotFound(new { feil = $"Fant ikke {sti}." });
+        var kilde = StatligDokumentKilde.Les(sti);
+        var tekst = Path.Combine(mappe, Path.GetFileName(kilde.Fil));
+        if (!File.Exists(tekst)) return Results.NotFound(new { feil = $"Fant ikke {tekst}." });
+        return Results.Ok(await import.ImporterAsync(kilde, await File.ReadAllTextAsync(tekst, ct), torrkjoring ?? true, bruker.Navn, ct));
+    })
+    .WithName("ImporterStatligDokument")
+    .WithSummary("Korpushull-runden (docs/42 §9) — et statlig dokument uten ELI (rundskriv, delegeringsbrev) fra tekstlaget i data/kilder/raw-statlig, " +
+        "med identifikatoren i eli-feltet og utstederen som eier. Tørrkjøring er standard.");
 
 // [Ny, barnehagedemoen PR 6] Et kommunalt organ og utsagnene om det (data/fasit/kommunal/<fil>), faglig vurdert. Tørrkjøring er standard.
 app.MapPost("/api/fasit/kommunal/import", async (string fil, bool? torrkjoring, HttpRequest request, RegelIdeDbContext db,

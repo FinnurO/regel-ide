@@ -36,14 +36,18 @@ Der juristagenten er uenig i en avgjørelse ut fra lovteksten, står det på ukl
 
 | Fil | Innhold |
 |---|---|
-| `data/fasit/tjenester/fylkeskommune-mastere.json` | 34 lovpålagte (alle mot innbyggere og virksomheter), 21 kompetanser, 11 tilleggstyper, 7 kandidater tatt ut. 1 usikker hjemmel. |
-| `data/fasit/tjenester/statsforvalter-mastere.json` | 30 lovpålagte (23 mot innbyggere og virksomheter, 7 mot kommunene), 25 kompetanser (1 mot kommunene), 2 tilleggstyper, 20 klager som handling, 4 tatt ut, 11 sentraliserte. 5 usikre hjemler. |
+| `data/fasit/tjenester/fylkeskommune-mastere.json` | 34 lovpålagte (alle mot innbyggere og virksomheter), 21 kompetanser, 11 tilleggstyper, 7 kandidater tatt ut. 0 usikre hjemler (1 hjemmel feil: `fk:veg-skilt`, se §9). |
+| `data/fasit/tjenester/statsforvalter-mastere.json` | 30 lovpålagte (23 mot innbyggere og virksomheter, 7 mot kommunene), 25 kompetanser (1 mot kommunene), 2 tilleggstyper, 20 klager som handling, 4 tatt ut, 11 sentraliserte. 3 usikre hjemler (§9). |
 | `data/fasit/tjenester/fsm-mastere/skjema-<nivå>.json` | Skjemaene i kilden (646 og 440) med eier og klynge. |
 | `data/fasit/strukturmodell/fsm-klager/kanter.json` | 9 nye klagekanter (statsforvalter → kommune eller fylkeskommune), oppdagelseskilde `fasit:fsm-klager:kNN`. |
 | `data/fasit/tjenester/fsm-mastere/maling.json` | Gjeldende måling per mål og status per master (`presisjon/samle_maling.py`). |
 
 `fsm-mastere/lag_fsm_mastere.py` lager fasitfilene fra forarbeidet (`forarbeid/`), avgjørelsene (`rettelser.json`) og rettingsrundene
-(`rettingsrunde/svar-*.json`; senere filer overstyrer). `lag_tildelingseksempler.py` lager eksemplene testen bruker for å sjekke at
+(`rettingsrunde/svar-*.json`; senere filer overstyrer, `svar-korpushull.json` sist). En post i `kontroll` kan være en paragraf
+(`[eli-del, paragraf]`) eller en node uten paragraf (`{eli, eid}`): et ledd eller punkt i et delegeringsvedtak med romertallskapitler, eller et
+punkt i et statlig dokument fra `data/kilder/raw-statlig` (rundskriv T-3/12). Nodene i de statlige dokumentene finnes fra tekstfila, så
+fasiten kan genereres før dokumentet er importert. Generatoren trenger `forarbeid/cache` (gitignorert); den lages med
+`python forarbeid/prefetch.py <eli-del> …` fra `forarbeid/` (bare SELECT). `lag_tildelingseksempler.py` lager eksemplene testen bruker for å sjekke at
 tildelingen er lik i C# og Python (`kommune-mastere/tildeling.py`).
 
 **Variasjonsnivå:** samme fire verdier som for kommunene, men i visningene heter de «Lik i hele landet», «Regionalt skjønn», «Kan ha regional
@@ -100,6 +104,11 @@ Tørrkjøring er standard; `?skriv=true` skriver. Idempotente. Ukjent nivå gir 
 kontroll). Kjørt i testkopien `regelide_test` 2026-12-25 (API på 5391), med tallene som ventes:
 
 1. Ingen ny migrasjon (siste er `20261224213801_ForslagErstattet`, som alt er på master).
+   - Korpushull-runden: `POST /api/kilder/statlig-dokument/import?fil=kld-rundskriv-T-3-12.json` (tørrkjøring), så `&torrkjoring=false`
+     (rundskriv T-3/12, 20 noder; se §9). Kjøres før trinn 5, ellers står hjemlene til rundskrivet som hull. Prøvd i testkopien
+     2026-12-25 (API på 5394), der masterne fantes fra før: importen «opprettet», 20 noder, kontroll «uendret». Deretter trinn 4 med
+     1 oppdatert og 65 uendret (190 regelverksreferanser), og trinn 5 med 9 oppdatert og 48 uendret (181 regelverksreferanser, 11 til
+     T-3/12). Kontrollen gir 0 oppdatert for begge.
 2. `POST /api/fasit/kantfil/import?fil=fsm-klager`: 9 nye; kontroll 9 finnes.
 3. `POST /api/kommunetjenester/mastere` (tørrkjøring er nok): 0 nye, 0 oppdaterte, 213 uendrede. Kommunemasterne må finnes før
    klageinstans-premissene.
@@ -165,7 +174,9 @@ Reglene i `data/fasit/presisjon.json` og `PRESISJON.md`: `fsm-master-hjemmel`, `
 
 Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
 
-- **fk:veg-skilt:** skiltforskriften § 29 legger skiltmyndigheten for fylkesveg til Statens vegvesen. Hjemmelen er usikker.
+- **fk:veg-skilt:** skiltforskriften § 29 nr. 1 legger skiltmyndigheten for fylkesveg til Statens vegvesen, og korpuset har ingen forskrift
+  etter vegtrafikkloven § 5 andre ledd som gir den til fylkeskommunen. Ingen kilde mangler, så hjemmelen er ikke usikker, men feil for
+  fylkeskommunen (målestatus «feil»). Om masteren skal flyttes til Statens vegvesen eller tas ut, avgjør prosjekteieren.
 - **fk:akvakultur og fk:akvakultur-lokalitet:** plikt eller kompetanse. Lovteksten alene avgjør det ikke; forarbeidene er ikke i korpuset.
 - **sf:grensejustering:** målgruppen mot avgjørelse 2. Grensejustering er ikke tilsyn med kommunene.
 - [Ny, 2026-12-25] **Oslo kommune:** kommuneloven § 3-1 sier etter ordlyden at Oslo fylke ikke er en fylkeskommune; at Oslo kommune har
@@ -178,7 +189,19 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
 - **Vilttiltak** og **kulturminnetilskudd («tette tak»)**: usikker tildeling.
 - **sf:tvang-hol9:** klagedelen burde være en handling under kommunens master (avgjørelse 1).
 - **sf:gravplass-styring:** sentraliseringen gjelder trolig bare den digitale gravferdsmeldingen (§ 25), som bør være en egen master.
-- **Huller i korpuset:** forurensningsforskriften (kap. 41 og meldeplikten i kap. 24–33), delegeringen etter forurensningsloven § 81 og
-  delegeringen etter naturmangfoldloven § 48. Delegeringsvedtak som 2019 nr. 1096 og 2025 nr. 1739 står uten paragrafer. Hovedinstruksen for
-  statsforvalteren er ikke i korpuset.
+- **Huller i korpuset** (korpushull-runden 2026-12-25; bare åpne kilder, aldri lovdata.no):
+  - **Hentet:** delegeringen etter forurensningsloven § 81 er KLDs rundskriv T-3/12 (regjeringen.no, oppdatert 14.03.2025). Det ligger i
+    `data/kilder/raw-statlig` og importeres med `POST /api/kilder/statlig-dokument/import`. Kjeden er § 81 andre ledd, kgl.res. 8.7.1983
+    nr. 1245 punkt 2 (Kongen til KLD, i korpuset) og T-3/12 pkt. 2 og 4. Rundskrivet er ikke kunngjøringsteksten.
+  - **Delegeringsvedtak uten paragrafer** (2019 nr. 1096, 2022 nr. 1304, 2017 nr. 313, 2025 nr. 1739 og 2025 nr. 2429) står nå i
+    kontrollista med nodene sine (relativ eId); `KommunemasterTjeneste` finner dem.
+  - **Mangler fortsatt:** forurensningsforskriften (bare på Lovdata; importen i korpuset feilet), hovedinstruksen for statsforvalteren
+    2026 (bare på Styringsportalen, som stenger for automatisk henting i robots.txt) og en samlet delegering etter naturmangfoldloven
+    § 48 (den finnes ikke; forvaltningsmyndigheten står i hver verneforskrift). Grunnene står i `data/kilder/raw-statlig/README.md`.
+    Kap. 41 i forurensningsforskriften gjelder klage og straff, ikke myndighetsfordelingen.
+  - **Hjemmelsstatus etter to uavhengige juristagenter** (begge sa riktig): `sf:avfallsanlegg` og `sf:tilsyn-forurensning` er ikke lenger
+    usikre. `sf:forurensning-tillatelse` (mudring og dumping som ikke utføres fra land, kap. 22 og 14), `sf:melding-bransje` (meldeplikten
+    i kap. 24–33) og `sf:verneomrade` (verneforskriftene) er fortsatt usikre. `fk:veg-skilt` er feil, ikke usikker (over). Kommunemasteren
+    `avl-oljeholdig` er fortsatt usikker (forurensningsforskriften kap. 15). Masterne som er rettet, står som usikre i målingen til de er
+    målt på nytt (§7).
 - **Huller i kilden:** skjema mangler for Akershus, Rogaland og Vestland fylkeskommune og for Statsforvalteren i Rogaland.
