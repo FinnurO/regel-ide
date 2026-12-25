@@ -61,7 +61,7 @@
    "embeter": [
     "VT"
    ],
-   "kilde": "hovedinstruksen 2024 (utenfor korpus)"
+   "kilde": "hovedinstruksen 2024 (utenfor korpus); statsforvalteren.no: «Oppgavene for hele landet er samlet hos Statsforvalteren i Vestfold og Telemark» (utdatert.statsforvalteren.no/nb/vestfold-og-telemark/gravplassmyndighet/, oppdatert 03.01.2025, lest 2026-12-25)"
   },
   "sf:trossamfunn": {
    "embeter": [
@@ -511,6 +511,29 @@
   "sf:klage-phvl": {
    "deler": [],
    "ekstern": "Kommunelegen (tvungen legeundersøkelse, § 3-1) og den faglig ansvarlige i psykisk helsevern; ingen master her."
+  },
+  "sf:klage-tvang-hol9": {
+   "ny_kandidat": {
+    "navn": "Klage over beslutning om tvang og makt i nødssituasjonar overfor personar med psykisk utviklingshemming",
+    "formal": "Rettstryggleik når kommunen brukar skadeavvergjande tiltak i nødssituasjonar.",
+    "resultat": "Klagevedtak.",
+    "hjemmel": "helse- og omsorgstjenesteloven § 9-11 første ledd (beslutning etter § 9-5 tredje ledd bokstav a)",
+    "hjemmel_usikker": false
+   },
+   "deler": [
+    {
+     "kant": {
+      "hjemmel": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+      "til": "kommune",
+      "ny": "k10"
+     },
+     "kommune": [
+      "ho-tvang-utviklingshemming"
+     ]
+    }
+   ],
+   "ekstern": null,
+   "merknad": "[Ny, oppfølgingen av #607 2026-12-25] Klagedelen av sf:tvang-hol9 er flyttet hit etter avgjørelse 1: klagen er en handling under kommunens master. Overprøvingen etter § 9-8 er fortsatt statsforvalterens egen master."
   }
  },
  "nye_klagekanter": {
@@ -586,6 +609,18 @@
    "sitat": "Vedtak kommunen gjer etter denne lova eller forskrift gitt med heimel i lova, kan påklagast til statsforvaltaren om ikkje departementet har fastsett annan klageinstans.",
    "objekt": "kommunens vedtak etter skogbrukslova og forskrifter med hjemmel i den",
    "kunnskapsstatus": "tekstfunn"
+  },
+  "k10": {
+   "hjemmel": "hol:§9-11/ledd-1",
+   "til": "kommune",
+   "sitat": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren.",
+   "objekt": "kommunens beslutning om skadeavvergende tiltak i nødssituasjoner etter helse- og omsorgstjenesteloven § 9-5 tredje ledd bokstav a",
+   "kunnskapsstatus": "fortolkning",
+   "begrunnelse": "Beslutningen etter § 9-5 tredje ledd bokstav a treffes i kommunens helse- og omsorgstjeneste (§ 9-7, kommunen har ansvaret etter § 3-1). Klagekanten går derfor til kommunen. [Ny, oppfølgingen av #607 2026-12-25, avgjørelse 1]",
+   "tolkningsargumenter": [
+    "ordlyd",
+    "kontekst_system"
+   ]
   }
  },
  "kantfil_rettskilder": {
@@ -597,7 +632,8 @@
   "intl": "https://lovdata.no/eli/lov/2020/11/06/127/nor",
   "gpl": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
   "jl": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
-  "sbl": "https://lovdata.no/eli/lov/2005/05/27/31/nor"
+  "sbl": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
+  "hol": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
  },
  "begreper": {
   "statsforvalter": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
@@ -622,5 +658,18 @@
    }
   ],
   "sf": []
+ },
+ "flyttede": {
+  "beskrivelse": "[Ny, prosjekteierens avgjørelse 2026-12-25] Mastere som er flyttet til en annen aktør. Generatoren tar dem ut av gruppen og skriver dem i «flyttede» i fasitfila; klyngene får grunnen. Importen setter masteren i basen til historisk og trekker forslagene som venter, med grunnen (POST /api/gruppetjenester/<nivå>/mastere). Et menneskes avgjørelse røres ikke.",
+  "fk:veg-skilt": {
+   "til": {
+    "fasit": "skiltforskriften.json",
+    "id": "svv-serviceskilt",
+    "organisasjonsnummer": "971032081",
+    "navn": "Statens vegvesen"
+   },
+   "avgjort": "prosjekteierens avgjørelse 2026-12-25",
+   "grunn": "Flyttet til Statens vegvesen (prosjekteierens avgjørelse 2026-12-25). Skiltforskriften § 29 nr. 1 legger vedtaket om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Fylkeskommunen tar imot søknaden og forbereder saken etter Statens vegvesens saksbehandlingsrutine fra 2020, men treffer ikke vedtaket. Skjemaet er fylkeskommunens mottak, ikke en fylkeskommunal tjeneste."
+  }
  }
 }

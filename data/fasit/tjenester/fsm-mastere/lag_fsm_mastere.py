@@ -24,8 +24,10 @@ MALING = json.load(open(HER / 'maling.json', encoding='utf-8')) if (HER / 'malin
 RR = HER / 'rettingsrunde'
 # [Ny, rettingsrunde 2] Etter måling 2 (nivå og skjemakobling under terskelen): svar-niva-2-*.json og svar-klynger-2.json. Senere runder går foran.
 RETT = {}
-# [Ny, korpushull-runden 2026-12-25, docs/42 §9] svar-korpushull.json kommer sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
-for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json', RR / 'svar-korpushull.json']:
+# [Ny, korpushull-runden 2026-12-25, docs/42 §9] svar-korpushull.json kommer etter målingene. [ENDRET, oppfølgingen av #607 2026-12-25]
+# svar-oppfolging-607.json kommer sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
+for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json', RR / 'svar-korpushull.json',
+                                                                                                                                 RR / 'svar-oppfolging-607.json']:
     if not _f.exists():
         continue
     for _r in json.load(open(_f, encoding='utf-8'))['rettinger']:
@@ -40,6 +42,13 @@ for _f in (RR / 'svar-klynger.json', RR / 'svar-klynger-2.json', RR / 'svar-klyn
         _K['rettinger'] += _d['rettinger']
         _K['uklarheter'] += _d.get('uklarheter', [])
 RETT_KLYNGE = {(r['gruppe'], r['klynge']): r for r in _K['rettinger']}
+# [Ny, oppfølgingen av #607 2026-12-25, docs/42 §7] Mønsterrettingene: en regel over alle klyngene i gruppen (regex i klyngenavnet, eventuelt
+# bare klynger som alt er tildelt et av målene i «fra_mal»). Går foran klyngerettingene, fordi de retter hele feiltypen og ikke bare skjemaet som
+# ble målt. Hvilke klynger et mønster traff, skrives i fasitfila (skjemaregler.monstre).
+MONSTRE = json.load(open(RR / 'svar-monstre.json', encoding='utf-8'))['monstre'] if (RR / 'svar-monstre.json').exists() else []
+# [Ny, prosjekteierens avgjørelse 2026-12-25] Mastere som er flyttet til en annen aktør (rettelser.json «flyttede», for eksempel fk:veg-skilt til
+# Statens vegvesen). De tas ut av gruppen; klyngene får grunnen.
+FLYTTEDE = {k: v for k, v in R.get('flyttede', {}).items() if k != 'beskrivelse'}
 
 GRUPPER = {
     'fk': dict(fil='fylkeskommune-mastere.json', niva='fylkeskommune', gruppe='fylkeskommunene', kilde='fylkeskommune_dialogtjeneste',
@@ -133,8 +142,17 @@ def lag(gk):
     klager_r = R['klager'] if gk == 'sf' else {}
 
     # ---------------- Klassifisering ----------------
-    mastere, tillegg_kand, klage_kand, ikke = [], [], [], []
+    mastere, tillegg_kand, klage_kand, ikke, flyttede = [], [], [], [], []
+    # [Ny, oppfølgingen av #607 2026-12-25] En klage som ikke finnes i forarbeidet (rettelser.json «ny_kandidat»), for eksempel klagedelen av
+    # sf:tvang-hol9 etter avgjørelse 1. Den har ingen skjemaklynger.
+    kand_ider = {c['id'] for c in kand}
+    for kid, spec in klager_r.items():
+        if 'ny_kandidat' in spec and kid not in kand_ider:
+            klage_kand.append(dict(id=kid, rolle='klageinstans', **spec['ny_kandidat']))
     for c in kand:
+        if c['id'] in FLYTTEDE:
+            flyttede.append(c)
+            continue
         art = RETT.get(c['id'], {}).get('endringer', {}).get('pliktart') or R['overstyr'].get(c['id'], {}).get('pliktart', c['pliktart'])
         if c['id'] in klager_r:
             klage_kand.append(c)
@@ -147,7 +165,7 @@ def lag(gk):
     ikke_ider = {c['id']: a for c, a in ikke}
     if gk == 'sf':
         rolle_klage = {c['id'] for c in kand if c['rolle'] == 'klageinstans'}
-        assert rolle_klage == set(klager_r), f'klageinstans-kandidater som ikke er håndtert: {rolle_klage ^ set(klager_r)}'
+        assert rolle_klage == {k for k, v in klager_r.items() if 'ny_kandidat' not in v}, f'klageinstans-kandidater som ikke er håndtert: {rolle_klage ^ set(klager_r)}'
 
     # ---------------- Hjemler (kontroll mot korpuset) ----------------
     for c in mastere:
@@ -183,6 +201,26 @@ def lag(gk):
         else:
             kmal[k] = [{'ikke_tjeneste': 'intern'}.get(r['ingen_mal'], r['ingen_mal'])]
         kgrunn[k] = 'Rettingsrunden: ' + r['begrunnelse']
+    monster_treff = collections.defaultdict(list)
+    for mo in MONSTRE:
+        if mo['gruppe'] != gnavn:
+            continue
+        for k in sorted(kmal):
+            if not re.search(mo['regex'], k) or (mo.get('fra_mal') and not set(kmal[k]) & set(mo['fra_mal'])):
+                continue
+            if mo.get('nytt_mal'):
+                for i in mo['nytt_mal']:
+                    assert i in master_ider or i in doc_tillegg, f"{gk}: ukjent mål {i} i mønster {mo['id']}"
+                kmal[k] = [('master:' if i in master_ider else 'tillegg:') + i for i in mo['nytt_mal']]
+            else:
+                kmal[k] = [{'ikke_tjeneste': 'intern'}.get(mo['ingen_mal'], mo['ingen_mal'])]
+            kgrunn[k] = mo['begrunnelse']
+            monster_treff[mo['id']].append(k)
+    # [Ny, prosjekteierens avgjørelse 2026-12-25] Klyngene til en flyttet master: ikke plassert i gruppen, med grunnen.
+    for c in flyttede:
+        for k in [k for k, ms in kmal.items() if ms == ['master:' + c['id']]]:
+            kmal[k] = ['feil_gruppe']
+            kgrunn[k] = FLYTTEDE[c['id']]['grunn']
     for r in rader:
         r['maler'] = kmal[bygg.norm(r['navn'])]
     klynger_per_mal = collections.defaultdict(list)
@@ -337,7 +375,7 @@ def lag(gk):
         skjema_ikke_tjeneste=n_skjema(rader, 'intern') + sum(n_skjema(rader, 'master:' + i) for i in ikke_ider),
         skjema_feil_gruppe=n_skjema(rader, 'feil_gruppe'), skjema_ikke_plassert=n_skjema(rader, 'ikke_plassert'),
         skjema_med_flere_mal=sum(len(r['raa_aktorer']) for r in rader if len(r['maler']) > 1),
-        enheter_med_skjema=len({s['aktor_id'] for s in skjema}), medlemmer=len(medlemmer))
+        enheter_med_skjema=len({s['aktor_id'] for s in skjema}), medlemmer=len(medlemmer), flyttede=len(flyttede))
 
     ut = dict(
         beskrivelse=f"Mastertjenester for gruppen «{g['gruppe']}» (docs/42). Masteren gjelder hele gruppen (gjelder_forvaltningsniva = {g['niva']}). "
@@ -352,7 +390,14 @@ def lag(gk):
                         'handling under førsteinstansens master (avgjørelse 1).',
         presisjon=g['presisjon'], maling=MALING.get(gk, {}), kilder=dict(sorted(kilder.items())), mastere=ut_mastere, tilleggstyper=tillegg,
         skjemaregler=dict(delte_klynger=delte, tillegg_klynger=[], tillegg_til_master=[], tillegg_utelat=None, fjernede_klynger=dict(sorted(fjernede_klynger.items())),
-                          tillegg_rest='', ikke_tjeneste_klynger=dict(sorted(ikke_tjeneste_klynger.items())), utelat_handlinger={}),
+                          tillegg_rest='', ikke_tjeneste_klynger=dict(sorted(ikke_tjeneste_klynger.items())), utelat_handlinger={},
+                          monstre=[dict(id=mo['id'], beskrivelse=mo['beskrivelse'], funnet_i=mo['funnet_i'], klynger=monster_treff.get(mo['id'], []),
+                                        skjema=sum(len(r['raa_aktorer']) for r in rader if bygg.norm(r['navn']) in monster_treff.get(mo['id'], [])))
+                                   for mo in MONSTRE if mo['gruppe'] == gnavn]),
+        flyttede=[dict(id=c['id'], tittel=c['navn'], hjemmel_tekst=RETT.get(c['id'], {}).get('endringer', {}).get('hjemmel_tekst', c['hjemmel']), **{k: v for k, v in FLYTTEDE[c['id']].items()},
+                       klynger=sorted(k for k, ms in kmal.items() if ms == ['feil_gruppe'] and kgrunn.get(k) == FLYTTEDE[c['id']]['grunn']),
+                       skjema=sum(len(r['raa_aktorer']) for r in rader if r['maler'] == ['feil_gruppe']
+                                  and kgrunn.get(bygg.norm(r['navn'])) == FLYTTEDE[c['id']]['grunn'])) for c in flyttede],
         klager=klager, ikke_mastere=ikke_mastere, uklarheter=UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere), teller=teller)
     json.dump(ut, open(TJ / g['fil'], 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     json.dump(dict(kilde=g['kilde'], beskrivelse='Skjemaene i kilden med eier (aktøren i skjemakoblinger, lag aktør) og klynge (normalisert navn). '

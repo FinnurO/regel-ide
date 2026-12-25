@@ -12,7 +12,8 @@
   "intl": "https://lovdata.no/eli/lov/2020/11/06/127/nor",
   "gpl": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
   "jl": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
-  "sbl": "https://lovdata.no/eli/lov/2005/05/27/31/nor"
+  "sbl": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
+  "hol": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
  },
  "noder": {
   "statsforvalter": {
@@ -135,6 +136,22 @@
    "objekt": "kommunens vedtak etter skogbrukslova og forskrifter med hjemmel i den",
    "kunnskapsstatus": "tekstfunn",
    "til": "kommune"
+  },
+  {
+   "id": "k10",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "hol:§9-11/ledd-1",
+   "sitat": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren.",
+   "objekt": "kommunens beslutning om skadeavvergende tiltak i nødssituasjoner etter helse- og omsorgstjenesteloven § 9-5 tredje ledd bokstav a",
+   "kunnskapsstatus": "fortolkning",
+   "til": "kommune",
+   "begrunnelse": "Beslutningen etter § 9-5 tredje ledd bokstav a treffes i kommunens helse- og omsorgstjeneste (§ 9-7, kommunen har ansvaret etter § 3-1). Klagekanten går derfor til kommunen. [Ny, oppfølgingen av #607 2026-12-25, avgjørelse 1]",
+   "tolkningsargumenter": [
+    "ordlyd",
+    "kontekst_system"
+   ]
   }
  ],
  "ikke_modellert": []

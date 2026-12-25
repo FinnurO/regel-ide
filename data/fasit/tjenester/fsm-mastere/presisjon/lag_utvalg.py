@@ -8,6 +8,9 @@ B. 60 av skjemaene som tildelingen gir en master eller en tilleggstype (frø 518
 Runde 2 (ny, uavhengig måling etter rettingsrunden) bruker frøene 902157 og 376640 og skriver utvalg-*-2.json. Runde 3 (etter
 rettingsrunde 2, bare nivå og skjemakobling) bruker 418093 og 660251 og skriver utvalg-*-3.json. Frøene er faste tall, ikke datoer. Agentene får bare utvalget og korpuset (les.py), ikke forarbeidet, juristrunden eller rettelser.json.
 Tildelingen er den samme som i C# (kommune-mastere/tildeling.py, speilet i KommunemasterTjeneste.Tildel).
+[Ny, oppfølgingen av #607 2026-12-25] Runde 4: skjemakoblingen etter mønsterrettingene, med nytt frø (583921) og 60 skjema PER GRUPPE (stratifisert,
+to uavhengige trekk), og en kontrollmåling av hjemmelen for de masterne som er rettet etter måling 3 (ikke tilfeldig: alle som er rettet; se
+KONTROLL nedenfor). Skriver utvalg-skjema-4.json og utvalg-mastere-4.json.
 """
 import json, random, sys
 from pathlib import Path
@@ -17,12 +20,68 @@ TJ = MAPPE.parents[1]
 sys.path.insert(0, str(TJ / 'kommune-mastere'))
 from tildeling import bygg_indeks, tildel  # noqa: E402
 
-FRO = {'1': (734211, 518377, ''), '2': (902157, 376640, '-2'), '3': (418093, 660251, '-3')}
+FRO = {'1': (734211, 518377, ''), '2': (902157, 376640, '-2'), '3': (418093, 660251, '-3'), '4': (None, 583921, '-4')}
+# [Ny, runde 4] Masterne som er rettet etter måling 3: de ti fra #607 (ni hos statsforvalterne og fk:veg-skilt, som nå er Statens vegvesens tjeneste
+# svv-serviceskilt i skiltforskriften.json) og to fra oppfølgingen (fk:dokumentasjon fikk § 9-49, sf:tvang-hol9 mistet klagedelen).
+KONTROLL = ['sf:forurensning-tillatelse', 'sf:avfallsanlegg', 'sf:melding-bransje', 'sf:tilsyn-forurensning', 'sf:verneomrade', 'sf:lovlighetskontroll',
+            'sf:kommunal-garanti', 'sf:grensejustering', 'sf:kantvegetasjon', 'fk:dokumentasjon', 'sf:tvang-hol9']
 N = 60
 GRUPPER = [('fylkeskommune', 'fylkeskommune-mastere.json'), ('statsforvalter', 'statsforvalter-mastere.json')]
 
 
+def kort(niva, fasit, m):
+    return {
+        'id': m['id'], 'gruppe': niva, 'navn': m['tittel'], 'omrade': m['omrade'], 'pliktart': m['pliktart'], 'formal': m['formal'],
+        'resultat': m['resultat'], 'malgruppe': m['malgruppe'], 'hjemmel': m['hjemmel_tekst'],
+        'hjemler_i_korpuset': [f"{fasit['kilder'][h['kilde']].replace('https://lovdata.no/eli/', '').replace('/nor', '')} {h['eid']}" for h in m['hjemler']],
+        'variasjonsniva': m['lokal_variasjon']['niva'], 'etikett': m['lokal_variasjon']['etikett'],
+        'hjemmel_regional_forskrift': m['lokal_variasjon']['hjemmel_lokal_forskrift'], 'regional_pris': (m['lokal_pris'] or {}).get('hjemmel'),
+        'myndighetskilde': m['myndighetskilde'],
+    }
+
+
+def runde4():
+    """[Ny, oppfølgingen av #607] Stratifisert skjemautvalg (60 per gruppe) og kontrollutvalget av de rettede masterne."""
+    _, FRO_B, SUFFIKS = FRO['4']
+    ub, pop_per = [], {}
+    rng = random.Random(FRO_B)
+    for niva, fil in GRUPPER:
+        fasit = json.loads((TJ / fil).read_text(encoding='utf-8'))
+        indeks = bygg_indeks(fasit)
+        navn = {m['id']: m for m in fasit['mastere']} | {t['id']: t for t in fasit['tilleggstyper']}
+        pop = []
+        for s_ in json.loads((MAPPE.parent / f'skjema-{niva}.json').read_text(encoding='utf-8'))['skjema']:
+            mal, regel, _ = tildel(indeks, s_['handling_id'], s_['navn'], s_['klynge_id'])
+            if mal:
+                pop.append((s_, [navn[x] for x in mal], regel))
+        pop.sort(key=lambda x: (x[0]['handling_id'], x[0]['aktor_id']))
+        pop_per[niva] = len(pop)
+        for s_, mal, regel in rng.sample(pop, min(N, len(pop))):
+            ub.append({'id': s_['handling_id'], 'gruppe': niva, 'skjemanavn': s_['navn'], 'url': s_.get('url'), 'regel': regel,
+                       'tildelt': [{'id': t['id'], 'tittel': t['tittel'], 'lovpalagt': t.get('lovpalagt', False), 'formal': t.get('formal'),
+                                    'hjemmel': t.get('hjemmel_tekst')} for t in mal]})
+    (MAPPE / f'utvalg-skjema{SUFFIKS}.json').write_text(json.dumps({'fro': FRO_B, 'n': len(ub), 'n_per_gruppe': N, 'populasjon': sum(pop_per.values()),
+        'populasjon_per_gruppe': pop_per, 'stratifisert': True, 'utvalg': ub}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    ua = []
+    for niva, fil in GRUPPER:
+        fasit = json.loads((TJ / fil).read_text(encoding='utf-8'))
+        ua += [kort(niva, fasit, m) for m in fasit['mastere'] if m['id'] in KONTROLL]
+    svv = json.loads((TJ / 'skiltforskriften.json').read_text(encoding='utf-8'))
+    t = svv['tjenester'][0]
+    ua.append({'id': t['id'], 'gruppe': 'statlig (Statens vegvesen, tidligere fk:veg-skilt)', 'navn': t['tittel'], 'omrade': t['gruppe'], 'pliktart': 'kompetanse',
+               'formal': None, 'resultat': t['resultat']['tittel'], 'malgruppe': t['malgruppe'], 'hjemmel': t['beskrivelse'],
+               'hjemler_i_korpuset': [f"{svv['kilder'][h['kilde']].replace('https://lovdata.no/eli/', '').replace('/nor', '')} {h['eid']}" for h in t['hjemler']],
+               'myndighetskilde': 'forskrift_tillagt', 'eier': 'Statens vegvesen (971032081)'})
+    assert len(ua) == len(KONTROLL) + 1, 'en master i kontrollutvalget finnes ikke'
+    (MAPPE / f'utvalg-mastere{SUFFIKS}.json').write_text(json.dumps({'fro': None, 'n': len(ua), 'populasjon': len(ua),
+        'populasjon_beskrivelse': 'Kontrollmåling, ikke tilfeldig: alle masterne som er rettet etter måling 3 (#607 og oppfølgingen).', 'utvalg': ua},
+        ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    print(f"Skjema: {len(ub)} ({pop_per}). Kontroll: {len(ua)} mastere.")
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == '4':
+        return runde4()
     FRO_A, FRO_B, SUFFIKS = FRO[sys.argv[1] if len(sys.argv) > 1 else '1']
     pop, skjema_pop = [], []
     for niva, fil in GRUPPER:

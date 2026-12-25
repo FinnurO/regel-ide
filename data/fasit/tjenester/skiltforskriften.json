@@ -1,0 +1,61 @@
+{
+ "rettskilde": "Forskrift om offentlige trafikkskilt, vegoppmerking, trafikklyssignaler og anvisninger (skiltforskriften)",
+ "eli": "https://lovdata.no/eli/forskrift/2005/10/07/1219/nor",
+ "annotert_av": "KI-agent (Claude) 2026-12-25, oppfølgingen av #607 (docs/42 §9). Prosjekteierens avgjørelse 2026-12-25: serviceskilt-tjenesten flyttes fra fylkeskommunene (fk:veg-skilt) til Statens vegvesen. Hjemmelen er målt av to uavhengige juristagenter (fsm-mastere/presisjon/maling-4.json). Ikke kontrollert av et menneske: importeres som «faglig_vurdert», aldri som godkjent.",
+ "kilder": {
+  "skiltf": "https://lovdata.no/eli/forskrift/2005/10/07/1219/nor",
+  "vtrl": "https://lovdata.no/eli/lov/1965/06/18/4/nor"
+ },
+ "format": {
+  "hjemler": "Som i barnehageloven.json: {kilde, eid} på leddnivå. «nr. 1» i skiltforskriften er ledd-1 i korpuset.",
+  "premisser": "Som i barnehageloven.json. Kanten K vedtak fra Statens vegvesen på § 29 nr. 1 finnes i den delte basen (maskinelt foreslått, oppdagelseskilde monster:vedtak-treffe); importen kobler til den og lager ingen ny.",
+  "eier": "Statens vegvesen er én navngitt statlig virksomhet, ikke en gruppe. Tjenesten er derfor en instans med eier (organisasjonsnummer 971032081), som Nav-ytelsene i sykt-barn.json, ikke en gruppemaster."
+ },
+ "tjenester": [
+  {
+   "id": "svv-serviceskilt",
+   "tittel": "Vedtak om serviceskilt og virksomhetsvisning ved riksveg, fylkesveg og privat veg",
+   "gruppe": "Veg og trafikk",
+   "type": "myndighetsutovelse",
+   "eier": "971032081",
+   "beskrivelse": "Statens vegvesen kan treffe vedtak om å sette opp eller ta ned andre offentlige trafikkskilt enn dem som omfattes av skiltforskriften §§ 26–28, for riksveg, fylkesveg og privat veg (§ 29 nr. 1). Det omfatter serviceskilt og virksomhetsvisning. Vedtaket er en kompetanse («kan»): søkeren har ikke rett til skilt. For fylkesveg tar fylkeskommunen imot søknaden og forbereder saken, og Statens vegvesen treffer vedtaket. Egenandelen (§§ 38–44) er vegmyndighetens vedtak, og for fylkesveg er det fylkeskommunen.",
+   "malgruppe": [
+    "Virksomheter og arrangører som søker om serviceskilt eller vegvisning til virksomheten langs riksveg, fylkesveg eller privat veg"
+   ],
+   "resultat": {
+    "tittel": "Vedtak om å sette opp eller ta ned serviceskilt eller virksomhetsvisning",
+    "type": "permit"
+   },
+   "kontaktpunkt": "https://www.vegvesen.no/trafikkinformasjon/vei-og-skilt/sok-om-serviceskilt/",
+   "hjemler": [
+    {
+     "kilde": "skiltf",
+     "eid": "§29/ledd-1"
+    },
+    {
+     "kilde": "vtrl",
+     "eid": "§5/ledd-2"
+    }
+   ],
+   "premisser": [
+    {
+     "rolle": "ansvarlig",
+     "kant": {
+      "kilde": "skiltf",
+      "eid": "§29/ledd-1",
+      "kategori": "K",
+      "type": "vedtak",
+      "fra": "virksomhet:971032081"
+     },
+     "ny": null
+    }
+   ],
+   "kjente_hull": [
+    "Fylkesveg: fylkeskommunen tar imot søknaden og forbereder saken, og Statens vegvesen treffer vedtaket (Statens vegvesens saksbehandlingsrutine fra mai 2020, omtalt i høringsnotatet 24-54309 s. 16). Rutinen er ikke en rettskilde i korpuset. De fem fylkeskommunale skjemaene er ikke koblet hit; forslagene om fylkeskommunemasteren er trukket.",
+    "Egenandelen (skiltforskriften §§ 38–44) vedtas av vegmyndigheten, ikke skiltmyndigheten. For fylkesveg er det fylkeskommunen (§ 44 nr. 1 lar den unnlate å kreve betaling). Den delen er ikke modellert som egen tjeneste.",
+    "Klage: skiltvedtak er i utgangspunktet ikke enkeltvedtak. Håndbok N300 åpner for klage på vedtak om serviceskilt og virksomhetsvisning (høringsnotatet 24-54309 s. 34). N300 er ikke i korpuset, så klageinstansen er ikke modellert.",
+    "Vegtrafikkloven § 5 andre ledd (endret fra 1. januar 2025) lar departementet gi forskrift om at fylkeskommunen får myndigheten. Statens vegvesen sendte på høring 5. mars 2026 (24-54309, frist 30. juni 2026) et forslag om å overføre myndigheten etter § 29 på fylkesveg til fylkeskommunene. Korpuset (skiltforskriften konsolidert 12. august 2026) har ingen slik endring. Blir den vedtatt, skal tjenesten for fylkesveg tilbake til fylkeskommunene."
+   ]
+  }
+ ]
+}

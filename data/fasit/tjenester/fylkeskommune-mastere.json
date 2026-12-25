@@ -148,7 +148,6 @@
   "forskrift-1993-11-11-1020": "https://lovdata.no/eli/forskrift/1993/11/11/1020/nor",
   "forskrift-2004-11-15-1468": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
   "forskrift-2004-12-22-1799": "https://lovdata.no/eli/forskrift/2004/12/22/1799/nor",
-  "forskrift-2005-10-07-1219": "https://lovdata.no/eli/forskrift/2005/10/07/1219/nor",
   "forskrift-2009-06-26-851": "https://lovdata.no/eli/forskrift/2009/06/26/851/nor",
   "forskrift-2009-12-22-1745": "https://lovdata.no/eli/forskrift/2009/12/22/1745/nor",
   "forskrift-2013-10-08-1212": "https://lovdata.no/eli/forskrift/2013/10/08/1212/nor",
@@ -159,7 +158,6 @@
   "forskrift-2022-11-07-1929": "https://lovdata.no/eli/forskrift/2022/11/07/1929/nor",
   "forskrift-2024-06-03-900": "https://lovdata.no/eli/forskrift/2024/06/03/900/nor",
   "lov-1963-06-21-23": "https://lovdata.no/eli/lov/1963/06/21/23/nor",
-  "lov-1965-06-18-4": "https://lovdata.no/eli/lov/1965/06/18/4/nor",
   "lov-1978-06-09-50": "https://lovdata.no/eli/lov/1978/06/09/50/nor",
   "lov-1983-06-03-54": "https://lovdata.no/eli/lov/1983/06/03/54/nor",
   "lov-1992-05-15-47": "https://lovdata.no/eli/lov/1992/05/15/47/nor",
@@ -242,13 +240,9 @@
     "melding om behov for sakkyndig vurdering av fortrinnsrett til et særlig utdanningsprogram",
     "melding om mer opplæring for elever",
     "minoritetsspråklig søker - vedlegg til vigo-søknad",
-    "nettskolen - påmelding til nettundervisning",
-    "permisjonssøknad for deltakere ved nettskolen i nordland",
     "påmelding til mer opplæring",
-    "påmelding til programfag ved nettskolen i nordland",
     "søknad - idrettskvote til vg1 idrettsfag med/uten spisset toppidrett",
     "søknad om bytte av fag, gruppe, klasse, programområde eller utdanningsprogram",
-    "søknad om fag - nettskolen i agder",
     "søknad om inntak på tvers av tilbudsstrukturen - lokal forskrift § 2-11",
     "søknad om meir opplæring",
     "søknad om mer opplæring - fagopplæring",
@@ -257,7 +251,6 @@
     "søknad om mer opplæring for lærlinger",
     "søknad om mer opplæring i enkeltfag",
     "søknad om mer opplæring i trøndelag",
-    "søknad om nettundervisning ved notodden ressurssenter",
     "søknad om reservert skoleplass - for elev som må avbryte opplæringa",
     "søknad om reservert skoleplass for utvekslingselevar",
     "søknad om restplass",
@@ -266,10 +259,6 @@
     "søknad om skoleplass ved mellomåsen skole og voksenopplæring",
     "søknad om status som prioritert gjesteelev i innlandet",
     "søknad om tilleggspoeng for søkarar til idrettsfag",
-    "søknad om unntak fra bestått i fellesfag",
-    "søknad om unntak fra fellesfag yrkesfag",
-    "søknad om unntak fra krav om bestått i fellesfag",
-    "søknad om unntak frå bestått i fellesfag",
     "søknad om å bli prioritert gjesteelev i finnmark",
     "søknad om å slutte i fag",
     "søknad på skoleplass tana videregående skole",
@@ -315,7 +304,7 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 51,
+   "skjema": 41,
    "enheter_med_skjema": 10
   },
   {
@@ -760,8 +749,7 @@
    "sentralisert": null,
    "klynger": [
     "melding om behov for tilrettelegging i vgo",
-    "overgangsskjema om behov for tilrettelegging",
-    "samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring"
+    "overgangsskjema om behov for tilrettelegging"
    ],
    "ytre_lister": [
     "KOSTRA 562"
@@ -793,8 +781,8 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 3,
-   "enheter_med_skjema": 3
+   "skjema": 2,
+   "enheter_med_skjema": 2
   },
   {
    "id": "fk:vgo-skolemiljo",
@@ -1375,7 +1363,7 @@
     "elevar, lærlingar, praksisbrevkandidatar og privatistar i vidaregåande opplæring"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-54 (ansvar for å utferde vitnemål, fag- og sveinebrev og praksisbrev) og § 9-51 tredje ledd (kompetansebevis for lærlingar, lærekandidatar og privatistar)",
+   "hjemmel_tekst": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-54 (ansvar for å utferde vitnemål, fag- og sveinebrev og praksisbrev), § 9-51 tredje ledd (kompetansebevis for lærlingar, lærekandidatar og privatistar) og § 9-49 (fylkeskommunen avgjer søknader om vitnemål, fag- og sveinebrev og praksisbrev for dei med store lærevanskar som ikkje har bestått eitt eller to fellesfag)",
    "hjemler": [
     {
      "kilde": "lov-2023-06-09-30",
@@ -1388,6 +1376,10 @@
     {
      "kilde": "forskrift-2024-06-03-900",
      "eid": "§9-51"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-49"
     }
    ],
    "hjemler_uloste": [],
@@ -1416,13 +1408,17 @@
     "bestillingsskjema fagdokumentasjon",
     "bestillingsskjema vitnemål / kompetansebevis for privatistar",
     "bestillingsskjema vitnemål / kompetansebevis frå skolen",
-    "privatister - bestilling av fagdokumentasjon"
+    "privatister - bestilling av fagdokumentasjon",
+    "søknad om unntak fra bestått i fellesfag",
+    "søknad om unntak fra fellesfag yrkesfag",
+    "søknad om unntak fra krav om bestått i fellesfag",
+    "søknad om unntak frå bestått i fellesfag"
    ],
    "ytre_lister": [
     "KOSTRA 511-581"
    ],
    "merknader": [
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Retten til dokumentasjon følgjer av oppll. § 5-4 andre ledd; forskrifta § 9-54 legg utferdinga til skolen/fylkeskommunen, og § 9-51 tredje ledd legg kompetansebevis for lærlingar, lærekandidatar og privatistar til fylkeskommunen. Målgruppa er dei som lova gir rett (§ 5-4 andre ledd), ikkje alle innbyggjarar og verksemder. Formålet gjentok resultatet."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Retten til dokumentasjon følgjer av oppll. § 5-4 andre ledd; forskrifta § 9-54 legg utferdinga til skolen/fylkeskommunen, og § 9-51 tredje ledd legg kompetansebevis for lærlingar, lærekandidatar og privatistar til fylkeskommunen. Målgruppa er dei som lova gir rett (§ 5-4 andre ledd), ikkje alle innbyggjarar og verksemder. Formålet gjentok resultatet. Skjemamønster M3: «Søknad om unntak frå (krav om) bestått i fellesfag» er søknad om dokumentasjon etter opplæringsforskrifta § 9-49, som fylkeskommunen avgjer (tredje ledd). Begge måleagentene i måling 1 sa det same. Paragrafen manglar i masteren for dokumentasjon, så han er lagd til, og skjemaa er flytta hit frå inntaksmasteren."
    ],
    "jurist_funn": [
     "FK-06"
@@ -1450,7 +1446,7 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 12,
+   "skjema": 16,
    "enheter_med_skjema": 6
   },
   {
@@ -1691,13 +1687,11 @@
     "klage på ikke bestått fag-/svenne- eller kompetanseprøve",
     "klage på ikke bestått fag-/svenneprøve eller kompetanseprøve",
     "klage på ikkje bestått fag-/sveineprøve eller kompetanseprøve",
-    "melding fra prøvenemd",
     "oppmelding til fagprøve - voksne - rkv og mfy",
     "oppmelding til fagprøve for elev",
     "søknad om særskilt tilrettelagt fag-, svenne- eller kompetanseprøve",
     "søknad om særskilt tilrettelegging av fagprøve / svenneprøve",
-    "søknad om tilrettelegging på fag-/ svenne eller kompetanseprøve",
-    "tilleggsprotokoll ved en ikke bestått fag-/ svenne- eller kompetanseprøve"
+    "søknad om tilrettelegging på fag-/ svenne eller kompetanseprøve"
    ],
    "ytre_lister": [
     "KOSTRA 570"
@@ -1732,7 +1726,7 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 13,
+   "skjema": 11,
    "enheter_med_skjema": 6
   },
   {
@@ -2957,7 +2951,6 @@
    "vakter": [],
    "sentralisert": null,
    "klynger": [
-    "kontaktskjema kollektiv - billettkontroll og gebyr",
     "skjema for refusjon"
    ],
    "ytre_lister": [
@@ -2994,8 +2987,8 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 1,
-   "enheter_med_skjema": 1
+   "skjema": 0,
+   "enheter_med_skjema": 0
   },
   {
    "id": "fk:drosjeloyve",
@@ -3681,103 +3674,6 @@
    },
    "skjema": 4,
    "enheter_med_skjema": 3
-  },
-  {
-   "id": "fk:veg-skilt",
-   "tittel": "Serviceskilt og vegvising til verksemder ved fylkesveg",
-   "gjenbruk": null,
-   "omrade": "Fylkesveg",
-   "pliktart": "kompetanse",
-   "lovpalagt": false,
-   "myndighetskilde": "forskrift_tillagt",
-   "rolle": "myndighetsutovelse",
-   "type": "myndighetsutovelse",
-   "formal": "Einskapleg og trafikksikker skilting.",
-   "resultat": "Vedtak om oppsetjing av serviceskilt eller verksemdsvising, med vedtak om eigendel.",
-   "malgruppe": [
-    "verksemder som søkjer om serviceskilt eller vegvising langs fylkesveg"
-   ],
-   "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "Skiltforskriften § 29 nr. 1 legger vedtak om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Vegtrafikkloven § 5 andre ledd andre punktum åpner for en forskrift som gir fylkeskommuner myndighet, men ingen slik forskrift er i korpuset. Fylkeskommunen er bare vegmyndighet for egenandelen (skiltforskriften §§ 38, 39 og 44). Masteren har dermed ikke hjemmel som fylkeskommunal tjeneste.",
-   "hjemler": [
-    {
-     "kilde": "lov-1965-06-18-4",
-     "eid": "§5"
-    },
-    {
-     "kilde": "forskrift-2005-10-07-1219",
-     "eid": "§29"
-    },
-    {
-     "kilde": "forskrift-2005-10-07-1219",
-     "eid": "§38"
-    },
-    {
-     "kilde": "forskrift-2005-10-07-1219",
-     "eid": "§39"
-    },
-    {
-     "kilde": "forskrift-2005-10-07-1219",
-     "eid": "§44"
-    }
-   ],
-   "hjemler_uloste": [],
-   "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39 og 44). Det finst ingen forskrift i korpuset etter vegtrafikkloven § 5 andre ledd andre punktum som overfører skiltmyndigheita. Heimelen er feil for fylkeskommunen (korpushull-runden). Om masteren skal flyttast til Statens vegvesen eller takast ut, avgjer prosjekteigaren.",
-   "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "regionalt skjønn",
-    "hjemmel_lokal_forskrift": null,
-    "lokalt_skjonn": null,
-    "styres_av_lokal_plan": false
-   },
-   "lokal_pris": null,
-   "betinget": null,
-   "vakter": [],
-   "sentralisert": null,
-   "klynger": [
-    "søknad om service og virksomhetsvisning",
-    "søknad om serviceskilt eller virksomhetsvisning",
-    "søknad om serviceskilt og skilt til verksemder"
-   ],
-   "ytre_lister": [
-    "KOSTRA 722"
-   ],
-   "merknader": [
-    "Skiltforskrifta som legg mynde til fylkeskommunen, er ikkje kontrollert i korpuset. Skiltforskrifta er ikkje i korpuset.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Skiltforskriften er i korpuset. Vedtak om serviceskilt er «kan treffe vedtak» (§ 29 nr. 1) utan rett for søkjaren, altså kompetanse med fritt skjønn innanfor skiltnormalane. Veglova § 9 andre ledd gjeld vegstyremakt etter veglova, ikkje skiltmyndigheit etter vegtrafikkloven, og er ikkje heimel for regional forskrift om skilting; nivået blir regionalt skjønn. Eigendelen (§§ 38–44) er pris og tel ikkje. Korpushull-runden: skiltforskriften er i korpuset, så ingen kilde mangler. § 29 nr. 1 legger vedtaket til Statens vegvesen, og korpuset har ingen forskrift etter vegtrafikkloven § 5 andre ledd som gir fylkeskommunen myndigheten. Hjemmelen er feil for fylkeskommunen, ikke usikker. To juristagenter sier det samme.",
-    "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
-   ],
-   "jurist_funn": [
-    "FK-16",
-    "FK-16"
-   ],
-   "maling": {
-    "hjemmel": {
-     "status": "feil",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
-     "rettet_etter_malingen": true,
-     "grunn": "Skiltforskriften § 29 nr. 1 legger vedtaket til Statens vegvesen; korpuset har ingen delegering til fylkeskommunen."
-    },
-    "formal_resultat": {
-     "status": "sikker",
-     "runde": "2",
-     "i_utvalget": false,
-     "begge_riktig": null,
-     "rettet_etter_malingen": false
-    },
-    "niva": {
-     "status": "sikker",
-     "runde": "3",
-     "i_utvalget": true,
-     "begge_riktig": true,
-     "rettet_etter_malingen": false
-    }
-   },
-   "skjema": 5,
-   "enheter_med_skjema": 5
   },
   {
    "id": "fk:kml-undersoking",
@@ -5468,13 +5364,23 @@
    "hjelp til å fjerne krypsiv": "Rettingsrunden: En anmodning om hjelp til å fjerne krypsiv er ikke en søknad om løyve til fysiske tiltak etter forskrift om fysiske tiltak i vassdrag § 1. Bistandsordningen har ingen master. Ikke plassert.",
    "innsending av dokumentasjon til karriere agder": "Rettingsrunden: Navnet sier bare at dokumentasjon sendes til Karriere Agder, ikke hvilken sak (karriererettleiing, realkompetansevurdering eller inntak for vaksne). Ikke plassert.",
    "klage på gebyr": "Rettingsrunden: «Klage på gebyr» sier ikke hvilket gebyr eller hvilken sak det gjelder. Kollektivtransport følger ikke av navnet eller url-en. Ikke plassert.",
+   "kontaktskjema kollektiv - billettkontroll og gebyr": "Mønster M2: masteren er fylkeskommunens ansvar for å yte godtgjøring til rutetransport (yrkestransportlova § 22). Billettkontroll, gebyr og refusjon til passasjerer er forholdet mellom passasjer og operatør eller administrasjonsselskap, ikke et vedtak etter § 22. Ikke plassert.",
    "krav om refusjon": "Rettingsrunden: «Krav om refusjon» sier ikke hva som skal refunderes. Ikke plassert.",
+   "nettskolen - påmelding til nettundervisning": "Mønster M2: påmelding til fag eller kurs i en nettskole er organisering av opplæringstilbudet, ofte for elever som alt har skoleplass eller for voksne. Det er ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det er. Ikke plassert.",
    "nettundervisning ved trysil videregående skole": "Rettingsrunden: Begge måleagentene i måling 3: uklart om det er inntak eller påmelding til enkeltfag på nett. Ikke plassert.",
    "oppfølgingsavtale": "Rettingsrunden: «Oppfølgingsavtale» sier ikke hva saken er. Det kan like gjerne være oppfølgingstenesta eller oppfølging i læreforhold som inntak. Ikke plassert.",
    "oppmelding easa part-66 eksamen versjon2": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
    "overgangsskjema": "Rettingsrunden: «Overgangsskjema» uten mer informasjon. Det kan gjelde tilrettelegging, ITO eller inntak, og navnet avgjør det ikke. Ikke plassert.",
+   "permisjonssøknad for deltakere ved nettskolen i nordland": "Mønster M2: påmelding til fag eller kurs i en nettskole er organisering av opplæringstilbudet, ofte for elever som alt har skoleplass eller for voksne. Det er ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det er. Ikke plassert.",
+   "påmelding til programfag ved nettskolen i nordland": "Mønster M2: påmelding til fag eller kurs i en nettskole er organisering av opplæringstilbudet, ofte for elever som alt har skoleplass eller for voksne. Det er ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det er. Ikke plassert.",
    "refusjon av reisepenger og periodekort": "Rettingsrunden: Begge måleagentene i måling 3: kan være skyssgodtgjøring for elever (oppll. § 9-1) eller refusjon til passasjerer, ikke yrkestransportlova § 22. Ikke plassert.",
-   "samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs": "Rettingsrunden: Begge måleagentene i måling 3: samtykket gjelder trolig sakkyndig vurdering for individuelt tilrettelagt opplæring (oppll. § 11-7 tredje ledd), ikke tilrettelegging etter §§ 11-4 og 11-5. Navnet avgjør ikke saken. Ikke plassert.",
+   "samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring": "Mønster M2: samtykket gjelder trolig sakkyndig vurdering for individuelt tilrettelagt opplæring (oppll. § 11-7 tredje ledd), ikke fysisk tilrettelegging eller personlig assistanse (§§ 11-4 og 11-5). Navnet avgjør ikke saken. Ikke plassert.",
+   "samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs": "Mønster M2: samtykket gjelder trolig sakkyndig vurdering for individuelt tilrettelagt opplæring (oppll. § 11-7 tredje ledd), ikke fysisk tilrettelegging eller personlig assistanse (§§ 11-4 og 11-5). Navnet avgjør ikke saken. Ikke plassert.",
+   "søknad om fag - nettskolen i agder": "Mønster M2: påmelding til fag eller kurs i en nettskole er organisering av opplæringstilbudet, ofte for elever som alt har skoleplass eller for voksne. Det er ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det er. Ikke plassert.",
+   "søknad om nettundervisning ved notodden ressurssenter": "Mønster M2: påmelding til fag eller kurs i en nettskole er organisering av opplæringstilbudet, ofte for elever som alt har skoleplass eller for voksne. Det er ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det er. Ikke plassert.",
+   "søknad om service og virksomhetsvisning": "Flyttet til Statens vegvesen (prosjekteierens avgjørelse 2026-12-25). Skiltforskriften § 29 nr. 1 legger vedtaket om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Fylkeskommunen tar imot søknaden og forbereder saken etter Statens vegvesens saksbehandlingsrutine fra 2020, men treffer ikke vedtaket. Skjemaet er fylkeskommunens mottak, ikke en fylkeskommunal tjeneste.",
+   "søknad om serviceskilt eller virksomhetsvisning": "Flyttet til Statens vegvesen (prosjekteierens avgjørelse 2026-12-25). Skiltforskriften § 29 nr. 1 legger vedtaket om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Fylkeskommunen tar imot søknaden og forbereder saken etter Statens vegvesens saksbehandlingsrutine fra 2020, men treffer ikke vedtaket. Skjemaet er fylkeskommunens mottak, ikke en fylkeskommunal tjeneste.",
+   "søknad om serviceskilt og skilt til verksemder": "Flyttet til Statens vegvesen (prosjekteierens avgjørelse 2026-12-25). Skiltforskriften § 29 nr. 1 legger vedtaket om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Fylkeskommunen tar imot søknaden og forbereder saken etter Statens vegvesens saksbehandlingsrutine fra 2020, men treffer ikke vedtaket. Skjemaet er fylkeskommunens mottak, ikke en fylkeskommunal tjeneste.",
    "søknad om tilskudd til verneverdige kulturminner": "Rettingsrunden: Tilskudd til verneverdige (ikke fredete) kulturminner er ikke kulturtilskudd og faller utenfor forskrift om tilskudd til fredete kulturminner i privat eie § 3. Ingen master passer. Ikke plassert.",
    "søknad om tilskudd til å tette tak": "Rettingsrunden: Tilskudd til istandsetting av bygninger er ikke kulturtilskudd. Forskrift om tilskudd til fredete kulturminner i privat eie § 3 gjelder bare fredete kulturminner, og navnet sier ikke at ordningen er begrenset til dem. Ikke plassert.",
    "søknad til fundament": "Rettingsrunden: «Søknad til Fundament» sier ikke hva ordningen er. Næringstilskudd følger ikke av navnet eller url-en. Ikke plassert.",
@@ -5560,6 +5466,7 @@
    "medarbeidersamtale - referat": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "medlemsregistrering knx norge": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "melde interesse for å ta imot lærlingar frå eit anna europeisk land": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "melding fra prøvenemd": "Mønster M4: prøvenemnda er fylkeskommunens eget organ (opplæringsforskrifta § 9-55 og § 9-59). Melding og protokoll fra nemnda er intern saksbehandling, ikke en handling fra kandidaten. Ikke en tjeneste.",
    "melding om anskaffelse over 500.000,": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "melding om skade på eiendom": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "melding om skade på kjøretøy": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -5652,6 +5559,7 @@
    "tilgang fra utlandet": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "tilgang til historisk personaldokumentasjon": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "tillatelse til deling av informasjon mellom videregående skoler ved skolebytte": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
+   "tilleggsprotokoll ved en ikke bestått fag-/ svenne- eller kompetanseprøve": "Mønster M4: prøvenemnda er fylkeskommunens eget organ (opplæringsforskrifta § 9-55 og § 9-59). Melding og protokoll fra nemnda er intern saksbehandling, ikke en handling fra kandidaten. Ikke en tjeneste.",
    "universitetstannklinikken - egenerklæring": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "utviklingssamtale for ledere": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "vadsø vgs - vedleggsskjema toppidrett": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
@@ -5661,8 +5569,85 @@
    "veiledninger forsvaret": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "ønske om digitalt skjema": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd)."
   },
-  "utelat_handlinger": {}
+  "utelat_handlinger": {},
+  "monstre": [
+   {
+    "id": "M2a",
+    "beskrivelse": "Påmelding til nettskole eller nettundervisning tildelt inntaksmasteren.",
+    "funnet_i": "måling 3 (nettundervisning ved Trysil videregående skole), rettet for én klynge etter måling 3",
+    "klynger": [
+     "nettskolen - påmelding til nettundervisning",
+     "permisjonssøknad for deltakere ved nettskolen i nordland",
+     "påmelding til programfag ved nettskolen i nordland",
+     "søknad om fag - nettskolen i agder",
+     "søknad om nettundervisning ved notodden ressurssenter"
+    ],
+    "skjema": 6
+   },
+   {
+    "id": "M2b",
+    "beskrivelse": "Samtykkeerklæring for «tilrettelegging og opplæring» ved én skole.",
+    "funnet_i": "måling 3 (Mosjøen vgs), rettet for én klynge etter måling 3; tvillingen ved Mellomåsen sto igjen",
+    "klynger": [
+     "samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring",
+     "samtykkeerklæring - tilrettelegging og opplæring ved mosjøen vgs"
+    ],
+    "skjema": 2
+   },
+   {
+    "id": "M2c",
+    "beskrivelse": "Refusjon, billettkontroll og gebyr tildelt kollektivmasteren.",
+    "funnet_i": "måling 2 (krav om refusjon) og måling 3 (refusjon av reisepenger), begge uenige eller enige feil",
+    "klynger": [
+     "kontaktskjema kollektiv - billettkontroll og gebyr"
+    ],
+    "skjema": 1
+   },
+   {
+    "id": "M3",
+    "beskrivelse": "Søknad om unntak fra (krav om) bestått i fellesfag tildelt inntaksmasteren.",
+    "funnet_i": "måling 1 (enige feil) og måling 2 (uenige)",
+    "klynger": [
+     "søknad om unntak fra bestått i fellesfag",
+     "søknad om unntak fra fellesfag yrkesfag",
+     "søknad om unntak fra krav om bestått i fellesfag",
+     "søknad om unntak frå bestått i fellesfag"
+    ],
+    "skjema": 4
+   },
+   {
+    "id": "M4",
+    "beskrivelse": "Skjema fra eller til prøvenemnda tildelt fagprøvemasteren.",
+    "funnet_i": "gjennomgang av populasjonen etter måling 3 (regelen «prøvenemnd er intern» sto alt i generatoren, men to klynger var tildelt)",
+    "klynger": [
+     "melding fra prøvenemd",
+     "tilleggsprotokoll ved en ikke bestått fag-/ svenne- eller kompetanseprøve"
+    ],
+    "skjema": 2
+   }
+  ]
  },
+ "flyttede": [
+  {
+   "id": "fk:veg-skilt",
+   "tittel": "Serviceskilt og vegvising til verksemder ved fylkesveg",
+   "hjemmel_tekst": "Skiltforskriften § 29 nr. 1 legger vedtak om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Vegtrafikkloven § 5 andre ledd andre punktum åpner for en forskrift som gir fylkeskommuner myndighet, men ingen slik forskrift er i korpuset. Fylkeskommunen er bare vegmyndighet for egenandelen (skiltforskriften §§ 38, 39 og 44). Masteren har dermed ikke hjemmel som fylkeskommunal tjeneste.",
+   "til": {
+    "fasit": "skiltforskriften.json",
+    "id": "svv-serviceskilt",
+    "organisasjonsnummer": "971032081",
+    "navn": "Statens vegvesen"
+   },
+   "avgjort": "prosjekteierens avgjørelse 2026-12-25",
+   "grunn": "Flyttet til Statens vegvesen (prosjekteierens avgjørelse 2026-12-25). Skiltforskriften § 29 nr. 1 legger vedtaket om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Fylkeskommunen tar imot søknaden og forbereder saken etter Statens vegvesens saksbehandlingsrutine fra 2020, men treffer ikke vedtaket. Skjemaet er fylkeskommunens mottak, ikke en fylkeskommunal tjeneste.",
+   "klynger": [
+    "søknad om service og virksomhetsvisning",
+    "søknad om serviceskilt eller virksomhetsvisning",
+    "søknad om serviceskilt og skilt til verksemder"
+   ],
+   "skjema": 5
+  }
+ ],
  "klager": [],
  "ikke_mastere": [
   {
@@ -5799,11 +5784,6 @@
    "kilde": "rettingsrunden"
   },
   {
-   "tema": "Serviceskilt og vegvising til verksemder ved fylkesveg (fk:veg-skilt)",
-   "tekst": "Skiltforskriften § 29 nr. 1 i korpuset legg skiltmyndigheita for fylkesveg til Statens vegvesen, ikkje fylkeskommunen. Fylkeskommunen er berre vegmyndigheit for eigendelen (§§ 38, 39 og 44). Det finst ingen forskrift i korpuset etter vegtrafikkloven § 5 andre ledd andre punktum som overfører skiltmyndigheita. Heimelen er feil for fylkeskommunen (korpushull-runden). Om masteren skal flyttast til Statens vegvesen eller takast ut, avgjer prosjekteigaren.",
-   "kilde": "rettingsrunden"
-  },
-  {
    "tema": "Løyve til jakt på kystsel (fk:kystsel)",
    "tekst": "Føresegna seier ikkje uttrykkeleg «i forskrift». Maksimalkvoten kunne òg setjast som vilkår i kvart enkelt løyve; då ville nivået vere lokalt_skjonn. Vurdert som generell regel fordi han gjeld eit angitt område og alle jegerar der.",
    "kilde": "rettingsrunden"
@@ -5878,35 +5858,36 @@
   "lovpalagte": 34,
   "lovpalagte_mot_innbyggere_virksomheter": 34,
   "lovpalagte_mot_kommunene": 0,
-  "kompetanser": 21,
+  "kompetanser": 20,
   "kompetanser_mot_kommunene": 0,
   "tilleggstyper": 11,
   "klager_som_handling": 0,
   "ikke_mastere": 7,
   "sentraliserte": 0,
   "hjemmel_usikker": 0,
-  "mastere_uten_skjema": 15,
+  "mastere_uten_skjema": 16,
   "per_niva": {
    "lokal_forskrift_pakrevd": 2,
    "lokal_forskrift_mulig": 10,
    "nasjonalt_lik": 27,
-   "lokalt_skjonn": 16
+   "lokalt_skjonn": 15
   },
   "per_myndighetskilde": {
    "lov_direkte": 38,
-   "forskrift_tillagt": 16,
+   "forskrift_tillagt": 15,
    "delegert_statlig": 1
   },
   "skjema_i_kilden": 646,
   "skjemarader_i_rapporten": 655,
-  "skjema_til_master": 295,
+  "skjema_til_master": 280,
   "skjema_til_tillegg": 152,
   "skjema_til_klage": 0,
-  "skjema_ikke_tjeneste": 179,
-  "skjema_feil_gruppe": 4,
-  "skjema_ikke_plassert": 20,
+  "skjema_ikke_tjeneste": 181,
+  "skjema_feil_gruppe": 9,
+  "skjema_ikke_plassert": 28,
   "skjema_med_flere_mal": 4,
   "enheter_med_skjema": 11,
-  "medlemmer": 15
+  "medlemmer": 15,
+  "flyttede": 1
  }
 }

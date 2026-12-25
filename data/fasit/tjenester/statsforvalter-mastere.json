@@ -943,7 +943,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "Sentraliseringa til Statsforvalteren i Vestfold og Telemark gjeld truleg den digitale gravferdsmeldinga (§ 25), ikkje godkjenning av vedtekter og løyve etter § 4, som alle embeta har. Feltet «sentralisert» bør flyttast til ein eigen master for § 25. Målgruppa «kommuner» følgjer avgjerd 2, men gravplassmyndigheita er som regel kyrkjeleg fellesråd (§ 23 første ledd).",
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -961,15 +961,15 @@
       "navn": "Statsforvalteren i Vestfold og Telemark"
      }
     ],
-    "kilde": "hovedinstruksen 2024 (utenfor korpus)",
+    "kilde": "hovedinstruksen 2024 (utenfor korpus); statsforvalteren.no: «Oppgavene for hele landet er samlet hos Statsforvalteren i Vestfold og Telemark» (utdatert.statsforvalteren.no/nb/vestfold-og-telemark/gravplassmyndighet/, oppdatert 03.01.2025, lest 2026-12-25)",
     "merknad": null
    },
    "klynger": [],
    "ytre_lister": [],
    "merknader": [
     "Retta mot gravplassmyndigheita; teljast for seg. Sentraliseringa til Vestfold og Telemark kan ikkje kontrollerast i korpuset.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Klage etter § 24 er ei handling under førsteinstansen sin master (avgjerd 1) og er teken ut av tittelen. Digital gravferdsmelding etter § 25 er ein «kan»-kompetanse retta mot etterlatne, ikkje mot gravplassmyndigheita, og er teken ut (avgjerd 3). § 4 og § 21 er dei berande paragrafane mot kommunen og gravplassmyndigheita.",
-    "Sentralisert (avgjørelse 6): lagt til Statsforvalteren i Vestfold og Telemark. Kilde: hovedinstruksen 2024 (utenfor korpus)."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Klage etter § 24 er ei handling under førsteinstansen sin master (avgjerd 1) og er teken ut av tittelen. Digital gravferdsmelding etter § 25 er ein «kan»-kompetanse retta mot etterlatne, ikkje mot gravplassmyndigheita, og er teken ut (avgjerd 3). § 4 og § 21 er dei berande paragrafane mot kommunen og gravplassmyndigheita. Oppfølginga av #607: statsforvalteren.no seier at «oppgavene for hele landet er samlet hos Statsforvalteren i Vestfold og Telemark», òg godkjenning av gravplassplanar og vedtekter. Sentraliseringa gjeld heile masteren, ikkje berre den digitale gravferdsmeldinga.",
+    "Sentralisert (avgjørelse 6): lagt til Statsforvalteren i Vestfold og Telemark. Kilde: hovedinstruksen 2024 (utenfor korpus); statsforvalteren.no: «Oppgavene for hele landet er samlet hos Statsforvalteren i Vestfold og Telemark» (utdatert.statsforvalteren.no/nb/vestfold-og-telemark/gravplassmyndighet/, oppdatert 03.01.2025, lest 2026-12-25)."
    ],
    "jurist_funn": [
     "SF-11"
@@ -1422,7 +1422,6 @@
    "sentralisert": null,
    "klynger": [
     "melding til verjemålsavdelinga hos statsforvaltaren",
-    "vergemålsskjemaer",
     "verjeerklæring",
     "verjegodtgjering",
     "verjemål, samtykkeerklæring",
@@ -1460,8 +1459,8 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 17,
-   "enheter_med_skjema": 3
+   "skjema": 16,
+   "enheter_med_skjema": 2
   },
   {
    "id": "sf:vergemal-mindrearig",
@@ -1510,7 +1509,6 @@
    "sentralisert": null,
    "klynger": [
     "melding til verjemålsavdelinga hos statsforvaltaren",
-    "vergemålsskjemaer",
     "verjemål for mindreårig person",
     "verjemål, statsforvaltarens godkjenning, samleskjema"
    ],
@@ -1542,8 +1540,8 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 7,
-   "enheter_med_skjema": 3
+   "skjema": 6,
+   "enheter_med_skjema": 2
   },
   {
    "id": "sf:fremtidsfullmakt",
@@ -1798,7 +1796,7 @@
     "personar med psykisk utviklingshemming som kommunen har gjort vedtak om tvang og makt overfor"
    ],
    "teller": "kommuner",
-   "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-8, § 9-9; § 9-11 første ledd (klage på avgjerd etter § 9-5 tredje ledd bokstav a)",
+   "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-8 (statsforvaltaren skal overprøve vedtak etter § 9-5 tredje ledd bokstav b og c) og § 9-9 tredje ledd (dispensasjon frå utdanningskravet). Klage etter § 9-11 første ledd på beslutning etter § 9-5 tredje ledd bokstav a er ei handling under kommunen sin master (avgjerd 1, sf:klage-tvang-hol9).",
    "hjemler": [
     {
      "kilde": "lov-2011-06-24-30",
@@ -1807,15 +1805,11 @@
     {
      "kilde": "lov-2011-06-24-30",
      "eid": "§9-9"
-    },
-    {
-     "kilde": "lov-2011-06-24-30",
-     "eid": "§9-11"
     }
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "Klage på beslutning etter § 9-5 tredje ledd bokstav a (§ 9-11 første ledd) er statsforvaltaren som klageinstans og skal etter avgjerd 1 vere ei handling under kommunen sin master, ikkje ein del av denne masteren; den står likevel i heimelteksten her.",
+   "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1833,7 +1827,7 @@
    "ytre_lister": [],
    "merknader": [
     "Dispensasjon frå utdanningskravet (§ 9-9) er handling under masteren.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Helse- og omsorgstjenesteloven § 9-1 (formål), § 9-8 (statsforvaltaren skal overprøve vedtak etter § 9-5 tredje ledd b og c og prøve alle sider av saka) og § 9-9 tredje ledd. Overprøvinga gjeld kommunen sitt vedtak, men verknaden råkar brukaren, som òg er part og har klagerett (§ 9-11 andre ledd); målgruppa er utvida."
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Helse- og omsorgstjenesteloven § 9-1 (formål), § 9-8 (statsforvaltaren skal overprøve vedtak etter § 9-5 tredje ledd b og c og prøve alle sider av saka) og § 9-9 tredje ledd. Overprøvinga gjeld kommunen sitt vedtak, men verknaden råkar brukaren, som òg er part og har klagerett (§ 9-11 andre ledd); målgruppa er utvida. Oppfølginga av #607: klagedelen (§ 9-11 første ledd) er flytta til ei klage under kommunen sin master ho-tvang-utviklingshemming, med ein ny klagekant (k10). Overprøvinga etter § 9-8 er statsforvaltaren sitt eige vedtak og står att som master."
    ],
    "jurist_funn": [
     "SF-18"
@@ -2632,7 +2626,6 @@
     "forureining, akutt utslepp av avløpsvatn",
     "forureining, planlagt utslepp av avløpsvatn",
     "forureining, årleg rapportering for industri",
-    "forurensning - miljødirektoratets skjemaer for årlig rapportering",
     "forurensningsloven - informasjon og søknader",
     "mdu - rapporteringsskjema - sfvt",
     "mdu - søknadsskjema - sfvt",
@@ -2680,7 +2673,7 @@
      "rettet_etter_malingen": false
     }
    },
-   "skjema": 30,
+   "skjema": 29,
    "enheter_med_skjema": 9
   },
   {
@@ -4947,11 +4940,10 @@
     "kompetanse- og tenesteutviklingstilskot - søknad",
     "kompetanse- og tenesteutviklingstilskot – rapportering",
     "prosjektskjønn",
-    "stimuleringsmidlar til utviklingsprosjekt - barnevern - rapportering",
-    "tilskotsordningar på landbruksområdet"
+    "stimuleringsmidlar til utviklingsprosjekt - barnevern - rapportering"
    ],
    "merknader": [],
-   "skjema": 21
+   "skjema": 19
   },
   {
    "id": "sf-t:landbrukstilskudd",
@@ -4959,15 +4951,9 @@
    "lovpalagt": false,
    "merke": "ikke lovpålagt",
    "navn": null,
-   "hele_klynger": [
-    "regionalt miljøtilskot",
-    "skogskader",
-    "tilskot til avløysing ved sjukdom og fødsel m.m.",
-    "tilskot til drift av beitelag (organisert beitebruk)",
-    "tilskudd til avløsning ved sykdom og fødsel m.m."
-   ],
+   "hele_klynger": [],
    "merknader": [],
-   "skjema": 5
+   "skjema": 0
   }
  ],
  "skjemaregler": {
@@ -5062,21 +5048,6 @@
      }
     ]
    },
-   "vergemålsskjemaer": {
-    "modus": "alle",
-    "utelat": null,
-    "utelat_grunn": null,
-    "regler": [
-     {
-      "navn": "",
-      "mastere": [
-       "sf:vergemal-voksen",
-       "sf:vergemal-mindrearig"
-      ],
-      "grunn": "Rettingsrunden: Samleside for verjemålsskjema gjeld både vaksne og mindreårige."
-     }
-    ]
-   },
    "verjemål, statsforvaltarens godkjenning, samleskjema": {
     "modus": "alle",
     "utelat": null,
@@ -5099,6 +5070,7 @@
   "fjernede_klynger": {
    "barn og unges rett til å klage på barnevernet": "Klage: handling under førsteinstansens master (sf:klage-barnevern); statsforvalteren er klageinstans (avgjørelse 1).",
    "forbetringsrapport etter alvorleg hending": "Rettingsrunden: Forbedringsrapport etter alvorlig hendelse er virksomhetens melding i statsforvalterens tilsyn med virksomheten, ikke en tilsynssak etter anmodning fra pasient (pasient- og brukerrettighetsloven § 7-4). Ingen master dekker tilsyn med helsevirksomheter generelt. Ikke plassert.",
+   "forurensning - miljødirektoratets skjemaer for årlig rapportering": "Mønster M5: lenken er en samleside (vergemal.no/skjema eller miljodirektoratet.no/verktoy/skjema) for mange sakstyper og myndigheter, ikke ett skjema i én sak. Ikke plassert.",
    "forurensning - skjema fra statsforvalteren i agder (flere tema)": "Rettingsrunden: Samleside for flere skjematema om forurensning: meldinger, søknader og rapportering. Den er ikke ett skjema i én sak. Ikke plassert.",
    "grunntilskudd til autoriserte besøkssentre for natur": "Rettingsrunden: Grunntilskot til autoriserte besøkssenter for natur blir tildelt av Miljødirektoratet.",
    "klage på gjennomføring av lokal gitt eksamen": "Klage: handling under førsteinstansens master (sf:klage-vurdering); statsforvalteren er klageinstans (avgjørelse 1).",
@@ -5109,11 +5081,18 @@
    "klagesaker etter sosialtjenesteloven": "Klage: handling under førsteinstansens master (sf:klage-sosial); statsforvalteren er klageinstans (avgjørelse 1).",
    "pasientreise – oversendelse av klage": "Klage: handling under førsteinstansens master (sf:klage-pasient-bruker); statsforvalteren er klageinstans (avgjørelse 1).",
    "petroleumslege og dykkerlege": "Rettingsrunden: Søknad om godkjenning som petroleumslege eller dykkerlege er en sak etter helsekravforskriften § 7 (Helsedirektoratet eller den det bemyndiger), ikke overprøving eller dispensasjon etter § 17. Ingen master dekker § 7. Ikke plassert.",
+   "regionalt miljøtilskot": "Mønster M1: tilleggstypen er definert som tilskudd der kommunen treffer vedtaket (statsforvalteren informerer). Da hører skjemaet til en annen myndighet (definisjonen av skjemakobling). Kontrollert i korpuset for avløsning: «Vedtak om tilskot gjerast av kommunen» (forskrift 19. desember 2014 nr. 1821 § 9 første ledd). For regionalt miljøtilskudd og organisert beitebruk er forskriftene ikke i korpuset; skjemaet er Landbruksdirektoratets i Altinn, og søknaden sendes kommunen.",
+   "skogskader": "Mønster M1: tilleggstypen er definert som tilskudd der kommunen treffer vedtaket (statsforvalteren informerer). Da hører skjemaet til en annen myndighet (definisjonen av skjemakobling). Kontrollert i korpuset for avløsning: «Vedtak om tilskot gjerast av kommunen» (forskrift 19. desember 2014 nr. 1821 § 9 første ledd). For regionalt miljøtilskudd og organisert beitebruk er forskriftene ikke i korpuset; skjemaet er Landbruksdirektoratets i Altinn, og søknaden sendes kommunen.",
    "snøskuterløyper": "Skjema hos feil gruppe: en annen aktør treffer vedtaket.",
    "spreieareal for husdyrgjødsel": "Rettingsrunden: Spreieareal for husdyrgjødsel er ikkje tilskot; kommunen er myndigheit etter gjødselvareforskrifta.",
    "standpunktkarakter, oversending av klagar frå skulen": "Klage: handling under førsteinstansens master (sf:klage-vurdering); statsforvalteren er klageinstans (avgjørelse 1).",
+   "tilskot til avløysing ved sjukdom og fødsel m.m.": "Mønster M1: tilleggstypen er definert som tilskudd der kommunen treffer vedtaket (statsforvalteren informerer). Da hører skjemaet til en annen myndighet (definisjonen av skjemakobling). Kontrollert i korpuset for avløsning: «Vedtak om tilskot gjerast av kommunen» (forskrift 19. desember 2014 nr. 1821 § 9 første ledd). For regionalt miljøtilskudd og organisert beitebruk er forskriftene ikke i korpuset; skjemaet er Landbruksdirektoratets i Altinn, og søknaden sendes kommunen.",
+   "tilskot til drift av beitelag (organisert beitebruk)": "Mønster M1: tilleggstypen er definert som tilskudd der kommunen treffer vedtaket (statsforvalteren informerer). Da hører skjemaet til en annen myndighet (definisjonen av skjemakobling). Kontrollert i korpuset for avløsning: «Vedtak om tilskot gjerast av kommunen» (forskrift 19. desember 2014 nr. 1821 § 9 første ledd). For regionalt miljøtilskudd og organisert beitebruk er forskriftene ikke i korpuset; skjemaet er Landbruksdirektoratets i Altinn, og søknaden sendes kommunen.",
+   "tilskotsordningar på landbruksområdet": "Mønster M1 og M5: samlesiden i Altinn for tilskuddsmidler i landbruket dekker mange ordninger med ulik vedtaksmyndighet (kommunen eller statsforvalteren). Den kan ikke kobles til én tjeneste. Ikke plassert.",
+   "tilskudd til avløsning ved sykdom og fødsel m.m.": "Mønster M1: tilleggstypen er definert som tilskudd der kommunen treffer vedtaket (statsforvalteren informerer). Da hører skjemaet til en annen myndighet (definisjonen av skjemakobling). Kontrollert i korpuset for avløsning: «Vedtak om tilskot gjerast av kommunen» (forskrift 19. desember 2014 nr. 1821 § 9 første ledd). For regionalt miljøtilskudd og organisert beitebruk er forskriftene ikke i korpuset; skjemaet er Landbruksdirektoratets i Altinn, og søknaden sendes kommunen.",
    "utgreiings- og tilretteleggingstiltak": "Rettingsrunden: Utrednings- og tilretteleggingsmidler i landbruket er nå regionale tilretteleggingsmidler, og fylkeskommunen gir dem (forskrift om regionale tilretteleggingsmidler i landbruket § 2 og § 3; fk:tilretteleggingsmidler-landbruk). Kommunen gjør ikke vedtaket.",
    "vedtak om helsehjelp som pasienten motset seg": "Klage: handling under førsteinstansens master (sf:tvang-4a); statsforvalteren er klageinstans (avgjørelse 1).",
+   "vergemålsskjemaer": "Mønster M5: lenken er en samleside (vergemal.no/skjema eller miljodirektoratet.no/verktoy/skjema) for mange sakstyper og myndigheter, ikke ett skjema i én sak. Ikke plassert.",
    "vidareutdanning under skuleutvikling": "Rettingsrunden: Vidareutdanning for lærarar blir tildelt av Udir.",
    "vilttiltak": "Rettingsrunden: Ikkje landbrukstilskot der kommunen gjer vedtak; tilskot til vilttiltak frå statleg viltfond blir avgjort av fylkeskommunen og/eller Miljødirektoratet. Uvisst om statsforvaltaren har vedtaksmynde (sjå uklarheiter). Ikke plassert."
   },
@@ -5150,9 +5129,76 @@
    "verjegodtgjersle via dfø-portalen": "Ikke en tjeneste (intern, kontakt, rapportering eller prøvenemnd).",
    "verjemål, bli fast verje eller representant for eninsleg mindreårig asylsøkjar": "Rettingsrunden: Rekruttering av verjer og representantar."
   },
-  "utelat_handlinger": {}
+  "utelat_handlinger": {},
+  "monstre": [
+   {
+    "id": "M1",
+    "beskrivelse": "Landbrukstilskudd der kommunen treffer vedtaket, lagt på statsforvalteren.",
+    "funnet_i": "måling 1 (vilttiltak) og måling 3 (avløsning ved sykdom og fødsel), begge enige feil",
+    "klynger": [
+     "regionalt miljøtilskot",
+     "skogskader",
+     "tilskot til avløysing ved sjukdom og fødsel m.m.",
+     "tilskot til drift av beitelag (organisert beitebruk)",
+     "tilskudd til avløsning ved sykdom og fødsel m.m."
+    ],
+    "skjema": 5
+   },
+   {
+    "id": "M1b",
+    "beskrivelse": "Samleside for alle landbrukstilskudd.",
+    "funnet_i": "mønster M1 og M5",
+    "klynger": [
+     "tilskotsordningar på landbruksområdet"
+    ],
+    "skjema": 2
+   },
+   {
+    "id": "M5",
+    "beskrivelse": "Samleside med skjemaer for mange saker.",
+    "funnet_i": "måling 1 (vergemålsskjemaer, begge usikre)",
+    "klynger": [
+     "forurensning - miljødirektoratets skjemaer for årlig rapportering",
+     "vergemålsskjemaer"
+    ],
+    "skjema": 2
+   }
+  ]
  },
+ "flyttede": [],
  "klager": [
+  {
+   "id": "sf:klage-tvang-hol9",
+   "tittel": "Klage over beslutning om tvang og makt i nødssituasjonar overfor personar med psykisk utviklingshemming",
+   "formal": "Rettstryggleik når kommunen brukar skadeavvergjande tiltak i nødssituasjonar.",
+   "resultat": "Klagevedtak.",
+   "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-11 første ledd (beslutning etter § 9-5 tredje ledd bokstav a)",
+   "hjemmel_usikker": false,
+   "deler": [
+    {
+     "kant": {
+      "hjemmel": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+      "til": "kommune",
+      "ny": "k10",
+      "fra_begrep": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
+      "til_begrep": "eb25cd79-007e-404d-9cd5-c85800b65272",
+      "kantfil_kilde": "fasit:fsm-klager:k10"
+     },
+     "grunn": null,
+     "forsteinstans": [
+      {
+       "fasit": "kommune-mastere.json",
+       "id": "ho-tvang-utviklingshemming",
+       "tittel": "Tvang og makt overfor personer med utviklingshemming"
+      }
+     ]
+    }
+   ],
+   "ekstern": null,
+   "unntak": null,
+   "klynger": [],
+   "skjema": 0
+  },
   {
    "id": "sf:klage-navnesak",
    "tittel": "Klage i navnesaker",
@@ -6225,18 +6271,8 @@
    "kilde": "rettingsrunden"
   },
   {
-   "tema": "Godkjenning av gravplassvedtekter og løyve til anlegg og endring av gravplass (sf:gravplass-styring)",
-   "tekst": "Sentraliseringa til Statsforvalteren i Vestfold og Telemark gjeld truleg den digitale gravferdsmeldinga (§ 25), ikkje godkjenning av vedtekter og løyve etter § 4, som alle embeta har. Feltet «sentralisert» bør flyttast til ein eigen master for § 25. Målgruppa «kommuner» følgjer avgjerd 2, men gravplassmyndigheita er som regel kyrkjeleg fellesråd (§ 23 første ledd).",
-   "kilde": "rettingsrunden"
-  },
-  {
    "tema": "Forliksråd: lovlegkontroll av val og oppnemning av medlemmer, stadfortredarar og forsikring (sf:forliksrad)",
    "tekst": "Tilsynet med forliksråda (§ 58 andre ledd) er teke med i heimelen, men kan vere ein eigen tilsynsmaster.",
-   "kilde": "rettingsrunden"
-  },
-  {
-   "tema": "Overprøving av tvang og makt overfor personar med psykisk utviklingshemming (sf:tvang-hol9)",
-   "tekst": "Klage på beslutning etter § 9-5 tredje ledd bokstav a (§ 9-11 første ledd) er statsforvaltaren som klageinstans og skal etter avgjerd 1 vere ei handling under kommunen sin master, ikkje ein del av denne masteren; den står likevel i heimelteksten her.",
    "kilde": "rettingsrunden"
   },
   {
@@ -6327,7 +6363,7 @@
   "kompetanser": 25,
   "kompetanser_mot_kommunene": 1,
   "tilleggstyper": 2,
-  "klager_som_handling": 20,
+  "klager_som_handling": 21,
   "ikke_mastere": 4,
   "sentraliserte": 11,
   "hjemmel_usikker": 3,
@@ -6345,14 +6381,15 @@
   },
   "skjema_i_kilden": 440,
   "skjemarader_i_rapporten": 231,
-  "skjema_til_master": 290,
-  "skjema_til_tillegg": 26,
+  "skjema_til_master": 287,
+  "skjema_til_tillegg": 19,
   "skjema_til_klage": 45,
   "skjema_ikke_tjeneste": 78,
-  "skjema_feil_gruppe": 6,
-  "skjema_ikke_plassert": 22,
-  "skjema_med_flere_mal": 27,
+  "skjema_feil_gruppe": 11,
+  "skjema_ikke_plassert": 26,
+  "skjema_med_flere_mal": 26,
   "enheter_med_skjema": 13,
-  "medlemmer": 10
+  "medlemmer": 10,
+  "flyttede": 0
  }
 }
