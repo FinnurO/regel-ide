@@ -1,0 +1,1724 @@
+{
+ "gruppe": "g5",
+ "agent": "jurist runde 1",
+ "vurderinger": [
+  {
+   "id": "659a5bb4-6268-4d10-9cde-cc026f563a22",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-utleie-bosetting"
+   ],
+   "begrunnelse": "Registrering av privat bolig som kan leies ut til bosetting av flyktninger; passer typen.",
+   "hentet_side": false
+  },
+  {
+   "id": "fcb55d83-762c-496f-9657-e9ac2bf43bc9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-familiens-hus"
+   ],
+   "begrunnelse": "Påmelding til foreldreveiledning (ICDP) i familieteamet, et lavterskeltilbud til familier. Grensetilfelle mot tl-pamelding, men familiens hus er mer presist.",
+   "hentet_side": false
+  },
+  {
+   "id": "6094bc07-d22a-4bc5-b5e6-1e434c456958",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-felling-traer"
+   ],
+   "begrunnelse": "Søknad om trefelling på kommunalt friområde; kommunen som grunneier.",
+   "hentet_side": false
+  },
+  {
+   "id": "d5184bf2-58e1-458a-8d13-df3e3296a3cc",
+   "svar": "feil",
+   "riktig_mal": [
+    "lb-vernskog"
+   ],
+   "begrunnelse": "Melding om hogst i vernskog er en lovpålagt melding etter skogbruksloven § 12 og forskrift om vernskog; det finnes master lb-vernskog. Ikke felling på kommunal grunn.",
+   "hentet_side": false
+  },
+  {
+   "id": "4eb1ab85-d93d-498d-94d4-193ffd1a8079",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-fiske"
+   ],
+   "begrunnelse": "Fangstrapport for garnfiske hører til saken om fiskekort/garnfiske der kommunen forvalter fisket som grunneier.",
+   "hentet_side": false
+  },
+  {
+   "id": "add152bb-87fd-4256-b3d0-3211862e41fb",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Lenken er en PDF med kommunedelplanen, ikke et skjema eller en handling i en sak om frivilligsentral eller frivillighetsregister.",
+   "hentet_side": false
+  },
+  {
+   "id": "051de2a3-52f5-4126-aa26-180b840c6c1c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Søknad om kulturmidler til lag og foreninger.",
+   "hentet_side": false
+  },
+  {
+   "id": "0a3b80c0-54f9-4b1b-b072-b772ad41f5da",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-integrering"
+   ],
+   "begrunnelse": "Rapport om bruk av tilskudd hører til tilskuddet. Tilskuddet er driftsstøtte til innvandrerorganisasjoner, som passer tl-integrering, ikke den generelle tl-portaler.",
+   "hentet_side": false
+  },
+  {
+   "id": "13f3f9e9-891b-4e49-adc2-fbe3111a46ee",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-fritidskasse"
+   ],
+   "begrunnelse": "Søknad om støtte fra lokal fritidskasse.",
+   "hentet_side": false
+  },
+  {
+   "id": "1daf78e4-e772-4efc-bd19-39b124598adc",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-idrettsstipend"
+   ],
+   "begrunnelse": "Idrettsstipend for ungdom.",
+   "hentet_side": false
+  },
+  {
+   "id": "22dd00a5-841f-45df-8ad7-d160acf00e40",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-helse-velferd"
+   ],
+   "begrunnelse": "Tilskudd til frivillige og ideelle organisasjoner på helse- og sosialområdet.",
+   "hentet_side": false
+  },
+  {
+   "id": "2d918528-e2c0-4aac-bea4-11eedb8a4683",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ungdomsmidler"
+   ],
+   "begrunnelse": "Tilskudd til ungdomstiltak.",
+   "hentet_side": false
+  },
+  {
+   "id": "31ccc50c-1baa-4b2d-bea0-eaac5e5b014f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-integrering"
+   ],
+   "begrunnelse": "Tilskudd til integreringsarbeid i regi av frivillige (IMDi-midler). Ordningen er statlig finansiert, men kommunen fordeler midlene og treffer vedtak; typen bør få merknad om dette slik tl-spillemidler har.",
+   "hentet_side": false
+  },
+  {
+   "id": "37d33431-c50e-44e4-a73b-70bd657bdbb4",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-integrering"
+   ],
+   "begrunnelse": "Driftsstøtte til innvandrerorganisasjoner passer tl-integrering; restgruppen tl-andre-tilskudd skal bare brukes når ingen annen type passer.",
+   "hentet_side": false
+  },
+  {
+   "id": "3bcb5a15-fffc-4625-80da-5c4291abfd09",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Søknad om kulturmidler (KF-109B).",
+   "hentet_side": false
+  },
+  {
+   "id": "3cbc7c5b-517f-4a2c-a1cd-0c8634da3016",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Siden ber om opplysninger om den tilsette (tenesteområde, stilling, stillingsprosent): stipend til kompetanseutvikling for kommunens ansatte. Internt personalskjema.",
+   "hentet_side": true
+  },
+  {
+   "id": "3dcfaaf2-b3dc-4d4d-bda8-e367f5ca7098",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naermiljo"
+   ],
+   "begrunnelse": "Tilskudd til utendørsaktivitet i lokalsamfunnet; nærmiljøtilskudd.",
+   "hentet_side": false
+  },
+  {
+   "id": "4a0c579c-26c3-4323-90aa-721364d2e58a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-folkehelsemidler"
+   ],
+   "begrunnelse": "Folkehelsemidler til frivillige.",
+   "hentet_side": false
+  },
+  {
+   "id": "59c60fc0-1e3e-4e1d-8553-83b7eb77f006",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-idrett"
+   ],
+   "begrunnelse": "Idrettsmidler til idrettslag.",
+   "hentet_side": false
+  },
+  {
+   "id": "6a890132-6d6f-4814-8ba1-bebd8239eeec",
+   "svar": "usikker",
+   "riktig_mal": [
+    "tl-utdanningsstipend"
+   ],
+   "begrunnelse": "Stipendordning fra ungdommens kommunestyre; Acos-siden viser ingen beskrivelse, og navnet sier ikke om det er utdannings-, kultur- eller aktivitetsstipend.",
+   "hentet_side": true
+  },
+  {
+   "id": "6e52f103-7646-4323-ad34-78927f0f1ed4",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "URL-en er en vanlig nettside (…/tilskudd-priser-legater-stipender) som samler flere ordninger, ikke ett skjema; siden svarte 404 ved henting.",
+   "hentet_side": true
+  },
+  {
+   "id": "6ede540e-130c-4cd9-810a-514f8118c2bf",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-arrangement"
+   ],
+   "begrunnelse": "Tilskudd til idretts- og sportsarrangementer er arrangementstilskudd.",
+   "hentet_side": false
+  },
+  {
+   "id": "751a2be8-3746-4b8e-8181-a3cec6cbc4ef",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-seniormidler"
+   ],
+   "begrunnelse": "Aktivitetsmidler for seniorer.",
+   "hentet_side": false
+  },
+  {
+   "id": "75ced485-72b4-4391-98b0-28ac54a908bc",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-arrangement"
+   ],
+   "begrunnelse": "Tilskudd til frivillige organisasjoners kulturarrangementer.",
+   "hentet_side": false
+  },
+  {
+   "id": "79cf3e3c-30ea-4aa3-9efd-ec932be89dd8",
+   "svar": "usikker",
+   "riktig_mal": [
+    "tl-kulturpris"
+   ],
+   "begrunnelse": "«Priser og stipender» kan være forslag til pris eller søknad om stipend; Acos-siden viser ingen beskrivelse.",
+   "hentet_side": true
+  },
+  {
+   "id": "8b534a77-c45e-47ef-8fac-dd11a6d62a8b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-fritidskasse"
+   ],
+   "begrunnelse": "Fritidskassen.",
+   "hentet_side": false
+  },
+  {
+   "id": "8bcbff6d-9bc5-4289-a363-b9ca525ce04c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Søknad om tilskudd til kulturformål.",
+   "hentet_side": false
+  },
+  {
+   "id": "a05b9a64-ef1d-4aba-ab8d-add80b9f06be",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-fritidskasse"
+   ],
+   "begrunnelse": "Fritidsstipend til barn og unge er individuell støtte til fritidsaktiviteter, samme ordning som fritidskasse/fritidsstipend andre steder; ikke tiltak for barn og unge (tl-barn-unge).",
+   "hentet_side": false
+  },
+  {
+   "id": "ba6a003a-b6f3-4bfd-a269-ccdfb8c3b5e9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-rekruttering"
+   ],
+   "begrunnelse": "Stipend til studenter som melder flytting til kommunen; bosettingsstipend.",
+   "hentet_side": false
+  },
+  {
+   "id": "c3c79832-a65f-4216-91e8-6555b1ba6774",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturstipend"
+   ],
+   "begrunnelse": "Kommunens kulturstipend.",
+   "hentet_side": false
+  },
+  {
+   "id": "d202bae2-f3ef-419c-a74d-ebeef9d87e54",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Driftstilskudd til frivillige organisasjoner.",
+   "hentet_side": false
+  },
+  {
+   "id": "dad0c25c-ce77-4da6-8fce-2e03ee1abb48",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-helse-velferd"
+   ],
+   "begrunnelse": "Rapport om bruk av tilskudd til frivillige på helse- og velferdsområdet hører til tilskuddet, tl-helse-velferd, ikke tl-portaler.",
+   "hentet_side": false
+  },
+  {
+   "id": "21f7b620-1b50-499d-b2c0-1ba6c65e5b1e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturpris"
+   ],
+   "begrunnelse": "Forslag til kandidat til kultur- og frivilligprisen.",
+   "hentet_side": false
+  },
+  {
+   "id": "9725b72a-1dbc-4aec-bc00-1f907407f2d2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturpris"
+   ],
+   "begrunnelse": "Forslag til kandidat til frivillighetspris.",
+   "hentet_side": false
+  },
+  {
+   "id": "c82f6b90-f506-40ba-8346-38c1cf6c34ee",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturpris"
+   ],
+   "begrunnelse": "Nominasjon til byggeskikkpris; typen dekker også andre priser.",
+   "hentet_side": false
+  },
+  {
+   "id": "2cca66e8-6cf4-4f1f-8d7f-22224d737205",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ledsagerbevis"
+   ],
+   "begrunnelse": "Søknad om ledsagerbevis.",
+   "hentet_side": false
+  },
+  {
+   "id": "87eb2071-a534-4291-a645-6ca6f8558789",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ledsagerbevis"
+   ],
+   "begrunnelse": "Følgekort er ledsagerbevis.",
+   "hentet_side": false
+  },
+  {
+   "id": "acf5bd2a-9494-4f7d-8ffe-c419c57db3e6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ledsagerbevis"
+   ],
+   "begrunnelse": "Elektronisk søknad om følgjekort (ledsagerbevis).",
+   "hentet_side": false
+  },
+  {
+   "id": "ff247b92-e416-4431-8ec7-3cc3aa9f3e58",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ledsagerbevis"
+   ],
+   "begrunnelse": "Ledsagerbevis.",
+   "hentet_side": false
+  },
+  {
+   "id": "2315ad49-2e6d-4b0d-8ce9-f8ae369ce265",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Sjekkliste for kontroll av sikringsskap og elektrisk anlegg i bygning; kontroll/internkontroll, ikke leie av lokaler.",
+   "hentet_side": true
+  },
+  {
+   "id": "294d0816-7f72-4f59-8a21-d0c2cf9edf97",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-idrett"
+   ],
+   "begrunnelse": "Refusjon av strømutgifter på idrettsanlegg er driftsstøtte til idrettsanlegg (tl-idrett), ikke leie av kommunale lokaler.",
+   "hentet_side": false
+  },
+  {
+   "id": "367a0964-4f52-461f-9f4a-dd75965b6c4b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av kommunalt lokale.",
+   "hentet_side": false
+  },
+  {
+   "id": "7594c6c0-47c8-432b-833a-5263ce543b7c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av kommunalt amfi og bygg.",
+   "hentet_side": false
+  },
+  {
+   "id": "4e6eb8f9-b147-4a57-8eaa-e2702cfc18ec",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Søknad til kommunalt næringsfond.",
+   "hentet_side": false
+  },
+  {
+   "id": "5fd86de5-171c-45e9-bece-14ac73bd40f7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Søknad til næringsfond.",
+   "hentet_side": false
+  },
+  {
+   "id": "63626d1d-6b4a-4849-87b5-ce858bb1c4ad",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Kommunalt næringsfond.",
+   "hentet_side": false
+  },
+  {
+   "id": "7b6f3e03-a40c-4671-ad1a-27a56830a02b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Søknad til kommunens næringsfond via regionalforvaltning.no, som er saksbehandlingsportalen for kommunale næringsfond.",
+   "hentet_side": false
+  },
+  {
+   "id": "a02e24d8-7d9e-4501-8ebb-32039bc68d7f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Søknad til næringsfondet.",
+   "hentet_side": false
+  },
+  {
+   "id": "c82b32bd-8c5b-432f-9bb2-5ed39d843158",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Søknad til næringsfondet.",
+   "hentet_side": false
+  },
+  {
+   "id": "db89a270-3ea0-465f-b828-5b4fc817b518",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Søknad til kommunens næringsfond.",
+   "hentet_side": false
+  },
+  {
+   "id": "dbebc388-1279-4987-9f46-8e10a99d661e",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Rapport og anmodning om utbetaling av tilskudd fra kommunalt næringsfond hører til næringsfondet, ikke tl-portaler.",
+   "hentet_side": false
+  },
+  {
+   "id": "7a2c70a6-228c-439d-bf60-212bd532989b",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Erstatning for tiltak mot radioaktivitet (Tsjernobyl-ordningen) er en statlig ordning der kommunen bare formidler; ikke påmelding og ikke et kommunalt tilbud.",
+   "hentet_side": false
+  },
+  {
+   "id": "89dfa5e6-b83e-487a-ab8c-21c938de9e13",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-pamelding"
+   ],
+   "begrunnelse": "Påmelding til «Aktiv på dagtid», et frivillig aktivitetstilbud.",
+   "hentet_side": false
+  },
+  {
+   "id": "d7036dab-81db-44a6-a38d-d7235b342e7d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-pamelding"
+   ],
+   "begrunnelse": "Påmelding til foreldreveiledningskurs (COS-P). Merk at tilsvarende kurs andre steder er lagt til tl-familiens-hus; bør samordnes.",
+   "hentet_side": false
+  },
+  {
+   "id": "0799a2d2-503d-4e1f-acc5-8a42e51bdeda",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-spillemidler"
+   ],
+   "begrunnelse": "Søknad om spillemidler via anleggsregisteret; typen har merknad om statlig ordning.",
+   "hentet_side": false
+  },
+  {
+   "id": "15a96539-73ee-407a-a222-b082de153f2b",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "URL-en er en informasjonsside (…/kommunalt-tilskudd) om kommunale tilskudd generelt, ikke ett skjema; siden svarte 404 ved henting.",
+   "hentet_side": true
+  },
+  {
+   "id": "171990fe-f831-4af8-8542-a30d6d83475a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ungdomsmidler"
+   ],
+   "begrunnelse": "Økonomisk støtte fra ungdomsrådet.",
+   "hentet_side": false
+  },
+  {
+   "id": "2e91b7ed-3c70-4950-8fc1-8d52f3f15bdf",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naermiljo"
+   ],
+   "begrunnelse": "Vedlikeholdstilskudd til grendehus.",
+   "hentet_side": false
+  },
+  {
+   "id": "35e2ffad-17dd-4b7e-ba0a-e5ab528953bf",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-integrering"
+   ],
+   "begrunnelse": "IMDi-midler til integreringsarbeid i frivillige organisasjoner, fordelt av kommunen (se merknad ved Sarpsborg).",
+   "hentet_side": false
+  },
+  {
+   "id": "4868fb5c-3d3a-44b2-8ee0-5e2b3abbe77b",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Skjemaet heter «Kultur- og idrettstilskudd - søknad» (innhold bak ID-porten). Et felles tilskudd til kultur- og idrettslag er driftstilskudd til lag og foreninger (tl-kulturmidler), ikke et rent idretts- eller anleggstilskudd.",
+   "hentet_side": true
+  },
+  {
+   "id": "498e6ab0-6de7-4b98-96cd-ce6618e718bd",
+   "svar": "usikker",
+   "riktig_mal": [],
+   "begrunnelse": "Skjemaet ligger bak innlogging og siden har ingen beskrivelse. Navnet tyder på støtte til kompetanseheving for ansatte i helse og velferd (internt); i så fall feil, og uansett ikke digitaliseringsmidler.",
+   "hentet_side": true
+  },
+  {
+   "id": "4b5396e4-e01d-4cb3-93df-d403594bc1ea",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-rekruttering"
+   ],
+   "begrunnelse": "Innflyttertilskudd til studenter.",
+   "hentet_side": false
+  },
+  {
+   "id": "4da7bceb-b8e8-4163-9aa1-d525fcbeb2fb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-legat"
+   ],
+   "begrunnelse": "Søknad til legat.",
+   "hentet_side": false
+  },
+  {
+   "id": "58dbb66d-7412-42bc-8e61-db52321d28d7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-miljo-fiske"
+   ],
+   "begrunnelse": "Tilskudd fra fiskefond.",
+   "hentet_side": false
+  },
+  {
+   "id": "5c0da0e5-667d-4b35-891a-9467df1990c1",
+   "svar": "usikker",
+   "riktig_mal": [
+    "tl-utdanningsstipend"
+   ],
+   "begrunnelse": "Skjemaet ligger bak innlogging uten beskrivelse; «støtte til utdanning» kan gjelde kommunens ansatte (internt) eller innbyggere.",
+   "hentet_side": true
+  },
+  {
+   "id": "5d2bc7ab-787f-4636-90e8-7e9a066b3bee",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-arrangement"
+   ],
+   "begrunnelse": "Tilskudd til 17. mai-arrangement.",
+   "hentet_side": false
+  },
+  {
+   "id": "705f027b-dff0-420f-b003-ef31c4c561b8",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-miljo-fiske"
+   ],
+   "begrunnelse": "Tilskudd til innlevering av piggtråd er et lokalt miljøtilskudd; tl-miljo-fiske passer, og da skal restgruppen ikke brukes.",
+   "hentet_side": false
+  },
+  {
+   "id": "75b164e8-f1e5-4f10-844c-a11f3e7f5b01",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Informasjonsside som lister ni ordninger (kulturtilskudd, spillemidler, stipend, to priser, legat, fylkeskommunale tilskudd m.m.), ikke et skjema; kan ikke kobles presist til tl-kulturpris.",
+   "hentet_side": true
+  },
+  {
+   "id": "7d73aa68-8927-4e65-a1ed-2c20a61c1245",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-private-veier"
+   ],
+   "begrunnelse": "Tilskudd til private veier.",
+   "hentet_side": false
+  },
+  {
+   "id": "84464df1-ab05-4707-869a-a4978bd7bf9a",
+   "svar": "feil",
+   "riktig_mal": [
+    "tl-rekruttering"
+   ],
+   "begrunnelse": "Kompetansetilskudd til studier i helse- og sosialfag er rekrutteringsstipend (eventuelt for ansatte), ikke tilskudd til frivillige på helse- og velferdsområdet. Siden ligger bak innlogging uten beskrivelse.",
+   "hentet_side": true
+  },
+  {
+   "id": "98c375c2-f239-4bc4-82b4-dd21ee272b8e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-folkehelsemidler"
+   ],
+   "begrunnelse": "Folkehelsetilskudd.",
+   "hentet_side": false
+  },
+  {
+   "id": "9c3827a7-9486-43b2-b2af-dcc8b966b8cf",
+   "svar": "usikker",
+   "riktig_mal": [],
+   "begrunnelse": "Rapport hører til tilskuddet til sosiale entreprenører, men om det tilskuddet er et barn- og unge-tiltak er uklart.",
+   "hentet_side": false
+  },
+  {
+   "id": "c767cb0c-2134-4158-9305-6fe6122180bb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-beredskap"
+   ],
+   "begrunnelse": "Tilskudd til hjertestarter.",
+   "hentet_side": false
+  },
+  {
+   "id": "d5bae4e0-2f3e-49ca-8e30-40f5c7245ee8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Næringsstøtte.",
+   "hentet_side": false
+  },
+  {
+   "id": "d75266bc-466e-4b78-abb1-d86cf7a3c07f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Driftstilskudd fra kultur- og frivillighetsmidler.",
+   "hentet_side": false
+  },
+  {
+   "id": "e5f20874-a96e-4c2c-ba34-365a2edc4505",
+   "svar": "usikker",
+   "riktig_mal": [
+    "tl-fritidskasse"
+   ],
+   "begrunnelse": "Kontantkassa er trolig en ordning for kontingent/fritidsaktiviteter, men navnet avgjør ikke.",
+   "hentet_side": false
+  },
+  {
+   "id": "416b4fff-8253-45ca-aae7-b1de39a732ff",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-torg"
+   ],
+   "begrunnelse": "Bruk av offentlig areal (kommunen som grunneier), torg/salgsplass.",
+   "hentet_side": false
+  },
+  {
+   "id": "152946da-fef8-4ce4-8016-c87d8f37fe5b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-tt-kort"
+   ],
+   "begrunnelse": "Søknad om TT-kort.",
+   "hentet_side": false
+  },
+  {
+   "id": "bd96f6d3-5346-47c8-8a3d-a55dd54a8cf2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-rekruttering"
+   ],
+   "begrunnelse": "Gratis busskort til studenter som melder flytting; bosettingstiltak.",
+   "hentet_side": false
+  },
+  {
+   "id": "cf2f3b09-29f2-4f83-8473-c500441e3bde",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-rekruttering"
+   ],
+   "begrunnelse": "Samme ordning som forrige, annen skjemaplattform.",
+   "hentet_side": false
+  },
+  {
+   "id": "0aebf977-b56d-4bba-aaf7-b22fd046ef8a",
+   "svar": "usikker",
+   "riktig_mal": [
+    "tl-digitalisering"
+   ],
+   "begrunnelse": "Digitaliseringsmidler kan være til lag/innbyggere eller interne enheter; navnet avgjør ikke.",
+   "hentet_side": false
+  },
+  {
+   "id": "bbed4538-8dc3-4533-94de-357dd2c82e11",
+   "svar": "usikker",
+   "riktig_mal": [
+    "tl-digitalisering"
+   ],
+   "begrunnelse": "Som Malvik: uklart om ordningen er rettet mot innbyggere/lag eller intern.",
+   "hentet_side": false
+  },
+  {
+   "id": "012b8e40-25e6-48b4-a79d-7025f47cb140",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-folkehelsemidler"
+   ],
+   "begrunnelse": "Folkehelsemidler.",
+   "hentet_side": false
+  },
+  {
+   "id": "8f278be2-8b5f-43a8-8ed8-1d88b9d0f735",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-folkehelsemidler"
+   ],
+   "begrunnelse": "Folkehelsemidler.",
+   "hentet_side": false
+  },
+  {
+   "id": "e433c774-cd2b-4ccf-88c1-3476a5e6c131",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-folkehelsemidler"
+   ],
+   "begrunnelse": "Folkehelsemidler.",
+   "hentet_side": false
+  },
+  {
+   "id": "4459a22a-0078-49c3-a5b7-a543c81a8616",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Skuddpremie er en lokal, frivillig premieordning; ingen annen type passer.",
+   "hentet_side": false
+  },
+  {
+   "id": "96a5e0b2-c3f6-4f1e-99ef-a53899b1a0d2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-andre-tilskudd"
+   ],
+   "begrunnelse": "Skuddpremie; lokal ordning.",
+   "hentet_side": false
+  },
+  {
+   "id": "6625a88e-3649-4ff8-84a5-d2ef81898d42",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-tomt"
+   ],
+   "begrunnelse": "Søknad om tildeling av kommunal tomt.",
+   "hentet_side": false
+  },
+  {
+   "id": "b5302142-e641-4aed-bcd2-1489db222c2c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Søknad om treningstider i kommunale haller.",
+   "hentet_side": false
+  }
+ ],
+ "monstre": [
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet, k:naeringsfond",
+   "monster": "(?i)rapport",
+   "eksempler": [
+    "Rapportering kulturmidler",
+    "Rapport etter mottatte IMDi-midler",
+    "Rapporteringsskjema - Anmodning om utbetaling (kommunalt næringsfond)",
+    "Rapporteringskjema for tilskudd til helse- og velferdsformål",
+    "Rapport - bruk av tilskot frå Stryn ungdomsråd"
+   ],
+   "antall": 58,
+   "riktig_mal": [
+    "<typen til tilskuddet det rapporteres på>"
+   ],
+   "begrunnelse": "Rapport om bruk av et tilskudd hører til tilskuddet. Navneregelen sender alle rapporter til tl-portaler. Regelen bør i stedet bruke de vanlige navnereglene på resten av navnet: kulturmidler/kulturtilskudd → tl-kulturmidler, IMDi/integrering/innvandrer → tl-integrering, helse og velferd → tl-helse-velferd, næringsfond/næringsutvikling → tl-naeringsfond, arrangement/underskuddsgaranti → tl-arrangement, ungdomsråd → tl-ungdomsmidler, fritidskasse → tl-fritidskasse, stipend → tl-kulturstipend. Uten treff bør rapporten stå utildelt, ikke på tl-portaler."
+  },
+  {
+   "klynge": "k:frivillighet-registrering, k:pamelding-arrangement, k:bosetting-flyktninger",
+   "monster": "(?i)rapport",
+   "eksempler": [
+    "2025 - Rapport og regnskap for integreringsarbeid i regi av frivillige organisasjoner",
+    "Kultur og frivilligformål 2025 - Rapportering",
+    "Kultur - rapportskjema for arrangementsgaranti",
+    "Rapport - Tilskudd til frivillige organisasjoner med aktivitet for flyktninger"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "<typen til tilskuddet>"
+   ],
+   "begrunnelse": "Samme feil i de hele tilleggsklyngene: tilskuddsrapporter er havnet i frivillighet, påmelding og bosetting. Integrering → tl-integrering, kulturformål → tl-kulturmidler, arrangementsgaranti/arrangement → tl-arrangement, sommeraktiviteter for barn og unge → tl-barn-unge. Fangstrapportene i k:fiske er riktige."
+  },
+  {
+   "klynge": "k:felling-traer-kommunal-grunn",
+   "monster": "(?i)vernskog",
+   "eksempler": [
+    "Melding om hogst i vernskog",
+    "Hogst i vernskog - Melding (5528)",
+    "Søknad om hogst i vernskog",
+    "Melding om hogst i vernskog i Lofoten og Vesterålen"
+   ],
+   "antall": 24,
+   "riktig_mal": [
+    "lb-vernskog"
+   ],
+   "begrunnelse": "Melding om hogst i vernskog er en lovpålagt melding til kommunen etter skogbruksloven § 12 og vernskogforskriftene; masteren lb-vernskog finnes. Den gjelder privat skog, ikke kommunen som grunneier."
+  },
+  {
+   "klynge": "k:felling-traer-kommunal-grunn",
+   "monster": "(?i)kommunal bolig",
+   "eksempler": [
+    "Melde skade, vedlikeholdsbehov eller mangler i kommunal bolig",
+    "Opplysningsskjema ved tildeling av kommunal bolig"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Gjelder kommunal utleiebolig, ikke trefelling."
+  },
+  {
+   "klynge": "k:felling-traer-kommunal-grunn",
+   "monster": "enkeltnavn",
+   "eksempler": [
+    "Søknad om opptak ved anna Søknad om opptak ved anna skule i Time kommune"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "skole-plass"
+   ],
+   "begrunnelse": "Søknad om skolebytte."
+  },
+  {
+   "klynge": "k:felling-traer-kommunal-grunn",
+   "monster": "enkeltnavn",
+   "eksempler": [
+    "Tvedestrand kommunes kulturpris (kulturblomst) – forslag til kandidater"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-kulturpris"
+   ],
+   "begrunnelse": "Forslag til kulturpris."
+  },
+  {
+   "klynge": "k:felling-traer-kommunal-grunn",
+   "monster": "enkeltnavn",
+   "eksempler": [
+    "Søknad om salgs- og reklamerettigheter ved kommunale idrettsanlegg"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Bruk av kommunalt anlegg (privatrettslig), ikke trefelling."
+  },
+  {
+   "klynge": "k:felling-traer-kommunal-grunn, k:leie-lokaler-anlegg, k:torg-salgsplass",
+   "monster": "(?i)lokale forhandling|drøftingsreferat|drøftingsmøte",
+   "eksempler": [
+    "Krav ved lokale forhandlinger i Sør-Fron kommune 2025",
+    "Krav om lokale forhandlingar 2026",
+    "Drøftingsreferat/-protokoll – planlegging av turnus",
+    "Referat fra drøftingsmøte i offentlig grunnskole"
+   ],
+   "antall": 6,
+   "riktig_mal": [],
+   "begrunnelse": "Interne arbeidsgiver- og tillitsvalgtskjema; ikke et tilbud."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "(?i)pleiepeng|pleiepengar|pleie-/opplæring",
+   "eksempler": [
+    "Pleiepenger - varsel til arbeidsgiver",
+    "Søknad om pleiepenger",
+    "Permisjon over 14 dagar og / eller melding om pleiepengar"
+   ],
+   "antall": 9,
+   "riktig_mal": [],
+   "begrunnelse": "Delstrengen «leie» i «pleie» har trukket inn personalskjema om pleiepenger (folketrygdloven kap. 9, NAV). Interne skjema for ansatte; ikke et tilbud."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "(?i)bleie",
+   "eksempler": [
+    "Søknad om refusjon ved kjøp av tøybleier i butikk/nettbutikk",
+    "Søknad om bleieavtale"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-miljo-fiske"
+   ],
+   "begrunnelse": "Samme delstrengfeil («leie» i «bleie»). Tøybleierefusjon er et lokalt miljøtilskudd. «Bleieavtale» gjelder trolig inkontinensprodukter i helse og omsorg, er usikker og bør stå utildelt."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "(?i)iPad|nettbrett|PC til folkevalgt",
+   "eksempler": [
+    "Avtale om lån av iPad til folkevalde",
+    "Utlån av nettbrett til politikarar",
+    "Utlånsavtale PC til folkevalgt"
+   ],
+   "antall": 8,
+   "riktig_mal": [],
+   "begrunnelse": "Interne avtaler med folkevalgte om utstyr; ikke et tilbud."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "(?i)bedriftshytt|bedriftsleilegheit|bruk av leiebil",
+   "eksempler": [
+    "Leigeavtale bedriftshytta",
+    "Søknad om å leige bedriftshytta",
+    "Leigeavtale - bedriftsleilegheit Markensgate 1, Kr. sand",
+    "Søknad bruk av leiebil"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Velferds- og driftsordninger for ansatte; interne."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "(?i)leie.?(før|til).?eie|leige før eige",
+   "eksempler": [
+    "Søknad om Leie til eie",
+    "Søknadsskjema Leie-til-eie",
+    "Søknadsskjema leige før eige i Bykle kommune",
+    "Leie før eie - jeg er interessert"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Leie-til-eie er et boligsosialt tilbud (kommunal utleiebolig med kjøp senere, ofte med startlån), ikke leie av lokaler. Mulig også bolig-startlan; uansett ikke tl-leie-lokaler."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "(?i)anleggsprosjekt|nye idretts|førehandsgodkjenning|anleggstiltak|Investeringer i (idretts|kultur)anlegg|Langsiktige behov",
+   "eksempler": [
+    "Innmelding av nye anleggsprosjekter for idrett, fysisk aktivitet og friluftsliv",
+    "Søknad om idrettsfunksjonell førehandsgodkjenning av byggeplanar for idrettsanlegg (KF-595)",
+    "Søknad om kommunal prioritering av mindre anleggsprosjekter",
+    "Registrering av nye idretts- og nærmiljøanlegg",
+    "Innspel til anleggstiltak for plan for idrett og friluftsliv 2024 - 2027"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "tl-spillemidler"
+   ],
+   "begrunnelse": "Innmelding til anleggsplanen og forhåndsgodkjenning er trinn i spillemiddelsøknaden, ikke leie. Samme navn i k:spillemidler er tildelt tl-spillemidler."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "(?i)strømutgifter|lånegaranti",
+   "eksempler": [
+    "Kultur - Søknad om refusjon av strømutgifter på idrettsanlegg",
+    "Søknad om lånegaranti til bygging og rehabilitering av idretts- og kulturanlegg"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-idrett"
+   ],
+   "begrunnelse": "Økonomisk støtte til idrettsanlegg, ikke leie."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "(?i)elektriske anlegg|sprinkel|avlaupsanlegg|renseanlegg|ledningsanlegg|anleggsstøy|bobleanlegg|lydanlegg|miljøanlegg",
+   "eksempler": [
+    "Internkontroll elektriske anlegg",
+    "Kapasitetsberegning sprinkelanlegg",
+    "Tilsyn med mindre avlaupsanlegg",
+    "Melding om bygge– og anleggsstøy",
+    "Bobleanlegg for allmennheten - meldeskjema",
+    "Søknad om tillatelse til ledningsanlegg",
+    "Utendørs lydanlegg - Melding om bruk"
+   ],
+   "antall": 12,
+   "riktig_mal": [
+    "<se begrunnelse>"
+   ],
+   "begrunnelse": "Delstrengen «anlegg» har trukket inn skjema som ikke gjelder leie: anleggsstøy → mhv-stoy; bobleanlegg → mhv-badeanlegg; mindre avløpsanlegg → avl-utslipp; ledningsanlegg i kommunal grunn → veg-graving; sprinkelkapasitet → va-tilknytning; elektrisk internkontroll og sjekkliste (hentet: Grue) → utildelt; lydanlegg, slamlevering og kundekort på miljøanlegg er usikre og bør stå utildelt."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "enkeltnavn",
+   "eksempler": [
+    "Booking of wedding ceremony in Bamble"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Bestilling av borgerlig vigsel."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "monster": "enkeltnavn",
+   "eksempler": [
+    "Lillehammer øl- og vinsamlags sykepleiefond"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-legat"
+   ],
+   "begrunnelse": "Legat/fond, ikke leie («leie» i «sykepleie»)."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg, k:tilskudd-annet, k:kultur-tilskudd, k:frivillighet-registrering",
+   "monster": "(?i)^(Utleigereglar|Ordensreglar|Retningslinjer|Kommunedelplan)|Tilskuddsportalen|^Tilskuddsordninger$|Søkbare tilskuddsordninger|^Kommunalt tilskudd$|^Tilskudd og (priser|støtte|erstatninger)$|^Tilskudd, priser, legater|Kultur søknader, tilskudd, midler|^LAG OG ORGANISASJONER$|^Lag og foreninger$",
+   "eksempler": [
+    "Tilskuddsportalen",
+    "Tilskudd og priser",
+    "Tilskudd, priser, legater, stipender",
+    "Retningslinjer for kulturstøtte i Fauske kommune (endret 19.04.17)",
+    "Utleigereglar for Samfunnshuset og Gjemneshallen (PDF)",
+    "Kommunedelplan for kultur, frivillighet, idrett og friluftsliv"
+   ],
+   "antall": 20,
+   "riktig_mal": [],
+   "begrunnelse": "Oversiktssider, retningslinjer, reglement og plandokumenter er ikke skjema og har flere mulige mål; de kan ikke kobles presist. Løten-siden (hentet) lister ni ulike ordninger."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet",
+   "monster": "(?i)innvandr|flerkulturell",
+   "eksempler": [
+    "Driftsstøtte til innvandrerorganisasjoner",
+    "Søknad om driftstilskudd til innvandrerorganisasjoner - 2026",
+    "Driftstilskudd til lokale innvandrerorganisasjoner – søknad",
+    "Tilskudd til lokal frivillig flerkulturell virksomhet"
+   ],
+   "antall": 9,
+   "riktig_mal": [
+    "tl-integrering"
+   ],
+   "begrunnelse": "Samme ordning er spredt på tl-kulturmidler, tl-andre-tilskudd, tl-portaler og tl-integrering. Tilskudd til innvandrerorganisasjoner er integreringstilskudd til frivillige."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet, k:pamelding-arrangement",
+   "monster": "(?i)spaserstokk",
+   "eksempler": [
+    "Søknad om midlar frå Den kulturelle spaserstokken",
+    "Søknad om tilskudd til lokalt prosjekt - Den kulturelle spaserstokken (DKSS)",
+    "Den kulturelle spaserstokken",
+    "Kulturelle spaserstokken - søknad om tilskudd (word)"
+   ],
+   "antall": 15,
+   "riktig_mal": [
+    "tl-seniormidler"
+   ],
+   "begrunnelse": "Den kulturelle spaserstokken er kulturtilbud for eldre. Ordningen er spredt på tl-kulturmidler, tl-portaler og tl-pamelding, og den er ingen påmelding. Den bør samles på én type; tl-seniormidler passer best. Midlene er statlige og fordeles via fylkeskommunen, men kommunen lager programmet og fordeler midlene."
+  },
+  {
+   "klynge": "k:kultur-tilskudd",
+   "monster": "(?i)fritidsstipend|kontingent- og utstyrskasse|Familiekort|faste fritidsaktivitetar|støtte til fritidsaktiviteter|støtte til fritid$|fritidskasse- søknad om tilskot for inkludering",
+   "eksempler": [
+    "Søknad om fritidsstipend for barn og unge i Ringebu kommune",
+    "Søknad om fritidsstipend for barn og unge i Sør-Fron kommune",
+    "Lokal fritidskasse- søknad om tilskot for inkludering av barn i fritidsaktivitetar.",
+    "Familiekort Valle IL - refusjon av kontingent",
+    "Tilskot til deltakelse i faste fritidsaktivitetar for born og unge - Søknad om (KF-835-FK)",
+    "Søknadsskjema for støtte til fritidsaktiviteter",
+    "Aktivitetstiltaket - støtte til fritid"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "tl-fritidskasse"
+   ],
+   "begrunnelse": "Individuell støtte til barns deltakelse i fritidsaktiviteter er fritidskasse/kontingentstøtte. Regelen for «barn og unge» slår ut før regelen for fritid, og restgruppen tar resten. «Fritidsstipend - søknad» er allerede tl-fritidskasse."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet",
+   "monster": "(?i)kultur.{0,15}idrett|idrett.{0,15}kultur (unntatt stipend, anlegg, «Kulturmidler - Idrett» og «til idrettsformål»)",
+   "eksempler": [
+    "Kultur- og idrettstilskudd - søknad",
+    "Tilskot til kultur- og idrettsformål",
+    "Tilskudd til kultur, idrett og frivillighet",
+    "Søknad om frie kulturmidler og idrettsmidler (kfskjema.no)",
+    "Driftsmidlar kultur og idrett",
+    "Tilskudd til mindre kultur- og idrettstiltak"
+   ],
+   "antall": 22,
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Når både kultur og idrett står i navnet, vinner idrettsregelen. Felles tilskudd til kultur- og idrettslag er driftstilskudd til lag og foreninger (tl-kulturmidler). tl-idrett («Idrettstilskudd og anleggsstøtte») passer bare der ordningen er ren idrett eller gjelder anlegg. «Kulturmidler - Idrett», «Kulturmidler til idrettsformål» og investeringstilskudd til idrettsanlegg står riktig på tl-idrett; det motsatte tilfellet («kultur» i navnet på et rent idrettstilskudd) er derfor håndtert riktig."
+  },
+  {
+   "klynge": "k:kultur-tilskudd",
+   "monster": "(?i)stipend (når tildelt tl-idrett)",
+   "eksempler": [
+    "Idrett - Søknad stipend til unge idrettsutøvere",
+    "Kultur - Ragnhild Hagas stipend til unge, lovende idrettsutøvere",
+    "Trykk her for å søkje arbeids og etablerarastipend - idrett."
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "tl-idrettsstipend"
+   ],
+   "begrunnelse": "Idrettsstipend til utøvere havner på tl-idrett fordi «idrett» slår ut før «stipend»."
+  },
+  {
+   "klynge": "k:kultur-tilskudd",
+   "monster": "(?i)stipend (når tildelt tl-kulturmidler eller tl-andre-tilskudd) med utøver/kunstner/«- kultur»",
+   "eksempler": [
+    "Kultur - Nannestad kommunes stipend til lovende utøvere",
+    "Kultur - Søknad om Gudrun og Per Mørks stipend for lovende musikkutøvere",
+    "Trykk her for å søkje arbeids og etablerarstipend - kultur.",
+    "Arbeidsstipend for profesjonelle kunstnere"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "tl-kulturstipend"
+   ],
+   "begrunnelse": "Stipend til kunstnere og utøvere er kulturstipend. De havner i dag på standardtypen eller restgruppen fordi navnet mangler ordet «kulturstipend»."
+  },
+  {
+   "klynge": "k:kultur-tilskudd",
+   "monster": "(?i)Søknad om stipend (til utdanning|videregående)",
+   "eksempler": [
+    "Søknad om stipend til utdanning",
+    "Søknad om stipend videregående (PDF)"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-utdanningsstipend"
+   ],
+   "begrunnelse": "Utdanningsstipend havner i restgruppen."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet",
+   "monster": "(?i)- Intern|tilsette|utdanningspermisjon|skjermbrille|databrille|leiargrupp|fond for rekruttering, utvikling og omstilling|oppdrag som støtte|frå støtte/treningskontakt|fastlegar|^Internskjema",
+   "eksempler": [
+    "Søknad om stipend til kompetanseutvikling - Intern",
+    "Søknad om utdanningspermisjon og stipend",
+    "Søknad om utdanningstilskot for tilsette",
+    "Stønad frå fond for rekruttering, utvikling og omstilling - søknad",
+    "Søknad om støtte til skjermbriller/databriller",
+    "Søknad om støtte: «Effektive leiargrupper»",
+    "Internskjema: tilskot til utbetaling",
+    "Søknad - oppdrag som støtte-/treningskontakt",
+    "Tilbakemelding frå støtte/treningskontakt",
+    "Etableringstilskot til fastlegar"
+   ],
+   "antall": 11,
+   "riktig_mal": [],
+   "begrunnelse": "Interne personalskjema, rekruttering av oppdragstakere (støttekontakt) og etableringstilskudd for å rekruttere fastleger er ikke tilbud til innbyggere. Årdal-skjemaet (hentet) ber om stilling og arbeidsstad for den tilsette."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet, k:pamelding-arrangement",
+   "monster": "(?i)verna kulturminne i Vestland|freda samiske kulturminner|fylkeskommun|mrfylke|støtteregister|kommunalt rusarbeid|svikt i honningproduksjon|radioaktivitet|Politiet\\.no",
+   "eksempler": [
+    "Tilskot til verna kulturminne i Vestland",
+    "Tilskudd til tiltak på freda samiske kulturminner og kulturmiljø",
+    "Fylkeskommunale tilskuddsordningar (mrfylke.no)",
+    "Tilskudd hos Innlandet fylkeskommune",
+    "Registrering av støtte i støtteregister",
+    "Tilskudd til kommunalt rusarbeid og forebygging",
+    "Tilskudd ved svikt i honningproduksjon",
+    "Erstatning for kostnader til tiltak som følge av radioaktivitet",
+    "Politiet.no: Søke eller melde om arrangementer"
+   ],
+   "antall": 9,
+   "riktig_mal": [],
+   "begrunnelse": "Fylkeskommunale ordninger, Sametingets ordning, statlige ordninger (Landbruksdirektoratet, Helsedirektoratet, politiet, Brønnøysund) eller ordninger der kommunen selv er søker. Ikke kommunens egne tilbud."
+  },
+  {
+   "klynge": "k:tilskudd-annet",
+   "monster": "(?i)Drenneringstilskudd|taubane|Tilskudd til veibygging|tettere planting",
+   "eksempler": [
+    "Drenneringstilskudd Lenke til et annet nettsted.",
+    "Tilskudd til drift med taubane, hest o.a. (inkl. vanskelig/vekslende transport)",
+    "Tilskudd til veibygging Lenke til et annet nettsted.",
+    "Tilskudd til tettere planting som klimatiltak"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "lb-drenering",
+    "lb-nmsk"
+   ],
+   "begrunnelse": "Statlige landbrukstilskudd som har master: drenering → lb-drenering; skogsvei, taubane/hest og tettere planting → lb-nmsk (NMSK-forskriften). Ett mål per navn; ikke lokale tilskudd."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet",
+   "monster": "(?i)^Høyring|Høringsinnspill",
+   "eksempler": [
+    "Høyring –forskrift om satsar for utrekning av grunntilskot til private barnehagar i Time kommune for 2027",
+    "Høringsinnspill- forskrift om tilskudd"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Høringsinnspill til forskrift, ikke en søknad om tilskudd."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet",
+   "monster": "(?i)privat ve[gi]\\b|vedlikehold av vei|brøytefond",
+   "eksempler": [
+    "Driftstilskudd privat veg (KF-543)",
+    "Søknad om tilskudd til privat vei",
+    "Tilskudd - privat vedlikehold av vei",
+    "Søknad om tilskudd fra brøytefondet"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "tl-private-veier"
+   ],
+   "begrunnelse": "Tilskudd til private veier og brøyting. «Driftstilskudd» slår ut til tl-kulturmidler, og entallsformen «privat vei» fanges ikke."
+  },
+  {
+   "klynge": "k:tilskudd-annet",
+   "monster": "(?i)^(Søk|Søknad) (om )?etableringstilsk|Etableringstilskudd - Søknad|etablering av (foretak|arbeidsplasser)|tilskudd til etablering i|kraftfond|Flåtefond",
+   "eksempler": [
+    "Etableringstilskudd - Søknad (5528)",
+    "Søk etableringstilskot (multiform)",
+    "Søknad på tilskudd ved etablering av foretak",
+    "Søknad om midler fra Kraftfondet",
+    "Søknad om støtte frå Volda kommune sitt kraftfond",
+    "Flåtefondet - søknad om tilskudd (KF-212B)"
+   ],
+   "antall": 12,
+   "riktig_mal": [
+    "tl-naeringsfond"
+   ],
+   "begrunnelse": "Etablererstøtte og kraftfond/flåtefond (KF-212 er næringsfondskjemaet) er næringstilskudd. Unntak: «Etableringstilskot til fastlegar» (intern rekruttering, utildelt) og kulturens etableringstilskudd (tl-kulturmidler)."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet",
+   "monster": "(?i)ENØK|varmepumpe|el-?sykkel|elbil|piggdekk|plastpresse|fremmed(e plante)?arter|piggtråd|Naturforbedrende|Grønt fond",
+   "eksempler": [
+    "Søknad om ENØK-tilskot til næringsverksemder og frivillige lag og organisasjonar",
+    "Støtte til kjøp av el-sykkel - utbetalingsskjema",
+    "Søknad om støtte til varmepumpe og vedomn",
+    "Tilskudd for fjerning av fremmedarter",
+    "Tilskudd til innlevering av piggtråd",
+    "Søknad om tilskudd til piggdekk til sykkel"
+   ],
+   "antall": 15,
+   "riktig_mal": [
+    "tl-miljo-fiske"
+   ],
+   "begrunnelse": "Lokale klima- og miljøtilskudd ligger i restgruppen (og ett på tl-kulturmidler). tl-miljo-fiske er miljøtypen; da er restgruppen feil. Hvis tl-miljo-fiske bare skal gjelde fisk og vassdrag, trengs ny: Klima-, energi- og miljøtilskudd til innbyggere."
+  },
+  {
+   "klynge": "k:tilskudd-annet",
+   "monster": "(?i)le[i]?keplass",
+   "eksempler": [
+    "Leikeplass - søknad om tilskot",
+    "Lekeplass - Søknad om tilskudd",
+    "Søknad om tilskudd til lekeplass",
+    "Tilskot til leikeplassar",
+    "Tilskot leikeplass"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "tl-naermiljo"
+   ],
+   "begrunnelse": "Lekeplasstilskudd er nærmiljøtilskudd («Kommunalt nærmiljø-/lekeplasstilskudd» er allerede tl-naermiljo)."
+  },
+  {
+   "klynge": "k:tilskudd-annet",
+   "monster": "(?i)løype|turstier",
+   "eksempler": [
+    "Løypekjøring - tilskudd",
+    "Løypetilskudd i Levanger kommune",
+    "Søknad om tilskudd til løypekjøring",
+    "Tilskudd til løypepreparering",
+    "Støtte til turstier"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "tl-idrett"
+   ],
+   "begrunnelse": "Samme tilskudd som «Støtte til skiløyper» og «Turløyper og skianlegg», som er tl-idrett. Turstier kan alternativt være tl-naermiljo."
+  },
+  {
+   "klynge": "k:kultur-tilskudd",
+   "monster": "(?i)barn og ungdom|barn/ungdom|ferieaktivitet|ungdomsaktivitet|for unge 20|ungdom 13|transportmidlar for ungdom - LTU$",
+   "eksempler": [
+    "Støtte til tiltak for barn og ungdom under 18 år",
+    "Tilskudd barn/ungdomsformål",
+    "Tilskot til ferieaktivitetar for barn i Klepp",
+    "Søknad om tilskot til ungdomsaktivitetar",
+    "Tilskudd til aktiviteter av og for unge 2026",
+    "Kursmidlar ungdom 13 - 20 år",
+    "Lokale transportmidlar for ungdom - LTU"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "tl-barn-unge",
+    "tl-ungdomsmidler"
+   ],
+   "begrunnelse": "Barne- og ungdomstilskudd havner i restgruppen fordi regelen bare fanger «barn og unge». Ett mål per navn: tiltak for barn og unge → tl-barn-unge, rene ungdomsmidler → tl-ungdomsmidler. «Støtte til tiltak for barn og unge under 18 år» er tl-barn-unge, men varianten med «ungdom» er det ikke."
+  },
+  {
+   "klynge": "k:kultur-tilskudd",
+   "monster": "(?i)funksjonsnedsettelse",
+   "eksempler": [
+    "Kultur - søknad om aktivitetstilskudd til foreninger for mennesker med funksjonsnedsettelser og/eller utviklingsutfordringer",
+    "Kultur - søknad om driftstilskudd til foreninger for mennesker med funksjonsnedsettelser og/eller utviklingsutfordringer",
+    "Tilskudd til organisasjoner med tilbud til personer med funksjonsnedsettelser"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "tl-helse-velferd"
+   ],
+   "begrunnelse": "Tilskudd til foreninger for personer med funksjonsnedsettelse uten aldersgrense er helse- og velferdstilskudd til frivillige, ikke tiltak for barn og unge."
+  },
+  {
+   "klynge": "k:kultur-tilskudd",
+   "monster": "(?i)langtidsleie|leie av utstyr",
+   "eksempler": [
+    "Søknad om langtidsleie av innendørs idrettsanlegg og lokaler til trening og kulturformål",
+    "Kulturarrangement - søknad om leie av utstyr"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av kommunale lokaler og utstyr, ikke tilskudd."
+  },
+  {
+   "klynge": "k:kultur-tilskudd, k:tilskudd-annet",
+   "monster": "(?i)festival|idrettsarrangementer",
+   "eksempler": [
+    "Festivalstøtte",
+    "Festivalstøtte - søknadsskjema",
+    "Festivaltilskudd søknadskjema",
+    "Tilskudd til festivaler - Søknad (5536)",
+    "Søknad om kommunalt tilskudd til nasjonale og internasjonale idrettsarrangementer"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "tl-arrangement"
+   ],
+   "begrunnelse": "Arrangementstilskudd som havner i restgruppen eller tl-portaler. Andre festivalnavn er allerede tl-arrangement."
+  },
+  {
+   "klynge": "k:tilskudd-annet",
+   "monster": "(?i)familie- og ungdomsstøtte",
+   "eksempler": [
+    "Kontaktskjema til familie- og ungdomsstøtte",
+    "Kontaktskjema til Familie- og ungdomsstøtte."
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-familiens-hus"
+   ],
+   "begrunnelse": "Henvendelse til et lavterskeltilbud for familier, ikke et tilskudd."
+  },
+  {
+   "klynge": "k:tilskudd-annet",
+   "monster": "enkeltnavn",
+   "eksempler": [
+    "Bestilling av retting av gravstøtte",
+    "Søknad om midlar frå FAU"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Gravstøtte gjelder gravplassforvaltning (ikke kommunemaster); FAU er foreldrenes organ, ikke kommunen."
+  },
+  {
+   "klynge": "k:fiske",
+   "monster": "(?i)fond|tilskot",
+   "eksempler": [
+    "Søknad om tilskot frå fiske- og friluftsfond",
+    "Tilskot til fiske i Byglandsfjorden"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-miljo-fiske"
+   ],
+   "begrunnelse": "Fisketilskudd, ikke fiskekort."
+  },
+  {
+   "klynge": "k:bosetting-flyktninger",
+   "monster": "(?i)praksisplass|arbeidspraksis|jobb til",
+   "eksempler": [
+    "Praksisplass til flyktningar",
+    "Arbeidspraksis for flyktningar - for arbeidsgivar",
+    "Jobb til flyktninger"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "int-intro"
+   ],
+   "begrunnelse": "Praksisplass for flyktninger er tiltak i introduksjonsprogrammet, ikke utleie av bolig."
+  },
+  {
+   "klynge": "k:bosetting-flyktninger",
+   "monster": "(?i)frivillig",
+   "eksempler": [
+    "Bosetting av flyktninger - Registrering av frivillige",
+    "Registrering som frivillig flyktninghjelp",
+    "Tilskudd til frivillige organisasjoner med aktivitet for flyktninger - søknad",
+    "Rapport - Tilskudd til frivillige organisasjoner med aktivitet for flyktninger"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "tl-frivillighet",
+    "tl-integrering"
+   ],
+   "begrunnelse": "Ett mål per navn: registrering av frivillige → tl-frivillighet; tilskudd og rapport til frivillige organisasjoner for flyktninger → tl-integrering."
+  },
+  {
+   "klynge": "k:bosetting-flyktninger",
+   "monster": "(?i)sosiale ytelser|billån|flyktninghelsetjenesten|selvbosetting|sjølbusetting|fritidsbustad",
+   "eksempler": [
+    "Søknad om sosiale ytelser for flyktningetjenesten",
+    "Søknad om billån for flyktninger",
+    "Henvisning fra flyktninghelsetjenesten",
+    "Avtalt selvbosetting - forespørsel",
+    "Søknad om fast busetting i fritidsbustad i Bykle kommune i 10 år"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "<se begrunnelse>"
+   ],
+   "begrunnelse": "Ikke utleie av private boliger: sosiale ytelser → sos-okonomisk; fast bosetting i fritidsbolig er en plansak (pbl-dispensasjon); billån, henvisning fra flyktninghelsetjenesten og selvbosetting bør stå utildelt."
+  },
+  {
+   "klynge": "k:familie-henvendelse",
+   "monster": "(?i)Oppdragstakere|Brukerundersøkelse|Innsynsbegjæring",
+   "eksempler": [
+    "Oppdragstakere Familiesenteret - Timeliste (5059)",
+    "Brukerundersøkelse Familieteamet",
+    "Innsynsbegjæring for Barne- og familiesenteret"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Timeliste for oppdragstakere (intern), brukerundersøkelse og innsynsbegjæring er ikke en handling i en sak om tilbudet."
+  },
+  {
+   "klynge": "k:frivillighet-registrering",
+   "monster": "(?i)ufrivillig deltid|lange vakter|Kartlegging av ansatte|løn- og personal",
+   "eksempler": [
+    "Registrering av ufrivillig deltid",
+    "Frivillig erklæring om arbeid med lange vakter over 10 timar",
+    "Kartlegging av ansatte i beredskap (Forsvaret/Sivilforsvaret/frivillig)",
+    "Personopplysningar til løn- og personal for studentar/engasjerte frå vikarbyrå/frivillige/folkevalde"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Personalskjema der ordet «frivillig» har gitt treff; ikke frivilligsentral eller frivillighetsregister."
+  },
+  {
+   "klynge": "k:frivillighet-registrering",
+   "monster": "(?i)strakstiltak - kultur",
+   "eksempler": [
+    "Søk om strakstiltak - kultur, idrett og frivillighet"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Søknad om tilskudd, ikke registrering som frivillig."
+  },
+  {
+   "klynge": "k:kulturpris-forslag",
+   "monster": "enkeltnavn",
+   "eksempler": [
+    "Forslag på kandidat til kommunedelsutval"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Forslag til medlem i et politisk utvalg, ikke en pris."
+  },
+  {
+   "klynge": "k:kulturpris-forslag",
+   "monster": "enkeltnavn",
+   "eksempler": [
+    "Nominering av kandidat til utviklingsstipend"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-kulturstipend"
+   ],
+   "begrunnelse": "Gjelder stipend, ikke pris."
+  },
+  {
+   "klynge": "k:torg-salgsplass",
+   "monster": "(?i)kommunetorget|servicetorget",
+   "eksempler": [
+    "Kontakt kommunetorget",
+    "Melding til servicetorget"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Generelle kontaktskjema; «torg» står i navnet på servicekontoret."
+  },
+  {
+   "klynge": "k:torg-salgsplass",
+   "monster": "(?i)legging av ledning",
+   "eksempler": [
+    "Søknad om tillatelse til legging av ledning/ eller anlegg i kommunal gategrunn"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "veg-graving"
+   ],
+   "begrunnelse": "Gravetillatelse i kommunal vei og grunn."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)arrangement på (kommunal grunn|offentlig sted)|kommunalt areal|bruk av kommunal grunn til arrangement|Løyve til arrangement|Arrangementstillatelse|tillatelse til arrangement|^Søknad om arrangement|Avvikling av arrangement|søknad om gjennomføring|Arrangement - utendørs|ansvar for offentlig arrangement|sommararrangement på",
+   "eksempler": [
+    "Søknad om arrangement på kommunal grunn",
+    "Utendørs arrangement på kommunalt areal",
+    "Søknad om tillatelse til arrangement",
+    "Arrangement, søknad om gjennomføring",
+    "Arrangement - utendørs (KF-643)"
+   ],
+   "antall": 15,
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Søknad om å bruke kommunens grunn til et arrangement er kommunen som grunneier (som «Leie av kommunal grunn til salg, aktiviteteter og utearrangement» i k:leie-lokaler-anlegg), ikke påmelding til et kurs eller arrangement."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)melding om arrangement|Arrangement - melding|Arrangementsmelding|Meldeskjema for arrangement",
+   "eksempler": [
+    "Melding om arrangement",
+    "Arrangement - melding om (KF-152)",
+    "Brann - melding om arrangement",
+    "Arrangementsmelding (små arrangementer)"
+   ],
+   "antall": 12,
+   "riktig_mal": [
+    "brann-arrangement"
+   ],
+   "begrunnelse": "Melding av eget arrangement til kommunen er ikke påmelding. Riktig mål gjelder bare «Brann - melding om arrangement». De generelle meldeskjemaene (KF-152) samler brann, areal og eventuelt skjenking og har flere mulige mål; de bør stå utildelt til de er lest."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)kalender|omtale på kommunens|innbygjarkalender|^Meld inn arrangement|Innmeldingsskjema for arrangementer|registrering av arrangement",
+   "eksempler": [
+    "Arrangement til kulturkalenderen",
+    "Kalender arrangement/-hending til nettsida",
+    "Send inn arrangement til innbygjarkalender",
+    "Arrangementer - skjema for omtale på kommunens hjemmeside og sosiale medier"
+   ],
+   "antall": 8,
+   "riktig_mal": [],
+   "begrunnelse": "Innmelding av arrangement til kommunens kalender er publisering, ikke et tilbud og ikke påmelding."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)skjenk",
+   "eksempler": [
+    "Søknad om bevilling til å skjenka alkohol på arrangement"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "alk-enkelt"
+   ],
+   "begrunnelse": "Skjenkebevilling for en enkelt anledning."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)pårør(ende|ande)(skole|skule|kurs)",
+   "eksempler": [
+    "Påmelding til Pårørendeskolen",
+    "Påmelding til pårørandeskule demens 2026",
+    "Påmeldingsskjema til pårørandeskule for pårørande til personar med demens hausten 2025",
+    "Påmelding til pårørandekurs (sept./okt. 2026)"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "ho-parorende-veiledning"
+   ],
+   "begrunnelse": "Pårørendeskole er kommunens opplæring og veiledning til pårørende (hol. § 3-6), et lovpålagt tilbud med egen master."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)Inn på Tunet for personer med demens",
+   "eksempler": [
+    "Påmelding til Inn på Tunet for personer med demens"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ho-dagaktivitet-demens"
+   ],
+   "begrunnelse": "Dagaktivitetstilbud for hjemmeboende med demens."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)arbeidsforhold|permisjon til kurs|valgmedarbeider|legemiddelkurs|spesialister i allmennmedisin|Oppvekstkonferanse|fagdag om",
+   "eksempler": [
+    "Aktiviteter som skal gjennomføres ved endring/opphør av arbeidsforhold",
+    "Søknad om permisjon til kurs",
+    "Påmelding - valgmedarbeider (skjema.kf.no)",
+    "Påmelding legemiddelkurs tilrettelagte tjenester",
+    "Søknad om kurs og praksiskompensasjon for spesialister i allmennmedisin"
+   ],
+   "antall": 7,
+   "riktig_mal": [],
+   "begrunnelse": "Interne personalskjema og fagsamlinger for ansatte eller oppdragstakere (fastleger); ikke tilbud til innbyggere."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)Valgfag|Fremmedspråk/fordypning",
+   "eksempler": [
+    "Valgfag - påmelding eller søknad om bytte",
+    "Fremmedspråk/fordypning/arbeidslivsfag - påmelding eller bytte"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Fagvalg er en del av den lovpålagte grunnskoleopplæringen, ikke et frivillig kurs. Ingen master passer; bør stå utildelt."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)arrangementsgaranti|arrangementspott|utbetalingsanmodning ved tildelt|innrapportering av prosjekt og arrangement",
+   "eksempler": [
+    "Kultur - søknad om arrangementsgaranti",
+    "Søknad om festival- og arrangementspott",
+    "Rapportering og utbetalingsanmodning ved tildelt offentlig arrangement"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "tl-arrangement"
+   ],
+   "begrunnelse": "Arrangementstilskudd og underskuddsgaranti med rapporter, ikke påmelding."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)aktivitetskort",
+   "eksempler": [
+    "Søknad om aktivitetskort for barn og unge",
+    "Aktivitetskort - søknad",
+    "Vedtak om aktivitetskort"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "tl-fritidskasse"
+   ],
+   "begrunnelse": "Aktivitetskort gir barn i lavinntektsfamilier gratis eller billig fritidsaktivitet, altså fritidskasse. «Aktivitetskort for minstepensjonister» passer bedre på tl-seniormidler."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)Kommunedelplan for idrett|handlingsprogram for idrett",
+   "eksempler": [
+    "Kommunedelplan for idrett og fysisk aktivitet",
+    "Innspel til handlingsprogram for idrett og fysisk aktivitet 2026-2030"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "pbl-medvirkning"
+   ],
+   "begrunnelse": "Innspill til kommunedelplan er medvirkning i planprosess."
+  },
+  {
+   "klynge": "k:pamelding-arrangement",
+   "monster": "(?i)Tilrettelagt aktivitet|arbeid/aktivitet \\(ÅOA\\)|transport til Arbeid, aktivitet",
+   "eksempler": [
+    "Tilrettelagt aktivitet og seniortilbud - søknad",
+    "Tilrettelagt aktivitet/arbeid/seniortilbud - søknad",
+    "Søknad om arbeid/aktivitet (ÅOA)"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Søknad om dag- og arbeidstilbud i helse og omsorg (vedtaksbasert), ikke påmelding. Ingen master dekker dagtilbud generelt; bør stå utildelt til det er avklart (eventuelt ho-praktisk-bistand)."
+  }
+ ],
+ "klynger_tvilsomme": [
+  {
+   "klynge": "k:pamelding-arrangement",
+   "begrunnelse": "Klyngen er en blanding: melding om eget arrangement, bruk av kommunal grunn, kalenderinnmelding, skjenking, pårørendeskole og demenstilbud, interne kurs, fagvalg i skolen, arrangementstilskudd og statlige ordninger. Bare påmelding til kommunale kurs og aktiviteter hører til tl-pamelding. Anbefaling: tildel klyngen bare med positivregel (påmelding|kurs|sommerskole) og la resten stå utildelt eller gå til mønstrene over."
+  },
+  {
+   "klynge": "k:leie-lokaler-anlegg",
+   "begrunnelse": "Klyngen bygger på delstrengene «leie», «lokale» og «anlegg» og har trukket inn pleiepenger, bleier, lokale forhandlinger, iPad-avtaler, anleggsstøy, avløpsanlegg, spillemiddelinnmelding og bedriftshytte. Kjernen (leie/leige av hall, kulturhus og grunn, treningstid, booking) er riktig. Anbefaling: krev ordgrense, for eksempel \\b(leie|leige|utleie|utleige|sesongleie|treningstid), i stedet for delstreng."
+  },
+  {
+   "klynge": "k:bosetting-flyktninger",
+   "begrunnelse": "Rundt en fjerdedel er ikke utleie av bolig (praksisplass, frivillige, tilskudd, sosiale ytelser, billån, fritidsbolig). Tildel bare navn med bolig, bustad, husvære eller husrom."
+  },
+  {
+   "klynge": "tl-portaler (type, i k:kultur-tilskudd og k:tilskudd-annet)",
+   "begrunnelse": "Typen er en samlepost for rapportskjema, oversiktssider og prosjekttilskudd. Rapporter bør gå til tilskuddets type og oversiktssider stå utildelt. Igjen står prosjekt- og utviklingsmidler uten tema: en meningsfull, men smal type."
+  },
+  {
+   "klynge": "tl-integrering (type)",
+   "begrunnelse": "IMDi-midlene til integreringsarbeid i frivillige organisasjoner er en statlig tilskuddsordning der kommunen fordeler midlene og treffer vedtaket. Typen bør få merknad om dette (slik tl-spillemidler har). Kommunens egne driftstilskudd til innvandrerorganisasjoner hører også hit."
+  },
+  {
+   "klynge": "tl-digitalisering (type)",
+   "begrunnelse": "Ord som «kompetanse» trekker inn interne skjema for ansatte (kompetanseutvikling, kompetanseheving i helse og velferd). Bare digitaliseringsmidler til innbyggere, lag eller næring bør stå her; interne skjema skal være utildelt. «Kompetanseheving - Bygg Bygland» er et næringsprosjekt (tl-naeringsfond)."
+  },
+  {
+   "klynge": "tl-rekruttering (type)",
+   "begrunnelse": "Stipend til sykepleier- og helsefagstudenter med bindingstid er rekruttering av framtidige ansatte, som kriteriet ellers regner som feil. De er beholdt her fordi typen er laget for dem, men koordinatoren bør avgjøre om de skal ut. Innflytter- og bosettingsstipend er klart riktige."
+  },
+  {
+   "klynge": "k:familie-henvendelse / k:pamelding-arrangement",
+   "begrunnelse": "Samme foreldreveiledningskurs (ICDP, COS-P, Tryggleikssirkelen) havner på tl-familiens-hus i den ene klyngen og på tl-pamelding i den andre. Begge kan forsvares, men de bør samles på én type (foreslått: tl-familiens-hus)."
+  }
+ ]
+}

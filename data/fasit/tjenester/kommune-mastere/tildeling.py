@@ -5,13 +5,17 @@ KommunemastereTests.Tildeling_er_lik_python_for_eksemplene sjekker eksemplene i 
 
 Rekkefølgen:
 1. Handlingen er utelatt (en lenke til en statlig tjeneste der juristagenten har funnet en annen ansvarlig enn kommunen).
+1b. [Ny, skjemarunden] Navnet treffer et utelat-mønster som gjelder alle klynger (navn_utelat: rekruttering, interne skjema og
+    lignende som ikke er en handling i tjenesten, uansett klynge).
 2. Klyngen er delt mellom flere mastere: reglene per skjemanavn (modus «forste» eller «alle»), etter utelat-mønsteret.
 3. Klyngen hører til én master (også klynger flyttet fra en kandidat som ble handling eller dublett i juristrunden).
 4. Klyngen tilhørte en kandidat som er tatt ut uten en master å flytte til, eller en intern plikt: ikke tildelt, med grunnen.
 5. Klyngen er en hel tilleggstype (for eksempel ledsagerbevis).
-6. Klyngen er en tilskuddsklynge: et navn som hører til en lovpålagt master (viltfond), går dit; statlige ordninger utelates; ellers navnet
+6. Klyngen er en tilskuddsklynge: [ny, skjemarunden] først tillegg_regler (første treff; tom liste = ikke tildelt), så et navn som hører til en lovpålagt master (viltfond), går dit; statlige ordninger utelates; ellers navnet
    avgjør typen, og resten blir «andre lokale tilskudd».
-7. Ellers er skjemaet ikke tildelt.
+7. [Ny, skjemarunden] Klyngen er ikke plassert (og er ikke en «ikke tjeneste»-klynge): navnereglene for uplasserte skjema
+   (uplassert_regler), første treff gjelder.
+8. Ellers er skjemaet ikke tildelt.
 """
 import re
 
@@ -41,6 +45,10 @@ def bygg_indeks(fasit):
         "tillegg_utelat": sr.get("tillegg_utelat"),
         "tillegg_navn": [(t["id"], t["navn"]) for t in fasit["tilleggstyper"] if t.get("navn")],
         "tillegg_rest": sr["tillegg_rest"],
+        "navn_utelat": sr.get("navn_utelat") or [],
+        "tillegg_regler": sr.get("tillegg_regler") or [],
+        "uplassert": sr.get("uplassert_regler") or [],
+        "ikke_tjeneste": set(sr.get("ikke_tjeneste_klynger") or {}),
     }
 
 
@@ -48,6 +56,9 @@ def tildel(indeks, handling_id, navn, klynge):
     """Gir (mål, regel, grunn). mål er en liste med master- eller tilleggs-id-er (tom = ikke tildelt)."""
     if handling_id in indeks["utelat_handlinger"]:
         return [], "utelat-handling", indeks["utelat_handlinger"][handling_id]
+    for i, u in enumerate(indeks["navn_utelat"]):
+        if re.search(u["navn"], navn, FLAGG):
+            return [], f"navn-utelat:{i}", u["grunn"]
     d = indeks["delte"].get(klynge)
     if d is not None:
         if d.get("utelat") and re.search(d["utelat"], navn, FLAGG):
@@ -74,6 +85,11 @@ def tildel(indeks, handling_id, navn, klynge):
     if klynge in indeks["hele"]:
         return [indeks["hele"][klynge]], f"tillegg-klynge:{klynge}", None
     if klynge in indeks["tillegg_klynger"]:
+        for i, r in enumerate(indeks["tillegg_regler"]):
+            if re.search(r["navn"], navn, FLAGG):
+                if not r["mastere"]:
+                    return [], f"tillegg-regel:{i}", r.get("grunn")
+                return list(r["mastere"]), f"tillegg-regel:{i}", None
         for t in indeks["tillegg_til_master"]:
             if re.search(t["navn"], navn, FLAGG):
                 return [t["master"]], f"tillegg-til-master:{t['master']}", None
@@ -84,4 +100,10 @@ def tildel(indeks, handling_id, navn, klynge):
             if re.search(rx, navn, FLAGG):
                 return [tid], f"tillegg:{tid}", None
         return [indeks["tillegg_rest"]], f"tillegg:{indeks['tillegg_rest']}", None
+    if klynge not in indeks["ikke_tjeneste"]:
+        for i, r in enumerate(indeks["uplassert"]):
+            if re.search(r["navn"], navn, FLAGG):
+                if not r["mastere"]:
+                    return [], f"uplassert:{i}", r.get("grunn")
+                return list(r["mastere"]), f"uplassert:{i}", None
     return [], None, None

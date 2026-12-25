@@ -1133,7 +1133,7 @@ public sealed class HandlingMasterforslagEntitet
     public Guid MasterTjenesteId { get; set; }
     public required string Regel { get; set; }
     public required string Grunnlag { get; set; }
-    public string Status { get; set; } = "Venter"; // Venter | Godkjent | Avvist
+    public string Status { get; set; } = "Venter"; // Venter | Godkjent | Avvist | Erstattet (maskinen, docs/41 §5)
     public required string OpprettetAv { get; set; }
     public DateTimeOffset OpprettetTidspunkt { get; set; }
     public string? BehandletAv { get; set; }

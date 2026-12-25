@@ -1,0 +1,1122 @@
+{
+ "fro": 20261229,
+ "gruppe": "g1",
+ "n": 71,
+ "utvalg": [
+  {
+   "id": "0f196eed-f938-48d6-af42-221d0191e08d",
+   "skjemanavn": "Barnehagedrift - søknad om dispensasjon frå norm for pedagogisk bemanning",
+   "url": "https://dialog.gloppen.kommune.no/dialogue/GKO-86",
+   "kommune": "GLOPPEN KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:1",
+   "tildelt": [
+    {
+     "id": "bhg-disp-pedagognorm",
+     "tittel": "Dispensasjon fra pedagognormen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2c1fedc8-5a0b-4c10-bbc2-0a0221444fff",
+   "skjemanavn": "Barnehage-søknad om mellombels dispensasjon frå utdanningskrav, norskkrav eller minimumsnorm",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL004/Barnehagesknad_om_mellombels_dispensasjon_fr_utdanningskrav_norskkrav_eller_minimumsnorm",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:0",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-disp-pedagognorm",
+     "tittel": "Dispensasjon fra pedagognormen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "30433dd0-a0ec-4bb0-a01e-537d01ff72c6",
+   "skjemanavn": "Søknad om midlertidig dispensasjon fra utdanningskravet",
+   "url": "https://dialog.haugesund.kommune.no/dialogue/HKO-55",
+   "kommune": "HAUGESUND KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:3",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "73083e02-0c0f-4f67-8889-42fc00fab2a9",
+   "skjemanavn": "Dispensasjon frå utdanningskravet i barnehagar",
+   "url": "https://dialog.sykkylven.kommune.no/dialogue/SYK-75",
+   "kommune": "SYKKYLVEN KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:3",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bd9af17e-0399-41ea-8c5b-6bf3f474f043",
+   "skjemanavn": "Søknad om dispensasjon frå utdanningskravet for styrar og pedagogisk leiar",
+   "url": "https://multiform.kf.no/cng/IKTNH/DispFraUtdanningskravAK",
+   "kommune": "AUSTEVOLL KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:3",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c7f1755f-3f36-43bd-8103-3c363b42f70d",
+   "skjemanavn": "Dispensasjon fra norm om bemanning i barnehage",
+   "url": "https://dialog.nes.kommune.no/dialogue/NKO-95",
+   "kommune": "NES KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:2",
+   "tildelt": [
+    {
+     "id": "bhg-disp-grunnbemanning",
+     "tittel": "Dispensasjon fra grunnbemanningen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d06410e7-01fd-4dc8-b7f4-b6bf4a29616e",
+   "skjemanavn": "Søknad om dispensasjon fra utdanningskrav - barnehage",
+   "url": "https://skjema.no/kvitsoy/002",
+   "kommune": "KVITSØY KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:3",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f5ca367d-12f7-4a04-adbb-0d76213dd9fb",
+   "skjemanavn": "Mellombels dispensasjon frå pedagogisk bemanning",
+   "url": "https://dialog.ardal.kommune.no/dialogue/ARK-64",
+   "kommune": "ÅRDAL KOMMUNE",
+   "klynge": "k:barnehage-dispensasjon",
+   "regel": "delt:k:barnehage-dispensasjon:4",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-disp-pedagognorm",
+     "tittel": "Dispensasjon fra pedagognormen",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-disp-grunnbemanning",
+     "tittel": "Dispensasjon fra grunnbemanningen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0d980115-7470-48a5-8039-827bde7cbb32",
+   "skjemanavn": "Barnehage - Søknad om godkjenning av tilleggslokale for barnehage",
+   "url": "https://dialog.modum.kommune.no/dialogue/MKO-20",
+   "kommune": "MODUM KOMMUNE",
+   "klynge": "k:barnehage-godkjenning",
+   "regel": "delt:k:barnehage-godkjenning:2",
+   "tildelt": [
+    {
+     "id": "bhg-etablering",
+     "tittel": "Etableringsgodkjenning av privat barnehage",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "87a41d17-773e-44c7-831c-a1ac80f1a5b5",
+   "skjemanavn": "Barnehage - søknad om godkjenning (barnehageloven)",
+   "url": "https://skjema.no/tromso/701774",
+   "kommune": "TROMSØ KOMMUNE",
+   "klynge": "k:barnehage-godkjenning",
+   "regel": "delt:k:barnehage-godkjenning:3",
+   "tildelt": [
+    {
+     "id": "bhg-etablering",
+     "tittel": "Etableringsgodkjenning av privat barnehage",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-driftsgodkjenning",
+     "tittel": "Godkjenning av barnehagedriften",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a853f747-d8a3-4e04-837f-2eeafc31c4fa",
+   "skjemanavn": "Barnehage - Søknad om godkjenning av barnehage etter barnehageloven",
+   "url": "https://dialog.modum.kommune.no/dialogue/MKO-5",
+   "kommune": "MODUM KOMMUNE",
+   "klynge": "k:barnehage-godkjenning",
+   "regel": "delt:k:barnehage-godkjenning:3",
+   "tildelt": [
+    {
+     "id": "bhg-etablering",
+     "tittel": "Etableringsgodkjenning av privat barnehage",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-driftsgodkjenning",
+     "tittel": "Godkjenning av barnehagedriften",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bc0c3db6-f0b1-4f9e-8fa8-8c5f3d85cd9b",
+   "skjemanavn": "OU - Søknad om godkjenning av barnehage",
+   "url": "https://dialog.ullensvang.kommune.no/dialogue/UVK-83",
+   "kommune": "ULLENSVANG KOMMUNE",
+   "klynge": "k:barnehage-godkjenning",
+   "regel": "delt:k:barnehage-godkjenning:3",
+   "tildelt": [
+    {
+     "id": "bhg-etablering",
+     "tittel": "Etableringsgodkjenning av privat barnehage",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-driftsgodkjenning",
+     "tittel": "Godkjenning av barnehagedriften",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d141d676-e5b9-4063-86c4-cd64cf94c2ae",
+   "skjemanavn": "Godkjenning av familiebarnehage",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK103/Familiebarnehage_godkjenning",
+   "kommune": "BÆRUM KOMMUNE",
+   "klynge": "k:barnehage-godkjenning",
+   "regel": "delt:k:barnehage-godkjenning:1",
+   "tildelt": [
+    {
+     "id": "bhg-driftsgodkjenning",
+     "tittel": "Godkjenning av barnehagedriften",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d2332cd6-21e8-44fa-bec1-27b8a8c92589",
+   "skjemanavn": "Varsling til barnehageeigar om psykososialt miljø i barnehagen",
+   "url": "https://skjema.sande.kommune.no/skjema/SAN103/Varsling_til_barnehageeigar_om_psykososialt_milj_i_barnehagen",
+   "kommune": "SANDE KOMMUNE",
+   "klynge": "k:barnehage-miljo",
+   "regel": "klynge:k:barnehage-miljo",
+   "tildelt": [
+    {
+     "id": "bhg-miljo",
+     "tittel": "Trygt og godt barnehagemiljø (aktivitetsplikt)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "139ffca9-8158-440f-8bb1-c68d11b1bcc3",
+   "skjemanavn": "Egenvurderingsskjema for barnehager",
+   "url": "https://dialog.orland.kommune.no/dialogue/ORL-19",
+   "kommune": "ØRLAND KOMMUNE",
+   "klynge": "k:barnehage-plass",
+   "regel": "klynge:k:barnehage-plass",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "1424313e-23dd-4870-bc1e-52ba98fc6f62",
+   "skjemanavn": "Samtykke fra foresatte - filmopptak",
+   "url": "https://skjema.elverum.kommune.no/skjema/EK0231/Samtykke_fra_foresatte__filmopptak",
+   "kommune": "ELVERUM KOMMUNE",
+   "klynge": "k:barnehage-plass",
+   "regel": "klynge:k:barnehage-plass",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8358dfdd-e77b-4655-a9a3-84c2df0fffe3",
+   "skjemanavn": "Barnehagesøknad for personer /flyktninger uten norsk personnummer",
+   "url": "https://www5.ringsaker.kommune.no/skjema/dialogue/RKO323/?previewId=cc4e36f7-1aa4-43d0-a505-955680895832",
+   "kommune": "RINGSAKER KOMMUNE",
+   "klynge": "k:barnehage-plass",
+   "regel": "klynge:k:barnehage-plass",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "84a0eda3-e955-4688-aa97-3b3f949438f4",
+   "skjemanavn": "Egenkontrollskjema barnehage (KF-682)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5796&externalId=5055&languageCode=nb",
+   "kommune": "HEIM KOMMUNE",
+   "klynge": "k:barnehage-plass",
+   "regel": "klynge:k:barnehage-plass",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a3080f79-e7f3-4b9c-a8b7-297af961f4fe",
+   "skjemanavn": "Melding til barnehagemyndigheten",
+   "url": "https://skjema.jevnaker.kommune.no/skjema/JEV0159/Melding_til_barnehagemyndigheten",
+   "kommune": "JEVNAKER KOMMUNE",
+   "klynge": "k:barnehage-plass",
+   "regel": "klynge:k:barnehage-plass",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2ebe3bd9-8e07-4db9-92c1-42ec0266fa01",
+   "skjemanavn": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+   "url": "https://skjema.no/vaga/701664",
+   "kommune": "VÅGÅ KOMMUNE",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "delt:k:barnehage-redusert-betaling:2",
+   "tildelt": [
+    {
+     "id": "bhg-redusert-betaling",
+     "tittel": "Redusert foreldrebetaling ved lav inntekt",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-gratis-kjernetid",
+     "tittel": "Gratis kjernetid i barnehage",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "58ec186a-68d6-4b18-9fe5-28c68a8c18c3",
+   "skjemanavn": "Kulturskole - Friplass",
+   "url": "https://dialog.afjord.kommune.no/dialogue/AKO-51",
+   "kommune": "ÅFJORD KOMMUNE",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "delt:k:barnehage-redusert-betaling:0",
+   "tildelt": [
+    {
+     "id": "skole-kulturskole",
+     "tittel": "Kulturskole",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "7fae7151-9143-4353-aecb-8a983396c47e",
+   "skjemanavn": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+   "url": "https://skjema.no/notodden/kreg_701664",
+   "kommune": "NOTODDEN KOMMUNE",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "delt:k:barnehage-redusert-betaling:2",
+   "tildelt": [
+    {
+     "id": "bhg-redusert-betaling",
+     "tittel": "Redusert foreldrebetaling ved lav inntekt",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-gratis-kjernetid",
+     "tittel": "Gratis kjernetid i barnehage",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8b658c66-b947-4b1d-8885-3bac732798dd",
+   "skjemanavn": "Søknad om redusert foreldrebetaling og gratis kjernetid i barnehage",
+   "url": "https://skjema.no/ahk/701664",
+   "kommune": "AURSKOG-HØLAND KOMMUNE",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "delt:k:barnehage-redusert-betaling:2",
+   "tildelt": [
+    {
+     "id": "bhg-redusert-betaling",
+     "tittel": "Redusert foreldrebetaling ved lav inntekt",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-gratis-kjernetid",
+     "tittel": "Gratis kjernetid i barnehage",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a904077a-f5ac-4afd-88d3-70765783f69e",
+   "skjemanavn": "Barnehage - Redusert foreldrebetaling",
+   "url": "https://skjema.flakstad.kommune.no/skjema/FKO009/Sknad_om_redusert_foreldrebetaling",
+   "kommune": "FLAKSTAD KOMMUNE",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "delt:k:barnehage-redusert-betaling:4",
+   "tildelt": [
+    {
+     "id": "bhg-redusert-betaling",
+     "tittel": "Redusert foreldrebetaling ved lav inntekt",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bafb55b3-285c-4829-b3c1-4a82cbb2928c",
+   "skjemanavn": "Horten kulturskole - søknad om friplass",
+   "url": "https://dialog.horten.kommune.no/dialogue/HKO-45",
+   "kommune": "HORTEN KOMMUNE",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "delt:k:barnehage-redusert-betaling:0",
+   "tildelt": [
+    {
+     "id": "skole-kulturskole",
+     "tittel": "Kulturskole",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d757b6a8-8683-4fe9-85fd-3671639c0a8e",
+   "skjemanavn": "Søknad om redusert foreldrebetaling/gratis kjernetid (barnehage)",
+   "url": "https://dialog.verdal.kommune.no/dialogue/VEK-51",
+   "kommune": "VERDAL KOMMUNE",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "delt:k:barnehage-redusert-betaling:2",
+   "tildelt": [
+    {
+     "id": "bhg-redusert-betaling",
+     "tittel": "Redusert foreldrebetaling ved lav inntekt",
+     "pliktart": "plikt"
+    },
+    {
+     "id": "bhg-gratis-kjernetid",
+     "tittel": "Gratis kjernetid i barnehage",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "db0c03fd-259b-465e-b354-b2ced6d68176",
+   "skjemanavn": "Søknad om redusert foreldrebetaling i SFO 2026/2027",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0494/Sknad_om_redusert_foreldrebetaling_i_SFO_20262027",
+   "kommune": "ÅLESUND KOMMUNE",
+   "klynge": "k:barnehage-redusert-betaling",
+   "regel": "delt:k:barnehage-redusert-betaling:1",
+   "tildelt": [
+    {
+     "id": "skole-sfo-betaling",
+     "tittel": "Redusert foreldrebetaling og gratis SFO",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "dd994dd3-4036-4a75-b808-19798a480ac2",
+   "skjemanavn": "Søknad om skyss til barnehage",
+   "url": "https://skjema.no/fredrikstad/3107_171",
+   "kommune": "FREDRIKSTAD KOMMUNE",
+   "klynge": "k:barnehage-skyss",
+   "regel": "klynge:k:barnehage-skyss",
+   "tildelt": [
+    {
+     "id": "bhg-skyss",
+     "tittel": "Skyss til spesialpedagogisk hjelp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8b88adc1-86c5-4cb1-84d2-9ac59933531d",
+   "skjemanavn": "Søknad om individuell tilrettelegging for barn med nedsatt funksjonsevne - § 37",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0415/Sknad_om_individuell_tilrettelegging_for_barn_med_nedsatt_funksjonsevne___37",
+   "kommune": "ÅLESUND KOMMUNE",
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "regel": "klynge:k:barnehage-spesialpedagogisk",
+   "tildelt": [
+    {
+     "id": "bhg-spesped",
+     "tittel": "Spesialpedagogisk hjelp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ee62fc10-c6a4-4116-9954-87df9007e272",
+   "skjemanavn": "Barnehage - søknad om spesialpedagogisk hjelp og teiknspråkopplæring",
+   "url": "https://www.kvinnherad.kommune.no/download/18.34951818193deb62ce19c96/1736417535796/Melding%20om%20behov.pdf",
+   "kommune": "KVINNHERAD KOMMUNE",
+   "klynge": "k:barnehage-spesialpedagogisk",
+   "regel": "klynge:k:barnehage-spesialpedagogisk",
+   "tildelt": [
+    {
+     "id": "bhg-spesped",
+     "tittel": "Spesialpedagogisk hjelp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "fdb19271-58c8-440e-96f8-d4f454969378",
+   "skjemanavn": "Søknad om tilskudd til toppet bemanning i barnehagene",
+   "url": "https://dialog.sandnes.kommune.no/dialogue/SAK-130",
+   "kommune": "SANDNES KOMMUNE",
+   "klynge": "k:barnehage-tilskudd-private",
+   "regel": "klynge:k:barnehage-tilskudd-private",
+   "tildelt": [
+    {
+     "id": "bhg-tilskudd-private",
+     "tittel": "Tilskudd til private barnehager",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0783e6e3-6a00-4e61-b6fe-2c6b6b4a2a25",
+   "skjemanavn": "Tillatelse bildebruk i kulturskolen docx, 43 kB, åpnes i nytt vindu.",
+   "url": "https://www.sorreisa.kommune.no/download/18.6ca3585b19980e967c03ceb5/1759129892015/tillatelse_bildebruk%20i%20Kulturskolen.docx",
+   "kommune": "SØRREISA KOMMUNE",
+   "klynge": "k:kulturskole",
+   "regel": "klynge:k:kulturskole",
+   "tildelt": [
+    {
+     "id": "skole-kulturskole",
+     "tittel": "Kulturskole",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d7c03c0a-5e7b-492e-a4b7-1ed89e744199",
+   "skjemanavn": "Kulturskolen - søknad om inntak",
+   "url": "https://noskien.speedadmin.dk/tilmelding",
+   "kommune": "SKIEN KOMMUNE",
+   "klynge": "k:kulturskole",
+   "regel": "klynge:k:kulturskole",
+   "tildelt": [
+    {
+     "id": "skole-kulturskole",
+     "tittel": "Kulturskole",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ed78e793-81a7-4b85-9332-6416ddbc1b38",
+   "skjemanavn": "Skole - Leksehjelp",
+   "url": "https://skjema.porsgrunn.kommune.no/skjema/POR0017/Skole__Leksehjelp",
+   "kommune": "PORSGRUNN KOMMUNE",
+   "klynge": "k:leksehjelp",
+   "regel": "klynge:k:leksehjelp",
+   "tildelt": [
+    {
+     "id": "skole-leksehjelp",
+     "tittel": "Gratis leksehjelp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "5a7d62ee-f49d-4e34-b23d-73fbc94d0e0d",
+   "skjemanavn": "Søke om SFO-plass",
+   "url": "https://aurland.kommune.no/artikkel/68ecbb19-f234-4524-95fc-666c560409aa",
+   "kommune": "AURLAND KOMMUNE",
+   "klynge": "k:sfo-plass",
+   "regel": "klynge:k:sfo-plass",
+   "tildelt": [
+    {
+     "id": "skole-sfo",
+     "tittel": "Skolefritidsordning (SFO)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "7e6748c9-b49d-4a47-a6b4-f52aee1ae720",
+   "skjemanavn": "SFO - påmelding til SFO for feriedager",
+   "url": "https://skjema.no/drangedal/701703",
+   "kommune": "DRANGEDAL KOMMUNE",
+   "klynge": "k:sfo-plass",
+   "regel": "klynge:k:sfo-plass",
+   "tildelt": [
+    {
+     "id": "skole-sfo",
+     "tittel": "Skolefritidsordning (SFO)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "4c27b1e1-0d87-4fe2-b27d-8de980ac8e26",
+   "skjemanavn": "SFO - søknad om redusert foreldrebetaling",
+   "url": "https://skjema.no/drangedal/701704",
+   "kommune": "DRANGEDAL KOMMUNE",
+   "klynge": "k:sfo-redusert-betaling",
+   "regel": "klynge:k:sfo-redusert-betaling",
+   "tildelt": [
+    {
+     "id": "skole-sfo-betaling",
+     "tittel": "Redusert foreldrebetaling og gratis SFO",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "632b865c-cbad-4d97-9ec1-381c50db00ae",
+   "skjemanavn": "Søknad om redusert foreldrebetaling for SFO 1.-4. trinn",
+   "url": "https://skjema.bjornafjorden.kommune.no/skjema/BFK0121/Sknad_om_redusert_foreldrebetaling_for_SFO_14_trinn",
+   "kommune": "BJØRNAFJORDEN KOMMUNE",
+   "klynge": "k:sfo-redusert-betaling",
+   "regel": "klynge:k:sfo-redusert-betaling",
+   "tildelt": [
+    {
+     "id": "skole-sfo-betaling",
+     "tittel": "Redusert foreldrebetaling og gratis SFO",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "32fa9a5d-bbec-4e3f-9895-19cf6a7e2e4d",
+   "skjemanavn": "Skole - Søknad om bytte av skole",
+   "url": "https://skjema.no/fitjar/701524",
+   "kommune": "FITJAR KOMMUNE",
+   "klynge": "k:skole-bytte",
+   "regel": "klynge:k:skole-bytte",
+   "tildelt": [
+    {
+     "id": "skole-plass",
+     "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8f0fd158-0fc1-47a3-a72e-c6423206242b",
+   "skjemanavn": "Søknad skoleplass ATO",
+   "url": "https://dialog.gjesdal.kommune.no/dialogue/GJK-14",
+   "kommune": "GJESDAL KOMMUNE",
+   "klynge": "k:skole-bytte",
+   "regel": "klynge:k:skole-bytte",
+   "tildelt": [
+    {
+     "id": "skole-plass",
+     "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "be6375dc-a5d1-47bf-a266-c2ccf8d46049",
+   "skjemanavn": "Søknad om særskilt tilrettelegging av eksamen",
+   "url": "https://dialog.sondre-land.kommune.no/dialogue/SLK-32",
+   "kommune": "SØNDRE LAND KOMMUNE",
+   "klynge": "k:skole-eksamen-tilrettelegging",
+   "regel": "klynge:k:skole-eksamen-tilrettelegging",
+   "tildelt": [
+    {
+     "id": "skole-eksamen-tilrettelegging",
+     "tittel": "Særskilt tilrettelegging av eksamen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "dec5105e-c9b4-47a4-ab54-c74a4c0409fd",
+   "skjemanavn": "Sletting av fravær fra vitnemål",
+   "url": "https://dialog.osen.kommune.no/dialogue/OKO-27",
+   "kommune": "OSEN KOMMUNE",
+   "klynge": "k:skole-fravaer-vitnemal",
+   "regel": "klynge:k:skole-fravaer-vitnemal",
+   "tildelt": [
+    {
+     "id": "skole-fravaer",
+     "tittel": "Fravær som ikke føres på vitnemålet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "78771599-b51e-45b5-b430-ca332043e7ae",
+   "skjemanavn": "Skole - Fritak fra aktiviteter i opplæringen pga. livssyn - melding",
+   "url": "https://skjema.no/frogn/701520",
+   "kommune": "FROGN KOMMUNE",
+   "klynge": "k:skole-fritak-livssyn",
+   "regel": "klynge:k:skole-fritak-livssyn",
+   "tildelt": [
+    {
+     "id": "skole-fritak-livssyn",
+     "tittel": "Fritak fra aktiviteter i opplæringen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "597d7d76-67b2-4565-983b-10234e5f5f36",
+   "skjemanavn": "Søknad om fritak for vurdering/aktivitetar, tilrettelegging eksamen, nasjonale prøver og kartleggingsprøver",
+   "url": "https://dialog.stad.kommune.no/dialogue/SKO-35",
+   "kommune": "STAD KOMMUNE",
+   "klynge": "k:skole-fritak-vurdering",
+   "regel": "klynge:k:skole-fritak-vurdering",
+   "tildelt": [
+    {
+     "id": "skole-fritak-vurdering",
+     "tittel": "Fritak fra vurdering med karakter",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8c4e4d01-81c6-4312-9570-6fb6267283ed",
+   "skjemanavn": "Innmelding skole Lenke til et annet nettsted, åpnes i nytt vindu.",
+   "url": "https://skjema.kf.no/more/wizard/wizard.jsp?wizardid=227&ouref=1822%20",
+   "kommune": "LEIRFJORD KOMMUNE",
+   "klynge": "k:skole-innmelding",
+   "regel": "klynge:k:skole-innmelding",
+   "tildelt": [
+    {
+     "id": "skole-plass",
+     "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ac40794c-8296-4138-8e4f-ba00ef4c6e66",
+   "skjemanavn": "Innmelding skole",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=227&externalId=4617&languageCode=nn",
+   "kommune": "KVINNHERAD KOMMUNE",
+   "klynge": "k:skole-innmelding",
+   "regel": "klynge:k:skole-innmelding",
+   "tildelt": [
+    {
+     "id": "skole-plass",
+     "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "46aa7fcc-0a36-4641-9d64-89c6d327f811",
+   "skjemanavn": "Permisjon fra undervisning",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=684&externalId=1853",
+   "kommune": "EVENES KOMMUNE / EVENÁSSI SUOHKAN",
+   "klynge": "k:skole-permisjon",
+   "regel": "klynge:k:skole-permisjon",
+   "tildelt": [
+    {
+     "id": "skole-permisjon",
+     "tittel": "Permisjon fra opplæringen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ea193ada-2454-4952-a60f-c97edab7b634",
+   "skjemanavn": "Skole - Permisjon fra undervisning - søknad",
+   "url": "https://skjema.no/flesberg/701519",
+   "kommune": "FLESBERG KOMMUNE",
+   "klynge": "k:skole-permisjon",
+   "regel": "klynge:k:skole-permisjon",
+   "tildelt": [
+    {
+     "id": "skole-permisjon",
+     "tittel": "Permisjon fra opplæringen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "e5d0ae8f-fcb6-4b4e-a1d1-140fa7a39df6",
+   "skjemanavn": "Samtykke til særskilt språkopplæring",
+   "url": "https://skjema.skien.kommune.no/dialogue/SKI0130/",
+   "kommune": "SKIEN KOMMUNE",
+   "klynge": "k:skole-sarskilt-sprakopplaring",
+   "regel": "klynge:k:skole-sarskilt-sprakopplaring",
+   "tildelt": [
+    {
+     "id": "skole-sprak",
+     "tittel": "Særskilt språkopplæring",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "5f202032-5506-4820-b8e8-b5170601c8b1",
+   "skjemanavn": "Meld fra om skolemiljøet er utrygt",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK366/Meld_fra_om_skolemiljet_er_utrygt",
+   "kommune": "BÆRUM KOMMUNE",
+   "klynge": "k:skole-skolemiljo",
+   "regel": "klynge:k:skole-skolemiljo",
+   "tildelt": [
+    {
+     "id": "skole-skolemiljo",
+     "tittel": "Trygt og godt skolemiljø (aktivitetsplikt)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "247f41ff-94c8-44e0-8461-af743728681a",
+   "skjemanavn": "Individuelt tilrettelagt opplæring (spesialundervisning)",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL187/Individuelt_tilrettelagt_opplring_spesialundervisning",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:2",
+   "tildelt": [
+    {
+     "id": "skole-ito",
+     "tittel": "Individuelt tilrettelagt opplæring (spesialundervisning)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "34bbd2d0-7cfc-4287-8397-e5910c561a83",
+   "skjemanavn": "Søknad til skole med særskilt tilrettelagt opplæringstilbud",
+   "url": "https://dialog.sandnes.kommune.no/dialogue/SAK-81",
+   "kommune": "SANDNES KOMMUNE",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:2",
+   "tildelt": [
+    {
+     "id": "skole-ito",
+     "tittel": "Individuelt tilrettelagt opplæring (spesialundervisning)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "523322f6-0c81-4e8c-93a8-d1eb4884d036",
+   "skjemanavn": "Voksenopplæring - Spesialundervisning Lenke til et annet nettsted, åpnes i nytt vindu.",
+   "url": "https://skjema.kf.no/more/wizard/wizard.jsp?wizardid=623&ouref=1822",
+   "kommune": "LEIRFJORD KOMMUNE",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:0",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "75ef769e-3fec-474c-858e-181f22772cd8",
+   "skjemanavn": "Voksenopplæring - Spesialundervisning (KF-225)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=623&externalId=5536&languageCode=nb",
+   "kommune": "LYNGEN KOMMUNE IVGU SUOHKAN YYKEÄN KUNTA",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:0",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "948c74ca-91e0-4021-a7ab-ddaff2bc1a01",
+   "skjemanavn": "Henvisning til PPT for private skoler",
+   "url": "https://dialog.sandefjord.kommune.no/dialogue/SAK-77",
+   "kommune": "SANDEFJORD KOMMUNE",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:1",
+   "tildelt": [
+    {
+     "id": "skole-ppt",
+     "tittel": "Pedagogisk-psykologisk tjeneste (sakkyndig vurdering)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a3df97d7-0849-47a3-ac0a-502ea12ba6bc",
+   "skjemanavn": "Individuell tilrettelagt opplæring - søknad",
+   "url": "https://skjema.no/stord/461413",
+   "kommune": "STORD KOMMUNE",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:2",
+   "tildelt": [
+    {
+     "id": "skole-ito",
+     "tittel": "Individuelt tilrettelagt opplæring (spesialundervisning)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "df3146ad-e6a1-4f08-ad37-2bcbff8305ba",
+   "skjemanavn": "Tilvisingsskjema PPT",
+   "url": "https://skjema.bjornafjorden.kommune.no/skjema/BFK0511/Tilvisingsskjema_PPT",
+   "kommune": "BJØRNAFJORDEN KOMMUNE",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:1",
+   "tildelt": [
+    {
+     "id": "skole-ppt",
+     "tittel": "Pedagogisk-psykologisk tjeneste (sakkyndig vurdering)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f4974584-6c89-4aac-b06d-8889bfec554f",
+   "skjemanavn": "Samtykke til informasjonsutveksling mellom Indre Fosen PPT og andre enheter",
+   "url": "https://www.indrefosen.kommune.no/Handlers/Skjema.ashx?skjemaid=153&MId1=5392",
+   "kommune": "INDRE FOSEN KOMMUNE",
+   "klynge": "k:skole-spesialundervisning-ppt",
+   "regel": "delt:k:skole-spesialundervisning-ppt:1",
+   "tildelt": [
+    {
+     "id": "skole-ppt",
+     "tittel": "Pedagogisk-psykologisk tjeneste (sakkyndig vurdering)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0b0c6a02-1836-41ea-87ba-c126c27b6ce2",
+   "skjemanavn": "Søknad om skuleskyss - særleg farleg skuleveg - for skulen",
+   "url": "https://dialog.sula.kommune.no/dialogue/SKO-136",
+   "kommune": "SULA KOMMUNE",
+   "klynge": "k:skoleskyss",
+   "regel": "klynge:k:skoleskyss",
+   "tildelt": [
+    {
+     "id": "skole-skyss",
+     "tittel": "Skoleskyss (farlig eller vanskelig skolevei)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "be9bef8d-e9c6-40fa-bdd1-4095dc915f6a",
+   "skjemanavn": "Skoleskyss - søknad om skyss på grunn av særlig farlig skoleveg",
+   "url": "https://dialog.hustadvika.kommune.no/dialogue/HKO-22",
+   "kommune": "HUSTADVIKA KOMMUNE",
+   "klynge": "k:skoleskyss",
+   "regel": "klynge:k:skoleskyss",
+   "tildelt": [
+    {
+     "id": "skole-skyss",
+     "tittel": "Skoleskyss (farlig eller vanskelig skolevei)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2500a69a-0808-4ede-9c51-fbae0a42362c",
+   "skjemanavn": "Skole - Utsatt eller tidlig skolestart",
+   "url": "https://skjema.no/fitjar/701466",
+   "kommune": "FITJAR KOMMUNE",
+   "klynge": "k:skolestart-utsatt-tidlig",
+   "regel": "klynge:k:skolestart-utsatt-tidlig",
+   "tildelt": [
+    {
+     "id": "skole-skolestart",
+     "tittel": "Utsatt eller tidlig skolestart",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "9b16342a-4a4e-4626-98c0-08bcc3c0ce50",
+   "skjemanavn": "Voksenopplæring - søknad om realkompetansevurdering",
+   "url": "https://dialog.lillestrom.kommune.no/?form=AdultEducationAssessment",
+   "kommune": "LILLESTRØM KOMMUNE",
+   "klynge": "k:voksen-grunnskole",
+   "regel": "klynge:k:voksen-grunnskole",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "9b627305-6a02-4f29-a566-022bd9740b37",
+   "skjemanavn": "Voksenopplæring - søknad om inntak, fritak, prøver og permisjon",
+   "url": "https://dialog.orland.kommune.no/dialogue/ORL-41",
+   "kommune": "ØRLAND KOMMUNE",
+   "klynge": "k:voksen-grunnskole",
+   "regel": "klynge:k:voksen-grunnskole",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "cc4ce8b5-2693-4e2e-905e-ae99fde5c28e",
+   "skjemanavn": "Voksenopplæring norskundervisning",
+   "url": "https://dialog.hustadvika.kommune.no/dialogue/HKO-30",
+   "kommune": "HUSTADVIKA KOMMUNE",
+   "klynge": "k:voksen-grunnskole",
+   "regel": "klynge:k:voksen-grunnskole",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "038e6ed3-00fa-4d96-a699-8ba35ee63f4d",
+   "skjemanavn": "Søknad om tilrettelegging for barn med nedsatt funksjonsevne",
+   "url": "https://dialog.arendal.kommune.no/dialogue/AKO-41",
+   "kommune": "ARENDAL KOMMUNE",
+   "klynge": "t:barn-funksjonsevne-nedsatt-tilrettelegging",
+   "regel": "klynge:t:barn-funksjonsevne-nedsatt-tilrettelegging",
+   "tildelt": [
+    {
+     "id": "bhg-tilrettelegging",
+     "tittel": "Individuelt tilrettelagt barnehagetilbud",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a8269184-f3b3-4164-83d3-17cd67204a0a",
+   "skjemanavn": "Årsrapport barnehage",
+   "url": "https://www.indrefosen.kommune.no/Handlers/Skjema.ashx?skjemaid=215&MId1=5392",
+   "kommune": "INDRE FOSEN KOMMUNE",
+   "klynge": "t:barnehage-arsrapport",
+   "regel": "klynge:t:barnehage-arsrapport",
+   "tildelt": [
+    {
+     "id": "bhg-tilsyn",
+     "tittel": "Kommunens tilsyn med barnehager",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "125596ed-9384-419a-b706-19ba7e8a4108",
+   "skjemanavn": "Pedagogisk rapport - Barnehage",
+   "url": "https://dialog.verdal.kommune.no/dialogue/VEK-26",
+   "kommune": "VERDAL KOMMUNE",
+   "klynge": "t:barnehage-pedagogisk-rapport",
+   "regel": "klynge:t:barnehage-pedagogisk-rapport",
+   "tildelt": [
+    {
+     "id": "bhg-spesped",
+     "tittel": "Spesialpedagogisk hjelp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "08abf19b-2546-435e-8177-6bec7a17cc07",
+   "skjemanavn": "Søknad om utvida tid ved eksamen",
+   "url": "https://dialog.laerdal.kommune.no/dialogue/LKO-27",
+   "kommune": "LÆRDAL KOMMUNE",
+   "klynge": "t:eksamen-tid-utvida",
+   "regel": "klynge:t:eksamen-tid-utvida",
+   "tildelt": [
+    {
+     "id": "skole-eksamen-tilrettelegging",
+     "tittel": "Særskilt tilrettelegging av eksamen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c3dd29c3-b3e3-412e-8ad9-213b194c7cfb",
+   "skjemanavn": "Søknad om ny plass, endring eller overflytting",
+   "url": "https://barnehage.visma.no/holtalen",
+   "kommune": "HOLTÅLEN KOMMUNE",
+   "klynge": "t:endring-overflytting-plass",
+   "regel": "klynge:t:endring-overflytting-plass",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "12eb8041-7faa-4410-b852-29ccdee1f533",
+   "skjemanavn": "Melding om fritak fra opplæring",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=3670&externalId=1576",
+   "kommune": "AURE KOMMUNE",
+   "klynge": "t:fritak-opplaering",
+   "regel": "klynge:t:fritak-opplaering",
+   "tildelt": [
+    {
+     "id": "skole-fritak-livssyn",
+     "tittel": "Fritak fra aktiviteter i opplæringen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "99ce4c31-29cc-4590-bc07-7427da331fb5",
+   "skjemanavn": "Samisk opplæring",
+   "url": "https://dialog.larvik.kommune.no/dialogue/LKO-103",
+   "kommune": "LARVIK KOMMUNE",
+   "klynge": "t:opplaering-samisk",
+   "regel": "klynge:t:opplaering-samisk",
+   "tildelt": [
+    {
+     "id": "skole-samisk",
+     "tittel": "Opplæring i og på samisk",
+     "pliktart": "plikt"
+    }
+   ]
+  }
+ ]
+}

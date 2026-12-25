@@ -108,6 +108,18 @@
    }
   },
   "skjema": {
+   "riktige": 115,
+   "n": 120,
+   "presisjon": 0.958,
+   "wilson95": [
+    0.906,
+    0.982
+   ],
+   "over_terskel": true,
+   "c1": 0.992,
+   "c2": 0.958
+  },
+  "skjema_for": {
    "riktige": 51,
    "n": 60,
    "presisjon": 0.85,
@@ -120,7 +132,7 @@
    "b2": 0.867
   },
   "fro_mastere": 20261225,
-  "fro_skjema": 20261226
+  "fro_skjema": 20261230
  },
  "kilder": {
   "forskrift-1988-05-15-356": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
@@ -290,7 +302,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:barnehage-plass",
     "t:endring-overflytting-plass"
    ],
    "ytre_lister": [
@@ -310,8 +321,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 233,
-   "kommuner_med_skjema": 141
+   "skjema": 130,
+   "kommuner_med_skjema": 100
   },
   {
    "id": "bhg-redusert-betaling",
@@ -397,8 +408,8 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Handling under denne masteren: Søskenmoderasjon i barnehage (Søskenmoderasjonen gis uten eget vedtak; den er en regel under foreldrebetalingen. Masteren barnehageloven.json:t02 står fortsatt i den fila; bare et menneske kan avvise den.)"
    ],
-   "skjema": 86,
-   "kommuner_med_skjema": 82
+   "skjema": 114,
+   "kommuner_med_skjema": 107
   },
   {
    "id": "bhg-gratis-kjernetid",
@@ -482,8 +493,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 55,
-   "kommuner_med_skjema": 52
+   "skjema": 61,
+   "kommuner_med_skjema": 57
   },
   {
    "id": "bhg-spesped",
@@ -551,7 +562,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:barnehage-spesialpedagogisk",
     "t:barnehage-pedagogisk-rapport"
    ],
    "ytre_lister": [
@@ -572,8 +582,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 128,
-   "kommuner_med_skjema": 72
+   "skjema": 40,
+   "kommuner_med_skjema": 32
   },
   {
    "id": "bhg-tilrettelegging",
@@ -654,8 +664,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 2,
-   "kommuner_med_skjema": 2
+   "skjema": 71,
+   "kommuner_med_skjema": 47
   },
   {
    "id": "bhg-tegnsprak",
@@ -734,8 +744,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 1,
+   "kommuner_med_skjema": 1
   },
   {
    "id": "bhg-skyss",
@@ -812,8 +822,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 3,
-   "kommuner_med_skjema": 3
+   "skjema": 12,
+   "kommuner_med_skjema": 12
   },
   {
    "id": "bhg-miljo",
@@ -884,9 +894,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:barnehage-miljo"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Barnehage"
@@ -902,8 +910,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 7,
-   "kommuner_med_skjema": 6
+   "skjema": 5,
+   "kommuner_med_skjema": 4
   },
   {
    "id": "bhg-etablering",
@@ -984,8 +992,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 28,
-   "kommuner_med_skjema": 26
+   "skjema": 31,
+   "kommuner_med_skjema": 28
   },
   {
    "id": "bhg-driftsgodkjenning",
@@ -1075,8 +1083,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 28,
-   "kommuner_med_skjema": 26
+   "skjema": 35,
+   "kommuner_med_skjema": 29
   },
   {
    "id": "bhg-tilskudd-private",
@@ -1163,9 +1171,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:barnehage-tilskudd-private"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Barnehage"
    ],
@@ -1177,8 +1183,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 7,
-   "kommuner_med_skjema": 6
+   "skjema": 1,
+   "kommuner_med_skjema": 1
   },
   {
    "id": "bhg-tilsyn",
@@ -1270,8 +1276,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 2,
-   "kommuner_med_skjema": 2
+   "skjema": 22,
+   "kommuner_med_skjema": 20
   },
   {
    "id": "bhg-disp-utdanning",
@@ -1348,8 +1354,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 91,
-   "kommuner_med_skjema": 73
+   "skjema": 98,
+   "kommuner_med_skjema": 77
   },
   {
    "id": "bhg-disp-pedagognorm",
@@ -1431,8 +1437,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 32,
-   "kommuner_med_skjema": 30
+   "skjema": 48,
+   "kommuner_med_skjema": 44
   },
   {
    "id": "bhg-disp-grunnbemanning",
@@ -1512,8 +1518,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 10,
-   "kommuner_med_skjema": 8
+   "skjema": 3,
+   "kommuner_med_skjema": 3
   },
   {
    "id": "skole-plass",
@@ -1597,10 +1603,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skole-innmelding",
-    "k:skole-bytte"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -1622,7 +1625,7 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
    "skjema": 205,
-   "kommuner_med_skjema": 134
+   "kommuner_med_skjema": 135
   },
   {
    "id": "skole-skolestart",
@@ -1685,9 +1688,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skolestart-utsatt-tidlig"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
    ],
@@ -1699,8 +1700,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 41,
-   "kommuner_med_skjema": 39
+   "skjema": 39,
+   "kommuner_med_skjema": 37
   },
   {
    "id": "skole-permisjon",
@@ -1768,9 +1769,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skole-permisjon"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -1785,8 +1784,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 93,
-   "kommuner_med_skjema": 88
+   "skjema": 86,
+   "kommuner_med_skjema": 85
   },
   {
    "id": "skole-ito",
@@ -1876,8 +1875,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 18,
-   "kommuner_med_skjema": 17
+   "skjema": 22,
+   "kommuner_med_skjema": 21
   },
   {
    "id": "skole-ppt",
@@ -1969,8 +1968,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 89,
-   "kommuner_med_skjema": 53
+   "skjema": 102,
+   "kommuner_med_skjema": 54
   },
   {
    "id": "skole-sprak",
@@ -2144,8 +2143,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 3,
-   "kommuner_med_skjema": 3
+   "skjema": 4,
+   "kommuner_med_skjema": 4
   },
   {
    "id": "skole-kvensk",
@@ -2364,9 +2363,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skoleskyss"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -2385,8 +2382,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 94,
-   "kommuner_med_skjema": 83
+   "skjema": 90,
+   "kommuner_med_skjema": 82
   },
   {
    "id": "skole-sfo",
@@ -2467,9 +2464,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:sfo-plass"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -2485,8 +2480,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 115,
-   "kommuner_med_skjema": 84
+   "skjema": 86,
+   "kommuner_med_skjema": 69
   },
   {
    "id": "skole-sfo-betaling",
@@ -2559,9 +2554,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:sfo-redusert-betaling"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
    ],
@@ -2573,8 +2566,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 103,
-   "kommuner_med_skjema": 95
+   "skjema": 106,
+   "kommuner_med_skjema": 96
   },
   {
    "id": "skole-leksehjelp",
@@ -2718,9 +2711,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:kulturskole"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -2735,8 +2726,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 106,
-   "kommuner_med_skjema": 88
+   "skjema": 100,
+   "kommuner_med_skjema": 84
   },
   {
    "id": "skole-voksne",
@@ -2808,9 +2799,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:voksen-grunnskole"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -2825,8 +2814,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 171,
-   "kommuner_med_skjema": 106
+   "skjema": 148,
+   "kommuner_med_skjema": 99
   },
   {
    "id": "skole-skolemiljo",
@@ -2889,9 +2878,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skole-skolemiljo"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -2907,8 +2894,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 40,
-   "kommuner_med_skjema": 32
+   "skjema": 37,
+   "kommuner_med_skjema": 30
   },
   {
    "id": "skole-fritak-livssyn",
@@ -2972,7 +2959,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:skole-fritak-livssyn",
     "t:fritak-opplaering"
    ],
    "ytre_lister": [
@@ -3072,9 +3058,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skole-fritak-vurdering"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
@@ -3089,8 +3073,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 56,
-   "kommuner_med_skjema": 46
+   "skjema": 52,
+   "kommuner_med_skjema": 45
   },
   {
    "id": "skole-eksamen-tilrettelegging",
@@ -3168,8 +3152,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 43,
-   "kommuner_med_skjema": 41
+   "skjema": 44,
+   "kommuner_med_skjema": 42
   },
   {
    "id": "skole-fravaer",
@@ -3232,9 +3216,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skole-fravaer-vitnemal"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Grunnskole"
    ],
@@ -3246,8 +3228,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 61,
-   "kommuner_med_skjema": 57
+   "skjema": 45,
+   "kommuner_med_skjema": 45
   },
   {
    "id": "skole-heimeopplaering",
@@ -3325,8 +3307,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 2,
+   "kommuner_med_skjema": 2
   },
   {
    "id": "skole-forsikring",
@@ -3494,8 +3476,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 244,
-   "kommuner_med_skjema": 197
+   "skjema": 227,
+   "kommuner_med_skjema": 194
   },
   {
    "id": "ho-praktisk-bistand",
@@ -3594,8 +3576,7 @@
    "klynger": [
     "t:egenbetaling-inntektsforhold-oppgave-over",
     "t:eigenbetaling-inntekstforhold-oppgave-over",
-    "t:eigenbetaling-inntektsforhold-oppgave-over",
-    "k:trygghetsalarm"
+    "t:eigenbetaling-inntektsforhold-oppgave-over"
    ],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -3618,8 +3599,8 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Handling under denne masteren: Trygghetsalarm og velferdsteknologi (Samme heimel (hol. § 3-2 første ledd nr. 6 bokstav b) og samme vedtakstype; trygghetsalarm er innhold i praktisk bistand.)"
    ],
-   "skjema": 286,
-   "kommuner_med_skjema": 202
+   "skjema": 235,
+   "kommuner_med_skjema": 194
   },
   {
    "id": "ho-bpa",
@@ -3796,9 +3777,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:stottekontakt"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -3817,8 +3796,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 36,
-   "kommuner_med_skjema": 28
+   "skjema": 13,
+   "kommuner_med_skjema": 13
   },
   {
    "id": "ho-avlastning",
@@ -3885,9 +3864,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:avlastning"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -3908,8 +3885,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 17,
-   "kommuner_med_skjema": 16
+   "skjema": 18,
+   "kommuner_med_skjema": 18
   },
   {
    "id": "ho-omsorgsstonad",
@@ -3976,9 +3953,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:omsorgsstonad"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -4076,8 +4051,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 5,
+   "kommuner_med_skjema": 5
   },
   {
    "id": "ho-langtid",
@@ -4428,8 +4403,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 1,
+   "kommuner_med_skjema": 1
   },
   {
    "id": "ho-hjelpemidler",
@@ -4519,8 +4494,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 8,
-   "kommuner_med_skjema": 7
+   "skjema": 3,
+   "kommuner_med_skjema": 3
   },
   {
    "id": "ho-rehab",
@@ -4682,9 +4657,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:psykisk-helse-rus"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -4705,8 +4678,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 65,
-   "kommuner_med_skjema": 51
+   "skjema": 55,
+   "kommuner_med_skjema": 46
   },
   {
    "id": "ho-ip",
@@ -4797,8 +4770,8 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Handling under denne masteren: Individuell plan etter sosialtjenesteloven (Individuell plan er én tverrsektoriell ordning (forskrift om individuell plan ved ytelse av velferdstjenester, 2022); ho-ip har allerede sotjl. § 28.)"
    ],
-   "skjema": 41,
-   "kommuner_med_skjema": 35
+   "skjema": 43,
+   "kommuner_med_skjema": 37
   },
   {
    "id": "ho-koordinator",
@@ -4873,8 +4846,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 31,
-   "kommuner_med_skjema": 28
+   "skjema": 33,
+   "kommuner_med_skjema": 30
   },
   {
    "id": "ho-barnekoordinator",
@@ -5466,8 +5439,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 13,
-   "kommuner_med_skjema": 9
+   "skjema": 12,
+   "kommuner_med_skjema": 8
   },
   {
    "id": "ho-tuberkulose",
@@ -5713,9 +5686,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:omsorgsbolig"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "IPLOS/KPR 29",
@@ -5732,7 +5703,7 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 27,
+   "skjema": 32,
    "kommuner_med_skjema": 27
   },
   {
@@ -5796,9 +5767,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:okonomisk-sosialhjelp"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -5816,8 +5785,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 28,
-   "kommuner_med_skjema": 24
+   "skjema": 23,
+   "kommuner_med_skjema": 21
   },
   {
    "id": "sos-sarlige",
@@ -6067,8 +6036,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 4,
-   "kommuner_med_skjema": 2
+   "skjema": 6,
+   "kommuner_med_skjema": 4
   },
   {
    "id": "sos-radgivning",
@@ -6146,8 +6115,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 7,
+   "kommuner_med_skjema": 7
   },
   {
    "id": "bolig-bistand",
@@ -6214,9 +6183,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:kommunal-bolig"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -6235,8 +6202,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 235,
-   "kommuner_med_skjema": 160
+   "skjema": 203,
+   "kommuner_med_skjema": 150
   },
   {
    "id": "bolig-startlan",
@@ -6312,7 +6279,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:startlan",
     "t:husbanken-lan"
    ],
    "ytre_lister": [
@@ -6392,9 +6358,7 @@
     }
    },
    "hjemmel_usikker": "Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-24).",
-   "klynger": [
-    "k:tilskudd-bolig"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -6415,8 +6379,8 @@
     "Hjemmelen er usikker: Ingen hjemmel i korpuset: ordningen følger Husbankens retningslinjer, ikke forskrift (hjemmelsrunden og målingen 2026-12-24).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 42,
-   "kommuner_med_skjema": 35
+   "skjema": 40,
+   "kommuner_med_skjema": 36
   },
   {
    "id": "krisesenter",
@@ -6574,9 +6538,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:barnevern-bekymring"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -6595,8 +6557,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 114,
-   "kommuner_med_skjema": 69
+   "skjema": 59,
+   "kommuner_med_skjema": 42
   },
   {
    "id": "bv-hjelpetiltak",
@@ -6677,8 +6639,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 1,
+   "kommuner_med_skjema": 1
   },
   {
    "id": "bv-fosterhjem",
@@ -6761,9 +6723,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:fosterhjem"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -6783,8 +6743,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 25,
-   "kommuner_med_skjema": 20
+   "skjema": 27,
+   "kommuner_med_skjema": 23
   },
   {
    "id": "bv-ettervern",
@@ -6958,8 +6918,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 27,
-   "kommuner_med_skjema": 18
+   "skjema": 37,
+   "kommuner_med_skjema": 23
   },
   {
    "id": "int-norsk",
@@ -7026,9 +6986,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:norsk-samfunnskunnskap"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Sosialtjeneste"
@@ -7043,7 +7001,7 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 101,
+   "skjema": 102,
    "kommuner_med_skjema": 73
   },
   {
@@ -7121,8 +7079,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 37,
-   "kommuner_med_skjema": 29
+   "skjema": 38,
+   "kommuner_med_skjema": 30
   },
   {
    "id": "alk-salg",
@@ -7199,7 +7157,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:salgsbevilling",
     "k:salgsbevilling-gardssalg",
     "t:alkohol-her-salsoyve-sokje-trykk"
    ],
@@ -7219,8 +7176,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 286,
-   "kommuner_med_skjema": 246
+   "skjema": 645,
+   "kommuner_med_skjema": 268
   },
   {
    "id": "alk-skjenk",
@@ -7292,15 +7249,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skjenkebevilling",
-    "t:bevilling",
-    "k:skjenkebevilling-utvidelse",
-    "k:alkohol-omsetningsoppgave",
-    "k:bevilling-endring",
-    "k:bevilling-styrer-stedfortreder",
-    "t:bevillinge-eksisterende-endrede-godkjenning-vilkar"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Næring / Helse og omsorg (alkohol)"
@@ -7319,8 +7268,8 @@
     "Handling under denne masteren: Bevillingsgebyr og omsetningsoppgave (Bevillingsgebyret er et vilkår i bevillingen, ikke en tjeneste.)",
     "Handling under denne masteren: Melding om endring i bevilling (styrer, stedfortreder, eierskap) (Endringsmelding (styrer, stedfortreder, eierskap) er en handling i bevillingssaken.)"
    ],
-   "skjema": 788,
-   "kommuner_med_skjema": 277
+   "skjema": 695,
+   "kommuner_med_skjema": 274
   },
   {
    "id": "alk-enkelt",
@@ -7388,9 +7337,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skjenkebevilling-enkelt-anledning"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Næring / Helse og omsorg (alkohol)"
@@ -7405,8 +7352,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 326,
-   "kommuner_med_skjema": 237
+   "skjema": 368,
+   "kommuner_med_skjema": 255
   },
   {
    "id": "alk-ambulerende",
@@ -7474,9 +7421,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skjenkebevilling-ambulerende"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Næring / Helse og omsorg (alkohol)"
@@ -7491,8 +7436,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 224,
-   "kommuner_med_skjema": 208
+   "skjema": 232,
+   "kommuner_med_skjema": 215
   },
   {
    "id": "alk-kunnskapsprove",
@@ -7578,8 +7523,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 40,
-   "kommuner_med_skjema": 37
+   "skjema": 41,
+   "kommuner_med_skjema": 38
   },
   {
    "id": "serv-etablererprove",
@@ -7670,8 +7615,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 39,
-   "kommuner_med_skjema": 37
+   "skjema": 41,
+   "kommuner_med_skjema": 39
   },
   {
    "id": "serv-bevilling",
@@ -7758,8 +7703,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 320,
-   "kommuner_med_skjema": 261
+   "skjema": 415,
+   "kommuner_med_skjema": 267
   },
   {
    "id": "film-konsesjon",
@@ -7844,8 +7789,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 8,
-   "kommuner_med_skjema": 8
+   "skjema": 11,
+   "kommuner_med_skjema": 11
   },
   {
    "id": "pbl-tillatelse",
@@ -7940,21 +7885,15 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:byggesoknad",
-    "k:bruksendring",
     "k:riving",
-    "k:ansvarsrett",
     "k:gjennomforingsplan",
     "t:komplettering-mangelfull",
     "t:kontrollerklaering-sluttrapport",
-    "k:nabovarsel",
     "t:naboerklaering",
     "t:nabosamtykke",
     "t:avstandserklaering",
     "t:avstandserklaering-nabosamtykke",
-    "k:igangsettingstillatelse",
-    "t:ferdigstillelse-oppstart-tiltak",
-    "k:ferdigattest-brukstillatelse"
+    "t:ferdigstillelse-oppstart-tiltak"
    ],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -7982,8 +7921,8 @@
     "Handling under denne masteren: Igangsettingstillatelse (Igangsettingstillatelse er en oppdelt søknad i byggesaken (pbl. § 21-2 femte ledd), ikke en egen sak.)",
     "Handling under denne masteren: Ferdigattest og midlertidig brukstillatelse (Ferdigattest avslutter byggesaken (pbl. § 21-10).)"
    ],
-   "skjema": 336,
-   "kommuner_med_skjema": 109
+   "skjema": 314,
+   "kommuner_med_skjema": 98
   },
   {
    "id": "pbl-uten-ansvarsrett",
@@ -8055,10 +7994,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:tiltak-uten-ansvarsrett",
-    "k:plassering-ferdigstilt-tiltak"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Plan, byggesak og miljø"
@@ -8073,8 +8009,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 55,
-   "kommuner_med_skjema": 37
+   "skjema": 30,
+   "kommuner_med_skjema": 22
   },
   {
    "id": "pbl-dispensasjon",
@@ -8150,9 +8086,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:dispensasjon-pbl"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
     "NOU 2023: 9 vedlegg 3, område Plan, byggesak og miljø"
@@ -8167,8 +8101,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 68,
-   "kommuner_med_skjema": 56
+   "skjema": 55,
+   "kommuner_med_skjema": 47
   },
   {
    "id": "pbl-forhandskonferanse",
@@ -8244,9 +8178,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:forhandskonferanse"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Plan, byggesak og miljø"
@@ -8262,7 +8194,7 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
    "skjema": 87,
-   "kommuner_med_skjema": 83
+   "kommuner_med_skjema": 84
   },
   {
    "id": "pbl-ulovlighet",
@@ -8434,7 +8366,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:reguleringsplan-oppstart",
     "t:oppstartsmote"
    ],
    "ytre_lister": [
@@ -8455,7 +8386,7 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
    "skjema": 22,
-   "kommuner_med_skjema": 22
+   "kommuner_med_skjema": 21
   },
   {
    "id": "pbl-medvirkning",
@@ -8523,7 +8454,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:horingssvar",
     "t:din-mening-plansake-si"
    ],
    "ytre_lister": [
@@ -8544,8 +8474,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 219,
-   "kommuner_med_skjema": 151
+   "skjema": 48,
+   "kommuner_med_skjema": 37
   },
   {
    "id": "seksjonering",
@@ -8737,7 +8667,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:matrikkel-deling",
     "t:matrikkelskjema"
    ],
    "ytre_lister": [
@@ -8754,8 +8683,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 61,
-   "kommuner_med_skjema": 53
+   "skjema": 66,
+   "kommuner_med_skjema": 57
   },
   {
    "id": "matr-arealoverforing",
@@ -8832,9 +8761,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:matrikkel-arealoverforing"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Plan, byggesak og miljø"
@@ -8851,7 +8778,7 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
    "skjema": 9,
-   "kommuner_med_skjema": 7
+   "kommuner_med_skjema": 8
   },
   {
    "id": "matr-grensejustering",
@@ -9031,8 +8958,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 34,
-   "kommuner_med_skjema": 34
+   "skjema": 35,
+   "kommuner_med_skjema": 35
   },
   {
    "id": "matr-klarlegging",
@@ -9190,7 +9117,6 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:matrikkel-retting",
     "k:boligspesifikasjon-matrikkel"
    ],
    "ytre_lister": [
@@ -9207,8 +9133,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 46,
-   "kommuner_med_skjema": 40
+   "skjema": 48,
+   "kommuner_med_skjema": 41
   },
   {
    "id": "matr-adresse",
@@ -9382,8 +9308,7 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:eiendomsinformasjon",
-    "k:kartbestilling"
+    "k:eiendomsinformasjon"
    ],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Plan, byggesak og miljø"
@@ -9479,8 +9404,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 51,
-   "kommuner_med_skjema": 49
+   "skjema": 60,
+   "kommuner_med_skjema": 58
   },
   {
    "id": "veg-graving",
@@ -9560,9 +9485,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:graving-kommunal-veg"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
     "NOU 2023: 9 vedlegg 3, område Samferdsel"
@@ -9578,7 +9501,7 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
    "skjema": 172,
-   "kommuner_med_skjema": 113
+   "kommuner_med_skjema": 114
   },
   {
    "id": "veg-byggegrense",
@@ -9641,9 +9564,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:byggegrense-veg-dispensasjon"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Samferdsel"
@@ -9658,8 +9579,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 20,
-   "kommuner_med_skjema": 20
+   "skjema": 22,
+   "kommuner_med_skjema": 22
   },
   {
    "id": "park-forflytningshemmede",
@@ -9726,9 +9647,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:parkering-forflytningshemmede"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Samferdsel"
@@ -9743,7 +9662,7 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 258,
+   "skjema": 255,
    "kommuner_med_skjema": 184
   },
   {
@@ -9817,9 +9736,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:beboerparkering"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Samferdsel"
    ],
@@ -9832,8 +9749,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 19,
-   "kommuner_med_skjema": 13
+   "skjema": 6,
+   "kommuner_med_skjema": 4
   },
   {
    "id": "park-gebyrklage",
@@ -9918,8 +9835,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 37,
-   "kommuner_med_skjema": 33
+   "skjema": 39,
+   "kommuner_med_skjema": 35
   },
   {
    "id": "havn-tiltak",
@@ -10000,9 +9917,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:tiltak-i-sjo"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
     "NOU 2023: 9 vedlegg 3, område Samferdsel"
@@ -10018,8 +9933,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 11,
-   "kommuner_med_skjema": 8
+   "skjema": 10,
+   "kommuner_med_skjema": 9
   },
   {
    "id": "va-tilknytning",
@@ -10117,12 +10032,10 @@
    },
    "hjemmel_usikker": null,
    "klynger": [
-    "k:va-tilknytning",
     "t:kontrollskjema-tilbakestroymingsvern-vk4",
     "t:tilbakestroymingsvern",
     "t:vannabonnente",
-    "t:vannavstengning",
-    "k:vannmaler"
+    "t:vannavstengning"
    ],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
@@ -10144,8 +10057,8 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Handling under denne masteren: Vannmåler (Vannmåler er en handling eller et vilkår under tilknytningen.)"
    ],
-   "skjema": 415,
-   "kommuner_med_skjema": 182
+   "skjema": 340,
+   "kommuner_med_skjema": 165
   },
   {
    "id": "avl-utslipp",
@@ -10232,9 +10145,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:utslippstillatelse-avlop"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -10253,8 +10164,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 151,
-   "kommuner_med_skjema": 118
+   "skjema": 157,
+   "kommuner_med_skjema": 120
   },
   {
    "id": "avl-oljeholdig",
@@ -10327,7 +10238,6 @@
    },
    "hjemmel_usikker": "Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-24).",
    "klynger": [
-    "k:utslipp-oljeholdig",
     "t:eksisterande-fettutskiljara-nye"
    ],
    "ytre_lister": [
@@ -10341,8 +10251,8 @@
     "Hjemmelen er usikker: Forurensningsforskriften (kap. 15 og § 15A-4) ligger bare som metadata i korpuset; den bærende bestemmelsen kan ikke kontrolleres (hjemmelsrunden og målingen 2026-12-24).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 48,
-   "kommuner_med_skjema": 33
+   "skjema": 64,
+   "kommuner_med_skjema": 37
   },
   {
    "id": "avl-slam",
@@ -10435,9 +10345,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:slamtomming"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Vann, avløp og renovasjon"
    ],
@@ -10449,8 +10357,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 28,
-   "kommuner_med_skjema": 25
+   "skjema": 13,
+   "kommuner_med_skjema": 12
   },
   {
    "id": "renovasjon",
@@ -10535,9 +10443,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:renovasjon"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -10557,8 +10463,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 83,
-   "kommuner_med_skjema": 49
+   "skjema": 84,
+   "kommuner_med_skjema": 54
   },
   {
    "id": "avfall-farlig",
@@ -10643,8 +10549,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 1,
+   "kommuner_med_skjema": 1
   },
   {
    "id": "oljetank",
@@ -10737,8 +10643,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 45,
-   "kommuner_med_skjema": 45
+   "skjema": 50,
+   "kommuner_med_skjema": 48
   },
   {
    "id": "forurenset-grunn",
@@ -10904,9 +10810,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:husdyrgjodsel"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -10924,8 +10828,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 29,
-   "kommuner_med_skjema": 22
+   "skjema": 21,
+   "kommuner_med_skjema": 19
   },
   {
    "id": "mhv-skole-bhg",
@@ -10988,9 +10892,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:skole-barnehage-godkjenning-miljo"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Helse- og omsorgstjenester"
@@ -11005,8 +10907,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 61,
-   "kommuner_med_skjema": 40
+   "skjema": 59,
+   "kommuner_med_skjema": 42
   },
   {
    "id": "mhv-frisor",
@@ -11069,9 +10971,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:frisor-tatovering"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Helse- og omsorgstjenester"
@@ -11086,7 +10986,7 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 57,
+   "skjema": 55,
    "kommuner_med_skjema": 45
   },
   {
@@ -11150,9 +11050,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:badeanlegg"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Helse- og omsorgstjenester"
@@ -11168,8 +11066,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 43,
-   "kommuner_med_skjema": 36
+   "skjema": 36,
+   "kommuner_med_skjema": 30
   },
   {
    "id": "mhv-meldeplikt",
@@ -11236,9 +11134,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:meldepliktig-virksomhet-mhv"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -11256,8 +11152,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 43,
-   "kommuner_med_skjema": 32
+   "skjema": 38,
+   "kommuner_med_skjema": 29
   },
   {
    "id": "mhv-kjoletarn",
@@ -11337,8 +11233,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 28,
-   "kommuner_med_skjema": 27
+   "skjema": 29,
+   "kommuner_med_skjema": 28
   },
   {
    "id": "mhv-stoy",
@@ -11418,9 +11314,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:stoy-anlegg"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
     "NOU 2023: 9 vedlegg 3, område Helse- og omsorgstjenester"
@@ -11436,8 +11330,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 12,
-   "kommuner_med_skjema": 12
+   "skjema": 13,
+   "kommuner_med_skjema": 13
   },
   {
    "id": "mhv-klage",
@@ -11515,10 +11409,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:klage-forhold",
-    "k:skadedyr"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -11617,9 +11508,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:feiing-fyringsanlegg"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -11637,8 +11526,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 179,
-   "kommuner_med_skjema": 101
+   "skjema": 160,
+   "kommuner_med_skjema": 98
   },
   {
    "id": "brann-bal",
@@ -11714,9 +11603,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:bal-brenning"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -11734,8 +11621,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 60,
-   "kommuner_med_skjema": 55
+   "skjema": 58,
+   "kommuner_med_skjema": 54
   },
   {
    "id": "brann-fyrverkeri-handel",
@@ -11832,8 +11719,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 79,
-   "kommuner_med_skjema": 77
+   "skjema": 83,
+   "kommuner_med_skjema": 81
   },
   {
    "id": "brann-fyrverkeri-avfyring",
@@ -11901,9 +11788,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:fyrverkeri-avfyring"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "Suomi.fi PTV",
     "NOU 2023: 9 vedlegg 3, område Brann- og ulykkesvern"
@@ -11918,7 +11803,7 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 45,
+   "skjema": 43,
    "kommuner_med_skjema": 40
   },
   {
@@ -12006,8 +11891,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 103,
-   "kommuner_med_skjema": 65
+   "skjema": 108,
+   "kommuner_med_skjema": 69
   },
   {
    "id": "lb-driveplikt",
@@ -12070,9 +11955,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:driveplikt-fritak"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Landbruk"
@@ -12168,8 +12051,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 6,
-   "kommuner_med_skjema": 5
+   "skjema": 11,
+   "kommuner_med_skjema": 9
   },
   {
    "id": "lb-omdisponering",
@@ -12232,9 +12115,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:omdisponering-jord"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Landbruk"
    ],
@@ -12246,8 +12127,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 7,
-   "kommuner_med_skjema": 7
+   "skjema": 9,
+   "kommuner_med_skjema": 8
   },
   {
    "id": "lb-konsesjon",
@@ -12343,8 +12224,8 @@
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet gjenga virkemiddelet, ikke formålet i § 1. Ikke målt på nytt.",
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
-   "skjema": 50,
-   "kommuner_med_skjema": 34
+   "skjema": 60,
+   "kommuner_med_skjema": 38
   },
   {
    "id": "lb-nydyrking",
@@ -12407,9 +12288,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:nydyrking"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Landbruk"
@@ -12424,8 +12303,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 19,
-   "kommuner_med_skjema": 17
+   "skjema": 11,
+   "kommuner_med_skjema": 11
   },
   {
    "id": "lb-landbruksveg",
@@ -12492,9 +12371,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:landbruksveg"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Landbruk"
@@ -12509,8 +12386,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 15,
-   "kommuner_med_skjema": 13
+   "skjema": 11,
+   "kommuner_med_skjema": 10
   },
   {
    "id": "lb-vernskog",
@@ -12575,9 +12452,7 @@
     }
    },
    "hjemmel_usikker": "Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-24).",
-   "klynger": [
-    "k:vernskog-hogst"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Landbruk"
    ],
@@ -12591,8 +12466,8 @@
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: «bebyggelse» står ikke i § 12, og loven nevner bare meldeplikt, ikke godkjenning. Ikke målt på nytt.",
     "Hjemmelen er usikker: Statsforvalterens regionale vernskogforskrifter er ikke i korpuset; at kommunen behandler hogstmeldingen, kan ikke kontrolleres (hjemmelsrunden 2026-12-24)."
    ],
-   "skjema": 18,
-   "kommuner_med_skjema": 14
+   "skjema": 26,
+   "kommuner_med_skjema": 24
   },
   {
    "id": "lb-smil",
@@ -12683,8 +12558,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 12,
-   "kommuner_med_skjema": 12
+   "skjema": 10,
+   "kommuner_med_skjema": 10
   },
   {
    "id": "lb-drenering",
@@ -12875,8 +12750,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 1,
-   "kommuner_med_skjema": 1
+   "skjema": 13,
+   "kommuner_med_skjema": 9
   },
   {
    "id": "lb-skogfond",
@@ -12967,8 +12842,8 @@
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet var for snevert (forskriften § 1 og § 11). Ikke målt på nytt.",
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 10,
+   "kommuner_med_skjema": 8
   },
   {
    "id": "lb-produksjonstilskudd",
@@ -13067,8 +12942,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 11,
-   "kommuner_med_skjema": 11
+   "skjema": 12,
+   "kommuner_med_skjema": 12
   },
   {
    "id": "lb-avlosning",
@@ -13270,8 +13145,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 6,
+   "kommuner_med_skjema": 4
   },
   {
    "id": "vilt-vald",
@@ -13369,8 +13244,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 4,
-   "kommuner_med_skjema": 4
+   "skjema": 6,
+   "kommuner_med_skjema": 6
   },
   {
    "id": "vilt-skadefelling",
@@ -13438,10 +13313,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:vilt-felling",
-    "t:nodforing-radyr"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Plan, byggesak og miljø"
    ],
@@ -13455,8 +13327,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 38,
-   "kommuner_med_skjema": 31
+   "skjema": 17,
+   "kommuner_med_skjema": 15
   },
   {
    "id": "motorferdsel",
@@ -13536,9 +13408,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:motorferdsel"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -13558,8 +13428,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 246,
-   "kommuner_med_skjema": 190
+   "skjema": 240,
+   "kommuner_med_skjema": 191
   },
   {
    "id": "bibliotek",
@@ -13825,7 +13695,7 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 214,
+   "skjema": 215,
    "kommuner_med_skjema": 155
   },
   {
@@ -13905,9 +13775,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:valg-manntall"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Annet"
@@ -13922,8 +13790,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 26,
-   "kommuner_med_skjema": 20
+   "skjema": 20,
+   "kommuner_med_skjema": 14
   },
   {
    "id": "innbyggerforslag",
@@ -13986,9 +13854,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:sporsmal-politikere"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "Suomi.fi PTV",
@@ -14007,8 +13873,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 72,
-   "kommuner_med_skjema": 57
+   "skjema": 1,
+   "kommuner_med_skjema": 1
   },
   {
    "id": "eskatt-klage",
@@ -14088,9 +13954,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:eiendomsskatt-klage"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Annet"
@@ -14107,8 +13971,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 70,
-   "kommuner_med_skjema": 65
+   "skjema": 61,
+   "kommuner_med_skjema": 59
   },
   {
    "id": "eskatt-ettergivelse",
@@ -14171,9 +14035,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:eiendomsskatt-ettergivelse"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "KF/NTK (Stord-uttrekket)",
     "NOU 2023: 9 vedlegg 3, område Annet"
@@ -14189,8 +14051,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 39,
-   "kommuner_med_skjema": 37
+   "skjema": 45,
+   "kommuner_med_skjema": 42
   },
   {
    "id": "eskatt-fritak",
@@ -14262,9 +14124,7 @@
     }
    },
    "hjemmel_usikker": null,
-   "klynger": [
-    "k:eiendomsskatt-fritak"
-   ],
+   "klynger": [],
    "ytre_lister": [
     "NOU 2023: 9 vedlegg 3, område Annet"
    ],
@@ -14276,8 +14136,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 44,
-   "kommuner_med_skjema": 35
+   "skjema": 40,
+   "kommuner_med_skjema": 36
   },
   {
    "id": "brann-bekymring",
@@ -14601,8 +14461,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 2,
+   "kommuner_med_skjema": 2
   },
   {
    "id": "skole-assistanse",
@@ -14743,8 +14603,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 1,
+   "kommuner_med_skjema": 1
   },
   {
    "id": "skole-ask",
@@ -15505,8 +15365,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 1,
+   "kommuner_med_skjema": 1
   },
   {
    "id": "vilt-ettersok",
@@ -15576,8 +15436,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 0,
-   "kommuner_med_skjema": 0
+   "skjema": 6,
+   "kommuner_med_skjema": 6
   },
   {
    "id": "vilt-fond",
@@ -15665,8 +15525,8 @@
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
-   "skjema": 8,
-   "kommuner_med_skjema": 7
+   "skjema": 11,
+   "kommuner_med_skjema": 10
   },
   {
    "id": "gravferd-uenighet",
@@ -15900,8 +15760,8 @@
    "navn": "legat|minnefond|fond kraftkontrakten|musikkfond",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 44,
-   "kommuner_med_skjema": 25
+   "skjema": 43,
+   "kommuner_med_skjema": 26
   },
   {
    "id": "tl-rekruttering",
@@ -15911,8 +15771,8 @@
    "navn": "student|innflytter|lærling|sykepleier|bachelor|helse og sosialfag|kompetansetillegg",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 14,
-   "kommuner_med_skjema": 12
+   "skjema": 25,
+   "kommuner_med_skjema": 21
   },
   {
    "id": "tl-barn-unge",
@@ -15922,8 +15782,8 @@
    "navn": "inkludering|sosiale entrepren|funksjonsnedsett|barne- og ungdom|barn og unge|rusforebygg|alkoholavgift|sommerjobb|ung jobb|ung i ",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 45,
-   "kommuner_med_skjema": 30
+   "skjema": 43,
+   "kommuner_med_skjema": 31
   },
   {
    "id": "tl-miljo-fiske",
@@ -15933,8 +15793,8 @@
    "navn": "kalking|fisk og vilt|fiskefond|miljøtiltak i skog",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 7,
-   "kommuner_med_skjema": 7
+   "skjema": 29,
+   "kommuner_med_skjema": 22
   },
   {
    "id": "tl-portaler",
@@ -15944,8 +15804,8 @@
    "navn": "tilskuddsordning|tilskuddsportal|kommunalt tilskudd|tilskudd og erstatning|prosjekt|rapport|formannskapet|utviklingsfond|støtteregister",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 118,
-   "kommuner_med_skjema": 68
+   "skjema": 18,
+   "kommuner_med_skjema": 18
   },
   {
    "id": "tl-beredskap",
@@ -15966,8 +15826,8 @@
    "navn": "kulturstipend|kunstnarstipend|kunstnerstipend|stipend til unge talent|utviklingsstipend|ungdomsstipend til kultur|artist in residence|kultur- og idrettsstipend",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 43,
-   "kommuner_med_skjema": 41
+   "skjema": 51,
+   "kommuner_med_skjema": 47
   },
   {
    "id": "tl-idrettsstipend",
@@ -15977,8 +15837,8 @@
    "navn": "idrettsstipend|idrettstipend|rekrutteringsstipend",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 16,
-   "kommuner_med_skjema": 16
+   "skjema": 18,
+   "kommuner_med_skjema": 18
   },
   {
    "id": "tl-utdanningsstipend",
@@ -15988,8 +15848,8 @@
    "navn": "utdanningsstipend|støtte til utdanning|utdanningstilskot|undervisningsformål|stipendordning",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 14,
-   "kommuner_med_skjema": 12
+   "skjema": 15,
+   "kommuner_med_skjema": 13
   },
   {
    "id": "tl-fritidskasse",
@@ -15999,8 +15859,8 @@
    "navn": "fritidskort|fritidskass|kontingentkass|kontantkass|fritidsstøtte|fritidsstipend|fritidsfond|aktive? (opplevelse|på dagtid)",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 62,
-   "kommuner_med_skjema": 54
+   "skjema": 77,
+   "kommuner_med_skjema": 67
   },
   {
    "id": "tl-arrangement",
@@ -16010,8 +15870,8 @@
    "navn": "arrangement|underskuddsgaranti|17\\. mai|jubileet|event",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 66,
-   "kommuner_med_skjema": 55
+   "skjema": 79,
+   "kommuner_med_skjema": 66
   },
   {
    "id": "tl-integrering",
@@ -16021,8 +15881,8 @@
    "navn": "integrering|innvandrarorganisasjon",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 16,
-   "kommuner_med_skjema": 16
+   "skjema": 36,
+   "kommuner_med_skjema": 20
   },
   {
    "id": "tl-ungdomsmidler",
@@ -16032,8 +15892,8 @@
    "navn": "ungdomsmid|ungdomstiltak|ungdomsråd|ungdomsarrangement|ungdommen",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 18,
-   "kommuner_med_skjema": 18
+   "skjema": 26,
+   "kommuner_med_skjema": 24
   },
   {
    "id": "tl-seniormidler",
@@ -16043,8 +15903,8 @@
    "navn": "senior",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 1,
-   "kommuner_med_skjema": 1
+   "skjema": 19,
+   "kommuner_med_skjema": 16
   },
   {
    "id": "tl-folkehelsemidler",
@@ -16065,8 +15925,8 @@
    "navn": "helse- og (sosial|velferd)|humanitær|bistandsbehov|stort hjelpebehov",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 11,
-   "kommuner_med_skjema": 8
+   "skjema": 23,
+   "kommuner_med_skjema": 14
   },
   {
    "id": "tl-naermiljo",
@@ -16076,8 +15936,8 @@
    "navn": "nærmiljø|grende|lokalsamfunn|bydelshus|velforening",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 19,
-   "kommuner_med_skjema": 16
+   "skjema": 27,
+   "kommuner_med_skjema": 22
   },
   {
    "id": "tl-idrett",
@@ -16087,8 +15947,8 @@
    "navn": "idrett|skiløyp|anlegg|spillemid",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 63,
-   "kommuner_med_skjema": 50
+   "skjema": 45,
+   "kommuner_med_skjema": 32
   },
   {
    "id": "tl-kulturmidler",
@@ -16098,8 +15958,8 @@
    "navn": "kultur|drifts?tilsk|driftstilskot|lag og (forening|organisasjon)|frivillig|aktivitetsmid|aktivitetstilsk|stimuleringstilsk|starttilsk|oppstart av nytt lag|spaserstokken",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 261,
-   "kommuner_med_skjema": 188
+   "skjema": 300,
+   "kommuner_med_skjema": 200
   },
   {
    "id": "tl-naeringsfond",
@@ -16109,8 +15969,8 @@
    "navn": "næring|bedrift|etablerer|gründer|lån og tilskudd",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 52,
-   "kommuner_med_skjema": 46
+   "skjema": 75,
+   "kommuner_med_skjema": 60
   },
   {
    "id": "tl-private-veier",
@@ -16120,8 +15980,8 @@
    "navn": "private ve|privat veg|brøyting|vegbygging",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 8,
-   "kommuner_med_skjema": 8
+   "skjema": 13,
+   "kommuner_med_skjema": 13
   },
   {
    "id": "tl-kulturpris",
@@ -16133,8 +15993,8 @@
     "k:kulturpris-forslag"
    ],
    "merknader": [],
-   "skjema": 139,
-   "kommuner_med_skjema": 92
+   "skjema": 135,
+   "kommuner_med_skjema": 89
   },
   {
    "id": "tl-digitalisering",
@@ -16144,8 +16004,8 @@
    "navn": "digitalisering|kompetanse",
    "hele_klynger": [],
    "merknader": [],
-   "skjema": 7,
-   "kommuner_med_skjema": 6
+   "skjema": 5,
+   "kommuner_med_skjema": 5
   },
   {
    "id": "tl-andre-tilskudd",
@@ -16157,8 +16017,8 @@
    "merknader": [
     "Restgruppe: tilskudd i tilskuddsklyngene som ingen av de andre typene passer."
    ],
-   "skjema": 150,
-   "kommuner_med_skjema": 99
+   "skjema": 75,
+   "kommuner_med_skjema": 55
   },
   {
    "id": "tl-spillemidler",
@@ -16172,8 +16032,8 @@
    "merknader": [
     "Statlig ordning (Kultur- og likestillingsdepartementet); kommunen prioriterer søknadene, men tilskuddet er ikke en kommunal plikt."
    ],
-   "skjema": 18,
-   "kommuner_med_skjema": 17
+   "skjema": 28,
+   "kommuner_med_skjema": 25
   },
   {
    "id": "tl-ledsagerbevis",
@@ -16187,8 +16047,8 @@
    "merknader": [
     "Frivillig nasjonal ordning anbefalt av Helsedirektoratet; ingen lovplikt."
    ],
-   "skjema": 216,
-   "kommuner_med_skjema": 193
+   "skjema": 217,
+   "kommuner_med_skjema": 194
   },
   {
    "id": "tl-leie-lokaler",
@@ -16203,8 +16063,8 @@
    "merknader": [
     "Privatrettslig utleie."
    ],
-   "skjema": 208,
-   "kommuner_med_skjema": 128
+   "skjema": 174,
+   "kommuner_med_skjema": 110
   },
   {
    "id": "tl-pamelding",
@@ -16218,8 +16078,8 @@
    "merknader": [
     "Frivillige tilbud."
    ],
-   "skjema": 169,
-   "kommuner_med_skjema": 100
+   "skjema": 81,
+   "kommuner_med_skjema": 53
   },
   {
    "id": "tl-felling-traer",
@@ -16233,8 +16093,8 @@
    "merknader": [
     "Kommunen som grunneier, ikke myndighet."
    ],
-   "skjema": 111,
-   "kommuner_med_skjema": 99
+   "skjema": 81,
+   "kommuner_med_skjema": 75
   },
   {
    "id": "tl-torg",
@@ -16248,8 +16108,8 @@
    "merknader": [
     "Kommunen som grunneier; eventuelt politivedtekt."
    ],
-   "skjema": 61,
-   "kommuner_med_skjema": 54
+   "skjema": 60,
+   "kommuner_med_skjema": 52
   },
   {
    "id": "tl-frivillighet",
@@ -16263,8 +16123,8 @@
    "merknader": [
     "Frivillig tilbud."
    ],
-   "skjema": 46,
-   "kommuner_med_skjema": 41
+   "skjema": 33,
+   "kommuner_med_skjema": 27
   },
   {
    "id": "tl-tt-kort",
@@ -16278,8 +16138,8 @@
    "merknader": [
     "Fylkeskommunal ordning; kommunen behandler ofte søknaden."
    ],
-   "skjema": 47,
-   "kommuner_med_skjema": 40
+   "skjema": 51,
+   "kommuner_med_skjema": 42
   },
   {
    "id": "tl-utleie-bosetting",
@@ -16293,8 +16153,8 @@
    "merknader": [
     "Avtalebasert; bosettingen skjer etter avtale med IMDi."
    ],
-   "skjema": 48,
-   "kommuner_med_skjema": 40
+   "skjema": 47,
+   "kommuner_med_skjema": 45
   },
   {
    "id": "tl-familiens-hus",
@@ -16308,8 +16168,8 @@
    "merknader": [
     "Lavterskeltilbud; delvis dekket av helsestasjon og barnevern."
    ],
-   "skjema": 34,
-   "kommuner_med_skjema": 23
+   "skjema": 33,
+   "kommuner_med_skjema": 24
   },
   {
    "id": "tl-fiske",
@@ -16323,8 +16183,8 @@
    "merknader": [
     "Kommunen som grunneier."
    ],
-   "skjema": 9,
-   "kommuner_med_skjema": 6
+   "skjema": 7,
+   "kommuner_med_skjema": 4
   },
   {
    "id": "tl-tomt",
@@ -16338,8 +16198,8 @@
    "merknader": [
     "Kommunen som grunneier."
    ],
-   "skjema": 3,
-   "kommuner_med_skjema": 3
+   "skjema": 23,
+   "kommuner_med_skjema": 23
   }
  ],
  "skjemaregler": {
@@ -16393,13 +16253,13 @@
       ]
      },
      {
-      "navn": "familiebarnehage|driftsgodkjenning|barnehagedrift",
+      "navn": "familiebarnehage|driftsgodkjenning|barnehagedrift|tilleggslokale",
       "mastere": [
        "bhg-driftsgodkjenning"
       ]
      },
      {
-      "navn": "etablering|utvidelse|tilleggslokale",
+      "navn": "etablering|utvidelse",
       "mastere": [
        "bhg-etablering"
       ]
@@ -16418,44 +16278,68 @@
     "utelat": null,
     "regler": [
      {
-      "navn": "(?=.*utdanning)(?=.*(minimumsnorm|norm))",
+      "navn": "grunnbemanning",
+      "mastere": [
+       "bhg-disp-grunnbemanning"
+      ]
+     },
+     {
+      "navn": "(?=.*utdanning)(?=.*norm)",
       "mastere": [
        "bhg-disp-utdanning",
        "bhg-disp-pedagognorm"
       ]
      },
      {
-      "navn": "norm (for|om|frå|fra) pedagogisk|pedagognorm|forskrift om pedagogisk bemanning|midlertidig dispensasjon fra norm for ped",
+      "navn": "norm om bemanning",
+      "mastere": [],
+      "grunn": "«Norm om bemanning» kan være grunnbemanningen (§ 26) eller pedagognormen; navnet avgjør ikke (uklarhet)."
+     },
+     {
+      "navn": "krav til (norm for )?personale",
+      "mastere": [
+       "bhg-disp-utdanning",
+       "bhg-disp-pedagognorm"
+      ]
+     },
+     {
+      "navn": "norm (for|om|frå|fra) pedagogisk|pedagognorm|forskrift om pedagogisk bemanning",
       "mastere": [
        "bhg-disp-pedagognorm"
       ]
      },
      {
-      "navn": "grunnbemanning|norm (for|om) bemanning|bemanningsnorm",
+      "navn": "(for|frå|fra) pedagogisk bemanning",
       "mastere": [
-       "bhg-disp-grunnbemanning"
+       "bhg-disp-utdanning",
+       "bhg-disp-pedagognorm"
       ]
      },
      {
-      "navn": "utdanning|norsk|krav til personale",
+      "navn": "utdanning|norsk",
       "mastere": [
        "bhg-disp-utdanning"
       ]
      },
      {
-      "navn": "dispensasjon",
+      "navn": ".",
       "mastere": [
        "bhg-disp-utdanning",
-       "bhg-disp-pedagognorm",
-       "bhg-disp-grunnbemanning"
+       "bhg-disp-pedagognorm"
       ]
      }
     ]
    },
    "k:skole-spesialundervisning-ppt": {
     "modus": "forste",
-    "utelat": null,
+    "utelat": "innsyn i egen dokumentasjon|sikker digital post|spør oss",
     "regler": [
+     {
+      "navn": "\\bppt\\b|pp-tjenest|pp-tenest|pedagogisk.psykologisk|pedagogisk rapport|EK0101",
+      "mastere": [
+       "skole-ppt"
+      ]
+     },
      {
       "navn": "voksen|vaksen",
       "mastere": [
@@ -16463,9 +16347,10 @@
       ]
      },
      {
-      "navn": "ppt|pp-tjenest|pp-tenest|pedagogisk.psykologisk|pedagogisk rapport",
+      "navn": "skole med særskilt tilrettelagt",
       "mastere": [
-       "skole-ppt"
+       "skole-ito",
+       "skole-plass"
       ]
      },
      {
@@ -16474,13 +16359,29 @@
        "skole-ito"
       ]
      }
-    ]
+    ],
+    "utelat_grunn": "Innsyn, sikker post eller kontaktskjema, ikke en sak om sakkyndig vurdering."
    },
    "k:hjemmetjenester": {
     "modus": "forste",
     "utelat": "idrett",
-    "utelat_grunn": "Ikke en helse- og omsorgstjeneste.",
     "regler": [
+     {
+      "navn": "matombring",
+      "mastere": [],
+      "grunn": "Matombringing er som regel et betalt tilbud som bestilles, ikke et vedtak om praktisk bistand (uklarhet)."
+     },
+     {
+      "navn": "reparasjon|feil eller mangler|overføring digital hjelpemiddel|fullmakt",
+      "mastere": [],
+      "grunn": "Hjelpemidler fra NAV Hjelpemiddelsentral (statlig ordning), ikke kommunens tjeneste."
+     },
+     {
+      "navn": "fysisk tilrettelegging og tekniske",
+      "mastere": [
+       "skole-fysisk-tilrettelegging"
+      ]
+     },
      {
       "navn": "hjelpemid",
       "mastere": [
@@ -16494,7 +16395,7 @@
       ]
      },
      {
-      "navn": "matombring|praktisk bistand",
+      "navn": "praktisk bistand",
       "mastere": [
        "ho-praktisk-bistand"
       ]
@@ -16506,13 +16407,32 @@
        "ho-praktisk-bistand"
       ]
      }
-    ]
+    ],
+    "utelat_grunn": "Ikke en helse- og omsorgstjeneste."
    },
    "k:helse-omsorgstjenester": {
     "modus": "forste",
-    "utelat": "bekymring|tilbakemelding|etikk|adgangskort|vikar|bustad|fullmakt",
-    "utelat_grunn": "Melding, tilbakemelding eller administrativt skjema, ikke en søknad om tjenesten.",
+    "utelat": "bekymring|tilbakemelding|etikk|adgangskort|vikar|bustad|fullmakt|utdanning|avviksmelding|forbedringsmelding|felles henvendelse|kontaktskjema|omsorgsplan|tildelingskriterier|veileder for tildeling|hvordan søke|slik søker",
     "regler": [
+     {
+      "navn": "tilskudd til frivillige|tilskot til frivillig",
+      "mastere": [
+       "tl-helse-velferd"
+      ]
+     },
+     {
+      "navn": "avlastningshjem",
+      "mastere": [
+       "ho-avlastning"
+      ]
+     },
+     {
+      "navn": "koordinerte tjenester",
+      "mastere": [
+       "ho-ip",
+       "ho-koordinator"
+      ]
+     },
      {
       "navn": "psykisk|rus",
       "mastere": [
@@ -16526,7 +16446,8 @@
        "ho-praktisk-bistand"
       ]
      }
-    ]
+    ],
+    "utelat_grunn": "Melding, kontaktskjema, plan, veileder eller administrativt skjema, ikke en søknad om tjenesten."
    },
    "k:sykehjem": {
     "modus": "forste",
@@ -16544,8 +16465,12 @@
    "k:fysio-ergo-logoped": {
     "modus": "forste",
     "utelat": "frisk|logoped|ernæring",
-    "utelat_grunn": "Frisklivssentral, logoped eller ernæringsfysiolog har ingen egen master i lista.",
     "regler": [
+     {
+      "navn": "turnusfysioterapeut",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
      {
       "navn": "(?=.*fysio)(?=.*ergo)",
       "mastere": [
@@ -16564,7 +16489,8 @@
        "ho-rehab"
       ]
      }
-    ]
+    ],
+    "utelat_grunn": "Frisklivssentral, logoped eller ernæringsfysiolog har ingen egen master i lista."
    },
    "k:individuell-plan-koordinator": {
     "modus": "alle",
@@ -16593,8 +16519,7 @@
    },
    "k:helsestasjon": {
     "modus": "forste",
-    "utelat": "legar|permisjon|pleiepenger|fri i forbindelse|yrkesvaksin|samarbeidsavtale|rekvisisjon|fastlege|tilsette|amming",
-    "utelat_grunn": "Skjema for ansatte, samarbeidspartnere eller andre ordninger, ikke for innbyggeren.",
+    "utelat": "legar|permisjon|pleiepenger|fri i forbindelse|yrkesvaksin|samarbeidsavtale|rekvisisjon|fastlege|tilsette|amming|reisevaksin",
     "regler": [
      {
       "navn": "vaksin|covid|korona",
@@ -16614,7 +16539,8 @@
        "ho-helsestasjon"
       ]
      }
-    ]
+    ],
+    "utelat_grunn": "Skjema for ansatte, samarbeidspartnere eller andre ordninger (også reisevaksine), ikke for innbyggeren."
    },
    "k:legevakt-lege": {
     "modus": "forste",
@@ -16636,25 +16562,72 @@
     ]
    },
    "k:serverings-og-skjenkebevilling": {
-    "modus": "alle",
+    "modus": "forste",
     "utelat": null,
     "regler": [
      {
-      "navn": "servering",
+      "navn": "^🏡",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": "kunnskapstest",
       "mastere": [
-       "serv-bevilling"
+       "alk-kunnskapsprove",
+       "serv-etablererprove"
       ]
      },
      {
-      "navn": "skjenk",
+      "navn": "for virksomhet som har serveringsbevilling",
       "mastere": [
        "alk-skjenk"
       ]
      },
      {
-      "navn": "salg|sals",
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(skjenk|skjænk))(?=.*(servering))",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(skjenk|skjænk))",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(servering))",
+      "mastere": [
+       "alk-salg",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(skjenk|skjænk))(?=.*(servering))",
+      "mastere": [
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))",
       "mastere": [
        "alk-salg"
+      ]
+     },
+     {
+      "navn": "(?=.*(skjenk|skjænk))",
+      "mastere": [
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "(?=.*(servering))",
+      "mastere": [
+       "serv-bevilling"
       ]
      }
     ]
@@ -16663,6 +16636,21 @@
     "modus": "alle",
     "utelat": null,
     "regler": [
+     {
+      "navn": "utvida skjenkeløyve|for ein periode",
+      "mastere": [
+       "alk-enkelt",
+       "alk-ambulerende",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "ope arrangement",
+      "mastere": [
+       "alk-enkelt",
+       "alk-ambulerende"
+      ]
+     },
      {
       "navn": "enkelt|einskild|bestemt anledning|enkelth|periode|lukket selskap|åpent arrangement",
       "mastere": [
@@ -16682,6 +16670,13 @@
     "utelat": null,
     "regler": [
      {
+      "navn": "alkoholloven og/eller serveringsloven",
+      "mastere": [
+       "alk-kunnskapsprove",
+       "serv-etablererprove"
+      ]
+     },
+     {
       "navn": "kunnskapspr",
       "mastere": [
        "alk-kunnskapsprove"
@@ -16698,8 +16693,25 @@
    "k:landbruk-tilskudd": {
     "modus": "forste",
     "utelat": "arbeidsmiljø|medarbeid|elevers|barns",
-    "utelat_grunn": "Ikke et landbruksskjema.",
     "regler": [
+     {
+      "navn": "gammelofvatn|kraftverk|opphjelp av fisk",
+      "mastere": [
+       "tl-miljo-fiske"
+      ]
+     },
+     {
+      "navn": "skogkultur",
+      "mastere": [
+       "lb-skogfond",
+       "lb-nmsk"
+      ]
+     },
+     {
+      "navn": "synfaring|sjekkliste",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
      {
       "navn": "smil|spesielle miljøtiltak",
       "mastere": [
@@ -16739,14 +16751,15 @@
      {
       "navn": "tidligpensjon|produksjonssvikt",
       "mastere": [],
-      "grunn": "Statlig ordning (Landbruksdirektoratet), ikke en kommunal master i lista."
+      "grunn": "Statlig ordning (statsforvalteren eller Landbruksdirektoratet), ikke en kommunal master i lista."
      },
      {
       "navn": ".",
       "mastere": [],
       "grunn": "Kommunalt landbruksfond eller annet lokalt tilskudd; ikke en lovpålagt master."
      }
-    ]
+    ],
+    "utelat_grunn": "Ikke et landbruksskjema."
    },
    "k:gravplass": {
     "modus": "forste",
@@ -16797,6 +16810,3039 @@
       "navn": ".",
       "mastere": [],
       "grunn": "Oppmålingsforretning er en handling; skjemanavnet sier ikke hvilken matrikkelsak den gjelder."
+     }
+    ]
+   },
+   "k:barnehage-plass": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "høring|høyring|innspill",
+      "mastere": [],
+      "grunn": "Høring eller innspill til en plan eller forskrift, ikke en sak i tjenesten."
+     },
+     {
+      "navn": "\\bppt\\b|pp-tjenest|pp-tenest|pedagogisk-psykologisk",
+      "mastere": [
+       "skole-ppt"
+      ]
+     },
+     {
+      "navn": "egenvurdering|egenkontroll|regeletterlevelse|opplysninger om organisasjonen|barnehagemyndig|barnehagemynde",
+      "mastere": [
+       "bhg-tilsyn"
+      ]
+     },
+     {
+      "navn": "godkjenning av ordinær|godkjenning etter annet lovverk",
+      "mastere": [
+       "bhg-etablering",
+       "bhg-driftsgodkjenning"
+      ]
+     },
+     {
+      "navn": "eierskifte|endring av drift",
+      "mastere": [
+       "bhg-driftsgodkjenning"
+      ]
+     },
+     {
+      "navn": "dispensasjon frå krav om utdanning|dispensasjon fra krav om utdanning",
+      "mastere": [
+       "bhg-disp-utdanning"
+      ]
+     },
+     {
+      "navn": "dispensasjon",
+      "mastere": [
+       "bhg-disp-utdanning",
+       "bhg-disp-pedagognorm"
+      ]
+     },
+     {
+      "navn": "lavere pris|reduksjon av betaling",
+      "mastere": [
+       "bhg-redusert-betaling"
+      ]
+     },
+     {
+      "navn": "pensjonsutgifter|oppgjørsskjema",
+      "mastere": [],
+      "grunn": "Oppgjør og refusjon mellom kommunen og private barnehager, ikke en søknad om plass."
+     },
+     {
+      "navn": "§ ?37|nedsatt funksjonsevne",
+      "mastere": [
+       "bhg-tilrettelegging"
+      ]
+     },
+     {
+      "navn": "kommunal bolig",
+      "mastere": [
+       "bolig-bistand"
+      ]
+     },
+     {
+      "navn": "filmopptak|lydopptak|jodtablett|henting|tillatelses|bokkass|bestill|\\bIST\\b|samtykke|kontaktinformasjon|kontaktopplysning|barnehagemappe|barnemappe|samtaleskjema|oppstartsamtale|oppstartssamtale|samarbeid med foreldre|regningsmottaker|registrering av barn og foreldre|hva koster",
+      "mastere": [],
+      "grunn": "Samtykke, informasjon eller driftsskjema i hverdagen, ikke en søknad eller melding i tjenesten."
+     },
+     {
+      "navn": "skade|ulykke|varsling|trygt og godt|aktivitetsplikt",
+      "mastere": [],
+      "grunn": "Barnehagens interne avviks-, HMS- eller varslingsskjema."
+     },
+     {
+      "navn": "kompetanse|barnehagelærerutdanning|stillingsprosent|årsplan|møteprotokoll|drøftingsmøte|ressursteam|barnehageteam|oppvekstteam|veiledningsteam",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "ressurser|styrka tiltak",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     },
+     {
+      "navn": "plass|opptak|oppsig|oppseiing|si opp|permisjon|overflytt|søknad|søk|helseerkl|helsetilstand|barnets helse|helseskjema|sommarbarnehage|sommerbarnehage|sommerstengt|portal|tilmelding|^barnehage$",
+      "mastere": [
+       "bhg-plass"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     }
+    ]
+   },
+   "k:barnehage-spesialpedagogisk": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "eldrerådet|rådet for menneske",
+      "mastere": [],
+      "grunn": "Sak til eller valg av medlemmer i et kommunalt medvirkningsråd."
+     },
+     {
+      "navn": "s(ø|o)kj?e eller endre plass",
+      "mastere": [
+       "bhg-plass"
+      ]
+     },
+     {
+      "navn": "skolebytte|plass ved spesialpedagogisk enhet|forsterka spesialpedagogisk avdeling|tilpassa opplæring",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     },
+     {
+      "navn": "skyss",
+      "mastere": [
+       "bhg-skyss"
+      ]
+     },
+     {
+      "navn": "te(ik|g)nspråk",
+      "mastere": [
+       "bhg-spesped",
+       "bhg-tegnsprak"
+      ]
+     },
+     {
+      "navn": "(?=.*spesialpedagogisk)(?=.*spesialundervisning)",
+      "mastere": [
+       "bhg-spesped",
+       "skole-ito"
+      ]
+     },
+     {
+      "navn": "i skolen|grunnskulen|grunnskolen|spesialundervisning",
+      "mastere": [
+       "skole-ito"
+      ]
+     },
+     {
+      "navn": "(?=.*31)(?=.*37)",
+      "mastere": [
+       "bhg-spesped",
+       "bhg-tilrettelegging"
+      ]
+     },
+     {
+      "navn": "spesialpedagogikk",
+      "mastere": [
+       "bhg-spesped"
+      ]
+     },
+     {
+      "navn": "tilrettel|§ ?37|funksjonsevne",
+      "mastere": [
+       "bhg-tilrettelegging"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "bhg-spesped"
+      ]
+     }
+    ]
+   },
+   "k:barnehage-tilskudd-private": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "private barnehager - søknad om tilskudd|driftstilsk|tilskudd til private",
+      "mastere": [
+       "bhg-tilskudd-private"
+      ]
+     },
+     {
+      "navn": "toppet bemanning",
+      "mastere": [
+       "tl-andre-tilskudd"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Statlig øremerket tilskudd eller kompetansetilskudd som kommunen fordeler, ikke det lovpålagte driftstilskuddet."
+     }
+    ]
+   },
+   "k:kulturskole": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "stipend",
+      "mastere": [
+       "tl-kulturstipend"
+      ]
+     },
+     {
+      "navn": "bildebruk|helseopplysninger|brukerundersøkelse",
+      "mastere": [],
+      "grunn": "Samtykke, informasjon eller driftsskjema i hverdagen, ikke en søknad eller melding i tjenesten."
+     },
+     {
+      "navn": "skulefri",
+      "mastere": [
+       "skole-permisjon"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-kulturskole"
+      ]
+     }
+    ]
+   },
+   "k:sfo-plass": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "medisin",
+      "mastere": [],
+      "grunn": "Samtykke, informasjon eller driftsskjema i hverdagen, ikke en søknad eller melding i tjenesten."
+     },
+     {
+      "navn": "godkjenning av barnehagar",
+      "mastere": [
+       "mhv-skole-bhg"
+      ]
+     },
+     {
+      "navn": "betalingsreduksjon|rabatt",
+      "mastere": [
+       "skole-sfo-betaling"
+      ]
+     },
+     {
+      "navn": "lokal forskrift|høyring|kvalitetsplan|tidsskjema|hva koster|registrering av personell|videreutdanning|henting|overføringsskjema|styrket bemanning|slik søker",
+      "mastere": [],
+      "grunn": "Samtykke, informasjon eller driftsskjema i hverdagen, ikke en søknad eller melding i tjenesten."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-sfo"
+      ]
+     }
+    ]
+   },
+   "k:sfo-redusert-betaling": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "næringsfond",
+      "mastere": [
+       "tl-naeringsfond"
+      ]
+     },
+     {
+      "navn": "søskenmoderasjon",
+      "mastere": [],
+      "grunn": "Søskenmoderasjon er ikke inntektsgradert betaling; ingen egen master i lista."
+     },
+     {
+      "navn": "(?=.*kjernetid)(?=.*barnehage)",
+      "mastere": [
+       "skole-sfo-betaling",
+       "bhg-redusert-betaling",
+       "bhg-gratis-kjernetid"
+      ]
+     },
+     {
+      "navn": "barnehage",
+      "mastere": [
+       "skole-sfo-betaling",
+       "bhg-redusert-betaling"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-sfo-betaling"
+      ]
+     }
+    ]
+   },
+   "k:skole-fravaer-vitnemal": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "sykt barn|ulønnet permisjon",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "fraværsteam|hindre skulefråvær|felles forståing",
+      "mastere": [],
+      "grunn": "Oppfølging av skolefravær, ikke føring av fravær på vitnemålet."
+     },
+     {
+      "navn": "utskriving",
+      "mastere": [],
+      "grunn": "Utskriving av en elev; ingen master i lista."
+     },
+     {
+      "navn": "utover 14 dagar",
+      "mastere": [
+       "skole-permisjon"
+      ]
+     },
+     {
+      "navn": "deltakar opplæring og integrering",
+      "mastere": [
+       "int-intro"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-fravaer"
+      ]
+     }
+    ]
+   },
+   "k:skole-fritak-livssyn": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "kultur, idrett og fritid",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-fritak-livssyn"
+      ]
+     }
+    ]
+   },
+   "k:skole-fritak-vurdering": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "fritak for vurdering/aktivitetar, tilrettelegging eksamen",
+      "mastere": [
+       "skole-fritak-vurdering",
+       "skole-fritak-livssyn",
+       "skole-eksamen-tilrettelegging"
+      ]
+     },
+     {
+      "navn": "nasjonale prøver|kartleggingsprøve",
+      "mastere": [],
+      "grunn": "Fritak fra nasjonale prøver og kartleggingsprøver har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-fritak-vurdering"
+      ]
+     }
+    ]
+   },
+   "k:skole-bytte": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "\\bato\\b",
+      "mastere": [
+       "skole-ito",
+       "skole-plass"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-plass"
+      ]
+     }
+    ]
+   },
+   "k:skole-innmelding": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "skulehus|utdanningspraksis|utdanningsprakis",
+      "mastere": [],
+      "grunn": "Ikke innskriving av elever."
+     },
+     {
+      "navn": "hjemmet|heimen",
+      "mastere": [
+       "skole-heimeopplaering"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-plass"
+      ]
+     }
+    ]
+   },
+   "k:skole-permisjon": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "ansatte|lokal forskrift",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "introduksjonsprogram|integreringsprogram|norskopplæring|opplæring i norsk",
+      "mastere": [
+       "int-intro",
+       "int-norsk"
+      ]
+     },
+     {
+      "navn": "voksenopplæring|deltakar|inkluderingsenheten",
+      "mastere": [],
+      "grunn": "Permisjon fra voksenopplæringen: uklart om grunnskole for voksne eller opplæring etter integreringsloven."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-permisjon"
+      ]
+     }
+    ]
+   },
+   "k:skole-skolemiljo": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "statsforvalteren",
+      "mastere": [],
+      "grunn": "Melding til Statsforvalteren (statlig håndheving), ikke kommunens aktivitetsplikt."
+     },
+     {
+      "navn": "registrering av systemsak|varsling til skoleeier",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-skolemiljo"
+      ]
+     }
+    ]
+   },
+   "k:barnehage-miljo": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "varsling til barnehageeigar|registrering av systemsak",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "bhg-miljo"
+      ]
+     }
+    ]
+   },
+   "k:skoleskyss": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "ledsager|reisefølge",
+      "mastere": [
+       "skole-reisefolge"
+      ]
+     },
+     {
+      "navn": "flyktning|fullmakt skyssgodtgjøring",
+      "mastere": [],
+      "grunn": "Gjelder ikke skoleskyss."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-skyss"
+      ]
+     }
+    ]
+   },
+   "k:skolestart-utsatt-tidlig": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "informasjonsskjema om barnet|skolestartundersøkelse",
+      "mastere": [],
+      "grunn": "Overføring av informasjon før skolestart, ikke utsatt eller tidlig skolestart."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-skolestart"
+      ]
+     }
+    ]
+   },
+   "k:voksen-grunnskole": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "\\bppt\\b",
+      "mastere": [
+       "skole-ppt",
+       "skole-voksne"
+      ]
+     },
+     {
+      "navn": "fritak.*(norsk|samfunnskunnskap)",
+      "mastere": [
+       "int-fritak"
+      ]
+     },
+     {
+      "navn": "egenmelding|eigenmelding|timebekreftelse|deltagerbekreftelse|henvendelse|opplasting av dokumentasjon|fritak",
+      "mastere": [],
+      "grunn": "Driftsskjema i voksenopplæringen eller fritak der ordningen ikke går fram av navnet."
+     },
+     {
+      "navn": "(?=.*norsk)(?=.*(grunnskole|grunnskule|forberedende|\\bfov\\b))",
+      "mastere": [
+       "int-norsk",
+       "skole-voksne"
+      ]
+     },
+     {
+      "navn": "norsk|samfunnskunnskap|lingu",
+      "mastere": [
+       "int-norsk"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "skole-voksne"
+      ]
+     }
+    ]
+   },
+   "k:avlastning": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "private avlastere",
+      "mastere": [],
+      "grunn": "Rekruttering av oppdragstakere (støttekontakt, avlaster, tilsynsfører og lignende), ikke en søknad om tjenesten."
+     },
+     {
+      "navn": "bolig og avlastning",
+      "mastere": [
+       "ho-avlastning",
+       "ho-omsorgsbolig"
+      ]
+     },
+     {
+      "navn": "avlast\\w*/støttekontakt",
+      "mastere": [
+       "ho-avlastning",
+       "ho-stottekontakt"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "ho-avlastning"
+      ]
+     }
+    ]
+   },
+   "k:barnevern-bekymring": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "tilsynsførerrapport|rapport fra tilsyn i fosterhjem|tilsynsrapport",
+      "mastere": [
+       "bv-fosterhjem"
+      ]
+     },
+     {
+      "navn": "hjelpetiltak",
+      "mastere": [
+       "bv-hjelpetiltak"
+      ]
+     },
+     {
+      "navn": "tilsynsperson|tilsyn under samvær|støtteperson|miljøarbeider|brobygger|rapport|oppdrag|botiltak|personalia|regningsskjema",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "voksne|samfunnssikkerhet|voldsrisiko|kommuneoverlegen|innen helse|grunnforhold|naturfare|rusmisbruk|tryggest|internt skjema|til kommunen$",
+      "mastere": [],
+      "grunn": "Bekymringsmelding som ikke gjelder barn (voksne, helse, rus, naturfare eller samfunnssikkerhet)."
+     },
+     {
+      "navn": "innsyn|klage|edialog",
+      "mastere": [],
+      "grunn": "Innsyn, klage eller kanal i en barnevernssak; navnet sier ikke hvilken tjeneste."
+     },
+     {
+      "navn": "bekymring|melding|meldeskjema",
+      "mastere": [
+       "bv-undersokelse"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     }
+    ]
+   },
+   "k:fosterhjem": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "fosterhjemsveileder|tilsyn under samvær",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "bv-fosterhjem"
+      ]
+     }
+    ]
+   },
+   "k:kommunal-bolig": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "tomt",
+      "mastere": [
+       "tl-tomt"
+      ]
+     },
+     {
+      "navn": "til utleie|for utleige|til utleige|leie ut|utleie av bolig til|utleige av bustad til|tilby|mulige utleie|potensielle|tilgjengelig bolig|registrering av utleiebolig|bolig til leie|tilvis\\w*avtale|utleigebustadar med",
+      "mastere": [
+       "tl-utleie-bosetting"
+      ]
+     },
+     {
+      "navn": "utleiebolig - registrering|ledig bolig|husleiestøtte",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     },
+     {
+      "navn": "kjøp av (kommunal )?bolig|kjøp av bolig|eie/leie|subsidiert|bolig for unge",
+      "mastere": [],
+      "grunn": "Salg av kommunale boliger eller boligordninger for unge: boligpolitisk tilbud, ikke bistand til vanskeligstilte."
+     },
+     {
+      "navn": "samfunnshus",
+      "mastere": [
+       "tl-leie-lokaler"
+      ]
+     },
+     {
+      "navn": "refusjon for drift|montenegro|matrikkel|omdisponering fra fritidsbolig|strynesoga",
+      "mastere": [],
+      "grunn": "Ikke kommunal bolig."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "bolig-bistand"
+      ]
+     }
+    ]
+   },
+   "k:norsk-samfunnskunnskap": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "^norsk$|scale",
+      "mastere": [],
+      "grunn": "Språkvelger eller kartleggingsskjema i helsetjenesten, ikke norskopplæring."
+     },
+     {
+      "navn": "bank ?id",
+      "mastere": [
+       "bolig-bistand"
+      ]
+     },
+     {
+      "navn": "studiespesialiserende|arbeidsinnvandr|statsborge",
+      "mastere": [],
+      "grunn": "Utenfor retten og plikten etter integreringsloven (betalt kurs, arbeidsinnvandrere eller statsborgerprøven)."
+     },
+     {
+      "navn": "introduksjonsprogram",
+      "mastere": [
+       "int-intro",
+       "int-norsk"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "int-norsk"
+      ]
+     }
+    ]
+   },
+   "k:okonomisk-sosialhjelp": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "råd og veiledning|rådgjeving|rådgivning",
+      "mastere": [
+       "sos-radgivning"
+      ]
+     },
+     {
+      "navn": "\\bkvp\\b",
+      "mastere": [
+       "sos-kvp"
+      ]
+     },
+     {
+      "navn": "skjemaside|kontakt- og kravskjema fra utleiere",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "sos-okonomisk"
+      ]
+     }
+    ]
+   },
+   "k:omsorgsbolig": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "innspill",
+      "mastere": [],
+      "grunn": "Høring eller innspill til en plan eller forskrift, ikke en sak i tjenesten."
+     },
+     {
+      "navn": "anna kommunal bustad|kommunal bolig/omsorgsbolig",
+      "mastere": [
+       "ho-omsorgsbolig",
+       "bolig-bistand"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "ho-omsorgsbolig"
+      ]
+     }
+    ]
+   },
+   "k:omsorgsstonad": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "avlastning, personleg assistanse",
+      "mastere": [
+       "ho-avlastning",
+       "ho-praktisk-bistand",
+       "ho-omsorgsstonad"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "ho-omsorgsstonad"
+      ]
+     }
+    ]
+   },
+   "k:psykisk-helse-rus": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "koronavirus|etikkråd|allmøte|høringsinnspill|temaplan|personalteam|legemiddelkurs",
+      "mastere": [],
+      "grunn": "Frivillige, arrangementer, etikkråd, høring eller personalskjema; ikke psykisk helse- og rustjenester."
+     },
+     {
+      "navn": "boligsosial bistand",
+      "mastere": [
+       "bolig-bistand"
+      ]
+     },
+     {
+      "navn": "temakveld",
+      "mastere": [
+       "tl-pamelding"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "ho-psykisk-rus"
+      ]
+     }
+    ]
+   },
+   "k:startlan": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "tilskudd|tilskot",
+      "mastere": [
+       "bolig-startlan",
+       "bolig-tilskudd"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "bolig-startlan"
+      ]
+     }
+    ]
+   },
+   "k:stottekontakt": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "søknad som|stilling|engasjement|egenpresentasjon|interesseskjema|intervjuskjema|oppdragsavtale|personalskjema|stadfesting|regning|rapport|miljøarbeider|tilsynsfører|avlastningshjem",
+      "mastere": [],
+      "grunn": "Rekruttering av oppdragstakere (støttekontakt, avlaster, tilsynsfører og lignende), ikke en søknad om tjenesten."
+     },
+     {
+      "navn": "søknad om|søk om|behov for|tjeneste|helse og omsorg",
+      "mastere": [
+       "ho-stottekontakt"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     }
+    ]
+   },
+   "k:tilskudd-bolig": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "kommunalt tilsette",
+      "mastere": [
+       "tl-rekruttering"
+      ]
+     },
+     {
+      "navn": "bygging|byggjing|helårs|heilårs|stimulering",
+      "mastere": [
+       "tl-rekruttering"
+      ]
+     },
+     {
+      "navn": "enøk|kommunalt tilsk|oppgradering av utleige|renovering",
+      "mastere": [
+       "tl-andre-tilskudd"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "bolig-tilskudd"
+      ]
+     }
+    ]
+   },
+   "k:trygghetsalarm": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Trygghetsalarm har ingen master i lista: velferdsteknologi som mange kommuner leier ut, andre gir med vedtak (uklarhet). Alarmoverføring til 110-sentralen er ikke trygghetsalarm."
+     }
+    ]
+   },
+   "k:ansvarsrett": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "ansvar for barn",
+      "mastere": [],
+      "grunn": "Erklæring om foreldreansvar i barnehage eller skole, ikke ansvarsrett i byggesak."
+     },
+     {
+      "navn": "fakturering",
+      "mastere": [],
+      "grunn": "Vann- og avløpsgebyr (avlesning, fritak, reduksjon, klage) har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-tillatelse"
+      ]
+     }
+    ]
+   },
+   "k:bruksendring": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "hybel",
+      "mastere": [],
+      "grunn": "Formidling eller utleie av hybler, ikke bruksendring etter pbl. § 20-1."
+     },
+     {
+      "navn": "overnatting",
+      "mastere": [
+       "brann-arrangement"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-tillatelse"
+      ]
+     }
+    ]
+   },
+   "k:byggesoknad": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "sjø|havn|hamne|farvann|farvass",
+      "mastere": [
+       "havn-tiltak"
+      ]
+     },
+     {
+      "navn": "innsyn|førespurnad|forespørsel til|dette trenger ikke|^bolig, bygg og eiendom|språkutvikling|hol eik|oppstartsmøte",
+      "mastere": [],
+      "grunn": "Innsyn, generell henvendelse, informasjonsside eller annen ordning; ikke søknad om tillatelse."
+     },
+     {
+      "navn": "saksbehandler",
+      "mastere": [
+       "pbl-forhandskonferanse"
+      ]
+     },
+     {
+      "navn": "fradeling / arealoverføring",
+      "mastere": [
+       "matr-deling",
+       "matr-arealoverforing"
+      ]
+     },
+     {
+      "navn": "avløpsrenseanlegg",
+      "mastere": [
+       "avl-utslipp",
+       "pbl-tillatelse"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-tillatelse"
+      ]
+     }
+    ]
+   },
+   "k:dispensasjon-pbl": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "renovasjon",
+      "mastere": [
+       "renovasjon"
+      ]
+     },
+     {
+      "navn": "norskferdighe",
+      "mastere": [
+       "bhg-disp-utdanning"
+      ]
+     },
+     {
+      "navn": "krav til personale",
+      "mastere": [
+       "bhg-disp-utdanning",
+       "bhg-disp-pedagognorm"
+      ]
+     },
+     {
+      "navn": "pedagognorm",
+      "mastere": [
+       "bhg-disp-pedagognorm"
+      ]
+     },
+     {
+      "navn": "oljetank",
+      "mastere": [
+       "oljetank"
+      ]
+     },
+     {
+      "navn": "avk[øo]y?r",
+      "mastere": [
+       "veg-avkjorsel",
+       "veg-byggegrense"
+      ]
+     },
+     {
+      "navn": "byggjegrens|byggegrens",
+      "mastere": [],
+      "grunn": "Dispensasjon fra byggegrensen: navnet sier ikke om grensen er i plan eller mot veg."
+     },
+     {
+      "navn": "deling",
+      "mastere": [
+       "matr-deling",
+       "pbl-dispensasjon"
+      ]
+     },
+     {
+      "navn": "utmark",
+      "mastere": [
+       "motorferdsel"
+      ]
+     },
+     {
+      "navn": "va-norm",
+      "mastere": [
+       "va-tilknytning"
+      ]
+     },
+     {
+      "navn": "regionale miljøkrav|fartsbegrensning|klausulering",
+      "mastere": [],
+      "grunn": "Annen hjemmel uten master i lista; ikke dispensasjon etter pbl."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-dispensasjon"
+      ]
+     }
+    ]
+   },
+   "k:ferdigattest-brukstillatelse": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "avløp|utslepp",
+      "mastere": [
+       "avl-utslipp"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-tillatelse"
+      ]
+     }
+    ]
+   },
+   "k:forhandskonferanse": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "^planforhåndskonferanse",
+      "mastere": [
+       "pbl-privat-plan"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-forhandskonferanse"
+      ]
+     }
+    ]
+   },
+   "k:igangsettingstillatelse": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "ledninger",
+      "mastere": [
+       "va-tilknytning"
+      ]
+     },
+     {
+      "navn": "gravearbeid",
+      "mastere": [
+       "veg-graving"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-tillatelse"
+      ]
+     }
+    ]
+   },
+   "k:nabovarsel": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "naboliste",
+      "mastere": [
+       "matr-eiendomsinfo"
+      ]
+     },
+     {
+      "navn": "tromsøbolig",
+      "mastere": [],
+      "grunn": "Varsel fra kommunens boligforetak om eget tiltak, ikke et skjema for innbyggeren."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-tillatelse"
+      ]
+     }
+    ]
+   },
+   "k:plassering-ferdigstilt-tiltak": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Melding om tiltak unntatt søknadsplikt (pbl. § 20-5, byggesaksforskriften § 4-1) har ingen master i lista; pbl-uten-ansvarsrett (§ 20-4) er feil for hele klyngen (uklarhet)."
+     }
+    ]
+   },
+   "k:reguleringsplan-oppstart": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "individuell plan|ansvarsgruppe",
+      "mastere": [
+       "ho-ip",
+       "ho-koordinator"
+      ]
+     },
+     {
+      "navn": "^byggesak, arealplan og eiendom",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-privat-plan"
+      ]
+     }
+    ]
+   },
+   "k:tiltak-uten-ansvarsrett": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "dispensasjon",
+      "mastere": [
+       "pbl-uten-ansvarsrett",
+       "pbl-dispensasjon"
+      ]
+     },
+     {
+      "navn": "arealoverføring",
+      "mastere": [
+       "matr-arealoverforing"
+      ]
+     },
+     {
+      "navn": "deling|matrikulering",
+      "mastere": [
+       "matr-deling"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "pbl-uten-ansvarsrett"
+      ]
+     }
+    ]
+   },
+   "k:renovasjon": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "avfallsplan|sluttrapport",
+      "mastere": [
+       "pbl-tillatelse"
+      ]
+     },
+     {
+      "navn": "asbest",
+      "mastere": [
+       "avfall-farlig"
+      ]
+     },
+     {
+      "navn": "næringsavfall|næringskunder|kvote",
+      "mastere": [],
+      "grunn": "Næringsavfall er ikke kommunens lovpålagte husholdningsrenovasjon."
+     },
+     {
+      "navn": "tilskudd|refusjon ved kjøp|støtteordning",
+      "mastere": [
+       "tl-andre-tilskudd"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "renovasjon"
+      ]
+     }
+    ]
+   },
+   "k:matrikkel-arealoverforing": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "synfaring|omdisponering",
+      "mastere": [
+       "lb-omdisponering",
+       "lb-deling"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "matr-arealoverforing"
+      ]
+     }
+    ]
+   },
+   "k:matrikkel-deling": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "barnehage|\\bsfo\\b|elev",
+      "mastere": [],
+      "grunn": "Treff på ordet «deling»; ikke en matrikkelsak."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "matr-deling"
+      ]
+     }
+    ]
+   },
+   "k:matrikkel-retting": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "oppretting",
+      "mastere": [
+       "matr-deling"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "matr-retting"
+      ]
+     }
+    ]
+   },
+   "k:kartbestilling": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "va kartdata",
+      "mastere": [],
+      "grunn": "Ledningskart, ikke eiendomsinformasjon fra matrikkelen."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "matr-eiendomsinfo"
+      ]
+     }
+    ]
+   },
+   "k:byggegrense-veg-dispensasjon": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "fylkesveg",
+      "mastere": [],
+      "grunn": "Fylkeskommunen er vegmyndighet for fylkesveg."
+     },
+     {
+      "navn": "avkjørsel|avkøyr",
+      "mastere": [
+       "veg-avkjorsel",
+       "veg-byggegrense"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "veg-byggegrense"
+      ]
+     }
+    ]
+   },
+   "k:graving-kommunal-veg": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "sanitær",
+      "mastere": [
+       "veg-graving",
+       "va-tilknytning"
+      ]
+     },
+     {
+      "navn": "oljetank",
+      "mastere": [
+       "oljetank"
+      ]
+     },
+     {
+      "navn": "vernede fartøy|privat eiendom",
+      "mastere": [],
+      "grunn": "Riksantikvarens tilskudd eller ledningspåvisning; ikke gravetillatelse."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "veg-graving"
+      ]
+     }
+    ]
+   },
+   "k:beboerparkering": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "p-app",
+      "mastere": [],
+      "grunn": "Klage på app, avtale eller faktura, ikke på parkeringsgebyr."
+     },
+     {
+      "navn": "klage",
+      "mastere": [
+       "park-gebyrklage"
+      ]
+     },
+     {
+      "navn": "forfl?y?t?ningshemmede|forlytningshemmede|legeerklæring",
+      "mastere": [
+       "park-forflytningshemmede"
+      ]
+     },
+     {
+      "navn": "sykkelparkering",
+      "mastere": [
+       "tl-andre-tilskudd"
+      ]
+     },
+     {
+      "navn": "beboer",
+      "mastere": [
+       "park-beboer"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Leie av parkeringsplass eller periodekort (privatrettslig), ikke beboerparkering."
+     }
+    ]
+   },
+   "k:parkering-forflytningshemmede": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "tt-kort|transport(tj|t)eneste",
+      "mastere": [
+       "tl-tt-kort"
+      ]
+     },
+     {
+      "navn": "ordinært parkeringskort",
+      "mastere": [],
+      "grunn": "Ordinært parkeringskort, ikke tillatelse for forflytningshemmede."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "park-forflytningshemmede"
+      ]
+     }
+    ]
+   },
+   "k:tiltak-i-sjo": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "havne og farvannsloven|flytende badstue",
+      "mastere": [
+       "havn-tiltak"
+      ]
+     },
+     {
+      "navn": "leie|kaier|arrangement",
+      "mastere": [
+       "tl-leie-lokaler"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Statlig lenke, kartlegging, spørsmål eller havnevesenets kontrollskjema; ikke søknad om tiltak i sjø."
+     }
+    ]
+   },
+   "k:va-tilknytning": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "mobil|telefon|bredbånd|kantin|matabonnement|sim kort|mport|eksternt personell|miljørapportering",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "(?=.*renovasjon)(?=.*(vann|avløp))",
+      "mastere": [],
+      "grunn": "Vann- og avløpsgebyr (avlesning, fritak, reduksjon, klage) har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": "renovasjon",
+      "mastere": [
+       "renovasjon"
+      ]
+     },
+     {
+      "navn": "brøyte",
+      "mastere": [
+       "tl-private-veier"
+      ]
+     },
+     {
+      "navn": "sscec|skip",
+      "mastere": [],
+      "grunn": "Skipssanitærsertifikat, ikke vann og avløp."
+     },
+     {
+      "navn": "feil|driftsmelding|va-kart|ledningskart|va-data|kommunedelplan|prisoversikt|abonnementsvilkår|regneark|sjekkliste|spørreskjema|spørreundersøkelse",
+      "mastere": [],
+      "grunn": "Feilmelding, kart, plan, prisliste, vilkår eller kartlegging; ikke en handling i tilknytningen."
+     },
+     {
+      "navn": "(?=.*tilsk(udd|ot))(?=.*avløpsanlegg)",
+      "mastere": [
+       "tl-miljo-fiske"
+      ]
+     },
+     {
+      "navn": "tilsk(udd|ot)",
+      "mastere": [
+       "tl-andre-tilskudd"
+      ]
+     },
+     {
+      "navn": "mindre avløpsanlegg|private? avløpsanlegg|utbetra avløpsanlegg|registrering av avløpsanlegg|kartlegging av avløpsanlegg|spredt",
+      "mastere": [
+       "avl-utslipp"
+      ]
+     },
+     {
+      "navn": "vass og avløpsanleggslova",
+      "mastere": [
+       "va-privat-anlegg"
+      ]
+     },
+     {
+      "navn": "olje- og fettutskil",
+      "mastere": [
+       "avl-oljeholdig"
+      ]
+     },
+     {
+      "navn": "avløpsgebyr|faktura|gebyrer",
+      "mastere": [],
+      "grunn": "Vann- og avløpsgebyr (avlesning, fritak, reduksjon, klage) har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "va-tilknytning"
+      ]
+     }
+    ]
+   },
+   "k:vannmaler": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "avles|målarstand|målerstand|stipulert|fjernavleste",
+      "mastere": [],
+      "grunn": "Vann- og avløpsgebyr (avlesning, fritak, reduksjon, klage) har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": "servicerapport",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "va-tilknytning"
+      ]
+     }
+    ]
+   },
+   "k:feiing-fyringsanlegg": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "skorstein.*(oppføring|rehabiliter|montering|tiltak|reparasjon|løyve)|rehabilitering.*skorstein|oppføring.*skorstein",
+      "mastere": [
+       "pbl-tillatelse"
+      ]
+     },
+     {
+      "navn": "arrangement|campingplass",
+      "mastere": [
+       "brann-arrangement"
+      ]
+     },
+     {
+      "navn": "teieplikt|internt bruk|fakturering av oppdrag",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "panteordning|vedovn",
+      "mastere": [
+       "tl-andre-tilskudd"
+      ]
+     },
+     {
+      "navn": "vatn|vass|avløp|avlaup",
+      "mastere": [],
+      "grunn": "Vann- og avløpsgebyr (avlesning, fritak, reduksjon, klage) har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "brann-feiing"
+      ]
+     }
+    ]
+   },
+   "k:slamtomming": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "avløpsslam|kloakkslam|slam i jordbruket|bruk og lagring|lagring og bruk|bruk av slam|spredning av",
+      "mastere": [],
+      "grunn": "Melding om bruk av avløpsslam (gjødselvareforskriften) er ikke slamtømming; ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": "driftsmelding",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": "vann|vass|kloakk",
+      "mastere": [],
+      "grunn": "Vann- og avløpsgebyr (avlesning, fritak, reduksjon, klage) har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": "renovasjon",
+      "mastere": [
+       "avl-slam",
+       "renovasjon"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "avl-slam"
+      ]
+     }
+    ]
+   },
+   "k:utslippstillatelse-avlop": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "oljeh[ae]ldig|påslepp",
+      "mastere": [
+       "avl-oljeholdig"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "avl-utslipp"
+      ]
+     }
+    ]
+   },
+   "k:utslipp-oljeholdig": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "tilkobling",
+      "mastere": [
+       "va-tilknytning",
+       "avl-oljeholdig"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "avl-oljeholdig"
+      ]
+     }
+    ]
+   },
+   "k:badeanlegg": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "(?=.*ergoterapi)(?=.*fysioterapi)",
+      "mastere": [
+       "ho-rehab"
+      ]
+     },
+     {
+      "navn": "terapi|gruppetilbud",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     },
+     {
+      "navn": "leie|bruk av basseng",
+      "mastere": [
+       "tl-leie-lokaler"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "mhv-badeanlegg"
+      ]
+     }
+    ]
+   },
+   "k:frisor-tatovering": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "^(?!.*(frisør|tatover|hudpleie|hulltak|holtak|piercing)).*solari",
+      "mastere": [],
+      "grunn": "Melding om solarium går til DSA, ikke kommunen."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "mhv-frisor"
+      ]
+     }
+    ]
+   },
+   "k:meldepliktig-virksomhet-mhv": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "skul|skol|barnehag",
+      "mastere": [
+       "mhv-skole-bhg"
+      ]
+     },
+     {
+      "navn": "støy",
+      "mastere": [
+       "mhv-stoy"
+      ]
+     },
+     {
+      "navn": "henvendelse",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "mhv-meldeplikt"
+      ]
+     }
+    ]
+   },
+   "k:skole-barnehage-godkjenning-miljo": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "egenmelding|egenrapportering|spørreskjema|tilsyn",
+      "mastere": [],
+      "grunn": "Tilsyn med helse og miljø i barnehager og skoler har ingen master i lista; godkjenning er en annen rolle (uklarhet)."
+     },
+     {
+      "navn": "negativ helseinnvirkning",
+      "mastere": [
+       "mhv-klage"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "mhv-skole-bhg"
+      ]
+     }
+    ]
+   },
+   "k:stoy-anlegg": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "^klage på støy",
+      "mastere": [
+       "mhv-klage"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "mhv-stoy"
+      ]
+     }
+    ]
+   },
+   "k:skadedyr": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "forsøpling",
+      "mastere": [],
+      "grunn": "Melding om forsøpling og forurensning (forurensningsloven §§ 28 og 37) har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "mhv-klage"
+      ]
+     }
+    ]
+   },
+   "k:klage-forhold": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "forureining og forsøpling",
+      "mastere": [],
+      "grunn": "Melding om forsøpling og forurensning (forurensningsloven §§ 28 og 37) har ingen master i lista (uklarhet)."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "mhv-klage"
+      ]
+     }
+    ]
+   },
+   "k:bal-brenning": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "fyrverkeri",
+      "mastere": [
+       "brann-fyrverkeri-avfyring"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "brann-bal"
+      ]
+     }
+    ]
+   },
+   "k:fyrverkeri-avfyring": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "\\bsal\\b|salg|selge",
+      "mastere": [
+       "brann-fyrverkeri-handel"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "brann-fyrverkeri-avfyring"
+      ]
+     }
+    ]
+   },
+   "k:horingssvar": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "forhåndsuttal|førehandsuttal",
+      "mastere": [],
+      "grunn": "Forhåndsuttalelse før byggesøknad, ikke høring."
+     },
+     {
+      "navn": "økonomi|budsjett|robek|organisering|sentralbord|digitalisering|17\\.mai|v[oa]ld i nære|forskrift|arbeidsgiver|stedsnavn|navnesak|websak|kompetanseløftet|miljøfyrtårn|stikk ut|helse- og omsorg|fylkestilhørighet|interpellasjon|alkohol|leikeplass|trafikk|oppvekstplan|kjønns|klima- og miljø|boligpolitisk|kulturplan|kulturmiljøplan|transportplan|besøkssystem|naturmangf|sektorplan|strategiplan",
+      "mastere": [],
+      "grunn": "Høring eller innspill om budsjett, organisering, forskrift, stedsnavn, temaplan eller intern sak; ikke medvirkning i planlegging etter plan- og bygningsloven."
+     },
+     {
+      "navn": "areal|regulering|områdeplan|detaljplan|planprogram|kommuneplan|kommunedelplan|samfunnsdel|\\bkpa\\b|planforslag|ettersyn|planområde|til planer|kommunal plan|innspel og merknad|^plan -|- plan$|plan, bygg",
+      "mastere": [
+       "pbl-medvirkning"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Generelt høringsskjema: navnet viser ikke at høringen gjelder en plan etter plan- og bygningsloven."
+     }
+    ]
+   },
+   "k:alkohol-omsetningsoppgave": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "(?=.*ambuler)(?=.*(enkelth|enkeltanl|ankeltanl))",
+      "mastere": [
+       "alk-enkelt",
+       "alk-ambulerende"
+      ]
+     },
+     {
+      "navn": "ambuler",
+      "mastere": [
+       "alk-ambulerende"
+      ]
+     },
+     {
+      "navn": "enkelth|enkeltanl|ankeltanl|einskild",
+      "mastere": [
+       "alk-enkelt"
+      ]
+     },
+     {
+      "navn": "og -servering",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(skjenk|skjænk))",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))",
+      "mastere": [
+       "alk-salg"
+      ]
+     },
+     {
+      "navn": "(?=.*(skjenk|skjænk))",
+      "mastere": [
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     }
+    ]
+   },
+   "k:bevilling-endring": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "(?=.*(enkelt anledning|fotball|\\bvm\\b))(?=.*servering)",
+      "mastere": [
+       "alk-enkelt",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "enkelt anledning|fotball|\\bvm\\b",
+      "mastere": [
+       "alk-enkelt"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(skjenk|skjænk))(?=.*(servering))",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(skjenk|skjænk))",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(servering))",
+      "mastere": [
+       "alk-salg",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(skjenk|skjænk))(?=.*(servering))",
+      "mastere": [
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))",
+      "mastere": [
+       "alk-salg"
+      ]
+     },
+     {
+      "navn": "(?=.*(skjenk|skjænk))",
+      "mastere": [
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "(?=.*(servering))",
+      "mastere": [
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     }
+    ]
+   },
+   "k:bevilling-styrer-stedfortreder": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "råd og utval|råd og utvalg|folkevald",
+      "mastere": [],
+      "grunn": "Folkevalgtes samtykke til å la seg velge til styrer, råd og utvalg; ikke en tjeneste."
+     },
+     {
+      "navn": "^(?=.*(daglig leder|dagleg leiar|servering))(?!.*(skjenk|\\bsal\\b|salg|\\bsals))",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(skjenk|skjænk))(?=.*(servering|daglig leder|dagleg leiar))",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(skjenk|skjænk))",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))(?=.*(servering|daglig leder|dagleg leiar))",
+      "mastere": [
+       "alk-salg",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(skjenk|skjænk))(?=.*(servering|daglig leder|dagleg leiar))",
+      "mastere": [
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals|alkoholsal|butikk))",
+      "mastere": [
+       "alk-salg"
+      ]
+     },
+     {
+      "navn": "(?=.*(skjenk|skjænk))",
+      "mastere": [
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "(?=.*(servering|daglig leder|dagleg leiar))",
+      "mastere": [
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     }
+    ]
+   },
+   "t:bevilling": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     }
+    ]
+   },
+   "t:bevillinge-eksisterende-endrede-godkjenning-vilkar": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     }
+    ]
+   },
+   "k:salgsbevilling": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "enkelt anledning",
+      "mastere": [
+       "alk-enkelt"
+      ]
+     },
+     {
+      "navn": "skjenk|omsetjingsoppgåve",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-salg"
+      ]
+     }
+    ]
+   },
+   "k:skjenkebevilling": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "^næring og landbruk",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": "\\bvm\\b",
+      "mastere": [
+       "alk-enkelt"
+      ]
+     },
+     {
+      "navn": "einskild- og utvida",
+      "mastere": [
+       "alk-enkelt",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": "arrangement|lukka|lukket",
+      "mastere": [
+       "alk-enkelt",
+       "alk-ambulerende"
+      ]
+     },
+     {
+      "navn": "einskild",
+      "mastere": [
+       "alk-enkelt"
+      ]
+     },
+     {
+      "navn": "\\bsal\\b|salg|\\bsals",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-skjenk"
+      ]
+     }
+    ]
+   },
+   "k:skjenkebevilling-ambulerende": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "avlastning|miljøtjeneste",
+      "mastere": [
+       "ho-avlastning"
+      ]
+     },
+     {
+      "navn": "einskild|enkeltløyve|enkeltanledning|åpne arrang",
+      "mastere": [
+       "alk-enkelt",
+       "alk-ambulerende"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-ambulerende"
+      ]
+     }
+    ]
+   },
+   "k:skjenkebevilling-enkelt-anledning": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "leige av rom",
+      "mastere": [
+       "tl-leie-lokaler"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-enkelt"
+      ]
+     }
+    ]
+   },
+   "k:skjenkebevilling-utvidelse": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "uteservering",
+      "mastere": [
+       "tl-torg"
+      ]
+     },
+     {
+      "navn": "\\bvm\\b",
+      "mastere": [
+       "alk-enkelt"
+      ]
+     },
+     {
+      "navn": "(?=.*(\\bsal\\b|salg|\\bsals))(?=.*servering)",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk",
+       "serv-bevilling"
+      ]
+     },
+     {
+      "navn": "\\bsal\\b|salg|\\bsals",
+      "mastere": [
+       "alk-salg",
+       "alk-skjenk"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "alk-skjenk"
+      ]
+     }
+    ]
+   },
+   "k:driveplikt-fritak": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "bo- og driveplikt",
+      "mastere": [
+       "lb-driveplikt",
+       "lb-konsesjon"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "lb-driveplikt"
+      ]
+     }
+    ]
+   },
+   "k:eiendomsskatt-fritak": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "§ ?28|paragraf 28",
+      "mastere": [
+       "eskatt-ettergivelse"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "eskatt-fritak"
+      ]
+     }
+    ]
+   },
+   "k:eiendomsskatt-ettergivelse": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "klage, fritak",
+      "mastere": [
+       "eskatt-klage",
+       "eskatt-fritak",
+       "eskatt-ettergivelse"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "eskatt-ettergivelse"
+      ]
+     }
+    ]
+   },
+   "k:eiendomsskatt-klage": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "^inntaksteam|tiltaksteam|tilskudd for betaling|søk i eiendomsskattelistene",
+      "mastere": [],
+      "grunn": "Ikke klage på eiendomsskatt."
+     },
+     {
+      "navn": "utsettelse eller reduksjon",
+      "mastere": [
+       "eskatt-ettergivelse"
+      ]
+     },
+     {
+      "navn": "opplysning(ar|er) til taksering|taksering av næring",
+      "mastere": [],
+      "grunn": "Opplysninger til allmenn taksering; ingen master for taksering."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "eskatt-klage"
+      ]
+     }
+    ]
+   },
+   "k:husdyrgjodsel": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "plantevern|kunstgjødsel",
+      "mastere": [],
+      "grunn": "Plantevernmidler eller kunstgjødsel er ikke gjødselforskriften; ingen master i lista."
+     },
+     {
+      "navn": "legionella",
+      "mastere": [
+       "mhv-kjoletarn"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "gjodsel"
+      ]
+     }
+    ]
+   },
+   "k:nydyrking": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "synfaring",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "tilskudd|tilskot|landbruksfond",
+      "mastere": [
+       "tl-naeringsfond"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "lb-nydyrking"
+      ]
+     }
+    ]
+   },
+   "k:landbruksveg": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "vurderingsskjema|handsaming",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "vedlikehold",
+      "mastere": [
+       "lb-skogfond"
+      ]
+     },
+     {
+      "navn": "tilskudd til vegbygging",
+      "mastere": [
+       "lb-landbruksveg",
+       "lb-nmsk"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "lb-landbruksveg"
+      ]
+     }
+    ]
+   },
+   "k:motorferdsel": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "^(?!.*utanfor nasjonalpark).*(nasjonalpark|verneområd|verneforskrift|\\bsvr\\b)",
+      "mastere": [],
+      "grunn": "Motorferdsel i verneområder avgjøres av verneområdestyret etter verneforskriften, ikke av kommunen."
+     },
+     {
+      "navn": "^næring og landbruk|^🍀|bålregler",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "motorferdsel"
+      ]
+     }
+    ]
+   },
+   "k:omdisponering-jord": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "deling",
+      "mastere": [
+       "lb-omdisponering",
+       "lb-deling"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "lb-omdisponering"
+      ]
+     }
+    ]
+   },
+   "k:sporsmal-politikere": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "spørretim|spørjetim|spørrehalvtim|spørsmål til (kommunestyret|formannskapet|de folkevalgte)|forslagskass",
+      "mastere": [],
+      "grunn": "Innbyggerspørsmål til spørretimen eller forslagskasse: ikke innbyggerforslag etter kommuneloven § 12-1 (krever underskrifter og gir plikt til behandling); ingen master i lista."
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Skjema for folkevalgte, verv i ungdomsråd eller eldreråd, eller generell henvendelse; ingen tjeneste til innbyggeren."
+     }
+    ]
+   },
+   "k:valg-manntall": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "ungdomsråd|valgfag|tilvalgsfag|brukervalg|stille til valg",
+      "mastere": [],
+      "grunn": "Treff på ordet «valg»; ikke stemmegivning eller manntall."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "valg"
+      ]
+     }
+    ]
+   },
+   "k:vernskog-hogst": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "alle skjema|diverse skjema|skjemaer om skogbruk|^næring, etablering|søk om tilskudd landbruk og skogbruk|skogbruksplanlegging|resultatkartlegging|endring av treslag",
+      "mastere": [],
+      "grunn": "Lenkesamling, statlig ordning eller kommunens kontrollarbeid; ikke melding om hogst i vernskog."
+     },
+     {
+      "navn": "kommunalt tilskot",
+      "mastere": [],
+      "grunn": "Kommunalt tilskudd til manuell hogst; ingen master i lista."
+     },
+     {
+      "navn": "(?=.*refusjonskrav skogfond)(?=.*tilskudd)",
+      "mastere": [
+       "lb-skogfond",
+       "lb-nmsk"
+      ]
+     },
+     {
+      "navn": "tilskudd|tilskot|skogsdrift",
+      "mastere": [
+       "lb-nmsk"
+      ]
+     },
+     {
+      "navn": "(?=.*hogst)(?=.*meld)",
+      "mastere": [
+       "lb-vernskog"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     }
+    ]
+   },
+   "k:vilt-felling": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "skadet vilt|påskutt|skadeskutt|ettersøk",
+      "mastere": [
+       "vilt-ettersok"
+      ]
+     },
+     {
+      "navn": "jaktrapport|kvotefri|skudd mot|sett hjort|felte og sette",
+      "mastere": [
+       "vilt-fellingstillatelse"
+      ]
+     },
+     {
+      "navn": "elgjakt|rådyrjakt|grunneiertillatelse",
+      "mastere": [],
+      "grunn": "Kommunen som grunneier som tillater jakt (privatrettslig), ikke skadefelling."
+     },
+     {
+      "navn": "erstatning|mannskap|viltnemnd|grevlingfeller",
+      "mastere": [],
+      "grunn": "Statlig rovvilterstatning, verv eller utlån av feller; ikke skadefelling."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "vilt-skadefelling"
+      ]
+     }
+    ]
+   },
+   "t:nodforing-radyr": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Nødforing av rådyr krever tillatelse fra Mattilsynet (statlig ordning), ikke skadefelling."
+     }
+    ]
+   },
+   "k:leie-lokaler-anlegg": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "ipad|nettbrett|pc til folkevalgt|pleiepeng|pleiepengar|pleie-/opplæring|drøftings|lokale forhandling|bedriftshytt|bedriftsleilegheit|leiebil|elektriske anlegg|sprinkel|kartlegging av lokale kunstnere",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "^(utleigereglar|ordensreglar|rutine)",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": "sykepleiefond",
+      "mastere": [
+       "tl-legat"
+      ]
+     },
+     {
+      "navn": "tøybleier",
+      "mastere": [
+       "tl-miljo-fiske"
+      ]
+     },
+     {
+      "navn": "bleieavtale",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     },
+     {
+      "navn": "leie.?(før|til).?eie|leige før eige",
+      "mastere": [],
+      "grunn": "Leie-til-eie er et boligsosialt tilbud, ikke leie av lokaler; om det er bolig-bistand eller startlån, er uavklart (uklarhetslista, docs/41 §9)."
+     },
+     {
+      "navn": "anleggsprosjekt|nye idretts|førehandsgodkjenning|anleggstiltak|investeringer i (idretts|kultur)anlegg|langsiktige behov|sjekkliste av idrettsanlegg|rapportskjema for nærmiljøtiltak",
+      "mastere": [
+       "tl-spillemidler"
+      ]
+     },
+     {
+      "navn": "strømutgifter|lånegaranti",
+      "mastere": [
+       "tl-idrett"
+      ]
+     },
+     {
+      "navn": "anleggsstøy",
+      "mastere": [
+       "mhv-stoy"
+      ]
+     },
+     {
+      "navn": "bobleanlegg",
+      "mastere": [
+       "mhv-badeanlegg"
+      ]
+     },
+     {
+      "navn": "mindre avlaupsanlegg",
+      "mastere": [
+       "avl-utslipp"
+      ]
+     },
+     {
+      "navn": "ledningsanlegg",
+      "mastere": [
+       "veg-graving"
+      ]
+     },
+     {
+      "navn": "wedding",
+      "mastere": [
+       "vigsel"
+      ]
+     },
+     {
+      "navn": "renseanlegg|miljøanlegg|lydanlegg|godkjenning av lokale$|ledige lokaler|sjekkliste etter leige|sjekkliste idrettsanlegg",
+      "mastere": [],
+      "grunn": "Ikke leie av kommunale lokaler (avfallsanlegg, støymelding etter lokal forskrift, næringslokaler eller kontrollskjema); ingen sikker master."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "tl-leie-lokaler"
+      ]
+     }
+    ]
+   },
+   "k:felling-traer-kommunal-grunn": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "vernskog",
+      "mastere": [
+       "lb-vernskog"
+      ]
+     },
+     {
+      "navn": "tildeling av kommunal bolig",
+      "mastere": [
+       "bolig-bistand"
+      ]
+     },
+     {
+      "navn": "kommunal bolig|lokale forhandling",
+      "mastere": [],
+      "grunn": "Ikke trefelling: vedlikehold i kommunal bolig eller lønnsforhandlinger."
+     },
+     {
+      "navn": "opptak ved anna",
+      "mastere": [
+       "skole-plass"
+      ]
+     },
+     {
+      "navn": "kulturpris",
+      "mastere": [
+       "tl-kulturpris"
+      ]
+     },
+     {
+      "navn": "idrettsanlegg",
+      "mastere": [
+       "tl-leie-lokaler"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "tl-felling-traer"
+      ]
+     }
+    ]
+   },
+   "k:bosetting-flyktninger": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "praksisplass|arbeidspraksis|jobb til",
+      "mastere": [
+       "int-intro"
+      ]
+     },
+     {
+      "navn": "tilskudd|rapport",
+      "mastere": [
+       "tl-integrering"
+      ]
+     },
+     {
+      "navn": "frivillig",
+      "mastere": [
+       "tl-frivillighet"
+      ]
+     },
+     {
+      "navn": "sosiale ytelser",
+      "mastere": [
+       "sos-okonomisk"
+      ]
+     },
+     {
+      "navn": "fritidsbustad|billån|flyktninghelsetjenesten|selvbosetting|sjølbusetting",
+      "mastere": [],
+      "grunn": "Ikke utleie av bolig til bosetting (plansak, lån, henvisning eller selvbosetting); ingen sikker master."
+     },
+     {
+      "navn": "bolig|bustad|husvære|husrom",
+      "mastere": [
+       "tl-utleie-bosetting"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+     }
+    ]
+   },
+   "k:frivillighet-registrering": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "ufrivillig deltid|lange vakter|kartlegging av ansatte|løn- og personal",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "integreringsarbeid",
+      "mastere": [
+       "tl-integrering"
+      ]
+     },
+     {
+      "navn": "strakstiltak|kultur og frivilligformål",
+      "mastere": [
+       "tl-kulturmidler"
+      ]
+     },
+     {
+      "navn": "^lag og|kommunedelplan|frivillighet og innbyggersamarbeid|fritidsulykkeforsikring",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "tl-frivillighet"
+      ]
+     }
+    ]
+   },
+   "k:torg-salgsplass": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "kommunetorget|servicetorget|drøftingsmøte",
+      "mastere": [],
+      "grunn": "Kontaktskjema til servicekontoret eller internt referat; ikke torgplass."
+     },
+     {
+      "navn": "legging av ledning",
+      "mastere": [
+       "veg-graving"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "tl-torg"
+      ]
+     }
+    ]
+   },
+   "k:familie-henvendelse": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "oppdragstakere|brukerundersøkelse|innsynsbegjæring",
+      "mastere": [],
+      "grunn": "Timeliste, brukerundersøkelse eller innsynsbegjæring; ikke en handling i tilbudet."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "tl-familiens-hus"
+      ]
+     }
+    ]
+   },
+   "k:fiske": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "fond|tilskot",
+      "mastere": [
+       "tl-miljo-fiske"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "tl-fiske"
+      ]
+     }
+    ]
+   },
+   "k:kulturpris-forslag": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "kommunedelsutval",
+      "mastere": [],
+      "grunn": "Forslag til medlem i et politisk utvalg, ikke en pris."
+     },
+     {
+      "navn": "utviklingsstipend",
+      "mastere": [
+       "tl-kulturstipend"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "tl-kulturpris"
+      ]
+     }
+    ]
+   },
+   "k:pamelding-arrangement": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "skjenk",
+      "mastere": [
+       "alk-enkelt"
+      ]
+     },
+     {
+      "navn": "pårør(ende|ande)-?(skole|skule|kurs)",
+      "mastere": [
+       "ho-parorende-veiledning"
+      ]
+     },
+     {
+      "navn": "inn på tunet for personer med demens",
+      "mastere": [
+       "ho-dagaktivitet-demens"
+      ]
+     },
+     {
+      "navn": "^brann - melding om arrangement",
+      "mastere": [
+       "brann-arrangement"
+      ]
+     },
+     {
+      "navn": "arbeidsforhold|permisjon til kurs|valgmedarbeider|legemiddelkurs|spesialister i allmennmedisin|oppvekstkonferanse|fagdag om",
+      "mastere": [],
+      "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+     },
+     {
+      "navn": "valgfag|fremmedspråk/fordypning",
+      "mastere": [],
+      "grunn": "Fagvalg er en del av grunnskoleopplæringen, ikke et frivillig kurs; ingen master passer."
+     },
+     {
+      "navn": "politiet\\.no|radioaktivitet|statped",
+      "mastere": [],
+      "grunn": "Statlig ordning, ikke kommunens tilbud."
+     },
+     {
+      "navn": "tilrettelagt aktivitet|arbeid/aktivitet \\(åoa\\)|transport til arbeid, aktivitet",
+      "mastere": [],
+      "grunn": "Dag- og arbeidstilbud i helse og omsorg (vedtak), ikke påmelding; ingen master dekker dagtilbud generelt (uklarhetslista)."
+     },
+     {
+      "navn": "kommunedelplan for idrett|handlingsprogram for idrett",
+      "mastere": [
+       "pbl-medvirkning"
+      ]
+     },
+     {
+      "navn": "spaserstokk",
+      "mastere": [
+       "tl-seniormidler"
+      ]
+     },
+     {
+      "navn": "aktivitetskort for minstepensjonister",
+      "mastere": [
+       "tl-seniormidler"
+      ]
+     },
+     {
+      "navn": "aktivitetskort|aktivitetskasse",
+      "mastere": [
+       "tl-fritidskasse"
+      ]
+     },
+     {
+      "navn": "arrangementsgaranti|arrangementspott|utbetalingsanmodning ved tildelt|innrapportering av prosjekt og arrangement|kultur- og idrettsarrangement - søknad",
+      "mastere": [
+       "tl-arrangement"
+      ]
+     },
+     {
+      "navn": "arrangement på (kommunal grunn|offentlig sted)|kommunalt areal|kommunal grunn til arrangement|løyve til arrangement|arrangementstillatelse|tillatelse til arrangement|^søknad om arrangement|avvikling av arrangement|søknad om gjennomføring|arrangement - utendørs|ansvar for offentlig arrangement|sommararrangement på|lån av 1900-huset",
+      "mastere": [
+       "tl-leie-lokaler"
+      ]
+     },
+     {
+      "navn": "kalender|omtale på kommunens|^meld inn arrangement|innmeldingsskjema for arrangement|registrering av arrangement|arrangementer - søknadsskjema",
+      "mastere": [],
+      "grunn": "Innmelding av arrangement til kommunens kalender; publisering, ikke et tilbud."
+     },
+     {
+      "navn": "melding om arrangement|arrangement - melding|arrangementsmelding|meldeskjema for",
+      "mastere": [],
+      "grunn": "Generelt meldeskjema for arrangement (brann, areal, eventuelt skjenking og mat); flere mulige mål."
+     },
+     {
+      "navn": "billettsalg|samarbeidsavtale|møteplasser og aktiviteter for næringslivet|badeplasser og aktiviteter",
+      "mastere": [],
+      "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+     },
+     {
+      "navn": ".",
+      "mastere": [
+       "tl-pamelding"
+      ]
      }
     ]
    }
@@ -16917,7 +19963,399 @@
    "ef41b3f6-ca64-42bf-b2a3-5a0f974e58be": "Juristagenten: ansvarlig er statsforvalteren, ikke kommunen (regel kommune-k:vilt-felling-lenke-milj-direktoratet).",
    "f7a64a28-e702-4a03-888f-2564d7fcd840": "Juristagenten: ansvarlig er statsforvalteren, ikke kommunen (regel kommune-k:psykisk-helse-rus-lenke-regjeringen).",
    "f8d06c3b-6120-4dbc-a591-e6167986edd5": "Juristagenten: ansvarlig er Miljødirektoratet (999601391), ikke kommunen (regel kommune-ekstern-lenke-f8d06c3b)."
-  }
+  },
+  "navn_utelat": [
+   {
+    "navn": "timelist|timeregistrering|reiseregning|sykefrav|sjukefråv|\\bAFP\\b|vikarliste|internpost|onboarding|ringevikar|ekstravakt|helgevakt|nyansatte|nytilsette|taushetserkl|teieplikt",
+    "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+   },
+   {
+    "navn": "bli (støtte|fritids|besøks)?(kontakt|avlaster|avløysar|tilsynsfør|tilsynsperson|oppdragstak|besøksvenn|fosterforeld|beredskapsheim|beredskapshjem)|vil du bli|melder meg som|(å bli|arbeid som|oppdrag som|jobb som|interesse for oppdrag) (støttekontakt|fritidskontakt|avlaster|avløysar|tilsynsfør|tilsynsperson|oppdragstak)|oppdragstak(ar|er)",
+    "grunn": "Rekruttering av oppdragstakere (støttekontakt, avlaster, tilsynsfører og lignende), ikke en søknad om tjenesten."
+   }
+  ],
+  "tillegg_regler": [
+   {
+    "navn": "- intern|^internskjema|tilsette|utdanningspermisjon|skjermbrille|databrille|leiargrupp|fond for rekruttering, utvikling og omstilling|oppdrag som støtte|frå støtte/treningskontakt|fastlegar|hms-midler|kompetanseheving helse",
+    "mastere": [],
+    "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren."
+   },
+   {
+    "navn": "verna kulturminne i vestland|freda samiske kulturminner|fylkeskommun|mrfylke|støtteregister|kommunalt rusarbeid|svikt i honningproduksjon|radioaktivitet|politiet\\.no|nasjonal tilskuddsordning|utredning og prosjektering|utgreiing og prosjektering",
+    "mastere": [],
+    "grunn": "Fylkeskommunal, samisk eller statlig ordning (Landbruksdirektoratet, Helsedirektoratet, Husbanken, Brønnøysund) eller en ordning der kommunen selv er søker; ikke kommunens eget tilbud."
+   },
+   {
+    "navn": "^høyring|høringsinnspill",
+    "mastere": [],
+    "grunn": "Høringsinnspill til forskrift, ikke en søknad om tilskudd."
+   },
+   {
+    "navn": "^(utleigereglar|ordensreglar|retningslinjer|kommunedelplan)|tilskuddsportalen|^tilskuddsordninger$|søkbare tilskuddsordninger|^kommunalt tilskudd$|^tilskudd og (priser|støtte|erstatninger)$|^tilskudd, priser, legater|kultur søknader, tilskudd, midler|^lag og organisasjoner$|^lag og foreninger$|^kommunale priser og stipend$|^priser og stipender$",
+    "mastere": [],
+    "grunn": "Menyside, samleside eller informasjon, ikke et skjema i tjenesten."
+   },
+   {
+    "navn": "gravstøtte|midlar frå fau|ettersending av dokumentasjon|lavinntekt|private barnehagar",
+    "mastere": [],
+    "grunn": "Ingen master i lista passer sikkert; står på uklarhetslista (docs/41 §9)."
+   },
+   {
+    "navn": "studier innen helse|helse- og sosialfag",
+    "mastere": [
+     "tl-rekruttering"
+    ]
+   },
+   {
+    "navn": "sosiale entrepren",
+    "mastere": [],
+    "grunn": "Tilskudd til sosiale entreprenører: om det er et tiltak for barn og unge, er uklart (runde 1, g5)."
+   },
+   {
+    "navn": "drenn?eringstilskudd",
+    "mastere": [
+     "lb-drenering"
+    ]
+   },
+   {
+    "navn": "taubane|tilskudd til ve[ig]bygging|tettere planting",
+    "mastere": [
+     "lb-nmsk"
+    ]
+   },
+   {
+    "navn": "innvandr|flerkulturell|integrering|imdi",
+    "mastere": [
+     "tl-integrering"
+    ]
+   },
+   {
+    "navn": "spaserstokk|\\beldre\\b",
+    "mastere": [
+     "tl-seniormidler"
+    ]
+   },
+   {
+    "navn": "privat ve[gi]\\b|private ve(ger|gar|ier)|vedlikehold av vei|brøytefond",
+    "mastere": [
+     "tl-private-veier"
+    ]
+   },
+   {
+    "navn": "^(?!.*kultur).*(etableringstilsk|etableringstilskot|etablering av (foretak|arbeidsplasser)|tilskudd til etablering i|kraftfond|flåtefond|næringsutvikling|næringsliv|næringsfond)",
+    "mastere": [
+     "tl-naeringsfond"
+    ]
+   },
+   {
+    "navn": "enøk|varmepumpe|el-?sykkel|elbil|piggdekk|plastpresse|fremmed(e plante)?arter|piggtråd|naturforbedrende|grønt fond",
+    "mastere": [
+     "tl-miljo-fiske"
+    ]
+   },
+   {
+    "navn": "le(i)?keplass",
+    "mastere": [
+     "tl-naermiljo"
+    ]
+   },
+   {
+    "navn": "løype|turstier",
+    "mastere": [
+     "tl-idrett"
+    ]
+   },
+   {
+    "navn": "familie- og ungdomsstøtte",
+    "mastere": [
+     "tl-familiens-hus"
+    ]
+   },
+   {
+    "navn": "langtidsleie|leie av utstyr",
+    "mastere": [
+     "tl-leie-lokaler"
+    ]
+   },
+   {
+    "navn": "kultur- og idrettsstipend|idrett- og kulturstipend|idretts- og kulturstipend",
+    "mastere": [
+     "tl-kulturstipend"
+    ]
+   },
+   {
+    "navn": "^(?=.*stipend)(?=.*idrett)(?!.*etablerar)",
+    "mastere": [
+     "tl-idrettsstipend"
+    ]
+   },
+   {
+    "navn": "stipend til utdanning|stipend videregående",
+    "mastere": [
+     "tl-utdanningsstipend"
+    ]
+   },
+   {
+    "navn": "(?=.*stipend)(?=.*(utøver|kunstner|kunstnar|arbeidsstipend|diversestipend|musikk|utviklingsstipend))",
+    "mastere": [
+     "tl-kulturstipend"
+    ]
+   },
+   {
+    "navn": "fritidsstipend|kontingent- og utstyrskasse|familiekort|faste fritidsaktivitet|støtte til fritidsaktiviteter|støtte til fritid$|fritidskasse",
+    "mastere": [
+     "tl-fritidskasse"
+    ]
+   },
+   {
+    "navn": "barne ?- ?og ungdomsaktivitet",
+    "mastere": [
+     "tl-barn-unge"
+    ]
+   },
+   {
+    "navn": "ungdomsråd|ungdomsaktivitet|ungdom 13|av og for unge|kursmidlar ungdom",
+    "mastere": [
+     "tl-ungdomsmidler"
+    ]
+   },
+   {
+    "navn": "barn og ungdom|barn og unge|barne- og ungdom|barn/ungdom|ferieaktivitet|transportmidlar for ungdom - ltu$|allemed|sommerjobb|sosiale entrepren",
+    "mastere": [
+     "tl-barn-unge"
+    ]
+   },
+   {
+    "navn": "^(?=.*funksjonsnedsett)(?!.*(barn|unge|ungdom|6-19))",
+    "mastere": [
+     "tl-helse-velferd"
+    ]
+   },
+   {
+    "navn": "^(?!.*(stipend|legat)).*(helse- og (sosial|velferd)s?formål|helse og velferd|velferdsmidler|stort hjelpebehov)",
+    "mastere": [
+     "tl-helse-velferd"
+    ]
+   },
+   {
+    "navn": "festival|idrettsar(rangement)?|underskotsgaranti|underskuddsgaranti|arrangementsstøtte|^(?!.*prosjekt).*arrangement",
+    "mastere": [
+     "tl-arrangement"
+    ]
+   },
+   {
+    "navn": "^(?=.*(kultur.{0,15}idrett|idrett.{0,15}kultur))(?!.*(stipend|anlegg|kulturmidler - idrett|til idrettsformål|kulturmidlar 2026 - idrett|kulturbygg))",
+    "mastere": [
+     "tl-kulturmidler"
+    ]
+   },
+   {
+    "navn": "^(?!.*idrett).*(kulturarrangement|kulturprosjekt|kultur.{0,25}prosjekt|prosjekt.{0,25}kultur|kulturtilsk|kulturmid|kulturformål|kulturminne|kulturmiljø|frivillighetsfond|frivillighetsmidler|tilskudd til frivillig arbeid|frivillige lag, organisasjoner og stiftel|tilskuddsmidler tildelt fra .*kulturf)",
+    "mastere": [
+     "tl-kulturmidler"
+    ]
+   },
+   {
+    "navn": "nærmiljø|bydel",
+    "mastere": [
+     "tl-naermiljo"
+    ]
+   },
+   {
+    "navn": "rapport",
+    "mastere": [],
+    "grunn": "Rapport om bruk av et tilskudd der navnet ikke sier hvilket; typen kan ikke avgjøres."
+   }
+  ],
+  "uplassert_regler": [
+   {
+    "navn": "innbygg(ar|er|jar)initiativ",
+    "mastere": [
+     "innbyggerforslag"
+    ]
+   },
+   {
+    "navn": "påsl(e|i)pp av (olje|feitt|fett)|(olje|feitt|fett)(haldig|holdig) avløpsv|fettutskil",
+    "mastere": [
+     "avl-oljeholdig"
+    ]
+   },
+   {
+    "navn": "påkobling til kommunalt vannverk",
+    "mastere": [
+     "va-tilknytning"
+    ]
+   },
+   {
+    "navn": "ppt.{0,3}(voksne|vaksne)|tilvising til ppt|henvisning til ppt",
+    "mastere": [
+     "skole-ppt"
+    ]
+   },
+   {
+    "navn": "økonomisk rådgiv|gjeldsrådgiv",
+    "mastere": [
+     "sos-radgivning"
+    ]
+   },
+   {
+    "navn": "kvalifiseringsprogram",
+    "mastere": [
+     "sos-kvp"
+    ]
+   },
+   {
+    "navn": "filmframvisning|kinokonsesjon|konsesjon for visning av film",
+    "mastere": [
+     "film-konsesjon"
+    ]
+   },
+   {
+    "navn": "felling av skadegås",
+    "mastere": [
+     "vilt-skadefelling"
+    ]
+   },
+   {
+    "navn": "^søknadskjema - viltfond|viltstellmidler|viltnemdsmidler",
+    "mastere": [
+     "vilt-fond"
+    ]
+   },
+   {
+    "navn": "skogfond",
+    "mastere": [
+     "lb-skogfond"
+    ]
+   },
+   {
+    "navn": "^landbruk - produksjonstilskot",
+    "mastere": [
+     "lb-produksjonstilskudd"
+    ]
+   },
+   {
+    "navn": "endring av vald",
+    "mastere": [
+     "vilt-vald"
+    ]
+   },
+   {
+    "navn": "for en enkelt anledning|skjenking under fotball-vm",
+    "mastere": [
+     "alk-enkelt"
+    ]
+   },
+   {
+    "navn": "endringar for sals-/skjenkeløve",
+    "mastere": [
+     "alk-salg",
+     "alk-skjenk"
+    ]
+   },
+   {
+    "navn": "^skjenkebevilgning \\(pdf\\)|skjenkeavgift",
+    "mastere": [
+     "alk-skjenk"
+    ]
+   },
+   {
+    "navn": "^søknad om serveringstillatelse",
+    "mastere": [
+     "serv-bevilling"
+    ]
+   },
+   {
+    "navn": "reservasjon av tid for (hjemmestemming|tidligstemming)",
+    "mastere": [
+     "valg"
+    ]
+   },
+   {
+    "navn": "krav om endring av (matrikkelen|bygningstype)",
+    "mastere": [
+     "matr-retting"
+    ]
+   },
+   {
+    "navn": "samanføying av tinglyste matrikkeleiningar",
+    "mastere": [
+     "matr-sammenslaing"
+    ]
+   },
+   {
+    "navn": "^(?!.*registrer).*((bolig|bustad|bustads)tomt|tomt i (kommunale )?bustadfelt)",
+    "mastere": [
+     "tl-tomt"
+    ]
+   },
+   {
+    "navn": "bistand til vanskeligstilte på boligmarkedet|^boligbistand - søke|^søknad om kommunalbolig|^søknad om sosialbustad|henvisning til boliggruppa|^kommunale boligtilbod",
+    "mastere": [
+     "bolig-bistand"
+    ]
+   },
+   {
+    "navn": "ledsagerbe(v|b)is",
+    "mastere": [
+     "tl-ledsagerbevis"
+    ]
+   },
+   {
+    "navn": "løyve - hamnelova",
+    "mastere": [
+     "havn-tiltak"
+    ]
+   },
+   {
+    "navn": "tilsyn i barnehage \\(kf-250\\)",
+    "mastere": [
+     "bhg-tilsyn"
+    ]
+   },
+   {
+    "navn": "feie- og tilsynstjenesten - melding|søknad om feiefritak",
+    "mastere": [
+     "brann-feiing"
+    ]
+   },
+   {
+    "navn": "grunnskule for vaksne",
+    "mastere": [
+     "skole-voksne"
+    ]
+   },
+   {
+    "navn": "privat grunnskuleopplæring i heimen",
+    "mastere": [
+     "skole-heimeopplaering"
+    ]
+   },
+   {
+    "navn": "bytte av nærskole|tilbakeføring til nærskole",
+    "mastere": [
+     "skole-plass"
+    ]
+   },
+   {
+    "navn": "^samisk opplæring",
+    "mastere": [
+     "skole-samisk"
+    ]
+   },
+   {
+    "navn": "fratrekk på vitnemålet",
+    "mastere": [
+     "skole-fravaer"
+    ]
+   },
+   {
+    "navn": "^pårørendeskolen$",
+    "mastere": [
+     "ho-parorende-veiledning"
+    ]
+   }
+  ]
  },
  "ikke_mastere": [
   {
@@ -17451,6 +20889,61 @@
    "tema": "Målingen av nivået: står uendret",
    "kilde": "nivårunden",
    "tekst": "To mastere der én måleagent var usikker og den andre sa riktig, står uendret. Barnehagens driftsgodkjenning: barnehageloven § 20 a (åpningstid) og § 26 andre ledd (høyere bemanning) regulerer driften, men er ikke vilkår for godkjenningen etter § 14 a; for: kravene må være oppfylt for at driften skal være lovlig. Tillatelse til tiltak i sjø: forskrifter etter havne- og farvannsloven § 8 og § 9 regulerer ferdsel og bruk av sjøområdet, ikke tillatelsen etter § 14; for: § 14 første ledd tredje punktum sier at det ikke kan gis tillatelse i strid med bestemmelser gitt i medhold av loven."
+  },
+  {
+   "tema": "Vann- og avløpsgebyr",
+   "tekst": "Avlesning og registrering av vannmåler, fritak fra vann- og avløpsavgift og gebyrklager hører til gebyret, ikke til tilknytningen. Ingen master dekker VA-gebyr. Kjent feil fra målingen: «Registrering av vannmåler» står fortsatt på va-tilknytning og rettes i neste runde med ny måling.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "TT-ordningen",
+   "tekst": "TT-kort er en fylkeskommunal ordning. Kjent feil fra målingen: et TT-skjema på fylkeskommunens domene står på tl-tt-kort; typen bør begrenses til skjema der kommunen selv behandler søknaden. Rettes i neste runde med ny måling.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Arbeidsvarsling",
+   "tekst": "Plan for varsling og sikring av vegarbeid er koblet til gravetillatelsen (veg-graving). Én av to måleagenter mente godkjenning av arbeidsvarsling er en egen myndighetsrolle.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Tilbud uten master",
+   "tekst": "Matombringing, trygghetsalarm, dag- og arbeidstilbud i helse og omsorg, salg av kommunale boliger og leie-til-eie, spørretime og forslagskasse, og melding om forsøpling og forurensning har ingen master eller type. Skjemaene står utildelt.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Melding om tiltak unntatt søknadsplikt",
+   "tekst": "Melding om plassering av et tiltak etter ferdigstillelse (pbl. § 20-5, byggesaksforskriften § 4-1) har ingen master. Skjemaene står utildelt.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Tilsyn og prøver",
+   "tekst": "Kommunens tilsyn med barnehager og skoler (miljørettet helsevern) og fritak fra nasjonale prøver og kartleggingsprøver har ingen master. Skjemaene står utildelt, unntatt tilsyn i barnehage (KF-250), som er koblet til bhg-tilsyn.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Norm om bemanning",
+   "tekst": "«Norm om bemanning» i barnehagen kan være grunnbemanningen eller pedagognormen; navnet avgjør ikke. Står utildelt.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Motorferdsel i verneområder",
+   "tekst": "Søknader etter verneforskriften behandles av verneområdestyret, ikke av kommunen. Står utildelt.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Samleskjema",
+   "tekst": "Generelle høringsskjema (ikke bare planer), samleskjema i voksenopplæringen (norsk og samfunnskunnskap eller grunnskole for voksne) og generelle meldeskjema for arrangement (brann, areal, skjenking) har flere mulige mål og står utildelt.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Vertskommune",
+   "tekst": "Fem tildelte skjema gjelder flere kommuner, men ligger hos vertskommunen (motorferdsel i Ringebu og Sør-Fron, eiendomsskatt i Lillesand og Birkenes, interkommunalt planprogram i Tønsberg og Færder m.fl.). Instansen eies av kommunen som har skjemaet; den andre kommunen får ingen instans fra skjemaet. Ingen avvik har utfører (utfort_av) ennå, så vertskommunen som utfører er ikke registrert.",
+   "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Tilleggstypene",
+   "tekst": "Foreldreveiledningskurs står både på tl-familiens-hus og tl-pamelding. Stipend til helsefagstudenter med bindingstid står på tl-rekruttering, men er rekruttering av framtidige ansatte. Tilskudd til sosiale entreprenører står utildelt (barn og unge?).",
+   "kilde": "skjemarunden"
   }
  ],
  "teller": {
@@ -17489,21 +20982,21 @@
   "gjenbrukte_mastere": 18,
   "tilleggstyper": 36,
   "skjema_totalt": 15256,
-  "skjema_til_lovpalagt_eller_kompetanse": 8941,
-  "skjema_til_tillegg": 2151,
+  "skjema_til_lovpalagt_eller_kompetanse": 8162,
+  "skjema_til_tillegg": 2019,
   "skjema_ikke_tildelt": {
-   "utelatt": 331,
-   "ikke_tildelt": 1582,
-   "handling_intern_eller_tatt_ut": 1602,
+   "utelatt": 1468,
+   "ikke_tildelt": 1482,
+   "handling_intern_eller_tatt_ut": 1476,
    "ikke_tjeneste": 649
   },
-  "lovpalagte_med_skjema": 126,
+  "lovpalagte_med_skjema": 139,
   "hjemler_med_node": 361,
   "hjemler_uloste": 20,
   "storste_ikke_plasserte_klynger": {
    "k:skole-generell": 193,
    "k:kontaktskjema": 174,
-   "k:testskjema": 99,
+   "k:testskjema": 98,
    "k:feilmelding-tips": 73,
    "k:samleside-skjema": 40,
    "k:skatteattest": 14,

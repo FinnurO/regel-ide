@@ -1,0 +1,1340 @@
+{
+ "gruppe": "g2",
+ "agent": "jurist runde 1",
+ "vurderinger": [
+  {
+   "id": "e4a81d3a-daf2-4551-99f1-afd9ab53a069",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-avlastning"
+   ],
+   "begrunnelse": "Søknad om avlastning ved særlig tyngende omsorgsarbeid (KF-127), hol. § 3-6 første ledd nr. 2.",
+   "hentet_side": false
+  },
+  {
+   "id": "b889a3f0-1f41-4420-ae63-0a51db08d854",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Bekymringsmelding om voksne kan ikke gjelde barnevernet (bvl. gjelder barn). Siden (Acos) kunne ikke leses, så riktig mål er uklart: psykisk helse/rus, TryggEst eller en generell helse- og omsorgsmelding.",
+   "hentet_side": true
+  },
+  {
+   "id": "f3a5b57e-01bc-41d7-b827-9d5f1d8d8342",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bv-undersokelse"
+   ],
+   "begrunnelse": "Bekymringsmelding til barnevernet er inngangen til undersøkelsessaken etter bvl. § 2-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "b787fc08-a048-4ecb-afa0-e19ac17145b9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-bpa"
+   ],
+   "begrunnelse": "Søknad om brukerstyrt personlig assistanse, hol. § 3-8.",
+   "hentet_side": false
+  },
+  {
+   "id": "2df6efa9-51f7-496b-8613-cb4aae2280b8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bv-fosterhjem"
+   ],
+   "begrunnelse": "Tilsynsførers rapport fra tilsyn med barn i fosterhjem er en handling i saken om tilsyn med fosterhjemmet (bvl. § 9-10, fosterhjemsforskriften); masteren omfatter tilsynsfører.",
+   "hentet_side": false
+  },
+  {
+   "id": "0bda75a7-cd70-4471-b726-c030fad3d1df",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Henvisning til kommunal ergoterapi for barn; ergoterapi er del av habilitering og rehabilitering (hol. § 3-2 første ledd nr. 5 og andre ledd).",
+   "hentet_side": false
+  },
+  {
+   "id": "2d1a6d78-203d-455f-9c4d-22c1ee1068b9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Henvisning til kommunal fysio- og ergoterapitjeneste.",
+   "hentet_side": false
+  },
+  {
+   "id": "45aa16cd-cf61-4513-93d3-bd1f0f2f3715",
+   "svar": "usikker",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "«Vurdering av fysio- og ergoterapitjenesten» er trolig en henvisning til vurdering (Karmøy har parallell variant for barn), men kan også være en brukerundersøkelse. Siden (Acos) kunne ikke leses.",
+   "hentet_side": true
+  },
+  {
+   "id": "6190d31c-ee7f-4f81-954d-7f40097d2484",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Henvendelse til ergoterapi og syns-/hørselskontakt; begge er habiliterings-/rehabiliteringstiltak i kommunen.",
+   "hentet_side": false
+  },
+  {
+   "id": "69ab3219-fb72-498e-8d4a-8898547e915e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Henvisning til kommunal ergoterapi.",
+   "hentet_side": false
+  },
+  {
+   "id": "8a3613f1-3fe9-4a81-b7f3-efdfe337bb74",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Søknad om kommunal fysio-/ergoterapi.",
+   "hentet_side": false
+  },
+  {
+   "id": "dbb4ae20-8e0a-4930-aba0-731993b4ccbe",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Henvisning til kommunal fysioterapi for barn og unge (PDF).",
+   "hentet_side": false
+  },
+  {
+   "id": "fc690e46-4fba-4ae8-9187-5976ef2e2a19",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Henvisning til kommunal fysio- og ergoterapi for 0–18 år.",
+   "hentet_side": false
+  },
+  {
+   "id": "060efe41-c668-4184-b008-e6a64ae55ac8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Felles søknad om helse- og omsorgstjenester; hjemmesykepleie og praktisk bistand er sikre mål. Skjemaet dekker normalt flere vedtak (se mønsteret for k:helse-omsorgstjenester).",
+   "hentet_side": false
+  },
+  {
+   "id": "10d41855-e5e9-4d63-8e47-4d4c2bb03dcf",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Søknad om støtte til utdanning i helse- og omsorgssektoren er et personal-/kompetanseskjema for ansatte, ikke en tjeneste til innbyggeren.",
+   "hentet_side": false
+  },
+  {
+   "id": "2d1a6284-8aaa-4e73-9c75-1c7f1c715fec",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "KF-158 «Pleie- og omsorgstjenester – søknad om», felles søknad; hjemmesykepleie og praktisk bistand er sikre mål. Siden viste bare samtykketrinnet, ikke avkrysningslisten.",
+   "hentet_side": true
+  },
+  {
+   "id": "2f1971d1-6c5d-46e4-9aee-545b11869e5e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Felles søknad om helse- og omsorgstjenester. Siden var utilgjengelig ved henting.",
+   "hentet_side": true
+  },
+  {
+   "id": "2fad8049-f758-43fb-8829-a4c7b01ca131",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-psykisk-rus"
+   ],
+   "begrunnelse": "Søknad om helse- og omsorgstjenester ved psykiske helse- og/eller rusutfordringer for voksne.",
+   "hentet_side": false
+  },
+  {
+   "id": "37cc9dd0-3dac-4aaa-85f9-53043a979547",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Felles søknad om helse- og omsorgstjenester.",
+   "hentet_side": false
+  },
+  {
+   "id": "505b6cad-8764-44a2-acf9-533710d0a494",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Felles søknad om helse- og omsorgstjenester. Rennebus egen side sier at blant annet trygghetsalarm søkes på dette skjemaet, så det dekker flere tjenester enn de to.",
+   "hentet_side": false
+  },
+  {
+   "id": "b3679fde-790c-4814-94e0-e34486ba20da",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Felles søknad om helse- og omsorgstjenester.",
+   "hentet_side": false
+  },
+  {
+   "id": "b676495f-1d56-4aa7-80a4-554e578a542d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Felles søknad om helse- og omsorgstjenester.",
+   "hentet_side": false
+  },
+  {
+   "id": "d5ced627-5f27-4632-8750-cfced377dec3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Felles søknad om helse- og omsorgstjenester.",
+   "hentet_side": false
+  },
+  {
+   "id": "0b1d74ff-ad2b-4b06-a835-4fd1c6eebcf6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-helsestasjon"
+   ],
+   "begrunnelse": "Helseopplysninger fra hjemmet til helsestasjonen er en handling i helsestasjonsoppfølgingen av barnet.",
+   "hentet_side": false
+  },
+  {
+   "id": "246ea3e8-c0fd-4b9a-80ec-b360db74ac1a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-helsestasjon"
+   ],
+   "begrunnelse": "COS-P (Circle of Security Parenting) er foreldreveiledning som helsestasjonen gir som del av tjenesten (forskrift om helsestasjons- og skolehelsetjenesten). Grensetilfelle mot tl-pamelding.",
+   "hentet_side": false
+  },
+  {
+   "id": "36ea3a1e-db9f-4d47-9b58-a2e0119aee65",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-vaksine"
+   ],
+   "begrunnelse": "Avbestilling av time i koronavaksinasjonsprogrammet, som kommunen hadde plikt til å gjennomføre (smittevernloven § 3-8, forskrift om nasjonalt vaksinasjonsprogram). Historisk skjema.",
+   "hentet_side": false
+  },
+  {
+   "id": "6620b229-bd0c-42d1-8255-999115c9c7fb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-helsestasjon"
+   ],
+   "begrunnelse": "Helseopplysningsskjema til helsestasjonen.",
+   "hentet_side": false
+  },
+  {
+   "id": "6b06c014-91d5-4324-903c-5544c2692ea8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-vaksine"
+   ],
+   "begrunnelse": "Timebestilling i koronavaksinasjonsprogrammet (kommunal plikt etter forskrift om nasjonalt vaksinasjonsprogram). Historisk skjema.",
+   "hentet_side": false
+  },
+  {
+   "id": "912044c2-219f-4be6-ae67-374c358f54ea",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-svangerskap"
+   ],
+   "begrunnelse": "Siden: søknad fra gravide om å bli med i «Min jordmor», kontinuerlig jordmoroppfølging i svangerskap og barseltid (samarbeid kommune og sykehus).",
+   "hentet_side": true
+  },
+  {
+   "id": "bdff4ca5-5b83-40c5-9619-1ac329901506",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-svangerskap"
+   ],
+   "begrunnelse": "Svangerskapskontroll hos kommunal jordmor, hol. § 3-2 første ledd nr. 2.",
+   "hentet_side": false
+  },
+  {
+   "id": "ed0cf5f0-8d8e-40b9-8aef-41ddb94f0697",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-vaksine"
+   ],
+   "begrunnelse": "Samtykke til koronavaksine er en handling i vaksinasjonssaken. Historisk skjema.",
+   "hentet_side": false
+  },
+  {
+   "id": "20dfffd1-38d3-4b7b-b0d7-85285e824942",
+   "svar": "usikker",
+   "riktig_mal": [
+    "ny: Matombringing (ikke lovpålagt)"
+   ],
+   "begrunnelse": "«Bestilling» av matombringing er normalt kjøp av mat, ikke søknad om vedtak om praktisk bistand; mange kommuner beskriver matombringing som ikke lovpålagt. Noen kommuner fatter likevel vedtak.",
+   "hentet_side": false
+  },
+  {
+   "id": "4fca70d6-6573-4411-b005-3382a8dc744a",
+   "svar": "usikker",
+   "riktig_mal": [
+    "ny: Matombringing (ikke lovpålagt)"
+   ],
+   "begrunnelse": "KF-135 Matombringing: siden sier ikke om det fattes vedtak, om lovhjemmel eller pris. Matombringing er ikke hjelp til daglige gjøremål i hjemmet i snever forstand og er i mange kommuner et betalt tilbud uten vedtak.",
+   "hentet_side": true
+  },
+  {
+   "id": "65a7369e-7dad-41e6-b861-f956e525a9cd",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Melding om bytte av leverandør av praktisk bistand (fritt brukervalg) er en endring i saken om praktisk bistand.",
+   "hentet_side": false
+  },
+  {
+   "id": "87326cb6-1702-4a00-805c-2cc43cfec1a0",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Fullmakt ved søknad om hjelpemidler gjelder normalt søknad til NAV Hjelpemiddelsentral (folketrygdloven kap. 10), en statlig ordning; ho-hjelpemidler er kommunens korttidsutlån.",
+   "hentet_side": false
+  },
+  {
+   "id": "b12c5887-69bf-4996-9a1e-be54e7ff3216",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Henvisning til hverdagsrehabilitering, ergoterapi og fysioterapi.",
+   "hentet_side": false
+  },
+  {
+   "id": "b78f2e15-b68a-4602-b717-2aabc9cb3f9c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Generell søknad om omsorgs- og hjemmetjenester; dekker hjemmesykepleie og praktisk bistand (og trolig flere tjenester, se mønster for den generelle søknaden).",
+   "hentet_side": false
+  },
+  {
+   "id": "bcc4fce3-c6bd-47ae-b537-b67c50a9e851",
+   "svar": "feil",
+   "riktig_mal": [
+    "skole-fysisk-tilrettelegging"
+   ],
+   "begrunnelse": "«Fysisk tilrettelegging og tekniske hjelpemidler» er ordlyden i opplæringslovens rett for elever med funksjonsnedsettelse (master skole-fysisk-tilrettelegging), ikke korttidsutlån etter hol. Lenken (multiform) var død, så dette bygger på navnet.",
+   "hentet_side": true
+  },
+  {
+   "id": "d172bccf-1f5b-4c9b-8175-c9093727c2e7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-rehab"
+   ],
+   "begrunnelse": "Søknad om tverrfaglig rehabilitering.",
+   "hentet_side": false
+  },
+  {
+   "id": "0158bc51-0625-46e7-bc23-245105ba05eb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-ip"
+   ],
+   "begrunnelse": "Søknad om individuell plan, hol. § 7-1.",
+   "hentet_side": false
+  },
+  {
+   "id": "247d6a80-3f39-4217-a434-d88f39e75faf",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-barnekoordinator",
+    "ho-koordinator",
+    "ho-ip"
+   ],
+   "begrunnelse": "Samleskjema som faktisk gjelder alle tre: barnekoordinator, koordinator og individuell plan.",
+   "hentet_side": false
+  },
+  {
+   "id": "622d376b-e4ea-4bc4-8c6e-3431d5a1b807",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-barnekoordinator",
+    "ho-koordinator",
+    "ho-ip"
+   ],
+   "begrunnelse": "Melding om behov for individuell plan, koordinator eller barnekoordinator gjelder alle tre.",
+   "hentet_side": false
+  },
+  {
+   "id": "68411b5c-1877-4968-abfe-cbb17295dbe0",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-koordinator"
+   ],
+   "begrunnelse": "Bytte av koordinator er en endring i saken om koordinator (hol. § 7-2).",
+   "hentet_side": false
+  },
+  {
+   "id": "a95930be-e64a-4fb9-ab71-2224bb0c19c6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-barnekoordinator",
+    "ho-ip"
+   ],
+   "begrunnelse": "Søknad om individuell plan og barnekoordinator via koordinerende enhet. Koordinator for voksne kan også være omfattet, men navnet sier det ikke.",
+   "hentet_side": false
+  },
+  {
+   "id": "aa9b3082-6cbb-4a25-8de0-e6834e0024f6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-barnekoordinator",
+    "ho-koordinator"
+   ],
+   "begrunnelse": "Henvisning om barnekoordinator eller koordinator.",
+   "hentet_side": false
+  },
+  {
+   "id": "ed3dccbc-777b-446b-8df4-f21e0d1d1d01",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-koordinator",
+    "ho-ip"
+   ],
+   "begrunnelse": "Søknad om individuell plan og/eller (bruker)koordinator.",
+   "hentet_side": false
+  },
+  {
+   "id": "facf580e-ae53-476c-bb0a-912d816a0372",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-barnekoordinator"
+   ],
+   "begrunnelse": "Henvendelse om barnekoordinator, hol. § 7-2 a.",
+   "hentet_side": false
+  },
+  {
+   "id": "cb42161b-6bc5-4677-b277-3f10d0b002af",
+   "svar": "riktig",
+   "riktig_mal": [
+    "int-intro"
+   ],
+   "begrunnelse": "Søknad om deltakelse i introduksjonsprogram.",
+   "hentet_side": false
+  },
+  {
+   "id": "1652ec03-cb01-4508-871f-a284fad97eda",
+   "svar": "feil",
+   "riktig_mal": [
+    "ny: Salg av kommunale boliger i boligprosjekter"
+   ],
+   "begrunnelse": "Siden: «Kjøp av bolig i forbindelse med GammeHeim- og UngHeim-prosjektene», altså kjøp av bolig i kommunale boligprosjekter for eldre og unge, ikke boligsosial bistand til vanskeligstilte.",
+   "hentet_side": true
+  },
+  {
+   "id": "92cd2a38-7d21-4338-916f-9c7eb493a5f9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Søknad om leie av kommunal bolig (KF-138), boligsosialloven § 6 og § 7.",
+   "hentet_side": false
+  },
+  {
+   "id": "bef45cd7-86f0-453b-9f3c-d07af1a167f1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Oppsigelse av kommunal bolig er en handling i leieforholdet som følger av vedtaket om bolig.",
+   "hentet_side": false
+  },
+  {
+   "id": "d8cb83af-29de-4262-b453-08c78dd643d3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Søknad om kommunal bolig.",
+   "hentet_side": false
+  },
+  {
+   "id": "f84cbce3-67a7-44ee-bc1e-0c13cedca8c1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Søknad om leie av kommunal bolig/leilighet.",
+   "hentet_side": false
+  },
+  {
+   "id": "032acdfd-a196-499d-82d1-bb7b378aece3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-legevakt"
+   ],
+   "begrunnelse": "Siden: tilbakemelding om legevakten som behandles i forbedringsarbeidet og kan være klage når man mener man ikke har fått helsehjelpen man har rett til; en klage i saken om tjenesten. Grensetilfelle mot generell tilbakemelding.",
+   "hentet_side": true
+  },
+  {
+   "id": "1379fd5b-0d29-4f59-82e6-9f7adb02a82d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-legevakt"
+   ],
+   "begrunnelse": "Siden: tilbakemelding, klage eller ønske om vurdering av en hendelse ved den interkommunale legevakten; gjelder konkret helsehjelp i tjenesten.",
+   "hentet_side": true
+  },
+  {
+   "id": "6232e299-f5e1-424f-a391-8902c96a7bb9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-fastlege"
+   ],
+   "begrunnelse": "Vedlegg (ettersending) til tilbakemeldingen om fastlege; følger hovedskjemaet.",
+   "hentet_side": false
+  },
+  {
+   "id": "9b390025-6d7c-46fc-8152-795d2b487d39",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-fastlege"
+   ],
+   "begrunnelse": "Siden: kommunen har det overordnede ansvaret for kvaliteten i fastlegeordningen og behandler tilbakemeldinger og klager i forbedringsarbeidet; gjelder kommunens ansvar for ordningen. Formell klage på helsepersonell går til statsforvalteren.",
+   "hentet_side": true
+  },
+  {
+   "id": "c1637f85-86ee-438b-a278-be0cbc7846ab",
+   "svar": "riktig",
+   "riktig_mal": [
+    "int-norsk"
+   ],
+   "begrunnelse": "Søknad/påmelding til opplæring i norsk og samfunnskunnskap for voksne innvandrere.",
+   "hentet_side": false
+  },
+  {
+   "id": "c5cece78-d889-4a11-bac9-4c57da0abb24",
+   "svar": "riktig",
+   "riktig_mal": [
+    "int-norsk"
+   ],
+   "begrunnelse": "Søknad om opplæring i norsk og/eller samfunnskunnskap.",
+   "hentet_side": false
+  },
+  {
+   "id": "8f6cf94a-1c2d-43cb-8a39-ba8f7e496606",
+   "svar": "riktig",
+   "riktig_mal": [
+    "int-fritak"
+   ],
+   "begrunnelse": "Søknad om fritak fra plikt til opplæring i norsk og samfunnskunnskap.",
+   "hentet_side": false
+  },
+  {
+   "id": "4f91ecc9-0e8d-4354-9c22-047d832a894f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "sos-okonomisk"
+   ],
+   "begrunnelse": "Søknad om økonomisk stønad, sotjl. § 18.",
+   "hentet_side": false
+  },
+  {
+   "id": "2d1a94f0-91f9-4a8e-8e62-f295b9d48fe3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-omsorgsbolig"
+   ],
+   "begrunnelse": "Søknad om omsorgsbolig.",
+   "hentet_side": false
+  },
+  {
+   "id": "fb147260-e7c6-4d78-8298-2e3b52c5d25e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-avlastning",
+    "ho-praktisk-bistand",
+    "ho-omsorgsstonad"
+   ],
+   "begrunnelse": "Omsorgsstønad er riktig, men samleskjemaet gjelder også avlastning og personlig assistanse (hol. § 3-2 første ledd nr. 6 bokstav b); tildelingen er ufullstendig, ikke feil. Mulig BPA i stedet for praktisk bistand.",
+   "hentet_side": false
+  },
+  {
+   "id": "fe70beb2-9903-4eb5-b4e2-2e592a9af653",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-psykisk-rus"
+   ],
+   "begrunnelse": "Henvendelse til rask psykisk helsehjelp, et kommunalt lavterskeltilbud innen psykisk helse.",
+   "hentet_side": false
+  },
+  {
+   "id": "038797d7-2c75-4892-aae5-7ace006f3b5e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-startlan",
+    "bolig-tilskudd"
+   ],
+   "begrunnelse": "Startlån og tilskudd (etablering/tilpasning); startlån er riktig, men bolig-tilskudd mangler. Kommunens side ga 404.",
+   "hentet_side": true
+  },
+  {
+   "id": "4b4f4671-11d6-488a-a1df-9d71767870c1",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Personen melder seg til å påta seg oppdrag som støttekontakt (rekruttering); masteren er tjenesten til mottakeren.",
+   "hentet_side": false
+  },
+  {
+   "id": "055eaadc-ae0b-4a11-aa41-39982f0d363a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-langtid",
+    "ho-korttid"
+   ],
+   "begrunnelse": "Siden: kartlegging av søkerens situasjon (bolig, pårørende, fastlege, medisiner) ved søknad om institusjonsplass; «institusjonsplass» kan gjelde både langtids- og korttidsopphold.",
+   "hentet_side": true
+  },
+  {
+   "id": "296a04ee-e90d-4915-ac0a-ef1f681b1e19",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-langtid"
+   ],
+   "begrunnelse": "Fradrag for boutgifter i egenbetalingen for langtidsopphold i institusjon (forskrift om egenandel § 3) er en handling i saken om langtidsopphold.",
+   "hentet_side": false
+  },
+  {
+   "id": "a51c066a-3446-4041-991d-1d1a26dea525",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-langtid"
+   ],
+   "begrunnelse": "Søknad om heldøgns omsorgsbolig, som masteren omfatter (hol. § 3-2 a). ho-omsorgsbolig kan også passe.",
+   "hentet_side": false
+  },
+  {
+   "id": "ee6d25c5-4c51-42d6-82e4-3cc90e51dc35",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-langtid"
+   ],
+   "begrunnelse": "Svar på tilbud om bolig/langtidsopphold er en handling i saken om langtidsopphold. Gjelder tilbudet en omsorgsbolig, passer også ho-omsorgsbolig.",
+   "hentet_side": false
+  },
+  {
+   "id": "f8e44a30-fb89-4b8f-9a98-87752c71228d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-tilskudd"
+   ],
+   "begrunnelse": "Tilskudd til utredning og prosjektering av tilpasning av bolig er en del av Husbankens tilskudd til tilpasning som kommunen forvalter.",
+   "hentet_side": false
+  },
+  {
+   "id": "79ef7164-c5f3-44d3-95a2-4de1eac640fb",
+   "svar": "usikker",
+   "riktig_mal": [
+    "ny: Trygghetsalarm og velferdsteknologi"
+   ],
+   "begrunnelse": "Rennebus side: trygghetsalarm «kan tildeles» etter søknad med vedtak og klagerett, mot fast leie. Ingen master passer presist: trygghetsalarm er ikke hjelp til daglige gjøremål (ho-praktisk-bistand), og mange kommuner omtaler den som ikke lovpålagt.",
+   "hentet_side": true
+  },
+  {
+   "id": "8876ecc0-90ba-4376-bfb3-167efb73d0eb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Oppgave over inntekt brukes til å fastsette inntektsavhengig egenandel for praktisk bistand (forskrift om egenandel § 8–§ 10). Kan også brukes til institusjonsopphold. Siden kunne ikke leses.",
+   "hentet_side": false
+  },
+  {
+   "id": "888f4a2f-47d3-4875-b897-3cc5020ef9b1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "sos-kvp"
+   ],
+   "begrunnelse": "Egenmelding ved fravær fra kvalifiseringsprogram er en handling i KVP-saken (fravær påvirker kvalifiseringsstønaden).",
+   "hentet_side": false
+  },
+  {
+   "id": "f058961e-a8b1-42cc-8a40-f95ea5309c3d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Eigenbetaling – oppgåve over inntektsforhold: inntektsavhengig egenandel for praktisk bistand. Siden (Acos) viste bare malvariabler.",
+   "hentet_side": true
+  },
+  {
+   "id": "be4d6a41-3157-4233-86b8-8d16185b8778",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Eigenbetaling – oppgåve over inntektsforhold: inntektsavhengig egenandel for praktisk bistand.",
+   "hentet_side": false
+  },
+  {
+   "id": "ccea7bd0-1aa2-4020-a330-371b58ceef00",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-ip",
+    "ho-koordinator",
+    "ho-barnekoordinator"
+   ],
+   "begrunnelse": "Melding til koordinerande eining gjelder behov for individuell plan og koordinator/barnekoordinator (hol. § 7-3); ho-ip er riktig, men de to andre mangler. Siden viste bare malvariabler.",
+   "hentet_side": true
+  },
+  {
+   "id": "90ed31ae-6485-4881-8701-b9e597f82867",
+   "svar": "usikker",
+   "riktig_mal": [
+    "bolig-startlan"
+   ],
+   "begrunnelse": "Lenka videresendes til Husbankens side om lån for privatpersoner. For privatpersoner er det i praksis startlån via kommunen, men navnet kan også gjelde Husbankens egne lån (statlig). Ikke hentet fra Husbanken (utenfor kommunens domene).",
+   "hentet_side": true
+  },
+  {
+   "id": "80496d2f-3313-4ecf-8849-3534e87a79f7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "sos-kvp"
+   ],
+   "begrunnelse": "Søknad om kvalifiseringsprogram, sotjl. § 29.",
+   "hentet_side": false
+  }
+ ],
+ "monstre": [
+  {
+   "klynge": "k:avlastning",
+   "monster": "arbeid som|private avlastere",
+   "eksempler": [
+    "Søknad om arbeid som støttekontakt, fritidskontakt eller avlastingsfamilie",
+    "Private avlastere"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Rekruttering av avlastere/oppdragstakere; masteren er avlastning til pårørende. «Private avlastere» (Porsgrunn) kunne ikke leses, men har innlogging for konto og gjelder trolig avlasterne selv."
+  },
+  {
+   "klynge": "k:avlastning",
+   "monster": "bolig og avlastning",
+   "eksempler": [
+    "Bolig og avlastning for funksjonshemmede - søknad"
+   ],
+   "antall": 6,
+   "riktig_mal": [
+    "ho-avlastning",
+    "ho-omsorgsbolig"
+   ],
+   "begrunnelse": "Samleskjema for bolig og avlastning; avlastning er riktig, men omsorgsbolig mangler (ufullstendig, ikke feil)."
+  },
+  {
+   "klynge": "k:avlastning",
+   "monster": "avlast\\w*/støttekontakt",
+   "eksempler": [
+    "Søknad om avlasting/støttekontakt"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ho-avlastning",
+    "ho-stottekontakt"
+   ],
+   "begrunnelse": "Samleskjema; støttekontakt mangler."
+  },
+  {
+   "klynge": "k:barnevern-bekymring",
+   "monster": "tilsynsførerrapport|rapport fra tilsyn i fosterhjem|tilsynsrapport",
+   "eksempler": [
+    "Barnevern tilsynsførerrapport - Fosterhjem",
+    "Barneverntjenesten - Rapport fra tilsyn i fosterhjem",
+    "Tilsynsrapport barnevern"
+   ],
+   "antall": 4,
+   "riktig_mal": [
+    "bv-fosterhjem"
+   ],
+   "begrunnelse": "Tilsynsførers rapport fra tilsyn med barn i fosterhjem hører til bv-fosterhjem (bvl. § 9-10), ikke bekymringsmelding. «Tilsynsrapport» uten mer er trolig også fosterhjemstilsyn."
+  },
+  {
+   "klynge": "k:barnevern-bekymring",
+   "monster": "tilsynsperson|bli tilsynsfører|oppdragstak|oppdrag for|oppdrag frå|søknad om oppdrag|beredskapshjem|støtteperson|personalia|taushetserklæring|timelist|timeregistrering|reiseregning|regningsskjema|rapport fra miljøarbeider|rapportskjema|rapport - sogn",
+   "eksempler": [
+    "Bli oppdragstaker for barnevernstjenesten",
+    "Barneverntjenesten-Rapportskjema - Brobygger",
+    "Timeliste/køyreliste barnevern",
+    "Reiseregning Barnevern",
+    "Barnevern søknad om å bli tilsynsfører"
+   ],
+   "antall": 29,
+   "riktig_mal": [],
+   "begrunnelse": "Rekruttering, avtaler, timelister, regninger og oppdragsrapporter for oppdragstakere (miljøarbeidere, tilsynspersoner, beredskapshjem). Interne/oppdragstakerskjema, ikke bekymringsmelding. «Tilsynsperson» i barnevernet er normalt tilsyn under samvær (registrering eller rapport), ikke fosterhjemstilsyn. Rapporter fra miljøarbeider kunne alternativt knyttes til bv-hjelpetiltak, men de er oppdragstakerens rapport til tjenesten."
+  },
+  {
+   "klynge": "k:barnevern-bekymring",
+   "monster": "tilsyn under samvær",
+   "eksempler": [
+    "Barneverntjenesten - Tilsyn under samvær"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Tilsyn under samvær er en egen ordning (samværstilsyn), ikke bekymringsmelding; ingen master passer."
+  },
+  {
+   "klynge": "k:barnevern-bekymring",
+   "monster": "voksne|samfunnssikkerhet|voldsrisiko|kommuneoverlegen|innen helse|grunnforhold|naturfare|rusmisbruk|tryggest|internt skjema|til kommunen$",
+   "eksempler": [
+    "Bekymringsmelding voksne",
+    "Bekymringsmelding om naturfare",
+    "Bekymringsmelding - til kommuneoverlegen",
+    "TryggEst - Digital bekymringsmelding",
+    "Bekymringsmelding om rusmisbruk"
+   ],
+   "antall": 12,
+   "riktig_mal": [],
+   "begrunnelse": "Bekymringsmeldinger som ikke gjelder barn: voksne i risiko (TryggEst), rus, helse, samfunnssikkerhet og naturfare. «Om rusmisbruk» kan gå til ho-psykisk-rus; naturfare/grunnforhold hører til plan/beredskap (g3)."
+  },
+  {
+   "klynge": "k:barnevern-bekymring",
+   "monster": "innsyn|klageskjema",
+   "eksempler": [
+    "Barnevernsak - søknad om innsyn",
+    "Krev innsyn i barnevernsak",
+    "Klageskjema - Barnevernstjenesten"
+   ],
+   "antall": 5,
+   "riktig_mal": [],
+   "begrunnelse": "Innsyn og klage i en barnevernssak er handlinger i en sak, men ikke i bekymrings-/undersøkelsessaken spesielt; navnet sier ikke hvilken master. Bør ikke tildeles bv-undersokelse automatisk."
+  },
+  {
+   "klynge": "k:barnevern-bekymring",
+   "monster": "hjelpetiltak",
+   "eksempler": [
+    "Søk om hjelpetiltak frå barnevernstenesta (.pdf)"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "bv-hjelpetiltak"
+   ],
+   "begrunnelse": "Søknad om hjelpetiltak, bvl. § 3-1."
+  },
+  {
+   "klynge": "k:fosterhjem",
+   "monster": "fosterhjemsveileder|tilsyn under samvær",
+   "eksempler": [
+    "Fosterhjemsveileder - søknad",
+    "Tilsynsfører - rapport fra tilsyn under samvær"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Stillingssøknad som fosterhjemsveileder (ansatt) og rapport fra samværstilsyn hører ikke til fosterhjemsmasteren."
+  },
+  {
+   "klynge": "k:fysio-ergo-logoped",
+   "monster": "turnusfysioterapeut",
+   "eksempler": [
+    "Skjemapakke for turnusfysioterapeuter"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Skjema for turnuskandidater (ansatte), ikke tjeneste til innbygger."
+  },
+  {
+   "klynge": "k:helse-omsorgstjenester",
+   "monster": "utdanning|ekstravakt|helgevakt|nyansatte",
+   "eksempler": [
+    "Helse og omsorg, Søknad om støtte til utdanning",
+    "Ekstravakter/helgevakter i pleie og omsorg",
+    "Skjema ved nyansatte i Helse og omsorg"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Personalskjema for ansatte."
+  },
+  {
+   "klynge": "k:helse-omsorgstjenester",
+   "monster": "avviksmelding|forbedringsmelding|felles henvendelse|kontaktskjema",
+   "eksempler": [
+    "Avviksmelding - helse og omsorgstjenesten",
+    "Forbedringsmelding til Helse og omsorgstjenesten",
+    "Felles henvendelse til Oppvekst, Helse, Pleie- og omsorgstjenesten",
+    "Kontaktskjema forvaltningskontoret helse og omsorg"
+   ],
+   "antall": 5,
+   "riktig_mal": [],
+   "begrunnelse": "Avvik, forbedringsforslag og generelle kontaktskjema; ikke søknad i en sak. Utvid utelat-regexen."
+  },
+  {
+   "klynge": "k:helse-omsorgstjenester",
+   "monster": "tilskudd til frivillige|tilskot til frivillig",
+   "eksempler": [
+    "Søknad om tilskudd til frivillige lag og organisasjoner innen helse- og omsorgsformål",
+    "Tilskot til frivillig arbeid innan helse og omsorg"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "tl-helse-velferd"
+   ],
+   "begrunnelse": "Tilskudd til frivillige lag innen helse og omsorg er tilleggstypen tl-helse-velferd."
+  },
+  {
+   "klynge": "k:helse-omsorgstjenester",
+   "monster": "omsorgsplan|tildelingskriterier|veileder for tildeling|hvordan søke|slik søker",
+   "eksempler": [
+    "Helse- og omsorgsplan",
+    "Tildelingskriterier for helse- og omsorgstjenester (PDF)",
+    "Veileder for tildeling av Helse- og omsorgstjenester (PDF, 341 kB) (PDF, 341 kB)",
+    "Slik søker du helse- og omsorgstjenester"
+   ],
+   "antall": 5,
+   "riktig_mal": [],
+   "begrunnelse": "Plandokument, kriterier og veiledere; ikke skjema."
+  },
+  {
+   "klynge": "k:helse-omsorgstjenester",
+   "monster": "avlastningshjem",
+   "eksempler": [
+    "Avlastningshjem - søknadskjema Helse og omsorg"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ho-avlastning"
+   ],
+   "begrunnelse": "Søknad om avlastning i avlastningshjem."
+  },
+  {
+   "klynge": "k:helse-omsorgstjenester",
+   "monster": "koordinerte tjenester",
+   "eksempler": [
+    "Søknad om koordinerte tjenester i helse og omsorg"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ho-ip",
+    "ho-koordinator"
+   ],
+   "begrunnelse": "Koordinerte tjenester = individuell plan og koordinator (hol. kap. 7)."
+  },
+  {
+   "klynge": "k:helsestasjon",
+   "monster": "reisevaksine",
+   "eksempler": [
+    "Reisevaksine kontaktskjema"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Reisevaksinasjon er ikke del av nasjonalt vaksinasjonsprogram; betalt tilbud uten lovplikt."
+  },
+  {
+   "klynge": "k:hjemmetjenester",
+   "monster": "matombring",
+   "eksempler": [
+    "Bestilling - matombringing (KF-227)",
+    "Matombringing (KF-135)",
+    "Matombringing"
+   ],
+   "antall": 8,
+   "riktig_mal": [
+    "ny: Matombringing (ikke lovpålagt)"
+   ],
+   "begrunnelse": "Matombringing er i de fleste kommuner et betalt tilbud som bestilles, ikke vedtak om praktisk bistand. Bør enten bli egen tilleggstype eller stå uten mål."
+  },
+  {
+   "klynge": "k:hjemmetjenester",
+   "monster": "reparasjon|feil eller mangler|overføring digital hjelpemiddel|fullmakt",
+   "eksempler": [
+    "Skjema for reparasjon av hjelpemidler",
+    "Melding om feil eller mangler på hjelpemidler",
+    "Overføring digital hjelpemiddelsøknad",
+    "Fullmakt i forbindelse med søknad om hjelpemidler"
+   ],
+   "antall": 4,
+   "riktig_mal": [],
+   "begrunnelse": "Gjelder hjelpemidler fra NAV Hjelpemiddelsentral (folketrygdloven kap. 10), statlig ordning der kommunen formidler og reparerer; ikke kommunens korttidsutlån."
+  },
+  {
+   "klynge": "k:hjemmetjenester",
+   "monster": "fysisk tilrettelegging og tekniske",
+   "eksempler": [
+    "Søknad om fysisk tilrettelegging og tekniske hjelpemidler"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "skole-fysisk-tilrettelegging"
+   ],
+   "begrunnelse": "Ordlyden er opplæringslovens rett for elever (Stange). Lenken er død; bygger på navnet."
+  },
+  {
+   "klynge": "k:kommunal-bolig",
+   "monster": "til utleie|for utleige|leie ut|utleie av bolig til|utleige av bustad til|tilby|mulige utleie|potensielle|tilgjengelig bolig|registrering av utleiebolig|bolig til leie|tilvis\\w*avtale",
+   "eksempler": [
+    "Har bustad å tilby for utleige",
+    "Innmelding av bolig til utleie",
+    "Utleie av bolig til flykninger",
+    "Registrering av mulige utleieboliger",
+    "Utleigebustadar med tilvisningsavtale"
+   ],
+   "antall": 13,
+   "riktig_mal": [
+    "tl-utleie-bosetting"
+   ],
+   "begrunnelse": "Private eiere som tilbyr bolig til kommunen (bosetting av flyktninger, tilvisningsavtaler). Kommunen er leietaker/formidler, ikke tjenesteyter. «Utleiebolig - registrering» (10, skjema.no 702250) er trolig samme type, men siden kunne ikke leses: sjekk den særskilt."
+  },
+  {
+   "klynge": "k:kommunal-bolig",
+   "monster": "tomt",
+   "eksempler": [
+    "Kommunal bustadtomt (VT-5)",
+    "Kjøp av kommunal boligtomt",
+    "Søknad om tildeling av kommunal bustadtomt i Bykle kommune"
+   ],
+   "antall": 5,
+   "riktig_mal": [
+    "tl-tomt"
+   ],
+   "begrunnelse": "Tildeling/kjøp av kommunal tomt er tilleggstypen tl-tomt."
+  },
+  {
+   "klynge": "k:kommunal-bolig",
+   "monster": "kjøp av (kommunal )?bolig(?!tomt)|eie/leie|subsidiert|bolig for unge",
+   "eksempler": [
+    "Kjøp av bolig i forbindelse med GammelHeim-prosjektet - Søknad (5055)",
+    "Søk om kjøp av kommunal bolig",
+    "Søknad om subsidiert bolig for 1.-års lærlinger",
+    "Bolig for unge på Fornebu - søknad"
+   ],
+   "antall": 7,
+   "riktig_mal": [
+    "ny: Salg og utleie av kommunale boliger utenfor boligsosial ordning"
+   ],
+   "begrunnelse": "Kjøp av kommunal bolig og boligordninger for unge/lærlinger er boligpolitiske tilbud, ikke bistand til vanskeligstilte. Unntak kan være leie-til-eie for vanskeligstilte; «Kjøp av bolig i borettslag» bør sjekkes."
+  },
+  {
+   "klynge": "k:kommunal-bolig",
+   "monster": "refusjon for drift|samfunnshus|montenegro",
+   "eksempler": [
+    "Kultur - refusjon for drift av anlegg/husleige",
+    "Søknad om fritak fra husleie på Tretten og Øyer samfunnshus",
+    "Leie av kommunal leilighet i Montenegro"
+   ],
+   "antall": 3,
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av kommunale lokaler/feriebolig og kulturrefusjon; ikke boligsosial bistand. Kulturrefusjonen passer heller tl-kulturmidler."
+  },
+  {
+   "klynge": "k:kommunal-bolig",
+   "monster": "matrikkel|omdisponering fra fritidsbolig|strynesoga",
+   "eksempler": [
+    "Søknad om endring av bygningstype for bolig i Matrikkelen (PDF, 216 kB)",
+    "Melde interesse for omdisponering fra fritidsbolig til bolig",
+    "Strynesoga: Bustad og familieskjema"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Matrikkelføring (matr-retting), bruksendring etter pbl. og bygdebok; ikke kommunal bolig."
+  },
+  {
+   "klynge": "k:norsk-samfunnskunnskap",
+   "monster": "^norsk$",
+   "eksempler": [
+    "Norsk"
+   ],
+   "antall": 6,
+   "riktig_mal": [],
+   "begrunnelse": "Lenketeksten «Norsk» er språkvelgeren på skjemaoversikter (Lavangen, Kåfjord, Porsanger, Tjeldsund, Tana, Nesseby), ikke et skjema."
+  },
+  {
+   "klynge": "k:norsk-samfunnskunnskap",
+   "monster": "scale",
+   "eksempler": [
+    "Edinburgh Postnatal Depression Scale - Norsk",
+    "Self-Compassion Scale Short Form - Norsk",
+    "The State Self-Compassion Scale Short Form - Norsk"
+   ],
+   "antall": 3,
+   "riktig_mal": [],
+   "begrunnelse": "Kartleggingsskjema i helsetjenesten (EPDS: helsestasjon/jordmor, ho-helsestasjon eller ho-svangerskap; selvmedfølelse: ho-psykisk-rus). Ikke norskopplæring."
+  },
+  {
+   "klynge": "k:norsk-samfunnskunnskap",
+   "monster": "bank ?id",
+   "eksempler": [
+    "Kommunal utleiebolig for personer uten norsk bank ID"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Søknad om kommunal utleiebolig."
+  },
+  {
+   "klynge": "k:norsk-samfunnskunnskap",
+   "monster": "studiespesialiserende",
+   "eksempler": [
+    "Studiespesialiserende norsk og engelsk",
+    "Studiespesialiserende norsk/norsk B2 og engelsk"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "skole-voksne"
+   ],
+   "begrunnelse": "Fag for videre utdanning (B2-nivå), ikke opplæring etter integreringsloven § 26. Nærmeste master er voksenopplæringen; kan også være et betalt tilbud."
+  },
+  {
+   "klynge": "k:norsk-samfunnskunnskap",
+   "monster": "statsborge",
+   "eksempler": [
+    "Norskprøve. Samfunnskunnskapsprøve. Statsborgerskapsprøve",
+    "Påmelding til statsborgeskapsprøven eller prøve i samfunnskunnskap - EK0143"
+   ],
+   "antall": 2,
+   "riktig_mal": [],
+   "begrunnelse": "Statsborgerprøven hører til statsborgerloven (statlig, HK-dir); bare prøve i samfunnskunnskap etter integreringsloven er int-norsk. Navnene blander begge; fjern eller merk usikker."
+  },
+  {
+   "klynge": "k:norsk-samfunnskunnskap",
+   "monster": "arbeidsinnvandr",
+   "eksempler": [
+    "Søknadsskjema gratis norskopplæring arbeidsinnvandrere"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-pamelding"
+   ],
+   "begrunnelse": "Arbeidsinnvandrere fra EØS har ikke rett eller plikt etter integreringsloven; kommunalt frivillig tilbud."
+  },
+  {
+   "klynge": "k:norsk-samfunnskunnskap",
+   "monster": "introduksjonsprogram",
+   "eksempler": [
+    "Introduksjonsprogrammet med norskopplæring - søknadsskjema",
+    "Søknad om utvidelse av introduksjonsprogram og / eller utvidet norskopplæring"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "int-intro",
+    "int-norsk"
+   ],
+   "begrunnelse": "Samleskjema; int-intro mangler."
+  },
+  {
+   "klynge": "k:okonomisk-sosialhjelp",
+   "monster": "råd og veiledning|rådgjeving|rådgivning",
+   "eksempler": [
+    "Søknadsskjema for opplysning, råd og veiledning hos NAV",
+    "Økonomisk rådgjeving/gjeldsrådgjeving NAV"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "sos-radgivning"
+   ],
+   "begrunnelse": "Opplysning, råd og veiledning/gjeldsrådgivning (sotjl. § 17), ikke økonomisk stønad."
+  },
+  {
+   "klynge": "k:okonomisk-sosialhjelp",
+   "monster": "kvp",
+   "eksempler": [
+    "Innmelding av KVP deltakar NAV Nordfjord"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "sos-kvp"
+   ],
+   "begrunnelse": "Kvalifiseringsprogram."
+  },
+  {
+   "klynge": "k:okonomisk-sosialhjelp",
+   "monster": "skjemaside",
+   "eksempler": [
+    "NAV søknad og skjemaside (nav.no)"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Lenke til NAVs skjemaoversikt, ikke ett skjema."
+  },
+  {
+   "klynge": "k:omsorgsbolig",
+   "monster": "innspill navn",
+   "eksempler": [
+    "Innspill navn omsorgsboliger på Borre"
+   ],
+   "antall": 1,
+   "riktig_mal": [],
+   "begrunnelse": "Navneinnspill, ikke en søknad."
+  },
+  {
+   "klynge": "k:omsorgsbolig",
+   "monster": "anna kommunal bustad|kommunal bolig/omsorgsbolig",
+   "eksempler": [
+    "Søknad om omsorgsteneste, omsorgsbustad eller anna kommunal bustad",
+    "Søknad om leie av kommunal bolig/omsorgsbolig"
+   ],
+   "antall": 2,
+   "riktig_mal": [
+    "ho-omsorgsbolig",
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Samleskjema; bolig-bistand mangler."
+  },
+  {
+   "klynge": "k:omsorgsstonad",
+   "monster": "avlastning, personleg assistanse",
+   "eksempler": [
+    "Søknad om avlastning, personleg assistanse og omsorgsstønad"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "ho-avlastning",
+    "ho-praktisk-bistand",
+    "ho-omsorgsstonad"
+   ],
+   "begrunnelse": "Samleskjema; avlastning og personlig assistanse mangler."
+  },
+  {
+   "klynge": "k:psykisk-helse-rus",
+   "monster": "koronavirus|etikkråd|allmøte|høringsinnspill|temaplan|personalteam|legemiddelkurs",
+   "eksempler": [
+    "Koronavirus - Registrering av frivillige",
+    "Koronavirus - Registrering av helsefaglig kompetanse",
+    "Etikkrådet for helse og mestring - Henvendelse (3218)",
+    "Høringsinnspill til Temaplan for Helse og Mestring",
+    "Skjema for personalteam - helse og mestring"
+   ],
+   "antall": 8,
+   "riktig_mal": [],
+   "begrunnelse": "Rekruttering av frivillige/helsepersonell, arrangementer, etikkråd, høring og personalskjema; ikke psykisk helse- og rustjenester."
+  },
+  {
+   "klynge": "k:psykisk-helse-rus",
+   "monster": "boligsosial bistand",
+   "eksempler": [
+    "Søknad om boligsosial bistand i avdelingen for forebygging, mestring og boligtiltak, psykisk helse og rus"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Søknad om boligsosial bistand; eventuelt i tillegg ho-psykisk-rus."
+  },
+  {
+   "klynge": "k:psykisk-helse-rus",
+   "monster": "temakveld",
+   "eksempler": [
+    "Påmelding Temakveld om rus"
+   ],
+   "antall": 1,
+   "riktig_mal": [
+    "tl-pamelding"
+   ],
+   "begrunnelse": "Påmelding til åpent arrangement."
+  },
+  {
+   "klynge": "k:startlan",
+   "monster": "tilskudd|tilskot",
+   "eksempler": [
+    "Startlån og tilskudd",
+    "Søknad om startlån og tilskudd fra kommunen",
+    "Startlån, tilskudd til etablering og tilpasning"
+   ],
+   "antall": 12,
+   "riktig_mal": [
+    "bolig-startlan",
+    "bolig-tilskudd"
+   ],
+   "begrunnelse": "Samleskjema for startlån og tilskudd; bolig-tilskudd mangler (ufullstendig, ikke feil)."
+  },
+  {
+   "klynge": "k:stottekontakt",
+   "monster": "bli |vil (gjerne )?(bli|vere)|melder meg|egenpresentasjon|interesseskjema|intervjuskjema|engasjement|stilling|søknad som|oppdragsavtale|personalskjema|stadfesting|regning|rapport på oppdrag|miljøarbeider",
+   "eksempler": [
+    "Bli støttekontakt",
+    "Eg melder meg som støttekontakt",
+    "Interesseskjema for deg som vil bli støttekontakt",
+    "Oppdragsavtale støttekontakt",
+    "Reiseregning fritidskontakt",
+    "Aktivitetskontakt - rapport på oppdrag fra Moss barneverntjeneste"
+   ],
+   "antall": 22,
+   "riktig_mal": [],
+   "begrunnelse": "Rekruttering, avtaler, regninger og rapporter for støttekontakter/fritidskontakter som oppdragstakere. Masteren er tjenesten til mottakeren. Omtrent 2/3 av klyngen."
+  },
+  {
+   "klynge": "k:tilskudd-bolig",
+   "monster": "bygging|byggjing|helårs|heilårs|stimulering|enøk|kommunalt tilskot|kommunalt tilsette|oppgradering av utleige|renovering",
+   "eksempler": [
+    "Søknad om tilskudd til boligbygging",
+    "Tilskot til bygging av heilårsbustad",
+    "Stimuleringstilskudd og reglement for tilskudd til oppføring av ny bolig",
+    "Søknad om kommunalt tilskot til ENØK-tiltak i bustader - 2026",
+    "Søknad om lån/tilskot for kommunalt tilsette med kjøp av eigen bustad"
+   ],
+   "antall": 14,
+   "riktig_mal": [
+    "tl-rekruttering"
+   ],
+   "begrunnelse": "Kommunens egne tilskudd til boligbygging, tilflytting, ENØK og ansattes boligkjøp; ikke Husbankens tilskudd til etablering og tilpasning for vanskeligstilte. Passer tl-rekruttering (bosetting) eller tl-andre-tilskudd (ENØK, renovering)."
+  },
+  {
+   "klynge": "k:trygghetsalarm",
+   "monster": "110-sentralen|heisalarm|^alarm -|alarmkunde|levering av alarmtjenester",
+   "eksempler": [
+    "Ønske om aksjon fra 110-sentralen ved annet enn brannalarm",
+    "Ønske om heisalarm",
+    "Alarm - Bestilling av kontroll for driftsetting",
+    "Alarm - Kundeskjema",
+    "Oppsigelse av alarmkunde"
+   ],
+   "antall": 8,
+   "riktig_mal": [],
+   "begrunnelse": "Alarmoverføring til 110-sentralen (brann-/heisalarm for bygg) i Sarpsborg og Halden; ikke trygghetsalarm. Ingen master; kommunalt/IKS avtaleforhold. «Kontrakt/bestilling av alarmtjenester» (Grimstad) og «alarmavtale» (Ålesund) kan være samme type: sjekk."
+  }
+ ],
+ "klynger_tvilsomme": [
+  {
+   "klynge": "k:trygghetsalarm",
+   "begrunnelse": "Trygghetsalarm har ingen egen master. Klyngen er tildelt ho-praktisk-bistand (hol. § 3-2 nr. 6 b, hjelp til daglige gjøremål), men alarmen er velferdsteknologi som mange kommuner leier ut og omtaler som ikke lovpålagt. Andre tildeler med vedtak (Rennebu: søknad, vedtak og klagerett). Foreslår egen master eller tilleggstype «Trygghetsalarm og velferdsteknologi» i stedet for praktisk bistand. Klyngen har også alarmoverføring til 110-sentralen (se mønster)."
+  },
+  {
+   "klynge": "k:stottekontakt",
+   "begrunnelse": "Omtrent to tredeler av skjemaene er rekruttering, avtaler, regninger og rapporter for støttekontakter (oppdragstakere), ikke søknader om tjenesten. Bør snus: tildel bare navn med «søknad om (å få)|søk om|behov for|få støttekontakt|fritidskontakttjeneste», resten uten mål."
+  },
+  {
+   "klynge": "k:barnevern-bekymring",
+   "begrunnelse": "Klyngen er bred «barnevern»: av 114 er omtrent 50 ikke bekymringsmeldinger (oppdragstakere, timelister, tilsynsførerrapporter, innsyn, klage og bekymringsmeldinger om voksne/naturfare). Snu regelen til å kreve «bekymring|melding|meldeskjema» og ikke «voksne|naturfare|grunnforhold|samfunnssikkerhet|kommuneoverlegen|tryggest|internt»."
+  },
+  {
+   "klynge": "k:helse-omsorgstjenester",
+   "begrunnelse": "Den generelle søknaden er en felles inngang til alle vedtak i helse- og omsorgstjenesten (KF-158, skjema.no 701195 og lignende). Hjemmesykepleie og praktisk bistand er sikre mål. Etter samleskjemaregelen hører den også til hver tjeneste den faktisk gjelder: normalt BPA, støttekontakt, avlastning, omsorgsstønad, korttids- og langtidsopphold og dagaktivitet, og ofte trygghetsalarm (Rennebus side bekrefter det). Jeg fikk ikke lest avkrysningslistene (Acos/KF-sidene viser bare samtykketrinnet), så utvidelsen bør enten bekreftes på et par PDF-versjoner eller modelleres som et eget «felles søknadsskjema» som peker til alle disse masterne. Varianter «for barn og unge» gjelder særlig avlastning, støttekontakt, BPA og omsorgsstønad, ikke hjemmesykepleie i første rekke."
+  },
+  {
+   "klynge": "k:hjemmetjenester",
+   "begrunnelse": "Klyngen blander matombringing (8, trolig ikke lovpålagt), NAV-hjelpemidler (statlig) og rehabilitering. Regelrekkefølgen er ellers grei, men «hjelpemid» → ho-hjelpemidler treffer mest NAV-formidling, ikke kommunens korttidsutlån."
+  }
+ ]
+}

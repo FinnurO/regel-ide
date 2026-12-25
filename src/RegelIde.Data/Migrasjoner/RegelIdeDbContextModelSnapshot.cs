@@ -1720,7 +1720,7 @@ namespace RegelIde.Data.Migrasjoner
 
                     b.ToTable("handling_masterforslag", null, t =>
                         {
-                            t.HasCheckConstraint("ck_handling_masterforslag_status", "status IN ('Venter', 'Godkjent', 'Avvist')");
+                            t.HasCheckConstraint("ck_handling_masterforslag_status", "status IN ('Venter', 'Godkjent', 'Avvist', 'Erstattet')");
                         });
                 });
 

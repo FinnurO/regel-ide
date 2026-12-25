@@ -1877,7 +1877,10 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
         // [Ny, barnehagedemoen PR 3b] Forslag om at et kommunalt skjema hører til en mastertjeneste.
         b.Entity<HandlingMasterforslagEntitet>(e =>
         {
-            e.ToTable("handling_masterforslag", t => t.HasCheckConstraint("ck_handling_masterforslag_status", "status IN ('Venter', 'Godkjent', 'Avvist')"));
+            // [Endret, skjemarunden, docs/41 §5] «Erstattet»: maskinen har erstattet forslaget med en direkte kobling (målt over terskelen), eller
+            // trukket det fordi regelen ikke lenger gir det. BehandletAv er null. Bare et menneske godkjenner eller avviser.
+            e.ToTable("handling_masterforslag", t => t.HasCheckConstraint("ck_handling_masterforslag_status",
+                "status IN ('Venter', 'Godkjent', 'Avvist', 'Erstattet')"));
             e.HasKey(x => x.Id).HasName("handling_masterforslag_pkey");
             e.Property(x => x.HandlingId).HasColumnName("handling_id");
             e.Property(x => x.MasterTjenesteId).HasColumnName("master_tjeneste_id");

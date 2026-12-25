@@ -1,0 +1,1462 @@
+{
+ "fro": 20261229,
+ "gruppe": "g3",
+ "n": 97,
+ "utvalg": [
+  {
+   "id": "228308f6-6278-48c6-94a4-371ba83eed9f",
+   "skjemanavn": "Personlig ansvarsrett som selvbygger av egen bolig eller fritidsbolig - søknad",
+   "url": "https://skjema.no/flesberg/705184",
+   "kommune": "FLESBERG KOMMUNE",
+   "klynge": "k:ansvarsrett",
+   "regel": "klynge:k:ansvarsrett",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bc0f9e32-1462-4eea-824e-bf0a5c03c97b",
+   "skjemanavn": "Søknad om avkøyrsle",
+   "url": "https://skjema.hareid.kommune.no/skjema/HAR223/Sknad_om_avkyrsle",
+   "kommune": "HAREID KOMMUNE",
+   "klynge": "k:avkjorsel",
+   "regel": "klynge:k:avkjorsel",
+   "tildelt": [
+    {
+     "id": "veg-avkjorsel",
+     "tittel": "Avkjørsel fra kommunal veg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "39538a41-aebf-4f2f-b258-b42a104aa465",
+   "skjemanavn": "Meldeskjema badstue",
+   "url": "https://dialog.steinkjer.kommune.no/dialogue/STK-84",
+   "kommune": "STEINKJER KOMMUNE",
+   "klynge": "k:badeanlegg",
+   "regel": "klynge:k:badeanlegg",
+   "tildelt": [
+    {
+     "id": "mhv-badeanlegg",
+     "tittel": "Melding om badeanlegg, basseng og badstu",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ad0bbc79-a9fe-42ed-bfb9-04c98d996b92",
+   "skjemanavn": "Melding om bålbrenning",
+   "url": "https://dialog.vestnes.kommune.no/dialogue/VKO-2",
+   "kommune": "VESTNES KOMMUNE",
+   "klynge": "k:bal-brenning",
+   "regel": "klynge:k:bal-brenning",
+   "tildelt": [
+    {
+     "id": "brann-bal",
+     "tittel": "Bålbrenning og brenning utendørs",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "1f056a6d-7b9a-4095-8caf-6eb6f212906d",
+   "skjemanavn": "Godkjenning av barnehager, skoler og SFO - meldeskjema",
+   "url": "https://dialog.rauma.kommune.no/dialogue/RKO-92",
+   "kommune": "RAUMA KOMMUNE",
+   "klynge": "k:barnehage-godkjenning",
+   "regel": "delt:k:barnehage-godkjenning:0",
+   "tildelt": [
+    {
+     "id": "mhv-skole-bhg",
+     "tittel": "Godkjenning av skoler og barnehager (helse og miljø)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a42b93b5-96cd-4d69-b64b-83f7d3c368c0",
+   "skjemanavn": "Søknad om godkjenning av barnehager og skoler",
+   "url": "https://skjema.stjordal.kommune.no/skjema/STJ303/Sknad_om_godkjenning_av_barnehager_og_skoler",
+   "kommune": "STJØRDAL KOMMUNE",
+   "klynge": "k:barnehage-godkjenning",
+   "regel": "delt:k:barnehage-godkjenning:0",
+   "tildelt": [
+    {
+     "id": "mhv-skole-bhg",
+     "tittel": "Godkjenning av skoler og barnehager (helse og miljø)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c74205d0-6573-4384-a6fc-e5db3b56de69",
+   "skjemanavn": "Søke om godkjenning av barnehager, skoler og skolefritidsordninger trinn 1",
+   "url": "https://dialog.horten.kommune.no/dialogue/HKO-158",
+   "kommune": "HORTEN KOMMUNE",
+   "klynge": "k:barnehage-godkjenning",
+   "regel": "delt:k:barnehage-godkjenning:0",
+   "tildelt": [
+    {
+     "id": "mhv-skole-bhg",
+     "tittel": "Godkjenning av skoler og barnehager (helse og miljø)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "e80f427b-c84a-4f1d-ae25-d63c37f3e1f1",
+   "skjemanavn": "Beboerparkering",
+   "url": "https://skjema.farsund.kommune.no/skjema/FKO101/Beboerparkering_",
+   "kommune": "FARSUND KOMMUNE",
+   "klynge": "k:beboerparkering",
+   "regel": "klynge:k:beboerparkering",
+   "tildelt": [
+    {
+     "id": "park-beboer",
+     "tittel": "Beboerparkering",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "6b82a855-766b-4183-b4cb-a96266df67bd",
+   "skjemanavn": "Boligspesifikasjon i matrikkelen",
+   "url": "https://skjema.no/loppa/705176",
+   "kommune": "LOPPA KOMMUNE",
+   "klynge": "k:boligspesifikasjon-matrikkel",
+   "regel": "klynge:k:boligspesifikasjon-matrikkel",
+   "tildelt": [
+    {
+     "id": "matr-retting",
+     "tittel": "Retting av matrikkelen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "41f69eb5-3059-4239-8abe-eabea3ac4f5a",
+   "skjemanavn": "Egenmelding brannsikkerhet for særskilte brannobjekt",
+   "url": "https://dialog.ringebu.kommune.no/dialogue/RKO-59",
+   "kommune": "RINGEBU KOMMUNE",
+   "klynge": "k:brannfarlige-forhold-bekymring",
+   "regel": "klynge:k:brannfarlige-forhold-bekymring",
+   "tildelt": [
+    {
+     "id": "brann-bekymring",
+     "tittel": "Melding om brannfarlige forhold",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d34780e6-7978-4263-bbf5-673e0511429e",
+   "skjemanavn": "Førehandsuttale Bruksendring/nye bueiningar/tilbygg/påbygg",
+   "url": "https://skjema.bjornafjorden.kommune.no/skjema/BFK0279/Frehandsuttale_Bruksendringnye_bueiningartilbyggpbygg",
+   "kommune": "BJØRNAFJORDEN KOMMUNE",
+   "klynge": "k:bruksendring",
+   "regel": "klynge:k:bruksendring",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8b296d48-ba70-4882-8e54-e1db911dc0d4",
+   "skjemanavn": "Dispensasjon fra byggegrense til kommunal vei - søknad",
+   "url": "https://skjema.no/lom/700372",
+   "kommune": "LOM KOMMUNE",
+   "klynge": "k:byggegrense-veg-dispensasjon",
+   "regel": "klynge:k:byggegrense-veg-dispensasjon",
+   "tildelt": [
+    {
+     "id": "veg-byggegrense",
+     "tittel": "Dispensasjon fra byggegrense mot kommunal veg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "1d7225af-2f8f-4f9d-9d5a-b44c03789659",
+   "skjemanavn": "Søknad om tiltak i sjø - Arendal havn",
+   "url": "https://dialog.arendal.kommune.no/dialogue/AKO-40",
+   "kommune": "ARENDAL KOMMUNE",
+   "klynge": "k:byggesoknad",
+   "regel": "klynge:k:byggesoknad",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ca4aa79a-b2d3-498c-8272-b44783db72b3",
+   "skjemanavn": "Alle skjemaer for byggesøknader",
+   "url": "https://www.dibk.no/soknad-og-skjema/soknadsskjemaer-for-byggesak",
+   "kommune": "HEIM KOMMUNE",
+   "klynge": "k:byggesoknad",
+   "regel": "klynge:k:byggesoknad",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "54468ebb-bd16-41bb-b8db-f4fbe6a540fc",
+   "skjemanavn": "Søknad om dispensasjon jfr. plan og- bygningsloven (PDF)",
+   "url": "https://www.kvanangen.kommune.no/download/18.6557886219a0f4388132ee57/1762269784449/Dispensasjon+s%C3%B8knadsskjema.pdf",
+   "kommune": "KVÆNANGEN KOMMUNE",
+   "klynge": "k:dispensasjon-pbl",
+   "regel": "klynge:k:dispensasjon-pbl",
+   "tildelt": [
+    {
+     "id": "pbl-dispensasjon",
+     "tittel": "Dispensasjon etter plan- og bygningsloven",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "22cb7c8e-78b7-4b99-85d2-8c8122c74a3f",
+   "skjemanavn": "Matrikkel - utlevering av eiendomsopplysninger",
+   "url": "https://skjema.no/lesja/709819",
+   "kommune": "LESJA KOMMUNE",
+   "klynge": "k:eiendomsinformasjon",
+   "regel": "klynge:k:eiendomsinformasjon",
+   "tildelt": [
+    {
+     "id": "matr-eiendomsinfo",
+     "tittel": "Innsyn i matrikkel og eiendomsinformasjon",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "26c45ea9-f306-4344-a236-26da6fc884a5",
+   "skjemanavn": "Meldeskjema for ildsted",
+   "url": "https://dialog.ringerike.kommune.no/dialogue/RKO-72",
+   "kommune": "RINGERIKE KOMMUNE",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "klynge:k:feiing-fyringsanlegg",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "930d132c-1ec5-463d-adf2-a02b0af9be48",
+   "skjemanavn": "Fyringsanlegg - egenerklæring for fritidsbolig",
+   "url": "https://skjema.no/loppa/702236",
+   "kommune": "LOPPA KOMMUNE",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "klynge:k:feiing-fyringsanlegg",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "afde7983-54d2-4dbf-b952-a3ee8267c296",
+   "skjemanavn": "Skorstein som ikke er i bruk - melding",
+   "url": "https://skjema.no/vaga/702238",
+   "kommune": "VÅGÅ KOMMUNE",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "klynge:k:feiing-fyringsanlegg",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f031a237-33e1-4e9a-9ff3-aba36eb1f779",
+   "skjemanavn": "Melding om installasjon av ny eldstad",
+   "url": "https://dialog.vestnes.kommune.no/dialogue/VKO-12",
+   "kommune": "VESTNES KOMMUNE",
+   "klynge": "k:feiing-fyringsanlegg",
+   "regel": "klynge:k:feiing-fyringsanlegg",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ab760ae3-3000-4ff9-a065-78b9de139c6c",
+   "skjemanavn": "Ferdigattest - Søknad om ferdigattest",
+   "url": "https://skjema.no/aremark/705167",
+   "kommune": "AREMARK KOMMUNE",
+   "klynge": "k:ferdigattest-brukstillatelse",
+   "regel": "klynge:k:ferdigattest-brukstillatelse",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "26054d0a-aeea-4948-8a07-14dc41fad8e6",
+   "skjemanavn": "Forhåndskonferanse - bestilling",
+   "url": "https://skjema.no/hasvik/705173",
+   "kommune": "HASVIK KOMMUNE",
+   "klynge": "k:forhandskonferanse",
+   "regel": "klynge:k:forhandskonferanse",
+   "tildelt": [
+    {
+     "id": "pbl-forhandskonferanse",
+     "tittel": "Forhåndskonferanse i byggesak",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "cf95115c-7009-4424-bca8-550ede889954",
+   "skjemanavn": "Forhåndskonferanse - bestilling",
+   "url": "https://skjema.no/masoy/705173",
+   "kommune": "MÅSØY KOMMUNE",
+   "klynge": "k:forhandskonferanse",
+   "regel": "klynge:k:forhandskonferanse",
+   "tildelt": [
+    {
+     "id": "pbl-forhandskonferanse",
+     "tittel": "Forhåndskonferanse i byggesak",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8282925f-8714-489f-829b-6a1ad7316997",
+   "skjemanavn": "Godkjenning av tiltaksplan for forurenset grunn etter forurensingsforskriften kapittel 2",
+   "url": "https://dialog.karmoy.kommune.no/dialogue/KAK-167",
+   "kommune": "KARMØY KOMMUNE",
+   "klynge": "k:forurenset-grunn",
+   "regel": "klynge:k:forurenset-grunn",
+   "tildelt": [
+    {
+     "id": "forurenset-grunn",
+     "tittel": "Tiltaksplan for forurenset grunn",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "5b8b8318-4096-4514-a328-073b172f6270",
+   "skjemanavn": "Lokaler til frisør, hudpleie, tatovering, hulltaking - melding/søknad om godkjenning",
+   "url": "https://skjema.no/rollag/701197",
+   "kommune": "ROLLAG KOMMUNE",
+   "klynge": "k:frisor-tatovering",
+   "regel": "klynge:k:frisor-tatovering",
+   "tildelt": [
+    {
+     "id": "mhv-frisor",
+     "tittel": "Melding om frisør-, hudpleie- og tatoveringsvirksomhet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d94ef342-9890-4f2c-be87-c65d1cd62931",
+   "skjemanavn": "Fyrverkeri (pyroteknisk vare) - melding om oppskyting",
+   "url": "https://skjema.no/rollag/702123",
+   "kommune": "ROLLAG KOMMUNE",
+   "klynge": "k:fyrverkeri-avfyring",
+   "regel": "klynge:k:fyrverkeri-avfyring",
+   "tildelt": [
+    {
+     "id": "brann-fyrverkeri-avfyring",
+     "tittel": "Tillatelse til avfyring av fyrverkeri",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "84bc1c8c-fb90-4fcf-9e8b-e069e765b4f4",
+   "skjemanavn": "Fyrverkeri (pyroteknisk vare) søknad om løyve til handel",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL054/Fyrverkeri_pyroteknisk_vare_sknad_om_lyve_til_handel",
+   "kommune": "VOLDA KOMMUNE",
+   "klynge": "k:fyrverkeri-handel",
+   "regel": "klynge:k:fyrverkeri-handel",
+   "tildelt": [
+    {
+     "id": "brann-fyrverkeri-handel",
+     "tittel": "Tillatelse til handel med og oppbevaring av fyrverkeri",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ac13e6c3-1036-413d-a8db-99b4d18a0cd1",
+   "skjemanavn": "Søknad om handel med pyroteknisk vare",
+   "url": "https://skjema.meraker.kommune.no/skjema/MER071/Sknad_om_handel_med_pyroteknisk_vare",
+   "kommune": "MERÅKER KOMMUNE",
+   "klynge": "k:fyrverkeri-handel",
+   "regel": "klynge:k:fyrverkeri-handel",
+   "tildelt": [
+    {
+     "id": "brann-fyrverkeri-handel",
+     "tittel": "Tillatelse til handel med og oppbevaring av fyrverkeri",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b6cbd6d9-2f43-4ef6-8640-25ba729ba9d8",
+   "skjemanavn": "Gjennomføringsplan",
+   "url": "https://skjema.no/skiptvet/705185",
+   "kommune": "SKIPTVET KOMMUNE",
+   "klynge": "k:gjennomforingsplan",
+   "regel": "klynge:k:gjennomforingsplan",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "07c1b556-6692-49e2-8de3-fd0159b0c3ac",
+   "skjemanavn": "Gravetillatelse/gravemelding",
+   "url": "https://skjema.no/hjartdal/705430_2",
+   "kommune": "HJARTDAL KOMMUNE",
+   "klynge": "k:graving-kommunal-veg",
+   "regel": "klynge:k:graving-kommunal-veg",
+   "tildelt": [
+    {
+     "id": "veg-graving",
+     "tittel": "Gravetillatelse i kommunal veg og grunn",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "247a20a2-0ec5-4f6d-ace8-dbeb4b85c8a0",
+   "skjemanavn": "Gravemelding, sanitærmelding og varslingsplan (KF-141)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=250&externalId=5634&languageCode=nb",
+   "kommune": "VARDØ KOMMUNE",
+   "klynge": "k:graving-kommunal-veg",
+   "regel": "klynge:k:graving-kommunal-veg",
+   "tildelt": [
+    {
+     "id": "veg-graving",
+     "tittel": "Gravetillatelse i kommunal veg og grunn",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f61f482e-2a7c-496e-92f9-390139d923e8",
+   "skjemanavn": "Gravemelding privat eiendom Lenke til et annet nettsted, åpnes i nytt vindu.",
+   "url": "https://kundeportal.gravemelding.no/",
+   "kommune": "SØRREISA KOMMUNE",
+   "klynge": "k:graving-kommunal-veg",
+   "regel": "klynge:k:graving-kommunal-veg",
+   "tildelt": [
+    {
+     "id": "veg-graving",
+     "tittel": "Gravetillatelse i kommunal veg og grunn",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "6642482a-28e0-4187-b108-e445106d361e",
+   "skjemanavn": "Uttalelse om kommunens økonomi (anonym innsender)",
+   "url": "https://skjema.birkenes.kommune.no/skjema/BIR0107/Uttalelse_om_kommunens_konomi_anonym_innsender",
+   "kommune": "BIRKENES KOMMUNE",
+   "klynge": "k:horingssvar",
+   "regel": "klynge:k:horingssvar",
+   "tildelt": [
+    {
+     "id": "pbl-medvirkning",
+     "tittel": "Medvirkning og innspill i planprosesser",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "816a0e41-5459-4f2e-9ea2-7ebb55b48e73",
+   "skjemanavn": "Offentlig høring - høringssvar",
+   "url": "https://skjema.no/fredrikstad/702516",
+   "kommune": "FREDRIKSTAD KOMMUNE",
+   "klynge": "k:horingssvar",
+   "regel": "klynge:k:horingssvar",
+   "tildelt": [
+    {
+     "id": "pbl-medvirkning",
+     "tittel": "Medvirkning og innspill i planprosesser",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bfdf025d-fd06-4d11-9420-3096ea3a3b80",
+   "skjemanavn": "Innspill til kommuneplanen og/ eller omstillingsprosessen",
+   "url": "https://dialog.namsskogan.kommune.no/dialogue/NKO-18",
+   "kommune": "NAMSSKOGAN KOMMUNE",
+   "klynge": "k:horingssvar",
+   "regel": "klynge:k:horingssvar",
+   "tildelt": [
+    {
+     "id": "pbl-medvirkning",
+     "tittel": "Medvirkning og innspill i planprosesser",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f1ee5344-cb75-4150-a09b-dfba327c60d8",
+   "skjemanavn": "Fråsegn til høyring",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0045/Frsegn_til_hyring",
+   "kommune": "ÅLESUND KOMMUNE",
+   "klynge": "k:horingssvar",
+   "regel": "klynge:k:horingssvar",
+   "tildelt": [
+    {
+     "id": "pbl-medvirkning",
+     "tittel": "Medvirkning og innspill i planprosesser",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c9aad7d3-0cc9-457e-bc0a-f87638e44db8",
+   "skjemanavn": "Igangsettingstillatelse - søknad",
+   "url": "https://skjema.no/hitra/705151",
+   "kommune": "HITRA KOMMUNE",
+   "klynge": "k:igangsettingstillatelse",
+   "regel": "klynge:k:igangsettingstillatelse",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "1e219b9c-d1da-40d0-90dd-68bccadc86d4",
+   "skjemanavn": "Kartbestilling",
+   "url": "https://skjema.no/loppa/705404",
+   "kommune": "LOPPA KOMMUNE",
+   "klynge": "k:kartbestilling",
+   "regel": "klynge:k:kartbestilling",
+   "tildelt": [
+    {
+     "id": "matr-eiendomsinfo",
+     "tittel": "Innsyn i matrikkel og eiendomsinformasjon",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "256e42fa-4cfe-48a9-8ccf-6ae4a890cc97",
+   "skjemanavn": "Meldeskjema for kjøletårn og luftskrubbar",
+   "url": "https://skjema.haram.kommune.no/skjema/HAR0337/Meldeskjema_for_kjletrn_og_luftskrubbar",
+   "kommune": "HARAM KOMMUNE",
+   "klynge": "k:kjoletarn",
+   "regel": "klynge:k:kjoletarn",
+   "tildelt": [
+    {
+     "id": "mhv-kjoletarn",
+     "tittel": "Melding om kjøletårn og luftskrubbere",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "a8567698-0d2f-4e96-8435-c434be0f36c6",
+   "skjemanavn": "Klage på bomiljø",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5718&externalId=5059&languageCode=nb",
+   "kommune": "ORKLAND KOMMUNE",
+   "klynge": "k:klage-forhold",
+   "regel": "klynge:k:klage-forhold",
+   "tildelt": [
+    {
+     "id": "mhv-klage",
+     "tittel": "Klage på helseskadelige miljøforhold",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d2b83469-d6cc-4ae3-bdbb-78f07bc0f260",
+   "skjemanavn": "Erklæring om arealoverføring",
+   "url": "https://www.kartverket.no/eiendom/skjema/erklaring-om-arealoverforing",
+   "kommune": "HOLE KOMMUNE",
+   "klynge": "k:matrikkel-arealoverforing",
+   "regel": "klynge:k:matrikkel-arealoverforing",
+   "tildelt": [
+    {
+     "id": "matr-arealoverforing",
+     "tittel": "Arealoverføring",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "35a3c65f-1604-4aff-9c59-cce91945d3d3",
+   "skjemanavn": "Deling av grunneigedom (KF-415)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=1381&externalId=4034&languageCode=nn",
+   "kommune": "TOKKE KOMMUNE",
+   "klynge": "k:matrikkel-deling",
+   "regel": "klynge:k:matrikkel-deling",
+   "tildelt": [
+    {
+     "id": "matr-deling",
+     "tittel": "Deling eller oppretting av grunneiendom",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f2f4edbf-99ea-4b31-b72c-002655310190",
+   "skjemanavn": "Grensejustering",
+   "url": "https://skjema.tydal.kommune.no/skjema/TYD069/Grensejustering",
+   "kommune": "TYDAL KOMMUNE",
+   "klynge": "k:matrikkel-grensejustering",
+   "regel": "klynge:k:matrikkel-grensejustering",
+   "tildelt": [
+    {
+     "id": "matr-grensejustering",
+     "tittel": "Grensejustering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d6623c79-62f4-4d3d-b8ce-cec5d804112f",
+   "skjemanavn": "Grunneiendommen uten deling / grensepåvisning etter målebrev (KF-282)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=751&externalId=5512&languageCode=nb",
+   "kommune": "DIELDDANUORI SUOHKAN - TJELDSUND KOMMUNE",
+   "klynge": "k:matrikkel-klarlegging-grense",
+   "regel": "klynge:k:matrikkel-klarlegging-grense",
+   "tildelt": [
+    {
+     "id": "matr-klarlegging",
+     "tittel": "Klarlegging av eksisterende grense",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "7a24f763-1cdd-4987-9e08-8b3c5f4effe4",
+   "skjemanavn": "Krav om retting av feil og mangler i matrikkelen",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=4714&externalid=5061",
+   "kommune": "RINDAL KOMMUNE",
+   "klynge": "k:matrikkel-retting",
+   "regel": "klynge:k:matrikkel-retting",
+   "tildelt": [
+    {
+     "id": "matr-retting",
+     "tittel": "Retting av matrikkelen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "4492d929-1533-4243-a47e-37ace855dbb2",
+   "skjemanavn": "Tinglyste matrikkeleiningar - krav om samanslåing",
+   "url": "https://dialog.vik.kommune.no/dialogue/VKO-33",
+   "kommune": "VIK KOMMUNE",
+   "klynge": "k:matrikkel-sammenslaing",
+   "regel": "klynge:k:matrikkel-sammenslaing",
+   "tildelt": [
+    {
+     "id": "matr-sammenslaing",
+     "tittel": "Sammenslåing av matrikkelenheter",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "279033b2-fdb6-4cb5-a798-64d91a171696",
+   "skjemanavn": "Meldeskjema for campingplassar etter forskrift om miljøretta helsevern",
+   "url": "https://dialog.ullensvang.kommune.no/dialogue/UVK-30",
+   "kommune": "ULLENSVANG KOMMUNE",
+   "klynge": "k:meldepliktig-virksomhet-mhv",
+   "regel": "klynge:k:meldepliktig-virksomhet-mhv",
+   "tildelt": [
+    {
+     "id": "mhv-meldeplikt",
+     "tittel": "Melding om virksomhet som kan påvirke helsen",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "306fbd76-de3e-4c91-8a93-aa4876007583",
+   "skjemanavn": "Kvittering for nabovarsel",
+   "url": "https://www.sorfold.kommune.no/download/18.3b84deaf195b24645313367b/1743598893197/Kvittering+for+nabovarsel.pdf",
+   "kommune": "SØRFOLD KOMMUNE",
+   "klynge": "k:nabovarsel",
+   "regel": "klynge:k:nabovarsel",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "736e197e-f16b-49c4-b681-3763e3e40e56",
+   "skjemanavn": "Sanering av oljetank",
+   "url": "https://skjema.heroy.kommune.no/skjema/HER040/Sanering_av_oljetank",
+   "kommune": "HERØY KOMMUNE",
+   "klynge": "k:oljetank",
+   "regel": "klynge:k:oljetank",
+   "tildelt": [
+    {
+     "id": "oljetank",
+     "tittel": "Nedgravde oljetanker: registrering og sanering",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "f78b9de6-c908-4d99-ac6f-2eeb58875d49",
+   "skjemanavn": "Overnatting - melding til brannvesenet",
+   "url": "https://skjema.no/fitjar/702127",
+   "kommune": "FITJAR KOMMUNE",
+   "klynge": "k:overnatting-brann",
+   "regel": "klynge:k:overnatting-brann",
+   "tildelt": [
+    {
+     "id": "brann-arrangement",
+     "tittel": "Melding om store arrangement og overnatting i lokaler",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "26601276-f441-4ff6-8bf5-83ba649d6150",
+   "skjemanavn": "Parkeringstillatelse for forflytningshemmede - søknadsskjema",
+   "url": "https://dialog.sor-varanger.kommune.no/dialogue/SKO-31",
+   "kommune": "SØR-VARANGER KOMMUNE",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "klynge:k:parkering-forflytningshemmede",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "35c4b45a-51f0-46e8-8a34-b50e21e8e87d",
+   "skjemanavn": "Parkeringsbevis for rørslehemma (KF-125C)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=2869&externalId=4617&languageCode=nn",
+   "kommune": "KVINNHERAD KOMMUNE",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "klynge:k:parkering-forflytningshemmede",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "44036abe-ee45-4e22-8d3b-53605b9cecba",
+   "skjemanavn": "Parkeringsløyve for forflyttingshemma",
+   "url": "https://skjema.hareid.kommune.no/skjema/HAR020/Parkeringslyve_for_forflyttingshemma",
+   "kommune": "HAREID KOMMUNE",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "klynge:k:parkering-forflytningshemmede",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c0aa2782-3244-4d9d-873b-5b9a6645f753",
+   "skjemanavn": "HC-parkering for institusjon - søke",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5637&externalId=3301",
+   "kommune": "DRAMMEN KOMMUNE",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "klynge:k:parkering-forflytningshemmede",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "ee4a608b-cf3e-4e64-9d67-0675b2027605",
+   "skjemanavn": "Parkeringstillatelse for forflytningshemmede - Søknad",
+   "url": "https://dialog.nordreisa.kommune.no/dialogue/NOK-84",
+   "kommune": "NORDREISA KOMMUNE",
+   "klynge": "k:parkering-forflytningshemmede",
+   "regel": "klynge:k:parkering-forflytningshemmede",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "58c57085-8c88-4413-bdfc-edd1a7214a8d",
+   "skjemanavn": "Parkering – klage på gebyr, kontrollsanksjon eller borttauing",
+   "url": "https://skjema.no/frogn/700380",
+   "kommune": "FROGN KOMMUNE",
+   "klynge": "k:parkeringsgebyr-klage",
+   "regel": "klynge:k:parkeringsgebyr-klage",
+   "tildelt": [
+    {
+     "id": "park-gebyrklage",
+     "tittel": "Klage på parkeringsgebyr",
+     "pliktart": "kompetanse"
+    }
+   ]
+  },
+  {
+   "id": "dcb1bb5f-8f3a-4dea-a12d-61a7d1728c71",
+   "skjemanavn": "Melding om plassering av enkelt byggetiltak etter ferdigstillelse",
+   "url": "https://skjema.no/flesberg/705188",
+   "kommune": "FLESBERG KOMMUNE",
+   "klynge": "k:plassering-ferdigstilt-tiltak",
+   "regel": "klynge:k:plassering-ferdigstilt-tiltak",
+   "tildelt": [
+    {
+     "id": "pbl-uten-ansvarsrett",
+     "tittel": "Tillatelse til tiltak uten ansvarsrett",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "b76cec0a-f6f3-4df6-8539-e2da0528622e",
+   "skjemanavn": "Endre reguleringsplan ved forenkla prosess",
+   "url": "https://dialog.sykkylven.kommune.no/dialogue/SYK-76",
+   "kommune": "SYKKYLVEN KOMMUNE",
+   "klynge": "k:reguleringsplan-oppstart",
+   "regel": "klynge:k:reguleringsplan-oppstart",
+   "tildelt": [
+    {
+     "id": "pbl-privat-plan",
+     "tittel": "Privat forslag til reguleringsplan (planinitiativ og oppstartsmøte)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0c200f1d-c3f1-4431-acbe-d003e9f3b441",
+   "skjemanavn": "Sluttrapport med avfallsplan - nybygg",
+   "url": "https://dialog.vik.kommune.no/dialogue/VKO-20",
+   "kommune": "VIK KOMMUNE",
+   "klynge": "k:renovasjon",
+   "regel": "klynge:k:renovasjon",
+   "tildelt": [
+    {
+     "id": "renovasjon",
+     "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "81110058-7be2-40c7-a233-c120f1058ba2",
+   "skjemanavn": "Renovasjon - søknad om fritak",
+   "url": "https://skjema.farsund.kommune.no/skjema/FKO004/Renovasjon__sknad_om_fritak",
+   "kommune": "FARSUND KOMMUNE",
+   "klynge": "k:renovasjon",
+   "regel": "klynge:k:renovasjon",
+   "tildelt": [
+    {
+     "id": "renovasjon",
+     "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "14a5861b-0f88-4dc9-a66e-dacce9abf87d",
+   "skjemanavn": "Miljøsanering ved bygging og riving",
+   "url": "https://www.overhalla.kommune.no/download/18.33a2660519545e0ea91571f/1740649198875/MiljoSaneringsBeskrivelse%202010-02%20-%202%20sider%20-%20faner%20-%20skrivbar.xls",
+   "kommune": "OVERHALLA KOMMUNE",
+   "klynge": "k:riving",
+   "regel": "klynge:k:riving",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "42847309-4e57-463a-88ab-44f2f1964f0a",
+   "skjemanavn": "Søknad om seksjonering",
+   "url": "https://www.regjeringen.no/contentassets/88d05e37b90c4d478457b6a99ec8e247/soknad-om-seksjonering.pdf",
+   "kommune": "AURE KOMMUNE",
+   "klynge": "k:seksjonering",
+   "regel": "klynge:k:seksjonering",
+   "tildelt": [
+    {
+     "id": "seksjonering",
+     "tittel": "Seksjonering og reseksjonering",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bb79ca95-0ae7-44e1-aa75-8dcb1ba3e2c8",
+   "skjemanavn": "Melding om forsøpling/forureining/skadedyr",
+   "url": "https://skjema.bjornafjorden.kommune.no/skjema/BFK0358/Melding_om_forureiningforspling",
+   "kommune": "BJØRNAFJORDEN KOMMUNE",
+   "klynge": "k:skadedyr",
+   "regel": "klynge:k:skadedyr",
+   "tildelt": [
+    {
+     "id": "mhv-klage",
+     "tittel": "Klage på helseskadelige miljøforhold",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "7fad19ce-072a-43a9-a560-f784ce601085",
+   "skjemanavn": "Miljørettet helsevern - Melding om forhold ved barnehagen som kan ha negativ helseinnvirkning",
+   "url": "https://dialog.nannestad.kommune.no/dialogue/NKO-12",
+   "kommune": "NANNESTAD KOMMUNE",
+   "klynge": "k:skole-barnehage-godkjenning-miljo",
+   "regel": "klynge:k:skole-barnehage-godkjenning-miljo",
+   "tildelt": [
+    {
+     "id": "mhv-skole-bhg",
+     "tittel": "Godkjenning av skoler og barnehager (helse og miljø)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "37403c99-c209-408a-812f-d8f9723d59ef",
+   "skjemanavn": "Årsrapport for slamtømming av avløpsanlegg med eigen tømmeavtale",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0048/rsrapport_for_slamtmming_av_avlpsanlegg_med_egen_tmmeavtale",
+   "kommune": "ÅLESUND KOMMUNE",
+   "klynge": "k:slamtomming",
+   "regel": "klynge:k:slamtomming",
+   "tildelt": [
+    {
+     "id": "avl-slam",
+     "tittel": "Tømming av slamavskillere (slamtømming)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "e88b4804-5090-4f77-b065-8b19b8d13a11",
+   "skjemanavn": "Melding om større arrangement",
+   "url": "https://dialog.amot.kommune.no/dialogue/AMK-21",
+   "kommune": "ÅMOT KOMMUNE",
+   "klynge": "k:store-arrangement-brann",
+   "regel": "klynge:k:store-arrangement-brann",
+   "tildelt": [
+    {
+     "id": "brann-arrangement",
+     "tittel": "Melding om store arrangement og overnatting i lokaler",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "4ed2977d-6029-43ea-a941-9207c15e23cb",
+   "skjemanavn": "Bygg- og anleggsvirksomhet- melding om overskridelse av støygrenser",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK061/Bygg_og_anleggsvirksomhet_melding_om_overskridelse_av_stygrenser",
+   "kommune": "BÆRUM KOMMUNE",
+   "klynge": "k:stoy-anlegg",
+   "regel": "klynge:k:stoy-anlegg",
+   "tildelt": [
+    {
+     "id": "mhv-stoy",
+     "tittel": "Vurdering av støy fra bygge- og anleggsvirksomhet",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "aa6c0888-5772-453c-8920-0748001f3a70",
+   "skjemanavn": "Kontrollskjema - Øksnes Havnevesen KF",
+   "url": "https://dialog.oksnes.kommune.no/dialogue/OKS-49",
+   "kommune": "ØKSNES KOMMUNE",
+   "klynge": "k:tiltak-i-sjo",
+   "regel": "klynge:k:tiltak-i-sjo",
+   "tildelt": [
+    {
+     "id": "havn-tiltak",
+     "tittel": "Tillatelse til tiltak i sjø",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d62f55a2-8d51-4ca7-baf1-c0f158aaa7e1",
+   "skjemanavn": "Søknad om tillatelse til tiltak uten ansvarsrett",
+   "url": "https://www.dibk.no/globalassets/blanketter_utfyllbare/alle-blanketter/5153-soknad-om-tillatelse-til-tiltak-uten-ansvarsrett-2020.pdf",
+   "kommune": "AURE KOMMUNE",
+   "klynge": "k:tiltak-uten-ansvarsrett",
+   "regel": "klynge:k:tiltak-uten-ansvarsrett",
+   "tildelt": [
+    {
+     "id": "pbl-uten-ansvarsrett",
+     "tittel": "Tillatelse til tiltak uten ansvarsrett",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "d16a70b9-39da-4b72-8e6c-43713a564e27",
+   "skjemanavn": "Melding om mogleg ulovleg byggetiltak",
+   "url": "https://aurland.kommune.no/artikkel/f320d453-5a15-4287-a1db-d1d6c35080c5",
+   "kommune": "AURLAND KOMMUNE",
+   "klynge": "k:ulovlig-tiltak-tips",
+   "regel": "klynge:k:ulovlig-tiltak-tips",
+   "tildelt": [
+    {
+     "id": "pbl-ulovlighet",
+     "tittel": "Oppfølging av ulovlige byggetiltak",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "8170c584-8575-435c-a696-0aa4b787eb33",
+   "skjemanavn": "Trykk her for å søkje om ferdigmelding for olje- og feittutskiljar.",
+   "url": "https://multiform.kf.no/cng/IKTNH/FerdigmeldOljeFettUtskiller_AL",
+   "kommune": "ALVER KOMMUNE",
+   "klynge": "k:utslipp-oljeholdig",
+   "regel": "klynge:k:utslipp-oljeholdig",
+   "tildelt": [
+    {
+     "id": "avl-oljeholdig",
+     "tittel": "Utslipp av oljeholdig avløpsvann og påslipp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "162a5d18-dcf2-41bf-afa0-6e7688bac0c5",
+   "skjemanavn": "Sanitæranlegg - avløp / utslipp spredt bebyggelse (KF-363)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=1221&externalId=5516&languageCode=nb",
+   "kommune": "GRATANGEN KOMMUNE",
+   "klynge": "k:utslippstillatelse-avlop",
+   "regel": "klynge:k:utslippstillatelse-avlop",
+   "tildelt": [
+    {
+     "id": "avl-utslipp",
+     "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "21227227-b6b4-4ac4-b523-d97150e5433f",
+   "skjemanavn": "Utslippstillatelse - søknad",
+   "url": "https://dialog.gjerdrum.kommune.no/dialogue/GKO-29",
+   "kommune": "GJERDRUM KOMMUNE",
+   "klynge": "k:utslippstillatelse-avlop",
+   "regel": "klynge:k:utslippstillatelse-avlop",
+   "tildelt": [
+    {
+     "id": "avl-utslipp",
+     "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "452312df-5abb-4366-a5b1-8ec7fd0b68c7",
+   "skjemanavn": "VA - Søknad om utslepp og påslepp av oljehaldig avløpsvatn",
+   "url": "https://dialog.ullensvang.kommune.no/dialogue/UVK-74",
+   "kommune": "ULLENSVANG KOMMUNE",
+   "klynge": "k:utslippstillatelse-avlop",
+   "regel": "klynge:k:utslippstillatelse-avlop",
+   "tildelt": [
+    {
+     "id": "avl-utslipp",
+     "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "064ce7fb-b100-4f40-8692-f97737f5d701",
+   "skjemanavn": "Vann-/avløpsledning - frakobling",
+   "url": "https://skjema.no/hitra/705407",
+   "kommune": "HITRA KOMMUNE",
+   "klynge": "k:va-tilknytning",
+   "regel": "klynge:k:va-tilknytning",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "7d0d575a-d63b-4c01-b643-9cfbeb03ef51",
+   "skjemanavn": "Vann-/avløpsanlegg - nytt abonnement/melding om endring",
+   "url": "https://skjema.no/tinn/705401",
+   "kommune": "TINN KOMMUNE",
+   "klynge": "k:va-tilknytning",
+   "regel": "klynge:k:va-tilknytning",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c6f588f2-aab1-47d9-8825-0571a849da05",
+   "skjemanavn": "Søknad om tilknyttning til vatn og/eller avløp - meldingsskjema for endringar på eksisterande tilknytningar",
+   "url": "https://dialog.vanylven.kommune.no/dialogue/VKO-39",
+   "kommune": "VANYLVEN KOMMUNE",
+   "klynge": "k:va-tilknytning",
+   "regel": "klynge:k:va-tilknytning",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "de3d8e25-40db-4437-a805-c669a534ba17",
+   "skjemanavn": "Søknad om sanitærabonnement/melding om endring",
+   "url": "https://dialog.engerdal.kommune.no/dialogue/ENK-34",
+   "kommune": "ENGERDAL KOMMUNE",
+   "klynge": "k:va-tilknytning",
+   "regel": "klynge:k:va-tilknytning",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "de665245-5c77-4507-bae4-959c1ef9d7bb",
+   "skjemanavn": "Tilskotsordning oppgradering private avløpsanlegg",
+   "url": "https://skjema.no/klepp/Oppgraderingsavlopsanlegg",
+   "kommune": "KLEPP KOMMUNE",
+   "klynge": "k:va-tilknytning",
+   "regel": "klynge:k:va-tilknytning",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "16c6cd3b-c2c4-4d4c-86c7-79ea36448cf0",
+   "skjemanavn": "Vannmålerbestilling - for rørleggere",
+   "url": "https://skjema.jevnaker.kommune.no/skjema/JEV0137/Vannmlerbestilling__for_rrleggere",
+   "kommune": "JEVNAKER KOMMUNE",
+   "klynge": "k:vannmaler",
+   "regel": "klynge:k:vannmaler",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "18946932-84be-417d-b2b2-a72991900fca",
+   "skjemanavn": "Installasjon av vassmålar",
+   "url": "https://dialog.stryn.kommune.no/dialogue/SKO-39",
+   "kommune": "STRYN KOMMUNE",
+   "klynge": "k:vannmaler",
+   "regel": "klynge:k:vannmaler",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "bb2a53f2-2170-47df-9b5f-26a8c05e522a",
+   "skjemanavn": "Vannmåler - registrering",
+   "url": "https://skjema.no/noreuvdal/705409",
+   "kommune": "NORE OG UVDAL KOMMUNE",
+   "klynge": "k:vannmaler",
+   "regel": "klynge:k:vannmaler",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "5846bbb4-4a1c-4910-a6a1-e42ccbfe684a",
+   "skjemanavn": "Avstandserklæring",
+   "url": "https://www.ringsaker.kommune.no/download/18.6ca3585b19980e967c035074/1758798067549/Avstandserklaring.pdf",
+   "kommune": "RINGSAKER KOMMUNE",
+   "klynge": "t:avstandserklaering",
+   "regel": "klynge:t:avstandserklaering",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "71bcad4a-6aeb-4e95-90be-e85766324442",
+   "skjemanavn": "Avstandserklæring/nabosamtykke",
+   "url": "https://dialog.laerdal.kommune.no/dialogue/LKO-15",
+   "kommune": "LÆRDAL KOMMUNE",
+   "klynge": "t:avstandserklaering-nabosamtykke",
+   "regel": "klynge:t:avstandserklaering-nabosamtykke",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2315b7db-413e-4b14-b5dc-b3c31660c905",
+   "skjemanavn": "Si din mening - plansaker",
+   "url": "https://dialog.lindesnes.kommune.no/dialogue/LIK-3",
+   "kommune": "LINDESNES KOMMUNE",
+   "klynge": "t:din-mening-plansake-si",
+   "regel": "klynge:t:din-mening-plansake-si",
+   "tildelt": [
+    {
+     "id": "pbl-medvirkning",
+     "tittel": "Medvirkning og innspill i planprosesser",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "c65e5bb5-b1f8-4e43-b5cb-214dc43ef456",
+   "skjemanavn": "Registrering av nye og eksisterande fettutskiljarar",
+   "url": "https://multiform.kf.no/cng/IKTNH/RegistreringFettutskillere_MA",
+   "kommune": "MASFJORDEN KOMMUNE",
+   "klynge": "t:eksisterande-fettutskiljara-nye",
+   "regel": "klynge:t:eksisterande-fettutskiljara-nye",
+   "tildelt": [
+    {
+     "id": "avl-oljeholdig",
+     "tittel": "Utslipp av oljeholdig avløpsvann og påslipp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f1d9b171-e33e-4c8d-a89a-b00115ddf260",
+   "skjemanavn": "Melding om oppstart / ferdigstillelse av tiltak (KF-417)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=1469&externalId=1867&languageCode=nb",
+   "kommune": "BØ KOMMUNE",
+   "klynge": "t:ferdigstillelse-oppstart-tiltak",
+   "regel": "klynge:t:ferdigstillelse-oppstart-tiltak",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "4b4ddb15-98c7-4690-82ae-8292f3d07487",
+   "skjemanavn": "Komplettering ved mangelfull søknad",
+   "url": "https://skjema.haram.kommune.no/skjema/HAR0193/Komplettering_ved_mangelfull_sknad",
+   "kommune": "HARAM KOMMUNE",
+   "klynge": "t:komplettering-mangelfull",
+   "regel": "klynge:t:komplettering-mangelfull",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "f53434b4-a4d3-41a9-9daf-0a032d1788c7",
+   "skjemanavn": "Kontrollerklæring med sluttrapport",
+   "url": "https://dibk.no/globalassets/blanketter_utfyllbare/alle-blanketter/5149-kontrollerklaring-med-sluttrapport.pdf",
+   "kommune": "PORSANGER KOMMUNE",
+   "klynge": "t:kontrollerklaering-sluttrapport",
+   "regel": "klynge:t:kontrollerklaering-sluttrapport",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0faf851c-47ad-4df1-a6cd-fb0652116fc5",
+   "skjemanavn": "Kontrollskjema for tilbakestrøymingsvern VK4",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0038/Kontrollskjema_for_tilbakestrmningsbeskyttelse_VK4",
+   "kommune": "ÅLESUND KOMMUNE",
+   "klynge": "t:kontrollskjema-tilbakestroymingsvern-vk4",
+   "regel": "klynge:t:kontrollskjema-tilbakestroymingsvern-vk4",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "75a68760-b0cd-401c-90a8-b4a94fc3afd2",
+   "skjemanavn": "Matrikkelskjema",
+   "url": "https://dialog.laerdal.kommune.no/dialogue/LKO-16",
+   "kommune": "LÆRDAL KOMMUNE",
+   "klynge": "t:matrikkelskjema",
+   "regel": "klynge:t:matrikkelskjema",
+   "tildelt": [
+    {
+     "id": "matr-deling",
+     "tittel": "Deling eller oppretting av grunneiendom",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "4c4ec55a-d4b2-49f5-95b3-4ea4b59f440f",
+   "skjemanavn": "Naboerklæring",
+   "url": "https://www.storfjord.kommune.no/getfile.php/4289743.1229.bw7tnzu7iptsnb/Naboerkl%C3%A6ring.docx",
+   "kommune": "STORFJORD KOMMUNE",
+   "klynge": "t:naboerklaering",
+   "regel": "klynge:t:naboerklaering",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "2aaf4b77-71a2-4714-9750-0b3cae947adc",
+   "skjemanavn": "Nabosamtykke",
+   "url": "https://www.gildeskal.kommune.no/download/18.3b84deaf195b246453121b49/1743080874806/Nabosamtykke%202015.pdf",
+   "kommune": "GILDESKÅL KOMMUNE",
+   "klynge": "t:nabosamtykke",
+   "regel": "klynge:t:nabosamtykke",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "7f7adf89-54fa-44e4-b431-b1714c8b3eeb",
+   "skjemanavn": "Bestilling av oppstartsmøte",
+   "url": "https://dialog.sandnes.kommune.no/dialogue/SAK-28",
+   "kommune": "SANDNES KOMMUNE",
+   "klynge": "t:oppstartsmote",
+   "regel": "klynge:t:oppstartsmote",
+   "tildelt": [
+    {
+     "id": "pbl-privat-plan",
+     "tittel": "Privat forslag til reguleringsplan (planinitiativ og oppstartsmøte)",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "3fc15f08-3190-4a90-a659-a4b9fe7f48c6",
+   "skjemanavn": "Melding om tilbakestrøymingsvern",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0040/Melding_om_tilbakestrmningsbeskyttelse",
+   "kommune": "ÅLESUND KOMMUNE",
+   "klynge": "t:tilbakestroymingsvern",
+   "regel": "klynge:t:tilbakestroymingsvern",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "0106cfd8-3bd5-4152-a1e6-d0352e3bd0ab",
+   "skjemanavn": "Registrering av vannabonnenter (KF-463)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=2601&externalId=5622&languageCode=nb",
+   "kommune": "PORSANGER KOMMUNE",
+   "klynge": "t:vannabonnente",
+   "regel": "klynge:t:vannabonnente",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  },
+  {
+   "id": "3a48c086-1b6c-41cd-beaa-e03c278ddbb7",
+   "skjemanavn": "Vannavstengning - bestilling (KF-470)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=2801&externalId=5516&languageCode=nb",
+   "kommune": "GRATANGEN KOMMUNE",
+   "klynge": "t:vannavstengning",
+   "regel": "klynge:t:vannavstengning",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "pliktart": "plikt"
+    }
+   ]
+  }
+ ]
+}

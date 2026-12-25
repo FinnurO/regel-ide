@@ -1,0 +1,1096 @@
+{
+ "agent": "c1",
+ "vurderinger": [
+  {
+   "id": "02d64c54-39e8-487b-b6dd-72c7937b497b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Felles søknad om serverings- og/eller skjenkeløyve; skjemaet dekker begge bevillingene.",
+   "hentet_side": false
+  },
+  {
+   "id": "02f62e32-e63c-4d0e-9bf3-6ba67af6af1e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Søknad om parkeringsbevis for forflytningshemmede er nøyaktig målets tjeneste.",
+   "hentet_side": false
+  },
+  {
+   "id": "03aa2b74-381f-449c-a635-acf4e1ce8899",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Bestilling av vigsel hos kommunen er borgerlig vigsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "045e2207-9e07-48f6-ae69-f537ff75486b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Søknad om serveringsbevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "060ebe33-24b9-4eec-ad82-6a37896da16d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-enkelt",
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Skjemaet gjelder både skjenkebevilling for en enkelt anledning og ambulerende bevilling, og begge mål er tildelt.",
+   "hentet_side": false
+  },
+  {
+   "id": "0ac62363-353c-4c9c-a4d1-4d5e1833c018",
+   "svar": "riktig",
+   "riktig_mal": [
+    "eskatt-klage"
+   ],
+   "begrunnelse": "Klage på eiendomsskattetakst er målets tjeneste, selv om skjemaet er felles for Lillesand og Birkenes.",
+   "hentet_side": false
+  },
+  {
+   "id": "0f8cf75d-9dd0-4afa-913b-65f004c6f394",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-felling-traer"
+   ],
+   "begrunnelse": "Søknad om felling av tre på kommunal grunn passer tilleggstypen.",
+   "hentet_side": false
+  },
+  {
+   "id": "116391ab-df58-42db-b320-1a7d06b12bac",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-voksne"
+   ],
+   "begrunnelse": "Skjema for grunnskole/forberedende opplæring for voksne.",
+   "hentet_side": false
+  },
+  {
+   "id": "141b81a9-1f69-4f6f-95c7-1e39084f242c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "KF-123 er felles søknad om serverings- og/eller skjenkebevilling; begge mål er riktige.",
+   "hentet_side": false
+  },
+  {
+   "id": "1be39405-374f-4b36-b5c6-365bf5859977",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Ambulerende bevilling for lukket (sluttet) selskap.",
+   "hentet_side": false
+  },
+  {
+   "id": "1bf34a2e-9809-47ad-8702-3117f2b6cc93",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-ambulerende"
+   ],
+   "begrunnelse": "Ambulerende bevilling for lukket (sluttet) selskap.",
+   "hentet_side": false
+  },
+  {
+   "id": "1f056a6d-7b9a-4095-8caf-6eb6f212906d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-skole-bhg"
+   ],
+   "begrunnelse": "Melding/søknad om godkjenning av barnehager, skoler og SFO etter forskrift om miljørettet helsevern.",
+   "hentet_side": false
+  },
+  {
+   "id": "2058644e-02d3-411e-85cb-708c5ff14a0f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "veg-graving"
+   ],
+   "begrunnelse": "Plan for varsling og sikring av vegarbeid kreves som vedlegg ved graving i kommunal veg. Siden kunne ikke leses (tom). Finnes en egen master for godkjenning av arbeidsvarsling (skiltforskriften), bør den legges til.",
+   "hentet_side": true
+  },
+  {
+   "id": "210a7170-1cba-49f2-9f42-3f4d9b30c6b7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "motorferdsel"
+   ],
+   "begrunnelse": "Leiekjøring med snøskuter krever løyve etter nasjonal forskrift om motorferdsel i utmark § 5, som er i målets hjemmel.",
+   "hentet_side": false
+  },
+  {
+   "id": "219d39dc-7b98-4740-bb7c-96b76467fe36",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Søknad om parkeringstillatelse for forflytningshemmede.",
+   "hentet_side": false
+  },
+  {
+   "id": "2944096b-5dcb-4dc3-b36b-f8489c7ec07c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-retting"
+   ],
+   "begrunnelse": "Krav om retting av matrikkelen etter matrikkellova § 26.",
+   "hentet_side": false
+  },
+  {
+   "id": "2966fbde-a5d9-4f9f-95da-c1fa6259beb0",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-kulturskole"
+   ],
+   "begrunnelse": "Opptak, fornying og utmelding i kulturskolen.",
+   "hentet_side": false
+  },
+  {
+   "id": "2968f22f-4e6a-41af-a144-ea87cab51f66",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-frivillighet"
+   ],
+   "begrunnelse": "Registrering i kommunens foreningsregister passer tilleggstypen for frivillighetsregister.",
+   "hentet_side": false
+  },
+  {
+   "id": "296a04ee-e90d-4915-ac0a-ef1f681b1e19",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-langtid"
+   ],
+   "begrunnelse": "Fradrag for boutgifter regnes inn i egenbetalingen for langtidsopphold (egenandelsforskriften); samme sak som langtidsplassen.",
+   "hentet_side": false
+  },
+  {
+   "id": "29792c2f-ff9b-464d-8564-ace7aa0c1cd9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-permisjon"
+   ],
+   "begrunnelse": "Søknad om fri fra undervisning er permisjon etter opplæringslova.",
+   "hentet_side": false
+  },
+  {
+   "id": "29f91a92-daeb-42a8-8227-3966c3c233af",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Registrering av vannmåler er en melding i abonnementsforholdet for kommunalt vann.",
+   "hentet_side": false
+  },
+  {
+   "id": "2a759c56-01a9-40f3-922f-f1ce8398e076",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-bal"
+   ],
+   "begrunnelse": "Melding om bålbrenning.",
+   "hentet_side": false
+  },
+  {
+   "id": "34f0f7a0-1756-486a-a07d-437373d0da8d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-voksne"
+   ],
+   "begrunnelse": "Søknad om grunnskoleopplæring for voksne.",
+   "hentet_side": false
+  },
+  {
+   "id": "361c2dde-8398-4a6b-8979-fe82ac9b812d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-rekruttering"
+   ],
+   "begrunnelse": "Kommunalt reisestipend for studenter fra kommunen er et distriktsstipend som passer rekrutterings- og bosettingsstipend. Siden viste ikke vilkårene (innlogging).",
+   "hentet_side": true
+  },
+  {
+   "id": "3744c950-7966-45aa-b9b0-7a28f8efb849",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-omsorgsstonad"
+   ],
+   "begrunnelse": "Søknad om omsorgsstønad.",
+   "hentet_side": false
+  },
+  {
+   "id": "427b2d21-d9ca-4807-8a26-32c0671206d6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-utleie-bosetting"
+   ],
+   "begrunnelse": "Innmelding av private boliger som kan leies ut til bosetting av flyktninger passer tilleggstypen.",
+   "hentet_side": false
+  },
+  {
+   "id": "42d985c6-4e18-4d9f-a956-e4b128c50668",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Henvendelse om borgerlig vigsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "44be602c-1879-418f-9ad3-c788ea65fd2c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-hjemmesykepleie",
+    "ho-praktisk-bistand"
+   ],
+   "begrunnelse": "Generell søknad om helse- og omsorgstjenester; både hjemmesykepleie og praktisk bistand søkes med den. Andre mastere (avlastning, langtid m.m.) mangler. Siden kunne ikke leses.",
+   "hentet_side": true
+  },
+  {
+   "id": "4714b4e5-9675-4495-9b4f-f8a5e796d8af",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-stottekontakt"
+   ],
+   "begrunnelse": "Skjemaet melder behov for støttekontakt for mottakeren, ikke rekruttering av støttekontakter.",
+   "hentet_side": false
+  },
+  {
+   "id": "48b57538-e380-40fd-b7fa-63e769e443a5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-redusert-betaling"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling (samme KF-veiviser 5139 som gjelder barnehage og SFO). Barnehagemålet er riktig; SFO-målet skole-sfo-betaling mangler.",
+   "hentet_side": false
+  },
+  {
+   "id": "48d0bac9-cc2b-4c20-b16c-97514a7ab53a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Søknad om ferdigattest er avsluttende handling i samme byggesak som tillatelsen. Finnes en egen master for ferdigattest (pbl § 21-10), bør den foretrekkes.",
+   "hentet_side": false
+  },
+  {
+   "id": "4b59166b-1d5a-4da1-9a1a-f71bb6d16d9f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-arrangement"
+   ],
+   "begrunnelse": "Rapportering og utbetalingsanmodning etter tildelt arrangementstilskudd er handling i samme tilskuddssak.",
+   "hentet_side": false
+  },
+  {
+   "id": "4cb07d65-2208-4e31-9690-9aa76eae2c54",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-arrangement"
+   ],
+   "begrunnelse": "Melding om store arrangementer til brannvesenet.",
+   "hentet_side": false
+  },
+  {
+   "id": "4dcd4ab4-c38e-4f7f-8f78-61433785d8e3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "avl-utslipp"
+   ],
+   "begrunnelse": "Ferdigmelding om utbedret avløpsanlegg er melding i utslippssaken etter forurensningsforskriften kap. 12.",
+   "hentet_side": false
+  },
+  {
+   "id": "4dedb0ae-3690-49f0-b1d4-69ac8776a3e6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-arrangement"
+   ],
+   "begrunnelse": "Søknad om arrangementstilskudd/underskuddsgaranti.",
+   "hentet_side": false
+  },
+  {
+   "id": "4ed2977d-6029-43ea-a941-9207c15e23cb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-stoy"
+   ],
+   "begrunnelse": "Melding om overskridelse av støygrenser fra bygg- og anleggsvirksomhet.",
+   "hentet_side": false
+  },
+  {
+   "id": "5336c9bd-57c6-43d7-99f5-300200f7fbb2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-tilsyn"
+   ],
+   "begrunnelse": "Egenvurderingsskjema for barnehager er et vanlig verktøy i kommunens tilsyn som barnehagemyndighet. Siden kunne ikke leses (Acos, tom).",
+   "hentet_side": true
+  },
+  {
+   "id": "54b8f3d7-df22-4544-8fd9-c0a13838d50a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leie av skolebygg passer tilleggstypen leie av kommunale lokaler.",
+   "hentet_side": false
+  },
+  {
+   "id": "56a328fd-0495-4b7c-8dec-b9a88d244172",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-skyss"
+   ],
+   "begrunnelse": "Barn har ingen lovfestet rett til skyss til vanlig barnehage; den eneste kommunale skyssplikten er ved spesialpedagogisk hjelp (bhl § 36). Siden kunne ikke leses.",
+   "hentet_side": true
+  },
+  {
+   "id": "581aaef0-c8be-4a57-a5cb-8e7854884acd",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Fornyelse av salgsbevilling for alkohol.",
+   "hentet_side": false
+  },
+  {
+   "id": "58c76744-8074-44e2-be3e-e31e61cb4f00",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Melding om ildsted er registrering av fyringsanlegg for feiing og tilsyn.",
+   "hentet_side": false
+  },
+  {
+   "id": "5a523de6-25a5-44fa-a667-f9a9c169393a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-forhandskonferanse"
+   ],
+   "begrunnelse": "Bestilling av forhåndskonferanse i byggesak (skjema.no byggesaksserien 705xxx).",
+   "hentet_side": false
+  },
+  {
+   "id": "5ccb0d09-f0ff-43c1-a624-dc50eb08a6ef",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Søknad om kulturmidler.",
+   "hentet_side": false
+  },
+  {
+   "id": "5e330752-07ee-437a-9453-1f21515eaebc",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-disp-utdanning"
+   ],
+   "begrunnelse": "Midlertidig dispensasjon fra utdanningskravet gis bare i barnehagesektoren (forskrift om pedagogisk bemanning § 3). Siden ga feilmelding.",
+   "hentet_side": true
+  },
+  {
+   "id": "5e770c5d-fc62-475a-b500-c818e8fe9a6c",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Søknad om ferdigattest er avsluttende handling i samme byggesak. Finnes en egen master for ferdigattest, bør den foretrekkes.",
+   "hentet_side": false
+  },
+  {
+   "id": "5f63e0bb-4bf7-4e1f-be47-02a839050cc2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-skolestart"
+   ],
+   "begrunnelse": "Utsatt eller fremskutt skolestart.",
+   "hentet_side": false
+  },
+  {
+   "id": "654e9942-5cd5-4cd8-986a-0ac3d7e7505d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Registrering av fyringsanlegg.",
+   "hentet_side": false
+  },
+  {
+   "id": "65e9f725-8476-4a70-ae43-9d1ee5276a53",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-disp-utdanning"
+   ],
+   "begrunnelse": "Barnehage: søknad om dispensasjon fra utdanningskravet.",
+   "hentet_side": false
+  },
+  {
+   "id": "6620b229-bd0c-42d1-8255-999115c9c7fb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-helsestasjon"
+   ],
+   "begrunnelse": "Helseopplysningsskjema til helsestasjonen er del av helsestasjonstjenesten.",
+   "hentet_side": false
+  },
+  {
+   "id": "670c0b8a-ff98-415d-9443-c07cbcbf78b7",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Innsending av dokumentasjon til vigsel er vedlegg i vigselssaken.",
+   "hentet_side": false
+  },
+  {
+   "id": "68bca0cd-93b8-4f00-b9a6-5c184a091a5d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "int-norsk"
+   ],
+   "begrunnelse": "Påmelding til norskkurs ved voksenopplæringssenteret er kommunens norskopplæring. Det er uklart om kurset gir rett etter integreringsloven eller er et tilleggstilbud; siden er flyttet og viste ikke vilkår.",
+   "hentet_side": true
+  },
+  {
+   "id": "6d49191a-a1de-4faf-ad80-bc525b3c32b5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Kvittering for nabovarsel er vedlegg til byggesøknaden (pbl § 21-3).",
+   "hentet_side": false
+  },
+  {
+   "id": "6d6089ff-b164-42aa-9c01-62a207286fe2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-ip"
+   ],
+   "begrunnelse": "Søknadsskjema og samtykke hos koordinerende enhet gjelder individuell plan (og koordinator). Finnes en egen master for koordinator (hol § 7-2), mangler den.",
+   "hentet_side": false
+  },
+  {
+   "id": "74f5dd6a-ae74-4133-a148-eed8c33c55e9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-frisor"
+   ],
+   "begrunnelse": "Meldeskjema for frisør-, hud- og fotpleievirksomhet.",
+   "hentet_side": false
+  },
+  {
+   "id": "7666d7b8-925f-43ba-a687-21c95850ffcc",
+   "svar": "riktig",
+   "riktig_mal": [
+    "valg"
+   ],
+   "begrunnelse": "Hjemmestemming er en form for forhåndsstemmegivning etter valgloven.",
+   "hentet_side": false
+  },
+  {
+   "id": "79cc638f-9a98-4e5e-b226-29691cbfd63d",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Sluttrapport med avfallsplan (TEK17 § 9-9) leveres i byggesaken før ferdigattest; handling i samme sak.",
+   "hentet_side": false
+  },
+  {
+   "id": "7ba7a379-3dad-4158-9455-3b2332209e7b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ledsagerbevis"
+   ],
+   "begrunnelse": "Ledsagerbevis for funksjonshemmede.",
+   "hentet_side": false
+  },
+  {
+   "id": "7c06defd-c0e4-442a-9979-881321895b47",
+   "svar": "riktig",
+   "riktig_mal": [
+    "motorferdsel"
+   ],
+   "begrunnelse": "Dispensasjon fra forbud mot motorferdsel i utmark.",
+   "hentet_side": false
+  },
+  {
+   "id": "7e978eb6-66e1-49f8-905f-94a868b31b46",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-naermiljo"
+   ],
+   "begrunnelse": "Tilskudd til lekeplass er et kommunalt nærmiljøtilskudd.",
+   "hentet_side": false
+  },
+  {
+   "id": "81471573-6fb1-41a5-9a34-58be3a0724be",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-skolemiljo"
+   ],
+   "begrunnelse": "Melding om skolemiljø utløser aktivitetsplikten.",
+   "hentet_side": false
+  },
+  {
+   "id": "843b8161-380f-4042-bf42-2ebfc81da75b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "ho-psykisk-rus"
+   ],
+   "begrunnelse": "Kontakt med et bestemt psykisk helseteam for barn og unge, ikke et generelt kontaktskjema.",
+   "hentet_side": false
+  },
+  {
+   "id": "86bcbb72-bd76-4c64-b132-0298f228121b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Bestilling av borgerlig vigsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "86dc3791-89ef-41a1-802f-5fddb5fc36fb",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Felles søknad om serverings- og/eller skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "87323e8d-f897-47c3-9a69-a0d57be326f9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-skyss"
+   ],
+   "begrunnelse": "Søknad om skoleskyss til kommunen; kommunens del er skyss ved farlig eller vanskelig skolevei, som er målet. Siden kunne ikke leses.",
+   "hentet_side": true
+  },
+  {
+   "id": "875ab84d-6b7a-422c-b2b3-66b14da93c6f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "veg-avkjorsel"
+   ],
+   "begrunnelse": "Søknad om avkjørsel til kommunal vei.",
+   "hentet_side": false
+  },
+  {
+   "id": "8950891d-5471-489b-961a-edc9c79d9811",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-integrering"
+   ],
+   "begrunnelse": "Driftstilskudd til innvandrerorganisasjoner for integreringsarbeid.",
+   "hentet_side": false
+  },
+  {
+   "id": "8ee977d3-bd05-413d-8048-0a233b12a7bc",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sfo"
+   ],
+   "begrunnelse": "Ny plass, permisjon og utmelding i SFO.",
+   "hentet_side": false
+  },
+  {
+   "id": "91582d99-e1b4-49df-8e45-7562aa793f17",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Registrering av fyringsanlegg.",
+   "hentet_side": false
+  },
+  {
+   "id": "92df7f0b-e996-4c25-b823-ae1386cb6496",
+   "svar": "riktig",
+   "riktig_mal": [
+    "veg-graving"
+   ],
+   "begrunnelse": "Søknad om graveløyve/gravemelding.",
+   "hentet_side": false
+  },
+  {
+   "id": "939e5341-94f9-4406-bb3f-3beb9d60ff29",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ungdomsmidler"
+   ],
+   "begrunnelse": "Tilskudd til ungdomsaktiviteter passer ungdomsmidler.",
+   "hentet_side": false
+  },
+  {
+   "id": "93f52f18-a1e1-43bc-94ed-5cef934f62d9",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Midlertidig bruksendring er et tiltak etter pbl § 20-1 d (eventuelt etter midlertidige meldingsregler) og hører til byggesaksbehandlingen.",
+   "hentet_side": false
+  },
+  {
+   "id": "941c5579-f977-441a-a75d-03562b9bbc84",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sfo-betaling",
+    "bhg-redusert-betaling"
+   ],
+   "begrunnelse": "Skjemaet gjelder redusert foreldrebetaling i både barnehage og SFO; begge mål er riktige.",
+   "hentet_side": false
+  },
+  {
+   "id": "98eccdc8-7cbd-4d9d-aa79-551d9effd61a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Søknad om bistand til vanskeligstilte på boligmarkedet.",
+   "hentet_side": false
+  },
+  {
+   "id": "9e9c3e5d-e202-4d22-8e6a-adf4440aadc3",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Borgerlig vigsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "a1097d46-3f7c-4db5-afd0-8b5df22bc3a8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Søknad om kommunal bolig.",
+   "hentet_side": false
+  },
+  {
+   "id": "a78cff04-76eb-4ce4-82eb-7067fcdfa5c4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Registrering av vannmåler er melding i abonnementsforholdet for kommunalt vann.",
+   "hentet_side": false
+  },
+  {
+   "id": "a7dfefb6-b88b-470b-944b-60e67726efe2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturpris"
+   ],
+   "begrunnelse": "Nominasjon til kommunens folkehelsepris passer «Kulturpris og andre priser».",
+   "hentet_side": false
+  },
+  {
+   "id": "a9dce4a5-b477-4ea7-ba2b-3db2e3bb2c1e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Registrering av fyringsanlegg.",
+   "hentet_side": false
+  },
+  {
+   "id": "ab9d2e7e-f46d-4361-aa2e-f80dda96a4e0",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-kulturskole"
+   ],
+   "begrunnelse": "Friplass (moderasjon) i kulturskolen er del av kulturskoletilbudet.",
+   "hentet_side": false
+  },
+  {
+   "id": "ae2915c5-52d6-44c7-9df9-15753be533e5",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-arrangement"
+   ],
+   "begrunnelse": "Melding til brannvesenet ved arrangementer.",
+   "hentet_side": false
+  },
+  {
+   "id": "b078fa27-1bcc-4dad-92c0-0f5ab93de464",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-idrett"
+   ],
+   "begrunnelse": "Driftstilskudd til idrett og vedlikehold av idrettsanlegg.",
+   "hentet_side": false
+  },
+  {
+   "id": "b15cab58-bc45-4873-aeca-76482cf659c1",
+   "svar": "riktig",
+   "riktig_mal": [
+    "renovasjon"
+   ],
+   "begrunnelse": "Hjemmekompostering med gebyrreduksjon er en endring i renovasjonsabonnementet.",
+   "hentet_side": false
+  },
+  {
+   "id": "b221e25e-ee2d-4335-b592-cbd31cc66557",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-plass"
+   ],
+   "begrunnelse": "Klage på avslag om skolebytte hører til skoleplassaken.",
+   "hentet_side": false
+  },
+  {
+   "id": "b50aef09-dd0c-4750-b1c7-0ef00d8bfd82",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "KF-417 er melding om oppstart/ferdigstillelse av tiltak i plan- og byggesaksserien; handling i byggesaken. Siden viste bare tittelen.",
+   "hentet_side": true
+  },
+  {
+   "id": "b590cf94-bcfd-4d1f-96e7-b7eac16f2151",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-voksne"
+   ],
+   "begrunnelse": "Grunnskoleopplæring for voksne.",
+   "hentet_side": false
+  },
+  {
+   "id": "ba5866eb-4a31-4f67-af60-822a36dc8ef4",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-fritidskasse"
+   ],
+   "begrunnelse": "Fritidsfondet gir støtte til barn og unges fritidsaktiviteter og passer fritidskasse/kontingentstøtte. Siden ble ikke lest.",
+   "hentet_side": false
+  },
+  {
+   "id": "bc529e5c-e436-4ad1-8707-5e09be07de14",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-kulturmidler"
+   ],
+   "begrunnelse": "Søknad om kulturmidler.",
+   "hentet_side": false
+  },
+  {
+   "id": "bc57afb5-cba2-4b1e-afa6-fe35ed00cdde",
+   "svar": "riktig",
+   "riktig_mal": [
+    "avl-utslipp"
+   ],
+   "begrunnelse": "Vedlegg F til utslippssøknad for mindre avløpsanlegg.",
+   "hentet_side": false
+  },
+  {
+   "id": "c10c0ab0-9385-4c11-98db-65f3e7dddd51",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bv-undersokelse"
+   ],
+   "begrunnelse": "Bekymringsmelding til barnevernet.",
+   "hentet_side": false
+  },
+  {
+   "id": "c1e8348b-dd60-47a5-9fe9-b9615ea6ec9e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "mhv-frisor"
+   ],
+   "begrunnelse": "Meldeskjema for frisør- og hudpleievirksomhet.",
+   "hentet_side": false
+  },
+  {
+   "id": "c1e88c42-3810-4dfc-9ec6-9df773726d9e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Søknad om salgsbevilling for alkohol gruppe 1.",
+   "hentet_side": false
+  },
+  {
+   "id": "c48ec9fa-cb39-4bc2-bf96-0f7b1ce8461a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Fastleie av kommunale bygg og anlegg.",
+   "hentet_side": false
+  },
+  {
+   "id": "c542804c-3a84-4508-9483-4b6dc2d6894a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "va-tilknytning"
+   ],
+   "begrunnelse": "Ferdigmelding for installert vannmåler er melding i vannabonnementet.",
+   "hentet_side": false
+  },
+  {
+   "id": "c8eeefb9-2e76-45ff-9bf9-fb9be8e9365e",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Felles søknad om skjenke- og serveringsbevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "c93f9883-bc14-4d27-b3bb-abfd4183d062",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg",
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Søknad om endring i eksisterende bevilling (f.eks. utvidet areal, ny styrer) gjelder salgs-, skjenke- og serveringsbevilling; endring hører til samme sak.",
+   "hentet_side": false
+  },
+  {
+   "id": "cae63654-bbc1-4fde-a8ec-4751eaea8403",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Leieavtale for kommunal idrettshall.",
+   "hentet_side": false
+  },
+  {
+   "id": "cb66266d-a309-46cb-896f-1bc034b457ec",
+   "svar": "riktig",
+   "riktig_mal": [
+    "park-forflytningshemmede"
+   ],
+   "begrunnelse": "Parkeringstillatelse for forflytningshemmede.",
+   "hentet_side": false
+  },
+  {
+   "id": "ccefb8fd-6016-43e2-b0a3-b7cd49aa4f98",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-fyrverkeri-avfyring"
+   ],
+   "begrunnelse": "Melding til brannvesenet om oppskyting av fyrverkeri hører til brannvesenets behandling av avfyring.",
+   "hentet_side": false
+  },
+  {
+   "id": "cf872a34-a980-4051-aa6d-af171e24a126",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Søknad om salgsbevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "d38a15fa-8d6c-4863-9f3b-435cbff4b961",
+   "svar": "riktig",
+   "riktig_mal": [
+    "brann-feiing"
+   ],
+   "begrunnelse": "Melding om frakoblet ildsted endrer registeret for feiing og tilsyn.",
+   "hentet_side": false
+  },
+  {
+   "id": "d3d72e41-58c2-4f66-a1ec-67524390d25c",
+   "svar": "feil",
+   "riktig_mal": [],
+   "begrunnelse": "Skjemaet ligger hos Vestfold og Telemark fylkeskommune; TT-ordningen er fylkeskommunal, og kommunen er ikke ansvarlig.",
+   "hentet_side": false
+  },
+  {
+   "id": "d5c93ee0-84c3-4140-b746-681a307585d2",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-leie-lokaler"
+   ],
+   "begrunnelse": "Sesongleie av kommunale lokaler og anlegg.",
+   "hentet_side": false
+  },
+  {
+   "id": "d76dec25-b9da-4c20-971d-1d93f8dae23b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Fast serverings- og/eller skjenkeløyve; begge mål er riktige.",
+   "hentet_side": false
+  },
+  {
+   "id": "d97f158f-e524-4f54-9e58-053460716849",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-skjenk",
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Fast serverings- og skjenkeløyve; begge mål er riktige.",
+   "hentet_side": false
+  },
+  {
+   "id": "dafe2d61-713b-4752-be2d-acd28fd1b1e0",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-skjenk"
+   ],
+   "begrunnelse": "Søknad om fast skjenkebevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "dfcf3cc4-c3fe-45b8-b7a8-5add9341be91",
+   "svar": "riktig",
+   "riktig_mal": [
+    "renovasjon"
+   ],
+   "begrunnelse": "Klage på renovasjon.",
+   "hentet_side": false
+  },
+  {
+   "id": "e2488cc6-1b7f-4112-8054-a72c2f108c98",
+   "svar": "riktig",
+   "riktig_mal": [
+    "vigsel"
+   ],
+   "begrunnelse": "Registrering for kommunal vigsel.",
+   "hentet_side": false
+  },
+  {
+   "id": "e51f8f7a-781c-43e2-8269-655e3e9f7f6f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "tl-ledsagerbevis"
+   ],
+   "begrunnelse": "Følgjekort er ledsagerbevis.",
+   "hentet_side": false
+  },
+  {
+   "id": "e63e3ee0-eaa1-4dac-a9fd-377931ae885a",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-sfo-betaling"
+   ],
+   "begrunnelse": "Redusert foreldrebetaling i SFO.",
+   "hentet_side": false
+  },
+  {
+   "id": "e77ddd61-7164-40e4-a54e-095a8a859c8b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "serv-bevilling"
+   ],
+   "begrunnelse": "Søknad om serveringsbevilling.",
+   "hentet_side": false
+  },
+  {
+   "id": "e7e40a77-7ab6-4840-af94-d499ad26f39f",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Omsetningsoppgave fra salgsbevillingshaver er pliktig rapport i bevillingsforholdet (grunnlag for bevillingsgebyr).",
+   "hentet_side": false
+  },
+  {
+   "id": "e96a50fb-4f75-435e-965d-f36060c423e6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-disp-utdanning",
+    "bhg-disp-pedagognorm"
+   ],
+   "begrunnelse": "«Krav til personale» omfatter både utdanningskravet (§ 3) og pedagognormen (§ 2) i forskrift om pedagogisk bemanning; begge mål er riktige. Siden var tom.",
+   "hentet_side": true
+  },
+  {
+   "id": "eb4af8e4-62b1-4ce1-b662-51cc90a5f99b",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bolig-bistand"
+   ],
+   "begrunnelse": "Søknad om leie av kommunal bolig.",
+   "hentet_side": false
+  },
+  {
+   "id": "f2c8fd22-8ab2-4451-a6cc-e495b1ef4902",
+   "svar": "riktig",
+   "riktig_mal": [
+    "skole-plass"
+   ],
+   "begrunnelse": "Søknad om bytte av nærskole.",
+   "hentet_side": false
+  },
+  {
+   "id": "f5c2ce6b-19d0-4622-a863-9f1b405395b8",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-redusert-betaling",
+    "bhg-gratis-kjernetid"
+   ],
+   "begrunnelse": "Søknad om redusert foreldrebetaling og gratis kjernetid; begge mål er riktige.",
+   "hentet_side": false
+  },
+  {
+   "id": "f75392c4-8004-4acd-9b96-64d0c0c0e7ac",
+   "svar": "riktig",
+   "riktig_mal": [
+    "matr-sammenslaing"
+   ],
+   "begrunnelse": "Krav om sammenslåing av matrikkelenheter.",
+   "hentet_side": false
+  },
+  {
+   "id": "f8e69113-69b8-479e-b457-a3154b80ab00",
+   "svar": "riktig",
+   "riktig_mal": [
+    "alk-salg"
+   ],
+   "begrunnelse": "Søknad om salgsbevilling for alkohol.",
+   "hentet_side": false
+  },
+  {
+   "id": "f9482835-1283-42e3-89ea-e502687464cf",
+   "svar": "riktig",
+   "riktig_mal": [
+    "bhg-plass"
+   ],
+   "begrunnelse": "Søknad om barnehageplass.",
+   "hentet_side": false
+  },
+  {
+   "id": "f9d905b1-f744-4977-a883-5ed8bdd0ab26",
+   "svar": "riktig",
+   "riktig_mal": [
+    "veg-graving"
+   ],
+   "begrunnelse": "Søknad om gravetillatelse i kommunal vei.",
+   "hentet_side": false
+  },
+  {
+   "id": "fe9d591d-e7f7-4e10-b767-9e30e48457d6",
+   "svar": "riktig",
+   "riktig_mal": [
+    "pbl-tillatelse"
+   ],
+   "begrunnelse": "Igangsettingstillatelse er neste trinn i samme byggesak etter rammetillatelse. Finnes egen master for igangsetting, bør den foretrekkes.",
+   "hentet_side": false
+  }
+ ]
+}

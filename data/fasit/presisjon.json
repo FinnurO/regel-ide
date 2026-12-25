@@ -1217,21 +1217,36 @@
         }
       ],
       "maling": {
-        "riktige": 51,
-        "n": 60,
-        "presisjon": 0.85,
+        "riktige": 115,
+        "n": 120,
+        "presisjon": 0.958,
         "wilson95": [
-          0.74,
-          0.92
+          0.91,
+          0.98
         ],
         "dato": "2026-12-24",
-        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
-        "utvalg": "60 av 11 092 tildelte skjema, tilfeldig med frø 20261226 (utvalg-skjema.json)",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-skjema2.json",
+        "utvalg": "120 av 10 181 tildelte skjema, enkelt tilfeldig med frø 20261230 (utvalg-skjema2.json), trukket etter skjemarunden",
         "sak": "docs/41",
         "malt_av": "ki-jurist"
       },
-      "tidligere": [],
-      "merknad": "To uavhengige juristagenter; riktig bare når begge sier riktig, usikker teller som feil (B1 52/60, B2 52/60). Under terskelen (0,9 og nedre grense 0,8): importen lager forslag i handling_masterforslag, ikke koblinger. Feilene er skjema rundt tjenesten (gebyravlesning, tilsyn, rekruttering, folkevalgte) og delingen av barnehagedispensasjonene. Vurdert av KI, ikke av et menneske."
+      "tidligere": [
+        {
+          "riktige": 51,
+          "n": 60,
+          "presisjon": 0.85,
+          "wilson95": [
+            0.74,
+            0.92
+          ],
+          "dato": "2026-12-24",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling.json",
+          "utvalg": "60 av 11 092 tildelte skjema, tilfeldig med frø 20261226 (utvalg-skjema.json)",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Over terskelen: importen (POST /api/kommunetjenester/instanser) lager instanser per kommune og master og kobler skjemaene. Skjemarunden (docs/41 §7) rettet tildelingsreglene for hele mønstre etter en stratifisert rettingsrunde på 429 skjema med fem juristagenter; usikre navn ble tatt ut (utildelt) heller enn gjettet. Målingen: to nye juristagenter som ikke så rettingsrunden; riktig bare når begge sier riktig (C1 119/120, C2 115/120). Kjente feil fra målingen: registrering av vannmåler (gebyr, ikke tilknytning) og TT-skjema som eies av fylkeskommunen; de står på uklarhetslista og rettes i neste runde med ny måling. Før: 51/60 (0,85). Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "monster-administrativt-underordnet",

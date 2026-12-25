@@ -25,6 +25,7 @@ from pathlib import Path
 
 from hjemmeltekst import tolk
 from tildeling import bygg_indeks, tildel
+from skjemarunde import regler as skjemarunden  # [Ny, skjemarunden] rettingene av tildelingsreglene (docs/41 §4)
 
 MAPPE = Path(__file__).resolve().parent
 ROT = MAPPE.parents[3]
@@ -427,6 +428,8 @@ def main():
 
     malingsfil = MAPPE / "presisjon" / "maling.json"
     maling = json.loads(malingsfil.read_text(encoding="utf-8")) if malingsfil.exists() else None
+    skjema2fil = MAPPE / "presisjon" / "maling-skjema2.json"
+    maling_skjema2 = json.loads(skjema2fil.read_text(encoding="utf-8")) if skjema2fil.exists() else None
     hjemmelfil = MAPPE / "presisjon" / "maling-hjemmel.json"
     maling_hjemmel = json.loads(hjemmelfil.read_text(encoding="utf-8")) if hjemmelfil.exists() else None
     nivafil = MAPPE / "presisjon" / "maling-niva.json"
@@ -563,11 +566,34 @@ def main():
                 ny["grunn"] = grunn
             regler.append(ny)
         return {**d, "regler": regler}
-    delte = {k: remap(d) for k, d in {**DELTE, **rettelser.get("delte_klynger", {})}.items()}
+    # [Ny, skjemarunden] Rettingene i skjemarunde/regler.py overstyrer DELTE og rettelser.json for samme klynge. «@» er klyngens egen master
+    # (eller tilleggstype) før skjemarunden. Målet kan også være en tilleggstype (tl-).
+    klynge_mal = collections.defaultdict(list)
+    for m in mastere:
+        for k in m["klynger"]:
+            klynge_mal[k].append(m["id"])
+    for tid, klynger, _ in TILLEGG_HELE:
+        for k in klynger:
+            klynge_mal[k].append(tid)
+
+    def los(k, d):
+        regler = []
+        for rg in d["regler"]:
+            if "@" in rg["mastere"]:
+                assert klynge_mal.get(k), f"{k}: «@» uten egen master"
+            regler.append({**rg, "mastere": [x for m in rg["mastere"] for x in (klynge_mal[k] if m == "@" else [m])]})
+        return {**d, "regler": regler}
+    sr_delte = {k: los(k, d) for k, d in skjemarunden.DELTE.items()}
+    delte = {k: remap(d) for k, d in {**DELTE, **rettelser.get("delte_klynger", {}), **sr_delte}.items()}
+    tillegg_ider = {t[0] for t in TILLEGG_NAVN} | {TILLEGG_REST[0]} | {h[0] for h in TILLEGG_HELE}
     for k, d in delte.items():
         for rg in d["regler"]:
             for m in rg["mastere"]:
-                assert m in master_ider, f"{k}: ukjent master {m}"
+                assert m in master_ider or m in tillegg_ider, f"{k}: ukjent master {m}"
+    for navn, liste in (("tillegg_regler", skjemarunden.TILLEGG_REGLER), ("uplassert_regler", skjemarunden.UPLASSERT_REGLER)):
+        for rg in liste:
+            for m in rg["mastere"]:
+                assert m in master_ider or m in tillegg_ider, f"{navn}: ukjent master {m}"
     # En klynge som er delt, står ikke også som klynge på en master.
     for m in mastere:
         m["klynger"] = [k for k in dict.fromkeys(m["klynger"]) if k not in delte]
@@ -619,8 +645,12 @@ def main():
             "beskrivelse": maling["beskrivelse"],
             "mastere": {navn: {**maling["mastere"]["dimensjoner"][d]["begge"], "a1": maling["mastere"]["dimensjoner"][d]["a1"]["presisjon"],
                                "a2": maling["mastere"]["dimensjoner"][d]["a2"]["presisjon"]} for navn, d in DIMENSJONER.items()},
-            "skjema": {**maling["skjema"]["begge"], "b1": maling["skjema"]["b1"]["presisjon"], "b2": maling["skjema"]["b2"]["presisjon"]},
-            "fro_mastere": maling["mastere"]["fro"], "fro_skjema": maling["skjema"]["fro"],
+            # [Ny, skjemarunden] Den uavhengige målingen etter skjemarunden (maling-skjema2.json) erstatter den første; den står som «skjema_for».
+            "skjema": ({**maling_skjema2["begge"], "c1": maling_skjema2["c1"]["presisjon"], "c2": maling_skjema2["c2"]["presisjon"]} if maling_skjema2
+                       else {**maling["skjema"]["begge"], "b1": maling["skjema"]["b1"]["presisjon"], "b2": maling["skjema"]["b2"]["presisjon"]}),
+            "skjema_for": ({**maling["skjema"]["begge"], "b1": maling["skjema"]["b1"]["presisjon"], "b2": maling["skjema"]["b2"]["presisjon"]}
+                           if maling_skjema2 else None),
+            "fro_mastere": maling["mastere"]["fro"], "fro_skjema": maling_skjema2["fro"] if maling_skjema2 else maling["skjema"]["fro"],
         },
         "kilder": dict(sorted(kilder.items())),
         "mastere": mastere,
@@ -634,9 +664,12 @@ def main():
             "tillegg_rest": TILLEGG_REST[0],
             "ikke_tjeneste_klynger": IKKE_TJENESTE,
             "utelat_handlinger": dict(sorted(utelat_h.items())),
+            "navn_utelat": skjemarunden.NAVN_UTELAT,
+            "tillegg_regler": skjemarunden.TILLEGG_REGLER,
+            "uplassert_regler": skjemarunden.UPLASSERT_REGLER,
         },
         "ikke_mastere": ikke_mastere,
-        "uklarheter": rettelser.get("uklarheter", []),
+        "uklarheter": rettelser.get("uklarheter", []) + skjemarunden.UKLARHETER,
     }
 
     # [Ny, hjemmelsrunden 2026-12-24] Den nye målingen av hjemmelen erstatter den gamle i maling.mastere.hjemmel; den gamle står som tidligere.
@@ -720,8 +753,10 @@ def main():
     spesielle = set(fasit["skjemaregler"]["delte_klynger"]) | set(fasit["skjemaregler"]["tillegg_klynger"])
     eksempler = []
     for i, s in enumerate(sorted(eiere["skjema"], key=lambda x: x["handling_id"])):
-        if i % 50 == 0 or (s["klynge_id"] in spesielle and i % 4 == 0):
-            mal, regel, _ = tildel(indeks, s["handling_id"], s["navn"], s["klynge_id"])
+        mal, regel, _ = tildel(indeks, s["handling_id"], s["navn"], s["klynge_id"])
+        # [Ny, skjemarunden] også hvert annet skjema som treffer de nye regeltypene.
+        nye = (regel or "").startswith(("navn-utelat:", "tillegg-regel:", "uplassert:"))
+        if i % 50 == 0 or (s["klynge_id"] in spesielle and i % 4 == 0) or (nye and i % 2 == 0):
             eksempler.append({"handling_id": s["handling_id"], "navn": s["navn"], "klynge": s["klynge_id"], "mal": mal, "regel": regel})
     (MAPPE / "tildeling-eksempler.json").write_text(json.dumps({"beskrivelse": "Laget av lag_kommune_mastere.py. Testen "
         "KommunemasterTests.Tildelingen_er_lik_i_csharp_og_python sjekker at Kommunemastere.cs gir samme mål og regel.", "eksempler": eksempler},

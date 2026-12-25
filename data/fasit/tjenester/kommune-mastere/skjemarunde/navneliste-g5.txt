@@ -1,0 +1,1652 @@
+# Navneliste g5: alle distinkte skjemanavn per klynge (antall, navn). Tildelingen står i overskriften; et navn med en annen tildeling enn klyngens vanligste har den i hakeparentes.
+
+## k:bosetting-flyktninger (tildelt: tl-utleie-bosetting; 48 skjema)
+4	Melde inn potensiell bustad for busetting av flyktningar
+2	Bolig til flyktninger
+2	Ledig bolig til flyktninger i Jevnaker
+2	Praksisplass til flyktningar
+2	Utleie av bolig til flyktninger
+2	Utleie av boliger til flyktninger
+2	Utleiebolig for flyktninger
+1	Arbeidspraksis for flyktningar - for arbeidsgivar
+1	Avtalt selvbosetting - forespørsel
+1	Bolig til flyktninger 2026
+1	Bolig til ukrainske flyktninger
+1	Bosetting av flyktninger - Registrering av frivillige
+1	Bustad til utleige for flyktningar
+1	Henvendelse om utleie av bolig til flyktninger
+1	Henvisning fra flyktninghelsetjenesten
+1	Husvære til utleige
+1	Innlevering av leigekontrakt ved sjølbusetting
+1	Innmelding av boligtilbud til flyktninger
+1	Innmelding av ledige husvære, som kan nyttast til å busetje flyktningar frå Ukraina
+1	Jobb til flyktninger
+1	Kartlegging av tilgjengelege bustadar for flyktningar
+1	Meld inn potensiell bustad for busetting av flyktningar
+1	Meld ledig utleie bolig til flyktninger
+1	Rapport - Tilskudd til frivillige organisasjoner med aktivitet for flyktninger
+1	Registrering av bolig til flyktninger (KF-804-3218)
+1	Registrering av husrom og ev. annen bistand til flyktninger
+1	Registrering av husrom til flyktninger
+1	Registrering av ledige private husvære
+1	Registrering av tilgjengelege bustader for flyktningar
+1	Registrering som frivillig flyktninghjelp
+1	Søknad om billån for flyktningar
+1	Søknad om billån for flyktninger
+1	Søknad om fast busetting i fritidsbustad i Bykle kommune i 10 år
+1	Søknad om sosiale ytelser for flyktningetjenesten
+1	Tilbod om husvære - Ukraina
+1	Tilbud om utleie av bolig til flyktninger - Ukraina
+1	Tilgjengelig bolig til flyktninger
+1	Tilskudd til frivillige organisasjoner med aktivitet for flyktninger - søknad
+1	Utleige av bustad til flyktningar
+
+## k:familie-henvendelse (tildelt: tl-familiens-hus; 34 skjema)
+3	Henvendelse til familieteam
+1	Brukerundersøkelse Familieteamet
+1	Familiesenteret - Henvendelse (5059)
+1	Foreldreveiledning (ICDP) - Uforpliktende påmelding
+1	Foreldreveiledning - ICDP, påmelding
+1	Foreldreveiledning i gruppe
+1	Forespørsel til Familiesenter - 1 til 18 år
+1	Forespørsel til Familieteam - 1til 18 år
+1	Henvendelse familieteamet
+1	Henvendelse til Barne- og familiesenteret
+1	Henvendelse til FASE - Familieteamet i Senja kommune - Foresatte
+1	Henvendelse til FASE- Familieteamet i Senja kommune - Offentlige instanser
+1	Henvendelse til Familieteam
+1	Henvendelse til Familieteam for barn & unge
+1	Henvendelse til familiesenteret
+1	Henvendelsesskjema til Familiesenteret og ungdomsteamet
+1	Innmelding til Familieteam og Ungdomsteam
+1	Innmelding til Familieteamet, Ungdomsteamet og Utekontakten - lågterskel
+1	Innsynsbegjæring for Barne- og familiesenteret
+1	Kontakt med familiesenteret
+1	Kontaktskjema - familieteam
+1	Kontaktskjema Familieteam
+1	Kontaktskjema til FASE - Familieteamet i Senja kommune barn - Ungdom
+1	Oppdragstakere Familiesenteret - Timeliste (5059)
+1	Påmelding - Foreldreveiledningskurs COS
+1	Påmelding til TIK foreldreveiledningsgruppe (3-12 år)
+1	Påmelding til TINT foreldreveiledningsgruppe (7.trinn-10.trinn)
+1	Påmelding til TIT foreldreveiledningsgruppe (13-18 år)
+1	Påmelding til foreldreveiledningkurs- cos
+1	Påmeldingsskjema til foreldregruppekurs - Familieteamet
+1	Samtykkeerklæring til tverrfaglig samarbeid og fritak fra taushetsplikt for Familieteamet
+1	Søknad om familiestøtte
+
+## k:felling-traer-kommunal-grunn (tildelt: tl-felling-traer; 111 skjema)
+23	Felling av trær/rydding av kratt på kommunal grunn - søknad
+10	Melding om hogst i vernskog
+4	Søknad om felling av tre/rydding av kratt på kommunal eigedom
+3	Felle trær og/eller rydde kratt på kommunal grunn
+3	Felling av trær/rydding av kratt på kommunal grunn
+3	Søknad om felling/beskjæring av trær eller rydding av kratt på kommunal grunn
+2	Søknad om felling av trær/rydding av kratt på kommunal grunn
+2	Søknad om hogst - felling av trær
+2	Søknad om hogst og rydding på kommunal grunn
+2	Søknad om trefelling eller vegetasjonsrydding
+1	Beskjæring, bevaring og felling av trær
+1	Felle trær og/eller rydde kratt på kommunal grunn (papirskjema)
+1	Felling av tre på kommunal grunn (skogrydding)
+1	Felling av tre/rydding av kratt på kommunal eigedom
+1	Felling av tre/rydding av kratt på kommunal grunn - søknad
+1	Felling av trær på kommunal eiendom
+1	Felling av trær på kommunal grunn
+1	Felling av trær/rydding av kratt på kommunal grunn - Søknad
+1	Hogst eller rydding på kommunalt friområde
+1	Hogst i vernskog
+1	Hogst i vernskog - Melding (5528)
+1	Hogst i vernskog - melding
+1	Hogst i vernskog - melding pdf, 148 kB, åpnes i nytt vindu.
+1	Hogst i vernskog, melding om
+1	Hogst i vernskogområder pdf, 44 kB.
+1	Krav ved lokale forhandlinger i Sør-Fron kommune 2025
+1	Løyve til hogst av tre og kratt på kommunal eigedom
+1	Melde skade, vedlikeholdsbehov eller mangler i kommunal bolig
+1	Melding av hogst i vernskogområde
+1	Melding om hogst i Vernskog Os kommune
+1	Melding om hogst i vernskog - Alvdal
+1	Melding om hogst i vernskog i Lofoten og Vesterålen
+1	Melding om hogst i vernskog i Ringebu kommune
+1	Melding om hogst i vernskog i Sør-Fron kommune
+1	Melding om hogst i vernskog i Vesterålen og Lødingen
+1	Nabosamtykke felling/beskjæring av trær eller rydding av kratt på kommunens eiendom
+1	Opplysningsskjema ved tildeling av kommunal bolig
+1	Selvhogst av ved på kommunens eiendom
+1	Selvhogst av ved på kommunens eiendom - Søknad om (KF-166)
+1	Selvhogst av ved på kommunens eiendom - søknad
+1	Skjema for vedhogst på kommunens friområder
+1	Skoghogst på kommunal eigedom
+1	Søk om felling av trær/rydding av kratt på kommunal grunn
+1	Søknad om felling av trær eller rydde kratt på kommunal grunn
+1	Søknad om felling av trær i Øvrebyen
+1	Søknad om felling av trær/rydding av skog på kommunal eiendom
+1	Søknad om hogst - felling av trær på kommunal grunn
+1	Søknad om hogst / rydding på kommunal eiendom
+1	Søknad om hogst i vernskog
+1	Søknad om hogst, trefelling og rydding på kommunal grunn
+1	Søknad om hogst/rydding på kommunal grunn
+1	Søknad om opptak ved anna Søknad om opptak ved anna skule i Time kommune
+1	Søknad om salgs- og reklamerettigheter ved kommunale idrettsanlegg
+1	Søknad om trefelling
+1	Søknad om trefelling og rydding på kommunal eiendom
+1	Søknad om trefelling på kommunal grunn
+1	Søknad om trefelling/rydding på kommunal eigedom
+1	Søknadsskjema for hogst av trær i Horten kommune
+1	Trefelling - søke
+1	Trefelling - søknad om (PDF)
+1	Trefelling og/eller vegetasjonsrydding
+1	Trefelling på kommunal eiendom
+1	Trefelling på kommunal eiendom - søknad
+1	Trefelling på kommunalt friområde - Søknad
+1	Trefelling/rydding (KF-817) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Trefelling/rydding på kommunal grunn
+1	Tvedestrand kommunes kulturpris (kulturblomst) – forslag til kandidater
+
+## k:fiske (tildelt: tl-fiske; 9 skjema)
+1	Dispensasjon til garnfiske under isen (juoŋastit)
+1	Fangstoppgave - fiske i garnutvisningsvann
+1	Fangstrapport garnfiske
+1	Fiske - fangstrapport døgndobber
+1	Fiske - fangstrapport årsdobber
+1	Fiske: fangstrapport, fiskekort, fiskeavgift
+1	Søknad om garnfiske i garnbegrensningsområder i Kautokeino kommune
+1	Søknad om tilskot frå fiske- og friluftsfond
+1	Tilskot til fiske i Byglandsfjorden
+
+## k:frivillighet-registrering (tildelt: tl-frivillighet; 46 skjema)
+7	Foreningsregister - registrering/endring
+5	Frivilligsentral - registrering som frivillig
+4	Foreiningsregister - registrering/endring
+3	Registrering som frivillig
+2	Adgangskort - kultur og frivillighet
+2	Bli frivillig
+1	2025 - Rapport og regnskap for integreringsarbeid i regi av frivillige organisasjoner
+1	Beredskap: Registrering av frivillige
+1	Bli frivillig - Årdalstangen frivilligsentral
+1	Frivillig erklæring om arbeid med lange vakter over 10 timar
+1	Frivillig fritidsulykkeforsikring
+1	Frivilligbørs - påmelding
+1	Frivillighet og innbyggersamarbeid
+1	Integreringsarbeid i regi av frivillige organisasjoner - rapport og regnskap
+1	Kartlegging av ansatte i beredskap (Forsvaret/Sivilforsvaret/frivillig)
+1	Kommunedelplan for kultur, frivillighet, idrett og friluftsliv
+1	Kultur og frivilligformål 2025 - Rapportering
+1	LAG OG ORGANISASJONER
+1	Lag og foreninger
+1	Personopplysningar til løn- og personal for studentar/engasjerte frå vikarbyrå/frivillige/folkevalde
+1	Registrering av frivillige i forbindelse med snøvær januar 2024
+1	Registrering av ufrivillig deltid
+1	Registrering som frivillig - Jevnaker frivilligsentral
+1	Registrering som frivillig tolk
+1	Registreringsskjema for frivillige
+1	Søk om strakstiltak - kultur, idrett og frivillighet
+1	Tausheitsløfte for frivillige i Kinn kommune
+1	Taushetserklæring - frivillige
+1	Teiepliktsfråsegn for frivillige i beredskapstenesta
+
+## k:kultur-tilskudd (tildelt: tl-kulturmidler; 650 skjema)
+17	Søknad om kulturmidler
+14	Kulturformål - søknad om tilskudd
+13	Arrangementstilskudd/underskuddsgaranti - søknad	[tl-arrangement]
+10	Driftstilskudd til frivillige organisasjoner - søknad
+10	Kulturstipend - søknad	[tl-kulturstipend]
+9	Søknad om kulturmidlar
+6	Kulturmidler (KF-109)
+5	Fritidskassa	[tl-fritidskasse]
+5	Kulturmidlar
+5	Kulturmidler
+4	Kulturstipend	[tl-kulturstipend]
+4	Kulturtilskudd
+4	Søknad om kulturstipend	[tl-kulturstipend]
+4	Søknad om tilskudd fra kontingentkassa	[tl-fritidskasse]
+3	Arrangementstilskudd - underskuddsgaranti	[tl-arrangement]
+3	Fritidskassen	[tl-fritidskasse]
+3	Idrettsstipend (KF-284)	[tl-idrettsstipend]
+3	Kulturmidler søknad
+3	Kulturstipend for ungdom	[tl-kulturstipend]
+3	Tilskudd til ungdomstiltak - søknad	[tl-ungdomsmidler]
+3	Utdanningsstipend	[tl-utdanningsstipend]
+2	Driftstilskudd til frivillige organisasjoner
+2	Driftstilskudd til lag og foreninger
+2	Fritidskasse - søknad	[tl-fritidskasse]
+2	Fritidsstipend - søknad	[tl-fritidskasse]
+2	Idrettsstipend	[tl-idrettsstipend]
+2	Kontingentkassa	[tl-fritidskasse]
+2	Kultur - Søknad om fritidsstipend	[tl-fritidskasse]
+2	Kultur- og idrettsstipend for ungdom	[tl-kulturstipend]
+2	Kulturarrangement - søknad om leie av utstyr	[tl-arrangement]
+2	Kulturarrangement - tilskudd (KF-136)	[tl-arrangement]
+2	Kulturmidler (KF-109A)
+2	Kulturmidler - Arrangementstilskudd / underskuddsgaranti	[tl-arrangement]
+2	Kulturmidler - søknadsskjema
+2	Kulturstipend (KF-519)	[tl-kulturstipend]
+2	Rekrutteringsstipend (KF-151)	[tl-idrettsstipend]
+2	Støtte til aktiviteter og prosjekter innenfor kultursektoren	[tl-portaler]
+2	Søknad om aktivitetsmidler
+2	Søknad om driftstilskot for innvandrarorganisasjonar til integreringsarbeid	[tl-integrering]
+2	Søknad om fritidsstøtte	[tl-fritidskasse]
+2	Søknad om idrettsstipend	[tl-idrettsstipend]
+2	Søknad om kommunalt utdanningsstipend	[tl-utdanningsstipend]
+2	Søknad om midlar frå Den kulturelle spaserstokken
+2	Søknad om tilskudd fra ungdomsrådet	[tl-ungdomsmidler]
+2	Søknad om tilskudd til lokalt prosjekt - Den kulturelle spaserstokken (DKSS)	[tl-portaler]
+2	Søknad om ungdomsmidlar	[tl-ungdomsmidler]
+2	Tilskudd til integreringsarbeid - frivillige organisasjoner	[tl-integrering]
+2	Tilskudd til integreringsarbeid i regi av frivillige organisasjoner	[tl-integrering]
+2	Tilskudd til integreringsarbeid i regi av frivillige organisasjoner (IMDi-midler)	[tl-integrering]
+2	Tilskudd til kulturaktiviteter for mennesker med bistandsbehov - søknad	[tl-helse-velferd]
+2	Tilskudd, priser, legater, stipender	[tl-legat]
+2	Ungdommen sitt kommunestyre i Luster si stipendordning - søknad	[tl-utdanningsstipend]
+1	2025 - Rapport og regnskap for støtte til drift av innvandrerorganisasjoner	[tl-portaler]
+1	Aktivitetsmidler for barn og unge	[tl-barn-unge]
+1	Aktivitetstilskot til frivillige organisasjonar
+1	Aktivitetstiltaket - støtte til fritid	[tl-andre-tilskudd]
+1	Arbeidsstipend for profesjonelle kunstnere	[tl-andre-tilskudd]
+1	Arrangementsstøtte	[tl-arrangement]
+1	Drammen kommunes kulturstipend	[tl-kulturstipend]
+1	Drifts- og aktivitetstilskudd for frivillige organisasjoner
+1	Driftsmidlar kultur og idrett	[tl-idrett]
+1	Driftsmidler - søknad for lag og foreninger
+1	Driftsstøtte - kulturvern og kulturbygg
+1	Driftsstøtte til innvandrerorganisasjoner	[tl-andre-tilskudd]
+1	Driftstilskot - song og musikk
+1	Driftstilskot idrett og tilskot vedlikehald idrettsanlegg	[tl-idrett]
+1	Driftstilskot til barn og unge - Søknadsskjema (4640)	[tl-barn-unge]
+1	Driftstilskot til frivillige lag og organisasjonar
+1	Driftstilskot til frivillige organisasjonar - søknad
+1	Driftstilskudd idrett	[tl-idrett]
+1	Driftstilskudd kultur
+1	Driftstilskudd lag og foreninger
+1	Driftstilskudd til barne- og ungdomsorganisasjoner	[tl-barn-unge]
+1	Driftstilskudd til frivillige lag og foreninger med kulturformål for voksne
+1	Driftstilskudd til frivillige lag og foreninger som driver kulturarbeid
+1	Driftstilskudd til innvandrerorganisasjoner i Lindesnes kommune
+1	Driftstilskudd til lag og organisasjoner
+1	Driftstilskudd til lag og organisasjoner (KF-359)
+1	Driftstilskudd til lag og organisasjoner (SK-021)
+1	Driftstilskudd til lag og organisasjoner med tilbud til personer med nedsatt funksjonsevne
+1	Driftstilskudd til lokale innvandrerorganisasjoner - rapport og årsregnskap	[tl-portaler]
+1	Driftstilskudd til lokale innvandrerorganisasjoner – søknad
+1	Etableringstilskudd kultur og idrett- søknadsskjema	[tl-idrett]
+1	Familiekort Valle IL - refusjon av kontingent	[tl-andre-tilskudd]
+1	Folkehelsemidler til frivilligheten	[tl-folkehelsemidler]
+1	Fredrikstad kommunes idrettstipend	[tl-idrettsstipend]
+1	Frie kulturmidler
+1	Frie midler til lag og organisasjoner - Søknad (5536)
+1	Fritidsfondet	[tl-fritidskasse]
+1	Fritidsfondet i Vadsø	[tl-fritidskasse]
+1	Fritidskassa - Søknad om stipend (3218)	[tl-fritidskasse]
+1	Fritidskassa - søknad om støtte	[tl-fritidskasse]
+1	Fritidskasse - Enkeltdeltaker	[tl-fritidskasse]
+1	Fritidskasse - Gruppeaktivitet	[tl-fritidskasse]
+1	Fritidskassen Nore og Uvdal - Søknad om støtte til fritidsaktiviteter	[tl-fritidskasse]
+1	Fritidskortet	[tl-fritidskasse]
+1	Fritidskortet - Søknad om støtte	[tl-fritidskasse]
+1	Fritidskortet - privatperson	[tl-fritidskasse]
+1	Fritidskortet - søknad for lag og foreninger	[tl-fritidskasse]
+1	Fritidskortet - søknad for privatperson	[tl-fritidskasse]
+1	Fråsegn til frivilligerklæring og fritidskasse	[tl-fritidskasse]
+1	Færderstipendet	[tl-andre-tilskudd]
+1	Gulsetpotten - tilskudd for arrangementer og tiltak i Gulset bydel	[tl-arrangement]
+1	Helse og velferd - søknad om utdanningsstipend	[tl-utdanningsstipend]
+1	Høyring –forskrift om satsar for utrekning av grunntilskot til private barnehagar i Time kommune for 2027	[tl-andre-tilskudd]
+1	Idrett - Søknad stipend til unge idrettsutøvere	[tl-idrett]
+1	Idrett og friluftsliv - Søknad om prosjekttilskudd til særskilte tiltak / arrangement	[tl-portaler]
+1	Idrett- og kulturstipend KF-5055	[tl-kulturstipend]
+1	Idrettsmidler	[tl-idrett]
+1	Idrettsmidler - søknad	[tl-idrett]
+1	Idrettsstipend - søknad	[tl-idrettsstipend]
+1	Idrettsstipend for ungdom	[tl-idrettsstipend]
+1	Idrettsstipend til unge, aktive idrettsutøvere	[tl-idrettsstipend]
+1	Idrettstipend - søknad	[tl-idrettsstipend]
+1	Innsending av rapport etter mottatt kulturtilskudd	[tl-portaler]
+1	Investeringstilskudd til idretts- og nærmiljøanlegg	[tl-naermiljo]
+1	Kandidat til kommunale prisar og stipend	[tl-kulturpris]
+1	Kandidat til kommunens kulturstipend - forslag	[tl-kulturstipend]
+1	Klima- og miljøtilskudd til kulturarrangement 2026 - Rapport	[tl-portaler]
+1	Kommunal støtte til frivillige organisasjoner innenfor idrett, fysisk aktivitet og friluftsliv	[tl-idrett]
+1	Kommunale priser og stipend	[tl-kulturpris]
+1	Kommunalt byggetilskudd til foreningseide bygg og anlegg	[tl-idrett]
+1	Kommunalt investeringstilskot 50% til Idrettsanlegg og kulturbygg	[tl-idrett]
+1	Kommunalt tilskudd til frivillig arbeid (PDF) (DOC, 78 kB)	[tl-portaler]
+1	Kommunalt utdanningsstipend	[tl-utdanningsstipend]
+1	Kompetanseutviklingsstipend - søknad	[tl-kulturstipend]
+1	Kontingentkassa - Søknad om stønad	[tl-fritidskasse]
+1	Kontingentkassa - søknad om tilskudd	[tl-fritidskasse]
+1	Kontingentkasse - søke om midlar til deltaking i organiserte fritidsaktivitetar	[tl-fritidskasse]
+1	Kontingenttilskudd for frivillige barne- og ungdomsorganisasjoner - søknad	[tl-barn-unge]
+1	Kultur - Nannestad kommunes stipend til lovende utøvere
+1	Kultur - Ragnhild Hagas stipend til unge, lovende idrettsutøvere	[tl-idrett]
+1	Kultur - Søknad om Gudrun og Per Mørks stipend for lovende musikkutøvere
+1	Kultur - Søknad om arrangementstilskudd/underskuddsgaranti	[tl-arrangement]
+1	Kultur - Tilskudd til barne - og ungdomsaktivitet
+1	Kultur - søknad om aktivitetstilskudd til foreninger for mennesker med funksjonsnedsettelser og/eller utviklingsutfordringer	[tl-barn-unge]
+1	Kultur - søknad om driftstilskudd for lag og foreninger
+1	Kultur - søknad om driftstilskudd til foreninger for mennesker med funksjonsnedsettelser og/eller utviklingsutfordringer	[tl-barn-unge]
+1	Kultur - søknad om idrettsstipend	[tl-idrettsstipend]
+1	Kultur - søknad om kulturstipend	[tl-kulturstipend]
+1	Kultur - søknad om tilskudd til prosjekter og utstyr for lag og foreninger	[tl-portaler]
+1	Kultur - tilskot til kulturminnevern
+1	Kultur - tilskot til kulturvern
+1	Kultur - tilskot til lokale arrangement og samarbeidsprosjekt (underskotsgaranti)	[tl-portaler]
+1	Kultur - tilskudd til arrangement/prosjekt - løpende	[tl-portaler]
+1	Kultur - tilskudd til drift og vedlikehold av idrettsanlegg	[tl-idrett]
+1	Kultur - tilskudd til nyanskaffelser og vedlikehold av utstyr for kulturfeltet
+1	Kultur - tilskudd til organiserte fritidsaktiviteter - søknad
+1	Kultur og fritid - Søknadsskjema kulturmidler fysisk aktivitet
+1	Kultur og fritid - Søknadsskjema ordinære kulturmidler/ekstraordinære kulturmidler
+1	Kultur- og idrettsstipend	[tl-kulturstipend]
+1	Kulturarbeid/kulturarrangement -søknad om tilskudd	[tl-arrangement]
+1	Kulturarrangement	[tl-arrangement]
+1	Kulturarrangement (KF-223)	[tl-arrangement]
+1	Kulturarrangement - søknad om tilskot	[tl-arrangement]
+1	Kulturarrangement - tilskot	[tl-arrangement]
+1	Kulturarrangement/prosjekt- Søknad om midlar	[tl-portaler]
+1	Kulturarrangement/prosjekt. Søknad om midlar	[tl-portaler]
+1	Kulturarrangement/prosjektstøtte	[tl-portaler]
+1	Kulturformål - Søknad om tilskot
+1	Kulturformål - søknad
+1	Kulturformål - søknad om aktivitetstilskudd (KF-136-3216)
+1	Kulturformål - søknad om tilskudd (KF-109-3216)
+1	Kulturmidlar (KF-109A)
+1	Kulturmidlar (KF-109A-4022)
+1	Kulturmidlar (aktivitetstilskot) - søknad
+1	Kulturmidlar - Tilskot til kulturføremål i Voss herad
+1	Kulturmidlar - driftstilskot
+1	Kulturmidlar - driftstilskot. Søknad
+1	Kulturmidlar - søknad
+1	Kulturmidlar drift, aktivitet og eingongsinvesteringar m.m.
+1	Kulturmidlar til frivillige lag og organisasjonar
+1	Kulturmidlar til naturforvaltining og friluftsliv
+1	Kulturmidlar, søknad om
+1	Kulturmidlar: Ordinære kulturmidlar/driftstilskot
+1	Kulturmidlar: Særskilde tiltak
+1	Kulturmidlar: Tilskot til aktivitet for ungdom
+1	Kulturmidlar: Tilskot til lokale kulturbygg
+1	Kulturmidler (KF-109-1875)
+1	Kulturmidler (KF-109-5047)
+1	Kulturmidler (KF-109-5510)
+1	Kulturmidler (KF-109-5540)
+1	Kulturmidler (KF-109-5622)
+1	Kulturmidler (KF-109B) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Kulturmidler (KF-402-5534)
+1	Kulturmidler - Andre lag og organisasjoner
+1	Kulturmidler - Idrett	[tl-idrett]
+1	Kulturmidler - Sang og musikk
+1	Kulturmidler - Søknad
+1	Kulturmidler - Søknad om (KF-109-5047)
+1	Kulturmidler - søknad om tilskudd til drift av lag og foreninger
+1	Kulturmidler - søknadsskjema grunntilskudd pdf, 310 kB, åpnes i nytt vindu.
+1	Kulturmidler Lenke til et annet nettsted.
+1	Kulturmidler Nore og Uvdal
+1	Kulturmidler til drift
+1	Kulturmidler til idrettsformål	[tl-idrett]
+1	Kulturmidler til lag og foreninger
+1	Kulturmidler til lag/foreninger - Søknad (5536)
+1	Kulturmidler – til kunst- og kulturformål 2026
+1	Kulturstipend pdf, 82 kB, åpnes i nytt vindu.	[tl-kulturstipend]
+1	Kulturtilskudd - rapport etter mottatt tilskudd	[tl-portaler]
+1	Kunstnerstipend - søknad	[tl-kulturstipend]
+1	Kunstnerstipend med opphold i Skien - søknad	[tl-kulturstipend]
+1	Kursmidlar ungdom 13 - 20 år	[tl-andre-tilskudd]
+1	Levangerstipend	[tl-andre-tilskudd]
+1	Lierne kommunes kulturstipend	[tl-kulturstipend]
+1	Lokal fritidskasse - Søknad	[tl-fritidskasse]
+1	Lokal fritidskasse - søke	[tl-fritidskasse]
+1	Lokal fritidskasse - søknad	[tl-fritidskasse]
+1	Lokal fritidskasse- søknad om tilskot for inkludering av barn i fritidsaktivitetar.	[tl-barn-unge]
+1	Lokale transportmidlar for ungdom - LTU	[tl-andre-tilskudd]
+1	Lokale transportmidlar for ungdom - LTU for store/større arrangement	[tl-arrangement]
+1	Lærlingstipend - søknad	[tl-rekruttering]
+1	Løpende tilskuddsordning for støtte til aktiviteter og mindre prosjekter på helse- og sosialområdet - søke	[tl-portaler]
+1	Midler til forebyggende barne- og ungdomsarbeid/prosjektmidler	[tl-barn-unge]
+1	Midler til økt kulturaktivitet
+1	Priser og stipender	[tl-kulturpris]
+1	Prosjekttilskudd kultur og idrett- rapportskjema	[tl-portaler]
+1	Prosjekttilskudd kultur og idrett- søknadsskjema	[tl-portaler]
+1	Rapport - Utbetaling av tilskot frå kulturmiljøfondet	[tl-portaler]
+1	Rapport - bruk av tilskot frå Stryn ungdomsråd	[tl-portaler]
+1	Rapport etter mottatt tilskudd til kulturarrangement eller prosjekt	[tl-portaler]
+1	Rapport for arbeidsstipend og diversestipend	[tl-portaler]
+1	Rapport for bruk av tilskudd til helse- og sosialformål for frivillige organisasjoner	[tl-portaler]
+1	Rapport for tilskudd fra Frivillighetsfondet	[tl-portaler]
+1	Rapport kulturmidlar - utbetalingsanmodning	[tl-portaler]
+1	Rapport på mottatt tilskudd til integreringsarbeid i regi av frivillige organisasjoner 2023	[tl-portaler]
+1	Rapport på tildelt løpende tilskuddsordning for støtte til aktiviteter og mindre prosjekter på helse- og sosialområdet	[tl-portaler]
+1	Rapport på tildelte midler fra lokal fritidskasse	[tl-portaler]
+1	Rapportering av kulturtilskudd	[tl-portaler]
+1	Rapportering av tilskuddsmidler tildelt fra Kautokeino kommunes kulturfond	[tl-portaler]
+1	Rapportering for kulturtilskudd	[tl-portaler]
+1	Rapportering for tilskudd til frivillige lag, organisasjoner og stiftelser innenfor helse og velferdsområdet tilskuddsåret 2025	[tl-portaler]
+1	Rapportering for tilskudd til åpne aktiviteter	[tl-portaler]
+1	Rapportering kulturmidler	[tl-portaler]
+1	Rapportering midler ungdomsrådet	[tl-portaler]
+1	Rapporteringsskjema - Tilskudd til aktiviteter av og for unge 2026	[tl-portaler]
+1	Rapporteringsskjema for arrangementsstøtte	[tl-portaler]
+1	Rapporteringsskjema for driftstilskudd til kulturminneformål	[tl-portaler]
+1	Rapporteringsskjema for prosjekttilskudd til kulturformål	[tl-portaler]
+1	Rapporteringsskjema for utdelte kulturmidler	[tl-portaler]
+1	Rapporteringsskjema for utviklingsstipend	[tl-portaler]
+1	Rapporteringsskjema-tilskudd av kulturmidler til kunst- og kulturformål	[tl-portaler]
+1	Rapportskjema - støtte til sommerjobb for ungdom 202	[tl-barn-unge]
+1	Rapportskjema for underskotsgaranti, kulturarrangement m.m.	[tl-portaler]
+1	Refusjonsskjema for aktivitetsmidler
+1	Reisestipend for studenter (1827)	[tl-rekruttering]
+1	Rekrutteringsstipend	[tl-idrettsstipend]
+1	Retningslinjer for tilskudd til kulturarbeid i Averøy (PDF, 415 kB)
+1	Seniormidler - aktivitetsmidler for seniorer	[tl-seniormidler]
+1	Starttilskudd til frivillige organisasjoner
+1	Starttilskudd til lag og foreninger som driver kulturarbeid
+1	Starttilskudd-idrett	[tl-idrett]
+1	Statlig tilskudd til integreringsarbeid i regi av frivillige organisasjoner (IMDi-midler)	[tl-integrering]
+1	Stipend frå Reinert Agdesteins minnefond	[tl-legat]
+1	Stipend til mennesker med nedsatt funksjonsevne	[tl-andre-tilskudd]
+1	Stipend til studenter som melder flytting til Haugesund kommune	[tl-rekruttering]
+1	Stipend til unge talent	[tl-kulturstipend]
+1	Studentstipend året 2026	[tl-rekruttering]
+1	Støtte til arrangementer/aktiviteter. Leie av kommunale uteområder	[tl-arrangement]
+1	Støtte til barne- og ungdomsorganisasjoner	[tl-barn-unge]
+1	Støtte til klima- og miljøtiltak på kulturarrangement 2026	[tl-arrangement]
+1	Støtte til oppstart av nytt lag
+1	Støtte til særskilt kulturarrangement/prosjekt	[tl-portaler]
+1	Støtte til tiltak for barn og ungdom under 18 år	[tl-andre-tilskudd]
+1	Støtte til tiltak for barn og unge under 18 år	[tl-barn-unge]
+1	Støtteordning for lokale kulturtiltak
+1	Støtteordning for større arrangement	[tl-arrangement]
+1	Søk om kulturmidler og tilskudd
+1	Søk om midler fra kulturavdelingen
+1	Søk om støtte til ungdomsarrangement	[tl-arrangement]
+1	Søk om tilskot frå lokal fritidskasse	[tl-fritidskasse]
+1	Søkbare kulturmidler
+1	Søke om arrangementstilskudd	[tl-arrangement]
+1	Søknad - Fritidskasse	[tl-fritidskasse]
+1	Søknad for tilskudd til aktivitet - voksne	[tl-andre-tilskudd]
+1	Søknad kontingentkassa	[tl-fritidskasse]
+1	Søknad om Aktivitetsstipend	[tl-andre-tilskudd]
+1	Søknad om ENØK-tilskot til næringsverksemder og frivillige lag og organisasjonar
+1	Søknad om aktivitets- og kulturtilskudd
+1	Søknad om arrangements- og prosjektstøtte	[tl-portaler]
+1	Søknad om arrangementsstøtte	[tl-arrangement]
+1	Søknad om arrangementstilskudd og enkelttiltak (kfskjema.no)	[tl-arrangement]
+1	Søknad om arrangementstøtte fra fyrtårnarrangementet Vinterfesten i uke 8,9 og 10	[tl-arrangement]
+1	Søknad om drift- og kulturtilskot
+1	Søknad om driftsstøtte - idretts- og fritidssektoren	[tl-idrett]
+1	Søknad om driftstilskot barne- og ungdomslag	[tl-barn-unge]
+1	Søknad om driftstilskot for frivillige ungdomsklubbar
+1	Søknad om driftstilskot til idrettslag	[tl-idrett]
+1	Søknad om driftstilskudd - kultur- og idrettsorganisasjoner	[tl-idrett]
+1	Søknad om driftstilskudd kultur og kulturlokaler - frivillige lag og foreninger
+1	Søknad om driftstilskudd til barne- og ungdomsarbeid	[tl-barn-unge]
+1	Søknad om driftstilskudd til frivillige lag og organisasjoner
+1	Søknad om driftstilskudd til innvandrerorganisasjoner - 2026
+1	Søknad om frie kulturmidler og idrettsmidler (kfskjema.no)	[tl-idrett]
+1	Søknad om fritidsstipend for barn og unge i Ringebu kommune	[tl-barn-unge]
+1	Søknad om fritidsstipend for barn og unge i Sør-Fron kommune	[tl-barn-unge]
+1	Søknad om idretts- og kulturstipend	[tl-kulturstipend]
+1	Søknad om kommunale kulturmidler
+1	Søknad om kommunalt tilskot til kulturføremål
+1	Søknad om kommunalt tilskudd til nasjonale og internasjonale idrettsarrangementer	[tl-portaler]
+1	Søknad om kultur- og idrettsstipend	[tl-kulturstipend]
+1	Søknad om kulturmidlar 2026 - Idrett	[tl-idrett]
+1	Søknad om kulturmidlar 2026 - Kulturminne og museum
+1	Søknad om kulturmidlar 2026 - Musikk
+1	Søknad om kulturmidler (multiform)
+1	Søknad om kulturmidler - frivillige lag/foreninger og organisasjoner
+1	Søknad om kulturmidler og driftstilskudd
+1	Søknad om kulturmidler til idrettsformål	[tl-idrett]
+1	Søknad om kulturstipend - Rana kommune	[tl-kulturstipend]
+1	Søknad om kulturtilskot
+1	Søknad om kulturtilskudd/kulturarrangement	[tl-arrangement]
+1	Søknad om langtidsleie av innendørs idrettsanlegg og lokaler til trening og kulturformål	[tl-idrett]
+1	Søknad om lokale aktivitetsmidler (LAM)
+1	Søknad om midler fra Ungdomsrådet	[tl-ungdomsmidler]
+1	Søknad om midler til friluftsliv og idrett	[tl-idrett]
+1	Søknad om midler til kulturformål
+1	Søknad om midler til tiltak som angår barn og unge i Elverum	[tl-barn-unge]
+1	Søknad om nærmiljøtilskudd for ungdom i Halden sentrum	[tl-naermiljo]
+1	Søknad om ordinære kulturmidler
+1	Søknad om rentestøtte til idrettsanlegg	[tl-idrett]
+1	Søknad om stimuleringsmidler for frivillige lag og foreninger
+1	Søknad om stipend	[tl-andre-tilskudd]
+1	Søknad om stipend - sjukepleiarstudent	[tl-rekruttering]
+1	Søknad om stipend for bachelorutdanning innan helse og sosialfag	[tl-rekruttering]
+1	Søknad om stipend for helsefagstudentar	[tl-rekruttering]
+1	Søknad om stipend for sykepleiere	[tl-rekruttering]
+1	Søknad om stipend til kompetanseutvikling - Intern	[tl-digitalisering]
+1	Søknad om stipend til utdanning	[tl-andre-tilskudd]
+1	Søknad om stipend videregående (PDF)	[tl-andre-tilskudd]
+1	Søknad om straksmidler fra Bodø Ungdomsråd	[tl-ungdomsmidler]
+1	Søknad om støtte fra Fritidsbank	[tl-andre-tilskudd]
+1	Søknad om støtte fra Jarls Ungdomsfond	[tl-andre-tilskudd]
+1	Søknad om støtte fra Kautokeino kommunes kulturfond
+1	Søknad om støtte frå fritidskassa	[tl-fritidskasse]
+1	Søknad om støtte til aktivitetstilskudd
+1	Søknad om støtte til kulturarbeid
+1	Søknad om støtte til kulturarbeid- lederopplæring
+1	Søknad om støtte til kulturformål
+1	Søknad om støtte til kulturprosjekt	[tl-portaler]
+1	Søknad om støtte til rusfrie arrangement	[tl-arrangement]
+1	Søknad om støtte til store arrangementer 2026	[tl-arrangement]
+1	Søknad om støtte til større idrettsarrangement	[tl-arrangement]
+1	Søknad om støtte til ymse tiltak, arrangement og prosjekt	[tl-portaler]
+1	Søknad om tildeling av kulturmidler (PDF, 2 MB)
+1	Søknad om tildeling av tilskot frå ungdomsrådet	[tl-ungdomsmidler]
+1	Søknad om tilskot fra ungdomsrådet	[tl-ungdomsmidler]
+1	Søknad om tilskot frå Fritidsfondet	[tl-fritidskasse]
+1	Søknad om tilskot frå Fritidskassa	[tl-fritidskasse]
+1	Søknad om tilskot frå Ungdomsrådet i Voss herad	[tl-ungdomsmidler]
+1	Søknad om tilskot frå honorarfond til folkemusikk	[tl-andre-tilskudd]
+1	Søknad om tilskot frå ungdomsrådet	[tl-ungdomsmidler]
+1	Søknad om tilskot til allment kulturarbeid
+1	Søknad om tilskot til bevaring av kulturminne
+1	Søknad om tilskot til inkludering barn og unge - Open hall	[tl-barn-unge]
+1	Søknad om tilskot til instruktøropplæring innan idrettslag. Søknadsfrist 1. mars	[tl-idrett]
+1	Søknad om tilskot til kulturtiltak
+1	Søknad om tilskot til opne kulturarrangement	[tl-arrangement]
+1	Søknad om tilskot til ungdomsaktivitetar	[tl-andre-tilskudd]
+1	Søknad om tilskot til verna kulturminner
+1	Søknad om tilskudd - Den kulturelle spaserstokken
+1	Søknad om tilskudd - sommerjobb for ungdom	[tl-barn-unge]
+1	Søknad om tilskudd fra Tynset kommunes idrettsfond	[tl-idrett]
+1	Søknad om tilskudd fra Tynset kommunes kulturfond
+1	Søknad om tilskudd fra fritidskassen	[tl-fritidskasse]
+1	Søknad om tilskudd fra frivillighetsfondet
+1	Søknad om tilskudd fra kontingent- og utstyrskasse	[tl-andre-tilskudd]
+1	Søknad om tilskudd fra ungdommens bystyre	[tl-ungdomsmidler]
+1	Søknad om tilskudd lag og foreninger
+1	Søknad om tilskudd til 17.arrangement	[tl-arrangement]
+1	Søknad om tilskudd til 17.mai arrangement	[tl-arrangement]
+1	Søknad om tilskudd til drift av idrettsbygg og anlegg	[tl-idrett]
+1	Søknad om tilskudd til eliteidrett	[tl-idrett]
+1	Søknad om tilskudd til festivaler og større arrangement	[tl-arrangement]
+1	Søknad om tilskudd til frivillig og ideell sektor
+1	Søknad om tilskudd til frivillige organisasjoner innen Helse og velferd
+1	Søknad om tilskudd til frivillige organisasjoner innen helse- og sosialområdet	[tl-helse-velferd]
+1	Søknad om tilskudd til fysisk aktivitet og private anlegg	[tl-idrett]
+1	Søknad om tilskudd til integreringsarbeid i frivillige organisasjoner - 2026	[tl-integrering]
+1	Søknad om tilskudd til kultur
+1	Søknad om tilskudd til kulturaktivitet
+1	Søknad om tilskudd til kulturarrangementer og -prosjekter	[tl-portaler]
+1	Søknad om tilskudd til kulturformål (kulturstøtte)
+1	Søknad om tilskudd til møteplasser og aktiviteter i Hunndalen	[tl-andre-tilskudd]
+1	Søknad om tilskudd til store idrettsarrangementer	[tl-arrangement]
+1	Søknad om tilskudd til ungdom i sommerjobb	[tl-barn-unge]
+1	Søknad om tilskuddsmidler til frivillige lag/foreninger/kulturaktører
+1	Søknad om tiltaksstøtte kultur
+1	Søknad om underskuddsgaranti fra kulturfondet	[tl-arrangement]
+1	Søknad om ungdommens kulturstipend	[tl-kulturstipend]
+1	Søknad om utbetaling av støtte fra Færder fritidskasse	[tl-fritidskasse]
+1	Søknad om utdanningspermisjon og stipend	[tl-andre-tilskudd]
+1	Søknad om utdanningsstipend	[tl-utdanningsstipend]
+1	Søknad om utstyrs- eller oppstartstilskudd - kultur
+1	Søknad om økonomisk støtte til kulturarbeid
+1	Søknad til Fritidsfondet	[tl-fritidskasse]
+1	Søknad tilskudd lag og foreninger
+1	Søknad – Fritidskortet	[tl-fritidskasse]
+1	Søknadskjema for tilskudd til kultur, idrett og fritid.	[tl-idrett]
+1	Søknadskjema om kulturmidler
+1	Søknadskjema stipend Giske kommune	[tl-andre-tilskudd]
+1	Søknadsskjema - Midler til kultur- og samfunnsutvikling
+1	Søknadsskjema - Tilskuddsordning ungdomsrådet	[tl-portaler]
+1	Søknadsskjema - midler til tiltak for barn og unge	[tl-barn-unge]
+1	Søknadsskjema Fritidskassen (lag og organisasjoner)	[tl-fritidskasse]
+1	Søknadsskjema for støtte til fritidsaktiviteter	[tl-andre-tilskudd]
+1	Søknadsskjema for tilskudd kulturarbeid
+1	Søknadsskjema fritidskassen	[tl-fritidskasse]
+1	Søknadsskjema kontingentkasse	[tl-fritidskasse]
+1	Søknadsskjema starttilskudd kulturarbeid
+1	Søknadsskjema til kulturmidler
+1	Tilskot festivalar og arrangement	[tl-arrangement]
+1	Tilskot frå fritidskassa	[tl-fritidskasse]
+1	Tilskot frå kulturmiljøfondet - søknad
+1	Tilskot til deltakelse i faste fritidsaktivitetar for born og unge - Søknad om (KF-835-FK)	[tl-andre-tilskudd]
+1	Tilskot til ferieaktivitetar for barn i Klepp	[tl-andre-tilskudd]
+1	Tilskot til inventar og utstyr - idrettsformål	[tl-idrett]
+1	Tilskot til inventar og utstyr - kulturformål
+1	Tilskot til kultur- og idrettsformål	[tl-idrett]
+1	Tilskot til kultur- og idrettsformål - rapporteringsskjema	[tl-portaler]
+1	Tilskot til kultur- og musikktiltak
+1	Tilskot til kulturarbeid - søknadsskjema
+1	Tilskot til lag og organisasjonar
+1	Tilskot til private kulturbygg
+1	Tilskot til prosjekt og arrangement - søknad	[tl-portaler]
+1	Tilskot til rusførebyggande arrangement for barn og unge - søknad	[tl-barn-unge]
+1	Tilskot til vellag i Hå	[tl-andre-tilskudd]
+1	Tilskot til verna kulturminne i Vestland
+1	Tilskot ved etablering og ved utviding av private barnehagar	[tl-andre-tilskudd]
+1	Tilskotsmidlar til arrangement og prosjekt	[tl-portaler]
+1	Tilskotsordning for idrett og fritid (4036)	[tl-idrett]
+1	Tilskotsordning for kunst og kultur (4036)
+1	Tilskudd barn/ungdomsformål	[tl-andre-tilskudd]
+1	Tilskudd fra velferdsmidler til foreninger	[tl-andre-tilskudd]
+1	Tilskudd kultur
+1	Tilskudd lag, organisasjoner og stiftelser helse og velferd - søknad	[tl-andre-tilskudd]
+1	Tilskudd til administrativ stilling i idrettslag, barne- og ungdomsorganisasjoner - søknad	[tl-barn-unge]
+1	Tilskudd til aktiviteter av og for unge 2026	[tl-andre-tilskudd]
+1	Tilskudd til aktiviteter og møteplasser for barn og unge	[tl-barn-unge]
+1	Tilskudd til arrangement	[tl-arrangement]
+1	Tilskudd til arrangement, lederopplæring og oppstart av nye barne- og ungdomsorganisasjoner	[tl-barn-unge]
+1	Tilskudd til arrangement, prosjekter og tiltak	[tl-portaler]
+1	Tilskudd til arrangement/aktivitet for kultur- og folkehelse	[tl-arrangement]
+1	Tilskudd til barne- og ungdomsorganisasjoner - søke	[tl-barn-unge]
+1	Tilskudd til eliteidrett	[tl-idrett]
+1	Tilskudd til enkelttiltak og arrangement - søknad (SK-023)	[tl-arrangement]
+1	Tilskudd til festivaler - Søknad (5536)	[tl-andre-tilskudd]
+1	Tilskudd til festivaler og større arrangementer (3 år)	[tl-arrangement]
+1	Tilskudd til frivillige kulturorganisasjoner - Arrangementstilskudd	[tl-arrangement]
+1	Tilskudd til frivillige kulturorganisasjoner - Etableringstilskudd
+1	Tilskudd til frivillige kulturorganisasjoner - Jubileumsgave
+1	Tilskudd til frivillige og ideelle organisasjoner på helse- og sosialområdet (1-3 år) - søke	[tl-helse-velferd]
+1	Tilskudd til frivillige organisasjoners kulturarrangementer	[tl-arrangement]
+1	Tilskudd til gjennomføring av friluftsaktiviteter	[tl-andre-tilskudd]
+1	Tilskudd til humanitære foreninger	[tl-helse-velferd]
+1	Tilskudd til ideelle- og humanitære organisasjoner	[tl-helse-velferd]
+1	Tilskudd til idretts- og sportseventer	[tl-arrangement]
+1	Tilskudd til idrettsanlegg og leiekostnader	[tl-idrett]
+1	Tilskudd til idrettstiltak for personer med bistandsbehov	[tl-helse-velferd]
+1	Tilskudd til integreringsarbeid i regi av lokale frivillige organisasjoner (IMDi-midler)	[tl-integrering]
+1	Tilskudd til integreringsarbeid og frivillige organisasjoner - rapportskjema drift	[tl-portaler]
+1	Tilskudd til integreringsarbeid og frivillige organisasjoner- rapportskjema prosjekt	[tl-portaler]
+1	Tilskudd til internasjonalt og interkulturelt samarbeid
+1	Tilskudd til kultur, idrett og friluftsliv	[tl-idrett]
+1	Tilskudd til kultur, idrett og frivillighet	[tl-idrett]
+1	Tilskudd til kulturaktivitet for barn og unge (i lag og foreninger)	[tl-barn-unge]
+1	Tilskudd til kulturarrangement	[tl-arrangement]
+1	Tilskudd til kulturarrangementer (lag og foreninger)	[tl-arrangement]
+1	Tilskudd til kulturarrangementer for barn og unge	[tl-barn-unge]
+1	Tilskudd til kulturformål
+1	Tilskudd til kulturformål (kulturmidler)
+1	Tilskudd til kulturformål for barn og unge	[tl-barn-unge]
+1	Tilskudd til kulturmidler i Nittedal kommune
+1	Tilskudd til kulturproduksjoner der barn og unge deltar	[tl-barn-unge]
+1	Tilskudd til kulturprosjekter og kulturarrangement	[tl-portaler]
+1	Tilskudd til kulturtiltak
+1	Tilskudd til kulturvirksomheter 2027
+1	Tilskudd til lag og foreninger
+1	Tilskudd til lokal frivillig flerkulturell virksomhet
+1	Tilskudd til mindre kultur- og idrettstiltak	[tl-idrett]
+1	Tilskudd til nye festivaler og større arrangementer (1 år)	[tl-arrangement]
+1	Tilskudd til organisasjoner med tilbud til personer med funksjonsnedsettelser	[tl-barn-unge]
+1	Tilskudd til organiserte fritidsaktiviteter - søknad	[tl-andre-tilskudd]
+1	Tilskudd til profesjonelle kunst- og kulturtiltak
+1	Tilskudd til rusfrie ungdomsarrangement	[tl-arrangement]
+1	Tilskudd til sommerjobber for ungdom	[tl-barn-unge]
+1	Tilskudd til tilbud innen helse- og velferdsområdet - frivilligheten	[tl-helse-velferd]
+1	Tilskudd til tiltak for barn og unge i Øyer	[tl-barn-unge]
+1	Tilskudd til tiltak for integreringsarbeid i regi av frivillige organisasjoner – søknad	[tl-integrering]
+1	Tilskudd til tiltak integreringsarbeid i regi av frivillige organisasjoner - framdriftsrapport	[tl-portaler]
+1	Tilskudd til tiltak på freda samiske kulturminner og kulturmiljø
+1	Tilskudd til ungdomstiltak	[tl-ungdomsmidler]
+1	Tilskudd til utendørsaktivitet i lokalsamfunnet	[tl-naermiljo]
+1	Tilskudd til utlånsordning av tur- og fritidsutstyr	[tl-andre-tilskudd]
+1	Tilskudd til åpne kulturarrangementer	[tl-arrangement]
+1	Tilskuddsordning for lokalsamfunnsforeninger	[tl-portaler]
+1	Tilskuddsordning ungdomsrådet	[tl-portaler]
+1	Trykk her for å søkje arbeids og etablerarastipend - idrett.	[tl-idrett]
+1	Trykk her for å søkje arbeids og etablerarstipend - kultur.
+1	Trykk her for å søkje tilskot til kunst- og kulturprosjekt.	[tl-portaler]
+1	Trykk her for å søkje tilskot til mindre investeringar på kulturbygg.
+1	UNDER REV: Tilskudd til integreringsarbeid i regi av frivillige organisasjoner - rapportering	[tl-portaler]
+1	Underskuddsgaranti	[tl-arrangement]
+1	Ungdommens kulturstipend	[tl-kulturstipend]
+1	Ungdomsmidlar	[tl-ungdomsmidler]
+1	Ungdomsrådet sine midlar for barn og ungdom	[tl-ungdomsmidler]
+1	Ungdomsstipend til kulturutøvere	[tl-kulturstipend]
+1	Utbetaling av tilskot frå Kinn kommune (for kulturaktørar)
+1	Utviklingsstipend for ungdom	[tl-kulturstipend]
+
+## k:kulturpris-forslag (tildelt: tl-kulturpris; 135 skjema)
+25	Kandidat til kommunens kulturpris - forslag
+6	Kulturpris
+4	Kandidat til kulturpris
+2	Byggeskikkpris
+2	Forslag til Årets Årdøl, kulturprisen og ungdomens kulturstipend
+2	Grimstad kommunes frivillighetspris – forslag til kandidater
+2	Grimstad kommunes kulturpris – forslag til kandidater
+2	Kandidat til kommunens kulturpris
+2	Tilgjengepris - forslag til kandidat
+1	Foreslå kandidat til kulturpris/ungdommens kulturpris 2026
+1	Forslag på kandidat til Nord-Fron kommune sin kulturpris
+1	Forslag på kandidat til Ringebu kommunes kulturpris
+1	Forslag på kandidat til kommunedelsutval
+1	Forslag på kandidat til kulturprisen 2024
+1	Forslag på kandidater til Ærespris
+1	Forslag til Kulturprisen
+1	Forslag til kandidat for byggeskikkpris
+1	Forslag til kandidat for dialektpris
+1	Forslag til kandidat for frivillighetspris
+1	Forslag til kandidat til heiderspris
+1	Forslag til kandidat til kulturprisen Timeglaset
+1	Forslag til kommunens frivillighetspris
+1	Forslag til kulturprisen
+1	Forslag til kulturprisvinnere
+1	Forslag til vinner av kulturpris eller Årets elverumsing EK0030
+1	Forslag til Æresborger
+1	Forslagsskjema - frivillighetsprisen
+1	Forslagsskjema - kulturprisen
+1	Framlegg til kandidat til Kulturprisen i Voss herad
+1	Frivillegpris
+1	Frivillighetsprisen - nominasjon
+1	Frivilligprisen
+1	Frivilligprisen i Hå
+1	Grong kommunes Kulturpris og Årets Grongning 2026
+1	Hederspris
+1	Hederspris for idrett- og kulturprestasjoner
+1	Ildsjelpris - Olines virke
+1	Ildsjelpris næringsliv
+1	Kandidat Ildsjelpris
+1	Kandidat til Kultur- og frivilligprisen
+1	Kandidat til barna og ungdommens kulturpris
+1	Kandidat til frivillighetspris
+1	Kandidat til frivillighetsprisen
+1	Kandidat til frivilligpris
+1	Kandidat til kommunal kulturpris - forslagsskjema
+1	Kandidat til kommunen sin kulturpris
+1	Kandidat til kommunens frivillighetspris - forslag
+1	Kandidat til kommunens frivilligpris
+1	Kandidat til kommunens frivilligpris - forslag
+1	Kandidat til kommunens klimapris - forslag
+1	Kandidat til kulturpris og kulturstipend
+1	Kandidat til kulturpris, frivilligpris og ungdomspris
+1	Kandidat til ungdomens kulturpris - forslag
+1	Kandidatforslag til kommunens kulturpris
+1	Kommunens hederspris - forslag til kandidat (SK-030)
+1	Kong Frederiks hederspris
+1	Kreativitetspris
+1	Kultur - Nannestad kommunes frivillighetspris
+1	Kultur - Nannestad kommunes kulturpris - forslag
+1	Kultur - forslag, kandidat til kommunen sin kulturpris
+1	Kultur - nominasjon til Gjerdrumsprisen, unge utøveres kulturpris og unge utøveres idrettspris
+1	Kulturpris - Edvards palett
+1	Kulturpris - foreslå kandidat
+1	Kulturpris - forslag på kandidat
+1	Kulturpris - forslag til kandidat
+1	Kulturpris - skjema for nominering
+1	Kulturpris - søknad - internt
+1	Kulturpris og Kulturstipend
+1	Kulturprisen - kandidatforslag (kfskjema.no)
+1	Kulturprisen - nominasjon
+1	Kulturprisen i Hå
+1	Kulturprisen i Sula kommune - forslag til kandidat
+1	Kulturpriser
+1	Miljøvernpris
+1	Nominasjon av kandidat til Kvardagsheltkalenderen 2026
+1	Nominasjon til arkitekturpris Ullensaker kommune 2026
+1	Nominasjon til idrettspris
+1	Nominasjon til kommunens folkehelsepris
+1	Nominasjon til kulturpris
+1	Nominasjon til ungdommens kulturpris
+1	Nominasjon til årets frivillig
+1	Nominering av kandidat til Kulturprisen
+1	Nominering av kandidat til utviklingsstipend
+1	Nominering til pris for innovasjon og nytenking
+1	Nomineringsskjema for byggeskikkspris - Hå kommune
+1	Nomineringsskjema til Frivillighetsprisen
+1	Nomineringsskjema til Kulturprisen
+1	Næringspris - Nominasjon
+1	Pårørendepris - nominasjon
+1	Sandnes kommunes inkluderingspris
+1	Sandnes kommunes kulturpris
+1	Selbu kommunes frivillighetspris 2025
+1	Selbu kommunes kulturpris 2026
+1	Søknad om kompetansepris
+1	Trysil kommunes frivillighetspris - forslag på kandidat
+1	Tvedestrand næringspris
+1	Årets navn - skjema for nominering
+
+## k:ledsagerbevis (tildelt: tl-ledsagerbevis; 216 skjema)
+52	Ledsagerbevis - søknad
+46	Søknad om ledsagerbevis
+31	Ledsagerbevis
+8	Søknad om følgjekort
+6	Følgjekort
+5	Ledsagerbevis for personer med nedsatt funksjonsevne (KF-110)
+4	Følgjekort - søknad
+4	Søknad om følgekort
+3	Ledsagerbevis - søknadsskjema
+3	Ledsagerbevis for funksjonshemmede (KF-110)
+2	Følgjekort/ledsagerbevis - Søknad
+2	Ledsagerbevis - søknadsskjema digitalt
+2	Søk om endring til digitalt ledsagerbevis
+2	Søknad om følgjekort/ledsagerbevis
+2	Søknadsskjema ledsagerbevis
+1	Digitalt følgjekort
+1	Digitalt ledsagerbevis
+1	Dokumentasjon på diagnose og behov for ledsagerbevis
+1	Endre ledsagerbevis til digitalt ledsagerbevis - søknad
+1	Følgekort
+1	Følgekort (multiform)
+1	Følgekort - Søknad
+1	Følgjekort (PDF)
+1	Følgjekort - Søknad
+1	Følgjekort- Søknad
+1	Ledsagerbevis (PDF)
+1	Ledsagerbevis (docx)
+1	Ledsagerbevis (pdf)
+1	Ledsagerbevis - Følgjekort
+1	Ledsagerbevis - Søknad om ledsagerbevis
+1	Ledsagerbevis - Søknadskjema
+1	Ledsagerbevis - elektronisk skjema
+1	Ledsagerbevis - legeerklæring
+1	Ledsagerbevis - søke
+1	Ledsagerbevis - søknad om
+1	Ledsagerbevis / Følgjekort - Søknad
+1	Ledsagerbevis for funksjonshemmede
+1	Ledsagerbevis for funksjonshemmede - Søknadsskjema
+1	Ledsagerbevis for funksjonshemmede - søknad til utskrift (2019.07/BK241)
+1	Ledsagerbevis for personer med funksjonsnedsettelse pdf, 384 kB.
+1	Ledsagerbevis – søknad pdf, 24 kB.
+1	Ledsagerbevis, søknad om
+1	Ledsagerbevis-søknad
+1	Sakkunnig vurdering av søkaren sitt behov for følgekort
+1	Søk om følgekort
+1	Søk om følgekort (ledsagerbevis)
+1	Søk om ledsagerbevis (PDF, 119 kB)
+1	Søk om ledsagerbevis (kfskjema.no)
+1	Søknad om følgjekort (PDF, 34 kB)
+1	Søknad om følgjekort (ledsagerbevis)
+1	Søknad om følgjekort for personar med nedsett funksjonsevne
+1	Søknad om følgjekort/ledsagarbevis
+1	Søknad om ledsagerbevis (PDF, 97 kB)
+1	Søknad om ledsagerbevis - Nord-Odal
+1	Søknad om ledsagerbevis - kun for ansatte i Sola kommune
+1	Søknad om ledsagerbevis - kun for foresatt/verge/ansatt i annen kommune
+1	Søknadsskjema for ledsagerbevis
+1	Trykk her for å gå til elektronisk søknadsskjema for følgjekort.
+1	Uttalelse fra lege om ledsagerbevis
+
+## k:leie-lokaler-anlegg (tildelt: tl-leie-lokaler; 205 skjema)
+20	Lokaler og anlegg - søknad om leie, til arrangement
+15	Lokaler og anlegg - søknad om sesongleie
+5	Kommunale lokaler og anlegg - leie (KF-137)
+2	Lokale og anlegg - søknad om sesongleige
+2	Pleiepenger - varsel til arbeidsgiver
+1	Avtale for lån av iPad
+1	Avtale om leie av Festsalen
+1	Avtale om leie av Festsalen - Husan
+1	Avtale om leie av Gjøvikhallen
+1	Avtale om leie av utearena
+1	Avtale om lån av iPad til folkevalde
+1	Avtale om utlån av iPad 2023 - 2027
+1	Avtale om utlån av iPad til politikere
+1	Avtale om utlån og bruk av iPad i forbindelse med politiske verv i kommunen
+1	Bestille møterom
+1	Bobleanlegg for allmennheten - meldeskjema
+1	Booking av møterom - Helsehuset
+1	Booking of wedding ceremony in Bamble
+1	Drøftingsreferat/-protokoll – planlegging av turnus
+1	Fastleie av kommunale bygg-/ anlegg
+1	Feste, grunnleie og bruksrett
+1	Flygel - leie av flygelet i Festsalen på Husan
+1	Folkevalgt - personopplysninger, taushetserklæring og avtale om lån av iPad
+1	Gatedalen miljøanlegg - bestilling av kundekort for næring
+1	Gatedalen miljøanlegg - bestilling av kundekort for private
+1	Godkjenning av lokale
+1	Idrettshaller - leietid
+1	Informasjon til arbeidsgjevar om pleiepengar og ekstra omsorgsdagar
+1	Innendørs lokaler og anlegg - søknad om leie til arrangement
+1	Innendørs lokaler og anlegg - søknad om sesongleie
+1	Innmelding av nye anleggsprosjekter for idrett, fysisk aktivitet og friluftsliv
+1	Innmelding og sjekkliste av idrettsanlegg
+1	Innspel til anleggstiltak for plan for idrett og friluftsliv 2024 - 2027
+1	Internkontroll elektriske anlegg
+1	Investeringer i idrettsanlegg
+1	Investeringer i kulturanlegg
+1	Kapasitetsberegning sprinkelanlegg
+1	Kartlegging av lokale kunstnere og utøvere
+1	Kommunale lokaler og anlegg - leie
+1	Kommunale lokaler og anlegg - leie (MF-33)
+1	Krav - lokale forhandlingar 2025
+1	Krav om lokale forhandlingar 2026
+1	Kultur - Søknad om leie av lokaler, anlegg og utstyr
+1	Kultur - Søknad om refusjon av strømutgifter på idrettsanlegg
+1	Langsiktige behov - kulturanlegg
+1	Leie Lauvhallen
+1	Leie av "Grong Sparebank-banen" i Kleppen
+1	Leie av Andens svømmehall
+1	Leie av Nobile kultursal
+1	Leie av Sola Ruinkirke
+1	Leie av Sunndal svømmehall - søknadsfrist 15. mai
+1	Leie av Sør-Odal svømmehall
+1	Leie av gymsal/lokaler
+1	Leie av idretts- og svømmehaller - søknad om (KF-291-3218)
+1	Leie av idrettshaller/grendehus
+1	Leie av kommunal grunn
+1	Leie av kommunal grunn til salg, aktiviteteter og utearrangement
+1	Leie av kommunal idrettshall/gymsal
+1	Leie av kommunal konfirmasjonslokale
+1	Leie av kommunale bygg
+1	Leie av kommunale lokaler - søknad
+1	Leie av kommunale lokaler og arealer - søknad
+1	Leie av kulturbygg til arrangementer
+1	Leie av kulturhuset Hagelund - bookingskjema
+1	Leie av kultursal
+1	Leie av lokale i Kjærra Fossepark
+1	Leie av lyd- og lysutstyr - bestillingsskjema
+1	Leie av parker og andre grønne områder til arrangementer
+1	Leie av uteområder i Moss kommune
+1	Leie byrom
+1	Leie før eie - jeg er interessert
+1	Leige av kommunalt areal til næring- og handelverksemd
+1	Leige av kommunalt areal til nærings- og handelsverksemd
+1	Leige av kulturhus, idrettshall og grendehus (KF-137-3824)
+1	Leige av plass i Plogenparken
+1	Leige av rom - fast bruk (KF-137-4036)
+1	Leigeavtale - bedriftsleilegheit Markensgate 1, Kr. sand
+1	Leigeavtale av Bryne Mølle
+1	Leigeavtale bedriftshytta
+1	Lillehammer øl- og vinsamlags sykepleiefond
+1	Lokale og anlegg - søknad om leige
+1	Lokale og anlegg - søknad om leige til arrangement
+1	Lokaler - Søknad om leie / utlån
+1	Lokaler og anlegg - søknad om leige til arrangement
+1	Lokaler og anlegg - søknad om leige, til arrangement
+1	Lån/leie av kommunal grunn – søknadsskjema
+1	Lån/leie av uteområder i Bærum
+1	Melding om bygge– og anleggsstøy
+1	Melding om pleie-/opplæringspenger
+1	Midlertidig leie av kommunal grunn
+1	Nøkkelbrikke til hallar, gymsalar og sykkelhotell
+1	Ordensreglar og instruks for svømmehallen (PDF) (PDF, 62 kB)
+1	Permisjon over 14 dagar og / eller melding om pleiepengar
+1	Pleiepengar - Varsel til arbeidsgjevar
+1	Pleiepengar/opplæringspengar – varsel til arbeidsgjevar
+1	Rapportskjema for nærmiljøtiltak, leikeplassar, kulturhus, idrettsanlegg og turløyper/friområde
+1	Registrering av nye idretts- og nærmiljøanlegg
+1	Registreringskjema for ledige lokaler
+1	Romutleige - kommunale bygg
+1	Rutine - Avtale for leie av lokaler på Å! - Lest brannrutine
+1	Sesongbooking, kommunale idrettshaller og kulturlokaler 2026/2027
+1	Sjekkliste etter leige av kommunale bygg
+1	Sjekkliste for kontroll av elektriske anlegg/utstyr
+1	Sjekkliste idrettsanlegg
+1	Skjema for utleie av kommunale maskiner og utstyr
+1	Slamlevering Ørin renseanlegg
+1	Stadfesting av drøftingsreferat/-protokoll – planlegging av turnus
+1	Søknad bruk av leiebil
+1	Søknad om Leie til eie
+1	Søknad om bleieavtale
+1	Søknad om idrettsfunksjonell førehandsgodkjenning av byggeplanar for idrettsanlegg (KF-595)
+1	Søknad om kommunal prioritering av mindre anleggsprosjekter
+1	Søknad om leie av Beiarn barne- og ungdomsskole
+1	Søknad om leie av Hellvikhytta
+1	Søknad om leie av arealer
+1	Søknad om leie av idrettanlegg
+1	Søknad om leie av idrettsanlegg
+1	Søknad om leie av idrettshall eller arena
+1	Søknad om leie av kommunale idrettsanlegg
+1	Søknad om leie av kommunale lokaler
+1	Søknad om leie av lokaler, anlegg og utstyr - sesongleie
+1	Søknad om leie av svømmehall
+1	Søknad om leie av treningslokaler- årlig tildeling
+1	Søknad om leie idrettshall
+1	Søknad om leie treningslokaler – årlig tildeling
+1	Søknad om leie-før-eie
+1	Søknad om leietider i kommunale lokaler
+1	Søknad om leige av Blixhalli
+1	Søknad om leige av Dronning Sonjas plass
+1	Søknad om leige av Elvatun
+1	Søknad om leige av ungdomshuset Elvatun
+1	Søknad om lånegaranti til bygging og rehabilitering av idretts- og kulturanlegg
+1	Søknad om oppsetting av reklame i kommunale idrettsanlegg
+1	Søknad om pleiepenger
+1	Søknad om refusjon ved kjøp av tøybleier i butikk/nettbutikk
+1	Søknad om sesongleie idrettshall Råde kommune
+1	Søknad om tillatelse til ledningsanlegg
+1	Søknad om treningstid - idrettshall
+1	Søknad om treningstid i gymsal/idrettshall
+1	Søknad om treningstid i idrettshall/gymsal i Melhus kommune
+1	Søknad om treningstid i idrettshallar og gymsalar
+1	Søknad om treningstid i idrettshaller
+1	Søknad om treningstider i Giske kommunale idrettshall (GKI)
+1	Søknad om treningstider i gymsaler og idrettshaller
+1	Søknad om treningstider i hallen og gymsalen
+1	Søknad om å bli arrangementsvert på kulturhuset i Namsos
+1	Søknad om å leige bedriftshytta
+1	Søknad om årlig leie av samfunnshus
+1	Søknadsskjema Leie-til-eie
+1	Søknadsskjema for kommunale kulturlokaler - sesongleie
+1	Søknadsskjema for leie av Sogndalstrand amfi med amfibygg
+1	Søknadsskjema leige før eige i Bykle kommune
+1	Tilfeldig leie av kommunale lokaler
+1	Tilsyn med mindre avlaupsanlegg
+1	Timer samfunnshus, idrettshall og svømmehall
+1	Treningstid i kommunale haller/lokaler
+1	Treningstid i kommunale idrettsanlegg
+1	Treningstider i kommunale grendehus, haller og svømmehall
+1	Treningstimer/øvingslokaler i kommunale anlegg pdf, 149 kB, åpnes i nytt vindu.
+1	Utandørs lydanlegg – Melding om bruk (KF-848)
+1	Utendørs lokaler og anlegg - søknad om leie til arrangement
+1	Utendørs lydanlegg - Melding om bruk
+1	Utleie av bord og stoler
+1	Utleigereglar for Samfunnshuset og Gjemneshallen (PDF, 230 kB) (PDF, 230 kB)
+1	Utlån av nettbrett til politikarar
+1	Utlånsavtale PC til folkevalgt
+
+## k:naeringsfond (tildelt: tl-naeringsfond; 16 skjema)
+1	Eidsvoll kommunes næringsfond
+1	Inderøy Næringsfond
+1	Inderøy Næringsfond for 2026
+1	Kommunalt næringsfond
+1	Næringsfond - søknadsskjema
+1	Næringsfond -søknad
+1	Næringsfondet - søknad
+1	Næringsfondet - søknadsskjema
+1	Næringsfondet Ulvik herad. Søknad
+1	Primærnæringsfondet - søknadsskjema
+1	Rapporteringsskjema - Anmodning om utbetaling (kommunalt næringsfond)	[tl-portaler]
+1	Søknad næringsfond
+1	Søknad til næringsfondet
+1	Søknad: Flekkefjord kommunes næringsfond
+1	Søknadsskjema - Kommunalt Næringsfond
+1	Søknadsskjema for næringsfondet i Lillehammer
+
+## k:pamelding-arrangement (tildelt: tl-pamelding; 169 skjema)
+6	Melding om arrangement
+3	Arrangement - melding om (KF-152)
+3	Den kulturelle spaserstokken
+2	Bli aktivitetsvenn
+2	Påmelding til kurs
+2	Søknad om aktivitetskort for barn og unge
+2	Søknad om arrangement
+1	Aktiv på dagtid - påmelding
+1	Aktiv senior - påmelding
+1	Aktivitet for integrering
+1	Aktiviteter som skal gjennomføres ved endring/opphør av arbeidsforhold
+1	Aktivitetsdagar 8.-10. klasse, 04. juli - 08. juli
+1	Aktivitetskort
+1	Aktivitetskort - søknad
+1	Aktivitetskort for minstepensjonister
+1	Aktivitetsuker på Limagarden
+1	Arbeidsnorsk A2-B1 - påmeldingsskjema
+1	Arrangement - utendørs (KF-643)
+1	Arrangement til kulturkalenderen
+1	Arrangement, søknad om gjennomføring
+1	Arrangementer - skjema for omtale på kommunens hjemmeside og sosiale medier
+1	Arrangementer - søknadsskjema
+1	Arrangementsmelding (små arrangementer)
+1	Arrangementstillatelse
+1	Aukradagen - påmelding
+1	Avvikling av arrangement - søknad
+1	BAPP - påmelding
+1	Babymassasje - påmelding
+1	Badeplasser og aktiviteter
+1	Bekreftelse på gjennomført kurs
+1	Bestilling av billettsalg i Gjøvikhallen
+1	Brann - melding om arrangement
+1	Danseverkstad - påmelding
+1	Dekning av reiseutgifter i forbindelse med foreldrekurs i regi av statped.
+1	Den Kulturelle Spaserstokken
+1	Den kulturelle spaserstokken - tilbod
+1	Den kulturelle spaserstokken, søknadsskjema
+1	Erstatning for kostnader til tiltak som følge av radioaktivitet
+1	Ferieaktivitet for ungdom
+1	Foreldrerettleiingskurs
+1	Fremmedspråk/fordypning/arbeidslivsfag - påmelding eller bytte
+1	Henvendelse til Beredskapsteam ung (BT ung)
+1	ICDP foreldrerettleiing - påmelding
+1	IKKE KLAR: Arrangement, søknad om gjennomføring
+1	Innmelding av programtilbud/søknad: Den kulturelle spaserstokken
+1	Innmeldingsskjema for arrangementer
+1	Innspel til handlingsprogram for idrett og fysisk aktivitet 2026-2030
+1	Kalender arrangement/-hending til nettsida
+1	Kommunedelplan for idrett og fysisk aktivitet
+1	Kultur - rapportskjema for arrangementsgaranti
+1	Kultur - søknad om arrangementsgaranti
+1	Kultur- og idrettsarrangement - søknad
+1	Kurs i Tryggleikssirkelen (COS-P)
+1	Løyve til arrangement
+1	MOT-arrangement - Påmelding
+1	Meld inn arrangement
+1	Meldeskjema for arrangement, utstilling, forestilling, møte eller annen tilstelning
+1	Meldeskjema for salg- og servering av mat på arrangementer o.l.
+1	Møteplasser og aktiviteter for næringslivet
+1	Oppvekstkonferanse -påmelding
+1	PMTO - foreldegruppe - kurs
+1	Politiet.no: Søke eller melde om arrangementer
+1	Påmelding - Ansvarleg vertskap 2021
+1	Påmelding - Vinteridrettslekene i Lierne
+1	Påmelding - valgmedarbeider (skjema.kf.no)
+1	Påmelding Brannkurs JORS
+1	Påmelding Bykonferansen 2026
+1	Påmelding felles foreldremøte 06.mai
+1	Påmelding for å være statist ved beredskapsøvelse
+1	Påmelding legemiddelkurs tilrettelagte tjenester
+1	Påmelding sommarskuleaktivitet
+1	Påmelding sommerskolen 2026
+1	Påmelding til Basecamp 2024
+1	Påmelding til Blåtur
+1	Påmelding til Girl Tech Fest 2025
+1	Påmelding til ICDP-kurs
+1	Påmelding til Inn på Tunet for personer med demens
+1	Påmelding til Jondal leirskule
+1	Påmelding til Kølleseminaret 9. mai
+1	Påmelding til Pårørendegruppe for barn 8-12 år
+1	Påmelding til Pårørendeskolen
+1	Påmelding til Seek'n Find med Ung i Gjøvik
+1	Påmelding til Trysiliaden 2026
+1	Påmelding til ansvarlig vertskapskurs
+1	Påmelding til arrangementer og turer med Ung i Gjøvik
+1	Påmelding til blåtur
+1	Påmelding til borgertog 17. mai
+1	Påmelding til dialogmøte
+1	Påmelding til fagdag om vald i nære relasjonar
+1	Påmelding til folketoget 2026
+1	Påmelding til foreldrekurs i emosjonsfokusert ferdighetstrening
+1	Påmelding til høstskole i Nord-Odal
+1	Påmelding til jegerprøveeksamen
+1	Påmelding til julegrøt JORS
+1	Påmelding til korpskonserter
+1	Påmelding til kurs - KIB/KID
+1	Påmelding til kurs i førstehjelp og HLR
+1	Påmelding til kurs: Få det bedre (september)
+1	Påmelding til pårørandekurs (sept./okt. 2026)
+1	Påmelding til pårørandeskule demens 2026
+1	Påmelding til pårørendekonferansen 2026
+1	Påmelding til sommaraktivitetar 2026 - SLT
+1	Påmelding til sommarcamp
+1	Påmelding til tilrettelagt bading
+1	Påmelding til ut på middag juni 2022
+1	Påmelding «Frisk og gravid»
+1	Påmeldingsskjema
+1	Påmeldingsskjema Bryt voldsarven
+1	Påmeldingsskjema for ambassadører til Sommerles 2026
+1	Påmeldingsskjema til pårørandeskule for pårørande til personar med demens hausten 2025
+1	Rapportering og utbetalingsanmodning ved tildelt offentlig arrangement
+1	Registrering av arrangement i Nord-Odal kommune
+1	Registrering til yrkesrettet kurs - Elverum læringssenter
+1	Samarbeidsavtale mellom Os kommune og prosjekter eller arrangementer innen idrett, kunst og kultur
+1	Send inn arrangement til innbygjarkalender
+1	Skilsmissegrupper - påmelding
+1	Skjema for eksamensforberedende kurs – fagbrev
+1	Skjema for innrapportering av prosjekt og arrangement
+1	Skjema for registrering av arrangement
+1	Sognamaol – påmelding
+1	Sommarskule i Giske 2021
+1	Sommerferieaktiviteter for barn og unge - rapportering
+1	St.Croix-påmelding
+1	Søknad om ansvar for offentlig arrangement
+1	Søknad om arbeid/aktivitet (ÅOA)
+1	Søknad om arrangement 2026
+1	Søknad om arrangement på kommunal grunn
+1	Søknad om arrangement på offentlig sted
+1	Søknad om bevilling til å skjenka alkohol på arrangement
+1	Søknad om bruk av kommunal grunn til arrangement
+1	Søknad om deltaking på fritidsaktivitet
+1	Søknad om festival- og arrangementspott
+1	Søknad om kurs og praksiskompensasjon for spesialister i allmennmedisin
+1	Søknad om permisjon til kurs
+1	Søknad om plass på svømmekurs
+1	Søknad om sommararrangement på Presteneset
+1	Søknad om tillatelse til arrangement
+1	Søknad om transport til Arbeid, aktivitet og fritid
+1	Søknad til aktivitetsfondet
+1	Søknadsskjema - Aktivitetskasse
+1	Søknadsskjema - Den kulturelle spaserstokken
+1	Søknadsskjema for lån av 1900-huset - eit enkelt arrangement
+1	Søknadsskjema kulturelle spaserstokken
+1	Teaterfestivalen påmelding
+1	Tilbakebetaling for U23-billett
+1	Tilbud om sommerskole
+1	Tilrettelagt aktivitet og seniortilbud - søknad
+1	Tilrettelagt aktivitet/arbeid/seniortilbud - søknad
+1	Tryggleikssirkelen (COS-P) - påmelding
+1	Tuning in to teens - Påmelding
+1	Ung i jobb
+1	Ung kultur - mentorordning
+1	Ungdomsklubb - Innmelding/utmelding (KF-157) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Utendørs arrangement på kommunalt areal
+1	Valgfag - påmelding eller søknad om bytte
+1	Vedtak om aktivitetskort
+
+## k:spillemidler (tildelt: tl-spillemidler; 18 skjema)
+3	Spelemidlar - Søknad om idrettsfunksjonell førehandsgodkjenning
+1	Foreløpig interessemelding for søknad om spillemidler til kulturbygg og -arenaer
+1	Forskotering av spelemiddelfond
+1	Forskuttering av spillemidler og momskompensasjon, direkte støtte og garantier
+1	Innmelding av anlegg det skal søkast spelemidlar til
+1	Innmelding av nytt anlegg for spillemiddelfinansiering
+1	Innmelding spillemidler
+1	Spelemidlar (anleggsregisteret.no)
+1	Spelemidlar - anlegg for idrett og fysisk aktivitet (anleggsregisteret)
+1	Spelemidlar - tilskot til kulturbygg (anleggsregisteret)
+1	Spillemidler
+1	Spillemidler - søknad om
+1	Spillemidler til anlegg for idrett og fysisk aktivitet
+1	Statlige spillemidler til idrettsformål (anleggsregisteret.no)
+1	Søknad om forskotering spelemidlar
+1	Søknad om forskuttering av spillemidler
+
+## k:tilskudd-annet (tildelt: tl-andre-tilskudd; 371 skjema)
+10	Kultur- og idrettstilskudd - søknad	[tl-idrett]
+6	Kommunalt næringsfond - søknad om midler	[tl-naeringsfond]
+4	Næringsfondet - søknad om tilskudd (KF-212)	[tl-naeringsfond]
+3	Aktivitetstilskudd	[tl-kulturmidler]
+3	Næringsfondet - søknad om tilskot (KF-212)	[tl-naeringsfond]
+3	Søknad om legatmidler	[tl-legat]
+3	Tilskuddsordninger	[tl-portaler]
+2	Femund-/Trysilvassdraget fiskefond - søknad om tilskudd	[tl-miljo-fiske]
+2	Kommunalt tilskudd	[tl-portaler]
+2	Lån og tilskudd næringsvirksomhet	[tl-naeringsfond]
+2	Næringsfondet - søknad om tilskot	[tl-naeringsfond]
+2	Nærmiljøtilskudd - søknad	[tl-naermiljo]
+2	Stimuleringstilskudd	[tl-kulturmidler]
+2	Søknad om midler fra skipsreder O.R Føreids legat	[tl-legat]
+2	Søknad om støtte til utdanning	[tl-utdanningsstipend]
+2	Søknad om tilskudd fra Kontantkassa	[tl-fritidskasse]
+2	Søknad om tilskudd til vedlikehold av private veier	[tl-private-veier]
+2	Søknad om utbetaling av tilskudd til fjerning av gamle og/eller farlige gjerder
+2	Tilskudd og erstatninger	[tl-portaler]
+2	Tilskudd til private veier	[tl-private-veier]
+2	Tilskuddsportalen	[tl-portaler]
+1	17. mai-tilskudd	[tl-arrangement]
+1	Aktivitetsbasert tilskuddsordning til lokalt næringsliv i Drammen - rapport	[tl-portaler]
+1	Aktivitetsbasert tilskuddsordning til lokalt næringsliv i Drammen - søknad	[tl-portaler]
+1	Aktivitetstilskot	[tl-kulturmidler]
+1	Apoteker Eilif Farsjøs legat	[tl-legat]
+1	Arnt Bergbys fond - søknad
+1	Astrid Johnsen Friksen og Ottar Friksens legat for fremme av sang- musikklivet i Follebu	[tl-legat]
+1	Bertha Berg født Randulfs legat - søknad	[tl-legat]
+1	Bestilling av retting av gravstøtte
+1	Bli med-midler - søknadsskjema
+1	Bredbånd - søke om tilskudd
+1	Dagstur for eldre - søknad om tilskudd
+1	Drenneringstilskudd Lenke til et annet nettsted.
+1	Driftstilskot - lagsarbeid	[tl-kulturmidler]
+1	Driftstilskudd privat veg (KF-543)	[tl-kulturmidler]
+1	ENØK tiltak - søknad om utbetaling av tilskudd
+1	Eivind Sannes legat for studerende ungdom bosatt i Fauske kommune pdf, 12 kB.	[tl-legat]
+1	Erklæring - Transportstøtte (PDF, 256 kB)
+1	Etableringstilskot til fastlegar
+1	Etableringstilskudd - Søknad (5528)
+1	Ettersendelse av dokumentasjon til søknad om innflyttertilskudd til studenter	[tl-rekruttering]
+1	Festivalstøtte
+1	Festivalstøtte - søknadsskjema
+1	Festivaltilskudd søknadskjema pdf, 88 kB, åpnes i nytt vindu.
+1	Flåtefondet - søknad om tilskudd (KF-212B)
+1	Folkehelse - Søknad om tilskudd	[tl-folkehelsemidler]
+1	Fond kraftkontrakten	[tl-legat]
+1	Frivillig aktivitetssenter - søknad om tilskudd	[tl-kulturmidler]
+1	Frivillighetsmidler - rapport etter mottatt tilskudd	[tl-portaler]
+1	Fylkeskommunale tilskuddsordningar (mrfylke.no)	[tl-portaler]
+1	Grendehus - Søknad om tilskott til drift	[tl-naermiljo]
+1	Grendeutvalg - søknad om driftstilskudd	[tl-naermiljo]
+1	Haugesund bys utdanningslegat STI	[tl-legat]
+1	Helse- og velferdsformål - søknad om tilskudd	[tl-helse-velferd]
+1	Hildur og Arthur Gjerdes legat - søknad	[tl-legat]
+1	Høringsinnspill- forskrift om tilskudd
+1	Idrett og friluftsliv - Søknad om drifts- og aktivitetstilskudd	[tl-idrett]
+1	Idrett og friluftsliv - Søknad om utdanningstilskudd	[tl-idrett]
+1	Idrettsfondet - søknad om tilskudd	[tl-idrett]
+1	Ikke kommunale anlegg - på privat grunn, søknad om tilskudd	[tl-idrett]
+1	Integreringsarbeid i regi av frivillige organisasjoner (IMDi-midler) - søknad om tilskudd	[tl-integrering]
+1	Internasjonalt og flerkulturelt arbeid - tilskudd (KF-272)	[tl-kulturmidler]
+1	Internskjema: tilskot til utbetaling
+1	Jarls Ungdomsfond - rapport etter mottatt tilskudd	[tl-portaler]
+1	Kommunal kontantstønad
+1	Kommunal kontantstøtte
+1	Kommunalt næringsfond - søknad om midlar	[tl-naeringsfond]
+1	Kommunalt nærmiljø-/lekeplasstilskudd	[tl-naermiljo]
+1	Kommuneantikvarens tilskuddsordning	[tl-portaler]
+1	Kontaktskjema til Familie- og ungdomsstøtte.
+1	Kontaktskjema til familie- og ungdomsstøtte
+1	Kontantkassa - søknad om tilskudd	[tl-fritidskasse]
+1	Kraftfondet - søknad om tilskudd
+1	Kultur - Bjørn Dæhlies fond til skiidrettens fremme i Nannestad	[tl-idrett]
+1	Kultur - Grunntilskudd søknad	[tl-kulturmidler]
+1	Kultur - Søknad om aktivitetstilskudd	[tl-kulturmidler]
+1	Kultur - Søknad om driftsstøtte (HKO-22)	[tl-kulturmidler]
+1	Kultur - søknad om etableringstilskudd	[tl-kulturmidler]
+1	Kultur - søknad om grunnstønad	[tl-kulturmidler]
+1	Kultur - søknad om ledertreningstilskudd	[tl-kulturmidler]
+1	Kultur - søknad om tilskudd til inkludering og rekruttering	[tl-barn-unge]
+1	Kultur - tilskot til friluftslivstiltak	[tl-kulturmidler]
+1	Kultur og fritid - Rapportskjema SalMar-midler	[tl-portaler]
+1	Kultur søknader, tilskudd, midler	[tl-kulturmidler]
+1	Kultur- og frivillighetsmidler - driftstilskudd	[tl-kulturmidler]
+1	Kultur- og frivillighetsmidler - prosjekttilskudd	[tl-portaler]
+1	Kultur- og idrettstilskudd	[tl-idrett]
+1	Kultur- og idrettstilskudd - Prosjekttilskudd	[tl-portaler]
+1	Kultur- og idrettstilskudd - Åpen ordning - Søknad	[tl-idrett]
+1	Kulturelle spaserstokken - søknad om tilskudd (word)	[tl-kulturmidler]
+1	Kulturminne - tilskot til vern	[tl-kulturmidler]
+1	Kulturprosjekt - Søke om tilskudd	[tl-portaler]
+1	Legat for allmennyttige formål	[tl-legat]
+1	Legat for individuelle behov	[tl-legat]
+1	Legat for ungdom under utdanning	[tl-legat]
+1	Legat for utdanning	[tl-legat]
+1	Legat til sosiale formål i Fredrikstad STI	[tl-legat]
+1	Legat, Peder Skiakers	[tl-legat]
+1	Legatmidler fra Guttorm og Karoline Østvik-Tessems legat	[tl-legat]
+1	Legatmidler fra Karen Vallem Aksnes legat	[tl-legat]
+1	Legatmidler fra Ragnhild Margrethe Øverland Skjemstads legat	[tl-legat]
+1	Legatmidler til helse- og sosialformål	[tl-legat]
+1	Legatmidler til undervisningsformål	[tl-legat]
+1	Leikeplass - søknad om tilskot
+1	Lekeplass - Søknad om tilskudd
+1	Lilly og Jacob Jacobsens legat - søknad	[tl-legat]
+1	Løypekjøring - tilskudd
+1	Løypetilskudd i Levanger kommune
+1	Nasjonaljubileet 2030 – midler til tiltak i Verdal	[tl-arrangement]
+1	Næringsfond - søknad om lån eller tilskot	[tl-naeringsfond]
+1	Næringsfond - søknad om støtte	[tl-naeringsfond]
+1	Næringsfond - søknad om tilskot kommunalt næringsfond	[tl-naeringsfond]
+1	Næringsfondet - søknad om tilskudd og lån	[tl-naeringsfond]
+1	Næringsstøtte	[tl-naeringsfond]
+1	Næringsstøtte - Søknad om	[tl-naeringsfond]
+1	Nærmiljøtilskudd - søknad (5028)	[tl-naermiljo]
+1	Nærmiljøtilskudd Vennesla	[tl-naermiljo]
+1	Prosjektstønad kultur, idrett og fritid (4036)	[tl-portaler]
+1	Prosjekttilskudd	[tl-portaler]
+1	Ragnhild og Kristian Nilsens legat - søknadsskjema	[tl-legat]
+1	Rapport - IMDi-tilskudd til integreringsarbeid	[tl-portaler]
+1	Rapport - Tilskudd til ferie for unge voksne med stort hjelpebehov	[tl-portaler]
+1	Rapport - økonomisk støtte til næringsutvikling	[tl-portaler]
+1	Rapport etter mottatte IMDi-midler	[tl-portaler]
+1	Rapport etter nærmiljøtilskudd i Halden sentrum	[tl-portaler]
+1	Rapport for bruk av tilskudd i bydelene/tilskudd fra bydels- og kommunedelsutvalgene	[tl-portaler]
+1	Rapport for tilskudd fra Haugesund kommune	[tl-portaler]
+1	Rapport på mottatt ALLEMED-tilskudd	[tl-portaler]
+1	Rapportering av mottatt tilskudd	[tl-portaler]
+1	Rapportering på IMDI tilskot 2025	[tl-portaler]
+1	Rapportering på tilskot	[tl-portaler]
+1	Rapportering tilskudd	[tl-portaler]
+1	Rapporteringskjema for tilskudd til helse- og velferdsformål	[tl-portaler]
+1	Rapporteringsskjema - tilskudd til sosiale entreprenører	[tl-barn-unge]
+1	Rapporteringsskjema for frivillighets- og inkluderingsfondet, kultur- og idrettstilskudd	[tl-barn-unge]
+1	Rapporteringsskjema mottatte tilskudd	[tl-portaler]
+1	Rapporteringsskjema tilskudd	[tl-portaler]
+1	Rapportskjema tilskudd (KF-693)	[tl-portaler]
+1	Raskiftet-fondet - søknad om tilskudd
+1	Registrering av støtte i støtteregister	[tl-portaler]
+1	Retningslinjer for kulturstøtte i Fauske kommune (endret 19.04.17) pdf, 468 kB, åpnes i nytt vindu.	[tl-kulturmidler]
+1	Samlet legat for Løten	[tl-legat]
+1	Skien legatfond til sosiale formål	[tl-legat]
+1	Sosiallegat til økonomisk vanskeligstilte - søknad	[tl-legat]
+1	Stadfesting av vilkår for tilskot frå næringsfondet	[tl-naeringsfond]
+1	Stavanger arbeidsskoles legat - søknad	[tl-legat]
+1	Stavanger bys vel legat - søknad	[tl-legat]
+1	Stimuleringstilskot - Søknad om (KF-832)	[tl-kulturmidler]
+1	Stønad frå fond for rekruttering, utvikling og omstilling - leiar si vurdering
+1	Stønad frå fond for rekruttering, utvikling og omstilling - søknad
+1	Stønad til kompetanseheving	[tl-digitalisering]
+1	Støtte for tilrettelegging for lading av elbil
+1	Støtte til ENØK-tiltak
+1	Støtte til bekjempelse av fremmede plantearter
+1	Støtte til bomutgifter
+1	Støtte til drift av klubbhus/grendehus/forsamlingslokale	[tl-naermiljo]
+1	Støtte til kjøp av el-sykkel - utbetalingsskjema
+1	Støtte til kjøp av elsykkel – Utbetalingsskjema
+1	Støtte til skiløyper	[tl-idrett]
+1	Støtte til turstier
+1	SØKNAD OM TILSKUDD TIL "UNG JOBB"	[tl-barn-unge]
+1	Søk etableringstilskot (multiform)
+1	Søk om tilskot til utgreiing og prosjektering	[tl-portaler]
+1	Søk om tilskudd til inkludering og tilrettelegging	[tl-barn-unge]
+1	Søk om tilskudd til målrettet tiltak langs den Trondhjemske postveg
+1	Søkbare tilskuddsordninger - kommunale	[tl-portaler]
+1	Søke om støtte til kompetanseheving Helse og velferd	[tl-digitalisering]
+1	Søknad - oppdrag som støtte-/treningskontakt
+1	Søknad etableringstilskudd
+1	Søknad om ALLEMED-tilskudd
+1	Søknad om Alf Mjøens kulturlegat	[tl-legat]
+1	Søknad om anleggstilskudd	[tl-idrett]
+1	Søknad om bidrag fra Bjerken, Bya og Ekkers legat	[tl-legat]
+1	Søknad om byggetilskudd
+1	Søknad om driftstilskudd	[tl-kulturmidler]
+1	Søknad om driftstilskudd/husleietilskudd til egne anlegg/lokaler	[tl-idrett]
+1	Søknad om etablererstøtte fra Krødsherad kommune	[tl-naeringsfond]
+1	Søknad om kommunal kontantstønad
+1	Søknad om kompetansetilskudd – studier innen helse- og sosialfag 2026/2027	[tl-helse-velferd]
+1	Søknad om kultur- og idrettstilskudd	[tl-idrett]
+1	Søknad om kurstilskudd
+1	Søknad om lån/tilskudd fra Næringsfond	[tl-naeringsfond]
+1	Søknad om lønnstilskudd til sommerjobb	[tl-barn-unge]
+1	Søknad om medlemstilskudd
+1	Søknad om midlar frå FAU
+1	Søknad om midler fra Elverum kommunes stiftelser
+1	Søknad om midler fra Holtefondet
+1	Søknad om midler fra Jan Martin Møllers minnefond	[tl-legat]
+1	Søknad om midler fra Kraftfondet
+1	Søknad om midler fra Rendalen pleie-, omsorg- og sosiallegat	[tl-legat]
+1	Søknad om midler fra fiskefondet for Essand og Stugusjøen	[tl-miljo-fiske]
+1	Søknad om nærmiljøtilskudd for Hillevåg	[tl-naermiljo]
+1	Søknad om nærmiljøtilskudd for nordøstre del av Storhaug	[tl-naermiljo]
+1	Søknad om nærmiljøtilskudd i Kvernevik	[tl-naermiljo]
+1	Søknad om sponsorstøtte
+1	Søknad om starttilskudd	[tl-kulturmidler]
+1	Søknad om stønad fra Randerslegatene	[tl-legat]
+1	Søknad om stønad fra andre legater	[tl-legat]
+1	Søknad om stønad til kompetanseheving	[tl-digitalisering]
+1	Søknad om støtte fra alkoholavgiftfondet til rusforebyggende tiltak	[tl-barn-unge]
+1	Søknad om støtte fra kommunens næringsfond	[tl-naeringsfond]
+1	Søknad om støtte frå Volda kommune sitt kraftfond
+1	Søknad om støtte frå næringsfondet	[tl-naeringsfond]
+1	Søknad om støtte til bredbåndsutbygging i Lund kommune
+1	Søknad om støtte til kurs/seminar (KF-590B)
+1	Søknad om støtte til private vegar	[tl-private-veier]
+1	Søknad om støtte til skjermbriller/databriller
+1	Søknad om støtte til spesielle prosjekt	[tl-portaler]
+1	Søknad om støtte til utdanning (KF-590-1224)	[tl-utdanningsstipend]
+1	Søknad om støtte til varmepumpe og vedomn
+1	Søknad om støtte: «Effektive leiargrupper»
+1	Søknad om tilskot frå Folkepulsen i Hå
+1	Søknad om tilskot frå Guleslettene vindkraft
+1	Søknad om tilskot frå Kontantkassa	[tl-fritidskasse]
+1	Søknad om tilskot frå formannskapet sin pott	[tl-portaler]
+1	Søknad om tilskot frå kontantkassa	[tl-fritidskasse]
+1	Søknad om tilskot frå utviklingsfondet for Naustdal-Gjengedal landskapsvernområde	[tl-portaler]
+1	Søknad om tilskot til ENØK-tiltak
+1	Søknad om tilskot til ferietur. Søknadfrist 1 mai
+1	Søknad om tilskot til forprosjekt - Bygg Bygland	[tl-portaler]
+1	Søknad om tilskot til kalking av vassdrag	[tl-miljo-fiske]
+1	Søknad om tilskot til kompetanseheving - Bygg Bygland	[tl-digitalisering]
+1	Søknad om tilskot til nærmiljøtiltak	[tl-naermiljo]
+1	Søknad om tilskot til nødstraumsaggregat	[tl-beredskap]
+1	Søknad om tilskot/lån frå Kraftfondet (multiform)
+1	Søknad om tilskott frå Bokn næringsfond	[tl-naeringsfond]
+1	Søknad om tilskudd fra Grane næringsfond	[tl-naeringsfond]
+1	Søknad om tilskudd fra Grønt fond Hurdal kommune
+1	Søknad om tilskudd fra Inkluderingsfondet	[tl-barn-unge]
+1	Søknad om tilskudd fra Kjapt Svar
+1	Søknad om tilskudd fra Lesja Næringsfond	[tl-naeringsfond]
+1	Søknad om tilskudd fra Restaureringsfondet
+1	Søknad om tilskudd fra alkoholavgiftsfondet	[tl-barn-unge]
+1	Søknad om tilskudd fra brøytefondet
+1	Søknad om tilskudd fra fond for rusforebygging	[tl-barn-unge]
+1	Søknad om tilskudd fra kommunal kompensasjonsordning i Porsanger
+1	Søknad om tilskudd fra næringsfond - KOMPLETT KOPI	[tl-naeringsfond]
+1	Søknad om tilskudd fra nærmiljøutvalg i Sandefjord kommune	[tl-naermiljo]
+1	Søknad om tilskudd inkluderende og aktive møteplasser
+1	Søknad om tilskudd investeringer i skiløyper og stier	[tl-idrett]
+1	Søknad om tilskudd og lån
+1	Søknad om tilskudd til bokutgivelse
+1	Søknad om tilskudd til drift og vedlikehold for privat veg	[tl-private-veier]
+1	Søknad om tilskudd til energireduserende tiltak for lokale bedrifter i Sigdal kommune	[tl-naeringsfond]
+1	Søknad om tilskudd til etablering i Grane kommune
+1	Søknad om tilskudd til forstudie - Bygg Bygland
+1	Søknad om tilskudd til hjertestarter	[tl-beredskap]
+1	Søknad om tilskudd til integreringsarbeid	[tl-integrering]
+1	Søknad om tilskudd til kalking	[tl-miljo-fiske]
+1	Søknad om tilskudd til lekeplass
+1	Søknad om tilskudd til løypekjøring
+1	Søknad om tilskudd til piggdekk til sykkel
+1	Søknad om tilskudd til plastpresse
+1	Søknad om tilskudd til privat vei
+1	Søknad om tilskudd til studiehub eller etablering av arbeidsplasser i distriktene
+1	Søknad om tilskudd til utredning og prosjektering	[tl-portaler]
+1	Søknad om tilskudd til vedlikehold av privat veg	[tl-private-veier]
+1	Søknad om utdanningstilskot for tilsette	[tl-utdanningsstipend]
+1	Søknad på tilskudd forebygging hos eldre
+1	Søknad på tilskudd ved etablering av foretak
+1	Søknad til Kristen O. Jensen legat STI	[tl-legat]
+1	Søknad til legat og stiftingar	[tl-legat]
+1	Søknadsskjema - Transportstøtte (PDF, 293 kB)
+1	Søknadsskjema - midler fra Kongsvinger kommunale fiskefond	[tl-miljo-fiske]
+1	Søknadsskjema 17. mai – Tilskudd	[tl-arrangement]
+1	Søknadsskjema HMS-midler
+1	Søknadsskjema for nærmiljøtilskudd for Halden sentrum	[tl-naermiljo]
+1	Søknadsskjema innflyttertilskudd til studenter	[tl-rekruttering]
+1	Tilbakemelding frå støtte/treningskontakt
+1	Tildeling av midler fra landsbyfondet
+1	Tilskot frå Kontantkassa.no	[tl-fritidskasse]
+1	Tilskot frå kontantkassa - søknad	[tl-fritidskasse]
+1	Tilskot leikeplass
+1	Tilskot til flaumførebyggjande eller skadereduserande tiltak - ettersending av vedlegg til søknad
+1	Tilskot til integreringsfremjande tiltak	[tl-integrering]
+1	Tilskot til leikeplassar
+1	Tilskot til utgreiing og prosjektering - søknad	[tl-portaler]
+1	Tilskot til vedlikehald av privat veg (KF-547-4036)	[tl-private-veier]
+1	Tilskudd - Naturforbedrende tiltak
+1	Tilskudd - Prøv selv
+1	Tilskudd - ettersending av dokumentasjon
+1	Tilskudd - privat vedlikehold av vei
+1	Tilskudd for fjerning av fremmedarter
+1	Tilskudd fra Utviklingsfond	[tl-portaler]
+1	Tilskudd hos Innlandet fylkeskommune
+1	Tilskudd næringsfond	[tl-naeringsfond]
+1	Tilskudd og priser	[tl-kulturpris]
+1	Tilskudd og støtte
+1	Tilskudd til anleggsutbygging	[tl-idrett]
+1	Tilskudd til drift med taubane, hest o.a. (inkl. vanskelig/vekslende transport) Lenke til et annet nettsted.
+1	Tilskudd til ferie for voksne personer med stort hjelpebehov. Frist for søknad: 1. mai 2026	[tl-helse-velferd]
+1	Tilskudd til helse og velferdsformål
+1	Tilskudd til inkludering av utøvere med nedsatt funksjonsevne 6-19 år	[tl-barn-unge]
+1	Tilskudd til innlevering av piggtråd
+1	Tilskudd til integreringsarbeid	[tl-integrering]
+1	Tilskudd til kommunalt rusarbeid og forebygging
+1	Tilskudd til ledsager ved feriereiser
+1	Tilskudd til løypepreparering
+1	Tilskudd til næringsformål	[tl-naeringsfond]
+1	Tilskudd til nærmiljøprosjekt Strømsø 2030 - søknad	[tl-portaler]
+1	Tilskudd til private bydelshus	[tl-naermiljo]
+1	Tilskudd til rehabilitering/energioppgradering av verneverdige hus utbetalingsskjema
+1	Tilskudd til rådgivning for nye bønder
+1	Tilskudd til sosiale entreprenører	[tl-barn-unge]
+1	Tilskudd til stiftelser, institusjoner og større satsinger
+1	Tilskudd til studenter som flytter til Bodø	[tl-rekruttering]
+1	Tilskudd til studentoppgave for Gjøvik kommune	[tl-rekruttering]
+1	Tilskudd til tettere planting som klimatiltak Lenke til et annet nettsted.
+1	Tilskudd til treningsleie - leiekontrakt
+1	Tilskudd til utredning og prosjektering - søknad	[tl-portaler]
+1	Tilskudd til veibygging Lenke til et annet nettsted.
+1	Tilskudd til videreføring av jubileumsprosjekter	[tl-portaler]
+1	Tilskudd til å styrke kjønns- og seksualitetsmangfold
+1	Tilskudd ved svikt i honningproduksjon
+1	Tilskudd – Hamarøy kommune Kultur og næringsfondet	[tl-kulturmidler]
+1	Tilskuddsmidler til fisk og vilttiltak - Austerdalsvassdraget	[tl-miljo-fiske]
+1	Tilskuddsordning - Personer / familier i lavinntekt	[tl-portaler]
+1	Tormod Vikens legat	[tl-legat]
+1	Trykk her for å sende inn sluttrapport for prosjekttilskot.	[tl-portaler]
+1	Trykk her for å søkje driftstilskot.	[tl-kulturmidler]
+1	Trysil kommunes bokfond - søknad om tilskudd
+1	Turløyper og skianlegg - tilskot til drift	[tl-idrett]
+1	UNDER REV: Prosjekttilskudd til integreringsarbeid i Lindesnes kommune	[tl-portaler]
+1	Ung i Askvoll-midlar	[tl-barn-unge]
+1	Ungdomsrådet - Økonomisk støtte	[tl-ungdomsmidler]
+1	Utdanningslegat - søknadsskjema	[tl-legat]
+1	Utdanningslegat for studerende ungdom og voksne i Stavanger - søknad	[tl-legat]
+1	Vedlikeholdstilskudd grendehus/samfunnshus	[tl-naermiljo]
+1	Årlig avtale om bruk av midler i USB satsningen
+1	Økonomisk støtte næringsutvikling - søknad	[tl-naeringsfond]
+1	​Bolyst - søknad om støtte fra Bolystfondet
+
+## k:torg-salgsplass (tildelt: tl-torg; 61 skjema)
+15	Torg-/salgsplass - søknad
+6	Søknad om torgplass
+2	Leige av torgplass
+2	Plass på torg og offentlige frimoråder
+1	Kontakt kommunetorget
+1	Leie av gategrunn til salg
+1	Leie av hele torget og/eller gågate
+1	Leie av kommunalt areal
+1	Leie av plass på torget, gågata eller glasshuset
+1	Leie av torg eller uterom til arrangementer
+1	Leie av torgplass, salgsplass og standplass
+1	Leie kommunal gategrunn 2026
+1	Leige av torg og anna areal - Søknad
+1	Leige av torg og anna areal - søknad
+1	Melding til servicetorget
+1	Referat fra drøftingsmøte i offentlig grunnskole
+1	Salgsplass til 17. mai på Domkirkeplassen - søknad
+1	Standplass, torgplass, matvogn
+1	Søk om å leie offentlig areal - gategrunn (skjema.kf.no)
+1	Søknad for bruk av offentlig areal i Flekkefjord kommune (Type B)
+1	Søknad om bruk av kommunale utearealer - til arrangement, torgplass eller matvogn
+1	Søknad om bruk av kommunalt område
+1	Søknad om bruk av offentlig areal (Type A)
+1	Søknad om bruk av plass på Bø torg og/eller Evjudalen friluftspark
+1	Søknad om leie av offentlig grunn til salgsvirksomhet (stand og torghandel)
+1	Søknad om leie av torgplass
+1	Søknad om leie av torgplass i Moskenes kommune
+1	Søknad om leie av torgplass i Vågan kommune
+1	Søknad om leige av kommunal grunn / torg / bodplass
+1	Søknad om leige av torgplass i Vik kommune
+1	Søknad om tillatelse til legging av ledning/ eller anlegg i kommunal gategrunn
+1	Søknad om torg-/salgsplass (KF-243) Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Søknad om torg-/salgsplass (MF-44)
+1	Søknad om torg-/salgsplass Lenke til et annet nettsted, åpnes i nytt vindu.
+1	Søknad om torg-/salsplass
+1	Søknad om å leie hele torget
+1	Torg/salgplass - søknad
+1	Torgleie - søknad
+1	Torgplass - søknad om (KF-244-3218)
+1	Utlån av kommunal gategrunn/parkanlegg/friluftsområde (KF-590)
+
+## k:tt-kort (tildelt: tl-tt-kort; 47 skjema)
+7	Transporttjeneste for funksjonshemmede (TT-kort) - søknad
+5	Søknad om TT-kort
+3	Transporttjeneste for funksjonshemmede (TT-ordning)(KF-111)
+2	TT-kort
+2	TT-kort (søknad via Vestland fylkeskommune)
+1	Legeerklæring for søknad om TT-kort (PDF, 227 kB)
+1	Legeerklæring til søknad om TT-kort
+1	Legeerklæring til søknad om tilrettelagt transport (TT-kort)
+1	Reiserett med transporttjenesten – søknad pdf, 33 kB.
+1	Søk om TT-kort (PDF, 50 kB)
+1	Søknad om TT-kort (tilrettelagt transport)
+1	Søknad om TT-kort og legeerklæring
+1	Søknad om tilrettelagt transport (TT-kort)
+1	Søknad om å bli TT-bruker
+1	Søknadsskjema og legeerklæring for TT-kort.
+1	TT- kort (tillrettelagt transport) - søknad
+1	TT-kort Søknadskjema
+1	TT-kort legeerklæring
+1	TT-kort skjema legeerklæring
+1	TT-kort søknad
+1	TT-kort veiledning
+1	TT-ordning legeerklæring
+1	TT-ordning søknadskjema
+1	Tilrettelagt transport (TT - Kort)
+1	Tilrettelagt transport (TT) - søknadsskjema
+1	Tilrettelagt transport (TT-kort)
+1	Tilrettelagt transport - søknad og legeerklæring
+1	Tilrettelagt transport - søknad om TT-kort
+1	Transporttjeneste for funksjonshemmede
+1	Transporttjeneste for funksjonshemmede (TT-ordningen) - Søknadsskjema
+1	Transporttjeneste for personer med funksjonsnedsettelse i Nordland
+1	Transporttjeneste for personer med funksjonsnedsettelse i Nordland - Legeerklæring
+1	Transporttjenesten i Troms Fylke (TT-kort) pdf, 128 kB, åpnes i nytt vindu.
+
+## t:busskort-flytting-gratis-grimstad-melder-som-studente (tildelt: tl-rekruttering; 2 skjema)
+2	Gratis busskort for studenter som melder flytting til Grimstad kommune
+
+## t:digitaliseringsmidle (tildelt: tl-digitalisering; 2 skjema)
+2	Søknad om digitaliseringsmidler
+
+## t:folkehelsemidle (tildelt: tl-folkehelsemidler; 3 skjema)
+2	Folkehelsemidler - søknad
+1	Søknad om folkehelsemidler
+
+## t:skuddpremie-utbetaling (tildelt: tl-andre-tilskudd; 2 skjema)
+1	Skjema for utbetaling av skuddpremie
+1	Skjema for utbetaling av skuddpremie (PDF, 107 kB)
+
+## t:tildeling-tomt (tildelt: tl-tomt; 3 skjema)
+3	Søknad om tildeling av tomt
+
+## t:treningstide (tildelt: tl-leie-lokaler; 3 skjema)
+2	Søknad om treningstider
+1	Søknad treningstider

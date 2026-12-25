@@ -1,0 +1,2164 @@
+{
+ "fro": 20261230,
+ "n": 120,
+ "populasjon": 10181,
+ "utvalg": [
+  {
+   "id": "02d64c54-39e8-487b-b6dd-72c7937b497b",
+   "skjemanavn": "Serverings- og/eller skjenkeløyve",
+   "url": "https://dialog.voss.kommune.no/dialogue/VKO-70",
+   "kommune": "VOSS HERAD",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere skjenking av alkohol.",
+     "resultat": "Skjenkebevilling.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    },
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "02f62e32-e63c-4d0e-9bf3-6ba67af6af1e",
+   "skjemanavn": "Søknad om parkeringsbevis for forflytningshemmede",
+   "url": "https://dialog.krodsherad.kommune.no/dialogue/KKO-44",
+   "kommune": "KRØDSHERAD KOMMUNE",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "omrade": "Samferdsel",
+     "pliktart": "plikt",
+     "formal": "Gi personer med nedsatt gangfunksjon tilgang til parkering.",
+     "resultat": "Parkeringskort.",
+     "hjemmel": "forskrift om parkering for forflytningshemmede § 3, § 5"
+    }
+   ]
+  },
+  {
+   "id": "03aa2b74-381f-449c-a635-acf4e1ce8899",
+   "skjemanavn": "Vielse - bestilling (MF-2)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=4851&externalId=5622&languageCode=nb",
+   "kommune": "PORSANGER KOMMUNE",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "omrade": "Sivile rettigheter",
+     "pliktart": "plikt",
+     "formal": "Gi alle et tilgjengelig vigselstilbud.",
+     "resultat": "Vigsel.",
+     "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3"
+    }
+   ]
+  },
+  {
+   "id": "045e2207-9e07-48f6-ae69-f537ff75486b",
+   "skjemanavn": "Serveringsbevilling - søknad",
+   "url": "https://skjema.no/noreuvdal/702429",
+   "kommune": "NORE OG UVDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "060ebe33-24b9-4eec-ad82-6a37896da16d",
+   "skjemanavn": "Skjenkebevilling - ambulerende eller enkeltanledning",
+   "url": "https://dialog.verdal.kommune.no/dialogue/VEK-48",
+   "kommune": "VERDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-enkelt",
+     "tittel": "Skjenkebevilling for en enkelt anledning",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Tillate skjenking ved ett arrangement.",
+     "resultat": "Bevilling for én anledning.",
+     "hjemmel": "alkoholloven § 1-6 andre ledd"
+    },
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Tillate skjenking i sluttet selskap på ulike steder.",
+     "resultat": "Godkjenning av skjenking etter kommunens ambulerende bevilling for en enkelt anledning.",
+     "hjemmel": "alkoholloven § 4-5"
+    }
+   ]
+  },
+  {
+   "id": "0ac62363-353c-4c9c-a4d1-4d5e1833c018",
+   "skjemanavn": "Eiendomsskatt i Lillesand og Birkenes kommuner: Klage på takst satt av kommunen",
+   "url": "https://dialog.birkenes.kommune.no/dialogue/BKO-12",
+   "kommune": "BIRKENES KOMMUNE",
+   "tildelt": [
+    {
+     "id": "eskatt-klage",
+     "tittel": "Klage på eiendomsskatt og omtaksering",
+     "omrade": "Eiendomsskatt",
+     "pliktart": "kompetanse",
+     "formal": "Sikre riktig takst og utskriving.",
+     "resultat": "Ny behandling av takst eller skatt.",
+     "hjemmel": "eigedomsskattelova § 19, § 20, § 8A-3 femte ledd, § 8A-3 sjette ledd"
+    }
+   ]
+  },
+  {
+   "id": "0f8cf75d-9dd0-4afa-913b-65f004c6f394",
+   "skjemanavn": "Felling av tre/rydding av kratt på kommunal grunn - søknad",
+   "url": "https://dialog.vik.kommune.no/dialogue/VKO-27",
+   "kommune": "VIK KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-felling-traer",
+     "tittel": "Felling av trær på kommunal grunn",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "116391ab-df58-42db-b320-1a7d06b12bac",
+   "skjemanavn": "Skjema Grunnskole/Forberedende opplæring voksne (FOV)",
+   "url": "https://dialog.vennesla.kommune.no/dialogue/VKO-62",
+   "kommune": "VENNESLA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gi voksne uten fullført grunnskole forberedende opplæring.",
+     "resultat": "Vedtak om opplæring.",
+     "hjemmel": "opplæringslova § 18-2, § 28-1 første ledd"
+    }
+   ]
+  },
+  {
+   "id": "141b81a9-1f69-4f6f-95c7-1e39084f242c",
+   "skjemanavn": "Serverings- og/eller skjenkebevilling (KF-123)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=247&externalId=5534&languageCode=nb",
+   "kommune": "KARLSØY KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere skjenking av alkohol.",
+     "resultat": "Skjenkebevilling.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    },
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "1be39405-374f-4b36-b5c6-365bf5859977",
+   "skjemanavn": "Skjenkebevilling - søknad om bevilling for lukket selskap (ambulerende)",
+   "url": "https://skjema.no/loppa/702436",
+   "kommune": "LOPPA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Tillate skjenking i sluttet selskap på ulike steder.",
+     "resultat": "Godkjenning av skjenking etter kommunens ambulerende bevilling for en enkelt anledning.",
+     "hjemmel": "alkoholloven § 4-5"
+    }
+   ]
+  },
+  {
+   "id": "1bf34a2e-9809-47ad-8702-3117f2b6cc93",
+   "skjemanavn": "Skjenkebevilling - søknad om bevilling for lukket selskap (ambulerende)",
+   "url": "https://dialog.marker.kommune.no/dialogue/MAK-45",
+   "kommune": "MARKER KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-ambulerende",
+     "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Tillate skjenking i sluttet selskap på ulike steder.",
+     "resultat": "Godkjenning av skjenking etter kommunens ambulerende bevilling for en enkelt anledning.",
+     "hjemmel": "alkoholloven § 4-5"
+    }
+   ]
+  },
+  {
+   "id": "1f056a6d-7b9a-4095-8caf-6eb6f212906d",
+   "skjemanavn": "Godkjenning av barnehager, skoler og SFO - meldeskjema",
+   "url": "https://dialog.rauma.kommune.no/dialogue/RKO-92",
+   "kommune": "RAUMA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "mhv-skole-bhg",
+     "tittel": "Godkjenning av skoler og barnehager (helse og miljø)",
+     "omrade": "Miljørettet helsevern",
+     "pliktart": "plikt",
+     "formal": "Sikre helsemessig forsvarlige skoler og barnehager.",
+     "resultat": "Godkjenning.",
+     "hjemmel": "forskrift om helse og miljø i barnehager, skoler og SFO § 15"
+    }
+   ]
+  },
+  {
+   "id": "2058644e-02d3-411e-85cb-708c5ff14a0f",
+   "skjemanavn": "Plan for varsling og sikring av vegarbeid",
+   "url": "https://skjema.no/vaga/705432",
+   "kommune": "VÅGÅ KOMMUNE",
+   "tildelt": [
+    {
+     "id": "veg-graving",
+     "tittel": "Gravetillatelse i kommunal veg og grunn",
+     "omrade": "Samferdsel",
+     "pliktart": "plikt",
+     "formal": "Ivareta veg og ledninger ved graving.",
+     "resultat": "Gravetillatelse.",
+     "hjemmel": "veglova § 32, § 57 andre ledd bokstav a"
+    }
+   ]
+  },
+  {
+   "id": "210a7170-1cba-49f2-9f42-3f4d9b30c6b7",
+   "skjemanavn": "Leiekjøring med snøskuter",
+   "url": "https://dialog.tolga.kommune.no/dialogue/TKO-13",
+   "kommune": "TOLGA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "motorferdsel",
+     "tittel": "Dispensasjon for motorferdsel i utmark",
+     "omrade": "Natur og friluftsliv",
+     "pliktart": "plikt",
+     "formal": "Begrense motorferdsel i utmark.",
+     "resultat": "Dispensasjon.",
+     "hjemmel": "motorferdselloven § 6, § 4a; forskrift for bruk av motorkjøretøyer i utmark § 5, § 6"
+    }
+   ]
+  },
+  {
+   "id": "219d39dc-7b98-4740-bb7c-96b76467fe36",
+   "skjemanavn": "Parkeringstillatelse for forflytningshemmede - søknad",
+   "url": "https://skjema.no/alta/700391",
+   "kommune": "ALTA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "omrade": "Samferdsel",
+     "pliktart": "plikt",
+     "formal": "Gi personer med nedsatt gangfunksjon tilgang til parkering.",
+     "resultat": "Parkeringskort.",
+     "hjemmel": "forskrift om parkering for forflytningshemmede § 3, § 5"
+    }
+   ]
+  },
+  {
+   "id": "2944096b-5dcb-4dc3-b36b-f8489c7ec07c",
+   "skjemanavn": "Krav om retting av feil og manglar i matrikkelen",
+   "url": "https://skjema.kf.no/FormsEngine/Home/FrontPage?wizardid=4714&resultsetindex=1&externalid=4617&languagecode=nn",
+   "kommune": "KVINNHERAD KOMMUNE",
+   "tildelt": [
+    {
+     "id": "matr-retting",
+     "tittel": "Retting av matrikkelen",
+     "omrade": "Matrikkel og geodata",
+     "pliktart": "plikt",
+     "formal": "Rette feil i matrikkelen.",
+     "resultat": "Rettet matrikkel.",
+     "hjemmel": "matrikkellova § 26"
+    }
+   ]
+  },
+  {
+   "id": "2966fbde-a5d9-4f9f-95da-c1fa6259beb0",
+   "skjemanavn": "Musikk-/kulturskole - Opptak, fornying og utmelding",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5719&externalId=4030&languageCode=nn",
+   "kommune": "NISSEDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-kulturskole",
+     "tittel": "Kulturskole",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gi barn og unge opplæring i kunst- og kulturfag.",
+     "resultat": "Plass i kulturskolen.",
+     "hjemmel": "opplæringslova § 26-1"
+    }
+   ]
+  },
+  {
+   "id": "2968f22f-4e6a-41af-a144-ea87cab51f66",
+   "skjemanavn": "Foreningsregister - registrering/endring",
+   "url": "https://skjema.no/skjaak/700912",
+   "kommune": "SKJÅK KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-frivillighet",
+     "tittel": "Frivilligsentral og frivillighetsregister",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "296a04ee-e90d-4915-ac0a-ef1f681b1e19",
+   "skjemanavn": "Søknad om fradrag for boutgifter i egenbetaling for institusjonsplass",
+   "url": "https://dialog.harstad.kommune.no/dialogue/HKO-36",
+   "kommune": "HARSTAD KOMMUNE / HÁRSTTÁID SUOHKAN",
+   "tildelt": [
+    {
+     "id": "ho-langtid",
+     "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+     "omrade": "Helse og omsorg",
+     "pliktart": "plikt",
+     "formal": "Gi plass når dette er det eneste forsvarlige tilbudet.",
+     "resultat": "Vedtak om langtidsopphold.",
+     "hjemmel": "hol § 3-2a; pbrl § 2-1e; forskrift om egenandel § 3"
+    }
+   ]
+  },
+  {
+   "id": "29792c2f-ff9b-464d-8564-ace7aa0c1cd9",
+   "skjemanavn": "Fri fra undervisning",
+   "url": "https://skjema.frosta.kommune.no/skjema/FRK037/Fri_fra_undervisning",
+   "kommune": "FROSTA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-permisjon",
+     "tittel": "Permisjon fra opplæringen",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+     "resultat": "Vedtak om permisjon.",
+     "hjemmel": "opplæringslova § 2-2 fjerde ledd"
+    }
+   ]
+  },
+  {
+   "id": "29f91a92-daeb-42a8-8227-3966c3c233af",
+   "skjemanavn": "Registrering av vassmålar",
+   "url": "https://multiform.kf.no/cng/IKTNH/Registrering_vassmalar_MA",
+   "kommune": "MASFJORDEN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "omrade": "Vann og avløp",
+     "pliktart": "plikt",
+     "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+     "resultat": "Tilknytning og abonnement.",
+     "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2"
+    }
+   ]
+  },
+  {
+   "id": "2a759c56-01a9-40f3-922f-f1ce8398e076",
+   "skjemanavn": "Melding om bålbrenning",
+   "url": "https://skjema.ulstein.kommune.no/skjema/ULS133/Melding_om_blbrenning",
+   "kommune": "ULSTEIN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "brann-bal",
+     "tittel": "Bålbrenning og brenning utendørs",
+     "omrade": "Brann og redning",
+     "pliktart": "kompetanse",
+     "formal": "Forebygge brann i naturen.",
+     "resultat": "Melding eller tillatelse.",
+     "hjemmel": "forskrift om brannforebygging § 3 tredje ledd"
+    }
+   ]
+  },
+  {
+   "id": "34f0f7a0-1756-486a-a07d-437373d0da8d",
+   "skjemanavn": "Søknad om grunnskuleopplæring/grunnskulefag for vaksne",
+   "url": "https://skjema.giske.kommune.no/skjema/GKO031/Sknad_om_grunnskuleopplringgrunnskulefag_for_vaksne",
+   "kommune": "GISKE KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gi voksne uten fullført grunnskole forberedende opplæring.",
+     "resultat": "Vedtak om opplæring.",
+     "hjemmel": "opplæringslova § 18-2, § 28-1 første ledd"
+    }
+   ]
+  },
+  {
+   "id": "361c2dde-8398-4a6b-8979-fe82ac9b812d",
+   "skjemanavn": "Reisestipend for studenter (1827)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=6347&externalId=1827&languageCode=nb",
+   "kommune": "DØNNA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-rekruttering",
+     "tittel": "Rekrutterings- og bosettingsstipend",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "3744c950-7966-45aa-b9b0-7a28f8efb849",
+   "skjemanavn": "Søknad om omsorgsstønad",
+   "url": "https://dialog.vanylven.kommune.no/dialogue/VKO-4",
+   "kommune": "VANYLVEN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "ho-omsorgsstonad",
+     "tittel": "Omsorgsstønad",
+     "omrade": "Helse og omsorg",
+     "pliktart": "plikt",
+     "formal": "Gi godtgjøring for særlig tyngende omsorgsarbeid.",
+     "resultat": "Vedtak om omsorgsstønad.",
+     "hjemmel": "hol § 3-6 første ledd nr. 3; pbrl § 2-8"
+    }
+   ]
+  },
+  {
+   "id": "427b2d21-d9ca-4807-8a26-32c0671206d6",
+   "skjemanavn": "Innmelding av ledige husvære, som kan nyttast til å busetje flyktningar frå Ukraina",
+   "url": "https://skjema.ulvik.kommune.no/skjema/ULV049/Innmelding_av_ledige_husvre_som_kan_nyttast_til__busetje_flyktningar_fr_Ukraina",
+   "kommune": "ULVIK HERAD",
+   "tildelt": [
+    {
+     "id": "tl-utleie-bosetting",
+     "tittel": "Utleie av private boliger til bosetting",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "42d985c6-4e18-4d9f-a956-e4b128c50668",
+   "skjemanavn": "Henvendelse om borgerlig vigsel",
+   "url": "https://dialog.rauma.kommune.no/dialogue/RKO-10",
+   "kommune": "RAUMA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "omrade": "Sivile rettigheter",
+     "pliktart": "plikt",
+     "formal": "Gi alle et tilgjengelig vigselstilbud.",
+     "resultat": "Vigsel.",
+     "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3"
+    }
+   ]
+  },
+  {
+   "id": "44be602c-1879-418f-9ad3-c788ea65fd2c",
+   "skjemanavn": "Helse- og omsorgstjenester",
+   "url": "https://skjema.no/lyngdal/4225_701195",
+   "kommune": "LYNGDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "ho-hjemmesykepleie",
+     "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+     "omrade": "Helse og omsorg",
+     "pliktart": "plikt",
+     "formal": "Gi nødvendig helsehjelp i hjemmet.",
+     "resultat": "Vedtak om hjemmesykepleie.",
+     "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd"
+    },
+    {
+     "id": "ho-praktisk-bistand",
+     "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+     "omrade": "Helse og omsorg",
+     "pliktart": "plikt",
+     "formal": "Gi hjelp til daglige gjøremål.",
+     "resultat": "Vedtak om praktisk bistand.",
+     "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav b; forskrift om egenandel § 8–§ 10"
+    }
+   ]
+  },
+  {
+   "id": "4714b4e5-9675-4495-9b4f-f8a5e796d8af",
+   "skjemanavn": "Behov for støttekontakt",
+   "url": "https://dialog.bjornafjorden.kommune.no/dialogue/BFK-77",
+   "kommune": "BJØRNAFJORDEN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "ho-stottekontakt",
+     "tittel": "Støttekontakt",
+     "omrade": "Helse og omsorg",
+     "pliktart": "plikt",
+     "formal": "Gi personer en meningsfull fritid.",
+     "resultat": "Vedtak om støttekontakt.",
+     "hjemmel": "hol § 3-2 første ledd nr. 6 bokstav b"
+    }
+   ]
+  },
+  {
+   "id": "48b57538-e380-40fd-b7fa-63e769e443a5",
+   "skjemanavn": "Søk om redusert foreldrebetaling",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5139&externalId=1828",
+   "kommune": "NESNA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bhg-redusert-betaling",
+     "tittel": "Redusert foreldrebetaling ved lav inntekt",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Gjøre barnehage økonomisk tilgjengelig for familier med lav inntekt.",
+     "resultat": "Lavere foreldrebetaling (maks 6 % av inntekten).",
+     "hjemmel": "bhl § 20; forskrift om foreldrebetaling i barnehager § 3b"
+    }
+   ]
+  },
+  {
+   "id": "48d0bac9-cc2b-4c20-b16c-97514a7ab53a",
+   "skjemanavn": "Ferdigattest - Søknad om ferdigattest",
+   "url": "https://skjema.no/hvaler/705167",
+   "kommune": "HVALER KOMMUNE",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "omrade": "Plan og bygg",
+     "pliktart": "plikt",
+     "formal": "Sikre at byggetiltak følger plan og regelverk.",
+     "resultat": "Ett-trinns- eller rammetillatelse.",
+     "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften"
+    }
+   ]
+  },
+  {
+   "id": "4b59166b-1d5a-4da1-9a1a-f71bb6d16d9f",
+   "skjemanavn": "Rapportering og utbetalingsanmodning ved tildelt offentlig arrangement",
+   "url": "https://skjema.kautokeino.kommune.no/skjema/KAU059/Rapportering_og_utbetalingsanmodning_ved_tildelt_offentlig_arrangement",
+   "kommune": "GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-arrangement",
+     "tittel": "Arrangementstilskudd og underskuddsgaranti",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "4cb07d65-2208-4e31-9690-9aa76eae2c54",
+   "skjemanavn": "Innmelding av store arrangementer/Dieđihit stuorit doaluid birra",
+   "url": "https://www.kafjord.kommune.no/download/18.7a6d0b7c19afcc25df914749/1764850658266/Store%20arrangement.docx",
+   "kommune": "GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI",
+   "tildelt": [
+    {
+     "id": "brann-arrangement",
+     "tittel": "Melding om store arrangement og overnatting i lokaler",
+     "omrade": "Brann og redning",
+     "pliktart": "plikt",
+     "formal": "Sikre brannsikkerhet ved arrangement og overnatting.",
+     "resultat": "Mottatt melding og eventuelle krav.",
+     "hjemmel": "brann- og eksplosjonsvernloven § 7"
+    }
+   ]
+  },
+  {
+   "id": "4dcd4ab4-c38e-4f7f-8f78-61433785d8e3",
+   "skjemanavn": "Ferdigmelding om utbetra avløpsanlegg",
+   "url": "https://dialog.kinn.kommune.no/dialogue/KKO-36",
+   "kommune": "KINN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "avl-utslipp",
+     "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+     "omrade": "Vann og avløp",
+     "pliktart": "plikt",
+     "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+     "resultat": "Utslippstillatelse.",
+     "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5"
+    }
+   ]
+  },
+  {
+   "id": "4dedb0ae-3690-49f0-b1d4-69ac8776a3e6",
+   "skjemanavn": "Arrangementstilskudd/underskuddsgaranti - søknad",
+   "url": "https://skjema.no/fitjar/700918",
+   "kommune": "FITJAR KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-arrangement",
+     "tittel": "Arrangementstilskudd og underskuddsgaranti",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "4ed2977d-6029-43ea-a941-9207c15e23cb",
+   "skjemanavn": "Bygg- og anleggsvirksomhet- melding om overskridelse av støygrenser",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK061/Bygg_og_anleggsvirksomhet_melding_om_overskridelse_av_stygrenser",
+   "kommune": "BÆRUM KOMMUNE",
+   "tildelt": [
+    {
+     "id": "mhv-stoy",
+     "tittel": "Vurdering av støy fra bygge- og anleggsvirksomhet",
+     "omrade": "Miljørettet helsevern",
+     "pliktart": "plikt",
+     "formal": "Hindre at støy fra bygge- og anleggsarbeid skader helsen.",
+     "resultat": "Vurdering etter folkehelseloven, eventuelt pålegg om retting.",
+     "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern § 9"
+    }
+   ]
+  },
+  {
+   "id": "5336c9bd-57c6-43d7-99f5-300200f7fbb2",
+   "skjemanavn": "Barnehage egenvurderingsskjema",
+   "url": "https://dialog.hustadvika.kommune.no/dialogue/HKO-79",
+   "kommune": "HUSTADVIKA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bhg-tilsyn",
+     "tittel": "Kommunens tilsyn med barnehager",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Kontrollere at barnehagene følger loven.",
+     "resultat": "Tilsynsrapport og eventuelle pålegg.",
+     "hjemmel": "bhl § 10 første ledd, § 53"
+    }
+   ]
+  },
+  {
+   "id": "54b8f3d7-df22-4544-8fd9-c0a13838d50a",
+   "skjemanavn": "Søknad om leie av Beiarn barne- og ungdomsskole",
+   "url": "https://skjema.beiarn.kommune.no/skjema/BEI029/Sknad_om_leie_av_Beiarn_barne_og_ungdomsskole_",
+   "kommune": "BEIARN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "56a328fd-0495-4b7c-8dec-b9a88d244172",
+   "skjemanavn": "Søknad om skyss til og fra barnehagen",
+   "url": "https://dialog.gjovik.kommune.no/dialogue/GKO-87",
+   "kommune": "GJØVIK KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bhg-skyss",
+     "tittel": "Skyss til spesialpedagogisk hjelp",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Sikre at barn kommer seg til spesialpedagogisk hjelp.",
+     "resultat": "Gratis skyss, og reisefølge, tilsyn og innlosjering ved behov (bhl. § 36 andre ledd).",
+     "hjemmel": "bhl § 36"
+    }
+   ]
+  },
+  {
+   "id": "581aaef0-c8be-4a57-a5cb-8e7854884acd",
+   "skjemanavn": "Fornyelse av salgsbevilling",
+   "url": "https://dialog.arendal.kommune.no/dialogue/AKO-21",
+   "kommune": "ARENDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere salg av alkohol i butikk.",
+     "resultat": "Salgsbevilling (vanligvis for fire år).",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    }
+   ]
+  },
+  {
+   "id": "58c76744-8074-44e2-be3e-e31e61cb4f00",
+   "skjemanavn": "Ildsted- melding om",
+   "url": "https://skjema.frosta.kommune.no/skjema/FRK045/Ildsted_melding_om",
+   "kommune": "FROSTA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "omrade": "Brann og redning",
+     "pliktart": "plikt",
+     "formal": "Forebygge brann i fyringsanlegg.",
+     "resultat": "Feiing, tilsyn og registrering av ildsted.",
+     "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+    }
+   ]
+  },
+  {
+   "id": "5a523de6-25a5-44fa-a667-f9a9c169393a",
+   "skjemanavn": "Forhåndskonferanse - bestilling",
+   "url": "https://skjema.no/alta/705173",
+   "kommune": "ALTA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "pbl-forhandskonferanse",
+     "tittel": "Forhåndskonferanse i byggesak",
+     "omrade": "Plan og bygg",
+     "pliktart": "plikt",
+     "formal": "Avklare rammer før søknad sendes.",
+     "resultat": "Møte og referat.",
+     "hjemmel": "pbl § 21-1; byggesaksforskriften § 6-1"
+    }
+   ]
+  },
+  {
+   "id": "5ccb0d09-f0ff-43c1-a624-dc50eb08a6ef",
+   "skjemanavn": "Kulturmidler Nore og Uvdal",
+   "url": "https://skjema.no/noreuvdal/3052_701780",
+   "kommune": "NORE OG UVDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "5e330752-07ee-437a-9453-1f21515eaebc",
+   "skjemanavn": "Søknad om midlertidig dispensasjon for utdanningskravet",
+   "url": "https://multiform.kf.no/cng/Randaberg/midlertidigdispensasjon",
+   "kommune": "RANDABERG KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+     "resultat": "Vedtak om dispensasjon.",
+     "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3"
+    }
+   ]
+  },
+  {
+   "id": "5e770c5d-fc62-475a-b500-c818e8fe9a6c",
+   "skjemanavn": "Ferdigattest - Søknad",
+   "url": "https://dialog.karmoy.kommune.no/dialogue/KAK-47",
+   "kommune": "KARMØY KOMMUNE",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "omrade": "Plan og bygg",
+     "pliktart": "plikt",
+     "formal": "Sikre at byggetiltak følger plan og regelverk.",
+     "resultat": "Ett-trinns- eller rammetillatelse.",
+     "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften"
+    }
+   ]
+  },
+  {
+   "id": "5f63e0bb-4bf7-4e1f-be47-02a839050cc2",
+   "skjemanavn": "Utsatt - fremskutt skolestart",
+   "url": "https://dialog.grimstad.kommune.no/dialogue/GRK-115",
+   "kommune": "GRIMSTAD KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-skolestart",
+     "tittel": "Utsatt eller tidlig skolestart",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Tilpasse skolestarten til barnets utvikling.",
+     "resultat": "Vedtak om utsatt eller tidlig skolestart.",
+     "hjemmel": "opplæringslova § 2-4"
+    }
+   ]
+  },
+  {
+   "id": "654e9942-5cd5-4cd8-986a-0ac3d7e7505d",
+   "skjemanavn": "Fyringsanlegg - registrering",
+   "url": "https://skjema.no/fitjar/702237",
+   "kommune": "FITJAR KOMMUNE",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "omrade": "Brann og redning",
+     "pliktart": "plikt",
+     "formal": "Forebygge brann i fyringsanlegg.",
+     "resultat": "Feiing, tilsyn og registrering av ildsted.",
+     "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+    }
+   ]
+  },
+  {
+   "id": "65e9f725-8476-4a70-ae43-9d1ee5276a53",
+   "skjemanavn": "Barnehage – søknad om dispensasjon fra utdanningskravet",
+   "url": "https://dialog.krodsherad.kommune.no/dialogue/KKO-56",
+   "kommune": "KRØDSHERAD KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+     "resultat": "Vedtak om dispensasjon.",
+     "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3"
+    }
+   ]
+  },
+  {
+   "id": "6620b229-bd0c-42d1-8255-999115c9c7fb",
+   "skjemanavn": "Helseopplysingsskjema - helsestasjonen",
+   "url": "https://dialog.luster.kommune.no/dialogue/LKO-90",
+   "kommune": "LUSTER KOMMUNE",
+   "tildelt": [
+    {
+     "id": "ho-helsestasjon",
+     "tittel": "Helsestasjonstjeneste 0–5 år",
+     "omrade": "Helse og omsorg",
+     "pliktart": "plikt",
+     "formal": "Fremme helse og forebygge sykdom hos små barn.",
+     "resultat": "Konsultasjoner, vaksiner og oppfølging.",
+     "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav b; forskrift om helsestasjons- og skolehelsetjenesten"
+    }
+   ]
+  },
+  {
+   "id": "670c0b8a-ff98-415d-9443-c07cbcbf78b7",
+   "skjemanavn": "Innsending av dokumentasjon til vigsel",
+   "url": "https://skjema.alesund.kommune.no/skjema/ALE0058/Innsending_av_dokumentasjon_til_vigsel",
+   "kommune": "ÅLESUND KOMMUNE",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "omrade": "Sivile rettigheter",
+     "pliktart": "plikt",
+     "formal": "Gi alle et tilgjengelig vigselstilbud.",
+     "resultat": "Vigsel.",
+     "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3"
+    }
+   ]
+  },
+  {
+   "id": "68bca0cd-93b8-4f00-b9a6-5c184a091a5d",
+   "skjemanavn": "Voksenopplæringssenteret - Påmelding til kortere digitalt norskkurs",
+   "url": "https://skjema.baerum.kommune.no/skjema/BK708/Voksenopplringssenteret__Pmelding_til_kortere_digitalt_norskkurs",
+   "kommune": "BÆRUM KOMMUNE",
+   "tildelt": [
+    {
+     "id": "int-norsk",
+     "tittel": "Opplæring i norsk og samfunnskunnskap",
+     "omrade": "Integrering",
+     "pliktart": "plikt",
+     "formal": "Gi innvandrere norskferdigheter og samfunnskunnskap.",
+     "resultat": "Vedtak om opplæring.",
+     "hjemmel": "integreringsloven § 26, § 30"
+    }
+   ]
+  },
+  {
+   "id": "6d49191a-a1de-4faf-ad80-bc525b3c32b5",
+   "skjemanavn": "Kvittering for nabovarsel",
+   "url": "https://www.hamaroy.kommune.no/download/18.e6106cc19936f872c4227e8/1757593606897/kvittering_for_nabovarsel_.pdf",
+   "kommune": "HAMARØY KOMMUNE",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "omrade": "Plan og bygg",
+     "pliktart": "plikt",
+     "formal": "Sikre at byggetiltak følger plan og regelverk.",
+     "resultat": "Ett-trinns- eller rammetillatelse.",
+     "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften"
+    }
+   ]
+  },
+  {
+   "id": "6d6089ff-b164-42aa-9c01-62a207286fe2",
+   "skjemanavn": "Koordinerande eining",
+   "url": "https://aurland.kommune.no/artikkel/koordiner#soknadsskjema_og_samtykke",
+   "kommune": "AURLAND KOMMUNE",
+   "tildelt": [
+    {
+     "id": "ho-ip",
+     "tittel": "Individuell plan",
+     "omrade": "Helse og omsorg",
+     "pliktart": "plikt",
+     "formal": "Samordne langvarige og koordinerte tjenester.",
+     "resultat": "Individuell plan.",
+     "hjemmel": "hol § 7-1; pbrl § 2-5; sotjl § 28; forskrift om individuell plan"
+    }
+   ]
+  },
+  {
+   "id": "74f5dd6a-ae74-4133-a148-eed8c33c55e9",
+   "skjemanavn": "Meldeskjema for frisør-, hud-, fotpleievirksomhet EK0036",
+   "url": "https://skjema.elverum.kommune.no/skjema/EK0036/Meldeskjema_for_frisr_hud_fotpleievirksomhet",
+   "kommune": "ELVERUM KOMMUNE",
+   "tildelt": [
+    {
+     "id": "mhv-frisor",
+     "tittel": "Melding om frisør-, hudpleie- og tatoveringsvirksomhet",
+     "omrade": "Miljørettet helsevern",
+     "pliktart": "plikt",
+     "formal": "Forebygge smitte ved hudbehandling.",
+     "resultat": "Mottatt melding eller godkjenning.",
+     "hjemmel": "forskrift om hygienekrav for frisørvirksomhet m.v. § 5"
+    }
+   ]
+  },
+  {
+   "id": "7666d7b8-925f-43ba-a687-21c95850ffcc",
+   "skjemanavn": "Reservasjon av tid for hjemmestemming",
+   "url": "https://skjema.nord-odal.kommune.no/skjema/NOK173/Reservasjon_av_tid_for_hjemmestemming",
+   "kommune": "NORD-ODAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "valg",
+     "tittel": "Stemmegivning ved valg (forhåndsstemmer, manntall)",
+     "omrade": "Demokrati",
+     "pliktart": "plikt",
+     "formal": "Sikre at alle stemmeberettigede kan stemme.",
+     "resultat": "Stemmegivning og retting av manntall.",
+     "hjemmel": "valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3"
+    }
+   ]
+  },
+  {
+   "id": "79cc638f-9a98-4e5e-b226-29691cbfd63d",
+   "skjemanavn": "Sluttrapport med avfallsplan for rehabilitering og riving",
+   "url": "https://www.hadsel.kommune.no/wp-content/uploads/2021/07/Sluttrapportmedavfallsplanforrehabiliteringogriving.pdf",
+   "kommune": "HADSEL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "omrade": "Plan og bygg",
+     "pliktart": "plikt",
+     "formal": "Sikre at byggetiltak følger plan og regelverk.",
+     "resultat": "Ett-trinns- eller rammetillatelse.",
+     "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften"
+    }
+   ]
+  },
+  {
+   "id": "7ba7a379-3dad-4158-9455-3b2332209e7b",
+   "skjemanavn": "Ledsagerbevis for funksjonshemmede (KF-110)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=92&externalId=5528&languageCode=nb",
+   "kommune": "DYRØY KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-ledsagerbevis",
+     "tittel": "Ledsagerbevis",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "7c06defd-c0e4-442a-9979-881321895b47",
+   "skjemanavn": "Søknad om dispensasjon fra forbud mot motorferdsel i utmark",
+   "url": "https://dialog.stor-elvdal.kommune.no/dialogue/SEK-17",
+   "kommune": "STOR-ELVDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "motorferdsel",
+     "tittel": "Dispensasjon for motorferdsel i utmark",
+     "omrade": "Natur og friluftsliv",
+     "pliktart": "plikt",
+     "formal": "Begrense motorferdsel i utmark.",
+     "resultat": "Dispensasjon.",
+     "hjemmel": "motorferdselloven § 6, § 4a; forskrift for bruk av motorkjøretøyer i utmark § 5, § 6"
+    }
+   ]
+  },
+  {
+   "id": "7e978eb6-66e1-49f8-905f-94a868b31b46",
+   "skjemanavn": "Lekeplass - Søknad om tilskudd",
+   "url": "https://skjema.kf.no/FormsEngine/Home/Index?wizardid=2639&externalid=5061",
+   "kommune": "RINDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-naermiljo",
+     "tittel": "Nærmiljø- og grendetilskudd",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "81471573-6fb1-41a5-9a34-58be3a0724be",
+   "skjemanavn": "Meld frå om skulemiljø",
+   "url": "https://skjema.giske.kommune.no/skjema/GKO132/Meld_fr_om_skulemilj",
+   "kommune": "GISKE KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-skolemiljo",
+     "tittel": "Trygt og godt skolemiljø (aktivitetsplikt)",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Sikre at elever som ikke har det trygt, får hjelp.",
+     "resultat": "Tiltak etter melding om skolemiljø.",
+     "hjemmel": "opplæringslova § 12-4"
+    }
+   ]
+  },
+  {
+   "id": "843b8161-380f-4042-bf42-2ebfc81da75b",
+   "skjemanavn": "Kontaktskjema for psykisk helseteam for barn og unge",
+   "url": "https://skjema.narvik.kommune.no/skjema/NAR187/Kontaktskjema_for_psykisk_helseteam_for_barn_og_unge",
+   "kommune": "NARVIK KOMMUNE",
+   "tildelt": [
+    {
+     "id": "ho-psykisk-rus",
+     "tittel": "Psykiske helse- og rustjenester",
+     "omrade": "Helse og omsorg",
+     "pliktart": "plikt",
+     "formal": "Gi hjelp ved psykiske plager og rusproblemer.",
+     "resultat": "Samtaler, oppfølging og vedtak om tjenester.",
+     "hjemmel": "hol § 3-1, § 3-2 første ledd, § 3-2 andre ledd (psykolog)"
+    }
+   ]
+  },
+  {
+   "id": "86bcbb72-bd76-4c64-b132-0298f228121b",
+   "skjemanavn": "Bestilling av borgerlig vigsel",
+   "url": "https://dialog.ringebu.kommune.no/dialogue/RKO-39",
+   "kommune": "RINGEBU KOMMUNE",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "omrade": "Sivile rettigheter",
+     "pliktart": "plikt",
+     "formal": "Gi alle et tilgjengelig vigselstilbud.",
+     "resultat": "Vigsel.",
+     "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3"
+    }
+   ]
+  },
+  {
+   "id": "86dc3791-89ef-41a1-802f-5fddb5fc36fb",
+   "skjemanavn": "Serverings- og/eller skjenkebevilling - søknad",
+   "url": "https://skjema.no/sarpsborg/702428",
+   "kommune": "SARPSBORG KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere skjenking av alkohol.",
+     "resultat": "Skjenkebevilling.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    },
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "87323e8d-f897-47c3-9a69-a0d57be326f9",
+   "skjemanavn": "Søknad skoleskyss",
+   "url": "https://dialog.krodsherad.kommune.no/dialogue/KKO-21",
+   "kommune": "KRØDSHERAD KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-skyss",
+     "tittel": "Skoleskyss (farlig eller vanskelig skolevei)",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Sikre trygg skolevei.",
+     "resultat": "Vedtak om skyss eller reisegodtgjøring.",
+     "hjemmel": "opplæringslova § 28-7 første ledd (delt ansvar med fylkeskommunen)"
+    }
+   ]
+  },
+  {
+   "id": "875ab84d-6b7a-422c-b2b3-66b14da93c6f",
+   "skjemanavn": "Avkjørsel til kommunal vei - søknad",
+   "url": "https://skjema.no/tinn/700371",
+   "kommune": "TINN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "veg-avkjorsel",
+     "tittel": "Avkjørsel fra kommunal veg",
+     "omrade": "Samferdsel",
+     "pliktart": "plikt",
+     "formal": "Sikre trafikksikre avkjørsler.",
+     "resultat": "Avkjørselstillatelse.",
+     "hjemmel": "veglova § 40"
+    }
+   ]
+  },
+  {
+   "id": "8950891d-5471-489b-961a-edc9c79d9811",
+   "skjemanavn": "Søknad om driftstilskot for innvandrarorganisasjonar til integreringsarbeid",
+   "url": "https://dialog.oygarden.kommune.no/dialogue/OKO-109",
+   "kommune": "ØYGARDEN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-integrering",
+     "tittel": "Integreringstilskudd til frivillige",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "8ee977d3-bd05-413d-8048-0a233b12a7bc",
+   "skjemanavn": "Skolefritidsordning - ny plass, permisjon og utmelding",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=106&externalId=1853",
+   "kommune": "EVENES KOMMUNE / EVENÁSSI SUOHKAN",
+   "tildelt": [
+    {
+     "id": "skole-sfo",
+     "tittel": "Skolefritidsordning (SFO)",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gi omsorg og tilsyn før og etter skoletid.",
+     "resultat": "Plass i SFO.",
+     "hjemmel": "opplæringslova § 4-5"
+    }
+   ]
+  },
+  {
+   "id": "91582d99-e1b4-49df-8e45-7562aa793f17",
+   "skjemanavn": "Fyringsanlegg - registrering",
+   "url": "https://skjema.no/dovre/702237",
+   "kommune": "DOVRE KOMMUNE",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "omrade": "Brann og redning",
+     "pliktart": "plikt",
+     "formal": "Forebygge brann i fyringsanlegg.",
+     "resultat": "Feiing, tilsyn og registrering av ildsted.",
+     "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+    }
+   ]
+  },
+  {
+   "id": "92df7f0b-e996-4c25-b823-ae1386cb6496",
+   "skjemanavn": "Søknad om graveløyve / gravemelding",
+   "url": "https://skjema.volda.kommune.no/skjema/VOL069/Sknad_om_gravelyve__gravemelding",
+   "kommune": "VOLDA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "veg-graving",
+     "tittel": "Gravetillatelse i kommunal veg og grunn",
+     "omrade": "Samferdsel",
+     "pliktart": "plikt",
+     "formal": "Ivareta veg og ledninger ved graving.",
+     "resultat": "Gravetillatelse.",
+     "hjemmel": "veglova § 32, § 57 andre ledd bokstav a"
+    }
+   ]
+  },
+  {
+   "id": "939e5341-94f9-4406-bb3f-3beb9d60ff29",
+   "skjemanavn": "Søknad om tilskot til ungdomsaktivitetar",
+   "url": "https://dialog.time.kommune.no/dialogue/TKO-155",
+   "kommune": "TIME KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-ungdomsmidler",
+     "tittel": "Ungdomsmidler",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "93f52f18-a1e1-43bc-94ed-5cef934f62d9",
+   "skjemanavn": "Melding om midlertidig bruksendring",
+   "url": "https://dialog.amot.kommune.no/dialogue/AMK-5",
+   "kommune": "ÅMOT KOMMUNE",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "omrade": "Plan og bygg",
+     "pliktart": "plikt",
+     "formal": "Sikre at byggetiltak følger plan og regelverk.",
+     "resultat": "Ett-trinns- eller rammetillatelse.",
+     "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften"
+    }
+   ]
+  },
+  {
+   "id": "941c5579-f977-441a-a75d-03562b9bbc84",
+   "skjemanavn": "Redusert foreldrebetaling i barnehage / SFO - søknad (KF-630)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5139&externalId=4034&languageCode=nn",
+   "kommune": "TOKKE KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-sfo-betaling",
+     "tittel": "Redusert foreldrebetaling og gratis SFO",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gjøre SFO tilgjengelig uavhengig av inntekt.",
+     "resultat": "Redusert pris eller gratis timer.",
+     "hjemmel": "opplæringsforskrifta § 2-3, § 2-4; opplæringslova § 4-5 andre ledd"
+    },
+    {
+     "id": "bhg-redusert-betaling",
+     "tittel": "Redusert foreldrebetaling ved lav inntekt",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Gjøre barnehage økonomisk tilgjengelig for familier med lav inntekt.",
+     "resultat": "Lavere foreldrebetaling (maks 6 % av inntekten).",
+     "hjemmel": "bhl § 20; forskrift om foreldrebetaling i barnehager § 3b"
+    }
+   ]
+  },
+  {
+   "id": "98eccdc8-7cbd-4d9d-aa79-551d9effd61a",
+   "skjemanavn": "Søknad om bistand til vanskeligstilte på boligmarkedet",
+   "url": "https://dialog.holmestrand.kommune.no/dialogue/HKO-49",
+   "kommune": "HOLMESTRAND KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bolig-bistand",
+     "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+     "omrade": "Bolig",
+     "pliktart": "plikt",
+     "formal": "Hjelpe vanskeligstilte å skaffe og beholde en egnet bolig.",
+     "resultat": "Vedtak om bistand, f.eks. kommunal bolig.",
+     "hjemmel": "boligsosialloven § 6, § 7"
+    }
+   ]
+  },
+  {
+   "id": "9e9c3e5d-e202-4d22-8e6a-adf4440aadc3",
+   "skjemanavn": "Borgarleg vigsel (multiform)",
+   "url": "https://multiform.kf.no/cng/IKTNH/Vigsel_MA",
+   "kommune": "MASFJORDEN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "omrade": "Sivile rettigheter",
+     "pliktart": "plikt",
+     "formal": "Gi alle et tilgjengelig vigselstilbud.",
+     "resultat": "Vigsel.",
+     "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3"
+    }
+   ]
+  },
+  {
+   "id": "a1097d46-3f7c-4db5-afd0-8b5df22bc3a8",
+   "skjemanavn": "Kommunal bolig søknadsskjema pdf, 124 kB, åpnes i nytt vindu.",
+   "url": "https://www.sorreisa.kommune.no/download/18.2e737b4d19b5affeefa5dd5/1769161806022/kommunal%20bolig%20s%C3%B8knad.pdf",
+   "kommune": "SØRREISA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bolig-bistand",
+     "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+     "omrade": "Bolig",
+     "pliktart": "plikt",
+     "formal": "Hjelpe vanskeligstilte å skaffe og beholde en egnet bolig.",
+     "resultat": "Vedtak om bistand, f.eks. kommunal bolig.",
+     "hjemmel": "boligsosialloven § 6, § 7"
+    }
+   ]
+  },
+  {
+   "id": "a78cff04-76eb-4ce4-82eb-7067fcdfa5c4",
+   "skjemanavn": "Registrering av vannmåler",
+   "url": "https://dialog.skien.kommune.no/dialogue/SKK-44",
+   "kommune": "SKIEN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "omrade": "Vann og avløp",
+     "pliktart": "plikt",
+     "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+     "resultat": "Tilknytning og abonnement.",
+     "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2"
+    }
+   ]
+  },
+  {
+   "id": "a7dfefb6-b88b-470b-944b-60e67726efe2",
+   "skjemanavn": "Nominasjon til kommunens folkehelsepris",
+   "url": "https://skjema.no/ahk/confirmprivacylogin?shortname=IKTDOK_59&returnUrl=https%3A%2F%2Fskjema.no%2Fahk%2FIKTDOK_59%23&userLoggedInWithSecurityLevel=0&requiredSecurityLevel=3",
+   "kommune": "AURSKOG-HØLAND KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-kulturpris",
+     "tittel": "Kulturpris og andre priser",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "a9dce4a5-b477-4ea7-ba2b-3db2e3bb2c1e",
+   "skjemanavn": "Fyringsanlegg - registrering",
+   "url": "https://skjema.no/gran/702237",
+   "kommune": "GRAN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "omrade": "Brann og redning",
+     "pliktart": "plikt",
+     "formal": "Forebygge brann i fyringsanlegg.",
+     "resultat": "Feiing, tilsyn og registrering av ildsted.",
+     "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+    }
+   ]
+  },
+  {
+   "id": "ab9d2e7e-f46d-4361-aa2e-f80dda96a4e0",
+   "skjemanavn": "Friplass på kulturskolen",
+   "url": "https://dialog.steinkjer.kommune.no/dialogue/STK-93",
+   "kommune": "STEINKJER KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-kulturskole",
+     "tittel": "Kulturskole",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gi barn og unge opplæring i kunst- og kulturfag.",
+     "resultat": "Plass i kulturskolen.",
+     "hjemmel": "opplæringslova § 26-1"
+    }
+   ]
+  },
+  {
+   "id": "ae2915c5-52d6-44c7-9df9-15753be533e5",
+   "skjemanavn": "Melding til brannvesenet ved arrangementer",
+   "url": "https://skjema.sor-odal.kommune.no/skjema/SOR074/Melding_til_brannvesenet_ved_arrangementer_",
+   "kommune": "SØR-ODAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "brann-arrangement",
+     "tittel": "Melding om store arrangement og overnatting i lokaler",
+     "omrade": "Brann og redning",
+     "pliktart": "plikt",
+     "formal": "Sikre brannsikkerhet ved arrangement og overnatting.",
+     "resultat": "Mottatt melding og eventuelle krav.",
+     "hjemmel": "brann- og eksplosjonsvernloven § 7"
+    }
+   ]
+  },
+  {
+   "id": "b078fa27-1bcc-4dad-92c0-0f5ab93de464",
+   "skjemanavn": "Driftstilskot idrett og tilskot vedlikehald idrettsanlegg",
+   "url": "https://skjema.no/klepp/Driftstilskotidrett",
+   "kommune": "KLEPP KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-idrett",
+     "tittel": "Idrettstilskudd og anleggsstøtte",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "b15cab58-bc45-4873-aeca-76482cf659c1",
+   "skjemanavn": "Frivillig hjemmekompostering med gebyrreduksjon",
+   "url": "https://dialog.larvik.kommune.no/dialogue/LKO-33",
+   "kommune": "LARVIK KOMMUNE",
+   "tildelt": [
+    {
+     "id": "renovasjon",
+     "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+     "omrade": "Vann og avløp",
+     "pliktart": "plikt",
+     "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+     "resultat": "Avfallsabonnement og tømming.",
+     "hjemmel": "forurensningsloven § 30, § 34"
+    }
+   ]
+  },
+  {
+   "id": "b221e25e-ee2d-4335-b592-cbd31cc66557",
+   "skjemanavn": "Klage til fagstab skole på avslag om skolebytte",
+   "url": "https://dialog.sola.kommune.no/dialogue/SKO-89",
+   "kommune": "SOLA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-plass",
+     "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Oppfylle retten og plikten til grunnskoleopplæring på nærskolen.",
+     "resultat": "Vedtak om skoleplass.",
+     "hjemmel": "opplæringslova § 2-1, § 2-6"
+    }
+   ]
+  },
+  {
+   "id": "b50aef09-dd0c-4750-b1c7-0ef00d8bfd82",
+   "skjemanavn": "Melding om oppstart / ferdigstillelse av tiltak (KF-417)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=1469&externalId=5542&languageCode=nb",
+   "kommune": "SKJERVØY KOMMUNE",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "omrade": "Plan og bygg",
+     "pliktart": "plikt",
+     "formal": "Sikre at byggetiltak følger plan og regelverk.",
+     "resultat": "Ett-trinns- eller rammetillatelse.",
+     "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften"
+    }
+   ]
+  },
+  {
+   "id": "b590cf94-bcfd-4d1f-96e7-b7eac16f2151",
+   "skjemanavn": "Grunnskuleopplæring for vaksne",
+   "url": "https://dialog.bygland.kommune.no/dialogue/BYK-6",
+   "kommune": "BYGLAND KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-voksne",
+     "tittel": "Grunnskole og forberedende opplæring for voksne",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gi voksne uten fullført grunnskole forberedende opplæring.",
+     "resultat": "Vedtak om opplæring.",
+     "hjemmel": "opplæringslova § 18-2, § 28-1 første ledd"
+    }
+   ]
+  },
+  {
+   "id": "ba5866eb-4a31-4f67-af60-822a36dc8ef4",
+   "skjemanavn": "Fritidsfondet",
+   "url": "https://dialog.skien.kommune.no/dialogue/SKK-64",
+   "kommune": "SKIEN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-fritidskasse",
+     "tittel": "Fritidskasse og kontingentstøtte",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "bc529e5c-e436-4ad1-8707-5e09be07de14",
+   "skjemanavn": "Søknad om kulturmidlar",
+   "url": "https://dialog.vik.kommune.no/dialogue/VKO-50",
+   "kommune": "VIK KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-kulturmidler",
+     "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "bc57afb5-cba2-4b1e-afa6-fe35ed00cdde",
+   "skjemanavn": "Mal, vedlegg F til utslippssøknad, bokmål (6) (PDF, 87 kB)",
+   "url": "https://www.gjemnes.kommune.no/_f/p1/i7b01dd22-d37e-4c78-b2df-7a9d94a43a68/mal-vedlegg-f-til-utslippssoknad-bokmal-6.pdf",
+   "kommune": "GJEMNES KOMMUNE",
+   "tildelt": [
+    {
+     "id": "avl-utslipp",
+     "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+     "omrade": "Vann og avløp",
+     "pliktart": "plikt",
+     "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+     "resultat": "Utslippstillatelse.",
+     "hjemmel": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5"
+    }
+   ]
+  },
+  {
+   "id": "c10c0ab0-9385-4c11-98db-65f3e7dddd51",
+   "skjemanavn": "Barnevernet - bekymringsmelding",
+   "url": "https://skjema.no/tinn/701670",
+   "kommune": "TINN KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bv-undersokelse",
+     "tittel": "Bekymringsmelding og undersøkelse",
+     "omrade": "Barnevern",
+     "pliktart": "plikt",
+     "formal": "Avklare om et barn trenger tiltak fra barnevernet.",
+     "resultat": "Undersøkelse og konklusjon.",
+     "hjemmel": "bvl § 2-1, § 2-2; § 13-2 (opplysningsplikt)"
+    }
+   ]
+  },
+  {
+   "id": "c1e8348b-dd60-47a5-9fe9-b9615ea6ec9e",
+   "skjemanavn": "Frisør og hudpleievirksomheter - meldeskjema",
+   "url": "https://www.hole.kommune.no/download/18.5183a712198735758b92456a/1754383212125/Meldeskjema%20fris%C3%B8rer%20mm.docx",
+   "kommune": "HOLE KOMMUNE",
+   "tildelt": [
+    {
+     "id": "mhv-frisor",
+     "tittel": "Melding om frisør-, hudpleie- og tatoveringsvirksomhet",
+     "omrade": "Miljørettet helsevern",
+     "pliktart": "plikt",
+     "formal": "Forebygge smitte ved hudbehandling.",
+     "resultat": "Mottatt melding eller godkjenning.",
+     "hjemmel": "forskrift om hygienekrav for frisørvirksomhet m.v. § 5"
+    }
+   ]
+  },
+  {
+   "id": "c1e88c42-3810-4dfc-9ec6-9df773726d9e",
+   "skjemanavn": "Salgsbevilling - søknad om bevilling til salg av alkoholholdig drikk gruppe 1",
+   "url": "https://skjema.no/masoy/702437",
+   "kommune": "MÅSØY KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere salg av alkohol i butikk.",
+     "resultat": "Salgsbevilling (vanligvis for fire år).",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    }
+   ]
+  },
+  {
+   "id": "c48ec9fa-cb39-4bc2-bf96-0f7b1ce8461a",
+   "skjemanavn": "Fastleie av kommunale bygg-/ anlegg",
+   "url": "https://skjema.sor-odal.kommune.no/skjema/SOR034/Fastleie_av_kommunale_bygg_anlegg",
+   "kommune": "SØR-ODAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "c542804c-3a84-4508-9483-4b6dc2d6894a",
+   "skjemanavn": "Vannmåler Synnfjellet - ferdigstilling installasjon",
+   "url": "https://dialog.nordre-land.kommune.no/dialogue/NLK-49",
+   "kommune": "NORDRE LAND KOMMUNE",
+   "tildelt": [
+    {
+     "id": "va-tilknytning",
+     "tittel": "Tilknytning til kommunalt vann og avløp",
+     "omrade": "Vann og avløp",
+     "pliktart": "plikt",
+     "formal": "Sikre trygt drikkevann og forsvarlig avløp.",
+     "resultat": "Tilknytning og abonnement.",
+     "hjemmel": "vass- og avløpsanleggslova § 7, § 8; pbl § 27-1, § 27-2"
+    }
+   ]
+  },
+  {
+   "id": "c8eeefb9-2e76-45ff-9bf9-fb9be8e9365e",
+   "skjemanavn": "Skjenke- og serveringsbevilling",
+   "url": "https://skjema.lunner.kommune.no/skjema/LUN0085/Skjenke_og_serveringsbevilling",
+   "kommune": "LUNNER KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere skjenking av alkohol.",
+     "resultat": "Skjenkebevilling.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    },
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "c93f9883-bc14-4d27-b3bb-abfd4183d062",
+   "skjemanavn": "Søknad om endring i eksisterende bevilling",
+   "url": "https://dialog.hustadvika.kommune.no/dialogue/HKO-64",
+   "kommune": "HUSTADVIKA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere salg av alkohol i butikk.",
+     "resultat": "Salgsbevilling (vanligvis for fire år).",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    },
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere skjenking av alkohol.",
+     "resultat": "Skjenkebevilling.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    },
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "cae63654-bbc1-4fde-a8ec-4751eaea8403",
+   "skjemanavn": "Avtale om leie av Gjøvikhallen",
+   "url": "https://dialog.gjovik.kommune.no/dialogue/GKO-91",
+   "kommune": "GJØVIK KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "cb66266d-a309-46cb-896f-1bc034b457ec",
+   "skjemanavn": "Parkeringsløyve for forflytningshemma",
+   "url": "https://dialog.bygland.kommune.no/dialogue/BYK-46",
+   "kommune": "BYGLAND KOMMUNE",
+   "tildelt": [
+    {
+     "id": "park-forflytningshemmede",
+     "tittel": "Parkeringstillatelse for forflytningshemmede",
+     "omrade": "Samferdsel",
+     "pliktart": "plikt",
+     "formal": "Gi personer med nedsatt gangfunksjon tilgang til parkering.",
+     "resultat": "Parkeringskort.",
+     "hjemmel": "forskrift om parkering for forflytningshemmede § 3, § 5"
+    }
+   ]
+  },
+  {
+   "id": "ccefb8fd-6016-43e2-b0a3-b7cd49aa4f98",
+   "skjemanavn": "Fyrverkeri (pyroteknisk vare) - melding om oppskyting",
+   "url": "https://skjema.no/lesja/702123",
+   "kommune": "LESJA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "brann-fyrverkeri-avfyring",
+     "tittel": "Tillatelse til avfyring av fyrverkeri",
+     "omrade": "Brann og redning",
+     "pliktart": "plikt",
+     "formal": "Forebygge brann og skade.",
+     "resultat": "Tillatelse fra leder av brannvesenet.",
+     "hjemmel": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd"
+    }
+   ]
+  },
+  {
+   "id": "cf872a34-a980-4051-aa6d-af171e24a126",
+   "skjemanavn": "Søknad om salgsbevilling",
+   "url": "https://dialog.ringebu.kommune.no/dialogue/RKO-12",
+   "kommune": "RINGEBU KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere salg av alkohol i butikk.",
+     "resultat": "Salgsbevilling (vanligvis for fire år).",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    }
+   ]
+  },
+  {
+   "id": "d38a15fa-8d6c-4863-9f3b-435cbff4b961",
+   "skjemanavn": "Melding om frakoblet ildsted",
+   "url": "https://skjema.giske.kommune.no/skjema/GKO084/Melding_om_frakoblet_ildsted",
+   "kommune": "GISKE KOMMUNE",
+   "tildelt": [
+    {
+     "id": "brann-feiing",
+     "tittel": "Feiing og tilsyn med fyringsanlegg",
+     "omrade": "Brann og redning",
+     "pliktart": "plikt",
+     "formal": "Forebygge brann i fyringsanlegg.",
+     "resultat": "Feiing, tilsyn og registrering av ildsted.",
+     "hjemmel": "forskrift om brannforebygging § 17, § 6; brann- og eksplosjonsvernloven § 28"
+    }
+   ]
+  },
+  {
+   "id": "d3d72e41-58c2-4f66-a1ec-67524390d25c",
+   "skjemanavn": "TT-ordning søknadskjema",
+   "url": "https://www.vtfk.no/globalassets/vtfk/dokumenter/samferdsel-miljo-og-mobilitet/tt-ordning/nynorsk-soknadsskjema-tt-ordningen-vtfk---digitalt-skjema.pdf",
+   "kommune": "NISSEDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-tt-kort",
+     "tittel": "TT-kort (tilrettelagt transport)",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "d5c93ee0-84c3-4140-b746-681a307585d2",
+   "skjemanavn": "Lokaler og anlegg - søknad om sesongleie",
+   "url": "https://skjema.no/gol/701763_2",
+   "kommune": "GOL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-leie-lokaler",
+     "tittel": "Leie av kommunale lokaler og anlegg",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "d76dec25-b9da-4c20-971d-1d93f8dae23b",
+   "skjemanavn": "Serverings- og/eller skjenkjeløyve (fast)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=247&externalId=4617&languageCode=nn",
+   "kommune": "KVINNHERAD KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere skjenking av alkohol.",
+     "resultat": "Skjenkebevilling.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    },
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "d97f158f-e524-4f54-9e58-053460716849",
+   "skjemanavn": "Servering- og skjenkeløyve - fast løyve",
+   "url": "https://skjema.hareid.kommune.no/skjema/HAR178/Servering_og_skjenkelyve__fast_lyve",
+   "kommune": "HAREID KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere skjenking av alkohol.",
+     "resultat": "Skjenkebevilling.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    },
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "dafe2d61-713b-4752-be2d-acd28fd1b1e0",
+   "skjemanavn": "Søknad om skjenkebevilling (fast)",
+   "url": "https://dialog.bjerkreim.kommune.no/dialogue/BKO-47",
+   "kommune": "BJERKREIM KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-skjenk",
+     "tittel": "Skjenkebevilling (alminnelig)",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere skjenking av alkohol.",
+     "resultat": "Skjenkebevilling.",
+     "hjemmel": "alkoholloven § 1-7, § 4-2"
+    }
+   ]
+  },
+  {
+   "id": "dfcf3cc4-c3fe-45b8-b7a8-5add9341be91",
+   "skjemanavn": "Renovasjon - klage",
+   "url": "https://skjema.no/lyngdal/705421",
+   "kommune": "LYNGDAL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "renovasjon",
+     "tittel": "Innsamling av husholdningsavfall (renovasjon)",
+     "omrade": "Vann og avløp",
+     "pliktart": "plikt",
+     "formal": "Sikre hygienisk innsamling av husholdningsavfall.",
+     "resultat": "Avfallsabonnement og tømming.",
+     "hjemmel": "forurensningsloven § 30, § 34"
+    }
+   ]
+  },
+  {
+   "id": "e2488cc6-1b7f-4112-8054-a72c2f108c98",
+   "skjemanavn": "Kommunal vigsel - registrering",
+   "url": "https://skjema.no/flesberg/701310",
+   "kommune": "FLESBERG KOMMUNE",
+   "tildelt": [
+    {
+     "id": "vigsel",
+     "tittel": "Borgerlig vigsel",
+     "omrade": "Sivile rettigheter",
+     "pliktart": "plikt",
+     "formal": "Gi alle et tilgjengelig vigselstilbud.",
+     "resultat": "Vigsel.",
+     "hjemmel": "ekteskapsloven § 12 a, § 12 første ledd bokstav b; forskrift om kommunale vigsler § 1–§ 3"
+    }
+   ]
+  },
+  {
+   "id": "e51f8f7a-781c-43e2-8269-655e3e9f7f6f",
+   "skjemanavn": "Følgjekort - søknad",
+   "url": "https://dialog.luster.kommune.no/dialogue/LKO-9",
+   "kommune": "LUSTER KOMMUNE",
+   "tildelt": [
+    {
+     "id": "tl-ledsagerbevis",
+     "tittel": "Ledsagerbevis",
+     "omrade": "Tilleggstype (ikke lovpålagt)",
+     "pliktart": "tillegg",
+     "formal": null,
+     "resultat": null,
+     "hjemmel": null
+    }
+   ]
+  },
+  {
+   "id": "e63e3ee0-eaa1-4dac-a9fd-377931ae885a",
+   "skjemanavn": "Søknad om redusert foreldrebetaling for SFO",
+   "url": "https://dialog.holmestrand.kommune.no/dialogue/HKO-34",
+   "kommune": "HOLMESTRAND KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-sfo-betaling",
+     "tittel": "Redusert foreldrebetaling og gratis SFO",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Gjøre SFO tilgjengelig uavhengig av inntekt.",
+     "resultat": "Redusert pris eller gratis timer.",
+     "hjemmel": "opplæringsforskrifta § 2-3, § 2-4; opplæringslova § 4-5 andre ledd"
+    }
+   ]
+  },
+  {
+   "id": "e77ddd61-7164-40e4-a54e-095a8a859c8b",
+   "skjemanavn": "Søknad om serveringsbevilling (elektronisk skjema)",
+   "url": "https://skjema.no/flaa/confirmprivacylogin?shortname=702429&returnUrl=https%3A%2F%2Fskjema.no%2Fflaa%2F702429&userLoggedInWithSecurityLevel=0&requiredSecurityLevel=3",
+   "kommune": "FLÅ KOMMUNE",
+   "tildelt": [
+    {
+     "id": "serv-bevilling",
+     "tittel": "Serveringsbevilling",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Sikre at serveringssteder drives av skikkede personer.",
+     "resultat": "Serveringsbevilling.",
+     "hjemmel": "serveringsloven § 3, § 8"
+    }
+   ]
+  },
+  {
+   "id": "e7e40a77-7ab6-4840-af94-d499ad26f39f",
+   "skjemanavn": "Omsetningsoppgave for alkohol - salgsbevilling",
+   "url": "https://skjema.no/lesja/702442",
+   "kommune": "LESJA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere salg av alkohol i butikk.",
+     "resultat": "Salgsbevilling (vanligvis for fire år).",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    }
+   ]
+  },
+  {
+   "id": "e96a50fb-4f75-435e-965d-f36060c423e6",
+   "skjemanavn": "Barnehage - søknad om midlertidig dispensasjon fra krav til personale",
+   "url": "https://skjema.no/vaga/701662",
+   "kommune": "VÅGÅ KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bhg-disp-utdanning",
+     "tittel": "Dispensasjon fra utdannings- og norskkravet",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+     "resultat": "Vedtak om dispensasjon.",
+     "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3"
+    },
+    {
+     "id": "bhg-disp-pedagognorm",
+     "tittel": "Dispensasjon fra pedagognormen",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Åpne for midlertidige unntak fra pedagognormen.",
+     "resultat": "Vedtak om dispensasjon.",
+     "hjemmel": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2"
+    }
+   ]
+  },
+  {
+   "id": "eb4af8e4-62b1-4ce1-b662-51cc90a5f99b",
+   "skjemanavn": "Kommunal bolig - leie (KF-459-1838)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=5791&externalId=1838&languageCode=nb&auth=KFPORTEN",
+   "kommune": "GILDESKÅL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bolig-bistand",
+     "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+     "omrade": "Bolig",
+     "pliktart": "plikt",
+     "formal": "Hjelpe vanskeligstilte å skaffe og beholde en egnet bolig.",
+     "resultat": "Vedtak om bistand, f.eks. kommunal bolig.",
+     "hjemmel": "boligsosialloven § 6, § 7"
+    }
+   ]
+  },
+  {
+   "id": "f2c8fd22-8ab2-4451-a6cc-e495b1ef4902",
+   "skjemanavn": "Søknad om bytte av nærskole",
+   "url": "https://dialog.grong.kommune.no/dialogue/GKO-43",
+   "kommune": "GRONG KOMMUNE",
+   "tildelt": [
+    {
+     "id": "skole-plass",
+     "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+     "omrade": "Grunnskole",
+     "pliktart": "plikt",
+     "formal": "Oppfylle retten og plikten til grunnskoleopplæring på nærskolen.",
+     "resultat": "Vedtak om skoleplass.",
+     "hjemmel": "opplæringslova § 2-1, § 2-6"
+    }
+   ]
+  },
+  {
+   "id": "f5c2ce6b-19d0-4622-a863-9f1b405395b8",
+   "skjemanavn": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+   "url": "https://skjema.no/flesberg/701664",
+   "kommune": "FLESBERG KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bhg-redusert-betaling",
+     "tittel": "Redusert foreldrebetaling ved lav inntekt",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Gjøre barnehage økonomisk tilgjengelig for familier med lav inntekt.",
+     "resultat": "Lavere foreldrebetaling (maks 6 % av inntekten).",
+     "hjemmel": "bhl § 20; forskrift om foreldrebetaling i barnehager § 3b"
+    },
+    {
+     "id": "bhg-gratis-kjernetid",
+     "tittel": "Gratis kjernetid i barnehage",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Øke barnehagedeltakelsen blant barn i familier med lav inntekt.",
+     "resultat": "20 timer gratis per uke for 2–5-åringer.",
+     "hjemmel": "forskrift om foreldrebetaling i barnehager § 3c, § 3d"
+    }
+   ]
+  },
+  {
+   "id": "f75392c4-8004-4acd-9b96-64d0c0c0e7ac",
+   "skjemanavn": "Krav om samanslåing av tinglyste matrikkeleiningar",
+   "url": "https://skjema.heroy.kommune.no/skjema/HER112/Krav_om_samansling_av_tinglyste_matrikkeleiningar",
+   "kommune": "HERØY KOMMUNE",
+   "tildelt": [
+    {
+     "id": "matr-sammenslaing",
+     "tittel": "Sammenslåing av matrikkelenheter",
+     "omrade": "Matrikkel og geodata",
+     "pliktart": "plikt",
+     "formal": "Slå sammen eiendommer.",
+     "resultat": "Matrikkelført sammenslåing.",
+     "hjemmel": "matrikkellova § 18; matrikkelforskriften § 43"
+    }
+   ]
+  },
+  {
+   "id": "f8e69113-69b8-479e-b457-a3154b80ab00",
+   "skjemanavn": "Salgsbevilling for alkohol (KF-124)",
+   "url": "https://skjema.kf.no/FormsEngine/?wizardId=235&externalId=5528&languageCode=nb",
+   "kommune": "DYRØY KOMMUNE",
+   "tildelt": [
+    {
+     "id": "alk-salg",
+     "tittel": "Salgsbevilling for alkohol",
+     "omrade": "Næring og bevilling",
+     "pliktart": "plikt",
+     "formal": "Regulere salg av alkohol i butikk.",
+     "resultat": "Salgsbevilling (vanligvis for fire år).",
+     "hjemmel": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)"
+    }
+   ]
+  },
+  {
+   "id": "f9482835-1283-42e3-89ea-e502687464cf",
+   "skjemanavn": "Søknad om barnehageplass",
+   "url": "https://www.ibestad.kommune.no/download/18.33a2660519545e0ea91213be/1741250305935/barnehageskjema.pdf",
+   "kommune": "IBESTAD KOMMUNE",
+   "tildelt": [
+    {
+     "id": "bhg-plass",
+     "tittel": "Barnehageplass",
+     "omrade": "Barnehage",
+     "pliktart": "plikt",
+     "formal": "Sikre at barn under skolealder får et barnehagetilbud i kommunen de bor i.",
+     "resultat": "Plass i barnehage fra august (eller innen fødselsmåneden), endring og oppsigelse.",
+     "hjemmel": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak"
+    }
+   ]
+  },
+  {
+   "id": "f9d905b1-f744-4977-a883-5ed8bdd0ab26",
+   "skjemanavn": "Gravetillatelse i kommunal vei eller grunn - søknad",
+   "url": "https://skjema.no/aal/705430",
+   "kommune": "ÅL KOMMUNE",
+   "tildelt": [
+    {
+     "id": "veg-graving",
+     "tittel": "Gravetillatelse i kommunal veg og grunn",
+     "omrade": "Samferdsel",
+     "pliktart": "plikt",
+     "formal": "Ivareta veg og ledninger ved graving.",
+     "resultat": "Gravetillatelse.",
+     "hjemmel": "veglova § 32, § 57 andre ledd bokstav a"
+    }
+   ]
+  },
+  {
+   "id": "fe9d591d-e7f7-4e10-b767-9e30e48457d6",
+   "skjemanavn": "Igangsettingstillatelse - søknad",
+   "url": "https://skjema.no/lesja/705151",
+   "kommune": "LESJA KOMMUNE",
+   "tildelt": [
+    {
+     "id": "pbl-tillatelse",
+     "tittel": "Tillatelse til tiltak (byggesøknad)",
+     "omrade": "Plan og bygg",
+     "pliktart": "plikt",
+     "formal": "Sikre at byggetiltak følger plan og regelverk.",
+     "resultat": "Ett-trinns- eller rammetillatelse.",
+     "hjemmel": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften"
+    }
+   ]
+  }
+ ]
+}

@@ -118,7 +118,7 @@
       <div class="section-head">
         <span class="kicker">Masterne</span>
         <h2>De felles tjenestene</h2>
-        <p>Én rad per lovpålagt tjeneste eller kompetanse (en ordning kommunen kan velge å ha). Variasjonen sier hvor mye vilkårene kan variere: «Lik i hele landet», «Lokalt skjønn» (kommunen vurderer innenfor loven), «Kan ha lokal forskrift» eller «Skal ha lokal forskrift». Lokal pris (gebyrregulativ) er et eget fasett og påvirker ikke variasjonsnivået. Dekningen er antallet kommuner med skjema som er foreslått koblet, og med en mulig lokal regel.</p>
+        <p>Én rad per lovpålagt tjeneste eller kompetanse (en ordning kommunen kan velge å ha). Variasjonen sier hvor mye vilkårene kan variere: «Lik i hele landet», «Lokalt skjønn» (kommunen vurderer innenfor loven), «Kan ha lokal forskrift» eller «Skal ha lokal forskrift». Lokal pris (gebyrregulativ) er et eget fasett og påvirker ikke variasjonsnivået. Dekningen er antallet kommuner med skjema som er koblet til masteren, og med en mulig lokal regel.</p>
       </div>
       <div class="filter-bar">
         <input type="search" class="filter-input" id="q" placeholder="Søk i tjeneste, formål eller hjemmel …" aria-label="Søk i masterne">
@@ -143,7 +143,7 @@
       <div class="section-head">
         <span class="kicker">Kommunen</span>
         <h2>Velg en kommune</h2>
-        <p>Alle masterne gjelder alle kommunene. Her står de der kommunen har skjema som er foreslått koblet, eller en mulig lokal regel fra kommunens egne nettsider. De lokale reglene er bare metadata (tittel, dato, kildetype, hjemmel, tjenesteområde og lenke til kommunens side); gyldigheten er ikke kontrollert.</p>
+        <p>Alle masterne gjelder alle kommunene. Her står de der kommunen har skjema som er koblet til masteren, eller en mulig lokal regel fra kommunens egne nettsider. De lokale reglene er bare metadata (tittel, dato, kildetype, hjemmel, tjenesteområde og lenke til kommunens side); gyldigheten er ikke kontrollert.</p>
       </div>
       <div class="filter-bar">
         <select class="filter-select" id="k-velg" aria-label="Velg kommune"><option value="">Velg kommune …</option></select>
@@ -310,7 +310,7 @@
       (m.merknader && m.merknader.length ? '<p><strong>Merknader:</strong> ' + S.esc(m.merknader.join(' ')) + '</p>' : '') +
       (m.ytre_lister && m.ytre_lister.length ? '<p><strong>Finnes også i:</strong> ' + S.esc(m.ytre_lister.join('; ')) + '</p>' : '') + '</details></td>' +
       '<td>' + hjemmelHtml(m) + '</td><td>' + variasjonHtml(m) + '</td>' +
-      '<td>' + m.kommuner_med_skjema + ' kommuner med skjema<span class="meta">' + m.skjema + ' skjema foreslått koblet</span>' +
+      '<td>' + m.kommuner_med_skjema + ' kommuner med skjema<span class="meta">' + m.skjema + (data.maling.skjema.over_terskel ? ' skjema koblet' : ' skjema foreslått koblet') + '</span>' +
       '<span class="meta">' + m.kommuner_med_lokal_regel + ' kommuner med mulig lokal regel</span></td>' +
       '<td>' + statusHtml(m) + '</td></tr>';
   }
@@ -356,7 +356,8 @@
         var m = perId[i], sk = d.skjema[i] || [], rg = regler[i] || [];
         return '<tr><td><a href="#m-' + S.esc(i) + '">' + S.esc(m.tittel) + '</a>' +
           (m.niva ? '<span class="meta">' + S.esc((NIVA[m.niva] || [0, m.niva])[1]) + '</span>' : '') + '</td>' +
-          '<td>' + (sk.length ? sk.length + ' ' + pill('warning', 'foreslått', 'Koblingen er et forslag; presisjonen er under terskelen.') +
+          '<td>' + (sk.length ? sk.length + ' ' + (data.maling.skjema.over_terskel ? pill('success', 'koblet', 'Koblingen er målt over terskelen (' + maling(data.maling.skjema) + ').')
+              : pill('warning', 'foreslått', 'Koblingen er et forslag; presisjonen er under terskelen.')) +
             '<details><summary>Vis skjemaene</summary><ul>' + sk.map(function (s) {
               return '<li><a href="' + S.esc(s.url) + '" target="_blank" rel="noopener">' + S.esc(s.navn) + '</a></li>'; }).join('') + '</ul></details>' : '—') + '</td>' +
           '<td>' + (rg.length ? '<ul>' + rg.map(regelHtml).join('') + '</ul>' : '—') + '</td></tr>';
@@ -391,7 +392,7 @@
       '«Ca. 200» stemmer med KF-katalogen, som også har statlige ordninger, frivillige tilbud og rene informasjonssider.';
     document.getElementById('tall').innerHTML = [
       [lov, 'lovpålagte tjenester'], [komp, 'kompetanser (kommunen velger)'], [d.tilleggstyper.length, 'typer tilleggstjenester'],
-      [ute, 'kandidater tatt ut'], [t.skjema_til_lovpalagt_eller_kompetanse, 'skjema foreslått koblet'], [d.lokale_regler.poster, 'mulige lokale regler']
+      [ute, 'kandidater tatt ut'], [t.skjema_til_lovpalagt_eller_kompetanse, sk.over_terskel ? 'skjema koblet til en lovpålagt tjeneste' : 'skjema foreslått koblet'], [d.lokale_regler.poster, 'mulige lokale regler']
     ].map(function (x) { return '<div><strong>' + x[0].toLocaleString('nb-NO') + '</strong>' + S.esc(x[1]) + '</div>'; }).join('');
     document.querySelector('#ytre-tabell tbody').innerHTML = d.ytre_lister.map(function (y) {
       return '<tr><td>' + S.esc(y.kilde) + '</td><td>' + S.esc(y.tall) + '</td><td>' + S.esc(y.teller) + '</td><td>' + S.esc(y.forhold) + '</td></tr>';
