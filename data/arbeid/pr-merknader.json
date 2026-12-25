@@ -1,0 +1,161 @@
+{
+  "_kilde": "Håndskrevet. Én merknad per flettet PR fra og med #583 (2026-12-23). Lest av nettside/tools/eksporter-arbeidslogg.py, som henter nummer, tittel, dato og lenke fra GitHub og skriver arbeid/logg.json.",
+  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
+  "_vedlikehold": "Når en PR er flettet: legg til en merknad her og kjør skriptet. `med` er true for PR-er som endrer data eller metode. `sammendrag` er én setning. `presisjon` har k av n; skriptet regner presisjonen og Wilson 95 % selv, og en måling med `regel` må finnes i data/fasit/presisjon.json (gjeldende eller tidligere), ellers stopper skriptet. En PR uten merknad står som «ikke beskrevet ennå» på siden.",
+  "merknader": [
+    {
+      "nr": 583, "med": true, "kategori": "data og metode", "omrade": "Skjema",
+      "sammendrag": "De høstede skjemaene fra statsforvalterne og fylkeskommunene er koblet til aktøren som behandler dem og til hjemmelen i lov eller forskrift, og de sikre koblingene er publisert på skjemasiden.",
+      "presisjon": [
+        {"hva": "Aktør, statsforvalterne", "riktige": 60, "n": 63, "regel": "skjemakobling-statsforvalter-tjeneste-aktor"},
+        {"hva": "Aktør, fylkeskommunene", "riktige": 64, "n": 68, "regel": "skjemakobling-fylkeskommune-dialogtjeneste-aktor"},
+        {"hva": "Hjemmel foreslått av KI, statsforvalterne", "riktige": 26, "n": 45, "regel": "skjemakobling-statsforvalter-tjeneste-hjemmel"},
+        {"hva": "Hjemmel foreslått av KI, fylkeskommunene", "riktige": 19, "n": 45, "regel": "skjemakobling-fylkeskommune-dialogtjeneste-hjemmel"}
+      ]
+    },
+    {"nr": 584, "med": false, "kategori": "eksport", "grunn": "Ny eksport av aktørlista til nettsiden etter en endring som ble flettet før 23. desember."},
+    {
+      "nr": 585, "med": true, "kategori": "data og metode", "omrade": "Skjema",
+      "sammendrag": "Kommunenes 15 256 skjema i 326 kommuner er koblet til aktør og hjemmel med regler fra juristrunden, uten KI.",
+      "presisjon": [
+        {"hva": "Aktør", "riktige": 117, "n": 120, "regel": "skjemakobling-kommune-tjeneste-aktor"},
+        {"hva": "Hjemmel", "riktige": 75, "n": 83, "regel": "skjemakobling-kommune-tjeneste-hjemmel"}
+      ]
+    },
+    {
+      "nr": 586, "med": true, "kategori": "data", "omrade": "Skjema",
+      "sammendrag": "De 903 skjemaene i Oppgaveregisteret er koblet til aktør og hjemmel, og hjemmelen står som sikker bare der juristagenten har gitt regelen.",
+      "presisjon": [
+        {"hva": "Aktør", "riktige": 187, "n": 200, "regel": "skjemakobling-oppgaveregister-skjema-aktor"},
+        {"hva": "Hjemmel valgt av KI blant registerets egne bestemmelser", "riktige": 37, "n": 45, "regel": "skjemakobling-oppgaveregister-skjema-hjemmel"},
+        {"hva": "Registerets egne lovhjemler", "riktige": 31, "n": 60}
+      ]
+    },
+    {
+      "nr": 587, "med": true, "kategori": "data", "omrade": "Begreper",
+      "sammendrag": "Begrepsregisteret på nettsiden viser nå alle 4 881 begrepene, også de 4 423 som taggingen fant i definisjonsbestemmelsene, merket som maskinelt foreslått.",
+      "presisjon": [
+        {"hva": "Begreper fra definisjonslister", "riktige": 43, "n": 45, "regel": "begrepsregister-forekomst-m1"},
+        {"hva": "Begreper fra egne definisjonsbestemmelser", "riktige": 25, "n": 25, "regel": "begrepsregister-forekomst-m11"}
+      ]
+    },
+    {
+      "nr": 588, "med": true, "kategori": "data og metode", "omrade": "Skjema",
+      "sammendrag": "Skjemaene i Altinns ressursregister og skjemaoversikt er tatt inn uten duplikater og koblet til aktøren, mens hjemmelen som Altinn-sidene oppgir, ikke holdt målet.",
+      "presisjon": [
+        {"hva": "Aktør, ressursregisteret", "riktige": 45, "n": 48, "regel": "skjemakobling-altinn-ressurs-aktor"},
+        {"hva": "Aktør, skjemaoversikten", "riktige": 46, "n": 50, "regel": "skjemakobling-altinn-skjemaoversikt-aktor"},
+        {"hva": "Hjemmel fra kilden, ressursregisteret", "riktige": 12, "n": 25, "regel": "skjemakobling-altinn-ressurs-hjemmel"},
+        {"hva": "Hjemmel fra kilden, skjemaoversikten", "riktige": 4, "n": 25, "regel": "skjemakobling-altinn-skjemaoversikt-hjemmel"}
+      ]
+    },
+    {"nr": 589, "med": false, "kategori": "eksport", "grunn": "Ny eksport av begrepsregisteret fra API-et. Innholdet er det samme som i #587."},
+    {"nr": 590, "med": false, "kategori": "verktøy", "grunn": "Innstilling i KI-klienten for hvor mye modellen resonnerer. Endrer ikke data."},
+    {
+      "nr": 591, "med": true, "kategori": "data", "omrade": "Skjema",
+      "sammendrag": "KI har foreslått hjemmel for Altinn-skjemaene, men forslagene holdt ikke målet og står som usikre.",
+      "presisjon": [
+        {"hva": "Hjemmel foreslått av KI, ressursregisteret", "riktige": 25, "n": 50, "regel": "skjemakobling-altinn-ressurs-hjemmel"},
+        {"hva": "Hjemmel foreslått av KI, skjemaoversikten", "riktige": 25, "n": 50, "regel": "skjemakobling-altinn-skjemaoversikt-hjemmel"}
+      ]
+    },
+    {
+      "nr": 592, "med": true, "kategori": "data og metode", "omrade": "Kommunenes tjenester",
+      "sammendrag": "Kommunenes lovpålagte tjenester er beskrevet én gang for alle kommunene, med lokale avvik per kommune og kommunenes egne tilleggstjenester for seg.",
+      "presisjon": [
+        {"hva": "Hjemmel", "riktige": 42, "n": 60, "regel": "kommunemaster-hjemmel"},
+        {"hva": "Variasjonsnivå", "riktige": 49, "n": 60, "regel": "kommunemaster-niva"},
+        {"hva": "Formål og resultat", "riktige": 54, "n": 60, "regel": "kommunemaster-formal-resultat"},
+        {"hva": "Skjemakobling", "riktige": 51, "n": 60, "regel": "kommunemaster-skjemakobling"}
+      ]
+    },
+    {
+      "nr": 593, "med": true, "kategori": "data", "omrade": "Kommunenes tjenester",
+      "sammendrag": "Hjemmelen er rettet på 48 av kommunetjenestene og målt på nytt, og lokale forskrifter med Lovdata-id fra kommunens egen lenke er målt sikre.",
+      "presisjon": [
+        {"hva": "Hjemmel", "riktige": 58, "n": 60, "regel": "kommunemaster-hjemmel"},
+        {"hva": "Lokale forskrifter med Lovdata-id: reell forskrift og riktig koblet", "riktige": 56, "n": 60, "regel": "kommunemaster-lokale-forskrifter"},
+        {"hva": "Hjemmelen som står i biblioteket over lokale regler", "riktige": 6, "n": 31}
+      ]
+    },
+    {"nr": 594, "med": false, "kategori": "nettside", "grunn": "Rettet utdaterte tekster på nettsiden og en feil måledato."},
+    {
+      "nr": 595, "med": true, "kategori": "data", "omrade": "Strukturmodellen",
+      "sammendrag": "Koblingene i sameloven kapittel 3 er målt på nytt etter rettingene, og alle 22 kommunene står riktig i gruppene sine.",
+      "presisjon": [
+        {"hva": "Koblingene i sameloven kapittel 3", "riktige": 59, "n": 60, "regel": "strukturfasit-sameloven-kap3"}
+      ]
+    },
+    {
+      "nr": 596, "med": true, "kategori": "metode", "omrade": "Skjema",
+      "sammendrag": "Når to kommuner har samme navn, avgjør nå kommunens nettdomene hvem et skjema hører til, så feilen der begge Herøy-kommunene fikk de samme skjemaene, ikke kommer tilbake.",
+      "presisjon": [], "ikke_malt": "Ikke målt. Rettingen er dekket av tester mot registeret over kommuner."
+    },
+    {
+      "nr": 597, "med": true, "kategori": "data", "omrade": "Kommunenes tjenester",
+      "sammendrag": "Variasjonsnivå, formål og resultat er rettet på 100 kommunetjenester, og formål og resultat holder nå terskelen, mens variasjonsnivået ikke gjør det.",
+      "presisjon": [
+        {"hva": "Formål og resultat", "riktige": 56, "n": 60, "regel": "kommunemaster-formal-resultat"},
+        {"hva": "Variasjonsnivå", "riktige": 51, "n": 60, "regel": "kommunemaster-niva"}
+      ]
+    },
+    {"nr": 598, "med": false, "kategori": "verktøy", "grunn": "KI-kostnaden regnes fra leverandørens oppgitte pris, ellers står den som ukjent. Endrer ikke data."},
+    {
+      "nr": 599, "med": true, "kategori": "data og metode", "omrade": "Begreper",
+      "sammendrag": "I 127 begreper hadde en forkortelse i parentes blitt med i ordet, og etter rettingen er ordene tagget på 529 nye steder der loven bruker dem.",
+      "presisjon": [
+        {"hva": "Begreper fra definisjonslister", "riktige": 102, "n": 103, "regel": "begrepsregister-forekomst-m1"}
+      ]
+    },
+    {
+      "nr": 600, "med": true, "kategori": "data og metode", "omrade": "Kommunenes tjenester",
+      "sammendrag": "Kommunenes skjema er koblet til de felles kommunetjenestene, og koblingen holder nå terskelen, så hver kommune får en egen instans med skjemaene sine.",
+      "presisjon": [
+        {"hva": "Skjemakobling", "riktige": 115, "n": 120, "regel": "kommunemaster-skjemakobling"}
+      ]
+    },
+    {"nr": 601, "med": false, "kategori": "test", "grunn": "Rettet en test som feilet tilfeldig. Endrer ikke data."},
+    {
+      "nr": 602, "med": true, "kategori": "data", "omrade": "Aktører",
+      "sammendrag": "Aktørene som manglet i skjemakoblingen er lagt inn: Norsk helsenett, Norges sjømatråd, de regionale forskningsetiske komiteene som en klasse og bokmålsnavnet til tre statsforvaltere.",
+      "presisjon": [], "ikke_malt": "Ikke målt. Aktørene er lagt inn med hjemmel i lovteksten og kontrollert mot Enhetsregisteret og Forvaltningsdatabasen."
+    },
+    {
+      "nr": 603, "med": true, "kategori": "data og metode", "omrade": "Kommunenes tjenester",
+      "sammendrag": "Biblioteket over lokale regler fra kommunenes egne nettsider er tatt inn på nytt med 6 219 regler, også fra 63 interkommunale selskaper.",
+      "presisjon": [
+        {"hva": "Lokale forskrifter med Lovdata-id, før rettingen", "riktige": 50, "n": 60, "regel": "kommunemaster-lokale-forskrifter"},
+        {"hva": "Lokale forskrifter med Lovdata-id, nytt utvalg etter rettingen", "riktige": 56, "n": 60, "regel": "kommunemaster-lokale-forskrifter"},
+        {"hva": "Regler med hjemmel lest fra dokumentet", "riktige": 48, "n": 60, "regel": "kommunemaster-lokale-regler-hjemmel-lest"},
+        {"hva": "Regler fra interkommunale selskaper", "riktige": 23, "n": 60, "regel": "kommunemaster-lokale-regler-iks"}
+      ]
+    },
+    {
+      "nr": 604, "med": true, "kategori": "data og metode", "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+      "sammendrag": "Fylkeskommunenes og statsforvalternes tjenester er beskrevet med samme modell som kommunenes, med statsforvalteren som klageinstans og oppgaver som er lagt til noen få embeter.",
+      "presisjon": [
+        {"hva": "Hjemmel og pliktart", "riktige": 58, "n": 60, "regel": "fsm-master-hjemmel"},
+        {"hva": "Formål, resultat og målgruppe", "riktige": 57, "n": 60, "regel": "fsm-master-formal-resultat"},
+        {"hva": "Variasjonsnivå", "riktige": 55, "n": 60, "regel": "fsm-master-niva"},
+        {"hva": "Skjemakobling, begge gruppene", "riktige": 54, "n": 60}
+      ]
+    },
+    {
+      "nr": 605, "med": true, "kategori": "data og metode", "omrade": "Kommunenes tjenester",
+      "sammendrag": "Oslo kommune er med i fylkeskommunegruppen i tillegg til kommunegruppen, og reglene fra interkommunale selskaper vises bare som kilde.",
+      "presisjon": [], "ikke_malt": "Ingen ny måling. Avgjørelsene bygger på målingen i #603."
+    },
+    {
+      "nr": 606, "med": true, "kategori": "data", "omrade": "Aktører",
+      "sammendrag": "KS – Kommunesektorens organisasjon er lagt inn som aktør, med navneformene og 20 tagger der lover og forskrifter nevner KS.",
+      "presisjon": [
+        {"hva": "Taggene for KS", "riktige": 20, "n": 20}
+      ]
+    },
+    {
+      "nr": 607, "med": true, "kategori": "data og metode", "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+      "sammendrag": "Et rundskriv om statsforvalterens myndighet etter forurensningsloven er hentet fra regjeringen.no og de usikre hjemlene er vurdert på nytt, og skiltforskriften viste at veiskilt-tjenesten ligger hos Statens vegvesen.",
+      "presisjon": [], "ikke_malt": "Ikke målt som presisjon. To uavhengige juristagenter vurderte hjemlene, og bare det begge sa var riktig, er tatt med."
+    }
+  ]
+}

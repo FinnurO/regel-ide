@@ -1,0 +1,892 @@
+{
+ "_kilde": "nettside/tools/eksporter-arbeidslogg.py: gh pr list --state merged --repo FinnurO/regel-ide (nummer, tittel, flettetidspunkt, lenke) og de håndskrevne merknadene i arbeid/pr-merknader.json. Målingene er regnet fra k av n og kontrollert mot data/fasit/presisjon.json.",
+ "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
+ "eksportert": "2026-12-25T13:58:08Z",
+ "repo": "FinnurO/regel-ide",
+ "fra_pr": 583,
+ "terskel": {
+  "presisjon": 0.9,
+  "nedre_wilson95": 0.8,
+  "tekst": "Sikker betyr presisjon minst 0,9 og nedre grense i Wilson-intervallet (95 %) minst 0,8, målt av to uavhengige juristagenter (KI). Et svar er riktig bare når begge sier riktig, og usikker teller som feil."
+ },
+ "teller": {
+  "logg": 19,
+  "andre": 6,
+  "ikke_beskrevet": 0,
+  "beslutninger": 19,
+  "sporsmal": 10,
+  "pagar": 4
+ },
+ "logg": [
+  {
+   "nr": 607,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T13:39:56Z",
+   "tittel": "Korpushull: rundskriv T-3/12 fra regjeringen.no og hjemlene vurdert på nytt (docs/42 §9)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/607",
+   "kategori": "data og metode",
+   "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+   "sammendrag": "Et rundskriv om statsforvalterens myndighet etter forurensningsloven er hentet fra regjeringen.no og de usikre hjemlene er vurdert på nytt, og skiltforskriften viste at veiskilt-tjenesten ligger hos Statens vegvesen.",
+   "presisjon": [],
+   "ikke_malt": "Ikke målt som presisjon. To uavhengige juristagenter vurderte hjemlene, og bare det begge sa var riktig, er tatt med."
+  },
+  {
+   "nr": 605,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T13:30:45Z",
+   "tittel": "Oslo kommune i fylkeskommunene og IKS bare som kilde",
+   "url": "https://github.com/FinnurO/regel-ide/pull/605",
+   "kategori": "data og metode",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Oslo kommune er med i fylkeskommunegruppen i tillegg til kommunegruppen, og reglene fra interkommunale selskaper vises bare som kilde.",
+   "presisjon": [],
+   "ikke_malt": "Ingen ny måling. Avgjørelsene bygger på målingen i #603."
+  },
+  {
+   "nr": 606,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T13:22:26Z",
+   "tittel": "KS – Kommunesektorens organisasjon som aktør: navneformer og tagger med hjemmel (docs/40 §12)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/606",
+   "kategori": "data",
+   "omrade": "Aktører",
+   "sammendrag": "KS – Kommunesektorens organisasjon er lagt inn som aktør, med navneformene og 20 tagger der lover og forskrifter nevner KS.",
+   "presisjon": [
+    {
+     "hva": "Taggene for KS",
+     "riktige": 20,
+     "n": 20,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.839,
+      1.0
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 604,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T09:23:22Z",
+   "tittel": "Mastertjenester for fylkeskommunene og statsforvalterne (docs/42)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/604",
+   "kategori": "data og metode",
+   "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+   "sammendrag": "Fylkeskommunenes og statsforvalternes tjenester er beskrevet med samme modell som kommunenes, med statsforvalteren som klageinstans og oppgaver som er lagt til noen få embeter.",
+   "presisjon": [
+    {
+     "hva": "Hjemmel og pliktart",
+     "riktige": 58,
+     "n": 60,
+     "presisjon": 0.967,
+     "wilson95": [
+      0.886,
+      0.991
+     ],
+     "over_terskel": true,
+     "regel": "fsm-master-hjemmel",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Formål, resultat og målgruppe",
+     "riktige": 57,
+     "n": 60,
+     "presisjon": 0.95,
+     "wilson95": [
+      0.863,
+      0.983
+     ],
+     "over_terskel": true,
+     "regel": "fsm-master-formal-resultat",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Variasjonsnivå",
+     "riktige": 55,
+     "n": 60,
+     "presisjon": 0.917,
+     "wilson95": [
+      0.819,
+      0.964
+     ],
+     "over_terskel": true,
+     "regel": "fsm-master-niva",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Skjemakobling, begge gruppene",
+     "riktige": 54,
+     "n": 60,
+     "presisjon": 0.9,
+     "wilson95": [
+      0.799,
+      0.953
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 603,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T08:32:27Z",
+   "tittel": "Kommunemastere: lokale regler runde 2 med IKS, Lovdata-id-kriteriet sikkert på nytt (0,93)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/603",
+   "kategori": "data og metode",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Biblioteket over lokale regler fra kommunenes egne nettsider er tatt inn på nytt med 6 219 regler, også fra 63 interkommunale selskaper.",
+   "presisjon": [
+    {
+     "hva": "Lokale forskrifter med Lovdata-id, før rettingen",
+     "riktige": 50,
+     "n": 60,
+     "presisjon": 0.833,
+     "wilson95": [
+      0.72,
+      0.907
+     ],
+     "over_terskel": false,
+     "regel": "kommunemaster-lokale-forskrifter",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Lokale forskrifter med Lovdata-id, nytt utvalg etter rettingen",
+     "riktige": 56,
+     "n": 60,
+     "presisjon": 0.933,
+     "wilson95": [
+      0.841,
+      0.974
+     ],
+     "over_terskel": true,
+     "regel": "kommunemaster-lokale-forskrifter",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Regler med hjemmel lest fra dokumentet",
+     "riktige": 48,
+     "n": 60,
+     "presisjon": 0.8,
+     "wilson95": [
+      0.682,
+      0.882
+     ],
+     "over_terskel": false,
+     "regel": "kommunemaster-lokale-regler-hjemmel-lest",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Regler fra interkommunale selskaper",
+     "riktige": 23,
+     "n": 60,
+     "presisjon": 0.383,
+     "wilson95": [
+      0.271,
+      0.51
+     ],
+     "over_terskel": false,
+     "regel": "kommunemaster-lokale-regler-iks",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 600,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T03:49:27Z",
+   "tittel": "Kommunemastere: skjemarunden, skjemakoblingen over terskelen (0,96; 0,91–0,98)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/600",
+   "kategori": "data og metode",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Kommunenes skjema er koblet til de felles kommunetjenestene, og koblingen holder nå terskelen, så hver kommune får en egen instans med skjemaene sine.",
+   "presisjon": [
+    {
+     "hva": "Skjemakobling",
+     "riktige": 115,
+     "n": 120,
+     "presisjon": 0.958,
+     "wilson95": [
+      0.906,
+      0.982
+     ],
+     "over_terskel": true,
+     "regel": "kommunemaster-skjemakobling",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 602,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T03:27:36Z",
+   "tittel": "Aktørrunden: statsforvalterne på bokmål, Norsk helsenett SF, Norges sjømatråd AS og REK som klasse; de fem utelatte Altinn-skjemaene importeres",
+   "url": "https://github.com/FinnurO/regel-ide/pull/602",
+   "kategori": "data",
+   "omrade": "Aktører",
+   "sammendrag": "Aktørene som manglet i skjemakoblingen er lagt inn: Norsk helsenett, Norges sjømatråd, de regionale forskningsetiske komiteene som en klasse og bokmålsnavnet til tre statsforvaltere.",
+   "presisjon": [],
+   "ikke_malt": "Ikke målt. Aktørene er lagt inn med hjemmel i lovteksten og kontrollert mot Enhetsregisteret og Forvaltningsdatabasen."
+  },
+  {
+   "nr": 599,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-24T23:49:53Z",
+   "tittel": "Begrepsregisteret: hale-parentesen tas ut av M1-termene, retting av basen og ny måling (0,99)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/599",
+   "kategori": "data og metode",
+   "omrade": "Begreper",
+   "sammendrag": "I 127 begreper hadde en forkortelse i parentes blitt med i ordet, og etter rettingen er ordene tagget på 529 nye steder der loven bruker dem.",
+   "presisjon": [
+    {
+     "hva": "Begreper fra definisjonslister",
+     "riktige": 102,
+     "n": 103,
+     "presisjon": 0.99,
+     "wilson95": [
+      0.947,
+      0.998
+     ],
+     "over_terskel": true,
+     "regel": "begrepsregister-forekomst-m1",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 596,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-24T23:49:44Z",
+   "tittel": "Kommuner med samme navn: domenet avgjør, så Herøy-feilen ikke kommer tilbake (k5-08)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/596",
+   "kategori": "metode",
+   "omrade": "Skjema",
+   "sammendrag": "Når to kommuner har samme navn, avgjør nå kommunens nettdomene hvem et skjema hører til, så feilen der begge Herøy-kommunene fikk de samme skjemaene, ikke kommer tilbake.",
+   "presisjon": [],
+   "ikke_malt": "Ikke målt. Rettingen er dekket av tester mot registeret over kommuner."
+  },
+  {
+   "nr": 597,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-24T23:40:28Z",
+   "tittel": "Kommunemastere: nivårunden og ny måling (formål og resultat sikre, nivå usikkert)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/597",
+   "kategori": "data",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Variasjonsnivå, formål og resultat er rettet på 100 kommunetjenester, og formål og resultat holder nå terskelen, mens variasjonsnivået ikke gjør det.",
+   "presisjon": [
+    {
+     "hva": "Formål og resultat",
+     "riktige": 56,
+     "n": 60,
+     "presisjon": 0.933,
+     "wilson95": [
+      0.841,
+      0.974
+     ],
+     "over_terskel": true,
+     "regel": "kommunemaster-formal-resultat",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Variasjonsnivå",
+     "riktige": 51,
+     "n": 60,
+     "presisjon": 0.85,
+     "wilson95": [
+      0.739,
+      0.919
+     ],
+     "over_terskel": false,
+     "regel": "kommunemaster-niva",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 595,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T22:46:47Z",
+   "tittel": "sameloven kap. 3: ny måling etter rettingene, 0,98 (0,91–1,00), kommunene 22/22",
+   "url": "https://github.com/FinnurO/regel-ide/pull/595",
+   "kategori": "data",
+   "omrade": "Strukturmodellen",
+   "sammendrag": "Koblingene i sameloven kapittel 3 er målt på nytt etter rettingene, og alle 22 kommunene står riktig i gruppene sine.",
+   "presisjon": [
+    {
+     "hva": "Koblingene i sameloven kapittel 3",
+     "riktige": 59,
+     "n": 60,
+     "presisjon": 0.983,
+     "wilson95": [
+      0.911,
+      0.997
+     ],
+     "over_terskel": true,
+     "regel": "strukturfasit-sameloven-kap3",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 593,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T19:09:47Z",
+   "tittel": "Kommunemastere: hjemmelsrunden, ny måling av hjemmelen (sikker) og lokale forskrifter med Lovdata-id (sikker)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/593",
+   "kategori": "data",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Hjemmelen er rettet på 48 av kommunetjenestene og målt på nytt, og lokale forskrifter med Lovdata-id fra kommunens egen lenke er målt sikre.",
+   "presisjon": [
+    {
+     "hva": "Hjemmel",
+     "riktige": 58,
+     "n": 60,
+     "presisjon": 0.967,
+     "wilson95": [
+      0.886,
+      0.991
+     ],
+     "over_terskel": true,
+     "regel": "kommunemaster-hjemmel",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Lokale forskrifter med Lovdata-id: reell forskrift og riktig koblet",
+     "riktige": 56,
+     "n": 60,
+     "presisjon": 0.933,
+     "wilson95": [
+      0.841,
+      0.974
+     ],
+     "over_terskel": true,
+     "regel": "kommunemaster-lokale-forskrifter",
+     "dato": "2026-12-25",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Hjemmelen som står i biblioteket over lokale regler",
+     "riktige": 6,
+     "n": 31,
+     "presisjon": 0.194,
+     "wilson95": [
+      0.092,
+      0.363
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 592,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T17:46:07Z",
+   "tittel": "Kommunale mastertjenester: felles mastere for kommunene, lokale avvik, måling og nettside (docs/41)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/592",
+   "kategori": "data og metode",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Kommunenes lovpålagte tjenester er beskrevet én gang for alle kommunene, med lokale avvik per kommune og kommunenes egne tilleggstjenester for seg.",
+   "presisjon": [
+    {
+     "hva": "Hjemmel",
+     "riktige": 42,
+     "n": 60,
+     "presisjon": 0.7,
+     "wilson95": [
+      0.575,
+      0.801
+     ],
+     "over_terskel": false,
+     "regel": "kommunemaster-hjemmel",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Variasjonsnivå",
+     "riktige": 49,
+     "n": 60,
+     "presisjon": 0.817,
+     "wilson95": [
+      0.701,
+      0.894
+     ],
+     "over_terskel": false,
+     "regel": "kommunemaster-niva",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Formål og resultat",
+     "riktige": 54,
+     "n": 60,
+     "presisjon": 0.9,
+     "wilson95": [
+      0.799,
+      0.953
+     ],
+     "over_terskel": false,
+     "regel": "kommunemaster-formal-resultat",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Skjemakobling",
+     "riktige": 51,
+     "n": 60,
+     "presisjon": 0.85,
+     "wilson95": [
+      0.739,
+      0.919
+     ],
+     "over_terskel": false,
+     "regel": "kommunemaster-skjemakobling",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 591,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T10:16:25Z",
+   "tittel": "Skjemakobling kilde 4: KI-stegene for Altinn-kildene og målt hjemmel",
+   "url": "https://github.com/FinnurO/regel-ide/pull/591",
+   "kategori": "data",
+   "omrade": "Skjema",
+   "sammendrag": "KI har foreslått hjemmel for Altinn-skjemaene, men forslagene holdt ikke målet og står som usikre.",
+   "presisjon": [
+    {
+     "hva": "Hjemmel foreslått av KI, ressursregisteret",
+     "riktige": 25,
+     "n": 50,
+     "presisjon": 0.5,
+     "wilson95": [
+      0.366,
+      0.634
+     ],
+     "over_terskel": false,
+     "regel": "skjemakobling-altinn-ressurs-hjemmel",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Hjemmel foreslått av KI, skjemaoversikten",
+     "riktige": 25,
+     "n": 50,
+     "presisjon": 0.5,
+     "wilson95": [
+      0.366,
+      0.634
+     ],
+     "over_terskel": false,
+     "regel": "skjemakobling-altinn-skjemaoversikt-hjemmel",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 586,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T05:18:06Z",
+   "tittel": "Skjema til aktør og hjemmel: Oppgaveregisteret (kilde 3)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/586",
+   "kategori": "data",
+   "omrade": "Skjema",
+   "sammendrag": "De 903 skjemaene i Oppgaveregisteret er koblet til aktør og hjemmel, og hjemmelen står som sikker bare der juristagenten har gitt regelen.",
+   "presisjon": [
+    {
+     "hva": "Aktør",
+     "riktige": 187,
+     "n": 200,
+     "presisjon": 0.935,
+     "wilson95": [
+      0.892,
+      0.962
+     ],
+     "over_terskel": true,
+     "regel": "skjemakobling-oppgaveregister-skjema-aktor",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Hjemmel valgt av KI blant registerets egne bestemmelser",
+     "riktige": 37,
+     "n": 45,
+     "presisjon": 0.822,
+     "wilson95": [
+      0.687,
+      0.907
+     ],
+     "over_terskel": false,
+     "regel": "skjemakobling-oppgaveregister-skjema-hjemmel",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Registerets egne lovhjemler",
+     "riktige": 31,
+     "n": 60,
+     "presisjon": 0.517,
+     "wilson95": [
+      0.393,
+      0.638
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 588,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T05:03:16Z",
+   "tittel": "Skjema til aktør og hjemmel: ressursregisteret i Altinn (kilde 4)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/588",
+   "kategori": "data og metode",
+   "omrade": "Skjema",
+   "sammendrag": "Skjemaene i Altinns ressursregister og skjemaoversikt er tatt inn uten duplikater og koblet til aktøren, mens hjemmelen som Altinn-sidene oppgir, ikke holdt målet.",
+   "presisjon": [
+    {
+     "hva": "Aktør, ressursregisteret",
+     "riktige": 45,
+     "n": 48,
+     "presisjon": 0.938,
+     "wilson95": [
+      0.832,
+      0.979
+     ],
+     "over_terskel": true,
+     "regel": "skjemakobling-altinn-ressurs-aktor",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Aktør, skjemaoversikten",
+     "riktige": 46,
+     "n": 50,
+     "presisjon": 0.92,
+     "wilson95": [
+      0.812,
+      0.968
+     ],
+     "over_terskel": true,
+     "regel": "skjemakobling-altinn-skjemaoversikt-aktor",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Hjemmel fra kilden, ressursregisteret",
+     "riktige": 12,
+     "n": 25,
+     "presisjon": 0.48,
+     "wilson95": [
+      0.3,
+      0.665
+     ],
+     "over_terskel": false,
+     "regel": "skjemakobling-altinn-ressurs-hjemmel",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Hjemmel fra kilden, skjemaoversikten",
+     "riktige": 4,
+     "n": 25,
+     "presisjon": 0.16,
+     "wilson95": [
+      0.064,
+      0.347
+     ],
+     "over_terskel": false,
+     "regel": "skjemakobling-altinn-skjemaoversikt-hjemmel",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 587,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T04:49:40Z",
+   "tittel": "Begrepsregisteret på nettsiden: utkastene fra definisjonsbestemmelsene med målt presisjon",
+   "url": "https://github.com/FinnurO/regel-ide/pull/587",
+   "kategori": "data",
+   "omrade": "Begreper",
+   "sammendrag": "Begrepsregisteret på nettsiden viser nå alle 4 881 begrepene, også de 4 423 som taggingen fant i definisjonsbestemmelsene, merket som maskinelt foreslått.",
+   "presisjon": [
+    {
+     "hva": "Begreper fra definisjonslister",
+     "riktige": 43,
+     "n": 45,
+     "presisjon": 0.956,
+     "wilson95": [
+      0.852,
+      0.988
+     ],
+     "over_terskel": true,
+     "regel": "begrepsregister-forekomst-m1",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Begreper fra egne definisjonsbestemmelser",
+     "riktige": 25,
+     "n": 25,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.867,
+      1.0
+     ],
+     "over_terskel": true,
+     "regel": "begrepsregister-forekomst-m11",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 585,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T04:20:53Z",
+   "tittel": "Skjema til aktør og hjemmel: kommunene (kilde 5)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/585",
+   "kategori": "data og metode",
+   "omrade": "Skjema",
+   "sammendrag": "Kommunenes 15 256 skjema i 326 kommuner er koblet til aktør og hjemmel med regler fra juristrunden, uten KI.",
+   "presisjon": [
+    {
+     "hva": "Aktør",
+     "riktige": 117,
+     "n": 120,
+     "presisjon": 0.975,
+     "wilson95": [
+      0.929,
+      0.991
+     ],
+     "over_terskel": true,
+     "regel": "skjemakobling-kommune-tjeneste-aktor",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Hjemmel",
+     "riktige": 75,
+     "n": 83,
+     "presisjon": 0.904,
+     "wilson95": [
+      0.821,
+      0.95
+     ],
+     "over_terskel": true,
+     "regel": "skjemakobling-kommune-tjeneste-hjemmel",
+     "dato": "2026-12-24",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 583,
+   "dato": "2026-12-23",
+   "flettet": "2026-12-23T19:03:35Z",
+   "tittel": "Skjema til aktør og hjemmel: statsforvalterne og fylkeskommunene, juristrunde og nettsiden",
+   "url": "https://github.com/FinnurO/regel-ide/pull/583",
+   "kategori": "data og metode",
+   "omrade": "Skjema",
+   "sammendrag": "De høstede skjemaene fra statsforvalterne og fylkeskommunene er koblet til aktøren som behandler dem og til hjemmelen i lov eller forskrift, og de sikre koblingene er publisert på skjemasiden.",
+   "presisjon": [
+    {
+     "hva": "Aktør, statsforvalterne",
+     "riktige": 60,
+     "n": 63,
+     "presisjon": 0.952,
+     "wilson95": [
+      0.869,
+      0.984
+     ],
+     "over_terskel": true,
+     "regel": "skjemakobling-statsforvalter-tjeneste-aktor",
+     "dato": "2026-12-23",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Aktør, fylkeskommunene",
+     "riktige": 64,
+     "n": 68,
+     "presisjon": 0.941,
+     "wilson95": [
+      0.858,
+      0.977
+     ],
+     "over_terskel": true,
+     "regel": "skjemakobling-fylkeskommune-dialogtjeneste-aktor",
+     "dato": "2026-12-23",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Hjemmel foreslått av KI, statsforvalterne",
+     "riktige": 26,
+     "n": 45,
+     "presisjon": 0.578,
+     "wilson95": [
+      0.433,
+      0.71
+     ],
+     "over_terskel": false,
+     "regel": "skjemakobling-statsforvalter-tjeneste-hjemmel",
+     "dato": "2026-12-23",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    },
+    {
+     "hva": "Hjemmel foreslått av KI, fylkeskommunene",
+     "riktige": 19,
+     "n": 45,
+     "presisjon": 0.422,
+     "wilson95": [
+      0.29,
+      0.567
+     ],
+     "over_terskel": false,
+     "regel": "skjemakobling-fylkeskommune-dialogtjeneste-hjemmel",
+     "dato": "2026-12-23",
+     "malt_av": "ki-jurist",
+     "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
+    }
+   ],
+   "ikke_malt": null
+  }
+ ],
+ "andre": [
+  {
+   "nr": 598,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T03:12:14Z",
+   "tittel": "KI-kostnaden: usage.cost fra leverandøren, ellers konfigurert pris, ellers ukjent",
+   "url": "https://github.com/FinnurO/regel-ide/pull/598",
+   "kategori": "verktøy",
+   "grunn": "KI-kostnaden regnes fra leverandørens oppgitte pris, ellers står den som ukjent. Endrer ikke data."
+  },
+  {
+   "nr": 601,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-24T23:49:32Z",
+   "tittel": "Ustabil test: slå opp alkoholloven på ELI (og rett kontrollen i statistikktesten)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/601",
+   "kategori": "test",
+   "grunn": "Rettet en test som feilet tilfeldig. Endrer ikke data."
+  },
+  {
+   "nr": 594,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T22:25:55Z",
+   "tittel": "Nettsiden: utdaterte tekster og feil måledato",
+   "url": "https://github.com/FinnurO/regel-ide/pull/594",
+   "kategori": "nettside",
+   "grunn": "Rettet utdaterte tekster på nettsiden og en feil måledato."
+  },
+  {
+   "nr": 590,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T10:16:20Z",
+   "tittel": "KI-klienten: valgfri ResonneringsInnsats (reasoning_effort)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/590",
+   "kategori": "verktøy",
+   "grunn": "Innstilling i KI-klienten for hvor mye modellen resonnerer. Endrer ikke data."
+  },
+  {
+   "nr": 589,
+   "dato": "2026-12-24",
+   "flettet": "2026-12-24T04:55:30Z",
+   "tittel": "Begrepsregisteret: eksport fra API-et etter #587",
+   "url": "https://github.com/FinnurO/regel-ide/pull/589",
+   "kategori": "eksport",
+   "grunn": "Ny eksport av begrepsregisteret fra API-et. Innholdet er det samme som i #587."
+  },
+  {
+   "nr": 584,
+   "dato": "2026-12-23",
+   "flettet": "2026-12-23T19:02:50Z",
+   "tittel": "Aktørlista: eksport etter #581 (sameloven kap. 3)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/584",
+   "kategori": "eksport",
+   "grunn": "Ny eksport av aktørlista til nettsiden etter en endring som ble flettet før 23. desember."
+  }
+ ],
+ "ikke_beskrevet": []
+}
