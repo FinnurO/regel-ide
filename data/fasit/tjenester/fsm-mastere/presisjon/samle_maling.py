@@ -116,7 +116,8 @@ def main():
         per_runde = [(r, per_gruppe(r, niva)) for r in ('1', '2', '3', '4')]
         siste = per_runde[-1][1]
         konklusjon = ('Over terskelen, så /instanser lager direkte koblinger og instanser.' if siste['over_terskel'] else
-                      'Under terskelen, så koblingene er fortsatt forslag i handling_masterforslag, ikke direkte koblinger.')
+                      'Under terskelen (nedre grense regnet eksakt; registeret viser to desimaler), så koblingene er fortsatt forslag i handling_masterforslag, '
+                      'ikke direkte koblinger.')
         nye.append(rad(rid, f'Mastertjenester for {gruppe}: skjema koblet til master eller tilleggstype (tildelingen)', siste, '4', 'skjema',
                        f'[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for {gruppe} '
                        f'(stratifisert), to nye agenter per gruppe, begge må si riktig. {konklusjon} Feilene i målingen er rettet etter den (mønster M6–M11), '

@@ -407,7 +407,7 @@
           "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for fylkeskommunene (stratifisert), to nye agenter per gruppe, begge må si riktig. Under terskelen, så koblingene er fortsatt forslag i handling_masterforslag, ikke direkte koblinger. Feilene i målingen er rettet etter den (mønster M6–M11), og det teller ikke i målingen. Vurdert av KI, ikke av et menneske."
+      "merknad": "[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for fylkeskommunene (stratifisert), to nye agenter per gruppe, begge må si riktig. Under terskelen (nedre grense regnet eksakt; registeret viser to desimaler), så koblingene er fortsatt forslag i handling_masterforslag, ikke direkte koblinger. Feilene i målingen er rettet etter den (mønster M6–M11), og det teller ikke i målingen. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "generisk-departementet-binding",

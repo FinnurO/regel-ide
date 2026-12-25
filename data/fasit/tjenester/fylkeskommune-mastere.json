@@ -5793,6 +5793,16 @@
    "kilde": "avgjørelse 8"
   },
   {
+   "tema": "Serviceskilt: hvem er myndighet på fylkesveg?",
+   "tekst": "Serviceskilt og virksomhetsvisning ved fylkesveg er flyttet til Statens vegvesen (prosjekteierens avgjørelse; skiltforskriften § 29 nr. 1, kontrollert av begge juristagentene i måling 4). I praksis tar fylkeskommunen imot søknaden og forbereder saken etter en rutine fra 2020, og vegvesen.no sier «Gjelder det fylkesvei, må du kontakte fylkeskommunen». Egenandelen (skiltforskriften §§ 38–44) vedtas av vegmyndigheten, som for fylkesveg er fylkeskommunen; den er ikke modellert. Statens vegvesen sendte 5. mars 2026 på høring et forslag om å overføre skiltmyndigheten på fylkesveg til fylkeskommunene (høring 24-54309, frist 30. juni 2026; vegtrafikkloven § 5 andre ledd gir hjemmel). Forslaget er ikke vedtatt i korpuset. Blir det vedtatt, skal tjenesten for fylkesveg tilbake hit.",
+   "kilde": "prosjekteierens avgjørelse, vegvesen.no, høringsnotat 24-54309"
+  },
+  {
+   "tema": "Skjemakoblingen er fortsatt et forslag",
+   "tekst": "Måling 4 (nytt frø, 60 skjema) ga 54 av 60 for fylkeskommunene, presisjon 0,90 med nedre grense 0,7985 (presisjonsregisteret viser 0,80 fordi det lagrer to desimaler). Det er rett under 0,8, så koblingene er fortsatt forslag; porten regner nå grensen eksakt. Feilene er rettet etter målingen (interne blanketter, Erasmus+, YFF for privatister, integreringstilskudd og fagskoleavtaler; mønster M6–M10). En ny måling må til før koblingene kan bli direkte.",
+   "kilde": "måling 4"
+  },
+  {
    "tema": "Bortvising og pålagt skolebyte i vidaregåande skole (fk:vgo-bortvising-skolebyte)",
    "tekst": "Kan diskuterast: skolereglar etter § 10-7 er pålagde, og bortvising kan ikkje skje utan forskrift. Vi les likevel «kan fastsetje» i § 13-1 som avgjerande.",
    "kilde": "rettingsrunden"

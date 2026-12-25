@@ -281,6 +281,10 @@ public class KommunemasterTests(EmbeddedPostgresFixture fixture)
         Assert.False(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "finnes-ikke").Ok);
         // [Skjemarunden] Den uavhengige målingen etter skjemarunden (115/120, nedre grense 0,91) er over terskelen; den første (51/60) var under.
         Assert.True(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "kommunemaster-skjemakobling").Ok);
+        // [Ny, oppfølgingen av #607 2026-12-25] Nedre grense regnes eksakt: 54/60 gir 0,7985 (lagret som 0,80) og er under; 57/60 (0,863) er over.
+        Assert.True(KommunemasterTjeneste.WilsonNedre(54, 60) is > 0.798 and < 0.8);
+        Assert.False(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "fylkeskommunemaster-skjemakobling").Ok);
+        Assert.True(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "statsforvaltermaster-skjemakobling").Ok);
         Assert.Equal("egne_vilkar", KommunemasterTjeneste.NormaliserType("egne_vilkår"));
         Assert.Null(KommunemasterTjeneste.NormaliserType("noe annet"));
     }

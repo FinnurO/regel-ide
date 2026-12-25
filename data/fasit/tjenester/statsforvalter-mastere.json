@@ -6404,6 +6404,26 @@
    "kilde": "forarbeidet, spørsmål 9"
   },
   {
+   "tema": "Digital gravferdsmelding: én statsforvalter for hele landet",
+   "tekst": "Den nye masteren sf:digital-gravferdsmelding er lagt til Statsforvalteren i Vestfold og Telemark etter digdir.no og statsforvalteren.no. Forskrift 2024/940 sier bare «Statsforvalteren» og legger ikke oppgaven til ett embete. Begge juristagentene sa at tjenesten bør være en egen master (kompetanse, gravplassloven § 25 første ledd og forskriften §§ 3–5); den er ikke målt ennå. Sentraliseringen av gravplassoppgavene (vedtekter og anlegg) til samme embete står på statsforvalteren.no («Oppgavene for hele landet er samlet hos Statsforvalteren i Vestfold og Telemark»), men heller ikke i korpuset.",
+   "kilde": "måling 4, spørsmål 3"
+  },
+  {
+   "tema": "Varsel om utslipp fra avløpsanlegg",
+   "tekst": "Skjemaene «Forureining, akutt utslepp av avløpsvatn» og «planlagt utslepp av avløpsvatn» er tildelt masteren for løyve etter forurensningsloven § 11. Én måleagent mente det er rapportering i løyvesaken (forurensningsforskriften kap. 14), den andre at varselet hører til tilsynet. Forurensningsforskriften er ikke i korpuset med tekst, så tildelingen er ikke endret.",
+   "kilde": "måling 4 (uenige)"
+  },
+  {
+   "tema": "Meldepliktige bransjer og verneområder: kilder utenfor korpuset",
+   "tekst": "Begge juristagentene i kontrollmåling 4 svarte «usikker» på hjemmelen for sf:melding-bransje (forurensningsforskriften kap. 24–33 ligger i korpuset uten tekst) og sf:verneomrade (myndigheten følger av hver verneforskrift, som ikke er i korpuset; for mange områder er et nasjonalpark- eller verneområdestyre myndighet). Hjemmelen står som usikker til kildene er i korpuset.",
+   "kilde": "måling 4"
+  },
+  {
+   "tema": "Delegeringsvedtak i hjemmellista",
+   "tekst": "Hjemmellistene for fritak fra teieplikt og utsetting av utenlandske treslag har nå med delegeringsvedtakene (noder uten paragraf, for eksempel kap-I/ledd-1), fordi lovene legger avgjørelsen til departementet eller Miljødirektoratet. Begge juristagentene sa ja. Masterne er rettet etter målingen og ikke målt på nytt.",
+   "kilde": "måling 4, spørsmål 1 og 2"
+  },
+  {
    "tema": "Anerkjenning av ekteskap inngått i utlandet (sf:anerkjenne-ekteskap)",
    "tekst": "Sentraliseringa følgjer av forskrift 2024/3300 § 2, som er i korpuset; kjeldefeltet i «sentralisert» seier at ho er utanfor korpuset.",
    "kilde": "rettingsrunden"
