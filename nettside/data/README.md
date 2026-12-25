@@ -129,6 +129,21 @@ Ingen database, ingen API. `<nivå>` er `fylkeskommune` eller `statsforvalter`. 
 | `gruppetjenester/<nivå>/oversikt.json` | `eksporter-gruppetjenester.py` | `gruppe`, `maling` (hjemmel, nivå, formål og resultat, skjemakobling, med runde og `over_terskel`), `skjemakobling_per_gruppe`, `presisjonsregel`, `teller`, `mastere` (som `kommunetjenester/` pluss `malgruppe_teller` = `innbyggere_virksomheter` eller `kommuner`, `sentralisert` med embetene og kilden, `hjemmel_usikker`, `uklarhet` og dekningen `enheter_med_skjema`/`skjema`), `tilleggstyper`, `klager` (statsforvalteren som klageinstans: hjemmel, førsteinstansens mastere og antall skjema), `ikke_mastere`, `uklarheter`, `ytre_lister` og `enheter` (orgnr, navn, `i_gruppen`, antall skjema, sentraliserte oppgaver, fil). [2026-12-25] `medlemsregel`, `teller.medlemmer` (fylkeskommunene 15 med Oslo kommune), alle medlemmene i `enheter`, også uten skjema (`fil` er da null), og `ekstra_medlem` (grunn, hjemmel og ELI) for et medlem utover forvaltningsnivået. |
 | `gruppetjenester/<nivå>/enheter/<orgnr>.json` | samme | Enhetens skjema per master, tilleggstype og klage (navn og lenke), `sentraliserte_oppgaver` (master-id-ene som er lagt til embetet) og `publisert_uten_oppgaven` (skjema hos et embete en sentralisert oppgave ikke er lagt til; de gir ingen instans, avgjørelse 6). |
 
+**Arbeidet** (`arbeid/`, arbeidssiden 2026-12-25, docs/09 §70) viser hva som er gjort, beslutningene, de åpne spørsmålene og det som pågår.
+Ingen database, ingen API og ingen KI. Lisens NLOD 2.0. Formatet er stabilt for andre prosjekter. Bare `logg.json` er generert; de fire andre
+filene skrives for hånd og kontrolleres av skriptet (feltene, og ingen personnavn, e-postadresser eller UUID-er).
+
+| Fil | Kilde | Innhold |
+|---|---|---|
+| `arbeid/logg.json` | `python -I nettside/tools/eksporter-arbeidslogg.py` (`gh pr list --state merged`, eller `--pr-fil` uten nett) | De flettede PR-ene fra og med #583 (`fra_pr`): `logg` (endrer data eller metode: `nr`, `dato` i norsk tid, `flettet` i UTC, `tittel`, `url`, `kategori`, `omrade`, `sammendrag`, `presisjon` og `ikke_malt`), `andre` (verktøy, tester, ny eksport, med `grunn`) og `ikke_beskrevet` (flettet, men uten merknad ennå). En måling har `hva`, `riktige`, `n`, `presisjon` og `wilson95` regnet fra k av n, `over_terskel` (presisjon ≥ 0,9 og nedre grense ≥ 0,8), og `regel`, `dato` og `malt_av` fra presisjonsregisteret når `regel` er satt. Også `terskel` og `teller`. Ingen PR-tekst og ingen forfatter. |
+| `arbeid/pr-merknader.json` | håndskrevet | Én merknad per PR: `med`, `kategori`, `omrade`, `sammendrag` (én setning), `presisjon` (`hva`, `riktige`, `n`, eventuelt `regel` i `data/fasit/presisjon.json`), `ikke_malt` eller `grunn`. Skriptet stopper hvis k av n for en regel ikke finnes i registeret. |
+| `arbeid/beslutninger.json` | håndskrevet | `beslutninger`: `id`, `dato`, `tema`, `tatt_av` («prosjekteieren» eller «modelleringen (KI-agent og juristagent)»), `beslutning`, `begrunnelse`, `kilder` (`tekst` og `sti` i repoet) og `pr`. `hvem` forklarer de to beslutningstakerne. |
+| `arbeid/sporsmal.json` | håndskrevet | De åpne spørsmålene til prosjekteieren: `id`, `tema`, `tittel`, `bakgrunn`, `sporsmal` og `pr`. Et besvart spørsmål flyttes til beslutningene. |
+| `arbeid/pagar.json` | håndskrevet | `arbeid` som er satt i gang og ikke flettet: `id`, `tema`, `tittel`, `beskrivelse`, `startet` og `relatert` (side på nettstedet). `merknad` sier at statusen oppdateres når arbeidet er flettet. |
+
+Rutinen når en PR er flettet: legg merknaden i `pr-merknader.json`, flytt arbeidet fra `pagar.json`, flytt et besvart spørsmål til
+`beslutninger.json`, og kjør skriptet. Skriptet skriver ut PR-ene som ikke er beskrevet ennå.
+
 ## Slik legger du til en ny detaljfil
 
 1. Finn id-en til entiteten du vil legge til (fra den relevante katalogfilen, eller

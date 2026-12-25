@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbeidet: hva vi gjør, og hvorfor — DigRett showcase</title>
+<meta name="description" content="Hva som er gjort i DigRett, hvilke beslutninger som er tatt og av hvem, hvilke spørsmål som er åpne, og hva som pågår nå.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/arbeid/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../aktorer/">Aktører</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<!-- [Ny, arbeidssiden 2026-12-25] Prosjekteieren vil at «alle kan se hva vi gjør» (docs/09 §70). Fire deler, i fast rekkefølge: hva som er
+     gjort (data/arbeid/logg.json, bygget av nettside/tools/eksporter-arbeidslogg.py fra GitHub og pr-merknader.json), beslutningene
+     (beslutninger.json), de åpne spørsmålene (sporsmal.json) og det som pågår (pagar.json). De tre siste er håndskrevne. Ingen personnavn:
+     «prosjekteieren» og «modelleringen (KI-agent og juristagent)» er de eneste som står som beslutningstakere. -->
+<main id="main">
+  <div class="wrap page-head">
+    <span class="eyebrow">Arbeidet</span>
+    <h1>Hva vi gjør, og hvorfor</h1>
+    <p class="lead">DigRett bygges åpent. Her står det som er flettet inn i dataene og metoden siden 23. desember 2026, beslutningene som er tatt og hvem som tok dem, spørsmålene som venter på svar, og det som pågår nå. Arbeidet gjøres av KI-agenter: én agent modellerer, og juristagenter, som også er KI, angriper og måler forslagene. Prosjekteieren er et menneske og avgjør retningen.</p>
+  </div>
+
+  <style>
+    .hopp{ display:flex; flex-wrap:wrap; gap: var(--ds-size-2) var(--ds-size-5); margin: var(--ds-size-4) 0 0; padding:0; list-style:none; font-size: var(--ds-body-sm-font-size); }
+    .arb-tabell td{ vertical-align: top; }
+    .arb-tabell td:first-child{ white-space: nowrap; }
+    .arb-tabell .setning{ display:block; margin-top: var(--ds-size-1); }
+    .arb-tabell .meta{ margin-top: var(--ds-size-1); }
+    .maling-liste{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap: var(--ds-size-2); min-width: 16rem; }
+    .maling-liste li{ display:flex; flex-direction:column; gap: var(--ds-size-1); }
+    .maling-liste .tall{ font-variant-numeric: tabular-nums; }
+    .kort-liste{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap: var(--ds-size-4); }
+    .kort{ border:1px solid var(--ds-color-border-subtle); border-radius: var(--ds-border-radius-lg); padding: var(--ds-size-4) var(--ds-size-5); background: var(--ds-color-background-default); scroll-margin-top: 5rem; }
+    .kort h3{ margin: 0 0 var(--ds-size-2); font-size: var(--ds-body-md-font-size); font-weight:600; }
+    .kort p{ margin: 0 0 var(--ds-size-2); font-size: var(--ds-body-sm-font-size); }
+    .kort p:last-child{ margin-bottom:0; }
+    .kort .etikett{ font-weight:600; }
+    .andre-liste{ margin: var(--ds-size-3) 0 0; padding-left: 1.1em; display:flex; flex-direction:column; gap: var(--ds-size-2); font-size: var(--ds-body-sm-font-size); }
+  </style>
+
+  <div class="wrap">
+    <p class="fine" id="eksportert">Laster …</p>
+    <div class="purpose-box">
+      <span class="purpose-box__label">Slik leser du tallene</span>
+      <p id="terskel">Sikker betyr presisjon minst 0,9 og nedre grense i Wilson-intervallet (95 %) minst 0,8.</p>
+      <p>Presisjonen er andelen riktige i et tilfeldig utvalg, med usikkerheten (Wilson, 95 %) i parentes og antallet riktige av antallet vurderte etter. Juristagentene er KI, ikke jurister. Ingenting her er godkjent av et menneske med mindre det står.</p>
+    </div>
+    <ul class="hopp" aria-label="Delene av siden">
+      <li><a href="#gjort">Hva som er gjort</a> <span class="filter-count" id="n-gjort"></span></li>
+      <li><a href="#beslutninger">Beslutninger</a> <span class="filter-count" id="n-beslutninger"></span></li>
+      <li><a href="#sporsmal">Åpne spørsmål</a> <span class="filter-count" id="n-sporsmal"></span></li>
+      <li><a href="#pagar">Pågår nå</a> <span class="filter-count" id="n-pagar"></span></li>
+    </ul>
+  </div>
+
+  <section class="section" id="gjort">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">1 · Hva som er gjort</span>
+        <h2>Endringer i data og metode</h2>
+        <p>De flettede endringene som endrer data eller metode, nyeste først, med lenke til endringen på GitHub og målt presisjon der den finnes. Datoen er dagen endringen ble flettet.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table data-table arb-tabell" id="logg-tabell">
+          <thead><tr><th scope="col">Dato</th><th scope="col">Endringen</th><th scope="col">Målt presisjon</th></tr></thead>
+          <tbody><tr><td colspan="3" class="loading-note">Laster …</td></tr></tbody>
+        </table>
+      </div>
+      <div id="andre"></div>
+    </div>
+  </section>
+
+  <section class="section" id="beslutninger">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">2 · Beslutninger</span>
+        <h2>Valgene som er tatt, og hvorfor</h2>
+        <p id="hvem-tekst">Hver beslutning står med begrunnelsen, hvem som tok den, og hvor den er beskrevet.</p>
+      </div>
+      <div class="filter-bar">
+        <select class="filter-select" id="f-hvem" aria-label="Filtrer på hvem som tok beslutningen">
+          <option value="">Alle beslutninger</option>
+          <option value="prosjekteieren">Tatt av prosjekteieren</option>
+          <option value="modelleringen (KI-agent og juristagent)">Tatt av modelleringen</option>
+        </select>
+        <select class="filter-select" id="f-tema" aria-label="Filtrer på tema"><option value="">Alle temaer</option></select>
+        <span class="filter-count" id="b-antall"></span>
+      </div>
+      <ul class="kort-liste" id="beslutning-liste"><li class="loading-note">Laster …</li></ul>
+    </div>
+  </section>
+
+  <section class="section" id="sporsmal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">3 · Åpne spørsmål</span>
+        <h2>Det som venter på svar</h2>
+        <p id="sporsmal-tekst">Spørsmål til prosjekteieren som ikke er besvart. Når et spørsmål er besvart, flytter svaret til beslutningene.</p>
+      </div>
+      <ul class="kort-liste" id="sporsmal-liste"><li class="loading-note">Laster …</li></ul>
+    </div>
+  </section>
+
+  <section class="section" id="pagar">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">4 · Pågår nå</span>
+        <h2>Arbeid som er i gang</h2>
+        <p id="pagar-tekst">Statusen oppdateres når arbeidet er flettet.</p>
+      </div>
+      <ul class="kort-liste" id="pagar-liste"><li class="loading-note">Laster …</li></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/tree/HEAD/nettside/data/arbeid" target="_blank" rel="noopener">Dataene for denne siden</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">Datakontrakt</a></li>
+      </ul>
+    </div>
+    <p class="fine">Loggen er bygget fra GitHub på et gitt tidspunkt, ikke sanntid. Beslutningene, spørsmålene og det som pågår, er skrevet for hånd.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = DigRettSite;
+  var REPO = 'https://github.com/FinnurO/regel-ide';
+  var MALT_AV = { 'ki-jurist': 'målt av KI-jurist', 'ki-fasit': 'målt mot KI-fasit' };
+  var beslutninger = [];
+
+  function dato(iso) {
+    if (!iso) return '';
+    var d = iso.split('-');
+    return new Date(+d[0], +d[1] - 1, +d[2]).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' });
+  }
+  // To desimaler, men tre når avrundingen ellers ville flyttet tallet over en grense (0,7985 er ikke «0,80», docs/09 §70).
+  function tall(x, grense) {
+    var s = x.toFixed(2);
+    if (grense != null && x < grense && +s >= grense) s = x.toFixed(3);
+    return s.replace('.', ',');
+  }
+  function prLenke(nr) { return '<a href="' + REPO + '/pull/' + nr + '" target="_blank" rel="noopener">#' + nr + '</a>'; }
+  function kildeLenke(k) {
+    return '<a href="' + REPO + '/blob/HEAD/' + encodeURI(k.sti).replace(/%23/g, '#') + '" target="_blank" rel="noopener">' + S.esc(k.tekst) + '</a>';
+  }
+  function malingHtml(m, terskel) {
+    var tittel = [m.riktige + ' av ' + m.n + ' riktige'];
+    if (m.malt_av) tittel.push(MALT_AV[m.malt_av] || 'målt');
+    if (m.dato) tittel.push(dato(m.dato));
+    if (m.regel) tittel.push('regel: ' + m.regel);
+    tittel.push('kilde: ' + m.kilde);
+    return '<li title="' + S.esc(tittel.join(' · ')) + '"><span>' + S.esc(m.hva) + '</span>' +
+      '<span class="tall">' + tall(m.presisjon, terskel.presisjon) + ' (' + tall(m.wilson95[0], terskel.nedre_wilson95) + '–' + tall(m.wilson95[1]) + '), ' +
+      m.riktige + ' av ' + m.n + ' <span class="pill" data-tone="' + (m.over_terskel ? 'success' : 'warning') + '">' +
+      (m.over_terskel ? 'holder terskelen' : 'under terskelen') + '</span></span></li>';
+  }
+
+  function tegnLogg(d) {
+    document.getElementById('eksportert').textContent = 'Loggen er bygget fra GitHub ' + new Date(d.eksportert).toLocaleString('nb-NO', { dateStyle: 'long', timeStyle: 'short' }) +
+      ', fra og med #' + d.fra_pr + '. Lisens: ' + d._lisens + '.';
+    document.getElementById('terskel').textContent = d.terskel.tekst;
+    document.getElementById('n-gjort').textContent = '(' + d.logg.length + ')';
+    var rader = d.logg.map(function (r) {
+      var maling = r.presisjon.length
+        ? '<ul class="maling-liste">' + r.presisjon.map(function (m) { return malingHtml(m, d.terskel); }).join('') + '</ul>'
+        : '<span class="meta">' + S.esc(r.ikke_malt || 'Ikke målt.') + '</span>';
+      return '<tr id="pr-' + r.nr + '"><td>' + dato(r.dato) + '</td><td>' + prLenke(r.nr) + ' <a href="' + S.esc(r.url) + '" target="_blank" rel="noopener">' + S.esc(r.tittel) + '</a>' +
+        '<span class="setning">' + S.esc(r.sammendrag) + '</span>' +
+        (r.omrade ? '<span class="meta">' + S.esc(r.omrade) + ' · ' + S.esc(r.kategori || '') + '</span>' : '') + '</td><td>' + maling + '</td></tr>';
+    });
+    // En flettet PR uten merknad vises med tittel og lenke, ikke med en gjettet setning (docs/09 §70).
+    d.ikke_beskrevet.forEach(function (r) {
+      rader.push('<tr id="pr-' + r.nr + '"><td>' + dato(r.dato) + '</td><td>' + prLenke(r.nr) + ' <a href="' + S.esc(r.url) + '" target="_blank" rel="noopener">' + S.esc(r.tittel) + '</a>' +
+        '<span class="setning"><span class="pill" data-tone="neutral">Ikke beskrevet ennå</span></span></td><td><span class="meta">Ikke beskrevet ennå.</span></td></tr>');
+    });
+    document.querySelector('#logg-tabell tbody').innerHTML = rader.join('') || '<tr><td colspan="3">Ingen endringer ennå.</td></tr>';
+    if (d.andre.length) {
+      document.getElementById('andre').innerHTML = '<details class="ds-details" style="margin-top: var(--ds-size-5);"><summary>Andre flettede endringer (' + d.andre.length + '): verktøy, tester og nye eksporter</summary>' +
+        '<ul class="andre-liste">' + d.andre.map(function (r) {
+          return '<li>' + dato(r.dato) + ': ' + prLenke(r.nr) + ' ' + S.esc(r.tittel) + '<span class="meta">' + S.esc(r.grunn || '') + '</span></li>';
+        }).join('') + '</ul></details>';
+    }
+  }
+
+  function tegnBeslutninger() {
+    var hvem = document.getElementById('f-hvem').value, tema = document.getElementById('f-tema').value;
+    var rader = beslutninger.filter(function (b) { return (!hvem || b.tatt_av === hvem) && (!tema || b.tema === tema); });
+    document.getElementById('b-antall').textContent = rader.length + ' beslutninger';
+    document.getElementById('beslutning-liste').innerHTML = rader.map(function (b) {
+      return '<li class="kort" id="' + S.esc(b.id) + '"><h3>' + S.esc(b.beslutning) + '</h3>' +
+        '<p><span class="etikett">Begrunnelse:</span> ' + S.esc(b.begrunnelse) + '</p>' +
+        '<p class="meta"><span class="pill" data-tone="neutral">Tatt av ' + S.esc(b.tatt_av) + '</span><span>' + dato(b.dato) + '</span><span>' + S.esc(b.tema) + '</span>' +
+        (b.kilder.length ? '<span>Beskrevet i ' + b.kilder.map(kildeLenke).join(', ') + '</span>' : '') +
+        (b.pr.length ? '<span>Endringer: ' + b.pr.map(prLenke).join(', ') + '</span>' : '') + '</p></li>';
+    }).join('') || '<li class="empty-state">Ingen beslutninger passer filteret.</li>';
+  }
+
+  S.fetchData('arbeid/logg.json').then(tegnLogg).catch(function (err) {
+    S.renderError(document.querySelector('#logg-tabell').parentNode, err);
+  });
+
+  S.fetchData('arbeid/beslutninger.json').then(function (d) {
+    beslutninger = d.beslutninger.slice().sort(function (a, b) { return a.dato < b.dato ? 1 : a.dato > b.dato ? -1 : 0; });
+    document.getElementById('n-beslutninger').textContent = '(' + beslutninger.length + ')';
+    document.getElementById('hvem-tekst').textContent = 'Hver beslutning står med begrunnelsen, hvem som tok den, og hvor den er beskrevet. ' +
+      'Prosjekteieren: ' + d.hvem['prosjekteieren'] + ' Modelleringen: ' + d.hvem['modelleringen (KI-agent og juristagent)'] + ' Oppdatert ' + dato(d.oppdatert) + '.';
+    var temaer = {};
+    beslutninger.forEach(function (b) { temaer[b.tema] = (temaer[b.tema] || 0) + 1; });
+    var ft = document.getElementById('f-tema');
+    Object.keys(temaer).sort(function (a, b) { return a.localeCompare(b, 'nb'); }).forEach(function (t) {
+      var o = document.createElement('option'); o.value = t; o.textContent = t + ' (' + temaer[t] + ')'; ft.appendChild(o);
+    });
+    tegnBeslutninger();
+    if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  }).catch(function (err) { S.renderError(document.getElementById('beslutning-liste'), err); });
+
+  S.fetchData('arbeid/sporsmal.json').then(function (d) {
+    document.getElementById('n-sporsmal').textContent = '(' + d.sporsmal.length + ')';
+    document.getElementById('sporsmal-tekst').textContent = 'Spørsmål til prosjekteieren som ikke er besvart per ' + dato(d.oppdatert) +
+      '. Når et spørsmål er besvart, flytter svaret til beslutningene.';
+    document.getElementById('sporsmal-liste').innerHTML = d.sporsmal.map(function (s) {
+      return '<li class="kort" id="' + S.esc(s.id) + '"><h3>' + S.esc(s.tittel) + '</h3>' +
+        '<p>' + S.esc(s.bakgrunn) + '</p><p><span class="etikett">Spørsmålet:</span> ' + S.esc(s.sporsmal) + '</p>' +
+        '<p class="meta"><span class="pill" data-tone="neutral">Venter på prosjekteieren</span><span>' + S.esc(s.tema) + '</span>' +
+        (s.pr.length ? '<span>Kom fram i ' + s.pr.map(prLenke).join(', ') + '</span>' : '') + '</p></li>';
+    }).join('') || '<li class="empty-state">Ingen åpne spørsmål.</li>';
+  }).catch(function (err) { S.renderError(document.getElementById('sporsmal-liste'), err); });
+
+  S.fetchData('arbeid/pagar.json').then(function (d) {
+    document.getElementById('n-pagar').textContent = '(' + d.arbeid.length + ')';
+    document.getElementById('pagar-tekst').textContent = d.merknad + ' Oppdatert ' + dato(d.oppdatert) + '.';
+    document.getElementById('pagar-liste').innerHTML = d.arbeid.map(function (a) {
+      return '<li class="kort" id="' + S.esc(a.id) + '"><h3>' + S.esc(a.tittel) + '</h3><p>' + S.esc(a.beskrivelse) + '</p>' +
+        '<p class="meta"><span class="pill" data-tone="neutral">Pågår</span><span>Startet ' + dato(a.startet) + '</span><span>' + S.esc(a.tema) + '</span>' +
+        (a.relatert ? '<span><a href="../' + S.esc(a.relatert.sti) + '">' + S.esc(a.relatert.tekst) + ' →</a></span>' : '') + '</p></li>';
+    }).join('') || '<li class="empty-state">Ingenting pågår akkurat nå.</li>';
+  }).catch(function (err) { S.renderError(document.getElementById('pagar-liste'), err); });
+
+  ['f-hvem', 'f-tema'].forEach(function (id) { document.getElementById(id).addEventListener('change', tegnBeslutninger); });
+})();
+</script>
+<script src="../assets/js/feedback.js"></script>
+</body>
+</html>

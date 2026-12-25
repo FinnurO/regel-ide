@@ -104,6 +104,10 @@ referansemodellen.
 - `../data/kilder/*/README.md` — proveniens for hver rå datakilde. Disse er nedtegnelser, ikke
   dokumentasjon: de sier hvor en fil kom fra og når.
 - `tjeneste-modell.schema.json` — maskinlesbart skjema for eksportformatet.
+- `../nettside/arbeid/` — arbeidssiden på nettstedet (2026-12-25): de flettede endringene i data og metode med målt presisjon,
+  beslutningene og hvem som tok dem, de åpne spørsmålene og det som pågår. Loggen bygges av `nettside/tools/eksporter-arbeidslogg.py`
+  fra GitHub; beslutningene, spørsmålene og det som pågår, holdes for hånd i `nettside/data/arbeid/`. Rutinen står i datakontrakten
+  (`nettside/data/README.md`) og visningen i [09-design-konvensjoner](09-design-konvensjoner.md) §70.
 
 ## Hva som gjenstår i oppryddingen
 
