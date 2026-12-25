@@ -72,8 +72,9 @@ public class GruppemasterTests(EmbeddedPostgresFixture fixture)
                 Assert.True(fil == KommunemasterTjeneste.Fasitfil ? kommune.Contains(id) : fk.Mastere.Any(m => m.Id == id), $"{fil}:{id}");
             if (o == Masteroppsett.Statsforvalter)
             {
-                Assert.Equal(11, tillegg.SentralisertOrgnr.Count);
-                Assert.Equal(20, tillegg.Klager.Count);
+                // [ENDRET, oppfølgingen av #607 2026-12-25] 12 sentraliserte (ny: sf:digital-gravferdsmelding) og 21 klager (ny: sf:klage-tvang-hol9).
+                Assert.Equal(12, tillegg.SentralisertOrgnr.Count);
+                Assert.Equal(21, tillegg.Klager.Count);
             }
             // [Ny, prosjekteierens avgjørelse 2026-12-25] De ekstra medlemmene i fasitfila (generert fra rettelser.json) er de samme som i koden.
             using var dok = JsonDocument.Parse(File.ReadAllText(sti));
@@ -253,5 +254,73 @@ public class GruppemasterTests(EmbeddedPostgresFixture fixture)
         Assert.Equal("statsforvalter", visA!.Gruppe);
         Assert.Contains(visA.Tjenester, t => t.MasterId == master.Id);
         Directory.Delete(mappe, true);
+    }
+
+    /// <summary>[Ny, oppfølgingen av #607 2026-12-25] fk:veg-skilt er flyttet til Statens vegvesen og står under «flyttede» i den ekte fasitfila.</summary>
+    [Fact]
+    public void Flyttede_mastere_leses_fra_fasitfila_og_er_ikke_lenger_mastere()
+    {
+        var mappe = FinnMappe();
+        var tillegg = GruppemasterTjeneste.LesTillegg(Path.Combine(mappe, Masteroppsett.Fylkeskommune.Fasitfil));
+        var veg = Assert.Single(tillegg.Flyttede!, f => f.Id == "fk:veg-skilt");
+        Assert.Equal("Statens vegvesen", veg.Til);
+        Assert.Contains("§ 29", veg.Grunn);
+        Assert.DoesNotContain(KommunemasterTjeneste.Les(Path.Combine(mappe, Masteroppsett.Fylkeskommune.Fasitfil)).Mastere, m => m.Id == "fk:veg-skilt");
+        Assert.Empty(GruppemasterTjeneste.LesTillegg(Path.Combine(mappe, Masteroppsett.Statsforvalter.Fasitfil)).Flyttede!);
+    }
+
+    /// <summary>
+    /// [Ny, oppfølgingen av #607 2026-12-25] En flyttet master tas ut (historisk), forslaget som venter trekkes med grunnen, et forslag et menneske
+    /// har godkjent røres ikke, tørrkjøringen skriver ingenting, og en ny kjøring finner masteren allerede ute.
+    /// </summary>
+    [Fact]
+    public async Task Flyttet_master_tas_ut_og_ventende_forslag_trekkes()
+    {
+        var sfx = Guid.NewGuid().ToString("N")[..8];
+        await using var db = fixture.NyDbContext();
+        var o = Masteroppsett.Fylkeskommune with { Fasitfil = $"test-{sfx}-mastere.json", Forslagsregel = $"test-{sfx}:", Instansprefiks = $"test-{sfx}:instans:" };
+        var regler = new KommuneSkjemaregler(new Dictionary<string, KommuneDeltKlynge>(), [], null, "", new Dictionary<string, string>(), new Dictionary<string, string>(), null, null);
+        var med = new KommunemasterFil(new Dictionary<string, string>(), [Rad($"f-{sfx}", "Test: flyttes", $"kf-{sfx}")], [], regler, null);
+        var tom = new KommuneSkjemaregler(new Dictionary<string, KommuneDeltKlynge>(), [], null, "", new Dictionary<string, string>(), new Dictionary<string, string>(), null, null);
+        var uten = new KommunemasterFil(new Dictionary<string, string>(), [], [], tom, null);
+        var ingen = new GruppemasterTillegg(new Dictionary<string, IReadOnlyList<string>>(), []);
+        await new GruppemasterTjeneste(db, new KommunemasterTjeneste(db)).MastereAsync(o, med, ingen, Path.GetTempPath(), true, "test");
+        var master = await db.Tjenester.SingleAsync(t => t.OppdagelsesKilde == o.Kildeprefiks + $"f-{sfx}");
+
+        var plass = new TjenesteEntitet { Id = Guid.NewGuid(), Tittel = "Plassholder " + sfx, Status = "utkast", OpprettetAv = "test", Kanaler = [], Sprak = [],
+            Tjenestenivaa = Tjenestenivaer.Master, GjelderForvaltningsniva = "fylkeskommune" };
+        db.Tjenester.Add(plass);
+        var h1 = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = plass.Id, Navn = "Søknad A " + sfx, Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        var h2 = new HandlingEntitet { Id = Guid.NewGuid(), TjenesteId = plass.Id, Navn = "Søknad B " + sfx, Handlingstype = "annet", Status = "utkast", OpprettetAv = "test" };
+        db.Handlinger.AddRange(h1, h2);
+        var venter = new HandlingMasterforslagEntitet { Id = Guid.NewGuid(), HandlingId = h1.Id, MasterTjenesteId = master.Id, Regel = o.Forslagsregel + "x",
+            Grunnlag = "Klyngen.", OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow };
+        var godkjent = new HandlingMasterforslagEntitet { Id = Guid.NewGuid(), HandlingId = h2.Id, MasterTjenesteId = master.Id, Regel = o.Forslagsregel + "x",
+            Grunnlag = "Klyngen.", Status = "Godkjent", BehandletAv = "et menneske", OpprettetAv = "test", OpprettetTidspunkt = DateTimeOffset.UtcNow };
+        db.HandlingMasterforslag.AddRange(venter, godkjent);
+        await db.SaveChangesAsync();
+
+        var flytt = new GruppemasterTillegg(new Dictionary<string, IReadOnlyList<string>>(), [], [new GruppeFlyttet($"f-{sfx}", "Statens vegvesen", "Flyttet: testgrunn.")]);
+        db.ChangeTracker.Clear();
+        var torr = await new GruppemasterTjeneste(db, new KommunemasterTjeneste(db)).MastereAsync(o, uten, flytt, Path.GetTempPath(), false, "test");
+        Assert.Equal((1, 1, 0, 1), (torr.Flyttede!.Flyttede, torr.Flyttede.TattUt, torr.Flyttede.AlleredeUte, torr.Flyttede.ForslagTrukket));
+        Assert.Contains(torr.Flyttede.Hull, x => x.Contains("behandlet av et menneske"));
+        db.ChangeTracker.Clear();
+        Assert.Equal("gjeldende", (await db.Tjenester.SingleAsync(t => t.Id == master.Id)).Entitetsstatus);
+        Assert.Equal("Venter", (await db.HandlingMasterforslag.SingleAsync(x => x.Id == venter.Id)).Status);
+
+        var skriv = await new GruppemasterTjeneste(db, new KommunemasterTjeneste(db)).MastereAsync(o, uten, flytt, Path.GetTempPath(), true, "test");
+        Assert.Equal(1, skriv.Flyttede!.TattUt);
+        db.ChangeTracker.Clear();
+        Assert.Equal("historisk", (await db.Tjenester.SingleAsync(t => t.Id == master.Id)).Entitetsstatus);
+        var trukket = await db.HandlingMasterforslag.SingleAsync(x => x.Id == venter.Id);
+        Assert.Equal("Erstattet", trukket.Status);
+        Assert.Null(trukket.BehandletAv);
+        Assert.Contains("testgrunn", trukket.Grunnlag);
+        Assert.Equal("Godkjent", (await db.HandlingMasterforslag.SingleAsync(x => x.Id == godkjent.Id)).Status);
+
+        db.ChangeTracker.Clear();
+        var igjen = await new GruppemasterTjeneste(db, new KommunemasterTjeneste(db)).MastereAsync(o, uten, flytt, Path.GetTempPath(), true, "test");
+        Assert.Equal((0, 1, 0), (igjen.Flyttede!.TattUt, igjen.Flyttede.AlleredeUte, igjen.Flyttede.ForslagTrukket));
     }
 }
