@@ -6538,7 +6538,7 @@
   },
   {
    "tema": "Skjemakobling",
-   "tekst": "Petroleumslege og dykkerlege: helsekravforskriften § 7 lar Helsedirektoratet «eller den det bemyndiger» godkjenne. Skjemaet ligger hos statsforvalteren, så oppgaven kan være delegert til Statsforvalteren i Rogaland. I så fall trengs en egen master eller en utvidelse av sf:helsekrav-petroleum. [DELVIS AVGJORT 2026-12-26, #AVG-PR, modelleren og to juristagenter] Delegeringen er bekreftet av Helsedirektoratets veileder IS-1879 kap. 4.1: Statsforvalteren i Rogaland godkjenner etter delegasjon fra Helsedirektoratet. Skjemakoblingen er rettet til Statsforvalteren i Rogaland med hjemmel i § 7 andre ledd (docs/40 §14). Det finnes fortsatt ingen master for godkjenningen.",
+   "tekst": "Petroleumslege og dykkerlege: helsekravforskriften § 7 lar Helsedirektoratet «eller den det bemyndiger» godkjenne. Skjemaet ligger hos statsforvalteren, så oppgaven kan være delegert til Statsforvalteren i Rogaland. I så fall trengs en egen master eller en utvidelse av sf:helsekrav-petroleum. [DELVIS AVGJORT 2026-12-26, #617, modelleren og to juristagenter] Delegeringen er bekreftet av Helsedirektoratets veileder IS-1879 kap. 4.1: Statsforvalteren i Rogaland godkjenner etter delegasjon fra Helsedirektoratet. Skjemakoblingen er rettet til Statsforvalteren i Rogaland med hjemmel i § 7 andre ledd (docs/40 §14). Det finnes fortsatt ingen master for godkjenningen.",
    "kilde": "rettingsrunden"
   },
   {
@@ -6548,7 +6548,7 @@
   },
   {
    "tema": "Skjemakobling",
-   "tekst": "Tilskudd til avløsning ved sykdom og fødsel: kommunen treffer vedtaket (forskriften § 9), og statsforvalteren er klageinstans. Skjemaet står under tilleggstypen for landbrukstilskudd der kommunen treffer vedtaket, som var laget for slike skjema, men begge måleagentene regner det som feil myndighet. Et menneske må avgjøre om tilleggstypen skal finnes. [AVGJORT 2026-12-26, #AVG-PR, modelleren og to juristagenter] Tjenesten er kommunens (kommunemasteren lb-avlosning): «Vedtak om tilskot gjerast av kommunen» (forskrift 2014/1821 § 9 første ledd). Statsforvalteren er klageinstans (§ 9 tredje ledd, ny klagekant k11 under sf:klage-landbruk), og Landbruksdirektoratet administrerer ordningen (§ 9 første ledd; rundskriv 2026/7). Tilleggstypen sf-t:landbrukstilskudd er tatt ut. Åpent etter juristagentene: statsforvalterens egne vedtak (dispensasjon etter § 9 andre ledd, kontroll etter § 10) må modelleres, og klagen på dem til Landbruksdirektoratet (§ 9 tredje ledd andre punktum) mangler kant.",
+   "tekst": "Tilskudd til avløsning ved sykdom og fødsel: kommunen treffer vedtaket (forskriften § 9), og statsforvalteren er klageinstans. Skjemaet står under tilleggstypen for landbrukstilskudd der kommunen treffer vedtaket, som var laget for slike skjema, men begge måleagentene regner det som feil myndighet. Et menneske må avgjøre om tilleggstypen skal finnes. [AVGJORT 2026-12-26, #617, modelleren og to juristagenter] Tjenesten er kommunens (kommunemasteren lb-avlosning): «Vedtak om tilskot gjerast av kommunen» (forskrift 2014/1821 § 9 første ledd). Statsforvalteren er klageinstans (§ 9 tredje ledd, ny klagekant k11 under sf:klage-landbruk), og Landbruksdirektoratet administrerer ordningen (§ 9 første ledd; rundskriv 2026/7). Tilleggstypen sf-t:landbrukstilskudd er tatt ut. Åpent etter juristagentene: statsforvalterens egne vedtak (dispensasjon etter § 9 andre ledd, kontroll etter § 10) må modelleres, og klagen på dem til Landbruksdirektoratet (§ 9 tredje ledd andre punktum) mangler kant.",
    "kilde": "rettingsrunden"
   }
  ],

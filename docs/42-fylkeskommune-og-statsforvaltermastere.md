@@ -302,7 +302,7 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
   gitt av statsforvalteren.
 - **Avløsningstilskuddet** og tilleggstypen for landbrukstilskudd der kommunen treffer vedtaket [ENDRET, 2026-12-25]: mønster M1 tar
   skjemaene ut av statsforvalterne (kommunen vedtar, forskrift 2014/1821 § 9). For regionalt miljøtilskudd og organisert beitebruk er
-  forskriftene ikke i korpuset. [LØST, avgjørelsesrunden 2026-12-26, #AVG-PR] Tjenesten er kommunens (kommunemasteren `lb-avlosning`):
+  forskriftene ikke i korpuset. [LØST, avgjørelsesrunden 2026-12-26, #617] Tjenesten er kommunens (kommunemasteren `lb-avlosning`):
   «Vedtak om tilskot gjerast av kommunen» (§ 9 første ledd); Landbruksdirektoratet administrerer ordningen, og statsforvalteren er
   klageinstans (§ 9 tredje ledd; Landbruksdirektoratets rundskriv 2026/7 «Ansvar og roller»). Tilleggstypen `sf-t:landbrukstilskudd` er tatt
   ut (`rettelser.json` → `tatt_ut_tilleggstyper`, står i `flyttede` og blir historisk), og klagen `sf:klage-landbruk` har fått klagekanten k11
@@ -313,7 +313,7 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
   57 uendrede mastere; kontroll uendret. Kallene kjøres i den rekkefølgen mot den delte basen. Avgjørelsene på uklarhetene står i `rettelser.json` → `avgjorte_uklarheter`, og generatoren legger dem til
   teksten på uklarheten.
 - **Petroleumslege og dykkerlege:** godkjenning etter helsekravforskriften § 7 mangler master; kan være delegert til Statsforvalteren i Rogaland.
-  [DELVIS LØST, 2026-12-26, #AVG-PR] Delegeringen er bekreftet av Helsedirektoratets veileder IS-1879 kap. 4.1. Skjemakoblingen er rettet
+  [DELVIS LØST, 2026-12-26, #617] Delegeringen er bekreftet av Helsedirektoratets veileder IS-1879 kap. 4.1. Skjemakoblingen er rettet
   til Statsforvalteren i Rogaland med § 7 andre ledd (docs/40 §14). Masteren mangler fortsatt, og selve delegeringsvedtaket er ikke funnet.
 - **Vilttiltak** og **kulturminnetilskudd («tette tak»)**: usikker tildeling.
 - **sf:tvang-hol9** [ENDRET, 2026-12-25]: klagedelen er nå klagen `sf:klage-tvang-hol9` under kommunemasteren `ho-tvang-utviklingshemming`

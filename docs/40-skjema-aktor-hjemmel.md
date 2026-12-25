@@ -542,7 +542,7 @@ Alle kallene er uten `kiKall`. Etterpå eksporteres nettsiden med `python -I net
 
 **Uklarheter:** kh-01 til kh-04 i `uklarheter.json`. kh-04 er løst i #611 (§3).
 
-## 14. Avgjørelsesrunden: regler som navngir ett embete (2026-12-26, #AVG-PR)
+## 14. Avgjørelsesrunden: regler som navngir ett embete (2026-12-26, #617)
 
 Modelleren og to uavhengige juristagenter avgjorde hvem som godkjenner petroleums- og dykkerleger (`data/fasit/skjema/avgjorelser/2026-12-26.json`).
 

@@ -191,7 +191,7 @@ uten KI; `kommune-mastere/kjoring-testkopi/nivarunde2/`), alle tre kallene som t
 
 Samme rekkefølge mot den delte basen etter fletting; ventet utfall er det samme. Kopien er slettet etter omtrent åtte minutter.
 
-[Ny, avgjørelsesrunden 2026-12-26, #600, #AVG-PR] **De 37 skjemaforslagene i konflikt.** Modelleren og to uavhengige juristagenter avgjorde
+[Ny, avgjørelsesrunden 2026-12-26, #600, #617] **De 37 skjemaforslagene i konflikt.** Modelleren og to uavhengige juristagenter avgjorde
 hvert mønster (`data/fasit/skjema/avgjorelser/2026-12-26.json`, med begge svarene og kildene). Reglene er rettet for mønstrene, ikke per
 post: i kommunereglene (`skjemarunde/regler.py`) går klage på tildelt barnehageplass til `bhg-plass` og klage på kvalifiseringsprogram til
 `sos-kvp` (delt klynge `k:klage-enkeltvedtak`; klageinstansen for opptak er kommunens klageorgan, opptaksforskriften § 8), samleskjema for
