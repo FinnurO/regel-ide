@@ -1,0 +1,3086 @@
+{
+ "kilde": "statsforvalter_tjeneste",
+ "beskrivelse": "Skjemaene i kilden med eier (aktøren i skjemakoblinger, lag aktør) og klynge (normalisert navn). Laget av lag_fsm_mastere.py fra data/fasit/skjema/rapport/statsforvalter_tjeneste.json.",
+ "skjema": [
+  {
+   "handling_id": "87133d9e-62a3-4e99-aa5b-f4c88b1e67fd",
+   "navn": "Anerkjennelse av ekteskap inngått i utlandet",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/folk-og-samfunn/sf-soknadsskjema-anerkjennelse-av-ekteskap-inngatt-i-utlandet-pdf-fil.pdf",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "anerkjennelse av ekteskap inngått i utlandet"
+  },
+  {
+   "handling_id": "061202db-ad5d-4ce7-a8a4-a57cd32b5fc0",
+   "navn": "Anerkjennelse av ekteskap inngått i utlandet",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/folk-og-samfunn/sf-soknadsskjema-anerkjennelse-av-ekteskap-inngatt-i-utlandet-word-fil.doc",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "anerkjennelse av ekteskap inngått i utlandet"
+  },
+  {
+   "handling_id": "95cc1bca-e1c3-4d45-b5f4-0caa1a8c23ff",
+   "navn": "Application for separation and divorce",
+   "url": "https://signform.no/dss/index.php?view=forms&id=9",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "application for separation and divorce"
+  },
+  {
+   "handling_id": "f03752e2-3afc-41a1-8fab-f6f5e7749feb",
+   "navn": "Application form approval of foreign divorce",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/folk-og-samfunn/separasjon-og-skilsmisse/sf-application-form-approval-of-foreign-divorce.pdf",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "application form approval of foreign divorce"
+  },
+  {
+   "handling_id": "05560593-31a9-45f0-a1f1-c29ff649ae7a",
+   "navn": "Arealforvaltning - skjema og veilededere",
+   "url": "https://www.statsforvalteren.no/nb/agder/Plan-og-bygg/Arealforvaltning/Skjema-arealforvaltning-/Skjema-arealforvaltning-/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "arealforvaltning - skjema og veilededere"
+  },
+  {
+   "handling_id": "8e63d78c-1ae2-44dc-aef4-74cadf20f253",
+   "navn": "Askespredning etter min død",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/folk-og-samfunn/sf-askespredning-forhandssoknad.pdf",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "askespredning etter min død"
+  },
+  {
+   "handling_id": "3a4d60de-2373-4f8e-bef8-d43d233ca8d0",
+   "navn": "Askespredning søknad fra pårørende",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/folk-og-samfunn/sf-askespredning-fra-parorende.pdf",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "askespredning søknad fra pårørende"
+  },
+  {
+   "handling_id": "9f14c2c6-cacf-4c3c-8958-b397d8c949e4",
+   "navn": "Avfall - søknad",
+   "url": "https://www.statsforvalteren.no/contentassets/3a8c916c366a4bc7a863f9c2ee7a4339/avfall---mottak--mellomlagring-og-behandling-av-avfall---oppdatert-16-01-2024.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "avfall - søknad"
+  },
+  {
+   "handling_id": "9b299a56-2237-4b1a-8a7d-c6c67aabfe95",
+   "navn": "Avfall - søknadsskjema for avfallsanlegg",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/avfall-og-gjenvinning/Avfall-Soknad-om-loyve-til-avfallsanlegg/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "avfall - søknadsskjema for avfallsanlegg"
+  },
+  {
+   "handling_id": "c0aab82b-198e-446a-8db4-d16eed5b33ad",
+   "navn": "Avfall - årlig rapportering for avfallsanlegg - del 1",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/avfall---arlig-rapportering-for-avfallsanlegg---del-1.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "avfall - årlig rapportering for avfallsanlegg - del 1"
+  },
+  {
+   "handling_id": "24e25191-c215-4c24-9ff1-e2a1b42db176",
+   "navn": "Avfall - årlig rapportering for avfallsanlegg - del 2",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/avfall---arlig-rapportering-for-avfallsanlegg---del-2.xlsx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "avfall - årlig rapportering for avfallsanlegg - del 2"
+  },
+  {
+   "handling_id": "07506116-834b-4b03-b485-d745e341e4f4",
+   "navn": "Avfall - årlig rapportering for avfallsanlegg - del 3",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/avfall---arlig-rapportering-for-avfallsanlegg---del-3.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "avfall - årlig rapportering for avfallsanlegg - del 3"
+  },
+  {
+   "handling_id": "442e901d-c4ee-4ec2-b0ec-f54506c05e3a",
+   "navn": "Avløp - årlig rapportering",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/miljo-og-klima/forurensning/avlop---nettsidene/arsrapporteringsskjema.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "avløp - årlig rapportering"
+  },
+  {
+   "handling_id": "df54d3bb-fff0-484c-99b7-bf5092ce703b",
+   "navn": "Avtale om tilknyting til Digital Gravferdsmelding",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avtale-om-tilknytning-til-digital-gravferdsmelding/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "avtale om tilknyting til digital gravferdsmelding"
+  },
+  {
+   "handling_id": "90d6a600-863b-40e5-b68d-461491c13cc1",
+   "navn": "Avtale om tilknyting til Digital Gravferdsmelding",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avtale-om-tilknytning-til-digital-gravferdsmelding/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "avtale om tilknyting til digital gravferdsmelding"
+  },
+  {
+   "handling_id": "bf3452e0-8baf-4d81-bcbc-48d69efc9dd7",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "d577b525-fcc5-4be7-94f6-ec4030baa1d1",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "8a562408-bea5-428c-bd71-631a8c18e8d9",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "a0eac8d9-5c53-44d6-b081-8c2c091e018c",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "c243574f-ef00-47b1-b2e4-1db5911639bf",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "67c0a5f0-0d5c-4f5d-9c46-058900aefd6e",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "382e9c6a-a5d0-4811-a496-b834eb1ed5a0",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "c4728359-f56d-467e-81f7-7d41b6127a09",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nn/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "459e25e9-fd0a-4866-a167-0b3debbcd0de",
+   "navn": "Barn og unges rett til å klage på barnevernet",
+   "url": "https://www.statsforvalteren.no/nn/portal/Barn-og-foreldre/Barnevern/skjema/her-kan-du-klage---barnas-barnevernsklage/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "barn og unges rett til å klage på barnevernet"
+  },
+  {
+   "handling_id": "11141241-f0a5-4dc0-9d3c-d7b70a48d947",
+   "navn": "Barnevern - rapportering på stimuleringsmidlar til gjennomføring av utviklingsprosjekt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/stimuleringsmidler-til-utviklingsprosjekt---barnevern---rapportering/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "barnevern - rapportering på stimuleringsmidlar til gjennomføring av utviklingsprosjekt"
+  },
+  {
+   "handling_id": "2aefd6ee-f075-4ba9-9524-0b712bc859d4",
+   "navn": "Barnevern - rapportering på stimuleringsmidlar til gjennomføring av utviklingsprosjekt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/stimuleringsmidler-til-utviklingsprosjekt---barnevern---rapportering/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "barnevern - rapportering på stimuleringsmidlar til gjennomføring av utviklingsprosjekt"
+  },
+  {
+   "handling_id": "c11f4b51-bdb3-4f0d-8da3-56be93b339b6",
+   "navn": "Barnevern - stimuleringsmidlar til gjennomføring av utviklingsprosjekt - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/stimuleringsmidler-til-utviklingsprosjekt---barnevern",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "barnevern - stimuleringsmidlar til gjennomføring av utviklingsprosjekt - søknad"
+  },
+  {
+   "handling_id": "a779a54c-19bb-4693-9c2c-3c517dbdd4e3",
+   "navn": "Barnevern - stimuleringsmidlar til gjennomføring av utviklingsprosjekt - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/stimuleringsmidler-til-utviklingsprosjekt---barnevern",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "barnevern - stimuleringsmidlar til gjennomføring av utviklingsprosjekt - søknad"
+  },
+  {
+   "handling_id": "e2088ebc-1485-42f9-9131-fd75deefeeaf",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "9261a41a-16ac-48b4-ac38-69ba7c0b140c",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "f3244f58-cc2e-4c17-af1f-0fd461273380",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "b1af6dc0-a1f6-423a-923d-5382c3ec8d90",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "a8f89ff5-8846-4667-81f9-42e79495f9ce",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "18235a92-0c67-4aaf-8030-f966f711046f",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "03b4d1cc-3be2-4de0-bf40-00163e7813e6",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "ea12e0bf-7f67-41d6-ad5a-18f57f5df427",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "61e0f7ee-b67a-41c3-8271-a0da4a55fbe9",
+   "navn": "Barnevern, informere om at barn i institusjon har hatt kontakt med politiet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/orientering-om-at-barn-har-hatt-kontakt-med-politi",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "barnevern, informere om at barn i institusjon har hatt kontakt med politiet"
+  },
+  {
+   "handling_id": "c39d4229-db77-4ff5-a7ba-34b3216f0d27",
+   "navn": "Brukartilgang til Landbruksdirektoratet sine fagsystem",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/brukertilganger-til-landbruksdirektoratet-sine-fagsystemer/",
+   "aktor_id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
+   "klynge_id": "brukartilgang til landbruksdirektoratet sine fagsystem"
+  },
+  {
+   "handling_id": "cbcb20e8-8b48-48a8-ad35-92b079f978f4",
+   "navn": "Brukartilgang til Landbruksdirektoratet sine fagsystem",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/brukertilganger-til-landbruksdirektoratet-sine-fagsystemer/",
+   "aktor_id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
+   "klynge_id": "brukartilgang til landbruksdirektoratet sine fagsystem"
+  },
+  {
+   "handling_id": "fc54061b-69e5-4704-9b8f-e89123f43d96",
+   "navn": "Deponi rene masser / ikke-forurenset jord- og steinmasser - søknad",
+   "url": "https://www.statsforvalteren.no/contentassets/203b6c5e58be4da3aa58aadc5d7ef122/deponi---rene-masser.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "deponi rene masser / ikke-forurenset jord- og steinmasser - søknad"
+  },
+  {
+   "handling_id": "3938ff23-2e5e-4868-9ec8-432834e0f97d",
+   "navn": "Deponi snø - søknad",
+   "url": "https://www.statsforvalteren.no/contentassets/6f7ccd04910b445082bbec3192149b86/deponi---sno.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "deponi snø - søknad"
+  },
+  {
+   "handling_id": "d117a004-17a9-4708-adab-904289c4cab0",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "a79d6fe8-a647-48d3-b1e6-e66b0dd7c1da",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "48f4dfcb-de1a-4b39-bd6d-274f9207d21a",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "e262251e-feec-4748-96dc-660fbb8e90d9",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "16f77701-5813-4bf8-86d1-8663a96dabd8",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "4e7a8048-041b-4d81-8cd5-d96afdde7336",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "0b38d77d-0f71-4404-aae8-b70a94e51cec",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "9ac6bead-0036-4281-9898-cc6d1dbd4ebe",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "28a6a99b-a8f4-43aa-bb74-15fb80357d4e",
+   "navn": "Elvefiske",
+   "url": "http://fangstrapp.no/land.aspx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "elvefiske"
+  },
+  {
+   "handling_id": "ad95b932-2089-4508-881d-ef9a659eeb20",
+   "navn": "Erklæring for varsling av fullmaktsgiver og fullmaktsgivers pårørende",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/vergemal/erklaring-for-varsling-av-fullmaktsgivers-parorende-eller-andre.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "erklæring for varsling av fullmaktsgiver og fullmaktsgivers pårørende"
+  },
+  {
+   "handling_id": "49d60efe-d500-4a47-8f59-d3d3f3ee4717",
+   "navn": "Evaluering av turnustjeneste for kandidat i fysioterapi",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/helse-omsorg-og-sosialtjenester/leger-i-spesialisering-lis-og-turnustjeneste-for-fysioterapeuter/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "evaluering av turnustjeneste for kandidat i fysioterapi"
+  },
+  {
+   "handling_id": "da5d95dc-d2a1-48f0-a793-6936441b9a63",
+   "navn": "Fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-nordland/dokument-fmno/miljo-og-klima-dokumenter/forurensning/skjema/meldeskjema-til-fm-fra-fiskeforedlingsbedrifter-2021.pdf",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "fiskeforedling - meldeskjema for fiskeforedlingsbedrifter"
+  },
+  {
+   "handling_id": "831462f8-7aad-4e52-a43e-38b8c50ccb85",
+   "navn": "Fisketillatelse",
+   "url": "https://soknadssenter.miljodirektoratet.no/FisketillatelseSkjema/Startside/Index?id=59",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "fisketillatelse"
+  },
+  {
+   "handling_id": "6d65600e-74b9-407e-ac90-59c5f21d5e3d",
+   "navn": "Forbetringsrapport etter alvorleg hending",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/forbedringsrapport/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "forbetringsrapport etter alvorleg hending"
+  },
+  {
+   "handling_id": "8dab9db7-0960-4b90-a328-e341aec39478",
+   "navn": "Forbetringsrapport etter alvorleg hending",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/forbedringsrapport/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forbetringsrapport etter alvorleg hending"
+  },
+  {
+   "handling_id": "31d1d461-c9b7-4367-b553-9abc935c7ad3",
+   "navn": "Forliksråd, dommarforsikring",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/dommerforsikring---forliksradsmedlemmer",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "forliksråd, dommarforsikring"
+  },
+  {
+   "handling_id": "0bfe7abc-6ceb-4863-9e44-e1cdfe42b977",
+   "navn": "Forliksråd, dommarforsikring",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/dommerforsikring---forliksradsmedlemmer",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forliksråd, dommarforsikring"
+  },
+  {
+   "handling_id": "99956140-2a5c-4ef2-9ef2-f0bc02f049f1",
+   "navn": "Forliksråd, stadfortredar for ein kort periode",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/forliksrad-midlertidig-stedfortreder/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "forliksråd, stadfortredar for ein kort periode"
+  },
+  {
+   "handling_id": "8dcc745e-ff30-4fee-9e00-3588c30ab689",
+   "navn": "Forliksråd, stadfortredar for ein kort periode",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/forliksrad-midlertidig-stedfortreder/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forliksråd, stadfortredar for ein kort periode"
+  },
+  {
+   "handling_id": "14b08de4-2a41-4395-b9b6-0a54acbe0493",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "dc3351f9-bec6-4f3f-9875-b93fbce373f0",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "47f03916-b73d-4a0e-bc53-3ec1c7fa0321",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "a9908a7d-032a-4ba4-b9e9-88b413f93a6f",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "ca6ee33f-c958-40dd-84ff-952d2578d1aa",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "a60c9f6c-a07d-4187-9200-cb9b88d363a3",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "35fee2db-da1b-4aa1-9b99-527a2d582eeb",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "128b292a-0144-4aa4-a2fd-a6e68cd3d852",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "19ca2dbc-9c79-42e5-9b70-f9a6f6d979e8",
+   "navn": "Forliksrådsmedlemmer",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/valg-av-forliksradsmedlemmer/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "forliksrådsmedlemmer"
+  },
+  {
+   "handling_id": "30c1167a-e02f-43a8-a732-128ef039e059",
+   "navn": "Forureining - Søknad om løyve til landbasert industri",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/landbasert-industri---soknad-om-loyve-til-landbasert-industri/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - søknad om løyve til landbasert industri"
+  },
+  {
+   "handling_id": "bea0347b-aa42-434d-9078-ad72c14d9ba7",
+   "navn": "Forureining - meldeskjema for asfaltverk",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-asfaltverk/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - meldeskjema for asfaltverk"
+  },
+  {
+   "handling_id": "ee594638-495a-49fc-90d6-6a8693e6079c",
+   "navn": "Forureining - meldeskjema for betongproduksjon",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-fabrikkbetong-betongvarer-og-betongelement/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - meldeskjema for betongproduksjon"
+  },
+  {
+   "handling_id": "0a9e2fcd-c163-4b3b-958c-8124ae4323cc",
+   "navn": "Forureining - meldeskjema for fiskeforedlingsverksemder",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-fiskeforedling/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - meldeskjema for fiskeforedlingsverksemder"
+  },
+  {
+   "handling_id": "a5b61873-ae97-4e4c-890a-74a7ae240b34",
+   "navn": "Forureining - meldeskjema for kjemisk og elektrolytisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-kjemisk-og-elektrolytisk-overflatebehandling/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - meldeskjema for kjemisk og elektrolytisk overflatebehandling"
+  },
+  {
+   "handling_id": "c6212b4e-e979-4b93-ba53-22f48cb094a2",
+   "navn": "Forureining - meldeskjema for mellomstore forbrenningsanlegg",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-mellomstore-forbrenningsanlegg/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - meldeskjema for mellomstore forbrenningsanlegg"
+  },
+  {
+   "handling_id": "e9f8ee2f-255c-46ba-8fb3-d90c7d544ca4",
+   "navn": "Forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-pukk-grus-sand-og-singel/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - meldeskjema for produksjon av pukk, grus, sand og singel"
+  },
+  {
+   "handling_id": "96ef6ab9-f43d-4761-9cc9-6e6e37c35d9f",
+   "navn": "Forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-skipsverft-og-andre-anlegg-for-mekanisk-overflatebehandling-av-metallkonstruksjonar/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar"
+  },
+  {
+   "handling_id": "ba3899be-8964-46f5-ad11-4f6cfd89d2c8",
+   "navn": "Forureining - søknadsskjema for mudring, dumping og utfylling",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/mudring-og-dumping---soknadsskjema/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining - søknadsskjema for mudring, dumping og utfylling"
+  },
+  {
+   "handling_id": "8aceccd0-648f-4a01-a0cc-4e857938c3fd",
+   "navn": "Forureining – tips, bekymringsmelding eller klage – nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema_nov2023/2023-skjema---tips-bekymringsmelding-og-klager---nynorsk.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "forureining – tips, bekymringsmelding eller klage"
+  },
+  {
+   "handling_id": "39bda3d7-b163-457c-b0cd-d86baa14c837",
+   "navn": "Forureining, akutt utslepp av avløpsvatn",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avlopsvann--akutt-utslipp/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "forureining, akutt utslepp av avløpsvatn"
+  },
+  {
+   "handling_id": "78eadb2a-7d78-4a4d-802f-9a1997cd04b1",
+   "navn": "Forureining, akutt utslepp av avløpsvatn",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avlopsvann--akutt-utslipp/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining, akutt utslepp av avløpsvatn"
+  },
+  {
+   "handling_id": "b4d5af6c-e111-494a-9204-9647f1ea17fc",
+   "navn": "Forureining, planlagt utslepp av avløpsvatn",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avlopsvann--planlagt-utslipp/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "forureining, planlagt utslepp av avløpsvatn"
+  },
+  {
+   "handling_id": "1cf632e2-f5e4-4099-a322-45d0d9627277",
+   "navn": "Forureining, planlagt utslepp av avløpsvatn",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avlopsvann--planlagt-utslipp/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "forureining, planlagt utslepp av avløpsvatn"
+  },
+  {
+   "handling_id": "3afbb544-4bb3-4a44-8ba1-a4863514d329",
+   "navn": "Forureining, årleg rapportering for industri",
+   "url": "https://info.altinn.no/skjemaoversikt/miljodirektoratet/mdir-001-arlig-rapportering-av-egenkontrollen-for-landbasert-industri/",
+   "aktor_id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
+   "klynge_id": "forureining, årleg rapportering for industri"
+  },
+  {
+   "handling_id": "322e9ebb-db0a-40ee-ab4e-923361573871",
+   "navn": "Forureining, årleg rapportering for industri",
+   "url": "https://info.altinn.no/skjemaoversikt/miljodirektoratet/mdir-001-arlig-rapportering-av-egenkontrollen-for-landbasert-industri/",
+   "aktor_id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
+   "klynge_id": "forureining, årleg rapportering for industri"
+  },
+  {
+   "handling_id": "ce3bb022-2d02-45fa-bf18-f2dc74ba6dd0",
+   "navn": "Forurensning - Miljødirektoratets skjemaer for årlig rapportering",
+   "url": "https://www.miljodirektoratet.no/verktoy/skjema/",
+   "aktor_id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
+   "klynge_id": "forurensning - miljødirektoratets skjemaer for årlig rapportering"
+  },
+  {
+   "handling_id": "4bb54e6d-7b05-499e-ac73-7a70c0e85065",
+   "navn": "Forurensning - skjema fra Statsforvalteren i Agder (flere tema)",
+   "url": "https://www.statsforvalteren.no/nb/agder/Miljo-og-klima/Forurensning/Skjemaveiledere---skjult-container/Skjemaveiledere-/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "forurensning - skjema fra statsforvalteren i agder (flere tema)"
+  },
+  {
+   "handling_id": "3c9aa226-c328-4f5a-bcf7-f78080788a94",
+   "navn": "Forurensning – tips, bekymringsmelding eller klage – bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema_nov2023/2023-skjema---tips-bekymringsmelding-og-klager---bokmal.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "forurensning – tips, bekymringsmelding eller klage"
+  },
+  {
+   "handling_id": "71f96f19-4461-473c-918d-e80c78748d7a",
+   "navn": "Forurensningsloven - informasjon og søknader",
+   "url": "https://www.statsforvalteren.no/nb/ostfold-buskerud-oslo-og-akershus/miljo-og-klima/tillatelser-etter-forurensningsloven/innholdet-i-en-soknad/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "forurensningsloven - informasjon og søknader"
+  },
+  {
+   "handling_id": "1b34b06d-aac3-46d8-8c2f-ff36c125f7d0",
+   "navn": "Free legal aid",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/egenerklaring-for-fri-rettshjelp---engelsk-oversettelse.pdf",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "free legal aid"
+  },
+  {
+   "handling_id": "48bda18e-884b-412a-a130-7312fd632449",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "ae718e43-fab6-494d-a235-215a66503209",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "7592f5d3-aa2f-4e76-9c81-12026dddba19",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "e21b291f-3aa3-45f9-a273-0721d4b6faa7",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "c6769a70-df92-477a-bf85-b82d3660fbdc",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "644c1e8a-8d7b-4c8e-8d3b-56de40b65a50",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "798faf3c-ee50-4584-9ccb-71ae8ca00a31",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "e6c0550b-4131-42b8-bcfe-f4ed5c508d80",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "6b6f346e-7e04-42da-866a-82514cc0faf9",
+   "navn": "Fri rettshjelp",
+   "url": "https://rettshjelp.statsforvalteren.no/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "fri rettshjelp"
+  },
+  {
+   "handling_id": "5537a862-43cd-4965-a214-e355ceb6cd0a",
+   "navn": "Fritak for å dokumentere skifte i forbindelse med dødsfall",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/folk-og-samfunn/separasjon-og-skilsmisse/sf-soknadsskjema---fritak-for-a-dokumentere-skifte-i-forbindelse-med-dodsfall.pdf",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "fritak for å dokumentere skifte i forbindelse med dødsfall"
+  },
+  {
+   "handling_id": "38994bcd-b091-410b-8cb6-411a3659bec4",
+   "navn": "Fritak fra kravet om opprettholdelse av vegetasjonsbelte langs vassdrag (hugst av kantvegetasjon)",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-agder/dokument-agder/miljo-og-klima/skjemaer/skjemaer-natur/sfag_soknadsskjema---hogst-av-kantsone-vassdrag-ver-0.2.docx",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "fritak fra kravet om opprettholdelse av vegetasjonsbelte langs vassdrag (hugst av kantvegetasjon)"
+  },
+  {
+   "handling_id": "1a8fd62a-e805-4809-b830-5aebe5c45b94",
+   "navn": "Fritak frå teieplikt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fritak-fra-taushetsplikt",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "fritak frå teieplikt"
+  },
+  {
+   "handling_id": "175b1c67-9960-4677-a5c1-e40981955fb3",
+   "navn": "Fritak frå teieplikt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fritak-fra-taushetsplikt",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "fritak frå teieplikt"
+  },
+  {
+   "handling_id": "a04861f6-5ed2-4d44-a3ce-2fb0e18b0fcf",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "266941bf-2cc9-4a6d-9fdb-95b973df0005",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "ec4f2ffd-528a-4a7d-95b9-b950b98ae31d",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "33e068f9-bd83-456e-b9e6-7c2fb836f7e8",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "a13aaae2-cfe7-427d-8d4a-4076ed1faa76",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "b655f2da-384d-4079-9187-f34fb1988271",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "a5878bc5-5320-411c-bd29-171d05bb3609",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "cd0e2f8c-2dda-4159-aa57-687a042d37a3",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "30d006a0-1c4e-478c-91ee-0204656d31b2",
+   "navn": "Fullmakt",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/fullmakt/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "fullmakt"
+  },
+  {
+   "handling_id": "a7942f64-6f4e-458a-a212-34538b28423f",
+   "navn": "Fysiske tiltak i vassdrag",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/miljo-og-klima/vann/fysiske-inngrep-i-vassdrag/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "fysiske tiltak i vassdrag"
+  },
+  {
+   "handling_id": "660dc638-1d56-4c7a-86a9-c8364b495022",
+   "navn": "Fysiske tiltak i vassdrag - Søknadsskjema",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/vann/dokumenter/2021/soknadsskjema_fys-tilt_v5.pdf",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "fysiske tiltak i vassdrag - søknadsskjema"
+  },
+  {
+   "handling_id": "7e060018-450a-4a70-9590-50696bd9ddd8",
+   "navn": "Fysiske tiltak i vassdrag - søknad om tillatelse",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-agder/dokument-agder/miljo-og-klima/skjemaer/skjemaer-natur/sfag_soknadsskjema-fysiske-tiltak-i-vassdrag---v.-0.3.docx",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "fysiske tiltak i vassdrag - søknad om tillatelse"
+  },
+  {
+   "handling_id": "b06d4239-a7e0-436b-a99c-89002aa80596",
+   "navn": "Godtgjering til ekstern mottakar",
+   "url": "https://dfo.no/kundesider/deg-som-har-gjort-et-oppdrag-en-statlig-virksomhet",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "godtgjering til ekstern mottakar"
+  },
+  {
+   "handling_id": "970213cd-192e-4204-8237-f7f90d8c91ad",
+   "navn": "Godtgjering til ekstern mottakar",
+   "url": "https://dfo.no/kundesider/deg-som-har-gjort-et-oppdrag-en-statlig-virksomhet",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "godtgjering til ekstern mottakar"
+  },
+  {
+   "handling_id": "313b8bf6-4d89-4dd3-91e9-d38f0417c117",
+   "navn": "Godtgjering til eksterne, registrer ny brukar",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/registrering-av-mottakere-som-skal-ha-godtgjoring",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "godtgjering til eksterne, registrer ny brukar"
+  },
+  {
+   "handling_id": "a82743bd-465a-4628-b38d-5d2b5647dfb3",
+   "navn": "Godtgjering til eksterne, registrer ny brukar",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/registrering-av-mottakere-som-skal-ha-godtgjoring",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "godtgjering til eksterne, registrer ny brukar"
+  },
+  {
+   "handling_id": "06467f03-dc50-4d83-afce-202860835ba2",
+   "navn": "Godtgjøring og utgiftsdekning for representanter og verger for enslige mindreårige asylsøkere og flyktninger",
+   "url": "https://www.statsforvalteren.no/contentassets/8f7275f10e194416a9f3c35ec65ec25b/godtgjoringskjema-ema-2017.doc",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "godtgjøring og utgiftsdekning for representanter og verger for enslige mindreårige asylsøkere og flyktninger"
+  },
+  {
+   "handling_id": "0b6504f6-c67f-4677-8844-9633d8f9f01b",
+   "navn": "Godtgjøringsskjema for representanter og verger for enslige mindreåringe asylsøkere og flyktninger",
+   "url": "https://www.statsforvalteren.no/contentassets/41f40e9e73ef4dd3b72a07a332699469/godtgjoringskjema-ema-2017.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "godtgjøringsskjema for representanter og verger for enslige mindreåringe asylsøkere og flyktninger"
+  },
+  {
+   "handling_id": "f95c0b0a-bf56-4be3-8d47-e1d871ecc3ae",
+   "navn": "Grunntilskudd til autoriserte besøkssentre for natur",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=15&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
+   "klynge_id": "grunntilskudd til autoriserte besøkssentre for natur"
+  },
+  {
+   "handling_id": "275e3735-8683-4db0-9509-3558039968bb",
+   "navn": "Hogst av kantvegetasjon langs vassdrag",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/miljo-og-klima/vann/kantvegetasjon/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "hogst av kantvegetasjon langs vassdrag"
+  },
+  {
+   "handling_id": "641e9cf9-6df6-4910-9e60-b63234c6911e",
+   "navn": "Kantvegetasjon - Søknadsskjema for fjerning av kantvegetasjon",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/vatn/kantvegetasjon-langs-vassdrag/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "kantvegetasjon - søknadsskjema for fjerning av kantvegetasjon"
+  },
+  {
+   "handling_id": "8e593e03-a49e-49a2-aa7c-4371f64360b6",
+   "navn": "Kantvegetasjon langs vassdrag",
+   "url": "https://www.statsforvalteren.no/contentassets/4113fcffd9b64b0788b457bf475e6542/soknadsskjema--kantvegetasjon-langs-vassdrag.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "kantvegetasjon langs vassdrag"
+  },
+  {
+   "handling_id": "72c82d74-565e-4f94-830e-007c22d45b96",
+   "navn": "Klage på forvaltningsvedtak",
+   "url": "https://www.regjeringen.no/contentassets/45b55b2c88e94e79b55b1798053f7ad7/0073b_bokmal.pdf",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "klage på forvaltningsvedtak"
+  },
+  {
+   "handling_id": "adf18f4a-2572-49cb-9daa-412ce27149ba",
+   "navn": "Klage på forvaltningsvedtak",
+   "url": "https://www.regjeringen.no/contentassets/45b55b2c88e94e79b55b1798053f7ad7/0073n_nynorsk.pdf",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "klage på forvaltningsvedtak"
+  },
+  {
+   "handling_id": "f5432567-1c9a-4b5e-b8b2-82130fa402f8",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "0571104b-8c1a-4a91-82f7-d0df302f97d3",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "0e94ef43-0dfd-4f33-bb2c-78b41d2e5a6d",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "3e79ee49-3631-4eca-8e5b-8628d263e7bb",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "0af327a5-5b6e-4a86-a6cb-658e85f97710",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "aabe8cc1-09ad-462a-9c97-b1a0ba48afa8",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "bdc715d5-90bc-4f62-9595-df4fed9723c7",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "fc83646f-c490-4b90-903e-7599b9ae7bb8",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "5dbabebe-d0b7-4d7d-99e9-3f61d0e5308d",
+   "navn": "Klage på gjennomføring av lokal gitt eksamen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-gjennomforing-av-lokal-gitt-eksamen",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "klage på gjennomføring av lokal gitt eksamen"
+  },
+  {
+   "handling_id": "99ca0055-a471-48ad-a4f9-44264c37fa08",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "edc9700e-fe6b-49fe-a665-5b8568dcf837",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "a857c671-4cd3-4ae4-9e26-c018e61ef7d3",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "64a4c063-c5eb-43be-9610-f46465562f5c",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "62c7ad7d-511f-42ab-80de-2a0a36984372",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "ea08037b-b25b-45de-a0e3-db2d3d8efa3f",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "34b7bd82-c41c-4bf4-9ec0-4ba2c8561cb6",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "f78991b4-6d79-40ea-87ae-37877aa38fdf",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "4e939bce-b736-4db0-91f1-0964c3172a58",
+   "navn": "Klage på helsehjelp",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-helsehjelp",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "klage på helsehjelp"
+  },
+  {
+   "handling_id": "db9e6d42-b3ca-40b9-a075-4f64c01e2e20",
+   "navn": "Klage på vedtak om behandling utan eige samtykke – psykisk helsevernlova §4-4",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-vedtak-om-behandling-uten-eget-samtykke--psykisk-helsevernloven-4-4/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "klage på vedtak om behandling utan eige samtykke – psykisk helsevernlova §4-4"
+  },
+  {
+   "handling_id": "87c4d7c9-287b-4fa2-afba-3ce75932006d",
+   "navn": "Klage på vedtak om behandling utan eige samtykke – psykisk helsevernlova §4-4",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-vedtak-om-behandling-uten-eget-samtykke--psykisk-helsevernloven-4-4/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "klage på vedtak om behandling utan eige samtykke – psykisk helsevernlova §4-4"
+  },
+  {
+   "handling_id": "265a678b-dc77-4244-825d-6d7f1b348da3",
+   "navn": "Klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (Word-format)",
+   "url": "https://www.statsforvalteren.no/contentassets/ed00a90fe62241278b45234697096fc5/2024-folgeskriv-klage-helse-og-omsorg-word-format.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (word-format)"
+  },
+  {
+   "handling_id": "f7fb9f3f-49f3-4cee-a023-b7f042a59d3e",
+   "navn": "Klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (pdf-format)",
+   "url": "https://www.statsforvalteren.no/contentassets/3760856cecb1439a94aeefe256ea5e9a/2024-folgeskriv-klage-helse-og-omsorg.pdf",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "klagesaker etter lov om pasient- og brukerrettigheter etter vedtak om tjenester etter helse- og omsorgstjenesteloven (pdf-format)"
+  },
+  {
+   "handling_id": "641b697a-cd29-4f7c-bec2-727757f5487a",
+   "navn": "Klagesaker etter sosialtjenesteloven",
+   "url": "https://www.statsforvalteren.no/nb/ostfold-buskerud-oslo-og-akershus/helse-omsorg-og-sosialtjenester/okonomisk-sosialhjelp/informasjonsskriv-32019/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "klagesaker etter sosialtjenesteloven"
+  },
+  {
+   "handling_id": "b3c6b1ca-80ba-4cd9-8363-cc5b06d1eea9",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "c4c0eea5-2275-4c14-9cf5-be1b10c42d10",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "7e39eb81-acaa-4115-af08-555a8f0b7fc0",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "87268dbf-3ea0-49bc-a78c-6c67fb0e6303",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "39267eaf-cb1f-46fb-858a-a4f300498030",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "abab672c-2199-4f95-a1a7-6c365369da90",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "f653a14d-82fc-4cbc-8b70-aab1c7c787a7",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "1f56d6b4-4f6d-4326-a3c0-fef6c5bb6016",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "e95c86e2-4aaf-4af2-94cd-b883c96a7dba",
+   "navn": "Kommunal garanti",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kommunal-garanti--soknad-om-godkjenning",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "kommunal garanti"
+  },
+  {
+   "handling_id": "62f24029-cc81-457f-b134-7299522907f9",
+   "navn": "Kompetanse- og tenesteutviklingstilskot - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kompetanse--og-tjenesteutviklingstilskudd---soknad/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "kompetanse- og tenesteutviklingstilskot - søknad"
+  },
+  {
+   "handling_id": "65164fe5-09e5-4e3a-af21-4ae2af5f495f",
+   "navn": "Kompetanse- og tenesteutviklingstilskot - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kompetanse--og-tjenesteutviklingstilskudd---soknad/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "kompetanse- og tenesteutviklingstilskot - søknad"
+  },
+  {
+   "handling_id": "fc8f660f-1066-46b6-9b30-87074c01275a",
+   "navn": "Kompetanse- og tenesteutviklingstilskot – rapportering",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kompetanse--og-tjenesteutviklingstilskudd---rapportering/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "kompetanse- og tenesteutviklingstilskot – rapportering"
+  },
+  {
+   "handling_id": "e7d5a245-0a86-4d78-95a8-a56362c78b72",
+   "navn": "Kompetanse- og tenesteutviklingstilskot – rapportering",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kompetanse--og-tjenesteutviklingstilskudd---rapportering/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "kompetanse- og tenesteutviklingstilskot – rapportering"
+  },
+  {
+   "handling_id": "fea472c1-b730-480a-9b9e-6ed80bd681dd",
+   "navn": "Kvalifiseringsprogram, aktivitetsplikt og tilgjengelegheit til dei sosiale tenestene",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kvalifiseringsprogrammet---rapportering/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "kvalifiseringsprogram, aktivitetsplikt og tilgjengelegheit til dei sosiale tenestene"
+  },
+  {
+   "handling_id": "ab036bb3-8e29-4b23-b6da-5e23b0bad417",
+   "navn": "Kvalifiseringsprogram, aktivitetsplikt og tilgjengelegheit til dei sosiale tenestene",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/kvalifiseringsprogrammet---rapportering/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "kvalifiseringsprogram, aktivitetsplikt og tilgjengelegheit til dei sosiale tenestene"
+  },
+  {
+   "handling_id": "93ad8f7b-51fb-485a-9d7a-1600e8482b65",
+   "navn": "Løyve etter forskrift om utsetjing av utanlandske treslag",
+   "url": "https://soknadssenter.miljodirektoratet.no/UtsettingUtenlandskeTreslagSkjema/Startside/Index?id=93",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "løyve etter forskrift om utsetjing av utanlandske treslag"
+  },
+  {
+   "handling_id": "4f2eaad7-bd17-4785-8eb3-3355abb0f411",
+   "navn": "Løyve etter forskrift om utsetjing av utanlandske treslag",
+   "url": "https://soknadssenter.miljodirektoratet.no/UtsettingUtenlandskeTreslagSkjema/Startside/Index?id=93",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "løyve etter forskrift om utsetjing av utanlandske treslag"
+  },
+  {
+   "handling_id": "8d748b47-7d1f-4484-9ef8-f82fef95c26e",
+   "navn": "MDU - Informasjon til søker",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-informasjon-til-soker-mdu.pdf",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mdu - informasjon til søker"
+  },
+  {
+   "handling_id": "041673d0-fbd2-4604-ab76-0b3580e2b2cf",
+   "navn": "MDU - Rapporteringsskjema - SFVT - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-rapporteringsskjema-mdu-sfvt_bokmal.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mdu - rapporteringsskjema - sfvt"
+  },
+  {
+   "handling_id": "3a4630d4-0d11-4256-ab50-d3204698e42b",
+   "navn": "MDU - Rapporteringsskjema - SFVT - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-rapporteringsskjema-mdu-sfvt_nynorsk.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mdu - rapporteringsskjema - sfvt"
+  },
+  {
+   "handling_id": "b6fd385c-ee5a-4e12-a3bd-82ce922f2949",
+   "navn": "MDU - Søknadsskjema - SFVT - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-soknadsskjema-mdu-sfvt_bokmal.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mdu - søknadsskjema - sfvt"
+  },
+  {
+   "handling_id": "ec85d7cc-c1b3-4680-a355-41802dec3d14",
+   "navn": "MDU - Søknadsskjema - SFVT - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-soknadsskjema-mdu-sfvt_nynorsk.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mdu - søknadsskjema - sfvt"
+  },
+  {
+   "handling_id": "4d9ce3e9-2ece-4b88-8934-297fcbfa6e56",
+   "navn": "MDU - Veiledning til søknadskjema",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/skjema-des2024/2024-12-veiledning-til-soknadsskjema-mdu.pdf",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mdu - veiledning til søknadskjema"
+  },
+  {
+   "handling_id": "54cf5f04-81d8-4a4e-b52d-5502bfa92435",
+   "navn": "Meld fra om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "meld fra om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "b559acb5-32a3-42c9-b5fc-818795c331f0",
+   "navn": "Meld fra om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "meld fra om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "bff5a893-0680-4829-b098-dffe9823edcf",
+   "navn": "Meld fra om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "meld fra om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "d7444de1-0b86-490f-b26a-740d1faf3593",
+   "navn": "Meld fra om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "meld fra om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "63975f2b-7865-4f38-95e6-dd77e5e4f31e",
+   "navn": "Meld fra om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "meld fra om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "22715533-39a0-4f2e-bb04-de122d255b10",
+   "navn": "Meld fra om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meld fra om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "c3608812-ad90-4fab-9a9a-fad4c02e1ecc",
+   "navn": "Meld fra om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "meld fra om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "b09e0c14-36f4-46ec-bd9f-8b230452f0de",
+   "navn": "Meld frå om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nn/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "meld frå om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "0b9b14a0-8a44-4886-9355-302a00f4c15d",
+   "navn": "Meld frå om kritikkverdig forhold",
+   "url": "https://www.statsforvalteren.no/nn/portal/Folk-og-samfunn/meld-fra-om-kritikkverdig-forhold/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "meld frå om kritikkverdig forhold"
+  },
+  {
+   "handling_id": "ffd6b72e-467c-4a47-a6dd-7903edbefa45",
+   "navn": "Meldeskjema - kap. 24 – asfaltverk - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-bok.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 24 – asfaltverk"
+  },
+  {
+   "handling_id": "acac703d-1ee9-4031-b301-0d0bc054486e",
+   "navn": "Meldeskjema - kap. 24 – asfaltverk - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-nyn.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 24 – asfaltverk"
+  },
+  {
+   "handling_id": "f20e0e7b-9069-4afc-b04e-6ea5611b903a",
+   "navn": "Meldeskjema - kap. 26 - fiskeforedlingsverksemder - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsverksemder-nyn.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 26 - fiskeforedlingsverksemder"
+  },
+  {
+   "handling_id": "5317e27d-2e7c-4d61-98a5-7df2cf8499e7",
+   "navn": "Meldeskjema - kap. 26 – fiskeforedlingsbedrifter - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsbedrifter-bok.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 26 – fiskeforedlingsbedrifter"
+  },
+  {
+   "handling_id": "faf62aed-fed9-4cd2-83f5-f3b0c7f1dbbd",
+   "navn": "Meldeskjema - kap. 27 - mellomstore forbrenningsanlegg - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-27-mellomstore-forbrenningsanlegg-bok.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 27 - mellomstore forbrenningsanlegg"
+  },
+  {
+   "handling_id": "4510c86e-648d-4a90-b3f4-7759cd2fb6a5",
+   "navn": "Meldeskjema - kap. 27 - mellomstore forbrenningsanlegg - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-27-mellomstore-forbrenningsanlegg-nyn.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 27 - mellomstore forbrenningsanlegg"
+  },
+  {
+   "handling_id": "dc15c860-e9aa-4925-b3c2-54bf5b8e4a52",
+   "navn": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-bok.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling"
+  },
+  {
+   "handling_id": "50bc3729-e680-4af0-87f2-beaeaa35a8b4",
+   "navn": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-nyn.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling"
+  },
+  {
+   "handling_id": "655d7fc4-7b6d-4c06-9a0f-903c4dc42616",
+   "navn": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-nyn.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar"
+  },
+  {
+   "handling_id": "3422110c-b58d-463a-94e3-069f79c2af8c",
+   "navn": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-bok.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner"
+  },
+  {
+   "handling_id": "0c031c89-f972-486c-9828-9fe1f2a3bb27",
+   "navn": "Meldeskjema - kap. 30 - pukkverk - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-30-pukkverk-bok.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 30 - pukkverk"
+  },
+  {
+   "handling_id": "fbecff5b-e7dc-4a32-8dcd-f9c53a66244b",
+   "navn": "Meldeskjema - kap. 30 - pukkverk - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-30-pukkverk-nyn.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema - kap. 30 - pukkverk"
+  },
+  {
+   "handling_id": "b982ea15-1986-453e-9028-1ff68ec5e718",
+   "navn": "Meldeskjema - kapittel 24 - asfaltverk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-24---asfaltverk.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "meldeskjema - kapittel 24 - asfaltverk"
+  },
+  {
+   "handling_id": "61112b15-4c23-4df0-bd9a-81bd6254e748",
+   "navn": "Meldeskjema - kapittel 26 - fiskeforedlingsbedrifter",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/fiskeforedlingsbedrifter/melding-til-statsforvalteren-om-virksomhet-etter-forurensningsforskriften-kapittel-26.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "meldeskjema - kapittel 26 - fiskeforedlingsbedrifter"
+  },
+  {
+   "handling_id": "78bb8f32-49b8-4381-83d2-1571103629a8",
+   "navn": "Meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-27---mellomstore-forbrenningsanlegg.odt",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg"
+  },
+  {
+   "handling_id": "187893cd-ed4e-4b3f-8752-51fa1348a6fb",
+   "navn": "Meldeskjema - kapittel 28 - kjemisk elektrolytisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-28---kjemisk-elektrolytisk-overflatebehandling.doc",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "meldeskjema - kapittel 28 - kjemisk elektrolytisk overflatebehandling"
+  },
+  {
+   "handling_id": "e7ee8e82-53c8-45d0-beb5-3c57892b4370",
+   "navn": "Meldeskjema - kapittel 30 - pukkverk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-30---pukkverk.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "meldeskjema - kapittel 30 - pukkverk"
+  },
+  {
+   "handling_id": "f40c85a1-b523-4cf5-9da7-e2d5f7ceebb5",
+   "navn": "Meldeskjema - kapittel 33 - betongproduksjon",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-33---betongproduksjon.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "meldeskjema - kapittel 33 - betongproduksjon"
+  },
+  {
+   "handling_id": "3c040914-2710-47b9-a814-85eaedc311a2",
+   "navn": "Meldeskjema kap. 24 - asfaltverk",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-24---asfaltverk.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "meldeskjema kap. 24 - asfaltverk"
+  },
+  {
+   "handling_id": "d747ea45-7a48-4bd4-827c-4203a466918a",
+   "navn": "Meldeskjema kap. 26 - fiskeforedling",
+   "url": "https://www.statsforvalteren.no/contentassets/ec827ab35e76459f84bf89d0aa8e0fab/meldeskjema-kap.-26---fiskeforedling-2020.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "meldeskjema kap. 26 - fiskeforedling"
+  },
+  {
+   "handling_id": "fa20a7a7-a0a2-4661-aec5-df060e4334d0",
+   "navn": "Meldeskjema kap. 27 – forbrenningsanlegg",
+   "url": "https://www.statsforvalteren.no/contentassets/6f3d484548b14542aadb39f54b1286b9/meldeskjema-kap.-27---forbrenningsanlegg.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "meldeskjema kap. 27 – forbrenningsanlegg"
+  },
+  {
+   "handling_id": "da08d19d-b07a-4d06-8a68-a1e9c1cec20b",
+   "navn": "Meldeskjema kap. 28 - kjemisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/contentassets/a9672342b95e439eb60d1b82bef7fc06/meldeskjema-kap.-28---kjemisk-overflatebehandling.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "meldeskjema kap. 28 - kjemisk overflatebehandling"
+  },
+  {
+   "handling_id": "ec3f4590-27f9-436f-9689-079d2d026c3a",
+   "navn": "Meldeskjema kap. 29 - mekanisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/contentassets/61abdbcdf3fc4445b92a121168dbf4ee/meldeskjema-kap.-29---mekanisk-overflatebehandling.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "meldeskjema kap. 29 - mekanisk overflatebehandling"
+  },
+  {
+   "handling_id": "50f94219-ab7b-4840-8a64-c960ecf56e67",
+   "navn": "Meldeskjema kap. 30: Pukkverk",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-30---pukkverk.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "meldeskjema kap. 30: pukkverk"
+  },
+  {
+   "handling_id": "fd800ac2-b5dc-453d-852e-931c57b3b488",
+   "navn": "Meldeskjema kap. 33 – betongverk",
+   "url": "https://www.statsforvalteren.no/contentassets/24b752d72a1646df8105bf31e5bbb107/sftl---meldeskjema-kap-33-betongproduksjon.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "meldeskjema kap. 33 – betongverk"
+  },
+  {
+   "handling_id": "a7979482-b8ad-4758-aac1-f0792336a6a5",
+   "navn": "Meldeskjema kapittel - 29 - mekanisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-29---mekanisk-overflatebehandling.doc",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "meldeskjema kapittel - 29 - mekanisk overflatebehandling"
+  },
+  {
+   "handling_id": "4ac7fbc0-b654-47c6-80ed-d66472b13d39",
+   "navn": "Meldeskjema – kap. 33 – betong - bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-bok.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema – kap. 33 – betong"
+  },
+  {
+   "handling_id": "d1dbc5a1-9f54-4466-9d90-e1f719a3d014",
+   "navn": "Meldeskjema – kap. 33 – betong - nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-nyn.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "meldeskjema – kap. 33 – betong"
+  },
+  {
+   "handling_id": "08ba95a0-4a84-4c56-9f5a-9b9f8e265b00",
+   "navn": "Melding etter forurensningsforskriften kapittel 24",
+   "url": "https://www.statsforvalteren.no/contentassets/71acbfae3e40443591593c912a60db7c/meldeskjema-kapittel-24.pdf",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "melding etter forurensningsforskriften kapittel 24"
+  },
+  {
+   "handling_id": "f8354dc9-8e30-48e2-9146-bd1537cf0e7d",
+   "navn": "Melding etter forurensningsforskriften kapittel 27",
+   "url": "https://www.statsforvalteren.no/contentassets/bd147224e7e64541a6b344503122470e/meldeskjema-kapittel-27---statsforvalteren-i-nordland.pdf",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "melding etter forurensningsforskriften kapittel 27"
+  },
+  {
+   "handling_id": "aa8805a7-f2ba-4c25-bb1b-991429db1285",
+   "navn": "Melding etter forurensningsforskriften kapittel 30",
+   "url": "https://www.statsforvalteren.no/contentassets/0db347e91dd84bb8ae84b4280e8587f0/meldeskjema-kapittel-30.pdf",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "melding etter forurensningsforskriften kapittel 30"
+  },
+  {
+   "handling_id": "c9eaebba-4992-4635-9c67-d9eb9ddc2751",
+   "navn": "Melding etter forurensningsforskriften kapittel 33",
+   "url": "https://www.statsforvalteren.no/contentassets/0f7943e213334814bd9290566c3b5545/meldeskjema-kapittel-33.pdf",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "melding etter forurensningsforskriften kapittel 33"
+  },
+  {
+   "handling_id": "5eae1665-5ab6-4977-a222-68ba7d965567",
+   "navn": "Melding etter kapittel 24, asfaltverk",
+   "url": "https://www.statsforvalteren.no/contentassets/ef93d95be711402d9f397a08e0c19a34/melding-etter-kapittel-24---asfaltverk.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding etter kapittel 24, asfaltverk"
+  },
+  {
+   "handling_id": "5b04a530-40af-4bba-9ea5-8f7f17acd957",
+   "navn": "Melding etter kapittel 26, fiskeforedlingsbedrifter",
+   "url": "https://www.statsforvalteren.no/contentassets/64b10add6aae4d889e4f2eb0c13a8939/melding-etter-kapittel-26---fiskeforedlingsbedrifter.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding etter kapittel 26, fiskeforedlingsbedrifter"
+  },
+  {
+   "handling_id": "a01aacfd-b474-4068-8ca4-ffa8153890a5",
+   "navn": "Melding etter kapittel 27, forbrenning av rene brensler",
+   "url": "https://www.statsforvalteren.no/contentassets/b15a41d08158446e8ad7915daec4f592/melding-etter-kapittel-27-forbrenning-av-rene-brensler_.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding etter kapittel 27, forbrenning av rene brensler"
+  },
+  {
+   "handling_id": "988473c8-1ec2-4549-9037-966bb2562712",
+   "navn": "Melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/contentassets/bb0c5d0235fb4388b912c2bfb17bf88f/melding-etter-kapittel-28---kjemisk-og-elektrolytisk-overflatebehandling.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling"
+  },
+  {
+   "handling_id": "2d5b6eba-6783-4bd2-a8af-e2059f1f040f",
+   "navn": "Melding etter kapittel 29, mekanisk overflatebehandling inkludert skipsverft",
+   "url": "https://www.statsforvalteren.no/contentassets/8b26e6aff0724c7ebbe8346923515258/melding-etter-kapittel-29---mekanisk-overflatebehandling-inkludert-skipsverft.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding etter kapittel 29, mekanisk overflatebehandling inkludert skipsverft"
+  },
+  {
+   "handling_id": "3f612c36-1707-4e7c-b90b-df8d0590238b",
+   "navn": "Melding etter kapittel 30 - pukk, grus, sand & singel",
+   "url": "https://www.statsforvalteren.no/contentassets/12b981391c6b4a5ba8108565773ae726/melding-etter-kapittel-30---pukk-grus-sand-og-singel2.doc",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding etter kapittel 30 - pukk, grus, sand & singel"
+  },
+  {
+   "handling_id": "82b91b31-67a3-4498-b7ac-8dd5e9ce38b9",
+   "navn": "Melding etter kapittel 33 - fabrikkbetong, betongvarer og betongelementer",
+   "url": "https://www.statsforvalteren.no/contentassets/58da627df0384b288f836d5a656e2f42/melding-til-statsforvaltaren-om-verksemd-etter-forureiningsforskrifta-kapittel-33---nynorsk.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding etter kapittel 33 - fabrikkbetong, betongvarer og betongelementer"
+  },
+  {
+   "handling_id": "0d8d6ffc-3456-424e-b28a-edaa0d6a8410",
+   "navn": "Melding frå bedrift/organisasjon til Statsforvaltaren",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/melding-fra-bedriftorganisasjon-til-statsforvalteren/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding frå bedrift/organisasjon til statsforvaltaren"
+  },
+  {
+   "handling_id": "01c84bc7-050f-48e8-9419-795cf7d609e3",
+   "navn": "Melding frå bedrift/organisasjon til Statsforvaltaren",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/melding-fra-bedriftorganisasjon-til-statsforvalteren/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "melding frå bedrift/organisasjon til statsforvaltaren"
+  },
+  {
+   "handling_id": "d35a1653-82cc-4973-a08a-edfcb46139d3",
+   "navn": "Melding frå privatperson til Statsforvaltaren",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/melding-fra-privatperson-til-statsforvalteren2/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding frå privatperson til statsforvaltaren"
+  },
+  {
+   "handling_id": "8d0842e4-9b5e-416f-a02f-6bef96c4043f",
+   "navn": "Melding frå privatperson til Statsforvaltaren",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/melding-fra-privatperson-til-statsforvalteren2/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "melding frå privatperson til statsforvaltaren"
+  },
+  {
+   "handling_id": "b9e363c4-6f43-43b6-b620-d3d4b21e3f7a",
+   "navn": "Melding om behov for representant/verge for enslige mindreårige flyktninger",
+   "url": "https://www.statsforvalteren.no/contentassets/e2732d89ce69492b9728ecce51ac8d53/melding-om-behov-for-representant-skjema.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding om behov for representant/verge for enslige mindreårige flyktninger"
+  },
+  {
+   "handling_id": "63e921a6-c482-4765-ab96-372db68cbd94",
+   "navn": "Melding om eigengodkjent arealplan",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-more-og-romsdal/dokument-fmmr/miljo-og-klima/skjema/planmelding_endeleg_9p17j.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding om eigengodkjent arealplan"
+  },
+  {
+   "handling_id": "667832f3-71a0-44fc-9c2a-b12b1f9f5883",
+   "navn": "Melding om reindrift",
+   "url": "http://www.reindrift.no/index.gan?id=518&subid=0",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "melding om reindrift"
+  },
+  {
+   "handling_id": "1ace7732-5996-4e79-ba94-7e220b5a1685",
+   "navn": "Melding til verjemålsavdelinga hos Statsforvaltaren",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/melding-til-statsforvalteren-vergemal/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "melding til verjemålsavdelinga hos statsforvaltaren"
+  },
+  {
+   "handling_id": "522719bf-0308-4891-8c0f-8e6586f98b30",
+   "navn": "Melding til verjemålsavdelinga hos Statsforvaltaren",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/melding-til-statsforvalteren-vergemal/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "melding til verjemålsavdelinga hos statsforvaltaren"
+  },
+  {
+   "handling_id": "9aeee732-072a-45cd-a302-4f17f4265e3c",
+   "navn": "Melding, forurensningsforskriften kap. 24 - asfaltverk",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-24---asfaltverk/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "melding, forurensningsforskriften kap. 24 - asfaltverk"
+  },
+  {
+   "handling_id": "4709fc6f-6ae8-43eb-93f4-39c92f312b88",
+   "navn": "Melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 MW",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-27---forbrenning-av-rene-brensler/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 mw"
+  },
+  {
+   "handling_id": "87ca05f0-5891-4cd9-857f-73ba727d9300",
+   "navn": "Melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-28---kjemiskelektrolytisk-overflatebehandling/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling"
+  },
+  {
+   "handling_id": "93312ae0-b77f-4134-b5b8-0672a91f7ac3",
+   "navn": "Melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-29---mekanisk-overflatebehandling-og-vedlikehold-av-metallkonstruksjoner/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner"
+  },
+  {
+   "handling_id": "175f4fc2-6132-48ef-8031-a490601d9bbf",
+   "navn": "Melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-30---produksjon-av-pukk-grus-sand-og-singel/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel"
+  },
+  {
+   "handling_id": "71be4987-29e4-4853-bec1-da1991c5fbac",
+   "navn": "Melding, forurensningsforskriften kap. 33 - Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/melding-etter-forurensningsforskriften-kap.-33---forurensning-fra-produksjon-av-fabrikkbetong-betongvarer-og-betongelementer",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "melding, forurensningsforskriften kap. 33 - forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer"
+  },
+  {
+   "handling_id": "162bc0dc-ec30-4ce0-a5e0-87dd5016ffca",
+   "navn": "Mobbing eller dårleg skulemiljø (skjema for føresette og born som har eID)",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/melde-fra-om-darlig-skolemiljo-eller-mobbing/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "mobbing eller dårleg skulemiljø (skjema for føresette og born som har eid)"
+  },
+  {
+   "handling_id": "b6ec9669-0450-4c8a-a307-93efd67a4cf3",
+   "navn": "Mobbing eller dårleg skulemiljø (skjema for føresette og born som har eID)",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/melde-fra-om-darlig-skolemiljo-eller-mobbing/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "mobbing eller dårleg skulemiljø (skjema for føresette og born som har eid)"
+  },
+  {
+   "handling_id": "696128de-20b5-4426-8515-062b57505c7b",
+   "navn": "Mobbing eller dårleg skulemiljø - (skjema for born utan eID)",
+   "url": "https://www.statsforvalteren.no/nn/portal/Barnehage-og-opplaring/retten-til-eit-trygt-og-godt-skulemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "mobbing eller dårleg skulemiljø - (skjema for born utan eid)"
+  },
+  {
+   "handling_id": "d661f146-a140-491f-be14-6dd6529aefcd",
+   "navn": "Mobbing eller dårleg skulemiljø - (skjema for born utan eID)",
+   "url": "https://www.statsforvalteren.no/nn/portal/Barnehage-og-opplaring/retten-til-eit-trygt-og-godt-skulemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "mobbing eller dårleg skulemiljø - (skjema for born utan eid)"
+  },
+  {
+   "handling_id": "cd8b0271-48e3-41d5-a8f9-65c2c1da769c",
+   "navn": "Mobbing eller dårlig skolemiljø - (skjema for barn uten eID)",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barnehage-og-opplaring/retten-til-et-trygt-og-godt-skolemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "mobbing eller dårlig skolemiljø - (skjema for barn uten eid)"
+  },
+  {
+   "handling_id": "3c9c49d5-c6f7-4af8-9aad-7f38bdd53f08",
+   "navn": "Mobbing eller dårlig skolemiljø - (skjema for barn uten eID)",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barnehage-og-opplaring/retten-til-et-trygt-og-godt-skolemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "mobbing eller dårlig skolemiljø - (skjema for barn uten eid)"
+  },
+  {
+   "handling_id": "54333f40-0fae-4186-8537-1265601555c4",
+   "navn": "Mobbing eller dårlig skolemiljø - (skjema for barn uten eID)",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barnehage-og-opplaring/retten-til-et-trygt-og-godt-skolemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "mobbing eller dårlig skolemiljø - (skjema for barn uten eid)"
+  },
+  {
+   "handling_id": "c0b7c41f-3455-4593-8f24-28f551744182",
+   "navn": "Mobbing eller dårlig skolemiljø - (skjema for barn uten eID)",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barnehage-og-opplaring/retten-til-et-trygt-og-godt-skolemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "mobbing eller dårlig skolemiljø - (skjema for barn uten eid)"
+  },
+  {
+   "handling_id": "f6e32a82-642b-401f-a867-65efb752fcb2",
+   "navn": "Mobbing eller dårlig skolemiljø - (skjema for barn uten eID)",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barnehage-og-opplaring/retten-til-et-trygt-og-godt-skolemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "mobbing eller dårlig skolemiljø - (skjema for barn uten eid)"
+  },
+  {
+   "handling_id": "d7da1fe0-ca9d-4eda-975b-0981799226f9",
+   "navn": "Mobbing eller dårlig skolemiljø - (skjema for barn uten eID)",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barnehage-og-opplaring/retten-til-et-trygt-og-godt-skolemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mobbing eller dårlig skolemiljø - (skjema for barn uten eid)"
+  },
+  {
+   "handling_id": "0bd82de9-7b6b-4299-bce2-90d9b8a4259a",
+   "navn": "Mobbing eller dårlig skolemiljø - (skjema for barn uten eID)",
+   "url": "https://www.statsforvalteren.no/nb/portal/Barnehage-og-opplaring/retten-til-et-trygt-og-godt-skolemiljo/skjema/melde-fra-om-utrygt-skolemiljo-eller-mobbing/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "mobbing eller dårlig skolemiljø - (skjema for barn uten eid)"
+  },
+  {
+   "handling_id": "37323640-89c6-48c0-94fa-f2872919d041",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "b298a393-fa10-403e-afa1-edf6bdefa041",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "b1c8e62f-1df8-4585-95f6-d1ad3f092c68",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "baee539a-8908-45b7-9f4a-5400323b1d98",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "b74bd39d-4f77-4aaa-ae8e-ed874ea75d29",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "2fef4911-9888-4cb7-83b8-3ae12bb5bb78",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "71e1e18f-24bf-401d-b616-e7b7948033ae",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "88ef23da-2a2c-4633-a245-27bf480eedce",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "481cc026-c98d-4fa7-9934-6ed3f103496e",
+   "navn": "Motorferdsel i verneområde - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/motorferdsel-i-verneomrade---soknad",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "motorferdsel i verneområde - søknad"
+  },
+  {
+   "handling_id": "ce6d838c-a826-4a2d-9447-1385a6c8f544",
+   "navn": "Mottak og mellomlagring av brukt asfalt og/eller betongrestar – nynorsk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/mottak_mellomlagring_des2024/2024-informasjonsbehov-mellomlagring-av-betong-og-asfaltmasse-nyn.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mottak og mellomlagring av brukt asfalt og/eller betongrestar"
+  },
+  {
+   "handling_id": "b573661e-e80a-4566-9541-76eca374436c",
+   "navn": "Mottak og mellomlagring av brukt asfalt og/eller betongrester – bokmål",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/mottak_mellomlagring_des2024/2024-informasjonsbehov-mellomlagring-av-betong-og-asfaltmasse-bok.docx",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "mottak og mellomlagring av brukt asfalt og/eller betongrester"
+  },
+  {
+   "handling_id": "2187c82d-aefa-48dd-bd3a-b3a560b46986",
+   "navn": "Mudring , dumping og utfylling",
+   "url": "https://www.statsforvalteren.no/contentassets/43e626d358e6416691dfdc9fba231b55/soknadsskjema-mudring-dumping-utfylling---statsforvalteren-i-trondelag-23.03.21.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "mudring , dumping og utfylling"
+  },
+  {
+   "handling_id": "fb879d1d-a220-471a-a792-b421d76467d5",
+   "navn": "Mudring og dumping av masser i sjø",
+   "url": "https://www.statsforvalteren.no/contentassets/8a354ee7463b423b8ef18e4d3c5b291f/soknadsskjema-mudring-dumping-og-utfylling-av-masser-2022.docx",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "mudring og dumping av masser i sjø"
+  },
+  {
+   "handling_id": "6efa411d-7616-4c1a-a941-90ecf7c7eebf",
+   "navn": "Mudring, dumping og utfylling - søknadsskjema",
+   "url": "https://www.statsforvalteren.no/contentassets/a1d92f5f96f849fc8a363d00f2f0661c/soknadsskjema-mdu-sfnordland_v3_4_081024.docx",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "mudring, dumping og utfylling - søknadsskjema"
+  },
+  {
+   "handling_id": "492e24ae-3a7c-4cda-8051-579051efd869",
+   "navn": "Mudring, dumping og utfylling i sjø",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/sf-nye-skjema/soknadsskjema-tiltak-i-sjo-statsforvalteren-i-oslo-og-viken-word.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "mudring, dumping og utfylling i sjø"
+  },
+  {
+   "handling_id": "ae543461-ea36-4708-8dc1-0f8acde962ad",
+   "navn": "Opplæring til barn og unge som søker opphold i Norge",
+   "url": "https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/midler-kommuner/opplaring-til-barn-og-unge-som-soker-opphold-i-norge/",
+   "aktor_id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+   "klynge_id": "opplæring til barn og unge som søker opphold i norge"
+  },
+  {
+   "handling_id": "f5c7ac38-e241-463f-8f85-a32dd6fb4012",
+   "navn": "Oskespreiing",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/askespredning---soknad/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "oskespreiing"
+  },
+  {
+   "handling_id": "edfea7e5-7356-4567-b7c4-0e73cef3a764",
+   "navn": "Oskespreiing",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/askespredning---soknad/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "oskespreiing"
+  },
+  {
+   "handling_id": "57197686-28a8-46de-8076-675fb7279507",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "5b90ac59-24e1-4149-a00f-5122f09eb8e2",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "dea67b1f-ad4b-4d68-98ee-b610347125da",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "9893d5f6-e2a2-4105-9548-2e0eabfee958",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "59a6973c-0193-42ea-9f72-011e54cd8ff5",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "714381bc-2f8e-47bc-a2bd-cf04192f0dc2",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "b7eca1eb-1437-4766-b5e4-945887048c2a",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "3ecb202d-a258-4f2f-80e6-2fd9c1a4afc7",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "2bd9820a-ff7f-4ff7-8e46-e19d0b40254e",
+   "navn": "Pasientreise – oversendelse av klage",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/pasientreise--oversendelse-av-klage/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "pasientreise – oversendelse av klage"
+  },
+  {
+   "handling_id": "65c8579c-f6fe-44d1-b3f8-0de8e328854f",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "6e63b107-5d50-4c69-84a1-95420fa7be0f",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "7e2ea43f-3838-4235-b012-a8b09f87c719",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "7dcd2adb-f997-45ab-bd44-d7bff0d2f5eb",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "db0a4805-3f8e-4b50-b000-0461f6d907b1",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "5d0521ce-9620-4bdb-b556-e6cc43349bf9",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "d8b6aa50-cee5-4072-8f96-52bfcf13b0b7",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "95b33390-2b2d-4fe0-bb79-11cc009b1c69",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "4f871760-ab24-4794-ad2f-acfc3cb686b4",
+   "navn": "Petroleumslege og dykkerlege",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "petroleumslege og dykkerlege"
+  },
+  {
+   "handling_id": "f45174a2-52ae-4bc4-b3fb-1c09a9b2c833",
+   "navn": "Planting av fremmende treslag",
+   "url": "https://www.statsforvalteren.no/contentassets/ce22e8d969064b57a9b6e7dfb4d28aed/soknadsskjema-utsetting-av-fremmede-treslag-bokmal.pdf",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "planting av fremmende treslag"
+  },
+  {
+   "handling_id": "91d4304c-5eac-43ca-8c4f-14694e7a8c99",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "d53db8d9-167e-450d-bdb6-8a895940a6e1",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "4a1b1d43-4905-4bd3-b446-8b1f05dbecae",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "cb57332b-d6c1-4d21-b5af-4aa72d8a9bd5",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "b212ffbf-99c5-4d67-a3d7-77778f401734",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "96db842f-8853-433b-a1d8-772499460405",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "2e855423-d308-4c02-a865-88006ed29dd1",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "99378fbf-4e46-4ec1-9a75-4b1ecbe22ab8",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "eb3a61e4-c0c2-4252-ad85-fefa0d72d1f6",
+   "navn": "Politiske partier",
+   "url": "https://www.partiportalen.no/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "politiske partier"
+  },
+  {
+   "handling_id": "b702758c-8a17-40db-8c47-0e476191e196",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "5367ddca-c90b-4f23-ace7-1b19874194dd",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "7b349500-71fd-4cb9-b8d5-f0d8bad2f265",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "fd64335a-e3f3-4a81-9f7d-8e1f37237883",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "147dd681-c4da-47bc-b035-d7e987f62f27",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "1346ec13-6c52-4ec4-854f-b63ef5a37431",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "b6f6eda7-0fbb-44c4-846f-1d8a301c1e44",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "5316e995-5b6c-4069-861b-d2a002f56a84",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "79d1d1c4-bd0b-4724-bf14-6cc342e1e526",
+   "navn": "Prosjektskjønn",
+   "url": "https://prosjektskjonn.statsforvalteren.no/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "prosjektskjønn"
+  },
+  {
+   "handling_id": "85ddaf02-ab34-4795-9c2d-d5b3cbf6e7b2",
+   "navn": "Psykisk utviklingshemming",
+   "url": "https://www.statsforvalteren.no/nn/More-og-Romsdal/Helse-omsorg-og-sosialtenester/Tvang/h/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "psykisk utviklingshemming"
+  },
+  {
+   "handling_id": "d1aec884-95ef-4fc8-bc87-95f8408b340f",
+   "navn": "Rapporteringsskjema elvefangst",
+   "url": "http://www.miljødirektoratet.no/Global/dokumenter/tema/arter_og_naturtyper/Fangst%20av%20laks,%20sj%C3%B8aure%20og%20sj%C3%B8r%C3%B8ye%20med%20stong%20(elvefiske)_nynorsk.pdf",
+   "aktor_id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
+   "klynge_id": "rapporteringsskjema elvefangst"
+  },
+  {
+   "handling_id": "4028d182-2220-46e2-be8a-3178790565dd",
+   "navn": "Regionalt miljøtilskot",
+   "url": "https://www.altinn.no/skjemaoversikt/landbruksdirektoratet/soknad-om-regionalt-miljotilskudd/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "regionalt miljøtilskot"
+  },
+  {
+   "handling_id": "75f6c2e2-c28b-407f-aece-704573d321fc",
+   "navn": "Regionalt miljøtilskot",
+   "url": "https://www.altinn.no/skjemaoversikt/landbruksdirektoratet/soknad-om-regionalt-miljotilskudd/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "regionalt miljøtilskot"
+  },
+  {
+   "handling_id": "515b6e6d-4bfa-43c4-9969-8a37351792df",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "6999b583-4dc6-41e3-8c55-ad1279ec6d3b",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "ac751c29-ea79-466e-ba37-9d0798085cb2",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "aa7ee1f9-ffe7-42c1-9485-3b50c15dcc3b",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "528a70bd-5fbc-418c-8404-f41c2557b2a6",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "f2f77986-0de4-49ce-852c-ef7ff320de97",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "71fb2143-bbe3-41cb-ab52-3916ea2c95ee",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "bff0c5f9-06b3-4231-b64a-6c29c465ab7f",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "28745adf-40b8-4669-9b75-6f4670ce3f27",
+   "navn": "Reindrift, overføring av siidaandel",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/siidandel--melding-om-overforing/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "reindrift, overføring av siidaandel"
+  },
+  {
+   "handling_id": "87bb7101-032f-47b4-9ae5-5087e29a9386",
+   "navn": "Rentemidlar skogfond - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/rentemidler-skogfond---soknad/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "rentemidlar skogfond - søknad"
+  },
+  {
+   "handling_id": "89c39110-2951-40cc-8f51-95c5e269cd63",
+   "navn": "Rentemidlar skogfond - søknad",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/rentemidler-skogfond---soknad/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "rentemidlar skogfond - søknad"
+  },
+  {
+   "handling_id": "ec5dc917-37e4-4524-8b4f-df275b6f78cf",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nb/rettshjelpskalkulator/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "5eeb3a1a-6caa-4648-be73-550336380952",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nb/rettshjelpskalkulator/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "8416307c-82c3-422e-bf93-13c81777f94c",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nb/rettshjelpskalkulator/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "25d462a9-f6e0-4143-9266-a278106468f3",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nb/rettshjelpskalkulator/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "c0664252-f13e-4792-b197-6684f817be62",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nb/rettshjelpskalkulator/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "c5d7b5f4-2a4f-41e4-9290-38634c4d7273",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nb/rettshjelpskalkulator/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "8b45abc7-b26d-49bb-9cfb-fbd8eb7431d0",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nb/rettshjelpskalkulator/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "fa2515df-6806-465b-9833-ba77382ef1b1",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nn/rettshjelpskalkulator/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "8825afa7-ef0e-4c82-b68b-68bf00a6f0ab",
+   "navn": "Rettshjelpskalkulator",
+   "url": "https://www.rettsrad.no/nn/rettshjelpskalkulator/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "rettshjelpskalkulator"
+  },
+  {
+   "handling_id": "2c5568db-8b80-4162-ae08-b15a4cf032b1",
+   "navn": "Rettssikkerhet ved bruk av tvang og makt overfor enkelte personer med psykisk utviklingshemming",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/helse-omsorg-og-sosialtjenester/tvang/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "rettssikkerhet ved bruk av tvang og makt overfor enkelte personer med psykisk utviklingshemming"
+  },
+  {
+   "handling_id": "953b4fac-b553-4d7d-b4ea-f82070a1f940",
+   "navn": "Rovvilt, akutte førebyggjande tiltak mot rovviltskadar",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=21&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "rovvilt, akutte førebyggjande tiltak mot rovviltskadar"
+  },
+  {
+   "handling_id": "98957c45-ab30-4ffc-8bbd-9739f6dfd9ca",
+   "navn": "Rovvilt, akutte førebyggjande tiltak mot rovviltskadar",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=21&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "rovvilt, akutte førebyggjande tiltak mot rovviltskadar"
+  },
+  {
+   "handling_id": "3a6f0ad0-a7b7-41bf-a600-d546ed1ef50d",
+   "navn": "Rovvilt, erstatning for sau drepne av freda rovvilt",
+   "url": "https://soknadssenter.miljodirektoratet.no/ErstatningSauDreptAvFredetRovviltSkjema/Startside/Index?id=1",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "rovvilt, erstatning for sau drepne av freda rovvilt"
+  },
+  {
+   "handling_id": "e574d27f-e7f9-4d8b-b157-2cdec7473e69",
+   "navn": "Rovvilt, erstatning for sau drepne av freda rovvilt",
+   "url": "https://soknadssenter.miljodirektoratet.no/ErstatningSauDreptAvFredetRovviltSkjema/Startside/Index?id=1",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "rovvilt, erstatning for sau drepne av freda rovvilt"
+  },
+  {
+   "handling_id": "4897a818-6df4-40ab-b74a-a81ecea2f797",
+   "navn": "Rovvilt, førebyggjande tiltak mot rovviltskadar",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=2&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "rovvilt, førebyggjande tiltak mot rovviltskadar"
+  },
+  {
+   "handling_id": "1ae44b2a-8fe8-4ca5-ae7b-890369a34b0b",
+   "navn": "Rovvilt, førebyggjande tiltak mot rovviltskadar",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=2&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "rovvilt, førebyggjande tiltak mot rovviltskadar"
+  },
+  {
+   "handling_id": "9aff0766-8493-4804-ae37-192a7a26bacb",
+   "navn": "Rovvilt, konfliktdempande tiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=3&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "rovvilt, konfliktdempande tiltak"
+  },
+  {
+   "handling_id": "ecdcbc44-11bc-476d-9f6d-c425494405a1",
+   "navn": "Rovvilt, konfliktdempande tiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=3&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "rovvilt, konfliktdempande tiltak"
+  },
+  {
+   "handling_id": "47b18945-4940-40b9-8335-83b0b3dc4e37",
+   "navn": "Sensitive arter - Innmelding av behov",
+   "url": "https://www.statsforvalteren.no/nb/Trondelag/Miljo-og-klima/Naturmangfold/sensitive-arter/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "sensitive arter - innmelding av behov"
+  },
+  {
+   "handling_id": "46da88b1-7f65-45c3-9577-2516db90c9d9",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "c23653dd-2346-4470-a1e2-af014b200e19",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "976d997f-56c6-4a8c-ad7c-20ad491b0fa1",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "65dbe766-2589-4503-9b47-0ebfdf5835d7",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "e9a12cf7-9724-4377-88e9-a98abcc89144",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "deba2530-9d6d-4df9-a06a-ea6017a9c694",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "a7fd6c1d-6e4f-4f76-9593-3a5f2a114f7d",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nb/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "958c6bce-9f32-4ccc-9c5d-a8baf9434dd3",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nn/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "58cfa1ad-5e2f-4ab8-9db9-01ddf31ee40b",
+   "navn": "Separasjon og skilsmisse",
+   "url": "https://www.statsforvalteren.no/nn/portal/Folk-og-samfunn/separasjon-og-skilsmisse/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "separasjon og skilsmisse"
+  },
+  {
+   "handling_id": "c5c07ef5-5ecc-4bfa-b29d-30886bbeca6a",
+   "navn": "Separasjon og skilsmisse, kopi av løyve",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/separasjon-og-skilsmisse--kopi-av-bevilling",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "separasjon og skilsmisse, kopi av løyve"
+  },
+  {
+   "handling_id": "28946518-7d02-424f-b0a3-4175d4c8ca4b",
+   "navn": "Separasjon og skilsmisse, kopi av løyve",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/separasjon-og-skilsmisse--kopi-av-bevilling",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "separasjon og skilsmisse, kopi av løyve"
+  },
+  {
+   "handling_id": "04a1b7a9-4aca-4fdf-8a11-054aafbbb2e9",
+   "navn": "Sikkerhetserklæring - Beredskap",
+   "url": "https://skjema.no/SF/beredskap",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "sikkerhetserklæring - beredskap"
+  },
+  {
+   "handling_id": "378c9eaf-5c8a-4f0c-bca9-04bfe51289f6",
+   "navn": "Sjekkliste avfallssortering",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/sjekkliste-avfallssortering/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "sjekkliste avfallssortering"
+  },
+  {
+   "handling_id": "6f470d68-1abe-4f44-8ad2-4e16744ddc2a",
+   "navn": "Sjekkliste for vurdering av risiko og sårbarheit i saker etter plan- og bygningslova",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-more-og-romsdal/dokument-fmmr/samfunnstryggleik-og-beredskap/53.0.-foreb.-samf.tryggleik/2013.01.02.-fylkesmannen-i-more-og-romsdal.-sjekkliste-ros-v7.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "sjekkliste for vurdering av risiko og sårbarheit i saker etter plan- og bygningslova"
+  },
+  {
+   "handling_id": "71ad51cc-18ac-4a29-9252-abf409fdfcb1",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "e767905b-14e8-42ea-bdcf-72b6c94bee24",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "2cd46a4a-b52d-4f6b-b531-5205a5ad22a1",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "8a615557-6796-45b9-9230-6241aa588ced",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "d3a9e0f6-1cf0-4a7c-81e3-c436ce790a80",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "6d579da5-d5b9-4451-b9ef-bd59fc38942f",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "09dcef07-5a91-4bd8-8aa1-8be7d3cc0084",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "b31b1878-494e-4f2f-adc5-25e303906663",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "3ef9d4ad-4201-4b8b-beba-61e62b66eb0b",
+   "navn": "Sjølaksefiske",
+   "url": "https://sjolaksefiske.statsforvalteren.no/",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "sjølaksefiske"
+  },
+  {
+   "handling_id": "08b20fdb-6b6d-4207-b920-0af1e02f3b3c",
+   "navn": "Skjema for fullmakt",
+   "url": "https://www.statsforvalteren.no/contentassets/ee23ca80c3584279b6b8f47724aac0c4/skjema-for-fullmakt.docx",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "skjema for fullmakt"
+  },
+  {
+   "handling_id": "4128b000-95f3-409b-ade9-4e323df0b748",
+   "navn": "Snøskuterløyper",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/snoskuterloyper--soknad-om-forlenget-apning",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "snøskuterløyper"
+  },
+  {
+   "handling_id": "a57692e3-0e47-4179-b706-8760094075b1",
+   "navn": "Spreieareal for husdyrgjødsel",
+   "url": "https://www.statsforvalteren.no/nb/agder/Landbruk-og-mat/Jordbruk/Spreieareal-for-husdyrgjodsel/",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "spreieareal for husdyrgjødsel"
+  },
+  {
+   "handling_id": "36b76499-322e-46c2-b3ed-703e626cadda",
+   "navn": "Standpunktkarakter, oversending av klagar frå skulen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-standpunktkarakter/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "standpunktkarakter, oversending av klagar frå skulen"
+  },
+  {
+   "handling_id": "690c2ce4-bcf1-4084-bb5d-4289b6d25101",
+   "navn": "Standpunktkarakter, oversending av klagar frå skulen",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/klage-pa-standpunktkarakter/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "standpunktkarakter, oversending av klagar frå skulen"
+  },
+  {
+   "handling_id": "5c93e78f-21f5-44ce-99f6-f6ece9d4286e",
+   "navn": "Stimuleringsmidlar til utviklingsprosjekt - barnevern - rapportering",
+   "url": "https://info.altinn.no/nn/skjemaoversikt/statsforvaltaren/stimuleringsmidlar-til-utviklingsprosjekt---barnevern---rapportering/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "stimuleringsmidlar til utviklingsprosjekt - barnevern - rapportering"
+  },
+  {
+   "handling_id": "ef635400-a2bb-4763-8c2d-0e840fca4b74",
+   "navn": "Stimuleringsmidlar til utviklingsprosjekt - barnevern - rapportering",
+   "url": "https://info.altinn.no/nn/skjemaoversikt/statsforvaltaren/stimuleringsmidlar-til-utviklingsprosjekt---barnevern---rapportering/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "stimuleringsmidlar til utviklingsprosjekt - barnevern - rapportering"
+  },
+  {
+   "handling_id": "0fc76cd0-8251-479c-b857-b86dc107aad6",
+   "navn": "Søknad om askespredning (papirskjema)",
+   "url": "https://www.statsforvalteren.no/contentassets/4e04f6e78e3d491faa4d8b5125fbe3a8/soknad-om-askespredning-etter-min-dod.pdf",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "søknad om askespredning"
+  },
+  {
+   "handling_id": "26f44f77-09be-45fe-a4f7-8b23c78aaef3",
+   "navn": "Søknad om askespredning (papirskjema)",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/folk-og-samfunn/askespredning/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "søknad om askespredning"
+  },
+  {
+   "handling_id": "9b6bbb7f-d5cb-446d-8a21-9ca96cf21c34",
+   "navn": "Søknad om askespredning pårørende (papirskjema)",
+   "url": "https://www.statsforvalteren.no/contentassets/00a17a92ff044ed5baacf6fa76daff6c/soknad-om-askespredning-fra-parorende.pdf",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "søknad om askespredning pårørende"
+  },
+  {
+   "handling_id": "c76664a0-4db1-4b06-af6c-a69d00b7c5b1",
+   "navn": "Søknad om mottak av jord og steinmasser som ikke er forurenset",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/soknadskjema-for-mottak-av-jord--og-steinmasser-som-ikke-er-forurenset/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "søknad om mottak av jord og steinmasser som ikke er forurenset"
+  },
+  {
+   "handling_id": "130b5715-3f83-4336-9007-0aad71fde165",
+   "navn": "Søknad om utsetting av utenlandske treslag til skogbruksformål",
+   "url": "https://www.statsforvalteren.no/contentassets/48a1b81e73234c71a36a95f8bb6c54e8/oppdatert-soknadsskjema-utenlandske-treslag.pdf",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "søknad om utsetting av utenlandske treslag til skogbruksformål"
+  },
+  {
+   "handling_id": "3c493286-9093-4fda-8d55-89b564af3b7b",
+   "navn": "Søknad om utslippstillatelse",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/soknadsskjema-utslippstillatelse-fmtl.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "søknad om utslippstillatelse"
+  },
+  {
+   "handling_id": "3380f849-078c-48a9-ae1b-fdd9eeebd2eb",
+   "navn": "Søknadsskjema for avfall",
+   "url": "https://www.statsforvalteren.no/contentassets/cd8df79cd3ec49f2abbab5ccd85d34cf/soknadsskjema-for-avfallsanlegg.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema for avfall"
+  },
+  {
+   "handling_id": "070e5568-0131-4c3a-aca2-cc0c04ddf5a3",
+   "navn": "Søknadsskjema for avfall (vedlegg)",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-more-og-romsdal/dokument-fmmr/miljo-og-klima/skjema/vedlegg-til-soknadsskjema-for-avfallsanlegg.xlsx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema for avfall"
+  },
+  {
+   "handling_id": "493af902-f7b9-41c4-b608-84a8ecde035e",
+   "navn": "Søknadsskjema for slambehandling (bokmål)",
+   "url": "https://www.statsforvalteren.no/contentassets/082f6c83f29c49ceb353c820e05450b8/soknadsskjema-slambehandling---bokmal2.doc",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema for slambehandling"
+  },
+  {
+   "handling_id": "4a6f5efb-6e92-4ad9-8a0a-70102cc4a3ea",
+   "navn": "Søknadsskjema for slambehandling (nynorsk)",
+   "url": "https://www.statsforvalteren.no/contentassets/c0734df92fbd4ce0be3aea72062f6e1a/soknadsskjema-slambehandling---nynorsk.doc",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema for slambehandling"
+  },
+  {
+   "handling_id": "8b9dfe21-b6ce-4e4b-819c-08ed49b19b3a",
+   "navn": "Søknadsskjema utsleppsløyve (nynorsk)",
+   "url": "https://www.statsforvalteren.no/contentassets/94d0e6bf77f54c968a2e380dab9fb0f8/soknadsskjema-utsleppsloyve---nynorsk.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema utsleppsløyve"
+  },
+  {
+   "handling_id": "829f4a12-9a24-40c9-832f-1e9ce4c57c9f",
+   "navn": "Søknadsskjema utslippstillatelse (bokmål)",
+   "url": "https://www.statsforvalteren.no/contentassets/585f7aed91024b96b7fb8de18e38f286/soknadsskjema-utslippstillatelse---bokmal.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema utslippstillatelse"
+  },
+  {
+   "handling_id": "ffe29531-4f4d-4c4f-a69b-ec812b5b5a6e",
+   "navn": "Søknadsskjema, mudring, dumping og utfylling (bokmål)",
+   "url": "https://www.statsforvalteren.no/contentassets/ab4b42f4105c46a0959820bb1facd2ad/soknadsskjema_mudring_dumping_utfylling_bokmal.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema, mudring, dumping og utfylling"
+  },
+  {
+   "handling_id": "c4e8eb7f-33a7-486d-9f56-310cc37d8cbf",
+   "navn": "Søknadsskjema, mudring, dumping og utfylling (nynorsk)",
+   "url": "https://www.statsforvalteren.no/contentassets/6b2fa44da97840cea0dd6e3fbf79f99e/soknadsskjema_mudring_dumping_utfylling_nynorsk.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema, mudring, dumping og utfylling"
+  },
+  {
+   "handling_id": "774d4cb6-a59b-432e-8692-1faa2747044f",
+   "navn": "Søknadsskjema, returasfalt og/eller betong",
+   "url": "https://www.statsforvalteren.no/contentassets/1d77af133642414a8d26069a28137333/soknadsskjema-brukt-asfalt--brukt-betong.doc",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "søknadsskjema, returasfalt og/eller betong"
+  },
+  {
+   "handling_id": "7ccaf5aa-0c7f-47ff-8081-c3f536b32772",
+   "navn": "Tilskot til avløysing ved sjukdom og fødsel m.m. (NN)",
+   "url": "https://www.landbruksdirektoratet.no/no/produksjon-og-marked/velferdsordninger/avlosning-ved-sykdom/skjema/_attachment/68031?_ts=16122f6c488&download=true",
+   "aktor_id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
+   "klynge_id": "tilskot til avløysing ved sjukdom og fødsel m.m."
+  },
+  {
+   "handling_id": "cda43331-9120-4270-ad2e-26c765101bf8",
+   "navn": "Tilskot til drift av beitelag (organisert beitebruk)",
+   "url": "https://www.altinn.no/no/Skjema-og-tjenester/Etater/Statens-landbruksforvaltning/Soknad-om-tilskott-til-organisert-beitebruk/",
+   "aktor_id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
+   "klynge_id": "tilskot til drift av beitelag (organisert beitebruk)"
+  },
+  {
+   "handling_id": "44e81e1f-be68-4c2a-bf90-8f4ae2a706e6",
+   "navn": "Tilskot til naturforvaltningstiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/",
+   "aktor_id": "6a51c086-9d8e-42f3-843a-8c1414547a5d",
+   "klynge_id": "tilskot til naturforvaltningstiltak"
+  },
+  {
+   "handling_id": "73bab3f7-76a3-44d0-a325-9db0e7c39c1a",
+   "navn": "Tilskot til tiltak for å ta vare på naturen",
+   "url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "tilskot til tiltak for å ta vare på naturen"
+  },
+  {
+   "handling_id": "9e59bf76-5241-42e1-95a8-4f51ba93fd25",
+   "navn": "Tilskot til tiltak for å ta vare på naturen",
+   "url": "https://soknadssenter.miljodirektoratet.no/NaturForvaltningSkjema/Startside/Index?id=89",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "tilskot til tiltak for å ta vare på naturen"
+  },
+  {
+   "handling_id": "bcf13602-c997-4d2d-84a7-5ed5167b272f",
+   "navn": "Tilskot ved produksjonssvikt",
+   "url": "https://www.landbruksdirektoratet.no/nb/jordbruk/ordninger-for-jordbruk/tilskudd-ved-produksjonssvikt",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "tilskot ved produksjonssvikt"
+  },
+  {
+   "handling_id": "e2a5c6ae-0607-472c-9b0f-76dda5b708b9",
+   "navn": "Tilskot ved produksjonssvikt",
+   "url": "https://www.landbruksdirektoratet.no/nb/jordbruk/ordninger-for-jordbruk/tilskudd-ved-produksjonssvikt",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "tilskot ved produksjonssvikt"
+  },
+  {
+   "handling_id": "204bc03e-f8b8-4da5-b6d8-53b5884e8e48",
+   "navn": "Tilskotsordningar på landbruksområdet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/tilskuddsmidler-i-landbruket/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "tilskotsordningar på landbruksområdet"
+  },
+  {
+   "handling_id": "74034c9b-4061-483d-abb5-853d2f1b6dee",
+   "navn": "Tilskotsordningar på landbruksområdet",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/tilskuddsmidler-i-landbruket/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "tilskotsordningar på landbruksområdet"
+  },
+  {
+   "handling_id": "c991de7b-b7f5-4588-8884-b24b1d85aec4",
+   "navn": "Tilskudd til avløsning ved sykdom og fødsel m.m. (BM)",
+   "url": "https://www.landbruksdirektoratet.no/no/produksjon-og-marked/velferdsordninger/avlosning-ved-sykdom/skjema/_attachment/68030?_ts=16122f66ab0&download=true",
+   "aktor_id": "0cf848ea-9fb8-413a-ad73-95e6d28ca109",
+   "klynge_id": "tilskudd til avløsning ved sykdom og fødsel m.m."
+  },
+  {
+   "handling_id": "e518a220-4031-44f6-9961-bd7674ab3d60",
+   "navn": "Trus- og livssynssamfunn",
+   "url": "https://truoglivssyn.statsforvalteren.no/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "trus- og livssynssamfunn"
+  },
+  {
+   "handling_id": "1b07cc80-8725-49fd-af56-4bbccbea9b02",
+   "navn": "Trus- og livssynssamfunn",
+   "url": "https://truoglivssyn.statsforvalteren.no/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "trus- og livssynssamfunn"
+  },
+  {
+   "handling_id": "b3430d9f-c829-48c6-94d7-b66ed85bcb29",
+   "navn": "Tvang kapittel 9: Signeringsprotokoll veiledning og trening",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/helse-og-omsorg/signeringsprotokoll-veiledning-og-trening-hol-kap.-9.docx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "tvang kapittel 9: signeringsprotokoll veiledning og trening"
+  },
+  {
+   "handling_id": "3ea8df52-d2b5-4987-adca-5e1adb010248",
+   "navn": "Tvang kapittel 9: skjema for deltakelse, veiledning og opptrening",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/helse-og-omsorg/skjema-for-deltakelse-veiledning--og-opptrening-hol-kapittel-9.xlsx",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "tvang kapittel 9: skjema for deltakelse, veiledning og opptrening"
+  },
+  {
+   "handling_id": "bbb10d88-b7ba-466d-b3f5-7e3117a788df",
+   "navn": "Utfylling i sjø",
+   "url": "https://www.statsforvalteren.no/contentassets/4afdc5c52682451ba17a3e39ab65ea4a/soknadsskjema-mudring-dumping-og-utfylling-av-masser-2022.docx",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "utfylling i sjø"
+  },
+  {
+   "handling_id": "ce0b01c0-c35b-4f63-b9f5-b3ea0d39485a",
+   "navn": "Utgreiings- og tilretteleggingstiltak",
+   "url": "https://fmsffmedocvwr.fylkesmannen.no/eDocument.Viewer/Fylkesmannen/bruker?retur=/eDocument.Viewer/Fylkesmannen/utrednings_og_tilretteleggingsmidler&shortname=utrednings_og_tilretteleggingsmidler",
+   "aktor_id": "8d5a8693-fb12-4094-9f93-53ca131b8202",
+   "klynge_id": "utgreiings- og tilretteleggingstiltak"
+  },
+  {
+   "handling_id": "e34db05f-3a68-49fd-8f95-436b5823feaf",
+   "navn": "Vassdrag",
+   "url": "https://www.statsforvalteren.no/contentassets/4f5b7eb8960d4948b21f5254f64cb417/soknadsskjema-fysiske-tiltak-i-vassdrag-versjon-20210531.docx",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "vassdrag"
+  },
+  {
+   "handling_id": "1ffb0f99-0cf1-441c-b8a4-f7a4ff81f0a2",
+   "navn": "Vassmiljø, kalking og anadrome laksefisk",
+   "url": "https://soknadssenter.miljodirektoratet.no/VannmiljoSkjema/Startside/Index?id=88",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "vassmiljø, kalking og anadrome laksefisk"
+  },
+  {
+   "handling_id": "943a630c-1088-4043-8611-176348a4c5dc",
+   "navn": "Vassmiljø, kalking og anadrome laksefisk",
+   "url": "https://soknadssenter.miljodirektoratet.no/VannmiljoSkjema/Startside/Index?id=88",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "vassmiljø, kalking og anadrome laksefisk"
+  },
+  {
+   "handling_id": "ef563ac1-82f5-423d-b101-721fc8151cbd",
+   "navn": "Vedtak om helsehjelp som pasienten motset seg",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/vedtak-om-somatisk-helsehjelp---pasient--og-brukerrettighetsloven-kapittel-4a2/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "vedtak om helsehjelp som pasienten motset seg"
+  },
+  {
+   "handling_id": "96343eae-e4a5-4b11-b63f-9b4f092d3604",
+   "navn": "Vedtak om helsehjelp som pasienten motset seg",
+   "url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/vedtak-om-somatisk-helsehjelp---pasient--og-brukerrettighetsloven-kapittel-4a2/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "vedtak om helsehjelp som pasienten motset seg"
+  },
+  {
+   "handling_id": "d473d7cd-a931-46ec-90f9-c45388c400c7",
+   "navn": "Vergemålsskjemaer",
+   "url": "https://www.vergemal.no/skjema",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "vergemålsskjemaer"
+  },
+  {
+   "handling_id": "b88469a4-77c8-46f2-89bc-c40a793f9fe4",
+   "navn": "Verjeerklæring",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/vergeerklaring/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjeerklæring"
+  },
+  {
+   "handling_id": "0557d61f-cf8e-438d-8e6e-b4d7298c4a36",
+   "navn": "Verjeerklæring",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/vergeerklaring/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjeerklæring"
+  },
+  {
+   "handling_id": "604c7e5e-6dfd-4555-8d66-8494a4deb21d",
+   "navn": "Verjegodtgjering",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/soknad-om-vergegodtgjorelse/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjegodtgjering"
+  },
+  {
+   "handling_id": "d44985fe-adbc-4a1c-8065-6a86cfcb1551",
+   "navn": "Verjegodtgjering",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/soknad-om-vergegodtgjorelse/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjegodtgjering"
+  },
+  {
+   "handling_id": "8aa090db-3550-48b6-953e-8dc0621df950",
+   "navn": "Verjegodtgjersle via DFØ-portalen",
+   "url": "https://dfo.no/kundesider/reiseregning/reiseregning-for-honorarmottakere",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjegodtgjersle via dfø-portalen"
+  },
+  {
+   "handling_id": "1e2436fc-dce5-4f93-84db-de8312bc15b0",
+   "navn": "Verjegodtgjersle via DFØ-portalen",
+   "url": "https://dfo.no/kundesider/reiseregning/reiseregning-for-honorarmottakere",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjegodtgjersle via dfø-portalen"
+  },
+  {
+   "handling_id": "9efa07b8-e2c7-4112-a30c-228623b9704c",
+   "navn": "Verjemål for mindreårig person",
+   "url": "https://d71tvbqpkyamo.cloudfront.net/2-Beslutningsst%C3%B8tte/Vergem%C3%A5l/Skjema/Bokm%C3%A5l/GA-8044BMeldeskjemavergeformindrearig271113.pdf",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjemål for mindreårig person"
+  },
+  {
+   "handling_id": "c92b8e76-1575-4340-8370-c8082fa57138",
+   "navn": "Verjemål for mindreårig person",
+   "url": "https://d71tvbqpkyamo.cloudfront.net/2-Beslutningsst%C3%B8tte/Vergem%C3%A5l/Skjema/Bokm%C3%A5l/GA-8044BMeldeskjemavergeformindrearig271113.pdf",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjemål for mindreårig person"
+  },
+  {
+   "handling_id": "a12602dd-e9fd-47a0-a82e-44ec2642c355",
+   "navn": "Verjemål, bli fast verje eller representant for eninsleg mindreårig asylsøkjar",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/jeg-vil-bli-fast-verge-eller-representant/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjemål, bli fast verje eller representant for eninsleg mindreårig asylsøkjar"
+  },
+  {
+   "handling_id": "48a40df0-5de9-46be-a06e-3b5ebdb7b0c7",
+   "navn": "Verjemål, bli fast verje eller representant for eninsleg mindreårig asylsøkjar",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/jeg-vil-bli-fast-verge-eller-representant/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjemål, bli fast verje eller representant for eninsleg mindreårig asylsøkjar"
+  },
+  {
+   "handling_id": "e37850c1-f28c-4597-95b8-e524283d6cd4",
+   "navn": "Verjemål, samtykkeerklæring",
+   "url": "https://www.altinn.no/nn/skjemaoversikt/statens-sivilrettsforvaltning/samtykkeerklaring/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjemål, samtykkeerklæring"
+  },
+  {
+   "handling_id": "6914eefe-918f-4995-b5eb-34effc9e997a",
+   "navn": "Verjemål, samtykkeerklæring",
+   "url": "https://www.altinn.no/nn/skjemaoversikt/statens-sivilrettsforvaltning/samtykkeerklaring/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjemål, samtykkeerklæring"
+  },
+  {
+   "handling_id": "2a05d0b2-8f2a-4da4-a8a6-3245abb76b9a",
+   "navn": "Verjemål, statsforvaltarens godkjenning, samleskjema",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/soknad-om-statsforvalterens-godkjenning--samleskjema/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjemål, statsforvaltarens godkjenning, samleskjema"
+  },
+  {
+   "handling_id": "5dd24929-e0de-4198-adc9-222f2df92f57",
+   "navn": "Verjemål, statsforvaltarens godkjenning, samleskjema",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/soknad-om-statsforvalterens-godkjenning--samleskjema/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjemål, statsforvaltarens godkjenning, samleskjema"
+  },
+  {
+   "handling_id": "daf73296-5c4f-4f4f-b73e-b2d8cdfa50c4",
+   "navn": "Verjemål, søk om å få oppretta",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/soknad-om-vergemal/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjemål, søk om å få oppretta"
+  },
+  {
+   "handling_id": "e52e3801-ba27-4567-944b-a73a7636a295",
+   "navn": "Verjemål, søk om å få oppretta",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/soknad-om-vergemal/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjemål, søk om å få oppretta"
+  },
+  {
+   "handling_id": "dd3dcb55-5e7d-45f8-8d12-2014f779db2e",
+   "navn": "Verjemål, årleg verjerapport",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/vergerapport-arlig-og-avsluttende-erklaring-om-okonomiforvaltning/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "verjemål, årleg verjerapport"
+  },
+  {
+   "handling_id": "7865a53e-f186-4a1c-b8ce-4c00c6ce5846",
+   "navn": "Verjemål, årleg verjerapport",
+   "url": "https://info.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/vergerapport-arlig-og-avsluttende-erklaring-om-okonomiforvaltning/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "verjemål, årleg verjerapport"
+  },
+  {
+   "handling_id": "6a04b147-a54b-42b7-8589-ed9334b25a23",
+   "navn": "Vidareutdanning under skuleutvikling",
+   "url": "http://www.udir.no/kvalitet-og-kompetanse/etter-og-videreutdanning/",
+   "aktor_id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+   "klynge_id": "vidareutdanning under skuleutvikling"
+  },
+  {
+   "handling_id": "edb8f962-3f46-4302-9901-ba61f73c8921",
+   "navn": "Vidareutdanning under skuleutvikling",
+   "url": "http://www.udir.no/kvalitet-og-kompetanse/etter-og-videreutdanning/",
+   "aktor_id": "0f8f79ee-f1b0-47ae-8f4d-e17789986d06",
+   "klynge_id": "vidareutdanning under skuleutvikling"
+  },
+  {
+   "handling_id": "bcb4b1a9-6fdd-4f61-a65e-754abf6a6307",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "487df240-ea92-417c-a2b9-c3fbf8ee139a",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "21365dc2-b32c-451f-8909-8eab2ffdcd9d",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "68fe3cd9-8c56-44be-aaa1-d32e81fd500f",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "0d7d7322-d257-4c27-af43-88f4e56aa09b",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "0258e355-6530-4521-a595-68878f28bf67",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "169444b8-4639-49d1-9559-cd8ac13612c8",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "2b45f7e9-eaca-4f2d-81d1-22f1cde8a918",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "0bc98b7a-d8d2-4015-9416-c4c1e3e4d935",
+   "navn": "Vilttiltak",
+   "url": "https://soknadssenter.miljodirektoratet.no/Soknader/Info.aspx?id=4&soknadsaar=2016&Menyvalg=SOKNADSSENTER",
+   "aktor_id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
+   "klynge_id": "vilttiltak"
+  },
+  {
+   "handling_id": "30e3e1d4-c7a2-4cad-9429-0e640be42795",
+   "navn": "Årsrapport kasserte kjøretøy 2018 (Word)",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/forurensning/m-722-u--arsrapport-kasserte-koyretoy-2018.doc",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "årsrapport kasserte kjøretøy"
+  },
+  {
+   "handling_id": "f6a73fd3-4ff3-4e9d-9bf2-a7763c76a466",
+   "navn": "Årsrapport ordinært avfall (Word)",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/forurensning/m-712--u-arsrapport-ordinart-avfall.doc",
+   "aktor_id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
+   "klynge_id": "årsrapport ordinært avfall"
+  },
+  {
+   "handling_id": "84bb0088-4010-4e1d-9d4b-c23627f33cf9",
+   "navn": "Årsrapport til Statsforvaltaren for brukt asfalt og/eller brukt betong",
+   "url": "https://www.statsforvalteren.no/contentassets/69cb1029a94e439593d4541eca702280/2025-04-14-rapportskjema-brukt-asfalt-og-betong.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "årsrapport til statsforvaltaren for brukt asfalt og/eller brukt betong"
+  },
+  {
+   "handling_id": "f9cf2e96-f58a-44d0-977f-fa1bc3b24052",
+   "navn": "Årsrapport til Statsforvaltaren for kasserte køyretøy",
+   "url": "https://www.statsforvalteren.no/contentassets/16f561ee650a45b39f08df5c8c869ff4/2025-04-14---arsrapportskjema-kasserte-koyretoy.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "årsrapport til statsforvaltaren for kasserte køyretøy"
+  },
+  {
+   "handling_id": "32d91a64-9f04-4301-8b25-4429b9c4dca6",
+   "navn": "Årsrapport til Statsforvaltaren for ordinært avfall",
+   "url": "https://www.statsforvalteren.no/contentassets/f6fce777972d4ac8a4ef678239babe40/2025-04-14---arsrapportskjema-ordinart-avfall.docx",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "årsrapport til statsforvaltaren for ordinært avfall"
+  },
+  {
+   "handling_id": "88f11894-a33e-4a6d-a648-022245e91594",
+   "navn": "Årsrapporteringsskjema for omlastings- og sorteringsanlegg",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/arsrapporteringsskjema-for-omlastings--og-sorteringsanlegg/",
+   "aktor_id": "4382fac5-8780-4961-8190-c3fe129684d3",
+   "klynge_id": "årsrapporteringsskjema for omlastings- og sorteringsanlegg"
+  },
+  {
+   "handling_id": "c248638d-c20c-4a4a-a1c2-e2df626b58a4",
+   "navn": "Økonomisk status for person med verje",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/okonomisk-status-for-person-med-verge/",
+   "aktor_id": "56af167f-2fa3-4097-9514-e6f885d2518f",
+   "klynge_id": "økonomisk status for person med verje"
+  },
+  {
+   "handling_id": "647bc534-ad1a-427c-88c0-8a58de21fb74",
+   "navn": "Økonomisk status for person med verje",
+   "url": "https://www.altinn.no/skjemaoversikt/statens-sivilrettsforvaltning/okonomisk-status-for-person-med-verge/",
+   "aktor_id": "9dbe5174-2cb4-4446-938d-fade987f424d",
+   "klynge_id": "økonomisk status for person med verje"
+  }
+ ]
+}
