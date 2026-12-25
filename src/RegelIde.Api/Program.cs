@@ -4619,7 +4619,8 @@ app.MapPost("/api/ki-sporet/aktorer-uten-hjemmel", async (bool? skriv, bool? kiK
         var mappe = konfig["RegelIde:KiSveipAktorer:Utdatamappe"]
             ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "strukturmodell", "ki-sveip-aktorer", "ki-utdata"));
         var ki = kiKall == true ? tjenester.GetRequiredService<RegelIde.Data.Strukturkonvertering.KiStrukturkonverterer>() : null;
-        return Results.Ok(await tjeneste.KjorAktorerAsync(skriv == true, mappe, bruker.Navn, ki, medKanter == true, kiParallelle ?? 4, kiMaks, ct));
+        return Results.Ok(await tjeneste.KjorAktorerAsync(skriv == true, mappe, bruker.Navn, ki, medKanter == true, kiParallelle ?? 4, kiMaks, ct,
+            pris: KiPris.FraKonfig(konfig)));
     })
     .WithName("KiSporetAktorerUtenHjemmel")
     .WithSummary("KI-sveipet for aktører uten hjemmel (docs/37 §12): målgruppen (med regel og grunn for hver aktør), mønsterlaget og så KI-laget i " +
@@ -4640,7 +4641,7 @@ app.MapPost("/api/ki-sporet/kommuner-med-navn", async (bool? skriv, bool? kiKall
             ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "strukturmodell", "ki-sveip-kommuner", "ki-utdata"));
         var ki = kiKall == true ? tjenester.GetRequiredService<RegelIde.Data.Strukturkonvertering.KiStrukturkonverterer>() : null;
         return Results.Ok(await tjeneste.KjorAktorerAsync(skriv == true, mappe, bruker.Navn, ki, medKanter == true, kiParallelle ?? 4, kiMaks, ct,
-            AktorSveipMalgrupper.Kommuner));
+            AktorSveipMalgrupper.Kommuner, KiPris.FraKonfig(konfig)));
     })
     .WithName("KiSporetKommunerMedNavn")
     .WithSummary("KI-sveipet for kommuner og fylkeskommuner som er nevnt med egennavn (docs/37 §13): målgruppen er de 371 kommunale aktørene, søkt " +
@@ -4666,7 +4667,7 @@ app.MapPost("/api/skjema/aktor-hjemmel", async (string kilde, bool? skriv, bool?
         var ki = kiKall == true ? tjenester.GetRequiredService<IKiAgentKlient>() : null;
         var modell = konfig["RegelIde:KiAgent:Modell"] ?? "ukjent-modell";
         var rapport = await tjeneste.KjorAsync(kilde, regler, Path.Combine(mappe, "ki-utdata"), skriv == true, bruker.Navn, ki, modell,
-            kiParallelle ?? 4, kiMaks, ct);
+            kiParallelle ?? 4, kiMaks, ct, KiPris.FraKonfig(konfig));
         return Results.Ok(utenResultater == true ? rapport with { Resultater = [] } : rapport);
     })
     .WithName("SkjemaAktorHjemmel")

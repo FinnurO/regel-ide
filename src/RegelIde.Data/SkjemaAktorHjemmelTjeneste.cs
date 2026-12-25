@@ -79,7 +79,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
     // ----------------------------------------------------------------------------------------------------------------------------------
 
     public async Task<SkjemaAktorHjemmelRapport> KjorAsync(string kilde, SkjemakoblingKonfig konfig, string utdatamappe, bool skriv, string brukernavn,
-        IKiAgentKlient? ki, string modell, int parallelle = 4, int? kiMaks = null, CancellationToken ct = default)
+        IKiAgentKlient? ki, string modell, int parallelle = 4, int? kiMaks = null, CancellationToken ct = default, KiPris? pris = null)
     {
         if (!konfig.Kilder.TryGetValue(kilde, out var kk))
             throw new ArgumentException($"Kilden «{kilde}» står ikke i konfigurasjonen. Kjente: {string.Join(", ", konfig.Kilder.Keys)}.");
@@ -127,7 +127,9 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             .Select(g => g.First()).ToList();
         var manglerA = unikeA.Where(s => !lager.A.ContainsKey(nokkel[s.EksternKildeId])).ToList();
         var kallGjort = 0; long inn = 0, ut = 0;
-        var kostnad = 0m;
+        // [ENDRET 2026-12-24] Kostnaden fra leverandøren (usage.cost) per kall, ellers konfigurert pris, ellers ukjent. Erstatter listeprisen for
+        // DeepSeek-V4-Flash, som ikke gjelder for V4.1-Flash med resonnering.
+        var kostnad = new KiKostnadssum(pris);
         if (ki is not null && manglerA.Count > 0)
         {
             var batcher = manglerA.Chunk(BatchA).ToList();
@@ -135,7 +137,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             var resA = await KjorBatcherAsync(batcher, b => ByggA(kk, b), InstruksA, "skjema", ki, parallelle, ct);
             foreach (var (b, svar, usage, feil) in resA)
             {
-                kallGjort++; inn += usage.Inn; ut += usage.Ut;
+                kallGjort++; inn += usage.Inn; ut += usage.Ut; kostnad.Legg(usage.Inn, usage.Ut, usage.Eur);
                 if (feil is not null) { hull.Add($"KI steg A feilet for {b.Length} skjema ({feil})."); continue; }
                 for (var i = 0; i < b.Length; i++)
                 {
@@ -177,7 +179,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                 InstruksB, "kontroll", ki, parallelle, ct);
             foreach (var (b, svar, usage, feil) in resB)
             {
-                kallGjort++; inn += usage.Inn; ut += usage.Ut;
+                kallGjort++; inn += usage.Inn; ut += usage.Ut; kostnad.Legg(usage.Inn, usage.Ut, usage.Eur);
                 if (feil is not null) { hull.Add($"KI steg B feilet for {b.Length} skjema ({feil})."); continue; }
                 for (var i = 0; i < b.Length; i++)
                 {
@@ -211,7 +213,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                 InstruksB, "kontroll", ki, parallelle, ct);
             foreach (var (b, svar, usage, feil) in resB2)
             {
-                kallGjort++; inn += usage.Inn; ut += usage.Ut;
+                kallGjort++; inn += usage.Inn; ut += usage.Ut; kostnad.Legg(usage.Inn, usage.Ut, usage.Eur);
                 if (feil is not null) { hull.Add($"KI steg B2 feilet for {b.Length} skjema ({feil})."); continue; }
                 for (var i = 0; i < b.Length; i++)
                 {
@@ -225,8 +227,6 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             }
             lager.Lagre();
         }
-        kostnad = inn * SkjemaKiLager.EurPerMillionInn / 1_000_000m + ut * SkjemaKiLager.EurPerMillionUt / 1_000_000m;
-
         // 5. Aktørene og støtten.
         var aktoroppslag = await Aktoroppslag.LesAsync(db, konfig.Aktoralias, ct);
         var klasseId = kk.Klasse is null ? null : aktoroppslag.Klasse(kk.Klasse);
@@ -272,7 +272,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         // 8. Anslaget (det som gjenstår uten lagret svar, etter kjøringen).
         var gjenA = unikeA.Count(s => !lager.A.ContainsKey(nokkel[s.EksternKildeId]));
         var gjenB = unikeA.Count(s => bNokkel.TryGetValue(nokkel[s.EksternKildeId], out var bn) && !lager.B.ContainsKey(bn));
-        var anslag = Anslag(skjema.Count, unikeA.Count + regelTreff.Count, regelTreff.Count, gjenA, gjenB, lager);
+        var anslag = Anslag(skjema.Count, unikeA.Count + regelTreff.Count, regelTreff.Count, gjenA, gjenB, lager, pris);
 
         string Grunn(string? g) => g is null ? "(sikker)" : Regex.Replace(g, "«[^»]*»", "«…»");
         return new SkjemaAktorHjemmelRapport(kilde, skriv, ki is not null, konfig.Promptversjon, skjema.Count, skjema.Sum(s => s.Utgivere.Count),
@@ -283,7 +283,10 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             resultater.SelectMany(r => new[] { "aktør: " + Grunn(r.AktorGrunn), "hjemmel: " + Grunn(r.HjemmelGrunn) })
                 .GroupBy(x => x).OrderByDescending(g => g.Count()).ToDictionary(g => g.Key, g => g.Count()),
             ukjenteAktorer.OrderByDescending(x => x.Value).ToDictionary(), ukjenteLover.OrderByDescending(x => x.Value).ToDictionary(),
-            anslag, kallGjort, inn, ut, Math.Round(kostnad, 4), nye, oppdatert, uendret, foreldet, hull, resultater);
+            anslag, kallGjort, inn, ut, kostnad.Eur is { } eur ? Math.Round(eur, 4) : null, nye, oppdatert, uendret, foreldet, hull, resultater)
+        {
+            KiKostnadGrunnlag = kallGjort == 0 ? null : kostnad.Grunnlag,
+        };
     }
 
     private static int Rang(string? hjemmel) => hjemmel switch { "ja" => 2, "delvis" => 1, _ => 0 };
@@ -456,10 +459,12 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
 
     public static string Hash(string s) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(s)))[..16].ToLowerInvariant();
 
-    private static async Task<List<(SkjemaInn[] Batch, JsonArray? Svar, (long Inn, long Ut) Usage, string? Feil)>> KjorBatcherAsync(
+    /// <summary>[ENDRET 2026-12-24] Usage har også kostnaden fra leverandøren for batchen (summen av usage.cost), eller null når ett av kallene
+    /// ikke oppga den.</summary>
+    private static async Task<List<(SkjemaInn[] Batch, JsonArray? Svar, (long Inn, long Ut, decimal? Eur) Usage, string? Feil)>> KjorBatcherAsync(
         List<SkjemaInn[]> batcher, Func<SkjemaInn[], string> bygg, string instruks, string felt, IKiAgentKlient ki, int parallelle, CancellationToken ct)
     {
-        var res = new ConcurrentBag<(int, SkjemaInn[], JsonArray?, (long, long), string?)>();
+        var res = new ConcurrentBag<(int, SkjemaInn[], JsonArray?, (long, long, decimal?), string?)>();
         using var sem = new SemaphoreSlim(parallelle);
         var oppgaver = batcher.Select(async (b, idx) =>
         {
@@ -467,6 +472,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             try
             {
                 long i = 0, u = 0;
+                decimal kost = 0m;
+                var kostUkjent = false;
                 string? feil = null;
                 for (var forsok = 0; forsok < 2; forsok++)
                 {
@@ -474,8 +481,9 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                     {
                         var svar = await ki.GenererAsync(instruks, bygg(b), ct);
                         i += svar.InputTokens ?? 0; u += svar.OutputTokens ?? 0;
+                        if (svar.KostnadEur is { } k) kost += k; else kostUkjent = true;
                         var arr = TolkSvar(svar.Innhold, felt);
-                        if (arr is not null) { res.Add((idx, b, arr, (i, u), null)); return; }
+                        if (arr is not null) { res.Add((idx, b, arr, (i, u, kostUkjent ? null : kost), null)); return; }
                         feil = "svaret var ikke gyldig JSON";
                     }
                     catch (Exception ex) when (ex is InvalidOperationException or HttpRequestException or TaskCanceledException && !ct.IsCancellationRequested)
@@ -483,7 +491,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
                         feil = ex.Message.Length > 200 ? ex.Message[..200] : ex.Message;
                     }
                 }
-                res.Add((idx, b, null, (i, u), feil));
+                res.Add((idx, b, null, (i, u, kostUkjent ? null : kost), feil));
             }
             finally { sem.Release(); }
         });
@@ -506,7 +514,7 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         catch (JsonException) { return null; }
     }
 
-    private static SkjemaKiAnslag Anslag(int skjema, int unike, int medRegel, int gjenA, int gjenB, SkjemaKiLager lager)
+    private static SkjemaKiAnslag Anslag(int skjema, int unike, int medRegel, int gjenA, int gjenB, SkjemaKiLager lager, KiPris? pris)
     {
         var kallA = (gjenA + BatchA - 1) / BatchA;
         var kallB = (gjenB + BatchB - 1) / BatchB;
@@ -517,11 +525,18 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         // Steg B anslås for alle som mangler A også: øvre grense, fordi noen av dem ikke får noen lov funnet.
         var kallBOvre = kallB + (gjenA + BatchB - 1) / BatchB;
         long inn = kallA * aInn + kallBOvre * bInn, ut = kallA * aUt + kallBOvre * bUt;
-        var eur = inn * SkjemaKiLager.EurPerMillionInn / 1_000_000m + ut * SkjemaKiLager.EurPerMillionUt / 1_000_000m;
-        return new SkjemaKiAnslag(skjema, unike, medRegel, gjenA, kallA, gjenB, kallBOvre, inn, ut, Math.Round(eur, 3),
+        // [ENDRET 2026-12-24] Prisen per steg: snittet av kostnaden leverandøren oppga (usage.cost) i kallene som er gjort i kilden, ellers den
+        // konfigurerte prisen på tokenene, ellers ukjent (null). Den hardkodede listeprisen for DeepSeek-V4-Flash er fjernet.
+        decimal? Steg(string steg, long kall, long tInn, long tUt) =>
+            kall == 0 ? 0m : lager.SnittKostnad(steg) is { } s ? kall * s : pris?.Kostnad(kall * tInn, kall * tUt);
+        var eurA = Steg("A", kallA, aInn, aUt);
+        var eurB = Steg("B", kallBOvre, bInn, bUt);
+        decimal? eur = eurA is { } x && eurB is { } y ? Math.Round(x + y, 3) : null;
+        var prisgrunnlag = eur is null ? KiPris.Ukjent
+            : "Pris per kall fra kostnaden leverandøren oppga (usage.cost) i kallene som er gjort i kilden, ellers " + (pris?.Beskrivelse ?? "(ikke brukt)") + ".";
+        return new SkjemaKiAnslag(skjema, unike, medRegel, gjenA, kallA, gjenB, kallBOvre, inn, ut, eur,
             "Kall = batcher à 12 (A) og 5 (B) for skjemaene uten lagret svar; B regnet som øvre grense (alle uten A antas å få en lov). Tokens per " +
-            "kall fra kallene som er gjort i kilden, ellers fra prøvekallene. Pris etter listeprisen hos HostYourAI for DeepSeek-V4-Flash (0,29 €/M " +
-            "inn, 0,35 €/M ut).");
+            "kall fra kallene som er gjort i kilden, ellers fra prøvekallene. " + prisgrunnlag);
     }
 
     // ----------------------------------------------------------------------------------------------------------------------------------
@@ -1088,7 +1103,6 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
     /// <summary>KI-svarene lagret på disk, én fil per steg og første tegn i nøkkelen, så filene holder seg små og diffene lesbare.</summary>
     public sealed class SkjemaKiLager
     {
-        public const decimal EurPerMillionInn = KiSveipPrioriterteTjeneste.EurPerMillionInn, EurPerMillionUt = KiSveipPrioriterteTjeneste.EurPerMillionUt;
         private readonly string _mappe;
         public ConcurrentDictionary<string, JsonNode> A { get; } = new();
         public ConcurrentDictionary<string, JsonNode> B { get; } = new();
@@ -1109,9 +1123,19 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
             }
         }
 
-        public void LoggKall(string steg, int skjema, (long Inn, long Ut) usage)
+        public void LoggKall(string steg, int skjema, (long Inn, long Ut, decimal? Eur) usage)
         {
-            lock (_kall) _kall.Add(new JsonObject { ["steg"] = steg, ["skjema"] = skjema, ["inn"] = usage.Inn, ["ut"] = usage.Ut, ["tid"] = DateTimeOffset.UtcNow.ToString("o") });
+            var post = new JsonObject { ["steg"] = steg, ["skjema"] = skjema, ["inn"] = usage.Inn, ["ut"] = usage.Ut, ["tid"] = DateTimeOffset.UtcNow.ToString("o") };
+            // [Ny 2026-12-24] Kostnaden leverandøren oppga for kallet (usage.cost), når den gjorde det.
+            if (usage.Eur is { } eur) post["kostnad_eur"] = eur;
+            lock (_kall) _kall.Add(post);
+        }
+
+        /// <summary>[Ny 2026-12-24] Snittet av kostnaden leverandøren oppga per kall i steget, over kallene som har den. Null når ingen har den.</summary>
+        public decimal? SnittKostnad(string steg)
+        {
+            var k = _kall.Where(x => (string?)x["steg"] == steg && x["kostnad_eur"] is not null).Select(x => (decimal)x["kostnad_eur"]!).ToList();
+            return k.Count == 0 ? null : k.Average();
         }
 
         public (long Inn, long Ut)? Snitt(string steg)

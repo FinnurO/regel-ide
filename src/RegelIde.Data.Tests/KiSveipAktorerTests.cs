@@ -109,7 +109,9 @@ public class KiSveipAktorerTests
         Assert.Equal(2, a.KallUtenFil);
         Assert.Equal(1, a.KilderMedFil);
         Assert.True(a.InnTokens > 2 * (KiStrukturkonverterer.SystemInstruks.Length / 4));
-        Assert.True(a.KostnadEur >= 0);
+        Assert.Null(a.KostnadEur); // [ENDRET 2026-12-24] uten konfigurert pris er kostnaden ukjent, ikke listeprisen for en annen modell
+        var medPris = KiSveipPrioriterteTjeneste.Anslag([(g1, false), (g2, true)], new KiPris(1m, 2m));
+        Assert.Equal(Math.Round((medPris.InnTokens * 1m + medPris.UtTokens * 2m) / 1_000_000m, 2), medPris.KostnadEur);
     }
 
     // ---------------------------------------------------------------- [Ny, oppdraget 2026-12-17] Kommunene som er nevnt med egennavn (docs/37 §13)

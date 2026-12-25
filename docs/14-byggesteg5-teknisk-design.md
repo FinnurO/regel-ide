@@ -38,6 +38,16 @@ public interface IKiAgentKlient
   admin-side i appen (uten restart) er fortsatt bevisst IKKE bygget** — konfig+restart holder for
   denne runden; en dispatcher-`IKiAgentKlient` som slår opp gjeldende leverandør/modell fra en
   DB-lagret innstilling per kall er en avgrenset, senere utvidelse hvis behovet faktisk oppstår.
+- **[Ny 2026-12-24] Kostnaden for KI-kall.** `KiSvar.KostnadEur` er kostnaden leverandøren selv oppgir for kallet
+  (HostYourAI: `usage.cost`, i euro), lest av `KiAgentKlientOpenAiKompatibel`. Den tar med resonneringen
+  (`RegelIde:KiAgent:ResonneringsInnsats`, sendt som `reasoning_effort`, #590). Når den mangler, brukes en konfigurert
+  pris: `RegelIde:KiAgent:PrisInnPerMTokens` og `RegelIde:KiAgent:PrisUtPerMTokens` (euro per million tokens, punktum
+  som desimaltegn). Er ingen av delene der, er kostnaden ukjent (`null`), ikke gjettet (`KiPris`, `KiKostnadssum`).
+  Den hardkodede listeprisen for DeepSeek-V4-Flash (0,29/0,35 €/M, lest 2026-10-07) er fjernet. Den gjaldt ikke for
+  `deepseek-ai/DeepSeek-V4.1-Flash-1017`. Kostnaden regnes ut i skjemakoblingen (`SkjemaAktorHjemmelTjeneste`, både
+  kjøringen og anslaget, der anslaget bruker snittet av `usage.cost` i kallene som er gjort), i anslaget for
+  KI-sveipet (`KiSveipPrioriterteTjeneste.Anslag`) og i forarbeidsskriptet for kommunene
+  (`data/fasit/skjema/forarbeid/kommune_tjeneste/lag.py`). De andre KI-tjenestene rapporterer bare tokens.
 - `AiForslagVersjon` (proveniens-feltet, vises som "KI-versjon" i kø-UI) beregnes nå dynamisk i
   begge agent-tjenestene (`$"OpenAiKompatibel:{Modell}"` når ekte leverandør er aktiv, ellers
   `"stub-v1"`) — en fast konstant ville løyet om proveniensen idet en ekte modell faktisk kjører.

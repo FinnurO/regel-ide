@@ -157,6 +157,21 @@ public class KiAgentKlientOpenAiKompatibelTests
 
         Assert.Equal(49123, resultat.InputTokens);
         Assert.Equal(2, resultat.OutputTokens);
+        Assert.Null(resultat.KostnadEur); // ingen usage.cost i svaret: ukjent, ikke gjettet
+    }
+
+    [Theory]
+    [InlineData("0.00123")]
+    [InlineData("\"0.00123\"")]
+    public async Task Parser_kostnaden_fra_usage_cost_i_svaret(string cost)
+    {
+        // [Ny 2026-12-24] HostYourAI oppgir kostnaden i euro i usage.cost.
+        var svarJson = $$$"""
+            {"choices": [{"message": {"content": "[]"}}], "usage": {"prompt_tokens": 100, "completion_tokens": 20, "cost": {{{cost}}}}}
+            """;
+        using var http = new HttpClient(new StubHandler(HttpStatusCode.OK, svarJson));
+        var resultat = await new KiAgentKlientOpenAiKompatibel(http, LagConfig()).GenererAsync("s", "k");
+        Assert.Equal(0.00123m, resultat.KostnadEur);
     }
 
     [Fact]

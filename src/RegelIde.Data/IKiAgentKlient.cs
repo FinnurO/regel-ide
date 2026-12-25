@@ -18,8 +18,10 @@ public interface IKiAgentKlient
 /// Svaret fra ett KI-kall (byggesteg 5 runde 3) — selve innholdet pluss leverandørens rapporterte
 /// token-forbruk, hvis den rapporterer det (<see cref="KiAgentKlientStub"/> gjør ikke det — den er
 /// ikke et ekte kall, derfor <c>null</c>, ikke oppdiktede tall).
+/// [ENDRET 2026-12-24] <see cref="KostnadEur"/> er kostnaden leverandøren selv oppgir for kallet (HostYourAI: <c>usage.cost</c>, i euro), eller
+/// null når den ikke oppgir den. Den brukes foran en konfigurert pris (<see cref="KiPris"/>, <see cref="KiKostnadssum"/>).
 /// </summary>
-public sealed record KiSvar(string Innhold, int? InputTokens, int? OutputTokens);
+public sealed record KiSvar(string Innhold, int? InputTokens, int? OutputTokens, decimal? KostnadEur = null);
 
 /// <summary>
 /// STUB (byggesteg 5 runde 1) — returnerer ett fast, tydelig merket eksempelforslag per agenttype.
