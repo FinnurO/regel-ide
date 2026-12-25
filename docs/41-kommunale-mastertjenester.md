@@ -168,6 +168,9 @@ kontroll):
 5. Nettsiden: `python nettside/tools/eksporter-kommunetjenester.py` (leser bare repoet).
 6. [Ny, prosjekteierens avgjørelse 2026-12-25, IKS bare som kilde] `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` på nytt etter
    fletting (tørrkjøring, `skriv=true`, kontroll). Ventet: de 616 IKS-avvikene blir historiske, de 2 049 andre er uendrede, ingen nye (§6.2).
+7. [Ny, lokale regler runde 3 2026-12-25] `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` etter fletting (tørrkjøring,
+   `skriv=true`, kontroll), så eksporten. Ventet som i testkopien (§6.4): 270 nye, 1 034 oppdaterte, 792 uendrede, 239 historiske; kontroll
+   2 096 uendrede. Tallene kan avvike hvis basen har endret seg.
 
 [Ny, lokale regler runde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25, før
 skjemarunden var importert; `kommune-mastere/kjoring-testkopi/lokale-regler-r2/`), bare avvikskallet: tørrkjøring og skriving 2 665 poster,
@@ -387,7 +390,13 @@ høringsutkast (2), utløpte versjoner og budsjettnotater (3), vedtekter for en 
 endringsforskrift om jaktutøvelse, en tømmeforskrift koblet til utslippstillatelse, VA-gebyrsider uten tilknytningsgebyr og en side som ikke
 svarte. Ingen av dem er rettet etter målingen. Hjemmelen er ikke sikker (sikre: 1 av 35 bekreftet; alle: 12 av 31).
 
-**Kjøringen i testkopien**: TESTKOPI_PLASSHOLDER
+**Kjøringen i testkopien** (`regelide_test`, pg_dump av den delte basen 2026-12-26 kl. 00.29 med 2 063 gjeldende og 1 139 historiske avvik
+fra kilden, API på 5397 uten KI; `kommune-mastere/kjoring-testkopi/lokale-regler-r3/`), bare avvikskallet:
+`POST /api/kommunetjenester/avvik?fil=lokale-regler.json` som tørrkjøring og med `skriv=true` ga likt: 2 096 poster, 270 nye, 1 034
+oppdaterte (ny merknad eller type, og 2 historiske gjenopprettet), 792 uendrede, 239 historiske og 148 nye instanser, ingen hull og 0 ikke
+importert. Kontrollkjøringen: 2 096 uendrede, 0 nye, 0 oppdaterte, 0 historiske. I basen etterpå: 2 096 gjeldende avvik fra kilden (919
+egenbetaling, 659 egne vilkår, 516 lokal forskrift, 2 annet; 309 med merknaden «målt sikker») og 1 376 historiske. Kopien er slettet etter
+omtrent ti minutter. `kommune-mastere.json` er endret bare i uklarhetslista, så mastere- og instanskallet er ikke kjørt.
 
 ## 7. Presisjonen
 
