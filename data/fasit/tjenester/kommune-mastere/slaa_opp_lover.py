@@ -112,6 +112,8 @@ SOK = {
     "forskrift om tilskot til avløysing ved sjukdom og fødsel mv.": ("eli", "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor"),
     "forskrift om kommunale og fylkeskommunale viltfond": ("eli", "https://lovdata.no/eli/forskrift/2011/05/15/537/nor"),
     "ledningsforskriften": ("eli", "https://lovdata.no/eli/forskrift/2013/10/08/1212/nor"),
+    # [Ny, måling 5 2026-12-25] Tildelingen til kommunen etter konsesjonsloven og jordlova (begge juristagentene i kontrollmåling 5).
+    "forskrift 8. desember 2003 nr. 1479": ("eli", "https://lovdata.no/eli/forskrift/2003/12/08/1479/nor"),
 }
 
 
