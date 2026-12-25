@@ -1,0 +1,449 @@
+{
+ "regel": "riktig bare når begge juristene sier «riktig»; delvis, feil og uavklart teller som feil",
+ "terskel": "presisjon ≥ 0.9 og nedre Wilson 95 % ≥ 0.8",
+ "monstre": {
+  "helsepersonell-autorisasjon-48a": {
+   "populasjon": {
+    "kandidater": 28,
+    "etter_tidligere_vurderte": 28
+   },
+   "vurdert": 28,
+   "hjemmel": {
+    "riktige": 28,
+    "n": 28,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.88,
+     1
+    ]
+   },
+   "over_terskelen": true,
+   "jurist_a": {
+    "riktige": 28,
+    "n": 28,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.88,
+     1
+    ]
+   },
+   "jurist_b": {
+    "riktige": 28,
+    "n": 28,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.88,
+     1
+    ]
+   },
+   "samsvar_riktig_ikke_riktig": 1.0,
+   "fordeling": {
+    "a": {
+     "riktig": 28,
+     "delvis": 0,
+     "feil": 0,
+     "uavklart": 0
+    },
+    "b": {
+     "riktig": 28,
+     "delvis": 0,
+     "feil": 0,
+     "uavklart": 0
+    }
+   },
+   "beskrivende_per_kilde": {
+    "altinn_skjemaoversikt": {
+     "riktige": 28,
+     "n": 28,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.88,
+      1
+     ]
+    }
+   },
+   "ikke_riktige": []
+  },
+  "kilde-pliktparagraf": {
+   "populasjon": {
+    "kandidater": 97,
+    "etter_tidligere_vurderte": 84
+   },
+   "vurdert": 84,
+   "hjemmel": {
+    "riktige": 49,
+    "n": 84,
+    "presisjon": 0.583,
+    "wilson95": [
+     0.48,
+     0.68
+    ]
+   },
+   "over_terskelen": false,
+   "jurist_a": {
+    "riktige": 50,
+    "n": 84,
+    "presisjon": 0.595,
+    "wilson95": [
+     0.49,
+     0.69
+    ]
+   },
+   "jurist_b": {
+    "riktige": 51,
+    "n": 84,
+    "presisjon": 0.607,
+    "wilson95": [
+     0.5,
+     0.7
+    ]
+   },
+   "samsvar_riktig_ikke_riktig": 0.964,
+   "fordeling": {
+    "a": {
+     "riktig": 50,
+     "delvis": 25,
+     "feil": 9,
+     "uavklart": 0
+    },
+    "b": {
+     "riktig": 51,
+     "delvis": 24,
+     "feil": 9,
+     "uavklart": 0
+    }
+   },
+   "beskrivende_per_kilde": {
+    "altinn_skjemaoversikt": {
+     "riktige": 2,
+     "n": 5,
+     "presisjon": 0.4,
+     "wilson95": [
+      0.12,
+      0.77
+     ]
+    },
+    "oppgaveregister_skjema": {
+     "riktige": 47,
+     "n": 79,
+     "presisjon": 0.595,
+     "wilson95": [
+      0.48,
+      0.7
+     ]
+    }
+   },
+   "ikke_riktige": [
+    {
+     "id": "kh006",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "forskrift om tilskudd til spesielle miljøtiltak i jordbruket (FOR-2004-02-04-448) § 5 første ledd"
+    },
+    {
+     "id": "kh013",
+     "a": "riktig",
+     "b": "delvis",
+     "riktig_hjemmel": "landingsforskriften (FOR-2014-05-06-607) § 20 første ledd"
+    },
+    {
+     "id": "kh014",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "kringkastingsloven (LOV-1992-12-04-127) § 2-1 første ledd"
+    },
+    {
+     "id": "kh016",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "verdipapirfondloven (LOV-2011-11-25-44) § 2-1 første ledd"
+    },
+    {
+     "id": "kh018",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "forskrift om Petroleumsregisteret (FOR-1997-06-19-618) § 2-3 første ledd"
+    },
+    {
+     "id": "kh019",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "kringkastingsforskriften (FOR-1997-02-28-153) § 7-11 første ledd"
+    },
+    {
+     "id": "kh020",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "skogbrukslova (LOV-2005-05-27-31) § 15 første ledd"
+    },
+    {
+     "id": "kh021",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": null
+    },
+    {
+     "id": "kh025",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "klimakvoteloven (LOV-2004-12-17-99) § 14 første ledd"
+    },
+    {
+     "id": "kh031",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": null
+    },
+    {
+     "id": "kh032",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "forskrift om rapportering for forsikringsformidlingsforetak (FOR-2022-11-29-2044) § 3 første ledd"
+    },
+    {
+     "id": "kh035",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "kommuneloven (LOV-2018-06-22-83) § 16-1 første ledd"
+    },
+    {
+     "id": "kh036",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "statistikkloven (LOV-2019-06-21-32) § 10 første ledd"
+    },
+    {
+     "id": "kh043",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "skatteforvaltningsloven (LOV-2016-05-27-14) § 7-3 første ledd"
+    },
+    {
+     "id": "kh048",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. (FOR-2014-12-19-1821) § 3 første ledd"
+    },
+    {
+     "id": "kh055",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "mineralloven (LOV-2025-06-20-107) § 6-3 første ledd"
+    },
+    {
+     "id": "kh057",
+     "a": "delvis",
+     "b": "riktig",
+     "riktig_hjemmel": "forskrift om innkreving av omsetningsavgift og overproduksjonsavgift (FOR-1996-12-20-1343) § 6 andre ledd og forskrift om forskningsavgift på landbruksprodukter (FOR-2012-12-20-1417) § 8 første ledd"
+    },
+    {
+     "id": "kh065",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "enhetsregisterloven (LOV-2025-06-20-105) § 5-1 første ledd"
+    },
+    {
+     "id": "kh086",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "forskrift om tidligpensjon i reindriften (FOR-2010-06-14-887) § 2 første ledd"
+    },
+    {
+     "id": "kh095",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "kringkastingsforskriften (FOR-1997-02-28-153) § 1-3 andre ledd"
+    },
+    {
+     "id": "kh097",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "plantesortforskriften (FOR-1999-10-01-1069) § 4a første og tredje ledd"
+    },
+    {
+     "id": "kh098",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "matloven (LOV-2003-12-19-124) § 7 andre ledd"
+    },
+    {
+     "id": "kh099",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "forskrift om fartøys meldeplikter etter havne- og farvannsloven (FOR-2015-12-21-1790) § 5 første ledd, jf. §§ 8 og 11"
+    },
+    {
+     "id": "kh112",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": null
+    },
+    {
+     "id": "kh117",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "forskrift om tilsetning av vitaminer, mineraler og visse andre stoffer til næringsmidler (FOR-2010-02-26-247) §§ 4, 9 og 10"
+    },
+    {
+     "id": "kh125",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "foretaksregisterloven (LOV-2025-06-20-106) § 2-1 andre ledd, jf. § 4-1 første ledd"
+    },
+    {
+     "id": "kh126",
+     "a": "delvis",
+     "b": "riktig",
+     "riktig_hjemmel": "forskrift om innkreving av omsetningsavgift og overproduksjonsavgift (FOR-1996-12-20-1343) § 6 andre ledd og forskrift om forskningsavgift på landbruksprodukter (FOR-2012-12-20-1417) § 8 første ledd"
+    },
+    {
+     "id": "kh127",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "plantesortforskriften (FOR-1999-10-01-1069) § 4a første og andre ledd"
+    },
+    {
+     "id": "kh142",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "enhetsregisterloven (LOV-2025-06-20-105) § 3-1 første ledd bokstav b"
+    },
+    {
+     "id": "kh144",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": null
+    },
+    {
+     "id": "kh149",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "finansforetaksloven (LOV-2015-04-10-17) § 2-6 første ledd"
+    },
+    {
+     "id": "kh150",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "kringkastingsloven (LOV-1992-12-04-127) § 2-1 andre ledd"
+    },
+    {
+     "id": "kh154",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "forskrift om kontroll av kjøkkenartikler i plast importert fra Kina og Hongkong (FOR-2011-06-29-695) § 4"
+    },
+    {
+     "id": "kh155",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "forskrift om tilskudd til veterinærreiser (FOR-2015-04-30-426) § 4"
+    },
+    {
+     "id": "kh167",
+     "a": "feil",
+     "b": "feil",
+     "riktig_hjemmel": "enhetsregisterloven (LOV-2025-06-20-105) § 3-2 første ledd"
+    }
+   ]
+  },
+  "ssb-statistikkloven-10": {
+   "populasjon": {
+    "kandidater": 165,
+    "etter_tidligere_vurderte": 153
+   },
+   "vurdert": 60,
+   "hjemmel": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.86,
+     0.98
+    ]
+   },
+   "over_terskelen": true,
+   "jurist_a": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.86,
+     0.98
+    ]
+   },
+   "jurist_b": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.89,
+     0.99
+    ]
+   },
+   "samsvar_riktig_ikke_riktig": 0.983,
+   "fordeling": {
+    "a": {
+     "riktig": 57,
+     "delvis": 2,
+     "feil": 1,
+     "uavklart": 0
+    },
+    "b": {
+     "riktig": 58,
+     "delvis": 2,
+     "feil": 0,
+     "uavklart": 0
+    }
+   },
+   "beskrivende_per_kilde": {
+    "altinn_ressurs": {
+     "riktige": 24,
+     "n": 26,
+     "presisjon": 0.923,
+     "wilson95": [
+      0.76,
+      0.98
+     ]
+    },
+    "altinn_skjemaoversikt": {
+     "riktige": 4,
+     "n": 4,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.51,
+      1
+     ]
+    },
+    "oppgaveregister_skjema": {
+     "riktige": 29,
+     "n": 30,
+     "presisjon": 0.967,
+     "wilson95": [
+      0.83,
+      0.99
+     ]
+    }
+   },
+   "ikke_riktige": [
+    {
+     "id": "kh066",
+     "a": "delvis",
+     "b": "riktig",
+     "riktig_hjemmel": null
+    },
+    {
+     "id": "kh075",
+     "a": "feil",
+     "b": "delvis",
+     "riktig_hjemmel": "skatteforvaltningsloven (LOV-2016-05-27-14) § 8-2 første ledd"
+    },
+    {
+     "id": "kh121",
+     "a": "delvis",
+     "b": "delvis",
+     "riktig_hjemmel": "kommuneloven (LOV-2018-06-22-83) § 16-1 første ledd"
+    }
+   ]
+  }
+ }
+}

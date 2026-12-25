@@ -826,6 +826,72 @@
         }
       ],
       "avgjort": "Ikke avgjort. Utenfor omfanget."
+    },
+    {
+      "id": "kh-01-kildens-henvisning-er-ikke-hjemmelen",
+      "type": "metode",
+      "tittel": "Én henvisning med pliktoverskrift er heller ikke hjemmelen",
+      "beskrivelse": "Mønsteret «kilden viser til nøyaktig én bestemmelse der paragrafens overskrift sier at den er en plikt eller en søknad» så sikkert ut på dataene det ble laget av (47 av 51 i juristrundene i Oppgaveregisteret), men den uavhengige målingen ga 49 av 84 (0,58). Juristene fant oftest at plikten står i en forskrift, mens kilden viser til lovparagrafen, eller at grunnlaget er en annen paragraf enn den om innsending.",
+      "eksempler": [
+        "Landings- og sluttseddelregisteret: landingsforskriften § 14 (innsending) i stedet for § 20",
+        "Søknad om konsesjon i digitalt bakkenett: kringkastingsloven § 2-11 (opplysningsplikt) i stedet for § 2-1",
+        "Utslippsrapporten i EnvironmentHub: forurensningsloven § 49 (opplysningsplikt) uten den egentlige rapporteringsplikten"
+      ],
+      "argumenter": [
+        {
+          "side": "",
+          "tekst": "Kildens henvisning er nyttig som hint, men ikke som hjemmel. Samme funn som k4-07 og u-or02: en ny delmengde valgt etter dette resultatet må måles på et nytt, uavhengig utvalg."
+        }
+      ],
+      "avgjort": "Hjemmelen forblir usikker. Mønsteret gir ingen regel (data/fasit/skjema/kildehjemmel/maling.json)."
+    },
+    {
+      "id": "kh-02-statsforvalteren-robots",
+      "type": "kilde",
+      "tittel": "statsforvalteren.no tillater ikke KI-innhenting",
+      "beskrivelse": "robots.txt på statsforvalteren.no sier «Disallow: /» for KI-crawlere og dataskrapere (blant dem anthropic-ai og ClaudeBot). Skjemasidene der er derfor ikke lest på nytt for å finne hjemmelen. 54 av de 136 skjemaene med usikker hjemmel hos statsforvalterne gjelder forurensningsforskriften, som bare er en referanse i korpuset (u02, u17).",
+      "eksempler": [
+        "Meldeskjema etter forurensningsforskriften kapittel 21–31 (overflatebehandling, asfaltverk, forbrenningsanlegg)"
+      ],
+      "argumenter": [
+        {
+          "side": "",
+          "tekst": "Hjemmelen må uansett være en bestemmelse i korpuset. Forurensningsforskriften må importeres før de 54 kan få sikker hjemmel."
+        }
+      ],
+      "avgjort": "Ingen nye regler for statsforvalterne i denne runden. Forslag til prosjekteieren: importer forurensningsforskriften (egen sak)."
+    },
+    {
+      "id": "kh-03-fylkeskommunene-uten-kilde",
+      "type": "kilde",
+      "tittel": "Fylkeskommunenes skjema oppgir ingen hjemmel",
+      "beskrivelse": "Kilden for fylkeskommunene (dialogportalene) har navn, kategori og lenke, men ingen lovhenvisning. Skjemaene er mange små grupper (opplæring, fagskole, tilskudd, kystsel, samtykke), og ingen gruppe var stor nok til en regel som kunne nå terskelen uten en egen juristrunde per gruppe.",
+      "eksempler": [
+        "127 av 434 skjema med usikker hjemmel heter «Søknad …», med ulike lover bak"
+      ],
+      "argumenter": [
+        {
+          "side": "",
+          "tekst": "Mastertjenestene for fylkeskommunene (docs/42) har hjemmel per tjeneste. Om hjemmelen til masteren kan bli skjemaets hjemmel, må måles for seg."
+        }
+      ],
+      "avgjort": "Ingen nye regler for fylkeskommunene i denne runden."
+    },
+    {
+      "id": "kh-04-modellnavn-ved-ny-kjoring",
+      "type": "data",
+      "tittel": "En ny kjøring skriver om modellnavnet på lagrede KI-svar",
+      "beskrivelse": "Oppdagelseskilden for KI-rader lages av modellen som er konfigurert når kjøringen går, ikke av modellen som laget det lagrede svaret. På testkopien ga en kjøring uten KI-kall at 450 rader for fylkeskommunene, 174 for statsforvalterne og 201 for Oppgaveregisteret fikk «DeepSeek-V4.1-Flash-1017» i stedet for «DeepSeek-V4-Flash». Ingen sikkerhet endret seg.",
+      "eksempler": [
+        "fylkeskommune_dialogtjeneste: 450 oppdaterte rader og 0 endringer i sikkerhet ved skriving uten kiKall"
+      ],
+      "argumenter": [
+        {
+          "side": "",
+          "tekst": "Modellen bør lagres med svaret (ki-utdata) og brukes i oppdagelseskilden. Det er en egen kodeendring."
+        }
+      ],
+      "avgjort": "Ikke rettet her. Kallrekkefølgen for denne runden kjører bare de tre kildene som får nye regler."
     }
   ]
 }

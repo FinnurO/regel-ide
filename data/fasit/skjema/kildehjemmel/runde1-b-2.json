@@ -1,0 +1,266 @@
+{
+  "del": "2",
+  "jurist": "b",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "kh044",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet gjelder dokumentasjon av BSU-sparing i annen EØS-stat, og FSFIN § 16-10-7 er den særskilte bestemmelsen om spareinstitusjonens og skattyterens opplysningsplikt i nettopp dette tilfellet, med grunnlag i skatteloven § 16-10."
+    },
+    {
+      "id": "kh045",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Innrullering av produkter og priser til produsentprisindeksen er statistikkinnhenting fra SSB, og statistikkloven § 10 første ledd gir opplysningsplikten."
+    },
+    {
+      "id": "kh046",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh047",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh048",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. (FOR-2014-12-19-1821) § 3 første ledd",
+      "grunnlag": "§ 8 er en saksbehandlingsregel om søknadsskjema og frist; selve tilskuddsordningen og vilkårene for tilskudd følger av forskriftens § 3 jf. §§ 4 til 7."
+    },
+    {
+      "id": "kh049",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for ergoterapeut med utenlandske yrkeskvalifikasjoner, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også for utdanning fra EØS-land og land utenfor EØS. Yrkesgruppen står i listen i § 48 første ledd."
+    },
+    {
+      "id": "kh050",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er forsikringsforetakets bekreftelse til agentforetaket, og forsikringsformidlingsloven § 3-3 første ledd pålegger forsikringsforetaket å kontrollere vilkårene og gi bekreftelsen, som etter annet ledd skal vedlegges registreringssøknaden."
+    },
+    {
+      "id": "kh051",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Arbeidsmarkedsloven § 8 første ledd pålegger arbeidsgiver å melde masseoppsigelser og permitteringer til Arbeids- og velferdsetaten, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh052",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh053",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Statistikkloven gjelder for Svalbard etter § 2, og § 10 første ledd gir plikten til å gi opplysninger til SSBs næringsundersøkelse."
+    },
+    {
+      "id": "kh054",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Vedlegg til årsregnskapet sendes Regnskapsregisteret, og regnskapsloven § 8-2 første ledd gir plikten til å sende inn årsregnskap, årsberetning og revisjonsberetning med oversendelsesbrev."
+    },
+    {
+      "id": "kh055",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "mineralloven (LOV-2025-06-20-107) § 6-2 første ledd",
+      "grunnlag": "Skjemaet gjelder søknad om driftskonsesjon. Forskrift til mineralloven 2009 § 1-8 er en saksbehandlingsregel om søknadens form og innhold, og ny minerallov og ny forskrift til mineralloven (FOR-2026-06-12-1092 § 6-2) gjelder fra 1. juli 2026; konsesjonsplikten og kompetansen følger av mineralloven §§ 6-2 og 6-3."
+    },
+    {
+      "id": "kh056",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskriften § 3 pålegger utleverere og rekvirenter å melde utlevering og bruk av legemidler til dyr til Mattilsynet, som er det skjemaet gjelder."
+    },
+    {
+      "id": "kh057",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "§ 6 annet ledd pålegger den avgiften kreves inn hos å sende revisorbekreftet årsoppgave over mottatte varer og trukket avgift, som er kjernen i revisjons- og kontrollskjemaet. Forskningsavgiftsdelen har i tillegg grunnlag i forskrift om forskningsavgift på landbruksprodukter § 8 første ledd."
+    },
+    {
+      "id": "kh058",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Aksjonærregisteroppgaven gis av aksjeselskaper mfl., og skatteforvaltningsforskriften § 7-7-1 angir hvem som har opplysningsplikten, i utfylling av skatteforvaltningsloven § 7-7."
+    },
+    {
+      "id": "kh059",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh060",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 8-8-2 regulerer nettopp meldingen om trekk av artistskatt, med plikt til å levere den utfylt innen sju dager etter trekket."
+    },
+    {
+      "id": "kh061",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Prisinnhentingen til konsumprisindeksen er statistikkinnhenting fra SSB, og statistikkloven § 10 første ledd gir plikten for utsalgsstedene til å gi prisopplysninger."
+    },
+    {
+      "id": "kh062",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh063",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsloven § 8-2 gir plikten til å levere skattemelding for formues- og inntektsskatt, også for personlig næringsdrivende."
+    },
+    {
+      "id": "kh064",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Forskrift om beredskapslagring av petroleumsprodukt § 10 pålegger de lagringspliktige å rapportere import, salg og beredskapslager til departementet på særskilt skjema."
+    },
+    {
+      "id": "kh065",
+      "hjemmel": "feil",
+      "riktig_hjemmel": "enhetsregisterloven (LOV-2025-06-20-105) § 5-1 første ledd",
+      "grunnlag": "Samordnet registermelding gjelder registrering av enheter og endringer i Enhetsregisteret og tilknyttede registre; konkursloven § 79 gjelder rettens registrering av konkursåpning og gir ikke grunnlaget."
+    },
+    {
+      "id": "kh066",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Kvalitetsrapporten innhentes av SSB for å sikre grunnlaget for offisiell statistikk, og statistikkloven § 10 første ledd gir plikten til å gi slike opplysninger etter pålegg."
+    },
+    {
+      "id": "kh067",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Banker og finansforetak er regnskapspliktige og sender årsregnskapet til Regnskapsregisteret etter regnskapsloven § 8-2 første ledd."
+    },
+    {
+      "id": "kh068",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for bioingeniør med utenlandske yrkeskvalifikasjoner, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også for utdanning fra EØS-land og land utenfor EØS. Yrkesgruppen står i listen i § 48 første ledd."
+    },
+    {
+      "id": "kh069",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for reseptarfarmasøyt med utenlandske yrkeskvalifikasjoner, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også for utdanning fra EØS-land og land utenfor EØS. Yrkesgruppen står i listen i § 48 første ledd."
+    },
+    {
+      "id": "kh070",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Ressursforskriften § 13 pålegger rettighetshaver å sende boreprogram til Sokkeldirektoratet før borestart (fjerde og femte ledd)."
+    },
+    {
+      "id": "kh071",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for radiograf med utenlandske yrkeskvalifikasjoner, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også for utdanning fra EØS-land og land utenfor EØS. Yrkesgruppen står i listen i § 48 første ledd."
+    },
+    {
+      "id": "kh072",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh073",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh074",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for tanntekniker med utenlandske yrkeskvalifikasjoner, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også for utdanning fra EØS-land og land utenfor EØS. Yrkesgruppen står i listen i § 48 første ledd."
+    },
+    {
+      "id": "kh075",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": null,
+      "grunnlag": "Næringsoppgaven er i utgangspunktet en del av skattemeldingen for næringsdrivende med grunnlag i skatteforvaltningsloven kapittel 8, og det er uklart om SSB selv pålegger denne innleveringen; statistikkloven § 10 er da bare beslektet."
+    },
+    {
+      "id": "kh076",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh077",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for osteopat med utenlandske yrkeskvalifikasjoner, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også for utdanning fra EØS-land og land utenfor EØS. Yrkesgruppen står i listen i § 48 første ledd."
+    },
+    {
+      "id": "kh078",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skatteforvaltningsforskriften § 7-5-1 pålegger leietakere å gi opplysninger om leie av fast eiendom på fastsatt melding innen 31. januar."
+    },
+    {
+      "id": "kh079",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Søknaden gjelder autorisasjon som helsepersonell for kiropraktor med utenlandske yrkeskvalifikasjoner, og helsepersonelloven § 48a første ledd gir retten til autorisasjon etter søknad, også for utdanning fra EØS-land og land utenfor EØS. Yrkesgruppen står i listen i § 48 første ledd."
+    },
+    {
+      "id": "kh080",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh081",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh082",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh083",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh084",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh085",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er en statistikkinnhenting fra Statistisk sentralbyrå, og statistikkloven § 10 første ledd gir den direkte plikten til å gi opplysninger etter pålegg fra SSB."
+    },
+    {
+      "id": "kh086",
+      "hjemmel": "delvis",
+      "riktig_hjemmel": "forskrift om tidligpensjon i reindriften (FOR-2010-06-14-887) § 4 første ledd",
+      "grunnlag": "§ 12 er en saksbehandlingsregel om skjema og innsending; retten til tidligpensjon følger av vilkårene i forskriften §§ 4 til 9."
+    }
+  ]
+}

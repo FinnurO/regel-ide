@@ -1,0 +1,1381 @@
+{
+ "fro": "20261225:kildehjemmel",
+ "nokkel": [
+  {
+   "id": "kh001",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "f61699bc-b58e-4709-b269-b38cd7f2f5b1",
+   "ekstern_id": "1I4Y",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh002",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "bc3983ab-cb10-4d09-98b4-2550d6b6d95b",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/tannpleier/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh003",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "ffbaea12-f4d9-4af2-9687-dccc848552ba",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/ambulansearbeider/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh004",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "3d792808-5a18-46a4-8724-167adf73e57d",
+   "ekstern_id": "QX",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh005",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "cfc93219-78d5-4b2b-be8c-66bfcafad95e",
+   "ekstern_id": "RF",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh006",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "af97b93b-7c91-4274-a58a-f90d18a3ec77",
+   "ekstern_id": "11F",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/02/04/448/nor/§6"
+  },
+  {
+   "id": "kh007",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "641405e9-b8e9-4431-8c54-46df9ee1a989",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/provisorfarmasoyt-master/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh008",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "e04dc493-cbfc-44e3-9ef3-523713fc3f88",
+   "ekstern_id": "app_ssb_ra0836-02",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh009",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "edd5ddc0-aa08-4e6f-aa66-f48fc4a89202",
+   "ekstern_id": "RA",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh010",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "641d636a-9e4f-493d-8bac-d16b413bcbf9",
+   "ekstern_id": "app_ssb_ra0840-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh011",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "37ed9860-2e88-4227-9a39-c33ede928fa0",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/optiker/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh012",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "495d2c08-41a8-4b43-be3d-90b7f3e7b1c8",
+   "ekstern_id": "R5",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh013",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "305cab0a-2405-4ba5-b6c3-1167e2673f89",
+   "ekstern_id": "C3",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2014/05/06/607/nor/§14"
+  },
+  {
+   "id": "kh014",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "d4a05242-75b2-47e0-b03b-4984d0f61064",
+   "ekstern_id": "6A",
+   "hjemmel": "https://lovdata.no/eli/lov/1992/12/04/127/nor/§2-11"
+  },
+  {
+   "id": "kh015",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "0aa31cf0-e030-4ab8-a815-4ddb5bc8fda7",
+   "ekstern_id": "TDZ",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2002/03/15/276/nor/§4"
+  },
+  {
+   "id": "kh016",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "2d2d68e7-d97b-4aba-91de-42af09919c82",
+   "ekstern_id": "/skjemaoversikt/finanstilsynet/etablering-av-forvaltningsselskap-for-verdipapirfond/",
+   "hjemmel": "https://lovdata.no/eli/lov/2011/11/25/44/nor/§2-2"
+  },
+  {
+   "id": "kh017",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "600e3a43-4def-45d9-b68a-65ae2e876682",
+   "ekstern_id": "1RQO",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-5-2"
+  },
+  {
+   "id": "kh018",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "b26d483a-0887-49d9-9cb4-d5b06468967e",
+   "ekstern_id": "G7U",
+   "hjemmel": "https://lovdata.no/eli/lov/1996/11/29/72/nor/§6-1"
+  },
+  {
+   "id": "kh019",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "ffa258c1-ead9-4f0a-99cf-e1b84003a2a5",
+   "ekstern_id": "62",
+   "hjemmel": "https://lovdata.no/eli/lov/1992/12/04/127/nor/§2-11"
+  },
+  {
+   "id": "kh020",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "d48b6e9d-118a-4551-ab9e-399454deda7d",
+   "ekstern_id": "10Y",
+   "hjemmel": "https://lovdata.no/eli/lov/2005/05/27/31/nor/§11"
+  },
+  {
+   "id": "kh021",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "a941fd72-7a29-4215-9b78-549a61179ab1",
+   "ekstern_id": "19KC",
+   "hjemmel": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§14"
+  },
+  {
+   "id": "kh022",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "c8eb82dc-8546-4021-bce0-e20269d7f642",
+   "ekstern_id": "K48",
+   "hjemmel": "https://lovdata.no/eli/lov/2014/06/20/28/nor/§4-6"
+  },
+  {
+   "id": "kh023",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "be304be0-e0a9-46ea-a282-9744450fdeae",
+   "ekstern_id": "17ZS",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor/§7"
+  },
+  {
+   "id": "kh024",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "a451b43c-62be-46f7-97c1-0e56e1698e80",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/naprapat/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh025",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "c030f3e3-144b-4869-8e52-11b48025220c",
+   "ekstern_id": "A2C",
+   "hjemmel": "https://lovdata.no/eli/lov/2004/12/17/99/nor/§8"
+  },
+  {
+   "id": "kh026",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "d4882932-5aff-489c-97e8-d8fb420cb7ea",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/tannlege/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh027",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "d7699e08-4e59-4358-bceb-7ecac69f02f4",
+   "ekstern_id": "WF",
+   "hjemmel": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§7-10"
+  },
+  {
+   "id": "kh028",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "5deff8d7-a376-4462-9ed1-54a55001df65",
+   "ekstern_id": "RY",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh029",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "0c463363-4bdd-47ff-a970-194072b8fff7",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/audiograf/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh030",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "cf7d5b31-c927-469a-9ba1-5a7314fe7eac",
+   "ekstern_id": "17ZW",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh031",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "8cf72ecf-7e9b-4bdc-8187-7445e9f0585a",
+   "ekstern_id": "Z5",
+   "hjemmel": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§49"
+  },
+  {
+   "id": "kh032",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "f2f13bea-f16b-4d66-824e-e3aaa3399597",
+   "ekstern_id": "GS",
+   "hjemmel": "https://lovdata.no/eli/lov/2011/11/25/44/nor/§11-3/ledd-1"
+  },
+  {
+   "id": "kh033",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "92eb0e36-b9fe-497e-802f-ceb65f14d7db",
+   "ekstern_id": "PJB",
+   "hjemmel": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-4"
+  },
+  {
+   "id": "kh034",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "ea77e466-d63e-42df-9360-567d5927174d",
+   "ekstern_id": "11VB",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2020/12/15/2874/nor/§11"
+  },
+  {
+   "id": "kh035",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "410f52e8-3ebe-4e21-b7de-8a1015c0c398",
+   "ekstern_id": "PA",
+   "hjemmel": "https://lovdata.no/eli/lov/1981/03/13/6/nor/§49"
+  },
+  {
+   "id": "kh036",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "b93cd811-060f-48f8-a23d-21eb25c9a99f",
+   "ekstern_id": "RG",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/31/nor/§5-3"
+  },
+  {
+   "id": "kh037",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "563838b1-17df-417b-88e3-80f9e5195b42",
+   "ekstern_id": "UXR",
+   "hjemmel": "https://lovdata.no/eli/lov/2005/06/17/62/nor/§5-2"
+  },
+  {
+   "id": "kh038",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "026f3ad5-8e8b-4190-8a49-781c12123ce6",
+   "ekstern_id": "app_ssb_ra0255-02",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh039",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "c2775db8-af72-49f5-9689-ac83143d3b05",
+   "ekstern_id": "app_ssb_rs0366-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh040",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "93c1b272-c831-4d75-8a77-f5a1d947aaca",
+   "ekstern_id": "NP",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh041",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "ef645c3a-50fc-4ce5-abc1-ac530c22033a",
+   "ekstern_id": "S1",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh042",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "b3e79e13-f88f-4958-9189-39dab5da68d0",
+   "ekstern_id": "app_ssb_ra0836-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh043",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "c453e76a-7f1a-41ab-943f-eabd4fa3631d",
+   "ekstern_id": "1RQF",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-3-4/ledd-1"
+  },
+  {
+   "id": "kh044",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "91728d8a-0289-431b-9675-39b43171132d",
+   "ekstern_id": "1RQJ",
+   "hjemmel": "https://lovdata.no/eli/forskrift/1999/11/19/1158/nor/§16-10-7"
+  },
+  {
+   "id": "kh045",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "0366f47d-3e2a-4dec-b30c-fb4760562068",
+   "ekstern_id": "180W",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh046",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "cfdb9ffe-7b9c-44a0-8ffd-6a9704c8da65",
+   "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/kostnadsindeks-for-lastebiltransportnew-page/",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh047",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "4eed13c8-2e7b-4081-be46-c859d8bea70d",
+   "ekstern_id": "app_ssb_ra0869-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh048",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "ee61f2b0-9854-48d4-aa5d-b9d8700d4b78",
+   "ekstern_id": "11J",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§8"
+  },
+  {
+   "id": "kh049",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "7e825653-92ed-44bb-9f07-bbf01ffe2334",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/ergoterapeut/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh050",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "0bb7ead8-c2da-4af8-a61c-d8cd38155992",
+   "ekstern_id": "1RPE",
+   "hjemmel": "https://lovdata.no/eli/lov/2021/12/22/163/nor/§3-3"
+  },
+  {
+   "id": "kh051",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "8eb0e4a3-1110-411e-a72d-3b43984d4fb2",
+   "ekstern_id": "DR",
+   "hjemmel": "https://lovdata.no/eli/lov/2004/12/10/76/nor/§8"
+  },
+  {
+   "id": "kh052",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "4a96cc5b-b8fd-4845-ac07-6cb32048c383",
+   "ekstern_id": "NK",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh053",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "4acef4d8-1265-40ce-8466-feb043f6e418",
+   "ekstern_id": "RO",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh054",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "cdbc1e3f-d3a6-4cc2-a238-9772e1809833",
+   "ekstern_id": "ZR",
+   "hjemmel": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-2"
+  },
+  {
+   "id": "kh055",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "ddc8efba-3315-4bd2-a5c5-8e66035e54d6",
+   "ekstern_id": "CM",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2009/12/23/1842/nor/§1-8"
+  },
+  {
+   "id": "kh056",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "9b45d3f5-ef8c-4df3-a817-e1620dc4d8c0",
+   "ekstern_id": "1807",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2009/07/03/971/nor/§3"
+  },
+  {
+   "id": "kh057",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "9c1b7b58-9616-441b-a1a2-80cd73548661",
+   "ekstern_id": "DY8",
+   "hjemmel": "https://lovdata.no/eli/forskrift/1996/12/20/1343/nor/§6"
+  },
+  {
+   "id": "kh058",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "f7f7dbd4-e279-4064-b976-85ff1fd64d90",
+   "ekstern_id": "XP",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-7-1"
+  },
+  {
+   "id": "kh059",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "a1ec88f7-827b-420e-a1c9-e109806df192",
+   "ekstern_id": "app_ssb_ra0830-02",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh060",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "eed9b58a-eeac-431d-9319-119164a99b7b",
+   "ekstern_id": "X5",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§8-8-2"
+  },
+  {
+   "id": "kh061",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "b7118087-1b47-49fe-88cb-289168bdf00a",
+   "ekstern_id": "17ZK",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh062",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "55924e3b-affc-468b-b479-ba8bb4ee890c",
+   "ekstern_id": "app_ssb_ra3002-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh063",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "fbe58d2a-0f84-401e-bc17-97e5ba708ad7",
+   "ekstern_id": "1RYW",
+   "hjemmel": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-2"
+  },
+  {
+   "id": "kh064",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "37dda7b7-9cc8-4031-aa77-5f0dd36c2425",
+   "ekstern_id": "179Z",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2006/09/01/1019/nor/§10"
+  },
+  {
+   "id": "kh065",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "dd586d30-7def-4251-a950-99f079aa5d05",
+   "ekstern_id": "ZX",
+   "hjemmel": "https://lovdata.no/eli/lov/1984/06/08/58/nor/§79"
+  },
+  {
+   "id": "kh066",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "ff450cca-5180-405f-9c5f-9ffbf70c28bf",
+   "ekstern_id": "app_ssb_ra0874-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh067",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "3ee776ad-6e9d-4c38-88f1-d3da91a77e23",
+   "ekstern_id": "ZU",
+   "hjemmel": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-2"
+  },
+  {
+   "id": "kh068",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "984e903c-e8c2-4f96-b6c5-82586ec5e668",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/bioingenior/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh069",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "c35a9990-1a5d-412f-9d90-fee20c381690",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/reseptarfarmasoyt/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh070",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "02e78c47-f41f-4a78-a0b7-54ad226408b9",
+   "ekstern_id": "PIB",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2017/12/13/2004/nor/§13"
+  },
+  {
+   "id": "kh071",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "300cf2dd-ab1d-4191-a4a5-b9bbe239f859",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/radiograf/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh072",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "60ee831d-e65b-4794-a590-2a5e7b789f81",
+   "ekstern_id": "app_ssb_ra0834-02",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh073",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "1b61673f-f950-43b6-b238-26bbfc0a35a6",
+   "ekstern_id": "15QK",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh074",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "b4bc19c7-89d5-4d74-82a4-398f8bb2115d",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/tanntekniker/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh075",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "43d29bab-5264-4d6a-887a-a7e3f2b1d962",
+   "ekstern_id": "1S6X",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh076",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "16f8cf17-0935-486b-9868-a96ee216db4c",
+   "ekstern_id": "app_ssb_ra0828-02",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh077",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "d6d4fbc8-01e6-420f-85da-4a6fd3d1f145",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/osteopat/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh078",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "b0af2ecd-be5e-4df8-bbb4-fdfac79017fe",
+   "ekstern_id": "Y0",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-5-1"
+  },
+  {
+   "id": "kh079",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "c29a15bd-1342-4b41-8e2e-4d013ec07cfa",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/kiropraktor/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh080",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "a1acf09a-a108-4d68-8b7a-0084fa256d85",
+   "ekstern_id": "app_ssb_ra0826-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh081",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "35c09004-8517-4e9d-82e4-e14ff46ea8a9",
+   "ekstern_id": "RT",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh082",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "16a98c8b-fd50-46cc-a5d6-42bdcf81c91e",
+   "ekstern_id": "app_ssb_ra0835-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh083",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "c975e0b6-a75f-4bf3-b044-f5be680afac3",
+   "ekstern_id": "R4",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh084",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "f7d7422e-26bf-47ec-9693-14fe175147b0",
+   "ekstern_id": "RI",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh085",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "08fed7ef-a6d5-462d-a644-7b051e67d6ed",
+   "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/prisindeks-for-nye-flerboliger2/",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh086",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "5860a4aa-3e8b-4293-939a-ba6ba56b7f00",
+   "ekstern_id": "EOA",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2010/06/14/887/nor/§12"
+  },
+  {
+   "id": "kh087",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "67fbefec-d503-44c1-85ce-e83418d16bc2",
+   "ekstern_id": "QZ",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh088",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "359830fb-1e38-4a54-8ab4-ce1edf6faa92",
+   "ekstern_id": "app_ssb_ra0819-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh089",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "bc638e0b-8e27-4e01-ae35-dde4a3500bca",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/sykepleier/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh090",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "16ce0ff3-7680-4391-9665-1c5b17c26150",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/paramedisiner/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh091",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "41197f64-53b8-445e-a167-49857de7e153",
+   "ekstern_id": "RTT",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2017/12/13/2004/nor/§18"
+  },
+  {
+   "id": "kh092",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "1f8e7543-3656-4cfb-a405-e9e81acf7e9c",
+   "ekstern_id": "XO",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§7-7-1"
+  },
+  {
+   "id": "kh093",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "a325a4ca-51b3-46bd-a8a9-688b565e8aeb",
+   "ekstern_id": "6V",
+   "hjemmel": "https://lovdata.no/eli/lov/2008/05/15/35/nor/§117"
+  },
+  {
+   "id": "kh094",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "a9e8240d-0890-4b8b-9e83-77bbc858a956",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/ortopediingenior/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh095",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "4ddf0c5d-9740-424a-a444-7f7e8aa8b4b9",
+   "ekstern_id": "5R",
+   "hjemmel": "https://lovdata.no/eli/lov/1992/12/04/127/nor/§2-11"
+  },
+  {
+   "id": "kh096",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "083f8cd2-a694-475c-91e8-199a4d351e4b",
+   "ekstern_id": "app_ssb_ra0040-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh097",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "9c346b1e-17ac-46a5-9d1c-6690077034ac",
+   "ekstern_id": "19KS",
+   "hjemmel": "https://lovdata.no/eli/forskrift/1999/10/01/1069/nor/§6"
+  },
+  {
+   "id": "kh098",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "8d8a937f-14ff-4475-ae42-a4fabc7efd1f",
+   "ekstern_id": "15OR",
+   "hjemmel": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§14"
+  },
+  {
+   "id": "kh099",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "1b414a83-cd01-49d6-9ef8-2a13084c8cfc",
+   "ekstern_id": "51",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/70/nor/§39"
+  },
+  {
+   "id": "kh100",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "bd6e250e-e893-43c9-b912-6500d6df55b3",
+   "ekstern_id": "app_ssb_ra0842-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh101",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "cd9dd738-bc4c-48d1-863c-0d2764ebca4e",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/lege/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh102",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "89ae2169-d86b-408e-b49a-a51206dbb20c",
+   "ekstern_id": "app_ssb_ra0351-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh103",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "6ab695cb-62c0-46f3-8dd1-bedc86d4392a",
+   "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/statens-sentrale-tjenestemannsregister/",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh104",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "1d9ffecf-87ff-4033-8a94-849450bb3476",
+   "ekstern_id": "69",
+   "hjemmel": "https://lovdata.no/eli/forskrift/1997/02/28/153/nor/§1-3"
+  },
+  {
+   "id": "kh105",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "80570aa8-afb9-4209-9c91-25e47467f94f",
+   "ekstern_id": "1Q",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/02/16/426/nor/§23"
+  },
+  {
+   "id": "kh106",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "b5c8b599-415a-4c35-8a99-a16afdb04e24",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/klinisk-ernaringsfysiolog/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh107",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "1192197a-45d9-4c04-9a7b-b51f89be93eb",
+   "ekstern_id": "app_ssb_ra0827-02",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh108",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "e4e9c02b-c84b-4b9b-a00a-fea1060940f4",
+   "ekstern_id": "2BW",
+   "hjemmel": "https://lovdata.no/eli/lov/2007/06/29/75/nor/§19-2/ledd-1"
+  },
+  {
+   "id": "kh109",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "ff1fb944-9666-4359-b57d-f9e1b748f132",
+   "ekstern_id": "app_ssb_ra1403-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh110",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "69dea965-8c95-468b-89c3-61d343259006",
+   "ekstern_id": "UXL",
+   "hjemmel": "https://lovdata.no/eli/lov/2005/06/17/62/nor/§5-3"
+  },
+  {
+   "id": "kh111",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "a6050ada-572a-492a-a248-e07d282551db",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/helsesekretar/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh112",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "56f43b00-2f47-424e-992b-2e9d5e164819",
+   "ekstern_id": "67",
+   "hjemmel": "https://lovdata.no/eli/lov/1992/12/04/127/nor/§2-11"
+  },
+  {
+   "id": "kh113",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "eea3ecdc-73d0-4a2c-99ec-86a8107016da",
+   "ekstern_id": "/skjemaoversikt/skatteetaten/skattemelding-for-forhandsfastsetting-av-skatt-pa-inntekt-utenlandsk-arbeidstakertax-return-for-advance-assessment-of-foreign-employee/",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2016/11/23/1360/nor/§8-2-4"
+  },
+  {
+   "id": "kh114",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "a6211c38-11c7-4f3d-8c4c-594d8b76c23c",
+   "ekstern_id": "O1",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh115",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "65bb94a0-b4a7-4f84-ae0a-3db4ae70a30d",
+   "ekstern_id": "2U",
+   "hjemmel": "https://lovdata.no/eli/lov/1976/06/11/79/nor/§6b"
+  },
+  {
+   "id": "kh116",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "a91625a0-dd92-427c-80f6-835bcdfe43c5",
+   "ekstern_id": "app_ssb_ra0857-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh117",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "4354c019-b41a-4c29-839c-618cfd77d33b",
+   "ekstern_id": "1LXK",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2010/02/26/247/nor/§4"
+  },
+  {
+   "id": "kh118",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "d7af2f25-06fc-41b5-8e50-7cba8c1029b1",
+   "ekstern_id": "15Q8",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh119",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "1c76e244-d15b-439e-ac56-5ee15d7627f4",
+   "ekstern_id": "app_ssb_ra1000-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh120",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "ecd126b4-eb69-4f65-bf80-7caf1100392d",
+   "ekstern_id": "ZS",
+   "hjemmel": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-2"
+  },
+  {
+   "id": "kh121",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "476afdfb-0222-40b7-b1fc-465ff80c9a9c",
+   "ekstern_id": "app_ssb_ra0505-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh122",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "c24d9f44-8a6d-45a1-9280-3dcf5d2f6da8",
+   "ekstern_id": "app_ssb_ra0828-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh123",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "e5ef486a-5c3f-4e18-8f93-6522efbc6bbb",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/perfusjonist/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh124",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "8248ea2a-3670-4138-bae5-1baa82e26e6c",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/apotektekniker/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh125",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "4ef20cda-2161-4a36-9490-eed8ca63f702",
+   "ekstern_id": "101",
+   "hjemmel": "https://lovdata.no/eli/lov/1984/06/08/58/nor/§79"
+  },
+  {
+   "id": "kh126",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "45b333e3-1728-4c6e-a6e9-456ab9f155c9",
+   "ekstern_id": "DY6",
+   "hjemmel": "https://lovdata.no/eli/forskrift/1996/12/20/1343/nor/§6"
+  },
+  {
+   "id": "kh127",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "ac1f141b-eb5b-4f8a-8626-ced2dd52340a",
+   "ekstern_id": "19KE",
+   "hjemmel": "https://lovdata.no/eli/forskrift/1999/10/01/1069/nor/§6"
+  },
+  {
+   "id": "kh128",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "8b403d66-0659-4694-9d59-b2e2a01e8f00",
+   "ekstern_id": "BX",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2008/06/17/822/nor/§38"
+  },
+  {
+   "id": "kh129",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "4f95c6a2-6743-496b-9bf7-d3e2ad56c867",
+   "ekstern_id": "S0",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh130",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "3538960f-f0ea-4a03-af06-75bd9f5358b5",
+   "ekstern_id": "P8",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh131",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "8a3540fa-7e5a-46b0-a1c9-df1327bacf0a",
+   "ekstern_id": "19IY",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2000/12/01/1333/nor/§27"
+  },
+  {
+   "id": "kh132",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "c1ef1705-0c6f-44df-9102-232e352deca5",
+   "ekstern_id": "CL",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2009/12/23/1842/nor/§1-9"
+  },
+  {
+   "id": "kh133",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "a6b06f09-50c1-4236-b68d-480eb0ea69f4",
+   "ekstern_id": "1TOB",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh134",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "f6094fa2-5177-47ab-a8e1-182096120311",
+   "ekstern_id": "RH",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh135",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "7cc70cdc-cdab-46b7-a1f6-b9f463a8d76d",
+   "ekstern_id": "ND",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+  },
+  {
+   "id": "kh136",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "21840da7-b790-4749-946a-2bb3c9b534ad",
+   "ekstern_id": "FF",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2010/04/29/611/nor/§35"
+  },
+  {
+   "id": "kh137",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "971630c3-71dd-49a5-8242-b26a800c0db6",
+   "ekstern_id": "1SFW",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2007/06/29/876/nor/§17-5"
+  },
+  {
+   "id": "kh138",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "33b8ef1d-54e5-4e3c-9791-cff44af5fcac",
+   "ekstern_id": "app_ssb_ra0832-02",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh139",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "947559d5-ba5d-4eca-afa8-f3dc41966655",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/psykolog/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh140",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "c0cd4918-681f-4308-be28-2d3c090048be",
+   "ekstern_id": "3WC",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2009/12/18/1600/nor/§7-11"
+  },
+  {
+   "id": "kh141",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "090c80ab-86e9-4798-80ca-abe6e1945fca",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/fotterapeut/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh142",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "fe884a42-b40f-4461-ab24-085fc7bf6ced",
+   "ekstern_id": "ZZ",
+   "hjemmel": "https://lovdata.no/eli/lov/1984/06/08/58/nor/§79"
+  },
+  {
+   "id": "kh143",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "4676274f-4ecf-4a8f-9d9b-dbfebadbb667",
+   "ekstern_id": "app_ssb_rs1001-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh144",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "26c6b887-f0a7-425a-883f-31a42a13fc76",
+   "ekstern_id": "/skjemaoversikt/finanstilsynet/solvens-ii-finansiell-stabilitet-arsrapportering-foretak/",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2015/08/25/999/nor/§61"
+  },
+  {
+   "id": "kh145",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "ef2a033a-98d9-4947-b30d-22580b9518aa",
+   "ekstern_id": "ZW",
+   "hjemmel": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-2"
+  },
+  {
+   "id": "kh146",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "670c3f6a-c7ae-4ed4-b8f6-8c659f5ec3d3",
+   "ekstern_id": "SKI",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2013/06/19/739/nor/§3"
+  },
+  {
+   "id": "kh147",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "a753c525-4db7-445c-9041-4b83f968d012",
+   "ekstern_id": "GX",
+   "hjemmel": "https://lovdata.no/eli/forskrift/1999/08/23/957/nor/§1-4"
+  },
+  {
+   "id": "kh148",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "bbbf1ec7-caf3-456b-8305-bda9e4ba8616",
+   "ekstern_id": "TE5",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh149",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "c25dfe3b-fd90-4508-a7a1-3251e9e968ea",
+   "ekstern_id": "/skjemaoversikt/finanstilsynet/tillatelse-til-a-drive-pensjonsforetak/",
+   "hjemmel": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§3-1"
+  },
+  {
+   "id": "kh150",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "f7a305c1-801c-4507-ad5b-ae5b97b9f0c6",
+   "ekstern_id": "6B",
+   "hjemmel": "https://lovdata.no/eli/lov/1992/12/04/127/nor/§2-11"
+  },
+  {
+   "id": "kh151",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "2b780f03-d05e-4a7d-bce6-f7c346309a85",
+   "ekstern_id": "1JMD",
+   "hjemmel": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§8-13"
+  },
+  {
+   "id": "kh152",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "c2c54d26-1e68-4fc2-8ed9-188449c64ba1",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/helsefagarbeider/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh153",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "9c0d2747-562e-400a-bc9b-ac0001cb6b1b",
+   "ekstern_id": "RJ",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh154",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "a973304a-573b-4a14-8d56-c52ca453d8c9",
+   "ekstern_id": "19J7",
+   "hjemmel": "https://lovdata.no/eli/lov/2003/12/19/124/nor/§14"
+  },
+  {
+   "id": "kh155",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "bcf673bd-5888-444b-81d1-70504bbb4061",
+   "ekstern_id": "DYA",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2015/04/30/426/nor/§6"
+  },
+  {
+   "id": "kh156",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "3cf6e1cd-3bf5-4bc8-8762-74213322708a",
+   "ekstern_id": "ZT",
+   "hjemmel": "https://lovdata.no/eli/lov/1998/07/17/56/nor/§8-2"
+  },
+  {
+   "id": "kh157",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "6d72bebc-8ed0-40f0-93d7-67e84813d835",
+   "ekstern_id": "5FZ",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh158",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "9775d8ed-e75f-43e5-af9a-a53f1deeda12",
+   "ekstern_id": "Q0",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh159",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "90fa9c28-4cc9-4648-94ea-48fb3f3bd8fd",
+   "ekstern_id": "68S",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh160",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_ressurs",
+   "ekstern_kilde_id": "990bd0e2-cc6f-4dd0-a00c-eff1b8184a48",
+   "ekstern_id": "app_ssb_rs0182-01",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh161",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "2079a641-79b8-47b8-bba0-1ddf00056974",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/manuellterapeut/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh162",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "dce7a2a5-5a23-4773-801f-4ae07d869e26",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/vernepleier/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh163",
+   "monster": "helsepersonell-autorisasjon-48a",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "d473c2dd-5923-4d27-9c2e-1e1cf6dff223",
+   "ekstern_id": "/skjemaoversikt/helsedirektoratet-godkjenning-av-utenlandske-yrkeskvalifikasjoner/jordmor/",
+   "hjemmel": "https://lovdata.no/eli/lov/1999/07/02/64/nor/§48a/ledd-1"
+  },
+  {
+   "id": "kh164",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "b6af2c90-79ef-4886-b419-c2efee0066f9",
+   "ekstern_id": "/skjemaoversikt/mattilsynet/godkjenning-av-anlegg-for-overforing-av-sad-og-embryo/",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2022/04/06/630/nor/§3"
+  },
+  {
+   "id": "kh165",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "7eb7e327-c694-4915-8f86-2a49af9cb1f6",
+   "ekstern_id": "NF",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10"
+  },
+  {
+   "id": "kh166",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "701ab658-a9a6-4b11-9ad2-4fd37fee5671",
+   "ekstern_id": "EOE",
+   "hjemmel": "https://lovdata.no/eli/lov/2007/06/15/40/nor/§38"
+  },
+  {
+   "id": "kh167",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "70a38c86-28d0-4115-9e62-f13558acf564",
+   "ekstern_id": "102",
+   "hjemmel": "https://lovdata.no/eli/lov/1984/06/08/58/nor/§79"
+  },
+  {
+   "id": "kh168",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "fddeae72-cd4c-45b8-96d2-8c3b0c0eced5",
+   "ekstern_id": "180N",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2009/07/03/971/nor/§3"
+  },
+  {
+   "id": "kh169",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "c7c83bef-a6ae-4da8-82d0-c378ac45ffea",
+   "ekstern_id": "TE7",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh170",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "altinn_skjemaoversikt",
+   "ekstern_kilde_id": "4e087c32-c946-4b17-938a-280f67f3941b",
+   "ekstern_id": "/skjemaoversikt/statistisk-sentralbyra/pris-pa-tjenester/",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh171",
+   "monster": "ssb-statistikkloven-10",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "2a5d4c04-5f5e-4770-bd1a-54e2a220379d",
+   "ekstern_id": "R1",
+   "hjemmel": "https://lovdata.no/eli/lov/2019/06/21/32/nor/§10/ledd-1"
+  },
+  {
+   "id": "kh172",
+   "monster": "kilde-pliktparagraf",
+   "kilde": "oppgaveregister_skjema",
+   "ekstern_kilde_id": "76586a4d-0fbc-4116-9308-ec3f7910376a",
+   "ekstern_id": "PJE",
+   "hjemmel": "https://lovdata.no/eli/forskrift/2013/06/19/718/nor/§17"
+  }
+ ]
+}
