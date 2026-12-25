@@ -391,7 +391,11 @@
     var e = data.enheter.filter(function (x) { return x.orgnr === orgnr; })[0];
     if (!e) { ut.innerHTML = ''; document.getElementById('e-antall').textContent = ''; return; }
     document.getElementById('e-antall').textContent = e.skjema + ' skjema' + (e.sentraliserte_oppgaver ? ', ' + e.sentraliserte_oppgaver + ' sentraliserte oppgaver' : '');
-    if (!e.fil) { ut.innerHTML = '<p>Ingen skjema funnet for ' + S.esc(e.navn) + '.</p>'; return; }
+    // [Ny, prosjekteierens avgjørelse 2026-12-25] Et ekstra medlem (Oslo kommune blant fylkeskommunene) får grunnen og hjemmelen øverst.
+    var ekstra = e.ekstra_medlem ? '<p>' + pill('neutral', 'Også medlem av ' + ORD.flertall, 'Ekstra medlem av gruppen, ikke på forvaltningsnivået') + ' ' +
+      S.esc(e.ekstra_medlem.grunn) + (e.ekstra_medlem.eli && S.lovdataLenke(e.ekstra_medlem.eli) ? ' <a href="' + S.esc(S.lovdataLenke(e.ekstra_medlem.eli)) +
+      '" target="_blank" rel="noopener">' + S.esc(e.ekstra_medlem.hjemmel || 'Lovdata') + '</a>' : '') + '</p>' : '';
+    if (!e.fil) { ut.innerHTML = ekstra + '<p>Ingen skjema funnet for ' + S.esc(e.navn) + ' i kilden.</p>'; return; }
     ut.innerHTML = '<p>Laster …</p>';
     S.fetchData('gruppetjenester/' + GRUPPE + '/' + e.fil).then(function (d) {
       var ider = Object.keys(d.skjema);
@@ -406,7 +410,7 @@
         return '<h3>' + tittel + ' (' + liste.length + ')</h3>' + (liste.length ? '<div class="table-scroll"><table class="ds-table data-table kt-tabell"><thead><tr>' +
           '<th scope="col">Tjeneste</th><th scope="col">Skjema</th></tr></thead><tbody>' + liste.map(rad).join('') + '</tbody></table></div>' : '<p>Ingen.</p>');
       }
-      var html = d.i_gruppen ? '' : '<p>' + S.esc(d.navn) + ' hører ikke til gruppen, men eier skjema i kilden. Skjemaene står her for å vise hvor de er plassert.</p>';
+      var html = ekstra + (d.i_gruppen ? '' : '<p>' + S.esc(d.navn) + ' hører ikke til gruppen, men eier skjema i kilden. Skjemaene står her for å vise hvor de er plassert.</p>');
       if (d.sentraliserte_oppgaver.length) {
         html += '<h3>Sentraliserte oppgaver lagt hit (' + d.sentraliserte_oppgaver.length + ')</h3><ul>' + d.sentraliserte_oppgaver.map(function (i) {
           return '<li><a href="#m-' + S.esc(i) + '">' + S.esc(perId[i] ? perId[i].tittel : i) + '</a></li>'; }).join('') + '</ul>';
@@ -452,8 +456,12 @@
       'Én master er én vedtakstype eller ett lovfestet tilbud med egen hjemmel; endring, klage og vedlegg er handlinger under masteren. ' +
       (GRUPPE === 'statsforvalter' ? t.klager_som_handling + ' klageoppgaver er handlinger under førsteinstansens master, og ' + t.sentraliserte +
         ' mastere er sentralisert til ett eller noen få embeter. ' : '') +
-      t.ikke_mastere + ' kandidater er tatt ut (interne oppgaver, statlige vedtak og dubletter).';
-    var boks = [[t.lovpalagte, 'lovpålagte tjenester'], [t.kompetanser, 'kompetanser'], [d.tilleggstyper.length, 'typer tilleggstjenester']];
+      t.ikke_mastere + ' kandidater er tatt ut (interne oppgaver, statlige vedtak og dubletter). ' +
+      'Gruppen har ' + t.medlemmer + ' medlemmer.' + (d.enheter.some(function (e) { return e.ekstra_medlem; })
+        ? ' ' + d.enheter.filter(function (e) { return e.ekstra_medlem; }).map(function (e) { return e.navn; }).join(' og ') +
+          ' er med fordi den er kommune og har fylkeskommunens oppgaver (kommuneloven § 3-1).' : '');
+    // [ENDRET, prosjekteierens avgjørelse 2026-12-25] Antall i gruppen (fylkeskommunene er 15 med Oslo kommune).
+    var boks = [[t.medlemmer, 'medlemmer i gruppen'], [t.lovpalagte, 'lovpålagte tjenester'], [t.kompetanser, 'kompetanser'], [d.tilleggstyper.length, 'typer tilleggstjenester']];
     if (GRUPPE === 'statsforvalter') boks.push([t.klager_som_handling, 'klager som handling'], [t.sentraliserte, 'sentraliserte oppgaver']);
     boks.push([t.skjema_i_kilden, 'skjema i kilden'], [t.skjema_til_master, koblet() ? 'skjema koblet til en master' : 'skjema foreslått koblet til en master']);
     document.getElementById('tall').innerHTML = boks.map(function (x) {

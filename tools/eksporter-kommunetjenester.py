@@ -9,6 +9,8 @@ Leser bare filer i repoet, ingen database og ingen API:
 - data/fasit/tjenester/kommune-mastere/avvik/lokale-regler-oversikt.json (lokale regler fra kommunenes og de interkommunale selskapenes egne
   nettsider, bare metadata: tittel, dato, kildetype, hjemmel med status, tjenesteområde, kilde-URL, IKS og om regelen er målt sikker;
   tekstene publiseres aldri). [ENDRET, runde 2 2026-12-25] Runde 2 med IKS og målingen i presisjon/maling-lokale-r2.json.
+  [ENDRET, prosjekteierens avgjørelse 2026-12-25] Postene fra interkommunale selskaper er ikke lokale regler på kommunesiden; selskapene står som
+  kilde (`iks_kilder`: navn, organisasjonsnummer, lenke og antall dokumenter), uten kobling til en tjeneste.
 
 Skriver nettside/data/kommunetjenester/:
 - oversikt.json: masterne og tilleggstypene med formål, resultat, hjemmel, variasjonsnivå, måling og dekning; uklarhetene; tellerne og
@@ -59,9 +61,11 @@ LOKALE_UKLARHETER = [
     {"tema": "Lokale regler: kommuner uten treff", "tekst": "355 av 357 kommuner har regler fra egne nettsider. Bærum har bare regler fra "
      "interkommunale selskaper, fordi nettstedet stopper automatiske besøk (botvern), og det er ikke forsøkt omgått. Guovdageaidnu har også bare "
      "regler fra selskaper. Mangler en lokal regel her, betyr det ikke at kommunen ikke har den.", "kilde": "biblioteket over lokale regler"},
-    {"tema": "Lokale regler: interkommunale selskaper", "tekst": "Regler fra 63 interkommunale selskaper (renovasjon, brann, havn, vann og avløp) "
-     "er koblet til eierkommunene. Målingen viste at mange er nyheter, informasjonssider eller kommersielle prislister (0,38 riktige), så alle står "
-     "som mulige. Selskaper organisert som aksjeselskap er ikke med, fordi eierne ikke står åpent i Enhetsregisteret.", "kilde": "biblioteket over lokale regler"},
+    # [ENDRET, prosjekteierens avgjørelse 2026-12-25] IKS-postene vises bare som kilde.
+    {"tema": "Lokale regler: interkommunale selskaper", "tekst": "Biblioteket har dokumenter fra 63 interkommunale selskaper (renovasjon, brann, havn, "
+     "vann og avløp). Målingen viste at mange er nyheter, informasjonssider eller kommersielle prislister (0,38 riktige), så de er ikke koblet til en "
+     "tjeneste. Selskapet står som kilde hos eierkommunene, med navn, organisasjonsnummer, lenke og antall dokumenter. Selskaper organisert som "
+     "aksjeselskap er ikke med, fordi eierne ikke står åpent i Enhetsregisteret.", "kilde": "biblioteket over lokale regler"},
     {"tema": "Lokale regler: hjemmel", "tekst": "Hjemmelen er lest fra dokumentet for 977 regler. Den holdt ikke terskelen (0,85), og en hjemmel lest "
      "fra et definisjonsavsnitt, en tabellinje eller en intern henvisning er utelatt. Hjemmel utledet fra tittelen er ikke sikker.", "kilde": "biblioteket over lokale regler"},
     {"tema": "Lokale regler: gyldighet", "tekst": "Skriptet ser ikke om en regel er opphevet eller endret. Kommunene viser ofte også eldre regulativ. "
@@ -113,13 +117,21 @@ def main():
 
     regler_per_kommune = collections.defaultdict(list)
     kommuner_med_regel = collections.defaultdict(set)
+    # [Ny, prosjekteierens avgjørelse 2026-12-25] De interkommunale selskapene som kilde per eierkommune: navn, organisasjonsnummer, lenke og antall
+    # dokumenter, uten kobling til en tjeneste. Postene deres er ikke lokale regler på kommunesiden.
+    iks_per_kommune = collections.defaultdict(list)
+    for k in lokale.get("iks_kilder", []):
+        for knr, n in k["eierkommuner"].items():
+            iks_per_kommune[knr].append({"navn": k["navn"], "organisasjonsnummer": k["organisasjonsnummer"], "lenke": k["lenke"], "omrade": k.get("omrade"),
+                                         "dokumenter": n, "dokumenter_i_alt": k["dokumenter"]})
     for p in lokale["poster"]:
+        if p.get("kilde_eier") == "iks":
+            continue
         # Bare metadata. En hjemmel lest fra feil del av dokumentet (lest_usikker) publiseres ikke.
         regler_per_kommune[p["kommunenummer"]].append({
             **{k: p.get(k) for k in ("tittel", "kildetype", "tjenesteomrade", "dato", "kilde_url", "mastere")},
             "hjemmel": p.get("hjemmel") if p.get("hjemmel_status") != "lest_usikker" else None,
             "hjemmel_status": p.get("hjemmel_status") if p.get("hjemmel_status") != "lest_usikker" else None,
-            "iks": {"navn": p["iks"]["navn"], "organisasjonsnummer": p["iks"]["organisasjonsnummer"]} if p.get("iks") else None,
             "sikker": bool(p.get("sikker"))})
         for m in p["mastere"]:
             kommuner_med_regel[m].add(p["kommunenummer"])
@@ -162,15 +174,16 @@ def main():
         k = kommuner[knr]
         skjema = per_kommune.get(knr, {})
         regler = regler_per_kommune.get(knr, [])
-        if skjema or regler:
-            data = {"kommunenummer": knr, "navn": k["navn"], "orgnr": k["orgnr"], "skjema": {m: v for m, v in sorted(skjema.items())}, "lokale_regler": regler}
+        iks = iks_per_kommune.get(knr, [])
+        if skjema or regler or iks:
+            data = {"kommunenummer": knr, "navn": k["navn"], "orgnr": k["orgnr"], "skjema": {m: v for m, v in sorted(skjema.items())}, "lokale_regler": regler,
+                    "iks_kilder": iks}
             tekst = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
             sjekk(tekst)
             (UT / "kommuner" / f"{knr}.json").write_text(tekst + "\n", encoding="utf-8")
         liste.append({**k, "mastere_med_skjema": len(skjema), "skjema": sum(len(v) for v in skjema.values()), "lokale_regler": len(regler),
                       "lokale_regler_koblet": sum(1 for r in regler if r["mastere"]), "lokale_regler_sikre": sum(1 for r in regler if r["sikker"]),
-                      "lokale_regler_iks": sum(1 for r in regler if r["iks"]),
-                      "fil": f"kommuner/{knr}.json" if (skjema or regler) else None})
+                      "iks_kilder": len(iks), "fil": f"kommuner/{knr}.json" if (skjema or regler or iks) else None})
 
     t = fasit["teller"]
     oversikt = {
@@ -184,14 +197,17 @@ def main():
         "ytre_lister": YTRE,
         "lokale_regler": {"teller": lokale.get("teller", {}), "per_master": lokale.get("per_master", {}), "kontroll": lokale.get("kontroll"),
                           "maling": maling_kort(lokale.get("maling")), "kriterier": lokale.get("kriterier"), "runde": lokale.get("runde"),
-                          "mulige_nivafeil": lokale.get("mulige_nivafeil", {}), "poster": len(lokale["poster"])},
+                          "mulige_nivafeil": lokale.get("mulige_nivafeil", {}),
+                          "poster": sum(1 for p in lokale["poster"] if p.get("kilde_eier") != "iks"),
+                          "iks_kilder": len(lokale.get("iks_kilder", [])), "iks_dokumenter": sum(k["dokumenter"] for k in lokale.get("iks_kilder", []))},
         "kommuner": liste,
     }
     tekst = json.dumps(oversikt, ensure_ascii=False, separators=(",", ":"))
     sjekk(tekst)
     (UT / "oversikt.json").write_text(tekst + "\n", encoding="utf-8")
     print(f"{len(oversikt['mastere'])} mastere, {len(oversikt['tilleggstyper'])} tilleggstyper, {len(liste)} kommuner, "
-          f"{sum(1 for x in liste if x['fil'])} kommunefiler, {len(lokale['poster'])} mulige lokale regler")
+          f"{sum(1 for x in liste if x['fil'])} kommunefiler, {oversikt['lokale_regler']['poster']} lokale regler, "
+          f"{oversikt['lokale_regler']['iks_kilder']} interkommunale selskaper som kilde ({oversikt['lokale_regler']['iks_dokumenter']} dokumenter)")
 
 
 if __name__ == "__main__":
