@@ -2,38 +2,18 @@
  "_kilde": "Håndskrevet. Arbeidet som er satt i gang, men ikke flettet. Statusen oppdateres når arbeidet er flettet.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
  "_vedlikehold": "Når et arbeid er flettet: fjern det her, legg merknaden for PR-en i pr-merknader.json og kjør nettside/tools/eksporter-arbeidslogg.py. Nytt arbeid legges til når det starter.",
- "oppdatert": "2026-12-25",
+ "oppdatert": "2026-12-26",
  "merknad": "Statusen oppdateres når arbeidet er flettet. Da flytter det til «Hva som er gjort».",
  "arbeid": [
   {
-   "id": "p-fk-maling",
-   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "id": "p-uklarheter-avg",
+   "tema": "Skjema og tjenester",
    "startet": "2026-12-25",
-   "tittel": "Ny måling av fylkeskommunenes skjemakobling, og kontroll av det som er rettet",
-   "beskrivelse": "Fylkeskommunenes skjemakobling var rett under terskelen. Feilene er rettet, og et nytt utvalg måles av to nye juristagenter. Tjenester som er rettet etter en måling, kontrolleres mot korpuset og åpne kilder før de kan bli sikre.",
+   "tittel": "Tre juridiske uklarheter avgjøres",
+   "beskrivelse": "Hvem som godkjenner petroleums- og dykkerleger, 37 skjema som pekte mot to ulike tjenester, og hvem som eier avløsningstilskuddet. Avgjørelsen gjelder bare når to uavhengige juristagenter er enige, og hver har kilde i korpuset eller en åpen kilde.",
    "relatert": [
-    612,
-    613
-   ]
-  },
-  {
-   "id": "p-forurensningsforskriften",
-   "tema": "Rettskildene",
-   "startet": "2026-12-25",
-   "tittel": "Forurensningsforskriften i korpuset",
-   "beskrivelse": "Forskriften mangler fordi importen feilet. Uten den står mange av statsforvalternes skjema og noen tjenester med usikker hjemmel. Den hentes fra Lovdatas åpne datasett for sentrale forskrifter (NLOD 2.0), som allerede er lastet ned.",
-   "relatert": [
-    609
-   ]
-  },
-  {
-   "id": "p-lokale-regler",
-   "tema": "Kommunenes tjenester",
-   "startet": "2026-12-25",
-   "tittel": "Feilkoblinger i biblioteket over lokale regler",
-   "beskrivelse": "Juristene fant lokale forskrifter koblet til feil tjeneste, for eksempel vinterforskrifter koblet til ulovlighetsoppfølging og gebyrforskrifter koblet som lokal forskrift. Hele mønstre rettes, og koblingen måles på nytt.",
-   "relatert": [
-    613
+    600,
+    604
    ]
   }
  ]

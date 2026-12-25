@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-arbeidslogg.py: gh pr list --state merged --repo FinnurO/regel-ide (nummer, tittel, flettetidspunkt, lenke) og de håndskrevne merknadene i arbeid/pr-merknader.json. Målingene er regnet fra k av n og kontrollert mot data/fasit/presisjon.json.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2026-12-25T19:27:52Z",
+ "eksportert": "2026-12-25T23:51:39Z",
  "repo": "FinnurO/regel-ide",
  "fra_pr": 583,
  "terskel": {
@@ -10,14 +10,97 @@
   "tekst": "Sikker betyr presisjon minst 0,9 og nedre grense i Wilson-intervallet (95 %) minst 0,8, målt av to uavhengige juristagenter (KI). Et svar er riktig bare når begge sier riktig, og usikker teller som feil."
  },
  "teller": {
-  "logg": 25,
+  "logg": 28,
   "andre": 6,
   "ikke_beskrevet": 0,
   "beslutninger": 20,
-  "sporsmal": 10,
-  "pagar": 3
+  "sporsmal": 11,
+  "pagar": 1
  },
  "logg": [
+  {
+   "nr": 616,
+   "dato": "2026-12-26",
+   "flettet": "2026-12-25T23:48:45Z",
+   "tittel": "Lokale regler runde 3: feilkoblingene rettet som mønstre og målt på nytt",
+   "url": "https://github.com/FinnurO/regel-ide/pull/616",
+   "kategori": "data og metode",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Feilkoblinger i biblioteket over lokale regler er rettet som 27 mønstre, for eksempel vinterforskrifter, skolereglar og SFO-priser. De sikre lokale reglene holder terskelen. Alle koblede lokale regler sett under ett gjør det ikke, og de står fortsatt som mulige. Poster med personnavn i tittelen publiseres ikke.",
+   "presisjon": [
+    {
+     "hva": "Lokale regler merket sikre",
+     "riktige": 56,
+     "n": 60,
+     "presisjon": 0.933,
+     "wilson95": [
+      0.841,
+      0.974
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Alle koblede lokale regler (under terskelen)",
+     "riktige": 42,
+     "n": 60,
+     "presisjon": 0.7,
+     "wilson95": [
+      0.575,
+      0.801
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 615,
+   "dato": "2026-12-26",
+   "flettet": "2026-12-25T23:37:31Z",
+   "tittel": "Måling 5: fylkeskommunenes skjemakobling over terskelen (0,97; 0,886–0,991) og kontrollmåling av rettede mastere",
+   "url": "https://github.com/FinnurO/regel-ide/pull/615",
+   "kategori": "data og metode",
+   "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+   "sammendrag": "Fylkeskommunenes skjemakobling holder nå terskelen etter en ny, uavhengig måling, og 425 skjema er koblet til tjenestene i 11 fylkeskommuner. Tjenester som var rettet etter tidligere målinger, er kontrollert av to nye juristagenter. Det som ble bekreftet, står nå som sikkert. Det som ble funnet feil, er rettet og står som usikkert til det er målt på nytt.",
+   "presisjon": [
+    {
+     "hva": "Fylkeskommunenes skjemakobling (før: 54 av 60)",
+     "riktige": 58,
+     "n": 60,
+     "presisjon": 0.967,
+     "wilson95": [
+      0.886,
+      0.991
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": null
+  },
+  {
+   "nr": 614,
+   "dato": "2026-12-25",
+   "flettet": "2026-12-25T19:33:34Z",
+   "tittel": "Arbeidssiden: #610–#613 og ny pågår-liste",
+   "url": "https://github.com/FinnurO/regel-ide/pull/614",
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #610–#613.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
   {
    "nr": 613,
    "dato": "2026-12-25",
@@ -344,7 +427,7 @@
      ],
      "over_terskel": true,
      "regel": "kommunemaster-lokale-forskrifter",
-     "dato": "2026-12-25",
+     "dato": "2026-12-26",
      "malt_av": "ki-jurist",
      "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
     },
@@ -568,7 +651,7 @@
      ],
      "over_terskel": true,
      "regel": "kommunemaster-lokale-forskrifter",
-     "dato": "2026-12-25",
+     "dato": "2026-12-26",
      "malt_av": "ki-jurist",
      "kilde": "presisjonsregisteret (data/fasit/presisjon.json)"
     },
