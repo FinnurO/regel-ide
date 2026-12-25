@@ -1,0 +1,168 @@
+{
+ "agent": "oppfølgingen av #607 (modellerer, etter feilene i måling 1–3)",
+ "kontrollert": "2026-12-25",
+ "om": "Mønsterrettinger for skjemakoblingen (docs/42 §7). Hvert mønster er en regel over klyngene i én gruppe: «regex» søkes i klyngenavnet (normalisert, små bokstaver), og «fra_mal» begrenser regelen til klynger som etter tidligere runder er tildelt et av målene (master:<id> eller tillegg:<id>). «nytt_mal» eller «ingen_mal» virker som i svar-klynger-*.json. Leses etter svar-klynger-3.json og går foran. Et mønster retter hele feiltypen, ikke bare skjemaet som ble målt.",
+ "monstre": [
+  {
+   "id": "M1",
+   "gruppe": "statsforvalter",
+   "regex": ".",
+   "fra_mal": [
+    "tillegg:sf-t:landbrukstilskudd"
+   ],
+   "ingen_mal": "feil_gruppe",
+   "beskrivelse": "Landbrukstilskudd der kommunen treffer vedtaket, lagt på statsforvalteren.",
+   "funnet_i": "måling 1 (vilttiltak) og måling 3 (avløsning ved sykdom og fødsel), begge enige feil",
+   "begrunnelse": "Mønster M1: tilleggstypen er definert som tilskudd der kommunen treffer vedtaket (statsforvalteren informerer). Da hører skjemaet til en annen myndighet (definisjonen av skjemakobling). Kontrollert i korpuset for avløsning: «Vedtak om tilskot gjerast av kommunen» (forskrift 19. desember 2014 nr. 1821 § 9 første ledd). For regionalt miljøtilskudd og organisert beitebruk er forskriftene ikke i korpuset; skjemaet er Landbruksdirektoratets i Altinn, og søknaden sendes kommunen."
+  },
+  {
+   "id": "M1b",
+   "gruppe": "statsforvalter",
+   "regex": "^tilskotsordningar på landbruksområdet$",
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Samleside for alle landbrukstilskudd.",
+   "funnet_i": "mønster M1 og M5",
+   "begrunnelse": "Mønster M1 og M5: samlesiden i Altinn for tilskuddsmidler i landbruket dekker mange ordninger med ulik vedtaksmyndighet (kommunen eller statsforvalteren). Den kan ikke kobles til én tjeneste."
+  },
+  {
+   "id": "M2a",
+   "gruppe": "fylkeskommune",
+   "regex": "nettskole|nettundervisning",
+   "fra_mal": [
+    "master:fk:vgo-inntak"
+   ],
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Påmelding til nettskole eller nettundervisning tildelt inntaksmasteren.",
+   "funnet_i": "måling 3 (nettundervisning ved Trysil videregående skole), rettet for én klynge etter måling 3",
+   "begrunnelse": "Mønster M2: påmelding til fag eller kurs i en nettskole er organisering av opplæringstilbudet, ofte for elever som alt har skoleplass eller for voksne. Det er ikke inntak etter opplæringsforskrifta kap. 4. Navnet avgjør ikke hvilken sak det er."
+  },
+  {
+   "id": "M2b",
+   "gruppe": "fylkeskommune",
+   "regex": "^samtykkeerklæring - tilrettelegging og opplæring",
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Samtykkeerklæring for «tilrettelegging og opplæring» ved én skole.",
+   "funnet_i": "måling 3 (Mosjøen vgs), rettet for én klynge etter måling 3; tvillingen ved Mellomåsen sto igjen",
+   "begrunnelse": "Mønster M2: samtykket gjelder trolig sakkyndig vurdering for individuelt tilrettelagt opplæring (oppll. § 11-7 tredje ledd), ikke fysisk tilrettelegging eller personlig assistanse (§§ 11-4 og 11-5). Navnet avgjør ikke saken."
+  },
+  {
+   "id": "M2c",
+   "gruppe": "fylkeskommune",
+   "regex": "billettkontroll|refusjon av reise",
+   "fra_mal": [
+    "master:fk:kollektiv"
+   ],
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Refusjon, billettkontroll og gebyr tildelt kollektivmasteren.",
+   "funnet_i": "måling 2 (krav om refusjon) og måling 3 (refusjon av reisepenger), begge uenige eller enige feil",
+   "begrunnelse": "Mønster M2: masteren er fylkeskommunens ansvar for å yte godtgjøring til rutetransport (yrkestransportlova § 22). Billettkontroll, gebyr og refusjon til passasjerer er forholdet mellom passasjer og operatør eller administrasjonsselskap, ikke et vedtak etter § 22."
+  },
+  {
+   "id": "M3",
+   "gruppe": "fylkeskommune",
+   "regex": "unntak fr[aå] .*fellesfag|unntak fra fellesfag",
+   "nytt_mal": [
+    "fk:dokumentasjon"
+   ],
+   "beskrivelse": "Søknad om unntak fra (krav om) bestått i fellesfag tildelt inntaksmasteren.",
+   "funnet_i": "måling 1 (enige feil) og måling 2 (uenige)",
+   "begrunnelse": "Mønster M3: søknaden gjelder vitnemål, fag- og svennebrev eller praksisbrev for elever og lærlinger med store lærevansker som ikke har bestått ett eller to fellesfag (opplæringsforskrifta § 9-49; fylkeskommunen avgjør, tredje ledd). Det er dokumentasjon, ikke inntak. § 9-49 er lagt til masteren for dokumentasjon (svar-oppfolging-607.json)."
+  },
+  {
+   "id": "M4",
+   "gruppe": "fylkeskommune",
+   "regex": "prøvenemd|prøvenemnd|^tilleggsprotokoll ved en ikke bestått",
+   "fra_mal": [
+    "master:fk:fagprove"
+   ],
+   "ingen_mal": "intern",
+   "beskrivelse": "Skjema fra eller til prøvenemnda tildelt fagprøvemasteren.",
+   "funnet_i": "gjennomgang av populasjonen etter måling 3 (regelen «prøvenemnd er intern» sto alt i generatoren, men to klynger var tildelt)",
+   "begrunnelse": "Mønster M4: prøvenemnda er fylkeskommunens eget organ (opplæringsforskrifta § 9-55 og § 9-59). Melding og protokoll fra nemnda er intern saksbehandling, ikke en handling fra kandidaten. Ikke en tjeneste."
+  },
+  {
+   "id": "M5",
+   "gruppe": "statsforvalter",
+   "regex": "^vergemålsskjemaer$|^forurensning - miljødirektoratets skjemaer",
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Samleside med skjemaer for mange saker.",
+   "funnet_i": "måling 1 (vergemålsskjemaer, begge usikre)",
+   "begrunnelse": "Mønster M5: lenken er en samleside (vergemal.no/skjema eller miljodirektoratet.no/verktoy/skjema) for mange sakstyper og myndigheter, ikke ett skjema i én sak."
+  },
+  {
+   "id": "M6",
+   "gruppe": "fylkeskommune",
+   "regex": "^redegjørelse - klage på vurdering|^oppfølgingsskjema bedrift$",
+   "ingen_mal": "intern",
+   "beskrivelse": "Interne blanketter for skolen eller fagopplæringen, tildelt en tjeneste til brukeren.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M6: redegjørelsen fylles ut av faglærer, sensor eller eksaminator og sendes med klagen (opplæringsforskrifta § 10-4 andre ledd), og oppfølgingsskjemaet er et møtereferat som arkiveres i elevmappa. Begge er interne blanketter, ikke en handling fra brukeren. Ikke en tjeneste."
+  },
+  {
+   "id": "M7",
+   "gruppe": "fylkeskommune",
+   "regex": "erasmus",
+   "fra_mal": [
+    "master:fk:laerekontrakt"
+   ],
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Søknad om utenlandsopphold gjennom Erasmus+ tildelt lærekontraktmasteren.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M7: Erasmus+ er et frivillig EU-mobilitetsprosjekt. Søknaden er ikke inngåelse eller endring av lærekontrakt (opplæringslova §§ 7-2 og 7-3), og ordningen er ikke lovpålagt."
+  },
+  {
+   "id": "M8",
+   "gruppe": "fylkeskommune",
+   "regex": "yrkesfaglig fordypning \\(yff\\) for privatister",
+   "nytt_mal": [
+    "fk:privatist"
+   ],
+   "beskrivelse": "Godkjenning av yrkesfaglig fordypning for privatister tildelt vurderingsmasteren.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M8: skjemaet hører til privatistordningen (opplæringslova § 23-1) og er merket «Privatisteksamen» i skjemaportalen. Det er ikke fritak, tilrettelegging eller vurdering etter opplæringsforskrifta kap. 9."
+  },
+  {
+   "id": "M9",
+   "gruppe": "fylkeskommune",
+   "regex": "mentor- og traineeordning for innvandrere",
+   "nytt_mal": [
+    "fk-t:frivillig-folkehelse"
+   ],
+   "beskrivelse": "Integreringstilskudd tildelt næringstilskudd.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M9: ordningen er et tilskudd til inkludering og integrering av innvandrere (overført fra IMDi), ikke næringsutvikling."
+  },
+  {
+   "id": "M10",
+   "gruppe": "fylkeskommune",
+   "regex": "^fagskolen helse - intensjonsavtale for (hospitering|praksis)",
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Samarbeidsavtale mellom fagskolen og en helseinstitusjon.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): én måleagent sa feil, den andre riktig",
+   "begrunnelse": "Mønster M10: avtalen gjelder hospiterings- eller praksisplasser mellom fagskolen og en virksomhet. Den er ikke et vedtak om eller et tilbud til en student, og ikke en tjeneste til brukeren."
+  },
+  {
+   "id": "M11",
+   "gruppe": "statsforvalter",
+   "regex": "^fisketillatelse$",
+   "fra_mal": [
+    "master:sf:laksefiske"
+   ],
+   "ingen_mal": "ikke_plassert",
+   "beskrivelse": "Søknad om fisketillatelse i Miljødirektoratets søknadssenter tildelt masteren for fiske i områder med rømt oppdrettsfisk.",
+   "funnet_i": "måling 4 (presisjon/maling-4.json): begge måleagentene sa feil",
+   "begrunnelse": "Mønster M11: skjemaet gjelder tillatelse etter lakse- og innlandsfiskloven § 13 (stamfisk, settefisk, forskning, fiskekultur) eller naturmangfoldloven § 18. Det er en annen vedtakstype enn masteren (anadromforskriftene § 5 og § 6). Hvem som avgjør etter § 13, er ikke kontrollert, så skjemaet er ikke plassert."
+  },
+  {
+   "id": "M12",
+   "gruppe": "statsforvalter",
+   "regex": "digital gravferdsmelding",
+   "nytt_mal": [
+    "sf:digital-gravferdsmelding"
+   ],
+   "beskrivelse": "Avtale om tilknyting til Digital gravferdsmelding, tidligere ikke en tjeneste.",
+   "funnet_i": "oppfølgingen av #607, spørsmål 3 i måling 4 (begge juristagentene)",
+   "begrunnelse": "Mønster M12: avtaleskjemaet er søknaden om tilknyting i den nye masteren sf:digital-gravferdsmelding (forskrift 2024/940 § 4 første ledd)."
+  }
+ ]
+}

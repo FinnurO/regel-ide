@@ -1,0 +1,193 @@
+{
+ "runde": "4",
+ "terskel": 0.9,
+ "nedre_grense": 0.8,
+ "regel": "Riktig = begge agentene sier riktig; usikker teller som feil.",
+ "mastere": {
+  "fro": null,
+  "populasjon": 12,
+  "n": 12,
+  "hjemmel": {
+   "begge": {
+    "riktige": 10,
+    "n": 12,
+    "presisjon": 0.833,
+    "wilson95": [
+     0.552,
+     0.953
+    ],
+    "over_terskel": false
+   },
+   "g1": {
+    "riktige": 10,
+    "n": 12,
+    "presisjon": 0.833,
+    "wilson95": [
+     0.552,
+     0.953
+    ],
+    "over_terskel": false
+   },
+   "g2": {
+    "riktige": 10,
+    "n": 12,
+    "presisjon": 0.833,
+    "wilson95": [
+     0.552,
+     0.953
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "sf:melding-bransje",
+    "sf:verneomrade"
+   ],
+   "uenige": []
+  },
+  "niva": {
+   "begge": {
+    "riktige": 8,
+    "n": 11,
+    "presisjon": 0.727,
+    "wilson95": [
+     0.434,
+     0.903
+    ],
+    "over_terskel": false
+   },
+   "g1": {
+    "riktige": 9,
+    "n": 11,
+    "presisjon": 0.818,
+    "wilson95": [
+     0.523,
+     0.949
+    ],
+    "over_terskel": false
+   },
+   "g2": {
+    "riktige": 9,
+    "n": 11,
+    "presisjon": 0.818,
+    "wilson95": [
+     0.523,
+     0.949
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "sf:verneomrade"
+   ],
+   "uenige": [
+    "sf:melding-bransje",
+    "sf:tvang-hol9"
+   ]
+  },
+  "formal_resultat": {
+   "begge": {
+    "riktige": 11,
+    "n": 11,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.741,
+     1.0
+    ],
+    "over_terskel": false
+   },
+   "g1": {
+    "riktige": 11,
+    "n": 11,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.741,
+     1.0
+    ],
+    "over_terskel": false
+   },
+   "g2": {
+    "riktige": 11,
+    "n": 11,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.741,
+     1.0
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [],
+   "uenige": []
+  }
+ },
+ "skjema": {
+  "fro": 583921,
+  "populasjon": 708,
+  "n": 120,
+  "begge": {
+   "riktige": 111,
+   "n": 120,
+   "presisjon": 0.925,
+   "wilson95": [
+    0.864,
+    0.96
+   ],
+   "over_terskel": true
+  },
+  "h1": {
+   "riktige": 114,
+   "n": 120,
+   "presisjon": 0.95,
+   "wilson95": [
+    0.895,
+    0.977
+   ],
+   "over_terskel": true
+  },
+  "h2": {
+   "riktige": 111,
+   "n": 120,
+   "presisjon": 0.925,
+   "wilson95": [
+    0.864,
+    0.96
+   ],
+   "over_terskel": true
+  },
+  "enige_feil": [
+   "2d25f77d-2e43-4458-8294-69075073e4ae",
+   "831462f8-7aad-4e52-a43e-38b8c50ccb85",
+   "a472cab9-5842-4f7b-97d1-27f9f131eec7",
+   "cfdfb1de-5e56-4c98-83f2-abdca796b379",
+   "db2f09de-9e6f-45a0-9d66-5d7567d87943",
+   "dd9c9f49-41b6-4dbd-ad19-a88bd0fb21fd"
+  ],
+  "uenige": [
+   "1cf632e2-f5e4-4099-a322-45d0d9627277",
+   "39bda3d7-b163-457c-b0cd-d86baa14c837",
+   "770e30bb-682f-47df-a41b-a39c63ac05c7"
+  ],
+  "per_gruppe": {
+   "fylkeskommune": {
+    "riktige": 54,
+    "n": 60,
+    "presisjon": 0.9,
+    "wilson95": [
+     0.799,
+     0.953
+    ],
+    "over_terskel": false,
+    "populasjon": 428
+   },
+   "statsforvalter": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true,
+    "populasjon": 280
+   }
+  }
+ }
+}

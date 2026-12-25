@@ -1,0 +1,727 @@
+{
+ "agent": "h1",
+ "dato": "2026-12-25",
+ "om": "To delagenter per gruppe (fylkeskommune og statsforvalter), samme instruks; samlet her.",
+ "vurderinger": [
+  {
+   "id": "fbf0425a-b231-4967-81a2-bc4be0a42aca",
+   "svar": "riktig",
+   "begrunnelse": "Svar på tilbod om plass er handling i inntakssaka for vaksne (oppll. § 18-3, opplæringsforskrifta § 13-4).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "e233ed13-9ee5-4144-8bd1-efa8bd709291",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til reklame langs veg; fylkeskommunen er vegstyresmakt for fylkesveg (veglova § 33).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "770e30bb-682f-47df-a41b-a39c63ac05c7",
+   "svar": "riktig",
+   "begrunnelse": "Intensjonsavtale om hospitering er eit studieadministrativt dokument ved den fylkeskommunalt eigde fagskolen og høyrer til tilleggstypen for studentsaker. Det finst inga lovpålagd master for dette.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "dfab1fc3-65b6-49e1-bacf-ef34b291d473",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om vitnemål/fagbrev utan bestått i eitt eller to fellesfag ved store lærevanskar, avgjort av fylkeskommunen (opplæringsforskrifta § 9-49).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "f9f83c63-7339-4335-adc1-27f8a1a5c376",
+   "svar": "riktig",
+   "begrunnelse": "Kontaktskjemaet er inngangen til tenesta mobbeombodet gir, så tilleggstypen for ombod passar. Det er ikkje ei generell kontaktside.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "eba508c1-3f67-4284-94fe-49b7c9d97aea",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om reklame langs fylkesveg (veglova § 33).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "2d25f77d-2e43-4458-8294-69075073e4ae",
+   "svar": "feil",
+   "begrunnelse": "Godkjenning av YFF for privatistar (merkt «Privatisteksamen» i portalen) høyrer til privatistordninga (oppll. § 23-1, fk:privatist). Det er ikkje fritak, tilrettelegging eller eksamensvurdering etter kap. 9. Forskrifta har ingen YFF-regel for dette.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "965ffd6e-06c4-43e7-a131-31ed0085ebc2",
+   "svar": "riktig",
+   "begrunnelse": "Klage på formelle feil ved munnleg eksamen (opplæringsforskrifta § 10-8) er klage i vurderingssaka og handling under masteren.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "a472cab9-5842-4f7b-97d1-27f9f131eec7",
+   "svar": "feil",
+   "begrunnelse": "Intern oppfølgingsblankett med møtereferat, historikk, status og eige arkiveringssteg. Han er ikkje søknad eller melding frå bedrifta i godkjenningssaka etter oppll. § 7-5 / forskrifta § 6-13. Han er heller ikkje publisert i skjemalista med tema.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "b42ee266-e4e7-453f-bedd-80506e755ec2",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fellingsløyve for kystsel til fylkeskommunen (selforskrifta § 6, § 8).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "1240d769-168f-4795-b3d3-24fe9b763317",
+   "svar": "riktig",
+   "begrunnelse": "Avmelding frå oppmeld privatisteksamen er handling i privatistsaka (opplæringsforskrifta § 9-27).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "c5825316-d5a5-4741-bdb1-88de63c5d483",
+   "svar": "riktig",
+   "begrunnelse": "Erklæring frå lærebedrifta til fylkeskommunen er opplysningar i godkjenningssaka (opplæringsforskrifta § 6-13, § 6-16 nr. 1). Kva som blir erklært, er ikkje stadfesta frå open kjelde.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "2177a93d-cd7c-4cb6-a657-1620b1616455",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering frå lærebedrifta som grunnlag for å fastsetje og betale ut tilskot (opplæringsforskrifta § 6-15, § 6-16 nr. 2).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "e35706b8-2aac-4bfd-874e-069b7f924f1b",
+   "svar": "riktig",
+   "begrunnelse": "Oppmelding til fag-/sveineprøve som praksiskandidat (oppll. § 23-2, opplæringsforskrifta § 9-56).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "513ae87f-1a15-432e-b9f0-7a9e6cfb8431",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om utsetjing av innlandsfisk på strekningar fylkeskommunen har ansvaret for (utsettingsforskrifta § 2 fjerde ledd).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "600279d5-b42c-490e-b741-b56c0ec3f1b2",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning som samarbeidsorgan/opplæringskontor (opplæringsforskrifta §§ 6-17, 6-18).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "4615d43f-fc67-4b62-874a-16f56bc98a45",
+   "svar": "riktig",
+   "begrunnelse": "Påmelding til kurs ved den fylkeskommunalt eigde fagskolen; tilleggstypen dekkjer kurs ved fagskolen.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "5078a026-0ae9-49da-bec3-d83e8de1dbb6",
+   "svar": "riktig",
+   "begrunnelse": "Nominasjon til fylkeskommunal pris passar tilleggstypen «Prisar og nominasjonar».",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "806e4315-d2cd-40b8-b7a4-59709ae13bee",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tilrettelegging på fag-/sveine- eller kompetanseprøve (opplæringsforskrifta § 9-62).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "fe594a8a-a061-4588-b59a-8f045f971b74",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om driftstilskot til høgare yrkesfagleg utdanning (fagskole) frå fylkeskommunen (fagskoleloven § 29 første ledd).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "a84a926b-fa45-4b44-b028-b9339920d1b3",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning som lærebedrift (oppll. § 7-5, opplæringsforskrifta § 6-13).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "489a220e-507b-46c4-a42f-7251e94a2f2f",
+   "svar": "riktig",
+   "begrunnelse": "Leigekontrakt for elevhybel ved vgs gjennomfører hjelpa med bustad til elevar som ikkje kan dagpendle (oppll. § 9-3).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "17732d76-3094-4c80-a9e5-95368aae7399",
+   "svar": "riktig",
+   "begrunnelse": "Felles rapportering for tilskot til kultur og folkehelse. Begge dei tildelte tilleggstypane er relevante for skjemaet.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "3f9c5a50-bfc8-45ec-80d8-52dcf47a8731",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om samproduksjon med Musikk i Nordland er fylkeskommunal kulturstøtte; tilleggstypen for kultur passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "347557e4-c01b-4c48-afbc-6cf9c556eb6a",
+   "svar": "riktig",
+   "begrunnelse": "Kompetanseutviklingsmidlar til lærebedrifter er ei ikkje-lovpålagd ordning utanfor grunntilskotet i oppll. § 7-8; tilleggstypen for kompetanse passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "ce01338d-a76d-41d9-843a-7e57a4ce59fa",
+   "svar": "riktig",
+   "begrunnelse": "Opptak til fagskolemodular (10 stp.) ved Fagskolen Vestfold og Telemark høyrer til tilleggstypen for fagskolen.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "6f3aa940-b01d-4782-b586-b87ee644ae85",
+   "svar": "riktig",
+   "begrunnelse": "Godkjenning av skoleår i utlandet (utvekslingsår), også førehandsgodkjenning (opplæringsforskrifta § 5-11 andre ledd).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "dd9c9f49-41b6-4dbd-ad19-a88bd0fb21fd",
+   "svar": "feil",
+   "begrunnelse": "Søknad om Erasmus+-mobilitetsopphald for lærlingar gjeld ei ikkje-lovpålagd EU-/prosjektordning. Han er ikkje kontraktsak etter oppll. § 7-2/§ 7-3 eller forskrifta § 6-1; fk:laerekontrakt er feil master.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "00cae9fd-45c0-4dd0-83b0-0c5151f532a5",
+   "svar": "riktig",
+   "begrunnelse": "Klage på karakter (opplæringsforskrifta §§ 10-4 flg.) er handling under vurderingsmasteren.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "fc2dc145-a074-488e-b278-4bbb87e62602",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om skyss på grunn av funksjonsnedsetjing, skade eller sjukdom for elevar i vgs (oppll. § 9-1).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "8c6bafba-6f00-44e5-94fd-fe72f23b9d4f",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på kulturtilskot til kvenske/norskfinske formål; tilleggstypen for kultur passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "1f9fd94f-6d9f-4525-a45d-4561fb2e4b2e",
+   "svar": "riktig",
+   "begrunnelse": "Melding om ny fagleg leiar er endring i godkjenninga av lærebedrifta (oppll. § 7-5, opplæringsforskrifta § 6-13, § 6-16).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "cfdfb1de-5e56-4c98-83f2-abdca796b379",
+   "svar": "feil",
+   "begrunnelse": "Mentor- og traineeordning for innvandrarar er eit integrerings- og inkluderingstilskot til arbeidsgivarar og organisasjonar. Det høyrer til tilskot til inkludering (fk-t:frivillig-folkehelse) og ikkje til næringstilskot/regionale utviklingsfond.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "db2f09de-9e6f-45a0-9d66-5d7567d87943",
+   "svar": "feil",
+   "begrunnelse": "Redegjeringa er faglæraren si grunngiving som skolen sender med klaga (opplæringsforskrifta § 10-4 andre ledd). Det er ein intern blankett for skolen, ikkje eit skjema brukaren sender i tenesta.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "377ca0af-888c-4f95-b637-6b0e40973d99",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på tilskot til kommunale frisklivs-, lærings- og meistringstilbod er folkehelsetilskot; tilleggstypen passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "645847d0-6848-4a8a-8ca8-17f8c1625789",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til fiske/fangst av innlandsfisk (føremål, omfang, vassdrag) til fylkeskommunen (innlandsfiskeforskriften § 5).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "2e7782ba-bc72-48ef-9293-8b52cdf294b6",
+   "svar": "riktig",
+   "begrunnelse": "Rapport på tilskot til tilretteleggingstiltak for friluftsliv (forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 1).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "d5ae3a0c-3b5b-453f-9a86-7570dfc6028d",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tilskot til kunstproduksjon og arrangement; tilleggstypen for kultur passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "35cb80c6-66bf-48ba-a1ff-440e286f616f",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av lærekontrakt/opplæringskontrakt (oppll. § 7-2, § 7-3).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "87dad1b7-d4b0-42b0-8972-9409ad4936e4",
+   "svar": "riktig",
+   "begrunnelse": "Avtale om betaling for realkompetansevurdering for vaksne utan rett (oppll. § 18-8 andre ledd).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "3e675c51-1281-4607-b4f2-42417aff3d15",
+   "svar": "riktig",
+   "begrunnelse": "Stipend til kunstnarar innan husflid/handverk; tilleggstypen for kultur og kunstnarstipend passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "83e66c16-e7c5-4d8b-877c-054b83841267",
+   "svar": "riktig",
+   "begrunnelse": "Ordninga for kulturell og kreativ næring blir forvalta av kultursida (hovudutval for inkludering, idrett og kultur); tilleggstypen for kultur passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "fdc6f9ac-d983-4c25-a5a7-13552c6159c1",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om særskild tilrettelagd fag-/sveine-/kompetanseprøve (opplæringsforskrifta § 9-62).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "168d57e0-0cc6-4566-aa1a-8234f9078c54",
+   "svar": "riktig",
+   "begrunnelse": "Forslag til kandidat til litteraturpris passar tilleggstypen «Prisar og nominasjonar».",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "d0802ded-73f3-40df-92d6-9719b2afd12e",
+   "svar": "riktig",
+   "begrunnelse": "Melding om behov for sakkunnig vurdering av fortrinnsrett til særleg utdanningsprogram (opplæringsforskrifta § 4-21) er del av inntakssaka.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "1b64f01d-6940-4cf9-8845-bfeb3f586963",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på tilskot frå regionalt kulturfond; tilleggstypen for kultur passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "29ab3f09-8c2e-48da-869c-23fa8617f0d2",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om TT-kort høyrer til TT-ordninga.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "a64d2f90-7005-4b56-912a-76a8b1ddea56",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på kunstnarstipend; tilleggstypen for kultur passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "18934a9c-38d7-4ec3-a519-bbe22d5b30f5",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering på tilskot til frivillige lavterskel- og livsmeistringstiltak, altså folkehelse; tilleggstypen passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "0a6b3c45-b478-4b2d-bedb-9de7fbd7dd3f",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til fysiske tiltak i vassdrag på strekningar fylkeskommunen har ansvaret for (forskrift om fysiske tiltak i vassdrag § 1 fjerde ledd).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "e3af3b93-c727-4f32-9b9d-6cf6d0ea5632",
+   "svar": "riktig",
+   "begrunnelse": "Melding om flytting til/frå barnevernsinstitusjon er melding i saka om opplæring for bebuarar (oppll. § 28-3).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "2204bb54-51f8-4692-bcca-0a1c4d0e74c5",
+   "svar": "riktig",
+   "begrunnelse": "Sluttrapport for kystseljakt (selforskrifta § 13) er rapportering under løyvemasteren.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "bb295748-7241-4bd8-a851-6b1036d67023",
+   "svar": "riktig",
+   "begrunnelse": "Oppmelding til fagprøve for elev (opplæringsforskrifta § 9-55, § 9-56).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "3239ff20-8428-4528-9565-8f49b32bac38",
+   "svar": "riktig",
+   "begrunnelse": "Klage på vedtak om skoleskyss er handling under skyssmasteren (oppll. § 9-1, § 28-7).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "f6c7cab7-0028-4ec8-bf48-d519babb517a",
+   "svar": "riktig",
+   "begrunnelse": "Melding om endra stillingsprosent er endring i lærekontrakten (oppll. § 7-2, § 7-3).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "ab5814ba-6109-4342-9e92-9c1011834a81",
+   "svar": "riktig",
+   "begrunnelse": "Rett til meir opplæring etter ikkje bestått fagprøve (opplæringsforskrifta § 5-2 tredje ledd), med melding til fylkeskommunen etter § 4-3. Det er ein del av retten til og inntaket i vidaregåande opplæring.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "c84bba3f-7acf-45a2-b84f-270b6f45ce0d",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om løyve til kystseljakt (selforskrifta § 6, § 8).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "ea8bd833-3133-4a59-9f97-99f3aeb9ce28",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om internatplass for elev i vgs (oppll. § 9-3).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "6311b44c-32a8-43df-983d-68f564340da2",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tilskot til kulturtransport; tilleggstypen for kultur passar.",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "6dcad677-5f49-454b-aead-7c02999a5ed6",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning av lærebedrift i nytt lærefag (opplæringsforskrifta § 6-13 første ledd: godkjenning per fag).",
+   "gruppe": "fylkeskommune"
+  },
+  {
+   "id": "5dd24929-e0de-4198-adc9-222f2df92f57",
+   "svar": "riktig",
+   "begrunnelse": "Samleskjema for søknad om statsforvalterens samtykke til disposisjoner (vergemålsloven §§ 37–41, § 48); gjelder både voksne og mindreårige vergehavere, så begge tildelingene stemmer.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "831462f8-7aad-4e52-a43e-38b8c50ccb85",
+   "svar": "feil",
+   "begrunnelse": "Søknadssenteret (id=59) gjelder tillatelse etter lakse- og innlandsfiskloven § 13 (stamfisk, settefisk, forskning, fiskekultur) og naturmangfoldloven § 18 (fjerne fremmede organismar). Det er en annen vedtakstype enn tildelt master, som bygger på anadromforskriftene § 5/§ 6 (annet fiske i områder med rømt oppdrettsfisk); bare ett av fire formål overlapper.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "5b04a530-40af-4bba-9ea5-8f7f17acd957",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 26; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (fiskeforedling)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "4ac7fbc0-b654-47c6-80ed-d66472b13d39",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 33; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (betong)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "b702758c-8a17-40db-8c47-0e476191e196",
+   "svar": "riktig",
+   "begrunnelse": "Prosjektskjønn er søknad om skjønnsmidler fra statsforvalteren til kommunale prosjekter; budsjettbasert tilskudd uten lovpålagt master, så tilleggstypen tilskudd-kommune er riktig.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "647bc534-ad1a-427c-88c0-8a58de21fb74",
+   "svar": "riktig",
+   "begrunnelse": "Vergens oversikt over eiendeler og gjeld ved oppstart av vergemål som omfatter økonomi (vergemålsloven § 35), sendt statsforvalteren; del av oppfølgingen av vergemålet (§ 48, § 6).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "e21b291f-3aa3-45f9-a273-0721d4b6faa7",
+   "svar": "riktig",
+   "begrunnelse": "Søknadsportalen for fri rettshjelp hos statsforvalteren dekker både fritt rettsråd (rettshjelpsloven § 11) og fri sakførsel som statsforvalteren avgjør (§ 16 andre/fjerde ledd, § 19 andre ledd).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "3c9aa226-c328-4f5a-bcf7-f78080788a94",
+   "svar": "riktig",
+   "begrunnelse": "Tips, bekymringsmelding og klage om forurensning til statsforvalteren; inngang til tilsynssaken (forurensningsloven § 48, § 7 fjerde ledd).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "a7942f64-6f4e-458a-a212-34538b28423f",
+   "svar": "riktig",
+   "begrunnelse": "Statsforvalteren sin side med søknad om fysiske tiltak i vassdrag med anadrom laksefisk (forskrift om fysiske tiltak i vassdrag § 1, § 2).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "dc3351f9-bec6-4f3f-9875-b93fbce373f0",
+   "svar": "riktig",
+   "begrunnelse": "Innberetning av forliksrådsvalg til statsforvalteren for lovlighetskontroll og oppnevning (domstolloven § 58).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "829f4a12-9a24-40c9-832f-1e9ce4c57c9f",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om utslippstillatelse (forurensningsloven § 11, § 16) til statsforvalteren.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "4510c86e-648d-4a90-b3f4-7759cd2fb6a5",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 27; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (mellomstore forbrenningsanlegg)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "a779a54c-19bb-4693-9c2c-3c517dbdd4e3",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om stimuleringsmidler til utviklingsprosjekt i barnevernet hos statsforvalteren; skjønnsbasert tilskudd uten lovpålagt master, tilleggstypen tilskudd-kommune passer.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "28745adf-40b8-4669-9b75-6f4670ce3f27",
+   "svar": "riktig",
+   "begrunnelse": "Melding om overføring av lederansvaret for siidaandel til statsforvalteren (reindriftsloven § 15 sjette ledd).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "31d1d461-c9b7-4367-b553-9abc935c7ad3",
+   "svar": "riktig",
+   "begrunnelse": "Dommerforsikring for forliksrådsmedlemmer sendes statsforvalteren (domstolloven § 60).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "e7ee8e82-53c8-45d0-beb5-3c57892b4370",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 30; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (pukkverk)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "e518a220-4031-44f6-9961-bd7674ab3d60",
+   "svar": "riktig",
+   "begrunnelse": "Statsforvalteren sin portal for registrering av og tilskudd til tros- og livssynssamfunn (trossamfunnsloven §§ 4–5, trossamfunnsforskriften).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "9aeee732-072a-45cd-a302-4f17f4265e3c",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 24; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (asfaltverk)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "39bda3d7-b163-457c-b0cd-d86baa14c837",
+   "svar": "riktig",
+   "begrunnelse": "Varsel om akutt utslipp fra avløpsanlegg med tillatelse etter forurensningsforskriften kap. 14 der statsforvalteren er tillatelsesmyndighet; rapportering etter vilkårene i tillatelsessaken, og masteren omfatter avløp (kap. 14). Grensetilfelle mot tilsyn med forurensning.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "79d1d1c4-bd0b-4724-bf14-6cc342e1e526",
+   "svar": "riktig",
+   "begrunnelse": "Prosjektskjønn: søknad om skjønnsmidler til kommunene; tilleggstypen tilskudd-kommune er riktig.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "30c1167a-e02f-43a8-a732-128ef039e059",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tillatelse til landbasert industri (forurensningsloven § 11, T-3/12 pkt. 2.1).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "f6a73fd3-4ff3-4e9d-9bf2-a7763c76a466",
+   "svar": "riktig",
+   "begrunnelse": "Årsrapport fra avfallsanlegg for ordinært avfall til statsforvalteren; rapportering etter tillatelsen (forurensningsloven § 29, avfallsforskriften).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "d44985fe-adbc-4a1c-8065-6a86cfcb1551",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om vergegodtgjøring (vergemålsloven § 30) til statsforvalteren.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "61e0f7ee-b67a-41c3-8271-a0da4a55fbe9",
+   "svar": "riktig",
+   "begrunnelse": "Barnevernsinstitusjoner melder til statsforvalteren at et barn har hatt kontakt med politiet; inngang til tilsynet med institusjonen (barnevernsloven § 17-3, tilsynsforskriften).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "c0aab82b-198e-446a-8db4-d16eed5b33ad",
+   "svar": "riktig",
+   "begrunnelse": "Årlig rapportering fra avfallsanlegg til statsforvalteren; rapportering etter tillatelsen (forurensningsloven § 29).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "1b34b06d-aac3-46d8-8c2f-ff36c125f7d0",
+   "svar": "riktig",
+   "begrunnelse": "Egenerklæring (engelsk) for fri rettshjelp; vedlegg til søknad om både fritt rettsråd og fri sakførsel hos statsforvalteren.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "e95c86e2-4aaf-4af2-94cd-b883c96a7dba",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning av kommunal garanti (kommuneloven § 14-19, delegert til statsforvalteren).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "b6f6eda7-0fbb-44c4-846f-1d8a301c1e44",
+   "svar": "riktig",
+   "begrunnelse": "Prosjektskjønn: søknad om skjønnsmidler til kommunene; tilleggstypen tilskudd-kommune er riktig.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "da08d19d-b07a-4d06-8a68-a1e9c1cec20b",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 28; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (kjemisk overflatebehandling)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "f5c7ac38-e241-463f-8f85-a32dd6fb4012",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om tillatelse til spredning av aske (gravplassloven § 20 andre ledd).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "ca6ee33f-c958-40dd-84ff-952d2578d1aa",
+   "svar": "riktig",
+   "begrunnelse": "Innberetning av forliksrådsvalg (domstolloven § 58).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "0fc76cd0-8251-479c-b857-b86dc107aad6",
+   "svar": "riktig",
+   "begrunnelse": "Papirsøknad om askespredning etter egen død (gravplassloven § 20 andre ledd).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "b212ffbf-99c5-4d67-a3d7-77778f401734",
+   "svar": "riktig",
+   "begrunnelse": "Partiportalen (utviklet av Statsforvalteren i Vestland) brukes til å søke om statstilskudd til lokal- og fylkesorganisasjonene (partiloven § 13); rapporteringen til SSB er en tilleggsfunksjon.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "28946518-7d02-424f-b0a3-4175d4c8ca4b",
+   "svar": "riktig",
+   "begrunnelse": "Bestilling av kopi av separasjons- eller skilsmissebevilling som statsforvalteren har gitt; oppfølging i nettopp disse sakene, og begge vedtakstypene er dekket (ekteskapsloven §§ 20–21, § 27).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "e52e3801-ba27-4567-944b-a73a7636a295",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om opprettelse av vergemål for voksen (vergemålsloven § 20, § 56).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "667832f3-71a0-44fc-9c2a-b12b1f9f5883",
+   "svar": "riktig",
+   "begrunnelse": "Melding om reindrift (reindriftsloven § 18, forskrift om melding om reindrift); eldre lenke til reindrift.no, men riktig tjenesteskjema.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "5eae1665-5ab6-4977-a222-68ba7d965567",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 24; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (asfaltverk)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "e34db05f-3a68-49fd-8f95-436b5823feaf",
+   "svar": "riktig",
+   "begrunnelse": "Søknadsskjema for fysiske tiltak i vassdrag (forskrift om fysiske tiltak i vassdrag § 2).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "99956140-2a5c-4ef2-9ef2-f0bc02f049f1",
+   "svar": "riktig",
+   "begrunnelse": "Statsforvalteren oppnevner midlertidig stedfortreder i forliksråd (domstolloven § 59 tredje ledd).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "d661f146-a140-491f-be14-6dd6529aefcd",
+   "svar": "riktig",
+   "begrunnelse": "Melding til statsforvalteren om utrygt skolemiljø (opplæringslova § 12-6 første ledd).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "faf62aed-fed9-4cd2-83f5-f3b0c7f1dbbd",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 27; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (mellomstore forbrenningsanlegg)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "2187c82d-aefa-48dd-bd3a-b3a560b46986",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om mudring, dumping og utfylling til statsforvalteren (forurensningsloven § 11, T-3/12 pkt. 2.4).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "275e3735-8683-4db0-9509-3558039968bb",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om fritak fra kravet om kantvegetasjon langs vassdrag (vannressursloven § 11 tredje ledd); statsforvalteren er vassdragsmyndighet.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "3a6f0ad0-a7b7-41bf-a600-d546ed1ef50d",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om erstatning for sau drept av fredet rovvilt; statsforvalteren behandler (naturmangfoldloven § 19, rovvilterstatningsforskriften § 3, § 15).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "03b4d1cc-3be2-4de0-bf40-00163e7813e6",
+   "svar": "riktig",
+   "begrunnelse": "Institusjonen melder politikontakt til statsforvalteren som tilsynsmyndighet (barnevernsloven § 17-3).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "481cc026-c98d-4fa7-9934-6ed3f103496e",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om dispensasjon for motorferdsel i verneområde (naturmangfoldloven § 48 / verneforskrift).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "1cf632e2-f5e4-4099-a322-45d0d9627277",
+   "svar": "riktig",
+   "begrunnelse": "Melding om planlagt utslipp av avløpsvann (for eksempel overløp ved vedlikehold) fra anlegg med tillatelse etter forurensningsforskriften kap. 14; behandles i tillatelsessaken, og masteren omfatter avløp (kap. 14).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "dc15c860-e9aa-4925-b3c2-54bf5b8e4a52",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 28; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (elektrolytisk overflatebehandling)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "c11f4b51-bdb3-4f0d-8da3-56be93b339b6",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om stimuleringsmidler til barnevernet; tilleggstypen tilskudd-kommune er riktig.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "2e855423-d308-4c02-a865-88006ed29dd1",
+   "svar": "riktig",
+   "begrunnelse": "Partiportalen: søknad om partistøtte (partiloven § 13).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "9b6bbb7f-d5cb-446d-8a21-9ca96cf21c34",
+   "svar": "riktig",
+   "begrunnelse": "Papirsøknad fra pårørende om askespredning (gravplassloven § 20 andre ledd).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "e574d27f-e7f9-4d8b-b157-2cdec7473e69",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om rovvilterstatning for sau (naturmangfoldloven § 19, forskriften § 15).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "f40c85a1-b523-4cf5-9da7-e2d5f7ceebb5",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 33; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (betongproduksjon)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "7b349500-71fd-4cb9-b8d5-f0d8bad2f265",
+   "svar": "riktig",
+   "begrunnelse": "Prosjektskjønn: søknad om skjønnsmidler til kommunene; tilleggstypen tilskudd-kommune er riktig.",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "acac703d-1ee9-4031-b301-0d0bc054486e",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 24; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (asfaltverk)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "0bfe7abc-6ceb-4863-9e44-e1cdfe42b977",
+   "svar": "riktig",
+   "begrunnelse": "Dommerforsikring for forliksrådsmedlemmer (domstolloven § 60).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "c4c0eea5-2275-4c14-9cf5-be1b10c42d10",
+   "svar": "riktig",
+   "begrunnelse": "Søknad om godkjenning av kommunal garanti (kommuneloven § 14-19).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "ad95b932-2089-4508-881d-ef9a659eeb20",
+   "svar": "riktig",
+   "begrunnelse": "Erklæring om varsling av fullmaktsgiver og pårørende; vedlegg til begjæring om stadfesting av fremtidsfullmakt (vergemålsloven § 84).",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "c6212b4e-e979-4b93-ba53-22f48cb094a2",
+   "svar": "riktig",
+   "begrunnelse": "Meldeskjema etter forurensningsforskriften kap. 27; meldeplikt for bransjen med statsforvalteren som myndighet, jf. forurensningsloven § 9 andre ledd og § 81 – meldingen i nettopp denne saken. (mellomstore forbrenningsanlegg, Vestland)",
+   "gruppe": "statsforvalter"
+  },
+  {
+   "id": "5c93e78f-21f5-44ce-99f6-f6ece9d4286e",
+   "svar": "riktig",
+   "begrunnelse": "Rapportering om bruken av stimuleringsmidler i barnevernet; rapportering i tilskuddssaken (tilleggstypen tilskudd-kommune).",
+   "gruppe": "statsforvalter"
+  }
+ ]
+}

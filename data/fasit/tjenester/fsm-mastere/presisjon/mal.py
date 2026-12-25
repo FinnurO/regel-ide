@@ -13,7 +13,10 @@ MAPPE = Path(__file__).resolve().parent
 TERSKEL, NEDRE = 0.9, 0.8
 RUNDER = {'1': dict(m=('a1', 'a2'), s=('b1', 'b2'), um='utvalg-mastere.json', us='utvalg-skjema.json'),
           '2': dict(m=('c1', 'c2'), s=('d1', 'd2'), um='utvalg-mastere-2.json', us='utvalg-skjema-2.json'),
-          '3': dict(m=('e1', 'e2'), s=('f1', 'f2'), um='utvalg-mastere-3.json', us='utvalg-skjema-3.json')}
+          '3': dict(m=('e1', 'e2'), s=('f1', 'f2'), um='utvalg-mastere-3.json', us='utvalg-skjema-3.json'),
+          # [Ny, oppfølgingen av #607 2026-12-25] Runde 4: kontrollmåling av de rettede masterne (ikke tilfeldig) og skjemakoblingen med nytt frø,
+          # 60 per gruppe. Skjemaagentene er to per gruppe (h1 og h2 for hver gruppe), samlet i svar-skjema-h1/h2.json.
+          '4': dict(m=('g1', 'g2'), s=('h1', 'h2'), um='utvalg-mastere-4.json', us='utvalg-skjema-4.json')}
 
 
 def wilson(k, n, z=1.96):
@@ -43,6 +46,7 @@ def main():
     ut['mastere'] = {'fro': um['fro'], 'populasjon': um['populasjon'], 'n': len(ider)}
     dimensjoner = [d for d in ('hjemmel', 'niva', 'formal_resultat') if d in next(iter(x.values()))]  # runde 3 måler bare nivå
     for dim in dimensjoner:
+        ider = [i for i in [m['id'] for m in um['utvalg']] if dim in x[i]]  # [ENDRET, runde 4] den statlige tjenesten har bare hjemmel
         begge = [i for i in ider if x[i][dim]['svar'] == 'riktig' and y[i][dim]['svar'] == 'riktig']
         ut['mastere'][dim] = {'begge': maal(len(begge), len(ider)),
                               c['m'][0]: maal(sum(x[i][dim]['svar'] == 'riktig' for i in ider), len(ider)),
@@ -59,6 +63,10 @@ def main():
                     c['s'][1]: maal(sum(y[i]['svar'] == 'riktig' for i in sider), len(sider)),
                     'enige_feil': sorted(i for i in sider if x[i]['svar'] != 'riktig' and y[i]['svar'] != 'riktig'),
                     'uenige': sorted(i for i in sider if (x[i]['svar'] == 'riktig') != (y[i]['svar'] == 'riktig'))}
+    if us.get('stratifisert'):  # [Ny, runde 4] én måling per gruppe
+        g = {s['id']: s['gruppe'] for s in us['utvalg']}
+        ut['skjema']['per_gruppe'] = {n: maal(sum(1 for i in begge if g[i] == n), sum(1 for i in sider if g[i] == n)) | {'populasjon': us['populasjon_per_gruppe'][n]}
+                                      for n in us['populasjon_per_gruppe']}
     (MAPPE / f'maling-{r}.json').write_text(json.dumps(ut, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     for dim in dimensjoner:
         d = ut['mastere'][dim]; print(dim, d['begge'], 'enige feil', len(d['enige_feil']), 'uenige', len(d['uenige']))

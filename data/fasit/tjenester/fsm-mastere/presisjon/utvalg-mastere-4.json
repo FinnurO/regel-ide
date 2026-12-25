@@ -1,0 +1,311 @@
+{
+ "fro": null,
+ "n": 12,
+ "populasjon": 12,
+ "populasjon_beskrivelse": "Kontrollmåling, ikke tilfeldig: alle masterne som er rettet etter måling 3 (#607 og oppfølgingen).",
+ "utvalg": [
+  {
+   "id": "fk:dokumentasjon",
+   "gruppe": "fylkeskommune",
+   "navn": "Vitnemål, kompetansebevis og fag-/sveinebrev",
+   "omrade": "Vidaregåande opplæring",
+   "pliktart": "plikt",
+   "formal": "Oppfylle retten til dokumentasjon av vidaregåande opplæring, slik at kompetansen kan brukast i vidare utdanning og arbeidsliv.",
+   "resultat": "Vitnemål, kompetansebevis, fag-/sveinebrev, praksisbrev og duplikat.",
+   "malgruppe": [
+    "elevar, lærlingar, praksisbrevkandidatar og privatistar i vidaregåande opplæring"
+   ],
+   "hjemmel": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-54 (ansvar for å utferde vitnemål, fag- og sveinebrev og praksisbrev), § 9-51 tredje ledd (kompetansebevis for lærlingar, lærekandidatar og privatistar) og § 9-49 (fylkeskommunen avgjer søknader om vitnemål, fag- og sveinebrev og praksisbrev for dei med store lærevanskar som ikkje har bestått eitt eller to fellesfag)",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §5-4",
+    "forskrift/2024/06/03/900 §9-54",
+    "forskrift/2024/06/03/900 §9-51",
+    "forskrift/2024/06/03/900 §9-49"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "gruppe": "statsforvalter",
+   "navn": "Overprøving av tvang og makt overfor personar med psykisk utviklingshemming",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "formal": "Sikre at tvang og makt overfor personar med psykisk utviklingshemming berre blir brukt når lovvilkåra er oppfylte, for å hindre vesentleg skade og avgrense bruken av tvang.",
+   "resultat": "Vedtak om godkjenning eller underkjenning av kommunen sitt tvangsvedtak (overprøving av alle sider av saka); dispensasjon frå utdanningskravet.",
+   "malgruppe": [
+    "kommuner",
+    "personar med psykisk utviklingshemming som kommunen har gjort vedtak om tvang og makt overfor"
+   ],
+   "hjemmel": "helse- og omsorgstjenesteloven § 9-8 (statsforvaltaren skal overprøve vedtak etter § 9-5 tredje ledd bokstav b og c) og § 9-9 tredje ledd (dispensasjon frå utdanningskravet). Klage etter § 9-11 første ledd på beslutning etter § 9-5 tredje ledd bokstav a er ei handling under kommunen sin master (avgjerd 1, sf:klage-tvang-hol9).",
+   "hjemler_i_korpuset": [
+    "lov/2011/06/24/30 §9-8",
+    "lov/2011/06/24/30 §9-9"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:lovlighetskontroll",
+   "gruppe": "statsforvalter",
+   "navn": "Lovlegkontroll av kommunale vedtak",
+   "omrade": "Kommunal styring",
+   "pliktart": "plikt",
+   "formal": "Sikre at kommunale vedtak har lovleg innhald, er gjorde av rett organ og har kome til på lovleg måte.",
+   "resultat": "Avgjerd om at kommunevedtaket blir stadfesta som lovleg eller oppheva som ugyldig.",
+   "malgruppe": [
+    "kommuner"
+   ],
+   "hjemmel": "kommuneloven § 27-1, § 27-2 og § 27-3 (departementet), delegert til statsforvaltaren for kommunale vedtak ved kgl.res. 30.08.2019 nr. 1096 kap. IX og 05.07.2022 nr. 1304 kap. I (også vedtak etter gravplassloven og trossamfunnsloven); fylkeskommunale vedtak blir kontrollerte av fagdepartementa",
+   "hjemler_i_korpuset": [
+    "lov/2018/06/22/83 §27-1",
+    "lov/2018/06/22/83 §27-2",
+    "lov/2018/06/22/83 §27-3",
+    "forskrift/2019/08/30/1096 kap-IX/ledd-1",
+    "forskrift/2022/07/05/1304 kap-I/ledd-1"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:kommunal-garanti",
+   "gruppe": "statsforvalter",
+   "navn": "Godkjenning av kommunale garantiar",
+   "omrade": "Kommunal styring",
+   "pliktart": "plikt",
+   "formal": "Hindre at kommunen stiller garantiar som inneber vesentleg økonomisk risiko eller er stilte for næringsverksemd (kommuneloven § 14-19 første ledd).",
+   "resultat": "Vedtak om godkjenning eller nekting av godkjenning; garantien er ugyldig utan godkjenning.",
+   "malgruppe": [
+    "kommuner"
+   ],
+   "hjemmel": "kommuneloven § 14-19 (godkjenning av departementet); delegert til statsforvaltaren ved forskrift 30.08.2019 nr. 1096 kap. VII (kommunale garantiar; saker av særleg betydning eller prinsipiell art går til departementet)",
+   "hjemler_i_korpuset": [
+    "lov/2018/06/22/83 §14-19",
+    "forskrift/2019/08/30/1096 kap-VII/ledd-1",
+    "forskrift/2019/08/30/1096 kap-VII/ledd-2"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:grensejustering",
+   "gruppe": "statsforvalter",
+   "navn": "Grensejustering mellom kommunar",
+   "omrade": "Kommunal styring",
+   "pliktart": "kompetanse",
+   "formal": "Leggje til rette for ei formålstenleg kommuneinndeling som kan gi innbyggjarane og næringslivet tilfredsstillande tenester og forvaltning, med lokal medverknad og initiativrett (inndelingslova § 1).",
+   "resultat": "Vedtak om justering av kommunegrensa eller avslag (og avgjerd om utgreiing skal setjast i gang).",
+   "malgruppe": [
+    "kommuner",
+    "innbyggjarar, grunneigarar og næringsdrivande i områda saka gjeld"
+   ],
+   "hjemmel": "inndelingslova § 6 (Kongen gjer vedtak om grensejustering), § 8 (initiativrett, søknad til statsforvaltaren) og § 9 (avgjerd om utgreiing); Kongens mynde delegert til departementet ved forskrift 30.08.2019 nr. 1096 kap. I og vidare til statsforvaltaren ved forskrift 10.03.2017 nr. 313 nr. 2 og 4 (mindre saker om kommunegrenser når det er semje; ikkje når grensa er fylkesgrense)",
+   "hjemler_i_korpuset": [
+    "lov/2001/06/15/70 §6",
+    "lov/2001/06/15/70 §8",
+    "lov/2001/06/15/70 §9",
+    "forskrift/2019/08/30/1096 kap-I/ledd-1",
+    "forskrift/2017/03/10/313 ledd-1/punkt-2",
+    "forskrift/2017/03/10/313 ledd-1/punkt-4"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
+   "omrade": "Miljø",
+   "pliktart": "kompetanse",
+   "formal": "Verne det ytre miljøet mot forureining ved at forureinande verksemd blir vurdert og regulert før ho startar.",
+   "resultat": "Løyve til forureinande verksemd med vilkår, eller avslag; eigenrapportering og melding om avløpsutslepp som handlingar.",
+   "malgruppe": [
+    "verksemder som vil drive verksemd som kan føre til forureining"
+   ],
+   "hjemmel": "forurensningsloven § 11 (særskilt tillatelse, «kan»), § 16 (vilkår) og § 81 (første ledd: statsforvalteren er forurensningsmyndighet på fylkesnivå; andre ledd: Kongen fastsetter hvilken forurensningsmyndighet som kan treffe vedtak). Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). KLDs rundskriv T-3/12 pkt. 2 (2.1 landbasert industri, 2.2 avfallsanlegg, 2.3 vassdrag, 2.4 bl.a. utfylling, og mudring og dumping fra land) og pkt. 4 (§§ 11 og 16 innenfor saksområdene). Mudring og dumping som ikke utføres fra land (forurensningsforskriften kap. 22) og melding om avløpsutslipp (kap. 14) hviler på forurensningsforskriften, som ikke er i korpuset.",
+   "hjemler_i_korpuset": [
+    "lov/1981/03/13/6 §11",
+    "lov/1981/03/13/6 §16",
+    "lov/1981/03/13/6 §81",
+    "forskrift/1983/07/08/1245 punkt-2",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap2",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap2/pkt2.1",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap2/pkt2.2",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap2/pkt2.3",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap2/pkt2.4",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap4"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": "gebyr etter forurensningsforskriften kap. 39 (nasjonalt)",
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:avfallsanlegg",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til avfallsanlegg og mottak (inkl. kasserte køyretøy)",
+   "omrade": "Miljø",
+   "pliktart": "kompetanse",
+   "formal": "Verne det ytre miljøet mot forureining frå handtering av avfall og fremje forsvarleg behandling av avfall.",
+   "resultat": "Løyve med vilkår til å drive anlegg for mottak, opplag eller behandling av avfall, eller avslag.",
+   "malgruppe": [
+    "verksemder som driv eller vil drive avfallsanlegg, deponi eller mottak for avfall"
+   ],
+   "hjemmel": "forurensningsloven § 11 (særskilt tillatelse, «kan»), § 29 første ledd (tillatelse til avfallsanlegg) og § 81. Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). Statsforvalteren er myndighet for avfallsanlegg etter § 29 første ledd etter KLDs rundskriv T-3/12 pkt. 2.2 og 4 (unntatt avfallsforbrenning etter avfallsforskriften kap. 10, behandlingsanlegg for farlig avfall og opphugging av offshoreinstallasjoner), og etter avfallsforskriften § 9-3 nr. 16 (deponi) og § 11-16 andre ledd (mottak og mellomlagring). Tillatelseskrav: avfallsforskriften § 4-7 (kasserte kjøretøy), § 9-7 (deponi) og § 11-6 (farlig avfall).",
+   "hjemler_i_korpuset": [
+    "lov/1981/03/13/6 §11",
+    "lov/1981/03/13/6 §29",
+    "lov/1981/03/13/6 §81",
+    "forskrift/1983/07/08/1245 punkt-2",
+    "forskrift/2004/06/01/930 §4-7",
+    "forskrift/2004/06/01/930 §9-3/ledd-1/punkt-16",
+    "forskrift/2004/06/01/930 §9-7",
+    "forskrift/2004/06/01/930 §11-6",
+    "forskrift/2004/06/01/930 §11-16/ledd-2",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap2/pkt2.2",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap4"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:melding-bransje",
+   "gruppe": "statsforvalter",
+   "navn": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+   "omrade": "Miljø",
+   "pliktart": "plikt",
+   "formal": "Sikre at verksemder som er regulerte med standardkrav i forskrift i staden for individuelt løyve, er kjende for forureiningsmyndigheita, slik at krava kan følgjast opp og forureininga blir avgrensa.",
+   "resultat": "Registrert melding; eventuelt krav om løyve.",
+   "malgruppe": [
+    "verksemder med meldeplikt etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk og grus, betong)"
+   ],
+   "hjemmel": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30 og 33 (meldeplikt og statsforvalteren som myndighet; forskriften er ikke i korpuset), jf. forurensningsloven § 9 andre ledd (forskrift i stedet for tillatelse) og § 81. KLDs rundskriv T-3/12 pkt. 3.1 gir en oversikt over denne myndigheten, men oversikten er bare informasjon. Myndigheten følger av forskriften selv (T-3/12 pkt. 3 innledningsvis).",
+   "hjemler_i_korpuset": [
+    "lov/1981/03/13/6 §9",
+    "lov/1981/03/13/6 §81",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap3/pkt3.1"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:tilsyn-forurensning",
+   "gruppe": "statsforvalter",
+   "navn": "Tips, klage og tilsyn med forureining",
+   "omrade": "Miljø",
+   "pliktart": "plikt",
+   "formal": "Verne det ytre miljøet mot forureining og sikre at reglane i forureiningslova og vedtak etter lova blir følgde (forurensningsloven §§ 1 og 48).",
+   "resultat": "Svar på tips eller klage; ved brot vedtak om pålegg om tiltak eller retting.",
+   "malgruppe": [
+    "verksemder med forureinande aktivitet",
+    "innbyggjarar og andre som melder frå om forureining"
+   ],
+   "hjemmel": "forurensningsloven § 48 (forurensningsmyndigheten skal føre tilsyn), § 7 fjerde ledd (pålegg) og § 81. Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). Etter KLDs rundskriv T-3/12 pkt. 2 og 4 kan statsforvalteren bruke § 7 fjerde ledd, § 48 og §§ 49–52 innenfor saksområdene i pkt. 2 og der myndigheten er lagt direkte i forskrift.",
+   "hjemler_i_korpuset": [
+    "lov/1981/03/13/6 §48",
+    "lov/1981/03/13/6 §7",
+    "lov/1981/03/13/6 §81",
+    "forskrift/1983/07/08/1245 punkt-2",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap2",
+    "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/ kap4"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:kantvegetasjon",
+   "gruppe": "statsforvalter",
+   "navn": "Fritak frå kravet om kantvegetasjon langs vassdrag",
+   "omrade": "Miljø",
+   "pliktart": "kompetanse",
+   "formal": "Ta vare på kantvegetasjonen langs vassdrag, som motverkar avrenning og gir leveområde for planter og dyr, men opne for unntak i særlege tilfelle.",
+   "resultat": "Vedtak om fritak frå kravet om kantvegetasjon, eventuelt med vilkår, eller avslag.",
+   "malgruppe": [
+    "grunneigarar og tiltakshavarar langs vassdrag"
+   ],
+   "hjemmel": "vannressursloven § 11 tredje ledd; statsforvaltaren er vassdragsmyndigheit etter § 11 (kgl.res. 29.08.2025, forskrift 2025/1739 kap. II, jf. § 64 første ledd); oppfølging og sanksjonar etter delegering 05.12.2025 nr. 2429",
+   "hjemler_i_korpuset": [
+    "lov/2000/11/24/82 §11",
+    "lov/2000/11/24/82 §64",
+    "forskrift/2025/08/29/1739 kap-II/ledd-1/punkt-1",
+    "forskrift/2025/12/05/2429 kap-I/ledd-1"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:verneomrade",
+   "gruppe": "statsforvalter",
+   "navn": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde)",
+   "omrade": "Miljø",
+   "pliktart": "kompetanse",
+   "formal": "Sikre at verneverdiane i verneområde blir tekne vare på, men opne for tiltak som ikkje strir mot verneformålet eller påverkar verneverdiane nemneverdig, eller som tryggleik eller vesentlege samfunnsinteresser krev.",
+   "resultat": "Dispensasjon med vilkår.",
+   "malgruppe": [
+    "tiltakshavarar, grunneigarar og andre som søkjer om tiltak eller motorferdsel i verneområde"
+   ],
+   "hjemmel": "naturmangfoldloven § 48 (forvaltningsmyndigheten «kan» gjøre unntak) og § 62. For fredninger etter de eldre naturvernlovene er forvaltningsansvar og dispensasjonsmyndighet lagt til statsforvalteren ved kgl.res. 1983 (forskrift 1983 nr. 1385) kap. I og II, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven fastsettes forvaltningsmyndigheten i den enkelte verneforskriften (ikke i korpuset), eller Miljødirektoratet legger den til et nasjonalpark- eller verneområdestyre (§ 62 andre ledd tredje punktum, jf. delegering 2013 nr. 1223).",
+   "hjemler_i_korpuset": [
+    "lov/2009/06/19/100 §48",
+    "lov/2009/06/19/100 §62",
+    "lov/2009/06/19/100 §77",
+    "forskrift/1983/07/26/1385 kap-I/ledd-1",
+    "forskrift/1983/07/26/1385 kap-II/punkt-1",
+    "forskrift/1983/07/26/1385 kap-II/punkt-2",
+    "forskrift/2013/10/14/1223 ledd-1"
+   ],
+   "variasjonsniva": "lokal_forskrift_pakrevd",
+   "etikett": "områdeforskrift fra Kongen",
+   "hjemmel_regional_forskrift": "Verneforskrift fastsett av Kongen for kvart område (naturmangfoldloven § 62), ikkje av statsforvaltaren.",
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "svv-serviceskilt",
+   "gruppe": "statlig (Statens vegvesen, tidligere fk:veg-skilt)",
+   "navn": "Vedtak om serviceskilt og virksomhetsvisning ved riksveg, fylkesveg og privat veg",
+   "omrade": "Veg og trafikk",
+   "pliktart": "kompetanse",
+   "formal": null,
+   "resultat": "Vedtak om å sette opp eller ta ned serviceskilt eller virksomhetsvisning",
+   "malgruppe": [
+    "Virksomheter og arrangører som søker om serviceskilt eller vegvisning til virksomheten langs riksveg, fylkesveg eller privat veg"
+   ],
+   "hjemmel": "Statens vegvesen kan treffe vedtak om å sette opp eller ta ned andre offentlige trafikkskilt enn dem som omfattes av skiltforskriften §§ 26–28, for riksveg, fylkesveg og privat veg (§ 29 nr. 1). Det omfatter serviceskilt og virksomhetsvisning. Vedtaket er en kompetanse («kan»): søkeren har ikke rett til skilt. For fylkesveg tar fylkeskommunen imot søknaden og forbereder saken, og Statens vegvesen treffer vedtaket. Egenandelen (§§ 38–44) er vegmyndighetens vedtak, og for fylkesveg er det fylkeskommunen.",
+   "hjemler_i_korpuset": [
+    "forskrift/2005/10/07/1219 §29/ledd-1",
+    "lov/1965/06/18/4 §5/ledd-2"
+   ],
+   "myndighetskilde": "forskrift_tillagt",
+   "eier": "Statens vegvesen (971032081)"
+  }
+ ]
+}

@@ -1,24 +1,24 @@
 {
  "skjemakobling_per_gruppe": {
   "fylkeskommune": {
-   "riktige": 36,
-   "n": 41,
-   "presisjon": 0.878,
+   "riktige": 54,
+   "n": 60,
+   "presisjon": 0.9,
    "wilson95": [
-    0.745,
-    0.947
+    0.799,
+    0.953
    ],
    "over_terskel": false
   },
   "statsforvalter": {
-   "riktige": 18,
-   "n": 19,
-   "presisjon": 0.947,
+   "riktige": 57,
+   "n": 60,
+   "presisjon": 0.95,
    "wilson95": [
-    0.754,
-    0.991
+    0.863,
+    0.983
    ],
-   "over_terskel": false
+   "over_terskel": true
   }
  },
  "beskrivelse": "Gjeldende måling per mål (docs/42 §7). Riktig = begge agentene sier riktig; usikker teller som feil. Wilson 95 %; terskel 0,9 og nedre grense 0,8.",
@@ -57,15 +57,78 @@
    "over_terskel": true
   },
   "skjemakobling": {
-   "runde": "3",
-   "riktige": 54,
-   "n": 60,
-   "presisjon": 0.9,
+   "runde": "4",
+   "riktige": 111,
+   "n": 120,
+   "presisjon": 0.925,
    "wilson95": [
-    0.799,
-    0.953
+    0.864,
+    0.96
    ],
-   "over_terskel": false
+   "over_terskel": true
+  }
+ },
+ "kontrollmaling": {
+  "runde": "4",
+  "beskrivelse": "Alle masterne rettet etter måling 3 (ikke tilfeldig); endrer ikke regelpresisjonen.",
+  "hjemmel": {
+   "begge": {
+    "riktige": 10,
+    "n": 12,
+    "presisjon": 0.833,
+    "wilson95": [
+     0.552,
+     0.953
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "sf:melding-bransje",
+    "sf:verneomrade"
+   ],
+   "uenige": []
+  },
+  "niva": {
+   "begge": {
+    "riktige": 8,
+    "n": 11,
+    "presisjon": 0.727,
+    "wilson95": [
+     0.434,
+     0.903
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "sf:verneomrade"
+   ],
+   "uenige": [
+    "sf:melding-bransje",
+    "sf:tvang-hol9"
+   ]
+  },
+  "formal_resultat": {
+   "begge": {
+    "riktige": 11,
+    "n": 11,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.741,
+     1.0
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [],
+   "uenige": []
+  }
+ },
+ "statlige": {
+  "svv-serviceskilt": {
+   "hjemmel": {
+    "status": "begge_riktig",
+    "runde": "4",
+    "merknad": "Én statlig tjeneste; ingen regelpresisjon. Begge agentene sa riktig om hjemmelen (skiltforskriften § 29 nr. 1)."
+   }
   }
  },
  "historikk": {
@@ -180,6 +243,50 @@
     ],
     "over_terskel": false
    }
+  },
+  "4": {
+   "mastere": {
+    "hjemmel": {
+     "riktige": 10,
+     "n": 12,
+     "presisjon": 0.833,
+     "wilson95": [
+      0.552,
+      0.953
+     ],
+     "over_terskel": false
+    },
+    "niva": {
+     "riktige": 8,
+     "n": 11,
+     "presisjon": 0.727,
+     "wilson95": [
+      0.434,
+      0.903
+     ],
+     "over_terskel": false
+    },
+    "formal_resultat": {
+     "riktige": 11,
+     "n": 11,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.741,
+      1.0
+     ],
+     "over_terskel": false
+    }
+   },
+   "skjema": {
+    "riktige": 111,
+    "n": 120,
+    "presisjon": 0.925,
+    "wilson95": [
+     0.864,
+     0.96
+    ],
+    "over_terskel": true
+   }
   }
  },
  "per_master": {
@@ -232,21 +339,21 @@
   "fk:dokumentasjon": {
    "hjemmel": {
     "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
@@ -1126,29 +1233,6 @@
     "rettet_etter_malingen": false
    }
   },
-  "fk:veg-skilt": {
-   "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": true
-   },
-   "formal_resultat": {
-    "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": false
-   },
-   "niva": {
-    "status": "sikker",
-    "runde": "3",
-    "i_utvalget": true,
-    "begge_riktig": true,
-    "rettet_etter_malingen": false
-   }
-  },
   "fk:vgo-bortvising-skolebyte": {
    "hjemmel": {
     "status": "sikker",
@@ -1496,6 +1580,29 @@
   },
   "sf:avfallsanlegg": {
    "hjemmel": {
+    "status": "sikker",
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "formal_resultat": {
+    "status": "sikker",
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   },
+   "niva": {
+    "status": "sikker",
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
+   }
+  },
+  "sf:digital-gravferdsmelding": {
+   "hjemmel": {
     "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
@@ -1503,18 +1610,18 @@
     "rettet_etter_malingen": true
    },
    "formal_resultat": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "niva": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "3",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    }
   },
   "sf:eksamen-utland": {
@@ -1703,22 +1810,22 @@
   },
   "sf:forurensning-tillatelse": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
+    "status": "sikker",
+    "runde": "4",
     "i_utvalget": true,
-    "begge_riktig": false,
-    "rettet_etter_malingen": true
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
@@ -1841,22 +1948,22 @@
   },
   "sf:grensejustering": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": true
+    "status": "sikker",
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
@@ -1910,22 +2017,22 @@
   },
   "sf:kantvegetasjon": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
+    "status": "sikker",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": true
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
@@ -1933,24 +2040,24 @@
   },
   "sf:kommunal-garanti": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": true
+    "status": "sikker",
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    }
   },
@@ -1979,47 +2086,47 @@
   },
   "sf:lovlighetskontroll": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
+    "status": "sikker",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": true
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    }
   },
   "sf:melding-bransje": {
    "hjemmel": {
     "status": "usikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": true
-   },
-   "formal_resultat": {
-    "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": false,
     "rettet_etter_malingen": false
    },
+   "formal_resultat": {
+    "status": "usikker",
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
+    "rettet_etter_malingen": true
+   },
    "niva": {
-    "status": "sikker",
-    "runde": "3",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "status": "usikker",
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": false,
     "rettet_etter_malingen": false
    }
   },
@@ -2347,11 +2454,11 @@
   },
   "sf:teieplikt": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": false,
     "begge_riktig": null,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -2393,24 +2500,24 @@
   },
   "sf:tilsyn-forurensning": {
    "hjemmel": {
-    "status": "usikker",
-    "runde": "2",
+    "status": "sikker",
+    "runde": "4",
     "i_utvalget": true,
-    "begge_riktig": false,
-    "rettet_etter_malingen": true
+    "begge_riktig": true,
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
     "status": "sikker",
-    "runde": "3",
-    "i_utvalget": false,
-    "begge_riktig": null,
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": true,
     "rettet_etter_malingen": false
    }
   },
@@ -2509,24 +2616,24 @@
   "sf:tvang-hol9": {
    "hjemmel": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "formal_resultat": {
     "status": "sikker",
-    "runde": "2",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
     "rettet_etter_malingen": false
    },
    "niva": {
-    "status": "sikker",
-    "runde": "3",
+    "status": "usikker",
+    "runde": "4",
     "i_utvalget": true,
-    "begge_riktig": true,
-    "rettet_etter_malingen": false
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
    }
   },
   "sf:ugyldig-ekteskap-godkjenning": {
@@ -2554,11 +2661,11 @@
   },
   "sf:utenlandske-treslag": {
    "hjemmel": {
-    "status": "sikker",
+    "status": "usikker",
     "runde": "2",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
    },
    "formal_resultat": {
     "status": "sikker",
@@ -2693,24 +2800,24 @@
   "sf:verneomrade": {
    "hjemmel": {
     "status": "usikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": true
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": false
    },
    "formal_resultat": {
-    "status": "sikker",
-    "runde": "2",
-    "i_utvalget": false,
-    "begge_riktig": null,
-    "rettet_etter_malingen": false
-   },
-   "niva": {
-    "status": "sikker",
-    "runde": "3",
+    "status": "usikker",
+    "runde": "4",
     "i_utvalget": true,
     "begge_riktig": true,
-    "rettet_etter_malingen": false
+    "rettet_etter_malingen": true
+   },
+   "niva": {
+    "status": "usikker",
+    "runde": "4",
+    "i_utvalget": true,
+    "begge_riktig": false,
+    "rettet_etter_malingen": true
    }
   }
  },
@@ -2750,15 +2857,15 @@
     "over_terskel": true
    },
    "skjemakobling": {
-    "runde": "3",
-    "riktige": 54,
-    "n": 60,
-    "presisjon": 0.9,
+    "runde": "4",
+    "riktige": 111,
+    "n": 120,
+    "presisjon": 0.925,
     "wilson95": [
-     0.799,
-     0.953
+     0.864,
+     0.96
     ],
-    "over_terskel": false
+    "over_terskel": true
    }
   }
  },
@@ -2798,15 +2905,15 @@
     "over_terskel": true
    },
    "skjemakobling": {
-    "runde": "3",
-    "riktige": 54,
-    "n": 60,
-    "presisjon": 0.9,
+    "runde": "4",
+    "riktige": 111,
+    "n": 120,
+    "presisjon": 0.925,
     "wilson95": [
-     0.799,
-     0.953
+     0.864,
+     0.96
     ],
-    "over_terskel": false
+    "over_terskel": true
    }
   }
  }

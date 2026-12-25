@@ -1,0 +1,59 @@
+{
+ "agent": "oppfølgingen av #607 (modellerer; hjemmelen målt av to nye, uavhengige juristagenter)",
+ "kontrollert": "2026-12-25",
+ "om": "Rettinger etter #607 og skjemamønstrene (docs/42 §7 og §9). Leses etter svar-korpushull.json. Masterne her står som rettet etter måling 3 og er målt på nytt i kontrollmåling 4 (presisjon/maling-4.json).",
+ "rettinger": [
+  {
+   "id": "fk:dokumentasjon",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2023/06/09/30",
+      "5-4"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "9-54"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "9-51"
+     ],
+     [
+      "forskrift/2024/06/03/900",
+      "9-49"
+     ]
+    ],
+    "hjemmel_tekst": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-54 (ansvar for å utferde vitnemål, fag- og sveinebrev og praksisbrev), § 9-51 tredje ledd (kompetansebevis for lærlingar, lærekandidatar og privatistar) og § 9-49 (fylkeskommunen avgjer søknader om vitnemål, fag- og sveinebrev og praksisbrev for dei med store lærevanskar som ikkje har bestått eitt eller to fellesfag)"
+   },
+   "begrunnelse": "Skjemamønster M3: «Søknad om unntak frå (krav om) bestått i fellesfag» er søknad om dokumentasjon etter opplæringsforskrifta § 9-49, som fylkeskommunen avgjer (tredje ledd). Begge måleagentene i måling 1 sa det same. Paragrafen manglar i masteren for dokumentasjon, så han er lagd til, og skjemaa er flytta hit frå inntaksmasteren.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/2011/06/24/30",
+      "9-8"
+     ],
+     [
+      "lov/2011/06/24/30",
+      "9-9"
+     ]
+    ],
+    "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-8 (statsforvaltaren skal overprøve vedtak etter § 9-5 tredje ledd bokstav b og c) og § 9-9 tredje ledd (dispensasjon frå utdanningskravet). Klage etter § 9-11 første ledd på beslutning etter § 9-5 tredje ledd bokstav a er ei handling under kommunen sin master (avgjerd 1, sf:klage-tvang-hol9)."
+   },
+   "begrunnelse": "Oppfølginga av #607: klagedelen (§ 9-11 første ledd) er flytta til ei klage under kommunen sin master ho-tvang-utviklingshemming, med ein ny klagekant (k10). Overprøvinga etter § 9-8 er statsforvaltaren sitt eige vedtak og står att som master.",
+   "uklarhet": null,
+   "uklarhet_erstatter": true
+  },
+  {
+   "id": "sf:gravplass-styring",
+   "endringer": {},
+   "begrunnelse": "Oppfølginga av #607: statsforvalteren.no seier at «oppgavene for hele landet er samlet hos Statsforvalteren i Vestfold og Telemark», òg godkjenning av gravplassplanar og vedtekter. Sentraliseringa gjeld heile masteren, ikkje berre den digitale gravferdsmeldinga.",
+   "uklarhet": null,
+   "uklarhet_erstatter": true
+  }
+ ]
+}

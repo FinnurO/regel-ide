@@ -1,0 +1,110 @@
+{
+ "agent": "rettinger etter kontrollmåling 4 (modellerer; grunnlaget er svarene fra de to juristagentene G1 og G2, presisjon/svar-mastere-g1.json og -g2.json)",
+ "kontrollert": "2026-12-25",
+ "om": "Rettinger etter måling 4 (docs/42 §7). Masterne her står som rettet etter målingen og er ikke «sikre» før de er målt på nytt. Leses etter svar-oppfolging-607.json.",
+ "rettinger": [
+  {
+   "id": "sf:verneomrade",
+   "endringer": {
+    "hjemmel_lokal_forskrift": "Verneforskrift fastsett av Kongen i statsråd for kvart område (naturmangfoldloven § 34 første ledd, jf. fjerde ledd), ikkje av statsforvaltaren.",
+    "resultat": "Dispensasjon med vilkår, eller avslag."
+   },
+   "begrunnelse": "Måling 4: begge juristagentene sa at grunnlaget for nivået er naturmangfoldloven § 34 første ledd («Kongen i statsråd fastsetter det enkelte verneområde … ved forskrift»), ikke § 62 (myndighet etter loven). Nivået står. Resultatet manglet avslag (G1).",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "endringer": {
+    "niva": "lokalt_skjonn"
+   },
+   "begrunnelse": "Måling 4 (G2): masteren omfatter dispensasjon fra utdanningskravet etter helse- og omsorgstjenesteloven § 9-9 tredje ledd siste punktum («Statsforvalteren kan i særlige tilfeller gi dispensasjon»). Det er reelt skjønn, og etter regelen om at den sterkeste hjemmelen avgjør, blir nivået regionalt skjønn (som for sf:kantvegetasjon). Overprøvingen etter § 9-8 er nasjonalt bundet.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:melding-bransje",
+   "endringer": {
+    "resultat": "Registrert melding."
+   },
+   "begrunnelse": "Måling 4 (G1): «eventuelt krav om løyve» er en annen sak (konsesjonsbehandling etter forurensningsloven § 11, sf:forurensning-tillatelse). Tatt ut av resultatet, så nivået nasjonalt lik gjelder meldingen. Hjemmelen er fortsatt usikker: forurensningsforskriften kap. 24–33 ligger i korpuset uten tekst.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:teieplikt",
+   "endringer": {
+    "kontroll": [
+     [
+      "lov/1981/05/22/25",
+      "118"
+     ],
+     [
+      "lov/2005/06/17/90",
+      "22-3"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2012/10/05/955/nor",
+      "eid": "kap-I/ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2024/06/19/1377/nor",
+      "eid": "kap-I/ledd-1/punkt-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2024/06/19/1377/nor",
+      "eid": "kap-I/ledd-1/punkt-2"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2022/07/05/1304/nor",
+      "eid": "kap-II/ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2022/07/05/1304/nor",
+      "eid": "kap-III/ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2012/05/31/474/nor",
+      "eid": "ledd-1"
+     }
+    ]
+   },
+   "begrunnelse": "Oppfølgingen av #607, spørsmål 1: begge juristagentene (G1, G2) sa ja. Straffeprosessloven § 118 og tvisteloven § 22-3 legger samtykket til departementet; det er delegeringsvedtakene som gjør statsforvalteren til myndighet, så de er bærende og står nå i hjemmellista. Alle nodene legger samtykkekompetansen til statsforvalteren eller fylkesmannen. Andre ledd i 1304 kap. II og III (redegjørelse for standpunktet) og 1377 kap. II (IMDi) er ikke med.",
+   "uklarhet": null
+  },
+  {
+   "id": "sf:utenlandske-treslag",
+   "endringer": {
+    "kontroll": [
+     [
+      "forskrift/2012/05/25/460",
+      "4"
+     ],
+     [
+      "forskrift/2012/05/25/460",
+      "5"
+     ],
+     [
+      "forskrift/2012/05/25/460",
+      "7"
+     ],
+     [
+      "forskrift/2012/05/25/460",
+      "13"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "30"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2012/06/26/1493/nor",
+      "eid": "ledd-1"
+     },
+     {
+      "eli": "https://lovdata.no/eli/forskrift/2012/06/26/1493/nor",
+      "eid": "ledd-2"
+     }
+    ]
+   },
+   "begrunnelse": "Oppfølgingen av #607, spørsmål 2: begge juristagentene sa ja. Forskriften § 4 gjør Miljødirektoratet til myndighet; delegeringen 26.06.2012 nr. 1493 (første og andre ledd) legger vedtakene etter § 5 og § 13 til statsforvalteren og er bærende. § 13 (endring og tilbakekall) er nevnt i hjemmelteksten og delegert sammen med § 5, og står nå i lista.",
+   "uklarhet": null
+  }
+ ]
+}

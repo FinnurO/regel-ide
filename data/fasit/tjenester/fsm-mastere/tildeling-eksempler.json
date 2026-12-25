@@ -669,19 +669,15 @@
    "handling_id": "770e30bb-682f-47df-a41b-a39c63ac05c7",
    "navn": "Fagskolen Helse - Intensjonsavtale for hospitering",
    "klynge": "fagskolen helse - intensjonsavtale for hospitering",
-   "mal": [
-    "fk-t:fagskole-eigar"
-   ],
-   "regel": "tillegg-klynge:fagskolen helse - intensjonsavtale for hospitering"
+   "mal": [],
+   "regel": "fjernet:fagskolen helse - intensjonsavtale for hospitering"
   },
   {
    "handling_id": "a15de053-d05c-450e-8569-239cc94db07e",
    "navn": "Fagskolen Helse - Intensjonsavtale for praksis",
    "klynge": "fagskolen helse - intensjonsavtale for praksis",
-   "mal": [
-    "fk-t:fagskole-eigar"
-   ],
-   "regel": "tillegg-klynge:fagskolen helse - intensjonsavtale for praksis"
+   "mal": [],
+   "regel": "fjernet:fagskolen helse - intensjonsavtale for praksis"
   },
   {
    "handling_id": "f23ec831-5b2a-4d22-ade9-6da3bf4cd9c0",
@@ -1487,10 +1483,8 @@
    "handling_id": "133f765a-20ad-451c-a626-798d52c79b5d",
    "navn": "Kontaktskjema Kollektiv - Billettkontroll og gebyr",
    "klynge": "kontaktskjema kollektiv - billettkontroll og gebyr",
-   "mal": [
-    "fk:kollektiv"
-   ],
-   "regel": "klynge:kontaktskjema kollektiv - billettkontroll og gebyr"
+   "mal": [],
+   "regel": "fjernet:kontaktskjema kollektiv - billettkontroll og gebyr"
   },
   {
    "handling_id": "27836f42-fc45-4d96-aea1-b4c372858141",
@@ -1676,10 +1670,8 @@
    "handling_id": "af3d6c54-37c8-4b87-a303-2dc47fd3752d",
    "navn": "Læretid i Europa/Erasmus+ utveksling - søknad om å delta",
    "klynge": "læretid i europa/erasmus+ utveksling - søknad om å delta",
-   "mal": [
-    "fk:laerekontrakt"
-   ],
-   "regel": "klynge:læretid i europa/erasmus+ utveksling - søknad om å delta"
+   "mal": [],
+   "regel": "fjernet:læretid i europa/erasmus+ utveksling - søknad om å delta"
   },
   {
    "handling_id": "b55cc6cd-66f6-41d9-9a87-8caa5ffe9334",
@@ -1742,10 +1734,8 @@
    "handling_id": "a7aa1f01-7de5-4cac-b8ca-daf09173c6bf",
    "navn": "Melding fra prøvenemd",
    "klynge": "melding fra prøvenemd",
-   "mal": [
-    "fk:fagprove"
-   ],
-   "regel": "klynge:melding fra prøvenemd"
+   "mal": [],
+   "regel": null
   },
   {
    "handling_id": "f5d21838-e51a-4426-9834-55d95e51d23f",
@@ -2055,19 +2045,15 @@
    "handling_id": "eca8609b-d076-4fa7-8c3a-cdadb1277c61",
    "navn": "Nettskolen - påmelding til nettundervisning",
    "klynge": "nettskolen - påmelding til nettundervisning",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:nettskolen - påmelding til nettundervisning"
+   "mal": [],
+   "regel": "fjernet:nettskolen - påmelding til nettundervisning"
   },
   {
    "handling_id": "a1b1a78e-d602-4448-9109-e6932f49f174",
    "navn": "Nettskolen - påmelding til nettundervisning",
    "klynge": "nettskolen - påmelding til nettundervisning",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:nettskolen - påmelding til nettundervisning"
+   "mal": [],
+   "regel": "fjernet:nettskolen - påmelding til nettundervisning"
   },
   {
    "handling_id": "3a790658-3781-4700-8553-53c50e01e2d5",
@@ -2126,10 +2112,8 @@
    "handling_id": "a472cab9-5842-4f7b-97d1-27f9f131eec7",
    "navn": "Oppfølgingsskjema bedrift",
    "klynge": "oppfølgingsskjema bedrift",
-   "mal": [
-    "fk:laerebedrift"
-   ],
-   "regel": "klynge:oppfølgingsskjema bedrift"
+   "mal": [],
+   "regel": null
   },
   {
    "handling_id": "4242cfe9-94e0-433b-94b6-3a6de2a8a664",
@@ -2256,10 +2240,8 @@
    "handling_id": "4b67a9d0-c109-4ea0-8467-235005d4d269",
    "navn": "Permisjonssøknad for deltakere ved Nettskolen i Nordland",
    "klynge": "permisjonssøknad for deltakere ved nettskolen i nordland",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:permisjonssøknad for deltakere ved nettskolen i nordland"
+   "mal": [],
+   "regel": "fjernet:permisjonssøknad for deltakere ved nettskolen i nordland"
   },
   {
    "handling_id": "f945f44b-22b6-4f93-ad81-c97ca35425e0",
@@ -2352,10 +2334,8 @@
    "handling_id": "8b4ae32d-1b78-4996-8379-0631973a262a",
    "navn": "Påmelding til programfag ved Nettskolen i Nordland",
    "klynge": "påmelding til programfag ved nettskolen i nordland",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:påmelding til programfag ved nettskolen i nordland"
+   "mal": [],
+   "regel": "fjernet:påmelding til programfag ved nettskolen i nordland"
   },
   {
    "handling_id": "c131e92a-550d-4607-baa7-641808dbce10",
@@ -2787,19 +2767,15 @@
    "handling_id": "db2f09de-9e6f-45a0-9d66-5d7567d87943",
    "navn": "Redegjørelse - klage på vurdering",
    "klynge": "redegjørelse - klage på vurdering",
-   "mal": [
-    "fk:vgo-vurdering"
-   ],
-   "regel": "klynge:redegjørelse - klage på vurdering"
+   "mal": [],
+   "regel": null
   },
   {
    "handling_id": "502b014c-2bc1-459f-af11-d7019515e087",
    "navn": "Redegjørelse - klage på vurdering - privatister",
    "klynge": "redegjørelse - klage på vurdering - privatister",
-   "mal": [
-    "fk:vgo-vurdering"
-   ],
-   "regel": "klynge:redegjørelse - klage på vurdering - privatister"
+   "mal": [],
+   "regel": null
   },
   {
    "handling_id": "ecc49cc1-156f-46b0-b216-e9bccf9e229c",
@@ -3121,10 +3097,8 @@
    "handling_id": "1a6ee11f-8add-4b55-b9cf-63ae85fb449b",
    "navn": "Samtykkeerklæring - tilrettelegging og opplæring ved Mellomåsen skole og voksenopplæring",
    "klynge": "samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring",
-   "mal": [
-    "fk:vgo-tilrettelegging"
-   ],
-   "regel": "klynge:samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring"
+   "mal": [],
+   "regel": "fjernet:samtykkeerklæring - tilrettelegging og opplæring ved mellomåsen skole og voksenopplæring"
   },
   {
    "handling_id": "59f4e6d2-f346-4133-8f23-12f915f77a13",
@@ -3578,10 +3552,8 @@
    "handling_id": "ec5019cc-3905-4c2d-8546-001b693dbbd7",
    "navn": "Søknad om fag - Nettskolen i Agder",
    "klynge": "søknad om fag - nettskolen i agder",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:søknad om fag - nettskolen i agder"
+   "mal": [],
+   "regel": "fjernet:søknad om fag - nettskolen i agder"
   },
   {
    "handling_id": "645847d0-6848-4a8a-8ca8-17f8c1625789",
@@ -3739,7 +3711,7 @@
    "navn": "Søknad om godkjenning av yrkesfaglig fordypning (YFF) for privatister",
    "klynge": "søknad om godkjenning av yrkesfaglig fordypning (yff) for privatister",
    "mal": [
-    "fk:vgo-vurdering"
+    "fk:privatist"
    ],
    "regel": "klynge:søknad om godkjenning av yrkesfaglig fordypning (yff) for privatister"
   },
@@ -4054,7 +4026,7 @@
    "navn": "Søknad om midler til mentor- og traineeordning for innvandrere 2026/2027",
    "klynge": "søknad om midler til mentor- og traineeordning for innvandrere",
    "mal": [
-    "fk-t:naering"
+    "fk-t:frivillig-folkehelse"
    ],
    "regel": "tillegg-klynge:søknad om midler til mentor- og traineeordning for innvandrere"
   },
@@ -4071,10 +4043,8 @@
    "handling_id": "79fabd6f-360a-4692-892b-def694a6685f",
    "navn": "Søknad om nettundervisning ved Notodden ressurssenter",
    "klynge": "søknad om nettundervisning ved notodden ressurssenter",
-   "mal": [
-    "fk:vgo-inntak"
-   ],
-   "regel": "klynge:søknad om nettundervisning ved notodden ressurssenter"
+   "mal": [],
+   "regel": "fjernet:søknad om nettundervisning ved notodden ressurssenter"
   },
   {
    "handling_id": "d96063ee-2eac-4507-95d8-8063d437d247",
@@ -4188,46 +4158,36 @@
    "handling_id": "fe909f07-2e58-4d8e-ac97-6392253fbeeb",
    "navn": "Søknad om service og virksomhetsvisning",
    "klynge": "søknad om service og virksomhetsvisning",
-   "mal": [
-    "fk:veg-skilt"
-   ],
-   "regel": "klynge:søknad om service og virksomhetsvisning"
+   "mal": [],
+   "regel": "fjernet:søknad om service og virksomhetsvisning"
   },
   {
    "handling_id": "88915173-3f35-49ef-abd0-08960edaa5aa",
    "navn": "Søknad om serviceskilt eller virksomhetsvisning",
    "klynge": "søknad om serviceskilt eller virksomhetsvisning",
-   "mal": [
-    "fk:veg-skilt"
-   ],
-   "regel": "klynge:søknad om serviceskilt eller virksomhetsvisning"
+   "mal": [],
+   "regel": "fjernet:søknad om serviceskilt eller virksomhetsvisning"
   },
   {
    "handling_id": "a757863d-f89a-4530-b49f-16a635a5b094",
    "navn": "Søknad om serviceskilt eller virksomhetsvisning",
    "klynge": "søknad om serviceskilt eller virksomhetsvisning",
-   "mal": [
-    "fk:veg-skilt"
-   ],
-   "regel": "klynge:søknad om serviceskilt eller virksomhetsvisning"
+   "mal": [],
+   "regel": "fjernet:søknad om serviceskilt eller virksomhetsvisning"
   },
   {
    "handling_id": "9500bf2e-c7ea-4385-85ea-2e6721237491",
    "navn": "Søknad om serviceskilt eller virksomhetsvisning",
    "klynge": "søknad om serviceskilt eller virksomhetsvisning",
-   "mal": [
-    "fk:veg-skilt"
-   ],
-   "regel": "klynge:søknad om serviceskilt eller virksomhetsvisning"
+   "mal": [],
+   "regel": "fjernet:søknad om serviceskilt eller virksomhetsvisning"
   },
   {
    "handling_id": "43d9d6b2-7eff-49bd-bc56-63039326b159",
    "navn": "Søknad om serviceskilt og skilt til verksemder",
    "klynge": "søknad om serviceskilt og skilt til verksemder",
-   "mal": [
-    "fk:veg-skilt"
-   ],
-   "regel": "klynge:søknad om serviceskilt og skilt til verksemder"
+   "mal": [],
+   "regel": "fjernet:søknad om serviceskilt og skilt til verksemder"
   },
   {
    "handling_id": "32376c9b-2d26-40ce-b92f-967c17b17018",
@@ -4534,7 +4494,7 @@
    "navn": "Søknad om unntak fra bestått i fellesfag",
    "klynge": "søknad om unntak fra bestått i fellesfag",
    "mal": [
-    "fk:vgo-inntak"
+    "fk:dokumentasjon"
    ],
    "regel": "klynge:søknad om unntak fra bestått i fellesfag"
   },
@@ -4543,7 +4503,7 @@
    "navn": "Søknad om unntak fra fellesfag yrkesfag",
    "klynge": "søknad om unntak fra fellesfag yrkesfag",
    "mal": [
-    "fk:vgo-inntak"
+    "fk:dokumentasjon"
    ],
    "regel": "klynge:søknad om unntak fra fellesfag yrkesfag"
   },
@@ -4552,7 +4512,7 @@
    "navn": "Søknad om unntak fra krav om bestått i fellesfag",
    "klynge": "søknad om unntak fra krav om bestått i fellesfag",
    "mal": [
-    "fk:vgo-inntak"
+    "fk:dokumentasjon"
    ],
    "regel": "klynge:søknad om unntak fra krav om bestått i fellesfag"
   },
@@ -4561,7 +4521,7 @@
    "navn": "Søknad om unntak frå bestått i fellesfag",
    "klynge": "søknad om unntak frå bestått i fellesfag",
    "mal": [
-    "fk:vgo-inntak"
+    "fk:dokumentasjon"
    ],
    "regel": "klynge:søknad om unntak frå bestått i fellesfag"
   },
@@ -4770,10 +4730,8 @@
    "handling_id": "dd9c9f49-41b6-4dbd-ad19-a88bd0fb21fd",
    "navn": "Søknadsskjema for utenlandsopphold gjennom Erasmus+ for lærlinger",
    "klynge": "søknadsskjema for utenlandsopphold gjennom erasmus+ for lærlinger",
-   "mal": [
-    "fk:laerekontrakt"
-   ],
-   "regel": "klynge:søknadsskjema for utenlandsopphold gjennom erasmus+ for lærlinger"
+   "mal": [],
+   "regel": "fjernet:søknadsskjema for utenlandsopphold gjennom erasmus+ for lærlinger"
   },
   {
    "handling_id": "edd1d85a-e833-402b-93cd-151f1c4a975c",
@@ -4968,10 +4926,8 @@
    "handling_id": "4d308f31-a559-4d3a-b428-f425ecaab289",
    "navn": "Tilleggsprotokoll ved en IKKE bestått fag-/ svenne- eller kompetanseprøve",
    "klynge": "tilleggsprotokoll ved en ikke bestått fag-/ svenne- eller kompetanseprøve",
-   "mal": [
-    "fk:fagprove"
-   ],
-   "regel": "klynge:tilleggsprotokoll ved en ikke bestått fag-/ svenne- eller kompetanseprøve"
+   "mal": [],
+   "regel": null
   },
   {
    "handling_id": "fc2dc145-a074-488e-b278-4bbb87e62602",
@@ -5534,15 +5490,19 @@
    "handling_id": "df54d3bb-fff0-484c-99b7-bf5092ce703b",
    "navn": "Avtale om tilknyting til Digital Gravferdsmelding",
    "klynge": "avtale om tilknyting til digital gravferdsmelding",
-   "mal": [],
-   "regel": null
+   "mal": [
+    "sf:digital-gravferdsmelding"
+   ],
+   "regel": "klynge:avtale om tilknyting til digital gravferdsmelding"
   },
   {
    "handling_id": "90d6a600-863b-40e5-b68d-461491c13cc1",
    "navn": "Avtale om tilknyting til Digital Gravferdsmelding",
    "klynge": "avtale om tilknyting til digital gravferdsmelding",
-   "mal": [],
-   "regel": null
+   "mal": [
+    "sf:digital-gravferdsmelding"
+   ],
+   "regel": "klynge:avtale om tilknyting til digital gravferdsmelding"
   },
   {
    "handling_id": "bf3452e0-8baf-4d81-bcbc-48d69efc9dd7",
@@ -5848,10 +5808,8 @@
    "handling_id": "831462f8-7aad-4e52-a43e-38b8c50ccb85",
    "navn": "Fisketillatelse",
    "klynge": "fisketillatelse",
-   "mal": [
-    "sf:laksefiske"
-   ],
-   "regel": "klynge:fisketillatelse"
+   "mal": [],
+   "regel": "fjernet:fisketillatelse"
   },
   {
    "handling_id": "6d65600e-74b9-407e-ac90-59c5f21d5e3d",
@@ -6132,10 +6090,8 @@
    "handling_id": "ce3bb022-2d02-45fa-bf18-f2dc74ba6dd0",
    "navn": "Forurensning - Miljødirektoratets skjemaer for årlig rapportering",
    "klynge": "forurensning - miljødirektoratets skjemaer for årlig rapportering",
-   "mal": [
-    "sf:forurensning-tillatelse"
-   ],
-   "regel": "klynge:forurensning - miljødirektoratets skjemaer for årlig rapportering"
+   "mal": [],
+   "regel": "fjernet:forurensning - miljødirektoratets skjemaer for årlig rapportering"
   },
   {
    "handling_id": "4bb54e6d-7b05-499e-ac73-7a70c0e85065",
@@ -7961,19 +7917,15 @@
    "handling_id": "4028d182-2220-46e2-be8a-3178790565dd",
    "navn": "Regionalt miljøtilskot",
    "klynge": "regionalt miljøtilskot",
-   "mal": [
-    "sf-t:landbrukstilskudd"
-   ],
-   "regel": "tillegg-klynge:regionalt miljøtilskot"
+   "mal": [],
+   "regel": "fjernet:regionalt miljøtilskot"
   },
   {
    "handling_id": "75f6c2e2-c28b-407f-aece-704573d321fc",
    "navn": "Regionalt miljøtilskot",
    "klynge": "regionalt miljøtilskot",
-   "mal": [
-    "sf-t:landbrukstilskudd"
-   ],
-   "regel": "tillegg-klynge:regionalt miljøtilskot"
+   "mal": [],
+   "regel": "fjernet:regionalt miljøtilskot"
   },
   {
    "handling_id": "515b6e6d-4bfa-43c4-9969-8a37351792df",
@@ -8609,19 +8561,15 @@
    "handling_id": "7ccaf5aa-0c7f-47ff-8081-c3f536b32772",
    "navn": "Tilskot til avløysing ved sjukdom og fødsel m.m. (NN)",
    "klynge": "tilskot til avløysing ved sjukdom og fødsel m.m.",
-   "mal": [
-    "sf-t:landbrukstilskudd"
-   ],
-   "regel": "tillegg-klynge:tilskot til avløysing ved sjukdom og fødsel m.m."
+   "mal": [],
+   "regel": "fjernet:tilskot til avløysing ved sjukdom og fødsel m.m."
   },
   {
    "handling_id": "cda43331-9120-4270-ad2e-26c765101bf8",
    "navn": "Tilskot til drift av beitelag (organisert beitebruk)",
    "klynge": "tilskot til drift av beitelag (organisert beitebruk)",
-   "mal": [
-    "sf-t:landbrukstilskudd"
-   ],
-   "regel": "tillegg-klynge:tilskot til drift av beitelag (organisert beitebruk)"
+   "mal": [],
+   "regel": "fjernet:tilskot til drift av beitelag (organisert beitebruk)"
   },
   {
    "handling_id": "44e81e1f-be68-4c2a-bf90-8f4ae2a706e6",
@@ -8672,28 +8620,22 @@
    "handling_id": "204bc03e-f8b8-4da5-b6d8-53b5884e8e48",
    "navn": "Tilskotsordningar på landbruksområdet",
    "klynge": "tilskotsordningar på landbruksområdet",
-   "mal": [
-    "sf-t:tilskudd-kommune"
-   ],
-   "regel": "tillegg-klynge:tilskotsordningar på landbruksområdet"
+   "mal": [],
+   "regel": "fjernet:tilskotsordningar på landbruksområdet"
   },
   {
    "handling_id": "74034c9b-4061-483d-abb5-853d2f1b6dee",
    "navn": "Tilskotsordningar på landbruksområdet",
    "klynge": "tilskotsordningar på landbruksområdet",
-   "mal": [
-    "sf-t:tilskudd-kommune"
-   ],
-   "regel": "tillegg-klynge:tilskotsordningar på landbruksområdet"
+   "mal": [],
+   "regel": "fjernet:tilskotsordningar på landbruksområdet"
   },
   {
    "handling_id": "c991de7b-b7f5-4588-8884-b24b1d85aec4",
    "navn": "Tilskudd til avløsning ved sykdom og fødsel m.m. (BM)",
    "klynge": "tilskudd til avløsning ved sykdom og fødsel m.m.",
-   "mal": [
-    "sf-t:landbrukstilskudd"
-   ],
-   "regel": "tillegg-klynge:tilskudd til avløsning ved sykdom og fødsel m.m."
+   "mal": [],
+   "regel": "fjernet:tilskudd til avløsning ved sykdom og fødsel m.m."
   },
   {
    "handling_id": "e518a220-4031-44f6-9961-bd7674ab3d60",
@@ -8788,11 +8730,8 @@
    "handling_id": "d473d7cd-a931-46ec-90f9-c45388c400c7",
    "navn": "Vergemålsskjemaer",
    "klynge": "vergemålsskjemaer",
-   "mal": [
-    "sf:vergemal-voksen",
-    "sf:vergemal-mindrearig"
-   ],
-   "regel": "delt:vergemålsskjemaer:0"
+   "mal": [],
+   "regel": "fjernet:vergemålsskjemaer"
   },
   {
    "handling_id": "b88469a4-77c8-46f2-89bc-c40a793f9fe4",

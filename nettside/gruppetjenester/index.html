@@ -220,7 +220,7 @@
         <p>Spørsmål om modellen, loven eller dataene som er avgjort foreløpig eller ikke kan avgjøres maskinelt, også der juristagenten er uenig i en avgjørelse. Under står kandidatene som ble tatt ut som egne mastere, og hvorfor.</p>
       </div>
       <div id="u-liste"></div>
-      <h3>Tatt ut som egne mastere</h3>
+      <h3>Tatt ut eller flyttet</h3>
       <div class="table-scroll">
         <table class="ds-table data-table kt-tabell" id="ut-tabell">
           <thead><tr><th scope="col">Kandidat</th><th scope="col">Hvorfor</th></tr></thead>
@@ -315,7 +315,8 @@
   function pill(tone, tekst, title) {
     return '<span class="pill" data-tone="' + tone + '"' + (title ? ' title="' + S.esc(title) + '"' : '') + '>' + S.esc(tekst) + '</span>';
   }
-  function koblet() { return data.maling.skjemakobling.over_terskel; }
+  // [ENDRET, oppfølgingen av #607 2026-12-25] Skjemakoblingen måles per gruppe fra måling 4; gruppens egen måling avgjør.
+  function koblet() { return (data.skjemakobling_per_gruppe || data.maling.skjemakobling).over_terskel; }
   function embeter(m) { return m.sentralisert.embeter.map(function (e) { return e.navn; }).join(', '); }
   function hjemmelHtml(m) {
     var lenker = (m.hjemler || []).map(function (h) {
@@ -440,14 +441,16 @@
     document.getElementById('eksportert').textContent = 'Fra ' + d.generert_fra + '. Lisens: ' + d.lisens + '. JSON for andre prosjekter: data/gruppetjenester/' + GRUPPE + '/oversikt.json.';
     var mm = d.maling, sk = mm.skjemakobling, t = d.teller;
     var M = [['Hjemmel og pliktart', mm.hjemmel], ['Variasjonsnivå', mm.niva], ['Formål, resultat og målgruppe', mm.formal_resultat], ['Skjema til master (begge gruppene)', sk]];
+    var skG = d.skjemakobling_per_gruppe || sk;
     var over = M.filter(function (r) { return r[1].over_terskel; }).map(function (r) { return r[0].toLowerCase(); });
     document.getElementById('terskel').textContent = 'Målt av to juristagenter (KI), ikke av jurister. Terskelen for «sikker» er 0,9 med nedre grense 0,8. ' +
       M.map(function (r) { return r[0] + ' ' + maling(r[1]); }).join(', ') + '. ' +
-      (over.length === M.length ? 'Alle holder terskelen.' : 'Holder terskelen: ' + over.join(', ') + '. Skjemakoblingen er derfor forslag, ikke koblinger.');
+      (over.length === M.length ? 'Alle holder terskelen.' : 'Holder terskelen: ' + over.join(', ') + '.') + ' Skjemakoblingen for ' + ORD.flertall + ': ' + maling(skG) + ', ' +
+      (skG.over_terskel ? 'over terskelen, så skjemaene kobles direkte.' : 'under terskelen, så koblingene er forslag.');
     document.querySelector('#maling-tabell tbody').innerHTML = M.map(function (r) {
       return '<tr><td>' + r[0] + '<span class="meta">Måling ' + S.esc(r[1].runde) + '</span></td><td>' + maling(r[1]) + '</td><td>' + r[1].riktige + ' av ' + r[1].n + '</td><td>' +
         pill(r[1].over_terskel ? 'success' : 'warning', r[1].over_terskel ? 'Sikker' : 'Usikker') + '</td></tr>';
-    }).join('') + (d.skjemakobling_per_gruppe ? '<tr><td>Skjema til master (bare ' + ORD.flertall + ')<span class="meta">Delmengden av det felles utvalget. Står i presisjonsregisteret som ' +
+    }).join('') + (d.skjemakobling_per_gruppe ? '<tr><td>Skjema til master (bare ' + ORD.flertall + ')<span class="meta">Måling ' + S.esc(sk.runde) + ': 60 skjema trukket for gruppen. Står i presisjonsregisteret som ' +
       S.esc(d.presisjonsregel || '') + '.</span></td><td>' + maling(d.skjemakobling_per_gruppe) + '</td><td>' + d.skjemakobling_per_gruppe.riktige + ' av ' + d.skjemakobling_per_gruppe.n +
       '</td><td>' + pill(d.skjemakobling_per_gruppe.over_terskel ? 'success' : 'warning', d.skjemakobling_per_gruppe.over_terskel ? 'Sikker' : 'Usikker') + '</td></tr>' : '');
 
@@ -508,7 +511,11 @@
     document.getElementById('u-liste').innerHTML = d.uklarheter.map(function (u) {
       return '<div class="uklarhet"><h3>' + S.esc(u.tema) + (u.kilde ? ' ' + pill('neutral', u.kilde) : '') + '</h3><p>' + S.esc(u.tekst) + '</p></div>';
     }).join('');
-    document.querySelector('#ut-tabell tbody').innerHTML = d.ikke_mastere.map(function (x) {
+    document.querySelector('#ut-tabell tbody').innerHTML = (d.flyttede || []).map(function (x) {
+      // [Ny, oppfølgingen av #607 2026-12-25] Mastere flyttet til en annen aktør (for eksempel serviceskilt til Statens vegvesen).
+      return '<tr><td>' + S.esc(x.tittel) + ' ' + pill('neutral', 'flyttet til ' + x.til) + '<span class="meta">' + x.skjema + ' skjema tas ut av gruppen</span></td><td>' +
+        S.esc(x.grunn) + '</td></tr>';
+    }).join('') + d.ikke_mastere.map(function (x) {
       return '<tr><td>' + S.esc(x.tittel || '') + '<span class="meta">' + S.esc(KATEGORI[x.kategori] || x.kategori || '') +
         (x.under && perId[x.under] ? ' · under «' + S.esc(perId[x.under].tittel) + '»' : '') + '</span></td><td>' + S.esc(x.grunn || '') + '</td></tr>';
     }).join('');

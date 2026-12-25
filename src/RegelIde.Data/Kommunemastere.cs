@@ -357,10 +357,21 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
     {
         var regel = regelId is null ? null : register.Fil.Regler.FirstOrDefault(r => r.Id == regelId);
         if (regel?.Maling is not { } m) return (false, $"Koblingen er ikke målt ({regelId ?? "ingen regel"} har ingen måling i presisjonsregisteret).");
-        var nedre = m.Wilson95.Length > 0 ? m.Wilson95[0] : 0;
+        // [ENDRET, oppfølgingen av #607 2026-12-25] Nedre grense regnes eksakt av riktige og n. Registeret lagrer to desimaler (54/60 gir 0,7985,
+        // lagret som 0,80), og en avrundet verdi skal ikke slippe en måling gjennom porten.
+        var nedre = m.N > 0 ? WilsonNedre(m.Riktige, m.N) : m.Wilson95.Length > 0 ? m.Wilson95[0] : 0;
         var ok = m.Presisjon >= Terskel && nedre >= NedreGrense;
-        return (ok, $"{regel.Id}: {m.Riktige}/{m.N} = {m.Presisjon:0.000} (Wilson 95 % {nedre:0.00}–{(m.Wilson95.Length > 1 ? m.Wilson95[1] : 0):0.00}), "
+        return (ok, $"{regel.Id}: {m.Riktige}/{m.N} = {m.Presisjon:0.000} (Wilson 95 % {nedre:0.000}–{(m.Wilson95.Length > 1 ? m.Wilson95[1] : 0):0.00}), "
                     + (ok ? "over terskelen" : "under terskelen (0,9 og nedre grense 0,8)"));
+    }
+
+    /// <summary>Nedre grense i Wilson-intervallet (95 %, z = 1,96), uten avrunding.</summary>
+    public static double WilsonNedre(int k, int n)
+    {
+        if (n <= 0) return 0;
+        const double z = 1.96;
+        double p = (double)k / n, d = 1 + z * z / n;
+        return (p + z * z / (2 * n) - z * Math.Sqrt(p * (1 - p) / n + z * z / (4.0 * n * n))) / d;
     }
 
     // -------------------------------------------------------------- Mastere --------------------------------------------------------------

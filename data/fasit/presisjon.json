@@ -350,16 +350,16 @@
       "art": "fasit",
       "nokler": [],
       "maling": {
-        "riktige": 36,
-        "n": 41,
-        "presisjon": 0.878,
+        "riktige": 54,
+        "n": 60,
+        "presisjon": 0.9,
         "wilson95": [
-          0.74,
+          0.8,
           0.95
         ],
         "dato": "2026-12-25",
-        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-3.json",
-        "utvalg": "60 av 735, tilfeldig med frø 660251 (utvalg-skjema-3.json)",
+        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-4.json",
+        "utvalg": "60 av 428, tilfeldig per gruppe med frø 583921 (utvalg-skjema-4.json)",
         "sak": "docs/42",
         "malt_av": "ki-jurist"
       },
@@ -391,9 +391,23 @@
           "utvalg": "runde 2",
           "sak": "docs/42",
           "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 36,
+          "n": 41,
+          "presisjon": 0.878,
+          "wilson95": [
+            0.74,
+            0.95
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-3.json",
+          "utvalg": "runde 3",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[Ny, byggesaken 2026-12-25, docs/42] Skjemaene for fylkeskommunene i det felles utvalget på 60 (felles: 54/60). Under nedre grense (0,8), så koblingene er forslag i handling_masterforslag, ikke direkte koblinger. Tre klynger er rettet etter målingen. Vurdert av KI, ikke av et menneske."
+      "merknad": "[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for fylkeskommunene (stratifisert), to nye agenter per gruppe, begge må si riktig. Under terskelen (nedre grense regnet eksakt; registeret viser to desimaler), så koblingene er fortsatt forslag i handling_masterforslag, ikke direkte koblinger. Feilene i målingen er rettet etter den (mønster M6–M11), og det teller ikke i målingen. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "generisk-departementet-binding",
@@ -3234,16 +3248,16 @@
       "art": "fasit",
       "nokler": [],
       "maling": {
-        "riktige": 18,
-        "n": 19,
-        "presisjon": 0.947,
+        "riktige": 57,
+        "n": 60,
+        "presisjon": 0.95,
         "wilson95": [
-          0.75,
-          0.99
+          0.86,
+          0.98
         ],
         "dato": "2026-12-25",
-        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-3.json",
-        "utvalg": "60 av 735, tilfeldig med frø 660251 (utvalg-skjema-3.json)",
+        "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-4.json",
+        "utvalg": "60 av 280, tilfeldig per gruppe med frø 583921 (utvalg-skjema-4.json)",
         "sak": "docs/42",
         "malt_av": "ki-jurist"
       },
@@ -3275,9 +3289,23 @@
           "utvalg": "runde 2",
           "sak": "docs/42",
           "malt_av": "ki-jurist"
+        },
+        {
+          "riktige": 18,
+          "n": 19,
+          "presisjon": 0.947,
+          "wilson95": [
+            0.75,
+            0.99
+          ],
+          "dato": "2026-12-25",
+          "kilde": "data/fasit/tjenester/fsm-mastere/presisjon/maling-3.json",
+          "utvalg": "runde 3",
+          "sak": "docs/42",
+          "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[Ny, byggesaken 2026-12-25, docs/42] Skjemaene for statsforvalterne i det felles utvalget på 60 (felles: 54/60). Under nedre grense (0,8), så koblingene er forslag i handling_masterforslag, ikke direkte koblinger. Tre klynger er rettet etter målingen. Vurdert av KI, ikke av et menneske."
+      "merknad": "[ENDRET, oppfølgingen av #607 2026-12-25, docs/42 §7] Måling 4 etter mønsterrettingene M1–M5: nytt frø, 60 skjema for statsforvalterne (stratifisert), to nye agenter per gruppe, begge må si riktig. Over terskelen, så /instanser lager direkte koblinger og instanser. Feilene i målingen er rettet etter den (mønster M6–M11), og det teller ikke i målingen. Vurdert av KI, ikke av et menneske."
     },
     {
       "id": "statsrad-ordlydsregler",

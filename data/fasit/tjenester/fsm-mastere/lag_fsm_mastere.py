@@ -24,8 +24,11 @@ MALING = json.load(open(HER / 'maling.json', encoding='utf-8')) if (HER / 'malin
 RR = HER / 'rettingsrunde'
 # [Ny, rettingsrunde 2] Etter måling 2 (nivå og skjemakobling under terskelen): svar-niva-2-*.json og svar-klynger-2.json. Senere runder går foran.
 RETT = {}
-# [Ny, korpushull-runden 2026-12-25, docs/42 §9] svar-korpushull.json kommer sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
-for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json', RR / 'svar-korpushull.json']:
+# [Ny, korpushull-runden 2026-12-25, docs/42 §9] svar-korpushull.json kommer etter målingene. [ENDRET, oppfølgingen av #607 2026-12-25]
+# svar-oppfolging-607.json kommer etter dem, og svar-maling-4.json (rettinger etter kontrollmåling 4) sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
+for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json', RR / 'svar-korpushull.json',
+                                                                                                                                 RR / 'svar-oppfolging-607.json',
+                                                                                                                                 RR / 'svar-maling-4.json']:
     if not _f.exists():
         continue
     for _r in json.load(open(_f, encoding='utf-8'))['rettinger']:
@@ -40,6 +43,13 @@ for _f in (RR / 'svar-klynger.json', RR / 'svar-klynger-2.json', RR / 'svar-klyn
         _K['rettinger'] += _d['rettinger']
         _K['uklarheter'] += _d.get('uklarheter', [])
 RETT_KLYNGE = {(r['gruppe'], r['klynge']): r for r in _K['rettinger']}
+# [Ny, oppfølgingen av #607 2026-12-25, docs/42 §7] Mønsterrettingene: en regel over alle klyngene i gruppen (regex i klyngenavnet, eventuelt
+# bare klynger som alt er tildelt et av målene i «fra_mal»). Går foran klyngerettingene, fordi de retter hele feiltypen og ikke bare skjemaet som
+# ble målt. Hvilke klynger et mønster traff, skrives i fasitfila (skjemaregler.monstre).
+MONSTRE = json.load(open(RR / 'svar-monstre.json', encoding='utf-8'))['monstre'] if (RR / 'svar-monstre.json').exists() else []
+# [Ny, prosjekteierens avgjørelse 2026-12-25] Mastere som er flyttet til en annen aktør (rettelser.json «flyttede», for eksempel fk:veg-skilt til
+# Statens vegvesen). De tas ut av gruppen; klyngene får grunnen.
+FLYTTEDE = {k: v for k, v in R.get('flyttede', {}).items() if k != 'beskrivelse'}
 
 GRUPPER = {
     'fk': dict(fil='fylkeskommune-mastere.json', niva='fylkeskommune', gruppe='fylkeskommunene', kilde='fylkeskommune_dialogtjeneste',
@@ -130,11 +140,23 @@ def lag(gk):
     with contextlib.redirect_stdout(io.StringIO()):
         doc, rader = bygg.bygg(gk, g['kilde'], g['modul'], g['kand'])
     kand = doc['kandidater']
+    # [Ny, oppfølgingen av #607 2026-12-25] Mastere som ikke finnes i forarbeidet (rettelser.json «nye_mastere»), for eksempel
+    # sf:digital-gravferdsmelding etter spørsmål 3 i måling 4.
+    kand = kand + [dict(c) for k, c in R.get('nye_mastere', {}).items() if k != 'beskrivelse' and k.startswith(gk + ':') and k not in {x['id'] for x in kand}]
     klager_r = R['klager'] if gk == 'sf' else {}
 
     # ---------------- Klassifisering ----------------
-    mastere, tillegg_kand, klage_kand, ikke = [], [], [], []
+    mastere, tillegg_kand, klage_kand, ikke, flyttede = [], [], [], [], []
+    # [Ny, oppfølgingen av #607 2026-12-25] En klage som ikke finnes i forarbeidet (rettelser.json «ny_kandidat»), for eksempel klagedelen av
+    # sf:tvang-hol9 etter avgjørelse 1. Den har ingen skjemaklynger.
+    kand_ider = {c['id'] for c in kand}
+    for kid, spec in klager_r.items():
+        if 'ny_kandidat' in spec and kid not in kand_ider:
+            klage_kand.append(dict(id=kid, rolle='klageinstans', **spec['ny_kandidat']))
     for c in kand:
+        if c['id'] in FLYTTEDE:
+            flyttede.append(c)
+            continue
         art = RETT.get(c['id'], {}).get('endringer', {}).get('pliktart') or R['overstyr'].get(c['id'], {}).get('pliktart', c['pliktart'])
         if c['id'] in klager_r:
             klage_kand.append(c)
@@ -147,7 +169,7 @@ def lag(gk):
     ikke_ider = {c['id']: a for c, a in ikke}
     if gk == 'sf':
         rolle_klage = {c['id'] for c in kand if c['rolle'] == 'klageinstans'}
-        assert rolle_klage == set(klager_r), f'klageinstans-kandidater som ikke er håndtert: {rolle_klage ^ set(klager_r)}'
+        assert rolle_klage == {k for k, v in klager_r.items() if 'ny_kandidat' not in v}, f'klageinstans-kandidater som ikke er håndtert: {rolle_klage ^ set(klager_r)}'
 
     # ---------------- Hjemler (kontroll mot korpuset) ----------------
     for c in mastere:
@@ -183,6 +205,26 @@ def lag(gk):
         else:
             kmal[k] = [{'ikke_tjeneste': 'intern'}.get(r['ingen_mal'], r['ingen_mal'])]
         kgrunn[k] = 'Rettingsrunden: ' + r['begrunnelse']
+    monster_treff = collections.defaultdict(list)
+    for mo in MONSTRE:
+        if mo['gruppe'] != gnavn:
+            continue
+        for k in sorted(kmal):
+            if not re.search(mo['regex'], k) or (mo.get('fra_mal') and not set(kmal[k]) & set(mo['fra_mal'])):
+                continue
+            if mo.get('nytt_mal'):
+                for i in mo['nytt_mal']:
+                    assert i in master_ider or i in doc_tillegg, f"{gk}: ukjent mål {i} i mønster {mo['id']}"
+                kmal[k] = [('master:' if i in master_ider else 'tillegg:') + i for i in mo['nytt_mal']]
+            else:
+                kmal[k] = [{'ikke_tjeneste': 'intern'}.get(mo['ingen_mal'], mo['ingen_mal'])]
+            kgrunn[k] = mo['begrunnelse']
+            monster_treff[mo['id']].append(k)
+    # [Ny, prosjekteierens avgjørelse 2026-12-25] Klyngene til en flyttet master: ikke plassert i gruppen, med grunnen.
+    for c in flyttede:
+        for k in [k for k, ms in kmal.items() if ms == ['master:' + c['id']]]:
+            kmal[k] = ['feil_gruppe']
+            kgrunn[k] = FLYTTEDE[c['id']]['grunn']
     for r in rader:
         r['maler'] = kmal[bygg.norm(r['navn'])]
     klynger_per_mal = collections.defaultdict(list)
@@ -337,7 +379,7 @@ def lag(gk):
         skjema_ikke_tjeneste=n_skjema(rader, 'intern') + sum(n_skjema(rader, 'master:' + i) for i in ikke_ider),
         skjema_feil_gruppe=n_skjema(rader, 'feil_gruppe'), skjema_ikke_plassert=n_skjema(rader, 'ikke_plassert'),
         skjema_med_flere_mal=sum(len(r['raa_aktorer']) for r in rader if len(r['maler']) > 1),
-        enheter_med_skjema=len({s['aktor_id'] for s in skjema}), medlemmer=len(medlemmer))
+        enheter_med_skjema=len({s['aktor_id'] for s in skjema}), medlemmer=len(medlemmer), flyttede=len(flyttede))
 
     ut = dict(
         beskrivelse=f"Mastertjenester for gruppen «{g['gruppe']}» (docs/42). Masteren gjelder hele gruppen (gjelder_forvaltningsniva = {g['niva']}). "
@@ -352,7 +394,14 @@ def lag(gk):
                         'handling under førsteinstansens master (avgjørelse 1).',
         presisjon=g['presisjon'], maling=MALING.get(gk, {}), kilder=dict(sorted(kilder.items())), mastere=ut_mastere, tilleggstyper=tillegg,
         skjemaregler=dict(delte_klynger=delte, tillegg_klynger=[], tillegg_til_master=[], tillegg_utelat=None, fjernede_klynger=dict(sorted(fjernede_klynger.items())),
-                          tillegg_rest='', ikke_tjeneste_klynger=dict(sorted(ikke_tjeneste_klynger.items())), utelat_handlinger={}),
+                          tillegg_rest='', ikke_tjeneste_klynger=dict(sorted(ikke_tjeneste_klynger.items())), utelat_handlinger={},
+                          monstre=[dict(id=mo['id'], beskrivelse=mo['beskrivelse'], funnet_i=mo['funnet_i'], klynger=monster_treff.get(mo['id'], []),
+                                        skjema=sum(len(r['raa_aktorer']) for r in rader if bygg.norm(r['navn']) in monster_treff.get(mo['id'], [])))
+                                   for mo in MONSTRE if mo['gruppe'] == gnavn]),
+        flyttede=[dict(id=c['id'], tittel=c['navn'], hjemmel_tekst=RETT.get(c['id'], {}).get('endringer', {}).get('hjemmel_tekst', c['hjemmel']), **{k: v for k, v in FLYTTEDE[c['id']].items()},
+                       klynger=sorted(k for k, ms in kmal.items() if ms == ['feil_gruppe'] and kgrunn.get(k) == FLYTTEDE[c['id']]['grunn']),
+                       skjema=sum(len(r['raa_aktorer']) for r in rader if r['maler'] == ['feil_gruppe']
+                                  and kgrunn.get(bygg.norm(r['navn'])) == FLYTTEDE[c['id']]['grunn'])) for c in flyttede],
         klager=klager, ikke_mastere=ikke_mastere, uklarheter=UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere), teller=teller)
     json.dump(ut, open(TJ / g['fil'], 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     json.dump(dict(kilde=g['kilde'], beskrivelse='Skjemaene i kilden med eier (aktøren i skjemakoblinger, lag aktør) og klynge (normalisert navn). '
@@ -405,6 +454,9 @@ UKLARHETER = {
              'oppgaver, står i særlovene («Oslo kommune i fylkeskommunens sted», minst 23 noder i 9 kilder, #464), ikke i kommuneloven. Tilhørigheten '
              'gjelder bare mastergruppen; Oslo er ikke gjort til medlem av klassen fylkeskommune. Ingen av kildene har skjema fra Oslo kommune, så '
              'ingen skjema er tildelt.', kilde='avgjørelse 8'),
+        # [Ny, oppfølgingen av #607 2026-12-25]
+        dict(tema='Serviceskilt: hvem er myndighet på fylkesveg?', tekst='Serviceskilt og virksomhetsvisning ved fylkesveg er flyttet til Statens vegvesen (prosjekteierens avgjørelse; skiltforskriften § 29 nr. 1, kontrollert av begge juristagentene i måling 4). I praksis tar fylkeskommunen imot søknaden og forbereder saken etter en rutine fra 2020, og vegvesen.no sier «Gjelder det fylkesvei, må du kontakte fylkeskommunen». Egenandelen (skiltforskriften §§ 38–44) vedtas av vegmyndigheten, som for fylkesveg er fylkeskommunen; den er ikke modellert. Statens vegvesen sendte 5. mars 2026 på høring et forslag om å overføre skiltmyndigheten på fylkesveg til fylkeskommunene (høring 24-54309, frist 30. juni 2026; vegtrafikkloven § 5 andre ledd gir hjemmel). Forslaget er ikke vedtatt i korpuset. Blir det vedtatt, skal tjenesten for fylkesveg tilbake hit.', kilde='prosjekteierens avgjørelse, vegvesen.no, høringsnotat 24-54309'),
+        dict(tema='Skjemakoblingen er fortsatt et forslag', tekst='Måling 4 (nytt frø, 60 skjema) ga 54 av 60 for fylkeskommunene, presisjon 0,90 med nedre grense 0,7985 (presisjonsregisteret viser 0,80 fordi det lagrer to desimaler). Det er rett under 0,8, så koblingene er fortsatt forslag; porten regner nå grensen eksakt. Feilene er rettet etter målingen (interne blanketter, Erasmus+, YFF for privatister, integreringstilskudd og fagskoleavtaler; mønster M6–M10). En ny måling må til før koblingene kan bli direkte.', kilde='måling 4'),
     ],
     'sf': [
         dict(tema='Klage som handling', tekst='Avgjørelse 1: de 20 klageinstansoppgavene er ikke mastere. Der loven sier at statsforvalteren er klageinstans for kommunens eller fylkeskommunens vedtak, er klageinstansen markert på førsteinstansens master (tjeneste_premisser via en klagekant). For opplæringslova, plan- og bygningsloven, matrikkellova og individuell vurdering er departementet klageinstans etter loven, og delegeringen er ikke i korpuset. Der står markeringen bare i fasitfila og på nettsiden.', kilde='avgjørelse 1'),
@@ -416,6 +468,11 @@ UKLARHETER = {
         dict(tema='Huller i korpuset', tekst='Korpushull-runden (2026-12-25, bare åpne kilder): delegeringen etter forurensningsloven § 81 er hentet fra regjeringen.no som KLDs rundskriv T-3/12 (ikke kunngjøringsteksten), og delegeringsvedtakene uten paragrafer (2019 nr. 1096, 2022 nr. 1304, 2017 nr. 313, 2025 nr. 1739 og 2025 nr. 2429) er koblet til nodene sine. Disse mangler fortsatt: forurensningsforskriften (bare på Lovdata; meldeplikten i kap. 24–33, avløp i kap. 14 og mudring og dumping i kap. 22), hovedinstruksen for statsforvalteren 2026 (bare på Styringsportalen, som ikke tillater automatisk henting) og verneforskriftene for områder vernet etter naturmangfoldloven (det finnes ingen samlet delegering etter § 48). Masterne som hviler på dem, står med usikker hjemmel (avgjørelse 7).', kilde='forarbeidet, spørsmål 5, rettingsrunden og korpushull-runden'),
         dict(tema='Huller i kilden', tekst='Skjemaene mangler for Statsforvaltaren i Rogaland. Et skjema hos et embete beviser ikke at embetet utfører oppgaven: partistøtte og petroleumslege har skjema hos ni embeter.', kilde='forarbeidet, spørsmål 6'),
         dict(tema='Skjema hos feil gruppe', tekst='«Utgreiings- og tilretteleggingstiltak» publiseres av statsforvalteren, men ordningen forvaltes av fylkeskommunen. Regionalt miljøtilskudd publiseres av statsforvalteren, men kommunen treffer vedtaket. Skjemaene er lagt til tilleggstypen for landbrukstilskudd der kommunen treffer vedtaket.', kilde='forarbeidet, spørsmål 9'),
+        # [Ny, oppfølgingen av #607 2026-12-25]
+        dict(tema='Digital gravferdsmelding: én statsforvalter for hele landet', tekst='Den nye masteren sf:digital-gravferdsmelding er lagt til Statsforvalteren i Vestfold og Telemark etter digdir.no og statsforvalteren.no. Forskrift 2024/940 sier bare «Statsforvalteren» og legger ikke oppgaven til ett embete. Begge juristagentene sa at tjenesten bør være en egen master (kompetanse, gravplassloven § 25 første ledd og forskriften §§ 3–5); den er ikke målt ennå. Sentraliseringen av gravplassoppgavene (vedtekter og anlegg) til samme embete står på statsforvalteren.no («Oppgavene for hele landet er samlet hos Statsforvalteren i Vestfold og Telemark»), men heller ikke i korpuset.', kilde='måling 4, spørsmål 3'),
+        dict(tema='Varsel om utslipp fra avløpsanlegg', tekst='Skjemaene «Forureining, akutt utslepp av avløpsvatn» og «planlagt utslepp av avløpsvatn» er tildelt masteren for løyve etter forurensningsloven § 11. Én måleagent mente det er rapportering i løyvesaken (forurensningsforskriften kap. 14), den andre at varselet hører til tilsynet. Forurensningsforskriften er ikke i korpuset med tekst, så tildelingen er ikke endret.', kilde='måling 4 (uenige)'),
+        dict(tema='Meldepliktige bransjer og verneområder: kilder utenfor korpuset', tekst='Begge juristagentene i kontrollmåling 4 svarte «usikker» på hjemmelen for sf:melding-bransje (forurensningsforskriften kap. 24–33 ligger i korpuset uten tekst) og sf:verneomrade (myndigheten følger av hver verneforskrift, som ikke er i korpuset; for mange områder er et nasjonalpark- eller verneområdestyre myndighet). Hjemmelen står som usikker til kildene er i korpuset.', kilde='måling 4'),
+        dict(tema='Delegeringsvedtak i hjemmellista', tekst='Hjemmellistene for fritak fra teieplikt og utsetting av utenlandske treslag har nå med delegeringsvedtakene (noder uten paragraf, for eksempel kap-I/ledd-1), fordi lovene legger avgjørelsen til departementet eller Miljødirektoratet. Begge juristagentene sa ja. Masterne er rettet etter målingen og ikke målt på nytt.', kilde='måling 4, spørsmål 1 og 2'),
     ],
 }
 

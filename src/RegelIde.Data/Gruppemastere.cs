@@ -9,7 +9,15 @@ namespace RegelIde.Data;
 // embetene oppgaven er lagt til). Bare regler, ingen KI.
 
 /// <summary>Det fra fasitfila som ikke er i <see cref="KommunemasterFil"/>: sentraliseringen per master og klagene.</summary>
-public sealed record GruppemasterTillegg(IReadOnlyDictionary<string, IReadOnlyList<string>> SentralisertOrgnr, IReadOnlyList<GruppeKlage> Klager);
+public sealed record GruppemasterTillegg(IReadOnlyDictionary<string, IReadOnlyList<string>> SentralisertOrgnr, IReadOnlyList<GruppeKlage> Klager,
+    IReadOnlyList<GruppeFlyttet>? Flyttede = null);
+
+/// <summary>[Ny, oppfølgingen av #607 2026-12-25] En master som er flyttet ut av gruppen til en annen aktør (fasitfila «flyttede»), for eksempel
+/// fk:veg-skilt til Statens vegvesen (skiltforskriften.json). <paramref name="Til"/> er navnet på den nye eieren.</summary>
+public sealed record GruppeFlyttet(string Id, string Til, string Grunn);
+
+/// <summary>Masterne som er tatt ut (historisk), forslagene som ventet og er trukket, og det et menneske må se på.</summary>
+public sealed record GruppeFlyttetRapport(int Flyttede, int TattUt, int AlleredeUte, int ForslagTrukket, IReadOnlyList<string> Hull);
 
 /// <summary>Én klageinstansoppgave (bare statsforvalterne): delene med kanten og førsteinstansmasterne.</summary>
 public sealed record GruppeKlage(string Id, string Tittel, IReadOnlyList<GruppeKlagedel> Deler);
@@ -23,7 +31,8 @@ public sealed record GruppePremissRapport(int Kanter, int KanterIkkeFunnet, int 
 
 public sealed record GruppeSentralRapport(int Mastere, int Embeter, int NyeInstanser, int Fantes, IReadOnlyList<string> Hull);
 
-public sealed record GruppemasterRapport(string Gruppe, KommunemasterImportRapport Mastere, GruppePremissRapport? Klageinstans, GruppeSentralRapport? Sentraliserte);
+public sealed record GruppemasterRapport(string Gruppe, KommunemasterImportRapport Mastere, GruppePremissRapport? Klageinstans, GruppeSentralRapport? Sentraliserte,
+    GruppeFlyttetRapport? Flyttede = null);
 
 public sealed record GruppeinstansRapport(string Gruppe, KommuneinstansRapport Instanser, int SentralisertFlyttet, int SentralisertUtelatt);
 
@@ -65,7 +74,13 @@ public sealed class GruppemasterTjeneste(RegelIdeDbContext db, KommunemasterTjen
                 klager.Add(new GruppeKlage(k.GetProperty("id").GetString()!, k.GetProperty("tittel").GetString()!, deler));
             }
         }
-        return new GruppemasterTillegg(sentral, klager);
+        var flyttede = new List<GruppeFlyttet>();
+        if (rot.TryGetProperty("flyttede", out var fl) && fl.ValueKind == JsonValueKind.Array)
+        {
+            foreach (var f in fl.EnumerateArray())
+                flyttede.Add(new GruppeFlyttet(f.GetProperty("id").GetString()!, f.GetProperty("til").GetProperty("navn").GetString()!, f.GetProperty("grunn").GetString()!));
+        }
+        return new GruppemasterTillegg(sentral, klager, flyttede);
     }
 
     /// <summary>
@@ -80,7 +95,60 @@ public sealed class GruppemasterTjeneste(RegelIdeDbContext db, KommunemasterTjen
         var mastere = await kommune.MastereAsync(fil, skriv, brukernavn, ct, o);
         GruppePremissRapport? premisser = tillegg.Klager.Count > 0 ? await KlageinstansAsync(tillegg, fasitmappe, skriv, brukernavn, ct) : null;
         GruppeSentralRapport? sentral = tillegg.SentralisertOrgnr.Count > 0 ? await SentraliserteAsync(o, fil, tillegg, skriv, brukernavn, ct) : null;
-        return new GruppemasterRapport(o.Forvaltningsniva, mastere, premisser, sentral);
+        GruppeFlyttetRapport? flyttede = tillegg.Flyttede is { Count: > 0 } ? await FlyttedeAsync(o, tillegg.Flyttede, skriv, brukernavn, ct) : null;
+        return new GruppemasterRapport(o.Forvaltningsniva, mastere, premisser, sentral, flyttede);
+    }
+
+    /// <summary>
+    /// [Ny, oppfølgingen av #607 2026-12-25] En master som er flyttet til en annen aktør, tas ut av gruppen: masteren blir historisk, og forslag
+    /// om å koble skjema til den som venter, trekkes («Erstattet», ikke avvist; grunnen står i grunnlaget). Et forslag et menneske har godkjent
+    /// eller avvist, en master et menneske har godkjent eller avvist, og instanser av masteren røres ikke; de står som hull. Den nye eieren
+    /// importeres for seg (tjenestefasit, for eksempel skiltforskriften.json). Idempotent; tørrkjøring som standard.
+    /// </summary>
+    private async Task<GruppeFlyttetRapport> FlyttedeAsync(Masteroppsett o, IReadOnlyList<GruppeFlyttet> flyttede, bool skriv, string brukernavn, CancellationToken ct)
+    {
+        var hull = new List<string>();
+        int tattUt = 0, alleredeUte = 0, trukket = 0;
+        var naa = DateTimeOffset.UtcNow;
+        foreach (var f in flyttede)
+        {
+            var kilde = o.Kildeprefiks + f.Id;
+            var master = await db.Tjenester.FirstOrDefaultAsync(t => t.OppdagelsesKilde == kilde && t.Tjenestenivaa == Tjenestenivaer.Master
+                                                                     && t.Entitetsstatus == "gjeldende", ct);
+            if (master is null) { alleredeUte++; continue; }
+            if (master.Godkjenning is "godkjent" or "avvist")
+            {
+                hull.Add($"{f.Id}: masteren er {master.Godkjenning} av et menneske og er ikke tatt ut. Et menneske må ta den ut (flyttet til {f.Til}).");
+                continue;
+            }
+            var instanser = await db.Tjenester.CountAsync(t => t.MasterTjenesteId == master.Id && t.Entitetsstatus == "gjeldende", ct);
+            if (instanser > 0)
+                hull.Add($"{f.Id}: {instanser} instanser peker på masteren. De er ikke endret; et menneske må se på dem.");
+            var forslag = await db.HandlingMasterforslag.Where(x => x.MasterTjenesteId == master.Id).ToListAsync(ct);
+            foreach (var x in forslag)
+            {
+                if (x.Status == "Venter")
+                {
+                    trukket++;
+                    if (!skriv) continue;
+                    x.Status = "Erstattet";
+                    x.BehandletTidspunkt = naa;
+                    x.Grunnlag = $"{x.Grunnlag} Trukket: {f.Grunn}";
+                }
+            }
+            var behandlet = forslag.Count(x => x.Status is "Godkjent" or "Avvist");
+            if (behandlet > 0)
+                hull.Add($"{f.Id}: {behandlet} forslag er behandlet av et menneske og er ikke endret.");
+            tattUt++;
+            if (!skriv) continue;
+            master.Entitetsstatus = "historisk";
+            master.SistEndretAv = brukernavn;
+            master.SistEndretTidspunkt = naa;
+            db.Proveniens.Add(ProveniensHjelper.NyRad("tjeneste", master.Id, null,
+                $"{KommunemasterTjeneste.Ord(o)}: tatt ut av gruppen, flyttet til {f.Til} ({o.Fasitfil}:{f.Id})", brukernavn));
+        }
+        if (skriv) await db.SaveChangesAsync(ct);
+        return new GruppeFlyttetRapport(flyttede.Count, tattUt, alleredeUte, trukket, hull);
     }
 
     /// <summary>Avgjørelse 1: klageinstansen som premiss (rolle «klageinstans») på hver førsteinstansmaster, via klagekanten.</summary>
