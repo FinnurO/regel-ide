@@ -242,6 +242,9 @@ def eksporter(niva):
         "klager": [klage(k) for k in fasit.get("klager", [])],
         "ikke_mastere": [{"id": x.get("id"), "tittel": x.get("tittel"), "kategori": x.get("pliktart"), "under": x.get("under"), "grunn": x.get("grunn")}
                          for x in fasit["ikke_mastere"]],
+        # [Ny, oppfølgingen av #607 2026-12-25] Mastere flyttet til en annen aktør.
+        "flyttede": [{"id": x["id"], "tittel": x["tittel"], "til": x["til"]["navn"], "fasit": x["til"]["fasit"], "grunn": x["grunn"], "skjema": x["skjema"]}
+                     for x in fasit.get("flyttede", [])],
         "uklarheter": fasit["uklarheter"],
         "ytre_lister": [{**y, "forhold": y["forhold"].format(**fyll)} for y in YTRE[niva]],
         "enheter": liste,
