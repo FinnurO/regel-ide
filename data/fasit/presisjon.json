@@ -2974,6 +2974,87 @@
       "merknad": "Under målet: hjemmelen fra KI publiseres aldri som sikker. «delvis» (riktig lov, feil paragraf eller ledd) teller som ikke riktig. De sikre hjemlene kommer fra reglene i data/fasit/skjema/regler-jurist.json, som er juristagentens egne svar og derfor ikke målt som presisjon. Ingen nøkkel: skjemakoblingen har ikke et ledd i appen som slår opp presisjonen ennå; nettside/skjema/ leser målingen på id."
     },
     {
+      "id": "skjemakobling-kildehjemmel-helsepersonell-autorisasjon-48a",
+      "navn": "Skjemakoblingen: hjemmel fra kilden, autorisasjon for helsepersonell med utenlandske yrkeskvalifikasjoner → helsepersonelloven § 48 a første ledd (skjemaoversikten i Altinn, docs/40 §13)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "skjemakoblinger.oppdagelses_kilde",
+          "prefiks": "regel:skjema:kildehjemmel-helsepersonell-autorisasjon-48a"
+        }
+      ],
+      "maling": {
+        "riktige": 28,
+        "n": 28,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.88,
+          1.0
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/skjema/kildehjemmel/ (utvalg.json, nokkel.json, runde1-a/b-1..4.json; mal.py, maling.json)",
+        "utvalg": "Hele populasjonen (28 yrkessider hos Helsedirektoratet, allmennlege tatt ut før målingen som spesialistgodkjenning), blandet med de andre mønstrene; to uavhengige juristagenter, riktig bare når begge sier riktig",
+        "sak": "oppdraget 2026-12-25 «sikker hjemmel fra åpne kilder» (docs/40 §13)",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet. Kildetype: tjenestesiden i Altinns skjemaoversikt («Lovhjemler for det aktuelle yrket: helsepersonelloven»). Begge juristene sa riktig for alle 28. Vurdert av juristagenter (KI), ikke av et menneske."
+    },
+    {
+      "id": "skjemakobling-kildehjemmel-kilde-pliktparagraf",
+      "navn": "Skjemakoblingen: hjemmel fra kilden, den ene bestemmelsen kilden viser til med en pliktoverskrift (Oppgaveregisteret og Altinn, docs/40 §13)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "skjemakoblinger.oppdagelses_kilde",
+          "prefiks": "regel:skjema:kildehjemmel-kilde-pliktparagraf"
+        }
+      ],
+      "maling": {
+        "riktige": 49,
+        "n": 84,
+        "presisjon": 0.583,
+        "wilson95": [
+          0.48,
+          0.68
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/skjema/kildehjemmel/ (utvalg.json, nokkel.json, runde1-a/b-1..4.json; mal.py, maling.json)",
+        "utvalg": "Alle 84 kandidater som ingen jurist hadde vurdert før (97 i alt), blandet med de andre mønstrene; to uavhengige juristagenter, riktig bare når begge sier riktig",
+        "sak": "oppdraget 2026-12-25 «sikker hjemmel fra åpne kilder» (docs/40 §13)",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Under målet: hjemmelen forblir usikker, og mønsteret gir ingen regel. På dataene mønsteret ble laget av (juristrundene i Oppgaveregisteret) så det ut som 47 av 51; den uavhengige målingen ga 49 av 84. Kilden viser ofte til en pliktparagraf i loven der plikten står i en forskrift, eller til en paragraf om innsending der grunnlaget er en annen. Ingen rader i basen har nøkkelen, fordi mønsteret ikke er tatt i bruk."
+    },
+    {
+      "id": "skjemakobling-kildehjemmel-ssb-statistikkloven-10",
+      "navn": "Skjemakoblingen: hjemmel fra kilden, Statistisk sentralbyrå → statistikkloven § 10 første ledd (Oppgaveregisteret og Altinn, docs/40 §13)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "skjemakoblinger.oppdagelses_kilde",
+          "prefiks": "regel:skjema:kildehjemmel-ssb-statistikkloven-10"
+        }
+      ],
+      "maling": {
+        "riktige": 57,
+        "n": 60,
+        "presisjon": 0.95,
+        "wilson95": [
+          0.86,
+          0.98
+        ],
+        "dato": "2026-12-25",
+        "kilde": "data/fasit/skjema/kildehjemmel/ (utvalg.json, nokkel.json, runde1-a/b-1..4.json; mal.py, maling.json)",
+        "utvalg": "60 tilfeldige av 153 kandidater (165 minus de 12 en jurist hadde vurdert før), fast frø 20261225:kildehjemmel; kortene blandet med de andre mønstrene og uten kildetype; to uavhengige juristagenter, riktig bare når begge sier riktig",
+        "sak": "oppdraget 2026-12-25 «sikker hjemmel fra åpne kilder» (docs/40 §13)",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8). Kildetype: etatens skjemaside (ssb.no/innrapportering, «plikten til å gi … opplysninger: statistikkloven § 10») og kildens egen lovhenvisning. Ikke riktige: et KOSTRA-skjema uten «KOSTRA» i navnet (kommuneloven § 16-1), næringsoppgaven (skatteforvaltningsloven § 8-2) og en kvalitetsrapport (én jurist delvis). De tre skjemaene har ikke fått regelen (innsnevring); tallet gjelder mønsteret med dem. Per kilde (beskrivende): Oppgaveregisteret 29/30, ressursregisteret 24/26, skjemaoversikten 4/4. Vurdert av juristagenter (KI), ikke av et menneske."
+    },
+    {
       "id": "skjemakobling-kommune-tjeneste-aktor",
       "navn": "Skjemakoblingen, kommunene: ansvarlig aktør (regellaget fra juristrunden, kilde 5, docs/40 §8)",
       "art": "ki",

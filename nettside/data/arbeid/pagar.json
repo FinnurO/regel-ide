@@ -14,7 +14,7 @@
     {
       "id": "p-skjemahjemler", "tema": "Skjema", "startet": "2026-12-25",
       "tittel": "Hjemlene for skjemaene, kontrollert mot åpne kilder",
-      "beskrivelse": "Mange skjema har en kjent aktør, men en usikker hjemmel. Hjemlene kontrolleres mot rettskilder fra åpne kilder.",
+      "beskrivelse": "Mange skjema har en kjent aktør, men en usikker hjemmel. To mønsterregler fra åpne kilder (SSB og autorisasjon av helsepersonell) holdt terskelen i en måling med to juristagenter og gir sikker hjemmel for 190 skjema; en tredje holdt ikke. Venter på fletting og kjøring mot basen.",
       "relatert": {"tekst": "Skjema, aktør og hjemmel", "sti": "skjema/"}
     },
     {

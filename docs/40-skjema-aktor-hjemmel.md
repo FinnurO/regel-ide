@@ -62,7 +62,8 @@ Målet er presisjon minst 0,9 med nedre Wilson-grense minst 0,8 i laget som publ
 - **Hjemmelen fra KI er aldri sikker.** Juristrunden (§5) fant 0,58 og 0,42, også for forslagene kontrollen hadde godkjent. Ingen
   delmengde (kontroll ja, høy konfidens, bestemte arter, «uten lovhjemmel» for interne skjema) nådde målet.
 - **Hjemmelen fra regellaget er sikker** når bestemmelsen finnes i korpuset. Reglene fra juristrunden er juristagentens egne svar; de er
-  ikke målt som presisjon (det ville vært å måle juristen mot seg selv), og det står i presisjonsregisteret.
+  ikke målt som presisjon (det ville vært å måle juristen mot seg selv), og det står i presisjonsregisteret. [Ny 2026-12-25] Det gjelder også
+  mønsterreglene fra åpne kilder (§13), som er målt av to uavhengige juristagenter og bare tatt i bruk over terskelen.
 
 Terskelen står i `terskel` i konfigurasjonen med beskrivelsen i klartekst, og vises på nettsiden.
 
@@ -450,3 +451,84 @@ tjenesteleverandør. (u.å.). Forvaltningsdatabasen. Hentet 25. desember 2026, f
 2. `POST /api/tagging/alle-lag` (tørrkjøring), så `?skriv=true`, så det samme kallet en gang til (skal gi 0).
 
 Kjøres etter §11. Når settet er kjørt, oppdateres aktørlista på nettsiden.
+
+## 13. Hjemmel fra åpne kilder (oppdraget 2026-12-25)
+
+[Ny, kildehjemmel-runden 2026-12-25] Mange skjema hadde sikker aktør, men usikker hjemmel: 1 129 i Altinn, 666 i Oppgaveregisteret, 434 hos
+fylkeskommunene og 136 hos statsforvalterne. Hjemmelen fra KI holdt 0,50–0,58 (§5, §8.1, §10). Målet var flere skjema med sikker hjemmel, med
+en ærlig måling. Alt ligger i `data/fasit/skjema/kildehjemmel/`.
+
+**Kildene.** Vi brukte åpne kilder som sier hjemmelen direkte, og fulgte robots.txt for hvert nettsted. Domenet lovdata.no er ikke brukt.
+
+- SSBs sider om opplysningsplikt (ssb.no/innrapportering, for eksempel lastebilundersøkelsen og IKT i næringslivet, lest 2026-12-25) sier at
+  plikten til å gi opplysninger følger av statistikkloven § 10.
+- Tjenestesidene i Altinns skjemaoversikt har feltet «Lovhjemler for det aktuelle yrket». Feltet ligger allerede i kilden (`raa_json`).
+- Oppgaveregisterets lovhjemler og lenkene på Altinn-sidene ligger i forarbeidet (`forarbeid/<kilde>/lovreferanser.json`).
+- statsforvalteren.no forbyr KI-innhenting i robots.txt, så de sidene er ikke lest på nytt (kh-02). Fylkeskommunenes portaler oppgir ingen
+  hjemmel (kh-03).
+
+**Mønstrene** (`lag_regler.py`, skrevet før målingen). Hjemmelen er alltid en bestemmelse i korpuset. Teksten fra nettet er bare grunnlaget.
+
+| Mønster | Kildetype | Hjemmel | Kandidater |
+|---|---|---|---|
+| `ssb-statistikkloven-10`: eieren er SSB, og kilden viser ikke til annet regelverk enn statistikkloven og forskriftene til den. Navn med KOSTRA, samtykke eller «Meldinger fra SSB» er tatt ut. | etatens skjemaside og kildens lovhenvisning | statistikkloven § 10 første ledd | 165 (87 OR, 68 ressurs, 10 skjemaoversikt) |
+| `helsepersonell-autorisasjon-48a`: yrkessidene hos Helsedirektoratet for utenlandske yrkeskvalifikasjoner. Allmennlege er tatt ut, fordi det er spesialistgodkjenning. | tjenestesiden i Altinn | helsepersonelloven § 48 a første ledd | 28 (skjemaoversikt) |
+| `kilde-pliktparagraf`: kilden viser til nøyaktig én bestemmelse der overskriften sier at den er en plikt eller en søknad. Er bestemmelsen et ledd, må det være første ledd. | kildens lovhenvisning | bestemmelsen kilden viser til | 97 (92 OR, 5 skjemaoversikt) |
+
+SSB-mønsteret og plikt-mønsteret er laget ut fra juristrundene i Oppgaveregisteret (§8.1). De skjemaene er derfor tatt ut av målingen.
+
+**Målingen** (`lag_utvalg.py`, `instruks.md`, `mal.py`, `maling.json`). Utvalget har fast frø (`20261225:kildehjemmel`):
+
+- SSB: 60 tilfeldige av 153 kandidater.
+- Plikt-mønsteret: alle 84 som ikke var vurdert før.
+- Helsepersonell: alle 28.
+
+Kortene ble blandet på tvers av mønstrene og fikk nøytrale id-er. De viste ikke kildetypen eller kildens egne henvisninger. To uavhengige
+juristagenter vurderte alle 172 kortene, i fire deler hver. Et kort er riktig bare når begge sier riktig. Delvis, feil og uavklart teller som feil.
+
+| Mønster | Riktige | Presisjon (Wilson 95 %) | Jurist a / b | Utfall |
+|---|---|---|---|---|
+| ssb-statistikkloven-10 | 57/60 | 0,95 (0,86–0,98) | 57/60 / 58/60 | over terskelen |
+| helsepersonell-autorisasjon-48a | 28/28 | 1,00 (0,88–1,00) | 28/28 / 28/28 | over terskelen |
+| kilde-pliktparagraf | 49/84 | 0,58 (0,48–0,68) | 50/84 / 51/84 | under, ingen regel (kh-01) |
+
+To av SSB-skjemaene som ikke var riktige, har en annen hjemmel: et KOSTRA-skjema uten «KOSTRA» i navnet (kommuneloven § 16-1) og næringsoppgaven
+(skatteforvaltningsloven § 8-2). Det tredje er en kvalitetsrapport der én jurist svarte delvis. De tre skjemaene har ikke fått regelen. Presisjonen
+gjelder mønsteret slik det ble målt, med dem. Plikt-mønsteret så ut som 47 av 51 på dataene det ble laget av, men ga 49 av 84 i den uavhengige
+målingen. Det er samme lærdom som i u-or02: en delmengde som er valgt etter resultatet, må måles på nytt.
+
+**Reglene** (`regler.json`). Regelfila lages av `lag_regler.py` når `maling.json` finnes. Bare mønstrene over terskelen gir regler. Det blir én
+regel per mønster, kilde, art og ansvarlig, med handlingene og et navnemønster (samme vakt som registerreglene, §8.1). Reglene gir samme
+aktør og art som før, nå fra regelen, og sikker hjemmel. `SkjemakoblingKonfig.Les` leser fila, fordi den ligger i en undermappe. Mappa
+`kildehjemmel/` kommer før `oppgaveregister_skjema/` i sorteringen, så reglene går foran registerreglene for de samme handlingene. Kodeendringer
+var ikke nødvendig.
+
+**Kjøringen** på testkopien (`regelide_test`, pg_dump av den delte basen 2026-12-25 kl. 15.11, API på 5393, uten `kiKall`). Tørrkjøring, så
+skriving, så kontroll for hver kilde:
+
+| Kilde | Sikker hjemmel før | Etter | Skriving (nye / oppdatert / foreldet) | Kontroll |
+|---|---|---|---|---|
+| oppgaveregister_skjema | 185 | 271 | 69 / 305 / 81 | 0 / 0 / 0 |
+| altinn_ressurs | 44 | 110 | 23 / 109 / 27 | 0 / 0 / 0 |
+| altinn_skjemaoversikt | 39 | 77 | 22 / 54 / 46 | 0 / 0 / 0 |
+| fylkeskommune_dialogtjeneste | 84 | 84 | 0 / 450 / 0 | 0 / 0 / 0 |
+| statsforvalter_tjeneste | 63 | 63 | 0 / 183 / 0 | 0 / 0 / 0 |
+
+Tellingen er skjema med minst én sikker hjemmelrad som ikke er foreldet. I nettsideeksporten er tallet for Oppgaveregisteret det samme (271),
+fordi de tre skjemaene som publiseres hos statsforvalteren, ikke har sikker hjemmel. Aktøren og arten er de samme som før for alle 190 skjemaene
+med en ny regel. Ingen andre skjema endret sikkerhet. De foreldede radene er KI-forslagene til hjemmel som regelen erstatter.
+
+For fylkeskommunene og statsforvalterne endret ingen sikkerhet seg. Oppdateringene der kommer av at modellnavnet i oppdagelseskilden skrives om
+etter modellen som er konfigurert nå, og ikke etter modellen som laget svaret (kh-04). Disse kildene skal derfor ikke kjøres mot den delte basen
+i denne runden.
+
+**Kallrekkefølge mot den delte basen** (etter §12):
+
+1. `POST /api/skjema/aktor-hjemmel?kilde=oppgaveregister_skjema` (tørrkjøring), så `&skriv=true`, så det samme kallet en gang til. Det skal gi
+   0 nye, 0 oppdaterte og 0 foreldede.
+2. Det samme for `kilde=altinn_ressurs`.
+3. Det samme for `kilde=altinn_skjemaoversikt`.
+
+Alle kallene er uten `kiKall`. Etterpå eksporteres nettsiden med `python -I nettside/tools/eksporter-skjemakobling.py`.
+
+**Uklarheter:** kh-01 til kh-04 i `uklarheter.json`.
