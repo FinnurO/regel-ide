@@ -1,11 +1,11 @@
 """Trekker utvalgene for den uavhengige målingen av mastertjenestene til fylkeskommunene og statsforvalterne (docs/42 §7), med faste frø.
 
-  python data/fasit/tjenester/fsm-mastere/presisjon/lag_utvalg.py
+  python data/fasit/tjenester/fsm-mastere/presisjon/lag_utvalg.py [runde]
 
 A. 60 av alle masterne (lovpålagte og kompetanser) i fylkeskommune-mastere.json og statsforvalter-mastere.json (frø 734211): hjemmel,
    variasjonsnivå og formål/resultat.
 B. 60 av skjemaene som tildelingen gir en master eller en tilleggstype (frø 518377): er tildelingen riktig?
-Frøene er faste tall, ikke datoer. Agentene får bare utvalget og korpuset (les.py), ikke forarbeidet, juristrunden eller rettelser.json.
+Runde 2 (ny, uavhengig måling etter rettingsrunden) bruker frøene 902157 og 376640 og skriver utvalg-*-2.json. Frøene er faste tall, ikke datoer. Agentene får bare utvalget og korpuset (les.py), ikke forarbeidet, juristrunden eller rettelser.json.
 Tildelingen er den samme som i C# (kommune-mastere/tildeling.py, speilet i KommunemasterTjeneste.Tildel).
 """
 import json, random, sys
@@ -16,11 +16,13 @@ TJ = MAPPE.parents[1]
 sys.path.insert(0, str(TJ / 'kommune-mastere'))
 from tildeling import bygg_indeks, tildel  # noqa: E402
 
-FRO_A, FRO_B, N = 734211, 518377, 60
+FRO = {'1': (734211, 518377, ''), '2': (902157, 376640, '-2')}
+N = 60
 GRUPPER = [('fylkeskommune', 'fylkeskommune-mastere.json'), ('statsforvalter', 'statsforvalter-mastere.json')]
 
 
 def main():
+    FRO_A, FRO_B, SUFFIKS = FRO[sys.argv[1] if len(sys.argv) > 1 else '1']
     pop, skjema_pop = [], []
     for niva, fil in GRUPPER:
         fasit = json.loads((TJ / fil).read_text(encoding='utf-8'))
@@ -43,7 +45,7 @@ def main():
         'hjemmel_regional_forskrift': m['lokal_variasjon']['hjemmel_lokal_forskrift'], 'regional_pris': (m['lokal_pris'] or {}).get('hjemmel'),
         'myndighetskilde': m['myndighetskilde'],
     } for niva, fasit, m in a]
-    (MAPPE / 'utvalg-mastere.json').write_text(json.dumps({'fro': FRO_A, 'n': N, 'populasjon': len(pop),
+    (MAPPE / f'utvalg-mastere{SUFFIKS}.json').write_text(json.dumps({'fro': FRO_A, 'n': N, 'populasjon': len(pop),
         'populasjon_beskrivelse': 'Alle masterne (lovpålagte og kompetanser) for fylkeskommunene og statsforvalterne.', 'utvalg': ua},
         ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     skjema_pop.sort(key=lambda x: (x[1]['handling_id'], x[1]['aktor_id']))
@@ -53,7 +55,7 @@ def main():
         'tildelt': [{'id': t['id'], 'tittel': t['tittel'], 'lovpalagt': t.get('lovpalagt', False), 'formal': t.get('formal'),
                      'hjemmel': t.get('hjemmel_tekst')} for t in mal],
     } for niva, s, mal, regel in b]
-    (MAPPE / 'utvalg-skjema.json').write_text(json.dumps({'fro': FRO_B, 'n': N, 'populasjon': len(skjema_pop), 'utvalg': ub},
+    (MAPPE / f'utvalg-skjema{SUFFIKS}.json').write_text(json.dumps({'fro': FRO_B, 'n': N, 'populasjon': len(skjema_pop), 'utvalg': ub},
                                                          ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print(f'A: {N} av {len(pop)} mastere. B: {N} av {len(skjema_pop)} tildelte skjema.')
 
