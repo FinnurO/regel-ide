@@ -1,0 +1,591 @@
+{
+ "gruppe": 6,
+ "vurderinger": [
+  {
+   "id": "alk-salg",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "alkoholloven § 3-7 andre ledd",
+   "lokalt_skjonn": "Om bevilling bør gis og antall bevillinger (alkoholloven § 1-7a første og andre ledd), vilkår (§ 3-2), innenfor alkoholpolitisk handlingsplan (§ 1-7d)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §3-7/ledd-2",
+     "sitat": "Kommunestyret kan generelt for kommunen eller for det enkelte salgssted innskrenke eller utvide tiden for salg"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §1-7a/ledd-2",
+     "sitat": "Kommunen kan beslutte at det ikke skal gis mer enn et bestemt antall bevillinger til salg eller skjenking."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "7 sikre lokale forskrifter om salgstider for alkohol: Asker, Drammen, Hamar, Lillestrøm (salgstider gruppe 1), Luster, Nes, Stad"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/alkoholloven",
+     "hva": "Helsedirektoratets rundskriv Alkoholloven med kommentarer; kommunen fastsetter salgs- og skjenketider innenfor lovens rammer, i forskrift eller i bevillingsvedtaket"
+    }
+   ],
+   "begrunnelse": "§ 3-7 andre ledd lar kommunestyret «generelt for kommunen» innskrenke eller utvide salgstiden; en generell regel som binder bevillingshaverne er forskrift (fvl. § 2). Sju sikre lokale forskrifter om salgstider bekrefter praksis. I tillegg har kommunen reelt skjønn over om bevilling skal gis (§ 1-7a), som ikke endrer nivået. lokalt_skjonn-teksten er presisert med § 1-7a i stedet for bare handlingsplanen.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "alk-skjenk",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd",
+   "lokalt_skjonn": "Om bevilling bør gis og antall bevillinger (alkoholloven § 1-7a første og andre ledd), skjenketider (§ 4-4 andre og tredje ledd) og vilkår (§ 4-3)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-4/ledd-2",
+     "sitat": "Kommunestyret kan generelt for kommunen eller for det enkelte skjenkested innskrenke eller utvide tiden for skjenking"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §1-7a/ledd-1",
+     "sitat": "Ved vurderingen av om bevilling bør gis, kan kommunen blant annet legge vekt på antallet salgs- og skjenkesteder"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "12 sikre lokale forskrifter koblet til skjenkebevilling, bl.a. Asker, Drammen, Hamar, Luster, Nes og Stad (salgs- og skjenketider)"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/alkoholloven/kapittel-4-kommunale-skjenkebevillinger/-4-4.tidsinnskrenkninger-for-skjenking-av-alkoholholdig-drikker",
+     "hva": "Helsedirektoratets kommentar til § 4-4: kommunen kan fastsette skjenketider i forskrift eller i bevillingsvedtaket, innenfor maksimaltidene"
+    }
+   ],
+   "begrunnelse": "Nivået er riktig: § 4-4 andre ledd gir kommunestyret hjemmel til generelle regler om skjenketid for kommunen, dvs. lokal forskrift som binder bevillingshaverne, og biblioteket har 12 sikre slike forskrifter. Feltet hjemmel_lokal_forskrift må renses for parentesen «(skjenketider, ofte i lokal forskrift)» slik at det bare oppgir paragraf og ledd. lokalt_skjonn bør peke på paragrafer.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "alk-enkelt",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd",
+   "lokalt_skjonn": "Bevilling for en enkelt anledning «kan» gis (alkoholloven § 1-6 andre ledd) etter kommunens skjønn (§ 1-7a); skjenketiden kan utvides for anledningen (§ 4-4 tredje ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §1-6/ledd-2",
+     "sitat": "Slike bevillinger kan dessuten gis for en bestemt del av året, og for en enkelt bestemt anledning."
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-4/ledd-2",
+     "sitat": "Kommunestyret kan generelt for kommunen eller for det enkelte skjenkested innskrenke eller utvide tiden for skjenking"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-4/ledd-3",
+     "sitat": "Fastsatt skjenketid kan utvides for en enkelt anledning."
+    }
+   ],
+   "begrunnelse": "Kommunale skjenketidsforskrifter etter § 4-4 andre ledd gjelder også bevillinger for en enkelt anledning, så nivået lokal_forskrift_mulig med denne hjemmelen er riktig. lokalt_skjonn-feltet er null, men bevillingen er et begunstigende «kan»-vedtak uten rettskrav (§ 1-6 andre ledd, § 1-7a), så feltet bør fylles ut.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Biblioteket har ingen poster koblet til alk-enkelt, selv om de lokale skjenketidsforskriftene (koblet til alk-skjenk) normalt også gjelder bevilling for en enkelt anledning; koblingen kan utvides."
+  },
+  {
+   "id": "alk-ambulerende",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd",
+   "lokalt_skjonn": "Om kommunestyret oppretter ambulerende bevillinger, hvor mange, og om de tillates utøvd for en anledning (alkoholloven § 4-5 første ledd)",
+   "betinget": "Bare i kommuner der kommunestyret har opprettet ambulerende bevillinger (alkoholloven § 4-5 første ledd).",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-5/ledd-1",
+     "sitat": "Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholloven – alkhl §4-4/ledd-2",
+     "sitat": "Kommunestyret kan generelt for kommunen eller for det enkelte skjenkested innskrenke eller utvide tiden for skjenking"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/alkoholloven/kapittel-4-kommunale-skjenkebevillinger",
+     "hva": "Helsedirektoratets kommentar til § 4-5: kommunestyret kan opprette et bestemt antall ambulerende bevillinger som først knyttes til person og sted ved bruk"
+    }
+   ],
+   "begrunnelse": "§ 4-5 er en ren «kan»-ordning: kommunen velger om den vil ha ambulerende bevillinger og om bruk godkjennes for en anledning, så tjenesten har klart lokalt skjønn og bør ha lokalt_skjonn utfylt og betinget satt. Skjenketiden for ambulerende skjenking følger kommunens generelle skjenketidsforskrift etter § 4-4 andre ledd, som er den sterkeste hjemmelen; nivået står.",
+   "sikkerhet": "usikker",
+   "uklarhet": "Det er en vurdering at kommunale skjenketidsforskrifter etter § 4-4 andre ledd også treffer ambulerende skjenking i sluttet selskap; er de lokale forskriftene avgrenset til faste skjenkesteder, blir nivået lokalt_skjonn. betinget foreslås satt fordi ordningen bare finnes der kommunestyret har opprettet den."
+  },
+  {
+   "id": "alk-kunnskapsprove",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Alkoholforskriften §5-2/ledd-1",
+     "sitat": "Kommunen er ansvarlig for å avholde kunnskapsprøver for styrere og stedfortredere i virksomheter som har eller søker om kommunal salgs- eller skjenkebevilling"
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholforskriften §5-3/ledd-1",
+     "sitat": "Bevillingsmyndigheten skal avholde prøve innen 2 måneder etter at den har mottatt melding om at prøve ønskes avlagt."
+    },
+    {
+     "type": "korpus",
+     "ref": "Alkoholforskriften §5-4/ledd-1",
+     "sitat": "Prøven skjer i form av elektronisk flervalgsprøve som er forskjellig for henholdsvis salgsbevilling, skjenkebevilling og for kontrollører."
+    }
+   ],
+   "begrunnelse": "Innhold, form, frist og krav til bestått prøve er fastsatt nasjonalt i alkoholforskriften kapittel 5, og kandidaten har rett til å avlegge prøve innen to måneder. Kommunens frihet til å samarbeide (§ 5-2 femte ledd) er organisering. Ingen hjemmel for lokal forskrift.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Alkoholforskriften § 5-2 fjerde ledd («kan avholde kunnskapsprøver for kandidater uten tilknytning til virksomhet») er et kan-tilbud til en annen målgruppe enn den masteren beskriver; det endrer ikke nivået for styrere og stedfortredere."
+  },
+  {
+   "id": "serv-etablererprove",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om etablererprøve – serveringssted §3/ledd-1",
+     "sitat": "Kommunen er ansvarlig for å avholde og rette etablererprøven for daglig leder i serveringssteder i kommunen"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om etablererprøve – serveringssted §4/ledd-1",
+     "sitat": "Kommunen skal avholde prøven innen to måneder etter at den har mottatt melding om at prøve ønskes avlagt."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om etablererprøve – serveringssted §5/ledd-1",
+     "sitat": "For å bestå prøven må kandidaten ha riktig besvarelse på minst 40 av spørsmålene."
+    }
+   ],
+   "begrunnelse": "Innhold, form, beståelseskrav og frist for å avholde prøven er fastsatt i departementets forskrift; kandidaten har krav på prøve innen to måneder. Gebyret (§ 7, inntil kr 400) er pris og står riktig i lokal_pris. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Forskrift om etablererprøve § 3 andre ledd («kan også avholde etablererprøve for kandidater uten tilknytning til virksomhet») er et kan-tilbud til en annen målgruppe; endrer ikke nivået for daglige ledere. Forskriften § 1 sier «styrer», mens serveringsloven § 5 sier «daglige leder»; masteren følger loven."
+  },
+  {
+   "id": "serv-bevilling",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "serveringsloven § 15 første ledd",
+   "lokalt_skjonn": "Unntak fra åpningstidene for det enkelte serveringssted når særlige grunner foreligger, og utvidet åpningstid ved enkeltstående anledninger (serveringsloven § 15 andre og fjerde ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Serveringsloven §15/ledd-1",
+     "sitat": "Kommunen kan i forskrift fastsette åpningstider for de serveringsstedene som ligger i kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Serveringsloven §3/ledd-2",
+     "sitat": "Bevilling skal gis dersom kravene i §§ 4 til 6, jf § 7, er oppfylt"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "1 sikker lokal forskrift om åpningstider for serveringssteder (Stord, LF/forskrift/2024-06-17-1231); mulige i Aurskog-Høland, Eidsvoll og Stjørdal med lest hjemmel serveringsloven § 15"
+    }
+   ],
+   "begrunnelse": "Bevillingen er et rettskrav (§ 3 andre ledd), men § 15 første ledd gir kommunen uttrykkelig hjemmel for lokal forskrift om åpningstider som binder bevillingshaverne, og den sterkeste hjemmelen avgjør. Begge måleagentene i forrige runde var enige. lokalt_skjonn-feltet kan fylles ut med unntaksadgangen i § 15 andre og fjerde ledd.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "film-konsesjon",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "film- og videogramlova § 2 fjerde ledd",
+   "lokalt_skjonn": "Løyve gis av kommunestyret for inntil fem år og kan nektes ved regelbrudd (film- og videogramlova § 2 første og andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Film- og videogramlova – filml §2/ledd-4",
+     "sitat": "Kommunane kan fastsetje vilkår for løyve til framsyning av film og videogram."
+    },
+    {
+     "type": "korpus",
+     "ref": "Film- og videogramlova – filml §2/ledd-1",
+     "sitat": "Framsyning av film eller videogram i næring må ikkje skje utan løyve frå kommunestyret"
+    }
+   ],
+   "begrunnelse": "Bindende avgjørelse (lokal_forskrift_mulig), og jeg er enig: § 2 fjerde ledd lar kommunene fastsette vilkår for løyve, også generelt for alle løyvehavere i kommunen (forskrift), med den ene grensen at vilkårene ikke kan innebære totalforbud. Biblioteket har ingen lokale forskrifter, så hjemmelen ser lite brukt ut i praksis.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Det er tolkning at «fastsetje vilkår» i § 2 fjerde ledd omfatter generelle vilkår i forskrift og ikke bare vilkår i det enkelte løyvet; biblioteket har ingen lokale forskrifter om filmløyve."
+  },
+  {
+   "id": "mhv-skole-bhg",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger §15/ledd-1",
+     "sitat": "Før oppstart av driften skal virksomheten være godkjent av kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om helse og miljø i barnehager, skoler og skolefritidsordninger §15/ledd-2",
+     "sitat": "Godkjenningssøknad skal inneholde dokumentasjon på hvordan virksomheten skal etableres, bygges og drives i samsvar med forskriften."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/veiledere/helse-og-miljo-i-barnehager-skoler-skolefritidsordninger/godkjenning-internkontroll-tilsyn-og-klage",
+     "hva": "Helsedirektoratets veileder til §§ 15–24: godkjenning før drift er et enkeltvedtak etter forskriftens krav; ingen midlertidig godkjenning eller godkjenning på vilkår om senere oppfyllelse"
+    }
+   ],
+   "begrunnelse": "Godkjenningen er rettsanvendelse mot forskriftens nasjonale krav; den nye forskriften (2023) har ingen dispensasjonsbestemmelse og ingen hjemmel for kommunal forskrift, og folkehelseloven § 8 og § 10 gir bare departementet forskriftskompetanse. Kommunens adgang til å sette vilkår ved godkjenning (folkehelseloven § 10 første ledd) er knyttet til de nasjonale helsekravene og er alminnelig forvaltningsskjønn.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "mhv-frisor",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om hygienekrav for frisørvirksomhet m.v. §5/ledd-3",
+     "sitat": "Lokaler som skal benyttes til frisør- og hudpleievirksomhet skal tilfredsstille kravene i første og annet ledd og meldes til kommunen"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om hygienekrav for frisørvirksomhet m.v. §5/ledd-4",
+     "sitat": "skal tilfredsstille kravene i første og annet ledd og være godkjent av kommunen før de tas i bruk."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om hygienekrav for frisørvirksomhet m.v. §9/ledd-1",
+     "sitat": "Dersom det i særlige tilfeller vil virke urimelig å følge bestemmelsene i denne forskrift, kan tilsynsmyndigheten etter søknad gi dispensasjon."
+    }
+   ],
+   "begrunnelse": "Melding (frisør, hudpleie) og godkjenning (tatovering, hulltaking) skjer mot nasjonale krav til lokalene i § 5; ingen kommunal forskriftshjemmel. Forskriften § 9 har en generell dispensasjonsadgang for «særlige tilfeller», men den er en sikkerhetsventil og egen søknad, ikke en del av melding/godkjenning; samme løsning som den bindende avgjørelsen for badeanlegg (forskrift for badeanlegg § 20 andre ledd).",
+   "sikkerhet": "usikker",
+   "uklarhet": "Generell dispensasjonsadgang i statlig forskrift (frisørforskriften § 9, badeanleggsforskriften § 20 andre ledd) er et begunstigende kan-vedtak uten rettskrav. Prosjekteieren bør avgjøre prinsipielt om slike sikkerhetsventiler gjør melde-/godkjenningstjenesten til lokalt_skjonn, eller om dispensasjon bare er en egen tjeneste."
+  },
+  {
+   "id": "mhv-badeanlegg",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift for badeanlegg, bassengbad og badstu §6/ledd-1",
+     "sitat": "Før badeanlegg tas i bruk og ved endringer i driften skal eieren av anlegget legge frem for kommunen melding med vurdering"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift for badeanlegg, bassengbad og badstu §20/ledd-2",
+     "sitat": "Kommunen kan i særskilte tilfeller gi dispensasjon fra bestemmelser i denne forskrift."
+    }
+   ],
+   "begrunnelse": "Bindende avgjørelse (nasjonalt_lik), og jeg er enig for selve meldingen: eieren melder etter § 6 og vurderes mot forskriftens nasjonale krav; retting etter § 20 første ledd er inngrep på nasjonale vilkår. Den generelle dispensasjonsadgangen i § 20 andre ledd er et begunstigende kan-vedtak, men den er en sikkerhetsventil for særskilte tilfeller og en egen søknad, ikke en del av meldingen.",
+   "sikkerhet": "usikker",
+   "uklarhet": "Forskrift for badeanlegg § 20 andre ledd gir kommunen fri dispensasjonsadgang «i særskilte tilfeller» fra hele forskriften. Etter definisjonene er dispensasjon typisk lokalt_skjonn; avgjørelsen nasjonalt_lik forutsetter at dispensasjon er en egen tjeneste. Samme spørsmål gjelder frisørforskriften § 9 (mhv-frisor)."
+  },
+  {
+   "id": "mhv-meldeplikt",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljørettet helsevern §14/ledd-1",
+     "sitat": "Følgende virksomheter, eiendommer og tiltak skal melde til kommunen før oppstart og ved vesentlige utvidelser eller endringer"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljørettet helsevern §14/ledd-4",
+     "sitat": "Departementet kan gjøre endringer i denne bestemmelsen, herunder gjøre unntak fra meldeplikten i første ledd."
+    },
+    {
+     "type": "korpus",
+     "ref": "Folkehelseloven – fhl §10/ledd-1",
+     "sitat": "Departementet kan innenfor miljø og helse, jf. § 8, gi forskrift om meldeplikt til, eller plikt til å innhente godkjenning fra, kommunen"
+    }
+   ],
+   "begrunnelse": "Hvem som skal melde, og når, er fastsatt i statlig forskrift, og bare departementet kan endre meldeplikten (§ 14 fjerde ledd). Krav om retting etter melding (§ 14 andre ledd) er et inngrep på nasjonale vilkår. Folkehelseloven gir ikke kommunen forskriftshjemmel; gamle lokale helseforskrifter etter kommunehelsetjenesteloven ble opphevet (§ 18 tredje ledd).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "mhv-kjoletarn",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen kan gi unntak fra kravet om ny vurdering fra akkreditert inspeksjonsorgan hvert femte år når vurderingen viser at vekstbetingelsene for Legionella ikke er til stede (forskrift om miljørettet helsevern § 11c tredje ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljørettet helsevern §11c/ledd-3",
+     "sitat": "Kommunen kan gi unntak fra krav om ny vurdering hvert femte år for kjøletårn og luftskrubbere der vurderingen etter annet ledd viser"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljørettet helsevern §11c/ledd-2",
+     "sitat": "og deretter hvert femte år, legge frem for kommunen en vurdering av innretningen fra et akkreditert inspeksjonsorgan."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/veiledere/legionella",
+     "hva": "Helsedirektoratets legionellaveileder: unntak forutsetter grundig dokumentasjon av at prosess og konstruksjon hindrer vekst; kommunen avgjør"
+    }
+   ],
+   "begrunnelse": "Resultatet av tjenesten omfatter om virksomheten må legge fram ny vurdering hvert femte år. § 11c tredje ledd sier at kommunen «kan» gi unntak når det nasjonale vilkåret er oppfylt; det er et begunstigende kan-vedtak uten rettskrav, slik at to like anlegg lovlig kan få ulikt utfall i to kommuner. Det er lokalt_skjonn etter definisjonene. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "usikker",
+   "uklarhet": "Unntaksvilkåret i § 11c tredje ledd er faglig-teknisk (vekstbetingelser for Legionella ikke til stede), så skjønnsrommet etter at vilkåret er dokumentert kan være lite i praksis; nivået hviler på at «kan» ikke gir rettskrav. I motsetning til de generelle dispensasjonsbestemmelsene i badeanleggs- og frisørforskriften er unntaket her en del av selve meldeordningen."
+  },
+  {
+   "id": "mhv-stoy",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Folkehelseloven – fhl §7a/ledd-1",
+     "sitat": "Kommunen skal prioritere sin tilsynsvirksomhet etter en vurdering av helserisiko."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om miljørettet helsevern §9/ledd-1/punkt-1",
+     "sitat": "Støy og vibrasjoner skal ikke medføre helsemessig ulempe eller overskride helsemessig forsvarlig nivå."
+    },
+    {
+     "type": "korpus",
+     "ref": "Folkehelseloven – fhl §8/ledd-3",
+     "sitat": "Departementet kan innenfor formålene etter § 1, gi forskrift om miljø og helse, herunder bestemmelser om innemiljø, luftkvalitet"
+    }
+   ],
+   "begrunnelse": "Tilsynet er uttrykkelig overlatt til kommunens prioritering etter helserisiko (§ 7a første ledd), som definisjonene nevner som eksempel på lokalt_skjonn; samme vurdering som for mhv-klage, der begge måleagentene var enige. Støykravet i forskriften § 9 er nasjonalt, og bare departementet har forskriftshjemmel (§ 8 tredje ledd). Biblioteket har ingen lokale støyforskrifter.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Forholdsmessighetskravet i folkehelseloven § 14 første ledd er en rettslig standard og ikke i seg selv fritt skjønn; nivået bæres av prioriteringen i § 7a. Lokale støybestemmelser i politivedtekter eller planbestemmelser etter pbl er andre hjemler og løfter ikke denne tjenesten."
+  },
+  {
+   "id": "mhv-klage",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Folkehelseloven – fhl §7a/ledd-1",
+     "sitat": "Kommunen skal prioritere sin tilsynsvirksomhet etter en vurdering av helserisiko."
+    },
+    {
+     "type": "korpus",
+     "ref": "Folkehelseloven – fhl §14/ledd-1",
+     "sitat": "Retting kan bare kreves dersom ulempene ved å foreta rettingen står i rimelig forhold til de helsemessige hensyn"
+    }
+   ],
+   "begrunnelse": "Begge måleagentene i forrige måling fant nivået riktig, og lovteksten bekrefter det: oppfølging av klager er tilsyn som kommunen skal prioritere etter helserisiko (§ 7a første ledd), mens forskriftskompetansen ligger hos departementet (§ 7a femte ledd, § 8 tredje ledd). Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bibliotek",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Loven setter ingen minstestandard for tilbud, omfang og åpningstid; kommunen fastsetter dette og reglement for folkebiblioteket (folkebibliotekloven § 4 første og tredje ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Folkebibliotekloven §4/ledd-3",
+     "sitat": "Kommunen fastsetter reglement for folkebiblioteket."
+    },
+    {
+     "type": "korpus",
+     "ref": "Folkebibliotekloven §1/ledd-1",
+     "sitat": "ved å stille bøker og andre medier gratis til disposisjon for alle som bor i landet."
+    },
+    {
+     "type": "url",
+     "url": "https://www.regjeringen.no/no/dokumenter/prop-135-l-20122013/id724286/?ch=4",
+     "hva": "Prop. 135 L (2012–2013): kommunen som bibliotekeier skal fastsette retningslinjer for bibliotekdriften; endringen skulle gi kommunen friere rammer for bibliotekreglementet"
+    }
+   ],
+   "begrunnelse": "§ 4 tredje ledd pålegger kommunen å fastsette et reglement, men forarbeidene beskriver det som retningslinjer for bibliotekdriften, ikke forskrift med plikter for brukerne; loven sier ikke at reglementet skal gis som forskrift. Gratisprinsippet og målgruppen (§ 1) er nasjonale, mens tilbud og omfang er overlatt til kommunen uten minstestandard. lokalt_skjonn er da riktig, og påkrevd forskrift har ikke grunnlag i lovteksten.",
+   "sikkerhet": "usikker",
+   "uklarhet": "Folkebibliotekloven § 4 tredje ledd («Kommunen fastsetter reglement») er imperativ. Gir kommunen låneregler i reglementet (lånetid, utestengelse, erstatning) som binder brukerne, kan det etter innholdet være forskrift (fvl. § 2 første ledd bokstav c), og da blir nivået lokal_forskrift_pakrevd med hjemmel folkebibliotekloven § 4 tredje ledd. Biblioteket over lokale regler har ingen bibliotekreglement registrert som forskrift."
+  },
+  {
+   "id": "gravferd-kommune",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Gravplassloven §9/ledd-5",
+     "sitat": "Dersom ingen sørger for gravferd, skal denne besørges av kommunen hvor avdøde hadde bopel ved dødsfallet"
+    },
+    {
+     "type": "korpus",
+     "ref": "Gravplassloven §21/ledd-1",
+     "sitat": "Gravplassmyndigheten fastsetter vedtektene for gravplasser. Vedtektene skal godkjennes av statsforvalteren."
+    }
+   ],
+   "begrunnelse": "Plikten utløses av et nasjonalt vilkår (ingen sørger for gravferden) og stedet er bestemt av loven (bopel eller dødssted). Kravet mot dødsboet er pris. Gravplassvedtektene etter § 21 gjelder bruk av gravplassen og fastsettes av gravplassmyndigheten med godkjenning av statsforvalteren; de regulerer ikke denne plikten. Begge måleagentene var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Loven sier ikke hvilken standard kommunen skal holde på gravferden den besørger; i praksis fastsetter kommunene selv nivået («enkel og verdig»). Det er en organiseringsfrihet og løfter ikke nivået etter definisjonene, men kan nevnes."
+  },
+  {
+   "id": "vigsel",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tid og sted for vigsel innenfor kravet om å dekke etterspørselen på en god måte (forskrift om kommunale vigsler § 1), om kommunen tilbyr vigsel ut over det vanlige tilbudet (§ 2 andre ledd) og til andre kommuners innbyggere (§ 3)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunale vigsler §1/ledd-1",
+     "sitat": "Tilbudet skal dekke etterspørselen i kommunen på en god måte og tilrettelegges for personer med funksjonsnedsettelse"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om kommunale vigsler §3/ledd-1",
+     "sitat": "Tilbyr kommunen vigsel for andre enn de som er nevnt i § 2, kan kommunen ta betaling for nødvendige kostnader til vigselen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Ekteskapsloven – el §12a/ledd-2",
+     "sitat": "Departementet kan gi forskrift om kommunalt vigselstilbud med regler om at vigselstilbudet skal være tilgjengelig og om betaling for vigsler."
+    }
+   ],
+   "begrunnelse": "Plikten og gratisprinsippet er nasjonale (ekteskapsloven § 12 a, forskriften § 2 første ledd), men omfanget er bare bundet av en rettslig minstestandard («dekke etterspørselen ... på en god måte»), og tilbud ut over det vanlige og til andre kommuners innbyggere er begunstigende kan-tilbud. Det er lokalt_skjonn. Forskriftshjemmelen i § 12 a andre ledd er departementets; «egne bestemmelser» i forskriften § 4 gjelder betaling og er pris.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "valg",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Valgloven §7-1/ledd-1",
+     "sitat": "Velgere kan forhåndsstemme innenlands fra 10. august til og med fredagen før valgdagen. Valgstyret bestemmer selv åpningstidene for valglokalene."
+    },
+    {
+     "type": "korpus",
+     "ref": "Valgloven §2-8/ledd-1",
+     "sitat": "kan kreve at feilen skal rettes."
+    },
+    {
+     "type": "korpus",
+     "ref": "Valgloven §7-2/ledd-4",
+     "sitat": "kan etter søknad forhåndsstemme der de oppholder seg."
+    }
+   ],
+   "begrunnelse": "Stemmerett, manntallsføring, retting av manntallet, perioden for forhåndsstemming, stemming på institusjoner og ambulerende stemmegivning er rettigheter på nasjonale vilkår. Valgstyrets og kommunestyrets frihet til å bestemme stemmesteder, åpningstider og søndagsvalg (§ 7-1, § 7-2 andre ledd, § 9-1 fjerde og femte ledd, § 9-3) er organisering av gjennomføringen og gir ikke ulikt utfall for velgerens rett til å stemme. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Kommunestyrets valg av søndagsvalg (valgloven § 9-1 fjerde ledd) og valgstyrets valg av steder og åpningstider gir velgerne ulikt tilbud mellom kommuner. Det er vurdert som organisering; vigsel, der tid og sted er vurdert som lokalt_skjonn, skiller seg ved at forskriften bare stiller en rettslig standard og har kan-tilbud uten rettskrav."
+  },
+  {
+   "id": "innbyggerforslag",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Kommuneloven §12-1/ledd-1",
+     "sitat": "Kommunestyret eller fylkestinget plikter selv å ta stilling til forslaget hvis minst to prosent av innbyggerne står bak det."
+    },
+    {
+     "type": "korpus",
+     "ref": "Kommuneloven §12-1/ledd-2",
+     "sitat": "Kommunestyret eller fylkestinget skal selv ta stilling til forslaget senest seks måneder etter at det er fremmet."
+    }
+   ],
+   "begrunnelse": "Retten til å få forslaget behandlet følger av nasjonale vilkår (2 prosent eller 300 underskrifter, frist seks måneder, sperre for samme innhold i valgperioden). Utfallet av den politiske realitetsbehandlingen er ikke tjenestens resultat; resultatet er behandlingen. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "gravferd-uenighet",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Gravplassloven §9/ledd-3",
+     "sitat": "treffes nødvendig avgjørelse av kommunen på grunnlag av bestemmelsene i første og annet ledd. Avgjørelsen kan ikke påklages."
+    },
+    {
+     "type": "korpus",
+     "ref": "Gravplassloven §9/ledd-2",
+     "sitat": "har avdødes nærmeste etterlatte over 18 år i følgende rekkefølge rett til å besørge gravferden: ektefelle, barn, foreldre"
+    }
+   ],
+   "begrunnelse": "Kommunen avgjør uenigheten ved å anvende erklæringen og den lovbestemte rekkefølgen i § 9 første og andre ledd; det er rettsanvendelse etter nasjonale regler. Begge måleagentene var enige. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Hjemmel_tekst omfatter § 9 fjerde ledd (hvem som skal være ansvarlig for graven når etterlatte krever det avgjort av kommunen). Den avgjørelsen har ingen lovbestemt rekkefølge og kan innebære skjønn; hører den med i masteren, bør det vurderes om det endrer nivået eller om den bør være en egen tjeneste."
+  }
+ ]
+}

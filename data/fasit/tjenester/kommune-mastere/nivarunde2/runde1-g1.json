@@ -1,0 +1,798 @@
+{
+ "gruppe": 1,
+ "vurderinger": [
+  {
+   "id": "skole-plass",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "endre",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "opplæringslova § 2-6 første ledd",
+   "lokalt_skjonn": "Tildeling av skoleplass kan vektlegge topografi, trafikkforhold, kapasitet og nabolag (opplæringslova § 2-6 første ledd); inntak på annen skole enn nærskolen etter søknad er et «kan»-vedtak uten rettskrav (§ 2-6 andre ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §2-6/ledd-1",
+     "sitat": "Elevane har rett til å gå på ein skole i nærmiljøet. Kommunen kan gi forskrift om skolekrinsar."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §2-6/ledd-2",
+     "sitat": "Etter søknad kan eleven takast inn på ein annan skole enn den eleven har rett til å gå på."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §10-7/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen gir forskrift om organisering av skoledemokratiet og om rettar og plikter for elevane, mellom anna om orden og oppførsel (skolereglar)."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §14-1/ledd-2",
+     "sitat": "Kommunen og fylkeskommunen gir forskrift om skole- og feriedagar for elevane (skolerute)."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §15-2/ledd-1",
+     "sitat": "Kommunen gir forskrift om kva skriftspråk som skal vere hovudmålet på kvar skole, anten bokmål eller nynorsk."
+    },
+    {
+     "type": "url",
+     "url": "https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/andre-del--grunnskoleopplaring/kapittel-2-rett-og-plikt-til-grunnskoleopplaring/-2-6-kva-grunnskole-eleven-skal-ga-pa/",
+     "hva": "Udirs regelverkstolkning av § 2-6: kommunen kan velge mellom forskrift om skolekretser og enkeltvedtak for hver elev; søknad om annen skole avgjøres ved enkeltvedtak."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "7 sikre lokale forskrifter om skolekretser/skoletilhørighet (Frogn, Harstad, Lillestrøm, Midtre Gauldal, Orkland, Skaun, Tromsø) med hjemmel i § 2-6; flere «mulige» koblinger er egentlig skolerute-forskrifter etter § 14-1 andre ledd og gjelder ikke tildeling av plass."
+    }
+   ],
+   "begrunnelse": "Tjenesten er tildeling av skoleplass (innskriving og skolebytte). Den eneste forskriftshjemmelen som gjelder vilkårene for tildelingen, er § 2-6 første ledd, og den er en kan-hjemmel; Udir bekrefter at kommunen kan velge enkeltvedtak i stedet for forskrift. Påbudene i § 10-7 (skolereglar), § 14-1 andre ledd (skolerute) og § 15-2 første ledd (hovudmål) gjelder gjennomføringen av opplæringen for elever som allerede har plass, ikke hvem som får plass hvor. Riktig nivå er derfor lokal_forskrift_mulig, med § 2-6 første ledd som eneste hjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": "SÆRSKILT skole-plass: juristrunden avgjorde lokal_forskrift_pakrevd, men lovteksten gir bare kan-hjemmel for tildeling av skoleplass (opplæringslova § 2-6 første ledd: «Kommunen kan gi forskrift om skolekrinsar»). De påbudte forskriftene (§ 10-7 skolereglar, § 14-1 andre ledd skolerute, § 15-2 første ledd hovudmål) gjelder skoledriften for elever som allerede har plass, ikke innskriving eller skolebytte. Udir: kommunen kan velge enkeltvedtak i stedet for forskrift. Forslag: lokal_forskrift_mulig med hjemmel § 2-6 første ledd. Skal påbudene i § 10-7, § 14-1 og § 15-2 vises, hører de hjemme i egne mastere (skolereglar finnes allerede i skole-bortvising)."
+  },
+  {
+   "id": "skole-skolestart",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Om barnet kan begynne på skolen det året det fyller fem år (opplæringslova § 2-4 andre ledd «Kommunen kan»); utsatt skolestart er en rett når vilkårene er oppfylt (første ledd «skal»).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §2-4/ledd-2",
+     "sitat": "Kommunen kan la eit barn byrje på skolen det året barnet fyller fem år, dersom foreldra søkjer om det"
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §2-4/ledd-1",
+     "sitat": "Kommunen skal la eit barn byrje på skolen det året barnet fyller sju år, dersom foreldra søkjer om det eller samtykkjer"
+    },
+    {
+     "type": "url",
+     "url": "https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/andre-del--grunnskoleopplaring/kapittel-2-rett-og-plikt-til-grunnskoleopplaring/-2-4-utsett-og-tidleg-skolestart/",
+     "hva": "Udir: barn har ingen individuell rett til tidlig skolestart, men kommunen kan tilby det."
+    },
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/rogaland/barnehage-og-opplaring/grunnskule-og-vidaregaande-opplaring/kor-tidleg-eller-seint-kan-barnet-byrje-pa-skolen/",
+     "hva": "Statsforvalteren i Rogaland: tidlig skolestart er et kan-vedtak; kommunen kan avslå selv om PPT tilrår det."
+    }
+   ],
+   "begrunnelse": "Utsatt skolestart er et rettskrav (§ 2-4 første ledd), men tidlig skolestart er et begunstigende kan-vedtak uten rettskrav (andre ledd), og kommunen kan lovlig avslå selv når sakkyndig vurdering tilrår det. Etter regelen om sterkeste hjemmel gir det lokalt_skjonn. Ingen hjemmel for lokal forskrift.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-permisjon",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "opplæringslova § 2-2 fjerde ledd",
+   "lokalt_skjonn": "Vilkår og lengde for permisjon fastsettes i kommunens forskrift; permisjon er et «kan»-vedtak når opplæringen samlet er forsvarlig (opplæringslova § 2-2 fjerde ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §2-2/ledd-4",
+     "sitat": "Kommunen kan gi ein elev permisjon frå skolen dersom eleven får ei opplæring som samla sett er forsvarleg. Kommunen gir forskrift om permisjon frå skolen."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "9 sikre lokale forskrifter om permisjon fra grunnskolen, bl.a. Askøy, Hole, Modum og Nærøysund."
+    }
+   ],
+   "begrunnelse": "§ 2-2 fjerde ledd andre punktum pålegger kommunen å gi forskrift om permisjon fra skolen, og forskriften regulerer vilkårene for brukerne. Det gir lokal_forskrift_pakrevd. Hjemmelsfeltet er normalisert (uten sitat i parentes); innholdet er uendret. Biblioteket bekrefter praksis.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-ito",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-6/ledd-1",
+     "sitat": "Elevar har rett til individuelt tilrettelagd opplæring dersom dei treng det for å få tilfredsstillande utbytte av opplæringa."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-7/ledd-2",
+     "sitat": "Kommunen og fylkeskommunen kan berre fråvike den sakkunnige vurderinga dersom dei kjem til at eleven kan få tilfredsstillande utbytte"
+    }
+   ],
+   "begrunnelse": "Individuelt tilrettelagt opplæring er en individuell rett etter nasjonale vilkår (§ 11-6), med rettslig standard («tilfredsstillande utbytte») som skal tolkes likt. Kommunen er bundet av den sakkyndige vurderingen med snevre unntak. Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-ppt",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-13/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen skal ha ei pedagogisk-psykologisk teneste."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-13/ledd-4",
+     "sitat": "Departementet kan gi forskrift om i kva andre tilfelle den pedagogisk-psykologiske tenesta skal utarbeide sakkunnige vurderingar."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-8/ledd-1",
+     "sitat": "I ei sakkunnig vurdering skal den pedagogisk-psykologiske tenesta alltid greie ut om"
+    }
+   ],
+   "begrunnelse": "Plikten til å ha PPT og innholdet i sakkyndige vurderinger er fastsatt nasjonalt (§ 11-13, § 11-8); forskriftshjemmelen ligger hos departementet. Hvordan tjenesten organiseres (interkommunalt e.l.) teller ikke. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-sprak",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-6/ledd-1",
+     "sitat": "Elevar med anna morsmål enn norsk og samisk har rett til særskild språkopplæring til dei kan norsk godt nok til å følgje den vanlege opplæringa."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-6/ledd-3",
+     "sitat": "Kommunen kan gjere vedtak om at eleven skal få opplæringa i morsmål på ein annan skole enn den eleven går på."
+    }
+   ],
+   "begrunnelse": "Særskilt språkopplæring er en individuell rett etter nasjonale vilkår (§ 3-6 første ledd). Adgangen til å legge morsmålsopplæringen til en annen skole (tredje ledd) er organisering og gjør ikke tjenesten til skjønn. Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-samisk",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "opplæringslova § 3-2 andre ledd",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-2/ledd-2",
+     "sitat": "Språkutviklingskommunar og språkvitaliseringskommunar kan gi forskrift om at elevane skal ha grunnleggjande opplæring i samisk språk og samisk kultur."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-2/ledd-1",
+     "sitat": "Samiske elevar har rett til opplæring i anten nordsamisk, sørsamisk eller lulesamisk."
+    }
+   ],
+   "begrunnelse": "Retten til opplæring i og på samisk er nasjonal (§ 3-2 første til fjerde ledd), men språkutviklings- og språkvitaliseringskommunene kan gi forskrift som pålegger elevene grunnleggende opplæring i samisk språk og kultur (andre ledd andre punktum). Det er en kan-hjemmel for lokal forskrift som gjelder brukerne, altså lokal_forskrift_mulig. Den geografiske avgrensningen står riktig i «betinget» (uendret).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-kvensk",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "endre",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": "Retten gjelder bare elever ved grunnskoler i Troms og Finnmark (opplæringslova § 3-3 første ledd).",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-3/ledd-1",
+     "sitat": "Elevar med kvensk/norskfinsk bakgrunn som går på grunnskolar i Troms og Finnmark, har rett til opplæring i kvensk eller finsk."
+    }
+   ],
+   "begrunnelse": "Nivået er riktig: retten følger av nasjonale vilkår og foreldrene velger, uten kommunal forskriftshjemmel. Endringen gjelder bare «betinget»: retten gjelder bare grunnskoler i Troms og Finnmark, og etter definisjonene skal geografisk avgrensning av en plikt stå i «betinget».",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-tegnsprak",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-4/ledd-1",
+     "sitat": "Elevar med høyrselshemming har rett til opplæring i og på norsk teiknspråk."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-4/ledd-2",
+     "sitat": "Kommunen kan fastsetje kva skole opplæringa på norsk teiknspråk skal givast på."
+    }
+   ],
+   "begrunnelse": "Individuell rett etter nasjonale vilkår, og foreldrene velger (§ 3-4 første ledd). At kommunen kan bestemme hvilken skole opplæringen gis på (andre ledd), er organisering av tjenesten og teller ikke. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-skyss",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-1/ledd-2",
+     "sitat": "Elevar har rett til gratis skyss dersom ein del av vegen er særleg farleg eller vanskeleg."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §28-7/ledd-1",
+     "sitat": "Det er likevel kommunen som skal oppfylle retten til skyss for grunnskoleelevar som har særleg farleg eller vanskeleg skoleveg."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §28-7/ledd-6",
+     "sitat": "Departementet kan gi forskrift om"
+    }
+   ],
+   "begrunnelse": "Retten følger av § 4-1 andre ledd og vurderes etter en rettslig standard («særleg farleg eller vanskeleg») som skal tolkes likt; § 28-7 første ledd legger ansvaret på kommunen. Forskriftshjemmelen ligger hos departementet (§ 28-7 sjette ledd). Noen kommuner har lokale forskrifter om skoletilhørighet og skyss (f.eks. Kongsberg, Nord-Odal), men § 4-1 gir ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": "skole-skyss: hjemmel_tekst nevner bare § 28-7 første ledd; rettighetsbestemmelsen opplæringslova § 4-1 andre ledd bør stå i hjemmelen. Enkelte kommuner (Kongsberg) har lokal «forskrift om skoletilhørighet og skyss» med hjemmel i §§ 2-6 og 4-1; § 4-1 gir ikke kommunen forskriftshjemmel, så skyssdelen løfter ikke nivået."
+  },
+  {
+   "id": "skole-sfo",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "opplæringslova § 4-5 sjette ledd",
+   "lokalt_skjonn": "Opptaksmyndighet, opptakskriterier, opptaksperiode og oppsigelse, åpningstid og daglig oppholdstid, arealer og bemanning fastsettes i kommunens forskrift (opplæringslova § 4-5 sjette ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-5/ledd-6",
+     "sitat": "Kommunen gir forskrift om skolefritidsordninga. Forskrifta skal ha reglar om"
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-5/ledd-6/punkt-3",
+     "sitat": "opptakskriterium"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "25 sikre lokale forskrifter om skolefritidsordningen (bl.a. Alstahaug, Andøy, Askøy, Dønna) av 152 koblede poster i 110 kommuner."
+    }
+   ],
+   "begrunnelse": "§ 4-5 sjette ledd pålegger kommunen å gi forskrift om SFO med regler om bl.a. opptakskriterier, opptaksperiode, oppholdstid og åpningstid, som gjelder brukerne. Det er lokal_forskrift_pakrevd. Foreldrebetalingen (nr. 5) er pris og står riktig i lokal_pris, ikke som grunnlag for nivået. Biblioteket bekrefter praksis.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-sfo-betaling",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §2-4/ledd-1",
+     "sitat": "Kommunen skal etter søknad redusere foreldrebetalinga for skolefritidsordninga på 1. til 4. trinn slik at ho per elev utgjer maksimalt seks prosent av inntektene"
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-5/ledd-2",
+     "sitat": "Elevar på 1. til 3. trinn har rett til 12 timar gratis skolefritidsordning per veke."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §2-3/ledd-1",
+     "sitat": "Kommunen skal gi tilbod om gratis skolefritidsordning for elevar med særlege behov på 5. til 7. trinn."
+    }
+   ],
+   "begrunnelse": "Gratis timer og redusert foreldrebetaling er rettskrav etter nasjonale vilkår (lova § 4-5 andre ledd, forskrifta § 2-3 og § 2-4). Kommunens egen prisfastsetting er pris og teller ikke for nivået. Ingen kommunal forskriftshjemmel for vilkårene. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-leksehjelp",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen fastsetter omfanget over minst åtte timer per uke og fordeler timene fritt på trinnene (opplæringsforskrifta § 2-1); ingen individuell rett til bestemte timer.",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-4/ledd-1",
+     "sitat": "Kommunen skal ha tilbod om gratis leksehjelp til elevar i grunnskolen. Departementet kan gi forskrift om leksehjelptilbodet."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §2-1/ledd-1",
+     "sitat": "Kommunen skal ha eit tilbod om leksehjelp på minst åtte timar kvar veke. Kommunen fordeler timane fritt på alle trinna i grunnskolen."
+    }
+   ],
+   "begrunnelse": "Kommunen skal ha et tilbud, men bestemmer selv omfang over den nasjonale minstestandarden og fordelingen på trinn; eleven har ikke rett til bestemte timer. Forskriftshjemmelen ligger hos departementet. lokalt_skjonn. Skjønnsfeltet er presisert med paragraf.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-kulturskole",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen fastsetter tilbudet (fag og omfang) og opptak; loven gir ingen rett til plass (opplæringslova § 26-1).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §26-1/ledd-1",
+     "sitat": "Kommunen skal ha eit tilbod om kulturskole til barn og unge, organisert i tilknyting til skolen og kulturlivet."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "32 poster i 31 kommuner, bare vedtekter (20) og retningslinjer (12); ingen lokale forskrifter."
+    }
+   ],
+   "begrunnelse": "§ 26-1 pålegger bare kommunen å ha et tilbud; innhold, omfang og opptak bestemmes lokalt, og det er ingen individuell rett til plass. Det finnes ingen hjemmel for lokal forskrift, og biblioteket viser bare vedtekter og retningslinjer. lokalt_skjonn.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-voksne",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "opplæringslova § 20-3 første ledd",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §20-3/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen kan gi forskrift om lokale reglar for opplæringa for vaksne, mellom anna om orden og oppførsel (ordensreglar)."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §18-2/ledd-1",
+     "sitat": "har rett til førebuande opplæring for vaksne."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "1 mulig lokal forskrift: Asker, forskrift om ordensregler for voksenopplæringen med hjemmel i § 20-3."
+    }
+   ],
+   "begrunnelse": "Retten til forberedende opplæring er nasjonal (§ 18-2), men § 20-3 første ledd gir kommunen hjemmel til å gi forskrift om lokale regler for opplæringen, blant annet ordensregler, som gjelder deltakerne. Det gir lokal_forskrift_mulig. Asker har en slik forskrift.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-skolemiljo",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §12-4/ledd-2",
+     "sitat": "Skolen skal snarast undersøkje saka og rette opp situasjonen med eigna tiltak."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §12-4/ledd-3",
+     "sitat": "Skolen skal lage ein skriftleg plan for tiltaka i ei sak."
+    }
+   ],
+   "begrunnelse": "Aktivitetsplikten er nasjonalt bundet med rettslige standarder («snarast», «eigna tiltak») og krav til skriftlig plan og dokumentasjon. Skolereglene etter § 10-7 regulerer elevenes oppførsel, ikke aktivitetsplikten. Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-fritak-livssyn",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §14-6/ledd-1",
+     "sitat": "Fritaket føreset ei skriftleg melding frå eleven eller foreldra, men det trengst ikkje grunngiving."
+    }
+   ],
+   "begrunnelse": "Fritaket er en rett som utløses av skriftlig melding uten krav om begrunnelse (§ 14-6 første ledd), med nasjonal grense i andre ledd. Kommunen har ikke skjønn eller forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-fritak-vurdering",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Rektor kan etter søknad frita fra eksamen ved tungtveiende grunner (opplæringsforskrifta § 9-24); fritak fra vurdering med karakter er ellers en rett",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §9-24/ledd-1",
+     "sitat": "Rektor sjølv kan etter søknad frita elevar i grunnskolen frå eksamen dersom det ligg føre tungtvegande grunnar."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §9-19/ledd-1",
+     "sitat": "skal få fritak frå vurdering med karakter i faget eller faga dersom elevane eller foreldra ber om det."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §9-23/ledd-1",
+     "sitat": "Elevar har rett til fritak frå vurdering med karakter i faget kroppsøving"
+    }
+   ],
+   "begrunnelse": "Fritakene etter forskrifta § 9-19, § 9-20, § 9-21 og § 9-23 er rettskrav. Masteren omfatter også fritak fra eksamen etter § 9-24, som er et begunstigende kan-vedtak uten rettskrav. Etter regelen om sterkeste hjemmel blir masteren lokalt_skjonn. Ingen lokal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": "skole-fritak-vurdering: nivået lokalt_skjonn hviler bare på eksamensfritaket i opplæringsforskrifta § 9-24. Skilles eksamensfritak ut som egen master, blir fritak fra vurdering med karakter nasjonalt_lik."
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §9-34/ledd-1",
+     "sitat": "Elevar og privatistar har rett til særskild tilrettelegging av eksamen dersom dei treng det for å få vist kompetansen sin i faget."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §9-34/ledd-3",
+     "sitat": "Kommunen eller fylkeskommunen avgjer kva slags tilretteleggingstiltak som skal setjast inn."
+    }
+   ],
+   "begrunnelse": "Tilrettelegging er en rett etter nasjonale vilkår (§ 9-34 første ledd). At kommunen avgjør hvilke tiltak som settes inn (tredje ledd), er rettsanvendelse ut fra elevens behov innenfor nasjonale rammer, ikke fritt skjønn. Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-fravaer",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §9-44/ledd-3",
+     "sitat": "Ein elev eller foreldra til eleven kan krevje at opp til ti fråværsdagar i løpet av eit skoleår ikkje blir førte på vitnemålet, dersom"
+    }
+   ],
+   "begrunnelse": "Eleven eller foreldrene «kan krevje» at inntil ti dager ikke føres når nasjonale vilkår (legeattest eller godkjent permisjon) er oppfylt. Det er et rettskrav. Godkjent permisjon bygger riktignok på kommunens permisjonsforskrift (lova § 2-2 fjerde ledd), men det hører til masteren skole-permisjon. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-heimeopplaering",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §22-5/ledd-4",
+     "sitat": "Dersom opplæringa ikkje oppfyller krava i andre ledd, skal barnet gå på skolen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §22-5/ledd-3",
+     "sitat": "Kommunen kan krevje at barn som får privat grunnskoleopplæring i heimen, tar prøver"
+    }
+   ],
+   "begrunnelse": "Kravene til hjemmeopplæringen er nasjonale (§ 22-5 andre ledd), og følgen av at de ikke er oppfylt er bundet («skal barnet gå på skolen»). At kommunen «kan» kreve prøver er et kontrollvirkemiddel ved nasjonale vilkår og gjør ikke tjenesten til skjønn. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-forsikring",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §28-8/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen skal sørgje for ulykkesforsikring for elevar og vaksne deltakarar."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §28-8/ledd-3",
+     "sitat": "Departementet kan gi forskrift om ulykkesforsikring."
+    }
+   ],
+   "begrunnelse": "Plikten og minsteinnholdet i forsikringen er fastsatt nasjonalt (lova § 28-8, forskrifta kap. 18); forskriftshjemmelen ligger hos departementet. At kommunen kan kjøpe bedre dekning enn minstekravet er et innkjøpsvalg, ikke skjønn overfor den enkelte eleven. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-punktskrift",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-5/ledd-1",
+     "sitat": "Elevar som er blinde eller sterkt svaksynte, har rett til nødvendig opplæring i punktskrift."
+    }
+   ],
+   "begrunnelse": "Individuell rett etter nasjonale vilkår med en rettslig standard («nødvendig») som skal tolkes likt. Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-innforing",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Om kommunen gir innføringsopplæring i særskilte grupper, klasser eller skoler, og for hvor lenge (høyst ett år om gangen og to år i alt) (opplæringslova § 3-7 første og andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-7/ledd-1",
+     "sitat": "Kommunen kan gi elevar som har budd kort tid i Noreg og har fått vedtak om særskild språkopplæring, heile eller delar av opplæringa"
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §3-7/ledd-2",
+     "sitat": "Kommunen kan gjere vedtak om innføringsopplæring for ein elev for opp til eitt år om gongen, i til saman opp til to år."
+    },
+    {
+     "type": "url",
+     "url": "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/innforingsopplaring/",
+     "hva": "Udir: ordningen med innføringsopplæring er frivillig for kommunen, og eleven eller foreldrene må samtykke."
+    }
+   ],
+   "begrunnelse": "Eleven har ingen rett til innføringsopplæring; kommunen velger om den vil ha et slikt tilbud og hvor lenge det gis innenfor lovens rammer, og vedtaket kan gjøre unntak fra læreplaner og fag- og timefordeling. Like elever i ulike kommuner kan derfor lovlig få ulikt tilbud. Det kan innvendes at dette er organisering av særskilt språkopplæring, men fordi vedtaket endrer elevens opplæringsinnhold og bare kan treffes med samtykke, er det et begunstigende kan-vedtak uten rettskrav. lokalt_skjonn.",
+   "sikkerhet": "usikker",
+   "uklarhet": "skole-innforing: lokalt_skjonn bygger på at § 3-7 er et frivillig kan-tilbud uten rettskrav (Udir). Motargumentet er at det er kommunens frihet til å organisere særskilt språkopplæring, som ikke teller; da blir nivået nasjonalt_lik."
+  },
+  {
+   "id": "skole-reisefolge",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-2/ledd-1",
+     "sitat": "har rett til reisefølgje og tilsyn i ventetida før og etter opplæringa eller skolefritidsordninga dersom dei treng det."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §4-3/ledd-4",
+     "sitat": "Elevar som ikkje har rett til skyss fordi dagleg skyss ikkje er forsvarleg, har rett til losji."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §28-7/ledd-2",
+     "sitat": "Kommunen skal oppfylle retten til reisefølgje, tilsyn og losji for grunnskoleelevar"
+    }
+   ],
+   "begrunnelse": "Reisefølge, tilsyn og losji er individuelle rettigheter etter nasjonale vilkår (§ 4-2, § 4-3 fjerde ledd); kommunen er pliktsubjekt (§ 28-7 andre ledd, § 4-3 femte ledd). Forskriftshjemmelen ligger hos departementet (§ 28-7 sjette ledd). nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-assistanse",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-4/ledd-1",
+     "sitat": "Elevar har rett til den personlege assistansen dei treng for å kunne delta i opplæringa og få tilfredsstillande utbytte av ho."
+    }
+   ],
+   "begrunnelse": "Individuell rett etter nasjonale vilkår og rettslige standarder; behovet vurderes i sakkyndig vurdering (§ 11-7 første ledd). Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-fysisk-tilrettelegging",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-5/ledd-1",
+     "sitat": "Elevar har rett til dei tekniske hjelpemidla og den fysiske tilrettelegginga dei treng for å kunne delta i opplæringa"
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-5/ledd-2",
+     "sitat": "Elevar som er blinde eller sterkt svaksynte, har rett til nødvendig opplæring i mobilitet"
+    }
+   ],
+   "begrunnelse": "Rettigheter etter nasjonale vilkår med rettslige standarder som skal tolkes likt (§ 11-5 første og andre ledd). Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-ask",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-12/ledd-1",
+     "sitat": "skal få bruke eigna kommunikasjonsformer og nødvendige kommunikasjonsmiddel i opplæringa."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §11-12/ledd-2",
+     "sitat": "Elevar og lærekandidatar har også rett til den opplæringa dei treng for å kunne bruke alternativ og supplerande kommunikasjon."
+    }
+   ],
+   "begrunnelse": "Plikt og rett etter nasjonale vilkår (§ 11-12 første og andre ledd), med standarder («eigna», «nødvendige») som skal tolkes likt. Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-bortvising",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "opplæringslova § 10-7 første og andre ledd, § 13-1 første ledd",
+   "lokalt_skjonn": "Om bortvising kan brukes, for hvilke brudd på skolereglene og om lærere kan vise bort (opplæringslova § 13-1 første og fjerde ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §10-7/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen gir forskrift om organisering av skoledemokratiet og om rettar og plikter for elevane, mellom anna om orden og oppførsel (skolereglar)."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §13-1/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen kan fastsetje i forskrift om skolereglar etter § 10-7 at elevane kan visast bort frå opplæringa"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "2 sikre lokale forskrifter om ordensregler/skoleregler (Bokn, Ringerike); flere mulige (Tjeldsund, Grimstad, Lørenskog) med hjemmel i § 10-7 eller tidligere lov."
+    }
+   ],
+   "begrunnelse": "Kommunen er pålagt å gi forskrift om skolereglar for elevene (§ 10-7 første ledd), og bortvising kan bare brukes ved brudd på disse og når kommunen har fastsatt det i samme forskrift (§ 13-1 første ledd). Selve adgangen til bortvising er valgfri (kan), men den sterkeste hjemmelen som gjelder brukerne, er påbudet om skolereglar som definerer bruddene. lokal_forskrift_pakrevd står seg; hjemlene er riktig angitt.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-skolebytte",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §13-2/ledd-1",
+     "sitat": "Kommunen og fylkeskommunen kan gjere vedtak om at ein elev skal flyttast til ein annan skole dersom oppførselen til eleven går alvorleg ut over tryggleiken"
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringslova §13-2/ledd-2",
+     "sitat": "Ein elev skal ikkje flyttast dersom mindre inngripande tiltak vil kunne avhjelpe situasjonen."
+    }
+   ],
+   "begrunnelse": "Pålagt skolebytte er et inngrep som kommunen «kan» treffe når nasjonale vilkår er oppfylt, med nasjonale skranker i andre ledd. Etter definisjonene gjør et slikt «kan» ikke tjenesten til skjønn; det verner eleven. Ingen kommunal forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "skole-fritak-opplaering",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §1-10/ledd-1",
+     "sitat": "er fritatt frå opplæring i framandspråk, fordjuping eller arbeidslivsfag på 8. til 10. trinn."
+    },
+    {
+     "type": "korpus",
+     "ref": "Opplæringsforskrifta §1-11/ledd-1",
+     "sitat": "Elevar er fritatt frå skriveopplæring i det skriftspråket dei har som sidemål"
+    }
+   ],
+   "begrunnelse": "Fritaket følger direkte av forskriften («er fritatt») når de nasjonale vilkårene er oppfylt, og eleven kan velge å få opplæringen likevel. Kommunen har verken skjønn eller forskriftshjemmel. nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  }
+ ]
+}

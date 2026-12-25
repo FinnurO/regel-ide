@@ -258,7 +258,7 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "bhl § 20a (åpningstider), § 26 andre ledd (høyere bemanning)",
+    "hjemmel_lokal_forskrift": "bhl § 20a, bhl § 26 andre ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2005-06-17-64",
@@ -270,16 +270,17 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Søknadsfrist (§ 16 fjerde ledd) og opptakskriterier i vedtektene (§ 8)",
+    "lokalt_skjonn": "Søknadsfrist fastsettes av kommunen (bhl § 16 fjerde ledd); opptakskriterier og åpningstid i vedtektene (bhl § 8).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -353,26 +354,31 @@
    ],
    "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_mulig",
-    "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "bhl § 20 første ledd andre punktum (lavere betaling enn maks)",
-    "hjemler_lokal_forskrift": [
+    "niva": "nasjonalt_lik",
+    "etikett": "lik i hele landet",
+    "hjemmel_lokal_forskrift": null,
+    "hjemler_lokal_forskrift": [],
+    "hjemler_lokal_forskrift_uloste": [],
+    "lokalt_skjonn": null,
+    "styres_av_lokal_plan": false
+   },
+   "lokal_pris": {
+    "hjemmel": "bhl § 20 første ledd andre punktum",
+    "form": "forskrift",
+    "hjemler": [
      {
       "kilde": "lov-2005-06-17-64",
       "eid": "§20/ledd-1"
      }
-    ],
-    "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunen kan gi lavere pris enn nasjonal maksimalpris",
-    "styres_av_lokal_plan": false
+    ]
    },
-   "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -460,6 +466,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -540,6 +547,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -625,6 +633,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -707,6 +716,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -787,6 +797,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -873,6 +884,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -943,7 +955,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunen «kan godkjenne» og skal legge vekt på «behovet for nye barnehageplasser og barnehagestrukturen i kommunen» (§ 14 første ledd); den kan stille vilkår (§ 14 andre ledd).",
+    "lokalt_skjonn": "Kommunen «kan godkjenne» og skal legge vekt på «behovet for nye barnehageplasser og barnehagestrukturen i kommunen» (bhl § 14 første ledd); den kan stille vilkår (§ 14 andre ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -953,6 +965,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1024,7 +1037,7 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "bhl § 20 a, § 26 andre ledd",
+    "hjemmel_lokal_forskrift": "bhl § 20a, bhl § 26 andre ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2005-06-17-64",
@@ -1036,7 +1049,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Kommunen «kan» ved godkjenningen sette krav om antall barn, barnas alder og oppholdstid (bhl § 14 a andre ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -1046,6 +1059,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1127,19 +1141,19 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
     "etikett": "skal ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "finansieringsforskriften § 1",
+    "hjemmel_lokal_forskrift": "finansieringsforskriften § 1 første ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "forskrift-2026-03-23-454",
-      "eid": "§1"
+      "eid": "§1/ledd-1"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Satsene beregnes fra kommunens egne utgifter",
+    "lokalt_skjonn": "Satsene beregnes ut fra kommunens egne driftsutgifter i kommunale barnehager (bhl § 19a første ledd); kommunen «kan» gi tilleggstilskudd med vilkår (§ 19a fjerde ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
-   "betinget": null,
+   "betinget": "Påbudet om lokal satsforskrift gjelder kommuner med kommunale barnehager av samme type; kommuner uten slike gir tilskudd etter nasjonale satser (finansieringsforskriften § 7 og § 17 tredje til femte ledd).",
    "vakter": [
     {
      "dato": "2026-12-24",
@@ -1150,6 +1164,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1217,7 +1232,7 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "bhl § 20 a, § 26 andre ledd",
+    "hjemmel_lokal_forskrift": "bhl § 20a, bhl § 26 andre ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2005-06-17-64",
@@ -1239,6 +1254,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1319,6 +1335,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1402,6 +1419,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1465,17 +1483,12 @@
    ],
    "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_mulig",
-    "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "bhl § 26 andre ledd (krav om høyere bemanning)",
-    "hjemler_lokal_forskrift": [
-     {
-      "kilde": "lov-2005-06-17-64",
-      "eid": "§26/ledd-2"
-     }
-    ],
+    "niva": "lokalt_skjonn",
+    "etikett": "lokalt skjønn",
+    "hjemmel_lokal_forskrift": null,
+    "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Kommunen «kan gi dispensasjon» fra grunnbemanningsnormen for inntil ett år når «særlige hensyn tilsier det» (bhl § 26 tredje ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -1485,6 +1498,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1550,29 +1564,17 @@
    ],
    "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_pakrevd",
-    "etikett": "skal ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "opplæringslova § 2-6 første ledd, § 10-7, § 14-1 andre ledd, § 15-2 første ledd",
+    "niva": "lokal_forskrift_mulig",
+    "etikett": "kan ha lokal forskrift",
+    "hjemmel_lokal_forskrift": "opplæringslova § 2-6 første ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2023-06-09-30",
       "eid": "§2-6/ledd-1"
-     },
-     {
-      "kilde": "lov-2023-06-09-30",
-      "eid": "§10-7"
-     },
-     {
-      "kilde": "lov-2023-06-09-30",
-      "eid": "§14-1/ledd-2"
-     },
-     {
-      "kilde": "lov-2023-06-09-30",
-      "eid": "§15-2/ledd-1"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Skolekretsgrenser",
+    "lokalt_skjonn": "Tildeling av skoleplass kan vektlegge topografi, trafikkforhold, kapasitet og nabolag (opplæringslova § 2-6 første ledd); inntak på annen skole enn nærskolen etter søknad er et «kan»-vedtak uten rettskrav (§ 2-6 andre ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -1582,6 +1584,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1620,7 +1623,7 @@
     ]
    },
    "merknader": [
-    "Kommunen skal gi forskrift om skolereglar (§ 10-7), skolerute (§ 14-1) og hovudmål (§ 15-2); forskrift om skolekrinsar (§ 2-6) er valgfri.",
+    "Nivårunde 2 (2026-12-25): nivået i juristrunden er satt til side fordi lovteksten avgjør (oppdraget); grunnen står på uklarhetslista.",
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
@@ -1667,6 +1670,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1730,7 +1734,7 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
     "etikett": "skal ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "opplæringslova § 2-2 fjerde ledd («Kommunen gir forskrift om permisjon»)",
+    "hjemmel_lokal_forskrift": "opplæringslova § 2-2 fjerde ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2023-06-09-30",
@@ -1738,16 +1742,17 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Vilkår og lengde fastsettes i lokal forskrift",
+    "lokalt_skjonn": "Vilkår og lengde for permisjon fastsettes i kommunens forskrift; permisjon er et «kan»-vedtak når opplæringen samlet er forsvarlig (opplæringslova § 2-2 fjerde ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1831,6 +1836,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -1930,6 +1936,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2011,6 +2018,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2102,6 +2110,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2180,12 +2189,13 @@
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
-   "betinget": null,
+   "betinget": "Retten gjelder bare elever ved grunnskoler i Troms og Finnmark (opplæringslova § 3-3 første ledd).",
    "vakter": [],
    "rettet_i_juristrunden": false,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2266,6 +2276,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2342,6 +2353,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2420,7 +2432,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Opptaksmyndighet, opptakskriterier, opptaksperiode og oppsigelse, åpningstid og daglig oppholdstid, arealer og bemanning fastsettes i kommunens forskrift",
+    "lokalt_skjonn": "Opptaksmyndighet, opptakskriterier, opptaksperiode og oppsigelse, åpningstid og daglig oppholdstid, arealer og bemanning fastsettes i kommunens forskrift (opplæringslova § 4-5 sjette ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": {
@@ -2443,6 +2455,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2533,6 +2546,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2599,16 +2613,17 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Omfang og organisering",
+    "lokalt_skjonn": "Kommunen fastsetter omfanget over minst åtte timer per uke og fordeler timene fritt på trinnene (opplæringsforskrifta § 2-1); ingen individuell rett til bestemte timer.",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2680,7 +2695,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunen fastsetter tilbudet (fag og omfang) og opptak; loven gir ingen rett til plass",
+    "lokalt_skjonn": "Kommunen fastsetter tilbudet (fag og omfang) og opptak; loven gir ingen rett til plass (opplæringslova § 26-1).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -2690,6 +2705,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2778,6 +2794,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2857,6 +2874,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -2937,6 +2955,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3037,6 +3056,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3116,6 +3136,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3195,6 +3216,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3271,6 +3293,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3350,6 +3373,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3424,7 +3448,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Tildelingskriterier og omfang",
+    "lokalt_skjonn": "Tildelingskriterier, innhold og omfang av helsetjenester i hjemmet ut over det forsvarlige minstenivået av «nødvendige» tjenester (hol § 3-1 første ledd, § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -3434,6 +3458,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3552,6 +3577,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3669,6 +3695,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3756,6 +3783,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3843,6 +3871,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -3922,7 +3951,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Satser fastsettes lokalt",
+    "lokalt_skjonn": "Tildeling og utmåling av omsorgsstønad hører under kommunens frie skjønn, bare med krav om et forsvarlig minstenivå når stønaden inngår i nødvendige tjenester (hol § 3-6 første ledd nr. 3; pbrl § 2-8)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -3932,6 +3961,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4015,6 +4045,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4089,7 +4120,7 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_pakrevd",
     "etikett": "skal ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "hol § 3-2a andre ledd («Kommunen skal gi forskrift med kriterier»)",
+    "hjemmel_lokal_forskrift": "hol § 3-2a andre ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2011-06-24-30",
@@ -4097,7 +4128,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Tildelingskriterier og venteliste i lokal forskrift",
+    "lokalt_skjonn": "Kriterier for tildeling, venteliste og oppfølging av dem som venter fastsettes i kommunal forskrift (hol § 3-2a andre ledd); tildelingen skjer etter en helse- og omsorgsfaglig vurdering (hol § 3-2a første ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -4112,6 +4143,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4201,6 +4233,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4269,21 +4302,22 @@
     "«forskrift om øyeblikkelig hjelp døgntilbud»: kan ikke tolkes til en paragraf"
    ],
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "lokalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Plikten gjelder bare pasienter kommunen har mulighet til å utrede, behandle eller yte omsorg til, og kommunen bestemmer omfang og innhold av døgntilbudet (hol § 3-5 tredje ledd; forskrift om øyeblikkelig hjelp døgntilbud § 2 første ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4366,6 +4400,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4454,6 +4489,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4547,6 +4583,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4636,6 +4673,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4731,6 +4769,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4813,6 +4852,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4889,6 +4929,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -4970,6 +5011,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5052,6 +5094,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5135,6 +5178,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5221,6 +5265,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5309,6 +5354,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5399,6 +5445,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5494,6 +5541,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5574,6 +5622,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5665,6 +5714,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5736,16 +5786,17 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunale satser (veiledende statlige retningslinjer)",
+    "lokalt_skjonn": "Kommunen fastsetter stønadsnivået; staten gir bare veiledende retningslinjer (sotjl § 18 fjerde ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5818,16 +5869,17 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Fullt skjønn",
+    "lokalt_skjonn": "Kommunen «kan» i særlige tilfeller yte økonomisk hjelp selv om vilkårene i § 18 ikke er til stede (sotjl § 19).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5894,7 +5946,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Type, standard og varighet av det midlertidige botilbudet",
+    "lokalt_skjonn": "Kommunen velger type, standard og varighet av det midlertidige botilbudet innenfor kravet til forsvarlighet (sotjl § 27, jf. § 4).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -5904,6 +5956,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -5997,6 +6050,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6079,6 +6133,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6162,6 +6217,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6247,7 +6303,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Lokale retningslinjer; kommunen velger om den vil ha ordningen",
+    "lokalt_skjonn": "Kommunen «kan gi startlån» etter behovsprøving og kan gi lån i særlige situasjoner selv om vilkårene ikke er oppfylt (forskrift om lån fra Husbanken § 5-2 andre ledd, § 5-4); kommunen velger om den vil ha ordningen.",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -6257,6 +6313,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6326,7 +6383,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunale rammer og prioriteringer",
+    "lokalt_skjonn": "Kommunen avgjør om det skal gis tilskudd og hvor stort det skal være, innenfor rammen fra Husbanken og egne prioriteringer (Husbankens veiledere; ingen rettskrav).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -6336,6 +6393,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -6426,6 +6484,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6517,6 +6576,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6600,6 +6660,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6702,6 +6763,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6786,6 +6848,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6877,6 +6940,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -6965,6 +7029,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7044,6 +7109,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7125,7 +7191,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Antall bevillinger, alkoholpolitisk handlingsplan (§ 1-7d)",
+    "lokalt_skjonn": "Om bevilling bør gis og antall bevillinger (alkoholloven § 1-7a første og andre ledd), vilkår (§ 3-2), innenfor alkoholpolitisk handlingsplan (§ 1-7d)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -7135,6 +7201,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7210,7 +7277,7 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd (skjenketider, ofte i lokal forskrift)",
+    "hjemmel_lokal_forskrift": "alkoholloven § 4-4 andre ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-1989-06-02-27",
@@ -7218,7 +7285,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Antall, skjenketider og vilkår",
+    "lokalt_skjonn": "Om bevilling bør gis og antall bevillinger (alkoholloven § 1-7a første og andre ledd), skjenketider (§ 4-4 andre og tredje ledd) og vilkår (§ 4-3)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -7228,6 +7295,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7306,16 +7374,17 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Bevilling for en enkelt anledning «kan» gis (alkoholloven § 1-6 andre ledd) etter kommunens skjønn (§ 1-7a); skjenketiden kan utvides for anledningen (§ 4-4 tredje ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7390,16 +7459,17 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Om kommunestyret oppretter ambulerende bevillinger, hvor mange, og om de tillates utøvd for en anledning (alkoholloven § 4-5 første ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
-   "betinget": null,
+   "betinget": "Bare i kommuner der kommunestyret har opprettet ambulerende bevillinger (alkoholloven § 4-5 første ledd).",
    "vakter": [],
    "rettet_i_juristrunden": true,
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7487,6 +7557,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7579,6 +7650,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7657,7 +7729,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Unntak fra åpningstidene for det enkelte serveringssted når særlige grunner foreligger, og utvidet åpningstid ved enkeltstående anledninger (serveringsloven § 15 andre og fjerde ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -7667,6 +7739,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7741,7 +7814,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Løyve gis av kommunestyret for inntil fem år og kan nektes ved regelbrudd (film- og videogramlova § 2 første og andre ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -7751,6 +7824,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7844,7 +7918,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommuneplan og reguleringsplaner styrer utfallet",
+    "lokalt_skjonn": "Kommuneplanens arealdel og reguleringsplaner styrer utfallet (pbl § 21-4 første ledd: tillatelse gis når tiltaket ikke strider mot bestemmelser gitt i eller i medhold av loven)",
     "styres_av_lokal_plan": true
    },
    "lokal_pris": {
@@ -7863,6 +7937,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -7954,7 +8029,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Planbestemmelser",
+    "lokalt_skjonn": "Kommunen avgjør etter skjønn om andre mindre tiltak kan forestås av tiltakshaver (pbl § 20-4 første ledd bokstav e); arealplanene styrer utfallet",
     "styres_av_lokal_plan": true
    },
    "lokal_pris": {
@@ -7973,6 +8048,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8046,7 +8122,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Skjønn innenfor § 19-2",
+    "lokalt_skjonn": "Kommunen «kan» gi dispensasjon når vilkårene i pbl § 19-2 andre ledd er oppfylt; samlet skjønn uten rettskrav (pbl § 19-2 første og andre ledd)",
     "styres_av_lokal_plan": true
    },
    "lokal_pris": {
@@ -8065,6 +8141,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8157,6 +8234,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8221,17 +8299,12 @@
    ],
    "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_mulig",
-    "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "pbl § 33-1",
-    "hjemler_lokal_forskrift": [
-     {
-      "kilde": "lov-2008-06-27-71",
-      "eid": "§33-1"
-     }
-    ],
+    "niva": "lokalt_skjonn",
+    "etikett": "lokalt skjønn",
+    "hjemmel_lokal_forskrift": null,
+    "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Kommunen kan avstå fra å forfølge overtredelser av mindre betydning (pbl § 32-1 andre ledd), velger reaksjon (§ 32-3, § 32-5, § 32-8) og kan nedsette eller frafalle ilagt tvangsmulkt (§ 32-5 andre ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": {
@@ -8250,6 +8323,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8282,7 +8356,7 @@
     "ptv": []
    },
    "merknader": [
-    "Nivået er satt ved avgjørelse i juristrunden. Den lokale forskriften det vises til, er gebyrforskriften; det trekker i motsatt retning av regelen om at pris står i egen fasett (lokal_pris).",
+    "Nivårunde 2 (2026-12-25): nivået i juristrunden er satt til side fordi lovteksten avgjør (oppdraget); grunnen står på uklarhetslista.",
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
@@ -8325,7 +8399,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunen kan stoppe planinitiativ (§ 12-8)",
+    "lokalt_skjonn": "Kommunen kan stoppe et privat planinitiativ når den finner at det ikke bør føre fram (pbl § 12-8 andre ledd), og avgjør om forslaget skal fremmes (§ 12-11)",
     "styres_av_lokal_plan": true
    },
    "lokal_pris": {
@@ -8344,6 +8418,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8432,6 +8507,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8542,6 +8618,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8645,6 +8722,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8740,6 +8818,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8834,6 +8913,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -8919,6 +8999,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9016,6 +9097,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9095,6 +9177,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9181,6 +9264,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9286,6 +9370,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9366,6 +9451,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9441,7 +9527,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Lokale gravereglementer (ikke forskrift)",
+    "lokalt_skjonn": "Særskilt løyve fra kommunen som vegstyremakt uten lovfestede vilkår (veglova § 32 første ledd, § 57 andre ledd bokstav a); lokale gravereglementer er ikke forskrift",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": {
@@ -9464,6 +9550,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9533,7 +9620,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Byggegrensen kan følge av kommuneplan eller reguleringsplan (veglova § 29 første og andre ledd); ellers gir kommunen som vegstyremakt særskilt løyve etter skjønn (§ 30 første ledd)",
+    "lokalt_skjonn": "Byggegrensen kan følge av kommuneplan eller reguleringsplan (veglova § 29 første ledd); ellers gir kommunen som vegstyremakt særskilt løyve etter skjønn (§ 30 første ledd)",
     "styres_av_lokal_plan": true
    },
    "lokal_pris": null,
@@ -9543,6 +9630,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9626,6 +9714,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9715,6 +9804,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9781,21 +9871,22 @@
    ],
    "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "lokalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Kommunen kan ettergi ilagt parkeringsgebyr når særlige grunner knyttet til ileggelsen tilsier det (forskrift om offentlig parkeringsgebyr § 7 tredje ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
    "betinget": null,
    "vakter": [],
-   "rettet_i_juristrunden": false,
+   "rettet_i_juristrunden": true,
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -9865,15 +9956,15 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "havne- og farvannsloven § 8 første ledd, § 9 første ledd",
+    "hjemmel_lokal_forskrift": "havne- og farvannsloven § 9 første ledd, § 8 første ledd",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "lov-2019-06-21-70",
-      "eid": "§8/ledd-1"
+      "eid": "§9/ledd-1"
      },
      {
       "kilde": "lov-2019-06-21-70",
-      "eid": "§9/ledd-1"
+      "eid": "§8/ledd-1"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
@@ -9896,6 +9987,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10010,6 +10102,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10124,6 +10217,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10215,6 +10309,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -10324,6 +10419,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10422,6 +10518,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10510,6 +10607,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10585,11 +10683,11 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 4 første ledd bokstav a, § 7",
+    "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav a, § 7 bokstav b",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "forskrift-2024-12-20-3400",
-      "eid": "§4/ledd-1"
+      "eid": "§4"
      },
      {
       "kilde": "forskrift-2024-12-20-3400",
@@ -10607,6 +10705,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10673,15 +10772,10 @@
     "«forurensningsforskriften kap. 2»: kan ikke tolkes til en paragraf"
    ],
    "lokal_variasjon": {
-    "niva": "lokal_forskrift_mulig",
-    "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "forskrift om kommunens myndighet etter forurensningsloven § 6",
-    "hjemler_lokal_forskrift": [
-     {
-      "kilde": "forskrift-2024-12-20-3400",
-      "eid": "§6"
-     }
-    ],
+    "niva": "nasjonalt_lik",
+    "etikett": "lik i hele landet",
+    "hjemmel_lokal_forskrift": null,
+    "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
     "lokalt_skjonn": null,
     "styres_av_lokal_plan": false
@@ -10702,6 +10796,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10737,8 +10832,7 @@
     "ptv": []
    },
    "merknader": [
-    "Nivået er satt ved avgjørelse i juristrunden. Forskriftsheimelen gjelder gebyr; det trekker i motsatt retning av regelen om at pris står i egen fasett (lokal_pris).",
-    "Målingen: begge juristagentene mener nivået er nasjonalt_lik, fordi § 6 bare gjelder gebyr. Nivået står etter avgjørelsen i juristrunden til prosjekteieren har sett uenigheten.",
+    "Nivårunde 2 (2026-12-25): nivået i juristrunden er satt til side fordi lovteksten avgjør (oppdraget); grunnen står på uklarhetslista.",
     "Hjemmelen er målt sikker for lista 2026-12-24 (kommunemaster-hjemmel: 58/60 = 0,97, Wilson 95 % 0,89–0,99; to juristagenter, KI).",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI)."
    ],
@@ -10789,6 +10883,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10871,6 +10966,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -10950,6 +11046,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11029,6 +11126,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11113,6 +11211,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11180,12 +11279,12 @@
    ],
    "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "lokalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Kommunen kan gi unntak fra kravet om ny vurdering fra akkreditert inspeksjonsorgan hvert femte år når vurderingen viser at vekstbetingelsene for Legionella ikke er til stede (forskrift om miljørettet helsevern § 11c tredje ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -11195,6 +11294,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11293,6 +11393,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11387,6 +11488,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11487,6 +11589,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11556,7 +11659,7 @@
    "lokal_variasjon": {
     "niva": "lokal_forskrift_mulig",
     "etikett": "kan ha lokal forskrift",
-    "hjemmel_lokal_forskrift": "forskrift om brannforebygging § 3 tredje ledd bokstav b, § 3 fjerde ledd, § 3 femte ledd",
+    "hjemmel_lokal_forskrift": "forskrift om brannforebygging § 3 tredje ledd bokstav b, § 3 fjerde ledd, § 3 femte ledd; forskrift om kommunens myndighet etter forurensningsloven § 4 bokstav b",
     "hjemler_lokal_forskrift": [
      {
       "kilde": "forskrift-2015-12-17-1710",
@@ -11569,10 +11672,14 @@
      {
       "kilde": "forskrift-2015-12-17-1710",
       "eid": "§3/ledd-5"
+     },
+     {
+      "kilde": "forskrift-2024-12-20-3400",
+      "eid": "§4"
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Lokale forbud og meldeplikt",
+    "lokalt_skjonn": "Kommunen kan gi tillatelse til å gjøre opp ild i forbudsperioden (forskrift om brannforebygging § 3 tredje ledd bokstav a) og innføre forbud ved spesielt stor brannfare (§ 3 fjerde ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -11582,6 +11689,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11658,7 +11766,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunen kan begrense tillatelsen (forskrift om håndtering av eksplosjonsfarlig stoff § 9-1 første ledd, § 9-4 tredje ledd)",
+    "lokalt_skjonn": "Tillatelse gis bare til den som anses skikket og kan begrenses slik kommunen bestemmer (forskrift om håndtering av eksplosjonsfarlig stoff § 9-1 første ledd); kommunen kan gjøre unntak for mindre kjøpesenter (§ 9-4 tredje ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": {
@@ -11677,6 +11785,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11757,7 +11866,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Leder av brannvesenet gir tillatelse etter skjønn, uten lovfestede vilkår (forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -11767,6 +11876,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11851,6 +11961,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -11934,6 +12045,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12013,6 +12125,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12094,6 +12207,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12186,6 +12300,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12267,6 +12382,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12350,6 +12466,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12429,6 +12546,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -12511,7 +12629,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunal tiltaksstrategi styrer prioriteringene",
+    "lokalt_skjonn": "Tilskudd «kan innvilges» og prioriteres etter lokale målsettinger og strategier; kommunen fastsetter overordnede retningslinjer for prioritering av søknader (tiltaksstrategi) og kan fastsette søknadsfrist (forskrift om spesielle miljøtiltak i jordbruket § 1, § 5 første ledd, § 6 første ledd, § 8 andre ledd).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -12521,6 +12639,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12594,12 +12713,12 @@
    ],
    "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "nasjonalt_lik",
-    "etikett": "lik i hele landet",
+    "niva": "lokalt_skjonn",
+    "etikett": "lokalt skjønn",
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": null,
+    "lokalt_skjonn": "Tilskudd «kan gis» innenfor kommunens ramme; ved knapphet prioriterer kommunen søknadene etter nasjonal prioritet (§ 6) og egen tiltaksstrategi, og fastsetter søknadsfristen (forskrift om tilskudd til drenering av jordbruksjord § 3 første ledd, § 5 første ledd, § 6).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -12609,6 +12728,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12702,7 +12822,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Kommunal tiltaksstrategi",
+    "lokalt_skjonn": "Tilskudd «kan» gis ut fra regionale og lokale prioriteringer, etter overordnede retningslinjer for prioritering av søknader utarbeidet med kommunene (forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 1, § 3 andre ledd, § 4–§ 8).",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -12712,6 +12832,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12805,6 +12926,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -12905,6 +13027,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13006,6 +13129,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13109,6 +13233,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13205,6 +13330,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13291,6 +13417,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13387,6 +13514,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13465,7 +13593,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Tilbud, omfang og åpningstid fastsettes av kommunen, og kommunen fastsetter reglement for biblioteket (folkebibliotekloven § 4 første og tredje ledd)",
+    "lokalt_skjonn": "Loven setter ingen minstestandard for tilbud, omfang og åpningstid; kommunen fastsetter dette og reglement for folkebiblioteket (folkebibliotekloven § 4 første og tredje ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -13475,6 +13603,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13558,6 +13687,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13645,7 +13775,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Tid og sted for vigsel innenfor kravet om å dekke etterspørselen (forskrift om kommunale vigsler § 1), og om kommunen tilbyr vigsel til andre kommuners innbyggere (§ 3)",
+    "lokalt_skjonn": "Tid og sted for vigsel innenfor kravet om å dekke etterspørselen på en god måte (forskrift om kommunale vigsler § 1), om kommunen tilbyr vigsel ut over det vanlige tilbudet (§ 2 andre ledd) og til andre kommuners innbyggere (§ 3)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -13655,6 +13785,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13754,6 +13885,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13833,6 +13965,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -13933,6 +14066,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14014,6 +14148,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14093,7 +14228,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Hvilke fritak som gjelder, vedtas lokalt",
+    "lokalt_skjonn": "Kommunestyret velger hvilke fritak etter § 7 bokstav a til e som skal gjelde (eigedomsskattelova § 7)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -14103,6 +14238,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14187,6 +14323,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14278,6 +14415,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14339,7 +14477,7 @@
     "hjemmel_lokal_forskrift": null,
     "hjemler_lokal_forskrift": [],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Om kommunen gir innføringsopplæring i særskilte grupper, klasser eller skoler, og for hvor lenge (høyst ett år om gangen og to år i alt)",
+    "lokalt_skjonn": "Om kommunen gir innføringsopplæring i særskilte grupper, klasser eller skoler, og for hvor lenge (høyst ett år om gangen og to år i alt) (opplæringslova § 3-7 første og andre ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -14349,6 +14487,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14433,6 +14572,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14504,6 +14644,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14575,6 +14716,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14646,6 +14788,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14717,6 +14860,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14791,7 +14935,7 @@
      }
     ],
     "hjemler_lokal_forskrift_uloste": [],
-    "lokalt_skjonn": "Om bortvising kan brukes, for hvilke brudd på skolereglene og om lærere kan vise bort (§ 13-1 første og fjerde ledd)",
+    "lokalt_skjonn": "Om bortvising kan brukes, for hvilke brudd på skolereglene og om lærere kan vise bort (opplæringslova § 13-1 første og fjerde ledd)",
     "styres_av_lokal_plan": false
    },
    "lokal_pris": null,
@@ -14801,6 +14945,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14873,6 +15018,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -14949,6 +15095,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15025,6 +15172,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15100,6 +15248,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15171,6 +15320,7 @@
    "rettet_etter_maling": true,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15265,6 +15415,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15337,6 +15488,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15408,6 +15560,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15496,6 +15649,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": true,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15572,6 +15726,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": false,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15634,10 +15789,15 @@
    ],
    "hjemler_uloste": [],
    "lokal_variasjon": {
-    "niva": "lokalt_skjonn",
-    "etikett": "lokalt skjønn",
-    "hjemmel_lokal_forskrift": null,
-    "hjemler_lokal_forskrift": [],
+    "niva": "lokal_forskrift_mulig",
+    "etikett": "kan ha lokal forskrift",
+    "hjemmel_lokal_forskrift": "pbl § 18-7 første ledd tredje punktum",
+    "hjemler_lokal_forskrift": [
+     {
+      "kilde": "lov-2008-06-27-71",
+      "eid": "§18-7/ledd-1"
+     }
+    ],
     "hjemler_lokal_forskrift_uloste": [],
     "lokalt_skjonn": "Refusjonspliktig areal følger av reguleringsplan (pbl § 18-6 fjerde ledd); kommunen avgjør etter skjønn om bebyggelse er saneringsmoden (§ 18-6 andre ledd) og kan foreta skjønnsmessig reduksjon (§ 18-8 andre ledd)",
     "styres_av_lokal_plan": true
@@ -15649,6 +15809,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
      "status": "sikker",
@@ -15717,6 +15878,7 @@
    "rettet_etter_maling": false,
    "rettet_i_hjemmelsrunden": false,
    "rettet_i_nivarunden": true,
+   "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
      "status": "usikker",
@@ -20959,11 +21121,12 @@
    "intern": 20
   },
   "nye_fra_juristrunden": 20,
-  "rettet_i_juristrunden": 98,
+  "rettet_i_juristrunden": 107,
   "rettet_etter_maling": 25,
   "rettet_i_hjemmelsrunden": 48,
   "hjemmel_sikker": 173,
   "rettet_i_nivarunden": 101,
+  "rettet_i_nivarunde2": 52,
   "niva_sikker": 0,
   "formal_resultat_sikker": 173,
   "lovpalagte_per_myndighetskilde": {
@@ -20971,13 +21134,13 @@
    "forskrift_tillagt": 26,
    "delegert_statlig": 7
   },
-  "lovpalagte_med_lokal_pris": 26,
+  "lovpalagte_med_lokal_pris": 27,
   "lovpalagte_styres_av_lokal_plan": 12,
   "lovpalagte_per_niva": {
-   "lokal_forskrift_mulig": 29,
-   "nasjonalt_lik": 73,
-   "lokalt_skjonn": 56,
-   "lokal_forskrift_pakrevd": 8
+   "lokal_forskrift_mulig": 27,
+   "nasjonalt_lik": 72,
+   "lokalt_skjonn": 60,
+   "lokal_forskrift_pakrevd": 7
   },
   "gjenbrukte_mastere": 18,
   "tilleggstyper": 36,

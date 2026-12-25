@@ -1,0 +1,777 @@
+{
+ "gruppe": 2,
+ "vurderinger": [
+  {
+   "id": "ho-hjemmesykepleie",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tildelingskriterier, innhold og omfang av helsetjenester i hjemmet ut over det forsvarlige minstenivået av «nødvendige» tjenester (hol § 3-1 første ledd, § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-1/punkt-6/punkt-1",
+     "sitat": "helsetjenester i hjemmet,"
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-1/ledd-1",
+     "sitat": "Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-2",
+     "sitat": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester",
+     "hva": "Helsedirektoratets kommentar til hol § 3-1: rett til et forsvarlig minstenivå (Fusa-dommen); kommunen avgjør nivå og innhold over minstenivået og prioriterer mellom brukere."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Ingen poster koblet til masteren. Søk i biblioteket viser at kommunene bruker retningslinjer, ikke forskrift, for tildeling av helse- og omsorgstjenester: «Tildelingskriterier for helse- og omsorgstjenester» (Løten, Søndre Land, Birkenes, Åsnes, Porsgrunn, Salangen, Skjervøy, Kárášjohka) – alle «retningslinje», ingen med lokal forskriftshjemmel."
+    }
+   ],
+   "begrunnelse": "Nivået lokalt_skjonn er riktig: rettskravet gjelder «nødvendige» tjenester på et forsvarlig minstenivå, mens kommunen fastsetter innhold og omfang over det og tildeler etter egne kriterier. Ingen hjemmel i hol eller forskrift for lokal forskrift om hjemmesykepleie (forskriftsplikten i hol § 3-2a andre ledd gjelder bare langtidsopphold). Bare lokalt_skjonn-teksten rettes: den manglet paragraf og nevnte ikke minstestandarden.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-praktisk-bistand",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tildelingskriterier, innhold og omfang av praktisk bistand og opplæring innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-1/punkt-6/punkt-2",
+     "sitat": "personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og"
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-2",
+     "sitat": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om egenandel for helse- og omsorgstjenester §8/ledd-1",
+     "sitat": "Kommunen kan selv fastsette regler for betaling av egenandel og betalingssatser for praktisk bistand og opplæring"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Ingen poster koblet til masteren. Søk i biblioteket viser at kommunene bruker retningslinjer, ikke forskrift, for tildeling av helse- og omsorgstjenester: «Tildelingskriterier for helse- og omsorgstjenester» (Løten, Søndre Land, Birkenes, Åsnes, Porsgrunn, Salangen, Skjervøy, Kárášjohka) – alle «retningslinje», ingen med lokal forskriftshjemmel."
+    }
+   ],
+   "begrunnelse": "Rett til «nødvendige» tjenester på forsvarlig minstenivå; kommunen fastsetter omfang og innhold over det. Egenandelsforskriften § 8 er en prishjemmel og står riktig i lokal_pris, ikke som forskriftshjemmel. Ingen hjemmel for lokal forskrift om vilkår eller innhold.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-bpa",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Omfanget av assistansen innenfor «nødvendige» tjenester, og kommunen kan avslå ved 25–32 timer når organiseringen gir vesentlig økt kostnad (pbrl § 2-1 d fjerde ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1d/ledd-4",
+     "sitat": "med mindre kommunen kan dokumentere at slik organisering vil medføre vesentlig økt kostnad for kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-8/ledd-1",
+     "sitat": "i form av praktisk bistand og opplæring, organisert som brukerstyrt personlig assistanse."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester",
+     "hva": "Helsedirektoratets kommentar til hol § 3-8: for brukere utenfor pbrl. § 2-1 d vurderer kommunen individuelt, innenfor sitt frie skjønn, om behovet skal dekkes som BPA."
+    }
+   ],
+   "begrunnelse": "Rettskravet i pbrl. § 2-1 d gjelder bare organiseringsformen for en avgrenset gruppe, og i 25–32-timersbåndet har kommunen et kostnadsforbehold. Timetallet fastsettes etter «nødvendige» tjenester, og utenfor rettighetsgruppen er BPA etter hol § 3-8 kommunens frie skjønn (Helsedirektoratet). lokalt_skjonn er riktig; ingen lokal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-stottekontakt",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tildelingskriterier, form (individuell eller gruppe) og omfang av støttekontakt innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-1/punkt-6/punkt-2",
+     "sitat": "personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og"
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-2",
+     "sitat": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester",
+     "hva": "Helsedirektoratets kommentar til hol § 3-1: rett til et forsvarlig minstenivå (Fusa-dommen); kommunen avgjør nivå og innhold over minstenivået og prioriterer mellom brukere."
+    }
+   ],
+   "begrunnelse": "Støttekontakt er del av personlig assistanse i hol § 3-2 første ledd nr. 6 bokstav b, med rett til «nødvendige» tjenester på forsvarlig minstenivå. Form og omfang over minstenivået avgjør kommunen. Ingen lokal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-avlastning",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Form (institusjon, hjemme, privat avlaster) og omfang av avlastning innenfor «nødvendig pårørendestøtte» (hol § 3-6 første ledd; pbrl § 2-8)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-6/ledd-1",
+     "sitat": "Til personer med særlig tyngende omsorgsarbeid skal kommunen tilby nødvendig pårørendestøtte blant annet i form av:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-8/ledd-1",
+     "sitat": "kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-6-kommunens-ansvar-overfor-parorende",
+     "hva": "Helsedirektoratet: verken hol § 3-6 eller pbrl § 2-8 gir den pårørende rett til en bestemt tjeneste; kommunen bestemmer hvordan avlastningen organiseres, innenfor det nødvendige og forsvarlige."
+    }
+   ],
+   "begrunnelse": "Pbrl. § 2-8 gir rett til vedtak om tiltak, ikke til en bestemt tjeneste eller et bestemt omfang. Kommunen avgjør form og omfang innenfor «nødvendig» pårørendestøtte. Ingen lokal forskriftshjemmel. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-omsorgsstonad",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tildeling og utmåling av omsorgsstønad hører under kommunens frie skjønn, bare med krav om et forsvarlig minstenivå når stønaden inngår i nødvendige tjenester (hol § 3-6 første ledd nr. 3; pbrl § 2-8)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-6/ledd-1/punkt-3",
+     "sitat": "omsorgsstønad"
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-8/ledd-1",
+     "sitat": "kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-6-kommunens-ansvar-overfor-parorende",
+     "hva": "Helsedirektoratet om § 3-6: «Tildeling og utmåling av omsorgsstønad hører under kommunens frie skjønn»; i utgangspunktet ingen rett til omsorgsstønad."
+    }
+   ],
+   "begrunnelse": "Nivået lokalt_skjonn er riktig: det er ingen rett til omsorgsstønad, og tildeling og utmåling er kommunens frie skjønn (Helsedirektoratet). Ingen lokal forskriftshjemmel; kommunale satser og retningslinjer for omsorgsstønad er ikke forskrift med hjemmel. Bare lokalt_skjonn-teksten rettes: «Satser fastsettes lokalt» manglet paragraf og beskrev bare satsene, ikke tildelingsskjønnet. Satsen er en ytelse kommunen betaler, ikke en pris, så lokal_pris skal fortsatt være null.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-parorende-veiledning",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Form og omfang av opplæring og veiledning innenfor «nødvendig pårørendestøtte» (hol § 3-6 første ledd nr. 1)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-6/ledd-1/punkt-1",
+     "sitat": "opplæring og veiledning"
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-6-kommunens-ansvar-overfor-parorende",
+     "hva": "Helsedirektoratet: tiltaket tar utgangspunkt i den enkelte pårørendes behov; loven gir ikke rett til en bestemt tjeneste."
+    }
+   ],
+   "begrunnelse": "Kommunen skal tilby «nødvendig» pårørendestøtte, men loven gir ingen rett til en bestemt form eller et bestemt omfang. Ingen lokal forskriftshjemmel. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-langtid",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "endre",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "hol § 3-2a andre ledd",
+   "lokalt_skjonn": "Kriterier for tildeling, venteliste og oppfølging av dem som venter fastsettes i kommunal forskrift (hol § 3-2a andre ledd); tildelingen skjer etter en helse- og omsorgsfaglig vurdering (hol § 3-2a første ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2a/ledd-2",
+     "sitat": "Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1e/ledd-2",
+     "sitat": "men som oppfyller kriteriene for tildeling av langtidsopphold etter helse- og omsorgstjenesteloven § 3-2 a andre ledd, har rett til vedtak om dette."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-2-a-kommunens-ansvar-for-tilbud-om-opphold-i-sykehjem-eller-tilsvarende-bolig-saerskilt-tilrettelagt-for-heldognstjenester",
+     "hva": "Helsedirektoratet: § 3-2 a «gir kommunen plikt til å gi forskrift med kriterier for tildeling av langtidsopphold»; plikten er avgrenset til langtidsopphold."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "25 poster, 7 SIKRE lokale forskrifter om tildeling av langtidsopphold: Kragerø, Namsskogan, Overhalla, Rana, Storfjord, Sørfold, Sørreisa; i tillegg mulige forskrifter i bl.a. Dyrøy, Fitjar, Grong, Levanger, Lillehammer, Salangen, Sirdal."
+    }
+   ],
+   "begrunnelse": "Nivået lokal_forskrift_pakrevd er riktig: hol § 3-2a andre ledd pålegger kommunen å gi forskrift med tildelingskriterier, og biblioteket har sju sikre lokale forskrifter. Bare feltene rettes: hjemmel_lokal_forskrift skal ha formen «hol § 3-2a andre ledd» uten innlimt sitat, og lokalt_skjonn-teksten får paragraf og nevner også oppfølgingen av ventende som forskriften skal regulere.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Hol § 3-2a tredje ledd står i korpuset i hakeparentes («[Kongen gir forskrift med kriterier ...]») – trolig en ikke ikraftsatt eller opphevet tekst; bør sjekkes så den ikke leses som gjeldende statlig forskrift."
+  },
+  {
+   "id": "ho-korttid",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tildelingskriterier, formål og varighet av korttidsopphold innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-1/punkt-6/punkt-3",
+     "sitat": "plass i institusjon, herunder sykehjem."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-2",
+     "sitat": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-2-a-kommunens-ansvar-for-tilbud-om-opphold-i-sykehjem-eller-tilsvarende-bolig-saerskilt-tilrettelagt-for-heldognstjenester",
+     "hva": "Helsedirektoratet: «Plikten til å utarbeide kommunale kriterier er avgrenset til langtidsopphold»; kommunen står fritt til også å lage kriterier for korttidsplasser."
+    }
+   ],
+   "begrunnelse": "Forskriftsplikten i hol § 3-2a andre ledd gjelder bare langtidsopphold, og det finnes ingen annen hjemmel for lokal forskrift om korttidsopphold. Rett til nødvendige tjenester; kommunen avgjør formål, varighet og tildelingskriterier. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Noen kommuner har forskrifter som også omfatter korttidsopphold eller «helse- og omsorgstjenester i institusjon» (f.eks. Kragerøs forskrift om tildeling av langtidsopphold og helse- og omsorgstjenester i institusjon). For korttidsdelen har slike forskrifter ingen hjemmel som gjelder tjenesten og løfter ikke nivået. Pris: kommunen «kan» kreve egenandel for korttidsopphold innenfor en nasjonal ramme (egenandelsforskriften § 1), men ikke for avlastningsopphold og ØHD-plasser; lokal_pris er null og bør vurderes i prisfasetten."
+  },
+  {
+   "id": "ho-ohd",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Plikten gjelder bare pasienter kommunen har mulighet til å utrede, behandle eller yte omsorg til, og kommunen bestemmer omfang og innhold av døgntilbudet (hol § 3-5 tredje ledd; forskrift om øyeblikkelig hjelp døgntilbud § 2 første ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-5/ledd-3",
+     "sitat": "Plikten gjelder kun for de pasienter og brukere som kommunen har mulighet til å utrede, behandle eller yte omsorg til."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om øyeblikkelig hjelp døgntilbud §2/ledd-1",
+     "sitat": "Kommunens plikt etter § 1 gjelder kun for de pasienter og brukere som kommunen har mulighet til å utrede, behandle eller yte omsorg til."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester/-3-5-kommunens-ansvar-for-oyeblikkelig-hjelp",
+     "hva": "Helsedirektoratets kommentar til § 3-5: «Det er opp til kommunen selv å bestemme omfanget og innholdet av tjenestene»; samarbeidsavtalen med helseforetaket skal beskrive kommunens ØHD-tilbud."
+    }
+   ],
+   "begrunnelse": "Hvilke pasienter som får ØHD-opphold, avhenger etter lovteksten av hva den enkelte kommunen har mulighet til å gi, og Helsedirektoratet sier uttrykkelig at kommunen selv bestemmer omfang og innhold. To like pasienter kan derfor lovlig få ulikt utfall (ØHD i én kommune, sykehus i en annen), slik definisjonen av lokalt_skjonn beskriver. Den statlige forskriften avgrenser bare til somatikk og psykisk helse/rus. Ingen hjemmel for lokal forskrift. Usikker fordi det kan hevdes at variasjonen bare gjelder hvem som yter akutthjelpen (kommune eller sykehus), og at retten til øyeblikkelig hjelp (pbrl § 2-1 første ledd) er nasjonal.",
+   "sikkerhet": "usikker",
+   "uklarhet": "ho-ohd: nasjonalt_lik eller lokalt_skjonn? For skjønn: plikten gjelder bare pasienter kommunen «har mulighet til» å behandle (hol § 3-5 tredje ledd), og Helsedirektoratet sier at kommunen selv bestemmer omfang og innhold; for lik: pasienten har rett til øyeblikkelig hjelp uansett, og variasjonen gjelder bare om kommunen eller sykehuset yter den."
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Tildelingskriterier, innhold og omfang (antall dager) av dagaktivitetstilbudet innenfor «nødvendige» tjenester (hol § 3-1 første ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-1/punkt-7",
+     "sitat": "Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-1/ledd-1",
+     "sitat": "Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-2",
+     "sitat": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    }
+   ],
+   "begrunnelse": "Kommunen skal ha tilbudet, men omfang og innhold over det forsvarlige minstenivået av nødvendige tjenester avgjøres av kommunen. Ingen lokal forskriftshjemmel. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-hjelpemidler",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Utvalg og utlånstid i korttidslageret og vurderingen av «nødvendige hjelpemidler» (forskrift om habilitering, rehabilitering og koordinator § 9)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om habilitering, rehabilitering og koordinator §9/ledd-1",
+     "sitat": "Kommunen skal sørge for formidling av nødvendige hjelpemidler og for å tilrettelegge miljøet rundt den enkelte pasient og bruker."
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-1/ledd-1",
+     "sitat": "Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester."
+    }
+   ],
+   "begrunnelse": "Statlig forskrift pålegger formidling av «nødvendige» hjelpemidler, vurdert som ett av flere alternative tiltak; utvalget i kommunens korttidslager og utlånstid styres av kommunen. Ingen lokal forskriftshjemmel. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-rehab",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Innhold, omfang og form (institusjon, hjemmebasert, poliklinisk) av habilitering og rehabilitering innenfor «nødvendige» tjenester (hol § 3-1 første ledd; pbrl § 2-1 andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-1/punkt-5",
+     "sitat": "Sosial, psykososial og medisinsk habilitering og rehabilitering"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om habilitering, rehabilitering og koordinator §5/ledd-2",
+     "sitat": "tilbys nødvendig utredning og oppfølging ved behov for sosial, psykososial eller medisinsk habilitering og rehabilitering"
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-2",
+     "sitat": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    }
+   ],
+   "begrunnelse": "Rett til nødvendige tjenester på forsvarlig minstenivå; innhold, omfang og form over det avgjør kommunen. Den statlige forskriften er ikke lokal forskrift. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Innretning, innhold og omfang av psykiske helse- og rustjenester, også lavterskeltilbud, innenfor «nødvendige» tjenester (hol § 3-1 første og andre ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-1/ledd-2",
+     "sitat": "herunder personer med somatisk eller psykisk sykdom, skade eller lidelse, rusmiddelproblem, sosiale problemer eller nedsatt funksjonsevne."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-2",
+     "sitat": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.helsedirektoratet.no/rundskriv/helse-og-omsorgstjenesteloven-med-kommentarer/kommunenes-ansvar-for-helse-og-omsorgstjenester",
+     "hva": "Helsedirektoratets kommentar til hol § 3-1: rett til et forsvarlig minstenivå (Fusa-dommen); kommunen avgjør nivå og innhold over minstenivået og prioriterer mellom brukere."
+    }
+   ],
+   "begrunnelse": "Samme mekanisme som de andre hol-tjenestene: rett til nødvendige tjenester på forsvarlig minstenivå, kommunen avgjør innretning og omfang over det. Psykologkravet i § 3-2 andre ledd er et organiseringskrav. Ingen lokal forskriftshjemmel. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-ip",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-5/ledd-1",
+     "sitat": "Pasient og bruker som har behov for langvarige og koordinerte helse- og omsorgstjenester, har rett til å få utarbeidet individuell plan"
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §7-1/ledd-1",
+     "sitat": "Kommunen skal utarbeide en individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her."
+    }
+   ],
+   "begrunnelse": "Rettskrav på individuell plan når de nasjonale vilkårene (behov for langvarige og koordinerte tjenester) er oppfylt; innholdet styres av statlig forskrift (2022 nr. 1110). Ingen lokal forskriftshjemmel. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-koordinator",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §7-2/ledd-1",
+     "sitat": "For pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her, skal kommunen tilby koordinator."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-5b/ledd-1",
+     "sitat": "har rett til koordinator i samsvar med bestemmelsene i helse- og omsorgstjenesteloven § 7-2"
+    }
+   ],
+   "begrunnelse": "Skal-plikt med nasjonale vilkår og en tilsvarende rett i pbrl. § 2-5 b; kompetanse og oppgaver fastsettes i statlig forskrift. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "hjemmel_tekst for ho-koordinator nevner bare hol § 7-2; rettighetsbestemmelsen pbrl § 2-5 b bør tas med."
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §7-2a/ledd-1",
+     "sitat": "skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-5c/ledd-1",
+     "sitat": "har rett til barnekoordinator i samsvar med helse- og omsorgstjenesteloven § 7-2 a."
+    }
+   ],
+   "begrunnelse": "Rettskrav når de nasjonale vilkårene er oppfylt og foreldrene ønsker det; oppgavene er lovfestet i § 7-2 a andre ledd. Ingen lokal forskriftshjemmel. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "hjemmel_tekst for ho-barnekoordinator nevner bare hol § 7-2 a; rettighetsbestemmelsen pbrl § 2-5 c bør tas med."
+  },
+  {
+   "id": "ho-helsestasjon",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om helsestasjons- og skolehelsetjenesten §5/ledd-1",
+     "sitat": "Tilbudet til gravide, nyfødte, barselkvinner og deres partnere og barn og ungdom 0–20 år i helsestasjonstjenesten skal inneholde:"
+    }
+   ],
+   "begrunnelse": "Innholdet er bundet i statlig forskrift (§ 5 nr. 1–11 og § 7 om barnevaksinasjonsprogrammet). Ingen lokal forskriftshjemmel. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-skolehelse",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om helsestasjons- og skolehelsetjenesten §6/ledd-1",
+     "sitat": "Tilbudet til barn og unge i skolehelsetjenesten skal inneholde:"
+    }
+   ],
+   "begrunnelse": "Innholdet i skolehelsetjenesten er bundet i statlig forskrift § 6, og helsestasjon for ungdom omfattes av § 5 (0–20 år). At undervisning i klasse gis «i den utstrekning skolen ønsker det» (§ 6 bokstav c) er ikke kommunens skjønn over brukernes rett. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-svangerskap",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-1/punkt-2",
+     "sitat": "Svangerskaps- og barselomsorgstjenester"
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om helsestasjons- og skolehelsetjenesten §5/ledd-1/punkt-1",
+     "sitat": "svangerskaps- og barselomsorg og annen helseundersøkelse, rådgivning, oppfølgning og henvisning ved behov,"
+    }
+   ],
+   "begrunnelse": "Svangerskaps- og barselomsorg er en del av helsestasjonstjenesten, og innholdet er bundet i statlig forskrift (§ 5 bokstav a, hjemmebesøk § 5 bokstav e, kikhostevaksine § 7 tredje ledd). Ingen lokal forskriftshjemmel. nasjonalt_lik er riktig, likt med ho-helsestasjon.",
+   "sikkerhet": "sikker",
+   "uklarhet": "hjemmel_tekst for ho-svangerskap nevner bare hol § 3-2 første ledd nr. 2; forskrift om helsestasjons- og skolehelsetjenesten § 5 bokstav a, som binder innholdet, bør tas med."
+  },
+  {
+   "id": "ho-fastlege",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1c/ledd-1",
+     "sitat": "Enhver som er bosatt i en norsk kommune, har rett til å stå på liste hos lege med fastlegeavtale."
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-2/ledd-3",
+     "sitat": "Departementet kan i forskrift gi nærmere bestemmelser om fastlegeordningen, herunder om kvalitets- og funksjonskrav"
+    }
+   ],
+   "begrunnelse": "Rettskrav på plass på fastlegeliste og bytte; ordningen er regulert i statlig forskrift. Ingen lokal forskriftshjemmel. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Ny fastlegeforskrift (forskrift 2. desember 2025 nr. 2405) gjelder fra 1. januar 2026; hjemmel_tekst «fastlegeforskriften» bør peke på den nye forskriften."
+  },
+  {
+   "id": "ho-legevakt",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Akuttmedisinforskriften §6/ledd-1",
+     "sitat": "Kommunen skal tilby legevaktordning som sikrer befolkningens behov for øyeblikkelig hjelp, og må sørge for at minst en lege er tilgjengelig for legevakt hele døgnet."
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §2-1/ledd-1",
+     "sitat": "Pasient og bruker har rett til øyeblikkelig hjelp fra kommunen, jf. helse- og omsorgstjenesteloven § 3-5."
+    }
+   ],
+   "begrunnelse": "Rett til øyeblikkelig hjelp og nasjonale krav til legevakten i akuttmedisinforskriften. Hvordan kommunen organiserer legevakten (interkommunalt, lokalisering) er organisering, ikke skjønn over brukerens rett. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-vaksine",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Smittevernloven – smvl §3-8/ledd-1",
+     "sitat": "Departementet skal fastlegge et nasjonalt program for vaksinering mot smittsomme sykdommer. Kommunen skal tilby befolkningen dette programmet."
+    },
+    {
+     "type": "korpus",
+     "ref": "Forskrift om nasjonalt vaksinasjonsprogram §2/ledd-1",
+     "sitat": "Kommunen skal tilby og gjennomføre vaksinering mot smittsomme sykdommer, jf. smittevernloven § 3-8."
+    }
+   ],
+   "begrunnelse": "Programmet fastsettes av departementet og skal tilbys av kommunen; ingen lokal forskriftshjemmel. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-tuberkulose",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Tuberkuloseforskriften §3-1/ledd-1",
+     "sitat": "Følgende personer har plikt til å gjennomgå tuberkuloseundersøkelse:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Tuberkuloseforskriften §4-9/ledd-1",
+     "sitat": "Tuberkuloseundersøkelser etter forskriften skal være uten utgifter for den som har plikt til å gjennomgå slik undersøkelse"
+    }
+   ],
+   "begrunnelse": "Målgruppe, frister og gjennomføring er fastsatt i statlig forskrift; kommunens tuberkulosekontrollprogram er internkontroll, ikke lokal forskrift. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-innsatte",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Innhold og omfang av nødvendige helse- og omsorgstjenester (hol § 3-1, § 3-9)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-9/ledd-1",
+     "sitat": "I de kommunene hvor det ligger fengsler i kriminalomsorgen skal kommunen ha tilbud om helse- og omsorgstjenester for de innsatte."
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-1/ledd-1",
+     "sitat": "Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester."
+    }
+   ],
+   "begrunnelse": "Plikten og målgruppen er nasjonale, men tjenestene er de alminnelige nødvendige helse- og omsorgstjenestene, der kommunen fastsetter omfang og innhold over minstenivået – likt med de andre hol-masterne og ho-utlendingsinternat. Ingen lokal forskriftshjemmel. lokalt_skjonn er riktig, og betinget («bare kommuner med fengsel») er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-omsorgsbolig",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen vurderer om søkeren er vanskeligstilt og hvilken bistand som skal gis, også tildeling av omsorgsbolig etter egne kriterier (boligsosialloven § 6 andre og fjerde ledd)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Boligsosialloven §6/ledd-2",
+     "sitat": "Kommunen vurderer hvilken bistand som skal gis. Bistandens art og omfang skal tilpasses den enkeltes behov."
+    },
+    {
+     "type": "korpus",
+     "ref": "Kommuneloven §5-3/ledd-2",
+     "sitat": "Kommunestyret treffer vedtak på vegne av kommunen"
+    },
+    {
+     "type": "url",
+     "url": "https://www.tromso.kommune.no/nyheter/2026/07/ny-forskrift-om-tildeling-av-kommunal-bolig",
+     "hva": "Tromsø kommune: ny forskrift om tildeling av kommunal bolig (2026) som også omfatter omsorgsboligene; siden oppgir ingen lovhjemmel."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "Ingen poster koblet til masteren. Mulige lokale forskrifter om tildeling av kommunal bolig/omsorgsbolig: Moss, Trysil, Tromsø (LF 2026-05-20-1473), Storfjord (heldøgns omsorgsbolig, LF 2020-06-17-1523); ellers mest retningslinjer (Skiptvet, Nordre Land, Midtre Gauldal, Melhus, Skaun, Skjervøy m.fl.)."
+    }
+   ],
+   "begrunnelse": "Boligsosialloven gir ingen rett til omsorgsbolig og ingen hjemmel for lokal forskrift; § 6 andre ledd overlater til kommunen å vurdere hvilken bistand som gis. Flere kommuner har likevel vedtatt «forskrift om tildeling av kommunal bolig» som omfatter omsorgsboliger, med kommuneloven § 5-3 eller boligsosialloven § 6 som oppgitt hjemmel – det er en kompetanseregel og en pliktregel, ikke en forskriftshjemmel. Etter definisjonene løfter de ikke nivået. lokalt_skjonn er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "ho-omsorgsbolig: (1) Flere kommuner (bl.a. Oslo, Tromsø, Moss, Trysil, Lillesand, Fredrikstad, Rælingen, Sørreisa) har lokal forskrift om tildeling av kommunal bolig/omsorgsbolig uten annen hjemmel enn kommuneloven § 5-3 eller boligsosialloven § 6. Etter definisjonene løfter de ikke nivået, men prosjekteieren bør avgjøre prinsipielt hvordan begunstigende tildelingsforskrifter uten særskilt lovhjemmel skal behandles. (2) hjemmel_tekst nevner «hol § 3-2a (heldøgns)»: heldøgns omsorgsbolig hører til ho-langtid (påkrevd forskrift). Masteren bør avgrenses til omsorgsbolig uten heldøgns tjenester, ellers ville den sterkeste hjemmelen gjøre den påkrevd."
+  },
+  {
+   "id": "ho-tvang-utviklingshemming",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §9-5/ledd-3",
+     "sitat": "Det kan anvendes tvang og makt i følgende tilfeller:"
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §9-7/ledd-4",
+     "sitat": "Vedtaket skal sendes statsforvalteren til overprøving etter § 9-8."
+    }
+   ],
+   "begrunnelse": "Inngrep etter strenge nasjonale vilkår med statsforvalterens overprøving; «kan» verner den det gjelder og gir ikke kommunen skjønn i definisjonens forstand. Ingen lokal forskriftshjemmel. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "ho-helsehjelp-uten-samtykke",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §4A-3/ledd-2",
+     "sitat": "kan det treffes vedtak om helsehjelp dersom"
+    },
+    {
+     "type": "korpus",
+     "ref": "Pasient- og brukerrettighetsloven – pbrl §4A-5/ledd-1",
+     "sitat": "Vedtak om helsehjelp etter dette kapitlet treffes av det helsepersonellet som er ansvarlig for helsehjelpen."
+    }
+   ],
+   "begrunnelse": "Inngrep etter nasjonale vilkår, truffet av ansvarlig helsepersonell; ingen kommunal regelfastsetting. nasjonalt_lik er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Endringer i pbrl. kapittel 4 og 4A (beslutningskompetanse) er omtalt med ikrafttredelse 1. juni 2026; sjekk at korpuset har gjeldende tekst for § 4A-3 og § 4A-5."
+  },
+  {
+   "id": "ho-utlendingsinternat",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Innhold og omfang av nødvendige helse- og omsorgstjenester (hol § 3-1, § 3-9 a)",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-9a/ledd-1",
+     "sitat": "I de kommunene hvor det ligger utlendingsinternat skal kommunen ha tilbud om helse- og omsorgstjenester for de internerte."
+    },
+    {
+     "type": "korpus",
+     "ref": "Helse- og omsorgstjenesteloven – hol §3-1/ledd-1",
+     "sitat": "Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester."
+    }
+   ],
+   "begrunnelse": "Som ho-innsatte: plikten og målgruppen er nasjonale, men tjenestene er de alminnelige nødvendige tjenestene der kommunen fastsetter omfang og innhold over minstenivået. Ingen lokal forskriftshjemmel. lokalt_skjonn og betinget er riktige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  }
+ ]
+}

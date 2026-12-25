@@ -1,0 +1,798 @@
+{
+ "gruppe": 3,
+ "vurderinger": [
+  {
+   "id": "bhg-plass",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "bhl § 20a, bhl § 26 andre ledd",
+   "lokalt_skjonn": "Søknadsfrist fastsettes av kommunen (bhl § 16 fjerde ledd); opptakskriterier og åpningstid i vedtektene (bhl § 8).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §20a/ledd-1",
+     "sitat": "Kommunen kan gi forskrift om krav til åpningstider for barnehagene i kommunen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §26/ledd-2",
+     "sitat": "Kommunen kan gi forskrift om krav til høyere bemanning enn det som følger av første punktum."
+    },
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/trondelag/barnehage-og-opplaring/barnehage/endringer-i-barnehageloven/",
+     "hva": "Statsforvalteren i Trøndelag: kommunen kan gi forskrift om åpningstid og feriestengning; private barnehager kan ha lengre åpningstid."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "274 poster (245 vedtekter), 1 sikker lokal forskrift (Asker 2019-12-10-1904, om vedtekter for kommunale barnehager); ingen sikker forskrift om åpningstid funnet"
+    }
+   ],
+   "begrunnelse": "Retten til plass er nasjonal (bhl § 16), men § 20a og § 26 andre ledd tredje punktum lar kommunen gi forskrift om åpningstid og høyere bemanning, som er innholdet i plassen brukeren får. Det gir lokal_forskrift_mulig. Begge målerne var enige. Hjemmelen bør skrives uten parentesene.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-redusert-betaling",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "endre",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om foreldrebetaling i barnehager §3b/ledd-1",
+     "sitat": "Kommunen skal gi reduksjon i foreldrebetalingen slik at den per barn utgjør maksimalt seks prosent av husholdningens samlede inntekter"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §20/ledd-1",
+     "sitat": "Kommunen kan gi forskrift om en lavere foreldrebetaling enn det som følger av forskrift gitt etter første punktum."
+    },
+    {
+     "type": "url",
+     "url": "https://www.udir.no/regelverkstolkninger/barnehage/lov-om-barnehager-barnehageloven/kapittel-iv-barnehagemyndighetens-oppgaver-mv/-20-foreldrebetaling/",
+     "hva": "Udirs regelverkstolkning av bhl § 20: departementet gir forskrift om foreldrebetaling (moderasjon, inntektsgradering, maksimalgrense); kommunen kan gi forskrift om lavere foreldrebetaling."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "ingen koblede poster; 15 «mulig»-poster om redusert foreldrebetaling er gebyrregulativ/prislister (Klepp, Kristiansand, Høyanger m.fl.)"
+    }
+   ],
+   "begrunnelse": "Retten til redusert betaling følger av en statlig forskrift med nasjonale vilkår (6 prosent av husholdningens inntekt, varig inntektsnedgang), og kommunen «skal» gi reduksjonen: rettskrav, nasjonalt_lik. Den eneste kommunale hjemmelen, bhl § 20 første ledd andre punktum, gjelder lavere foreldrebetaling, altså pris; etter definisjonene står den i lokal_pris-fasetten og skal verken løfte nivået eller oppgis som hjemmel for lokal forskrift. lokalt_skjonn-teksten («lavere pris enn maksimalpris») er også pris og skal bort.",
+   "sikkerhet": "sikker",
+   "uklarhet": "Hjemmelen bhl § 20 første ledd andre punktum (kommunal forskrift om lavere foreldrebetaling) bør flyttes til lokal_pris. hjemmel_tekst bør også nevne foreldrebetalingsforskriften § 3, § 3b og § 3d."
+  },
+  {
+   "id": "bhg-gratis-kjernetid",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "uenig_bindende",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om foreldrebetaling i barnehager §3c/ledd-1",
+     "sitat": "Kommunen skal gi fritak for foreldrebetaling for 20 timer per uke til alle barn fra og med 1. august"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §20/ledd-1",
+     "sitat": "Kommunen kan gi forskrift om en lavere foreldrebetaling enn det som følger av forskrift gitt etter første punktum."
+    },
+    {
+     "type": "url",
+     "url": "https://www.udir.no/regelverkstolkninger/barnehage/lov-om-barnehager-barnehageloven/kapittel-iv-barnehagemyndighetens-oppgaver-mv/-20-foreldrebetaling/",
+     "hva": "Udirs regelverkstolkning av bhl § 20: departementet gir forskrift om foreldrebetaling (moderasjon, inntektsgradering, maksimalgrense); kommunen kan gi forskrift om lavere foreldrebetaling."
+    }
+   ],
+   "begrunnelse": "Gratis kjernetid er et rettskrav etter en statlig forskrift: kommunen «skal» gi fritak når husholdningens inntekt er under grensen Stortinget fastsetter (§ 3c), etter søknad (§ 3d). Alder, timetall og inntektsgrense er nasjonale. Den oppgitte hjemmelen, bhl § 20 første ledd, gjelder foreldrebetaling (andre punktum: kommunen kan gi forskrift om lavere foreldrebetaling), altså pris, som etter definisjonene står i lokal_pris og ikke løfter nivået. Lovteksten gir derfor nasjonalt_lik.",
+   "sikkerhet": "sikker",
+   "uklarhet": "bhg-gratis-kjernetid er avgjort som lokal_forskrift_mulig med hjemmel bhl § 20 første ledd. Den hjemmelen gjelder bare lavere foreldrebetaling (pris), som definisjonene holder utenfor nivået. Selve retten (foreldrebetalingsforskriften § 3c) er nasjonal med «skal». Etter lovteksten blir nivået nasjonalt_lik, med bhl § 20 første ledd andre punktum i lokal_pris."
+  },
+  {
+   "id": "bhg-spesped",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §31/ledd-1",
+     "sitat": "Barn under opplæringspliktig alder har rett til spesialpedagogisk hjelp dersom de har særlige behov for det."
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §34/ledd-1",
+     "sitat": "skal det foreligge en sakkyndig vurdering av om barnet har særlige behov for spesialpedagogisk hjelp"
+    }
+   ],
+   "begrunnelse": "Rettskrav etter nasjonale vilkår, med sakkyndig vurdering av omfang (§ 34). Bare departementet har forskriftshjemmel (§ 31 sjette ledd, § 34 tredje ledd). Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §37/ledd-1",
+     "sitat": "Kommunen skal sikre at barn med nedsatt funksjonsevne får et egnet individuelt tilrettelagt barnehagetilbud."
+    }
+   ],
+   "begrunnelse": "Plikt med en rettslig standard («uforholdsmessig byrde») med lovbestemte momenter, som skal tolkes likt. Ingen kommunal forskriftshjemmel. Begge målerne var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-tegnsprak",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §38/ledd-1",
+     "sitat": "som etter en sakkyndig vurdering har behov for tegnspråkopplæring, har rett til slik opplæring."
+    }
+   ],
+   "begrunnelse": "Rettskrav etter nasjonale vilkår og sakkyndig vurdering fra PPT (§ 38 andre ledd). Forskriftshjemmelen ligger hos departementet (§ 38 sjuende ledd).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-skyss",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §36/ledd-1",
+     "sitat": "Dersom gratis skyss er nødvendig for at barnet skal kunne motta spesialpedagogisk hjelp, har barnet rett til slik skyss."
+    }
+   ],
+   "begrunnelse": "Rettskrav på nasjonale vilkår; kommunen skal fatte vedtak og oppfylle retten (§ 36 tredje ledd). Ingen kommunal forskriftshjemmel. Begge målerne var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-miljo",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §42/ledd-4",
+     "sitat": "skal barnehagen undersøke saken og så langt det finnes egnede tiltak, sørge for at barnet får et trygt og godt barnehagemiljø."
+    }
+   ],
+   "begrunnelse": "Aktivitetsplikten er fastsatt i loven med nasjonale handlingskrav (følge med, melde fra, undersøke, sette inn tiltak, skriftlig plan). Tiltakene velges etter en konkret faglig vurdering, som er rettsanvendelse og ikke kommunalt skjønn. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-etablering",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan godkjenne» og skal legge vekt på «behovet for nye barnehageplasser og barnehagestrukturen i kommunen» (bhl § 14 første ledd); den kan stille vilkår (§ 14 andre ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §14/ledd-1",
+     "sitat": "Kommunen kan godkjenne søknader om etablering av private barnehager ... Kommunen skal legge vekt på behovet for nye barnehageplasser og barnehagestrukturen i kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.oslo.kommune.no/barnehage/kvalitet-i-barnehagen/barnehagemyndighet-i-oslo/godkjenning-av-barnehager/",
+     "hva": "Oslo kommune: etableringsgodkjenning (§ 14) fra 1. august 2026 vurderes ut fra behovet for nye plasser og barnehagestrukturen i kommunen, med mulige vilkår; driftsgodkjenning (§ 14 a) gjelder egnethet ut fra formål og innhold, med mulige krav til antall barn, alder og oppholdstid."
+    }
+   ],
+   "begrunnelse": "Begunstigende kan-vedtak uten rettskrav, der utfallet styres av kommunens eget behov og barnehagestruktur. Det er lokalt_skjonn. Ingen kommunal forskriftshjemmel (§ 14 fjerde ledd gir bare departementet hjemmel).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "bhl § 20a, bhl § 26 andre ledd",
+   "lokalt_skjonn": "Kommunen «kan» ved godkjenningen sette krav om antall barn, barnas alder og oppholdstid (bhl § 14 a andre ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §14a/ledd-2",
+     "sitat": "Kommunen kan ved godkjenningen av barnehagedriften sette krav om antall barn, barnas alder og oppholdstid"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §20a/ledd-1",
+     "sitat": "Kommunen kan gi forskrift om krav til åpningstider for barnehagene i kommunen."
+    },
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/trondelag/barnehage-og-opplaring/barnehage/endringer-i-barnehageloven/",
+     "hva": "Statsforvalteren i Trøndelag: kommunen kan gi forskrift om åpningstid og feriestengning; private barnehager kan ha lengre åpningstid."
+    },
+    {
+     "type": "url",
+     "url": "https://www.oslo.kommune.no/barnehage/kvalitet-i-barnehagen/barnehagemyndighet-i-oslo/godkjenning-av-barnehager/",
+     "hva": "Oslo kommune: etableringsgodkjenning (§ 14) fra 1. august 2026 vurderes ut fra behovet for nye plasser og barnehagestrukturen i kommunen, med mulige vilkår; driftsgodkjenning (§ 14 a) gjelder egnethet ut fra formål og innhold, med mulige krav til antall barn, alder og oppholdstid."
+    }
+   ],
+   "begrunnelse": "Brukerne er barnehageeierne. En lokal forskrift om åpningstider (§ 20a) eller høyere bemanning (§ 26 andre ledd) binder driften av barnehagene i kommunen, og den godkjente driften må holde seg innenfor dem. Det støtter lokal_forskrift_mulig. Men selve godkjenningsvurderingen etter § 14 a første ledd gjelder egnethet ut fra §§ 1, 1 a og 2, ikke de lokale kravene. Uten forskriftene ville nivået vært lokalt_skjonn (kan-krav i § 14 a andre ledd). Jeg lar nivået stå, men er usikker.",
+   "sikkerhet": "usikker",
+   "uklarhet": "bhg-driftsgodkjenning: Gjelder lokale forskrifter om åpningstid (bhl § 20a) og høyere bemanning (§ 26 andre ledd) godkjenningen etter § 14 a, eller bare driften som kontrolleres ved tilsyn (§ 53)? Måler c2 var usikker. Hvis bare driften: lokalt_skjonn med § 14 a andre ledd."
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "dagens_niva": "lokal_forskrift_pakrevd",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_pakrevd",
+   "hjemmel_lokal_forskrift": "finansieringsforskriften § 1 første ledd",
+   "lokalt_skjonn": "Satsene beregnes ut fra kommunens egne driftsutgifter i kommunale barnehager (bhl § 19a første ledd); kommunen «kan» gi tilleggstilskudd med vilkår (§ 19a fjerde ledd).",
+   "betinget": "Påbudet om lokal satsforskrift gjelder kommuner med kommunale barnehager av samme type; kommuner uten slike gir tilskudd etter nasjonale satser (finansieringsforskriften § 7 og § 17 tredje til femte ledd).",
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Finansieringsforskriften §1/ledd-1",
+     "sitat": "Kommunen gir forskrift om satser for beregning av grunntilskudd etter § 6, § 17 første ledd og § 18 første ledd til private barnehager."
+    },
+    {
+     "type": "korpus",
+     "ref": "Finansieringsforskriften §7/ledd-1",
+     "sitat": "Kommuner som ikke har kommunale ordinære barnehager, skal gi grunntilskudd ut fra følgende satser"
+    },
+    {
+     "type": "bibliotek",
+     "hva": "6 poster, 1 sikker: Samnanger, forskrift om satsar for grunntilskot 2027 (2026-12-10-3128); mulige: Kvam og Skiptvet (satsforskrifter 2027, hjemmel finansieringsforskriften § 1)"
+    }
+   ],
+   "begrunnelse": "Finansieringsforskriften § 1 første ledd pålegger kommunen å gi forskrift om satsene for grunntilskudd, og om ekstra grunntilskudd når utgifter holdes utenfor (andre punktum: «skal kommunen gi forskrift»). Det er påkrevd lokal forskrift som gjelder brukerne (de private barnehagene), og tilskuddssatser er ikke pris i definisjonenes forstand. Nivået er riktig. Påbudet gjelder bare kommuner som har egne kommunale barnehager; andre bruker nasjonale satser (§ 7, § 17 tredje ledd). Det bør stå i «betinget».",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-tilsyn",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "riktig",
+   "niva": "lokal_forskrift_mulig",
+   "hjemmel_lokal_forskrift": "bhl § 20a, bhl § 26 andre ledd",
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §53/ledd-1",
+     "sitat": "Kommunen fører tilsyn med at barnehagene drives i samsvar med denne loven med forskrifter og med rammene som er satt for godkjenningene"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §26/ledd-2",
+     "sitat": "Kommunen kan gi forskrift om krav til høyere bemanning enn det som følger av første punktum."
+    },
+    {
+     "type": "url",
+     "url": "https://www.statsforvalteren.no/trondelag/barnehage-og-opplaring/barnehage/endringer-i-barnehageloven/",
+     "hva": "Statsforvalteren i Trøndelag: kommunen kan gi forskrift om åpningstid og feriestengning; private barnehager kan ha lengre åpningstid."
+    }
+   ],
+   "begrunnelse": "Tilsynsnormen er «loven med forskrifter», og det omfatter kommunens egne forskrifter om åpningstid (§ 20a) og høyere bemanning (§ 26 andre ledd). Barnehageeierne kan derfor møte ulike krav i ulike kommuner. Begge målerne var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-disp-utdanning",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan innvilge dispensasjon» for inntil ett år når stillingen har vært utlyst uten kvalifisert søker (forskrift om pedagogisk bemanning og dispensasjon § 3 første og andre ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager §3/ledd-1",
+     "sitat": "Kommunen kan innvilge dispensasjon fra utdanningskravet for styrer og pedagogisk leder for inntil ett år om gangen"
+    }
+   ],
+   "begrunnelse": "Begunstigende kan-vedtak uten rettskrav (dispensasjon) gir lokalt_skjonn. Forskriften er statlig, og kommunen har ingen egen forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-disp-pedagognorm",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan innvilge dispensasjon» for inntil ett år når «særlige hensyn tilsier det» (forskrift om pedagogisk bemanning og dispensasjon § 2).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om pedagogisk bemanning og dispensasjon i barnehager §2/ledd-1",
+     "sitat": "Kommunen kan innvilge dispensasjon fra § 1 for inntil ett år om gangen dersom særlige hensyn tilsier det"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §25/ledd-2",
+     "sitat": "Departementet kan gi forskrift om pedagogisk bemanning og dispensasjon"
+    }
+   ],
+   "begrunnelse": "Dispensasjon etter en samlet vurdering av «særlige hensyn» er lokalt_skjonn. Bhl § 25 andre ledd gir i dag bare departementet forskriftshjemmel. Korpuset har ingen kommunal hjemmel om pedagogisk bemanning i kraft, så null hjemmel er riktig.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-disp-grunnbemanning",
+   "dagens_niva": "lokal_forskrift_mulig",
+   "vurdering": "endre",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan gi dispensasjon» fra grunnbemanningsnormen for inntil ett år når «særlige hensyn tilsier det» (bhl § 26 tredje ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §26/ledd-3",
+     "sitat": "Kommunen kan gi dispensasjon fra kravet til grunnbemanning i andre ledd første punktum for inntil ett år av gangen når særlige hensyn tilsier det."
+    },
+    {
+     "type": "url",
+     "url": "https://www.oslo.kommune.no/barnehage/kvalitet-i-barnehagen/barnehagemyndighet-i-oslo/dispensasjon-i-barnehager/",
+     "hva": "Oslo kommune: krever «særlige hensyn», konkret vurdering av hver søknad; dispensasjonen gjelder bare den tallfestede minimumsnormen i § 26."
+    },
+    {
+     "type": "bibliotek",
+     "hva": "ingen koblede forskrifter; én «mulig» tjenestebeskrivelse (Nissedal) med hjemmel bhl § 26 tredje ledd, ikke forskrift"
+    }
+   ],
+   "begrunnelse": "Dispensasjonen gjelder bare den nasjonale normen i § 26 andre ledd første punktum, og avgjøres etter en samlet vurdering av «særlige hensyn». Det er et begunstigende kan-vedtak uten rettskrav, altså lokalt_skjonn. Hjemmelen for lokal forskrift om høyere bemanning (andre ledd tredje punktum) gjelder ikke vilkårene for dispensasjonen, og kan ikke dispenseres fra etter tredje ledd. Den løfter derfor ikke nivået for denne tjenesten. Dette samsvarer med bhg-disp-pedagognorm og bhg-disp-utdanning (lokalt_skjonn).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "sos-okonomisk",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen fastsetter stønadsnivået; staten gir bare veiledende retningslinjer (sotjl § 18 fjerde ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §18/ledd-1",
+     "sitat": "De som ikke kan sørge for sitt livsopphold gjennom arbeid eller ved å gjøre gjeldende økonomiske rettigheter, har krav på økonomisk stønad."
+    },
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §18/ledd-4",
+     "sitat": "Departementet kan gi veiledende retningslinjer om stønadsnivået."
+    }
+   ],
+   "begrunnelse": "Retten til stønad er nasjonal, men utmålingen fastsettes av kommunen; de statlige satsene er bare veiledende. Like tilfeller kan lovlig få ulik stønad i ulike kommuner, altså lokalt_skjonn. Loven gir kommunen ingen forskriftshjemmel. Begge målerne var enige. Feltet bør presiseres med paragraf (se forslaget).",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "sos-sarlige",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan» i særlige tilfeller yte økonomisk hjelp selv om vilkårene i § 18 ikke er til stede (sotjl § 19).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §19/ledd-1",
+     "sitat": "Kommunen kan i særlige tilfeller, selv om vilkårene i § 18 ikke er tilstede, yte økonomisk hjelp"
+    }
+   ],
+   "begrunnelse": "Begunstigende kan-vedtak uten rettskrav, altså lokalt_skjonn. Ingen kommunal forskriftshjemmel. Feltet «Fullt skjønn» bør erstattes med en kort tekst med paragraf.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "sos-midlertidig-bolig",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen velger type, standard og varighet av det midlertidige botilbudet innenfor kravet til forsvarlighet (sotjl § 27, jf. § 4).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §27/ledd-1",
+     "sitat": "Kommunen er forpliktet til å finne midlertidig botilbud for dem som ikke klarer det selv."
+    },
+    {
+     "type": "url",
+     "url": "https://www.ks.no/fagomrader/velferd/navsosiale-tjenester/kraftig-okning-i-behovet-for-midlertidig-botilbud/",
+     "hva": "KS (30.06.2025) om økende behov for midlertidig botilbud og at det vurderes endringer i rundskrivet for å lempe kravene til botilbudet (krav fastsatt i rundskriv, ikke lov)."
+    }
+   ],
+   "begrunnelse": "Retten til et midlertidig botilbud er nasjonal. Loven sier ingenting om innhold, og kravet er at tilbudet er forsvarlig (§ 4). Kommunen bestemmer selv type, standard og varighet over denne minstestandarden, og det plasserer tjenesten i lokalt_skjonn etter definisjonene. Ingen kommunal forskriftshjemmel. Grensen mot nasjonalt_lik er likevel tynn: det er rettskrav, og forsvarlighetskravet tolkes nasjonalt.",
+   "sikkerhet": "usikker",
+   "uklarhet": null
+  },
+  {
+   "id": "sos-kvp",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §29/ledd-2",
+     "sitat": "Rett til kvalifiseringsprogram forutsetter at søkeren har gjennomgått en arbeidsevnevurdering"
+    },
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §35/ledd-2",
+     "sitat": "Kvalifiseringsstønaden skal på årsbasis være lik 2,041 ganger folketrygdens grunnbeløp."
+    }
+   ],
+   "begrunnelse": "Rettskrav etter nasjonale vilkår (§ 29) med nasjonalt fastsatt stønad (§ 35) og nasjonale krav til innhold (§ 30, helårig og fulltid). Unntaket for «uforholdsmessig byrdefullt» er en rettslig standard. Forskriftshjemlene ligger hos departementet.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "sos-radgivning",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Sosialtjenesteloven – sotjl §17/ledd-1",
+     "sitat": "Kommunen skal gi opplysning, råd og veiledning som kan bidra til å løse eller forebygge sosiale problemer."
+    }
+   ],
+   "begrunnelse": "Ubetinget plikt uten kommunal forskriftshjemmel eller kan-adgang. Innholdet tilpasses den enkelte etter en faglig vurdering, og det er ikke kommunalt skjønn i definisjonenes forstand.",
+   "sikkerhet": "usikker",
+   "uklarhet": "sos-radgivning: Omfanget av økonomisk rådgivning varierer i praksis mellom NAV-kontorene. Etter loven er det likevel en plikt uten kommunal kan-adgang, og nivået er satt til nasjonalt_lik. Vurder om tilbudet bør regnes som skjønn over en nasjonal minstestandard, slik som sos-midlertidig-bolig."
+  },
+  {
+   "id": "bolig-bistand",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen vurderer hvilken bistand som skal gis (boligsosialloven § 6 andre ledd); tildeling av kommunalt disponert bolig skjer etter kommunens egne kriterier.",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Boligsosialloven §6/ledd-2",
+     "sitat": "Kommunen vurderer hvilken bistand som skal gis. Bistandens art og omfang skal tilpasses den enkeltes behov."
+    },
+    {
+     "type": "korpus",
+     "ref": "Boligsosialloven §6/ledd-3",
+     "sitat": "Kommunen kan også gi praktisk bistand"
+    }
+   ],
+   "begrunnelse": "Plikten til bistand er nasjonal, men loven overlater uttrykkelig til kommunen å vurdere hvilken bistand som skal gis, og tildeling av utleiebolig skjer etter lokale kriterier. Det er lokalt_skjonn. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bolig-startlan",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen «kan gi startlån» etter behovsprøving og kan gi lån i særlige situasjoner selv om vilkårene ikke er oppfylt (forskrift om lån fra Husbanken § 5-2 andre ledd, § 5-4); kommunen velger om den vil ha ordningen.",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Forskrift om lån fra Husbanken §5-2/ledd-2",
+     "sitat": "Kommunen kan gi startlån til personer som ikke får lån eller tilstrekkelig lånebeløp i ordinære kredittinstitusjoner."
+    },
+    {
+     "type": "url",
+     "url": "https://nedlasting.husbanken.no/Filer/7b19.pdf",
+     "hva": "Husbankens veileder om startlån for saksbehandlere i kommunene (oppdatert 19.08.2026)."
+    }
+   ],
+   "begrunnelse": "Begunstigende kan-vedtak uten rettskrav. Forskriften er statlig, og kommunen har ingen egen forskriftshjemmel. Begge målerne var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bolig-tilskudd",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen avgjør om det skal gis tilskudd og hvor stort det skal være, innenfor rammen fra Husbanken og egne prioriteringer (Husbankens veiledere; ingen rettskrav).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "url",
+     "url": "https://www.husbanken.no/kommune/startlaan/kommunale-boligtilskudd/veileder-tilskudd-til-tilpasning/",
+     "hva": "Husbankens rettleiar for tilskot til tilpassing: kommunen har ingen plikt til å gi tilskudd, men må behandle søknaden; den avgjør om og hvor mye, med betydelig skjønn."
+    },
+    {
+     "type": "url",
+     "url": "https://www.husbanken.no/kommune/lan-og-tilskudd/tilskudd-etablering-og-tilpasning-distrikt/",
+     "hva": "Husbanken om tilskudd til etablering og tilpasning i distriktskommuner."
+    }
+   ],
+   "begrunnelse": "Ingen lov- eller forskriftshjemmel; ordningen følger Husbankens retningslinjer. Tilskuddet er et begunstigende vedtak uten rettskrav, og kommunen avgjør om og hvor mye etter egne prioriteringer. Det er lokalt_skjonn. Begge målerne var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "krisesenter",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Krisesenterlova §2/ledd-2",
+     "sitat": "Tilbodet skal omfatte følgjande"
+    },
+    {
+     "type": "korpus",
+     "ref": "Krisesenterlova §2/ledd-4",
+     "sitat": "Enkeltpersonar kan vende seg direkte til krisesentertilbodet som nemnt i andre ledd, utan tilvising eller timeavtale."
+    }
+   ],
+   "begrunnelse": "Innholdet er bundet nasjonalt (gratis, heilårs, heildøgns butilbod, dagtilbod, telefon, oppfølging), og brukerne har direkte tilgang. Forskriftshjemmelen ligger hos departementet (§ 2 sjuende ledd). Begge målerne var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bv-undersokelse",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnevernsloven – bvl §2-2/ledd-1",
+     "sitat": "Dersom det er rimelig grunn til å anta at det foreligger forhold som kan gi grunnlag for å iverksette tiltak ... skal barnevernstjenesten undersøke forholdet."
+    }
+   ],
+   "begrunnelse": "Plikter med nasjonale frister og terskler (§ 2-1 én uke, § 2-2 tre måneder, «rimelig grunn til å anta»). Faglige vurderinger er rettsanvendelse, og det finnes ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bv-hjelpetiltak",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnevernsloven – bvl §3-1/ledd-1",
+     "sitat": "Barnevernstjenesten skal tilby og iverksette hjelpetiltak for barnet og foreldrene når barnet har et særlig behov for hjelp"
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnevernsloven – bvl §3-1/ledd-2",
+     "sitat": "Departementet kan i forskrift fastsette hvilke krav til kvalitet som skal stilles til hjelpetiltak."
+    }
+   ],
+   "begrunnelse": "Når vilkåret om «særlig behov» er oppfylt, «skal» tjenesten tilby og iverksette hjelpetiltak. Det er et rettskrav på nasjonale vilkår, og tiltaket skal være «egnet» (rettslig standard). Valget av tiltak er en individuell faglig vurdering, ikke en kommunal prioritering, og kvalitetskravene gis av departementet. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bv-fosterhjem",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnevernsloven – bvl §9-5/ledd-1",
+     "sitat": "har ansvar for å velge et fosterhjem som er egnet til å ivareta det enkelte barns behov, og skal godkjenne fosterhjemmet."
+    },
+    {
+     "type": "korpus",
+     "ref": "Barnevernsloven – bvl §9-10/ledd-1",
+     "sitat": "Kommunen skal føre tilsyn med hvert enkelt barn i fosterhjemmet fra barnet har flyttet inn og frem til barnet fyller 18 år."
+    }
+   ],
+   "begrunnelse": "Godkjenning, oppfølging og tilsyn er plikter etter nasjonale vilkår (fosterhjemsforskriften). Støttehjem «kan» tilbys (§ 9-6 første ledd), men det er en sidedel av tjenesten. Ingen kommunal forskriftshjemmel. Begge målerne var enige.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bv-ettervern",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnevernsloven – bvl §3-6/ledd-1",
+     "sitat": "Tiltak som er iverksatt før en ungdom har fylt 18 år, skal videreføres eller erstattes av andre tiltak når ungdommen samtykker"
+    }
+   ],
+   "begrunnelse": "Ungdom med tiltak før fylte 18 har krav på videreføring eller erstatning når de samtykker og har behov, fram til 25 år (§ 3-6 tredje ledd). Det er et rettskrav på nasjonale vilkår uten kommunal forskriftshjemmel. «Kan iverksettes» etter en periode uten tiltak (første ledd andre punktum) utvider retten og gir ikke kommunen fritt skjønn.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "int-intro",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Integreringsloven §8/ledd-1",
+     "sitat": "har rett og plikt til å delta i introduksjonsprogram"
+    },
+    {
+     "type": "korpus",
+     "ref": "Integreringsloven §13/ledd-3",
+     "sitat": "Introduksjonsprogrammet skal være helårig og på fulltid og vare i inntil tolv måneder. Programmet kan ikke forlenges."
+    },
+    {
+     "type": "korpus",
+     "ref": "Integreringsloven §8/ledd-3",
+     "sitat": "Kommunen kan tilby introduksjonsprogram til innvandrere med oppholdstillatelse etter utlendingsloven kapittel 6 som er familiemedlemmer"
+    }
+   ],
+   "begrunnelse": "For målgruppen i masteren (rett og plikt etter § 8 første og andre ledd) er programmet et rettskrav med nasjonale rammer: oppstart innen tre måneder (§ 12), varighet og at programmet ikke kan forlenges (§ 13), og stønad (§ 19). Det er nasjonalt_lik. § 8 tredje ledd gir kommunen en kan-adgang overfor andre grupper, men de er utenfor målgruppen slik den er formulert.",
+   "sikkerhet": "sikker",
+   "uklarhet": "int-intro: Etter integreringsloven § 8 tredje ledd «kan» kommunen tilby introduksjonsprogram til familiemedlemmer utenom § 9 første ledd bokstav f, til innvandrere over 55 år og til personer som er bosatt uten avtale. Det er et begunstigende kan-vedtak uten rettskrav. Hvis masteren skal dekke disse gruppene, blir nivået lokalt_skjonn."
+  },
+  {
+   "id": "int-norsk",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Integreringsloven §26/ledd-1",
+     "sitat": "har rett og plikt til å delta i opplæring i norsk og samfunnskunnskap."
+    },
+    {
+     "type": "korpus",
+     "ref": "Integreringsloven §30/ledd-1",
+     "sitat": "Kommunen skal treffe vedtak om og sørge for opplæring i norsk og samfunnskunnskap til personer som omfattes av § 26 første og tredje ledd"
+    },
+    {
+     "type": "korpus",
+     "ref": "Integreringsloven §26/ledd-7",
+     "sitat": "Kommunen kan tilby opplæring i norsk og samfunnskunnskap til andre enn personer nevnt i denne bestemmelsen."
+    }
+   ],
+   "begrunnelse": "For målgruppen med rett eller plikt er opplæringen et rettskrav med nasjonale frister (§ 30 tredje ledd), og innholdet fastsettes av departementet (§ 30 sjette ledd). Det er nasjonalt_lik. Betaling (§ 30 fjerde ledd) er pris. § 26 sjuende ledd gir en kan-adgang overfor personer utenfor målgruppen.",
+   "sikkerhet": "sikker",
+   "uklarhet": "int-norsk: Etter integreringsloven § 26 sjuende ledd «kan» kommunen tilby opplæring til andre enn rett- og pliktgruppen, for eksempel arbeidsinnvandrere, mot betaling (§ 30 fjerde ledd). Hvis masteren skal dekke dem, blir nivået lokalt_skjonn."
+  },
+  {
+   "id": "int-fritak",
+   "dagens_niva": "lokalt_skjonn",
+   "vurdering": "riktig",
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Fritak «kan» gis når særlige helsemessige eller andre tungtveiende årsaker hindrer deltakelse (integreringsloven § 29 andre ledd); kommunen «kan beslutte» at fritaket også gir bortfall av retten (integreringsforskriften § 23 tredje ledd, § 24 andre ledd).",
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Integreringsloven §29/ledd-2",
+     "sitat": "Det kan gis fritak dersom det foreligger særlige helsemessige eller andre tungtveiende årsaker som hindrer deltagelse i opplæringen."
+    },
+    {
+     "type": "korpus",
+     "ref": "Integreringsforskriften §23/ledd-1",
+     "sitat": "Fritak fra plikten til å delta i opplæring i norsk gis etter søknad hvis den enkelte kan dokumentere et av følgende"
+    }
+   ],
+   "begrunnelse": "Fritak på grunn av dokumenterte kunnskaper er et rettskrav («gis», forskriften § 23 og § 24), mens fritak av helsemessige eller andre tungtveiende årsaker er et begunstigende kan-vedtak med en samlet vurdering (§ 29 andre ledd). Det sterkeste nivået som gjelder brukerne er lokalt_skjonn. Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bhg-ask",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnehageloven – bhl §39/ledd-1",
+     "sitat": "skal få bruke egnede kommunikasjonsformer og nødvendige kommunikasjonsmidler i barnehagen."
+    }
+   ],
+   "begrunnelse": "Retten følger direkte av loven, og opplæringen inngår i den nasjonale retten til spesialpedagogisk hjelp (§ 39 andre ledd, § 31). Ingen kommunal forskriftshjemmel eller kan-adgang.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  },
+  {
+   "id": "bv-akutt",
+   "dagens_niva": "nasjonalt_lik",
+   "vurdering": "riktig",
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "betinget": null,
+   "kilder": [
+    {
+     "type": "korpus",
+     "ref": "Barnevernsloven – bvl §4-2/ledd-1",
+     "sitat": "kan treffe akuttvedtak om omsorgsovertakelse dersom det er fare for at barnet blir vesentlig skadelidende dersom vedtaket ikke gjennomføres straks."
+    }
+   ],
+   "begrunnelse": "Akuttvedtak er inngrep som kan treffes når nasjonale vilkår er oppfylt. «Kan» verner den det gjelder og gjør ikke tjenesten til skjønn (definisjonene). Vedtak om akutte hjelpetiltak er en plikt («skal straks vedta», § 4-1). Ingen kommunal forskriftshjemmel.",
+   "sikkerhet": "sikker",
+   "uklarhet": null
+  }
+ ]
+}
