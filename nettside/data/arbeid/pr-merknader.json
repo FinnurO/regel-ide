@@ -517,6 +517,48 @@
      "n": 60
     }
    ]
+  },
+  {
+   "nr": 614,
+   "med": true,
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #610–#613.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
+  {
+   "nr": 615,
+   "med": true,
+   "kategori": "data og metode",
+   "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+   "sammendrag": "Fylkeskommunenes skjemakobling holder nå terskelen etter en ny, uavhengig måling, og 425 skjema er koblet til tjenestene i 11 fylkeskommuner. Tjenester som var rettet etter tidligere målinger, er kontrollert av to nye juristagenter. Det som ble bekreftet, står nå som sikkert. Det som ble funnet feil, er rettet og står som usikkert til det er målt på nytt.",
+   "presisjon": [
+    {
+     "hva": "Fylkeskommunenes skjemakobling (før: 54 av 60)",
+     "riktige": 58,
+     "n": 60
+    }
+   ]
+  },
+  {
+   "nr": 616,
+   "med": true,
+   "kategori": "data og metode",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Feilkoblinger i biblioteket over lokale regler er rettet som 27 mønstre, for eksempel vinterforskrifter, skolereglar og SFO-priser. De sikre lokale reglene holder terskelen. Alle koblede lokale regler sett under ett gjør det ikke, og de står fortsatt som mulige. Poster med personnavn i tittelen publiseres ikke.",
+   "presisjon": [
+    {
+     "hva": "Lokale regler merket sikre",
+     "riktige": 56,
+     "n": 60
+    },
+    {
+     "hva": "Alle koblede lokale regler (under terskelen)",
+     "riktige": 42,
+     "n": 60
+    }
+   ]
   }
  ]
 }

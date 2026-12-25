@@ -2,7 +2,7 @@
  "_kilde": "Håndskrevet. Spørsmålene til prosjekteieren som ikke er besvart per oppdatert-datoen, omskrevet så en utenforstående kan forstå dem. Interne id-er er holdt igjen. Besvarte spørsmål flyttes til beslutninger.json.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
  "_vedlikehold": "Når et spørsmål er besvart: fjern det her og legg svaret inn som en beslutning i beslutninger.json. Kjør nettside/tools/eksporter-arbeidslogg.py etterpå.",
- "oppdatert": "2026-12-25",
+ "oppdatert": "2026-12-26",
  "sporsmal": [
   {
    "id": "s-avvisninger",
@@ -102,6 +102,16 @@
    "sporsmal": "Skal gratis kjernetid stå som «kan ha lokal forskrift» eller som «lik i hele landet»?",
    "pr": [
     613
+   ]
+  },
+  {
+   "id": "s-lovdata-datasett",
+   "tema": "Rettskildene",
+   "tittel": "Kan Lovdatas åpne datasett hentes på nytt?",
+   "bakgrunn": "Forurensningsforskriften og fem andre sentrale forskrifter mangler i korpuset. Importen stoppet på et punkt med en struktur parseren ikke kjenner, og stoppet heller enn å gjette. For å rette parseren trengs den opprinnelige teksten fra Lovdatas åpne datasett for sentrale forskrifter (NLOD 2.0), men arkivet ble aldri lagret. Uten forskriften har mange av statsforvalternes skjema og noen tjenester usikker hjemmel.",
+   "sporsmal": "Kan datasettet lastes ned igjen fra Lovdatas åpne API, eller skal domenet holdes helt utenfor?",
+   "pr": [
+    609
    ]
   }
  ]
