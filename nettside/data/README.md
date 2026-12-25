@@ -118,6 +118,17 @@ Lisens NLOD 2.0. Eksporteres med `python nettside/tools/eksporter-kommunetjenest
 | `kommunetjenester/oversikt.json` | `eksporter-kommunetjenester.py` | Masterne (formål, resultat, målgruppe, hjemmel med ELI per paragraf, myndighetskilde, variasjonsnivå med hjemmel for lokal forskrift og lokalt skjønn, lokal pris, vakter, måling per dimensjon, ytre lister, dekning), tilleggstypene med antall kommuner, kandidatene som er tatt ut, uklarhetene, tellerne, de ytre listene («ca. 200») og kommunene (kommunenummer, navn, orgnr, antall skjema og mulige lokale regler, fil). |
 | `kommunetjenester/kommuner/<kommunenummer>.json` | samme | Kommunens skjema per master og tilleggstype (navn og lenke), og de mulige lokale reglene fra kommunens egne nettsider: bare tittel, kildetype, tjenesteområde, hjemmel, dato, kilde-URL og masterne de er koblet til. Teksten i reglene publiseres ikke, og gyldigheten er ikke kontrollert. |
 
+**Fylkeskommunenes og statsforvalternes tjenester** (`gruppetjenester/`, byggesaken 2026-12-25, docs/42) er komplett for begge gruppene.
+Lisens NLOD 2.0. Eksporteres med `python nettside/tools/eksporter-gruppetjenester.py`, som bare leser filer i repoet: fasitfilene
+`data/fasit/tjenester/fylkeskommune-mastere.json` og `statsforvalter-mastere.json`, skjemaene i `fsm-mastere/skjema-<nivå>.json` (tildelt med
+samme regler som importen, `tildeling.py`), målingen i `fsm-mastere/maling.json` og eiernes navn og orgnr fra `data/fasit/skjema/rapport/`.
+Ingen database, ingen API. `<nivå>` er `fylkeskommune` eller `statsforvalter`. Formatet er stabilt for andre prosjekter.
+
+| Fil | Kilde | Innhold |
+|---|---|---|
+| `gruppetjenester/<nivå>/oversikt.json` | `eksporter-gruppetjenester.py` | `gruppe`, `maling` (hjemmel, nivå, formål og resultat, skjemakobling, med runde og `over_terskel`), `skjemakobling_per_gruppe`, `presisjonsregel`, `teller`, `mastere` (som `kommunetjenester/` pluss `malgruppe_teller` = `innbyggere_virksomheter` eller `kommuner`, `sentralisert` med embetene og kilden, `hjemmel_usikker`, `uklarhet` og dekningen `enheter_med_skjema`/`skjema`), `tilleggstyper`, `klager` (statsforvalteren som klageinstans: hjemmel, førsteinstansens mastere og antall skjema), `ikke_mastere`, `uklarheter`, `ytre_lister` og `enheter` (orgnr, navn, `i_gruppen`, antall skjema, sentraliserte oppgaver, fil). |
+| `gruppetjenester/<nivå>/enheter/<orgnr>.json` | samme | Enhetens skjema per master, tilleggstype og klage (navn og lenke), `sentraliserte_oppgaver` (master-id-ene som er lagt til embetet) og `publisert_uten_oppgaven` (skjema hos et embete en sentralisert oppgave ikke er lagt til; de gir ingen instans, avgjørelse 6). |
+
 ## Slik legger du til en ny detaljfil
 
 1. Finn id-en til entiteten du vil legge til (fra den relevante katalogfilen, eller
