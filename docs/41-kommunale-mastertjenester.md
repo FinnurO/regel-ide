@@ -288,6 +288,12 @@ kommersielle prislister og gebyrer havnet ofte på feil tjeneste. Prosjekteieren
 
 Sikre poster og avvik (231 og 237, 138 kommuner) er uendret. Nettsiden har 5 034 lokale regler (før 6 209 med IKS).
 
+**Kjøringen i testkopien** (`regelide_test`, pg_dump av den delte basen 2026-12-25 kl. 14.17, API på 5393 uten KI;
+`kommune-mastere/kjoring-testkopi/oslo-iks-kilde/`): avvikskallet som tørrkjøring 2 049 poster, 0 nye, 0 oppdaterte, 2 049 uendrede og 616
+historiske; skriving likt; kontrollkjøringen 2 049 uendrede og 0 historiske, ingen hull. I basen etterpå: 2 049 gjeldende og 1 121 historiske
+avvik fra kilden (616 fra IKS). Av 9 641 kommuneinstanser har 338 verken gjeldende avvik eller skjema (116 før), så 222 instanser hadde bare
+IKS-avvik. De står igjen; importen sletter ikke.
+
 ## 7. Presisjonen
 
 To juristagenter per utvalg, uten tilgang til juristrundens filer. Riktig = begge sier riktig; usikker teller som feil. Utvalgene og
@@ -365,8 +371,9 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - Fritak fra opplæringsplikten (`skole-fritak-opplaering`) består ikke test 1 i målingen, men er beholdt etter avgjørelse 8.
 - Begge måleagentene sa at dispensasjon fra grunnbemanningen i barnehage ikke har hjemmel.
 - Gravplassmyndigheten er normalt kirkelig fellesråd; gravskjemaene er ikke koblet.
-- [Ny, prosjekteierens avgjørelse 2026-12-25] Instanser som bare hadde IKS-avvik, blir stående uten gjeldende avvik etter importen. De slettes
-  ikke (importen sletter aldri), og visningen viser dem som instans uten avvik.
+- [Ny, prosjekteierens avgjørelse 2026-12-25] 222 instanser hadde bare IKS-avvik og blir stående uten gjeldende avvik og uten skjema etter
+  importen (i alt 338 med de 116 fra før). De slettes ikke (importen sletter aldri), og visningen viser dem som instans uten avvik. Om de
+  skal trekkes, er ikke avgjort.
 - [ENDRET, lokale regler runde 2 2026-12-25] Lokale regler: Bærum har bare IKS-poster (botvern), IKS organisert som AS er ikke med,
   reglene fra IKS og hjemmelen lest fra dokumentet holder ikke terskelen, og gyldigheten er ikke kontrollert. Skrapeagentens domeneliste
   har valer.kommune.no på Våler i Innlandet; juristen fant at det er Våler i Østfold, og postene tas ut på domenet. Om en renovasjons- eller

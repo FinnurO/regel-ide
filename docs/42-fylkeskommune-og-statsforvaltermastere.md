@@ -116,7 +116,9 @@ kontroll). Kjørt i testkopien `regelide_test` 2026-12-25 (API på 5391), med ta
 9. [Ny, prosjekteierens avgjørelse 2026-12-25, Oslo i fylkeskommunene] Ingen migrasjon og ingen nye mastere. `POST /api/gruppetjenester/fylkeskommune/instanser`
    som tørrkjøring: ventet 0 nye forslag og 0 utenfor gruppen, fordi kilden ikke har skjema fra Oslo kommune. Skriv bare hvis tørrkjøringen
    viser noe nytt. Kontroll: `GET /api/kommunetjenester/mastere/{id}/dekning` for en fylkeskommunemaster gir `kommunerIAlt` 15, og
-   `GET /api/kommunetjenester/kommuner/{Oslo kommune}?gruppe=fylkeskommune` gir gruppen `fylkeskommune`.
+   `GET /api/kommunetjenester/kommuner/{Oslo kommune}?gruppe=fylkeskommune` gir gruppen `fylkeskommune`. Kjørt i testkopien 2026-12-25
+   (API på 5393, `kommune-mastere/kjoring-testkopi/oslo-iks-kilde/`): fylkeskommunene 646 skjema, 443 tildelt, 0 utenfor, 0 nye forslag,
+   447 finnes; statsforvalterne 0 nye forslag, 293 finnes; dekningen 15; Oslo kommune med gruppene `kommune` og `fylkeskommune`.
 
 ## 6. Skjemakoblingen
 
