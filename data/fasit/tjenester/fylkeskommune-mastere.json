@@ -735,7 +735,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": null,
+   "uklarhet_rettingsrunden": "Måling 5 (I1 og I2 einige): «Overgangsskjema om behov for tilrettelegging» (Finnmark) overfører informasjon frå grunnskolen om elevar med ulike behov (oppll. § 9-5), og er ikkje søknad etter §§ 11-4 og 11-5. Ikkje retta før neste runde.",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -1895,7 +1895,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": null,
+   "uklarhet_rettingsrunden": "Måling 5 (I1 og I2 einige): skjemaet «Samarbeidsavtale som Læreplassgarantist» (Nordland) er ein frivillig avtale om læreplassar, ikkje søknad om godkjenning som lærebedrift (oppll. § 7-5); det høyrer heller til rekruttering av lærebedrifter (§ 7-7). Ikkje retta før neste runde; ingen master passar i dag.",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "etikett": "lik i hele landet",
@@ -4725,7 +4725,7 @@
    ],
    "hjemler_uloste": [],
    "hjemmel_usikker": false,
-   "uklarhet_rettingsrunden": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast. Pliktarten står som plikt; skjønnet taler for kompetanse (avgjørelse 3). Uklarheten om plikt eller kompetanse er avgjort for lokalitetsklareringa (kompetanse etter avgjerd 3); forarbeida er ikkje i korpuset.",
+   "uklarhet_rettingsrunden": "Pliktarten er kompetanse etter kontrollmåling 5: begge juristagentene sa at § 8-3 og akvakulturloven § 6 («kan … dersom») og arealavveginga i § 16 gir fritt skjønn utan rettskrav (Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518). Forarbeida er ikkje i korpuset.",
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "etikett": "regionalt skjønn",
@@ -5825,8 +5825,18 @@
    "kilde": "rettingsrunden"
   },
   {
+   "tema": "Fysisk tilrettelegging, hjelpemiddel og personleg assistanse i vidaregåande opplæring (fk:vgo-tilrettelegging)",
+   "tekst": "Måling 5 (I1 og I2 einige): «Overgangsskjema om behov for tilrettelegging» (Finnmark) overfører informasjon frå grunnskolen om elevar med ulike behov (oppll. § 9-5), og er ikkje søknad etter §§ 11-4 og 11-5. Ikkje retta før neste runde.",
+   "kilde": "rettingsrunden"
+  },
+  {
    "tema": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod) (fk:vgo-overgang)",
    "tekst": "§ 9-7 (tilbod om meir grunnskoleopplæring, «kan») manglar no som eigen kompetanse-master for fylkeskommunen. Lova seier ikkje noko om omfang eller innhald i tilbodet; ein kan hevde at utforminga gir reelt skjønn. Vurdert som nasjonalt_lik fordi plikta og målgruppa er bundne.",
+   "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor) (fk:laerebedrift)",
+   "tekst": "Måling 5 (I1 og I2 einige): skjemaet «Samarbeidsavtale som Læreplassgarantist» (Nordland) er ein frivillig avtale om læreplassar, ikkje søknad om godkjenning som lærebedrift (oppll. § 7-5); det høyrer heller til rekruttering av lærebedrifter (§ 7-7). Ikkje retta før neste runde; ingen master passar i dag.",
    "kilde": "rettingsrunden"
   },
   {
@@ -5876,7 +5886,7 @@
   },
   {
    "tema": "Klarering av lokalitet for akvakultur (fk:akvakultur-lokalitet)",
-   "tekst": "§ 8-3 og akvakulturloven § 6 seier «kan … dersom», og vilkåret om arealavveging (§ 16) gir skjønn. Plikt er halde fordi fylkeskommunen skal behandle søknaden, men pliktart kan diskuterast. Pliktarten står som plikt; skjønnet taler for kompetanse (avgjørelse 3). Uklarheten om plikt eller kompetanse er avgjort for lokalitetsklareringa (kompetanse etter avgjerd 3); forarbeida er ikkje i korpuset.",
+   "tekst": "Pliktarten er kompetanse etter kontrollmåling 5: begge juristagentene sa at § 8-3 og akvakulturloven § 6 («kan … dersom») og arealavveginga i § 16 gir fritt skjønn utan rettskrav (Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518). Forarbeida er ikkje i korpuset.",
    "kilde": "rettingsrunden"
   },
   {

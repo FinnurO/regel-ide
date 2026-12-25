@@ -283,7 +283,9 @@ public class KommunemasterTests(EmbeddedPostgresFixture fixture)
         Assert.True(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "kommunemaster-skjemakobling").Ok);
         // [Ny, oppfølgingen av #607 2026-12-25] Nedre grense regnes eksakt: 54/60 gir 0,7985 (lagret som 0,80) og er under; 57/60 (0,863) er over.
         Assert.True(KommunemasterTjeneste.WilsonNedre(54, 60) is > 0.798 and < 0.8);
-        Assert.False(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "fylkeskommunemaster-skjemakobling").Ok);
+        // [ENDRET, måling 5 2026-12-26] Fylkeskommunenes skjemakobling er målt på nytt (58/60, nedre grense 0,886) og er nå over.
+        Assert.True(KommunemasterTjeneste.WilsonNedre(58, 60) > 0.88);
+        Assert.True(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "fylkeskommunemaster-skjemakobling").Ok);
         Assert.True(KommunemasterTjeneste.Presisjonsporten(Presisjonsregister.Standard, "statsforvaltermaster-skjemakobling").Ok);
         Assert.Equal("egne_vilkar", KommunemasterTjeneste.NormaliserType("egne_vilkår"));
         Assert.Null(KommunemasterTjeneste.NormaliserType("noe annet"));

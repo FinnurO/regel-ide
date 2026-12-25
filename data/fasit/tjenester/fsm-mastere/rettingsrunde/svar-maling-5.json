@@ -103,7 +103,8 @@
     ]
    },
    "begrunnelse": "Kontrollmåling 5 (J1 og J2 einige): paragrafane er rette, men pliktarten er kompetanse. Akvakulturloven § 6 første ledd og laksetildelingsforskriften § 8-3 seier «kan ... dersom», og § 16 krev ei skjønnsmessig avveging; søkjaren har ikkje rettskrav (J2: Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518 (2019), https://www.sjorettsfondet.no/asset/journal/2019/518/Marius-518.pdf). Same pliktart som fk:akvakultur. J2 la til andre arter-forskriften § 4 tredje ledd.",
-   "uklarhet": "Uklarheten om plikt eller kompetanse er avgjort for lokalitetsklareringa (kompetanse etter avgjerd 3); forarbeida er ikkje i korpuset."
+   "uklarhet": "Pliktarten er kompetanse etter kontrollmåling 5: begge juristagentene sa at § 8-3 og akvakulturloven § 6 («kan … dersom») og arealavveginga i § 16 gir fritt skjønn utan rettskrav (Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518). Forarbeida er ikkje i korpuset.",
+   "uklarhet_erstatter": true
   },
   {
    "id": "sf:privat-gravsted",
@@ -177,6 +178,18 @@
    },
    "begrunnelse": "Kontrollmåling 5 (J1 og J2 einige): hjemmelen mangla naturmangfoldloven § 34 fjerde ledd andre punktum; motorferdsel blir i hovudsak avgjord etter dei særskilde løyvereglane i verneforskrifta, og § 48 skal berre unntaksvis brukast (Miljødirektoratets rundskriv M-106-2014, https://www.miljodirektoratet.no/globalassets/publikasjoner/m106/m106.pdf). J1: forskrift 1983 nr. 1385 kap. II er utan tekst i korpuset, så nodane er tekne ut. Nivå og formål var rette (begge). Hjemmelen er framleis usikker fordi verneforskriftene ikkje er i korpuset.",
    "uklarhet": null
+  },
+  {
+   "id": "fk:laerebedrift",
+   "endringer": {},
+   "begrunnelse": "",
+   "uklarhet": "Måling 5 (I1 og I2 einige): skjemaet «Samarbeidsavtale som Læreplassgarantist» (Nordland) er ein frivillig avtale om læreplassar, ikkje søknad om godkjenning som lærebedrift (oppll. § 7-5); det høyrer heller til rekruttering av lærebedrifter (§ 7-7). Ikkje retta før neste runde; ingen master passar i dag."
+  },
+  {
+   "id": "fk:vgo-tilrettelegging",
+   "endringer": {},
+   "begrunnelse": "",
+   "uklarhet": "Måling 5 (I1 og I2 einige): «Overgangsskjema om behov for tilrettelegging» (Finnmark) overfører informasjon frå grunnskolen om elevar med ulike behov (oppll. § 9-5), og er ikkje søknad etter §§ 11-4 og 11-5. Ikkje retta før neste runde."
   }
  ]
 }

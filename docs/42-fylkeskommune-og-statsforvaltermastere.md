@@ -36,7 +36,7 @@ Der juristagenten er uenig i en avgjørelse ut fra lovteksten, står det på ukl
 
 | Fil | Innhold |
 |---|---|
-| `data/fasit/tjenester/fylkeskommune-mastere.json` | 34 lovpålagte (alle mot innbyggere og virksomheter), 20 kompetanser, 11 tilleggstyper, 7 kandidater tatt ut, 1 flyttet (`flyttede`: `fk:veg-skilt` til Statens vegvesen, §9). 0 usikre hjemler. |
+| `data/fasit/tjenester/fylkeskommune-mastere.json` | 33 lovpålagte (alle mot innbyggere og virksomheter), 21 kompetanser [ENDRET, måling 5 2026-12-26: `fk:akvakultur-lokalitet` er kompetanse], 11 tilleggstyper, 7 kandidater tatt ut, 1 flyttet (`flyttede`: `fk:veg-skilt` til Statens vegvesen, §9). 0 usikre hjemler. |
 | `data/fasit/tjenester/statsforvalter-mastere.json` | 30 lovpålagte (23 mot innbyggere og virksomheter, 7 mot kommunene), 26 kompetanser (2 mot kommunene), 2 tilleggstyper, 21 klager som handling, 4 tatt ut, 12 sentraliserte. 3 usikre hjemler (§9). |
 | `data/fasit/tjenester/skiltforskriften.json` | [Ny, oppfølgingen av #607 2026-12-25] Statens vegvesens tjeneste for serviceskilt (tidligere `fk:veg-skilt`), importert med tjenestefasit-importen som en instans eid av Statens vegvesen. |
 | `data/fasit/tjenester/fsm-mastere/skjema-<nivå>.json` | Skjemaene i kilden (646 og 440) med eier og klynge. |
@@ -56,7 +56,8 @@ fasiten kan genereres før dokumentet er importert. Generatoren trenger `forarbe
 tildelingen er lik i C# og Python (`kommune-mastere/tildeling.py`).
 
 **Variasjonsnivå:** samme fire verdier som for kommunene, men i visningene heter de «Lik i hele landet», «Regionalt skjønn», «Kan ha regional
-forskrift» og «Skal ha regional forskrift». FK: 27 lik, 15 skjønn, 10 mulig, 2 påkrevd. SF: 29 lik, 24 skjønn, 2 mulig, 1 påkrevd.
+forskrift» og «Skal ha regional forskrift». [ENDRET, måling 5 2026-12-26] FK: 26 lik, 15 skjønn, 11 mulig, 2 påkrevd (skoleskyss er «mulig»). SF: 30 lik,
+23 skjønn, 2 mulig, 1 påkrevd (privat gravsted er «lik», fordi oppgaven er lagt til ett embete).
 
 **Oslo kommune** [ENDRET, prosjekteierens avgjørelse 2026-12-25, avgjørelse 8] har fylkeskommunale oppgaver, men står med forvaltningsnivået
 `kommune` i registeret, og det er ikke endret. Oslo er i stedet et **ekstra gruppemedlem** på organisasjonsnummeret (958935420): gruppen
@@ -100,6 +101,8 @@ forskrift» og «Skal ha regional forskrift». FK: 27 lik, 15 skjønn, 10 mulig,
 
 - [ENDRET, oppfølgingen av #607 2026-12-25] `Presisjonsporten` regner nedre Wilson-grense eksakt av riktige og n. Registeret lagrer to
   desimaler, og 54/60 (eksakt 0,7985) står der som 0,80; uten endringen ville porten ha sluppet fylkeskommunenes skjemakobling gjennom.
+  [ENDRET, måling 5 2026-12-26] Etter måling 5 (58/60, eksakt 0,886) slipper porten fylkeskommunenes skjemakobling gjennom, og
+  `/instanser` lager koblinger for begge gruppene.
 
 ## 5. Endepunktene og kallrekkefølgen
 
@@ -160,6 +163,22 @@ kontroll). Kjørt i testkopien `regelide_test` 2026-12-25 (API på 5391), med ta
        en annen virksomhet i basen enn i rapporten (hull, instansen er lagt på aktøren i rapporten); kontroll 158 instanser og 296 koblinger finnes.
     8. Nettsiden: `python nettside/tools/eksporter-gruppetjenester.py`.
 
+11. [Ny, måling 5 2026-12-26] **Måling 5 og rettingene etter kontrollmålingen.** Ingen migrasjon og ingen ny kantfil. Kjørt i en ny testkopi
+    `regelide_test` 2026-12-26 (pg_dump av den delte basen, API på 5395, uten KI), slettet etterpå med `DROP DATABASE … WITH (FORCE)`. Svarene
+    ligger i `fsm-mastere/kjoring-testkopi/maling-5/`. Hvert kall som tørrkjøring, skriving og kontroll:
+    1. `POST /api/kommunetjenester/mastere`: 6 oppdatert, 207 uendret (333 regelverksreferanser); kontroll 213 uendret. De seks er
+       kommunemasterne i kontrollmålingen (docs/41 §7).
+    2. `POST /api/gruppetjenester/fylkeskommune/mastere`: 2 oppdatert (`fk:skoleskyss`, `fk:akvakultur-lokalitet`), 63 uendret (33 lovpålagte,
+       21 kompetanser, 11 tilleggstyper, 190 regelverksreferanser); kontroll 65 uendret.
+    3. `POST /api/gruppetjenester/statsforvalter/mastere`: 5 oppdatert, 53 uendret (192 regelverksreferanser); klageinstans 0 nye, 56 fantes;
+       sentraliserte 0 nye, 15 fantes; kontroll 58 uendret.
+    4. `POST /api/gruppetjenester/fylkeskommune/instanser`: modus **kobling** (58/60, nedre grense 0,886), 646 skjema, 421 tildelt, 198 nye
+       instanser hos 11 fylkeskommuner, 425 nye koblinger og 425 forslag erstattet av koblingene; kontroll 198 eksisterende instanser, 425
+       koblinger finnes, 0 nye.
+    5. `POST /api/gruppetjenester/statsforvalter/instanser` (bare tørrkjøring): modus kobling, 0 nye instanser og 0 nye koblinger, 296
+       koblinger finnes. Trenger ikke skrives.
+    6. Nettsiden: `python nettside/tools/eksporter-gruppetjenester.py` og `python nettside/tools/eksporter-kommunetjenester.py`.
+
 ## 6. Skjemakoblingen
 
 Tildelingen er den samme som for kommunene (`tildeling.py` og `KommunemasterTjeneste.Tildel`), med skjemareglene i fasitfilene. En klynge
@@ -172,14 +191,14 @@ To juristagenter per mål, uavhengige, uten tilgang til hverandres svar eller re
 feil. Terskel 0,9 og nedre grense (Wilson 95 %) 0,8. Utvalgene er felles for begge gruppene: 60 av de 110 masterne og 60 av de tildelte
 skjemaene. Frøene er faste tall, ikke datoer (`presisjon/lag_utvalg.py`). Agentene leste korpuset med `presisjon/les.py` (bare SELECT).
 
-| Mål | Måling 1 (frø 734211 / 518377) | Måling 2 (902157 / 376640) | Måling 3 (418093 / 660251) | Måling 4 (frø 583921) |
-|---|---|---|---|---|
-| Hjemmel og pliktart | 34/60 | **58/60, 0,97 (0,89–0,99), sikker** | ikke målt | kontroll 10/12 |
-| Formål, resultat og målgruppe | 32/60 | **57/60, 0,95 (0,86–0,98), sikker** | ikke målt | kontroll 11/11 |
-| Variasjonsnivå | 40/60 | 52/60, 0,87 (0,76–0,93) | **55/60, 0,92 (0,82–0,96), sikker** | kontroll 8/11 |
-| Skjema til master (felles) | 44/60 av 808 | 54/60 av 766, 0,90 (0,80–0,95) | 54/60 av 735, 0,90 (0,799–0,953), under nedre grense | 111/120 (60 per gruppe) |
-| Skjema, fylkeskommunene | 36/41 (del) | | | **54/60 av 428, 0,90 (0,7985–0,95), under nedre grense** |
-| Skjema, statsforvalterne | 18/19 (del) | | | **57/60 av 280, 0,95 (0,863–0,98), sikker** |
+| Mål | Måling 1 (frø 734211 / 518377) | Måling 2 (902157 / 376640) | Måling 3 (418093 / 660251) | Måling 4 (frø 583921) | Måling 5 (frø 847263) |
+|---|---|---|---|---|---|
+| Hjemmel og pliktart | 34/60 | **58/60, 0,97 (0,89–0,99), sikker** | ikke målt | kontroll 10/12 | kontroll 7/11 |
+| Formål, resultat og målgruppe | 32/60 | **57/60, 0,95 (0,86–0,98), sikker** | ikke målt | kontroll 11/11 | kontroll 7/11 |
+| Variasjonsnivå | 40/60 | 52/60, 0,87 (0,76–0,93) | **55/60, 0,92 (0,82–0,96), sikker** | kontroll 8/11 | kontroll 8/11 |
+| Skjema til master (felles) | 44/60 av 808 | 54/60 av 766, 0,90 (0,80–0,95) | 54/60 av 735, 0,90 (0,799–0,953), under nedre grense | 111/120 (60 per gruppe) | |
+| Skjema, fylkeskommunene | 36/41 (del) | | | 54/60 av 428, 0,90 (0,7985–0,95), under nedre grense | **58/60 av 421, 0,97 (0,886–0,991), sikker** |
+| Skjema, statsforvalterne | 18/19 (del) | | | **57/60 av 280, 0,95 (0,863–0,98), sikker** | ikke målt |
 
 - **Rettingsrunde 1** (etter måling 1): fire agenter gikk gjennom alle 110 masterne, én alle 638 skjemaklyngene (76 endret). 22 mastere fikk ny
   pliktart, nesten alle fra plikt til kompetanse.
@@ -201,6 +220,37 @@ skjemaene. Frøene er faste tall, ikke datoer (`presisjon/lag_utvalg.py`). Agent
   (stratifisert, frø 583921) og to nye agenter per gruppe. Statsforvalterne holder terskelen, og `/instanser` lager nå koblinger.
   Fylkeskommunene er 0,0015 under nedre grense og forblir forslag. Feilene i målingen er rettet etter den (M6–M12, blant annet interne
   blanketter, Erasmus+, YFF for privatister og fisketillatelse); en ny måling må til for fylkeskommunene.
+
+- [Ny, måling 5 2026-12-26] **Skjemakoblingen for fylkeskommunene, måling 5.** Etter rettingene M6–M12 ble et nytt frø (847263) valgt og
+  committet i `presisjon/lag_utvalg.py` før trekningen. 60 av de 421 tildelte skjemaene ble trukket tilfeldig (`utvalg-skjema-5.json`; 9 av dem
+  var også i utvalget i måling 4, som er ventet ved et nytt trekk). To nye juristagenter (I1, I2) som ikke så rettingene, tidligere målinger
+  eller hverandres svar, vurderte kortene mot korpuset og åpne kilder (`svar-skjema-i1.json`, `svar-skjema-i2.json`, `maling-5.json`). Begge sa
+  riktig på 58 og feil på de samme 2: «Samarbeidsavtale som Læreplassgarantist» (Nordland) er en frivillig avtale om læreplasser, ikke
+  godkjenning som lærebedrift (oppll. § 7-7, ikke § 7-5), og «Overgangsskjema om behov for tilrettelegging» (Finnmark) er overføring av
+  informasjon fra grunnskolen (oppll. § 9-5), ikke søknad etter §§ 11-4 og 11-5. **58/60 = 0,967, Wilson 95 % 0,886–0,991**, over terskelen.
+  `/instanser` lager nå koblinger også for fylkeskommunene. De to feilene er ikke rettet; de står på uklarhetslista til neste runde, slik
+  at målingen gjelder tildelingen slik den ble målt. Ingen delmengde er valgt etter svarene.
+- [Ny, måling 5 2026-12-26] **Kontrollmåling 5.** Alle masterne som sto som usikre fordi de var rettet etter en måling (`maling.json`,
+  `rettet_etter_malingen`), 11 hos fylkeskommunene og statsforvalterne, og de 6 kommunemasterne med samme merke (docs/41 §7), ble vurdert av
+  to nye juristagenter (J1, J2) på alle tre målene. Agentene visste ikke hvilket mål som var rettet. De brukte korpuset og åpne kilder
+  (regjeringen.no, Miljødirektoratet, Husbanken, Landbruksdirektoratet, digdir.no, kommunenes sider), aldri lovdata.no eller statsforvalteren.no.
+  Det er en kontrollmåling, ikke et tilfeldig utvalg, så den endrer ikke regelpresisjonen, bare statusen per master
+  (`presisjon/utvalg-mastere-5.json`, `svar-mastere-j1.json`, `svar-mastere-j2.json`).
+  - **Det som var rettet:** 10 av 14 rettede mål hos fylkeskommunene og statsforvalterne fikk riktig av begge og er nå sikre: nivået for
+    `fk:akvakultur-lokalitet`, `sf:tvang-hol9` og `sf:verneomrade`, hjemmelen for `sf:teieplikt`, `sf:utenlandske-treslag` og
+    `sf:digital-gravferdsmelding`, nivået for `sf:digital-gravferdsmelding` og formål og resultat for `sf:melding-bransje`, `sf:vergemal-voksen`
+    og `sf:verneomrade`. Ikke riktig av begge: formål og resultat for `fk:skoleskyss`, `sf:digital-gravferdsmelding` og `sf:laksefiske` (uenige),
+    og nivået for `sf:privat-gravsted` (uenige).
+  - **Nye feil i mål som sto som sikre:** begge agentene sa feil om hjemmelen for `fk:skoleskyss` (§ 21-1 første og andre ledd og § 28-7
+    andre ledd manglet) og `fk:akvakultur-lokalitet` (pliktarten er kompetanse: «kan … dersom», ingen rettskrav) og om målgruppen for
+    `sf:teieplikt` (også fylkeskommunalt tilsette). De var uenige om nivået for `sf:laksefiske`. Utvalget er de masterne som alt var rettet én
+    gang, og det er ikke representativt, men det viser at «sikker per master» bare er så god som regelens presisjon.
+  - **Rettet etter målingen** (`rettingsrunde/svar-maling-5.json`, står som usikre til de er målt på nytt): `fk:skoleskyss` (hjemmel, nivå
+    «kan ha regional forskrift» etter opplæringsforskrifta § 8-2 første ledd, formål og resultat), `fk:akvakultur-lokalitet` (kompetanse, og
+    andre arter-forskriften § 4 tredje ledd), `sf:privat-gravsted` (nivået «lik i hele landet», fordi oppgaven er lagt til ett embete),
+    `sf:teieplikt` og `sf:digital-gravferdsmelding` (målgruppen), `sf:laksefiske` (formålet avgrenset; uttak av eget tiltak er ikke
+    enkeltvedtak) og `sf:verneomrade` (naturmangfoldloven § 34 fjerde ledd andre punktum; noder i forskrift 1983 nr. 1385 kap. II uten tekst
+    er tatt ut).
 
 Reglene i `data/fasit/presisjon.json` og `PRESISJON.md`: `fsm-master-hjemmel`, `fsm-master-formal-resultat`, `fsm-master-niva`,
 `fylkeskommunemaster-skjemakobling` og `statsforvaltermaster-skjemakobling`. Målt av KI, ikke av et menneske.
@@ -232,7 +282,18 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
   - Statens vegvesen sendte 5. mars 2026 på høring et forslag om å overføre skiltmyndigheten på fylkesveg til fylkeskommunene (høring
     24-54309, frist 30. juni 2026, hjemmel i vegtrafikkloven § 5 andre ledd). Korpuset (skiltforskriften konsolidert 12. august 2026) har
     ingen slik endring. Blir den vedtatt, skal tjenesten for fylkesveg tilbake til fylkeskommunene.
-- **fk:akvakultur og fk:akvakultur-lokalitet:** plikt eller kompetanse. Lovteksten alene avgjør det ikke; forarbeidene er ikke i korpuset.
+- **fk:akvakultur og fk:akvakultur-lokalitet** [ENDRET, måling 5 2026-12-26]: begge er nå kompetanse. Begge juristagentene i kontrollmåling 5
+  sa at lokalitetsklareringen er «kan … dersom» uten rettskrav (Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518). Forarbeidene er
+  ikke i korpuset.
+- [Ny, måling 5 2026-12-26] **sf:privat-gravsted:** nivået er «lik i hele landet» etter definisjonen (ett embete for hele landet er ikke
+  variasjon), men vedtaket er et «kan» ved «særlige grunner». J1 mente regionalt skjønn, J2 lik. Står som usikker.
+- [Ny, måling 5 2026-12-26] **sf:laksefiske:** J1 mener nivået er regionalt skjønn fordi løyvet er et «kan»-vedtak og vassdragsforskrifta § 7
+  ikke gir regler om vilkårene for løyvet; J2 mener «kan ha regional forskrift» fordi § 7 gir regionale fiskeregler. Ikke endret.
+- [Ny, måling 5 2026-12-26] **fk:skoleskyss:** rabattordningen etter opplæringsforskrifta § 8-2 er tatt som regional forskrift om innholdet i
+  retten, ikke som pris. Begge agentene mente det; definisjonen sier at pris ikke teller.
+- [Ny, måling 5 2026-12-26] **To skjema som er feil i måling 5** (ikke rettet før neste runde): «Samarbeidsavtale som Læreplassgarantist»
+  (Nordland, tildelt `fk:laerebedrift`) og «Overgangsskjema om behov for tilrettelegging» (Finnmark, tildelt `fk:vgo-tilrettelegging`).
+  Juristagentene foreslår rekruttering av lærebedrifter (oppll. § 7-7) og overgangen fra grunnskolen (§ 9-5); ingen master passer i dag.
 - **sf:grensejustering:** målgruppen mot avgjørelse 2. Grensejustering er ikke tilsyn med kommunene.
 - [Ny, 2026-12-25] **Oslo kommune:** kommuneloven § 3-1 sier etter ordlyden at Oslo fylke ikke er en fylkeskommune; at Oslo kommune har
   oppgavene, følger av særlovene. Hjemmelen for tilhørigheten er derfor indirekte. Ingen skjema fra Oslo kommune finnes i kildene.

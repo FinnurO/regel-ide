@@ -21524,6 +21524,16 @@
    "tekst": "Målingen (60 av 177, frø 20261241) ga 57 av 60 der begge måleagentene sa riktig (0,95; Wilson 95 % 0,86–0,98). Ikke riktig: gratis kjernetid (begge: hjemmelen bhl. § 20 første ledd gjelder pris, og retten er nasjonal; nivået er bindende og står, se «Bindende nivå: gratis kjernetid»), skolehelsetjenesten (begge: lokalt_skjonn fordi omfanget fastsettes innenfor «nødvendige» tjenester; rettet etter målingen og ikke målt på nytt; helsestasjon 0–5 år og svangerskaps- og barselomsorg står fortsatt som nasjonalt_lik, og om de skal følge etter, er ikke avgjort) og valg (én agent: kommunestyret kan vedta søndagsvalg og lengre åpningstid etter valgloven § 9-1 fjerde og femte ledd, altså mulig lokal regel; den andre regnet det som organisering; ikke endret). Begge nevnte melding om brannfarlige forhold (bevl. § 13 fjerde ledd) og barnehagens driftsgodkjenning som grensetilfeller."
   },
   {
+   "tema": "Kontrollmåling 5: tildelingen til kommunen i hjemmelteksten",
+   "kilde": "kontrollmåling 5 2026-12-26",
+   "tekst": "Begge juristagentene sa at hjemmelen for konsesjon manglet tildelingen til kommunen (konsesjonsloven § 2 første ledd legger myndigheten til Kongen; forskrift 8. desember 2003 nr. 1479 § 1 første ledd gir den til kommunen). Det er rettet. Jordlova-masterne (driveplikt, deling, omdisponering) bygger på samme forskrift, men tildelingen står bare som myndighetskilde «delegert_statlig», ikke i hjemmelteksten. De er ikke målt i kontrollmålingen og er ikke endret."
+  },
+  {
+   "tema": "Kontrollmåling 5: hjemmelen for vernskog",
+   "kilde": "kontrollmåling 5 2026-12-26",
+   "tekst": "Én juristagent sa riktig ut fra kommunenes egne sider (meldeplikt til kommunen, kommunen avgjør og kan sette vilkår); den andre usikker, fordi Landbruksdirektoratets rapport om forvaltning av vernskog (2025) sier at statsforvalteren i utgangspunktet behandler meldingene, og kommunen må få oppgaven i den regionale forskriften. Forskriftene er ikke i korpuset. Hjemmelen står som usikker."
+  },
+  {
    "tema": "Vann- og avløpsgebyr",
    "tekst": "Avlesning og registrering av vannmåler, fritak fra vann- og avløpsavgift og gebyrklager hører til gebyret, ikke til tilknytningen. Ingen master dekker VA-gebyr. Kjent feil fra målingen: «Registrering av vannmåler» står fortsatt på va-tilknytning og rettes i neste runde med ny måling.",
    "kilde": "skjemarunden"

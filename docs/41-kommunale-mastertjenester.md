@@ -396,6 +396,29 @@ som sikre (`hjemmel_kontrollert_apne_kilder`). Begge sa feil om tilskudd til eta
 2020 og står i bustøttelova § 14 og § 15, som er i korpuset) og vernskog (meldeplikten og kommunens oppgave kommer fra statsforvalterens
 regionale vernskogforskrift); begge er rettet og står som usikre til de er målt på nytt. Fire elementer gir ingen presisjon for lista.
 
+[Ny, måling 5 2026-12-26] **Kontrollmåling 5 av de rettede masterne.** De seks kommunemasterne som sto som usikre fordi en dimensjon var
+rettet etter en måling og ikke målt på nytt (`etter_niva2`: skolehelsetjenesten; hjemmelen rettet mot åpne kilder: tilskudd til etablering og
+tilpasning og vernskog; `etter_nivamaling` for formål og resultat: klage på helseskadelige miljøforhold, konsesjon, skogfond og vernskog), ble
+vurdert av to nye juristagenter (J1, J2) sammen med masterne hos fylkeskommunene og statsforvalterne (docs/42 §7). De vurderte alle tre
+dimensjonene uten å vite hvilken som var rettet, mot korpuset og åpne kilder (Husbanken, Landbruksdirektoratet, kommunenes sider, aldri
+lovdata.no). Ikke tilfeldig, så ingen presisjon for regelen; bare status per master (`presisjon/lag_utvalg_kontroll5.py`,
+`utvalg-kontroll5.json`, `svar-kontroll5-j1.json`, `svar-kontroll5-j2.json`, `mal_kontroll5.py`, `maling-kontroll5.json`).
+- **Bekreftet (begge riktig), nå sikre:** hjemmelen for tilskudd til etablering og tilpasning (bustøttelova § 14 og § 15; ikke lenger
+  `hjemmel_usikker`), nivået for skolehelsetjenesten (lokalt skjønn) og formål og resultat for konsesjon og skogfond. 4 av 7 rettede
+  dimensjoner.
+- **Ikke bekreftet:** hjemmelen for vernskog (J1 usikker: kommunens oppgave står i den regionale vernskogforskriften, som ikke er i
+  korpuset, og Landbruksdirektoratet sier at statsforvalteren i utgangspunktet behandler meldingene; J2 riktig ut fra kommunenes sider). Står
+  fortsatt med `hjemmel_usikker`. Formålet for vernskog (J2: manglet § 12 første ledd andre punktum) og for klage på helseskadelige
+  miljøforhold (begge: beskrev kommunens aktivitet, ikke formålet i folkehelseloven § 1 andre ledd og § 8) er rettet.
+- **Nye feil i dimensjoner som sto som sikre** (begge feil): formål og målgruppe for tilskudd til etablering og tilpasning (§ 15 gjelder også
+  eldre og er ikke avgrenset til vanskeligstilte), formålet for skolehelsetjenesten (forskriftens § 1: også forebygging, utjevning og vold,
+  overgrep og omsorgssvikt) og hjemmelen for konsesjon (tildelingen til kommunen i forskrift 8. desember 2003 nr. 1479 § 1 første ledd og
+  konsesjonsloven § 9 første ledd og § 11 manglet). Teksten om lokalt skjønn for tilskuddet («innenfor rammen fra Husbanken») var utdatert
+  etter begge; den er rettet, og nivået står derfor også som usikkert.
+- Rettingene står i `rettelser.json` med `etter_kontroll5` og en merknad, og dimensjonene er usikre til de er målt på nytt. Samme mønster som
+  for konsesjon kan gjelde jordlova-masterne (driveplikt, deling og omdisponering), der tildelingen til kommunen bare står som
+  `myndighetskilde = delegert_statlig` og ikke i hjemmelteksten; de er ikke målt i kontrollmålingen og står på uklarhetslista (§9).
+
 [Ny, skjemarunden 2026-12-24] Skjemakoblingen er målt på nytt etter skjemarunden (§4): et enkelt tilfeldig utvalg på 120 av alle
 10 181 tildelte skjema (`presisjon/lag_utvalg_skjema2.py`, frø 20261230), trukket etter rettingene og før svarene, vurdert av to nye
 juristagenter som ikke hadde sett skjemarunden, rettelsene eller de tidligere målingene (`svar-skjema2-c1.json`, `svar-skjema2-c2.json`,
@@ -421,6 +444,8 @@ uklarhetslista og rettes i neste runde med ny måling.
 ## 9. Uklarheter
 
 Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
+- [Ny, måling 5 2026-12-26] Tildelingen til kommunen etter forskrift 8. desember 2003 nr. 1479 står nå i hjemmelen for konsesjon, men bare som
+  `myndighetskilde` for jordlova-masterne (driveplikt, deling, omdisponering). Hjemmelen for vernskog er fortsatt usikker (J1 og J2 uenige, §7).
 - Tallet 166 mot juristrundens 150–158 (§4).
 - Målingen sier noe annet enn de bindende avgjørelsene for nivået på matrikkelsakene (arealoverføring, klarlegging) og forurenset grunn.
   Nivået følger avgjørelsen, med en merknad.
