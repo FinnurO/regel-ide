@@ -559,6 +559,24 @@
      "n": 60
     }
    ]
+  },
+  {
+   "nr": 617,
+   "med": true,
+   "kategori": "data og metode",
+   "omrade": "Skjema og tjenester",
+   "sammendrag": "Tre uklarheter er avgjort. Bare det to uavhengige juristagenter var enige om, er tatt med, og hver avgjørelse har en åpen kilde. Petroleums- og dykkerleger godkjennes av Statsforvalteren i Rogaland etter delegering fra Helsedirektoratet. Skjemaene som pekte mot to ulike barnehagetjenester, er rettet etter mønster, og forslag som reglene ikke lenger gir, er trukket. Avløsningstilskuddet eies av kommunen, med klage til statsforvalteren.",
+   "presisjon": [],
+   "ikke_malt": "Avgjørelser, ikke en måling. Begge juristagentene var enige i 18 av 20 punkter. De to andre står som uklarheter med begge argumentene."
+  },
+  {
+   "nr": 618,
+   "med": true,
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #614–#616.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
   }
  ]
 }
