@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-arbeidslogg.py: gh pr list --state merged --repo FinnurO/regel-ide (nummer, tittel, flettetidspunkt, lenke) og de håndskrevne merknadene i arbeid/pr-merknader.json. Målingene er regnet fra k av n og kontrollert mot data/fasit/presisjon.json.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2026-12-25T23:51:39Z",
+ "eksportert": "2026-12-26T00:03:39Z",
  "repo": "FinnurO/regel-ide",
  "fra_pr": 583,
  "terskel": {
@@ -10,14 +10,38 @@
   "tekst": "Sikker betyr presisjon minst 0,9 og nedre grense i Wilson-intervallet (95 %) minst 0,8, målt av to uavhengige juristagenter (KI). Et svar er riktig bare når begge sier riktig, og usikker teller som feil."
  },
  "teller": {
-  "logg": 28,
+  "logg": 30,
   "andre": 6,
   "ikke_beskrevet": 0,
-  "beslutninger": 20,
-  "sporsmal": 11,
-  "pagar": 1
+  "beslutninger": 23,
+  "sporsmal": 8,
+  "pagar": 2
  },
  "logg": [
+  {
+   "nr": 617,
+   "dato": "2026-12-26",
+   "flettet": "2026-12-26T00:00:53Z",
+   "tittel": "Avgjørelsesrunden: petroleumsleger, 37 skjemaforslag i konflikt (#600) og avløsningstilskuddet (#604)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/617",
+   "kategori": "data og metode",
+   "omrade": "Skjema og tjenester",
+   "sammendrag": "Tre uklarheter er avgjort. Bare det to uavhengige juristagenter var enige om, er tatt med, og hver avgjørelse har en åpen kilde. Petroleums- og dykkerleger godkjennes av Statsforvalteren i Rogaland etter delegering fra Helsedirektoratet. Skjemaene som pekte mot to ulike barnehagetjenester, er rettet etter mønster, og forslag som reglene ikke lenger gir, er trukket. Avløsningstilskuddet eies av kommunen, med klage til statsforvalteren.",
+   "presisjon": [],
+   "ikke_malt": "Avgjørelser, ikke en måling. Begge juristagentene var enige i 18 av 20 punkter. De to andre står som uklarheter med begge argumentene."
+  },
+  {
+   "nr": 618,
+   "dato": "2026-12-26",
+   "flettet": "2026-12-25T23:57:08Z",
+   "tittel": "Arbeidssiden: #614–#616",
+   "url": "https://github.com/FinnurO/regel-ide/pull/618",
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #614–#616.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
   {
    "nr": 616,
    "dato": "2026-12-26",
