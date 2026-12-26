@@ -107,7 +107,8 @@ Migrasjonen er `20261224104304_KommunemasterLokalVariasjon`. Koden står i `src/
   kjernetid er bindende «mulig», mens juristen og begge måleagentene mener lik (§9). Per nivå, alle 177: lik i hele landet 71 (før 74), lokalt
   skjønn 67 (61), kan ha lokal forskrift 31 (33), skal ha lokal forskrift 8 (9); lovpålagte: 71 (73), 61 (56), 27 (29) og 7 (8).
   Lokale regler er koblet på nytt (§6.3).
-- **Tallene:** 166 lovpålagte, 11 kompetanser og 36 tilleggstyper. 40 kandidater er tatt ut (handling 10, dublett 4, statlig 1, uklarhet 2,
+- **Tallene:** 166 lovpålagte, 11 kompetanser og 36 tilleggstyper [ENDRET, kontrollmåling 6 2026-12-26: 164 lovpålagte og 13 kompetanser,
+  fordi fritak fra driveplikt og omdisponering er kompetanse]. 40 kandidater er tatt ut (handling 10, dublett 4, statlig 1, uklarhet 2,
   aktørplikt 3, intern 20). 11 092 av 15 256 skjema er tildelt (8 941 til lovpålagte og kompetanser, 2 151 til tilleggstyper).
 
 **Hvorfor ikke «ca. 200»?** Tallet kommer trolig fra KF Tjenestebeskrivelser (197 hos Stord, over 220 i katalogen), som også har statlige
@@ -213,6 +214,15 @@ Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 20
 4. Skjemakoblingen for statsforvalterne og Altinn (docs/40 §14), klagekanten k11 og statsforvaltermasterne (docs/42 §9).
 
 Samme rekkefølge mot den delte basen etter fletting; ventet utfall er det samme. Kopien er slettet.
+
+[Ny, jordlova-runden og kontrollmåling 6 2026-12-26] Ingen migrasjon. Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte
+basen, API på 5398 uten KI; `fsm-mastere/kjoring-testkopi/kontroll-6/`), hvert kall som tørrkjøring, skriving og kontroll:
+1. `POST /api/kommunetjenester/mastere`: 10 oppdatert, 203 uendret (164 lovpålagte, 13 kompetanser, 36 tilleggstyper, 344
+   regelverksreferanser); kontroll 213 uendret. De ti er masterne i kontrollmåling 6 (§7).
+2. Fylkeskommune- og statsforvaltermasterne (docs/42 §5 punkt 12).
+3. `POST /api/kommunetjenester/instanser` (bare tørrkjøring): modus kobling, 10 195 tildelt, 0 nye instanser og 0 nye koblinger.
+
+Samme rekkefølge mot den delte basen etter fletting. Kopien er slettet med `DROP DATABASE … WITH (FORCE)`.
 
 ## 6. Lokale regler fra kommunenes egne nettsider
 
@@ -510,6 +520,43 @@ lovdata.no). Ikke tilfeldig, så ingen presisjon for regelen; bare status per ma
   for konsesjon kan gjelde jordlova-masterne (driveplikt, deling og omdisponering), der tildelingen til kommunen bare står som
   `myndighetskilde = delegert_statlig` og ikke i hjemmelteksten; de er ikke målt i kontrollmålingen og står på uklarhetslista (§9).
 
+[Ny, 2026-12-26] **Jordlova-runden.** Alle kommunemastere og alle mastere hos fylkeskommunene og statsforvalterne med
+`myndighetskilde = delegert_statlig` er gått gjennom for å se om tildelingen står i hjemmelen.
+- Jordlova sier at «departementet» avgjør. Forskrift 8. desember 2003 nr. 1479 § 1 første ledd (i korpuset, gitt med hjemmel i jordlova § 3
+  første ledd) sier at kommunen avgjør saker etter jordlova § 8 andre og tredje ledd, § 8a, § 9 andre og femte ledd og § 12 første ledd.
+  Rundskriv M-2/2021 fra Landbruks- og matdepartementet (regjeringen.no) beskriver kommunens behandling av driveplikt, omdisponering og
+  deling. Tildelingen står nå i hjemmelen for **driveplikt** (§ 8a), **deling** (§ 12) og **omdisponering** (§ 9), slik den allerede gjorde
+  for konsesjon. For deling avgjør statsforvalteren hvis saken gjelder en driftsenhet (forskriften § 3 nr. 4); det står som merknad.
+- **Landbruksveg** og **skogfond** fikk `myndighetskilde = forskrift_tillagt`: forskriftene legger oppgaven direkte til kommunen, uten et
+  delegeringsvedtak. Juristrunden 2026-12-24 hadde sagt det samme.
+- Hos fylkeskommunene og statsforvalterne sto delegeringen allerede i hjemmelen for alle (`fk:kml-dispensasjon` og åtte statsforvaltermastere).
+- `delegert_statlig` for lovpålagte kommunemastere gikk fra 7 til 2 (konsesjon og deling); de andre ble kompetanse eller forskrift_tillagt.
+
+[Ny, 2026-12-26] **Kontrollmåling 6.** De ti kommunemasterne som var rettet etter kontrollmåling 5 eller i jordlova-runden (tilskudd til
+etablering og tilpasning, skolehelsetjenesten, klage på helseskadelige miljøforhold, driveplikt, deling, omdisponering, konsesjon,
+landbruksveg, vernskog og skogfond), ble vurdert av to nye juristagenter (K1, K2) på alle tre dimensjonene, sammen med sju mastere hos
+fylkeskommunene og statsforvalterne (docs/42 §7). De visste ikke hva som var rettet. Ikke tilfeldig, så ingen presisjon for regelen; bare
+status per master (`presisjon/lag_utvalg_kontroll6.py`, `utvalg-kontroll6.json`, `svar-kontroll6-k1.json`, `svar-kontroll6-k2.json`,
+`mal_kontroll6.py`, `maling-kontroll6.json`; `lag_kommune_mastere.py` → `kontroll6`).
+- **Bekreftet (begge riktig), nå sikre:** 8 av 12 rettede dimensjoner. Nivå og formål for tilskudd til etablering og tilpasning, formålet for
+  skolehelsetjenesten, klage på helseskadelige miljøforhold og vernskog, og hjemmelen for deling, landbruksveg og skogfond. Nivået var riktig
+  for alle ti.
+- **Ikke bekreftet:**
+  - **Driveplikt og omdisponering:** begge sa at tildelingen er riktig, men at pliktarten er kompetanse. § 8a og § 9 andre ledd sier «kan»,
+    uten rettskrav (M-2/2021). Rettet til kompetanse.
+  - **Konsesjon:** begge sa at § 9 a første ledd (priskontroll) og § 10 (nedsatt konsesjonsgrense) manglet, og at forskrift om
+    konsesjonsfrihet § 4 ikke bærer avgjørelsen. Rettet.
+  - **Vernskog:** begge sa at myndighetskilden skal være `forskrift_tillagt`, fordi det er den regionale vernskogforskriften som legger
+    oppgaven til kommunen. Rettet, og § 12 tredje ledd er lagt til. Hjemmelen er fortsatt usikker, fordi forskriftene ikke er i korpuset.
+- **Nye feil i dimensjoner som sto som sikre:**
+  - Begge sa feil om hjemmelen for skolehelsetjenesten (forskriften uten paragraf; nå § 3 første ledd nr. 2, § 5 og § 6) og om formålet for
+    landbruksveg og omdisponering (for snevert). Målgruppen for omdisponering er utvidet til andre med rett til å disponere arealet.
+  - Én av dem sa feil om formålet for driveplikt (beskrev plikten, ikke fritaket) og for deling (bruksstrukturen og leie over 10 år
+    manglet), og om hjemmelen for klage på helseskadelige miljøforhold (forskriften uten paragraf; nå § 4 andre og tredje ledd, § 7 og § 9).
+- Rettingene står i `rettelser.json` med `etter_kontroll6` og en merknad. Dimensjonene er usikre til de er målt på nytt. Navnet på forskriften
+  om helsestasjons- og skolehelsetjenesten er lagt til i `slaa_opp_lover.py`, og `forarbeid/lover.json` og `noder.json` er laget på nytt mot
+  den delte basen (bare SELECT). Alle de nye paragrafene finnes som noder.
+
 [Ny, skjemarunden 2026-12-24] Skjemakoblingen er målt på nytt etter skjemarunden (§4): et enkelt tilfeldig utvalg på 120 av alle
 10 181 tildelte skjema (`presisjon/lag_utvalg_skjema2.py`, frø 20261230), trukket etter rettingene og før svarene, vurdert av to nye
 juristagenter som ikke hadde sett skjemarunden, rettelsene eller de tidligere målingene (`svar-skjema2-c1.json`, `svar-skjema2-c2.json`,
@@ -540,12 +587,15 @@ uklarhetslista og rettes i neste runde med ny måling.
 Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - [Ny, måling 5 2026-12-26] Tildelingen til kommunen etter forskrift 8. desember 2003 nr. 1479 står nå i hjemmelen for konsesjon, men bare som
   `myndighetskilde` for jordlova-masterne (driveplikt, deling, omdisponering). Hjemmelen for vernskog er fortsatt usikker (J1 og J2 uenige, §7).
+  [LØST, jordlova-runden 2026-12-26] Tildelingen står nå i hjemmelen for alle tre (§7). Åpent: hjemmelen for vernskog er fortsatt usikker,
+  fordi de regionale vernskogforskriftene ikke er i korpuset. K1 kalte deling et grensetilfelle mellom plikt og kompetanse, men begge sa at
+  plikt er riktig. Myndighetskilden for skadefelling er ikke vurdert på nytt, fordi den ikke er `delegert_statlig`.
 - [Ny, lokale regler runde 3 2026-12-25] Feilkoblingene fra nivårunde 2 er rettet (§6.4). Helheten holder ikke terskelen (0,70). Gjenstår:
   sider uten selve regelen, høringsutkast, utløpte versjoner, vedtekter for private barnehager, om en tømme- eller renovasjonsforskrift med
   gebyrkapittel er lokal forskrift eller lokal pris (agentene er uenige), og VA-gebyrsider uten tilknytningsgebyr. Uten master eller lokal pris:
   forbudssoner for fyrverkeri (bare et forslag funnet), gebyr for skjenking ved en enkelt anledning, foreldrebetaling i barnehage og forskrifter
   om bever og grågås. Biblioteket har tittelen fra lenketeksten; for Tjeldsunds skoleregler er datoen lovens, ikke forskriftens.
-- Tallet 166 mot juristrundens 150–158 (§4).
+- Tallet 166 mot juristrundens 150–158 (§4). [ENDRET, kontrollmåling 6 2026-12-26] Nå 164, fordi to ble kompetanse.
 - Målingen sier noe annet enn de bindende avgjørelsene for nivået på matrikkelsakene (arealoverføring, klarlegging) og forurenset grunn.
   Nivået følger avgjørelsen, med en merknad.
 - PPT og ITO, og oljeholdig avløp og påslipp, er ikke slått sammen, etter juristens egen anbefaling.

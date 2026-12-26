@@ -11,6 +11,9 @@ med i utvalget, får også hva begge agentene sa.
 [Ny, måling 5 2026-12-26] Runde 5: fylkeskommunenes skjemakobling på nytt (frø 847263) og en ny kontrollmåling av masterne som var usikre fordi
 de var rettet etter en måling. Fylkeskommunenes skjemakobling tas fra runde 5, statsforvalternes fortsatt fra runde 4. En master i kontrollmåling 5
 får statusen derfra; rettinger etter den (rettingsrunde/svar-maling-5.json) gjør dimensjonen usikker igjen.
+[Ny, kontrollmåling 6 2026-12-26] Runde 6: bare en kontrollmåling (K1, K2) av de sju masterne som ble rettet etter kontrollmåling 5. En master i
+runde 6 får statusen derfra (6 før 5 før 4): sikker bare når begge agentene sa riktig og dimensjonen ikke er rettet etter den
+(rettingsrunde/svar-maling-6.json).
 """
 import json, sys
 from pathlib import Path
@@ -19,15 +22,15 @@ HER = Path(__file__).resolve().parent
 FSM = HER.parent
 REG = FSM.parents[1] / 'presisjon.json'
 DATO = sys.argv[1] if len(sys.argv) > 1 else '2026-12-25'
-M = {r: json.loads((HER / f'maling-{r}.json').read_text(encoding='utf-8')) for r in ('1', '2', '3', '4', '5')}
+M = {r: json.loads((HER / f'maling-{r}.json').read_text(encoding='utf-8')) for r in ('1', '2', '3', '4', '5', '6')}
 KONTROLL = '4'
-KONTROLLER = ('5', '4')  # [Ny, måling 5] den nyeste kontrollmålingen en master er med i, gjelder
+KONTROLLER = ('6', '5', '4')  # [Ny, måling 5] den nyeste kontrollmålingen en master er med i, gjelder
 SKJEMA_RUNDE = {'fylkeskommune': '5', 'statsforvalter': '4'}  # [Ny, måling 5] siste skjemamåling per gruppe
 GJELDENDE = {'hjemmel': '2', 'formal_resultat': '2', 'niva': '3'}
 RETTET = {}
 # [ENDRET, korpushull-runden 2026-12-25] svar-korpushull.json kom etter måling 3 og teller som en retting etter alle målingene.
 # [ENDRET, oppfølgingen av #607] svar-oppfolging-607.json kom etter måling 3 (før kontrollmåling 4); svar-maling-4.json etter måling 4.
-for r, f in ([(r, FSM / 'rettingsrunde' / f'svar-maling-{r}.json') for r in ('2', '3', '4', '5')] + [('3', FSM / 'rettingsrunde' / 'svar-korpushull.json'),
+for r, f in ([(r, FSM / 'rettingsrunde' / f'svar-maling-{r}.json') for r in ('2', '3', '4', '5', '6')] + [('3', FSM / 'rettingsrunde' / 'svar-korpushull.json'),
                                                                                            ('3', FSM / 'rettingsrunde' / 'svar-oppfolging-607.json')]):
     if f.exists():
         for x in json.loads(f.read_text(encoding='utf-8'))['rettinger']:
@@ -93,6 +96,9 @@ def main():
                   kontrollmaling_5={'runde': '5', 'beskrivelse': 'Masterne som var usikre fordi de var rettet etter en måling (ikke tilfeldig); endrer ikke regelpresisjonen. '
                                     'Kommunemasterne i samme kontrollmåling står i kommune-mastere/presisjon/maling-kontroll5.json.',
                                     **{dim: dict(begge=v['begge'], enige_feil=v['enige_feil'], uenige=v['uenige']) for dim, v in M['5']['mastere'].items() if isinstance(v, dict) and 'begge' in v}},
+                  kontrollmaling_6={'runde': '6', 'beskrivelse': 'Masterne som var rettet etter kontrollmåling 5 (ikke tilfeldig); endrer ikke regelpresisjonen. '
+                                    'Kommunemasterne i samme kontrollmåling står i kommune-mastere/presisjon/maling-kontroll6.json.',
+                                    **{dim: dict(begge=v['begge'], enige_feil=v['enige_feil'], uenige=v['uenige']) for dim, v in M['6']['mastere'].items() if isinstance(v, dict) and 'begge' in v}},
                   statlige=statlige,
                   historikk={r: {k: (v['begge'] if k == 'skjema' else {d: v[d]['begge'] for d in v if isinstance(v[d], dict) and 'begge' in v[d]})
                                  for k, v in M[r].items() if k in ('mastere', 'skjema')} for r in M},

@@ -1,0 +1,220 @@
+{
+ "runde": "kontroll6",
+ "dato": "2026-12-26",
+ "regel": "Riktig = begge agentene sier riktig; usikker teller som feil.",
+ "beskrivelse": "Kontrollmåling 6, ikke tilfeldig: kommunemasterne som var rettet etter kontrollmåling 5 eller i jordlova-runden. Endrer ikke regelpresisjonen.",
+ "gjaldt": {
+  "n": 12,
+  "begge_riktig": 8
+ },
+ "alle_dimensjoner": {
+  "hjemmel": 4,
+  "niva": 10,
+  "formal_resultat": 6,
+  "n_per_dimensjon": 10
+ },
+ "per_master": {
+  "bolig-tilskudd": {
+   "gjaldt": [
+    "niva",
+    "formal_resultat"
+   ],
+   "hjemmel": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   }
+  },
+  "ho-skolehelse": {
+   "gjaldt": [
+    "formal_resultat"
+   ],
+   "hjemmel": {
+    "k1": "feil",
+    "k2": "feil",
+    "begge_riktig": false
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   }
+  },
+  "lb-deling": {
+   "gjaldt": [
+    "hjemmel"
+   ],
+   "hjemmel": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "riktig",
+    "k2": "feil",
+    "begge_riktig": false
+   }
+  },
+  "lb-driveplikt": {
+   "gjaldt": [
+    "hjemmel"
+   ],
+   "hjemmel": {
+    "k1": "feil",
+    "k2": "feil",
+    "begge_riktig": false
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "riktig",
+    "k2": "feil",
+    "begge_riktig": false
+   }
+  },
+  "lb-konsesjon": {
+   "gjaldt": [
+    "hjemmel"
+   ],
+   "hjemmel": {
+    "k1": "feil",
+    "k2": "feil",
+    "begge_riktig": false
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   }
+  },
+  "lb-landbruksveg": {
+   "gjaldt": [
+    "hjemmel"
+   ],
+   "hjemmel": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "feil",
+    "k2": "feil",
+    "begge_riktig": false
+   }
+  },
+  "lb-omdisponering": {
+   "gjaldt": [
+    "hjemmel"
+   ],
+   "hjemmel": {
+    "k1": "feil",
+    "k2": "feil",
+    "begge_riktig": false
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "feil",
+    "k2": "feil",
+    "begge_riktig": false
+   }
+  },
+  "lb-skogfond": {
+   "gjaldt": [
+    "hjemmel"
+   ],
+   "hjemmel": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   }
+  },
+  "lb-vernskog": {
+   "gjaldt": [
+    "hjemmel",
+    "formal_resultat"
+   ],
+   "hjemmel": {
+    "k1": "feil",
+    "k2": "feil",
+    "begge_riktig": false
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   }
+  },
+  "mhv-klage": {
+   "gjaldt": [
+    "formal_resultat"
+   ],
+   "hjemmel": {
+    "k1": "riktig",
+    "k2": "feil",
+    "begge_riktig": false
+   },
+   "niva": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   },
+   "formal_resultat": {
+    "k1": "riktig",
+    "k2": "riktig",
+    "begge_riktig": true
+   }
+  }
+ }
+}

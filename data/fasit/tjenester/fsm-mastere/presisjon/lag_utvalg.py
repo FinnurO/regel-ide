@@ -31,6 +31,11 @@ KONTROLL = ['sf:forurensning-tillatelse', 'sf:avfallsanlegg', 'sf:melding-bransj
 # [Ny, måling 5] Masterne som står som usikre i maling.json fordi de er rettet etter en måling (rettet_etter_malingen), lest før trekningen.
 KONTROLL5 = ['fk:akvakultur-lokalitet', 'fk:skoleskyss', 'sf:digital-gravferdsmelding', 'sf:laksefiske', 'sf:melding-bransje', 'sf:privat-gravsted',
              'sf:teieplikt', 'sf:tvang-hol9', 'sf:utenlandske-treslag', 'sf:vergemal-voksen', 'sf:verneomrade']
+# [Ny, kontrollmåling 6 2026-12-26] Masterne som står som usikre i maling.json fordi de er rettet etter kontrollmåling 5 (svar-maling-5.json), lest før
+# målingen. Dimensjonene som gjaldt (rettet), står i KONTROLL6; agentene vurderer alle tre og vet ikke hvilken som er rettet.
+KONTROLL6 = {'fk:skoleskyss': ['hjemmel', 'niva', 'formal_resultat'], 'fk:akvakultur-lokalitet': ['hjemmel'], 'sf:privat-gravsted': ['niva'],
+             'sf:teieplikt': ['formal_resultat'], 'sf:digital-gravferdsmelding': ['formal_resultat'], 'sf:laksefiske': ['formal_resultat'],
+             'sf:verneomrade': ['hjemmel']}
 N = 60
 GRUPPER = [('fylkeskommune', 'fylkeskommune-mastere.json'), ('statsforvalter', 'statsforvalter-mastere.json')]
 
@@ -114,7 +119,23 @@ def runde5():
     print(f"Skjema: {len(ub)} av {len(pop)} ({niva}). Kontroll: {len(ua)} mastere.")
 
 
+def runde6():
+    """[Ny, kontrollmåling 6 2026-12-26] Bare kontrollutvalget KONTROLL6 (ikke tilfeldig, ingen skjemamåling). Kommunedelen lages av
+    kommune-mastere/presisjon/lag_utvalg_kontroll6.py."""
+    ua = []
+    for niva_, fil_ in GRUPPER:
+        f_ = json.loads((TJ / fil_).read_text(encoding='utf-8'))
+        ua += [kort(niva_, f_, m) for m in f_['mastere'] if m['id'] in KONTROLL6]
+    assert len(ua) == len(KONTROLL6), 'en master i kontrollutvalget finnes ikke'
+    (MAPPE / 'utvalg-mastere-6.json').write_text(json.dumps({'fro': None, 'n': len(ua), 'populasjon': len(ua),
+        'populasjon_beskrivelse': 'Kontrollmåling, ikke tilfeldig: masterne som er rettet etter kontrollmåling 5 (maling.json).',
+        'utvalg': ua}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    print(f"Kontroll: {len(ua)} mastere.")
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == '6':
+        return runde6()
     if len(sys.argv) > 1 and sys.argv[1] == '5':
         return runde5()
     if len(sys.argv) > 1 and sys.argv[1] == '4':

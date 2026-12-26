@@ -51,13 +51,33 @@ Der juristagenten er uenig i en avgjørelse ut fra lovteksten, står det på ukl
 klynger som alt er tildelt et mål); de går foran klyngerettingene, og fasitfila viser hvilke klynger hvert mønster traff (`skjemaregler.monstre`). En post i `kontroll` kan være en paragraf
 (`[eli-del, paragraf]`) eller en node uten paragraf (`{eli, eid}`): et ledd eller punkt i et delegeringsvedtak med romertallskapitler, eller et
 punkt i et statlig dokument fra `data/kilder/raw-statlig` (rundskriv T-3/12). Nodene i de statlige dokumentene finnes fra tekstfila, så
-fasiten kan genereres før dokumentet er importert. Generatoren trenger `forarbeid/cache` (gitignorert); den lages med
-`python forarbeid/prefetch.py <eli-del> …` fra `forarbeid/` (bare SELECT). `lag_tildelingseksempler.py` lager eksemplene testen bruker for å sjekke at
+fasiten kan genereres før dokumentet er importert. `lag_tildelingseksempler.py` lager eksemplene testen bruker for å sjekke at
 tildelingen er lik i C# og Python (`kommune-mastere/tildeling.py`).
+
+**Reproduserbar** [Ny, 2026-12-26]. I #617 ga generatoren et annet resultat mot den delte basen enn i repoet, og
+`statsforvalter-mastere.json` og `kanter.json` ble lappet for hånd. Årsaken var cachen med lovtekst (`forarbeid/cache`, gitignorert), som
+hjemmelskontrollen leser. Den var tom i en ny worktree og ble bare fylt når noen kjørte `prefetch.py` for hånd. En fil som manglet, ga stille
+statusen `ikke_i_cache` og dermed `hjemmel_usikker`, og en fil som fantes, ble aldri fornyet. Med tom cache ble 51 mastere hos fylkeskommunene
+og 50 hos statsforvalterne usikre. Skjemalista (`skjema-statsforvalter.json`) var heller ikke laget på nytt etter rettingen av
+skjemakoblingen, så petroleumsradene sto fortsatt under hvert embete.
+- `forarbeid/sjekk.py` → `sikre()`: generatoren henter selv alle filene kontrollen trenger, med én SELECT (`md5(akn_xml)` per ELI). Den henter
+  bare de som mangler eller er endret i korpuset. En ELI som ikke er i korpuset, får statusen `ikke_i_korpus` (usikker), ikke en stille feil.
+  `prefetch.py` kaller samme funksjon.
+- `REGELIDE_DB` velger basen (standard `regelide`, alltid en lesetransaksjon), `FSM_CACHE` velger cachemappa, og `--ut <mappe>` skriver alle
+  utdata dit i stedet for i repoet.
+- `python data/fasit/tjenester/fsm-mastere/sjekk_reproduserbar.py` kjører generatoren to ganger i midlertidige mapper (tom cache og vanlig
+  cache, ulik `PYTHONHASHSEED`) og sammenligner byte for byte med hverandre og med repoet. Ved avvik viser den diffen og gir exit 1.
+  Rett etter regenereringen var alle sju filene like. Kjøretid: under ett minutt.
+- `GruppemasterTests.Skjemalista_og_tellerne_er_generert_fra_rapporten_i_repoet` sjekker at skjemalista og tellerne er laget fra rapporten
+  for skjemakoblingen som ligger i repoet. Testen feiler på filene fra #617.
+- Regenereringen endret bare det forventede: petroleumsradene ligger hos Statsforvalteren i Rogaland, gravferdsmeldingen hos Statsforvalteren
+  i Vestfold og Telemark (`enheter_med_skjema` 2 → 1 for `sf:digital-gravferdsmelding`, telleren 13 → 14), og `sf:klage-landbruk` har ikke
+  lenger usikker hjemmel (lappen i #617 kom fra en delvis cache).
 
 **Variasjonsnivå:** samme fire verdier som for kommunene, men i visningene heter de «Lik i hele landet», «Regionalt skjønn», «Kan ha regional
 forskrift» og «Skal ha regional forskrift». [ENDRET, måling 5 2026-12-26] FK: 26 lik, 15 skjønn, 11 mulig, 2 påkrevd (skoleskyss er «mulig»). SF: 30 lik,
-23 skjønn, 2 mulig, 1 påkrevd (privat gravsted er «lik», fordi oppgaven er lagt til ett embete).
+23 skjønn, 2 mulig, 1 påkrevd (privat gravsted er «lik», fordi oppgaven er lagt til ett embete). [ENDRET, kontrollmåling 6 2026-12-26] SF: 29 lik,
+25 skjønn, 1 mulig, 1 påkrevd (privat gravsted og laksefiske er regionalt skjønn).
 
 **Oslo kommune** [ENDRET, prosjekteierens avgjørelse 2026-12-25, avgjørelse 8] har fylkeskommunale oppgaver, men står med forvaltningsnivået
 `kommune` i registeret, og det er ikke endret. Oslo er i stedet et **ekstra gruppemedlem** på organisasjonsnummeret (958935420): gruppen
@@ -179,6 +199,20 @@ kontroll). Kjørt i testkopien `regelide_test` 2026-12-25 (API på 5391), med ta
        koblinger finnes. Trenger ikke skrives.
     6. Nettsiden: `python nettside/tools/eksporter-gruppetjenester.py` og `python nettside/tools/eksporter-kommunetjenester.py`.
 
+12. [Ny, kontrollmåling 6 2026-12-26] **Jordlova-runden og rettingene etter kontrollmåling 6.** Ingen migrasjon og ingen ny kantfil. Kjørt i en
+    ny testkopi `regelide_test` 2026-12-26 (pg_dump av den delte basen, API på 5398, uten KI), slettet etterpå med `DROP DATABASE … WITH
+    (FORCE)`. Svarene ligger i `fsm-mastere/kjoring-testkopi/kontroll-6/`. Kallene skal mot den delte basen i denne rekkefølgen:
+    1. `POST /api/fasit/kantfil/import?fil=fsm-klager` (tørrkjøring): 0 nye kanter. Trenger ikke skrives.
+    2. `POST /api/kommunetjenester/mastere`: 10 oppdatert, 203 uendret (164 lovpålagte, 13 kompetanser, 36 tilleggstyper, 344
+       regelverksreferanser); kontroll 213 uendret. De ti er kommunemasterne i kontrollmåling 6 (docs/41 §7).
+    3. `POST /api/gruppetjenester/fylkeskommune/mastere`: 65 uendret (190 regelverksreferanser); kontroll 65 uendret. Bare statusen per
+       master er endret, og den ligger ikke i basen.
+    4. `POST /api/gruppetjenester/statsforvalter/mastere`: 3 oppdatert (`sf:privat-gravsted`, `sf:laksefiske`, `sf:verneomrade`), 54 uendret
+       (190 regelverksreferanser); klageinstans 0 nye, 57 fantes; sentraliserte 0 nye, 15 fantes; kontroll 57 uendret.
+    5. `POST /api/gruppetjenester/fylkeskommune/instanser`, `…/statsforvalter/instanser` og `POST /api/kommunetjenester/instanser` (bare
+       tørrkjøring): modus kobling, 0 nye instanser og 0 nye koblinger (425, 296 og 11 503 finnes). Trenger ikke skrives.
+    6. Nettsiden: `python nettside/tools/eksporter-gruppetjenester.py` og `python nettside/tools/eksporter-kommunetjenester.py`.
+
 ## 6. Skjemakoblingen
 
 Tildelingen er den samme som for kommunene (`tildeling.py` og `KommunemasterTjeneste.Tildel`), med skjemareglene i fasitfilene. En klynge
@@ -252,6 +286,25 @@ skjemaene. Frøene er faste tall, ikke datoer (`presisjon/lag_utvalg.py`). Agent
     enkeltvedtak) og `sf:verneomrade` (naturmangfoldloven § 34 fjerde ledd andre punktum; noder i forskrift 1983 nr. 1385 kap. II uten tekst
     er tatt ut).
 
+- [Ny, kontrollmåling 6 2026-12-26] **Kontrollmåling 6.** De sju masterne som var rettet etter kontrollmåling 5, og de ti kommunemasterne som
+  var rettet etter den eller i jordlova-runden (docs/41 §7), ble vurdert av to nye juristagenter (K1, K2) på alle tre målene. De visste ikke
+  hva som var rettet. Det er en kontrollmåling, så den endrer ikke regelpresisjonen, bare statusen per master (`presisjon/utvalg-mastere-6.json`,
+  `svar-mastere-k1.json`, `svar-mastere-k2.json`, `maling-6.json`, `maling.json` → `kontrollmaling_6`). Begge sa riktig om hjemmelen for 6 av 7,
+  nivået for 5 av 7 og formål og resultat for 6 av 7.
+  - **Bekreftet** (8 av 10 rettede mål, nå sikre): hjemmel, nivå og formål for `fk:skoleskyss`, hjemmelen for `fk:akvakultur-lokalitet` og
+    formål og resultat for `sf:teieplikt`, `sf:digital-gravferdsmelding` og `sf:laksefiske`. `fk:skoleskyss`, `fk:akvakultur-lokalitet`,
+    `sf:teieplikt` og `sf:digital-gravferdsmelding` er sikre på alle tre målene.
+  - **Ikke bekreftet:** nivået for `sf:privat-gravsted` og hjemmelen for `sf:verneomrade`.
+  - **Rettet etter målingen** (`rettingsrunde/svar-maling-6.json`, usikre til de er målt på nytt):
+    - `sf:privat-gravsted`: nivået er regionalt skjønn. Begge sa at «særlige grunner» er et skjønn som ikke er bundet av forskrift, og at
+      ett embete ikke gjør skjønnet likt.
+    - `sf:laksefiske`: nivået er regionalt skjønn, og vassdragsforskrifta § 7 er tatt ut av hjemmelen og formålet. Begge sa at § 7 gir
+      fiskeregler for allmennheten, ikke regler for løyvet. Hjemmelen er forskrift 2021 nr. 797 § 6 og forskrift 2021 nr. 798 § 5, og tittelen
+      sier at løyvet gjelder uttak av rømt oppdrettsfisk.
+    - `sf:verneomrade`: begge sa at forskrift 2013 nr. 1223 gjelder nasjonalparkstyrene og verneområdestyrene, ikke statsforvalteren.
+      Forvaltningsmyndigheten står i hver verneforskrift og i Miljødirektoratets vedtak om forvaltningsmyndighet. Noden er tatt ut, og hjemmelen
+      er fortsatt usikker. Formål og resultat dekker nå også særskilt løyve etter § 34 fjerde ledd.
+
 Reglene i `data/fasit/presisjon.json` og `PRESISJON.md`: `fsm-master-hjemmel`, `fsm-master-formal-resultat`, `fsm-master-niva`,
 `fylkeskommunemaster-skjemakobling` og `statsforvaltermaster-skjemakobling`. Målt av KI, ikke av et menneske.
 
@@ -286,9 +339,16 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
   sa at lokalitetsklareringen er «kan … dersom» uten rettskrav (Ot.prp. nr. 61 (2004–2005) s. 57, omtalt i MarIus nr. 518). Forarbeidene er
   ikke i korpuset.
 - [Ny, måling 5 2026-12-26] **sf:privat-gravsted:** nivået er «lik i hele landet» etter definisjonen (ett embete for hele landet er ikke
-  variasjon), men vedtaket er et «kan» ved «særlige grunner». J1 mente regionalt skjønn, J2 lik. Står som usikker.
+  variasjon), men vedtaket er et «kan» ved «særlige grunner». J1 mente regionalt skjønn, J2 lik. Står som usikker. [ENDRET, kontrollmåling 6
+  2026-12-26] Begge de nye juristagentene sa regionalt skjønn; rettet og usikker til den er målt på nytt. Åpent: definisjonen av nivået sier
+  ikke om ett embete for hele landet er «regionalt».
 - [Ny, måling 5 2026-12-26] **sf:laksefiske:** J1 mener nivået er regionalt skjønn fordi løyvet er et «kan»-vedtak og vassdragsforskrifta § 7
   ikke gir regler om vilkårene for løyvet; J2 mener «kan ha regional forskrift» fordi § 7 gir regionale fiskeregler. Ikke endret.
+  [ENDRET, kontrollmåling 6 2026-12-26] Begge de nye juristagentene sa regionalt skjønn og at § 7 ikke hører til løyvet; rettet. Åpent:
+  § 7 (statsforvalterens regionale fiskeregler) er ikke modellert som egen tjeneste.
+- [Ny, kontrollmåling 6 2026-12-26] **sf:verneomrade:** hjemmelen er fortsatt usikker. Miljødirektoratets vedtak om forvaltningsmyndighet og
+  de enkelte verneforskriftene er ikke i korpuset. K1 og K2 var uenige om formål og resultat (K2 mente at særskilt løyve etter § 34 fjerde
+  ledd manglet); det er lagt til.
 - [Ny, måling 5 2026-12-26] **fk:skoleskyss:** rabattordningen etter opplæringsforskrifta § 8-2 er tatt som regional forskrift om innholdet i
   retten, ikke som pris. Begge agentene mente det; definisjonen sier at pris ikke teller.
 - [Ny, måling 5 2026-12-26] **To skjema som er feil i måling 5** (ikke rettet før neste runde): «Samarbeidsavtale som Læreplassgarantist»

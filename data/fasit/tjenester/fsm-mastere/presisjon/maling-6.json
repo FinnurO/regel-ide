@@ -1,0 +1,120 @@
+{
+ "runde": "6",
+ "terskel": 0.9,
+ "nedre_grense": 0.8,
+ "regel": "Riktig = begge agentene sier riktig; usikker teller som feil.",
+ "mastere": {
+  "fro": null,
+  "populasjon": 7,
+  "n": 7,
+  "hjemmel": {
+   "begge": {
+    "riktige": 6,
+    "n": 7,
+    "presisjon": 0.857,
+    "wilson95": [
+     0.487,
+     0.974
+    ],
+    "over_terskel": false
+   },
+   "k1": {
+    "riktige": 6,
+    "n": 7,
+    "presisjon": 0.857,
+    "wilson95": [
+     0.487,
+     0.974
+    ],
+    "over_terskel": false
+   },
+   "k2": {
+    "riktige": 6,
+    "n": 7,
+    "presisjon": 0.857,
+    "wilson95": [
+     0.487,
+     0.974
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "sf:verneomrade"
+   ],
+   "uenige": []
+  },
+  "niva": {
+   "begge": {
+    "riktige": 5,
+    "n": 7,
+    "presisjon": 0.714,
+    "wilson95": [
+     0.359,
+     0.918
+    ],
+    "over_terskel": false
+   },
+   "k1": {
+    "riktige": 5,
+    "n": 7,
+    "presisjon": 0.714,
+    "wilson95": [
+     0.359,
+     0.918
+    ],
+    "over_terskel": false
+   },
+   "k2": {
+    "riktige": 5,
+    "n": 7,
+    "presisjon": 0.714,
+    "wilson95": [
+     0.359,
+     0.918
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [
+    "sf:laksefiske",
+    "sf:privat-gravsted"
+   ],
+   "uenige": []
+  },
+  "formal_resultat": {
+   "begge": {
+    "riktige": 6,
+    "n": 7,
+    "presisjon": 0.857,
+    "wilson95": [
+     0.487,
+     0.974
+    ],
+    "over_terskel": false
+   },
+   "k1": {
+    "riktige": 7,
+    "n": 7,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.646,
+     1.0
+    ],
+    "over_terskel": false
+   },
+   "k2": {
+    "riktige": 6,
+    "n": 7,
+    "presisjon": 0.857,
+    "wilson95": [
+     0.487,
+     0.974
+    ],
+    "over_terskel": false
+   },
+   "enige_feil": [],
+   "uenige": [
+    "sf:verneomrade"
+   ]
+  }
+ }
+}

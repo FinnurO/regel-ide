@@ -48,6 +48,8 @@ SOK = {
     "veglova": ("kortnavn", "Veglova%"),
     "vass- og avløpsanleggslova": ("tittel", "%vass- og avløpsanlegg%(vass- og avløpsanleggslova)%"),
     "forskrift om miljørettet helsevern": ("tittel", "Forskrift om miljørettet helsevern"),
+    # [Ny, kontrollmåling 6 2026-12-26] skolehelsetjenesten med paragrafer (forskrift 19. oktober 2018 nr. 1584)
+    "forskrift om helsestasjons- og skolehelsetjenesten": ("kortnavn", "Forskrift om helsestasjons- og skolehelsetjenesten"),
     "folkehelseloven": ("kortnavn", "Folkehelseloven%"),
     "jordlova": ("kortnavn", "Jordlova%"),
     "gravplassloven": ("kortnavn", "Gravplassloven"),

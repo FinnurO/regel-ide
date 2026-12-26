@@ -8,7 +8,9 @@
   "hjemmelsrunden": "rettet_i_hjemmelsrunden: hjemmelen, hjemmelen for lokal forskrift eller lokal pris er rettet i hjemmelsrunden 2026-12-24 (fem juristagenter mot korpuset, modellererens avgjørelser i hjemmelsrunde/beslutninger.json). En nøkkel lokal_variasjon.lokalt_skjonn overstyrer teksten for lokalt skjønn.",
   "hjemmel_usikker": "Tekst: hjemmelen kan ikke kontrolleres i korpuset. Masteren får ikke status «sikker» for hjemmelen selv om lista holder terskelen (hjemmelsrunden 2026-12-24).",
   "rettet_i_nivarunde2": "Nivået, hjemmelen for lokal forskrift, lokalt skjønn, betinget eller lokal pris er rettet i nivårunde 2 (nivarunde2/beslutninger.json). Den nye målingen (presisjon/maling-niva2.json) er gjort etter rettingen.",
-  "etter_kontroll5": "Dimensjoner (hjemmel, niva, formal_resultat) som er rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json). De er «usikre» til de er målt på nytt."
+  "etter_kontroll5": "Dimensjoner (hjemmel, niva, formal_resultat) som er rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json). De er «usikre» til de er målt på nytt.",
+  "rettet_i_jordlova_runden": "Hjemmelen eller myndighetskilden er rettet i jordlova-runden 2026-12-26 (docs/41 §7): tildelingen til kommunen etter forskrift 8. desember 2003 nr. 1479 står nå i hjemmelen, og myndighetskilden for landbruksveg og skogfond er forskrift_tillagt. Målt i kontrollmåling 6.",
+  "etter_kontroll6": "Dimensjoner (hjemmel, niva, formal_resultat) som er rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json). De er «usikre» til de er målt på nytt."
  },
  "mastere": {
   "bolig-bostotte": {
@@ -171,7 +173,7 @@
    "rettet_i_nivarunden": true
   },
   "mhv-klage": {
-   "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern",
+   "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern § 4 andre og tredje ledd, § 7, § 9",
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
     "hjemmel_lokal_forskrift": null,
@@ -185,11 +187,15 @@
    ],
    "merknader": [
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Måleagent C1: resultatet beskrev kommunens egen aktivitet. Ikke målt på nytt.",
-    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at formålet beskrev kommunens aktivitet, ikke hvorfor tjenesten finnes, og var snevrere enn loven. Det er rettet."
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at formålet beskrev kommunens aktivitet, ikke hvorfor tjenesten finnes, og var snevrere enn loven. Det er rettet.",
+    "Rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json, juristagentene K1 og K2): én juristagent sa at forskriften var oppgitt uten paragraf; § 4 andre og tredje ledd, § 7 og § 9 er lagt til (den andre sa riktig)."
    ],
    "formal": "Beskytte befolkningen mot faktorer i miljøet som direkte eller indirekte kan ha negativ innvirkning på helsen, slik at virksomheter og eiendommer ikke medfører fare for helseskade eller helsemessig ulempe (folkehelseloven § 1 andre ledd og § 8; forskrift om miljørettet helsevern § 1).",
    "etter_kontroll5": [
     "formal_resultat"
+   ],
+   "etter_kontroll6": [
+    "hjemmel"
    ]
   },
   "bv-ettervern": {
@@ -831,9 +837,10 @@
    "merknader": [
     "Forskriften om nedsatt konsesjonsgrense (konsesjonsloven § 7) er statlig, med lokalt virkeområde. Den må hentes som statlig forskrift per kommune.",
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet gjenga virkemiddelet, ikke formålet i § 1. Ikke målt på nytt.",
-    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at formål og resultat er riktige. Begge sa at hjemmelen manglet tildelingen til kommunen (konsesjonsloven § 2 første ledd legger myndigheten til Kongen; forskrift 8. desember 2003 nr. 1479 § 1 første ledd gir den til kommunen) og vurderingsreglene i § 9 første ledd og § 11. Det er lagt til."
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at formål og resultat er riktige. Begge sa at hjemmelen manglet tildelingen til kommunen (konsesjonsloven § 2 første ledd legger myndigheten til Kongen; forskrift 8. desember 2003 nr. 1479 § 1 første ledd gir den til kommunen) og vurderingsreglene i § 9 første ledd og § 11. Det er lagt til.",
+    "Rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json, juristagentene K1 og K2): begge sa at § 9 a første ledd (priskontroll ved erverv av landbrukseiendom) og § 10 (kommuner med nedsatt konsesjonsgrense) manglet, og at forskrift om konsesjonsfrihet § 4 (egenerklæring) ikke bærer konsesjonsavgjørelsen. Lagt til og tatt ut."
    ],
-   "hjemmel": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 første og fjerde ledd, § 11, § 12; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet, unntatt konsesjon til selskaper med begrenset ansvar etter § 3 nr. 6, som statsforvalteren avgjør); forskrift om konsesjonsfrihet § 4",
+   "hjemmel": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 første og fjerde ledd, § 9a første ledd, § 10, § 11, § 12; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet, unntatt konsesjon til selskaper med begrenset ansvar etter § 3 nr. 6, som statsforvalteren avgjør)",
    "lokal_variasjon": {
     "hjemmel_lokal_forskrift": null,
     "niva": "lokalt_skjonn",
@@ -848,6 +855,9 @@
     "formal_resultat"
    ],
    "etter_kontroll5": [
+    "hjemmel"
+   ],
+   "etter_kontroll6": [
     "hjemmel"
    ]
   },
@@ -904,7 +914,7 @@
    "rettet_i_nivarunde2": true
   },
   "lb-vernskog": {
-   "hjemmel": "skogbrukslova § 12 første og andre ledd; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
+   "hjemmel": "skogbrukslova § 12 første, andre og tredje ledd; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
     "hjemmel_lokal_forskrift": null,
@@ -914,7 +924,8 @@
    "merknader": [
     "Vilkårene står i statsforvalterens regionale vernskogforskrift (skogbrukslova § 12), som ikke er i korpuset.",
     "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: «bebyggelse» står ikke i § 12, og loven nevner bare meldeplikt, ikke godkjenning. Ikke målt på nytt.",
-    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): én juristagent sa at formålet manglet § 12 første ledd andre punktum (sårbar skog opp mot fjellet eller ut mot havet); det er lagt til. Begge sa at § 12 andre ledd (meldeplikt) bør stå i hjemmelen; det er lagt til."
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): én juristagent sa at formålet manglet § 12 første ledd andre punktum (sårbar skog opp mot fjellet eller ut mot havet); det er lagt til. Begge sa at § 12 andre ledd (meldeplikt) bør stå i hjemmelen; det er lagt til.",
+    "Rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json, juristagentene K1 og K2): begge sa at myndighetskilden var feil: skogbrukslova § 12 gir statsforvalteren adgang til forskrift om vernskog, og det er den regionale vernskogforskriften, ikke en delegering, som legger behandlingen av hogstmeldingene til kommunen. Myndighetskilden er forskrift_tillagt, og § 12 tredje ledd (kommunens kunngjøring) er lagt til. Hjemmelen er fortsatt usikker: forskriftene er ikke i korpuset."
    ],
    "rettet_etter_maling": true,
    "hjemmel_usikker": "Kontrollmåling 5 2026-12-25: skogbrukslova § 12 andre ledd gir statsforvalteren adgang til forskrift med meldeplikt; meldeplikten og kommunens behandling av meldingen kommer fra den regionale vernskogforskriften, som ikke er i korpuset. Én juristagent sa riktig ut fra kommunenes egne sider, den andre usikker (Landbruksdirektoratets rapport 2025 sier at statsforvalteren i utgangspunktet behandler meldingene, og kommunen må få oppgaven i forskriften). Prop. 39 L (2026–2027) foreslår å lovfeste kommunens oppgave i § 12.",
@@ -927,6 +938,10 @@
    ],
    "etter_kontroll5": [
     "formal_resultat"
+   ],
+   "myndighetskilde": "forskrift_tillagt",
+   "etter_kontroll6": [
+    "hjemmel"
    ]
   },
   "skole-voksne": {
@@ -957,7 +972,19 @@
     "lokalt_skjonn": "Fritak er et «kan»-vedtak der kommunen vektlegger hevd, bruksstørrelse, avkastningsevne, behovet for tilleggsjord i området og søkerens livssituasjon (jordlova § 8a)."
    },
    "rettet_etter_maling": true,
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "hjemmel": "jordlova § 8a; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet)",
+   "merknader": [
+    "Rettet i jordlova-runden 2026-12-26 (docs/41 §7): tildelingen til kommunen sto bare som myndighetskilde «delegert_statlig», ikke i hjemmelen (samme mønster som konsesjon i kontrollmåling 5). Forskrift 8. desember 2003 nr. 1479 (i korpuset) § 1 første ledd: «Kommunen avgjør saker i henhold til jordlova §§ 8 annet og tredje ledd, 8a, 9 annet og femte ledd og 12 første ledd»; jordlova § 3 første ledd gir departementet hjemmel til tildelingen. Landbruks- og matdepartementets rundskriv M-2/2021 (driveplikt, omdisponering og deling) bygger på den samme fordelingen.",
+    "Rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json, juristagentene K1 og K2): begge sa at pliktarten er kompetanse: jordlova § 8a sier «kan … gi fritak», uten rettskrav (rundskriv M-2/2021 pkt. 7.4.3.1). Én sa at formålet beskrev driveplikten, ikke fritaket; formålet er skrevet om (den andre sa riktig)."
+   ],
+   "rettet_i_jordlova_runden": true,
+   "art": "kompetanse",
+   "formal": "Gi eier av jordbruksareal fritak fra driveplikten, helt eller for en tid, når hensynet til å holde arealet i hevd, bruksstørrelsen, avkastningsevnen og behovet for tilleggsjord i området ikke tilsier drift, eller søkerens livssituasjon tilsier det (jordlova § 8a, jf. § 8).",
+   "etter_kontroll6": [
+    "formal_resultat",
+    "hjemmel"
+   ]
   },
   "lb-omdisponering": {
    "lokal_variasjon": {
@@ -967,7 +994,20 @@
    },
    "styres_av_lokal_plan": true,
    "rettet_etter_maling": true,
-   "rettet_i_nivarunden": true
+   "rettet_i_nivarunden": true,
+   "hjemmel": "jordlova § 9; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet)",
+   "merknader": [
+    "Rettet i jordlova-runden 2026-12-26 (docs/41 §7): tildelingen til kommunen sto bare som myndighetskilde «delegert_statlig», ikke i hjemmelen (samme mønster som konsesjon i kontrollmåling 5). Forskrift 8. desember 2003 nr. 1479 (i korpuset) § 1 første ledd: «Kommunen avgjør saker i henhold til jordlova §§ 8 annet og tredje ledd, 8a, 9 annet og femte ledd og 12 første ledd»; jordlova § 3 første ledd gir departementet hjemmel til tildelingen. Landbruks- og matdepartementets rundskriv M-2/2021 (driveplikt, omdisponering og deling) bygger på den samme fordelingen.",
+    "Rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json, juristagentene K1 og K2): begge sa at pliktarten er kompetanse: jordlova § 9 andre ledd sier «kan i særlege høve gi dispensasjon», og søknaden kan avslås selv om det foreligger særlege høve (rundskriv M-2/2021 pkt. 4.4). Begge sa at formålet var for snevert (også dyrkbar jord, og dispensasjonen); formål og målgruppe er skrevet om."
+   ],
+   "rettet_i_jordlova_runden": true,
+   "art": "kompetanse",
+   "formal": "Verne dyrka og dyrkbar jord som grunnlag for matproduksjon, men gi samtykke til omdisponering i særlege høve når jordbruksinteressene etter en samlet vurdering bør vike (jordlova § 9 første og andre ledd).",
+   "malgruppe": "Eiere og andre med rett til å disponere dyrka eller dyrkbar jord (tiltakshavere)",
+   "etter_kontroll6": [
+    "formal_resultat",
+    "hjemmel"
+   ]
   },
   "alk-ambulerende": {
    "malgruppe": "Arrangører av sluttede selskap",
@@ -1057,7 +1097,7 @@
    "rettet_i_nivarunden": true
   },
   "ho-skolehelse": {
-   "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten",
+   "hjemmel": "hol § 3-1 første ledd, § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten § 3 første ledd nr. 2, § 5, § 6",
    "rettet_i_hjemmelsrunden": true,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
@@ -1068,11 +1108,15 @@
    "rettet_etter_maling": true,
    "merknader": [
     "Rettet etter målingen i nivårunde 2 (2026-12-25): begge måleagentene mente at omfanget fastsettes av kommunen innenfor «nødvendige» tjenester (hol § 3-1), altså lokalt_skjonn, som for de andre helse- og omsorgstjenestene. Ikke målt på nytt.",
-    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at nivået (lokalt skjønn) er riktig. Begge sa at formålet var for snevert etter forskriftens § 1; det er rettet."
+    "Rettet etter kontrollmåling 5 2026-12-25 (presisjon/maling-kontroll5.json): begge juristagentene sa at nivået (lokalt skjønn) er riktig. Begge sa at formålet var for snevert etter forskriftens § 1; det er rettet.",
+    "Rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json, juristagentene K1 og K2): begge sa at forskriften var oppgitt uten paragraf; § 3 første ledd nr. 2 (0–20 år), § 5 og § 6 bærer tilbudet. Lagt til, sammen med hol. § 3-1 første ledd."
    ],
    "formal": "Fremme psykisk og fysisk helse og gode sosiale og miljømessige forhold, forebygge sykdom og skader, utjevne sosiale helseforskjeller og forebygge, avdekke og avverge vold, overgrep og omsorgssvikt hos elever og ungdom (forskrift om helsestasjons- og skolehelsetjenesten § 1).",
    "etter_kontroll5": [
     "formal_resultat"
+   ],
+   "etter_kontroll6": [
+    "hjemmel"
    ]
   },
   "ho-legevakt": {
@@ -1224,8 +1268,11 @@
    ],
    "rettet_i_nivarunden": true,
    "merknader": [
-    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet var for snevert (forskriften § 1 og § 11). Ikke målt på nytt."
-   ]
+    "Rettet etter den uavhengige målingen av nivå og formål/resultat 2026-12-25: Begge måleagentene: formålet var for snevert (forskriften § 1 og § 11). Ikke målt på nytt.",
+    "Rettet i jordlova-runden 2026-12-26 (docs/41 §7): myndighetskilden var «delegert_statlig» fordi hjemmelteksten nevner skogbrukslova, men forskrift om skogfond o.a. § 12 og § 17 legger utbetaling og kontroll til kommunen; det er ingen delegering etter forskrift 2003 nr. 1479. Juristrunden 2026-12-24 foreslo det samme."
+   ],
+   "myndighetskilde": "forskrift_tillagt",
+   "rettet_i_jordlova_runden": true
   },
   "lb-produksjonstilskudd": {
    "hjemmel": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket § 2–6, § 9 første ledd",
@@ -1674,7 +1721,19 @@
     "lokalt_skjonn": "Samtykke beror på en samlet vurdering av bruksstruktur, vern av arealressursene, driftsmessige løsninger og ulemper for landbruket i området, og kan gis av hensyn til «busetjinga i området» (jordlova § 12 tredje og fjerde ledd)."
    },
    "rettet_i_nivarunden": true,
-   "ny_i_nivarunden": true
+   "ny_i_nivarunden": true,
+   "hjemmel": "jordlova § 12; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet)",
+   "merknader": [
+    "Rettet i jordlova-runden 2026-12-26 (docs/41 §7): tildelingen til kommunen sto bare som myndighetskilde «delegert_statlig», ikke i hjemmelen (samme mønster som konsesjon i kontrollmåling 5). Forskrift 8. desember 2003 nr. 1479 (i korpuset) § 1 første ledd: «Kommunen avgjør saker i henhold til jordlova §§ 8 annet og tredje ledd, 8a, 9 annet og femte ledd og 12 første ledd»; jordlova § 3 første ledd gir departementet hjemmel til tildelingen. Landbruks- og matdepartementets rundskriv M-2/2021 (driveplikt, omdisponering og deling) bygger på den samme fordelingen.",
+    "Statsforvalteren avgjør om en eiendom med flere registernummer er én driftsenhet (jordlova § 12 sjette ledd; forskrift 8. desember 2003 nr. 1479 § 3 nr. 4). Det er ikke en del av kommunens master.",
+    "Rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json, juristagentene K1 og K2): én juristagent sa at formålet var for snevert: vurderingen etter § 12 tredje og fjerde ledd gjelder tjenlig og variert bruksstruktur, vern av arealressursene og bosettingen, og § 12 gjelder også leie for mer enn 10 år. Formålet er skrevet om (den andre sa riktig)."
+   ],
+   "rettet_i_jordlova_runden": true,
+   "formal": "Sikre en tjenlig og variert bruksstruktur i landbruket og vern av arealressursene når landbrukseiendom deles eller leies bort for mer enn 10 år, samtidig som hensynet til bosettingen kan ivaretas (jordlova § 12 tredje og fjerde ledd, jf. § 1).",
+   "rettet_etter_maling": true,
+   "etter_kontroll6": [
+    "formal_resultat"
+   ]
   },
   "lb-nydyrking": {
    "lokal_variasjon": {
@@ -1692,7 +1751,19 @@
     "lokalt_skjonn": "Godkjenning etter landbruksfaglige og miljøfaglige vurderinger; kommunen kan godkjenne, sette vilkår eller nekte (forskrift om planlegging og godkjenning av landbruksveier § 3-2, § 3-3)"
    },
    "rettet_i_nivarunden": true,
-   "ny_i_nivarunden": true
+   "ny_i_nivarunden": true,
+   "myndighetskilde": "forskrift_tillagt",
+   "merknader": [
+    "Rettet i jordlova-runden 2026-12-26 (docs/41 §7): myndighetskilden var «delegert_statlig» fordi hjemmelteksten nevner skogbrukslova, men forskrift om planlegging og godkjenning av landbruksveier § 2-1 legger tillatelsen til kommunen («skriftlig tillatelse fra kommunen»); det er ingen delegering etter forskrift 2003 nr. 1479. Juristrunden 2026-12-24 foreslo det samme.",
+    "Rettet etter kontrollmåling 6 2026-12-26 (presisjon/maling-kontroll6.json, juristagentene K1 og K2): begge sa at formålet («planlegges forsvarlig») var for snevert: forskriften § 1-1 gjelder planlegging og bygging, landbruksfaglige helhetsløsninger, miljøverdier og fare for flom, erosjon og skred. Formål og resultat er skrevet om."
+   ],
+   "rettet_i_jordlova_runden": true,
+   "formal": "Sikre at planlegging, bygging og ombygging av landbruksveier gir landbruksfaglige helhetsløsninger, samtidig som det tas hensyn til miljøverdier og fare for flom, erosjon og skred (forskrift om planlegging og godkjenning av landbruksveier § 1-1, skogbrukslova § 7 andre ledd).",
+   "resultat": "Tillatelse til å bygge eller ombygge landbruksvei, eventuelt med vilkår.",
+   "rettet_etter_maling": true,
+   "etter_kontroll6": [
+    "formal_resultat"
+   ]
   },
   "vilt-ettersok": {
    "lokal_variasjon": {
@@ -2434,12 +2505,22 @@
   {
    "tema": "Kontrollmåling 5: tildelingen til kommunen i hjemmelteksten",
    "kilde": "kontrollmåling 5 2026-12-26",
-   "tekst": "Begge juristagentene sa at hjemmelen for konsesjon manglet tildelingen til kommunen (konsesjonsloven § 2 første ledd legger myndigheten til Kongen; forskrift 8. desember 2003 nr. 1479 § 1 første ledd gir den til kommunen). Det er rettet. Jordlova-masterne (driveplikt, deling, omdisponering) bygger på samme forskrift, men tildelingen står bare som myndighetskilde «delegert_statlig», ikke i hjemmelteksten. De er ikke målt i kontrollmålingen og er ikke endret."
+   "tekst": "Begge juristagentene sa at hjemmelen for konsesjon manglet tildelingen til kommunen (konsesjonsloven § 2 første ledd legger myndigheten til Kongen; forskrift 8. desember 2003 nr. 1479 § 1 første ledd gir den til kommunen). Det er rettet. Jordlova-masterne (driveplikt, deling, omdisponering) bygger på samme forskrift, men tildelingen står bare som myndighetskilde «delegert_statlig», ikke i hjemmelteksten. De er ikke målt i kontrollmålingen og er ikke endret. [LØST, jordlova-runden og kontrollmåling 6 2026-12-26] Tildelingen (forskrift 2003 nr. 1479 § 1 første ledd) står nå i hjemmelen for driveplikt, deling og omdisponering. Begge juristagentene i kontrollmåling 6 sa at tildelingen er riktig for alle tre, men at fritak fra driveplikt og omdisponering er kompetanse («kan»), ikke plikt; det er rettet. Landbruksveg og skogfond har fått myndighetskilden forskrift_tillagt (forskriftene legger oppgaven til kommunen; begge juristagentene sa riktig), og vernskog likeså."
   },
   {
    "tema": "Kontrollmåling 5: hjemmelen for vernskog",
    "kilde": "kontrollmåling 5 2026-12-26",
    "tekst": "Én juristagent sa riktig ut fra kommunenes egne sider (meldeplikt til kommunen, kommunen avgjør og kan sette vilkår); den andre usikker, fordi Landbruksdirektoratets rapport om forvaltning av vernskog (2025) sier at statsforvalteren i utgangspunktet behandler meldingene, og kommunen må få oppgaven i den regionale forskriften. Forskriftene er ikke i korpuset. Hjemmelen står som usikker."
+  },
+  {
+   "tema": "Kontrollmåling 6: status per master",
+   "kilde": "kontrollmåling 6 2026-12-26",
+   "tekst": "Ti kommunemastere ble målt av to nye juristagenter (K1, K2) på alle tre dimensjonene. Sikre etter målingen: tilskudd til etablering og tilpasning (alle tre), skogfond (alle tre), hjemmelen for deling og landbruksveg, nivået for alle ti, og formål og resultat for skolehelsetjenesten, klage på helseskadelige miljøforhold, konsesjon og vernskog. Rettet etter målingen og usikre til de er målt på nytt: hjemmelen for skolehelsetjenesten, klage på helseskadelige miljøforhold (forskriftsparagrafene manglet), konsesjon (§ 9 a og § 10 manglet; forskrift om konsesjonsfrihet § 4 tatt ut), driveplikt og omdisponering (pliktarten er kompetanse) og vernskog (myndighetskilden), og formål for driveplikt, deling, omdisponering og landbruksveg."
+  },
+  {
+   "tema": "Kontrollmåling 6: åpne punkter",
+   "kilde": "kontrollmåling 6 2026-12-26",
+   "tekst": "Hjemmelen for vernskog er fortsatt usikker: kommunens behandling av hogstmeldingene står i statsforvalterens regionale vernskogforskrifter, som ikke er i korpuset (Landbruksdirektoratet sier at statsforvalteren i utgangspunktet behandler meldingene). K1 regnet deling (jordlova § 12) som et grensetilfelle mellom plikt og kompetanse; begge sa at plikt er riktig, og den står. Myndighetskilden for skadefelling (juristrunden 2026-12-24) er ikke vurdert, fordi den ikke er delegert_statlig."
   }
  ]
 }

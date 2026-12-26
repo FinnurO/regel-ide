@@ -1,0 +1,72 @@
+{
+ "agent": "rettinger etter kontrollmåling 6 (modellerer; grunnlaget er svarene fra de to juristagentene K1 og K2, presisjon/svar-mastere-k1.json og -k2.json)",
+ "kontrollert": "2026-12-26",
+ "om": "Rettinger etter kontrollmåling 6 (docs/42 §7). Masterne her står som rettet etter målingen og er ikke «sikre» før de er målt på nytt. Leses etter svar-maling-5.json.",
+ "rettinger": [
+  {
+   "id": "sf:privat-gravsted",
+   "endringer": {
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null
+   },
+   "begrunnelse": "Kontrollmåling 6 (K1 og K2 einige): løyvet etter gravplassloven § 20 første ledd er eit «kan»-vedtak når «særlige grunner» ligg føre, utan rettskrav, og nasjonalt_lik krev rettskrav. Etter definisjonen er eit begunstigande «kan»-vedtak regionalt skjønn. Rettinga etter måling 5 (nasjonalt_lik fordi oppgåva er lagd til eitt embete) er teken tilbake: at oppgåva er sentralisert, gjer ikkje skjønnet bunde.",
+   "uklarhet_erstatter": true,
+   "uklarhet": "Nivået for ei sentralisert «kan»-oppgåve: etter kontrollmåling 6 (begge agentane) er nivået regionalt skjønn, fordi «kan» ved «særlige grunner» ikkje gir rettskrav. At berre eitt embete har oppgåva, gjer at variasjonen i praksis er mellom saker, ikkje mellom embete; definisjonen skil ikkje mellom dei to."
+  },
+  {
+   "id": "sf:laksefiske",
+   "endringer": {
+    "tittel": "Løyve til anna fiske etter anadrom laksefisk for å ta ut rømd oppdrettsfisk",
+    "niva": "lokalt_skjonn",
+    "hjemmel_lokal_forskrift": null,
+    "hjemmel_tekst": "forskrift om fiske etter anadrome laksefisk i sjøen § 6 første ledd; forskrift om fiske etter anadrome laksefisk i vassdrag § 5 første ledd",
+    "kontroll": [
+     [
+      "forskrift/2021/03/15/797",
+      "6"
+     ],
+     [
+      "forskrift/2021/03/15/798",
+      "5"
+     ]
+    ],
+    "formal": "Gjere det mogleg å fiske ut rømd oppdrettsfisk ved fiske til andre tider og med andre reiskapar i område med stort innslag av rømd oppdrettsfisk, utan nemneverdig negativ verknad på bestandane av laks, sjøaure og sjørøye (sjøforskrifta § 6 første ledd, vassdragsforskrifta § 5 første ledd). Uttak av rømd fisk av eige tiltak (§ 6 andre ledd og § 5 andre ledd) er ikkje enkeltvedtak og ikkje ein del av tenesta."
+   },
+   "begrunnelse": "Kontrollmåling 6 (K1 og K2 einige): nivået bygde på vassdragsforskrifta § 7, men reglane statsforvaltaren fastset der (grensa for anadrom strekning, innlandsfiske på anadrom strekning, fredingssoner ved fisketrapp), er ikkje vilkår for løyvet og ikkje ei teneste til ein brukar. Løyvet etter sjøforskrifta § 6 og vassdragsforskrifta § 5 er eit «kan»-vedtak: regionalt skjønn. § 7 og «lokale fiskereglar» er tekne ut av masteren (tittel, hjemmel og formål); K2: held ein § 7 inne, ville nivået blitt «påkravd», ikkje «mogleg».",
+   "uklarhet_erstatter": true,
+   "uklarhet": "Statsforvaltarens fastsetjing etter vassdragsforskrifta § 7 (anadrom strekning, innlandsfiske på anadrom strekning, fredingssoner) er ikkje lenger ein del av masteren. Ho er ikkje modellert som eiga oppgåve."
+  },
+  {
+   "id": "sf:verneomrade",
+   "endringer": {
+    "hjemmel_tekst": "naturmangfoldloven § 48 (forvaltningsmyndigheten «kan» gjøre unntak), § 34 fjerde ledd andre punktum (særskilt tillatelse etter verneforskriften, blant annet til motorferdsel) og § 62. For fredninger etter de eldre naturvernlovene er forvaltningsansvar og dispensasjonsmyndighet lagt til statsforvalteren ved kgl.res. 1983 (forskrift 1983 nr. 1385) kap. I, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven følger statsforvalterens myndighet av den enkelte verneforskriften, eller av Miljødirektoratets vedtak om forvaltningsmyndighet når verneforskriften overlater det til direktoratet (ingen av delene er i korpuset). Miljødirektoratet kan i stedet legge myndigheten til et nasjonalpark- eller verneområdestyre (§ 62 andre ledd tredje punktum); delegering 2013 nr. 1223 gjelder styrene, ikke statsforvalteren.",
+    "kontroll": [
+     [
+      "lov/2009/06/19/100",
+      "48"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "34"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "62"
+     ],
+     [
+      "lov/2009/06/19/100",
+      "77"
+     ],
+     {
+      "eli": "https://lovdata.no/eli/forskrift/1983/07/26/1385/nor",
+      "eid": "kap-I/ledd-1"
+     }
+    ],
+    "formal": "Sikre at verneverdiane i verneområde blir tekne vare på, men opne for tiltak og ferdsel som verneforskrifta tillèt etter søknad når det er foreineleg med verneformålet (naturmangfoldloven § 34 fjerde ledd), og for unntak som ikkje strir mot verneformålet eller påverkar verneverdiane nemneverdig, eller som tryggleik eller vesentlege samfunnsinteresser krev (§ 48 første ledd).",
+    "resultat": "Dispensasjon etter naturmangfoldloven § 48 eller særskilt løyve etter verneforskrifta (mellom anna til motorferdsel), med vilkår, eller avslag."
+   },
+   "begrunnelse": "Kontrollmåling 6: begge agentane svarte «usikker» på hjemmelen: det som kan kontrollerast (§ 48, § 34 fjerde ledd, 1983 nr. 1385 kap. I, § 77), er rett, men tildelinga for område verna etter naturmangfoldloven står i verneforskriftene eller i Miljødirektoratets vedtak, som ikkje er i korpuset. Begge sa at delegering 2013 nr. 1223 gjeld styra, ikkje statsforvaltaren; noden er teken ut av hjemmellista, og teksten seier no kva vedtaket gjeld. K2 sa at formål og resultat berre dekte dispensasjon etter § 48, ikkje særskilt løyve etter verneforskrifta (§ 34 fjerde ledd); det er lagt til. Hjemmelen er framleis usikker (avgjerd 7).",
+   "uklarhet": null
+  }
+ ]
+}

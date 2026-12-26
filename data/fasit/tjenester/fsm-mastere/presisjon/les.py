@@ -4,6 +4,8 @@
   python les.py p <eli-del> <paragraf> [<paragraf> ...]        -> paragrafteksten, f.eks.  p lov/2023/06/09/30 29-1 18-3
   python les.py g <eli-del> <regex>                           -> setninger som passer, med paragrafnummer
   python les.py h <eli-del>                                   -> paragrafene med overskrift
+  python les.py t <eli-del> [<fra-tegn>]                      -> hele teksten (20 000 tegn om gangen), også for vedtak uten paragrafer
+                                                                 [Ny, kontrollmåling 6 2026-12-26]
 
 <eli-del> er delen av ELI-en mellom «/eli/» og «/nor», for eksempel lov/2005/06/17/64 eller forskrift/2024/06/03/900.
 """
@@ -46,6 +48,9 @@ if m == 'finn':
         print(r['e'], '|', r['tittel'], '|', r['kortnavn'] or '', '|', r['ikraft_status'] or '')
     sys.exit()
 rot = last(sys.argv[2])
+if m == 't':
+    fra = int(sys.argv[3]) if len(sys.argv) > 3 else 0
+    t = txt(rot); print(t[fra:fra + 20000]); print(f'\n[{fra}–{min(fra + 20000, len(t))} av {len(t)} tegn]'); sys.exit()
 for a in rot.iter(NS + 'article'):
     n = nr(a); h = a.find(NS + 'heading'); h = txt(h) if h is not None else ''
     if m == 'h': print(n, h)

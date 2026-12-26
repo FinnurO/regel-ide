@@ -1,0 +1,192 @@
+{
+ "fro": null,
+ "n": 7,
+ "populasjon": 7,
+ "populasjon_beskrivelse": "Kontrollmåling, ikke tilfeldig: masterne som er rettet etter kontrollmåling 5 (maling.json).",
+ "utvalg": [
+  {
+   "id": "fk:skoleskyss",
+   "gruppe": "fylkeskommune",
+   "navn": "Skoleskyss for elevar i grunnskolen og vidaregåande opplæring",
+   "omrade": "Samferdsel / opplæring",
+   "pliktart": "plikt",
+   "formal": "Sikre at elevar i grunnskolen og vidaregåande opplæring og deltakarar i opplæring for vaksne som bur langt frå skolen, treng båttransport eller treng skyss på grunn av nedsett funksjonsevne, skade eller sjukdom, kjem seg gratis og forsvarleg til og frå opplæringa (oppll. §§ 4-1, 9-1, 21-1 og 28-7 første ledd). Skyss i grunnskolen på grunn av særleg farleg eller vanskeleg skoleveg er kommunen sitt ansvar.",
+   "resultat": "Vedtak om skyss, tilrettelagd skyss eller skyssgodtgjersle, og for elevar i vidaregåande opplæring reisefølgje og tilsyn.",
+   "malgruppe": [
+    "elevar i grunnskolen",
+    "elevar i vidaregåande opplæring",
+    "deltakarar i opplæring for vaksne"
+   ],
+   "hjemmel": "oppll. § 28-7 første og andre ledd, jf. § 4-1 (grunnskolen, unnateke særleg farleg eller vanskeleg skoleveg, som kommunen har ansvaret for), § 4-3 første og andre ledd (forsvarleg skyss), § 9-1, § 9-2 (reisefølgje og tilsyn), § 21-1 første til tredje ledd og § 21-3 første og andre ledd (opplæring for vaksne); opplæringsforskrifta § 8-1 og § 8-2 (rabattordning); statsforvaltaren kan gi pålegg ved usemje (§ 28-7 fjerde ledd)",
+   "hjemler_i_korpuset": [
+    "lov/2023/06/09/30 §4-1",
+    "lov/2023/06/09/30 §4-3",
+    "lov/2023/06/09/30 §9-1",
+    "lov/2023/06/09/30 §9-2",
+    "lov/2023/06/09/30 §21-1",
+    "lov/2023/06/09/30 §21-3",
+    "lov/2023/06/09/30 §28-7",
+    "forskrift/2024/06/03/900 §8-1",
+    "forskrift/2024/06/03/900 §8-2"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Opplæringsforskrifta § 8-2 første ledd, jf. oppll. § 9-1 femte ledd: for område med godt utbygd kollektivtilbod kan fylkeskommunen gi forskrift om ei rabattordning med subsidierte reisekort for ungdom framfor gratis skyss eller full skyssgodtgjersle. Det avgjer innhaldet i retten, ikkje berre prisen.",
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "fk:akvakultur-lokalitet",
+   "gruppe": "fylkeskommune",
+   "navn": "Klarering av lokalitet for akvakultur",
+   "omrade": "Havbruk",
+   "pliktart": "kompetanse",
+   "formal": "Sikre at akvakultur blir lokalisert miljømessig forsvarleg og etter ei avveging av arealinteressene i sjø og ferskvatn.",
+   "resultat": "Vedtak om klarering, endring eller utviding av lokalitet.",
+   "malgruppe": [
+    "akvakulturverksemder (søkjarar om klarering av lokalitet)"
+   ],
+   "hjemmel": "akvakulturloven § 6 (første ledd: «kan ... gi tillatelse ... dersom»; andre ledd: forskrift om kva søknader fylkeskommunane behandlar), § 15 og § 16; laksetildelingsforskriften § 3-1 (søknaden blir behandla av fylkeskommunen), § 8-1, § 8-3 og § 8-10; andre arter-forskriften § 4 tredje ledd, § 7 og § 9",
+   "hjemler_i_korpuset": [
+    "lov/2005/06/17/79 §6",
+    "lov/2005/06/17/79 §16",
+    "forskrift/2022/11/07/1929 §3-1",
+    "forskrift/2022/11/07/1929 §8-1",
+    "forskrift/2022/11/07/1929 §8-3",
+    "forskrift/2022/11/07/1929 §8-10",
+    "forskrift/2004/12/22/1799 §4",
+    "forskrift/2004/12/22/1799 §7",
+    "forskrift/2004/12/22/1799 §9"
+   ],
+   "variasjonsniva": "lokalt_skjonn",
+   "etikett": "regionalt skjønn",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:privat-gravsted",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til privat gravstad for urne",
+   "omrade": "Gravferd",
+   "pliktart": "kompetanse",
+   "formal": "Gi høve til gravlegging utanfor gravplass når særlege grunnar ligg føre.",
+   "resultat": "Løyve med vilkår.",
+   "malgruppe": [
+    "privatpersonar som søkjer om å anleggje privat gravstad for askeurne"
+   ],
+   "hjemmel": "gravplassloven § 20 første ledd",
+   "hjemler_i_korpuset": [
+    "lov/1996/06/07/32 §20"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  },
+  {
+   "id": "sf:teieplikt",
+   "gruppe": "statsforvalter",
+   "navn": "Fritak frå teieplikt for vitneprov",
+   "omrade": "Rettsvesen",
+   "pliktart": "plikt",
+   "formal": "Sikre at domstolane får nødvendige opplysningar i saka, samtidig som teieplikta blir halden der openberring kan skade allmenne interesser eller vere urimeleg overfor den som har krav på hemmeleghald.",
+   "resultat": "Samtykke til at vitnet kan forklare seg eller beviset førast utan hinder av teieplikta, eller grunngitt avslag.",
+   "malgruppe": [
+    "partar og domstolar som treng vitneprov eller bevis frå kommunalt eller fylkeskommunalt tilsette med lovbestemt teieplikt innanfor dei delegerte områda (barnevern, introduksjon og integrering, NAV, kommunal forvaltning)"
+   ],
+   "hjemmel": "straffeprosessloven § 118 og tvisteloven § 22-3 (departementet samtykkjer), delegert til statsforvaltaren ved delegeringsvedtak 05.10.2012 nr. 955 (barnevern), 19.06.2024 nr. 1377 (integrering og introduksjon), 05.07.2022 nr. 1304 kap. II og III og 31.05.2012 nr. 474 (kommunalt tilsette i NAV)",
+   "hjemler_i_korpuset": [
+    "lov/1981/05/22/25 §118",
+    "lov/2005/06/17/90 §22-3",
+    "forskrift/2012/10/05/955 kap-I/ledd-1",
+    "forskrift/2024/06/19/1377 kap-I/ledd-1/punkt-1",
+    "forskrift/2024/06/19/1377 kap-I/ledd-1/punkt-2",
+    "forskrift/2022/07/05/1304 kap-II/ledd-1",
+    "forskrift/2022/07/05/1304 kap-III/ledd-1",
+    "forskrift/2012/05/31/474 ledd-1"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:verneomrade",
+   "gruppe": "statsforvalter",
+   "navn": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde)",
+   "omrade": "Miljø",
+   "pliktart": "kompetanse",
+   "formal": "Sikre at verneverdiane i verneområde blir tekne vare på, men opne for tiltak som ikkje strir mot verneformålet eller påverkar verneverdiane nemneverdig, eller som tryggleik eller vesentlege samfunnsinteresser krev.",
+   "resultat": "Dispensasjon med vilkår, eller avslag.",
+   "malgruppe": [
+    "tiltakshavarar, grunneigarar og andre som søkjer om tiltak eller motorferdsel i verneområde"
+   ],
+   "hjemmel": "naturmangfoldloven § 48 (forvaltningsmyndigheten «kan» gjøre unntak), § 34 fjerde ledd andre punktum (særskilt tillatelse etter verneforskriften, blant annet til motorferdsel) og § 62. For fredninger etter de eldre naturvernlovene er forvaltningsansvar og dispensasjonsmyndighet lagt til statsforvalteren ved kgl.res. 1983 (forskrift 1983 nr. 1385) kap. I, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven fastsettes forvaltningsmyndigheten og de særskilte tillatelsesbestemmelsene i den enkelte verneforskriften (ikke i korpuset), eller Miljødirektoratet legger den til et nasjonalpark- eller verneområdestyre (§ 62 andre ledd tredje punktum, jf. delegering 2013 nr. 1223).",
+   "hjemler_i_korpuset": [
+    "lov/2009/06/19/100 §48",
+    "lov/2009/06/19/100 §34",
+    "lov/2009/06/19/100 §62",
+    "lov/2009/06/19/100 §77",
+    "forskrift/1983/07/26/1385 kap-I/ledd-1",
+    "forskrift/2013/10/14/1223 ledd-1"
+   ],
+   "variasjonsniva": "lokal_forskrift_pakrevd",
+   "etikett": "områdeforskrift fra Kongen",
+   "hjemmel_regional_forskrift": "Verneforskrift fastsett av Kongen i statsråd for kvart område (naturmangfoldloven § 34 første ledd, jf. fjerde ledd), ikkje av statsforvaltaren.",
+   "regional_pris": null,
+   "myndighetskilde": "delegert_statlig"
+  },
+  {
+   "id": "sf:laksefiske",
+   "gruppe": "statsforvalter",
+   "navn": "Løyve til anna fiske etter anadrom laksefisk og til uttak av rømd oppdrettsfisk; lokale fiskereglar",
+   "omrade": "Miljø / fiske",
+   "pliktart": "kompetanse",
+   "formal": "Gjere det mogleg å fiske ut rømd oppdrettsfisk ved fiske til andre tider og med andre reiskapar i område med stort innslag av rømd oppdrettsfisk, utan nemneverdig negativ verknad på bestandane av laks, sjøaure og sjørøye (sjøforskrifta § 6 første ledd, vassdragsforskrifta § 5 første ledd). Statsforvaltaren fastset òg grensa for anadrom strekning, reglar for fiske etter innlandsfisk på anadrom strekning og fredingssoner (vassdragsforskrifta § 7); dei anadrome fiskereglane i kvart vassdrag fastset Miljødirektoratet. Uttak av rømd fisk av eige tiltak (§ 6 andre ledd og § 5 andre ledd) er ikkje enkeltvedtak og ikkje ein del av tenesta.",
+   "resultat": "Løyve til fiske til andre tider og med andre reiskapar i område med mykje rømd oppdrettsfisk (forskrift om fiske etter anadrome laksefisk i sjøen § 6, i vassdrag § 5).",
+   "malgruppe": [
+    "fiskarar og fiskerettshavarar i sjø og vassdrag med anadrom laksefisk"
+   ],
+   "hjemmel": "forskrift om fiske etter anadrome laksefisk i sjøen § 6; forskrift om fiske etter anadrome laksefisk i vassdrag § 5 og § 7",
+   "hjemler_i_korpuset": [
+    "forskrift/2021/03/15/797 §6",
+    "forskrift/2021/03/15/798 §5",
+    "forskrift/2021/03/15/798 §7"
+   ],
+   "variasjonsniva": "lokal_forskrift_mulig",
+   "etikett": "regional forskrift mulig",
+   "hjemmel_regional_forskrift": "Statsforvaltaren fastset anadrom strekning, reglar for innlandsfisk på anadrom strekning og fredingssoner (vassdragsforskrifta § 7).",
+   "regional_pris": null,
+   "myndighetskilde": "forskrift_tillagt"
+  },
+  {
+   "id": "sf:digital-gravferdsmelding",
+   "gruppe": "statsforvalter",
+   "navn": "Tilknyting til Digital gravferdsmelding",
+   "omrade": "Gravferd",
+   "pliktart": "kompetanse",
+   "formal": "Gjere det mogleg for etterlatne å løyse oppgåver og val etter gravplasslova digitalt, gjennom ei felles løysing som gravplassmyndigheiter, krematorium og gravferdsbyrå knyter seg til.",
+   "resultat": "Godkjend tilknyting (avtale) med vilkår, eller avslag.",
+   "malgruppe": [
+    "lokale gravplassmyndigheiter (kyrkjelege fellesråd eller kommunar)",
+    "krematorium",
+    "gravferdsbyrå"
+   ],
+   "hjemmel": "gravplassloven § 25 første ledd; forskrift 5. juni 2024 nr. 940 om Digital gravferdsmelding § 3 første ledd (kommunar der gravplassmyndigheita brukar løysinga), § 4 første ledd (statsforvaltaren kan stille vilkår for tilknyting) og § 5 (behandlingsansvar)",
+   "hjemler_i_korpuset": [
+    "lov/1996/06/07/32 §25",
+    "forskrift/2024/06/05/940 §3",
+    "forskrift/2024/06/05/940 §4",
+    "forskrift/2024/06/05/940 §5"
+   ],
+   "variasjonsniva": "nasjonalt_lik",
+   "etikett": "lik i hele landet",
+   "hjemmel_regional_forskrift": null,
+   "regional_pris": null,
+   "myndighetskilde": "lov_direkte"
+  }
+ ]
+}
