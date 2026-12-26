@@ -3,15 +3,24 @@
 # Formatet er det samme som kommune-mastere.json (KommunemasterFil i C#), slik at importen og tildelingen gjenbrukes, pluss felt for
 # gjelder_forvaltningsniva, målgruppeteller, sentralisering og klager. Bare regler og lesing (SELECT) av korpuset; ingen KI, ikke lovdata.no.
 #
-# Kjør: python lag_fsm_mastere.py   (krever podman-containeren regel-ide-postgres-1 for kontrollen av hjemlene, og forarbeid/cache for bygg.py)
+# Kjør: python lag_fsm_mastere.py [--ut <mappe>]   (krever podman-containeren regel-ide-postgres-1; bare SELECT mot basen i REGELIDE_DB, standard regelide)
+# [ENDRET, fsg-generatoren 2026-12-26, docs/42 §3] Reproduserbar: resultatet avhenger bare av repoet og korpuset. forarbeid/cache gjøres lik
+# korpuset hver gang (sjekk.sikre), så en tom eller gammel cache gir samme filer. --ut skriver alle filene i en annen mappe (brukes av
+# sjekk_reproduserbar.py, som kjører generatoren to ganger og sammenligner med filene i repoet).
 # Rett i rettelser.json eller forarbeidet og kjør skriptet på nytt. Rediger aldri de genererte filene.
-import collections, contextlib, io, json, pathlib, re, sys
+import argparse, collections, contextlib, io, json, pathlib, re, sys
 
 sys.stdout.reconfigure(encoding='utf-8')
 HER = pathlib.Path(__file__).resolve().parent
 TJ = HER.parent
 REPO = TJ.parents[2]
 sys.path.insert(0, str(HER / 'forarbeid'))
+# Hvor filene skrives. Standard er stedene i repoet; main() kan sette en annen mappe (--ut), der alle filene havner flatt.
+UT = None
+
+
+def utsti(standard):
+    return pathlib.Path(UT) / standard.name if UT else standard
 import bygg  # noqa: E402
 from hent import q  # noqa: E402
 
@@ -142,7 +151,7 @@ def n_skjema(rader, mal):
 def lag(gk):
     g = GRUPPER[gk]
     with contextlib.redirect_stdout(io.StringIO()):
-        doc, rader = bygg.bygg(gk, g['kilde'], g['modul'], g['kand'])
+        doc, rader = bygg.bygg(gk, g['kilde'], g['modul'], g['kand'], ut_mappe=UT)
     kand = doc['kandidater']
     # [Ny, oppfølgingen av #607 2026-12-25] Mastere som ikke finnes i forarbeidet (rettelser.json «nye_mastere»), for eksempel
     # sf:digital-gravferdsmelding etter spørsmål 3 i måling 4.
@@ -331,7 +340,7 @@ def lag(gk):
 
     # ---------------- Klager (bare SF) ----------------
     klager = []
-    fk_sti = TJ / GRUPPER['fk']['fil']
+    fk_sti = utsti(TJ / GRUPPER['fk']['fil'])  # [ENDRET, fsg-generatoren] fila som nettopp ble laget, også med --ut
     fk_ider = {m['id']: m for m in json.load(open(fk_sti, encoding='utf-8'))['mastere']} if gk == 'sf' else {}
     for c in klage_kand:
         spec = klager_r[c['id']]
@@ -411,10 +420,10 @@ def lag(gk):
                  + [dict(id=t['id'], tittel=t['navn'], hjemmel_tekst=None, **v, klynger=[], skjema=n_skjema(rader, 'tillegg:' + t['id']))
                     for t in doc['tilleggstyper'] for k, v in TATT_UT_TILLEGG.items() if t['id'] == k],
         klager=klager, ikke_mastere=ikke_mastere, uklarheter=avgjor(UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere)), teller=teller)
-    json.dump(ut, open(TJ / g['fil'], 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+    json.dump(ut, open(utsti(TJ / g['fil']), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     json.dump(dict(kilde=g['kilde'], beskrivelse='Skjemaene i kilden med eier (aktøren i skjemakoblinger, lag aktør) og klynge (normalisert navn). '
                    'Laget av lag_fsm_mastere.py fra data/fasit/skjema/rapport/' + g['kilde'] + '.json.', skjema=skjema),
-              open(HER / f"skjema-{g['niva']}.json", 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+              open(utsti(HER / f"skjema-{g['niva']}.json"), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     print(gk, json.dumps(teller, ensure_ascii=False))
     return ut
 
@@ -456,7 +465,7 @@ def kantfil():
                noder={n: dict(begrep=b, term=n) for n, b in R['begreper'].items()}, kanter=kanter, ikke_modellert=[])
     mappe = REPO / 'data' / 'fasit' / 'strukturmodell' / 'fsm-klager'
     mappe.mkdir(exist_ok=True)
-    json.dump(doc, open(mappe / 'kanter.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+    json.dump(doc, open(utsti(mappe / 'kanter.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     print('kantfil:', len(kanter), 'kanter')
 
 
@@ -497,6 +506,9 @@ UKLARHETER = {
 }
 
 if __name__ == '__main__':
+    _a = argparse.ArgumentParser()
+    _a.add_argument('--ut', help='skriv alle filene i denne mappa i stedet for i repoet')
+    UT = _a.parse_args().ut
     lag('fk')
     lag('sf')
     kantfil()

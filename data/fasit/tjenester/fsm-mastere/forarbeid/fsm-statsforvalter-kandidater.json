@@ -668,7 +668,7 @@
     {
      "klynge": "avtale om tilknyting til digital gravferdsmelding",
      "skjema": 1,
-     "enheter": 2,
+     "enheter": 1,
      "eksempel": "Avtale om tilknyting til Digital Gravferdsmelding",
      "hjemmel_rapport": [
       "Gravplassloven § 25 første ledd"
@@ -676,10 +676,9 @@
     }
    ],
    "antall_skjema": 1,
-   "antall_enheter": 2,
+   "antall_enheter": 1,
    "enheter": [
-    "STATSFORVALTAREN I MØRE OG ROMSDAL",
-    "STATSFORVALTAREN I VESTLAND"
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
    ],
    "ytre_lister": {}
   },
@@ -1720,25 +1719,17 @@
     {
      "klynge": "petroleumslege og dykkerlege",
      "skjema": 1,
-     "enheter": 9,
+     "enheter": 1,
      "eksempel": "Petroleumslege og dykkerlege",
      "hjemmel_rapport": [
-      "Forskrift om helsekrav for personer til havs § 7"
+      "Forskrift om helsekrav for personer til havs § 7 andre ledd"
      ]
     }
    ],
    "antall_skjema": 1,
-   "antall_enheter": 9,
+   "antall_enheter": 1,
    "enheter": [
-    "STATSFORVALTAREN I MØRE OG ROMSDAL",
-    "STATSFORVALTAREN I VESTLAND",
-    "STATSFORVALTEREN I AGDER",
-    "STATSFORVALTEREN I INNLANDET",
-    "STATSFORVALTEREN I NORDLAND",
-    "STATSFORVALTEREN I TROMS OG FINNMARK",
-    "STATSFORVALTEREN I TRØNDELAG",
-    "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
-    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+    "STATSFORVALTAREN I ROGALAND"
    ],
    "ytre_lister": {}
   },

@@ -1,6 +1,7 @@
 # Bygger fsm-*-kandidater.json fra kand_fk/kand_sf + rapportene (skjemaene) + korpus-cache. Ingen DB-skriving, ingen KI.
 import json, re, sys, collections, importlib
 sys.stdout.reconfigure(encoding='utf-8')
+import sjekk
 from sjekk import para, arts
 import rett
 # [ENDRET, byggesaken 2026-12-25] Stiene er relative til repoet (forarbeidet lå i scratchpaden).
@@ -33,9 +34,13 @@ def norm(n):
     n = re.sub(r'\b(20\d\d(/20\d\d|-20\d\d)?)\b', '', n)
     return re.sub(r'\s+', ' ', n).strip(' -–:')
 
-def bygg(gruppe, kilde, modul, ut):
+def bygg(gruppe, kilde, modul, ut, ut_mappe=None):
+    # [ENDRET, fsg-generatoren 2026-12-26, docs/42 §3] ut_mappe: hvor kandidatfila skrives (sjekk_reproduserbar.py skriver i en midlertidig mappe).
     M = importlib.import_module(modul); K = M.K
     forst = rett.anvend(gruppe, K)
+    # [Ny, fsg-generatoren 2026-12-26] Cachen gjøres lik korpuset før kontrollen, så resultatet ikke avhenger av hva som tilfeldigvis ligger i
+    # forarbeid/cache (årsaken til at #617 måtte lappe fasitfilene for hånd).
+    sjekk.sikre({eli for c in K for eli, _ in c['kontroll']})
     KM = sorted(K, key=lambda c: 0 if c['id'] in getattr(M, 'FORST', []) else 1)
     rap = json.load(open(R + kilde + '.json', encoding='utf-8'))['Resultater']
     tildelt = collections.defaultdict(list); tillegg = collections.defaultdict(list); intern = []; ikke = []; feil = []
@@ -97,7 +102,8 @@ def bygg(gruppe, kilde, modul, ut):
         usikker = c['usikker'] if 'usikker' in c else ('hjemmel_usikker' in (c.get('merknad') or '') or not c['kontroll'])
         for eli, p in c['kontroll']:
             t = para(eli, p)
-            st = 'funnet' if t else ('paragraf_ikke_funnet' if arts(eli) is not None else 'ikke_i_cache')
+            # [ENDRET, fsg-generatoren 2026-12-26] «ikke_i_cache» kan ikke lenger skje: etter sjekk.sikre mangler fila bare når kilden ikke er i korpuset.
+            st = 'funnet' if t else ('paragraf_ikke_funnet' if arts(eli) is not None else 'ikke_i_korpus')
             if not t: usikker = True
             kontroll.append(dict(eli='https://lovdata.no/eli/' + eli + '/nor', paragraf='§ ' + p, status=st, utdrag=(t or '')[:180]))
         d = {k: c.get(k) for k in ('id','navn','omrade','art','rolle','malgruppe','formal','resultat','hjemmel','sentralisert','merknad')}
@@ -134,7 +140,7 @@ def bygg(gruppe, kilde, modul, ut):
     doc = dict(beskrivelse=f'Forarbeid: mastertjenester for gruppen «{gruppe}». Maskinelt foreslått og kontrollert mot korpuset (bare lesing). Ikke godkjent.',
                kilde=kilde, dato='2026-12-25', sammendrag=sam, kandidater=out, tilleggstyper=til,
                ikke_tjeneste_skjema=sorted({x['navn'] for x in intern}), skjema_feil_gruppe=[dict(navn=x['navn'], aktorer=x['aktor_navn']) for x in feil], ikke_plassert=[dict(navn=x['navn'], tema=x['tema'], art=x['art']) for x in ikke])
-    json.dump(doc, open(S + ut, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(doc, open(pathlib.Path(ut_mappe or S) / ut, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     print(gruppe, json.dumps(sam, ensure_ascii=False))
     print(' ikke plassert:', [x['navn'][:50] for x in ikke][:80])
     return doc, rader

@@ -1,8 +1,11 @@
 import json, os, subprocess, sys, re, pathlib
-def q(sql, db="regelide"):
+# [ENDRET, fsg-generatoren 2026-12-26, docs/42 §3] Basen kan velges med REGELIDE_DB (for eksempel regelide_test); standard er den delte basen.
+# Alltid en lesetransaksjon (bare SELECT).
+DB = os.environ.get("REGELIDE_DB", "regelide")
+def q(sql, db=None):
     env = dict(os.environ, MSYS_NO_PATHCONV="1")
     wrapped = f"set default_transaction_read_only=on; begin read only; select coalesce(json_agg(t),'[]'::json) from ({sql}) t; commit;"
-    r = subprocess.run(["podman", "exec", "-i", "regel-ide-postgres-1", "psql", "-U", "postgres", "-d", db, "-At", "-v", "ON_ERROR_STOP=1"],
+    r = subprocess.run(["podman", "exec", "-i", "regel-ide-postgres-1", "psql", "-U", "postgres", "-d", db or DB, "-At", "-v", "ON_ERROR_STOP=1"],
                        input=wrapped.encode("utf-8"), capture_output=True, env=env)
     if r.returncode: raise RuntimeError(r.stderr.decode("utf-8", "replace"))
     lines = [l for l in r.stdout.decode("utf-8").splitlines() if l.strip() not in ("SET", "BEGIN", "COMMIT")]

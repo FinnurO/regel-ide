@@ -5058,7 +5058,7 @@
     }
    },
    "skjema": 2,
-   "enheter_med_skjema": 2
+   "enheter_med_skjema": 1
   }
  ],
  "tilleggstyper": [
@@ -6028,7 +6028,7 @@
    "formal": "Overprøve kommunen sine landbruksvedtak.",
    "resultat": "Klagevedtak.",
    "hjemmel_tekst": "jordlova § 4; konsesjonsloven § 2 (siste ledd); skogbrukslova § 21",
-   "hjemmel_usikker": true,
+   "hjemmel_usikker": false,
    "deler": [
     {
      "kant": {
@@ -6584,7 +6584,7 @@
   "skjema_feil_gruppe": 11,
   "skjema_ikke_plassert": 27,
   "skjema_med_flere_mal": 26,
-  "enheter_med_skjema": 13,
+  "enheter_med_skjema": 14,
   "medlemmer": 10,
   "flyttede": 0
  }

@@ -88,6 +88,48 @@ public class GruppemasterTests(EmbeddedPostgresFixture fixture)
     }
 
     /// <summary>
+    /// [Ny, fsg-generatoren 2026-12-26, docs/42 §3] Er skjemalista i fasiten (skjema-&lt;nivå&gt;.json) generert fra den rapporten som ligger i
+    /// repoet? I #617 ble rapporten fra skjemakoblingen oppdatert (petroleumslegene til Statsforvalteren i Rogaland), men skjemalista ble ikke
+    /// generert på nytt og viste fortsatt én rad per embete. Testen trenger ingen base: hvert par (handling, aktør) i lista skal være en aktør
+    /// i rapporten og omvendt, og telleren og masterne i fasitfila skal stemme med lista. Selve generatoren kontrolleres av
+    /// fsm-mastere/sjekk_reproduserbar.py (to kjøringer mot basen).
+    /// </summary>
+    [Fact]
+    public void Skjemalista_og_tellerne_er_generert_fra_rapporten_i_repoet()
+    {
+        var mappe = FinnMappe();
+        var rapportmappe = Path.Combine(Directory.GetParent(mappe)!.FullName, "skjema", "rapport");
+        foreach (var o in new[] { Masteroppsett.Fylkeskommune, Masteroppsett.Statsforvalter })
+        {
+            using var fasit = JsonDocument.Parse(File.ReadAllText(Path.Combine(mappe, o.Fasitfil)));
+            var kilde = fasit.RootElement.GetProperty("skjemakilde").GetString()!;
+            using var rapport = JsonDocument.Parse(File.ReadAllText(Path.Combine(rapportmappe, kilde + ".json")));
+            var fraRapport = rapport.RootElement.GetProperty("Resultater").EnumerateArray()
+                .SelectMany(r => r.GetProperty("Aktorer").EnumerateArray())
+                .Where(a => a.TryGetProperty("Utfall", out var u) && u.GetString() == "aktor"
+                            && a.TryGetProperty("Id", out var id) && id.ValueKind == JsonValueKind.String
+                            && a.TryGetProperty("HandlingId", out var h) && h.ValueKind == JsonValueKind.String)
+                .Select(a => (Handling: a.GetProperty("HandlingId").GetString()!, Aktor: a.GetProperty("Id").GetString()!))
+                .ToHashSet();
+            using var liste = JsonDocument.Parse(File.ReadAllText(Path.Combine(mappe, "fsm-mastere", $"skjema-{o.Forvaltningsniva}.json")));
+            var skjema = liste.RootElement.GetProperty("skjema").EnumerateArray()
+                .Select(s => (Handling: s.GetProperty("handling_id").GetString()!, Aktor: s.GetProperty("aktor_id").GetString()!)).ToList();
+            Assert.Equal(kilde, liste.RootElement.GetProperty("kilde").GetString());
+            Assert.Equal(skjema.Count, skjema.Distinct().Count());
+            var mangler = fraRapport.Except(skjema).Take(5).ToList();
+            var foreldet = skjema.Except(fraRapport).Take(5).ToList();
+            Assert.True(mangler.Count == 0 && foreldet.Count == 0,
+                $"{o.Forvaltningsniva}: skjemalista er ikke generert fra rapporten {kilde}.json (kjør lag_fsm_mastere.py). " +
+                $"Mangler i lista: {string.Join(", ", mangler)}. Ikke i rapporten: {string.Join(", ", foreldet)}.");
+            var teller = fasit.RootElement.GetProperty("teller");
+            Assert.Equal(skjema.Count, teller.GetProperty("skjema_i_kilden").GetInt32());
+            Assert.Equal(skjema.Select(s => s.Aktor).Distinct().Count(), teller.GetProperty("enheter_med_skjema").GetInt32());
+            Assert.Equal(fasit.RootElement.GetProperty("mastere").EnumerateArray().Sum(m => m.GetProperty("skjema").GetInt32()),
+                teller.GetProperty("skjema_til_master").GetInt32());
+        }
+    }
+
+    /// <summary>
     /// [Ny, prosjekteierens avgjørelse 2026-12-25, docs/42 §3] Oslo kommune er medlem av både kommunene og fylkeskommunene:
     /// <list type="bullet">
     /// <item>Hvilke grupper er Oslo kommune medlem av? Kommunene (eget forvaltningsnivå) først, så fylkeskommunene, ikke statsforvalterne.</item>
