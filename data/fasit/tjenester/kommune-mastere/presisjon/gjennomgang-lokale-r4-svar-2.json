@@ -1,0 +1,456 @@
+{
+ "bunke": "2",
+ "vurderinger": [
+  {
+   "id": "aeea0950beb4",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Informasjonsside med satser for 2024–2026 og lenke til én bestemt forskrift (lokal_id LF/forskrift/2018-11-26-2021). Datoen 18.12.2023 i tittelen er trolig en endringsdato.",
+   "riktig_kobling": null,
+   "begrunnelse": "Siden henviser entydig til den vedtatte VA-gebyrforskriften og har gjeldende satser. Det er en ren gebyrforskrift, så egenbetaling på va-tilknytning er riktig."
+  },
+  {
+   "id": "ec171a807c3e",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Feltet dato=1981-03-13 er forurensningslovens dato, ikke forskriftens (fastsatt 15.12.2005). Teksten er nesten identisk med den felles Øst-Finnmark-forskriften (Vardø-kortet).",
+   "riktig_kobling": null,
+   "begrunnelse": "Renovasjonsforskriften er vedtatt av kommunestyret, ligger på kommunens regelverksside og har et gebyrkapittel. Det er en full forskrift, så lokal_forskrift er riktig."
+  },
+  {
+   "id": "4876e4cf1f1f",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "forslagsversjon (forslag lagt fram til vedtak)",
+   "signal": "URL-en inneholder «/tidligere-saker/forslag-til-ny-forskrift/». PDF-en er laget 14.02.2026, men teksten sier «Fastsatt … 24. mars 2026», altså var datoen fylt inn før vedtaket.",
+   "riktig_kobling": "Samme kobling, men kilden bør være den vedtatte versjonen (kunngjøring eller lokal Lovdata-ID), ikke forslaget.",
+   "begrunnelse": "Innholdet er en forskrift om skolekretser som trolig ble vedtatt 24.03.2026, men kilden er forslagsdokumentet fra saksgangen. Om den vedtatte teksten avviker, går ikke fram."
+  },
+  {
+   "id": "a8afa43a10b8",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden har kronesatser gjeldende fra 01.01.26.",
+   "riktig_kobling": null,
+   "begrunnelse": "Gjeldende byggesaksgebyr med satser, koblet som egenbetaling på pbl-tillatelse."
+  },
+  {
+   "id": "795c365122d8",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "tidsavgrenset prøveordning (mulig utløpt)",
+   "signal": "Teksten sier «toårig prøveordning» og «Frå haustsemesteret 2023», og den er signert av kommunedirektøren, ikke vedtatt av kommunestyret.",
+   "riktig_kobling": null,
+   "begrunnelse": "Opptaksretningslinjene og elevreglementet er reelle lokale vilkår. Gratisordningen var en toårig prøve fra høsten 2023 og kan ha gått ut."
+  },
+  {
+   "id": "4bfdf2ce6821",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Teksten har eget kapittel V om klage og henviser til eiendomsskatteloven § 20 om klagenemnd.",
+   "riktig_kobling": null,
+   "begrunnelse": "Kommunens eiendomsskattevedtekter regulerer takst og klage, så egne_vilkar på eskatt-klage er rimelig."
+  },
+  {
+   "id": "ebb719df9998",
+   "a": "feil",
+   "b": "riktig",
+   "monster": "høringsutkast",
+   "signal": "Teksten har «Fastsatt av Asker kommunestyre (dato)» og «trer i kraft [straks/dato]». funnet_paa inneholder «/horing-forskrift-…», og filnavnet har «_med-endringer» (sporede endringer).",
+   "riktig_kobling": "Bruk den vedtatte forskriften om ordensregler for voksenopplæringen (lokal Lovdata-ID), med samme master og avvikstype.",
+   "begrunnelse": "Dokumentet er høringsutkastet med plassholdere for vedtaksdato og ikrafttredelse, ikke en vedtatt forskrift."
+  },
+  {
+   "id": "b5e2a2426e8f",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "hjemlet i opphevet lov (gammel opplæringslov)",
+   "signal": "Teksten viser til «Opplæringslova § 2-9 og § 2-10» og har vedtaksdatoer 1999 og 2016. URL-en ligger under én skole (/sodorp-skole/). Det er ingen forskriftshjemmel etter opplæringslova 2023.",
+   "riktig_kobling": "Kommunens forskrift om ordensreglar etter opplæringslova 2023, hvis den finnes.",
+   "begrunnelse": "Ordensreglementet har regler om bortvising, men bygger på loven som ble opphevet 1.8.2024. Ny lov krever forskrift om ordensreglar, så reglementet er trolig erstattet."
+  },
+  {
+   "id": "35109dd94176",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Teksten har «GEBYRREGULATIV FOR SYKKYLVEN KOMMUNE 2026», vedtak 15.12.25 og kronesatser for utsleppsløyve og tilsyn.",
+   "riktig_kobling": null,
+   "begrunnelse": "Gjeldende gebyrregulativ for mindre avløpsanlegg, riktig koblet som egenbetaling på avl-utslipp."
+  },
+  {
+   "id": "89fb785ded4d",
+   "a": "feil",
+   "b": "riktig",
+   "monster": "utløpt versjon (periode passert)",
+   "signal": "Tittel og URL har «2020-2024», og sluttåret er eldre enn dagens år. funnet_paa er «/politikk/for-politikere», ikke en tjenesteside.",
+   "riktig_kobling": "Retningslinjer for 2024–2028, hvis de finnes. Ellers ingen kobling.",
+   "begrunnelse": "Retningslinjene gjelder bevillingsperioden 2020–2024, som er utløpt. Koblingen til salg og skjenking ville vært riktig for en gjeldende versjon."
+  },
+  {
+   "id": "883e6f4ea88e",
+   "a": "usikker",
+   "b": "feil",
+   "monster": "reglement kalt forskrift uten lovhjemmel (feil avvikstype)",
+   "signal": "Teksten oppgir «§ 1. Hjemmel: Avtale mellom SFO og barnets foresatte» og har verken lovhjemmel eller vedtaksdato. Den ligger under én skole (/benterud-skole/).",
+   "riktig_kobling": "skole-sfo, egne_vilkar",
+   "begrunnelse": "Dokumentet er et ordensreglement som kaller seg forskrift, men hjemmelen er avtale og ikke lov. Da er det vilkår, ikke en lokal forskrift."
+  },
+  {
+   "id": "5139a12cf457",
+   "a": "feil",
+   "b": "usikker",
+   "monster": "lenkeside med flere årganger (uten satser)",
+   "signal": "Siden har bare PDF-lenker for 2025, 2026 og 2027 og ingen kronebeløp. Tittelen dekker plan, bygg, oppmåling, seksjonering og konsesjon.",
+   "riktig_kobling": "Bruk 2026-regulativet som kilde. Et samleregulativ bør også kobles til pbl-privat-plan, matr-deling og seksjonering, ikke bare pbl-tillatelse.",
+   "begrunnelse": "Kilden er en lenkeside uten selve satsene, og hvilken årgang som menes er uklart. Samleregulativet er koblet til bare én master."
+  },
+  {
+   "id": "64eb5c7ee0ce",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "mulig utdatert versjon (henviser til eldre lovgrunnlag)",
+   "signal": "Teksten har «I medhold av byskatteloven §§ 4 og 5 jf eiendomsskatteloven § 33» og «sakkyndig ankenemnd», som er eldre terminologi fra før klagenemnd-ordningen.",
+   "riktig_kobling": null,
+   "begrunnelse": "Eiendomsskattevedtektene regulerer takst og klage, men lovgrunnlaget og terminologien tyder på en gammel versjon som ikke er ajourført."
+  },
+  {
+   "id": "0f977ad1a182",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": "kunngjøringsliste som kilde-URL (svak kilde, ikke feil)",
+   "signal": "kilde_url er «/kunngjoringer/», en lang liste med mange saker. Tittelen ender på «- Lovdata».",
+   "riktig_kobling": null,
+   "begrunnelse": "Kunngjøringen gjelder en ny VA-gebyrforskrift vedtatt 19.06.2023 (i kraft 1.1.2024) med entydig lokal_id. Koblingen er riktig, men kilden bør være forskriften selv."
+  },
+  {
+   "id": "a064f352c217",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden har kronesatser for oppretting av grunneiendom, men oppgir ikke år.",
+   "riktig_kobling": null,
+   "begrunnelse": "Prisregulativ for oppmåling etter matrikkelloven, riktig koblet som egenbetaling på matr-deling."
+  },
+  {
+   "id": "509c4f30833c",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "hjemlet i opphevet lov (gammel opplæringslov)",
+   "signal": "Teksten viser til «§ 13-7 i Opplæringsloven», siden er publisert 20.06.2018 og har ingen vedtaksdato. Ny lov (§ 4-5) krever forskrift om SFO.",
+   "riktig_kobling": "Kommunens SFO-forskrift etter ny opplæringslov (lokal_forskrift), hvis den finnes.",
+   "begrunnelse": "SFO-vedtektene med opptak, betaling og oppsigelse er reelle vilkår, men bygger på opphevet lov og er trolig erstattet av en forskrift."
+  },
+  {
+   "id": "6bd39ce2e58d",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden lenker både til lokal Lovdata-ID LF/forskrift/2025-01-30-135 og til kommunens PDF.",
+   "riktig_kobling": null,
+   "begrunnelse": "Forskriften om skoleregler fra 2025 er gitt etter ny lov og regulerer reaksjoner. lokal_forskrift er riktig."
+  },
+  {
+   "id": "da0a3a68c528",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Informasjonsside om eiendomsgebyrer som lenker til forskriften (lokal_id LF/forskrift/2023-03-07-331, kap. 4 VA) og til prisliste for 2026.",
+   "riktig_kobling": null,
+   "begrunnelse": "Siden henviser entydig til én vedtatt gebyrforskrift, så egenbetaling på va-tilknytning er riktig."
+  },
+  {
+   "id": "87543aa68345",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Teksten har «Fastsatt … ved kommunestyret 15. juni 2017 med hjemmel i … § 3-2 a».",
+   "riktig_kobling": null,
+   "begrunnelse": "Lovpålagt forskrift om tildeling av langtidsopphold, riktig master og avvikstype."
+  },
+  {
+   "id": "680e52f6e068",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Teksten har «Fastsatt av Kristiansand kommunestyre 28. November 2019» og hjemmel i forurensningsloven § 26.",
+   "riktig_kobling": null,
+   "begrunnelse": "Full slamtømmingsforskrift med gebyrregler, så lokal_forskrift er riktig selv om den ble funnet på gebyrsiden."
+  },
+  {
+   "id": "36b8e60d3724",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Vedtektene regulerer søknad, opptak og prioritering.",
+   "riktig_kobling": null,
+   "begrunnelse": "Kulturskolevedtekter, riktig som egne_vilkar."
+  },
+  {
+   "id": "519fc201439b",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Filnavnet har «Vedtatt 25.6.2024», og vedtektene trer i kraft 01.08.2024.",
+   "riktig_kobling": null,
+   "begrunnelse": "Gjeldende vedtekter for de kommunale barnehagene."
+  },
+  {
+   "id": "627abb06c287",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "URL-en har «prisregulativ-2026», og siden har kronesatser.",
+   "riktig_kobling": null,
+   "begrunnelse": "Gjeldende gebyr for seksjonering."
+  },
+  {
+   "id": "90b70e5db70b",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "lenkeside – regelen ligger i ett vedlegg",
+   "signal": "Siden har bare en kort innledning og én PDF-lenke (939 kB). Perioden 2024–2028 står på siden.",
+   "riktig_kobling": "Samme kobling, med PDF-en som kilde.",
+   "begrunnelse": "De gjeldende retningslinjene finnes, men ikke på kildesiden. Henvisningen er entydig, så feilen er rettbar ved å følge lenken."
+  },
+  {
+   "id": "216c016fbf35",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Teksten har «vedtatt av kommunestyret den 28.10.25». Feltet dato=2023-06-09 er opplæringslovas dato, ikke forskriftens.",
+   "riktig_kobling": null,
+   "begrunnelse": "Oppdatert forskrift om skolekretser, kunngjort 2025-12-08. Riktig master og avvikstype."
+  },
+  {
+   "id": "523a89a0d4d0",
+   "a": "feil",
+   "b": "usikker",
+   "monster": "tom side (bare tittel og navigasjon, ingen regel eller lenke)",
+   "signal": "Siden har ingen brødtekst og ingen fil-lenke, bare brødsmulesti og kontaktinfo.",
+   "riktig_kobling": null,
+   "begrunnelse": "Kilden inneholder ikke vedtektene. Det går heller ikke fram om Muggoppen er en kommunal eller privat barnehage."
+  },
+  {
+   "id": "43fdebb1ae07",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "lenkeside – regelen ligger i ett vedlegg",
+   "signal": "Siden lenker til PDF-en «Vedtekter for kommunale barnehager sor-odal 2025» og ligger under én barnehage (/tronbol-barnehage/).",
+   "riktig_kobling": "Samme kobling, med PDF-en som kilde.",
+   "begrunnelse": "Vedtektene for de kommunale barnehagene finnes i vedlegget, ikke på siden."
+  },
+  {
+   "id": "727a9d2de21a",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "lenkeside – regelen ligger i ett vedlegg",
+   "signal": "Siden har bare navigasjon og én lenke, ingen skjenke- eller salgstider.",
+   "riktig_kobling": "Samme kobling, med PDF-en som kilde.",
+   "begrunnelse": "Retningslinjene for perioden 2024–2027 er gjeldende, men ligger i et vedlegg."
+  },
+  {
+   "id": "22b16b096538",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "PDF-en er en bildeutskrift laget 19.06.2023 og er den eneste forskriftslenken på gebyrsiden. Gebyrtabellene for 2026 står på siden.",
+   "riktig_kobling": null,
+   "begrunnelse": "Lokal forskrift om VA-gebyr er en ren gebyrforskrift, så egenbetaling er riktig. «rev 2» er trolig gjeldende revisjon."
+  },
+  {
+   "id": "9247eb3ac78f",
+   "a": "feil",
+   "b": "riktig",
+   "monster": "informasjonsside uten satser",
+   "signal": "Siden handler om avlesing av vannmåler og har ingen kronebeløp. Prislisten ligger i et dokument fra økonomiplan 2025–2028 (2025).",
+   "riktig_kobling": "Lærdals gjeldende gebyrregulativ eller gebyrforskrift for VA.",
+   "begrunnelse": "Kilden beskriver vannmålere og har ingen regel eller satser. Vedlegget er et økonomiplandokument fra 2025."
+  },
+  {
+   "id": "a38e64c50782",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Teksten har «Regulativ for byggesaksbehandling … 2026» med kronesatser.",
+   "riktig_kobling": null,
+   "begrunnelse": "Gjeldende byggesaksgebyr."
+  },
+  {
+   "id": "b54f4d8e39db",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Tittelen er «Barnehagevedtekter for kommunale barnehagar i Samnanger», og kilden er PDF-en selv.",
+   "riktig_kobling": null,
+   "begrunnelse": "Kommunale barnehagevedtekter, egne_vilkar på bhg-plass. PDF-innholdet er ikke lest i detalj."
+  },
+  {
+   "id": "1c5cc8343013",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Det er en handlingsplan med innbakte retningslinjer for 2024–2028, funnet under «temaplaner-strategier». Vedtaksstatus står ikke på siden.",
+   "riktig_kobling": null,
+   "begrunnelse": "De alkoholpolitiske retningslinjene i en gjeldende rusmiddelpolitisk handlingsplan dekker salg og skjenking. Vedtak er ikke bekreftet."
+  },
+  {
+   "id": "7655472c0158",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden lenker under «Gjeldende regler for permisjon» til lokal_id LF/forskrift/2025-04-24-1049.",
+   "riktig_kobling": null,
+   "begrunnelse": "Entydig henvisning til en gjeldende permisjonsforskrift, så skole-permisjon med lokal_forskrift er riktig."
+  },
+  {
+   "id": "2c0c4c4103a5",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden har satser «vedtatt i kommunestyremøtet 11.12.2025».",
+   "riktig_kobling": null,
+   "begrunnelse": "Gjeldende SFO-priser, egenbetaling."
+  },
+  {
+   "id": "b00b08920d98",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Teksten har «Vedtatt av kommunestyret: 13.11.2018».",
+   "riktig_kobling": null,
+   "begrunnelse": "Vedtekter for den kommunale barnehagen."
+  },
+  {
+   "id": "39f4700d299d",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden har betalingsreglene (§§ 1–13) og lenke til «Prisar 2026 – Gebyrliste».",
+   "riktig_kobling": null,
+   "begrunnelse": "Gebyrreglene står på siden, og satsene ligger i 2026-listen."
+  },
+  {
+   "id": "86078c5cf28a",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden har kronesatser, men oppgir ikke år.",
+   "riktig_kobling": null,
+   "begrunnelse": "Byggesaksgebyr med satser."
+  },
+  {
+   "id": "41164eed30ed",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden kaller den «Gjeldende lokal forskrift», med lokal_id LTII/forskrift/2008-09-18-1085.",
+   "riktig_kobling": null,
+   "begrunnelse": "Lokal utslippsforskrift etter forurensningsforskriften kap. 12, riktig koblet til avl-utslipp som lokal_forskrift."
+  },
+  {
+   "id": "b3690d488028",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Forskriften har hjemmel i opplæringslova § 4-5 og er revidert 23.03.2026. funnet_paa er forsiden, og URL-en har «?q=» (funnet via nettstedsøk).",
+   "riktig_kobling": null,
+   "begrunnelse": "Gjeldende SFO-forskrift, lokal_forskrift er riktig."
+  },
+  {
+   "id": "334e37e2fb58",
+   "a": "feil",
+   "b": "feil",
+   "monster": "privat aktør",
+   "signal": "Teksten har «FrikultBarnehagen AS eies av Frikult AS» og «godkjent av selskapets generalforsamling». Filnavnet har «-as-».",
+   "riktig_kobling": null,
+   "begrunnelse": "Dokumentet er vedtektene til en privat barnehage, lagt ut på kommunens oversiktsside, og er ikke Rana kommunes regel."
+  },
+  {
+   "id": "0c9349ca7f9b",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "hjemlet i opphevet lov (gammel opplæringslov)",
+   "signal": "Teksten har «hjemlet i Opplæringslovens § 13-7», «Vedtatt … desember 2020» og filnavnet «vedtekter-sfo-2020». Den ligger under én skoles side.",
+   "riktig_kobling": "Kommunens SFO-forskrift etter ny opplæringslov § 4-5, hvis den finnes.",
+   "begrunnelse": "SFO-vedtektene fra 2020 bygger på opphevet lov og er trolig erstattet, eller burde vært det, av en forskrift."
+  },
+  {
+   "id": "91ab5ba3e10c",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "URL-sluggen «kriterier-for-tildeling-av-barnehageplass» stemmer ikke med tittelen, men innholdet er vedtektene.",
+   "riktig_kobling": null,
+   "begrunnelse": "Vedtekter for de kommunale barnehagene."
+  },
+  {
+   "id": "a88b53b1dc19",
+   "a": "feil",
+   "b": "riktig",
+   "monster": "lenkeside med flere årganger (uten satser)",
+   "signal": "Siden har PDF-lenker for 2026 og 2025 og ingen kronebeløp.",
+   "riktig_kobling": "Samme kobling, med 2026-PDF-en som kilde.",
+   "begrunnelse": "Kilden er en lenkeside, og flere årganger gjør henvisningen tvetydig."
+  },
+  {
+   "id": "4bc202e61da2",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Siden har satser gjeldende fra 1.1.2026.",
+   "riktig_kobling": null,
+   "begrunnelse": "Plangebyr, riktig koblet til pbl-privat-plan."
+  },
+  {
+   "id": "e3836d367cf5",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Filen er lastet opp 11.02.2026, og siden sier at kommunestyret vedtar vedtektene.",
+   "riktig_kobling": null,
+   "begrunnelse": "Gjeldende barnehagevedtekter. PDF-innholdet er ikke lest i detalj."
+  },
+  {
+   "id": "53f247d2199d",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "svært gammel versjon (før gjeldende lov)",
+   "signal": "Teksten har «Vedtatt i Loppa kommunestyre 12. desember 1994» og viser til «teknisk styre» og «avgiftsregulativet». Den er eldre enn vass- og avløpsanleggslova 2012.",
+   "riktig_kobling": null,
+   "begrunnelse": "Tilknytningsreglementet ligger fortsatt på kommunens regelverksside, men er 30 år gammelt og trolig erstattet av abonnementsvilkår og gebyrforskrift."
+  },
+  {
+   "id": "869fe5b18544",
+   "a": "usikker",
+   "b": "riktig",
+   "monster": "lenkeside – regelen ligger i vedlegg",
+   "signal": "Siden har ingen kronebeløp, bare lenke til prisliste (Framsikt 2026) og til en gebyrforskrift datert 12.12.2024.",
+   "riktig_kobling": "Samme kobling, med gebyrforskriften eller 2026-prislisten som kilde.",
+   "begrunnelse": "Satsene finnes, men ikke på kildesiden. Kommunen har også en egen gebyrforskrift som bør være kilden."
+  },
+  {
+   "id": "97d195c35f8d",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": null,
+   "signal": "Informasjonsside med lenke til forskriften (lokal_id LF/forskrift/2020-05-07-3397) og til gebyrlisten for 2026.",
+   "riktig_kobling": null,
+   "begrunnelse": "Entydig henvisning til en ren gebyrforskrift, så egenbetaling er riktig."
+  },
+  {
+   "id": "8ecdf2a4b513",
+   "a": "riktig",
+   "b": "riktig",
+   "monster": "interkommunal forskrift på IKS-domene, iks-felt ikke satt (merknad)",
+   "signal": "kilde_url ligger på ofas.no (renovasjonsselskapet), og iks=null. Teksten har «Fastsatt av Berlevåg, Båtsfjord, Vardø, Nesseby, Tana og Sør Varanger» og ikrafttredelse 25.01.2006. Feltet dato=1981-03-13 er forurensningslovens dato.",
+   "riktig_kobling": "Samme kobling, men iks-feltet bør settes til ØFAS.",
+   "begrunnelse": "Felles renovasjonsforskrift for Øst-Finnmark, også vedtatt av Vardø, med gebyrkapittel. lokal_forskrift er riktig."
+  }
+ ],
+ "instrukser_i_kildene": "ingen"
+}
