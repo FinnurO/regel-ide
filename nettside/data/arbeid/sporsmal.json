@@ -45,16 +45,6 @@
    ]
   },
   {
-   "id": "s-dykkerlege",
-   "tema": "Skjema",
-   "tittel": "Hvem godkjenner petroleums- og dykkerleger?",
-   "bakgrunn": "Skjemaet er koblet til ni statsforvalterembeter, med § 7 i helsekravforskriften som hjemmel. Andre ledd sier «Helsedirektoratet eller den det bemyndiger», og korpuset sier ikke at oppgaven er gitt til et bestemt embete.",
-   "sporsmal": "Skal koblingen endres, og i så fall til Helsedirektoratet eller til ett embete?",
-   "pr": [
-    602
-   ]
-  },
-  {
    "id": "s-baerum",
    "tema": "Kommunenes tjenester",
    "tittel": "Bærum kommunes lokale regler",
@@ -62,26 +52,6 @@
    "sporsmal": "Skal vi be kommunen om tilgang, eller la Bærum stå uten lokale regler?",
    "pr": [
     592
-   ]
-  },
-  {
-   "id": "s-to-mastere",
-   "tema": "Kommunenes tjenester",
-   "tittel": "37 skjema som peker mot to ulike tjenester",
-   "bakgrunn": "For 37 kommuneskjema gir de eldre skjemareglene én tjeneste og den nye koblingen en annen. Forslagene venter.",
-   "sporsmal": "Kan et menneske avgjøre hvilken tjeneste hvert av de 37 skjemaene hører til?",
-   "pr": [
-    600
-   ]
-  },
-  {
-   "id": "s-landbrukstilskudd",
-   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-   "tittel": "Hvem eier avløsningstilskuddet og landbrukstilskudd som kommunen avgjør?",
-   "bakgrunn": "For avløsningstilskuddet og for tilskudd i landbruket der kommunen fatter vedtaket, er det ikke avgjort om tjenesten hører til kommunene, fylkeskommunene eller statsforvalterne.",
-   "sporsmal": "Hvem skal eie disse tjenestene?",
-   "pr": [
-    604
    ]
   },
   {

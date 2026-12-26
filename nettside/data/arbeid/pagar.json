@@ -6,14 +6,24 @@
  "merknad": "Statusen oppdateres når arbeidet er flettet. Da flytter det til «Hva som er gjort».",
  "arbeid": [
   {
-   "id": "p-uklarheter-avg",
-   "tema": "Skjema og tjenester",
-   "startet": "2026-12-25",
-   "tittel": "Tre juridiske uklarheter avgjøres",
-   "beskrivelse": "Hvem som godkjenner petroleums- og dykkerleger, 37 skjema som pekte mot to ulike tjenester, og hvem som eier avløsningstilskuddet. Avgjørelsen gjelder bare når to uavhengige juristagenter er enige, og hver har kilde i korpuset eller en åpen kilde.",
+   "id": "p-lokale-regler-4",
+   "tema": "Kommunenes tjenester",
+   "startet": "2026-12-26",
+   "tittel": "Lokale regler under ett over terskelen",
+   "beskrivelse": "De sikre lokale reglene holder terskelen, men alle koblede regler sett under ett gjør det ikke (42 av 60). Sider som ikke er en regel, høringsutkast, utløpte versjoner og private aktører tas ut av koblingen, og helheten måles på nytt.",
    "relatert": [
-    600,
-    604
+    616
+   ]
+  },
+  {
+   "id": "p-fsm-generator",
+   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
+   "startet": "2026-12-26",
+   "tittel": "Reproduserbar generator, jordlova-tjenestene og kontroll av det som er rettet",
+   "beskrivelse": "Generatoren for fylkeskommunenes og statsforvalternes tjenester skal gi samme resultat hver gang. Tjenester der kommunens myndighet bare er delegert fra staten, får tildelingen inn i hjemmelen. Det som er rettet etter tidligere målinger, kontrolleres av to nye juristagenter.",
+   "relatert": [
+    615,
+    617
    ]
   }
  ]

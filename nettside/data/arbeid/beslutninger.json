@@ -367,6 +367,57 @@
    "pr": [
     613
    ]
+  },
+  {
+   "id": "b-dykkerlege",
+   "dato": "2026-12-26",
+   "tema": "Skjema og tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Godkjenning av petroleums- og dykkerleger hører til Statsforvalteren i Rogaland, ikke til alle embetene.",
+   "begrunnelse": "Helsekravforskriften § 7 andre ledd legger oppgaven til «Helsedirektoratet eller den det bemyndiger». Helsedirektoratets veileder IS-1879 kapittel 4.1 sier at Statsforvalteren i Rogaland godkjenner etter delegering. Begge juristagentene var enige. Delegeringsvedtaket selv er ikke funnet.",
+   "kilder": [
+    {
+     "tekst": "Helsedirektoratet, veileder om helsekrav på petroleumsfeltet",
+     "sti": "https://www.helsedirektoratet.no/veiledere/helsekrav-for-arbeidstakere-pa-petroleumsfeltet"
+    }
+   ],
+   "pr": [
+    617
+   ]
+  },
+  {
+   "id": "b-to-mastere",
+   "dato": "2026-12-26",
+   "tema": "Skjema og tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "37 skjema som pekte mot to ulike barnehagetjenester, er avgjort etter mønster, ikke ett og ett. Regler som ga feil tjeneste, er rettet, og forslag reglene ikke lenger gir, er trukket. Et maskinelt forslag blir aldri avvist av modelleringen.",
+   "begrunnelse": "For eksempel hører klage på tildelt plass til barnehageplass, og tilsyn med barnehager til kommunens tilsyn etter barnehageloven § 53. Begge juristagentene var enige om mønstrene. To skjema står åpne, med begge argumentene.",
+   "kilder": [
+    {
+     "tekst": "docs/40 §14",
+     "sti": "docs/40-skjema-aktor-hjemmel.md"
+    }
+   ],
+   "pr": [
+    617
+   ]
+  },
+  {
+   "id": "b-avlosning",
+   "dato": "2026-12-26",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Kommunen eier avløsningstilskuddet. Statsforvalteren er klageinstans.",
+   "begrunnelse": "Forskrift 2014 nr. 1821 § 9 første ledd: «Vedtak om tilskot gjerast av kommunen». Landbruksdirektoratets rundskriv om ansvar og roller sier det samme. Begge juristagentene var enige.",
+   "kilder": [
+    {
+     "tekst": "docs/42 §9",
+     "sti": "docs/42-fylkeskommune-og-statsforvaltermastere.md"
+    }
+   ],
+   "pr": [
+    617
+   ]
   }
  ]
 }
