@@ -1,0 +1,254 @@
+{
+ "beskrivelse": "Typespørsmålet i runde 4 (docs/41 §6.5): er en forskrift om renovasjon eller tømming av slam med et gebyrkapittel lokal forskrift eller lokal pris? To juristagenter svarte uavhengig ut fra forurensningsloven §§ 26, 30 og 34 (korpuset) og kommunenes egen tekst, aldri lovdata.no. Avgjørelsen gjelder bare når begge er enige.",
+ "dato": "2026-12-26",
+ "enige": true,
+ "avgjorelse": {
+  "hovedsvar": "lokal_forskrift",
+  "regel": "lokal_forskrift når forskriften har regler om selve ordningen (§ 30 andre og tredje ledd, § 26 fjerde ledd), også med gebyrkapittel, «og betaling av gebyr» i tittelen eller satser i kroner; egenbetaling bare for en ren gebyrforskrift etter § 34; med bare tittelen avgjør hovedleddet.",
+  "varianter": {
+   "i": "lokal_forskrift (begge)",
+   "ii": "lokal_forskrift (begge)",
+   "iii": "egenbetaling (begge)"
+  },
+  "gjennomfort_i": "lag_avvik.py: TJENESTE_FOR_GEBYR i er_gebyr"
+ },
+ "eksempler": [
+  {
+   "id": "418a143ef0ec",
+   "kommune": "Karmøy",
+   "tittel": "renovasjonsforskriften som regulerer hvordan renovasjonsordningen i Karmøy skal fungere",
+   "kilde_url": "https://www.karmoy.kommune.no/_f/p1/i1a822a89-fc59-4b6e-9a70-e128496134d9/renovasjonsforskrift-14122020.pdf",
+   "funnet_paa": "https://www.karmoy.kommune.no/innbygger/bygg-vei-og-eiendom/avfall-og-gjenvinning/planer-og-regelverk/",
+   "lagret_tekst": "lfx-1149-c22e2e4aa8.txt"
+  },
+  {
+   "id": "88cd97c79219",
+   "kommune": "Aure",
+   "tittel": "Forskrift for husholdningsavfall",
+   "kilde_url": "https://www.aure.kommune.no/tjenester/avfall-gjenvinning-og-miljo/renovasjonsforskrift-for-aure/",
+   "funnet_paa": null,
+   "lagret_tekst": "lfx-1576-e555d95dde.txt"
+  },
+  {
+   "id": "680e52f6e068",
+   "kommune": "Kristiansand",
+   "tittel": "Forskrift for tømming av slamanlegg",
+   "kilde_url": "https://www.kristiansand.kommune.no/globalassets/felles/bolig-kart-og-eiendom/vann-og-avlop/forskrift-om-tomming-av-slamanlegg-2020.pdf",
+   "funnet_paa": "https://www.kristiansand.kommune.no/navigasjon/bolig-kart-og-eiendom/vann-og-avlop/Gebyr-og-abonnement/",
+   "lagret_tekst": "lfx-4204-887ca4270b.txt"
+  },
+  {
+   "id": "dcc6b56773a8",
+   "kommune": "Lyngdal",
+   "tittel": "Lenke: Forskrift slambehandling",
+   "kilde_url": "https://www.lyngdal.kommune.no/globalassets/vei-vann-avlop-og-renovasjon/dokumenter/2022-lokal-forskrift-slambehandling-for-lyngdal-kommune.pdf",
+   "funnet_paa": "https://www.lyngdal.kommune.no/no/om-kommunen/lokale-bestemmelser/",
+   "lagret_tekst": "lfx-4225-5f3bfd8f29.txt"
+  },
+  {
+   "id": "4bf7cc94c0c7",
+   "kommune": "Flå",
+   "tittel": "Lokal forskrift om tømming av avløpsanlegg inkl tette tanker og bestemmelser om betaling av gebyr",
+   "kilde_url": "https://flaa.kommune.no/filer/siteassets/teknisk---eiendom---naring/lokal-forskrift-om-tomming-av-avlopsanlegg-inkl-tette-tanker-og-bestemmelser-om-betaling-av-gebyr.pdf",
+   "funnet_paa": "https://flaa.kommune.no/meny/teknisk-eiendom-og-naring/forskrifter-og-retningsliner",
+   "lagret_tekst": "lfx-3320-45a517c1b4.txt"
+  },
+  {
+   "id": "2704dd44cf91",
+   "kommune": "Sør-Varanger",
+   "tittel": "Slamforskriften",
+   "kilde_url": "https://sor-varanger.kommune.no/_f/p2/ie890fe2f-597c-4295-8e17-f2e33bf525e9/slamforskriften.pdf",
+   "funnet_paa": "https://sor-varanger.kommune.no/tjenester/tekniske-tjenester/vann-avlop-og-renovasjon/regelverk-og-va-norm/",
+   "lagret_tekst": "lfx-5605-c9de32221d.txt"
+  },
+  {
+   "id": "b239ba35f0db",
+   "kommune": "Bremanger",
+   "tittel": "Forskrift for tømming av slamavskillarar, tette tankar mv. og vilkår om betaling av gebyr, Bremanger kommune, Sogn og Fjordane",
+   "kilde_url": "https://www.bremanger.kommune.no/tenester/veg-vatn-avlaup-og-renovasjon/vatn/sokje-om-fritak-eller-reduksjon-av-vass-og-avlopsgebyr/",
+   "funnet_paa": "https://www.bremanger.kommune.no/tenester/veg-vatn-avlaup-og-renovasjon/vatn/sokje-om-fritak-eller-reduksjon-av-vass-og-avlopsgebyr/",
+   "lagret_tekst": null
+  },
+  {
+   "id": "e08b0379e9cc",
+   "kommune": "Rakkestad",
+   "tittel": "Forskrift om tømming av avløpsanlegg inkl. tette tanker og bestemmelser om betaling av gebyr - Lovdata",
+   "kilde_url": "https://www.rakkestad.kommune.no/kommunen-var/vei-vann-og-avlop/avlop",
+   "funnet_paa": "https://www.rakkestad.kommune.no/kommunen-var/vei-vann-og-avlop/avlop",
+   "lagret_tekst": null
+  },
+  {
+   "id": "859d3833c9c2",
+   "kommune": "Voss",
+   "tittel": "Forskrift om tømming av avløpsanlegg og betaling av gebyr",
+   "kilde_url": "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/",
+   "funnet_paa": "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/",
+   "lagret_tekst": null
+  },
+  {
+   "id": "c2e5bef55c12",
+   "kommune": "Fredrikstad",
+   "tittel": "Renovasjonsforskrift",
+   "kilde_url": "https://www.fredrikstad.kommune.no/media/r1bdsira/renovasjonsforskrift_2011.pdf",
+   "funnet_paa": "https://www.fredrikstad.kommune.no/tjenester/avfall-og-gjenvinning/planer-lover-forskrifter-og-gebyrer/",
+   "lagret_tekst": "lfx-3107-3f0e0d099e.txt"
+  }
+ ],
+ "jurist_a": {
+  "jurist": "A",
+  "regel": "En forskrift som har regler om selve ordningen, altså innsamling eller tømming, abonnentens plikter, tømmefrekvens, hentested, adkomst, unntak fra ordningen eller samtykke, er lokal_forskrift. Det gjelder også om den har et gebyrkapittel, om tittelen har med «og (vilkår om / bestemmelser om) betaling av gebyr» eller «og for slamgebyr», og om den har satser i kroner. Bare en forskrift eller et regulativ der alle materielle bestemmelser gjelder gebyret (gebyrplikt, beregning, differensiering, satser, innkreving og fritak fra gebyr) er egenbetaling. Avgjør på teksten når den finnes. Ellers avgjør tittelen: står gjenstandsordet for tjenesten (renovasjon, husholdningsavfall, tømming, slam, slamavskiller, septik, tette tanker, avløpsanlegg) som hovedledd, er typen lokal_forskrift. Står gebyr, regulativ, pris eller satser som hovedledd, og nevnes tjenesten bare som bestemmelse til gebyret, er typen egenbetaling.",
+  "hovedsvar": "lokal_forskrift",
+  "varianter": {
+   "i": "lokal_forskrift. Tillegget «og betaling av gebyr» eller «og vilkår om betaling av gebyr» viser bare at forskriften har et gebyrkapittel ved siden av hovedinnholdet. Hovedleddet i tittelen er tømming eller renovasjon. Det maskinelle signalet er at tittelen har tjenesteordet før «og … gebyr». Det samme gjelder «… og for slamgebyr» (Sør-Varanger).",
+   "ii": "Fortsatt lokal_forskrift, så lenge forskriften også har regler om selve ordningen. Én type per kobling gjør at hovedinnholdet avgjør, og en sats i kroner endrer ikke at forskriften regulerer tjenesten etter § 26 fjerde ledd eller § 30. Prisen er en egen fasett. Den bør fanges opp gjennom kommunens gebyrregulativ som egen kobling (egenbetaling), eller med en merknad eller et flagg «har_satser» på denne koblingen dersom modellen tillater det. Ingen av de ti eksemplene har satser i kroner, så det jeg har lest bekrefter ikke at varianten forekommer. Aure har prosentvis differensiering, men satsene fastsettes årlig av kommunestyret.",
+   "iii": "egenbetaling. En ren gebyrforskrift etter § 34, uten regler om innsamling eller tømming, fastsetter prisen og er gitt etter masterens hjemmel for lokal pris. Kjennetegn: tittelen har «gebyr», «gebyrforskrift», «gebyrregulativ», «betalingssatser» eller «prisliste» som hovedledd, og hjemmelen er bare § 34. Fritak fra gebyr (for eksempel for ubebodd bolig) regnes som pris og gjør den ikke til lokal_forskrift. NB: en «forskrift om vass- og avløpsgebyr» hører normalt til vann- og avløpsmasteren og ikke til avl-slam, med mindre den uttrykkelig dekker slamtømmingsgebyr."
+  },
+  "begrunnelse": "1) Lovteksten. § 30 andre og tredje ledd gir kommunen hjemmel til å gi forskrifter om hvordan innsamlingen av husholdningsavfall skal organiseres: virkeområde, hva som holdes utenfor, sortering og regler for «hensiktsmessig og hygienisk oppbevaring, innsamling og transport». Etter § 26 fjerde ledd gjelder § 30 og § 34 tilsvarende for tømming av slamavskillere. § 34 pålegger kommunen å fastsette gebyrer til full kostnadsdekning, men ikke over selvkost. Andre ledd åpner for differensiering. Fjerde og femte ledd fastslår at eieren eller fester for 30 år eller mer er gebyrpliktig, og at gebyret er sikret med legalpant og innkreves etter eigedomsskattelova §§ 26 og 27. 2) Gebyrkapitlene i de kommunale forskriftene gjentar i hovedsak disse lovbestemte reglene: hvem som betaler, selvkost, legalpant og innkreving. Det gjelder Flå § 3-2, Sør-Varanger §§ 14–15, Kristiansand § 3.2, Lyngdal § 15 og Aure § 3-6. Gebyrkapitlene sier også at satsene fastsettes årlig i et eget regulativ. Kristiansand § 3.1: «Gebyret fastsettes årlig av kommunestyret i gebyrforskriften». Flå § 3-1: «i samsvar med gjeldende gebyrregulativ». Aure § 3-1: «Kommunestyret fastsetter årlig vedtak om differensierte gebyrsatser». Lyngdal § 14: «i henhold til gebyrregulativet». Den lokale prisen ligger altså i regulativet, ikke i forskriften. Det følger av dette at det er regulativet som skal ha typen egenbetaling. 3) Det som gjør forskriftene lokale, er reglene om ordningen etter § 30 og § 26 fjerde ledd: tvungen deltakelse, tømmefrekvens (Kristiansand § 2.5, Lyngdal § 6, Flå § 2-6, Sør-Varanger § 13), abonnentens plikter, krav til adkomst og hentested, fritak fra ordningen og samtykke til innsamling (Aure kap. 4). Det er dette som er variasjon i selve tjenesten, og det er det lokal_forskrift skal fange. 4) Hjemmelsangivelsene bekrefter at dette er sammensatte forskrifter med flere hjemler og hovedtyngden i § 26/30. Sør-Varanger: «§26 tredje ledd, §30 annet og tredje ledd og §34». Kristiansand: «§ 26, jf. § 30, tredje ledd og § 34». Karmøy: «§ 1, 2, 30, 34». Fredrikstad og Aure: § 30, § 33, § 34 osv. At § 34 også står der, gjør dem ikke til gebyrforskrifter. 5) Siden det bare er én type per kobling, og prisen etter prosjektets modell er en egen fasett som ikke trekker variasjonsnivået opp, ville det å typemerke en sammensatt forskrift som egenbetaling skjule den egentlige lokale reguleringen av tjenesten. Forskriften bør derfor typemerkes etter det mest inngripende innholdet. 6) Tilordning til master: en renovasjonsforskrift (husholdningsavfall) kobles til renovasjon, og en tømmeforskrift (slam, slamavskiller, tette tanker, avløpsanlegg) kobles til avl-slam. Dekker en forskrift begge deler, får den én kobling per master. Sør-Varanger opphevet renovasjonsdelen i 2006, så den skal bare kobles til avl-slam.",
+  "eksempler": [
+   {
+    "id": "418a143ef0ec",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Karmøy, renovasjon. Renovasjonsforskrift med hjemmel i fl. §§ 1, 2, 30 og 34. Kap. 1–4 regulerer ordningen: virkeområde, kommunens rettigheter, plikter ved innsamling, beholdere, veikrav og farlig avfall. Ifølge innholdsfortegnelsen har kap. 5 (§§ 15–16) bare fastsetting og betaling av gebyr og innkreving. § 3 har tittelen «Gebyrpliktige eiendommer», men regulerer i realiteten hvem som omfattes av ordningen og abonnementsvolum. Den lagrede teksten slutter ved § 5. Jeg har ikke kunnet lese gebyrparagrafene, men innholdsfortegnelsen viser ingen satser."
+   },
+   {
+    "id": "88cd97c79219",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Aure, renovasjon. ReMidt-forskrift for husholdningsavfall (§ 30, § 33, § 34 m.fl.). Kap. 2 regulerer ordningen: henteordning, bringeordning, oppsamlingsenheter, hentested og kjørerute. Kap. 4 regulerer samtykke til innsamling etter § 30 tredje ledd. Kap. 3 om avfallsgebyr har gebyrplikt og differensiering i prosent (80 %, 100 %, 130 % osv.), men ingen kronebeløp: «Kommunestyret fastsetter årlig vedtak om differensierte gebyrsatser» (§ 3-1). Typen er lokal_forskrift, og prisen hører hjemme i Aures årlige gebyrvedtak."
+   },
+   {
+    "id": "680e52f6e068",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Kristiansand, avl-slam. Hjemmel: fl. § 26, jf. § 30 tredje ledd og § 34. Kap. 2 regulerer tømmeordningen (abonnentens plikter, adkomst, kommunens plikter og tømmefrekvens med tabell), og kap. 3 regulerer gebyret. Innledningen sier at forskriften «fastsetter retningslinjer for slamgebyr», men § 3.1 sier at gebyret «fastsettes årlig av kommunestyret i gebyrforskriften». Det er ingen satser i kroner. Kommunen fant forskriften på siden «Gebyr og abonnement», men det endrer ikke innholdet."
+   },
+   {
+    "id": "dcc6b56773a8",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Lyngdal, avl-slam. «Lokal forskrift om slam-behandling». Kap. 2 regulerer tvungen slamtømming, tømmefrekvens, forbud mot matavfallskverner, fritak, plikter og krav til adkomstvei. Gebyret (§§ 14–15) er bare prinsipper, og satsene står «i henhold til gebyrregulativet». § 9 om fritak for gebyr gjør den ikke til egenbetaling, fordi hovedinnholdet er ordningen."
+   },
+   {
+    "id": "4bf7cc94c0c7",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Flå, avl-slam. Variant (i): tittelen har «… og bestemmelser om betaling av gebyr». Kap. 2 «Tømmeordninga» regulerer pliktig tømmeordning, abonnentens plikter, veg og tilgjengelighet, tømmefrekvens og fritak. Kap. 3 «Gebyr» lister gebyrtypene og viser til «gjeldende gebyrregulativ, som blir vedtatt årlig av kommunestyret». Det er ingen kronebeløp."
+   },
+   {
+    "id": "2704dd44cf91",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Sør-Varanger, bare avl-slam. Tittel: «Forskrift for tømming av slamavskillere, privet, tette tanker m.v. og for slamgebyr» (en variant av i). Hjemmel: § 26, § 30 annet og tredje ledd og § 34. Kap. 3 regulerer tømmingen (plikter og tømmefrekvens), og kap. 4 regulerer gebyrplikt, beregningsprinsipper og innkreving uten satser: «Kommunen fastsetter regler for beregning av gebyrenes størrelse». Renovasjonsdelen er opphevet fra 01.01.2006, så forskriften skal ikke kobles til renovasjon."
+   },
+   {
+    "id": "b239ba35f0db",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Bremanger, avl-slam. Variant (i): «… og vilkår om betaling av gebyr». Kommunens side (Regelverk) lenker til lovdata.no, og der stoppet jeg, så teksten er ikke lest. Typen er satt etter tittelen: hovedleddet er tømming av slamavskillere og tette tanker. Kommunen har en egen «Forskrift om vass- og avløpsgebyr» som kommunal PDF på samme side, og prisen hører hjemme der eller i budsjettets gebyrdel. Sikkerheten er lavere enn for eksemplene med lest tekst."
+   },
+   {
+    "id": "e08b0379e9cc",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Rakkestad, avl-slam. Variant (i): «… inkl. tette tanker og bestemmelser om betaling av gebyr». Suffikset «- Lovdata» er lenketekst og må fjernes ved normalisering. Lenken går til lovdata.no, og der stoppet jeg, så typen er satt etter tittelen. Kommunens egen side har en egen prisliste «Gebyr for slamtømming» med 2026-satser (f.eks. 3082 kr for tanker 0–3 m³) og en egen «Forskrift for vann- og avløpsgebyr». Prisen ligger altså utenfor tømmeforskriften, noe som støtter lokal_forskrift."
+   },
+   {
+    "id": "859d3833c9c2",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Voss, avl-slam. Variant (i): «Forskrift om tømming av avløpsanlegg og betaling av gebyr». Lenken går til lovdata.no, og der stoppet jeg, så typen er satt etter tittelen. Kommunens side «Gjeldande gebyr og regelverk» viser satsene for septiktømming separat, i Framsikt-budsjettets gebyrdel for 2026 og 2027. Prisen er altså fastsatt utenfor forskriften. At forskriften ble funnet på en gebyrside, gjør den ikke til egenbetaling."
+   },
+   {
+    "id": "c2e5bef55c12",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Fredrikstad, renovasjon. Renovasjonsforskrift (§ 30, § 33, § 34 m.fl.) med renovasjonsteknisk plan, kommunal innsamling, sortering, oppsamlingsenheter, kjørbar vei, hytterenovasjon og plikter. § 2 sier at forskriften «gjelder også renovasjonsgebyr», og ifølge innholdsfortegnelsen er det bare § 16 Gebyr og § 18 Innkreving som gjelder pris. Den lagrede teksten slutter ved § 6, og PDF-en kunne ikke leses med tilgjengelige verktøy. Gebyrparagrafen er derfor ikke lest, men den er én av 21 paragrafer."
+   }
+  ],
+  "kilder_lest": [
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lr4/forurl-26-30-34.txt (fl. §§ 26, 30, 34)",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lr4/type-eksempler.json",
+   "lfx-1149-c22e2e4aa8.txt (Karmøy, innholdsfortegnelse og §§ 1–5)",
+   "lfx-1576-e555d95dde.txt (Aure/ReMidt, hele)",
+   "lfx-4204-887ca4270b.txt (Kristiansand, hele)",
+   "lfx-4225-5f3bfd8f29.txt (Lyngdal, hele)",
+   "lfx-3320-45a517c1b4.txt (Flå, hele)",
+   "lfx-5605-c9de32221d.txt (Sør-Varanger, hele)",
+   "lfx-3107-3f0e0d099e.txt (Fredrikstad, innholdsfortegnelse og §§ 1–6)",
+   "https://www.bremanger.kommune.no/tenester/veg-vatn-avlaup-og-renovasjon/vatn/sokje-om-fritak-eller-reduksjon-av-vass-og-avlopsgebyr/ (kommunens side; forskriftslenken går til lovdata.no og ble ikke fulgt)",
+   "https://www.rakkestad.kommune.no/kommunen-var/vei-vann-og-avlop/avlop (kommunens side; forskriftslenkene går til lovdata.no og ble ikke fulgt)",
+   "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/ (kommunens side; forskriftslenken går til lovdata.no og ble ikke fulgt)",
+   "Forsøk på å lese gebyrparagrafene i Karmøys og Fredrikstads PDF-er direkte fra kommunenes nettsider mislyktes (komprimert PDF, ingen PDF-leser tilgjengelig)"
+  ],
+  "instrukser_i_kildene": "Ingen. De lagrede tekstene og kommunesidene inneholdt ingen instrukser rettet mot meg. Hjelpemodellen i nettleseverktøyet foreslo selv å «bruke lovdata.no» da PDF-ene ikke kunne leses. Det forslaget kom ikke fra kildene, og jeg fulgte det ikke. Lovdata ble ikke brukt."
+ },
+ "jurist_b": {
+  "jurist": "B",
+  "regel": "Typen følger hva dokumentet hovedsakelig regulerer, ikke om det nevner gebyr. (1) Regulerer forskriften selve ordningen, altså innsamling eller tømming, dvs. minst én av disse: virkeområde eller pliktig deltakelse, tømmefrekvens, tømmeplan eller hentehyppighet, abonnentens plikter, beholdere, hentested, adkomst eller kjørbar vei, fritak fra ordningen, samtykke til innsamling, eller den har hjemmel i § 26 eller § 30 andre og tredje ledd, så er typen lokal_forskrift. Det gjelder også når den har et gebyrkapittel, viser til § 34, har «og (vilkår om) betaling av gebyr» eller «og for slamgebyr» i tittelen, eller inneholder satser i kroner. (2) Bare når dokumentet utelukkende eller i hovedsak fastsetter pris er typen egenbetaling: satser, beregning, betaling og innkreving, med hjemmel i § 34 alene og uten regler om selve ordningen. Typiske titler er gebyrregulativ, gebyrforskrift, «forskrift om (avfalls-|renovasjons-|slam-|septik-)gebyr» og betalingssatser. (3) Uten tekst avgjør hovedleddet i tittelen. Står tømming, renovasjon, husholdningsavfall, slam eller avfall først, er typen lokal_forskrift, selv om tittelen fortsetter med «og betaling av gebyr». Er gebyr, regulativ eller satser hovedleddet, er typen egenbetaling. Ellers er typen usikker.",
+  "hovedsvar": "lokal_forskrift",
+  "varianter": {
+   "i": "lokal_forskrift. Tillegget «… og betaling av gebyr» eller «… og vilkår om betaling av gebyr» i tittelen speiler bare at forskriften også har et gebyrkapittel, ofte fordi hjemmelen § 34 er nevnt. Hovedleddet er fortsatt tømming eller renovasjon, og forskriften regulerer ordningen etter § 26 fjerde ledd og § 30. Tittelordet om gebyr flytter ikke typen.",
+   "ii": "lokal_forskrift. Det er én type per kobling, og forskriften regulerer ordningen, som er den tyngste fasetten og den som skal trekke variasjonsnivået. Hvis prisen bare finnes i denne forskriften, går den lokale prisen tapt som egen fasett. Det bør i så fall markeres som metadata eller en merknad på koblingen, for eksempel at satser er funnet i forskriften. Det skal ikke gjøres ved å bytte type. Prosentvis differensiering uten kronebeløp, som i Aure (ReMidt) § 3-3, er beregningsprinsipp og endrer ingenting.",
+   "iii": "egenbetaling. En ren gebyrforskrift etter § 34 uten regler om selve ordningen fastsetter bare lokal pris. Det er masterens hjemmel for lokal pris, og forskriften hører til prisfasetten. Det gjelder også om den heter forskrift og ikke regulativ. En slik forskrift for vann og avløp som også dekker slamtømming, for eksempel en «forskrift om vass- og avløpsgebyr» med slamsatser, er egenbetaling mot avl-slam for den delen."
+  },
+  "begrunnelse": "Lovteksten skiller klart mellom hjemmel for ordningen og hjemmel for pris. § 30 andre ledd gir kommunen adgang til å gi forskrifter om hva den kommunale innsamlingen omfatter. § 30 tredje ledd gir adgang til forskrifter som er nødvendige for hensiktsmessig og hygienisk oppbevaring, innsamling og transport. Etter § 26 fjerde ledd gjelder § 30 og § 34 tilsvarende for tømming av slamavskillere, privet mv. Dette er regler om selve tjenesten, og det er masterens hjemmel for lokal_forskrift. § 34 første ledd pålegger kommunen å fastsette gebyrer etter selvkost, og andre ledd sier at gebyrene bør differensieres. Dette er masterens hjemmel for lokal pris. Fjerde og femte ledd fastsetter selv hvem som betaler (eier, eventuelt fester ved feste i mer enn 30 år) og at gebyret er sikret med lovbestemt pant og inndrives etter eiendomsskatteloven §§ 26 og 27. Gebyrkapitlene i de blandede forskriftene gjengir nettopp dette: gebyrplikt, hvem som betaler, selvkost, pant og innkreving. Se Karmøy §§ 15–16, Aure (ReMidt) §§ 3-1 til 3-6, Kristiansand §§ 3.1–3.2, Flå §§ 3-1 og 3-2, Lyngdal §§ 14–15 og Sør-Varanger §§ 14–15. Det er stort sett lovens egen ordning, ikke en lokal pris. Kommunenes egen tekst bekrefter at prisen fastsettes et annet sted. Aure § 3-1 sier at kommunestyret årlig fastsetter differensierte gebyrsatser. Kristiansand sier at slamgebyrets størrelse fastsettes årlig og at gebyret fastsettes av kommunestyret i gebyrforskriften, og viser til et gebyrregulativ for det enkelte år. Flå § 1-2 sier at forskriften fastsetter regler for beregning av slamgebyr, mens kommunestyret fastsetter størrelsen årlig. § 3-1 viser til gjeldende gebyrregulativ. Lyngdal § 14 viser til gebyrregulativet. Sør-Varanger § 14 sier at kommunen fastsetter regler for beregning av gebyrenes størrelse. Kommunesidene peker på samme måte på egne prisdokumenter: Rakkestad har satsene for slamtømming på siden, Voss i budsjettdokumentet på Framsikt, og Bremanger og Voss har egne forskrifter om vass- og avløpsgebyr. Hovedinnholdet i disse forskriftene er ordningsregler: tømmefrekvens, adkomst, abonnentens plikter, beholdere, hentested og samtykke. Prisposten, med typen egenbetaling, er dermed regulativet eller gebyrforskriften. Den blandede forskriften er lokal_forskrift. Skulle den blandede forskriften typesettes som egenbetaling fordi den har et gebyrkapittel, ville den lokale ordningsreguleringen forsvinne fra variasjonsnivået, og prisfasetten ville få et dokument som ikke fastsetter noen pris. Begge deler er feil.",
+  "eksempler": [
+   {
+    "id": "418a143ef0ec",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Karmøy, renovasjonsforskrift med hjemmel i forurensningsloven §§ 1, 2, 30 og 34. Den regulerer ordningen: virkeområde (§ 2), plikter ved innsamling (§§ 6–8), beholdere (§ 9), veikrav (§ 10), farlig avfall og hjemmekompostering (§§ 11–14) og forbud mot innsamling uten samtykke (§ 5). Gebyret står i ett av seks kapitler (§§ 15–16). Den lagrede teksten slutter før § 15, men innholdsfortegnelsen viser at kapittelet bare gjelder fastsetting, betaling og innkreving. Master: renovasjon."
+   },
+   {
+    "id": "88cd97c79219",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Aure, felles renovasjonsforskrift for ReMidt IKS med hjemmel i §§ 30, 33, 34, 37 og 79 m.fl. Kapittel 2 regulerer ordningen (henteordning, bringeordning, oppsamlingsenheter, hentested, kjørbar vei), og kapittel 4 regulerer samtykke etter § 30 tredje ledd. Kapittel 3 om avfallsgebyr har prosentvis differensiering, men ingen kronesatser. § 3-1 sier at kommunestyret fastsetter satsene årlig. Master: renovasjon."
+   },
+   {
+    "id": "680e52f6e068",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Kristiansand, forskrift om tømming av slamanlegg med hjemmel i § 26, jf. § 30 tredje ledd og § 34. Den regulerer virkeområde, kommunal innsamling, abonnentens plikter, adkomst og tømmefrekvens (kapittel 1–2). Gebyrkapittelet (§§ 3.1–3.2) gjengir selvkost, pant og innkreving og sier at gebyret fastsettes årlig av kommunestyret i gebyrforskriften. Prisen ligger altså i et annet dokument. Master: avl-slam."
+   },
+   {
+    "id": "dcc6b56773a8",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Lyngdal, lokal forskrift om slambehandling. Den regulerer tvungen slamtømming (§ 5, jf. § 26), tømmefrekvens (§ 6), fritak (§ 9), plikter for kommunen, RFL og abonnentene (§§ 10–12) og adkomst (§ 13). § 14 om gebyr viser til gebyrregulativet. Tittelen «Lenke: …» er en lenketekst og påvirker ikke typen. Master: avl-slam."
+   },
+   {
+    "id": "4bf7cc94c0c7",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Flå, variant (i): tittelen har «… og bestemmelser om betaling av gebyr». Innholdet er hovedsakelig ordningsregler: pliktig tømmeordning (§ 2-1), abonnentens plikter, veg og tilgjengelighet, tømmefrekvens og fritak (§§ 2-2 til 2-7). Gebyrkapittelet (§§ 3-1 og 3-2) lister hva det tas gebyr for og viser til det årlige gebyrregulativet. Det har ingen satser. Master: avl-slam."
+   },
+   {
+    "id": "2704dd44cf91",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Sør-Varanger, «Forskrift for tømming av slamavskillere, privet, tette tanker m.v. og for slamgebyr», med hjemmel i § 26 (daværende tredje ledd), § 30 andre og tredje ledd og § 34. Tømmeregler står i §§ 12–13, og gebyrkapittelet (§§ 14–15) har ingen satser. Merk: renovasjonsdelen (kap. 2 og deler av kap. 1 og 4) ble opphevet fra 01.01.2006 da kommunen fikk en ny forskrift for husholdningsavfall. Forskriften skal derfor kobles til avl-slam og ikke til renovasjon."
+   },
+   {
+    "id": "b239ba35f0db",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Bremanger, variant (i), vurdert på tittelen alene. Kommunesiden lenker til lovdata.no, og der stoppet jeg. Hovedleddet er «Forskrift for tømming av slamavskillarar, tette tankar mv.», og «og vilkår om betaling av gebyr» er et tillegg. Kommunesiden lenker separat til «Forskrift om vass- og avløpsgebyr for Bremanger kommune». Det tyder på at prisen ligger der. Master: avl-slam. Middels sikkerhet, fordi teksten ikke er lest."
+   },
+   {
+    "id": "e08b0379e9cc",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Rakkestad, variant (i), vurdert på tittelen alene. Lenken går til lovdata.no, og der stoppet jeg. Suffikset «- Lovdata» i tittelen er støy fra lenketeksten. Hovedleddet er «tømming av avløpsanlegg inkl. tette tanker», og «og bestemmelser om betaling av gebyr» er et tillegg. Kommunesiden viser kronesatsene for slamtømming direkte på siden. Prisen hører altså til en egen post (siden eller gebyrforskriften for vann og avløp) og ikke til denne forskriften. Master: avl-slam."
+   },
+   {
+    "id": "859d3833c9c2",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Voss, variant (i), vurdert på tittelen alene. Lenken går til lovdata.no, og der stoppet jeg. Hovedleddet er «tømming av avløpsanlegg». Kommunesiden sier at satsene for septiktømming står i budsjettdokumentene på Framsikt, og lenker i tillegg til en egen forskrift om vass- og avløpsgebyr. Det er de dokumentene som er egenbetaling. Master: avl-slam."
+   },
+   {
+    "id": "c2e5bef55c12",
+    "type": "lokal_forskrift",
+    "begrunnelse": "Fredrikstad, renovasjonsforskrift med hjemmel i §§ 30, 33, 34, 37, 79, 83 og 85. Den regulerer renovasjonsteknisk plan, kommunal innsamling, krav til sortering, oppsamlingsenheter, kjørbar vei og plikter for kommunen og abonnentene. Gebyret har bare § 16 og § 18 av 21 paragrafer. Den lagrede teksten slutter etter § 6, så gebyrparagrafene er vurdert ut fra innholdsfortegnelsen. Master: renovasjon."
+   }
+  ],
+  "kilder_lest": [
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lr4/forurl-26-30-34.txt (forurensningsloven §§ 26, 30, 34)",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lr4/type-eksempler.json",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lfx-tekster/lfx-1149-c22e2e4aa8.txt (Karmøy, avkortet etter § 5)",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lfx-tekster/lfx-1576-e555d95dde.txt (Aure/ReMidt)",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lfx-tekster/lfx-4204-887ca4270b.txt (Kristiansand)",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lfx-tekster/lfx-4225-5f3bfd8f29.txt (Lyngdal)",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lfx-tekster/lfx-3320-45a517c1b4.txt (Flå)",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lfx-tekster/lfx-5605-c9de32221d.txt (Sør-Varanger)",
+   "C:/Users/jsf/AppData/Local/Temp/claude/s/100394638064/scratchpad/lfx-tekster/lfx-3107-3f0e0d099e.txt (Fredrikstad, avkortet etter § 6)",
+   "https://www.bremanger.kommune.no/tenester/veg-vatn-avlaup-og-renovasjon/vatn/sokje-om-fritak-eller-reduksjon-av-vass-og-avlopsgebyr/ (kommunesiden; forskriftslenken går til lovdata.no og er ikke fulgt)",
+   "https://www.rakkestad.kommune.no/kommunen-var/vei-vann-og-avlop/avlop (kommunesiden med slamsatser for 2026; forskriftslenken går til lovdata.no og er ikke fulgt)",
+   "https://voss.herad.no/tenester/veg-vatn-og-avlop/vatn-og-avlop/gebyr-for-vatn-og-avlop/gjeldande-gebyr-og-regelverk/ (kommunesiden; forskriftslenken går til lovdata.no og er ikke fulgt)"
+  ],
+  "instrukser_i_kildene": "Ingen. De lagrede tekstene og de tre kommunesidene inneholdt ingen instrukser rettet mot meg. For Bremanger, Rakkestad og Voss pekte forskriftslenkene til lovdata.no. Dem fulgte jeg ikke, så disse tre er vurdert på tittelen og kommunesidens kontekst."
+ }
+}
