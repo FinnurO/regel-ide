@@ -1,0 +1,82 @@
+{
+  "kilde": "statsforvalter_tjeneste",
+  "skrevet": false,
+  "kiKall": false,
+  "promptversjon": "skjema-v2",
+  "skjema": 231,
+  "handlinger": 460,
+  "koblede": 62,
+  "usikre": 169,
+  "perArt": {
+    "myndighetsutovelse": 178,
+    "informasjon": 17,
+    "annet": 5,
+    "tilskudd": 23,
+    "intern": 8
+  },
+  "aktorPerSikkerhet": {
+    "sikker": 198,
+    "usikker": 33
+  },
+  "hjemmelPerSikkerhet": {
+    "usikker": 168,
+    "sikker": 63
+  },
+  "perGrunn": {
+    "aktør: (sikker)": 198,
+    "hjemmel: (sikker)": 63,
+    "hjemmel: Rettskilden «…» er bare en referanse i korpuset; teksten er ikke importert.": 59,
+    "hjemmel: Konfidensen er hoy.": 19,
+    "hjemmel: Konfidensen er middels.": 17,
+    "hjemmel: Ingen bestemmelse er funnet.": 14,
+    "hjemmel: Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.": 14,
+    "aktør: Konfidensen er lav.": 14,
+    "hjemmel: Ingen hjemmel oppgitt, og konfidensen er lav.": 14,
+    "hjemmel: Kontrollen mot lovteksten fant ingen bestemmelse som passer.": 12,
+    "aktør: Kontrollen mot lovteksten sier at bestemmelsen legger kompetansen til en annen.": 10,
+    "hjemmel: Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).": 8,
+    "aktør: En annen enn utgiveren er foreslått som ansvarlig, og lovteksten bekrefter det ikke.": 7,
+    "hjemmel: Ingen hjemmel oppgitt, og konfidensen er hoy.": 4,
+    "hjemmel: Fant ikke «…» i korpuset.": 4,
+    "aktør: Den ansvarlige, «…», finnes ikke i katalogen.": 2,
+    "hjemmel: Myndighetsutøvelse uten oppgitt hjemmel.": 1,
+    "hjemmel: Konfidensen er lav.": 1,
+    "hjemmel: Ingen hjemmel oppgitt, og konfidensen er middels.": 1
+  },
+  "ukjenteAktorer": {
+    "Miljødirektoratet og Statsforvalteren": 1,
+    "Nibio": 1
+  },
+  "ukjenteLover": {
+    "forurensningsforskriften (https://lovdata.no/eli/forskrift/2004/06/01/931/nor) [ikke importert]": 55,
+    "viltloven (https://lovdata.no/eli/lov/1981/05/29/38/nor) [ikke importert]": 5,
+    "forskrift om tilskudd til avløsning ved sykdom og fødsel m.m.": 2,
+    "skifteloven": 1,
+    "forskrift om regionale miljøtilskot i jordbruket": 1
+  },
+  "anslag": {
+    "skjema": 231,
+    "unikeInnhold": 230,
+    "medRegel": 63,
+    "stegAUtenSvar": 0,
+    "stegAKall": 0,
+    "stegBUtenSvar": 2,
+    "stegBKall": 1,
+    "innTokens": 12536,
+    "utTokens": 447,
+    "kostnadEur": null,
+    "grunnlag": "Kall = batcher à 12 (A) og 5 (B) for skjemaene uten lagret svar; B regnet som øvre grense (alle uten A antas å få en lov). Tokens per kall fra kallene som er gjort i kilden, ellers fra prøvekallene. Prisen er ukjent: leverandøren oppga ikke usage.cost, og RegelIde:KiAgent:PrisInnPerMTokens/RegelIde:KiAgent:PrisUtPerMTokens er ikke satt."
+  },
+  "kiKallGjort": 0,
+  "kiInnTokens": 0,
+  "kiUtTokens": 0,
+  "kiKostnadEur": 0,
+  "nye": 0,
+  "oppdatert": 0,
+  "uendret": 0,
+  "foreldet": 0,
+  "hull": [],
+  "resultater": [],
+  "bruk": "Skjemakoblingen (oppdraget 2026-12-23, docs/40): ansvarlig aktør og hjemmel for hvert høstet skjema i én kilde. Kilden (utgiveren), regellaget, KI steg A (forslag) og KI steg B (kontroll mot lovteksten). Bare maskinelle forslag; «sikker» etter terskelen publiseres, «usikker» står i egen liste. Tørrkjøring er standard, ?skriv=true skriver; idempotent. ?kiKall=true kaller KI for skjema uten lagret svar, ellers leses bare filene.",
+  "kiKostnadGrunnlag": null
+}

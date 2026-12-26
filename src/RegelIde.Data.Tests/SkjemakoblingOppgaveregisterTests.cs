@@ -72,6 +72,36 @@ public sealed class SkjemakoblingOppgaveregisterTests : IAsyncLifetime
         Assert.Equal(Etaten, Assert.Single(aktorer).Id);
     }
 
+    /// <summary>[Ny, avgjørelsesrunden 2026-12-26] En regel som navngir ett bestemt embete som ikke publiserer skjemaet (Statsforvalteren i
+    /// Rogaland godkjenner petroleumsleger for hele landet, helsekravforskriften § 7 andre ledd), binder det embetet, selv om navnet starter med
+    /// en utgiverform («statsforvalteren»). Et KI-svar med samme navn vurderes som før.</summary>
+    [Fact]
+    public async Task Regel_som_navngir_et_annet_embete_binder_embetet()
+    {
+        await using var db = await NyBaseAsync();
+        Guid agder = Guid.NewGuid(), rogaland = Guid.NewGuid();
+        db.Virksomheter.AddRange(
+            new Virksomhet { Id = agder, Navn = "Statsforvalteren i Agder", Organisasjonsnummer = "974762994", OpprettetTidspunkt = DateTimeOffset.UtcNow },
+            new Virksomhet { Id = rogaland, Navn = "Statsforvaltaren i Rogaland", Organisasjonsnummer = "974763230", OpprettetTidspunkt = DateTimeOffset.UtcNow });
+        await db.SaveChangesAsync();
+        var ao = await SkjemaAktorHjemmelTjeneste.Aktoroppslag.LesAsync(db, [], default);
+        var konfig = new SkjemaKildeKonfig("statsforvalteren.no", "embetet", ["statsforvalteren", "statsforvaltaren"], null, "");
+        var skjema = new SkjemaInn(Guid.NewGuid(), "1", "statsforvalter_tjeneste", "Petroleumslege og dykkerlege", null, null, null,
+            [new SkjemaUtgiver(Guid.NewGuid(), agder, "Statsforvalteren i Agder", "974762994")], []);
+
+        var (aktorer, erUtgiver, _) = SkjemaAktorHjemmelTjeneste.LosAktor(skjema, "Statsforvaltaren i Rogaland", konfig, ao, fraRegel: true);
+        Assert.False(erUtgiver);
+        Assert.Equal(rogaland, Assert.Single(aktorer).Id);
+
+        (aktorer, erUtgiver, _) = SkjemaAktorHjemmelTjeneste.LosAktor(skjema, "orgnr:974763230", konfig, ao, fraRegel: true);
+        Assert.Equal((false, rogaland), (erUtgiver, Assert.Single(aktorer).Id));
+
+        // Utgiveren selv og den generelle formen er fortsatt utgiveren; KI-svaret vurderes som før.
+        Assert.True(SkjemaAktorHjemmelTjeneste.LosAktor(skjema, "Statsforvalteren i Agder", konfig, ao, fraRegel: true).ErUtgiver);
+        Assert.True(SkjemaAktorHjemmelTjeneste.LosAktor(skjema, "statsforvalteren", konfig, ao, fraRegel: true).ErUtgiver);
+        Assert.True(SkjemaAktorHjemmelTjeneste.LosAktor(skjema, "Statsforvaltaren i Rogaland", konfig, ao).ErUtgiver);
+    }
+
     [Fact]
     public void Dokumentreferanser_tas_med_bare_naar_kilden_ber_om_det()
     {

@@ -5,8 +5,8 @@
   "Promptversjon": "skjema-v2",
   "Skjema": 651,
   "Handlinger": 651,
-  "Koblede": 77,
-  "Usikre": 574,
+  "Koblede": 78,
+  "Usikre": 573,
   "PerArt": {
     "annet": 46,
     "myndighetsutovelse": 523,
@@ -19,15 +19,15 @@
     "usikker": 33
   },
   "HjemmelPerSikkerhet": {
-    "sikker": 77,
-    "usikker": 574
+    "sikker": 78,
+    "usikker": 573
   },
   "PerGrunn": {
     "aktør: (sikker)": 618,
     "hjemmel: Kontrollen mot lovteksten sier at bestemmelsen er relevant, men ikke selve grunnlaget.": 107,
     "hjemmel: Konfidensen er middels.": 93,
-    "hjemmel: Kontrollen mot lovteksten fant ingen bestemmelse som passer.": 89,
-    "hjemmel: (sikker)": 77,
+    "hjemmel: Kontrollen mot lovteksten fant ingen bestemmelse som passer.": 88,
+    "hjemmel: (sikker)": 78,
     "hjemmel: Fant ikke «…» i korpuset.": 75,
     "hjemmel: Loven er funnet, men ingen paragraf er valgt.": 51,
     "hjemmel: Tilskudd uten hjemmel i lov eller forskrift (se uklarhetene).": 41,
@@ -17195,36 +17195,47 @@
       "Url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege-soknad-om-godkjenning/",
       "Kilde": "altinn_skjemaoversikt",
       "Art": "myndighetsutovelse",
-      "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "statsforvalteren",
+      "Lag1Kilde": "regel:skjema:avg-petroleumslege",
+      "AnsvarligForslag": "orgnr:974763230",
       "Aktorer": [
         {
-          "Utfall": "klasse",
-          "Id": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
-          "Navn": "statsforvalter",
-          "Orgnr": null,
+          "Utfall": "aktor",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "6a366daa-8156-4c95-8b62-13b12f40a9ca"
         }
       ],
       "AktorSikkerhet": "sikker",
       "AktorGrunn": null,
-      "Hjemler": [],
+      "Hjemler": [
+        {
+          "RettskildeId": "92fac005-9b57-41a3-99da-78073003637b",
+          "Rettskilde": "Forskrift om helsekrav for personer i arbeid på innretninger i petroleumsvirksomheten til havs",
+          "Kortnavn": "Forskrift om helsekrav for personer til havs",
+          "Eli": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor",
+          "Eid": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/§7/ledd-2",
+          "KortEid": "§7/ledd-2",
+          "Etikett": "§ 7 andre ledd",
+          "StotteKantId": null
+        }
+      ],
       "UtenLovhjemmel": false,
-      "HjemmelSikkerhet": "usikker",
-      "HjemmelGrunn": "Kontrollen mot lovteksten fant ingen bestemmelse som passer.",
-      "Konfidens": "middels",
-      "Kontroll": "nei",
-      "KontrollAktor": "nei",
-      "Begrunnelse": "Godkjenning av petroleums- og dykkerleger skjer etter petroleumsforskriften.",
-      "KontrollBegrunnelse": "Utdraget gjelder utvinningstillatelser og petroleumsvirksomhet, mens godkjenning av petroleumsleger eller dykkerleger ikke er regulert der; eventuell myndighet kan ligge i virkeområde-, definisjons- eller delegeringsbestemmelsene.",
-      "Regel": null,
+      "HjemmelSikkerhet": "sikker",
+      "HjemmelGrunn": null,
+      "Konfidens": null,
+      "Kontroll": null,
+      "KontrollAktor": null,
+      "Begrunnelse": "Avgjørelsesrunden 2026-12-26 (modelleren og to uavhengige juristagenter): godkjenning som petroleumslege eller dykkerlege gis av «Helsedirektoratet eller den det bemyndiger» (helsekravforskriften § 7 andre ledd). Helsedirektoratets veileder IS-1879 kap. 4.1: «Etter delegasjon fra Helsedirektoratet gir Fylkesmannen i Rogaland (FMRO) godkjenning» (https://www.helsedirektoratet.no/veiledere/helsekrav-for-arbeidstakere-pa-petroleumsfeltet). Oppgaven er landsdekkende og ligger hos Statsforvalteren i Rogaland, ikke hos embetet som publiserer skjemaet. Delegeringsvedtaket selv er ikke i korpuset.",
+      "KontrollBegrunnelse": null,
+      "Regel": "avg-petroleumslege",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "ki:deepseek-ai/DeepSeek-V4.1-Flash-1017:skjemakobling",
+      "Oppdagelseskilde": "regel:skjema:avg-petroleumslege",
       "Innholdsnokkel": "db8dc38e3eafbf33",
       "KildeSamsvar": false,
       "HjemmelFraKilden": false,
-      "Koblet": false
+      "Koblet": true
     },
     {
       "EksternKildeId": "3639ca6c-49d9-4c21-8a07-192dc3e70927",

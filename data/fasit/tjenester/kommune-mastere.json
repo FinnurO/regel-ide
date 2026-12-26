@@ -328,8 +328,8 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
    ],
-   "skjema": 130,
-   "kommuner_med_skjema": 100
+   "skjema": 139,
+   "kommuner_med_skjema": 104
   },
   {
    "id": "bhg-redusert-betaling",
@@ -687,7 +687,7 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
    ],
-   "skjema": 71,
+   "skjema": 72,
    "kommuner_med_skjema": 47
   },
   {
@@ -1320,8 +1320,8 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
    ],
-   "skjema": 22,
-   "kommuner_med_skjema": 20
+   "skjema": 28,
+   "kommuner_med_skjema": 22
   },
   {
    "id": "bhg-disp-utdanning",
@@ -6239,7 +6239,7 @@
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI)."
    ],
-   "skjema": 6,
+   "skjema": 8,
    "kommuner_med_skjema": 4
   },
   {
@@ -16805,7 +16805,6 @@
    "k:barnehage-redusert-betaling": {
     "modus": "forste",
     "utelat": "refusjon|oppgjørsskjema|private barnehager",
-    "utelat_grunn": "Oppgjør og refusjon til private barnehager, ikke søknad fra foreldrene.",
     "regler": [
      {
       "navn": "kulturskol|kulturskule|friplass",
@@ -16817,6 +16816,21 @@
       "navn": "\\bsfo\\b|skolefritid",
       "mastere": [
        "skole-sfo-betaling"
+      ]
+     },
+     {
+      "navn": "(?=.*(s(ø|o)kj?e,? (om )?plass|s(ø|o)kj?e, endre|si opp|seie opp))(?=.*kjernetid)",
+      "mastere": [
+       "bhg-plass",
+       "bhg-redusert-betaling",
+       "bhg-gratis-kjernetid"
+      ]
+     },
+     {
+      "navn": "s(ø|o)kj?e,? (om )?plass|s(ø|o)kj?e, endre|si opp|seie opp",
+      "mastere": [
+       "bhg-plass",
+       "bhg-redusert-betaling"
       ]
      },
      {
@@ -16838,7 +16852,8 @@
        "bhg-redusert-betaling"
       ]
      }
-    ]
+    ],
+    "utelat_grunn": "Oppgjør og refusjon til private barnehager, ikke søknad fra foreldrene."
    },
    "k:barnehage-godkjenning": {
     "modus": "forste",
@@ -17411,6 +17426,46 @@
      }
     ]
    },
+   "k:klage-enkeltvedtak": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "barnehageplass|tildelt plass|tildeling av plass",
+      "mastere": [
+       "bhg-plass"
+      ]
+     },
+     {
+      "navn": "kvalifiseringsprogram",
+      "mastere": [
+       "sos-kvp"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Plikt alle offentlige organer har (klage, innsyn, personvern); ikke en egen kommunemaster."
+     }
+    ]
+   },
+   "k:feilmelding-tips": {
+    "modus": "forste",
+    "utelat": null,
+    "regler": [
+     {
+      "navn": "(?=.*tilsyn)(?=.*barnehag)(?!.*(miljø|helsevern|statsforvalt))",
+      "mastere": [
+       "bhg-tilsyn"
+      ]
+     },
+     {
+      "navn": ".",
+      "mastere": [],
+      "grunn": "Melding om feil og tips (drift og vedlikehold)."
+     }
+    ]
+   },
    "k:barnehage-plass": {
     "modus": "forste",
     "utelat": null,
@@ -17658,6 +17713,13 @@
       "navn": "betalingsreduksjon|rabatt",
       "mastere": [
        "skole-sfo-betaling"
+      ]
+     },
+     {
+      "navn": "(?=.*(foresattportal|foreldreportal))(?=.*barnehage)(?=.*(s(ø|o)k|plass))",
+      "mastere": [
+       "bhg-plass",
+       "skole-sfo"
       ]
      },
      {
@@ -20912,6 +20974,18 @@
     ]
    },
    {
+    "navn": "(?=.*tilsyn)(?=.*barnehag)(?!.*(miljø|helsevern|statsforvalt))",
+    "mastere": [
+     "bhg-tilsyn"
+    ]
+   },
+   {
+    "navn": "samarbeidsavtale for § ?37",
+    "mastere": [
+     "bhg-tilrettelegging"
+    ]
+   },
+   {
     "navn": "feie- og tilsynstjenesten - melding|søknad om feiefritak",
     "mastere": [
      "brann-feiing"
@@ -21560,7 +21634,7 @@
   },
   {
    "tema": "Tilsyn og prøver",
-   "tekst": "Kommunens tilsyn med barnehager og skoler (miljørettet helsevern) og fritak fra nasjonale prøver og kartleggingsprøver har ingen master. Skjemaene står utildelt, unntatt tilsyn i barnehage (KF-250), som er koblet til bhg-tilsyn.",
+   "tekst": "Kommunens tilsyn med barnehager og skoler (miljørettet helsevern) og fritak fra nasjonale prøver og kartleggingsprøver har ingen master. Skjemaene står utildelt, unntatt tilsyn i barnehage (KF-250, og fra avgjørelsesrunden 2026-12-26 navn med tilsyn og barnehage uten miljørettet helsevern eller statsforvalteren), som er koblet til bhg-tilsyn (bhl. § 53).",
    "kilde": "skjemarunden"
   },
   {
@@ -21587,6 +21661,31 @@
    "tema": "Tilleggstypene",
    "tekst": "Foreldreveiledningskurs står både på tl-familiens-hus og tl-pamelding. Stipend til helsefagstudenter med bindingstid står på tl-rekruttering, men er rekruttering av framtidige ansatte. Tilskudd til sosiale entreprenører står utildelt (barn og unge?).",
    "kilde": "skjemarunden"
+  },
+  {
+   "tema": "Skjemaforslag i konflikt (#600)",
+   "tekst": "[AVGJORT] De 37 forslagene fra barnehagereglene som pekte mot en annen master: klage på tildelt plass, samleskjema for plass og betaling, foresattportaler med søknad om plass, tilsyn med barnehager og samarbeidsavtale om § 37-vedtak er nå koblet direkte av kommunereglene (14). Skyss (bhl. § 36 tredje ledd, bhg-skyss), samlesider for plass, testskjema, refusjon til private barnehager, tilskudd ved etablering, grunnbemanning (t13, ikke t12), tilsyn med fosterhjem og en prisside gir ikke lenger forslaget, som er trukket (20). Tre forslag står og venter på et menneske. Begge juristagentene var enige, unntatt i søskenmoderasjon og tilskudd ved etablering (under).",
+   "kilde": "avgjørelsesrunden 2026-12-26"
+  },
+  {
+   "tema": "Klage på barnehageplass",
+   "tekst": "[AVGJORT] Klagen er en handling under bhg-plass. Klageinstansen er kommunens eget klageorgan (opptaksforskriften § 8; forvaltningsloven kap. IV–VI gjelder ikke, bhl. § 17 andre ledd), ikke statsforvalteren, så det er ingen klagekant til statsforvalteren for opptak.",
+   "kilde": "avgjørelsesrunden 2026-12-26"
+  },
+  {
+   "tema": "Søskenmoderasjon i barnehage og SFO",
+   "tekst": "[ÅPEN] «Søknad om søskenmoderasjon for familiar med barn i barnehage og SFO» (Austevoll) har forslaget t02 Søskenmoderasjon, som venter på et menneske. Modelleren og den ene juristagenten: t02 er riktig for barnehagedelen (forskrift om foreldrebetaling § 3a); SFO-delen er lokal. Den andre juristagenten: § 3a gjelder bare søsken i barnehager i samme kommune og gis uten søknad (§ 3d nevner søknad bare for § 3b og § 3c), så skjemaet gjelder trolig en lokal ordning og bør stå utildelt; og det er uklart om søskenmoderasjon er en egen vedtakstype eller del av fastsettingen av foreldrebetalingen (§ 5). Kommunemasterlista har ingen master for søskenmoderasjon.",
+   "kilde": "avgjørelsesrunden 2026-12-26"
+  },
+  {
+   "tema": "Tilskudd ved etablering og utvidelse av private barnehager",
+   "tekst": "[ÅPEN] «Tilskot ved etablering og ved utviding av private barnehagar» (Volda) er ikke etableringsgodkjenning (t08), og forslaget er trukket; skjemaet står utildelt. Begge juristagentene avviste begrunnelsen «frivillig kommunalt tilskudd». Den ene: trolig t08/bhg-etablering, fordi § 14 første ledd også gjelder endringer i godkjenningen og § 19 første ledd gir tilskuddsrett; kontroller innholdet og om skjemaet er utdatert. Den andre: navnet svarer til kapitaltilskuddet for ny barnehage eller stor økning i areal (forskrift om tilskudd til private barnehager § 6 andre ledd, jf. bhl. § 19), som mangler master.",
+   "kilde": "avgjørelsesrunden 2026-12-26"
+  },
+  {
+   "tema": "Refusjon til private barnehager",
+   "tekst": "[ÅPEN] «Refusjon - Redusert foreldrebetaling og gratis kjernetid» er barnehageeierens krav på å få moderasjonene dekket av kommunen (forskrift om foreldrebetaling § 3f første ledd), ikke foreldrenes søknad (§ 3d). Forslagene t03 og t04 er trukket. Det finnes ingen master for kompensasjonen til barnehageeier.",
+   "kilde": "avgjørelsesrunden 2026-12-26"
   }
  ],
  "teller": {
@@ -21626,13 +21725,13 @@
   "gjenbrukte_mastere": 18,
   "tilleggstyper": 36,
   "skjema_totalt": 15256,
-  "skjema_til_lovpalagt_eller_kompetanse": 8162,
+  "skjema_til_lovpalagt_eller_kompetanse": 8176,
   "skjema_til_tillegg": 2019,
   "skjema_ikke_tildelt": {
-   "utelatt": 1468,
-   "ikke_tildelt": 1482,
-   "handling_intern_eller_tatt_ut": 1476,
-   "ikke_tjeneste": 649
+   "utelatt": 1590,
+   "ikke_tildelt": 1477,
+   "handling_intern_eller_tatt_ut": 1347,
+   "ikke_tjeneste": 647
   },
   "lovpalagte_med_skjema": 139,
   "hjemler_med_node": 365,
@@ -21641,7 +21740,6 @@
    "k:skole-generell": 193,
    "k:kontaktskjema": 174,
    "k:testskjema": 98,
-   "k:feilmelding-tips": 73,
    "k:samleside-skjema": 40,
    "k:skatteattest": 14,
    "t:jordleieavtale": 6,
@@ -21652,7 +21750,8 @@
    "t:skjote": 4,
    "t:helsepersonell": 4,
    "t:solarie": 3,
-   "t:solarievirksomhete": 3
+   "t:solarievirksomhete": 3,
+   "t:tilgjengelegheitserklaering": 3
   }
  }
 }

@@ -27,9 +27,11 @@ public sealed record Skjemaregel(
 /// er et tillatt par, passer.</summary>
 public sealed record Skjematreff(IReadOnlyList<(string Tjeneste, string Grunnlag)> Treff, bool Tvetydig);
 
+/// <summary>[Endret, avgjørelsesrunden 2026-12-26] <see cref="Trukket"/>: ventende forslag fra samme regelfil som reglene ikke lenger gir (status
+/// «Erstattet», med grunnen i grunnlaget). Et forslag et menneske har godkjent eller avvist, røres ikke.</summary>
 public sealed record SkjemakoblingRapport(
     bool Torrkjoring, int Vurdert, int IKontekst, int NyeForslag, int FantesFra, int Tvetydige, int Ukoblede,
-    IReadOnlyDictionary<string, int> PerTjeneste, IReadOnlyList<string> TvetydigeEksempler, IReadOnlyList<string> Hull);
+    IReadOnlyDictionary<string, int> PerTjeneste, IReadOnlyList<string> TvetydigeEksempler, IReadOnlyList<string> Hull, int Trukket = 0);
 
 /// <summary>
 /// [Ny, barnehagedemoen PR 3b, Johanns avgjørelse 2026-12-02] Foreslår koblinger fra kommunenes skjema til mastertjenestene. Reglene er
@@ -86,6 +88,7 @@ public sealed class SkjemakoblingTjeneste(RegelIdeDbContext db)
             .Select(f => (f.HandlingId, f.MasterTjenesteId)).ToHashSet();
 
         int iKontekst = 0, nye = 0, fantes = 0, tvetydige = 0, ukoblede = 0;
+        var produsert = new HashSet<(Guid, Guid)>();
         var perTjeneste = new Dictionary<string, int>();
         var tvetydigeEksempler = new List<string>();
         foreach (var s in skjema)
@@ -105,6 +108,7 @@ public sealed class SkjemakoblingTjeneste(RegelIdeDbContext db)
             {
                 if (!mastere.TryGetValue(tjeneste, out var masterId)) continue;
                 perTjeneste[tjeneste] = perTjeneste.GetValueOrDefault(tjeneste) + 1;
+                produsert.Add((s.Id, masterId));
                 if (eksisterende.Contains((s.Id, masterId))) { fantes++; continue; }
                 nye++;
                 if (!torrkjoring)
@@ -118,8 +122,23 @@ public sealed class SkjemakoblingTjeneste(RegelIdeDbContext db)
                 }
             }
         }
+        // [Ny, avgjørelsesrunden 2026-12-26, #600] Et ventende forslag fra denne regelfila som reglene ikke lenger gir (regelen er rettet), trekkes:
+        // status «Erstattet», ikke avvist. Bare et menneske avviser. Godkjente og avviste forslag røres ikke.
+        var prefiks = $"skjemaregler:{regler.Fasit}:";
+        var trukket = 0;
+        var naa = DateTimeOffset.UtcNow;
+        foreach (var f in await db.HandlingMasterforslag.Where(f => f.Regel.StartsWith(prefiks) && f.Status == "Venter").ToListAsync(ct))
+        {
+            if (produsert.Contains((f.HandlingId, f.MasterTjenesteId))) continue;
+            trukket++;
+            if (torrkjoring) continue;
+            f.Status = "Erstattet";
+            f.BehandletTidspunkt = naa;
+            f.Grunnlag = $"{f.Grunnlag} Trukket: reglene i {regler.Fasit.Replace(".json", "-skjemaregler.json")} gir ikke lenger forslaget.";
+        }
         if (!torrkjoring) await db.SaveChangesAsync(ct);
-        return new SkjemakoblingRapport(torrkjoring, skjema.Count, iKontekst, nye, fantes, tvetydige, ukoblede, perTjeneste, tvetydigeEksempler, hull);
+        return new SkjemakoblingRapport(torrkjoring, skjema.Count, iKontekst, nye, fantes, tvetydige, ukoblede, perTjeneste, tvetydigeEksempler, hull,
+            trukket);
     }
 
     /// <summary>Godkjenner forslaget: handlingen knyttes til kommunens instans av masteren, som opprettes ved behov (docs/17 §5.3). Instansen

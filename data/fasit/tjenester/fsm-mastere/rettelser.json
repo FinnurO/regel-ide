@@ -377,9 +377,19 @@
      "kommune": [
       "lb-vernskog"
      ]
+    },
+    {
+     "kant": {
+      "hjemmel": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§9/ledd-3",
+      "til": "kommune",
+      "ny": "k11"
+     },
+     "kommune": [
+      "lb-avlosning"
+     ]
     }
    ],
-   "unntak": "Konsesjonsloven og tilskuddsforskriftene i landbruket har egne klageregler som ikke er kontrollert her; de er ikke markert."
+   "unntak": "Konsesjonsloven og de andre tilskuddsforskriftene i landbruket har egne klageregler som ikke er kontrollert her; de er ikke markert. [ENDRET, avgjørelsesrunden 2026-12-26] Avløsningstilskuddet er markert: forskrift 19. desember 2014 nr. 1821 § 9 tredje ledd (k11)."
   },
   "sf:klage-barnehage": {
    "deler": [
@@ -628,6 +638,13 @@
     "ordlyd",
     "kontekst_system"
    ]
+  },
+  "k11": {
+   "hjemmel": "avl:§9/ledd-3",
+   "til": "kommune",
+   "sitat": "Vedtak som er gjort av kommunen kan klagast til statsforvaltaren.",
+   "objekt": "kommunens vedtak om tilskot til avløysing ved sjukdom og fødsel mv.",
+   "kunnskapsstatus": "tekstfunn"
   }
  },
  "kantfil_rettskilder": {
@@ -640,7 +657,8 @@
   "gpl": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
   "jl": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
   "sbl": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
-  "hol": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+  "hol": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+  "avl": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor"
  },
  "begreper": {
   "statsforvalter": "99f62b57-f268-4f15-89ff-ddf56cbd513d",
@@ -734,5 +752,40 @@
    "enheter": [],
    "ytre_lister": {}
   }
+ },
+ "tatt_ut_tilleggstyper": {
+  "beskrivelse": "[Ny, avgjørelsesrunden 2026-12-26] Tilleggstyper som tas ut av gruppen. Generatoren skriver dem i «flyttede» i fasitfila, og importen setter typen i basen til historisk og trekker forslagene som venter (samme mekanisme som for flyttede mastere). Mønstrene som peker på typen (M1), gjelder fortsatt.",
+  "sf-t:landbrukstilskudd": {
+   "til": {
+    "fasit": "kommune-mastere.json",
+    "id": "lb-avlosning",
+    "organisasjonsnummer": null,
+    "navn": "kommunene (kommunemasterne i landbruket, for eksempel lb-avlosning)"
+   },
+   "avgjort": "avgjørelsesrunden 2026-12-26 (modelleren og to uavhengige juristagenter)",
+   "grunn": "Tatt ut: tilleggstypen var definert som landbrukstilskudd der kommunen treffer vedtaket. Da er tjenesten kommunens, ikke statsforvalterens. For avløsningstilskuddet: «Vedtak om tilskot gjerast av kommunen» (forskrift 19. desember 2014 nr. 1821 § 9 første ledd), statsforvalteren er klageinstans (§ 9 tredje ledd), og Landbruksdirektoratet administrerer ordningen (§ 9 første ledd, rundskriv 2026/7). Ingen skjema står på typen etter mønster M1."
+  }
+ },
+ "avgjorte_uklarheter": {
+  "beskrivelse": "[Ny, avgjørelsesrunden 2026-12-26] Avgjørelser på uklarheter fra rettingsrunden og forarbeidet. Generatoren legger avgjørelsen til teksten på uklarheten som starter med «starter»; uklarheten står på lista med avgjørelsen, så historikken vises.",
+  "liste": [
+   {
+    "starter": "Tilskudd til avløsning ved sykdom og fødsel: kommunen treffer vedtaket",
+    "avgjort": "[AVGJORT 2026-12-26, #617, modelleren og to juristagenter] Tjenesten er kommunens (kommunemasteren lb-avlosning): «Vedtak om tilskot gjerast av kommunen» (forskrift 2014/1821 § 9 første ledd). Statsforvalteren er klageinstans (§ 9 tredje ledd, ny klagekant k11 under sf:klage-landbruk), og Landbruksdirektoratet administrerer ordningen (§ 9 første ledd; rundskriv 2026/7). Tilleggstypen sf-t:landbrukstilskudd er tatt ut. Åpent etter juristagentene: statsforvalterens egne vedtak (dispensasjon etter § 9 andre ledd, kontroll etter § 10) må modelleres, og klagen på dem til Landbruksdirektoratet (§ 9 tredje ledd andre punktum) mangler kant."
+   },
+   {
+    "starter": "Skjema hos feil gruppe",
+    "avgjort": "[AVGJORT 2026-12-26] Tilleggstypen er tatt ut; skjemaene står som «feil gruppe» etter mønster M1.",
+    "felt": "tema"
+   },
+   {
+    "starter": "Petroleumslege og dykkerlege: helsekravforskriften § 7",
+    "avgjort": "[DELVIS AVGJORT 2026-12-26, #617, modelleren og to juristagenter] Delegeringen er bekreftet av Helsedirektoratets veileder IS-1879 kap. 4.1: Statsforvalteren i Rogaland godkjenner etter delegasjon fra Helsedirektoratet. Skjemakoblingen er rettet til Statsforvalteren i Rogaland med hjemmel i § 7 andre ledd (docs/40 §14). Det finnes fortsatt ingen master for godkjenningen."
+   },
+   {
+    "starter": "«Petroleumslege og dykkerlege» (statsforvaltaren, 9 skjema)",
+    "avgjort": "[AVGJORT 2026-12-26] Det er godkjenning av legar etter § 7, ikkje overprøving etter § 17 (sjå uklarheita over)."
+   }
+  ]
  }
 }

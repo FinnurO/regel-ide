@@ -1,0 +1,330 @@
+{
+ "beskrivelse": "Avgjørelsesrunden 2026-12-26: modelleren foreslo, og to uavhengige juristagenter vurderte hvert punkt. En avgjørelse gjelder bare når begge er enige; ellers står punktet som uklarhet med begge argumentene. Kildene er ledd i korpuset eller åpne URL-er (aldri lovdata.no, statsforvalteren.no eller styringsportalen; Forvaltningsdatabasen er aldri hjemmel). Forbeholdene juristagentene tok der de var enige, er fulgt opp i reglene (klageregelen krever «plass», foresattportalen krever søknad om plass, tilsynsregelen holder statsforvalteren utenfor) eller står som åpne uklarheter.",
+ "saker": {
+  "Sak 1": "Petroleums- og dykkerleger (helsekravforskriften § 7)",
+  "Sak 2": "37 skjemaforslag i konflikt mellom barnehagereglene og kommunemasterreglene (#600)",
+  "Sak 3": "Avløsningstilskudd og tilleggstypen for landbrukstilskudd kommunen vedtar (#604)"
+ },
+ "punkter": [
+  {
+   "punkt": "P1",
+   "sak": "Sak 1",
+   "forslag": "Petroleums- og dykkerleger: ansvarlig er Statsforvalteren i Rogaland for alle ni rader og Altinn-oppføringen; hjemmel helsekravforskriften § 7 andre ledd; ingen ny master nå.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "§ 7 andre ledd legger godkjenningen til Helsedirektoratet «eller den det bemyndiger», og flere åpne kilder sier at myndigheten er delegert til Statsforvalteren i Rogaland: IS-1879 kap. 4.1 og Helse Bergens kurssider, der deltakerne selv må søke Statsforvalteren i Rogaland. Da er Rogaland ansvarlig aktør for alle ni radene og Altinn-oppføringen, og de øvrige embetene bare publiserer. Hjemmelen bør presiseres slik: § 7 andre ledd gir myndigheten, § 7 første ledd og §§ 8–9 gir vilkårene, og § 7 tredje til femte ledd gjelder fornyelse og tilbaketrekking, som er handlinger under samme godkjenning. Ta med i uklarheten at selve delegeringsvedtaket ikke er funnet, og at kilden for delegeringen er veilederen, ikke forskriften.",
+    "kilde": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/§7/ledd-2; https://www.helsedirektoratet.no/veiledere/helsekrav-for-arbeidstakere-pa-petroleumsfeltet (IS-1879 kap. 4.1); https://www.helse-bergen.no/avdelinger/yrkesmedisinsk-avdeling/norsk-senter-for-maritim-medisin-og-dykkemedisin/kurs-og-undervisning/grunnkurs-petroleumsleger/"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "§ 7 andre ledd legger myndigheten til Helsedirektoratet «eller den det bemyndiger». IS-1879 kap. 4.1 sier at Statsforvalteren i Rogaland (tidligere FMRO) gir godkjenningen etter delegasjon. At ni embeter publiserer skjemaet, og at STAF drifter Altinn-appen, gir dem ingen myndighet. Én aktør, Rogaland, med hjemmel § 7 andre ledd er riktig. Delegeringen er bare dokumentert i en veileder fra 2015, ikke i selve vedtaket. Det må stå som en åpen uklarhet, og sikkerheten bør være «sikker aktør, delegering indirekte dokumentert». Tilbaketrekking og fornyelse (§ 7 fjerde og femte ledd) hører til samme godkjenningssak.",
+    "kilde": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/§7/ledd-2 ; IS-1879 (02/2015) kap. 4.1, PDF på https://www.helsedirektoratet.no/veiledere/helsekrav-for-arbeidstakere-pa-petroleumsfeltet"
+   }
+  },
+  {
+   "punkt": "P1b",
+   "sak": "Sak 1",
+   "forslag": "En regel som navngir ett bestemt embete, binder det embetet (også Digital gravferdsmelding: Statsforvalteren i Vestfold og Telemark, ikke utgiverne).",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Jeg er enig i prinsippet og i resultatet (Vestfold og Telemark, ikke Møre og Romsdal eller Vestland), men begrunnelsen må rettes. Gravplassloven § 25 første ledd sier bare «Statsforvalteren» og navngir ikke noe embete. At Vestfold og Telemark har oppgaven, følger av at departementet (BFD) la tjenesteeieransvaret dit, ikke av lovteksten. Kilden må derfor være Digdir-artikkelen om departementets tildeling, med § 25 første ledd som hjemmel for oppgaven. Avtalen om tilknytning er en avtale eller tilrettelegging, ikke myndighetsutøvelse overfor søkeren, og bør merkes slik.",
+    "kilde": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§25/ledd-1; https://www.digdir.no/sammenhengende-tjenester/unikt-samarbeid-om-digital-gravferdsmelding/5475"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Prinsippet er riktig, og koblingen til Møre og Romsdal og Vestland er feil, fordi utgiveren ikke er myndigheten. To ting må rettes. Hjemmelen for tilknytningsavtalen er forskrift om Digital gravferdsmelding § 4 første ledd (statsforvalteren kan stille vilkår for tilknytning), med gravplassloven § 25 første ledd som lovgrunnlag. Begge sier bare «Statsforvalteren». At Vestfold og Telemark er embetet, går fram av åpne kilder (Altinn: «landsdekkende rolle»; BFD-rundskriv Q-05/2024), ikke av loven. Regelen bør derfor bare binde et navngitt embete når navnet har en dokumentert kilde, og kilden må føres som grunnlag.",
+    "kilde": "https://lovdata.no/eli/forskrift/2024/06/05/940/nor/§4/ledd-1 ; https://lovdata.no/eli/lov/1996/06/07/32/nor/§25/ledd-1 ; https://info.altinn.no/skjemaoversikt/statsforvalteren/avtale-om-tilknytning-til-digital-gravferdsmelding/ ; https://www.regjeringen.no/no/dokumenter/rundskendringar-i-gravplassregelverket-forskrift-om-digital-gravferdsmelding-mv/id3047061/"
+   }
+  },
+  {
+   "punkt": "A",
+   "sak": "Sak 2",
+   "forslag": "Klage på tildelt barnehageplass (5): bhg-plass; klage på kvalifiseringsprogram: sos-kvp; regelen rettes for mønsteret.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "En klage på tildeling eller avslag er en handling i opptakssaken og hører til bhg-plass. Opptak har egne klageregler: forvaltningsloven kap. IV–VI gjelder ikke, klagen går etter opptaksforskriften § 6 og § 7, og klageinstansen er kommunens klageorgan (§ 8), ikke statsforvalteren. Det må ikke lages en klagekant til statsforvalteren for opptak. Regelen om at en klage på kvalifiseringsprogram går til sos-kvp, er riktig etter samme logikk.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-2; https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§6/ledd-1; https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§8/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Klage på avslag eller tildeling er en handling i opptakssaken under bhg-plass. Hjemmelen for klagen er opptaksforskriften § 6, ikke forvaltningsloven, som er unntatt etter bhl. § 17 andre ledd. Klageinstansen er kommunens klageorgan (§ 8), ikke statsforvalteren. Regelen må kreve «plass» i navnet. Kristiansunds «Klage på barnehage til barnehagemyndigheten» gjelder tilsyn (§ 53), ikke opptak, og må ikke gå til bhg-plass. KVP-klagen til sos-kvp er i orden.",
+    "kilde": "https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§6/ledd-1 ; https://lovdata.no/eli/forskrift/2005/12/16/1477/nor/§8/ledd-1 ; https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-2"
+   }
+  },
+  {
+   "punkt": "B",
+   "sak": "Sak 2",
+   "forslag": "Samleskjema for plass og betaling: bhg-plass og bhg-redusert-betaling (og kjernetid der navnet nevner den).",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Skjemaet dekker uttrykkelig to vedtakstyper: plass (§ 16) og søknad om redusert foreldrebetaling og gratis kjernetid (forskrift om foreldrebetaling § 3d). Da er det presist å koble skjemaet til begge masterne, og til kjernetid der navnet nevner det. Det er ikke en tvilskobling, og presisjonsprinsippet er ivaretatt.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1; https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3d/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Navnet sier uttrykkelig at skjemaet dekker to vedtakstyper: søke/endre/si opp plass (bhl. § 16–17) og søknad om redusert betaling/gratis kjernetid (§ 3d). Når begge er sikre, er to mastere presist. Kjernetid legges bare til der navnet nevner den.",
+    "kilde": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3d/ledd-1 ; https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1"
+   }
+  },
+  {
+   "punkt": "C",
+   "sak": "Sak 2",
+   "forslag": "Foresattportal med søknad om plass: bhg-plass og skole-sfo.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Foresattportalen er én inngang for søknad om både barnehageplass og SFO-plass, så navnet sier selv at to mastere gjelder. Det er riktig å koble både bhg-plass og skole-sfo. Ordet «skole» i navnet skal ikke føre til flere koblinger uten en egen master.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "«Søk plass» i en portal for barnehage, skole og SFO dekker både barnehageplass og SFO-plass. To mastere er riktig. Forbehold for utvidelsen: «Visma Foresattportal (barnehage, skole og SFO)» (Lyngen, kategori «V») har ikke noe søknadsverb, og portalen brukes også til fravær, permisjon og meldinger. Regelen bør bare koble når navnet eller kategorien viser søknad om plass. Ellers skal oppføringen stå som usikker.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1"
+   }
+  },
+  {
+   "punkt": "D",
+   "sak": "Sak 2",
+   "forslag": "«Hva koster barnehageplass?»: ingen kobling.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "«Hva koster barnehageplass?» er en informasjonsside om priser. Den er verken søknad, melding eller klage i en sak, og skal ikke kobles.",
+    "kilde": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§1/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "En prisside er informasjon, ikke en handling i en sak. Det er ingen kobling til en vedtaksmaster.",
+    "kilde": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§1/ledd-1"
+   }
+  },
+  {
+   "punkt": "E",
+   "sak": "Sak 2",
+   "forslag": "Drammen og Kristiansund (søke plass, kategori barnehage): t01 er riktig; forslaget venter på et menneske.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Drammens URL ligger under /tjenester/barnehage/, og Kristiansunds skjemaside oppfører «Søke ny plass (visma.no)» under barnehageskjema, sammen med takk ja eller nei til tildelt barnehageplass. Konteksten gir derfor bhg-plass med god sikkerhet. Godkjenning per post er riktig så lenge regel (b) ikke ser kategorien.",
+    "kilde": "https://www.kristiansund.kommune.no/skjema/; https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Drammens URL ligger under /tjenester/barnehage/. Kristiansunds lenke står under overskriften «Skjema barnehage» på kommunens skjemaside, og SFO-søknaden har egne lenker under «Skjema skole og utdanning». Det fjerner tvilen et tidligere juristnotat hadde om SFO. t01/bhg-plass er sikkert for begge.",
+    "kilde": "https://www.kristiansund.kommune.no/skjema ; https://www.drammen.kommune.no/tjenester/barnehage/soke-endre-eller-si-opp-plass/ ; https://lovdata.no/eli/lov/2005/06/17/64/nor/§17/ledd-1"
+   }
+  },
+  {
+   "punkt": "F",
+   "sak": "Sak 2",
+   "forslag": "Søskenmoderasjon (Austevoll): t02 er riktig for barnehagedelen; forslaget venter på et menneske.",
+   "resultat": "ÅPEN: juristagentene er uenige. Forslaget står og venter på et menneske; begge argumentene står i uklarhetene (kommune-mastere.json).",
+   "juristagent_a": {
+    "enig": false,
+    "argument": "Søskenmoderasjonen i forskriften § 3a gjelder bare når søsknene «går i barnehager i samme kommune». SFO er ikke omfattet, og Udir bekrefter det. Et skjema for «familiar med barn i barnehage og SFO» gjelder dermed først og fremst Austevolls egen, frivillige moderasjon på tvers av barnehage og SFO, som ikke har nasjonal hjemmel. I tillegg er § 3a en plikt for kommunen uten søknad, siden § 3d nevner søknad bare for § 3b og § 3c. Det er derfor ikke sikkert at skjemaet hører til t02. Det bør stå utildelt, og det bør stå som uklarhet om søskenmoderasjon i det hele tatt er en egen vedtakstype eller en del av fastsettingen av foreldrebetalingen (§ 5).",
+    "kilde": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3a/ledd-1; https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3d/ledd-1; https://www.udir.no/regelverkstolkninger/barnehage/forskrift-om-foreldrebetaling-i-barnehager/-3a.-soskenmoderasjon"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Søskenmoderasjon i barnehage er en egen lovfestet reduksjon (foreldrebetalingsforskriften § 3a). t02 er derfor riktig for barnehagedelen. SFO-delen har ingen nasjonal søskenmoderasjon og er en lokal ordning. Den skal ikke gi kobling, og manglende master i kommunelista står riktig som uklarhet.",
+    "kilde": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3a/ledd-1"
+   }
+  },
+  {
+   "punkt": "G",
+   "sak": "Sak 2",
+   "forslag": "Refusjon til private barnehager: verken t03 eller t04.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Refusjonen er barnehageeierens krav mot kommunen om å få dekket moderasjonene (§ 3f første ledd). Det er ikke foreldrenes søknad etter § 3d, så t03 og t04 er feil. Hvis det senere lages en master for oppgjøret til private barnehager, er § 3f første ledd hjemmelen. Fram til da skal skjemaet ikke kobles.",
+    "kilde": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3f/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Søknaden om moderasjon kommer fra husholdningen (§ 3d). Refusjonen er barnehageeierens krav på å få reduksjonen dekket av kommunen (§ 3f første ledd). Det er en annen part og en annen sak, så verken t03 eller t04 passer. Fordi kravet er lovfestet, bør skjemaet stå med uklarheten «mangler master for kompensasjon til barnehageeier etter § 3f», ikke som ren utelatelse.",
+    "kilde": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§3f/ledd-1"
+   }
+  },
+  {
+   "punkt": "H",
+   "sak": "Sak 2",
+   "forslag": "Generelle barnehagesider (4): bhg-plass, ikke t05.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Det er samlesider der den eneste handlingen er å søke eller endre plass. Spesialpedagogisk hjelp nevnes bare som informasjon. Vedtak etter § 35 krever sakkyndig vurdering og starter ikke med en plassøknad. bhg-plass er riktig, og t05 er feil.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1; https://lovdata.no/eli/lov/2005/06/17/64/nor/§35/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Samlesidene er inngang til søke/endre plass. Tilrettelegging og spesialpedagogisk hjelp nevnes som informasjon. Spesialpedagogisk hjelp starter med henvisning til PPT og sakkyndig vurdering (§§ 33–35), ikke med et foreldreskjema. bhg-plass er riktig, t05 er ikke det.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§34/ledd-1 ; https://lovdata.no/eli/lov/2005/06/17/64/nor/§16/ledd-1"
+   }
+  },
+  {
+   "punkt": "I",
+   "sak": "Sak 2",
+   "forslag": "Skyss til spesialpedagogisk hjelp (8): bhg-skyss, ikke t05.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Etter § 36 tredje ledd skal kommunen fatte et eget vedtak om skyss, reisefølge, tilsyn og innlosjering. Det er en egen vedtakstype, atskilt fra vedtaket om spesialpedagogisk hjelp etter § 35, så bhg-skyss er riktig.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§36/ledd-3"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "§ 36 tredje ledd pålegger kommunen å fatte et eget vedtak om skyss, reisefølge, tilsyn og innlosjering. Det er en egen vedtakstype ved siden av vedtaket om spesialpedagogisk hjelp (§ 35). bhg-skyss er riktig. Merk at § 38 sjette ledd gir samme rett for tegnspråkopplæring.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§36/ledd-3"
+   }
+  },
+  {
+   "punkt": "J",
+   "sak": "Sak 2",
+   "forslag": "Testskjema (2): ingen kobling.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Testskjema er ingen reell tjeneste og skal ikke kobles til noen master.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-2"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Testskjema er ikke ekte tjenester og skal ikke kobles.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-2"
+   }
+  },
+  {
+   "punkt": "K",
+   "sak": "Sak 2",
+   "forslag": "Samarbeidsavtale om § 37-vedtak: t06/bhg-tilrettelegging.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "En samarbeidsavtale om hvordan et § 37-vedtak skal gjennomføres, er en handling i samme sak som vedtaket om tilrettelegging (§ 37 andre ledd). Koblingen blir også konsistent med det tilsvarende skjemaet i en annen kommune. Navneregelen bør kreve både «samarbeidsavtale» og «§ 37» eller «37-vedtak», slik at den ikke fanger opp generelle samarbeidsavtaler.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-2"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Avtalen gjelder hvordan et bestemt § 37-vedtak for ett barn skal gjennomføres. Det er kommunens oppfyllelse av tilretteleggingsplikten i samme sak, og det samsvarer med søsterskjemaet (BFK0145) som alt er koblet. Dette skiller K fra G, der refusjonen er et selvstendig krav fra barnehageeieren.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-1 ; https://lovdata.no/eli/lov/2005/06/17/64/nor/§37/ledd-2"
+   }
+  },
+  {
+   "punkt": "L",
+   "sak": "Sak 2",
+   "forslag": "Tilskudd ved etablering og utvidelse (Volda): ikke t08; ingen master (frivillig kommunalt tilskudd).",
+   "resultat": "Resultatet står (ikke t08, forslaget trukket, utildelt), fordi begge juristagentene godtar det. Begrunnelsen er forkastet; hvilken master skjemaet hører til, er ÅPEN (uklarhetene i kommune-mastere.json).",
+   "juristagent_a": {
+    "enig": false,
+    "argument": "Resultatet «ikke t08 nå» kan godtas fordi koblingen er usikker, men begrunnelsen «frivillig kommunalt tilskudd» er feil. Etter gjeldende barnehagelov har private barnehager med etableringsgodkjenning etter § 14 rett til tilskudd (§ 19 første ledd), og § 14 første ledd omfatter både etablering og «endringer i etableringsgodkjenningen», altså utvidelse. Et skjema om «tilskot ved etablering og ved utviding» er dermed med stor sannsynlighet søknaden som gir tilskuddsrett, enten under den gamle ordningen med kommunal tilsagn om tilskudd ved oppstart og utvidelse, eller under den nye ordningen med etableringsgodkjenning. Det skal stå utildelt med uklarheten «trolig t08/bhg-etablering (§ 14 første ledd jf. § 19 første ledd); kontroller skjemaets innhold og om det er utdatert». Det skal ikke merkes som en frivillig ordning uten master.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§14/ledd-1; https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-1; https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Beslutninger/Lovvedtak/2024-2025/vedtak-202425-089/?all=true"
+   },
+   "juristagent_b": {
+    "enig": false,
+    "argument": "Enig i resultatet: ikke t08, siden tilskudd ikke er godkjenning etter § 14, og skjemaet står utildelt. Begrunnelsen holder ikke. «Frivillig kommunalt tilskudd» er ikke dokumentert. Navnet svarer nettopp til det lovfestede kapitaltilskuddet for ny barnehage eller stor økning i godkjent areal (forskrift om tilskudd til private barnehager § 6 andre ledd, jf. bhl. § 19), og Volda-skjemaet viser ingen annen hjemmel. Uklarheten skal derfor være «mangler master for tilskudd til private barnehager (bhl. § 19)», ikke frivillig ordning.",
+    "kilde": "https://lovdata.no/eli/forskrift/2015/10/09/1166/nor/§6/ledd-2 ; https://lovdata.no/eli/lov/2005/06/17/64/nor/§19/ledd-1"
+   }
+  },
+  {
+   "punkt": "M",
+   "sak": "Sak 2",
+   "forslag": "Dispensasjon fra grunnbemanningen (Vennesla): t13, ikke t12.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Dispensasjon fra grunnbemanningen har egen hjemmel i § 26 tredje ledd. Dispensasjon fra pedagognormen er en annen vedtakstype, med hjemmel i forskrift om pedagogisk bemanning § 2. Skjemaet gjelder bare grunnbemanning, så t13 er riktig og t12 er feil.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-3; https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§2/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Dispensasjon fra grunnbemanningen gis av kommunen etter § 26 tredje ledd og er en annen vedtakstype enn dispensasjon fra pedagognormen (forskrift 2017/1049). Bare t13/bhg-disp-grunnbemanning er riktig.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-3"
+   }
+  },
+  {
+   "punkt": "N",
+   "sak": "Sak 2",
+   "forslag": "Rapport etter tilsyn med barn i fosterhjem: bv-fosterhjem, ikke t14.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Rapport etter tilsyn med barn i fosterhjem utarbeides av tilsynspersonen og sendes fosterhjemskommunen etter barnevernsloven § 9-10 og fosterhjemsforskriften § 19. Det har ingenting med barnehagetilsyn å gjøre. bv-fosterhjem er riktig. Merk at tilsynsansvaret ligger hos fosterhjemskommunen, som kan være en annen kommune enn omsorgskommunen.",
+    "kilde": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§9-10/ledd-1; https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§19/ledd-2"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Rapporten skrives av tilsynspersonen etter tilsynet med barnet i fosterhjem. Den hører under barnevernsloven § 9-10 og fosterhjemsforskriften § 19, ikke under barnehagetilsyn. Masteren bv-fosterhjem («Fosterhjem: godkjenning, tilsyn og oppfølging») dekker den. Instansen er fosterhjemskommunen.",
+    "kilde": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§9-10/ledd-1 ; https://lovdata.no/eli/forskrift/2023/10/13/1632/nor/§19/ledd-1"
+   }
+  },
+  {
+   "punkt": "O",
+   "sak": "Sak 2",
+   "forslag": "Tilsyn med barnehager (6): t14/bhg-tilsyn.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Dokumenttilsyn, egenmelding, tilbakemelding på foreløpig rapport og tilsynsrapport er handlinger i kommunens tilsyn med barnehagene etter § 53, så t14/bhg-tilsyn er riktig. Det er også riktig å holde miljørettet helsevern utenfor, fordi det er et tilsyn etter folkehelseregelverket med forskrift om helse og miljø i barnehager og skoler.",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-1"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "Dokumenttilsyn, egenmelding, tilbakemelding på foreløpig rapport og tilsynsrapport er handlinger i kommunens tilsynssak etter § 53, og t14 er riktig. Regelen må holde utenfor tilsyn etter miljørettet helsevern og statsforvalterens tilsyn med kommunen (§ 54).",
+    "kilde": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§53/ledd-1 ; https://lovdata.no/eli/lov/2005/06/17/64/nor/§54/ledd-1"
+   }
+  },
+  {
+   "punkt": "P3a",
+   "sak": "Sak 3",
+   "forslag": "Avløsningstilskuddet eies av kommunen (lb-avlosning), forskrift 2014/1821 § 9 første ledd.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "Etter § 9 første ledd andre punktum er kommunen vedtaksmyndighet, og Landbruksdirektoratet administrerer bare ordningen. Landbruksdirektoratets egen rollebeskrivelse sier det samme. Masteren skal derfor være den kommunale lb-avlosning, med vilkårene i §§ 3–7. Pass på at masteren ikke fanger opp avløsningsordningene i reindriften (forskrift 2021/2268 og 2026/1183), som har egne regler.",
+    "kilde": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§9/ledd-1; https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/avlosning-ved-sykdom-og-fodsel/tilskudd-til-avlosning-ved-sykdom-og-fodsel--forvaltningsansvar-og-saksbehandling/ansvar-og-roller-i-tilskuddsforvaltningen"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "§ 9 første ledd andre punktum gjør kommunen til vedtaksmyndighet. Landbruksdirektoratet «administrerer» ordningen, og ifølge rundskriv 2026/7 står direktoratet for utbetaling og regelverk, men eier ikke tjenesten. Hjemmelen bør omfatte §§ 3–7 (vilkår), § 8 (søknad) og § 9 første ledd.",
+    "kilde": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§9/ledd-1 ; https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/avlosning-ved-sykdom-og-fodsel/tilskudd-til-avlosning-ved-sykdom-og-fodsel--forvaltningsansvar-og-saksbehandling/ansvar-og-roller-i-tilskuddsforvaltningen"
+   }
+  },
+  {
+   "punkt": "P3b",
+   "sak": "Sak 3",
+   "forslag": "Tilleggstypen sf-t:landbrukstilskudd tas ut (historisk).",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "En statsforvaltertype for tilskudd der kommunen vedtar og statsforvalteren bare informerer, gir feil myndighet og har 0 skjema. Den skal tas ut. Men statsforvalteren har egen førsteinstansmyndighet til å dispensere etter § 9 andre ledd, og Landbruksdirektoratet sier at det er statsforvalteren som behandler slike søknader. Den rollen må modelleres riktig, enten som egen vedtakstype eller som statsforvalterhandling under lb-avlosning. Den må ikke forsvinne sammen med typen.",
+    "kilde": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§9/ledd-2; https://www.landbruksdirektoratet.no/nb/forvaltning/alle-veivisere-for-jordbruk/avlosning-ved-sykdom-og-fodsel/tilskudd-til-avlosning-ved-sykdom-og-fodsel--forvaltningsansvar-og-saksbehandling/ansvar-og-roller-i-tilskuddsforvaltningen"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "En statsforvaltertjeneste der statsforvalteren bare «informerer» om tilskudd kommunen vedtar, gir feil myndighet og bør bli historisk. Statsforvalteren har likevel egne roller som ikke må falle bort: dispensasjon (§ 9 andre ledd, som rundskriv 2026/7 sier statsforvalteren behandler), klage (§ 9 tredje ledd) og kontroll (§ 10). De må modelleres med egne kanter eller handlinger.",
+    "kilde": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§9/ledd-2 ; https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§10/ledd-3"
+   }
+  },
+  {
+   "punkt": "P3c",
+   "sak": "Sak 3",
+   "forslag": "Ny klagekant k11 (§ 9 tredje ledd) under sf:klage-landbruk med lb-avlosning som førsteinstans.",
+   "resultat": "AVGJORT: begge juristagentene er enige.",
+   "juristagent_a": {
+    "enig": true,
+    "argument": "§ 9 tredje ledd første punktum gjør statsforvalteren til klageinstans for kommunens vedtak, så klagekanten k11 med lb-avlosning som førsteinstans er riktig. Etter tredje ledd andre punktum skal statsforvalterens egne vedtak, særlig om dispensasjon, klages til Landbruksdirektoratet. Det bør legges inn en egen kant for det, så klagebildet blir fullstendig.",
+    "kilde": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§9/ledd-3"
+   },
+   "juristagent_b": {
+    "enig": true,
+    "argument": "§ 9 tredje ledd første punktum gjør statsforvalteren til klageinstans for kommunens vedtak, så k11 med lb-avlosning som førsteinstans er riktig. Andre punktum gir også klage på statsforvalterens egne vedtak (dispensasjon) til Landbruksdirektoratet. Den kanten bør legges til samtidig.",
+    "kilde": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor/§9/ledd-3"
+   }
+  }
+ ]
+}

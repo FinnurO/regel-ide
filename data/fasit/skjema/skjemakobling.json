@@ -76,5 +76,25 @@
       "klasse": "fylkeskommune"
     }
   ],
-  "regler": []
+  "regler": [
+    {
+      "id": "avg-petroleumslege",
+      "kilder": [
+        "statsforvalter_tjeneste",
+        "altinn_skjemaoversikt",
+        "altinn_ressurs"
+      ],
+      "navn": "petroleumslege.{0,5}dykkerlege",
+      "utelat": null,
+      "art": "myndighetsutovelse",
+      "ansvarlig": "orgnr:974763230",
+      "hjemler": [
+        {
+          "eli": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor",
+          "eid": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/§7/ledd-2"
+        }
+      ],
+      "begrunnelse": "Avgjørelsesrunden 2026-12-26 (modelleren og to uavhengige juristagenter): godkjenning som petroleumslege eller dykkerlege gis av «Helsedirektoratet eller den det bemyndiger» (helsekravforskriften § 7 andre ledd). Helsedirektoratets veileder IS-1879 kap. 4.1: «Etter delegasjon fra Helsedirektoratet gir Fylkesmannen i Rogaland (FMRO) godkjenning» (https://www.helsedirektoratet.no/veiledere/helsekrav-for-arbeidstakere-pa-petroleumsfeltet). Oppgaven er landsdekkende og ligger hos Statsforvalteren i Rogaland, ikke hos embetet som publiserer skjemaet. Delegeringsvedtaket selv er ikke i korpuset."
+    }
+  ]
 }

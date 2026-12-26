@@ -13,7 +13,8 @@
   "gpl": "https://lovdata.no/eli/lov/1996/06/07/32/nor",
   "jl": "https://lovdata.no/eli/lov/1995/05/12/23/nor",
   "sbl": "https://lovdata.no/eli/lov/2005/05/27/31/nor",
-  "hol": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+  "hol": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+  "avl": "https://lovdata.no/eli/forskrift/2014/12/19/1821/nor"
  },
  "noder": {
   "statsforvalter": {
@@ -152,6 +153,17 @@
     "ordlyd",
     "kontekst_system"
    ]
+  },
+  {
+   "id": "k11",
+   "kategori": "K",
+   "type": "klage",
+   "fra": "statsforvalter",
+   "hjemmel": "avl:§9/ledd-3",
+   "sitat": "Vedtak som er gjort av kommunen kan klagast til statsforvaltaren.",
+   "objekt": "kommunens vedtak om tilskot til avløysing ved sjukdom og fødsel mv.",
+   "kunnskapsstatus": "tekstfunn",
+   "til": "kommune"
   }
  ],
  "ikke_modellert": []

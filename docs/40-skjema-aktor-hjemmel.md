@@ -541,3 +541,26 @@ er flettet, ventes færre oppdaterte rader for Oppgaveregisteret, fordi de lagre
 Alle kallene er uten `kiKall`. Etterpå eksporteres nettsiden med `python -I nettside/tools/eksporter-skjemakobling.py`.
 
 **Uklarheter:** kh-01 til kh-04 i `uklarheter.json`. kh-04 er løst i #611 (§3).
+
+## 14. Avgjørelsesrunden: regler som navngir ett embete (2026-12-26, #617)
+
+Modelleren og to uavhengige juristagenter avgjorde hvem som godkjenner petroleums- og dykkerleger (`data/fasit/skjema/avgjorelser/2026-12-26.json`).
+
+- **Regelen `avg-petroleumslege`** (håndskrevet, i `skjemakobling.json` → `regler`, går foran juristreglene) gjelder
+  `statsforvalter_tjeneste`, `altinn_skjemaoversikt` og `altinn_ressurs`: ansvarlig `orgnr:974763230` (Statsforvalteren i Rogaland), hjemmel
+  helsekravforskriften § 7 andre ledd, art myndighetsutøvelse. Kilden er Helsedirektoratets veileder IS-1879 kap. 4.1: godkjenningen gis av
+  Statsforvalteren i Rogaland etter delegasjon fra Helsedirektoratet. Selve delegeringsvedtaket er ikke funnet (uklarhet av-01).
+- **`LosAktor` med `fraRegel`.** Når en regel navngir én bestemt aktør som ikke er blant utgiverne, binder regelen den aktøren, også når navnet
+  starter som en av kildens utgiverformer («Statsforvalteren i …»). Før ble et slikt navn tolket som utgiveren, og alle embetene som publiserer
+  skjemaet, ble stående. KI-svarene vurderes som før. Rettingen gjelder også juristregelen for Digital gravferdsmelding (jurist-st077):
+  Statsforvalteren i Vestfold og Telemark i stedet for Møre og Romsdal og Vestland (begge juristagentene enige; kilde og hjemmel for
+  embetet står som uklarhet av-02).
+
+**Testkopien** (2026-12-26, API på 5398 uten KI), `POST /api/skjema/aktor-hjemmel?kilde=…` som tørrkjøring, `skriv=true` og kontroll:
+`statsforvalter_tjeneste` 20 nye og 20 foreldede (ni rader petroleumslege, aktør og hjemmel, og to rader gravferdsmelding), kontroll 0 nye og
+761 uendrede; `altinn_skjemaoversikt` 2 nye og 1 foreldet (koblet 77 → 78), kontroll 0 nye; `altinn_ressurs` uendret (1 044). Rapportene i
+`rapport/` er oppdatert for de endrede radene.
+
+**Kallrekkefølge mot den delte basen** (etter fletting, etter kallene i docs/41 §5 for avgjørelsesrunden): `POST /api/skjema/aktor-hjemmel?kilde=statsforvalter_tjeneste`,
+deretter `altinn_skjemaoversikt` og `altinn_ressurs`, hvert som tørrkjøring, `&skriv=true` og kontroll; så `POST /api/fasit/kantfil/import?fil=fsm-klager`
+og `POST /api/gruppetjenester/statsforvalter/mastere` (docs/42 §9); så eksporten av nettsiden.

@@ -27,7 +27,6 @@ public class SkjemakoblingTests
     [Theory]
     [InlineData("Barnehageplass - søknad", "t01")]
     [InlineData("Barnehageplass - søknad om ny plass/endring", "t01")]
-    [InlineData("Skyss for barn med rett til spesialpedagogisk hjelp i barnehage - søknad", "t05")]
     [InlineData("Melding om behov for individuelt tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne, jf Barnehagelova §37", "t06")]
     [InlineData("Barnehage – søknad om dispensasjon fra utdanningskravet i barnehageloven 25", "t11")]
     [InlineData("Tilbakemelding på førebels rapport - Tilsyn etter Lov om barnehager", "t14")]
@@ -74,4 +73,25 @@ public class SkjemakoblingTests
         var t = Tjenester(navn, kategori);
         Assert.True(t is null || t.Count == 0, $"{navn}: {string.Join(",", t ?? [])}");
     }
+
+    /// <summary>[Ny, avgjørelsesrunden 2026-12-26, #600] Mønstrene som ga en annen master enn kommunemasterreglene, og som modelleren og to
+    /// juristagenter avgjorde: skyss er egen vedtakstype (bhl. § 36 tredje ledd, bhg-skyss), samlesider for plass er ikke spesialpedagogisk hjelp,
+    /// refusjon til private barnehager er ikke foreldrenes søknad (forskrift om foreldrebetaling § 3f), grunnbemanning er ikke pedagognormen,
+    /// tilsyn med barn i fosterhjem er barnevern, og prissider og testskjema er ingen sak.</summary>
+    [Theory]
+    [InlineData("Skyss for barn med rett til spesialpedagogisk hjelp i barnehage - søknad", null)]
+    [InlineData("Barnehage Søke eller endre plass, barnehagane, pris, barnehagerute, tilrettelegging og spesialpedagogisk hjelp", null)]
+    [InlineData("Refusjon - Redusert foreldrebetaling og gratis kjernetid", null)]
+    [InlineData("Rapport etter tilsyn med barn i fosterhjem", "Barnehage")]
+    [InlineData("Hva koster barnehageplass?", null)]
+    [InlineData("TEST - Tilrettelagt barnehagetilbud", null)]
+    public void Avgjorte_feilmonstre_gir_ikke_forslag(string navn, string? kategori)
+    {
+        var t = Tjenester(navn, kategori);
+        Assert.True(t is null || t.Count == 0, $"{navn}: {string.Join(",", t ?? [])}");
+    }
+
+    [Fact]
+    public void Dispensasjon_fra_grunnbemanningen_er_ikke_pedagognormen() =>
+        Assert.Equal(["t13"], Tjenester("Barnehage - søknad om midlertidig dispensasjon fra minimumsnorm for grunnbemanning"));
 }

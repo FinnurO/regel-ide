@@ -302,8 +302,19 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
   gitt av statsforvalteren.
 - **Avløsningstilskuddet** og tilleggstypen for landbrukstilskudd der kommunen treffer vedtaket [ENDRET, 2026-12-25]: mønster M1 tar
   skjemaene ut av statsforvalterne (kommunen vedtar, forskrift 2014/1821 § 9). For regionalt miljøtilskudd og organisert beitebruk er
-  forskriftene ikke i korpuset.
+  forskriftene ikke i korpuset. [LØST, avgjørelsesrunden 2026-12-26, #617] Tjenesten er kommunens (kommunemasteren `lb-avlosning`):
+  «Vedtak om tilskot gjerast av kommunen» (§ 9 første ledd); Landbruksdirektoratet administrerer ordningen, og statsforvalteren er
+  klageinstans (§ 9 tredje ledd; Landbruksdirektoratets rundskriv 2026/7 «Ansvar og roller»). Tilleggstypen `sf-t:landbrukstilskudd` er tatt
+  ut (`rettelser.json` → `tatt_ut_tilleggstyper`, står i `flyttede` og blir historisk), og klagen `sf:klage-landbruk` har fått klagekanten k11
+  (§ 9 tredje ledd første punktum) med `lb-avlosning` som førsteinstans. Begge juristagentene var enige. Åpent: statsforvalterens egne vedtak
+  (dispensasjon etter § 9 andre ledd, kontroll etter § 10) er ikke modellert, og klagen på dem til Landbruksdirektoratet (§ 9 tredje ledd
+  andre punktum) har ingen kant. Testkopien (2026-12-26, API på 5398 uten KI): `POST /api/fasit/kantfil/import?fil=fsm-klager` 1 ny kant
+  (k11), kontroll 11 som finnes; `POST /api/gruppetjenester/statsforvalter/mastere` 1 tatt ut (historisk), 1 ny klageinstans-kobling,
+  57 uendrede mastere; kontroll uendret. Kallene kjøres i den rekkefølgen mot den delte basen. Avgjørelsene på uklarhetene står i `rettelser.json` → `avgjorte_uklarheter`, og generatoren legger dem til
+  teksten på uklarheten.
 - **Petroleumslege og dykkerlege:** godkjenning etter helsekravforskriften § 7 mangler master; kan være delegert til Statsforvalteren i Rogaland.
+  [DELVIS LØST, 2026-12-26, #617] Delegeringen er bekreftet av Helsedirektoratets veileder IS-1879 kap. 4.1. Skjemakoblingen er rettet
+  til Statsforvalteren i Rogaland med § 7 andre ledd (docs/40 §14). Masteren mangler fortsatt, og selve delegeringsvedtaket er ikke funnet.
 - **Vilttiltak** og **kulturminnetilskudd («tette tak»)**: usikker tildeling.
 - **sf:tvang-hol9** [ENDRET, 2026-12-25]: klagedelen er nå klagen `sf:klage-tvang-hol9` under kommunemasteren `ho-tvang-utviklingshemming`
   (helse- og omsorgstjenesteloven § 9-11 første ledd, ny klagekant k10). Masteren har bare § 9-8 og § 9-9.

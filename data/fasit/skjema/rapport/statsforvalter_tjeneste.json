@@ -70,7 +70,7 @@
   "KiKallGjort": 0,
   "KiInnTokens": 0,
   "KiUtTokens": 0,
-  "KiKostnadEur": 0.00,
+  "KiKostnadEur": 0.0,
   "Nye": 0,
   "Oppdatert": 0,
   "Uendret": 0,
@@ -700,21 +700,21 @@
       "Url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/avtale-om-tilknytning-til-digital-gravferdsmelding/",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "annet",
-      "Lag1Kilde": "kilde:tilbys_av",
+      "Lag1Kilde": "regel:skjema:jurist-st077",
       "AnsvarligForslag": "Statsforvalteren i Vestfold og Telemark",
       "Aktorer": [
         {
           "Utfall": "aktor",
-          "Id": "56af167f-2fa3-4097-9514-e6f885d2518f",
-          "Navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
-          "Orgnr": "974764067",
+          "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+          "Navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+          "Orgnr": "974762501",
           "HandlingId": "df54d3bb-fff0-484c-99b7-bf5092ce703b"
         },
         {
           "Utfall": "aktor",
-          "Id": "9dbe5174-2cb4-4446-938d-fade987f424d",
-          "Navn": "STATSFORVALTAREN I VESTLAND",
-          "Orgnr": "974760665",
+          "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
+          "Navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+          "Orgnr": "974762501",
           "HandlingId": "90d6a600-863b-40e5-b68d-461491c13cc1"
         }
       ],
@@ -820,7 +820,7 @@
           "Eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9",
           "KortEid": "§12-9",
           "Etikett": "§ 12-9",
-          "StotteKantId": null
+          "StotteKantId": "037d7fd6-4b7c-46ca-a60a-8c498faf9c9e"
         }
       ],
       "UtenLovhjemmel": false,
@@ -876,7 +876,7 @@
           "Eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9",
           "KortEid": "§12-9",
           "Etikett": "§ 12-9",
-          "StotteKantId": null
+          "StotteKantId": "037d7fd6-4b7c-46ca-a60a-8c498faf9c9e"
         }
       ],
       "UtenLovhjemmel": false,
@@ -7502,70 +7502,70 @@
       "Url": "https://info.altinn.no/skjemaoversikt/statsforvalteren/petroleumslegedykkerlege--soknad-om-godkjenning",
       "Kilde": "statsforvalter_tjeneste",
       "Art": "myndighetsutovelse",
-      "Lag1Kilde": "kilde:tilbys_av",
-      "AnsvarligForslag": "utgiver",
+      "Lag1Kilde": "regel:skjema:avg-petroleumslege",
+      "AnsvarligForslag": "orgnr:974763230",
       "Aktorer": [
         {
           "Utfall": "aktor",
-          "Id": "56af167f-2fa3-4097-9514-e6f885d2518f",
-          "Navn": "STATSFORVALTAREN I MØRE OG ROMSDAL",
-          "Orgnr": "974764067",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "65c8579c-f6fe-44d1-b3f8-0de8e328854f"
         },
         {
           "Utfall": "aktor",
-          "Id": "9dbe5174-2cb4-4446-938d-fade987f424d",
-          "Navn": "STATSFORVALTAREN I VESTLAND",
-          "Orgnr": "974760665",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "6e63b107-5d50-4c69-84a1-95420fa7be0f"
         },
         {
           "Utfall": "aktor",
-          "Id": "7c2eb74d-3471-4965-9391-1e2e5c6eeecc",
-          "Navn": "STATSFORVALTEREN I AGDER",
-          "Orgnr": "974762994",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "7e2ea43f-3838-4235-b012-a8b09f87c719"
         },
         {
           "Utfall": "aktor",
-          "Id": "4382fac5-8780-4961-8190-c3fe129684d3",
-          "Navn": "STATSFORVALTEREN I INNLANDET",
-          "Orgnr": "974761645",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "7dcd2adb-f997-45ab-bd44-d7bff0d2f5eb"
         },
         {
           "Utfall": "aktor",
-          "Id": "ef5b3359-189c-485e-8fea-6c2ccbb1d896",
-          "Navn": "STATSFORVALTEREN I NORDLAND",
-          "Orgnr": "974764687",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "db0a4805-3f8e-4b50-b000-0461f6d907b1"
         },
         {
           "Utfall": "aktor",
-          "Id": "13c4590d-15f6-4d43-b917-662c6cbde6f4",
-          "Navn": "STATSFORVALTEREN I TROMS OG FINNMARK",
-          "Orgnr": "967311014",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "5d0521ce-9620-4bdb-b556-e6cc43349bf9"
         },
         {
           "Utfall": "aktor",
-          "Id": "69142938-aa4a-4e55-82f1-15007b8f73d6",
-          "Navn": "STATSFORVALTEREN I TRØNDELAG",
-          "Orgnr": "974764350",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "d8b6aa50-cee5-4072-8f96-52bfcf13b0b7"
         },
         {
           "Utfall": "aktor",
-          "Id": "d00656bb-26a6-4c0d-a583-d19701450b20",
-          "Navn": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
-          "Orgnr": "974762501",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "95b33390-2b2d-4fe0-bb79-11cc009b1c69"
         },
         {
           "Utfall": "aktor",
-          "Id": "51c1c616-ed91-41f0-a84d-eecacaf6f491",
-          "Navn": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
-          "Orgnr": "974761319",
+          "Id": "703898da-06b6-4ac0-a1aa-09e98c07f819",
+          "Navn": "STATSFORVALTAREN I ROGALAND",
+          "Orgnr": "974763230",
           "HandlingId": "4f871760-ab24-4794-ad2f-acfc3cb686b4"
         }
       ],
@@ -7577,9 +7577,9 @@
           "Rettskilde": "Forskrift om helsekrav for personer i arbeid på innretninger i petroleumsvirksomheten til havs",
           "Kortnavn": "Forskrift om helsekrav for personer til havs",
           "Eli": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor",
-          "Eid": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/§7",
-          "KortEid": "§7",
-          "Etikett": "§ 7",
+          "Eid": "https://lovdata.no/eli/forskrift/2010/12/20/1780/nor/§7/ledd-2",
+          "KortEid": "§7/ledd-2",
+          "Etikett": "§ 7 andre ledd",
           "StotteKantId": null
         }
       ],
@@ -7589,12 +7589,12 @@
       "Konfidens": null,
       "Kontroll": null,
       "KontrollAktor": null,
-      "Begrunnelse": "Juristagenten, runde 1 (st069): Helsepersonelloven § 48 a gjelder autorisasjon som helsepersonell, ikke godkjenning som petroleumslege eller dykkerlege.",
+      "Begrunnelse": "Avgjørelsesrunden 2026-12-26 (modelleren og to uavhengige juristagenter): godkjenning som petroleumslege eller dykkerlege gis av «Helsedirektoratet eller den det bemyndiger» (helsekravforskriften § 7 andre ledd). Helsedirektoratets veileder IS-1879 kap. 4.1: «Etter delegasjon fra Helsedirektoratet gir Fylkesmannen i Rogaland (FMRO) godkjenning» (https://www.helsedirektoratet.no/veiledere/helsekrav-for-arbeidstakere-pa-petroleumsfeltet). Oppgaven er landsdekkende og ligger hos Statsforvalteren i Rogaland, ikke hos embetet som publiserer skjemaet. Delegeringsvedtaket selv er ikke i korpuset.",
       "KontrollBegrunnelse": null,
-      "Regel": "jurist-st069",
+      "Regel": "avg-petroleumslege",
       "UloesteLover": [],
       "UloestAktor": null,
-      "Oppdagelseskilde": "regel:skjema:jurist-st069",
+      "Oppdagelseskilde": "regel:skjema:avg-petroleumslege",
       "Innholdsnokkel": "2d828ddf1cfec9dc",
       "Koblet": true
     },

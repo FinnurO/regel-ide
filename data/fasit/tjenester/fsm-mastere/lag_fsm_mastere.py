@@ -51,6 +51,9 @@ MONSTRE = json.load(open(RR / 'svar-monstre.json', encoding='utf-8'))['monstre']
 # [Ny, prosjekteierens avgjørelse 2026-12-25] Mastere som er flyttet til en annen aktør (rettelser.json «flyttede», for eksempel fk:veg-skilt til
 # Statens vegvesen). De tas ut av gruppen; klyngene får grunnen.
 FLYTTEDE = {k: v for k, v in R.get('flyttede', {}).items() if k != 'beskrivelse'}
+# [Ny, avgjørelsesrunden 2026-12-26] Tilleggstyper som er tatt ut av gruppen (rettelser.json «tatt_ut_tilleggstyper», for eksempel
+# sf-t:landbrukstilskudd: kommunen treffer vedtaket). De skrives i «flyttede», så importen setter typen til historisk.
+TATT_UT_TILLEGG = {k: v for k, v in R.get('tatt_ut_tilleggstyper', {}).items() if k != 'beskrivelse'}
 
 GRUPPER = {
     'fk': dict(fil='fylkeskommune-mastere.json', niva='fylkeskommune', gruppe='fylkeskommunene', kilde='fylkeskommune_dialogtjeneste',
@@ -315,6 +318,8 @@ def lag(gk):
     # ---------------- Tilleggstyper ----------------
     tillegg = []
     for t in doc['tilleggstyper']:
+        if t['id'] in TATT_UT_TILLEGG:
+            continue
         merk = [R['fagskole']['merknad']] if gk == 'fk' and t['id'] == R['fagskole']['tilleggstype'] else []
         tillegg.append(dict(id=t['id'], tittel=t['navn'], lovpalagt=False, merke='ikke lovpålagt', navn=None,
                             hele_klynger=klynger_per_mal.get('tillegg:' + t['id'], []), merknader=merk, skjema=n_skjema(rader, 'tillegg:' + t['id'])))
@@ -402,8 +407,10 @@ def lag(gk):
         flyttede=[dict(id=c['id'], tittel=c['navn'], hjemmel_tekst=RETT.get(c['id'], {}).get('endringer', {}).get('hjemmel_tekst', c['hjemmel']), **{k: v for k, v in FLYTTEDE[c['id']].items()},
                        klynger=sorted(k for k, ms in kmal.items() if ms == ['feil_gruppe'] and kgrunn.get(k) == FLYTTEDE[c['id']]['grunn']),
                        skjema=sum(len(r['raa_aktorer']) for r in rader if r['maler'] == ['feil_gruppe']
-                                  and kgrunn.get(bygg.norm(r['navn'])) == FLYTTEDE[c['id']]['grunn'])) for c in flyttede],
-        klager=klager, ikke_mastere=ikke_mastere, uklarheter=UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere), teller=teller)
+                                  and kgrunn.get(bygg.norm(r['navn'])) == FLYTTEDE[c['id']]['grunn'])) for c in flyttede]
+                 + [dict(id=t['id'], tittel=t['navn'], hjemmel_tekst=None, **v, klynger=[], skjema=n_skjema(rader, 'tillegg:' + t['id']))
+                    for t in doc['tilleggstyper'] for k, v in TATT_UT_TILLEGG.items() if t['id'] == k],
+        klager=klager, ikke_mastere=ikke_mastere, uklarheter=avgjor(UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere)), teller=teller)
     json.dump(ut, open(TJ / g['fil'], 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     json.dump(dict(kilde=g['kilde'], beskrivelse='Skjemaene i kilden med eier (aktøren i skjemakoblinger, lag aktør) og klynge (normalisert navn). '
                    'Laget av lag_fsm_mastere.py fra data/fasit/skjema/rapport/' + g['kilde'] + '.json.', skjema=skjema),
@@ -417,6 +424,18 @@ def uklarheter_rettingsrunden(gk, ut_mastere):
     ut = [dict(tema=f"{m['tittel']} ({m['id']})", tekst=m['uklarhet_rettingsrunden'], kilde='rettingsrunden') for m in ut_mastere if m.get('uklarhet_rettingsrunden')]
     sf = re.compile(r'statsforvalt|reindrift|petroleum|kvalifiseringsprogram', re.I)
     ut += [dict(tema='Skjemakobling', tekst=u, kilde='rettingsrunden') for u in _K.get('uklarheter', []) if bool(sf.search(u)) == (gk == 'sf')]
+    return ut
+
+
+def avgjor(uklarheter):
+    """[Ny, avgjørelsesrunden 2026-12-26] Legger avgjørelsen (rettelser.json «avgjorte_uklarheter») til teksten på uklarheten den gjelder."""
+    regler = R.get('avgjorte_uklarheter', {}).get('liste', [])
+    ut = []
+    for u in uklarheter:
+        for a in regler:
+            if u.get(a.get('felt', 'tekst'), '').startswith(a['starter']) and a['avgjort'] not in u['tekst']:
+                u = dict(u, tekst=u['tekst'] + ' ' + a['avgjort'])
+        ut.append(u)
     return ut
 
 
