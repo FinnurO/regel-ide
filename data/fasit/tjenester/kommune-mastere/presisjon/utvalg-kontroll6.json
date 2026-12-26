@@ -1,0 +1,256 @@
+{
+ "fro": null,
+ "n": 10,
+ "populasjon": 10,
+ "populasjon_beskrivelse": "Kontrollmåling 6, ikke tilfeldig: kommunemasterne som er rettet etter kontrollmåling 5 eller i jordlova-runden.",
+ "utvalg": [
+  {
+   "id": "bolig-tilskudd",
+   "gruppe": "kommune",
+   "navn": "Tilskudd til etablering og tilpasning av bolig",
+   "omrade": "Bolig",
+   "pliktart": "kompetanse",
+   "hjemmel": "bustøttelova § 14, § 15",
+   "myndighetskilde": "lov_direkte",
+   "hjemler_i_korpuset": [
+    "lov-2012-08-24-64 §14",
+    "lov-2012-08-24-64 §15"
+   ],
+   "formal": "Hjelpe vanskeligstilte på boligmarkedet med lav inntekt å etablere seg i egen bolig (bustøttelova § 14), og hjelpe personer som har eller vil få behov for tilpasset bolig, også eldre som vil bo hjemme, å finansiere nødvendig tilpasning (§ 15).",
+   "resultat": "Tilskudd.",
+   "malgruppe": [
+    "Vanskeligstilte på boligmarkedet med lav inntekt (bustøttelova § 14)",
+    "Husstander der noen har eller vil få behov for tilpasset bolig, også eldre (§ 15)"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen avgjør om det skal gis tilskudd og hvor stort det skal være («kan», bustøttelova § 14 første ledd og § 15 første ledd), innenfor egne budsjettmidler og prioriteringer; ingen rettskrav. Siden 2020 er midlene en del av rammetilskuddet til kommunene (husbanken.no).",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "ho-skolehelse",
+   "gruppe": "kommune",
+   "navn": "Skolehelsetjeneste og helsestasjon for ungdom",
+   "omrade": "Helse og omsorg",
+   "pliktart": "plikt",
+   "hjemmel": "hol § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten",
+   "myndighetskilde": "lov_direkte",
+   "hjemler_i_korpuset": [
+    "lov-2011-06-24-30 §3-2/ledd-1"
+   ],
+   "formal": "Fremme psykisk og fysisk helse og gode sosiale og miljømessige forhold, forebygge sykdom og skader, utjevne sosiale helseforskjeller og forebygge, avdekke og avverge vold, overgrep og omsorgssvikt hos elever og ungdom (forskrift om helsestasjons- og skolehelsetjenesten § 1).",
+   "resultat": "Lavterskeltilbud i skolen og for ungdom.",
+   "malgruppe": [
+    "Elever og ungdom til 20 år"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Omfanget av skolehelsetjenesten og helsestasjon for ungdom innenfor «nødvendige» og forsvarlige tjenester fastsetter kommunen (hol § 3-1 første ledd, § 3-2 første ledd nr. 1); innholdet er bundet av forskrift om helsestasjons- og skolehelsetjenesten § 5 og § 6",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-deling",
+   "gruppe": "kommune",
+   "navn": "Deling av landbrukseiendom",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "jordlova § 12; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet)",
+   "myndighetskilde": "delegert_statlig",
+   "hjemler_i_korpuset": [
+    "lov-1995-05-12-23 §12",
+    "forskrift-2003-12-08-1479 §1/ledd-1"
+   ],
+   "formal": "Hindre oppstykking av landbruksressurser.",
+   "resultat": "Samtykke til deling.",
+   "malgruppe": [
+    "Eiere av landbrukseiendom"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Samtykke beror på en samlet vurdering av bruksstruktur, vern av arealressursene, driftsmessige løsninger og ulemper for landbruket i området, og kan gis av hensyn til «busetjinga i området» (jordlova § 12 tredje og fjerde ledd).",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-driveplikt",
+   "gruppe": "kommune",
+   "navn": "Fritak fra driveplikt",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "jordlova § 8a; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet)",
+   "myndighetskilde": "delegert_statlig",
+   "hjemler_i_korpuset": [
+    "lov-1995-05-12-23 §8a",
+    "forskrift-2003-12-08-1479 §1/ledd-1"
+   ],
+   "formal": "Sikre at jordbruksareal holdes i drift.",
+   "resultat": "Vedtak om fritak.",
+   "malgruppe": [
+    "Eiere av jordbruksareal"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Fritak er et «kan»-vedtak der kommunen vektlegger hevd, bruksstørrelse, avkastningsevne, behovet for tilleggsjord i området og søkerens livssituasjon (jordlova § 8a).",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-konsesjon",
+   "gruppe": "kommune",
+   "navn": "Konsesjon og boplikt",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "konsesjonsloven § 2 første ledd, § 5 andre ledd, § 9 første og fjerde ledd, § 11, § 12; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet, unntatt konsesjon til selskaper med begrenset ansvar etter § 3 nr. 6, som statsforvalteren avgjør); forskrift om konsesjonsfrihet § 4",
+   "myndighetskilde": "delegert_statlig",
+   "hjemler_i_korpuset": [
+    "lov-2003-11-28-98 §2/ledd-1",
+    "lov-2003-11-28-98 §5/ledd-2",
+    "lov-2003-11-28-98 §9",
+    "lov-2003-11-28-98 §11",
+    "lov-2003-11-28-98 §12",
+    "forskrift-2003-12-08-1479 §1/ledd-1",
+    "forskrift-2003-12-08-1434 §4"
+   ],
+   "formal": "Verne landbrukets produksjonsarealer og sikre eier- og bruksforhold som er mest gagnlige for samfunnet (konsesjonsloven § 1).",
+   "resultat": "Konsesjon eller fritak fra boplikt.",
+   "malgruppe": [
+    "Erververe av eiendom"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Ved konsesjon for landbrukseiendom skal kommunen legge særlig vekt på blant annet bosettingen i området, driftsmessig god løsning og helhetlig ressursforvaltning og kulturlandskap (konsesjonsloven § 9 første ledd), og ved søknad om fritak fra boplikt også søkerens tilknytning og livssituasjon (§ 9 fjerde ledd).",
+   "styres_av_lokal_plan": false,
+   "betinget": "Nedsatt konsesjonsgrense gjelder bare i kommuner med statlig forskrift etter konsesjonsloven § 7.",
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-landbruksveg",
+   "gruppe": "kommune",
+   "navn": "Bygging av landbruksveg",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "forskrift om planlegging og godkjenning av landbruksveier § 2-1; skogbrukslova § 7",
+   "myndighetskilde": "forskrift_tillagt",
+   "hjemler_i_korpuset": [
+    "forskrift-2015-05-28-550 §2-1",
+    "lov-2005-05-27-31 §7"
+   ],
+   "formal": "Sikre at landbruksveier planlegges forsvarlig.",
+   "resultat": "Tillatelse.",
+   "malgruppe": [
+    "Gårdbrukere og skogeiere"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Godkjenning etter landbruksfaglige og miljøfaglige vurderinger; kommunen kan godkjenne, sette vilkår eller nekte (forskrift om planlegging og godkjenning av landbruksveier § 3-2, § 3-3)",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-omdisponering",
+   "gruppe": "kommune",
+   "navn": "Omdisponering av dyrka jord",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "jordlova § 9; forskrift 8. desember 2003 nr. 1479 § 1 første ledd (kommunens myndighet)",
+   "myndighetskilde": "delegert_statlig",
+   "hjemler_i_korpuset": [
+    "lov-1995-05-12-23 §9",
+    "forskrift-2003-12-08-1479 §1/ledd-1"
+   ],
+   "formal": "Verne dyrka jord.",
+   "resultat": "Samtykke til omdisponering.",
+   "malgruppe": [
+    "Eiere"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Dispensasjon gis «i særlege høve» etter «ei samla vurdering», der det skal takast omsyn til godkjende planar etter plan- og bygningslova og ulemper for landbruket i området (jordlova § 9 andre ledd).",
+   "styres_av_lokal_plan": true,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-skogfond",
+   "gruppe": "kommune",
+   "navn": "Skogfond",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "forskrift om skogfond o.a. § 11, § 12, § 17; skogbrukslova § 14",
+   "myndighetskilde": "forskrift_tillagt",
+   "hjemler_i_korpuset": [
+    "forskrift-2006-07-03-881 §11",
+    "forskrift-2006-07-03-881 §12",
+    "forskrift-2006-07-03-881 §17",
+    "lov-2005-05-27-31 §14"
+   ],
+   "formal": "Sikre finansiering av en bærekraftig forvaltning av skogressursene.",
+   "resultat": "Utbetaling fra skogfond.",
+   "malgruppe": [
+    "Skogeiere"
+   ],
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  },
+  {
+   "id": "lb-vernskog",
+   "gruppe": "kommune",
+   "navn": "Melding om hogst i vernskog",
+   "omrade": "Landbruk",
+   "pliktart": "plikt",
+   "hjemmel": "skogbrukslova § 12 første og andre ledd; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
+   "myndighetskilde": "delegert_statlig",
+   "hjemler_i_korpuset": [
+    "lov-2005-05-27-31 §12"
+   ],
+   "formal": "Verne skog som gir vern for annen skog eller mot naturskader, og sårbar skog opp mot fjellet eller ut mot havet som kan bli ødelagt ved feil skogbehandling (skogbrukslova § 12 første ledd).",
+   "resultat": "Avklaring av hogsten etter melding til kommunen.",
+   "malgruppe": [
+    "Eiere av vernskog"
+   ],
+   "niva": "nasjonalt_lik",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": null,
+   "styres_av_lokal_plan": false,
+   "betinget": "Bare skog som statsforvalteren har fastsatt som vernskog (skogbrukslova § 12); vilkårene står i den regionale forskriften.",
+   "lokal_pris": null
+  },
+  {
+   "id": "mhv-klage",
+   "gruppe": "kommune",
+   "navn": "Klage på helseskadelige miljøforhold",
+   "omrade": "Miljørettet helsevern",
+   "pliktart": "plikt",
+   "hjemmel": "folkehelseloven § 7a, § 8, § 13, § 14; forskrift om miljørettet helsevern",
+   "myndighetskilde": "lov_direkte",
+   "hjemler_i_korpuset": [
+    "lov-2011-06-24-29 §7a",
+    "lov-2011-06-24-29 §8",
+    "lov-2011-06-24-29 §13",
+    "lov-2011-06-24-29 §14"
+   ],
+   "formal": "Beskytte befolkningen mot faktorer i miljøet som direkte eller indirekte kan ha negativ innvirkning på helsen, slik at virksomheter og eiendommer ikke medfører fare for helseskade eller helsemessig ulempe (folkehelseloven § 1 andre ledd og § 8; forskrift om miljørettet helsevern § 1).",
+   "resultat": "Avklaring av klagen, og eventuelt pålegg om retting overfor den ansvarlige.",
+   "malgruppe": [
+    "Alle innbyggere"
+   ],
+   "niva": "lokalt_skjonn",
+   "hjemmel_lokal_forskrift": null,
+   "lokalt_skjonn": "Kommunen prioriterer tilsynet etter helserisiko (folkehelseloven § 7a første ledd) og avgjør etter en forholdsmessighetsvurdering om retting skal pålegges (§ 14 første ledd)",
+   "styres_av_lokal_plan": false,
+   "betinget": null,
+   "lokal_pris": null
+  }
+ ]
+}

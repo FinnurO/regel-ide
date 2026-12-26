@@ -1,0 +1,232 @@
+{
+ "agent": "k2",
+ "dato": "2026-12-26",
+ "om": "Kontrollmåling 6",
+ "vurderinger": [
+  {
+   "id": "fk:skoleskyss",
+   "gruppe": "fylkeskommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Oppll. § 28-7 første ledd legger plikten til å oppfylle skyssretten direkte til fylkeskommunen (unntatt særlig farlig/vanskelig skolevei i grunnskolen, som er kommunens), og andre ledd gir fylkeskommunen reisefølge og tilsyn i vgo. Rettighetene står i § 4-1, § 4-3 første og andre ledd (forsvarlighet, vurderes av fylkeskommunen), § 9-1, § 9-2, § 21-1 første til tredje ledd og § 21-3 første og andre ledd. Opplæringsforskriften § 8-1 (full skyssgodtgjørelse) og § 8-2 (rabattordning) er riktige. Alt er rettigheter («har rett til») – pliktart «plikt» og myndighetskilde «lov_direkte» er riktige.",
+    "kilder": [
+     "korpus (les.py): lov/2023/06/09/30 §§ 4-1, 4-3, 9-1, 9-2, 21-1, 21-3, 28-7",
+     "korpus (les.py): forskrift/2024/06/03/900 §§ 8-1, 8-2"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Opplæringsforskriften § 8-2 første ledd (hjemlet i oppll. § 9-1 femte ledd): «kan fylkeskommunen gi forskrift om ei rabattordning» i stedet for gratis skyss/full skyssgodtgjørelse etter § 9-1 første og andre ledd. Dette er hjemmel for regional forskrift som endrer innholdet i retten (gratis skyss erstattes av subsidiert reisekort, gyldig også til arbeid og fritid, § 8-2 andre ledd), ikke bare en pris. Ingen påbudt regional forskrift. «lokal_forskrift_mulig» er riktig.",
+    "kilder": [
+     "korpus (les.py): forskrift/2024/06/03/900 § 8-2",
+     "korpus (les.py): lov/2023/06/09/30 § 9-1 femte ledd"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir de lovfestede skyssgrunnlagene (avstand, båttransport, nedsatt funksjonsevne/skade/sykdom) og avgrenser riktig mot kommunens ansvar for farlig skolevei (§ 28-7 første ledd andre punktum). Resultatet er vedtak om skyss/skyssgodtgjørelse og, for vgo, reisefølge og tilsyn (§ 9-2) – det brukeren får. Målgruppen stemmer med §§ 4-1, 9-1 og 21-1. (Liten presisering: deltakere i forberedende opplæring for voksne har ikke egen båtregel i § 21-1, men det gjør ikke formålet uriktig.)",
+    "kilder": [
+     "korpus (les.py): lov/2023/06/09/30 §§ 4-1, 9-1, 9-2, 21-1, 28-7"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "fk:akvakultur-lokalitet",
+   "gruppe": "fylkeskommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Akvakulturloven § 6 første ledd legger kompetansen til «Departementet» («kan ... gi tillatelse ... dersom»), og § 6 andre ledd gir hjemmel for forskrift om hvilke søknader fylkeskommunene skal behandle. Laksetildelingsforskriften § 3-1 («sendes til og behandles av fylkeskommunen ... tillatelse eller lokalitetsklarering») og andre arter-forskriften § 4 tredje ledd og § 9 legger oppgaven til fylkeskommunen ved forskrift – «forskrift_tillagt» er riktig, og tildelingen står i hjemmelen. Vilkårene står i § 15, § 16 (interesseavveining), laksetildelingsforskriften § 8-1, § 8-3 og § 8-10, andre arter-forskriften § 7. «Kan klareres dersom» (§ 8-3, § 7) og den skjønnsmessige arealavveiningen i § 16 gir ikke rettskrav – «kompetanse» er riktig. (§ 15 står i teksten, men mangler i listen hjemler_i_korpuset; § 8-2 om saksbehandlingen kunne vært tatt med.)",
+    "kilder": [
+     "korpus (les.py): lov/2005/06/17/79 §§ 6, 15, 16",
+     "korpus (les.py): forskrift/2022/11/07/1929 §§ 3-1, 8-1, 8-2, 8-3, 8-10",
+     "korpus (les.py): forskrift/2004/12/22/1799 §§ 4, 7, 9"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen hjemmel for fylkeskommunal forskrift om klareringen. Avgjørelsen er et «kan»-vedtak med en skjønnsmessig avveining av arealinteresser (akvakulturloven § 16, laksetildelingsforskriften § 8-3, andre arter-forskriften § 7), slik at like søknader lovlig kan få ulikt utfall i ulike fylker. «lokalt_skjonn» (regionalt skjønn) er riktig.",
+    "kilder": [
+     "korpus (les.py): lov/2005/06/17/79 § 16",
+     "korpus (les.py): forskrift/2022/11/07/1929 § 8-3"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet speiler vilkårene i § 6 første ledd bokstav a og c og § 16 (miljømessig forsvarlig, arealavveining i sjø og ferskvann). Resultatet er vedtak om klarering, endring eller utvidelse (laksetildelingsforskriften § 8-1 andre ledd) – det søkeren får. Målgruppen stemmer.",
+    "kilder": [
+     "korpus (les.py): lov/2005/06/17/79 §§ 1, 6, 16",
+     "korpus (les.py): forskrift/2022/11/07/1929 § 8-1"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "sf:privat-gravsted",
+   "gruppe": "statsforvalter",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Gravplassloven § 20 første ledd: «Når særlige grunner foreligger, kan statsforvalteren gi tillatelse til at private får anlegge gravsted for gravlegging av askeurne på egnet sted. Statsforvalteren kan sette vilkår.» Loven legger oppgaven direkte til statsforvalteren («lov_direkte»), og «kan» uten rettskrav gir «kompetanse». Gravplassforskriften har ingen bestemmelser om privat gravsted.",
+    "kilder": [
+     "korpus (les.py): lov/1996/06/07/32 § 20",
+     "korpus (les.py): forskrift/1997/01/10/16 (søk: ingen regler om privat gravsted)"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Kortet har selv pliktart «kompetanse» (fritt skjønn), men nivået «nasjonalt_lik» krever at brukeren i praksis har rettskrav når vilkårene er oppfylt. § 20 første ledd er et «kan»-vedtak med den skjønnsmessige terskelen «særlige grunner» og fritt valg av vilkår. Like søknader kan derfor lovlig få ulikt utfall hos ulike embeter. Etter definisjonene (nivå 3: «kan»-vedtak) er dette regionalt skjønn.",
+    "kilder": [
+     "korpus (les.py): lov/1996/06/07/32 § 20 første ledd"
+    ],
+    "forslag": "Sett variasjonsnivå til «lokalt_skjonn» (regionalt skjønn), med begrunnelsen at tillatelse er et «kan»-vedtak etter gravplassloven § 20 første ledd, der statsforvalteren vurderer «særlige grunner» og fastsetter vilkår."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet (gravlegging utenfor gravplass når særlige grunner foreligger, som unntak fra hovedregelen i § 1 andre ledd) og resultatet (tillatelse med vilkår) stemmer med § 20 første ledd. Målgruppen (private som søker om privat gravsted for askeurne) stemmer. (Resultatet kunne vært «tillatelse, eventuelt med vilkår, eller avslag», fordi vilkår er valgfrie, men dette endrer ikke rettsvirkningen.)",
+    "kilder": [
+     "korpus (les.py): lov/1996/06/07/32 §§ 1, 20"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "sf:teieplikt",
+   "gruppe": "statsforvalter",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Straffeprosessloven § 118 første ledd og tvisteloven § 22-3 andre ledd legger samtykkekompetansen til «departementet». Delegeringene til statsforvalteren er oppgitt og i kraft: vedtak 5.10.2012 nr. 955 kap. I (BFD, barnevernsloven § 13-1), 19.6.2024 nr. 1377 kap. I punkt 1 og 2 (AID, introduksjonsloven/integreringsloven), 5.7.2022 nr. 1304 kap. II og III (KDD) og 31.5.2012 nr. 474 (kommunalt ansatte i NAV). Søk i korpuset fant ingen andre delegeringer til statsforvalteren etter disse bestemmelsene. «Samtykke kan bare nektes om ...» betyr at samtykke skal gis med mindre unntaket foreligger – «plikt» er riktig, og «delegert_statlig» er riktig.",
+    "kilder": [
+     "korpus (les.py): lov/1981/05/22/25 § 118",
+     "korpus (les.py): lov/2005/06/17/90 § 22-3",
+     "korpus (les.py): forskrift/2012/10/05/955",
+     "korpus (les.py): forskrift/2024/06/19/1377",
+     "korpus (les.py): forskrift/2022/07/05/1304",
+     "korpus (les.py): forskrift/2012/05/31/474",
+     "korpus (les.py): finn «22-3», «§ 118», «vitneforklaring», «taushetsplikt»"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Avgjørelsen er bundet av nasjonale vilkår: samtykke kan bare nektes når åpenbaringen kan skade staten/allmenne interesser eller være urimelig overfor den som har krav på hemmelighold (strpl. § 118 første ledd tredje punktum, tvl. § 22-3 andre ledd andre punktum). Ingen regional forskrift. «nasjonalt_lik» er riktig.",
+    "kilder": [
+     "korpus (les.py): lov/1981/05/22/25 § 118",
+     "korpus (les.py): lov/2005/06/17/90 § 22-3"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet speiler avveiningen i § 118 og § 22-3 (sakens opplysning mot hensynet bak taushetsplikten). Resultatet (samtykke, eller begrunnet avslag) er det brukeren får. Målgruppen er avgrenset til de delegerte områdene, slik delegeringsvedtakene gjør.",
+    "kilder": [
+     "korpus (les.py): lov/1981/05/22/25 § 118",
+     "korpus (les.py): lov/2005/06/17/90 § 22-3",
+     "korpus (les.py): forskrift/2024/06/19/1377 kap. I"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "sf:verneomrade",
+   "gruppe": "statsforvalter",
+   "hjemmel": {
+    "svar": "usikker",
+    "begrunnelse": "Naturmangfoldloven § 48 første ledd («Forvaltningsmyndigheten kan gjøre unntak») og § 34 fjerde ledd andre punktum (særskilt tillatelse etter verneforskriften) er riktige, og «kan» gir riktig pliktart «kompetanse». For fredninger etter eldre lover er tildelingen til statsforvalteren dokumentert i kgl.res. 26.7.1983 nr. 1385 kap. I, videreført ved § 77 første ledd. For områder vernet etter naturmangfoldloven bæres statsforvalterens myndighet av den enkelte verneforskriften og (i nyere forskrifter) av Miljødirektoratets vedtak om hvem som er forvaltningsmyndighet. Verken verneforskriftene for fastlandet eller direktoratets vedtak er i korpuset (finn «naturreservat»/«nasjonalpark» gir bare Svalbard/Jan Mayen/Bouvetøya), og kortet sier selv at kilden er utenfor korpuset. Miljødirektoratet bekrefter at direktoratet «avgjør hvem som skal være forvaltningsmyndighet for det enkelte verneområde». Delegeringen 2013 nr. 1223 gjelder styrer, ikke statsforvalteren, og delegeringen 2021 nr. 97 gjelder ikke § 48. Tildelingen for nyere verneområder kan derfor ikke kontrolleres.",
+    "kilder": [
+     "korpus (les.py): lov/2009/06/19/100 §§ 34, 48, 62, 77",
+     "korpus (les.py): forskrift/1983/07/26/1385 kap. I",
+     "korpus (les.py): forskrift/2013/10/14/1223",
+     "korpus (les.py): forskrift/2021/01/14/97",
+     "korpus (les.py): finn «naturreservat», «nasjonalpark», «verneområde»",
+     "https://www.miljodirektoratet.no/ansvarsomrader/vernet-natur/myndigheter/oversikt-over-forvaltningsmyndighetenes-ansvar-for-verneomrader/ (sitert fra søkeresultat; siden svarte 404 ved henting)"
+    ],
+    "forslag": "Skriv tildelingen for områder vernet etter naturmangfoldloven presist: «forvaltningsmyndighet etter den enkelte verneforskriften, eller etter Miljødirektoratets vedtak om forvaltningsmyndighet når verneforskriften overlater dette til direktoratet». Legg verneforskriftene eller vedtakene inn i korpuset, eller merk at de er utenfor. Fjern 2013 nr. 1223 som hjemmel for statsforvalteren, eller marker at den gjelder styrene."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Definisjonene sier uttrykkelig at nivå 1 brukes for verneområder når verneforskriften gis av Kongen per område (nml. § 34 første og fjerde ledd), med etiketten «områdeforskrift fra Kongen». Kortet følger dette.",
+    "kilder": [
+     "korpus (les.py): lov/2009/06/19/100 § 34"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Masteren omfatter også særskilt tillatelse etter verneforskriften, blant annet til motorferdsel (nml. § 34 fjerde ledd andre punktum, og navnet «inkl. motorferdsel»). Formålet beskriver bare dispensasjonsvilkårene i § 48 første ledd, og resultatet sier bare «dispensasjon». En særskilt tillatelse etter en verneforskrift er ikke en dispensasjon etter § 48. Den har egne vilkår i den enkelte forskriften og en annen rettsvirkning: den er en tillatelse innenfor forskriften, ikke et unntak fra den. Rettsvirkningen er dermed ikke dekkende beskrevet.",
+    "kilder": [
+     "korpus (les.py): lov/2009/06/19/100 §§ 34 fjerde ledd, 48"
+    ],
+    "forslag": "Resultat: «Dispensasjon etter naturmangfoldloven § 48 eller særskilt tillatelse etter verneforskriften (blant annet til motorferdsel), eventuelt med vilkår, eller avslag.» Formål: legg til at verneforskriften kan tillate visse tiltak og ferdsel etter søknad når det er forenlig med verneformålet (§ 34 fjerde ledd)."
+   }
+  },
+  {
+   "id": "sf:laksefiske",
+   "gruppe": "statsforvalter",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Sjøforskriften § 6 første ledd og vassdragsforskriften § 5 første ledd: «kan statsforvalteren, gjennom enkeltvedtak, gi tillatelse til fiske til andre tider og med andre redskaper» i områder med mye rømt oppdrettsfisk. Vassdragsforskriften § 7 («Annen myndighet tillagt statsforvalteren») dekker de lokale reglene. Forskriftene legger oppgaven til statsforvalteren («forskrift_tillagt»), og «kan» gir «kompetanse». Dispensasjon etter sjøforskriften § 5 og vassdragsforskriften § 4 ligger hos Miljødirektoratet og er riktig utelatt.",
+    "kilder": [
+     "korpus (les.py): forskrift/2021/03/15/797 §§ 5, 6",
+     "korpus (les.py): forskrift/2021/03/15/798 §§ 4, 5, 7"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "feil",
+    "begrunnelse": "Nivået bygger på vassdragsforskriften § 7, men de reglene statsforvalteren fastsetter der (grensen for anadrom strekning, regler for innlandsfiske på anadrom strekning, fredningssoner ved fisketrapp), er ikke vilkår, kriterier eller innhold for tjenesten. Tjenesten er tillatelse til fiske etter rømt oppdrettsfisk etter sjøforskriften § 6 og vassdragsforskriften § 5. Den har ingen hjemmel for regional forskrift, men er et «kan»-vedtak med skjønn («antas å ikke ville ha nevneverdig negativ innvirkning») – altså regionalt skjønn. Hvis § 7 likevel holdes inne i masteren, er første ledd et påbud («Statsforvalteren fastsetter grensen»), og da ville den sterkeste hjemmelen gi «påkrevd», ikke «mulig». «lokal_forskrift_mulig» er derfor feil uansett.",
+    "kilder": [
+     "korpus (les.py): forskrift/2021/03/15/797 § 6",
+     "korpus (les.py): forskrift/2021/03/15/798 §§ 5, 7"
+    ],
+    "forslag": "Sett nivå til «lokalt_skjonn» (regionalt skjønn) etter sjøforskriften § 6 første ledd og vassdragsforskriften § 5 første ledd («kan ... gi tillatelse»). Skill ut den lokale regelfastsettingen etter vassdragsforskriften § 7 fra masteren; den er ikke en tjeneste til en bruker."
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Første setning i formålet og resultatet (tillatelse til fiske til andre tider og med andre redskaper i områder med mye rømt oppdrettsfisk) stemmer med sjøforskriften § 6 første ledd og vassdragsforskriften § 5 første ledd. Avgrensningen mot uttak på eget tiltak (andre ledd, ikke enkeltvedtak) er riktig. Målgruppen stemmer. (Det formålet sier om § 7, er en beskrivelse av omfanget, ikke et formål, og bør flyttes ut sammen med § 7.)",
+    "kilder": [
+     "korpus (les.py): forskrift/2021/03/15/797 § 6",
+     "korpus (les.py): forskrift/2021/03/15/798 § 5"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "sf:digital-gravferdsmelding",
+   "gruppe": "statsforvalter",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Gravplassloven § 25 første ledd legger oppgaven direkte til statsforvalteren («kan legge til rette for» digital løsning) – «lov_direkte». Forskrift om Digital gravferdsmelding § 4 første ledd («Statsforvalteren kan stille vilkår for at gravplassmyndigheter, krematorier og gravferdsbyråer kan knytte seg til»), § 3 første ledd og § 5 er riktige. «Kan» gir «kompetanse». At ett embete (Statsforvalteren i Vestfold og Telemark) drifter løsningen for landet, er intern organisering og trenger ingen tildeling.",
+    "kilder": [
+     "korpus (les.py): lov/1996/06/07/32 § 25",
+     "korpus (les.py): forskrift/2024/06/05/940 §§ 1, 3, 4, 5",
+     "https://www.regjeringen.no/no/dokumenter/rundskendringar-i-gravplassregelverket-forskrift-om-digital-gravferdsmelding-mv/id3047061/",
+     "https://info.altinn.no/nn/skjemaoversikt/statsforvaltaren/avtale-om-tilknytning-til-digital-gravferdsmelding/"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Én nasjonal løsning med samme brukervilkår for alle, driftet av ett embete for hele landet. Etter definisjonene er det ikke variasjon at en oppgave er lagt til ett embete. Ingen regional forskrift. «nasjonalt_lik» er riktig.",
+    "kilder": [
+     "korpus (les.py): forskrift/2024/06/05/940 § 4",
+     "https://www.digdir.no/digitaliseringsradet/statsforvalteren-i-vestfold-og-telemark-digital-gravferdsmelding/4103"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet speiler § 25 første ledd og forskriften § 1. Resultatet (godkjent tilknytning i form av en avtale med vilkår, eller avslag) er det de som knytter seg til, får. Målgruppen (gravplassmyndigheter, krematorier, gravferdsbyråer) stemmer med § 4.",
+    "kilder": [
+     "korpus (les.py): lov/1996/06/07/32 § 25",
+     "korpus (les.py): forskrift/2024/06/05/940 §§ 1, 4"
+    ],
+    "forslag": null
+   }
+  }
+ ]
+}

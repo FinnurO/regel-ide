@@ -1,0 +1,305 @@
+{
+ "agent": "k2",
+ "dato": "2026-12-26",
+ "om": "Kontrollmåling 6",
+ "vurderinger": [
+  {
+   "id": "bolig-tilskudd",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Bustøttelova § 14 første ledd og § 15 første ledd: «Kommunen kan etter søknad gje tilskot». Loven legger oppgaven direkte til kommunen («lov_direkte»), og «kan» uten rettskrav gir «kompetanse».",
+    "kilder": [
+     "korpus (les.py): lov/2012/08/24/64 §§ 14, 15"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Begunstigende «kan»-vedtak uten rettskrav (§ 14 første ledd, § 15 første ledd; § 15 andre ledd: «kan vere økonomisk behovsprøvd»). Kommunen tildeler etter egne prioriteringer og midler, og loven gir ingen hjemmel for lokal forskrift. «lokalt_skjonn» er riktig.",
+    "kilder": [
+     "korpus (les.py): lov/2012/08/24/64 §§ 14, 15"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet speiler § 14 andre ledd (lav inntekt, klarer ikke å etablere seg, også reetablering) og § 15 første og andre ledd (tilpasning, også for eldre). Resultatet «tilskudd» er det brukeren får. Målgruppen stemmer.",
+    "kilder": [
+     "korpus (les.py): lov/2012/08/24/64 §§ 14, 15"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "ho-skolehelse",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Hol. § 3-2 første ledd nr. 1 bokstav a og b (helsetjeneste i skoler, helsestasjonstjeneste) legger plikten direkte til kommunen – «plikt» og «lov_direkte» er riktige. Men forskriften er bare oppgitt med tittel, uten paragraf, og står ikke i hjemler_i_korpuset, enda den er i korpuset (forskrift 19.10.2018 nr. 1584). Den er med på å bære tjenesten: § 3 første ledd nr. 2 pålegger kommunen å tilby helsestasjons- og skolehelsetjeneste «til barn og ungdom 0–20 år» (grunnlaget for målgruppen og helsestasjon for ungdom), og §§ 5 og 6 fastsetter innholdet, som kortet selv viser til i feltet om lokalt skjønn. Definisjonen krever «riktig paragraf».",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/30 §§ 3-1, 3-2",
+     "korpus (les.py): forskrift/2018/10/19/1584 §§ 1, 2, 3, 5, 6"
+    ],
+    "forslag": "Hjemmel: «hol § 3-1 første ledd og § 3-2 første ledd nr. 1 bokstav a og b; forskrift 19. oktober 2018 nr. 1584 om helsestasjons- og skolehelsetjenesten § 3 første ledd nr. 2, jf. § 2, § 5 og § 6». Ta forskriftsparagrafene med i hjemler_i_korpuset."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen hjemmel for lokal forskrift. Kommunen fastsetter omfanget innenfor «nødvendige» og forsvarlige tjenester (hol. § 3-1 første ledd), over en nasjonal minstestandard (forskriften §§ 5–6). Definisjonene nevner dette uttrykkelig som lokalt_skjonn.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/30 § 3-1",
+     "korpus (les.py): forskrift/2018/10/19/1584 §§ 5, 6"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir forskriften § 1 nr. 1–5. Resultatet er en tjeneste (lavterskeltilbud i skolen og for ungdom), og målgruppen (elever og ungdom til 20 år) stemmer med forskriften § 2 og § 3 første ledd nr. 2.",
+    "kilder": [
+     "korpus (les.py): forskrift/2018/10/19/1584 §§ 1, 2, 3"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "lb-deling",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Jordlova § 12 første ledd legger godkjenningen til «departementet». Tildelingen til kommunen står i hjemmelen: forskrift 8.12.2003 nr. 1479 § 1 første ledd andre punktum («Kommunen avgjør saker i henhold til jordlova ... 12 første ledd»), gitt med hjemmel i jordlova § 3 første ledd. «delegert_statlig» er riktig. Hovedregelen er et krav om godkjenning med lovbundne momenter (tredje ledd: «skal det leggjast vekt på»), ikke et fritt «kan». «plikt» kan derfor godtas. (§ 12 sjette ledd ligger hos statsforvalteren etter forskriften § 3 nr. 4 og er riktig utelatt.)",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 §§ 3, 12",
+     "korpus (les.py): forskrift/2003/12/08/1479 §§ 1, 3"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen hjemmel for lokal forskrift. Samtykket bygger på en samlet skjønnsmessig vurdering (§ 12 tredje ledd) og en «kan»-adgang av hensyn til bosettingen (fjerde ledd), der lokale forhold får utslag. «lokalt_skjonn» er riktig.",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 § 12"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "«Hindre oppstykking av landbruksressurser» er for snevert og upresist i lys av gjeldende § 12. Vurderingstemaet er om delingen «legg til rette for ein tenleg og variert bruksstruktur», vern av arealressursene, driftsmessig god løsning og ulemper for landbruket (tredje ledd), og deling kan godkjennes av hensyn til bosettingen (fjerde ledd). Bestemmelsen gjelder også langvarig leie og bruksrett (første ledd andre punktum). Resultat («samtykke til deling») og målgruppe er i orden.",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 §§ 1, 12"
+    ],
+    "forslag": "Formål: «Sikre en tjenlig og variert bruksstruktur i landbruket og vern av arealressursene når landbrukseiendom deles eller leies bort for mer enn 10 år, samtidig som hensynet til bosettingen kan ivaretas (jordlova § 12 tredje og fjerde ledd, jf. § 1).»"
+   }
+  },
+  {
+   "id": "lb-driveplikt",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Paragrafene er riktige: jordlova § 8 a, og tildelingen til kommunen i forskrift 2003 nr. 1479 § 1 første ledd andre punktum («8a»). «delegert_statlig» er riktig. Men pliktarten er feil. § 8 a første ledd lyder «Departementet kan etter søknad gi fritak frå driveplikta». Det er et begunstigende «kan»-vedtak uten rettskrav, og momentene i andre ledd styrer skjønnet, men gir ikke krav på fritak. Kortet sier selv i feltet om lokalt skjønn at fritak er et «kan»-vedtak. Et «kan» uten rettskrav merket som plikt er feil etter definisjonene.",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 §§ 8, 8a",
+     "korpus (les.py): forskrift/2003/12/08/1479 § 1"
+    ],
+    "forslag": "Sett pliktart til «kompetanse». Hjemmelteksten kan stå: «jordlova § 8 a; forskrift 8. desember 2003 nr. 1479 § 1 første ledd»."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "«Kan»-vedtak der kommunen veier hevd, bruksstørrelse, avkastningsevne, behov for tilleggsjord og søkerens livssituasjon (§ 8 a andre ledd). Ingen lokal forskrift. «lokalt_skjonn» er riktig.",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 § 8a"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "Formålet («Sikre at jordbruksareal holdes i drift») er formålet med selve driveplikten (§ 8), ikke med fritaket. Tjenesten finnes for å kunne frita eieren helt eller for en tid når hensynet til å holde arealet i hevd, bruksstørrelsen, avkastningsevnen og behovet for tilleggsjord ikke tilsier drift, eller når søkerens livssituasjon tilsier fritak (§ 8 a). Formålet er derfor for snevert og upresist. Resultat («vedtak om fritak») og målgruppe er i orden.",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 §§ 8, 8a"
+    ],
+    "forslag": "Formål: «Gi eier av jordbruksareal fritak fra driveplikten, helt eller for en tid, når hensynet til å holde arealet i hevd, bruksstørrelse, avkastningsevne og behovet for tilleggsjord i området ikke tilsier drift, eller søkerens livssituasjon tilsier det (jordlova § 8 a, jf. § 8).»"
+   }
+  },
+  {
+   "id": "lb-konsesjon",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "§ 2 første ledd (konsesjonsplikt, og tildelingen «tildeles kommunen»), forskrift 2003 nr. 1479 § 1 første ledd (med unntaket i § 3 nr. 6), § 5 andre ledd, § 9 første og fjerde ledd, § 11 og § 12 er riktige. Men en bærende bestemmelse mangler: § 9 a første ledd pålegger konsesjonsmyndigheten ved erverv av landbrukseiendom å legge «særlig vekt på om den avtalte prisen tilgodeser en samfunnsmessig forsvarlig prisutvikling» (priskontroll). Dette er et sentralt avgjørelsesgrunnlag i kommunens konsesjonsvedtak. Der det er gitt forskrift om nedsatt konsesjonsgrense (som kortet viser til under «betinget»), avgjøres konsesjonen etter § 10, som også mangler. Forskrift om konsesjonsfrihet § 4 gjelder registrering av egenerklæring om konsesjonsfrihet, ikke konsesjons- eller boplikttjenesten. Pliktart «plikt» og «delegert_statlig» er riktige.",
+    "kilder": [
+     "korpus (les.py): lov/2003/11/28/98 §§ 1, 2, 5, 7, 9, 9a, 10, 11, 12",
+     "korpus (les.py): forskrift/2003/12/08/1479 §§ 1, 3",
+     "korpus (les.py): forskrift/2003/12/08/1434 § 4"
+    ],
+    "forslag": "Legg til «konsesjonsloven § 9 a første ledd (priskontroll) og § 10 (nedsatt konsesjonsgrense)». Flytt forskrift om konsesjonsfrihet § 4 til en egen tjeneste for egenerklæring om konsesjonsfrihet, eller sløyf den."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen hjemmel for lokal forskrift fra kommunen. Forskrift om nedsatt konsesjonsgrense etter § 7 gis av staten etter anmodning fra kommunen, og er riktig plassert under «betinget». Avgjørelsen er en skjønnsmessig vurdering av bosetting, driftsmessig løsning, ressursforvaltning og kulturlandskap (§ 9 første ledd), og ved boplikt også tilknytning og livssituasjon (§ 9 fjerde ledd). «lokalt_skjonn» er riktig.",
+    "kilder": [
+     "korpus (les.py): lov/2003/11/28/98 §§ 7, 9"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir § 1 første ledd. Resultatet (konsesjon, eller fritak fra boplikt) er det erververen får. Fritak fra boplikt etter § 5 andre ledd er rettslig sett konsesjon (§ 9 fjerde ledd) eller lemping av et konsesjonsvilkår (§ 11 første ledd andre punktum), noe resultatet dekker. Målgruppen stemmer.",
+    "kilder": [
+     "korpus (les.py): lov/2003/11/28/98 §§ 1, 5, 9, 11"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "lb-landbruksveg",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Forskrift om planlegging og godkjenning av landbruksveier § 2-1 første ledd («kan ikke iverksettes uten skriftlig tillatelse fra kommunen»), gitt med hjemmel i jordlova § 11 tredje ledd og skogbrukslova § 7 tredje ledd. Forskriften legger oppgaven til kommunen («forskrift_tillagt»), og for skogsveier følger det samme direkte av skogbrukslova § 7 første ledd. Avgjørelsen er bundet («skal ... enten ... godkjenne ..., sette vilkår ... eller nekte», § 3-2 andre ledd), ikke et fritt «kan» – «plikt» er riktig. (§ 3-2 og § 3-3, som kortet viser til under lokalt skjønn, kunne også stått i hjemmelen.)",
+    "kilder": [
+     "korpus (les.py): forskrift/2015/05/28/550 §§ 1-1, 2-1, 3-2, 3-3",
+     "korpus (les.py): lov/2005/05/27/31 § 7",
+     "korpus (les.py): lov/1995/05/12/23 § 11"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Ingen hjemmel for lokal forskrift. Avgjørelsen bygger på skjønnsmessige landbruksfaglige og miljøfaglige vurderinger og en avveining av helhetsløsninger, miljøverdier og fare for flom og skred (§ 3-2), med vid adgang til vilkår (§ 3-3). «lokalt_skjonn» er riktig.",
+    "kilder": [
+     "korpus (les.py): forskrift/2015/05/28/550 §§ 3-2, 3-3"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "«Sikre at landbruksveier planlegges forsvarlig» er for snevert og upresist. Forskriften § 1-1 omfatter både planlegging og bygging (og ombygging, § 1-3), og har som mål landbruksfaglige helhetsløsninger, med vekt på miljøverdier (naturmangfold, landskap, kulturminner, friluftsliv) og fare for flom, erosjon og skred. Skogbrukslova § 7 andre ledd sier det samme. Resultat («tillatelse») og målgruppe er i orden.",
+    "kilder": [
+     "korpus (les.py): forskrift/2015/05/28/550 §§ 1-1, 1-3",
+     "korpus (les.py): lov/2005/05/27/31 § 7"
+    ],
+    "forslag": "Formål: «Sikre at planlegging, bygging og ombygging av landbruksveier gir landbruksfaglige helhetsløsninger, samtidig som det tas hensyn til miljøverdier og fare for flom, erosjon og skred (forskrift om planlegging og godkjenning av landbruksveier § 1-1, skogbrukslova § 7 andre ledd).»"
+   }
+  },
+  {
+   "id": "lb-omdisponering",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Paragrafene er riktige: jordlova § 9, og tildelingen i forskrift 2003 nr. 1479 § 1 første ledd («9 annet og femte ledd»). «delegert_statlig» er riktig. Men pliktarten er feil. § 9 andre ledd lyder «Departementet kan i særlege høve gi dispensasjon dersom det etter ei samla vurdering ... finn at jordbruksinteressene bør vika». Det er et «kan»-vedtak uten rettskrav, med terskelen «særlege høve», og kortet beskriver det selv slik. Det er altså kompetanse, ikke plikt.",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 § 9",
+     "korpus (les.py): forskrift/2003/12/08/1479 § 1"
+    ],
+    "forslag": "Sett pliktart til «kompetanse». Presiser hjemmelen: «jordlova § 9 andre og tredje ledd; forskrift 8. desember 2003 nr. 1479 § 1 første ledd»."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Dispensasjon «i særlege høve» etter «ei samla vurdering», der godkjente planer etter plan- og bygningsloven og ulemper for landbruket i området skal vektlegges (§ 9 andre ledd). Kommunens egne planer styrer utfallet, og det er ingen lokal forskrift. «lokalt_skjonn» og styres_av_lokal_plan = true er riktige.",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 § 9"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "feil",
+    "begrunnelse": "«Verne dyrka jord» er formålet med forbudet i § 9 første ledd, ikke fullt ut med samtykketjenesten, og det utelater dyrkbar jord (første ledd andre punktum). Tjenesten finnes for å kunne tillate annen bruk i særlige tilfeller når jordbruksinteressene etter en samlet vurdering bør vike for andre samfunnsinteresser (andre ledd). Formålet er derfor for snevert. Resultat («samtykke til omdisponering») er i orden. Målgruppen «Eiere» er knapp, men ikke uriktig.",
+    "kilder": [
+     "korpus (les.py): lov/1995/05/12/23 §§ 1, 9"
+    ],
+    "forslag": "Formål: «Verne dyrka og dyrkbar jord mot omdisponering, men gi adgang til omdisponering i særlige tilfeller når jordbruksinteressene etter en samlet vurdering bør vike (jordlova § 9 første og andre ledd).» Målgruppe: «Eiere av dyrka eller dyrkbar jord»."
+   }
+  },
+  {
+   "id": "lb-skogfond",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "riktig",
+    "begrunnelse": "Skogbrukslova § 14 (tvungen fondsavsetning) og forskrift om skogfond o.a. § 11 (hva midlene kan brukes til), § 12 (krav om utbetaling sendes kommunen) og § 17 (kommunens kontroll før utbetaling). Forskriften legger oppgaven til kommunen («forskrift_tillagt»). Skogeieren har krav på utbetaling til godkjente formål når kravet er dokumentert – «plikt» er riktig.",
+    "kilder": [
+     "korpus (les.py): lov/2005/05/27/31 § 14",
+     "korpus (les.py): forskrift/2006/07/03/881 §§ 1, 4, 11, 12, 17"
+    ],
+    "forslag": null
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Formål, satser og vilkår er fastsatt nasjonalt (forskriften §§ 6, 11, 12), og skogeieren har krav på utbetaling til godkjente formål. Ingen lokal forskrift. «nasjonalt_lik» er riktig.",
+    "kilder": [
+     "korpus (les.py): forskrift/2006/07/03/881 §§ 11, 12"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir forskriften § 1 og skogbrukslova § 14 første ledd. Resultatet (utbetaling fra skogfond) er det skogeieren får. Målgruppen (skogeiere) stemmer.",
+    "kilder": [
+     "korpus (les.py): forskrift/2006/07/03/881 § 1",
+     "korpus (les.py): lov/2005/05/27/31 § 14"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "lb-vernskog",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Skogbrukslova § 12 gir statsforvalteren myndighet til å gi forskrift om vernskog, med regler for forvaltningen og om meldeplikt (første og andre ledd). Loven gir ikke kommunen myndighet til å behandle meldinger, nekte hogst eller sette vilkår (tredje ledd gir bare en informasjons- og kunngjøringsplikt). Kortet har «delegert_statlig», men oppgir verken delegering eller tildeling til kommunen – bare «statsforvalterens regionale vernskogforskrift (utenfor korpus)». Landbruksdirektoratet skriver at det i utgangspunktet er statsforvalteren som behandler meldingene, og at departementet kan gi kommunen oppgaven ved forskrift (jf. skogbrukslova § 3 første ledd andre punktum). Ingen slik tildeling finnes i korpuset. Når myndigheten er tildelt og tildelingen ikke står i hjemmelen, er hjemmelen feil. Hvis kommunens oppgave i stedet følger av den regionale forskriften selv, er myndighetskilden «forskrift_tillagt», ikke «delegert_statlig».",
+    "kilder": [
+     "korpus (les.py): lov/2005/05/27/31 §§ 3, 12",
+     "korpus (les.py): finn «skogbrukslova», «vernskog» (ingen tildeling til kommunen)",
+     "https://www.landbruksdirektoratet.no/nb/filarkiv/rapporter/Forvaltning%20av%20vernskog%20Rapport%202025_3_22.pdf (Forvaltning av vernskog, kap. 5 Hogstmelding, s. 35–37)"
+    ],
+    "forslag": "Oppgi grunnlaget for kommunens myndighet: enten tildelingen etter skogbrukslova § 3 første ledd andre punktum, eller den aktuelle bestemmelsen i statsforvalterens vernskogforskrift. Sett myndighetskilde deretter («forskrift_tillagt» når det er vernskogforskriften som legger meldingsbehandlingen til kommunen). Ta med skogbrukslova § 12 tredje ledd og eventuelt § 3 første ledd."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Vernskogforskriften er statlig (statsforvalteren), og etter definisjonene er den ikke lokal forskrift fra kommunen. Geografisk avgrensning står riktig i «betinget». Kommunen anvender reglene i forskriften, og eventuell nekting eller vilkår er et inngrep for å verne skogens funksjon (jf. definisjonenes regel om inngrep). «nasjonalt_lik» er forenlig med definisjonene.",
+    "kilder": [
+     "korpus (les.py): lov/2005/05/27/31 § 12",
+     "https://www.landbruksdirektoratet.no/nb/filarkiv/rapporter/Forvaltning%20av%20vernskog%20Rapport%202025_3_22.pdf"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir § 12 første ledd. Resultatet (avklaring av hogsten etter melding) er riktig beskrevet: meldingen tas til etterretning, eller kommunen treffer vedtak om nekting eller vilkår. Målgruppen (eiere av vernskog) stemmer.",
+    "kilder": [
+     "korpus (les.py): lov/2005/05/27/31 § 12"
+    ],
+    "forslag": null
+   }
+  },
+  {
+   "id": "mhv-klage",
+   "gruppe": "kommune",
+   "hjemmel": {
+    "svar": "feil",
+    "begrunnelse": "Folkehelseloven § 7 a første ledd (kommunen «skal føre tilsyn» og treffe nødvendige enkeltvedtak), § 8, § 13 og § 14 er riktige og legger oppgaven direkte til kommunen. «plikt» og «lov_direkte» er riktige. Men «forskrift om miljørettet helsevern» er oppgitt uten paragraf og står ikke i hjemler_i_korpuset, enda den er i korpuset (2003 nr. 486). Forskriften er med på å bære avgjørelsen: § 4 andre ledd (tilsyn) og tredje ledd (hva som skal vektlegges ved krav om retting etter § 14), og de materielle kravene i § 7 og § 9 (blant annet støy, forurensning og lukt mot omgivelsene), som er det klagene typisk gjelder. Definisjonen krever riktig paragraf.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/29 §§ 7a, 8, 13, 14",
+     "korpus (les.py): forskrift/2003/04/25/486 §§ 1, 4, 7, 9"
+    ],
+    "forslag": "Hjemmel: «folkehelseloven § 7 a første ledd, § 8, § 13 og § 14; forskrift om miljørettet helsevern § 4 andre og tredje ledd, § 7 og § 9». Ta forskriftsparagrafene med i hjemler_i_korpuset."
+   },
+   "niva": {
+    "svar": "riktig",
+    "begrunnelse": "Kommunen skal prioritere tilsynet etter en vurdering av helserisiko (§ 7 a første ledd andre punktum, forskriften § 4 andre ledd). Definisjonene nevner dette uttrykkelig som lokalt_skjonn. Verken loven eller forskriften gir kommunen hjemmel for lokal forskrift.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/29 § 7a",
+     "korpus (les.py): forskrift/2003/04/25/486 § 4"
+    ],
+    "forslag": null
+   },
+   "formal_resultat": {
+    "svar": "riktig",
+    "begrunnelse": "Formålet gjengir folkehelseloven § 1 andre ledd, § 8 og forskriften § 1. Resultatet (avklaring av klagen, og eventuelt pålegg om retting overfor den ansvarlige) beskriver riktig at klageren ikke får et vedtak, men at forholdet blir vurdert og eventuelt pålagt rettet (§ 14). Målgruppen (alle innbyggere) stemmer.",
+    "kilder": [
+     "korpus (les.py): lov/2011/06/24/29 §§ 1, 8, 14",
+     "korpus (les.py): forskrift/2003/04/25/486 § 1"
+    ],
+    "forslag": null
+   }
+  }
+ ]
+}

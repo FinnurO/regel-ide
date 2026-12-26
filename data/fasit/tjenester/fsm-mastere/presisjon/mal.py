@@ -19,7 +19,10 @@ RUNDER = {'1': dict(m=('a1', 'a2'), s=('b1', 'b2'), um='utvalg-mastere.json', us
           '4': dict(m=('g1', 'g2'), s=('h1', 'h2'), um='utvalg-mastere-4.json', us='utvalg-skjema-4.json'),
           # [Ny, måling 5 2026-12-25] Fylkeskommunenes skjemakobling på nytt (frø 847263, 60 skjema, agentene I1 og I2) og en kontrollmåling (ikke
           # tilfeldig) av masterne som var usikre fordi de er rettet etter en måling (J1 og J2; kommunedelen måles i kommune-mastere/presisjon).
-          '5': dict(m=('j1', 'j2'), s=('i1', 'i2'), um='utvalg-mastere-5.json', us='utvalg-skjema-5.json')}
+          '5': dict(m=('j1', 'j2'), s=('i1', 'i2'), um='utvalg-mastere-5.json', us='utvalg-skjema-5.json'),
+          # [Ny, kontrollmåling 6 2026-12-26] Bare en kontrollmåling (ikke tilfeldig) av masterne rettet etter måling 5 (agentene K1 og K2;
+          # kommunedelen i kommune-mastere/presisjon/mal_kontroll6.py). Ingen skjemamåling.
+          '6': dict(m=('k1', 'k2'), s=None, um='utvalg-mastere-6.json', us=None)}
 
 
 def wilson(k, n, z=1.96):
@@ -56,6 +59,11 @@ def main():
                               c['m'][1]: maal(sum(y[i][dim]['svar'] == 'riktig' for i in ider), len(ider)),
                               'enige_feil': sorted(i for i in ider if x[i][dim]['svar'] != 'riktig' and y[i][dim]['svar'] != 'riktig'),
                               'uenige': sorted(i for i in ider if (x[i][dim]['svar'] == 'riktig') != (y[i][dim]['svar'] == 'riktig'))}
+    if not c['us']:  # [Ny, runde 6] ingen skjemamåling
+        (MAPPE / f'maling-{r}.json').write_text(json.dumps(ut, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        for dim in dimensjoner:
+            d = ut['mastere'][dim]; print(dim, d['begge'], 'enige feil', d['enige_feil'], 'uenige', d['uenige'])
+        return
     us = json.loads((MAPPE / c['us']).read_text(encoding='utf-8'))
     x, y = (les(f'svar-skjema-{a}.json') for a in c['s'])
     sider = [s['id'] for s in us['utvalg']]

@@ -961,25 +961,25 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "runde": "5",
+     "status": "sikker",
+     "runde": "6",
      "i_utvalget": true,
-     "begge_riktig": false,
-     "rettet_etter_malingen": true
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
-     "status": "usikker",
-     "runde": "5",
+     "status": "sikker",
+     "runde": "6",
      "i_utvalget": true,
-     "begge_riktig": false,
-     "rettet_etter_malingen": true
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "niva": {
-     "status": "usikker",
-     "runde": "5",
+     "status": "sikker",
+     "runde": "6",
      "i_utvalget": true,
-     "begge_riktig": false,
-     "rettet_etter_malingen": true
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     }
    },
    "skjema": 4,
@@ -4749,22 +4749,22 @@
    ],
    "maling": {
     "hjemmel": {
-     "status": "usikker",
-     "runde": "5",
+     "status": "sikker",
+     "runde": "6",
      "i_utvalget": true,
-     "begge_riktig": false,
-     "rettet_etter_malingen": true
+     "begge_riktig": true,
+     "rettet_etter_malingen": false
     },
     "formal_resultat": {
      "status": "sikker",
-     "runde": "5",
+     "runde": "6",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false
     },
     "niva": {
      "status": "sikker",
-     "runde": "5",
+     "runde": "6",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false

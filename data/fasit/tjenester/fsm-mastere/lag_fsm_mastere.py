@@ -34,11 +34,12 @@ RR = HER / 'rettingsrunde'
 # [Ny, rettingsrunde 2] Etter måling 2 (nivå og skjemakobling under terskelen): svar-niva-2-*.json og svar-klynger-2.json. Senere runder går foran.
 RETT = {}
 # [Ny, korpushull-runden 2026-12-25, docs/42 §9] svar-korpushull.json kommer etter målingene. [ENDRET, oppfølgingen av #607 2026-12-25]
-# svar-oppfolging-607.json kommer etter dem, og svar-maling-4.json (rettinger etter kontrollmåling 4) og svar-maling-5.json (etter kontrollmåling 5) sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
+# svar-oppfolging-607.json kommer etter dem, og svar-maling-4.json (rettinger etter kontrollmåling 4) og svar-maling-5.json (etter kontrollmåling 5) og svar-maling-6.json (etter kontrollmåling 6, 2026-12-26) sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
 for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json', RR / 'svar-korpushull.json',
                                                                                                                                  RR / 'svar-oppfolging-607.json',
                                                                                                                                  RR / 'svar-maling-4.json',
-                                                                                                                                 RR / 'svar-maling-5.json']:
+                                                                                                                                 RR / 'svar-maling-5.json',
+                                                                                                                                 RR / 'svar-maling-6.json']:
     if not _f.exists():
         continue
     for _r in json.load(open(_f, encoding='utf-8'))['rettinger']:
