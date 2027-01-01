@@ -1,0 +1,12 @@
+{
+ "merknad": "Frøene er skrevet inn og sjekket inn FØR trekningen (2027-01-01). Populasjonen er de åpne funnene (closed = null) av hver type i kilde/rule_faults.jsonl (sha256 0be8b178…). Trekk: random.Random(frø).sample(sorterte id-er, min(60, antall)). Typer med 60 eller færre tas med i sin helhet. Ingen delmengde velges etter svarene.",
+ "maks_per_type": 60,
+ "fro": {
+  "henvisning": 20270101,
+  "navn": 20270102,
+  "ordlyd": 20270103,
+  "tall": 20270104,
+  "instruks": 20270105,
+  "logikk": 20270106
+ }
+}
