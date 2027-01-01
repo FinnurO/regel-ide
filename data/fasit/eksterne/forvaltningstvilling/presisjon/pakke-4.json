@@ -1,0 +1,996 @@
+{
+ "pakke": 4,
+ "funn": [
+  {
+   "id": "rule-fault-a529fa7d20",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 2",
+    "sitat": null,
+    "dokument": "Forskrift om fjernmøter og fjernavhør",
+    "tittel": "Forskrift om fjernmøter og fjernavhør i straffesaker",
+    "eli": "https://lovdata.no/eli/forskrift/2011/08/12/835/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2011/08/12/835/nor/§2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Fjernavhør skjer ved bildeavhør av vitner eller sakkyndige som ikke er fysisk til stede i rettsmøtet. Er utstyr for bildeavhør ikke tilgjengelig, kan det i stedet foretas lydavhør hvis vilkårene for fjernavhør ellers er oppfylt, jf. straffeprosessloven § 109a. Retten bestemmer hvor avhøret skal foretas.\nRetten kan på samme vilkår som i straffeprosessloven § 109a beslutte at bruk av tolk i avhør kan skje ved hjelp av fjernmøteteknologi.\nNår avhøret gjennomføres som fjernavhør, bør avhøret fortrinnsvis skje fra domstol, politistasjon, lensmannskontor eller fra fengsel. Avhør kan også skje fra sykehus, sykehjem, pleiehjem eller aldershjem dersom det er nødvendig av helsemessige årsaker og finnes hensiktsmessig. Når retten finner det ubetenkelig, kan avhøret skje fra annet sted.\nDe alminnelige reglene om avhør av vitner gjelder tilsvarende."
+   },
+   "hva_er_feil": "Regelen nevner «lensmannskontor» som sted for fjernavhør. Politiloven har ikke lenger lensmannsdistrikter; landet er delt i politistasjonsdistrikter.",
+   "hvorfor_det_betyr_noe": "Meningen er klar, men regelen peker på et sted som ikke finnes under det navnet.",
+   "holdes_mot": [
+    {
+     "sted": "§ 16",
+     "sitat": "Politidistriktene inndeles i politistasjonsdistrikter.",
+     "dokument": "Politiloven – politil",
+     "tittel": "Lov om politiet (politiloven)",
+     "eli": "https://lovdata.no/eli/lov/1995/08/04/53/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§16",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Riket inndeles i politidistrikter med en politimester som sjef for hvert distrikt. Inndelingen fastsettes av Kongen. Kongen fastsetter også hvordan distriktsinndelingen skal være for den norske del av kontinentalsokkelen og områder utenfor sjøterritoriet som norsk rett får anvendelse på.\nPolitidistriktene inndeles i politistasjonsdistrikter. Inndelingen fastsettes av Kongen.\nKongen kan bestemme\nat det for ett eller flere bestemte politigjøremål skal opprettes egne politiorganer,\nat visse politigjøremål skal utføres under en samlet ledelse i flere politidistrikter,\nat en politimester, som en varig ordning, helt eller delvis skal fritas for bestemte gjøremål, og at de legges til en annen politimester eller til et annet politiorgan,\nFor øvrig gir departementet organisatoriske bestemmelser. Departementet kan herunder fastsette samarbeidsordninger mellom distrikter, gi bestemmelser om bruk av politistyrker ut over distriktsgrenser og om ordninger som nevnt i tredje ledd nr. 3 når dette skjer for en bestemt anledning eller for et avgrenset tidsrom."
+    }
+   ],
+   "merknad_om_motkilden": "Politiloven § 16 og § 17 ble sist endret ved lov 19. juni 2026 nr. 45, i kraft 1. juli 2026, og bruker ikke ordet lensmann.",
+   "retting": {
+    "from": "politistasjon, lensmannskontor",
+    "to": "politistasjon"
+   },
+   "retting_forklart": "Trolig kan ordet «lensmannskontor» strykes, siden politistasjon allerede står der. Departementet bør bekrefte det.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-a97ce15e9e",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 9",
+    "sitat": null,
+    "dokument": "Forskrift om kirkegårder i Longyearbyen mv",
+    "tittel": "Forskrift om kirkegårder i Longyearbyen og askespredning på Svalbard",
+    "eli": "https://lovdata.no/eli/forskrift/2008/02/15/153/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/02/15/153/nor/§9",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Vedtak fattet av Svalbard kirke i medhold av bestemmelsene i forskriften her kan påklages til Sysselmesteren på Svalbard.\nVedtak fattet av Sysselmesteren på Svalbard i medhold av forskriftens § 8 kan påklages til Kultur- og kirkedepartementet."
+   },
+   "hva_er_feil": "Regelen sender klager over Sysselmesterens vedtak til «Kultur- og kirkedepartementet». Det navnet er ikke lenger i bruk.",
+   "hvorfor_det_betyr_noe": "Den som vil klage, får ikke vite hvem klagen skal til i dag.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Barne- og familiedepartementet er oppført som ansvarlig departement for gravplassloven hos Lovdata, og Justis- og beredskapsdepartementet for denne forskriften.",
+   "retting": null,
+   "retting_forklart": "Trolig menes Barne- og familiedepartementet, som har gravplassakene i dag. Justis- og beredskapsdepartementet, som har forskriften, må avklare det og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ab15e51fac",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 2",
+    "sitat": null,
+    "dokument": "Forskrift om postforkynning",
+    "tittel": "Forskrift om postforkynning",
+    "eli": "https://lovdata.no/eli/forskrift/1985/10/11/1810/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1985/10/11/1810/nor/§2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "De alminnelige domstoler, jordskifterettene, forbrukertvistutvalget, parkeringsklagenemnda, påtalemyndigheten, namsmenn, lensmenn og fylkesmenn, jf. domstolloven § 163a annet ledd, advokater som forkynner vitnestevninger, jf. § 163a fjerde ledd, og norske utenriksstasjoner, jf. § 180 tredje ledd, omfattes av ordningen."
+   },
+   "hva_er_feil": "Regelen bruker navnet «fylkesmenn». Navnet i dag er statsforvalteren.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21",
+     "sitat": "Den som har satt fram kravet, kan påklage avslaget i samsvar med reglene i kap. VI. Statsforvalteren er klageinstans når avslaget er truffet av kommunalt eller fylkeskommunalt organ.",
+     "dokument": "Forvaltningsloven – fvl",
+     "tittel": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+     "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1967/02/10/nor/§21",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Avslag på krav om innsyn skal være skriftlig. Blir krav om å få gjøre seg kjent med et bestemt dokument eller opplysning avslått, skal parten gjøres merksam på den bestemmelse som ligger til grunn for avslaget og hvilket ledd og hvilken bokstav i bestemmelsen som er brukt. Avslaget skal opplyse om retten til å klage etter annet ledd og klagefristen etter § 29.\nDen som har satt fram kravet, kan påklage avslaget i samsvar med reglene i kap. VI. Statsforvalteren er klageinstans når avslaget er truffet av kommunalt eller fylkeskommunalt organ."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet statsforvalteren.",
+   "retting": {
+    "from": "fylkesmenn",
+    "to": "statsforvaltere"
+   },
+   "retting_forklart": "Bytt ut «fylkesmenn» med «statsforvaltere».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ac61b8a846",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 6",
+    "sitat": null,
+    "dokument": "REACH-forskriften",
+    "tittel": "Forskrift om registrering, vurdering, godkjenning og begrensning av kjemikalier (REACH-forskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor/§6",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Miljødirektoratet, Arbeidstilsynet, Havindustritilsynet, Direktoratet for samfunnssikkerhet og beredskap eller den Klima- og miljødepartementet, Arbeids- og inkluderingsdepartementet eller Justis- og politidepartementet bemyndiger, fører tilsyn med at denne forskriften overholdes innenfor sine respektive myndighetsområder.\nTilsynsmyndighetene kan på sine myndighetsområder fatte de vedtak som hjemmelslovene gir adgang til."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Justis- og politidepartementet». Navnet i dag er Justis- og beredskapsdepartementet.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 34",
+     "sitat": "Enkeltvedtak truffet av DSB kan påklages til Justis- og beredskapsdepartementet.",
+     "dokument": "Forskrift om landtransport av farlig gods",
+     "tittel": "Forskrift om landtransport av farlig gods",
+     "eli": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§34",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Enkeltvedtak truffet av DSB kan påklages til Justis- og beredskapsdepartementet.\nEnkeltvedtak truffet av eksamensadministrator, Statens vegvesen, politi, tollvesen, og kontrollorganer, kan påklages til DSB.\nKlagen skal fremsettes overfor den myndigheten eller det kontrollorganet som har truffet enkeltvedtaket."
+    }
+   ],
+   "merknad_om_motkilden": "Justis- og beredskapsdepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Justis- og politidepartementet",
+    "to": "Justis- og beredskapsdepartementet"
+   },
+   "retting_forklart": "Bytt ut «Justis- og politidepartementet» med «Justis- og beredskapsdepartementet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-aecc56a14f",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskrift om billighetserstatning i Forsvaret",
+    "tittel": "Forskrift om billighetserstatning i Forsvaret.",
+    "eli": "https://lovdata.no/eli/forskrift/1993/08/20/814/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1993/08/20/814/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Det høyeste beløp som kan tildeles er 20.000 kroner. For alt personell, unntatt vernepliktige, kan et høyere beløp tilstås etter innhentet samtykke fra Administrasjonsdepartementet."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Administrasjonsdepartementet». Det navnet er ikke lenger i bruk. Oppgaven ligger trolig hos Digitaliserings- og forvaltningsdepartementet i dag.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 29",
+     "sitat": "Digitaliserings- og forvaltningsdepartementet utpeker teknisk kontrollorgan for radioutstyr som omfattes av forskriften etter lov",
+     "dokument": "Forskrift om EØS-krav til radioutstyr",
+     "tittel": "Forskrift om EØS-krav til radioutstyr",
+     "eli": "https://lovdata.no/eli/forskrift/2016/04/15/377/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/04/15/377/nor/§29",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Digitaliserings- og forvaltningsdepartementet utpeker teknisk kontrollorgan for radioutstyr som omfattes av forskriften etter lov 16. juni 1994 nr. 20 om tekniske kontrollorgan som har til oppgåve å gjennomføre samsvarsvurderingar.\nSøknad om utpeking som teknisk kontrollorgan skal sendes til Digitaliserings- og forvaltningsdepartementet. Søknaden skal inneholde en beskrivelse av de samsvarsvurderingsoppgaver, samsvarsvurderingsmoduler og radioutstyr som teknisk kontrollorgan hevder å være kompetent til. Der det finnes akkrediteringssertifikat utstedt av Norsk akkreditering som erklærer at teknisk kontrollorgan oppfyller vilkårene i § 30 og § 31 skal dette legges ved søknaden.\nDer det ikke finnes akkrediteringssertifikat skal teknisk kontrollorgan legge frem tilstrekkelig dokumentasjon som er nødvendig for å kunne kontrollere, verifisere og føre tilsyn med at kravene i § 30 og § 31 er oppfylt."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet Digitaliserings- og forvaltningsdepartementet.",
+   "retting": null,
+   "retting_forklart": "Trolig menes Digitaliserings- og forvaltningsdepartementet. Departementet må avklare hvem som skal gi samtykket.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-b1615cdce9",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 3-11",
+    "sitat": null,
+    "dokument": "Avfallsforskriften",
+    "tittel": "Forskrift om gjenvinning og behandling av avfall (avfallsforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor/§3-11",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Returselskap skal årlig samle inn minst 95 prosent av medlemmenes samlede import og produksjon av blybatterier og industribatterier.\nFor bærbare batterier skal returselskap samle inn 65 prosent av medlemmenes samlede import og produksjon av løse batterier.\nMiljødirektoratet kan ved vedtak endre prosentsatsene i denne bestemmelsen for å sikre en hensiktsmessig innsamling av kasserte batterier.\nInnsamlingsgraden skal beregnes ved å dele vekten av alle batterier innenfor samme kategori, samlet inn av returselskapet i gjeldende kalenderår, med vekten av medlemmenes totale tilførsel innen samme kategori i forrige kalenderår. Varetilførsel skal beregnes på bakgrunn av innenlands produksjon og import- og eksportdata fra Toll- og avgiftsdirektoratet. Det regnes fratrekk i varetilførsel for batterier som er eksportert før de er solgt til sluttbruker."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Toll- og avgiftsdirektoratet». Navnet i dag er Tolldirektoratet.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 8-15",
+     "sitat": "mistanke om overtredelse av bestemmelser gitt i eller i medhold av denne loven, kan Tolldirektoratet eller den direktoratet gir fullmakt, pålegge tilbyder av tilgang til elektronisk",
+     "dokument": "Vareførselsloven – vfl.",
+     "tittel": "Lov om inn- og utførsel av varer (vareførselsloven)",
+     "eli": "https://lovdata.no/eli/lov/2022/03/11/9/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2022/03/11/9/nor/§8-15",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Når særlige hensyn gjør det nødvendig og det er mistanke om overtredelse av bestemmelser gitt i eller i medhold av denne loven, kan Tolldirektoratet eller den direktoratet gir fullmakt, pålegge tilbyder av tilgang til elektronisk kommunikasjonsnett eller -tjeneste å gi opplysninger om avtalebasert hemmelig telefonnummer eller andre abonnementsopplysninger, med unntak av IP-adresser."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet Tolldirektoratet.",
+   "retting": {
+    "from": "Toll- og avgiftsdirektoratet",
+    "to": "Tolldirektoratet"
+   },
+   "retting_forklart": "Bytt ut «Toll- og avgiftsdirektoratet» med «Tolldirektoratet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-b316871324",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 1",
+    "sitat": null,
+    "dokument": "Forskrift om fiske i Svalbards farvann",
+    "tittel": "Forskrift om regulering ved fiske og fangst mv. i Svalbards territorialfarvann og indre farvann",
+    "eli": "https://lovdata.no/eli/forskrift/1978/04/28/20/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1978/04/28/20/nor/§1",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Fiskeridepartementet gis fullmakt til å fastsette:\nForbud mot å drive fiske i nærmere bestemte områder for å beskytte oppveksten av ungfisk og sikre rekruttering til bestandene. Forbudet gjelder hele året eller deler av året.\nBestemmelser om redskapsreguleringer og minstemål for fisk.\nStørste årlige tillatte fangstmengde og fiskeinnsats for hvert enkelt fiskeslag.\nFangstmengden og fiskeinnsatsen kan på hensiktsmessig måte fordeles over året, og på land som kan delta i fisket.\nBestemmelser om registrering og andre vilkår for å delta i fisket.\nBestemmelser om maskevidde, dimensjoner og utforming av fiskeredskaper.\nBestemmelser om tillatt bifangst.\nForbud mot eller regulering av fangstmåter og bruk av redskaper.\nForbud mot en bestemt anvendelse av fangsten.\nForbud mot å ha bestemte redskaper om bord og oppbevaring av fiskeredskaper som ikke kan nyttes i det område fartøyet befinner seg.\nBestemmelser om plikt til å ha og anvende bestemt utstyr for kontroll, rapportering og posisjonsbestemmelse. Departementet kan bestemme i hvilken utstrekning fartøy skal dekke kostnadene ved anskaffelse, installasjon og bruk av slikt utstyr.\nBestemmelser om oppgaveplikt og rapporteringsplikt vedrørende fangstkvantum, fiskeslag, fangsttid, fangstområde, fiskeredskap o.l.\nBestemmelser om gjennomføring av kontroll, herunder plikter for fartøyets fører/eier.\nBestemmelser om rapporteringsplikt vedrørende omlasting, landing, transport, oppbevaring og ved kontroll av omsetning av fisk."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Fiskeridepartementet». Det navnet er ikke lenger i bruk. Oppgaven ligger trolig hos Nærings- og fiskeridepartementet i dag.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21",
+     "sitat": "Vedtak etter denne forskrift er enkeltvedtak som kan påklages til Nærings- og fiskeridepartementet.",
+     "dokument": "Forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+     "tittel": "Forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+     "eli": "https://lovdata.no/eli/forskrift/2016/02/26/204/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/02/26/204/nor/§21",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak etter denne forskrift er enkeltvedtak som kan påklages til Nærings- og fiskeridepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Nærings- og fiskeridepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Fiskeridepartementet",
+    "to": "Nærings- og fiskeridepartementet"
+   },
+   "retting_forklart": "Trolig menes Nærings- og fiskeridepartementet. Departementet bør bekrefte det og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-b9b4da48fb",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 30-2",
+    "sitat": null,
+    "dokument": "Påtaleinstruksen",
+    "tittel": "Forskrift om ordningen av påtalemyndigheten (Påtaleinstruksen)",
+    "eli": "https://lovdata.no/eli/forskrift/1985/06/28/1679/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1985/06/28/1679/nor/§30-2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Statens innkrevingssentral innkrever erstatning og andre pengekrav tilkjent fornærmede eller andre skadelidte i en offentlig straffesak, dersom den berettigede ønsker det.\nDersom fornærmede eller skadelidte er et næringsdrivende foretak som må antas å ha ressurser til selv å tvangsfullbyrde kravet, skal ansvaret for å begjære utleggstrekk eller annen tvangsfullbyrdelse av kravet som regel overlates til vedkommende selv. Det samme gjelder offentlige etater når ikke annet er bestemt av departementet."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Statens innkrevingssentral». Myndigheten er overført til Innkrevingsmyndigheten.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 9",
+     "sitat": "Når en sak skal behandles etter opphevet regelverk, skal Innkrevingsmyndigheten utøve den myndigheten som tidligere var lagt til Statens innkrevingssentral,",
+     "dokument": "Forskrift om overgangsregler for innkrevingsloven og endringer i andre lover",
+     "tittel": "Forskrift om overgangsregler for innkrevingsloven og endringer i andre lover",
+     "eli": "https://lovdata.no/eli/forskrift/2025/07/01/1418/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2025/07/01/1418/nor/§9",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Når en sak skal behandles etter opphevet regelverk, skal Innkrevingsmyndigheten utøve den myndigheten som tidligere var lagt til Statens innkrevingssentral, Innkrevingssentralen for bidrag og tilbakebetalingskrav og skattekontoret."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "Statens innkrevingssentral",
+    "to": "Innkrevingsmyndigheten"
+   },
+   "retting_forklart": "Bytt ut «Statens innkrevingssentral» med «Innkrevingsmyndigheten».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c18335cc33",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 10",
+    "sitat": null,
+    "dokument": "Forskrift til lov om Oppgaveregisteret",
+    "tittel": "Forskrift til lov om Oppgaveregisteret",
+    "eli": "https://lovdata.no/eli/forskrift/1997/10/10/1090/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1997/10/10/1090/nor/§10",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Dersom eksisterende oppgaveplikter er egnet for samordning, jf oppgaveregisterloven § 5, skal oppgaveinnhenter utarbeide en handlingsplan for samordning av disse. Oppgaveregisteret kan i samråd med vedkommende oppgaveinnhenter sette en frist for utarbeidelse av handlingsplaner. I handlingsplanen skal det redegjøres for hvilke konkrete tiltak som må iverksettes for at samordning skal kunne gjennomføres. Det skal fremgå hvordan tiltakene skal gjennomføres og tidsplan for gjennomføringen. Dersom regelendringer er nødvendig, skal det redegjøres for disse. Andre forhold av betydning for samordning av eksisterende oppgaveplikter, skal også tas inn i handlingsplanen.\nHandlingsplanen skal rapporteres til Oppgaveregisteret som skal påse at oppgaveinnhenter gjennomfører de foreslåtte tiltakene i henhold til planen. Oppgaveinnhenter skal rapportere om sitt samordningsarbeid for foregående og inneværende år i henhold til handlingsplanene innen 31. januar.\nOppgaveregisteret skal innhente uttalelse fra brukergruppen og orientere Nærings- og handelsdepartementet om arbeidet med handlingsplaner og brukergruppens vurdering av dette arbeidet innen utgangen av februar. Stortinget vil årlig bli orientert om samordningsarbeidet."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Nærings- og handelsdepartementet». Det navnet er ikke lenger i bruk. Oppgaven ligger trolig hos Nærings- og fiskeridepartementet i dag.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21",
+     "sitat": "Vedtak etter denne forskrift er enkeltvedtak som kan påklages til Nærings- og fiskeridepartementet.",
+     "dokument": "Forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+     "tittel": "Forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+     "eli": "https://lovdata.no/eli/forskrift/2016/02/26/204/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/02/26/204/nor/§21",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak etter denne forskrift er enkeltvedtak som kan påklages til Nærings- og fiskeridepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Nærings- og fiskeridepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Nærings- og handelsdepartementet",
+    "to": "Nærings- og fiskeridepartementet"
+   },
+   "retting_forklart": "Trolig menes Nærings- og fiskeridepartementet. Departementet bør bekrefte det og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c2279c89b0",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 2",
+    "sitat": null,
+    "dokument": "Forskrift om oppankring på Åsgard-feltet",
+    "tittel": "Forskrift om område med forbud mot oppankring og fiske på Åsgard-feltet.",
+    "eli": "https://lovdata.no/eli/forskrift/1996/03/29/310/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1996/03/29/310/nor/§2",
+    "sitat_ordrett_i_korpus": false,
+    "korpustekst": "Innenfor området som vil bli endelig fastlagt av Oljedirektoratet forbys oppankring og fiske med bunnredskaper som bunntrål og snurrevad. Innretningens endelige betegnelser og posisjoner er::\nUndervanns- | UTM | Geografiske\ninnretning | koordinater | koordinater\nP | 7 212 875,0 N | 65° 01′ 22,8″ N\n400 079,0 Ø | 6° 52′ 44,6″ Ø\nL | 7 225 879,0 N | 65° 08′ 18,0″ N\n395 983,0 Ø | 6° 46′ 57,0″ Ø\nK | 7 225 489,0 N | 65° 08′ 01,3″ N\n392 416,0 Ø | 6° 42′ 24,6″ Ø\nG | 7 220 500,1 N | 65° 05′ 17,6″ N\n390 139,8 Ø | 6° 39′ 44,3″ Ø"
+   },
+   "hva_er_feil": "Regelen bruker navnet «Oljedirektoratet». Det navnet er ikke lenger i bruk.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 9",
+     "sitat": "skal det betales et gebyr på kr 109 000 som innbetales til staten ved Sokkeldirektoratet.",
+     "dokument": "Forskrift til petroleumsloven",
+     "tittel": "Forskrift til lov om petroleumsvirksomhet",
+     "eli": "https://lovdata.no/eli/forskrift/1997/06/27/653/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/1997/06/27/653/nor/§9",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "For behandlingen av hver søknad om utvinningstillatelse skal det betales et gebyr på kr 109 000 som innbetales til staten ved Sokkeldirektoratet.\nDersom gebyr ikke er innbetalt, anses ikke søknaden for innkommet.\nFor hver seismiske eller elektromagnetiske undersøkelse skal det betales et gebyr til staten ved Sokkeldirektoratet på kr 33 000. Gebyret skal betales senest samtidig med oppstart av undersøkelsen. Ved forsinket betaling skal det betales rente etter lov 17. desember 1976 nr. 100 om renter ved forsinket betaling m.m.\nDepartementet kan endre gebyr i denne bestemmelsen i samsvar med endringer i pengeverdien."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet Sokkeldirektoratet.",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om oppgaven ligger hos Sokkeldirektoratet eller Havindustritilsynet, og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c3afece7a0",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 6",
+    "sitat": null,
+    "dokument": "Forskr om tilskudd til minoritetsspråklige publ.",
+    "tittel": "Forskrift om tilskudd til minoritetsspråklige publikasjoner",
+    "eli": "https://lovdata.no/eli/forskrift/2003/10/22/1256/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2003/10/22/1256/nor/§6",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Tilskuddsordningen forvaltes av Medietilsynet. Før Medietilsynet treffer avgjørelse om tildeling av tilskudd til minoritetsspråklige publikasjoner, innhentes innstilling fra Støtteutvalget for minoritetsspråklige publikasjoner. I særlige tilfelle kan Medietilsynet gi dispensasjon fra bestemmelsene i denne forskriften.\nEnkeltvedtak truffet av Medietilsynet i henhold til denne forskriften kan påklages til Klagenemnda for mediesaker (Medieklagenemnda).\nStøtteutvalget for minoritetsspråklige publikasjoner oppnevnes av Kultur- og kirkedepartementet for fire år om gangen. Utvalget har fem medlemmer. Tre av medlemmene oppnevnes etter forslag fra Norsk Presseforbund, herunder to representanter for minoritetspressen. Ett medlem oppnevnes etter forslag fra Utlendingsdirektoratet og ett etter forslag fra Arbeids- og inkluderingsdepartementet. Medietilsynet er sekretariat for utvalget."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Kultur- og kirkedepartementet». Det navnet er ikke lenger i bruk. Oppgaven ligger trolig hos Kultur- og likestillingsdepartementet i dag.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 11",
+     "sitat": "Vedtak fattet av styret i Fond for lyd og bilde kan påklages til Kultur- og likestillingsdepartementet. Departementet kan ikke overprøve vedtak fattet av styret når det gjelder det kunst-",
+     "dokument": "Forskrift om Fond for lyd og bilde",
+     "tittel": "Forskrift om Fond for lyd og bilde",
+     "eli": "https://lovdata.no/eli/forskrift/2025/12/19/2845/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2025/12/19/2845/nor/§11",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak fattet av styret i Fond for lyd og bilde kan påklages til Kultur- og likestillingsdepartementet. Departementet kan ikke overprøve vedtak fattet av styret når det gjelder det kunst- og kulturfaglige skjønn, jf. forskrift 20. november 1987 nr. 924.\nKlager sendes Fond for lyd og bilde innen 3 uker etter at melding om vedtaket er kommet frem til søker."
+    }
+   ],
+   "merknad_om_motkilden": "Kultur- og likestillingsdepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Kultur- og kirkedepartementet",
+    "to": "Kultur- og likestillingsdepartementet"
+   },
+   "retting_forklart": "Trolig menes Kultur- og likestillingsdepartementet. Departementet bør bekrefte det og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c512cbe10a",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 10",
+    "sitat": null,
+    "dokument": "Forskrift om tilskudd til pelsdyrfor",
+    "tittel": "Forskrift om tilskudd til pelsdyrfôrlag og andre tilvirkere av pelsdyrfôr.",
+    "eli": "https://lovdata.no/eli/forskrift/2000/07/13/772/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2000/07/13/772/nor/§10",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Vedtak som er fattet i medhold av forskriften gir klagerett etter lov av 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven). Klagefristen er tre uker regnet fra det tidspunkt underretning om vedtaket er kommet fram til mottakeren. Eventuelle klager sendes Landbruksdepartementet via Landbruksdirektoratet."
+   },
+   "hva_er_feil": "Regelen oppgir «Landbruksdepartementet» som klageinstans. Navnet i dag er Landbruks- og matdepartementet.",
+   "hvorfor_det_betyr_noe": "Den som skal klage, får oppgitt et navn på klageinstansen som ikke lenger er i bruk. Klagen skal likevel sendes via Landbruksdirektoratet, og det navnet er riktig. Hold av pelsdyr er dessuten forbudt etter 1. februar 2025, så regelen har trolig liten betydning i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 13",
+     "sitat": "fattet av Landbruksdirektoratet i medhold av forskriften kan påklages til Landbruks- og matdepartementet etter lov 10. februar 1967 om behandlingsmåten i forvaltningssaker",
+     "dokument": "Forskrift om prisutjevningsordningen for melk",
+     "tittel": "Forskrift om prisutjevningsordningen for melk",
+     "eli": "https://lovdata.no/eli/forskrift/2007/06/29/832/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2007/06/29/832/nor/§13",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Landbruksdirektoratet administrerer prisutjevningsordningen for melk. Herunder forestår Landbruksdirektoratet innkreving av avgifter og utbetaling av tilskudd og kan gi utfyllende bestemmelser til denne forskriften.\nEnkeltvedtak fattet av Landbruksdirektoratet i medhold av forskriften kan påklages til Landbruks- og matdepartementet etter lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) kapittel VI."
+    }
+   ],
+   "merknad_om_motkilden": "Landbruks- og matdepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Landbruksdepartementet",
+    "to": "Landbruks- og matdepartementet"
+   },
+   "retting_forklart": "Bytt ut «Landbruksdepartementet» med «Landbruks- og matdepartementet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c7e66a369f",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 3-2",
+    "sitat": null,
+    "dokument": "Biocidforskriften",
+    "tittel": "Forskrift om biocider (Biocidforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2017/04/18/480/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2017/04/18/480/nor/§3-2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Miljødirektoratet og Arbeidstilsynet eller den Klima- og miljødepartementet eller Arbeids- og sosialdepartementet bemyndiger, fører tilsyn med at denne forskriften overholdes innenfor sine respektive myndighetsområder."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Arbeids- og sosialdepartementet». Navnet i dag er Arbeids- og inkluderingsdepartementet.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7",
+     "sitat": "kan påklages til Arbeids- og inkluderingsdepartementet.",
+     "dokument": "REACH-forskriften",
+     "tittel": "Forskrift om registrering, vurdering, godkjenning og begrensning av kjemikalier (REACH-forskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor/§7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak truffet av Miljødirektoratet eller den Klima- og miljødepartementet bemyndiger, kan påklages til Klima- og miljødepartementet. Vedtak truffet av Arbeidstilsynets regioner kan påklages til Direktoratet for arbeidstilsynet. Vedtak truffet av Havindustritilsynet eller den Arbeids- og inkluderingsdepartementet bemyndiger, kan påklages til Arbeids- og inkluderingsdepartementet. Vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap eller den Justis- og politidepartementet bemyndiger, kan påklages til Justis- og politidepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Arbeids- og inkluderingsdepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Arbeids- og sosialdepartementet",
+    "to": "Arbeids- og inkluderingsdepartementet"
+   },
+   "retting_forklart": "Bytt ut «Arbeids- og sosialdepartementet» med «Arbeids- og inkluderingsdepartementet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-cf6f135b28",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 20",
+    "sitat": null,
+    "dokument": "Forskrift til lov om Oppgaveregisteret",
+    "tittel": "Forskrift til lov om Oppgaveregisteret",
+    "eli": "https://lovdata.no/eli/forskrift/1997/10/10/1090/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1997/10/10/1090/nor/§20",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Nærings- og handelsdepartementet skal forelegge saken for samordningsrådet snarest mulig etter at saken er mottatt i Nærings- og handelsdepartementet. Nærings- og handelsdepartementet skal sette frist for samordningsrådets uttalelse.\nNår samordningsrådets uttalelse foreligger, skal Nærings- og handelsdepartementet vurdere saken og søke å oppnå enighet med fagansvarlig departement.\nVed fortsatt uenighet, skal Nærings- og handelsdepartementet avgjøre om saken skal bringes inn for regjeringen til endelig avgjørelse."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Nærings- og handelsdepartementet». Det navnet er ikke lenger i bruk. Oppgaven ligger trolig hos Nærings- og fiskeridepartementet i dag.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21",
+     "sitat": "Vedtak etter denne forskrift er enkeltvedtak som kan påklages til Nærings- og fiskeridepartementet.",
+     "dokument": "Forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+     "tittel": "Forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+     "eli": "https://lovdata.no/eli/forskrift/2016/02/26/204/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/02/26/204/nor/§21",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak etter denne forskrift er enkeltvedtak som kan påklages til Nærings- og fiskeridepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Nærings- og fiskeridepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Nærings- og handelsdepartementet",
+    "to": "Nærings- og fiskeridepartementet"
+   },
+   "retting_forklart": "Trolig menes Nærings- og fiskeridepartementet. Departementet bør bekrefte det og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d5014837cc",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskrift om regulering av utførsel av vågehval",
+    "tittel": "Forskrift om regulering av utførsel av vågehval.",
+    "eli": "https://lovdata.no/eli/forskrift/2001/06/29/799/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2001/06/29/799/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Direktoratet for naturforvaltning gir utførselstillatelse for hver enkelt forsendelse etter skriftlig søknad fra registrert eksportør. Utførselstillatelse innvilges bare dersom de vilkår som er satt i annet ledd er oppfylt.\nUtførselstillatelse kan bare innvilges når søkeren godtgjør overfor Direktoratet for naturforvaltning at:\nde varer mv. jf. § 1 første ledd som søkes utført oppfyller kravene iht. forskrift av 21. mars 1997 nr. 298 om kjøttkontroll, hygiene m.v. ved bearbeiding og frambud av hvalkjøtt,\nde varer mv. jf. § 1 første ledd som søkes utført har sin opprinnelse fra individer som er fanget innenfor lovlig kvote,\ndet er tatt DNA-prøve ved fangst av individet, og at\nprøven er sendt det norske DNA-registeret over vågehval.\nSøkeren kan bes om å fremskaffe ytterligere dokumentasjon i forbindelse med forsendelsen når det aktuelle mottakerlands importmyndigheter krever slike opplysninger som vilkår for import."
+   },
+   "hva_er_feil": "Regelen sier at «Direktoratet for naturforvaltning» gir utførselstillatelse etter søknad. Det navnet er ikke lenger i bruk. Oppgaven ligger trolig hos Miljødirektoratet i dag.",
+   "hvorfor_det_betyr_noe": "Den som skal sende noe inn eller henvende seg, får oppgitt et navn som ikke lenger er i bruk, og må selv finne rett mottaker.",
+   "holdes_mot": [
+    {
+     "sted": "§ 62",
+     "sitat": "Miljødirektoratet er klageinstans for vedtak truffet av kommunen etter denne loven, med mindre annet",
+     "dokument": "Naturmangfoldloven – nml",
+     "tittel": "Lov om forvaltning av naturens mangfold (naturmangfoldloven)",
+     "eli": "https://lovdata.no/eli/lov/2009/06/19/100/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2009/06/19/100/nor/§62",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kongen er øverste myndighet etter denne loven.\nKongen kan gi forskrift om at kommunen tildeles myndighet etter nærmere angitte bestemmelser i eller i medhold av loven her, og om tildeling av myndighet etter kapittel V til kommuner som samtykker til det. Departementet har likevel samme myndighet til å omgjøre kommunens vedtak etter kapittel V som overordnet organ har etter forvaltningslovens bestemmelser om omgjøring. Kongen kan bestemme at et særskilt oppnevnt organ er forvaltningsmyndighet for et område vernet med hjemmel i kapittel V.\nMiljødirektoratet er klageinstans for vedtak truffet av kommunen etter denne loven, med mindre annet er bestemt. Statsforvalteren har klagerett over vedtak kommunen eller et særskilt oppnevnt organ har truffet i medhold av loven.\nKongen kan gi forskrift om kommunenes utøvelse av myndighet eller oppgaver etter loven."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet Miljødirektoratet.",
+   "retting": {
+    "from": "Direktoratet for naturforvaltning",
+    "to": "Miljødirektoratet"
+   },
+   "retting_forklart": "Trolig menes Miljødirektoratet. Departementet bør bekrefte det og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d54b0bc92c",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 6",
+    "sitat": null,
+    "dokument": "Forskrift om personlig verneutstyr (PVU)",
+    "tittel": "Forskrift om konstruksjon, utforming og produksjon av personlig verneutstyr (PVU)",
+    "eli": "https://lovdata.no/eli/forskrift/2018/06/22/1019/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2018/06/22/1019/nor/§6",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Vedtak truffet av Arbeidstilsynet kan påklages til Direktoratet for arbeidstilsynet. Arbeids- og sosialdepartementet er klageinstans for vedtak truffet av direktoratet.\nVedtak truffet av Havindustritilsynet kan påklages til Energidepartementet.\nVedtak truffet av Direktoratet for samfunnssikkerhet og beredskap kan påklages til Justis- og beredskapsdepartementet."
+   },
+   "hva_er_feil": "Regelen oppgir «Arbeids- og sosialdepartementet» som klageinstans. Navnet i dag er Arbeids- og inkluderingsdepartementet.",
+   "hvorfor_det_betyr_noe": "Den som skal klage, får oppgitt et navn som ikke lenger er i bruk, og må selv finne ut hvor klagen hører hjemme.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7",
+     "sitat": "kan påklages til Arbeids- og inkluderingsdepartementet.",
+     "dokument": "REACH-forskriften",
+     "tittel": "Forskrift om registrering, vurdering, godkjenning og begrensning av kjemikalier (REACH-forskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor/§7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak truffet av Miljødirektoratet eller den Klima- og miljødepartementet bemyndiger, kan påklages til Klima- og miljødepartementet. Vedtak truffet av Arbeidstilsynets regioner kan påklages til Direktoratet for arbeidstilsynet. Vedtak truffet av Havindustritilsynet eller den Arbeids- og inkluderingsdepartementet bemyndiger, kan påklages til Arbeids- og inkluderingsdepartementet. Vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap eller den Justis- og politidepartementet bemyndiger, kan påklages til Justis- og politidepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Arbeids- og inkluderingsdepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Arbeids- og sosialdepartementet",
+    "to": "Arbeids- og inkluderingsdepartementet"
+   },
+   "retting_forklart": "Bytt ut «Arbeids- og sosialdepartementet» med «Arbeids- og inkluderingsdepartementet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d99d7b7f91",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 9-13",
+    "sitat": null,
+    "dokument": "Forskrift om konstruksjon, utstyr og drift av fiskefartøy med lengde 15 meter eller mer",
+    "tittel": "Forskrift om konstruksjon, utstyr og drift av fiskefartøy med lengde 15 meter eller mer",
+    "eli": "https://lovdata.no/eli/forskrift/2000/06/13/660/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2000/06/13/660/nor/§9-13",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Alt utstyr som dette kapittelet gjelder for skal være i samsvar med bestemmelser gitt av Post- og teletilsynet.\n(2) Utstyr som er installert før ikrafttredelse av denne forskrift, kan fritas å samsvare fullt ut med gjeldende ytelseskrav under forutsetning av at det er likeverdig med utstyr som oppfyller ytelseskravene."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Post- og teletilsynet». Navnet i dag er Nasjonal kommunikasjonsmyndighet.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 16",
+     "sitat": "Nasjonal kommunikasjonsmyndighet skal føre tilsyn med at krav fastsatt i eller i medhold av loven er oppfylt.",
+     "dokument": "Bredbåndsutbyggingsloven",
+     "tittel": "Lov om tilrettelegging for utbygging av høyhastighetsnett for elektronisk kommunikasjon (bredbåndsutbyggingsloven)",
+     "eli": "https://lovdata.no/eli/lov/2020/05/07/40/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2020/05/07/40/nor/§16",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Nasjonal kommunikasjonsmyndighet skal føre tilsyn med at krav fastsatt i eller i medhold av loven er oppfylt. Nasjonal kommunikasjonsmyndighet kan pålegge nettoperatør å utlevere opplysninger som er nødvendige for gjennomføringen av tilsynet.\nNasjonal kommunikasjonsmyndighet kan nytte bistand fra andre ved utførelsen av tilsynet og kan foreta kontroll uten forhåndsvarsel.\nDepartementet kan gi forskrift om tilsyn."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet Nasjonal kommunikasjonsmyndighet.",
+   "retting": {
+    "from": "Post- og teletilsynet",
+    "to": "Nasjonal kommunikasjonsmyndighet"
+   },
+   "retting_forklart": "Bytt ut «Post- og teletilsynet» med «Nasjonal kommunikasjonsmyndighet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d9b9118d7f",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 18",
+    "sitat": null,
+    "dokument": "Forskrift om registrering av skip i NIS",
+    "tittel": "Forskrift om registrering av skip i Norsk Internasjonalt Skipsregister (NIS)",
+    "eli": "https://lovdata.no/eli/forskrift/1992/07/30/592/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1992/07/30/592/nor/§18",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Når det i eller i medhold av sjøloven er krav om underskrifter på dokumentet, skal det ved elektronisk registrering av dokumenter benyttes elektronisk sertifikat, jf. § 8. Ved bruk av slike elektroniske sertifikater stilles det ikke krav til vitnebekreftelser.\nVed papirbasert registrering hvor en underskrift skal være bekreftet, jf. sjølovens § 15 annet ledd, kan bekreftelse gis av to myndige vitner bosatt i Norge, eller av norsk\ndommer eller dommerfullmektig,\nlensmann eller lensmannsbetjent,\nnamsmann eller namsfullmektig godtatt av tingretten,\nforliksmann,\nadvokat eller autorisert advokatfullmektig,\nstatsautorisert revisor eller registrert revisor,\nnotarius publicus.\nBekreftelsen kan også gis av utenlandsk notarius publicus.\nNorsk notarius publicus omfatter også norsk utenrikstjenestemann i utlandet, for så vidt han er kompetent til å utføre notarialforretninger, jf. lov av 13. februar 2015 nr. 9 om utenrikstjenesten § 13. For utenlandsk notarius publicus beror det på vedkommende lands lovgivning hvilke stedlige myndigheter som er tillagt notarialfunksjoner.\nI tilfelle underskrift på vegne av utenlandsk selskap, organisasjon eller annen juridisk person, skal notaren også bekrefte at den eller de som underskriver har myndighet til å forplikte vedkommende selskap mv.\nNår det gjelder utenlandsk notar, bør hans underskrift i alminnelighet legaliseres av norsk utenrikstjenestemann.\nUtstederen kan ikke bekrefte sin egen underskrift. Heller ikke den som erverver en rett ved dokumentet eller dennes ektefelle, foreldre, barn eller søsken eller en ansatt hos erververen kan bekrefte utstederens underskrift. Hvis dokumentet utstedes til norsk bank eller forsikringsselskap kan likevel bankens eller forsikringsselskapets funksjonærer bekrefte utstederens underskrift. Tilsvarende gjelder offentlige tjenestemenn når dokumentet er utstedt til staten eller en kommune.\nFinner registerføreren det ubetenkelig, kan han godta et dokument til registrering selv om underskriften ikke er bekreftet på foreskreven måte."
+   },
+   "hva_er_feil": "Listen over hvem som kan bekrefte en underskrift, nevner «lensmann eller lensmannsbetjent». Etter politiloven er landet i dag delt i politistasjonsdistrikter, med politistasjonssjef og namsfogd.",
+   "hvorfor_det_betyr_noe": "Den som trenger å få en underskrift bekreftet, kan ikke se av listen hvem i politiet som kan gjøre det i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 16",
+     "sitat": "Politidistriktene inndeles i politistasjonsdistrikter.",
+     "dokument": "Politiloven – politil",
+     "tittel": "Lov om politiet (politiloven)",
+     "eli": "https://lovdata.no/eli/lov/1995/08/04/53/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1995/08/04/53/nor/§16",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Riket inndeles i politidistrikter med en politimester som sjef for hvert distrikt. Inndelingen fastsettes av Kongen. Kongen fastsetter også hvordan distriktsinndelingen skal være for den norske del av kontinentalsokkelen og områder utenfor sjøterritoriet som norsk rett får anvendelse på.\nPolitidistriktene inndeles i politistasjonsdistrikter. Inndelingen fastsettes av Kongen.\nKongen kan bestemme\nat det for ett eller flere bestemte politigjøremål skal opprettes egne politiorganer,\nat visse politigjøremål skal utføres under en samlet ledelse i flere politidistrikter,\nat en politimester, som en varig ordning, helt eller delvis skal fritas for bestemte gjøremål, og at de legges til en annen politimester eller til et annet politiorgan,\nFor øvrig gir departementet organisatoriske bestemmelser. Departementet kan herunder fastsette samarbeidsordninger mellom distrikter, gi bestemmelser om bruk av politistyrker ut over distriktsgrenser og om ordninger som nevnt i tredje ledd nr. 3 når dette skjer for en bestemt anledning eller for et avgrenset tidsrom."
+    }
+   ],
+   "merknad_om_motkilden": "Politiloven § 16 og § 17 ble sist endret ved lov 19. juni 2026 nr. 45, i kraft 1. juli 2026, og bruker ikke ordet lensmann.",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om det er politistasjonssjefen, namsfogden eller politiet som skal stå der i dag.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-db09fd20c8",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskrift om rovdyravvisende gjerde",
+    "tittel": "Forskrift om rovdyravvisende gjerde",
+    "eli": "https://lovdata.no/eli/forskrift/2012/06/22/652/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2012/06/22/652/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Direktoratet for naturforvaltning fastsetter krav til rovdyravvisende gjerder som en standard. Standarden er gitt som vedlegg til denne forskrift."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Direktoratet for naturforvaltning». Det navnet er ikke lenger i bruk. Oppgaven ligger trolig hos Miljødirektoratet i dag.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 62",
+     "sitat": "Miljødirektoratet er klageinstans for vedtak truffet av kommunen etter denne loven, med mindre annet",
+     "dokument": "Naturmangfoldloven – nml",
+     "tittel": "Lov om forvaltning av naturens mangfold (naturmangfoldloven)",
+     "eli": "https://lovdata.no/eli/lov/2009/06/19/100/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2009/06/19/100/nor/§62",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kongen er øverste myndighet etter denne loven.\nKongen kan gi forskrift om at kommunen tildeles myndighet etter nærmere angitte bestemmelser i eller i medhold av loven her, og om tildeling av myndighet etter kapittel V til kommuner som samtykker til det. Departementet har likevel samme myndighet til å omgjøre kommunens vedtak etter kapittel V som overordnet organ har etter forvaltningslovens bestemmelser om omgjøring. Kongen kan bestemme at et særskilt oppnevnt organ er forvaltningsmyndighet for et område vernet med hjemmel i kapittel V.\nMiljødirektoratet er klageinstans for vedtak truffet av kommunen etter denne loven, med mindre annet er bestemt. Statsforvalteren har klagerett over vedtak kommunen eller et særskilt oppnevnt organ har truffet i medhold av loven.\nKongen kan gi forskrift om kommunenes utøvelse av myndighet eller oppgaver etter loven."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet Miljødirektoratet.",
+   "retting": {
+    "from": "Direktoratet for naturforvaltning",
+    "to": "Miljødirektoratet"
+   },
+   "retting_forklart": "Trolig menes Miljødirektoratet. Departementet bør bekrefte det og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-e0e5ed0612",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 6-4",
+    "sitat": null,
+    "dokument": "Forskrift om tilskudd til brukerstyrte organisasjoner som arbeider mot fattigdom",
+    "tittel": "Forskrift om tilskudd til brukerstyrte organisasjoner som arbeider mot fattigdom",
+    "eli": "https://lovdata.no/eli/forskrift/2021/01/13/84/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2021/01/13/84/nor/§6-4",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Det kan klages over vedtaket i henhold til forvaltningsloven kapittel VI.\nFristen til å klage er 3 uker fra vedtaket er mottatt. En eventuell klage sendes til Arbeids- og velferdsdirektoratet. Dersom klagen ikke blir tatt til følge, blir den oversendt Arbeids- og sosialdepartementet for endelig avgjørelse."
+   },
+   "hva_er_feil": "Regelen oppgir «Arbeids- og sosialdepartementet» som klageinstans. Navnet i dag er Arbeids- og inkluderingsdepartementet.",
+   "hvorfor_det_betyr_noe": "Den som klager, får oppgitt et navn på klageinstansen som ikke lenger er i bruk. Klagen skal likevel sendes til Arbeids- og velferdsdirektoratet, som sender den videre.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7",
+     "sitat": "kan påklages til Arbeids- og inkluderingsdepartementet.",
+     "dokument": "REACH-forskriften",
+     "tittel": "Forskrift om registrering, vurdering, godkjenning og begrensning av kjemikalier (REACH-forskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor/§7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak truffet av Miljødirektoratet eller den Klima- og miljødepartementet bemyndiger, kan påklages til Klima- og miljødepartementet. Vedtak truffet av Arbeidstilsynets regioner kan påklages til Direktoratet for arbeidstilsynet. Vedtak truffet av Havindustritilsynet eller den Arbeids- og inkluderingsdepartementet bemyndiger, kan påklages til Arbeids- og inkluderingsdepartementet. Vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap eller den Justis- og politidepartementet bemyndiger, kan påklages til Justis- og politidepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Arbeids- og inkluderingsdepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Arbeids- og sosialdepartementet",
+    "to": "Arbeids- og inkluderingsdepartementet"
+   },
+   "retting_forklart": "Bytt ut «Arbeids- og sosialdepartementet» med «Arbeids- og inkluderingsdepartementet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-e1e2cc67b2",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 25",
+    "sitat": null,
+    "dokument": "Forskrift om utstyr mv. i eksplosjonsfarlig område",
+    "tittel": "Forskrift om utstyr og sikkerhetssystem til bruk i eksplosjonsfarlig område",
+    "eli": "https://lovdata.no/eli/forskrift/2017/11/29/1849/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2017/11/29/1849/nor/§25",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Vedtak truffet av Arbeidstilsynets regioner, kan påklages til Direktoratet for arbeidstilsynet.\n(2) Vedtak truffet av Havindustritilsynet, kan påklages til Arbeids- og sosialdepartementet.\n(3) Vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap eller den direktoratet bemyndiger, kan påklages til Justis- og beredskapsdepartementet."
+   },
+   "hva_er_feil": "Regelen sier at vedtak fra Havindustritilsynet klages inn for «Arbeids- og sosialdepartementet». Det navnet er ikke lenger i bruk, og andre forskrifter sender klager over Havindustritilsynet til Energidepartementet.",
+   "hvorfor_det_betyr_noe": "Den som skal klage, får oppgitt et navn som ikke lenger er i bruk, og må selv finne ut hvor klagen hører hjemme.",
+   "holdes_mot": [
+    {
+     "sted": "§ 6",
+     "sitat": "Vedtak truffet av Havindustritilsynet kan påklages til Energidepartementet.",
+     "dokument": "Forskrift om personlig verneutstyr (PVU)",
+     "tittel": "Forskrift om konstruksjon, utforming og produksjon av personlig verneutstyr (PVU)",
+     "eli": "https://lovdata.no/eli/forskrift/2018/06/22/1019/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2018/06/22/1019/nor/§6",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak truffet av Arbeidstilsynet kan påklages til Direktoratet for arbeidstilsynet. Arbeids- og sosialdepartementet er klageinstans for vedtak truffet av direktoratet.\nVedtak truffet av Havindustritilsynet kan påklages til Energidepartementet.\nVedtak truffet av Direktoratet for samfunnssikkerhet og beredskap kan påklages til Justis- og beredskapsdepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet Energidepartementet.",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om klagen skal til Energidepartementet eller Arbeids- og inkluderingsdepartementet, og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-e6961ca737",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 5",
+    "sitat": null,
+    "dokument": "Vedtekter for Fond for fiskeleting og forsøk",
+    "tittel": "Forskrift om vedtekter for Fondet for fiskeleting og forsøk.",
+    "eli": "https://lovdata.no/eli/forskrift/1976/02/23/8724/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1976/02/23/8724/nor/§5",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Vedtakene kan ikke settes i verk før de er godkjent av Fiskeridepartementet, med mindre noe annet er bestemt av Fiskeridepartementet i medhold av § 6."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Fiskeridepartementet». Det navnet er ikke lenger i bruk. Oppgaven ligger trolig hos Nærings- og fiskeridepartementet i dag.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21",
+     "sitat": "Vedtak etter denne forskrift er enkeltvedtak som kan påklages til Nærings- og fiskeridepartementet.",
+     "dokument": "Forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+     "tittel": "Forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
+     "eli": "https://lovdata.no/eli/forskrift/2016/02/26/204/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/02/26/204/nor/§21",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak etter denne forskrift er enkeltvedtak som kan påklages til Nærings- og fiskeridepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Nærings- og fiskeridepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Fiskeridepartementet",
+    "to": "Nærings- og fiskeridepartementet"
+   },
+   "retting_forklart": "Trolig menes Nærings- og fiskeridepartementet. Departementet bør bekrefte det og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ebf43fcecf",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskrift om tilskudd til anadrome laksefisk",
+    "tittel": "Forskrift om tilskudd til anadrome laksefisk",
+    "eli": "https://lovdata.no/eli/forskrift/2014/11/25/1530/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2014/11/25/1530/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Søknad om tilskudd skal sendes i Miljødirektoratets elektroniske søknadssenter innen de søknadsfristene som blir kunngjort i Klima- og miljødepartementets årlige rundskriv for tilskuddsordninger. Organet som mottar søknaden kan kreve at søknaden er basert på en ferdig driftsplan eller stille som vilkår at det blir utarbeidet en driftsplan. Søknaden skal dokumentere at tiltak som innebærer fysiske inngrep i naturen ikke er i strid med godkjent kommunal plan eller kommunalt vedtak. Dersom søknaden gjelder\nflere prosjekt, må hvert prosjekt spesifiseres\ntilskudd til tekniske fiskeforsterkingstiltak, skal den inneholde opplysninger om området der tiltaket er lokalisert, blant annet geografisk navn, vassdrag og arealkategori i kommuneplan eller reguleringsplan\ntilskudd til fiskekultiveringstiltak og tekniske fiskeforsterkingstiltak, skal det legges ved en tillatelse fra grunneier, uttalelse fra kommunen og uttalelse og eventuelt tillatelse fra Norges vassdrags- og energidirektorat eller fylkesmannen.\nOrganet som mottar søknaden kan be om utfyllende opplysninger som er nødvendige for å behandle søknaden."
+   },
+   "hva_er_feil": "Regelen bruker navnet «fylkesmannen». Navnet i dag er statsforvalteren.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21",
+     "sitat": "Den som har satt fram kravet, kan påklage avslaget i samsvar med reglene i kap. VI. Statsforvalteren er klageinstans når avslaget er truffet av kommunalt eller fylkeskommunalt organ.",
+     "dokument": "Forvaltningsloven – fvl",
+     "tittel": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+     "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1967/02/10/nor/§21",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Avslag på krav om innsyn skal være skriftlig. Blir krav om å få gjøre seg kjent med et bestemt dokument eller opplysning avslått, skal parten gjøres merksam på den bestemmelse som ligger til grunn for avslaget og hvilket ledd og hvilken bokstav i bestemmelsen som er brukt. Avslaget skal opplyse om retten til å klage etter annet ledd og klagefristen etter § 29.\nDen som har satt fram kravet, kan påklage avslaget i samsvar med reglene i kap. VI. Statsforvalteren er klageinstans når avslaget er truffet av kommunalt eller fylkeskommunalt organ."
+    }
+   ],
+   "merknad_om_motkilden": "Gjeldende regler bruker i dag navnet statsforvalteren.",
+   "retting": {
+    "from": "fylkesmannen",
+    "to": "statsforvalteren"
+   },
+   "retting_forklart": "Bytt ut «fylkesmannen» med «statsforvalteren».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f3d0738d78",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 10",
+    "sitat": null,
+    "dokument": "Forskr om energimerking av kombi-vaskemaskiner",
+    "tittel": "Forskrift om gjennomføringsreglar for rådsdirektiv 92/75/EØF med omsyn til energimerking av kombinerte hushaldsvaskemaskiner og tørketromlar.",
+    "eli": "https://lovdata.no/eli/forskrift/1998/05/04/463/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1998/05/04/463/nor/§10",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Olje- og energidepartementet fastset kven som skal føre tilsyn med føresegnene i denne forskrifta og fastset instruks for tilsynsverksemda."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Olje- og energidepartementet». Navnet i dag er Energidepartementet.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 71",
+     "sitat": "er fattet av Havindustritilsynet i medhold av denne forskriften kan påklages til Energidepartementet. Enkeltvedtak som er fattet av Miljødirektoratet, kan påklages til Klima- og",
+     "dokument": "Rammeforskriften (petroleumsvirksomheten)",
+     "tittel": "Forskrift om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2010/02/12/158/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2010/02/12/158/nor/§71",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Enkeltvedtak i medhold av denne forskriften, som er fattet av departementene som første instans kan påklages til Kongen.\nEnkeltvedtak som er fattet av Havindustritilsynet i medhold av denne forskriften kan påklages til Energidepartementet. Enkeltvedtak som er fattet av Miljødirektoratet, kan påklages til Klima- og miljødepartementet. Enkeltvedtak som er fattet av Helsedirektoratet eller den det gir myndighet, kan påklages til henholdsvis Helse- og omsorgsdepartementet eller Helsedirektoratet. Enkeltvedtak som er fattet av Statens helsetilsyn eller den det gir myndighet, kan påklages til henholdsvis Helse- og omsorgsdepartementet eller Statens helsetilsyn. Enkeltvedtak som er fattet av Mattilsynet eller den det gir myndighet kan påklages til overordnet organ i Mattilsynet i henhold til matloven § 23. Enkeltvedtak etter forurensningsloven som er fattet av Direktoratet for strålevern og atomsikkerhet, kan påklages til Klima- og miljødepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Energidepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Olje- og energidepartementet",
+    "to": "Energidepartementet"
+   },
+   "retting_forklart": "Bytt ut «Olje- og energidepartementet» med «Energidepartementet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f56572af53",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 10",
+    "sitat": null,
+    "dokument": "Forskrift om arbeidsgiveransvar, Svalbard",
+    "tittel": "Forskrift om arbeidsgiveres plikt til å yde sykepleie m.v. og om arbeidsgiveres ansvar ved ulykker på Svalbard.",
+    "eli": "https://lovdata.no/eli/forskrift/1929/10/11/3280/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1929/10/11/3280/nor/§10",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Avgjørelsen av i hvilken utstrekning sykdom eller ulykke medfører arbeidsudyktighet og invaliditet, avgjøres av vedkommende bedrifts- eller selskapslæge, og for invaliditetens vedkommende eventuelt av den behandlende læge på den skadedes hjemsted.\nLægens avgjørelse for så vidt angår invaliditet kan i tilfelle innbringes til nærmere prøvelse av Sosialdepartementet som treffer sin avgjørelse efter innhentet uttalelse fra R.F.A."
+   },
+   "hva_er_feil": "Regelen legger avgjørelsen til «Sosialdepartementet». Det departementet finnes ikke lenger under det navnet. Det er uklart hvilket departement som har oppgaven i dag.",
+   "hvorfor_det_betyr_noe": "Den som vil ha saken prøvd, får oppgitt et navn som ikke lenger er i bruk, og må selv finne ut hvor saken hører hjemme.",
+   "holdes_mot": [
+    {
+     "sted": "§ 9",
+     "sitat": "for medisinske produkter etter § 4, § 5, § 6 og § 10 første ledd kan påklages til Helse- og omsorgsdepartementet.",
+     "dokument": "Forskrift om desinfeksjonsmidler, akvakulturanlegg",
+     "tittel": "Forskrift om godkjenning og bruk av desinfeksjonsmidler i akvakulturanlegg og transportenheter",
+     "eli": "https://lovdata.no/eli/forskrift/2008/06/17/821/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/06/17/821/nor/§9",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Mattilsynet fører tilsyn og fatter vedtak for å gjennomføre bestemmelsene gitt i § 7 i samsvar med matloven § 23 om tilsyn og vedtak.\nVedtak fattet av Direktoratet for medisinske produkter etter § 4, § 5, § 6 og § 10 første ledd kan påklages til Helse- og omsorgsdepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Helse- og omsorgsdepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": null,
+   "retting_forklart": "Lovdata fører Helse- og omsorgsdepartementet som ansvarlig for forskriften, mens loven om ulykkestrygd på Svalbard står under Arbeids- og inkluderingsdepartementet. Departementene må avklare hvem som har oppgaven i dag, og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f8a0f39d05",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 11",
+    "sitat": null,
+    "dokument": "Nav-loven",
+    "tittel": "Lov om arbeids- og velferdsforvaltningen (arbeids- og velferdsforvaltningsloven) [Nav-loven]",
+    "eli": "https://lovdata.no/eli/lov/2006/06/16/20/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2006/06/16/20/nor/§11",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "I situasjoner som nevnt i folketrygdloven § 25-17 første og annet ledd, jf. femte ledd, kan Arbeids- og velferdsdirektoratet pålegge ansatte i Arbeids- og velferdsetaten å utføre arbeid ved andre organer i etaten.\nPålegg om å gjøre tjeneste i sosialtjenesten og den kommunale helse- og omsorgstjenesten etter lov 23. juni 2000 nr. 56 om helsemessig og sosial beredskap § 4-1 kan også omfatte ansatte i etaten. Med samtykke fra Arbeidsdepartementet kan Helse- og omsorgsdepartementet pålegge ansatte i etaten tjeneste i helse- og sosialetaten etter lov 23. juni 2000 nr. 56 om helsemessig og sosial beredskap § 4-1."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Arbeidsdepartementet». Navnet i dag er Arbeids- og inkluderingsdepartementet.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7",
+     "sitat": "kan påklages til Arbeids- og inkluderingsdepartementet.",
+     "dokument": "REACH-forskriften",
+     "tittel": "Forskrift om registrering, vurdering, godkjenning og begrensning av kjemikalier (REACH-forskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/05/30/516/nor/§7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Vedtak truffet av Miljødirektoratet eller den Klima- og miljødepartementet bemyndiger, kan påklages til Klima- og miljødepartementet. Vedtak truffet av Arbeidstilsynets regioner kan påklages til Direktoratet for arbeidstilsynet. Vedtak truffet av Havindustritilsynet eller den Arbeids- og inkluderingsdepartementet bemyndiger, kan påklages til Arbeids- og inkluderingsdepartementet. Vedtak truffet av Direktoratet for samfunnssikkerhet og beredskap eller den Justis- og politidepartementet bemyndiger, kan påklages til Justis- og politidepartementet."
+    }
+   ],
+   "merknad_om_motkilden": "Arbeids- og inkluderingsdepartementet er oppført som ansvarlig departement for loven hos Lovdata.",
+   "retting": {
+    "from": "Arbeidsdepartementet",
+    "to": "Arbeids- og inkluderingsdepartementet"
+   },
+   "retting_forklart": "Bytt ut «Arbeidsdepartementet» med «Arbeids- og inkluderingsdepartementet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-fd988b1531",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 10",
+    "sitat": null,
+    "dokument": "Forskrift om kirkegårder i Longyearbyen mv",
+    "tittel": "Forskrift om kirkegårder i Longyearbyen og askespredning på Svalbard",
+    "eli": "https://lovdata.no/eli/forskrift/2008/02/15/153/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/02/15/153/nor/§10",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Forskriften trer i kraft straks. Justis- og politidepartementet kan gjøre endringer i forskriften."
+   },
+   "hva_er_feil": "Regelen bruker navnet «Justis- og politidepartementet». Navnet i dag er Justis- og beredskapsdepartementet.",
+   "hvorfor_det_betyr_noe": "Meningen er trolig klar, men leseren må selv vite hvem som har oppgaven i dag.",
+   "holdes_mot": [
+    {
+     "sted": "§ 34",
+     "sitat": "Enkeltvedtak truffet av DSB kan påklages til Justis- og beredskapsdepartementet.",
+     "dokument": "Forskrift om landtransport av farlig gods",
+     "tittel": "Forskrift om landtransport av farlig gods",
+     "eli": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2009/04/01/384/nor/§34",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Enkeltvedtak truffet av DSB kan påklages til Justis- og beredskapsdepartementet.\nEnkeltvedtak truffet av eksamensadministrator, Statens vegvesen, politi, tollvesen, og kontrollorganer, kan påklages til DSB.\nKlagen skal fremsettes overfor den myndigheten eller det kontrollorganet som har truffet enkeltvedtaket."
+    }
+   ],
+   "merknad_om_motkilden": "Justis- og beredskapsdepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": {
+    "from": "Justis- og politidepartementet",
+    "to": "Justis- og beredskapsdepartementet"
+   },
+   "retting_forklart": "Bytt ut «Justis- og politidepartementet» med «Justis- og beredskapsdepartementet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ff90313f43",
+   "type": "navn",
+   "funnsted": {
+    "sted": "§ 5",
+    "sitat": null,
+    "dokument": "Forskrift om beredskapslagring av petroleum",
+    "tittel": "Forskrift om beredskapslagring av petroleumsprodukt.",
+    "eli": "https://lovdata.no/eli/forskrift/2006/09/01/1019/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2006/09/01/1019/nor/§5",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Ved utrekning av lagringsplikta inngår ikkje\nsal og forbruk av mengd som lagringspliktige har kjøpt av annan lagringspliktig\nsal og forbruk av mengd som den lagringspliktige har kjøpt av ein som ikkje er lagringspliktig\nsal til eksport\nsal til skip i utanriksfart\nsal til forsvarsstyresmaktene\neige forbruk i raffineri.\nLagringspliktig som har importert eller sjølv framstilt og kjøpt lagringspliktige produkt av andre lagringspliktige, kan i medhald av første ledd berre gjere slike frådrag i lagringspliktige importerte eller eigenproduserte volum at det står i høve til dei importerte eller eigenproduserte voluma, slik dei importerte eller eigenproduserte voluma står i høve til totalen av importerte eller eigenproduserte volum og volum kjøpt av andre lagringspliktige. Dette gjeld likevel ikkje der lagringspliktig kan dokumentere at ein større del av importerte eller eigenproduserte volum har gått med til sal eller forbruk som gir rett til frådrag.\nLagringspliktig produsent kan òg gjere frådrag etter første ledd for selde volum, dersom det kan dokumenterast at voluma ved vidaresal eller forbruk ville ha gitt rett til frådrag for kjøparen, dersom kjøparen sjølv hadde vore lagringspliktig. Kjøpar skal sende dokumentasjon for vidaresal eller forbruk til Olje- og energidepartementet."
+   },
+   "hva_er_feil": "Regelen nevner «Olje- og energidepartementet». Det navnet er ikke lenger i bruk.",
+   "hvorfor_det_betyr_noe": "Den som skal sende noe inn eller henvende seg, får oppgitt et navn som ikke lenger er i bruk, og må selv finne rett mottaker.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Nærings- og fiskeridepartementet er oppført som ansvarlig departement for denne forskriften hos Lovdata.",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om oppgaven ligger hos Nærings- og fiskeridepartementet eller Energidepartementet, og rette navnet.",
+   "vedtatt_ikke_i_kraft": null
+  }
+ ]
+}

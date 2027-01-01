@@ -1,0 +1,1154 @@
+{
+ "pakke": 1,
+ "funn": [
+  {
+   "id": "rule-fault-0146980222",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 25",
+    "sitat": null,
+    "dokument": "Lov om eksplosive varer (Svalbard)",
+    "tittel": "Lov om eksplosive varer [gjelder bare for Svalbard]",
+    "eli": "https://lovdata.no/eli/lov/1974/06/14/39/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1974/06/14/39/nor/§25",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Den som vil kjøpe eller på annen måte erverve eksplosiv vare må ha tillatelse. For søknad herom gjelder § 16 tredje ledd tilsvarende.\nUnntatt fra kravet om tillatelse etter første ledd er erverv av:\nammunisjon som erverves eller overlates etter reglene i lov av 9 juni 1961 nr. 1 om skytevåpen og ammunisjon m.v.,\neksplosiv vare som tilvirker med tillatelse etter § 16 jfr. § 18 første ledd, og § 17 erverver for tilvirkingen eller vare som han har tillatelse til å tilvirke,\neksplosiv vare som handlende med tillatelse etter § 26 erverver for videresalg,\npyroteknisk vare som kan erverves etter forskrifter fastsatt av departementet.\nTillatelse som nevnt i første ledd gis av den Kongen bestemmer.\nTillatelse til erverv som nevnt i første ledd, kan bare gis når søkeren har behov for å ha slik eksplosiv vare og ikke av særlige grunner anses uskikket til det. Fysisk person må være over 18 år. Søknad fra person som er fratatt rettslig handleevne, må være tiltrådt av verge. Tillatelsen skal omfatte en bestemt mengde og kan ikke gjøres gjeldende for lengre tidsrom enn 6 måneder uten etter forskrifter fastsatt av departementet.\nHvis ikke annet framgår av tillatelsen, gjelder den bare for erverv av eksplosiv vare hos handlende som etter § 26 kan drive handel med den vare tillatelsen omfatter."
+   },
+   "hva_er_feil": "Våpenloven fra 1961 er opphevet og erstattet av en ny våpenlov.",
+   "hvorfor_det_betyr_noe": "Den som følger henvisningen, kommer til en lov som ikke gjelder lenger.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Loven fra 1961 ble opphevet av lov 20. april 2018 nr. 7, fra 1. juni 2021.",
+   "retting": {
+    "from": "9 juni 1961 nr. 1 om skytevåpen og ammunisjon m.v.",
+    "to": "20. april 2018 nr. 7 om våpen, skytevåpen, våpendelar og ammunisjon"
+   },
+   "retting_forklart": "Trolig menes nå våpenlova, lov 20. april 2018 nr. 7.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-040a364122",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 11-3",
+    "sitat": null,
+    "dokument": "Jernbaneforskriften",
+    "tittel": "Forskrift om jernbanevirksomhet, serviceanlegg, avgifter og fordeling av infrastrukturkapasitet mv. (jernbaneforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2021/06/30/2315/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2021/06/30/2315/nor/§11-3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) En søker som mener å ha blitt urettferdig behandlet, utsatt for forskjellsbehandling eller fått sine interesser krenket på annen måte, kan klage til markedsovervåkingsorganet. Dette gjelder særlig beslutninger som er truffet av infrastrukturforvalter, jernbaneforetak eller den som driver serviceanlegg når det gjelder:\nutkast til og endelig versjon av netterklæringen\nkriterier som er fastsatt i netterklæringen\nfordelingsprosessen og resultatet av denne\navgiftsordningen\nnivået på eller strukturen til infrastrukturavgifter som søkeren må eller kan komme til å måtte betale\nordninger for tilgang i samsvar med § 2-1, § 2-2, § 2-4 og § 2-5.\ntilgang til tjenester, innkreving av avgifter og betaling for tjenester i samsvar med § 13-2 og kapittel 4\ntrafikkstyring\nplanlegging av fornyelser samt planlagt og ikke-planlagt vedlikehold\noverholdelse av kravene i § 3-4 til § 3-7\ninngåtte rammeavtaler.\n(2) Markedsovervåkingsorganet skal ved behov innhente relevante opplysninger og ta initiativ til høring av alle berørte parter innen en måned etter å ha mottatt klagen. Markedsovervåkingsorganet skal ta stilling til klagen og om nødvendig treffe tiltak for å avhjelpe situasjonen. Markedsovervåkingsorganet skal innen en forhåndsbestemt rimelig frist, og i alle tilfeller innen seks uker etter å ha mottatt alle relevante opplysninger, underrette de berørte parter om sin avgjørelse av klagen. Avgjørelsen skal være begrunnet.\n(3) I tilfelle av en klage på et avslag på en søknad om infrastrukturkapasitet eller på vilkårene for et tilbud om kapasitet, skal markedsovervåkingsorganet enten bekrefte at endring av infrastrukturforvalters beslutning ikke er nødvendig eller kreve en endring av den beslutningen etter nærmere retningslinjer."
+   },
+   "hva_er_feil": "Klageretten viser til § 2-5, som ikke finnes i forskriften.",
+   "hvorfor_det_betyr_noe": "Det er uklart hvilken tilgangsordning det kan klages på.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Kapittel 2 i forskriften har bare § 2-1 til § 2-4.",
+   "retting": null,
+   "retting_forklart": "Ta ut § 2-5, eller vis til den regelen som var ment. Departementet må avgjøre det.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-1cb3a38061",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 5",
+    "sitat": null,
+    "dokument": "Forskrift om ansvar for spesialpedagogisk hjelp for barn",
+    "tittel": "Forskrift om ansvar for spesialpedagogisk hjelp for barn under opplæringspliktig alder",
+    "eli": "https://lovdata.no/eli/forskrift/2017/06/22/1050/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2017/06/22/1050/nor/§5",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Når det blir fattet vedtak om plassering i institusjon etter barnevernloven, er det den fylkeskommunen der institusjonen ligger som har ansvaret for å oppfylle retten til spesialpedagogisk hjelp. Dersom hjelpen gis i institusjonen, skal institusjonen sørge for nødvendig lokale til formålet.\nFylkeskommunens ansvar omfatter barn i institusjoner, som barne-, ungdoms- og familieetaten har ansvaret for etter barnevernloven § 5-1, og barn og unge i private og kommunale institusjoner som er godkjente etter barnevernloven § 5-8."
+   },
+   "hva_er_feil": "Barnevernloven fra 1992 er opphevet. Reglene om institusjoner står nå i barnevernsloven fra 2021, § 16-3 og § 10-19.",
+   "hvorfor_det_betyr_noe": "Regelen sier hvilken fylkeskommune som skal gi barn på institusjon hjelp. Den viser til paragrafer i en lov som ikke gjelder.",
+   "holdes_mot": [
+    {
+     "sted": "§ 18-1",
+     "sitat": "oppheves lov 17. juli 1992 nr. 100 om barneverntjenester",
+     "dokument": "Barnevernsloven – bvl",
+     "tittel": "Lov om barnevern (barnevernsloven)",
+     "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§18-1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Loven gjelder fra den tid Kongen bestemmer. De enkelte bestemmelsene kan settes i kraft til ulik tid.\nFra den tid loven trer i kraft oppheves lov 17. juli 1992 nr. 100 om barneverntjenester.\nDepartementet kan gi overgangsbestemmelser."
+    },
+    {
+     "sted": "§ 10-19",
+     "sitat": "Barne-, ungdoms- og familieetaten regionalt skal godkjenne barnevernsinstitusjoner.",
+     "dokument": "Barnevernsloven – bvl",
+     "tittel": "Lov om barnevern (barnevernsloven)",
+     "eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§10-19",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Barne-, ungdoms- og familieetaten regionalt skal godkjenne barnevernsinstitusjoner.\nEn barnevernsinstitusjon kan godkjennes bare dersom den drives i samsvar med denne loven med forskrifter og ellers drives på en forsvarlig måte. Godkjenningen skal gjelde for bestemte målgrupper.\nBarnevernsinstitusjoner kan bestå av flere institusjonsavdelinger. Dersom en institusjonsavdeling utfører selvstendige faglige og administrative oppgaver, må den ha egen godkjenning.\nDersom institusjonen ikke lenger oppfyller vilkårene for godkjenning, skal det treffes vedtak om bortfall av godkjenning.\nAvgjørelser om godkjenning kan påklages til sentralt nivå i barne-, ungdoms- og familieetaten.\nDepartementet kan gi forskrift om godkjenningsordningen, om regnskapsføring og om offentlige myndigheters innsyn i regnskapene."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Vis til barnevernsloven § 16-3 og § 10-19. Overskriften og første ledd bruker også navnet på den gamle loven.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-1db11ab6dc",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 8-1",
+    "sitat": null,
+    "dokument": "Forskrift for graden ph.d. ved UiI",
+    "tittel": "Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Innlandet",
+    "eli": "https://lovdata.no/eli/forskrift/2017/12/19/2396/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2017/12/19/2396/nor/§8-1",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Ph.d.-utdanningen skal være lagt opp slik at den skal kunne fullføres innenfor normert tidsramme.\nUniversitetet har ansvar for at opplæringsdelen sammen med avhandlingsarbeidet, gir utdanning på høyt faglig nivå og i henhold til internasjonal standard med gjennomføring av et forskningsarbeid, trening i faglig formidling og innføring i forskningsetikk, vitenskapsteori og vitenskapsmetode. Opplæringen skal sammen med forskningsarbeidet bidra til oppnåelse av forventet læringsutbytte i henhold til det nasjonale kvalifikasjonsrammeverket.\nDersom Universitetet i Innlandet ikke selv arrangerer hele opplæringsdelen, skal forholdene legges til rette for at kandidaten får tilsvarende opplæring ved andre institusjoner.\nI emner der det ikke foreligger egnet kurstilbud, kan individuelt lesepensum godkjennes som en del av opplæringsdelen.\nOpplæringsdelen skal tilsvare minst 30 studiepoeng, hvorav normalt 20 studiepoeng skal avlegges etter opptak. Unntak kan innvilges dersom særlige faglige grunner tilsier det.\nKurs på doktorgradsnivå ved annen institusjon skal godkjennes i samsvar med reglene i lov om universiteter og høyskoler § 3-5 første ledd.\nEksamener i opplæringsdelen er regulert av bestemmelsene om eksamen i lov om universiteter og høyskoler samt forskrift om opptak, studier og eksamen ved Universitet i Innlandet, kapittel 6."
+   },
+   "hva_er_feil": "Forskriften viser til § 3-5 for å få godkjent kurs fra andre steder. I dagens lov handler § 3-5 om kvalitetssikring, og godkjenning står i § 9-1.",
+   "hvorfor_det_betyr_noe": "Den som tar doktorgrad, havner på feil regel i dagens lov.",
+   "holdes_mot": [
+    {
+     "sted": "§ 3-5",
+     "sitat": "Universiteter og høyskoler skal ha et tilfredsstillende internt system for å sikre og videreutvikle utdanningskvaliteten",
+     "dokument": "Universitets- og høyskoleloven",
+     "tittel": "Lov om universiteter og høyskoler (universitets- og høyskoleloven)",
+     "eli": "https://lovdata.no/eli/lov/2024/03/08/9/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§3-5",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Universiteter og høyskoler skal ha et tilfredsstillende internt system for å sikre og videreutvikle utdanningskvaliteten. Studentevalueringer skal inngå i dette systemet.\nKriteriene for det interne kvalitetsarbeidet ved universiteter og høyskoler og for NOKUTs eksterne kvalitetssikring skal være i samsvar med kravene i de europeiske standardene og retningslinjene for kvalitetssikring i høyere utdanning.\nDepartementet kan gi forskrift om krav til kvalitetssikringssystemer og kvalitetsarbeid."
+    },
+    {
+     "sted": "§ 9-1",
+     "sitat": "Universiteter og høyskoler skal godkjenne utdanning fra andre norske universiteter og høyskoler",
+     "dokument": "Universitets- og høyskoleloven",
+     "tittel": "Lov om universiteter og høyskoler (universitets- og høyskoleloven)",
+     "eli": "https://lovdata.no/eli/lov/2024/03/08/9/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2024/03/08/9/nor/§9-1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Universiteter og høyskoler skal godkjenne utdanning fra andre norske universiteter og høyskoler som del av en students utdanning ved institusjonen og med samme antall studiepoeng dersom utdanningen gir et læringsutbytte tilsvarende det som er fastsatt for det aktuelle studiet ved den godkjennende institusjonen.\nVed godkjenning trenger ikke studenten å ta tilsvarende emner på nytt. Det skal ikke gis dobbel uttelling for samme faginnhold innenfor samme grad.\nUtdanninger som er akkreditert etter den tidligere privathøyskoleloven eller tidligere ordninger for akkreditering av høyere utdanning, likestilles med akkreditert utdanning etter denne loven."
+    }
+   ],
+   "merknad_om_motkilden": "Lov 1. april 2005 nr. 15 om universiteter og høyskoler ble opphevet 1. august 2024 ved lov 8. mars 2024 nr. 9.",
+   "retting": {
+    "from": "§ 3-5 første ledd",
+    "to": "§ 9-1"
+   },
+   "retting_forklart": "Trolig menes nå § 9-1 om godkjenning av utdanning fra andre norske universiteter og høyskoler.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-254405fb91",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 8-2",
+    "sitat": null,
+    "dokument": "Avfallsforskriften",
+    "tittel": "Forskrift om gjenvinning og behandling av avfall (avfallsforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor/§8-2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Bestemmelsene i dette kapitlet omfatter HFK og PFK som nevnt i forskrift 11. desember 2001 nr. 1451 om særavgifter § 3-18-1 første ledd uavhengig av om stoffene forekommer som ren vare, inngår i blandinger eller inngår som bestanddel i andre varer.\nBestemmelsene i dette kapitlet gjelder ikke PFK som dannes under produksjon av aluminium."
+   },
+   "hva_er_feil": "Forskriften fra 2001 er opphevet. Listen over gassene HFK og PFK står nå i særavgiftsforskriften § 10-1-1.",
+   "hvorfor_det_betyr_noe": "Listen avgjør hvilke gasser kapitlet gjelder for. Den som leverer inn slike gasser, blir sendt til en forskrift som ikke gjelder.",
+   "holdes_mot": [
+    {
+     "sted": "§ 26-1-1",
+     "sitat": "forskrift 11. desember 2001 nr. 1451 om særavgifter",
+     "dokument": null,
+     "tittel": null,
+     "eli": "https://lovdata.no/eli/forskrift/2026/11/30/2613/nor",
+     "korpus": "ikke_i_korpus"
+    },
+    {
+     "sted": "§ 10-1-1",
+     "sitat": "Hydrofluorkarboner (HFK)",
+     "dokument": null,
+     "tittel": null,
+     "eli": "https://lovdata.no/eli/forskrift/2026/11/30/2613/nor",
+     "korpus": "ikke_i_korpus"
+    }
+   ],
+   "merknad_om_motkilden": "Forskriften fra 2001 ble opphevet 1. januar 2027. Reglene står nå i særavgiftsloven av 2026 og særavgiftsforskriften av 2026.",
+   "retting": {
+    "from": "forskrift 11. desember 2001 nr. 1451 om særavgifter § 3-18-1 første ledd",
+    "to": "særavgiftsforskriften § 10-1-1 første ledd"
+   },
+   "retting_forklart": "Vis til særavgiftsforskriften § 10-1-1 første ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-314e17ba8e",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 12",
+    "sitat": null,
+    "dokument": "Feltsikkerhetsforskriften",
+    "tittel": "Forskrift om sikkerhet i felt mv. på Svalbard (feltsikkerhetsforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2025/06/06/940/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2025/06/06/940/nor/§12",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Den som vil bli godkjent Svalbardguide må søke Sysselmesteren om godkjenning.\nFor personer som har gjennomført og bestått kurs som er forhåndsgodkjent etter § 15, skal søknaden inneholde dokumentasjon som bekrefter dette.\nFor personer som ikke har gjennomført kurs som er forhåndsgodkjent, skal søknaden inneholde dokumentasjon på gjennomført og bestått kurs som oppfyller krav etter § 11. Dokumentasjonen skal angi kursarrangør, emneområde, kort beskrivelse av kursets innhold, kursdato og varighet.\nSøknad etter annet og tredje ledd skal også inneholde dokumentasjon for betalt gebyr etter sjette ledd og opplysninger som nevnt i § 14.\nSysselmesteren skal utstede godkjenningsbevis til personer som oppfyller kravene etter annet og tredje ledd.\nSvalbardguider skal forevise godkjenningsbeviset ved tilsyn, jf. § 21. Turistvirksomheter og feltvirksomheter skal kunne forevise godkjenningsbevis for alle ansatte og tilknyttede personer, som driver guidevirksomhet.\nSysselmesteren fastsetter gebyr for behandling av søknader og for utstedelse av godkjenningsbevis. Gebyr skal dekke kostnadene ved å produsere og levere tjenesten basert på kostnadseffektiv drift. Prinsippene for statlig gebyr- og forskriftsfinansiering skal legges til grunn."
+   },
+   "hva_er_feil": "Fjerde ledd viser til sjette ledd for gebyret. Sjette ledd handler om å vise fram godkjenningsbeviset. Gebyret står i syvende ledd, og § 27 viser dit.",
+   "hvorfor_det_betyr_noe": "Den som søker, finner ikke gebyrregelen der paragrafen peker. Den står rett under, så leseren kan likevel finne fram.",
+   "holdes_mot": [
+    {
+     "sted": "§ 27",
+     "sitat": "jf. § 12 syvende ledd",
+     "dokument": "Feltsikkerhetsforskriften",
+     "tittel": "Forskrift om sikkerhet i felt mv. på Svalbard (feltsikkerhetsforskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2025/06/06/940/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2025/06/06/940/nor/§27",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "For personer som kan gi tilstrekkelig dokumentasjon på at de over de tre siste årene har guidet minimum 1 500 timer, kan Sysselmesteren gi dispensasjon fra kravene i § 12. Dispensasjon kan bare gis der guidens erfaring etter Sysselmesterens skjønn dekker de kompetansemålene som fremkommer av § 11. En søknad om dispensasjon må være sendt inn til Sysselmesteren innen 1. januar 2027.\nSysselmesteren fastsetter gebyr for behandling av søknader og for utstedelse av godkjenningsbevis, jf. § 12 syvende ledd.\nSysselmesterens vedtak etter første ledd kan påklages til Nærings- og fiskeridepartementet. Departementet kan ikke overprøve Sysselmesterens skjønn etter første ledd."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "sjette ledd",
+    "to": "syvende ledd"
+   },
+   "retting_forklart": "Trolig menes syvende ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-319622ce90",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "punkt 1.22: Bruksendring fra tilleggsdel til hoveddel eller omvendt innenfor en bruksenhet.",
+    "sitat": null,
+    "kilde": "Nasjonale sjekklister for byggesak",
+    "utgiver": "Direktoratet for byggkvalitet",
+    "ansvarlig": "Direktoratet for byggkvalitet",
+    "url": "https://sjekkliste-bygg.ft.dibk.no/checklist/ta/12826",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Bokstav b handler om frittliggende bygninger som ikke skal brukes til beboelse, mens bruksendring innenfor en bruksenhet står i bokstav c.",
+   "hvorfor_det_betyr_noe": "Den riktige henvisningen står også i punktet, så leseren kan likevel finne fram.",
+   "holdes_mot": [
+    {
+     "sted": "§ 3-1",
+     "sitat": "En enkelt frittliggende bygning som ikke skal brukes til beboelse",
+     "dokument": "Byggesaksforskriften (SAK 10)",
+     "tittel": "Forskrift om byggesak (byggesaksforskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2010/03/26/488/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2010/03/26/488/nor/§3-1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Som mindre tiltak etter plan- og bygningsloven § 20-4 første ledd bokstav a regnes oppføring, endring, fjerning og riving mv. av følgende tiltak, og som er i samsvar med plan- og bygningsloven § 1-6 andre ledd:\net enkelt tilbygg hvor verken samlet bruksareal (BRA) eller bebygd areal (BYA) er over 50 m2. Tilbygget kan i tillegg være underbygget med kjeller.\nEn enkelt frittliggende bygning som ikke skal brukes til beboelse, og hvor verken samlet bruksareal (BRA) eller bebygd areal (BYA) er over 70 m2. Bygningen kan oppføres i inntil én etasje og kan i tillegg være underbygget med kjeller.\nVarig og tidsbestemt bruksendring fra tilleggsdel til hoveddel eller omvendt innenfor en bruksenhet\nSkilt- og reklameinnretning inntil 6,5 m2 montert på vegg, eller med høyde inntil 3,5 m og bredde inntil 1,5 m montert frittstående på terreng. Bestemmelsen omfatter ikke plassering av slike skilt- og reklameinnretninger som kan utgjøre fare for personsikkerhet og ikke når flere skal monteres på samme sted eller på samme fasade.\nFrittliggende boligbygning inntil 30 m2 BRA med én boenhet i én etasje uten kjeller som ikke på noe punkt overstiger en høyde på 4,5 m over bakken."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "SAK10 § 3-1, B",
+    "to": ""
+   },
+   "retting_forklart": "Ta ut henvisningen. SAK10 § 3-1 bokstav c står allerede i punktet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-34f830821d",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 41",
+    "sitat": null,
+    "dokument": "Agenturloven – agl",
+    "tittel": "Lov om handelsagenter og handelsreisende (agenturloven)",
+    "eli": "https://lovdata.no/eli/lov/1992/06/19/56/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1992/06/19/56/nor/§41",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Lønnes den handelsreisende helt eller delvis med provisjon, gjelder § 28 tilsvarende.\nDen handelsreisende har likevel ikke rett til avgangsvederlag etter § 28 dersom han eller hun kan avskjediges etter arbeidsmiljøloven § 15-14. Den handelsreisende har heller ikke rett til avgangsvederlag dersom han eller hun selv sier opp arbeidsforholdet, med mindre det etter omstendighetene finnes rimelig at den handelsreisende får avgangsvederlag.\nDen handelsreisende har heller ikke rett til avgangsvederlag i den utstrekning han eller hun har påført arbeidsgiveren et tap ved ikke å oppfylle sine plikter etter avtalen eller loven. Dette gjelder likevel ikke hvis den handelsreisende kan bevise at forholdet ikke skyldes feil eller forsømmelse på den handelsreisendes side. Har arbeidsgiveren forsømt ved rimelige tiltak å begrense sitt tap, må arbeidsgiveren bære den tilsvarende del av tapet. Reduksjonen i avgangsvederlaget kan begrenses hvis den vil virke urimelig for den handelsreisende ut fra tapets størrelse i forhold til det tap som vanligvis oppstår i liknende tilfeller, og forholdene ellers.\nFår den handelsreisende utbetalt avgangsvederlag, gjelder ikke avtaleloven § 38 tredje ledd.\nBestemmelsen i § 31, jf. § 35, gjelder tilsvarende."
+   },
+   "hva_er_feil": "Henvisningen går til tredje ledd i avtaleloven § 38, men paragrafen har bare ett ledd.",
+   "hvorfor_det_betyr_noe": "Det er uklart hvilken regel som ikke skal gjelde når den handelsreisende får avgangsvederlag.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Avtaleloven § 38 har hatt bare ett ledd siden 1. januar 2016 (lov 18. desember 2015 nr. 104).",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om unntaket skal strykes, eller om det skal vise til reglene om konkurranseklausuler i arbeidsmiljøloven kapittel 14 A.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-39912b2b0f",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 3-1",
+    "sitat": null,
+    "dokument": "Forskrift om grader, opptak, studier og eksamen ved VID vitenskapelige høgskole",
+    "tittel": "Forskrift om grader, opptak, studier og eksamen ved VID vitenskapelige høgskole",
+    "eli": "https://lovdata.no/eli/forskrift/2024/06/04/1483/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2024/06/04/1483/nor/§3-1",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "For opptak og rangering til grunnutdanninger gjelder de regler som er fastsatt av Kunnskapsdepartementet i forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning."
+   },
+   "hva_er_feil": "Forskriften fra 2017 om opptak til høyere utdanning er opphevet. Den er erstattet av opptaksforskriften fra 2025, som gjelder fra 1. januar 2027.",
+   "hvorfor_det_betyr_noe": "Den som vil søke seg inn hos VID vitenskapelige høgskole, blir sendt til regler som ikke gjelder lenger.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7-3",
+     "sitat": "Frå same dato blir forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning oppheva.",
+     "dokument": "Opptaksforskrifta",
+     "tittel": "Forskrift om opptak til høgare utdanning (opptaksforskrifta)",
+     "eli": "https://lovdata.no/eli/forskrift/2025/09/11/1850/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2025/09/11/1850/nor/§7-3",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Forskrifta trer i kraft 1. januar 2027. Frå same dato blir forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning oppheva."
+    }
+   ],
+   "merknad_om_motkilden": "Den nye forskriften § 7-1 lar noen få av de gamle reglene gjelde til 1. januar 2028.",
+   "retting": {
+    "from": "forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning",
+    "to": "forskrift 11. september 2025 nr. 1850 om opptak til høgare utdanning"
+   },
+   "retting_forklart": "Vis til den nye opptaksforskriften.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-3be47a8ecf",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskrift om lavutslippssoner for biler",
+    "tittel": "Forskrift om lavutslippssoner for biler",
+    "eli": "https://lovdata.no/eli/forskrift/2016/12/20/1681/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/12/20/1681/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Plikten til å betale gebyr i en lavutslippssone kan omfatte alle biler. Kommunen kan i lokal forskrift fastsette nærmere bestemmelser om hvilke biler som har plikt til å betale gebyr og som skal registreres i kommunens system for betaling og kontroll. Kommuner som har etablert en felles lavutslippssone må innføre felles bestemmelser for dette.\nPlikten til å betale gebyr gjelder ikke:\nnullutslippsbiler,\nbiler godkjent som utrykningskjøretøy og andre biler i politiets eller forsvarets tjeneste,\nbiler spesialinnredet for egentransport av funksjonshemmet og biler der fører eller passasjer medbringer parkeringsbevis for forflytningshemmede i henhold til forskrift 15. mars 1994 nr. 222 om parkering for forflytningshemmede. Ved parkering skal parkeringsbeviset alltid være plassert godt synlig bak frontruten,\nbil med kjennemerke med gule tegn på blå bunn."
+   },
+   "hva_er_feil": "Forskriften fra 1994 ble opphevet 1. januar 2017. Den er erstattet av forskrift 18. mars 2016 nr. 264.",
+   "hvorfor_det_betyr_noe": "Den som har parkeringstillatelse og skal slippe gebyr, blir sendt til regler som ikke gjelder.",
+   "holdes_mot": [
+    {
+     "sted": "§ 11",
+     "sitat": "Fra samme tidspunkt oppheves forskrift 15. mars 1994 nr. 222 om parkering for forflytningshemmede.",
+     "dokument": "Forskrift om parkering for forflytningshemmede",
+     "tittel": "Forskrift om parkeringstillatelse for forflytningshemmede",
+     "eli": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§11",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Forskriften trer i kraft 1. januar 2017.\nFra samme tidspunkt oppheves forskrift 15. mars 1994 nr. 222 om parkering for forflytningshemmede."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "forskrift 15. mars 1994 nr. 222",
+    "to": "forskrift 18. mars 2016 nr. 264"
+   },
+   "retting_forklart": "Vis til forskriften fra 2016.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-400f68665d",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 97",
+    "sitat": null,
+    "dokument": "Sjøloven – sjøl",
+    "tittel": "Lov om sjøfarten (sjøloven)",
+    "eli": "https://lovdata.no/eli/lov/1994/06/24/39/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1994/06/24/39/nor/§97",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Ved sak om tvangsdekning eller arrest i skip skal det som vilkår for gjennomføringen kreves at saksøkeren innen en uke stiller sikkerhet for havneavgift som påløper under saken. Tvangsfullbyrdelsesloven § 3-6 første og annet ledd gjelder tilsvarende for hva som godtas som sikkerhet.\nSikkerheten skal til enhver tid dekke havneavgiften for minst 14 dager fremover.\nEtter begjæring fra havnemyndighetene skal saken heves dersom det ikke foreligger tilstrekkelig sikkerhet etter første og annet ledd. Sikkerheten kan kreves frigitt når saken er endelig avsluttet og påløpte havneavgifter er betalt.\nTingretten kan gjøre unntak fra regelen om sikkerhetsstillelse etter første ledd, herunder tillate annen form for sikkerhet, når det er offentlig myndighet som begjærer arrest eller tvangsdekning. Ansatte om bord på skipet er fritatt for kravet til sikkerhet for så vidt gjelder forfølgning av krav som er sikret med sjøpanterett i skipet, jf. § 51.\nBetaler saksøkeren eller en sikkerhetsstiller havneavgiften, trer vedkommende for så vidt inn i havnemyndighetens rett til dekning etter § 51 første ledd nr. 2."
+   },
+   "hva_er_feil": "Reglene om hva som godtas som sikkerhet, står nå i tvangsfullbyrdelsesloven § 3-4, ikke i § 3-6.",
+   "hvorfor_det_betyr_noe": "Den som følger henvisningen, kommer til feil sted.",
+   "holdes_mot": [
+    {
+     "sted": "§ 3-4",
+     "sitat": "I saker om tvangsfullbyrdelse godtas som sikkerhet",
+     "dokument": "Tvangsfullbyrdelsesloven – tvangsloven",
+     "tittel": "Lov om tvangsfullbyrdelse (tvangsfullbyrdelsesloven)",
+     "eli": "https://lovdata.no/eli/lov/1992/06/26/86/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1992/06/26/86/nor/§3-4",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "I saker om tvangsfullbyrdelse godtas som sikkerhet:\nInnskudd i norsk bank. Det må legges fram erklæring fra banken om innskuddet og om at det ikke kan disponeres uten etter samtykke fra vedkommende namsmyndighet.\nSelvskyldnergaranti fra norsk bank eller annet foretak med rett til å drive finansieringsvirksomhet etter finansforetaksloven § 2-1. Garantien må være en ubetinget selvskyldnergaranti uten tidsbegrensning og stilt overfor vedkommende namsmyndighet.\nSikkerhet kan ombyttes i annen sikkerhet.\nEr sikkerhetens størrelse ikke fastsatt ved rettslig beslutning eller ved overenskomst mellom partene, treffer vedkommende namsmyndighet bestemmelse om det."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "§ 3-6",
+    "to": "§ 3-4"
+   },
+   "retting_forklart": "Trolig menes § 3-4 første og annet ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-4b491f38d0",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskrift om fiskeforbud mv ved Gullfaks",
+    "tittel": "Forskrift om forbud mot oppankring og mot fiske med visse redskaper i Gullfaksområdet mellom Gullfaks A plattformem og tilhørende lastebøye og Gullfaks A plattformen og havbunnsbrønnene A-1H, A-2AH, A-3H, A-4H og A-5H.",
+    "eli": "https://lovdata.no/eli/forskrift/1987/02/13/76/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1987/02/13/76/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Overtredelse av disse forskrifter straffes med bøter, jfr. straffeloven § 339 nr. 2, såfremt ikke strengere straffebestemmelser kommer til anvendelse på forholdet."
+   },
+   "hva_er_feil": "Forskriften viser til § 339 nr. 2 i den gamle straffeloven, som er opphevet. I dagens straffelov handler § 339 om mindre hvitvasking, og den har ikke noe nr. 2.",
+   "hvorfor_det_betyr_noe": "Paragrafen sier selv at brudd straffes med bøter. Men den som slår opp straffebestemmelsen det vises til, finner en regel om noe helt annet.",
+   "holdes_mot": [
+    {
+     "sted": "§ 339",
+     "sitat": "Med bot straffes den som gjør seg skyldig i hvitvasking når straffskylden er liten",
+     "dokument": "Straffeloven – strl.",
+     "tittel": "Lov om straff (straffeloven)",
+     "eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor/§339",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Med bot straffes den som gjør seg skyldig i hvitvasking når straffskylden er liten fordi handlingen som utbyttet stammer fra, verdien av det utbyttet hvitvaskeren har hatt befatning med og omstendighetene for øvrig tilsier det."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre hvilken straffebestemmelse som skal gjelde ved brudd på forskriften, og vise til den.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-5053440575",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 8-7",
+    "sitat": null,
+    "dokument": "Påtaleinstruksen",
+    "tittel": "Forskrift om ordningen av påtalemyndigheten (Påtaleinstruksen)",
+    "eli": "https://lovdata.no/eli/forskrift/1985/06/28/1679/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1985/06/28/1679/nor/§8-7",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "I saker som nevnt i straffeprosessloven § 107a første og annet ledd skal fornærmede og etterlatte før forklaring gis, gjøres kjent med sin rett til å få bistandsadvokat. Det samme gjelder den som et besøksforbud skal beskytte, i saker som nevnt i straffeprosessloven § 107a femte ledd. De skal også gjøres kjent med sin rett til å vente med å forklare seg til advokaten er til stede.\nPolitiet skal spørre om en bestemt advokat ønskes oppnevnt i saken. Dersom den ønskede advokaten har kontor utenfor rettskretsen, skal politiet opplyse at merutgiftene ved dette kan kreves av den advokaten oppnevnes for. Har fornærmede eller etterlatte ikke ønske om en bestemt advokat, kan politiet vise til oversikten over faste bistandsadvokater ved ting- og lagmannsrettene, jf. straffeprosessloven § 107g.\nDet skal gå fram av rapporten om det er gitt slik informasjon som nevnt i første og annet ledd."
+   },
+   "hva_er_feil": "Straffeprosessloven § 107 a har bare fire ledd. Regelen om advokat for den som et besøksforbud skal beskytte, står i fjerde ledd.",
+   "hvorfor_det_betyr_noe": "Leseren sendes til et ledd som ikke finnes. Meningen er likevel klar.",
+   "holdes_mot": [
+    {
+     "sted": "§ 107 a",
+     "sitat": "har den som forbudet skal beskytte, rett til advokat",
+     "dokument": "Straffeprosessloven – strpl",
+     "tittel": "Lov om rettergangsmåten i straffesaker (Straffeprosessloven)",
+     "eli": "https://lovdata.no/eli/lov/1981/05/22/25/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1981/05/22/25/nor/§107a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Fornærmede har rett til å få oppnevnt bistandsadvokat i saker:\nom overtredelse av straffeloven §§ 168, 253, 257, 282, 284, 291, 294, 295, 296, 299, 302, 304, 312 og 314,\nhvor det er grunn til å tro at fornærmede som følge av handlingen får betydelig skade på kropp eller helse.\nI saker hvor noen under 18 år er død som følge av en straffbar handling, har den som hadde foreldreansvar, rett til å få oppnevnt bistandsadvokat. I andre tilfeller der noen er død som følge av en straffbar handling, kan bistandsadvokat oppnevnes for etterlatte når særlige forhold tilsier at det er behov for det.\nRetten kan også oppnevne bistandsadvokat i andre tilfeller der sakens art og alvor, hensynet til de berørte eller andre særlige forhold tilsier at det er behov for advokat.\nNår en sak om besøksforbud i eget hjem, jf. § 222 a annet ledd annet punktum, elektronisk kontroll av besøksforbud eller kontaktforbud, jf. § 222 g, eller kontaktforbud i eget hjem, jf. straffeloven § 57 tredje ledd, bringes inn for retten, har den som forbudet skal beskytte, rett til advokat. Det samme gjelder når besøksforbud på grunnlag av mulig overtredelse av straffeloven § 282 bringes inn for retten. Reglene i kapitlet her gjelder tilsvarende så langt de passer."
+    }
+   ],
+   "merknad_om_motkilden": "§ 107 a har bare fire ledd.",
+   "retting": {
+    "from": "femte ledd",
+    "to": "fjerde ledd"
+   },
+   "retting_forklart": "«Femte ledd» bør rettes til «fjerde ledd».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-517a6b08a6",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskrift om fiskeforbud mv ved Statfjord A",
+    "tittel": "Forskrift om forbud mot oppankring og mot fiske med visse redskaper i Statfjord-området.",
+    "eli": "https://lovdata.no/eli/forskrift/1983/08/15/4326/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1983/08/15/4326/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Overtredelse av disse forskrifter straffes med bøter, jfr. straffelovens § 339 nr. 2, såfremt ikke strengere straffebestemmelser kommer til anvendelse."
+   },
+   "hva_er_feil": "Forskriften viser til § 339 nr. 2 i den gamle straffeloven, som er opphevet. I dagens straffelov handler § 339 om mindre hvitvasking, og den har ikke noe nr. 2.",
+   "hvorfor_det_betyr_noe": "Den som vil vite hvilken straff brudd på forskriften kan gi, finner ikke svaret på stedet det vises til.",
+   "holdes_mot": [
+    {
+     "sted": "§ 339",
+     "sitat": "Med bot straffes den som gjør seg skyldig i hvitvasking når straffskylden er liten",
+     "dokument": "Straffeloven – strl.",
+     "tittel": "Lov om straff (straffeloven)",
+     "eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor/§339",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Med bot straffes den som gjør seg skyldig i hvitvasking når straffskylden er liten fordi handlingen som utbyttet stammer fra, verdien av det utbyttet hvitvaskeren har hatt befatning med og omstendighetene for øvrig tilsier det."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre hvilken straffebestemmelse som skal gjelde ved brudd på forskriften, og vise til den.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-54f9bdf402",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "punkt 1.23: Gjelder søknaden mindre skilt- og reklameinnretning?",
+    "sitat": null,
+    "kilde": "Nasjonale sjekklister for byggesak",
+    "utgiver": "Direktoratet for byggkvalitet",
+    "ansvarlig": "Direktoratet for byggkvalitet",
+    "url": "https://sjekkliste-bygg.ft.dibk.no/checklist/ta/12819",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Bokstav b handler om frittliggende bygninger som ikke skal brukes til beboelse, mens skilt og reklame står i bokstav d.",
+   "hvorfor_det_betyr_noe": "Den riktige henvisningen står også i punktet, så leseren kan likevel finne fram.",
+   "holdes_mot": [
+    {
+     "sted": "§ 3-1",
+     "sitat": "En enkelt frittliggende bygning som ikke skal brukes til beboelse",
+     "dokument": "Byggesaksforskriften (SAK 10)",
+     "tittel": "Forskrift om byggesak (byggesaksforskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2010/03/26/488/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2010/03/26/488/nor/§3-1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Som mindre tiltak etter plan- og bygningsloven § 20-4 første ledd bokstav a regnes oppføring, endring, fjerning og riving mv. av følgende tiltak, og som er i samsvar med plan- og bygningsloven § 1-6 andre ledd:\net enkelt tilbygg hvor verken samlet bruksareal (BRA) eller bebygd areal (BYA) er over 50 m2. Tilbygget kan i tillegg være underbygget med kjeller.\nEn enkelt frittliggende bygning som ikke skal brukes til beboelse, og hvor verken samlet bruksareal (BRA) eller bebygd areal (BYA) er over 70 m2. Bygningen kan oppføres i inntil én etasje og kan i tillegg være underbygget med kjeller.\nVarig og tidsbestemt bruksendring fra tilleggsdel til hoveddel eller omvendt innenfor en bruksenhet\nSkilt- og reklameinnretning inntil 6,5 m2 montert på vegg, eller med høyde inntil 3,5 m og bredde inntil 1,5 m montert frittstående på terreng. Bestemmelsen omfatter ikke plassering av slike skilt- og reklameinnretninger som kan utgjøre fare for personsikkerhet og ikke når flere skal monteres på samme sted eller på samme fasade.\nFrittliggende boligbygning inntil 30 m2 BRA med én boenhet i én etasje uten kjeller som ikke på noe punkt overstiger en høyde på 4,5 m over bakken."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "SAK10 § 3-1, B",
+    "to": ""
+   },
+   "retting_forklart": "Ta ut henvisningen. SAK10 § 3-1 bokstav d står allerede i punktet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-5c8551f76a",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 18",
+    "sitat": null,
+    "dokument": "Forskrift om høsting på Svalbard",
+    "tittel": "Forskrift om høsting på Svalbard",
+    "eli": "https://lovdata.no/eli/forskrift/2002/06/24/712/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2002/06/24/712/nor/§18",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Jegerprøven består av et obligatorisk kurs og en elektronisk eksamen. Studieorganisasjoner og andre kan etter avtale med Miljødirektoratet arrangere det obligatoriske kurset i samsvar med lov 19. juni 2009 nr. 95 om voksenopplæring. Sysselmesteren arrangerer elektronisk jegerprøveeksamen for de som har fullført obligatorisk kurs i henhold til denne forskrift, studieplan og instruks om innhold og gjennomføring av jegerprøven fastsatt av Miljødirektoratet.\nDet obligatoriske kurset skal følge et opplegg godkjent av Miljødirektoratet. Kurset skal være på 30 timer. Den obligatoriske undervisningen skal fordeles over 9 dager. Personer under 18 år må ha dispensasjon etter våpenlovens § 29 eller samtykke fra den som har forelderansvaret til å gjennomgå den praktiske delen av kurset.\nDen som vil avlegge jegerprøve skal betale avgift for jegerprøveeksamen, når avgiftssats er fastsatt av departementet, jf. § 35. Den som ikke består eksamen, kan gå opp til fornyet prøve én gang uten ekstra avgift. Arrangøren kan kreve kursavgift for det obligatoriske kurset, som settes slik at kursutgiftene blir dekket."
+   },
+   "hva_er_feil": "Paragrafen viser til § 29 i våpenloven fra 1961, som er opphevet. I gjeldende våpenlov gjelder § 29 skytebaner, mens fritak fra alderskravet står i § 15.",
+   "hvorfor_det_betyr_noe": "Leseren blir sendt til en regel som ikke gjelder lenger, og må selv finne den som gjelder.",
+   "holdes_mot": [
+    {
+     "sted": "§ 42",
+     "sitat": "vert lov 9. juni 1961 nr. 1 om skytevåpen og ammunisjon mv. oppheva",
+     "dokument": "Våpenlova",
+     "tittel": "Lov om våpen, skytevåpen, våpendelar og ammunisjon (våpenlova)",
+     "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor/§42",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Lova gjeld frå den tid Kongen fastset.\nKongen kan setje i kraft dei ulike reglane til ulik tid. Frå same tid vert lov 9. juni 1961 nr. 1 om skytevåpen og ammunisjon mv. oppheva."
+    },
+    {
+     "sted": "§ 15",
+     "sitat": "Politiet kan gje personar som har fylt 16 år fritak frå alderskravet for hagler og rifler",
+     "dokument": "Våpenlova",
+     "tittel": "Lov om våpen, skytevåpen, våpendelar og ammunisjon (våpenlova)",
+     "eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2018/04/20/7/nor/§15",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Aldersgrensa for å kunne erverve og ha skytevåpen, våpendelar eller ammunisjon er 18 år. For å kunne erverve og ha pistol og revolver som krev løyve etter § 5 første ledd, eller våpendelar til pistol eller revolver som er løyvepliktige i medhald av § 6 tredje ledd, er aldersgrensa likevel 21 år.\nPolitiet kan gje personar som har fylt 16 år fritak frå alderskravet for hagler og rifler når verje samtykker til ervervet, og når skytevåpenet eller våpendelen kan oppbevarast av verje eller annan person som oppfyller krava til alder, vandel og personlege eigenskapar etter første ledd og § 16. Politiet kan likevel ikkje gje personar under 18 år løyve til å kjøpe skytevåpen.\nPolitiet kan gje personar over 18 år fritak frå alderskravet for å kunne erverve og ha pistol, revolver og våpendelar til slike våpen. Eit vedtak om fritak etter første punktum skal gjerast tidsavgrensa for inntil eitt år."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Trolig bør det vises til § 15 i dagens våpenlov. Den gjelder å skaffe seg våpen, så departementet må avgjøre om den passer her.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-5d87524651",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 2",
+    "sitat": null,
+    "dokument": "Forskrift om tvangsmulkt og lovbrotsgebyr",
+    "tittel": "Forskrift om tvangsmulkt og lovbrotsgebyr etter omstillingslova",
+    "eli": "https://lovdata.no/eli/forskrift/2008/06/24/713/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/06/24/713/nor/§2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Tvangsmulkt etter omstillingslova § 7 kan fastsetjast som ei laupande dagmulkt eller som eit eingongsbeløp. Om plikta til å betale eit eingongsbeløp ikkje er oppfylt innan fristen, kan det fastsetjast eit nytt eingongsbeløp med ny frist. Laupande dagmulkt lauper både på vyrkedagar og fridagar og held fram til plikta vert oppfylt.\nTvangsmulkt kan berre gjevast ved alvorlege brot på pliktene etter § 3, § 4 eller § 6. Som alvorlege brot reknast blant anna at det ikkje er sendt inn melding i det heile, eller at meldinga er so mangelfull eller at endeleg avgjerd om nedlegging er treft så kort tid etter meldinga er sendt inn, at fylkeskommunen ikkje har hatt høve til å gjennomføre behandling av meldinga, jf. omstillingslova § 5.\nHar fylkeskommunen fastsett laupande tvangsmulkt, skal mulkta kunne setjast til opp til halvparten av grunnbeløpet i folketrygda (G) per dag.\nHar fylkeskommunen fastsett eit eingongsbeløp kan mulkta ikkje setjast høgare enn 5 G. Ved fastsetjing av storleiken på mulkta skal det takast omsyn til at mulkta skal få tilstrekkeleg førebyggjande verknad. Ved vurderinga kan ein sjå hen til kor grovt lovbrotet er og til bedrifta sin storleik, mellom anna omsetnad og tal på tilsette.\nFylkeskommunen fastset frist for betaling etter reglane i omstillingslova § 7 andre ledd. Frist for betaling av eingongsbeløp skal vere minst ei veke etter at underretning med pålegg om tvangsmulkt er motteke av bedrifta. Mulkta forfell til betaling første vyrkedag etter at fristen er ute. Laupande dagmulkt forfell til betaling i daglege terminar frå og med første vyrkedag etter at fristen er ute. Ved forseinka betaling gjeld forsinkelsesrentelova."
+   },
+   "hva_er_feil": "Hele forskriften bygger på omstillingslova. Den loven er vedtatt opphevet og finnes ikke lenger blant gjeldende lover, men forskriften står igjen.",
+   "hvorfor_det_betyr_noe": "Forskriften ser ut til å gi fylkeskommunen myndighet til å gi mulkt etter en lov som er borte.",
+   "holdes_mot": [
+    {
+     "sted": "§ 1",
+     "sitat": "Lov 6. juni 2008 nr. 38 om meldeplikt ved nedlegging av næringsverksemd oppheves.",
+     "dokument": "Lov om opphevelse av omstillingslova",
+     "tittel": "Lov om opphevelse av omstillingslova",
+     "eli": "https://lovdata.no/eli/lov/2019/12/13/83/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2019/12/13/83/nor/§1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Lov 6. juni 2008 nr. 38 om meldeplikt ved nedlegging av næringsverksemd oppheves."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om forskriften skal oppheves formelt.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-68b18c786c",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "hjemmelsoversikt",
+    "sitat": null,
+    "kilde": "Samordnet registermelding, hovedblankett (skjema ZX i Oppgaveregisteret)",
+    "utgiver": "Brønnøysundregistrene",
+    "ansvarlig": "Brønnøysundregistrene",
+    "url": "https://data.brreg.no/oppgaveregisteret/oppslag/skjema/ZX",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Skjemaet oppgir foretaksregisterloven fra 1985 som hjemmel. Den loven ble opphevet 1. januar 2026, og foretaksregisterloven fra 2025 gjelder nå.",
+   "hvorfor_det_betyr_noe": "Den som vil vite hvorfor opplysningene kreves, blir sendt til en lov som ikke gjelder lenger.",
+   "holdes_mot": [
+    {
+     "sted": "§ 13-1",
+     "sitat": "oppheves lov 21. juni 1985 nr. 78 om registrering av foretak",
+     "dokument": "Foretaksregisterloven",
+     "tittel": "Lov om Foretaksregisteret (foretaksregisterloven)",
+     "eli": "https://lovdata.no/eli/lov/2025/06/20/106/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2025/06/20/106/nor/§13-1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "(1) Loven trer i kraft fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til ulik tid.\n(2) Fra den tid loven trer i kraft, oppheves lov 21. juni 1985 nr. 78 om registrering av foretak."
+    }
+   ],
+   "merknad_om_motkilden": "Det samme står på andre skjemaer fra Brønnøysundregistrene: 101, 102, ZY og ZZ.",
+   "retting": {
+    "from": "LOV-1985-06-21-78",
+    "to": "LOV-2025-06-20-106"
+   },
+   "retting_forklart": "Bytt til foretaksregisterloven fra 2025 (LOV-2025-06-20-106). Der står registreringsplikten i § 2-1 og melding om nyregistrering i § 4-1. Brønnøysundregistrene bør bekrefte at det er disse paragrafene skjemaet bygger på, og rette lovens navn.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-68f423b058",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 5-10-20",
+    "sitat": null,
+    "dokument": "Skattebetalingsforskriften",
+    "tittel": "Forskrift til utfylling og gjennomføring mv. av skattebetalingsloven (skattebetalingsforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2007/12/21/1766/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2007/12/21/1766/nor/§5-10-20",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Arbeidsgiver skal ved hver lønnsutbetaling gi skattyteren kvittering for foretatt forskuddstrekk og utleggstrekk. Kvitteringen skal inneholde skattyters navn og fødselsnummer, angivelse av trekkperioden, hvilken tabell eller prosentsats det er trukket etter, bruttolønnen, beregningsgrunnlaget for forskuddstrekk med spesifikasjon av fradrag etter skattebetalingsloven § 5-9, størrelsen på foretatt forskuddstrekk og utleggstrekk samt arbeidsgivers navn og organisasjonsnummer, eller for private arbeidsgivere fødselsnummer.\n(2) For opplysningspliktige som omfattes av avgiftsfritak i folketrygdloven § 23-2 sjette til åttende ledd og som leverer forenklet a-melding etter a-opplysningsforskriften § 3-1, kan kopi av forenklet a-melding til skattyteren erstatte kvittering for foretatt forskuddstrekk.\n(3) Når inntektsåret er ute, skal arbeidsgiver gi skattyteren dokumentasjon for det samlede forskuddstrekket i vedkommende inntektsår. Dokumentasjon gis etter skatteforvaltningsloven § 7-12 tredje ledd. Opphører arbeids- eller kontraktsforholdet i inntektsåret, skal samlet dokumentasjon gis når skattyteren krever det. Samlet dokumentasjon for utleggstrekk skal gis skyldneren når utleggstrekket opphører.\n(4) Opplysningspliktige som omfattes av avgiftsfritak i folketrygdloven § 23-2 sjette til åttende ledd og som leverer forenklet a-melding etter a-opplysningsforskriften § 3-1, skal ikke gi sammenstilling etter skatteforvaltningsloven § 7-12 tredje ledd.\n(5) Selskap som har trukket skatt av utbytte til utenlandske aksjonærer etter skattebetalingsloven § 5-6 første ledd bokstav d, jf. § 5-4 annet ledd, fritas for plikten til å gi dokumentasjon til aksjonæren for dette trekket etter første og annet ledd.\n(6) Dokumentasjonen må, enten den er papirbasert eller elektronisk, sendes på en slik måte at personvernhensyn ivaretas."
+   },
+   "hva_er_feil": "Henvisningen går til en paragraf som nå handler om kryptoeiendeler. Regelen om at den skattepliktige skal ha kopi av opplysningene, står i § 7-14 tredje ledd, så arbeidsgiveren blir vist til feil sted.",
+   "hvorfor_det_betyr_noe": "Leseren blir sendt til feil sted i reglene, og må selv finne riktig regel.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7-14",
+     "sitat": "Skattepliktig skal ha kopi av opplysninger som nevnt i dette kapitlet",
+     "dokument": "Skatteforvaltningsloven – sktfvl",
+     "tittel": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§7-14",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "(1) Meldinger med opplysninger som nevnt i dette kapitlet, skal for personlige skattepliktige inneholde fødselsnummer eller d-nummer. For selskaper, samvirkeforetak, foreninger, sammenslutninger mv. skal meldingen inneholde organisasjonsnummer, eller når slikt ikke finnes, annen identifikasjon etter regler gitt av Skattedirektoratet. Skattedirektoratet kan bestemme at meldingen skal inneholde utenlandsk identifikasjonsnummer.\n(2) Den opplysningspliktige kan kreve at skattepliktig oppgir sitt fødsels-, d- eller organisasjonsnummer. Den opplysningspliktige kan også kreve at skattepliktig som har utenlandsk identifikasjonsnummer, oppgir dette. Den opplysningspliktige kan registrere slik identifikasjon også på grunnlag av opplysninger fra andre enn skattepliktig.\n(3) Skattepliktig skal ha kopi av opplysninger som nevnt i dette kapitlet, med unntak av opplysninger gitt etter § 7-9 fjerde ledd. Det skal framgå av kopien at opplysningene også er sendt skattemyndighetene. For opplysninger som er gitt etter § 7-2, skal skattepliktig motta en sammenstilt oversikt."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "§ 7-12 tredje ledd",
+    "to": "§ 7-14 tredje ledd"
+   },
+   "retting_forklart": "Trolig menes § 7-14 tredje ledd. Fjerde ledd i samme paragraf må sjekkes samtidig.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-6b2a1c3bc5",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 13",
+    "sitat": null,
+    "dokument": "Forskrift om sikkerhetstiltak m.m. på skip",
+    "tittel": "Forskrift om sikkerhetstiltak m.m. på passasjerskip, lasteskip og lektere",
+    "eli": "https://lovdata.no/eli/forskrift/1987/06/15/507/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1987/06/15/507/nor/§13",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) For alle ferjer gjelder:\nPassasjerene kan oppholde seg i kjøretøyene under ombord- og ilandkjøring når ferjens fortøynings- og låsearrangement m.m. til kjørebro er i henhold til den til enhver tid gjeldende forskrift om bygging av passasjer- og lasteskip. Under ombord- og ilandkjøring skal ferjekaibru være fastlåst til ferjens recess.\nBenyttes samme landgang for passasjerer og biler, skal det sørges for at passasjerene kan bevege seg uhindret av biler over landgang og til og fra passasjerenes oppholdsplasser.\nUtganger fra bildekket skal være tydelig merket og det skal installeres høyttaleranlegg som også dekker bildekket til bruk for informasjon til passasjerene.\nMotorvogners fremdriftsmotor og andre forbrenningsmotorer innmontert i motorvogn eller tilhenger, skal være stoppet under transporten. Innretninger som er drevet med åpen flamme, skal ha hovedventilen på gass eller brennvæskebeholder stengt slik at alle flammer er slukket. Godt synlig skilt om dette skal være oppslått om bord.\nAndre forbrenningsmotorer enn kjøretøyets fremdriftsmotor kan tillates å være i gang under transport på delvis lukkede ferjer dersom bilen eller tilhengeren plasseres på den åpne delen av bildekket, og på åpne ferjer dersom bilen eller tilhengeren plasseres i akterkant av bildekket. Tillatelsen gis under hensyntagen til behovet pga. reisens lengde og formålet med bruk av forbrenningsmotoren mv.\nNår kjøretøyet parkeres om bord, skal parkeringsbremsen være på og laveste gir koplet inn.\nNår det er påkrevd, skal kjøretøyene være surret og sikret mot forskyvning.\nPorter på bildekket skal under overfarten være lukket og skalket.\nRøyking og bruk av åpen ild er forbudt på bildekk. Skilt om dette skal være oppsatt på et lett synlig sted.\n(2) På åpne eller delvis åpne ferjer kan passasjerene sitte i kjøretøyene under overfarten når ferjen anvendes i fartsområde 2 eller mindre, og følgende krav er oppfylt:\nKjøretøyene skal plasseres slik at klaringen på den ene siden av kjøretøyet er minst 60 cm og slik at det er tilstrekkelig passasje med fri atkomst til sidene på ferjen.\nPassasjer til innredning, nødutganger, brann- og redningsutstyr skal ikke sperres.\n(3) På åpne eller delvis åpne ferjer i fartsområde 3/klasse D eller større fartsområder og på lukkede ferjer, er det forbudt å oppholde seg på bildekk under overfarten fra havn til havn. Før skipet avgår fra havn skal besetningen kontrollere at alle passasjerene har forlatt bildekket og adkomsten til bildekket skal være avlåst under overfarten. Sjøfartsdirektoratet kan for ferjer i korte riksvegsamband gi særskilt tillatelse til at passasjerene sitter i kjøretøyene også under overfarten.\n(4) På alle ferjer kan personer oppholde seg i utrykningskjøretøy og andre liknende transportmidler under ombord- og ilandkjøring og under overfarten. For skip med krav om evakueringsanalyse, skal analysen også omfatte evakuering av slik transport. Rederiet skal utarbeide prosedyrer for slik transport og skipsføreren skal før transporten begynner særlig forsikre seg om:\nat tjenestepersonell i kjøretøyet er kjent med hvordan de skal opptre i en nødssituasjon og hvordan skipet evakueres,\nat det er tilstrekkelig plass rundt kjøretøyet slik at alle kan komme seg ut og til mønstringsstasjonene, og\nat det er etablert radiokontakt mellom kjøretøyet og broen.\n(5) Forbudet i tredje ledd gjelder ikke på innenriks ferger hvor minst ett av anløpsstedene ligger i en kommune med særlig høyt tiltaksnivå som minst tilsvarer kapittel 5A i forskrift 27. mars 2020 nr. 470 om smitteverntiltak mv. ved koronautbruddet, forutsatt at\npassasjerantallet reduseres til 25 % av det som er oppgitt i skipets sertifikat\ndet er mulig å varsle alle passasjerer i en nødssituasjon\nskipet har midler til å overvåke bildekket\nbildekket er utstyrt med tilstrekkelig ventilasjon\nkjøretøyene plasseres slik at klaringen på begge sider av kjøretøyet er minst 60 cm og slik at det er tilstrekkelig passasje med fri atkomst til sidene på fergen\npassasjer til innredning, nødutganger, brann- og redningsutstyr ikke sperres."
+   },
+   "hva_er_feil": "Unntaket for å sitte i bilen på ferje er knyttet til covid-19-forskriften. Den er opphevet.",
+   "hvorfor_det_betyr_noe": "Unntaket kan ikke lenger brukes slik det er skrevet, og står igjen uten virkning.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Forskrift 27. mars 2020 nr. 470 ble opphevet 20. november 2023 ved forskrift 20. november 2023 nr. 1861.",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om femte ledd skal oppheves, eller om unntaket skal knyttes til noe annet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-6cc15f6af7",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 2",
+    "sitat": null,
+    "dokument": "Forskrift til lov om omsetning av billedkunst",
+    "tittel": "Forskrift til lov om avgift på omsetning av billedkunst",
+    "eli": "https://lovdata.no/eli/forskrift/1990/09/28/778/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1990/09/28/778/nor/§2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Avgiften blir fastsatt til 5 prosent av hele salgssummen, og kommer i tillegg til denne.\nOffentlig omsetning av verk som beskrevet i lovens § 1 vil utløse avgiftsplikten, også offentlig omsetning som skjer fra kunstnerens atelier. Avgiftspliktig er også omsetning som ifølge § 1 er likestilt med offentlig omsetning. Det stilles ingen krav til kunstnerisk kvalitet, og verk av profesjonelle kunstnere og amatører er likestilt i forhold til avgiftsplikten. Tilsvarende er det heller ikke noe skille i forhold til om opphavsmannen er levende eller død.\nAvgiften beregnes av hele salgssummen og slik at det ikke gjøres fratrekk for glass, ramme, sokkel, mappe eller innbinding, når dette inngår som en del av verket og/eller prisen for verket. Dette gjelder imidlertid ikke dersom det er den som omsetter eksemplarene som besørger dette, og vedkommende selger det samme grafiske blad med eller uten ramme etter kjøperens ønske.\nSalær, kommisjon o.l. inngår også i beregningsgrunnlaget.\nDersom salget er merverdiavgiftspliktig etter lov 19. juni 1969 nr. 66 om merverdiavgift, skal 5%-avgiften inn i beregningsgrunnlaget for merverdiavgiften, jf. merverdiavgiftlovens § 18 annet ledd nr. 2.\nVed delt betaling av verker, f.eks. avbetalingskjøp eller oppdelt utbetaling ved utsmykkingsoppdrag, beregnes avgiften for hvert beløp som skal inn- eller utbetales.\nFor utsmykkingsoppdrag, bestillingsverk o.l. utgjør kontraktsummen avgiftsgrunnlaget.\nAlle kvitteringer vedrørende salg av kunst skal stemples med 5% ifølge lov 4. november 1948 nr. 1.\nAvgiften skal uoppfordret betales til Bildende Kunstneres Hjelpefond sammen med oppgave over omsetning. Alle som omsetter kunst regelmessig skal også sende inn oppgave for terminer uten omsetning.\nKunstavgiften blir å innbetale til Bildende Kunstneres Hjelpefond ved annenhver termin for innbetaling av merverdiavgift. Avgiften blir å innbetale til fondet ved andre, fjerde og sjette termin."
+   },
+   "hva_er_feil": "Paragrafen viser til merverdiavgiftsloven fra 1969 og dens § 18, som er opphevet. Regelen om at avgifter inngår i beregningsgrunnlaget, står nå i merverdiavgiftsloven fra 2009 § 4-2.",
+   "hvorfor_det_betyr_noe": "Leseren blir sendt til en regel som ikke gjelder lenger, og må selv finne den som gjelder.",
+   "holdes_mot": [
+    {
+     "sted": "§ 22-2",
+     "sitat": "oppheves lov 19. juni 1969 nr. 66 om merverdiavgift",
+     "dokument": "Merverdiavgiftsloven – mval",
+     "tittel": "Lov om merverdiavgift (merverdiavgiftsloven)",
+     "eli": "https://lovdata.no/eli/lov/2009/06/19/58/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2009/06/19/58/nor/§22-2",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "(1) Loven gjelder fra det tidspunktet Kongen bestemmer.\n(2) Fra samme tidspunkt oppheves lov 19. juni 1969 nr. 66 om merverdiavgift.\n(3) Denne loven § 3-3 første ledd annet punktum, § 9-1 tredje ledd og § 9-8 oppheves med virkning fra 1. januar 2011."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "lov 19. juni 1969 nr. 66 om merverdiavgift",
+    "to": "lov 19. juni 2009 nr. 58 om merverdiavgift"
+   },
+   "retting_forklart": "Vis til loven fra 2009. Henvisningen til § 18 senere i setningen må også rettes, trolig til § 4-2 første ledd bokstav a.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-702d254cc4",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 30",
+    "sitat": null,
+    "dokument": "Oreigningslova – orl",
+    "tittel": "Lov om oreigning av fast eigedom (oreigningslova)",
+    "eli": "https://lovdata.no/eli/lov/1959/10/23/3/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1959/10/23/3/nor/§30",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Så framt føresegnene i lova her ikkje med reine ord er avgrensa til å gjelda inngrep i samhøve med § 2, gjeld dei òg, sålangt dei høver og ikkje strider mot serføresegner om tilhøvet, når nokon vil gjera eller det vert gjort oreigningsinngrep med heimel i ei eller fleire av desse lovene:\n– – –\nLov 14 desember 1917 nr. 17 om vasdragsreguleringer\nLov 17. juni 2005 nr. 101 om eigedomsregistrering (matrikkellova)\nLov 17 juli 1925 nr. 11 om Svalbard\nLov 14 juli 1950 nr. 2 om forskjellige tiltak til gjennomføring av oppmerking og overvåking av riksgrensen\nLov 15 desember 1950 nr. 7 om særlige rådgjerder under krig, krigsfare og liknende forhold\nLov 29 juni 1951 nr. 19 om militære rekvisisjoner\n– – –\nLov 17 juli 1953 nr. 9 om sivilforsvaret\nLov 2 desember 1955 nr. 2 om helsemessig beredskap\nLov 14 desember 1956 nr. 7 om forsynings- og beredskapstiltak\nLov 28 juni 1957 nr. 16 om friluftslivet\nLov 16 juni 1961 nr. 12 om ymse beitespørsmål\nLov 8 juni 1962 nr. 4 om tiltak mot dyresjukdommer (husdyrloven)\nVeglov 21 juni 1963 nr. 23\nLov 9 juni 1972 nr. 31 om reinbeiting i henhold til konvensjon av 9 februar 1972 mellom Norge og Sverige om reinbeite\n– – –\nLov 6 juni 1975 nr. 31 om utnytting av rettar og lunnende m.m. i statsallmenningane (fjellova)\n– – –\nLov 9 juni 1978 nr. 50 om kulturminner\nLov 21. juni 2013 nr. 100 om fastsetjing og endring av eigedoms- og rettshøve på fast eigedom m.m. (jordskiftelova)\n– – –\nLov 21 desember 1984 nr. 101 om reindrift i kommunene Meldal, Midtre Gauldal, Oppdal, Rennebu, Rindal, Sunndal og Surnadal\nPlan- og bygningsloven\nLov av 29. juni 1990 nr. 50 om produksjon, omforming, overføring, omsetning og fordeling av energi (energiloven)\nLov 11. juni 1993 nr. 101 om luftfart\nLov 25. mars 1994 nr. 7 om sikring mot naturskader.\nLov 13. desember 2024 nr. 76 om elektronisk kommunikasjon § 10-1\nLov 24. november 2000 nr. 82 om vassdrag og grunnvann (vannressursloven)\nLov 4. juli 2003 nr. 83 om elektronisk kommunikasjon § 12-3\nLov 15. juni 2007 nr. 40 om reindrift (reindriftsloven)\nLov 19. juni 2009 nr. 101 om erverv og utvinning av mineralressurser (mineralloven)"
+   },
+   "hva_er_feil": "Nummer 30 viser fortsatt til den gamle ekomloven, som er opphevet. Den nye loven ble ved en feil satt inn i nummer 28, der jordlova sto før.",
+   "hvorfor_det_betyr_noe": "Listen viser til en opphevet lov, og jordlova har falt ut av den. Det har trolig lite å si i praksis, for den nye ekomloven står i nummer 28, og jordlova har i dag ingen egen regel om oreigning.",
+   "holdes_mot": [
+    {
+     "sted": "§ 18-1",
+     "sitat": "oppheves lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon",
+     "dokument": "Ekomloven",
+     "tittel": "Lov om elektronisk kommunikasjon (ekomloven)",
+     "eli": "https://lovdata.no/eli/lov/2024/12/13/76/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2024/12/13/76/nor/§18-1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til ulik tid.\nFra den tid loven trer i kraft, oppheves lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon."
+    }
+   ],
+   "merknad_om_motkilden": "Lovdata skriver i en fotnote: «Ved ein inkurie vart punkt nummer 28 oppdatert med tilvising til ny ekomlov, i staden for nummer 30. Før endringa vart det vist til lov 12. mai 1995 nr. 23 om jord».",
+   "retting": {
+    "from": "Lov 4. juli 2003 nr. 83 om elektronisk kommunikasjon § 12-3",
+    "to": "Lov 13. desember 2024 nr. 76 om elektronisk kommunikasjon § 10-1"
+   },
+   "retting_forklart": "Flytt henvisningen til den nye ekomloven fra nummer 28 til nummer 30, og sett trolig jordlova (lov 12. mai 1995 nr. 23) inn igjen i nummer 28.",
+   "vedtatt_ikke_i_kraft": "Stortinget har vedtatt en ny § 30 (lov 20. desember 2023 nr. 110, endret ved lov 29. november 2024 nr. 73). Den har ikke trådt i kraft. Der står både jordlova og en ny ekomlov, men dato og nummer for ekomloven er ikke fylt ut i den vedtatte teksten."
+  },
+  {
+   "id": "rule-fault-7a5b68529f",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 15",
+    "sitat": null,
+    "dokument": "Yrkesskadeforsikringsloven – yforsl",
+    "tittel": "Lov om yrkesskadeforsikring (yrkesskadeforsikringsloven)",
+    "eli": "https://lovdata.no/eli/lov/1989/06/16/65/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1989/06/16/65/nor/§15",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Arbeidstakerens krav mot forsikringsgiveren etter loven foreldes etter tre år. Fristen begynner å løpe ved utløpet av det kalenderår da arbeidstakeren fikk eller burde skaffet seg nødvendig kunnskap om det forhold som begrunner kravet.\nForeldelsesfristene i forsikringsavtaleloven og foreldelsesloven av 18. mai 1979 nr. 18 § 9 gjelder ikke. For øvrig gjelder reglene i foreldelsesloven så langt de passer.\nKrav som er meldt til selskapet før foreldelsesfristen er utløpt, foreldes tidligst seks måneder etter at arbeidstakeren har fått særskilt skriftlig melding om at foreldelse vil bli påberopt. Lov 16. juni 1989 nr. 69 om forsikringsavtaler § 20-3 gjelder tilsvarende. Meldingen må angi hvordan foreldelse avbrytes. Foreldelsesfristen forlenges ikke etter bestemmelsen her dersom det er gått mer enn 10 år fra kravet ble meldt til selskapet."
+   },
+   "hva_er_feil": "Forsikringsavtaleloven har ikke lenger noen § 20-3 om elektronisk kommunikasjon.",
+   "hvorfor_det_betyr_noe": "Det er uklart om meldingen til arbeidstakeren kan sendes elektronisk.",
+   "holdes_mot": [
+    {
+     "sted": "§ 1-6",
+     "sitat": "kan sendes til eller gjøres tilgjengelige for mottakeren ved bruk av elektronisk kommunikasjon",
+     "dokument": "Forsikringsavtaleloven – fal",
+     "tittel": "Lov om forsikringsavtaler (forsikringsavtaleloven)",
+     "eli": "https://lovdata.no/eli/lov/1989/06/16/69/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1989/06/16/69/nor/§1-6",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Meldinger mv. etter denne loven kan sendes til eller gjøres tilgjengelige for mottakeren ved bruk av elektronisk kommunikasjon dersom dette gjøres på en betryggende måte. Forsikringsforetaket skal ved avtaleinngåelsen eller når elektronisk kommunikasjon benyttes første gang, opplyse mottakeren om at vedkommende kan reservere seg mot denne kommunikasjonsformen og om rettsvirkningene av valget, jf. tredje ledd.\nHar den elektroniske meldingen et innhold som det er avgjørende at mottakeren får kunnskap om, skal foretaket forsikre seg om at mottakeren har fått kunnskap om at meldingen er mottatt.\nNår det etter avtalerettslige regler er tillagt rettsvirkninger at en melding etter denne loven er kommet frem, anses en elektronisk melding til foretaket å være kommet frem fra det tidspunktet meldingen på en betryggende måte er sendt til eller gjort tilgjengelig for foretaket. En elektronisk melding fra foretaket anses for å være kommet frem først når mottakeren har fått kunnskap om at meldingen er mottatt. Har mottakeren samtykket til elektronisk kommunikasjon, anses meldingen likevel for å ha kommet frem når den på avtalt måte er kommet frem til mottakeren.\nStilles det i denne loven krav om at noen skal varsles, skal varselet eller en melding om varselet sendes direkte til mottakeren.\nStilles det i denne loven krav om bruk av skriftlig dokument, skal det brukes papir eller et annet varig medium som gjør mottakeren i stand til å lagre informasjonen dokumentet inneholder, og som gir mulighet til uendret gjengivelse av den lagrede informasjonen for bruk i et tidsrom som er tilstrekkelig for formålet. Med skriftlig menes at det er benyttet skrifttegn.\nKongen kan i forskrift gi nærmere bestemmelser om hva som kan anses for en betryggende måte etter denne paragrafen."
+    }
+   ],
+   "merknad_om_motkilden": "Kapittel 20 i forsikringsavtaleloven ble byttet ut fra 1. juli 2022.",
+   "retting": null,
+   "retting_forklart": "Trolig menes § 1-6 om elektronisk kommunikasjon. Departementet må bekrefte det.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7a780b510d",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 8-4",
+    "sitat": null,
+    "dokument": "Forskrift til sosialtjenesteloven",
+    "tittel": "Forskrift til lov om sosiale tjenester m.v.",
+    "eli": "https://lovdata.no/eli/forskrift/1992/12/04/915/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1992/12/04/915/nor/§8-4",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Når kommunen bestemmer det maksimale vederlag en person skal betale pr. år for tjenester som nevnt i § 8-1 skal betalingen beregnes på grunnlag av husstandens samlede skattbare nettoinntekt før særfradrag. Siste tilgjengelige skatteligning pr. 1. januar i det aktuelle året legges til grunn med mindre inntekten er vesentlig endret. Til inntekten legges også hjelpestønad fra folketrygden til hjelp i huset, mens omsorgslønn som nevnt i § 8-2 nr. 5 skal trekkes fra inntektsgrunnlaget.\nDersom husstandens samlede skattbare nettoinntekt før særfradrag er under 2 G, skal samlet vederlag for tjenester som nevnt i § 8-1 ikke overstige et utgiftstak på kroner 165 pr. måned.\nTil husstanden regnes bare ektefeller/samboere og i tillegg barn under 18 år, dersom hjelpen ytes på grunnlag av barnets omsorgs- eller pleiebehov.\nHvis et av husstandens medlemmer betaler vederlag for langtidsopphold etter § 3 jf. § 6 i forskriften 26. april 1995 nr. 392 om vederlag for opphold i institusjon m.v. – eller mottar avkortede trygdeytelser på grunn av opphold utenfor hjemmet, regnes vedkommende ikke som medlem av husstanden etter bestemmelsen i annet ledd.\nDepartementet gir veiledende retningslinjer for beregningen av vederlag for tjenester som nevnt i § 8-1.\nFor adgangen til å beregne vederlag for annen praktisk bistand enn den som er nevnt i § 8-1 gjelder § 8-3 annet til og med femte ledd tilsvarende."
+   },
+   "hva_er_feil": "Forskriften viser til reglene om betaling for langtidsopphold i en forskrift fra 1995. Den er opphevet.",
+   "hvorfor_det_betyr_noe": "Kommunen finner ikke regelen som avgjør hvem som skal regnes med i husstanden.",
+   "holdes_mot": [
+    {
+     "sted": "§ 14",
+     "sitat": "Fra samme tid oppheves forskrift 26. april 1995 nr. 392 om vederlag for opphold i institusjon m.v.",
+     "dokument": "Forskrift om egenandel for helse- og omsorgstjenester",
+     "tittel": "Forskrift om egenandel for kommunale helse- og omsorgstjenester",
+     "eli": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/§14",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Denne forskriften trer i kraft 1. januar 2012. Fra samme tid oppheves forskrift 26. april 1995 nr. 392 om vederlag for opphold i institusjon m.v."
+    }
+   ],
+   "merknad_om_motkilden": "Forskrift 26. april 1995 nr. 392 ble opphevet 1. januar 2012 ved forskrift 16. desember 2011 nr. 1349.",
+   "retting": {
+    "from": "forskriften 26. april 1995 nr. 392 om vederlag for opphold i institusjon m.v.",
+    "to": "forskrift 16. desember 2011 nr. 1349 om egenandel for kommunale helse- og omsorgstjenester"
+   },
+   "retting_forklart": "Trolig menes nå § 3 og § 6 i egenandelsforskriften fra 2011. Departementet bør også vurdere om hele § 8-4 skal oppheves, siden egenandelsforskriften § 10 har samme regel.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7f89baede3",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 8-16-11",
+    "sitat": null,
+    "dokument": "FSFIN Forskrift til skatteloven",
+    "tittel": "Forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
+    "eli": "https://lovdata.no/eli/forskrift/1999/11/19/1158/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1999/11/19/1158/nor/§8-16-11",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Skattyter kan kreve reduksjon i tonnasjeskatt for skip eller hjelpefartøy etter bestemmelsene i § 8-16 del B for den del av inntektsåret det foreligger miljødeklarasjon for fartøyet.\n(2) Første ledd gjelder tilsvarende inntil 2 måneder etter at fartøyet har skiftet reder, jf. forskrift av 28. november 2000 nr. 1194 om miljødeklarasjon i forbindelse med miljødifferensiering for skip og flyttbare innretninger § 6 tredje ledd nr. 1, dersom ny miljødeklarasjon etableres for fartøyet innen utløpet av nevnte periode.\n(3) Krav om reduksjon i tonnasjeskatt etter første og annet ledd må fremmes ved levering av skattemeldingen for det enkelte inntektsår.\n(4) Skattyter som fremmer krav etter denne bestemmelse anses overfor skattemyndighetene selv å ha gitt opplysningene i miljødeklarasjonen for fartøyet."
+   },
+   "hva_er_feil": "§ 6 tredje ledd i forskriften om miljødeklarasjon har ikke noe nr. 1 og handler om når deklarasjonen får virkning. Regelen om bytte av rederi står i § 7 tredje ledd bokstav a.",
+   "hvorfor_det_betyr_noe": "Rederiet finner ikke regelen om bytte av rederi på stedet det vises til.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7",
+     "sitat": "Skipet eller den flyttbare innretningen skifter rederi",
+     "dokument": "Forskrift om miljødeklarasjon for skip mv.",
+     "tittel": "Forskrift om miljødeklarasjon i forbindelse med miljødifferensiering for skip og flyttbare innretninger.",
+     "eli": "https://lovdata.no/eli/forskrift/2000/11/28/1194/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2000/11/28/1194/nor/§7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Miljødeklarasjonen anses gyldig etter registrering, og er gyldig i inntil 5 år såfremt grunnlaget for deklarasjonene forblir uendret.\nGrunnlaget for miljødeklarasjonen anses som endret dersom myndighetene endrer kriterier eller forutsetninger for deklarasjonen. Endringer av denne type vil meldes til innehavere av deklarasjonen med en varslingsfrist på 6 måneder til å etablere en ny miljødeklarasjon.\nEn miljødeklarasjon anses som ugyldig uavhengig av ovennevnte dersom:\nSkipet eller den flyttbare innretningen skifter rederi.\nUtstyr, utrustning eller brennstofftyper som er nødvendig eller inngår i grunnlaget for deklarasjonen ikke holdes i foreskrevet stand eller ikke benyttes.\nUtstyr og utrustning som inngår i grunnlaget for deklarasjonen i vesentlig grad forandres, slik at dette påvirker grad av oppfyllelse av kriteriene som inngår i deklarasjonen.\nInnsendt miljødeklarasjon inneholder feilaktig informasjon.\nAnnen vesentlig grunn til ugyldighet foreligger."
+    },
+    {
+     "sted": "§ 6",
+     "sitat": "Miljødeklarasjonen får virkning fra det tidspunkt den er arkivstemplet i Sjøfartsdirektoratet",
+     "dokument": "Forskrift om miljødeklarasjon for skip mv.",
+     "tittel": "Forskrift om miljødeklarasjon i forbindelse med miljødifferensiering for skip og flyttbare innretninger.",
+     "eli": "https://lovdata.no/eli/forskrift/2000/11/28/1194/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2000/11/28/1194/nor/§6",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Ferdig utfylt miljødeklarasjon i to eksemplarer, med nødvendig underlagsdokumentasjon, sendes Sjøfartsdirektoratet for registrering.\nEtter registrering, returneres et eksemplar av miljødeklarasjonen, med bekreftelse på registrering, til rederiet for oppbevaring om bord. Kopi av underlagsdokumentasjonen skal oppbevares om bord.\nMiljødeklarasjonen får virkning fra det tidspunkt den er arkivstemplet i Sjøfartsdirektoratet.\nVed innsending av dokumentasjon til registrering skal de av Sjøfartsdirektoratet til enhver tid godkjente skjemaer benyttes, og underlagsdokumentasjonen skal være i samsvar med krav spesifisert i skjemaet."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "§ 6 tredje ledd nr. 1",
+    "to": "§ 7 tredje ledd bokstav a"
+   },
+   "retting_forklart": "Trolig menes § 7 tredje ledd bokstav a.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-804c4ab2d6",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "punkt 17.9: Er riktige tiltaksklasser foreslått?",
+    "sitat": null,
+    "kilde": "Nasjonale sjekklister for byggesak",
+    "utgiver": "Direktoratet for byggkvalitet",
+    "ansvarlig": "Direktoratet for byggkvalitet",
+    "url": "https://sjekkliste-bygg.ft.dibk.no/checklist/rs/11983",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Andre ledd sier at kommunen kan utsette saken ved forhåndsvarsel om ekspropriasjon, ikke noe om tiltaksklasser.",
+   "hvorfor_det_betyr_noe": "Søkere og saksbehandlere blir sendt til feil sted i reglene når de går gjennom sjekklisten.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21-4",
+     "sitat": "Kommunen kan utsette behandlingen av en søknad om tillatelse i inntil 12 uker dersom eieren har fått forhåndsvarsel om ekspropriasjon",
+     "dokument": "Plan- og bygningsloven – pbl",
+     "tittel": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-4",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Når søknaden er fullstendig, skal kommunen snarest mulig og senest innen den frist som framgår av § 21-7, gi tillatelse dersom tiltaket ikke er i strid med bestemmelser gitt i eller i medhold av denne loven. Kommunen skal i saksbehandlingen legge til grunn tiltakshavers eller det ansvarlige foretakets opplysninger om at tiltaket oppfyller tekniske krav.\nKommunen kan utsette behandlingen av en søknad om tillatelse i inntil 12 uker dersom eieren har fått forhåndsvarsel om ekspropriasjon etter oreigningslova og det omsøkte tiltaket etter kommunens skjønn kan fordyre et eventuelt ekspropriasjonsinngrep. Er det ikke fattet vedtak om ekspropriasjon innen 12 uker, må kommunen behandle søknaden etter tidsfristene som følger av § 21-7.\nKommunen skal påse at de angitte ansvarsområdene dekker tiltaket og er plassert i riktige tiltaksklasser, og avgjøre omfanget av uavhengig kontroll, jf. kapittel 24.\nEtter søkers ønske kan tillatelsen deles opp i rammetillatelse og igangsettingstillatelse. Igangsettingstillatelse kan ikke gis før vilkår i rammetillatelsen er oppfylt, ansvarsrett er tildelt og kontrollomfang er avgjort samt eventuelle tillatelser fra andre myndigheter foreligger, jf. § 21-5 første ledd. Igangsettingstillatelse kan deles opp.\nKommunen skal straks gi skriftlig underretning om vedtaket til søker og til de som har merknader. Ved behandling av delt søknad er det tilstrekkelig at igangsettingstillatelsen kun meddeles søker.\nKommunen kan sette som vilkår for å gi tillatelse at gebyr etter § 33-1 er innbetalt. Videre kan kommunen sette som vilkår at:\ndet blir holdt oppmålingsforretning når det er behov for å klarlegge grensene for den eller de matrikkelenhetene som tiltaket gjelder for\neiendommer som skal nyttes under ett, blir sammenføyd etter matrikkellova\ntiltakshaver varsler kommunen når midlertidige tiltak som nevnt i § 20-4 bokstav c, fjernes.\nKommunen kan i en tillatelse om opprettelse eller endring av eiendom angi i hvilket omfang det ved matrikkelføringen kan gjøres tilpasninger i nye eller endrede grenser ut over eventuelle tilpasninger som følger av mindre avvik fastsatt etter matrikkellova § 33 tredje ledd tredje punktum. Ved søknad om opprettelse av ny festegrunn for bortfeste som kan gjelde i mer enn 10 år, kan kommunen sette som vilkår for tillatelsen at festeretten skal gjelde for et særskilt avgrenset areal, eller at enheten blir opprettet som grunneiendom.\nDepartementet gir i forskrift nærmere bestemmelser om kommunens behandling av søknaden."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "pbl. § 21-4 andre ledd",
+    "to": "pbl. § 21-4 tredje ledd"
+   },
+   "retting_forklart": "Trolig menes pbl. § 21-4 tredje ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-807ab856ee",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 16",
+    "sitat": null,
+    "dokument": "Kontantstøtteloven",
+    "tittel": "Lov om kontantstøtte til småbarnsforeldre (kontantstøtteloven)",
+    "eli": "https://lovdata.no/eli/lov/1998/06/26/41/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1998/06/26/41/nor/§16",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Søkeren plikter å gi de opplysninger og levere de erklæringer og attester som er nødvendige for at Arbeids- og velferdsetaten skal kunne avgjøre om vedkommende har rett til kontantstøtte. Arbeids- og velferdsetaten fører kontroll med de opplysninger søkeren har gitt, jf. barnehageloven § 8."
+   },
+   "hva_er_feil": "Regelen viser til barnehageloven § 8, men den handler om vedtekter. Registeret som brukes til kontroll av kontantstøtte, står i § 10.",
+   "hvorfor_det_betyr_noe": "Leseren finner ikke registeret som kommunen skal føre.",
+   "holdes_mot": [
+    {
+     "sted": "§ 10",
+     "sitat": "register til bruk for Arbeids- og velferdsetaten i forbindelse med kontroll av beregning og utbetaling av kontantstøtte",
+     "dokument": "Barnehageloven – bhl",
+     "tittel": "Lov om barnehager (barnehageloven)",
+     "eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§10",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen er lokal barnehagemyndighet. Kommunen skal gi veiledning om og påse at barnehagene drives i samsvar med bestemmelsene i denne loven med forskrifter, med unntak av bestemmelsene i kapittel V med forskrifter.\nKommunen har plikt til å tilby plass i barnehage til barn under opplæringspliktig alder som er bosatt i kommunen, jf. § 16. Utbyggingsmønster og driftsformer skal tilpasses lokale forhold og behov.\nKommunen har ansvaret for at barnehagetilbudet til samiske barn i samiske distrikt bygger på samisk språk og kultur. I øvrige kommuner skal forholdene legges til rette for at samiske barn kan sikre og utvikle sitt språk og sin kultur.\nHver kommune skal opprette og føre register til bruk for Arbeids- og velferdsetaten i forbindelse med kontroll av beregning og utbetaling av kontantstøtte etter kontantstøtteloven. Registeret kan samkjøres mot Arbeids- og velferdsetatens register over mottakere av kontantstøtte. Departementet gir forskrift om føringen av registeret, hvilke opplysninger registeret skal inneholde, og behandlingen av disse opplysningene.\nKommunen har rett til innsyn i dokumenter og adgang til barnehagelokaler i den utstrekning dette anses nødvendig for å ivareta kommunens oppgaver som barnehagemyndighet."
+    }
+   ],
+   "merknad_om_motkilden": "Lovdata skriver i en fotnote: «Skal vel vise til § 10 etter endring 1 jan 2021».",
+   "retting": {
+    "from": "barnehageloven § 8",
+    "to": "barnehageloven § 10"
+   },
+   "retting_forklart": "Skriv «barnehageloven § 10».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-8301083633",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 7-8",
+    "sitat": null,
+    "dokument": "Aksjeloven – asl",
+    "tittel": "Lov om aksjeselskaper (aksjeloven)",
+    "eli": "https://lovdata.no/eli/lov/1997/06/13/44/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1997/06/13/44/nor/§7-8",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Revisor skal vurdere om det er forhold som gir grunn til å tro at regnskapet ikke er utarbeidet og fastsatt i samsvar med lov og forskrifter. Gjennom den forenklede revisorkontrollen skal revisor bidra til å avdekke misligheter og feil.\n(2) Revisor skal utføre den forenklede revisorkontrollen etter beste skjønn, herunder vurdere risikoen for at det kan foreligge feilinformasjon i årsregnskapet som følge av misligheter og feil. Revisor skal utføre den forenklede revisorkontrollen i samsvar med revisorloven § 1-1 tredje ledd og god revisjonsskikk for slike oppdrag."
+   },
+   "hva_er_feil": "Henvisningen går til tredje ledd i revisorloven § 1-1, men paragrafen har bare to ledd.",
+   "hvorfor_det_betyr_noe": "Revisor finner ikke regelen kontrollen skal følge.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Revisorloven § 1-1 har bare to ledd.",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre hvilken bestemmelse i revisorloven fra 2020 som menes.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-8306eed695",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 28",
+    "sitat": null,
+    "dokument": "Pensjonsordning for arbeidstakere til sjøs – sjømptrl",
+    "tittel": "Lov om pensjonsordning for arbeidstakere til sjøs",
+    "eli": "https://lovdata.no/eli/lov/1948/12/03/7/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1948/12/03/7/nor/§28",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "1. Den som er fylt 67 år før 1. januar 2001, har rett til alderspensjon etter fylte 67 år etter bestemmelsene i denne loven som gjaldt før denne datoen, herunder alderspensjon etter fastlåste pensjonssatser og krigsfartstillegg for fartsmåneder mellom 1. september 1939 og 31. desember 1945. De fastlåste pensjonssatsene for årlig alderspensjon er kr 17,00 for hver fartsmåned som underordnet og kr 29,00 for hver fartsmåned som overordnet. Krigsfartstillegget er årlig 0,87 prosent av grunnbeløpet i folketrygden per 1. januar 2011 for hver fartsmåned som underordnet og 1,22 prosent av grunnbeløpet per 1. januar 2011 for hver fartsmåned som overordnet. Satsene reguleres årlig med virkning fra 1. mai i samsvar med et gjennomsnitt av lønns- og prisvekst. § 5 nr. 3 annet ledd gjelder tilsvarende.\n2. Den som er innvilget eller innvilges alderspensjon etter denne loven og uførepensjon eller arbeidsavklaringspenger fra folketrygden eller avtalefestet pensjon som omfattes av samordningsloven § 1 nr. 1 første ledd bokstav d med virkning fra et tidspunkt før 1. januar 2001, har rett til alderspensjon etter bestemmelsene i denne loven som gjaldt før denne datoen, herunder pensjon etter satser som nevnt i nr. 1. Pensjonen ytes etter de tidligere bestemmelsene også etter at pensjonisten er fylt 67 år.\n3. Ved dødsfall som fant sted før 1. januar 2001, ytes det enkepensjon og overgangsstønad etter fastlåste pensjonssatser etter reglene som gjaldt før denne datoen. Det samme gjelder ved senere dødsfall dersom avdøde ved dødsfallet hadde rett til krigsfartstillegg. De fastlåste pensjonssatsene for årlig enkepensjon er kr 5,00 for hver fartsmåned som underordnet og kr 12,00 for hver fartsmåned som overordnet. Krigsfartstillegget er 60 prosent av tillegget etter nr. 1 tredje ledd.\n4. Alderspensjon, enkepensjon og overgangsstønad som ytes etter nr. 1 – 3 i denne paragrafen, utløses med kapitalverdien, hvis Styret gir nærmere regler om kapitalutløsningen.\nårspensjonen er mindre enn et beløp som svarer til 4 prosent av folketrygdens grunnbeløp og\ndet ikke foretas samordning med personskadepensjon."
+   },
+   "hva_er_feil": "Henvisningen nevner «nr. 1» i samordningsloven § 1, men paragrafen er ikke delt inn i nummer.",
+   "hvorfor_det_betyr_noe": "Bokstav d er lett å finne, så meningen er likevel klar.",
+   "holdes_mot": [
+    {
+     "sted": "§ 1",
+     "sitat": "Offentlig pensjonsordning som yter avtalefestet pensjon før fylte 65 år",
+     "dokument": "Samordningsloven – samordl",
+     "tittel": "Lov om samordning av pensjons- og trygdeytelser (samordningsloven)",
+     "eli": "https://lovdata.no/eli/lov/1957/07/06/26/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1957/07/06/26/nor/§1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Denne lov gjelder samordning av ytelser som en person kan få samtidig fra to eller flere av følgende pensjonsordninger og trygder:\nTjenestepensjonsordning som er fastsatt ved lov eller vedtak av Stortinget, eller som er fastsatt av kommuner og fylkeskommuner for kommunale og fylkeskommunale tillitsmenn, tjenestemenn og arbeidere, herunder pensjonsordning som yter tidsbegrenset avtalefestet pensjon som tas ut mellom 65 og 67 år.\nPersonskadetrygd fastsatt ved lov.\nYtelser fra folketrygden.\nOffentlig pensjonsordning som yter avtalefestet pensjon før fylte 65 år som det kan godskrives pensjonspoeng for etter folketrygdloven § 3-19.\nPensjonsordning som yter avtalefestet pensjon i privat sektor etter AFP-tilskottsloven kapittel 2, jf. kapittel 3.\nKongen kan bestemme at loven helt eller delvis skal gjelde pensjonsordninger for tjenestemenn eller arbeidere i selvstendige statlige eller kommunale foretak og i andre institusjoner av offentlig karakter."
+    }
+   ],
+   "merknad_om_motkilden": "Samordningsloven § 1 har to ledd, og første ledd har bokstav a til e. Innledningen til første ledd ble skrevet om ved lov 12. april 2024 nr. 14. Samme lov endret § 4 i lov om pensjonsordning for arbeidstakere til sjøs, som nå viser til «§ 1 første ledd bokstav d» uten «nr. 1».",
+   "retting": {
+    "from": "§ 1 nr. 1 første ledd bokstav d",
+    "to": "§ 1 første ledd bokstav d"
+   },
+   "retting_forklart": "Ta ut «nr. 1».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-844f68e6fc",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 8",
+    "sitat": null,
+    "dokument": "Forskrift om program mot ruspåvirket kjøring",
+    "tittel": "Forskrift om program mot ruspåvirket kjøring",
+    "eli": "https://lovdata.no/eli/forskrift/2008/10/10/1100/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/10/10/1100/nor/§8",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Kriminalomsorgen skal sørge for at domfelte gjennomfører programmet i løpet av prøvetiden. Gjennomføringen skal skje i samarbeid med myndigheter, institusjoner, organisasjoner mv. som har ansvaret for de enkelte delene av programmet.\nGjennomføringstiden er ti måneder med mindre retten uttrykkelig bestemmer en lengre gjennomføringstid. Gjennomføringstiden løper fra det tidspunktet domfelte møter første gang hos kriminalomsorgen. Straffeprosessloven § 461 gjelder tilsvarende, jf. straffeloven § 53 nr. 3 bokstav e siste punktum. Kriminalomsorgen avgjør når og hvor de ulike delene av programmet skal gjennomføres.\nKriminalomsorgen skal utarbeide en gjennomføringsplan. Planen skal utformes slik at den gir domfelte klarhet og forutsigbarhet om hva som kreves for å gjennomføre programmet.\nKriminalomsorgen kan på forhånd gi fritak for frammøte dersom særlig tungtveiende grunner taler for det. Manglende frammøte skal som hovedregel tas igjen på et senere tidspunkt etter nærmere bestemmelse av kriminalomsorgen.\nHvis domfelte ikke kan møte til gjennomføring av programmet på grunn av sykdom, kreves dette dokumentert med legeerklæring. Det må uttrykkelig fremgå av erklæringen at domfelte ikke er i stand til å møte til gjennomføring av program mot ruspåvirket kjøring. Domfelte må snarest mulig gi beskjed om sitt fravær."
+   },
+   "hva_er_feil": "Henvisningen gjelder den gamle straffeloven fra 1902. I dagens straffelov handler § 53 om bøter.",
+   "hvorfor_det_betyr_noe": "Leseren blir ledet til feil sted.",
+   "holdes_mot": [
+    {
+     "sted": "§ 37",
+     "sitat": "Straffeprosessloven § 461 gjelder tilsvarende for",
+     "dokument": "Straffeloven – strl.",
+     "tittel": "Lov om straff (straffeloven)",
+     "eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor/§37",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Som særvilkår for fullbyrdingsutsettelse kan retten pålegge den domfelte å\noverholde bestemmelser om bosted, oppholdssted, arbeid eller opplæring,\nunngå kontakt med bestemte personer,\ntåle innskrenkninger i rådigheten over inntekt og formue og oppfylle økonomiske forpliktelser, som å betale pliktige underholdsbidrag,\navstå fra å bruke alkohol eller andre berusende eller bedøvende midler og avgi nødvendige rusprøver,\ngjennomgå behandling for å motvirke misbruk av alkohol eller andre berusende eller bedøvende midler, om nødvendig i institusjon,\ngjennomføre narkotikaprogram med domstolskontroll, jf. § 38, eller program mot ruspåvirket kjøring for personer som er dømt for overtredelse av vegtrafikkloven § 31, jf. § 22 første ledd, og som har problem med alkohol eller annet berusende eller bedøvende middel, forutsatt at domfelte har samtykket til å gjennomføre programmene,\ngjennomgå psykiatrisk behandling, om nødvendig i institusjon,\nta opphold i hjem eller institusjon for inntil 1 år,\nmøte til mekling i konfliktrådet og oppfylle eventuelle avtaler som inngås i meklingsmøte, eller gjennomføre oppfølging i konfliktråd med varighet på inntil ett år, forutsatt at saken egner seg for slik behandling og at det foreligger samtykke både fra fornærmede, domfelte og deres eventuelle verger,\nmøte hos rådgivende enhet for russaker etter innkalling, forutsatt at domfellelsen gjelder bruk, erverv, besittelse eller oppbevaring av narkotika til domfeltes egen bruk etter § 231 eller legemiddelloven § 31, jf. § 24 første ledd, eller\noppfylle andre særvilkår som retten finner hensiktsmessig.\nStraffeprosessloven § 461 gjelder tilsvarende for særvilkårene nevnt i bokstav f.\nNår en domfelt som var under 18 år på handlingstidspunktet, skal avgi rusprøve etter bokstav d, gjelder helsepersonelloven § 12 tredje ledd."
+    },
+    {
+     "sted": "§ 53",
+     "sitat": "Bot kan ilegges som eneste straff når dette er bestemt i straffebudet.",
+     "dokument": "Straffeloven – strl.",
+     "tittel": "Lov om straff (straffeloven)",
+     "eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2005/05/20/28/nor/§53",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Bot kan ilegges som eneste straff når dette er bestemt i straffebudet.\nVed utmåling av bot skal det ved siden av slike forhold som i alminnelighet tillegges vekt ved straffutmålingen, legges vekt på lovbryterens inntekt, formue, forsørgelsesbyrde, gjeldsbyrde og andre forhold som påvirker den økonomiske evnen. Ved utmåling av bot overfor et foretak gjelder § 28.\nBoten tilfaller staten når ikke annet er bestemt.\nDersom lovbryteren var under 18 år på handlingstidspunktet, kan retten bestemme at fullbyrdingen av straffen utsettes i en prøvetid (betinget bot). Det samme gjelder når en lovbryter har ervervet, besittet eller oppbevart narkotika til egen bruk etter § 231 eller legemiddelloven § 31, jf. § 24 første ledd. Prøvetiden skal i alminnelighet være to år. Fullbyrdingsutsettelse gis på det grunnvilkår at den domfelte ikke begår en ny straffbar handling i prøvetiden. I tillegg kan retten fastsette særvilkår som nevnt i § 36 og § 37 bokstav a til h og j. Den siktede skal få uttale seg om særvilkår før de fastsettes. § 39 gjelder tilsvarende så langt den passer. Ved forelegg gjelder reglene om betinget bot tilsvarende så langt de passer."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "straffeloven § 53 nr. 3 bokstav e siste punktum",
+    "to": "straffeloven § 37 andre ledd"
+   },
+   "retting_forklart": "Trolig menes straffeloven § 37 andre ledd, der den samme regelen står nå.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-846de3a68a",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "punkt 17.8: Skal det kreves uavhenglig kontroll av flere områder?",
+    "sitat": null,
+    "kilde": "Nasjonale sjekklister for byggesak",
+    "utgiver": "Direktoratet for byggkvalitet",
+    "ansvarlig": "Direktoratet for byggkvalitet",
+    "url": "https://sjekkliste-bygg.ft.dibk.no/checklist/rs/11969",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Andre ledd sier at kommunen kan utsette saken ved forhåndsvarsel om ekspropriasjon, ikke noe om uavhengig kontroll.",
+   "hvorfor_det_betyr_noe": "Søkere og saksbehandlere blir sendt til feil sted i reglene når de går gjennom sjekklisten.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21-4",
+     "sitat": "Kommunen kan utsette behandlingen av en søknad om tillatelse i inntil 12 uker dersom eieren har fått forhåndsvarsel om ekspropriasjon",
+     "dokument": "Plan- og bygningsloven – pbl",
+     "tittel": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§21-4",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Når søknaden er fullstendig, skal kommunen snarest mulig og senest innen den frist som framgår av § 21-7, gi tillatelse dersom tiltaket ikke er i strid med bestemmelser gitt i eller i medhold av denne loven. Kommunen skal i saksbehandlingen legge til grunn tiltakshavers eller det ansvarlige foretakets opplysninger om at tiltaket oppfyller tekniske krav.\nKommunen kan utsette behandlingen av en søknad om tillatelse i inntil 12 uker dersom eieren har fått forhåndsvarsel om ekspropriasjon etter oreigningslova og det omsøkte tiltaket etter kommunens skjønn kan fordyre et eventuelt ekspropriasjonsinngrep. Er det ikke fattet vedtak om ekspropriasjon innen 12 uker, må kommunen behandle søknaden etter tidsfristene som følger av § 21-7.\nKommunen skal påse at de angitte ansvarsområdene dekker tiltaket og er plassert i riktige tiltaksklasser, og avgjøre omfanget av uavhengig kontroll, jf. kapittel 24.\nEtter søkers ønske kan tillatelsen deles opp i rammetillatelse og igangsettingstillatelse. Igangsettingstillatelse kan ikke gis før vilkår i rammetillatelsen er oppfylt, ansvarsrett er tildelt og kontrollomfang er avgjort samt eventuelle tillatelser fra andre myndigheter foreligger, jf. § 21-5 første ledd. Igangsettingstillatelse kan deles opp.\nKommunen skal straks gi skriftlig underretning om vedtaket til søker og til de som har merknader. Ved behandling av delt søknad er det tilstrekkelig at igangsettingstillatelsen kun meddeles søker.\nKommunen kan sette som vilkår for å gi tillatelse at gebyr etter § 33-1 er innbetalt. Videre kan kommunen sette som vilkår at:\ndet blir holdt oppmålingsforretning når det er behov for å klarlegge grensene for den eller de matrikkelenhetene som tiltaket gjelder for\neiendommer som skal nyttes under ett, blir sammenføyd etter matrikkellova\ntiltakshaver varsler kommunen når midlertidige tiltak som nevnt i § 20-4 bokstav c, fjernes.\nKommunen kan i en tillatelse om opprettelse eller endring av eiendom angi i hvilket omfang det ved matrikkelføringen kan gjøres tilpasninger i nye eller endrede grenser ut over eventuelle tilpasninger som følger av mindre avvik fastsatt etter matrikkellova § 33 tredje ledd tredje punktum. Ved søknad om opprettelse av ny festegrunn for bortfeste som kan gjelde i mer enn 10 år, kan kommunen sette som vilkår for tillatelsen at festeretten skal gjelde for et særskilt avgrenset areal, eller at enheten blir opprettet som grunneiendom.\nDepartementet gir i forskrift nærmere bestemmelser om kommunens behandling av søknaden."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "pbl. § 21-4 andre ledd.",
+    "to": "pbl. § 21-4 tredje ledd"
+   },
+   "retting_forklart": "Trolig menes pbl. § 21-4 tredje ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-8cd71b1ea5",
+   "type": "henvisning",
+   "funnsted": {
+    "sted": "§ 47",
+    "sitat": null,
+    "dokument": "Strålevernforskriften",
+    "tittel": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§47",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "I virksomheter som bruker stråling som beskrevet i bokstavene a til l nedenfor, skal det inngå helsepersonell med medisinsk kompetanse som har strålevernkompetanse til blant annet å kunne vurdere berettigelse og optimalisering.\nVed bruk av røntgen og MR som er godkjenningspliktig etter § 9 annet ledd bokstav g og § 9 tredje ledd bokstav s; legespesialist innen radiologi eller tannlegespesialist innen kjeve- og ansiktsradiologi. Innen spesifikke disipliner, herunder hjertesykdommer og lungesykdommer; legespesialist innen sin fagdisiplin. Ved bruk av røntgen i kiropraktorvirksomhet; kiropraktor.\nVed nukleærmedisinske undersøkelser; legespesialist innen nukleærmedisin, ved flermodalitetsundersøkelser; også legespesialist innen radiologi.\nVed høy- og mellomenergetisk strålebehandling; legespesialist innen onkologi.\nVed hudbehandling med rørspenning inntil 15 kV røntgenstråling; legespesialist innen hud- og veneriske sykdommer.\nVed nukleærmedisinske behandlinger; legespesialist innen onkologi eller nukleærmedisin.\nVed intraoral tannrøntgen; tannlege eller tannpleier, ved ekstraoral tannrøntgen uten CT-funksjon; tannlege.\nVed annen røntgendiagnostikk uten godkjenning; lege.\nVed medisinsk behandling med laser klasse 4 eller IPL; lege.\nVed medisinsk behandling med laser klasse 3B eller andre sterke ikke-ioniserende strålekilder; lege, kiropraktor eller fysioterapeut.\nVed medisinsk behandling i munnhule med optiske strålekilder; lege, tannlege eller tannpleier.\nVed behandling av øyne med laser; legespesialist innen øyesykdommer.\nVed lysbehandling av gulsott hos nyfødte; legespesialist innen barnesykdommer.\nAntall helsepersonell med medisinsk kompetanse skal være tilpasset virksomhetens omfang og størrelse.\nInnen hvert bruksområde (bokstavene a–l) skal virksomheten utpeke en medisinsk faglig ansvarlig."
+   },
+   "hva_er_feil": "Bruk av røntgen står i § 9 første ledd bokstav g, og bokstav s står i annet ledd. Begge henvisningene peker ett ledd for langt ned.",
+   "hvorfor_det_betyr_noe": "Leseren blir ledet til feil sted.",
+   "holdes_mot": [
+    {
+     "sted": "§ 9",
+     "sitat": "Anskaffelse og bruk av røntgenapparatur innen helsetjenesten",
+     "dokument": "Strålevernforskriften",
+     "tittel": "Forskrift om strålevern og bruk av stråling (strålevernforskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/12/16/1659/nor/§9",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Virksomheter som skal utøve følgende aktiviteter som medfører ioniserende stråling, skal ha godkjenning av Direktoratet for strålevern og atomsikkerhet:\nAnskaffelse, bruk og vedlikehold av industrielt radiografiutstyr.\nAnskaffelse og bruk av strålekilder til bestråling av dyr, øvrig biota, materialer, produkter mv. for behandling, sterilisering, herding eller andre formål. Dette gjelder ikke for lukkede røntgenanlegg som tilfredsstiller kravene i § 24 tredje ledd.\nAnskaffelse og bruk av kapslede radioaktive strålekilder ved loggevirksomhet eller akseleratorer til kartlegging av strukturer rundt borehull.\nOmfattende, ikke-medisinsk forskningsmessig strålebruk.\nAnskaffelse og administrasjon av radioaktivt legemiddel eller stoff i forbindelse med medisinsk og veterinærmedisinsk diagnostikk og behandling.\nAnskaffelse og bruk av utstyr for strålebehandling av mennesker.\nAnskaffelse og bruk av røntgenapparatur innen helsetjenesten, for blant annet vanlig røntgenfotografering og gjennomlysning, angiografi- og intervensjonsvirksomhet, dataassistert snittavbildning (CT) og mammografi. Anskaffelse og bruk av enkel røntgenapparatur som gir lave doser er unntatt godkjenningsplikt.\nAnskaffelse og ikke-medisinsk bruk av akseleratorer, unntatt elektronmikroskop.\nTilvirkning og innførsel av radioaktive legemidler.\nTilsetting av radioaktive stoffer i produkter og salg av slike produkter. Salg av forbrukerartikler nevnt i § 2 femte ledd er unntatt fra krav om godkjenning.\nTilvirkning av radioaktive strålekilder.\nAnskaffelse og bruk av åpne radioaktive strålekilder til sporundersøkelser utenfor laboratorium.\nAnskaffelse og bruk av kapslede radioaktive strålekilder med aktiviteter større enn 2 x 106 ganger unntaksgrensene i forskriftens vedlegg.\nAnskaffelse og bruk av åpne radioaktive strålekilder som krever type A isotoplaboratorium, jf. § 27.\nAnskaffelse og bruk av ioniserende strålekilder til kontroll av personer og bruk av radiologisk utstyr for ikke-medisinsk formål.\nImport og eksport av sterke radioaktive strålekilder.\nUtvinning av radioaktive stoffer i forbindelse med bergverksdrift.\nOmsetning og utleie av strålekilder. Krav om godkjenning gjelder likevel ikke strålekilder og bruksområder som nevnt i § 2 femte og sjette ledd.\nVirksomheter som skal utføre følgende aktiviteter som medfører ikke-ioniserende stråling, skal ha godkjenning av Direktoratet for strålevern og atomsikkerhet:\nAnskaffelse og bruk av magnetisk resonansavbildning (MR) for medisinsk formål.\nImport eller produksjon av solarier for kosmetisk formål.\nFor søknader om godkjenning etter § 9 og § 10 skal saksbehandlingsfrist som nevnt i lov 19. juni 2009 nr. 103 om tjenestevirksomhet § 11 første ledd første punktum, være 30 dager. Tjenesteloven § 11 annet ledd om at tillatelse anses gitt når saksbehandlingsfristen er utløpt, gjelder ikke for godkjenning eller andre tillatelser etter forskriften her jf. lov 12. mai 2000 nr. 36 om strålevern § 6a."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "§ 9 annet ledd bokstav g og § 9 tredje ledd bokstav s",
+    "to": "§ 9 første ledd bokstav g og § 9 annet ledd bokstav s"
+   },
+   "retting_forklart": "Trolig menes § 9 første ledd bokstav g og annet ledd bokstav s.",
+   "vedtatt_ikke_i_kraft": null
+  }
+ ]
+}

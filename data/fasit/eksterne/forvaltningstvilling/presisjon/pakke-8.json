@@ -1,0 +1,1115 @@
+{
+ "pakke": 8,
+ "funn": [
+  {
+   "id": "rule-fault-f7d90cb097",
+   "type": "tall",
+   "funnsted": {
+    "sted": "§ 20",
+    "sitat": null,
+    "dokument": "Forskrift om medisinsk utstyr",
+    "tittel": "Forskrift om medisinsk utstyr",
+    "eli": "https://lovdata.no/eli/forskrift/2021/05/09/1476/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2021/05/09/1476/nor/§20",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Enhver henvisning til direktiv 90/385/EF (AIMDD) og direktiv 93/42/EF (MDD) i forordning (EU) 2017/745 (MDR) artikkel 120, 122 og 123 skal forstås som en henvisning til forskrift 15. desember 2005 nr. 1690 om medisinsk utstyr (slik den lød før 26. mai 2021).\nEnhver henvisning til direktiv 98/97/EF (IVDD) i forordning (EU) 2017/746 artikkel (EU) 2017/746 (IVDR) artikkel 110, 112 og 113 skal forstås som en henvisning til forskrift 15. desember 2005 nr. 1690 om medisinsk utstyr (slik den lød før 26. mai 2021)."
+   },
+   "hva_er_feil": "Nummeret på EU-direktivet er skrevet feil: 98/97 i stedet for 98/79. § 21 i samme forskrift har riktig nummer.",
+   "hvorfor_det_betyr_noe": "Det er trolig en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [
+    {
+     "sted": "§ 21",
+     "sitat": "direktiv 98/79/EF (IVDD)",
+     "dokument": "Forskrift om medisinsk utstyr",
+     "tittel": "Forskrift om medisinsk utstyr",
+     "eli": "https://lovdata.no/eli/forskrift/2021/05/09/1476/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2021/05/09/1476/nor/§21",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Unntak fra samsvarsvurdering gitt av Direktoratet for medisinske produkter i samsvar med forskrift 15. desember 2005 nr. 1690 om medisinsk utstyr jf. artikkel 9 nr. 9 i direktiv 90/385/EF (AIMDD), artikkel 11 nr. 13 i direktiv 93/42/EF (MDD) eller artikkel 9 nr. 12 i direktiv 98/79/EF (IVDD) skal være gyldige til tidspunkt angitt i unntaket."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "98/97/EF",
+    "to": "98/79/EF"
+   },
+   "retting_forklart": "Skriv «98/79/EF».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-05c2e32352",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "7.3.2 Tillatelse ved særlig behov, § 6",
+    "sitat": null,
+    "kilde": "Rundskriv T-1/96: Om lov om motorferdsel i utmark og vassdrag av 10. juni 1977 nr. 82",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/#:~:text=Myndigheten%20kan%20ikke%20delegeres%20til%20kommunal%20tjenestemann",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at myndigheten etter § 6 ikke kan delegeres til en ansatt i kommunen. Forskriften legger nå myndigheten til «kommunen» og har ikke noe slikt forbud.",
+   "hvorfor_det_betyr_noe": "Kommunen kan bruke politisk behandling på saker den kan delegere.",
+   "holdes_mot": [
+    {
+     "sted": "§ 6",
+     "sitat": "I unntakstilfelle kan kommunen etter skriftlig søknad gi tillatelse til kjøring utover",
+     "dokument": "Forskrift for bruk av motorkjøretøyer i utmark etc.",
+     "tittel": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
+     "eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§6",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "I unntakstilfelle kan kommunen etter skriftlig søknad gi tillatelse til kjøring utover § 2–§ 5, dersom søkeren påviser et særlig behov som ikke knytter seg til turkjøring, og som ikke kan dekkes på annen måte. Før eventuell tillatelse gis, skal transportbehovet vurderes mot mulige skader og ulemper i forhold til et mål om å redusere motorferdselen til et minimum."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Ta ut setningen.",
+   "vedtatt_ikke_i_kraft": "Stortinget har vedtatt en ny motorferdsellov (19. juni 2026 nr. 53). Den er ikke i kraft ennå, og rundskrivet er ikke sammenlignet med den."
+  },
+  {
+   "id": "rule-fault-08119adc3f",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "9.1 Saksbehandling, side 58 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv M-1/2021: Konsesjon, priskontroll og boplikt",
+    "utgiver": "Landbruks- og matdepartementet",
+    "ansvarlig": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf#page=58",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at kommunen bør gi informasjon om prisnivået. Loven gir nå eieren rett til å kreve en bindende forhåndsuttalelse om prisen. Rundskrivet nevner retten i punkt 5.2.11, men sier at den ikke er innarbeidet ennå.",
+   "hvorfor_det_betyr_noe": "Eieren kan få en uforpliktende orientering i stedet for svaret loven gir rett til.",
+   "holdes_mot": [
+    {
+     "sted": "§ 9 a",
+     "sitat": "kan kreve en bindende forhåndsuttalelse fra konsesjonsmyndigheten om hvor høy pris som kan godtas",
+     "dokument": "Konsesjonsloven – konsl",
+     "tittel": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+     "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor/§9a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Ved avgjørelse av en søknad om konsesjon på erverv av eiendom som skal nyttes til landbruksformål, skal det, i tillegg til momentene som er nevnt i § 9, legges særlig vekt på om den avtalte prisen tilgodeser en samfunnsmessig forsvarlig prisutvikling. For bebygd eiendom gjelder første punktum bare dersom eiendommen har mer enn 35 dekar fulldyrka og overflatedyrka jord, eller dersom den består av mer enn 500 dekar produktiv skog.\nEieren av en eiendom som er omfattet av priskontroll etter første ledd, kan kreve en bindende forhåndsuttalelse fra konsesjonsmyndigheten om hvor høy pris som kan godtas.\nDepartementet kan gi forskrift om at prisvurderingen etter første ledd skal unnlates ved erverv av bebygd eiendom med et brukbart bolighus, dersom den avtalte prisen ikke overstiger en fastsatt beløpsgrense."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Beskriv retten til bindende forhåndsuttalelse etter § 9 a andre ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-0a65b554a1",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "10.1 Generelt om kommunen og statsforvalterens kontroll- og oppfølgingsoppgaver, side 61 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv M-1/2021: Konsesjon, priskontroll og boplikt",
+    "utgiver": "Landbruks- og matdepartementet",
+    "ansvarlig": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf#page=61",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet lar det komme an på kontrakten hvem som har risikoen når konsesjon blir avslått. Etter § 15 a kan avtalen ikke gjøres gjeldende når avslaget skyldes for høy pris eller eierformen.",
+   "hvorfor_det_betyr_noe": "Kommunen kan følge opp et salg som ikke lenger gjelder.",
+   "holdes_mot": [
+    {
+     "sted": "§ 15 a",
+     "sitat": "kan avtalen om overdragelse ikke gjøres gjeldende mellom partene eller overfor offentlige myndigheter",
+     "dokument": "Konsesjonsloven – konsl",
+     "tittel": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+     "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor/§15a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Er en søknad om konsesjon avslått, og avslaget helt eller delvis er begrunnet i at den avtalte prisen er for høy, kan avtalen om overdragelse ikke gjøres gjeldende mellom partene eller overfor offentlige myndigheter. Det samme gjelder når erververen er et selvstendig rettssubjekt som nevnt i § 9 tredje ledd første punktum, og avslaget helt eller delvis er begrunnet i eierformen."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Ta med regelen i § 15 a om konsesjonsrisiko.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-0ccfa6e16c",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "7.6.1 Kommunens saksbehandling",
+    "sitat": null,
+    "kilde": "Rundskriv T-1/96: Om lov om motorferdsel i utmark og vassdrag av 10. juni 1977 nr. 82",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/#:~:text=Kommunens%20endelige%20forslag%20skal%20begrunnes%20og%20sendes",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at kommunen skal sende forslag om snøscooterløyper til fylkesmannen, som fastsetter dem. Nå fastsetter kommunen løypene selv, i forskrift, etter § 4 a.",
+   "hvorfor_det_betyr_noe": "Saksgangen i rundskrivet finnes ikke lenger. Hele kapittel 7.6.1 bygger på den gamle ordningen.",
+   "holdes_mot": [
+    {
+     "sted": "§ 4 a",
+     "sitat": "Kommunen kan fastsette snøscooterløyper for kjøring med snøscooter på vinterføre.",
+     "dokument": "Forskrift for bruk av motorkjøretøyer i utmark etc.",
+     "tittel": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
+     "eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§4a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Snøscooter kan brukes på vinterføre i løyper fastsatt i medhold av bestemmelsen her, innenfor de rammer som følger av kommunens forskrift etter annet ledd.\nKommunen kan fastsette snøscooterløyper for kjøring med snøscooter på vinterføre. Løypene skal fastsettes i eget kart. Løypene skal vises i kartet til kommuneplanens arealdel. Kommunen skal i forskrift gi bestemmelser om bruken av løypene, herunder om kjørefart og kjøretider. Det kan i bestemmelsene fastsettes krav om brukerbetaling til dekning av kostnader for drift av løypene. I Finnmark og i Nord-Troms (kommunene Kvænangen, Kåfjord, Lyngen, Nordreisa, Skjervøy og Storfjord) kan kommunen i bestemmelsene tillate kjøring ut av løypa på islagt vann for å raste. Kommunen skal sørge for merking av og informasjon om løypene. Motorferdsel i snøscooterløypene er ikke tillatt etter 5. mai. I sentrale områder for kalving og flytting av rein skal løypene være stengt om våren etter 25. april. § 8 unntatt første ledd første punktum gjelder tilsvarende.\nForvaltningsloven kapittel VII gjelder for kommunens utarbeidelse og vedtakelse av løypekart og bestemmelser om snøscooterløyper med de særregler som følger av paragrafen her. Forslaget til snøscooterløyper med bestemmelser om bruk skal sendes på høring som beskrevet i plan- og bygningsloven § 11-14. Av kommunens vedtak skal det fremgå hvordan innkomne uttalelser til forslaget og konsekvensene av snøscooterløypene med bestemmelser har vært vurdert, og hvilken betydning disse er tillagt, samt kommunens vurdering etter femte ledd. Kommunens vedtak skal kunngjøres etter reglene i plan- og bygningsloven § 12-12 fjerde og femte ledd.\nLøypene skal ikke legges i verneområder, foreslåtte verneområder eller nasjonale villreinområder. Løypene skal ikke være til vesentlig skade eller ulempe for reindriften eller kreve terrenginngrep.\nVed fastsetting av løypene skal kommunen ta særskilt hensyn til støy og andre ulemper for friluftslivet. Kommunen skal også ta hensyn til naturmangfold, bolig- og hytteområder, landskap, kulturminner og kulturmiljø og sikkerheten for de som kjører og andre.\nFør kommunen sender forslaget til løyper på høring skal den utrede virkningen løypene vil ha for friluftsliv og naturmangfold i influensområdet, samt kartlegge og verdsette friluftslivsområdene der løypene planlegges og vurdere betydningen av disse områdene opp mot øvrige friluftslivsområder i kommunen.\nKommunen kan ikke treffe vedtak om snøscooterløype over en eiendom før grunneier har samtykket.\nKommunens vedtak om snøscooterløyper kan påklages til statsforvalteren. Forvaltningsloven kapittel VI gjelder, likevel slik at vedtaket bare kan påklages av grunneiere og rettighetshavere til eiendommer i løypenes influensområde, Sametinget og berørte reinbeitedistrikt, organisasjoner hvis interesser blir berørt av snøscooterløypene, nabokommuner og berørte statlige og regionale organer.\nKommunen skal rapportere inn data om vedtatte snøscooterløyper etter denne bestemmelsen, til Miljødirektoratets nasjonale database for snøscooterløyper. Miljødirektoratet kan fastsette bestemmelser om innrapporteringen."
+    },
+    {
+     "sted": "§ 4 a",
+     "sitat": "Departementet kan gi kommunen myndighet til å gi forskrift om fastsetting av løyper for kjøring med snøscooter på vinterføre.",
+     "dokument": "Motorferdselloven",
+     "tittel": "Lov om motorferdsel i utmark og vassdrag (motorferdselloven)",
+     "eli": "https://lovdata.no/eli/lov/1977/06/10/82/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1977/06/10/82/nor/§4a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Motorkjøretøyer kan i utmark og på islagte vassdrag bare brukes i samsvar med forskrift gitt av departementet.\nDepartementet kan gi kommunen myndighet til å gi forskrift om fastsetting av løyper for kjøring med snøscooter på vinterføre. I Finnmark og Nord-Troms (kommunene Kvænangen, Kåfjord, Lyngen, Nordreisa, Skjervøy og Storfjord) omfatter myndigheten også adgang til i forskrift å tillate kjøring ut av løypa på islagt vann for å raste.\nDepartementet kan i inntil seks kommuner gi kommunen myndighet til å gi forskrift om fastsetting av løyper for persontransport med beltekjøretøy på vinterføre til utgangspunkter for alpin skikjøring (catskiing) som et forsøk på inntil seks år. Forsøket kan ikke forlenges. Løypene skal ta utgangspunkt i eksisterende alpinanlegg.\nLøyper som fastsettes etter annet og tredje ledd, skal ikke legges i verneområder, foreslåtte verneområder eller nasjonale villreinområder. Løypene skal ikke være til vesentlig skade eller ulempe for reindriften eller kreve terrenginngrep. Ved fastsetting av løypene skal kommunen ta særskilt hensyn til støy og andre ulemper for friluftslivet. Kommunen skal også ta hensyn til naturmangfold, bolig- og hytteområder, landskap, kulturminner og kulturmiljø og sikkerheten for dem som kjører og andre. Før fastsetting av løypene skal kommunen utrede virkningen løypene vil ha for friluftsliv og naturmangfold i influensområdet, samt kartlegge og verdsette friluftslivsområdene der løypene planlegges, og vurdere disse områdene opp mot øvrige friluftslivsområder i kommunen.\nDepartementet kan i forskrift gi nærmere regler om løypene og kommunens saksbehandling, herunder regler om klage på kommunens vedtak om fastsetting av løyper etter andre, tredje og fjerde ledd."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Skriv om kapittel 7.6.1 etter motorferdselloven § 4 a og forskriften § 4 a, eller trekk kapitlet tilbake.",
+   "vedtatt_ikke_i_kraft": "Stortinget har vedtatt en ny motorferdsellov (lov 19. juni 2026 nr. 53). Den er ikke i kraft ennå, og vi har ikke funnet noen dato. Da oppheves loven fra 1977, også § 4 a. Etter den nye loven kan kommunen fastsette snøskuterløyper i en arealplan eller i forskrift etter § 26. Rundskrivet er fortsatt feil, men det må da rettes etter den nye loven."
+  },
+  {
+   "id": "rule-fault-156d34fecc",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "2.2 Arbeidsgiver, side 12 i PDF-en",
+    "sitat": null,
+    "kilde": "Opplæringshåndbok brukerstyrt personlig assistanse BPA (IS-2313)",
+    "utgiver": "Helsedirektoratet",
+    "ansvarlig": "Helsedirektoratet",
+    "url": "https://www.helsedirektoratet.no/brosjyrer/opplaeringshandbok-brukerstyrt-personlig-assistanse-bpa/Oppl%C3%A6ringsh%C3%A5ndbok%20brukerstyrt%20personlig%20assistanse%20BPA.pdf#page=12",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Håndboken fra 2015 sier at det ikke går an å klage på hvem som skal være arbeidsgiver. Direktoratets nyere rundskriv til § 2-1 d nevner valget av arbeidsgiver som et spørsmål statsforvalteren tar stilling til i klagesaker, med stor vekt på kommunens selvstyre.",
+   "hvorfor_det_betyr_noe": "En bruker som er uenig i valget av arbeidsgiver, kan la være å klage. En kommune kan avvise en klage som skulle vært sendt til statsforvalteren.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7-7",
+     "sitat": "For øvrige kommunale vedtak skal klageinstansen legge stor vekt på hensynet til det kommunale selvstyre ved prøving av det frie skjønn",
+     "dokument": "Pasient- og brukerrettighetsloven – pbrl",
+     "tittel": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+     "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Forvaltningslovens regler om behandling av klager over enkeltvedtak gjelder så langt de passer, med de særlige bestemmelser som er gitt i dette kapitlet. Statsforvalteren skal ved prøving av kommunale vedtak om helsetjenester legge vekt på hensynet til det kommunale selvstyret ved prøving av det frie skjønn. For øvrige kommunale vedtak skal klageinstansen legge stor vekt på hensynet til det kommunale selvstyre ved prøving av det frie skjønn, jf. forvaltningsloven § 34 andre ledd tredje punktum."
+    }
+   ],
+   "merknad_om_motkilden": "Rundskrivet til pasient- og brukerrettighetsloven § 2-1 d, sist endret 29. mai 2024, sier: «For spørsmål som hører inn under kommunens frie skjønn, som for eksempel hvem som skal være arbeidsgiver og hvordan utgiftsdekningen skal organiseres, skal statsforvalteren i disse sakene legge stor vekt på hensynet til det kommunale selvstyret».",
+   "retting": null,
+   "retting_forklart": "Helsedirektoratet må avgjøre hva som gjelder, og skrive det samme begge steder.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-225df8f950",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "Ikke krav om eget samtykke for å behandle personopplysninger",
+    "sitat": null,
+    "kilde": "Behandling av personopplysninger i saker om individuelt tilrettelagt opplæring",
+    "utgiver": "Utdanningsdirektoratet",
+    "ansvarlig": "Utdanningsdirektoratet",
+    "url": "https://www.udir.no/regelverk-og-tilsyn/personvern-for-barnehage-og-skole/behandling-av-personopplysninger-i-spesialundervisningsaker/",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Siden sier at foreldrene skal samtykke. Etter loven er det eleven selv som samtykker når eleven har fylt 15 år.",
+   "hvorfor_det_betyr_noe": "Skolen kan spørre foreldrene når det er eleven som skal svare. Da mangler samtykket fra den som har rett til å gi det.",
+   "holdes_mot": [
+    {
+     "sted": "§ 24-5",
+     "sitat": "Dei som har fylt 15 år, tar sjølve stilling til spørsmål knytte til opplæringa, mellom anna samtykke til individuelt tilrettelagd opplæring",
+     "dokument": "Opplæringslova",
+     "tittel": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§24-5",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Dei som har fylt 15 år, tar sjølve stilling til spørsmål knytte til opplæringa, mellom anna samtykke til individuelt tilrettelagd opplæring, melding om fritak frå aktivitetar i opplæringa på grunn av livssyn og søknad om inntak til den vidaregåande opplæringa."
+    },
+    {
+     "sted": "§ 11-7",
+     "sitat": "Eleven eller foreldra må samtykkje før kommunen eller fylkeskommunen gjer ei sakkunnig vurdering",
+     "dokument": "Opplæringslova",
+     "tittel": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§11-7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Før kommunen eller fylkeskommunen avgjer om ein elev har krav på individuelt tilrettelagd opplæring, skal dei hente inn ei sakkunnig vurdering frå den pedagogisk-psykologiske tenesta. Den pedagogisk-psykologiske tenesta skal ta stilling til om eleven treng individuelt tilrettelagd opplæring. Dersom eleven også treng personleg assistanse eller fysisk tilrettelegging etter §§ 11-4 og 11-5, skal den sakkunnige vurderinga gi ei heilskapleg vurdering av kva for tilrettelegging eleven treng.\nKommunen og fylkeskommunen kan berre fråvike den sakkunnige vurderinga dersom dei kjem til at eleven kan få tilfredsstillande utbytte av opplæringa på ein annan måte. Ei slik avgjerd skal vere grunngitt i vedtaket. I vedtak om individuelt tilrettelagd opplæring kan det gjerast unntak frå reglane om innhaldet i og organiseringa av opplæringa.\nEleven eller foreldra må samtykkje før kommunen eller fylkeskommunen gjer ei sakkunnig vurdering, og før dei gjer vedtak om individuelt tilrettelagd opplæring. Eit tilbod om individuelt tilrettelagd opplæring skal utarbeidast i samråd med eleven og foreldra, og det skal leggjast stor vekt på kva eleven og foreldra meiner."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "foreldrene skal gi samtykke",
+    "to": "foreldrene, eller eleven selv når eleven har fylt 15 år, skal gi samtykke"
+   },
+   "retting_forklart": "Ta med at elever som har fylt 15 år, samtykker selv.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-307ecb3459",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "6.8.2.2.2 Reduksjon på grunn av andre offentlige ytelser",
+    "sitat": null,
+    "kilde": "Veileder til integreringsloven, kapittel 6 Introduksjonsprogram",
+    "utgiver": "Integrerings- og mangfoldsdirektoratet",
+    "ansvarlig": "Integrerings- og mangfoldsdirektoratet",
+    "url": "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/6.-introduksjonsprogram",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Veilederen sier at retten må være opparbeidet før programmet startet, for alle de fem ytelsene. I loven står det vilkåret bare om dagpenger, sykepenger og foreldrepenger. For uføretrygd og arbeidsavklaringspenger sier loven at stønaden reduseres når deltakeren mottar ytelsen.",
+   "hvorfor_det_betyr_noe": "En deltaker som får uføretrygd eller arbeidsavklaringspenger etter at programmet startet, kan få utbetalt feil stønad.",
+   "holdes_mot": [
+    {
+     "sted": "§ 22",
+     "sitat": "Introduksjonsstønaden reduseres i den utstrekning deltageren har rett til dagpenger under arbeidsløshet, sykepenger eller foreldrepenger, og retten til disse ytelsene er opparbeidet før vedkommende startet i et introduksjonsprogram.",
+     "dokument": "Integreringsloven",
+     "tittel": "Lov om integrering gjennom opplæring, utdanning og arbeid (integreringsloven)",
+     "eli": "https://lovdata.no/eli/lov/2020/11/06/127/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§22",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Introduksjonsstønaden reduseres i den utstrekning deltageren har rett til dagpenger under arbeidsløshet, sykepenger eller foreldrepenger, og retten til disse ytelsene er opparbeidet før vedkommende startet i et introduksjonsprogram. Stønaden reduseres tilsvarende for uføretrygd eller arbeidsavklaringspenger vedkommende mottar.\nDersom deltageren mottar overgangsstønad, reduseres introduksjonsstønaden på årsbasis med 40 prosent av den overgangsstønad som overstiger halvparten av folketrygdens grunnbeløp.\nBarnetrygd og kontantstøtte kommer ikke til fradrag i stønaden."
+    },
+    {
+     "sted": "§ 22",
+     "sitat": "Stønaden reduseres tilsvarende for uføretrygd eller arbeidsavklaringspenger vedkommende mottar.",
+     "dokument": "Integreringsloven",
+     "tittel": "Lov om integrering gjennom opplæring, utdanning og arbeid (integreringsloven)",
+     "eli": "https://lovdata.no/eli/lov/2020/11/06/127/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§22",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Introduksjonsstønaden reduseres i den utstrekning deltageren har rett til dagpenger under arbeidsløshet, sykepenger eller foreldrepenger, og retten til disse ytelsene er opparbeidet før vedkommende startet i et introduksjonsprogram. Stønaden reduseres tilsvarende for uføretrygd eller arbeidsavklaringspenger vedkommende mottar.\nDersom deltageren mottar overgangsstønad, reduseres introduksjonsstønaden på årsbasis med 40 prosent av den overgangsstønad som overstiger halvparten av folketrygdens grunnbeløp.\nBarnetrygd og kontantstøtte kommer ikke til fradrag i stønaden."
+    }
+   ],
+   "merknad_om_motkilden": "Merknaden til paragrafen i Prop. 89 L (2019–2020) skiller på samme måte som loven.",
+   "retting": null,
+   "retting_forklart": "Skill mellom de to gruppene slik loven gjør. Hvis direktoratet mener at vilkåret også gjelder uføretrygd og arbeidsavklaringspenger, må veilederen si hvorfor.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-3a68e6f037",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "7.3.3 Felles regler for tillatelser, § 7",
+    "sitat": null,
+    "kilde": "Rundskriv T-1/96: Om lov om motorferdsel i utmark og vassdrag av 10. juni 1977 nr. 82",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/#:~:text=I%20siste%20ledd%20i%20paragrafen%20er%20det",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at kommunen skal sende oppgave til fylkesmannen to ganger i året, 30. juni og 31. desember. Forskriften har ikke de datoene og nevner ikke statsforvalteren som mottaker. Den sier at departementet fastsetter hvordan det skal rapporteres.",
+   "hvorfor_det_betyr_noe": "Kommunen får oppgitt frister og en mottaker som forskriften ikke lenger fastsetter.",
+   "holdes_mot": [
+    {
+     "sted": "§ 7",
+     "sitat": "Klima- og miljødepartementet fastsetter rapporteringsform.",
+     "dokument": "Forskrift for bruk av motorkjøretøyer i utmark etc.",
+     "tittel": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
+     "eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "For tillatelse etter § 5, § 5a, § 5b, § 5c og § 6 kan det settes vilkår, bl.a. om at kjøring skal skje etter angitte traseer.\nTillatelsen skal være skriftlig og skal medbringes under transporten. Den skal vises fram på forlangende av politi eller oppsyn.\nKommunens vedtak etter § 5, § 5a, § 5b, § 5c og § 6 kan påklages til statsforvalteren.\nKommunene skal rapportere behandlingen av saker etter § 5, § 5a, § 5b, § 5c og § 6. Klima- og miljødepartementet fastsetter rapporteringsform. Rapporteringsplikten kan utvides til også å gjelde andre forhold vedrørende motorferdsel."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Ta ut datoene og mottakeren, og skriv hvordan det skal rapporteres i dag.",
+   "vedtatt_ikke_i_kraft": "Stortinget har vedtatt en ny motorferdsellov (19. juni 2026 nr. 53). Den er ikke i kraft ennå, og rundskrivet er ikke sammenlignet med den."
+  },
+  {
+   "id": "rule-fault-4734fa5faf",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "1.9 Dispensasjon fra kommuneplan og reguleringsplan, side 16 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv H-6/18: Lover og retningslinjer for planlegging og ressursutnytting i kystnære sjøområder",
+    "utgiver": "Kommunal- og moderniseringsdepartementet",
+    "ansvarlig": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/6605c8f46257444a8819747af566cff1/no/pdfs/rundskriv-sjo-med-nytt-innhold-fra-sd.pdf#page=16",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet nevner bare hensynene bak bestemmelsen. Loven nevner også hensynene i lovens formålsbestemmelse og nasjonale eller regionale interesser.",
+   "hvorfor_det_betyr_noe": "Saksbehandleren kan overse to vilkår for å gi dispensasjon i sjøområder.",
+   "holdes_mot": [
+    {
+     "sted": "§ 19-2",
+     "sitat": "Dispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt.",
+     "dokument": "Plan- og bygningsloven – pbl",
+     "tittel": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§19-2",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov. Det kan settes vilkår for dispensasjonen.\nDispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt. Fordelene ved å gi dispensasjon skal være klart større enn ulempene.\nVed dispensasjon fra loven og forskriften til loven skal det legges særlig vekt på dispensasjonens konsekvenser for helse, miljø, jordvern, sikkerhet og tilgjengelighet.\nDepartementet kan i forskrift gi regler for omfanget av dispensasjoner og fastsette tidsfrist for behandling av dispensasjonssaker, herunder fastsette tidsfrist for andre myndigheters uttalelse i dispensasjonssaker og gi regler om beregning av frister, adgang til fristforlengelse og konsekvenser av fristoverskridelse."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "hensynene bak den bestemmelsen det dispenseres fra ikke",
+    "to": "hensynene bak den bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse og nasjonale eller regionale interesser ikke"
+   },
+   "retting_forklart": "Ta med alle vilkårene i § 19-2 andre ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-572011a452",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "7.9, om klage på vedtaket",
+    "sitat": null,
+    "kilde": "Veileder om tilpasset opplæring og individuell tilrettelegging",
+    "utgiver": "Utdanningsdirektoratet",
+    "ansvarlig": "Utdanningsdirektoratet",
+    "url": "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/veileder-for-tilpasset-opplaring-og-individuell-tilrettelegging/vedtak-om-individuell-tilrettelegging/#klage-vedtaket",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Veilederen regner klagefristen fra eleven og foreldrene ble kjent med vedtaket. Etter forvaltningsloven § 29 løper fristen fra melding om vedtaket kom fram. Dagen de ble kjent med det, gjelder bare for den som ikke har fått melding.",
+   "hvorfor_det_betyr_noe": "Den som regner fra dagen brevet ble lest, kan klage for sent.",
+   "holdes_mot": [
+    {
+     "sted": "§ 29",
+     "sitat": "Fristen for å klage er 3 uker fra det tidspunkt underretning om vedtaket er kommet frem til vedkommende part.",
+     "dokument": "Forvaltningsloven – fvl",
+     "tittel": "Lov om behandlingsmåten i forvaltningssaker (forvaltningsloven)",
+     "eli": "https://lovdata.no/eli/lov/1967/02/10/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1967/02/10/nor/§29",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Fristen for å klage er 3 uker fra det tidspunkt underretning om vedtaket er kommet frem til vedkommende part. Skjer underretningen ved offentlig kunngjøring, begynner klagefristen å løpe fra den dag vedtaket første gang ble kunngjort.\nFor den som ikke har mottatt underretning om vedtaket, løper fristen fra det tidspunkt han har fått eller burde ha skaffet sig kjennskap til vedtaket. Ved vedtak som går ut på å tilstå noen en rettighet, skal klagefristen for andre likevel senest løpe ut når det er gått 3 måneder fra det tidspunkt vedtaket ble truffet.\nHar en part krevet å få oppgitt begrunnelsen for vedtaket etter § 24 annet ledd, avbrytes klagefristen. Ny klagefrist tar til å løpe fra det tidspunkt meddelelse om begrunnelse er kommet frem til ham eller han på annen måte er gjort kjent med den.\nVedkommende underinstans eller klageinstans kan i særlige tilfelle forlenge klagefristen før denne er utløpet."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "fra eleven og foreldrene ble kjent med vedtaket",
+    "to": "fra melding om vedtaket kom fram til eleven eller foreldrene"
+   },
+   "retting_forklart": "Skriv at fristen løper fra vedtaket kom fram.",
+   "vedtatt_ikke_i_kraft": "En ny forvaltningslov (lov 20. juni 2025 nr. 81) er vedtatt, men ikke satt i kraft. Også § 63 i den regner fristen fra meldingen er kommet fram."
+  },
+  {
+   "id": "rule-fault-716728639c",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "8.3 Saksbehandlingen for kommunale forskrifter",
+    "sitat": null,
+    "kilde": "Rundskriv T-1/96: Om lov om motorferdsel i utmark og vassdrag av 10. juni 1977 nr. 82",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/#:~:text=Det%20fremg%C3%A5r%20uttrykkelig%20av%20ordlyden%20i%20%C2%A7",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at § 5 legger myndigheten til kommunestyret, og at den ikke kan delegeres. Loven sier nå «kommunen», og forbudet mot delegering er tatt ut.",
+   "hvorfor_det_betyr_noe": "Kommunen kan tro at bare kommunestyret kan gi slike forskrifter etter denne paragrafen.",
+   "holdes_mot": [
+    {
+     "sted": "§ 5",
+     "sitat": "Kommunen kan gi forskrift om adgang til",
+     "dokument": "Motorferdselloven",
+     "tittel": "Lov om motorferdsel i utmark og vassdrag (motorferdselloven)",
+     "eli": "https://lovdata.no/eli/lov/1977/06/10/82/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1977/06/10/82/nor/§5",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen kan gi forskrift om adgang til:\nlanding og start med luftfartøy på bestemte steder i utmark og vassdrag. Adgangen kan begrenses til landing og start til bestemte formål, til bestemte tider og til å gjelde selskaper eller enkeltpersoner som driver ervervsmessig luftfartsvirksomhet.\nbruk av motorfartøy på innsjøer mindre enn 2 kvadratkilometer når det foreligger særlige grunner som i tilfelle må angis i forskriften.\nUtkast til forskrift sendes fylkeskommunen og berørte statlige fagmyndigheter til uttalelse. Dersom noen av disse har hatt innsigelse som kommunen ikke har tatt hensyn til, skal kommunens vedtak sendes statsforvalteren til godkjennelse.\nKommunen kan gi forskrift eller fatte enkeltvedtak om adgang til bruk av motorfartøy med elektrisk motor med inngangseffekt opptil 800 watt på innsjøer mindre enn 2 kvadratkilometer. Ved vurderingen av om det skal åpnes for slik ferdsel, skal det legges vekt på hensynet til vannet som levested for viltarter og fugler, og særskilt vekt på hensynet til hekkeområder. Det kan ikke gis adgang til motorferdsel som innebærer vesentlig skade på fugleliv."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Rett teksten til «kommunen», og ta ut setningen om delegering. Hvem i kommunen som kan vedta forskrifter, følger av andre regler.",
+   "vedtatt_ikke_i_kraft": "Stortinget har vedtatt en ny motorferdsellov (lov 19. juni 2026 nr. 53). Den er ikke i kraft ennå, og vi har ikke funnet noen dato. Da oppheves loven fra 1977, og § 5 i den nye loven handler om noe annet, nemlig forbudet mot motorferdsel. Kommunen kan da åpne for landingsplasser og for båt på små innsjøer i en arealplan eller i forskrift etter § 26. Rundskrivet er fortsatt feil, men det må da rettes etter den nye loven."
+  },
+  {
+   "id": "rule-fault-76230dd00f",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "Rett til barnehageplass",
+    "sitat": null,
+    "kilde": "Minoritetsspråklige barn (regelverkstolkning om rett til barnehageplass)",
+    "utgiver": "Utdanningsdirektoratet",
+    "ansvarlig": "Utdanningsdirektoratet",
+    "url": "https://www.udir.no/regelverkstolkninger/barnehage/rett-til-barnehageplass/Minoritetsspraklige-barn/",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Siden sier at barn som fyller ett år i september eller senere, må vente til august året etter. Etter loven har barn som fyller ett år i september, oktober eller november, rett til plass innen utgangen av den måneden de fyller ett år.",
+   "hvorfor_det_betyr_noe": "Foreldre kan tro at barnet må vente nesten et år, og la være å søke om plassen barnet har rett til.",
+   "holdes_mot": [
+    {
+     "sted": "§ 16",
+     "sitat": "Barn som fyller ett år i september, oktober eller november det året det søkes om barnehageplass, har etter søknad rett til å få plass i barnehage innen utgangen av den måneden barnet fyller ett år",
+     "dokument": "Barnehageloven – bhl",
+     "tittel": "Lov om barnehager (barnehageloven)",
+     "eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§16",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Barn som fyller ett år senest innen utgangen av august det året det søkes om barnehageplass, har etter søknad rett til å få plass i barnehage fra august i samsvar med denne loven med forskrifter.\nBarn som fyller ett år i september, oktober eller november det året det søkes om barnehageplass, har etter søknad rett til å få plass i barnehage innen utgangen av den måneden barnet fyller ett år i samsvar med denne loven med forskrifter.\nBarnet har rett til plass i barnehage i den kommunen der det er bosatt.\nSøknadsfrist til opptaket fastsettes av kommunen."
+    }
+   ],
+   "merknad_om_motkilden": "Siden viser til barnehageloven §§ 12a, 13 og 19 a. Rett til plass, prioritet ved opptak og spesialpedagogisk hjelp står nå i §§ 16, 18 og 31.",
+   "retting": {
+    "from": "i september eller senere, har rett til plass fra august året etter",
+    "to": "i september, oktober eller november, har rett til plass innen utgangen av den måneden barnet fyller ett år. Barn som fyller ett år i desember, har rett til plass fra august året etter"
+   },
+   "retting_forklart": "Skriv regelen slik den står i barnehageloven § 16, og rett paragrafnumrene på siden.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7631ca7fd4",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "6.1 Det er strenge vilkår for å kunne gi dispensasjon fra § 29-4 andre ledd, side 15 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv H-8/15: Rundskriv til plan- og bygningsloven § 29-4. Byggverks plassering, høyde og avstand fra nabogrense",
+    "utgiver": "Kommunal- og moderniseringsdepartementet",
+    "ansvarlig": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/109bbfc9591b47919c88c016a5eacab6/rundskriv_h_8_15_byggverks_plassering_hoyde_avstand.pdf#page=15",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet nevner ikke nasjonale og regionale interesser. Loven sier nå at heller ikke de kan bli vesentlig tilsidesatt.",
+   "hvorfor_det_betyr_noe": "Saksbehandleren kan overse et vilkår for å gi dispensasjon.",
+   "holdes_mot": [
+    {
+     "sted": "§ 19-2",
+     "sitat": "Dispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt.",
+     "dokument": "Plan- og bygningsloven – pbl",
+     "tittel": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§19-2",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov. Det kan settes vilkår for dispensasjonen.\nDispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt. Fordelene ved å gi dispensasjon skal være klart større enn ulempene.\nVed dispensasjon fra loven og forskriften til loven skal det legges særlig vekt på dispensasjonens konsekvenser for helse, miljø, jordvern, sikkerhet og tilgjengelighet.\nDepartementet kan i forskrift gi regler for omfanget av dispensasjoner og fastsette tidsfrist for behandling av dispensasjonssaker, herunder fastsette tidsfrist for andre myndigheters uttalelse i dispensasjonssaker og gi regler om beregning av frister, adgang til fristforlengelse og konsekvenser av fristoverskridelse."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "hensynene i lovens formålsbestemmelse, ikke",
+    "to": "hensynene i lovens formålsbestemmelse og nasjonale eller regionale interesser ikke"
+   },
+   "retting_forklart": "Ta med nasjonale og regionale interesser, slik loven gjør.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7912368e5d",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "10.2 Sentrale bestemmelser, side 51 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv H-6/18: Lover og retningslinjer for planlegging og ressursutnytting i kystnære sjøområder",
+    "utgiver": "Kommunal- og moderniseringsdepartementet",
+    "ansvarlig": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/6605c8f46257444a8819747af566cff1/no/pdfs/rundskriv-sjo-med-nytt-innhold-fra-sd.pdf#page=51",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at kommunen kan kreve inn avgift for badestrand og teltplass. Etter friluftsloven § 14 er det eieren eller brukeren som kan kreve avgiften, etter løyve av kommunen.",
+   "hvorfor_det_betyr_noe": "Rundskrivet blander sammen hvem som kan kreve betaling, og hvem som gir tillatelse til det.",
+   "holdes_mot": [
+    {
+     "sted": "§ 14",
+     "sitat": "eier eller bruker etter løyve av kommunen kan kreve en rimelig avgift for adgangen til badestrand, teltplass eller annet opparbeidet friluftsområde",
+     "dokument": "Friluftsloven – fril",
+     "tittel": "Lov om friluftslivet (friluftsloven)",
+     "eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor/§14",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Ferdselsrett etter denne lov er ikke til hinder for at eier eller bruker etter løyve av kommunen kan kreve en rimelig avgift for adgangen til badestrand, teltplass eller annet opparbeidet friluftsområde, men avgiften må ikke stå i misforhold til de tiltak eier eller bruker har gjort på området til fordel for friluftsfolket. Det kan settes vilkår for slikt løyve."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Skriv at eier eller bruker kan kreve en rimelig avgift etter løyve av kommunen.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-8995e90db6",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "§ 7",
+    "sitat": null,
+    "dokument": "Ekteskapsloven – el",
+    "tittel": "Lov om ekteskap (ekteskapsloven)",
+    "eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1991/07/04/47/nor/§7",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Til bruk for prøvingen av om ekteskapvilkårene er oppfylt, skal brudefolkene skaffe følgende bevis:\nHver av dem skal legge fram fødselsattest fra folkeregistermyndigheten når prøvingen ikke foretas av folkeregistermyndigheten. Er det vanskelig å skaffe slik attest innen rimelig tid, kan annet tilfredsstillende bevis for navn og alder godtas.\n(Opphevet)\nEr noen av brudefolkene satt under vergemål og det faller innenfor vergens oppdrag å samtykke til ekteskap, skal det godtgjøres at det er gitt samtykke eller tillatelse til ekteskapet etter § 2 første punktum, jf. andre punktum.\nBrudefolkene skal begge erklære skriftlig på ære og samvittighet at de ikke er så nær beslektet som nevnt i § 3. Ved ekteskap mellom personer nevnt i § 3 første ledd andre punktum eller mellom adoptivbarn og en av de opprinnelige adoptivforeldrene eller dennes slektning, skal brudefolkene i tilfelle legge fram tillatelse av statsforvalteren som nevnt i § 3 første ledd tredje punktum eller andre ledd andre punktum.\nHver av brudefolkene skal erklære skriftlig på ære og samvittighet om han eller hun har inngått ekteskap eller registrert partnerskap tidligere, eller om han eller hun sitter i uskiftet bo etter en tidligere samboer etter arveloven § 32. I tilfelle skal det legges fram bevis for at det tidligere ekteskapet eller det registrerte partnerskapet er opphørt ved død eller ved skilsmisse, eller oppløst etter § 24. Bevis for at den tidligere ektefellen eller den registrerte partneren er død, føres som regel ved attest fra en innenlandsk eller utenlandsk offentlig myndighet. Kan slik attest ikke skaffes, kan partene legge sine opplysninger og bevis fram for vedkommende tingrettsdommer, jf. arveloven § 84 første ledd. Hører skiftet ikke under norsk tingrett, kan spørsmålet bringes inn for tingrettsdommeren på det stedet der ekteskapsvilkårene prøves. Retten avgjør ved kjennelse om bevisene skal godtas. Kjennelsen kan ankes av den som avgjørelsen går mot. Er bevisene godtatt, skal retten gi melding til statsforvalteren, som kan anke kjennelsen. Bevis for at ekteskapet eller det registrerte partnerskapet er opphørt ved skilsmisse eller oppløst etter § 24, føres ved å legge fram bevillingen eller dommen med attest for at den er endelig. Hvorvidt en utenlandsk skilsmisse skal legges til grunn ved inngåelse av ekteskap her i landet, avgjøres av departementet etter reglene i lov 2. juni 1978 nr. 38 § 4.\nHver av brudefolkene skal erklære skriftlig på ære og samvittighet om han eller hun lider av en smittefarlig sykdom som kan overføres ved seksuell omgang. I tilfelle skal det godtgjøres at den andre parten er gjort kjent med sykdommen, og at begge parter har fått veiledning av lege om farene ved sykdommen.\nHver av brudefolkene skal erklære skriftlig på ære og samvittighet om han eller hun har eller venter barn med noen annen eller har adoptivbarn. Opplysningsplikten gjelder ikke barn som er adoptert bort.\nEn utenlandsk statsborger som ikke er fast bosatt i Norge, skal legge fram dokumentasjon fra myndighetene i sitt hjemland om at det ikke er noe til hinder for at han eller hun inngår ekteskap i Norge, eller dersom slik dokumentasjon ikke kan legges fram, dokumentasjon som viser at han eller hun ikke er registrert som gift eller registrert partner i sitt hjemland. Folkeregistermyndigheten eller norsk utenrikstjenesteansatt kan gjøre unntak fra kravet i første punktum når særlige grunner taler for det. Departementet gir forskrift om når en utenlandsk statsborger skal anses for å være fast bosatt i Norge.\nHar noen av brudefolkene svart bekreftende på spørsmål som nevnt i bokstav e, f eller g, skal det godtgjøres at den andre av brudefolkene er gjort kjent med dette.\nHver av brudefolkene skal stille en forlover som skal erklære på ære og samvittighet at han eller hun kjenner parten, og opplyse om parten tidligere har inngått ekteskap eller registrert partnerskap og om brudefolkene er beslektet slik som nevnt i § 3. Forloverne må være myndige. I særlige tilfeller kan statsforvalteren gi samtykke til at ekteskap blir inngått uten forlovere, eller at det bare er én forlover for begge partene.\nUtenlandsk statsborger som skal inngå ekteskap i Norge, må legge fram dokumentasjon som viser at vedkommende har lovlig opphold i riket.\nHver av brudefolkene skal hver for seg erklære på ære og samvittighet at ekteskapet blir inngått av egen fri vilje, og at de anerkjenner hverandres like rett til skilsmisse."
+   },
+   "hva_er_feil": "Ekteskapsloven sier at departementet avgjør om en utenlandsk skilsmisse gjelder. Loven den viser til, gir oppgaven til statsforvalteren.",
+   "hvorfor_det_betyr_noe": "Den som er skilt i utlandet og vil gifte seg i Norge, kan sende søknaden til feil sted.",
+   "holdes_mot": [
+    {
+     "sted": "§ 4",
+     "sitat": "Statsforvalteren kan avgjøre om en utenlandsk skilsmisse eller separasjon gjelder her i riket.",
+     "dokument": "Lov om utenlandske skilsmisser",
+     "tittel": "Lov om anerkjennelse av utenlandske skilsmisser og separasjoner",
+     "eli": "https://lovdata.no/eli/lov/1978/06/02/38/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1978/06/02/38/nor/§4",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Statsforvalteren kan avgjøre om en utenlandsk skilsmisse eller separasjon gjelder her i riket. Slik anerkjennelse kreves såframt skilsmissen skal tjene som bevis for ekteskapets opphør i forbindelse med inngåelse av nytt ekteskap.\nEn utenlandsk separasjon som er anerkjent, kan legges til grunn for skilsmisse etter norsk rett.\nAnerkjennelsesspørsmålet kan også avgjøres av domstolene etter reglene i ekteskapsloven kapittel 5."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "departementet",
+    "to": "statsforvalteren"
+   },
+   "retting_forklart": "Skriv statsforvalteren i stedet for departementet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-a174bd234a",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "5.2.11 Priskontroll ved erverv av landbrukseiendom, § 9 a, side 40 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv M-1/2021: Konsesjon, priskontroll og boplikt",
+    "utgiver": "Landbruks- og matdepartementet",
+    "ansvarlig": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf#page=40",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Punktet beskriver bare grensen på 35 dekar dyrka jord for priskontroll på bebygd eiendom. Loven har fra 1. juli 2025 også en grense på 500 dekar produktiv skog. Rundskrivet sier på samme side at priskontrollen er innført igjen for skogeiendommer og at endringene ikke er innarbeidet, men oppgir ikke grensen her.",
+   "hvorfor_det_betyr_noe": "En kommune som følger rundskrivet, kan overse priskontrollen for skogeiendommer.",
+   "holdes_mot": [
+    {
+     "sted": "§ 9 a",
+     "sitat": "eller dersom den består av mer enn 500 dekar produktiv skog",
+     "dokument": "Konsesjonsloven – konsl",
+     "tittel": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+     "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor/§9a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Ved avgjørelse av en søknad om konsesjon på erverv av eiendom som skal nyttes til landbruksformål, skal det, i tillegg til momentene som er nevnt i § 9, legges særlig vekt på om den avtalte prisen tilgodeser en samfunnsmessig forsvarlig prisutvikling. For bebygd eiendom gjelder første punktum bare dersom eiendommen har mer enn 35 dekar fulldyrka og overflatedyrka jord, eller dersom den består av mer enn 500 dekar produktiv skog.\nEieren av en eiendom som er omfattet av priskontroll etter første ledd, kan kreve en bindende forhåndsuttalelse fra konsesjonsmyndigheten om hvor høy pris som kan godtas.\nDepartementet kan gi forskrift om at prisvurderingen etter første ledd skal unnlates ved erverv av bebygd eiendom med et brukbart bolighus, dersom den avtalte prisen ikke overstiger en fastsatt beløpsgrense."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Ta med at priskontrollen også gjelder bebygd eiendom med mer enn 500 dekar produktiv skog.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-a5946db117",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "vilkårene for å søke",
+    "sitat": null,
+    "kilde": "Tilskudd til oppgradering av bolig",
+    "utgiver": "Husbanken",
+    "ansvarlig": "Husbanken",
+    "url": "https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Husbankens side sier at du kan søke hvis minst én i husstanden er 62 år eller eldre. Forskriften sier at tilskuddet gis til privatpersoner som er 62 år eller eldre og skal oppgradere egen bolig. Den nevner ikke husstanden.",
+   "hvorfor_det_betyr_noe": "En søker under 62 år som bor med en som er eldre, kan ikke lese av forskriften om søknaden kan bli innvilget.",
+   "holdes_mot": [
+    {
+     "sted": "§ 3",
+     "sitat": "Husbanken kan gi tilskudd til privatpersoner som er 62 år eller eldre og som skal oppgradere egen bolig.",
+     "dokument": null,
+     "tittel": null,
+     "eli": "https://lovdata.no/eli/forskrift/2026/09/10/1780/nor",
+     "korpus": "ikke_i_korpus"
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Husbanken må avklare om den som får tilskuddet, må være 62 år, eller om det holder at en annen i husstanden er det, og skrive det samme på siden og i forskriften.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-a8150224f0",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "vedlegg 3, veiledning til legen, side 59 i PDF-en",
+    "sitat": null,
+    "kilde": "Retningslinjer til forskrift om parkeringstillatelse for forflytningshemmede, utgaven av 1. juli 2024 (lest i en kopi hos Fjaler kommune)",
+    "utgiver": "Statens vegvesen",
+    "ansvarlig": "Vegdirektoratet",
+    "url": "https://www.fjaler.kommune.no/_f/p7/i1709edf5-2e72-4f9f-ab62-2f74550bbeb8/retningslinjer-til-forskrift-om-parkeringstillatelse-for-forflytningshemmede.pdf#page=59",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Veiledningen til legen sier «problemer». Forskriften krever «store vansker». Legen blir altså spurt om noe annet enn det forskriften krever.",
+   "hvorfor_det_betyr_noe": "Legen kan bekrefte at vilkåret er oppfylt for en søker som ikke oppfyller det. Retningslinjene sier at kommunen ikke overprøver legens vurdering.",
+   "holdes_mot": [
+    {
+     "sted": "§ 3",
+     "sitat": "ikke kan gå eller har store vansker med å bevege seg over noen lengde",
+     "dokument": "Forskrift om parkering for forflytningshemmede",
+     "tittel": "Forskrift om parkeringstillatelse for forflytningshemmede",
+     "eli": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§3",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Bostedskommunen gir etter søknad parkeringstillatelse for forflytningshemmede til:\nfører av motorvogn som har særlig behov for parkeringslettelser i samband med bosted, arbeid og/eller annen aktivitet fordi vedkommende ikke kan gå eller har store vansker med å bevege seg over noen lengde,\npassasjer som regelmessig trenger hjelp av fører utenfor motorvognen og som har særlig behov for parkeringslettelser i samband med bosted, arbeid og/eller annen aktivitet fordi vedkommende ikke kan gå eller har store vansker med å bevege seg over noen lengde.\nSøknad om parkeringstillatelse skal vedlegges legeattest. Kommunen kan innhente supplerende medisinsk vurdering.\nAvslag på søknad om parkeringstillatelse kan påklages til kommunestyret eller særskilt klagenemnd oppnevnt av dette. Vegdirektoratet er likevel klageinstans når førsteinstansvedtak om avslag er truffet i kommunestyret.\nParkeringsbehov etter første ledd i annen kommune enn bostedskommunen kan bare vektlegges der det er innhentet uttalelse fra denne kommunen."
+    }
+   ],
+   "merknad_om_motkilden": "Punkt 1.1 (side 7 i PDF-en) har samme feil: «personer som ikke kan gå eller som har problemer med å bevege seg over noen lengde». Punkt 4.4 og 4.5 har ordene fra forskriften.",
+   "retting": {
+    "from": "ha problemer med",
+    "to": "ha store vansker med"
+   },
+   "retting_forklart": "Skriv «store vansker» både i vedlegg 3 og i punkt 1.1.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-b25ef7efc2",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "kapittel 11, andre avsnitt",
+    "sitat": null,
+    "kilde": "Veileder om tilpasset opplæring og individuell tilrettelegging",
+    "utgiver": "Utdanningsdirektoratet",
+    "ansvarlig": "Utdanningsdirektoratet",
+    "url": "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/veileder-for-tilpasset-opplaring-og-individuell-tilrettelegging/forholdet-mellom-individuelt-tilrettelagt-opplaring-fritak-opplaringsplikten/",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Veilederen setter to vilkår som ikke står i § 2-2: at den sakkyndige vurderingen anbefaler fritaket, og at eleven samtykker. Loven krever at det finnes en sakkyndig vurdering, og at foreldrene samtykker.",
+   "hvorfor_det_betyr_noe": "Kommunen kan si nei til et fritak fordi et vilkår mangler som loven ikke har.",
+   "holdes_mot": [
+    {
+     "sted": "§ 2-2",
+     "sitat": "dersom omsynet til eleven tilseier det, foreldra samtykkjer og det ligg føre ei sakkunnig vurdering",
+     "dokument": "Opplæringslova",
+     "tittel": "Lov om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova)",
+     "eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2023/06/09/30/nor/§2-2",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Barn har plikt til grunnskoleopplæring frå det året dei fyller seks år, til dei har avslutta det 10. trinnet. Grunnskoleopplæringa skal gjennomførast på ein offentleg skole, ein privat grunnskole som er godkjend etter § 22-1 eller etter privatskolelova, eller gjennom privat grunnskoleopplæring i heimen, jf. § 22-5.\nBarn har plikt til grunnskoleopplæring når dei har vore i Noreg i tre månader. Plikta fell bort når barnet oppheld seg utanlands i tre månader.\nKommunen kan frita ein elev heilt eller delvis frå opplæringsplikta dersom omsynet til eleven tilseier det, foreldra samtykkjer og det ligg føre ei sakkunnig vurdering. Elevar som har fått fritak frå opplæringsplikta, mister ikkje retten til opplæringa dei har fått fritak frå.\nKommunen kan gi ein elev permisjon frå skolen dersom eleven får ei opplæring som samla sett er forsvarleg. Kommunen gir forskrift om permisjon frå skolen.\nEin elev som høyrer til eit anna trussamfunn enn Den norske kyrkja, har rett til permisjon frå skolen dei dagane trussamfunnet har helgedag, dersom foreldra sørgjer for den opplæringa som må til for at eleven skal kunne følgje med i opplæringa på skolen etter fråværet."
+    }
+   ],
+   "merknad_om_motkilden": "Forarbeidene (Prop. 57 L (2022–2023)) sier at det skal ligge føre en sakkyndig vurdering, og at eleven skal kunne si sin mening. De krever ikke at vurderingen anbefaler fritaket. Senere i samme kapittel skriver veilederen selv bare at foreldrene må søke eller samtykke.",
+   "retting": {
+    "from": "sakkyndig vurdering anbefaler det og foreldre og eleven samtykker til det",
+    "to": "det finnes en sakkyndig vurdering, og foreldrene samtykker"
+   },
+   "retting_forklart": "Skriv vilkårene slik de står i § 2-2. Si i tillegg at eleven skal bli hørt etter § 10-2, og at elever som har fylt 15 år, selv tar stilling til spørsmål om opplæringen etter § 24-5.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-bcba98ccf0",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "8.3 Tiltak for å lette ferdselen",
+    "sitat": null,
+    "kilde": "Rundskriv T-3/07: Om lov om friluftslivet av 28. juni 1957 nr. 16",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-307-/id475481/#:~:text=Ved%20merking%20skal%20dessuten%20grunneier%20eller%20bruker",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at direktoratet avgjør uenighet om merking. Loven sier nå at kommunen avgjør det.",
+   "hvorfor_det_betyr_noe": "Eiere og kommuner får oppgitt feil sted å ta saken.",
+   "holdes_mot": [
+    {
+     "sted": "§ 35",
+     "sitat": "Motsetter han seg merking etter første eller annet ledd, avgjør kommunen om og i tilfelle på hvilken måte merking skal tillates.",
+     "dokument": "Friluftsloven – fril",
+     "tittel": "Lov om friluftslivet (friluftsloven)",
+     "eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor/§35",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen kan varde og merke opp ruter og turstier i utmark, og den kan på bestemte steder bygge klopper eller bruer og sette i verk andre tiltak for å lette ferdselen langs ruter og turstier i utmark.\nKommunen kan gi organisasjoner som har til formål å fremme reise- og friluftsliv, rett til å varde og merke opp ruter og turstier i utmark.\nDepartementet kan gi regionale organisasjoner som har til formål å fremme reise- og friluftsliv, rett som nevnt i første ledd for ruter og turstier som berører flere kommuner.\nRett til å varde og merke opp ruter og turstier i utmark kan utøves uten forutgående skjønn. Tilsvarende gjelder rett til å bygge klopper eller bruer og sette i verk andre tiltak for å lette ferdselen langs ruter og turstier i utmark dersom kommunen eller departementet i det enkelte tilfelle bestemmer det.\nVolder utøvelsen av myndighet skade, kan eieren (eller brukeren) kreve erstatningsspørsmålet avgjort ved skjønn. I saker etter første og annet ledd skal kommunen, og i saker etter tredje ledd skal departementet, erstatte eierens (eller brukerens) skjønnskostnader når ikke skjønnet finner å burde gjøre unntak, fordi erstatningssøkeren har avslått et rimelig forlikstilbud eller uten rimelig grunn har forlangt skjønn. Skjønnet styres av jordskifteretten.\nVed merking av ruter skal eieren (eller brukeren) varsles i god tid før merkingen blir satt i verk. Motsetter han seg merking etter første eller annet ledd, avgjør kommunen om og i tilfelle på hvilken måte merking skal tillates. Tilsvarende avgjør departementet for merking etter tredje ledd."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "avgjøres av direktoratet",
+    "to": "avgjøres av kommunen"
+   },
+   "retting_forklart": "Skriv at kommunen avgjør uenigheten, og at departementet gjør det når ruten berører flere kommuner.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-bd4f6d1e1c",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "2.2 Tiltak og arealplaner som berører ferdsel og fremkommelighet i sjø, side 19 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv H-6/18: Lover og retningslinjer for planlegging og ressursutnytting i kystnære sjøområder",
+    "utgiver": "Kommunal- og moderniseringsdepartementet",
+    "ansvarlig": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/6605c8f46257444a8819747af566cff1/no/pdfs/rundskriv-sjo-med-nytt-innhold-fra-sd.pdf#page=19",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at kommunen har ansvar for sikkerhet og framkommelighet etter § 7 i havne- og farvannsloven. I dagens lov handler § 7 om at departementet regulerer ferdsel. Kommunens ansvar står i § 6 og er smalere: isbryting og å fjerne gjenstander.",
+   "hvorfor_det_betyr_noe": "Kommunen kan tro at den har et større ansvar enn loven gir den, og finner ikke regelen der rundskrivet viser.",
+   "holdes_mot": [
+    {
+     "sted": "§ 6",
+     "sitat": "I kommunens sjøområde har kommunen ansvar for nødvendig isbryting og fjerning av gjenstander som hindrer sjøtransporten eller er til fare for ferdselen.",
+     "dokument": "Havne- og farvannsloven",
+     "tittel": "Lov om havner og farvann (havne- og farvannsloven)",
+     "eli": "https://lovdata.no/eli/lov/2019/06/21/70/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2019/06/21/70/nor/§6",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "I kommunens sjøområde har kommunen ansvar for nødvendig isbryting og fjerning av gjenstander som hindrer sjøtransporten eller er til fare for ferdselen. Departementet har tilsvarende ansvar i farvannet for øvrig.\nDepartementet har ansvar for utbedringer i farvannet."
+    },
+    {
+     "sted": "§ 7",
+     "sitat": "Departementet kan fatte enkeltvedtak eller gi forskrift om regulering av ferdsel i farvann",
+     "dokument": "Havne- og farvannsloven",
+     "tittel": "Lov om havner og farvann (havne- og farvannsloven)",
+     "eli": "https://lovdata.no/eli/lov/2019/06/21/70/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2019/06/21/70/nor/§7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Departementet kan fatte enkeltvedtak eller gi forskrift om regulering av ferdsel i farvann, blant annet om\nfartsbegrensning\nfarleder, seilingsleder, trafikkseparering og andre rutetiltak\nforbud mot eller vilkår for at fartøy eller grupper av fartøy bruker bestemte farleder eller farvann\nat fartøy eller grupper av fartøy skal bruke bestemte farleder eller farvann\nforbud mot dykking eller bruk av bemannet eller ubemannet undervannsfartøy\nstans, ankring og fortøyning."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "jf. havne- og farvannsloven § 7",
+    "to": "jf. havne- og farvannsloven § 6"
+   },
+   "retting_forklart": "Vis til § 6, og beskriv ansvaret slik loven gjør: nødvendig isbryting og fjerning av gjenstander som hindrer sjøtransporten eller er til fare for ferdselen.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c1ec2a320d",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "§ 6",
+    "sitat": null,
+    "dokument": "Forskrift om parkering for forflytningshemmede",
+    "tittel": "Forskrift om parkeringstillatelse for forflytningshemmede",
+    "eli": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/03/18/264/nor/§6",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Det skal opprettes et sentralt register over alle tillatelser etter § 4 og § 5. Registeret skal inneholde følgende informasjon:\ninnehaverens personnummer,\ninnehaverens navn,\ninnehaverens foto,\ntillatelsens nummer, med kommunekode, løpenummer, fødselsår og kjønn,\ntillatelsens gyldighetstid,\nom tillatelsen er stjålet eller mistet og\nom tillatelsen er gitt til fører eller passasjer.\nVegdirektoratet er ansvarlig for å opprette registeret innen 1. januar 2018. Den enkelte kommune er ansvarlig for å legge inn informasjon i registeret.\nVegdirektoratet kan fastsette gebyr for bruk av registeret."
+   },
+   "hva_er_feil": "Forskriften sier at registeret skal inneholde et foto av den som har tillatelsen. Retningslinjene fra Statens vegvesen sier at det er bestemt at kravet skal tas ut av forskriften, fordi registeret ikke trenger fotoet. Kravet står der fortsatt.",
+   "hvorfor_det_betyr_noe": "En kommune som følger forskriften, kan legge inn et bilde ingen trenger. En kommune som følger retningslinjene, bryter ordene i forskriften.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Retningslinjene av 1. juli 2024, lest i en kopi hos Fjaler kommune, side 42 i PDF-en: «Det er blitt besluttet at man må revidere forskriftens tekst slik at det ikke lenger er krav til at foto skal legges inn i registeret, da dette ikke har blitt ansett nødvendig for registerets funksjon.»",
+   "retting": null,
+   "retting_forklart": "Ta ut bokstav c i § 6, slik retningslinjene sier at det er bestemt.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d96a7ee1fb",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "7.6.1 Kommunens saksbehandling",
+    "sitat": null,
+    "kilde": "Rundskriv T-1/96: Om lov om motorferdsel i utmark og vassdrag av 10. juni 1977 nr. 82",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/#:~:text=Fiskel%C3%B8yper%20etter%20forskriftens%20%C2%A7%208%20skal%20legges",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet viser til § 8 i forskriften om fiskeløyper. § 8 handler nå om forbudet mot motorferdsel om våren i Finnmark og Nord-Troms, og regler om fiskeløyper finnes ikke lenger der.",
+   "hvorfor_det_betyr_noe": "Leseren finner ikke regelen det vises til.",
+   "holdes_mot": [
+    {
+     "sted": "§ 8",
+     "sitat": "er motorferdsel etter disse forskrifter ikke tillatt i tidsrommet fra og med 5. mai til og med 30. juni",
+     "dokument": "Forskrift for bruk av motorkjøretøyer i utmark etc.",
+     "tittel": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
+     "eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§8",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "I Finnmark og Nord-Troms (Kvænangen, Kåfjord, Lyngen, Nordreisa, Skjervøy og Storfjord kommuner) er motorferdsel etter disse forskrifter ikke tillatt i tidsrommet fra og med 5. mai til og med 30. juni. Statsforvalteren kan bestemme at forbudet skal gjelde andre tidsrom, for hele kommunen eller for særskilte områder, når det anses nødvendig for å ivareta reindrifts- eller viltinteresser, eller andre interesser som motorferdselloven skal ivareta.\nStatsforvalteren kan gjøre unntak fra forbudet i spesielle tilfeller, etter begrunnet søknad fra kommune eller enkeltperson. Søknad fra enkeltperson sendes gjennom kommunen, og statsforvalterens enkeltvedtak kan påklages til Miljødirektoratet.\nForbudet gjelder ikke for motorferdsel som er tillatt etter motorferdsellovens § 4 første ledd."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Ta ut avsnittet om fiskeløyper.",
+   "vedtatt_ikke_i_kraft": "Stortinget har vedtatt en ny motorferdsellov (19. juni 2026 nr. 53). Den er ikke i kraft ennå, og rundskrivet er ikke sammenlignet med den."
+  },
+  {
+   "id": "rule-fault-daa3408029",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "3.4 Ansettelse, side 17 i PDF-en",
+    "sitat": null,
+    "kilde": "Opplæringshåndbok brukerstyrt personlig assistanse BPA (IS-2313)",
+    "utgiver": "Helsedirektoratet",
+    "ansvarlig": "Helsedirektoratet",
+    "url": "https://www.helsedirektoratet.no/brosjyrer/opplaeringshandbok-brukerstyrt-personlig-assistanse-bpa/Oppl%C3%A6ringsh%C3%A5ndbok%20brukerstyrt%20personlig%20assistanse%20BPA.pdf#page=17",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Håndboken knytter kravet om politiattest til mindreårige og mennesker med utviklingshemming. Loven krever attest av alle som skal yte tjenester etter helse- og omsorgstjenesteloven, uansett hvem som får hjelpen.",
+   "hvorfor_det_betyr_noe": "En arbeidsgiver som følger håndboken, kan la være å kreve politiattest når den som får hjelp, er en voksen uten utviklingshemming.",
+   "holdes_mot": [
+    {
+     "sted": "§ 5-4",
+     "sitat": "Kommunen eller annen arbeidsgiver som yter tjenester etter loven her, skal ved tilbud om stilling eller oppdrag kreve fremlagt politiattest fra personer som skal yte slike tjenester.",
+     "dokument": "Helse- og omsorgstjenesteloven – hol",
+     "tittel": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§5-4",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen eller annen arbeidsgiver som yter tjenester etter loven her, skal ved tilbud om stilling eller oppdrag kreve fremlagt politiattest fra personer som skal yte slike tjenester. På politiattesten skal det anmerkes om personen er siktet, tiltalt, har vedtatt forelegg eller er dømt for overtredelse av straffeloven 1902 §§ 162, 192, 193, 194, 195, 196, 197, 199, 200 andre ledd, 201 første ledd bokstav c, §§ 201 a, 203, 204 a, 219, 222, 223, 224, 227, 228, 229, 231, 233, 242, 255, 256, 257, 258, 266, 268, jf. 267, 270, 271 og straffeloven 2005 §§ 231, 232, 251, 252, 254, 255, 256, 257, 258, 263, 264, 271, 272, 273, 274, 275, 282, 283, 288, 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 306, 309, 310, 311, 312, 314, 321, 322, 324, 325, 327, 328, 330, 331, 371 og 372.\nOvertredelse av straffeloven 1902 §§ 192, 193, 194, 195, 196, 197, 199, 200 andre ledd, 201 første ledd bokstav c, 201 a, 204 a og 233 og straffeloven 2005 §§ 275, 291, 293, 294, 295, 296, 299, 301, 302, 303, 304, 305, 306, 310, 311, 312 og 314 skal anmerkes i samsvar med politiregisterloven § 41 nr. 1.\nOvertredelsene av straffeloven 1902 §§ 162, 203, 219, 222, 223, 224, 227, 228, 229, 231, 242, 255, 256, 257, 258, 266, 268, jf. 267, 270 og 271 og straffeloven 2005 §§ 231, 232, 251, 252, 254, 255, 256, 257, 258, 263, 264, 271, 272, 273, 274, 282, 283, 288, 309, 321, 322, 324, 325, 327, 328, 330, 331, 371 og 372 skal anmerkes i samsvar med politiregisterloven § 40.\nPolitiattesten skal ikke være eldre enn tre måneder.\nPlikten til å kreve politiattest omfatter ikke personer som bare sporadisk yter tjenester etter loven her og som i alminnelighet ikke vil være alene med pasienten eller brukeren."
+    }
+   ],
+   "merknad_om_motkilden": "Loven har ett unntak: personer som bare sporadisk yter tjenester, og som i alminnelighet ikke vil være alene med pasienten eller brukeren.",
+   "retting": {
+    "from": "Dersom assistanseordningen er knyttet til mindreårige eller til mennesker med utviklingshemming, skal arbeidsgiver innhente politiattest før ansettelse.",
+    "to": "Arbeidsgiver skal kreve politiattest av alle som skal arbeide som assistenter."
+   },
+   "retting_forklart": "Skriv at kravet gjelder alle som skal yte tjenesten, og ta med unntaket i loven.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-e34ffd6adf",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "8 Energiloven og Havenergiloven, side 41 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv H-6/18: Lover og retningslinjer for planlegging og ressursutnytting i kystnære sjøområder",
+    "utgiver": "Kommunal- og moderniseringsdepartementet",
+    "ansvarlig": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/6605c8f46257444a8819747af566cff1/no/pdfs/rundskriv-sjo-med-nytt-innhold-fra-sd.pdf#page=41",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at vindkraftanlegg er unntatt fra kravet om reguleringsplan. Loven sier nå at konsesjonspliktige vindkraftanlegg på land skal ha områderegulering.",
+   "hvorfor_det_betyr_noe": "En kommune som følger rundskrivet, kan tro at et vindkraftanlegg på land ikke trenger plan.",
+   "holdes_mot": [
+    {
+     "sted": "§ 12-1",
+     "sitat": "Konsesjonspliktige vindkraftanlegg på land etter energiloven skal likevel ha områderegulering.",
+     "dokument": "Plan- og bygningsloven – pbl",
+     "tittel": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§12-1",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Reguleringsplan er et arealplankart med tilhørende bestemmelser som angir bruk, vern og utforming av arealer og fysiske omgivelser.\nKommunestyret skal sørge for at det blir utarbeidet reguleringsplan for de områder i kommunen hvor dette følger av loven eller av kommuneplanens arealdel, samt der det ellers er behov for å sikre forsvarlig planavklaring og gjennomføring av bygge- og anleggstiltak, flerbruk og vern i forhold til berørte private og offentlige interesser.\nFor gjennomføring av større bygge- og anleggstiltak og andre tiltak som kan få vesentlige virkninger for miljø og samfunn, kreves det reguleringsplan. Tillatelse etter § 20-2, jf. 21-4 for slike tiltak, kan ikke gis før det foreligger reguleringsplan. Krav til reguleringsplan gjelder ikke for konsesjonspliktige anlegg for produksjon av energi etter energiloven, vannressursloven eller vassdragsreguleringsloven. Konsesjonspliktige vindkraftanlegg på land etter energiloven skal likevel ha områderegulering. Fjerde punktum gjelder ikke for mindre konsesjonspliktige endringer innenfor et eksisterende vindkraftanlegg som er bygget ut i medhold av konsesjon gitt før 1. juli 2023, med mindre kommunen bestemmer at det likevel skal gjennomføres en områderegulering. Reguleringen skal fastsette de overordnede arealmessige forutsetningene som er relevante for beslutningen om arealbruk for vindkraftanlegget. Departementet kan gi forskrift om samordningen mellom reguleringsplanprosessen for vindkraftanlegg og konsesjonsbehandlingen etter energiloven.\nReguleringsplan kan utarbeides som områderegulering, jf. § 12-2, eller detaljregulering, jf. § 12-3.\nReguleringsplan kan utarbeides i sammenheng med kommuneplanens arealdel eller som egen planprosess.\nKongen kan i forskrift fastsette tekniske kvalitetskrav til reguleringsplan og gi nærmere bestemmelser om inndelingen av arealformål, planbestemmelser og behandling av reguleringsplan."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Skriv at unntaket ikke gjelder for konsesjonspliktige vindkraftanlegg på land, som skal ha områderegulering etter § 12-1 tredje ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ed9b1b869b",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "2. Kort om gjeldende rett, side 2 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv I-4/2015: Rett til heldøgns helse- og omsorgstjenester",
+    "utgiver": "Helse- og omsorgsdepartementet",
+    "ansvarlig": "Helse- og omsorgsdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/740379aa658d45a9aa0971da33d11e5d/rundskriv-i-4-2015-om-rett-til-helse--og-omsorgstjenester.pdf#page=2",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at plikten til å tilby heldøgns tjenester ikke går klart fram av loven. Det gjør den nå: § 3-2 a kom inn i loven i 2016.",
+   "hvorfor_det_betyr_noe": "Rundskrivet framstiller plikten som svakere forankret enn den er.",
+   "holdes_mot": [
+    {
+     "sted": "§ 3-2 a",
+     "sitat": "Kommunen skal tilby opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester dersom dette etter en helse- og omsorgsfaglig vurdering er det eneste tilbudet",
+     "dokument": "Helse- og omsorgstjenesteloven – hol",
+     "tittel": "Lov om kommunale helse- og omsorgstjenester m.m. (helse- og omsorgstjenesteloven)",
+     "eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§3-2a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen skal tilby opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester dersom dette etter en helse- og omsorgsfaglig vurdering er det eneste tilbudet som kan sikre pasienten eller brukeren nødvendige og forsvarlige helse- og omsorgstjenester.\nKommunen skal gi forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester. Forskriften skal også omfatte pasienter og brukere som vil være best tjent med langtidsopphold, men hvor kommunen vurderer at vedkommende med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold. Forskriften skal videre regulere hvordan kommunen skal følge opp pasienter eller brukere som venter på langtidsopphold.\n[Kongen gir forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester. Forskriften skal også omfatte pasienter og brukere som vil være best tjent med langtidsopphold, men hvor kommunen vurderer at vedkommende med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold.]\nKommunen skal treffe vedtak om kriteriene etter andre ledd er oppfylt. Kommunen skal føre ventelister over pasienter og brukere som venter på langtidsopphold etter andre ledd."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Vis til helse- og omsorgstjenesteloven § 3-2 a, og til kravet der om forskrift, vedtak og ventelister. Departementet bør vurdere om rundskrivet fortsatt trengs.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f24bf15f3c",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "2.13 Dispensasjon fra plan, side 15 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv H-5/18: Samfunnssikkerhet i planlegging og byggesaksbehandling",
+    "utgiver": "Kommunal- og moderniseringsdepartementet",
+    "ansvarlig": "Kommunal- og distriktsdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/728660a6489a4decbce2b964ed8b9fcf/no/pdfs/rundskriv_samfunnssikkerhet_planlegging_byggesaksb.pdf#page=15",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet viser til en regel i plan- og bygningsloven § 19-2 fjerde ledd om negativ uttalelse fra statlig eller regional myndighet. Den regelen står ikke i paragrafen lenger. Fjerde ledd handler nå om forskrift om dispensasjoner og frister.",
+   "hvorfor_det_betyr_noe": "En kommune som følger rundskrivet, legger vekt på en regel som er tatt ut av loven.",
+   "holdes_mot": [
+    {
+     "sted": "§ 19-2",
+     "sitat": "Departementet kan i forskrift gi regler for omfanget av dispensasjoner",
+     "dokument": "Plan- og bygningsloven – pbl",
+     "tittel": "Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)",
+     "eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§19-2",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov. Det kan settes vilkår for dispensasjonen.\nDispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt. Fordelene ved å gi dispensasjon skal være klart større enn ulempene.\nVed dispensasjon fra loven og forskriften til loven skal det legges særlig vekt på dispensasjonens konsekvenser for helse, miljø, jordvern, sikkerhet og tilgjengelighet.\nDepartementet kan i forskrift gi regler for omfanget av dispensasjoner og fastsette tidsfrist for behandling av dispensasjonssaker, herunder fastsette tidsfrist for andre myndigheters uttalelse i dispensasjonssaker og gi regler om beregning av frister, adgang til fristforlengelse og konsekvenser av fristoverskridelse."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Ta ut setningen, eller skriv at nasjonale og regionale interesser etter § 19-2 andre ledd ikke kan bli vesentlig tilsidesatt.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ff33be2627",
+   "type": "instruks",
+   "funnsted": {
+    "sted": "9.3 Regler om saksbehandling",
+    "sitat": null,
+    "kilde": "Rundskriv T-3/07: Om lov om friluftslivet av 28. juni 1957 nr. 16",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-307-/id475481/#:~:text=Kommunens%20vedtak%20skal%20stadfestes%20av%20fylkesmannen",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at kommunens vedtak skal stadfestes av fylkesmannen. Loven krever ikke det lenger. Kommunen kunngjør vedtaket straks, og det kan bringes inn for departementet.",
+   "hvorfor_det_betyr_noe": "Kommunen kan vente på en godkjenning den ikke trenger.",
+   "holdes_mot": [
+    {
+     "sted": "§ 24",
+     "sitat": "Kommunen sørger for at vedtak etter §§ 2 annet ledd, 3 tredje ledd, 3 a annet ledd, 15 og 16 straks blir kunngjort",
+     "dokument": "Friluftsloven – fril",
+     "tittel": "Lov om friluftslivet (friluftsloven)",
+     "eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor/§24",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Når ikke annet er bestemt, gjelder forvaltningsloven for behandling av saker etter denne lov.\nFor behandlingen av saker etter §§ 14, 18 første ledd, 35 første, annet og tredje ledd og 40 første, annet og tredje ledd gjelder reglene om enkeltvedtak i forvaltningslovens kapittel IV, V og VI. Kommunens vedtak kan påklages til statsforvalteren. Fylkeskommunens vedtak kan påklages til Miljødirektoratet.\nFor behandling av saker etter §§ 2 annet ledd, 3 tredje ledd, 3 a annet ledd, 9 fjerde ledd, 15, 16 og 34 gjelder reglene om forskrifter i forvaltningslovens kapittel VII.\nKommunen sørger for at vedtak etter §§ 2 annet ledd, 3 tredje ledd, 3 a annet ledd, 15 og 16 straks blir kunngjort i en eller flere aviser som er alminnelig lest på stedet, og om nødvendig ved oppslag på eiendommen eller på annen måte.\nKommunens vedtak etter §§ 2 annet ledd, 3 a annet ledd, 15 og 16 kan bringes inn for departementet av eieren eller brukeren av den grunn vedtaket gjelder, av statsforvalteren, av annen kommune som er interessert i at retten til ferdsel ikke innskrenkes på denne måte, av fylkeskommunen eller av et interessert friluftslag. Statsforvalterens vedtak etter § 3 tredje ledd kan bringes inn for departementet av eieren eller brukeren av den grunn vedtaket gjelder, av den kommune hvor grunnen ligger, av annen kommune som er interessert i at retten til ferdsel ikke innskrenkes på denne måte, av fylkeskommunen eller av et interessert friluftslag."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Ta ut kravet om stadfesting, og beskriv saksgangen i § 24.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-06fd3dab01",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "Målgruppe, Næringer",
+    "sitat": null,
+    "kilde": "Ny næringsmiddelvirksomhet (skjema 1814 i Oppgaveregisteret)",
+    "utgiver": "Brønnøysundregistrene",
+    "ansvarlig": "Mattilsynet",
+    "url": "https://data.brreg.no/oppgaveregisteret/oppslag/skjema/1814",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Skjemaet for å registrere en ny næringsmiddelvirksomhet oppgir bare næringene 10, 11 og 52. Næring 56, serveringsvirksomhet, står ikke der. Skjemaet for å endre opplysningene om en slik virksomhet (skjema 1812) oppgir alle fire.",
+   "hvorfor_det_betyr_noe": "Den som skal starte en restaurant og leter etter skjemaer for sin næring, finner ikke skjemaet for registrering.",
+   "holdes_mot": [
+    {
+     "sted": "§ 18",
+     "sitat": "Underretning som angitt i forordning (EF) nr. 852/2004 artikkel 6 nr. 2, skal gis på skjema fastsatt av Mattilsynet.",
+     "dokument": "https://lovdata.no/eli/forskrift/2008/12/22/1623/nor",
+     "tittel": "https://lovdata.no/eli/forskrift/2008/12/22/1623/nor",
+     "eli": "https://lovdata.no/eli/forskrift/2008/12/22/1623/nor",
+     "korpus": "ikke_i_korpus"
+    }
+   ],
+   "merknad_om_motkilden": "Skjema 1812, «Endre informasjon om næringsmiddelvirksomhet», oppgir også næring 56, «Serveringsvirksomhet»: https://data.brreg.no/oppgaveregisteret/oppslag/skjema/1812. Artikkel 6 nr. 2 står i samme forskrift og gjelder virksomheter «som utfører noen av leddene i produksjonen, bearbeidingen og distribusjonen av næringsmidler».",
+   "retting": null,
+   "retting_forklart": "Legg til næring 56, serveringsvirksomhet, i målgruppen for skjema 1814. Mattilsynet må bekrefte at nye serveringssteder skal bruke dette skjemaet. Bruker de et annet, bør registeret si hvilket.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-1fe2b66b29",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "§ 2-1",
+    "sitat": null,
+    "dokument": "Finansforetaksloven",
+    "tittel": "Lov om finansforetak og finanskonsern (finansforetaksloven)",
+    "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§2-1",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Finansieringsvirksomhet kan bare drives av banker, kredittforetak og finansieringsforetak som etter denne loven har tillatelse til å drive slik virksomhet her i riket, med mindre annet følger av lovgivningen om verdipapirforetak, låneformidlingsforetak, forsikringsformidlingsforetak, forvaltningsselskap for verdipapirfond eller alternative investeringsfond, eiendomsmeglerforetak og folkefinansieringsforetak. Finansieringsvirksomhet kan også drives av utenlandske kredittinstitusjoner som etter denne loven har adgang til å drive slik virksomhet her i riket.\n(2) Som finansieringsvirksomhet regnes:\nå yte kreditt og stille garantier for egen regning, herunder finansiell leasing,\nå formidle kreditt og garantier, samt annen medvirkning ved finansiering av annet enn egen virksomhet.\n(3) Som finansieringsvirksomhet regnes ikke:\nvirksomhet i offentlig institusjon eller fond som er opprettet for særlige kredittformål,\nvirksomhet i stiftelse som ikke har til formål å drive næringsvirksomhet, eller statsforvalterens forvaltning av finansielle eiendeler etter vergemålsloven,\nå yte kreditt til, eller stille garantier for, ansatte i foretaket eller foretak i samme konsern som kredittgiver eller garantistiller,\nå yte kreditt til, eller stille garantier for, tilknyttet selskap som nevnt i regnskapsloven § 1-4. Unntaket i foregående punktum gjelder ikke dersom foretaket som yter kreditt eller stiller garantier, eller foretak i samme konsern, tar imot tilbakebetalingspliktige midler fra allmennheten.\nå yte kreditt som selger av en vare eller tjeneste. Det samme gjelder kreditt til kjøperen som etter avtale skal ytes av et foretak i samme konsern som selgeren, dersom foretaket finansierer sin kredittvirksomhet ved lån fra finansforetak eller lån fra foretak som inngår i konsernet, med mindre foretaket som yter selgerkreditten også driver annen finansieringsvirksomhet,\nfinansiering som bare ytes i enkeltstående tilfeller,\nå yte kreditt til næringsvirksomhet via en folkefinansieringsplattform drevet av et folkefinansieringsforetak, med mindre den som yter kreditten, er et finansforetak.\n(4) Unntakene i tredje ledd bokstav d og f gjelder ikke dersom en selger som ikke er forbruker, yter kreditt i forbindelse med salg av bolig som er knyttet til eller skal knyttes til andel i borettslag. Finanstilsynet kan ved enkeltvedtak gjøre unntak fra første punktum.\n(5) Departementet kan gi forskrifter som gjør unntak fra, avgrenser eller utfyller bestemmelsene i paragrafen her, herunder fastsette plikter for og regler om tilsyn med foretak som er unntatt fra forbudet i første ledd."
+   },
+   "hva_er_feil": "Unntaket for finansagenter og finansrådgivere har falt ut av listen ved en feil. To endringslover i 2026 tok ikke hensyn til hverandre.",
+   "hvorfor_det_betyr_noe": "Det ser ut som finansagenter og finansrådgivere ikke lenger er unntatt fra kravet om tillatelse.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Lovdata skriver i en fotnote: «Tidligere bokstav f ble ved en inkurie overskrevet av endring ved lov 6. februar 2026 nr. 2 fra 1. august 2026, som ikke tok høyde for omnummerering av punktene gjennomført ved lov 19. juni 2026 nr. 40 fra 1. juli 2026. Bokstav f hadde følgende ordlyd: \"virksomhet som finansagent eller finansrådgiver\"».",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om unntaket «virksomhet som finansagent eller finansrådgiver» skal settes inn igjen.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-2c2466834b",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "Endringen av skatteforvaltningsloven § 15-4",
+    "sitat": null,
+    "kilde": "Lov 22. desember 2021 nr. 158 om endringer i skatteforvaltningsloven",
+    "utgiver": "Norsk Lovtidend",
+    "ansvarlig": "Finansdepartementet",
+    "url": "https://lovdata.no/dokument/LTI/lov/2021-12-22-158",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Loven ga § 15-4 nye første og annet ledd og flyttet gammelt annet ledd til tredje. Den sier ikke hva som skjer med gammelt tredje ledd, om søksmål mot andre avgjørelser. Lovdata har tatt leddet ut av dagens tekst.",
+   "hvorfor_det_betyr_noe": "Leseren kan ikke se av endringsloven om leddet er opphevet, og to utgaver av loven kan vise ulik tekst.",
+   "holdes_mot": [
+    {
+     "sted": "§ 15-4",
+     "sitat": "(3) Søksmålsfristen avbrytes dersom det omtvistede spørsmålet klages inn for Sivilombudet.",
+     "dokument": "Skatteforvaltningsloven – sktfvl",
+     "tittel": "Lov om skatteforvaltning (skatteforvaltningsloven)",
+     "eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2016/05/27/14/nor/§15-4",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "(1) Søksmål må reises innen seks måneder etter at avgjørelsen ble sendt den skattepliktige. Søksmål som nevnt i § 15-2 tredje ledd må reises innen seks måneder etter at melding om fastsetting av skattegrunnlaget for kraftanlegg som har betydning for utskrivingen av eiendomsskatt, ble sendt kommunen. Det kan gis oppfriskning for oversittelse av fristen etter reglene i tvisteloven §§ 16-12 til 16-14.\n(2) Ved avvisning av klage der avvisningsspørsmålet behandles etter § 13-4 tredje ledd første punktum, løper søksmålsfristen for det påklagde vedtaket fra avvisningsvedtaket ble sendt den skattepliktige, med mindre søksmålsfristen allerede var utløpt da klagen ble sendt.\n(3) Søksmålsfristen avbrytes dersom det omtvistede spørsmålet klages inn for Sivilombudet. Ny søksmålsfrist på seks måneder løper fra ombudets melding om avsluttet behandling er kommet fram til den skattepliktige, eller fra den skattepliktige blir varslet om myndighetenes svar på ombudets anmodning om fornyet behandling. Søksmålsfristen etter første ledd avbrytes likevel ikke dersom klagen ikke fører til realitetsavgjørelse hos ombudet, og dette skyldes et forsettlig forhold fra den skattepliktiges side."
+    }
+   ],
+   "merknad_om_motkilden": "Funnet ved å holde Lexifinas lovtekst mot Lovdatas. Lexifina har beholdt leddet.",
+   "retting": null,
+   "retting_forklart": "Departementet kan bekrefte at gammelt tredje ledd er opphevet, og få det sagt i neste endringslov.",
+   "vedtatt_ikke_i_kraft": null
+  }
+ ]
+}

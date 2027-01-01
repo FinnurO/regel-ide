@@ -1,0 +1,307 @@
+{
+ "pakke": 9,
+ "funn": [
+  {
+   "id": "rule-fault-32e6b00efd",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "8.3 Tiltak for å lette ferdselen",
+    "sitat": null,
+    "kilde": "Rundskriv T-3/07: Om lov om friluftslivet av 28. juni 1957 nr. 16",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-307-/id475481/#:~:text=Departementets%20myndighet%20til%20%C3%A5%20gi%20inngrepsl%C3%B8yve",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet legger myndigheten til departementet og Direktoratet for naturforvaltning, og sier at kommunen må søke. Etter § 35 kan kommunen nå merke ruter selv og gi organisasjoner rett til det. Departementet gir bare rett til regionale organisasjoner for ruter som berører flere kommuner.",
+   "hvorfor_det_betyr_noe": "Kommuner og turlag kan sende søknaden til feil sted, eller søke om noe kommunen kan gjøre selv.",
+   "holdes_mot": [
+    {
+     "sted": "§ 35",
+     "sitat": "Kommunen kan varde og merke opp ruter og turstier i utmark",
+     "dokument": "Friluftsloven – fril",
+     "tittel": "Lov om friluftslivet (friluftsloven)",
+     "eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor/§35",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen kan varde og merke opp ruter og turstier i utmark, og den kan på bestemte steder bygge klopper eller bruer og sette i verk andre tiltak for å lette ferdselen langs ruter og turstier i utmark.\nKommunen kan gi organisasjoner som har til formål å fremme reise- og friluftsliv, rett til å varde og merke opp ruter og turstier i utmark.\nDepartementet kan gi regionale organisasjoner som har til formål å fremme reise- og friluftsliv, rett som nevnt i første ledd for ruter og turstier som berører flere kommuner.\nRett til å varde og merke opp ruter og turstier i utmark kan utøves uten forutgående skjønn. Tilsvarende gjelder rett til å bygge klopper eller bruer og sette i verk andre tiltak for å lette ferdselen langs ruter og turstier i utmark dersom kommunen eller departementet i det enkelte tilfelle bestemmer det.\nVolder utøvelsen av myndighet skade, kan eieren (eller brukeren) kreve erstatningsspørsmålet avgjort ved skjønn. I saker etter første og annet ledd skal kommunen, og i saker etter tredje ledd skal departementet, erstatte eierens (eller brukerens) skjønnskostnader når ikke skjønnet finner å burde gjøre unntak, fordi erstatningssøkeren har avslått et rimelig forlikstilbud eller uten rimelig grunn har forlangt skjønn. Skjønnet styres av jordskifteretten.\nVed merking av ruter skal eieren (eller brukeren) varsles i god tid før merkingen blir satt i verk. Motsetter han seg merking etter første eller annet ledd, avgjør kommunen om og i tilfelle på hvilken måte merking skal tillates. Tilsvarende avgjør departementet for merking etter tredje ledd."
+    },
+    {
+     "sted": "§ 35",
+     "sitat": "Kommunen kan gi organisasjoner som har til formål å fremme reise- og friluftsliv, rett til å varde og merke opp ruter og turstier i utmark.",
+     "dokument": "Friluftsloven – fril",
+     "tittel": "Lov om friluftslivet (friluftsloven)",
+     "eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/1957/06/28/16/nor/§35",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen kan varde og merke opp ruter og turstier i utmark, og den kan på bestemte steder bygge klopper eller bruer og sette i verk andre tiltak for å lette ferdselen langs ruter og turstier i utmark.\nKommunen kan gi organisasjoner som har til formål å fremme reise- og friluftsliv, rett til å varde og merke opp ruter og turstier i utmark.\nDepartementet kan gi regionale organisasjoner som har til formål å fremme reise- og friluftsliv, rett som nevnt i første ledd for ruter og turstier som berører flere kommuner.\nRett til å varde og merke opp ruter og turstier i utmark kan utøves uten forutgående skjønn. Tilsvarende gjelder rett til å bygge klopper eller bruer og sette i verk andre tiltak for å lette ferdselen langs ruter og turstier i utmark dersom kommunen eller departementet i det enkelte tilfelle bestemmer det.\nVolder utøvelsen av myndighet skade, kan eieren (eller brukeren) kreve erstatningsspørsmålet avgjort ved skjønn. I saker etter første og annet ledd skal kommunen, og i saker etter tredje ledd skal departementet, erstatte eierens (eller brukerens) skjønnskostnader når ikke skjønnet finner å burde gjøre unntak, fordi erstatningssøkeren har avslått et rimelig forlikstilbud eller uten rimelig grunn har forlangt skjønn. Skjønnet styres av jordskifteretten.\nVed merking av ruter skal eieren (eller brukeren) varsles i god tid før merkingen blir satt i verk. Motsetter han seg merking etter første eller annet ledd, avgjør kommunen om og i tilfelle på hvilken måte merking skal tillates. Tilsvarende avgjør departementet for merking etter tredje ledd."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Skriv om kapittel 8.3 etter dagens § 35.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-3da4fd8a24",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "§ 14",
+    "sitat": null,
+    "dokument": "Elsertifikatloven",
+    "tittel": "Lov om elsertifikater",
+    "eli": "https://lovdata.no/eli/lov/2011/06/24/39/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2011/06/24/39/nor/§14",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "En registrert rettighet går foran en rettighet som ikke er registrert eller som er registrert på et senere tidspunkt.\nEn eldre rettighet går uten hensyn til første ledd foran en yngre rettighet, dersom:\nden yngre rettigheten bygger på avtale og erververen av den yngre rettigheten ved registreringen kjente eller burde kjent til den eldre rettigheten, eller\nden yngre rettigheten er ervervet ved arv. Når en rettighet som er ervervet ved avtale er registrert, kan det ikke gjøres gjeldende mot kjøper at selgerens rett ikke var i samsvar med elsertifikatregisterets innhold. Dette gjelder ikke dersom kjøperen var eller burde være kjent med selgerens manglende rett da kjøpet ble registrert, eller ved konflikter mellom kolliderende rettigheter som nevnt i første og annet ledd."
+   },
+   "hva_er_feil": "Reglene om kjøperen står som en del av bokstav b, men de skulle ha vært et eget tredje ledd.",
+   "hvorfor_det_betyr_noe": "Slik det står, ser det ut som reglene bare gjelder rettigheter fra arv. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Lovdata skriver i en fotnote: «Skulle ha vært tredje ledd».",
+   "retting": null,
+   "retting_forklart": "Skill ut setningene fra «Når en rettighet» som et eget tredje ledd.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-6925371e7a",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "Endringen av markedsføringsloven § 39",
+    "sitat": null,
+    "kilde": "Lov 20. mai 2020 nr. 42 om endringer i markedsføringsloven mv.",
+    "utgiver": "Norsk Lovtidend",
+    "ansvarlig": "Barne- og familiedepartementet",
+    "url": "https://lovdata.no/dokument/LTI/lov/2020-05-20-42",
+    "lest": "2026-12-30",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Loven tar regelen om at et vedtak gjelder i fem år, inn i første ledd. Den sier ikke at gammelt fjerde ledd, som hadde samme regel, er opphevet. Lovdata har tatt leddet ut av dagens tekst.",
+   "hvorfor_det_betyr_noe": "Gammelt fjerde ledd gjaldt alle vedtak, mens den nye regelen gjelder forbud, påbud og tvangsmulkt. Leseren kan ikke se av endringsloven at den gamle er borte.",
+   "holdes_mot": [
+    {
+     "sted": "§ 39",
+     "sitat": "Et vedtak etter bokstav a og b gjelder i fem år dersom ikke annet fremgår av vedtaket.",
+     "dokument": "Markedsføringsloven – mfl",
+     "tittel": "Lov om kontroll med markedsføring og avtalevilkår mv. (markedsføringsloven)",
+     "eli": "https://lovdata.no/eli/lov/2009/01/09/2/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2009/01/09/2/nor/§39",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Forbrukertilsynet og Markedsrådet kan, dersom de finner at inngrep tilsies av hensyn som nevnt i § 35 annet ledd, fatte enkeltvedtak om: Et vedtak etter bokstav a og b gjelder i fem år dersom ikke annet fremgår av vedtaket. Vedtaket kan maksimalt gjelde i ti år. Vedtaket kan fornyes.\nforbud eller påbud etter § 40\ntvangsmulkt etter § 41\novertredelsesgebyr etter § 42.\nForbrukertilsynet kan fatte vedtak etter første ledd bokstav a med midlertidig virkning dersom det er rimelig grunn til å anta at det foreligger brudd på bestemmelser som Forbrukertilsynet fører tilsyn med etter § 35, og det foreligger en risiko for alvorlig skade på forbrukernes interesser. Et vedtak med midlertidig virkning skal gjelde for en bestemt tid som ikke kan overstige tre uker fra virkningstidspunktet. Vedtaket kan fornyes dersom vilkårene i første punktum er oppfylt.\nVedtak etter første og annet ledd kan også rettes mot medvirkere. Dette gjelder likevel ikke ved vedtak mot reklame i strid med kringkastingsloven § 3-1 første ledd og forskrifter gitt i medhold av kringkastingsloven § 3-1 tredje ledd. § 48 femte ledd gjelder tilsvarende.\nSøksmål over Markedsrådets eller Forbrukertilsynets vedtak må reises innen seks måneder fra parten mottok underretning om vedtaket. Fristen beregnes etter reglene i domstolloven §§ 148 og 149. Det kan gis oppfriskning for oversittelse av fristen etter reglene i tvisteloven §§ 16-12 til 16-14."
+    }
+   ],
+   "merknad_om_motkilden": "Funnet ved å holde Lexifinas lovtekst mot Lovdatas. Lexifina har beholdt leddet.",
+   "retting": null,
+   "retting_forklart": "Departementet kan bekrefte at gammelt fjerde ledd er opphevet, og få det sagt i neste endringslov.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d0e5ccbb18",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "5.2.11 Priskontroll ved erverv av landbrukseiendom, § 9 a, side 41 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv M-1/2021: Konsesjon, priskontroll og boplikt",
+    "utgiver": "Landbruks- og matdepartementet",
+    "ansvarlig": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf#page=41",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at det ikke skal være priskontroll på bebygd skogeiendom, uansett størrelse. Loven sier det motsatte når eiendommen har mer enn 500 dekar produktiv skog. Rundskrivet sier på side 40 at lovendringen fra 1. juli 2025 ikke er innarbeidet.",
+   "hvorfor_det_betyr_noe": "En kommune som bare leser denne setningen, kan la være å gjøre en kontroll loven krever.",
+   "holdes_mot": [
+    {
+     "sted": "§ 9 a",
+     "sitat": "For bebygd eiendom gjelder første punktum bare dersom eiendommen har mer enn 35 dekar fulldyrka og overflatedyrka jord, eller dersom den består av mer enn 500 dekar produktiv skog.",
+     "dokument": "Konsesjonsloven – konsl",
+     "tittel": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+     "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor/§9a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Ved avgjørelse av en søknad om konsesjon på erverv av eiendom som skal nyttes til landbruksformål, skal det, i tillegg til momentene som er nevnt i § 9, legges særlig vekt på om den avtalte prisen tilgodeser en samfunnsmessig forsvarlig prisutvikling. For bebygd eiendom gjelder første punktum bare dersom eiendommen har mer enn 35 dekar fulldyrka og overflatedyrka jord, eller dersom den består av mer enn 500 dekar produktiv skog.\nEieren av en eiendom som er omfattet av priskontroll etter første ledd, kan kreve en bindende forhåndsuttalelse fra konsesjonsmyndigheten om hvor høy pris som kan godtas.\nDepartementet kan gi forskrift om at prisvurderingen etter første ledd skal unnlates ved erverv av bebygd eiendom med et brukbart bolighus, dersom den avtalte prisen ikke overstiger en fastsatt beløpsgrense."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Skriv at priskontroll bare faller bort når eiendommen verken har mer enn 35 dekar dyrka jord eller mer enn 500 dekar produktiv skog.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-e581ef1442",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "fotnote 24, side 64 i PDF-en",
+    "sitat": null,
+    "kilde": "Rundskriv M-1/2021: Konsesjon, priskontroll og boplikt",
+    "utgiver": "Landbruks- og matdepartementet",
+    "ansvarlig": "Landbruks- og matdepartementet",
+    "url": "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf#page=64",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Fotnoten sier at fristregelen for den som ikke bygger på tomten, er uten innhold for nye kjøp. Byggeplikten i § 4 andre ledd er tatt inn i loven igjen fra 1. januar 2026, så regelen har innhold. Fotnoten sier også at § 13 tredje ledd nr. 3 skal vise til § 4 andre og tredje ledd. I dag passer lovens egen henvisning til tredje og fjerde ledd.",
+   "hvorfor_det_betyr_noe": "Leseren kan tro at det ikke får følger å la være å bygge innen fem år.",
+   "holdes_mot": [
+    {
+     "sted": "§ 4",
+     "sitat": "Konsesjonsfriheten etter første ledd nr. 1 og 2 er betinget av at tomten blir bebygd innen fem år.",
+     "dokument": "Konsesjonsloven – konsl",
+     "tittel": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+     "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor/§4",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Konsesjon er ikke nødvendig ved erverv av:\nubebygde enkelttomter for bolig, fritidshus eller naust, dersom tomten ikke er større enn 2 dekar og er godkjent fradelt etter plan- og bygningsloven og jordlova.\nubebygde enkelttomter for bolig eller fritidshus som ligger i et område som i kommuneplanens arealdel eller reguleringsplan etter plan- og bygningsloven er utlagt til bebyggelse og anlegg, og der tomteinndeling er foretatt eller godkjent av bygningsmyndighetene.\nandre ubebygde arealer, dersom de ligger i et område som i reguleringsplan er regulert til annet enn landbruks-, natur- og friluftsformål samt reindrift, eller som i kommuneplanens arealdel er lagt ut til bebyggelse og anlegg.\nbebygd eiendom, ikke over 100 dekar, der fulldyrka og overflatedyrka jord ikke er mer enn 35 dekar.\nKonsesjonsfriheten etter første ledd nr. 1 og 2 er betinget av at tomten blir bebygd innen fem år.\nKonsesjonsfriheten etter første ledd nr. 3 er betinget av at erververen ikke foretar bruksendring i strid med planen.\nI områder som er regulert i reguleringsplan, er konsesjonsfriheten etter første ledd nr. 4 betinget av at erververen ikke foretar bruksendring i strid med planen. Det samme gjelder når eiendommen i kommuneplanens arealdel er lagt ut til bebyggelse og anlegg eller til landbruks-, natur- og friluftsformål samt reindrift. Konsesjonsfriheten etter første ledd nr. 4 kan settes ut av kraft ved forskrift etter § 7 første ledd."
+    },
+    {
+     "sted": "§ 13",
+     "sitat": "erververen unnlater å bygge innen 5 år i strid med § 4 annet ledd.",
+     "dokument": "Konsesjonsloven – konsl",
+     "tittel": "Lov om konsesjon ved erverv av fast eiendom mv. (konsesjonsloven)",
+     "eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2003/11/28/98/nor/§13",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Søknad etter § 12 skal sendes til ordføreren innen fire uker etter at avtalen om overdragelsen ble gjort eller erververen fikk rådighet over eiendommen. Ved tvangssalg regnes fristen fra stadfestelsen av budet. Namsretten skal sende melding til departementet når den stadfester et bud fra en kjøper som trenger konsesjon til ervervet.\nOverholdes ikke reglene i første ledd, skal Kongen sette en frist for erververen til å søke om konsesjon.\nKongen kan sette en frist for erververen til å søke konsesjon dersom:\ntidsgrensen for tvangsbruk etter § 3 annet ledd overskrides.\nerververen unnlater å bygge innen 5 år i strid med § 4 annet ledd.\nerververen foretar bruksendring i strid med plan i henhold til § 4 tredje eller fjerde ledd.\nerverver som nevnt i § 5 første ledd nr. 1 eller 2 ikke overholder boplikten etter § 5 annet ledd.\nerverver som nevnt i § 5 første ledd nr. 5 ikke overholder fristen for videresalg.\nkravet til bosetting etter § 7 tredje ledd jf. § 6 ikke overholdes.\nOversittes fristen for å søke konsesjon kommer § 19 tilsvarende til anvendelse."
+    }
+   ],
+   "merknad_om_motkilden": "§ 4 ble endret ved lov 6. juni 2025 nr. 27, i kraft 1. januar 2026. Rundskrivet sier i punkt 3.1.1 selv at tomten må bebygges innen fem år.",
+   "retting": null,
+   "retting_forklart": "Ta ut fotnoten, eller skriv at den bare gjelder kjøp i tiden da byggeplikten var opphevet.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ee40d8070d",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "§ 10-7",
+    "sitat": null,
+    "dokument": "Merverdiavgiftsloven – mval",
+    "tittel": "Lov om merverdiavgift (merverdiavgiftsloven)",
+    "eli": "https://lovdata.no/eli/lov/2009/06/19/58/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2009/06/19/58/nor/§10-7",
+    "sitat_ordrett_i_korpus": false,
+    "korpustekst": "(1) Den som ikke er avgiftssubjekt har rett til refusjon av merverdiavgift betalt ved innførsel dersom\nvaren gjenutføres i uforandret stand fordi varen er feilsendt, feilbestilt eller ikke levert som avtalt\nvaren gjenutføres etter tollavgiftsloven § 7-2 første og annet ledd\nvaren gjenutføres og kunne vært deklarert for prosedyren midlertidig innførsel etter vareførselsloven § 4-6 ved innførselen\nvaren gjenutføres i andre tilfeller enn nevnt i bokstav a til c og det foreligger særlige grunner\n(2) For varer som gjenutføres, jf. første ledd bokstav a til d, er det et vilkår for refusjon at varen gjenutføres innen ett år etter innførselen. Fristen kan i særlige tilfeller forlenges. Kravet om gjenutførsel kan frafalles dersom varen blir tilintetgjort under kontroll av eller etter avtale med tollmyndighetene mot at den som var ansvarlig for merverdiavgiften etter § 11-1 første ledd bærer kostnadene."
+   },
+   "hva_er_feil": "Overskriften lover en regel om feildeklarerte varer, men paragrafen har ingen slik regel.",
+   "hvorfor_det_betyr_noe": "Leseren kan tro at feildeklarering gir rett til refusjon etter denne paragrafen.",
+   "holdes_mot": [
+    {
+     "sted": "§ 10-7",
+     "sitat": "varen gjenutføres i andre tilfeller enn nevnt i bokstav a til c",
+     "dokument": "Merverdiavgiftsloven – mval",
+     "tittel": "Lov om merverdiavgift (merverdiavgiftsloven)",
+     "eli": "https://lovdata.no/eli/lov/2009/06/19/58/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/lov/2009/06/19/58/nor/§10-7",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "(1) Den som ikke er avgiftssubjekt har rett til refusjon av merverdiavgift betalt ved innførsel dersom\nvaren gjenutføres i uforandret stand fordi varen er feilsendt, feilbestilt eller ikke levert som avtalt\nvaren gjenutføres etter tollavgiftsloven § 7-2 første og annet ledd\nvaren gjenutføres og kunne vært deklarert for prosedyren midlertidig innførsel etter vareførselsloven § 4-6 ved innførselen\nvaren gjenutføres i andre tilfeller enn nevnt i bokstav a til c og det foreligger særlige grunner\n(2) For varer som gjenutføres, jf. første ledd bokstav a til d, er det et vilkår for refusjon at varen gjenutføres innen ett år etter innførselen. Fristen kan i særlige tilfeller forlenges. Kravet om gjenutførsel kan frafalles dersom varen blir tilintetgjort under kontroll av eller etter avtale med tollmyndighetene mot at den som var ansvarlig for merverdiavgiften etter § 11-1 første ledd bærer kostnadene."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": " eller er feildeklarert",
+    "to": ""
+   },
+   "retting_forklart": "Ta ut «eller er feildeklarert» i overskriften.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f568fd4885",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "§ 19",
+    "sitat": null,
+    "dokument": "Eigedomsskattelova",
+    "tittel": "Lov om eigedomsskatt til kommunane (eigedomsskattelova)",
+    "eli": "https://lovdata.no/eli/lov/1975/06/06/29/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1975/06/06/29/nor/§19",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Skattytaren kan klage på den utskrivne eigedomsskatten. Klaga må gjevast inn skriftleg til eigedomsskattekontoret innan seks veker frå det seinaste tidspunktet av den dagen det vart kunngjort at eigedomsskattelista var utlagd eller dagen skattesetelen vart sendt i samsvar med § 14. Klage over verdet kan bli fremja kvart år i samband med den årlege utskrivinga av eigedomsskatt, dersom det ikkje er klaga på same grunnlag tidlegare år.\nFor anlegg for produksjon av elektrisk kraft og bustader som vert verdsette etter § 8 C, kan klaga ikkje gjelda det verdet som er sett på eigedomen ved fastsetjinga av formues- og inntektsskatt, jf. skatteforvaltningsloven § 13-2 fjerde ledd.\nEr eigedomen bortleigd og skal leigaren svara eigedomsskatten, har leigaren likevel høve til å klaga over det verdet som ligg til grunn for eigedomsskatten. Klaga må vera sett fram for skattekontoret, innan fristen som er nemnd i første leden. Avgjerd i klagesaka får verknad også for formueslikninga åt eigaren."
+   },
+   "hva_er_feil": "Setningen sier at en avgjørelse om eiendomsskatt også virker for eierens formuesskatt. Den bygger på en felles verdsetting som ifølge Lovdata aldri ble innført.",
+   "hvorfor_det_betyr_noe": "Eieren kan tro at en klage på eiendomsskatten også endrer formuesskatten.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Lovdata skriver i en fotnote: «Siste punktum er truleg ein inkurie, for den samme ordninga av verdsetjingane som var føresetnaden, er ikkje gjort».",
+   "retting": null,
+   "retting_forklart": "Departementet må avgjøre om setningen skal tas ut.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f5a2b2bc66",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "§ 11",
+    "sitat": null,
+    "dokument": "Forskrift om godkjenning av kvalifikasjoner",
+    "tittel": "Forskrift om godkjenning av yrkeskvalifikasjoner for styrer og pedagogisk leder i barnehage fra annen stat",
+    "eli": "https://lovdata.no/eli/forskrift/2008/09/12/1071/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2008/09/12/1071/nor/§11",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Direktoratet for høyere utdanning og kompetanse skal bekrefte at søknaden er mottatt innen en måned etter at den er mottatt og informere søkeren om eventuelle mangler ved søknaden.\nDirektoratet for høyere utdanning og kompetanse skal avgjøre søknaden så raskt som mulig og senest innen fire måneder etter at all nødvendig dokumentasjon er framlagt.\nDirektoratet for høyere utdanning og kompetanses vedtak eller mangel på vedtak, kan påklages til Kunnskapsdepartementet."
+   },
+   "hva_er_feil": "To forskrifter peker på hver sin klageinstans for vedtak om godkjenning av utenlandsk yrkesutdanning for barnehagen. Denne sier at klagen går til Kunnskapsdepartementet. Forskriften om klagenemnda sier at nemnda behandler klagen.",
+   "hvorfor_det_betyr_noe": "Den som får avslag på å få utdanningen sin godkjent som styrer eller pedagogisk leder i barnehage, kan sende klagen til feil sted.",
+   "holdes_mot": [
+    {
+     "sted": "§ 6",
+     "sitat": "Klagenemnda skal også behandle klager over enkeltvedtak om godkjenning av utenlandske yrkeskvalifikasjoner som lærer etter opplæringsloven § 17-3 , og som styrer og pedagogisk leder i barnehage etter barnehageloven §§ 24 og 25",
+     "dokument": "Forskrift om enkelte klagenemnder på Kunnskapsdepartementets område",
+     "tittel": "Forskrift om enkelte klagenemnder på Kunnskapsdepartementets område",
+     "eli": "https://lovdata.no/eli/forskrift/2025/07/02/1462/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2025/07/02/1462/nor/§6",
+     "sitat_ordrett_i_korpus": false,
+     "korpustekst": "Klagenemnda skal behandle klager over enkeltvedtak om godkjenning av utenlandsk fag- og yrkesopplæring etter opplæringsloven § 23-3, om generell godkjenning av utenlandsk fagskoleutdanning etter fagskoleloven § 7, og om generell godkjenning av utenlandsk høyere utdanning etter universitets- og høyskoleloven §§ 9-7 og 9-8.\nKlagenemnda skal også behandle klager over enkeltvedtak om godkjenning av utenlandske yrkeskvalifikasjoner som lærer etter opplæringsloven § 17-3, og som styrer og pedagogisk leder i barnehage etter barnehageloven §§ 24 og 25."
+    }
+   ],
+   "merknad_om_motkilden": "Regel-IDE fant motstriden først og har den på sin egen liste: https://finnuro.github.io/regel-ide/funn/.",
+   "retting": null,
+   "retting_forklart": "Kunnskapsdepartementet må avgjøre hvem som er klageinstans. Regelen om klagenemnda er den nyeste, så trolig er det § 11 som skal endres.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f8c90359f9",
+   "type": "logikk",
+   "funnsted": {
+    "sted": "Kjøring i utmarksnæring for fastboende, § 5 første ledd bokstav d",
+    "sitat": null,
+    "kilde": "Rundskriv T-1/96: Om lov om motorferdsel i utmark og vassdrag av 10. juni 1977 nr. 82",
+    "utgiver": "Miljøverndepartementet",
+    "ansvarlig": "Klima- og miljødepartementet",
+    "url": "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/#:~:text=Begrepet%20utmarksn%C3%A6ring%20m%C3%A5%20tolkes%20restriktivt%20slik%20at",
+    "lest": "2026-12-25",
+    "korpus": "ikke i korpuset (åpen kilde, les på url)"
+   },
+   "hva_er_feil": "Rundskrivet sier at transport for turister ikke regnes som utmarksnæring. Forskriften § 5 a sier nå at turist- og reiselivsnæring er utmarksnæring, og at kommunen kan tillate transport av materiell og utstyr.",
+   "hvorfor_det_betyr_noe": "En kommune som følger rundskrivet, kan avslå søknader den nå har lov til å innvilge.",
+   "holdes_mot": [
+    {
+     "sted": "§ 5 a",
+     "sitat": "Som utmarksnæring regnes drift av utleiehytter, næringsmessig høsting av naturgoder, turist- og reiselivsnæring mv.",
+     "dokument": "Forskrift for bruk av motorkjøretøyer i utmark etc.",
+     "tittel": "Forskrift for bruk av motorkjøretøyer i utmark og på islagte vassdrag",
+     "eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/§5a",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "Kommunen kan etter søknad gi tillatelse til bruk av motorkjøretøy til transport av materiell og utstyr i forbindelse med utmarksnæring. Som utmarksnæring regnes drift av utleiehytter, næringsmessig høsting av naturgoder, turist- og reiselivsnæring mv., forutsatt at virksomheten er registrert i Enhetsregisteret.\nFørste gangs tillatelse kan gis for inntil to år. Dersom den næringsdrivende etter utløpet av prøveperioden kan dokumentere en samlet omsetning som gjør at virksomheten som tillatelsen gjelder er momspliktig, kan tillatelsen forlenges med fire år av gangen.\nTillatelse etter første ledd kan på barmark kun gis for transport langs traktorvei, likevel slik at det i Finnmark også kan gis slik tillatelse langs godt etablerte barmarkstraseer.\nPå snødekt mark skal kjøring etter første ledd skje langs nærmere bestemte traseer, dersom kommunen anviser slike."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Skriv om avsnittet etter § 5 a: transport av materiell og utstyr kan tillates, også for reiselivsnæring som er registrert i Enhetsregisteret.",
+   "vedtatt_ikke_i_kraft": "Stortinget har vedtatt en ny motorferdsellov (19. juni 2026 nr. 53). Den er ikke i kraft ennå, og rundskrivet er ikke sammenlignet med den."
+  }
+ ]
+}
