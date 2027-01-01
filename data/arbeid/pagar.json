@@ -2,29 +2,34 @@
  "_kilde": "Håndskrevet. Arbeidet som er satt i gang, men ikke flettet. Statusen oppdateres når arbeidet er flettet.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
  "_vedlikehold": "Når et arbeid er flettet: fjern det her, legg merknaden for PR-en i pr-merknader.json og kjør nettside/tools/eksporter-arbeidslogg.py. Nytt arbeid legges til når det starter.",
- "oppdatert": "2026-12-26",
+ "oppdatert": "2027-01-01",
  "merknad": "Statusen oppdateres når arbeidet er flettet. Da flytter det til «Hva som er gjort».",
  "arbeid": [
   {
-   "id": "p-lokale-regler-4",
+   "id": "p-lokale-regler-5",
    "tema": "Kommunenes tjenester",
    "startet": "2026-12-26",
-   "tittel": "Lokale regler under ett over terskelen",
-   "beskrivelse": "De sikre lokale reglene holder terskelen, men alle koblede regler sett under ett gjør det ikke (42 av 60). Sider som ikke er en regel, høringsutkast, utløpte versjoner og private aktører tas ut av koblingen, og helheten måles på nytt.",
+   "tittel": "Lokale regler: kildekontroll og bedre kobling",
+   "beskrivelse": "631 poster som ikke er en regel, som lenkesider, utløpte regulativ og utkast, tas ut av koblingen. En måling i runde 4 viste at koblingen ble dårligere, blant annet fordi gebyrforskrifter ble koblet bare til matrikkeltjenestene. Den er derfor ikke publisert. Koblingen rettes og måles på nytt med nye utvalg før noe publiseres.",
    "relatert": [
     616
    ]
   },
   {
-   "id": "p-fsm-generator",
-   "tema": "Fylkeskommunenes og statsforvalternes tjenester",
-   "startet": "2026-12-26",
-   "tittel": "Reproduserbar generator, jordlova-tjenestene og kontroll av det som er rettet",
-   "beskrivelse": "Generatoren for fylkeskommunenes og statsforvalternes tjenester skal gi samme resultat hver gang. Tjenester der kommunens myndighet bare er delegert fra staten, får tildelingen inn i hjemmelen. Det som er rettet etter tidligere målinger, kontrolleres av to nye juristagenter.",
-   "relatert": [
-    615,
-    617
-   ]
+   "id": "p-lovdata-datasett",
+   "tema": "Rettskildene",
+   "startet": "2027-01-01",
+   "tittel": "De 25 sentrale forskriftene som mangler",
+   "beskrivelse": "Importen stoppet på 25 forskrifter med en struktur parseren ikke kjente, blant dem forurensningsforskriften. Lovdatas åpne datasett lastes ned på nytt, parseren rettes med tester, og forskriftene importeres.",
+   "relatert": []
+  },
+  {
+   "id": "p-feilliste",
+   "tema": "Rettskildene",
+   "startet": "2027-01-01",
+   "tittel": "Mulige feil i regelverket fra forvaltningstvilling.no",
+   "beskrivelse": "forvaltningstvilling.no har en åpen liste med om lag 940 mulige feil i lovverket, som utdaterte henvisninger. To juristagenter vurderer et utvalg per feiltype, og bare typer som holder terskelen, publiseres som målt sikre.",
+   "relatert": []
   }
  ]
 }
