@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-arbeidslogg.py: gh pr list --state merged --repo FinnurO/regel-ide (nummer, tittel, flettetidspunkt, lenke) og de håndskrevne merknadene i arbeid/pr-merknader.json. Målingene er regnet fra k av n og kontrollert mot data/fasit/presisjon.json.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2026-12-26T00:03:39Z",
+ "eksportert": "2027-01-01T21:19:56Z",
  "repo": "FinnurO/regel-ide",
  "fra_pr": 583,
  "terskel": {
@@ -10,14 +10,62 @@
   "tekst": "Sikker betyr presisjon minst 0,9 og nedre grense i Wilson-intervallet (95 %) minst 0,8, målt av to uavhengige juristagenter (KI). Et svar er riktig bare når begge sier riktig, og usikker teller som feil."
  },
  "teller": {
-  "logg": 30,
+  "logg": 34,
   "andre": 6,
   "ikke_beskrevet": 0,
-  "beslutninger": 23,
-  "sporsmal": 8,
-  "pagar": 2
+  "beslutninger": 26,
+  "sporsmal": 7,
+  "pagar": 3
  },
  "logg": [
+  {
+   "nr": 622,
+   "dato": "2027-01-01",
+   "flettet": "2027-01-01T21:00:17Z",
+   "tittel": "LICENSE: ren MIT-tekst",
+   "url": "https://github.com/FinnurO/regel-ide/pull/622",
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Lisensfila inneholder nå bare MIT-teksten, slik at GitHub gjenkjenner lisensen.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
+  {
+   "nr": 621,
+   "dato": "2027-01-01",
+   "flettet": "2027-01-01T20:54:03Z",
+   "tittel": "Åpen lisens: MIT for koden, NLOD 2.0 for data, dokumentasjon og nettside",
+   "url": "https://github.com/FinnurO/regel-ide/pull/621",
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Hele repoet har åpen lisens. Koden er MIT, og data, dokumentasjon og nettside er NLOD 2.0. Innhold fra andre, som lovtekst fra Lovdata, beholder sine egne vilkår.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
+  {
+   "nr": 620,
+   "dato": "2026-12-26",
+   "flettet": "2026-12-26T00:58:52Z",
+   "tittel": "FSM-generatoren reproduserbar, jordlova-mønsteret og kontrollmåling 6",
+   "url": "https://github.com/FinnurO/regel-ide/pull/620",
+   "kategori": "retting",
+   "omrade": "Fylkeskommunenes og statsforvalternes tjenester",
+   "sammendrag": "Generatoren for fylkeskommunenes og statsforvalternes tjenester gir nå samme resultat hver gang. Før var den avhengig av lokale filer. Jordlova-tjenestene har fått kommunens tildeling i hjemmelen. Tjenester som var rettet etter tidligere målinger, er kontrollert av to nye juristagenter.",
+   "presisjon": [],
+   "ikke_malt": "Kontrollen endrer status per tjeneste, ikke presisjonen for regelen. Det som ble funnet feil, er rettet og står som usikkert til det er målt på nytt."
+  },
+  {
+   "nr": 619,
+   "dato": "2026-12-26",
+   "flettet": "2026-12-26T00:07:55Z",
+   "tittel": "Arbeidssiden: #617 og #618",
+   "url": "https://github.com/FinnurO/regel-ide/pull/619",
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #617 og #618.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
   {
    "nr": 617,
    "dato": "2026-12-26",

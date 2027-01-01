@@ -418,6 +418,54 @@
    "pr": [
     617
    ]
+  },
+  {
+   "id": "b-lisens",
+   "dato": "2027-01-01",
+   "tema": "Åpenhet",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Hele repoet skal ha åpen lisens: MIT for koden og NLOD 2.0 for data, dokumentasjon og nettside.",
+   "begrunnelse": "Andre prosjekter skal kunne bruke og bygge videre på arbeidet, også kommersielt. NLOD 2.0 er den norske lisensen for offentlige data.",
+   "kilder": [
+    {
+     "tekst": "LISENS.md",
+     "sti": "LISENS.md"
+    }
+   ],
+   "pr": [
+    621,
+    622
+   ]
+  },
+  {
+   "id": "b-lovdata-datasett",
+   "dato": "2027-01-01",
+   "tema": "Rettskildene",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Lovdatas åpne datasett for sentrale forskrifter kan lastes ned på nytt fra Lovdatas åpne API. Nettstedet lovdata.no brukes fortsatt ikke, og lokale forskrifter hentes fra kommunene selv.",
+   "begrunnelse": "25 sentrale forskrifter mangler i korpuset, blant dem forurensningsforskriften. Datasettet er åpent under NLOD 2.0.",
+   "kilder": [
+    {
+     "tekst": "docs/05 §1",
+     "sti": "docs/05-arkitektur-og-nfk.md"
+    }
+   ],
+   "pr": []
+  },
+  {
+   "id": "b-feilliste",
+   "dato": "2027-01-01",
+   "tema": "Rettskildene",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Listen over mulige feil i regelverket fra forvaltningstvilling.no brukes som innspill. Bare feiltyper som holder terskelen etter måling med to juristagenter, publiseres som sikre.",
+   "begrunnelse": "Listen er åpen (Apache-2.0), men ikke kontrollert av jurist. Måling gjør den brukbar uten å overta usikkerheten.",
+   "kilder": [
+    {
+     "tekst": "forvaltningstvilling.no",
+     "sti": "https://forvaltningstvilling.no/"
+    }
+   ],
+   "pr": []
   }
  ]
 }
