@@ -1,0 +1,613 @@
+{
+ "beskrivelse": "Måling av runde 4 av koblingen av lokale regler til kommunemasterne (koblingen 2026-12-26, målt 2027-01-01 mot referansedatoen 2026-12-26), etter rettingene og kildekontrollen. To delmengder skrevet inn i repoet før trekningen (alle og sikre), 60 kort hver, uten postene som er lest for å lage reglene. To nye juristagenter per kort som ikke så rettingene eller tidligere målinger, mot kommunens egen side eller den lagrede teksten, aldri lovdata.no. Riktig = begge sier riktig om reell, vedtatt og gjeldende lokal regel og koblingen (master og avvikstype); usikker teller som feil. Terskelen regnes eksakt.",
+ "dato": "2027-01-01",
+ "terskel": {
+  "presisjon": 0.9,
+  "nedre_wilson95": 0.8
+ },
+ "metode": "to juristagenter (KI), Agent-verktøyet; usikker = feil",
+ "kriterier": {
+  "alle": {
+   "fro": 20261262,
+   "populasjon": 1113,
+   "n": 60,
+   "beskrivelse": "Alle postene som er koblet til minst én master etter rettingene og kildekontrollen i runde 4 (helheten), uten postene som er lest for å lage reglene",
+   "a_reell": {
+    "riktige": 55,
+    "n": 60,
+    "presisjon": 0.917,
+    "wilson95": [
+     0.819,
+     0.964
+    ],
+    "over_terskel": true
+   },
+   "b_kobling": {
+    "riktige": 39,
+    "n": 60,
+    "presisjon": 0.65,
+    "wilson95": [
+     0.524,
+     0.758
+    ],
+    "over_terskel": false
+   },
+   "a_og_b": {
+    "riktige": 36,
+    "n": 60,
+    "presisjon": 0.6,
+    "wilson95": [
+     0.474,
+     0.714
+    ],
+    "over_terskel": false,
+    "wilson95_eksakt": [
+     0.47365824394206846,
+     0.714306969962345
+    ]
+   },
+   "per_jurist": {
+    "j1": {
+     "a_og_b": 43
+    },
+    "j2": {
+     "a_og_b": 36
+    }
+   },
+   "c_hjemmel": {
+    "riktige": 26,
+    "n": 36,
+    "presisjon": 0.722,
+    "wilson95": [
+     0.56,
+     0.842
+    ],
+    "over_terskel": false
+   },
+   "c_hjemmel_lest": {
+    "riktige": 11,
+    "n": 13,
+    "presisjon": 0.846,
+    "wilson95": [
+     0.578,
+     0.957
+    ],
+    "over_terskel": false
+   },
+   "ikke_riktig": {
+    "10226df5f2fc": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Regulativet omfatter også gebyr for reguleringsplaner og seksjonering (pkt. 22), så pbl-privat-plan og seksjonering mangler.",
+     "begrunnelse_j2": "Siden inneholder også satser for reguleringsplan, delingssak og seksjonering, så pbl-privat-plan, matr-deling og seksjonering mangler."
+    },
+    "dbf5b4075510": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften gjelder gebyr etter pbl, eierseksjonsloven og matrikkellova; pbl-tillatelse (byggesak, som siden nevner uttrykkelig) og seksjonering mangler, trolig også pbl-privat-plan.",
+     "begrunnelse_j2": "Forskriften gjelder også byggesak, plan og eierseksjonering, så pbl-tillatelse, pbl-privat-plan og seksjonering mangler ved siden av matrikkelmasterne."
+    },
+    "f5a636e83539": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Det meste av regulativet er tilknytnings- og årsgebyr for vann og avløp, så va-tilknytning mangler; bare avl-slam er koblet.",
+     "begrunnelse_j2": "Kilden har også tilknytnings-, abonnements- og forbruksgebyr for vann og avløp, så va-tilknytning (egenbetaling) mangler."
+    },
+    "d66fa57b01ef": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Dette er en polsk oversettelse av de vedtatte barnehagevedtektene, ikke den vedtatte teksten, og gir et duplikat av den norske regelen.",
+     "begrunnelse_j2": "Dette er en polsk oversettelse av barnehagevedtektene, en informasjonsversjon og ikke den vedtatte norske teksten; den dupliserer den egentlige regelen."
+    },
+    "2978910672f3": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Dette er en ren gebyrforskrift (avgiftsplikt, avgiftsform, satser), så avvikstypen skulle vært egenbetaling, ikke lokal_forskrift.",
+     "begrunnelse_j2": "Dette er en ren gebyrforskrift (avgiftsplikt og beregning), så avvikstypen skal være egenbetaling og ikke lokal_forskrift."
+    },
+    "28bc94e0253b": {
+     "a_reell": [
+      "usikker",
+      "usikker"
+     ],
+     "b_kobling": [
+      "usikker",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Siden under «Tømming av slam fra slamavskillere» viser bare «kommunens andel kr 363», uten år eller hva gebyret dekker. / Det er uklart om beløpet gjelder husholdningsrenovasjon eller slamtømming, siden det står i slamkapitlet.",
+     "begrunnelse_j2": "Siden oppgir bare «kommunens andel kr 363» uten årstall og uten hele gebyret, så det er uklart om den gjengir et gjeldende gebyrvedtak."
+    },
+    "2972ab6b49ea": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Eiendomsskattevedtekter etter esktl. § 10 er vedtekter og ikke forskrift, så avvikstypen burde vært egne_vilkar og ikke lokal_forskrift."
+    },
+    "9e1eb3952474": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Vedtekter etter esktl. § 10 er ikke forskrift, så avvikstypen burde vært egne_vilkar og ikke lokal_forskrift."
+    },
+    "477790da2e2c": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Lenketeksten sier oppmåling, men filen er byggesaksgebyret; koblingen til bare matrikkelmastere mangler pbl-tillatelse og passer trolig ikke innholdet.",
+     "begrunnelse_j2": "Dokumentet er byggesaksgebyr, så pbl-tillatelse mangler, og arealoverføring, grensejustering og klarlegging er feil."
+    },
+    "eb983fa45772": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Vedtekter etter esktl. § 10 er ikke forskrift, så avvikstypen burde vært egne_vilkar."
+    },
+    "90963cd2d957": {
+     "a_reell": [
+      "usikker",
+      "usikker"
+     ],
+     "b_kobling": [
+      "riktig",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Handlingsplanen er fra 2021 (filnavn 22032021) og gjelder trolig forrige kommunestyreperiode; om den fortsatt gjaldt i desember 2026 kunne ikke avklares, og PDF-en var ikke lesbar.",
+     "begrunnelse_j2": "Handlingsplanen er fra mars 2021 og gjaldt trolig bevillingsperioden 2020–2024; PDF-en var ikke lesbar, og siden oppgir ingen gyldighet. / Slike planer har normalt også retningslinjer for bevilling for en enkelt anledning (alk-enkelt); det kunne ikke kontrolleres."
+    },
+    "03ef4c85be0f": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Kapitlet har også gebyr for delingssøknad, så matr-deling mangler ved siden av pbl-tillatelse."
+    },
+    "4348d1a674be": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Vedtekter etter esktl. § 10 er ikke forskrift, så avvikstypen burde vært egne_vilkar."
+    },
+    "9680edf5b8a4": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften dekker også plan og geodata (oppmåling/matrikkel), så pbl-privat-plan og matrikkelmasterne mangler.",
+     "begrunnelse_j2": "Forskriften dekker også plan og geodata/oppmåling, så pbl-privat-plan, matrikkelmasterne og trolig seksjonering mangler."
+    },
+    "01d13d025261": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Informasjonsside uten satser; den forklarer gebyrstrukturen og lenker videre til «Gjeldende priser».",
+     "begrunnelse_j2": "Siden forklarer bare gebyrmodellen uten satser eller årstall og viser til en egen side med «gjeldende priser»."
+    },
+    "b7c7ebc9eb12": {
+     "a_reell": [
+      "usikker",
+      "usikker"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "PDF-en er laget 16.1.2024 til regulativet som gjaldt fra 1.1.2024, og artikkelen er merket som mulig utdatert. Om satsene fortsatt gjaldt i desember 2026 kunne ikke avklares, og PDF-en var ikke lesbar.",
+     "begrunnelse_j2": "PDF-en hører til betalingsregulativet fra 1.1.2024 (laget 16.1.2024), og det er uklart om 2024-satsene fortsatt gjaldt i desember 2026."
+    },
+    "50c404077e05": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Regelen heter «Forskrift om vedtekter for de kommunale skolefritidsordningene» og er SFO-forskriften etter § 4-5, så avvikstypen skulle vært lokal_forskrift, ikke egne_vilkar.",
+     "begrunnelse_j2": "Regelen er gitt som forskrift (jf. opplæringslova § 4-5), så avvikstypen skal være lokal_forskrift og ikke egne_vilkar."
+    },
+    "423e8f26384a": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Regulativet omfatter plansaker, så pbl-privat-plan mangler (trolig også seksjonering).",
+     "begrunnelse_j2": "Regulativet dekker plan etter tittelen, så pbl-privat-plan mangler (trolig også seksjonering)."
+    },
+    "40ef427faf1d": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften regulerer feiing, tilsyn og brannforebygging og har i tillegg gebyrregler; etter definisjonen er den lokal_forskrift, ikke egenbetaling.",
+     "begrunnelse_j2": "Kilden er en forskrift om feiing, tilsyn og brannforebygging med gebyrregler; etter definisjonen er det lokal_forskrift og ikke egenbetaling."
+    },
+    "16438f9392a8": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "SFO-regler om opptak, betaling og oppsigelse er forskrift (opplæringslova § 4-5 og Udirs syn), så avvikstypen skal være lokal_forskrift og ikke egne_vilkar."
+    },
+    "f4453f55c0e4": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Siden har ingen SFO-satser, så koblingen til skole-sfo er feil; kulturskole-satsene hører til skole-kulturskole, som mangler.",
+     "begrunnelse_j2": "Siden har ingen SFO-satser, så skole-sfo er feil, mens kulturskole ikke er koblet."
+    },
+    "a0769d42d8e8": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Dokumentet er «Forskrift om skolefritidsordning (SFO), Sør-Varanger kommune» etter § 4-5, så avvikstypen skulle vært lokal_forskrift, ikke egne_vilkar.",
+     "begrunnelse_j2": "Dokumentet er eksplisitt en forskrift etter opplæringslova § 4-5, så avvikstypen skal være lokal_forskrift og ikke egne_vilkar."
+    },
+    "2baaab09cd1d": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "SFO-vedtekter er forskrift (fvl. § 2 c, Udir 2015, nå opplæringslova § 4-5), så avvikstypen skal være lokal_forskrift."
+    },
+    "3c9283bbff2c": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften gjelder også salg av alkohol, så alk-salg mangler; bare alk-skjenk og alk-enkelt er koblet.",
+     "begrunnelse_j2": "Forskriften regulerer også salg av alkoholholdig drikk, så alk-salg mangler."
+    }
+   },
+   "sikker": false,
+   "avvik_i_populasjonen": 1460,
+   "populasjon_med_lest": 1297
+  },
+  "sikre": {
+   "fro": 20261261,
+   "populasjon": 181,
+   "n": 60,
+   "beskrivelse": "Postene som er målt sikre (sikker = true) etter runde 4, uten postene som er lest for å lage reglene",
+   "a_reell": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true
+   },
+   "b_kobling": {
+    "riktige": 48,
+    "n": 60,
+    "presisjon": 0.8,
+    "wilson95": [
+     0.682,
+     0.882
+    ],
+    "over_terskel": false
+   },
+   "a_og_b": {
+    "riktige": 46,
+    "n": 60,
+    "presisjon": 0.767,
+    "wilson95": [
+     0.646,
+     0.856
+    ],
+    "over_terskel": false,
+    "wilson95_eksakt": [
+     0.6456348865960799,
+     0.8556056838156894
+    ]
+   },
+   "per_jurist": {
+    "j1": {
+     "a_og_b": 50
+    },
+    "j2": {
+     "a_og_b": 46
+    }
+   },
+   "c_hjemmel": {
+    "riktige": 27,
+    "n": 35,
+    "presisjon": 0.771,
+    "wilson95": [
+     0.61,
+     0.879
+    ],
+    "over_terskel": false
+   },
+   "c_hjemmel_lest": {
+    "riktige": 0,
+    "n": 2,
+    "presisjon": 0.0,
+    "wilson95": [
+     0.0,
+     0.658
+    ],
+    "over_terskel": false
+   },
+   "ikke_riktig": {
+    "d11844f20247": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften dekker også byggesak, private planforslag og eierseksjonering; pbl-tillatelse, pbl-privat-plan og seksjonering mangler.",
+     "begrunnelse_j2": "Forskriften dekker også plan-, bygge- og seksjoneringsgebyrer, men er bare koblet til de fire matrikkelmasterne; pbl-tillatelse, pbl-privat-plan og seksjonering mangler."
+    },
+    "f38e5e03a0a7": {
+     "a_reell": [
+      "riktig",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Forskrift om minsteareal for hjort i Fitjar (2009-05-22-604) ble opphevet ved forskrift 9. desember 2020 nr. 3008 (minsteareal 350 daa); Stords side lister en utløpt versjon."
+    },
+    "05d9e3f3cddc": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Kombinert gebyrforskrift; siden kortet er funnet på gjelder forurensningssaker (utslippstillatelser), så avl-utslipp mangler ved siden av pbl-masterne.",
+     "begrunnelse_j2": "Forskriften omfatter også forurensningsgebyrer (utslippstillatelse, kontroll av avløpsanlegg), og siden den er funnet på er forurensningsgebyrsiden, men avl-utslipp mangler."
+    },
+    "40acc359f774": {
+     "a_reell": [
+      "riktig",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Forskrift om satsar for grunntilskot for tilskotsåret 2027 (2026-12-10-3128) er vedtatt, men gjaldt ikke 26. desember 2026; den gjeldende var satsforskriften for 2026."
+    },
+    "1a866f4f72aa": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften er funnet på siden «priser byggesak» og dekker byggesak og plan; pbl-tillatelse og pbl-privat-plan mangler.",
+     "begrunnelse_j2": "Forskriften dekker byggesak og plan (siden heter «priser byggesak»), men pbl-tillatelse og pbl-privat-plan mangler; bare matrikkel og seksjonering er koblet."
+    },
+    "562056301bb4": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften er lenket som grunnlag for VA-gebyrene og er etter alt å dømme en gebyrforskrift; avvikstypen skal da være egenbetaling, ikke lokal_forskrift.",
+     "begrunnelse_j2": "Dette er en ren gebyrforskrift og skulle hatt avvikstype egenbetaling, ikke lokal_forskrift (slik de andre VA-gebyrforskriftene er koblet)."
+    },
+    "3673790e5ce3": {
+     "a_reell": [
+      "riktig",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Lovdata-id-en 2020-03-05-282 er lenket med teksten «Folkevalgtes lønns og arbeidsvilkår» og er Kragerøs forskrift om folkevalgtes lønns- og arbeidsvilkår; sykehjemsforskriften ligger som egen PDF, så kilden peker ikke på sykehjemsforskriften. / Forskriften om folkevalgtes lønns- og arbeidsvilkår har ingenting med ho-langtid å gjøre."
+    },
+    "507dd5bcc7a2": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Forskriften regulerer også tømming av slamavskiljarar og tette tankar, men avl-slam mangler; bare renovasjon er koblet."
+    },
+    "efa845a9fa02": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften fastsetter også minsteareal og adgang til jakt, som gjelder valdgodkjenning; vilt-vald mangler (jf. tilsvarende kort der begge mastere er satt).",
+     "begrunnelse_j2": "En forskrift om minsteareal gjelder også godkjenning av vald; vilt-vald mangler (jf. de andre minstearealforskriftene, som er koblet til begge)."
+    },
+    "76e88f4c714f": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften fastsetter også åpningstider for serveringssteder etter serveringsloven § 15; serv-bevilling mangler (og eventuelle salgstider gir alk-salg).",
+     "begrunnelse_j2": "Forskriften fastsetter også åpningstider for serveringssteder (serveringsloven § 15), men serv-bevilling mangler; bare alk-skjenk og alk-enkelt er koblet."
+    },
+    "7f1021adc91a": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Brann- og eksplosjonsvernloven § 28 gir kommunen bare hjemmel til gebyrforskrift for feiing og tilsyn (masteren har ingen lokal forskriftshjemmel); forskriften er da egenbetaling, ikke lokal_forskrift.",
+     "begrunnelse_j2": "Forskriften er en ren gebyrforskrift (brann- og eksplosjonsvernloven § 28), så avvikstypen skal være egenbetaling; masteren har heller ingen hjemmel for lokal forskrift."
+    },
+    "be35772a02df": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Alkoholmasterne er riktige, men forskriften fastsetter også opningstider for serveringsstader; serv-bevilling mangler.",
+     "begrunnelse_j2": "Forskriften fastsetter også åpningstider for serveringssteder, men serv-bevilling mangler; alkoholmasterne er ellers riktige."
+    },
+    "529ca63010bf": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften dekker også plan og byggesak (kortet er funnet på siden om dispensasjon etter pbl); pbl-tillatelse og pbl-privat-plan mangler.",
+     "begrunnelse_j2": "Forskriften dekker også byggesak og plan, og lenken står på dispensasjonssiden, men pbl-tillatelse og pbl-privat-plan mangler."
+    },
+    "16a299228511": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Forskriften dekker også private planforslag, byggesak og eierseksjonering; pbl-tillatelse, pbl-privat-plan og seksjonering mangler.",
+     "begrunnelse_j2": "Forskriften dekker også plan, byggesak og seksjonering, men pbl-tillatelse, pbl-privat-plan og seksjonering mangler."
+    }
+   },
+   "sikker": false,
+   "avvik_i_populasjonen": 247,
+   "populasjon_med_lest": 258
+  }
+ }
+}

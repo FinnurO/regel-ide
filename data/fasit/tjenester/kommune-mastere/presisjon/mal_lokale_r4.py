@@ -33,12 +33,12 @@ def les(navn):
 
 def main():
     u = les("utvalg-lokale-r4.json")["kriterier"]
-    ut = {"beskrivelse": "Måling av runde 4 av koblingen av lokale regler til kommunemasterne 2026-12-26, etter rettingene og kildekontrollen. "
+    ut = {"beskrivelse": "Måling av runde 4 av koblingen av lokale regler til kommunemasterne (koblingen 2026-12-26, målt 2027-01-01 mot referansedatoen 2026-12-26), etter rettingene og kildekontrollen. "
                          "To delmengder skrevet inn i repoet før trekningen (alle og sikre), 60 kort hver, uten postene som er lest for å lage "
                          "reglene. To nye juristagenter per kort som ikke så rettingene eller tidligere målinger, mot kommunens egen side eller "
                          "den lagrede teksten, aldri lovdata.no. Riktig = begge sier riktig om reell, vedtatt og gjeldende lokal regel og "
                          "koblingen (master og avvikstype); usikker teller som feil. Terskelen regnes eksakt.",
-          "dato": "2026-12-26", "terskel": {"presisjon": TERSKEL, "nedre_wilson95": NEDRE},
+          "dato": "2027-01-01", "terskel": {"presisjon": TERSKEL, "nedre_wilson95": NEDRE},
           "metode": "to juristagenter (KI), Agent-verktøyet; usikker = feil", "kriterier": {}}
     for k, uk in u.items():
         j1 = {v["id"]: v for v in les(f"svar-lokale-r4-{k}-j1.json")["vurderinger"]}

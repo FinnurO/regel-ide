@@ -1,0 +1,967 @@
+{
+ "jurist": "J2",
+ "delmengde": "sikre",
+ "vurderinger": [
+  {
+   "id": "1e8dd19a313c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Nordre Follos side om eiendomsgebyrer lenker til forskrift om vann- og avløpsgebyr (2021-11-03-3141) under «Forskrifter»; ingen tegn på at den er erstattet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er lokal pris for VA-tilknytning; egenbetaling er riktig avvikstype."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften er gitt med hjemmel i vass- og avløpsanleggslova § 3 og forurensningsforskriften § 16-1, ikke forurensningsloven §§ 30, 33, 34 osv., som er avfallshjemler."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "45dcf81f1a36",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stavangers side lenker til kommunens renovasjonsforskrift (2020-12-14-3229) som gjeldende kilde for rettigheter og plikter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift regulerer selve tjenesten; renovasjon/lokal_forskrift er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forurensningsloven §§ 30 og 34 er riktig hjemmel for renovasjonsforskrift med gebyr."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "d11844f20247",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Orklands gebyrforskrift etter pbl, eierseksjoneringsloven og matrikkellova (2023-11-28-2385) er lenket og er fortsatt den gjeldende; ingen nyere funnet."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften dekker også plan-, bygge- og seksjoneringsgebyrer, men er bare koblet til de fire matrikkelmasterne; pbl-tillatelse, pbl-privat-plan og seksjonering mangler."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Pbl § 33-1 og matrikkellova § 32 er riktige hjemler, men eierseksjonsloven § 15 mangler (ufullstendig)."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "8304a1c2da14",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Surnadals VA-side lenker til forskrift om vass- og avløpsgebyr (2020-11-05-3405) som grunnlag for gebyrberegningen."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift koblet som egenbetaling til va-tilknytning er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig hjemmel."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "f38e5e03a0a7",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Forskrift om minsteareal for hjort i Fitjar (2009-05-22-604) ble opphevet ved forskrift 9. desember 2020 nr. 3008 (minsteareal 350 daa); Stords side lister en utløpt versjon."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "For en minstearealforskrift er vilt-vald og vilt-fellingstillatelse med lokal_forskrift riktige mastere (vurdert uavhengig av at versjonen er utløpt)."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "b75b8f248a39",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Hemsedals side lenker til forskrift om gebyr for saksbehandling og kontroll med avløpsanlegg (2021-06-17-2038) under «Nyttige lenker»."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Gebyrforskrift for behandling av utslippssøknader er lokal pris for avl-utslipp; egenbetaling er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "24ff20c19f78",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Tinns side presenterer kommunens forskrift om skoleregler og skoledemokrati (2025-02-13-225) med formål og lenke."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skoleregler i forskrift er den lokale rammen for bortvising (opplæringslova § 10-7); skole-bortvising/lokal_forskrift er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Opplæringslova er riktig lov for skolereglar; paragraf (§ 10-7) er ikke angitt, og «ordensreglement» er eldre terminologi."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "e9990458bc16",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stords side lister «Forskrift om opningstider for serveringsstader» (2024-06-17-1231) under lover og forskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Åpningstidsforskrift etter serveringsloven § 15 er lokal forskrift for serveringsbevillingen; koblingen er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "93571fb2eeaf",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Sørreisas tjenesteguide lenker til kommunens lokale forskrift om langtidsopphold i sykehjem (2025-06-19-1173)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Tildelingsforskrift etter hol § 3-2 a er lokal forskrift for ho-langtid."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "66570b78ec43",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vegas forskrift om adgang til jakt og minsteareal for elg og rådyr (2002-05-30-597) står på Sømnas felles viltforskriftsside og er fortsatt i kraft (endret senest 2026)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Minstearealforskrift kobles til vilt-vald og vilt-fellingstillatelse som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "7cba56732eaf",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stavangers side om VA-gebyr lenker til gebyrforskriften (2019-11-25-2263) under «Gebyrforskrift»."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift koblet som egenbetaling til va-tilknytning er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "05d9e3f3cddc",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lenken viser til «Gebyrforskrift for plansak, byggesak og forurensingssaker» (2024-12-16-3514), som er Sortlands gjeldende gebyrforskrift; ingen nyere er funnet."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften omfatter også forurensningsgebyrer (utslippstillatelse, kontroll av avløpsanlegg), og siden den er funnet på er forurensningsgebyrsiden, men avl-utslipp mangler."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "35fe4cc6c169",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Rakkestads miljøside lenker til kommunens forskrift om åpen brenning og brenning av avfall i småovner (2006-02-16-575)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Lokal forskrift om åpen brenning hører til brann-bal som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "usikker",
+    "begrunnelse": "Hjemmelen er oppgitt som et uavklart alternativ («avhenger av forskriften»); for brenning av avfall er forurensningsloven den relevante, men biblioteket har ikke avgjort det."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "b2b958f5f44b",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Midtre Gauldal lister forskrift om skoleregler (2024-06-20-1208) som vedtatt av kommunestyret."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolereglar som forskrift kobles til skole-bortvising/lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Opplæringslova er riktig lov; paragraf ikke angitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "40acc359f774",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Forskrift om satsar for grunntilskot for tilskotsåret 2027 (2026-12-10-3128) er vedtatt, men gjaldt ikke 26. desember 2026; den gjeldende var satsforskriften for 2026."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Satsforskrift for grunntilskudd hører til bhg-tilskudd-private som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "1a866f4f72aa",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Raumas side om priser i byggesak lenker til gebyrforskriften etter pbl, eierseksjonsloven og matrikkellova (2024-12-12-3541)."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften dekker byggesak og plan (siden heter «priser byggesak»), men pbl-tillatelse og pbl-privat-plan mangler; bare matrikkel og seksjonering er koblet."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "eb279eb9e6de",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Eidsvolls side lenker til kommunens forskrift om vann- og avløpsgebyrer (2023-03-07-486)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift som egenbetaling for va-tilknytning er riktig."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "562056301bb4",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Nærøysunds gebyrside lenker til 2019-12-17-2326, som er «Forskrift om vann- og avløpsgebyrer, Nærøysund kommune»."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Dette er en ren gebyrforskrift og skulle hatt avvikstype egenbetaling, ikke lokal_forskrift (slik de andre VA-gebyrforskriftene er koblet)."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "378c0c1566d8",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Bjørnafjordens side viser til vedtatt forskrift om skulefritidsordninga (2025-10-30-2176), gjeldande frå 1. november 2025."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "SFO-forskrift er lokal forskrift for skole-sfo."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "3673790e5ce3",
+   "a_reell": {
+    "dom": "feil",
+    "begrunnelse": "Lovdata-id-en 2020-03-05-282 er lenket med teksten «Folkevalgtes lønns og arbeidsvilkår» og er Kragerøs forskrift om folkevalgtes lønns- og arbeidsvilkår; sykehjemsforskriften ligger som egen PDF, så kilden peker ikke på sykehjemsforskriften."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften om folkevalgtes lønns- og arbeidsvilkår har ingenting med ho-langtid å gjøre."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Hol § 3-2 a passer for sykehjemsforskrift, men forskriften id-en peker på er gitt med hjemmel i kommuneloven §§ 8-3 flg."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "007ede2e4277",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Sandnes' side lenker til forskrift om gebyr i byggesaker (2025-04-28-809); satsene vedtas årlig av bystyret."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Byggesaksgebyr er egenbetaling for pbl-tillatelse."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Pbl § 33-1 er riktig hjemmel; matrikkellova § 32 er trolig overflødig for en ren byggesaksforskrift."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "7b60fbbdec4d",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Storfjords sykehjemsside lenker til forskrift om langtidsopphold i sykehjem (2017-06-21-1133)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Tildelingsforskrift for langtidsopphold er lokal forskrift for ho-langtid."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Hjemmelen for slik forskrift er helse- og omsorgstjenesteloven § 3-2 a andre ledd, ikke § 3-8."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "2f1d7bdffab4",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Holes SFO-side lenker under «Lover og forskrifter» til forskrift om skoleregler, skoledemokratiet og målform (2024-06-17-1367)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skoleregler i forskrift kobles til skole-bortvising/lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Opplæringslova er riktig lov; paragraf ikke angitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "6919d0c20be1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Hvalers renovasjonsside lenker til hele renovasjonsforskriften for Hvaler (2016-09-08-1079); lenketeksten nevner § 14, men id-en peker på hele forskriften."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Renovasjonsforskrift er lokal_forskrift for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forurensningsloven §§ 30 og 34 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "fa483e28fd0a",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Bjørnafjordens viltside lenker til Tysnes' forskrift om opning av jakt, minsteareal og fellingsavgift for hjort (2026-06-16-1552)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Jaktåpning og minsteareal kobles til vilt-vald og vilt-fellingstillatelse som lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "7cbf849b06b7",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Dønnas side lister «Lokal forskrift om vann- og avløpsgebyrer» (2018-11-06-2265) blant de viktigste VA-forskriftene."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "8632dca257fe",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lørenskogs feiegebyrside lenker til forskrift om gebyr for feiing og tilsyn med fyringsanlegg (2023-03-15-415)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Feiegebyrforskrift er egenbetaling for brann-feiing."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Brann- og eksplosjonsvernloven § 28 er riktig hjemmel for feiegebyr."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "0e871a95aab9",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stanges side lister forskrift om skoleregler for grunnskolen (2024-05-29-2927) under lokale forskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolereglar-forskrift kobles til skole-bortvising/lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Opplæringslova er riktig lov; paragraf ikke angitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "d2fcff2ce8ae",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Markers side viser til forskrift om tvungen tømming av slam fra mindre avløpsanlegg (2026-06-16-1333), inkludert § 7 om tømmeintervall."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Tvungen slamtømming er lokal_forskrift for avl-slam."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forurensningsloven § 26 (og § 34 for gebyr) er riktig kjerne, selv om formuleringen er forbeholden."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "b1df95cf61a6",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lyngens side viser til forskrift om vann- og avløpsgebyrer i Lyngen (2002-04-29-488); ingen nyere er nevnt."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er dagens hjemmelsgrunnlag, selv om forskriften opprinnelig ble gitt etter 1974-loven."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "507dd5bcc7a2",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Drangedals side lenker til felles IATA-forskrift (2003-11-27-5010) om tvungen renovasjon og tømming av slamavskiljarar, fortsatt i kraft med endringer senest 2022."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften regulerer også tømming av slamavskiljarar og tette tankar, men avl-slam mangler; bare renovasjon er koblet."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "3ed476c6a2fb",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Lenken på Ås' side går til 2026-02-11-593, felles forskrift om husholdningsavfall for Frogn, Nesodden, Nordre Follo og Ås, som erstattet 2012-forskriften; lenketeksten er utdatert, men id-en er gjeldende."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Husholdningsavfallsforskrift er lokal_forskrift for renovasjon."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forurensningsloven §§ 30 og 34 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "23a8f06bc578",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Bergens side lenker til forskrift om vann- og avløpsgebyrer (2015-05-28-835) under lover og forskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "bcf2ba5a20e3",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Bø (Nordland) lenker til forskrift om vann- og avløpsgebyrer (2025-12-11-2551)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "b625620b2f9c",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stords avløpsside lenker til forskrift om vass- og avlaupsgebyr (2022-11-24-2028)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "92116e0afc05",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Nordre Follos side sier kommunen har vedtatt forskrift om skoleregler og lenker til 2025-09-17-1880."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolereglar-forskrift kobles til skole-bortvising/lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Opplæringslova er riktig lov; paragraf ikke angitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "efa845a9fa02",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Flås nyhetsartikkel melder at kommunestyret 18. juni 2026 vedtok ny forskrift om adgang til jakt, minsteareal og fellingsavgifter, og lenker til 2026-06-18-1280."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "En forskrift om minsteareal gjelder også godkjenning av vald; vilt-vald mangler (jf. de andre minstearealforskriftene, som er koblet til begge)."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "1605e04e1fd1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Hvalers VA-side lister forskrift om tømming av slam m.m. (2016-12-15-1700) under lokale forskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Slamtømmingsforskrift er lokal_forskrift for avl-slam."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forurensningsloven § 26 og § 34 er riktig kjerne."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "671688a212f8",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Nes (Akershus) sier ny forskrift for vann- og avløpsgebyrer trådte i kraft fra 2021 og lenker til 2020-11-03-2571."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "d10c32cecc6e",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Sarpsborgs vannmålerside viser til kommunens forskrift om vann- og avløpsgebyrer (2017-09-14-2518)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "3befc52074c1",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Holes prisregulativ viser til forskrift om vann- og avløpsgebyr av 16.06.2025 (2025-06-16-1076)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "1e58a55ccb73",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Askøys side beskriver og lenker til lokal forskrift om permisjon fra grunnskoleopplæringen (2025-03-20-486)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Permisjonsforskrift er lokal_forskrift for skole-permisjon."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "8082ae343ad6",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vardøs side lenker til forskrift for vann- og avløpsgebyrer (2022-12-15-2520)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "383dacc0b7ab",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Raumas feiegebyrside lenker til lokal forskrift om gebyr for feiing og tilsyn (2025-04-22-678)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Feiegebyrforskrift er egenbetaling for brann-feiing."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Brann- og eksplosjonsvernloven § 28 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "8a4c3d595757",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Gjøviks side lenker til forskrift for vann- og avløpsgebyr (2025-02-20-505) og beskriver innholdet."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Vass- og avløpsanleggslova § 3 og forurensningsforskriften kap. 16 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "951e52865c28",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Gjerdrums side lister forskrift om skoleregler (2024-06-12-1022) under «Forskrifter for skolene i Gjerdrum»."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolereglar-forskrift kobles til skole-bortvising/lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Opplæringslova er riktig lov; paragraf ikke angitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "0abb49af7ff0",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Gjerdrums feieside lenker til forskrift om gebyr for feiing og tilsyn med fyringsanlegg (2024-05-22-1450)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Feiegebyrforskrift er egenbetaling for brann-feiing."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Brann- og eksplosjonsvernloven § 28 er riktig."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "65d1a4d3a9ff",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Høyangers side lister forskrift om skulereglar og skuledemokrati (2024-10-31-2827) blant felles forskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolereglar-forskrift kobles til skole-bortvising/lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "76e88f4c714f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Moss' regelverksside lenker til forskrift for skjenke-, serverings- og åpningstider (2024-09-10-2189)."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften fastsetter også åpningstider for serveringssteder (serveringsloven § 15), men serv-bevilling mangler; bare alk-skjenk og alk-enkelt er koblet."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "95d9da066907",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Hamars side lister forskrift om utslipp av sanitært avløpsvann fra mindre avløpsanlegg (2025-04-02-1421) under «Spredt avløp»."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Lokal utslippsforskrift er lokal_forskrift for avl-utslipp."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "02f2cb7ad30f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Kristiansands side lenker to steder til forskrift om tømming av slamanlegg (2019-11-27-2255)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Slamtømmingsforskrift er lokal_forskrift for avl-slam."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Forurensningsloven § 26 og § 34 er riktig kjerne."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "1c42395e9671",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Elverums side lenker til forskriften om kommunale SFO-ordninger (2024-06-20-1592) under «Forskrift og handlingsplan»."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "SFO-forskrift er lokal_forskrift for skole-sfo."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "7f1021adc91a",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "«Feieforskrift for Ullensaker» (2024-06-04-1245) er forskrift om gebyr for feie- og tilsynstjenester, i kraft 1. juli 2024."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften er en ren gebyrforskrift (brann- og eksplosjonsvernloven § 28), så avvikstypen skal være egenbetaling; masteren har heller ingen hjemmel for lokal forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "c236fcb0b4eb",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Sortlands VA-side sier gebyrene fastsettes etter lokal forskrift vedtatt 22.06.2023 og lenker til 2023-06-22-1456."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "VA-gebyrforskrift er egenbetaling for va-tilknytning."
+   },
+   "c_hjemmel": {
+    "dom": "feil",
+    "begrunnelse": "Hjemmelen er vass- og avløpsanleggslova § 3 og forurensningsforskriften § 16-1, ikke plan- og bygningsloven §§ 27-1/27-2."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "be35772a02df",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Stads side lenker til lokal forskrift om sals- og skjenketider og opningstider for serveringsstader (2024-09-12-2310), vedtatt 12. september 2024."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften fastsetter også åpningstider for serveringssteder, men serv-bevilling mangler; alkoholmasterne er ellers riktige."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Alkoholloven § 3-7, § 4-4 og serveringsloven § 15 er riktige hjemler for en slik samleforskrift."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "8ffeeb84dc70",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Vanylvens side lenker til lokal forskrift om skulereglar (2024-09-09-2139) blant fem grunnskoleforskrifter."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolereglar-forskrift kobles til skole-bortvising/lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "108d3dcf800f",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Aukras side lenker til forskrift om skolereglar og skoledemokrati (2025-05-22-851)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolereglar-forskrift kobles til skole-bortvising/lokal_forskrift."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "529ca63010bf",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Grans side lenker til gebyrforskriften etter pbl, eierseksjonsloven og matrikkellova (2025-12-18-3023), § 3-11 om dispensasjon."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften dekker også byggesak og plan, og lenken står på dispensasjonssiden, men pbl-tillatelse og pbl-privat-plan mangler."
+   },
+   "c_hjemmel": {
+    "dom": "ikke_oppgitt",
+    "begrunnelse": "Ingen hjemmel oppgitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "b6db2ee9b1eb",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Orklands side lister forskrift om skolekretsgrenser for kommunale grunnskoler (2024-10-15-3597)."
+   },
+   "b_kobling": {
+    "dom": "riktig",
+    "begrunnelse": "Skolekretsforskrift er lokal_forskrift for skole-plass."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Opplæringslova (skoletilhørighet, § 2-6) er riktig lov; paragraf ikke angitt."
+   },
+   "kilde_lest": "kommunens side"
+  },
+  {
+   "id": "16a299228511",
+   "a_reell": {
+    "dom": "riktig",
+    "begrunnelse": "Jevnakers prisregulativ for 2026 viser til gebyrforskrift nr. 3150 etter pbl, eierseksjonsloven og matrikkellova, i kraft 1.1.2025."
+   },
+   "b_kobling": {
+    "dom": "feil",
+    "begrunnelse": "Forskriften dekker også plan, byggesak og seksjonering, men pbl-tillatelse, pbl-privat-plan og seksjonering mangler."
+   },
+   "c_hjemmel": {
+    "dom": "riktig",
+    "begrunnelse": "Pbl § 33-1 og matrikkellova § 32 er riktige, men eierseksjonsloven § 15 mangler (ufullstendig)."
+   },
+   "kilde_lest": "kommunens side"
+  }
+ ],
+ "instrukser_i_kildene": "ingen"
+}

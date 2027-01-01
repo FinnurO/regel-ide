@@ -67,6 +67,9 @@ RUNDE1 = UT / "runde1-nokler.json"
 MALING_R2 = MAPPE / "presisjon" / "maling-lokale-r2.json"
 # [Ny, runde 3 2026-12-25] Målingen etter rettingen av koblingsreglene: delmengden «sikre» må holde terskelen for at «sikker» skal stå.
 MALING_R3 = MAPPE / "presisjon" / "maling-lokale-r3.json"
+# [Ny, runde 4 2027-01-01] Målingen etter rettingene og kildekontrollen i runde 4 (nye frø, nye juristagenter). Den gjelder foran runde 3:
+# holder ikke delmengden «sikre» terskelen her, står ingen post som sikker.
+MALING_R4 = MAPPE / "presisjon" / "maling-lokale-r4.json"
 
 TYPE = {"forskrift": "lokal_forskrift", "gebyrregulativ": "egenbetaling", "vedtekt": "egne_vilkar", "retningslinje": "egne_vilkar",
         "tjenestebeskrivelse med hjemmel": "egne_vilkar"}
@@ -121,7 +124,14 @@ OLJEHOLDIG = re.compile(r"oljeholdig|oljehaldig|fettholdig|feitthaldig|feitthold
                         re.IGNORECASE)
 # Skjenketider: alkoholloven § 4-4 andre ledd gir kommunen forskrift om skjenketid for alle skjenkebevillinger, også for en enkelt anledning
 # (masteren alk-enkelt har samme hjemmel). Bare forskrifter; retningslinjene gjelder ofte bare de alminnelige bevillingene.
-SALG_OG_SKJENK = r"salgs-,? (?:og )?skjenke|sals-,? (?:og )?skjenke|salg og skjenk|sal og skjenk|salgs- og skjenkjetid|alkoholpolitisk"
+# [ENDRET, etter målingen av runde 4 2027-01-01; teller ikke i målingen] Også «salg av alkoholholdig drikke …, samt åpnings- og skjenketider»
+# (Modum i utvalget «alle»: alk-salg manglet).
+SALG_OG_SKJENK = (r"salgs-,? (?:og )?skjenke|sals-,? (?:og )?skjenke|salg og skjenk|sal og skjenk|salgs- og skjenkjetid|alkoholpolitisk|"
+                  r"\bsa(?:lg|l) av alkohol\w*.*skjenk")
+# [Ny, etter målingen av runde 4 2027-01-01; teller ikke i målingen] En alkoholforskrift som også fastsetter åpningstider for serveringssteder
+# (serveringsloven § 15), gjelder også serveringsbevillingen (Moss og Stad i utvalget «sikre»).
+SERVERING_I_ALKOHOLFORSKRIFT = re.compile(r"(?:åpnings|opnings)\w*.*servering|servering\w*.*(?:åpnings|opnings)tid|"
+                                          r"skjenke-, servering", re.IGNORECASE)
 FORSKRIFT = {"forskrift"}
 RENOVASJON_OG_SLAM = (r"(?:\bslam|septik).*(?:renovasjon|avfall)|(?:renovasjon|avfall|\bavfalls-).*(?:\bslam|septik)")
 TITTELREGLER = [
@@ -192,10 +202,14 @@ TITTELREGLER = [
     (IKKE_GEBYR, r"(?:fartsgrense|ferdsel)\w*.*\b(?:sjø|sjøområde|farvann|farvatn|hamn|havn|fjord)|oppankring|ankring|snøtømming", ["havn-tiltak"]),
     # Gebyrregulativ: bare til mastere med lokal_pris. En samletittel kan gi flere.
     # [ENDRET, runde 3] «\bbygge» med ordgrense: «brannforebyggende» er ikke byggesak (Bergen, Hol).
+    # [Ny, etter målingen av runde 4 2027-01-01; teller ikke i målingen] «Gebyr etter plan- og bygningsloven» og «plan, byggesak og …» gjelder
+    # både byggesak og private planforslag (Meråker, Orkland, Jevnaker, Tvedestrand, Nordre Follo i målingen).
+    (GEBYR, r"^(?!.*(?:byggesaksdel|planbehandling)).*(?:plan- og bygningslov|plan,? byggesak|plan, bygg|plan- og bygg|plan og bygg)",
+     ["pbl-tillatelse", "pbl-privat-plan"]),
     (GEBYR, r"byggesak|plan- og bygg|plan, bygg|\bbygge", ["pbl-tillatelse"]),
     # [ENDRET, runde 4 2026-12-26] Et gebyrregulativ etter matrikkellova gjelder alle de fire matrikkelmasterne med lokal pris etter
     # matrikkellova § 32 (deling, arealoverføring, grensejustering, klarlegging), ikke bare deling (Volda i gjennomgangen).
-    (GEBYR, r"oppmåling|matrikkel|delesak|kart- og oppmåling", MATRIKKEL_FRIST),
+    (GEBYR, r"oppmåling|matrikkel|delesak|kart- og oppmåling|geodata", MATRIKKEL_FRIST),
     (GEBYR, r"seksjonering|eierseksjon|eigarseksjon", ["seksjonering"]),
     (GEBYR, r"reguleringsplan|private plan|planforslag|plansak", ["pbl-privat-plan"]),
     # [Ny, målingen 2026-12-24] Gebyr for saksbehandling, kontroll og tilsyn med private (mindre) avløpsanlegg er prisen for utslippstillatelsen,
@@ -267,7 +281,10 @@ GEBYRORD = re.compile(r"gebyr|avgift|betalingssats|prisliste|priser\b|egenbetali
 # av avløpsanlegg inkl. tette tanker og bestemmelser om betaling av gebyr», «Forskrift for tømming av slamavskillarar … og vilkår om betaling av
 # gebyr». Ikke «Forskrift om gebyr for tømming …» (der er gebyret hovedleddet).
 TJENESTE_FOR_GEBYR = re.compile(r"^(?:lokal\s+)?(?:forskrift|forskrifter)\s+(?:om|for)\s+(?!gebyr|avgift|betaling)[^,]{0,60}?"
-                                r"(?:tømming|tøming|slam|septik|renovasjon|avfall|hushaldsavfall|husholdningsavfall|innsamling)"
+                                r"(?:tømming|tøming|slam|septik|renovasjon|avfall|hushaldsavfall|husholdningsavfall|innsamling|"
+                                # [ENDRET, etter målingen av runde 4 2027-01-01; teller ikke i målingen] Også feiing og tilsyn med
+                                # fyringsanlegg med et gebyrkapittel (Bergen i utvalget «alle»), samme avgjørelse som for renovasjon.
+                                r"feiing|tilsyn med fyring)"
                                 r".*\b(?:og|samt|inkl\.?|med)\b.*(?:gebyr|betaling)", re.IGNORECASE)
 PRISHJEMLER = set()  # (kilde, paragraf) for lokal pris på en master; fylles i main()
 LFHJEMLER = set()  # (kilde, paragraf) for lokal forskrift på en master; fylles i main()
@@ -346,6 +363,9 @@ def tittelregel(post):
         # [Ny, runde 3 2026-12-25] Regler merket FORSKRIFT gjelder bare kildetypen forskrift.
         if (typer is GEBYR) == gebyr and (typer is not FORSKRIFT or post["kildetype"] == "forskrift") and re.search(mønster, t, re.IGNORECASE):
             if not gebyr:
+                if (post["kildetype"] == "forskrift" and any(m.startswith("alk-") for m in mal)
+                        and SERVERING_I_ALKOHOLFORSKRIFT.search(t)):
+                    mal = mal + ["serv-bevilling"]
                 return mal, "tittel:" + "+".join(mal)
             # [Ny, runde 4 2026-12-26] Et samleregulativ for gebyr etter plan- og bygningsloven, matrikkellova og eierseksjonsloven gjelder alle
             # de tjenestene tittelen nevner («Forskrift om gebyr for reguleringsplanbehandling, byggesaksbehandling …», Kviteseid), ikke bare
@@ -399,6 +419,13 @@ def koble(post, mastere, per_id):
     svak = not paragrafer(post.get("hjemmel"))
     if h and t and svak and not set(h) & set(t):
         h = []
+    # [Ny, etter målingen av runde 4 2027-01-01; teller ikke i målingen] En gebyrforskrift etter plan- og bygningsloven, eierseksjonsloven og
+    # matrikkellova gjelder alle tjenestene tittelen nevner, også de hjemmelen ikke treffer (Meråker, Orkland, Jevnaker: bare matrikkelmasterne
+    # sto igjen etter snittet med hjemmeltreffet). Tittelen avgjør; masterne bare hjemmelen treffer, legges ikke til.
+    if h and t and er_gebyr(post) and set(t) <= PBL_MATR and set(h) & set(t):
+        h = list(t)
+        hregel = hregel + "+samleregulativ"
+        t = h
     if len(h) == 1:
         mal, regel = h, hregel + (f"+{tregel}" if tregel and h[0] in t else "")
     elif len(h) > 1:
@@ -570,7 +597,9 @@ def utkast_eller_utlopt(p, bibliotekmappe):
     """Grunnen når posten er et utkast (plassholdere i tittelen eller i starten av den lagrede teksten) eller en versjon som «gjelder til» et
     år før i år; ellers None. Teksten leses bare for å se etter plassholderne og publiseres ikke."""
     m = GJELDER_TIL.search(p["tittel"])
-    if m and int(m.group(1)) < int(str(datetime.date.today().year)):
+    # [ENDRET, runde 4 2027-01-01] Året er kontrolldatoen for innholdsprøven (DETTE_AARET), ikke dagens dato, så skriptet gir samme fil når det
+    # kjøres på nytt etter nyttår.
+    if m and int(m.group(1)) < DETTE_AARET:
         return f"versjonen gjaldt til {m.group(1)} (tittelen), ikke gjeldende"
     if PLASSHOLDER.search(p["tittel"]):
         return "utkast: plassholder i tittelen"
@@ -598,7 +627,7 @@ ENDRINGSFORSKRIFT = re.compile(r"forskrift om endring(?:ar|er)? i|endring(?:ar|e
 PRIVAT_TITTEL = re.compile(r"privat|familiebarnehage|naturbarnehage|gårdsbarnehage|friluftsbarnehage|(?-i:\b(?:SA|AS|BA)\b)|frikult", re.IGNORECASE)
 LENKESETNING = re.compile(r"^(?:lenke til|lenkje til|for (?:meir|mer) informasjon|se |sjå |jfr\.?|jf\.|les (?:meir|mer)|her finn|her finner|finn du)", re.IGNORECASE)
 AAR_I = re.compile(r"(?<!\d)(20[0-3]\d)(?!\d)")
-DETTE_AARET = 2026  # året kontrollen er gjort; en versjon for et tidligere år er utløpt når en for 2026 finnes eller kan ventes
+DETTE_AARET = 2026  # året kontrollen er gjort (innholdsprøven 2026-12-26); en versjon for et tidligere år er utløpt når en for 2026 finnes eller kan ventes
 SKOLE_MASTERE = re.compile(r"^skole-")
 
 
@@ -694,6 +723,7 @@ def main():
         if v.get("sikker") and (v.get("uavhengig") or not any(w.get("gjelder") == k for w in maling["kriterier"].values())):
             sikre_kriterier[v.get("gjelder", k)] = k
     maling_r3 = json.loads(MALING_R3.read_text(encoding="utf-8")) if MALING_R3.exists() else None
+    maling_r4 = json.loads(MALING_R4.read_text(encoding="utf-8")) if MALING_R4.exists() else None
     kart, r1 = nokler_fra_runde1(poster)
     prove = json.loads(PROVE.read_text(encoding="utf-8"))["urler"] if PROVE.exists() else {}
     kontroll = collections.Counter()
@@ -749,6 +779,9 @@ def main():
         sikker_etter = [k for k in kriterier if k in sikre_kriterier]
         # [Ny, runde 3 2026-12-25] Holder ikke delmengden «sikre» terskelen i målingen av runde 3, står ingen post som sikker.
         if maling_r3 and not maling_r3["kriterier"]["sikre"]["sikker"]:
+            sikker_etter = []
+        # [Ny, runde 4 2027-01-01] Det samme for målingen av runde 4: de sikre holdt ikke terskelen (46/60), så ingen post står som sikker.
+        if maling_r4 and not maling_r4["kriterier"]["sikre"]["sikker"]:
             sikker_etter = []
         sikker = bool(sikker_etter)
         teller["sikker"] += 1 if sikker else 0
@@ -839,13 +872,17 @@ def main():
                        "presisjon/maling-lokale-r2.json). Gyldigheten er ikke kontrollert. Tekstene publiseres ikke. Postene fra interkommunale "
                        "selskaper kobles ikke til en master (prosjekteierens avgjørelse 2026-12-25); selskapene står som kilde i iks_kilder. "
                        "Koblingsreglene er rettet i runde 3 (2026-12-25) og målt på nytt (maling_r3, presisjon/maling-lokale-r3.json): de sikre "
-                       "holder terskelen, helheten gjør det ikke. typer gir avvikstypen per master (egenbetaling = lokal pris).",
+                       "holder terskelen, helheten gjør det ikke. Runde 4 (2026-12-26, målt 2027-01-01; maling_r4, presisjon/maling-lokale-r4.json) "
+                       "la til en kildekontroll mot en innholdsprøve av kommunenes sider (avvik/innholdsprove-r4.json) og rettet koblingsmønstre; "
+                       "verken helheten eller de sikre holder terskelen i den nye målingen, så ingen post står som sikker. typer gir "
+                       "avvikstypen per master (egenbetaling = lokal pris).",
         "maling": maling and {k: maling[k] for k in ("dato", "terskel", "metode", "kriterier")},
         "maling_r3": maling_r3 and {k: maling_r3[k] for k in ("beskrivelse", "dato", "terskel", "metode", "kriterier")},
+        "maling_r4": maling_r4 and {k: maling_r4[k] for k in ("beskrivelse", "dato", "terskel", "metode", "kriterier")},
         "maling_runde1": {"kilde": "presisjon/maling-lokale.json", "merknad": "Målingen fra hjemmelsrunden 2026-12-24 (én juristagent per post, "
                           "populasjonen i runde 1). Erstattet av maling-lokale-r2.json for runde 2."},
         "kriterier": KRITERIER,
-        "kilde": KILDE, "runde": 3, "generert": bibliotek.get("generert"), "antall_poster": len(oversikt),
+        "kilde": KILDE, "runde": 4, "generert": bibliotek.get("generert"), "antall_poster": len(oversikt),
         "teller": dict(teller), "per_master": dict(per_master.most_common()),
         "mulige_nivafeil": dict(nivafeil.most_common()),
         "iks_kilder": kilder,
