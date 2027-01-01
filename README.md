@@ -158,3 +158,7 @@ Forutsetter .NET 10 SDK, Node.js, og Docker eller Podman.
 - Dag Wiese Schartum, *Lovgivning i et digitalt samfunn* (CompLex 1/2025, Senter for rettsinformatikk/UiO) — særlig kap. 7 (automatiseringsvennlige begreper/opplysninger/behandlingsregler/strukturer) og kap. 5 (lovgivningsprinsipper: forklarbarhet, forståelighet, innbygging av rettsprinsipper og -regler).
 - `digital-rettsstat` — rammeverk, veikart og kunnskapsgrunnlag (Rules as Code / Better Rules).
 - Ekstern kravspesifikasjonsvurdering (v1, se [`docs/00-endringslogg-v0.1.md`](docs/00-endringslogg-v0.1.md)) — pekte på manglende RBAC-matrise, publiseringsmodell, API-kontrakter, livssyklusdiagrammer og eksplisitt DAG-krav. Alle er adressert i denne restruktureringen.
+
+## Lisens
+
+Koden er lisensiert under [MIT](LICENSE). Data, dokumentasjon og nettsideinnhold er lisensiert under [Norsk lisens for offentlige data (NLOD) 2.0](LICENSE-NLOD.md). Innhold fra andre, som lovtekst fra Lovdata og dokumenter fra kommuner og etater, beholder sine egne vilkår. Se [LISENS.md](LISENS.md).
