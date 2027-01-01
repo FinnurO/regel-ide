@@ -8,6 +8,7 @@ fra den delte basen med bare SELECT, i en read only-transaksjon. Fila til jurist
 begrunnelser eller stratumet; nøkkelen (nokkel-<kilde>.json) har stratumet og sikkerheten per lag. Bare standardbiblioteket.
 """
 import json
+import os
 import random
 import subprocess
 import sys
@@ -37,7 +38,7 @@ select coalesce(json_object_agg(n.eid, coalesce(nullif(n.tekst, ''), (
   from rettskilde_noder b where b.parent_node_id = n."Id" and b.node_type in ('ledd', 'punkt')))), '{{}}')
 from rettskilde_noder n where n.eid in ({liste});
 commit;"""
-    ut = subprocess.run(["podman", "exec", "-i", "regel-ide-postgres-1", "psql", "-U", "postgres", "-d", "regelide", "-At"],
+    ut = subprocess.run(["podman", "exec", "-i", "regel-ide-postgres-1", "psql", "-U", "postgres", "-d", os.environ.get("REGELIDE_DB", "regelide"), "-At"],
                         input=sql.encode("utf-8"), capture_output=True, check=True).stdout.decode("utf-8")
     linjer = [l for l in ut.splitlines() if l.startswith("{")]
     return json.loads(linjer[0]) if linjer else {}
