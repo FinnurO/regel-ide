@@ -1393,8 +1393,12 @@ public static partial class LovdataHtmlParser
             // miscHeadline-teksten brukes da som selve punktets Tekst (fortsatt riktig, søkbart innhold)
             // i stedet for at strukturen kastes som en uventet feil. Fortsatt en ekte, uforklart anomali
             // (verken legalP ELLER miscHeadline) skal kaste, ikke stille godtas (§3.3).
-            var misc = listArticle.SelectSingleNode("./span[contains(@class,'miscHeadline')]")
-                ?? throw new FormatException($"Punkt {eid} har ingen nestet <article class=\"legalP\"/\"listLegalP\"/…> og ingen <span class=\"miscHeadline\"> — uventet struktur, ingen gjettet fallback (§3.3).");
+            var misc = listArticle.SelectSingleNode("./span[contains(@class,'miscHeadline')]");
+            if (misc is null)
+            {
+                if (ParsePunktUtenEgenTekst(listArticle, eid, parentEid, kildeId, punktIndeks, kontekst, noder, referanser, sortering)) return;
+                throw new FormatException($"Punkt {eid} har ingen nestet <article class=\"legalP\"/\"listLegalP\"/…> og ingen <span class=\"miscHeadline\"> — uventet struktur, ingen gjettet fallback (§3.3).");
+            }
             var miscSegmenter = HentSegmenter(misc, kontekst);
             var miscTekst = KollapsDobleMellomrom(string.Concat(miscSegmenter.Select(s => s.Tekst))).Trim();
             noder.Add(new RettskildeNode
@@ -1424,6 +1428,62 @@ public static partial class LovdataHtmlParser
         // etter underpunktene. Før ble alt limt inn i punktets egen tekst, foran underpunktene i visningen.
         LeggTilNodeMedLister(direkteLegalP, eid, parentEid, NodeType.Punkt, kildeId, punktIndeks.ToString(),
             kontekst, noder, referanser, sortering);
+    }
+
+    /// <summary>
+    /// [Ny, 2027-01-01, forurensningsforskriften m.fl.] Et marginIdArticle-punkt som bare har marginnummeret
+    /// (<c>&lt;span class="data-marginOriginalId"&gt;</c>) og eventuelt én eller flere lister direkte under seg, uten
+    /// legalP og uten miscHeadline. Begge formene er bekreftet i Lovdatas åpne datasett «gjeldende sentrale forskrifter»
+    /// (hentet 2027-01-01), i seks forskrifter som tidligere ikke lot seg importere:
+    /// <list type="bullet">
+    /// <item>Nummer og liste: forurensningsforskriften kap. 36 vedlegg I punkt «6.4.» er
+    /// <c>&lt;span class="data-marginOriginalId"&gt;6.4.&lt;/span&gt;&lt;ol&gt;…a.–c.…&lt;/ol&gt;</c>. Punktet har ingen
+    /// egen innledning, bare underpunkter. Samme form: FOR-2017-04-19-674 § 2 (2-1) og FOR-2000-03-28-305.</item>
+    /// <item>Bare nummer: FOR-2013-11-22-1404 «2.2.», FOR-2014-07-01-1099 «2.2.1.1» og FOR-2006-05-12-545 «Vedlegg».
+    /// Lovdata har et nummerert punkt uten tekst. Punktet tas med, slik at nummerrekken i kilden er hel.</item>
+    /// </list>
+    /// Punktet får tom egen tekst (som 164 punkter i basen alt har), og listene blir underpunkter via
+    /// <see cref="ParseEnListe"/>, samme som for et legalP med liste. Marginnummeret tas ikke inn i teksten, akkurat som
+    /// når marginIdArticle har legalP-barn. Det legges ikke til tekst som ikke står i kilden. Står det noe annet enn
+    /// marginnummer, lister og whitespace direkte i punktet, returneres <c>false</c>, og kalleren kaster som før (§3.3).
+    /// </summary>
+    private static bool ParsePunktUtenEgenTekst(
+        HtmlNode punktArticle, string eid, string parentEid, string kildeId, int punktIndeks, ReferanseKontekst kontekst,
+        List<RettskildeNode> noder, List<RettskildeReferanse> referanser, SorteringsTeller sortering)
+    {
+        var lister = new List<HtmlNode>();
+        foreach (var barn in punktArticle.ChildNodes)
+        {
+            if (barn.NodeType == HtmlNodeType.Text && string.IsNullOrWhiteSpace(HtmlEntity.DeEntitize(barn.InnerText))) continue;
+            if (barn.NodeType == HtmlNodeType.Comment) continue;
+            if (barn.NodeType != HtmlNodeType.Element) return false;
+            if (barn.Name == "span" && HarKlasse(barn.GetAttributeValue("class", ""), "data-marginOriginalId")) continue;
+            if (barn.Name is "ul" or "ol" && HarKlasse(barn.GetAttributeValue("class", ""), "defaultList")
+                && barn.SelectNodes("./li") is { Count: > 0 })
+            {
+                lister.Add(barn);
+                continue;
+            }
+            return false;
+        }
+
+        noder.Add(new RettskildeNode
+        {
+            Eid = eid,
+            ParentEid = parentEid,
+            KildeId = kildeId,
+            NodeType = NodeType.Punkt,
+            Nummer = punktIndeks.ToString(),
+            Tekst = "",
+            TekstHash = LovdataIdentifikatorer.BeregnTekstHash(""),
+            Segmenter = [],
+            SorteringsRekkefolge = sortering.Neste(),
+        });
+
+        var underpunktIndeks = 0;
+        foreach (var liste in lister)
+            ParseEnListe(liste, eid, ref underpunktIndeks, kontekst, noder, referanser, sortering);
+        return true;
     }
 
     /// <summary>

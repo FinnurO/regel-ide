@@ -38,7 +38,13 @@ public sealed record TolketHref(Kildetype Kildetype, string Datokode, string? Pa
 /// </summary>
 public static partial class LovdataHrefTolker
 {
-    [GeneratedRegex(@"^(lov|forskrift)/([\d-]+)(?:/(§.+))?$")]
+    // [ENDRET, 2027-01-01] Datokoden må ha formen ÅÅÅÅ-MM-DD[-løpenummer], samme form som
+    // LovdataIdentifikatorer.AvledEliFraDatokode krever. Før var den «[\d-]+». Da slapp en feilformet lenke i Lovdatas egne
+    // data gjennom her og fikk ELI-avledningen til å kaste, slik at hele dokumentet ikke lot seg importere. Eksempelet er
+    // FOR-2013-11-22-1404, gjeldende-uttrekket 2027-01-01: <a href="forskrift/20261208-2754">, uten bindestreker i datoen.
+    // En slik lenke behandles nå som alle andre ukjente lenkemønstre: synlig tekst, ingen kryssreferanse. Lenkemålet
+    // gjettes ikke.
+    [GeneratedRegex(@"^(lov|forskrift)/(\d{4}-\d{2}-\d{2}(?:-\d+)?)(?:/(§.+))?$")]
     private static partial Regex HrefMønster();
 
     public static TolketHref? TolkLøpetekstHref(string href)

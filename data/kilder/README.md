@@ -18,6 +18,14 @@ Den andre forskriften fra samme dato i bulk-arkivet (`sf-20050608-0539.xml`, "Fo
 
 `advokatloven-LOV-2022-05-12-28.html` = "Lov om advokater og andre som yter rettslig bistand (advokatloven)", hele loven — hentet for kandidatsøk-og-godkjenning-runden (`docs/20-virksomhetskatalog-og-rollemodell.md` §2.6.1). Testcase for virksomhetskandidat-sveipet: § 4 første ledd har ordrett "Advokattilsynet utsteder advokatbevilling", og loven inneholder også den historiske navneformen "Tilsynsrådet for advokatvirksomhet" (forgjengeren til Advokattilsynet) — dekker begge navneformer i én ekte kilde.
 
+## Gjeldende sentrale forskrifter, hentet 2027-01-01 (`raw-lovdata/sentrale-forskrifter-2027-01-01/`)
+
+[Ny, 2027-01-01] Prosjekteieren ga tillatelse til å laste ned det åpne datasettet `gjeldende-sentrale-forskrifter.tar.bz2` (NLOD 2.0,
+kildeangivelse **Lovdata**). Tillatelsen gjelder ikke nettstedet lovdata.no, ikke lokale forskrifter og ikke annen bruk av api.lovdata.no.
+Arkivet ble hentet én gang, 2027-01-01 20:51 UTC, og er ikke lagt i repoet (sha256 `ae9c377b…9e7a`, 21 447 870 byte). Forurensningsforskriften
+(hele fila) og et utdrag av FOR-2013-11-22-1404 ligger i undermappa som testfiksturer. Proveniensen, sha256 per fil og hvordan utdraget er
+laget, står i [`raw-lovdata/sentrale-forskrifter-2027-01-01/README.md`](raw-lovdata/sentrale-forskrifter-2027-01-01/README.md).
+
 ## Norsk Lovtidend avd. I (issue #395)
 
 | Felt | Verdi |
