@@ -173,7 +173,8 @@ kontroll):
    `skriv=true`, kontroll), så eksporten. Ventet som i testkopien (§6.4): 270 nye, 1 034 oppdaterte, 792 uendrede, 239 historiske; kontroll
    2 096 uendrede. Tallene kan avvike hvis basen har endret seg.
 8. [Ny, lokale regler runde 4 2027-01-01] `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` etter fletting (tørrkjøring,
-   `skriv=true`, kontroll), så eksporten. Ventet som i testkopien (§6.5). `kommune-mastere.json` er endret bare i uklarhetslista, så
+   `skriv=true`, kontroll), så eksporten. Ventet som i testkopien (§6.5): 406 nye, 451 oppdaterte, 947 uendrede, 699 historiske; kontroll
+   1 804 uendrede. `kommune-mastere.json` er endret bare i uklarhetslista, så
    mastere- og instanskallet trengs ikke.
 
 [Ny, lokale regler runde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25, før
@@ -509,7 +510,13 @@ forskrift), og 5 har bare fått masterne i ny rekkefølge. Etter det: 1 310 post
 fordi tittelen ikke avgjør: SFO- og eiendomsskattevedtekter, «forskrift for vann og avløp» og «feieforskrift» uten mer i tittelen, og
 forskrifter med bare Lovdata-id (§9).
 
-**Kjøringen i testkopien**: TESTKOPI
+**Kjøringen i testkopien** (`regelide_test`, pg_dump av den delte basen 2027-01-01 med 2 096 gjeldende og 1 376 historiske avvik fra
+kilden, API på 5397 uten KI; `kommune-mastere/kjoring-testkopi/lokale-regler-r4/`), bare avvikskallet, med fila etter rettingene etter
+målingen: `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` som tørrkjøring og med `skriv=true` ga likt: 1 804 poster, 406 nye, 451
+oppdaterte (ny merknad, type eller master, og ett historisk gjenopprettet), 947 uendrede, 699 historiske og 277 nye instanser, ingen hull og 0
+ikke importert. Kontrollkjøringen: 1 804 uendrede, 0 nye, 0 oppdaterte, 0 historiske. I basen etterpå: 1 804 gjeldende avvik fra kilden (932
+egenbetaling, 500 lokal forskrift, 370 egne vilkår, 2 annet; ingen med «målt sikker etter») og 2 074 historiske. Kopien er slettet etter
+omtrent en halvtime.
 
 ## 7. Presisjonen
 
