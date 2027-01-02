@@ -79,4 +79,12 @@
     <EmbeddedResource Include="..\..\data\fasit\presisjon.json" Link="Presisjon\presisjon.json" LogicalName="RegelIde.Data.Presisjon.presisjon.json" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- [Ny, URI-en i appen 2027-01-02, docs/43 §7] Registeret over de stabile URI-ene for mastertjenestene. Fila i nettside/data er kilden
+         (lages av nettside/tools/eksporter-tjeneste-uri.py, kontrolleres av TjenesteUriRegisterTests); den innebygges så API-et slår opp
+         uten filsti, og den skrives aldri til basen. -->
+    <EmbeddedResource Include="..\..\nettside\data\mastertjenester\uri.json" Link="Mastertjenester\uri.json"
+                      LogicalName="RegelIde.Data.Mastertjenester.uri.json" />
+  </ItemGroup>
+
 </Project>

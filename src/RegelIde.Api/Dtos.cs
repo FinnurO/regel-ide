@@ -307,16 +307,27 @@ public sealed record TjenesteDto(
     Guid? RotnodeId, IReadOnlyList<string> Livshendelser, string? LosKlassifisering, string? Tjenesteomrade,
     string? Type, string? Formal, TjenesteInnholdInput? Innhold, IReadOnlyList<EgetInnholdselementInput> EgneInnholdselementer,
     string Tjenestenivaa = Tjenestenivaer.Instans, string? GjelderForvaltningsniva = null, Guid? MasterTjenesteId = null,
-    string? Godkjenning = null, string? OppdagelsesKilde = null)
+    string? Godkjenning = null, string? OppdagelsesKilde = null, TjenesteUri? StabilUri = null, TjenesteUri? FellesUri = null)
 {
+    // [ENDRET, URI-en i appen 2027-01-02, docs/43 §7] StabilUri er masterens egen URI fra registeret (TjenesteUriRegister), null for en
+    // instans og for en master uten URI. FellesUri er masterens URI på en instans («Felles tjeneste: …»); den krever et oppslag på masteren,
+    // så bare lista (GET /api/tjenester) fyller den. Tjenestesiden henter den med GET /api/tjenester/{id}/uri, som også finner en master som
+    // er flyttet (historisk).
     public static TjenesteDto FraEntitet(TjenesteEntitet t) => new(
         t.Id, t.VirksomhetId, t.Tittel, t.Beskrivelse, t.KompetentMyndighet, t.Output, t.Tjenestetype, t.Malgruppe,
         t.Kanaler, t.Kostnad, t.Behandlingstid, t.Kontaktpunkt, t.KonsekvensVedBrudd, t.Sprak, t.Status, t.Versjon,
         t.RotnodeId, t.Livshendelser, t.LosKlassifisering, t.Tjenesteomrade, t.Type, t.Formal,
         t.InnholdJson is null ? null : System.Text.Json.JsonSerializer.Deserialize<TjenesteInnholdInput>(t.InnholdJson),
         System.Text.Json.JsonSerializer.Deserialize<List<EgetInnholdselementInput>>(t.EgneInnholdselementerJson) ?? [],
-        t.Tjenestenivaa, t.GjelderForvaltningsniva, t.MasterTjenesteId, t.Godkjenning, t.OppdagelsesKilde);
+        t.Tjenestenivaa, t.GjelderForvaltningsniva, t.MasterTjenesteId, t.Godkjenning, t.OppdagelsesKilde, TjenesteUriRegister.Standard.For(t));
 }
+
+/// <summary>[Ny, URI-en i appen 2027-01-02, docs/43 §7] GET /api/tjenester/{id}/uri: tjenestens egen URI (en master) og masterens (en
+/// instans). Masteren hentes uansett entitetsstatus, så en instans av en flyttet master viser status «flyttet».</summary>
+public sealed record TjenesteUriSvarDto(Guid TjenesteId, string Tjenestenivaa, TjenesteUri? StabilUri, FellesTjenesteDto? Felles);
+
+/// <summary>Masteren en instans er knyttet til, med URI-en (null når masteren ikke har URI).</summary>
+public sealed record FellesTjenesteDto(Guid MasterId, string Tittel, string Entitetsstatus, TjenesteUri? StabilUri);
 
 /// <summary>[Ny, barnehagedemoen PR 2] POST /api/tjenester/{id}/godkjenning: «godkjent» eller «avvist».</summary>
 public sealed record SettTjenestegodkjenningRequest(string Godkjenning);
@@ -851,12 +862,14 @@ public sealed record KjedeTjenesteDto(
     Guid Id, string Tittel, string? Beskrivelse, string? Type, string? Tjenesteomrade, IReadOnlyList<string> Malgruppe, string? Godkjenning,
     string? OppdagelsesKilde, string? GjelderForvaltningsniva, IReadOnlyList<KjedeHjemmel> Hjemler, IReadOnlyList<KjedePremiss> Premisser,
     IReadOnlyList<string> KjenteHull, string Kunnskapsstatus, Guid? SvakestePremissId, bool Forslag, bool? Yter,
-    IReadOnlyList<KjedeLostDto> Lost, IReadOnlyList<Guid> Instanser, IReadOnlyList<KjedeSkjema> LokaleSkjema, IReadOnlyList<KjedeUtelatt> Utelatt)
+    IReadOnlyList<KjedeLostDto> Lost, IReadOnlyList<Guid> Instanser, IReadOnlyList<KjedeSkjema> LokaleSkjema, IReadOnlyList<KjedeUtelatt> Utelatt,
+    TjenesteUri? StabilUri = null)
 {
+    // [ENDRET, URI-en i appen 2027-01-02, docs/43 §7] Tjenestene i kjeden er masterne; StabilUri er URI-en fra registeret, eller null.
     public static KjedeTjenesteDto Fra(KjedeTjenesteRad t) => new(
         t.Id, t.Tittel, t.Beskrivelse, t.Type, t.Tjenesteomrade, t.Malgruppe, t.Godkjenning, t.OppdagelsesKilde, t.GjelderForvaltningsniva,
         t.Hjemler, t.Premisser, t.KjenteHull, t.Kunnskapsstatus, t.SvakestePremissId, t.Forslag, t.Yter, t.Lost.Select(KjedeLostDto.Fra).ToList(),
-        t.Instanser, t.LokaleSkjema, t.Utelatt);
+        t.Instanser, t.LokaleSkjema, t.Utelatt, TjenesteUriRegister.Standard.ForKilde(t.OppdagelsesKilde));
 }
 
 public sealed record VirksomhetTilhorighetDto(

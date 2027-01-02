@@ -2656,11 +2656,42 @@ tjenester.MapGet("/", async (HttpRequest request, TjenesteregisterTjeneste tjene
         // holdning som GET /api/handlinger allerede har) — kun SKRIVING (Oppdater/status/rotnode) er
         // fortsatt scopet til pålogget virksomhet, se sikkerhetsfiksen i TjenesteregisterTjeneste.
         var liste = await tjeneste.ListerAlleAsync(ct);
-        return Results.Ok(liste.Select(TjenesteDto.FraEntitet));
+        // [ENDRET, URI-en i appen 2027-01-02, docs/43 §7] En instans får masterens URI (FellesUri), også når masteren er flyttet (historisk).
+        var felles = await TjenesteUriRegister.Standard.ForMastereAsync(db.Tjenester,
+            liste.Where(t => t.MasterTjenesteId is not null).Select(t => t.MasterTjenesteId!.Value).ToList(), ct);
+        return Results.Ok(liste.Select(t => TjenesteDto.FraEntitet(t) with
+        {
+            FellesUri = t.MasterTjenesteId is { } m ? felles.GetValueOrDefault(m) : null,
+        }));
     })
     .WithName("HentTjenester")
     .WithSummary("Lister ALLE tjenester tvers av alle virksomheter (åpen lesing). Skriving er fortsatt " +
         "scopet til pålogget virksomhet.");
+
+// [Ny, URI-en i appen 2027-01-02, docs/43 §7] Den stabile URI-en for tjenestesiden: masterens egen, eller masterens for en instans. Leser
+// tjenesten og masteren uansett entitetsstatus, fordi en instans av en flyttet (historisk) master skal vise status «flyttet». Ren lesing; URI-en
+// kommer fra det innebygde registeret (TjenesteUriRegister), ikke fra basen.
+tjenester.MapGet("/{id:guid}/uri", async (Guid id, RegelIdeDbContext db, CancellationToken ct) =>
+    {
+        var t = await db.Tjenester.AsNoTracking().Where(x => x.Id == id)
+            .Select(x => new { x.Id, x.Tjenestenivaa, x.OppdagelsesKilde, x.MasterTjenesteId }).FirstOrDefaultAsync(ct);
+        if (t is null) return Results.NotFound(new { feil = $"Ingen tjeneste med id '{id}'." });
+        var register = TjenesteUriRegister.Standard;
+        FellesTjenesteDto? felles = null;
+        if (t.MasterTjenesteId is { } masterId)
+        {
+            var m = await db.Tjenester.AsNoTracking().Where(x => x.Id == masterId)
+                .Select(x => new { x.Id, x.Tittel, x.Entitetsstatus, x.Tjenestenivaa, x.OppdagelsesKilde }).FirstOrDefaultAsync(ct);
+            if (m is not null)
+                felles = new FellesTjenesteDto(m.Id, m.Tittel, m.Entitetsstatus,
+                    m.Tjenestenivaa == Tjenestenivaer.Master ? register.ForKilde(m.OppdagelsesKilde) : null);
+        }
+        var egen = t.Tjenestenivaa == Tjenestenivaer.Master ? register.ForKilde(t.OppdagelsesKilde) : null;
+        return Results.Ok(new TjenesteUriSvarDto(t.Id, t.Tjenestenivaa, egen, felles));
+    })
+    .WithName("HentTjenesteUri")
+    .WithSummary("docs/43 §7: den stabile URI-en fra registeret for en master, og masterens URI («Felles tjeneste») for en instans, også når " +
+        "masteren er flyttet eller avviklet. Null når tjenesten ikke har URI.");
 
 tjenester.MapGet("/{id:guid}", async (Guid id, TjenesteregisterTjeneste tjeneste, CancellationToken ct) =>
     {
