@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="nb" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feil i regelverket — DigRett showcase</title>
+<meta name="description" content="Mulige feil i norske lover, forskrifter og rundskriv fra forvaltningstvilling.no, koblet til korpuset og målt per feiltype av to juristagenter.">
+<link rel="canonical" href="https://finnuro.github.io/regel-ide/feil-i-regelverket/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet.css">
+<link rel="stylesheet" href="../assets/css/vendor/designsystemet-theme.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<a class="ds-link skip-to-content" href="#main">Hopp til innhold</a>
+
+<div class="disclaimer-bar">
+  <div class="wrap">
+    <span>📎 <strong>Midlertidig showcase</strong> — statisk fasade, ikke selve applikasjonen.</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand plain" href="../">
+      <span class="brand__mark" aria-hidden="true">DR</span>
+      <span class="brand__text">
+        <span class="brand__title">DigRett</span>
+        <span class="brand__subtitle">Digital rettsstat — showcase</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Hovedmeny">
+      <a href="../">Forside</a>
+      <a href="../rettskilder/">Rettskilder</a>
+      <a href="../virksomheter/">Virksomheter</a>
+      <a href="../aktorer/">Aktører</a>
+      <a href="../grupper/">Grupper</a>
+      <a href="../koblinger/">Koblinger</a>
+      <a href="../kjeden/">Kjeden</a>
+      <a href="../strukturmodell/">Strukturmodellen</a>
+      <a href="../funn/">Funn til vurdering</a>
+      <a href="../profil/">Profilforslag</a>
+      <a href="../pilot-barnehageloven/">Pilot</a>
+      <a href="../begreper/">Begreper</a>
+      <a href="../om/">Om</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap page-head">
+    <span class="eyebrow">Feil i regelverket</span>
+    <h1>Mulige feil i lover, forskrifter og rundskriv, målt per feiltype</h1>
+    <p class="lead">forvaltningstvilling.no har laget en åpen liste over steder der teksten i norske regler ser ut til å være feil: henvisninger til opphevede regler, gamle navn, skrivefeil, feil tall og rundskriv som sier noe annet enn loven. Lista er laget med KI og er merket «ikke validert». Vi har koblet funnene til korpuset vårt og latt to juristagenter (KI) vurdere et utvalg av hver feiltype. Bare typene som holder terskelen, står som «målt sikre mulige feil». Ingen menneskelig jurist har kontrollert noe av dette, og det er de ansvarlige myndighetene som avgjør om noe er feil.</p>
+  </div>
+
+  <!-- [Ny, forvaltningstvilling-lista 2027-01-01] Data: nettside/data/feil-i-regelverket/oversikt.json (nettside/tools/eksporter-feil-i-regelverket.py
+       fra data/fasit/eksterne/forvaltningstvilling/: kilde/rule_faults.jsonl, koblinger.json og presisjon/maling.json). -->
+  <div class="wrap">
+    <p class="fine" id="kilde">Laster …</p>
+    <div class="spor-banner" role="status">
+      <strong>KI-sporet: funnet av KI hos forvaltningstvilling.no, målt av KI hos oss, ikke kvalitetssikret av et menneske.</strong>
+      <span class="meta">Terskelen for «sikker» er presisjon minst 0,9 og nedre grense (Wilson 95 %) minst 0,8. «Sikker» betyr at typen er målt over terskelen, ikke at hvert enkelt funn er kontrollert.</span>
+    </div>
+  </div>
+  <style>
+    .spor-banner{ display:flex; flex-direction:column; gap: var(--ds-size-1); padding: var(--ds-size-3) var(--ds-size-4); margin-block: var(--ds-size-4);
+      border-radius: var(--ds-border-radius-md); background: var(--ds-color-warning-surface-tinted); border:1px solid var(--ds-color-warning-border-default); }
+    .ft-tabell td{ vertical-align: top; }
+    .ft-tabell .meta{ display:block; font-size: var(--ds-body-xs-font-size); color: var(--ds-color-text-subtle); }
+    .ft-tabell blockquote{ margin: var(--ds-size-1) 0; padding-left: var(--ds-size-2); border-left: 3px solid var(--ds-color-neutral-border-subtle); font-size: var(--ds-body-sm-font-size); }
+    .tall-rad{ display:flex; flex-wrap:wrap; gap: var(--ds-size-4); margin: var(--ds-size-4) 0; }
+    .tall-rad div{ padding: var(--ds-size-3) var(--ds-size-4); border:1px solid var(--ds-color-neutral-border-subtle); border-radius: var(--ds-border-radius-md); min-width: 10rem; }
+    .tall-rad strong{ display:block; font-size: var(--ds-heading-md-font-size); }
+  </style>
+
+  <section class="section" id="maling">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Målingen</span>
+        <h2>Hvor mange av funnene er reelle feil?</h2>
+        <p>For hver feiltype trakk vi opptil 60 funn tilfeldig, med et frø som ble skrevet i repoet før trekningen. Typer med færre funn ble vurdert i sin helhet. To juristagenter vurderte hvert funn hver for seg mot korpuset og åpne kilder, aldri lovdata.no, uten å se hverandres svar. Et funn teller som riktig bare når begge sier «reell feil»; «usikker» teller som feil. Ingen delmengde er valgt etter svarene.</p>
+      </div>
+      <div class="tall-rad" id="tall"></div>
+      <div class="table-scroll">
+        <table class="ds-table data-table ft-tabell" id="type-tabell">
+          <thead><tr><th scope="col">Feiltype</th><th scope="col">Funn (åpne)</th><th scope="col">Vurdert</th><th scope="col">Presisjon (Wilson 95 %)</th><th scope="col">Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="fine">For tall, instruks og logikk ble alle funnene vurdert. Intervallet gjelder da metoden (lista og måten den er laget på), ikke de enkelte funnene, og typen står som usikker selv om hvert funn har fått to dommer. Dommene står ved funnet. De fleste som ikke ble «reell feil», gjelder tekster som ikke er i korpuset og bare ligger på lovdata.no, så juristagentene kunne ikke kontrollere dem.</p>
+    </div>
+  </section>
+
+  <section class="section" id="funn">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Funnene</span>
+        <h2>Lista</h2>
+        <p>Funnene som er lukket hos forvaltningstvilling.no (rettet eller ikke en feil), er ikke med. Funn som begge juristagentene sa ikke er en feil, står som utelatt med begrunnelsen.</p>
+      </div>
+      <div class="filter-bar">
+        <input type="search" class="filter-input" id="q" placeholder="Søk i dokument, sitat eller feil …" aria-label="Søk i funnene">
+        <select class="filter-select" id="f-type" aria-label="Filtrer på feiltype"><option value="">Alle feiltyper</option></select>
+        <select class="filter-select" id="f-status" aria-label="Filtrer på status">
+          <option value="">Alle statuser</option><option value="sikker">Målt sikker mulig feil</option><option value="usikker">Usikkert innspill</option><option value="utelatt">Utelatt</option>
+        </select>
+        <select class="filter-select" id="f-vekt" aria-label="Filtrer på alvor"><option value="">Alt alvor</option></select>
+        <span class="filter-count" id="antall"></span>
+      </div>
+      <div class="table-scroll">
+        <table class="ds-table data-table ft-tabell" id="funn-tabell">
+          <thead><tr><th scope="col">Dokument og sted</th><th scope="col">Hva er feil</th><th scope="col">Type og alvor</th><th scope="col">Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="fine" id="vis-flere"></p>
+    </div>
+  </section>
+
+  <section class="section" id="om-kilden">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Kilden</span>
+        <h2>Kildeangivelse og lisens</h2>
+        <p>Lista «Feil i lovverket» er laget av <a href="https://forvaltningstvilling.no/" target="_blank" rel="noopener">forvaltningstvilling.no</a>, et privat, åpent prosjekt, og brukes med kildeangivelse under Apache-lisensen 2.0. Vi har hentet den én gang (versjonen 1. januar 2027), koblet den til korpuset og lagt til målingen. Sitater fra lover og forskrifter og Lovdatas fotnoter som lista gjengir, er data under Norsk lisens for offentlige data (NLOD 2.0) tilgjengeliggjort av Stiftelsen Lovdata. Proveniens, sha256 og juristagentenes svar står i <a href="https://github.com/FinnurO/regel-ide/tree/HEAD/data/fasit/eksterne/forvaltningstvilling" target="_blank" rel="noopener">data/fasit/eksterne/forvaltningstvilling</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h3>Om nettstedet</h3>
+      <p style="font-size:var(--ds-body-sm-font-size); color:var(--ds-color-text-subtle); max-width:32ch; margin:0;">Midlertidig showcase av <strong>DigRett</strong>, ikke selve produktet. Kildekode: <a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">regel-ide</a>.</p>
+    </div>
+    <div>
+      <h3>Sider</h3>
+      <ul>
+        <li><a href="../">Forside</a></li>
+        <li><a href="../rettskilder/">Rettskilder</a></li>
+        <li><a href="../virksomheter/">Virksomheter</a></li>
+        <li><a href="../grupper/">Grupper</a></li>
+        <li><a href="../koblinger/">Koblinger</a></li>
+        <li><a href="../kjeden/">Kjeden</a></li>
+        <li><a href="../strukturmodell/">Strukturmodellen</a></li>
+        <li><a href="../funn/">Funn til vurdering</a></li>
+        <li><a href="../profil/">Profilforslag</a></li>
+        <li><a href="../pilot-barnehageloven/">Pilot</a></li>
+        <li><a href="../begreper/">Begreper</a></li>
+        <li><a href="../om/">Om</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Kildekode</h3>
+      <ul>
+        <li><a href="https://github.com/FinnurO/regel-ide" target="_blank" rel="noopener">FinnurO/regel-ide</a></li>
+        <li><a href="https://github.com/FinnurO/regel-ide/blob/HEAD/nettside/data/README.md" target="_blank" rel="noopener">Datakontrakt</a></li>
+      </ul>
+    </div>
+    <p class="fine">Data eksportert fra en kjørende lokal instans på et gitt tidspunkt — ikke sanntid.</p>
+  </div>
+</footer>
+
+<button type="button" class="ds-button feedback-fab" data-color="accent" id="feedback-open-btn" aria-haspopup="dialog">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  <span class="btn-label">Gi tilbakemelding</span>
+</button>
+
+<dialog class="feedback-dialog" id="feedback-dialog" aria-labelledby="feedback-dialog-title">
+  <div class="feedback-dialog__body">
+    <h2 id="feedback-dialog-title">Gi tilbakemelding</h2>
+    <p class="lead">Sendes som et innspill på GitHub — du logger inn med (eller oppretter) en gratis GitHub-konto for å fullføre innsendingen der.</p>
+    <p class="feedback-hint">Vi tar automatisk med hvilke seksjoner du har åpnet på siden. Vil du sitere en bestemt setning: lukk dette vinduet, marker teksten på siden, og trykk «Gi tilbakemelding» på nytt.</p>
+    <div class="feedback-context" id="feedback-context"></div>
+    <div class="feedback-field">
+      <label for="feedback-text">Hva vil du si noe om?</label>
+      <textarea id="feedback-text" placeholder="Skriv tilbakemeldingen din her …"></textarea>
+    </div>
+    <div class="feedback-actions">
+      <button type="button" class="ds-button" data-variant="tertiary" data-color="neutral" id="feedback-cancel-btn">Avbryt</button>
+      <button type="button" class="ds-button" data-color="accent" id="feedback-submit-btn">Send inn på GitHub →</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../assets/js/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = DigRettSite;
+  var STATUS = { sikker: ['success', 'Målt sikker mulig feil'], usikker: ['warning', 'Usikkert innspill'], utelatt: ['neutral', 'Utelatt'] };
+  var DOM = { reell_feil: 'reell feil', ikke_feil: 'ikke feil', usikker: 'usikker' };
+  var data = null, typeNavn = {}, MAKS = 300;
+
+  function tall(x) { return x.toFixed(2).replace('.', ','); }
+  function heltall(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0'); }
+  function pill(tone, tekst, title) {
+    return '<span class="pill" data-tone="' + tone + '"' + (title ? ' title="' + S.esc(title) + '"' : '') + '>' + S.esc(tekst) + '</span>';
+  }
+
+  function visTyper() {
+    var tb = document.querySelector('#type-tabell tbody');
+    tb.innerHTML = data.typer.map(function (t) {
+      return '<tr><td><strong>' + S.esc(t.navn) + '</strong><span class="meta">' + S.esc(t.beskrivelse) + '</span></td>' +
+        '<td>' + heltall(t.populasjon) + '</td>' +
+        '<td>' + t.n + (t.hele_populasjonen ? ' (alle)' : '') + '<span class="meta">jurist a: ' + t.per_jurist.a + ', jurist b: ' + t.per_jurist.b + '</span></td>' +
+        '<td>' + tall(t.presisjon) + ' (' + t.wilson95.map(tall).join('–') + ')<span class="meta">' + t.riktige + ' av ' + t.n + ' reelle feil etter begge</span></td>' +
+        '<td>' + (t.holder ? pill('success', 'Holder terskelen') : pill('warning', 'Holder ikke')) +
+        '<span class="meta">' + heltall(t.sikre) + ' sikre, ' + t.usikre + ' usikre' + (t.utelatt ? ', ' + t.utelatt + ' ikke feil' : '') +
+        (t.lukket ? ', ' + t.lukket + ' lukket hos kilden' : '') + '</span></td></tr>';
+    }).join('');
+  }
+
+  function rad(f) {
+    var st = STATUS[f.status];
+    var lenke = f.eli ? S.lovdataLenke(f.eli) : f.url;
+    var sted = S.esc(f.dokument || '') + (f.sted ? ', ' + S.esc(f.sted) : '');
+    var hvor = lenke ? '<a href="' + S.esc(lenke) + '" target="_blank" rel="noopener">' + sted + '</a>' : sted;
+    var meta = f.i_korpus === 'paragraf' ? 'I korpuset' : (f.i_korpus === 'utenfor_korpus' ? 'Utenfor korpuset' + (f.ansvarlig ? ' · ' + f.ansvarlig : '') : 'Ikke i korpuset med tekst');
+    var jur = f.juristene ? '<span class="meta">Juristagentene: ' + f.juristene.map(function (d) { return DOM[d] || d; }).join(' og ') + '</span>' : '';
+    return '<tr><td>' + hvor + '<span class="meta">' + S.esc(meta) + '</span>' + (f.sitat ? '<blockquote>' + S.esc(f.sitat) + '</blockquote>' : '') + '</td>' +
+      '<td>' + S.esc(f.feil) + (f.retting ? '<span class="meta">Forslag: ' + S.esc(f.retting) + '</span>' : '') +
+      (f.kommende ? '<span class="meta">Vedtatt, ikke i kraft: ' + S.esc(f.kommende) + '</span>' : '') +
+      '<span class="meta"><a href="https://forvaltningstvilling.no/#mulige-feil/' + S.esc(f.id) + '" target="_blank" rel="noopener">Funnet hos forvaltningstvilling.no</a></span></td>' +
+      '<td>' + S.esc(typeNavn[f.type] || f.type) + '<span class="meta">' + S.esc(data.vekt[f.vekt] || '') + '</span></td>' +
+      '<td>' + pill(st[0], st[1], f.grunn) + '<span class="meta">' + S.esc(f.grunn) + '</span>' + jur + '</td></tr>';
+  }
+
+  function filtrer() {
+    var q = document.getElementById('q').value, t = document.getElementById('f-type').value,
+      s = document.getElementById('f-status').value, v = document.getElementById('f-vekt').value;
+    var liste = data.funn.filter(function (f) {
+      return (!t || f.type === t) && (!s || f.status === s) && (!v || String(f.vekt) === v) &&
+        S.matches(q, [f.dokument, f.sted, f.sitat, f.feil, f.retting]);
+    });
+    document.getElementById('antall').textContent = heltall(liste.length) + ' funn';
+    document.querySelector('#funn-tabell tbody').innerHTML = liste.slice(0, MAKS).map(rad).join('');
+    document.getElementById('vis-flere').textContent = liste.length > MAKS ? 'Viser de første ' + MAKS + '. Søk eller filtrer for å se resten.' : '';
+  }
+
+  S.fetchData('feil-i-regelverket/oversikt.json').then(function (d) {
+    data = d;
+    data.typer.forEach(function (t) { typeNavn[t.type] = t.navn; });
+    document.getElementById('kilde').textContent = 'Kilde: «' + d.kilde.liste + '» fra ' + d.kilde.navn + ', ' + d.kilde.versjon + ', lisens ' +
+      d.kilde.lisens + '. Målt ' + d.maling.dato + '.';
+    var tl = d.tall;
+    document.getElementById('tall').innerHTML = [
+      [tl.apne, 'åpne funn i lista'], [tl.sikre, 'målt sikre mulige feil'], [tl.usikre, 'usikre innspill'], [tl.i_korpus, 'koblet til en paragraf i korpuset']
+    ].map(function (x) { return '<div><strong>' + heltall(x[0]) + '</strong>' + S.esc(x[1]) + '</div>'; }).join('');
+    visTyper();
+    var ft = document.getElementById('f-type');
+    d.typer.forEach(function (t) { ft.insertAdjacentHTML('beforeend', '<option value="' + t.type + '">' + S.esc(t.navn) + '</option>'); });
+    var fv = document.getElementById('f-vekt');
+    Object.keys(d.vekt).forEach(function (k) { fv.insertAdjacentHTML('beforeend', '<option value="' + k + '">' + S.esc(d.vekt[k]) + '</option>'); });
+    ['q', 'f-type', 'f-status', 'f-vekt'].forEach(function (id) {
+      document.getElementById(id).addEventListener(id === 'q' ? 'input' : 'change', S.debounce(filtrer, 150));
+    });
+    filtrer();
+  }).catch(function (e) { S.renderError(document.getElementById('kilde'), e); });
+})();
+</script>
+<script src="../assets/js/feedback.js"></script>
+</body>
+</html>
