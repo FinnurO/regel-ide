@@ -13,9 +13,9 @@ from pathlib import Path
 MAPPE = Path(__file__).resolve().parent
 KILDER = ["statsforvalter_tjeneste", "fylkeskommune_dialogtjeneste", "altinn_ressurs", "altinn_skjemaoversikt", "kommune_tjeneste"]
 FELT = [("eksternKildeId", "ekstern_kilde_id"), ("navn", "navn"), ("beskrivelse", "beskrivelse"), ("tema", "tema"), ("url", "url"),
-        ("nokkel", "nokkel"), ("spor", "spor"), ("regel", "regel"), ("utfall", "utfall"), ("handlingstype", "handlingstype"),
-        ("utfortAv", "utfort_av"), ("sikkerhet", "sikkerhet"), ("grunn", "grunn"), ("utfortAvSikkerhet", "utfort_av_sikkerhet"),
-        ("utfortAvGrunn", "utfort_av_grunn"), ("konfidens", "konfidens"), ("grunnlag", "grunnlag"), ("oppdagelseskilde", "oppdagelseskilde")]
+        ("nokkel", "nokkel"), ("spor", "spor"), ("utfall", "utfall"), ("handlingstype", "handlingstype"), ("utfortAv", "utfort_av"),
+        ("sikkerhet", "sikkerhet"), ("utfortAvSikkerhet", "utfort_av_sikkerhet"), ("konfidens", "konfidens")]
+# Regelen, grunnen, begrunnelsen og oppdagelseskilden står ikke i rapporten: de følger av sporet og maling.json, og KI-begrunnelsen står i ki-utdata.
 
 
 def kall(base, bruker, kilde, skriv, ki):
@@ -45,7 +45,7 @@ def main():
         if not arg.skriv:
             (MAPPE / "rapport").mkdir(exist_ok=True)
             ut = {"kilde": k, "malegruppe": r["malegruppe"], "versjon": r["versjon"], "promptversjon": r["promptversjon"],
-                  "skjema": [dict({ny: x[gml] for gml, ny in FELT}, handlinger=len(x["handlinger"])) for x in res]}
+                  "skjema": [dict({ny: x[gml] for gml, ny in FELT if x[gml] is not None}, handlinger=len(x["handlinger"])) for x in res]}
             with open(MAPPE / "rapport" / f"{k}.json", "w", encoding="utf-8", newline="\n") as f:
                 f.write("{" + ",\n".join(f'"{n}": {json.dumps(v, ensure_ascii=False)}' for n, v in ut.items() if n != "skjema"))
                 f.write(',\n"skjema": [\n' + ",\n".join(json.dumps(s, ensure_ascii=False) for s in ut["skjema"]) + "\n]}\n")

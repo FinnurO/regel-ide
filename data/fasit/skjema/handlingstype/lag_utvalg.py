@@ -31,7 +31,7 @@ def main():
         r = json.loads((MAPPE / "rapport" / f"{k}.json").read_text(encoding="utf-8"))
         assert r["versjon"] == m["versjon"] and r["promptversjon"] == m["promptversjon"], (k, r["versjon"], m["versjon"])
         for s in r["skjema"]:
-            if s["utfall"] is None:
+            if s.get("utfall") is None:
                 continue
             g = r["malegruppe"]
             pop.setdefault((g, s["spor"]), {}).setdefault(s["nokkel"], dict(s, kilde=k))
@@ -45,11 +45,11 @@ def main():
     for i, s in enumerate(valgt, 1):
         kid = f"ht{i:04d}"
         g = m["malegrupper"][s["kilde"]]
-        forslag = {"handling": False} if s["utfall"] == "ikke_handling" else {"handling": True, "handlingstype": s["handlingstype"], "utfort_av": s["utfort_av"]}
-        kort.append({"id": kid, "navn": s["navn"], "beskrivelse": s["beskrivelse"], "tema": s["tema"], "url": s["url"], "kilde": beskr[s["kilde"]],
+        forslag = {"handling": False} if s["utfall"] == "ikke_handling" else {"handling": True, "handlingstype": s.get("handlingstype"), "utfort_av": s.get("utfort_av")}
+        kort.append({"id": kid, "navn": s["navn"], "beskrivelse": s.get("beskrivelse"), "tema": s.get("tema"), "url": s.get("url"), "kilde": beskr[s["kilde"]],
                      "forslag": forslag})
         nokkel.append({"id": kid, "gruppe": g, "spor": s["spor"], "kilde": s["kilde"], "nokkel": s["nokkel"], "ekstern_kilde_id": s["ekstern_kilde_id"],
-                       "utfall": s["utfall"], "handlingstype": s["handlingstype"], "utfort_av": s["utfort_av"], "regel": s["regel"],
+                       "utfall": s["utfall"], "handlingstype": s.get("handlingstype"), "utfort_av": s.get("utfort_av"),
                        "malt_versjon": m["promptversjon"] if s["spor"] == "ki" else ht.sporhash(m, s["spor"])})
     deler = {f"{j + 1:02d}": [k["id"] for k in kort[j * DEL:(j + 1) * DEL]] for j in range((len(kort) + DEL - 1) // DEL)}
     skriv = lambda navn, d: (MAPPE / navn).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
