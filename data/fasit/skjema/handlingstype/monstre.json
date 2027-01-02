@@ -1,0 +1,203 @@
+{
+ "versjon": "2027-01-02a",
+ "promptversjon": "handlingstype-v1",
+ "beskrivelse": "Mønstrene for handlingstypen på skjema-handlingene (docs/40 §16). Første treff i rekkefølgen gjelder. Mønsteret leses mot navnet på skjemaet (tittelen), med små og store bokstaver likt. Et treff i «utelat» betyr at skjemaet ikke er en handling i en tjeneste og ikke får noen handlingstype. Mønstre med «tema» leser tema eller kategori i kilden i stedet for navnet. Regulære uttrykk i den felles delmengden av .NET og Python.",
+ "kilder": {
+  "statsforvalter_tjeneste": "statsforvalteren.no, «Skjema og tjenester» (utgiveren er statsforvalterembetet)",
+  "fylkeskommune_dialogtjeneste": "fylkeskommunenes dialog- og skjemaportaler (utgiveren er fylkeskommunen)",
+  "altinn_ressurs": "ressursregisteret i Altinn (apper og tjenester fra statlige etater og andre)",
+  "altinn_skjemaoversikt": "skjemaoversikten på info.altinn.no (skjema fra statlige etater og andre)",
+  "kommune_tjeneste": "kommunenes skjemaportaler (utgiveren er kommunen)"
+ },
+ "malegrupper": {
+  "statsforvalter_tjeneste": "statsforvalter_tjeneste",
+  "fylkeskommune_dialogtjeneste": "fylkeskommune_dialogtjeneste",
+  "altinn_ressurs": "altinn",
+  "altinn_skjemaoversikt": "altinn",
+  "kommune_tjeneste": "kommune_tjeneste"
+ },
+ "utelat": [
+  {
+   "id": "utelat-personal",
+   "navn": "timelist|timeregistrering|reiseregning|sykefrav|sjukefråv|\\bAFP\\b|vikarliste|internpost|onboarding|ringevikar|ekstravakt|helgevakt|nyansatte|nytilsette|taushetserkl|teieplikt",
+   "grunn": "Skjema for ansatte, ledere eller oppdragstakere (personal og intern drift), ikke en handling i en tjeneste til innbyggeren.",
+   "kilde": "kommune-mastere.json, skjemaregler.navn_utelat[0] (tildelingen, docs/41 §4)"
+  },
+  {
+   "id": "utelat-rekruttering",
+   "navn": "bli (støtte|fritids|besøks)?(kontakt|avlaster|avløysar|tilsynsfør|tilsynsperson|oppdragstak|besøksvenn|fosterforeld|beredskapsheim|beredskapshjem)|vil du bli|melder meg som|(å bli|arbeid som|oppdrag som|jobb som|interesse for oppdrag) (støttekontakt|fritidskontakt|avlaster|avløysar|tilsynsfør|tilsynsperson|oppdragstak)|oppdragstak(ar|er)",
+   "grunn": "Rekruttering av oppdragstakere (støttekontakt, avlaster, tilsynsfører og lignende), ikke en søknad om tjenesten.",
+   "kilde": "kommune-mastere.json, skjemaregler.navn_utelat[1] (tildelingen, docs/41 §4)"
+  },
+  {
+   "id": "utelat-oppdragstaker",
+   "navn": "(rapport|timeliste|kjøreliste|aktivitetsrapport|rapportskjema|rapportering)\\w*.{0,30}(støttekontakt|fritidskontakt|avlaster|avløysar|miljøarbeider|besøkshjem|besøksheim|fosterhjem|fosterheim|tilsynsfør|oppdragstak)|(støttekontakt|fritidskontakt|avlaster|avløysar|miljøarbeider|besøkshjem|besøksheim|fosterhjem|fosterheim|tilsynsfør|oppdragstak)\\w*.{0,20}(rapport|timeliste|kjøreliste)",
+   "grunn": "Rapport eller liste fra kommunens oppdragstakere (støttekontakt, avlaster, fosterhjem, tilsynsfører), altså intern drift og ikke en handling den tjenesten gjelder, gjør (tildelingen: navn_utelat for ansatte og oppdragstakere).",
+   "kilde": "kommune-mastere.json, skjemaregler.navn_utelat[0] (samme begrunnelse)"
+  },
+  {
+   "id": "utelat-intern-tema",
+   "tema": "^(?!.*henvis).*\\b(intern|interne|internt|internskjema|internskjemaer|tilsett|tilsette|ansatt|ansatte|ansattskjema|folkevalgt|folkevalgte|folkevald|folkevalde|personal)\\b",
+   "grunn": "Kilden sier selv at skjemaet er internt (tema eller kategori).",
+   "kilde": "tema eller kategori i kilden"
+  },
+  {
+   "id": "utelat-intern",
+   "navn": "tilsettingskontrakt|arbeidsavtale|ansettelse|tilsetting|lønnsslipp|adgangskort|nøkkelkort|bestilling av tilgang|tilgangsbestilling|tilgang til (økonomi|fagsystem|system)|it-?(brukar|bruker|tilgang)|brukerkonto|brukarkonto|møtemat|møterom|innkjøp|\\bHR\\b",
+   "grunn": "Internt eller administrativt skjema for virksomheten selv (personal, IT, innkjøp), ikke en handling i en tjeneste.",
+   "kilde": "art «intern» i skjemakoblingen (docs/40 §2, instruks A)"
+  },
+  {
+   "id": "utelat-hoering",
+   "navn": "høring|høyring|høringsuttal|høringssvar|høyringsuttal|høyringssvar|\\binnspill|\\binnspel|\\buttalelse til|\\buttale til",
+   "grunn": "Høringsuttalelse eller innspill til en plan eller et dokument, ikke en handling i en tjeneste (oppdraget 2027-01-02).",
+   "kilde": "oppdraget 2027-01-02"
+  },
+  {
+   "id": "utelat-evaluering",
+   "navn": "evaluering|brukerundersøk|brukarundersøk|spørreundersøk|spørjeundersøk|kursevaluering|tilfredshet",
+   "grunn": "Evaluering eller undersøkelse, ikke en handling i en tjeneste (oppdraget 2027-01-02).",
+   "kilde": "oppdraget 2027-01-02"
+  },
+  {
+   "id": "utelat-samleside",
+   "navn": "^mine skjema|samleside|skjemaoversikt|\\bsjekkliste|åpnes i nytt vindu|^lenke til|^informasjon (om|til)|^veiledning|^rettleiing|^veileder|^søkbare|^oversikt over",
+   "grunn": "Samleside, lenke eller informasjon, ikke et skjema for en handling (oppdraget 2027-01-02; tildelingen: klyngen «samleside-skjema»).",
+   "kilde": "oppdraget 2027-01-02 og ikke_tjeneste_klynger i kommune-mastere.json"
+  },
+  {
+   "id": "utelat-kontakt",
+   "navn": "kontaktskjema|kontakt oss|generell henvendelse|^henvendelse|^spørsmål|^still et spørsmål|^ros og ris",
+   "grunn": "Generell henvendelse, ikke en handling i en bestemt tjeneste (tildelingen: klyngen «kontaktskjema»).",
+   "kilde": "ikke_tjeneste_klynger i kommune-mastere.json"
+  },
+  {
+   "id": "utelat-test",
+   "navn": "^test|testskjema|\\btest$|\\(test\\)",
+   "grunn": "Testskjema (tildelingen: klyngen «testskjema»).",
+   "kilde": "ikke_tjeneste_klynger i kommune-mastere.json"
+  },
+  {
+   "id": "utelat-arrangement",
+   "navn": "påmelding til (kurs|arrangement|konferanse|seminar|webinar|samling|fagdag|møte|nettverk)|påmelding,? (kurs|konferanse|seminar|webinar|fagdag)|kursp(å|aa)melding",
+   "grunn": "Påmelding til kurs eller arrangement, ikke en handling i en tjeneste (art «intern» i skjemakoblingen).",
+   "kilde": "art «intern» i skjemakoblingen (docs/40 §2, instruks A)"
+  },
+  {
+   "id": "utelat-pris",
+   "navn": "nominasjon|kulturpris|\\bpris(en)? (for|til)|forslag til (kandidat|prisvinnar|prisvinner)|^årets\\b",
+   "grunn": "Pris eller nominasjon, ikke en handling i en tjeneste (art «intern» i skjemakoblingen).",
+   "kilde": "art «intern» i skjemakoblingen (docs/40 §2, instruks A)"
+  },
+  {
+   "id": "utelat-foto",
+   "navn": "samtykke.{0,40}(foto|bilde|bilete|video|film|publiser)|(foto|bilde|bilete|video)\\w*.{0,20}samtykke",
+   "grunn": "Samtykke til foto, video eller publisering: et administrativt samtykke, ikke en handling i en tjeneste (tildelingen: klyngen «skole-generell»; art «intern» i skjemakoblingen).",
+   "kilde": "ikke_tjeneste_klynger i kommune-mastere.json og instruks A"
+  }
+ ],
+ "monstre": [
+  {
+   "id": "trekke-samtykke",
+   "handlingstype": "trekke_samtykke",
+   "utfort_av": "soker",
+   "navn": "(trekk(e|je)?|tilbaketrekk\\w*|tilbakekall\\w*)\\b.{0,30}samtykk|samtykk\\w*.{0,30}(trekk|tilbakekall)"
+  },
+  {
+   "id": "klage",
+   "handlingstype": "klage",
+   "utfort_av": "soker",
+   "navn": "\\bklag(e|er|en|ar|a|esak\\w*|emål)?\\b"
+  },
+  {
+   "id": "innsyn",
+   "handlingstype": "be_om_innsyn",
+   "utfort_av": "soker",
+   "navn": "innsyn"
+  },
+  {
+   "id": "si-opp",
+   "handlingstype": "si_opp",
+   "utfort_av": "soker",
+   "navn": "oppsigelse|oppseiing|oppsei(ing|ingar)|\\b(si|sei|seie|seia) opp\\b|\\butmelding|\\butmelde|\\bavmelding"
+  },
+  {
+   "id": "endre",
+   "handlingstype": "endre",
+   "utfort_av": "soker",
+   "navn": "\\bendring|\\bendre\\b|endringsmelding|adresseendring|\\boverføring av (plass|vedtak|løyve|bevilling)"
+  },
+  {
+   "id": "ettersende",
+   "handlingstype": "ettersende_dokumentasjon",
+   "utfort_av": "soker",
+   "navn": "ettersend|ettersending|innsending av (dokumentasjon|vedlegg)|opplasting av (dokumentasjon|vedlegg)|^vedlegg\\b|^dokumentasjon\\b"
+  },
+  {
+   "id": "legeerklaering",
+   "handlingstype": "ettersende_dokumentasjon",
+   "utfort_av": "tredjepart",
+   "navn": "legeerklæring|lækjarerklæring|legeattest|lækjarattest|erklæring fra lege|erklæring frå lege"
+  },
+  {
+   "id": "henvisning",
+   "handlingstype": "soke",
+   "utfort_av": "tredjepart",
+   "navn": "\\bhenvis(ning|e|ningsskjema)|\\btilvis(ing|e)"
+  },
+  {
+   "id": "soke",
+   "handlingstype": "soke",
+   "utfort_av": "soker",
+   "navn": "søknad|\\bsøk(e|je)?\\b|\\bsøk om|ansøk|søknadsskjema|søknadskjema|søkjar|\\bsøker om"
+  },
+  {
+   "id": "rapportere",
+   "handlingstype": "rapportere",
+   "utfort_av": "soker",
+   "navn": "rapport|rapportering|innrapporter|\\w*oppgave\\b|\\w*oppgåve\\b|\\bregnskap|årsmelding|skattemelding|\\(RA-\\d"
+  },
+  {
+   "id": "registrere",
+   "handlingstype": "registrere",
+   "utfort_av": "soker",
+   "navn": "registrer|registering|registermelding"
+  },
+  {
+   "id": "bestille",
+   "handlingstype": "bestille",
+   "utfort_av": "soker",
+   "navn": "bestill|bestilling|\\btinging|\\brekvisisjon"
+  },
+  {
+   "id": "leie",
+   "handlingstype": "bestille",
+   "utfort_av": "soker",
+   "navn": "^(leie|leige|utleie|utleige) av|\\bbooking|reservasjon av|\\breserver(e|a)?\\b"
+  },
+  {
+   "id": "bekymringsmelding",
+   "handlingstype": "melde",
+   "utfort_av": "tredjepart",
+   "navn": "bekymringsmeld|bekymring"
+  },
+  {
+   "id": "melde",
+   "handlingstype": "melde",
+   "utfort_av": "soker",
+   "navn": "\\bmeld(ing|e|eskjema|ingsskjema)?\\b|\\b(?!innmelding|tilbakemelding)\\w+melding\\b|\\bvarsel|\\bvarsl(e|a|ing)|\\w+varsel\\b|\\bavvik"
+  },
+  {
+   "id": "samtykke",
+   "handlingstype": "gi_samtykke",
+   "utfort_av": "soker",
+   "navn": "samtykk"
+  },
+  {
+   "id": "tillatelse",
+   "handlingstype": "soke",
+   "utfort_av": "soker",
+   "navn": "bevilling|løyve|tillatelse|tillating|dispensasjon|\\bfritak|godkjenning|godkjenne|konsesjon|permisjon|tilskudd|tilskot|stipend|\\blån\\b|startlån|ferdigattest|\\battest\\b|ledsagerbevis|følgjekort|parkeringskort|parkeringsbevis|autorisasjon|sertifikat|\\blisens|refusjon|støtte til|\\bmidler\\b|\\bmidlar\\b|plass i|barnehageplass|skoleplass|sfo-plass|redusert|reduksjon|nedsettelse|ettergivelse|moderasjon|friplass|\\butsett(e|ing)?\\b|\\butsetje"
+  }
+ ]
+}

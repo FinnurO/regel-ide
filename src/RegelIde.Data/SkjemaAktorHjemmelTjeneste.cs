@@ -474,7 +474,8 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
 
     /// <summary>[ENDRET 2026-12-24] Usage har også kostnaden fra leverandøren for batchen (summen av usage.cost), eller null når ett av kallene
     /// ikke oppga den.</summary>
-    private static async Task<List<(SkjemaInn[] Batch, JsonArray? Svar, (long Inn, long Ut, decimal? Eur) Usage, string? Feil)>> KjorBatcherAsync(
+    // [ENDRET, handlingstype-runden 2027-01-02] internal, så SkjemaHandlingstypeTjeneste kan bruke den samme batchkjøringen.
+    internal static async Task<List<(SkjemaInn[] Batch, JsonArray? Svar, (long Inn, long Ut, decimal? Eur) Usage, string? Feil)>> KjorBatcherAsync(
         List<SkjemaInn[]> batcher, Func<SkjemaInn[], string> bygg, string instruks, string felt, IKiAgentKlient ki, int parallelle, CancellationToken ct)
     {
         var res = new ConcurrentBag<(int, SkjemaInn[], JsonArray?, (long, long, decimal?), string?)>();
@@ -813,7 +814,10 @@ Svar bare med JSON, uten tekst rundt: {"kontroll":[{"id":"S1","hjemmel":"ja","va
         string brukernavn, CancellationToken ct)
     {
         var naa = DateTimeOffset.UtcNow;
-        var eksisterende = await db.Skjemakoblinger.Where(x => x.Kildetype == kilde).ToListAsync(ct);
+        // [ENDRET, handlingstype-runden 2027-01-02, docs/40 §16] Bare lagene aktør og hjemmel. Lagene handlingstype og utfort_av i samme tabell
+        // skrives av SkjemaHandlingstypeTjeneste; uten filteret ville denne kjøringen gjort dem foreldet.
+        var eksisterende = await db.Skjemakoblinger
+            .Where(x => x.Kildetype == kilde && (x.Lag == Skjemakoblinger.LagAktor || x.Lag == Skjemakoblinger.LagHjemmel)).ToListAsync(ct);
         var perNokkel = eksisterende.ToDictionary(x => (x.HandlingId, x.Lag, x.Nokkel));
         var berort = new HashSet<Guid>();
         int nye = 0, oppd = 0, uendret = 0, foreldet = 0;

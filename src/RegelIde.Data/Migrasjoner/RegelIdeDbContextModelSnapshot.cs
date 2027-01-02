@@ -4220,13 +4220,13 @@ namespace RegelIde.Data.Migrasjoner
 
                             t.HasCheckConstraint("ck_skjemakoblinger_godkjenning", "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')");
 
-                            t.HasCheckConstraint("ck_skjemakoblinger_lag", "lag IN ('aktor', 'hjemmel')");
+                            t.HasCheckConstraint("ck_skjemakoblinger_lag", "lag IN ('aktor', 'hjemmel', 'handlingstype', 'utfort_av')");
 
-                            t.HasCheckConstraint("ck_skjemakoblinger_mal", "(utfall = 'aktor' AND virksomhet_id IS NOT NULL) OR (utfall = 'klasse' AND begrep_id IS NOT NULL) OR (utfall = 'hjemmel' AND rettskilde_id IS NOT NULL AND eid IS NOT NULL) OR utfall = 'uten_lovhjemmel'");
+                            t.HasCheckConstraint("ck_skjemakoblinger_mal", "(utfall = 'aktor' AND virksomhet_id IS NOT NULL) OR (utfall = 'klasse' AND begrep_id IS NOT NULL) OR (utfall = 'hjemmel' AND rettskilde_id IS NOT NULL AND eid IS NOT NULL) OR utfall = 'uten_lovhjemmel' OR utfall IN ('handlingstype', 'ikke_handling', 'utfort_av')");
 
                             t.HasCheckConstraint("ck_skjemakoblinger_sikkerhet", "sikkerhet IN ('sikker', 'usikker')");
 
-                            t.HasCheckConstraint("ck_skjemakoblinger_utfall", "utfall IN ('aktor', 'klasse', 'hjemmel', 'uten_lovhjemmel')");
+                            t.HasCheckConstraint("ck_skjemakoblinger_utfall", "utfall IN ('aktor', 'klasse', 'hjemmel', 'uten_lovhjemmel', 'handlingstype', 'ikke_handling', 'utfort_av')");
                         });
                 });
 

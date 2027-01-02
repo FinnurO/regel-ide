@@ -1902,15 +1902,18 @@ public sealed class RegelIdeDbContext(DbContextOptions<RegelIdeDbContext> option
         {
             e.ToTable("skjemakoblinger", t =>
             {
-                t.HasCheckConstraint("ck_skjemakoblinger_lag", "lag IN ('aktor', 'hjemmel')");
-                t.HasCheckConstraint("ck_skjemakoblinger_utfall", "utfall IN ('aktor', 'klasse', 'hjemmel', 'uten_lovhjemmel')");
+                // [ENDRET, handlingstype-runden 2027-01-02, docs/40 §16] Lagene handlingstype og utfort_av (SkjemaHandlingstypeTjeneste).
+                t.HasCheckConstraint("ck_skjemakoblinger_lag", "lag IN ('aktor', 'hjemmel', 'handlingstype', 'utfort_av')");
+                t.HasCheckConstraint("ck_skjemakoblinger_utfall",
+                    "utfall IN ('aktor', 'klasse', 'hjemmel', 'uten_lovhjemmel', 'handlingstype', 'ikke_handling', 'utfort_av')");
                 t.HasCheckConstraint("ck_skjemakoblinger_sikkerhet", "sikkerhet IN ('sikker', 'usikker')");
                 t.HasCheckConstraint("ck_skjemakoblinger_godkjenning",
                     "godkjenning IN ('maskinelt_foreslatt', 'manuelt_foreslatt', 'faglig_vurdert', 'godkjent', 'avvist')");
                 t.HasCheckConstraint("ck_skjemakoblinger_entitetsstatus", "entitetsstatus IN ('gjeldende', 'foreldet')");
                 t.HasCheckConstraint("ck_skjemakoblinger_mal",
                     "(utfall = 'aktor' AND virksomhet_id IS NOT NULL) OR (utfall = 'klasse' AND begrep_id IS NOT NULL) "
-                    + "OR (utfall = 'hjemmel' AND rettskilde_id IS NOT NULL AND eid IS NOT NULL) OR utfall = 'uten_lovhjemmel'");
+                    + "OR (utfall = 'hjemmel' AND rettskilde_id IS NOT NULL AND eid IS NOT NULL) OR utfall = 'uten_lovhjemmel' "
+                    + "OR utfall IN ('handlingstype', 'ikke_handling', 'utfort_av')");
             });
             e.HasKey(x => x.Id).HasName("skjemakoblinger_pkey");
             e.Property(x => x.HandlingId).HasColumnName("handling_id");

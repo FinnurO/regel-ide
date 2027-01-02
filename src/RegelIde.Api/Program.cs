@@ -99,6 +99,7 @@ builder.Services.AddScoped<HelseforetakKlasserTjeneste>(); // [Ny, pilot sykt ba
 builder.Services.AddScoped<KantfilImportTjeneste>(); // [Ny, sameloven kap. 3, 2026-12-23]
 builder.Services.AddScoped<SkjemakoblingTjeneste>(); // [Ny, barnehagedemoen PR 3b]
 builder.Services.AddScoped<SkjemaAktorHjemmelTjeneste>(); // [Ny, oppdraget 2026-12-23, docs/40]
+builder.Services.AddScoped<SkjemaHandlingstypeTjeneste>(); // [Ny, handlingstype-runden 2027-01-02, docs/40 §16]
 builder.Services.AddScoped<KommuneskjemaDomeneretting>(); // [Ny, kilde 5, docs/40 §8: Herøy-skjemaene]
 builder.Services.AddScoped<KommunemasterTjeneste>(); // [Ny, kommunale mastertjenester 2026-12-24, docs/41]
 builder.Services.AddScoped<GruppemasterTjeneste>(); // [Ny, byggesaken 2026-12-25, docs/42] fylkeskommunene og statsforvalterne
@@ -4698,6 +4699,31 @@ app.MapPost("/api/skjema/aktor-hjemmel", async (string kilde, bool? skriv, bool?
     .WithSummary("Skjemakoblingen (docs/40): ansvarlig aktør og hjemmel for hvert høstet skjema i én kilde (?kilde=statsforvalter_tjeneste osv.). Kilden, " +
         "regellaget, KI steg A og KI steg B (kontroll mot lovteksten), terskelen for sikker og usikker, og anslaget for KI. Bare maskinelle forslag. " +
         "Tørrkjøring er standard, ?skriv=true skriver; idempotent. ?kiKall=true kaller KI for skjema uten lagret svar.");
+
+// [Ny, handlingstype-runden 2027-01-02, docs/40 §16] Handlingstypen og utfort_av for skjema-handlingene i én kilde: utelatelse, mønstrene i
+// data/fasit/skjema/handlingstype/monstre.json og KI for resten. Sikkerheten kommer fra målingen per spor (maling.json). Uten ?kiKall=true leses bare
+// de lagrede svarene, så en kjøring mot den delte basen ikke kaller KI. Tørrkjøring er standard; ?skriv=true skriver skjemakoblinger (lagene
+// handlingstype og utfort_av) og de sikre verdiene på handlingen, idempotent.
+app.MapPost("/api/skjema/handlingstype", async (string kilde, bool? skriv, bool? kiKall, int? kiMaks, int? kiParallelle, bool? utenResultater,
+        HttpRequest request, RegelIdeDbContext db, SkjemaHandlingstypeTjeneste tjeneste, IServiceProvider tjenester, IConfiguration konfig,
+        IWebHostEnvironment miljo, CancellationToken ct) =>
+    {
+        var bruker = await GjeldendeBrukerTjeneste.FinnAsync(request, db, ct);
+        if (bruker is null) return GjeldendeBrukerTjeneste.IkkeInnloggetSvar(request);
+        if (kiMaks is < 0 || kiParallelle is < 1 or > 16) return Results.BadRequest(new { feil = "kiMaks må være minst 0, og kiParallelle mellom 1 og 16." });
+        var mappe = Path.Combine(konfig["RegelIde:Skjemakobling:Mappe"]
+            ?? Path.GetFullPath(Path.Combine(miljo.ContentRootPath, "..", "..", "data", "fasit", "skjema")), "handlingstype");
+        var regler = HandlingstypeKonfig.Les(mappe);
+        if (!regler.Kilder.ContainsKey(kilde))
+            return Results.BadRequest(new { feil = $"Ukjent kilde «{kilde}». Kjente: {string.Join(", ", regler.Kilder.Keys)}." });
+        var ki = kiKall == true ? tjenester.GetRequiredService<IKiAgentKlient>() : null;
+        var modell = konfig["RegelIde:KiAgent:Modell"] ?? "ukjent-modell";
+        var rapport = await tjeneste.KjorAsync(kilde, regler, mappe, skriv == true, bruker.Navn, ki, modell, kiParallelle ?? 4, kiMaks, ct,
+            KiPris.FraKonfig(konfig));
+        return Results.Ok(utenResultater == true ? rapport with { Resultater = [] } : rapport);
+    })
+    .WithName("SkjemaHandlingstype")
+    .WithSummary(SkjemaHandlingstypeTjeneste.Bruk);
 
 // [Ny, kilde 5 i skjemakoblingen, docs/40 §8] Flytter kommuneskjema som ligger under feil kommune (de 76 fra skjema.heroy.kommune.no, u18), etter
 // forarbeidet (mangler-aktor.json). Kjøres før skjemakoblingen for kommune_tjeneste. Tørrkjøring er standard; ?skriv=true skriver. Idempotent.
