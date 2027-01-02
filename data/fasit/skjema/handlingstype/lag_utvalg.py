@@ -18,7 +18,7 @@ sys.path.insert(0, str(MAPPE))
 import handlingstype as ht  # noqa: E402
 
 N = 60
-DEL = 150
+DEL = 220
 KILDER = ["statsforvalter_tjeneste", "fylkeskommune_dialogtjeneste", "altinn_ressurs", "altinn_skjemaoversikt", "kommune_tjeneste"]
 
 
