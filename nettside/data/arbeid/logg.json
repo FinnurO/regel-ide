@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-arbeidslogg.py: gh pr list --state merged --repo FinnurO/regel-ide (nummer, tittel, flettetidspunkt, lenke) og de håndskrevne merknadene i arbeid/pr-merknader.json. Målingene er regnet fra k av n og kontrollert mot data/fasit/presisjon.json.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2027-01-01T21:19:56Z",
+ "eksportert": "2027-01-02T02:32:16Z",
  "repo": "FinnurO/regel-ide",
  "fra_pr": 583,
  "terskel": {
@@ -10,14 +10,200 @@
   "tekst": "Sikker betyr presisjon minst 0,9 og nedre grense i Wilson-intervallet (95 %) minst 0,8, målt av to uavhengige juristagenter (KI). Et svar er riktig bare når begge sier riktig, og usikker teller som feil."
  },
  "teller": {
-  "logg": 34,
+  "logg": 38,
   "andre": 6,
   "ikke_beskrevet": 0,
-  "beslutninger": 26,
+  "beslutninger": 27,
   "sporsmal": 7,
-  "pagar": 3
+  "pagar": 0
  },
  "logg": [
+  {
+   "nr": 623,
+   "dato": "2027-01-02",
+   "flettet": "2027-01-02T02:29:32Z",
+   "tittel": "Lokale regler runde 4–5: kildekontroll, forsiktig kobling, ny måling (sikre 0,95, alle 0,72)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/623",
+   "kategori": "data",
+   "omrade": "Kommunenes tjenester",
+   "sammendrag": "Lokale regler runde 4 og 5. En kildekontroll tok ut 631 poster som ikke er en regel, som lenkesider, utkast og utløpte regulativ. Koblingsmønstrene er rettet, og 41 usikre poster kobles ikke. To juristagenter avgjorde at kommunale SFO-vedtekter er lokal forskrift, og at eiendomsskattevedtekter er egne vilkår. Nå er 1 269 poster koblet, med 1 745 avvik i 309 kommuner, og 254 står som sikre.",
+   "presisjon": [
+    {
+     "hva": "Sikre lokale forskrifter (runde 5)",
+     "riktige": 57,
+     "n": 60,
+     "presisjon": 0.95,
+     "wilson95": [
+      0.863,
+      0.983
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Alle koblede lokale regler (runde 5)",
+     "riktige": 43,
+     "n": 60,
+     "presisjon": 0.717,
+     "wilson95": [
+      0.592,
+      0.815
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": "Helheten holder ikke terskelen, så bare delmengden med egen Lovdata-id fra kommunens lenke står som sikker. Runde 4 ble målt dårligere (36/60 og 46/60) og er ikke publisert alene."
+  },
+  {
+   "nr": 626,
+   "dato": "2027-01-02",
+   "flettet": "2027-01-02T02:20:33Z",
+   "tittel": "Lovdatas åpne datasett: alle 25 sentrale forskrifter som feilet, og meldeplikt etter forurensningsforskriften (42/42)",
+   "url": "https://github.com/FinnurO/regel-ide/pull/626",
+   "kategori": "data",
+   "omrade": "Rettskildene",
+   "sammendrag": "De 25 sentrale forskriftene som ikke kunne importeres, blant dem forurensningsforskriften, er importert fra Lovdatas åpne datasett etter at parseren ble rettet for sju former i Lovdatas HTML. Meldeskjemaene hos statsforvalterne har fått hjemmel i meldeplikten i sitt bransjekapittel. Statsforvalterne har nå 118 skjema koblet til tjeneste, mot 62 før.",
+   "presisjon": [
+    {
+     "hva": "Meldeplikt etter forurensningsforskriften (alle 42)",
+     "riktige": 42,
+     "n": 42,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.916,
+      1.0
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": "Masterne som viser til hele kapitler i forurensningsforskriften, er ikke endret. To avløpsskjema står fortsatt som usikre."
+  },
+  {
+   "nr": 625,
+   "dato": "2027-01-02",
+   "flettet": "2027-01-02T01:50:52Z",
+   "tittel": "Feil i regelverket: forvaltningstvilling.no-lista importert, koblet til korpuset og målt per feiltype",
+   "url": "https://github.com/FinnurO/regel-ide/pull/625",
+   "kategori": "data",
+   "omrade": "Rettskildene",
+   "sammendrag": "Lista fra forvaltningstvilling.no med 1 176 mulige feil i regelverket er hentet inn og koblet til korpuset. Hver feiltype er målt med to juristagenter. Henvisninger, navn og ordlyd holder terskelen, og 1 056 funn står som målt sikre mulige feil. Tall, instruks og logikk står som usikre innspill.",
+   "presisjon": [
+    {
+     "hva": "Feiltype henvisning",
+     "riktige": 58,
+     "n": 60,
+     "presisjon": 0.967,
+     "wilson95": [
+      0.886,
+      0.991
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Feiltype navn",
+     "riktige": 58,
+     "n": 60,
+     "presisjon": 0.967,
+     "wilson95": [
+      0.886,
+      0.991
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Feiltype ordlyd",
+     "riktige": 57,
+     "n": 60,
+     "presisjon": 0.95,
+     "wilson95": [
+      0.863,
+      0.983
+     ],
+     "over_terskel": true,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Feiltype tall (alle)",
+     "riktige": 27,
+     "n": 33,
+     "presisjon": 0.818,
+     "wilson95": [
+      0.656,
+      0.914
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Feiltype instruks (alle)",
+     "riktige": 26,
+     "n": 28,
+     "presisjon": 0.929,
+     "wilson95": [
+      0.774,
+      0.98
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    },
+    {
+     "hva": "Feiltype logikk (alle)",
+     "riktige": 11,
+     "n": 12,
+     "presisjon": 0.917,
+     "wilson95": [
+      0.646,
+      0.985
+     ],
+     "over_terskel": false,
+     "regel": null,
+     "dato": null,
+     "malt_av": null,
+     "kilde": "PR-beskrivelsen"
+    }
+   ],
+   "ikke_malt": "«Sikker» betyr at typen er målt over terskelen, ikke at hvert funn er kontrollert. Ingen menneskelig jurist har vurdert funnene, og det er de ansvarlige myndighetene som avgjør om noe er feil."
+  },
+  {
+   "nr": 624,
+   "dato": "2027-01-01",
+   "flettet": "2027-01-01T21:21:39Z",
+   "tittel": "Arbeidssiden: #619–#622 og nye beslutninger",
+   "url": "https://github.com/FinnurO/regel-ide/pull/624",
+   "kategori": "metode",
+   "omrade": "Åpenhet",
+   "sammendrag": "Arbeidssiden er oppdatert med #619–#622 og beslutningene om lisens, Lovdatas åpne datasett og feillisten.",
+   "presisjon": [],
+   "ikke_malt": "Ingen data er endret."
+  },
   {
    "nr": 622,
    "dato": "2027-01-01",
