@@ -483,6 +483,73 @@
    "pr": [
     623
    ]
+  },
+  {
+   "id": "b-uri-mastertjenester",
+   "dato": "2027-01-02",
+   "tema": "Åpenhet",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Hver mastertjeneste skal ha en stabil URI som andre prosjekter kan lenke til.",
+   "begrunnelse": "forvaltningstvilling.no og andre trenger faste adresser for å bygge videre på tjenestene.",
+   "kilder": [
+    {
+     "tekst": "docs/43",
+     "sti": "docs/43-stabile-uri-mastertjenester.md"
+    }
+   ],
+   "pr": [
+    628
+   ]
+  },
+  {
+   "id": "b-forurensning-paragrafer",
+   "dato": "2027-01-02",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Mastertjenester som viser til kapitler i forurensningsforskriften, skal få hjemmel i paragrafene, avgjort av to juristagenter og målt.",
+   "begrunnelse": "Forskriften er nå i korpuset, og en paragraf er mer presis hjemmel enn et kapittel.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §10",
+     "sti": "docs/41-kommunale-mastertjenester.md"
+    }
+   ],
+   "pr": [
+    629
+   ]
+  },
+  {
+   "id": "b-terskel-gjelder-regelen",
+   "dato": "2027-01-02",
+   "tema": "Metode",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Terskelen for «sikker» gjelder regelen eller typen, ikke det enkelte elementet, også når hele populasjonen er vurdert.",
+   "begrunnelse": "Et element som to juristagenter har kalt riktig, er ikke kontrollert av et menneske. Dommene vises ved elementet, men det står som usikkert til regelen holder terskelen.",
+   "kilder": [
+    {
+     "tekst": "PRESISJON.md",
+     "sti": "data/fasit/PRESISJON.md"
+    }
+   ],
+   "pr": [
+    625,
+    629
+   ]
+  },
+  {
+   "id": "b-kodelisens-mit",
+   "dato": "2027-01-02",
+   "tema": "Åpenhet",
+   "tatt_av": "prosjekteieren",
+   "beslutning": "Koden beholder MIT-lisensen. Data, dokumentasjon og nettside har fortsatt NLOD 2.0.",
+   "begrunnelse": "MIT er enkel og kan brukes sammen med Apache-2.0-kode.",
+   "kilder": [
+    {
+     "tekst": "LISENS.md",
+     "sti": "LISENS.md"
+    }
+   ],
+   "pr": []
   }
  ]
 }
