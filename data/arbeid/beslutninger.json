@@ -466,6 +466,23 @@
     }
    ],
    "pr": []
+  },
+  {
+   "id": "b-sfo-eiendomsskatt-type",
+   "dato": "2027-01-02",
+   "tema": "Kommunenes tjenester",
+   "tatt_av": "modelleringen (KI-agent og juristagent)",
+   "beslutning": "Kommunale SFO-vedtekter regnes som lokal forskrift. Eiendomsskattevedtekter regnes som egne vilkår. Regler om eiendomsskatt med «forskrift» i tittelen kobles ikke.",
+   "begrunnelse": "Opplæringslova § 4-5 sjette ledd sier at kommunen gir forskrift om SFO. Vedtekter om nemnder og saksgang for eiendomsskatt er ikke forskrift etter forvaltningsloven § 2. To juristagenter var enige om de to første og uenige om den tredje.",
+   "kilder": [
+    {
+     "tekst": "docs/41 §6.6",
+     "sti": "docs/41-kommunale-mastertjenester.md"
+    }
+   ],
+   "pr": [
+    623
+   ]
   }
  ]
 }
