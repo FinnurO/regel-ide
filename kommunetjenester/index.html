@@ -119,6 +119,7 @@
         <span class="kicker">Masterne</span>
         <h2>De felles tjenestene</h2>
         <p>Én rad per lovpålagt tjeneste eller kompetanse (en ordning kommunen kan velge å ha). Variasjonen sier hvor mye vilkårene kan variere: «Lik i hele landet», «Lokalt skjønn» (kommunen vurderer innenfor loven), «Kan ha lokal forskrift» eller «Skal ha lokal forskrift». Lokal pris (gebyrregulativ) er et eget fasett og påvirker ikke variasjonsnivået. Dekningen er antallet kommuner med skjema som er koblet til masteren, og med en mulig lokal regel.</p>
+        <p>Hver tjeneste har en stabil URI som andre kan lenke til. URI-en endres ikke når navnet endres, og den blir aldri brukt om noe annet. Se <a href="../id/tjeneste/">alle URI-ene</a> eller <a href="../data/mastertjenester/uri.json">uri.json</a>.</p>
       </div>
       <div class="filter-bar">
         <input type="search" class="filter-input" id="q" placeholder="Søk i tjeneste, formål eller hjemmel …" aria-label="Søk i masterne">
@@ -260,6 +261,13 @@
     aktorplikt: 'Plikt alle offentlige organer har', intern: 'Intern plikt uten innbyggertjeneste' };
   var DIM = { hjemmel: 'Hjemmel', niva: 'Variasjonsnivå', formal_resultat: 'Formål og resultat' };
   var data = null, perId = {};
+  // [Ny, stabile URI-er 2027-01-02, docs/43] Registeret over URI-ene (data/mastertjenester/uri.json). Mangler det, vises sida uten URI-er.
+  var URI = {};
+  function lesUri(reg) { ((reg && reg.tjenester) || []).forEach(function (p) { URI[p.fasit_id] = p; }); }
+  function uriHtml(id) {
+    var p = URI[id];
+    return p ? '<span class="meta">URI: <a href="../id/tjeneste/' + S.esc(p.nokkel) + '">' + S.esc(p.uri) + '</a></span>' : '';
+  }
 
   function tall(x) { return x.toFixed(2).replace('.', ','); }
   function terskelTekst(mal) {
@@ -305,7 +313,7 @@
   function masterRad(m) {
     var plikt = m.pliktart === 'kompetanse' ? pill('neutral', 'Kompetanse') : pill('accent', 'Lovpålagt');
     return '<tr id="m-' + S.esc(m.id) + '"><td><strong>' + S.esc(m.tittel) + '</strong> ' + plikt +
-      '<span class="meta">' + S.esc(m.omrade) + (m.malgruppe && m.malgruppe.length ? ' · ' + S.esc(m.malgruppe.join(', ')) : '') + '</span>' +
+      '<span class="meta">' + S.esc(m.omrade) + (m.malgruppe && m.malgruppe.length ? ' · ' + S.esc(m.malgruppe.join(', ')) : '') + '</span>' + uriHtml(m.id) +
       '<details><summary>Formål og resultat</summary><p><strong>Formål:</strong> ' + S.esc(m.formal) + '</p><p><strong>Resultat:</strong> ' + S.esc(m.resultat) + '</p>' +
       (m.merknader && m.merknader.length ? '<p><strong>Merknader:</strong> ' + S.esc(m.merknader.join(' ')) + '</p>' : '') +
       (m.ytre_lister && m.ytre_lister.length ? '<p><strong>Finnes også i:</strong> ' + S.esc(m.ytre_lister.join('; ')) + '</p>' : '') + '</details></td>' +
@@ -401,7 +409,9 @@
     }).catch(function (e) { S.renderError(ut, e); });
   }
 
-  S.fetchData('kommunetjenester/oversikt.json').then(function (d) {
+  Promise.all([S.fetchData('kommunetjenester/oversikt.json'), S.fetchData('mastertjenester/uri.json').catch(function () { return null; })]).then(function (r) {
+    var d = r[0];
+    lesUri(r[1]);
     data = d;
     d.mastere.forEach(function (m) { perId[m.id] = m; });
     d.tilleggstyper.forEach(function (t) { t._tillegg = true; perId[t.id] = t; });
@@ -475,8 +485,8 @@
 
     document.querySelector('#t-tabell tbody').innerHTML = d.tilleggstyper.slice().sort(function (a, b) { return b.kommuner_med_skjema - a.kommuner_med_skjema; })
       .map(function (x) {
-        return '<tr><td>' + S.esc(x.tittel) + ' ' + pill('neutral', x.merke) + (x.merknader.length ? '<span class="meta">' + S.esc(x.merknader.join(' ')) + '</span>' : '') +
-          '</td><td>' + x.kommuner_med_skjema + '</td><td>' + x.skjema + '</td></tr>';
+        return '<tr id="m-' + S.esc(x.id) + '"><td>' + S.esc(x.tittel) + ' ' + pill('neutral', x.merke) + (x.merknader.length ? '<span class="meta">' + S.esc(x.merknader.join(' ')) + '</span>' : '') +
+          uriHtml(x.id) + '</td><td>' + x.kommuner_med_skjema + '</td><td>' + x.skjema + '</td></tr>';
       }).join('');
 
     document.getElementById('u-liste').innerHTML = d.uklarheter.map(function (u) {

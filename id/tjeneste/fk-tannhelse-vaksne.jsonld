@@ -1,0 +1,107 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-tannhelse-vaksne",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-tannhelse-vaksne",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Tannhelsetenester til vaksne betalande pasientar"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Gjere tannhelsetenester tilgjengelege i rimeleg grad for alle i fylket, òg vaksne utanfor dei prioriterte gruppene (§ 1-1 første ledd)."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "fylkeskommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Fylkeskommunene (hver fylkeskommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1983/06/03/54/nor/%C2%A71-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1983/06/03/54/nor/%C2%A71-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 1-3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1983/06/03/54/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1983/06/03/54/nor/%C2%A71-1",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1983/06/03/54/nor/%C2%A71-1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 1-1"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1983/06/03/54/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Tannbehandling mot betaling."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Tannbehandling mot betaling."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:tannhelse-vaksne"
+    }
+  ]
+}

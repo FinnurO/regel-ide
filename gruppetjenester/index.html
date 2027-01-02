@@ -129,6 +129,7 @@
         <span class="kicker">Masterne</span>
         <h2>De felles tjenestene</h2>
         <p>Én rad per lovpålagt tjeneste eller kompetanse. Variasjonen sier hvor mye vilkårene kan variere: «Lik i hele landet», «Regionalt skjønn» (myndigheten vurderer innenfor loven), «Kan ha regional forskrift» eller «Skal ha regional forskrift». Tjenester mot kommunene (tilsyn, lovlighetskontroll, garantier og lignende) er merket og telles for seg. En sentralisert oppgave er lagt til ett eller noen få embeter for hele landet. Dekningen er antallet enheter med skjema som er koblet til masteren.</p>
+        <p>Hver tjeneste har en stabil URI som andre kan lenke til. URI-en endres ikke når navnet endres, og den blir aldri brukt om noe annet. En tjeneste som er flyttet til en annen aktør, beholder URI-en sin. Se <a href="../id/tjeneste/">alle URI-ene</a> eller <a href="../data/mastertjenester/uri.json">uri.json</a>.</p>
       </div>
       <div class="filter-bar">
         <input type="search" class="filter-input" id="q" placeholder="Søk i tjeneste, formål eller hjemmel …" aria-label="Søk i masterne">
@@ -306,6 +307,13 @@
     aktorplikt: 'Plikt alle offentlige organer har', intern: 'Intern plikt uten innbyggertjeneste' };
   var DIM = { hjemmel: 'Hjemmel', niva: 'Variasjonsnivå', formal_resultat: 'Formål og resultat' };
   var data = null, perId = {};
+  // [Ny, stabile URI-er 2027-01-02, docs/43] Registeret over URI-ene (data/mastertjenester/uri.json). Mangler det, vises sida uten URI-er.
+  var URI = {};
+  function lesUri(reg) { ((reg && reg.tjenester) || []).forEach(function (p) { URI[p.fasit_id] = p; }); }
+  function uriHtml(id) {
+    var p = URI[id];
+    return p ? '<span class="meta">URI: <a href="../id/tjeneste/' + S.esc(p.nokkel) + '">' + S.esc(p.uri) + '</a></span>' : '';
+  }
 
   Array.prototype.forEach.call(document.querySelectorAll('.faner a'), function (a) {
     if (a.getAttribute('data-gruppe') === GRUPPE) a.setAttribute('aria-current', 'page');
@@ -353,7 +361,7 @@
     var mot = m.malgruppe_teller === 'kommuner' ? ' ' + pill('neutral', 'Mot kommunene') : '';
     var sentral = m.sentralisert ? ' ' + pill('info', 'Sentralisert', embeter(m) || 'Embetet står ikke i korpuset') : '';
     return '<tr id="m-' + S.esc(m.id) + '"><td><strong>' + S.esc(m.tittel) + '</strong> ' + plikt + mot + sentral +
-      '<span class="meta">' + S.esc(m.omrade || '') + (m.malgruppe && m.malgruppe.length ? ' · ' + S.esc(m.malgruppe.join(', ')) : '') + '</span>' +
+      '<span class="meta">' + S.esc(m.omrade || '') + (m.malgruppe && m.malgruppe.length ? ' · ' + S.esc(m.malgruppe.join(', ')) : '') + '</span>' + uriHtml(m.id) +
       '<details><summary>Formål og resultat</summary><p><strong>Formål:</strong> ' + S.esc(m.formal || '') + '</p><p><strong>Resultat:</strong> ' + S.esc(m.resultat || '') + '</p>' +
       (m.merknader && m.merknader.length ? '<p><strong>Merknader:</strong> ' + S.esc(m.merknader.join(' ')) + '</p>' : '') +
       (m.uklarhet ? '<p><strong>Uklarhet:</strong> ' + S.esc(m.uklarhet) + '</p>' : '') +
@@ -433,7 +441,9 @@
     }).catch(function (e) { S.renderError(ut, e); });
   }
 
-  S.fetchData('gruppetjenester/' + GRUPPE + '/oversikt.json').then(function (d) {
+  Promise.all([S.fetchData('gruppetjenester/' + GRUPPE + '/oversikt.json'), S.fetchData('mastertjenester/uri.json').catch(function () { return null; })]).then(function (r) {
+    var d = r[0];
+    lesUri(r[1]);
     data = d;
     d.mastere.forEach(function (m) { m._type = 'master'; perId[m.id] = m; });
     d.tilleggstyper.forEach(function (t) { t._type = 'tillegg'; perId[t.id] = t; });
@@ -505,15 +515,15 @@
 
     document.querySelector('#t-tabell tbody').innerHTML = d.tilleggstyper.slice().sort(function (a, b) { return b.enheter_med_skjema - a.enheter_med_skjema; })
       .map(function (x) {
-        return '<tr><td>' + S.esc(x.tittel) + ' ' + pill('neutral', x.merke) + (x.merknader.length ? '<span class="meta">' + S.esc(x.merknader.join(' ')) + '</span>' : '') +
-          '</td><td>' + x.enheter_med_skjema + '</td><td>' + x.skjema + '</td></tr>';
+        return '<tr id="m-' + S.esc(x.id) + '"><td>' + S.esc(x.tittel) + ' ' + pill('neutral', x.merke) + (x.merknader.length ? '<span class="meta">' + S.esc(x.merknader.join(' ')) + '</span>' : '') +
+          uriHtml(x.id) + '</td><td>' + x.enheter_med_skjema + '</td><td>' + x.skjema + '</td></tr>';
       }).join('');
     document.getElementById('u-liste').innerHTML = d.uklarheter.map(function (u) {
       return '<div class="uklarhet"><h3>' + S.esc(u.tema) + (u.kilde ? ' ' + pill('neutral', u.kilde) : '') + '</h3><p>' + S.esc(u.tekst) + '</p></div>';
     }).join('');
     document.querySelector('#ut-tabell tbody').innerHTML = (d.flyttede || []).map(function (x) {
       // [Ny, oppfølgingen av #607 2026-12-25] Mastere flyttet til en annen aktør (for eksempel serviceskilt til Statens vegvesen).
-      return '<tr><td>' + S.esc(x.tittel) + ' ' + pill('neutral', 'flyttet til ' + x.til) + '<span class="meta">' + x.skjema + ' skjema tas ut av gruppen</span></td><td>' +
+      return '<tr id="m-' + S.esc(x.id) + '"><td>' + S.esc(x.tittel) + ' ' + pill('neutral', 'flyttet til ' + x.til) + '<span class="meta">' + x.skjema + ' skjema tas ut av gruppen</span>' + uriHtml(x.id) + '</td><td>' +
         S.esc(x.grunn) + '</td></tr>';
     }).join('') + d.ikke_mastere.map(function (x) {
       return '<tr><td>' + S.esc(x.tittel || '') + '<span class="meta">' + S.esc(KATEGORI[x.kategori] || x.kategori || '') +

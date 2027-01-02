@@ -1,0 +1,50 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-veg-skilt",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-veg-skilt",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Serviceskilt og vegvising til verksemder ved fylkesveg"
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "owl:deprecated": true,
+  "skos:historyNote": {
+    "@language": "nb",
+    "@value": "Flyttet. Flyttet til Statens vegvesen (prosjekteierens avgjørelse 2026-12-25). Skiltforskriften § 29 nr. 1 legger vedtaket om andre offentlige trafikkskilt på fylkesveg, også serviceskilt og virksomhetsvisning, til Statens vegvesen. Fylkeskommunen tar imot søknaden og forbereder saken etter Statens vegvesens saksbehandlingsrutine fra 2020, men treffer ikke vedtaket. Skjemaet er fylkeskommunens mottak, ikke en fylkeskommunal tjeneste."
+  },
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:veg-skilt"
+    },
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/971032081"
+    }
+  ]
+}

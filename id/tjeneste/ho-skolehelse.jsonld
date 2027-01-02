@@ -1,0 +1,146 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/ho-skolehelse",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "ho-skolehelse",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Skolehelsetjeneste og helsestasjon for ungdom"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Fremme psykisk og fysisk helse og gode sosiale og miljømessige forhold, forebygge sykdom og skader, utjevne sosiale helseforskjeller og forebygge, avdekke og avverge vold, overgrep og omsorgssvikt hos elever og ungdom (forskrift om helsestasjons- og skolehelsetjenesten § 1)."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "kommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Kommunene (hver kommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-1",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 3-1"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 3-2"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor/%C2%A73",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor/%C2%A73",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor/%C2%A75",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor/%C2%A75",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 5"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor/%C2%A76",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor/%C2%A76",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 6"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2018/10/19/1584/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Lavterskeltilbud i skolen og for ungdom."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Lavterskeltilbud i skolen og for ungdom."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/kommunetjenester/#m-ho-skolehelse"
+    }
+  ]
+}

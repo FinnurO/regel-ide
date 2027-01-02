@@ -1,0 +1,29 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter",
+  "@type": "cv:PublicOrganisation",
+  "dct:identifier": "statsforvalter",
+  "skos:prefLabel": {
+    "@language": "nb",
+    "@value": "Statsforvalterne (hvert embete for sitt område)"
+  },
+  "dct:type": {
+    "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+  },
+  "dct:spatial": {
+    "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+  },
+  "rdfs:seeAlso": {
+    "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter"
+  }
+}

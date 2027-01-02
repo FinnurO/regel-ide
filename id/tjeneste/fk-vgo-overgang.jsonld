@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-vgo-overgang",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-vgo-overgang",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod)"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Sikre at ungdom med rett til vidaregåande opplæring som manglar faglege eller språklege føresetnader, kan delta i og fullføre vidaregåande opplæring."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "fylkeskommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Fylkeskommunene (hver fylkeskommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A79-6",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A79-6",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 9-6"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Plass i eit førebuande opplæringstilbod (til dømes kombinasjonsklasse) før vidaregåande trinn 1."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Plass i eit førebuande opplæringstilbod (til dømes kombinasjonsklasse) før vidaregåande trinn 1."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:vgo-overgang"
+    }
+  ]
+}

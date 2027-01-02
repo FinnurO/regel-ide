@@ -1,0 +1,131 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-ruteloyve",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-ruteloyve",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Løyve til rutetransport innan fylket"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Sikre eit tenleg og samordna rutetilbod for persontransport ved at rutetransport berre kan drivast med løyve etter behovsprøving."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "fylkeskommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Fylkeskommunene (hver fylkeskommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2002/06/21/45/nor/%C2%A713",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2002/06/21/45/nor/%C2%A713",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 13"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2002/06/21/45/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2002/06/21/45/nor/%C2%A76",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2002/06/21/45/nor/%C2%A76",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 6"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2002/06/21/45/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2002/06/21/45/nor/%C2%A77",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2002/06/21/45/nor/%C2%A77",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 7"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2002/06/21/45/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2002/06/21/45/nor/%C2%A78",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2002/06/21/45/nor/%C2%A78",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 8"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2002/06/21/45/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om behovsprøvd ruteløyve eller avslag."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om behovsprøvd ruteløyve eller avslag."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:ruteloyve"
+    }
+  ]
+}

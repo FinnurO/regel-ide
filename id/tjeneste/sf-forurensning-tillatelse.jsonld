@@ -1,0 +1,185 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-forurensning-tillatelse",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-forurensning-tillatelse",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Verne det ytre miljøet mot forureining ved at forureinande verksemd blir vurdert og regulert før ho startar."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "statsforvalter",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalterne (hvert embete for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1981/03/13/6/nor/%C2%A711",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1981/03/13/6/nor/%C2%A711",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 11"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1981/03/13/6/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1981/03/13/6/nor/%C2%A716",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1981/03/13/6/nor/%C2%A716",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 16"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1981/03/13/6/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1981/03/13/6/nor/%C2%A781",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1981/03/13/6/nor/%C2%A781",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 81"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1981/03/13/6/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/1983/07/08/1245/nor",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/1983/07/08/1245/nor",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "forskrift 1983 nr. 1245 punkt 2"
+      }
+    },
+    {
+      "@id": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "rundskriv T-3/12 pkt. 2"
+      }
+    },
+    {
+      "@id": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "rundskriv T-3/12 pkt. 2.1"
+      }
+    },
+    {
+      "@id": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "rundskriv T-3/12 pkt. 2.2"
+      }
+    },
+    {
+      "@id": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "rundskriv T-3/12 pkt. 2.3"
+      }
+    },
+    {
+      "@id": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "rundskriv T-3/12 pkt. 2.4"
+      }
+    },
+    {
+      "@id": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://www.regjeringen.no/no/dokumenter/statsforvalterens-myndighet-etter-forurensningsloven-oreigningslova-og-produktkontrolloven/id2814779/",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "rundskriv T-3/12 pkt. 4"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Løyve til forureinande verksemd med vilkår, eller avslag; eigenrapportering og melding om avløpsutslepp som handlingar."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Løyve til forureinande verksemd med vilkår, eller avslag; eigenrapportering og melding om avløpsutslepp som handlingar."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:forurensning-tillatelse"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-tilsyn-kommune",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-tilsyn-kommune",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Tilsyn med kommunar og fylkeskommunar (opplæring, barnehage, helse, sosial, barnevern, forureining m.m.)"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Sikre at kommunane og fylkeskommunane oppfyller pliktene sine etter lov, slik at innbyggjarane får dei tenestene og rettane lova gir dei."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "statsforvalter",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalterne (hvert embete for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/statsforvalter"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/statsforvalter"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2018/06/22/83/nor/%C2%A730-1",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2018/06/22/83/nor/%C2%A730-1",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 30-1"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2018/06/22/83/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2018/06/22/83/nor/%C2%A730-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2018/06/22/83/nor/%C2%A730-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 30-3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2018/06/22/83/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2018/06/22/83/nor/%C2%A730-4",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2018/06/22/83/nor/%C2%A730-4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 30-4"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2018/06/22/83/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A729-2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2023/06/09/30/nor/%C2%A729-2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 29-2"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2023/06/09/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2005/06/17/64/nor/%C2%A754",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2005/06/17/64/nor/%C2%A754",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 54"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2005/06/17/64/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2009/12/18/131/nor/%C2%A79",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2009/12/18/131/nor/%C2%A79",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 9"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2009/12/18/131/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2021/06/18/97/nor/%C2%A717-3",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2021/06/18/97/nor/%C2%A717-3",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 17-3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2021/06/18/97/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1981/03/13/6/nor/%C2%A748a",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1981/03/13/6/nor/%C2%A748a",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 48a"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1981/03/13/6/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2017/12/15/107/nor/%C2%A74",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2017/12/15/107/nor/%C2%A74",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 4"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2017/12/15/107/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Tilsynsrapport og eventuelt vedtak om pålegg om retting."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Tilsynsrapport og eventuelt vedtak om pålegg om retting."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:tilsyn-kommune"
+    }
+  ]
+}
