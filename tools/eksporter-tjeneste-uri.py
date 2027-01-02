@@ -501,6 +501,8 @@ def indeksside(poster):
     <p>Mønsteret er <code>{TJ_BASE}&lt;nøkkel&gt;</code>. Adressen gir en side, og <code>&lt;nøkkel&gt;.jsonld</code> gir tjenesten som CPSV-AP-NO.
       Hele lista er i <a href="../../data/mastertjenester/uri.json">uri.json</a>. Det er {len(poster)} URI-er: {tekst_teller}.
       <a href="{DOCS}">Regelen og mønsteret</a> står i docs/43.</p>
+    <p>Appen viser URI-en på tjenestesiden og i listene over mastere og instanser, som lenke med en knapp som kopierer den. En kommunes egen
+      tjeneste (instansen) viser masterens URI som «Felles tjeneste». En flyttet eller avviklet tjeneste har status og grunn også der.</p>
     <table class="ds-table data-table">
       <thead><tr><th>Tjeneste og URI</th><th>Gruppe</th><th>Pliktart</th><th>Status</th></tr></thead>
       <tbody>
