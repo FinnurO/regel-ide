@@ -11,6 +11,23 @@ import { uriEtikett, uriNokkel, uriStatuslinje, uriStatusTekst } from './tjenest
  * URI som «Felles tjeneste». Status står som `neutral`-merke bare når den ikke er «Gjeldende» (docs/09 §71); teksten skiller dem.
  */
 
+function kopierMedTekstfelt(tekst: string): boolean {
+  const felt = document.createElement('textarea');
+  felt.value = tekst;
+  felt.setAttribute('readonly', '');
+  felt.style.position = 'fixed';
+  felt.style.top = '-1000px';
+  document.body.appendChild(felt);
+  felt.select();
+  try {
+    return document.execCommand('copy');
+  } catch {
+    return false;
+  } finally {
+    document.body.removeChild(felt);
+  }
+}
+
 /** Kopierer teksten til utklippstavlen. Sier «Kopiert» i to sekunder, eller «Kunne ikke kopiere» når nettleseren nekter. */
 export function KopierKnapp({ tekst, hva }: { tekst: string; hva: string }) {
   const [tilstand, setTilstand] = useState<'klar' | 'kopiert' | 'feil'>('klar');
@@ -24,7 +41,9 @@ export function KopierKnapp({ tekst, hva }: { tekst: string; hva: string }) {
       await navigator.clipboard.writeText(tekst);
       setTilstand('kopiert');
     } catch {
-      setTilstand('feil');
+      // Clipboard-API-et kan være sperret (manglende tillatelse i en innebygd nettleser, eller ikke sikker kontekst). Da prøves den eldre
+      // veien med et skjult tekstfelt; sier den også nei, står «Kunne ikke kopiere», aldri «Kopiert».
+      setTilstand(kopierMedTekstfelt(tekst) ? 'kopiert' : 'feil');
     }
   }
   return (
