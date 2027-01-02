@@ -3154,6 +3154,33 @@
       "merknad": "Under målet (0,9, nedre Wilson-grense 0,8): hjemmelen fra KI publiseres som usikker, og hjemmelen fra kilden er fortsatt av. KI-svarene (steg A, B og B2) er fra deepseek-ai/DeepSeek-V4.1-Flash-1214 (HostYourAI), lagret i data/fasit/skjema/ki-utdata/altinn_skjemaoversikt/; modellen står også i oppdagelseskilden per rad. Juristene hver for seg: a 25/50, b 26/50. Delmengden der kontrollen sa ja er bare beskrivende (valgt etter resultatet, se maling.json) og er heller ikke over målet. De sikre hjemlene kommer bare fra juristreglene i data/fasit/skjema/altinn/regler.json."
     },
     {
+      "id": "skjemakobling-forurensningsforskriften-meldeplikt",
+      "navn": "Skjemakoblingen: meldeskjema hos statsforvalteren for ett bransjekapittel i forurensningsforskriften → kapitlets paragraf om meldeplikt (docs/40 §15)",
+      "art": "monster",
+      "nokler": [
+        {
+          "felt": "skjemakoblinger.oppdagelses_kilde",
+          "prefiks": "regel:skjema:forurensningsforskriften-meldeplikt"
+        }
+      ],
+      "maling": {
+        "riktige": 42,
+        "n": 42,
+        "presisjon": 1.0,
+        "wilson95": [
+          0.92,
+          1.0
+        ],
+        "dato": "2027-01-02",
+        "kilde": "data/fasit/skjema/forurensning-meldeplikt/ (utvalg.json, nokkel.json, runde1-a.json, runde1-b.json; mal.py, maling.json)",
+        "utvalg": "Alle 42 kandidater som ingen jurist hadde vurdert før (53 i alt), frø 20270101:forurensningsforskriften-meldeplikt committet før trekningen; kortene uten mønster og kildetype; to uavhengige juristagenter, riktig bare når begge sier riktig («usikker» teller som feil)",
+        "sak": "oppdraget 2027-01-01 «Lovdatas åpne datasett og forurensningsforskriften» (docs/40 §15)",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Over målet (0,9, nedre Wilson-grense 0,8). Kildetype: skjemanavnet hos statsforvalteren og kapitteloverskriftene i forurensningsforskriften, importert fra Lovdatas åpne datasett 2027-01-01 (NLOD 2.0, kilde: Lovdata). Paragrafene: § 24-11, 26-8, 27-4, 28-7, 29-11, 30-11 og 33-16. Begge juristene merket at fm004 har beskrivelsen til kap. 28, men navnet og fila sier kap. 29, og at tre skjema bruker den eldre kapitteltittelen «rene brensler». Vurdert av juristagenter (KI), ikke av et menneske."
+    },
+    {
       "id": "skjemakobling-fylkeskommune-dialogtjeneste-aktor",
       "navn": "Skjemakoblingen, fylkeskommunene: ansvarlig aktør (oppdraget 2026-12-23, docs/40)",
       "art": "ki",

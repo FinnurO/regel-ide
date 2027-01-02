@@ -23,7 +23,7 @@ Den andre forskriften fra samme dato i bulk-arkivet (`sf-20050608-0539.xml`, "Fo
 [Ny, 2027-01-01] Prosjekteieren ga tillatelse til å laste ned det åpne datasettet `gjeldende-sentrale-forskrifter.tar.bz2` (NLOD 2.0,
 kildeangivelse **Lovdata**). Tillatelsen gjelder ikke nettstedet lovdata.no, ikke lokale forskrifter og ikke annen bruk av api.lovdata.no.
 Arkivet ble hentet én gang, 2027-01-01 20:51 UTC, og er ikke lagt i repoet (sha256 `ae9c377b…9e7a`, 21 447 870 byte). Forurensningsforskriften
-(hele fila) og et utdrag av FOR-2013-11-22-1404 ligger i undermappa som testfiksturer. Proveniensen, sha256 per fil og hvordan utdraget er
+(hele fila), to andre hele forskrifter og fem utdrag ligger i undermappa som testfiksturer ([ENDRET, 2027-01-02]). Proveniensen, sha256 per fil og hvordan utdraget er
 laget, står i [`raw-lovdata/sentrale-forskrifter-2027-01-01/README.md`](raw-lovdata/sentrale-forskrifter-2027-01-01/README.md).
 
 ## Norsk Lovtidend avd. I (issue #395)

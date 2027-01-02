@@ -1,0 +1,190 @@
+{
+ "regler": [
+  {
+   "id": "forurensningsforskriften-meldeplikt-001",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^\\s*(?:Forureining\\ \\-\\ meldeskjema\\ for\\ asfaltverk|Meldeskjema\\ \\-\\ kap\\.\\ 24\\ –\\ asfaltverk\\ \\-\\ bokmål|Meldeskjema\\ \\-\\ kap\\.\\ 24\\ –\\ asfaltverk\\ \\-\\ nynorsk|Meldeskjema\\ \\-\\ kapittel\\ 24\\ \\-\\ asfaltverk|Meldeskjema\\ kap\\.\\ 24\\ \\-\\ asfaltverk|Melding,\\ forurensningsforskriften\\ kap\\.\\ 24\\ \\-\\ asfaltverk|Melding\\ etter\\ forurensningsforskriften\\ kapittel\\ 24|Melding\\ etter\\ kapittel\\ 24,\\ asfaltverk)\\s*$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+    }
+   ],
+   "begrunnelse": "Mønsteret forurensningsforskriften-meldeplikt (docs/40 §15): meldeskjemaet hos statsforvalteren gjelder ett bransjekapittel i forurensningsforskriften, og meldeplikten står i kapitlets paragraf om meldeplikt. Kildetype: skjemanavnet og kapitteloverskriftene i forskriften (Lovdatas åpne datasett, NLOD 2.0, kilde: Lovdata).",
+   "handlinger": [
+    "08ba95a0-4a84-4c56-9f5a-9b9f8e265b00",
+    "3c040914-2710-47b9-a814-85eaedc311a2",
+    "5eae1665-5ab6-4977-a222-68ba7d965567",
+    "9aeee732-072a-45cd-a302-4f17f4265e3c",
+    "acac703d-1ee9-4031-b301-0d0bc054486e",
+    "b982ea15-1986-453e-9028-1ff68ec5e718",
+    "bea0347b-aa42-434d-9078-ad72c14d9ba7",
+    "ffd6b72e-467c-4a47-a6dd-7903edbefa45"
+   ]
+  },
+  {
+   "id": "forurensningsforskriften-meldeplikt-002",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^\\s*(?:Fiskeforedling\\ \\-\\ meldeskjema\\ for\\ fiskeforedlingsbedrifter|Forureining\\ \\-\\ meldeskjema\\ for\\ fiskeforedlingsverksemder|Meldeskjema\\ \\-\\ kap\\.\\ 26\\ \\-\\ fiskeforedlingsverksemder\\ \\-\\ nynorsk|Meldeskjema\\ \\-\\ kap\\.\\ 26\\ –\\ fiskeforedlingsbedrifter\\ \\-\\ bokmål|Meldeskjema\\ \\-\\ kapittel\\ 26\\ \\-\\ fiskeforedlingsbedrifter|Meldeskjema\\ kap\\.\\ 26\\ \\-\\ fiskeforedling|Melding\\ etter\\ kapittel\\ 26,\\ fiskeforedlingsbedrifter)\\s*$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+    }
+   ],
+   "begrunnelse": "Mønsteret forurensningsforskriften-meldeplikt (docs/40 §15): meldeskjemaet hos statsforvalteren gjelder ett bransjekapittel i forurensningsforskriften, og meldeplikten står i kapitlets paragraf om meldeplikt. Kildetype: skjemanavnet og kapitteloverskriftene i forskriften (Lovdatas åpne datasett, NLOD 2.0, kilde: Lovdata).",
+   "handlinger": [
+    "0a9e2fcd-c163-4b3b-958c-8124ae4323cc",
+    "5317e27d-2e7c-4d61-98a5-7df2cf8499e7",
+    "5b04a530-40af-4bba-9ea5-8f7f17acd957",
+    "61112b15-4c23-4df0-bd9a-81bd6254e748",
+    "d747ea45-7a48-4bd4-827c-4203a466918a",
+    "da5d95dc-d2a1-48f0-a793-6936441b9a63",
+    "f20e0e7b-9069-4afc-b04e-6ea5611b903a"
+   ]
+  },
+  {
+   "id": "forurensningsforskriften-meldeplikt-003",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^\\s*(?:Forureining\\ \\-\\ meldeskjema\\ for\\ mellomstore\\ forbrenningsanlegg|Meldeskjema\\ \\-\\ kap\\.\\ 27\\ \\-\\ mellomstore\\ forbrenningsanlegg\\ \\-\\ bokmål|Meldeskjema\\ \\-\\ kap\\.\\ 27\\ \\-\\ mellomstore\\ forbrenningsanlegg\\ \\-\\ nynorsk|Meldeskjema\\ \\-\\ kapittel\\ 27\\ \\-\\ mellomstore\\ forbrenningsanlegg|Meldeskjema\\ kap\\.\\ 27\\ –\\ forbrenningsanlegg|Melding,\\ forurensningsforskriften\\ kap\\.\\ 27\\ \\-\\ forbrenning\\ av\\ rene\\ brensler\\ 1\\-50\\ MW|Melding\\ etter\\ forurensningsforskriften\\ kapittel\\ 27|Melding\\ etter\\ kapittel\\ 27,\\ forbrenning\\ av\\ rene\\ brensler)\\s*$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+    }
+   ],
+   "begrunnelse": "Mønsteret forurensningsforskriften-meldeplikt (docs/40 §15): meldeskjemaet hos statsforvalteren gjelder ett bransjekapittel i forurensningsforskriften, og meldeplikten står i kapitlets paragraf om meldeplikt. Kildetype: skjemanavnet og kapitteloverskriftene i forskriften (Lovdatas åpne datasett, NLOD 2.0, kilde: Lovdata).",
+   "handlinger": [
+    "4510c86e-648d-4a90-b3f4-7759cd2fb6a5",
+    "4709fc6f-6ae8-43eb-93f4-39c92f312b88",
+    "78bb8f32-49b8-4381-83d2-1571103629a8",
+    "a01aacfd-b474-4068-8ca4-ffa8153890a5",
+    "c6212b4e-e979-4b93-ba53-22f48cb094a2",
+    "f8354dc9-8e30-48e2-9146-bd1537cf0e7d",
+    "fa20a7a7-a0a2-4661-aec5-df060e4334d0",
+    "faf62aed-fed9-4cd2-83f5-f3b0c7f1dbbd"
+   ]
+  },
+  {
+   "id": "forurensningsforskriften-meldeplikt-004",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^\\s*(?:Forureining\\ \\-\\ meldeskjema\\ for\\ kjemisk\\ og\\ elektrolytisk\\ overflatebehandling|Meldeskjema\\ \\-\\ kap\\.\\ 28\\ \\-\\ kjemisk\\ \\-\\ elektrolytisk\\ overflatebehandling\\ \\-\\ bokmål|Meldeskjema\\ \\-\\ kap\\.\\ 28\\ \\-\\ kjemisk\\ \\-\\ elektrolytisk\\ overflatebehandling\\ \\-\\ nynorsk|Meldeskjema\\ \\-\\ kapittel\\ 28\\ \\-\\ kjemisk\\ elektrolytisk\\ overflatebehandling|Meldeskjema\\ kap\\.\\ 28\\ \\-\\ kjemisk\\ overflatebehandling|Melding,\\ forurensningsforskriften\\ kap\\.\\ 28\\ \\-\\ kjemisk/elektrolytisk\\ overflatebehandling|Melding\\ etter\\ kapittel\\ 28,\\ kjemisk\\ og\\ elektrolytisk\\ overflatebehandling)\\s*$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+    }
+   ],
+   "begrunnelse": "Mønsteret forurensningsforskriften-meldeplikt (docs/40 §15): meldeskjemaet hos statsforvalteren gjelder ett bransjekapittel i forurensningsforskriften, og meldeplikten står i kapitlets paragraf om meldeplikt. Kildetype: skjemanavnet og kapitteloverskriftene i forskriften (Lovdatas åpne datasett, NLOD 2.0, kilde: Lovdata).",
+   "handlinger": [
+    "187893cd-ed4e-4b3f-8752-51fa1348a6fb",
+    "50bc3729-e680-4af0-87f2-beaeaa35a8b4",
+    "87ca05f0-5891-4cd9-857f-73ba727d9300",
+    "988473c8-1ec2-4549-9037-966bb2562712",
+    "a5b61873-ae97-4e4c-890a-74a7ae240b34",
+    "da08d19d-b07a-4d06-8a68-a1e9c1cec20b",
+    "dc15c860-e9aa-4925-b3c2-54bf5b8e4a52"
+   ]
+  },
+  {
+   "id": "forurensningsforskriften-meldeplikt-005",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^\\s*(?:Forureining\\ \\-\\ meldeskjema\\ for\\ skipsverft\\ og\\ andre\\ anlegg\\ for\\ mekanisk\\ overflatebehandling\\ av\\ metallkonstruksjonar|Meldeskjema\\ \\-\\ kap\\.\\ 29\\ \\-\\ mekanisk\\ overflatebehandling\\ og\\ vedlikehald\\ av\\ metallkonstruksjonar\\ \\-\\ nynorsk|Meldeskjema\\ \\-\\ kap\\.\\ 29\\ \\-\\ mekanisk\\ overflatebehandling\\ og\\ vedlikehold\\ av\\ metallkonstruksjoner\\ \\-\\ bokmål|Meldeskjema\\ kap\\.\\ 29\\ \\-\\ mekanisk\\ overflatebehandling|Meldeskjema\\ kapittel\\ \\-\\ 29\\ \\-\\ mekanisk\\ overflatebehandling|Melding,\\ forurensningsforskriften\\ kap\\.\\ 29\\ \\-\\ mekanisk\\ overflatebehandling\\ og\\ vedlikehold\\ av\\ metallkonstruksjoner|Melding\\ etter\\ kapittel\\ 29,\\ mekanisk\\ overflatebehandling\\ inkludert\\ skipsverft)\\s*$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+    }
+   ],
+   "begrunnelse": "Mønsteret forurensningsforskriften-meldeplikt (docs/40 §15): meldeskjemaet hos statsforvalteren gjelder ett bransjekapittel i forurensningsforskriften, og meldeplikten står i kapitlets paragraf om meldeplikt. Kildetype: skjemanavnet og kapitteloverskriftene i forskriften (Lovdatas åpne datasett, NLOD 2.0, kilde: Lovdata).",
+   "handlinger": [
+    "2d5b6eba-6783-4bd2-a8af-e2059f1f040f",
+    "3422110c-b58d-463a-94e3-069f79c2af8c",
+    "655d7fc4-7b6d-4c06-9a0f-903c4dc42616",
+    "93312ae0-b77f-4134-b5b8-0672a91f7ac3",
+    "96ef6ab9-f43d-4761-9cc9-6e6e37c35d9f",
+    "a7979482-b8ad-4758-aac1-f0792336a6a5",
+    "ec3f4590-27f9-436f-9689-079d2d026c3a"
+   ]
+  },
+  {
+   "id": "forurensningsforskriften-meldeplikt-006",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^\\s*(?:Forureining\\ \\-\\ meldeskjema\\ for\\ produksjon\\ av\\ pukk,\\ grus,\\ sand\\ og\\ singel|Meldeskjema\\ \\-\\ kap\\.\\ 30\\ \\-\\ pukkverk\\ \\-\\ bokmål|Meldeskjema\\ \\-\\ kap\\.\\ 30\\ \\-\\ pukkverk\\ \\-\\ nynorsk|Meldeskjema\\ \\-\\ kapittel\\ 30\\ \\-\\ pukkverk|Meldeskjema\\ kap\\.\\ 30:\\ Pukkverk|Melding,\\ forurensningsforskriften\\ kap\\.\\ 30\\ \\-\\ produksjon\\ av\\ pukk,\\ grus,\\ sand\\ og\\ singel|Melding\\ etter\\ forurensningsforskriften\\ kapittel\\ 30|Melding\\ etter\\ kapittel\\ 30\\ \\-\\ pukk,\\ grus,\\ sand\\ \\&\\ singel)\\s*$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+    }
+   ],
+   "begrunnelse": "Mønsteret forurensningsforskriften-meldeplikt (docs/40 §15): meldeskjemaet hos statsforvalteren gjelder ett bransjekapittel i forurensningsforskriften, og meldeplikten står i kapitlets paragraf om meldeplikt. Kildetype: skjemanavnet og kapitteloverskriftene i forskriften (Lovdatas åpne datasett, NLOD 2.0, kilde: Lovdata).",
+   "handlinger": [
+    "0c031c89-f972-486c-9828-9fe1f2a3bb27",
+    "175f4fc2-6132-48ef-8031-a490601d9bbf",
+    "3f612c36-1707-4e7c-b90b-df8d0590238b",
+    "50f94219-ab7b-4840-8a64-c960ecf56e67",
+    "aa8805a7-f2ba-4c25-bb1b-991429db1285",
+    "e7ee8e82-53c8-45d0-beb5-3c57892b4370",
+    "e9f8ee2f-255c-46ba-8fb3-d90c7d544ca4",
+    "fbecff5b-e7dc-4a32-8dcd-f9c53a66244b"
+   ]
+  },
+  {
+   "id": "forurensningsforskriften-meldeplikt-007",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^\\s*(?:Forureining\\ \\-\\ meldeskjema\\ for\\ betongproduksjon|Meldeskjema\\ \\-\\ kapittel\\ 33\\ \\-\\ betongproduksjon|Meldeskjema\\ kap\\.\\ 33\\ –\\ betongverk|Meldeskjema\\ –\\ kap\\.\\ 33\\ –\\ betong\\ \\-\\ bokmål|Meldeskjema\\ –\\ kap\\.\\ 33\\ –\\ betong\\ \\-\\ nynorsk|Melding,\\ forurensningsforskriften\\ kap\\.\\ 33\\ \\-\\ Forurensning\\ fra\\ produksjon\\ av\\ fabrikkbetong,\\ betongvarer\\ og\\ betongelementer|Melding\\ etter\\ forurensningsforskriften\\ kapittel\\ 33|Melding\\ etter\\ kapittel\\ 33\\ \\-\\ fabrikkbetong,\\ betongvarer\\ og\\ betongelementer)\\s*$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+    }
+   ],
+   "begrunnelse": "Mønsteret forurensningsforskriften-meldeplikt (docs/40 §15): meldeskjemaet hos statsforvalteren gjelder ett bransjekapittel i forurensningsforskriften, og meldeplikten står i kapitlets paragraf om meldeplikt. Kildetype: skjemanavnet og kapitteloverskriftene i forskriften (Lovdatas åpne datasett, NLOD 2.0, kilde: Lovdata).",
+   "handlinger": [
+    "4ac7fbc0-b654-47c6-80ed-d66472b13d39",
+    "71be4987-29e4-4853-bec1-da1991c5fbac",
+    "82b91b31-67a3-4498-b7ac-8dd5e9ce38b9",
+    "c9eaebba-4992-4635-9c67-d9eb9ddc2751",
+    "d1dbc5a1-9f54-4466-9d90-e1f719a3d014",
+    "ee594638-495a-49fc-90d6-6a8693e6079c",
+    "f40c85a1-b523-4cf5-9da7-e2d5f7ceebb5",
+    "fd800ac2-b5dc-453d-852e-931c57b3b488"
+   ]
+  }
+ ]
+}

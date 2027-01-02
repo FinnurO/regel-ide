@@ -1,0 +1,260 @@
+{
+  "del": "1",
+  "jurist": "a",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "fm001",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 26 (fiskeforedlingsbedrifter). § 26-8 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm002",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 30 (produksjon av pukk, grus, sand og singel). § 30-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm003",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 24 (asfaltverk). § 24-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm004",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 29 (mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner). § 29-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser. Beskrivelsen på kortet gjengir virkeområdet i kap. 28, men navnet og filnavnet viser at skjemaet gjelder kap. 29."
+    },
+    {
+      "id": "fm005",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 33 (produksjon av fabrikkbetong, betongvarer og betongelementer). § 33-16 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm006",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 30 (produksjon av pukk, grus, sand og singel). § 30-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm007",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 26 (fiskeforedlingsbedrifter). § 26-8 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm008",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 29 (mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner). § 29-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm009",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 30 (produksjon av pukk, grus, sand og singel). § 30-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm010",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 28 (anlegg for kjemisk/elektrolytisk overflatebehandling). § 28-7 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm011",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 27 (mellomstore forbrenningsanlegg (1–50 MW)). § 27-4 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser. Meldingen skal inneholde opplysningene i vedlegg 1, jf. § 27-4 annet ledd."
+    },
+    {
+      "id": "fm012",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 28 (anlegg for kjemisk/elektrolytisk overflatebehandling). § 28-7 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm013",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 28 (anlegg for kjemisk/elektrolytisk overflatebehandling). § 28-7 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm014",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 24 (asfaltverk). § 24-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm015",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 26 (fiskeforedlingsbedrifter). § 26-8 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm016",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 27 (mellomstore forbrenningsanlegg (1–50 MW)). § 27-4 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser. Meldingen skal inneholde opplysningene i vedlegg 1, jf. § 27-4 annet ledd. Kapitteltittelen på skjemaet er den eldre («rene brensler»), men meldeplikten for anlegg på 1–50 MW følger nå av § 27-4."
+    },
+    {
+      "id": "fm017",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 28 (anlegg for kjemisk/elektrolytisk overflatebehandling). § 28-7 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm018",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 33 (produksjon av fabrikkbetong, betongvarer og betongelementer). § 33-16 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm019",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 30 (produksjon av pukk, grus, sand og singel). § 30-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm020",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 29 (mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner). § 29-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm021",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 27 (mellomstore forbrenningsanlegg (1–50 MW)). § 27-4 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser. Meldingen skal inneholde opplysningene i vedlegg 1, jf. § 27-4 annet ledd."
+    },
+    {
+      "id": "fm022",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 24 (asfaltverk). § 24-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm023",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 24 (asfaltverk). § 24-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm024",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 27 (mellomstore forbrenningsanlegg (1–50 MW)). § 27-4 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser. Meldingen skal inneholde opplysningene i vedlegg 1, jf. § 27-4 annet ledd."
+    },
+    {
+      "id": "fm025",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 29 (mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner). § 29-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm026",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 27 (mellomstore forbrenningsanlegg (1–50 MW)). § 27-4 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser. Meldingen skal inneholde opplysningene i vedlegg 1, jf. § 27-4 annet ledd. Kapitteltittelen på skjemaet er den eldre («rene brensler»), men meldeplikten for anlegg på 1–50 MW følger nå av § 27-4."
+    },
+    {
+      "id": "fm027",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 30 (produksjon av pukk, grus, sand og singel). § 30-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm028",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 29 (mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner). § 29-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm029",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 27 (mellomstore forbrenningsanlegg (1–50 MW)). § 27-4 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser. Meldingen skal inneholde opplysningene i vedlegg 1, jf. § 27-4 annet ledd."
+    },
+    {
+      "id": "fm030",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 29 (mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner). § 29-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm031",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 26 (fiskeforedlingsbedrifter). § 26-8 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm032",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 28 (anlegg for kjemisk/elektrolytisk overflatebehandling). § 28-7 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm033",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 24 (asfaltverk). § 24-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm034",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 27 (mellomstore forbrenningsanlegg (1–50 MW)). § 27-4 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser. Meldingen skal inneholde opplysningene i vedlegg 1, jf. § 27-4 annet ledd. Kapitteltittelen på skjemaet er den eldre («rene brensler»), men meldeplikten for anlegg på 1–50 MW følger nå av § 27-4."
+    },
+    {
+      "id": "fm035",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 28 (anlegg for kjemisk/elektrolytisk overflatebehandling). § 28-7 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm036",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 33 (produksjon av fabrikkbetong, betongvarer og betongelementer). § 33-16 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm037",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 33 (produksjon av fabrikkbetong, betongvarer og betongelementer). § 33-16 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm038",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 24 (asfaltverk). § 24-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm039",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 24 (asfaltverk). § 24-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm040",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 24 (asfaltverk). § 24-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm041",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 30 (produksjon av pukk, grus, sand og singel). § 30-11 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    },
+    {
+      "id": "fm042",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldingen til statsforvalteren for virksomheter omfattet av forurensningsforskriften kapittel 33 (produksjon av fabrikkbetong, betongvarer og betongelementer). § 33-16 er kapittelets egen meldeplikt, som pålegger den ansvarlige å sende melding med opplysninger om virksomheten før oppstart og ved endringer/utvidelser."
+    }
+  ]
+}

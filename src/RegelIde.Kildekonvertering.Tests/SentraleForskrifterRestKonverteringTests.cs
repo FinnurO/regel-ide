@@ -7,8 +7,8 @@ namespace RegelIde.Kildekonvertering.Tests;
 /// slik den faktisk står i Lovdatas åpne datasett «gjeldende sentrale forskrifter», hentet 2027-01-01 (NLOD 2.0, kilde: Lovdata).
 /// Proveniensen står i <c>data/kilder/raw-lovdata/sentrale-forskrifter-2027-01-01/README.md</c>.
 ///
-/// <para>Hele arkivet (3 417 sf-filer) ble konvertert før og etter. 19 dokumenter gikk fra feil til ok. Nodene og referansene i alle
-/// dokumentene som var ok fra før, var identiske. Ett dokument feiler fortsatt: FOR-2026-10-09-2216 («Endrer» med paragrafnummer).</para>
+/// <para>Hele arkivet (3 417 sf-filer) ble konvertert før og etter. 19 dokumenter gikk fra feil til ok (27 mot master). Nodene og referansene i
+/// alle dokumentene som var ok fra før, var identiske. Ett dokument feiler fortsatt: FOR-2026-10-09-2216 («Endrer» med paragrafnummer).</para>
 /// </summary>
 public class SentraleForskrifterRestKonverteringTests
 {
