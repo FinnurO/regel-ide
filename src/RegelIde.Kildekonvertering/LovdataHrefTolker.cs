@@ -62,4 +62,24 @@ public static partial class LovdataHrefTolker
         var paragraf = m.Groups[3].Success ? m.Groups[3].Value : null;
         return new TolketHref(kildetype, datokode, paragraf);
     }
+
+    // [Ny, 2027-01-01] En lenke til et helt kapittel i en lov eller forskrift: «lov/2019-12-06-77/kapviii», «lov/1992-06-26-86/kap13».
+    [GeneratedRegex(@"^(lov|forskrift)/(\d{4}-\d{2}-\d{2}(?:-\d+)?)/kap([0-9]+|[IVXLCDM]+|[ivxlcdm]+)$")]
+    private static partial Regex KapittelHrefMønster();
+
+    /// <summary>
+    /// [Ny, 2027-01-01] Dokumentet en kapittellenke peker til. Lenken gir ikke noe paragrafnummer (<see cref="TolketHref.Paragrafnummer"/>
+    /// er null). Kapittelnummeret står ikke i resultatet, fordi modellen ikke har noen global eId for kapitler i andre dokumenter
+    /// (<see cref="LovdataIdentifikatorer.KapittelEid"/> er lokal). Brukes bare i hodefeltet «Hjemmel». Der gir lenken en hjemmel på
+    /// dokumentnivå, samme form som en hjemmel til hele loven. Bekreftet i Lovdatas åpne datasett (2027-01-01): FOR-2020-12-11-2730 har
+    /// «Hjemmel: lov/2019-12-06-77/kapviii». I løpeteksten er kapittellenker fortsatt ren tekst, som før.
+    /// </summary>
+    public static TolketHref? TolkKapittelHref(string href)
+    {
+        var m = KapittelHrefMønster().Match(href);
+        if (!m.Success) return null;
+        var kildetype = m.Groups[1].Value == "lov" ? Kildetype.Lov : Kildetype.Forskrift;
+        var prefiks = kildetype == Kildetype.Lov ? "LOV" : "FOR";
+        return new TolketHref(kildetype, $"{prefiks}-{m.Groups[2].Value}", null);
+    }
 }
