@@ -1,10 +1,11 @@
 import { Link as RouterLink } from 'react-router';
 import { Card, Heading, Link } from '@digdir/designsystemet-react';
-import type { RegelnodeDto, TjenesteDto } from '../api/types';
+import type { RegelnodeDto, TjenesteDto, TjenesteUriSvarDto } from '../api/types';
 import type { SeksjonNokkel } from '../api/tjenesteFelt';
 import { Metatekst } from '../entitet/Metatekst';
 import { KommuneDekningKort } from './KommuneDekningKort';
 import { gruppeFor } from './kommunetjenester';
+import { TjenesteUriKort } from './StabilUri';
 
 function StatKort({ etikett, verdi, onClick }: { etikett: string; verdi: number; onClick: () => void }) {
   return (
@@ -38,6 +39,9 @@ export interface OversiktFaneProps {
   antallHandlinger: number;
   antallAvhengigheter: number;
   onGaTilFane: (seksjon: SeksjonNokkel) => void;
+  /** [Ny, URI-en i appen 2027-01-02, docs/43 §7] Den stabile URI-en (egen for en master, masterens for en instans). null = lastes. Hentet av
+   * siden med `hentTjenesteUri`, ikke fra `tjeneste`, så den overlever at fanene bytter ut `tjeneste` etter en lagring. */
+  uriSvar?: TjenesteUriSvarDto | null;
 }
 
 /**
@@ -46,10 +50,12 @@ export interface OversiktFaneProps {
  * lesevisning — alt data er allerede hentet av siden, ingen egne API-kall her.
  */
 export function OversiktFane({
-  tjeneste, eierNavn, rotnode, antallReferanser, antallHendelser, antallHandlinger, antallAvhengigheter, onGaTilFane,
+  tjeneste, eierNavn, rotnode, antallReferanser, antallHendelser, antallHandlinger, antallAvhengigheter, onGaTilFane, uriSvar = null,
 }: OversiktFaneProps) {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', maxWidth: '900px' }}>
+      {/* [Ny, URI-en i appen 2027-01-02, docs/09 §72] Den stabile URI-en øverst: den er tjenestens identitet utenfor appen. */}
+      <TjenesteUriKort svar={uriSvar} />
       <Card style={{ padding: '1rem 1.25rem' }}>
         <Heading level={2} data-size="xs" style={{ marginBottom: '0.6rem' }}>Metadata</Heading>
         <Metatekst as="div" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '0.75rem 1.5rem' }}>

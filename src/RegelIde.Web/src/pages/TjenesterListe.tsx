@@ -9,6 +9,7 @@ import { usePaginering } from '../tabell/usePaginering';
 import { useVirksomheter } from '../virksomhet/useVirksomheter';
 import { STATUS_VISNING } from '../entitet/StatusStepper';
 import { Metatekst } from '../entitet/Metatekst';
+import { TjenesteUriMeta } from '../tjeneste/StabilUri';
 
 type Sorteringskolonne = 'tittel' | 'tjenestetype' | 'status' | 'eier';
 
@@ -188,6 +189,9 @@ export default function TjenesterListe() {
                       <Link asChild>
                         <RouterLink to={`/tjenester/${t.id}`}>{t.tittel}</RouterLink>
                       </Link>
+                      {/* [Ny, URI-en i appen 2027-01-02, docs/09 §72] Masterens URI, eller masterens URI som «Felles tjeneste» på en instans. */}
+                      {t.stabilUri && <TjenesteUriMeta uri={t.stabilUri} />}
+                      {!t.stabilUri && t.fellesUri && <TjenesteUriMeta uri={t.fellesUri} felles />}
                     </Table.Cell>
                     <Table.Cell>{t.tjenestetype ?? '—'}</Table.Cell>
                     <Table.Cell>

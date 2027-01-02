@@ -1347,6 +1347,36 @@ export interface TjenesteDto {
   /** Godkjenning, samme ordliste som strukturkantene (faglig_vurdert, godkjent, avvist …). NULL = ikke vurdert. */
   godkjenning: string | null;
   oppdagelsesKilde: string | null;
+  /** [Ny, URI-en i appen 2027-01-02, docs/43 §7] Masterens stabile URI fra registeret. Null for en instans og for en master uten URI. */
+  stabilUri?: TjenesteUriDto | null;
+  /** [Ny, docs/43 §7] Bare på en instans, og bare i lista (GET /api/tjenester): masterens URI («Felles tjeneste»). Tjenestesiden bruker
+   * `hentTjenesteUri`. */
+  fellesUri?: TjenesteUriDto | null;
+}
+
+/** [Ny, URI-en i appen 2027-01-02, docs/43] En post i registeret over stabile URI-er (`nettside/data/mastertjenester/uri.json`). */
+export interface TjenesteUriDto {
+  uri: string;
+  nokkel: string;
+  fasitId: string;
+  gruppe: string;
+  art: string;
+  /** gjeldende | flyttet | avviklet (docs/43 §3). En URI gjenbrukes aldri; en flyttet eller avviklet tjeneste beholder sin. */
+  status: string;
+  statusEndret: string | null;
+  merknad: string | null;
+  flyttetTil: { navn: string; organisasjonsnummer: string | null; uri: string | null } | null;
+  erstattetAv: string | null;
+  side: string;
+  jsonld: string;
+}
+
+/** [Ny, docs/43 §7] GET /api/tjenester/{id}/uri: egen URI (master) og masterens (instans), også når masteren er flyttet. */
+export interface TjenesteUriSvarDto {
+  tjenesteId: string;
+  tjenestenivaa: 'master' | 'instans';
+  stabilUri: TjenesteUriDto | null;
+  felles: { masterId: string; tittel: string; entitetsstatus: string; stabilUri: TjenesteUriDto | null } | null;
 }
 
 export interface TjenesteRequest {
@@ -3409,6 +3439,8 @@ export interface KjedeTjenesteDto {
   lokaleSkjema: KjedeSkjemaDto[];
   /** [Ny, KI-sporet PR 1] Premissene som finnes, men ikke er i sporet (tom i KI-sporet). */
   utelatt: KjedeUtelattDto[];
+  /** [Ny, docs/43 §7] Masterens stabile URI, eller null. */
+  stabilUri?: TjenesteUriDto | null;
 }
 export interface KjedeVirksomhetDto {
   id: string;
@@ -3499,6 +3531,8 @@ export interface KommunensTjenesteDto {
   skjema: number;
   foreslatteSkjema: number;
   avvik: TjenesteAvvikDto[];
+  /** [Ny, docs/43 §7] Masterens stabile URI, eller null. */
+  stabilUri?: TjenesteUriDto | null;
 }
 
 export interface KommunensTjenesterDto {

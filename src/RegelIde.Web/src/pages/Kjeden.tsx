@@ -16,6 +16,7 @@ import { StrukturkantTabell, nodeHref } from '../strukturkant/StrukturkantTabell
 import { KunnskapsstatusTag } from '../strukturkant/Utsagnsstatus';
 import { VirksomhetVelger } from '../virksomhet/VirksomhetVelger';
 import { useVirksomheter } from '../virksomhet/useVirksomheter';
+import { TjenesteUriMeta } from '../tjeneste/StabilUri';
 
 /**
  * [Ny, barnehagedemoen PR 4, docs/09 §60] «Kjeden» for en lov: rettskilde → virksomhet → tjeneste. Tjenestene er mastertjenestene med hjemmel
@@ -135,6 +136,8 @@ function Tjenesterad({ t, kjede, kanter, navn, oppdater }: {
     <Table.Row>
       <Table.Cell>
         <Link asChild><RouterLink to={`/tjenester/${t.id}`}>{t.tittel}</RouterLink></Link>
+        {/* [Ny, URI-en i appen 2027-01-02, docs/09 §72] Tjenestene i kjeden er masterne. */}
+        {t.stabilUri && <TjenesteUriMeta uri={t.stabilUri} />}
         <div><LeddMerkeTag merke={kjede.merker[t.id]} /></div>
         {kjede.virksomhet && t.yter === false && <Metatekst style={{ display: 'block' }}>Ytes ikke av {navn({ type: 'virksomhet', id: kjede.virksomhet.id, navn: kjede.virksomhet.navn, nodetype: null })}.</Metatekst>}
         <Details data-size="sm">
