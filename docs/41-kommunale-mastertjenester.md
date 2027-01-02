@@ -177,7 +177,7 @@ kontroll):
    1 804 uendrede. `kommune-mastere.json` er endret bare i uklarhetslista, så
    mastere- og instanskallet trengs ikke.
 9. [Ny, lokale regler runde 5 2027-01-02] Samme kall med fila fra runde 5 i stedet for punkt 8 (§6.6): tørrkjøring, `skriv=true`, kontroll,
-   så eksporten. Ventet som i testkopien (§6.6).
+   så eksporten. Ventet som i testkopien (§6.6): 392 nye, 442 oppdaterte, 911 uendrede, 744 historiske; kontroll 1 745 uendrede.
 
 [Ny, lokale regler runde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25, før
 skjemarunden var importert; `kommune-mastere/kjoring-testkopi/lokale-regler-r2/`), bare avvikskallet: tørrkjøring og skriving 2 665 poster,
@@ -578,7 +578,13 @@ og feiing; 8), vedtekter for to private stiftelsesbarnehager, et budsjettdokumen
 agentene var usikre på typen fordi dokumentet ikke kaller seg forskrift. Ingenting er rettet etter målingen. Hjemmelen er ikke sikker; agentene
 påpeker at VA-forskrifter gitt etter 1. januar 2026 har hjemmel i ny vass- og avløpsanleggslov § 4, ikke § 3.
 
-**Kjøringen i testkopien**: TESTKOPI5
+**Kjøringen i testkopien** (`regelide_test`, pg_dump av den delte basen 2027-01-02 med 2 096 gjeldende og 1 376 historiske avvik fra
+kilden, API på 5397 uten KI; `kommune-mastere/kjoring-testkopi/lokale-regler-r5/`), bare avvikskallet med fila fra runde 5:
+`POST /api/kommunetjenester/avvik?fil=lokale-regler.json` som tørrkjøring og med `skriv=true` ga likt: 1 745 poster, 392 nye, 442
+oppdaterte, 911 uendrede, 744 historiske og 273 nye instanser, ingen hull og 0 ikke importert. Kontrollkjøringen: 1 745 uendrede, 0 nye, 0
+oppdaterte, 0 historiske. I basen etterpå: 1 745 gjeldende avvik fra kilden (885 egenbetaling, 488 lokal forskrift, 370 egne vilkår, 2 annet;
+383 med «målt sikker etter») og 2 119 historiske. Kopien ble laget først da en annen agents kopi var borte (ventet i 20 minutter), og ble slettet
+etter omtrent ti minutter. `kommune-mastere.json` er endret bare i uklarhetslista, så mastere- og instanskallet trengs ikke.
 
 ## 7. Presisjonen
 
