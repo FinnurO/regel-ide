@@ -1,6 +1,6 @@
 # 43. Stabile URI-er for mastertjenestene
 
-[Ny, oppdraget 2027-01-02] Status: bygget, ikke flettet. Prosjekteieren avgjorde 2. januar 2027 at hver mastertjeneste skal ha en stabil
+[Ny, oppdraget 2027-01-02] Status: bygget og flettet (#628). Appen viser URI-en (§7, egen PR). Prosjekteieren avgjorde 2. januar 2027 at hver mastertjeneste skal ha en stabil
 URI. forvaltningstvilling.no bruker dataene våre og ba om det, så andre prosjekter kan lenke til tjenestene. Regelen i §3 er bindende.
 
 ## 1. Hva som har URI
@@ -98,7 +98,8 @@ kontaktpunktet er den enkelte kommunen eller embetet.
 `data/fasit/tjenester/kommune-mastere.json`. Kjør det etter de to eksportene når en fasitfil er endret. Det er idempotent: en ny kjøring uten
 endringer i fasiten gir de samme filene, også med en annen dato (`--dato` brukes bare for nye URI-er og statusendringer).
 
-Ingen database og ingen API. Ingenting skal kjøres mot den delte basen.
+Ingen database. Ingenting skal kjøres mot den delte basen. API-et leser registeret innebygd (§7), så et nytt register kommer i appen når
+PR-en er flettet og API-et er bygget på nytt.
 
 Testen `TjenesteUriRegisterTests` (`RegelIde.Data.Tests`) sjekker at hver master, tilleggstype og flyttet master i de tre fasitfilene har URI
 med riktig status, at registeret er uten hull og med unike URI-er, og at hver URI har en side og en JSON-LD-node som sier det samme som
@@ -112,4 +113,42 @@ registeret.
   med klassene i katalogen (docs/38), er ikke avgjort.
 - **Masterne er maskinelle forslag.** URI-en sier at tjenesten finnes i modellen, ikke at den er godkjent av et menneske. Målingene står i
   oversiktene (docs/41 §7, docs/42 §7).
-- **Appen viser ikke URI-en ennå.** Masterens side i appen (`/tjenester/:id`) kunne vist den. Det er ikke gjort i denne runden.
+- [ENDRET 2027-01-02] ~~Appen viser ikke URI-en ennå.~~ Appen viser den nå, se §7.
+
+## 7. URI-en i appen [Ny, prosjekteierens bestilling 2027-01-02]
+
+**Hvor URI-en kommer fra.** API-et leser registeret, ikke en kolonne i basen. `nettside/data/mastertjenester/uri.json` er bygget inn i
+`RegelIde.Data` (`TjenesteUriRegister`, samme mønster som presisjonsregisteret), og oppslaget går på oppdagelseskilden masteren har i basen
+(`fasit:tjenester/<fasitfil>:<id>`, eller `fasit:tjenester/<gjenbruk>` for en master som er samme rad som en tjeneste i en annen fasitfil,
+for eksempel `barnehageloven.json:t01` for `bhg-plass`). Valget:
+
+| Alternativ | Vurdering |
+|---|---|
+| Lese registeret (valgt) | Én sannhet. Ingen migrasjon, ingen kjøring mot den delte basen, og status, mottaker og «erstattet av» følger med. |
+| Lagre URI-en på tjenesten i basen gjennom importen | En kopi av registeret som må holdes i takt, med migrasjon og en importkjøring mot den delte basen etter hver endring. |
+| Avlede URI-en av fasit-id-en | Riktig adresse, men ikke status: en flyttet eller avviklet tjeneste ville sett gjeldende ut. |
+
+Målt mot den delte basen 2. januar 2027 (bare SELECT): alle 337 postene treffer én master. De 12 masterne uten treff har ingen post i
+registeret (barnehageloven t02 og t16, pasientreiser og ni fra Altinn-importplanen), og de viser «ingen stabil URI». Testen
+`TjenesteUriOppslagTests` går gjennom de tre fasitfilene med den samme funksjonen som importen (`KommunemasterTjeneste.KildeFor`), så et brudd
+mellom importen og registeret blir rødt der.
+
+**API-et.**
+- `TjenesteDto.stabilUri`: masterens egen URI (null for en instans og for en master uten URI). Også i `GET /api/tjenester/mastere` og i
+  kjeden (`KjedeTjenesteDto.stabilUri`).
+- `TjenesteDto.fellesUri`: masterens URI på en instans, bare i lista `GET /api/tjenester`.
+- `KommunensTjeneste.stabilUri`: masterens URI på raden i kommunens (gruppens) tjenester.
+- `GET /api/tjenester/{id}/uri`: egen URI og masterens («felles»), med masterens tittel og entitetsstatus. Leser uansett entitetsstatus,
+  fordi en flyttet master er historisk i basen (`GET /api/tjenester/{id}` finner den ikke), mens instansene som peker på den, skal vise
+  status «flyttet».
+
+**Visningen** (docs/09 §72):
+- **Tjenestesiden** (`/tjenester/:id`, fanen Oversikt): kortet «Stabil URI» for en master og «Felles tjeneste» for en instans, med lenke
+  til masteren. URI-en er en lenke til siden på Pages, med kopier-knapp. En flyttet eller avviklet tjeneste har merket «Flyttet» eller
+  «Avviklet», en linje med mottakeren eller erstatningen, grunnen og lenke til mottakerens URI. Under står nøkkelen, id-en i fasitfila og
+  lenke til JSON-LD.
+- **Listene:** metatekst under tittelen, «URI: <nøkkel>» for en master og «Felles tjeneste: <nøkkel>» for en instans, med lenke, kopier-knapp
+  og status når den ikke er gjeldende. I tjenestelista (`/tjenester`), i kommunens tjenester på aktørsiden (raden er kommunens instans) og i
+  kjeden for en lov.
+
+Ingen kallrekkefølge mot den delte basen: ingen migrasjon, ingen import. Etter fletting holder det å bygge og starte API-et på nytt.

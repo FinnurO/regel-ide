@@ -1962,3 +1962,21 @@ redigeres aldri for hånd.
 - **Oversiktene** (`kommunetjenester/`, `gruppetjenester/`) viser URI-en som metatekst («URI: …») i hver master- og tilleggstyperad, lenket
   relativt til `../id/tjeneste/<nøkkel>`. Tilleggstypene og de flyttede masterne har fått ankeret `#m-<id>`, som masterne alt hadde, så
   `side` i registeret virker for alle. Registeret hentes ved siden av oversikten; mangler det, vises sida uten URI-er.
+
+## 72. Den stabile URI-en i appen (prosjekteierens bestilling 2027-01-02, docs/43 §7)
+
+[Ny, 2027-01-02] Komponentene står i `tjeneste/StabilUri.tsx`, tekstene i den rene modulen `tjeneste/tjenesteUri.ts` (vitest). Ingen side lager
+sin egen variant.
+- **Tjenestesiden:** kortet står øverst i fanen Oversikt, over Metadata, fordi URI-en er tjenestens identitet utenfor appen. Overskriften er
+  «Stabil URI» for en master og «Felles tjeneste» for en instans. En instans har metateksten «Instansen hører til mastertjenesten <tittel>»
+  med lenke til masteren; er masteren ikke gjeldende i appen (flyttet), står tittelen uten lenke og «(ikke lenger gjeldende i appen)».
+  Kortet vises ikke mens data lastes (§15), og en master uten URI sier det i metatekst, ikke som tomt felt.
+- **URI-en er en ekstern lenke** (`Link` med `target="_blank"` og `rel="noopener noreferrer"`, §7) med hele URI-en i `<code>`. Kopier-knappen
+  står rett etter: `Button` `tertiary` `data-size="sm"` (§27) med teksten «Kopier», som blir «Kopiert» (eller «Kunne ikke kopiere») i to
+  sekunder. Første kopier-knapp i appen; bruk `KopierKnapp` for neste.
+- **Status** er et `neutral`-merke («Flyttet», «Avviklet») som §71, og bare når tjenesten ikke er gjeldende. Under står statuslinjen
+  («Flyttet til Statens vegvesen (org.nr. 971032081)», «Avviklet 04.03.2027, erstattet av bhg-plass»), grunnen og lenke til mottakerens URI.
+  Datoer som DD.MM.ÅÅÅÅ (§61).
+- **Listene** har URI-en som metatekst under tittelen, som oversiktene på nettsiden (§71): «URI: <nøkkel>» eller «Felles tjeneste: <nøkkel>»,
+  nøkkelen som lenke med hele URI-en i `title`, kopier-knapp og statusmerket. Ingen egen kolonne: en URI er for bred, og lista er lang.
+  Brukt i tjenestelista, i kommunens tjenester på aktørsiden (raden er en instans, så «Felles tjeneste») og i kjeden for en lov.
