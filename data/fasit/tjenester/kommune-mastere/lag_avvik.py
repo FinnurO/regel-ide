@@ -946,8 +946,10 @@ def main():
                        "Koblingsreglene er rettet i runde 3 (2026-12-25) og målt på nytt (maling_r3, presisjon/maling-lokale-r3.json): de sikre "
                        "holder terskelen, helheten gjør det ikke. Runde 4 (2026-12-26, målt 2027-01-01; maling_r4, presisjon/maling-lokale-r4.json) "
                        "la til en kildekontroll mot en innholdsprøve av kommunenes sider (avvik/innholdsprove-r4.json) og rettet koblingsmønstre; "
-                       "verken helheten eller de sikre holder terskelen i den nye målingen, så ingen post står som sikker. typer gir "
-                       "avvikstypen per master (egenbetaling = lokal pris).",
+                       "verken helheten eller de sikre holdt terskelen i den målingen. Runde 5 (2027-01-02; maling_r5, presisjon/maling-lokale-r5.json) "
+                       "rettet koblingsmønstrene, avgjorde typen for SFO- og eiendomsskattevedtekter (to juristagenter, enige) og innførte "
+                       "forsiktig kobling: de sikre holder terskelen igjen (57/60), så postene i det sikre kriteriet står som sikre; helheten "
+                       "holder ikke (43/60) og står som mulige. typer gir avvikstypen per master (egenbetaling = lokal pris).",
         "maling": maling and {k: maling[k] for k in ("dato", "terskel", "metode", "kriterier")},
         "maling_r3": maling_r3 and {k: maling_r3[k] for k in ("beskrivelse", "dato", "terskel", "metode", "kriterier")},
         "maling_r4": maling_r4 and {k: maling_r4[k] for k in ("beskrivelse", "dato", "terskel", "metode", "kriterier")},

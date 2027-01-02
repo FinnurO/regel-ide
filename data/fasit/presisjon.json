@@ -1499,24 +1499,38 @@
     },
     {
       "id": "kommunemaster-lokale-forskrifter",
-      "navn": "Kommunale mastertjenester: lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke, koblet til en master (reell forskrift og kobling), runde 4",
+      "navn": "Kommunale mastertjenester: lokale forskrifter med lokal Lovdata-id fra kommunens egen lenke, koblet til en master (reell forskrift og kobling), runde 5",
       "art": "maskinregel",
       "nokler": [],
       "maling": {
-        "riktige": 46,
+        "riktige": 57,
         "n": 60,
-        "presisjon": 0.767,
+        "presisjon": 0.95,
         "wilson95": [
-          0.65,
-          0.86
+          0.86,
+          0.98
         ],
-        "dato": "2027-01-01",
-        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r4.json",
-        "utvalg": "60 av 181 sikre poster etter kildekontrollen og rettingene i runde 4 (258 sikre før postene i gjennomgangen og utvalgene fra runde 3 ble tatt ut), tilfeldig med frø 20261261, skrevet inn før trekningen (utvalg-lokale-r4.json); to nye juristagenter som ikke så rettingene eller tidligere målinger, riktig når begge sier riktig, usikker teller som feil",
+        "dato": "2027-01-02",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r5.json",
+        "utvalg": "60 av 110 kandidater for «sikker» etter rettingene og den forsiktige koblingen i runde 5 (254 før postene som er lest for å lage reglene, i gjennomgangen og målingene av runde 3 og 4, ble tatt ut), tilfeldig med frø 20270122, skrevet inn før trekningen (utvalg-lokale-r5.json); to nye juristagenter som ikke så rettingene eller tidligere målinger, riktig når begge sier riktig, usikker teller som feil",
         "sak": "docs/41",
         "malt_av": "ki-jurist"
       },
       "tidligere": [
+        {
+          "riktige": 46,
+          "n": 60,
+          "presisjon": 0.767,
+          "wilson95": [
+            0.65,
+            0.86
+          ],
+          "dato": "2027-01-01",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r4.json",
+          "utvalg": "60 av 181 sikre poster etter kildekontrollen og rettingene i runde 4 (258 sikre før postene i gjennomgangen og utvalgene fra runde 3 ble tatt ut), tilfeldig med frø 20261261, skrevet inn før trekningen (utvalg-lokale-r4.json); to nye juristagenter som ikke så rettingene eller tidligere målinger, riktig når begge sier riktig, usikker teller som feil",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        },
         {
           "riktige": 56,
           "n": 60,
@@ -1574,28 +1588,42 @@
           "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[ENDRET, lokale regler runde 4 2027-01-01] Etter kildekontrollen mot en innholdsprøve av kommunenes sider og nye koblingsmønstre (docs/41 §6.5) er de sikre målt på nytt med nye frø og nye agenter: (a) reell forskrift 57/60, (b) kobling og avvikstype 48/60, begge 46/60 = 0,77 (0,65–0,86), under terskelen. Ingen post står derfor lenger som sikker. Feil: gebyrforskrifter etter plan- og bygningsloven, eierseksjonsloven og matrikkellova koblet bare til matrikkelmasterne (4), alkoholforskrifter som også fastsetter åpningstider for serveringssteder uten serveringsbevillingen (2), rene gebyrforskrifter for VA og feiing merket lokal_forskrift (2), en utløpt og en ennå ikke ikraftsatt forskrift, en Lovdata-id som peker på en annen forskrift enn lenketeksten, og manglende master for slam, utslipp og vald (3). Noen mønstre er rettet etter målingen og teller ikke i resultatet. Hjemmelen er ikke sikker, og gyldigheten er ikke kontrollert. Kommunens egen side, aldri lovdata.no. Vurdert av KI, ikke av et menneske. Runde 3: 56/60 = 0,93 (0,84–0,97); runde 2 0,93 og 0,83; runde 1 0,93, én juristagent per post."
+      "merknad": "[ENDRET, lokale regler runde 5 2027-01-02] Etter rettingen av koblingsmønstrene, typespørsmålet for SFO- og eiendomsskattevedtekter og forsiktig kobling (docs/41 §6.6) er kandidatene målt på nytt med nye frø og nye agenter: (a) reell forskrift 58/60, (b) kobling og avvikstype 59/60, begge 57/60 = 0,95 (0,86–0,98), over terskelen, så de 254 postene står som sikre igjen (91 gebyrforskrifter som lokal pris og 163 lokale forskrifter og regler). Ikke riktig: to lenker på kommunens side som peker til en annen kommunes forskrift (Stad: en malside med «Engeviken kommune»; Lærdal: Aurlands minstearealforskrift) og en fartsforskrift for sjøen koblet til tiltak i sjø. Hjemmelen er ikke sikker, og gyldigheten er ikke kontrollert. Kommunens egen side, aldri lovdata.no. Vurdert av KI, ikke av et menneske. Runde 4: 46/60 = 0,77 (0,65–0,86), under terskelen; runde 3 0,93; runde 2 0,93 og 0,83; runde 1 0,93, én juristagent per post."
     },
     {
       "id": "kommunemaster-lokale-regler-alle",
-      "navn": "Kommunale mastertjenester: alle lokale regler fra kommunenes egne nettsider koblet til en master (runde 4), reell regel og kobling",
+      "navn": "Kommunale mastertjenester: alle lokale regler fra kommunenes egne nettsider koblet til en master (runde 5), reell regel og kobling",
       "art": "maskinregel",
       "nokler": [],
       "maling": {
-        "riktige": 36,
+        "riktige": 43,
         "n": 60,
-        "presisjon": 0.6,
+        "presisjon": 0.717,
         "wilson95": [
-          0.47,
-          0.71
+          0.59,
+          0.81
         ],
-        "dato": "2027-01-01",
-        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r4.json",
-        "utvalg": "60 av 1 113 koblede poster etter kildekontrollen og rettingene i runde 4 (1 297 koblede før postene i gjennomgangen og utvalgene fra runde 3 ble tatt ut), tilfeldig med frø 20261262, skrevet inn før trekningen (utvalg-lokale-r4.json); to nye juristagenter som ikke så rettingene eller tidligere målinger, riktig når begge sier riktig, usikker teller som feil",
+        "dato": "2027-01-02",
+        "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r5.json",
+        "utvalg": "60 av 980 koblede poster etter rettingene og den forsiktige koblingen i runde 5 (1 269 koblede før postene som er lest for å lage reglene ble tatt ut), tilfeldig med frø 20270121, skrevet inn før trekningen (utvalg-lokale-r5.json); to nye juristagenter som ikke så rettingene eller tidligere målinger, riktig når begge sier riktig, usikker teller som feil",
         "sak": "docs/41",
         "malt_av": "ki-jurist"
       },
       "tidligere": [
+        {
+          "riktige": 36,
+          "n": 60,
+          "presisjon": 0.6,
+          "wilson95": [
+            0.47,
+            0.71
+          ],
+          "dato": "2027-01-01",
+          "kilde": "data/fasit/tjenester/kommune-mastere/presisjon/maling-lokale-r4.json",
+          "utvalg": "60 av 1 113 koblede poster etter kildekontrollen og rettingene i runde 4 (1 297 koblede før postene i gjennomgangen og utvalgene fra runde 3 ble tatt ut), tilfeldig med frø 20261262, skrevet inn før trekningen (utvalg-lokale-r4.json); to nye juristagenter som ikke så rettingene eller tidligere målinger, riktig når begge sier riktig, usikker teller som feil",
+          "sak": "docs/41",
+          "malt_av": "ki-jurist"
+        },
         {
           "riktige": 42,
           "n": 60,
@@ -1611,7 +1639,7 @@
           "malt_av": "ki-jurist"
         }
       ],
-      "merknad": "[ENDRET, lokale regler runde 4 2027-01-01] Kildekontrollen tok 631 poster ut av koblingen (lenkesider, utløpte versjoner, høringer, private barnehager, uleselige kilder m.m.), så kildefeilene gikk ned: (a) reell regel 55/60 (45/60 i runde 3). Koblingen ble ikke bedre: (b) 39/60, begge 36/60 = 0,60 (0,47–0,71), under terskelen og lavere enn runde 3 (42/60). Agentene var uenige på 7 kort (J1 43/60, J2 36/60), mest om eiendomsskattevedtekter og SFO-vedtekter er forskrift. Feil: samleregulativ som mangler en master (plan, seksjonering, VA-tilknytning, alkoholsalg, 9), avvikstypen for SFO-vedtekter (4), eiendomsskattevedtekter (4 hos én agent), rene gebyrforskrifter og feieforskrift (2), tomme eller uklare sider (3), en polsk oversettelse og en gammel handlingsplan. Alt utenom målte sikre står som «mulig lokal regel». Noen mønstre er rettet etter målingen (docs/41 §6.5) og teller ikke i resultatet. Vurdert av KI. Runde 3: 42/60 = 0,70 (0,57–0,80)."
+      "merknad": "[ENDRET, lokale regler runde 5 2027-01-02] Under terskelen, så alle utenom de sikre står som «mulig lokal regel». (a) reell regel 51/60, (b) kobling 45/60, begge 43/60 = 0,72 (0,59–0,81), bedre enn runde 4 (36/60) og runde 3 (42/60). Agentene var enige på 59 av 60 kort. Feil: samleregulativ der kilden også har satser for en tjeneste som ikke er koblet (utslipp, slam, seksjonering, deling, VA og feiing; 8), vedtekter for private stiftelsesbarnehager (2), et budsjettdokument, et forslag til forskrift, en gebyrforskrift som trer i kraft 2027, utløpte takseringsretningslinjer, et statlig dokument, et ordensreglement etter den gamle opplæringsloven og SFO-vedtekter der agentene var usikre på avvikstypen. Ikke rettet etter målingen. Vurdert av KI. Runde 4: 36/60 = 0,60 (0,47–0,71)."
     },
     {
       "id": "kommunemaster-lokale-regler-hjemmel-lest",

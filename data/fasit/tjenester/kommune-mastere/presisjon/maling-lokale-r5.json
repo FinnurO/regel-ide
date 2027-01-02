@@ -1,0 +1,397 @@
+{
+ "beskrivelse": "Måling av runde 5 av koblingen av lokale regler til kommunemasterne (koblingen 2027-01-02, referansedatoen 2026-12-26), etter rettingene, typespørsmålet og den forsiktige koblingen. To delmengder skrevet inn i repoet før trekningen (alle og sikre), 60 kort hver, uten postene som er lest for å lage reglene. To nye juristagenter per kort som ikke så rettingene eller tidligere målinger, mot kommunens egen side eller den lagrede teksten, aldri lovdata.no. Riktig = begge sier riktig om reell, vedtatt og gjeldende lokal regel og koblingen (master og avvikstype); usikker teller som feil. Terskelen regnes eksakt.",
+ "dato": "2027-01-02",
+ "terskel": {
+  "presisjon": 0.9,
+  "nedre_wilson95": 0.8
+ },
+ "metode": "to juristagenter (KI), Agent-verktøyet; usikker = feil",
+ "kriterier": {
+  "alle": {
+   "fro": 20270121,
+   "populasjon": 980,
+   "n": 60,
+   "beskrivelse": "Alle postene som er koblet til minst én master etter rettingene og den forsiktige koblingen i runde 5 (helheten), uten postene som er lest for å lage reglene",
+   "a_reell": {
+    "riktige": 51,
+    "n": 60,
+    "presisjon": 0.85,
+    "wilson95": [
+     0.739,
+     0.919
+    ],
+    "over_terskel": false
+   },
+   "b_kobling": {
+    "riktige": 45,
+    "n": 60,
+    "presisjon": 0.75,
+    "wilson95": [
+     0.628,
+     0.842
+    ],
+    "over_terskel": false
+   },
+   "a_og_b": {
+    "riktige": 43,
+    "n": 60,
+    "presisjon": 0.717,
+    "wilson95": [
+     0.592,
+     0.815
+    ],
+    "over_terskel": false,
+    "wilson95_eksakt": [
+     0.5923247495026482,
+     0.8149332139569141
+    ]
+   },
+   "per_jurist": {
+    "j1": {
+     "a_og_b": 44
+    },
+    "j2": {
+     "a_og_b": 43
+    }
+   },
+   "c_hjemmel": {
+    "riktige": 21,
+    "n": 27,
+    "presisjon": 0.778,
+    "wilson95": [
+     0.592,
+     0.894
+    ],
+    "over_terskel": false
+   },
+   "c_hjemmel_lest": {
+    "riktige": 12,
+    "n": 15,
+    "presisjon": 0.8,
+    "wilson95": [
+     0.548,
+     0.93
+    ],
+    "over_terskel": false
+   },
+   "ikke_riktig": {
+    "0a4a0ddf2618": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "usikker",
+      "feil"
+     ],
+     "begrunnelse_j1": "pbl-tillatelse som egenbetaling er riktig, men regulativet har også et eget kapittel om utslippstillatelser (forurensningsforskriften kap. 12, 13 og 15) og delingssaker (3.1.12), som ikke er koblet.",
+     "begrunnelse_j2": "Byggesak (pbl-tillatelse, egenbetaling) er riktig, men regulativet har også et eget kapittel om utslippssaker etter forurensningsforskriften kap. 12, 13 og 15 og et punkt om deling (3.1.12). Disse er ikke koblet."
+    },
+    "91d3c0ce8b84": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Vedtektene gjelder Utskarpen Barnehage, som eies og drives av Stiftelsen Utskarpen Barnehage og Menighetshus. Det er en privat aktørs vedtekter, endret av barnehagens styre, og ikke en kommunal regel. / Vedtekter for en privat barnehage er ikke kommunens egne vilkår for tjenesten Barnehageplass, så koblingen til bhg-plass som egne_vilkar for Rana blir misvisende.",
+     "begrunnelse_j2": "Dette er vedtektene til en privat barnehage som eies og drives av Stiftelsen Utskarpen Barnehage og Menighetshus, og de er endret av barnehagens styre. Det er ikke en kommunal regel."
+    },
+    "cc366b45f62b": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Avvikstypen egne_vilkar og masterne alk-salg og alk-skjenk er riktige. Retningslinjene regulerer også bevilling for en enkelt anledning (pkt. 4.5, 4.6, 5.2 og 8.3), men alk-enkelt mangler.",
+     "begrunnelse_j2": "alk-salg og alk-skjenk er riktige, men retningslinjene regulerer også bevilling for enkeltanledning (§§ 4.5, 4.6 og 5.2) og ambulerende bevilling. alk-enkelt er ikke koblet."
+    },
+    "1533dc5d829d": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Kilde-URL-en er hele dokumentet «Budsjett 2026 og økonomiplan 2026-2029, vedtatt», selv om lenketeksten sier «Gebyrer for avløp (PDF) 2026». Et budsjettdokument er ikke selve gebyrregulativet. / Avløpsgebyrene som lenken gjelder, omfatter også slamtømming, men avl-slam mangler. I tillegg er kilden et budsjettdokument og ikke et regulativ.",
+     "begrunnelse_j2": "Kilden er hele det vedtatte budsjettet og økonomiplanen for 2026–2029 (133 sider), altså et budsjettdokument og ikke et eget gebyrregulativ for avløp. / Jeg fikk ikke lest teksten i PDF-en, så jeg kan ikke bekrefte at avløpsgebyrene står der. va-tilknytning / egenbetaling ville ellers passe."
+    },
+    "e2ec409fc8b0": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Kommunestyret fastsatte gebyrforskriften 08.10.2026, men etter § 6-1 trer den først i kraft 01.01.2027. Den var altså ikke gjeldende 26.12.2026. / Forskriften dekker også private planforslag og byggesaker (kap. 2 og 3), men pbl-tillatelse og pbl-privat-plan mangler. Matrikkel- og seksjoneringsmasterne som egenbetaling er i seg selv riktige.",
+     "begrunnelse_j2": "Forskriften er fastsatt 08.10.2026, men trer etter § 6-1 først i kraft 01.01.2027. Den var altså ikke gjeldende 26.12.2026. / Forskriften har egne kapitler om private planforslag (kap. 2) og byggesaker (kap. 3). pbl-privat-plan og pbl-tillatelse mangler, selv om matrikkel og seksjonering er koblet riktig."
+    },
+    "16230c178464": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "va-tilknytning, renovasjon og brann-feiing som egenbetaling er riktige. Regulativet priser også slamtømming, men avl-slam mangler.",
+     "begrunnelse_j2": "VA, renovasjon og feiing er riktig koblet, men dokumentet har et eget avsnitt om gebyr for slamtømming. avl-slam mangler."
+    },
+    "755a6e399c2d": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Vedtektene gjelder Kirkebakken kulturbarnehage, som eies av en privat stiftelse. Det er en privat aktørs vedtekter fra 2021, ikke en kommunal regel for Rana. / Vedtekter for en privat barnehage er ikke kommunens egne vilkår, så koblingen til bhg-plass som egne_vilkar blir misvisende.",
+     "begrunnelse_j2": "Vedtektene tilhører Stiftelsen Kirkebakken kulturbarnehage og er fastsatt av stiftelsesstyret. Dette er en privat aktør, ikke kommunens regel."
+    },
+    "2beab645a552": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "riktig",
+      "feil"
+     ],
+     "begrunnelse_j1": "",
+     "begrunnelse_j2": "Regulativet har satser for oppretting, grensejustering og klarlegging, men nevner ikke arealoverføring. matr-arealoverforing er derfor koblet uten grunnlag i kilden."
+    },
+    "a5f397a68168": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "usikker",
+      "feil"
+     ],
+     "begrunnelse_j1": "Retningslinjene for alminnelig taksering er fra den sakkyndige nemnda i 2007 og gjaldt til og med skatteåret 2016. De viser til byskatteloven, så de er utløpt. / Dokumentet handler mest om taksering og bare indirekte om klage på eiendomsskatt, så eskatt-klage som egne_vilkar passer dårlig.",
+     "begrunnelse_j2": "Retningslinjene for alminnelig taksering ble vedtatt av sakkyndig nemnd 15.06.2007. De gjaldt skatteperioden 2007–2016 og viser til byskatteloven, så de er utløpt og ikke gjeldende i 2026. / Dokumentet er nemndas interne metode for alminnelig taksering. Bare et lite avsnitt gjelder klage og omtaksering, så det passer dårlig som egne vilkår for eskatt-klage."
+    },
+    "b138ae27cbd8": {
+     "a_reell": [
+      "usikker",
+      "usikker"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Grimstads felles ordensreglement er fra 2018 og er gitt etter gamle opplæringslov § 9A-10. Det nevner Fylkesmannen. Det kan være erstattet av skoleregler etter ny opplæringslov § 10-7, og jeg kan ikke bekrefte at det fortsatt gjelder.",
+     "begrunnelse_j2": "Ordensreglementet er fra 2018 og gitt med hjemmel i opplæringsloven 1998 § 9A-10, som er opphevet. Ny lov krever forskrift om skolereglar (§ 10-7), og slik jeg forstår overgangsreglene, skulle gamle ordensreglement vært erstattet innen 2025. Teksten viser også fortsatt til «Fylkesmannen»."
+    },
+    "9494acf763cb": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Dokumentet heter «Forslag til forskrift», er datert 17.04.2024 og har «Fastsatt ... [dato]» uten dato. Det er et utkast og ikke en vedtatt forskrift.",
+     "begrunnelse_j2": "Dokumentet er et saksframlegg datert 17.04.2024 med «Forslag til forskrift» og «Fastsatt av Kommunestyret [dato]». Det er et utkast, ikke den vedtatte forskriften."
+    },
+    "cc3a31d3f308": {
+     "a_reell": [
+      "riktig",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "usikker"
+     ],
+     "begrunnelse_j1": "Regulativet dekker også slamtømming, private planforslag, bygge- og delesaker, seksjonering, oppmåling og utslipp. avl-slam, pbl-masterne, matr-masterne og seksjonering mangler.",
+     "begrunnelse_j2": "Filen heter «…-forslag-26092025.pdf». Den vedtatte 2025-filen ved siden av er merket «vedtatt», så dette er forslaget fra september 2025, ikke det vedtatte regulativet for 2026. / Jeg fikk ikke lest den 35 sider lange PDF-en. Et samlet gebyrdokument dekker trolig flere tjenester, som slam, byggesak og oppmåling, enn de tre som er koblet."
+    },
+    "d014d06b8194": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "usikker",
+      "feil"
+     ],
+     "begrunnelse_j1": "pbl-tillatelse og pbl-privat-plan som egenbetaling er riktige. Siden priser også fradeling etter pbl (7 510 kr), men det er ikke koblet til matr-deling.",
+     "begrunnelse_j2": "pbl-tillatelse og pbl-privat-plan er riktige, men siden har også gebyr for deling. matr-deling, som har pbl § 33-1 som prishjemmel, mangler."
+    },
+    "fdd4a0ce0733": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "De fire matr-masterne som egenbetaling er riktige. Regulativet priser også seksjonering og reseksjonering i B.5, men seksjonering mangler.",
+     "begrunnelse_j2": "De fire matrikkelmasterne er riktige, men regulativet har også gebyr for seksjonering og reseksjonering etter eierseksjonsloven § 15 (B.5). seksjonering mangler."
+    },
+    "f4aad2ccf415": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "usikker",
+      "usikker"
+     ],
+     "begrunnelse_j1": "skole-sfo er riktig. Dokumentet kaller seg vedtekter og sier ikke at det er forskrift eller kunngjort, så egne_vilkar er like sannsynlig som lokal_forskrift.",
+     "begrunnelse_j2": "skole-sfo er riktig master. Dokumentet kaller seg bare «vedtekter» og nevner aldri forskrift, så det er uklart om lokal_forskrift eller egne_vilkar er riktig type."
+    },
+    "3f8e6d9dc364": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "Kilde-URL-en er regjeringens PDF «Nasjonale føringer for arbeidet med oppdatering av de regionale vannforvaltningsplanene», som kommunen lenker som «sjå brev frå regjeringa». Det er et statlig styringsdokument og ikke en lokal regel. / Kilden er ikke et gebyrregulativ. Gebyret på kommunens side er et tilsynsgebyr for private avløpsanlegg, som heller ikke er tilknytning til kommunalt nett.",
+     "begrunnelse_j2": "Kilden er en PDF på regjeringen.no med nasjonale føringer for de regionale vannforvaltningsplanene. Det er et statlig veiledningsdokument, ikke en kommunal regel eller et gebyrregulativ. / Dokumentet fastsetter ingen gebyrer. Siden det ble funnet på, gjelder gebyr for private avløpsanlegg (tilsyn), ikke tilknytning til kommunalt VA, så va-tilknytning / egenbetaling er feil."
+    },
+    "331921af4e28": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "renovasjon og avl-slam som egenbetaling er riktige. Siden priser også vann og avløp og feiing, men va-tilknytning og brann-feiing mangler.",
+     "begrunnelse_j2": "renovasjon og avl-slam er riktige, men siden har også egne satser for vann, avløp og tilknytning og for feiing og tilsyn. va-tilknytning og brann-feiing mangler."
+    }
+   },
+   "sikker": false,
+   "avvik_i_populasjonen": 1346,
+   "populasjon_med_lest": 1269
+  },
+  "sikre": {
+   "fro": 20270122,
+   "populasjon": 110,
+   "n": 60,
+   "beskrivelse": "Postene som er kandidat for «sikker» (sikker_kandidat = true) etter runde 5, uten postene som er lest for å lage reglene",
+   "a_reell": {
+    "riktige": 58,
+    "n": 60,
+    "presisjon": 0.967,
+    "wilson95": [
+     0.886,
+     0.991
+    ],
+    "over_terskel": true
+   },
+   "b_kobling": {
+    "riktige": 59,
+    "n": 60,
+    "presisjon": 0.983,
+    "wilson95": [
+     0.911,
+     0.997
+    ],
+    "over_terskel": true
+   },
+   "a_og_b": {
+    "riktige": 57,
+    "n": 60,
+    "presisjon": 0.95,
+    "wilson95": [
+     0.863,
+     0.983
+    ],
+    "over_terskel": true,
+    "wilson95_eksakt": [
+     0.8629926537490016,
+     0.9828508088208587
+    ]
+   },
+   "per_jurist": {
+    "j1": {
+     "a_og_b": 57
+    },
+    "j2": {
+     "a_og_b": 57
+    }
+   },
+   "c_hjemmel": {
+    "riktige": 31,
+    "n": 36,
+    "presisjon": 0.861,
+    "wilson95": [
+     0.713,
+     0.939
+    ],
+    "over_terskel": false
+   },
+   "c_hjemmel_lest": {
+    "riktige": 0,
+    "n": 1,
+    "presisjon": 0.0,
+    "wilson95": [
+     0.0,
+     0.793
+    ],
+    "over_terskel": false
+   },
+   "ikke_riktig": {
+    "04f5020b9958": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Lenken på Stads side heter «Forskrift for vann- og avløpsgebyr for Engeviken kommune», og søkestrengen i URL-en er «gjøvik». Det tyder på at lenken går til en annen kommunes forskrift (trolig Gjøviks fra 2021), ikke Stads egen.",
+     "begrunnelse_j2": "Stads side er en innholdspakke-mal som omtaler «Engeviken kommune» og VA-norm for GLT og Hadeland; lenken (søk «gjøvik») peker til en annen kommunes forskrift (LF/2021-04-29-1461), ikke Stads egen VA-gebyrforskrift."
+    },
+    "c8035ca97244": {
+     "a_reell": [
+      "riktig",
+      "riktig"
+     ],
+     "b_kobling": [
+      "feil",
+      "feil"
+     ],
+     "begrunnelse_j1": "En fartsforskrift for fritidsfartøy regulerer ikke tillatelse til tiltak i sjø. Koblingen til havn-tiltak er feil.",
+     "begrunnelse_j2": "En fartsgrenseforskrift for fritidsfartøy er en trafikk-/ordensregel, ikke en regel om tillatelse til tiltak i sjø; havn-tiltak er feil master."
+    },
+    "26ac0c0bdd70": {
+     "a_reell": [
+      "feil",
+      "feil"
+     ],
+     "b_kobling": [
+      "riktig",
+      "riktig"
+     ],
+     "begrunnelse_j1": "Siden ligger på Lærdals nettsted, men gjelder Aurland. Forskrift om minsteareal for hjort, elg og rådyr (LF/2002-05-27-588, søkeord «minsteareal aurland») står under Aurland kommune og er ikke Lærdals regel.",
+     "begrunnelse_j2": "Lenken LF/2002-05-27-588 står under overskriften Aurland på Lærdals landbrukskontorside og er Aurland kommunes minstearealforskrift; Lærdals egen er LF/2018-03-15-378 på underside /lardal/."
+    }
+   },
+   "sikker": true,
+   "avvik_i_populasjonen": 166,
+   "populasjon_med_lest": 254
+  }
+ }
+}

@@ -176,6 +176,8 @@ kontroll):
    `skriv=true`, kontroll), så eksporten. Ventet som i testkopien (§6.5): 406 nye, 451 oppdaterte, 947 uendrede, 699 historiske; kontroll
    1 804 uendrede. `kommune-mastere.json` er endret bare i uklarhetslista, så
    mastere- og instanskallet trengs ikke.
+9. [Ny, lokale regler runde 5 2027-01-02] Samme kall med fila fra runde 5 i stedet for punkt 8 (§6.6): tørrkjøring, `skriv=true`, kontroll,
+   så eksporten. Ventet som i testkopien (§6.6).
 
 [Ny, lokale regler runde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25, før
 skjemarunden var importert; `kommune-mastere/kjoring-testkopi/lokale-regler-r2/`), bare avvikskallet: tørrkjøring og skriving 2 665 poster,
@@ -518,6 +520,66 @@ ikke importert. Kontrollkjøringen: 1 804 uendrede, 0 nye, 0 oppdaterte, 0 histo
 egenbetaling, 500 lokal forskrift, 370 egne vilkår, 2 annet; ingen med «målt sikker etter») og 2 074 historiske. Kopien er slettet etter
 omtrent en halvtime.
 
+### 6.6 Runde 5: mønstrene rettet, forsiktig kobling og ny måling (2027-01-02)
+
+[Ny, lokale regler runde 5 2027-01-02] Runde 4 ble ikke flettet slik den var: koblingen ble dårligere enn i runde 3, og noe skyldtes mønstre
+runden selv innførte. Kildekontrollen (§6.5) er beholdt. I runde 5 er feilene fra målingen av runde 4 rettet som hele mønstre, der tittelen og
+innholdsprøven avgjør, og en «forsiktig kobling» tar ut poster der mønsteret er usikkert og juristagentene i runde 4 var uenige eller usikre.
+Rettingene etter målingen av runde 4 (plan, bygg og matrikkel; servering og salg i alkoholforskrifter; feieforskrift med gebyrkapittel) er med.
+
+**Typespørsmålet** (`presisjon/typesporsmal-r5.json`). To nye juristagenter avgjorde hver for seg ut fra opplæringslova § 4-5, eigedomsskattelova
+§§ 8 A-3, 10, 20 og 29 og forvaltningsloven § 2 (korpuset) og åpne kilder, aldri lovdata.no. Begge var enige: kommunens vedtekter for SFO er
+forskriften § 4-5 sjette ledd krever («Kommunen gir forskrift om skolefritidsordninga»), også eldre vedtekter etter 1998-loven § 13-7 (Prop. 57 L
+(2022–2023) kap. 38), så `lokal_forskrift` (en privat SFO gir egne vilkår). Eiendomsskattevedtekter (nemnder og saksgang) er ikke forskrift etter
+forvaltningsloven § 2 første ledd bokstav c, så `egne_vilkar` på `eskatt-klage`; begge mener § 10 ikke er treffende hjemmel for vedtektene.
+Om en eiendomsskatteregel med «forskrift» i tittelen er forskrift, var de uenige, så de postene kobles ikke.
+
+| Mønster | Poster | Avvik | Retting |
+|---|---|---|---|
+| R01 eiendomsskattevedtekter | 37 | 37 | `egne_vilkar` (typespørsmålet), ikke `lokal_forskrift` som i runde 4 |
+| R02 kommunens SFO-vedtekter | 33 | 33 | `lokal_forskrift` (typespørsmålet), ikke `egne_vilkar` |
+| R03 samleregulativ for vann, avløp og slam | 4 | 4 | Både `va-tilknytning` og `avl-slam`; tittelen avgjør når den nevner flere tjenester enn hjemmelen treffer |
+| F01 gebyrregulativ uten satser (ingen kronebeløp, under 300 ord) | 14 | – | Ikke koblet |
+| F02 gjelder først fra 2027 | 10 | – | Ikke koblet (ikke i kraft på kontrolldatoen) |
+| F03 gebyrside med under 30 ord | 5 | – | Ikke koblet |
+| F04 samleregulativ som også gjelder kulturskole eller barnehage (ingen master med lokal pris) | 4 | – | Ikke koblet; uklarhet |
+| F05 «forskrift for vann og avløp» uten mer i tittelen | 3 | – | Ikke koblet (ren gebyrforskrift eller regulering, avgjøres ikke av tittelen) |
+| F06 eiendomsskatt med «forskrift» i tittelen | 2 | – | Ikke koblet (agentene uenige) |
+| F07 «feieforskrift» uten mer i tittelen | 1 | – | Ikke koblet |
+| F08 oversettelse | 1 | – | Ikke koblet |
+| F09 alkoholpolitisk plan fra forrige bevillingsperiode | 1 | – | Ikke koblet |
+
+I alt er 117 poster endret mot fila etter rettingene i runde 4, og 41 er tatt ut av koblingen (ikke slettet). Etter runde 5: 1 269 poster
+koblet, 1 745 avvik (885 egenbetaling, 488 lokal forskrift, 370 egne vilkår, 2 annet), 309 kommuner.
+
+«Sikker» følger nå den siste målingen: en post er kandidat (`sikker_kandidat`) når den er i kriteriet som ble målt sikkert i runde 2 (lokal
+forskrift med Lovdata-id fra kommunens egen lenke), og den står som sikker bare når delmengden holder terskelen i den siste målingen
+(`lag_avvik.py`, `MALING_R5`).
+
+**Målingen** (`presisjon/lag_utvalg_lokale_r5.py`, `utvalg-lokale-r5.json`, `mal_lokale_r5.py`, `maling-lokale-r5.json`, svarene i
+`svar-lokale-r5-*.json`). Nye frø ble skrevet inn og pushet før trekningen (e838fff2): alle koblede (frø 20270121, 60 av 980) og kandidatene for
+sikker (frø 20270122, 60 av 110). Postene i gjennomgangen av runde 4 og i målingene av runde 3 og 4 var tatt ut. Fire nye juristagenter som ikke
+så rettingene eller tidligere målinger, mot kommunens egen side eller den lagrede teksten, aldri lovdata.no, referansedato 2026-12-26. Riktig
+når begge sier riktig; usikker teller som feil; Wilson regnet eksakt.
+
+| Delmengde | Reell regel | Kobling | Begge | Wilson 95 % | Terskel |
+|---|---|---|---|---|---|
+| Sikre (kandidatene) | 58/60 | 59/60 | **57/60 = 0,95** | 0,86–0,98 | holder |
+| Alle koblede | 51/60 | 45/60 | **43/60 = 0,72** | 0,59–0,81 | holder ikke |
+
+De 254 kandidatene står derfor som sikre (383 avvik, 148 kommuner; 91 gebyrforskrifter som lokal pris og 163 lokale forskrifter og regler).
+Alle de andre står som «mulig lokal regel». Agentene var enige på alle kortene blant de sikre og på 59 av 60 i helheten.
+
+Ikke riktig blant de sikre (3): to lenker på kommunens side som peker til en annen kommunes forskrift (Stad: en malside som nevner «Engeviken
+kommune»; Lærdal: Aurlands minstearealforskrift under overskriften Aurland) og en fartsforskrift for sjøen koblet til tillatelse til tiltak i sjø.
+Ikke riktig i helheten (17): samleregulativ der kilden også har satser for en tjeneste som ikke er koblet (utslipp, slam, seksjonering, deling, VA
+og feiing; 8), vedtekter for to private stiftelsesbarnehager, et budsjettdokument, et forslag til forskrift, en gebyrforskrift som trer i kraft i
+2027, utløpte takseringsretningslinjer fra 2007, et statlig dokument, et ordensreglement etter den gamle opplæringsloven og SFO-vedtekter der
+agentene var usikre på typen fordi dokumentet ikke kaller seg forskrift. Ingenting er rettet etter målingen. Hjemmelen er ikke sikker; agentene
+påpeker at VA-forskrifter gitt etter 1. januar 2026 har hjemmel i ny vass- og avløpsanleggslov § 4, ikke § 3.
+
+**Kjøringen i testkopien**: TESTKOPI5
+
 ## 7. Presisjonen
 
 To juristagenter per utvalg, uten tilgang til juristrundens filer. Riktig = begge sier riktig; usikker teller som feil. Utvalgene og
@@ -677,6 +739,11 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
   [LØST, jordlova-runden 2026-12-26] Tildelingen står nå i hjemmelen for alle tre (§7). Åpent: hjemmelen for vernskog er fortsatt usikker,
   fordi de regionale vernskogforskriftene ikke er i korpuset. K1 kalte deling et grensetilfelle mellom plikt og kompetanse, men begge sa at
   plikt er riktig. Myndighetskilden for skadefelling er ikke vurdert på nytt, fordi den ikke er `delegert_statlig`.
+- [Ny, lokale regler runde 5 2027-01-02] De sikre holder terskelen igjen (57/60, §6.6); helheten holder ikke (43/60). Åpne spørsmål: SFO-vedtekter
+  som ikke kaller seg forskrift (typespørsmålet sier lokal forskrift, men måleagentene var usikre), samleregulativ med satser for flere tjenester
+  enn tittelen nevner, kulturskole og foreldrebetaling i barnehage uten master med lokal pris, vedtekter for private stiftelsesbarnehager som
+  kildekontrollen ikke fanger, lenker på kommunens side til en annen kommunes forskrift, hjemmelen for VA-forskrifter etter ny vass- og
+  avløpsanleggslov (§ 4), og om masteren for eiendomsskatteklage skal ha hjemmel i § 8 A-3 og § 20 i stedet for § 10.
 - [Ny, lokale regler runde 4 2027-01-01] Kildekontrollen tok 631 poster ut av koblingen (§6.5); de er ikke slettet og blir historiske ved
   importen. Verken de sikre (46/60) eller helheten (36/60) holder terskelen, så ingen post står som sikker. Åpne spørsmål: om SFO-vedtekter er
   forskrift (opplæringslova § 4-5; agentene uenige), om eiendomsskattevedtekter er forskrift (agentene uenige; skriptet gir lokal forskrift),
