@@ -172,6 +172,12 @@ kontroll):
 7. [Ny, lokale regler runde 3 2026-12-25] `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` etter fletting (tørrkjøring,
    `skriv=true`, kontroll), så eksporten. Ventet som i testkopien (§6.4): 270 nye, 1 034 oppdaterte, 792 uendrede, 239 historiske; kontroll
    2 096 uendrede. Tallene kan avvike hvis basen har endret seg.
+8. [Ny, lokale regler runde 4 2027-01-01] `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` etter fletting (tørrkjøring,
+   `skriv=true`, kontroll), så eksporten. Ventet som i testkopien (§6.5): 406 nye, 451 oppdaterte, 947 uendrede, 699 historiske; kontroll
+   1 804 uendrede. `kommune-mastere.json` er endret bare i uklarhetslista, så
+   mastere- og instanskallet trengs ikke.
+9. [Ny, lokale regler runde 5 2027-01-02] Samme kall med fila fra runde 5 i stedet for punkt 8 (§6.6): tørrkjøring, `skriv=true`, kontroll,
+   så eksporten. Ventet som i testkopien (§6.6): 392 nye, 442 oppdaterte, 911 uendrede, 744 historiske; kontroll 1 745 uendrede.
 
 [Ny, lokale regler runde 2 2026-12-25] Kjøringen mot en fersk testkopi (`regelide_test`, pg_dump av den delte basen 2026-12-25, før
 skjemarunden var importert; `kommune-mastere/kjoring-testkopi/lokale-regler-r2/`), bare avvikskallet: tørrkjøring og skriving 2 665 poster,
@@ -431,6 +437,155 @@ importert. Kontrollkjøringen: 2 096 uendrede, 0 nye, 0 oppdaterte, 0 historiske
 egenbetaling, 659 egne vilkår, 516 lokal forskrift, 2 annet; 309 med merknaden «målt sikker») og 1 376 historiske. Kopien er slettet etter
 omtrent ti minutter. `kommune-mastere.json` er endret bare i uklarhetslista, så mastere- og instanskallet er ikke kjørt.
 
+### 6.5 Runde 4: kildekontroll og ny måling (2026-12-26, målt 2027-01-01)
+
+[Ny, lokale regler runde 4 2027-01-01] Runde 3 lot helheten stå under terskelen (42/60), mest fordi kilden ikke var en regel. I runde 4 er
+et nytt bredt utvalg lest (150 poster, frø 20261260, `presisjon/gjennomgang-lokale-r4.json` med svarene), og kommunenes egne sider for alle
+koblede poster er hentet på nytt (2 292 adresser, robots.txt og crawl-delay fulgt, aldri lovdata.no). Fra de nedlastede sidene er bare
+metadata trukket ut (status, filtype, antall ord og paragrafer, kronebeløp, høring, plassholdere, år, Lovdata-id-er i lenkene); det ligger i
+`avvik/innholdsprove-r4.json`, uten tekst. Ingen side inneholdt instrukser. `lag_avvik.py` har fått en kildekontroll (`kildekontroll`) som
+tar en post ut av koblingen når kilden ikke er en regel. Posten slettes ikke; den står i oversikten med grunnen, og avvikene fra den blir
+historiske ved importen. Den kjører mot innholdsprøven, så skriptet gir samme fil hver gang (året i kontrollen er kontrollåret 2026, ikke dagens).
+
+**Typespørsmålet.** To juristagenter avgjorde hver for seg ut fra forurensningsloven §§ 26, 30 og 34 om en tømme- eller renovasjonsforskrift
+med gebyrkapittel er lokal forskrift eller lokal pris (`presisjon/typesporsmal-r4.json`). Begge: en forskrift som regulerer tjenesten og også
+har gebyrregler, er `lokal_forskrift`; bare en ren gebyrforskrift etter § 34 er `egenbetaling`. Med bare tittelen avgjør hovedleddet
+(«forskrift om tømming … og gebyr» er lokal forskrift). Avgjørelsen gjelder fordi begge var enige.
+
+| Mønster | Poster | Avvik | Retting |
+|---|---|---|---|
+| K01 lenkeside eller side uten selve regelen (html uten Lovdata-id, under 3 paragrafer, færre enn 2 kronebeløp for gebyr og under 500 ord ellers) | 361 | 396 | Ikke koblet |
+| K02 utløpt gebyrregulativ (år i tittel eller filnavn før 2026) | 77 | 92 | Ikke koblet |
+| K03 vedtekter for en privat barnehage (AS, SA, BA, stiftelse i kildens tekst) | 43 | 43 | Ikke koblet |
+| K04 kilden kan ikke leses (skannet PDF, under 50 ord) | 32 | 32 | Ikke koblet |
+| K05 høringsside eller sak | 29 | 31 | Ikke koblet |
+| K06 retningslinjer for taksering i eiendomsskatt | 24 | 24 | Ikke koblet (ingen master) |
+| K07 kilden svarte ikke ved kontrollen | 23 | 29 | Ikke koblet |
+| K08 hjemlet i opplæringslova 1998, ikke forskrift og ikke nyere enn 2024 | 15 | 15 | Ikke koblet |
+| K09 avsnitt av et regulativ (tittelen starter med «§») | 6 | 6 | Ikke koblet |
+| K10 lenketekst i en setning på en tjenesteside | 6 | 6 | Ikke koblet |
+| K11 utkast (plassholdere) | 6 | 6 | Ikke koblet |
+| K12 arkiv | 5 | 8 | Ikke koblet |
+| K13 endringsforskrift | 2 | 3 | Ikke koblet |
+| K14 fastsatt av staten | 2 | 2 | Ikke koblet |
+| M28 gebyr for oppmåling og matrikkel | 79 | 273 | Alle fire matrikkelmasterne (matrikkellova § 32) |
+| M29 eiendomsskattevedtekter | 37 | 37 | `lokal_forskrift` for klage (eigedomsskattelova § 10) |
+| M30 renovasjon og slam i samme tittel | 6 | 6 | Begge masterne |
+| M31 samleregulativ plan og bygg | 6 | 6 | Alle tjenestene tittelen nevner |
+| M32 tømme- og renovasjonsforskrift med gebyrkapittel | 5 | 5 | `lokal_forskrift` (typespørsmålet) |
+| M33 skoleregler som tjenestebeskrivelse | 3 | 3 | `lokal_forskrift` for bortvising |
+| M34 samlegebyr for kommunale avgifter | 2 | 2 | Bare masterne kilden nevner |
+
+To poster er endret av andre grunner. I alt er 771 poster endret mot runde 3, og 631 av dem er tatt ut av koblingen (1 928 koblede før). Etter runde 4: 1 297 poster
+koblet, 1 682 avvik, 309 kommuner.
+
+**Målingen** (`presisjon/lag_utvalg_lokale_r4.py`, `utvalg-lokale-r4.json`, `mal_lokale_r4.py`, `maling-lokale-r4.json`, svarene i
+`svar-lokale-r4-*.json`). Frøene ble skrevet inn før trekningen: alle koblede (frø 20261262, 60 av 1 113) og de sikre (frø 20261261, 60 av
+181); postene i gjennomgangen og i utvalgene fra runde 3 var tatt ut. To nye juristagenter per delmengde, som ikke så rettingene eller tidligere
+målinger, mot kommunens egen side eller den lagrede teksten, aldri lovdata.no, med referansedatoen 2026-12-26. Riktig når begge sier riktig om
+reell regel og kobling med avvikstype; usikker teller som feil; Wilson regnet eksakt.
+
+| Delmengde | Reell regel | Kobling | Begge | Wilson 95 % | Terskel |
+|---|---|---|---|---|---|
+| Sikre (fra runde 3) | 57/60 | 48/60 | **46/60 = 0,77** | 0,65–0,86 | holder ikke |
+| Alle koblede | 55/60 | 39/60 | **36/60 = 0,60** | 0,47–0,71 | holder ikke |
+
+Kildekontrollen virket på det den skulle: reell regel gikk fra 45/60 til 55/60 i helheten. Men koblingen ble ikke bedre, og de sikre holdt
+ikke lenger. Derfor står ingen post lenger som sikker (`lag_avvik.py` leser `maling-lokale-r4.json`, `maling_r4` i oversikten). Agentene var
+uenige på 7 kort i helheten (J1 43/60, J2 36/60) og 4 blant de sikre (J1 50/60, J2 46/60). Ikke riktig i helheten (24): samleregulativ som
+mangler en master (plan, seksjonering, VA-tilknytning, alkoholsalg, kulturskole; 9), SFO-vedtekter som `egne_vilkar` der agentene mener forskrift
+(4, to av dem hos begge), eiendomsskattevedtekter som `lokal_forskrift` (4, bare én agent), en ren VA-gebyrforskrift som lokal forskrift og en
+feieforskrift med gebyrdel som lokal pris (2), tomme eller uklare sider (3), en polsk oversettelse av barnehagevedtektene og en
+alkoholpolitisk plan fra 2021. Blant de sikre (14): gebyrforskrifter etter plan- og bygningsloven, eierseksjonsloven og matrikkellova koblet
+bare til matrikkelmasterne (4), alkoholforskrifter som også fastsetter åpningstider for serveringssteder uten serveringsbevillingen (2), rene
+gebyrforskrifter for VA og feiing som lokal forskrift (2), en utløpt og en ennå ikke ikraftsatt forskrift (2), en Lovdata-id som hører til en
+annen forskrift enn lenketeksten, og manglende master for slam, utslipp og vald (3). Hjemmelen er ikke målt sikker.
+
+**Rettet etter målingen (teller ikke i resultatet, ikke målt).** Fire mønstre fra feilene over er rettet i `lag_avvik.py` og merket «etter
+målingen av runde 4»: gebyr «etter plan- og bygningsloven» og «plan, byggesak og …» gjelder både byggesak og private planforslag, og tittelen
+avgjør mellom tjenestene etter plan- og bygningsloven, matrikkellova og eierseksjonsloven også når hjemmelen treffer færre («geodata» er
+matrikkel); en alkoholforskrift som også fastsetter åpningstider for serveringssteder går også til serveringsbevillingen; «salg av
+alkoholholdig drikke …, samt … skjenketider» går til salg; en forskrift om feiing og tilsyn med et gebyrkapittel er lokal forskrift (samme
+avgjørelse som typespørsmålet). 66 poster er endret (42 med flere mastere for plan, bygg, matrikkel og seksjonering, 13 nye koblinger av
+gebyrregulativ etter plan- og bygningsloven og for geodata, 6 med serveringsbevilling, 1 med alkoholsalg, 4 feieforskrifter til lokal
+forskrift), og 5 har bare fått masterne i ny rekkefølge. Etter det: 1 310 poster koblet, 1 804 avvik, 309 kommuner, ingen sikre. Ikke rettet,
+fordi tittelen ikke avgjør: SFO- og eiendomsskattevedtekter, «forskrift for vann og avløp» og «feieforskrift» uten mer i tittelen, og
+forskrifter med bare Lovdata-id (§9).
+
+**Kjøringen i testkopien** (`regelide_test`, pg_dump av den delte basen 2027-01-01 med 2 096 gjeldende og 1 376 historiske avvik fra
+kilden, API på 5397 uten KI; `kommune-mastere/kjoring-testkopi/lokale-regler-r4/`), bare avvikskallet, med fila etter rettingene etter
+målingen: `POST /api/kommunetjenester/avvik?fil=lokale-regler.json` som tørrkjøring og med `skriv=true` ga likt: 1 804 poster, 406 nye, 451
+oppdaterte (ny merknad, type eller master, og ett historisk gjenopprettet), 947 uendrede, 699 historiske og 277 nye instanser, ingen hull og 0
+ikke importert. Kontrollkjøringen: 1 804 uendrede, 0 nye, 0 oppdaterte, 0 historiske. I basen etterpå: 1 804 gjeldende avvik fra kilden (932
+egenbetaling, 500 lokal forskrift, 370 egne vilkår, 2 annet; ingen med «målt sikker etter») og 2 074 historiske. Kopien er slettet etter
+omtrent en halvtime.
+
+### 6.6 Runde 5: mønstrene rettet, forsiktig kobling og ny måling (2027-01-02)
+
+[Ny, lokale regler runde 5 2027-01-02] Runde 4 ble ikke flettet slik den var: koblingen ble dårligere enn i runde 3, og noe skyldtes mønstre
+runden selv innførte. Kildekontrollen (§6.5) er beholdt. I runde 5 er feilene fra målingen av runde 4 rettet som hele mønstre, der tittelen og
+innholdsprøven avgjør, og en «forsiktig kobling» tar ut poster der mønsteret er usikkert og juristagentene i runde 4 var uenige eller usikre.
+Rettingene etter målingen av runde 4 (plan, bygg og matrikkel; servering og salg i alkoholforskrifter; feieforskrift med gebyrkapittel) er med.
+
+**Typespørsmålet** (`presisjon/typesporsmal-r5.json`). To nye juristagenter avgjorde hver for seg ut fra opplæringslova § 4-5, eigedomsskattelova
+§§ 8 A-3, 10, 20 og 29 og forvaltningsloven § 2 (korpuset) og åpne kilder, aldri lovdata.no. Begge var enige: kommunens vedtekter for SFO er
+forskriften § 4-5 sjette ledd krever («Kommunen gir forskrift om skolefritidsordninga»), også eldre vedtekter etter 1998-loven § 13-7 (Prop. 57 L
+(2022–2023) kap. 38), så `lokal_forskrift` (en privat SFO gir egne vilkår). Eiendomsskattevedtekter (nemnder og saksgang) er ikke forskrift etter
+forvaltningsloven § 2 første ledd bokstav c, så `egne_vilkar` på `eskatt-klage`; begge mener § 10 ikke er treffende hjemmel for vedtektene.
+Om en eiendomsskatteregel med «forskrift» i tittelen er forskrift, var de uenige, så de postene kobles ikke.
+
+| Mønster | Poster | Avvik | Retting |
+|---|---|---|---|
+| R01 eiendomsskattevedtekter | 37 | 37 | `egne_vilkar` (typespørsmålet), ikke `lokal_forskrift` som i runde 4 |
+| R02 kommunens SFO-vedtekter | 33 | 33 | `lokal_forskrift` (typespørsmålet), ikke `egne_vilkar` |
+| R03 samleregulativ for vann, avløp og slam | 4 | 4 | Både `va-tilknytning` og `avl-slam`; tittelen avgjør når den nevner flere tjenester enn hjemmelen treffer |
+| F01 gebyrregulativ uten satser (ingen kronebeløp, under 300 ord) | 14 | – | Ikke koblet |
+| F02 gjelder først fra 2027 | 10 | – | Ikke koblet (ikke i kraft på kontrolldatoen) |
+| F03 gebyrside med under 30 ord | 5 | – | Ikke koblet |
+| F04 samleregulativ som også gjelder kulturskole eller barnehage (ingen master med lokal pris) | 4 | – | Ikke koblet; uklarhet |
+| F05 «forskrift for vann og avløp» uten mer i tittelen | 3 | – | Ikke koblet (ren gebyrforskrift eller regulering, avgjøres ikke av tittelen) |
+| F06 eiendomsskatt med «forskrift» i tittelen | 2 | – | Ikke koblet (agentene uenige) |
+| F07 «feieforskrift» uten mer i tittelen | 1 | – | Ikke koblet |
+| F08 oversettelse | 1 | – | Ikke koblet |
+| F09 alkoholpolitisk plan fra forrige bevillingsperiode | 1 | – | Ikke koblet |
+
+I alt er 117 poster endret mot fila etter rettingene i runde 4, og 41 er tatt ut av koblingen (ikke slettet). Etter runde 5: 1 269 poster
+koblet, 1 745 avvik (885 egenbetaling, 488 lokal forskrift, 370 egne vilkår, 2 annet), 309 kommuner.
+
+«Sikker» følger nå den siste målingen: en post er kandidat (`sikker_kandidat`) når den er i kriteriet som ble målt sikkert i runde 2 (lokal
+forskrift med Lovdata-id fra kommunens egen lenke), og den står som sikker bare når delmengden holder terskelen i den siste målingen
+(`lag_avvik.py`, `MALING_R5`).
+
+**Målingen** (`presisjon/lag_utvalg_lokale_r5.py`, `utvalg-lokale-r5.json`, `mal_lokale_r5.py`, `maling-lokale-r5.json`, svarene i
+`svar-lokale-r5-*.json`). Nye frø ble skrevet inn og pushet før trekningen (e838fff2; etter rebase c648ccf5): alle koblede (frø 20270121, 60 av 980) og kandidatene for
+sikker (frø 20270122, 60 av 110). Postene i gjennomgangen av runde 4 og i målingene av runde 3 og 4 var tatt ut. Fire nye juristagenter som ikke
+så rettingene eller tidligere målinger, mot kommunens egen side eller den lagrede teksten, aldri lovdata.no, referansedato 2026-12-26. Riktig
+når begge sier riktig; usikker teller som feil; Wilson regnet eksakt.
+
+| Delmengde | Reell regel | Kobling | Begge | Wilson 95 % | Terskel |
+|---|---|---|---|---|---|
+| Sikre (kandidatene) | 58/60 | 59/60 | **57/60 = 0,95** | 0,86–0,98 | holder |
+| Alle koblede | 51/60 | 45/60 | **43/60 = 0,72** | 0,59–0,81 | holder ikke |
+
+De 254 kandidatene står derfor som sikre (383 avvik, 148 kommuner; 91 gebyrforskrifter som lokal pris og 163 lokale forskrifter og regler).
+Alle de andre står som «mulig lokal regel». Agentene var enige på alle kortene blant de sikre og på 59 av 60 i helheten.
+
+Ikke riktig blant de sikre (3): to lenker på kommunens side som peker til en annen kommunes forskrift (Stad: en malside som nevner «Engeviken
+kommune»; Lærdal: Aurlands minstearealforskrift under overskriften Aurland) og en fartsforskrift for sjøen koblet til tillatelse til tiltak i sjø.
+Ikke riktig i helheten (17): samleregulativ der kilden også har satser for en tjeneste som ikke er koblet (utslipp, slam, seksjonering, deling, VA
+og feiing; 8), vedtekter for to private stiftelsesbarnehager, et budsjettdokument, et forslag til forskrift, en gebyrforskrift som trer i kraft i
+2027, utløpte takseringsretningslinjer fra 2007, et statlig dokument, et ordensreglement etter den gamle opplæringsloven og SFO-vedtekter der
+agentene var usikre på typen fordi dokumentet ikke kaller seg forskrift. Ingenting er rettet etter målingen. Hjemmelen er ikke sikker; agentene
+påpeker at VA-forskrifter gitt etter 1. januar 2026 har hjemmel i ny vass- og avløpsanleggslov § 4, ikke § 3.
+
+**Kjøringen i testkopien** (`regelide_test`, pg_dump av den delte basen 2027-01-02 med 2 096 gjeldende og 1 376 historiske avvik fra
+kilden, API på 5397 uten KI; `kommune-mastere/kjoring-testkopi/lokale-regler-r5/`), bare avvikskallet med fila fra runde 5:
+`POST /api/kommunetjenester/avvik?fil=lokale-regler.json` som tørrkjøring og med `skriv=true` ga likt: 1 745 poster, 392 nye, 442
+oppdaterte, 911 uendrede, 744 historiske og 273 nye instanser, ingen hull og 0 ikke importert. Kontrollkjøringen: 1 745 uendrede, 0 nye, 0
+oppdaterte, 0 historiske. I basen etterpå: 1 745 gjeldende avvik fra kilden (885 egenbetaling, 488 lokal forskrift, 370 egne vilkår, 2 annet;
+383 med «målt sikker etter») og 2 119 historiske. Kopien ble laget først da en annen agents kopi var borte (ventet i 20 minutter), og ble slettet
+etter omtrent ti minutter. `kommune-mastere.json` er endret bare i uklarhetslista, så mastere- og instanskallet trengs ikke.
+
 ## 7. Presisjonen
 
 To juristagenter per utvalg, uten tilgang til juristrundens filer. Riktig = begge sier riktig; usikker teller som feil. Utvalgene og
@@ -590,6 +745,18 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
   [LØST, jordlova-runden 2026-12-26] Tildelingen står nå i hjemmelen for alle tre (§7). Åpent: hjemmelen for vernskog er fortsatt usikker,
   fordi de regionale vernskogforskriftene ikke er i korpuset. K1 kalte deling et grensetilfelle mellom plikt og kompetanse, men begge sa at
   plikt er riktig. Myndighetskilden for skadefelling er ikke vurdert på nytt, fordi den ikke er `delegert_statlig`.
+- [Ny, lokale regler runde 5 2027-01-02] De sikre holder terskelen igjen (57/60, §6.6); helheten holder ikke (43/60). Åpne spørsmål: SFO-vedtekter
+  som ikke kaller seg forskrift (typespørsmålet sier lokal forskrift, men måleagentene var usikre), samleregulativ med satser for flere tjenester
+  enn tittelen nevner, kulturskole og foreldrebetaling i barnehage uten master med lokal pris, vedtekter for private stiftelsesbarnehager som
+  kildekontrollen ikke fanger, lenker på kommunens side til en annen kommunes forskrift, hjemmelen for VA-forskrifter etter ny vass- og
+  avløpsanleggslov (§ 4), og om masteren for eiendomsskatteklage skal ha hjemmel i § 8 A-3 og § 20 i stedet for § 10.
+- [Ny, lokale regler runde 4 2027-01-01] Kildekontrollen tok 631 poster ut av koblingen (§6.5); de er ikke slettet og blir historiske ved
+  importen. Verken de sikre (46/60) eller helheten (36/60) holder terskelen, så ingen post står som sikker. Åpne spørsmål: om SFO-vedtekter er
+  forskrift (opplæringslova § 4-5; agentene uenige), om eiendomsskattevedtekter er forskrift (agentene uenige; skriptet gir lokal forskrift),
+  om en «forskrift for vann og avløp» eller «feieforskrift» uten mer i tittelen er en ren gebyrforskrift, VA-regulativ med både tilknytning,
+  årsgebyr og slam, lenkesider som bare lenker til én PDF (lenken følges ikke, så siden står uten selve regelen), datofeltet som noen steder er
+  lovens dato, feil kommune der to kommuner har felles kontor (Lærdal og Årdal), og gebyrregulativ for 2027 som ikke er utløpt, men ikke
+  gjaldt på kontrolldatoen. Rettingene etter målingen (§6.5) er ikke målt.
 - [Ny, lokale regler runde 3 2026-12-25] Feilkoblingene fra nivårunde 2 er rettet (§6.4). Helheten holder ikke terskelen (0,70). Gjenstår:
   sider uten selve regelen, høringsutkast, utløpte versjoner, vedtekter for private barnehager, om en tømme- eller renovasjonsforskrift med
   gebyrkapittel er lokal forskrift eller lokal pris (agentene er uenige), og VA-gebyrsider uten tilknytningsgebyr. Uten master eller lokal pris:

@@ -437,16 +437,22 @@
     document.querySelector('#maling-tabell tbody').innerHTML = M.map(function (r) {
       return '<tr><td>' + r[0] + '</td><td>' + maling(r[1]) + '</td><td>' + r[1].riktige + ' av ' + r[1].n + '</td><td>' +
         pill(r[1].over_terskel ? 'success' : 'warning', r[1].over_terskel ? 'Sikker' : 'Usikker') + '</td></tr>';
-    }).join('') + (d.lokale_regler.maling_r3 ? [
+    }).join('') + [
         // [Ny, lokale regler runde 3 2026-12-25] Målt etter rettingen av koblingsreglene; begge delmengdene var skrevet inn før trekningen.
-        ['Lokale regler målt sikre, ny måling etter rettingen av koblingen (runde 3)', 'sikre'],
-        ['Alle lokale regler koblet til en tjeneste, etter rettingen av koblingen (runde 3)', 'alle']
-      ].filter(function (r) { return d.lokale_regler.maling_r3.kriterier[r[1]]; }).map(function (r) {
-        var k = d.lokale_regler.maling_r3.kriterier[r[1]], m = k.a_og_b;
+        // [ENDRET, lokale regler runde 4 2027-01-01] Også målingen etter kildekontrollen (runde 4), øverst.
+        // [Ny, lokale regler runde 5 2027-01-02] Målingen etter forsiktig kobling, øverst.
+        ['Lokale forskrifter med Lovdata-id fra kommunens egen lenke, ny måling etter forsiktig kobling (runde 5)', 'sikre', 'maling_r5'],
+        ['Alle lokale regler koblet til en tjeneste, etter forsiktig kobling (runde 5)', 'alle', 'maling_r5'],
+        ['Lokale regler som sto som sikre, ny måling etter kildekontrollen (runde 4)', 'sikre', 'maling_r4'],
+        ['Alle lokale regler koblet til en tjeneste, etter kildekontrollen (runde 4)', 'alle', 'maling_r4'],
+        ['Lokale regler målt sikre, ny måling etter rettingen av koblingen (runde 3)', 'sikre', 'maling_r3'],
+        ['Alle lokale regler koblet til en tjeneste, etter rettingen av koblingen (runde 3)', 'alle', 'maling_r3']
+      ].filter(function (r) { return d.lokale_regler[r[2]] && d.lokale_regler[r[2]].kriterier[r[1]]; }).map(function (r) {
+        var k = d.lokale_regler[r[2]].kriterier[r[1]], m = k.a_og_b;
         return '<tr><td>' + r[0] + '<span class="meta">Mål: reell regel og koblingen med avvikstype. ' + k.n + ' av ' + k.populasjon + ' regler, frø ' + k.fro +
           ', to juristagenter som ikke så rettingen, mot kommunens egen side</span></td><td>' + maling(m) + '</td><td>' + m.riktige + ' av ' + m.n + '</td><td>' +
           (m.over_terskel ? pill('success', 'Sikker') : pill('stiplet', 'Mulig lokal regel', 'Under terskelen')) + '</td></tr>';
-      }).join('') : '') + (lm ? [
+      }).join('') + (lm ? [
         ['Lokale forskrifter med Lovdata-id fra kommunens egen lenke, ny måling etter rettingen', 'lovdata_id_uavhengig', 'a_og_b', 'reell regel og koblingen'],
         ['Lokale forskrifter med Lovdata-id, første måling (før rettingen av koblingen)', 'lovdata_id', 'a_og_b', 'reell regel og koblingen'],
         ['Lokale regler med hjemmel lest fra dokumentet', 'hjemmel_lest', 'a_og_b', 'reell regel og koblingen'],
