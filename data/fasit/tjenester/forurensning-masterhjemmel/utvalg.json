@@ -1,0 +1,249 @@
+{
+ "fro": "20270102:forurensning-masterhjemmel",
+ "populasjon": {
+  "mastere": 6,
+  "vurdert": 6
+ },
+ "kort": [
+  {
+   "id": "fh01",
+   "gruppe": "kommunene",
+   "tjeneste": "Utslippstillatelse for mindre avløpsanlegg",
+   "pliktart": "plikt",
+   "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+   "resultat": "Utslippstillatelse.",
+   "malgruppe": [
+    "Eiere i spredt bebyggelse"
+   ],
+   "hjemmel_i_dag": "forurensningsloven § 11; forurensningsforskriften kap. 12; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5",
+   "forskriften": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+   "foreslatte_paragrafer": [
+    {
+     "bestemmelse": "§ 12-2",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§12-2",
+     "overskrift": "Forurensningsmyndighet",
+     "tekst": "1 Kommunen er forurensningsmyndighet etter dette kapitlet og fører tilsyn med at bestemmelsene og vedtak fattet i medhold av dette kapitlet følges."
+    },
+    {
+     "bestemmelse": "§ 12-3",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§12-3",
+     "overskrift": "Krav om tillatelse",
+     "tekst": "1 Ingen kan sette i verk nye utslipp eller øke utslipp vesentlig uten at tillatelse er gitt i medhold av § 12-5.\n2 Utslipp etablert før 1. januar 2007, som ikke økes vesentlig, er tillatt i den grad dette følger av § 12-16."
+    },
+    {
+     "bestemmelse": "§ 12-5",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§12-5",
+     "overskrift": "Behandling av søknad",
+     "tekst": "1 Fullstendig søknad i overensstemmelse med krav i § 12-7 til § 12-13 skal avgjøres av kommunen innen seks uker. Dersom kommunen ikke har avgjort slik søknad innen fristens utløp, regnes tillatelse for gitt såfremt det ikke er grunn til å tro at noen part vil være misfornøyd med dette. Klagefristen begynner å løpe fra den dagen fristen utløper. Fullstendig søknad om tillatelse til utslipp med krav som fraviker § 12-7 til § 12-13 skal avgjøres uten ugrunnet opphold.\n2 Kommunen kan under behandling av søknaden fastsette krav som fraviker § 12-7 til § 12-13, herunder fastsette krav til utslippssted, -anordning og -dyp, eller nekte etablering av utslipp. Der søknad om utslipp er i samsvar med § 12-7 til § 12-13, kan kommunen kun varsle om utvidet saksbehandlingstid dersom fristen på seks uker ikke er utløpt, og dersom det foreligger særlige forhold som brukerkonflikter eller lignende. Når kommunen avgjør om det skal fastsettes andre krav, skal det legges vekt på de forurensningsmessige ulempene ved tiltaket sammenholdt med de fordeler og ulemper som tiltaket for øvrig vil medføre.\n3 Kommunen skal samordne behandling av søknad om utslippstillatelse etter dette kapittel med byggesaksbehandling etter plan- og bygningsloven.\n4 Er arbeidet ikke igangsatt senest tre år etter at tillatelse er gitt, eller innstilles arbeidet i lengre tid enn to år, faller retten til å etablere utslippet bort. Dersom utslippet fremdeles er aktuelt, må ny søknad sendes inn."
+    }
+   ]
+  },
+  {
+   "id": "fh02",
+   "gruppe": "statsforvalterne",
+   "tjeneste": "Melding om verksemd etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk, betong)",
+   "pliktart": "plikt",
+   "formal": "Sikre at verksemder som er regulerte med standardkrav i forskrift i staden for individuelt løyve, er kjende for forureiningsmyndigheita, slik at krava kan følgjast opp og forureininga blir avgrensa.",
+   "resultat": "Registrert melding.",
+   "malgruppe": [
+    "verksemder med meldeplikt etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk og grus, betong)"
+   ],
+   "hjemmel_i_dag": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30 og 33 (meldeplikt og statsforvalteren som myndighet; forskriften er ikke i korpuset), jf. forurensningsloven § 9 andre ledd (forskrift i stedet for tillatelse) og § 81. KLDs rundskriv T-3/12 pkt. 3.1 gir en oversikt over denne myndigheten, men oversikten er bare informasjon. Myndigheten følger av forskriften selv (T-3/12 pkt. 3 innledningsvis).",
+   "forskriften": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+   "foreslatte_paragrafer": [
+    {
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "overskrift": "Meldeplikt",
+     "tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    },
+    {
+     "bestemmelse": "§ 26-8",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8",
+     "overskrift": "Meldeplikt",
+     "tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    },
+    {
+     "bestemmelse": "§ 27-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+     "overskrift": "Meldeplikt for forbrenningsanlegg",
+     "tekst": "1 Et forbrenningsanlegg kan ikke starte opp før det har mottatt melding fra forurensningsmyndigheten om at det er registrert, jf. tredje ledd.\n2 Virksomheten skal i god tid før planlagt oppstart sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1. Det skal legges ved dokumentasjon som viser at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven.\n3 Forurensningsmyndigheten skal innen en måned etter mottak av fullstendig melding etter første ledd ta stilling til om forbrenningsanlegget kan registreres og starte opp, og informere virksomheten om dette. Forurensningsmyndigheten kan avslå etablering av et forbrenningsanlegg dersom særlige forhold tilsier det, f.eks. hensynet til lokal luftkvalitet.\n4 Forbrenningsanlegg etablert før 20. desember 2021 skal sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1 innen 1. oktober 2023 dersom forbrenningsanlegget har nominell tilført termisk effekt over 5 MW, og innen 1. oktober 2028 dersom forbrenningsanlegget har nominell tilført termisk effekt til og med 5 MW.\n5 Denne bestemmelsen gjelder ikke forbrenningsanlegg som omfattes av § 27-5 eller er en del av en virksomhet som omfattes av kapittel 36 vedlegg I."
+    },
+    {
+     "bestemmelse": "§ 28-7",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+     "overskrift": "Meldeplikt",
+     "tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    },
+    {
+     "bestemmelse": "§ 29-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+     "overskrift": "Meldeplikt",
+     "tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    },
+    {
+     "bestemmelse": "§ 30-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+     "overskrift": "Meldeplikt",
+     "tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante. Pukkverk som etableres nærmere enn 200 meter til nabo må legge en støyvurdering med meldingen.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    },
+    {
+     "bestemmelse": "§ 33-16",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16",
+     "overskrift": "Meldeplikt",
+     "tekst": "1 Den ansvarlige for en virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren i god tid før oppstart og nedlegging, og dersom det foretas endringer og utvidelser av driften.\n2 Den ansvarlige for eksisterende virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren innen ett år etter at dette kapittelet trer i kraft.\n3 Meldingen skal minst omfatte følgende opplysninger om virksomheten som er i drift, skal etableres, endres eller legges ned:\n1 virksomhetens størrelse og produksjonsforhold,\n2 driftstid,\n3 virksomhetens plassering,\n4 beskrivelse av resipienten og dens miljøtilstand\n5 beskrivelse av renseløsning\n6 planlagt avfallshåndtering,\n7 hvilke endringer som skal gjennomføres,\n8 hvilken miljømessig betydning endringen vil få, og\n9 andre opplysninger som kan være relevante for å dokumentere at forskriftens vilkår overholdes.\n4 Dokumentasjon på at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven, skal legges ved meldingen."
+    }
+   ]
+  },
+  {
+   "id": "fh03",
+   "gruppe": "kommunene",
+   "tjeneste": "Utslipp av oljeholdig avløpsvann og påslipp",
+   "pliktart": "plikt",
+   "formal": "Hindre forurensning fra verksteder, vaskehaller m.m.",
+   "resultat": "Tillatelse.",
+   "malgruppe": [
+    "Virksomheter"
+   ],
+   "hjemmel_i_dag": "forurensningsforskriften kap. 15 og § 15A-4; forskrift om kommunens myndighet § 1",
+   "forskriften": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+   "foreslatte_paragrafer": [
+    {
+     "bestemmelse": "§ 15-2",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15-2",
+     "overskrift": "Forurensningsmyndighet",
+     "tekst": "1 Kommunen er forurensningsmyndighet etter dette kapitlet og fører tilsyn med at bestemmelsene og vedtak fattet i medhold av dette kapitlet følges."
+    },
+    {
+     "bestemmelse": "§ 15-3",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15-3",
+     "overskrift": "Krav om tillatelse",
+     "tekst": "1 Ingen kan sette i verk nye utslipp eller øke utslipp vesentlig uten at tillatelse er gitt i medhold av § 15-5.\n2 Utslipp etablert før 1. januar 2007, som ikke økes vesentlig, er tillatt i den grad dette følger av § 15-10."
+    },
+    {
+     "bestemmelse": "§ 15-5",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15-5",
+     "overskrift": "Behandling av søknad",
+     "tekst": "1 Fullstendig søknad i overensstemmelse med krav i § 15-7 skal avgjøres av kommunen innen seks uker. Dersom kommunen ikke har avgjort slik søknad innen fristens utløp, regnes tillatelse for gitt såfremt det ikke er grunn til å tro at noen part vil være misfornøyd med dette. Klagefristen begynner å løpe fra den dagen fristen utløper. Fullstendig søknad om tillatelse til utslipp med krav som fraviker § 15-7 skal avgjøres uten ugrunnet opphold.\n2 Kommunen kan under behandling av søknaden fastsette krav som fraviker § 15-7, herunder fastsette krav til utslippssted, -anordning og -dyp, eller nekte etablering av utslipp. Der søknad om utslipp er i samsvar med § 15-7, kan kommunen kun varsle om utvidet saksbehandlingstid dersom fristen på seks uker ikke er utløpt, og dersom det foreligger særlige forhold som brukerkonflikter eller lignende. Når kommunen avgjør om det skal fastsettes andre krav, skal det legges vekt på de forurensningsmessige ulemper ved tiltaket sammenholdt med de fordeler og ulemper som tiltaket for øvrig vil medføre.\n3 Kommunen skal samordne behandling av søknad om utslippstillatelse etter dette kapitlet med byggesaksbehandling etter plan- og bygningsloven.\n4 Er arbeidet ikke igangsatt senest tre år etter at fullstendig søknad er sendt kommunen, eller innstilles arbeidet i lengre tid enn to år, faller retten til å etablere utslippet bort. Dersom utslippet fremdeles er aktuelt, må ny søknad sendes inn."
+    },
+    {
+     "bestemmelse": "§ 15A-2",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15A-2",
+     "overskrift": "Forurensningsmyndighet",
+     "tekst": "1 Kommunen er forurensningsmyndighet etter § 15A-4 og fører tilsyn med at bestemmelsen og vedtak fattet i medhold av denne bestemmelsen følges.\n2 Statsforvalteren er forurensningsmyndighet etter § 15A-5 og § 15A-6, og fører tilsyn med at disse bestemmelsene og vedtak fattet i medhold av disse bestemmelsene følges."
+    },
+    {
+     "bestemmelse": "§ 15A-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§15A-4",
+     "overskrift": "Påslipp til offentlig avløpsnett",
+     "tekst": "1 I tillegg til eventuelle krav fastsatt i utslippstillatelse av statlig forurensningsmyndighet kan kommunen i enkeltvedtak eller i forskrift ved påslipp av avløpsvann til offentlig avløpsnett fra virksomhet fastsette krav om:\n1 innhold i og mengde av avløpsvann eller i særlige tilfeller renseeffekt,\n2 fettavskiller, sandfang eller silanordning for avløpsvann med tilhørende vilkår,\n3 tilrettelegging for prøvetaking og mengdemåling av avløpsvann,\n4 varsling av unormale påslipp av avløpsvann, og\n5 utslippskontroll og rapportering av fastsatte krav til avløpsvann og avløpsgebyrer.\n2 Krav i medhold av første ledd kan kun fastsettes for å sikre at:\n1 avløpsanlegget kan overholde utslippskrav,\n2 avløpsanlegget og dertil hørende utstyr ikke skades,\n3 driften av avløpsanlegget med tilhørende slambehandling ikke vanskeliggjøres,\n4 avløpsslammet kan disponeres på en forsvarlig og miljømessig akseptabel måte, eller\n5 helsen til personalet som arbeider med avløpsnettet og på renseanlegget beskyttes.\n3 Med avløpsvann fra virksomhet menes alt avløpsvann fra bygninger og anlegg som benyttes i handel, industri, transport, herunder veger, og annen virksomhet unntatt avløpsvann fra husholdninger.\n4 Kommunen kan i forskrift fastsette søknadssystem med standardkrav for nye påslipp fra virksomhet eller påslipp fra virksomhet som økes vesentlig og gi nærmere bestemmelser om gjennomføringen av dette.\n5 Kommunen kan i forskrift forby påslipp av oppmalt matavfall til offentlig avløpsnett fra virksomhet og husholdning. Slike påslipp er forbudt fra 1. januar 2007 såfremt ikke kommunen i forskrift gjør unntak fra forbudet."
+    }
+   ]
+  },
+  {
+   "id": "fh04",
+   "gruppe": "kommunene",
+   "tjeneste": "Tiltaksplan for forurenset grunn",
+   "pliktart": "plikt",
+   "formal": "Hindre spredning av forurensning ved graving.",
+   "resultat": "Godkjent tiltaksplan.",
+   "malgruppe": [
+    "Tiltakshavere"
+   ],
+   "hjemmel_i_dag": "forurensningsforskriften kap. 2; forskrift om kommunens myndighet etter forurensningsloven § 1",
+   "forskriften": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+   "foreslatte_paragrafer": [
+    {
+     "bestemmelse": "§ 2-6",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§2-6",
+     "overskrift": "Krav til tiltaksplan",
+     "tekst": "1 For terrenginngrep i forurenset grunn skal det utarbeides tiltaksplan.\n2 Tiltaksplanen skal inneholde følgende punkter:\n1 redegjørelse for de undersøkelser av forurensning i grunnen som er foretatt, jf. § 2-4,\n2 redegjørelse for eventuelle akseptkriterier fastsatt etter § 2-5 bokstav a,\n3 vurdering av risiko for forurensningsspredning under arbeidet som følge av terrenginngrepet, jf. § 2-5 bokstav b,\n4 redegjørelse for hvilke tiltak som skal gjennomføres for å oppfylle kravene i § 2-5, samt tidsplan for gjennomføring,\n5 redegjørelse for hvordan forurenset masse skal disponeres,\n6 redegjørelse for hva som vil bli iverksatt av kontroll og overvåking under og etter terrenginngrepet, dersom det er behov for dette,\n7 dokumentasjon for at tiltakene vil bli gjennomført av godkjente foretak, jf. forskrift 22. januar 1997 nr. 35 om godkjenning av foretak for ansvarsrett og foretak med særlig faglig kompetanse dersom det er stilt krav om dette, jf. § 2-7.\n3 Tiltaksplanen skal sendes kommunen.\n4 Dersom terrenginngrepet også krever melding eller søknad etter plan- og bygningsloven, skal tiltaksplanen sendes sammen med denne."
+    },
+    {
+     "bestemmelse": "§ 2-8",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§2-8",
+     "overskrift": "Godkjenning av tiltaksplan",
+     "tekst": "1 Tiltaksplanen skal godkjennes av kommunen.\n2 Kommunens godkjenning fratar ikke tiltakshaver ansvaret for at tiltakene er tilstrekkelige i henhold til § 2-5.\n3 Kommunen kan bestemme at tiltakshaver skal varsle naboer og eventuelle andre berørte om det planlagte terrenginngrepet.\n4 Kommunens behandling av tiltaksplanen skal så langt det er mulig samordnes med behandlingen av saken etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fh05",
+   "gruppe": "kommunene",
+   "tjeneste": "Nedgravde oljetanker: registrering og sanering",
+   "pliktart": "kompetanse",
+   "formal": "Hindre forurensning fra gamle oljetanker.",
+   "resultat": "Registrering eller godkjent sanering.",
+   "malgruppe": [
+    "Eiere"
+   ],
+   "hjemmel_i_dag": "forurensningsforskriften kap. 1; forskrift om kommunens myndighet § 4, § 7",
+   "forskriften": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+   "foreslatte_paragrafer": [
+    {
+     "bestemmelse": "§ 1-2",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-2",
+     "overskrift": "Virkeområde",
+     "tekst": "1 Bestemmelsene i dette kapitlet gjelder for nedgravde tanker med kapasitet til å oppbevare mer enn 3200 liter olje. I særlige tilfeller kan kommunen bestemme at dette kapitlet også skal gjelde for tanker med kapasitet til å oppbevare 3200 liter olje eller mindre.\n2 Bestemmelsene i dette kapitlet gjelder for verdifulle natur-, kultur-, frilufts- og landbruksområder og i tettbygde strøk, samt i områder hvor lekkasje vil kunne føre til forurensningsmessige konsekvenser for grunnvann, vassdrag og sjø. Kommunen fastsetter de nærmere grensene for bestemmelsenes geografiske virkeområde. Kommunen kan også vedta at bestemmelsene skal gjelde for andre områder enn de som er nevnt ovenfor dersom risikoen for forurensningsmessige konsekvenser av et oljeutslipp anses å være vesentlig. Dersom eventuelle utslipp fra nedgravde oljetanker i kommunen ikke vil føre til nevneverdig skade eller ulempe, kan kommunen la være å fastsette noen grense for geografisk virkeområde.\n3 Unntatt fra bestemmelsene i dette kapitlet er alle nedgravde oljetanker eller andre anlegg som faller inn under de til enhver tid gjeldende forskrifter om tiltak for å hindre lekkasje fra nedgravd tank med brannfarlig væske klasse A."
+    },
+    {
+     "bestemmelse": "§ 1-8",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-8",
+     "overskrift": "Nedgravde oljetanker som ikke er i bruk",
+     "tekst": "1 Nedgravde oljetanker som midlertidig tas ut av bruk, skal tømmes for olje og sikres slik at utilsiktet påfylling ikke kan forekomme.\n2 Tanker som permanent tas ut av bruk, skal tømmes og graves opp. Tanker som ikke kan gjenbrukes uten å representere fare for lekkasje, skal destrueres. Kommunen kan i særlige tilfeller gi tillatelse til at tanker som permanent tas ut av bruk, rengjøres og fylles med sand, grus o.l. i stedet for oppgraving. For gjenfylte og oppgravde kondemnerte tanker skal påfyllingsanordningen fjernes eller sikres slik at utilsiktet påfylling eller forsøk på påfylling forhindres."
+    },
+    {
+     "bestemmelse": "§ 1-9",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-9",
+     "overskrift": "Meldeplikt",
+     "tekst": "1 Den ansvarlige for en nedgravd oljetank skal gi skriftlig melding om tanken til kommunen.\n2 På samme måte skal den ansvarlige senest en måned før en oljetank graves ned, gi skriftlig melding til kommunen om tankens størrelse, konstruksjon, korrosjonsbeskyttelse, alder og kartangivelse av hvor tanken ønskes lagt ned på eiendommen. Kommunen kan kreve tilsvarende opplysninger for eksisterende nedgravde oljetanker.\n3 Blir en nedgravd oljetank tatt ut av bruk, skal den ansvarlige gi skriftlig melding om dette til kommunen."
+    },
+    {
+     "bestemmelse": "§ 1-10",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-10",
+     "overskrift": "Tilsyn, registrering og krav til kontrollør",
+     "tekst": "1 Kommunen fører tilsyn med at bestemmelsene i dette kapitlet overholdes.\n2 Kommunen er ansvarlig for å etablere og ajourføre et register med nødvendige opplysninger om nedgravde oljetanker innen kommunen.\n3 Kommunen skal stille kvalifikasjonskrav til den som foretar kontroll etter § 1-6, og til den som skal foreta mer omfattende kontroll etter § 1-7 fjerde ledd."
+    }
+   ]
+  },
+  {
+   "id": "fh06",
+   "gruppe": "statsforvalterne",
+   "tjeneste": "Løyve til forureinande verksemd (industri, mudring, dumping og utfylling, slam, deponi for reine massar)",
+   "pliktart": "kompetanse",
+   "formal": "Verne det ytre miljøet mot forureining ved at forureinande verksemd blir vurdert og regulert før ho startar.",
+   "resultat": "Løyve til forureinande verksemd med vilkår, eller avslag; eigenrapportering og melding om avløpsutslepp som handlingar.",
+   "malgruppe": [
+    "verksemder som vil drive verksemd som kan føre til forureining"
+   ],
+   "hjemmel_i_dag": "forurensningsloven § 11 (særskilt tillatelse, «kan»), § 16 (vilkår) og § 81 (første ledd: statsforvalteren er forurensningsmyndighet på fylkesnivå; andre ledd: Kongen fastsetter hvilken forurensningsmyndighet som kan treffe vedtak). Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). KLDs rundskriv T-3/12 pkt. 2 (2.1 landbasert industri, 2.2 avfallsanlegg, 2.3 vassdrag, 2.4 bl.a. utfylling, og mudring og dumping fra land) og pkt. 4 (§§ 11 og 16 innenfor saksområdene). Mudring og dumping som ikke utføres fra land (forurensningsforskriften kap. 22) og melding om avløpsutslipp (kap. 14) hviler på forurensningsforskriften, som ikke er i korpuset.",
+   "forskriften": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+   "foreslatte_paragrafer": [
+    {
+     "bestemmelse": "§ 14-3",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§14-3",
+     "overskrift": "Forurensningsmyndighet",
+     "tekst": "1 Statsforvalteren er forurensningsmyndighet etter dette kapitlet og fører tilsyn med at bestemmelsene og vedtak fattet i medhold av dette kapitlet følges."
+    },
+    {
+     "bestemmelse": "§ 14-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§14-4",
+     "overskrift": "Krav om tillatelse",
+     "tekst": "1 Ingen kan sette i verk nye utslipp eller øke utslipp vesentlig uten at tillatelse er gitt etter forurensningsloven § 11.\n2 Tillatelse skal ikke gis med mindre avløpsanlegg som et minimum tilfredsstiller alle krav i § 14-5 til § 14-14.\n3 Er arbeidet ikke igangsatt senest tre år etter at tillatelse er gitt, eller innstilles arbeidet i lengre tid enn to år, faller retten til å etablere utslippet bort. Dersom utslippet fremdeles er aktuelt, må ny søknad sendes inn.\n4 Utslipp etablert før 1. januar 2007, som ikke økes vesentlig, er tillatt i den grad dette følger av § 14-17."
+    },
+    {
+     "bestemmelse": "§ 22-7",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-7",
+     "overskrift": "Tillatelse til mudring, dumping og plassering av materiale",
+     "tekst": "1 Forurensningsmyndigheten kan gi tillatelse til mudring, dumping, plassering av materiale og marine geoingeniørtiltak.\n2 Søknad om tillatelse til mudring, dumping eller plassering av materiale skal inneholde de opplysninger som er nødvendig for å vurdere om tillatelse bør gis og hvilke vilkår som skal settes, herunder opplysninger om avfallet/materialet som skal dumpes/plasseres og om bunnforholdene på mudre- og/eller dumpestedet.\n3 Ved avgjørelse av søknaden skal det legges vekt på de forurensningsmessige ulemper ved tiltaket sammenholdt med de fordeler og ulemper som tiltaket for øvrig vil medføre."
+    },
+    {
+     "bestemmelse": "§ 22-8",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-8",
+     "overskrift": "Myndighet",
+     "tekst": "1 Statsforvalteren er myndighet for mudring her i riket samt for dumping som nevnt i § 22-4 første ledd bokstav a–d, i sjø og vassdrag her i riket.\n2 Miljødirektoratet er myndighet for mudring i norsk økonomisk sone, for dumping som nevnt i § 22-4 første ledd bokstav e i sjø og vassdrag og for marine geoingeniørtiltak her i riket samt for dumping, plassering av materiale og marine geoingeniørtiltak i norsk økonomisk sone, norsk kontinentalsokkel og utenfor norske jurisdiksjonsområder.\n3 Klima- og miljødepartementet kan fastsette at vedtak etter § 22-7 kan treffes av andre enn det som fremgår av første og andre ledd."
+    }
+   ]
+  }
+ ]
+}
