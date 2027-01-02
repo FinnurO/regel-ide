@@ -1,7 +1,7 @@
 {
  "_kilde": "nettside/tools/eksporter-skjemakobling.py fra data/fasit/skjema/ (rapportene, uklarhetene) og data/fasit/presisjon.json",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
- "eksportert": "2026-12-26",
+ "eksportert": "2027-01-02",
  "terskel": "Aktøren er sikker når den er utgiveren og kontrollen mot lovteksten ikke sier at kompetansen ligger hos en annen, og KI-ens konfidens er høy eller middels (eller kontrollen sier ja eller delegert); en annen aktør enn utgiveren krever at den finnes i katalogen, at kontrollen sier ja og at konfidensen er høy. Målt av juristagenten: 0,95 for statsforvalterne og 0,94 for fylkeskommunene. Hjemmelen fra KI er aldri sikker: juristagenten fant bare 0,58 (statsforvalterne) og 0,42 (fylkeskommunene) riktige blant de beste KI-forslagene, også etter kontrollen mot lovteksten. Hjemmelen er sikker bare når den kommer fra regellaget: reglene juristagenten har gitt eller bekreftet (regler-jurist.json), med bestemmelsen funnet i korpuset. Alt annet står som usikkert, med forslaget og grunnen.",
  "kilder": [
   {
@@ -10,11 +10,11 @@
    "fil": "skjema/statsforvalter_tjeneste.json",
    "skjema": 231,
    "duplikater_fjernet": 0,
-   "koblet": 62,
-   "aktor": 136,
-   "usikker": 33,
-   "aktor_sikker": 198,
-   "hjemmel_sikker": 63,
+   "koblet": 118,
+   "aktor": 81,
+   "usikker": 32,
+   "aktor_sikker": 199,
+   "hjemmel_sikker": 119,
    "presisjon": {
     "aktor": {
      "riktige": 60,
