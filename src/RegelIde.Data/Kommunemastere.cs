@@ -135,9 +135,11 @@ public sealed record KommunemasterDekning(Guid MasterId, string Tittel, bool? Lo
 public sealed record KommuneForslagDto(Guid VirksomhetId, string Kommune, string? Kommunenummer, int Skjema);
 
 /// <summary>En av kommunens tjenester fra en master. <see cref="TjenesteId"/> er null når kommunen bare har ventende forslag
-/// (<see cref="ForeslatteSkjema"/>), ikke en instans.</summary>
+/// (<see cref="ForeslatteSkjema"/>), ikke en instans.
+/// <para>[ENDRET, URI-en i appen 2027-01-02, docs/43 §7] <see cref="StabilUri"/> er masterens stabile URI fra registeret, eller null når masteren
+/// ikke har URI.</para></summary>
 public sealed record KommunensTjeneste(Guid MasterId, Guid? TjenesteId, string Tittel, string? Omrade, bool? Lovpalagt, string? Pliktart,
-    string? LokalVariasjonNiva, string? Godkjenning, int Skjema, int ForeslatteSkjema, IReadOnlyList<AvvikDto> Avvik);
+    string? LokalVariasjonNiva, string? Godkjenning, int Skjema, int ForeslatteSkjema, IReadOnlyList<AvvikDto> Avvik, TjenesteUri? StabilUri = null);
 
 public sealed record KommunensTjenester(Guid VirksomhetId, string Navn, bool ErKommune, int LovpalagteMastere, int LovpalagteUtenInstans,
     IReadOnlyList<KommunensTjeneste> Tjenester, string? Gruppe = null)
@@ -914,7 +916,7 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         var erMedlem = grupper.Count > 0;
         var mastere = await db.Tjenester.AsNoTracking().Where(t => t.Tjenestenivaa == Tjenestenivaer.Master && t.GjelderForvaltningsniva == gruppe.Forvaltningsniva
                                                                    && t.Entitetsstatus == "gjeldende")
-            .Select(t => new { t.Id, t.Tittel, t.Lovpalagt, t.Pliktart, t.LokalVariasjonNiva, t.Tjenesteomrade, t.Merknader }).ToListAsync(ct);
+            .Select(t => new { t.Id, t.Tittel, t.Lovpalagt, t.Pliktart, t.LokalVariasjonNiva, t.Tjenesteomrade, t.Merknader, t.OppdagelsesKilde }).ToListAsync(ct);
         var masterIder = mastere.Select(m => m.Id).ToList();
         var inst = await db.Tjenester.AsNoTracking().Where(t => t.VirksomhetId == virksomhetId && t.MasterTjenesteId != null
                                                                 && masterIder.Contains(t.MasterTjenesteId.Value) && t.Entitetsstatus == "gjeldende")
@@ -934,11 +936,11 @@ public sealed class KommunemasterTjeneste(RegelIdeDbContext db)
         {
             var m = perMaster[i.MasterTjenesteId!.Value];
             return new KommunensTjeneste(m.Id, i.Id, m.Tittel, m.Tjenesteomrade, m.Lovpalagt, m.Pliktart, m.LokalVariasjonNiva, i.Godkjenning,
-                skjema.GetValueOrDefault(i.Id), 0, avvik[i.Id].Select(AvvikDto.Fra).ToList());
+                skjema.GetValueOrDefault(i.Id), 0, avvik[i.Id].Select(AvvikDto.Fra).ToList(), TjenesteUriRegister.Standard.ForKilde(m.OppdagelsesKilde));
         }).Concat(foreslatt.Where(f => !harInstans.Contains(f.Key)).Select(f =>
         {
             var m = perMaster[f.Key];
-            return new KommunensTjeneste(m.Id, null, m.Tittel, m.Tjenesteomrade, m.Lovpalagt, m.Pliktart, m.LokalVariasjonNiva, null, 0, f.N, []);
+            return new KommunensTjeneste(m.Id, null, m.Tittel, m.Tjenesteomrade, m.Lovpalagt, m.Pliktart, m.LokalVariasjonNiva, null, 0, f.N, [], TjenesteUriRegister.Standard.ForKilde(m.OppdagelsesKilde));
         })).OrderBy(r => r.Pliktart == "tillegg").ThenBy(r => r.Omrade).ThenBy(r => r.Tittel).ToList();
         // [Endret, byggesaken 2026-12-25] En sentralisert statsforvalteroppgave (docs/42, avgjørelse 6) gjelder bare embetene den er lagt til, og
         // telles ikke som manglende hos de andre.

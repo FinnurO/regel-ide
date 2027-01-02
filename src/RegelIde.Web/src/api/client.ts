@@ -121,6 +121,7 @@ import type {
   NavnekandidatFastGruppebegrepResultatDto,
   TekstTaggDto,
   TjenesteDto,
+  TjenesteUriSvarDto,
   TjenesteReferanseDto,
   TjenesteRegelverksreferanseDto,
   TjenesteRegelverksreferanseForslagDto,
@@ -1023,6 +1024,8 @@ export const api = {
   hentTjenester: () => kall<TjenesteDto[]>('/api/tjenester'),
 
   hentTjeneste: (id: string) => kall<TjenesteDto>(`/api/tjenester/${id}`),
+  /** [Ny, URI-en i appen 2027-01-02, docs/43 §7] Den stabile URI-en: egen (master) og masterens (instans), også for en flyttet master. */
+  hentTjenesteUri: (id: string) => kall<TjenesteUriSvarDto>(`/api/tjenester/${id}/uri`),
 
   opprettTjeneste: (request: TjenesteRequest) =>
     kall<TjenesteDto>('/api/tjenester', {

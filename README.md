@@ -63,7 +63,8 @@ statsforvalterne har hver sin URI, `https://finnuro.github.io/regel-ide/id/tjene
 `…/id/tjeneste/fk-vgo-inntak`), med en side og CPSV-AP-NO i JSON-LD (`<nøkkel>.jsonld`). Nøkkelen følger ikke navnet og har ingen aktør i seg.
 En URI gjenbrukes aldri, og en flyttet eller avviklet tjeneste beholder sin med status. Registeret er
 [`data/mastertjenester/uri.json`](https://finnuro.github.io/regel-ide/data/mastertjenester/uri.json), og skriptet er
-`nettside/tools/eksporter-tjeneste-uri.py`.
+`nettside/tools/eksporter-tjeneste-uri.py`. Appen viser URI-en på tjenestesiden og i listene, som lenke med kopier-knapp; en instans hos en
+kommune viser masterens URI som «Felles tjeneste» (docs/43 §7).
 Norge er et område av typen rike (Grl. § 1, #463), og fylkene og Svalbard er deler av det. Staten er en egen aktør (rettssubjekt), og
 departementene er organer for den (avledet av medlemskapet i klassen departement). Navneformen «staten» har en ordsperre: «den anmodede
 staten», «staten der …», «EØS-staten» og konvensjonstekst betyr ikke den norske staten og tagges ikke.

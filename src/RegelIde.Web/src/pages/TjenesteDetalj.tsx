@@ -6,7 +6,7 @@ import { ApiError, api, apiUrl } from '../api/client';
 import { eidVisningstekst } from '../api/eidLenker';
 import type {
   HandlingDto, HendelseDto, RegelnodeDto, RettskildeNodeDto, RettskildeSammendrag, TjenesteavhengighetDto,
-  TjenesteDto, TjenesteRegelverksreferanseDto,
+  TjenesteDto, TjenesteRegelverksreferanseDto, TjenesteUriSvarDto,
 } from '../api/types';
 import { SEKSJON_LABELER, SEKSJON_NOKLER, type SeksjonNokkel } from '../api/tjenesteFelt';
 import { useVisningsinnstillinger } from '../tjeneste/useVisningsinnstillinger';
@@ -53,6 +53,8 @@ export default function TjenesteDetalj() {
   const [handlinger, setHandlinger] = useState<HandlingDto[] | null>(null);
   const [avhengigheter, setAvhengigheter] = useState<TjenesteavhengighetDto[] | null>(null);
   const [alleTjenester, setAlleTjenester] = useState<TjenesteDto[]>([]);
+  // [Ny, URI-en i appen 2027-01-02, docs/43 §7] Den stabile URI-en. Feiler kallet, vises ikke kortet (ingen gjettet URI).
+  const [uriSvar, setUriSvar] = useState<TjenesteUriSvarDto | null>(null);
   const [feil, setFeil] = useState<string | null>(null);
 
   const [noderPerRettskilde, setNoderPerRettskilde] = useState<Map<string, RettskildeNodeDto[]>>(new Map());
@@ -93,6 +95,8 @@ export default function TjenesteDetalj() {
     api.hentHendelser().then(setAlleHendelser).catch(() => setAlleHendelser([]));
     api.hentTjenesteavhengigheter(id).then(setAvhengigheter).catch(() => setAvhengigheter([]));
     api.hentTjenester().then(setAlleTjenester).catch(() => setAlleTjenester([]));
+    setUriSvar(null);
+    api.hentTjenesteUri(id).then(setUriSvar).catch(() => setUriSvar(null));
   }, [id]);
 
   useEffect(() => {
@@ -272,7 +276,7 @@ export default function TjenesteDetalj() {
               eierNavn={virksomheterLaster ? null : visTjenesteEier(tjeneste, visEier)}
               antallReferanser={flateReferanser.length} antallHendelser={(hendelser ?? []).length}
               antallHandlinger={(handlinger ?? []).length} antallAvhengigheter={(avhengigheter ?? []).length}
-              onGaTilFane={setSection}
+              onGaTilFane={setSection} uriSvar={uriSvar}
             />
           )}
           {section === 'vilkarstre' && (

@@ -6,6 +6,7 @@ import type { KommunensTjenesteDto, KommunensTjenesterDto } from '../api/types';
 import { Metatekst } from '../entitet/Metatekst';
 import { AvvikListe } from '../tjeneste/KommuneDekningKort';
 import { GRUPPER, nivaTekst, pliktartTekst } from '../tjeneste/kommunetjenester';
+import { TjenesteUriMeta } from '../tjeneste/StabilUri';
 
 function Rader({ rader, niva }: { rader: KommunensTjenesteDto[]; niva: string }) {
   return (
@@ -24,6 +25,8 @@ function Rader({ rader, niva }: { rader: KommunensTjenesteDto[]; niva: string })
             <Table.Cell>
               <Link asChild><RouterLink to={`/tjenester/${r.tjenesteId ?? r.masterId}`}>{r.tittel}</RouterLink></Link>
               {r.omrade && <Metatekst style={{ margin: 0 }}>{r.omrade}</Metatekst>}
+              {/* [Ny, URI-en i appen 2027-01-02, docs/09 §72] Raden er kommunens instans (eller forslag); URI-en er masterens. */}
+              {r.stabilUri && <TjenesteUriMeta uri={r.stabilUri} felles />}
             </Table.Cell>
             <Table.Cell>{r.lokalVariasjonNiva ? nivaTekst(r.lokalVariasjonNiva, niva) : '—'}</Table.Cell>
             <Table.Cell>
