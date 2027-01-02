@@ -202,6 +202,10 @@ def main():
                           "maling": maling_kort(lokale.get("maling")), "kriterier": lokale.get("kriterier"), "runde": lokale.get("runde"),
                           # [Ny, lokale regler runde 3 2026-12-25] Målingen etter rettingen av koblingsreglene: de sikre og helheten.
                           "maling_r3": maling_kort(lokale.get("maling_r3")),
+                          # [Ny, lokale regler runde 4 2027-01-01] Målingen etter kildekontrollen: verken de sikre eller helheten holder terskelen.
+                          "maling_r4": maling_kort(lokale.get("maling_r4")),
+                          # [Ny, lokale regler runde 5 2027-01-02] Målingen etter forsiktig kobling: de sikre holder, helheten ikke.
+                          "maling_r5": maling_kort(lokale.get("maling_r5")),
                           "mulige_nivafeil": lokale.get("mulige_nivafeil", {}),
                           "poster": sum(1 for p in lokale["poster"] if p.get("kilde_eier") != "iks" and p.get("publiseres") is not False),
                           "iks_kilder": len(lokale.get("iks_kilder", [])), "iks_dokumenter": sum(k["dokumenter"] for k in lokale.get("iks_kilder", []))},
