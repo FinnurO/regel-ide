@@ -1945,3 +1945,20 @@ håndskrevne filer.
   juristagent)». Skriptet stopper uten å skrive hvis det finner et navn, en e-postadresse eller en UUID i de fire filene.
 - **Ikke i hovedmenyen ennå.** Siden lenkes fra «Siste nytt» på forsiden. Hovedmenyen står i hver side, og den ble ikke endret i samme runde fordi
   flere andre endret nettsiden samtidig.
+
+## 71. Stabile URI-er for mastertjenestene (oppdraget 2027-01-02, docs/43)
+
+[Ny, oppdraget 2027-01-02] `nettside/id/` er navnerommet for varige URI-er. Sidene lages av `nettside/tools/eksporter-tjeneste-uri.py` og
+redigeres aldri for hånd.
+- **Én side per URI** (`id/tjeneste/<nøkkel>.html`, som Pages svarer med på adressen uten `.html`). Samme hode, meny og fot som de andre
+  sidene, men **uten skript**, så sida virker uten JavaScript og har ingen konsollfeil. Overskriften er tittelen, over den står «Mastertjeneste
+  for kommunene» (eller «Tilleggstjeneste …») som `eyebrow`, og ingressen sier status med ord. Banneret for KI-sporet står som på oversiktene
+  (§68).
+- **Fakta i en tabell med radoverskrifter** (`th scope="row"`): URI, nøkkel (med id-en i fasitfila som metatekst), status, gruppe (lenke til
+  `id/gruppe/<gruppe>`), pliktart, formål, resultat, hjemmel (med Lovdata-lenkene som på oversiktene), og for en flyttet eller avviklet
+  tjeneste mottakeren, grunnen og eventuelt «Erstattet av». URI-er står i `<code>`.
+- **Status er et nøytralt merke** («Gjeldende», «Flyttet», «Avviklet», alle `neutral`). Status er systemtilstand, ikke en måling, så den får
+  ikke `success` eller `warning` (§68 bruker dem for målingene). Teksten skiller dem.
+- **Oversiktene** (`kommunetjenester/`, `gruppetjenester/`) viser URI-en som metatekst («URI: …») i hver master- og tilleggstyperad, lenket
+  relativt til `../id/tjeneste/<nøkkel>`. Tilleggstypene og de flyttede masterne har fått ankeret `#m-<id>`, som masterne alt hadde, så
+  `side` i registeret virker for alle. Registeret hentes ved siden av oversikten; mangler det, vises sida uten URI-er.

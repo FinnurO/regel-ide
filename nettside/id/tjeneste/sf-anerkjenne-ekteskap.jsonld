@@ -1,0 +1,116 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/sf-anerkjenne-ekteskap",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "sf-anerkjenne-ekteskap",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Anerkjenning av ekteskap inngått i utlandet"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Motverke tvangsekteskap, barneekteskap, fleirgifte og nærslektsekteskap inngått i utlandet, men opne for anerkjenning når sterke grunnar talar for det."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761319",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "974761319",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Statsforvalteren i Østfold, Buskerud, Oslo og Akershus"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://organization-catalog.fellesdatakatalog.digdir.no/organizations/974761319"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1991/07/04/47/nor/%C2%A718b",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1991/07/04/47/nor/%C2%A718b",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 18b"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1991/07/04/47/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/%C2%A72",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor/%C2%A72",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 2"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2024/12/20/3300/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1991/07/04/47/nor/%C2%A718c",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1991/07/04/47/nor/%C2%A718c",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 18c"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1991/07/04/47/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om at ekteskapet blir anerkjent i Noreg, eller avslag."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om at ekteskapet blir anerkjent i Noreg, eller avslag."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=statsforvalter#m-sf:anerkjenne-ekteskap"
+    }
+  ]
+}

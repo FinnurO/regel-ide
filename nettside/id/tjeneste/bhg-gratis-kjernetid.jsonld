@@ -1,0 +1,110 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/bhg-gratis-kjernetid",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "bhg-gratis-kjernetid",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Gratis kjernetid i barnehage"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Øke barnehagedeltakelsen blant barn i familier med lav inntekt."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "kommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Kommunene (hver kommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/%C2%A73c",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/%C2%A73c",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 3c"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/%C2%A73d",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/%C2%A73d",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 3d"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "20 timer gratis per uke for 2–5-åringer."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "20 timer gratis per uke for 2–5-åringer."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/kommunetjenester/#m-bhg-gratis-kjernetid"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/brann-bekymring",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "brann-bekymring",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Melding om brannfarlige forhold"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Følge opp forhold som kan gi fare for brann."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "kommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Kommunene (hver kommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2002/06/14/20/nor/%C2%A732",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2002/06/14/20/nor/%C2%A732",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 32"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2002/06/14/20/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2002/06/14/20/nor/%C2%A737",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2002/06/14/20/nor/%C2%A737",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 37"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2002/06/14/20/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/2002/06/14/20/nor/%C2%A713",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2002/06/14/20/nor/%C2%A713",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 13"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2002/06/14/20/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Avklaring av meldingen: forholdet blir vurdert og, om nødvendig, fulgt opp med pålegg eller bruksforbud overfor den ansvarlige (bevl. § 37)."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Avklaring av meldingen: forholdet blir vurdert og, om nødvendig, fulgt opp med pålegg eller bruksforbud overfor den ansvarlige (bevl. § 37)."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/kommunetjenester/#m-brann-bekymring"
+    }
+  ]
+}

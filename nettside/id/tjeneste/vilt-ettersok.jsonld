@@ -1,0 +1,98 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/vilt-ettersok",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "vilt-ettersok",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Ettersøk og avliving av sykt eller skadd vilt"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Hindre unødig lidelse hos påkjørt eller skadd vilt."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "kommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Kommunene (hver kommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2025/06/20/102/nor/%C2%A755",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2025/06/20/102/nor/%C2%A755",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 55"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2025/06/20/102/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Ettersøk og eventuell avliving."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Ettersøk og eventuell avliving."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/kommunetjenester/#m-vilt-ettersok"
+    }
+  ]
+}

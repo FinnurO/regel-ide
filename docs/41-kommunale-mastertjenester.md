@@ -736,6 +736,9 @@ uklarhetslista og rettes i neste runde med ny måling.
   [ENDRET, lokale regler runde 3 2026-12-25] En sikker gebyrforskrift vises som «Lokal pris (gebyrforskrift), sikker», tellerne skiller
   sikre forskrifter og regler fra sikre gebyrforskrifter, tabellen viser målingen i runde 3 for begge delmengdene, og poster med navn på en
   privatperson eksporteres ikke (§6.4).
+- [Ny, oppdraget 2027-01-02] **Stabile URI-er** ([docs/43](43-stabile-uri-mastertjenester.md)): hver master og tilleggstype har URI-en
+  `https://finnuro.github.io/regel-ide/id/tjeneste/<nøkkel>`, med side og JSON-LD (CPSV-AP-NO). Oversikten viser URI-en i hver rad, og
+  tilleggstypene har ankeret `#m-<id>`. En URI gjenbrukes aldri.
 
 ## 9. Uklarheter
 

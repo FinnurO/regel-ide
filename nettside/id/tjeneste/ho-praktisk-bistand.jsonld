@@ -1,0 +1,134 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/ho-praktisk-bistand",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "ho-praktisk-bistand",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Praktisk bistand og opplæring (hjemmehjelp)"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Gi hjelp til daglige gjøremål."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "kommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Kommunene (hver kommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-2",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/2011/06/24/30/nor/%C2%A73-2",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 3-2"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/2011/06/24/30/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/%C2%A78",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/%C2%A78",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 8"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/%C2%A79",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/%C2%A79",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 9"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/%C2%A710",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor/%C2%A710",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 10"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2011/12/16/1349/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Vedtak om praktisk bistand."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Vedtak om praktisk bistand."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/kommunetjenester/#m-ho-praktisk-bistand"
+    }
+  ]
+}

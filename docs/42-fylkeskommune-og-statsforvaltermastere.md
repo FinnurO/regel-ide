@@ -318,6 +318,9 @@ Reglene i `data/fasit/presisjon.json` og `PRESISJON.md`: `fsm-master-hjemmel`, `
   uklarhetene. [ENDRET, 2026-12-25] Telleren «medlemmer i gruppen» (15) og alle medlemmene i velgeren, også de uten skjema; Oslo
   kommune med grunnen og hjemmelen. JSON for andre prosjekter: `data/gruppetjenester/<nivå>/oversikt.json` og `enheter/<orgnr>.json` (datakontrakten i
   `nettside/data/README.md`).
+- [Ny, oppdraget 2027-01-02] **Stabile URI-er** ([docs/43](43-stabile-uri-mastertjenester.md)): hver master og tilleggstype har URI-en
+  `https://finnuro.github.io/regel-ide/id/tjeneste/<nøkkel>`, med side og JSON-LD (CPSV-AP-NO). Oversikten viser URI-en i hver rad, og
+  tilleggstypene og de flyttede masterne har ankeret `#m-<id>`. En URI gjenbrukes aldri.
 
 ## 9. Uklarheter
 

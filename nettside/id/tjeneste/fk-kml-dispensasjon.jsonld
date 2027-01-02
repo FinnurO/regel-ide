@@ -1,0 +1,119 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/fk-kml-dispensasjon",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "fk-kml-dispensasjon",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Dispensasjon for inngrep i vedtaksfreda kulturminne"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Ta vare på vedtaksfreda kulturminne og kulturmiljø som kulturarv, men opne for tiltak i særlege tilfelle når dei ikkje inneber vesentlege inngrep (kulturminneloven § 1 og § 15a)."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "fylkeskommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Fylkeskommunene (hver fylkeskommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/RegionalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/fylkeskommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1978/06/09/50/nor/%C2%A715a",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1978/06/09/50/nor/%C2%A715a",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 15a"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1978/06/09/50/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1978/06/09/50/nor/%C2%A719",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1978/06/09/50/nor/%C2%A719",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 19"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1978/06/09/50/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2019/02/15/127/nor/%C2%A73",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2019/02/15/127/nor/%C2%A73",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 3"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2019/02/15/127/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Dispensasjon med vilkår eller avslag."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Dispensasjon med vilkår eller avslag."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/gruppetjenester/?gruppe=fylkeskommune#m-fk:kml-dispensasjon"
+    }
+  ]
+}

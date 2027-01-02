@@ -1,0 +1,134 @@
+{
+  "@context": {
+    "cpsv": "http://purl.org/vocab/cpsv#",
+    "cpsvno": "https://data.norge.no/vocabulary/cpsvno#",
+    "cv": "http://data.europa.eu/m8g/",
+    "dct": "http://purl.org/dc/terms/",
+    "eli": "http://data.europa.eu/eli/ontology#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://finnuro.github.io/regel-ide/id/tjeneste/motorferdsel",
+  "@type": "cpsv:PublicService",
+  "dct:identifier": "motorferdsel",
+  "dct:title": {
+    "@language": "nb",
+    "@value": "Dispensasjon for motorferdsel i utmark"
+  },
+  "dct:description": {
+    "@language": "nb",
+    "@value": "Begrense motorferdsel i utmark."
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2027-01-02"
+  },
+  "dct:license": {
+    "@id": "http://publications.europa.eu/resource/authority/licence/NLOD_2_0"
+  },
+  "dct:language": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/language/NOB"
+    }
+  ],
+  "dct:spatial": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+    }
+  ],
+  "cv:hasCompetentAuthority": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune",
+      "@type": "cv:PublicOrganisation",
+      "dct:identifier": "kommune",
+      "skos:prefLabel": {
+        "@language": "nb",
+        "@value": "Kommunene (hver kommune for sitt område)"
+      },
+      "dct:type": {
+        "@id": "http://purl.org/adms/publishertype/LocalAuthority"
+      },
+      "dct:spatial": {
+        "@id": "http://publications.europa.eu/resource/authority/country/NOR"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://finnuro.github.io/regel-ide/katalog/tjenester/aktorer/klasse/kommune"
+      }
+    }
+  ],
+  "cv:ownedBy": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/id/gruppe/kommune"
+    }
+  ],
+  "cv:hasLegalResource": [
+    {
+      "@id": "https://lovdata.no/eli/lov/1977/06/10/82/nor/%C2%A76",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1977/06/10/82/nor/%C2%A76",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 6"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1977/06/10/82/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/lov/1977/06/10/82/nor/%C2%A74a",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/lov/1977/06/10/82/nor/%C2%A74a",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 4a"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/lov/1977/06/10/82/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/%C2%A75",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/%C2%A75",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 5"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/%C2%A76",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor/%C2%A76",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 6"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/1988/05/15/356/nor"
+      }
+    }
+  ],
+  "cpsvno:hasPossibleOutput": [
+    {
+      "@type": "cpsvno:PossibleOutput",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "Dispensasjon."
+      },
+      "dct:description": {
+        "@language": "nb",
+        "@value": "Dispensasjon."
+      }
+    }
+  ],
+  "rdfs:seeAlso": [
+    {
+      "@id": "https://finnuro.github.io/regel-ide/kommunetjenester/#m-motorferdsel"
+    }
+  ]
+}

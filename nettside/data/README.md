@@ -129,6 +129,16 @@ Ingen database, ingen API. `<nivå>` er `fylkeskommune` eller `statsforvalter`. 
 | `gruppetjenester/<nivå>/oversikt.json` | `eksporter-gruppetjenester.py` | `gruppe`, `maling` (hjemmel, nivå, formål og resultat, skjemakobling, med runde og `over_terskel`), `skjemakobling_per_gruppe`, `presisjonsregel`, `teller`, `mastere` (som `kommunetjenester/` pluss `malgruppe_teller` = `innbyggere_virksomheter` eller `kommuner`, `sentralisert` med embetene og kilden, `hjemmel_usikker`, `uklarhet` og dekningen `enheter_med_skjema`/`skjema`), `tilleggstyper`, `klager` (statsforvalteren som klageinstans: hjemmel, førsteinstansens mastere og antall skjema), `ikke_mastere`, `uklarheter`, `ytre_lister` og `enheter` (orgnr, navn, `i_gruppen`, antall skjema, sentraliserte oppgaver, fil). [2026-12-25] `medlemsregel`, `teller.medlemmer` (fylkeskommunene 15 med Oslo kommune), alle medlemmene i `enheter`, også uten skjema (`fil` er da null), og `ekstra_medlem` (grunn, hjemmel og ELI) for et medlem utover forvaltningsnivået. |
 | `gruppetjenester/<nivå>/enheter/<orgnr>.json` | samme | Enhetens skjema per master, tilleggstype og klage (navn og lenke), `sentraliserte_oppgaver` (master-id-ene som er lagt til embetet) og `publisert_uten_oppgaven` (skjema hos et embete en sentralisert oppgave ikke er lagt til; de gir ingen instans, avgjørelse 6). |
 
+**Stabile URI-er for mastertjenestene** (`mastertjenester/`, oppdraget 2027-01-02, docs/43) er komplett: alle masterne og tilleggstypene til
+kommunene, fylkeskommunene og statsforvalterne, og de flyttede masterne. Lisens NLOD 2.0. Eksporteres med
+`python nettside/tools/eksporter-tjeneste-uri.py` etter de to eksportene over, som den leser. Ingen database, ingen API. [LÅST, docs/43 §3]
+Fila er bare til å legge til: en post slettes aldri, og en URI gjenbrukes aldri.
+
+| Fil | Kilde | Innhold |
+|---|---|---|
+| `mastertjenester/uri.json` | `eksporter-tjeneste-uri.py` | Registeret: `monster` (`https://finnuro.github.io/regel-ide/id/tjeneste/{nokkel}`), `nokkelregel`, `regel`, `statuser`, `neste_lopenummer`, `teller` (per gruppe og status), `grupper` (URI per gruppe) og `tjenester` (`lopenummer`, `uri`, `nokkel`, `fasit_id`, `gruppe`, `art`, `pliktart`, `tittel`, `status` = `gjeldende`, `flyttet` eller `avviklet`, `opprettet`, `status_endret`, `merknad`, `flyttet_til`, `erstattet_av`, `tidligere_titler`, `side`, `gjenbruk`, `jsonld`). |
+| `../id/tjeneste/<nøkkel>.html` og `.jsonld` | samme | Sida og CPSV-AP-NO-noden for hver URI. `../id/tjeneste/index.html` er lista, og `../id/gruppe/<gruppe>.html` og `.jsonld` er gruppene. |
+
 **Arbeidet** (`arbeid/`, arbeidssiden 2026-12-25, docs/09 §70) viser hva som er gjort, beslutningene, de åpne spørsmålene og det som pågår.
 Ingen database, ingen API og ingen KI. Lisens NLOD 2.0. Formatet er stabilt for andre prosjekter. Bare `logg.json` er generert; de fire andre
 filene skrives for hånd og kontrolleres av skriptet (feltene, og ingen personnavn, e-postadresser eller UUID-er).
