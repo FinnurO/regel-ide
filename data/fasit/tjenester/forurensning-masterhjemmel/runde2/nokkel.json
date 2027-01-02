@@ -1,0 +1,76 @@
+{
+ "fro": "20270102:forurensning-masterhjemmel:runde2",
+ "nokkel": [
+  {
+   "id": "fh01",
+   "master": "sf:forurensning-tillatelse",
+   "gruppe": "statsforvalter",
+   "paragrafer": [
+    "14-3",
+    "14-4",
+    "22-3",
+    "22-4",
+    "22-7",
+    "22-8"
+   ]
+  },
+  {
+   "id": "fh02",
+   "master": "avl-utslipp",
+   "gruppe": "kommune",
+   "paragrafer": [
+    "12-2",
+    "12-3",
+    "12-4",
+    "12-5"
+   ]
+  },
+  {
+   "id": "fh03",
+   "master": "oljetank",
+   "gruppe": "kommune",
+   "paragrafer": [
+    "1-8",
+    "1-9",
+    "1-10"
+   ]
+  },
+  {
+   "id": "fh04",
+   "master": "avl-oljeholdig",
+   "gruppe": "kommune",
+   "paragrafer": [
+    "15-2",
+    "15-3",
+    "15-4",
+    "15-5",
+    "15A-2",
+    "15A-4"
+   ]
+  },
+  {
+   "id": "fh05",
+   "master": "sf:melding-bransje",
+   "gruppe": "statsforvalter",
+   "paragrafer": [
+    "24-11",
+    "26-8",
+    "27-4",
+    "27-20",
+    "28-7",
+    "29-11",
+    "30-11",
+    "33-16"
+   ]
+  },
+  {
+   "id": "fh06",
+   "master": "forurenset-grunn",
+   "gruppe": "kommune",
+   "paragrafer": [
+    "2-6",
+    "2-8"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 """Kortene til juristrunden om hjemmelen i forurensningsforskriften for seks mastertjenester (docs/41 §10, docs/42 §10, CLAUDE.md §23).
 
-  python -I data/fasit/tjenester/forurensning-masterhjemmel/lag_utvalg.py
+  python -I data/fasit/tjenester/forurensning-masterhjemmel/lag_utvalg.py            runde 1: forslag.json → utvalg.json, nokkel.json
+  python -I data/fasit/tjenester/forurensning-masterhjemmel/lag_utvalg.py --runde 2  runde 2: forslag-runde2.json → runde2/
 
 Prosjekteierens avgjørelse 2027-01-02: seks mastere viste bare til kapitler i forurensningsforskriften (FOR-2004-06-01-931). Forskriften ble
 importert i #626. Modellereren foreslår paragrafene i forslag.json. To uavhengige juristagenter avgjør hver master, og et forslag er riktig bare
@@ -8,8 +9,12 @@ når begge sier «riktig». Seks mastere er hele populasjonen, så alle vurderes
 blande kortene. Kortene får nøytrale id-er. De har masteren slik fasitfila beskriver den, hjemmelteksten i dag og de foreslåtte paragrafene med
 hele teksten fra korpuset, men ikke begrunnelsen i forslag.json. Nøkkelen (nokkel.json) kobler kortet til masteren.
 
+Runde 2 (samme dag): runde 1 ga 1 av 6 riktige. Der begge juristene i runde 1 ga samme liste, er den brukt i forslag-runde2.json; to nye
+juristagenter som ikke ser runde 1, vurderer alle seks på nytt med et nytt frø. Runde 2 er målingen av det som står i fasitfilene.
+
 Lovteksten leses med bare SELECT i en skrivebeskyttet transaksjon (REGELIDE_DB, standard regelide). Bare standardbiblioteket.
 """
+import argparse
 import json
 import os
 import random
@@ -48,7 +53,13 @@ from p""") or {}
 
 
 def main():
-    forslag = json.loads((MAPPE / "forslag.json").read_text(encoding="utf-8"))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--runde", type=int, default=1)
+    a = ap.parse_args()
+    fro = FRO if a.runde == 1 else f"{FRO}:runde{a.runde}"
+    ut_mappe = MAPPE if a.runde == 1 else MAPPE / f"runde{a.runde}"
+    ut_mappe.mkdir(exist_ok=True)
+    forslag = json.loads((MAPPE / ("forslag.json" if a.runde == 1 else f"forslag-runde{a.runde}.json")).read_text(encoding="utf-8"))
     eli = forslag["eli"]
     mastere = {}
     for gruppe, fil in FASIT.items():
@@ -60,7 +71,7 @@ def main():
     mangler = sorted(alle - set(tekst))
     assert not mangler, f"finnes ikke som gjeldende node: {mangler}"
     valgt = sorted(forslag["mastere"], key=lambda f: f["id"])
-    random.Random(f"{FRO}:bland").shuffle(valgt)
+    random.Random(f"{fro}:bland").shuffle(valgt)
     kort, nokkel = [], []
     for i, f in enumerate(valgt, 1):
         m = mastere[f["id"]]
@@ -79,9 +90,9 @@ def main():
                                        "tekst": tekst[f"{eli}/§{p}"]["tekst"]} for p in f["paragrafer"]],
         })
         nokkel.append({"id": kid, "master": f["id"], "gruppe": f["gruppe"], "paragrafer": f["paragrafer"]})
-    (MAPPE / "utvalg.json").write_text(json.dumps({"fro": FRO, "populasjon": {"mastere": len(forslag["mastere"]), "vurdert": len(kort)}, "kort": kort},
+    (ut_mappe / "utvalg.json").write_text(json.dumps({"fro": fro, "populasjon": {"mastere": len(forslag["mastere"]), "vurdert": len(kort)}, "kort": kort},
                                                   ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (MAPPE / "nokkel.json").write_text(json.dumps({"fro": FRO, "nokkel": nokkel}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (ut_mappe / "nokkel.json").write_text(json.dumps({"fro": fro, "nokkel": nokkel}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(len(kort), "kort:", ", ".join(f"{n['id']}={n['master']}" for n in nokkel))
 
 
