@@ -25,6 +25,7 @@ Lisensen over gjelder bare det prosjektet selv har laget. Innhold fra andre beho
 
 - **Lov- og forskriftstekst fra Lovdata** (`data/kilder/raw-lovdata/`, `data/kilder/raw-lovtidend/` og nodetekster i fasitene) er hentet fra Lovdatas åpne datasett under NLOD 2.0. Oppgi kilden som «Lovdata». Lover, forskrifter og vedtak fra offentlig myndighet er dessuten ikke vernet etter åndsverkloven § 14.
 - **Tekst og dokumenter hentet fra kommuner og statlige etater** brukes som testdata og referanser. Det gjelder `data/kilder/raw-nettside/`, `raw-handbok/`, `raw-kommunal/`, `raw-statlig/` og `referanser/`. Det som er vedtak fra offentlig myndighet, er trolig fritt etter åndsverkloven § 14. Annet innhold, som veiledere og informasjonssider, tilhører utgiveren og er ikke lisensiert av prosjektet. Se README-fila i hver mappe for kilde og hentedato.
+- **Lista «Feil i lovverket» fra forvaltningstvilling.no** (`data/fasit/eksterne/forvaltningstvilling/kilde/`) er en uendret kopi under Apache-2.0. Kildeangivelsen står i `NOTICE` i samme mappe. Koblingen til korpuset, juristpakkene, svarene og målingen er prosjektets og NLOD 2.0.
 - **Data høstet fra åpne kataloger**, som skjemaoversikten og ressursregisteret i Altinn, Oppgaveregisteret og kommunenes skjemakataloger, er oppgitt med kilde per post. Prosjektets sammenstilling, koblinger og vurderinger er NLOD 2.0. Opplysninger fra kilden følger kildens vilkår.
 
 Finner du noe i repoet som ikke burde vært publisert, så lag en sak (issue).

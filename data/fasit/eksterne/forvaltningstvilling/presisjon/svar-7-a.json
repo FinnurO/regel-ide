@@ -1,0 +1,320 @@
+{
+ "pakke": 7,
+ "jurist": "a",
+ "vurderinger": [
+  {
+   "id": "rule-fault-0761840fcd",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Side 5 i PDF-en sier «Fra 2024 til 2025 har det vært en svak økning i gjennomsnittlig utgift på 1,1 prosent». Tabell 1 rett under viser 889 055 → 866 929 kroner (−2,5 prosent), og side 4 sier at utgiften er 2,5 prosent lavere enn i 2024.",
+   "kilder": [
+    "https://www.imdi.no/globalassets/rapporter/2026/kommunenes-utgifter-til-bosetting-og-integrering-av-flyktninger-og-nyankomne-innvandrere-i-2025.pdf"
+   ]
+  },
+  {
+   "id": "rule-fault-0a8ebb6def",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Lovvedtak 69 (2025–2026), ny § 12-29, har to ledd nummerert (3): unntakene fra meldeplikten og «(3) Bestemmelsene i § 12-1 b gjelder tilsvarende», deretter (4). Korpuset har bare overskriften til § 12-29 (i kraft 1.1.2027, jf. regjeringen.no), så teksten er kontrollert mot lovvedtaket.",
+   "kilder": [
+    "https://www.stortinget.no/globalassets/pdf/lovvedtak/2025-2026/vedtak-202526-069.pdf",
+    "https://www.regjeringen.no/no/aktuelt/endringer-i-finansforetaksloven-trer-i-kraft-1.-januar/id3197598/",
+    "korpus: lov/2015-04-10-17 § 12-29 (bare overskrift)"
+   ]
+  },
+  {
+   "id": "rule-fault-0ad97e08bb",
+   "dom": "reell_feil",
+   "retting": "usikker",
+   "begrunnelse": "Retningslinjene (sist endret 1. juli 2024) sier i punktet om midlertidig tillatelse at 6 måneder før utløp antas tilstrekkelig av hensyn til klagebehandling, mens informasjonsskrivet i vedlegget anbefaler å søke «allerede 3 måneder før», også med henvisning til klage. Intern motstrid; hvilken frist som er ment, må Vegdirektoratet avgjøre.",
+   "kilder": [
+    "https://www.fjaler.kommune.no/_f/p7/i1709edf5-2e72-4f9f-ab62-2f74550bbeb8/retningslinjer-til-forskrift-om-parkeringstillatelse-for-forflytningshemmede.pdf"
+   ]
+  },
+  {
+   "id": "rule-fault-133fb951c5",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Laksfl. § 24 viser til kgl. res. 27. mai 1775, men resolusjonen ligger i korpuset som lov/1775-06-08 «Kongelig Resolution ang. Jorddelingen i Finmarken samt Bopladses Udvisning og Skyldlægning sammesteds», altså 8. juni 1775.",
+   "kilder": [
+    "korpus: lov/1992-05-15-47 § 24",
+    "korpus: lov/1775-06-08"
+   ]
+  },
+  {
+   "id": "rule-fault-16166e49fd",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 24 opphever «forskrift 1. juli 2020» for ph.d. ved NMBU. Den gamle ph.d.-forskriften er forskrift 30. januar 2020 nr. 1471 (NMBUs studieforskrift lenker «ph.d.-forskriften» til ELI forskrift/2020/01/30/1471); 1. juli 2020 er ikrafttredelsen, ikke forskriftens dato.",
+   "kilder": [
+    "korpus: forskrift/2024-11-13-3024 § 24",
+    "korpus: forskrift/2023-03-09-322 (lenke til forskrift/2020/01/30/1471)"
+   ]
+  },
+  {
+   "id": "rule-fault-1660f041b1",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "EØS-komiteens beslutning nr. 78/2025 setter inn forordning (EU) 2022/670 som nytt nr. 17ki i vedlegg XIII og opphever nr. 17kg (forordning 2015/962). § 1 viser likevel til «nr. 17kg».",
+   "kilder": [
+    "korpus: forskrift/2016-12-15-1600 § 1",
+    "https://www.efta.int/eea-lex/32022R0670",
+    "https://lexaris.de/book/version/documentflat/head/8398618"
+   ]
+  },
+  {
+   "id": "rule-fault-16b80edf94",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 26 annet ledd skriver «forordning (EU) nr. 956/2012, ORO.SPO.110», mens ORO-kravene står i forordning 965/2012, som første ledd i samme paragraf viser til. Skrivefeil.",
+   "kilder": [
+    "korpus: forskrift/2026-01-28-125 § 26"
+   ]
+  },
+  {
+   "id": "rule-fault-1b397a94ca",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 3 nr. 1 sier «fra 31. november 2012», en dato som ikke finnes. Regelen er utløpt i praksis, men teksten står fortsatt i gjeldende forskrift.",
+   "kilder": [
+    "korpus: forskrift/2012-04-30-375 § 3"
+   ]
+  },
+  {
+   "id": "rule-fault-3146b76073",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Korpuset har to paragrafer med nr. § 6-2 i betalingssystemloven: «Forskrifter» i kapittel 6 og «Endringer i andre lover» i kapittel 7, etter § 7-1 (eid §6-2-duplikat-2). Den siste burde trolig vært § 7-2.",
+   "kilder": [
+    "korpus: lov/1999-12-17-95 § 6-2 og kapittel 7"
+   ]
+  },
+  {
+   "id": "rule-fault-3914479eaf",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Vedleggstabellen er ikke i korpuset, men Miljødirektoratets forskriftsutkast til gjennomføring av RoHS-endringene (i kraft 1.7.2026) sier for 7(c)-I at unntaket «utløper 31. juni 2027». Datoen finnes ikke; EU-teksten sier 30. juni 2027.",
+   "kilder": [
+    "https://hss.miljodirektoratet.no/api/1/publisert/hoering/vedlegg/38293",
+    "https://www.miljodirektoratet.no/aktuelt/fagmeldinger/2026/mai-2026/ee-produkter-endringer-i-rohs-er-tatt-inn-i-norsk-regelverk/",
+    "korpus: forskrift/2004-06-01-922 (vedlegg 1 uten tabelltekst)"
+   ]
+  },
+  {
+   "id": "rule-fault-4b580dcda8",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 5 viser til «lov 21. juni 2021 nr. 32 om offisiell statistikk», men statistikkloven er lov 21. juni 2019 nr. 32 (§ 11 der er rett bestemmelse).",
+   "kilder": [
+    "korpus: forskrift/2006-06-09-602 § 5",
+    "korpus: lov/2019-06-21-32 § 11"
+   ]
+  },
+  {
+   "id": "rule-fault-4c47c3484a",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Håndboken sier at retten gjelder «hvis behovet er over 25 timer per uke (men mindre enn 32 timer)». Pbrl. § 2-1 d fjerde ledd sier «minst 25 timer per uke», så akkurat 25 timer er med.",
+   "kilder": [
+    "https://www.helsedirektoratet.no/brosjyrer/opplaeringshandbok-brukerstyrt-personlig-assistanse-bpa/Oppl%C3%A6ringsh%C3%A5ndbok%20brukerstyrt%20personlig%20assistanse%20BPA.pdf",
+    "korpus: lov/1999-07-02-63 § 2-1 d"
+   ]
+  },
+  {
+   "id": "rule-fault-4c9e6cc7f3",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 2 annet ledd viser til «forskrift 9. mai 2014 nr. 1157 om navigasjon og navigasjonshjelpemidler», men forskrift nr. 1157 er fra 5. september 2014.",
+   "kilder": [
+    "korpus: forskrift/2023-12-15-2061 § 2",
+    "korpus: forskrift/2014-09-05-1157"
+   ]
+  },
+  {
+   "id": "rule-fault-4df70447b0",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 28 sier at barnet har rett til donors identitet «etter fylte 18 år», jf. biotl. § 2-7. Biotl. § 2-7 sier nå «ved fylte 15 år»; 18 år gjelder bare etter overgangsregelen for sæd donert før endringen 1.1.2021. Forskriften gjengir derfor loven feil for nye donasjoner.",
+   "kilder": [
+    "korpus: forskrift/2015-12-07-1430 § 28",
+    "korpus: lov/2003-12-05-100 § 2-7",
+    "https://www.helsedirektoratet.no/rundskriv/assistert-befruktning-med-donoregg-og-donorsaed/barnets-rett-til-informasjon-om-donors-identitet"
+   ]
+  },
+  {
+   "id": "rule-fault-4f6b651fc3",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Rundskrivets kommentar til § 2-7 andre ledd sier at forvaltningsloven gjelder når tjenestene skal gis «i 14 dager eller mer», mens loven og rundskrivet ellers sier «lenger enn to uker».",
+   "kilder": [
+    "https://www.helsedirektoratet.no/rundskriv/pasient-og-brukerrettighetsloven-med-kommentarer/rett-til-helse-og-omsorgstjenester-og-transport-",
+    "korpus: lov/1999-07-02-63 § 2-7"
+   ]
+  },
+  {
+   "id": "rule-fault-560044b359",
+   "dom": "reell_feil",
+   "retting": "usikker",
+   "begrunnelse": "§ 8-4 andre ledd står uendret i korpuset (gjeldende) med tak på 165 kr/mnd., mens egenandelsforskriften § 10 andre ledd, som har avløst ordningen, har et annet tak (245 kr i korpusversjonen per 1.1.2026, ikke 250 som påstått; trolig oppdatert senere). Kapittel 8 er ikke formelt opphevet, så to forskrifter gir ulike beløp.",
+   "kilder": [
+    "korpus: forskrift/1992-12-04-915 § 8-4",
+    "korpus: forskrift/2011-12-16-1349 § 10"
+   ]
+  },
+  {
+   "id": "rule-fault-5e4d650ab5",
+   "dom": "usikker",
+   "retting": "usikker",
+   "begrunnelse": "Funnet gjelder Lovdatas redaksjonelle endringsnote under skatteforvaltningsloven § 8-8. Notene er ikke i korpuset (akn_xml har ikke endringshistorikk), og lovdata.no kan ikke brukes. Derfor kan jeg ikke bekrefte hva noten sier.",
+   "kilder": [
+    "korpus: lov/2016-05-27-14 § 8-8"
+   ]
+  },
+  {
+   "id": "rule-fault-5fe0ec8179",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 25 viser til «forskrift 1. juli 2020» for ph.d. ved NMBU. Den gamle forskriften er 30. januar 2020 nr. 1471 (jf. lenken i NMBUs studieforskrift); 1. juli 2020 er ikrafttredelsen.",
+   "kilder": [
+    "korpus: forskrift/2024-11-13-3024 § 25",
+    "korpus: forskrift/2023-03-09-322"
+   ]
+  },
+  {
+   "id": "rule-fault-642666ce05",
+   "dom": "ikke_feil",
+   "retting": "feil",
+   "begrunnelse": "§ 9 fjerde ledd bruker en avrundet lovformulering, og sjette ledd gir Kongen uttrykkelig hjemmel til å gi regler om «tidsberegningen i fjerde ledd». Utlendingsforskriften § 3-3 gjør det med 90/180 dager i tråd med Schengenreglene. Lov og forskrift utfyller hverandre, og det er ingen feil i loven.",
+   "kilder": [
+    "korpus: lov/2008-05-15-35 § 9",
+    "korpus: forskrift/2009-10-15-1286 § 3-3"
+   ]
+  },
+  {
+   "id": "rule-fault-79f15530f8",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 1 sier «Satsene for perioden 1. desember 2023 til 30. februar 2024», en dato som ikke finnes. Februar 2024 hadde 29 dager. Forskriften er fortsatt gjeldende i korpuset.",
+   "kilder": [
+    "korpus: forskrift/2022-06-29-1241 § 1"
+   ]
+  },
+  {
+   "id": "rule-fault-830e2a3862",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Rundskriv H-3/26 (21.12.2026) sier at departementet etter framleggelsen fant en feil i kostnadsnøkkelen i utgiftsutjevningen, og at beregnet rammetilskudd derfor endres i forhold til Grønt hefte 2027 (korrigert i vedlegg 1). Tallene 315/42 kommuner er ikke kontrollert.",
+   "kilder": [
+    "https://www.regjeringen.no/no/dokumenter/rundskriv-h-326-statsbudsjettet-for-2027-det-okonomiske-opplegget-for-kommuner-og-fylkeskommuner/id3198347/"
+   ]
+  },
+  {
+   "id": "rule-fault-8cd6b6cf4f",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3 første ledd viser til «avtalen artikkel 11 eller 131», mens tredje ledd i samme paragraf viser til «artikkel 11 eller 13» om samme anmodning. «131» er åpenbart en skrivefeil for 13.",
+   "kilder": [
+    "korpus: lov/1995-05-26-25 § 3"
+   ]
+  },
+  {
+   "id": "rule-fault-9125136156",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 4 viser til «lov av 1. oktober 1995 nr. 53 om politiet», men politiloven er lov 4. august 1995 nr. 53.",
+   "kilder": [
+    "korpus: lov/1996-06-21-38 § 4",
+    "korpus: lov/1995-08-04-53"
+   ]
+  },
+  {
+   "id": "rule-fault-918e25ec95",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 2 første ledd skriver «forordning (EF) 2007/1371 av 23. oktober 2007». Riktig nummer er (EF) nr. 1371/2007, slik jernbaneansvarsloven § 2 skriver det.",
+   "kilder": [
+    "korpus: lov/2004-12-10-82 § 2",
+    "korpus: lov/1977-06-10-73 § 2"
+   ]
+  },
+  {
+   "id": "rule-fault-9828be9c97",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 1 fjerde ledd skriver «forordning (EU) nr. 376/2004», mens første og tredje ledd og luftfartsloven § 12-10 har riktig nummer 376/2014.",
+   "kilder": [
+    "korpus: forskrift/2016-07-01-868 § 1",
+    "korpus: lov/1993-06-11-101 § 12-10"
+   ]
+  },
+  {
+   "id": "rule-fault-a377efebda",
+   "dom": "ikke_feil",
+   "retting": "feil",
+   "begrunnelse": "§ 10 gir rett til visum for besøk «inntil tre måneder i løpet av en periode på seks måneder», viser til § 9 fjerde ledd og gir Kongen hjemmel for utfyllende regler om varighet. Utlendingsforskriften § 3-9 presiserer 90/180 dager, jf. § 3-3, i tråd med Schengenreglene. Forskriften utfyller loven og motsier den ikke.",
+   "kilder": [
+    "korpus: lov/2008-05-15-35 § 10",
+    "korpus: forskrift/2009-10-15-1286 § 3-9"
+   ]
+  },
+  {
+   "id": "rule-fault-acec2695cd",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 6 har «Jfr. § 5 i forskrift av 15. oktober 191 om plassering m.v. av innredning ...». Det er forskrift 15. oktober 1991 nr. 713, så årstallet mangler et siffer.",
+   "kilder": [
+    "korpus: forskrift/1991-10-15-712 § 6",
+    "korpus: forskrift/1991-10-15-713 § 5"
+   ]
+  },
+  {
+   "id": "rule-fault-b2b4240e38",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Rundskrivet (justert juni 2026, pkt. 5.2.11) sier «lov 6. juni 2026 nr. 27, en endring som trådte ikraft 1. juli 2025». Endringsloven om priskontroll på skogeiendom er lov 6. juni 2025 nr. 27 (sanksjonert i statsråd 6. juni 2025).",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf",
+    "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-6.-juni-2025/id3108074/",
+    "https://stortinget.no/globalassets/pdf/lovvedtak/2024-2025/vedtak-202425-058.pdf"
+   ]
+  },
+  {
+   "id": "rule-fault-b4bf163e48",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Tabellen på side 20 oppgir for «Fullføre fag og yrkesopplæring» frist 60 måneder og «Mulig utvidelse: 12 mnd.». Integreringsloven § 14 sier at slikt program «kan vare i inntil fem år og kan ikke forlenges».",
+   "kilder": [
+    "https://www.imdi.no/siteassets/nir/brukerveiledning---nir-og-introduksjonsordningen-februar-2026.pdf",
+    "korpus: lov/2020-11-06-127 § 14"
+   ]
+  },
+  {
+   "id": "rule-fault-ca9d48ca8e",
+   "dom": "usikker",
+   "retting": "usikker",
+   "begrunnelse": "Kilden er en CSV-fil inne i en zip-pakke fra DMF. Den er ikke lastet ned, og jeg har ikke funnet prisgrunnlaget for industrimineraler 2025 i en annen åpen kilde. Påstanden kan derfor ikke kontrolleres.",
+   "kilder": [
+    "https://dirmin.no/arkiv/sites/default/files/harde_fakta_2025_figurer_og_tabeller_til_deling.zip"
+   ]
+  },
+  {
+   "id": "rule-fault-daa9b953f0",
+   "dom": "usikker",
+   "retting": "usikker",
+   "begrunnelse": "Forskrift 11. desember 2026 nr. 2789 er ikke i korpuset, og jeg har ikke funnet teksten i en åpen kilde utenom Lovdata. Korpuset viser at forskrift 12. juni 2024 nr. 1347 (Vea) trådte i kraft 1. august 2024, så feilen er sannsynlig, men ordlyden i § 8-1 er ikke kontrollert.",
+   "kilder": [
+    "korpus: forskrift/2024-06-12-1347"
+   ]
+  },
+  {
+   "id": "rule-fault-e240474e8a",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 8 B-2 sjette ledd viser til «forskrift av 20. desember 2000 nr. 1343 om kommunefordeling av grunnlaget for eigedomsskatt for kraftanlegg». Forskriften har nr. 1393.",
+   "kilder": [
+    "korpus: lov/1975-06-06-29 § 8B-2",
+    "korpus: forskrift/2000-12-20-1393"
+   ]
+  }
+ ]
+}

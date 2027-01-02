@@ -1,0 +1,811 @@
+{
+ "pakke": 5,
+ "funn": [
+  {
+   "id": "rule-fault-015fccd42e",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 34-3",
+    "sitat": null,
+    "dokument": "Kjøretøyforskriften",
+    "tittel": "Forskrift om tekniske krav og godkjenning av kjøretøy, deler og utstyr (kjøretøyforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor/§34-3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "1. Bestemmelsen i denne paragraf gjelder for to- og trehjulede motorvogner som ikke omfattes av § 34-2.\n2. Kravnivå: Direktiv 93/33/EØF (om sikringsutstyr mot uvedkommende bruk av to- og trehjulede motorvogner).\n3. Virkeområde: Alle kjøretøy som definert i artikkel 1 i direktiv 92/61/EØF, fra 9. november 2003 erstattet av direktiv 2002/24/EF, som senest endret ved direktiv 2003/77/EF, med unntak av moped, men dersom sikringsutstyr er montert på moped skal kravene i direktivet tilfredsstilles.\n4. Alternativ standard: ECE-reg.nr. 62.00.\n5. Godkjenning: Ved godkjenning skal det det fremlegges bevitnelse fra fabrikant eller kompetent uavhengig laboratorium som viser at motorvognen tilfredsstiller ovennevnte krav. Dette gjelder ikke når motorvognen er ledsaget av gyldig samsvarssertifikat og/eller er merket med typegodkjenningsnummer i henhold til direktiv 92/61/EØF, fra 9. november 2003 erstattet av direktiv 2002/24/EF, som senest endret ved direktiv 2003/77/EF. Alternativt kan motorvogn, deler eller tekniske enheter være godkjent og merket i henhold til ovennevnte krav.\n6. Ikrafttreden: Kategori | For typeg. av ny type kjt. | For nye registreringer\nAlle | 1. oktober 1999 | 17. juni 2003"
+   },
+   "hva_er_feil": "Ordet «det» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "det det",
+    "to": "det"
+   },
+   "retting_forklart": "Stryk det ene «det».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-0821f4f964",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 9",
+    "sitat": null,
+    "dokument": "Forskrift om tvangsmulkt, folkehelseloven",
+    "tittel": "Forskrift om fastsettelse av tvangsmulkt i medhold av lov om folkehelsearbeid",
+    "eli": "https://lovdata.no/eli/forskrift/1988/10/10/836/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1988/10/10/836/nor/§9",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Kommunen sender påkrav om betaling av tvangsmulkt som er forfalt. Blir tvangsmulkten ikke betalt, sendes kravet til namsmyndigheten for inndrivelse.\nTvangsmulkten tilfaller statskassen.\nDet skal sendes påkrav om løpende dagmulkt med regelmessige mellomrom, som ikke i noe tilfelle skal overstige 8 uker.\nMerknad til § 9:\nHelse- og sosialstyret har ansvaret for at det blir sendt påkrav om forfalt tvangsmulkt. Blir tvangsmulkten ikke betalt skal namsmyndigheten foreta inndrivelsen. Tvangsmulkten inndrives ved utpanting og følger reglene i tvangsfullbyrdelseloven. Dersom løpende tvangsmulkt ikke blir betalt med forfall, jfr. § 7, bør påkrav sendes med regelmessige mellomrom. Mellomrommene bør i utgangspunkt være på 2 til 4 uker og skal ikke overskride 8 uker."
+   },
+   "hva_er_feil": "Ordet «tvangsfullbyrdelseloven» er feilskrevet. Riktig skrivemåte er «tvangsfullbyrdelsesloven».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "tvangsfullbyrdelseloven",
+    "to": "tvangsfullbyrdelsesloven"
+   },
+   "retting_forklart": "Rett «tvangsfullbyrdelseloven» til «tvangsfullbyrdelsesloven».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-098a3c2984",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskrift om sikringstiltak mot brann",
+    "tittel": "Forskrift om sikringstiltak mot brann på fiske- og fangstfartøy",
+    "eli": "https://lovdata.no/eli/forskrift/1987/09/04/743/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1987/09/04/743/nor/§3",
+    "sitat_ordrett_i_korpus": false,
+    "korpustekst": "Sikringstiltak mot brann i henhold til denne forskrift skal være gjenstand for besiktelser i samsvar med de til enhver tid gjeldende bestemmelser om besiktelser m.v. av fiske- og fangstfartøy.\nBrannslokningsutstyr skal alltid finnes på faste steder, holdes i god stand og være klart til bruk umiddelbart. Mannskapet skal vite hvor brannslokningsutstyret finnes, hvordan det virker og hvordan det skal brukes. Før avgang skal det alltid kontrolleres at brannslokningsapparat og annet bærbart brannslokningsutstyr er om bord.\nI forbindelse med brannøvelser i henhold til § 7 nr. 4 i forskrift av 15. oktober 1991 nr. 709 om redningsredskaper m.m. på fiske- og fangstfartøy skal brannutstyret kontrolleres av fartøyets fører eller en person utpekt av føreren. Under brannøvelsen skal samtlige trykkluftapparater tas på, og kontrolleres for flasketrykk, tetthet av flaskeventil, tetthet av maske, samt kontroll av varselsignal, ifølge de retningslinjer som er gitt i apparatenes bruksanvisning. Disse bestemmelser gjelder ikke for nye og eksisterende fartøy med største lengde på 15 meter og derover. Se for øvrig forskrift av 13. juni 2000 nr. 660 om konstruksjon, utstyr, drift og besiktelser for fiske- og fangstfartøy med største lengde på 15 meter og derover, kapittel 8.\nMinst en gang årlig skal trykkluftapparatene kontrolleres av sakkyndig person. Som sakkyndig person regnes (det stedlige) brannvesenets røkdykkerleder, person som representerer firma som har salg og service av trykkluftapparater med tilhørende utstyr, eller dertil utpekt person om bord som i løpet av de siste 5 år har gjennomgått røkdykkerkurs av minimum 1 ukes varighet.\nBrannslukningsapparater skal årlig gjennmgå service/kontroll av en sakkyndig person og dato for kontrollen/servicen skal finnes på apparatet. Apparater som har vært utløst/vært i bruk eller hvor det antas at apparatet ikke er i orden, skal gjennomgå service. Som sakkyndig i denne sammeheng regnes personer i brannvesenet med brannteknisk utdannelse samt andre som har fått opplæring i service/vedlikehold av brannslokningsapparater av minst 40 timers varighet (1 uke) og som har holdt seg «oppdatert» på dette felt. Personer om bord som oppfyller ovennevnte betingelser, kan foreta service av håndslokningsapparater.\nKontroll som angitt i nr. 3 og 4 og 5 skal innføres i fartøyets dekksdagbok."
+   },
+   "hva_er_feil": "Ordet «gjennmgå» er feilskrevet. Riktig skrivemåte er «gjennomgå».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "gjennmgå",
+    "to": "gjennomgå"
+   },
+   "retting_forklart": "Rett «gjennmgå» til «gjennomgå».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-0e8a0e85ab",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 2",
+    "sitat": null,
+    "dokument": "Forskrift om tilskudd til off. tilfluktsrom",
+    "tittel": "Forskrift om statens tilskudd m.v. ved bygging av offentlige tilfluktsrom.",
+    "eli": "https://lovdata.no/eli/forskrift/1984/09/21/1674/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1984/09/21/1674/nor/§2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Ved fullføring og modernisering av offenlige tilfluktsrom som er godkjent utført etter de tidligere krav til byggetrinn eller påbegynt før 1. januar 1971, regnes det med to byggetrinn.\nFørste byggetrinn omfatter ordning av eiendoms- eller bruksrett, sprengnings- og bygningstekniske arbeider samt fremføring av elektrisk kraft, vann og kloakk.\nAnnet byggetrinn omfatter anskaffelse og montering av ventilasjonsanlegg, sanitærinstallasjoner, nødstrømsanlegg og samband m.v."
+   },
+   "hva_er_feil": "Ordet «offenlige» er feilskrevet. Riktig skrivemåte er «offentlige».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "offenlige",
+    "to": "offentlige"
+   },
+   "retting_forklart": "Rett «offenlige» til «offentlige».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-1878ef667a",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 11",
+    "sitat": null,
+    "dokument": "Forskrift om produksjon m.m. av fritidsfartøy mv.",
+    "tittel": "Forskrift om produksjon og omsetning av fritidsfartøy og vannscootere mv.",
+    "eli": "https://lovdata.no/eli/forskrift/2016/01/15/35/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/01/15/35/nor/§11",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Importøren skal bare bringe produkter i omsetning i EØS-området som er i samsvar med forskriften.\n(2) Før et produkt bringes i omsetning skal importøren sikre at\nprodusenten har gjennomført relevant framgangsmåte for samsvarsvurdering\nprodusenten har utarbeidet teknisk dokumentasjon\nprodukter som nevnt i § 7 (1) er påført CE-merking\nproduktet ledsages av dokumentene som kreves i samsvar med § 8 og vedlegg 1 del A nr. 2.5, del B nr. 4, og del C nr. 2\nprodusenten har oppfylt kravene angitt i § 9 sjuende og åttende ledd.\n(3) Dersom importøren har grunn til å tro at et produkt ikke oppfyller kravene i forskriften, skal denne ikke bringe produktet i omsetning før det er brakt i samsvar med forskriften. Dersom produktet utgjør en risiko, skal importøren underrette produsenten og markedstilsynsmyndighetene.\n(4) Importøren skal angi navn, firma eller registrert varemerke og kontaktadresse på produktet. For komponenter hvor dette ikke er mulig merkes emballasjen eller dokument som følger med produktet.\n(5) Importøren skal sikre at produktet følges av instruksjoner og sikkerhetsinformasjon i brukerhåndboken på norsk eller dersom det ikke kan misforstås på svensk eller dansk.\n(6) Når importøren har ansvar for produktet skal det sikres at lagrings- eller transportforhold ikke setter produktets samsvar med kravene i forskriften i fare.\n(7) For å verne forbrukernes helse og sikkerhet skal importøreren når det anses hensiktsmessig med hensyn til den risikoen som er forbundet med et produkt\nta stikkprøver av produkter som er gjort tilgjengelige på markedet\nundersøke og om nødvendig føre et register over klager, produkter som ikke oppfyller kravene, og tilbakekallinger av produkter, samt holde distributører underrettet om slik overvåking.\n(8) Importør som har grunn til å tro at et produkt som de har brakt i omsetning ikke er i samsvar med forskriften, skal straks gjøre nødvendige korrigerende tiltak for å bringe produktet i samsvar med forskriften eller om nødvendig trekke tilbake eller tilbakekalle produktet.\n(9) Når produktet utgjør en risiko, skal importøren umiddelbart underrette vedkommende nasjonale myndigheter i de EØS-statene der de har gjort produktet tilgjengelig på markedet. Det skal særlig gis nærmere opplysninger om produktets manglende samsvar og eventuelle korrigerende tiltak som er truffet.\n(10) Etter at produktet er brakt i omsetning skal importøren i ti år oppbevare en kopi av erklæringen nevnt i § 8 og ha tilhgjengelig den tekniske dokumentasjonen. Denne dokumentasjonen skal på anmodning fremlegges for markedstilsynsmyndighetene.\n(11) Importøren skal på begrunnet anmodning fra markedstilsynsmyndighetene gi all informasjon og dokumentasjon som er nødvendig for å bevise produktets samsvar med forskriften, på et språk som myndigheten lett kan forstå. Importøren skal på anmodning fra nevnte myndighet samarbeide om alle tiltak som er truffet for å fjerne risikoene forbundet med produkter de har brakt i omsetning."
+   },
+   "hva_er_feil": "Ordet «tilhgjengelig» er feilskrevet. Riktig skrivemåte er «tilgjengelig».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "tilhgjengelig",
+    "to": "tilgjengelig"
+   },
+   "retting_forklart": "Rett «tilhgjengelig» til «tilgjengelig».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-23b80a3a69",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 16",
+    "sitat": null,
+    "dokument": "Forskrift om opptak, studier og eksamen, NDH",
+    "tittel": "Forskrift om opptak, studier og eksamen ved Norges Dansehøyskole, NDH (tidligere Den norske balletthøyskole, DNBH)",
+    "eli": "https://lovdata.no/eli/forskrift/2005/08/24/1037/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2005/08/24/1037/nor/§16",
+    "sitat_ordrett_i_korpus": false,
+    "korpustekst": "Studenter binder seg ved innmeldingen til å betale studieavgift for ett år av gangen, dette betales forskuddsvis for ett semester av gangen. Studieavgiften bestemmes av styret.\nHvis høyskolen finner at studenten ikke er skikket for fortsatt studium, har høyskolen anledning til å anmode vedkommende om å avbryte studiet. Slik anmodning treffes med minst to tredels flertall, og betalingen for resterende tid opphører.\nHvis studenten avbryter sitt studium etter eget ønske, er han/hun like fullt forpliktet til å betale den resterende del av studieavgiften.\nDersom studenten avbryter sitt studium på grunn av alvorlig sykdom/ulykke eller andre tvingende grunner, bortfaller de økonomiske forpliktelsene for den resterende del av studieavgiften.\nAlle avgjørelser etter denne paragraf avgjøres av styret med alminnelig flertall. Grunner til avbrytelse må kunne dokumenteres."
+   },
+   "hva_er_feil": "To punkter etter hverandre har samme nummer eller bokstav: nummer 4.",
+   "hvorfor_det_betyr_noe": "En henvisning til nummer 4 i § 16 kan bety to ulike regler.",
+   "holdes_mot": [
+    {
+     "sted": "§ 16",
+     "sitat": "4. Dersom studenten avbryter sitt studium på grunn av alvorlig sykdom/ulykke",
+     "dokument": "Forskrift om opptak, studier og eksamen, NDH",
+     "tittel": "Forskrift om opptak, studier og eksamen ved Norges Dansehøyskole, NDH (tidligere Den norske balletthøyskole, DNBH)",
+     "eli": "https://lovdata.no/eli/forskrift/2005/08/24/1037/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2005/08/24/1037/nor/§16",
+     "sitat_ordrett_i_korpus": false,
+     "korpustekst": "Studenter binder seg ved innmeldingen til å betale studieavgift for ett år av gangen, dette betales forskuddsvis for ett semester av gangen. Studieavgiften bestemmes av styret.\nHvis høyskolen finner at studenten ikke er skikket for fortsatt studium, har høyskolen anledning til å anmode vedkommende om å avbryte studiet. Slik anmodning treffes med minst to tredels flertall, og betalingen for resterende tid opphører.\nHvis studenten avbryter sitt studium etter eget ønske, er han/hun like fullt forpliktet til å betale den resterende del av studieavgiften.\nDersom studenten avbryter sitt studium på grunn av alvorlig sykdom/ulykke eller andre tvingende grunner, bortfaller de økonomiske forpliktelsene for den resterende del av studieavgiften.\nAlle avgjørelser etter denne paragraf avgjøres av styret med alminnelig flertall. Grunner til avbrytelse må kunne dokumenteres."
+    }
+   ],
+   "merknad_om_motkilden": "Funnet er gjort av Lexifina (https://lexifina.com/errors?country=norway&e=acc6278978c95042a4a837f24db1) og er kontrollert her mot Lovdatas tekst.",
+   "retting": {
+    "from": "4. Alle",
+    "to": "5. Alle"
+   },
+   "retting_forklart": "La det siste punktet bli nummer 5.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-24aa166bde",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 50",
+    "sitat": null,
+    "dokument": "Hvitvaskingsloven – hvvl",
+    "tittel": "Lov om tiltak mot hvitvasking og terrorfinansiering (hvitvaskingsloven)",
+    "eli": "https://lovdata.no/eli/lov/2018/06/01/23/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2018/06/01/23/nor/§50",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Ved vurderingen av om det skal nedlegges forbud mot å ha ledelsesfunksjon etter § 48 eller ilegges overtredelsesgebyr etter § 49, skal det blant annet tas hensyn til De samme momentene skal hensyntas ved utmålingen av ovetredelsesgebyr.\novertredelsens grovhet og varighet\novertrederens grad av skyld\novertrederens økonomiske evne\nden rapporteringspliktiges risikovurderinger etter § 7 og rutiner etter § 8\nfordeler som er oppnådd eller kunne ha vært oppnådd ved overtredelsen\nom tredjeparter er påført tap\ngraden av samarbeid med myndighetene\neventuelle tidligere overtredelser av hvitvaskingsloven eller forskrifter med hjemmel i loven"
+   },
+   "hva_er_feil": "Ordet «overtredelsesgebyr» er feilskrevet som «ovetredelsesgebyr».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Lovdata skriver i en fotnote: «Skal vel være «overtredelsesgebyr»».",
+   "retting": {
+    "from": "ovetredelsesgebyr",
+    "to": "overtredelsesgebyr"
+   },
+   "retting_forklart": "Skriv «overtredelsesgebyr».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-2dfb0ecc4b",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 8-7",
+    "sitat": null,
+    "dokument": "Pasient- og brukerrettighetsloven – pbrl",
+    "tittel": "Lov om pasient- og brukerrettigheter (pasient- og brukerrettighetsloven)",
+    "eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§8-7",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Pasient- og brukerombudet skal i rimelig utstrekning gi den som ber om det informasjon, råd og veileding om forhold som hører under ombudets arbeidsområde.\nPasient- og brukerombudet skal gi den som har henvendt seg til ombudet, underretning om resultatet av sin behandling av en sak og en kort begrunnelse for resultatet.\nPasient- og brukerombudet har rett til å uttale sin mening om forhold som hører under ombudets arbeidsområde, og til å foreslå konkrete tiltak til forbedringer. Pasient- og brukerombudet bestemmer selv hvem uttalelsene skal rettes til. Uttalelsene er ikke bindende.\nPasient- og brukerombudet skal underrette tilsynsmyndighetene om tilstander som det er påkrevet at disse følger opp.\nPasient- og brukerombudet skal sørge for å gjøre ordningen kjent."
+   },
+   "hva_er_feil": "Ordet «veileding» er feilskrevet. Riktig skrivemåte er «veiledning».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "veileding",
+    "to": "veiledning"
+   },
+   "retting_forklart": "Rett «veileding» til «veiledning».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-3168877806",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 8-3",
+    "sitat": null,
+    "dokument": "Skatteloven – sktl",
+    "tittel": "Lov om skatt av formue og inntekt (skatteloven)",
+    "eli": "https://lovdata.no/eli/lov/1999/03/26/14/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/1999/03/26/14/nor/§8-3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Dersom beholdningen av rein er redusert i inntektsåret med minst en tredjedel som følge av salg til slakt, salg av livdyr eller tap av dyr, gis reineier fradrag i inntekt av reindrift for avsetning til avviklings- og omstillingsfond. Fradrag på grunn av salg av livdyr gis bare når områdestyret etter reindriftsloven har gitt skriftlig underretning om at salget vil fremme nødvendig omstilling i reindriftsnæringen.\n(2) Avsetningsbeløpet kan for det enkelte år sammen med andre fradragsberettigede fondsavsetninger utgjøre høyst 80 prosent av det beløp inntekten av reindrift eventuelt ved gjennomsnittsfastsetting etter § 14-83 fastsettes til. Avsetningsbeløpet kan ikke være mindre enn 30 000 kroner.\n(3) Fradrag for avsetning gis bare dersom skattyteren innen utløpet av fristen for å levere skattemelding har satt avsetningsbeløpet inn på særskilt konto i innenlandsk bank. Fradraget skal dokumenteres med erklæring fra banken om at skattekontoret vil få skriftlig underretning når det skjer bevegelse på kontoen eller innskuddet stilles som sikkerhet for gjeld.\n(4) Fører skattleggingen til at skattyteren kunne ha foretatt større avsetning enn det beløp skattyteren regnet med som maksimum, er det adgang til å øke fradraget tilsvarende, forutsatt at økningen utgjør minst 5 000 kroner.\n(5) Beløp som det er gitt fradrag for etter bestemmelsene foran, skal legges til skattyterens inntekt – eventuelt ved gjennomsnittsfastsetting etter § 14-83 – for det året eller de årene midlene på bankkontoen heves. Skattlegging skal skje senest ved skattefasttingen for det syvende året etter at det ble gitt fradrag for beløpet. Rentebeløp som godskrives fondskontoen, behandles på samme måte. Innestående midler anses som hevet dersom de stilles som sikkerhet for gjeld. Skattyteren anses for å ha disponert over fondsmidlene i samme rekkefølge som beløpene ble avsatt. Ved skattlegging av fondsmidler gjelder bestemmelsen i § 6-90 annet ledd tilsvarende.\n(6) Disponerte avsetningsbeløp som legges til skattyterens inntekter etter femte ledd, kan ikke danne grunnlag for ny avsetning etter første ledd.\n(7) Ved skattyterens død skal avsatte midler på fondskontoen skattlegges i dødsåret. Dødsboet eller gjenlevende ektefelle eller arving som overtar reindriftsvirksomheten udelt, trer likevel inn i avdødes rettigheter og plikter etter denne paragraf.\n(8) Ved skattyterens konkurs skal avsatte midler på fondskontoen skattlegges i det året konkursen åpnes.\n(9) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf."
+   },
+   "hva_er_feil": "Ordet «skattefasttingen» er feilskrevet. Det skal være «skattefastsettingen».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "skattefasttingen",
+    "to": "skattefastsettingen"
+   },
+   "retting_forklart": "Rett «skattefasttingen» til «skattefastsettingen».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-3e08454e0a",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 8-4",
+    "sitat": null,
+    "dokument": "Kjøretøyforskriften",
+    "tittel": "Forskrift om tekniske krav og godkjenning av kjøretøy, deler og utstyr (kjøretøyforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor/§8-4",
+    "sitat_ordrett_i_korpus": false,
+    "korpustekst": "Generelt\nBestemmelsene i denne paragraf gjelder for buss med 17 eller flere passasjerplasser foruten føreren (se dog nr. 24) som ikke omfattes av § 8-1. Bestemmelsene gjelder i tillegg til bestemmelsene i andre kapitler i denne forskrift.\nDefinisjoner\nBussklasse: Det transportområde bussen er konstruert for og beregnet brukt til. En buss kan være slik konstruert at den kan brukes i mer enn en klasse, men skal da godkjennes særskilt for hver klasse. Bussklassen(e) skal føres inn i vognkortet, f.eks. «Buss kl. 3».\nBussklasse 1. Buss som har mer enn 45% av det totale passasjerantallet registrert for ståplasser.\nBussklasse 2. Buss som har opptil 45% av det totale passasjerantallet registrert for ståplasser.\nBussklasse 3. Buss som er innrettet til særlige formål. (Herunder turbilkjøring).\nLeddbuss: Buss av klasse 1, 2 eller 3 som består av to separate passasjerkabiner. Disse er ved hjelp av en leddseksjon forbundet med hverandre på en slik måte at kabinene kan svinges og vris i forhold til hverandre samtidig som passasjerene fritt kan passere fra den ene kabinen til den andre.\nServicedør: Dør som under normale forhold brukes av passasjeren for på- og avstigning. Enkel dør gir passasjermulighet for en personrekke, mens dobbel dør gir passasjermulighet for to personrekker side ved side.\nNødutgang: Utgang beregnet for evakuering av bussen når servicedørene ikke kan brukes, ikke er tilgjengelige eller ikke gir tilstrekkelig rask evakuering. Nødutgang kan være:\nNødutgangsdør: Dør i tillegg til servicedørene som er beregnet for utgang for passasjerene i nødstilfelle.\nNødutgangsvindu: Vindu som i nødstilfelle kan gi utgangsmulighet for passasjerene.\nDobbelt nødutgangsvindu: Nødutgangsvindu som har så stor lysåpning at en tenkt vertikaldeling på midten vil gi to separate nødutgangsvinduer som hver for seg oppfyller kravene til dimensjoner og adkomst.\nNødutgangsluke: Luke i taket beregnet som utgang for passasjerene i nødstilfelle.\nGulv: Den del av karosseriet som danner bæreflate for stående passasjerer, føreren og setefestene. Med gulvhelling menes hellingen i forhold fra horisontalplanet målt i%.\nMidtgang: Sammenhengende passasje fra servicedør til sete eller seterad. Trappetrinn og arealer foran seter, som er beregnet til passasjerer som sitter på setet, dvs. arealer med dybde 300 mm foran seter som er beregnet til passasjerernes føtter, anses ikke som midtgang.\nPassasjersete: Den komplette enhet bestående av setepute, seterygg og seteunderstell. Seteputen kan være av typen hvor seteputen automatisk slåes opp.\nKlappsete: Sete som ikke er passasjersete. Klappsete har ikke vanlig seterygg og er av enklere konstruksjon. Klappsete regnes ikke med i antall sitteplasser.\nGuidesete: Sete som ikke er passasjersete, og som bare brukes av guide. Setet kan ha setepute som automatisk slåes opp og understell som kan vippes frem, men som er låst i normal stilling.\nKarosseri\nKollisjonsbeskyttelse Buss skal i frontvegg og på begge langsider ha kollisjonsbeskyttelse i en forutsatt risikosone i bussens front og sider på et avsnitt liggende i 1.000 og 1.500 mm over marken. Høyden skal ved nedre begrensning måles ved tjenestevekt og den øvre begrensningen ved totalvekt. Beskyttelse skal være av nedenfor spesifisert utførelse. Kollisjonsbeskyttelse i front og sider kan inngå som bærende del i bussens karosseri eller utgjøre en separat konstruert detalj med solid innfesting i karosseristammen. Front respektive sidebeskyttelse ifølge ovennenvnte skal ha minst den styrke som oppnås med en 2,5 mm respektive 1,25 mm tykk stålplate med en bruddgrense på minst 420 N/mm2 (42 kp/mm2 ) og en forlengning ved brudd på minst 20%. Ved bruk av aluminium skal det i front- og sidebeskyttelse benyttes materialer som minst har den styrken som oppnås med en 3,4 respektive 1,7 mm tykk plate med en bruddgrense på minst 330 N/mm2 og en forlengning ved brudd på minst 10%. Beskyttelsesplaten kan være oppdelt i seksjoner under forutsetning av at seksjonenes innbyrdes forbindelse og deres fastsetting mot karosseriet er slik at holdfastheten tilsvarer den ved hel plate. Frontbeskyttelse skal være plassert med øverste kant i høyde med vinduslinjen, men behøver ikke være plassert høyere enn 1.500 mm over marken om vinduslinjen ligger høyere. Beskyttelsen skal være minst 500 mm høy, og strekke seg over hele kjøretøyets bredde. På den siden hvor føreren er plassert skal platen fortsette langs karosseriets side til minst i høyde med bakerste delen av førerstolen i dens bakerste posisjon. Beskyttelsens nedre kant skal minst gå ned til 1.000 mm over marken eller til nærmeste gulvflate om denne ligger lavere enn 1.000 mm over marken. Nødvendig avbrudd for radiator, lyktebrønner og andre aggregat kan gjøres. Vindusrute med lavere plassert nedre kant enn 1.300 mm over marken, skal, om foreskrevet beskyttelse ikke finnes innenfor vinduet, holdfasthetsmessig være analogt med de i tredje og fjerde ledd angitte krav gjeldende vinduets areal under høyden 1.300 mm. Sidebeskyttelse skal være plassert på karosseriets begge sider med øverste kant i høyde med vinduslinje, men behøver ikke være plassert høyere enn 1,5 m over marken, om vinduslinjen ligger høyere. Beskyttelsen skal være minst 0,5 m høy, og strekke seg fra frontbeskyttelsen langs karosserisiden til bussens bakre ende med avbrudd for døråpninger. Beskyttelsens nedre kant skal minst gå ned til nærmeste gulvflater om disse ligger lavere enn 1 m over marken. Ligger passasjerkupeens gulvnivå høyere enn 1 m over marknivå, trenger beskyttelsen ikke gå lenger ned enn dette nivå. Ligger gulvnivået høyere enn 1,5 m over marknivå, kreves det ikke sidebeskyttelse. Se fig. 2. Fig. 2\nTakstyrke Det må kunne bevises, ved beregning eller en annen godtagbar metode, at takkonstruksjonen er sterk nok til å motstå en jevnt fordelt statisk belastning på taket som er lik den tillatte totalvekt (PT) på kjøretøyet opp til maksimum 10 tonn.\nLuker for bagasjerom Dører og luker i sider og bakvegg skal være hengslet eller på tils [...]"
+   },
+   "hva_er_feil": "Ordet «passsasjer» er feilskrevet. Riktig skrivemåte er «passasjer».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "passsasjer",
+    "to": "passasjer"
+   },
+   "retting_forklart": "Rett «passsasjer» til «passasjer».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-4f39eed634",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 4-6",
+    "sitat": null,
+    "dokument": "Forskrift om høyere yrkesfaglig utdanning ved Nordland fagskole",
+    "tittel": "Forskrift om høyere yrkesfaglig utdanning ved Nordland fagskole",
+    "eli": "https://lovdata.no/eli/forskrift/2025/12/16/3020/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2025/12/16/3020/nor/§4-6",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) En student har rett til å framstille seg til sluttvurdering når alle arbeidskrav iht. studieplanen i hvert enkelt emne er godkjent.\n(2) En student har rett til å fremstille seg tre ganger til sluttvurdering i samme emne.\n(3) For ikke bestått praksis, gis det det adgang til å ta praksisperioden en gang til, hvis ikke annet er bestemt i studieplanen.\n(4) For å få sluttvurdering må studenten ha betalt semesteravgift og eventuelle andre studieavgifter innen fastsatt frist. Hvis en student skal melde seg opp til ny sluttvurdering må dette gjøres i henhold til gjeldende frister, jf. informasjon på fagskolens nettside.\n(5) Når en student ikke fullfører studiet eller et emne innen normert studietid, og det i mellomtiden er gjort vesentlige endringer i studieplanen, gjelder retten til å fullføre etter den opprinnelige planen i tre år etter at endringen ble gjort gjeldende.\n(6) En student som trekker seg fra sluttvurdering uten gyldig grunn, regnes for å ha framstilt seg til sluttvurdering. Gyldig grunn er sykdom eller velferdsgrunner og skal være dokumentert. Slik dokumentasjon skal leveres/være poststemplet senest tre uker etter dato for sluttvurdering/."
+   },
+   "hva_er_feil": "Ordet «det» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "det det",
+    "to": "det"
+   },
+   "retting_forklart": "Stryk det ene «det».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-57c6aea4fc",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 34",
+    "sitat": null,
+    "dokument": "Forskrift om flyttbare produksjonsinnretninger",
+    "tittel": "Forskrift for flyttbare innretninger med produksjonstekniske installasjoner og utstyr",
+    "eli": "https://lovdata.no/eli/forskrift/1994/02/10/123/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1994/02/10/123/nor/§34",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Den flyttbare innretningen skal være konstruert og ha et arrangement som forhindrer at det oppstår akutt foruresning fra fra fartøyets lagrings eller losseoverføringssystem. Prosedyrer for operering av arrangement skal inntas i operasjonsmanualen."
+   },
+   "hva_er_feil": "Ordet «foruresning» er feilskrevet. Riktig skrivemåte er «forurensning».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "foruresning",
+    "to": "forurensning"
+   },
+   "retting_forklart": "Rett «foruresning» til «forurensning».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-5869562e86",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 68",
+    "sitat": null,
+    "dokument": "Vernepliktsforskriften",
+    "tittel": "Forskrift om verneplikt og heimevernstjeneste (vernepliktsforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2017/06/16/779/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2017/06/16/779/nor/§68",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Hvis en virksomhet som ivaretar samfunnets kritiske funksjoner har fått avslag på en søknad om fritak for en tilsatt, kan virksomheten klage på avslaget. Klagen skal sendes til Forsvaret, med kopi til det koordinerende forvaltingsorganet. Klagefristen er 3 uker etter at virksomheten ble underrettet om avslaget.\nHvis Forsvaret vil opprettholde avslaget på en søknad om fritak, skal Forsvaret og det koordinerende forvaltningsorganet prøve å komme til enighet. Forsvarsdepartementet avgjør saker som Forsvaret og det koordinerende forvaltningsorganet ikke blir enige om.\nForsvaret skal informere virksomheten og det koordinerende forvaltningsorganet skriftlig om utfallet av klagebehandlingen."
+   },
+   "hva_er_feil": "Ordet «forvaltingsorganet» er feilskrevet. Riktig skrivemåte er «forvaltningsorganet».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "forvaltingsorganet",
+    "to": "forvaltningsorganet"
+   },
+   "retting_forklart": "Rett «forvaltingsorganet» til «forvaltningsorganet».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-59167fe5d9",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Kjernejournalforskriften",
+    "tittel": "Forskrift om nasjonal kjernejournal (kjernejournalforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2013/05/31/563/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2013/05/31/563/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "En nasjonal kjernejournal kan opprettes for alle personer som omfattes av pasient- og brukerettighetsloven § 1-2 og som har fødselsnummer eller D-nummer.\nDen registrerte har rett til å reservere seg mot behandling av helseopplysninger i registeret."
+   },
+   "hva_er_feil": "Ordet «brukerettighetsloven» er feilskrevet. Riktig skrivemåte er «brukerrettighetsloven».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "brukerettighetsloven",
+    "to": "brukerrettighetsloven"
+   },
+   "retting_forklart": "Rett «brukerettighetsloven» til «brukerrettighetsloven».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-59ad77341f",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 6-11",
+    "sitat": null,
+    "dokument": "Samtrafikkforskriften",
+    "tittel": "Forskrift om samtrafikkevnen i jernbanesystemet (samtrafikkforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2021/09/09/2742/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2021/09/09/2742/nor/§6-11",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Dersom søkeren ønsker å utvide bruksområdet for et kjørety som allerede har fått tillatelse, skal dokumentasjonen suppleres med de dokumentene som er relevante for utvidelsen av bruksområdet. Søkeren skal oversende dokumentasjonen til Byrået, som kan gi en oppdatert tillatelse som omfatter det utvidede bruksområdet.\nDersom søkeren har mottatt en kjøretøytillatelse av Statens jernbanetilsyn og ønsker å utvide bruksområdet i Norge, skal søkeren supplere dokumentasjonen med de dokumentene som er relevante for utvidelsen av bruksområdet. Søkeren skal oversende dokumentasjonen til Statens jernbanetilsyn som kan gi en oppdatert tillatelse som omfatter det utvidede bruksområdet."
+   },
+   "hva_er_feil": "Ordet «kjørety» er feilskrevet. Riktig skrivemåte er «kjøretøy».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "kjørety",
+    "to": "kjøretøy"
+   },
+   "retting_forklart": "Rett «kjørety» til «kjøretøy».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-5be5ec32db",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 8-1",
+    "sitat": null,
+    "dokument": null,
+    "tittel": null,
+    "eli": "https://lovdata.no/eli/forskrift/2026/12/11/2789/nor",
+    "korpus": "ikke_i_korpus"
+   },
+   "hva_er_feil": "Setningen er ikke fullført. Det mangler et årstall etter «høsten».",
+   "hvorfor_det_betyr_noe": "Leseren får ikke vite når forskriften sist ble endret. Det har lite å si for reglene.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": null,
+   "retting_forklart": "Fagskolen må sette inn riktig årstall eller ta ut setningen.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-64d5c42784",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 25",
+    "sitat": null,
+    "dokument": "Forskr. om bankansattes representasjonsrett",
+    "tittel": "Forskrift om de ansattes rett til representasjon i sparebankenes og forretningsbankenes styrende organer.",
+    "eli": "https://lovdata.no/eli/forskrift/1977/12/23/9386/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1977/12/23/9386/nor/§25",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Foregår valget som forholdstallsvalg, gjelder følgende regler ved gjennomføringen av valget:\nForslag må være undertegnet av minst 10 personer med stemmerett.\nForslagsrett har også lokal fagforening.\nForslaget må fremmes i form av en liste som inneholder like mange navn som det antall medlemmer og varamedlemmer som skal velges. Navnene føres opp i den rekkefølge de forslås valgt.\nForslagene må inneholde tydelig betegnelse av kandidatene ved for- og etternavn og opplysning om hvor i banken kandidaten arbeider. Dersom det i banken er mer enn 1/3 kvinnelige ansatte, skal det på hver liste være foreslått minst 1/3 kvinnelige kandidater.\nValgstyret utarbeider stemmesedler i samsvar med de godkjente forslag.\nDen som har stemmerett kan bare stemme på en av de godkjente lister. Det er ikke anledning til å foreta kumulasjon eller andre endringer, tilføyelser eller strykninger på stemmesedlene. Slike endrede eller merkede stemmesedler skal kjennes ugyldige.\nVervene skal fordeles på listene i forhold til det antall stemmer hver liste har oppnådd, på følgende måte:\nMan fører opp de kvotienter som fremkommer når hver listes stemmetall etter hvert deles med 1,4, 3, 5, 7 osv. inntil hver listes stemmetall er delt opp et antall ganger som svarer til det største antall medlemmer listen kan ventes å få. Den første medlemsplass tilfaller den liste som har den største kvotient. Neste plass tilfaller den liste som har den nest største kvotient osv. Hvis flere lister har samme kvotient, avgjøres det ved loddtrekning hvilken liste vervet skal tilfalle.\nKandidatene er valgt i den rekkefølge de er ført opp på listene."
+   },
+   "hva_er_feil": "Ordet «forslås» er feilskrevet. Riktig skrivemåte er «foreslås».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "forslås",
+    "to": "foreslås"
+   },
+   "retting_forklart": "Rett «forslås» til «foreslås».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-6903073814",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 4-2",
+    "sitat": null,
+    "dokument": "Foretakspensjonsloven – ftpensjl",
+    "tittel": "Lov om foretakspensjon (foretakspensjonsloven)",
+    "eli": "https://lovdata.no/eli/lov/2000/03/24/16/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2000/03/24/16/nor/§4-2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Opptjent ytelsesbasert alderspensjon for et medlem skal til enhver tid utgjøre en så stor del av full alderspensjon for medlemmet i henhold til pensjonsplanen, som medlemmets pensjonsgivende tjenestetid fra medlemmet er opptatt i pensjonsordningen og til beregningstidspunktet utgjør i forhold til den tjenestetid ved nådd opptjeningsalder som kreves for rett til full pensjon (lineær opptjening). Den pensjonsgivende tjenestetiden som kreves for at et medlem skal ha rett til full alderspensjon, beregnes for det enkelte medlem og utgjør tiden fra medlemmet er opptatt i pensjonsordningen og og til medlemmet vil nå den opptjeningsalder som er fastsatt i regelverket, likevel slik at det i alle tilfelle skal kreves en tjenestetid ved nådd opptjeningsalder som minst tilsvarer kravet til tjenestetid fastsatt i regelverket etter § 4-3 første ledd.\n(2) Har pensjonsordningen engangsbetalt alderspensjon, skal opptjent pensjon til enhver tid utgjøre summen av de rettigheter til pensjon som medlemmet har ervervet i samsvar med regelverket og beregningsgrunnlaget for pensjonsordningen. Avkastning i tillegg til midler tilført etter beregningsgrunnlaget skal hvert år benyttes som engangspremie for forhøyelse av opptjent pensjon. Forvaltes midler knyttet til alderspensjon med kollektivt investeringsvalg etter § 11-1 a eller med investeringsvalg for det enkelte medlem etter § 11-2, skal opptjent pensjon likevel ikke overstige den rett til pensjon som etter beregningsgrunnlaget for pensjonsordningen motsvarer den premiereserven medlemmet har opptjent til enhver tid."
+   },
+   "hva_er_feil": "Ordet «og» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "og og",
+    "to": "og"
+   },
+   "retting_forklart": "Stryk det ene «og».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-6fb99722fe",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 18",
+    "sitat": null,
+    "dokument": "Forskrift om alkolås, alkolåsverksteder mv.",
+    "tittel": "Forskrift om alkolås, alkolåsverksteder mv.",
+    "eli": "https://lovdata.no/eli/forskrift/2018/05/30/777/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2018/05/30/777/nor/§18",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Den som er gitt godkjenning som alkolåsverksted skal etablere og ajourholde et kvalitetsstyringssystem for alkolåsverkstedets aktiviteter knyttet til arbeid med alkolås slik dette er definert i denne forskrift og nærmere avgrenses i Statens vegvesens vedtak om godkjenning. Systemet skal utarbeides og ajourholdes i samarbeid med ansvarlig leder og personalet.\nFormålet med kvalitetsstyringssystemet er å sikre riktig kvalitet på arbeidet, at arbeid med alkolås oppfyller kravene i denne forskrift og gjennom kontinuerlig forbedring bidrar til økt kundetilfredshet.\nKvalitetsstyringssystemet skal inneholde nødvendige beskrivelser, prosedyrebeskrivelser og krav til registreringer for å sikre formålet. Med prosedyrebeskrivelse menes et dokument som angir fremgangsmåten for å utføre en aktivitet eller arbeidsprosess. Med registreringer menes et dokument som beviser oppnådd resultat eller gjennomførte aktiviteter.\nKvalitetsstyringssystemet skal som minimum inneholde følgende:\nBeskrivelse av hvordan arbeidet på alkolås er organisert; hvilke roller som inngår, hvilke oppgaver (arbeidsinstruks) som er knyttet til de ulike rollene og hvem som til enhver tid innehar de ulike rollene\nBeskrivelse av hvilke krav til kompetanse som gjelder ved tilsetting i de ulike rollene, virksomhetens plan for vedlikehold av kompetanse samt registreringer av de ansattes faktiske kompetanse.\nProsedyrebeskrivelse for og registreringer av kalibrering og periodisk vedlikehold av utstyr, herunder registreringer av nødvendige sertifikater og godkjenningsattester for teknisk utstyr.\nBeskrivelse av hvilke tjenester virksomheten tilbyr, registreringer av eventuelle samarbeidsavtaler (utstyr og kjøp av tjenester).\nProsedyrebeskrivelse for gjennomføring av arbeid på med alkolås, herunder dokumentasjon på monteringsinstruksjon, installasjonsbekreftelse, navn på installatøren som utfører arbeid med alkolåsen og hvilket kjøretøy arbeidet ble utført på.\nProsedyrebeskrivelse for og registreringer av kontroll med kvaliteten på utført arbeid.\nProsedyrebeskrivelse for behandling av elektroniske data tilknyttet alkolåsen.\nProsedyrebeskrivelse for og registeringer av avvikshåndtering.\nAnsvarlig leder plikter å føre tilsyn med at arbeidet organiseres og gjennomføres slik dette er fastsatt i kvalitetsstyringssystemet.\nKvalitetsstyringssystemet skal dokumenteres skriftlig. Dokumentasjonen skal til enhver tid være tilgjengelig for tilsynsmyndigheten."
+   },
+   "hva_er_feil": "Ordet «registeringer» er feilskrevet. Riktig skrivemåte er «registreringer».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "registeringer",
+    "to": "registreringer"
+   },
+   "retting_forklart": "Rett «registeringer» til «registreringer».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-701b3e4b59",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 5",
+    "sitat": null,
+    "dokument": "Resolusjon om vitenskapelige undersøkelser",
+    "tittel": "Resolusjon om vitenskapelige undersøkelser etter naturforekomster på den norske kontinentalsokkel m.v.",
+    "eli": "https://lovdata.no/eli/forskrift/1969/01/31/2/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1969/01/31/2/nor/§5",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Skriftlig ansøkning om vitenskapelig undersøkelsestillatelse må være kommet inn til departementet innen 30 dager før undersøkelsen aktes påbegynt. Dersom ansøkningen ikke er avfattet på norsk, skal oversettelse til norsk vedlegges. Bilag bør foreligge på norsk eller engelsk.\nAnsøkningen skal innenholde opplysninger om:\nNavn, adresse og nasjonalitet til den institusjon, person m.v. som undersøkelsene skal utføres for, og opplysninger om hvem som skal være kontaktmann overfor norske myndigheter.\nNavn, adresse og nasjonalitet til den eller de personer, institusjoner m.v. som skal utføre undersøkelsene.\nHvilke undersøkelser som ønskes foretatt, formålet med undersøkelsene, når undersøkelsene aktes påbegynt og avsluttet og angivelse av de områder hvor disse aktes utført.\nUndersøkelsesmetodene, opplysninger om fartøyer, luftfartøyer eller andre flytende eller luftbårne gjenstander som aktes benyttet til undersøkelsene.\nHvorvidt seismiske undersøkelser aktes utført. I så fall skal opplyses hvilke undersøkelsesmetoder og hvilke typer sprengstoff som aktes brukt, samt størrelsen av ladningene og sprengdybder. Det skal også opplyses om undersøkelsesfartøyene er utstyrt med radar, ekkolodd, sonar (asdic) eller andre godkjente fiskesøkeinstrumenter.\nI hvilken utstrekning undersøkelsene vil bli utført fra norsk landterritorium, såvidt mulig med angivelse av norsk havn, flyplass eller andre norske områder som ønskes brukt som basis for undersøkelsene. Departementet kan kreve tilleggsopplysninger."
+   },
+   "hva_er_feil": "Ordet «innenholde» er feilskrevet. Riktig skrivemåte er «inneholde».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "innenholde",
+    "to": "inneholde"
+   },
+   "retting_forklart": "Rett «innenholde» til «inneholde».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7525b604fb",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 5-11",
+    "sitat": null,
+    "dokument": "Forskrift om opptak, studium og eksamen ved Skrivekunstakademiet i Hordaland",
+    "tittel": "Forskrift om opptak, studium og eksamen ved Skrivekunstakademiet i Hordaland",
+    "eli": "https://lovdata.no/eli/forskrift/2017/03/14/324/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2017/03/14/324/nor/§5-11",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Det skal nyttast ekstern sensor avsluttande eksamen og ved klagesensur.\nEkstern evaluering av vurderingsordninga, jf. lov om universiteter og høgskoler § 3-9, kan verte gjennomført for for eitt eller fleire årsstudium samla.\nSom element i ei ekstern evaluering av vurderingsordninga kan inngå:\ngjennomgang av vurderingsordninger nedfelt i emnebeskrivinger og studieplanar\nevaluering av eksamensoppgåver og vurderingskriterium som inngår i dei aktuelle årsstudia\nstikkprøvekontroll av vurderingar gjennomført av intern sensor.\nEkstern sensor:\ner oppnemnd av dagleg leiar etter delegasjon frå styret\nkan ikkje vere tilsett ved høgskulen, eller ha hatt ansvar for undervisning ved høgskulen i same studieår som eksamen finn stad\nmå vere tilsett på nivå som minst høgskulelektor- eller førstestilling ved universitet, høgskule eller annan forskningsinstitusjon, på annen måte ha dokumentert relevant fagleg kompetanse på tilsvarende nivå innan aktuelt fagområde, eller gjennom yrkespraksis vere særleg kvalifisert innan aktuelt fagområde.\nDen som påtek seg eit sensoroppdrag, har plikt til å overhalde lovens hovedregel om tre vekers sensurfrist. Med tre veker forstås 15 arbeidsdagar. Ved ny sensur som følgje av klage, eller bytte av sensor som følgje av uforutsett forfall, reknast sensurfristen frå det tidspunkt ny sensor er oppnemnd.\nDersom to interne sensorar i fellesskap skal fastsette karakter, og det ikkje er mogleg å oppnå semje om eit felles sensurvedtak, vert karakteren avgjort av ein tredje, ekstern sensor. Denne skal gjerast kjent med dei første sensoranes karakterframlegg med grunngjeving. Ved bruk av ekstern sensor vil vedkommandes vurdering vere avgjerande ved eventuell usemje om karakter.\nSensur vert kunngjort på den måten høgskulen sjølv bestemmer. Offentleggjering av sensur skal ikkje innehalde kandidatens navn.\nVed bedømming av munnleg eksamen og eksamenar/deleksamenar der vurderingsgrunnlaget består av praktiske presentasjoner og utøvende prestasjoner som etter sin art ikkje let seg etterprøve og difor ikkje kan påklagast, skal det nyttast to sensorar, enten to interne eller ein intern og ein ekstern."
+   },
+   "hva_er_feil": "Ordet «for» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "for for",
+    "to": "for"
+   },
+   "retting_forklart": "Stryk det ene «for».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7686afdcf2",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 91",
+    "sitat": null,
+    "dokument": "Pengespillforskriften",
+    "tittel": "Forskrift om pengespill (pengespillforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2022/11/17/1978/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2022/11/17/1978/nor/§91",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "En søker skal betale 3 000 kroner i gebyr for en tillatelse til å tilby pengespill med omsetning inntil 100 millioner kroner etter § 43. Gis det tillatelse til å tilby slikt pengespill ved bruk av skrapelodd, er gebyret 6 000 kroner.\nOrganisasjoner som har tillatelse etter § 43, skal også betale et gebyr på 300 kroner per per trekning Lotteritilsynet foretar, jf. § 47."
+   },
+   "hva_er_feil": "Ordet «per» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "per per",
+    "to": "per"
+   },
+   "retting_forklart": "Stryk det ene «per».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-775a3689c1",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 12",
+    "sitat": null,
+    "dokument": "Forskrift om kontroll av dykkesystem",
+    "tittel": "Forskrift om kontroll av dykkesystem m.m. på norske skip i sjøen.",
+    "eli": "https://lovdata.no/eli/forskrift/1984/04/10/940/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1984/04/10/940/nor/§12",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Det skal på skipet være anordnet et evakueringssystem som er egnet til forsvarlig evakuering av alle dykkere under trykk til en posisjon hvor skipet ikke representerer noen fare for dykkerne.\nEvakueringssystemet skal omfatte en hyperbarisk livbåt eller en evakueringsenhet som gir tilsvarende sikkerhet.\nBenyttes hyperbarisk livbåt, skal denne konstrueres, bygges og utrustes i samsvar med de til enhver tid gjeldende krav til livbåter, så langt dette er praktisk mulig ut ifra livbåtens speswielle funksjon som evakueringsenhet for dykkere under trykk.\nFor temporære dykkesystemer kan andre evakueringssystemer enn de som er nevnt i pkt. 2, ovenfor godtas i hvert enkelt tilfelle.\nUtsettingsarrangementet skal så langt det er praktisk mulig, på skip tilfredsstille de til enhver tid gjeldende krav til utsettingsarrangement for redningsmidler og for båter som fires og heises med personer om bord.\nTiden fra siste dykker går inn i evakueringsenheten og til denne er 100 m fra skipet skal ikke overstige 15 min.\nEvakueringsenheten skal ha et forråd som kan opprettholde livsviktige funksjoner til dykkerne er brakt i sikkerhet og være utstyrt slik at atmosfæren kan overvåkes og reguleres.\nEvakueringsenheten skal ha medisinsluse og være utstyrt slik at dykkerene kan puste uavhengig av atmosfæren."
+   },
+   "hva_er_feil": "Ordet «speswielle» er feilskrevet. Riktig skrivemåte er «spesielle».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "speswielle",
+    "to": "spesielle"
+   },
+   "retting_forklart": "Rett «speswielle» til «spesielle».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-77be76ab82",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 3",
+    "sitat": null,
+    "dokument": "Forskr. om utenlandsk transport i Norge",
+    "tittel": "Forskrifter om kontroll av utenlandsk registrerte kjøretøyers transport i Norge.",
+    "eli": "https://lovdata.no/eli/forskrift/1978/04/11/1/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1978/04/11/1/nor/§3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Skjer transporten uten tillatelse, hvis slik kreves, eller i strid med inngått avtale eller bestemmelser som gjelder for tillatelsen, skal Tollvesenet nekte fortsatt transport. Vedtak om avvising, underretning om vedtaket og begrunnelse gis i regelen muntlig. Vedtak om avvising eller bortvising iverksettes straks.\nKjøretøy som befinner seg i Norge, skal umiddelbart føres ut av riket. Føreren av kjøretøyet skal likevel først gis anledning til å få spørsmålet om avvising eller bortvising muntlig forlelagt for Samferdselsdepartementet. Det samme gjelder spørsmålet om oppsettende virkning av klage, og om dispensasjon fra bestemmelsene i disse forskrifter. Han skal også orienteres om retten til senere å klage skriftlig til Samferdselsdepartementet."
+   },
+   "hva_er_feil": "Ordet «forlelagt» er feilskrevet. Riktig skrivemåte er «forelagt».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "forlelagt",
+    "to": "forelagt"
+   },
+   "retting_forklart": "Rett «forlelagt» til «forelagt».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7994a3daf2",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 5-5",
+    "sitat": null,
+    "dokument": "Forskrift om graden philosophiae doctor ved Samisk høgskole",
+    "tittel": "Forskrift om graden philosophiae doctor ved Samisk høgskole",
+    "eli": "https://lovdata.no/eli/forskrift/2019/11/12/2240/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2019/11/12/2240/nor/§5-5",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Frivillig avslutning\nKandidaten og fagavdelingen kan avtale at doktorgradsutdanningen avsluttes før avtalt tid. Ved frivillig avslutning av doktorgradsutdanningen skal det inngås en egen avtale om hvordan spørsmål knyttet til for eksempel arbeidssforhold, finansiering, rettigheter og resultater skal løses.\nOm kandidaten ønsker å skifte prosjekt eller overgang til annet program, skal kandidaten søke nytt opptak på grunnlag av det nye prosjektet.\nTvungen avslutning\nDOS kan vedta avslutning av doktorgradsutdanningen før avtalt tid. Tvungen avslutning kan vedtas hvis minst ett av følgende forhold foreligger:\nVesentlig forsinkelse i gjennomføringen av opplæringsdelen, grunnet forhold som kandidaten selv rår over.\nGjentatte eller vesentlige brudd fra kandidatens side på informasjons-, oppfølgings- eller rapporteringsplikt, jf. § 10-1.\nForsinkelse i fremdriften av forskningsprosjektet som er av en slik art at det skaper begrunnet tvil om kandidaten vil kunne fullføre prosjektet innenfor avtalt tid. For å danne grunnlag for tvungen avslutning må forsinkelsen skyldes forhold som kandidaten selv rår over.\nBrudd på de forskningsetiske retningslinjer som gjelder for fagområdet. Dette gjelder også fusk, som rammes av reglene i universitets- og høyskoleloven, § 4-7.\nKandidatens opptreden bryter med den tillit som må foreligge mellom universitet og kandidat under gjennomføringen, herunder straffbare forhold knyttet til gjennomføringen av doktorgradsutdanningen.\nVedtak om tvungen avslutning fattes av DOS.\nDoktorgradskandidater kan sies opp fra sin stilling når det er saklig grunn i virksomhetens eller tjenestemannens forhold, jf. lov om statens ansatte mv. (statsansatteloven) § 19 og § 20, eller avskjediges i henhold til § 26."
+   },
+   "hva_er_feil": "Ordet «arbeidssforhold» er feilskrevet. Riktig skrivemåte er «arbeidsforhold».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "arbeidssforhold",
+    "to": "arbeidsforhold"
+   },
+   "retting_forklart": "Rett «arbeidssforhold» til «arbeidsforhold».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7a6f5e2495",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 1",
+    "sitat": null,
+    "dokument": "Forskrift om utgifter til jordmorhjelp",
+    "tittel": "Forskrift om stønad til dekning av utgifter til jordmorhjelp",
+    "eli": "https://lovdata.no/eli/forskrift/2019/08/13/1061/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2019/08/13/1061/nor/§1",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Det ytes stønad stønad til dekning av utgifter til jordmorhjelp ved svangerskapskonsultasjoner, veiledning i familieplanlegging og ved fødsel utenfor institusjon.\nDet er et vilkår for rett til stønad ved svangerskapskonsultasjoner og veiledning i familieplanlegging at jordmor har avtale om driftstilskudd med kommunen eller er ansatt i kommunen. Driftsavtalen må omfatte minst 1/5 av full arbeidstid."
+   },
+   "hva_er_feil": "Ordet «stønad» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "stønad stønad",
+    "to": "stønad"
+   },
+   "retting_forklart": "Stryk det ene «stønad».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-7cd017249e",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 1-6",
+    "sitat": null,
+    "dokument": "Medisinsk fødselsregisterforskriften",
+    "tittel": "Forskrift om innsamling og behandling av helseopplysninger i Medisinsk fødselsregister (Medisinsk fødselsregisterforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2001/12/21/1483/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2001/12/21/1483/nor/§1-6",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Folkehelseinstituttet kan inngå skriftlig avtale med en databehandler om innsamling og behandling av helseopplysninger i Medisinsk fødselsregister, herunder om overvåking og forskning, jf. § 1-3, drift og kvalitetssikring av registeret, samt tilgjengeligjøring av data til brukere."
+   },
+   "hva_er_feil": "Ordet «tilgjengeligjøring» er feilskrevet. Riktig skrivemåte er «tilgjengeliggjøring».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "tilgjengeligjøring",
+    "to": "tilgjengeliggjøring"
+   },
+   "retting_forklart": "Rett «tilgjengeligjøring» til «tilgjengeliggjøring».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-8192e3f35a",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 20-12",
+    "sitat": null,
+    "dokument": "Finansforetaksloven",
+    "tittel": "Lov om finansforetak og finanskonsern (finansforetaksloven)",
+    "eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2015/04/10/17/nor/§20-12",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Dersom foretakets økonomiske situasjon er blitt vesentlig forverret, det foreligger vesentlig brudd på krav fastsatt i eller i medhold av loven her, eller det er alvorlig administrativ svikt i foretaket, og tiltak etter § 20-11 ikke anses tilstrekkelig til å rette på forholdene, kan Finanstilsynet gi pålegg om endringer i sammensetningen av styret eller ledelsen uavhengig av om det foreligger forhold som nevnt i § 3-5.\n(2) Dersom heller ikke pålegg etter første ledd anses tilstrekkelig til å rette på forholdene, kan Finanstilsynet oppnevne en midlertidig administrator til å forestå virksomheten i foretaket i en periode på inntil ett år, enten i stedet for eller i samarbeid med styret. Administratoren skal ha de kvalifikasjoner som er nødvendige for å utføre oppdraget, og skal ikke ha interessekonflikter.\n(3) Administratorens oppgaver og myndighet, herunder myndighet som ellers tilligger styret, fastsettes av Finanstilsynet i det enkelte tilfellet. Det kan fastsettes at vedtak i bestemte saker ikke kan treffes uten samtykke fra administratoren eller godkjennelse fra Finanstilsynet, herunder i saker som gjelder utbetaling av midler eller overtakelse av nye engasjementer. Hvis administrator skal overta styrets oppgaver og myndighet, skal dette meldes til og kunngjøres av Foretaksregisteret.\n(4) Administratoren skal regelmessig gi Finanstilsynet rapport om utførelsen av sitt oppdrag. Finanstilsynet kan når som helst endre oppdraget eller bringe det til opphør. I særlig tilfelle kan oppdraget også forlenges ut over ett år. Administratoren er ikke ansvarlig for skade voldt under utførelsen av oppdraget, med mindre skade skyldes eget forsett eller grov uaktsomhet.\n(5) Bestemmelsene i første til fjerde ledd gjelder også for morselskap i norsk finanskonsern og i tilfelle foretak som inngår i konsernet. Før det det treffes vedtak etter første til tredje ledd, skal Finanstilsynet underrette konsernets tilsynsutvalg eller kriseutvalg. Tilsvarende gjelder dersom pålegg skal gis til norsk foretak som inngår i konsern med morselskap i annen EØS-stat."
+   },
+   "hva_er_feil": "Ordet «det» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "det det",
+    "to": "det"
+   },
+   "retting_forklart": "Stryk det ene «det».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-885d69e3b5",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 25",
+    "sitat": null,
+    "dokument": "Forskr. om sikkerhet v/ oljeboring, Svalbard",
+    "tittel": "Forskrift om sikkerhet for undersøkelse og leteboring etter petroleumsforekomster på Svalbard.",
+    "eli": "https://lovdata.no/eli/forskrift/1988/03/25/250/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1988/03/25/250/nor/§25",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Følgende tegninger, spesifikasjoner, opplysninger mv over boreutstyr og boreinnretningen skal innsendes til Havindustritilsynet i 2 eksemplarer:\nTegninger av boretårn og fundament som angir konstruksjonsstandard og dimensjoner med arrangement for forankring.\nType og klassifisering av alt heise- og kranutstyr i boretårnet, samt rørhåndteringssystem.\nTegninger av boreinnretningen som viser arrangement for rekkverk, vindskjerming, oppvarming, belysning og adkomst samt arrangement for rømningsanordning både fra boredekk og boretårn.\nArrangement og beskrivelse av boredekk, som angir plassering av utstyr.\nTegninger som viser sikringsventilarrangement, eventuell marin returledning, avledningssystem, kontrollsystem for sikringsventilarrangement og avledningssystem, samt plassering av kontrollenheten for sikringsventilene og operasjonspanel for disse. Angivelse av sikringsventilutstyr som oppbevares på boredekk. Tegninger for avløps- og tilførselsrør, med forbindelse med reduksjonsmanifolder, avgasser, måletank, ventilasjonsrør, brennere, borevæskemanifold, sementeringsenhet og hovedpumper for borevæske.\nArrangement av komponenter i borevæskesystemet slik som tanker, pumper, rekondisjoneringsanlegg mv.\nSpesifikasjoner og arrangement for utstyr for måling av nivå og tilstrømning og utstrømning i i borevæsketanker, jf § 39.\nSpesifikasjon og arrangement av utstyr for deteksjon av brennbare gasser, herunder hydrogensulfid (H2 S).\nFlyte- og funksjonsdiagrammer for komponentene som nevnt i punktene 5-8.\nTegninger med beskrivelse og plassering av brannslukkingsutstyr.\nTekniske spesifikasjoner, beskrivelse og standarder som er lagt til grunn ved bygging av boreinnretning med tilhørende utstyr.\nDersom det foretas vesentlige forandringer eller utskifting av utstyr nevnt i punktene 1 – 11 skal nye tegninger, spesifikasjoner mv innsendes av det utstyret som berøres av forandringene."
+   },
+   "hva_er_feil": "Ordet «i» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "i i",
+    "to": "i"
+   },
+   "retting_forklart": "Stryk det ene «i».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-92e18b7da7",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 6",
+    "sitat": null,
+    "dokument": "Forskrift om Kommunal- og distriktsdepartementets tilskudd til Forskningsbasert innovasjon i regionene FORREGION forvaltet av fylkeskommunene",
+    "tittel": "Forskrift om Kommunal- og distriktsdepartementets tilskudd til Forskningsbasert innovasjon i regionene FORREGION forvaltet av fylkeskommunene",
+    "eli": "https://lovdata.no/eli/forskrift/2022/02/11/250/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2022/02/11/250/nor/§6",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Søknaden skal sendes inn gjennom Forskningsrådets søknadsportal. Følgende opplysninger må oppgis eller beskrives i alle søknader. Fylkeskommunene kan kreve ytterligere dokumentasjon.\nOpplysning om søker\nnavn på prosjektansvarlig/søker (juridisk enhet) og organisasjonsnummer,\nhvem som er kontaktperson, administrativt ansvarlig, prosjektleder, forsker og ev. kompetansemegler.\nØkonomi\nhvilket tilskuddsbeløp det søkes om,\nbudsjett med kostnads- og finansieringsplan,\nom søker på søknadstidspunktet har mottatt eller søkt om annen offentlig støtte det det inneværende år.\nBeskrivelse av prosjektet og forventede resultater\nprosjektet det søkes om tilskudd til, herunder mål og målgruppe,\nfremdriftsplan,\norganisering av prosjektet, herunder eventuelle samarbeidspartnere og hvilken rolle de skal ha,\nresultatene søker forventer å oppnå ved avslutning av prosjektet."
+   },
+   "hva_er_feil": "Ordet «det» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "det det",
+    "to": "det"
+   },
+   "retting_forklart": "Stryk det ene «det».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-9dcaa8d51c",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 7-1",
+    "sitat": null,
+    "dokument": "Forskrift om grader, opptak, studier og eksamen ved VID vitenskapelige høgskole",
+    "tittel": "Forskrift om grader, opptak, studier og eksamen ved VID vitenskapelige høgskole",
+    "eli": "https://lovdata.no/eli/forskrift/2024/06/04/1483/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2024/06/04/1483/nor/§7-1",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Studentens kunnskaper og ferdigheter skal prøves og vurderes på en upartisk og faglig betryggende måte jf. universitets- og høyskoleloven § 11-6.\n(2) Høgskolen skal sørge for ekstern evaluering av institusjonens vurderingsordninger, enten ved bruk av ekstern sensor ved den enkelte eksamen eller med ekstern evaluering av eksamens- og sensurordningen, jf. universitets- og høyskoleloven § 11-6.\n(3) Fakultetet oppnevner sensorer ved eksamen, prøve, bedømmelse av oppgave eller annen vurdering når resultatet inngår på vitnemålet eller innregnes i karakter for det aktuelle studieprogrammet. Eksterne sensorer kan oppnevnes for en periode på inntil 4 år. En ekstern sensor skal normalt ikke sensurere samme emne sammenhengende ved høgskolen i mer enn 8 år.\n(4) Det skal være minst to sensorer, hvorav minst en ekstern, ved bedømmelse av studentens masteroppgave, jf. universitets- og høyskoleloven § 11-7 andre ledd.\n(5) Det skal være to sensorer ved sensur av:\nbacheloroppgaver eller lignede selvstendig arbeid på lavere grad\neksamener som ikke er etterprøvbare, som muntlig eksamen, praksis og praktiske tester\neksamener som alene utgjør 15 studiepoeng eller mer, jf. universitets- og høyskoleloven § 11-7 andre ledd.\n(6) Dersom intern og ekstern sensor ikke blir enige om vurderingen av en besvarelse, avgjør ekstern sensor. Dersom intern og ekstern sensor ikke blir enige om vurderingen av en praksisperiode, avgjør intern sensor.\n(7) Det skal utarbeides skriftlig sensorveiledning til alle eksamener. Sensorveiledning skal være tilgjengelig for kandidatene etter at karakterer er fastsatt, jf. universitets- og høyskoleloven § 11-7 tredje ledd.\n(8) Dersom en eksamen er sammensatt av både en skriftlig og en muntlig vurdering og den muntlige vurderingen bygger på den skriftlige, kan studenten ikke fremstille seg til muntlig vurdering dersom den skriftlige delen er vurdert til ikke-bestått.\n(9) En student som deltar i gruppeeksamen eller i prosjektgrupper som vurderes som eksamen og som har unndratt seg arbeid og forpliktelser, kan bli vurdert til dårligere karakter enn resten av gruppen eller bli vurdert til ikke bestått. Det forutsettes at unndragelsen er dokumentert eller klart sannsynliggjort.\n(10) Sensur skal foreligge innen 15 virkedager hvis ikke særlige grunner gjør det nødvendig å bruke mer tid. For masteroppgaver skal sensur foreligge innen 6 uker, jf. universitets- og høyskoleloven § 11-7 fjerde ledd."
+   },
+   "hva_er_feil": "Ordet «lignede» er feilskrevet. Riktig skrivemåte er «lignende».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "lignede",
+    "to": "lignende"
+   },
+   "retting_forklart": "Rett «lignede» til «lignende».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-9fbe31b6cc",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 33",
+    "sitat": null,
+    "dokument": "Forskrift om trykkpåkjent utstyr",
+    "tittel": "Forskrift om trykkpåkjent utstyr",
+    "eli": "https://lovdata.no/eli/forskrift/2017/10/10/1631/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2017/10/10/1631/nor/§33",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Et brukerinspektorat skal opprettes etter norsk lovgivning og være en juridisk person.\n(2) Et brukerinspektorat skal være organisatorisk identifiserbart og ha rapporteringsmetoder som sikrer og viser dets upartiskhet innenfor foretaket det tilhører.\n(3) Et brukerinspektorat, dets øverste ledelse og personalet som har ansvar for å utføre samsvarsvurderinger, skal ikke være de som konstruerer, produserer, leverer, installerer, kjøper, eier, bruker eller vedlikeholder det trykkpåkjente utstyret eller sammenstillingen de vurderer, eller være representant for noen av disse partene. Dette skal ikke hindre bruk av vurdert utstyr som er nødvendig for virksomheten til brukerinspektoratet eller bruk av slikt utstyr for personlige formål.\n(4) Et brukerinspektorat, dets øverste ledelse og personalet som har ansvar for å utføre samsvarsvurderingene, skal ikke delta direkte i konstruksjon, produksjon, markedsføring, installasjon, bruk eller vedlikehold av dette utstyret, eller representere parter som deltar i slik virksomhet. De skal ikke delta i virksomhet som kan påvirke deres uavhengige vurdering eller integritet i forbindelse med samsvarsvurderingsvirksomhet det er utpekt for. Dette gjelder særlig rådgivningstjenester.\n(5) Et brukerinspektorat og dets personale skal utøve samsvarsvurderingsvirksomheten med høy grad av faglig integritet og ha nødvendige tekniske kvalifikasjoner på det aktuelle området. De skal ikke være utsatt for noen form for press eller påvirkning, særlig av økonomisk art, som kan påvirke deres vurderinger eller resultatene av deres samsvarsvurderingsvirksomhet, særlig ikke fra personer eller grupper av personer som berøres av resultatene av denne virksomheten.\n(6) Et brukerinspektorat skal kunne utføre alle samsvarsvurderingsoppgaver som det er tillagt etter § 25, og som det er utpekt for. Dette gjelder uansett om disse oppgavene utføres av brukerinspektoratet selv eller på dets vegne og under dets ansvar.\n(7) Et brukerinspektorat skal til enhver tid og for hver framgangsmåte for samsvarsvurdering og hver type eller kategori av trykkpåkjent utstyr som det er utpekt for, ha til rådighet\nnødvendig personale med teknisk kunnskap og tilstrekkelig og relevant erfaring til å utføre samsvarsvurderingen\nbeskrivelser av framgangsmåter for samsvarsvurdering som sikrer åpenhet og mulighet til å gjenta disse framgangsmåtene\negnede retningslinjer og framgangsmåter for å skille mellom oppgaver det utfører som brukerinspektorat, og annen virksomhet\nframgangsmåter for utførelse av virksomheten, som tar tilstrekkelig hensyn til foretakets størrelse, i hvilken sektor det driver sin virksomhet, dets struktur, hvor kompleks det aktuelle trykkpåkjente utstyrets eller sammenstillingens teknologi er, og produksjonsprosessens masse- eller seriepreg.\n(8) Et brukerinspektorat skal ha nødvendige midler til på en egnet måte å kunne utføre de tekniske og administrative oppgavene som er forbundet med samsvarsvurderingsvirksomheten, og skal ha tilgang til alt nødvendig utstyr og alle nødvendige fasiliteter.\n(9) Personalet med ansvar for å utføre samsvarsvurderinger skal ha\nsolid teknisk og yrkesrettet opplæring som omfatter all samsvarsvurderingsvirksomhet som organet er utpekt for\ntilfredsstillende kunnskap om kravene som gjelder for vurderingene de utfører, og nødvendige fullmakter til å utføre slike vurderinger\ntilfredsstillende kunnskap om og forståelse av kravene i vedlegg I, relevante harmoniserte standarder, relevante bestemmelser i norsk regelverk som gjennomfører EØS-regelverk og relevant nasjonal lovgivning\nnødvendige kvalifikasjoner til å utarbeide sertifikater, protokoller og rapporter som viser at vurderingene er utført.\n(10) Det skal sikres at brukerinspektoratet, dets øverste ledelse og vurderingspersonale er upartiske. Et brukerinspektorat skal ikke delta i noen form for virksomhet som kan påvirke dets uavhengighet eller integritet i forbindelse med samsvarsvurderingsvirksomheten.\n(11) Godtgjøringen til et brukerinspektorats øverste ledelse og til vurderingspersonalet skal ikke være avhengig av antallet utførte vurderinger eller av resultatene av slike vurderinger.\n(12) Et brukerinspektorat skal tegne ansvarsforsikring med mindre foretaket det tilhører, påtar seg erstatningsansvaret.\n(13) Et brukerinspektoratet sitt personale har taushetsplikt om alle opplysninger de får kjennskap til når de de utfører sine oppgaver etter § 25 unntatt overfor vedkommende myndigheter i den EØS-staten der organet utøver sin virksomhet.\n(14) Et brukerinspektorat skal delta i eller påse at dets vurderingspersonale blir informert om relevant standardiseringsvirksomhet og virksomheten til samordningsgruppen for utpekte organer, og anvende forvaltningsvedtakene og dokumentene som er resultat av denne gruppens arbeid, som generelle retningslinjer."
+   },
+   "hva_er_feil": "Ordet «de» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "de de",
+    "to": "de"
+   },
+   "retting_forklart": "Stryk det ene «de».",
+   "vedtatt_ikke_i_kraft": null
+  }
+ ]
+}

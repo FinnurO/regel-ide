@@ -1,0 +1,272 @@
+{
+ "pakke": 4,
+ "jurist": "b",
+ "vurderinger": [
+  {
+   "id": "rule-fault-a529fa7d20",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 2 tredje ledd nevner fortsatt «lensmannskontor». Politiloven § 16 annet ledd deler nå politidistriktene bare i politistasjonsdistrikter, og loven nevner ikke lensmann. Endringsloven er i korpuset lov 19. juni 2026 nr. 46, ikke nr. 45. Politistasjon står der allerede, så ordet kan strykes.",
+   "kilder": [
+    "korpus: forskrift/2011-08-12-835 § 2",
+    "korpus: lov/1995-08-04-53 § 16, § 17"
+   ]
+  },
+  {
+   "id": "rule-fault-a97ce15e9e",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 9 annet ledd sender klagen til «Kultur- og kirkedepartementet». Departementet har ikke hatt det navnet siden 2010. Forskriften er gjeldende og sist endret i 2021.",
+   "kilder": [
+    "korpus: forskrift/2008-02-15-153 § 9"
+   ]
+  },
+  {
+   "id": "rule-fault-ab15e51fac",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 2 nevner «fylkesmenn», som i dag heter statsforvaltere, og forskriften ble endret fra 1. januar 2026 uten at navnet ble rettet. Også «lensmenn» er utdatert, jf. politiloven § 16.",
+   "kilder": [
+    "korpus: forskrift/1985-10-11-1810 § 2",
+    "korpus: lov/1995-08-04-53 § 16"
+   ]
+  },
+  {
+   "id": "rule-fault-ac61b8a846",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 6 første ledd bruker fortsatt «Justis- og politidepartementet», selv om forskriften ble endret 13. juli 2026. Departementet heter Justis- og beredskapsdepartementet. § 7 har samme feil.",
+   "kilder": [
+    "korpus: forskrift/2008-05-30-516 § 6, § 7"
+   ]
+  },
+  {
+   "id": "rule-fault-aecc56a14f",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 3 krever samtykke fra «Administrasjonsdepartementet», og det departementet finnes ikke lenger. Forskriften er gjeldende og sist endret i 1995. Hvem som har oppgaven i dag, må departementet avklare.",
+   "kilder": [
+    "korpus: forskrift/1993-08-20-814 § 3"
+   ]
+  },
+  {
+   "id": "rule-fault-b1615cdce9",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3-11 fjerde ledd bruker «Toll- og avgiftsdirektoratet». Direktoratet heter i dag Tolldirektoratet, jf. vareførselsloven § 8-15. Den nye batteriforskriften som skal erstatte kapittel 3, var på høring våren 2026, og jeg har ikke funnet noen kilde som viser at den er vedtatt.",
+   "kilder": [
+    "korpus: forskrift/2004-06-01-930 § 3-11",
+    "korpus: lov/2022-03-11-9 § 8-15",
+    "https://www.miljodirektoratet.no/ansvarsomrader/avfall/for-naringsliv/batteriveilederen/"
+   ]
+  },
+  {
+   "id": "rule-fault-b316871324",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 1 gir fullmakt til «Fiskeridepartementet». Oppgaven ligger i dag hos Nærings- og fiskeridepartementet, som korpuset fører som ansvarlig departement for forskriften.",
+   "kilder": [
+    "korpus: forskrift/1978-04-28-20 § 1"
+   ]
+  },
+  {
+   "id": "rule-fault-b9b4da48fb",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 30-2 nevner «Statens innkrevingssentral». Innkrevingsloven trådte i kraft 1. januar 2026, og Innkrevingsmyndigheten har overtatt oppgavene, jf. overgangsforskriften § 9. Påtaleinstruksen ble sist konsolidert 15. august 2025 og er ikke rettet.",
+   "kilder": [
+    "korpus: forskrift/1985-06-28-1679 § 30-2",
+    "korpus: lov/2025-04-25-12",
+    "korpus: forskrift/2025-07-01-1418 § 9"
+   ]
+  },
+  {
+   "id": "rule-fault-c18335cc33",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 10 tredje ledd bruker «Nærings- og handelsdepartementet». Departementet heter i dag Nærings- og fiskeridepartementet, som er ansvarlig for forskriften.",
+   "kilder": [
+    "korpus: forskrift/1997-10-10-1090 § 10"
+   ]
+  },
+  {
+   "id": "rule-fault-c2279c89b0",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 2 bruker «Oljedirektoratet». Direktoratet heter Sokkeldirektoratet fra 2024, jf. petroleumsforskriften § 9. Forskriften er gjeldende og sist endret i 1997.",
+   "kilder": [
+    "korpus: forskrift/1996-03-29-310 § 2",
+    "korpus: forskrift/1997-06-27-653 § 9"
+   ]
+  },
+  {
+   "id": "rule-fault-c3afece7a0",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 6 tredje ledd sier at utvalget oppnevnes av «Kultur- og kirkedepartementet». Departementet heter i dag Kultur- og likestillingsdepartementet, som er ansvarlig for forskriften.",
+   "kilder": [
+    "korpus: forskrift/2003-10-22-1256 § 6"
+   ]
+  },
+  {
+   "id": "rule-fault-c512cbe10a",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 10 sender klagen til «Landbruksdepartementet». Departementet heter i dag Landbruks- og matdepartementet. Forskriften står fortsatt som gjeldende.",
+   "kilder": [
+    "korpus: forskrift/2000-07-13-772 § 10",
+    "korpus: forskrift/2007-06-29-832 § 13"
+   ]
+  },
+  {
+   "id": "rule-fault-c7e66a369f",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3-2 bruker «Arbeids- og sosialdepartementet», selv om forskriften ble endret 16. juli 2026. Departementet har hett Arbeids- og inkluderingsdepartementet siden 2022.",
+   "kilder": [
+    "korpus: forskrift/2017-04-18-480 § 3-2"
+   ]
+  },
+  {
+   "id": "rule-fault-cf6f135b28",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 20 bruker «Nærings- og handelsdepartementet» tre ganger. Departementet heter i dag Nærings- og fiskeridepartementet, som er ansvarlig for forskriften.",
+   "kilder": [
+    "korpus: forskrift/1997-10-10-1090 § 20"
+   ]
+  },
+  {
+   "id": "rule-fault-d5014837cc",
+   "dom": "reell_feil",
+   "retting": "usikker",
+   "begrunnelse": "§ 3 legger utførselstillatelsen til «Direktoratet for naturforvaltning». Direktoratet ble slått sammen med Klif til Miljødirektoratet i 2013, jf. naturmangfoldloven § 62. Det er ikke sikkert at oppgaven ligger hos Miljødirektoratet i dag, siden Nærings- og fiskeridepartementet er ansvarlig for forskriften.",
+   "kilder": [
+    "korpus: forskrift/2001-06-29-799 § 3",
+    "korpus: lov/2009-06-19-100 § 62"
+   ]
+  },
+  {
+   "id": "rule-fault-d54b0bc92c",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 6 første ledd bruker «Arbeids- og sosialdepartementet». Forskriften ble endret fra 1. januar 2024, og departementet har hett Arbeids- og inkluderingsdepartementet siden 2022.",
+   "kilder": [
+    "korpus: forskrift/2018-06-22-1019 § 6"
+   ]
+  },
+  {
+   "id": "rule-fault-d99d7b7f91",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 9-13 første ledd bruker «Post- og teletilsynet», selv om forskriften ble endret i 2025. Tilsynet heter Nasjonal kommunikasjonsmyndighet, jf. bredbåndsutbyggingsloven § 16.",
+   "kilder": [
+    "korpus: forskrift/2000-06-13-660 § 9-13",
+    "korpus: lov/2020-05-07-40 § 16"
+   ]
+  },
+  {
+   "id": "rule-fault-d9b9118d7f",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 18 annet ledd nevner fortsatt «lensmann eller lensmannsbetjent», selv om forskriften ble endret 1. januar 2026. Politiloven §§ 16 og 17 har bare politistasjonsdistrikter og politistasjonssjef eller namsfogd. Også «namsmann» i samme liste er utdatert.",
+   "kilder": [
+    "korpus: forskrift/1992-07-30-592 § 18",
+    "korpus: lov/1995-08-04-53 § 16, § 17"
+   ]
+  },
+  {
+   "id": "rule-fault-db09fd20c8",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 3 bruker «Direktoratet for naturforvaltning». Direktoratet ble en del av Miljødirektoratet i 2013, og Klima- og miljødepartementet er ansvarlig for forskriften.",
+   "kilder": [
+    "korpus: forskrift/2012-06-22-652 § 3",
+    "korpus: lov/2009-06-19-100 § 62"
+   ]
+  },
+  {
+   "id": "rule-fault-e0e5ed0612",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 6-4 annet ledd bruker «Arbeids- og sosialdepartementet». Departementet heter Arbeids- og inkluderingsdepartementet og er ansvarlig for forskriften.",
+   "kilder": [
+    "korpus: forskrift/2021-01-13-84 § 6-4"
+   ]
+  },
+  {
+   "id": "rule-fault-e1e2cc67b2",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 25 annet ledd sender klager over Havindustritilsynet til «Arbeids- og sosialdepartementet», og det navnet er ikke lenger i bruk. Hvilket departement som skal være klageinstans, er usikkert, siden PVU-forskriften § 6, endret ved samme forskrift fra 2023, bruker Energidepartementet.",
+   "kilder": [
+    "korpus: forskrift/2017-11-29-1849 § 25",
+    "korpus: forskrift/2018-06-22-1019 § 6"
+   ]
+  },
+  {
+   "id": "rule-fault-e6961ca737",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 5 bruker «Fiskeridepartementet». Departementet heter i dag Nærings- og fiskeridepartementet, og korpuset fører forskriften som gjeldende med NFD som ansvarlig. At fondet er i bruk, er ikke bekreftet.",
+   "kilder": [
+    "korpus: forskrift/1976-02-23-8724 § 5"
+   ]
+  },
+  {
+   "id": "rule-fault-ebf43fcecf",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Fjerde punkt i § 3 første ledd nevner «fylkesmannen», som i dag heter statsforvalteren, jf. forvaltningsloven § 21.",
+   "kilder": [
+    "korpus: forskrift/2014-11-25-1530 § 3",
+    "korpus: lov/1967-02-10 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-f3d0738d78",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 10 bruker «Olje- og energidepartementet». Departementet heter Energidepartementet siden 2024, og korpuset fører forskriften som gjeldende med Energidepartementet som ansvarlig.",
+   "kilder": [
+    "korpus: forskrift/1998-05-04-463 § 10"
+   ]
+  },
+  {
+   "id": "rule-fault-f56572af53",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 10 annet ledd legger prøvingen til «Sosialdepartementet», og det departementet finnes ikke lenger. Korpuset fører forskriften som gjeldende. Hvilket departement som har oppgaven, er uklart.",
+   "kilder": [
+    "korpus: forskrift/1929-10-11-3280 § 10"
+   ]
+  },
+  {
+   "id": "rule-fault-f8a0f39d05",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 11 annet ledd bruker «Arbeidsdepartementet», selv om loven ble endret fra 1. januar 2026. Departementet heter Arbeids- og inkluderingsdepartementet og er ansvarlig for loven.",
+   "kilder": [
+    "korpus: lov/2006-06-16-20 § 11"
+   ]
+  },
+  {
+   "id": "rule-fault-fd988b1531",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 10 bruker «Justis- og politidepartementet». Departementet heter Justis- og beredskapsdepartementet, som er ansvarlig for forskriften.",
+   "kilder": [
+    "korpus: forskrift/2008-02-15-153 § 10"
+   ]
+  },
+  {
+   "id": "rule-fault-ff90313f43",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "§ 5 tredje ledd sender dokumentasjonen til «Olje- og energidepartementet», og departementet heter ikke det lenger. Korpuset fører Nærings- og fiskeridepartementet som ansvarlig for forskriften, så det er uklart hvem som er rett mottaker.",
+   "kilder": [
+    "korpus: forskrift/2006-09-01-1019 § 5"
+   ]
+  }
+ ]
+}

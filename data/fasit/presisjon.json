@@ -220,6 +220,138 @@
       "merknad": "Aktør 24/24 og departement 24/24. Navneformen er ikke med i tallet: to av 24 var feil (H04 «Norsk kulturminnefond, Sekretariatet», S15 bindestrek for tankestrek), og to hadde hjemmel i en opphevet instruks som står som Gjeldende i korpuset (H03, H05). Hjemmelsfunnene (H1 instruks, H2 oppretting, H3 navnevedtak) lagres ikke og har ingen nøkkel: 9 av 19 funngrupper var et gjeldende grunnlag for aktøren av den oppgitte typen, 0,47 (0,27–0,68), 3 usikre; typen alene 16/22. Avstemmingen: 6 av 10 c-er var riktig holdt tilbake (C01–C04 kunne vært koblet: orgnr i Forvaltningsdatabasen er en underenhet av aktørens orgnr). Koblingene i virksomhet_eksterne_referanser (a) er ikke målt."
     },
     {
+      "id": "forvaltningstvilling-feil-henvisning",
+      "navn": "forvaltningstvilling.no, «Feil i lovverket»: henvisninger til opphevede eller flyttede regler (type henvisning)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 58,
+        "n": 60,
+        "presisjon": 0.967,
+        "wilson95": [
+          0.89,
+          0.99
+        ],
+        "dato": "2027-01-01",
+        "kilde": "data/fasit/eksterne/forvaltningstvilling/presisjon/maling.json",
+        "utvalg": "60 av 565 åpne funn av typen, tilfeldig med frø 20270101 skrevet inn før trekningen (presisjon/fro.json, utvalg.json); to juristagenter per funn mot korpuset og åpne kilder, aldri lovdata.no; riktig når begge sier reell feil, usikker teller som feil",
+        "sak": "data/fasit/eksterne/forvaltningstvilling/README.md",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ekstern liste laget med KI hos forvaltningstvilling.no (Apache-2.0, commit b9796abb, 2027-01-01), merket «ikke validert». Innspill med måling (prosjekteierens avgjørelse 2027-01-01). Holder terskelen, så de åpne funnene av typen publiseres som «målt sikre mulige feil», unntatt de i utvalget som ikke fikk «reell feil» fra begge. Jurist a 59, jurist b 58 av 60. De fleste som ikke ble reell feil, gjelder tekst som ikke er i korpuset og bare ligger på lovdata.no. «Sikker» betyr målt over terskelen, ikke at feilen er bekreftet av de ansvarlige. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "forvaltningstvilling-feil-instruks",
+      "navn": "forvaltningstvilling.no, «Feil i lovverket»: rundskriv, veiledere og skjema som sier noe annet enn loven (type instruks)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 26,
+        "n": 28,
+        "presisjon": 0.929,
+        "wilson95": [
+          0.77,
+          0.98
+        ],
+        "dato": "2027-01-01",
+        "kilde": "data/fasit/eksterne/forvaltningstvilling/presisjon/maling.json",
+        "utvalg": "alle 28 åpne funn av typen (hele populasjonen) skrevet inn før trekningen (presisjon/fro.json, utvalg.json); to juristagenter per funn mot korpuset og åpne kilder, aldri lovdata.no; riktig når begge sier reell feil, usikker teller som feil",
+        "sak": "data/fasit/eksterne/forvaltningstvilling/README.md",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ekstern liste laget med KI hos forvaltningstvilling.no (Apache-2.0, commit b9796abb, 2027-01-01), merket «ikke validert». Innspill med måling (prosjekteierens avgjørelse 2027-01-01). Holder ikke terskelen, så funnene publiseres som usikre innspill, med begge dommene ved hvert funn. Alle funnene ble vurdert; intervallet gjelder metoden, ikke de enkelte funnene. Jurist a 27, jurist b 26 av 28. De fleste som ikke ble reell feil, gjelder tekst som ikke er i korpuset og bare ligger på lovdata.no. «Sikker» betyr målt over terskelen, ikke at feilen er bekreftet av de ansvarlige. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "forvaltningstvilling-feil-logikk",
+      "navn": "forvaltningstvilling.no, «Feil i lovverket»: regler som motsier hverandre eller ikke kan virke (type logikk)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 11,
+        "n": 12,
+        "presisjon": 0.917,
+        "wilson95": [
+          0.65,
+          0.99
+        ],
+        "dato": "2027-01-01",
+        "kilde": "data/fasit/eksterne/forvaltningstvilling/presisjon/maling.json",
+        "utvalg": "alle 12 åpne funn av typen (hele populasjonen) skrevet inn før trekningen (presisjon/fro.json, utvalg.json); to juristagenter per funn mot korpuset og åpne kilder, aldri lovdata.no; riktig når begge sier reell feil, usikker teller som feil",
+        "sak": "data/fasit/eksterne/forvaltningstvilling/README.md",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ekstern liste laget med KI hos forvaltningstvilling.no (Apache-2.0, commit b9796abb, 2027-01-01), merket «ikke validert». Innspill med måling (prosjekteierens avgjørelse 2027-01-01). Holder ikke terskelen, så funnene publiseres som usikre innspill, med begge dommene ved hvert funn. Alle funnene ble vurdert; intervallet gjelder metoden, ikke de enkelte funnene. Jurist a 11, jurist b 12 av 12. De fleste som ikke ble reell feil, gjelder tekst som ikke er i korpuset og bare ligger på lovdata.no. «Sikker» betyr målt over terskelen, ikke at feilen er bekreftet av de ansvarlige. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "forvaltningstvilling-feil-navn",
+      "navn": "forvaltningstvilling.no, «Feil i lovverket»: gamle navn på organer, stillinger og lover (type navn)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 58,
+        "n": 60,
+        "presisjon": 0.967,
+        "wilson95": [
+          0.89,
+          0.99
+        ],
+        "dato": "2027-01-01",
+        "kilde": "data/fasit/eksterne/forvaltningstvilling/presisjon/maling.json",
+        "utvalg": "60 av 309 åpne funn av typen, tilfeldig med frø 20270102 skrevet inn før trekningen (presisjon/fro.json, utvalg.json); to juristagenter per funn mot korpuset og åpne kilder, aldri lovdata.no; riktig når begge sier reell feil, usikker teller som feil",
+        "sak": "data/fasit/eksterne/forvaltningstvilling/README.md",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ekstern liste laget med KI hos forvaltningstvilling.no (Apache-2.0, commit b9796abb, 2027-01-01), merket «ikke validert». Innspill med måling (prosjekteierens avgjørelse 2027-01-01). Holder terskelen, så de åpne funnene av typen publiseres som «målt sikre mulige feil», unntatt de i utvalget som ikke fikk «reell feil» fra begge. Jurist a 58, jurist b 59 av 60. De fleste som ikke ble reell feil, gjelder tekst som ikke er i korpuset og bare ligger på lovdata.no. «Sikker» betyr målt over terskelen, ikke at feilen er bekreftet av de ansvarlige. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "forvaltningstvilling-feil-ordlyd",
+      "navn": "forvaltningstvilling.no, «Feil i lovverket»: skrivefeil, doble ord og feil nummerering (type ordlyd)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 57,
+        "n": 60,
+        "presisjon": 0.95,
+        "wilson95": [
+          0.86,
+          0.98
+        ],
+        "dato": "2027-01-01",
+        "kilde": "data/fasit/eksterne/forvaltningstvilling/presisjon/maling.json",
+        "utvalg": "60 av 189 åpne funn av typen, tilfeldig med frø 20270103 skrevet inn før trekningen (presisjon/fro.json, utvalg.json); to juristagenter per funn mot korpuset og åpne kilder, aldri lovdata.no; riktig når begge sier reell feil, usikker teller som feil",
+        "sak": "data/fasit/eksterne/forvaltningstvilling/README.md",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ekstern liste laget med KI hos forvaltningstvilling.no (Apache-2.0, commit b9796abb, 2027-01-01), merket «ikke validert». Innspill med måling (prosjekteierens avgjørelse 2027-01-01). Holder terskelen, så de åpne funnene av typen publiseres som «målt sikre mulige feil», unntatt de i utvalget som ikke fikk «reell feil» fra begge. Jurist a 57, jurist b 57 av 60. De fleste som ikke ble reell feil, gjelder tekst som ikke er i korpuset og bare ligger på lovdata.no. «Sikker» betyr målt over terskelen, ikke at feilen er bekreftet av de ansvarlige. Vurdert av KI, ikke av et menneske."
+    },
+    {
+      "id": "forvaltningstvilling-feil-tall",
+      "navn": "forvaltningstvilling.no, «Feil i lovverket»: feil datoer, numre, beløp og frister (type tall)",
+      "art": "ki",
+      "nokler": [],
+      "maling": {
+        "riktige": 27,
+        "n": 33,
+        "presisjon": 0.818,
+        "wilson95": [
+          0.66,
+          0.91
+        ],
+        "dato": "2027-01-01",
+        "kilde": "data/fasit/eksterne/forvaltningstvilling/presisjon/maling.json",
+        "utvalg": "alle 33 åpne funn av typen (hele populasjonen) skrevet inn før trekningen (presisjon/fro.json, utvalg.json); to juristagenter per funn mot korpuset og åpne kilder, aldri lovdata.no; riktig når begge sier reell feil, usikker teller som feil",
+        "sak": "data/fasit/eksterne/forvaltningstvilling/README.md",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [],
+      "merknad": "Ekstern liste laget med KI hos forvaltningstvilling.no (Apache-2.0, commit b9796abb, 2027-01-01), merket «ikke validert». Innspill med måling (prosjekteierens avgjørelse 2027-01-01). Holder ikke terskelen, så funnene publiseres som usikre innspill, med begge dommene ved hvert funn. Alle funnene ble vurdert; intervallet gjelder metoden, ikke de enkelte funnene. Jurist a 28, jurist b 27 av 33. De fleste som ikke ble reell feil, gjelder tekst som ikke er i korpuset og bare ligger på lovdata.no. «Sikker» betyr målt over terskelen, ikke at feilen er bekreftet av de ansvarlige. Vurdert av KI, ikke av et menneske."
+    },
+    {
       "id": "fsm-master-formal-resultat",
       "navn": "Mastertjenester for fylkeskommunene og statsforvalterne: formål, resultat og målgruppe",
       "art": "fasit",

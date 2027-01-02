@@ -1,0 +1,262 @@
+{
+ "pakke": 6,
+ "jurist": "b",
+ "vurderinger": [
+  {
+   "id": "rule-fault-a0ae79b432",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Åttende ledd sier «pålegges å betale tilbake det mottattte beløp». Vedtektene står som gjeldende i korpuset, og «mottattte» er en skrivefeil for «mottatte».",
+   "kilder": [
+    "korpus: forskrift/1956-11-09-6 § 9"
+   ]
+  },
+  {
+   "id": "rule-fault-a417ef4bb7",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Nr. 4 sier «Ved godkjenning skal det det fremlegges». Ordet «det» er doblet. Samme feil står også i blant annet §§ 18-6, 30-4, 38-3 og 39-6.",
+   "kilder": [
+    "korpus: forskrift/1994-10-04-918 § 39-4"
+   ]
+  },
+  {
+   "id": "rule-fault-a6244ecc5e",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Tredje ledd sier «skal virke uavhenging av hverandre». Det er en skrivefeil for «uavhengig». Forskriften er gjeldende (sist endret 2022).",
+   "kilder": [
+    "korpus: forskrift/1990-02-19-119 § 4"
+   ]
+  },
+  {
+   "id": "rule-fault-a678ef1229",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Første ledd sier «overtredelser av vegtrafikkoven § 3 første ledd». Det er en skrivefeil for «vegtrafikkloven».",
+   "kilder": [
+    "korpus: forskrift/2003-12-19-1660 § 2-5"
+   ]
+  },
+  {
+   "id": "rule-fault-a8dc56e10a",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Første ledd sier «hvor kortet er utstett til en forening/lag». Det er en skrivefeil for «utstedt».",
+   "kilder": [
+    "korpus: forskrift/2002-06-24-712 § 9"
+   ]
+  },
+  {
+   "id": "rule-fault-ab17e9de8b",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Nr. 4 sier «Ved godkjenning skal det det fremlegges». Ordet «det» er doblet.",
+   "kilder": [
+    "korpus: forskrift/1994-10-04-918 § 38-3"
+   ]
+  },
+  {
+   "id": "rule-fault-ada621cc89",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Paragrafen sier «eller tilvarende inntekt etter relevante regnskapsdirektiver». Det er en skrivefeil for «tilsvarende». Korpuset er konsolidert per 1. august 2026.",
+   "kilder": [
+    "korpus: lov/2007-06-29-75 § 21-10"
+   ]
+  },
+  {
+   "id": "rule-fault-ada75cca61",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Annet ledd sier «Reglene foran får tilsvarede anvendelse». Det er en skrivefeil for «tilsvarende». Forskriften står som gjeldende i korpuset, selv om siviltjenesten er avviklet.",
+   "kilder": [
+    "korpus: forskrift/1968-02-01-3641 § 59"
+   ]
+  },
+  {
+   "id": "rule-fault-b8ca860967",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Et punkt om lysvinkler i § 28-4 sier «en horisontalvinkel fra minst minst 30° innover». Ordet «minst» er doblet. Samme feil står også i §§ 28-7, 28-10 og 28-11.",
+   "kilder": [
+    "korpus: forskrift/1994-10-04-918 § 28-4"
+   ]
+  },
+  {
+   "id": "rule-fault-b8cc3d026e",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Femte ledd sier «Støtten kan gis sammen med med annen bagatellmessig støtte». Ordet «med» er doblet.",
+   "kilder": [
+    "korpus: forskrift/1999-11-19-1158 § 14-43-2"
+   ]
+  },
+  {
+   "id": "rule-fault-bd24255be0",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Paragrafen sier «ektefellebeskatning for inntekståret 2015», men skrivemåten ellers er «inntektsåret». Det er en skrivefeil, og meningen er klar.",
+   "kilder": [
+    "korpus: forskrift/2014-12-19-1860 § 7"
+   ]
+  },
+  {
+   "id": "rule-fault-c720ae32aa",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Paragrafen sier «skjer i tifelle etter straffelovens § 39». Det er en skrivefeil for «tilfelle». Forskriften står som gjeldende i korpuset, selv om den er foreldet.",
+   "kilder": [
+    "korpus: forskrift/1961-12-01-2 § 8"
+   ]
+  },
+  {
+   "id": "rule-fault-c7bc20c850",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Paragrafen sier «§ 8 fjerde ledd i i lov 15. august 2014 nr. 61». Ordet «i» er doblet. Teksten ble endret med virkning fra 2015.",
+   "kilder": [
+    "korpus: forskrift/1991-12-10-810 § 1"
+   ]
+  },
+  {
+   "id": "rule-fault-c84f8cf6d1",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Første ledd sier «etter en av følgende følgende kapasiteter». Ordet «følgende» er doblet.",
+   "kilder": [
+    "korpus: forskrift/2007-12-21-1732 § 6"
+   ]
+  },
+  {
+   "id": "rule-fault-ca69d8f33e",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Paragrafen sier «tillatt utnyttelse av tillatelseseskapasitet» og i neste setning «registrereres». Begge er skrivefeil, og rettingen «tillatelseskapasitet»/«registreres» er riktig.",
+   "kilder": [
+    "korpus: forskrift/2020-02-04-105 § 22"
+   ]
+  },
+  {
+   "id": "rule-fault-d473c03afe",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Nr. 8 sier «kan kjørtøy, som et unntak fra nr. 2». Det er en skrivefeil for «kjøretøy». Nr. 11 og nr. 12 har også skrivefeilene «bevaringverdig» og «tildligere».",
+   "kilder": [
+    "korpus: forskrift/1994-10-04-918 § 1-9"
+   ]
+  },
+  {
+   "id": "rule-fault-d66820a726",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 2-8 gjelder e-pengeforetak, men sier at Finanstilsynet skal «gi betalingsforetaket svar». Setningen er kopiert ordrett fra § 2-4, som gjelder betalingsforetak. Den skal vise til e-pengeforetaket, og korpuset er konsolidert per 1. september 2026.",
+   "kilder": [
+    "korpus: forskrift/2016-12-09-1502 § 2-8",
+    "korpus: forskrift/2016-12-09-1502 § 2-4"
+   ]
+  },
+  {
+   "id": "rule-fault-d7c433ed21",
+   "dom": "usikker",
+   "retting": "usikker",
+   "begrunnelse": "Forskrift 28. mars 2000 nr. 305 om passasjerskip i innenriks fart har ikke tekst i korpuset (bare referanse). Jeg fant ikke § 2 i åpne kilder, så jeg kan ikke kontrollere om «sikkerhetssystem sikkerhetssystem» står der. Sdirs rettelsesforskrift fra 2023 nevner den bare for § 8B.",
+   "kilder": [
+    "korpus: forskrift/2000-03-28-305 (kun referanse)",
+    "https://www.sdir.no/regelverk/rundskriv//forskrift-om-mindre-rettelser-i-diverse-forskrifter-hjemlet-i-skipssikkerhetsloven-og-fritids--og-smabatloven"
+   ]
+  },
+  {
+   "id": "rule-fault-da82dfc581",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Paragrafen sier «I karantenetiden kan søker ikke ikke søke opptak på nytt». Det doble «ikke» er en skrivefeil, og meningen er et forbud.",
+   "kilder": [
+    "korpus: forskrift/2021-02-16-530 § 4-3"
+   ]
+  },
+  {
+   "id": "rule-fault-e42427df35",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Nr. 3 bokstav a sier «i både inntakt og skadet tilstand». Det riktige er «intakt», som brukes i bokstav b. Samme punkt har også «lukningmidler» og «vannnivået».",
+   "kilder": [
+    "korpus: forskrift/1991-12-20-878 § 18"
+   ]
+  },
+  {
+   "id": "rule-fault-e915bf5cb8",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Nr. 2 sier «kjøretøyet ble registert første gang i Norge». Det er en skrivefeil for «registrert». Forskriften står som gjeldende i korpuset.",
+   "kilder": [
+    "korpus: forskrift/1990-01-25-91 § 1-8"
+   ]
+  },
+  {
+   "id": "rule-fault-e9e6d7b611",
+   "dom": "usikker",
+   "retting": "usikker",
+   "begrunnelse": "Forskrift 20. august 2026 nr. 1764 (trolig kapasitetsjustering 2026) finnes ikke i korpuset. Høringsnotatet på regjeringen.no har ikke forskriftsteksten, så jeg kan ikke kontrollere § 6. Den samme skrivefeilen står i 2020-forskriften § 22, så funnet er sannsynlig, men ikke bekreftet.",
+   "kilder": [
+    "korpus: forskrift/2020-02-04-105 § 22",
+    "https://www.regjeringen.no/no/dokumenter/horing-om-kapasitetsjusteringer-for-tillatelser-til-akvakultur-med-matfisk-i-sjo-av-laks-orret-og-regnbueorret-i-2026/id3166964/"
+   ]
+  },
+  {
+   "id": "rule-fault-f07b51eced",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Paragrafen sier «forskrift 23. mai 2018 nr. 748 om om tilskot frå Merkur-programmet». Ordet «om» er doblet.",
+   "kilder": [
+    "korpus: forskrift/2024-11-21-2989 § 34"
+   ]
+  },
+  {
+   "id": "rule-fault-f2583f9899",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Annet ledd sier «transport av matriell og produkter». Det er en skrivefeil for «materiell».",
+   "kilder": [
+    "korpus: forskrift/1993-01-18-33 § 2"
+   ]
+  },
+  {
+   "id": "rule-fault-f3744080ca",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Første ledd sier «skal det velges minst minst halvparten». Ordet «minst» er doblet.",
+   "kilder": [
+    "korpus: forskrift/1977-12-23-9386 § 28"
+   ]
+  },
+  {
+   "id": "rule-fault-f41266a66a",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Nr. 4 sier «Andre metoder kan godtas hvis det det ved beregninger». Ordet «det» er doblet. Korpuset er konsolidert per 1. juni 2026.",
+   "kilder": [
+    "korpus: forskrift/1990-01-25-92 § 3-3"
+   ]
+  },
+  {
+   "id": "rule-fault-f8073362ab",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Tredje ledd sier «skal operere i i områder». Ordet «i» er doblet. Annet og fjerde ledd mangler dessuten «med» i «utstyrt innretninger».",
+   "kilder": [
+    "korpus: forskrift/2014-06-17-768 § 22"
+   ]
+  },
+  {
+   "id": "rule-fault-ff9fb8e6c9",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "«de motatte vederlagsaksjer» står i § 10-32 femte ledd i korpuset. Ved lovvedtak 70 (2025–2026) ble gjeldende § 10-32 til ny § 10-41, uten ny ordlyd, så skrivefeilen følger med. Påstanden om renummerering stemmer.",
+   "kilder": [
+    "korpus: lov/2005-06-17-67 § 10-32",
+    "https://stortinget.no/no/saker-og-publikasjoner/vedtak/beslutninger/lovvedtak/2025-2026/vedtak-202526-070/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,722 @@
+{
+ "pakke": 6,
+ "funn": [
+  {
+   "id": "rule-fault-a0ae79b432",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 9",
+    "sitat": null,
+    "dokument": "Vedtekter for Krigsskadeskipn. bygningstrygd",
+    "tittel": "Vedtekter for Krigsskadeskipnadens alminnelige bygningstrygd.",
+    "eli": "https://lovdata.no/eli/forskrift/1956/11/09/6/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1956/11/09/6/nor/§9",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Den som vil søke erstatning for krigsskade påbygning, må sende skademelding til den kommunale krigsskadenemd uten ugrunnet opphold, i alminnelighet senest 1 – en – måned etter at skaden er inntruffet.\nHvis eieren er hindret av krigen fra å sende inn melding innen fristens utløp kommer meldingen tidsnok når han sender den snarest mulig etter at hindringen er falt bort.\nNår særlige grunner gjør det rimelig, kan trygden forlenge en fastsatt frist eller unnlate å påberope at meldingen er kommet for sent eller at gjeldende regler for øvrig er tilsidesatt.\nMeldingen sendes til krigsskadenemda i den kommune hvor den skadelidte var bosatt da skaden oppsto. Har skaden rammet fast eiendom eller næringsvirksomhet i en annen kommune, sendes samtidig melding til krigsskadenemda i denne kommune.\nMeldingen skal gis på det av trygden fastsatte skjema og i overensstemmelse med de forskrifter som er trykt på skjemaet. Har skjemaet ikke kunnet skaffes, kan en vanlig skriftlig melding godtas foreløpig.\nEr en melding mangelfull, skal nemda såvidt mulig sørge for at den blir tilfredstillende utfylt.\nMeldingen skal avgis i 3 eksemplarer. I de i fjerde ledd, 2. punktum nevnte tilfelle sendes 2 eksemplarer til bostedskommunen og 1 til skadekommunen.\nSkadelidte plikter å treffe de nødvendige tiltak for å begrense skaden og for å bevare de reddede verdier og skal herunder følge nemndas anvisninger. Han plikter videre å skaffe alle opplysninger han kan gi til bedømmelse av skaden. Den som fortsettlig eller ved grov uaktsomhet gir uriktige eller ufullstendige opplysninger, kan helt eller delvis nektes erstatning og pålegges å betale tilbake det mottattte beløp. Erstatning kan dog ikke nektes til skade for rettighetshaver som nevnt i krigsskadelovens § 18 fjerde ledd, når denne ikke er medskyldig i forholdet.\nTrygden skal gjennom kommunene sørge for at det ved oppslag, kunngjøring i pressen, eller på annen høvelig måte blir gitt tilstrekkelig rettledning som fremgangsmåten ved melding om krigsskade."
+   },
+   "hva_er_feil": "Ordet «mottattte» er feilskrevet. Riktig skrivemåte er «mottatte».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "mottattte",
+    "to": "mottatte"
+   },
+   "retting_forklart": "Rett «mottattte» til «mottatte».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-a417ef4bb7",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 39-4",
+    "sitat": null,
+    "dokument": "Kjøretøyforskriften",
+    "tittel": "Forskrift om tekniske krav og godkjenning av kjøretøy, deler og utstyr (kjøretøyforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor/§39-4",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "1. Kravnivå: Direktiv 2009/62/EF (om plassering av bakre kjennemerke på to- og trehjulede motorvogner).\n2. Virkeområde: Alle kjøretøy som definert i artikkel 1 i direktiv 92/61/EØF, fra 9. november 2003 erstattet av direktiv 2002/24/EF, som senest endret ved direktiv 2003/77/EF.\n3. Alternativ standard: Ingen.\n4. Godkjenning: Ved godkjenning skal det det fremlegges bevitnelse fra fabrikant eller kompetent uavhengig laboratorium som viser at motorvognen tilfredsstiller ovennevnte krav. Dette gjelder ikke når motorvognen er ledsaget av gyldig samsvarssertifikat og/eller er merket med typegodkjenningsnummer i henhold til direktiv 92/61/EØF, fra 9. november 2003 erstattet av direktiv 2002/24/EF, som senest endret ved direktiv 2003/77/EF. Alternativt kan motorvogn, deler eller tekniske enheter være godkjent og merket i henhold til ovennevnte krav.\n5. Ikrafttreden: Kategori | For typegodkj. av ny type kjøretøy | For nye registreringer\nAlle | 1. januar 2010"
+   },
+   "hva_er_feil": "Ordet «det» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "det det",
+    "to": "det"
+   },
+   "retting_forklart": "Stryk det ene «det».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-a6244ecc5e",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 4",
+    "sitat": null,
+    "dokument": "Forskrift om krav til sykkel",
+    "tittel": "Forskrift om krav til sykkel",
+    "eli": "https://lovdata.no/eli/forskrift/1990/02/19/119/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1990/02/19/119/nor/§4",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Sykkel skal ha minst to separate bremser, som er slik at bremsingen kan kontrolleres og sykkelen kunne stanses på sikker, effektiv og hurtig måte.\nDen ene bremsen skal virke på forhjulet og den andre på bakhjulet.\nBetjeningsinnretningene (håndtak, pedaler) skal virke uavhenging av hverandre. Den må kunne brukes med begge hendene på styret."
+   },
+   "hva_er_feil": "Ordet «uavhenging» er feilskrevet. Riktig skrivemåte er «uavhengig».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "uavhenging",
+    "to": "uavhengig"
+   },
+   "retting_forklart": "Rett «uavhenging» til «uavhengig».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-a678ef1229",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 2-5",
+    "sitat": null,
+    "dokument": "Tapsforskriften (førerrettforskriften)",
+    "tittel": "Forskrift om tap av retten til å føre motorvogn mv.",
+    "eli": "https://lovdata.no/eli/forskrift/2003/12/19/1660/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2003/12/19/1660/nor/§2-5",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Ileggelse av straff etter vegtrafikkloven § 3 første ledd, gir grunnlag for tap av førerrett dersom forholdet eller adferden har ført til trafikkuhell med personskade eller omfattende materielle skader, eller ført til situasjoner der slike skader lett kunne ha oppstått. Tapsperioden fastsettes etter nedenstående bestemmelser i punktene 1 til 15. Også andre typer overtredelser av vegtrafikkoven § 3 første ledd kan gi grunnlag for tap av førerrett.\nVed ileggelse av straff for uaktsom kjøring i forbindelse med forbikjøring som har ført til trafikkuhell med personskade eller omfattende materielle skader, eller ført til situasjoner der slike skader lett kunne ha oppstått, bør tap av førerrett fastsettes fra 9 til 12 måneder. På samme måte fastsettes tapsperioden ved forbikjøring som har fremstått som særlig hensynsløs eller aggressiv, som f.eks. ved køkjøring.\nVed ileggelse av straff for overtredelse av reglene om vikeplikt eller reglene om stans foran hindring, jf. trafikkreglene § 7 og § 13 nr. 1, bør perioden for tap av førerrett fastsettes fra 3 til 6 måneder, dersom overtredelsen har ført til trafikkuhell med mindre omfattende personskader og/eller omfattende materielle skader, eller til situasjoner der slike skader lett kunne ha oppstått.\nVed ileggelse av straff for uaktsom kjøring, eventuelt kombinert med for høy hastighet etter forholdene, og denne har medført utforkjøring, bør tap av førerrett fastsettes fra 6 til 12 måneder.\nBlir person med førerrett ilagt straff for kjøring mot rødt lys, bør perioden for tap av førerrett fastsettes til minst 6 måneder, når kjøringen har medført trafikkuhell med personskade eller omfattende materielle skader, eller der slike skader lett kunne ha oppstått. Tap av førerrett inntil 6 måneder vurderes overfor person med førerrett som er ilagt straff for å ha passert stopplinje etter at det er skiftet til rødt lys og har fortsatt gjennom krysset, slik at kryssende trafikk på grønt lys har måttet vike eller stanse eller foreta nødmanøver for å unngå sammenstøt. På tilsvarende måte forholdes det når fører av motorvogn i stor fart har akselerert frem mot krysset mot rødt lys.\nEr person med førerrett ilagt straff for ikke å ha overholdt vikeplikt overfor person i fotgjengerfelt og det har oppstått personskade eller slik skade lett kunne ha oppstått, bør tap av førerretten fastsettes til minst 6 måneder.\nEr person med førerrett ilagt straff for i rundkjøring å ha kjørt i strid med påbudt kjøreretning, bør tap av førerrett fastsettes for minst 3 måneder. Har slik kjøring ført til trafikkuhell med personskade eller omfattende materielle skader, eller til situasjoner der slike skader lett kunne ha oppstått, bør tapsperioden fastsettes til minst 6 måneder.\nVed ileggelse av straff for overtredelse av trafikkreglene § 5 nr. 3 bør tap av førerrett hos fører av motorvogn, som kjører med en jevn tidsavstand til forankjørende på henholdsvis 0,5 sekund eller mindre, eller 1 sekund eller mindre, fastsettes i henhold til nedenstående tabell: Bestemmelsene forutsetter gunstige kjøreforhold med normal trafikk og at det kjøres med gode dekk på tørr, bar vei. Ved avgjørelsen legges også vekt på den tilbakelagte distanse under overtredelsen. Lengre tapsperiode bør fastsettes når det har vært glatt føre eller vanskelige kjøreforhold for øvrig.\nHar bruk av mobiltelefon funnet sted i strid med forskrift av 17. desember 1999 nr. 1309 under forbikjøring som nevnt i § 2-5 pkt. 1, tas overtredelsen i betraktning som en skjerpende omstendighet ved fastsettelse av tap av førerretten. Det samme gjelder dersom den ulovlige bruk av mobiltelefon har vært medvirkende årsak til overtredelser som nevnt i § 2-5 punktene 2 til 6. I de tilfelle mobiltelefonen er fast montert i henhold til ovennevnte forskrift, vil retningslinjene i første ledd også komme til anvendelse dersom bruken av mobiltelefonen har medført redusert aktsomhet, jf. vegtrafikkloven § 3.\nHar bruk av radio, cd- eller kassettspiller mv. under kjøring medført nedsatt aktsomhet slik at oppmerksomheten i uforsvarlig grad har vært rettet mot bruken av apparatene, med den følge at trafikkuhell eller farlig situasjon oppstod, kommer retningslinjene i § 2-5 punkt 8 til anvendelse.\nEr person med førerrett ilagt straff for skrensing og andre former for hensynsløs kjøring eller bruk av motorvogn jf. vegtrafikkloven § 3 første ledd, som for eksempel «burnout» på vei eller på områder som torv, plasser mv. hvor kjøringen har ført til trafikkuhell med personskade eller omfattende materielle skader, eller ført til situasjoner der slike skader lett kunne ha oppstått, bør tap av førerrett fastsettes til minst 3 måneder.\nEr person med førerrett ilagt straff for overtredelse av vegtrafikkloven § 21 ved at han har sovnet under føring av motorvogn, med den følge at det har oppstått trafikkuhell med personskade eller omfattende materielle skader, eller ført til situasjoner der slike skader lett kunne ha oppstått, bør tap av førerretten fastsettes til minst 6 måneder.\nEr fører av motorvogn ilagt straff for føring av kjøretøy hvor sikten forover og til sidene var sterkt begrenset på grunn av snø, is, dugg og lignende, bør tap av førerrett fastsettes til minst 3 måneder.\nNr. 1 første ledd: Den totale kjøretiden mellom to døgnhviler eller mellom en døgnhvil og en ukehvil («daglig kjøretid»), skal ikke overstige 9 timer. Den kan i løpet av en uke likevel utvides to ganger til 10 timer. Ved ileggelse av straff for overtredelse av art. 6 hvor den daglige kjøretid overstiger 14 timer, bør tap av førerrett fastsettes fra 3 til 6 måneder. Etter 4 1/2 times kjøring skal føreren ta en pause på minst 45 minutter dersom han ikke påbegynner hviletid. Denne pausen kan erstattes av pauser på minst 15 minutter hver fordelt på kjøretiden eller umiddelbart etter denne på en slik måte at bestemmelsene i nr. 1 overholdes. Ved ileggelse av straff for å ha kjørt mer enn 9 timer uten pauser som beskrevet, og hvor pausene til sammen er under 30 minutter, bør tap av førerrett  [...]"
+   },
+   "hva_er_feil": "Ordet «vegtrafikkoven» er feilskrevet. Riktig skrivemåte er «vegtrafikkloven».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "vegtrafikkoven",
+    "to": "vegtrafikkloven"
+   },
+   "retting_forklart": "Rett «vegtrafikkoven» til «vegtrafikkloven».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-a8dc56e10a",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 9",
+    "sitat": null,
+    "dokument": "Forskrift om høsting på Svalbard",
+    "tittel": "Forskrift om høsting på Svalbard",
+    "eli": "https://lovdata.no/eli/forskrift/2002/06/24/712/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2002/06/24/712/nor/§9",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Høsting kan bare foretas av den som har løst kort for jakt, fangst eller fiske. Kortet angir hvilke arter og eventuelt kvotebegrensning, redskapstyper, hvilket tidsrom og i hvilke områder man har rett til å jakte, fangste eller fiske. Kortet er personlig og kan ikke overdras. Sysselmesteren kan i særlige tilfelle utstede kort til forening/lag el. ved formann/leder. I de tilfeller hvor kortet er utstett til en forening/lag el., kan kortet bare benyttes av den formann/leder har bemyndiget ved fullmakt.\nVed løsning av kort skal det betales avgift, når avgiftssats er fastsatt av departementet, jf. § 35. Utstedelse av kort og innkreving av avgift administreres av Sysselmesteren.\nKort for jakt, fangst eller fiske, og eventuell fullmakt i samsvar med første ledd, skal medbringes under høsting, og innehaveren plikter å fremvise kortet og eventuell fullmakt når dette blir krevd av Sysselmesteren eller den Sysselmesteren bemyndiger."
+   },
+   "hva_er_feil": "Ordet «utstett» er feilskrevet. Riktig skrivemåte er «utstedt».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "utstett",
+    "to": "utstedt"
+   },
+   "retting_forklart": "Rett «utstett» til «utstedt».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ab17e9de8b",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 38-3",
+    "sitat": null,
+    "dokument": "Kjøretøyforskriften",
+    "tittel": "Forskrift om tekniske krav og godkjenning av kjøretøy, deler og utstyr (kjøretøyforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor/§38-3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "1. Kravnivå: Direktiv 97/24/EF kapittel 10 (tilkoplingsanordninger for tilhenger til to- og trehjulede motorvogner).\n2. Virkeområde: Alle kjøretøy som definert i artikkel 1 i direktiv 92/61/EØF, fra 9. november 2003 erstattet av direktiv 2002/24/EF, som senest endret ved direktiv 2003/77/EF, med påmontert tilhengerkopling.\n3. Alternativ standard: Ingen\n4. Godkjenning: Ved godkjenning skal det det fremlegges bevitnelse fra fabrikant eller kompetent uavhengig laboratorium som viser at motorvognen tilfredsstiller ovennevnte krav. Dette gjelder ikke når motorvognen er ledsaget av gyldig samsvarssertifikat og/eller er merket med typegodkjenningsnummer i henhold til direktiv 92/61/EØF, fra 9. november 2003 erstattet av direktiv 2002/24/EF, som senest endret ved direktiv 2003/77/EF. Alternativt kan motorvogn, deler eller tekniske enheter være godkjent og merket i henhold til ovennevnte krav.\n5. Dersom kjøretøyprodusenten ikke oppgir krav i henhold til direktiv 97/24/EF kapittel 10 vedlegg 1 nr. 4.4 og 4.5, når det gjelder festepunkter og eventuelle deler til montering av trekkbeslag, type kopling, tilhengerens tillatte masse og/eller den statiske vertikale belastningen i koplingspunktet, kreves ikke dette. Tilhengerens tillatte masse fastsettes da i tråd med § 10-4. Dersom kjøretøyprodusenten oppgir krav som nevnt i første ledd, skal disse legges til grunn for godkjenning.\n6. Ikrafttreden: Kategori | For typeg. av ny type kjt. | For nye registreringer\nAlle | 1. oktober 1999 | 17. juni 2003"
+   },
+   "hva_er_feil": "Ordet «det» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "det det",
+    "to": "det"
+   },
+   "retting_forklart": "Stryk det ene «det».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ada621cc89",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 21-10",
+    "sitat": null,
+    "dokument": "Verdipapirhandelloven – vphl",
+    "tittel": "Lov om verdipapirhandel (verdipapirhandelloven)",
+    "eli": "https://lovdata.no/eli/lov/2007/06/29/75/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2007/06/29/75/nor/§21-10",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Når bestemmelser om overtredelsesgebyr knytter beregning av satser for overtredelsesgebyret til den samlede årsomsetningen etter siste godkjente årsregnskap, skal den samlede omsetningen for et morselskap eller et datterselskap av et morselskap som skal utarbeide konsernregnskap etter direktiv 2013/34 EU, være den totale årsomsetningen, eller tilvarende inntekt etter relevante regnskapsdirektiver, etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket."
+   },
+   "hva_er_feil": "Ordet «tilvarende» er feilskrevet. Riktig skrivemåte er «tilsvarende».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "tilvarende",
+    "to": "tilsvarende"
+   },
+   "retting_forklart": "Rett «tilvarende» til «tilsvarende».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ada75cca61",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 59",
+    "sitat": null,
+    "dokument": "Forskrift om disiplin i siviltjeneste",
+    "tittel": "Forskrift (disiplinærregler) for tjenestepliktige etter lov om fritaking for militærtjeneste av overbevisningsgrunner.",
+    "eli": "https://lovdata.no/eli/forskrift/1968/02/01/3641/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1968/02/01/3641/nor/§59",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Så lenge en refselse ikke er fullbyrdet kan såvel den som har ilagt refselsen, som departementet oppheve eller endre den dersom nye opplysninger eller andre særskilte omstendigheter gir grunn til det.\nReglene foran får tilsvarede anvendelse på det nye vedtaket."
+   },
+   "hva_er_feil": "Ordet «tilsvarede» er feilskrevet. Riktig skrivemåte er «tilsvarende».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "tilsvarede",
+    "to": "tilsvarende"
+   },
+   "retting_forklart": "Rett «tilsvarede» til «tilsvarende».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-b8ca860967",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 28-4",
+    "sitat": null,
+    "dokument": "Kjøretøyforskriften",
+    "tittel": "Forskrift om tekniske krav og godkjenning av kjøretøy, deler og utstyr (kjøretøyforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor/§28-4",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "FJERNLYS\nBil skal ha enten to eller fire lykter som gir hvitt eller gult fjernlys.\nLyktene skal tilfredstille minst ett av følgende krav (Lyktene kan være merket i kombinasjon med nærlys):\nVære E-merket med symbolene R (ECE-reg.nr. 1), SR (ECE-reg.nr. 5), HR (ECE-reg.nr. 8) eller HC/R eller HC (ECE-reg.nr. 20), hhv. serie 01/03/02/04/02, tillegg 3/-/2/4/3/, rettelse 1/1/-/-/.\nVære e-merket med symbolet R i henhold til direktiv 76/761/EØF, som endret ved direktiv 87/354/EØF og direktiv 89/517/EØF.\nVære godkjent og merket i henhold til annen standard med tilsvarende krav som i alt. a eller b.\nLyktene skal være slik innstilt at de belyser vegbanen minst 100 m fremover.\nLyktene skal være koblet slik at de ikke kan lyse uten at parkeringslys, baklys og lys for kjennemerke samtidig er tent. Dette krav gjelder dog ikke ved bruk av lyshorn.\nFjernlyset skal være sammenkoplet med kontrollampe som er godt synlig fra førerens plass og som viser når fjernlyset er tent.\nLykter for fjernlys skal være plassert foran på bilen og slik montert at lyset ikke er til sjenanse for sjåføren verken direkte eller indirekte gjennom innvendige – utvendige speil og/eller bilens øvrige reflekterende flater.\nLyktene kan tennes enten samtidig eller parvis. Ved skifte fra nærlys til fjernlys skal minst to lykter for fjernlys tennes. Ved skifte fra fjern til nærlys skal alle lykter for fjernlys slukkes samtidig.\nNÆRLYS\nBil skal ha to lykter foran som gir hvitt eller gult nærlys.\nLyktene skal tilfredsstille minst ett av følgende krav (Lyktene kan være merket i kombinasjon med fjernlys):\nVære E-merket med symbolene C (ECE-reg.nr. 1), HC (ECE-reg.nr. 5), SC (ECE-reg.nr. 8) eller HC/R eller HR (ECE-reg.nr. 20), hhv. serie 01/03/02/04/02/, tillegg 3/-/2/4/3/, rettelse 1/1/-/-/.\nVære e-merket med symbolet C i henhold til direktiv 76/761/EØF, som endret ved direktiv 87/354/EØF og direktiv 89/517/EØF.\nVære godkjent og merket i henhold til annen standard med tilsvarende krav som i alt. a eller b.\nLyktene skal være slik innstilt at de belyser vegbanen minst 40 m fremover.\nLyktene skal være plassert slik at høyden fra vegbanen til nederste kant av den lysende flaten er 50 cm eller mer, men høyden fra vegbanen til øverste kant av den lysende flaten skal være mindre enn 120 cm. Målene skal tas når bilen er ubelastet. Dersom bilen påmonteres spesielt utstyr (f.eks. snøplog) som dekker de ordinære lyktene som gir nærlys, kan det monteres ekstra lykter for nærlys i den høyde som er nødvendig.\nLyktene skal være plassert slik på hver side at den lysende flates ytterkant er mindre enn 40 cm fra bilens ytterste kant, og slik at den lysende flates ytterkant ikke ligger innenfor ytterste kant av den lysende flaten i fjernlyset.\nAvstanden mellom innerste kant av de lysende flatene på lyktene skal være 60 cm eller mer.\nLykter som er plassert slik på bilen at deres øverste kant ligger mer enn 120 cm over vegbanen (jf. nr. 2.3 siste ledd), må være innstilt slik at belysningen 25 m foran lyktene er mindre enn 0,7 lux i ethvert punkt som ligger 110 cm eller mer over vegbanen.\nLyktene skal være koplet slik at de ikke kan lyse uten at parkeringslys, baklys og lys for kjennemerke samtidig er tent. Dersom det nyttes atskilte lykter for fjern- og nærlys, skal nærlysene være koplet slik at de også lyser når fjernlysene er tent.\nAvblendingsbryteren skal være slik innrettet og plassert at den kan betjenes på lett og sikker måte.\nPARKERINGSLYS\nBil skal ha to lykter foran som gir hvitt parkeringslys.\nLyktene skal tilfredsstille minst ett av følgende krav:\nVære E-merket med symbolet A i henhold til ECE-reg.nr. 7, serie 01, tillegg 4, rettelse 2.\nVære e-merket med symbolet A i henhold til direktiv 76/758/EØF, som endret ved direktiv 87/354/EØF og direktiv 89/516/EØF.\nVære godkjent og merket i henhold til annen standard med tilsvarende krav som i alt. a eller b.\nLyset fra hver av lyktene skal være synlig innenfor en vertikalvinkel fra minst 15° over til minst 15° under horisontalplanet gjennom lyktens sentrum, og innenfor en horisontalvinkel fra minst 45° innover til minst 80° utover målt fra vertikalplanet gjennom lyktens sentrum som er parallelt med bilens lengdeakse.\nLyktene skal være plassert slik at høyden fra vegbanen til nederste kant av den lysende flaten er 40 cm eller mer, men høyden fra vegbanen til øverste kant av den lysende flaten skal være mindre enn 150 cm. Målene skal tas når bilen er ubelastet.\nLyktene skal være plassert slik på hver side at den lysende flates ytterkant er mindre enn 40 cm fra bilens ytterste kant.\nLyktene skal være koplet slik at de alltid lyser når fjernlys, nærlys, baklys, lys for kjennemerke, hjelpefjernlys, kurve-/tåkelys, markeringslys, arbeidslys eller tåkebaklys er tent.\nMARKERINGSLYS\nBil skal ha minst to lykter foran som gir hvitt markeringslys fremover, når bilen har en bredde på 230 cm eller mer.\nLyktene skal tilfredsstille minst ett av følgende krav:\nVære E-merket med symbolet A i henhold til ECE-reg.nr. 7, serie 01, tillegg 4, rettelse 2.\nVære e-merket med symbolet A i henhold til direktiv 76/758/EØF, som endret ved direktiv 87/354/EØF og direktiv 89/516/EØF.\nVære godkjent og merket i henhold til annen standard med tilsvar ende krav som i alt. a eller b.\nLyktene skal være plassert på førerhusets eller karosseriets øvre hjørner, slik at den lysende flates ytterkant er mindre enn 40 cm fra bilens ytterste kant.\nLyktene skal være koplet slik at de alltid lyser når fjernlys, nærlys, parkeringslys, baklys, lys for kjennemerke, hjelpefjernlys, kurve-/tåkelys, tillatte markeringslys, arbeidslys eller tåkebaklys er tent.\nRETNINGSLYS\nBil skal ha minst to lykter foran, minst to bak og minst en på hver side som gir oransje, blinkende retningslys.\nLyktene skal tilfredsstille minst ett av følgende krav:\nVære E-merket med symboler som angitt med kombinasjoner i henhold til ECE-reg.nr. 6, serie 01, tillegg 5, rettelse 2.\nVære e-merket med symboler som angitt med kombinasjoner i henhold direktiv 76/759/EØF, som endret ved direkti [...]"
+   },
+   "hva_er_feil": "Ordet «minst» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "minst minst",
+    "to": "minst"
+   },
+   "retting_forklart": "Stryk det ene «minst».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-b8cc3d026e",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 14-43-2",
+    "sitat": null,
+    "dokument": "FSFIN Forskrift til skatteloven",
+    "tittel": "Forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14",
+    "eli": "https://lovdata.no/eli/forskrift/1999/11/19/1158/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1999/11/19/1158/nor/§14-43-2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Startavskrivning med inntil 10 prosent av kostprisen kan kreves for driftsmiddel i saldogruppe d som etter 19. juli 2020 er besluttet anskaffet eller påkostet og som for inntektsåret 2020 også avskrives ordinært.\n(2) Startavskrivningen reduserer ikke grunnlaget for ervervsårets ordinære saldoavskrivning for det nyervervede driftsmidlet/påkostningen.\n(3) Det kan bare kreves startavskrivninger så langt samlet støtte ikke overstiger 8 millioner kroner. Støtten utgjør 0,5 prosent av kostprisen for det nyervervede driftsmidlet eller påkostningen.\n(4) Dersom foretaket anses å være en del av et konsern, jf. forordning (EU) nr. 1407/2013 om bagatellmessig støtte, gjelder beløpsgrensen i tredje ledd for hele konsernet under ett.\n(5) Startavskrivninger kan ikke kreves dersom støtten beregnet etter tredje ledd og annen støtte gitt med grunnlag i EU-kommisjonens midlertidige retningslinjer for statsstøtte under virusutbruddet etter art. 107 (3)b/61(3)b punkt 3.1, samlet overstiger 8 millioner kroner. Støtten kan gis sammen med med annen bagatellmessig støtte (de minimis) innenfor en grense på 8 mill. kroner for året 2020. Støtten kan gis sammen med støtte under gruppeunntaksforordningene eller annen notifisert støtte, så lenge beløpsgrensene eller støtteintensiteten i det aktuelle tiltaket ikke overskrides.\n(6) Startavskrivning kan ikke kreves av skattyter som var i vanskeligheter 31. desember 2019. Med skattyter i vanskeligheter, menes foretak der minst én av følgende hendelser har inntruffet:\nnår det gjelder et foretak med begrenset ansvar, dersom mer enn halvparten av dets tegnede aksjekapital har forsvunnet som følge av akkumulerte tap. Dette er tilfelle når fradrag av akkumulerte tap fra reservene (og alle andre poster som vanligvis anses som en del av selskapets ansvarlige kapital) fører til et negativt kumulativt beløp som overstiger halvparten av den tegnede aksjekapitalen. I denne bestemmelsen menes med «selskap med begrenset ansvar» særlig selskapstyper omhandlet i vedlegg I til direktiv 2013/34/EU (1), og «aksjekapital» omfatter overkurs når det er relevant,\nnår det gjelder et foretak der minst noen medlemmer har ubegrenset ansvar for foretakets gjeld, dersom mer enn halvparten av kapitalen som er oppført i selskapets regnskap, har forsvunnet som følge av akkumulerte tap. I denne bestemmelsen menes med «et selskap der minst noen medlemmer har ubegrenset ansvar for selskapets gjeld» særlig selskapstyper omhandlet i vedlegg II til direktiv 2013/34/EU,\nforetaket er gjenstand for kollektiv insolvensbehandling eller oppfyller de fastsatte kriterier i nasjonal lovgivning for å være gjenstand for kollektiv insolvensbehandling etter anmodning fra kreditorene,\nforetaket har mottatt krisestøtte og har ennå ikke tilbakebetalt lånet eller innløst garantien, eller det har mottatt omstruktureringsstøtte og er fortsatt omfattet av en omstruktureringsplan,\nnår det gjelder foretak som ikke er små eller mellomstore, dersom følgende gjelder for de to foregående årene:\nforetakets bokførte forhold mellom gjeld og egenkapital har vært større enn 7,5 og\nforetakets EBITDA-rentedekningsgrad har vært lavere enn 1,0.\n(7) Små og mellomstore foretak som nevnt under og som har eksistert i mindre enn tre år regnet fra det tidspunktet foretaket ble registrert i Foretaksregisteret, anses ikke å være i vanskeligheter selv om hendelsene som nevnt i første ledd bokstav a og b har inntruffet.\n(8) Små foretak som nevnt under, er ikke utelukket fra å kreve startavskrivninger selv om de var i vanskeligheter 31. desember 2019, med mindre foretaket er gjenstand for kollektiv insolvensbehandling, eller har mottatt krise- eller omstruktureringsstøtte.\n(9) Med mellomstore foretak menes virksomheter som har rett eller plikt til registrering i Foretaksregisteret og som på konsolidert nivå:\nsysselsetter færre enn 250 personer, og\nhar en årsomsetning som ikke overstiger 500 millioner kroner, eller\nhar en samlet årsbalanse som ikke overstiger 430 millioner kroner.\n(10) Med små foretak menes virksomheter som har rett eller plikt til registrering i Foretaksregisteret og som på konsolidert nivå:\nsysselsetter færre enn 50 personer, og\nhar en årsomsetning eller en årsbalanse som ikke overstiger 100 millioner kroner. Inngår skattyter i et konsern, skal vilkårene i første til tredje ledd vurderes både for den konkrete skattyteren og på konsolidert nivå.\n(11) Med begrepet kollektiv insolvensbehandling menes konkursbehandling etter konkursloven. Skattyter anses å oppfylle kriteriene for å være gjenstand for kollektiv insolvensbehandling når skattyt er insolvent etter konkursloven § 61.\n(12) Med begrepene krisestøtte og omstruktureringsstøtte menes statsstøtte tildelt i medhold av krise- og omstruktureringsretningslinjer, fastsatt av EFTAs Overvåkningsorgan (ESA) 10. september 2014."
+   },
+   "hva_er_feil": "Ordet «med» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "med med",
+    "to": "med"
+   },
+   "retting_forklart": "Stryk det ene «med».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-bd24255be0",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 7",
+    "sitat": null,
+    "dokument": "Forskrift om skattefradrag for uføre",
+    "tittel": "Forskrift om skattefradrag for uføre",
+    "eli": "https://lovdata.no/eli/forskrift/2014/12/19/1860/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2014/12/19/1860/nor/§7",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "For skattytere som for inntektsåret 2014 ble lignet som ektefeller etter skatteloven § 2-16, videreføres retten til ektefellebeskatning for inntekståret 2015. Det gjelder bare når vilkårene for skattefradrag etter denne forskrift er oppfylt og paret fremdeles er samboere. Hvis en av samboerne krever det, skal de likevel lignes som enslige."
+   },
+   "hva_er_feil": "Ordet «inntekståret» er feilskrevet. Riktig skrivemåte er «inntektsåret».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "inntekståret",
+    "to": "inntektsåret"
+   },
+   "retting_forklart": "Rett «inntekståret» til «inntektsåret».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c720ae32aa",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 8",
+    "sitat": null,
+    "dokument": "Forskrift om bruk av sikringsmidler",
+    "tittel": "Forskrift om bruk av sikringsmidler",
+    "eli": "https://lovdata.no/eli/forskrift/1961/12/01/2/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1961/12/01/2/nor/§8",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Sikringsdømte, som har behov for det, kan i behandlingsøyemed anbringes på sikring etter straffelovens § 39 nr. 1 e:\nI psykiatriske sykehus når sikringsdømte lider av en alvorlig sinnslidelse. Om fremgangsmåten ved innlegging gjelder forskrifter gitt av Sosialdepartementet 22. desember 1978 (rundskriv I-1132/78, sml. Veiledning av samme dato, skriv I-1133/78).\nI kursted, godkjent av alkoholistomsorgen, dersom sikringsdømte misbruker alkohol eller andre berusende og bedøvende midler. Innleggelse bør fortrinnsvis skje i institusjon som ligger nær den sikringsdømtes hjemsted. Søknad om innleggelse sendes gjennom overlegen for alkoholistomsorgen.\nI pleieanstalt når sikringsdømte trenger pleie på grunn av særlig lidelse. Er vedkommende åndssvak, kan det søkes om innleggelse i godkjent sentralt eller regionalt åndssvakehjem.\nLider den sikringsdømte av epilepsi, kan vedkommende søkes anbragt i Statens senter for epilepsi, Solbergvn. 23, 1300 Sandvika.\nInnleggelse skjer etter søknad til sykehuset.\nAnbringelse i annen behandlingsinstitusjon enn de som er nevnt foran, skjer i tifelle etter straffelovens § 39, nr. 1 litra a, jfr. § 7 fjerde ledd. Også i slike tilfelle må det på forhånd være sørget for plass.\nVed anbringelsen skal vedkommende institusjon gjøres kjent med den sikringsdømtes straffbare forhold og med tidspunktet for utløpet av sikringstiden. Den skal anmodes om, med rommelig frist, å melde fra til politiet før den sikringsdømte vil bli utskrevet og samtidig gi forslag til fremtidig sikringsordning for ham.\nOm utgiftene ved anbringelse i sosiale institusjoner gjelder særskilte regler."
+   },
+   "hva_er_feil": "Ordet «tifelle» er feilskrevet. Riktig skrivemåte er «tilfelle».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "tifelle",
+    "to": "tilfelle"
+   },
+   "retting_forklart": "Rett «tifelle» til «tilfelle».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c7bc20c850",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 1",
+    "sitat": null,
+    "dokument": "Forskrift om losers tjenestefrihet",
+    "tittel": "Forskrift om losers tjenestefrihet av sikkerhetshensyn",
+    "eli": "https://lovdata.no/eli/forskrift/1991/12/10/810/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1991/12/10/810/nor/§1",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Døgnet i § 8 fjerde ledd i i lov 15. august 2014 nr. 61 om losordningen regnes fra det tidspunkt losen etter tilsigelse møter frem for å overta losingen."
+   },
+   "hva_er_feil": "Ordet «i» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "i i",
+    "to": "i"
+   },
+   "retting_forklart": "Stryk det ene «i».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-c84f8cf6d1",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 6",
+    "sitat": null,
+    "dokument": "Forskrift om krav til måleflasker",
+    "tittel": "Forskrift om krav til flasker brukt som målebeholdere (måleflasker)",
+    "eli": "https://lovdata.no/eli/forskrift/2007/12/21/1732/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2007/12/21/1732/nor/§6",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Måleflasker skal karakteriseres etter en av følgende følgende kapasiteter, som alltid bestemmes ved en temperatur på 20 °C:\nDen nominelle kapasitet Vn er volumet som er avmerket på flasken; det er det væskevolum som flasken skal inneholde når den er fylt under de bruksvilkår den er beregnet på\nEn flaskes kapasitet når den er helt full, er det væskevolum den inneholder når den er fylt til randen\nEn flaskes faktiske kapasitet er det væskevolum den faktisk inneholder når den er nøyaktig fylt under de vilkår som teoretisk svarer til den nominelle kapasitet."
+   },
+   "hva_er_feil": "Ordet «følgende» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "følgende følgende",
+    "to": "følgende"
+   },
+   "retting_forklart": "Stryk det ene «følgende».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ca69d8f33e",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 22",
+    "sitat": null,
+    "dokument": "Forskrift om kapasitetsjusteringer for tillatelser til akvakultur med matfisk i sjø i 2020",
+    "tittel": "Forskrift om kapasitetsjusteringer for tillatelser til akvakultur med matfisk i sjø av laks, ørret og regnbueørret i 2020",
+    "eli": "https://lovdata.no/eli/forskrift/2020/02/04/105/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2020/02/04/105/nor/§22",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Fylkeskommunen registrerer tillatt utnyttelse av tillatelseseskapasitet for hver enkelt tillatelse i Akvakulturregisteret. Tillatt utnyttelse av tillatelseskapasitet registrereres i hele tonn, avrundet etter vanlige avrundingsregler."
+   },
+   "hva_er_feil": "Ordet «tillatelseseskapasitet» er feilskrevet. Riktig skrivemåte er «tillatelseskapasitet».",
+   "hvorfor_det_betyr_noe": "Det er en skrivefeil uten følger for hva regelen betyr.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "tillatelseseskapasitet",
+    "to": "tillatelseskapasitet"
+   },
+   "retting_forklart": "Rett skrivefeilen. I neste setning står «registrereres». Der bør det stå «registreres».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d473c03afe",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 1-9",
+    "sitat": null,
+    "dokument": "Kjøretøyforskriften",
+    "tittel": "Forskrift om tekniske krav og godkjenning av kjøretøy, deler og utstyr (kjøretøyforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1994/10/04/918/nor/§1-9",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "1. Bestemmelsene i denne paragraf gjelder for:\nkjøretøy som tidligere ikke har vært registrert i Norge,\nkjøretøy som er ordinært registrert i Norge, og som ønskes tilbakebygd til original utførelse,\nkjøretøy som er registrert på unntaksbestemmelsene for bevaringsverdig motorvogn, men som etter gjeldende bestemmelser kunne vært ordinært registrert,\nkjøretøy som tidligere har vært registrert på forsvaret.\n2. Med original utførelse menes den utførelse kjøretøyet hadde fra fabrikantens side, med eventuelle endringer som på det tidspunkt var nødvendig for registrering i Norge, samt eventuelle endringer som følge av tekniske bestemmelser som er gjort tilbakevirkende. Tilnærmet original utførelse vil videre si at kjøretøyet ikke med hensikt skal være vesentlig endret, hverken teknisk eller utseendemessig utvendig eller innvendig, uansett om hensikten har vært å følge en mote eller å gjøre kjøretøyet mer trafikksikkert. Unntatt herfra er tidstypiske modifikasjoner og ombygninger for spesielle formål der det kan dokumenteres at disse ble foretatt og godkjent i den periode da kjøretøyet var i vanlig bruk.\n3. Kjøretøy som er 30 år eller eldre (regnet fra 1. januar i fabrikasjonsåret), og er i tilnærmet original utførelse, kan godtas som bevaringsverdig og godkjennes i denne utførelsen selv om det ikke oppfyller betingelsene i § 1-7. Innretning/utstyr som har betydning for sikkerheten, må virke tilfredsstillende. Kjøretøy i denne gruppen omfattes ikke av senere tekniske bestemmelser som er gjort tilbakevirkende.\n4. Kjøretøy som er 15 år eller eldre (regnet fra 1. januar i fabrikasjonsåret), men yngre enn 30 år, og er i tilnærmet original utførelse, kan godtas som bevaringsverdig og godkjennes i denne utførelse selv om det ikke oppfyller betingelsene i § 1-7, såfremt det er av spesiell interesse. «Spesiell interesse» vil i denne forbindelse vanligvis avhenge av alder og sjeldenhet (i Norge), slik at det til et 15 år gammelt kjøretøy stilles meget strenge krav til sjeldenhet. Kjøretøy i denne gruppen omfattes av senere tekniske bestemmelser som er gjort tilbakevirkende.\n5. Kjøretøy som er yngre enn 15 år og er i tilnærmet original stand, kan i helt spesielle tilfelle godtas som bevaringsverdig og godkjennes selv om det ikke oppfyller betingelsene i § 1-7. Kjøretøy i denne gruppen omfattes av senere tekniske bestemmelser som er gjort tilbakevirkende.\n6. Kjøretøy som er godkjent etter nr. 3, 4 eller 5, skal ha følgende påtegning i vognkortets anmerkningsrubrikk ved registreringen:\n«Bevaringsverdig kjøretøy. Må ikke endres konstruktivt eller utseendemessig.»\n7. Kjøretøy som er godkjent etter nr. 3 eller 4, skal ha følgende påtegning i tillegg:\n«Må bare benyttes\nved spesielle anledninger som f.eks. motorhistoriske samlinger og løp\nellers leilighetsvis når bruken ikke er til unødig fare eller ulempe for annen trafikk.»\n8. Ved deltagelse i motorhistoriske samlinger og løp, men ikke kjøring til eller fra, kan kjørtøy, som et unntak fra nr. 2, ha den utførelse det hadde fra fabrikantens side.\n9. Hvis kjøretøy som er godkjent etter ovenstående unntak for bevaringsverdige kjøretøy, endres konstruktivt eller utseendemessig etter registreringen, omfattes det ikke lenger av disse unntaksbestemmelsene. Kjøretøyet må da fremstilles for ny godkjenning og § 1-7 må tilfredsstilles.\n10. Kjøretøy som er ordinært registrert i Norge, kan tilbakebygges til original utførelse. Kjøretøyet får da status som bevaringsverdig kjøretøy og pålegges de aktuelle restriksjoner med hensyn til endring og bruk.\n11. Kjøretøy som er registrert etter unntaksbestemmelsene for bevaringverdig kjøretøy, men som etter gjeldende bestemmelser kunne vært ordinært registrert, kan registreres ordinært og eventuelle restriksjoner strykes.\n12. Militærtaktiske kjøretøy som tildligere har vært registrert på forsvaret, må, for å kunne registreres ordinært, tilfredsstille de ordinære kravene som gjaldt da kjøretøyene ble registrert første gang på forsvaret, pluss eventuelle senere tekniske bestemmelser som er gjort tilbakevirkende. Kjøretøy kan om ønskes beholdes i original militær stand mot at det gis status som bevaringsverdig kjøretøy. Det skal da ha påtegningen i nr. 6 ovenfor i vognkortet pluss hele eller første del av påtegningen i nr. 7 ovenfor. Dette avgjøres av Statens vegvesen etter vurdering av om kjøretøyet kan bevege seg sammen med øvrig trafikk med rimelig sikkerhet."
+   },
+   "hva_er_feil": "Ordet «kjørtøy» er feilskrevet. Riktig skrivemåte er «kjøretøy».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "kjørtøy",
+    "to": "kjøretøy"
+   },
+   "retting_forklart": "Rett «kjørtøy» til «kjøretøy».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d66820a726",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 2-8",
+    "sitat": null,
+    "dokument": "Finansforetaksforskriften",
+    "tittel": "Forskrift om finansforetak og finanskonsern (finansforetaksforskriften)",
+    "eli": "https://lovdata.no/eli/forskrift/2016/12/09/1502/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/12/09/1502/nor/§2-8",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "§ 4-5 gjelder tilsvarende for e-pengeforetak som skal yte betalingstjenester gjennom en agent i Norge. Finanstilsynet skal innen to måneder etter mottak av melding som angitt i § 4-5 gi betalingsforetaket svar på om agenten kan drive virksomhet i Norge."
+   },
+   "hva_er_feil": "Paragrafen gjelder e-pengeforetak, men sier at svaret skal gis til «betalingsforetaket». Setningen er lik den i § 2-4, som gjelder betalingsforetak.",
+   "hvorfor_det_betyr_noe": "Det er uryddig, men meningen er likevel klar.",
+   "holdes_mot": [
+    {
+     "sted": "§ 2-8",
+     "sitat": "gjelder tilsvarende for e-pengeforetak som skal yte betalingstjenester gjennom en agent i Norge",
+     "dokument": "Finansforetaksforskriften",
+     "tittel": "Forskrift om finansforetak og finanskonsern (finansforetaksforskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2016/12/09/1502/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/12/09/1502/nor/§2-8",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "§ 4-5 gjelder tilsvarende for e-pengeforetak som skal yte betalingstjenester gjennom en agent i Norge. Finanstilsynet skal innen to måneder etter mottak av melding som angitt i § 4-5 gi betalingsforetaket svar på om agenten kan drive virksomhet i Norge."
+    },
+    {
+     "sted": "§ 2-4",
+     "sitat": "gi betalingsforetaket svar på om agenten kan drive virksomhet i Norge",
+     "dokument": "Finansforetaksforskriften",
+     "tittel": "Forskrift om finansforetak og finanskonsern (finansforetaksforskriften)",
+     "eli": "https://lovdata.no/eli/forskrift/2016/12/09/1502/nor",
+     "korpus": "paragraf",
+     "paragraf_eli": "https://lovdata.no/eli/forskrift/2016/12/09/1502/nor/§2-4",
+     "sitat_ordrett_i_korpus": true,
+     "korpustekst": "§ 4-5 gjelder tilsvarende for betalingsforetak som skal yte betalingstjenester gjennom en agent i Norge. Finanstilsynet skal innen to måneder etter mottak av melding som angitt i § 4-5 gi betalingsforetaket svar på om agenten kan drive virksomhet i Norge."
+    }
+   ],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "betalingsforetaket",
+    "to": "e-pengeforetaket"
+   },
+   "retting_forklart": "Trolig menes «e-pengeforetaket».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-d7c433ed21",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 2",
+    "sitat": null,
+    "dokument": "https://lovdata.no/eli/forskrift/2000/03/28/305/nor",
+    "tittel": "https://lovdata.no/eli/forskrift/2000/03/28/305/nor",
+    "eli": "https://lovdata.no/eli/forskrift/2000/03/28/305/nor",
+    "korpus": "ikke_i_korpus"
+   },
+   "hva_er_feil": "Ordet «sikkerhetssystem» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "sikkerhetssystem sikkerhetssystem",
+    "to": "sikkerhetssystem"
+   },
+   "retting_forklart": "Stryk det ene «sikkerhetssystem».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-da82dfc581",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 4-3",
+    "sitat": null,
+    "dokument": "Forskrift om opptak, studier og eksamen ved International Stunt Academy",
+    "tittel": "Forskrift om opptak, studier og eksamen ved International Stunt Academy",
+    "eli": "https://lovdata.no/eli/forskrift/2021/02/16/530/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2021/02/16/530/nor/§4-3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Dersom International Stunt Academy oppdager at en søker har levert falskt vitnemål eller falske dokumenter vil vedkommende få nevnte papirer inndratt og vil ikke gis mulighet for opptak inntil ett år. I karantenetiden kan søker ikke ikke søke opptak på nytt med annen og gyldig dokumentasjon. Forholdet blir meldt til politiet, Kunnskapsdepartementet og Lånekassen."
+   },
+   "hva_er_feil": "Ordet «ikke» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "ikke ikke",
+    "to": "ikke"
+   },
+   "retting_forklart": "Stryk det ene «ikke».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-e42427df35",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 18",
+    "sitat": null,
+    "dokument": "Stabilitetsforskriften",
+    "tittel": "Forskrift om stabilitet, vanntett oppdeling og vanntette/værtette lukningsmidler på flyttbare innretninger",
+    "eli": "https://lovdata.no/eli/forskrift/1991/12/20/878/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1991/12/20/878/nor/§18",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Kurver for det rettende moment, jf. fig. 1 og 2, skal utarbeides som underlagsmateriale for de beregnede KG-grensekurver.\nVed beregning av rettende moment skal innretningen kunne trimme fritt under krengning, og det skal ses bort fra forankringskreftenes innvirkning.\nÅpninger til rom som i beregningene av rettende moment forutsettes å gi oppdrift, skal være utstyrt med lukningsmidler som følger:\nVanntett lukningmidler opp til vannnivået for likevektstilstand i både inntakt og skadet tilstand, når det tas hensyn til vind, jf. § 20 nr. 1 og § 21 nr. 1. For halvt nedsenkbare innretninger, se også kravene i § 22 nr. 2 a).\nVærtette lukningmidler opp til vinkel der arealkravet mellom kurvene for krengende og rettende momenter er oppfylt, minimum 30°, krengning for intakt tilstand, jf. kravet til «andre kryssing» i § 20 nr. 1 b). (Se fig. 1 og 2). For halvt nedsenkbare innretninger, se også kravene i § 22 nr. 2 b).\nLukningsmidler med en lavere standard enn det som er nevnt i nr. 3 ovenfor, skal anses å lede til progressiv fylling. Dette skal fremgå som avtrappinger i kurven for rettende moment. (jf. § 22 nr. 3)."
+   },
+   "hva_er_feil": "Ordet «inntakt» er feilskrevet. Riktig skrivemåte er «intakt».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "inntakt",
+    "to": "intakt"
+   },
+   "retting_forklart": "Rett «inntakt» til «intakt».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-e915bf5cb8",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 1-8",
+    "sitat": null,
+    "dokument": "Forskrift om krav til kjøretøy",
+    "tittel": "Forskrift om krav til kjøretøy.",
+    "eli": "https://lovdata.no/eli/forskrift/1990/01/25/91/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1990/01/25/91/nor/§1-8",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "1. når et kjøretøy ombygges til annen kjøretøygruppe, skal kjøretøyet tilfredstille de krav som gjelder for den nye gruppe.\n2. Med mindre annet fremgår, skal de kravene gjelde som gjaldt på det tidspunkt kjøretøyet ble registert første gang i Norge.\n3. når et kjøretøy ombygges til annen kjøretøygruppe, skal, med mindre annet fremgår, de definisjoner og klassifiseringsregler gjelde som gjelder på tidspunktet for omregistreringen."
+   },
+   "hva_er_feil": "Ordet «registert» er feilskrevet. Riktig skrivemåte er «registrert».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "registert",
+    "to": "registrert"
+   },
+   "retting_forklart": "Rett «registert» til «registrert».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-e9e6d7b611",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 6",
+    "sitat": null,
+    "dokument": null,
+    "tittel": null,
+    "eli": "https://lovdata.no/eli/forskrift/2026/08/20/1764/nor",
+    "korpus": "ikke_i_korpus"
+   },
+   "hva_er_feil": "Ordet «tillatelseseskapasitet» er feilskrevet. Riktig skrivemåte er «tillatelseskapasitet».",
+   "hvorfor_det_betyr_noe": "Det er en skrivefeil uten følger for hva regelen betyr.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "tillatelseseskapasitet",
+    "to": "tillatelseskapasitet"
+   },
+   "retting_forklart": "Rett skrivefeilen.",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f07b51eced",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 34",
+    "sitat": null,
+    "dokument": "Merkur-forskrifta",
+    "tittel": "Forskrift om tilskot frå Merkur-programmet (Merkur-forskrifta)",
+    "eli": "https://lovdata.no/eli/forskrift/2024/11/21/2989/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2024/11/21/2989/nor/§34",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Forskrifta blir sett i kraft 1. januar 2025. Frå same tid vert forskrift 23. mai 2018 nr. 748 om om tilskot frå Merkur-programmet (Merkur-forskrifta) oppheva."
+   },
+   "hva_er_feil": "Ordet «om» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "om om",
+    "to": "om"
+   },
+   "retting_forklart": "Stryk det ene «om».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f2583f9899",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 2",
+    "sitat": null,
+    "dokument": "Forskrift for kullgruvene på Svalbard",
+    "tittel": "Forskrift for kullgruvene på Svalbard",
+    "eli": "https://lovdata.no/eli/forskrift/1993/01/18/33/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1993/01/18/33/nor/§2",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Med faring forstås i denne forskrift forflytning av personer og persontransport.\nMed fordring forstås i denne forskrift transport av matriell og produkter.\nMed returluftsone forstås i denne forskrift den del av gruva hvor lufta har passert oppfaringsdrift, strossedrift eller andre steder som kan forurense med kullstøv eller metangass.\nMed ventilasjonsdistrikt forstås i denne forskrift gruverom som ventileres av en og samme luftstrøm."
+   },
+   "hva_er_feil": "Ordet «matriell» er feilskrevet. Riktig skrivemåte er «materiell».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "matriell",
+    "to": "materiell"
+   },
+   "retting_forklart": "Rett «matriell» til «materiell».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f3744080ca",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 28",
+    "sitat": null,
+    "dokument": "Forskr. om bankansattes representasjonsrett",
+    "tittel": "Forskrift om de ansattes rett til representasjon i sparebankenes og forretningsbankenes styrende organer.",
+    "eli": "https://lovdata.no/eli/forskrift/1977/12/23/9386/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1977/12/23/9386/nor/§28",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "Ved flertallsvalg skal det velges minst minst halvparten så mange varamedlemmer som det velges medlemmer. Ved forholdstallsvalg skal varamedlemmene fordeles forholdsmessig på de lister som er tildelt medlemmer, men slik at hver liste om mulig får minst et varamedlem.\nVaramedlemmene skal innkalles i den rekkefølge de er valgt. Dersom det har vært forholdstallsvalg, skal varamedlemmet innkalles fra samme liste som vedkommende medlem er valgt på.\nFor varamedlemmer gjelder ellers de regler som er gitt for medlemmer."
+   },
+   "hva_er_feil": "Ordet «minst» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "minst minst",
+    "to": "minst"
+   },
+   "retting_forklart": "Stryk det ene «minst».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f41266a66a",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 3-3",
+    "sitat": null,
+    "dokument": "Forskrift om bruk av kjøretøy",
+    "tittel": "Forskrift om bruk av kjøretøy",
+    "eli": "https://lovdata.no/eli/forskrift/1990/01/25/92/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/1990/01/25/92/nor/§3-3",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "I tillegg til bestemmelsene i foregående paragraf §§ 3-2 og 3-2a gjelder følgende for motorvogn eller tilhenger, med unntak av transport av gods med motorsykkel, moped, beltekjøretøy eller innvendig i personbil.\nUnder transport skal gods på kjøretøy være sikret slik at lastenheter kun minimalt kan endre posisjon i forhold til hverandre, mot vegger eller mot andre flater i kjøretøyet, og ikke kan flytte seg utenfor lasterommet eller lasteflaten.\nVed sikring av last på kjøretøy i kategori M2, M3, N2, N3, O3, O4, traktor konstruert for hastighet over 30 km/t og tilhenger som trekkes av slik traktor og av motorredskap konstruert for hastighet over 30 km/t skal sikringen minst tåle følgende krefter: Beregning av krefter skal utføres i henhold til siste versjon av EN 12195-1. Annen beregningsmetode kan godtas hvis det kan dokumenteres eller på annen måte godtgjøres at sikringen minst tåler de krefter som angis i tredje ledd.\nI kjøreretningen: 0,8 ganger godsets vekt\nSideveis og mot kjøreretningen: 0,5 ganger godsets vekt Sikringen skal også hindre at lasten kan helle eller velte.\nVed sikring av last på kjøretøy som ikke omfattes av nr. 2, skal sikringen minst tåle følgende krefter:\nI kjøreretningen: 1,0 ganger godsets vekt\nI kjøreretningen på tilhenger trukket av traktor eller motorredskap som er konstruert for fart ikke over 30 km/t: 0,5 ganger godsets vekt\nSideveis og mot kjøreretningen: 0,5 ganger godsets vekt Sikringen skal også hindre at lasten kan helle eller velte.\nLastsikringsutstyr Lastsikringsutstyr som ikke oppfyller disse standardene kan godtas hvis det kan dokumenteres at det tåler de krefter som beskrives i nr. 3.\nGods skal sikres ved låsing, blokkering, direkte surring, overfallssurring eller ved kombinasjon av disse metoder. Andre metoder kan godtas hvis det det ved beregninger eller praktiske prøver kan sannsynliggjøres at den anvendte metode oppfyller kravene i nr. 3.\nFor kjøretøy som omtalt i nr. 2 skal lastsikringsutstyret minst tilfredsstille de relevante av følgende standarder: EN 12640 Surringspunkter EN 12642 Styrken til vognkassestruktur EN 12195-2 Sikringsutstyr laget av kunstfiber EN 12195-3 Surrekjettinger EN 12195-4 Ståltausurring ISO 1161, ISO 1496 ISO-container EN 283 Vekselflak EN 12641 Presenninger EUMOS 40511 Stolper – støtter EUMOS 40509 Transportemballasje Siste versjon av standardene skal benyttes.\nKjøretøykomponenter som benyttes til lastsikring skal ikke belastes med større krefter enn de er beregnet/dokumentert/konstruert for.\nHvis det er mulig på grunn av godsets beskaffenhet og dimensjoner, skal surring på kjøretøy med åpent godsrom anbringes innenfor sidelemmer eller lignende. Er dette ikke mulig, må alle deler av surringen være festet slik at løse ender ikke kan skade annen trafikant.\nPlater skal ikke stikke utenfor lastbærerens sider i bredderetningen.\nGodsbærer skal være festet til kjøretøyet på en slik måte at den ved full belastning kan tåle det som kreves etter nr. 2 eller 3. Anordning som begrenser godsrom, skal være påsatt og forsvarlig sikret under kjøring.\nBestemmelsene i denne paragraf gjelder ikke utenfor veg som er åpen for alminnelig ferdsel dersom godset likevel er forsvarlig sikret."
+   },
+   "hva_er_feil": "Ordet «det» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "det det",
+    "to": "det"
+   },
+   "retting_forklart": "Stryk det ene «det».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-f8073362ab",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 22",
+    "sitat": null,
+    "dokument": "Forskrift om særlige regler for vernede skip mv.",
+    "tittel": "Forskrift om særlige regler for skip som er vernet eller fredet og fører flere enn 12 passasjerer",
+    "eli": "https://lovdata.no/eli/forskrift/2014/06/17/768/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/forskrift/2014/06/17/768/nor/§22",
+    "sitat_ordrett_i_korpus": true,
+    "korpustekst": "(1) Skip med største lengde under 24 meter skal være utstyrt med innretninger som gjør det mulig å plukke opp en hjelpeløs person fra vannet. Innretningene skal ikke betjenes i nærhet av propell.\n(2) Skip med største lengde 24 meter eller mer og som skal operere i områder der signifikant bølgehøyde ikke overstiger 1,5 m, skal føre egnet motorisert lettbåt som kan settes ut fra stuet posisjon og bordes på maksimalt fem minutter. Lettbåten skal være utstyrt innretninger som gjør det mulig å plukke opp en hjelpeløs person fra vannet.\n(3) Skip med største lengde 24 m eller mer og som skal operere i i områder der signifikant bølgehøyde overstiger 1,5 m, skal føre rattmerket MOB-båt som betjenes av eget utsettingsarrangement som kan sørge for både utsetting og ombordtaking.\n(4) MOB-båten skal være utstyrt innretninger som gjør det mulig å plukke opp en hjelpeløs person fra vannet, og kan regnes med i kapasiteten av redningsfarkoster."
+   },
+   "hva_er_feil": "Ordet «i» står to ganger etter hverandre.",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": null,
+   "retting": {
+    "from": "i i",
+    "to": "i"
+   },
+   "retting_forklart": "Stryk det ene «i».",
+   "vedtatt_ikke_i_kraft": null
+  },
+  {
+   "id": "rule-fault-ff9fb8e6c9",
+   "type": "ordlyd",
+   "funnsted": {
+    "sted": "§ 10-41",
+    "sitat": null,
+    "dokument": "Skattebetalingsloven – sktbl",
+    "tittel": "Lov om betaling og innkreving av skatte- og avgiftskrav (skattebetalingsloven)",
+    "eli": "https://lovdata.no/eli/lov/2005/06/17/67/nor",
+    "korpus": "paragraf",
+    "paragraf_eli": "https://lovdata.no/eli/lov/2005/06/17/67/nor/§10-41",
+    "sitat_ordrett_i_korpus": false,
+    "korpustekst": "(1) Tollavgift og andre avgifter som oppstår ved innførsel, og som ikke belastes tollkreditten, dags- eller månedsoppgjørsordning, jf. § 14-20, forfaller til betaling samtidig med at plikten til å beregne avgiftene oppstår.\n(2) Krav som belastes tollkreditten eller månedsoppgjørsordning en kalendermåned, forfaller til betaling den 18. i neste måned.\n(3) Skatte- og avgiftskrav belastet dagsoppgjørsordningen forfaller til betaling første virkedag etter frigjøring for prosedyren overgang til fri disponering. Skattekontoret kan fastsette en nærmere frist for når på forfallsdagen betaling må ha skjedd."
+   },
+   "hva_er_feil": "Ordet «motatte» er feilskrevet. Riktig skrivemåte er «mottatte».",
+   "hvorfor_det_betyr_noe": "Det er bare en skrivefeil. Meningen er likevel klar.",
+   "holdes_mot": [],
+   "merknad_om_motkilden": "Paragrafen het § 10-32 til og med 31. desember 2026. Skrivefeilen ble med da den fikk nytt nummer.",
+   "retting": {
+    "from": "motatte",
+    "to": "mottatte"
+   },
+   "retting_forklart": "Rett «motatte» til «mottatte».",
+   "vedtatt_ikke_i_kraft": null
+  }
+ ]
+}

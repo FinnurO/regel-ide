@@ -1,0 +1,335 @@
+{
+ "pakke": 8,
+ "jurist": "a",
+ "vurderinger": [
+  {
+   "id": "rule-fault-f7d90cb097",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "§ 20 andre ledd i korpuset skriver «direktiv 98/97/EF (IVDD)»; IVDD er direktiv 98/79/EF, slik § 21 skriver. Skrivefeil med klar mening.",
+   "kilder": [
+    "korpus: forskrift/2021-05-09-1476 § 20",
+    "korpus: forskrift/2021-05-09-1476 § 21"
+   ]
+  },
+  {
+   "id": "rule-fault-05c2e32352",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "T-1/96 pkt. 7.3.2 sier at myndigheten etter § 6 ikke kan delegeres til kommunal tjenestemann (bygger på gammel ordlyd «kommunestyret – eller et annet folkevalgt organ»). Forskriften § 6 legger nå myndigheten til «kommunen» uten delegasjonsforbud.",
+   "kilder": [
+    "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/",
+    "korpus: forskrift/1988-05-15-356 § 6"
+   ]
+  },
+  {
+   "id": "rule-fault-08119adc3f",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Pkt. 9.1 (s. 58) beskriver bare en uforpliktende orientering om prisnivå som kommunen «bør» gi. § 9 a andre ledd gir nå eieren rett til bindende forhåndsuttalelse; rundskrivet sier selv i pkt. 5.2.11 at endringen ikke er innarbeidet.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf#page=58",
+    "korpus: lov/2003-11-28-98 § 9 a"
+   ]
+  },
+  {
+   "id": "rule-fault-0a65b554a1",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Pkt. 10.1 (s. 61) sier at kommunen ved avslag og kontraktsrisiko hos kjøper må påse videresalg, uten å nevne § 15 a om at avtalen ikke kan gjøres gjeldende når avslaget skyldes pris eller eierform. Rundskrivet nevner ikke § 15 a noe sted.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf#page=61",
+    "korpus: lov/2003-11-28-98 § 15 a"
+   ]
+  },
+  {
+   "id": "rule-fault-0ccfa6e16c",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "T-1/96 pkt. 7.6.1 sier at kommunens forslag sendes fylkesmannen som fastsetter løypene. Etter motorferdselloven § 4 a og forskriften § 4 a fastsetter kommunen nå snøscooterløyper selv i forskrift, med klage til statsforvalteren.",
+   "kilder": [
+    "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/",
+    "korpus: forskrift/1988-05-15-356 § 4 a",
+    "korpus: lov/1977-06-10-82 § 4 a"
+   ]
+  },
+  {
+   "id": "rule-fault-156d34fecc",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Håndboken (s. 12) sier at valget av arbeidsgiver ikke er del av enkeltvedtaket og ikke kan påklages. Helsedirektoratets rundskriv til pbrl. § 2-1 d (sist oppdatert 29.05.2024) behandler hvem som skal være arbeidsgiver som et spørsmål statsforvalteren prøver i klagesaken, med stor vekt på kommunalt selvstyre, jf. § 7-7.",
+   "kilder": [
+    "https://www.helsedirektoratet.no/brosjyrer/opplaeringshandbok-brukerstyrt-personlig-assistanse-bpa/Oppl%C3%A6ringsh%C3%A5ndbok%20brukerstyrt%20personlig%20assistanse%20BPA.pdf#page=12",
+    "https://www.helsedirektoratet.no/rundskriv/pasient-og-brukerrettighetsloven-med-kommentarer/rett-til-helse-og-omsorgstjenester-og-transport-/rett-til-brukerstyrt-personlig-assistanse",
+    "korpus: lov/1999-07-02-63 § 7-7"
+   ]
+  },
+  {
+   "id": "rule-fault-225df8f950",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Siden sier at «foreldrene skal gi samtykke». Etter opplæringslova § 11-7 tredje ledd er det eleven eller foreldrene, og etter § 24-5 samtykker elever over 15 år selv til individuelt tilrettelagt opplæring.",
+   "kilder": [
+    "https://www.udir.no/regelverk-og-tilsyn/personvern-for-barnehage-og-skole/behandling-av-personopplysninger-i-spesialundervisningsaker/",
+    "korpus: lov/2023-06-09-30 § 11-7",
+    "korpus: lov/2023-06-09-30 § 24-5"
+   ]
+  },
+  {
+   "id": "rule-fault-307ecb3459",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Veilederen pkt. 6.8.2.2.2 krever opparbeidet rett før programstart for alle fem ytelsene. Integreringsloven § 22 første ledd stiller vilkåret bare for dagpenger, sykepenger og foreldrepenger; uføretrygd og AAP reduserer stønaden når de mottas.",
+   "kilder": [
+    "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/6.-introduksjonsprogram",
+    "korpus: lov/2020-11-06-127 § 22"
+   ]
+  },
+  {
+   "id": "rule-fault-3a68e6f037",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "T-1/96 pkt. 7.3.3 sier at kommunen sender oppgave til fylkesmannen 30. juni og 31. desember. Forskriften § 7 fjerde ledd har ikke lenger disse fristene eller mottakeren; Klima- og miljødepartementet fastsetter rapporteringsform.",
+   "kilder": [
+    "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/",
+    "korpus: forskrift/1988-05-15-356 § 7"
+   ]
+  },
+  {
+   "id": "rule-fault-4734fa5faf",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "H-6/18 pkt. 1.9 (s. 16) nevner bare hensynene bak bestemmelsen. Pbl. § 19-2 andre ledd nevner også hensynene i formålsbestemmelsen og nasjonale eller regionale interesser.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/6605c8f46257444a8819747af566cff1/no/pdfs/rundskriv-sjo-med-nytt-innhold-fra-sd.pdf#page=16",
+    "korpus: lov/2008-06-27-71 § 19-2"
+   ]
+  },
+  {
+   "id": "rule-fault-572011a452",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Veilederen pkt. 7.9 regner fristen «fra eleven og foreldrene ble kjent med vedtaket». Fvl. § 29 første ledd regner fra underretningen kom fram; kjennskap gjelder bare den som ikke har fått underretning (andre ledd).",
+   "kilder": [
+    "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/veileder-for-tilpasset-opplaring-og-individuell-tilrettelegging/vedtak-om-individuell-tilrettelegging/#klage-vedtaket",
+    "korpus: lov/1967-02-10 § 29"
+   ]
+  },
+  {
+   "id": "rule-fault-716728639c",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "T-1/96 pkt. 8.3 sier at § 5 legger myndigheten til kommunestyret og at den ikke kan delegeres. Motorferdselloven § 5 sier nå «Kommunen» og har ikke noe delegasjonsforbud.",
+   "kilder": [
+    "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/",
+    "korpus: lov/1977-06-10-82 § 5"
+   ]
+  },
+  {
+   "id": "rule-fault-76230dd00f",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Siden (med henvisning til gamle § 12a) sier at barn som fyller ett år i september eller senere får plass fra august året etter. Barnehageloven § 16 andre ledd gir barn født i september–november rett til plass innen utgangen av fødselsmåneden.",
+   "kilder": [
+    "https://www.udir.no/regelverkstolkninger/barnehage/rett-til-barnehageplass/Minoritetsspraklige-barn/",
+    "korpus: lov/2005-06-17-64 § 16"
+   ]
+  },
+  {
+   "id": "rule-fault-7631ca7fd4",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "H-8/15 pkt. 6.1 (s. 15) nevner bare hensynene bak bestemmelsen og formålsbestemmelsen. Pbl. § 19-2 andre ledd nevner nå også nasjonale eller regionale interesser.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/109bbfc9591b47919c88c016a5eacab6/rundskriv_h_8_15_byggverks_plassering_hoyde_avstand.pdf#page=15",
+    "korpus: lov/2008-06-27-71 § 19-2"
+   ]
+  },
+  {
+   "id": "rule-fault-7912368e5d",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "H-6/18 pkt. 10.2 (s. 51) sier at kommunen etter § 14 kan kreve inn avgift. Friluftsloven § 14 gir eier eller bruker rett til å kreve avgift etter løyve fra kommunen.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/6605c8f46257444a8819747af566cff1/no/pdfs/rundskriv-sjo-med-nytt-innhold-fra-sd.pdf#page=51",
+    "korpus: lov/1957-06-28-16 § 14"
+   ]
+  },
+  {
+   "id": "rule-fault-8995e90db6",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Ekteskapsloven § 7 bokstav f sier at spørsmålet «avgjøres av departementet etter reglene i lov 2. juni 1978 nr. 38 § 4», men § 4 i den loven legger avgjørelsen til statsforvalteren. Utdatert organangivelse.",
+   "kilder": [
+    "korpus: lov/1991-07-04-47 § 7",
+    "korpus: lov/1978-06-02-38 § 4"
+   ]
+  },
+  {
+   "id": "rule-fault-a174bd234a",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Pkt. 5.2.11 (s. 40–41) beskriver bare 35-dekarsgrensen og sier at priskontroll unnlates for bebygd eiendom med skog «uavhengig av eiendommens størrelse». § 9 a første ledd omfatter nå også bebygd eiendom med mer enn 500 dekar produktiv skog; rundskrivet sier bare at endringen ikke er innarbeidet.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/7287f1d0ad7e461394f5808c54db5e89/justert-rundskriv-juni-2026.pdf#page=40",
+    "korpus: lov/2003-11-28-98 § 9 a"
+   ]
+  },
+  {
+   "id": "rule-fault-a5946db117",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Husbankens side sier at «du» kan søke dersom minst én i husstanden er 62 år. Forskriftens § 3 (slik sitert, lik høringsutkastet) og departementets omtale («rettet mot søkere som er 62 år og over») knytter aldersvilkåret til søkeren. Forskriftens endelige tekst er ikke lest direkte.",
+   "kilder": [
+    "https://www.husbanken.no/person/tilskudd-til-oppgradering-av-bolig/",
+    "https://www.regjeringen.no/contentassets/6c569f0eeaa2497091bc2c967a253603/horingsnotat-om-forslag-til-forskrift-om-tilskudd-til-aldersvennlig-oppgradering-av-egen-bolig.pdf",
+    "https://www.regjeringen.no/no/aktuelt/fra-i-dag-kan-du-soke-tilskudd-for-aldersvennlig-oppgradering-av-egen-bolig/id3172991/"
+   ]
+  },
+  {
+   "id": "rule-fault-a8150224f0",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Veiledningen til legen (vedlegg 3, s. 59) og pkt. 1.1 sier «problemer med å bevege seg». Forskriften § 3 krever «store vansker», og retningslinjene sier at kommunen ikke overprøver legens vurdering.",
+   "kilder": [
+    "https://www.fjaler.kommune.no/_f/p7/i1709edf5-2e72-4f9f-ab62-2f74550bbeb8/retningslinjer-til-forskrift-om-parkeringstillatelse-for-forflytningshemmede.pdf#page=59",
+    "korpus: forskrift/2016-03-18-264 § 3"
+   ]
+  },
+  {
+   "id": "rule-fault-b25ef7efc2",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Veilederen kap. 11 krever at sakkyndig vurdering «anbefaler» fritak og at eleven samtykker. Opplæringslova § 2-2 tredje ledd krever at det ligger føre en sakkyndig vurdering og at foreldrene samtykker. Elever over 15 år tar selv stilling etter § 24-5, som rettingen forklarer.",
+   "kilder": [
+    "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/veileder-for-tilpasset-opplaring-og-individuell-tilrettelegging/forholdet-mellom-individuelt-tilrettelagt-opplaring-fritak-opplaringsplikten/",
+    "korpus: lov/2023-06-09-30 § 2-2"
+   ]
+  },
+  {
+   "id": "rule-fault-bcba98ccf0",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "T-3/07 pkt. 8.3 sier at uenighet om merking avgjøres av direktoratet. Friluftsloven § 35 siste ledd sier at kommunen avgjør det for merking etter første og andre ledd, og departementet for tredje ledd.",
+   "kilder": [
+    "https://www.regjeringen.no/no/dokumenter/t-307-/id475481/",
+    "korpus: lov/1957-06-28-16 § 35"
+   ]
+  },
+  {
+   "id": "rule-fault-bd4f6d1e1c",
+   "dom": "reell_feil",
+   "retting": "usikker",
+   "begrunnelse": "H-6/18 pkt. 2.2 (s. 19) viser til havne- og farvannsloven § 7 for kommunens ansvar for sikkerhet og framkommelighet; § 7 gjelder departementets regulering av ferdsel. Kommunens ansvar står i § 6, og kommunens reguleringsadgang i §§ 8 og 9, så «smalere» stemmer bare delvis.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/6605c8f46257444a8819747af566cff1/no/pdfs/rundskriv-sjo-med-nytt-innhold-fra-sd.pdf#page=19",
+    "korpus: lov/2019-06-21-70 § 6",
+    "korpus: lov/2019-06-21-70 § 7",
+    "korpus: lov/2019-06-21-70 § 9"
+   ]
+  },
+  {
+   "id": "rule-fault-c1ec2a320d",
+   "dom": "ikke_feil",
+   "retting": "ingen",
+   "begrunnelse": "Forskriften § 6 bokstav c er gjeldende og bindende slik den lyder. At Vegdirektoratet har besluttet å foreslå endring, gjør ikke teksten feil; retningslinjene (s. 42 i PDF-en) ber selv kommunene følge kravet i forskriften.",
+   "kilder": [
+    "korpus: forskrift/2016-03-18-264 § 6",
+    "https://www.fjaler.kommune.no/_f/p7/i1709edf5-2e72-4f9f-ab62-2f74550bbeb8/retningslinjer-til-forskrift-om-parkeringstillatelse-for-forflytningshemmede.pdf#page=42"
+   ]
+  },
+  {
+   "id": "rule-fault-d96a7ee1fb",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "T-1/96 pkt. 7.6.1 omtaler fiskeløyper etter forskriftens § 8. Forskriften § 8 handler nå om vårforbudet i Finnmark og Nord-Troms, og har ingen regel om fiskeløyper.",
+   "kilder": [
+    "https://www.regjeringen.no/no/dokumenter/t-196-motorferdsel-i-utmark/id278801/",
+    "korpus: forskrift/1988-05-15-356 § 8"
+   ]
+  },
+  {
+   "id": "rule-fault-daa3408029",
+   "dom": "reell_feil",
+   "retting": "riktig",
+   "begrunnelse": "Håndboken (s. 17) knytter kravet om politiattest til mindreårige og personer med utviklingshemming. Helse- og omsorgstjenesteloven § 5-4 krever politiattest av alle som skal yte tjenester etter loven, med unntak bare for sporadiske tjenesteytere (siste ledd).",
+   "kilder": [
+    "https://www.helsedirektoratet.no/brosjyrer/opplaeringshandbok-brukerstyrt-personlig-assistanse-bpa/Oppl%C3%A6ringsh%C3%A5ndbok%20brukerstyrt%20personlig%20assistanse%20BPA.pdf#page=17",
+    "korpus: lov/2011-06-24-30 § 5-4"
+   ]
+  },
+  {
+   "id": "rule-fault-e34ffd6adf",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "H-6/18 kap. 8 (s. 41) sier at reguleringsplankravet ikke gjelder for vindkraftanlegg. Pbl. § 12-1 tredje ledd krever nå områderegulering for konsesjonspliktige vindkraftanlegg på land; unntaket gjelder fortsatt for anlegg i sjø.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/6605c8f46257444a8819747af566cff1/no/pdfs/rundskriv-sjo-med-nytt-innhold-fra-sd.pdf#page=41",
+    "korpus: lov/2008-06-27-71 § 12-1"
+   ]
+  },
+  {
+   "id": "rule-fault-ed9b1b869b",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "I-4/2015 pkt. 2 sier at plikten til heldøgns tjenester ikke går klart fram av loven. Helse- og omsorgstjenesteloven § 3-2 a lovfester nå plikten til å tilby opphold i sykehjem eller tilsvarende bolig.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/740379aa658d45a9aa0971da33d11e5d/rundskriv-i-4-2015-om-rett-til-helse--og-omsorgstjenester.pdf#page=2",
+    "korpus: lov/2011-06-24-30 § 3-2 a"
+   ]
+  },
+  {
+   "id": "rule-fault-f24bf15f3c",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "H-5/18 pkt. 2.13 (s. 14–15) viser til bør-regelen om negativ uttalelse i pbl. § 19-2 fjerde ledd. Fjerde ledd gjelder nå forskrift om dispensasjoner og frister; regelen er tatt ut.",
+   "kilder": [
+    "https://www.regjeringen.no/contentassets/728660a6489a4decbce2b964ed8b9fcf/no/pdfs/rundskriv_samfunnssikkerhet_planlegging_byggesaksb.pdf#page=15",
+    "korpus: lov/2008-06-27-71 § 19-2"
+   ]
+  },
+  {
+   "id": "rule-fault-ff33be2627",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "T-3/07 pkt. 9.3 sier at kommunens vedtak skal stadfestes av fylkesmannen. Friluftsloven §§ 2, 15, 16 og 24 krever ikke lenger stadfesting; vedtakene kunngjøres og kan bringes inn for departementet.",
+   "kilder": [
+    "https://www.regjeringen.no/no/dokumenter/t-307-/id475481/",
+    "korpus: lov/1957-06-28-16 § 24",
+    "korpus: lov/1957-06-28-16 § 15"
+   ]
+  },
+  {
+   "id": "rule-fault-06fd3dab01",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Oppgaveregisteret oppgir næringskodene 10, 11 og 52 for skjema 1814, mens søsterskjemaet 1812 også har 56 Serveringsvirksomhet. Serveringsvirksomheter er næringsmiddelvirksomheter med registreringsplikt.",
+   "kilder": [
+    "https://data.brreg.no/oppgaveregisteret/api/skjema/1814",
+    "https://data.brreg.no/oppgaveregisteret/api/skjema/1812"
+   ]
+  },
+  {
+   "id": "rule-fault-1fe2b66b29",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Lovvedtak 69 (2025–2026) flyttet bokstav d–f til e–g, slik at «finansagent eller finansrådgiver» ble f. Folkefinansieringsloven (lovvedtak 24) ga deretter ny ordlyd til bokstav f og g etter gammel nummerering. Unntaket falt derfor ut, og det mangler i korpusteksten.",
+   "kilder": [
+    "korpus: lov/2015-04-10-17 § 2-1",
+    "https://www.stortinget.no/globalassets/pdf/lovvedtak/2025-2026/vedtak-202526-069.pdf",
+    "https://www.stortinget.no/globalassets/pdf/lovvedtak/2025-2026/vedtak-202526-024.pdf"
+   ]
+  },
+  {
+   "id": "rule-fault-2c2466834b",
+   "dom": "reell_feil",
+   "retting": "ingen",
+   "begrunnelse": "Lovvedtak 18 (2021–2022) gir § 15-4 nye første og annet ledd og sier at annet ledd blir tredje. Det opphever ikke gammelt tredje ledd, selv om høringsnotatet foreslo det uttrykkelig. Endringsloven er lovteknisk ufullstendig.",
+   "kilder": [
+    "https://www.stortinget.no/globalassets/pdf/lovvedtak/2021-2022/vedtak-202122-018.pdf",
+    "https://www.regjeringen.no/contentassets/68735e759ed54d32bc880ebbf75d143f/horingsnotat-endringer-i-skatteforvaltningslovens-soksmalsregler.pdf",
+    "korpus: lov/2016-05-27-14 § 15-4"
+   ]
+  }
+ ]
+}

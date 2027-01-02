@@ -115,6 +115,14 @@ ved motstrid, stol på `docs/README.md` og selve koden, ikke denne listen.
 | [`historikk/`](historikk/) | Det opprinnelige kravspesifikasjons-kildedokumentet (v1.0), beholdt for sporbarhet — ikke gjeldende krav. |
 | [`nettside/`](nettside/) | Den offentlige forklaringssiden ([finnuro.github.io/regel-ide](https://finnuro.github.io/regel-ide/)), statisk generert fra ekte data (se `nettside/tools/eksporter-data.ps1`). Egen sak/label `nettside-tilbakemelding` for tilbakemeldinger på den. |
 
+## Eksterne lister: feil i regelverket
+
+Lista «Feil i lovverket» fra forvaltningstvilling.no (Apache-2.0, laget med KI, «ikke validert») er importert som innspill med måling
+(prosjekteierens avgjørelse 2027-01-01): koblet til korpuset med ELI og paragraf, og målt per feiltype av to juristagenter. Henvisning, navn og
+ordlyd holder terskelen og publiseres som «målt sikre mulige feil»; tall, instruks og logikk står som usikre innspill. Se
+[`data/fasit/eksterne/forvaltningstvilling/`](data/fasit/eksterne/forvaltningstvilling/README.md) og
+[finnuro.github.io/regel-ide/feil-i-regelverket/](https://finnuro.github.io/regel-ide/feil-i-regelverket/).
+
 ## Kjøre lokalt
 
 Forutsetter .NET 10 SDK, Node.js, og Docker eller Podman.
