@@ -789,7 +789,24 @@
    {
     "felt": "tema",
     "starter": "Meldepliktige bransjer og verneområder",
-    "avgjort": "[AVGJORT for sf:melding-bransje, forurensningsrunden 2027-01-02] Forurensningsforskriften er i korpuset, og hjemmelen er § 24-11, § 26-8, § 27-4, § 27-20, § 28-7, § 29-11, § 30-11 og § 33-16 (begge juristagentene sa riktig). Verneområdene står som før."
+    "avgjort": "[AVGJORT for sf:melding-bransje, forurensningsrunden 2027-01-02] Forurensningsforskriften er i korpuset, og hjemmelen er § 24-11, § 26-8, § 27-4, § 27-20, § 28-7, § 29-11, § 30-11 og § 33-16 (begge juristagentene i runde 2 sa riktig). Regelen er under terskelen, så hjemmelen står som usikker (ikke målt sikker). Verneområdene står som før."
+   }
+  ]
+ },
+ "uklarheter": {
+  "beskrivelse": "[Ny, forurensningsrunden 2027-01-02] Uklarheter som ikke kommer fra rettingsrundene. «gruppe» er fk eller sf. Generatoren legger dem på uklarhetslista i fasitfila for gruppen.",
+  "liste": [
+   {
+    "gruppe": "sf",
+    "tema": "Forurensningsrunden: melding om avløpsutslipp og plassering av materiale (sf:forurensning-tillatelse)",
+    "kilde": "forurensningsrunden 2027-01-02",
+    "tekst": "Resultatet nevner «melding om avløpsutslepp» som handling, men forurensningsforskriften kap. 14 har ingen meldepliktparagraf; meldingen har usikker forankring i forskriften (jurist b i runde 1). Den ene juristen i runde 1 ville også ha med § 22-5 (plassering av materiale), men § 22-8 første ledd gjør statsforvalteren til myndighet bare for mudring og dumping; hvem som er myndighet for plassering innenfor grunnlinjen, er ikke avklart."
+   },
+   {
+    "gruppe": "sf",
+    "tema": "Forurensningsrunden: oljeholdig avløpsvann og påslipp (kommunemasteren avl-oljeholdig)",
+    "kilde": "forurensningsrunden 2027-01-02",
+    "tekst": "Kommunemasteren avl-oljeholdig beholder kapittelhenvisningen fordi den ene juristen i runde 2 var usikker om § 15A-4 (jf. § 15A-1 andre ledd). Står på kommunenes uklarhetsliste (docs/41 §10)."
    }
   ]
  }

@@ -10655,11 +10655,28 @@
    "rettet_i_nivarunde2": false,
    "maling": {
     "hjemmel": {
-     "status": "sikker",
+     "status": "usikker",
      "kontrollert": true,
      "i_utvalget": true,
      "maling": "forurensningsrunden 2027-01-02",
-     "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."
+     "grunn": "Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig.",
+     "forurensningsrunden": {
+      "svar": {
+       "c": "riktig",
+       "d": "riktig"
+      },
+      "begge_riktig": true,
+      "regel": {
+       "riktige": 5,
+       "n": 6,
+       "presisjon": 0.833,
+       "wilson95": [
+        0.44,
+        0.97
+       ]
+      },
+      "over_terskelen": false
+     }
     },
     "niva": {
      "status": "sikker",
@@ -10694,7 +10711,7 @@
    "merknader": [
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI).",
-    "Forurensningsrunden (2027-01-02): kapittelhenvisningen til forurensningsforskriften er erstattet med § 12-2, § 12-3, § 12-4, § 12-5. Begge juristagentene i runde 2 sa riktig (to juristagenter, KI)."
+    "Forurensningsrunden (2027-01-02): kapittelhenvisningen til forurensningsforskriften er erstattet med § 12-2, § 12-3, § 12-4, § 12-5. Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig."
    ],
    "skjema": 157,
    "kommuner_med_skjema": 120
@@ -11172,11 +11189,28 @@
    "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
-     "status": "sikker",
+     "status": "usikker",
      "kontrollert": true,
      "i_utvalget": true,
      "maling": "forurensningsrunden 2027-01-02",
-     "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."
+     "grunn": "Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig.",
+     "forurensningsrunden": {
+      "svar": {
+       "c": "riktig",
+       "d": "riktig"
+      },
+      "begge_riktig": true,
+      "regel": {
+       "riktige": 5,
+       "n": 6,
+       "presisjon": 0.833,
+       "wilson95": [
+        0.44,
+        0.97
+       ]
+      },
+      "over_terskelen": false
+     }
     },
     "niva": {
      "status": "sikker",
@@ -11208,7 +11242,7 @@
     "Bare kommuner med lokal forskrift har registreringsplikt.",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI).",
-    "Forurensningsrunden (2027-01-02): kapittelhenvisningen til forurensningsforskriften er erstattet med § 1-8, § 1-9, § 1-10. Begge juristagentene i runde 2 sa riktig (to juristagenter, KI)."
+    "Forurensningsrunden (2027-01-02): kapittelhenvisningen til forurensningsforskriften er erstattet med § 1-8, § 1-9, § 1-10. Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig."
    ],
    "skjema": 50,
    "kommuner_med_skjema": 48
@@ -11273,11 +11307,28 @@
    "rettet_i_nivarunde2": true,
    "maling": {
     "hjemmel": {
-     "status": "sikker",
+     "status": "usikker",
      "kontrollert": true,
      "i_utvalget": true,
      "maling": "forurensningsrunden 2027-01-02",
-     "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."
+     "grunn": "Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig.",
+     "forurensningsrunden": {
+      "svar": {
+       "c": "riktig",
+       "d": "riktig"
+      },
+      "begge_riktig": true,
+      "regel": {
+       "riktige": 5,
+       "n": 6,
+       "presisjon": 0.833,
+       "wilson95": [
+        0.44,
+        0.97
+       ]
+      },
+      "over_terskelen": false
+     }
     },
     "niva": {
      "status": "sikker",
@@ -11312,7 +11363,7 @@
     "Nivårunde 2 (2026-12-25): nivået i juristrunden er satt til side fordi lovteksten avgjør (oppdraget); grunnen står på uklarhetslista.",
     "Formål og resultat er målt sikre for lista 2026-12-25 (kommunemaster-formal-resultat: 56/60 = 0,93, Wilson 95 % 0,84–0,97; to juristagenter, KI).",
     "Variasjonsnivået er målt sikkert for lista 2026-12-25 (kommunemaster-niva, nivårunde 2: 57/60 = 0,95, Wilson 95 % 0,86–0,98; to juristagenter, KI).",
-    "Forurensningsrunden (2027-01-02): kapittelhenvisningen til forurensningsforskriften er erstattet med § 2-6, § 2-8. Begge juristagentene i runde 2 sa riktig (to juristagenter, KI)."
+    "Forurensningsrunden (2027-01-02): kapittelhenvisningen til forurensningsforskriften er erstattet med § 2-6, § 2-8. Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig."
    ],
    "skjema": 3,
    "kommuner_med_skjema": 2
@@ -22072,6 +22123,11 @@
    "tekst": "Masteren avl-oljeholdig beholder «forurensningsforskriften kap. 15 og § 15A-4». I runde 2 sa den ene juristagenten riktig og den andre usikker om § 15-2 til § 15-5, § 15A-2 og § 15A-4. Grunnen: etter § 15A-1 andre ledd gjelder § 15A-4 ikke påslipp av oljeholdig avløpsvann fra virksomhet under kap. 15. Da bærer § 15A-2 og § 15A-4 tjenesten bare hvis masteren også gjelder påslipp fra andre virksomheter (fettutskillere), og for den delen er plikten i § 15A-3 ikke med. Spørsmålet er om masteren skal deles i oljeholdig avløpsvann (kap. 15) og påslipp fra virksomhet (kap. 15A), eller om § 15A-3 skal med."
   },
   {
+   "tema": "Forurensningsrunden: hjemmel for lokal forskrift i kap. 12 og 15",
+   "kilde": "forurensningsrunden 2027-01-02 (modellereren)",
+   "tekst": "Forurensningsforskriften § 12-6 og § 15-6 lar kommunen fastsette lokal forskrift som erstatter kravene i kapitlet. Masterne avl-utslipp og avl-oljeholdig viser i dag til forskrift om kommunens myndighet etter forurensningsloven § 7 som hjemmel for lokal forskrift. Det er ikke vurdert om § 12-6 og § 15-6 skal stå i stedet for eller i tillegg til. Ikke endret i forurensningsrunden."
+  },
+  {
    "tema": "Vann- og avløpsgebyr",
    "tekst": "Avlesning og registrering av vannmåler, fritak fra vann- og avløpsavgift og gebyrklager hører til gebyret, ikke til tilknytningen. Ingen master dekker VA-gebyr. Kjent feil fra målingen: «Registrering av vannmåler» står fortsatt på va-tilknytning og rettes i neste runde med ny måling.",
    "kilde": "skjemarunden"
@@ -22168,7 +22224,7 @@
   "rettet_i_juristrunden": 107,
   "rettet_etter_maling": 29,
   "rettet_i_hjemmelsrunden": 48,
-  "hjemmel_sikker": 171,
+  "hjemmel_sikker": 168,
   "rettet_i_nivarunden": 101,
   "rettet_i_nivarunde2": 52,
   "niva_sikker": 175,

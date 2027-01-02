@@ -423,7 +423,8 @@ def lag(gk):
                                   and kgrunn.get(bygg.norm(r['navn'])) == FLYTTEDE[c['id']]['grunn'])) for c in flyttede]
                  + [dict(id=t['id'], tittel=t['navn'], hjemmel_tekst=None, **v, klynger=[], skjema=n_skjema(rader, 'tillegg:' + t['id']))
                     for t in doc['tilleggstyper'] for k, v in TATT_UT_TILLEGG.items() if t['id'] == k],
-        klager=klager, ikke_mastere=ikke_mastere, uklarheter=avgjor(UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere)), teller=teller)
+        klager=klager, ikke_mastere=ikke_mastere, uklarheter=avgjor(UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere)
+                                                                  + [dict(tema=u['tema'], tekst=u['tekst'], kilde=u['kilde']) for u in R.get('uklarheter', {}).get('liste', []) if u['gruppe'] == gk]), teller=teller)
     json.dump(ut, open(utsti(TJ / g['fil']), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     json.dump(dict(kilde=g['kilde'], beskrivelse='Skjemaene i kilden med eier (aktøren i skjemakoblinger, lag aktør) og klynge (normalisert navn). '
                    'Laget av lag_fsm_mastere.py fra data/fasit/skjema/rapport/' + g['kilde'] + '.json.', skjema=skjema),

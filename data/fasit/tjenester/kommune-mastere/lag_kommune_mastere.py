@@ -449,9 +449,11 @@ def kontroll6(mid, ut, maling_k6, etter_k6, hjemmel_usikker=None):
 
 def forurensningsrunden(mid, ut, maling_fmh, rettet):
     """[Ny, forurensningsrunden 2027-01-02, docs/41 §10] Seks mastere viste bare til kapitler i forurensningsforskriften. Alle seks ble vurdert
-    (hele populasjonen) av to uavhengige juristagenter i to runder (forurensning-masterhjemmel/maling.json). En master får paragrafene bare når
-    begge juristene i siste runde sa riktig (rettet_i_forurensningsrunden i rettelser.json); da er hjemmelen målt direkte for masteren og er
-    «sikker». Ellers beholder masteren kapittelet, statusen er uendret, og saken står på uklarhetslista."""
+    av to uavhengige juristagenter i to runder (forurensning-masterhjemmel/maling.json). En master får paragrafene bare når begge juristene i
+    siste runde sa riktig (rettet_i_forurensningsrunden i rettelser.json). [ENDRET, prosjekteierens avgjørelse 2027-01-02] Terskelen gjelder
+    regelen, ikke den enkelte masteren, også når hele populasjonen er vurdert. Regelen er under terskelen, så hjemmelen til de rettede masterne
+    er «usikker» (ikke målt sikker), med begge juristdommene. Den kan bli sikker når samme regel holder terskelen på en større populasjon.
+    Masterne som ikke er rettet, har uendret status."""
     if not ut or not maling_fmh:
         return ut
     siste = maling_fmh["runder"][max(maling_fmh["runder"])]
@@ -460,22 +462,34 @@ def forurensningsrunden(mid, ut, maling_fmh, rettet):
         return ut
     assert rettet == pm["begge_riktig"], f"{mid}: rettet_i_forurensningsrunden i rettelser.json stemmer ikke med målingen"
     if pm["begge_riktig"]:
-        ut["hjemmel"] = {**ut["hjemmel"], "status": "sikker", "kontrollert": True, "i_utvalget": True,
-                         "maling": f"forurensningsrunden {maling_fmh['dato']}",
-                         "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."}
+        ut["hjemmel"] = {**ut["hjemmel"], "status": "sikker" if siste["over_terskelen"] else "usikker", "kontrollert": True, "i_utvalget": True,
+                         "maling": f"forurensningsrunden {maling_fmh['dato']}", "grunn": grunn_forurensningsrunden(siste, pm),
+                         "forurensningsrunden": {"svar": pm["svar"], "begge_riktig": pm["begge_riktig"], "regel": siste["hjemmel"],
+                                                 "over_terskelen": siste["over_terskelen"]}}
     return ut
+
+
+def grunn_forurensningsrunden(siste, pm):
+    h = siste["hjemmel"]
+    tall = [f"{x:.2f}".replace(".", ",") for x in (h["presisjon"], *h["wilson95"])]
+    dommer = " og ".join(f"jurist {j}: {v}" for j, v in pm["svar"].items())
+    if siste["over_terskelen"]:
+        return f"Regelen master-hjemmel-forurensningsforskriften holder terskelen ({h['riktige']}/{h['n']} = {tall[0]}). Juristdommene: {dommer}."
+    return (f"Regelen master-hjemmel-forurensningsforskriften er under terskelen ({h['riktige']}/{h['n']} = {tall[0]}, Wilson 95 % "
+            f"{tall[1]}–{tall[2]}), så hjemmelen er ikke målt sikker. Juristdommene: {dommer}.")
 
 
 def forurensningsrunden_merknad(mid, maling_fmh):
     if not maling_fmh:
         return None
     n = max(maling_fmh["runder"])
-    pm = maling_fmh["runder"][n]["per_master"].get(mid)
+    siste = maling_fmh["runder"][n]
+    pm = siste["per_master"].get(mid)
     if pm is None:
         return None
     if pm["begge_riktig"]:
         return (f"Forurensningsrunden ({maling_fmh['dato']}): kapittelhenvisningen til forurensningsforskriften er erstattet med "
-                f"{', '.join('§ ' + x for x in pm['paragrafer'])}. Begge juristagentene i runde {n} sa riktig (to juristagenter, KI).")
+                f"{', '.join('§ ' + x for x in pm['paragrafer'])}. {grunn_forurensningsrunden(siste, pm)}")
     return (f"Forurensningsrunden ({maling_fmh['dato']}): paragrafene {', '.join('§ ' + x for x in pm['paragrafer'])} ble ikke avgjort "
             f"(svarene i runde {n}: {', '.join(pm['svar'].values())}). Kapittelhenvisningen står, og saken er på uklarhetslista.")
 

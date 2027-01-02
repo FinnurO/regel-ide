@@ -4,9 +4,10 @@
 
 Runde 1: utvalg.json, nokkel.json, runde1-a.json og runde1-b.json. Runde 2: runde2/utvalg.json, runde2/nokkel.json, runde2/svar-c.json og
 runde2/svar-d.json. Et kort er riktig bare når begge juristene sier «riktig»; «delvis», «feil» og «usikker» teller som uenig. Seks mastere er
-hele populasjonen, så statusen per master er målt direkte: en master får den nye hjemmelen bare når begge juristene i runde 2 sa riktig. Ellers
-beholder masteren kapittelhenvisningen, og saken står som uklarhet. Regelen er over terskelen når presisjonen er minst 0,9 og nedre
-Wilson-grense (95 %) minst 0,8. Skriver maling.json, som lag_kommune_mastere.py og lag_fsm_mastere.py leser. Bare standardbiblioteket.
+hele populasjonen. En master får den nye hjemmelen bare når begge juristene i runde 2 sa riktig; ellers beholder den kapittelhenvisningen, og
+saken står som uklarhet. Regelen er over terskelen når presisjonen er minst 0,9 og nedre Wilson-grense (95 %) minst 0,8. Terskelen gjelder
+regelen, ikke den enkelte masteren, også når hele populasjonen er vurdert (prosjekteierens avgjørelse 2027-01-02): under terskelen står
+hjemmelen som usikker. Skriver maling.json, som lag_kommune_mastere.py og lag_fsm_mastere.py leser. Bare standardbiblioteket.
 """
 import json
 import math

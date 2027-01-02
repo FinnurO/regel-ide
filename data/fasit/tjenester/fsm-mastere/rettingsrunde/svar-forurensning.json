@@ -1,7 +1,7 @@
 {
  "agent": "forurensningsrunden (modellerer; grunnlaget er to runder med to uavhengige juristagenter, ../forurensning-masterhjemmel/maling.json)",
  "kontrollert": "2027-01-02",
- "om": "Prosjekteierens avgjørelse 2027-01-02: masterne som bare viste til kapitler i forurensningsforskriften, får hjemmel i paragrafene. Forskriften er importert fra Lovdatas åpne datasett (#626, docs/40 §15). Alle seks masterne (hele populasjonen) er vurdert av to uavhengige juristagenter i to runder. Her står de to statsforvaltermasterne der begge juristene i runde 2 sa riktig. Leses sist, etter svar-maling-6.json.",
+ "om": "Prosjekteierens avgjørelse 2027-01-02: masterne som bare viste til kapitler i forurensningsforskriften, får hjemmel i paragrafene. Forskriften er importert fra Lovdatas åpne datasett (#626, docs/40 §15). Alle seks masterne (hele populasjonen) er vurdert av to uavhengige juristagenter i to runder. Her står de to statsforvaltermasterne der begge juristene i runde 2 sa riktig. Regelen er under terskelen, så hjemmelen står som usikker (prosjekteierens avgjørelse 2027-01-02: terskelen gjelder regelen, ikke den enkelte masteren). Leses sist, etter svar-maling-6.json.",
  "rettinger": [
   {
    "id": "sf:melding-bransje",
@@ -57,15 +57,29 @@
     "uloste": [],
     "merknad": "Møre og Romsdal har 40 slike skjema; dei andre embeta har dei truleg på fagsider.",
     "maling_hjemmel": {
-     "status": "sikker",
+     "status": "usikker",
      "runde": "forurensningsrunden 2027-01-02",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false,
-     "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."
+     "grunn": "Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig.",
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "regel": {
+      "riktige": 5,
+      "n": 6,
+      "presisjon": 0.833,
+      "wilson95": [
+       0.44,
+       0.97
+      ]
+     },
+     "over_terskelen": false
     }
    },
-   "begrunnelse": "Forurensningsrunden (2027-01-02): forurensningsforskriften er i korpuset. Kapittelhenvisningen er erstattet med meldepliktparagrafene og § 27-20, fordi § 27-4 bare sier «forurensningsmyndigheten». Begge juristagentene i runde 2 sa riktig; hjemmelen er ikke lenger usikker.",
+   "begrunnelse": "Forurensningsrunden (2027-01-02): forurensningsforskriften er i korpuset. Kapittelhenvisningen er erstattet med meldepliktparagrafene og § 27-20, fordi § 27-4 bare sier «forurensningsmyndigheten». Begge juristagentene i runde 2 sa riktig. Kilden er nå i korpuset, men regelen er under terskelen, så hjemmelen er ikke målt sikker.",
    "uklarhet": null
   },
   {
@@ -142,16 +156,30 @@
     "uloste": [],
     "merknad": null,
     "maling_hjemmel": {
-     "status": "sikker",
+     "status": "usikker",
      "runde": "forurensningsrunden 2027-01-02",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false,
-     "grunn": "Paragrafene i forurensningsforskriften er avgjort av to uavhengige juristagenter; begge sa riktig (hele populasjonen)."
+     "grunn": "Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig.",
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "regel": {
+      "riktige": 5,
+      "n": 6,
+      "presisjon": 0.833,
+      "wilson95": [
+       0.44,
+       0.97
+      ]
+     },
+     "over_terskelen": false
     }
    },
-   "begrunnelse": "Forurensningsrunden (2027-01-02): forurensningsforskriften er i korpuset. Kap. 14 og 22 er erstattet med § 14-3, § 14-4, § 22-3, § 22-4, § 22-7 og § 22-8. § 22-5 (plassering av materiale) er ikke med, fordi § 22-8 første ledd gjør statsforvalteren til myndighet bare for mudring og dumping etter § 22-4 første ledd bokstav a–d. Begge juristagentene i runde 2 sa riktig; hjemmelen er ikke lenger usikker.",
-   "uklarhet": "Resultatet nevner «melding om avløpsutslepp» som handling, men kap. 14 har ingen meldepliktparagraf; meldingen har usikker forankring i forskriften (jurist b i forurensningsrunden, runde 1). Plassering av materiale (§ 22-5) og hvem som er myndighet for det innenfor grunnlinjen, er ikke avklart.",
+   "begrunnelse": "Forurensningsrunden (2027-01-02): forurensningsforskriften er i korpuset. Kap. 14 og 22 er erstattet med § 14-3, § 14-4, § 22-3, § 22-4, § 22-7 og § 22-8. § 22-5 (plassering av materiale) er ikke med, fordi § 22-8 første ledd gjør statsforvalteren til myndighet bare for mudring og dumping etter § 22-4 første ledd bokstav a–d. Begge juristagentene i runde 2 sa riktig. Kilden er nå i korpuset, men regelen er under terskelen, så hjemmelen er ikke målt sikker.",
+   "uklarhet": null,
    "uklarhet_erstatter": true
   }
  ]
