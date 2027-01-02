@@ -2,34 +2,7 @@
  "_kilde": "Håndskrevet. Arbeidet som er satt i gang, men ikke flettet. Statusen oppdateres når arbeidet er flettet.",
  "_lisens": "NLOD 2.0 (https://data.norge.no/nlod/no/2.0)",
  "_vedlikehold": "Når et arbeid er flettet: fjern det her, legg merknaden for PR-en i pr-merknader.json og kjør nettside/tools/eksporter-arbeidslogg.py. Nytt arbeid legges til når det starter.",
- "oppdatert": "2027-01-01",
+ "oppdatert": "2027-01-02",
  "merknad": "Statusen oppdateres når arbeidet er flettet. Da flytter det til «Hva som er gjort».",
- "arbeid": [
-  {
-   "id": "p-lokale-regler-5",
-   "tema": "Kommunenes tjenester",
-   "startet": "2026-12-26",
-   "tittel": "Lokale regler: kildekontroll og bedre kobling",
-   "beskrivelse": "631 poster som ikke er en regel, som lenkesider, utløpte regulativ og utkast, tas ut av koblingen. En måling i runde 4 viste at koblingen ble dårligere, blant annet fordi gebyrforskrifter ble koblet bare til matrikkeltjenestene. Den er derfor ikke publisert. Koblingen rettes og måles på nytt med nye utvalg før noe publiseres.",
-   "relatert": [
-    616
-   ]
-  },
-  {
-   "id": "p-lovdata-datasett",
-   "tema": "Rettskildene",
-   "startet": "2027-01-01",
-   "tittel": "De 25 sentrale forskriftene som mangler",
-   "beskrivelse": "Importen stoppet på 25 forskrifter med en struktur parseren ikke kjente, blant dem forurensningsforskriften. Lovdatas åpne datasett lastes ned på nytt, parseren rettes med tester, og forskriftene importeres.",
-   "relatert": []
-  },
-  {
-   "id": "p-feilliste",
-   "tema": "Rettskildene",
-   "startet": "2027-01-01",
-   "tittel": "Mulige feil i regelverket fra forvaltningstvilling.no",
-   "beskrivelse": "forvaltningstvilling.no har en åpen liste med om lag 940 mulige feil i lovverket, som utdaterte henvisninger. To juristagenter vurderer et utvalg per feiltype, og bare typer som holder terskelen, publiseres som målt sikre.",
-   "relatert": []
-  }
- ]
+ "arbeid": []
 }
