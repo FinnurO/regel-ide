@@ -10,6 +10,7 @@ vises bare som kilde, og de 616 IKS-avvikene blir historiske ved importen (§6.2
 [ENDRET, nivårunde 2 2026-12-25] Variasjonsnivået er rettet og målt på nytt over terskelen (57 av 60, 0,95; Wilson 95 % 0,86–0,98) og står som
 sikkert per master, unntatt tre (§4, §7). Dermed holder alle tre dimensjonene (hjemmel, nivå, formål og resultat) terskelen. Status: PR, ikke flettet.
 [Ny, 2026-12-25] Samme modell for fylkeskommunene og statsforvalterne, med klage som handling og sentraliserte oppgaver: [docs/42](42-fylkeskommune-og-statsforvaltermastere.md).
+[Ny, 2027-01-02] Masterne som bare viste til kapitler i forurensningsforskriften, har fått paragrafer, unntatt oljeholdig avløpsvann. Regelen er under terskelen, så hjemmelen står som usikker (§10).
 
 ## 1. Formål
 
@@ -809,3 +810,72 @@ Uklarhetslista står i fasitfila (`uklarheter`) og på nettsiden. De viktigste:
 - Funn utenfor nivå og formål: ambulerende skjenkebevilling er en kompetanse; rollen ved fyrverkeri; myndighetskilden for landbruksveg,
   skogfond og skadefelling; lokal pris mangler for voksenvaksiner og korttids- og langtidsopphold; renovasjon står under vann og avløp;
   snøscooterløyper kan være en egen master; parkeringsklage blander to ordninger.
+
+## 10. Forurensningsforskriften i masterne (prosjekteierens avgjørelse 2027-01-02)
+
+[Ny, 2027-01-02] Seks mastere viste bare til kapitler i forurensningsforskriften (FOR-2004-06-01-931), fordi forskriften bare var en
+referanse i korpuset. Den ble importert fra Lovdatas åpne datasett i #626 (docs/40 §15). Fire av masterne er kommunemastere og to er
+statsforvaltermastere (docs/42 §10). Alt står i `data/fasit/tjenester/forurensning-masterhjemmel/`.
+
+**Slik er det avgjort.** To uavhengige juristagenter avgjorde hver master ut fra lovteksten i korpuset (bare SELECT) og åpne kilder, aldri
+lovdata.no. Riktig krever at begge sier riktig; «usikker» teller som uenig. Seks mastere er hele populasjonen. Frø og utvalg ble committet før
+svarene kom inn (`lag_utvalg.py`, `instruks.md`, `utvalg.json`, `nokkel.json`).
+- **Runde 1** (frø `20270102:forurensning-masterhjemmel`, forslaget i `forslag.json`): 1 av 6 riktige. I de fem andre ville begge juristene legge
+  til eller ta ut paragrafer (søknadsparagrafene § 12-4 og § 15-4, § 27-20 for forbrenningsanleggene, forbudene i § 22-3 og § 22-4, og
+  virkeområdet § 1-2 ut). I fire av dem ga de samme liste.
+- **Runde 2** (nytt frø `…:runde2`, `forslag-runde2.json`): der begge i runde 1 ga samme liste, ble den forslaget. For
+  `sf:forurensning-tillatelse` ville den ene også ha § 22-5 (plassering av materiale); den er ikke med, fordi § 22-8 første ledd gjør
+  statsforvalteren til myndighet bare for mudring og dumping. To nye juristagenter som ikke så runde 1, vurderte alle seks: **5 av 6, presisjon
+  0,83, Wilson 95 % 0,44–0,97** (`mal.py`, `maling.json`, `presisjon.json` regelen `master-hjemmel-forurensningsforskriften`).
+- [ENDRET, prosjekteierens avgjørelse 2027-01-02] Regelen er under terskelen. Terskelen gjelder regelen, ikke den enkelte masteren, også når
+  hele populasjonen er vurdert (samme avgjørelse som for feillisten). De fem der begge sa riktig, har fått paragrafene
+  (`rettet_i_forurensningsrunden`), men hjemmelen står derfor som **usikker (ikke målt sikker)**, med begge juristdommene i grunnen og i
+  merknaden på masteren. Den kan bli sikker når samme regel holder terskelen på en større populasjon. Der juristene var uenige, beholder
+  masteren kapittelet, og saken står på uklarhetslista.
+
+| Master | Ny hjemmel i forurensningsforskriften | Runde 2 |
+|---|---|---|
+| `avl-utslipp` | § 12-2, § 12-3, § 12-4 og § 12-5 | riktig, riktig |
+| `oljetank` | § 1-8, § 1-9 og § 1-10 | riktig, riktig |
+| `forurenset-grunn` | § 2-6 og § 2-8 | riktig, riktig |
+| `avl-oljeholdig` | uendret: «kap. 15 og § 15A-4» | usikker, riktig |
+| `sf:melding-bransje` | § 24-11, § 26-8, § 27-4, § 27-20, § 28-7, § 29-11, § 30-11 og § 33-16 | riktig, riktig |
+| `sf:forurensning-tillatelse` | § 14-3, § 14-4, § 22-3, § 22-4, § 22-7 og § 22-8 | riktig, riktig |
+
+**Koden.** `slaa_opp_lover.py` slår opp forurensningsforskriften (ELI i korpuset), så hjemmeltekstene tolkes til paragrafer. `§ 15A-4` på
+`avl-oljeholdig` er derfor nå en regelverksreferanse, mens kapittelhenvisningen står som hull. Hjemmeltekstene er rettet i `rettelser.json`,
+og `lag_kommune_mastere.py` leser målingen (`forurensningsrunden`: status etter regelens terskel, grunnen med juristdommene og feltet
+`forurensningsrunden` med svarene). Forarbeidets merknad «ligger i korpuset bare som metadata» er fjernet
+(`merknad` kan nå overstyres i `rettelser.json`). Testen `KommunemasterTests.Forurensningsmasterne_har_de_malte_paragrafene` sjekker at
+fasitfilene har nøyaktig de målte paragrafene og at målingen og fasitfilene ikke glir fra hverandre.
+
+**Testkopien** (2027-01-02, pg_dump av den delte basen, API på 5394 uten KI; `forurensning-masterhjemmel/kjoring-testkopi/`). Kjørt på nytt
+med en fersk kopi etter at hjemmelen ble satt som usikker; tallene er de samme, og merknaden i basen sier «ikke målt sikker». Kopien er slettet
+med `DROP DATABASE … WITH (FORCE)` etterpå.
+- `POST /api/kommunetjenester/mastere`: tørrkjøring og skriving 4 oppdaterte og 209 uendrede (354 regelverksreferanser); kontroll 0 nye,
+  0 oppdaterte og 213 uendrede.
+- `POST /api/gruppetjenester/statsforvalter/mastere`: 2 oppdaterte og 55 uendrede (204 regelverksreferanser), klageinstans 0 nye og 57 fantes,
+  sentraliserte 0 nye; kontroll 0 nye, 0 oppdaterte og 57 uendrede.
+- Fylkeskommunemasterne 65 uendrede; instanskallene for kommunene og statsforvalterne 0 nye instanser og 0 nye koblinger (11 503 og 296 fantes).
+- I basen etterpå peker 24 regelverksreferanser på forurensningsforskriften: 4, 3, 2 og 1 for kommunemasterne og 8 og 6 for
+  statsforvaltermasterne.
+
+**Kallrekkefølgen mot den delte basen** (etter fletting, av koordinatoren; API mot `regelide`, hvert kall som tørrkjøring, `skriv=true` og
+kontroll). Ingen migrasjon og ingen ny kantfil. Forurensningsforskriften må være importert (docs/40 §15, trinn 2), ellers blir de nye
+paragrafene hull.
+1. `POST /api/kommunetjenester/mastere`: ventet 4 oppdaterte (`avl-utslipp`, `avl-oljeholdig`, `oljetank`, `forurenset-grunn`), 209 uendrede,
+   354 regelverksreferanser; kontroll 213 uendrede.
+2. `POST /api/gruppetjenester/statsforvalter/mastere`: ventet 2 oppdaterte (`sf:melding-bransje`, `sf:forurensning-tillatelse`), 55 uendrede,
+   204 regelverksreferanser; klageinstans 0 nye; sentraliserte 0 nye; kontroll 57 uendrede.
+3. `POST /api/gruppetjenester/fylkeskommune/mastere`, `POST /api/kommunetjenester/instanser` og `…/statsforvalter/instanser` (bare
+   tørrkjøring): ventet 65 uendrede, og 0 nye instanser og 0 nye koblinger. Trenger ikke skrives.
+4. Nettsiden, i denne rekkefølgen: `python nettside/tools/eksporter-kommunetjenester.py`, `python nettside/tools/eksporter-gruppetjenester.py` og
+   `python nettside/tools/eksporter-tjeneste-uri.py` (gjort i PR-en; URI-ene er uendret).
+
+Tallene kan avvike hvis basen har endret seg.
+
+**Uklarheter** (står på uklarhetslista i `kommune-mastere/rettelser.json`, og for statsforvalterne i `fsm-mastere/rettelser.json`
+«uklarheter»). `avl-oljeholdig`: etter § 15A-1 andre ledd gjelder § 15A-4 ikke påslipp av oljeholdig avløpsvann fra virksomhet under kap. 15.
+Spørsmålet er om masteren skal deles i oljeholdig avløpsvann (kap. 15) og påslipp fra virksomhet (kap. 15A, med § 15A-3), eller om § 15A-3 skal
+med. Modellereren merket også at § 12-6 og § 15-6 gir kommunen hjemmel for lokal forskrift, mens masterne viser til forskrift om kommunens
+myndighet § 7. Det er ikke endret her. Statsforvaltermasterne: se docs/42 §10.

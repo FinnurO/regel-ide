@@ -1,0 +1,103 @@
+{
+ "beskrivelse": "Forslaget til runde 2, etter runde 1 (runde1-a.json, runde1-b.json). Der begge juristene i runde 1 ga samme liste, er den brukt. For sf:forurensning-tillatelse var listene ulike (§ 22-5); modellereren valgte og runde 2 avgjør. Skrevet før runde 2. Juristene i runde 2 ser ikke denne fila eller runde 1.",
+ "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+ "mastere": [
+  {
+   "id": "sf:melding-bransje",
+   "gruppe": "statsforvalter",
+   "kapitler": [
+    "24",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "33"
+   ],
+   "paragrafer": [
+    "24-11",
+    "26-8",
+    "27-4",
+    "27-20",
+    "28-7",
+    "29-11",
+    "30-11",
+    "33-16"
+   ],
+   "begrunnelse": "Runde 1: begge juristene ville ha § 27-20 med (statsforvalteren er myndighet for forbrenningsanleggene; § 27-4 sier bare «forurensningsmyndigheten»). Lagt til."
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "gruppe": "statsforvalter",
+   "kapitler": [
+    "14",
+    "22"
+   ],
+   "paragrafer": [
+    "14-3",
+    "14-4",
+    "22-3",
+    "22-4",
+    "22-7",
+    "22-8"
+   ],
+   "begrunnelse": "Runde 1: begge juristene ville ha forbudene i § 22-3 og § 22-4 med. Jurist b ville også ha § 22-5 (plassering av materiale); den er ikke tatt med, fordi § 22-8 første ledd gjør statsforvalteren til myndighet bare for mudring og dumping etter § 22-4 første ledd bokstav a–d, ikke for plassering."
+  },
+  {
+   "id": "avl-utslipp",
+   "gruppe": "kommune",
+   "kapitler": [
+    "12"
+   ],
+   "paragrafer": [
+    "12-2",
+    "12-3",
+    "12-4",
+    "12-5"
+   ],
+   "begrunnelse": "Runde 1: begge juristene ville ha søknadsplikten i § 12-4 med. Lagt til."
+  },
+  {
+   "id": "avl-oljeholdig",
+   "gruppe": "kommune",
+   "kapitler": [
+    "15",
+    "15A"
+   ],
+   "paragrafer": [
+    "15-2",
+    "15-3",
+    "15-4",
+    "15-5",
+    "15A-2",
+    "15A-4"
+   ],
+   "begrunnelse": "Runde 1: begge juristene ville ha søknadsplikten i § 15-4 med. Lagt til."
+  },
+  {
+   "id": "oljetank",
+   "gruppe": "kommune",
+   "kapitler": [
+    "1"
+   ],
+   "paragrafer": [
+    "1-8",
+    "1-9",
+    "1-10"
+   ],
+   "begrunnelse": "Runde 1: begge juristene mente § 1-2 (virkeområdet) bare er beslektet. Tatt ut."
+  },
+  {
+   "id": "forurenset-grunn",
+   "gruppe": "kommune",
+   "kapitler": [
+    "2"
+   ],
+   "paragrafer": [
+    "2-6",
+    "2-8"
+   ],
+   "begrunnelse": "Runde 1: begge juristene sa riktig. Uendret."
+  }
+ ]
+}

@@ -2548,7 +2548,7 @@
      "enheter": 1,
      "eksempel": "MDU - Rapporteringsskjema - SFVT - bokmål",
      "hjemmel_rapport": [
-      "Forurensningsloven – forurl § 11 første ledd"
+      "Forurensningsforskriften § 22-9"
      ]
     },
     {
@@ -2584,7 +2584,7 @@
      "enheter": 1,
      "eksempel": "Avløp - årlig rapportering",
      "hjemmel_rapport": [
-      "Forurensningsloven – forurl § 49 første ledd"
+      "Forurensningsforskriften § 14-15"
      ]
     },
     {
@@ -2988,35 +2988,45 @@
      "skjema": 2,
      "enheter": 1,
      "eksempel": "Meldeskjema - kap. 24 – asfaltverk - bokmål",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 24-11"
+     ]
     },
     {
      "klynge": "meldeskjema - kap. 27 - mellomstore forbrenningsanlegg",
      "skjema": 2,
      "enheter": 1,
      "eksempel": "Meldeskjema - kap. 27 - mellomstore forbrenningsanlegg - bokmål",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 27-4"
+     ]
     },
     {
      "klynge": "meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling",
      "skjema": 2,
      "enheter": 1,
      "eksempel": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - bokmål",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 28-7"
+     ]
     },
     {
      "klynge": "meldeskjema - kap. 30 - pukkverk",
      "skjema": 2,
      "enheter": 1,
      "eksempel": "Meldeskjema - kap. 30 - pukkverk - bokmål",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 30-11"
+     ]
     },
     {
      "klynge": "meldeskjema – kap. 33 – betong",
      "skjema": 2,
      "enheter": 1,
      "eksempel": "Meldeskjema – kap. 33 – betong - bokmål",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 33-16"
+     ]
     },
     {
      "klynge": "fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
@@ -3024,7 +3034,7 @@
      "enheter": 1,
      "eksempel": "Fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
      "hjemmel_rapport": [
-      "Forurensningsloven – forurl § 49 første ledd"
+      "Forurensningsforskriften § 26-8"
      ]
     },
     {
@@ -3032,294 +3042,378 @@
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Forureining - meldeskjema for asfaltverk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 24-11"
+     ]
     },
     {
      "klynge": "forureining - meldeskjema for betongproduksjon",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Forureining - meldeskjema for betongproduksjon",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 33-16"
+     ]
     },
     {
      "klynge": "forureining - meldeskjema for fiskeforedlingsverksemder",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Forureining - meldeskjema for fiskeforedlingsverksemder",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 26-8"
+     ]
     },
     {
      "klynge": "forureining - meldeskjema for kjemisk og elektrolytisk overflatebehandling",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Forureining - meldeskjema for kjemisk og elektrolytisk overflatebehandling",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 28-7"
+     ]
     },
     {
      "klynge": "forureining - meldeskjema for mellomstore forbrenningsanlegg",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Forureining - meldeskjema for mellomstore forbrenningsanlegg",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 27-4"
+     ]
     },
     {
      "klynge": "forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 30-11"
+     ]
     },
     {
      "klynge": "forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 29-11"
+     ]
     },
     {
      "klynge": "meldeskjema - kap. 26 - fiskeforedlingsverksemder",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kap. 26 - fiskeforedlingsverksemder - nynorsk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 26-8"
+     ]
     },
     {
      "klynge": "meldeskjema - kap. 26 – fiskeforedlingsbedrifter",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kap. 26 – fiskeforedlingsbedrifter - bokmål",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 26-8"
+     ]
     },
     {
      "klynge": "meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar - nynorsk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 29-11"
+     ]
     },
     {
      "klynge": "meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner - bokmål",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 29-11"
+     ]
     },
     {
      "klynge": "meldeskjema - kapittel 24 - asfaltverk",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kapittel 24 - asfaltverk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 24-11"
+     ]
     },
     {
      "klynge": "meldeskjema - kapittel 26 - fiskeforedlingsbedrifter",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kapittel 26 - fiskeforedlingsbedrifter",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 26-8"
+     ]
     },
     {
      "klynge": "meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 27-4"
+     ]
     },
     {
      "klynge": "meldeskjema - kapittel 28 - kjemisk elektrolytisk overflatebehandling",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kapittel 28 - kjemisk elektrolytisk overflatebehandling",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 28-7"
+     ]
     },
     {
      "klynge": "meldeskjema - kapittel 30 - pukkverk",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kapittel 30 - pukkverk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 30-11"
+     ]
     },
     {
      "klynge": "meldeskjema - kapittel 33 - betongproduksjon",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema - kapittel 33 - betongproduksjon",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 33-16"
+     ]
     },
     {
      "klynge": "meldeskjema kap. 24 - asfaltverk",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema kap. 24 - asfaltverk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 24-11"
+     ]
     },
     {
      "klynge": "meldeskjema kap. 26 - fiskeforedling",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema kap. 26 - fiskeforedling",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 26-8"
+     ]
     },
     {
      "klynge": "meldeskjema kap. 27 – forbrenningsanlegg",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema kap. 27 – forbrenningsanlegg",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 27-4"
+     ]
     },
     {
      "klynge": "meldeskjema kap. 28 - kjemisk overflatebehandling",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema kap. 28 - kjemisk overflatebehandling",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 28-7"
+     ]
     },
     {
      "klynge": "meldeskjema kap. 29 - mekanisk overflatebehandling",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema kap. 29 - mekanisk overflatebehandling",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 29-11"
+     ]
     },
     {
      "klynge": "meldeskjema kap. 30: pukkverk",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema kap. 30: Pukkverk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 30-11"
+     ]
     },
     {
      "klynge": "meldeskjema kap. 33 – betongverk",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema kap. 33 – betongverk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 33-16"
+     ]
     },
     {
      "klynge": "meldeskjema kapittel - 29 - mekanisk overflatebehandling",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Meldeskjema kapittel - 29 - mekanisk overflatebehandling",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 29-11"
+     ]
     },
     {
      "klynge": "melding etter forurensningsforskriften kapittel 24",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter forurensningsforskriften kapittel 24",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 24-11"
+     ]
     },
     {
      "klynge": "melding etter forurensningsforskriften kapittel 27",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter forurensningsforskriften kapittel 27",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 27-4"
+     ]
     },
     {
      "klynge": "melding etter forurensningsforskriften kapittel 30",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter forurensningsforskriften kapittel 30",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 30-11"
+     ]
     },
     {
      "klynge": "melding etter forurensningsforskriften kapittel 33",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter forurensningsforskriften kapittel 33",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 33-16"
+     ]
     },
     {
      "klynge": "melding etter kapittel 24, asfaltverk",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter kapittel 24, asfaltverk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 24-11"
+     ]
     },
     {
      "klynge": "melding etter kapittel 26, fiskeforedlingsbedrifter",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter kapittel 26, fiskeforedlingsbedrifter",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 26-8"
+     ]
     },
     {
      "klynge": "melding etter kapittel 27, forbrenning av rene brensler",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter kapittel 27, forbrenning av rene brensler",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 27-4"
+     ]
     },
     {
      "klynge": "melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 28-7"
+     ]
     },
     {
      "klynge": "melding etter kapittel 29, mekanisk overflatebehandling inkludert skipsverft",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter kapittel 29, mekanisk overflatebehandling inkludert skipsverft",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 29-11"
+     ]
     },
     {
      "klynge": "melding etter kapittel 30 - pukk, grus, sand & singel",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter kapittel 30 - pukk, grus, sand & singel",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 30-11"
+     ]
     },
     {
      "klynge": "melding etter kapittel 33 - fabrikkbetong, betongvarer og betongelementer",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding etter kapittel 33 - fabrikkbetong, betongvarer og betongelementer",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 33-16"
+     ]
     },
     {
      "klynge": "melding, forurensningsforskriften kap. 24 - asfaltverk",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding, forurensningsforskriften kap. 24 - asfaltverk",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 24-11"
+     ]
     },
     {
      "klynge": "melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 mw",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 MW",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 27-4"
+     ]
     },
     {
      "klynge": "melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 28-7"
+     ]
     },
     {
      "klynge": "melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 29-11"
+     ]
     },
     {
      "klynge": "melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 30-11"
+     ]
     },
     {
      "klynge": "melding, forurensningsforskriften kap. 33 - forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
      "skjema": 1,
      "enheter": 1,
      "eksempel": "Melding, forurensningsforskriften kap. 33 - Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
-     "hjemmel_rapport": []
+     "hjemmel_rapport": [
+      "Forurensningsforskriften § 33-16"
+     ]
     }
    ],
    "antall_skjema": 53,

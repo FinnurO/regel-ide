@@ -29,8 +29,10 @@ SOK = {
     "matrikkellova": ("kortnavn", "Matrikkellova"),
     "matrikkelforskriften": ("kortnavn", "Matrikkelforskriften"),
     "forurensningsloven": ("kortnavn", "Forurensningsloven%"),
-    # Forurensningsforskriften har ingen noder i korpuset; juristrunden (2026-12-24) viser til forskrift om kommunens myndighet etter
-    # forurensningsloven (2024), som har nodene og de lokale forskriftsheimlene (§ 6 og § 7).
+    # Juristrunden (2026-12-24) viser til forskrift om kommunens myndighet etter forurensningsloven (2024), som har de lokale
+    # forskriftsheimlene (§ 6 og § 7). [ENDRET, forurensningsrunden 2027-01-02] Forurensningsforskriften er importert fra Lovdatas åpne
+    # datasett (#626, docs/40 §15) og har nå noder; masterne viser til paragrafene (docs/41 §10).
+    "forurensningsforskriften": ("eli", "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"),
     # [Ny, juristrunden 2026-12-24] Motorferdselloven 2026 er ikke i kraft; 1977-loven gjelder. Finansieringsforskriften (2026) avløser
     # forskriften fra 2015 fra tilskuddsåret 2027.
     "motorferdselloven": ("eli", "https://lovdata.no/eli/lov/1977/06/10/82/nor"),

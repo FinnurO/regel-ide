@@ -605,7 +605,7 @@ juristreglene og 41 fra mønsteret. Tre skjema til fikk sikker hjemmel (et melde
 usikre: «akutt» og «planlagt utslepp av avløpsvatn» (ingen bestemmelse funnet, kh-02). `&skriv=true`: 56 nye, 56 oppdaterte, 701 uendrede og
 4 foreldede; kontrollen 0 nye, 0 oppdaterte og 813 uendrede. De andre kildene er uendret. Mastertørrkjøringene (statsforvalterne,
 fylkeskommunene, kommunene) gir 0 opprettede og 0 oppdaterte (docs/42 §9). Hullene i masterne som viser til kapitler i forskriften, er
-forslag til en egen sak. `rapport/statsforvalter_tjeneste.json` og nettsiden er oppdatert.
+forslag til en egen sak. [ENDRET, 2027-01-02] Avgjort i egen sak: fem av seks mastere har fått paragrafer, men hjemmelen står som usikker fordi regelen er under terskelen (docs/41 §10). `rapport/statsforvalter_tjeneste.json` og nettsiden er oppdatert.
 
 **Kallrekkefølge mot den delte basen** (etter fletting):
 1. Start API-et med `RegelIde:Lovdata:LokalArkivmappe` satt til en mappe med `gjeldende-sentrale-forskrifter.tar.bz2` (sjekk sha256). Uten

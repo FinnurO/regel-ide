@@ -1,0 +1,48 @@
+{
+ "beskrivelse": "Modellererens forslag til hjemmel i forurensningsforskriften (FOR-2004-06-01-931) for de seks mastertjenestene som bare viste til kapitler (prosjekteierens avgjørelse 2027-01-02). Skrevet før juristene svarte. Juristene ser paragrafene, men ikke begrunnelsen her (instruks.md). Forslaget for sf:melding-bransje er meldepliktparagrafene fra #626 (docs/40 §15).",
+ "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+ "mastere": [
+  {
+   "id": "sf:melding-bransje",
+   "gruppe": "statsforvalter",
+   "kapitler": ["24", "26", "27", "28", "29", "30", "33"],
+   "paragrafer": ["24-11", "26-8", "27-4", "28-7", "29-11", "30-11", "33-16"],
+   "begrunnelse": "Hvert bransjekapittel har en egen paragraf om meldeplikt til statsforvalteren (§ 27-4: til forurensningsmyndigheten, som etter § 27-20 er statsforvalteren for de fleste anleggene). Samme paragrafer som mønsteret forurensningsforskriften-meldeplikt (42/42)."
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "gruppe": "statsforvalter",
+   "kapitler": ["14", "22"],
+   "paragrafer": ["14-3", "14-4", "22-7", "22-8"],
+   "begrunnelse": "De uløste delene var kap. 14 (avløp fra større tettbebyggelse) og kap. 22 (mudring og dumping). § 14-3 gjør statsforvalteren til forurensningsmyndighet, og § 14-4 krever tillatelse etter forurensningsloven § 11. § 22-7 gir adgang til tillatelse til mudring og dumping, og § 22-8 første ledd gjør statsforvalteren til myndighet."
+  },
+  {
+   "id": "avl-utslipp",
+   "gruppe": "kommune",
+   "kapitler": ["12"],
+   "paragrafer": ["12-2", "12-3", "12-5"],
+   "begrunnelse": "§ 12-3 krever tillatelse, § 12-5 sier at kommunen avgjør søknaden, og § 12-2 gjør kommunen til forurensningsmyndighet."
+  },
+  {
+   "id": "avl-oljeholdig",
+   "gruppe": "kommune",
+   "kapitler": ["15", "15A"],
+   "paragrafer": ["15-2", "15-3", "15-5", "15A-2", "15A-4"],
+   "begrunnelse": "Kap. 15 gjelder utslipp og påslipp av oljeholdig avløpsvann: § 15-3 krever tillatelse, § 15-5 sier at kommunen avgjør, og § 15-2 gjør kommunen til myndighet. Påslipp fra annen virksomhet (fettutskillere) går etter § 15A-4, der § 15A-2 første ledd gjør kommunen til myndighet. § 15A-4 sto alt i hjemmelteksten."
+  },
+  {
+   "id": "oljetank",
+   "gruppe": "kommune",
+   "kapitler": ["1"],
+   "paragrafer": ["1-2", "1-8", "1-9", "1-10"],
+   "begrunnelse": "§ 1-2 lar kommunen bestemme virkeområdet (derfor kompetanse), § 1-9 er meldeplikten til kommunen, § 1-10 er kommunens register og tilsyn, og § 1-8 andre ledd er kommunens tillatelse til å fylle igjen en tank i stedet for å grave den opp (sanering)."
+  },
+  {
+   "id": "forurenset-grunn",
+   "gruppe": "kommune",
+   "kapitler": ["2"],
+   "paragrafer": ["2-6", "2-8"],
+   "begrunnelse": "§ 2-6 krever tiltaksplan som sendes kommunen, og § 2-8 første ledd sier at kommunen skal godkjenne den."
+  }
+ ]
+}

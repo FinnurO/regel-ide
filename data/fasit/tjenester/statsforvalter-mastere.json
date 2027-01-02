@@ -118,6 +118,7 @@
   "forskrift-2001-05-04-468": "https://lovdata.no/eli/forskrift/2001/05/04/468/nor",
   "forskrift-2004-01-19-298": "https://lovdata.no/eli/forskrift/2004/01/19/298/nor",
   "forskrift-2004-06-01-930": "https://lovdata.no/eli/forskrift/2004/06/01/930/nor",
+  "forskrift-2004-06-01-931": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
   "forskrift-2004-11-15-1468": "https://lovdata.no/eli/forskrift/2004/11/15/1468/nor",
   "forskrift-2005-03-18-242": "https://lovdata.no/eli/forskrift/2005/03/18/242/nor",
   "forskrift-2006-07-03-881": "https://lovdata.no/eli/forskrift/2006/07/03/881/nor",
@@ -2583,7 +2584,7 @@
     "verksemder som vil drive verksemd som kan føre til forureining"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "forurensningsloven § 11 (særskilt tillatelse, «kan»), § 16 (vilkår) og § 81 (første ledd: statsforvalteren er forurensningsmyndighet på fylkesnivå; andre ledd: Kongen fastsetter hvilken forurensningsmyndighet som kan treffe vedtak). Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). KLDs rundskriv T-3/12 pkt. 2 (2.1 landbasert industri, 2.2 avfallsanlegg, 2.3 vassdrag, 2.4 bl.a. utfylling, og mudring og dumping fra land) og pkt. 4 (§§ 11 og 16 innenfor saksområdene). Mudring og dumping som ikke utføres fra land (forurensningsforskriften kap. 22) og melding om avløpsutslipp (kap. 14) hviler på forurensningsforskriften, som ikke er i korpuset.",
+   "hjemmel_tekst": "forurensningsloven § 11 (særskilt tillatelse, «kan»), § 16 (vilkår) og § 81 (første ledd: statsforvalteren er forurensningsmyndighet på fylkesnivå; andre ledd: Kongen fastsetter hvilken forurensningsmyndighet som kan treffe vedtak). Kongens myndighet etter § 81 andre ledd er delegert til KLD ved kgl.res. 8.7.1983 (forskrift 1983 nr. 1245 punkt 2). KLDs rundskriv T-3/12 pkt. 2 (2.1 landbasert industri, 2.2 avfallsanlegg, 2.3 vassdrag, 2.4 bl.a. utfylling, og mudring og dumping fra land) og pkt. 4 (§§ 11 og 16 innenfor saksområdene). Forurensningsforskriften § 14-3 og § 14-4 (avløp fra større tettbebyggelse: statsforvalteren er myndighet, og tillatelse etter forurensningsloven § 11 kreves) og § 22-3, § 22-4, § 22-7 og § 22-8 (mudring og dumping: forbud, tillatelse, og statsforvalteren som myndighet etter § 22-8 første ledd).",
    "hjemler": [
     {
      "kilde": "lov-1981-03-13-6",
@@ -2624,12 +2625,34 @@
     {
      "kilde": "rundskriv-T-3-12",
      "eid": "kap4"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§14-3"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§14-4"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§22-3"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§22-4"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§22-7"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§22-8"
     }
    ],
-   "hjemler_uloste": [
-    "forurensningsforskriften kap. 22 (mudring og dumping som ikke utføres fra land) og kap. 14 (melding om avløpsutslipp); bare en referanse i korpuset"
-   ],
-   "hjemmel_usikker": true,
+   "hjemler_uloste": [],
+   "hjemmel_usikker": false,
    "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "lokalt_skjonn",
@@ -2671,20 +2694,32 @@
    ],
    "ytre_lister": [],
    "merknader": [
-    "At statsforvaltaren er forureiningsmynde, følgjer av forurensningsforskriften kap. 41, som ikkje er importert (hjemmel_usikker for mynde).",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 11 første ledd: forureiningsmynda «kan» gi løyve, og femte ledd krev ei skjønnsmessig avveging av ulemper mot fordelar; søkjaren har ingen rett til løyve. Etter avgjerd 3 er det kompetanse, og etter byggesakas regel regionalt skjønn når alle embeta avgjer. § 81 gjer statsforvaltaren til forureiningsmynde på fylkesnivå og skal med. Hjemmelen er framleis usikker fordi forurensningsforskriften (kap. 41) ikkje er i korpuset. Korpushull-runden: KLDs rundskriv T-3/12 (regjeringen.no) er lagt inn som rettskilde. Kjeden er § 81 andre ledd, kgl.res. 8.7.1983 nr. 1245 punkt 2 (Kongen til KLD) og T-3/12 pkt. 2 og 4. Hjemmelen er fortsatt usikker: T-3/12 pkt. 2.4 dekker mudring og dumping bare når tiltaket utføres fra land, og resten hviler på forurensningsforskriften kap. 22 og 14, som ikke er i korpuset. To juristagenter sier riktig.",
-    "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7).",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): § 11 første ledd: forureiningsmynda «kan» gi løyve, og femte ledd krev ei skjønnsmessig avveging av ulemper mot fordelar; søkjaren har ingen rett til løyve. Etter avgjerd 3 er det kompetanse, og etter byggesakas regel regionalt skjønn når alle embeta avgjer. § 81 gjer statsforvaltaren til forureiningsmynde på fylkesnivå og skal med. Hjemmelen er framleis usikker fordi forurensningsforskriften (kap. 41) ikkje er i korpuset. Korpushull-runden: KLDs rundskriv T-3/12 (regjeringen.no) er lagt inn som rettskilde. Kjeden er § 81 andre ledd, kgl.res. 8.7.1983 nr. 1245 punkt 2 (Kongen til KLD) og T-3/12 pkt. 2 og 4. Hjemmelen er fortsatt usikker: T-3/12 pkt. 2.4 dekker mudring og dumping bare når tiltaket utføres fra land, og resten hviler på forurensningsforskriften kap. 22 og 14, som ikke er i korpuset. To juristagenter sier riktig. Forurensningsrunden (2027-01-02): forurensningsforskriften er i korpuset. Kap. 14 og 22 er erstattet med § 14-3, § 14-4, § 22-3, § 22-4, § 22-7 og § 22-8. § 22-5 (plassering av materiale) er ikke med, fordi § 22-8 første ledd gjør statsforvalteren til myndighet bare for mudring og dumping etter § 22-4 første ledd bokstav a–d. Begge juristagentene i runde 2 sa riktig. Kilden er nå i korpuset, men regelen er under terskelen, så hjemmelen er ikke målt sikker.",
     "Kompetanse («kan»): myndigheten har fritt skjønn (avgjørelse 3). Telles for seg."
    ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
      "status": "usikker",
-     "runde": "4",
+     "runde": "forurensningsrunden 2027-01-02",
      "i_utvalget": true,
      "begge_riktig": true,
      "rettet_etter_malingen": false,
-     "grunn": "En kilde mangler i korpuset (avgjørelse 7)."
+     "grunn": "Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig.",
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "regel": {
+      "riktige": 5,
+      "n": 6,
+      "presisjon": 0.833,
+      "wilson95": [
+       0.44,
+       0.97
+      ]
+     },
+     "over_terskelen": false
     },
     "formal_resultat": {
      "status": "sikker",
@@ -2850,7 +2885,7 @@
     "verksemder med meldeplikt etter forurensningsforskriften kap. 24–33 (asfalt, fiskeforedling, forbrenning, overflatebehandling, pukk og grus, betong)"
    ],
    "teller": "innbyggere_virksomheter",
-   "hjemmel_tekst": "forurensningsforskriften kap. 24, 26, 27, 28, 29, 30 og 33 (meldeplikt og statsforvalteren som myndighet; forskriften er ikke i korpuset), jf. forurensningsloven § 9 andre ledd (forskrift i stedet for tillatelse) og § 81. KLDs rundskriv T-3/12 pkt. 3.1 gir en oversikt over denne myndigheten, men oversikten er bare informasjon. Myndigheten følger av forskriften selv (T-3/12 pkt. 3 innledningsvis).",
+   "hjemmel_tekst": "forurensningsforskriften § 24-11, § 26-8, § 27-4, § 28-7, § 29-11, § 30-11 og § 33-16 (meldeplikt til statsforvalteren i hvert bransjekapittel) og § 27-20 (statsforvalteren er forurensningsmyndighet for forbrenningsanleggene etter kap. 27), jf. forurensningsloven § 9 andre ledd (forskrift i stedet for tillatelse) og § 81. KLDs rundskriv T-3/12 pkt. 3.1 gir en oversikt over denne myndigheten, men oversikten er bare informasjon.",
    "hjemler": [
     {
      "kilde": "lov-1981-03-13-6",
@@ -2863,12 +2898,42 @@
     {
      "kilde": "rundskriv-T-3-12",
      "eid": "kap3/pkt3.1"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§24-11"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§26-8"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§27-4"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§27-20"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§28-7"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§29-11"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§30-11"
+    },
+    {
+     "kilde": "forskrift-2004-06-01-931",
+     "eid": "§33-16"
     }
    ],
-   "hjemler_uloste": [
-    "forurensningsforskriften kap. 24, 26–30 og 33 (bare en referanse i korpuset)"
-   ],
-   "hjemmel_usikker": true,
+   "hjemler_uloste": [],
+   "hjemmel_usikker": false,
    "uklarhet_rettingsrunden": null,
    "lokal_variasjon": {
     "niva": "nasjonalt_lik",
@@ -2933,19 +2998,32 @@
    ],
    "ytre_lister": [],
    "merknader": [
-    "hjemmel_usikker: forurensningsforskriften er berre ein referanse i korpuset. Møre og Romsdal har 40 slike skjema; dei andre embeta har dei truleg på fagsider.",
-    "Rettingsrunden (juristagent, kontrollert mot korpuset): Forurensningsforskriften (forskrift/2004/06/01/931) er ikkje i korpuset, så hjemmel_usikker står (avgjerd 7). Lova § 9 andre ledd er den berande heimelen for standardkrav i staden for løyve etter § 11 og er lagd til. Det gamle formålet skildra myndigheita sin aktivitet. Korpushull-runden: T-3/12 pkt. 3.1 er bare en oversikt; myndigheten og meldeplikten følger av forurensningsforskriften selv, som ikke er i korpuset. Hjemmelen er fortsatt usikker. To juristagenter sier riktig. Måling 4 (G1): «eventuelt krav om løyve» er en annen sak (konsesjonsbehandling etter forurensningsloven § 11, sf:forurensning-tillatelse). Tatt ut av resultatet, så nivået nasjonalt lik gjelder meldingen. Hjemmelen er fortsatt usikker: forurensningsforskriften kap. 24–33 ligger i korpuset uten tekst.",
-    "Hjemmelen er usikker: en kilde mangler i korpuset, eller paragrafen er ikke funnet (avgjørelse 7)."
+    "Møre og Romsdal har 40 slike skjema; dei andre embeta har dei truleg på fagsider.",
+    "Rettingsrunden (juristagent, kontrollert mot korpuset): Forurensningsforskriften (forskrift/2004/06/01/931) er ikkje i korpuset, så hjemmel_usikker står (avgjerd 7). Lova § 9 andre ledd er den berande heimelen for standardkrav i staden for løyve etter § 11 og er lagd til. Det gamle formålet skildra myndigheita sin aktivitet. Korpushull-runden: T-3/12 pkt. 3.1 er bare en oversikt; myndigheten og meldeplikten følger av forurensningsforskriften selv, som ikke er i korpuset. Hjemmelen er fortsatt usikker. To juristagenter sier riktig. Måling 4 (G1): «eventuelt krav om løyve» er en annen sak (konsesjonsbehandling etter forurensningsloven § 11, sf:forurensning-tillatelse). Tatt ut av resultatet, så nivået nasjonalt lik gjelder meldingen. Hjemmelen er fortsatt usikker: forurensningsforskriften kap. 24–33 ligger i korpuset uten tekst. Forurensningsrunden (2027-01-02): forurensningsforskriften er i korpuset. Kapittelhenvisningen er erstattet med meldepliktparagrafene og § 27-20, fordi § 27-4 bare sier «forurensningsmyndigheten». Begge juristagentene i runde 2 sa riktig. Kilden er nå i korpuset, men regelen er under terskelen, så hjemmelen er ikke målt sikker."
    ],
    "jurist_funn": [],
    "maling": {
     "hjemmel": {
      "status": "usikker",
-     "runde": "5",
+     "runde": "forurensningsrunden 2027-01-02",
      "i_utvalget": true,
-     "begge_riktig": false,
+     "begge_riktig": true,
      "rettet_etter_malingen": false,
-     "grunn": "En kilde mangler i korpuset (avgjørelse 7)."
+     "grunn": "Regelen master-hjemmel-forurensningsforskriften er under terskelen (5/6 = 0,83, Wilson 95 % 0,44–0,97), så hjemmelen er ikke målt sikker. Juristdommene: jurist c: riktig og jurist d: riktig.",
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "regel": {
+      "riktige": 5,
+      "n": 6,
+      "presisjon": 0.833,
+      "wilson95": [
+       0.44,
+       0.97
+      ]
+     },
+     "over_terskelen": false
     },
     "formal_resultat": {
      "status": "sikker",
@@ -6429,7 +6507,7 @@
   },
   {
    "tema": "Meldepliktige bransjer og verneområder: kilder utenfor korpuset",
-   "tekst": "Begge juristagentene i kontrollmåling 4 svarte «usikker» på hjemmelen for sf:melding-bransje (forurensningsforskriften kap. 24–33 ligger i korpuset uten tekst) og sf:verneomrade (myndigheten følger av hver verneforskrift, som ikke er i korpuset; for mange områder er et nasjonalpark- eller verneområdestyre myndighet). Hjemmelen står som usikker til kildene er i korpuset.",
+   "tekst": "Begge juristagentene i kontrollmåling 4 svarte «usikker» på hjemmelen for sf:melding-bransje (forurensningsforskriften kap. 24–33 ligger i korpuset uten tekst) og sf:verneomrade (myndigheten følger av hver verneforskrift, som ikke er i korpuset; for mange områder er et nasjonalpark- eller verneområdestyre myndighet). Hjemmelen står som usikker til kildene er i korpuset. [AVGJORT for sf:melding-bransje, forurensningsrunden 2027-01-02] Forurensningsforskriften er i korpuset, og hjemmelen er § 24-11, § 26-8, § 27-4, § 27-20, § 28-7, § 29-11, § 30-11 og § 33-16 (begge juristagentene i runde 2 sa riktig). Regelen er under terskelen, så hjemmelen står som usikker (ikke målt sikker). Verneområdene står som før.",
    "kilde": "måling 4"
   },
   {
@@ -6541,6 +6619,16 @@
    "tema": "Skjemakobling",
    "tekst": "Tilskudd til avløsning ved sykdom og fødsel: kommunen treffer vedtaket (forskriften § 9), og statsforvalteren er klageinstans. Skjemaet står under tilleggstypen for landbrukstilskudd der kommunen treffer vedtaket, som var laget for slike skjema, men begge måleagentene regner det som feil myndighet. Et menneske må avgjøre om tilleggstypen skal finnes. [AVGJORT 2026-12-26, #617, modelleren og to juristagenter] Tjenesten er kommunens (kommunemasteren lb-avlosning): «Vedtak om tilskot gjerast av kommunen» (forskrift 2014/1821 § 9 første ledd). Statsforvalteren er klageinstans (§ 9 tredje ledd, ny klagekant k11 under sf:klage-landbruk), og Landbruksdirektoratet administrerer ordningen (§ 9 første ledd; rundskriv 2026/7). Tilleggstypen sf-t:landbrukstilskudd er tatt ut. Åpent etter juristagentene: statsforvalterens egne vedtak (dispensasjon etter § 9 andre ledd, kontroll etter § 10) må modelleres, og klagen på dem til Landbruksdirektoratet (§ 9 tredje ledd andre punktum) mangler kant.",
    "kilde": "rettingsrunden"
+  },
+  {
+   "tema": "Forurensningsrunden: melding om avløpsutslipp og plassering av materiale (sf:forurensning-tillatelse)",
+   "tekst": "Resultatet nevner «melding om avløpsutslepp» som handling, men forurensningsforskriften kap. 14 har ingen meldepliktparagraf; meldingen har usikker forankring i forskriften (jurist b i runde 1). Den ene juristen i runde 1 ville også ha med § 22-5 (plassering av materiale), men § 22-8 første ledd gjør statsforvalteren til myndighet bare for mudring og dumping; hvem som er myndighet for plassering innenfor grunnlinjen, er ikke avklart.",
+   "kilde": "forurensningsrunden 2027-01-02"
+  },
+  {
+   "tema": "Forurensningsrunden: oljeholdig avløpsvann og påslipp (kommunemasteren avl-oljeholdig)",
+   "tekst": "Kommunemasteren avl-oljeholdig beholder kapittelhenvisningen fordi den ene juristen i runde 2 var usikker om § 15A-4 (jf. § 15A-1 andre ledd). Står på kommunenes uklarhetsliste (docs/41 §10).",
+   "kilde": "forurensningsrunden 2027-01-02"
   }
  ],
  "teller": {
@@ -6553,7 +6641,7 @@
   "klager_som_handling": 21,
   "ikke_mastere": 4,
   "sentraliserte": 12,
-  "hjemmel_usikker": 3,
+  "hjemmel_usikker": 1,
   "mastere_uten_skjema": 20,
   "per_niva": {
    "nasjonalt_lik": 29,

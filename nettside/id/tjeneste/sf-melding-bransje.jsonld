@@ -96,6 +96,102 @@
         "@language": "nb",
         "@value": "rundskriv T-3/12 pkt. 3.1"
       }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A724-11",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A724-11",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 24-11"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A726-8",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A726-8",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 26-8"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A727-4",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A727-4",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 27-4"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A727-20",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A727-20",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 27-20"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A728-7",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A728-7",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 28-7"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A729-11",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A729-11",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 29-11"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A730-11",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A730-11",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 30-11"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
+    },
+    {
+      "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A733-16",
+      "@type": "eli:LegalResource",
+      "dct:identifier": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/%C2%A733-16",
+      "dct:title": {
+        "@language": "nb",
+        "@value": "§ 33-16"
+      },
+      "eli:is_part_of": {
+        "@id": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor"
+      }
     }
   ],
   "cpsvno:hasPossibleOutput": [

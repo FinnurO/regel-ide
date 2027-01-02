@@ -1779,6 +1779,43 @@
       "merknad": "Over terskelen: importen (POST /api/kommunetjenester/instanser) lager instanser per kommune og master og kobler skjemaene. Skjemarunden (docs/41 §7) rettet tildelingsreglene for hele mønstre etter en stratifisert rettingsrunde på 429 skjema med fem juristagenter; usikre navn ble tatt ut (utildelt) heller enn gjettet. Målingen: to nye juristagenter som ikke så rettingsrunden; riktig bare når begge sier riktig (C1 119/120, C2 115/120). Kjente feil fra målingen: registrering av vannmåler (gebyr, ikke tilknytning) og TT-skjema som eies av fylkeskommunen; de står på uklarhetslista og rettes i neste runde med ny måling. Før: 51/60 (0,85). Vurdert av KI, ikke av et menneske."
     },
     {
+      "id": "master-hjemmel-forurensningsforskriften",
+      "navn": "Mastertjenester for kommunene og statsforvalterne: hjemmel i forurensningsforskriftens paragrafer i stedet for kapitler (docs/41 §10, docs/42 §10)",
+      "art": "fasit",
+      "nokler": [],
+      "maling": {
+        "riktige": 5,
+        "n": 6,
+        "presisjon": 0.833,
+        "wilson95": [
+          0.44,
+          0.97
+        ],
+        "dato": "2027-01-02",
+        "kilde": "data/fasit/tjenester/forurensning-masterhjemmel/maling.json (runde 2: runde2/utvalg.json, runde2/nokkel.json, runde2/svar-c.json, runde2/svar-d.json; mal.py)",
+        "utvalg": "Alle seks mastere som bare viste til kapitler (hele populasjonen), frø 20270102:forurensning-masterhjemmel:runde2 committet før svarene; to nye, uavhengige juristagenter som ikke så runde 1; riktig bare når begge sier riktig («usikker» teller som uenig)",
+        "sak": "prosjekteierens avgjørelse 2027-01-02 (forurensningsforskriften i masterne)",
+        "malt_av": "ki-jurist"
+      },
+      "tidligere": [
+        {
+          "riktige": 1,
+          "n": 6,
+          "presisjon": 0.167,
+          "wilson95": [
+            0.03,
+            0.56
+          ],
+          "dato": "2027-01-02",
+          "kilde": "data/fasit/tjenester/forurensning-masterhjemmel/maling.json (runde 1: utvalg.json, nokkel.json, runde1-a.json, runde1-b.json)",
+          "utvalg": "Alle seks mastere, frø 20270102:forurensning-masterhjemmel committet før svarene; modellererens første forslag",
+          "sak": "prosjekteierens avgjørelse 2027-01-02 (forurensningsforskriften i masterne)",
+          "malt_av": "ki-jurist"
+        }
+      ],
+      "merknad": "Under terskelen (0,83, nedre Wilson-grense 0,44). Terskelen gjelder regelen, ikke den enkelte masteren, også når hele populasjonen er vurdert (prosjekteierens avgjørelse 2027-01-02). De fem der begge juristagentene i runde 2 sa riktig (avl-utslipp, oljetank, forurenset-grunn, sf:melding-bransje, sf:forurensning-tillatelse), har fått paragrafene, men hjemmelen står som usikker (ikke målt sikker), med begge juristdommene. Den kan bli sikker når samme regel holder terskelen på en større populasjon. avl-oljeholdig beholder kapittelhenvisningen (den ene sa usikker om § 15A-4, jf. § 15A-1 andre ledd) og står på uklarhetslista. Runde 1 (1/6) målte modellererens første forslag; i fem av seks ville begge juristene legge til eller ta ut paragrafer, og der begge ga samme liste, ble den forslaget i runde 2. Vurdert av juristagenter (KI), ikke av et menneske."
+    },
+    {
       "id": "monster-administrativt-underordnet",
       "navn": "Tekstmønster «administrativt-underordnet» → administrativt underordnet",
       "art": "monster",

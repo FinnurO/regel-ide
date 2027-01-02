@@ -414,3 +414,26 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
     `avl-oljeholdig` er fortsatt usikker (forurensningsforskriften kap. 15). Masterne som er rettet, står som usikre i målingen til de er
     målt på nytt (§7).
 - **Huller i kilden:** skjema mangler for Akershus, Rogaland og Vestland fylkeskommune og for Statsforvalteren i Rogaland.
+
+## 10. Forurensningsforskriften i statsforvaltermasterne (prosjekteierens avgjørelse 2027-01-02)
+
+[Ny, 2027-01-02] Målingen og framgangsmåten står i docs/41 §10. To statsforvaltermastere er rettet, og begge juristagentene i runde 2 sa riktig:
+- `sf:melding-bransje`: forurensningsforskriften § 24-11, § 26-8, § 27-4, § 28-7, § 29-11, § 30-11 og § 33-16 (meldeplikten i hvert
+  bransjekapittel) og § 27-20 (statsforvalteren er myndighet for forbrenningsanleggene; § 27-4 sier bare «forurensningsmyndigheten»). Samme
+  paragrafer som mønsteret for meldeskjemaene (docs/40 §15), pluss § 27-20.
+- `sf:forurensning-tillatelse`: § 14-3 og § 14-4 (avløp fra større tettbebyggelse) og § 22-3, § 22-4, § 22-7 og § 22-8 (mudring og dumping).
+  Lovhjemlene og T-3/12 står som før.
+
+Kilden er nå i korpuset, så ingen av dem har lenger `hjemmel_usikker` (statsforvalterne har nå 1 master med kilde utenfor korpuset,
+`sf:verneomrade`). [ENDRET, prosjekteierens avgjørelse 2027-01-02] Regelen `master-hjemmel-forurensningsforskriften` er under terskelen (5/6 =
+0,83, Wilson 95 % 0,44–0,97), og terskelen gjelder regelen, ikke den enkelte masteren, også når hele populasjonen er vurdert. Hjemmelen står
+derfor som usikker (ikke målt sikker), med begge juristdommene i grunnen (`maling_hjemmel`). Den kan bli sikker når samme regel holder
+terskelen på en større populasjon. Rettingen står i
+`fsm-mastere/rettingsrunde/svar-forurensning.json`, som generatoren leser sist. En retting kan nå erstatte forarbeidets merknad (`merknad`). Uklarheten
+«Meldepliktige bransjer og verneområder» er merket avgjort for meldeplikten. Forarbeidet (`fsm-statsforvalter-kandidater.json`) er laget på nytt og
+viser nå hjemlene fra skjemakoblingen i #626. `sjekk_reproduserbar.py` gir like filer.
+
+**Uklarheter** (ny liste `uklarheter` i `fsm-mastere/rettelser.json`, som generatoren legger på uklarhetslista for gruppen). Resultatet til `sf:forurensning-tillatelse` nevner «melding om avløpsutslepp» som handling, men kap. 14 har ingen meldeplikt. Det er
+heller ikke avklart hvem som er myndighet for plassering av materiale (§ 22-5) innenfor grunnlinjen.
+
+Kallrekkefølgen mot den delte basen står i docs/41 §10 (kommunemasterne først, så statsforvalterne, så eksportene).

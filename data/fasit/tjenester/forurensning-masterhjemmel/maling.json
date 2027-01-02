@@ -1,0 +1,445 @@
+{
+ "beskrivelse": "Hjemmelen i forurensningsforskriften (FOR-2004-06-01-931) for de seks mastertjenestene som bare viste til kapitler (prosjekteierens avgjørelse 2027-01-02). Hele populasjonen er vurdert i begge rundene. Runde 2 er målingen av det som står i fasitfilene; runde 1 var målingen av det første forslaget.",
+ "dato": "2027-01-02",
+ "regel": "riktig bare når begge juristene sier «riktig»; delvis, feil og usikker teller som uenig",
+ "terskel": "presisjon ≥ 0.9 og nedre Wilson 95 % ≥ 0.8",
+ "runder": {
+  "1": {
+   "fro": "20270102:forurensning-masterhjemmel",
+   "forslag": "forslag.json",
+   "jurister": [
+    "a",
+    "b"
+   ],
+   "hjemmel": {
+    "riktige": 1,
+    "n": 6,
+    "presisjon": 0.167,
+    "wilson95": [
+     0.03,
+     0.56
+    ]
+   },
+   "over_terskelen": false,
+   "per_jurist": {
+    "a": {
+     "riktige": 1,
+     "n": 6,
+     "presisjon": 0.167,
+     "wilson95": [
+      0.03,
+      0.56
+     ]
+    },
+    "b": {
+     "riktige": 1,
+     "n": 6,
+     "presisjon": 0.167,
+     "wilson95": [
+      0.03,
+      0.56
+     ]
+    }
+   },
+   "per_master": {
+    "avl-oljeholdig": {
+     "kort": "fh03",
+     "gruppe": "kommune",
+     "paragrafer": [
+      "15-2",
+      "15-3",
+      "15-5",
+      "15A-2",
+      "15A-4"
+     ],
+     "svar": {
+      "a": "delvis",
+      "b": "delvis"
+     },
+     "begge_riktig": false,
+     "riktig_hjemmel": {
+      "a": [
+       "15-2",
+       "15-3",
+       "15-4",
+       "15-5",
+       "15A-2",
+       "15A-4"
+      ],
+      "b": [
+       "15-2",
+       "15-3",
+       "15-4",
+       "15-5",
+       "15A-2",
+       "15A-4"
+      ]
+     },
+     "grunnlag": {
+      "a": "§ 15-2 og § 15A-2 første ledd gjør kommunen til myndighet, § 15-3 første ledd krever tillatelse for utslipp av oljeholdig avløpsvann, og § 15-5 gir kommunen kompetanse til å avgjøre søknaden. § 15A-4 første og fjerde ledd gir kommunen kompetanse til å stille krav til påslipp. Søknadsplikten og kravene til søknaden i § 15-4 mangler, og den er bærende for tillatelsestjenesten.",
+      "b": "Tillatelsen til oljeholdig avløpsvann bygger på disse paragrafene: § 15-2 (kommunen er myndighet), § 15-3 første ledd (krav om tillatelse) og § 15-5 første og andre ledd (kommunens behandling av søknaden). Etter § 15-1 omfatter kapitlet også påslipp. § 15-4 («Søknad om tillatelse») mangler. Den pålegger den ansvarlige å søke og varsle og er bærende for plikten til å søke. § 15A-2 første ledd og § 15A-4 svarer til påslippsdelen av hjemmelen i dag. Merk at § 15A-4 etter § 15A-1 andre ledd ikke gjelder påslipp av oljeholdig avløpsvann fra virksomheter etter kap. 15. Den har derfor bare selvstendig betydning for påslipp fra andre virksomheter."
+     }
+    },
+    "avl-utslipp": {
+     "kort": "fh01",
+     "gruppe": "kommune",
+     "paragrafer": [
+      "12-2",
+      "12-3",
+      "12-5"
+     ],
+     "svar": {
+      "a": "delvis",
+      "b": "delvis"
+     },
+     "begge_riktig": false,
+     "riktig_hjemmel": {
+      "a": [
+       "12-2",
+       "12-3",
+       "12-4",
+       "12-5"
+      ],
+      "b": [
+       "12-2",
+       "12-3",
+       "12-4",
+       "12-5"
+      ]
+     },
+     "grunnlag": {
+      "a": "§ 12-2 gjør kommunen til myndighet, § 12-3 første ledd krever tillatelse for nye eller vesentlig økte utslipp, og § 12-5 første og andre ledd gir kommunen kompetanse til å avgjøre søknaden. Men selve søknadsplikten og kravene til søknaden står i § 12-4, som er bærende for en søknadstjeneste og mangler. Hjemmelen er derfor bare delvis dekkende.",
+      "b": "§ 12-2 første ledd gjør kommunen til forurensningsmyndighet, § 12-3 første ledd krever tillatelse for nye eller vesentlig økte utslipp, og § 12-5 første og andre ledd gir kommunen kompetanse til å avgjøre søknaden og fastsette krav. Men § 12-4 («Søknad om tillatelse») mangler. Det er den paragrafen som pålegger den ansvarlige å utarbeide en fullstendig søknad, varsle berørte og sende søknaden til kommunen. For en søknadstjeneste er den bærende for plikten til å søke."
+     }
+    },
+    "forurenset-grunn": {
+     "kort": "fh04",
+     "gruppe": "kommune",
+     "paragrafer": [
+      "2-6",
+      "2-8"
+     ],
+     "svar": {
+      "a": "riktig",
+      "b": "riktig"
+     },
+     "begge_riktig": true,
+     "riktig_hjemmel": {
+      "a": null,
+      "b": null
+     },
+     "grunnlag": {
+      "a": "§ 2-6 første og tredje ledd pålegger tiltakshaver å utarbeide tiltaksplan og sende den til kommunen, og § 2-8 første ledd gir kommunen kompetanse til å godkjenne planen og gjør den dermed til myndighet. §§ 2-4 og 2-5 gir innholdskrav som planen viser til, men de er ikke selvstendig grunnlag for godkjenningstjenesten. § 2-9 og § 2-11 gjelder oppfølging og tilsyn etter godkjenningen.",
+      "b": "§ 2-6 første og tredje ledd pålegger den som gjør terrenginngrep i forurenset grunn, å utarbeide en tiltaksplan og sende den til kommunen. § 2-8 første ledd sier at kommunen skal godkjenne planen, og gjør dermed kommunen både til myndighet og til den som avgjør. Til sammen dekker de plikten, kompetansen og myndigheten for en godkjent tiltaksplan. Andre paragrafer i kapitlet (§ 2-4, § 2-5 og § 2-11) er bare beslektede og er ikke bærende for denne tjenesten."
+     }
+    },
+    "oljetank": {
+     "kort": "fh05",
+     "gruppe": "kommune",
+     "paragrafer": [
+      "1-2",
+      "1-8",
+      "1-9",
+      "1-10"
+     ],
+     "svar": {
+      "a": "delvis",
+      "b": "delvis"
+     },
+     "begge_riktig": false,
+     "riktig_hjemmel": {
+      "a": [
+       "1-8",
+       "1-9",
+       "1-10"
+      ],
+      "b": [
+       "1-8",
+       "1-9",
+       "1-10"
+      ]
+     },
+     "grunnlag": {
+      "a": "§ 1-9 gir meldeplikten for nedgravde oljetanker, § 1-10 andre ledd gir kommunen ansvar for registeret, og § 1-8 andre ledd regulerer sanering, med kommunens kompetanse til å tillate gjenfylling i stedet for oppgraving. Disse bærer tjenesten. § 1-2 er virkeområdeparagrafen. Den gir kommunen kompetanse til å fastsette virkeområdet, men den er ikke grunnlaget for registrering eller sanering og er bare beslektet.",
+      "b": "Tjenesten har tre bærende paragrafer. § 1-9 første til tredje ledd gir meldeplikten til kommunen. § 1-10 første og andre ledd gir kommunen tilsynet og plikten til å føre register. § 1-8 andre ledd gir kommunen kompetanse til å tillate gjenfylling i stedet for oppgraving ved sanering. § 1-2 er kapitlets virkeområdeparagraf. Den gir riktignok kommunen kompetanse til å fastsette det geografiske virkeområdet og tankstørrelsen, men er bare beslektet med registreringen og saneringen og er ikke grunnlaget for dem."
+     }
+    },
+    "sf:forurensning-tillatelse": {
+     "kort": "fh06",
+     "gruppe": "statsforvalter",
+     "paragrafer": [
+      "14-3",
+      "14-4",
+      "22-7",
+      "22-8"
+     ],
+     "svar": {
+      "a": "delvis",
+      "b": "delvis"
+     },
+     "begge_riktig": false,
+     "riktig_hjemmel": {
+      "a": [
+       "14-3",
+       "14-4",
+       "22-3",
+       "22-4",
+       "22-7",
+       "22-8"
+      ],
+      "b": [
+       "14-3",
+       "14-4",
+       "22-3",
+       "22-4",
+       "22-5",
+       "22-7",
+       "22-8"
+      ]
+     },
+     "grunnlag": {
+      "a": "For avløp etter kapittel 14 gir § 14-3 myndigheten til statsforvalteren, og § 14-4 første ledd gir kravet om tillatelse. For mudring og dumping gir § 22-7 første ledd kompetansen og § 22-8 første ledd statsforvalteren myndigheten. Men forbudene som skaper plikten til å søke, § 22-3 om mudring og § 22-4 om dumping, mangler. § 22-8 første ledd viser dessuten direkte til § 22-4 bokstav a–d for å avgrense statsforvalterens myndighet. § 22-5 om plassering av materiale kan også være aktuell.",
+      "b": "§ 14-3 og § 14-4 første ledd gir statsforvalteren myndigheten og stiller krav om tillatelse etter forurensningsloven § 11 for avløpsutslipp etter kap. 14. § 22-7 første ledd og § 22-8 første ledd gir kompetansen og gjør statsforvalteren til myndighet for mudring og for dumping etter § 22-4 første ledd bokstav a–d. Forbudene i § 22-3, § 22-4 og § 22-5 mangler. Det er de som gjør tillatelse nødvendig, og de er bærende for plikten til å søke. Kap. 14 har ingen egen meldepliktparagraf. «Melding om avløpsutslepp» i resultatet har derfor usikker forankring i forskriften."
+     }
+    },
+    "sf:melding-bransje": {
+     "kort": "fh02",
+     "gruppe": "statsforvalter",
+     "paragrafer": [
+      "24-11",
+      "26-8",
+      "27-4",
+      "28-7",
+      "29-11",
+      "30-11",
+      "33-16"
+     ],
+     "svar": {
+      "a": "delvis",
+      "b": "delvis"
+     },
+     "begge_riktig": false,
+     "riktig_hjemmel": {
+      "a": [
+       "24-11",
+       "26-8",
+       "27-4",
+       "27-20",
+       "28-7",
+       "29-11",
+       "30-11",
+       "33-16"
+      ],
+      "b": [
+       "24-11",
+       "26-8",
+       "27-4",
+       "27-20",
+       "28-7",
+       "29-11",
+       "30-11",
+       "33-16"
+      ]
+     },
+     "grunnlag": {
+      "a": "Meldepliktparagrafene §§ 24-11, 26-8, 28-7, 29-11, 30-11 og 33-16 første ledd pålegger meldeplikt og peker selv ut statsforvalteren som mottaker. § 27-4 første til tredje ledd gir meldeplikt og registrering for forbrenningsanlegg, men bruker bare «forurensningsmyndigheten». At statsforvalteren er myndighet for disse anleggene, følger av § 27-20, som mangler. Dermed er ikke hvem som er myndighet dekket for kapittel 27.",
+      "b": "Meldepliktparagrafene i kap. 24, 26, 28, 29, 30 og 33 (første ledd) pålegger den ansvarlige å sende melding og peker selv ut statsforvalteren som mottaker. De dekker dermed både plikten og hvem som er myndighet. § 27-4 første til tredje ledd taler bare om «forurensningsmyndigheten». At statsforvalteren er myndighet for forbrenningsanleggene, følger først av § 27-20, som mangler. Uten § 27-20 gir hjemmelen ikke grunnlag for at statsforvalteren er myndighet for meldinger om forbrenningsanlegg."
+     }
+    }
+   }
+  },
+  "2": {
+   "fro": "20270102:forurensning-masterhjemmel:runde2",
+   "forslag": "forslag-runde2.json",
+   "jurister": [
+    "c",
+    "d"
+   ],
+   "hjemmel": {
+    "riktige": 5,
+    "n": 6,
+    "presisjon": 0.833,
+    "wilson95": [
+     0.44,
+     0.97
+    ]
+   },
+   "over_terskelen": false,
+   "per_jurist": {
+    "c": {
+     "riktige": 5,
+     "n": 6,
+     "presisjon": 0.833,
+     "wilson95": [
+      0.44,
+      0.97
+     ]
+    },
+    "d": {
+     "riktige": 6,
+     "n": 6,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.61,
+      1.0
+     ]
+    }
+   },
+   "per_master": {
+    "avl-oljeholdig": {
+     "kort": "fh04",
+     "gruppe": "kommune",
+     "paragrafer": [
+      "15-2",
+      "15-3",
+      "15-4",
+      "15-5",
+      "15A-2",
+      "15A-4"
+     ],
+     "svar": {
+      "c": "usikker",
+      "d": "riktig"
+     },
+     "begge_riktig": false,
+     "riktig_hjemmel": {
+      "c": null,
+      "d": null
+     },
+     "grunnlag": {
+      "c": "Delen om kap. 15 er riktig: § 15-2 (kommunen er myndighet), § 15-3 første ledd (krav om tillatelse), § 15-4 (søknad) og § 15-5 første og andre ledd (kommunen avgjør). Etter § 15-1 omfatter kap. 15 også påslipp av oljeholdig avløpsvann fra verksteder og vaskehaller. Men § 15A-1 andre ledd sier at § 15A-4 ikke gjelder oljeholdig avløpsvann fra virksomhet som omfattes av kap. 15. Da er § 15A-2 første ledd og § 15A-4 bare bærende hvis tjenesten også omfatter påslipp fra andre virksomheter (jf. «m.m.»). For den delen gir § 15A-4 krav i vedtak eller forskrift, ikke en tillatelse, og plikten følger av § 15A-3 første ledd, som ikke er foreslått.",
+      "d": "For oljeholdig avløpsvann, også påslipp (§ 15-1), gir § 15-3 første ledd kravet om tillatelse, § 15-4 første ledd søknadsplikten, § 15-5 første og andre ledd kommunens kompetanse, og § 15-2 gjør kommunen til myndighet. For påslipp fra annen virksomhet gir § 15A-4 første og fjerde ledd kommunens kompetanse til å fastsette krav og søknadssystem, og § 15A-2 første ledd gjør kommunen til myndighet. § 15A-3 første ledd er bare en generell lovlighetsregel og ikke bærende for tillatelsen; andre ledd i § 15A-2 (statsforvalteren etter §§ 15A-5 og 15A-6) gjelder ikke tjenesten, men paragrafen er bærende gjennom første ledd."
+     }
+    },
+    "avl-utslipp": {
+     "kort": "fh02",
+     "gruppe": "kommune",
+     "paragrafer": [
+      "12-2",
+      "12-3",
+      "12-4",
+      "12-5"
+     ],
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "begge_riktig": true,
+     "riktig_hjemmel": {
+      "c": null,
+      "d": null
+     },
+     "grunnlag": {
+      "c": "§ 12-2 gjør kommunen til forurensningsmyndighet. § 12-3 første ledd krever tillatelse etter § 12-5, og det er plikten. § 12-4 første ledd bokstav a–c regulerer søknaden og varslingen. § 12-5 første og andre ledd gir kommunen kompetansen til å avgjøre søknaden, med seks ukers frist, og til å fastsette andre krav eller nekte utslippet. Virkeområdet i § 12-1 og den lokale forskriften i § 12-6 er ikke bærende for tjenesten.",
+      "d": "§ 12-3 første ledd gir kravet om tillatelse, § 12-4 første ledd plikten til å sende fullstendig søknad til kommunen, og § 12-5 første og andre ledd kommunens kompetanse og frist til å avgjøre søknaden. § 12-2 gjør kommunen til forurensningsmyndighet. Virkeområdet (§ 12-1), lokal forskrift (§ 12-6) og klage (§ 12-15) er ikke bærende for den enkelte utslippstillatelsen."
+     }
+    },
+    "forurenset-grunn": {
+     "kort": "fh06",
+     "gruppe": "kommune",
+     "paragrafer": [
+      "2-6",
+      "2-8"
+     ],
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "begge_riktig": true,
+     "riktig_hjemmel": {
+      "c": null,
+      "d": null
+     },
+     "grunnlag": {
+      "c": "§ 2-6 første og tredje ledd pålegger tiltakshaveren å utarbeide en tiltaksplan og sende den til kommunen, og andre ledd sier hva planen skal inneholde. § 2-8 første ledd sier at kommunen skal godkjenne planen, og det gir både kompetansen og myndigheten. Resultatet, en godkjent tiltaksplan, følger av dette. Undersøkelsesplikten i § 2-4, gjennomføringen i § 2-9 og tilsynet i § 2-11 er beslektet, men ikke bærende.",
+      "d": "§ 2-6 første og tredje ledd gir plikten til å utarbeide tiltaksplan ved terrenginngrep i forurenset grunn og sende den til kommunen, og § 2-8 første ledd gir kravet om at kommunen godkjenner planen, og gjør dermed kommunen til myndighet. § 2-4 og § 2-5 er materielle krav til innholdet, og § 2-9 og § 2-11 gjelder gjennomføring og tilsyn etter godkjenningen; de er ikke bærende for godkjenningstjenesten."
+     }
+    },
+    "oljetank": {
+     "kort": "fh03",
+     "gruppe": "kommune",
+     "paragrafer": [
+      "1-8",
+      "1-9",
+      "1-10"
+     ],
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "begge_riktig": true,
+     "riktig_hjemmel": {
+      "c": null,
+      "d": null
+     },
+     "grunnlag": {
+      "c": "Registreringen hviler på meldeplikten til kommunen i § 1-9 første til tredje ledd og på kommunens plikt til å føre register i § 1-10 andre ledd. Saneringen hviler på § 1-8 andre ledd: tanker som tas permanent ut av bruk, skal tømmes og graves opp, og kommunen kan i særlige tilfeller tillate at de blir rengjort og fylt igjen. § 1-10 første ledd gir kommunen tilsynet. Dispensasjonen i § 1-11 og de særlige kravene i § 1-12 er egne kompetanser og ikke bærende for denne tjenesten.",
+      "d": "§ 1-9 første til tredje ledd gir meldeplikten til kommunen, og § 1-10 andre ledd gir kommunen plikt til å føre register over nedgravde oljetanker, slik at registreringen er dekket. § 1-8 andre ledd gir plikten til å tømme og grave opp tanker som tas permanent ut av bruk, og kommunens kompetanse til i særlige tilfeller å tillate rengjøring og gjenfylling i stedet, som er saneringsdelen. § 1-11 (dispensasjon) og § 1-12 (strengere krav) er andre kompetanser og ikke bærende for denne tjenesten."
+     }
+    },
+    "sf:forurensning-tillatelse": {
+     "kort": "fh01",
+     "gruppe": "statsforvalter",
+     "paragrafer": [
+      "14-3",
+      "14-4",
+      "22-3",
+      "22-4",
+      "22-7",
+      "22-8"
+     ],
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "begge_riktig": true,
+     "riktig_hjemmel": {
+      "c": null,
+      "d": null
+     },
+     "grunnlag": {
+      "c": "Kortet sier selv at det er kap. 22 (mudring og dumping som ikke skjer fra land) og kap. 14 (avløpsutslipp) som hviler på forskriften. De andre delene av tjenesten, som industri, slam og deponi, hviler på forurensningsloven § 11. For kap. 22 gir § 22-3 og § 22-4 første ledd forbudet, og dermed plikten til å søke. § 22-7 første og andre ledd gir kompetansen til å gi tillatelse og sier hva søknaden skal inneholde. § 22-8 første ledd gjør statsforvalteren til myndighet for mudring og for dumping etter § 22-4 bokstav a–d. For kap. 14 gjør § 14-3 statsforvalteren til myndighet, og § 14-4 første ledd krever tillatelse etter forurensningsloven § 11. § 22-5 (plassering av materiale) er ikke tatt med, og det er riktig, fordi § 22-8 første ledd ikke legger den myndigheten til statsforvalteren.",
+      "d": "Forskriftsdelen av tjenesten gjelder kap. 14 og kap. 22. For avløp gir § 14-4 første ledd kravet om tillatelse etter forurensningsloven § 11, og § 14-3 gjør statsforvalteren til myndighet. For mudring og dumping gir forbudene i § 22-3 og § 22-4 første ledd plikten til å søke, § 22-7 første ledd gir kompetansen til å gi tillatelse (og andre ledd søknadens innhold), og § 22-8 første ledd gjør statsforvalteren til myndighet for mudring og dumping etter § 22-4 bokstav a–d. § 22-5 om plassering av materiale er ikke bærende fordi statsforvalteren ikke er myndighet for det etter § 22-8; kap. 36 er saksbehandlingsregler for alle tillatelser etter § 11 og er ikke en del av kapittelhenvisningen som erstattes."
+     }
+    },
+    "sf:melding-bransje": {
+     "kort": "fh05",
+     "gruppe": "statsforvalter",
+     "paragrafer": [
+      "24-11",
+      "26-8",
+      "27-4",
+      "27-20",
+      "28-7",
+      "29-11",
+      "30-11",
+      "33-16"
+     ],
+     "svar": {
+      "c": "riktig",
+      "d": "riktig"
+     },
+     "begge_riktig": true,
+     "riktig_hjemmel": {
+      "c": null,
+      "d": null
+     },
+     "grunnlag": {
+      "c": "Hvert av kapitlene 24, 26, 28, 29, 30 og 33 har én paragraf om meldeplikt: §§ 24-11, 26-8, 28-7, 29-11 og 30-11 første ledd og § 33-16 første og andre ledd. Alle pålegger den ansvarlige å sende melding til statsforvalteren, så de sier også hvem som er myndighet. I kap. 27 sender virksomheten melding til «forurensningsmyndigheten» etter § 27-4 andre ledd, og den skal registrere anlegget etter tredje ledd. Derfor trengs § 27-20, som gjør statsforvalteren til myndighet for de øvrige forbrenningsanleggene. Kap. 25, 31 og 32 har ingen meldeplikt, og §§ 24-12 og 33-17 om tilsyn er ikke bærende for meldingen.",
+      "d": "Meldepliktsparagrafene i hvert av kapitlene i hjemmelen i dag er med: § 24-11, § 26-8, § 28-7, § 29-11 og § 30-11 første ledd og § 33-16 første ledd pålegger den ansvarlige å sende melding til statsforvalteren, og peker dermed også ut myndigheten. For forbrenningsanlegg gir § 27-4 første til tredje ledd meldeplikten og registreringen, og § 27-20 gjør statsforvalteren til myndighet for andre anlegg enn dem Miljødirektoratet har. Kap. 25, 31 og 32 har ingen meldeplikt, og tilsynsparagrafene (for eksempel § 24-12, § 33-17) og registeret i § 27-17 er ikke bærende for mottak av meldingen."
+     }
+    }
+   }
+  }
+ },
+ "vedtatt": [
+  "avl-utslipp",
+  "forurenset-grunn",
+  "oljetank",
+  "sf:forurensning-tillatelse",
+  "sf:melding-bransje"
+ ],
+ "uklarheter": [
+  "avl-oljeholdig"
+ ]
+}

@@ -34,12 +34,14 @@ RR = HER / 'rettingsrunde'
 # [Ny, rettingsrunde 2] Etter måling 2 (nivå og skjemakobling under terskelen): svar-niva-2-*.json og svar-klynger-2.json. Senere runder går foran.
 RETT = {}
 # [Ny, korpushull-runden 2026-12-25, docs/42 §9] svar-korpushull.json kommer etter målingene. [ENDRET, oppfølgingen av #607 2026-12-25]
-# svar-oppfolging-607.json kommer etter dem, og svar-maling-4.json (rettinger etter kontrollmåling 4) og svar-maling-5.json (etter kontrollmåling 5) og svar-maling-6.json (etter kontrollmåling 6, 2026-12-26) sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
+# svar-oppfolging-607.json kommer etter dem, og svar-maling-4.json (rettinger etter kontrollmåling 4) og svar-maling-5.json (etter kontrollmåling 5) og svar-maling-6.json (etter kontrollmåling 6, 2026-12-26).
+# [Ny, forurensningsrunden 2027-01-02] svar-forurensning.json (hjemmel i forurensningsforskriftens paragrafer, docs/42 §10) kommer sist. «uklarhet_erstatter» erstatter uklarheten fra tidligere runder.
 for _f in [RR / f'svar-mastere-{i}.json' for i in range(1, 5)] + [RR / f'svar-niva-2-{i}.json' for i in range(1, 3)] + [RR / 'svar-maling-2.json', RR / 'svar-maling-3.json', RR / 'svar-korpushull.json',
                                                                                                                                  RR / 'svar-oppfolging-607.json',
                                                                                                                                  RR / 'svar-maling-4.json',
                                                                                                                                  RR / 'svar-maling-5.json',
-                                                                                                                                 RR / 'svar-maling-6.json']:
+                                                                                                                                 RR / 'svar-maling-6.json',
+                                                                                                                                 RR / 'svar-forurensning.json']:
     if not _f.exists():
         continue
     for _r in json.load(open(_f, encoding='utf-8'))['rettinger']:
@@ -293,7 +295,8 @@ def lag(gk):
         niva = e.get('niva') or o.get('niva', lv['niva'])
         hlf = e.get('hjemmel_lokal_forskrift', lv.get('hjemmel_lokal_forskrift'))
         usikker = e.get('hjemmel_usikker', c['hjemmel_usikker'])
-        merknader = [x for x in (c.get('merknad'), o.get('grunn')) if x]
+        # [ENDRET, forurensningsrunden 2027-01-02] En retting kan erstatte forarbeidets merknad («merknad», null fjerner den).
+        merknader = [x for x in (e.get('merknad', c.get('merknad')), o.get('grunn')) if x]
         if rett:
             merknader.append('Rettingsrunden (juristagent, kontrollert mot korpuset): ' + rett['begrunnelse'])
         if usikker:
@@ -420,7 +423,8 @@ def lag(gk):
                                   and kgrunn.get(bygg.norm(r['navn'])) == FLYTTEDE[c['id']]['grunn'])) for c in flyttede]
                  + [dict(id=t['id'], tittel=t['navn'], hjemmel_tekst=None, **v, klynger=[], skjema=n_skjema(rader, 'tillegg:' + t['id']))
                     for t in doc['tilleggstyper'] for k, v in TATT_UT_TILLEGG.items() if t['id'] == k],
-        klager=klager, ikke_mastere=ikke_mastere, uklarheter=avgjor(UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere)), teller=teller)
+        klager=klager, ikke_mastere=ikke_mastere, uklarheter=avgjor(UKLARHETER[gk] + uklarheter_rettingsrunden(gk, ut_mastere)
+                                                                  + [dict(tema=u['tema'], tekst=u['tekst'], kilde=u['kilde']) for u in R.get('uklarheter', {}).get('liste', []) if u['gruppe'] == gk]), teller=teller)
     json.dump(ut, open(utsti(TJ / g['fil']), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     json.dump(dict(kilde=g['kilde'], beskrivelse='Skjemaene i kilden med eier (aktøren i skjemakoblinger, lag aktør) og klynge (normalisert navn). '
                    'Laget av lag_fsm_mastere.py fra data/fasit/skjema/rapport/' + g['kilde'] + '.json.', skjema=skjema),
