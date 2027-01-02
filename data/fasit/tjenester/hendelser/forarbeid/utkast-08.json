@@ -1,0 +1,1628 @@
+{
+ "batch": 8,
+ "laget_av": "ki-modellerer",
+ "mastere": [
+  {
+   "id": "sf:tilsyn-kommune",
+   "gruppe": "statsforvalter",
+   "merknad": "Skjemaet i skjema_koblet («Kvalifiseringsprogram, aktivitetsplikt og tilgjengelegheit ...») ser ut til å være et egenvurderingsskjema i et landsomfattende tilsyn; det er dekket av hendelsen kontrolleres.",
+   "hendelser": [
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Føre tilsyn med kommunen",
+     "beskrivelse": "Statsforvalteren fører tilsyn med at kommunen eller fylkeskommunen oppfyller lovpålagte plikter, og kan kreve opplysninger og innsyn i saksdokumenter. Tilsynet ender i en rapport og eventuelt pålegg om retting.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-2/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§54/ledd-1"
+      },
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§9/ledd-1"
+      },
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§17-3/ledd-1"
+      },
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§48a/ledd-1"
+      },
+      {
+       "kilde": "lov-2017-12-15-107",
+       "eid": "§4/ledd-2"
+      },
+      {
+       "kilde": "lov-2018-06-22-83",
+       "eid": "§30-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-2 første ledd; barnehageloven § 54; sosialtjenesteloven § 9 første ledd; barnevernsloven § 17-3 første ledd; forurensningsloven § 48 a første ledd; helsetilsynsloven § 4 andre ledd; kommuneloven § 30-3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tilsynshjemmelen står i hver særlov, og kommuneloven § 30-3 gir statsforvalteren rett til opplysninger og innsyn under tilsynet."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på pålegg om retting",
+     "beskrivelse": "Kommunen eller fylkeskommunen kan klage på vedtak i tilsynet, for eksempel pålegg om retting etter kommuneloven § 30-4. Klagen går til organet som er nærmest overordnet statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-22-83",
+       "eid": "§30-5/ledd-1"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "kommuneloven § 30-5 første ledd, jf. forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kommuneloven § 30-5 gir kommunen klagerett etter forvaltningsloven kapittel VI ved statlig tilsyn; klageinstansen følger av fvl. § 28 første ledd."
+    }
+   ]
+  },
+  {
+   "id": "sf:tilsyn-institusjon",
+   "gruppe": "statsforvalter",
+   "merknad": "Barns og foreldres klage til statsforvalteren på institusjonens tvangsvedtak (barnevernsloven § 10-16 andre ledd) er ikke tatt med; den hører til institusjonens tjeneste, ikke tilsynet. Klage på pålegg til asylmottak er utelatt fordi jeg ikke fant klageregelen.",
+   "hendelser": [
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Føre tilsyn med institusjonen",
+     "beskrivelse": "Statsforvalteren fører tilsyn, også stedlig tilsyn minst to ganger i året, med barnevernsinstitusjoner, sentre for foreldre og barn, omsorgssentre og omsorgen for enslige mindreårige i asylmottak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§17-3/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2022-12-16-2272",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "lov-2008-05-15-35",
+       "eid": "§95/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 17-3 andre ledd; tilsynsforskriften § 5 første ledd; utlendingsloven § 95 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tilsynet er selve tjenesten, og pliktene til tilsyn og stedlig tilsyn står i disse bestemmelsene."
+    },
+    {
+     "nokkel": "melde-protokoll",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Sende protokoll om tvang og inngrep",
+     "beskrivelse": "Institusjonen sender protokoll over avgjørelser om inngrep i barnets rettigheter til statsforvalteren, som kontrollerer protokollene som del av tilsynet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§10-16/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2022-12-16-2272",
+       "eid": "§3/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 10-16 første ledd; tilsynsforskriften § 3 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven pålegger institusjonen å sende protokollen til statsforvalteren, og tilsynsforskriften knytter kontrollen av den til tilsynet."
+    },
+    {
+     "nokkel": "melde-politikontakt",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Informere om at barn har hatt kontakt med politiet",
+     "beskrivelse": "Institusjonen informerer statsforvalteren når et barn i institusjonen har hatt kontakt med politiet, som grunnlag for tilsynet.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Ni statsforvaltere har skjemaet «Barnevern, informere om at barn i institusjon har hatt kontakt med politiet»; jeg fant ingen egen hjemmel i korpuset."
+    }
+   ]
+  },
+  {
+   "id": "sf:lovlighetskontroll",
+   "gruppe": "statsforvalter",
+   "merknad": "Ingen klagehendelse: avgjørelsen i lovlighetskontroll er ikke et enkeltvedtak, og kommuneloven kapittel 27 har ingen klageregel. Delegeringen til statsforvalteren (forskrift 2019 nr. 1096 kap. IX) er ikke i korpuset.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Kreve lovlighetskontroll",
+     "beskrivelse": "Tre eller flere medlemmer av kommunestyret krever innen tre uker at et vedtak blir lovlighetskontrollert. Kravet settes fram for organet som traff vedtaket; opprettholder det vedtaket, går saken til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-22-83",
+       "eid": "§27-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "kommuneloven § 27-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kravet fra kommunestyremedlemmene er det som setter i gang tjenesten, og fristen og framgangsmåten står i § 27-1 første ledd."
+    },
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Lovlighetskontroll av eget tiltak",
+     "beskrivelse": "Statsforvalteren kontrollerer av eget tiltak om et kommunalt vedtak er lovlig når særlige grunner tilsier det.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-22-83",
+       "eid": "§27-1/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "kommuneloven § 27-1 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kontroll på eget initiativ er en egen vei inn i tjenesten med egen hjemmel."
+    }
+   ]
+  },
+  {
+   "id": "sf:kommunal-garanti",
+   "gruppe": "statsforvalter",
+   "merknad": "Klage er utelatt: jeg fant ingen klageregel i kommuneloven for godkjenning av garantier, og det er usikkert om kommunen har klagerett etter forvaltningsloven på en slik godkjenning. Delegeringen (forskrift 2019 nr. 1096 kap. VII) er ikke i korpuset.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om godkjenning av kommunal garanti",
+     "beskrivelse": "Kommunen sender vedtaket om å stille kausjon eller annen økonomisk garanti til statsforvalteren for godkjenning. Garantien er ikke gyldig før den er godkjent.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-22-83",
+       "eid": "§14-19/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "kommuneloven § 14-19 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Garantivedtaket er bare gyldig når det er godkjent, og ni statsforvaltere har skjemaet «Kommunal garanti»."
+    }
+   ]
+  },
+  {
+   "id": "sf:grensejustering",
+   "gruppe": "statsforvalter",
+   "merknad": "Klage på selve vedtaket om grensejustering er ikke tatt med; jeg fant ingen klageregel for det i inndelingslova.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om utredning av grensejustering",
+     "beskrivelse": "Innbyggere, grunneiere, næringsdrivende eller kommunestyret søker skriftlig og grunngitt om at det skal settes i gang utredning om justering av kommunegrensen. Søknaden sendes statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2001-06-15-70",
+       "eid": "§8/ledd-1"
+      },
+      {
+       "kilde": "lov-2001-06-15-70",
+       "eid": "§8/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "inndelingslova § 8 første og fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Inndelingslova gir initiativrett og regler om søknaden; statsforvalteren avgjør mindre saker om kommunegrenser etter delegering (forskrift 2017 nr. 313 nr. 2 og 4)."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avgjørelse om ikke å utrede",
+     "beskrivelse": "Den som har søkt, kan klage på avgjørelsen om ikke å sette i gang utredning, etter reglene i forvaltningsloven kapittel VI.",
+     "hjemler": [
+      {
+       "kilde": "lov-2001-06-15-70",
+       "eid": "§9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "inndelingslova § 9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avgjørelsen er ikke enkeltvedtak, men § 9 første ledd gir likevel klagerett etter forvaltningsloven kapittel VI."
+    }
+   ]
+  },
+  {
+   "id": "sf:forurensning-tillatelse",
+   "gruppe": "statsforvalter",
+   "merknad": "Skjemaene for planlagt og akutt utslipp av avløpsvann og for årlig avløpsrapportering er ikke tatt med som egne hendelser; jeg fant ikke en entydig hjemmel for dem som statsforvalteren forvalter (forurensningsforskriften § 14-9 tredje ledd gjelder bare overvåkingsdata).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til forurensende virksomhet",
+     "beskrivelse": "Virksomheten søker statsforvalteren om tillatelse til forurensende virksomhet, for eksempel industri, utslipp av avløpsvann, mudring, dumping og utfylling. Statsforvalteren gir tillatelse med vilkår eller avslår.",
+     "hjemler": [
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§14-4/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§22-7/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forurensningsloven § 11 første ledd; forurensningsforskriften § 14-4 første ledd og § 22-7 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tillatelse gis etter søknad (fl. § 11), og forskriften har egne søknadsregler for avløp og for mudring og dumping; mange skjema er søknadsskjema."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere etter mudring, dumping eller utfylling",
+     "beskrivelse": "Den som har fått tillatelse, sender rapport til statsforvalteren innen seks uker etter at mudringen, dumpingen eller plasseringen av materiale er avsluttet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§22-9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forurensningsforskriften § 22-9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger rapport til myndigheten som ga tillatelsen, og flere statsforvaltere har rapporteringsskjema for mudring, dumping og utfylling."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tillatelse",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens vedtak. Miljødirektoratet er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§85/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§41-5/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forurensningsloven § 85 andre ledd; forurensningsforskriften § 41-5 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Særloven og forskriften har egen klageregel som gjør Miljødirektoratet til klageinstans for statsforvalterens vedtak."
+    }
+   ]
+  },
+  {
+   "id": "sf:avfallsanlegg",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til avfallsanlegg",
+     "beskrivelse": "Virksomheten søker statsforvalteren om tillatelse til å drive opplagsplass, mottak, mellomlagring, deponi eller behandlingsanlegg for avfall, også for kasserte kjøretøy.",
+     "hjemler": [
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§29/ledd-1"
+      },
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-930",
+       "eid": "§4-7/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-930",
+       "eid": "§9-7/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-930",
+       "eid": "§11-16/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forurensningsloven § 29 første ledd og § 11 første ledd; avfallsforskriften § 4-7 første ledd, § 9-7 første ledd og § 11-16 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avfallsanlegg krever tillatelse etter søknad, og forskriften legger tillatelser til mottak, mellomlagring og deponi til statsforvalteren."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Levere årsrapport for avfallsanlegget",
+     "beskrivelse": "Anlegget rapporterer årlig til statsforvalteren om typer og mengder avfall og om overvåkingen, etter forskriften for deponier og ellers etter vilkår i tillatelsen.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-06-01-930",
+       "eid": "§9-13/ledd-1"
+      },
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "avfallsforskriften § 9-13 første ledd; forurensningsloven § 16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Mange årsrapportskjema (ordinært avfall, kasserte kjøretøy, asfalt og betong) viser hendelsen; plikten følger av § 9-13 for deponier og av vilkår fastsatt etter fl. § 16 for andre anlegg."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tillatelse",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens vedtak. Miljødirektoratet er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§85/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-930",
+       "eid": "§19-5/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forurensningsloven § 85 andre ledd; avfallsforskriften § 19-5 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Særloven og avfallsforskriften har egen klageregel med Miljødirektoratet som klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "sf:melding-bransje",
+   "gruppe": "statsforvalter",
+   "merknad": "Ingen klagehendelse: meldingen gir ikke et vedtak. Avslag på registrering av forbrenningsanlegg (§ 27-4 tredje ledd) kan være et enkeltvedtak, men det er ikke tatt med.",
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde oppstart eller endring av virksomhet",
+     "beskrivelse": "Den ansvarlige sender melding til statsforvalteren i god tid før virksomheten starter opp, endres eller utvides (for betongproduksjon også før nedlegging). Forbrenningsanlegg kan ikke starte før de har fått melding om at de er registrert.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§24-11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§26-8/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§27-4/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§28-7/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§29-11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§30-11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-06-01-931",
+       "eid": "§33-16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forurensningsforskriften § 24-11, § 26-8, § 27-4 andre ledd, § 28-7, § 29-11, § 30-11 og § 33-16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Hvert bransjekapittel har egen meldeplikt til statsforvalteren, og det er mange meldeskjema for hvert kapittel."
+    }
+   ]
+  },
+  {
+   "id": "sf:tilsyn-forurensning",
+   "gruppe": "statsforvalter",
+   "merknad": "Tips-hendelsen bygger på ett skjema i to målformer; den er med fordi tjenesten er definert som «tips, klage og tilsyn».",
+   "hendelser": [
+    {
+     "nokkel": "melde-tips",
+     "type": "melde",
+     "utfort_av": "tredjepart",
+     "tittel": "Melde fra om forurensning",
+     "beskrivelse": "Innbyggere og andre sender tips, bekymringsmelding eller klage om forurensning til statsforvalteren, som vurderer om det skal føres tilsyn.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Statsforvalteren har eget skjema for tips, bekymringsmelding eller klage om forurensning (bokmål og nynorsk); det finnes ingen egen meldeplikt."
+    },
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Føre tilsyn med forurensende virksomhet",
+     "beskrivelse": "Statsforvalteren fører tilsyn med forurensende virksomhet, med rett til adgang og inspeksjon, og kan gi pålegg om tiltak.",
+     "hjemler": [
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§48/ledd-1"
+      },
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§50/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forurensningsloven § 48 første ledd og § 50 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tilsynsplikten og adgangen til inspeksjon står i §§ 48 og 50."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på pålegg",
+     "beskrivelse": "Virksomheten kan klage på vedtak om pålegg, for eksempel etter forurensningsloven § 7 fjerde ledd. Miljødirektoratet er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-1981-03-13-6",
+       "eid": "§85/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forurensningsloven § 85 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Pålegg er enkeltvedtak, og særloven gjør Miljødirektoratet til klageinstans for statsforvalterens vedtak."
+    }
+   ]
+  },
+  {
+   "id": "sf:vassdrag-tiltak",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til fysiske tiltak i vassdrag",
+     "beskrivelse": "Tiltakshaveren søker statsforvalteren om tillatelse til fysiske tiltak på strekninger med anadrom laksefisk eller kreps. Statsforvalteren kan sette vilkår.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-11-15-1468",
+       "eid": "§1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-11-15-1468",
+       "eid": "§1/ledd-3"
+      },
+      {
+       "kilde": "forskrift-2004-11-15-1468",
+       "eid": "§2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om fysiske tiltak i vassdrag § 1 første og tredje ledd og § 2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tiltakene er forbudt uten tillatelse, statsforvalteren har ansvaret på disse strekningene, og fire skjema er søknadsskjema."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tiltak i vassdrag",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har ingen egen klageregel, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:kantvegetasjon",
+   "gruppe": "statsforvalter",
+   "merknad": "Delegeringen til statsforvalteren (forskrift 2025 nr. 1739) er ikke i korpuset, og jeg har ikke kunnet kontrollere hvilket organ som er klageinstans.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fritak fra kravet om kantvegetasjon",
+     "beskrivelse": "Grunneieren eller tiltakshaveren søker statsforvalteren om fritak fra kravet om å opprettholde et naturlig vegetasjonsbelte langs vassdraget.",
+     "hjemler": [
+      {
+       "kilde": "lov-2000-11-24-82",
+       "eid": "§11/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "vannressursloven § 11 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Fritak gis bare i særlige tilfeller etter § 11 tredje ledd, og fire statsforvaltere har søknadsskjema."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fritak",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vannressursloven § 64 tredje ledd gjelder bare kommunens vedtak, så forvaltningsloven § 28 første ledd gjelder for statsforvalterens vedtak."
+    }
+   ]
+  },
+  {
+   "id": "sf:verneomrade",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om dispensasjon eller tillatelse i verneområde",
+     "beskrivelse": "Tiltakshaveren søker forvaltningsmyndigheten om dispensasjon fra verneforskriften eller om særskilt tillatelse etter forskriften, for eksempel til motorferdsel.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-06-19-100",
+       "eid": "§48/ledd-1"
+      },
+      {
+       "kilde": "lov-2009-06-19-100",
+       "eid": "§48/ledd-4"
+      },
+      {
+       "kilde": "lov-2009-06-19-100",
+       "eid": "§34/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "naturmangfoldloven § 48 første og fjerde ledd og § 34 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 48 gir dispensasjonsadgangen og krav til søknaden, og § 34 fjerde ledd gir særskilt tillatelse etter verneforskriften; ni skjema gjelder motorferdsel i verneområde."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om dispensasjon",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på vedtaket. Miljødirektoratet er nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Naturmangfoldloven § 62 tredje ledd gjelder kommunens vedtak; for statsforvalterens vedtak gjelder forvaltningsloven § 28 første ledd."
+    }
+   ]
+  },
+  {
+   "id": "sf:utenlandske-treslag",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til utsetting av utenlandske treslag",
+     "beskrivelse": "Skogeieren søker på fastsatt skjema senest to måneder før utsettingen. Statsforvalteren avgjør søknaden etter delegering fra Miljødirektoratet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2012-05-25-460",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2012-05-25-460",
+       "eid": "§5/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2012-06-26-1493",
+       "eid": "ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om utsetting av utenlandske treslag § 5; delegeringsvedtak 26.06.2012 nr. 1493",
+     "grunnlag": "lov",
+     "begrunnelse": "Utsetting krever tillatelse etter søknad på skjema, og søknadsbehandlingen er delegert til statsforvalteren."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om utsetting",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på vedtaket til nærmeste overordnede myndighet, Miljødirektoratet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2012-05-25-460",
+       "eid": "§12/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2012-06-26-1493",
+       "eid": "ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om utsetting av utenlandske treslag § 12; delegeringsvedtak 2012 nr. 1493 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel, og delegeringsvedtaket gjør direktoratet (nå Miljødirektoratet) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "sf:laksefiske",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til fiske etter rømt oppdrettsfisk",
+     "beskrivelse": "Fiskere eller fiskerettshavere søker statsforvalteren om tillatelse til fiske til andre tider og med andre redskaper i områder med mye rømt oppdrettsfisk.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2021-03-15-797",
+       "eid": "§6/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2021-03-15-798",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om fiske etter anadrome laksefisk i sjøen § 6 første ledd; forskrift om fiske etter anadrome laksefisk i vassdrag § 5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tillatelsen gis ved enkeltvedtak etter disse bestemmelsene; uttak av eget tiltak (andre ledd) er ikke en del av tjenesten."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fiske",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens enkeltvedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriftene har ingen egen klageregel, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:rovvilt-erstatning",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om erstatning for husdyr eller tamrein tatt av rovvilt",
+     "beskrivelse": "Dyreeieren (innen 1. november) eller lederen av siidaandelen (innen 31. mai) søker elektronisk om erstatning. Statsforvalteren behandler søknaden og utbetaler erstatningen.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2014-05-30-677",
+       "eid": "§3/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2014-05-30-677",
+       "eid": "§15/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2001-05-04-468",
+       "eid": "§3/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2001-05-04-468",
+       "eid": "§13/punkt-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om erstatning når husdyr blir drept eller skadet av rovvilt §§ 3 og 15; forskrift om erstatning for tamrein §§ 3 og 13",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten til erstatning gjelder etter søknad, og forskriftene fastsetter søknadsvei og frist."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om erstatning",
+     "beskrivelse": "Søkeren kan klage på statsforvalterens vedtak. Miljødirektoratet er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2014-05-30-677",
+       "eid": "§16/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2001-05-04-468",
+       "eid": "§14/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "husdyrerstatningsforskriften § 16; tamreinerstatningsforskriften § 14",
+     "grunnlag": "lov",
+     "begrunnelse": "Begge forskriftene har egen klageregel med Miljødirektoratet som klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "sf:rovvilt-ftt",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til forebyggende eller konfliktdempende tiltak",
+     "beskrivelse": "Søkeren søker i Miljødirektoratets elektroniske søknadssenter innen 1. februar. Statsforvalteren avgjør søknader om tiltak etter §§ 5–7.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-12-12-3074",
+       "eid": "§10/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-12-12-3074",
+       "eid": "§10/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til forebyggende tiltak mot rovviltskader og konfliktdempende tiltak § 10 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften fastsetter søknadsvei, frist og at statsforvalteren behandler søknadene."
+    },
+    {
+     "nokkel": "soke-akutt",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til akutte tiltak",
+     "beskrivelse": "I en konkret skadesituasjon søker dyreeieren om tilskudd til akutte tapsreduserende tiltak, etter avtale med statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-12-12-3074",
+       "eid": "§10/ledd-4"
+      },
+      {
+       "kilde": "forskrift-2024-12-12-3074",
+       "eid": "§4/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "samme forskrift § 10 fjerde ledd og § 4 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Akutte tiltak har egen søknadsregel utenfor den ordinære fristen og eget skjema hos statsforvalterne."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruk av tilskuddet",
+     "beskrivelse": "Mottakeren rapporterer i søknadssenteret på bruken av tilskuddet innen fristen i vedtaket.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-12-12-3074",
+       "eid": "§16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "samme forskrift § 16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger rapportering, og manglende rapport kan føre til tilbakebetaling (§ 18 tredje ledd)."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på statsforvalterens vedtak. Miljødirektoratet er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-12-12-3074",
+       "eid": "§13/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "samme forskrift § 13 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel."
+    }
+   ]
+  },
+  {
+   "id": "sf:skadefelling",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om skadefelling av rovvilt",
+     "beskrivelse": "Husdyreieren eller reindriften søker statsforvalteren om felling for å forhindre framtidig skade, innenfor kvoten for betinget skadefelling eller for kongeørn. Statsforvalteren kan også vedta felling av eget tiltak.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-03-18-242",
+       "eid": "§9/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2005-03-18-242",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "rovviltforskriften § 9 første ledd og § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9 sier uttrykkelig at statsforvalteren kan vedta felling etter søknad, og § 12 gjelder kongeørn."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skadefelling",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens vedtak etter reglene i forvaltningsloven, til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-03-18-242",
+       "eid": "§18/ledd-4"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "rovviltforskriften § 18 fjerde ledd, jf. forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Rovviltforskriften § 18 fjerde ledd viser til forvaltningsloven for andre vedtak enn kvotevedtak."
+    }
+   ]
+  },
+  {
+   "id": "sf:tilskudd-natur",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til natur- eller vannmiljøtiltak",
+     "beskrivelse": "Søkeren søker i Miljødirektoratets elektroniske søknadssenter innen fristen som er kunngjort. Statsforvalteren eller Miljødirektoratet tildeler tilskudd.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-10-04-2408",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-10-04-2409",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til tiltak for å ivareta natur § 5; forskrift om tilskudd til vannmiljøtiltak, kalking og anadrom laksefisk § 7",
+     "grunnlag": "lov",
+     "begrunnelse": "Begge forskriftene har egen søknadsregel, og statsforvalterne har søknadsskjema for begge ordningene."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruk av tilskuddet",
+     "beskrivelse": "Mottakeren rapporterer faglig på bruken av tilskuddet i søknadssenteret innen fristen i tilskuddsvedtaket.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-10-04-2408",
+       "eid": "§10/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-10-04-2409",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "naturtilskuddsforskriften § 10; vannmiljøtilskuddsforskriften § 12",
+     "grunnlag": "lov",
+     "begrunnelse": "Begge forskriftene pålegger alle mottakere å rapportere."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på statsforvalterens vedtak til nærmeste overordnede organ, Miljødirektoratet.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildelingen er enkeltvedtak, og forskriftene har ingen egen klageregel."
+    }
+   ]
+  },
+  {
+   "id": "sf:produksjonssvikt",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde-skade",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde skade til kommunen",
+     "beskrivelse": "Foretaket melder uten ugrunnet opphold til kommunen at skade har oppstått eller kan oppstå.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2012-01-17-56",
+       "eid": "§2/ledd-1/punkt-4"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd ved produksjonssvikt i plante- og honningproduksjon § 2 første ledd bokstav d",
+     "grunnlag": "lov",
+     "begrunnelse": "Meldingen er et vilkår for tilskudd og et eget steg før søknaden."
+    },
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd ved produksjonssvikt",
+     "beskrivelse": "Foretaket sender søknad til kommunen innen fristen og på skjema fastsatt av Landbruksdirektoratet. Kommunen uttaler seg, og statsforvalteren fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2012-01-17-56",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2012-01-17-56",
+       "eid": "§11/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "samme forskrift § 5 første ledd og § 11 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften fastsetter søknadsveien og at statsforvalteren avgjør."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Foretaket kan klage på statsforvalterens vedtak til Landbruksdirektoratet. Klagen sendes kommunen, som uttaler seg og sender den videre.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2012-01-17-56",
+       "eid": "§11/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "samme forskrift § 11 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel."
+    }
+   ]
+  },
+  {
+   "id": "sf:skogfond",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd av rentemidler fra skogfondet",
+     "beskrivelse": "Organisasjoner, institusjoner og skogeiere søker statsforvalteren om tilskudd av fylkets rentemidler til skogfaglig informasjon, konkrete tiltak eller felleskostnader ved områdetakster.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2006-07-03-881",
+       "eid": "§14/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om skogfond o.a. § 14 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften angir hva rentemidlene kan gis som tilskudd til, og statsforvalterne har søknadsskjema."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på statsforvalterens vedtak til departementet eller den departementet har gitt myndighet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-05-27-31",
+       "eid": "§21/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "skogbrukslova § 21 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Skogbrukslova har egen klageregel for vedtak statsforvalteren treffer i første instans."
+    }
+   ]
+  },
+  {
+   "id": "sf:siidaandel",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om godkjenning av ny siidaandel",
+     "beskrivelse": "Melding om etablering eller overflytting av en siidaandel sendes statsforvalteren for godkjenning. Statsforvalteren kontrollerer vilkårene og kan nekte godkjenning.",
+     "hjemler": [
+      {
+       "kilde": "lov-2007-06-15-40",
+       "eid": "§11/ledd-5"
+      },
+      {
+       "kilde": "lov-2007-06-15-40",
+       "eid": "§11/ledd-6"
+      }
+     ],
+     "hjemmel_tekst": "reindriftsloven § 11 femte og sjette ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Etableringen krever godkjenning, så meldingen er i realiteten en søknad om vedtak."
+    },
+    {
+     "nokkel": "melde-overforing",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde overføring av lederansvaret",
+     "beskrivelse": "Den avtroppende lederen melder til statsforvalteren at lederansvaret for siidaandelen er overført.",
+     "hjemler": [
+      {
+       "kilde": "lov-2007-06-15-40",
+       "eid": "§15/ledd-6"
+      }
+     ],
+     "hjemmel_tekst": "reindriftsloven § 15 sjette ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven pålegger melding, og tre statsforvaltere har skjemaet «Reindrift, overføring av siidaandel»."
+    },
+    {
+     "nokkel": "avslutte",
+     "type": "avslutte",
+     "utfort_av": "soker",
+     "tittel": "Melde avvikling av siidaandel",
+     "beskrivelse": "Avvikling av en siidaandel eller en sideordnet rekrutteringsandel meldes til statsforvalteren. Statsforvalteren treffer selv beslutning om avvikling når reintallet har vært under 50 i fem år.",
+     "hjemler": [
+      {
+       "kilde": "lov-2007-06-15-40",
+       "eid": "§16/ledd-3"
+      },
+      {
+       "kilde": "lov-2007-06-15-40",
+       "eid": "§16/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "reindriftsloven § 16 tredje og fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avviklingen avslutter driftsenheten og har egen meldeplikt i § 16."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om siidaandel",
+     "beskrivelse": "Lederen av siidaandelen kan klage på statsforvalterens vedtak, for eksempel nektet godkjenning eller vedtak om avvikling, til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Reindriftsloven har ingen egen klageregel for disse vedtakene, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:reindriftsmelding",
+   "gruppe": "statsforvalter",
+   "merknad": "Typen kunne også vært melde (loven kaller det melding), men plikten er årlig og periodisk. Sanksjoner ved manglende melding (forskriften § 5) er ikke tatt med som egen hendelse.",
+   "hendelser": [
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Levere årlig melding om reindrift",
+     "beskrivelse": "Lederen av siidaandelen gir hvert år innen 31. mai melding til statsforvalteren om reintall, eiere og siidatilknytning for siste reindriftsår.",
+     "hjemler": [
+      {
+       "kilde": "lov-2007-06-15-40",
+       "eid": "§18/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2023-12-19-2180",
+       "eid": "§2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "reindriftsloven § 18 første ledd; forskrift om melding om reindrift § 2",
+     "grunnlag": "lov",
+     "begrunnelse": "Meldingen er en årlig, lovpålagt innrapportering, derfor typen rapportere."
+    }
+   ]
+  },
+  {
+   "id": "sf:ekteskap-slekt",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om samtykke til ekteskap mellom nære slektninger",
+     "beskrivelse": "Søskenbarn eller adoptivslektninger søker statsforvalteren om samtykke til å gifte seg. Samtykke kan gis når sterke grunner taler for det.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§3/ledd-1"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§3/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 3 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven gir statsforvalteren myndighet til å samtykke i ekteskap som ellers er forbudt."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avslag",
+     "beskrivelse": "Partene kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Ekteskapsloven har ingen særlig klageregel for dette vedtaket, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:ekteskap-tidlegare",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om tillatelse til å gifte seg på nytt",
+     "beskrivelse": "En part i et utenlandsk ekteskap som ikke anerkjennes i Norge, ber statsforvalteren om tillatelse til å gifte seg med en annen.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§4/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 4 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tillatelsen gis etter begjæring etter § 4 andre ledd."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avslag",
+     "beskrivelse": "Parten kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Ekteskapsloven har ingen særlig klageregel for dette vedtaket, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:ekteskap-forlovarar",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om samtykke til ekteskap uten forlovere",
+     "beskrivelse": "Brudefolkene søker statsforvalteren om samtykke til å gifte seg uten forlovere eller med én forlover for begge.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§7/ledd-1/punkt-10"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 7 bokstav j",
+     "grunnlag": "lov",
+     "begrunnelse": "Siste punktum i bokstav j gir statsforvalteren myndighet til å samtykke i særlige tilfeller."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avslag",
+     "beskrivelse": "Brudefolkene kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Ekteskapsloven har ingen særlig klageregel for dette vedtaket, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:skogfond-fritak",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fritak fra skogfondsplikten",
+     "beskrivelse": "Skogeieren søker statsforvalteren om fritak fra plikten til å betale inn til skogfond og viser til investeringer i skogen som minst svarer til innbetalingen.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-05-27-31",
+       "eid": "§14/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "skogbrukslova § 14 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven gir statsforvalteren myndighet til å frita når vilkårene er oppfylt."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fritak",
+     "beskrivelse": "Skogeieren kan klage på statsforvalterens vedtak til departementet eller den departementet har gitt myndighet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-05-27-31",
+       "eid": "§21/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "skogbrukslova § 21 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Skogbrukslova har egen klageregel for statsforvalterens førsteinstansvedtak."
+    }
+   ]
+  },
+  {
+   "id": "sf:foreldreavtale-tvangskraft",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om tvangskraft for foreldreavtale",
+     "beskrivelse": "Begge foreldrene ber statsforvalteren der barnet bor om at en skriftlig avtale om foreldreansvar, bosted og samvær skal kunne tvangsfullbyrdes. Gyldig meklingsattest må legges fram.",
+     "hjemler": [
+      {
+       "kilde": "lov-1981-04-08-7",
+       "eid": "§55/ledd-1"
+      },
+      {
+       "kilde": "lov-1981-04-08-7",
+       "eid": "§55/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "barnelova § 55 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket treffes når begge foreldrene ber om det, og meklingsattest er vilkår for å bringe saken inn."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avslag",
+     "beskrivelse": "Foreldrene kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Barnelova har ingen særlig klageregel for vedtak etter § 55, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:fritak-framandsprak",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fritak fra vurdering med karakter i fremmedspråk",
+     "beskrivelse": "Eleven eller den tidligere eleven søker om fritak. Statsforvalteren avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-22/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-22/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-22 første og tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften gir rett til fritak og legger avgjørelsen av søknaden til statsforvalteren."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fritak",
+     "beskrivelse": "Eleven kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Jeg fant ingen særlig klageregel i opplæringsforskrifta kapittel 9 for dette vedtaket, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:eksamen-utland",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om å ta skriftlig eksamen i utlandet",
+     "beskrivelse": "Eleven eller privatisten søker Statsforvalteren i Agder om å avlegge skriftlig eksamen i utlandet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-35/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-35 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften gir søknadsadgangen og legger avgjørelsen til Statsforvalteren i Agder."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avslag",
+     "beskrivelse": "Søkeren kan klage på vedtaket til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Jeg fant ingen særlig klageregel i opplæringsforskrifta for dette vedtaket, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:ugyldig-ekteskap-godkjenning",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om godkjenning av ugyldig ekteskap",
+     "beskrivelse": "En av partene ber statsforvalteren om at et ekteskap som ikke er gyldig inngått, godkjennes som gyldig. Godkjenning kan gis også når én eller begge er døde.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§16/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 16 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Godkjenning gis etter begjæring fra en av partene."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avslag",
+     "beskrivelse": "Parten kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Ekteskapsloven har ingen særlig klageregel for dette vedtaket, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:utsetting-fisk",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til utsetting av fisk",
+     "beskrivelse": "Fiskerettshaveren eller kultiveringsanlegget søker om tillatelse til å sette ut anadrom laksefisk eller andre ferskvannsorganismer for kultiveringsformål.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-1993-11-11-1020",
+       "eid": "§2/ledd-1"
+      },
+      {
+       "kilde": "forskrift-1993-11-11-1020",
+       "eid": "§2/ledd-3"
+      },
+      {
+       "kilde": "lov-1992-05-15-47",
+       "eid": "§10/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om utsetting av fisk og andre ferskvannsorganismer § 2 første og tredje ledd; lakse- og innlandsfiskloven § 10 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Utsetting er forbudt uten tillatelse, og statsforvalteren kan gi tillatelse ved enkeltvedtak etter søknad."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om utsetting",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften og lakse- og innlandsfiskloven har ingen klageregel for disse vedtakene, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:innlandsfisk-loyve",
+   "gruppe": "statsforvalter",
+   "merknad": "Tillatelse etter § 3 andre ledd kan også gis generelt for et område uten søknad; hendelsen gjelder der den gis etter søknad.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til fiske eller uttak av fisk",
+     "beskrivelse": "Fiskere, fiskerettshavere eller forskningsinstitusjoner søker statsforvalteren om tillatelse til fiske etter gjørs, asp, flire eller edelkreps, eller om uttak av fisk til vitenskapelige formål.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2009-06-26-851",
+       "eid": "§3/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2009-06-26-851",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "innlandsfiskeforskriften § 3 andre ledd og § 5",
+     "grunnlag": "lov",
+     "begrunnelse": "Bestemmelsene gir statsforvalteren myndighet til å tillate fisket og uttaket."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har ingen egen klageregel, så forvaltningsloven § 28 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "sf:digital-gravferdsmelding",
+   "gruppe": "statsforvalter",
+   "merknad": "Klage er utelatt: det er uklart om avslag på tilknytning er et enkeltvedtak, og gravplassloven § 24 gjelder bare vedtak fra gravplassmyndigheten eller kommunen.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilknytning til Digital gravferdsmelding",
+     "beskrivelse": "Gravplassmyndigheten, krematoriet eller gravferdsbyrået inngår avtale med statsforvalteren om tilknytning, på vilkårene statsforvalteren har fastsatt.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-05-940",
+       "eid": "§4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om Digital gravferdsmelding § 4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften gir statsforvalteren myndighet til å sette vilkår for tilknytning, og to skjema gjelder avtale om tilknytning."
+    }
+   ]
+  },
+  {
+   "id": "sf-t:tilskudd-kommune",
+   "gruppe": "statsforvalter",
+   "merknad": "Tilleggstype uten egen hjemmel i kortet. Klage er utelatt fordi ordningene er ulike og det er tvil om alle tildelingene er enkeltvedtak (skjønnsmidler).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om statlig tilskudd",
+     "beskrivelse": "Kommunen eller prosjektet søker statsforvalteren om tilskudd, for eksempel prosjektskjønn, stimuleringsmidler i barnevernet eller kompetanse- og tjenesteutviklingstilskudd.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Mange statsforvaltere har søknadsskjema (blant annet «Prosjektskjønn» hos ni)."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruk av tilskuddet",
+     "beskrivelse": "Mottakeren rapporterer til statsforvalteren på bruken av tilskuddet.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Flere statsforvaltere har egne rapporteringsskjema for stimuleringsmidler og kompetanse- og tjenesteutviklingstilskudd."
+    }
+   ]
+  }
+ ]
+}

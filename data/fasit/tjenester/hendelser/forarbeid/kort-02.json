@@ -1,0 +1,4585 @@
+{
+ "batch": 2,
+ "kort": [
+  {
+   "id": "ho-parorende-veiledning",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplæring og veiledning til pårørende",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Støtte pårørende med tyngende omsorgsarbeid.",
+   "resultat": "Opplæring og veiledning.",
+   "malgruppe": [
+    "Personer med særlig tyngende omsorgsarbeid"
+   ],
+   "hjemmel_tekst": "hol § 3-6 første ledd nr. 1",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-6/ledd-1",
+     "tekst": "Til personer med særlig tyngende omsorgsarbeid skal kommunen tilby nødvendig pårørendestøtte blant annet i form av: opplæring og veiledning avlastningstiltak omsorgsstønad"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 5,
+    "titler": [
+     {
+      "tittel": "Påmeldingsskjema til pårørandeskule for pårørande til personar med demens hausten 2025",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til Pårørendeskolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til pårørandeskule demens 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til pårørandekurs (sept./okt. 2026)",
+      "antall": 1
+     },
+     {
+      "tittel": "Pårørendeskolen",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-langtid",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi plass når dette er det eneste forsvarlige tilbudet.",
+   "resultat": "Vedtak om langtidsopphold.",
+   "malgruppe": [
+    "Personer med behov for heldøgns tjenester"
+   ],
+   "hjemmel_tekst": "hol § 3-2a; pbrl § 2-1e; forskrift om egenandel § 3",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2a",
+     "tekst": "Kommunens ansvar for tilbud om opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester: Kommunen skal tilby opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester dersom dette etter en helse- og omsorgsfaglig vurdering er det eneste tilbudet som kan sikre pasienten eller brukeren nødvendige og forsvarlige helse- og omsorgstjenester. Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester. Forskriften skal også omfatte pasienter og brukere som vil være best tjent med langtidsopphold, men hvor kommunen vurderer at vedkommende med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold. Forskriften skal videre regulere hvordan kommunen skal følge opp pasienter eller brukere som venter på langtidsopphold. [Kongen gir forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tje"
+    },
+    {
+     "kilde": "lov-1999-07-02-63",
+     "eid": "§2-1e",
+     "tekst": "Rett til opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester: Pasient eller bruker har rett til opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester dersom dette etter en helse- og omsorgsfaglig vurdering er det eneste tilbudet som kan sikre pasienten eller brukeren nødvendige og forsvarlige helse- og omsorgstjenester. Pasient eller bruker som med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester, men som oppfyller kriteriene for tildeling av langtidsopphold etter helse- og omsorgstjenesteloven § 3-2 a andre ledd, har rett til vedtak om dette."
+    },
+    {
+     "kilde": "forskrift-2011-12-16-1349",
+     "eid": "§3",
+     "tekst": "Egenandelens størrelse ved langtidsopphold: Egenandelen må ikke overstige de reelle oppholdsutgifter. Kapitalutgiftene skal ikke tas med i beregningen av oppholdsutgiftene. Kommunen fastsetter oppholdsutgiftene ved den enkelte institusjon. Av inntekter inntil folketrygdens grunnbeløp, fratrukket et fribeløp på kroner 10 950 pr. år, kan det kreves betalt 75 prosent årlig. Av inntekter utover folketrygdens grunnbeløp betales inntil 85 prosent. Betalingen skal begrenses slik at enhver har i behold til eget bruk minst 25 prosent av folketrygdens grunnbeløp i tillegg til fordelen av fribeløpet. Beboer som, uten selv å ønske det, legges på dobbeltrom skal ved beregningen tilstås et fribeløp på kroner 52 950 pr. år. Kommunen kan kreve egenandel av barn som har opphold i institusjon. En forutsetning for kommunens egenandelskrav er at barnet har selvstendig inntekt. Foreldrenes inntekts- og formuesforhold skal holdes utenfor egenandelsbere"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-7/ledd-1",
+     "tekst": "Vedtak om helsehjelp etter § 4A-5 kan påklages til statsforvalteren av pasienten eller pasientens nærmeste pårørende."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan fo"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Søknad om fradrag for boutgifter i egenbetaling for institusjonsplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om heldøgns omsorgsbolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Kartleggingsskjema institusjonsplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Svar på tilbod om bustad/langtidsopphald",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-korttid",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Korttidsopphold i institusjon",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi tidsbegrenset opphold for utredning, behandling eller rehabilitering.",
+   "resultat": "Vedtak om korttidsopphold.",
+   "malgruppe": [
+    "Personer med behov for tidsbegrenset opphold"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 6 bokstav c; forskrift om egenandel § 1",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "kilde": "forskrift-2011-12-16-1349",
+     "eid": "§1",
+     "tekst": "Vilkår og definisjoner: Kommunen kan kreve egenandel for opphold i institusjon som nevnt i helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav c når kommunen helt eller delvis dekker utgiftene til opphold i slik institusjon, eller har stillet garanti for oppholdet. Det kan likevel ikke kreves egenandel for: korttidsopphold som primært ytes for å avlaste pårørende i deres omsorgsoppgaver døgnplasser som kommunen oppretter for å sørge for tilbud om døgnopphold for øyeblikkelig hjelp. I forskriften her menes med korttidsopphold: Tidsavgrenset opphold i institusjon gitt som døgnopphold, dagopphold eller nattopphold. langtidsopphold: Opphold i institusjon på ubestemt tid eller tidsavgrenset opphold når vedkommende har vært på institusjon i minst 60 døgn pr. kalenderår."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-ohd",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Øyeblikkelig hjelp døgnopphold (ØHD)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi akutt døgnopphold i kommunen i stedet for sykehus.",
+   "resultat": "Døgnopphold.",
+   "malgruppe": [
+    "Pasienter med akutt behov"
+   ],
+   "hjemmel_tekst": "hol § 3-5 tredje ledd; forskrift om øyeblikkelig hjelp døgntilbud",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-5/ledd-3",
+     "tekst": "Kommunen skal sørge for tilbud om døgnopphold for helse- og omsorgstjenester til pasienter og brukere med behov for øyeblikkelig hjelp. Plikten gjelder kun for de pasienter og brukere som kommunen har mulighet til å utrede, behandle eller yte omsorg til."
+    }
+   ],
+   "hjemler_uloste": [
+    "«forskrift om øyeblikkelig hjelp døgntilbud»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Dagaktivitetstilbud for hjemmeboende med demens",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi aktivitet og avlastning for hjemmeboende med demens.",
+   "resultat": "Plass i dagaktivitetstilbud.",
+   "malgruppe": [
+    "Hjemmeboende personer med demens"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 7",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 1,
+    "titler": [
+     {
+      "tittel": "Påmelding til Inn på Tunet for personer med demens",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-hjelpemidler",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Korttidsutlån av tekniske hjelpemidler",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi hjelpemidler ved midlertidig behov.",
+   "resultat": "Utlån av hjelpemiddel.",
+   "malgruppe": [
+    "Personer med midlertidig funksjonsnedsettelse"
+   ],
+   "hjemmel_tekst": "hol § 3-1, § 3-2 første ledd nr. 5; forskrift om habilitering, rehabilitering og koordinator § 9",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-1",
+     "tekst": "Kommunens overordnede ansvar for helse- og omsorgstjenester: Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester. Kommunens ansvar omfatter alle pasient- og brukergrupper, herunder personer med somatisk eller psykisk sykdom, skade eller lidelse, rusmiddelproblem, sosiale problemer eller nedsatt funksjonsevne. Kommunens ansvar etter første ledd innebærer plikt til å planlegge, gjennomføre, evaluere og korrigere virksomheten, slik at tjenestenes omfang og innhold er i samsvar med krav fastsatt i lov eller forskrift. Kongen kan i forskrift gi nærmere bestemmelser om pliktens innhold. Kommunens helse- og omsorgstjeneste omfatter offentlig organiserte helse- og omsorgstjenester som ikke hører under stat eller fylkeskommune. Tjenester som nevnt i første ledd, kan ytes av kommunen selv eller ved at kommunen inngår avtale med andre offentlige eller private tjenesteytere. Avtalene kan ikke overdras"
+    },
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "kilde": "forskrift-2011-12-16-1256",
+     "eid": "§9",
+     "tekst": "Hjelpemidler og ergonomiske tiltak: Kommunen skal sørge for formidling av nødvendige hjelpemidler og for å tilrettelegge miljøet rundt den enkelte pasient og bruker. Kommunen skal vurdere hjelpemidler som ett av flere alternative tiltak på grunnlag av den enkeltes samlede behov. Om nødvendig skal kommunen be om bistand fra Arbeids- og velferdsetaten eller fra andre relevante instanser."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 3,
+    "titler": [
+     {
+      "tittel": "Kontakt Hjelpemiddelteamet",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvising til ergoterapi, hjelpemiddel, innsatsteam",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om hjelpemidler og tilrettelegging for voksne",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-rehab",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Habilitering og rehabilitering",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi hjelp til å gjenvinne eller utvikle funksjonsevne.",
+   "resultat": "Rehabiliteringstilbud (også i hjemmet).",
+   "malgruppe": [
+    "Personer med nedsatt funksjonsevne"
+   ],
+   "hjemmel_tekst": "hol § 3-1, § 3-2 første ledd nr. 5, § 3-2 andre ledd; forskrift om habilitering, rehabilitering og koordinator",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-1",
+     "tekst": "Kommunens overordnede ansvar for helse- og omsorgstjenester: Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester. Kommunens ansvar omfatter alle pasient- og brukergrupper, herunder personer med somatisk eller psykisk sykdom, skade eller lidelse, rusmiddelproblem, sosiale problemer eller nedsatt funksjonsevne. Kommunens ansvar etter første ledd innebærer plikt til å planlegge, gjennomføre, evaluere og korrigere virksomheten, slik at tjenestenes omfang og innhold er i samsvar med krav fastsatt i lov eller forskrift. Kongen kan i forskrift gi nærmere bestemmelser om pliktens innhold. Kommunens helse- og omsorgstjeneste omfatter offentlig organiserte helse- og omsorgstjenester som ikke hører under stat eller fylkeskommune. Tjenester som nevnt i første ledd, kan ytes av kommunen selv eller ved at kommunen inngår avtale med andre offentlige eller private tjenesteytere. Avtalene kan ikke overdras"
+    },
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-2",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen ha knyttet til seg lege, sykepleier, fysioterapeut, jordmor, helsesykepleier, ergoterapeut og psykolog. Kongen i statsråd kan i forskrift gi nærmere bestemmelser om krav til innhold i tjenestene etter bestemmelsen her, herunder bestemmelser om kompetansekrav for ulike typer tjenester."
+    }
+   ],
+   "hjemler_uloste": [
+    "«forskrift om habilitering, rehabilitering og koordinator»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 78,
+    "titler": [
+     {
+      "tittel": "Tilvising fysio- og ergoterapi",
+      "antall": 2
+     },
+     {
+      "tittel": "Henvendelse til kommunal fysio-/ ergoterapitjeneste (barn 0-18 år)",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunal ergoterapitjeneste for voksne - henvisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til fysio- og ergoterapitjenesten for barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema ergoterapi",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema fysioterapi",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fysioterapi",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunal fysioterapi - kontaktskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilvising til ergo- og fysioterapitenesta",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilvising til ergo- og fysioterapitenesta for barn",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse for psykomotorisk fysioterapi",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til virksomhet fysio- og ergoterapi",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til fysioterapi og ergoterapi for barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Fysioterapi ved Follo barne- og ungdomsskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Fysioterapi og ergoterapi for voksne - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Fysioterapi og ergoterapi for barn og unge - henvisning og samtykke",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om fysioterapi i hjemmet",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til Fysio- og ergoterapitjenester for barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til ergoterapeut",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fysio/ergoterapi",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad til Fysio- og ergoterapitjenesten, avdeling barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontakt Rehabiliteringstjenesten",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til ergoterapi- og fysioterapi til barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til hverdagsrehabilitering, ergoterapi og fysioterapi",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til enhet for ergoterapitjeneste",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Psykiske helse- og rustjenester",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi hjelp ved psykiske plager og rusproblemer.",
+   "resultat": "Samtaler, oppfølging og vedtak om tjenester.",
+   "malgruppe": [
+    "Barn, unge og voksne med psykiske plager eller rusproblemer"
+   ],
+   "hjemmel_tekst": "hol § 3-1, § 3-2 første ledd, § 3-2 andre ledd (psykolog)",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-1",
+     "tekst": "Kommunens overordnede ansvar for helse- og omsorgstjenester: Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester. Kommunens ansvar omfatter alle pasient- og brukergrupper, herunder personer med somatisk eller psykisk sykdom, skade eller lidelse, rusmiddelproblem, sosiale problemer eller nedsatt funksjonsevne. Kommunens ansvar etter første ledd innebærer plikt til å planlegge, gjennomføre, evaluere og korrigere virksomheten, slik at tjenestenes omfang og innhold er i samsvar med krav fastsatt i lov eller forskrift. Kongen kan i forskrift gi nærmere bestemmelser om pliktens innhold. Kommunens helse- og omsorgstjeneste omfatter offentlig organiserte helse- og omsorgstjenester som ikke hører under stat eller fylkeskommune. Tjenester som nevnt i første ledd, kan ytes av kommunen selv eller ved at kommunen inngår avtale med andre offentlige eller private tjenesteytere. Avtalene kan ikke overdras"
+    },
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-2",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen ha knyttet til seg lege, sykepleier, fysioterapeut, jordmor, helsesykepleier, ergoterapeut og psykolog. Kongen i statsråd kan i forskrift gi nærmere bestemmelser om krav til innhold i tjenestene etter bestemmelsen her, herunder bestemmelser om kompetansekrav for ulike typer tjenester."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 55,
+    "titler": [
+     {
+      "tittel": "Rask psykisk helsehjelp",
+      "antall": 4
+     },
+     {
+      "tittel": "Henvendelse til Rask psykisk helsehjelp",
+      "antall": 3
+     },
+     {
+      "tittel": "Kontaktskjema for psykisk helse barn og unge",
+      "antall": 2
+     },
+     {
+      "tittel": "Rask psykisk helsehjelp - kontaktskjema",
+      "antall": 2
+     },
+     {
+      "tittel": "Henvendelse til psykisk helsetjeneste for barn og unge",
+      "antall": 2
+     },
+     {
+      "tittel": "Kontaktskjema for psykisk helseteam for barn og unge",
+      "antall": 2
+     },
+     {
+      "tittel": "Sinnemestringskurs - påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Rus-og psykiatritjeneste - søknadskjema pdf, 216 kB.",
+      "antall": 1
+     },
+     {
+      "tittel": "Forebyggende psykisk helseteam for voksne (FPH)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til psykisk helse",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om helse- og omsorgstjenester - Psykiske helseutfordringer og/eller rusutfordringer for voksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til psykisk helse, barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til henvendelse til psykisk helse barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Rask psykisk helsehjelp - skjema for selvhenvisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Kurs i rask psykisk helsehjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse for kontakt med Psykisk helse og avhengighet",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema - Psykisk helse- og rustjeneste",
+      "antall": 1
+     },
+     {
+      "tittel": "Kartlegging - Psykisk helsehjelp (KF-820-4640)",
+      "antall": 1
+     },
+     {
+      "tittel": "Timebestilling - Rask Psykisk helsehjelp (4022)",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til kurs - Rask Psykisk helsehjelp (4022)",
+      "antall": 1
+     },
+     {
+      "tittel": "Book-In - Rask psykisk helsehjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Psykisk helse og rus - Skjema for selvhenvisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema til enhet Helse barn og unge - Forebyggende psykisk helseteam",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om hjelp - psykisk helseteam barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema - psykisk helseteneste for vaksne",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-ip",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Individuell plan",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Samordne langvarige og koordinerte tjenester.",
+   "resultat": "Individuell plan.",
+   "malgruppe": [
+    "Personer med behov for langvarige, koordinerte tjenester"
+   ],
+   "hjemmel_tekst": "hol § 7-1; pbrl § 2-5; sotjl § 28; forskrift om individuell plan",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§7-1",
+     "tekst": "Individuell plan: Kommunen skal utarbeide en individuell plan for pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her. Kommunen skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for den enkelte. Dersom en pasient eller bruker har behov for tilbud både etter loven her og spesialisthelsetjenesteloven eller psykisk helsevernloven, skal kommunen sørge for at det blir utarbeidet en individuell plan, og at planarbeidet koordineres. Kongen i statsråd kan i forskrift gi nærmere bestemmelser om hvilke pasient- og brukergrupper plikten omfatter etter første ledd, og om innholdet i individuelle planer."
+    },
+    {
+     "kilde": "lov-1999-07-02-63",
+     "eid": "§2-5",
+     "tekst": "Rett til individuell plan: Pasient og bruker som har behov for langvarige og koordinerte helse- og omsorgstjenester, har rett til å få utarbeidet individuell plan i samsvar med bestemmelsene i helse- og omsorgstjenesteloven, spesialisthelsetjenesteloven og lov om etablering og gjennomføring av psykisk helsevern."
+    },
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§28",
+     "tekst": "Rett til individuell plan: Den som har behov for langvarige og koordinerte tjenester, har rett til å få utarbeidet individuell plan. Planen skal utformes i samarbeid med tjenestemottakeren, jf. § 42. Kommunen skal samarbeide med andre tjenesteytere om planen for å bidra til et helhetlig tilbud for den det gjelder. Kongen i statsråd kan i forskrift gi nærmere bestemmelser om hvem rettigheten gjelder for etter første ledd og § 33 første punktum, og om innholdet i individuelle planer."
+    }
+   ],
+   "hjemler_uloste": [
+    "«forskrift om individuell plan»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-7/ledd-1",
+     "tekst": "Vedtak om helsehjelp etter § 4A-5 kan påklages til statsforvalteren av pasienten eller pasientens nærmeste pårørende."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan fo"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak som kommunen har truffet etter denne loven, kan påklages til statsforvalteren."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 43,
+    "titler": [
+     {
+      "tittel": "Søknad om koordinator, barnekoordinator og individuell plan",
+      "antall": 3
+     },
+     {
+      "tittel": "Melding til koordinerande eining",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om koordinator og individuell plan",
+      "antall": 2
+     },
+     {
+      "tittel": "Henvendelse om individuell plan/koordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om barnekoordinator, koordinator og individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuell plan og/eller brukarkoordinator - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om individuell plan/koordinator/barnekoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om Individuell plan/ koordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema for individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuell plan – søknad pdf, 34 kB.",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om koordinator og individuell plan.pdf pdf, 142 kB, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om individuell plan (KF-665-FK)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om koordinator, barnekoordinator og/eller individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om koordinator/barnekordinator/individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Koordinator/Individuell plan - Søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema for barnekoordinator, koordinator og individuelle planer",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykkeerklæring for utarbeidelse av individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Skjema for søknad om individuell plan (.pdf)",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuell plan og koordinator - søknad om",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for individuell plan og/eller koordinator/barnekoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om barnekoordinator/koordinator og individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse og koordinator, barnekoordinator og individuell plan (pdf)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse og koordinator, barnekoordinator og individuell plan - digitalt",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-koordinator",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Koordinator",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi én fast kontaktperson ved behov for langvarige tjenester.",
+   "resultat": "Oppnevnt koordinator.",
+   "malgruppe": [
+    "Personer med behov for langvarige, koordinerte tjenester"
+   ],
+   "hjemmel_tekst": "hol § 7-2",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§7-2",
+     "tekst": "Koordinator: For pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her, skal kommunen tilby koordinator. Koordinatoren skal sørge for nødvendig oppfølging av den enkelte pasient eller bruker, samt sikre samordning av tjenestetilbudet og fremdrift i arbeidet med individuell plan. Kongen i statsråd kan i forskrift gi nærmere bestemmelser om hvilken kompetanse og hvilke oppgaver koordinatoren skal ha."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 33,
+    "titler": [
+     {
+      "tittel": "Søknad om koordinator, barnekoordinator og individuell plan",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om koordinator og individuell plan",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om barnekoordinator, koordinator og individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om koordinator og individuell plan.pdf pdf, 142 kB, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om Individuell plan/ koordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuell plan og/eller brukarkoordinator - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for individuell plan og/eller koordinator/barnekoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Koordinator, barnekoordinator og individuell plan (IP)",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppstart og avslutning av ansvarsgruppe, individuell plan og koordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuell plan og koordinator - søknad om",
+      "antall": 1
+     },
+     {
+      "tittel": "Koordinator - søknad/bytte",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om koordinator / individuell plan, Kvam herad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om individuell plan/ brukerkoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om koordinerte tjenester i helse og omsorg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema for barnekoordinator, koordinator og individuelle planer",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om Barnekoordinator/Koordinator/Individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om Barnekoordinator/Koordinator/Individuell plan v2",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om individuell plan/koordinator/barnekoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Bytte av koordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning om barnekoordinator/ koordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om individuell plan/koordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om barnekoordinator/koordinator og individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om koordinator/individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om koordinator, barnekoordinator og individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse og koordinator, barnekoordinator og individuell plan (pdf)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Barnekoordinator",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne én koordinator for det samlede tjenestetilbudet.",
+   "resultat": "Oppnevnt barnekoordinator.",
+   "malgruppe": [
+    "Familier som har eller venter barn under 18 år med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester"
+   ],
+   "hjemmel_tekst": "hol § 7-2 a",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§7-2a",
+     "tekst": "Barnekoordinator: For familier som har eller venter barn med alvorlig sykdom, skade eller nedsatt funksjonsevne, og som vil ha behov for langvarige og sammensatte eller koordinerte helse- og omsorgstjenester og andre velferdstjenester, skal kommunen oppnevne en barnekoordinator dersom foreldrene eller den som samtykker på vegne av barnet, ønsker dette. Barnekoordinatoren skal sørge for koordinering av det samlede tjenestetilbudet, å ha oversikt over og bidra aktivt til å ivareta kommunens ansvar for nødvendig oppfølging og tilrettelegging for familien og barnet i form av tilbud om eller ytelse av helse- og omsorgstjenester og andre velferdstjenester, at familien og barnet får nødvendig informasjon og helhetlig veiledning om helse- og omsorgstjenestetilbudet, at familien og barnet får nødvendig informasjon og helhetlig veiledning om andre velferdstjenester og relevante pasient- og brukerorganisasjoner, at "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 21,
+    "titler": [
+     {
+      "tittel": "Søknad om koordinator, barnekoordinator og individuell plan",
+      "antall": 3
+     },
+     {
+      "tittel": "Henvendelse om koordinator/barnekordinator/individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Koordinator, barnekoordinator og individuell plan (IP)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse og koordinator, barnekoordinator og individuell plan - digitalt",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse og koordinator, barnekoordinator og individuell plan (pdf)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om barnekoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om koordinator, barnekoordinator og/eller individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema for barnekoordinator, koordinator og individuelle planer",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning om barnekoordinator/ koordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for individuell plan og koordinator, eller barnekoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om barnekoordinator Kvam herad",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om barnekoordinator/koordinator og individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for individuell plan og/eller koordinator/barnekoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om individuell plan/koordinator/barnekoordinator",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om individuell plan/barnekoordinator og koordinerende enhet",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om koordinator, barnekoordinator og individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om barnekoordinator, koordinator og individuell plan",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om Barnekoordinator/Koordinator/Individuell plan v2",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om Barnekoordinator/Koordinator/Individuell plan",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-helsestasjon",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Helsestasjonstjeneste 0–5 år",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Fremme helse og forebygge sykdom hos små barn.",
+   "resultat": "Konsultasjoner, vaksiner og oppfølging.",
+   "malgruppe": [
+    "Barn 0–5 år og foreldre"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 1 bokstav b; forskrift om helsestasjons- og skolehelsetjenesten",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    }
+   ],
+   "hjemler_uloste": [
+    "«forskrift om helsestasjons- og skolehelsetjenesten»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 5,
+    "titler": [
+     {
+      "tittel": "Helseopplysingsskjema - helsestasjonen",
+      "antall": 2
+     },
+     {
+      "tittel": "Kontaktskjema - Oppfølging, råd og veiledning - Frosta helsestasjon",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til COS-P kurs - helsestasjonen",
+      "antall": 1
+     },
+     {
+      "tittel": "Helsestasjon - Helsepplysningar frå heimen (KF-824-FK)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-skolehelse",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Skolehelsetjeneste og helsestasjon for ungdom",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Fremme psykisk og fysisk helse og gode sosiale og miljømessige forhold, forebygge sykdom og skader, utjevne sosiale helseforskjeller og forebygge, avdekke og avverge vold, overgrep og omsorgssvikt hos elever og ungdom (forskrift om helsestasjons- og skolehelsetjenesten § 1).",
+   "resultat": "Lavterskeltilbud i skolen og for ungdom.",
+   "malgruppe": [
+    "Elever og ungdom til 20 år"
+   ],
+   "hjemmel_tekst": "hol § 3-1 første ledd, § 3-2 første ledd nr. 1 bokstav a og b; forskrift om helsestasjons- og skolehelsetjenesten § 3 første ledd nr. 2, § 5, § 6",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-1/ledd-1",
+     "tekst": "Kommunen skal sørge for at personer som oppholder seg i kommunen, tilbys nødvendige helse- og omsorgstjenester."
+    },
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "kilde": "forskrift-2018-10-19-1584",
+     "eid": "§3/ledd-1",
+     "tekst": "Kommunen skal tilby: svangerskaps- og barselomsorg ved helsestasjon, helsestasjons- og skolehelsetjeneste til barn og ungdom 0–20 år."
+    },
+    {
+     "kilde": "forskrift-2018-10-19-1584",
+     "eid": "§5",
+     "tekst": "Innholdet i helsestasjonstjenesten: Tilbudet til gravide, nyfødte, barselkvinner og deres partnere og barn og ungdom 0–20 år i helsestasjonstjenesten skal inneholde: svangerskaps- og barselomsorg og annen helseundersøkelse, rådgivning, oppfølgning og henvisning ved behov, opplysningsvirksomhet individuelt eller i grupper, herunder bidra til å forebygge ikke-smittsomme sykdommer og samlivsveilednings- og foreldreforberedende arbeid, helsefremmende og forebyggende psykososialt arbeid, kartlegging for å avdekke risiko for fysiske og psykiske vansker/problemer og skjevutvikling, herunder ha særlig oppmerksomhet på å forebygge, avdekke og avverge vold, overgrep og omsorgssvikt, og sørge for tilbud om nødvendig oppfølging og hjelp, tilbud om hjemmebesøk til mor etter fødsel og hjemmebesøk til nyfødte, oppsøkende virksomhet til barn og familier med behov for ekstra oppfølging, prevensjonsveiledning, samt rekvirering av prevensjon"
+    },
+    {
+     "kilde": "forskrift-2018-10-19-1584",
+     "eid": "§6",
+     "tekst": "Innholdet i helsetjeneste i skoler: Tilbudet til barn og unge i skolehelsetjenesten skal inneholde: helsefremmende og forebyggende psykososialt arbeid, helseopplysning, helseundersøkelser av enkeltelever, veiledning og rådgivning med oppfølging og henvisning ved behov, opplysning, bistand og undervisning i gruppe, klasse og på foreldremøter i den utstrekning skolen ønsker det, kartlegging for å avdekke risiko for fysiske og psykiske vansker/problemer og skjevutvikling, herunder ha særlig oppmerksomhet på å forebygge, avdekke og avverge vold, overgrep og omsorgssvikt, og sørge for tilbud om nødvendig oppfølging og hjelp, oppsøkende virksomhet ved behov, samarbeid med skole om tiltak som fremmer godt psykososialt og fysisk lærings- og arbeidsmiljø, samarbeid om habilitering og rehabilitering av barn og ungdom med spesielle behov, herunder kronisk syke og funksjonshemmede, samt samarbeid om utarbeiding av eventuell individuel"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-svangerskap",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Svangerskaps- og barselomsorg (jordmor)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Følge opp gravide og nybakte foreldre.",
+   "resultat": "Svangerskapskontroller og barseloppfølging.",
+   "malgruppe": [
+    "Gravide og foreldre"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 2",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 3,
+    "titler": [
+     {
+      "tittel": "Svangerskapskontroll",
+      "antall": 1
+     },
+     {
+      "tittel": "Min jordmor - søke om å bli med i prosjektet",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering hos jordmortjenesten",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-fastlege",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Fastlegeordning",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre at alle innbyggere har en fast allmennlege.",
+   "resultat": "Fastlege på liste.",
+   "malgruppe": [
+    "Alle innbyggere"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 4; fastlegeforskriften",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    }
+   ],
+   "hjemler_uloste": [
+    "«fastlegeforskriften»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 2,
+    "titler": [
+     {
+      "tittel": "Tilbakemelding om fastlege - ettersende sensitiv informasjon",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilbakemelding om fastlege",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-legevakt",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Legevakt",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi akutt medisinsk hjelp hele døgnet.",
+   "resultat": "Legevakthjelp.",
+   "malgruppe": [
+    "Alle som oppholder seg i kommunen"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 3, § 3-5 første ledd; akuttmedisinforskriften § 6",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-5/ledd-1",
+     "tekst": "Kommunen skal straks tilby eller yte helse- og omsorgstjenester til den enkelte når det må antas at den hjelp kommunen kan gi er påtrengende nødvendig. Kommunens ansvar for øyeblikkelig hjelp etter første punktum gjelder undersøkelse, behandling eller annen hjelp som det er forsvarlig at kommunen yter."
+    },
+    {
+     "kilde": "forskrift-2015-03-20-231",
+     "eid": "§6",
+     "tekst": "Kommunens ansvar for kommunal legevaktordning: Kommunen skal tilby legevaktordning som sikrer befolkningens behov for øyeblikkelig hjelp, og må sørge for at minst en lege er tilgjengelig for legevakt hele døgnet. Legevaktordningen skal blant annet vurdere, gi råd og veilede ved henvendelser om øyeblikkelig hjelp diagnostisere og behandle akutte medisinske tilstander ved legekonsultasjoner og sykebesøk og ved behov henvise til andre tjenester i kommunen, blant annet fastlege, og eventuelt spesialisthelsetjeneste og yte hjelp ved ulykker og andre akutte situasjoner, blant annet rykke ut umiddelbart når det er nødvendig."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 2,
+    "titler": [
+     {
+      "tittel": "Tilbakemelding til Drammen legevakt",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilbakemelding, klage eller ønsket vurdering - Legevakt (skjema.kf.no)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-vaksine",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Vaksinasjon i nasjonalt program",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Beskytte befolkningen mot smittsomme sykdommer.",
+   "resultat": "Vaksine.",
+   "malgruppe": [
+    "Barn i førskole- og grunnskolealder (barnevaksinasjonsprogrammet)",
+    "Gravide (kikhostevaksine)",
+    "Personer som er 65 år eller eldre",
+    "Risikogrupper definert av Folkehelseinstituttet"
+   ],
+   "hjemmel_tekst": "smittevernloven § 3-8 første ledd; forskrift om nasjonalt vaksinasjonsprogram § 2",
+   "hjemler": [
+    {
+     "kilde": "lov-1994-08-05-55",
+     "eid": "§3-8/ledd-1",
+     "tekst": "Departementet skal fastlegge et nasjonalt program for vaksinering mot smittsomme sykdommer. Kommunen skal tilby befolkningen dette programmet."
+    },
+    {
+     "kilde": "forskrift-2009-10-02-1229",
+     "eid": "§2",
+     "tekst": "Kommunens plikt til å tilby vaksinering: Kommunen skal tilby og gjennomføre vaksinering mot smittsomme sykdommer, jf. smittevernloven § 3-8. Befolkningen skal gis nødvendig informasjon om vaksinasjonsprogrammet og kommunens gjennomføring av dette."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§3-3/ledd-4",
+     "tekst": "Vedtak om forhåndsundersøkelse kan påklages til statsforvalteren."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§4-2/ledd-3",
+     "tekst": "Statsforvalteren avgjør klage over vedtak. Når legene som skal gjøre vedtak etter andre ledd er uenige, skal statsforvalteren delta i avgjørelsen. Helsedirektoratet avgjør klagen når statsforvalteren har vært med i først"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1994/08/05/55/nor/§6-1/ledd-4",
+     "tekst": "Den som søker smittevernhjelp eller dens pårørende som mener denne bestemmelsen er brutt, kan klage til statsforvalteren i det fylket hvor vedkommende mener feil er begått. Klagen sendes til den som har truffet enkeltved"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 12,
+    "titler": [
+     {
+      "tittel": "Vaksine - samtykkeskjema",
+      "antall": 2
+     },
+     {
+      "tittel": "Egenerklæring i forhold til smitte og vaksinasjon",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykkeskjema for foresatte ved vaksinering av barn under 16 år",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til covid-19 vaksine",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av time - covid-19 vaksine for barn",
+      "antall": 1
+     },
+     {
+      "tittel": "Timebestilling vaksine mot Covid 19",
+      "antall": 1
+     },
+     {
+      "tittel": "Kanseller time for vaksine mot covid-19",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrere ønske om koronavaksine",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykkeskjema - vaksinasjon mot difteri, stivkrampe, kikhoste og polio - 2. klasse",
+      "antall": 1
+     },
+     {
+      "tittel": "Forespørsel om vaksinering - Covid-19 (KF-683)",
+      "antall": 1
+     },
+     {
+      "tittel": "Egeneklæring for registrering til deg som ønsker koronavaksine",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-tuberkulose",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Tuberkuloseundersøkelse",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Forebygge spredning av tuberkulose.",
+   "resultat": "Undersøkelse og oppfølging.",
+   "malgruppe": [
+    "Personer med plikt til tuberkuloseundersøkelse etter tuberkuloseforskriften § 3-1: personer fra land med høy forekomst som skal oppholde seg mer enn tre måneder, flyktninger og asylsøkere, personer som skal arbeide i helse-, omsorgs- eller barnerettede stillinger etter opphold i høyforekomstland, og andre med medisinsk mistanke om smitterisiko"
+   ],
+   "hjemmel_tekst": "tuberkuloseforskriften § 3-1, § 3-2, § 4-1, § 4-9",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2009-02-13-205",
+     "eid": "§3-1",
+     "tekst": "Plikt til å gjennomgå tuberkuloseundersøkelse: Følgende personer har plikt til å gjennomgå tuberkuloseundersøkelse: Personer fra land med høy forekomst av tuberkulose, som skal oppholde seg mer enn tre måneder i riket med krav om oppholdstillatelse, registreringsbevis eller oppholdskort, samt flyktninger og asylsøkere. Personer som i løpet av de siste tre årene har oppholdt seg i minst tre måneder i land med høy forekomst av tuberkulose, og som skal tiltre eller gjeninntre i stilling i helse- og omsorgstjenesten, i lærerstillinger eller i andre stillinger knyttet til barneomsorg. Plikten gjelder også personer under opplæring eller hospitering i slike stillinger. Plikten gjelder også personer som skal være i Norge som ledd i kulturutveksling, frivillig arbeid eller lignende og skal ha nær kontakt med barn. Andre personer som det er medisinsk mistanke om er eller har vært i risiko for å bli smittet med tuberkulose. Helsedirektoratet fa"
+    },
+    {
+     "kilde": "forskrift-2009-02-13-205",
+     "eid": "§3-2",
+     "tekst": "Gjennomføring: Undersøkelse av personer nevnt i § 3-1 skal gjennomføres så snart som mulig. Flyktninger og asylsøkere skal undersøkes innen fjorten dager etter innreise. Personer som nevnt i § 3-1 bokstav b) skal undersøkes for smittsom tuberkuløs sykdom og må ikke ha symptomer eller tegn på smittsom tuberkuløs sykdom før tiltredelse eller oppstart. Arbeidsgiver, lærested, vertsfamilie eller lignende har plikt til å påse at resultat av undersøkelsen foreligger med negativt resultat før tiltredelse eller oppstart."
+    },
+    {
+     "kilde": "forskrift-2009-02-13-205",
+     "eid": "§4-1",
+     "tekst": "Kommunens oppgaver: Kommunen har ansvaret for etablering, tilrettelegging og oppfølging av sitt tuberkulosekontrollprogram, jf. § 2-1 til § 2-3. Kommunen skal sørge for at tuberkulosekontrollprogrammet utformes, iverksettes og vedlikeholdes som en del av kommunens internkontrollsystem."
+    },
+    {
+     "kilde": "forskrift-2009-02-13-205",
+     "eid": "§4-9",
+     "tekst": "Betalingsordninger og utgiftsfordeling: Tuberkuloseundersøkelser etter forskriften skal være uten utgifter for den som har plikt til å gjennomgå slik undersøkelse etter § 3-1. Vaksinasjon mot tuberkulose skal være gratis for personer i målgruppene for vaksinasjon. Reiseutgifter i forbindelse med fremmøte til tuberkuloseundersøkelse eller vaksinasjon skal være gratis for den enkelte. Kommunen har plikt til å dekke alle utgifter knyttet til gjennomføringen av tiltak i tuberkulosekontrollprogrammet som utføres av kommunehelsetjenestens ulike ledd. Dette gjelder også utgifter som personer påføres for å oppfylle plikt til å gjennomgå tuberkuloseundersøkelse etter § 3-1. Egenandeler kan ikke kreves. Det regionale helseforetaket har plikt til å dekke alle utgifter knyttet til gjennomføringen av tiltak i tuberkulosekontrollprogrammet som utføres av spesialisthelsetjenesten i eller utenfor helseforetak av personer nevnt i § 3-1 første "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2009/02/13/205/nor/§3-4/ledd-1",
+     "tekst": "Kommunelegen kan, sammen med sykehuslegen som det regionale helseforetaket har utpekt etter smittevernloven § 7-3 tredje ledd, fatte vedtak om fritak for plikt til tuberkuloseundersøkelse for personer nevnt i § 3-1, ders"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-innsatte",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Helse- og omsorgstjenester til innsatte",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi innsatte i fengsel likeverdige tjenester.",
+   "resultat": "Helsetjenester i fengselet.",
+   "malgruppe": [
+    "Innsatte"
+   ],
+   "hjemmel_tekst": "hol § 3-9",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-9",
+     "tekst": "Helse- og omsorgstjenester for innsatte i fengsler i kriminalomsorgen: I de kommunene hvor det ligger fengsler i kriminalomsorgen skal kommunen ha tilbud om helse- og omsorgstjenester for de innsatte."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-omsorgsbolig",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Omsorgsbolig",
+   "pliktart": "kompetanse",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi tilrettelagt bolig til personer med omsorgsbehov.",
+   "resultat": "Leiekontrakt for omsorgsbolig.",
+   "malgruppe": [
+    "Vanskeligstilte på boligmarkedet som trenger bolig med særlig tilpasning og hjelpe- og vernetiltak på grunn av alder, funksjonsnedsettelse eller andre årsaker"
+   ],
+   "hjemmel_tekst": "boligsosialloven § 6, § 7; hol § 3-2a (heldøgns)",
+   "hjemler": [
+    {
+     "kilde": "lov-2022-12-20-121",
+     "eid": "§6",
+     "tekst": "Plikt til å gi individuelt tilpasset bistand til vanskeligstilte på boligmarkedet: Kommunen skal gi individuelt tilpasset bistand til vanskeligstilte på boligmarkedet. Kommunen vurderer hvilken bistand som skal gis. Bistandens art og omfang skal tilpasses den enkeltes behov. Bistanden kan blant annet gå ut på å gi råd og veiledning om økonomi, bomestring, statlige og kommunale tjenestetilbud eller andre forhold av betydning for bosituasjonen. Kommunen kan også gi praktisk bistand, slik som hjelp til å søke støtte-, låne- og tilskuddsordninger eller kommunalt disponert bolig, bistand i en konkret kjøps- eller leieprosess eller bistand til å forebygge utkastelse. Plikten til å gi individuelt tilpasset bistand omfatter også bistand til å skaffe boliger med særlig tilpasning og med hjelpe- og vernetiltak for dem som trenger det på grunn av alder, funksjonsnedsettelser eller av andre årsaker."
+    },
+    {
+     "kilde": "lov-2022-12-20-121",
+     "eid": "§7",
+     "tekst": "Saksbehandling og klage: Når noen ved søknad eller på annen måte ber om bistand fra kommunen, skal kommunen ta stilling til om personen er vanskeligstilt på boligmarkedet. En avgjørelse om å gi eller avslå bistand, er et enkeltvedtak. Hvis kommunen fatter vedtak om individuelt tilpasset bistand etter § 6, skal hovedinnholdet i bistanden angis i vedtaket. Kommunen skal så langt som mulig samarbeide med den som skal motta bistanden, og ta hensyn til dennes ønsker. Ved klage over enkeltvedtak er statsforvalteren klageinstans."
+    },
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2a",
+     "tekst": "Kommunens ansvar for tilbud om opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester: Kommunen skal tilby opphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester dersom dette etter en helse- og omsorgsfaglig vurdering er det eneste tilbudet som kan sikre pasienten eller brukeren nødvendige og forsvarlige helse- og omsorgstjenester. Kommunen skal gi forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tjenester. Forskriften skal også omfatte pasienter og brukere som vil være best tjent med langtidsopphold, men hvor kommunen vurderer at vedkommende med forsvarlig hjelp kan bo hjemme i påvente av langtidsopphold. Forskriften skal videre regulere hvordan kommunen skal følge opp pasienter eller brukere som venter på langtidsopphold. [Kongen gir forskrift med kriterier for tildeling av langtidsopphold i sykehjem eller tilsvarende bolig særskilt tilrettelagt for heldøgns tje"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 32,
+    "titler": [
+     {
+      "tittel": "Trygde-/omsorgsbolig - søknad",
+      "antall": 7
+     },
+     {
+      "tittel": "Bolig og avlastning for funksjonshemmede - søknad",
+      "antall": 6
+     },
+     {
+      "tittel": "Omsorgsbustad",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om omsorgsbustad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om leie av kommunal bolig/omsorgsbolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema trygde og omsorgsbustad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om  omsorgsbolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Omsorgsbolig - søknad om",
+      "antall": 1
+     },
+     {
+      "tittel": "Omsorgsbolig, søknadsskjema pdf, 160 kB.",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse om kjøp av tilrettelagt bolig (pdf)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om omsorgsteneste, omsorgsbustad eller anna kommunal bustad",
+      "antall": 1
+     },
+     {
+      "tittel": "Omsorgsbustad - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Omsorgsbolig - søknad pdf, 165 kB, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om omsorgsbolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Livsoppholdskonto - bofellesskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilrettelagt bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om omsorgsbolig med og uten bemanning",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "sos-okonomisk",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Økonomisk stønad (sosialhjelp)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre livsopphold for dem som ikke kan forsørge seg selv.",
+   "resultat": "Vedtak om økonomisk stønad.",
+   "malgruppe": [
+    "Personer uten midler til livsopphold"
+   ],
+   "hjemmel_tekst": "sotjl § 18",
+   "hjemler": [
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§18",
+     "tekst": "Stønad til livsopphold: De som ikke kan sørge for sitt livsopphold gjennom arbeid eller ved å gjøre gjeldende økonomiske rettigheter, har krav på økonomisk stønad. Stønaden bør ta sikte på å gjøre vedkommende selvhjulpen. Ved vurdering av søknad om stønad til familier skal det ikke tas hensyn til barnetrygd og barns inntekt av arbeid i fritid og skoleferier. Departementet kan gi veiledende retningslinjer om stønadsnivået."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-sosial",
+     "tittel": "Klage over vedtak etter sosialtenestelova",
+     "hjemmel_tekst": "sosialtjenesteloven § 47, § 48",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak som kommunen har truffet etter denne loven, kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 23,
+    "titler": [
+     {
+      "tittel": "Søknad om økonomisk sosialhjelp",
+      "antall": 2
+     },
+     {
+      "tittel": "Økonomisk stønad - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Økonomisk stønad - søknad sosial",
+      "antall": 1
+     },
+     {
+      "tittel": "Sosialhjelp (NAV) Lenke til et annet nettsted, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Økonomisk sosialhjelp (KF-113)",
+      "antall": 1
+     },
+     {
+      "tittel": "NAV - Søknad om økonomisk sosialstønad",
+      "antall": 1
+     },
+     {
+      "tittel": "Økonomisk stønad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad økonomisk sosialhjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om forlenga økonomisk stønad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om økonomisk stønad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om økonomisk stønad/sosialhjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om sosiale ytelser for flyktningetjenesten",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om sosialhjelp på Nav.no",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om sosialhjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om økonomisk sosialhjelp (PDF, 213 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "Økonomisk sosialhjelp - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om økonomisk sosialhjelp - til utskrift",
+      "antall": 1
+     },
+     {
+      "tittel": "NAV: søknad om kommunale tjenester i NAV",
+      "antall": 1
+     },
+     {
+      "tittel": "NAV: søknad om økonomisk sosialhjelp (digitalt skjema)",
+      "antall": 1
+     },
+     {
+      "tittel": "NAV Fauske - søknadsskjema økonomisk sosialhjelp pdf, 1 MB, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Sosialhjelp",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "sos-sarlige",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Stønad i særlige tilfeller",
+   "pliktart": "kompetanse",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Hjelpe personer gjennom en vanskelig livssituasjon.",
+   "resultat": "Vedtak om økonomisk hjelp.",
+   "malgruppe": [
+    "Personer i vanskelig livssituasjon"
+   ],
+   "hjemmel_tekst": "sotjl § 19",
+   "hjemler": [
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§19",
+     "tekst": "Stønad i særlige tilfeller: Kommunen kan i særlige tilfeller, selv om vilkårene i § 18 ikke er tilstede, yte økonomisk hjelp til personer som trenger det for å kunne overvinne eller tilpasse seg en vanskelig livssituasjon."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-sosial",
+     "tittel": "Klage over vedtak etter sosialtenestelova",
+     "hjemmel_tekst": "sosialtjenesteloven § 47, § 48",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak som kommunen har truffet etter denne loven, kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "sos-midlertidig-bolig",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Midlertidig botilbud",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre tak over hodet for dem som ikke klarer det selv.",
+   "resultat": "Vedtak om midlertidig botilbud.",
+   "malgruppe": [
+    "Personer som ikke klarer å skaffe seg midlertidig botilbud selv"
+   ],
+   "hjemmel_tekst": "sotjl § 27",
+   "hjemler": [
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§27",
+     "tekst": "Midlertidig botilbud: Kommunen er forpliktet til å finne midlertidig botilbud for dem som ikke klarer det selv."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-sosial",
+     "tittel": "Klage over vedtak etter sosialtenestelova",
+     "hjemmel_tekst": "sosialtjenesteloven § 47, § 48",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak som kommunen har truffet etter denne loven, kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "sos-kvp",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Kvalifiseringsprogram",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Hjelpe personer med svak tilknytning til arbeidslivet i arbeid.",
+   "resultat": "Vedtak om program og kvalifiseringsstønad.",
+   "malgruppe": [
+    "Personer mellom 18 og 67 år med vesentlig nedsatt arbeids- og inntektsevne og ingen eller svært begrensede ytelser til livsopphold etter folketrygdloven eller arbeidsmarkedsloven"
+   ],
+   "hjemmel_tekst": "sotjl § 29, § 30, § 31, § 35; forskrift om kvalifiseringsprogram",
+   "hjemler": [
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§29",
+     "tekst": "Kvalifiseringsprogram: Kvalifiseringsprogram gjelder for personer mellom 18 og 67 år med vesentlig nedsatt arbeids- og inntektsevne og ingen eller svært begrensede ytelser til livsopphold etter folketrygdloven eller arbeidsmarkedsloven. Rett til kvalifiseringsprogram forutsetter at søkeren har gjennomgått en arbeidsevnevurdering og at tett og koordinert bistand gjennom deltakelse i programmet vurderes som hensiktsmessig og nødvendig for å styrke vedkommendes mulighet for deltakelse i arbeidslivet. Kommunen er ikke forpliktet til å innvilge program dersom det på grunn av forhold ved søkeren vil være uforholdsmessig byrdefullt å tilby et program. Departementet kan i forskrift gi nærmere regler om retten til kvalifiseringsprogram og om bruken av arbeidsevnevurderinger."
+    },
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§30",
+     "tekst": "Kvalifiseringsprogrammets innhold: Innholdet i kvalifiseringsprogrammet skal tilpasses den enkeltes behov og forutsetninger. Den vesentlige delen av programmet skal bestå av tiltak som direkte forventes å styrke deltakers muligheter for overgang til arbeid etter endt program. Programmet kan også inneholde tiltak som kan være med på å støtte opp under og forberede overgang til arbeid. Det kan settes av tid til aktiviteter som bedrer deltakers helse. Programmet skal være helårig og på full tid. Inntil 50 prosent stilling eller gjennomføring av læretid kan kombineres med fortsatt deltakelse i kvalifiseringsprogrammet. Summen av inntektsgivende arbeid og andre aktiviteter innenfor programmet skal minst utgjøre full tid. Departementet kan i forskrift gi nærmere regler om programmets innhold."
+    },
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§31",
+     "tekst": "Iverksetting av programmet: Kommunen skal tilrettelegge og iverksette kvalifiseringsprogram for person som omfattes av bestemmelsene i §§ 29 og 30 fra det tidspunktet kvalifiseringsprogrammet angir, men senest innen seks måneder etter at søknad om deltakelse har kommet inn."
+    },
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§35",
+     "tekst": "Kvalifiseringsstønad: For den tiden en person deltar i kvalifiseringsprogram, har vedkommende rett til kvalifiseringsstønad. En person har ikke rett til kvalifiseringsstønad i perioden programmet er avbrutt etter § 34 første ledd. Kvalifiseringsstønaden skal på årsbasis være lik 2,041 ganger folketrygdens grunnbeløp. Deltaker under 25 år mottar 2/3 stønad. Antall stønadsdager hvert år settes til 260, slik at stønaden per dag utgjør 1/260 av stønaden på årsbasis. Til den som forsørger barn, ytes et barnetillegg. Departementet gir forskrifter om barnetillegg, herunder om tilleggets størrelse mv."
+    }
+   ],
+   "hjemler_uloste": [
+    "«forskrift om kvalifiseringsprogram»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-sosial",
+     "tittel": "Klage over vedtak etter sosialtenestelova",
+     "hjemmel_tekst": "sosialtjenesteloven § 47, § 48",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak som kommunen har truffet etter denne loven, kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 8,
+    "titler": [
+     {
+      "tittel": "Søknad om kvalifiseringsprogram",
+      "antall": 2
+     },
+     {
+      "tittel": "Egenmelding ved fravær fra kvalifiseringsprogram",
+      "antall": 2
+     },
+     {
+      "tittel": "Klage på kvalifiseringsprogram",
+      "antall": 2
+     },
+     {
+      "tittel": "Innmelding av KVP deltakar NAV Nordfjord",
+      "antall": 1
+     },
+     {
+      "tittel": "Kvalifiseringsprogram - søknadsskjema",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "sos-radgivning",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplysning, råd og veiledning (økonomisk rådgivning)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Forebygge og løse sosiale og økonomiske problemer.",
+   "resultat": "Råd og veiledning, også gjeldsrådgivning.",
+   "malgruppe": [
+    "Alle med behov"
+   ],
+   "hjemmel_tekst": "sotjl § 17",
+   "hjemler": [
+    {
+     "kilde": "lov-2009-12-18-131",
+     "eid": "§17",
+     "tekst": "Opplysning, råd og veiledning: Kommunen skal gi opplysning, råd og veiledning som kan bidra til å løse eller forebygge sosiale problemer. Kan kommunen ikke selv gi slik hjelp, skal den så vidt mulig sørge for at andre gjør det."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-sosial",
+     "tittel": "Klage over vedtak etter sosialtenestelova",
+     "hjemmel_tekst": "sosialtjenesteloven § 47, § 48",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2009/12/18/131/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak som kommunen har truffet etter denne loven, kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 7,
+    "titler": [
+     {
+      "tittel": "Økonomisk rådgjeving/gjeldsrådgjeving NAV",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til økonomisk rådgiving",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema for opplysning, råd og veiledning hos NAV",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadskjema økonomisk rådgivning (PDF) (PDF, 622 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av time til økonomisk rådgivning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad økonomisk rådgivning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om gjeldsrådgivning, økonomisk råd og veiledning",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bolig-bistand",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Bistand til vanskeligstilte på boligmarkedet (kommunal utleiebolig)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Hjelpe vanskeligstilte å skaffe og beholde en egnet bolig.",
+   "resultat": "Enkeltvedtak om individuelt tilpasset bistand til å skaffe eller beholde en egnet bolig, for eksempel råd og veiledning eller hjelp til å søke kommunalt disponert bolig.",
+   "malgruppe": [
+    "Vanskeligstilte på boligmarkedet"
+   ],
+   "hjemmel_tekst": "boligsosialloven § 6, § 7",
+   "hjemler": [
+    {
+     "kilde": "lov-2022-12-20-121",
+     "eid": "§6",
+     "tekst": "Plikt til å gi individuelt tilpasset bistand til vanskeligstilte på boligmarkedet: Kommunen skal gi individuelt tilpasset bistand til vanskeligstilte på boligmarkedet. Kommunen vurderer hvilken bistand som skal gis. Bistandens art og omfang skal tilpasses den enkeltes behov. Bistanden kan blant annet gå ut på å gi råd og veiledning om økonomi, bomestring, statlige og kommunale tjenestetilbud eller andre forhold av betydning for bosituasjonen. Kommunen kan også gi praktisk bistand, slik som hjelp til å søke støtte-, låne- og tilskuddsordninger eller kommunalt disponert bolig, bistand i en konkret kjøps- eller leieprosess eller bistand til å forebygge utkastelse. Plikten til å gi individuelt tilpasset bistand omfatter også bistand til å skaffe boliger med særlig tilpasning og med hjelpe- og vernetiltak for dem som trenger det på grunn av alder, funksjonsnedsettelser eller av andre årsaker."
+    },
+    {
+     "kilde": "lov-2022-12-20-121",
+     "eid": "§7",
+     "tekst": "Saksbehandling og klage: Når noen ved søknad eller på annen måte ber om bistand fra kommunen, skal kommunen ta stilling til om personen er vanskeligstilt på boligmarkedet. En avgjørelse om å gi eller avslå bistand, er et enkeltvedtak. Hvis kommunen fatter vedtak om individuelt tilpasset bistand etter § 6, skal hovedinnholdet i bistanden angis i vedtaket. Kommunen skal så langt som mulig samarbeide med den som skal motta bistanden, og ta hensyn til dennes ønsker. Ved klage over enkeltvedtak er statsforvalteren klageinstans."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 203,
+    "titler": [
+     {
+      "tittel": "Kommunal bolig - søknad",
+      "antall": 27
+     },
+     {
+      "tittel": "Søknad om kommunal bolig",
+      "antall": 14
+     },
+     {
+      "tittel": "Oppseiing av leigeforhold",
+      "antall": 7
+     },
+     {
+      "tittel": "Søknad om leie av kommunal bolig",
+      "antall": 6
+     },
+     {
+      "tittel": "Leie av kommunal bolig",
+      "antall": 6
+     },
+     {
+      "tittel": "Kommunal bustad",
+      "antall": 6
+     },
+     {
+      "tittel": "Kommunal bolig - leie (KF-459)",
+      "antall": 5
+     },
+     {
+      "tittel": "Kommunal bolig - leie (KF-138)",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om kommunal bustad",
+      "antall": 4
+     },
+     {
+      "tittel": "Hjelp til å skaffe eller beholde bolig",
+      "antall": 3
+     },
+     {
+      "tittel": "Oppsigelse av kommunal bolig",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om hjelp til å skaffe eller beholde bolig",
+      "antall": 3
+     },
+     {
+      "tittel": "Kommunal bolig",
+      "antall": 3
+     },
+     {
+      "tittel": "Oppseiing av kommunal bustad",
+      "antall": 2
+     },
+     {
+      "tittel": "Kommunal bolig - leie",
+      "antall": 2
+     },
+     {
+      "tittel": "Kommunal bolig - leie (KF-694)",
+      "antall": 2
+     },
+     {
+      "tittel": "Oppsigelsesskjema for kommunal bolig",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om dyrehold i kommunal bolig",
+      "antall": 2
+     },
+     {
+      "tittel": "Kommunal bolig - søknad om",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om bytte av bolig eller fornyelse av leiekontrakt",
+      "antall": 2
+     },
+     {
+      "tittel": "Kommunal bolig - søknad om leie",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om leige av kommunal bustad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om utleigebustad med eller utan tilrettelegging",
+      "antall": 1
+     },
+     {
+      "tittel": "Kartleggingsskjema for hjelp til å finne bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunal bustad (multiform)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bolig-startlan",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Startlån",
+   "pliktart": "kompetanse",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Hjelpe personer med langvarige finansieringsproblemer inn i egen bolig.",
+   "resultat": "Vedtak om startlån til kjøp, oppføring, utbedring eller tilpasning av bolig, eller til refinansiering av dyre lån (§ 5-3).",
+   "malgruppe": [
+    "Personer med langvarige boligfinansieringsproblemer"
+   ],
+   "hjemmel_tekst": "forskrift om lån fra Husbanken §§ 5-1–5-4",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2019-11-18-1546",
+     "eid": "§5-1",
+     "tekst": "Formålet med lånet: Startlån skal bidra til at personer med langvarige boligfinansieringsproblemer kan skaffe seg en egnet bolig og beholde den."
+    },
+    {
+     "kilde": "forskrift-2019-11-18-1546",
+     "eid": "§5-2",
+     "tekst": "Hvem kan få startlån: Husbanken gir lån til kommuner for videre utlån av startlån til enkeltpersoner. Kommunen kan gi startlån til personer som ikke får lån eller tilstrekkelig lånebeløp i ordinære kredittinstitusjoner. Bestemmelsene i kapittel 7 og 8 gjelder tilsvarende for kommunen med mindre annet er fastsatt. Søkeren må ha evne til å betjene lånet over tid og fortsatt ha nødvendige midler igjen til livsopphold."
+    },
+    {
+     "kilde": "forskrift-2019-11-18-1546",
+     "eid": "§5-3",
+     "tekst": "Hva det kan gis lån til: Kommunen kan gi lån til kjøp av bolig utbedring og tilpasning av bolig oppføring av ny bolig refinansiering av dyre lån dersom det bidrar til at husstanden kan bli boende i boligen. Boligen skal være egnet for husstanden, nøktern og rimelig sammenliknet med prisnivået på stedet. Kommunen kan bruke startlånet til å fullfinansiere boligen eller som topplån der private eller Husbanken gir grunnfinansiering. Kommunen skal vurdere om samfinansiering kan oppnås."
+    },
+    {
+     "kilde": "forskrift-2019-11-18-1546",
+     "eid": "§5-4",
+     "tekst": "Tildeling av startlån: Startlån skal tildeles etter en behovsprøving. I vurderingen skal kommunen legge vekt på om søkeren forventes å ha langvarige problemer med å finansiere eid bolig og har benyttet muligheten til sparing innenfor de økonomiske mulighetene søkerens inntekter og nødvendige utgifter til livsopphold gir. Selv om vilkårene i første ledd ikke er oppfylt kan kommunen gi startlån i alle disse situasjonene husstanden har barn eller særlige sosiale eller helsemessige utfordringer, og hensynet til å sikre en trygg, god og stabil bosituasjon innen kort tid taler for det husstanden har problemer med å dekke boutgiftene, og refinansiering med startlån kan bidra til at husstanden kan bli boende i boligen sin boligsituasjonen hindrer mulighetene til å opprettholde et arbeidsforhold, eller hindrer utvikling av det lokale næringslivet lånet bidrar til bedre utnyttelse av kommunalt disponerte boliger. Depart"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 31,
+    "titler": [
+     {
+      "tittel": "Søknad om startlån",
+      "antall": 3
+     },
+     {
+      "tittel": "Startlån",
+      "antall": 3
+     },
+     {
+      "tittel": "Startlån og tilskudd",
+      "antall": 3
+     },
+     {
+      "tittel": "Startlån (KF-205)",
+      "antall": 2
+     },
+     {
+      "tittel": "Startlån - endring av lånevilkår",
+      "antall": 2
+     },
+     {
+      "tittel": "Startlån, tilskudd til etablering og tilpasning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om startlån og tilskudd fra kommunen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om lån fra Husbanken",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån (Husbanken)",
+      "antall": 1
+     },
+     {
+      "tittel": "Endre lånebetingelser på Startlån",
+      "antall": 1
+     },
+     {
+      "tittel": "Bolig - Søknad om startlån/tilskudd, Husbanken",
+      "antall": 1
+     },
+     {
+      "tittel": "Forespørsel om avdragsfri periode - startlån",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån og tilskudd - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån og tilskudd til bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om startlån/tilskudd til kjøp av bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån og tilskudd fra kommunen (Husbanken) - søknad om",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån/tilskudd fra kommunen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om endring av lånevilkår for startlån",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån bolig - informasjon og søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om startlån (husbanken)",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån fra kommunen (husbanken.no)",
+      "antall": 1
+     },
+     {
+      "tittel": "Førespurnad om avdragsutsetting – Startlån",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om startlån og tilskudd",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bolig-tilskudd",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Tilskudd til etablering og tilpasning av bolig",
+   "pliktart": "kompetanse",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Hjelpe vanskeligstilte på boligmarkedet med lav inntekt å etablere seg i egen bolig (bustøttelova § 14), og hjelpe personer som har eller vil få behov for tilpasset bolig, også eldre som vil bo hjemme, å finansiere nødvendig tilpasning (§ 15).",
+   "resultat": "Tilskudd.",
+   "malgruppe": [
+    "Vanskeligstilte på boligmarkedet med lav inntekt (bustøttelova § 14)",
+    "Husstander der noen har eller vil få behov for tilpasset bolig, også eldre (§ 15)"
+   ],
+   "hjemmel_tekst": "bustøttelova § 14, § 15",
+   "hjemler": [
+    {
+     "kilde": "lov-2012-08-24-64",
+     "eid": "§14",
+     "tekst": "Tilskot til etablering i eigen bustad for vanskelegstilte på bustadmarknaden: Kommunen kan etter søknad gje tilskot til å finansiere bustad for vanskelegstilte på bustadmarknaden. Det kan gjevast tilskot til personar med låg inntekt som ikkje klarer å etablere seg i eigen bustad. Tilskotet kan også bli brukt til reetablering for vanskelegstilte som har behov for ein betre tilpassa bustad. Personar med langvarige økonomiske problem skal prioriterast. Det kan gjevast tilskot til å kjøpe, føre opp eller refinansiere eigen bustad. Kommunen kan også gje tilskot til å utbetre ein nyinnkjøpt bruktbustad."
+    },
+    {
+     "kilde": "lov-2012-08-24-64",
+     "eid": "§15",
+     "tekst": "Tilskot til tilpassing av bustad for personar med behov for tilpassa bustad: Kommunen kan etter søknad gje tilskot som kan bidra til at personar med behov for tilpassa bustad no eller i framtida, kan finansiere nødvendig tilpassing. Det kan gjevast tilskot til husstandar der enkeltpersonar har behov for tilpassa bustad. Tilskotet kan også bli gjeve til eldre som treng å tilpasse bustaden sin for å kunne halde fram med å bu heime ved eit framtidig behov for tilpassa bustad. Tilskotet kan vere økonomisk behovsprøvd. Tilskot til tilpassing kan bli gjeve både til enkle tiltak, til større ombyggingar, og til å finansiere profesjonell prosjekterings- og utgreiingshjelp ved behov for tilpassing."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 40,
+    "titler": [
+     {
+      "tittel": "Tilskudd til utredning og prosjektering av bolig - søknad",
+      "antall": 9
+     },
+     {
+      "tittel": "Startlån og tilskudd",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om tilskudd til utredning og prosjektering av bolig",
+      "antall": 3
+     },
+     {
+      "tittel": "Tilskudd til tilpasning av bolig - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om boligtilskudd",
+      "antall": 2
+     },
+     {
+      "tittel": "Tilskudd til utredning og prosjektering for tilpasning av bolig",
+      "antall": 2
+     },
+     {
+      "tittel": "Startlån og tilskudd fra kommunen (Husbanken) - søknad om",
+      "antall": 1
+     },
+     {
+      "tittel": "Boligtilskudd - Søknad om (1838)",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån og tilskudd til bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til utredning og prosjektering  av bolig - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Bolig - Søknad om startlån/tilskudd, Husbanken",
+      "antall": 1
+     },
+     {
+      "tittel": "Boligtilskudd til etablering av bolig - informasjon og søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om startlån og tilskudd fra kommunen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bustadtilskot til utgreiing og prosjektering",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bustadtilskot",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om startlån/tilskudd til kjøp av bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema tilskudd til prosjektering og tilpasning",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til utredning og prosjektering av bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Boligtilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån, tilskudd til etablering og tilpasning",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån og tilskudd - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om tilskudd til utbedring og prosjektering av bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Boligtilskudd - søknad, Husbanken",
+      "antall": 1
+     },
+     {
+      "tittel": "Startlån/tilskudd fra kommunen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om startlån og tilskudd",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "krisesenter",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Krisesentertilbud",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi beskyttelse og hjelp til personer utsatt for vold i nære relasjoner.",
+   "resultat": "Rådgivning, botilbud og oppfølging.",
+   "malgruppe": [
+    "Personer utsatt for vold i nære relasjoner"
+   ],
+   "hjemmel_tekst": "krisesenterlova § 2, § 3",
+   "hjemler": [
+    {
+     "kilde": "lov-2009-06-19-44",
+     "eid": "§2",
+     "tekst": "Krav til krisesentertilbodet: Kommunen skal sørgje for eit krisesentertilbod som skal kunne nyttast av personar som er utsette for vald eller truslar om vald i nære relasjonar, og som har behov for rådgjeving eller eit trygt og mellombels butilbod. Tilbodet skal omfatte følgjande: eit krisesenter eller eit tilsvarande gratis, heilårs, heildøgns, trygt og mellombels butilbod eit gratis dagtilbod eit heilårs og heildøgns tilbod der personar nemnde i første ledd kan få råd og rettleiing per telefon oppfølging i reetableringsfasen i samarbeid med andre delar av tenesteapparatet, jf. § 4. Tilbodet skal gi brukarane støtte, rettleiing og hjelp til å ta kontakt med andre delar av tenesteapparatet. Enkeltpersonar kan vende seg direkte til krisesentertilbodet som nemnt i andre ledd, utan tilvising eller timeavtale. Kommunen skal sørgje for god kvalitet på tilbodet, mellom anna ved at dei tilsette har kompetanse til å ta vare "
+    },
+    {
+     "kilde": "lov-2009-06-19-44",
+     "eid": "§3",
+     "tekst": "Individuell tilrettelegging av tilbod: Kommunen skal sørgje for at tilbodet så langt råd er blir lagt til rette slik at det kjem dei individuelle behova til brukarane i møte. Er tilrettelegging ikkje mogleg, skal kommunen sørgje for likeverdige alternative krisesentertilbod for brukarar som ikkje kan nytte det vanlege tilbodet ved krisesenteret. Dei særskilde rettane til samiske brukarar skal varetakast i krisesentertilbodet. Kommunen skal sørgje for å ta vare på barn på ein god måte som er tilpassa deira særskilte behov, og skal også sørgje for at barn får oppfylt dei rettane dei har etter anna regelverk. Kommunen skal sørgje for at brukarar av bu- og dagtilbodet får tilgang til kvalifisert tolk dersom det er nødvendig for at dei skal få eit fullgodt tilbod. Kommunen skal sørgje for rutinar for kvalitetssikring, bestilling og betaling av tolketenester."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bv-undersokelse",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Bekymringsmelding og undersøkelse",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Avklare om et barn trenger tiltak fra barnevernet.",
+   "resultat": "Avklaring av meldingen (henleggelse eller undersøkelse), og etter undersøkelsen vedtak om henleggelse, vedtak om tiltak eller begjæring om tiltak til barneverns- og helsenemnda.",
+   "malgruppe": [
+    "Barn og familier; alle som melder bekymring"
+   ],
+   "hjemmel_tekst": "bvl § 2-1, § 2-2; § 13-2 (opplysningsplikt)",
+   "hjemler": [
+    {
+     "kilde": "lov-2021-06-18-97",
+     "eid": "§2-1",
+     "tekst": "Barnevernstjenestens gjennomgang av bekymringsmeldinger: Barnevernstjenesten skal gjennomgå innkomne bekymringsmeldinger snarest, og senest innen en uke etter at de er mottatt. Barnevernstjenesten skal vurdere om en bekymringsmelding skal følges opp med en undersøkelse etter § 2-2. Barnevernstjenesten skal vurdere om en bekymringsmelding krever umiddelbar oppfølging. Dersom barnevernstjenesten henlegger en bekymringsmelding uten undersøkelse, skal den begrunne henleggelsen skriftlig. Begrunnelsen skal inneholde faglige vurderinger. Henleggelse av åpenbart grunnløse bekymringsmeldinger trenger ikke å begrunnes."
+    },
+    {
+     "kilde": "lov-2021-06-18-97",
+     "eid": "§2-2",
+     "tekst": "Barnevernstjenestens rett og plikt til å gjennomføre undersøkelser: Dersom det er rimelig grunn til å anta at det foreligger forhold som kan gi grunnlag for å iverksette tiltak etter loven, skal barnevernstjenesten undersøke forholdet. Undersøkelsen skal gjennomføres snarest, og den skal være avsluttet senest innen tre måneder etter at fristen på en uke i § 2-1 første ledd er utløpt. I særlige tilfeller kan barnevernstjenesten utvide undersøkelsestiden til inntil seks måneder totalt. Barnevernstjenesten skal undersøke barnets helhetlige omsorgssituasjon og behov. Undersøkelsen skal gjennomføres systematisk og grundig nok til å kunne avgjøre om det er nødvendig å iverksette tiltak etter loven. Undersøkelsen skal gjennomføres så skånsomt som mulig og skal ikke være mer omfattende enn formålet tilsier. Barnevernstjenesten skal lage en plan for undersøkelsen. Barnevernstjenesten kan engasjere sakkyndige til å bistå i undersøkelsen, jf. § 12-7. Barnevernstjen"
+    },
+    {
+     "kilde": "lov-2021-06-18-97",
+     "eid": "§13-2",
+     "tekst": "Plikt til å melde fra til barnevernstjenesten: Enhver som utfører tjeneste eller arbeid for et forvaltningsorgan, skal uten hinder av taushetsplikt melde fra til barnevernstjenesten uten ugrunnet opphold i følgende tilfeller: når det er grunn til å tro at et barn blir eller vil bli mishandlet, utsatt for alvorlige mangler ved den daglige omsorgen eller utsatt for annen alvorlig omsorgssvikt når det er grunn til å tro at et barn har en livstruende eller annen alvorlig sykdom eller skade og ikke kommer til undersøkelse eller behandling når det er grunn til å tro at et barn med nedsatt funksjonsevne eller et spesielt hjelpetrengende barn ikke får dekket sitt særlige behov for behandling eller opplæring når et barn har utsatt sin utvikling for alvorlig fare ved å begå alvorlige eller gjentatte lovbrudd, ved problematisk bruk av rusmidler, eller ved å ha vist annen form for utpreget skadelige handlinger når det er grunn til å tro at et ba"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9/ledd-1",
+     "tekst": "Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gjelder barne-, ungdoms- og familieetatens vedtak om oppfølging etter § 11-3. Også avgjørelse om individuell plan etter § 15-9 kan påklages til sta"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 59,
+    "titler": [
+     {
+      "tittel": "Bekymringsmelding til barnevernet",
+      "antall": 9
+     },
+     {
+      "tittel": "Barnevernet - bekymringsmelding",
+      "antall": 4
+     },
+     {
+      "tittel": "Bekymringsmelding",
+      "antall": 2
+     },
+     {
+      "tittel": "Bekymringsmelding til barneverntjenesten fra privat melder (word)",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding til barneverntjenesten Åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding til barneverntjenesten docx, 20 kB, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnevern - melding til barneverntenesta",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnevern - bekymringsmelding til barnevernet",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding for offentligansatte (DOCX, 21 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding til barnevernet fra privatperson (PDF, 227 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding til barneverntjenesten",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding til barnevernet for offentleg tilsette og fagpersonar med meldeplikt",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnevernet -Meldeskjema - papir",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding til barnevernet for privatpersonar",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding til barneverntjenesten",
+      "antall": 1
+     },
+     {
+      "tittel": "Meldeskjema bekymringsmelding til barnvernet",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding offentlig ansatte (ks.no)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding privat person (ks.no)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding til barneverntjenesten fra offentlig melder (PDF)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding til barneverntjenesten fra offentlig melder (word)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding til barnevernet i Bjørnafjorden kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding for privatpersoner",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding for offentlig ansatte og fagpersoner med meldeplikt",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding barnevern - offentlig ansatte og fagpersoner med taushetsplikt og meldeplikt",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding barnevern - privatperson",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bv-hjelpetiltak",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Hjelpetiltak fra barnevernet",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Bidra til positiv endring for barnet og familien.",
+   "resultat": "Vedtak om hjelpetiltak.",
+   "malgruppe": [
+    "Barn og familier"
+   ],
+   "hjemmel_tekst": "bvl § 3-1",
+   "hjemler": [
+    {
+     "kilde": "lov-2021-06-18-97",
+     "eid": "§3-1",
+     "tekst": "Frivillig hjelpetiltak: Barnevernstjenesten skal tilby og iverksette hjelpetiltak for barnet og foreldrene når barnet har et særlig behov for hjelp på grunn av sin omsorgssituasjon eller fordi barnet utsetter sin utvikling for fare. Hjelpetiltak skal være egnet til å møte barnets og familiens behov og til å bidra til positiv endring hos barnet eller i familien. Departementet kan i forskrift fastsette hvilke krav til kvalitet som skal stilles til hjelpetiltak. Forskriften kan fastsette utfyllende krav til oppfølging, jf. § 8-1 og § 8-5, av barn og unge som har bolig som hjelpetiltak."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnevern",
+     "tittel": "Klage over vedtak frå barnevernstenesta (også barn sin klage)",
+     "hjemmel_tekst": "barnevernsloven § 12-9",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Akuttvedtak og saker for barneverns- og helsenemnda (§ 12-9 tredje ledd) går ikke til statsforvalteren; undersøkelsen er ikke et vedtak."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9/ledd-1",
+     "tekst": "Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gjelder barne-, ungdoms- og familieetatens vedtak om oppfølging etter § 11-3. Også avgjørelse om individuell plan etter § 15-9 kan påklages til sta"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 1,
+    "titler": [
+     {
+      "tittel": "Søk om hjelpetiltak frå barnevernstenesta (.pdf)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bv-fosterhjem",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Fosterhjem: godkjenning, tilsyn og oppfølging",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Sikre barn som bor i fosterhjem.",
+   "resultat": "Godkjent fosterhjem, oppfølging og tilsynsfører.",
+   "malgruppe": [
+    "Fosterforeldre og barn i fosterhjem"
+   ],
+   "hjemmel_tekst": "bvl § 9-5, § 9-6, § 9-10; fosterhjemsforskriften § 6, § 16, § 19",
+   "hjemler": [
+    {
+     "kilde": "lov-2021-06-18-97",
+     "eid": "§9-5",
+     "tekst": "Valg og godkjenning av fosterhjem: Barnevernstjenesten i omsorgskommunen har ansvar for å velge et fosterhjem som er egnet til å ivareta det enkelte barns behov, og skal godkjenne fosterhjemmet. Med omsorgskommunen menes den kommunen som har ansvaret etter § 15-4 eller § 15-5. Dersom fosterhjemmet ligger i en annen kommune enn omsorgskommunen, kan barnevernstjenestene i de to kommunene inngå avtale om at det er barnevernstjenesten i kommunen der fosterhjemmet ligger, som skal godkjenne fosterhjemmet."
+    },
+    {
+     "kilde": "lov-2021-06-18-97",
+     "eid": "§9-6",
+     "tekst": "Oppfølging av barn i fosterhjem og oppfølging av fosterfamilien: Barnevernstjenesten i omsorgskommunen har ansvar for å følge opp barnet i fosterhjemmet, jf. kapittel 8. Barnevernstjenesten kan tilby støttehjem som del av oppfølgingen av barnet og fosterfamilien. Barnevernstjenesten i omsorgskommunen har ansvar for å følge opp fosterfamilien så lenge barnet bor i fosterhjemmet, og skal gi godtgjøring og utgiftsdekning til fosterforeldrene. Barnevernstjenesten skal også gi fosterforeldre godtgjøring for å kompensere for manglende opptjening av tjenestepensjon, når de på grunn av fosterhjemsoppdraget helt eller delvis ikke er i annet arbeid. Barne-, ungdoms- og familieetaten skal ivareta ansvaret etter første ledd annet punktum og annet ledd for fosterhjem som etaten tilbyr, jf. § 16-3 annet ledd bokstav a og c."
+    },
+    {
+     "kilde": "lov-2021-06-18-97",
+     "eid": "§9-10",
+     "tekst": "Tilsyn med barn i fosterhjem: Kommunen der fosterhjemmet ligger, har ansvar for å føre tilsyn med barnets situasjon i fosterhjemmet. Kommunen skal føre tilsyn med hvert enkelt barn i fosterhjemmet fra barnet har flyttet inn og frem til barnet fyller 18 år. Formålet med tilsynet er å kontrollere at barnet får forsvarlig omsorg i fosterhjemmet, og at forutsetningene for oppholdet blir fulgt opp. Kommunen skal sørge for at de som skal utøve tilsynet får nødvendig opplæring og veiledning."
+    },
+    {
+     "kilde": "forskrift-2023-10-13-1632",
+     "eid": "§6",
+     "tekst": "Omsorgskommunens godkjenning av fosterhjem: Barnevernstjenesten i omsorgskommunen skal godkjenne fosterhjemmet før barnet flytter inn, med mindre godkjenning ikke lar seg gjennomføre når det treffes akuttvedtak eller i en akuttsituasjon treffes vedtak om frivillig opphold i fosterhjem i familie eller nære nettverk. Fosterhjemmet skal i slike tilfeller godkjennes så snart som mulig etter at barnet har flyttet inn. Fosterhjemmet kan bare godkjennes dersom omsorgskommunen har undersøkt fosterhjemmet og funnet at fosterforeldrene oppfyller de generelle kravene i § 4, og at fosterhjemmet har de nødvendige forutsetninger for å ivareta barnets behov, jf. § 5. Ved godkjenning av fosterhjem utenfor omsorgskommunen, skal barnevernstjenesten informere fosterhjemskommunen om godkjenningen og fosterhjemsplasseringen."
+    },
+    {
+     "kilde": "forskrift-2023-10-13-1632",
+     "eid": "§16",
+     "tekst": "Tilsyn med barn i fosterhjem: Fosterhjemskommunen skal føre tilsyn med at barnet får forsvarlig omsorg, og at forutsetningene i vedtaket følges opp. Dette omfatter også tilsyn med at barnets etniske, kulturelle, språklige og religiøse bakgrunn ivaretas på en hensiktsmessig måte, herunder samiske barns særskilte rettigheter. Fosterhjemskommunen skal føre tilsyn med barn i fosterhjem fra barnet flytter inn i fosterhjemmet, og frem til barnet fyller 18 år. Det skal gå klart frem av fosterhjemskommunens delegasjonsreglement hvilken instans i kommunen som skal føre tilsynet. Fosterhjemskommunen og omsorgskommunen kan skriftlig avtale at omsorgskommunen skal føre tilsyn. Omsorgskommunen skal ved godkjenning av fosterhjemmet, orientere både barnet og fosterforeldrene om fosterhjemskommunens ansvar for tilsynet og hvem som skal føre tilsyn. Barnet skal informeres om at det når som helst kan ta opp problemer i fosterhjemmet e"
+    },
+    {
+     "kilde": "forskrift-2023-10-13-1632",
+     "eid": "§19",
+     "tekst": "Rapportering: Tilsynspersonen skal utarbeide rapport etter hvert tilsyn. Rapporten skal gi en vurdering av barnets situasjon i fosterhjemmet, og skal omtale hva vurderingene av barnets situasjon bygger på hvordan barnet er gitt mulighet til å uttrykke sine synspunkter, om det har vært samtaler med barnet og innholdet i disse om det bør innhentes ytterligere informasjon fra miljøer som barnet er i. Rapporten sendes umiddelbart til fosterhjemskommunen som kontrollerer at rapporten gir tilstrekkelig informasjon til at formålet med tilsynet må anses ivaretatt. Dersom tilsynspersonen vurderer at det er alvorlige mangler ved barnets omsorgssituasjon i fosterhjemmet skal rapporten samtidig sendes i kopi til barnevernstjenesten i omsorgskommunen. Har rapporten mangler, skal tilsynspersonen skrive tilleggsrapport, og om nødvendig foreta supplerende vurderinger. Fosterhjemskommunen videresender godkjent rapport"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnevern",
+     "tittel": "Klage over vedtak frå barnevernstenesta (også barn sin klage)",
+     "hjemmel_tekst": "barnevernsloven § 12-9",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Akuttvedtak og saker for barneverns- og helsenemnda (§ 12-9 tredje ledd) går ikke til statsforvalteren; undersøkelsen er ikke et vedtak."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9/ledd-1",
+     "tekst": "Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gjelder barne-, ungdoms- og familieetatens vedtak om oppfølging etter § 11-3. Også avgjørelse om individuell plan etter § 15-9 kan påklages til sta"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 27,
+    "titler": [
+     {
+      "tittel": "Rapport etter tilsyn med barn i fosterhjem",
+      "antall": 6
+     },
+     {
+      "tittel": "Rapport fra tilsyn i fosterhjem",
+      "antall": 2
+     },
+     {
+      "tittel": "Rapport frå tilsynsførar",
+      "antall": 2
+     },
+     {
+      "tittel": "Rapport fra tilsynsfører",
+      "antall": 1
+     },
+     {
+      "tittel": "Oversikt over tilsynsbesøk i fosterheimen",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport etter tilsynsbesøk i fosterheim",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsynsrapport barnevern",
+      "antall": 1
+     },
+     {
+      "tittel": "Bli fosterhjem - registrering",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsynsrapport for fosterhjem",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnevern tilsynsførerrapport - Fosterhjem",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsynsrapport for barn i fosterhjem",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport fra fosterhjemmet",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsynsrapport etter tilsyn med barn i fosterheim",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport fra tilsynsfører - fosterhjem",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport etter tilsyn med barn i fosterheim",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport fra tilsynsbesøk i fosterhjem",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsynsfører - rapport",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnevernet - Tilsynsrapport",
+      "antall": 1
+     },
+     {
+      "tittel": "Barn og familie - rapport - tilsynsførar",
+      "antall": 1
+     },
+     {
+      "tittel": "Barneverntjenesten - Rapport fra tilsyn i fosterhjem",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bv-ettervern",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Ettervern",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Hjelpe unge voksne som har hatt barnevernstiltak.",
+   "resultat": "Vedtak om hjelpetiltak for ungdom over 18 år (enkeltvedtak).",
+   "malgruppe": [
+    "Ungdom 18–25 år"
+   ],
+   "hjemmel_tekst": "bvl § 3-6",
+   "hjemler": [
+    {
+     "kilde": "lov-2021-06-18-97",
+     "eid": "§3-6",
+     "tekst": "Hjelpetiltak til ungdom over 18 år: Tiltak som er iverksatt før en ungdom har fylt 18 år, skal videreføres eller erstattes av andre tiltak når ungdommen samtykker og har behov for hjelp eller støtte fra barnevernstjenesten til en god overgang til voksenlivet. Tiltak kan iverksettes selv om ungdommen har vært uten tiltak en periode. I god tid før ungdommen fyller 18 år, skal barnevernstjenesten ta kontakt med ungdommen for å vurdere om tiltak skal videreføres eller erstattes av andre tiltak. Avgjørelse om at tiltak skal videreføres, erstattes eller opphøre, er enkeltvedtak. Tiltak kan iverksettes frem til ungdommen fyller 25 år. Det er barnevernstjenesten i den kommunen som sist iverksatte tiltak før ungdommen fylte 18 år, som har ansvaret for tiltak etter denne bestemmelsen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnevern",
+     "tittel": "Klage over vedtak frå barnevernstenesta (også barn sin klage)",
+     "hjemmel_tekst": "barnevernsloven § 12-9",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Akuttvedtak og saker for barneverns- og helsenemnda (§ 12-9 tredje ledd) går ikke til statsforvalteren; undersøkelsen er ikke et vedtak."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2021/06/18/97/nor/§12-9/ledd-1",
+     "tekst": "Barnevernstjenestens vedtak kan påklages til statsforvalteren. Det samme gjelder barne-, ungdoms- og familieetatens vedtak om oppfølging etter § 11-3. Også avgjørelse om individuell plan etter § 15-9 kan påklages til sta"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "int-intro",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Introduksjonsprogram",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi nyankomne innvandrere grunnleggende kvalifisering for arbeid eller utdanning og økonomisk selvstendighet.",
+   "resultat": "Vedtak om program og stønad.",
+   "malgruppe": [
+    "Innvandrere 18–55 år med oppholdstillatelse etter integreringsloven § 9 (flyktninger, kollektiv beskyttelse, familiemedlemmer m.fl.) som er bosatt i kommunen etter avtale eller unntatt fra avtalekravet, og som har bodd i en kommune i mindre enn to år"
+   ],
+   "hjemmel_tekst": "integreringsloven § 8, § 12, § 13, § 19",
+   "hjemler": [
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§8",
+     "tekst": "Målgruppe for introduksjonsprogrammet: Innvandrere mellom 18 og 55 år som har fått innvilget en oppholdstillatelse som nevnt i § 9, og som er bosatt i kommunen etter avtale med integreringsmyndighetene, har rett og plikt til å delta i introduksjonsprogram. Alderen da oppholdstillatelsen ble innvilget er avgjørende for om personen omfattes av første punktum. Personen må ha bodd i en kommune med en oppholdstillatelse nevnt i § 9 i mindre enn to år når vedtak etter § 12 treffes. Kravet om å være bosatt etter avtale gjelder ikke personer som har fått oppholdstillatelse som nevnt i § 9 første ledd bokstav f og g. Kravet gjelder heller ikke for personer som får innvilget oppholdstillatelse som nevnt i § 9 første ledd bokstav a etter å ha hatt en oppholdstillatelse som nevnt i § 9 første ledd bokstav f. Kommunen kan tilby introduksjonsprogram til innvandrere med oppholdstillatelse etter utlendingsloven kapittel 6 som er familiemedle"
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§12",
+     "tekst": "Ansvar for introduksjonsprogrammet: Kommunen skal sørge for introduksjonsprogram etter dette kapittelet. Kommunen skal treffe vedtak om og sørge for oppstart av introduksjonsprogram til innvandrere som omfattes av § 8 første ledd, så snart som mulig og senest innen tre måneder etter bosetting eller etter at det fremsettes krav om program."
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§13",
+     "tekst": "Introduksjonsprogram for deltagere med utdanning på videregående nivå eller høyere: Introduksjonsprogrammet for deltagere med utdanning på videregående nivå eller høyere skal kvalifisere for arbeid eller forberede for utdanning over videregående nivå eller yrkesfaglig rekvalifisering etter opplæringslova § 18-4. Programmet for deltagere over 55 år skal kvalifisere for arbeid. Kommunen skal sette et sluttmål for den enkeltes deltagelse i introduksjonsprogrammet. Introduksjonsprogrammet skal være helårig og på fulltid og vare i inntil tolv måneder. Programmet kan ikke forlenges."
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§19",
+     "tekst": "Rett til introduksjonsstønad: Deltagere i introduksjonsprogram har rett til introduksjonsstønad."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-integrering",
+     "tittel": "Klage over vedtak etter integreringslova",
+     "hjemmel_tekst": "integreringsloven § 47",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak truffet etter loven kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 37,
+    "titler": [
+     {
+      "tittel": "Introduksjonsprogram - påmelding",
+      "antall": 7
+     },
+     {
+      "tittel": "Praksisplass til flyktningar",
+      "antall": 2
+     },
+     {
+      "tittel": "Velferdspermisjon introduksjonsprogrammet",
+      "antall": 1
+     },
+     {
+      "tittel": "Egenmelding introduksjonsprogrammet",
+      "antall": 1
+     },
+     {
+      "tittel": "Religiøse høytidsdager introduksjonsprogrammet",
+      "antall": 1
+     },
+     {
+      "tittel": "Fødsels- og omsorgspermisjon introduksjonsprogrammet",
+      "antall": 1
+     },
+     {
+      "tittel": "Voksenopplæring - permisjon fra introduksjonsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Introduksjonsprogram for nyankomne flyktningar og innvandrarar - søknad om deltaking",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding introduksjonsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Fråværsskjema - deltakar opplæring og integrering",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om utvida introduksjonsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Flyktningstjenesten - Søknad om deltakelse på Modum kommunes Introduksjonsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Jobb til flyktninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Introduksjonsprogram-påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Søke om deltagelse i introduksjonsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Introduksjonsprogrammet med norskopplæring - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon - Voksenopplæring og introduksjonsprogrammet",
+      "antall": 1
+     },
+     {
+      "tittel": "Arbeidspraksis for flyktningar - for arbeidsgivar",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om utvidelse av introduksjonsprogram og / eller utvidet norskopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon fra norskopplæring eller introduksjonsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon integreringsprogram og/eller opplæring i norsk",
+      "antall": 1
+     },
+     {
+      "tittel": "Trykk på denne lenka for å melde deg på introduksjonsprogrammet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon fra introduksjonsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Digital ettersendelse til introduksjonsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på introduksjonsprogram",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "int-norsk",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplæring i norsk og samfunnskunnskap",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi innvandrere norskferdigheter og samfunnskunnskap.",
+   "resultat": "Vedtak om opplæring.",
+   "malgruppe": [
+    "Innvandrere 18–67 år med rett eller plikt"
+   ],
+   "hjemmel_tekst": "integreringsloven § 26, § 30",
+   "hjemler": [
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§26",
+     "tekst": "Målgruppe for opplæring i norsk og samfunnskunnskap: Innvandrere mellom 18 og 67 år som har fått innvilget en oppholdstillatelse som nevnt i § 27 har rett og plikt til å delta i opplæring i norsk og samfunnskunnskap. Retten og plikten til opplæring inntrer når oppholdstillatelsen innvilges, eller ved ankomst til Norge for personer som har fått innvilget oppholdstillatelsen før innreise. For personer med oppholdstillatelse nevnt i § 9 første ledd bokstav d inntrer retten og plikten ved førstegangs fornyelse av tillatelsen. For personer med oppholdstillatelse nevnt i § 9 første ledd bokstav e inntrer retten og plikten på tidspunktet personen bosettes etter avtale mellom kommunen og integreringsmyndighetene. I særlige tilfeller kan retten og plikten inntre fra det tidspunktet krav om opplæring settes frem. Departementet kan gi forskrift om hva som skal anses som særlige tilfeller. Innvandrere mellom 18 og 67 år som har fått innvilget en oppho"
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§30",
+     "tekst": "Ansvar for opplæring i norsk og samfunnskunnskap: Kommunen skal treffe vedtak om og sørge for opplæring i norsk og samfunnskunnskap til personer som omfattes av § 26 første og tredje ledd, og som er folkeregistrert i kommunen. Dette gjelder også for personer i målgruppen som bor midlertidig på asylmottak i kommunen. Fylkeskommunen skal sørge for opplæring i norsk og samfunnskunnskap til personer som omfattes av § 26 første ledd, og som går i videregående opplæring etter opplæringslova på fulltid. Fylkeskommunen skal sørge for opplæring i norsk og samfunnskunnskap til personer som mottar tilbud som kombinerer grunnskoleopplæring og videregående opplæring, dersom fylkeskommunen har hovedansvaret for tilbudet. Dersom ansvaret for tilbudet er delt mellom kommunen og fylkeskommunen på en slik måte at det ikke kan fastslås hvem som har hovedansvaret, skal fylkeskommunen sørge for opplæringen i norsk og samfunnskunnskap, med mindre kommunen og"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-integrering",
+     "tittel": "Klage over vedtak etter integreringslova",
+     "hjemmel_tekst": "integreringsloven § 47",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak truffet etter loven kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 102,
+    "titler": [
+     {
+      "tittel": "Opplæring i norsk og samfunnskunnskap for voksne innvandrere - påmelding",
+      "antall": 11
+     },
+     {
+      "tittel": "Søknad om opplæring i norsk og samfunnskunnskap",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om kurs i norsk og 75 timer samfunnskunnskap",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknadsskjema om norskopplæring for voksne innvandrere",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om opplæring i norsk og samfunnsfag",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om norskopplæring",
+      "antall": 2
+     },
+     {
+      "tittel": "Norskopplæring",
+      "antall": 2
+     },
+     {
+      "tittel": "Påmelding til opplæring i norsk og samfunnskunnskap for vaksne innvandrarar",
+      "antall": 2
+     },
+     {
+      "tittel": "Kveldskurs i norsk - påmelding",
+      "antall": 2
+     },
+     {
+      "tittel": "Norskopplæring for vaksne innvandrarar - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Norsk med samfunnskunnskap eller forberedende opplæring for voksne (FOV)",
+      "antall": 1
+     },
+     {
+      "tittel": "Voksenopplæring - søknad om norskkurs eller grunnskoleopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Horten kommunale voksenopplæring - søknad om norskkurs",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om norskopplæring (KF-816)",
+      "antall": 1
+     },
+     {
+      "tittel": "SØKNAD OM OPPLÆRING I NORSK FOR VOKSNE INNVANDRERE",
+      "antall": 1
+     },
+     {
+      "tittel": "Voksenopplæring - norsk og/eller samfunnskunnskap 75 timer (SK-013)",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til norskkurs",
+      "antall": 1
+     },
+     {
+      "tittel": "Avtale om deltagelse på kurs i norsk og sammfunnskunnskap for voksne innvandrere",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om opplæring i norsk og sammfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Ås læringssenter - Norskopplæring søknadsskjema (PDF)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon integreringsprogram og/eller opplæring i norsk",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon - Voksenopplæring og introduksjonsprogrammet",
+      "antall": 1
+     },
+     {
+      "tittel": "Introduksjonsprogrammet med norskopplæring - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Norskopplæring/Application for Norwegian language course - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Kurs i samfunnskunnskap etter bestilling fra andre kommuner - påmelding",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "int-fritak",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Fritak fra opplæring i norsk og samfunnskunnskap",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Unnta personer som har tilstrekkelige ferdigheter eller særlige grunner.",
+   "resultat": "Vedtak om fritak.",
+   "malgruppe": [
+    "Innvandrere med plikt til opplæring"
+   ],
+   "hjemmel_tekst": "integreringsloven § 29",
+   "hjemler": [
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§29",
+     "tekst": "Fritak fra plikt til deltagelse i opplæring i norsk og samfunnskunnskap: Personer som kan dokumentere et minimum av kunnskaper i norsk eller samisk kan etter søknad fritas fra plikten til å delta i opplæring i norsk. Personer som kan dokumentere et minimum av kunnskaper om det norske samfunnet kan etter søknad fritas fra plikten til å delta i opplæring i samfunnskunnskap. Det kan gis fritak dersom det foreligger særlige helsemessige eller andre tungtveiende årsaker som hindrer deltagelse i opplæringen. Departementet kan gi forskrift om fritak fra plikten til deltagelse i opplæring i norsk og samfunnskunnskap."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-integrering",
+     "tittel": "Klage over vedtak etter integreringslova",
+     "hjemmel_tekst": "integreringsloven § 47",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak truffet etter loven kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 38,
+    "titler": [
+     {
+      "tittel": "Norskopplæring - fritak fra plikt til opplæring i norsk og samfunnskunnskap - søknad",
+      "antall": 8
+     },
+     {
+      "tittel": "Norskopplæring - søknad om fritak frå plikt til opplæring i norsk og samfunnskunnskap",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om fritak fra plikt til opplæring i norsk/samfunnskunnskap",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om fritak fra plikt til å avlegge avsluttende prøve i norsk og samfunnskunnskap",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om fritak fra plikt til opplæring i norsk og samfunnskunnskap",
+      "antall": 2
+     },
+     {
+      "tittel": "Voksenopplæring - Søknad om fritak fra plikt til opplæring i norsk/samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak frå plikt til opplæring Norsk og samfunnsfag 010116-010121",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak frå plikt til opplæring Norsk og samfunnsfag før 01.01.2016",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak frå plikt til opplæring i Norsk og samfunnsfag etter 01.01.2021",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak fra opplæring i norsk og samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Ås læringssenter - Fritak fra plikt til norsk i henhold til introduksjonsloven (PDF)",
+      "antall": 1
+     },
+     {
+      "tittel": "Ås læringssenter - Fritak fra plikt til samfunnskunnskap i henhold til introduksjonsloven (PDF)",
+      "antall": 1
+     },
+     {
+      "tittel": "Ås læringssenter - Fritak fra plikt til norsk i henhold til integreringsloven (PDF)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak frå plikt til opplæring og eller prøver i norsk og samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak til opplæring i norsk og samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra plikt til samfunnskunnskap for personer med oppholdstillatelse etter 01.01.2016",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra plikt til norsk og samfunnskunnskap for personer med oppholdstillatelse før 01.01.2016",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra plikt til norskopplæring for personer med oppholdstillatelse etter 01.01.2016",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak i norsk og samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Voksenopplæring - søknad om fritak fra plikt til opplæring i norsk og samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra plikt til opplæring i norsk og/eller samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra plikt til opplæring i norsk og samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Voksenopplæring - Søknad om fritak fra plikt til opplæring i norsk og samfunnskunnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak i norsk og samfunnskunnskap (KF-695)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak fra plikt til opplæring i norsk og/eller samfunnskunnskap",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "alk-salg",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Salgsbevilling for alkohol",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Regulere salg av alkohol i butikk.",
+   "resultat": "Salgsbevilling (vanligvis for fire år).",
+   "malgruppe": [
+    "Næringsdrivende"
+   ],
+   "hjemmel_tekst": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)",
+   "hjemler": [
+    {
+     "kilde": "lov-1989-06-02-27",
+     "eid": "§1-7",
+     "tekst": "Bevilling for salg og skjenking: Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner. Før kommunestyret avgjør søknaden, skal det innhentes uttalelse fra sosialtjenesten og politiet. Det kan også innhentes uttalelse fra skatte- og avgiftsmyndighetene. I kommuner som har militær øvingsplass, skal uttalelse innhentes fra vedkommende militære avdeling. Kommunen kan pålegge søkeren å dokumentere de opplysninger som er nødvendige for å kunne ta stilling til om kravene i §§ 1-7b og 1-7c er oppfylt, herunder ved behov pålegge søkeren å legge frem finansieringsplan, driftsbudsjett og likvi"
+    },
+    {
+     "kilde": "lov-1989-06-02-27",
+     "eid": "§3-1",
+     "tekst": "Retten til salg av alkoholholdige drikker: Salg av alkoholholdig drikk gruppe 2 og 3 kan bare foretas av AS Vinmonopolet på grunnlag av kommunal bevilling, tillatelse som nevnt i § 3-1a eller bevilling etter § 3-1b eller § 3-1c. Salg av alkoholholdig drikk gruppe 1 kan bare foretas på grunnlag av kommunal bevilling, tillatelse som nevnt i § 3-1a eller bevilling etter § 3-1b eller § 3-1c. Det gjelder også der salget skal drives av et selskap som helt eller delvis eies av kommunen. Bevillingen gjelder for et bestemt lokale og en bestemt type virksomhet. AS Vinmonopolet kan ikke inneha bevilling til salg av alkoholholdig drikk som ikke omfattes av selskapets enerett etter første ledd eller tilvirkningsbevilling, og kan ikke drive engrossalg av alkoholholdig drikk. Bevilling til salg av alkoholholdig drikk med høyere alkoholinnhold enn 4,7 volumprosent til AS Vinmonopolet kan bare gis dersom det også gis bevilling til salg av annen a"
+    },
+    {
+     "kilde": "lov-1989-06-02-27",
+     "eid": "§3-1b",
+     "tekst": "Salg av alkoholholdig drikk tilvirket i egen virksomhet: Kommunal bevilling etter § 3-1 annet ledd kan, dersom kravene i § 1-7f første ledd er oppfylt, utvides til å omfatte innførsel eller tilvirkning for salg i egen virksomhet av alkoholholdig drikk gruppe 1 som ikke er tilsatt brennevin. Dersom også kravene i § 1-7f annet ledd er oppfylt, kan den også utvides til å omfatte tilvirkning for salg i egen virksomhet av alkoholholdig drikk gruppe 2. Kommunal bevilling etter § 3-1 annet ledd kan videre, dersom kravene i § 1-7f er oppfylt, omfatte salg i egen virksomhet av alkoholholdig drikk gruppe 2 tilvirket i henhold til statlig tilvirkningsbevilling etter kapittel 6. Bevillinger gitt for en bestemt del av året eller for en enkelt bestemt anledning, jf. § 1-6 annet ledd, kan ikke utvides til å omfatte tillatelse til innførsel eller tilvirkning for salg i egen virksomhet eller til å omfatte salg i egen virksomhet av alkoholholdig drikk gruppe 2 "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-alkohol",
+     "tittel": "Klage over kommunale vedtak etter alkohollova",
+     "hjemmel_tekst": "alkoholloven § 1-16",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bevilling for en enkelt anledning (§ 1-6) og kunnskapsprøven er ikke nevnt i § 1-16 og klages til kommunens eget klageorgan."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
+     "tekst": "Kommunens enkeltvedtak etter § 1-8 og kap. 3, 4 og 7 kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 645,
+    "titler": [
+     {
+      "tittel": "Salgsbevilling - søknad om bevilling til salg av alkoholholdig drikk gruppe 1",
+      "antall": 50
+     },
+     {
+      "tittel": "Omsetningsoppgave for alkohol - salgsbevilling",
+      "antall": 45
+     },
+     {
+      "tittel": "Omsetningsoppgave for alkohol",
+      "antall": 38
+     },
+     {
+      "tittel": "Bevilling - melding om endringer",
+      "antall": 37
+     },
+     {
+      "tittel": "Søknad om salgsbevilling",
+      "antall": 32
+     },
+     {
+      "tittel": "Salsløyve for alkohol",
+      "antall": 25
+     },
+     {
+      "tittel": "Omsetningsoppgave for alkoholholdig drikk",
+      "antall": 24
+     },
+     {
+      "tittel": "Omsetningsoppgave for alkohol (KF-134)",
+      "antall": 23
+     },
+     {
+      "tittel": "Salgsbevilling for alkohol (KF-124)",
+      "antall": 21
+     },
+     {
+      "tittel": "Salgsbevilling for alkohol",
+      "antall": 21
+     },
+     {
+      "tittel": "Salgsbevilling - søknad om utvidet bevilling for gårdssalg (alkohol gr. 2)",
+      "antall": 15
+     },
+     {
+      "tittel": "Bevilling - omsetningsoppgave for alkoholholdig drikk",
+      "antall": 12
+     },
+     {
+      "tittel": "Salgsbevilling",
+      "antall": 12
+     },
+     {
+      "tittel": "Omsetningsoppgåve for alkoholhaldig drikk",
+      "antall": 11
+     },
+     {
+      "tittel": "Omsetnadsrapport for alkohol",
+      "antall": 6
+     },
+     {
+      "tittel": "Salgsbevilling - søknad",
+      "antall": 4
+     },
+     {
+      "tittel": "Salgs-, serverings- og/eller skjenkebevilling - Endring (KF-712)",
+      "antall": 4
+     },
+     {
+      "tittel": "Fornying av sals- og skjenkeløyver",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om salsløyve for alkohol",
+      "antall": 3
+     },
+     {
+      "tittel": "Endring av salgs- eller skjenkebevilling, styrer/stedfortreder",
+      "antall": 3
+     },
+     {
+      "tittel": "Salsløyve - alkohol",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om salgsbevilling for alkohol",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om bevilling",
+      "antall": 3
+     },
+     {
+      "tittel": "Bevilling - endring av eksisterende bevilling",
+      "antall": 3
+     },
+     {
+      "tittel": "Omsetningsoppgåve for alkohol (salsløyve)",
+      "antall": 3
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "alk-skjenk",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Skjenkebevilling (alminnelig)",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Regulere skjenking av alkohol.",
+   "resultat": "Skjenkebevilling.",
+   "malgruppe": [
+    "Serveringssteder"
+   ],
+   "hjemmel_tekst": "alkoholloven § 1-7, § 4-2",
+   "hjemler": [
+    {
+     "kilde": "lov-1989-06-02-27",
+     "eid": "§1-7",
+     "tekst": "Bevilling for salg og skjenking: Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner. Før kommunestyret avgjør søknaden, skal det innhentes uttalelse fra sosialtjenesten og politiet. Det kan også innhentes uttalelse fra skatte- og avgiftsmyndighetene. I kommuner som har militær øvingsplass, skal uttalelse innhentes fra vedkommende militære avdeling. Kommunen kan pålegge søkeren å dokumentere de opplysninger som er nødvendige for å kunne ta stilling til om kravene i §§ 1-7b og 1-7c er oppfylt, herunder ved behov pålegge søkeren å legge frem finansieringsplan, driftsbudsjett og likvi"
+    },
+    {
+     "kilde": "lov-1989-06-02-27",
+     "eid": "§4-2",
+     "tekst": "Omfanget av bevillingen.: Bevillingen kan gjelde alkoholholdig drikk gruppe 1, alkoholholdig drikk gruppe 1 og 2 eller all alkoholholdig drikk. Bevillingen kan være alminnelig eller bare gjelde skjenking til deltakere i sluttet selskap. Bevillingen kan utvides til å omfatte tilvirkning av alkoholholdig drikk som ikke er brennevin, eller til innførsel av slik alkoholholdig drikk som bevillingen gjelder, for skjenking i egen virksomhet. Bevillinger gitt for en bestemt del av året eller for en enkelt bestemt anledning, jf. § 1-6 annet ledd, kan ikke utvides til å omfatte tillatelse til innførsel for skjenking i egen virksomhet. Også statlige skjenkebevillinger kan utvides til å omfatte slik innførsel. Bestemmelsene i lovens kapittel 1 og 4 får anvendelse så langt de passer. Bevillingen gjelder for et bestemt lokale og en bestemt type virksomhet. Bevillingen kan for en enkelt anledning utvides til å gjelde også utenf"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-alkohol",
+     "tittel": "Klage over kommunale vedtak etter alkohollova",
+     "hjemmel_tekst": "alkoholloven § 1-16",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bevilling for en enkelt anledning (§ 1-6) og kunnskapsprøven er ikke nevnt i § 1-16 og klages til kommunens eget klageorgan."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
+     "tekst": "Kommunens enkeltvedtak etter § 1-8 og kap. 3, 4 og 7 kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 695,
+    "titler": [
+     {
+      "tittel": "Omsetningsoppgave for alkohol - skjenkebevilling",
+      "antall": 46
+     },
+     {
+      "tittel": "Skjenkebevilling - søknad",
+      "antall": 45
+     },
+     {
+      "tittel": "Omsetningsoppgave for alkohol",
+      "antall": 38
+     },
+     {
+      "tittel": "Bevilling - melding om endringer",
+      "antall": 37
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkebevilling - søknad",
+      "antall": 27
+     },
+     {
+      "tittel": "Omsetningsoppgave for alkoholholdig drikk",
+      "antall": 24
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling",
+      "antall": 23
+     },
+     {
+      "tittel": "Omsetningsoppgave for alkohol (KF-134)",
+      "antall": 23
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkebevilling (KF-123)",
+      "antall": 20
+     },
+     {
+      "tittel": "Serverings- og skjenkebevilling",
+      "antall": 17
+     },
+     {
+      "tittel": "Bevilling - omsetningsoppgave for alkoholholdig drikk",
+      "antall": 12
+     },
+     {
+      "tittel": "Omsetningsoppgåve for alkoholhaldig drikk",
+      "antall": 11
+     },
+     {
+      "tittel": "Søknad om serverings- og skjenkebevilling",
+      "antall": 8
+     },
+     {
+      "tittel": "Skjenkebevilling",
+      "antall": 8
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkebevilling",
+      "antall": 7
+     },
+     {
+      "tittel": "Skjenke- og serveringsbevilling",
+      "antall": 6
+     },
+     {
+      "tittel": "Søknad om skjenkeløyve",
+      "antall": 6
+     },
+     {
+      "tittel": "Omsetnadsrapport for alkohol",
+      "antall": 6
+     },
+     {
+      "tittel": "Alminnelig skjenkebevilling",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om serveringsløyve eller skjenke- og serveringsløyve",
+      "antall": 5
+     },
+     {
+      "tittel": "Servering- og skjenkeløyve - fast løyve",
+      "antall": 4
+     },
+     {
+      "tittel": "Salgs-, serverings- og/eller skjenkebevilling - Endring (KF-712)",
+      "antall": 4
+     },
+     {
+      "tittel": "Servering- og /eller skjenkebevilling",
+      "antall": 4
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkjeløyve",
+      "antall": 4
+     },
+     {
+      "tittel": "Endring av salgs- eller skjenkebevilling, styrer/stedfortreder",
+      "antall": 3
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "alk-enkelt",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Skjenkebevilling for en enkelt anledning",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Tillate skjenking ved ett arrangement.",
+   "resultat": "Bevilling for én anledning.",
+   "malgruppe": [
+    "Arrangører"
+   ],
+   "hjemmel_tekst": "alkoholloven § 1-6 andre ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-1989-06-02-27",
+     "eid": "§1-6/ledd-2",
+     "tekst": "Kommunal bevilling til salg av annen alkoholholdig drikk enn nevnt i første ledd og til skjenking av alkoholholdig drikk kan gis for perioder inntil 4 år, og med opphør senest 30. september året etter at nytt kommunestyre tiltrer. Slike bevillinger kan dessuten gis for en bestemt del av året, og for en enkelt bestemt anledning."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
+     "tekst": "Kommunens enkeltvedtak etter § 1-8 og kap. 3, 4 og 7 kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 368,
+    "titler": [
+     {
+      "tittel": "Skjenkebevilling - søknad om bevilling for åpent arrangement (enkelt, bestemt anledning)",
+      "antall": 49
+     },
+     {
+      "tittel": "Skjenkebevilling - søknad om endrede vilkår for én enkelt anledning (når søker allerede har bevilling)",
+      "antall": 35
+     },
+     {
+      "tittel": "Skjenkebevilling - enkelt anledning/ambulerende (KF-112)",
+      "antall": 22
+     },
+     {
+      "tittel": "Skjenkebevilling - søknad om bevilling for enkeltanledning",
+      "antall": 18
+     },
+     {
+      "tittel": "Skjenkebevilling - enkeltanledning/ambulerende",
+      "antall": 13
+     },
+     {
+      "tittel": "Skjenkebevilling - ambulerende eller enkeltanledning",
+      "antall": 9
+     },
+     {
+      "tittel": "Skjenkebevilling - enkelt anledning/ambulerende",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling for enkeltanledning",
+      "antall": 4
+     },
+     {
+      "tittel": "Skjenkeløyve for enkelthøve/ambulerande",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling - ambulerende eller enkeltanledning",
+      "antall": 3
+     },
+     {
+      "tittel": "Skjenkjeløyve - einskild høve / ambulerande (KF-112)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om utvidet skjenketid under fotball-VM 2026",
+      "antall": 3
+     },
+     {
+      "tittel": "Skjenkeløyve for einskildhøve",
+      "antall": 3
+     },
+     {
+      "tittel": "Skjenkebevilling - enkelt anledning og ambulerende",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling for en enkeltanledning",
+      "antall": 2
+     },
+     {
+      "tittel": "Bevilling - søknad om endrede vilkår for en enkeltanledning når søker allerede har skjenkebevilling",
+      "antall": 2
+     },
+     {
+      "tittel": "Skjenkebevilling for en enkelt anledning",
+      "antall": 2
+     },
+     {
+      "tittel": "Utvidet skjenkebevilling for enkelt anledning -utekonsert, skjenkeområde m.m.",
+      "antall": 2
+     },
+     {
+      "tittel": "Skjenkebevilling for ei enkelt anledning",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling for enkelthøve - opent arrangement",
+      "antall": 2
+     },
+     {
+      "tittel": "Omsetningsoppgåve for enkelthøve",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling for enkelthøve – lukka arrangement (ambulerande skjenkebevilling)",
+      "antall": 2
+     },
+     {
+      "tittel": "Skjenkebevilling - enkelt anledning",
+      "antall": 2
+     },
+     {
+      "tittel": "Skjenkebevilling - utvidelse av skjenketid eller -areal for enkeltanledning - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling for en enkelt anledning",
+      "antall": 2
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "alk-ambulerende",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Tillate skjenking i sluttet selskap på ulike steder.",
+   "resultat": "Godkjenning av skjenking etter kommunens ambulerende bevilling for en enkelt anledning.",
+   "malgruppe": [
+    "Arrangører av sluttede selskap"
+   ],
+   "hjemmel_tekst": "alkoholloven § 4-5",
+   "hjemler": [
+    {
+     "kilde": "lov-1989-06-02-27",
+     "eid": "§4-5",
+     "tekst": "Ambulerende skjenkebevilling.: Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested, og kan tillate at en eller flere av disse bevillinger blir utøvd på et sted eller steder som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap. En ambulerende bevilling kan ikke utvides til å omfatte tilvirkning eller innførsel av alkoholholdig drikk for skjenking i egen virksomhet."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-alkohol",
+     "tittel": "Klage over kommunale vedtak etter alkohollova",
+     "hjemmel_tekst": "alkoholloven § 1-16",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bevilling for en enkelt anledning (§ 1-6) og kunnskapsprøven er ikke nevnt i § 1-16 og klages til kommunens eget klageorgan."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
+     "tekst": "Kommunens enkeltvedtak etter § 1-8 og kap. 3, 4 og 7 kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 232,
+    "titler": [
+     {
+      "tittel": "Skjenkebevilling - søknad om bevilling for lukket selskap (ambulerende)",
+      "antall": 48
+     },
+     {
+      "tittel": "Skjenkebevilling - enkelt anledning/ambulerende (KF-112)",
+      "antall": 22
+     },
+     {
+      "tittel": "Skjenkebevilling - enkeltanledning/ambulerende",
+      "antall": 13
+     },
+     {
+      "tittel": "Skjenkebevilling - ambulerende eller enkeltanledning",
+      "antall": 9
+     },
+     {
+      "tittel": "Skjenkebevilling - enkelt anledning/ambulerende",
+      "antall": 4
+     },
+     {
+      "tittel": "Skjenkeløyve for enkelthøve/ambulerande",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling - ambulerende eller enkeltanledning",
+      "antall": 3
+     },
+     {
+      "tittel": "Skjenkebevilling - enkelt anledning og ambulerende",
+      "antall": 3
+     },
+     {
+      "tittel": "Skjenkjeløyve - einskild høve / ambulerande (KF-112)",
+      "antall": 3
+     },
+     {
+      "tittel": "Ambulerende skjenkebevilling",
+      "antall": 3
+     },
+     {
+      "tittel": "Skjenkebevilling for enkeltanledning/ambulerende",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling for enkelthøve – lukka arrangement (ambulerande skjenkebevilling)",
+      "antall": 2
+     },
+     {
+      "tittel": "Skjenkebevilling - Enkeltanledning og ambulerende",
+      "antall": 2
+     },
+     {
+      "tittel": "Skjenkebevilling - ambulerende eller enkeltanledning (Jevnaker)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om ambulerande skjenkeløyve",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om ambulerende skjenkebevilling",
+      "antall": 2
+     },
+     {
+      "tittel": "Skjenkebevilling - ambulerende eller enkelt anledning",
+      "antall": 2
+     },
+     {
+      "tittel": "Skjenkebevilling ambulerende (lukket selskap) - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om skjenkeløyve ope arrangement/ ambulerande skjenkeløyve",
+      "antall": 1
+     },
+     {
+      "tittel": "Ambulerande-, enkelthøve eller utvida skjenkeløyve",
+      "antall": 1
+     },
+     {
+      "tittel": "Skjenkjeløyve - einskild høve / ambulerande",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skjenkebevilling for en enkelt anledning/ambulerende bevilling",
+      "antall": 1
+     },
+     {
+      "tittel": "Skjenkebevilling - Ambulerende/enkeltanledning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skjenkeløyve til arrangement og lukka lag",
+      "antall": 1
+     },
+     {
+      "tittel": "Skjenkeløyve for einskildhøve og ambulerande løyve",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "alk-kunnskapsprove",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Kunnskapsprøven etter alkoholloven",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Dokumentere at styrer og stedfortreder kjenner regelverket.",
+   "resultat": "Bestått prøve.",
+   "malgruppe": [
+    "Styrere og stedfortredere"
+   ],
+   "hjemmel_tekst": "alkoholloven § 1-7c tredje ledd; alkoholforskriften § 5-2 første ledd, § 5-2 fjerde ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-1989-06-02-27",
+     "eid": "§1-7c/ledd-3",
+     "tekst": "Styrer og stedfortreder må være over 20 år og ha dokumentert kunnskap om alkoholloven og bestemmelser gitt i medhold av den. Dokumentasjonskravet gjelder ikke ved tildeling av bevilling for en enkelt bestemt anledning etter § 1-6 annet ledd og ambulerende bevilling etter § 4-5."
+    },
+    {
+     "kilde": "forskrift-2005-06-08-538",
+     "eid": "§5-2/ledd-1",
+     "tekst": "Kommunen er ansvarlig for å avholde kunnskapsprøver for styrere og stedfortredere i virksomheter som har eller søker om kommunal salgs- eller skjenkebevilling, og for sine kontrollører."
+    },
+    {
+     "kilde": "forskrift-2005-06-08-538",
+     "eid": "§5-2/ledd-4",
+     "tekst": "Kommunen kan avholde kunnskapsprøver for kandidater uten tilknytning til virksomhet med bevilling."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1989/06/02/27/nor/§1-16/ledd-1",
+     "tekst": "Kommunens enkeltvedtak etter § 1-8 og kap. 3, 4 og 7 kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 41,
+    "titler": [
+     {
+      "tittel": "Kunnskapsprøven/etablererprøven - oppmelding",
+      "antall": 17
+     },
+     {
+      "tittel": "Kunnskapsprøve/etablerarprøve - oppmelding",
+      "antall": 4
+     },
+     {
+      "tittel": "Kunnskapsprøve om alkoholloven / etablererprøve - Oppmelding",
+      "antall": 2
+     },
+     {
+      "tittel": "Kunnskapsprøve om alkoholloven - Påmelding",
+      "antall": 2
+     },
+     {
+      "tittel": "Kunnskapsprøve om alkohollova / etablerarprøve - Oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til kunnskapsprøve/etablererprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøva / etablerarprøva - oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Bevilling - kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet – oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av tid til etablerarprøve/kunnskapsprøve (for skjenkebevilling) på Steinshamn",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av tid til etablerarprøve/kunnskapsprøve (for skjenkebevilling) på Sjøholt",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av tid til etablererprøve/kunnskapsprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve/ etablerarprøve- oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet – oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til etablererprøve/kunnskapsprøve - elektronisk skjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kunnskapsprøve/etablererprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til kunnskapsprøve/etablererprøve om alkoholloven",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve alkoholloven og/eller serveringsloven",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av tid til etablerarprøve/kunnskapsprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til kunnskapstest for alkohol/skjenking/serveringstest",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "serv-etablererprove",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Etablererprøven for serveringsvirksomhet",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Dokumentere at daglig leder kjenner regelverket.",
+   "resultat": "Bestått prøve.",
+   "malgruppe": [
+    "Daglige ledere av serveringssteder"
+   ],
+   "hjemmel_tekst": "serveringsloven § 5; forskrift om etablererprøve § 3",
+   "hjemler": [
+    {
+     "kilde": "lov-1997-06-13-55",
+     "eid": "§5",
+     "tekst": "Krav om etablererprøve: Serveringsstedets daglige leder må ha gjennomført en etablererprøve. Departementet kan i forskrift gi nærmere regler om innholdet i og gjennomføringen av etablererprøven, samt om kommunens adgang til å kreve gebyr for prøveavleggelsen."
+    },
+    {
+     "kilde": "forskrift-2000-01-18-46",
+     "eid": "§3",
+     "tekst": "Prøvemyndighet: Kommunen er ansvarlig for å avholde og rette etablererprøven for daglig leder i serveringssteder i kommunen som har eller søker om serveringsbevilling. Kommunen kan også avholde etablererprøve for kandidater uten tilknytning til virksomhet. Flere kommuner kan samarbeide om et felles opplegg for avholdelse av etablererprøven."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§27/ledd-1",
+     "tekst": "Kommunens vedtak etter denne lov kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 41,
+    "titler": [
+     {
+      "tittel": "Kunnskapsprøven/etablererprøven - oppmelding",
+      "antall": 17
+     },
+     {
+      "tittel": "Kunnskapsprøve/etablerarprøve - oppmelding",
+      "antall": 4
+     },
+     {
+      "tittel": "Kunnskapsprøve om alkoholloven / etablererprøve - Oppmelding",
+      "antall": 2
+     },
+     {
+      "tittel": "Kunnskapsprøva / etablerarprøva - oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til kunnskapstest for alkohol/skjenking/serveringstest",
+      "antall": 1
+     },
+     {
+      "tittel": "Etablererprøven for serveringsvirksomhet - Påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Etablererprøven - påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kunnskapsprøve/etablererprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til kunnskapsprøve/etablererprøve om alkoholloven",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til kunnskapsprøve/etablererprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av tid til etablerarprøve/kunnskapsprøve (for skjenkebevilling) på Sjøholt",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av tid til etablererprøve/kunnskapsprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av tid til etablerarprøve/kunnskapsprøve (for skjenkebevilling) på Steinshamn",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet – oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve/ etablerarprøve- oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Bevilling - kunnskapsprøve i alkoholloven / etablererprøven for serveringsvirksomhet – oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve alkoholloven og/eller serveringsloven",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av tid til etablerarprøve/kunnskapsprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunnskapsprøve om alkohollova / etablerarprøve - Oppmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til etablererprøve/kunnskapsprøve - elektronisk skjema",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "serv-bevilling",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Serveringsbevilling",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Sikre at serveringssteder drives av skikkede personer.",
+   "resultat": "Serveringsbevilling.",
+   "malgruppe": [
+    "Serveringssteder"
+   ],
+   "hjemmel_tekst": "serveringsloven § 3, § 8",
+   "hjemler": [
+    {
+     "kilde": "lov-1997-06-13-55",
+     "eid": "§3",
+     "tekst": "Bevilling: Den som vil gjøre seg næring av å drive serveringssted må ha serveringsbevilling gitt av kommunen. Bevilling skal gis dersom kravene i §§ 4 til 6, jf § 7, er oppfylt, og det ikke foreligger forhold som av politimessige hensyn gjør det utilrådelig at serveringsbevilling gis. Bevilling gis til den for hvis regning serveringsstedet drives. Den gjelder for det serveringssted som er nevnt i bevillingen. Kommunen kan sette som vilkår for bevillingen at krav i §§ 3 og 5 oppfylles innen en nærmere fastsatt tidsfrist."
+    },
+    {
+     "kilde": "lov-1997-06-13-55",
+     "eid": "§8",
+     "tekst": "Krav til søknaden: Den som vil etablere et serveringssted skal sende skriftlig søknad til kommunen. Søknaden skal inneholde følgende opplysninger: navn og adresse på den for hvis regning serveringsstedet skal drives. Dersom serveringsstedet drives av en juridisk person, skal det også gis opplysninger om organisasjonsnummer og eiersammensetning, angivelse av det sted hvor serveringsstedet skal drives, navn og adresse på daglig leder og personer som etter § 6 har vesentlig innflytelse på virksomheten, dokumentasjon av faglige kvalifikasjoner i henhold til § 5, skatteattest for den for hvis regning serveringsstedet skal drives. I tillegg kan kommunen, når den finner det påkrevet, kreve fremlagt: leiekontrakt, finansieringsplan, driftbudsjett og likviditetsbudsjett. Opplysningene som nevnt i andre ledd må kreves uten ugrunnet opphold etter at kommunen har mottatt søknad om serveringsbevilling. Serveringssteder"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1997/06/13/55/nor/§27/ledd-1",
+     "tekst": "Kommunens vedtak etter denne lov kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 415,
+    "titler": [
+     {
+      "tittel": "Serveringsbevilling - søknad",
+      "antall": 48
+     },
+     {
+      "tittel": "Søknad om serveringsbevilling",
+      "antall": 38
+     },
+     {
+      "tittel": "Bevilling - melding om endringer",
+      "antall": 37
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkebevilling - søknad",
+      "antall": 27
+     },
+     {
+      "tittel": "Serveringsbevilling",
+      "antall": 23
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkebevilling (KF-123)",
+      "antall": 20
+     },
+     {
+      "tittel": "Serverings- og skjenkebevilling",
+      "antall": 17
+     },
+     {
+      "tittel": "Serveringsløyve",
+      "antall": 9
+     },
+     {
+      "tittel": "Søknad om serveringsløyve",
+      "antall": 9
+     },
+     {
+      "tittel": "Søknad om serverings- og skjenkebevilling",
+      "antall": 8
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkebevilling",
+      "antall": 7
+     },
+     {
+      "tittel": "Skjenke- og serveringsbevilling",
+      "antall": 6
+     },
+     {
+      "tittel": "Søknad om serveringsløyve eller skjenke- og serveringsløyve",
+      "antall": 5
+     },
+     {
+      "tittel": "Servering- og /eller skjenkebevilling",
+      "antall": 4
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkjeløyve",
+      "antall": 4
+     },
+     {
+      "tittel": "Servering- og skjenkeløyve - fast løyve",
+      "antall": 4
+     },
+     {
+      "tittel": "Salgs-, serverings- og/eller skjenkebevilling - Endring (KF-712)",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om serverings- og skjenkeløyve",
+      "antall": 3
+     },
+     {
+      "tittel": "Serveringsbevilling (KF-267)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om bevilling",
+      "antall": 3
+     },
+     {
+      "tittel": "Bevilling - endring av eksisterende bevilling",
+      "antall": 3
+     },
+     {
+      "tittel": "Serverings- og/eller skjenkebevilling (KF-301)",
+      "antall": 3
+     },
+     {
+      "tittel": "Serverings- og skjenkebevilling - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Endring av styrar/avløysar etter serverings- og alkohollova",
+      "antall": 2
+     },
+     {
+      "tittel": "Endringsmelding for serveringsbevilling",
+      "antall": 2
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  }
+ ]
+}

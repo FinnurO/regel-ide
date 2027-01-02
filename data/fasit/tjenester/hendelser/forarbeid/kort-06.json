@@ -1,0 +1,2997 @@
+{
+ "batch": 6,
+ "kort": [
+  {
+   "id": "fk:vgo-sprak",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Særskild språkopplæring i vidaregåande opplæring",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi elevar med anna morsmål enn norsk og samisk nok norskferdigheiter til å følgje opplæringa.",
+   "resultat": "Vedtak om særskild språkopplæring (forsterka norsk, morsmål, tospråkleg fagopplæring).",
+   "malgruppe": [
+    "elevar i vidaregåande opplæring med anna morsmål enn norsk og samisk"
+   ],
+   "hjemmel_tekst": "oppll. § 6-5",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§6-5",
+     "tekst": "Særskild språkopplæring i den vidaregåande opplæringa: Elevar med anna morsmål enn norsk og samisk har rett til særskild språkopplæring til dei kan norsk godt nok til å følgje den vanlege opplæringa. Særskild språkopplæring skal omfatte forsterka opplæring i norsk og, om det trengst, morsmålsopplæring, tospråkleg opplæring i fag eller begge delar. Fylkeskommunen skal jamleg vurdere om ein elev som har vedtak om særskild språkopplæring kan norsk godt nok til å følgje den vanlege opplæringa. Fylkeskommunen kan gjere vedtak om at eleven skal få opplæringa i morsmål på ein annan skole enn den eleven går på."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 3,
+    "titler": [
+     {
+      "tittel": "Takker nei til tilbud om særskilt språkopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Privatskoler: Melding om elev med behov for vedtak om særskilt språkopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til særskilt språkopplæring",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-innforing",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Innføringsopplæring for nykomne i vidaregåande opplæring",
+   "pliktart": "kompetanse",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi elevar som har budd kort tid i Noreg, eit forsvarleg opplæringstilbod som førebur dei på å følgje den ordinære vidaregåande opplæringa.",
+   "resultat": "Vedtak om innføringsopplæring (med samtykke).",
+   "malgruppe": [
+    "elevar i vidaregåande opplæring som har budd kort tid i Noreg og har vedtak om særskild språkopplæring"
+   ],
+   "hjemmel_tekst": "oppll. § 6-6",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§6-6",
+     "tekst": "Innføringsopplæring for elevar i den vidaregåande opplæringa som har budd kort tid i Noreg: Fylkeskommunen kan gi elevar som har budd kort tid i Noreg og har fått vedtak om særskild språkopplæring, heile eller delar av opplæringa i særskilde grupper eller klassar eller på særskilde skolar. Fylkeskommunen kan berre gi slik innføringsopplæring dersom eleven samtykkjer. Kravet til samtykke gjeld likevel ikkje dersom opplæring gjennom eit særskilt organisert tilbod er nødvendig for å gi nykomne elevar eit forsvarleg opplæringstilbod i ein situasjon der det kjem svært mange fordrivne frå Ukraina. Fylkeskommunen kan gjere vedtak om innføringsopplæring for ein elev for opp til eitt år om gongen, i til saman opp til to år. I vedtaket kan det gjerast unntak frå læreplanar i fag, jf. § 1-4 andre ledd, og fag- og timefordelinga, jf. § 1-6 fjerde ledd."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 1,
+    "titler": [
+     {
+      "tittel": "Minoritetsspråklig som søker videregående opplæring",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-ito",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Individuelt tilrettelagd opplæring i vidaregåande opplæring",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi elevar som ikkje har tilfredsstillande utbytte, eit forsvarleg opplæringstilbod.",
+   "resultat": "Vedtak om individuelt tilrettelagd opplæring etter sakkunnig vurdering.",
+   "malgruppe": [
+    "elevar i vidaregåande opplæring som ikkje har eller kan få tilfredsstillande utbytte av den ordinære opplæringa"
+   ],
+   "hjemmel_tekst": "oppll. § 11-6, § 11-7",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-6",
+     "tekst": "Individuelt tilrettelagd opplæring: Elevar har rett til individuelt tilrettelagd opplæring dersom dei treng det for å få tilfredsstillande utbytte av opplæringa. I vurderinga av kva for opplæringstilbod som skal givast, skal det særleg leggjast vekt på utviklingsutsiktene til eleven. Opplæringstilbodet skal utformast slik at det samla kan gi eleven tilfredsstillande utbytte av opplæringa samanlikna med andre elevar og i tråd med dei opplæringsmåla som er realistiske for eleven."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-7",
+     "tekst": "Vedtak om individuelt tilrettelagd opplæring og krav om sakkunnig vurdering: Før kommunen eller fylkeskommunen avgjer om ein elev har krav på individuelt tilrettelagd opplæring, skal dei hente inn ei sakkunnig vurdering frå den pedagogisk-psykologiske tenesta. Den pedagogisk-psykologiske tenesta skal ta stilling til om eleven treng individuelt tilrettelagd opplæring. Dersom eleven også treng personleg assistanse eller fysisk tilrettelegging etter §§ 11-4 og 11-5, skal den sakkunnige vurderinga gi ei heilskapleg vurdering av kva for tilrettelegging eleven treng. Kommunen og fylkeskommunen kan berre fråvike den sakkunnige vurderinga dersom dei kjem til at eleven kan få tilfredsstillande utbytte av opplæringa på ein annan måte. Ei slik avgjerd skal vere grunngitt i vedtaket. I vedtak om individuelt tilrettelagd opplæring kan det gjerast unntak frå reglane om innhaldet i og organiseringa av opplæringa. Eleven eller foreldra må samtykkje før kommunen eller fylkeskommu"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 6,
+    "titler": [
+     {
+      "tittel": "Avgangselever med sterk nedsatt funksjonsevne",
+      "antall": 1
+     },
+     {
+      "tittel": "Privatskoler: Melding om elev med behov for vedtak om individuelt tilrettelagt opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til individuelt tilrettelagt opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke - endring til et mindre fullstendig opplæringsløp",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad - enkeltvedtak for elever i privatskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Takker nei til hele eller deler av tilbud om individuelt tilrettelagt opplæring",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-ppt",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Pedagogisk-psykologisk teneste for vidaregåande opplæring",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi elevar som kan ha behov for tilrettelegging, eit inkluderande og godt tilrettelagt opplæringstilbod, og sikre eit sakkunnig grunnlag for vedtak om individuell tilrettelegging (oppll. § 11-13).",
+   "resultat": "Sakkunnig vurdering og rettleiing.",
+   "malgruppe": [
+    "elevar, lærlingar og vaksne i vidaregåande opplæring med behov for tilrettelegging",
+    "vidaregåande skolar"
+   ],
+   "hjemmel_tekst": "oppll. § 11-13",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-13",
+     "tekst": "Pedagogisk-psykologisk teneste: Kommunen og fylkeskommunen skal ha ei pedagogisk-psykologisk teneste. Den pedagogisk-psykologiske tenesta skal samarbeide med og støtte skolane i det førebyggjande arbeidet for å gi eit inkluderande opplæringstilbod til elevar som kan ha behov for tilrettelegging av opplæringa. Tenesta skal støtte og rettleie skolane i å greie ut behov for tilrettelegging av opplæringa og i å setje inn tiltak så tidleg som mogleg når det trengst hjelpe til med kompetanseutvikling og organisasjonsutvikling slik at opplæringstilbodet blir så inkluderande og godt tilrettelagt som mogleg Der lova eller forskrift til lova krev sakkunnig vurdering, er det den pedagogisk-psykologiske tenesta som skal utarbeide vurderinga. Departementet kan gi forskrift om i kva andre tilfelle den pedagogisk-psykologiske tenesta skal utarbeide sakkunnige vurderingar."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Henvisning til pedagogisk-psykologisk tjeneste for elever i videregående opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PPT for elever i privat videregående opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til pedagogisk psykologisk tjeneste (PPT)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til pedagogisk-psykologisk tjeneste for videregående opplæring",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-tilrettelegging",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Fysisk tilrettelegging, hjelpemiddel og personleg assistanse i vidaregåande opplæring",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at elevar som treng det, kan delta i opplæringa og få tilfredsstillande utbytte av ho.",
+   "resultat": "Vedtak om personleg assistanse, fysisk tilrettelegging, tekniske hjelpemiddel og opplæring i bruken av dei (for blinde og sterkt svaksynte også mobilitetsopplæring).",
+   "malgruppe": [
+    "elevar i vidaregåande opplæring som treng personleg assistanse, fysisk tilrettelegging eller tekniske hjelpemiddel"
+   ],
+   "hjemmel_tekst": "oppll. § 11-4, § 11-5",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-4",
+     "tekst": "Personleg assistanse: Elevar har rett til den personlege assistansen dei treng for å kunne delta i opplæringa og få tilfredsstillande utbytte av ho."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-5",
+     "tekst": "Fysisk tilrettelegging og tekniske hjelpemiddel: Elevar har rett til dei tekniske hjelpemidla og den fysiske tilrettelegginga dei treng for å kunne delta i opplæringa og få tilfredsstillande utbytte av ho. Elevane har også rett til nødvendig opplæring i bruk av slikt utstyr. Elevar som er blinde eller sterkt svaksynte, har rett til nødvendig opplæring i mobilitet slik at dei kan komme seg til og frå skolen og ta seg fram på skolen og i heimemiljøet."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 2,
+    "titler": [
+     {
+      "tittel": "Overgangsskjema om behov for tilrettelegging",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for tilrettelegging i vgo 2026/2027",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-skolemiljo",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Trygt og godt skolemiljø i vidaregåande skole (aktivitetsplikt)",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at kvar elev har eit trygt og godt psykososialt og fysisk skolemiljø.",
+   "resultat": "Undersøking og eigna tiltak når eleven ikkje har det trygt og godt, med skriftleg plan for tiltaka; vedtak i saker om det fysiske skolemiljøet.",
+   "malgruppe": [
+    "elevar i vidaregåande skole"
+   ],
+   "hjemmel_tekst": "oppll. § 12-2, § 12-4, § 12-7",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§12-2",
+     "tekst": "Retten til eit trygt og godt skolemiljø: Alle elevar har rett til eit trygt og godt skolemiljø som fremjar helse, inkludering, trivsel og læring."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§12-4",
+     "tekst": "Plikt til å sikre eit trygt og godt psykososialt skolemiljø (aktivitetsplikt og dokumentasjonsplikt): Alle som arbeider på skolen, skal følgje med på korleis elevane har det, og om mogleg gripe inn dersom nokon krenkjer ein elev. Alle som arbeider på skolen, skal melde frå til rektor dersom dei får mistanke om eller kjennskap til at ein elev ikkje har eit trygt og godt skolemiljø. Det gjeld også når ein elev seier sjølv at ho eller han ikkje har det trygt og godt. Skolen skal snarast undersøkje saka og rette opp situasjonen med eigna tiltak. Rektor skal melde frå til kommunen eller fylkeskommunen i alvorlege tilfelle. Skolen skal lage ein skriftleg plan for tiltaka i ei sak. I planen skal det stå kva problem tiltaka skal løyse kva tiltak skolen har planlagt når tiltaka skal gjennomførast kven som skal gjennomføre tiltaka når tiltaka skal evaluerast Skolen skal dokumentere kva som blir gjort for å oppfylle aktivitetsplikta etter første til andre ledd, i den forma og det omfanget som er nø"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§12-7",
+     "tekst": "Det fysiske miljøet: Alle elevar har rett til ein arbeidsplass som er tilpassa behova deira. Skolen skal innreiast slik at det leggjast til rette for dei elevane ved skolen som har nedsett funksjonsevne. Departementet gir forskrift om saksbehandlinga av saker som gjeld det fysiske skolemiljøet etter §§ 12-2 og 12-7. I slike saker gjeld ikkje § 29-1."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 7,
+    "titler": [
+     {
+      "tittel": "Melding om bekymring for skolemiljø kapittel 12",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Skolemiljømelding oppll. § 12-4",
+      "antall": 1
+     },
+     {
+      "tittel": "Varsel om skolemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Varsel om skolemiljø - rektor/ass.rektor",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om bekymring for elevens skolemiljø - fra ansatt på skolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om det fysiske skolemiljøet",
+      "antall": 1
+     },
+     {
+      "tittel": "Melde fra om utrygt skolemiljø - for elever og lærlinger",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:skoleskyss",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Skoleskyss for elevar i grunnskolen og vidaregåande opplæring",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at elevar i grunnskolen og vidaregåande opplæring og deltakarar i opplæring for vaksne som bur langt frå skolen, treng båttransport eller treng skyss på grunn av nedsett funksjonsevne, skade eller sjukdom, kjem seg gratis og forsvarleg til og frå opplæringa (oppll. §§ 4-1, 9-1, 21-1 og 28-7 første ledd). Skyss i grunnskolen på grunn av særleg farleg eller vanskeleg skoleveg er kommunen sitt ansvar.",
+   "resultat": "Vedtak om skyss, tilrettelagd skyss eller skyssgodtgjersle, og for elevar i vidaregåande opplæring reisefølgje og tilsyn.",
+   "malgruppe": [
+    "elevar i grunnskolen",
+    "elevar i vidaregåande opplæring",
+    "deltakarar i opplæring for vaksne"
+   ],
+   "hjemmel_tekst": "oppll. § 28-7 første og andre ledd, jf. § 4-1 (grunnskolen, unnateke særleg farleg eller vanskeleg skoleveg, som kommunen har ansvaret for), § 4-3 første og andre ledd (forsvarleg skyss), § 9-1, § 9-2 (reisefølgje og tilsyn), § 21-1 første til tredje ledd og § 21-3 første og andre ledd (opplæring for vaksne); opplæringsforskrifta § 8-1 og § 8-2 (rabattordning); statsforvaltaren kan gi pålegg ved usemje (§ 28-7 fjerde ledd)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§4-1",
+     "tekst": "Rett til skyss til og frå skolen for elevar i grunnskolen: Elevar på 1. trinn har rett til gratis skyss dersom dei bur meir enn to kilometer frå skolen. Elevar på 2. til 10. trinn har rett til gratis skyss dersom dei bur meir enn fire kilometer frå skolen. Elevar har rett til gratis skyss dersom ein del av vegen er særleg farleg eller vanskeleg. Elevar som treng båttransport, har rett til slik transport gratis. Elevar som treng skyss på grunn av nedsett funksjonsevne, skade eller sjukdom, har rett til gratis skyss til og frå skolen og skolefritidsordninga. Retten til skyss til og frå skolefritidsordninga gjeld ikkje i skoleferiane. Elevar som har fleire heimar, har rett til skyss til og frå kvar heim som oppfyller vilkåra for rett til skyss."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§4-3",
+     "tekst": "Krav om forsvarleg skyss og rett til losji der skyss ikkje er forsvarleg: Elevar har berre rett til skyss etter § 4-1 dersom dagleg skyss er forsvarleg. Når fylkeskommunen skal vurdere om dagleg skyss er forsvarleg, skal det særleg leggjast vekt på alderen og funksjonsevna til eleven og kor lang og farleg skolevegen er. Det kan berre leggjast vekt på kostnader eller vanskar for fylkeskommunen dersom dei er ekstraordinære. Er fylkeskommunen i tvil om dagleg skyss er forsvarleg, avgjer foreldra om eleven likevel skal skyssast. Elevar som ikkje har rett til skyss fordi dagleg skyss ikkje er forsvarleg, har rett til losji. Elevane har også plikt til å la seg innlosjere om ikkje foreldra sørgjer for skyss og dekkjer kostnadene. Kommunen skal sørgje for losji og ha tilsyn med innlosjerte elevar."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§9-1",
+     "tekst": "Rett til skyss til og frå skolen for elevar i den vidaregåande opplæringa: Elevar har rett til gratis skyss eller full skyssgodtgjersle dersom dei bur meir enn seks kilometer frå skolen. Elevar som treng båttransport, har rett til slik transport gratis. Elevar som treng skyss på grunn av nedsett funksjonsevne, skade eller sjukdom, har rett til gratis skyss til og frå skolen. Elevar som har fleire heimar, har rett til skyss til og frå kvar heim som oppfyller vilkåra for rett til skyss. Departementet kan gi forskrift om at retten til skyss kan oppfyllast gjennom rabattordningar for offentleg transport i område med eit godt utbygd kollektivtilbod."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§9-2",
+     "tekst": "Reisefølgje for og tilsyn med elevar i den vidaregåande opplæringa: Elevar som får skyss, har rett til reisefølgje dersom dei treng det. Elevar som får skyss, har rett til tilsyn i ventetida før og etter opplæringa dersom dei på grunn av nedsett funksjonsevne ikkje klarer seg åleine."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§21-1",
+     "tekst": "Skyss til og frå opplæringsstaden for deltakarar i opplæringa for vaksne: Deltakarar i den førebuande opplæringa for vaksne har rett til gratis skyss dersom dei bur meir enn fire kilometer frå opplæringsstaden. Deltakarar i den førebuande opplæringa for vaksne som treng skyss på grunn av nedsett funksjonsevne, skade eller sjukdom, har rett til gratis skyss til og frå opplæringsstaden. Deltakarar i den vidaregåande opplæringa for vaksne har rett til skyss etter reglane i § 9-1 ut det skoleåret som tar til det året dei fyller 24 år."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§21-3",
+     "tekst": "Avgrensing av rett til skyss og rett til losji i den førebuande opplæringa for vaksne: Retten til skyss etter § 21-1 gjeld ikkje dersom dagleg skyss ikkje er forsvarleg. Når fylkeskommunen skal vurdere om dagleg skyss er forsvarleg, skal det særleg leggjast vekt på alderen og funksjonsevna til deltakaren og kor lang og farleg skolevegen er. Det kan berre leggjast vekt på kostnader eller vanskar for fylkeskommunen dersom dei er ekstraordinære. Deltakarar i den førebuande opplæringa for vaksne som ikkje har rett til skyss fordi dagleg skyss ikkje er forsvarleg, har rett til losji. Kommunen skal ha tilsyn med innlosjerte vaksne deltakarar om det trengst."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-7",
+     "tekst": "Ansvar for skyss, reisefølgje, tilsyn og losji: Fylkeskommunen skal oppfylle retten til skyss for elevar i grunnskolen og i den vidaregåande skolen og for deltakarar i den førebuande opplæringa og den vidaregåande opplæringa for vaksne. Det er likevel kommunen som skal oppfylle retten til skyss for grunnskoleelevar som har særleg farleg eller vanskeleg skoleveg. Fylkeskommunen skal oppfylle retten til reisefølgje og tilsyn for elevar i den vidaregåande opplæringa. Kommunen skal oppfylle retten til reisefølgje, tilsyn og losji for grunnskoleelevar og deltakarar i førebuande opplæring for vaksne. Når fylkeskommunen sørgjer for skyss for elevar i grunnskolen og deltakarar i den førebuande opplæringa for vaksne, skal kommunen dekkje utgiftene som svarer til persontakst for enkeltreiser på strekninga. Fylkeskommunen skal organisere skoleskyssen i samråd med kommunen. Blir dei ikkje samde, kan statsforvaltaren gi pålegg om korleis skoleskys"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§8-1",
+     "tekst": "Gratis skyss eller full skyssgodtgjersle i vidaregåande opplæring: Fylkeskommunen skal gi elevar som har rett til skyss etter opplæringslova § 9-1, full skyssgodtgjersle dersom fylkeskommunen ikkje tilbyr gratis skyss. Full skyssgodtgjersle inneber at eleven skal få dekt alle nødvendige kostnader til skyss til og frå skolen. Eleven og fylkeskommunen skal avklare bruk av transportmiddel så snart som mogleg etter at eleven har fått skoleplass. Dersom det ikkje er mogleg å avklare valet av transportmiddel før skolen tar til, må fylkeskommunen likevel dekkje dei dokumenterte faktiske og nødvendige skysskostnadene eleven har i perioden fram til ei slik avklaring skjer. Når det er avtalt bruk av privat framkomstmiddel, gjeld statens satsar for skattefri kilometergodtgjersle. Faste og variable dokumenterte kostnader utover den faste satsen, mellom anna til bompengar, ferjeturar og parkering, skal også dekkjast. Satsane for tillegg for passasjerar gjeld ekstra "
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§8-2",
+     "tekst": "Rabattordning som alternativ til gratis skyss, eller full skyssgodtgjersle i vidaregåande opplæring: For område som har eit godt utbygd kollektivtilbod, kan fylkeskommunen gi forskrift om ei rabattordning med subsidierte reisekort for ungdom framfor å tilby gratis skyss eller full skyssgodtgjersle etter opplæringslova § 9-1 første og andre ledd. Dersom fylkeskommunen fastset ei slik rabattordning, skal prisen vere under 50 prosent av prisen på eit vanleg månadskort for vaksne. Ordninga skal gjelde reiser til skole, arbeid og fritidsaktivitetar heile skoleåret. Forskrifta kan gjelde for opp til eitt år om gongen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Klage på vedtak om skoleskyss",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skoleskyss - grunnskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Skjema for utbetaling av skoleskyssgodtgjørelse og kontantskysstilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelagt skoleskyss for elever i videregående skole",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-bustad",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Hjelp til bustad (internat, elevheim, hybel) for elevar i vidaregåande opplæring",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at elevar som ikkje kan nytte dagleg skyss, kan gjennomføre vidaregåande opplæring ved at dei har ein stad å bu.",
+   "resultat": "Tildeling av internat-/elevheimplass eller hjelp til å skaffe bustad.",
+   "malgruppe": [
+    "elevar i vidaregåande opplæring som ikkje kan nytte dagleg skyss til skolen"
+   ],
+   "hjemmel_tekst": "oppll. § 9-3, § 28-7 femte ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§9-3",
+     "tekst": "Hjelp med å skaffe bustad til elevar i den vidaregåande opplæringa: Når ein elev ikkje kan nytte dagleg skyss til skolen, skal fylkeskommunen hjelpe til med å skaffe eleven ein stad å bu. Er det ikkje mogleg å skaffe eleven bustad på annan måte, skal fylkeskommunen sørgje for at det blir bygd ein elevheim."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-7",
+     "tekst": "Ansvar for skyss, reisefølgje, tilsyn og losji: Fylkeskommunen skal oppfylle retten til skyss for elevar i grunnskolen og i den vidaregåande skolen og for deltakarar i den førebuande opplæringa og den vidaregåande opplæringa for vaksne. Det er likevel kommunen som skal oppfylle retten til skyss for grunnskoleelevar som har særleg farleg eller vanskeleg skoleveg. Fylkeskommunen skal oppfylle retten til reisefølgje og tilsyn for elevar i den vidaregåande opplæringa. Kommunen skal oppfylle retten til reisefølgje, tilsyn og losji for grunnskoleelevar og deltakarar i førebuande opplæring for vaksne. Når fylkeskommunen sørgjer for skyss for elevar i grunnskolen og deltakarar i den førebuande opplæringa for vaksne, skal kommunen dekkje utgiftene som svarer til persontakst for enkeltreiser på strekninga. Fylkeskommunen skal organisere skoleskyssen i samråd med kommunen. Blir dei ikkje samde, kan statsforvaltaren gi pålegg om korleis skoleskys"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 10,
+    "titler": [
+     {
+      "tittel": "Søk om internatrom - Solør vgs",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om internatrom - Storsteigen vgs",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om internatrom - Lena-Valle vgs",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om internatrom - Jønsberg vgs",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av rom ved elevbolig, skoleåret 2026/2027. Bardufoss videregående skole",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om internatplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om elevheimplass - Setesdal vgs. avd. Hornnes",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om internat-, stall-, og hundeplass ved Østre Agder vgs",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om elevbolig i Finnmark",
+      "antall": 1
+     },
+     {
+      "tittel": "Leiekontrakt elevhybler i Finnmark fylkeskommune - Tana vgs",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:ot",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Oppfølgingstenesta",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at ungdom som har rett til vidaregåande opplæring og ikkje er i opplæring eller arbeid, får tilbod om opplæring, andre kompetansefremjande tiltak eller arbeid (oppll. § 9-4).",
+   "resultat": "Kontakt, rettleiing og tilbod om opplæring, arbeid eller anna sysselsetjing.",
+   "malgruppe": [
+    "ungdom til og med det året dei fyller 24 år, som har rett til vidaregåande opplæring og ikkje er i opplæring eller arbeid"
+   ],
+   "hjemmel_tekst": "oppll. § 9-4; opplæringsforskrifta § 8-3",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§9-4",
+     "tekst": "Oppfølgingsteneste for dei som ikkje er i vidaregåande opplæring eller arbeid: Fylkeskommunen skal ha ei oppfølgingsteneste. Oppfølgingstenesta skal sørgje for at dei som har rett til opplæring etter § 5-1 og ikkje er i opplæring eller arbeid, får tilbod om vidaregåande opplæring, andre kompetansefremjande tiltak eller arbeid. Ein er omfatta av tenesta fram til utgangen av det året ein fyller 24 år. Oppfølgingstenesta skal sikre tverretatleg samarbeid mellom kommunale, fylkeskommunale og statlege instansar som har ansvar for målgruppa. Oppfølgingstenesta skal formidle og samordne dei ulike tilboda. Departementet kan gi forskrift om oppgåvene til oppfølgingstenesta."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§8-3",
+     "tekst": "Oppgåvene til oppfølgingstenesta: Fylkeskommunen skal gjennom oppfølgingstenesta ha fortløpande oversikt over alle i målgruppa for oppfølgingstenesta og aktuelle tilbod til desse gi skriftleg informasjon til alle i målgruppa om kva rettar dei har etablere kontakt med kvar enkelt ungdom i målgruppa med sikte på rettleiing og oppfølging etter behov følgje opp ungdommar som tar imot tilbod gjennom oppfølgingstenesta, med rettleiingssamtalar. Foreldra til ungdommar som ikkje er myndige, skal ha same informasjon etter første ledd bokstav b med mindre informasjonen er underlagd teieplikt etter anna lovgiving."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Melding om elev som avbryter opplæringen",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om elev som avbryter skolegang",
+      "antall": 1
+     },
+     {
+      "tittel": "Avbruddsskjema for videregående skole",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke - Oppfølgingstjenesten (OT)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-overgang",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplæringstilbod i overgangen frå grunnskolen (førebuande tilbod)",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at ungdom med rett til vidaregåande opplæring som manglar faglege eller språklege føresetnader, kan delta i og fullføre vidaregåande opplæring.",
+   "resultat": "Plass i eit førebuande opplæringstilbod (til dømes kombinasjonsklasse) før vidaregåande trinn 1.",
+   "malgruppe": [
+    "ungdom med rett til vidaregåande opplæring etter § 5-1 som manglar faglege eller språklege føresetnader"
+   ],
+   "hjemmel_tekst": "oppll. § 9-6",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§9-6",
+     "tekst": "Opplæringstilbod i overgangen frå grunnskolen til den vidaregåande opplæringa: Fylkeskommunen skal ha eit opplæringstilbod for dei som har rett til vidaregåande opplæring etter § 5-1, men som manglar faglege eller språklege føresetnader for å delta i eller gjennomføre slik opplæring."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 2,
+    "titler": [
+     {
+      "tittel": "Søknad - kombinasjonsklasse - forberedende kurs for flerspråklige",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om meir grunnskoleopplæring for minoritetsspråklege",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-vurdering",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Fritak, tilrettelegging og vurdering i vidaregåande opplæring (eksamen og standpunkt)",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at elevar og privatistar får vist kompetansen sin og blir vurderte på like vilkår, med fritak der vurdering med karakter ikkje er mogleg eller rimeleg.",
+   "resultat": "Vedtak om fritak frå vurdering med karakter, særskild tilrettelegging av eksamen, utsett eksamen og ny eksamen.",
+   "malgruppe": [
+    "elevar og privatistar i vidaregåande opplæring"
+   ],
+   "hjemmel_tekst": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-18, § 9-19 andre ledd, § 9-21, § 9-23 (fritak frå vurdering med karakter), § 9-34 (særskild tilrettelegging av eksamen), § 9-36 (utsett eksamen), § 9-37 (ny eksamen). Fritak frå karakter i framandspråk (§ 9-22) avgjer statsforvaltaren; klage på standpunkt og eksamen (§§ 10-4 til 10-8) går til statsforvaltaren og er handling under masteren.",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-4",
+     "tekst": "Innhald, vurdering og dokumentasjon i den vidaregåande opplæringa: Den vidaregåande opplæringa skal vere i samsvar med måla og prinsippa for opplæringa, jf. §§ 1-4 første og andre ledd og 1-5 andre og tredje ledd, tilbodsstrukturen, jf. § 1-6 tredje ledd, og fag- og timefordelinga, jf. § 1-6 fjerde og femte ledd. Elevane, privatistane, praksiskandidatane og dei som har læretid i bedrift, har rett til individuell vurdering og dokumentasjon av opplæringa. Departementet gir forskrift om individuell vurdering, om klage på vurdering og om dokumentasjon. Departementet kan gi forskrift om at mangel på vurderingsgrunnlag eller høgt fråvær kan føre til tap av rett til individuell vurdering med karakter i faget. Departementet kan gi forskrift om godskriving og godkjenning av tidlegare gjennomgått opplæring eller praksis."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-18",
+     "tekst": "Fellesreglar om fritak frå vurdering med karakter: Kommunen og fylkeskommunen skal sørgje for at elevane får nødvendig rettleiing om kva fritak frå vurdering med karakter inneber, før det blir gitt slikt fritak. Foreldra skal også få slik rettleiing dersom elevane ikkje er myndige. Dei som er fritatt frå vurdering med karakter, skal få halvårsvurdering og undervegsvurdering utan karakter. Elevar som er fritatt frå vurdering med karakter i eit fag, skal ikkje delta på eksamen i faget. Dersom ein elev som får innvilga fritak i eit fag, allereie har avlagt eksamen i faget, skal kommunen og fylkeskommunen stryke eventuelle standpunktkarakterar og eksamenskarakterar eleven har i faget."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-19",
+     "tekst": "Fritak frå vurdering med karakter for elevar som får individuelt tilrettelagd opplæring: Elevar i grunnskolen som får individuelt tilrettelagd opplæring i eitt eller fleire fag, skal få fritak frå vurdering med karakter i faget eller faga dersom elevane eller foreldra ber om det. I fag med både skriftleg og munnleg karakter vel elevane eller foreldra om elevane skal ha fritak frå både skriftleg og munnleg karakter eller berre ein av dei. Om elevane eller foreldra vel karakter i faget norsk skriftleg, kan dei dessutan velje om elevane skal få karakter i eitt av dei norske skriftspråka eller i både bokmål og nynorsk. Elevar i vidaregåande opplæring som får individuelt tilrettelagd opplæring, skal få fritak frå vurdering med karakter i det skriftspråket dei har som sidemål, dersom dei ber om det. Dei har ikkje rett til fritak frå vurdering med karakter i andre fag. Elevar som er fritatt frå vurdering med karakter, skal ha undervegsvurdering utan karakter ut frå måla i den indiv"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-21",
+     "tekst": "Fritak frå vurdering med karakter i eitt av dei norske skriftspråka: Elevar, tidlegare elevar og privatistar har rett til fritak frå vurdering med karakter i det skriftspråket dei har som sidemål, dersom eitt av desse vilkåra er oppfylt: Dei har vanskar med å lære både bokmål og nynorsk på grunn av dokumentert sjukdom, skade eller dysfunksjon. Dei har ikkje gått i norsk grunnskole på 8. til 10. trinn. Dei har eller har hatt særskild språkopplæring i løpet av 8. til 10. trinn eller i vidaregåande opplæring. Dei har i løpet av 8. til 10. trinn eller i den vidaregåande opplæringa gått på ein internasjonal eller utanlandsk skole i Noreg som er godkjend for ikkje å gi vurdering med karakter i sidemål. Elevar som hadde rett til fritak frå opplæring i eitt av dei norske skriftspråka på 8. til 10. trinn etter § 1-11, har rett til fritak frå vurdering med karakter i det skriftspråket dei har som sidemål i vidaregåande opplæring. Den skolen, kommunen eller fylkesko"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-23",
+     "tekst": "Fritak frå vurdering med karakter i kroppsøving: Elevar har rett til fritak frå vurdering med karakter i faget kroppsøving dersom den tilpassa opplæringa elevane får etter opplæringslova § 11-1, ikkje kan vurderast med karakter. Kommunen eller fylkeskommunen avgjer søknader om fritak."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-34",
+     "tekst": "Særskild tilrettelegging av eksamen: Elevar og privatistar har rett til særskild tilrettelegging av eksamen dersom dei treng det for å få vist kompetansen sin i faget. Tilrettelegginga må vere tilpassa behova til kvar enkelt elev eller privatist så langt det er mogleg, men eleven eller privatisten må bli prøvd i kompetansemåla i faget og skal ikkje få fordelar framfor andre eksamenskandidatar. Der det i læreplanen i faget er lagt særleg vekt på skriftlege, munnlege eller praktiske ferdigheiter, skal eksamen ikkje leggjast til rette på ein slik måte at desse ferdigheitene ikkje blir prøvde. Elevar og privatistar må søkje kommunen eller fylkeskommunen om å få særskilt tilrettelagd eksamen. Kommunen eller fylkeskommunen avgjer kva slags tilretteleggingstiltak som skal setjast inn."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-36",
+     "tekst": "Utsett eksamen for elevar og privatistar i den vidaregåande opplæringa: Elevar og privatistar i den vidaregåande opplæringa som har dokumentert fråvær ved eksamen, har rett til utsett eksamen i det aktuelle faget ved første etterfølgjande eksamen. Elevar og privatistar må leggje fram dokumentasjon på at dei var hindra frå å møte til eksamen, at hindringa ikkje kunne føreseiast, og at dei ikkje kan lastast for hindringa. Dersom elevane ikkje går opp til eller ikkje består første etterfølgjande eksamen, fell eventuell standpunktkarakter i faget bort. Dersom elevane består utsett eksamen, fell retten til meir opplæring i faget bort, jf. § 5-2 første ledd."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-37",
+     "tekst": "Ny eksamen for elevar i den vidaregåande opplæringa: Elevar i den vidaregåande opplæringa som får karakteren 1 til ordinær eksamen, har rett til ny eksamen i det aktuelle faget ved første etterfølgjande eksamen. Dersom elevane ikkje går opp til eller ikkje består første etterfølgjande eksamen, fell standpunktkarakteren i faget bort. Dersom elevane består ny eksamen, fell retten til meir opplæring i faget bort, jf. § 5-2 første ledd."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-vurdering",
+     "tittel": "Klage på standpunktkarakter og munnleg eksamen (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "opplæringsforskrifta §§ 10-4 til 10-8, § 16-4, § 16-5",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Standpunktkarakter i grunnskolen er en handling uten egen kommunemaster (kommunelista: skole-karakterklage).",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 25,
+    "titler": [
+     {
+      "tittel": "Søknad om vurdering med udokumentert fravær mellom 10 og 15%",
+      "antall": 2
+     },
+     {
+      "tittel": "Klage på formelle feil under privatisteksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Forhåndsgodkjenning av fraværsårsak",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage - vurdering/manglende vurdering",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak fra norsk sidemål som privatist",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på formelle feil under eleveksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på standpunktkarakter",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på munnleg, munnleg-praktisk eller praktisk eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Klageskjema for muntlig, muntlig-praktisk eller praktisk eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på standpunktkarakterer i fag og i orden og oppførsel",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak fra vurdering i norsk sidemål for privatister",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak fra eksamen i kroppsøving",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på muntlig, muntlig-praktisk og praktisk eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak for vurdering og/eller opplæring i fag for privatister",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på sluttvurdering",
+      "antall": 1
+     },
+     {
+      "tittel": "Innlevering av dokumentasjon for gyldig fravær ved eksamen for privatister",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak fra faget yrkesfaglig fordypning (YFF) på bakgrunn av relevant praksis",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilrettelegging av eksamen for privatister",
+      "antall": 1
+     },
+     {
+      "tittel": "Privatisteksamen - dokumentert fravær på eksamensdagen",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på formelle feil privatister",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på vurdering",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak i norsk sidemål for privatister",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak i kroppsøving for privatister",
+      "antall": 1
+     },
+     {
+      "tittel": "Godkjenning av yrkesfaglig fordypning (YFF)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:dokumentasjon",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Vitnemål, kompetansebevis og fag-/sveinebrev",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Oppfylle retten til dokumentasjon av vidaregåande opplæring, slik at kompetansen kan brukast i vidare utdanning og arbeidsliv.",
+   "resultat": "Vitnemål, kompetansebevis, fag-/sveinebrev, praksisbrev og duplikat.",
+   "malgruppe": [
+    "elevar, lærlingar, praksisbrevkandidatar og privatistar i vidaregåande opplæring"
+   ],
+   "hjemmel_tekst": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-54 (ansvar for å utferde vitnemål, fag- og sveinebrev og praksisbrev), § 9-51 tredje ledd (kompetansebevis for lærlingar, lærekandidatar og privatistar) og § 9-49 (fylkeskommunen avgjer søknader om vitnemål, fag- og sveinebrev og praksisbrev for dei med store lærevanskar som ikkje har bestått eitt eller to fellesfag)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-4",
+     "tekst": "Innhald, vurdering og dokumentasjon i den vidaregåande opplæringa: Den vidaregåande opplæringa skal vere i samsvar med måla og prinsippa for opplæringa, jf. §§ 1-4 første og andre ledd og 1-5 andre og tredje ledd, tilbodsstrukturen, jf. § 1-6 tredje ledd, og fag- og timefordelinga, jf. § 1-6 fjerde og femte ledd. Elevane, privatistane, praksiskandidatane og dei som har læretid i bedrift, har rett til individuell vurdering og dokumentasjon av opplæringa. Departementet gir forskrift om individuell vurdering, om klage på vurdering og om dokumentasjon. Departementet kan gi forskrift om at mangel på vurderingsgrunnlag eller høgt fråvær kan føre til tap av rett til individuell vurdering med karakter i faget. Departementet kan gi forskrift om godskriving og godkjenning av tidlegare gjennomgått opplæring eller praksis."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-54",
+     "tekst": "Ansvar for å utferde vitnemål, fag- og sveinebrev, praksisbrev og kompetansebevis i vidaregåande opplæring: Skolen der eleven fullfører og består opplæringa, skal utferde vitnemål. Dersom eleven treng nytt vitnemål, er det skolen som utferda det opphavlege vitnemålet, som skal utferde vitnemålet på nytt. Fylkeskommunen skal utferde vitnemåla til lærlingar som ikkje tidlegare har oppfylt krava til vitnemål. Når ein privatist som tidlegare har fått vitnemål som elev, treng eit nytt vitnemål, er det den skolen som utferda det opphavlege vitnemålet, som skal utferde det nye. Når ein privatist som ikkje tidlegare har oppfylt krava til vitnemål, skal ha vitnemål, er det den fylkeskommunen der privatisten sist fekk standpunktkarakter i eit fag, som skal utferde vitnemålet. Når ein privatist som ikkje tidlegare har fått standpunktkarakter i vidaregåande opplæring, skal ha vitnemål, er det den fylkeskommunen der privatisten bur, som skal utferde vitnemålet. Det same gjeld dersom ein privatist sist fekk"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-51",
+     "tekst": "Kompetansebevis i vidaregåande opplæring: Kompetansebevis skal givast som dokumentasjon på vidaregåande opplæring i dei tilfella der vilkåra for å få vitnemål eller fag- og sveinebrev ikkje er oppfylte. Kompetansebevis skal også givast som dokumentasjon på gjennomgått opplæring når ein elev berre har fått opplæring i delar av eit fag. Kompetansebeviset skal vise standpunkt- og eksamenskarakterar. Det er skolen der elevane har fått standpunkt- og eksamenskarakterar, som utferdar kompetansebevis for elevar. Det er fylkeskommunen som utferdar kompetansebevis for lærlingar, lærekandidatar og privatistar."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-49",
+     "tekst": "Særskilde reglar om dokumentasjon i yrkesfaglege utdanningsprogram for dei med store lærevanskar: Dersom elevar, lærlingar og praksisbrevkandidatar i yrkesfaglege utdanningsprogram har store lærevanskar, kan dei søkje om å få vitnemål, fag- og sveinebrev og praksisbrev sjølv om krava i § 9-46 og § 9-48 ikkje er oppfylte. For elevar og lærlingar gjeld dette berre dei som har følgt opplæringa, men ikkje har bestått eitt eller to fellesfag som følgje av lærevanskar i faget eller faga. For praksisbrevkandidatar gjeld dette berre dei som har følgt opplæringa, men ikkje har bestått eitt fellesfag som følgje av store lærevanskar i faget. Det må liggje føre ei sakkunnig vurdering frå den pedagogisk-psykologiske tenesta som dokumenterer lærevanskane i den vidaregåande opplæringa. Fylkeskommunen avgjer søknader om dokumentasjon etter denne paragrafen, men ikkje før overgangen frå vidaregåande trinn 2 til vidaregåande trinn 3."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 16,
+    "titler": [
+     {
+      "tittel": "Bestilling av fagdokumentasjon for privatister og elever",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om unntak fra fellesfag yrkesfag",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestille nytt vitnemål eller kompetansebevis",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om unntak fra bestått i fellesfag",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av kompetansebevis/vitnemål/fag- og svennebrev - Nordland fylke",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om unntak fra krav om bestått i fellesfag",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av vitnemål - Bestått fagopplæring og påbygging",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av duplikat  - fagopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av vitnemål/kompetansebevis i Agder fylkeskommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Privatister - bestilling av fagdokumentasjon",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av dokumentasjon - fagopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestille fag-/svennebrev eller kompetansebrev",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om unntak frå bestått i fellesfag",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestillingsskjema vitnemål / kompetansebevis for privatistar",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestillingsskjema fagdokumentasjon",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestillingsskjema vitnemål / kompetansebevis frå skolen",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:privatist",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Eksamen som privatist",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi høve til å ta eksamen utan å delta i opplæringa.",
+   "resultat": "Godkjend oppmelding, gjennomført eksamen, tilrettelegging og fritak for privatistar.",
+   "malgruppe": [
+    "privatistar"
+   ],
+   "hjemmel_tekst": "oppll. § 23-1 (privatistar); opplæringsforskrifta § 9-26 tredje ledd (fylkeskommunen gjennomfører eksamen), § 9-27 femte og sjette ledd (oppmelding til skolen eller instansen fylkeskommunen fastset, godkjenning av oppmeldinga, prøveavgift)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§23-1",
+     "tekst": "Privatistar: Den som har meldt seg til eksamen utan å delta i opplæring i faget, er privatist. I grunnskolen er det berre dei som ville hatt rett til opplæring for vaksne etter reglane i kapittel 18, som kan gå opp til eksamen som privatist."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-26",
+     "tekst": "Ansvaret for eksamen: Ved sentralt gitt eksamen har Utdanningsdirektoratet ansvaret for å organisere eksamen, utarbeide eksamensoppgåver, setje dato for eksamen og fastsetje sensurordningane, om ikkje noko anna er fastsett i læreplanen i faget. Ved lokalt gitt eksamen har kommunen eller fylkeskommunen ansvaret for å utarbeide eksamensoppgåver, setje dato for eksamen og gjennomføre sensur, om ikkje noko anna er fastsett i læreplanen i faget. Faglæraren skal utarbeide forslag til oppgåver. Kommunen og fylkeskommunen har ansvaret for å gjennomføre alle eksamenar og for å trekkje ut elevar til eksamen. Utdanningsdirektoratet har ansvaret for å trekkje ut elevar med opplæring i og på norsk teiknspråk i grunnskolen til eksamen. Kommunen og fylkeskommunen må sørgje for at det er rett elev eller privatist som møter til eksamen. Kommunen og fylkeskommunen har ansvaret for å gi elevane informasjon om eksamen og om kva "
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-27",
+     "tekst": "Oppmelding til eksamen: Utdanningsdirektoratet skal fastsetje fristar og rutinar for oppmelding til eksamen. Alle elevar som deltar i opplæringa i fag som blir avslutta med eksamen, skal bli melde opp til eksamen av skolen. Elevar i vidaregåande opplæring må sjølve melde seg opp til ny eksamen, utsett eksamen og særskild eksamen. Oppmeldinga skjer til skolen. Lærlingar og kandidatar for fagbrev på jobb blir melde opp til eksamen av lærebedrifta. Privatistar må sjølve melde seg opp til eksamen ved den skolen eller den instansen som fylkeskommunen fastset. Privatistar kan berre melde seg til same eksamen éin stad. Skolen eller instansen som fylkeskommunen fastset, avgjer om oppmeldinga kan godkjennast. Privatistar skal betale ei prøveavgift til fylkeskommunen. Prøveavgifta blir fastsett ved dei årlege budsjettvedtaka i Stortinget. Privatistar skal ikkje betale for utsett og ny eksamen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 8,
+    "titler": [
+     {
+      "tittel": "Innlevering av bekreftelse på rett til gratis eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilbakebetaling av eksamensavgift",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering av privatister under særskilt ordning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om privatisteksamen i norsk for minoritetsspråklige med kort botid",
+      "antall": 1
+     },
+     {
+      "tittel": "Avmelding privatisteksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om privatisteksamen i norsk for språklige minoriteter med kort botid",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om utsettelse av privatisteksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning av yrkesfaglig fordypning (YFF) for privatister",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:praksiskandidat",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Praksiskandidat: godkjenning av praksis og oppmelding til fag-/sveineprøve",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi den som har lang og allsidig praksis i eit lærefag, høve til å ta fag- eller sveineprøve utan opplæring i skole eller bedrift.",
+   "resultat": "Vedtak om godkjend praksis og oppmelding til prøve.",
+   "malgruppe": [
+    "praksiskandidatar (personar med allsidig praksis i eit lærefag)"
+   ],
+   "hjemmel_tekst": "oppll. § 23-2; opplæringsforskrifta § 9-56 tredje ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§23-2",
+     "tekst": "Praksiskandidatar: Den som har allsidig praksis i eit lærefag som er 25 prosent lengre enn det fastsette opplæringsløpet for faget, kan melde seg til fag- eller sveineprøva som praksiskandidat, utan opplæring i skole eller bedrift. Fylkeskommunen avgjer om praksisen kan godkjennast og kan i særlege tilfelle godkjenne kortare praksis."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-56",
+     "tekst": "Oppmelding til fag- og sveineprøva, praksisbrevprøva og kompetanseprøva: Lærebedrifta skal melde opp ein som har læretid i bedrift til fag- eller sveineprøva, praksisbrevprøva eller kompetanseprøva. Skolen skal melde opp elevar til fag- eller sveineprøva. Oppmeldinga av dei som har læretid i bedrift skal sendast til den fylkeskommunen der kontrakten om opplæring er godkjend, seinast innan to månader før kontraktstida er ute. Oppmeldinga av elevar skal sendast til fylkeskommunen der skolen ligg. Praksiskandidatar må sjølve melde seg opp til fag- eller sveineprøva til fylkeskommunen innan den fristen som fylkeskommunen fastset. Praksiskandidatane skal betale ei prøveavgift til fylkeskommunen. Prøveavgifta blir fastsett ved dei årlege budsjettvedtaka i Stortinget. Dei skal ikkje betale for utsett prøve etter § 9-67, eller for ny prøve ved medhald i klage på bortvising eller annullering etter §§ 9-68 og 9-69."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Oppmelding til fag/svenneprøve for praksiskandidater som er realkompetansevurdert",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til fagprøve - Praksiskandidat",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til fagprøve for praksiskandidatar",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til fag- og svenneprøve for praksiskandidater",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:fagprove",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Fag-, sveine-, praksisbrev- og kompetanseprøve",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Dokumentere at kandidaten har nådd kompetansemåla i lærefaget, som grunnlag for fag- eller sveinebrev, praksisbrev eller kompetansebevis.",
+   "resultat": "Avlagd og vurdert prøve (bestått eller ikkje bestått), med fag- eller sveinebrev, praksisbrev eller kompetansebevis; vedtak om tilrettelegging, ny eller utsett prøve.",
+   "malgruppe": [
+    "lærlingar, lærekandidatar, praksisbrevkandidatar, elevar og praksiskandidatar som skal ta fag-, sveine-, praksisbrev- eller kompetanseprøve"
+   ],
+   "hjemmel_tekst": "oppll. § 5-4 (forskrift om vurdering og dokumentasjon); opplæringsforskrifta § 9-55 (fylkeskommunen har ansvaret for gjennomføringa), § 9-56, § 9-62 (tilrettelegging), § 9-63, § 9-64, § 9-66 og § 9-67; klage § 10-9 og § 10-10 er handlingar under masteren",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-4",
+     "tekst": "Innhald, vurdering og dokumentasjon i den vidaregåande opplæringa: Den vidaregåande opplæringa skal vere i samsvar med måla og prinsippa for opplæringa, jf. §§ 1-4 første og andre ledd og 1-5 andre og tredje ledd, tilbodsstrukturen, jf. § 1-6 tredje ledd, og fag- og timefordelinga, jf. § 1-6 fjerde og femte ledd. Elevane, privatistane, praksiskandidatane og dei som har læretid i bedrift, har rett til individuell vurdering og dokumentasjon av opplæringa. Departementet gir forskrift om individuell vurdering, om klage på vurdering og om dokumentasjon. Departementet kan gi forskrift om at mangel på vurderingsgrunnlag eller høgt fråvær kan føre til tap av rett til individuell vurdering med karakter i faget. Departementet kan gi forskrift om godskriving og godkjenning av tidlegare gjennomgått opplæring eller praksis."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-55",
+     "tekst": "Organisering av fag- og sveineprøva, praksisbrevprøva og kompetanseprøva: Fylkeskommunen har ansvaret for gjennomføringa av fag- og sveineprøva, praksisbrevprøva og kompetanseprøva og for å gjere kandidatane kjende med reglane for prøva. Prøva skal som hovudregel haldast før læretida er over, men ikkje tidlegare enn tre månader før. Kandidatane må fullføre læretida for å få fag- og sveinebrev og praksisbrev. Dei som har opplæring i bedrift, skal som hovudregel ta prøva i den lærebedrifta der dei har fått det meste av opplæringa. Prøva skal tilpassast verksemda i lærebedrifta. Fylkeskommunen kan etter råd frå prøvenemnda avgjere at heile eller delar av prøva skal haldast ein annan stad. Praksiskandidatar kan bli bedne av prøvenemnda om å komme med forslag til kvar eller korleis fag- eller sveineprøva kan gjennomførast."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-56",
+     "tekst": "Oppmelding til fag- og sveineprøva, praksisbrevprøva og kompetanseprøva: Lærebedrifta skal melde opp ein som har læretid i bedrift til fag- eller sveineprøva, praksisbrevprøva eller kompetanseprøva. Skolen skal melde opp elevar til fag- eller sveineprøva. Oppmeldinga av dei som har læretid i bedrift skal sendast til den fylkeskommunen der kontrakten om opplæring er godkjend, seinast innan to månader før kontraktstida er ute. Oppmeldinga av elevar skal sendast til fylkeskommunen der skolen ligg. Praksiskandidatar må sjølve melde seg opp til fag- eller sveineprøva til fylkeskommunen innan den fristen som fylkeskommunen fastset. Praksiskandidatane skal betale ei prøveavgift til fylkeskommunen. Prøveavgifta blir fastsett ved dei årlege budsjettvedtaka i Stortinget. Dei skal ikkje betale for utsett prøve etter § 9-67, eller for ny prøve ved medhald i klage på bortvising eller annullering etter §§ 9-68 og 9-69."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-62",
+     "tekst": "Særskild tilrettelegging av fag- og sveineprøva, praksisbrevprøva og kompetanseprøva: Dei som har opplæring i bedrift, elevar og praksiskandidatar har rett til særskild tilrettelegging av prøva dersom dei treng det for å få vist kompetansen sin i faget. Tilrettelegginga må vere tilpassa behova til kvar enkelt kandidat så langt det er mogleg, men kandidaten må bli prøvd i kompetansemåla i faget og skal ikkje få fordelar framfor andre kandidatar. Der det i læreplanen i faget er lagt særleg vekt på skriftlege, munnlege eller praktiske ferdigheiter, skal prøva ikkje leggjast til rette på ein slik måte at desse ferdigheitene ikkje blir prøvde. Dei som ønskjer særskild tilrettelegging av prøva, må søkje fylkeskommunen om det. Fylkeskommunen kan krevje at ein sakkunnig instans gir fråsegn om behovet for tilrettelegging. Fylkeskommunen avgjer kva slags tilretteleggingstiltak som skal setjast inn."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-63",
+     "tekst": "Vurdering av fag- og sveineprøva: Prøvenemnda skal vurdere kompetansen kandidaten har vist gjennom fag- eller sveineprøva, og setje karakter. Karakteren skal vere eit uttrykk for i kva grad kandidaten har nådd måla i læreplanen i faget. Dersom det er usemje i prøvenemnda om karakteren og røystetala for ulike karakterar står likt, fastset fylkeskommunen kven av medlemmene som avgjer karakteren."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-64",
+     "tekst": "Utarbeiding av praksisbrevprøva og kompetanseprøva, innhaldet i prøvene og vurderinga av dei: Fylkeskommunen har ansvaret for å utarbeide praksisbrevprøver og kompetanseprøver og for at prøvene blir vurderte. Praksisbrevkandidatar skal prøvast i kompetansemåla som er fastsette i den lokale læreplanen i faget. Lærekandidatar skal prøvast i dei opplæringsmåla som er fastsette for dei, jf. opplæringslova § 7-4 sjette ledd. Innanfor rammene av måla skal prøvene utarbeidast og gjennomførast etter same prinsipp som fag- og sveineprøva. Karakteren skal vere eit uttrykk for i kva grad kandidaten har nådd måla i den lokale læreplanen eller måla som er fastsette for kandidaten."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-66",
+     "tekst": "Ny fag- eller sveineprøve, praksisbrevprøve eller kompetanseprøve: Dersom fag- eller sveineprøva, praksisbrevprøva eller kompetanseprøva ikkje er bestått ved første forsøk, har kandidaten rett til å bli meldt opp til ei ny prøve. Lærebedrifta skal sørgje for oppmelding for dei som har hatt læretid i bedrift. Fylkeskommunen skal sørgje for oppmelding for dei som har hatt opplæring i skole. Fylkeskommunen har ansvaret for å gjennomføre prøva og skal dekkje dei kostnadene lærebedrifta har i samband med gjennomføringa. Dersom kandidaten får godkjent forlenging av lærekontrakt eller ny lærekontrakt i lærefaget, eller får tilbod om meir opplæring i lærefaget av fylkeskommunen, gjeld ikkje avgrensinga om berre ei ny prøve etter første ledd. Den gjeld heller ikkje der ein lærekandidat eller praksisbrevkandidat får godkjent forlenga eller ny opplæringskontrakt. Første og andre ledd gjeld ikkje for praksiskandidatar. Praksiskandidatar kan melde seg opp til ny prø"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 11,
+    "titler": [
+     {
+      "tittel": "Klage på ikke bestått fag-/svenne- eller kompetanseprøve",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om særskilt tilrettelagt fag-, svenne- eller kompetanseprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding til kontrakt og oppmelding til prøve – kandidater som følger modulbasert opplæringsløp i skole",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på ikke bestått fag-/svenneprøve eller kompetanseprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til fagprøve - voksne - RKV og MFY",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om særskilt tilrettelegging av fagprøve / svenneprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på fag-, svenne- eller kompetanseprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilrettelegging på fag-/ svenne eller kompetanseprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppmelding til fagprøve for elev",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på ikkje bestått fag-/sveineprøve eller kompetanseprøve",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:laerekontrakt",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Kontrakt om opplæring i bedrift (lærekontrakt, opplæringskontrakt, fagbrev på jobb)",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at den som har læretid i bedrift, får opplæring etter ein kontrakt som fylkeskommunen har kontrollert, med klare mål og ansvar for opplæringa.",
+   "resultat": "Godkjend kontrakt, godkjende endringar, heving eller oppseiing, godskriving.",
+   "malgruppe": [
+    "lærlingar, lærekandidatar, praksisbrevkandidatar og kandidatar for fagbrev på jobb",
+    "lærebedrifter"
+   ],
+   "hjemmel_tekst": "oppll. § 7-2, § 7-3; opplæringsforskrifta § 6-1, § 6-3, §§ 6-5 til 6-12",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-2",
+     "tekst": "Inngåing og endring av kontrakt om opplæring: Dei som skal ha læretid i bedrift, skal skrive kontrakt om opplæring med ei lærebedrift før opplæringa tek til. Det skal stå i kontrakten kva som er målet for opplæringa, og kven som har ansvaret for dei ulike delane av opplæringa. Kontrakten skal vise til den eller dei arbeidsavtalane som er inngått. Kontrakten skal godkjennast av fylkeskommunen og kan berre endrast etter samtykkje frå fylkeskommunen. Kontrakten gjeld frå den tida opplæringa tek til, sjølv om godkjenninga kjem seinare. Fylkeskommunen kan godkjenne kontraktar om opplæring som fråvik det fastsette opplæringsløpet. Departementet kan gi forskrift om kva form og innhald kontrakten skal ha, om endring av kontrakten, og om fylkeskommunens høve til å godkjenne kontraktar som fråvik det fastsette opplæringsløpet."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-3",
+     "tekst": "Heving og oppseiing av kontrakt om opplæring: Ein kontrakt om opplæring kan seiast opp dersom partane er samde om det. Lærebedrifta skal orientere fylkeskommunen skriftleg før kontrakten blir oppsagd. Fylkeskommunen skal gjere vedtak om å heve kontrakten om opplæring dersom den som har læretid, seier skriftleg frå at han eller ho ikkje ønskjer å halde fram ut kontrakttida. Fylkeskommunen kan også gjere vedtak om å heve kontrakten om opplæring dersom ein av partane gjer seg skyldig i vesentlege brot på pliktene sine i arbeidsforholdet eller ein av partane ikkje er i stand til å oppfylle kontrakten. Før det blir gjort vedtak om å heve ein kontrakt om læretid etter krav frå lærebedrifta, skal den som har læretid i bedrift, få høve til å forklare seg munnleg for fylkeskommunen. Dersom ein kontrakt om opplæring blir oppsagd eller heva, skal lærebedrifta skrive ut ein attest om opplæringa som er gjennomført."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-1",
+     "tekst": "Om kontraktane: Lærekontraktar og opplæringskontraktar skal skrivast på skjema som er fastsette av Utdanningsdirektoratet."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-3",
+     "tekst": "Avtale om anna organisering av opplæringa: Fylkeskommunen kan godkjenne kontraktar om læretid i bedrift som vik av frå det fastsette opplæringsløpet, jf. opplæringslova § 5-2 tredje ledd. Den alternative organiseringa kan mellom anna gå ut på at lærebedrifta tar ansvar for ein større del av opplæringa i faget enn det som følgjer av Læreplanverket for Kunnskapsløftet skolen i samarbeid med lærebedrifta tar ansvar for ein større del av opplæringa enn det som følgjer av Læreplanverket for Kunnskapsløftet opplæringa som elev og læretida i bedrift skjer i ei anna rekkjefølgje enn det som følgjer av Læreplanverket for Kunnskapsløftet opplæringa fører fram til både yrkeskompetanse og studiekompetanse opplæringa fører fram til praksisbrev. I ein kontrakt om læretid skal det stå kva opplæringsansvar lærebedrifta har. Det skal vere samsvar mellom opplæringsansvaret og den tida lærebedrifta har ansvaret for lærlingen, lærekandidaten eller p"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-5",
+     "tekst": "Kven godskrivingsreglane gjeld for, og når godskrivingsreglane gjeld: Godskrivingsreglane gjeld godskriving i læretida for lærlingar og lærekandidatar og godskriving av praksis for praksiskandidatar og kandidatar for fagbrev på jobb. Godskrivingsreglane gjeld ved vurdering av praksis for praksiskandidatar og kandidatar for fagbrev på jobb godkjenning av kontrakt om læretid som vik av frå det fastsette opplæringsløpet, jf. opplæringslova § 7-2 femte ledd. Fylkeskommunen gjer vedtak om godskriving. Dei kan ikkje godskrive gjennomgått opplæring og praksis etter § 6-7 til § 6-9 dersom det er gitt godskriving etter § 6-10 eller § 6-11."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 16,
+    "titler": [
+     {
+      "tittel": "Avbrudd, endring eller forlenging av læretiden",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om oppstart etter avbrudd i læretiden",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av lærekontrakt eller opplæringskontrakt",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om avbrudd i læretiden",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om endring av stillingsprosent i læretiden",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om endring i læreforholdet",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding til kontrakt og oppmelding til prøve – kandidater som følger modulbasert opplæringsløp i skole",
+      "antall": 1
+     },
+     {
+      "tittel": "Heving av lærekontrakt / opplæringskontrakt / kontrakt for fagbrev på jobb",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om læretid i Europa for lærlinger",
+      "antall": 1
+     },
+     {
+      "tittel": "Avtale om opplæring i bedrift",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kontrakt for fagbrev på jobb",
+      "antall": 1
+     },
+     {
+      "tittel": "Bestilling av kontrakt til modulstrukturert opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om kontrakt for fagbrev på jobb",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om modulstrukturert videregående opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om endring i læreforhold",
+      "antall": 1
+     },
+     {
+      "tittel": "Heving av lærekontrakt",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:laerebedrift",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor)",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at lærlingar, praksisbrevkandidatar og lærekandidatar får opplæring i bedrift i samsvar med læreplanen i lærefaget.",
+   "resultat": "Vedtak om godkjenning som lærebedrift (også for nytt lærefag) eller som samarbeidsorgan, eller om tap av godkjenning.",
+   "malgruppe": [
+    "lærebedrifter",
+    "samarbeidsorgan for lærebedrifter (opplæringskontor)"
+   ],
+   "hjemmel_tekst": "oppll. § 7-5, § 7-6, § 7-9, § 7-12; opplæringsforskrifta § 6-13, §§ 6-17 til 6-19",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-5",
+     "tekst": "Godkjenning av lærebedrifter: Fylkeskommunen skal godkjenne lærebedrifter som oppfyller krava i § 7-6. Før fylkeskommunen kan godkjenne ei lærebedrift, må ho vere fagleg vurdert av yrkesopplæringsnemnda. Fylkeskommunen skal leggje avgjerande vekt på den faglege vurderinga frå yrkesopplæringsnemnda. Departementet kan gi forskrift om godkjenning av lærebedrifter."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-6",
+     "tekst": "Krav til lærebedrifter: Lærebedrifta skal gi opplæring i samsvar med læreplanar i lærefaget. Lærebedrifta kan gi all opplæringa sjølv, eller ho kan oppfylle kravet ved avtale om at delar av opplæringa skal skje i ei anna lærebedrift. Ansvaret for opplæringa ligg hos den lærebedrifta som kontrakten om opplæring er inngått med. Ei lærebedrift skal ha ein eller fleire fagleg kvalifiserte personar som har ansvaret for opplæringa, og ein eller fleire instruktørar som gir opplæring. Departementet kan gi forskrift om deling av ansvaret mellom samarbeidande lærebedrifter."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-9",
+     "tekst": "Oppfølging av lærebedrifter og tap av godkjenning: Fylkeskommunen skal rettleie lærebedriftene og kontrollere at dei oppfyller krava i denne lova. Etter ei fagleg vurdering i yrkesopplæringsnemnda kan fylkeskommunen trekkje tilbake godkjenninga som lærebedrift dersom lærebedrifta ikkje lenger oppfyller krava. Fylkeskommunen skal leggje avgjerande vekt på den faglege vurderinga frå yrkesopplæringsnemnda. Godkjenninga som lærebedrift fell bort to år etter at den siste kontrakten om opplæring er avslutta. Departementet kan gi forskrift om tap av godkjenning."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-12",
+     "tekst": "Samarbeidsorgan for lærebedrifter (opplæringskontor): Lærebedrifter som er tilknytta eit samarbeidsorgan for lærebedrifter, kan avtale at samarbeidsorganet inngår lærekontrakt etter § 7-2 og mottar tilskot etter § 7-8 på vegner av lærebedrifta. Departementet kan gi forskrift om samarbeidsorgan for lærebedrifter."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-13",
+     "tekst": "Godkjenning av lærebedrifter: Kvar bedrift som skal gi opplæring, må vere godkjend som lærebedrift i det faget opplæringa gjeld. For å få godkjenning må produksjonen til bedrifta leggje til rette for opplæring i samsvar med læreplanen i faget. Fylkeskommunen der bedrifta ligg og har adresse, avgjer om bedrifta kan godkjennast. Dersom lærebedrifta har avdelingar i fleire fylkeskommunar, er det fylkeskommunen der den aktuelle avdelinga av bedrifta ligg og har adresse, som avgjer om avdelinga kan godkjennast."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-18",
+     "tekst": "Krav til samarbeidsorgan for lærebedrifter: For å inngå avtale om lærekontrakt eller tilskot etter opplæringslova § 7-2 og § 7-8, eller bistå lærebedrifter med opplæring, må eit samarbeidsorgan for lærebedrifter ha godkjenning av fylkeskommunen som må meine at samarbeidsorganet bidrar til å sikre kvaliteten i opplæringa. For å få godkjenning må samarbeidsorganet ha vedtekter og vere registrert i einingsregisteret. Vedtektene skal som eit minimum ha definert eit relevant formål. For å få godkjenning må samarbeidsorganet vere vurdert av yrkesopplæringsnemnda som skal ta stilling til om samarbeidsorganet bidrar til å sikre kvaliteten i opplæringa. Fylkeskommunen skal leggje avgjerande vekt på den faglege vurderinga frå yrkesopplæringsnemnda. Samarbeidsorganet skal ha eit styre med minst éin representant for arbeidsgivarane, minst éin representant for arbeidstakarane og minst éin representant for elevar, lærlingar, praksisbrevkandidat"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-19",
+     "tekst": "Rapportering og tap av godkjenning: Samarbeidsorganet skal rapportere til fylkeskommunen om kva for lærebedrifter dei har avtale med og gi fylkeskommunen den informasjonen dei ber om, slik at fylkeskommunen kan vurdere om godkjenning skal givast eller vidareførast. Fylkeskommunen kan trekkje tilbake godkjenninga dersom samarbeidsorganet ikkje lenger fyller vilkåra."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 23,
+    "titler": [
+     {
+      "tittel": "Søknad om godkjenning som lærebedrift",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om godkjenning som samarbeidsorgan for lærebedrifter (opplæringskontor)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om godkjenning som samarbeidsorgan",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning som lærebedrift eller fagleg leiar",
+      "antall": 1
+     },
+     {
+      "tittel": "Fullmaktsskjema - godkjenning som lærebedrift",
+      "antall": 1
+     },
+     {
+      "tittel": "Godkjenning av lærebedrift, nytt lærefag og samarbeidsorgan",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning som lærebedrift (versjon2)",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport for samarbeidsorgan for lærebedrifter",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning som nytt samarbeidsorgan for lærebedrifter",
+      "antall": 1
+     },
+     {
+      "tittel": "Veiledning i bedrift faglig leder/ veileder",
+      "antall": 1
+     },
+     {
+      "tittel": "Veiledning i bedrift lærling",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om å bli godkjent lærebedrift eller godkjenning av nytt lærefag",
+      "antall": 1
+     },
+     {
+      "tittel": "Samarbeidsavtale som Læreplassgarantist",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om ny faglig leder",
+      "antall": 1
+     },
+     {
+      "tittel": "Erklæringsskjema for lærebedrifter",
+      "antall": 1
+     },
+     {
+      "tittel": "Godkjenning som lærebedrift",
+      "antall": 1
+     },
+     {
+      "tittel": "Bekymringsmelding for lærlinger og lærebedrifter",
+      "antall": 1
+     },
+     {
+      "tittel": "VIGO Bedrift - Årlig rapportering",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning som samarbeidsorgan for lærebedrifter",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning av nytt lærefag",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:formidling",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Formidling til læreplass og anna tilbod på vidaregåande trinn 3",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at søkjarar som oppfyller vilkåra for læretid i bedrift, får fullføre vidaregåande opplæring, anten i lærebedrift eller i eit anna opplæringstilbod på vidaregåande trinn 3 (oppll. § 5-6).",
+   "resultat": "Formidling til læreplass, eller tilbod om anna opplæring på vidaregåande trinn 3.",
+   "malgruppe": [
+    "søkjarar til læreplass i vidaregåande opplæring"
+   ],
+   "hjemmel_tekst": "oppll. § 5-6, § 7-7; opplæringsforskrifta § 6-2, §§ 7-1 til 7-6",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-6",
+     "tekst": "Rett til læreplass eller anna tilbod på vidaregåande trinn 3: Søkjarar som oppfyller vilkåra for å bli formidla til læretid i bedrift, har rett til læreplass. Dersom fylkeskommunen ikkje kan gi søkjaren tilbod om læreplass, har søkjaren rett til eit anna opplæringstilbod på vidaregåande trinn 3 bygd på det programområdet han eller ho har gjennomført på vidaregåande trinn 2. Departementet kan gi forskrift om opplæringstilbodet til dei som ikkje får læreplass."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-7",
+     "tekst": "Rekruttering av lærebedrifter og formidling til læreplass: Fylkeskommunen skal rekruttere lærebedrifter med sikte på å gi tilbod om læreplass til alle søkjarar som oppfyller vilkåra for å bli formidla til læreplass. Fylkeskommunen skal formidle søkjarar som oppfyller vilkåra til lærebedrifter. Departementet kan gi forskrift om formidling til læreplass."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-2",
+     "tekst": "Opplæringstilbod til dei som ikkje er formidla til læreplass: Søkjarar som oppfyller vilkåra for å bli formidla til læretid i bedrift og som ikkje har blitt formidla til læreplass, har rett til eit anna opplæringstilbod med oppstart så snart som mogleg, og seinast innan 1. oktober. Fylkeskommunen skal søkje å formidle dei som ønskjer det til læreplass sjølv om dei har starta på eit anna opplæringstilbod."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§7-1",
+     "tekst": "Kven kan bli formidla til læreplass: Dei som vil bli lærling, lærekandidat eller praksisbrevkandidat, kan søkje om formidling til læreplass for opplæring i bedrift etter opplæringslova kapittel 7. Dei som blir formidla, skal takast inn til vidaregåande opplæring på det aktuelle trinnet i samsvar med kapittel 4."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§7-2",
+     "tekst": "Lokal forskrift om formidling: Fylkeskommunen skal fastsetje ei lokal forskrift om formidling. Den lokale forskrifta skal regulere behandlinga av søknader som kjem inn etter søknadsfristen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 2,
+    "titler": [
+     {
+      "tittel": "Manuell søknad om læreplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Forhåndsavtale om læreplass",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:laerlingtilskudd",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Tilskot til lærebedrifter",
+   "pliktart": "plikt",
+   "type": "tilskudd",
+   "rolle": "tilskudd",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Kompensere godkjende lærebedrifter for kostnadene med opplæringa, slik at det finst læreplassar for lærlingar, praksisbrevkandidatar, lærekandidatar og kandidatar for fagbrev på jobb.",
+   "resultat": "Vedtak om tilskot til lærebedrifta for kvar godkjend lærekontrakt, opplæringskontrakt eller kontrakt om fagbrev på jobb, etter satsar fastsette av departementet.",
+   "malgruppe": [
+    "godkjende lærebedrifter"
+   ],
+   "hjemmel_tekst": "oppll. § 7-8; opplæringsforskrifta § 6-15",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§7-8",
+     "tekst": "Tilskot til lærebedrifter: Fylkeskommunen skal gi godkjende lærebedrifter tilskot til opplæring. Departementet kan gi forskrift om tilskot til lærebedrifter."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§6-15",
+     "tekst": "Fylkeskommunalt tilskot til lærebedrifta: Fylkeskommunen der den som har læretid i bedrift, er folkeregistrert, skal betale tilskot for opplæring til lærebedrifta etter retningslinjer og satsar fastsette av departementet. Betalingsplikta gjeld godkjend lærekontrakt for lærlingar opplæringskontrakt for praksisbrevkandidatar og lærekandidatar kontrakt om fagbrev på jobb. Fylkeskommunen der lærebedrifta ligg, kan krevje å få refundert utgifter knytte til den som har læretid i bedrift, frå fylkeskommunen som skal betale tilskotet. Dersom den som har læretid i bedrift, byter lærebedrift, skal den fylkeskommunen som utbetaler tilskot, gjere vedtak om korleis tilskotet skal delast mellom lærebedriftene. Har fylkeskommunen gitt den som har læretid i bedrift, delar av den opplæringa som etter læreplanen skal givast i læretida, skal lærebedrifta ikkje ha basistilskot for denne opplæringa."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 8,
+    "titler": [
+     {
+      "tittel": "Veiledningstilskudd for kandidater med særskilte behov og svake norskferdigheter",
+      "antall": 1
+     },
+     {
+      "tittel": "Lærebedriftens rapport fra tilskuddsperiode",
+      "antall": 1
+     },
+     {
+      "tittel": "Ekstra veiledningstilskudd til lærling/lærekandidat",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om ekstratilskudd for lærlinger og lærekandidater med kort botid",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om ekstratilskudd til lærling/lærekandidat",
+      "antall": 1
+     },
+     {
+      "tittel": "Lærebedriftens rapport for oppfølging av kandidater med særskilte behov - forrige tilskuddsperiode",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til opplæring av lærlinger og lærekandidater med særskilte behov",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til gjennomføring av 2. gangs fag-, svenne-, kompetanseprøve",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vaksne-vgo",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Vidaregåande opplæring for vaksne",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi vaksne utan studie- eller yrkeskompetanse høve til å oppnå relevant kompetanse for arbeid eller vidare utdanning så raskt som mogleg.",
+   "resultat": "Vedtak om inntak og opplæringstilbod (modulstrukturert), permisjon.",
+   "malgruppe": [
+    "vaksne frå det året dei fyller 19 år som har fullført grunnskolen, men ikkje har studie- eller yrkeskompetanse"
+   ],
+   "hjemmel_tekst": "oppll. § 18-3 (rett til vidaregåande opplæring for vaksne), § 18-6 (læreplass eller anna tilbod), § 18-11 andre ledd (permisjon); opplæringsforskrifta § 13-3 og § 13-4 (søknad og behandling av søknader)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-3",
+     "tekst": "Rett til vidaregåande opplæring for vaksne: Dei som har fullført grunnskoleopplæring eller tilsvarande opplæring, men ikkje har studiekompetanse eller yrkeskompetanse frå vidaregåande opplæring, har rett til vidaregåande opplæring for vaksne frå det skoleåret som tar til det året dei fyller 19 år. Det gjeld også dei som har fullført vidaregåande opplæring i eit anna land, men ikkje får godkjent opplæringa som studiekompetanse eller yrkeskompetanse i Noreg. Dei som har rett til vidaregåande opplæring for vaksne, skal komme inn på eit opplæringstilbod som fører fram til ein av tre sluttkompetansar som dei har søkt på. Fylkeskommunen skal sørgje for at søkjarar med betydeleg realkompetanse knytt til ein viss yrkeskompetanse får høve til å formalisere denne kompetansen gjennom fag- eller sveinebrev. Dersom fylkeskommunen tilbyr det, kan dei som har rett til vidaregåande opplæring etter denne paragrafen, men som ikkje har rett til vida"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-6",
+     "tekst": "Rett til læreplass eller anna tilbod i den vidaregåande opplæringa for vaksne: Dei som har lovfesta rett til opplæring etter § 18-3, og som oppfyller vilkåra for å bli formidla til læretid i bedrift, har rett til læreplass. Dersom dei ikkje får tilbod om læreplass, har dei rett til eit anna opplæringstilbod som gir grunnlag for den sluttkompetansen dei er tatt inn på. Når vaksne deltakarar får opplæringa i bedrift, gjeld kapittel 7 for den delen av opplæringa."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-11",
+     "tekst": "Plikt til oppmøte og aktiv deltaking i opplæringa for vaksne: Vaksne deltakarar i førebuande opplæring og vidaregåande opplæring har plikt til å møte opp til opplæringa og delta aktivt. Kommunen og fylkeskommunen kan etter søknad gje permisjon frå opplæringa."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§13-3",
+     "tekst": "Søknad om inntak til vidaregåande opplæring for vaksne: Søkjarar til vidaregåande opplæring for vaksne kan søkje fortløpande og må bruke det søknadsskjemaet som er fastsett av fylkeskommunen. Søkjarane må føre opp tre sluttkompetansar som dei ønskjer innanfor det fylkeskommunen tilbyr, i prioritert rekkjefølgje. Søkjarane skal sende søknaden til den fylkeskommunen der dei er folkeregistrerte når dei sender søknaden. Søkjarar som kan dokumentere at dei skal flytte, sender søknaden til den fylkeskommunen dei skal flytte til."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§13-4",
+     "tekst": "Behandling av søknader om vidaregåande opplæring for vaksne: Fylkeskommunen skal fortløpande behandle søknader om inntak til vidaregåande opplæring for vaksne og gjennomføre realkompetansevurdering for vaksne. Fylkeskommunen kan ikkje ha ventelister og skal innan rimeleg tid gi søkjarane eit tilbod om vidaregåande opplæring for vaksne. Fylkeskommunen skal ta inn søkjarar i denne rekkjefølgja: dei som har rett til vidaregåande opplæring etter opplæringslova § 18-3 og § 18-6 dei som har rett til yrkesfagleg rekvalifisering etter opplæringslova § 18-4 dei som har rett til påbygging til generell studiekompetanse etter opplæringslova § 18-7. Dersom fylkeskommunen skal ta inn søkjarar utan rett til vidaregåande opplæring, skal dei takast inn etter søkjarane i andre ledd."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 7,
+    "titler": [
+     {
+      "tittel": "Midtveisvurdering for voksne deltakere i modulstrukturert videregående opplæring i Nordland",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om mer opplæring for voksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Utlånsavtale PC i vidaregåande opplæring for vaksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Svar på tilbud om videregående opplæring for voksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon Videregående opplæring for voksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Avtale om opplæringstilbud - modulstrukturert læreplan for voksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om mer opplæring - Karriere Innlandet",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vaksne-utan-rett",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Vidaregåande opplæring for vaksne utan rett",
+   "pliktart": "kompetanse",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi vaksne som ikkje har rett til vidaregåande opplæring, høve til å fullføre opplæring som fører fram til studie- eller yrkeskompetanse.",
+   "resultat": "Vedtak om inntak til vidaregåande opplæring for vaksne, med dei same rettane og pliktene som vaksne med rett.",
+   "malgruppe": [
+    "vaksne som har brukt opp retten til vidaregåande opplæring",
+    "vaksne over opplæringspliktig alder som ikkje har fullført grunnskoleopplæring"
+   ],
+   "hjemmel_tekst": "oppll. § 18-5",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-5",
+     "tekst": "Vidaregåande opplæring for vaksne utan rett: Fylkeskommunen kan gi vidaregåande opplæring til dei som har brukt opp retten til vidaregåande opplæring. Fylkeskommunen kan gi vidaregåande opplæring til dei som er over opplæringspliktig alder, og som ikkje har fullført grunnskoleopplæring eller tilsvarande opplæring. Dei som blir tatt inn til vidaregåande opplæring for vaksne utan å ha rett til det, får dei same rettane og pliktene som dei med rett til vidaregåande opplæring etter § 18-3."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:realkompetanse",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Realkompetansevurdering",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi vaksne høve til å få godkjent kompetanse dei har skaffa seg gjennom arbeid, utdanning og anna, slik at opplæringa byggjer på det dei kan og dei raskare når fram til arbeid eller vidare utdanning (oppll. § 18-1).",
+   "resultat": "Vedtak om realkompetanse med dokumentasjon (kompetansebevis eller vitnemål) for godkjende fag, modular eller skoleår.",
+   "malgruppe": [
+    "vaksne med rett til vidaregåande opplæring for vaksne",
+    "vaksne som kommunen eller Arbeids- og velferdsetaten tilrår realkompetansevurdering"
+   ],
+   "hjemmel_tekst": "opplæringslova § 18-8 (rett til realkompetansevurdering; andre ledd for vaksne utan rett etter tilråding frå kommunen eller NAV), § 18-3 andre ledd, § 28-2; opplæringsforskrifta § 15-5 (forsvarleg vurdering) og § 15-27/§ 15-29 (dokumentasjon)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-8",
+     "tekst": "Realkompetansevurdering: Dei som har rett til opplæring for vaksne, har rett til å få realkompetansen sin vurdert og dokumentert. Dei som ikkje har rett til opplæring for vaksne, har rett til å få realkompetansen sin vurdert og dokumentert dersom kommunen eller Arbeids- og velferdsetaten tilrår det. Departementet kan gi forskrift om realkompetansevurdering, om klage på realkompetansevurdering og om dokumentasjon."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-3",
+     "tekst": "Rett til vidaregåande opplæring for vaksne: Dei som har fullført grunnskoleopplæring eller tilsvarande opplæring, men ikkje har studiekompetanse eller yrkeskompetanse frå vidaregåande opplæring, har rett til vidaregåande opplæring for vaksne frå det skoleåret som tar til det året dei fyller 19 år. Det gjeld også dei som har fullført vidaregåande opplæring i eit anna land, men ikkje får godkjent opplæringa som studiekompetanse eller yrkeskompetanse i Noreg. Dei som har rett til vidaregåande opplæring for vaksne, skal komme inn på eit opplæringstilbod som fører fram til ein av tre sluttkompetansar som dei har søkt på. Fylkeskommunen skal sørgje for at søkjarar med betydeleg realkompetanse knytt til ein viss yrkeskompetanse får høve til å formalisere denne kompetansen gjennom fag- eller sveinebrev. Dersom fylkeskommunen tilbyr det, kan dei som har rett til vidaregåande opplæring etter denne paragrafen, men som ikkje har rett til vida"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-2",
+     "tekst": "Fylkeskommunen sitt juridiske og økonomiske ansvar: Fylkeskommunen skal oppfylle retten til vidaregåande opplæring for dei som bur i fylket. Fylkeskommunen har ansvaret for at reglane i lova som legg plikter på fylkeskommunen, skolen og tilsette i skolen, blir oppfylte. Fylkeskommunen skal oppfylle retten til grunnskoleopplæring, førebuande opplæring for vaksne og vidaregåande opplæring etter reglane i §§ 28-3 til 28-5. Fylkeskommunar som har ledig kapasitet, skal gi tilbod om vidaregåande opplæring til søkjarar frå andre fylke dersom dei har rett til opplæring etter § 5-1. Heimfylket skal refundere utgiftene til vertsfylket for dei som får skoleplass i eit anna fylke enn det dei bur i. Departementet kan gi forskrift om eller fastsetje i enkeltvedtak kven som skal reknast som busette i fylket. Departementet kan gi forskrift om refusjon av utgiftene til vertsfylket for dei som får skoleplass i eit anna fylke enn det dei bur i. Departemente"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§15-5",
+     "tekst": "Realkompetansevurdering: Med realkompetansevurdering skal ein utan bruk av tradisjonelle prøveordningar avgjere om realkompetansen til ein vaksen deltakar kan reknast som likeverdig med den kompetansen ein får gjennom grunnopplæringa. Realkompetansen skal vurderast ut frå kompetansemåla i læreplanane i faga eller modulane. Kommunen og fylkeskommunen har ansvaret for at realkompetansevurderinga blir gjennomført på forsvarleg grunnlag og så snart som mogleg. Kommunen og fylkeskommunen kan velje å gjennomføre vurderinga på andre språk enn norsk, samisk eller norsk teiknspråk."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§15-29",
+     "tekst": "Dokumentasjon i vidaregåande opplæring for vaksne: Reglane om vitnemål og kompetansebevis i vidaregåande opplæring og særskilde reglar om dokumentasjon i yrkesfaglege utdanningsprogram i § 9-46 første ledd, § 9-49, § 9-50 og § 9-51 gjeld for deltakarar i vidaregåande opplæring for vaksne så langt dei passar. For å få vitnemål gjeld dei same krava som i § 9-46 andre ledd, med unntak av opplæring i kroppsøving, jf. § 14-5. Dette gjeld likevel ikkje for dei som er fritatt frå opplæring i eitt av dei norske skriftspråka etter § 14-4 dei som er fritatt frå vurdering med karakter etter § 15-15 og § 15-16 dei som fell under dei særskilde reglane om dokumentasjon etter § 15-1, jf. § 9-48 dei som har fått dispensasjon etter § 15-7 og § 15-25, jf. § 9-40. Vitnemålet skal innehalde standpunktkarakterar, eksamenskarakterar og godkjend realkompetanse i fag. Kompetansebeviset skal i tillegg innehalde modulkarakterar og godkjend realkompetanse i modula"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 1,
+    "titler": [
+     {
+      "tittel": "Avtale om betaling for realkompetansevurdering (RKV) for voksne uten rett til gratis videregående opplæring",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:karriere",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Karriererettleiing",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Hjelpe den enkelte til å ta informerte val om utdanning og arbeid, og for deltakarar i introduksjonsprogram til at programmet blir tilpassa behova deira.",
+   "resultat": "Gratis karriererettleiing; for deltakarar i introduksjonsprogram også tilråding om arbeid eller utdanning.",
+   "malgruppe": [
+    "personar som er folkeregistrerte som busette i fylket",
+    "deltakarar i introduksjonsprogram (integreringsloven § 8 første ledd)"
+   ],
+   "hjemmel_tekst": "oppll. § 28-9; integreringsloven § 4 tredje ledd og § 11 (karriererettleiing for deltakarar i introduksjonsprogram)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-9",
+     "tekst": "Karriererettleiing: Fylkeskommunen skal ha eit tilbod om gratis karriererettleiing for dei som er folkeregistrert som busette i fylket. Fylkeskommunen skal samarbeide med Arbeids- og velferdsetaten om tilbodet. Departementet kan gi forskrift om innhaldet i og omfanget av karriererettleiinga og om korleis tilbodet skal vere organisert."
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§4",
+     "tekst": "Fylkeskommunens ansvar: Fylkeskommunen er ansvarlig for det regionale integreringsarbeidet. Fylkeskommunen skal utarbeide planer for kvalifisering av innvandrere. Fylkeskommunen skal anbefale hvor mange flyktninger som bør bosettes i den enkelte kommune i fylket. Fylkeskommunen skal sørge for tilbud om karriereveiledning etter § 11 og opplæring i norsk og samfunnskunnskap etter § 30 andre ledd. Departementet kan gi forskrift om fylkeskommunens ansvar for det regionale integreringsarbeidet."
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§11",
+     "tekst": "Karriereveiledning: Personer som omfattes av § 8 første ledd, har rett og plikt til å gjennomføre karriereveiledning. Karriereveiledningen skal bygge på kompetansekartleggingen etter §§ 6 eller 10, og bør gjennomføres før det fattes vedtak etter § 12. Karriereveiledningen skal bidra til at den enkelte kan ta informerte valg om arbeid og utdanning og til at introduksjonsprogrammet blir tilpasset den enkeltes behov. Fylkeskommunen skal sørge for karriereveiledningen. Når karriereveiledningen er gjennomført, bør det gis en anbefaling om arbeid eller utdanning for den enkelte deltager innenfor rammen av §§ 13, 14 og 14 a."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak truffet etter loven kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Timebestilling Karriere Troms",
+      "antall": 1
+     },
+     {
+      "tittel": "Karriereveiledning for flyktninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema - Karriere Agder - Kristiansand",
+      "antall": 1
+     },
+     {
+      "tittel": "Timebestilling Karrieresenteret Finnmark",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:opplaering-institusjon",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplæring for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at retten til opplæring blir oppfylt òg for dei som bur i barnevernsinstitusjon, er innlagde i helseinstitusjon eller sit i fengsel, slik at opplæringa held fram under opphaldet.",
+   "resultat": "Grunnskoleopplæring, førebuande opplæring for vaksne eller vidaregåande opplæring under opphaldet.",
+   "malgruppe": [
+    "barn, unge og vaksne i barnevernsinstitusjon, helseinstitusjon eller fengsel",
+    "barn og søsken til innlagde i helseinstitusjon"
+   ],
+   "hjemmel_tekst": "oppll. § 28-2 andre ledd, § 28-3, § 28-4, § 28-5",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-2",
+     "tekst": "Fylkeskommunen sitt juridiske og økonomiske ansvar: Fylkeskommunen skal oppfylle retten til vidaregåande opplæring for dei som bur i fylket. Fylkeskommunen har ansvaret for at reglane i lova som legg plikter på fylkeskommunen, skolen og tilsette i skolen, blir oppfylte. Fylkeskommunen skal oppfylle retten til grunnskoleopplæring, førebuande opplæring for vaksne og vidaregåande opplæring etter reglane i §§ 28-3 til 28-5. Fylkeskommunar som har ledig kapasitet, skal gi tilbod om vidaregåande opplæring til søkjarar frå andre fylke dersom dei har rett til opplæring etter § 5-1. Heimfylket skal refundere utgiftene til vertsfylket for dei som får skoleplass i eit anna fylke enn det dei bur i. Departementet kan gi forskrift om eller fastsetje i enkeltvedtak kven som skal reknast som busette i fylket. Departementet kan gi forskrift om refusjon av utgiftene til vertsfylket for dei som får skoleplass i eit anna fylke enn det dei bur i. Departemente"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-3",
+     "tekst": "Ansvar for opplæringa til dei som bur i barnevernsinstitusjonar: Fylkeskommunen skal oppfylle retten til grunnskoleopplæring, førebuande opplæring for vaksne og vidaregåande opplæring for dei som bur i barnevernsinstitusjonar i fylket. Dette gjeld berre institusjonar som er godkjende etter barnevernsloven § 10-17. Fylkeskommunen der ein barnevernsinstitusjon ligg, har rett til refusjon for kostnader til opplæringa frå fylkeskommunen der barnet eller den unge var busett då vedtaket om plassering vart gjort. Departementet kan gi forskrift om satsar for refusjon. Blir opplæringa gitt i barnevernsinstitusjon, skal institusjonen sørgje for dei lokala som trengst."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-4",
+     "tekst": "Ansvar for opplæringa til innlagde og for barn og søsken til innlagde i helseinstitusjonar: Fylkeskommunen skal oppfylle retten til grunnskoleopplæring, førebuande opplæring for vaksne og vidaregåande opplæring for dei som er innlagde i helseinstitusjonar i fylket. Fylkeskommunen skal også oppfylle denne retten for barn og søsken til innlagde i helseinstitusjonar når institusjonsopphaldet truleg vil føre til meir enn fjorten dagars fråvær per skoleår for barnet eller søskenet. Ansvaret til fylkeskommunen omfattar berre innlagde som får spesialisthelsetenester finansierte av staten, og barn og søsken til innlagde som får slike tenester. Fylkeskommunen der ein helseinstitusjon ligg, har rett til refusjon for kostnader til opplæringa frå fylkeskommunen der pasienten eller barnet eller søskenet til pasienten var busett på innleggingstidspunktet. Refusjonsretten gjeld berre ved innlegging i institusjonar som tilbyr tverrfagleg spesialisert behandling for rusmiddelavhengige, og innle"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-5",
+     "tekst": "Ansvar for opplæringa til innsette i fengsel: Fylkeskommunen skal oppfylle retten til grunnskoleopplæring, førebuande opplæring for vaksne og vidaregåande opplæring for innsette i fengsel i fylket. Dersom opplæringa ikkje blir gitt på skolen, skal kriminalomsorga sørgje for dei lokala som trengst."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 6,
+    "titler": [
+     {
+      "tittel": "Melding om flytting til og fra barneverninstitusjon i Innlandet fylkeskommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om opplæringsbehov for barn og unge i barnevernsinstitusjoner",
+      "antall": 1
+     },
+     {
+      "tittel": "Inn- og utmelding institusjoner i Nordland",
+      "antall": 1
+     },
+     {
+      "tittel": "Meldeskjema - Flytting til/fra barneverninstitusjon, jf.oppll. § 28-3",
+      "antall": 1
+     },
+     {
+      "tittel": "SMI Agder samtykke til innhenting av informasjon",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding av elev til opplæring ved SMI-skolen i Agder - grunnskoleelever",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:integrering-norsk",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplæring i norsk og samfunnskunnskap for deltakarar i vidaregåande opplæring",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gi innvandrarar gode norskkunnskapar og kunnskap om norsk samfunnsliv, slik at dei tidleg blir integrerte og økonomisk sjølvstendige (integreringsloven § 1).",
+   "resultat": "Opplæring i norsk og samfunnskunnskap.",
+   "malgruppe": [
+    "innvandrarar i målgruppa etter integreringsloven § 26 første ledd som går i vidaregåande opplæring på fulltid"
+   ],
+   "hjemmel_tekst": "integreringsloven § 30 andre ledd, jf. § 4 tredje ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§30",
+     "tekst": "Ansvar for opplæring i norsk og samfunnskunnskap: Kommunen skal treffe vedtak om og sørge for opplæring i norsk og samfunnskunnskap til personer som omfattes av § 26 første og tredje ledd, og som er folkeregistrert i kommunen. Dette gjelder også for personer i målgruppen som bor midlertidig på asylmottak i kommunen. Fylkeskommunen skal sørge for opplæring i norsk og samfunnskunnskap til personer som omfattes av § 26 første ledd, og som går i videregående opplæring etter opplæringslova på fulltid. Fylkeskommunen skal sørge for opplæring i norsk og samfunnskunnskap til personer som mottar tilbud som kombinerer grunnskoleopplæring og videregående opplæring, dersom fylkeskommunen har hovedansvaret for tilbudet. Dersom ansvaret for tilbudet er delt mellom kommunen og fylkeskommunen på en slik måte at det ikke kan fastslås hvem som har hovedansvaret, skal fylkeskommunen sørge for opplæringen i norsk og samfunnskunnskap, med mindre kommunen og"
+    },
+    {
+     "kilde": "lov-2020-11-06-127",
+     "eid": "§4",
+     "tekst": "Fylkeskommunens ansvar: Fylkeskommunen er ansvarlig for det regionale integreringsarbeidet. Fylkeskommunen skal utarbeide planer for kvalifisering av innvandrere. Fylkeskommunen skal anbefale hvor mange flyktninger som bør bosettes i den enkelte kommune i fylket. Fylkeskommunen skal sørge for tilbud om karriereveiledning etter § 11 og opplæring i norsk og samfunnskunnskap etter § 30 andre ledd. Departementet kan gi forskrift om fylkeskommunens ansvar for det regionale integreringsarbeidet."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2020/11/06/127/nor/§47/ledd-1",
+     "tekst": "Enkeltvedtak truffet etter loven kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:fagskole",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Tilskot til fagskolar",
+   "pliktart": "kompetanse",
+   "type": "tilskudd",
+   "rolle": "tilskudd",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at det blir tilbydd akkreditert fagskoleutdanning i samsvar med kompetansebehovet lokalt, regionalt og nasjonalt.",
+   "resultat": "Tilskotsvedtak til fagskolar.",
+   "malgruppe": [
+    "fagskolar"
+   ],
+   "hjemmel_tekst": "fagskoleloven § 29 første ledd (tilskot frå fylkeskommunen), jf. § 3 (fylkeskommunalt ansvar for fagskoleutdanning)",
+   "hjemler": [
+    {
+     "kilde": "lov-2018-06-08-28",
+     "eid": "§29",
+     "tekst": "Offentlig tilskudd og egenbetaling: Fagskoler kan søke om offentlig tilskudd fra fylkeskommunen. Fagskoler kan kreve egenbetaling fra studenter bare når det ikke ved tildeling av offentlige tilskudd er forutsatt at utdanningen skal være gratis. Departementet kan gi forskrift om fagskolens adgang til å kreve egenbetaling fra studenter. Alle private fagskoler skal benytte offentlig tilskudd og egenbetaling fra studentene til den akkrediterte utdanningen og innenfor lovens formål. Private fagskoler som mottar offentlig tilskudd, skal la tilskudd og egenbetaling komme studentene til gode. Private fagskoler som mottar offentlig tilskudd, kan ikke foreta utdelinger. Private fagskoler som ikke mottar offentlig tilskudd, kan ikke foreta utdelinger som medfører at egenkapitalen blir lavere enn 20 prosent av eiendelene. Departementet kan gi forskrift om disponering av offentlig tilskudd og egenbetaling, herunder ved avvikling."
+    },
+    {
+     "kilde": "lov-2018-06-08-28",
+     "eid": "§3",
+     "tekst": "Fylkeskommunalt ansvar for fagskoleutdanning: Fylkeskommunen skal sørge for at det tilbys akkreditert fagskoleutdanning i samsvar med behovet for kompetanse lokalt, regionalt og nasjonalt."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 5,
+    "titler": [
+     {
+      "tittel": "Søknad om driftstilskudd til høyere yrkesfaglig utdanning for budsjettåret 2027",
+      "antall": 2
+     },
+     {
+      "tittel": "Tilskudd - tilbydere av høyere yrkesfaglig utdanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om driftsmidler til fagskole 2027",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til fagskoleutdanning",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:tannhelse-prioritert",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Offentleg tannhelseteneste for prioriterte grupper",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at gruppene lova prioriterer, får nødvendig tannhelsehjelp og eit førebyggjande tilbod.",
+   "resultat": "Regelmessig og oppsøkjande tilbod med undersøking og nødvendig tannhelsehjelp; gratis for gruppene i § 1-3 bokstav a, b, c, e og f (unnateke kjeveortopedi), elles vederlag etter forskrift.",
+   "malgruppe": [
+    "barn og unge til og med 18 år",
+    "unge vaksne 19–28 år",
+    "psykisk utviklingshemma",
+    "eldre, langtidssjuke og uføre i institusjon og heimesjukepleie",
+    "personar med rusmiddelavhengigheit som får tenester etter § 1-3 bokstav e",
+    "innsette i fengsel",
+    "andre grupper fylkeskommunen har vedteke å prioritere"
+   ],
+   "hjemmel_tekst": "tannhelsetjenesteloven § 1-3 første ledd, § 2-1; klage § 2-3",
+   "hjemler": [
+    {
+     "kilde": "lov-1983-06-03-54",
+     "eid": "§1-3",
+     "tekst": "(Omfanget av Den offentlige tannhelsetjenesten): Den offentlige tannhelsetjenesten skal organisere forebyggende tiltak for hele befolkningen. Den skal gi et regelmessig og oppsøkende tilbud til: Barn og ungdom fra fødsel til og med det året de fyller 18 år. Psykisk utviklingshemmede i og utenfor institusjon. Grupper av eldre, langtidssyke og uføre i institusjon og hjemmesykepleie. Unge voksne fra året de fyller 19 til og med året de fyller 28 år. Personer som på grunn av rusmiddelavhengighet mottar noen av følgende tilbud: Innsatte i fengsler i kriminalomsorgen. Andre grupper som fylkeskommunen har vedtatt å prioritere. I tillegg til de prioriterte oppgavene kan Den offentlige tannhelsetjenesten yte tjenester til voksne pasienter mot betaling etter fylkeskommunens bestemmelser. Departementet kan gi forskrift om at fylkeskommunen skal sørge for å tilby slike tjenester i områder av fylket der det ikke foreligger annet tilstrekkelig tilbu"
+    },
+    {
+     "kilde": "lov-1983-06-03-54",
+     "eid": "§2-1",
+     "tekst": "(Rett til tannhelsehjelp): Alle nevnt i § 1-3 har rett til nødvendig tannhelsehjelp i den fylkeskommune der de bor eller midlertidig oppholder seg. Den offentlige tannhelsetjenesten skal gi den som søker eller trenger tannhelsehjelp, de opplysninger vedkommende trenger for å ivareta sin rett, og se til at det ikke påføres unødig utgift, tap, tidsspille eller uleilighet. Forvaltningslovens regler gjelder ikke for vedtak etter denne paragrafen."
+    },
+    {
+     "kilde": "lov-1983-06-03-54",
+     "eid": "§2-3",
+     "tekst": "(Klage): Den som ikke får den hjelp som er bestemt i denne lov og godkjent plan, kan klage til det organ fylkeskommunen bestemmer. Går avgjørelsen klageren imot eller avvises klagen, kan avgjørelsen klages til statsforvalteren. Fristen for å klage er i alle tilfelle tre uker fra vedkommende fikk høve til å klage. En klage som kommer etter fristen, kan likevel tas under behandling når det finnes rimelig at den blir prøvd."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-tannhelse",
+     "tittel": "Klage over vedtak i den offentlege tannhelsetenesta",
+     "hjemmel_tekst": "tannhelsetjenesteloven § 2-3",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1983/06/03/54/nor/§2-3/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Klagen går først til det organet fylkeskommunen bestemmer, deretter til statsforvalteren."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1983/06/03/54/nor/§2-3/ledd-1",
+     "tekst": "Den som ikke får den hjelp som er bestemt i denne lov og godkjent plan, kan klage til det organ fylkeskommunen bestemmer. Går avgjørelsen klageren imot eller avvises klagen, kan avgjørelsen klages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Tannbehandling - oversendelse/ettersendelse av dokumentasjon",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding til den offentlige tannhelsetjenesten om opphør av kommunale helse- og omsorgstjenester",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmeldingsskjema for pasienter med rettigheter i den offentlige tannhelsetjenesten",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på tannhelsetjenesten",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:tannhelse-vaksne",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Tannhelsetenester til vaksne betalande pasientar",
+   "pliktart": "kompetanse",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Gjere tannhelsetenester tilgjengelege i rimeleg grad for alle i fylket, òg vaksne utanfor dei prioriterte gruppene (§ 1-1 første ledd).",
+   "resultat": "Tannbehandling mot betaling.",
+   "malgruppe": [
+    "vaksne betalande pasientar utanfor dei prioriterte gruppene"
+   ],
+   "hjemmel_tekst": "tannhelsetjenesteloven § 1-3 andre ledd, jf. § 1-1 første ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-1983-06-03-54",
+     "eid": "§1-3",
+     "tekst": "(Omfanget av Den offentlige tannhelsetjenesten): Den offentlige tannhelsetjenesten skal organisere forebyggende tiltak for hele befolkningen. Den skal gi et regelmessig og oppsøkende tilbud til: Barn og ungdom fra fødsel til og med det året de fyller 18 år. Psykisk utviklingshemmede i og utenfor institusjon. Grupper av eldre, langtidssyke og uføre i institusjon og hjemmesykepleie. Unge voksne fra året de fyller 19 til og med året de fyller 28 år. Personer som på grunn av rusmiddelavhengighet mottar noen av følgende tilbud: Innsatte i fengsler i kriminalomsorgen. Andre grupper som fylkeskommunen har vedtatt å prioritere. I tillegg til de prioriterte oppgavene kan Den offentlige tannhelsetjenesten yte tjenester til voksne pasienter mot betaling etter fylkeskommunens bestemmelser. Departementet kan gi forskrift om at fylkeskommunen skal sørge for å tilby slike tjenester i områder av fylket der det ikke foreligger annet tilstrekkelig tilbu"
+    },
+    {
+     "kilde": "lov-1983-06-03-54",
+     "eid": "§1-1",
+     "tekst": "(Fylkeskommunens ansvar for tannhelsetjeneste): Fylkeskommunen skal sørge for at tannhelsetjenester, herunder spesialisttjenester, i rimelig grad er tilgjengelige for alle som bor eller midlertidig oppholder seg i fylket. Fylkeskommunen har ansvar for Den offentlige tannhelsetjenesten. Den offentlige tannhelsetjenesten omfatter tannhelsetjeneste som utføres på gruppene som er nevnt i § 1-3 enten av fylkeskommunens ansatte eller av privatpraktiserende tannlege som har inngått avtale med fylkeskommunen etter § 4-1."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1983/06/03/54/nor/§2-3/ledd-1",
+     "tekst": "Den som ikke får den hjelp som er bestemt i denne lov og godkjent plan, kan klage til det organ fylkeskommunen bestemmer. Går avgjørelsen klageren imot eller avvises klagen, kan avgjørelsen klages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:kollektiv",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Lokal kollektivtransport (rutetransport med buss, båt, ferje og bane)",
+   "pliktart": "kompetanse",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre eit lokalt kollektivtransporttilbod i fylket som fylkeskommunen finn det rett å opprette eller halde oppe.",
+   "resultat": "Tilgang til lokal rutetransport med buss, båt, ferje eller bane som fylkeskommunen vel å opprette eller halde oppe, til takstar fylkeskommunen fastset.",
+   "malgruppe": [
+    "reisande med lokal rutetransport i fylket"
+   ],
+   "hjemmel_tekst": "yrkestransportlova § 22 første ledd (ansvar for å yte godtgjersle til rutetransport som fylkeskommunen vil opprette eller halde oppe); vedtak om ruteplan, takstar og godtgjersle kan ikkje klagast til departementet (§ 22 andre ledd)",
+   "hjemler": [
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§22",
+     "tekst": "Lokal rutetransport: (1) Fylkeskommunen har ansvar for å yte godtgjersle til rutetransport som fylkeskommunen vil opprette eller halde oppe innan eit fylke, jf. likevel § 24. (2) Vedtak av fylkeskommunane i saker om godkjenning av ruteplan, takstar og godtgjersle kan ikkje klagast til departementet. (3) Staten yter årleg rammetilskot til delvis dekning av fylkeskommunane sine utgifter. Tilskotet blir fordelt gjennom inntektssystemet for kommunane og fylkeskommunane etter reglar gjevne av Kongen. (4) Innan dei fristane departementet fastset, skal fylkeskommunane leggje fram budsjett, rekneskap og elles gje dei opplysningane som trengst for departementet si vurdering av framtidig samla behov for tilskot. (5) Med dei avgrensingane som følgjer av § 8 første ledd, fastset fylkeskommunen kontraktsform og retningsliner som skal gjelde ved inngåing av kontraktar om godtgjersle. (6) Dersom kommunen har fått overført "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2002/06/21/45/nor/§40b/ledd-7",
+     "tekst": "(7) I tilfelle der departementet sjølv eller eit anna statleg organ som er underlagt departementet gjer brot som nemnt i første ledd, kan departementet delegere kompetansen til å påleggje lovbrotsgebyret til Klagenemnda "
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:drosjeloyve",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Drosjeløyve",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at persontransport utanfor rute med små motorvogner blir driven av løyvehavarar som fyller krava.",
+   "resultat": "Vedtak om drosjeløyve (eventuelt med vilkår) eller avslag; tilbakekalling av løyve; dispensasjon frå kravet om tilknyting til drosjesentral.",
+   "malgruppe": [
+    "søkjarar om drosjeløyve",
+    "drosjeløyvehavarar"
+   ],
+   "hjemmel_tekst": "yrkestransportlova § 9 (løyveplikt; dispensasjon frå krava i andre ledd), § 4 andre ledd (vilkår, jf. § 9 første ledd andre punktum), § 12 andre ledd (fylkeskommunen gir løyvet), § 29 (tilbakekalling); regional forskrift etter § 9 tredje ledd og § 9 b",
+   "hjemler": [
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§9",
+     "tekst": "Løyve for persontransport med motorvogn registrert for inntil 9 personar utanfor rute: (1) Den som mot vederlag, og med mål om forteneste, vil drive persontransport utanfor rute med motorvogn registrert for inntil 9 personar, må ha drosjeløyve. § 4 andre ledd bokstav a til d gjeld tilsvarande. Løyveplikt gjeld òg for den som utfører persontransport mot vederlag på liknande måte som drosje når tilbod om transport vert retta til ålmenta på offentleg plass eller via digitale plattformer. Løyveplikt etter tredje punktum gjeld sjølv om den som utfører transporten ikkje har mål om forteneste. (2) Den som har løyve etter denne føresegna, skal vere knytt til ein drosjesentral. Løyvehavar kan ikkje vere knytt til meir enn ein sentral. Løyvehavar skal rapportere dei opplysningane til sentralen som sentralen treng for å oppfylle pliktene etter §§ 9 d til 9 e i denne lova. Løyvehavaren skal sikre at betaling for all løyvepliktig drosjetransport vert registrert i taksameter hos ein dro"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§4",
+     "tekst": "Løyve for persontransport med motorvogn registrert for meir enn 9 personar: (1) Den som mot vederlag vil drive nasjonal eller internasjonal persontransport med motorvogn registrert for meir enn 9 personar, må ha løyve. Det same gjeld den som utfører persontransport mot vederlag på liknande måte som drosje når tilbod om transport vert retta til ålmenta på offentleg plass eller via digitale plattformer. (2) Løyve skal tildelast den som driv ei faktisk og varig verksemd i Noreg, har god vandel, har tilfredsstillande økonomisk evne, og har tilstrekkeleg fagleg kompetanse."
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§12",
+     "tekst": "Løyve: (1) Løyve etter §§ 4 og 5 vert gjevne av Statens vegvesen. (2) Løyve etter §§ 9 og 9 c vert gjevne av fylkeskommunen."
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§29",
+     "tekst": "Tilbakekalling av løyve: (1) Løyvestyresmakta kan kalle tilbake løyve når løyvehavaren ikkje fyller dei krava som er sette i forskrifter og vilkår, eller ikkje rettar seg etter forskrifter og vilkår som gjeld for å drive verksemda. (2) Døyr løyvehavaren, skal den som rår over buet hans straks sende melding om dødsfallet til den styresmakt som har gjeve løyvet. Det same skal gjerast om løyvehavaren går konkurs. Når løyvehavar døyr eller går konkurs, kan løyve takast att utan varsel. Departementet kan gje nærare føresegner om avvikling av løyve der løyvehavar døyr. (3) Når retten til å drive løyvepliktig verksemd etter lova har falle bort, skal løyvehavaren eller den som rår over buet hans, straks sende tilbake dei legitimasjonane og løyveskilta som han har fått frå løyvestyresmakta. (4) Når det er fastsett at løyve skal takast att, kan det samstundes gjerast vedtak om at vedkomande ikkje skal få nytt løyve før et"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§9b",
+     "tekst": "Einerettar for drosjetransport: (1) Fylkeskommunen kan tildele godtgjersle eller einerett for å tilby drosjetenester når det er nødvendig for å sikre eit tilfredsstillande drosjetilbod i enkeltturmarknaden i heile eller delar av fylket. Godtgjersle og einerett kan kombinerast. Fylkeskommunen fastset avgjerda om bruk av einerett i forskrift. (2) Fylkeskommunen skal avgrense godtgjersla eller eineretten til eit fast definert område. (3) Departementet kan, ut frå innbyggjartal og innbyggjartettleik, i forskrift fastsette område der fylkeskommunen kan tildele einerett. (4) Tildeling av einerett eller godtgjersle som kompensasjon for plikt til offentleg teneste skal skje etter opne og etterprøvbare prosessar basert på objektive og transpararente kriterium. (5) Fylkeskommunen kan tildele einerett for ein periode på inntil fem år. (6) Fylkeskommunen kan gjere einerett gjeldande for drosjetenester i enkeltturmarknaden og kontr"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2002/06/21/45/nor/§40b/ledd-7",
+     "tekst": "(7) I tilfelle der departementet sjølv eller eit anna statleg organ som er underlagt departementet gjer brot som nemnt i første ledd, kan departementet delegere kompetansen til å påleggje lovbrotsgebyret til Klagenemnda "
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 3,
+    "titler": [
+     {
+      "tittel": "Egenerklæring om driftsvilkår for drosjeløyve",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om dispensasjon fra krav om drosjeløyve",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:drosjesentral",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve for drosjesentral",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at drosjesentralar blir drivne av aktørar med faktisk verksemd i Noreg, god vandel og tilfredsstillande økonomisk evne, og at drosjeverksemda følgjer regelverket gjennom internkontroll.",
+   "resultat": "Løyve; pålegg om retting etter internkontrollreglane.",
+   "malgruppe": [
+    "søkjarar om løyve til drosjesentral",
+    "drosjesentralar"
+   ],
+   "hjemmel_tekst": "yrkestransportlova § 9 c, § 9 f, § 12 andre ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§9c",
+     "tekst": "Løyve for å drive drosjesentral: (1) Den som vil drive drosjesentral, må ha løyve. Løyve skal tildelast søkjarar som oppfyller krava i § 4 andre ledd bokstav a til c. (2) Drosjesentralen skal ha ein dagleg leiar."
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§9f",
+     "tekst": "Internkontroll og tilsyn: (1) Drosjesentralen skal sørge for at det vert innført og utøvd internkontroll i eiga verksemd og i verksemda til løyvehavarane som er knytte til sentralen. Internkontrollen skal gjennomførast i samarbeid med tilknytte løyvehavarar, arbeidstakarar og representantane deira. (2) Internkontrollen skal sikre at aktivitetane til løyvehavarane og sentralane vert planlagde, organiserte, utførte og vedlikehaldne i samsvar med krav fastsett i eller i medhald av gjeldande regelverk for løyvehavarar, sentralar og deira tilsette. (3) Fylkeskommunen fører nødvendig tilsyn med at føresegnene om internkontroll, fastsette i eller i medhald av denne lova, vert etterlevde. Fylkeskommunen kan treffe vedtak med pålegg om retting der sentralen ikkje oppfyller krav eller etterlever pliktene som følgjer av denne føresegna eller forskrift om internkontroll i drosjeverksemd. Det skal setjast ein frist for rettin"
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§12",
+     "tekst": "Løyve: (1) Løyve etter §§ 4 og 5 vert gjevne av Statens vegvesen. (2) Løyve etter §§ 9 og 9 c vert gjevne av fylkeskommunen."
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§4",
+     "tekst": "Løyve for persontransport med motorvogn registrert for meir enn 9 personar: (1) Den som mot vederlag vil drive nasjonal eller internasjonal persontransport med motorvogn registrert for meir enn 9 personar, må ha løyve. Det same gjeld den som utfører persontransport mot vederlag på liknande måte som drosje når tilbod om transport vert retta til ålmenta på offentleg plass eller via digitale plattformer. (2) Løyve skal tildelast den som driv ei faktisk og varig verksemd i Noreg, har god vandel, har tilfredsstillande økonomisk evne, og har tilstrekkeleg fagleg kompetanse."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2002/06/21/45/nor/§40b/ledd-7",
+     "tekst": "(7) I tilfelle der departementet sjølv eller eit anna statleg organ som er underlagt departementet gjer brot som nemnt i første ledd, kan departementet delegere kompetansen til å påleggje lovbrotsgebyret til Klagenemnda "
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 3,
+    "titler": [
+     {
+      "tittel": "Søknad om sentralløyve",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om løyve for drosjesentraler",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:ruteloyve",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til rutetransport innan fylket",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre eit tenleg og samordna rutetilbod for persontransport ved at rutetransport berre kan drivast med løyve etter behovsprøving.",
+   "resultat": "Vedtak om behovsprøvd ruteløyve eller avslag.",
+   "malgruppe": [
+    "transportørar som søkjer løyve til rutetransport innan fylket"
+   ],
+   "hjemmel_tekst": "yrkestransportlova § 13 andre ledd (fylkeskommunen gir løyve til rutetransport etter §§ 6 og 7), § 6 og § 7 (behovsprøvd ruteløyve), § 8 (konkurranse ved godtgjersle eller einerett)",
+   "hjemler": [
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§13",
+     "tekst": "Behovsprøvd løyve for persontransport i rute: (1) Departementet gjev løyve til riksvegferjer og til rutetransport som går gjennom to eller fleire fylke. (2) Med den avgrensinga som følgjer av første ledd, gjev fylkeskommunen løyve til rutetransport etter §§ 6 og 7. Kommunen gjev likevel løyve innanfor kommunegrensa når ansvar for kollektivtransport er overført til kommunen i samsvar med lov om overføring av ansvar for kollektivtransport."
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§6",
+     "tekst": "Behovsprøvd løyve for persontransport med motorvogn i rute: (1) Den som mot vederlag vil drive persontransport i rute med motorvogn må i tillegg til løyve etter § 4 første ledd ha særskilt løyve for rutetransport. (2) Løyve til persontransport i rute over ei viss lengd skal ikkje behovsprøvast. Departementet fastset i forskrift den nedre grensa for persontransport i rute som ikkje skal behovsprøvast. Den nedre grensa kan ikkje setjast lågare enn 80 km. Departementet kan fastsetje i forskrift at særlege former for persontransport i rute ikkje skal behovsprøvast utan omsyn til lengda på ruta. (3) Administrasjonsselskap som nemnt i § 23 treng ikkje løyve. (4) Den som har ruteløyve kan samstundes og med same motorvogn utføre godstransport utan særskilt løyve for transport av gods."
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§7",
+     "tekst": "Behovsprøvd løyve for persontransport med fartøy i rute: (1) Den som mot vederlag vil drive persontransport i rute med luftputefartøy, eller med anna fartøy over 8 m lengde tilsvarande 4 bruttotonn må ha ruteløyve. § 4 andre ledd bokstav b og c og § 6 tredje ledd gjeld tilsvarande. (2) Det trengs likevel ikkje ruteløyve for: Transport mellom Noreg og andre land som tek med personar mellom stader i Noreg. Transport av inntil 12 personar, såframt det ikkje vert krevd passasjersertifikat etter lov om skipssikkerhet (skipssikkerhetsloven)."
+    },
+    {
+     "kilde": "lov-2002-06-21-45",
+     "eid": "§8",
+     "tekst": "Tildeling av løyve ved konkurranse: (1) Når det vert gjeve godtgjersle eller einerett ved tildeling av løyve, skal det nyttast konkurranse så langt det følgjer av lova her, lov 4. desember 1992 nr. 121 om fri utveksling av tjenester innen sjøtransport § 1 tredje ledd, lov 17. juni 2016 nr. 73 om offentlige anskaffelser og forskrifter gjevne med heimel i desse lovene. (2) Reglane i arbeidsmiljøloven §§ 16-2 til 16-7, om arbeidstakarane sine rettar ved overdraging av verksemd gjeld tilsvarande når løyvet blir tildelt ved konkurranse, dersom verksemda etter konkurranse blir driven med same type transportmiddel som før. (3) Løyvestyresmakta skal informere dei som vil delta i konkurransen, om kor mange tilsette den verksemda har som no har løyvet knytt til den rutetenesta konkurransen gjeld, og om deira alder, ansiennitet og lønns- og arbeidsvilkår. (4) Løyvestyresmakta kan krevje informasjonen nemnt i tredje ledd frå den som h"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2002/06/21/45/nor/§40b/ledd-7",
+     "tekst": "(7) I tilfelle der departementet sjølv eller eit anna statleg organ som er underlagt departementet gjer brot som nemnt i første ledd, kan departementet delegere kompetansen til å påleggje lovbrotsgebyret til Klagenemnda "
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:veg-avkjorsel",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til avkjørsle frå fylkesveg",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre trafikktryggleiken og ei god trafikkavvikling på fylkesvegen (veglova § 1 a).",
+   "resultat": "Løyve til ny eller utvida bruk av avkjørsle.",
+   "malgruppe": [
+    "grunneigarar og andre som vil byggje eller utvide bruken av avkjørsle frå fylkesveg"
+   ],
+   "hjemmel_tekst": "veglova § 40, § 9 andre ledd (vegstyremakt)",
+   "hjemler": [
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§40",
+     "tekst": "Avkjørsle frå offentleg veg må berre byggast eller nyttast etter reguleringsplan eller arealdel av kommuneplan etter plan- og bygningsloven. Ligg det ikkje føre nokon reguleringsplan som nemnd, eller planen ikkje omfattar avkjørsle, må avkjørsle frå offentleg veg ikkje byggast eller nyttast utan løyve frå vegstyremakta. Vegstyremakta kan krevje at avkjørsle frå offentleg veg skal byggast etter ein plan den godkjenner. Er arbeidet med avkjørsla ikkje sett i gang innan 3 år etter at løyve er gitt, fell løyvet bort."
+    },
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§9",
+     "tekst": "Statens vegvesen med eit Vegdirektorat er vegstyremakt for riksvegar, under leiing av ein vegdirektør. Departementet gir nærare føresegner om korleis Statens vegvesen skal vere organisert, og kva styringsområde det skal ha. Departementet kan gi føresegn om at styremakt som Statens vegvesen har til å gjere vedtak som gjeld utbygging, drift og vedlikehald av bestemte riksvegar, skal leggjast til eit statleg utbyggingsselskap for veg. Statens vegvesen kan i forskrift bestemme at styremakt som gjeld utbygging, drift og vedlikehald av riksvegar, skal leggjast til fylkeskommunen og kommunen. Vegstyremakt for fylkesvegar er fylkeskommunen. Fylkeskommunen kan i forskrift bestemme at styremakt som gjeld utbygging, drift og vedlikehald av fylkesveg, skal leggjast til Statens vegvesen og kommunen. Vegstyremakt for kommunale vegar er kommunen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-2",
+     "tekst": "Vegdirektoratet er klageinstans for vedtak gjort av eit statleg utbyggingsselskap for veg dersom ikkje anna følgjer av tredje ledd. Departementet kan i forskrift gi føresegner som fråvik føresegna i første punktum."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-4",
+     "tekst": "Statens vegvesen er klageinstans der styremakt er lagd til fylkeskommunen eller kommunen ved forskrift etter § 9 første ledd fjerde punktum."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:veg-byggegrense",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til tiltak innanfor byggegrensa langs fylkesveg",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Ta vare på vegsystemet, trafikktryggleiken og miljøet på eigedommane langs fylkesvegen.",
+   "resultat": "Vedtak om særskilt løyve (eventuelt med vilkår) eller avslag på å plassere byggverk eller innretningar innanfor byggegrensa langs fylkesveg.",
+   "malgruppe": [
+    "tiltakshavarar og grunneigarar langs fylkesveg"
+   ],
+   "hjemmel_tekst": "veglova § 30 første ledd (særskilt løyve frå vegstyremakta), jf. § 29 (byggegrenser) og § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg)",
+   "hjemler": [
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§30",
+     "tekst": "Utan særskilt løyve frå vegstyremakta kan byggverk, her òg laus kiosk, opplag eller anna større innretning ikkje plasserast innafor byggegrenser som er fastsette i eller med heimel i § 29. Føresegnene i første ledd skal gjelde tilsvarande for vareramper, murar og liknande innretningar, for utsprengde og utgravne rom og for nettstasjonar og andre byggverk m.v. i tilknyting til leidningar som nemnde i § 32. Det same gjeld for gjerde som kan hindre fri sikt, dersom ikkje anna følgjer av §§ 44 flg. Etter nærare føresegner som vegstyremaktene fastsett, kan skogsvirke plasserast ved offentlig veg."
+    },
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§29",
+     "tekst": "Langs offentleg veg skal det vere byggegrenser fastsette med heimel i denne lova, dersom ikkje anna følgjer av arealdel av kommuneplan eller reguleringsplan etter plan- og bygningsloven. Byggegrensene skal ta vare på dei krava som ein må ha til vegsystemet og til trafikken og til miljøet på eigedom som grenser opp til vegen og medverke til å ta vare på miljøomsyn og andre samfunnsomsyn. Byggegrensene skal gå i ein avstand på 50 meter frå riksveg og fylkesveg og 15 meter frå kommunal veg. For gang- og sykkelveg er avstanden 15 meter (anten vegen er riksveg, fylkesveg eller kommunal veg). Føresegnene i dette leddet gjeld dersom ikkje anna følgjer av føresegnene i tredje, fjerde og femte ledd. Avstanden skal reknast frå midtlina i høvevis kjørebana, eller gang- og sykkelvegen. Har vegen åtskilde kjørebaner, eller er det tvil om kva som bør reknast for midtline, avgjer vegstyremakta kva line"
+    },
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§9",
+     "tekst": "Statens vegvesen med eit Vegdirektorat er vegstyremakt for riksvegar, under leiing av ein vegdirektør. Departementet gir nærare føresegner om korleis Statens vegvesen skal vere organisert, og kva styringsområde det skal ha. Departementet kan gi føresegn om at styremakt som Statens vegvesen har til å gjere vedtak som gjeld utbygging, drift og vedlikehald av bestemte riksvegar, skal leggjast til eit statleg utbyggingsselskap for veg. Statens vegvesen kan i forskrift bestemme at styremakt som gjeld utbygging, drift og vedlikehald av riksvegar, skal leggjast til fylkeskommunen og kommunen. Vegstyremakt for fylkesvegar er fylkeskommunen. Fylkeskommunen kan i forskrift bestemme at styremakt som gjeld utbygging, drift og vedlikehald av fylkesveg, skal leggjast til Statens vegvesen og kommunen. Vegstyremakt for kommunale vegar er kommunen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-2",
+     "tekst": "Vegdirektoratet er klageinstans for vedtak gjort av eit statleg utbyggingsselskap for veg dersom ikkje anna følgjer av tredje ledd. Departementet kan i forskrift gi føresegner som fråvik føresegna i første punktum."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-4",
+     "tekst": "Statens vegvesen er klageinstans der styremakt er lagd til fylkeskommunen eller kommunen ved forskrift etter § 9 første ledd fjerde punktum."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:veg-leidning",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til leidningar og graving i eller langs fylkesveg",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre trygg framkomst og ta vare på tilstanden og kvaliteten til fylkesvegen, samstundes som veggrunnen kan nyttast til leidningar og annan infrastruktur (ledningsforskrifta § 1, veglova § 1 a).",
+   "resultat": "Løyve til leidningsarbeid over, under eller langs fylkesveg, med vilkår, eller avslag.",
+   "malgruppe": [
+    "leidningseigarar og entreprenørar som arbeider for dei"
+   ],
+   "hjemmel_tekst": "veglova § 32 (løyve frå vegstyremakta), § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg); forskrift om ledninger i offentlig veg § 4 (søknad) og § 5 (vilkår for løyve)",
+   "hjemler": [
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§32",
+     "tekst": "Elektrisk eller annen kraftleidning, leidning for elektronisk kommunikasjon, vass-, kloakk- eller annen leidning eller renne av alle slag, løypestreng, taubane eller privat skinnegang eller feste for leidning m.m. som nemnt, må ikkje utan særskilt løyve frå vegstyremakta leggast over, under, langs eller nærare offentlig veg enn 3 meter frå vegkant, målt vassrett. Dersom omsynet til trygg ferdsel, vegvedlikehaldet eller moglig seinare utbetring av vegen tilseier det, kan vegstyremakta for særskilt fastsatte strekningar sette ein større avstand, men ikkje større enn til byggegrensa for vedkomande veg. Desse reglane gjeld også dersom det i anna lov er gitt høve til å føre leidning eller renne over, under eller langs eigedomsområdet for offentlig veg. Departementet kan gi forskrift om vilkår for løyve, sakshandsaming, utgiftsdeling og gebyr i samband med løyve etter denne paragrafen og § 30."
+    },
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§9",
+     "tekst": "Statens vegvesen med eit Vegdirektorat er vegstyremakt for riksvegar, under leiing av ein vegdirektør. Departementet gir nærare føresegner om korleis Statens vegvesen skal vere organisert, og kva styringsområde det skal ha. Departementet kan gi føresegn om at styremakt som Statens vegvesen har til å gjere vedtak som gjeld utbygging, drift og vedlikehald av bestemte riksvegar, skal leggjast til eit statleg utbyggingsselskap for veg. Statens vegvesen kan i forskrift bestemme at styremakt som gjeld utbygging, drift og vedlikehald av riksvegar, skal leggjast til fylkeskommunen og kommunen. Vegstyremakt for fylkesvegar er fylkeskommunen. Fylkeskommunen kan i forskrift bestemme at styremakt som gjeld utbygging, drift og vedlikehald av fylkesveg, skal leggjast til Statens vegvesen og kommunen. Vegstyremakt for kommunale vegar er kommunen."
+    },
+    {
+     "kilde": "forskrift-2013-10-08-1212",
+     "eid": "§4",
+     "tekst": "Søknad om tillatelse: Ledningseier skal innhente tillatelse fra vegmyndigheten før ledningsarbeidet kan starte. Søknad om tillatelse skal skje skriftlig til vegmyndigheten innen rimelig tid før planlagt oppstartsdato. For større arbeider skal søknadsfristen avtales med vegmyndigheten. I søknad om tillatelse skal det framgå hvilke planer som foreligger, herunder nødvendige kart og beskrivelser av det planlagte arbeidet. Søknaden skal videre inneholde navn på ledningseier, kontaktperson hos ledningseier samt navnet på eventuell utførende entreprenør. Ledningseier skal oppgi navn på kontaktperson som også kan kontaktes utenfor normal arbeidstid. Ved ledningsbrudd hvor det er behov for umiddelbar utbedring er det tilstrekkelig at vegmyndigheten varsles muntlig. Søknaden skal så snart som mulig nedfelles skriftlig."
+    },
+    {
+     "kilde": "forskrift-2013-10-08-1212",
+     "eid": "§5",
+     "tekst": "Vilkår for tillatelse etter veglova § 32: Vegmyndigheten skal gi tillatelse til etablering av ledningsanlegg når fordelene med ledningsanlegget og plasseringen av dette er større enn ulempene for veginteressen og annen infrastruktur i vegen. Vegmyndigheten kan stille nærmere vilkår for tillatelsen. Vegmyndigheten kan av hensyn til trafikkavviklingen kreve arbeidet utført på bestemte tider av døgnet, på bestemte tider av året eller innenfor en bestemt frist. Vegmyndigheten kan kreve at det legges ekstra trekkrør i ledningsgrøfter når vegmyndigheten bekoster og selv skal eie trekkrørene, og dekker alle merutgiftene forbundet med leggingen av disse. Vegmyndigheten kan kreve vederlag av ledningseiere som vil benytte ledig kapasitet i trekkrørene. Vegmyndigheten skal fastsette krav til minimum overdekning av ledningsanlegg i tillatelsen. Ved legging av ledninger i eksisterende veg, kan vegmyndigheten ikke kreve større overdekning enn"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2013/10/08/1212/nor/§21/ledd-1",
+     "tekst": "Vegdirektoratet er klageinstans for vedtak som gjelder riksveger."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-2",
+     "tekst": "Vegdirektoratet er klageinstans for vedtak gjort av eit statleg utbyggingsselskap for veg dersom ikkje anna følgjer av tredje ledd. Departementet kan i forskrift gi føresegner som fråvik føresegna i første punktum."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-4",
+     "tekst": "Statens vegvesen er klageinstans der styremakt er lagd til fylkeskommunen eller kommunen ved forskrift etter § 9 første ledd fjerde punktum."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Arbeid med ledningsanlegg over, under eller langs offentlig veg - søknad om tillatelse",
+      "antall": 1
+     },
+     {
+      "tittel": "Gravemelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om graving, kryssing og nærføring på fylkesveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om gravetillatelse langs fylkesveg",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:veg-reklame",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til reklameskilt langs fylkesveg",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Hindre trafikkfarleg reklame.",
+   "resultat": "Løyve eller pålegg om fjerning.",
+   "malgruppe": [
+    "verksemder og andre som vil setje opp reklameskilt langs fylkesveg"
+   ],
+   "hjemmel_tekst": "veglova § 33",
+   "hjemler": [
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§33",
+     "tekst": "Reklameskilt eller liknande innretning må ikkje utan løyve plasserast ved offentleg veg eller plasserast slik at dei er retta mot vegtrafikken eller er synleg for dei vegfarande. Reklameskilt eller liknande innretning som syner namnet åt ei verksemd eller kva verksemd det er, eller som på annan måte reklamerer for verksemda, kan likevel plasserast på bygningane åt verksemda utan løyve. Finn vegstyremakta at eit slikt reklameskilt eller liknande innretning er trafikkfarleg, kan ho gi påbod om å fjerne dette etter regelen i fjerde ledd. Løyve kan gjevast inntil vidare eller for ei avgrensa tid dersom vegstyremakta finn at reklameskiltet eller innretninga ikkje vil vere trafikkfarleg. Som trafikkfarleg reklame reknar ein innretning som kan takast for trafikksignal, vegskilt eller vegmerking, eller hindre den frie sikta langs vegen, eller som kan trekkje dei vegfarande si merksemd vekk frå v"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-2",
+     "tekst": "Vegdirektoratet er klageinstans for vedtak gjort av eit statleg utbyggingsselskap for veg dersom ikkje anna følgjer av tredje ledd. Departementet kan i forskrift gi føresegner som fråvik føresegna i første punktum."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-4",
+     "tekst": "Statens vegvesen er klageinstans der styremakt er lagd til fylkeskommunen eller kommunen ved forskrift etter § 9 første ledd fjerde punktum."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 6,
+    "titler": [
+     {
+      "tittel": "Søknad om tillatelse til oppsetting av reklame",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om oppsett av reklame rettet mot fylkesveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om reklame langs veg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tillatelse til oppsetting av reklame langs fylkesveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om løyve til oppsetting av reklame",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om reklame langs fylkesveg",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:veg-bruk",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til bruk av vegareal (arrangement, lagring, inngrep)",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Verne fylkesvegen og trafikken mot skade og ulemper frå inngrep og bruk av eigedomsområdet til vegen.",
+   "resultat": "Løyve, eventuelt med vilkår, til inngrep, innretningar eller lagring på eigedomsområdet til fylkesvegen.",
+   "malgruppe": [
+    "søkjarar om løyve til inngrep eller bruk av eigedomsområdet til fylkesveg"
+   ],
+   "hjemmel_tekst": "veglova § 57 andre og tredje ledd (forbod utan løyve frå vegstyremakta); § 9 andre ledd (fylkeskommunen er vegstyremakt for fylkesveg)",
+   "hjemler": [
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§57",
+     "tekst": "Det er forbode å skade offentlig veg eller å skade eller ta bort innretning som høyrer til offentlig veg. På eigedomsområdet til offentlig veg er det forbode utan løyve frå vegstyremakta å grave, sprenge, ta bort masser, hogge tre eller gjere anna inngrep, å sette reklameinnretning eller anna innretning, å legge tømmer, ved, stein, torv, byggemateriale eller anna på annan stad enn der det er laga særskilt offentleg opplagsplass til slik bruk. å kaste eller legge søppel, ugras e.l, eller å leide inn kloakkvatn eller drensvatn. Heilt nær offentlig veg er det utan løyve av vegstyremakta forbode å legge søppel e.l. på ein slik måte at det kan verke skjemmande eller sjenerande for dei vegfarande eller for drifta av vegen. Det er forbode å la dyr beite på inngjerda offentlig veg eller å tjore dyr slik at dei kan kome inn på eigedomsområdet til offentlig veg."
+    },
+    {
+     "kilde": "lov-1963-06-21-23",
+     "eid": "§9",
+     "tekst": "Statens vegvesen med eit Vegdirektorat er vegstyremakt for riksvegar, under leiing av ein vegdirektør. Departementet gir nærare føresegner om korleis Statens vegvesen skal vere organisert, og kva styringsområde det skal ha. Departementet kan gi føresegn om at styremakt som Statens vegvesen har til å gjere vedtak som gjeld utbygging, drift og vedlikehald av bestemte riksvegar, skal leggjast til eit statleg utbyggingsselskap for veg. Statens vegvesen kan i forskrift bestemme at styremakt som gjeld utbygging, drift og vedlikehald av riksvegar, skal leggjast til fylkeskommunen og kommunen. Vegstyremakt for fylkesvegar er fylkeskommunen. Fylkeskommunen kan i forskrift bestemme at styremakt som gjeld utbygging, drift og vedlikehald av fylkesveg, skal leggjast til Statens vegvesen og kommunen. Vegstyremakt for kommunale vegar er kommunen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-2",
+     "tekst": "Vegdirektoratet er klageinstans for vedtak gjort av eit statleg utbyggingsselskap for veg dersom ikkje anna følgjer av tredje ledd. Departementet kan i forskrift gi føresegner som fråvik føresegna i første punktum."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1963/06/21/23/nor/§11/ledd-4",
+     "tekst": "Statens vegvesen er klageinstans der styremakt er lagd til fylkeskommunen eller kommunen ved forskrift etter § 9 første ledd fjerde punktum."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Søknad om bruk av veg til arrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Arrangement langs fylkesvei",
+      "antall": 1
+     },
+     {
+      "tittel": "Bruk av vei- og sideareal",
+      "antall": 1
+     },
+     {
+      "tittel": "Teknisk plangodkjenning",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:kml-undersoking",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Kulturminnefagleg vurdering og undersøking ved planar og tiltak",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at automatisk freda kulturminne blir avklarte og tekne omsyn til før offentlege og større private tiltak og reguleringsplanar blir gjennomførte.",
+   "resultat": "Fråsegn om tiltaket eller planen råkar automatisk freda kulturminne, eventuelt med krav om registrering og om at tiltakshavaren dekkjer kostnadene.",
+   "malgruppe": [
+    "tiltakshavarar for offentlege og større private tiltak",
+    "planstyresmakter (reguleringsplanar)"
+   ],
+   "hjemmel_tekst": "kulturminneloven § 9 (undersøkingsplikt; fråsegn innan tre månader), § 10 første ledd (tiltakshavaren ber kostnadene) og § 28; forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 andre ledd (fylkeskommunen har myndigheit etter § 9 andre ledd første og tredje punktum)",
+   "hjemler": [
+    {
+     "kilde": "lov-1978-06-09-50",
+     "eid": "§9",
+     "tekst": "Undersøkelsesplikt m.v.: Ved planlegging av offentlige og større private tiltak plikter den ansvarlige leder eller det ansvarlige forvaltningsorgan å undersøke om tiltaket vil virke inn på automatisk fredete kulturminner på en måte som nevnt i § 3 første ledd, jfr. § 8 første ledd. Undersøkelsen kan foregå ved at planen for tiltaket sendes vedkommende myndighet etter loven her, som skal avgi uttalelse innen 3 måneder. Departementet kan gi pålegg om dette. Finner vedkommende myndighet at tiltaket berører automatisk fredete kulturminner på en måte som nevnt i § 3 første ledd, har den rett til å kreve ytterligere frist på inntil 1 måned for å fastslå på hvilken måte tiltaket eventuelt kan fremmes eller foreta de nødvendige skritt for å undersøke, eventuelt frigjøre kulturminnet. Fristen kan forlenges av departementet. Så lenge fristene løper kan tiltaket ikke iverksettes. Bestemmelsene i første og andre ledd får ti"
+    },
+    {
+     "kilde": "lov-1978-06-09-50",
+     "eid": "§10",
+     "tekst": "Utgifter til særskilt gransking av automatisk fredete kulturminner.: Utgifter til særskilt gransking av automatisk fredete kulturminner eller særskilte tiltak for å verne dem på grunn av tiltak som nevnt i §§ 8 og 9, bæres av tiltakshaveren. Når særlige grunner foreligger, kan departementet fastsette at utgiftene helt eller delvis skal dekkes av staten. Ved mindre private tiltak skal staten etter departementets bestemmelse dekke utgiftene, helt eller delvis, dersom disse blir urimelig tyngende for tiltakshaveren. Departementet kan fastsette nærmere regler for gjennomføringen av bestemmelsene i første ledd."
+    },
+    {
+     "kilde": "lov-1978-06-09-50",
+     "eid": "§28",
+     "tekst": "Rette myndighet etter loven: Kongen fastsetter hvem det er som er rette myndighet i medhold av §§ 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 15a, 16, 17, 18, 19, 20, 21, 22, 23, 23c og 25. Kongen kan også bestemme at kommuner, fylkeskommuner og Sametinget skal være rette myndighet etter nevnte bestemmelser. Departementet kan bestemme at kommuner, fylkeskommuner og Sametinget så langt det er mulig skal yte faglig bistand i saker etter loven her. Departementet kan gi nærmere regler om utfylling og gjennomføring av loven."
+    },
+    {
+     "kilde": "forskrift-2019-02-15-127",
+     "eid": "§3",
+     "tekst": "Fylkeskommunens myndighet: (1) Fylkeskommunen har myndighet etter kulturminneloven § 3. (2) Fylkeskommunen har myndighet etter kulturminneloven § 6 og § 8 og § 9 andre ledd første og tredje punktum. Fylkeskommunen kan søke etter, registrere, vedlikeholde mv. automatisk fredete kulturminner etter kulturminneloven § 11 første ledd bokstav a. Fylkeskommunen har myndighet til å avgjøre om det skal gjennomføres tiltak som nevnt i kulturminneloven § 11 første ledd bokstav b. Fylkeskommunen har myndighet for skipsfunn etter kulturminneloven § 14 andre ledd og tredje ledd første punktum. Myndigheten etter første til fjerde punktum gjelder ikke i saker som omfattes av § 2 sjette ledd. (3) Fylkeskommunen har myndighet etter kulturminneloven § 13 andre ledd. (4) Fylkeskommunen har myndighet etter kulturminneloven § 15a, jf. § 14a tredje ledd andre punktum og § 22a andre ledd, og etter § 19 tredje ledd, § 20 tredje ledd og § "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:kml-dispensasjon",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Dispensasjon for inngrep i vedtaksfreda kulturminne",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Ta vare på vedtaksfreda kulturminne og kulturmiljø som kulturarv, men opne for tiltak i særlege tilfelle når dei ikkje inneber vesentlege inngrep (kulturminneloven § 1 og § 15a).",
+   "resultat": "Dispensasjon med vilkår eller avslag.",
+   "malgruppe": [
+    "eigarar og brukarar av vedtaksfreda kulturminne"
+   ],
+   "hjemmel_tekst": "kulturminneloven § 15a (og § 19 tredje ledd for fredningsområde) – departementet; lagt til fylkeskommunen ved forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 fjerde ledd (ikkje kyrkjer og ikkje kulturminne Riksantikvaren forvaltar, jf. § 2 femte og sjette ledd)",
+   "hjemler": [
+    {
+     "kilde": "lov-1978-06-09-50",
+     "eid": "§15a",
+     "tekst": "Dispensasjon.: Departementet kan i særlige tilfelle gjøre unntak fra vedtak om fredning og fredningsbestemmelser for tiltak som ikke medfører vesentlige inngrep i det fredete kulturminnet. Blir det satt vilkår for dispensasjonen som fordyrer arbeidet, skal eier eller bruker få helt eller delvis vederlag for denne utgiftsøkningen."
+    },
+    {
+     "kilde": "lov-1978-06-09-50",
+     "eid": "§19",
+     "tekst": "Fredning av område rundt et fredet kulturminne.: Departementet kan frede et område rundt et fredet kulturminne og skipsfunn som nevnt i § 14 så langt det er nødvendig for å bevare virkningen av kulturminnet i miljøet eller for å beskytte vitenskapelige interesser som knytter seg til det. I fredningsvedtak etter første ledd kan departementet forby eller på annen måte regulere enhver virksomhet og ferdsel i fredningsområdet som er egnet til å motvirke formålet med fredningen. Det samme gjelder fradeling eller bortfeste av grunn til virksomhet som nevnt i første punktum. Departementet kan i særlige tilfelle gjøre unntak fra vedtak om fredning og fredningsbestemmelser for tiltak som ikke medfører vesentlige inngrep i det fredete området."
+    },
+    {
+     "kilde": "forskrift-2019-02-15-127",
+     "eid": "§3",
+     "tekst": "Fylkeskommunens myndighet: (1) Fylkeskommunen har myndighet etter kulturminneloven § 3. (2) Fylkeskommunen har myndighet etter kulturminneloven § 6 og § 8 og § 9 andre ledd første og tredje punktum. Fylkeskommunen kan søke etter, registrere, vedlikeholde mv. automatisk fredete kulturminner etter kulturminneloven § 11 første ledd bokstav a. Fylkeskommunen har myndighet til å avgjøre om det skal gjennomføres tiltak som nevnt i kulturminneloven § 11 første ledd bokstav b. Fylkeskommunen har myndighet for skipsfunn etter kulturminneloven § 14 andre ledd og tredje ledd første punktum. Myndigheten etter første til fjerde punktum gjelder ikke i saker som omfattes av § 2 sjette ledd. (3) Fylkeskommunen har myndighet etter kulturminneloven § 13 andre ledd. (4) Fylkeskommunen har myndighet etter kulturminneloven § 15a, jf. § 14a tredje ledd andre punktum og § 22a andre ledd, og etter § 19 tredje ledd, § 20 tredje ledd og § "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:kml-tilskudd-freda",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Tilskot til freda kulturminne i privat eige",
+   "pliktart": "kompetanse",
+   "type": "tilskudd",
+   "rolle": "tilskudd",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Bevare freda kulturminne og kulturmiljø i privat eige og bidra til at dei blir sette i stand etter antikvariske retningsliner (forskrifta § 1).",
+   "resultat": "Vedtak om tilskot (tilskotsbrev med vilkår) eller avslag.",
+   "malgruppe": [
+    "private eigarar og forvaltarar av freda kulturminne"
+   ],
+   "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 3 (kva det kan givast tilskot til), § 5 (søknad til fylkeskommunen), § 7 (fylkeskommunen avgjer etter skjønn), § 15 (klage til Riksantikvaren)",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2021-08-13-2508",
+     "eid": "§3",
+     "tekst": "Hva det kan gis tilskudd til: Tilskudd kan gis til istandsettings- og vedlikeholdstiltak av kulturminner og kulturmiljø som er fredet, midlertidig fredet eller der fredningssak er under behandling. Tilskudd skal dekke merkostnader, helt eller delvis, som følger av krav til antikvarisk utførelse ved sikring, istandsetting, vedlikehold og skjøtsel. Tilskuddsmottaker kan bruke 10–15 % av tilskudd til prosjektledelse eller prosjektoppfølging forbundet med tiltak det gis tilskudd til."
+    },
+    {
+     "kilde": "forskrift-2021-08-13-2508",
+     "eid": "§5",
+     "tekst": "Krav til søknaden: Søknad om tilskudd skal sendes til fylkeskommunen eller Sametinget for samiske kulturmiljø. Unntak er for søknader som gjelder Svalbard eller Jan Mayen, der søknader sendes til Riksantikvaren. Søknadsfristen er 1. november hvert år. Søknaden skal angi søkerens navn, adresse, organisasjonsnummer, kontonummer, e-postadresse, telefonnummer og kontaktperson informasjon om kulturmiljøet og prosjektet det søkes tilskudd til hvilke arbeider som planlegges gjennomført, hvordan de planlegges gjennomført og hvilke antikvariske hensyn som skal ivaretas plan for gjennomføringen av tiltaket eller aktiviteten med virkemidler, samarbeidspartnere og fremdriftsplan kostnadsoverslag og budsjett om og hvor mye støtte som er mottatt fra offentlig instans de siste to årene, og eventuelle søknader til eller tilskudd fra offentlig instans inneværende år om søker har eller forventer å få refusjon for merverdiav"
+    },
+    {
+     "kilde": "forskrift-2021-08-13-2508",
+     "eid": "§7",
+     "tekst": "Hvordan tilskudd fastsettes: Tilskuddsgiver etter § 5 avgjør om det skal gis tilskudd og fastsetter tilskuddsbeløpet, etter en skjønnsmessig vurdering av objektets kulturmiljøverdi og tiltakets virkning på dette, for ett år av gangen. Ved fordeling av tilskudd skal private eiere og forvaltere av kulturminner og kulturmiljø som er fredet, midlertidig fredet eller der fredningssak er under behandling, prioriteres. For øvrig prioriteres særlig tyngende vedlikeholds- og istandsettingsoppgaver for eier bygninger og anlegg hvor særlig store kulturmiljøverdier står i fare for å gå tapt. Tilskuddet skal som hovedregel ikke overstige 50 % av totalkostnaden i det enkelte prosjekt. Unntak fra dette må vurderes i lys av kulturmiljøets verdi, nytten av kulturmiljøet og om det foreligger et særlig stort vedlikeholdsansvar i forhold til nytten."
+    },
+    {
+     "kilde": "forskrift-2021-08-13-2508",
+     "eid": "§15",
+     "tekst": "Klage: Vedtak i saker om tilskudd kan påklages, jf. forvaltningsloven § 28. Riksantikvaren er klageinstans for vedtak fattet av fylkeskommunen eller Sametinget i medhold av denne forskriften. Klima- og miljødepartementet er klageinstans for vedtak fattet av Riksantikvaren i medhold av denne forskriften."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vassdrag-tiltak",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til fysiske tiltak i vassdrag med innlandsfisk",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Verne produksjonsvilkåra for innlandsfisk og andre ferskvassorganismar mot fysiske inngrep i vassdrag, og styre fiskekultiveringstiltak etter fylkesvise planar.",
+   "resultat": "Løyve med vilkår.",
+   "malgruppe": [
+    "tiltakshavarar i vassdrag utan anadrom laksefisk eller kreps"
+   ],
+   "hjemmel_tekst": "forskrift om fysiske tiltak i vassdrag § 1 fjerde ledd (fylkeskommunen for strekningar utan anadrom laksefisk eller kreps), § 2 (løyve og vilkår); lakse- og innlandsfiskloven § 7 andre ledd",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2004-11-15-1468",
+     "eid": "§1",
+     "tekst": "Forbud mot iverksettelse av tiltak i vassdrag: Uten tillatelse fra statsforvalteren eller fylkeskommunen er det forbudt å sette i verk: fysiske tiltak som medfører eller kan medføre fare for forringelse av produksjonsmulighetene for fisk eller andre ferskvannsorganismer, fysiske tiltak i og langs vassdrag, herunder bygging av terskler, graving av fiskehøler og utlegging av større steiner, som kan øke fangsten av fisk på stedet eller forskyve fangsten av fisk i vassdraget, og fysiske tiltak for anadrome laksefisk eller innlandsfisk som har til hensikt å forandre en eller flere arters produksjon, bestandsstørrelse eller utbredelse. Forbudet etter a og b gjelder uavhengig av hensikten med tiltaket. Forbudet etter a og b gjelder ikke dersom tiltaket krever konsesjon etter vassdragsreguleringsloven eller vannressursloven. Statsforvalteren har ansvar for tiltak på strekninger som fører anadrome laksefisk eller kreps. Fylkeskommunen har ans"
+    },
+    {
+     "kilde": "forskrift-2004-11-15-1468",
+     "eid": "§2",
+     "tekst": "Tillatelser: Tillatelse etter § 1 første ledd kan gis i enkeltsaker. Tillatelse etter § 1 første ledd pkt. b bør fortrinnsvis gis i henhold til planer for større geografiske områder. Tillatelse etter § 1 første ledd pkt. c bør gis i henhold til den fylkesvise kultiveringsplan. Når det gis tillatelse etter § 1 første ledd, kan det settes vilkår for å øke de positive effektene eller redusere skadevirkningene av tiltaket. Tillatelse som ikke har blitt benyttet innen to år faller bort."
+    },
+    {
+     "kilde": "lov-1992-05-15-47",
+     "eid": "§7",
+     "tekst": "Regulering av utbygging og annen virksomhet: Hensynet til fiskeinteressene og ivaretakelse av fiskens og andre ferskvannsorganismers økologiske funksjonsområder skal innpasses i planer etter plan- og bygningsloven i kommune og fylke. Departementet kan gi bestemmelser om at fysiske tiltak, herunder terskler og fiskehøler skal godkjennes. Departementet kan forlange at tiltak, anlegg eller annen virksomhet som er satt i verk i strid med bestemmelsene i denne paragraf fjernes og at den opprinnelige tilstand i vassdraget blir gjenopprettet. Dersom pålegget ikke blir etterfulgt innen den frist som blir satt, kan departementet la arbeidet bli utført for vedkommendes regning. Utgifter ved dette er tvangsgrunnlag for utlegg. Er det nødvendig for å gjennomføre pålegg etter tredje ledd, kan det gjøres bruk av den ansvarliges eller andres faste eiendom. Blir det gjort bruk av andres faste eiendom, skal vedkommende ha erstatning av den ansvarli"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1",
+     "tekst": "Fiskeberettiget eier eller bruker av fiskerett i sjø eller vassdrag, det lokale fiskeorgan, statsforvalteren, politimesteren eller Miljødirektoratet kan kreve at departementet avgjør:"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Søknad om tillatelse til fysiske tiltak i vassdrag i Nordland",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tillatelse til fysiske tiltak i vassdrag",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om løyve til fysiske tiltak i vassdrag",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fysiske tiltak i vassdrag",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:fisk-utsetting",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til utsetjing av innlandsfisk",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at kultivering ved utsetjing av innlandsfisk og andre ferskvassorganismar tek vare på dei naturlege, stadeigne bestandane og ikkje sprer sjukdom, framande artar eller framande stammar (lakse- og innlandsfiskloven § 1).",
+   "resultat": "Løyve til utsetjing for kultiveringsformål, med vilkår om stamme, opphav, tal, stad og tid, eller avslag.",
+   "malgruppe": [
+    "fiskerettshavarar og andre som vil setje ut innlandsfisk for kultivering"
+   ],
+   "hjemmel_tekst": "forskrift om utsetting av fisk og andre ferskvannsorganismer § 2 fjerde ledd (fylkeskommunen), § 3 (vilkår); lakse- og innlandsfiskloven § 10",
+   "hjemler": [
+    {
+     "kilde": "forskrift-1993-11-11-1020",
+     "eid": "§2",
+     "tekst": "Tillatelse til utsetting i vassdrag for kultiveringsformål: Uten særskilt tillatelse er det forbudt å sette ut fisk eller andre ferskvannsorganismer for kultiveringsformål. Forbudet gjelder ikke utsetting i kultiveringsanlegg med gyldig tillatelse etter forskrift 30. desember 1992 nr. 1232 om etablering og drift av kultiveringsanlegg for fisk og kreps. Det kan gis tillatelse til utsetting av stedegen stamme for kultiveringsformål. Som stedegen stamme regnes fisk eller andre ferskvannsorganismer som har sitt opphav fra den opprinnelige, lokale bestanden. Det kan også gis tillatelse til utsetting av innlandsfisk fra samme kultiveringssone. Statsforvalteren kan gi tillatelse til utsetting av anadrome laksefisk i ferskvann, og av innlandsfisk og andre ferskvannsorganismer som ikke blir forvaltet av fylkeskommunen. Fylkeskommunen kan gi tillatelse til utsetting av innlandsfisk og andre ferskvannsorganismer som blir forvaltet av fylkeskommunen."
+    },
+    {
+     "kilde": "forskrift-1993-11-11-1020",
+     "eid": "§3",
+     "tekst": "Vilkår for utsettingstillatelse: I utsettingstillatelsen skal det settes vilkår om: hvilke stammer som skal benyttes, produksjonssted for utsettingsmaterialet, utsettingsmaterialets opprinnelse og kvalitet, antall individer, utsettingssted og -tid, plikt til varsling før utsetting for kontroll av utsettingsmaterialet og utsettingen. I tillegg kan det settes andre vilkår."
+    },
+    {
+     "kilde": "lov-1992-05-15-47",
+     "eid": "§10",
+     "tekst": "Kultiveringstiltak: Uten tillatelse fra departementet må ingen sette i verk kultiveringstiltak for anadrome laksefisk og innlandsfisk. Tillatelse til kultiveringstiltak kan gis ved forskrift for visse typer arbeider og områder eller ved enkeltvedtak etter søknad. Departementet kan gi forskrift om etablering og drift av kultiveringsanlegg for anadrome laksefisk og innlandsfisk."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1992/05/15/47/nor/§31/ledd-1",
+     "tekst": "Fiskeberettiget eier eller bruker av fiskerett i sjø eller vassdrag, det lokale fiskeorgan, statsforvalteren, politimesteren eller Miljødirektoratet kan kreve at departementet avgjør:"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 1,
+    "titler": [
+     {
+      "tittel": "Søknad om utsetting av innlandsfisk i Troms",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:kystsel",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Løyve til jakt på kystsel",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre livskraftige selbestandar og samstundes gi høve til berekraftig hausting av sel innanfor fastsette kvotar (forskrifta § 1).",
+   "resultat": "Løyve til seljakt for bestemt person og område innanfor totalkvoten, eventuelt med maksimalkvote per jeger, eller avslag.",
+   "malgruppe": [
+    "seljegerar (søkjarar om løyve til seljakt)"
+   ],
+   "hjemmel_tekst": "forskrift om regulering av sel på norskekysten § 6 (løyve til seljakt, maksimalkvote per jeger), § 8 (søknad til fylkeskommunen), § 9 (melding om felling), § 10 (stans), § 13 (rapportering)",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2009-12-22-1745",
+     "eid": "§6",
+     "tekst": "Adgang til å drive seljakt etter særskilt tillatelse: Uten hensyn til forbudet i § 4 kan fylkeskommunen i det området hvor jakt skal foregå, etter søknad gi tillatelse til seljakt innenfor en totalkvote. Tillatelsen skal gis til bestemt person for et bestemt område. Tillatelse skal ikke gis i kaste- og dieperioder. For øvrig kommer § 32 første og annet punktum i lov 29. mai 1981 nr. 38 om viltet til anvendelse. For havert kan det i områdene sør for Stad gis jakttillatelse i perioden 1. februar-30. september og i områdene nord for Stad i perioden 2. januar-15. september. For steinkobbe kan jakttillatelse gis i perioden 2. januar-30. april og 1. august-30. september. For ringsel og grønlandssel kan tillatelse bare gis i perioden 2. januar-30. september. Søker må ha avlagt skytterprøve for storviltjegere før tillatelse kan gis. Fylkeskommunen kan fastsette maksimalkvoter per jeger innenfor et nærmere angitt område. Søker som har overtrådt regl"
+    },
+    {
+     "kilde": "forskrift-2009-12-22-1745",
+     "eid": "§8",
+     "tekst": "Søknad: For å kunne delta i jakt på sel i medhold av § 6 og § 7 må skriftlig søknad sendes til fylkeskommunen i det området jakten skal drives."
+    },
+    {
+     "kilde": "forskrift-2009-12-22-1745",
+     "eid": "§9",
+     "tekst": "Meldeplikt ved avliving av sel og plikt til å undersøke om det er kvote igjen: Felling av sel skal meldes til fylkeskommunen i angjeldende område snarest mulig innenfor kontorets ordinære åpningstid. Fylkeskommunen kan ved behov pålegge jegerne meldeplikt innenfor bestemte tidsrom i løpet av helgene. Før jakten starter plikter jegerne å undersøke ved fylkeskommunen i angjeldende område om det er sel igjen til felling innenfor totalkvoten i området."
+    },
+    {
+     "kilde": "forskrift-2009-12-22-1745",
+     "eid": "§10",
+     "tekst": "Stopp i jakten: Fylkeskommunen skal stoppe jakten når kvoten i det enkelte fylket er beregnet felt."
+    },
+    {
+     "kilde": "forskrift-2009-12-22-1745",
+     "eid": "§13",
+     "tekst": "Rapporteringsplikt: Enhver som er gitt tillatelse til å drive jakt på sel i henhold til § 6 og § 7 skal på fastsatt skjema rapportere om jakten til fylkeskommunen i det området hvor jakten har foregått. Dette gjelder selv om det ikke er skutt noen sel. Avliving med hjemmel i § 11 skal straks rapporteres til Fiskeridirektoratet eller den direktoratet bemyndiger."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 12,
+    "titler": [
+     {
+      "tittel": "Kystsel - rapportering",
+      "antall": 1
+     },
+     {
+      "tittel": "Kystsel - søknad om fellingsløyve",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapportering fra seljakt i Troms 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om jakt på kystsel i Troms 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Sluttrapport - Jakt på kystsel",
+      "antall": 1
+     },
+     {
+      "tittel": "Felt sel",
+      "antall": 1
+     },
+     {
+      "tittel": "Sluttrapport for jakt på kystsel i Vestfold",
+      "antall": 1
+     },
+     {
+      "tittel": "Jakt på kystsel i Vestfold",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om jakt på kystsel",
+      "antall": 1
+     },
+     {
+      "tittel": "Felt sel i Finnmark",
+      "antall": 1
+     },
+     {
+      "tittel": "Jakt på kystsel i Nordland – Send inn søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Jakt på kystsel i Nordland - Rapportering av fangst",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  }
+ ]
+}

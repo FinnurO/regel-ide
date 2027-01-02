@@ -1,0 +1,4403 @@
+{
+ "batch": 5,
+ "kort": [
+  {
+   "id": "vilt-ettersok",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Ettersøk og avliving av sykt eller skadd vilt",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Hindre unødig lidelse hos påkjørt eller skadd vilt.",
+   "resultat": "Ettersøk og eventuell avliving.",
+   "malgruppe": [
+    "Alle innbyggere"
+   ],
+   "hjemmel_tekst": "viltressursloven § 55",
+   "hjemler": [
+    {
+     "kilde": "lov-2025-06-20-102",
+     "eid": "§55",
+     "tekst": "Offentlig ettersøk av sykt eller skadd vilt utenom jaktutøvelse: Kommunen skal i rimelig utstrekning sørge for ettersøk og om nødvendig avliving av sykt vilt og vilt som er skadd utenom jaktutøvelse, og for den påfølgende håndteringen av avlivet vilt. Ved ettersøk av bjørn, jerv, gaupe, kongeørn eller ulv som er syk eller skadd utenom utøvelse av jakt og felling, skal kommunen uten opphold varsle statsforvalteren og nærmeste politimyndighet. Statsforvalteren avgjør den videre gjennomføringen og avslutningen av slikt ettersøk og kan beslutte at ettersøket skal gjennomføres med særlig kvalifisert personell. Kommunale viltfond kan benyttes til å dekke kommunens kostnader etter første ledd. Ved offentlig ettersøk etter første og andre ledd gjelder bestemmelsene gitt i eller i medhold av § 14, § 17, § 20, kapittel 5, § 51 og kapittel 10 i loven her. Viltmyndighetene kan beslutte å gjennomføre ettersøk uten hensyn til bestemmelsene gitt i § 24 første ledd, "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 6,
+    "titler": [
+     {
+      "tittel": "Skadet vilt - Melding om (KF-164)",
+      "antall": 3
+     },
+     {
+      "tittel": "Rapportskjema for påskutt/skadeskutt elg pdf, 56 kB.",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapportskjema for ettersøk",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om påskutt  hjortevilt som ikke faller",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "vilt-fond",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Kommunalt viltfond og fellingsavgift",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Fremme viltforvaltningen i kommunen (viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 1).",
+   "resultat": "Tilskudd fra det kommunale viltfondet til tiltak som fremmer viltforvaltning, kunnskap om vilt, jaktorganisering eller forebygging av hjorteviltskader.",
+   "malgruppe": [
+    "Organisasjoner, vald, jaktrettshavere og enkeltpersoner som gjennomfører viltforvaltningstiltak"
+   ],
+   "hjemmel_tekst": "viltressursloven § 9 fjerde ledd; forskrift om kommunale og fylkeskommunale viltfond § 5, § 6",
+   "hjemler": [
+    {
+     "kilde": "lov-2025-06-20-102",
+     "eid": "§9/ledd-4",
+     "tekst": "I kommuner der det er adgang til jakt på elg, hjort eller rådyr, skal kommunen etablere et kommunalt viltfond som har til formål å fremme viltforvaltningen i kommunen. Kommunen kan gi forskrift om fastsetting og innkreving av fellingsavgift for hvert dyr som felles av elg og hjort, innenfor rammer fastsatt av Stortinget. Inntektene fra fellingsavgiftene skal tilfalle det kommunale viltfondet."
+    },
+    {
+     "kilde": "forskrift-2011-05-15-537",
+     "eid": "§5",
+     "tekst": "Disponering av fylkeskommunale og kommunale viltfond: Fondet kan brukes til: Tilskudd til tiltak for å fremme viltforvaltning, styrke kunnskapen om viltet, jaktorganisering m.m. i kommunen og nabokommuner gjennom samarbeid i regi av organisasjoner, enkeltpersoner eller kommunen selv. Å dekke kommunens utgifter til ettersøk og håndtering av skadd vilt og fallvilt i kommunen. Tiltak for å forebygge skader på landbruksnæring voldt av hjortevilt. Fondet kan ikke brukes til: Kommunal og fylkeskommunal administrasjon av viltforvaltningen (faste utgifter til lønn, møtegodtgjørelser, reiser mv.). Å erstatte skader voldt av vilt. Skuddpremier."
+    },
+    {
+     "kilde": "forskrift-2011-05-15-537",
+     "eid": "§6",
+     "tekst": "Om fellingsavgifter: Kommuner der det er adgang til jakt etter elg og/eller hjort, skal fastsette og kreve inn fellingsavgift for felte dyr av disse artene. Satsene for fellingsavgifter skal fastsettes av kommunen gjennom forskrift innenfor rammer fastsatt av Kongen jf. viltressursloven § 9. Fellingsavgiftene skal gjelde for vald som er godkjent av kommunen, selv om valdet omfatter areal i nabokommuner. Dersom valdet omfatter flere kommuner, skal inntektene årlig fordeles mellom kommunene i samme forhold som fordelingen av tellende areal for vedkommende art."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 11,
+    "titler": [
+     {
+      "tittel": "Søknad om tilskot frå det kommunale viltfondet til hjortegjerding",
+      "antall": 2
+     },
+     {
+      "tittel": "Viltstellmidler",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra Viltfondet, tiltaksfond for Øverdalen og Berildfondet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot frå kommunalt viltfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om stønad frå kommunalt viltfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskott frå kommunalt viltfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Viltnemdsmidler pdf, 52 kB.",
+      "antall": 1
+     },
+     {
+      "tittel": "Viltfondet - søknad om tilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadskjema - Viltfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte fra kommunalt viltfond",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "gravferd-uenighet",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Avgjørelse ved uenighet om gravferd",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Avgjøre hvem som skal sørge for gravferden når de pårørende er uenige.",
+   "resultat": "Avgjørelse om hvem som sørger for gravferden.",
+   "malgruppe": [
+    "Pårørende"
+   ],
+   "hjemmel_tekst": "gravplassloven § 9 tredje ledd, § 9 fjerde ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-1996-06-07-32",
+     "eid": "§9/ledd-3",
+     "tekst": "Ved uenighet om hvem som skal sørge for gravferden, treffes nødvendig avgjørelse av kommunen på grunnlag av bestemmelsene i første og annet ledd. Avgjørelsen kan ikke påklages."
+    },
+    {
+     "kilde": "lov-1996-06-07-32",
+     "eid": "§9/ledd-4",
+     "tekst": "Den som besørger gravferden skal gis anledning til å være ansvarlig for graven, med mindre noen etterlatte skriftlig krever spørsmålet avgjort av kommunen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-gravplass",
+     "tittel": "Klage over vedtak frå gravplassmyndigheita (feste, gravminne m.m.)",
+     "hjemmel_tekst": "gravplassloven § 24 første ledd",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§24/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Vedtak fra gravplassmyndigheten (normalt kirkelig fellesråd), som ikke har master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1996/06/07/32/nor/§24/ledd-1",
+     "tekst": "Enkeltvedtak som er truffet av gravplassmyndigheten eller kommunen etter loven eller etter regler i medhold av loven, kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "pbl-refusjon",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Fastsetting av refusjon for opparbeidet infrastruktur",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Fordele kostnadene ved opparbeidet infrastruktur mellom grunneierne.",
+   "resultat": "Vedtak om refusjon.",
+   "malgruppe": [
+    "Refusjonspliktige grunneiere og festere",
+    "Tiltakshaver som krever refusjon"
+   ],
+   "hjemmel_tekst": "pbl § 18-8, § 18-9",
+   "hjemler": [
+    {
+     "kilde": "lov-2008-06-27-71",
+     "eid": "§18-8",
+     "tekst": "Godkjenning av planer og foreløpig beregning av refusjon: Før tiltaket påbegynnes, skal tiltakshaver ha utarbeidet planer på kart og med kostnadsoverslag. Tiltakshaver skal angi hvilke eiendommer som kan få nytte av anlegget, hvilket areal de utgjør og sannsynlig utnyttelse på den enkelte eiendommen. Tiltakshaver skal utarbeide et forslag til fordeling av utgiftene i samsvar med § 18-7. Planer, overslag og forslag til fordeling oversendes berørte grunneiere og festere til uttalelse. De berørte avgir uttalelse til tiltakshaver innen 3 uker fra mottakelsen av materialet. Etter at uttalelsesfristen er utløpt, oversender tiltakshaver materialet til kommunen for avgjørelse. Kommunen skal godkjenne planen for utførelsen, kostnadsoverslag og forslag til fordeling. Kommunen kan kreve innsendt bindende pristilbud for utføringen av tiltaket, eventuelt innhentet i anbudskonkurranse. Finner kommunen, når dette er påberopt av en berørt grunneier eller feste"
+    },
+    {
+     "kilde": "lov-2008-06-27-71",
+     "eid": "§18-9",
+     "tekst": "Fastsetting av refusjon: Når tiltaket er fullført, skal tiltakshaver sette opp regnskap med nødvendige legitimasjoner. Private refusjonskreditorer sender regnskapet med legitimasjoner til kommunen for kontroll. Kommunen skal foreta en foreløpig fastsettelse av det beløp som kan kreves refundert, og en fordeling på det refusjonspliktige areal. Ved fastsettelse skal godkjent bindende tilbud for utførelsen etter § 18-8 legges til grunn. Er det i stedet godkjent kostnadsoverslag for utførelsen, skal kostnadene ikke overstige det oppgitte beløp vesentlig, og i alle fall ikke med mer enn 15 prosent. Utkastet sendes de refusjonspliktige til uttalelse. Deretter treffes refusjonsvedtaket av kommunen. Vedtaket meddeles de berørte med opplysninger om søksmålsfristen etter § 18-12."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-plan-bygg",
+     "tittel": "Klage over kommunale vedtak etter plan- og bygningslova og matrikkellova",
+     "hjemmel_tekst": "pbl. § 1-9 jf. fvl. § 28 andre ledd og tildeling av mynde (forskrift 01.06.2026 nr. 976); matrikkellova § 46 andre ledd",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Områderegulering og vindkraft har andre klageinstanser."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2008/06/27/71/nor/§1-9/ledd-3",
+     "tekst": "Berørt statlig organ, herunder Sametinget, regionalt organ og kommune kan påklage enkeltvedtak etter loven dersom vedtaket direkte berører vedkommende myndighets saksområde. Dette gjelder likevel ikke i plansaker der ved"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "lb-rmp",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Regionale miljøtilskudd i jordbruket (RMP)",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Redusere miljøbelastningen fra jordbruket.",
+   "resultat": "Vedtak om regionalt miljøtilskudd.",
+   "malgruppe": [
+    "Gårdbrukere"
+   ],
+   "hjemmel_tekst": "regionale forskrifter om miljøtilskudd fastsatt av statsforvalteren (utenfor korpus)",
+   "hjemler": [],
+   "hjemler_uloste": [
+    "«regionale forskrifter om miljøtilskudd fastsatt av statsforvalteren (utenfor korpus)»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 7,
+    "titler": [
+     {
+      "tittel": "Landbruk - RMP",
+      "antall": 1
+     },
+     {
+      "tittel": "Regionalt Miljøprogram - RMP Lenke til et annet nettsted.",
+      "antall": 1
+     },
+     {
+      "tittel": "Regionalt miljøtilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Skjema regionalt miljøtilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Regionalt miljøtilskot",
+      "antall": 1
+     },
+     {
+      "tittel": "Regionalt miljøprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om regionalt miljøtilskudd (altin.no)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-legat",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Legat",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 43,
+    "titler": [
+     {
+      "tittel": "Søknad om legatmidler",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om midler fra skipsreder O.R Føreids legat",
+      "antall": 2
+     },
+     {
+      "tittel": "Skien legatfond til sosiale formål",
+      "antall": 1
+     },
+     {
+      "tittel": "Eivind Sannes legat for studerende ungdom bosatt i Fauske kommune pdf, 12 kB.",
+      "antall": 1
+     },
+     {
+      "tittel": "Legat for ungdom under utdanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Fond kraftkontrakten",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad til Kristen O. Jensen legat STI",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bidrag fra Bjerken, Bya og Ekkers legat",
+      "antall": 1
+     },
+     {
+      "tittel": "Sosiallegat til økonomisk vanskeligstilte - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Bertha Berg født Randulfs legat - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Lilly og Jacob Jacobsens legat - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Stavanger arbeidsskoles legat - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Hildur og Arthur Gjerdes legat - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Utdanningslegat for studerende ungdom og voksne i Stavanger - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Stavanger bys vel legat - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad til legat og stiftingar",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midler fra Jan Martin Møllers minnefond",
+      "antall": 1
+     },
+     {
+      "tittel": "Lillehammer øl- og vinsamlags sykepleiefond",
+      "antall": 1
+     },
+     {
+      "tittel": "Utdanningslegat - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Tormod Vikens legat",
+      "antall": 1
+     },
+     {
+      "tittel": "Legat for individuelle behov",
+      "antall": 1
+     },
+     {
+      "tittel": "Legat for utdanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Apoteker Eilif Farsjøs legat",
+      "antall": 1
+     },
+     {
+      "tittel": "Legat for allmennyttige formål",
+      "antall": 1
+     },
+     {
+      "tittel": "Legat, Peder Skiakers",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "legat|minnefond|fond kraftkontrakten|musikkfond"
+  },
+  {
+   "id": "tl-rekruttering",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Rekrutterings- og bosettingsstipend",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 25,
+    "titler": [
+     {
+      "tittel": "Gratis busskort for studenter som melder flytting til Grimstad kommune",
+      "antall": 2
+     },
+     {
+      "tittel": "Reisestipend for studenter (1827)",
+      "antall": 1
+     },
+     {
+      "tittel": "Stimuleringstilskudd og reglement for tilskudd til oppføring av ny bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til studentoppgave for Gjøvik kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Krav til søknad om tilskudd, boligbygging i Bardu 2018-2021",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til boligbygging",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om stipend for helsefagstudentar",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til boligbygging utenfor boligfelt i Beiarn kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om stipend - sjukepleiarstudent",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om stipend for sykepleiere",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot til bygging av heilårsbustad",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot til bygging av utleigebustad",
+      "antall": 1
+     },
+     {
+      "tittel": "Lærlingstipend - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Ettersendelse av dokumentasjon til søknad om innflyttertilskudd til studenter",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema innflyttertilskudd til studenter",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til studenter som flytter til Bodø",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til bygging av helårsbolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til bustadbyggjing / kjøp av leilegheit",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om lån/tilskot for kommunalt tilsette med kjøp av eigen bustad",
+      "antall": 1
+     },
+     {
+      "tittel": "Studentstipend året 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til bygging av bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Stipend til studenter som melder flytting til Haugesund kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kompetansetilskudd – studier innen helse- og sosialfag 2026/2027",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om stipend for bachelorutdanning innan helse og sosialfag",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "student|innflytter|lærling|sykepleier|bachelor|helse og sosialfag|kompetansetillegg"
+  },
+  {
+   "id": "tl-barn-unge",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Forebyggende og inkluderende tiltak for barn og unge",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 43,
+    "titler": [
+     {
+      "tittel": "Tilskot til ferieaktivitetar for barn i Klepp",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til inkludering av utøvere med nedsatt funksjonsevne 6-19 år",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra fond for rusforebygging",
+      "antall": 1
+     },
+     {
+      "tittel": "SØKNAD OM TILSKUDD TIL \"UNG JOBB\"",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til inkludering barn og unge - Open hall",
+      "antall": 1
+     },
+     {
+      "tittel": "Lokale transportmidlar for ungdom - LTU",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til sommerjobber for ungdom",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte fra alkoholavgiftfondet til rusforebyggende tiltak",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om driftstilskudd til barne- og ungdomsarbeid",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til administrativ stilling i idrettslag, barne- og ungdomsorganisasjoner - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til arrangement, lederopplæring og oppstart av nye barne- og ungdomsorganisasjoner",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontingenttilskudd for frivillige barne- og ungdomsorganisasjoner - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til aktiviteter og møteplasser for barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - søknad om tilskudd til inkludering og rekruttering",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - Tilskudd til barne - og ungdomsaktivitet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midler til tiltak som angår barn og unge i Elverum",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapportskjema - støtte til sommerjobb for ungdom 202",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra alkoholavgiftsfondet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om lønnstilskudd til sommerjobb",
+      "antall": 1
+     },
+     {
+      "tittel": "Driftstilskot til barn og unge - Søknadsskjema (4640)",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til tiltak for barn og unge under 18 år",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til tiltak for barn og ungdom under 18 år",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om tilskudd til inkludering og tilrettelegging",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til kulturarrangementer for barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til kulturproduksjoner der barn og unge deltar",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "inkludering|sosiale entrepren|funksjonsnedsett|barne- og ungdom|barn og unge|rusforebygg|alkoholavgift|sommerjobb|ung jobb|ung i "
+  },
+  {
+   "id": "tl-miljo-fiske",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Miljø-, fiske- og kalkingstilskudd",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 29,
+    "titler": [
+     {
+      "tittel": "Femund-/Trysilvassdraget fiskefond - søknad om tilskudd",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilskot frå fiske- og friluftsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om refusjon ved kjøp av tøybleier i butikk/nettbutikk",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til omlegging av avløpsanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til ENØK-tiltak",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema - midler fra Kongsvinger kommunale fiskefond",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til kjøp av el-sykkel - utbetalingsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd for fjerning av fremmedarter",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til varmepumpe og vedomn",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om ENØK-tilskot til næringsverksemder og frivillige lag og organisasjonar",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til kalking av vassdrag",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot til fiske i Byglandsfjorden",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til ENØK-tiltak",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til plastpresse",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til bekjempelse av fremmede plantearter",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til innlevering av piggtråd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til kalking",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til piggdekk til sykkel",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte for tilrettelegging for lading av elbil",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til kjøp av elsykkel – Utbetalingsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskuddsmilder til opphjelp av fisk, vilttiltak og friluftsliv - Gammelofvatn til Sørfjord kraftverk",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskuddsmidler til fisk og vilttiltak - Austerdalsvassdraget",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til vann- og/eller avløpsanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskotsordning oppgradering private avløpsanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midler fra fiskefondet for Essand og Stugusjøen",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "kalking|fisk og vilt|fiskefond|miljøtiltak i skog"
+  },
+  {
+   "id": "tl-portaler",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Generelle tilskuddsordninger og prosjektmidler",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 18,
+    "titler": [
+     {
+      "tittel": "Tilskuddsordning for lokalsamfunnsforeninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Løpende tilskuddsordning for støtte til aktiviteter og mindre prosjekter på helse- og sosialområdet - søke",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot frå formannskapet sin pott",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til spesielle prosjekt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til ymse tiltak, arrangement og prosjekt",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommuneantikvarens tilskuddsordning",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til arrangement, prosjekter og tiltak",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrett og friluftsliv - Søknad om prosjekttilskudd til særskilte tiltak / arrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - tilskudd til arrangement/prosjekt - løpende",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om arrangements- og prosjektstøtte",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd fra Utviklingsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot frå utviklingsfondet for Naustdal-Gjengedal landskapsvernområde",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot til prosjekt og arrangement - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Prosjekttilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til videreføring av jubileumsprosjekter",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskotsmidlar til arrangement og prosjekt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til forprosjekt - Bygg Bygland",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - søknad om tilskudd til prosjekter og utstyr for lag og foreninger",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "tilskuddsordning|tilskuddsportal|kommunalt tilskudd|tilskudd og erstatning|prosjekt|rapport|formannskapet|utviklingsfond|støtteregister"
+  },
+  {
+   "id": "tl-beredskap",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Beredskaps- og hjertestartertilskudd",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 2,
+    "titler": [
+     {
+      "tittel": "Søknad om tilskot til nødstraumsaggregat",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til hjertestarter",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "hjertestarter|nødstraum|aggregat"
+  },
+  {
+   "id": "tl-kulturstipend",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Kulturstipend",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 51,
+    "titler": [
+     {
+      "tittel": "Kulturstipend - søknad",
+      "antall": 10
+     },
+     {
+      "tittel": "Søknad om kulturstipend",
+      "antall": 4
+     },
+     {
+      "tittel": "Kulturstipend",
+      "antall": 4
+     },
+     {
+      "tittel": "Kulturstipend for ungdom",
+      "antall": 3
+     },
+     {
+      "tittel": "Kulturstipend (KF-519)",
+      "antall": 2
+     },
+     {
+      "tittel": "Kultur- og idrettsstipend for ungdom",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om idretts- og kulturstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunstnerstipend - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Drammen kommunes kulturstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturstipend pdf, 82 kB, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om ungdommens kulturstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Kompetanseutviklingsstipend - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrett- og kulturstipend KF-5055",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - søknad om kulturstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur- og idrettsstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Kunstnerstipend med opphold i Skien - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Arbeidsstipend for profesjonelle kunstnere",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport for arbeidsstipend og diversestipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - Søknad om Gudrun og Per Mørks stipend for lovende musikkutøvere",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kulturstipend - Rana kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Utviklingsstipend for ungdom",
+      "antall": 1
+     },
+     {
+      "tittel": "Nominering av kandidat til utviklingsstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kultur- og idrettsstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Kandidat til kommunens kulturstipend - forslag",
+      "antall": 1
+     },
+     {
+      "tittel": "Lierne kommunes kulturstipend",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "kulturstipend|kunstnarstipend|kunstnerstipend|stipend til unge talent|utviklingsstipend|ungdomsstipend til kultur|artist in residence|kultur- og idrettsstipend"
+  },
+  {
+   "id": "tl-idrettsstipend",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Idrettsstipend",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 18,
+    "titler": [
+     {
+      "tittel": "Idrettsstipend (KF-284)",
+      "antall": 3
+     },
+     {
+      "tittel": "Rekrutteringsstipend (KF-151)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om idrettsstipend",
+      "antall": 2
+     },
+     {
+      "tittel": "Idrettsstipend",
+      "antall": 2
+     },
+     {
+      "tittel": "Kultur - Ragnhild Hagas stipend til unge, lovende idrettsutøvere",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - søknad om idrettsstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Rekrutteringsstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrettsstipend - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrettstipend - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrettsstipend til unge, aktive idrettsutøvere",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrettsstipend for ungdom",
+      "antall": 1
+     },
+     {
+      "tittel": "Fredrikstad kommunes idrettstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrett - Søknad stipend til unge idrettsutøvere",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "idrettsstipend|idrettstipend|rekrutteringsstipend"
+  },
+  {
+   "id": "tl-utdanningsstipend",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Utdanningsstipend",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 15,
+    "titler": [
+     {
+      "tittel": "Utdanningsstipend",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om kommunalt utdanningsstipend",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om støtte til utdanning",
+      "antall": 2
+     },
+     {
+      "tittel": "Ungdommen sitt kommunestyre i Luster si stipendordning - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om utdanningsstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunalt utdanningsstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om stipend videregående (PDF)",
+      "antall": 1
+     },
+     {
+      "tittel": "Helse og velferd - søknad om utdanningsstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om stipend til utdanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til utdanning (KF-590-1224)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "utdanningsstipend|støtte til utdanning|utdanningstilskot|undervisningsformål|stipendordning"
+  },
+  {
+   "id": "tl-fritidskasse",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Fritidskasse og kontingentstøtte",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 77,
+    "titler": [
+     {
+      "tittel": "Fritidskassa",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om tilskudd fra kontingentkassa",
+      "antall": 4
+     },
+     {
+      "tittel": "Fritidskassen",
+      "antall": 3
+     },
+     {
+      "tittel": "Fritidsstipend - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om aktivitetskort for barn og unge",
+      "antall": 2
+     },
+     {
+      "tittel": "Fritidskasse - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Kultur - Søknad om fritidsstipend",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om fritidsstøtte",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilskudd fra Kontantkassa",
+      "antall": 2
+     },
+     {
+      "tittel": "Kontingentkassa",
+      "antall": 2
+     },
+     {
+      "tittel": "Kontantkassa - søknad om tilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema kontingentkasse",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontingentkasse - søke om midlar til deltaking i organiserte fritidsaktivitetar",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritidskassen Nore og Uvdal - Søknad om støtte til fritidsaktiviteter",
+      "antall": 1
+     },
+     {
+      "tittel": "Aktivitetskort - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Lokal  fritidskasse- søknad om tilskot for inkludering av barn i fritidsaktivitetar.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om tilskot frå lokal fritidskasse",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad - Fritidskasse",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema - Aktivitetskasse",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritidsfondet i Vadsø",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport på tildelte midler fra lokal fritidskasse",
+      "antall": 1
+     },
+     {
+      "tittel": "Lokal fritidskasse - søke",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad – Fritidskortet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot frå Fritidskassa",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot frå fritidskassa",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "fritidskort|fritidskass|kontingentkass|kontantkass|fritidsstøtte|fritidsstipend|fritidsfond|aktive? (opplevelse|på dagtid)"
+  },
+  {
+   "id": "tl-arrangement",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Arrangementstilskudd og underskuddsgaranti",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 79,
+    "titler": [
+     {
+      "tittel": "Arrangementstilskudd/underskuddsgaranti - søknad",
+      "antall": 13
+     },
+     {
+      "tittel": "Arrangementstilskudd - underskuddsgaranti",
+      "antall": 3
+     },
+     {
+      "tittel": "Kulturmidler - Arrangementstilskudd / underskuddsgaranti",
+      "antall": 2
+     },
+     {
+      "tittel": "Kulturarrangement - tilskudd (KF-136)",
+      "antall": 2
+     },
+     {
+      "tittel": "Festivaltilskudd søknadskjema pdf, 88 kB, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til opne kulturarrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtteordning for større arrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Festivalstøtte",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapportering og utbetalingsanmodning ved tildelt offentlig arrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til arrangement/aktivitet for kultur- og folkehelse",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til store idrettsarrangementer",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturarbeid/kulturarrangement -søknad om tilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om støtte til ungdomsarrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Nasjonaljubileet 2030 – midler til tiltak i Verdal",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til rusfrie arrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Underskuddsgaranti",
+      "antall": 1
+     },
+     {
+      "tittel": "Festivalstøtte - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Lokale transportmidlar for ungdom - LTU for store/større arrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapporteringsskjema for arrangementsstøtte",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til kulturarrangementer (lag og foreninger)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til enkelttiltak og arrangement - søknad (SK-023)",
+      "antall": 1
+     },
+     {
+      "tittel": "Arrangementsstøtte",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til idretts- og sportseventer",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om arrangementstøtte fra fyrtårnarrangementet Vinterfesten i uke 8,9 og 10",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om underskuddsgaranti fra kulturfondet",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "arrangement|underskuddsgaranti|17\\. mai|jubileet|event"
+  },
+  {
+   "id": "tl-integrering",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Integreringstilskudd til frivillige",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 36,
+    "titler": [
+     {
+      "tittel": "Søknad om driftstilskot for innvandrarorganisasjonar til integreringsarbeid",
+      "antall": 2
+     },
+     {
+      "tittel": "Tilskudd til integreringsarbeid - frivillige organisasjoner",
+      "antall": 2
+     },
+     {
+      "tittel": "Tilskudd til integreringsarbeid i regi av frivillige organisasjoner (IMDi-midler)",
+      "antall": 2
+     },
+     {
+      "tittel": "Tilskudd til integreringsarbeid i regi av frivillige organisasjoner",
+      "antall": 2
+     },
+     {
+      "tittel": "Statlig tilskudd til integreringsarbeid i regi av frivillige organisasjoner (IMDi-midler)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til integreringsarbeid og frivillige organisasjoner- rapportskjema prosjekt",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til integreringsarbeid og frivillige organisasjoner - rapportskjema drift",
+      "antall": 1
+     },
+     {
+      "tittel": "Driftsstøtte til innvandrerorganisasjoner",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport - Tilskudd til frivillige organisasjoner med aktivitet for flyktninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Driftstilskudd til lokale innvandrerorganisasjoner – søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til tiltak integreringsarbeid i regi av frivillige organisasjoner - framdriftsrapport",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til frivillige organisasjoner med aktivitet for flyktninger - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Integreringsarbeid i regi av frivillige organisasjoner - rapport og regnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Driftstilskudd til lokale innvandrerorganisasjoner - rapport og årsregnskap",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til tiltak for integreringsarbeid i regi av frivillige organisasjoner – søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot til integreringsfremjande tiltak",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til integreringsarbeid i regi av lokale frivillige organisasjoner (IMDi-midler)",
+      "antall": 1
+     },
+     {
+      "tittel": "2025 - Rapport og regnskap for integreringsarbeid i regi av frivillige organisasjoner",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til integreringsarbeid i frivillige organisasjoner - 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "2025 - Rapport og regnskap for støtte til drift av innvandrerorganisasjoner",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om driftstilskudd til innvandrerorganisasjoner - 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapportering på IMDI tilskot 2025",
+      "antall": 1
+     },
+     {
+      "tittel": "Integreringsarbeid i regi av frivillige organisasjoner (IMDi-midler) - søknad om tilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "UNDER REV: Prosjekttilskudd til integreringsarbeid i Lindesnes kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "UNDER REV: Tilskudd til integreringsarbeid i regi av frivillige organisasjoner - rapportering",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "integrering|innvandrarorganisasjon"
+  },
+  {
+   "id": "tl-ungdomsmidler",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Ungdomsmidler",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 26,
+    "titler": [
+     {
+      "tittel": "Tilskudd til ungdomstiltak - søknad",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om ungdomsmidlar",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilskudd fra ungdomsrådet",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilskot fra ungdomsrådet",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapportering midler ungdomsrådet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midler fra Ungdomsrådet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot frå ungdomsrådet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tildeling av tilskot frå ungdomsrådet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot frå Ungdomsrådet i Voss herad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om straksmidler fra Bodø Ungdomsråd",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskuddsordning ungdomsrådet",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapporteringsskjema - Tilskudd til aktiviteter av og for unge 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til aktiviteter av og for unge 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til ungdomstiltak",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra ungdommens bystyre",
+      "antall": 1
+     },
+     {
+      "tittel": "Ungdomsrådet sine midlar for barn og ungdom",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport - bruk av tilskot frå Stryn ungdomsråd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til ungdomsaktivitetar",
+      "antall": 1
+     },
+     {
+      "tittel": "Ungdomsmidlar",
+      "antall": 1
+     },
+     {
+      "tittel": "Ungdomsrådet - Økonomisk støtte",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema - Tilskuddsordning ungdomsrådet",
+      "antall": 1
+     },
+     {
+      "tittel": "Kursmidlar ungdom 13 - 20 år",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "ungdomsmid|ungdomstiltak|ungdomsråd|ungdomsarrangement|ungdommen"
+  },
+  {
+   "id": "tl-seniormidler",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Seniormidler",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 19,
+    "titler": [
+     {
+      "tittel": "Den kulturelle spaserstokken",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om midlar frå Den kulturelle spaserstokken",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilskudd til lokalt prosjekt - Den kulturelle spaserstokken (DKSS)",
+      "antall": 2
+     },
+     {
+      "tittel": "Den Kulturelle Spaserstokken",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema kulturelle spaserstokken",
+      "antall": 1
+     },
+     {
+      "tittel": "Aktivitetskort for minstepensjonister",
+      "antall": 1
+     },
+     {
+      "tittel": "Seniormidler - aktivitetsmidler for seniorer",
+      "antall": 1
+     },
+     {
+      "tittel": "Den kulturelle spaserstokken, søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd - Den kulturelle spaserstokken",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturelle spaserstokken - søknad om tilskudd (word)",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding av programtilbud/søknad: Den kulturelle spaserstokken",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema - Den kulturelle spaserstokken",
+      "antall": 1
+     },
+     {
+      "tittel": "Den kulturelle spaserstokken - tilbod",
+      "antall": 1
+     },
+     {
+      "tittel": "Dagstur for eldre - søknad om tilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad på tilskudd forebygging hos eldre",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "senior"
+  },
+  {
+   "id": "tl-folkehelsemidler",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Folkehelsemidler",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 5,
+    "titler": [
+     {
+      "tittel": "Folkehelsemidler - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Folkehelse - Søknad om tilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om folkehelsemidler",
+      "antall": 1
+     },
+     {
+      "tittel": "Folkehelsemidler til frivilligheten",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "folkehelse"
+  },
+  {
+   "id": "tl-helse-velferd",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Helse- og velferdstilskudd til frivillige",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 23,
+    "titler": [
+     {
+      "tittel": "Tilskudd til kulturaktiviteter for mennesker med bistandsbehov - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Rapporteringskjema for tilskudd til helse- og velferdsformål",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til helse og velferdsformål",
+      "antall": 1
+     },
+     {
+      "tittel": "Helse- og velferdsformål - søknad om tilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til organisasjoner med tilbud til personer med funksjonsnedsettelser",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til frivillige lag og organisasjoner innen helse- og omsorgsformål",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot til frivillig arbeid innan helse og omsorg",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til ideelle- og humanitære organisasjoner",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - søknad om aktivitetstilskudd til foreninger for mennesker med funksjonsnedsettelser og/eller utviklingsutfordringer",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - søknad om driftstilskudd til foreninger for mennesker med funksjonsnedsettelser og/eller utviklingsutfordringer",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til frivillige og ideelle organisasjoner på helse- og sosialområdet (1-3 år) - søke",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport for bruk av tilskudd til helse- og sosialformål for frivillige organisasjoner",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til humanitære foreninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til idrettstiltak for personer med bistandsbehov",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til tilbud innen helse- og velferdsområdet - frivilligheten",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapportering for tilskudd til frivillige lag, organisasjoner og stiftelser innenfor helse og velferdsområdet  tilskuddsåret 2025",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd lag, organisasjoner og stiftelser helse og velferd - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til ferie for voksne personer med stort hjelpebehov. Frist for søknad: 1. mai 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport - Tilskudd til ferie for unge voksne med stort hjelpebehov",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd fra velferdsmidler til foreninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til frivillige organisasjoner innen Helse og velferd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til frivillige organisasjoner innen helse- og sosialområdet",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "helse- og (sosial|velferd)|humanitær|bistandsbehov|stort hjelpebehov"
+  },
+  {
+   "id": "tl-naermiljo",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Nærmiljø- og grendetilskudd",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 27,
+    "titler": [
+     {
+      "tittel": "Nærmiljøtilskudd - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilskudd fra nærmiljøutvalg i Sandefjord kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot til leikeplassar",
+      "antall": 1
+     },
+     {
+      "tittel": "Investeringstilskudd til idretts- og nærmiljøanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunalt nærmiljø-/lekeplasstilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til private bydelshus",
+      "antall": 1
+     },
+     {
+      "tittel": "Nærmiljøtilskudd - søknad (5028)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot leikeplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til nærmiljøtiltak",
+      "antall": 1
+     },
+     {
+      "tittel": "Vedlikeholdstilskudd grendehus/samfunnshus",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport for bruk av tilskudd i bydelene/tilskudd fra bydels- og kommunedelsutvalgene",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om nærmiljøtilskudd i Kvernevik",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om nærmiljøtilskudd for Hillevåg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om nærmiljøtilskudd for nordøstre del av Storhaug",
+      "antall": 1
+     },
+     {
+      "tittel": "Grendehus - Søknad om tilskott til drift",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til drift av klubbhus/grendehus/forsamlingslokale",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om nærmiljøtilskudd for ungdom i Halden sentrum",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport etter nærmiljøtilskudd i Halden sentrum",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema for nærmiljøtilskudd for Halden sentrum",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til lekeplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Lekeplass - Søknad om tilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Leikeplass - søknad om tilskot",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til utendørsaktivitet i lokalsamfunnet",
+      "antall": 1
+     },
+     {
+      "tittel": "Nærmiljøtilskudd Vennesla",
+      "antall": 1
+     },
+     {
+      "tittel": "Grendeutvalg - søknad om driftstilskudd",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "nærmiljø|grende|lokalsamfunn|bydelshus|velforening"
+  },
+  {
+   "id": "tl-idrett",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Idrettstilskudd og anleggsstøtte",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 45,
+    "titler": [
+     {
+      "tittel": "Søknad om kulturmidler til idrettsformål",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturmidler til idrettsformål",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunalt byggetilskudd til foreningseide bygg og anlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kulturmidlar 2026 - Idrett",
+      "antall": 1
+     },
+     {
+      "tittel": "Trykk her for å søkje arbeids og etablerarastipend - idrett.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til drift av idrettsbygg og anlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunal støtte til frivillige organisasjoner innenfor idrett,  fysisk aktivitet og friluftsliv",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - tilskudd til drift og vedlikehold av idrettsanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - Bjørn Dæhlies fond til skiidrettens fremme i Nannestad",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til anleggsutbygging",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd investeringer i skiløyper og stier",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrettsmidler",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til eliteidrett",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om driftstilskudd/husleietilskudd til egne anlegg/lokaler",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om driftsstøtte - idretts- og fritidssektoren",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til fysisk aktivitet og private anlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til løypekjøring",
+      "antall": 1
+     },
+     {
+      "tittel": "Driftstilskudd idrett",
+      "antall": 1
+     },
+     {
+      "tittel": "Starttilskudd-idrett",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til idrettsanlegg og leiekostnader",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om driftstilskot til idrettslag",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til instruktøropplæring innan idrettslag. Søknadsfrist 1. mars",
+      "antall": 1
+     },
+     {
+      "tittel": "Løypetilskudd i Levanger kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - Søknad om refusjon av strømutgifter på idrettsanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midler til friluftsliv og idrett",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "idrett|skiløyp|anlegg|spillemid"
+  },
+  {
+   "id": "tl-kulturmidler",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Kulturmidler og driftstilskudd til lag og foreninger",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 300,
+    "titler": [
+     {
+      "tittel": "Søknad om kulturmidler",
+      "antall": 17
+     },
+     {
+      "tittel": "Kulturformål - søknad om tilskudd",
+      "antall": 14
+     },
+     {
+      "tittel": "Driftstilskudd til frivillige organisasjoner - søknad",
+      "antall": 10
+     },
+     {
+      "tittel": "Kultur- og idrettstilskudd - søknad",
+      "antall": 10
+     },
+     {
+      "tittel": "Søknad om kulturmidlar",
+      "antall": 9
+     },
+     {
+      "tittel": "Kulturmidler (KF-109)",
+      "antall": 6
+     },
+     {
+      "tittel": "Kulturmidlar",
+      "antall": 5
+     },
+     {
+      "tittel": "Kulturmidler",
+      "antall": 5
+     },
+     {
+      "tittel": "Kulturtilskudd",
+      "antall": 4
+     },
+     {
+      "tittel": "Aktivitetstilskudd",
+      "antall": 3
+     },
+     {
+      "tittel": "Kulturmidler søknad",
+      "antall": 3
+     },
+     {
+      "tittel": "Driftstilskudd til frivillige organisasjoner",
+      "antall": 2
+     },
+     {
+      "tittel": "Kulturmidler (KF-109A)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om aktivitetsmidler",
+      "antall": 2
+     },
+     {
+      "tittel": "Driftstilskudd til lag og foreninger",
+      "antall": 2
+     },
+     {
+      "tittel": "Støtte til aktiviteter og prosjekter innenfor kultursektoren",
+      "antall": 2
+     },
+     {
+      "tittel": "Kulturmidler - søknadsskjema",
+      "antall": 2
+     },
+     {
+      "tittel": "Stimuleringstilskudd",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om kommunalt tilskot til kulturføremål",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til kulturmidler i Nittedal kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til kulturarbeid- lederopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til kulturarbeid",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til aktivitetstilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur- og idrettstilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Frivillighetsmidler - rapport etter mottatt tilskudd",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "kultur|drifts?tilsk|driftstilskot|lag og (forening|organisasjon)|frivillig|aktivitetsmid|aktivitetstilsk|stimuleringstilsk|starttilsk|oppstart av nytt lag|spaserstokken"
+  },
+  {
+   "id": "tl-naeringsfond",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Næringsfond og næringstilskudd",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 75,
+    "titler": [
+     {
+      "tittel": "Kommunalt næringsfond - søknad om midler",
+      "antall": 6
+     },
+     {
+      "tittel": "Næringsfondet - søknad om tilskudd (KF-212)",
+      "antall": 4
+     },
+     {
+      "tittel": "Næringsfondet - søknad om tilskot (KF-212)",
+      "antall": 3
+     },
+     {
+      "tittel": "Næringsfondet - søknad om tilskot",
+      "antall": 2
+     },
+     {
+      "tittel": "Lån og tilskudd næringsvirksomhet",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om nydyrkingstilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til næringsformål",
+      "antall": 1
+     },
+     {
+      "tittel": "Etableringstilskudd - Søknad (5528)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til energireduserende tiltak for lokale bedrifter i Sigdal kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapporteringsskjema - Anmodning om utbetaling (kommunalt næringsfond)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema - Kommunalt Næringsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad etableringstilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til etablering i Grane kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra Grane næringsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra næringsfond - KOMPLETT KOPI",
+      "antall": 1
+     },
+     {
+      "tittel": "Primærnæringsfondet - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Næringsfondet - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte fra kommunens næringsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Landbruksfondet i Ringebu kommune - søknad om tilskudd til nydyrking",
+      "antall": 1
+     },
+     {
+      "tittel": "Landbruksfondet i Sør-Fron kommune - søknad om tilskudd til nydyrking",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte frå næringsfondet",
+      "antall": 1
+     },
+     {
+      "tittel": "Eidsvoll kommunes næringsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad  om lån/tilskudd fra Næringsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Næringsfond - søknad om tilskot kommunalt næringsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Næringsstøtte",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "næring|bedrift|etablerer|gründer|lån og tilskudd"
+  },
+  {
+   "id": "tl-private-veier",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Tilskudd til private veier og brøyting",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 13,
+    "titler": [
+     {
+      "tittel": "Tilskudd til private veier",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilskudd til vedlikehold av private veier",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om brøyteabonnement",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til drift og vedlikehold for privat veg",
+      "antall": 1
+     },
+     {
+      "tittel": "Driftstilskudd privat veg (KF-543)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskot til vedlikehald av privat veg (KF-547-4036)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra brøytefondet",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd - privat vedlikehold av vei",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til privat vei",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til vedlikehold av privat veg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til private vegar",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "private ve|privat veg|brøyting|vegbygging"
+  },
+  {
+   "id": "tl-kulturpris",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Kulturpris og andre priser",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 135,
+    "titler": [
+     {
+      "tittel": "Kandidat til kommunens kulturpris - forslag",
+      "antall": 25
+     },
+     {
+      "tittel": "Kulturpris",
+      "antall": 6
+     },
+     {
+      "tittel": "Kandidat til kulturpris",
+      "antall": 4
+     },
+     {
+      "tittel": "Kandidat til kommunens kulturpris",
+      "antall": 2
+     },
+     {
+      "tittel": "Byggeskikkpris",
+      "antall": 2
+     },
+     {
+      "tittel": "Tilgjengepris - forslag til kandidat",
+      "antall": 2
+     },
+     {
+      "tittel": "Grimstad kommunes kulturpris – forslag til kandidater",
+      "antall": 2
+     },
+     {
+      "tittel": "Grimstad kommunes frivillighetspris – forslag til kandidater",
+      "antall": 2
+     },
+     {
+      "tittel": "Forslag til Årets Årdøl, kulturprisen og ungdomens kulturstipend",
+      "antall": 2
+     },
+     {
+      "tittel": "Kulturpris - foreslå kandidat",
+      "antall": 1
+     },
+     {
+      "tittel": "Forslag på kandidat til kulturprisen 2024",
+      "antall": 1
+     },
+     {
+      "tittel": "Kandidat til kommunens klimapris - forslag",
+      "antall": 1
+     },
+     {
+      "tittel": "Kandidat til kommunens frivillighetspris - forslag",
+      "antall": 1
+     },
+     {
+      "tittel": "Forslag på kandidat til Nord-Fron kommune sin kulturpris",
+      "antall": 1
+     },
+     {
+      "tittel": "Kong Frederiks hederspris",
+      "antall": 1
+     },
+     {
+      "tittel": "Kandidat til kommunens frivilligpris",
+      "antall": 1
+     },
+     {
+      "tittel": "Forslag til Kulturprisen",
+      "antall": 1
+     },
+     {
+      "tittel": "Tvedestrand kommunes kulturpris (kulturblomst) – forslag til kandidater",
+      "antall": 1
+     },
+     {
+      "tittel": "Tvedestrand næringspris",
+      "antall": 1
+     },
+     {
+      "tittel": "Nominasjon til kommunens folkehelsepris",
+      "antall": 1
+     },
+     {
+      "tittel": "Nominasjon til ungdommens kulturpris",
+      "antall": 1
+     },
+     {
+      "tittel": "Nominasjon til idrettspris",
+      "antall": 1
+     },
+     {
+      "tittel": "Nominasjon til kulturpris",
+      "antall": 1
+     },
+     {
+      "tittel": "Kultur - forslag, kandidat til kommunen sin kulturpris",
+      "antall": 1
+     },
+     {
+      "tittel": "Frivillegpris",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "pris|årets|kandidat"
+  },
+  {
+   "id": "tl-digitalisering",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Digitaliserings- og kompetansemidler",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 5,
+    "titler": [
+     {
+      "tittel": "Søknad om digitaliseringsmidler",
+      "antall": 2
+     },
+     {
+      "tittel": "Stønad til kompetanseheving",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til kompetanseheving - Bygg Bygland",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om stønad til kompetanseheving",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": "digitalisering|kompetanse"
+  },
+  {
+   "id": "tl-andre-tilskudd",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Andre lokale tilskudd",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 75,
+    "titler": [
+     {
+      "tittel": "Søknad om utbetaling av tilskudd til fjerning av gamle og/eller farlige gjerder",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilskudd til toppet bemanning i barnehagene",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om utbetaling – panteordning nytt ildsted",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd inkluderende og aktive møteplasser",
+      "antall": 1
+     },
+     {
+      "tittel": "​Bolyst - søknad om støtte fra Bolystfondet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til bredbåndsutbygging i Lund kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd for separering av private stikkledninger til offentlig avløpsledning (eksisterende abonnenter)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til tilknytning av bolighus til offentlig avløpsnett",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte til kurs/seminar (KF-590B)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til å styrke kjønns- og seksualitetsmangfold",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midler fra Elverum kommunes stiftelser",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kurstilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om byggetilskudd",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støtte fra Jarls Ungdomsfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Refusjon ved kjøp av godkjent varmkompostbeholder eller bokashibeholder - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til sykkelparkering ved borettslag og sameier - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Utbetalingsskjema  etter kjøp av ny vedovn 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra Kjapt Svar",
+      "antall": 1
+     },
+     {
+      "tittel": "Støtte til sykkelparkering ved borettslag og sameier - ferdigmeldingsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilskudd til rehabilitering/energioppgradering av verneverdige hus   utbetalingsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskot til ferietur. Søknadfrist 1 mai",
+      "antall": 1
+     },
+     {
+      "tittel": "Arnt Bergbys fond - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad for tilskudd til aktivitet - voksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Levangerstipend",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd fra Restaureringsfondet",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-spillemidler",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Spillemidler til idrettsanlegg og nærmiljøanlegg",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 28,
+    "titler": [
+     {
+      "tittel": "Spelemidlar - Søknad om idrettsfunksjonell førehandsgodkjenning",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om kommunal prioritering av mindre anleggsprosjekter",
+      "antall": 1
+     },
+     {
+      "tittel": "Forskotering av spelemiddelfond",
+      "antall": 1
+     },
+     {
+      "tittel": "Investeringer i kulturanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Investeringer i idrettsanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapportskjema for nærmiljøtiltak, leikeplassar, kulturhus, idrettsanlegg og turløyper/friområde",
+      "antall": 1
+     },
+     {
+      "tittel": "Statlige spillemidler til idrettsformål (anleggsregisteret.no)",
+      "antall": 1
+     },
+     {
+      "tittel": "Forskuttering av spillemidler og momskompensasjon, direkte støtte og garantier",
+      "antall": 1
+     },
+     {
+      "tittel": "Spillemidler - søknad om",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om forskotering spelemidlar",
+      "antall": 1
+     },
+     {
+      "tittel": "Spelemidlar - anlegg for idrett og fysisk aktivitet (anleggsregisteret)",
+      "antall": 1
+     },
+     {
+      "tittel": "Spelemidlar - tilskot til kulturbygg (anleggsregisteret)",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding spillemidler",
+      "antall": 1
+     },
+     {
+      "tittel": "Spillemidler",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om forskuttering av spillemidler",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding av nye anleggsprosjekter for idrett, fysisk aktivitet og friluftsliv",
+      "antall": 1
+     },
+     {
+      "tittel": "Foreløpig interessemelding for søknad om spillemidler til kulturbygg og -arenaer",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding av anlegg det skal søkast spelemidlar til",
+      "antall": 1
+     },
+     {
+      "tittel": "Langsiktige behov - kulturanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Spillemidler til anlegg for idrett og fysisk aktivitet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om idrettsfunksjonell førehandsgodkjenning av byggeplanar for idrettsanlegg (KF-595)",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding av nytt anlegg for spillemiddelfinansiering",
+      "antall": 1
+     },
+     {
+      "tittel": "Spelemidlar (anleggsregisteret.no)",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding og sjekkliste av idrettsanlegg",
+      "antall": 1
+     },
+     {
+      "tittel": "Innspel til anleggstiltak for plan for idrett og friluftsliv 2024 - 2027",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-ledsagerbevis",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Ledsagerbevis",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 217,
+    "titler": [
+     {
+      "tittel": "Ledsagerbevis - søknad",
+      "antall": 52
+     },
+     {
+      "tittel": "Søknad om ledsagerbevis",
+      "antall": 46
+     },
+     {
+      "tittel": "Ledsagerbevis",
+      "antall": 31
+     },
+     {
+      "tittel": "Søknad om følgjekort",
+      "antall": 8
+     },
+     {
+      "tittel": "Følgjekort",
+      "antall": 6
+     },
+     {
+      "tittel": "Ledsagerbevis for personer med nedsatt funksjonsevne (KF-110)",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om følgekort",
+      "antall": 4
+     },
+     {
+      "tittel": "Følgjekort - søknad",
+      "antall": 4
+     },
+     {
+      "tittel": "Ledsagerbevis - søknadsskjema",
+      "antall": 3
+     },
+     {
+      "tittel": "Ledsagerbevis for funksjonshemmede (KF-110)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søk om endring til digitalt ledsagerbevis",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknadsskjema ledsagerbevis",
+      "antall": 2
+     },
+     {
+      "tittel": "Ledsagerbevis - søknadsskjema digitalt",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om følgjekort/ledsagerbevis",
+      "antall": 2
+     },
+     {
+      "tittel": "Følgjekort/ledsagerbevis - Søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Dokumentasjon på diagnose og behov for ledsagerbevis",
+      "antall": 1
+     },
+     {
+      "tittel": "Ledsagerbevis - legeerklæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Trykk her for å gå til elektronisk søknadsskjema for følgjekort.",
+      "antall": 1
+     },
+     {
+      "tittel": "Ledsagerbevis - Søknadskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Følgjekort - Søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Digitalt følgjekort",
+      "antall": 1
+     },
+     {
+      "tittel": "Sakkunnig vurdering av søkaren sitt behov for følgekort",
+      "antall": 1
+     },
+     {
+      "tittel": "Ledsagerbevis, søknad om",
+      "antall": 1
+     },
+     {
+      "tittel": "Ledsagerbevis (PDF)",
+      "antall": 1
+     },
+     {
+      "tittel": "Ledsagerbevis-søknad",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-leie-lokaler",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Leie av kommunale lokaler og anlegg",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 174,
+    "titler": [
+     {
+      "tittel": "Lokaler og anlegg - søknad om leie, til arrangement",
+      "antall": 20
+     },
+     {
+      "tittel": "Lokaler og anlegg - søknad om sesongleie",
+      "antall": 15
+     },
+     {
+      "tittel": "Kommunale lokaler og anlegg - leie (KF-137)",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om treningstider",
+      "antall": 2
+     },
+     {
+      "tittel": "Kulturarrangement - søknad om leie av utstyr",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om arrangement",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknadsskjema for leie av basseng på Berge gård senter",
+      "antall": 2
+     },
+     {
+      "tittel": "Lokale og anlegg - søknad om sesongleige",
+      "antall": 2
+     },
+     {
+      "tittel": "Lokale og anlegg - søknad om leige til arrangement",
+      "antall": 1
+     },
+     {
+      "tittel": "Lån/leie av uteområder i Bærum",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av kommunale lokaler - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om treningstid i idrettshaller",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om leie av Beiarn barne- og ungdomsskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bruk av basseng",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunale lokaler og anlegg - leie",
+      "antall": 1
+     },
+     {
+      "tittel": "Idrettshaller - leietid",
+      "antall": 1
+     },
+     {
+      "tittel": "Lån/leie av kommunal grunn – søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Leige av plass i Plogenparken",
+      "antall": 1
+     },
+     {
+      "tittel": "Avtale om leie av Festsalen",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av kommunal grunn",
+      "antall": 1
+     },
+     {
+      "tittel": "Feste, grunnleie og bruksrett",
+      "antall": 1
+     },
+     {
+      "tittel": "Avtale om leie av Festsalen - Husan",
+      "antall": 1
+     },
+     {
+      "tittel": "Flygel - leie av flygelet i Festsalen på Husan",
+      "antall": 1
+     },
+     {
+      "tittel": "Avvikling av arrangement - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av Nobile kultursal",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-pamelding",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Påmelding til kurs og arrangementer",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 81,
+    "titler": [
+     {
+      "tittel": "Påmelding til kurs",
+      "antall": 2
+     },
+     {
+      "tittel": "Bli aktivitetsvenn",
+      "antall": 2
+     },
+     {
+      "tittel": "Påmelding Brannkurs JORS",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til julegrøt JORS",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding felles foreldremøte 06.mai",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til sommarcamp",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til blåtur",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering til yrkesrettet kurs - Elverum læringssenter",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til ut på middag juni 2022",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til Kølleseminaret 9. mai",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til Basecamp 2024",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til Jondal leirskule",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til borgertog 17. mai",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om deltaking på fritidsaktivitet",
+      "antall": 1
+     },
+     {
+      "tittel": "Aktivitetsdagar 8.-10. klasse, 04. juli - 08. juli",
+      "antall": 1
+     },
+     {
+      "tittel": "Sommarskule i Giske 2021",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmeldingsskjema for ambassadører til Sommerles 2026",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til Girl Tech Fest 2025",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til korpskonserter",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om plass på svømmekurs",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding - Ansvarleg vertskap 2021",
+      "antall": 1
+     },
+     {
+      "tittel": "Foreldrerettleiingskurs",
+      "antall": 1
+     },
+     {
+      "tittel": "Kurs i Tryggleikssirkelen (COS-P)",
+      "antall": 1
+     },
+     {
+      "tittel": "Skilsmissegrupper - påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Babymassasje - påmelding",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-felling-traer",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Felling av trær på kommunal grunn",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 81,
+    "titler": [
+     {
+      "tittel": "Felling av trær/rydding av kratt på kommunal grunn - søknad",
+      "antall": 23
+     },
+     {
+      "tittel": "Søknad om felling av tre/rydding av kratt på kommunal eigedom",
+      "antall": 4
+     },
+     {
+      "tittel": "Felle trær og/eller rydde kratt på kommunal grunn",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om felling/beskjæring av trær eller rydding av kratt på kommunal grunn",
+      "antall": 3
+     },
+     {
+      "tittel": "Felling av trær/rydding av kratt på kommunal grunn",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om trefelling eller vegetasjonsrydding",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om hogst - felling av trær",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om hogst og rydding på kommunal grunn",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om felling av trær/rydding av kratt på kommunal grunn",
+      "antall": 2
+     },
+     {
+      "tittel": "Felling av tre på kommunal grunn (skogrydding)",
+      "antall": 1
+     },
+     {
+      "tittel": "Felle trær og/eller rydde kratt på kommunal grunn (papirskjema)",
+      "antall": 1
+     },
+     {
+      "tittel": "Trefelling/rydding (KF-817) Lenke til et annet nettsted, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om hogst / rydding på kommunal eiendom",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om felling av trær i Øvrebyen",
+      "antall": 1
+     },
+     {
+      "tittel": "Felling av tre/rydding av kratt på kommunal grunn - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Trefelling på kommunal eiendom",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om hogst - felling av trær på kommunal grunn",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om felling av trær eller rydde kratt på kommunal grunn",
+      "antall": 1
+     },
+     {
+      "tittel": "Felling av trær/rydding av kratt på kommunal grunn - Søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om trefelling/rydding på kommunal eigedom",
+      "antall": 1
+     },
+     {
+      "tittel": "Hogst eller rydding på kommunalt friområde",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om trefelling",
+      "antall": 1
+     },
+     {
+      "tittel": "Trefelling/rydding på kommunal grunn",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om trefelling på kommunal grunn",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om trefelling og rydding på kommunal eiendom",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-torg",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Salgsplass og torgplass",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 60,
+    "titler": [
+     {
+      "tittel": "Torg-/salgsplass - søknad",
+      "antall": 15
+     },
+     {
+      "tittel": "Søknad om torgplass",
+      "antall": 6
+     },
+     {
+      "tittel": "Plass på torg og offentlige frimoråder",
+      "antall": 2
+     },
+     {
+      "tittel": "Leige av torgplass",
+      "antall": 2
+     },
+     {
+      "tittel": "Torg/salgplass - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Uteservering - søknad om tillatelse",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om torg-/salgsplass (KF-243) Lenke til et annet nettsted, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om uteservering på kommunal grunn",
+      "antall": 1
+     },
+     {
+      "tittel": "Salgsplass til 17. mai på Domkirkeplassen - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av kommunalt areal",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av kommunal grunn til uteservering",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av plass på torget, gågata eller glasshuset",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om leie av torgplass i Vågan kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bruk av kommunalt område",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av hele torget og/eller gågate",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bruk av kommunale utearealer - til arrangement, torgplass eller matvogn",
+      "antall": 1
+     },
+     {
+      "tittel": "Utlån av kommunal gategrunn/parkanlegg/friluftsområde (KF-590)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om å leie offentlig areal - gategrunn (skjema.kf.no)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om leige av torgplass i Vik kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bruk av plass på Bø torg og/eller Evjudalen friluftspark",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av torgplass, salgsplass og standplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av torg eller uterom til arrangementer",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie av gategrunn til salg",
+      "antall": 1
+     },
+     {
+      "tittel": "Leige av torg og anna areal - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Leige av torg og anna areal - Søknad",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-frivillighet",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Frivilligsentral og frivillighetsregister",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 33,
+    "titler": [
+     {
+      "tittel": "Foreningsregister - registrering/endring",
+      "antall": 7
+     },
+     {
+      "tittel": "Frivilligsentral - registrering som frivillig",
+      "antall": 5
+     },
+     {
+      "tittel": "Foreiningsregister - registrering/endring",
+      "antall": 4
+     },
+     {
+      "tittel": "Registrering som frivillig",
+      "antall": 3
+     },
+     {
+      "tittel": "Adgangskort - kultur og frivillighet",
+      "antall": 2
+     },
+     {
+      "tittel": "Bli frivillig",
+      "antall": 2
+     },
+     {
+      "tittel": "Registrering som frivillig - Jevnaker frivilligsentral",
+      "antall": 1
+     },
+     {
+      "tittel": "Bosetting av flyktninger - Registrering av frivillige",
+      "antall": 1
+     },
+     {
+      "tittel": "Bli frivillig - Årdalstangen frivilligsentral",
+      "antall": 1
+     },
+     {
+      "tittel": "Registreringsskjema for frivillige",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering av frivillige i forbindelse med snøvær januar 2024",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering som frivillig flyktninghjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Frivilligbørs - påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering som frivillig tolk",
+      "antall": 1
+     },
+     {
+      "tittel": "Beredskap: Registrering av frivillige",
+      "antall": 1
+     },
+     {
+      "tittel": "Tausheitsløfte for frivillige i Kinn kommune",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-tt-kort",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "TT-kort (tilrettelagt transport)",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 51,
+    "titler": [
+     {
+      "tittel": "Transporttjeneste for funksjonshemmede (TT-kort) - søknad",
+      "antall": 7
+     },
+     {
+      "tittel": "Søknad om TT-kort",
+      "antall": 5
+     },
+     {
+      "tittel": "Transporttjeneste for funksjonshemmede (TT-ordning)(KF-111)",
+      "antall": 3
+     },
+     {
+      "tittel": "TT-kort",
+      "antall": 2
+     },
+     {
+      "tittel": "TT-kort (søknad via Vestland fylkeskommune)",
+      "antall": 2
+     },
+     {
+      "tittel": "Transporttjeneste for personer med funksjonsnedsettelse i Nordland",
+      "antall": 1
+     },
+     {
+      "tittel": "Transporttjeneste for personer med funksjonsnedsettelse i Nordland - Legeerklæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om transporttjeneste for forflytningshemmede",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om å bli TT-bruker",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelagt transport - søknad om TT-kort",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelagt transport (TT - Kort)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelagt transport (TT-kort)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelagt transport - søknad og legeerklæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilrettelagt transport (TT-kort)",
+      "antall": 1
+     },
+     {
+      "tittel": "Legeerklæring til søknad om tilrettelagt transport (TT-kort)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om TT-kort og legeerklæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Legeerklæring for søknad om TT-kort (PDF, 227 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om TT-kort (PDF, 50 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "TT- kort (tillrettelagt transport) - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om TT-kort (tilrettelagt transport)",
+      "antall": 1
+     },
+     {
+      "tittel": "TT-kort skjema legeerklæring",
+      "antall": 1
+     },
+     {
+      "tittel": "TT-kort veiledning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema og legeerklæring for TT-kort.",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelagt transport (TT) - søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Transporttjeneste for funksjonshemmede",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-utleie-bosetting",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Utleie av private boliger til bosetting",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 47,
+    "titler": [
+     {
+      "tittel": "Melde inn potensiell bustad for busetting av flyktningar",
+      "antall": 4
+     },
+     {
+      "tittel": "Utleie av bolig til flyktninger",
+      "antall": 2
+     },
+     {
+      "tittel": "Utleiebolig for flyktninger",
+      "antall": 2
+     },
+     {
+      "tittel": "Bolig til flyktninger",
+      "antall": 2
+     },
+     {
+      "tittel": "Utleie av boliger til flyktninger",
+      "antall": 2
+     },
+     {
+      "tittel": "Ledig bolig til flyktninger i Jevnaker",
+      "antall": 2
+     },
+     {
+      "tittel": "Bolig til ukrainske flyktninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering av husrom og ev. annen bistand til flyktninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering av husrom til flyktninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Bustad til utleige",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding av bolig til utleie Lenke til et annet nettsted, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering av mulige utleieboliger",
+      "antall": 1
+     },
+     {
+      "tittel": "Leie ut bolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Meld inn potensiell bustad for busetting av flyktningar",
+      "antall": 1
+     },
+     {
+      "tittel": "Utleigebustadar med tilvisningsavtale",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering av utleiebolig",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilgjengelig bolig til flyktninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding av ledige husvære, som kan nyttast til å busetje flyktningar frå Ukraina",
+      "antall": 1
+     },
+     {
+      "tittel": "Innmelding av boligtilbud til flyktninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Utleie av bolig til flykninger",
+      "antall": 1
+     },
+     {
+      "tittel": "Utleige av bustad til flykningar",
+      "antall": 1
+     },
+     {
+      "tittel": "Utleige av bustad til Sogndal kommune (4640)",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering av ledige private husvære",
+      "antall": 1
+     },
+     {
+      "tittel": "Registrering av bolig til flyktninger (KF-804-3218)",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om bolig til leie",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-familiens-hus",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Familiens hus og lavterskeltilbud til familier",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 33,
+    "titler": [
+     {
+      "tittel": "Henvendelse til familieteam",
+      "antall": 3
+     },
+     {
+      "tittel": "Kontaktskjema - familieteam",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema til familie- og ungdomsstøtte",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontakt med familiesenteret",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til foreldreveiledningkurs- cos",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse familieteamet",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmeldingsskjema til foreldregruppekurs - Familieteamet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om familiestøtte",
+      "antall": 1
+     },
+     {
+      "tittel": "Foreldreveiledning  - ICDP, påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til TIK foreldreveiledningsgruppe (3-12 år)",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til TIT foreldreveiledningsgruppe (13-18 år)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelsesskjema til Familiesenteret og ungdomsteamet",
+      "antall": 1
+     },
+     {
+      "tittel": "Forespørsel til Familieteam - 1til 18 år",
+      "antall": 1
+     },
+     {
+      "tittel": "Foreldreveiledning i gruppe",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til Barne- og familiesenteret",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema til Familie- og ungdomsstøtte.",
+      "antall": 1
+     },
+     {
+      "tittel": "Familiesenteret - Henvendelse (5059)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til familiesenteret",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til TINT foreldreveiledningsgruppe (7.trinn-10.trinn)",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema Familieteam",
+      "antall": 1
+     },
+     {
+      "tittel": "Kontaktskjema til FASE - Familieteamet i Senja kommune barn - Ungdom",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til FASE - Familieteamet i Senja kommune - Foresatte",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse til FASE- Familieteamet i Senja kommune - Offentlige instanser",
+      "antall": 1
+     },
+     {
+      "tittel": "Foreldreveiledning (ICDP) - Uforpliktende påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding - Foreldreveiledningskurs COS",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-fiske",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Fiskekort",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 7,
+    "titler": [
+     {
+      "tittel": "Søknad om garnfiske i garnbegrensningsområder i Kautokeino kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Dispensasjon til garnfiske under isen (juoŋastit)",
+      "antall": 1
+     },
+     {
+      "tittel": "Fangstoppgave - fiske i garnutvisningsvann",
+      "antall": 1
+     },
+     {
+      "tittel": "Fangstrapport garnfiske",
+      "antall": 1
+     },
+     {
+      "tittel": "Fiske: fangstrapport, fiskekort, fiskeavgift",
+      "antall": 1
+     },
+     {
+      "tittel": "Fiske - fangstrapport døgndobber",
+      "antall": 1
+     },
+     {
+      "tittel": "Fiske - fangstrapport årsdobber",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "tl-tomt",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "tilleggstype",
+   "tittel": "Tildeling av kommunal tomt",
+   "pliktart": "tillegg",
+   "type": null,
+   "rolle": null,
+   "teller": null,
+   "formal": null,
+   "resultat": null,
+   "malgruppe": null,
+   "hjemmel_tekst": null,
+   "hjemler": [],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 23,
+    "titler": [
+     {
+      "tittel": "Søknad om tildeling av tomt",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om boligtomt",
+      "antall": 2
+     },
+     {
+      "tittel": "Kommunal bustadtomt (VT-5)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad/reservasjon om næringstomt/bustadstomt",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om bustadtomt",
+      "antall": 2
+     },
+     {
+      "tittel": "Boligtomter kommunale - Søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Bustadtomt - Søknadsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tildeling av kommunal bustadtomt i Bykle kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Salg av boligtomter til unge barnefamilier",
+      "antall": 1
+     },
+     {
+      "tittel": "Tomt i kommunale bustadfelt - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Kommunal bustadtomt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad/ reservasjon om næringstomt/ bustadtomt",
+      "antall": 1
+     },
+     {
+      "tittel": "Tomt i bustadfelt - kjøp av kommunal tomt",
+      "antall": 1
+     },
+     {
+      "tittel": "Kjøp av bustadtomt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tildeling av bustadtomt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tildeling av boligtomt - Vadsø kommune",
+      "antall": 1
+     },
+     {
+      "tittel": "Kjøp av kommunal boligtomt",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-inntak",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Vidaregåande opplæring: rett og inntak",
+   "pliktart": "plikt",
+   "type": "tjenesteyting",
+   "rolle": "tjenesteyting",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Sikre at ungdom som har fullført grunnskolen, får vidaregåande opplæring som fører fram til studie- eller yrkeskompetanse, og at skoleplassane blir fordelte etter faste reglar.",
+   "resultat": "Vedtak om inntak til utdanningsprogram, programområde og skole (inkl. individuell behandling, fortrinnsrett, gjesteelev, restplass, omval og meir opplæring).",
+   "malgruppe": [
+    "søkjarar med rett til vidaregåande opplæring (oppll. § 5-1)"
+   ],
+   "hjemmel_tekst": "oppll. § 5-1, § 5-5, § 28-2 første ledd; opplæringsforskrifta §§ 4-1 til 4-28",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-1",
+     "tekst": "Rett til vidaregåande opplæring: Dei som har fullført grunnskolen eller tilsvarande opplæring, har rett til vidaregåande opplæring etter dette kapittelet. Det gjeld også dei som har fullført vidaregåande opplæring i eit anna land, men ikkje får godkjent opplæringa som studiekompetanse eller yrkeskompetanse i Noreg. Retten gjeld berre for dei som truleg skal vere i Noreg i meir enn tre månader i samanheng. Retten til vidaregåande opplæring etter dette kapittelet varer fram til ein har oppnådd studiekompetanse eller yrkeskompetanse, men ikkje lenger enn ut det skoleåret som tar til det året ein fyller 24 år. Dei som då ikkje har oppnådd studiekompetanse eller yrkeskompetanse, har rett til vidaregåande opplæring for vaksne etter § 18-3. Dei som har rett til vidaregåande opplæring etter første ledd, kan velje vidaregåande opplæring for vaksne etter § 18-3 frå det skoleåret som tar til det året dei fyller 19 år. Dei som har "
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§5-5",
+     "tekst": "Rett til omval: Elevar og dei som har læretid i bedrift har rett til så mange omval dei ønskjer, innan søknadsfristen for inntak det kalenderåret dei fyller 19 år. Dei som ikkje har nytta retten til omval før denne fristen, har rett til eitt omval seinare."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-2",
+     "tekst": "Fylkeskommunen sitt juridiske og økonomiske ansvar: Fylkeskommunen skal oppfylle retten til vidaregåande opplæring for dei som bur i fylket. Fylkeskommunen har ansvaret for at reglane i lova som legg plikter på fylkeskommunen, skolen og tilsette i skolen, blir oppfylte. Fylkeskommunen skal oppfylle retten til grunnskoleopplæring, førebuande opplæring for vaksne og vidaregåande opplæring etter reglane i §§ 28-3 til 28-5. Fylkeskommunar som har ledig kapasitet, skal gi tilbod om vidaregåande opplæring til søkjarar frå andre fylke dersom dei har rett til opplæring etter § 5-1. Heimfylket skal refundere utgiftene til vertsfylket for dei som får skoleplass i eit anna fylke enn det dei bur i. Departementet kan gi forskrift om eller fastsetje i enkeltvedtak kven som skal reknast som busette i fylket. Departementet kan gi forskrift om refusjon av utgiftene til vertsfylket for dei som får skoleplass i eit anna fylke enn det dei bur i. Departemente"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§4-2",
+     "tekst": "Inntak til utdanningsprogram og programområde: Søkjarar skal takast inn til eit fullstendig utdanningsprogram på vidaregåande trinn 1 eller eit fullstendig programområde på vidaregåande trinn 2 eller vidaregåande trinn 3. Dette gjeld også søkjarar som gjer omval, som forserer fag, eller som planlegg å bruke lengre enn normert tid på trinnet, jf. § 5-1 tredje ledd. Dei som gjer omval og dei som forserer fag, har rett til opplæring også i dei faga som allereie er bestått. Ein elev kan søkje fylkeskommunen om å ikkje delta i opplæringa i eit eller fleire fag for å ta eksamen som privatist. Fylkeskommunen kan innvilge søknaden om det ligg føre tungtvegande grunnar."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§4-5",
+     "tekst": "Lokal forskrift om inntak: Fylkeskommunen skal fastsetje ei lokal forskrift om inntak som skal innehalde reglar om korleis inntaket skal gjennomførast, mellom anna reglar om kva for inntaksområde som gjeld korleis fylkeskommunen skal behandle søknader som kjem inn etter søknadsfristane særskilde inntakskrav for einskilde utdanningsprogram i tråd med § 4-6 korleis inntak til opplæring i fylkeskommunale vidaregåande skolar, som er statleg finansierte og godkjende av departementet (landslinjer) skal gjennomførast korleis inntak til dei statlege vidaregåande skolane skal gjennomførast. Den lokale forskrifta kan innehalde utfyllande reglar om inntak av søkjarar som har rett til vidaregåande opplæring etter opplæringslova § 5-1, og som ikkje bur i fylket."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§4-14",
+     "tekst": "Rekkjefølgja ved inntak til vidaregåande trinn 1 til trinn 3: Fylkeskommunen skal ta inn søkjarar med rett til vidaregåande opplæring som er folkeregistrerte i fylkeskommunen, også dei som er nemnde i § 4-8 andre ledd, i denne rekkjefølgja: dei som har fortrinnsrett etter § 4-21 til § 4-23 og § 4-27 til § 4-28 dei som konkurrerer på poeng etter § 4-19 og § 4-25, og dei som skal behandlast individuelt etter § 4-20 og § 4-26. Søkjarar til eit fullstendig utdanningsprogram eller programområde skal takast inn før andre søkjarar. Dersom det er ledig kapasitet, skal fylkeskommunen deretter ta inn søkjarar frå andre fylke som har rett til opplæring etter opplæringslova § 5-1. Fylkeskommunen skal først ta inn dei som kan dokumentere at det er særlege pedagogiske eller sosiale grunnar til at dei bør gå på skole i eit anna fylke, og dei som har rett til opplæring i eller på samisk og må gå på skole i eit anna fylke for å få denne opplæringa. Fylkeskommunen s"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§4-20",
+     "tekst": "Individuell behandling ved fordeling av plassar til vidaregåande trinn 1: Ved fordeling av plassar til vidaregåande trinn 1 skal desse søkjarane behandlast individuelt: søkjarar som manglar vurdering med karakter i meir enn halvparten av faga på vitnemålet frå grunnskolen søkjarar som har gått på ein godkjend tiårig grunnskole og har fått vitnemål utan bokstav- eller talkarakterar andre søkjarar som ikkje har eit samanliknbart karaktergrunnlag søkjarar som etter ei realkompetansevurdering har fått godkjent meir enn halvparten av faga som krevst for vitnemål etter § 15-26. Ved inntak av søkjarar som fell inn under bokstav b, skal fylkeskommunen rangere søkjarane på grunnlag av fråsegner frå grunnskolane dei kjem frå. Fylkeskommunen kan også behandle søkjarar individuelt dersom det ligg føre tungtvegande grunnar og søkjaren har eit særleg behov for det."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 41,
+    "titler": [
+     {
+      "tittel": "Melding om mer opplæring for elever",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema til mer opplæring i bedrift - for lærlinger som nettopp har avsluttet læretid",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad til yrkessjåførlinje 1/2 årig kurs - Sam Eyde videregående skole",
+      "antall": 1
+     },
+     {
+      "tittel": "Påmelding til mer opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Melde behov for mer opplæring i skole, fagopplæring eller voksenopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuell behandling (PDF)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om mer opplæring etter ikke bestått fag-/ svenneprøve eller nødvendig vg3-eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Valg av et annet fremmedspråk enn det skolen tilbyr opplæring i",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om mer opplæring i enkeltfag",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om meir opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Vedleggsskjema for søkarar til studiespes. m/toppidrett v/Molde vgs",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om reservert skoleplass - for elev som må avbryte opplæringa",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skoleplass på Romsdal vgs avdeling Fannefjord",
+      "antall": 1
+     },
+     {
+      "tittel": "Vedleggsskjema bedriftsmodellen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om reservert skoleplass for utvekslingselevar",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilleggspoeng for søkarar til idrettsfag",
+      "antall": 1
+     },
+     {
+      "tittel": "Vedlegg til søknad om fortrinn eller individuell behandling i inntak til vidaregåande opplæring 2026/2027",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bytte av fag, gruppe, klasse, programområde eller utdanningsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om å slutte i fag",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om mer opplæring for lærlinger",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om avgangselev med fortrinnsrett til en skole som er særskilt tilrettelagt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om restplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for sakkyndig vurdering av fortrinnsrett til et særlig utdanningsprogram",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skoleplass ved Mellomåsen skole og voksenopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Endring av søknad i VIGO",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "fk:vgo-bortvising-skolebyte",
+   "gruppe": "fylkeskommune",
+   "fasitfil": "fylkeskommune-mastere.json",
+   "art": "master",
+   "tittel": "Bortvising og pålagt skolebyte i vidaregåande skole",
+   "pliktart": "kompetanse",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": "innbyggere_virksomheter",
+   "formal": "Verne tryggleik og læring for medelevar ved alvorlege brot.",
+   "resultat": "Enkeltvedtak om bortvising for resten av skoleåret eller om skolebyte.",
+   "malgruppe": [
+    "elevar i vidaregåande skole",
+    "vaksne deltakarar i vidaregåande opplæring"
+   ],
+   "hjemmel_tekst": "oppll. § 13-1 (bortvising, med heimel i skolereglar gitt i forskrift etter § 10-7), § 13-2 (pålagt skolebyte); § 20-4 jf. § 20-3 (bortvising av vaksne deltakarar)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§13-1",
+     "tekst": "Bortvising: Kommunen og fylkeskommunen kan fastsetje i forskrift om skolereglar etter § 10-7 at elevane kan visast bort frå opplæringa etter fleire eller grove brot på skolereglane, med dei avgrensingane som følgjer av denne paragrafen. Ein elev kan ikkje visast bort dersom mindre inngripande tiltak er tilstrekkelege. Elevar på 1. til 7. trinn kan visast bort for enkelttimar eller resten av dagen, og elevar på 8. til 10. trinn kan visast bort for opp til tre dagar. Foreldra skal få melding før ein elev på 1. til 7. trinn blir vist bort for resten av dagen. Elevar i den vidaregåande opplæringa kan visast bort for opp til fem dagar. Det kan også fastsetjast at elevar i den vidaregåande opplæringa kan visast bort for resten av skoleåret dersom regelbrota er særleg alvorlege. Det er rektor sjølv som vedtar bortvising frå opplæringa. Om ikkje kommunen eller fylkeskommunen fastset noko anna, kan rektor gi"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§13-2",
+     "tekst": "Pålagt skolebyte: Kommunen og fylkeskommunen kan gjere vedtak om at ein elev skal flyttast til ein annan skole dersom oppførselen til eleven går alvorleg ut over tryggleiken eller læringa til ein eller fleire medelevar. Ein elev skal ikkje flyttast dersom mindre inngripande tiltak vil kunne avhjelpe situasjonen. Ein elev skal ikkje flyttast dersom det fører til at eleven må flytte ut av heimen, eller gjer at dagleg skyss blir uforsvarleg. Ein elev i den vidaregåande skolen skal heller ikkje flyttast dersom det fører til at eleven må byte utdanningsprogram eller programområde. Kommunen og fylkeskommunen kan ikkje delegere myndigheita til å gjere vedtak om skolebyte til den enkelte skolen."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§10-7",
+     "tekst": "Skolereglar: Kommunen og fylkeskommunen gir forskrift om organisering av skoledemokratiet og om rettar og plikter for elevane, mellom anna om orden og oppførsel (skolereglar). Kommunen og fylkeskommunen kan i slike skolereglar angi kva tiltak som kan brukast når elevar bryt skolereglane, og korleis slike saker skal behandlast."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§20-4",
+     "tekst": "Bortvising av vaksne deltakarar: Kommunen og fylkeskommunen kan fastsetje i forskrift etter § 20-3 at deltakarar i opplæringa for vaksne kan visast bort frå opplæringa etter fleire eller grove brot på reglane i forskrifta, med dei avgrensingane som følgjer av denne paragrafen. Ein deltakar kan ikkje visast bort dersom mindre inngripande tiltak er tilstrekkelege. Deltakarar kan visast bort frå resten av kurset eller modulen dei er tatt inn på, dersom regelbrota er særleg alvorlege. Kommunen eller fylkeskommunen kan ikkje delegere myndigheita til å gjere vedtak om at ein deltakar skal visast bort frå resten av kurset eller modulen til eit organ ved opplæringsstaden."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  }
+ ]
+}

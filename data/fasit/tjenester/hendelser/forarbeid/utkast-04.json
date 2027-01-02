@@ -1,0 +1,1620 @@
+{
+ "batch": 4,
+ "laget_av": "ki-modellerer",
+ "mastere": [
+  {
+   "id": "brann-fyrverkeri-avfyring",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til å avfyre fyrverkeri",
+     "beskrivelse": "Den som vil sette opp og avfyre fyrverkeri klasse II–IV i tettbebyggelse eller nær brannfarlige omgivelser, søker leder av brannvesenet, som avgjør om tillatelse gis.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2002-06-26-922",
+       "eid": "§2-10/ledd-5"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avfyring krever tillatelse fra leder av brannvesenet etter § 2-10 femte ledd; mange skjema heter «melding», men rettslig er det en søknad om tillatelse."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tillatelse til avfyring av fyrverkeri",
+     "beskrivelse": "Søkeren kan klage på brannvesenets vedtak. Klagen behandles av kommunens klageinstans etter forvaltningsloven § 28 andre ledd.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2002-06-26-922",
+       "eid": "§17-4/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om håndtering av eksplosjonsfarlig stoff § 17-4 andre ledd; forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriftens egen klageregel (§ 17-4 andre ledd) viser til fvl. § 28 andre ledd for kommunale vedtak som ikke er truffet av kommunestyret."
+    }
+   ]
+  },
+  {
+   "id": "brann-arrangement",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde-arrangement",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra om stort arrangement",
+     "beskrivelse": "Den ansvarlige for et stort arrangement i et byggverk eller på et område som normalt ikke brukes til slike arrangementer, sender melding til brannvesenet i god tid før arrangementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2002-06-14-20",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "brann- og eksplosjonsvernloven § 7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7 første ledd pålegger meldeplikt; over 30 skjema «Store arrangement – melding til brannvesenet» realiserer den."
+    },
+    {
+     "nokkel": "melde-overnatting",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra om overnatting i lokaler",
+     "beskrivelse": "Den som arrangerer overnatting i bygg som ikke er beregnet for det (skoler, barnehager, kommunale bygg), melder fra til brannvesenet før overnattingen.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis (eventuell lokal forskrift etter brann- og eksplosjonsvernloven § 7 tredje ledd)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Over 40 skjema om melding om overnatting hos mange brannvesen viser tydelig praksis; meldeplikten følger ikke direkte av loven, men kan være fastsatt i lokal forskrift."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på krav om brannsikringstiltak",
+     "beskrivelse": "Arrangøren kan klage på kommunens vedtak om brannsikringstiltak og begrensninger etter meldingen. Klagen behandles av kommunens klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2002-06-14-20",
+       "eid": "§41/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "brann- og eksplosjonsvernloven § 41 andre ledd; forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Krav etter § 7 andre ledd er enkeltvedtak, og § 41 andre ledd viser til fvl. § 28 andre ledd for kommunale vedtak."
+    }
+   ]
+  },
+  {
+   "id": "lb-driveplikt",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fritak fra driveplikt",
+     "beskrivelse": "Eieren av jordbruksareal søker kommunen om fritak fra driveplikten, helt eller for en tid. Kommunen avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "lov-1995-05-12-23",
+       "eid": "§8a/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "jordlova § 8a første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 8a første ledd gir fritak «etter søknad»; mange skjema «Driveplikt – søknad om fritak» realiserer den."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fritak fra driveplikt",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1995-05-12-23",
+       "eid": "§4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "jordlova § 4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage til statsforvalteren med jordlova § 4 første ledd som hjemmel."
+    }
+   ]
+  },
+  {
+   "id": "lb-deling",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om samtykke til deling av landbrukseiendom",
+     "beskrivelse": "Eieren søker kommunen om samtykke til deling av eiendom som er nyttet eller kan nyttes til jord- eller skogbruk, eller til langvarig leie av del av eiendommen. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-1995-05-12-23",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "jordlova § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Deling må godkjennes etter § 12 første ledd; skjemaene «Søknad om deling etter jordlova» realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om deling",
+     "beskrivelse": "Søkeren eller andre med klagerett kan klage på kommunens delingsvedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1995-05-12-23",
+       "eid": "§4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "jordlova § 4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage til statsforvalteren med jordlova § 4 første ledd som hjemmel."
+    }
+   ]
+  },
+  {
+   "id": "lb-omdisponering",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om samtykke til omdisponering av dyrka jord",
+     "beskrivelse": "Tiltakshaveren søker kommunen om dispensasjon fra forbudet mot å bruke dyrka jord til andre formål enn jordbruksproduksjon. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-1995-05-12-23",
+       "eid": "§9/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "jordlova § 9 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Dispensasjonsadgangen i § 9 andre ledd er det søknaden gjelder; skjemaene om omdisponering realiserer den."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om omdisponering",
+     "beskrivelse": "Søkeren eller andre med klagerett kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1995-05-12-23",
+       "eid": "§4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "jordlova § 4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage til statsforvalteren med jordlova § 4 første ledd som hjemmel."
+    }
+   ]
+  },
+  {
+   "id": "lb-konsesjon",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om konsesjon ved erverv av eiendom",
+     "beskrivelse": "Erververen sender søknad om konsesjon til kommunen der eiendommen ligger, også når nær slekt eller odelsberettiget ikke skal oppfylle boplikten. Kommunen avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "lov-2003-11-28-98",
+       "eid": "§12/ledd-1"
+      },
+      {
+       "kilde": "lov-2003-11-28-98",
+       "eid": "§5/ledd-2"
+      },
+      {
+       "kilde": "lov-2003-11-28-98",
+       "eid": "§9/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "konsesjonsloven § 12 første ledd, § 5 andre ledd og § 9 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 12 første ledd regulerer søknaden; § 5 andre ledd og § 9 fjerde ledd gjelder søknader fra nær slekt som ikke vil bo (skjemaet «Fritak fra bo- og driveplikt»)."
+    },
+    {
+     "nokkel": "melde-egenerklaering",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Sende egenerklæring om konsesjonsfrihet",
+     "beskrivelse": "Erverver av konsesjonsfri eiendom dokumenterer konsesjonsfriheten med egenerklæring på fastsatt skjema. Kommunen registrerer opplysningene i matrikkelen.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2003-12-08-1434",
+       "eid": "§2/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2003-12-08-1434",
+       "eid": "§4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om konsesjonsfrihet mv. § 2 første ledd og § 4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger egenerklæring uten at det bes om vedtak; mange skjema «Egenerklæring om konsesjonsfrihet» realiserer plikten."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om konsesjon",
+     "beskrivelse": "Søkeren kan klage på kommunens konsesjonsvedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2003-11-28-98",
+       "eid": "§2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "konsesjonsloven § 2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Konsesjonsloven har egen klageregel: statsforvalteren er klageinstans for kommunens vedtak (§ 2 første ledd)."
+    }
+   ]
+  },
+  {
+   "id": "lb-nydyrking",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om godkjenning av plan for nydyrking",
+     "beskrivelse": "Den som vil nydyrke, utarbeider en plan og søker kommunen om godkjenning. Kommunen godkjenner, eventuelt med vilkår.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-1997-05-02-423",
+       "eid": "§4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om nydyrking § 4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Nydyrking kan bare skje etter plan godkjent av kommunen (§ 4 første ledd); skjemaene heter «Søknad om godkjenning av plan for nydyrking»."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om nydyrking",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-1997-05-02-423",
+       "eid": "§11/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om nydyrking § 11 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel (§ 11 første ledd), som brukes foran jordlova § 4."
+    }
+   ]
+  },
+  {
+   "id": "lb-landbruksveg",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til å bygge landbruksvei",
+     "beskrivelse": "Tiltakshaveren søker kommunen på fastsatt skjema om tillatelse til å bygge eller ombygge landbruksvei. Kommunen avgjør, eventuelt med vilkår.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2015-05-28-550",
+       "eid": "§2-1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2015-05-28-550",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2005-05-27-31",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om planlegging og godkjenning av landbruksveier § 2-1; skogbrukslova § 7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 2-1 fastsetter søknadsplikt og skjema; skjemaene «Søknad om bygging av landbruksveg» realiserer den."
+    },
+    {
+     "nokkel": "melde-ferdig",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde at landbruksveien er ferdig bygget",
+     "beskrivelse": "Når veitiltaket er ferdig, melder tiltakshaveren fra til kommunen, som gjennomfører ferdiggodkjenning.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2015-05-28-550",
+       "eid": "§3-4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om planlegging og godkjenning av landbruksveier § 3-4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 3-4 første ledd pålegger ferdigmelding."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om landbruksvei",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2015-05-28-550",
+       "eid": "§4-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om planlegging og godkjenning av landbruksveier § 4-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel (§ 4-1 første ledd)."
+    }
+   ]
+  },
+  {
+   "id": "lb-vernskog",
+   "gruppe": "kommune",
+   "merknad": "Selve meldeplikten står i statsforvalterens regionale vernskogforskrift, som ikke er i korpuset; hjemmelen er derfor lovens forskriftshjemmel.",
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde hogst i vernskog",
+     "beskrivelse": "Eieren av vernskog melder planlagt hogst til kommunen før hogsten, slik den regionale vernskogforskriften krever. Kommunen vurderer hogsten.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-05-27-31",
+       "eid": "§12/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "skogbrukslova § 12 andre ledd (meldeplikt i regional vernskogforskrift)",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 12 andre ledd hjemler meldeplikten, og over 20 skjema «Melding om hogst i vernskog» viser at den praktiseres."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på kommunens vedtak om hogst i vernskog",
+     "beskrivelse": "Eieren kan klage på kommunens vedtak etter meldingen (for eksempel nekting eller vilkår) til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-05-27-31",
+       "eid": "§21/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "skogbrukslova § 21 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage til statsforvalteren med skogbrukslova § 21 første ledd."
+    }
+   ]
+  },
+  {
+   "id": "lb-smil",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om SMIL-tilskudd",
+     "beskrivelse": "Foretaket søker kommunen på fastsatt skjema med plan for tiltaket. Kommunen avgjør søknaden etter sine prioriteringer.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-02-04-448",
+       "eid": "§6/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2004-02-04-448",
+       "eid": "§8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om spesielle miljøtiltak i jordbruket § 6 andre ledd og § 8 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 6 regulerer søknaden og § 8 legger vedtaket til kommunen."
+    },
+    {
+     "nokkel": "soke-utbetaling",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om utbetaling av innvilget SMIL-tilskudd",
+     "beskrivelse": "Tilskuddsmottakeren ber skriftlig om utbetaling når tiltaket er gjennomført og sluttregnskapet er godkjent.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-02-04-448",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om spesielle miljøtiltak i jordbruket § 7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Utbetaling skjer etter skriftlig anmodning (§ 7 første ledd)."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om SMIL-tilskudd",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-02-04-448",
+       "eid": "§8/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om spesielle miljøtiltak i jordbruket § 8 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel (§ 8 tredje ledd)."
+    }
+   ]
+  },
+  {
+   "id": "lb-drenering",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til drenering",
+     "beskrivelse": "Eieren eller leieren søker kommunen på fastsatt skjema med dreneringsplan. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2013-06-25-769",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2013-06-25-769",
+       "eid": "§5/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til drenering av jordbruksjord § 5 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 5 regulerer søknaden; skjemaene «Søknad om tilskudd til drenering» realiserer den."
+    },
+    {
+     "nokkel": "ettersende-dokumentasjon",
+     "type": "ettersende_dokumentasjon",
+     "utfort_av": "soker",
+     "tittel": "Dokumentere at dreneringen er gjennomført",
+     "beskrivelse": "Tilskuddsmottakeren dokumenterer at tiltaket er gjennomført før tilskuddet utbetales.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2013-06-25-769",
+       "eid": "§5/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til drenering av jordbruksjord § 5 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Utbetaling forutsetter dokumentasjon etter § 5 tredje ledd."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om dreneringstilskudd",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren; klagen sendes kommunen.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2013-06-25-769",
+       "eid": "§12/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til drenering av jordbruksjord § 12 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel (§ 12 andre ledd)."
+    }
+   ]
+  },
+  {
+   "id": "lb-nmsk",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om NMSK-tilskudd",
+     "beskrivelse": "Skogeieren søker kommunen om tilskudd til skogkultur, veibygging, miljøtiltak eller drift; for §§ 4–6 på fastsatt skjema. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-02-04-447",
+       "eid": "§9/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2004-02-04-447",
+       "eid": "§3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 9 andre ledd og § 3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9 regulerer søknaden og § 3 første ledd legger vedtaket til kommunen."
+    },
+    {
+     "nokkel": "soke-utbetaling",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om utbetaling av innvilget NMSK-tilskudd",
+     "beskrivelse": "Tilskuddsmottakeren ber skriftlig om utbetaling når tiltaket er gjennomført og sluttregnskapet godkjent.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-02-04-447",
+       "eid": "§10/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 10 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Utbetaling skjer etter skriftlig anmodning (§ 10 første ledd); skjema som «Søknad om utbetaling av innvilget tilskudd» viser det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om NMSK-tilskudd",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-02-04-447",
+       "eid": "§11/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til nærings- og miljøtiltak i skogbruket § 11 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel (§ 11 første ledd)."
+    }
+   ]
+  },
+  {
+   "id": "lb-skogfond",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-utbetaling",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Kreve utbetaling fra skogfond",
+     "beskrivelse": "Skogeieren sender dokumentert krav om utbetaling fra skogfondet til kommunen senest ett år etter utgangen av investeringsåret. Kommunen kontrollerer og utbetaler.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2006-07-03-881",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om skogfond o.a. § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 12 første ledd regulerer kravet; skjema som «Skogfondskonto – krav om utbetaling» realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skogfond",
+     "beskrivelse": "Skogeieren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2006-07-03-881",
+       "eid": "§18/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om skogfond o.a. § 18 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel (§ 18 første ledd, jf. skogbrukslova § 21)."
+    }
+   ]
+  },
+  {
+   "id": "lb-produksjonstilskudd",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om produksjonstilskudd og avløsertilskudd",
+     "beskrivelse": "Foretaket søker på fastsatt skjema innen 15. mars og 15. oktober. Kommunen fatter vedtak om tilskudd.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2014-12-19-1817",
+       "eid": "§8/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2014-12-19-1817",
+       "eid": "§8/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket § 8 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 8 regulerer søknad og frister."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om produksjonstilskudd",
+     "beskrivelse": "Foretaket kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2014-12-19-1817",
+       "eid": "§9/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om produksjonstilskudd og avløsertilskudd i jordbruket § 9 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel (§ 9 tredje ledd)."
+    }
+   ]
+  },
+  {
+   "id": "lb-avlosning",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til avløsning ved sykdom og fødsel",
+     "beskrivelse": "Foretaket eller gjenlevende søker på fastsatt skjema innen ett år etter perioden det søkes for. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2014-12-19-1821",
+       "eid": "§8/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2014-12-19-1821",
+       "eid": "§8/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. § 8 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 8 regulerer søknad og frist."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om avløsertilskudd",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2014-12-19-1821",
+       "eid": "§9/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskot til avløysing ved sjukdom og fødsel mv. § 9 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage til statsforvalteren med § 9 tredje ledd som hjemmel."
+    }
+   ]
+  },
+  {
+   "id": "vilt-fellingstillatelse",
+   "gruppe": "kommune",
+   "merknad": "Fellingstillatelse for elg og hjort tildeles årlig uten egen søknadsregel (hjorteviltforskriften § 18), så søknad er ikke tatt med.",
+   "hendelser": [
+    {
+     "nokkel": "rapportere-fellingsresultat",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere fellingsresultat",
+     "beskrivelse": "Valdansvarlig rapporterer årlig fellingsresultat til kommunen innen 14 dager etter endt jakt.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2016-01-08-12",
+       "eid": "§32/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om forvaltning av hjortevilt § 32 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 32 første ledd pålegger årlig rapportering; skjema som «Jaktrapport» realiserer den."
+    },
+    {
+     "nokkel": "rapportere-sett-vilt",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere sett elg og sett hjort",
+     "beskrivelse": "Jegerne eller jaktrettshaverne rapporterer opplysninger om bestanden (sett elg og sett hjort) når myndigheten pålegger det.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2016-01-08-12",
+       "eid": "§32/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om forvaltning av hjortevilt § 32 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 32 tredje ledd hjemler pålegg om bestandsrapportering; skjemaet «Sett hjort» viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fellingstillatelse",
+     "beskrivelse": "Valdet eller jaktrettshaveren kan klage på kommunens vedtak om fellingstillatelse til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2016-01-08-12",
+       "eid": "§36/ledd-2"
+      },
+      {
+       "kilde": "lov-2025-06-20-102",
+       "eid": "§7/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om forvaltning av hjortevilt § 36 andre ledd; viltressursloven § 7 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel med statsforvalteren som klageinstans, i samsvar med viltressursloven § 7 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "vilt-vald",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om godkjenning av vald",
+     "beskrivelse": "Grunneierne søker kommunen innen 1. mai om godkjenning av vald for jakt på elg, hjort eller rådyr. Kommunen avgjør innen 15. juni.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2016-01-08-12",
+       "eid": "§10/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om forvaltning av hjortevilt § 10 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 10 regulerer søknaden; skjemaene «Søknad om godkjenning av vald» realiserer den."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Søke om endring av vald eller melde utmelding",
+     "beskrivelse": "Valdet søker kommunen om endring av et godkjent vald, og en jaktrettshaver som vil trekke eiendommen ut, melder det skriftlig innen 1. april.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2016-01-08-12",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2016-01-08-12",
+       "eid": "§11/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om forvaltning av hjortevilt § 11 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 11 regulerer endring av vald og utmelding; skjemaet «Søknad om endring av vald» viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om vald",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak om godkjenning eller endring av vald til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2016-01-08-12",
+       "eid": "§36/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om forvaltning av hjortevilt § 36 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel med statsforvalteren som klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "vilt-skadefelling",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om skadefelling",
+     "beskrivelse": "Den skadelidte søker kommunen om tillatelse til uttak av bestemte individ av artene i viltforskriften § 3-5 første ledd. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2020-04-01-565",
+       "eid": "§3-5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "viltforskriften § 3-5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kommunen gir tillatelse «etter søknad» (§ 3-5 første ledd); mange skjema om skadefelling av gås viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skadefelling",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2020-04-01-565",
+       "eid": "§8-1/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "viltforskriften § 8-1 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har egen klageregel: statsforvalteren er klageinstans for kommunens vedtak."
+    }
+   ]
+  },
+  {
+   "id": "motorferdsel",
+   "gruppe": "kommune",
+   "merknad": "Kortet bygger på motorferdselloven 1977. Ny motorferdsellov (lov 19. juni 2026 nr. 53, klage i § 48) er i korpuset, men trer i kraft når Kongen bestemmer; hjemlene må oppdateres når den gjelder.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om dispensasjon for motorferdsel i utmark",
+     "beskrivelse": "Søkeren sender skriftlig søknad til kommunen om tillatelse til kjøring med snøscooter eller annet motorkjøretøy, motorfartøy eller luftfartøy. Kommunen avgjør og kan sette vilkår.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-1988-05-15-356",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-1988-05-15-356",
+       "eid": "§6/ledd-1"
+      },
+      {
+       "kilde": "lov-1977-06-10-82",
+       "eid": "§6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift for bruk av motorkjøretøyer i utmark § 5 og § 6; motorferdselloven § 6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tillatelsene gis etter skriftlig søknad (forskriften §§ 5 og 6, loven § 6); over 200 skjema realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om motorferdsel",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-1988-05-15-356",
+       "eid": "§7/ledd-3"
+      },
+      {
+       "kilde": "lov-1977-06-10-82",
+       "eid": "§6/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift for bruk av motorkjøretøyer i utmark § 7 tredje ledd; motorferdselloven § 6 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Både forskriften og loven har egne klageregler med statsforvalteren som klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "bibliotek",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "registrere-laner",
+     "type": "registrere",
+     "utfort_av": "soker",
+     "tittel": "Registrere seg som låner",
+     "beskrivelse": "Innbyggeren registrerer seg som låner og får lånekort ved folkebiblioteket.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis",
+     "grunnlag": "praksis",
+     "begrunnelse": "Flere skjema hos ulike bibliotek («Registrering av ny låner», «Lokalt bibliotekkort») viser tydelig praksis; loven har ingen egen regel om lånerregistrering."
+    }
+   ]
+  },
+  {
+   "id": "gravferd-kommune",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelse: kommunen besørger gravferden av eget tiltak når ingen andre gjør det (gravplassloven § 9 femte ledd). Det finnes ingen søknad eller melding med hjemmel, og ingen skjema. Kommunens avgjørelser ved uenighet (§ 9 tredje ledd) hører til en annen tjeneste.",
+   "hendelser": []
+  },
+  {
+   "id": "vigsel",
+   "gruppe": "kommune",
+   "merknad": "Vigsel er ikke et enkeltvedtak, så klage er ikke tatt med. Avslag på prøvingsattest (ekteskapsloven § 10 andre ledd) gjelder folkeregistermyndigheten, ikke kommunen.",
+   "hendelser": [
+    {
+     "nokkel": "bestille",
+     "type": "bestille",
+     "utfort_av": "soker",
+     "tittel": "Bestille borgerlig vigsel",
+     "beskrivelse": "Brudefolkene bestiller tid og sted for vigsel hos kommunen. Kommunen tilbyr vigselen gratis for egne innbyggere.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§12a/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 12 a første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kommunen skal ha et vigselstilbud (§ 12 a); over 60 skjema om bestilling og registrering av vigsel realiserer det."
+    },
+    {
+     "nokkel": "ettersende-provingsattest",
+     "type": "ettersende_dokumentasjon",
+     "utfort_av": "soker",
+     "tittel": "Ettersende prøvingsattest",
+     "beskrivelse": "Brudefolkene sender kommunen prøvingsattesten fra folkeregistermyndigheten før vigselen; uten gyldig attest er ekteskapet ikke inngått.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§10/ledd-1"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 10 første ledd og § 16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Gyldig prøvingsattest er vilkår for vigsel (§ 10 første ledd, § 16 første ledd); over 30 skjema «Ettersending av prøvingsattest» viser praksis."
+    }
+   ]
+  },
+  {
+   "id": "valg",
+   "gruppe": "kommune",
+   "merknad": "Skjemaene om innføring i manntallet for utenlandsboende bygger på eldre regler; etter valgloven 2023 § 2-6 fjerde ledd manntallsføres de når de stemmer, uten søknad. Den hendelsen er derfor ikke tatt med.",
+   "hendelser": [
+    {
+     "nokkel": "endre-manntall",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Kreve retting av manntallet",
+     "beskrivelse": "Den som mener seg selv eller andre uriktig innført i eller utelatt fra manntallet, sender skriftlig og begrunnet krav om retting til valgstyret.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-16-62",
+       "eid": "§2-8/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-16-62",
+       "eid": "§2-8/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "valgloven § 2-8",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 2-8 gir retten til å kreve retting; skjemaene «Manntall – krav om retting» realiserer den. Typen er endre fordi kravet gjelder en endring i registreringen."
+    },
+    {
+     "nokkel": "soke-hjemmestemming",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om å forhåndsstemme der man oppholder seg",
+     "beskrivelse": "Velgere som på grunn av sykdom eller uførhet ikke kan stemme i valglokalet, søker kommunen om å forhåndsstemme hjemme.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-16-62",
+       "eid": "§7-2/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "valgloven § 7-2 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forhåndsstemming hjemme skjer «etter søknad» (§ 7-2 fjerde ledd)."
+    },
+    {
+     "nokkel": "bestille-tidligstemming",
+     "type": "bestille",
+     "utfort_av": "soker",
+     "tittel": "Be om å tidligstemme",
+     "beskrivelse": "Velgere som ikke kan stemme i den ordinære forhåndsstemmeperioden, henvender seg til kommunen og ber om å få stemme fra 1. juli.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-16-62",
+       "eid": "§7-1/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "valgloven § 7-1 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7-1 andre ledd gir velgeren rett til å be om tidligstemming."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om retting av manntallet",
+     "beskrivelse": "Den som har fått avslag på krav om retting, kan klage innen sju dager etter at melding om vedtaket kom fram.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-16-62",
+       "eid": "§16-6/ledd-4"
+      },
+      {
+       "kilde": "lov-2023-06-16-62",
+       "eid": "§16-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "valgloven § 16-6 fjerde ledd, jf. § 16-1",
+     "grunnlag": "lov",
+     "begrunnelse": "Valgloven kapittel 16 har egne klageregler og frist for klage på manntallsvedtak."
+    }
+   ]
+  },
+  {
+   "id": "innbyggerforslag",
+   "gruppe": "kommune",
+   "merknad": "Klage er ikke tatt med: et nedstemt forslag kan bare påklages når annen lov gir klagerett (kommuneloven § 12-1 fjerde ledd).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Fremme innbyggerforslag",
+     "beskrivelse": "Innbyggerne fremmer et forslag om kommunens virksomhet. Står nok innbyggere bak, skal kommunestyret selv ta stilling til det innen seks måneder.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-22-83",
+       "eid": "§12-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "kommuneloven § 12-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 12-1 gir innbyggerne rett til å fremme forslag og kreve behandling; typen er soke fordi forslaget ber kommunestyret ta stilling."
+    }
+   ]
+  },
+  {
+   "id": "eskatt-klage",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på utskrevet eiendomsskatt eller takst",
+     "beskrivelse": "Skattyteren klager skriftlig til eigedomsskattekontoret innen seks uker. Tar kommunen ikke klagen til følge, avgjør klagenemnda.",
+     "hjemler": [
+      {
+       "kilde": "lov-1975-06-06-29",
+       "eid": "§19/ledd-1"
+      },
+      {
+       "kilde": "lov-1975-06-06-29",
+       "eid": "§20/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "eigedomsskattelova § 19 første ledd og § 20 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Særloven har egen klageregel (§§ 19 og 20); over 50 skjema «Klage på eiendomsskatt» realiserer den."
+    },
+    {
+     "nokkel": "soke-omtaksering",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Kreve omtaksering av eiendom",
+     "beskrivelse": "Skattyteren kan kreve særskilt taksering mellom de alminnelige takseringene når verdien er vesentlig endret, senest 1. november året før skatteåret, og dekker selv kostnadene.",
+     "hjemler": [
+      {
+       "kilde": "lov-1975-06-06-29",
+       "eid": "§8A-3/ledd-6"
+      }
+     ],
+     "hjemmel_tekst": "eigedomsskattelova § 8 A-3 sjette ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 8 A-3 sjette ledd gir skattyteren rett til å kreve omtaksering."
+    }
+   ]
+  },
+  {
+   "id": "eskatt-ettergivelse",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om nedsettelse eller ettergivelse av eiendomsskatt",
+     "beskrivelse": "Eieren søker om at skatten settes ned eller ettergis fordi full innkreving vil være særlig urimelig. Formannskapet avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-1975-06-06-29",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "eigedomsskattelova § 28",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 28 gir grunnlaget; over 40 skjema om nedsettelse og ettergivelse realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om ettergivelse av eiendomsskatt",
+     "beskrivelse": "Søkeren kan klage på formannskapets enkeltvedtak til kommunens klageinstans (kommunestyret eller klagenemnd).",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Eigedomsskattelova §§ 19–20 gjelder klage på utskrivingen, ikke § 28-vedtak; derfor gjelder fvl. § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "eskatt-fritak",
+   "gruppe": "kommune",
+   "merknad": "Klage er ikke tatt med: det er usikkert om avslag på fritak etter § 7 er enkeltvedtak, fordi kommunestyret fritar ved skattevedtaket; bør vurderes av jurist.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fritak for eiendomsskatt",
+     "beskrivelse": "Eieren (stiftelse, institusjon, eier av historisk bygg eller ny bolig) søker om fritak etter kategoriene kommunestyret har valgt. Kommunestyret eller formannskapet med fullmakt avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-1975-06-06-29",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "eigedomsskattelova § 7",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7 gir kommunestyret adgang til fritak; nær 40 skjema «Søknad om fritak for eiendomsskatt» viser at det søkes."
+    }
+   ]
+  },
+  {
+   "id": "brann-bekymring",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra om brannfarlige forhold",
+     "beskrivelse": "Innbyggeren sender bekymringsmelding om brannfarlige forhold til brannvesenet, som vurderer meldingen og eventuelt følger opp med pålegg overfor den ansvarlige.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis",
+     "grunnlag": "praksis",
+     "begrunnelse": "Loven har ingen meldeordning for innbyggere, men over ti skjema «Bekymringsmelding – brannfarlige forhold» hos mange brannvesen viser tydelig praksis."
+    }
+   ]
+  },
+  {
+   "id": "skole-punktskrift",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opplæring i punktskrift",
+     "beskrivelse": "Eleven eller foreldra kan klage på kommunens enkeltvedtak om opplæring i punktskrift. Klageinstansen er departementet, delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova, og § 29-1 første ledd er særlovens klageregel (kortets klage til statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-innforing",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til innføringsopplæring",
+     "beskrivelse": "Eleven eller foreldra samtykker før kommunen kan gi innføringsopplæring i særskilt gruppe, klasse eller skole, med de unntakene loven nevner.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§3-7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 3-7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 3-7 første ledd stiller samtykke som vilkår for vedtaket."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om innføringsopplæring",
+     "beskrivelse": "Eleven eller foreldra kan klage på kommunens enkeltvedtak om innføringsopplæring. Klageinstansen er departementet, delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova, og § 29-1 første ledd er særlovens klageregel (kortets klage til statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-reisefolge",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om reisefølge eller tilsyn ved skoleskyss",
+     "beskrivelse": "Foreldra søker kommunen om reisefølge eller tilsyn i ventetid for eleven. Kommunen fatter enkeltvedtak.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis",
+     "grunnlag": "praksis",
+     "begrunnelse": "Bare to skjema («Søknad om ledsager ved skoleskyss») viser hendelsen; loven har ingen egen søknadsregel. Usikker praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om reisefølge, tilsyn eller losji",
+     "beskrivelse": "Eleven eller foreldra kan klage på kommunens vedtak. Klageinstansen er departementet, delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 29-1 andre ledd nevner reisefølge og tilsyn ved skyss uttrykkelig blant vedtakene med departementet som klageinstans; for losji kan fvl. § 28 gjelde."
+    }
+   ]
+  },
+  {
+   "id": "skole-assistanse",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om personlig assistanse",
+     "beskrivelse": "Eleven eller foreldra kan klage på kommunens enkeltvedtak om personlig assistanse. Klageinstansen er departementet, delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova, og § 29-1 første ledd er særlovens klageregel (kortets klage til statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-fysisk-tilrettelegging",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fysisk tilrettelegging, tekniske hjelpemidler eller mobilitetsopplæring",
+     "beskrivelse": "Eleven eller foreldra kan klage på kommunens enkeltvedtak om fysisk tilrettelegging, tekniske hjelpemidler eller mobilitetsopplæring. Klageinstansen er departementet, delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova, og § 29-1 første ledd er særlovens klageregel (kortets klage til statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-ask",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om alternativ og supplerende kommunikasjon",
+     "beskrivelse": "Eleven eller foreldra kan klage på kommunens enkeltvedtak om alternativ og supplerende kommunikasjon. Klageinstansen er departementet, delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova, og § 29-1 første ledd er særlovens klageregel (kortets klage til statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "bhg-ask",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelse: retten i barnehageloven § 39 første ledd gir ikke eget enkeltvedtak, og § 39 står ikke i klageregelen i § 12. Opplæring i ASK inngår i vedtak om spesialpedagogisk hjelp (§ 35), som kan påklages til statsforvalteren etter § 12 første ledd, men hører til den masteren.",
+   "hendelser": []
+  },
+  {
+   "id": "skole-bortvising",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om bortvising",
+     "beskrivelse": "Eleven eller foreldra kan klage på kommunens enkeltvedtak om bortvising. Klageinstansen er departementet, delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova, og § 29-1 første ledd er særlovens klageregel (kortets klage til statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-skolebytte",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om pålagt skolebytte",
+     "beskrivelse": "Eleven eller foreldra kan klage på kommunens enkeltvedtak om pålagt skolebytte. Klageinstansen er departementet, delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova, og § 29-1 første ledd er særlovens klageregel (kortets klage til statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-fritak-opplaering",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelse: fritaket følger direkte av opplæringsforskrifta §§ 1-10 og 1-11 («er fritatt»), kommunen treffer ikke vedtak, og det finnes ingen skjema.",
+   "hendelser": []
+  },
+  {
+   "id": "ho-tvang-utviklingshemming",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage-beslutning",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på beslutning om tvang i nødssituasjon",
+     "beskrivelse": "Brukeren, verge eller pårørende kan klage til statsforvalteren på en beslutning om tvang og makt i en nødssituasjon. Statsforvalteren prøver alle sider av saken.",
+     "hjemler": [
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§9-11/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-11 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage til statsforvalteren med § 9-11 første ledd som hjemmel."
+    },
+    {
+     "nokkel": "klage-vedtak",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tvang og makt til nemnda",
+     "beskrivelse": "Brukeren, vergen eller pårørende kan klage på vedtak om planlagte tiltak som statsforvalteren har overprøvd, til barneverns- og helsenemnda.",
+     "hjemler": [
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§9-11/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-11 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Særloven har egen klageregel for vedtak etter § 9-5 tredje ledd bokstav b og c."
+    }
+   ]
+  },
+  {
+   "id": "ho-helsehjelp-uten-samtykke",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om helsehjelp pasienten motsetter seg",
+     "beskrivelse": "Pasienten eller nærmeste pårørende kan klage på vedtaket til statsforvalteren innen tre uker.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§4A-7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 4A-7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage til statsforvalteren med § 4A-7 første ledd som hjemmel."
+    }
+   ]
+  },
+  {
+   "id": "ho-utlendingsinternat",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på helse- og omsorgstjenester på utlendingsinternatet",
+     "beskrivelse": "Den internerte eller representanten kan klage til statsforvalteren om han mener pasient- og brukerrettighetene er brutt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage til statsforvalteren med pbrl. § 7-2 første ledd som hjemmel."
+    }
+   ]
+  },
+  {
+   "id": "bv-akutt",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage-nemnda",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på akuttvedtak til barneverns- og helsenemnda",
+     "beskrivelse": "De private partene kan klage på akuttvedtak om omsorgsovertakelse, institusjonsopphold eller utreiseforbud og på midlertidig flytteforbud. Klagen fremsettes direkte for nemnda.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§14-23/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 14-23 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Særloven legger klage over akuttvedtak etter §§ 4-2 til 4-6 til nemnda."
+    },
+    {
+     "nokkel": "klage-statsforvalteren",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på akuttvedtak om hjelpetiltak",
+     "beskrivelse": "Partene kan klage på barnevernstjenestens akuttvedtak om hjelpetiltak til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§12-9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 12-9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Akuttvedtak etter § 4-1 er ikke nevnt i § 14-23, så hovedregelen i § 12-9 første ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "va-privat-anlegg",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om løyve til privat vann- og avløpsanlegg",
+     "beskrivelse": "Eierne søker kommunen om løyve til å etablere, slå sammen eller vesentlig utvide et privat vann- og avløpsanlegg. Kommunen avgjør, eventuelt med vilkår.",
+     "hjemler": [
+      {
+       "kilde": "lov-2025-06-06-26",
+       "eid": "§3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vass- og avløpsanleggslova § 3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kommunen gir løyve «etter søknad» (§ 3 første ledd)."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om løyve til privat anlegg",
+     "beskrivelse": "Søkeren kan klage på kommunens enkeltvedtak til kommunens klageinstans (kommunestyret eller klagenemnd).",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vass- og avløpsanleggslova har ingen egen klageregel, så fvl. § 28 andre ledd gjelder for kommunens vedtak."
+    }
+   ]
+  }
+ ]
+}

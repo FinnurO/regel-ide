@@ -1,0 +1,1628 @@
+{
+ "batch": 5,
+ "laget_av": "ki-modellerer",
+ "mastere": [
+  {
+   "id": "vilt-ettersok",
+   "gruppe": "kommune",
+   "merknad": "Ettersøket er en ytelse uten enkeltvedtak til den som melder, så klage er utelatt. To skjema gjelder jegerens varslingsplikt ved ettersøk under jakt (viltressursloven § 22 tredje ledd); det hører til jakten og er utelatt her. Korpuset har ingen meldeplikt for påkjørt vilt, så meldingen bygger på praksis.",
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra om skadet eller sykt vilt",
+     "beskrivelse": "Innbyggeren melder fra til kommunen om påkjørt, skadd eller sykt vilt. Kommunen avgjør om det skal settes i gang ettersøk og eventuelt avliving.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel (jf. viltressursloven § 55)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Flere kommuner har skjemaet «Skadet vilt – melding om» (KF-164), og meldingen utløser kommunens plikt til ettersøk etter viltressursloven § 55; egen meldeplikt finnes ikke i korpuset."
+    }
+   ]
+  },
+  {
+   "id": "vilt-fond",
+   "gruppe": "kommune",
+   "merknad": "Forskriften om viltfond er gitt etter den gamle viltloven og gjelder videre etter viltressursloven § 61 andre ledd. Det er litt usikkert om § 7 andre ledd («forskrift gitt i medhold av loven her») dekker den; alternativet er forvaltningsloven § 28 andre ledd.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd fra det kommunale viltfondet",
+     "beskrivelse": "Organisasjoner, vald, jaktrettshavere eller enkeltpersoner søker om tilskudd til tiltak som fremmer viltforvaltningen eller forebygger hjorteviltskader, for eksempel hjortegjerder. Kommunen avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2011-05-15-537",
+       "eid": "§5/punkt-1/punkt-1"
+      },
+      {
+       "kilde": "forskrift-2011-05-15-537",
+       "eid": "§5/punkt-1/punkt-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om kommunale og fylkeskommunale viltfond § 5 bokstav a og c",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften bestemmer hva fondet kan gi tilskudd til, og ti skjema i basen viser at tilskuddet søkes om."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd fra viltfondet",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2025-06-20-102",
+       "eid": "§7/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "viltressursloven § 7 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag er et enkeltvedtak etter forskrift om viltfond, og særlovens klageregel gjør statsforvalteren til klageinstans for kommunens vedtak."
+    }
+   ]
+  },
+  {
+   "id": "gravferd-uenighet",
+   "gruppe": "kommune",
+   "merknad": "Avgjørelsen etter gravplassloven § 9 tredje ledd kan ikke påklages, så klagen gjelder bare avgjørelsen om ansvar for graven etter fjerde ledd. Ingen skjema er koblet.",
+   "hendelser": [
+    {
+     "nokkel": "soke-gravferd",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be kommunen avgjøre hvem som skal sørge for gravferden",
+     "beskrivelse": "Når de etterlatte er uenige om hvem som skal sørge for gravferden, ber en av dem kommunen avgjøre saken. Kommunen avgjør etter rekkefølgen i § 9 første og andre ledd.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§9/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 9 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Bestemmelsen gir kommunen plikt til å avgjøre uenigheten, og det er en etterlatt som bringer den inn."
+    },
+    {
+     "nokkel": "soke-gravansvar",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Kreve at kommunen avgjør hvem som skal ha ansvar for graven",
+     "beskrivelse": "En etterlatt kan skriftlig kreve at kommunen avgjør hvem som skal være ansvarlig for graven, i stedet for den som besørget gravferden. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§9/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 9 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Fjerde ledd gir de etterlatte en uttrykkelig rett til å kreve spørsmålet avgjort av kommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avgjørelse om ansvar for graven",
+     "beskrivelse": "En etterlatt kan klage på kommunens avgjørelse om hvem som skal ha ansvar for graven. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§24/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 24 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avgjørelsen etter § 9 fjerde ledd er et enkeltvedtak etter loven, og § 24 første ledd er særlovens klageregel; avgjørelsen etter tredje ledd er unntatt fordi den ikke kan påklages."
+    }
+   ]
+  },
+  {
+   "id": "pbl-refusjon",
+   "gruppe": "kommune",
+   "merknad": "Ingen skjema er koblet. De berørte grunneiernes uttalelser (§ 18-8 første ledd og § 18-9 andre ledd) er partsmedvirkning i saksbehandlingen og er ikke tatt med som egne hendelser.",
+   "hendelser": [
+    {
+     "nokkel": "soke-godkjenning",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om godkjenning av planer, kostnadsoverslag og fordeling",
+     "beskrivelse": "Før tiltaket påbegynnes, sender tiltakshaveren planer, kostnadsoverslag og forslag til fordeling av utgiftene til kommunen, etter at de berørte har fått uttale seg. Kommunen godkjenner.",
+     "hjemler": [
+      {
+       "kilde": "lov-2008-06-27-71",
+       "eid": "§18-8/ledd-1"
+      },
+      {
+       "kilde": "lov-2008-06-27-71",
+       "eid": "§18-8/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "pbl. § 18-8 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Godkjenningen er en forutsetning for refusjon (§ 18-8 tredje ledd), og tiltakshaveren sender materialet til kommunen for avgjørelse."
+    },
+    {
+     "nokkel": "soke-reduksjon",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Kreve reduksjon av refusjonskravet",
+     "beskrivelse": "En berørt grunneier eller fester påberoper at refusjonsandelen overstiger verdiøkningen for eiendommen. Kommunen kan redusere kravet eller la det falle bort.",
+     "hjemler": [
+      {
+       "kilde": "lov-2008-06-27-71",
+       "eid": "§18-8/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "pbl. § 18-8 andre ledd tredje punktum",
+     "grunnlag": "lov",
+     "begrunnelse": "Kommunens adgang til skjønnsmessig reduksjon forutsetter at grunneieren eller festeren påberoper seg den."
+    },
+    {
+     "nokkel": "soke-fastsetting",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Sende regnskap og kreve refusjonen fastsatt",
+     "beskrivelse": "Når tiltaket er fullført, sender tiltakshaveren regnskap med legitimasjoner til kommunen. Kommunen kontrollerer, sender utkast til de refusjonspliktige og treffer refusjonsvedtaket.",
+     "hjemler": [
+      {
+       "kilde": "lov-2008-06-27-71",
+       "eid": "§18-9/ledd-1"
+      },
+      {
+       "kilde": "lov-2008-06-27-71",
+       "eid": "§18-9/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "pbl. § 18-9 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Innsendingen av regnskapet setter i gang fastsettingen av refusjonen etter § 18-9."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på refusjonsvedtaket",
+     "beskrivelse": "Tiltakshaveren eller en refusjonspliktig kan klage på kommunens vedtak. Departementet er klageinstans, og myndigheten er lagt til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2008-06-27-71",
+       "eid": "§1-9/ledd-5"
+      }
+     ],
+     "hjemmel_tekst": "pbl. § 1-9 femte ledd; tildeling av myndighet til statsforvalteren (forskrift 01.06.2026 nr. 976) punkt 1",
+     "grunnlag": "lov",
+     "begrunnelse": "Refusjonsvedtaket er et enkeltvedtak etter plan- og bygningsloven (§ 18-12 forutsetter klage), og klageinstansen følger av § 1-9 femte ledd med delegeringen til statsforvalteren."
+    }
+   ]
+  },
+  {
+   "id": "lb-rmp",
+   "gruppe": "kommune",
+   "merknad": "Den regionale forskriften om miljøtilskudd er ikke i korpuset, så søknaden bygger på praksis. Klageinstansen (statsforvalteren) står i den regionale forskriften; her er forvaltningsloven § 28 første ledd brukt fordi kommunen utøver delegert statlig myndighet.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om regionalt miljøtilskudd",
+     "beskrivelse": "Gårdbrukeren søker om tilskudd til miljøtiltak i jordbruket innen fristen i den regionale forskriften. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Sju skjema i basen fra ulike kommuner realiserer søknaden; hjemmelen ligger i regional forskrift utenfor korpuset."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om regionalt miljøtilskudd",
+     "beskrivelse": "Søkeren kan klage på kommunens vedtak. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak truffet av kommunen på vegne av staten, og klagen går til statsforvalteren som overordnet organ; særregelen i den regionale forskriften er ikke i korpuset."
+    }
+   ]
+  },
+  {
+   "id": "tl-legat",
+   "gruppe": "kommune",
+   "merknad": "Legater er som regel selvstendige stiftelser som kommunen forvalter; tildelingen er derfor ikke sikkert et kommunalt enkeltvedtak, og klage er utelatt.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om midler fra legat",
+     "beskrivelse": "Den som fyller legatets vilkår, søker om midler innen fristen. Legatstyret eller kommunen som forvalter avgjør etter legatets vedtekter.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "43 skjema fra mange kommuner realiserer søknaden."
+    }
+   ]
+  },
+  {
+   "id": "tl-rekruttering",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om rekrutterings- eller bosettingsstipend",
+     "beskrivelse": "Studenter, lærlinger, innflyttere eller boligbyggere søker om stipend eller tilskudd etter kommunens retningslinjer. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "25 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om stipend eller tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på stipend eller tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-barn-unge",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til tiltak for barn og unge",
+     "beskrivelse": "Lag, organisasjoner eller arbeidsgivere søker om tilskudd til forebyggende og inkluderende tiltak for barn og unge. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "43 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-miljo-fiske",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om miljø-, fiske- eller kalkingstilskudd",
+     "beskrivelse": "Innbyggere, lag eller fiskerettshavere søker om tilskudd til miljøtiltak, fiskefond eller kalking. Kommunen eller fondsstyret avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "29 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-portaler",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd eller prosjektmidler",
+     "beskrivelse": "Lag, organisasjoner eller enkeltpersoner søker om tilskudd til prosjekter og tiltak i generelle tilskuddsordninger. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "18 skjema fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-beredskap",
+   "gruppe": "kommune",
+   "merknad": "Bare to skjema er koblet, men de gjelder hver sin kommune og viser samme søknad.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til hjertestarter eller nødstrømsaggregat",
+     "beskrivelse": "Lag, grendelag eller virksomheter søker om tilskudd til beredskapsutstyr. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "To skjema fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-kulturstipend",
+   "gruppe": "kommune",
+   "merknad": "Skjema for å foreslå kandidater og for rapport finnes, men bare ett eller to av hver; de er utelatt.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om kulturstipend",
+     "beskrivelse": "Kunstnere og unge kulturutøvere søker om stipend innen fristen. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "51 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om stipend",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på stipend fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-idrettsstipend",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om idrettsstipend",
+     "beskrivelse": "Unge idrettsutøvere søker om stipend innen fristen. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "18 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om stipend",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på stipend fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-utdanningsstipend",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om utdanningsstipend",
+     "beskrivelse": "Elever og studenter søker om kommunalt stipend til utdanning. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "15 skjema fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om stipend",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på stipend fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-fritidskasse",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om støtte fra fritidskassen",
+     "beskrivelse": "Foreldre eller lag søker om støtte til kontingent, utstyr eller deltakelse i fritidsaktiviteter for barn og unge. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "77 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om støtte",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på støtte fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-arrangement",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om arrangementstilskudd eller underskuddsgaranti",
+     "beskrivelse": "Arrangører søker om tilskudd eller underskuddsgaranti til et arrangement. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "79 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere om bruken av tilskuddet",
+     "beskrivelse": "Mottakeren sender rapport og regnskap for hvordan tilskuddet er brukt, innen fristen i tilsagnet. Kommunen kontrollerer rapporten.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "6 rapportskjema i basen fra flere kommuner viser at rapportering etter tildeling er fast praksis i ordningen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-integrering",
+   "gruppe": "kommune",
+   "merknad": "Ordningen er IMDis statlige tilskudd til integreringsarbeid som utvalgte kommuner forvalter (forskriften § 2-1 første ledd); den har derfor egen hjemmel selv om den står som tilleggstype. Den kan fortjene en egen master.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til integreringsarbeid",
+     "beskrivelse": "En frivillig organisasjon søker kommunen om drifts- eller prosjekttilskudd innen kommunens frist. Kommunen avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2025-11-30-2373",
+       "eid": "§2-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner § 2-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger organisasjonen å søke innen fristen til den som forvalter tilskuddet, og mange skjema realiserer søknaden."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere om bruken av tilskuddet",
+     "beskrivelse": "Tilskuddsmottakeren sender rapport og regnskap om hvordan tilskuddet er brukt, innen fristen i tilskuddsbrevet. Kommunen kontrollerer rapporten.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2025-11-30-2373",
+       "eid": "§3-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner § 3-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger rapport og regnskap, og 13 rapportskjema i basen realiserer plikten."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd til integreringsarbeid",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. IMDi er klageinstans for tilskudd som kommunen forvalter.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2025-11-30-2373",
+       "eid": "§4-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til integreringsarbeid i regi av frivillige organisasjoner § 4-2",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften sier uttrykkelig at tildeling og avslag er enkeltvedtak og at IMDi er klageinstans for kommunenes tilskudd."
+    }
+   ]
+  },
+  {
+   "id": "tl-ungdomsmidler",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om ungdomsmidler",
+     "beskrivelse": "Ungdom, grupper eller lag søker om midler til aktiviteter for og av unge, ofte fra ungdomsrådet. Kommunen eller ungdomsrådet avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "26 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere om bruken av midlene",
+     "beskrivelse": "Mottakeren sender rapport og regnskap for hvordan midlene er brukt, innen fristen i tilsagnet. Kommunen kontrollerer rapporten.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "3 rapportskjema i basen fra flere kommuner viser at rapportering etter tildeling er fast praksis i ordningen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-seniormidler",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om seniormidler",
+     "beskrivelse": "Lag, organisasjoner eller kulturaktører søker om midler til aktiviteter for eldre, for eksempel Den kulturelle spaserstokken. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "19 skjema fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-folkehelsemidler",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om folkehelsemidler",
+     "beskrivelse": "Lag og organisasjoner søker om tilskudd til folkehelsetiltak. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fem skjema fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-helse-velferd",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til helse- og velferdsformål",
+     "beskrivelse": "Frivillige og ideelle organisasjoner søker om tilskudd til tilbud innen helse, omsorg og velferd. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "23 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere om bruken av tilskuddet",
+     "beskrivelse": "Mottakeren sender rapport og regnskap for hvordan tilskuddet er brukt, innen fristen i tilsagnet. Kommunen kontrollerer rapporten.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "4 rapportskjema i basen fra flere kommuner viser at rapportering etter tildeling er fast praksis i ordningen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-naermiljo",
+   "gruppe": "kommune",
+   "merknad": "To rapportskjema finnes; det er for få til å regne rapportering som tydelig praksis.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om nærmiljø- eller grendetilskudd",
+     "beskrivelse": "Velforeninger, grendelag og lag søker om tilskudd til nærmiljøtiltak, lekeplasser eller grendehus. Kommunen eller bydelsutvalget avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "27 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-idrett",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om idrettstilskudd eller anleggsstøtte",
+     "beskrivelse": "Idrettslag og foreninger søker om drifts-, aktivitets- eller anleggstilskudd. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "45 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-kulturmidler",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om kulturmidler eller driftstilskudd",
+     "beskrivelse": "Lag og foreninger søker om kulturmidler, aktivitets- eller driftstilskudd. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "300 skjema fra de fleste kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere om bruken av tilskuddet",
+     "beskrivelse": "Mottakeren sender rapport og regnskap for hvordan tilskuddet er brukt, innen fristen i tilsagnet. Kommunen kontrollerer rapporten.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "20 rapportskjema i basen fra flere kommuner viser at rapportering etter tildeling er fast praksis i ordningen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-naeringsfond",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd eller lån fra næringsfondet",
+     "beskrivelse": "Virksomheter og gründere søker om tilskudd eller lån fra det kommunale næringsfondet. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "75 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere og be om utbetaling av tilskuddet",
+     "beskrivelse": "Mottakeren rapporterer om gjennomført tiltak og ber om utbetaling av tilsagnet. Kommunen kontrollerer og utbetaler.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fire skjema i basen fra ulike kommuner kombinerer rapport og anmodning om utbetaling."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-private-veier",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til privat vei",
+     "beskrivelse": "Veilag eller eiere av private veier søker om tilskudd til vedlikehold eller brøyting. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "13 skjema fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-kulturpris",
+   "gruppe": "kommune",
+   "merknad": "Prisutdeling er ikke tatt med som enkeltvedtak med klage; det er usikkert om en pris gjelder rettigheter etter forvaltningsloven § 2.",
+   "hendelser": [
+    {
+     "nokkel": "foresla-kandidat",
+     "type": "annet",
+     "utfort_av": "tredjepart",
+     "tittel": "Foreslå kandidat til kommunens pris",
+     "beskrivelse": "Innbyggere og lag foreslår en kandidat til kulturpris, frivillighetspris eller annen kommunal pris. Kommunen eller en jury velger prisvinner.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "135 skjema for forslag fra mange kommuner viser tydelig praksis; typen er «annet» fordi forslaget gjelder en annen enn forslagsstilleren og verken er søknad eller melding."
+    }
+   ]
+  },
+  {
+   "id": "tl-digitalisering",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om digitaliserings- eller kompetansemidler",
+     "beskrivelse": "Virksomheter eller lag søker om tilskudd til digitalisering eller kompetanseheving. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fem skjema fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-andre-tilskudd",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-tilskudd",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om lokalt tilskudd",
+     "beskrivelse": "Innbyggere, lag eller virksomheter søker om tilskudd i en av kommunens mindre ordninger. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "75 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "soke-utbetaling",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om utbetaling av tilsagt tilskudd",
+     "beskrivelse": "Etter kjøp eller gjennomført tiltak sender mottakeren kvittering eller ferdigmelding og ber om utbetaling. Kommunen kontrollerer og utbetaler.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Sju utbetalings- og ferdigmeldingsskjema fra ulike kommuner viser at utbetaling krever egen innsending."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på tildeling eller avslag. Klagen går til kommunestyret, formannskapet eller en klagenemnd som kommunestyret har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§2/ledd-1/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd, jf. § 2 første ledd bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskudd fra kommunen retter seg mot en bestemt søker og er et enkeltvedtak; kommunale enkeltvedtak påklages etter § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "tl-spillemidler",
+   "gruppe": "kommune",
+   "merknad": "Spillemidlene og den idrettsfunksjonelle forhåndsgodkjenningen avgjøres av fylkeskommunen; kommunen tar imot, prioriterer og sender videre. Reglene står i departementets bestemmelser, ikke i korpuset, så alle hendelsene bygger på praksis. Klage er utelatt.",
+   "hendelser": [
+    {
+     "nokkel": "soke-prioritering",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde inn anleggsprosjekt til kommunens prioritering",
+     "beskrivelse": "Lag eller kommunale enheter melder inn anleggsprosjekter som skal inn i kommunens plan og prioriterte liste for spillemidler. Kommunestyret vedtar prioriteringen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Sju skjema for innmelding og prioritering fra ulike kommuner viser tydelig praksis."
+    },
+    {
+     "nokkel": "soke-spillemidler",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om spillemidler",
+     "beskrivelse": "Anleggseieren søker om spillemidler gjennom anleggsregisteret; kommunen kontrollerer og sender søknaden videre, og fylkeskommunen fordeler midlene.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Mange skjema og lenker til anleggsregisteret fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "soke-forhandsgodkjenning",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om idrettsfunksjonell forhåndsgodkjenning",
+     "beskrivelse": "Anleggseieren sender byggeplanene via kommunen for idrettsfunksjonell forhåndsgodkjenning før søknad om spillemidler. Fylkeskommunen godkjenner.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fire skjema fra ulike kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "soke-forskottering",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om forskottering av spillemidler",
+     "beskrivelse": "Anleggseieren søker kommunen om å forskottere tilsagte eller ventede spillemidler. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fire skjema fra ulike kommuner viser at kommunene tilbyr forskottering."
+    }
+   ]
+  },
+  {
+   "id": "tl-ledsagerbevis",
+   "gruppe": "kommune",
+   "merknad": "Ledsagerbevis er ikke lovpålagt, og regelen om klage på tilskudd gjelder ikke direkte; klage er utelatt. To skjema for endring til digitalt ledsagerbevis er for få til å regnes som tydelig praksis.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om ledsagerbevis",
+     "beskrivelse": "Personer med nedsatt funksjonsevne som trenger ledsager, søker om ledsagerbevis. Kommunen avgjør søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "217 skjema fra de fleste kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "ettersende-dokumentasjon",
+     "type": "ettersende_dokumentasjon",
+     "utfort_av": "tredjepart",
+     "tittel": "Sende legeerklæring eller sakkyndig vurdering",
+     "beskrivelse": "Lege eller annen sakkyndig dokumenterer diagnose og behov for ledsager til søknaden. Kommunen bruker dokumentasjonen i vurderingen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Tre egne skjema for legeerklæring eller sakkyndig vurdering fra ulike kommuner viser at dokumentasjonen sendes som egen innsending."
+    }
+   ]
+  },
+  {
+   "id": "tl-leie-lokaler",
+   "gruppe": "kommune",
+   "merknad": "Kommunen leier ut som eier; det er usikkert om tildeling av treningstid er et enkeltvedtak, så klage er utelatt.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om leie av kommunale lokaler eller anlegg",
+     "beskrivelse": "Lag, foreninger eller privatpersoner søker om sesongleie, treningstid eller leie til et arrangement. Kommunen fordeler tid og inngår avtale.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "174 skjema fra mange kommuner realiserer søknaden."
+    }
+   ]
+  },
+  {
+   "id": "tl-pamelding",
+   "gruppe": "kommune",
+   "merknad": "Typen «bestille» er brukt for påmelding; det er ikke en søknad om vedtak.",
+   "hendelser": [
+    {
+     "nokkel": "bestille",
+     "type": "bestille",
+     "utfort_av": "soker",
+     "tittel": "Melde seg på kurs eller arrangement",
+     "beskrivelse": "Innbyggeren melder seg eller barnet sitt på et kurs, en aktivitet eller et arrangement kommunen holder. Kommunen bekrefter plassen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "81 påmeldingsskjema fra mange kommuner viser tydelig praksis."
+    }
+   ]
+  },
+  {
+   "id": "tl-felling-traer",
+   "gruppe": "kommune",
+   "merknad": "Kommunen avgjør som grunneier; klage er utelatt.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om felling av trær på kommunal grunn",
+     "beskrivelse": "Naboer eller andre søker om å felle trær eller rydde kratt på kommunens eiendom. Kommunen avgjør som grunneier.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "81 skjema fra mange kommuner realiserer søknaden."
+    }
+   ]
+  },
+  {
+   "id": "tl-torg",
+   "gruppe": "kommune",
+   "merknad": "Kommunen leier ut som grunneier; klage er utelatt.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om salgsplass eller torgplass",
+     "beskrivelse": "Næringsdrivende eller lag søker om plass på torg, gategrunn eller annet kommunalt areal, også til uteservering. Kommunen avgjør og fastsetter leie.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "60 skjema fra mange kommuner realiserer søknaden."
+    }
+   ]
+  },
+  {
+   "id": "tl-frivillighet",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "registrere-frivillig",
+     "type": "registrere",
+     "utfort_av": "soker",
+     "tittel": "Registrere seg som frivillig",
+     "beskrivelse": "Innbyggeren registrerer seg som frivillig hos frivilligsentralen eller i kommunens beredskap. Frivilligsentralen tar kontakt ved behov.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Mange skjema fra ulike kommuner for registrering som frivillig viser tydelig praksis."
+    },
+    {
+     "nokkel": "registrere-forening",
+     "type": "registrere",
+     "utfort_av": "soker",
+     "tittel": "Registrere eller endre forening i kommunens foreningsregister",
+     "beskrivelse": "Lag og foreninger registrerer seg eller endrer opplysninger i kommunens foreningsregister. Kommunen oppdaterer registeret.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Elleve skjema «Foreningsregister – registrering/endring» fra flere kommuner viser tydelig praksis."
+    }
+   ]
+  },
+  {
+   "id": "tl-tt-kort",
+   "gruppe": "kommune",
+   "merknad": "TT-ordningen er fylkeskommunal og ikke lovpålagt; klage er utelatt fordi klageinstans og vedtaksorgan varierer.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om TT-kort",
+     "beskrivelse": "Personer som på grunn av funksjonsnedsettelse ikke kan bruke kollektivtransport, søker om TT-kort. Kommunen vurderer søknaden, og fylkeskommunen eller kommunen avgjør.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "51 skjema fra mange kommuner realiserer søknaden."
+    },
+    {
+     "nokkel": "ettersende-dokumentasjon",
+     "type": "ettersende_dokumentasjon",
+     "utfort_av": "tredjepart",
+     "tittel": "Sende legeerklæring til søknaden",
+     "beskrivelse": "Legen fyller ut legeerklæring om funksjonsnedsettelsen som vedlegg til søknaden. Vedtaksorganet bruker den i vurderingen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Elleve egne legeerklæringsskjema fra ulike kommuner viser at erklæringen sendes som egen innsending."
+    }
+   ]
+  },
+  {
+   "id": "tl-utleie-bosetting",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "registrere",
+     "type": "registrere",
+     "utfort_av": "soker",
+     "tittel": "Melde inn bolig til utleie for bosetting av flyktninger",
+     "beskrivelse": "Private boligeiere melder inn bolig de kan leie ut til bosetting av flyktninger. Kommunen fører boligen på sin oversikt og tar kontakt ved behov.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "47 skjema for innmelding og registrering av utleiebolig fra mange kommuner viser tydelig praksis."
+    }
+   ]
+  },
+  {
+   "id": "tl-familiens-hus",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Ta kontakt med familieteam eller familiesenter",
+     "beskrivelse": "Foreldre, ungdom eller samarbeidspartnere ber om hjelp fra familieteamet eller familiesenteret. Teamet vurderer henvendelsen og tilbyr samtaler eller tiltak.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Mange henvendelses- og innmeldingsskjema fra ulike kommuner viser tydelig praksis."
+    },
+    {
+     "nokkel": "bestille",
+     "type": "bestille",
+     "utfort_av": "soker",
+     "tittel": "Melde seg på foreldreveiledningskurs",
+     "beskrivelse": "Foreldre melder seg på kurs eller grupper i foreldreveiledning (for eksempel ICDP, COS eller Tuning in). Tjenesten bekrefter plassen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Åtte påmeldingsskjema fra ulike kommuner viser tydelig praksis."
+    }
+   ]
+  },
+  {
+   "id": "tl-fiske",
+   "gruppe": "kommune",
+   "merknad": "Skjemaene kommer fra få kommuner; fiskekort og fangstrapport kan være regulert av fiskerettshaveren og ikke av kommunen som myndighet.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fiskekort eller tillatelse til garnfiske",
+     "beskrivelse": "Fiskere søker om tillatelse til garnfiske i regulerte vann eller løser fiskekort. Kommunen avgjør eller utsteder kortet.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Tre skjema om garnfiske og fiskekort realiserer søknaden."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Levere fangstrapport",
+     "beskrivelse": "Den som har fisket, rapporterer fangsten etter sesongen eller perioden kortet gjelder. Kommunen bruker rapportene i forvaltningen av fisket.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fem fangstrapport- og fangstoppgaveskjema viser at rapportering hører til ordningen."
+    }
+   ]
+  },
+  {
+   "id": "tl-tomt",
+   "gruppe": "kommune",
+   "merknad": "Tildeling av kommunal tomt er et salg der kommunen opptrer som eier; det er usikkert om det er enkeltvedtak, så klage er utelatt.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om kommunal bolig- eller næringstomt",
+     "beskrivelse": "Innbyggere eller virksomheter søker om å få tildelt eller reservere en tomt i kommunalt felt. Kommunen tildeler etter sine tildelingsregler.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "23 skjema fra ulike kommuner realiserer søknaden."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-inntak",
+   "gruppe": "fylkeskommune",
+   "merknad": "Klage på andre vedtak etter kapittel 5 enn inntak (for eksempel om retten til vidaregåande opplæring) går etter opplæringslova § 29-1 første ledd til statsforvalteren; det er ikke tatt med som egen hendelse. Omval skjer ved ny søknad om inntak (oppll. § 5-5).",
+   "hendelser": [
+    {
+     "nokkel": "soke-inntak",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke inntak til videregående opplæring",
+     "beskrivelse": "Søkeren sender søknad på fylkeskommunens skjema med tre utdanningsprogram innen 1. mars, også ved omval. Fylkeskommunen avgjør inntaket.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-7/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-7/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift til opplæringslova § 4-7 første og andre ledd og § 4-9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften fastsetter søknadsskjema, valg og frist, og mange skjema realiserer søknaden."
+    },
+    {
+     "nokkel": "soke-fortrinn",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fortrinnsrett eller individuell behandling",
+     "beskrivelse": "Søkere med særlige behov søker om fortrinnsrett eller individuell behandling, med frist 1. februar og nødvendig dokumentasjon. Fylkeskommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-22/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-20/ledd-3"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-9/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift til opplæringslova § 4-22 første ledd, § 4-20 tredje ledd og § 4-9 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften sier at søkerne kan søke om fortrinnsrett og individuell behandling med egen frist, og egne skjema finnes."
+    },
+    {
+     "nokkel": "melde-sakkyndig-vurdering",
+     "type": "melde",
+     "utfort_av": "tredjepart",
+     "tittel": "Melde avgangselev for sakkyndig vurdering av fortrinnsrett",
+     "beskrivelse": "Kommunen melder innen 1. oktober, med elevens samtykke, elever som kan ha fortrinnsrett til fylkeskommunen. Fylkeskommunens PP-tjeneste gjør en sakkyndig vurdering.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-21/ledd-3"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-22/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift til opplæringslova § 4-21 tredje ledd og § 4-22 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger kommunen (en tredjepart) å melde elevene, og egne meldingsskjema finnes."
+    },
+    {
+     "nokkel": "soke-meir-opplaering",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde seg til mer opplæring",
+     "beskrivelse": "Elever som ikke har bestått et fag, melder fra til fylkeskommunen innen fylkeskommunens frist om at de ønsker mer opplæring i faget. Fylkeskommunen avgjør tilbudet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift til opplæringslova § 4-3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften krever at eleven melder fra for å få mer opplæring, og mange skjema om mer opplæring realiserer det; typen er «soke» fordi eleven ber om et opplæringstilbud."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om inntak",
+     "beskrivelse": "Søkeren kan klage på vedtak om utdanningsprogram, programområde og skole. Klagen går til fylkestinget eller en klagenemnd fylkeskommunen har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 andre ledd, jf. forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Opplæringslova § 29-1 andre ledd sender inntaksvedtak i videregående til klageinstansen etter forvaltningsloven § 28, som for fylkeskommunen er fylkestinget eller en klagenemnd."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-bortvising-skolebyte",
+   "gruppe": "fylkeskommune",
+   "merknad": "Bortvisingen og skolebytet er selve vedtakene og ikke hendelser; eneste hendelse er klagen. Ingen skjema er koblet.",
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om bortvising eller skolebytte",
+     "beskrivelse": "Eleven eller deltakeren (eller foreldrene for elever under 18) kan klage på vedtaket. Statsforvalteren er klageinstans på vegne av departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtak om bortvising og pålagt skolebytte er enkeltvedtak om opplæring, og departementet (delegert til statsforvalteren) er klageinstans etter særlovens klageregel."
+    }
+   ]
+  }
+ ]
+}

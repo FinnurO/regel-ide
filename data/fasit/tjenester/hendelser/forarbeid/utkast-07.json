@@ -1,0 +1,2332 @@
+{
+ "batch": 7,
+ "laget_av": "ki-modellerer",
+ "mastere": [
+  {
+   "id": "fk:akvakultur",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om akvakulturløyve",
+     "beskrivelse": "Søkjaren sender søknad på skjema fastsett av Fiskeridirektoratet til fylkeskommunen i fylket der det blir søkt om løyve. Fylkeskommunen avgjer søknaden.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2022-11-07-1929",
+       "eid": "§3-1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2022-11-07-1929",
+       "eid": "§7-1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-12-22-1799",
+       "eid": "§4/ledd-3"
+      },
+      {
+       "kilde": "forskrift-2004-12-22-1799",
+       "eid": "§9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "laksetildelingsforskriften § 3-1 og § 7-1 første ledd; forskrift om tildeling av tillatelse til akvakultur av andre arter § 4 tredje ledd og § 9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriftene seier uttrykkeleg at søknad om løyve skal sendast til og behandlast av fylkeskommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om akvakulturløyve eller lokalitetsklarering",
+     "beskrivelse": "Søkjaren kan klage på vedtaket til fylkeskommunen. Klagen går etter forvaltningsloven til Fiskeridirektoratet som overordna organ for den statlege myndigheita fylkeskommunen utøver.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er eit enkeltvedtak, og verken akvakulturloven eller tildelingsforskriftene har eigen klageregel for desse vedtaka, så forvaltningsloven § 28 første ledd gjeld."
+    }
+   ]
+  },
+  {
+   "id": "fk:akvakultur-lokalitet",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om klarering, endring eller utviding av lokalitet",
+     "beskrivelse": "Akvakulturverksemda søkjer fylkeskommunen om klarering av lokalitet, og om ny klarering ved utviding av produksjonskapasitet eller endring av areal. Fylkeskommunen avgjer søknaden etter å ha innhenta naudsynte løyve og fråsegner.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2022-11-07-1929",
+       "eid": "§3-1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2022-11-07-1929",
+       "eid": "§8-1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2022-11-07-1929",
+       "eid": "§8-1/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2004-12-22-1799",
+       "eid": "§9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "laksetildelingsforskriften § 3-1 og § 8-1 første og andre ledd; forskrift om tildeling av tillatelse til akvakultur av andre arter § 9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 8-1 krev klarering før lokaliteten blir teken i bruk og nytt vedtak ved utviding eller arealendring, og § 3-1 legg søknaden til fylkeskommunen."
+    },
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde lokalisering av fleire løyve på same lokalitet",
+     "beskrivelse": "Når same innehavar (eller konsern) vil lokalisere fleire matfiskløyve på ein lokalitet utan å auke klarert biomasse eller lokalitetsstorleik, skal det sendast melding til fylkeskommunen, som skriv ut endra løyve.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2022-11-07-1929",
+       "eid": "§8-10/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2022-11-07-1929",
+       "eid": "§8-10/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "laksetildelingsforskriften § 8-10 første og tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har ei eiga meldeordning i staden for søknad i desse tilfella."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om akvakulturløyve eller lokalitetsklarering",
+     "beskrivelse": "Søkjaren kan klage på vedtaket til fylkeskommunen. Klagen går etter forvaltningsloven til Fiskeridirektoratet som overordna organ for den statlege myndigheita fylkeskommunen utøver.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er eit enkeltvedtak, og verken akvakulturloven eller tildelingsforskriftene har eigen klageregel for desse vedtaka, så forvaltningsloven § 28 første ledd gjeld."
+    }
+   ]
+  },
+  {
+   "id": "fk:friluftsliv",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-tilskot",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om tilskot frå statlege friluftslivsmidlar",
+     "beskrivelse": "Kommunar, interkommunale friluftsråd og frivillige organisasjonar søkjer om tilskot til friluftslivsaktivitet eller til tiltak i statleg sikra friluftslivsområde. Fylkeskommunen (eller Miljødirektoratet) tildeler etter ei skjønnsmessig vurdering.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-09-30-1310",
+       "eid": "§1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2023-11-15-1832",
+       "eid": "§6/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2023-11-15-1832",
+       "eid": "§9/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2023-11-15-1848",
+       "eid": "§7/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2023-11-15-1848",
+       "eid": "§10/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 1; forskrift om tilskudd til friluftslivsaktivitet § 6 og § 9; forskrift om tilskudd til tiltak i statlig sikrede friluftslivsområder § 7 og § 10",
+     "grunnlag": "lov",
+     "begrunnelse": "Tilskotsforskriftene har eigne søknadsreglar og legg tildelinga til Miljødirektoratet og fylkeskommunen; skjemaa viser søknader om slike tilskot."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruken av friluftslivstilskot",
+     "beskrivelse": "Mottakaren rapporterer fagleg og med rekneskap om bruken av tilskotet innan fristen i tilskotsbrevet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2023-11-15-1832",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2023-11-15-1832",
+       "eid": "§11/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2023-11-15-1848",
+       "eid": "§12/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2023-11-15-1848",
+       "eid": "§12/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til friluftslivsaktivitet § 11 første og andre ledd; forskrift om tilskudd til tiltak i statlig sikrede friluftslivsområder § 12 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriftene pålegg rapportering, og fem av dei sju koplade skjemaa er rapporteringsskjema."
+    },
+    {
+     "nokkel": "soke-omdisponering",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om mellombels omdisponering av statleg sikra friluftslivsområde",
+     "beskrivelse": "Kommunen eller friluftsrådet som forvaltar eit statleg sikra område, søkjer fylkeskommunen om mellombels omdisponering; fylkeskommunen avgjer òg saker om mindre grenseendringar.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-09-30-1310",
+       "eid": "§3/ledd-2/punkt-1"
+      },
+      {
+       "kilde": "forskrift-2019-09-30-1310",
+       "eid": "§3/ledd-2/punkt-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om fylkeskommunenes oppgaver innenfor friluftslivsområdet § 3 andre ledd bokstav a og b",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta legg avgjerda av slike søknader til fylkeskommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskot eller omdisponering",
+     "beskrivelse": "Søkjaren kan klage på fylkeskommunen sitt enkeltvedtak. Klagen går til Miljødirektoratet som overordna organ for den statlege oppgåva.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag på tilskot og vedtak om omdisponering er enkeltvedtak, og forskriftene har ingen eigen klageregel."
+    }
+   ]
+  },
+  {
+   "id": "fk:tilretteleggingsmidler-landbruk",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om regionale tilretteleggingsmidlar i landbruket",
+     "beskrivelse": "Kommunar, organisasjonar, FoU-institusjonar og visse føretak søkjer på skjema frå fylkeskommunen innan fristen i utlysinga. Fylkeskommunen gjer vedtak om tilskot med vilkår.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-12-20-2082",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2019-12-20-2082",
+       "eid": "§9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket § 5 og § 9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigen søknadsregel og legg vedtaket til fylkeskommunen."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Melde forseinking og søkje om endring av tiltaket",
+     "beskrivelse": "Tilskotsmottakaren skal melde frå dersom tiltaket blir forseinka eller ikkje kan gjennomførast som føresett, og kan søkje fylkeskommunen om å godkjenne endringar.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-12-20-2082",
+       "eid": "§8/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2019-12-20-2082",
+       "eid": "§8/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket § 8",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 8 regulerer endring av eit løpande tilskotsforhold."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Sende sluttrapport og rekneskap",
+     "beskrivelse": "For å få sluttutbetaling må mottakaren innan fastsett frist sende rekneskap og sluttrapport til fylkeskommunen.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-12-20-2082",
+       "eid": "§7/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2019-12-20-2082",
+       "eid": "§6/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket § 7 andre ledd, jf. § 6 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta krev sluttrapport og rekneskap; det er rapportering ved slutten av tiltaket, ikkje periodisk."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilretteleggingsmidlar",
+     "beskrivelse": "Vedtaket kan påklagast etter forvaltningsloven kapittel VI. Landbruksdirektoratet avgjer klaga.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-12-20-2082",
+       "eid": "§10/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket § 10",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har ein eigen klageregel som peikar ut Landbruksdirektoratet."
+    }
+   ]
+  },
+  {
+   "id": "fk:godkjenning-bestatt",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om godkjenning av tidlegare bestått opplæring",
+     "beskrivelse": "Eleven, privatisten eller den vaksne deltakaren søkjer fylkeskommunen om å få godkjent fag eller skoleår (frå utlandet) som bestått, og legg fram dokumentasjon. Fylkeskommunen avgjer.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§5-11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§5-11/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§5-11/ledd-3"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§14-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 5-11 første til tredje ledd og § 14-6",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta gir rett til å søkje fylkeskommunen; skjemaa «Søknad om godkjenning av tidligere bestått videregående opplæring» og utvekslingsår realiserer det."
+    },
+    {
+     "nokkel": "soke-forhandsgodkjenning",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om førehandsgodkjenning av utvekslingsår",
+     "beskrivelse": "Eleven søkjer før avreise om at eit skoleår i utlandet skal godkjennast; fylkeskommunen kan gi førehandsgodkjenning på vilkår.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§5-11/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 5-11 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Førehandsgodkjenning er ei eiga avgjerd i forskrifta, og fleire skjema gjeld nettopp dette."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om godkjenning",
+     "beskrivelse": "Avslag eller delvis godkjenning kan påklagast. Departementet er klageinstans, og oppgåva er delegert til statsforvaltaren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er eit enkeltvedtak etter opplæringsregelverket, og særlova har eigen klageregel."
+    }
+   ]
+  },
+  {
+   "id": "fk:kml-automatisk-freda",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde tiltak og søkje om løyve til inngrep i automatisk freda kulturminne",
+     "beskrivelse": "Tiltakshavaren melder frå om tiltaket før det blir planlagt sett i verk. Fylkeskommunen avgjer snarast om og korleis tiltaket kan setjast i verk (dispensasjon).",
+     "hjemler": [
+      {
+       "kilde": "lov-1978-06-09-50",
+       "eid": "§8/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2019-02-15-127",
+       "eid": "§3/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "kulturminneloven § 8 første ledd; forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova krev melding før tiltaket og gir myndigheita plikt til å avgjere om det kan gjennomførast; forskrifta gir fylkeskommunen myndigheita."
+    },
+    {
+     "nokkel": "melde-funn",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde frå når arbeid i gang kan råke eit freda kulturminne",
+     "beskrivelse": "Viser det seg under arbeidet at tiltaket kan verke inn på eit automatisk freda kulturminne, skal det straks meldast og arbeidet stansast. Fylkeskommunen avgjer innan tre veker om arbeidet kan halde fram.",
+     "hjemler": [
+      {
+       "kilde": "lov-1978-06-09-50",
+       "eid": "§8/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "kulturminneloven § 8 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova har ei eiga meldeplikt med kort avgjerdsfrist for denne situasjonen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om inngrep",
+     "beskrivelse": "Tiltakshavaren kan klage innan seks veker. Riksantikvaren er klageinstans for vedtak fylkeskommunen har gjort.",
+     "hjemler": [
+      {
+       "kilde": "lov-1978-06-09-50",
+       "eid": "§8/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2019-02-15-127",
+       "eid": "§13/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "kulturminneloven § 8 første ledd siste punktum; forskrift om fastsetting av myndighet mv. etter kulturminneloven § 13",
+     "grunnlag": "lov",
+     "begrunnelse": "Særlova har eigen klagefrist, og forskrifta peikar ut Riksantikvaren som klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:innlandsfisk-uttak",
+   "gruppe": "fylkeskommune",
+   "merknad": "Regionale reglar om fisket og fangstrapportering (§ 4) er forskrifter fylkeskommunen kan gi, ikkje ei hending for den enkelte; fangstrapportering er ikkje teken med fordi plikta berre finst der fylkeskommunen har fastsett ho.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om løyve til uttak av innlandsfisk til vitskaplege formål",
+     "beskrivelse": "Forskarar og institusjonar søkjer fylkeskommunen om løyve til uttak av fisk av artar fylkeskommunen har ansvaret for. Fylkeskommunen avgjer etter naturmangfoldloven § 18.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2009-06-26-851",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "lov-2009-06-19-100",
+       "eid": "§18/ledd-1/punkt-6"
+      }
+     ],
+     "hjemmel_tekst": "innlandsfiskeforskriften § 5 første ledd andre punktum, jf. naturmangfoldloven § 18 første ledd bokstav f",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta gir fylkeskommunen myndigheit til å gi slikt løyve, og to koplade skjema er søknader om fisketillatelse."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om uttak",
+     "beskrivelse": "Søkjaren kan klage på fylkeskommunen sitt vedtak. Klagen går til Miljødirektoratet som overordna organ for den statlege myndigheita.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Løyve eller avslag er eit enkeltvedtak; naturmangfoldloven § 62 gjeld kommunale vedtak, så forvaltningsloven § 28 første ledd gjeld."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-samisk",
+   "gruppe": "fylkeskommune",
+   "merknad": "Retten i § 6-2 blir gjort gjeldande utan eigen søknadsregel i lov eller forskrift, og ingen skjema er kopla til masteren; derfor er berre klaga teken med.",
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opplæring i samisk",
+     "beskrivelse": "Eleven kan klage på fylkeskommunen sitt enkeltvedtak om opplæring i samisk, til dømes avslag eller manglande opplæring i samiskspråkleg miljø. Statsforvaltaren avgjer klaga.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket gjeld opplæring etter opplæringslova, og særlova peikar ut departementet (delegert til statsforvaltaren) som klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-teiknsprak-punktskrift",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-inntak",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje inntak med opplæring på teiknspråk",
+     "beskrivelse": "Søkjaren opplyser i inntakssøknaden om ho eller han prioriterer ordinær skole med teiknspråktolk eller skole med opplæring i og på norsk teiknspråk. Søknaden går til heimfylket, som sender han vidare til fylkeskommunen som eig skolen.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-7/ledd-3"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-8/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§4-11/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§6-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 4-7 tredje ledd, § 4-8 første ledd og § 4-11; opplæringslova § 6-3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigne søknads- og saksbehandlingsreglar for inntak til opplæring på teiknspråk."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opplæring på teiknspråk eller i punktskrift",
+     "beskrivelse": "Eleven kan klage på enkeltvedtak om opplæring ved teiknspråktolk, på teiknspråk eller i punktskrift. Statsforvaltaren avgjer klaga.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket gjeld opplæring etter opplæringslova, og særlova peikar ut departementet (delegert til statsforvaltaren) som klageinstans."
+    },
+    {
+     "nokkel": "klage-inntak",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om inntak til skole",
+     "beskrivelse": "Vedtak om kva skole eller utdanningsprogram søkjaren blir teken inn på, blir klaga til fylkeskommunen sin klagenemnd.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 andre ledd, jf. forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Opplæringslova § 29-1 andre ledd gjer unntak for inntaksvedtak, slik at klageinstansen følgjer forvaltningsloven § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:kultur",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om kulturtilskot eller kunstnarstipend",
+     "beskrivelse": "Kunstnarar, lag og arrangørar søkjer fylkeskommunen om tilskot frå kulturfond, tilskotsordningar eller stipend. Fylkeskommunen avgjer etter eigne retningslinjer.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Mange skjema frå fleire fylkeskommunar er søknader om kulturtilskot og stipend."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruken av kulturtilskot",
+     "beskrivelse": "Mottakaren sender rapport og rekneskap for tilskotet til fylkeskommunen.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Over halvparten av dei koplade skjemaa er rapporteringsskjema for kulturtilskot."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:idrett",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om idrettstilskot eller idrettsstipend",
+     "beskrivelse": "Utøvarar og lag søkjer fylkeskommunen om idrettsstipend eller tilskot, til dømes til rehabilitering av anlegg.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fleire skjema er søknader om idrettsstipend og tilskot."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruken av idrettstilskot",
+     "beskrivelse": "Mottakaren sender rapport og rekneskap for tilskotet.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "To skjema er rapportering og rekneskap for tilskot til kultur og idrett."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:frivillig-folkehelse",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om tilskot til frivilligheit, folkehelse eller inkludering",
+     "beskrivelse": "Frivillige organisasjonar, kommunar og andre søkjer fylkeskommunen om tilskot eller stipend.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Mange skjema er søknader om slike tilskot."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruken av tilskotet",
+     "beskrivelse": "Mottakaren rapporterer til fylkeskommunen om bruken av tilskotet.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Om lag halvparten av skjemaa er rapporteringsskjema."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:naering",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om næringstilskot eller midlar frå regionale fond",
+     "beskrivelse": "Verksemder, kommunar og enkeltpersonar søkjer om tilskot frå næringsfond, kvotefond og liknande ordningar.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Dei fleste skjemaa er søknader til fond og tilskotsordningar."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruken av næringstilskot",
+     "beskrivelse": "Mottakaren rapporterer til fylkeskommunen om bruken av midlane.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "To skjema er rapporteringsskjema; det er ein svakare praksis enn for søknad."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:trafikksikkerhet",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om tilskot til trafikktryggingstiltak",
+     "beskrivelse": "Kommunar, skolar og lag søkjer fylkeskommunen om tilskot til fysiske eller førebyggjande trafikktryggingstiltak.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Dei fleste av dei tolv skjemaa er søknader om slike tilskot."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruken av trafikktryggingsmidlar",
+     "beskrivelse": "Mottakaren rapporterer på tiltaket og bruken av midlane.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "To skjema er rapporteringsskjema."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:kompetanse",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om kompetanse- og utviklingsmidlar",
+     "beskrivelse": "Lærebedrifter, kommunar og andre søkjer om midlar til kompetanseutvikling, læreplassar og fag- og yrkesopplæring.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fleire skjema er søknader om slike midlar."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere på bruken av kompetansemidlar",
+     "beskrivelse": "Mottakaren rapporterer til fylkeskommunen om bruken av midlane.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fem skjema er rapporteringsskjema."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:prisar",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "nominere",
+     "type": "annet",
+     "utfort_av": "tredjepart",
+     "tittel": "Nominere kandidat til fylkeskommunal pris",
+     "beskrivelse": "Kven som helst kan sende forslag på kandidat til fylkeskulturpris, folkehelsepris, årets lærling og liknande. Fylkeskommunen vel prisvinnar.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Alle skjemaa er nominasjonar; type «annet» fordi ein nominasjon verken er søknad eller melding om eigne forhold, og han blir gjord av andre enn kandidaten."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:ombod",
+   "gruppe": "fylkeskommune",
+   "merknad": "Samtykkeskjemaet til oppvekstombodet er berre eitt skjema og er ikkje teke med som eiga hending.",
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Kontakte ombodet om ei sak",
+     "beskrivelse": "Barn, unge, foreldre eller brukarar tek kontakt med mobbeombodet, oppvekstombodet eller NAV-ombodet for råd og hjelp i ei sak.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fire skjema frå fleire fylkeskommunar er kontakt- og meldeskjema til ombod."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:fagskole-eigar",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-opptak",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje opptak eller melde seg på kurs ved fagskolen",
+     "beskrivelse": "Søkjaren søkjer lokalt opptak til studium eller modul, eller melder seg på kurs eller kontinuasjonseksamen.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Dei fleste skjemaa er søknader om opptak og påmeldingar; opptaksreglane står i kvar skole si forskrift, som ikkje er slått opp her."
+    },
+    {
+     "nokkel": "soke-fritak",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om godskriving eller fritak",
+     "beskrivelse": "Studenten søkjer om å få godskrive bestått emne eller fritak på grunnlag av anna utdanning eller realkompetanse. Fagskolen avgjer.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-08-28",
+       "eid": "§8/ledd-1"
+      },
+      {
+       "kilde": "lov-2018-06-08-28",
+       "eid": "§8/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "fagskoleloven § 8 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Fagskoleloven regulerer godskriving og fritak, og eitt skjema gjeld dette."
+    },
+    {
+     "nokkel": "soke-tilrettelegging",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om tilrettelegging eller tilpassa studieløp",
+     "beskrivelse": "Studentar med funksjonsnedsetjing eller særskilde behov søkjer om tilrettelegging av undervisning, eksamen eller studieløp.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-08-28",
+       "eid": "§15/ledd-5"
+      }
+     ],
+     "hjemmel_tekst": "fagskoleloven § 15 femte ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir rett til individuell tilrettelegging, og to skjema gjeld dette."
+    },
+    {
+     "nokkel": "soke-permisjon",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om permisjon frå studiet",
+     "beskrivelse": "Studenten søkjer fagskolen om studiepermisjon.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "To skjema gjeld permisjon; ingen eigen lovregel er funnen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak ved fagskolen",
+     "beskrivelse": "Studenten kan klage på enkeltvedtak, til dømes om godskriving eller fritak. Den lokale klagenemnda ved fagskolen avgjer klaga.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-08-28",
+       "eid": "§20/ledd-1"
+      },
+      {
+       "kilde": "lov-2018-06-08-28",
+       "eid": "§8/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "fagskoleloven § 20 første ledd og § 8 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Særlova har eigen klageordning med lokal klagenemnd, og eitt skjema er «Klage på vedtak»."
+    }
+   ]
+  },
+  {
+   "id": "fk-t:leige",
+   "gruppe": "fylkeskommune",
+   "merknad": "Berre eitt skjema er kopla til tilleggstypen, så søknadshendinga er usikker.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om å leige fylkeskommunal bustad",
+     "beskrivelse": "Søkjaren søkjer fylkeskommunen om å leige bustad eller lokale.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Tilleggstypen byggjer på eitt skjema («Leie av fylkeskommunal bolig»); praksisen er tynn."
+    }
+   ]
+  },
+  {
+   "id": "fk:tt",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om TT-kort",
+     "beskrivelse": "Personar som på grunn av funksjonsnedsetjing ikkje kan bruke ordinær kollektivtransport, søkjer fylkeskommunen om TT-kort.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fleire skjema frå fleire fylkeskommunar er søknader om TT-kort med eigenerklæring."
+    },
+    {
+     "nokkel": "ettersende-legeerklaering",
+     "type": "ettersende_dokumentasjon",
+     "utfort_av": "tredjepart",
+     "tittel": "Leggje ved legeerklæring til søknad om TT-kort",
+     "beskrivelse": "Lege fyller ut legeerklæring om funksjonsnedsetjinga som dokumentasjon til søknaden.",
+     "hjemler": [],
+     "hjemmel_tekst": "",
+     "grunnlag": "praksis",
+     "begrunnelse": "Tre skjema er legeerklæringar til søknad om TT-kort; det er legen som fyller dei ut."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om TT-kort",
+     "beskrivelse": "Søkjaren kan klage på avslag eller vedtak om TT-kort. Klaga går til fylkeskommunen sin klagenemnd eller eit anna organ fylkestinget har peika ut.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtak om TT-kort er enkeltvedtak, to skjema er klageskjema, og det finst inga særlov for ordninga."
+    }
+   ]
+  },
+  {
+   "id": "sf:separasjon",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om separasjon",
+     "beskrivelse": "Ein eller begge ektefellane sender begjæring om separasjon til statsforvaltaren, som gir separasjonsløyve når vilkåra er oppfylte.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§20/ledd-1"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§27/ledd-1"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§29/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 20 første ledd, § 27 første ledd og § 29 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir rett til å krevje separasjon og legg avgjerda til statsforvaltaren; skjemaet «Separasjon og skilsmisse» realiserer begjæringa."
+    },
+    {
+     "nokkel": "mekling",
+     "type": "annet",
+     "utfort_av": "soker",
+     "tittel": "Møte til mekling før saka blir send inn",
+     "beskrivelse": "Ektefellar med felles barn under 16 år må møte til mekling før saka blir send til statsforvaltaren, og legg fram meklingsattesten.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§26/ledd-1"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§26/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 26 første og fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova set mekling som vilkår for å bringe saka inn; type «annet» fordi det er ei pålagd oppmøteplikt hos ein annan instans, ikkje søknad eller melding."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om separasjon",
+     "beskrivelse": "Kvar av partane kan klage innan tre veker etter at vedtaket er forkynt. Klagen går til overordna organ (Statens sivilrettsforvaltning).",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§29/ledd-3"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 29 tredje ledd; forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Ekteskapsloven har eigen klagefrist, men peikar ikkje ut klageinstans, så forvaltningsloven § 28 første ledd gjeld for klageinstansen."
+    }
+   ]
+  },
+  {
+   "id": "sf:skilsmisse",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om skilsmisse",
+     "beskrivelse": "Ein eller begge ektefellane sender begjæring om skilsmisse etter eitt års separasjon eller to års samlivsbrot. Statsforvaltaren gir skilsmisseløyve når vilkåra er oppfylte og partane er samde.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§21/ledd-1"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§22/ledd-1"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§27/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven §§ 21, 22 og 27 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir rett til å krevje skilsmisse og legg avgjerda til statsforvaltaren."
+    },
+    {
+     "nokkel": "mekling",
+     "type": "annet",
+     "utfort_av": "soker",
+     "tittel": "Møte til mekling ved skilsmisse etter samlivsbrot",
+     "beskrivelse": "Ved skilsmisse etter to års samlivsbrot må ektefellar med felles barn under 16 år møte til mekling før saka blir send inn.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§26/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 26 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Meklingsplikta gjeld saker etter § 22; type «annet» fordi det er ei oppmøteplikt hos ein annan instans."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skilsmisse",
+     "beskrivelse": "Kvar av partane kan klage innan tre veker etter at vedtaket er forkynt. Klagen går til overordna organ (Statens sivilrettsforvaltning).",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§29/ledd-3"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 29 tredje ledd; forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Ekteskapsloven har eigen klagefrist, men peikar ikkje ut klageinstans, så forvaltningsloven § 28 første ledd gjeld for klageinstansen."
+    }
+   ]
+  },
+  {
+   "id": "sf:utl-skilsmisse",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om godkjenning av utanlandsk skilsmisse eller separasjon",
+     "beskrivelse": "Den som treng å dokumentere at ei utanlandsk skilsmisse eller separasjon gjeld i Noreg, til dømes før nytt ekteskap, ber statsforvaltaren avgjere spørsmålet.",
+     "hjemler": [
+      {
+       "kilde": "lov-1978-06-02-38",
+       "eid": "§4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "lov om anerkjennelse av utenlandske skilsmisser og separasjoner § 4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova legg avgjerda til statsforvaltaren, og skjemaet «Application form approval of foreign divorce» realiserer søknaden."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om godkjenning",
+     "beskrivelse": "Søkjaren kan klage på avslag. Klagen går til overordna organ (Statens sivilrettsforvaltning).",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova har ingen eigen klageregel, så forvaltningsloven § 28 første ledd gjeld."
+    }
+   ]
+  },
+  {
+   "id": "sf:anerkjenne-ekteskap",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Begjære anerkjenning av ekteskap inngått i utlandet",
+     "beskrivelse": "Ein part som ønskjer ekteskapet anerkjent, set fram begjæring på blankett fastsett av Bufdir. Statsforvaltaren i Østfold, Buskerud, Oslo og Akershus behandlar alle slike saker.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§18b/ledd-3"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§18c/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-12-20-3300",
+       "eid": "§2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 18 b tredje ledd og § 18 c andre ledd; forskrift om anerkjennelse av ekteskap § 2",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova krev begjæring frå parten, og forskrifta legg behandlinga til éin statsforvaltar."
+    },
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Gi samtykke til anerkjenning (part som var mindreårig)",
+     "beskrivelse": "Når ein part var mindreårig ved vigselen, skal statsforvaltaren innhente skriftleg, informert og frivillig samtykke frå vedkommande før ekteskapet kan anerkjennast etter § 18 c.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-12-20-3300",
+       "eid": "§10/ledd-1"
+      },
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§18c/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om anerkjennelse av ekteskap § 10 første ledd, jf. ekteskapsloven § 18 c andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Samtykket er eit lovfesta vilkår og ei eiga handling frå parten."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om anerkjenning",
+     "beskrivelse": "Vedtaket kan påklagast til Barne-, ungdoms- og familiedirektoratet etter forvaltningsloven kapittel VI.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-12-20-3300",
+       "eid": "§3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om anerkjennelse av ekteskap § 3",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigen klageregel som peikar ut Bufdir."
+    }
+   ]
+  },
+  {
+   "id": "sf:ekteskap-verjemal",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om løyve til å gifte seg når verja nektar samtykke",
+     "beskrivelse": "Ein person under verjemål som ikkje får samtykke frå verja, søkjer statsforvaltaren om løyve til å inngå ekteskap. Statsforvaltaren gir løyve dersom det ikkje er rimeleg grunn for nektinga.",
+     "hjemler": [
+      {
+       "kilde": "lov-1991-07-04-47",
+       "eid": "§2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "ekteskapsloven § 2",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir statsforvaltaren kompetanse til å gi løyve når verja nektar."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på avslag på løyve til ekteskap",
+     "beskrivelse": "Søkjaren kan klage på avslaget til overordna organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avgjerda er eit enkeltvedtak, og ekteskapsloven har ingen klageregel for § 2."
+    }
+   ]
+  },
+  {
+   "id": "sf:fritt-rettsrad",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om fritt rettsråd",
+     "beskrivelse": "Søkjaren, som regel ved advokaten, sender søknad gjennom søknadsportalen for rettshjelp. Statsforvaltaren avgjer søknaden i saker etter rettshjelpsloven §§ 11 og 12.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2025-09-26-1961",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2025-09-26-1961",
+       "eid": "§13/ledd-1"
+      },
+      {
+       "kilde": "lov-1980-06-13-35",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "lov-1980-06-13-35",
+       "eid": "§11/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "rettshjelpsforskriften § 11 første ledd og § 13 første ledd; rettshjelpsloven § 11 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta regulerer innsending og legg avgjerda til statsforvaltaren; skjemaet «Fri rettshjelp» realiserer søknaden."
+    },
+    {
+     "nokkel": "endre-utvida-bevilling",
+     "type": "endre",
+     "utfort_av": "tredjepart",
+     "tittel": "Søkje om utvida bevilling til fritt rettsråd",
+     "beskrivelse": "Advokaten søkjer om å utvide bevillinga når timebruken blir over det dobbelte av stykkprisen og det ligg føre særlege omstende.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2025-09-26-1961",
+       "eid": "§15/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "rettshjelpsforskriften § 15",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigen regel om utvida bevilling; advokaten søkjer på eigne vegner om salær, derfor tredjepart."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fritt rettsråd",
+     "beskrivelse": "Statsforvaltaren sitt vedtak kan påklagast til Statens sivilrettsforvaltning etter reglane i forvaltningsloven.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2025-09-26-1961",
+       "eid": "§16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "rettshjelpsforskriften § 16",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigen klageregel som peikar ut Statens sivilrettsforvaltning."
+    }
+   ]
+  },
+  {
+   "id": "sf:fri-sakforsel",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om fri sakførsel",
+     "beskrivelse": "Søkjaren, som regel ved advokaten, søkjer om fri sakførsel i ei sak utanfor dei prioriterte sakstypane. Statsforvaltaren kan unntaksvis innvilge når saka rører søkjaren i særleg sterk grad.",
+     "hjemler": [
+      {
+       "kilde": "lov-1980-06-13-35",
+       "eid": "§16/ledd-4"
+      },
+      {
+       "kilde": "forskrift-2025-09-26-1961",
+       "eid": "§17/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2025-09-26-1961",
+       "eid": "§11/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "rettshjelpsloven § 16 fjerde ledd; rettshjelpsforskriften § 17 andre ledd og § 11 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova og forskrifta legg avgjerda i desse sakene til statsforvaltaren."
+    },
+    {
+     "nokkel": "endre-utvida-bevilling",
+     "type": "endre",
+     "utfort_av": "tredjepart",
+     "tittel": "Søkje om utvida bevilling til fri sakførsel",
+     "beskrivelse": "Advokaten søkjer om å utvide bevillinga når timebruken overstig stykkprisen med meir enn 50 prosent og det ligg føre særlege omstende.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2025-09-26-1961",
+       "eid": "§19/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "rettshjelpsforskriften § 19",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigen regel om utvida bevilling; usikkert om ho er praktisk for saker etter § 16 fjerde ledd, der stykkpris sjeldan gjeld."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fri sakførsel",
+     "beskrivelse": "Vedtak frå andre enn domstolane kan påklagast til Statens sivilrettsforvaltning etter reglane i forvaltningsloven.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2025-09-26-1961",
+       "eid": "§20/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "rettshjelpsforskriften § 20 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigen klageregel for vedtak om fri sakførsel."
+    }
+   ]
+  },
+  {
+   "id": "sf:askespredning",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om å få oska spreidd etter eigen død",
+     "beskrivelse": "Ein person som har fylt 15 år, søkjer statsforvaltaren om løyve til at den som skal syte for gravferda, kan spreie oska for vinden. Statsforvaltaren kan setje vilkår.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§20/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 20 andre ledd første punktum",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir statsforvaltaren kompetanse etter søknad, og skjemaet «Askespredning etter min død» realiserer han."
+    },
+    {
+     "nokkel": "soke-etterlatne",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om oskespreiing etter dødsfall",
+     "beskrivelse": "Etter dødsfallet kan den som skal syte for gravferda, søkje når det blir godtgjort at avdøde ønskte oskespreiing, eller når nærmaste etterlatne ønskjer det for eit barn.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§20/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 20 andre ledd andre og tredje punktum",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova opnar for søknad etter dødsfallet, og fleire skjema gjeld søknad frå pårørande."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om oskespreiing",
+     "beskrivelse": "Søkjaren kan klage på statsforvaltaren sitt enkeltvedtak til departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§24/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 24 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Gravplassloven har eigen klageregel for vedtak statsforvaltaren gjer etter lova."
+    }
+   ]
+  },
+  {
+   "id": "sf:privat-gravsted",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om privat gravstad for urne",
+     "beskrivelse": "Ein privatperson søkjer statsforvaltaren om løyve til å anleggje gravstad for askeurne på eigna stad. Løyve krev særlege grunnar og kan få vilkår.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§20/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 20 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova legg avgjerda til statsforvaltaren."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om privat gravstad",
+     "beskrivelse": "Søkjaren kan klage på statsforvaltaren sitt enkeltvedtak til departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§24/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 24 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Gravplassloven har eigen klageregel for vedtak statsforvaltaren gjer etter lova."
+    }
+   ]
+  },
+  {
+   "id": "sf:gravplass-styring",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-godkjenning-vedtekter",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Sende gravplassvedtekter til godkjenning",
+     "beskrivelse": "Gravplassmyndigheita fastset vedtekter for gravplassane og sender dei til statsforvaltaren, som skal godkjenne dei.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§21/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 21 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova krev at vedtektene blir godkjende av statsforvaltaren før dei gjeld."
+    },
+    {
+     "nokkel": "soke-loyve",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om løyve til anlegg, utviding eller vesentleg endring av gravplass",
+     "beskrivelse": "Etter tilslutning frå kommunen søkjer gravplassmyndigheita statsforvaltaren om løyve til anlegg, utviding, nedlegging eller vesentleg endring av gravplass og bygningar på gravplass.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova krev løyve frå statsforvaltaren."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om løyve etter § 4",
+     "beskrivelse": "Gravplassmyndigheita kan klage på statsforvaltaren sitt enkeltvedtak om løyve til departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-1996-06-07-32",
+       "eid": "§24/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "gravplassloven § 24 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Løyvet er eit enkeltvedtak etter lova; godkjenning av vedtekter er ikkje teke med under klage fordi vedtektene er forskrift."
+    }
+   ]
+  },
+  {
+   "id": "sf:trossamfunn",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "registrere",
+     "type": "registrere",
+     "utfort_av": "soker",
+     "tittel": "Søkje om registrering som tros- eller livssynssamfunn",
+     "beskrivelse": "Samfunnet sender registreringssøknad med medlemsliste gjennom den digitale løysinga til statsforvaltaren, som avgjer om samfunnet blir registrert.",
+     "hjemler": [
+      {
+       "kilde": "lov-2020-04-24-31",
+       "eid": "§4/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2020-12-18-2825",
+       "eid": "§3/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2020-12-18-2825",
+       "eid": "§3/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "trossamfunnsloven § 4 første ledd; trossamfunnsforskriften § 3 første og tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova og forskrifta regulerer registrering; type «registrere» fordi resultatet er innføring som registrert samfunn."
+    },
+    {
+     "nokkel": "soke-tilskot",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Krevje årleg statstilskot",
+     "beskrivelse": "Registrerte samfunn krev tilskot innan 1. mars med liste over medlemmene. Statsforvaltaren reknar ut og betaler tilskotet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2020-04-24-31",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2020-12-18-2825",
+       "eid": "§7/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2020-12-18-2825",
+       "eid": "§7/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "trossamfunnsloven § 5 første ledd; trossamfunnsforskriften § 7 første og fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir krav på tilskot, og forskrifta regulerer kravet."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Sende årsrapport og rekneskap",
+     "beskrivelse": "Samfunn som får tilskot, sender årleg rekneskap og rapport om verksemda til statsforvaltaren innan 10. april.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2020-12-18-2825",
+       "eid": "§13/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2020-12-18-2825",
+       "eid": "§13/ledd-4"
+      },
+      {
+       "kilde": "forskrift-2020-12-18-2825",
+       "eid": "§15/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "trossamfunnsforskriften § 13 andre og fjerde ledd og § 15",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta pålegg årleg rapportering, og tilskot føreset at ho er oppfylt (§ 7 sjuande ledd)."
+    },
+    {
+     "nokkel": "melde-endring",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde endringar i registrerte opplysningar",
+     "beskrivelse": "Samfunnet skal utan ugrunna opphald melde frå til statsforvaltaren om endringar i opplysningane som låg til grunn for registreringa.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2020-12-18-2825",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "trossamfunnsforskriften § 5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har ei eiga meldeplikt."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om registrering eller tilskot",
+     "beskrivelse": "Samfunnet kan klage på statsforvaltaren sitt vedtak til overordna organ.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova og forskrifta peikar ikkje ut klageinstans (forskrifta § 9 tredje ledd føreset at klage finst), så forvaltningsloven § 28 første ledd gjeld."
+    }
+   ]
+  },
+  {
+   "id": "sf:partistotte",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om statleg partistøtte for kommune- eller fylkesorganisasjon",
+     "beskrivelse": "Kommune- og fylkesorganisasjonen til eit parti, og fylkesungdomsorganisasjonen, søkjer statsforvaltaren om stemmestøtte og grunnstøtte. Søknaden første år etter eit val gjeld heile valperioden.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-102",
+       "eid": "§13/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-102",
+       "eid": "§13/ledd-3"
+      },
+      {
+       "kilde": "lov-2005-06-17-102",
+       "eid": "§12/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-102",
+       "eid": "§12/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "partiloven § 13 første og tredje ledd og § 12 første og fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Partiloven gir rett til å søkje og seier at søknaden skal sendast til statsforvaltaren."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om partistøtte",
+     "beskrivelse": "Vedtaket kan påklagast til Partilovnemnda innan tre veker.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-102",
+       "eid": "§15/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "partiloven § 15 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Partiloven har eigen klageregel for vedtak om statsstøtte."
+    }
+   ]
+  },
+  {
+   "id": "sf:teieplikt",
+   "gruppe": "statsforvalter",
+   "merknad": "Klage er ikkje teken med: nektar statsforvaltaren samtykke, kan retten sjølv ved kjennelse bestemme at forklaringa skal givast (straffeprosessloven § 118 andre ledd, tvisteloven § 22-3 tredje ledd). Delegasjonsvedtaka finst ikkje i korpuset.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om samtykke til vitneprov utan hinder av teieplikt",
+     "beskrivelse": "Retten eller ein part ber om samtykke til at eit vitne med lovbestemt teieplikt kan forklare seg, eller at eit bevis kan førast. Statsforvaltaren avgjer etter delegasjon frå departementet; samtykke kan berre nektast på dei vilkåra lova set.",
+     "hjemler": [
+      {
+       "kilde": "lov-1981-05-22-25",
+       "eid": "§118/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-90",
+       "eid": "§22-3/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "straffeprosessloven § 118 første ledd; tvisteloven § 22-3 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lovene krev samtykke frå departementet, og skjemaet «Fritak frå teieplikt» realiserer førespurnaden."
+    }
+   ]
+  },
+  {
+   "id": "sf:forliksrad",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde-val",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Innberette val av forliksrådsmedlemmer",
+     "beskrivelse": "Kommunen innberettar valet av forliksrådsmedlemmer til statsforvaltaren. Er valet lovleg, oppnemner statsforvaltaren dei valde; elles pålegg han nytt val.",
+     "hjemler": [
+      {
+       "kilde": "lov-1915-08-13-5",
+       "eid": "§58/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "domstolloven § 58 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova pålegg innberetning, og skjemaet «Forliksrådsmedlemmer» blir brukt av mange kommunar."
+    },
+    {
+     "nokkel": "soke-stadfortredar",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om oppnemning av stadfortredar",
+     "beskrivelse": "Når forfall gjer at forliksrådet ikkje kan halde vedtaksført møte, kan statsforvaltaren oppnemne stadfortredarar for ei sak eller i inntil tre månader.",
+     "hjemler": [
+      {
+       "kilde": "lov-1915-08-13-5",
+       "eid": "§59/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "domstolloven § 59 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir statsforvaltaren kompetansen, og skjemaet «Forliksråd, stadfortredar for ein kort periode» realiserer førespurnaden."
+    },
+    {
+     "nokkel": "melde-forsikring",
+     "type": "melde",
+     "utfort_av": "tredjepart",
+     "tittel": "Sende dommarforsikring",
+     "beskrivelse": "Kvar forliksrådsdommar gir skriftleg forsikring om å oppfylle pliktene sine samvitsfullt, og forsikringa blir send til statsforvaltaren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1915-08-13-5",
+       "eid": "§60/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "domstolloven § 60",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova pålegg forsikringa og seier ho skal sendast statsforvaltaren; ho blir gitt av det enkelte medlemmet, ikkje kommunen."
+    }
+   ]
+  },
+  {
+   "id": "sf:vergemal-voksen",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Begjære verjemål",
+     "beskrivelse": "Personen sjølv, nærståande, verja eller behandlande lege kan begjære oppretting eller endring av verjemål. Begjæringa skal grunngivast, og statsforvaltaren gjer vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§56/ledd-1"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§56/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2013-02-15-201",
+       "eid": "§11/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 56 første og andre ledd; vergemålsforskriften § 11",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir rett til å begjære verjemål; skjemaet «Verjemål, søk om å få oppretta» realiserer begjæringa."
+    },
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykkje til verjemålet",
+     "beskrivelse": "Den som ønskjer verje, samtykkjer skriftleg til opprettinga, omfanget og kven som skal vere verje.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§20/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 20 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Verjemålet er frivillig og krev skriftleg samtykke; skjemaet «Verjemål, samtykkeerklæring» realiserer det."
+    },
+    {
+     "nokkel": "trekke-samtykke",
+     "type": "trekke_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Trekkje tilbake samtykket til verjemålet",
+     "beskrivelse": "Trekkjer personen tilbake samtykket, skal statsforvaltaren oppheve verjemålet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§63/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 63 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova knyter ein eigen rettsverknad til at samtykket blir trekt tilbake."
+    },
+    {
+     "nokkel": "soke-samtykke-disposisjon",
+     "type": "soke",
+     "utfort_av": "tredjepart",
+     "tittel": "Søkje statsforvaltaren om samtykke til disposisjon",
+     "beskrivelse": "Verja søkjer samtykke før visse disposisjonar, til dømes sal av fast eigedom, utleige eller opptak av gjeld.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§39/ledd-1"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§40/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 39 første ledd og § 40 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova krev samtykke frå statsforvaltaren; samleskjemaet for statsforvaltaren si godkjenning realiserer det. Verja er tredjepart."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "tredjepart",
+     "tittel": "Sende årleg verjerapport",
+     "beskrivelse": "Verja som forvaltar eigedelar, stadfestar årleg at dei er forvalta i samsvar med regelverket, innan 30. april.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2013-02-15-201",
+       "eid": "§20/ledd-3"
+      },
+      {
+       "kilde": "forskrift-2013-02-15-201",
+       "eid": "§22/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsforskriften § 20 tredje ledd og § 22 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta pålegg årleg rapportering, og skjemaet «Verjemål, årleg verjerapport» realiserer det."
+    },
+    {
+     "nokkel": "soke-godtgjering",
+     "type": "soke",
+     "utfort_av": "tredjepart",
+     "tittel": "Søkje om verjegodtgjering",
+     "beskrivelse": "Verja søkjer om godtgjering og dekning av utgifter for vergeoppdraget.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§30/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2013-02-15-201",
+       "eid": "§16/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 30 første ledd; vergemålsforskriften § 16 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta seier godtgjering blir gitt etter søknad, og skjemaet «Verjegodtgjering» realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om verjemål",
+     "beskrivelse": "Personen, verja, den som har begjært verjemålet og nærståande kan klage på vedtak om oppretting til den sentrale verjemålsmyndigheita (Statens sivilrettsforvaltning). Verja kan òg klage på andre vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§64/ledd-1"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§47/ledd-3"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 64 første ledd, § 47 tredje ledd og § 7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vergemålsloven har eigne klagereglar."
+    }
+   ]
+  },
+  {
+   "id": "sf:vergemal-mindrearig",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-verje",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om ny eller mellombels verje for mindreårig",
+     "beskrivelse": "Når den mindreårige er utan fungerande verje, oppnemner statsforvaltaren ny eller mellombels verje, av eige tiltak eller etter førespurnad.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova pålegg statsforvaltaren å oppnemne verje; skjemaet «Verjemål for mindreårig person» realiserer førespurnaden."
+    },
+    {
+     "nokkel": "soke-avgjerd-usemje",
+     "type": "soke",
+     "utfort_av": "tredjepart",
+     "tittel": "Be statsforvaltaren avgjere usemje mellom verjene",
+     "beskrivelse": "Blir verjene (foreldra) ikkje samde i eit spørsmål av betydning for den mindreårige, avgjer statsforvaltaren spørsmålet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§18/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 18 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir statsforvaltaren avgjerdsmyndigheit ved usemje; verjene er tredjepart i høve til den mindreårige."
+    },
+    {
+     "nokkel": "soke-samtykke-disposisjon",
+     "type": "soke",
+     "utfort_av": "tredjepart",
+     "tittel": "Søkje statsforvaltaren om samtykke til disposisjon",
+     "beskrivelse": "Verja søkjer samtykke før visse disposisjonar på vegner av den mindreårige, til dømes sal av fast eigedom eller opptak av gjeld.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§39/ledd-1"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§40/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 39 første ledd og § 40 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova krev samtykke, og samleskjemaet for statsforvaltaren si godkjenning er kopla til masteren."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "tredjepart",
+     "tittel": "Klage på vedtak frå statsforvaltaren",
+     "beskrivelse": "Verja kan klage på statsforvaltaren sitt vedtak til den sentrale verjemålsmyndigheita (Statens sivilrettsforvaltning).",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§47/ledd-3"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 47 tredje ledd og § 7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vergemålsloven har eigen klageregel."
+    }
+   ]
+  },
+  {
+   "id": "sf:fremtidsfullmakt",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "varsle",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Varsle fullmaktsgivaren og dei nærmaste om at fullmakta har tredd i kraft",
+     "beskrivelse": "Fullmektigen skal snarast underrette fullmaktsgivaren og nærmaste pårørande om at framtidsfullmakta har tredd i kraft og om innhaldet; prov for varslinga skal leggjast fram ved stadfesting.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§83/ledd-2"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§84/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 83 andre ledd og § 84 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova pålegg varsling, og skjemaet «Erklæring for varsling av fullmaktsgiver og pårørende» realiserer det."
+    },
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om stadfesting av framtidsfullmakt",
+     "beskrivelse": "Fullmektigen ber statsforvaltaren stadfeste at framtidsfullmakta har tredd i kraft, og legg fram fullmakta, prov for varsling og legeerklæring. Ved stadfesting får fullmektigen attest.",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§84/ledd-1"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§84/ledd-3"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§84/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 84 første, tredje og fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir fullmektigen rett til å be om stadfesting."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om stadfesting",
+     "beskrivelse": "Avslag på stadfesting kan påklagast til den sentrale verjemålsmyndigheita (Statens sivilrettsforvaltning).",
+     "hjemler": [
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "vergemålsloven § 7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova legg klager over statsforvaltaren sine vedtak etter vergemålsloven til den sentrale verjemålsmyndigheita."
+    }
+   ]
+  },
+  {
+   "id": "sf:representant-ema",
+   "gruppe": "statsforvalter",
+   "merknad": "Oppnemninga skjer av eige tiltak (§ 98 b); skjemaet «Melding om behov for representant/verge» er berre eitt, og ingen meldeplikt er funnen i korpuset, så det er ikkje teke med som hending.",
+   "hendelser": [
+    {
+     "nokkel": "soke-godtgjering",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om godtgjering og utgiftsdekning som representant",
+     "beskrivelse": "Representanten krev godtgjering etter faste satsar eller timesats, og kan søkje om dekning av utgifter som går vesentleg ut over dei faste satsane. Statsforvaltaren i verjemålsdistriktet betaler.",
+     "hjemler": [
+      {
+       "kilde": "lov-2008-05-15-35",
+       "eid": "§98f/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2009-10-15-1286",
+       "eid": "§17-34/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2009-10-15-1286",
+       "eid": "§17-35/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "utlendingsloven § 98 f første ledd; utlendingsforskriften § 17-34 og § 17-35 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir krav på godtgjering, og to skjema gjeld godtgjering og utgiftsdekning."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om representant eller godtgjering",
+     "beskrivelse": "Klage på statsforvaltaren sitt vedtak går truleg til den sentrale verjemålsmyndigheita, fordi vergemålsloven gjeld så langt han passar.",
+     "hjemler": [
+      {
+       "kilde": "lov-2008-05-15-35",
+       "eid": "§98a/ledd-4"
+      },
+      {
+       "kilde": "lov-2010-03-26-9",
+       "eid": "§7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "utlendingsloven § 98 a fjerde ledd, jf. vergemålsloven § 7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Usikker: utlendingsloven § 76 gjeld vedtak etter utlendingslova generelt, men representantordninga er knytt til vergemålsloven gjennom § 98 a fjerde ledd."
+    }
+   ]
+  },
+  {
+   "id": "sf:tilsynssak-helse",
+   "gruppe": "statsforvalter",
+   "merknad": "Klage er ikkje teken med: tilsynsvurderinga er ikkje eit enkeltvedtak, og klagereglane gjeld ikkje (§ 7-4 a sjette ledd).",
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Be om tilsyn (anmodning om vurdering av pliktbrot)",
+     "beskrivelse": "Pasienten, brukaren eller pårørande ber statsforvaltaren vurdere om helse- og omsorgstenesta har brote pliktene sine. Statsforvaltaren vurderer korleis saka skal følgjast opp.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-4/ledd-1"
+      },
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-4a/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-4 første ledd og § 7-4 a andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova gir rett til å be om tilsyn; type «melde» fordi parten melder frå om eit forhold utan å krevje eit enkeltvedtak."
+    },
+    {
+     "nokkel": "be-om-innsyn",
+     "type": "be_om_innsyn",
+     "utfort_av": "soker",
+     "tittel": "Få innsyn i saksdokumenta og uttale seg",
+     "beskrivelse": "Den som har bede om tilsyn, får innsyn i relevante saksdokument og høve til å uttale seg, så langt teieplikta ikkje er til hinder.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-4a/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-4 a fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Særlova har ein eigen innsynsregel for denne saksgangen, som elles ikkje er ei klagesak."
+    }
+   ]
+  },
+  {
+   "id": "sf:tvang-hol9",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-overproving",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Sende vedtak om tvang og makt til overprøving",
+     "beskrivelse": "Kommunen sender vedtak om tvang etter § 9-5 tredje ledd bokstav b og c til statsforvaltaren, og samstundes til spesialisthelsetenesta, verja og pårørande. Vedtaket kan ikkje setjast i verk før statsforvaltaren har godkjent det.",
+     "hjemler": [
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§9-7/ledd-4"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§9-8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-7 fjerde ledd og § 9-8",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova pålegg kommunen å sende vedtaket og statsforvaltaren å overprøve det; type «soke» fordi kommunen treng godkjenning før iverksetjing."
+    },
+    {
+     "nokkel": "soke-dispensasjon",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om dispensasjon frå utdanningskravet",
+     "beskrivelse": "Kommunen søkjer om dispensasjon frå kravet om utdanning for tenesteytarane som gjennomfører tiltaket. Statsforvaltaren kan gi dispensasjon i særlege tilfelle.",
+     "hjemler": [
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§9-9/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-9 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova legg dispensasjonskompetansen til statsforvaltaren."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "tredjepart",
+     "tittel": "Klage på overprøvd vedtak",
+     "beskrivelse": "Brukaren eller pasienten, verja og pårørande kan klage på vedtak statsforvaltaren har overprøvd, til barneverns- og helsenemnda innan tre veker. Statsforvaltaren førebur klagesaka.",
+     "hjemler": [
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§9-11/ledd-2"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§9-11/ledd-5"
+      }
+     ],
+     "hjemmel_tekst": "helse- og omsorgstjenesteloven § 9-11 andre og femte ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Særlova har eigen klageregel; utført av tredjepart fordi tenesta er retta mot kommunen, medan klageretten ligg hos brukaren og dei nærmaste."
+    }
+   ]
+  },
+  {
+   "id": "sf:helsekrav-petroleum",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Bringe helseerklæringa inn for overprøving eller søkje dispensasjon",
+     "beskrivelse": "Arbeidstakaren fremjar saka for petroleums- eller dykkarlegen som utferda erklæringa; legen sender henne med utfyllande opplysningar til Statsforvaltaren i Rogaland, som avgjer om helsekrava er oppfylte eller om det kan givast dispensasjon.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2010-12-20-1780",
+       "eid": "§17/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2010-12-20-1780",
+       "eid": "§17/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2010-12-20-1780",
+       "eid": "§17/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om helsekrav for personer i arbeid på innretninger i petroleumsvirksomheten § 17 første til tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta gir rett til overprøving og regulerer saksgangen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtaket frå Statsforvaltaren i Rogaland",
+     "beskrivelse": "Vedtaket kan påklagast til ei klagenemnd innan tre veker; klagen blir send til Statsforvaltaren i Rogaland.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2010-12-20-1780",
+       "eid": "§17/ledd-4"
+      },
+      {
+       "kilde": "forskrift-2010-12-20-1780",
+       "eid": "§17/ledd-5"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om helsekrav for personer i arbeid på innretninger i petroleumsvirksomheten § 17 fjerde og femte ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigen klageregel."
+    }
+   ]
+  },
+  {
+   "id": "sf:forerkort-helse",
+   "gruppe": "statsforvalter",
+   "merknad": "Vedlegg 1 § 7 (sjølve søknads- og dispensasjonsregelen) finst berre som tom inndeling i korpuset; hjemmelen er derfor sett til § 14-3 andre ledd.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søkje om dispensasjon frå helsekrava for førarkort",
+     "beskrivelse": "Den som ikkje fyller helsekrava, søkjer statsforvaltaren på bustaden sin om dispensasjon. Dispensasjon blir berre gitt når avslag vil vere openbert urimeleg og det er trafikksikkert.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-01-19-298",
+       "eid": "§14-3/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "førerkortforskriften § 14-3 andre ledd, jf. vedlegg 1 § 7",
+     "grunnlag": "lov",
+     "begrunnelse": "Søknadsregelen står i vedlegg 1 § 7, som ikkje kan koplast i korpuset; § 14-3 andre ledd viser dit."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om dispensasjon",
+     "beskrivelse": "Klage over statsforvaltaren sitt vedtak etter vedlegg 1 § 7 blir avgjord av Helseklage.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-01-19-298",
+       "eid": "§14-1/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "førerkortforskriften § 14-1 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskrifta har eigen klageregel som peikar ut Helseklage."
+    }
+   ]
+  },
+  {
+   "id": "sf:skolemiljo-handheving",
+   "gruppe": "statsforvalter",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde skolemiljøsak til statsforvaltaren",
+     "beskrivelse": "Eleven eller foreldra melder saka til statsforvaltaren etter at ho er teken opp med rektor. Statsforvaltaren avgjer om skolen har oppfylt aktivitetsplikta.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§12-6/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§12-6/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 12-6 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova bruker sjølv ordet «melde», og meldeskjemaet for mobbing og dårleg skolemiljø er kopla til mange statsforvaltarar."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak i skolemiljøsak",
+     "beskrivelse": "Avgjerda er eit enkeltvedtak som eleven eller foreldra (og kommunen eller fylkeskommunen) kan klage på. Departementet er klageinstans, og oppgåva er delegert til Utdanningsdirektoratet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§12-6/ledd-5"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 12-6 femte ledd og § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Lova slår fast at avgjerda er eit enkeltvedtak, og § 29-1 peikar ut klageinstansen."
+    }
+   ]
+  }
+ ]
+}

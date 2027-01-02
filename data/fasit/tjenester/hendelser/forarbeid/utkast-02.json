@@ -1,0 +1,1765 @@
+{
+ "batch": 2,
+ "laget_av": "ki-modellerer",
+ "mastere": [
+  {
+   "id": "ho-parorende-veiledning",
+   "gruppe": "kommune",
+   "merknad": "Skjemaene er påmeldinger til pårørendeskole; den formelle retten er kravet om tiltak etter pbrl. § 2-8.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om pårørendestøtte (opplæring og veiledning)",
+     "beskrivelse": "Den som har særlig tyngende omsorgsarbeid, ber kommunen om opplæring og veiledning, i praksis ofte ved påmelding til pårørendeskole eller kurs. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-8/ledd-1"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-8 første ledd; helse- og omsorgstjenesteloven § 3-6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 2-8 gir pårørende rett til å kreve vedtak om tiltak, og hol. § 3-6 nevner opplæring og veiledning; fem skjema for påmelding viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over avslag eller mangelfull pårørendestøtte. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-langtid",
+   "gruppe": "kommune",
+   "merknad": "Kommunens tildelingsforskrift (hol. § 3-2 a andre ledd) gir nærmere regler; venteliste er en del av vedtaket, ikke egen hendelse.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om langtidsopphold i sykehjem eller heldøgns omsorgsbolig",
+     "beskrivelse": "Pasienten eller brukeren (eller pårørende med fullmakt) søker kommunen om langtidsopphold. Kommunen treffer enkeltvedtak etter en helse- og omsorgsfaglig vurdering.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1e/ledd-1"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-2a/ledd-1"
+      },
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-7/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 e første ledd og § 2-7 andre ledd; helse- og omsorgstjenesteloven § 3-2 a første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 2-1 e gir rett til opphold, og § 2-7 andre ledd gjør vedtak etter hol. § 3-2 a til enkeltvedtak med forvaltningslovens regler."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over vedtak om langtidsopphold. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-korttid",
+   "gruppe": "kommune",
+   "merknad": "Ingen skjema koblet; hendelsene bygger på loven.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om korttidsopphold i institusjon",
+     "beskrivelse": "Pasienten eller brukeren ber kommunen om tidsbegrenset opphold for utredning, behandling, rehabilitering eller avlastning. Kommunen avgjør; opphold ut over to uker gir enkeltvedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-2/ledd-1"
+      },
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-7/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 andre ledd og § 2-7 andre ledd; helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav c",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten til nødvendige tjenester står i pbrl. § 2-1 andre ledd, og § 2-7 andre ledd nevner plass i institusjon (hol. § 3-2 første ledd nr. 6 bokstav c) uttrykkelig."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over vedtak om korttidsopphold. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-ohd",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelser: døgnopphold for øyeblikkelig hjelp besluttes av lege eller legevakt uten søknad, og det treffes ikke enkeltvedtak (pbrl. § 2-7). Ingen skjema koblet.",
+   "hendelser": []
+  },
+  {
+   "id": "ho-dagaktivitet-demens",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om plass i dagaktivitetstilbud",
+     "beskrivelse": "Den hjemmeboende personen med demens, eller pårørende på vegne av vedkommende, søker kommunen om plass i dagaktivitetstilbud. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 andre ledd; helse- og omsorgstjenesteloven § 3-2 første ledd nr. 7",
+     "grunnlag": "lov",
+     "begrunnelse": "Hol. § 3-2 første ledd nr. 7 pålegger tilbudet, og pbrl. § 2-1 andre ledd gir rett til nødvendige tjenester; skjemaet for påmelding viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over avslag på plass i dagaktivitetstilbud. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-hjelpemidler",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om korttidslån av hjelpemiddel",
+     "beskrivelse": "Personen med midlertidig behov (eller helsepersonell på vegne av vedkommende) ber kommunen om hjelpemiddel. Kommunen vurderer behovet og låner ut.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2011-12-16-1256",
+       "eid": "§9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 andre ledd; forskrift om habilitering, rehabilitering og koordinator § 9",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 9 pålegger kommunen å formidle nødvendige hjelpemidler, og skjemaene «Søknad om hjelpemidler» viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over avslag på hjelpemiddel. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-rehab",
+   "gruppe": "kommune",
+   "merknad": "Mange skjema er henvisninger som fylles ut av fastlege eller annet helsepersonell; selvhenvisning er vanlig.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om eller henvises til habilitering og rehabilitering",
+     "beskrivelse": "Pasienten, foresatte eller helsepersonell ber kommunen om fysio-, ergoterapi eller rehabilitering. Kommunen utreder og avgjør tilbudet.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-2/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2011-12-16-1256",
+       "eid": "§5/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 andre ledd; helse- og omsorgstjenesteloven § 3-2 første ledd nr. 5; forskrift om habilitering, rehabilitering og koordinator § 5 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 5 andre ledd pålegger utredning og oppfølging ved behov for rehabilitering; 78 skjema viser søknad og henvisning."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over avslag eller mangelfullt rehabiliteringstilbud. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-psykisk-rus",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om psykisk helse- eller rustjeneste",
+     "beskrivelse": "Innbyggeren, foresatte eller helsepersonell tar kontakt eller søker om hjelp (ofte selvhenvisning, for eksempel Rask psykisk helsehjelp). Kommunen vurderer og gir tilbud eller vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 andre ledd; helse- og omsorgstjenesteloven § 3-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten til nødvendige helse- og omsorgstjenester gjelder også psykisk helse og rus; 55 skjema for søknad og henvendelse viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over avslag eller mangelfullt tilbud om psykisk helse- eller rustjenester. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-ip",
+   "gruppe": "kommune",
+   "merknad": "Når planen også omfatter sosiale tjenester (sotjl. § 28), går klage etter sotjl. § 47. Samtykkeerklæring finnes i skjemaene, men regelen om samtykke står i forskrift som ikke er i korpuset.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om individuell plan",
+     "beskrivelse": "Pasienten eller brukeren (eller foresatte) ber kommunen, ofte koordinerende enhet, om å få utarbeidet individuell plan. Kommunen avgjør om vilkårene er oppfylt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-5/ledd-1"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§7-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-5; helse- og omsorgstjenesteloven § 7-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 2-5 gir rett til individuell plan, og 43 skjema for søknad og melding viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over avslag på individuell plan. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-koordinator",
+   "gruppe": "kommune",
+   "merknad": "Skjema for bytte av koordinator finnes, men bare hos én kommune.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om koordinator",
+     "beskrivelse": "Pasienten eller brukeren ber kommunen om å få oppnevnt koordinator. Kommunen, ofte koordinerende enhet, avgjør og oppnevner.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-5b/ledd-1"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-5 b; helse- og omsorgstjenesteloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 2-5 b gir rett til koordinator, og 33 skjema for søknad viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over avslag på koordinator. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-barnekoordinator",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om barnekoordinator",
+     "beskrivelse": "Foreldrene, eller den som samtykker på vegne av barnet, ber kommunen om barnekoordinator. Kommunen skal oppnevne når vilkårene er oppfylt og familien ønsker det.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-5c/ledd-1"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§7-2a/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-5 c; helse- og omsorgstjenesteloven § 7-2 a første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 2-5 c gir rett til barnekoordinator, og hol. § 7-2 a knytter oppnevningen til foreldrenes ønske; 21 skjema viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over avslag på barnekoordinator. Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, som gir klagerett når rettighetene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-helsestasjon",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelser: helsestasjonen er et lavterskeltilbud uten søknad eller vedtak. Skjemaene er helseopplysninger og kurs, ikke egne hendelser med hjemmel. Samtykke til vaksinasjon ligger under ho-vaksine.",
+   "hendelser": []
+  },
+  {
+   "id": "ho-skolehelse",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelser: lavterskeltilbud uten søknad eller vedtak, og ingen skjema koblet.",
+   "hendelser": []
+  },
+  {
+   "id": "ho-svangerskap",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelser: svangerskaps- og barselomsorgen er et tilbud uten søknad eller vedtak; de tre skjemaene (hos hver sin kommune) gir ikke tydelig praksis.",
+   "hendelser": []
+  },
+  {
+   "id": "ho-fastlege",
+   "gruppe": "kommune",
+   "merknad": "Bytte av fastlege skjer i praksis på helsenorge.no (Helfo), ikke i kommunens egne skjema. De to kommunale skjemaene er tilbakemeldinger om fastlegen.",
+   "hendelser": [
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Bytte fastlege",
+     "beskrivelse": "Innbyggeren som står på en fastleges liste, bytter til en annen fastlege med ledig plass, inntil to ganger i året.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1c/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2012-08-29-843",
+       "eid": "§6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 c andre ledd; forskrift om pasient- og brukerrettigheter i fastlegeordningen § 6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten til å skifte fastlege er en egen lovfestet hendelse i ordningen."
+    }
+   ]
+  },
+  {
+   "id": "ho-legevakt",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage til statsforvalteren",
+     "beskrivelse": "Pasienten, brukeren eller representanten klager over legevaktens hjelp (retten til øyeblikkelig hjelp etter pbrl. § 2-1 første ledd). Klagen sendes til kommunen, som vurderer saken på nytt før den går til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med pbrl. § 7-2, og skjemaet «Tilbakemelding, klage eller ønsket vurdering – Legevakt» viser praksis."
+    }
+   ]
+  },
+  {
+   "id": "ho-vaksine",
+   "gruppe": "kommune",
+   "merknad": "Skjema for timebestilling gjelder covid-19 og er utdatert; derfor ingen bestillingshendelse.",
+   "hendelser": [
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til vaksinering av barn",
+     "beskrivelse": "Den som har foreldreansvaret samtykker til vaksinering etter barnevaksinasjonsprogrammet, ofte på samtykkeskjema fra helsestasjon eller skolehelsetjeneste.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§4-4/ledd-2"
+      },
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§4-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 4-4 andre ledd og § 4-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 4-4 andre ledd krever uttrykkelig samtykke fra den med foreldreansvar ved vaksinasjon i barnevaksinasjonsprogrammet; flere samtykkeskjema viser praksis."
+    }
+   ]
+  },
+  {
+   "id": "ho-tuberkulose",
+   "gruppe": "kommune",
+   "merknad": "Fritak fra plikten kan gis ved vedtak av kommunelegen, med klage til statsforvalteren (tuberkuloseforskriften § 3-4), men det er ikke søknadsbasert og ingen skjema er koblet; derfor ikke tatt med.",
+   "hendelser": [
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Gjennomgå pliktig tuberkuloseundersøkelse",
+     "beskrivelse": "Personer i målgruppene (blant annet flyktninger, asylsøkere og visse arbeidstakere fra land med høy forekomst) blir undersøkt av kommunen; flyktninger og asylsøkere innen fjorten dager etter innreise.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2009-02-13-205",
+       "eid": "§3-1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2009-02-13-205",
+       "eid": "§3-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "tuberkuloseforskriften § 3-1 første ledd og § 3-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger plikt til å gjennomgå undersøkelse, og kommunen gjennomfører den."
+    }
+   ]
+  },
+  {
+   "id": "ho-innsatte",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelser: tjenestene ytes i fengselet uten egen søknad, og ingen skjema er koblet.",
+   "hendelser": []
+  },
+  {
+   "id": "ho-omsorgsbolig",
+   "gruppe": "kommune",
+   "merknad": "Gjelder søknaden heldøgns omsorgsbolig (hol. § 3-2 a), følger den ho-langtid med klage etter pbrl. § 7-2.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om omsorgsbolig",
+     "beskrivelse": "Den som trenger tilrettelagt bolig søker kommunen om omsorgsbolig. Kommunen tar stilling til om personen er vanskeligstilt og treffer enkeltvedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2022-12-20-121",
+       "eid": "§7/ledd-1"
+      },
+      {
+       "kilde": "lov-2022-12-20-121",
+       "eid": "§6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "boligsosialloven § 7 første ledd og § 6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Bsl. § 7 første ledd gjør avgjørelsen om bistand til enkeltvedtak; 32 skjema for søknad viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om omsorgsbolig",
+     "beskrivelse": "Søkeren klager på kommunens vedtak om bistand. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2022-12-20-121",
+       "eid": "§7/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "boligsosialloven § 7 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Boligsosialloven har egen klageregel med statsforvalteren som klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "sos-okonomisk",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om økonomisk stønad",
+     "beskrivelse": "Den som ikke kan sørge for sitt livsopphold søker Nav-kontoret om økonomisk sosialhjelp. Kommunen (Nav) treffer enkeltvedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§18/ledd-1"
+      },
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§41/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 18 første ledd og § 41 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Sotjl. § 18 gir rett til stønad og § 41 gjør tildelingen til enkeltvedtak; 23 skjema viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om økonomisk stønad",
+     "beskrivelse": "Søkeren klager på kommunens (Nav-kontorets) enkeltvedtak om økonomisk stønad. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§47/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 47 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med sotjl. § 47, og tildeling av sosiale tjenester er enkeltvedtak (§ 41 andre ledd)."
+    }
+   ]
+  },
+  {
+   "id": "sos-sarlige",
+   "gruppe": "kommune",
+   "merknad": "Søknaden fremmes i praksis på samme skjema som økonomisk stønad.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om stønad i særlige tilfeller",
+     "beskrivelse": "Personen i en vanskelig livssituasjon søker Nav-kontoret om økonomisk hjelp. Kommunen avgjør etter skjønn.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§19/ledd-1"
+      },
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§41/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 19 første ledd og § 41 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Sotjl. § 19 hjemler stønaden, og tildelingen er enkeltvedtak etter § 41 andre ledd."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om stønad i særlige tilfeller",
+     "beskrivelse": "Søkeren klager på kommunens (Nav-kontorets) enkeltvedtak om stønad i særlige tilfeller. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§47/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 47 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med sotjl. § 47, og tildeling av sosiale tjenester er enkeltvedtak (§ 41 andre ledd)."
+    }
+   ]
+  },
+  {
+   "id": "sos-midlertidig-bolig",
+   "gruppe": "kommune",
+   "merknad": "Ingen skjema koblet; henvendelsen skjer ofte muntlig til Nav-kontoret.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om midlertidig botilbud",
+     "beskrivelse": "Den som ikke klarer å skaffe seg tak over hodet selv, ber Nav-kontoret om midlertidig botilbud. Kommunen treffer enkeltvedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§27/ledd-1"
+      },
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§41/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 27 og § 41 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Sotjl. § 27 pålegger kommunen å finne botilbud, og tildelingen er enkeltvedtak etter § 41 andre ledd."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om midlertidig botilbud",
+     "beskrivelse": "Søkeren klager på kommunens (Nav-kontorets) enkeltvedtak om midlertidig botilbud. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§47/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 47 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med sotjl. § 47, og tildeling av sosiale tjenester er enkeltvedtak (§ 41 andre ledd)."
+    }
+   ]
+  },
+  {
+   "id": "sos-kvp",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om kvalifiseringsprogram",
+     "beskrivelse": "Personen søker Nav-kontoret om deltakelse i kvalifiseringsprogram. Kommunen avgjør etter arbeidsevnevurdering og skal iverksette senest seks måneder etter søknaden.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§29/ledd-1"
+      },
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§31/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 29 første ledd og § 31",
+     "grunnlag": "lov",
+     "begrunnelse": "Sotjl. § 29 gir retten og § 31 knytter fristen til søknaden; skjemaene «Søknad om kvalifiseringsprogram» viser praksis."
+    },
+    {
+     "nokkel": "melde-fravaer",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fravær med egenmelding",
+     "beskrivelse": "Deltakeren melder fra til Nav-kontoret om sykdom eller skade som hindrer deltakelse, uten legeerklæring, for å beholde kvalifiseringsstønaden.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2011-12-21-1471",
+       "eid": "§6/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2011-12-21-1471",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om kvalifiseringsprogram og kvalifiseringsstønad § 6 første ledd og § 5",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften definerer egenmelding som en melding fra deltakeren; skjemaet «Egenmelding ved fravær fra kvalifiseringsprogram» finnes hos to enheter."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om kvalifiseringsprogram eller kvalifiseringsstønad",
+     "beskrivelse": "Søkeren klager på kommunens (Nav-kontorets) enkeltvedtak om kvalifiseringsprogram eller kvalifiseringsstønad. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§47/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 47 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med sotjl. § 47, og tildeling av sosiale tjenester er enkeltvedtak (§ 41 andre ledd)."
+    }
+   ]
+  },
+  {
+   "id": "sos-radgivning",
+   "gruppe": "kommune",
+   "merknad": "Klagen forutsetter at kommunen har truffet et enkeltvedtak om tjenesten; mye rådgivning gis uformelt uten vedtak.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om økonomisk rådgivning",
+     "beskrivelse": "Innbyggeren ber Nav-kontoret om opplysning, råd og veiledning, for eksempel gjeldsrådgivning. Kommunen avgjør om og hvordan hjelpen gis.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§17/ledd-1"
+      },
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§41/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 17 og § 41 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Sotjl. § 17 pålegger tjenesten, og sju skjema for søknad og timebestilling viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opplysning, råd og veiledning",
+     "beskrivelse": "Søkeren klager på kommunens (Nav-kontorets) enkeltvedtak om opplysning, råd og veiledning. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2009-12-18-131",
+       "eid": "§47/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "sosialtjenesteloven § 47 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med sotjl. § 47, og tildeling av sosiale tjenester er enkeltvedtak (§ 41 andre ledd)."
+    }
+   ]
+  },
+  {
+   "id": "bolig-bistand",
+   "gruppe": "kommune",
+   "merknad": "Skjema for bytte av bolig, fornyelse av leiekontrakt og dyrehold finnes, men er ikke modellert som egne hendelser.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om kommunal bolig eller annen boligbistand",
+     "beskrivelse": "Den vanskeligstilte ber kommunen om hjelp til å skaffe eller beholde bolig, ofte ved søknad om kommunal utleiebolig. Kommunen tar stilling til om personen er vanskeligstilt og treffer enkeltvedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2022-12-20-121",
+       "eid": "§7/ledd-1"
+      },
+      {
+       "kilde": "lov-2022-12-20-121",
+       "eid": "§6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "boligsosialloven § 7 første ledd og § 6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Bsl. § 7 første ledd gjør avgjørelsen til enkeltvedtak; over hundre søknadsskjema viser praksis."
+    },
+    {
+     "nokkel": "si-opp",
+     "type": "si_opp",
+     "utfort_av": "soker",
+     "tittel": "Si opp leieforholdet i kommunal bolig",
+     "beskrivelse": "Leieren sier opp leiekontrakten med kommunen som utleier, med den oppsigelsesfristen som følger av loven eller avtalen.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-03-26-17",
+       "eid": "§9-4/ledd-1"
+      },
+      {
+       "kilde": "lov-1999-03-26-17",
+       "eid": "§9-2/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "husleieloven § 9-4 første ledd og § 9-2 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Husleieloven gir leieren rett til å si opp; mange kommuner har eget skjema for oppsigelse av kommunal bolig."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om boligbistand",
+     "beskrivelse": "Søkeren klager på kommunens vedtak om å gi eller avslå bistand. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2022-12-20-121",
+       "eid": "§7/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "boligsosialloven § 7 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Boligsosialloven har egen klageregel med statsforvalteren som klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "bolig-startlan",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om startlån",
+     "beskrivelse": "Personen med langvarige problemer med boligfinansiering søker kommunen om startlån, vanligvis i Husbankens søknadsløsning. Kommunen behovsprøver og avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-11-18-1546",
+       "eid": "§5-2/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2019-11-18-1546",
+       "eid": "§5-4/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2019-11-18-1546",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om lån fra Husbanken § 5-2 andre ledd, § 5-4 første ledd og § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften regulerer kommunens tildeling og gjør søknadsreglene i kapittel 7 gjeldende for kommunen; mange skjema viser praksis."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Søke om endring av lånevilkår",
+     "beskrivelse": "Låntakeren ber kommunen om å endre vilkårene for startlånet, for eksempel avdragsfrihet eller betalingsutsettelse ved midlertidige betalingsvansker.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-11-18-1546",
+       "eid": "§8-8/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2019-11-18-1546",
+       "eid": "§5-2/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om lån fra Husbanken § 8-8 første ledd, jf. § 5-2 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 8-8 åpner for å fravike rente- og avdragsvilkår og gjelder tilsvarende for kommunen; seks skjema for endring og avdragsutsetting viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om startlån",
+     "beskrivelse": "Søkeren klager på kommunens vedtak om tildeling, utmåling eller avslag. Klageinstansen er kommunens klageorgan.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-11-18-1546",
+       "eid": "§7-9/ledd-1"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om lån fra Husbanken § 7-9 første ledd; forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften gir klageadgang etter forvaltningslovens regler, og for kommunens vedtak er klageinstansen kommunens klageorgan."
+    }
+   ]
+  },
+  {
+   "id": "bolig-tilskudd",
+   "gruppe": "kommune",
+   "merknad": "Bustøttelova § 13 åpner for egen klagenemnd i forskrift; ingen slik regel er funnet for de kommunale tilskuddene, derfor fvl. § 28 andre ledd.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til etablering eller tilpasning av bolig",
+     "beskrivelse": "Husstanden søker kommunen om tilskudd til å etablere seg i egen bolig, til tilpasning eller til utredning og prosjektering av tilpasning. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-2012-08-24-64",
+       "eid": "§14/ledd-1"
+      },
+      {
+       "kilde": "lov-2012-08-24-64",
+       "eid": "§15/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "bustøttelova § 14 første ledd og § 15 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Begge paragrafene sier at kommunen gir tilskudd «etter søknad»; 40 skjema viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren klager på kommunens vedtak om tilskudd. Klageinstansen er kommunestyret, formannskapet eller en klagenemnd.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tildeling eller avslag er enkeltvedtak, og særloven har ingen egen klageregel."
+    }
+   ]
+  },
+  {
+   "id": "krisesenter",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelser: krisesentertilbudet er gratis og uten søknad eller vedtak, og ingen skjema er koblet.",
+   "hendelser": []
+  },
+  {
+   "id": "bv-undersokelse",
+   "gruppe": "kommune",
+   "merknad": "Ingen klage: undersøkelse og henleggelse er ikke vedtak (jf. unntaket i klage_til_statsforvalteren). Private personer melder uten lovpålagt plikt; dette er dekket av samme hendelse.",
+   "hendelser": [
+    {
+     "nokkel": "melde-bekymring",
+     "type": "melde",
+     "utfort_av": "tredjepart",
+     "tittel": "Sende bekymringsmelding til barnevernstjenesten",
+     "beskrivelse": "Offentlig ansatte og andre med meldeplikt, eller private, melder fra til barnevernstjenesten når det er grunn til å tro at et barn utsettes for omsorgssvikt. Barnevernstjenesten gjennomgår meldingen innen en uke.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§13-2/ledd-1"
+      },
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§2-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 13-2 første ledd og § 2-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Bvl. § 13-2 pålegger meldeplikt, og 59 skjema for bekymringsmelding viser praksis."
+    },
+    {
+     "nokkel": "undersokelse",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Undersøkelse av barnets omsorgssituasjon",
+     "beskrivelse": "Barnevernstjenesten undersøker forholdene når det er rimelig grunn til å anta at det kan være grunnlag for tiltak; familien blir undersøkt.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§2-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 2-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Undersøkelsen er noe familien blir utsatt for etter egen hjemmel."
+    }
+   ]
+  },
+  {
+   "id": "bv-hjelpetiltak",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om hjelpetiltak fra barnevernstjenesten",
+     "beskrivelse": "Foreldre eller ungdom ber barnevernstjenesten om hjelpetiltak. Barnevernstjenesten vurderer behovet og treffer vedtak om frivillige tiltak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§3-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 3-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Bvl. § 3-1 pålegger tjenesten å tilby hjelpetiltak; ett skjema for søknad finnes."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om hjelpetiltak",
+     "beskrivelse": "Parten klager på barnevernstjenestens vedtak om hjelpetiltak. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§12-9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 12-9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med bvl. § 12-9, og vedtaket er ikke en sak for barneverns- og helsenemnda."
+    }
+   ]
+  },
+  {
+   "id": "bv-fosterhjem",
+   "gruppe": "kommune",
+   "merknad": "Godkjenning av fosterhjem er ikke modellert som klagbar hendelse; det er uklart om fosterforeldre er part. Ett skjema for registrering som fosterhjem finnes, men gir ikke tydelig praksis.",
+   "hendelser": [
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Tilsyn med barnet i fosterhjemmet",
+     "beskrivelse": "Kommunen der fosterhjemmet ligger fører tilsyn med at barnet får forsvarlig omsorg, fra innflytting til barnet fyller 18 år.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§9-10/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2023-10-13-1632",
+       "eid": "§16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 9-10 første ledd; fosterhjemsforskriften § 16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tilsynet er en lovpålagt kontroll som fosterhjemmet blir utsatt for."
+    },
+    {
+     "nokkel": "rapportere-tilsyn",
+     "type": "rapportere",
+     "utfort_av": "tredjepart",
+     "tittel": "Rapportere etter tilsynsbesøk",
+     "beskrivelse": "Tilsynspersonen skriver rapport etter hvert tilsyn med barnets situasjon og sender den til barnevernstjenesten.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2023-10-13-1632",
+       "eid": "§19/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "fosterhjemsforskriften § 19 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger rapport etter hvert tilsyn, og over tjue rapportskjema viser praksis."
+    }
+   ]
+  },
+  {
+   "id": "bv-ettervern",
+   "gruppe": "kommune",
+   "merknad": "Ingen skjema koblet.",
+   "hendelser": [
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til tiltak etter fylte 18 år",
+     "beskrivelse": "Ungdommen samtykker til at tiltak videreføres eller erstattes etter fylte 18 år, eller ber om nye tiltak frem til 25 år. Barnevernstjenesten treffer enkeltvedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§3-6/ledd-1"
+      },
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§3-6/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 3-6 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Ettervern forutsetter ungdommens samtykke etter § 3-6 første ledd, og avgjørelsen er enkeltvedtak etter andre ledd."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tiltak etter fylte 18 år",
+     "beskrivelse": "Parten klager på barnevernstjenestens vedtak om tiltak etter fylte 18 år. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2021-06-18-97",
+       "eid": "§12-9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnevernsloven § 12-9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med bvl. § 12-9, og vedtaket er ikke en sak for barneverns- og helsenemnda."
+    }
+   ]
+  },
+  {
+   "id": "int-intro",
+   "gruppe": "kommune",
+   "merknad": "Skjema for utvidet (forlenget) program finnes, men er ikke modellert som egen hendelse.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Kreve eller søke om introduksjonsprogram",
+     "beskrivelse": "Innvandreren i målgruppen melder seg på eller krever program. Kommunen treffer vedtak senest tre måneder etter bosetting eller kravet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§12/ledd-2"
+      },
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "integreringsloven § 12 andre ledd og § 8 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven knytter fristen til at det fremsettes krav om program; mange påmeldingsskjema viser praksis."
+    },
+    {
+     "nokkel": "soke-permisjon",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om permisjon fra introduksjonsprogrammet",
+     "beskrivelse": "Deltakeren søker kommunen om velferdspermisjon eller annen permisjon. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2020-12-15-2912",
+       "eid": "§14/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "integreringsforskriften § 14 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften sier at kommunen kan innvilge søknad om velferdspermisjon; flere permisjonsskjema viser praksis."
+    },
+    {
+     "nokkel": "melde-fravaer",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fravær med egenmelding",
+     "beskrivelse": "Deltakeren melder fravær på grunn av egen sykdom eller skade med egenmelding for å beholde introduksjonsstønaden.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2020-12-15-2912",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2020-12-15-2912",
+       "eid": "§8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "integreringsforskriften § 5 første ledd og § 8 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften regulerer egenmelding, og skjema for egenmelding og fravær finnes."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om introduksjonsprogram",
+     "beskrivelse": "Deltakeren klager på kommunens enkeltvedtak om introduksjonsprogram. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§47/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "integreringsloven § 47 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med integreringsloven § 47, som gjelder alle enkeltvedtak etter loven."
+    }
+   ]
+  },
+  {
+   "id": "int-norsk",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om opplæring i norsk og samfunnskunnskap",
+     "beskrivelse": "Innvandreren melder seg på eller krever opplæring. Kommunen treffer vedtak og skal gi tilbud senest tre måneder etter folkeregistrering eller kravet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§30/ledd-3"
+      },
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§26/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "integreringsloven § 30 tredje ledd og § 26 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven knytter fristen til krav om deltakelse; over hundre påmeldings- og søknadsskjema viser praksis."
+    },
+    {
+     "nokkel": "soke-permisjon",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om permisjon fra opplæringen",
+     "beskrivelse": "Deltakeren søker skriftlig om permisjon og dokumenterer årsaken. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2020-12-15-2912",
+       "eid": "§30/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "integreringsforskriften § 30 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften krever skriftlig søknad om permisjon; permisjonsskjema finnes hos flere kommuner."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opplæring i norsk og samfunnskunnskap",
+     "beskrivelse": "Deltakeren klager på kommunens enkeltvedtak om opplæring i norsk og samfunnskunnskap. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§47/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "integreringsloven § 47 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med integreringsloven § 47, som gjelder alle enkeltvedtak etter loven."
+    }
+   ]
+  },
+  {
+   "id": "int-fritak",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fritak fra plikt til opplæring",
+     "beskrivelse": "Innvandreren med plikt til opplæring søker kommunen om fritak, med dokumentasjon av kunnskaper eller særlige grunner. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§29/ledd-1"
+      },
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§29/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "integreringsloven § 29 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven sier at fritak gis «etter søknad»; 38 skjema viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fritak",
+     "beskrivelse": "Deltakeren klager på kommunens enkeltvedtak om fritak. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2020-11-06-127",
+       "eid": "§47/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "integreringsloven § 47 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med integreringsloven § 47, som gjelder alle enkeltvedtak etter loven."
+    }
+   ]
+  },
+  {
+   "id": "alk-salg",
+   "gruppe": "kommune",
+   "merknad": "Skjemaene «Bevilling – melding om endringer» har ingen generell meldeplikt i loven; hendelsen endre bygger på kravet om godkjent styrer og stedfortreder og reglene om overdragelse.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om salgsbevilling",
+     "beskrivelse": "Virksomheten søker kommunen om bevilling til salg av alkoholholdig drikk gruppe 1 (eventuelt utvidet til gårdssalg). Kommunestyret avgjør etter uttalelse fra politi og sosialtjeneste.",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-7/ledd-1"
+      },
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§3-1/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 1-7 første ledd og § 3-1 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Salg krever kommunal bevilling, og flere hundre søknadsskjema viser praksis."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Levere omsetningsoppgave",
+     "beskrivelse": "Bevillingshaveren sender årlig oppgave over forventet og faktisk omsatt mengde alkohol, som grunnlag for bevillingsgebyret.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-06-08-538",
+       "eid": "§6-3/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2005-06-08-538",
+       "eid": "§6-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholforskriften § 6-3 andre og første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger årlig oppgave, og omsetningsoppgaven er blant de vanligste skjemaene."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Endre styrer, stedfortreder eller eierforhold",
+     "beskrivelse": "Bevillingshaveren ber om godkjenning av ny styrer eller stedfortreder, eller melder overdragelse og søker ny bevilling innen 30 dager.",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-7c/ledd-1"
+      },
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-10/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 1-7 c første ledd og § 1-10 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Styrer og stedfortreder må godkjennes, og overdragelse krever underretning og ny søknad; mange endringsskjema viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om salgsbevilling",
+     "beskrivelse": "Søkeren eller bevillingshaveren klager på kommunens vedtak om salgsbevilling. Statsforvalteren er klageinstans, med begrenset prøvingsrett (lovlighet, kompetanse og saksbehandling).",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 1-16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med alkoholloven § 1-16, som gjelder kommunens enkeltvedtak etter kapittel 3 og 4."
+    }
+   ]
+  },
+  {
+   "id": "alk-skjenk",
+   "gruppe": "kommune",
+   "merknad": "Skjemaene «Bevilling – melding om endringer» har ingen generell meldeplikt i loven; hendelsen endre bygger på kravet om godkjent styrer og stedfortreder og reglene om overdragelse.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om skjenkebevilling",
+     "beskrivelse": "Serveringsstedet søker kommunen om alminnelig skjenkebevilling. Kommunestyret avgjør etter uttalelse fra politi og sosialtjeneste.",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-7/ledd-1"
+      },
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§4-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 1-7 første ledd og § 4-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Skjenking krever kommunal bevilling, og mange søknadsskjema viser praksis."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Levere omsetningsoppgave",
+     "beskrivelse": "Bevillingshaveren sender årlig oppgave over forventet og faktisk omsatt mengde alkohol, som grunnlag for bevillingsgebyret.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-06-08-538",
+       "eid": "§6-3/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2005-06-08-538",
+       "eid": "§6-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholforskriften § 6-3 andre og første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger årlig oppgave, og omsetningsoppgaven er blant de vanligste skjemaene."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Endre styrer, stedfortreder eller eierforhold",
+     "beskrivelse": "Bevillingshaveren ber om godkjenning av ny styrer eller stedfortreder, eller melder overdragelse og søker ny bevilling innen 30 dager.",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-7c/ledd-1"
+      },
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-10/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 1-7 c første ledd og § 1-10 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Styrer og stedfortreder må godkjennes, og overdragelse krever underretning og ny søknad; mange endringsskjema viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skjenkebevilling",
+     "beskrivelse": "Søkeren eller bevillingshaveren klager på kommunens vedtak om skjenkebevilling. Statsforvalteren er klageinstans, med begrenset prøvingsrett (lovlighet, kompetanse og saksbehandling).",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 1-16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med alkoholloven § 1-16, som gjelder kommunens enkeltvedtak etter kapittel 3 og 4."
+    }
+   ]
+  },
+  {
+   "id": "alk-enkelt",
+   "gruppe": "kommune",
+   "merknad": "Klageinstansen er usikker: alkoholloven § 1-16 nevner kapittel 4, men unntaket i klagedataene sier at bevilling for en enkelt anledning (§ 1-6) klages til kommunens eget klageorgan. Utvidelse av en alminnelig bevilling for en enkelt anledning (§ 4-2 fjerde ledd) kan høre under § 1-16.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om skjenkebevilling for en enkelt anledning",
+     "beskrivelse": "Arrangøren søker kommunen om bevilling til skjenking ved ett bestemt, åpent arrangement. Kommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-6/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 1-6 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven åpner for bevilling for en enkelt bestemt anledning; flere hundre søknadsskjema viser praksis."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Søke om endrede vilkår for en enkelt anledning",
+     "beskrivelse": "Den som allerede har skjenkebevilling søker om utvidet skjenketid eller skjenkeareal, også utenfor skjenkelokalet, for en enkelt anledning.",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§4-2/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 4-2 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven tillater utvidelse for en enkelt anledning, og skjemaet for endrede vilkår er blant de vanligste (over 35 enheter)."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om bevilling for en enkelt anledning",
+     "beskrivelse": "Søkeren klager på kommunens vedtak. Klageinstansen er kommunens klageorgan.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er enkeltvedtak, og klagedataene sier at det ikke går til statsforvalteren etter § 1-16."
+    }
+   ]
+  },
+  {
+   "id": "alk-ambulerende",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om ambulerende skjenkebevilling for sluttet selskap",
+     "beskrivelse": "Arrangøren av et sluttet selskap søker kommunen om å få bruke kommunens ambulerende bevilling på et bestemt sted for en enkelt anledning. Kommunen godkjenner stedet.",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§4-5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 4-5",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven krever at stedet godkjennes for den enkelte anledningen; over 200 skjema viser praksis."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om ambulerende skjenkebevilling",
+     "beskrivelse": "Søkeren eller bevillingshaveren klager på kommunens vedtak om ambulerende skjenkebevilling. Statsforvalteren er klageinstans, med begrenset prøvingsrett (lovlighet, kompetanse og saksbehandling).",
+     "hjemler": [
+      {
+       "kilde": "lov-1989-06-02-27",
+       "eid": "§1-16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholloven § 1-16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Masteren står i klage_til_statsforvalteren med alkoholloven § 1-16, som gjelder kommunens enkeltvedtak etter kapittel 3 og 4."
+    }
+   ]
+  },
+  {
+   "id": "alk-kunnskapsprove",
+   "gruppe": "kommune",
+   "merknad": "Klage er utelatt: resultatet av prøven er neppe et enkeltvedtak, og klagedataene sier at kunnskapsprøven uansett ikke går til statsforvalteren.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde seg opp til kunnskapsprøven",
+     "beskrivelse": "Styrer, stedfortreder eller annen kandidat melder til kommunen at de ønsker å avlegge prøven. Kommunen skal holde prøven innen to måneder.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-06-08-538",
+       "eid": "§5-3/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2005-06-08-538",
+       "eid": "§5-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "alkoholforskriften § 5-3 og § 5-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften knytter fristen til melding om at prøve ønskes avlagt; 41 skjema for oppmelding viser praksis."
+    }
+   ]
+  },
+  {
+   "id": "serv-etablererprove",
+   "gruppe": "kommune",
+   "merknad": "Klage er utelatt: resultatet av prøven er neppe et enkeltvedtak.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde seg opp til etablererprøven",
+     "beskrivelse": "Daglig leder eller annen kandidat melder til kommunen at de ønsker å avlegge prøven. Kommunen skal holde prøven innen to måneder.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2000-01-18-46",
+       "eid": "§4/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2000-01-18-46",
+       "eid": "§3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om etablererprøve for daglig leder av serveringssted § 4 og § 3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften knytter fristen til melding om at prøve ønskes avlagt; 41 skjema for oppmelding viser praksis."
+    }
+   ]
+  },
+  {
+   "id": "serv-bevilling",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om serveringsbevilling",
+     "beskrivelse": "Den som vil drive serveringssted sender skriftlig søknad til kommunen. Kommunen avgjør etter uttalelse fra politiet, senest innen 60 dager.",
+     "hjemler": [
+      {
+       "kilde": "lov-1997-06-13-55",
+       "eid": "§3/ledd-1"
+      },
+      {
+       "kilde": "lov-1997-06-13-55",
+       "eid": "§8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "serveringsloven § 3 første ledd og § 8 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven krever bevilling og skriftlig søknad; flere hundre søknadsskjema viser praksis."
+    },
+    {
+     "nokkel": "melde-endring",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde endringer ved serveringsstedet",
+     "beskrivelse": "Bevillingshaveren melder uten ugrunnet opphold skifte av daglig leder, andre endringer i personkretsen eller innstilt drift.",
+     "hjemler": [
+      {
+       "kilde": "lov-1997-06-13-55",
+       "eid": "§14/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "serveringsloven § 14 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven pålegger meldeplikt, og skjemaet «Bevilling – melding om endringer» finnes hos mange kommuner."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om serveringsbevilling",
+     "beskrivelse": "Søkeren eller bevillingshaveren klager på kommunens vedtak. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-1997-06-13-55",
+       "eid": "§27/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "serveringsloven § 27",
+     "grunnlag": "lov",
+     "begrunnelse": "Serveringsloven har egen klageregel med statsforvalteren som klageinstans."
+    }
+   ]
+  }
+ ]
+}

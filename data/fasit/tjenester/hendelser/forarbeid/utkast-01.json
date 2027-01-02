@@ -1,0 +1,2006 @@
+{
+ "batch": 1,
+ "laget_av": "ki-modellerer",
+ "mastere": [
+  {
+   "id": "bhg-plass",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om barnehageplass",
+     "beskrivelse": "Foreldrene søker kommunen om plass i barnehage innen kommunens søknadsfrist. Kommunen tildeler plass i den samordnede opptaksprosessen.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§16/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§16/ledd-2"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§16/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 16 første, andre og fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten til plass gjelder «etter søknad» (bhl. § 16 første og andre ledd), og kommunen fastsetter søknadsfristen (fjerde ledd)."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Endre barnehageplassen",
+     "beskrivelse": "Foreldrene ber om overflytting til en annen barnehage, endret oppholdstid eller permisjon fra plassen. Kommunen eller barnehageeieren avgjør etter vedtektene.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel (vedtektene, jf. bhl. § 8)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Mange kommuner har egne skjema for overføring, endring og permisjon (blant annet KF-101 og KF-121), men loven har ingen egen regel om endring."
+    },
+    {
+     "nokkel": "si-opp",
+     "type": "si_opp",
+     "utfort_av": "soker",
+     "tittel": "Si opp barnehageplassen",
+     "beskrivelse": "Foreldrene sier opp plassen skriftlig med oppsigelsesfristen som står i barnehagens vedtekter.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel (vedtektene)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Oppsigelse reguleres av vedtektene, ikke av loven, men skjemaene «Oppsigelse av barnehageplass» og «Permisjon og oppsigelse» finnes hos mange kommuner."
+    },
+    {
+     "nokkel": "melde-helse",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Legge fram erklæring om barnets helse",
+     "beskrivelse": "Før barnet begynner, legger foreldrene fram en erklæring om barnets helse til barnehagen, så barnehagen kan legge til rette.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§50/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 50 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven pålegger at helseerklæringen legges fram før oppstart, og flere kommuner har skjema for den."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opptak i barnehage",
+     "beskrivelse": "Søkere som får avslag, eller som verken får første eller andre ønske, kan klage til kommunen. Kommunens klageorgan er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-12-16-1477",
+       "eid": "§6/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2005-12-16-1477",
+       "eid": "§8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om saksbehandlingsregler ved opptak i barnehage § 6 og § 8",
+     "grunnlag": "lov",
+     "begrunnelse": "Forvaltningsloven kapittel IV–VI gjelder ikke for opptak (bhl. § 17 andre ledd), så klageretten og klageinstansen følger av opptaksforskriften § 6 og § 8, ikke av bhl. § 12."
+    }
+   ]
+  },
+  {
+   "id": "bhg-redusert-betaling",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om redusert foreldrebetaling",
+     "beskrivelse": "Husholdningen søker kommunen om å få foreldrebetalingen redusert til høyst seks prosent av inntekten. Kommunen fatter vedtak for barnehageåret.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-12-16-1478",
+       "eid": "§3d/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2005-12-16-1478",
+       "eid": "§3b/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om foreldrebetaling i barnehager § 3d første ledd, jf. § 3b",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 3d første ledd sier uttrykkelig at husholdningen kan søke om reduksjon, og § 3b gir retten."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om redusert foreldrebetaling",
+     "beskrivelse": "Husholdningen kan klage på kommunens vedtak om redusert foreldrebetaling. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-12-16-1478",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om foreldrebetaling i barnehager § 5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 5 første ledd gir klage til statsforvalteren over fastsetting av foreldrebetaling, og vedtak om reduksjon fastsetter betalingen for barnet."
+    }
+   ]
+  },
+  {
+   "id": "bhg-gratis-kjernetid",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om gratis kjernetid",
+     "beskrivelse": "Husholdningen søker kommunen om 20 timer gratis oppholdstid per uke for barn fra to år. Kommunen fatter vedtak for barnehageåret.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-12-16-1478",
+       "eid": "§3d/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2005-12-16-1478",
+       "eid": "§3c/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om foreldrebetaling i barnehager § 3d første ledd, jf. § 3c",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 3d første ledd sier at husholdningen kan søke om gratis kjernetid, og § 3c gir retten."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om gratis kjernetid",
+     "beskrivelse": "Husholdningen kan klage på kommunens vedtak om gratis kjernetid. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2005-12-16-1478",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om foreldrebetaling i barnehager § 5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket fastsetter foreldrebetalingen for barnet, og forskriften § 5 første ledd gir klage til statsforvalteren over slik fastsetting."
+    }
+   ]
+  },
+  {
+   "id": "bhg-spesped",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om spesialpedagogisk hjelp",
+     "beskrivelse": "Foreldrene ber kommunen om spesialpedagogisk hjelp til barnet. Kommunen fatter vedtak etter en sakkyndig vurdering fra PP-tjenesten.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§31/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§35/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 31 første ledd og § 35 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Barnet har rett til hjelpen (§ 31 første ledd), og kommunen skal fatte vedtak om den (§ 35 første ledd); flere kommuner har søknadsskjema."
+    },
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til sakkyndig vurdering og vedtak",
+     "beskrivelse": "Foreldrene samtykker før PP-tjenesten utarbeider sakkyndig vurdering og før kommunen fatter vedtak om spesialpedagogisk hjelp.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§32/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 32 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven krever samtykke fra foreldrene, og samtykkeskjemaet er det vanligste skjemaet på masteren."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om spesialpedagogisk hjelp",
+     "beskrivelse": "Foreldrene kan klage på kommunens vedtak om spesialpedagogisk hjelp. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 12 første ledd, jf. § 35",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket treffes etter § 35, og § 12 første ledd nevner «§§ 35 til 38»; at § 31 ikke står i § 12, hindrer ikke klage over selve vedtaket."
+    }
+   ]
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde behov for tilrettelagt barnehagetilbud",
+     "beskrivelse": "Foreldrene (ofte med opplysninger fra barnehagen) ber kommunen om tilrettelegging for et barn med nedsatt funksjonsevne. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§37/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§37/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 37 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kommunen skal sikre tilrettelegging og fatte vedtak om den (§ 37), og «melding om behov» er det vanligste skjemaet hos kommunene."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilrettelegging av barnehagetilbudet",
+     "beskrivelse": "Parten kan klage på kommunens vedtak om tilrettelegging av barnehagetilbudet. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak, og barnehageloven § 12 første ledd gjør statsforvalteren til klageinstans for vedtak etter den aktuelle paragrafen."
+    }
+   ]
+  },
+  {
+   "id": "bhg-tegnsprak",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tegnspråkopplæring",
+     "beskrivelse": "Foreldrene ber kommunen om tegnspråkopplæring for barnet. Kommunen fatter vedtak etter sakkyndig vurdering fra PP-tjenesten.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§38/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§38/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 38 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Barnet har rett til opplæringen (§ 38 første ledd), og kommunen fatter vedtak etter sakkyndig vurdering (andre ledd)."
+    },
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til sakkyndig vurdering og vedtak",
+     "beskrivelse": "Foreldrene samtykker før sakkyndig vurdering utarbeides og før kommunen fatter vedtak om tegnspråkopplæring.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§38/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 38 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven krever samtykke fra foreldrene før vurdering og vedtak."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tegnspråkopplæring",
+     "beskrivelse": "Parten kan klage på kommunens vedtak om tegnspråkopplæring. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak, og barnehageloven § 12 første ledd gjør statsforvalteren til klageinstans for vedtak etter den aktuelle paragrafen."
+    }
+   ]
+  },
+  {
+   "id": "bhg-skyss",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om skyss til spesialpedagogisk hjelp",
+     "beskrivelse": "Foreldrene søker kommunen om gratis skyss, og eventuelt reisefølge, tilsyn eller innlosjering, for barn med rett til spesialpedagogisk hjelp. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§36/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§36/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 36 første og tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Barnet har rett til skyss (§ 36 første ledd), kommunen skal fatte vedtak (tredje ledd), og søknadsskjemaet finnes hos mange kommuner."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skyss",
+     "beskrivelse": "Parten kan klage på kommunens vedtak om skyss. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak, og barnehageloven § 12 første ledd gjør statsforvalteren til klageinstans for vedtak etter den aktuelle paragrafen."
+    }
+   ]
+  },
+  {
+   "id": "bhg-miljo",
+   "gruppe": "kommune",
+   "merknad": "Barnehageloven har ingen klage- eller håndhevingsordning for barnehagemiljøsaker, og tiltakene er ikke enkeltvedtak; derfor er klage utelatt. Ansattes meldeplikt til styrer (§ 42 andre ledd og § 43) er et internt steg og er ikke tatt med.",
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra om at barnet ikke har det trygt og godt",
+     "beskrivelse": "Barnet eller foreldrene sier fra til barnehagen om at barnet ikke har et trygt og godt barnehagemiljø. Barnehagen skal undersøke saken og sette inn egnede tiltak med skriftlig plan.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§42/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 42 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Fjerde ledd knytter aktivitetsplikten til at barnet eller foreldrene sier fra, og kommunene har meldeskjema for dette."
+    }
+   ]
+  },
+  {
+   "id": "bhg-etablering",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om etableringsgodkjenning",
+     "beskrivelse": "Den som vil etablere en privat barnehage, søker kommunen om etableringsgodkjenning. Kommunen avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§14/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 14 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 14 første ledd handler om kommunens avgjørelse av søknader om etablering av private barnehager."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Søke om endring i etableringsgodkjenningen",
+     "beskrivelse": "Barnehageeieren søker kommunen om endring i godkjenningen, for eksempel utvidelse. Kommunen avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§14/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 14 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 14 første ledd nevner uttrykkelig «søknader om endringer i etableringsgodkjenningen»."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om etableringsgodkjenning",
+     "beskrivelse": "Parten kan klage på kommunens vedtak om etableringsgodkjenning. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak, og barnehageloven § 12 første ledd gjør statsforvalteren til klageinstans for vedtak etter den aktuelle paragrafen."
+    }
+   ]
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "gruppe": "kommune",
+   "merknad": "Forskrift om familiebarnehager finnes i korpuset (forskrift-2005-12-16-1555), men er ikke slått opp paragraf for paragraf her.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om godkjenning av barnehagedriften",
+     "beskrivelse": "Barnehageeieren søker kommunen om driftsgodkjenning. Kommunen vurderer barnehagens egnethet ut fra formål og innhold.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§14a/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 14 a første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 14 a første ledd sier at kommunen avgjør søknader om godkjenning av barnehagedriften."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Søke om endring av driften",
+     "beskrivelse": "Barnehageeieren søker om endringer i driften av en godkjent barnehage, for eksempel tilleggslokale eller endret drift. Kommunen avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§14a/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 14 a første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 14 a første ledd omfatter også søknader om «endringer av driften ved godkjente barnehager»."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om driftsgodkjenning",
+     "beskrivelse": "Parten kan klage på kommunens vedtak om driftsgodkjenning. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak, og barnehageloven § 12 første ledd gjør statsforvalteren til klageinstans for vedtak etter den aktuelle paragrafen."
+    }
+   ]
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "gruppe": "kommune",
+   "merknad": "Tilskudd gis uten søknad; det vanligste er rapporteringen som tilskuddet beregnes ut fra.",
+   "hendelser": [
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere barnetall, årsverk og pensjonsgrunnlag",
+     "beskrivelse": "Den private barnehagen rapporterer hvert år om antall barn, alder, oppholdstid og årsverk per 15. desember. Kommunen bruker rapporteringen til å beregne tilskuddet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2026-03-23-454",
+       "eid": "§5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2026-03-23-454",
+       "eid": "§5/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "finansieringsforskriften § 5 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger årlig rapportering som grunnlag for tilskuddet."
+    },
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra om ny pensjonsavtale",
+     "beskrivelse": "Den private barnehagen melder fra til kommunen uten ugrunnet opphold når den inngår en ny pensjonsavtale med endrede vilkår.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§19b/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 19 b fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven pålegger meldeplikt, og meldingen påvirker pensjonstilskuddet."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Barnehagen kan klage på kommunens vedtak om tildeling av tilskudd, pensjonssats eller tilbakebetaling. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2026-03-23-454",
+       "eid": "§22/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "finansieringsforskriften § 22 første ledd; barnehageloven § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 22 første ledd er særregelen om klage på tilskuddsvedtak, og bhl. § 12 første ledd nevner §§ 19 a–19 c."
+    }
+   ]
+  },
+  {
+   "id": "bhg-tilsyn",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Få tilsyn fra kommunen",
+     "beskrivelse": "Kommunen fører tilsyn med at barnehagen drives etter loven og godkjenningen, og kan gi pålegg om retting, stenge eller holde tilbake tilskudd.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§53/ledd-1"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§53/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 53 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 53 gir kommunen tilsynsmyndigheten og adgangen til pålegg og stenging."
+    },
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Legge fram opplysninger til tilsynet",
+     "beskrivelse": "Barnehagen legger fram opplysningene kommunen trenger, for eksempel egenvurdering eller tilbakemelding på foreløpig rapport.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§53/ledd-5"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 53 femte ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven pålegger barnehagen å legge fram opplysninger, og egenvurderingsskjema og tilbakemeldingsskjema finnes hos flere kommuner."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om pålegg, stenging eller tilskudd etter tilsyn",
+     "beskrivelse": "Parten kan klage på kommunens vedtak om pålegg, stenging eller tilskudd etter tilsyn. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak, og barnehageloven § 12 første ledd gjør statsforvalteren til klageinstans for vedtak etter den aktuelle paragrafen."
+    }
+   ]
+  },
+  {
+   "id": "bhg-disp-utdanning",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om dispensasjon fra utdannings- eller norskkravet",
+     "beskrivelse": "Barnehageeieren søker kommunen om midlertidig dispensasjon for en bestemt person i en bestemt stilling, etter at stillingen er utlyst uten kvalifiserte søkere.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2017-06-22-1049",
+       "eid": "§3/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2017-06-22-1049",
+       "eid": "§3/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Dispensasjon gis bare «dersom barnehageeier søker om det»."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om dispensasjon",
+     "beskrivelse": "Barnehageeieren kan klage på kommunens vedtak. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2017-06-22-1049",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 5",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 5 gir klage til statsforvalteren over vedtak etter § 3."
+    }
+   ]
+  },
+  {
+   "id": "bhg-disp-pedagognorm",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om dispensasjon fra pedagognormen",
+     "beskrivelse": "Barnehageeieren søker kommunen om dispensasjon fra normen for pedagogisk bemanning for inntil ett år, med uttalelse fra samarbeidsutvalget.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2017-06-22-1049",
+       "eid": "§2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2",
+     "grunnlag": "lov",
+     "begrunnelse": "Dispensasjon forutsetter at «barnehageeier søker om dispensasjon»."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om dispensasjon",
+     "beskrivelse": "Barnehageeieren kan klage på kommunens vedtak. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2017-06-22-1049",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 5",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 5 gir klage til statsforvalteren over vedtak etter § 2."
+    }
+   ]
+  },
+  {
+   "id": "bhg-disp-grunnbemanning",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om dispensasjon fra grunnbemanningen",
+     "beskrivelse": "Barnehagen søker kommunen om dispensasjon fra kravet til grunnbemanning for inntil ett år, med uttalelse fra samarbeidsutvalget.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§26/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 26 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tredje ledd gir dispensasjonsadgangen og forutsetter søknad («ved søknaden»)."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om dispensasjon",
+     "beskrivelse": "Barnehagen kan klage på kommunens vedtak. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§26/ledd-4"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§12/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "barnehageloven § 26 fjerde ledd og § 12 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 26 fjerde ledd er særregelen om klage, og § 12 første ledd nevner §§ 24–26."
+    }
+   ]
+  },
+  {
+   "id": "skole-plass",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "registrere",
+     "type": "registrere",
+     "utfort_av": "soker",
+     "tittel": "Skrive inn barnet i grunnskolen",
+     "beskrivelse": "Foreldrene melder barnet inn til 1. trinn eller ved tilflytting. Kommunen tildeler skoleplass på nærskolen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel for innskrivingen (jf. oppl. § 2-1 og § 2-6)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Innmelding til 1. trinn finnes som skjema hos svært mange kommuner, men loven regulerer ikke selve innskrivingen."
+    },
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om skolebytte",
+     "beskrivelse": "Foreldrene søker om at eleven tas inn på en annen skole enn nærskolen. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§2-6/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 2-6 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Andre ledd gir adgangen til å bli tatt inn på en annen skole «etter søknad»."
+    },
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde skolebytte ved flytting",
+     "beskrivelse": "Foreldrene melder fra til skolen og kommunen når eleven flytter og skal bytte skole.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Skjemaet «melding om skolebytte ved flytting» finnes hos mange kommuner."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skoleplass",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om skoleplass. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-skolestart",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om utsatt eller tidlig skolestart",
+     "beskrivelse": "Foreldrene søker om at barnet begynner på skolen ett år senere eller ett år tidligere. Kommunen fatter vedtak etter sakkyndig vurdering.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§2-4/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§2-4/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 2-4 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Begge ledd forutsetter at «foreldra søkjer om det eller samtykkjer»."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om utsatt eller tidlig skolestart",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om utsatt eller tidlig skolestart. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-permisjon",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om permisjon fra opplæringen",
+     "beskrivelse": "Foreldrene søker om permisjon for eleven. Kommunen (skolen) avgjør etter kommunens forskrift om permisjon.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§2-2/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 2-2 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Fjerde ledd gir kommunen adgang til å gi permisjon og pålegger kommunen å gi forskrift om det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om permisjon",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om permisjon. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-ito",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om individuelt tilrettelagt opplæring",
+     "beskrivelse": "Eleven eller foreldrene ber om individuelt tilrettelagt opplæring. Kommunen fatter vedtak etter sakkyndig vurdering fra PP-tjenesten.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§11-6/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§11-7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 11-6 første ledd og § 11-7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Eleven har rett til slik opplæring (§ 11-6), og kommunen avgjør kravet etter sakkyndig vurdering (§ 11-7)."
+    },
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til sakkyndig vurdering og vedtak",
+     "beskrivelse": "Eleven eller foreldrene samtykker før PP-tjenesten gjør sakkyndig vurdering og før kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§11-7/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 11-7 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven krever samtykke, og samtykkeskjema er vanlig hos kommunene."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om individuelt tilrettelagt opplæring",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om individuelt tilrettelagt opplæring. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-ppt",
+   "gruppe": "kommune",
+   "merknad": "Den sakkyndige vurderingen er ikke et enkeltvedtak; klage hører til vedtaket den bygger på (for eksempel skole-ito og bhg-spesped).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Henvise til PP-tjenesten",
+     "beskrivelse": "Foreldrene, eller barnehagen eller skolen med foreldrenes samtykke, henviser barnet eller eleven til PP-tjenesten for utredning og sakkyndig vurdering.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel for henvisningen (jf. oppl. § 11-13 og bhl. § 33)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Henvisningsskjema til PP-tjenesten finnes hos svært mange kommuner, men loven regulerer ikke henvisningen som sådan."
+    },
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til sakkyndig vurdering",
+     "beskrivelse": "Foreldrene (eller eleven) samtykker før PP-tjenesten utarbeider sakkyndig vurdering.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§11-7/ledd-3"
+      },
+      {
+       "kilde": "lov-2005-06-17-64",
+       "eid": "§32/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 11-7 tredje ledd; barnehageloven § 32 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Begge lovene krever samtykke før sakkyndig vurdering."
+    }
+   ]
+  },
+  {
+   "id": "skole-sprak",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om særskilt språkopplæring",
+     "beskrivelse": "Eleven eller foreldrene ber om særskilt språkopplæring. Kommunen fatter vedtak og vurderer jevnlig om eleven fortsatt trenger den.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§3-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 3-6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Elever med annet morsmål har rett til særskilt språkopplæring etter § 3-6 første ledd."
+    },
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til særskilt språkopplæring",
+     "beskrivelse": "Foreldrene samtykker til vedtaket om særskilt språkopplæring.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Flere kommuner har samtykkeskjema for særskilt språkopplæring, men loven krever ikke samtykke."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om særskilt språkopplæring",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om særskilt språkopplæring. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-samisk",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Velge opplæring i eller på samisk",
+     "beskrivelse": "Foreldrene (eller eleven fra 8. trinn) velger opplæring i samisk eller i og på samisk og melder det til skolen. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§3-2/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§3-2/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 3-2 første og fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten følger av § 3-2, og fjerde ledd sier at foreldrene eller eleven velger opplæringen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opplæring i samisk",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om opplæring i samisk. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-kvensk",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Velge opplæring i kvensk eller finsk",
+     "beskrivelse": "Foreldrene (eller eleven fra 8. trinn) velger opplæring i kvensk eller finsk. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§3-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 3-3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 3-3 gir retten og sier at foreldrene eller eleven velger opplæringen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opplæring i kvensk eller finsk",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om opplæring i kvensk eller finsk. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-tegnsprak",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Velge opplæring i og på tegnspråk",
+     "beskrivelse": "Foreldrene (eller eleven fra 8. trinn) velger opplæring i og på norsk tegnspråk. Kommunen fatter vedtak og kan bestemme hvilken skole opplæringen gis på.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§3-4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 3-4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 3-4 første ledd gir retten og sier at foreldrene eller eleven velger opplæringen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om opplæring i og på tegnspråk",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om opplæring i og på tegnspråk. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-skyss",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om skoleskyss på grunn av farlig eller vanskelig skolevei",
+     "beskrivelse": "Foreldrene søker kommunen om gratis skyss fordi en del av skoleveien er særlig farlig eller vanskelig. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§4-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§28-7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 4-1 andre ledd og § 28-7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 4-1 andre ledd gir retten, og § 28-7 første ledd legger ansvaret for denne skyssen på kommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skoleskyss",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om skoleskyss. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 29-1 første ledd gir klage til departementet (statsforvalteren), og andre ledd holder skoleskyss uttrykkelig innenfor denne ordningen."
+    }
+   ]
+  },
+  {
+   "id": "skole-sfo",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om plass i SFO",
+     "beskrivelse": "Foreldrene søker om plass i skolefritidsordningen. Opptaket følger kommunens forskrift om SFO.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§4-5/ledd-6"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 4-5 sjette ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven pålegger kommunen å gi forskrift med regler om opptaksmyndighet, opptakskriterier og opptaksperiode."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Endre SFO-plassen",
+     "beskrivelse": "Foreldrene ber om endret oppholdstid eller annen endring av plassen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel (kommunens SFO-forskrift)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Skjemaer for «innmelding, endring, oppsigelse» finnes hos mange kommuner."
+    },
+    {
+     "nokkel": "si-opp",
+     "type": "si_opp",
+     "utfort_av": "soker",
+     "tittel": "Si opp SFO-plassen",
+     "beskrivelse": "Foreldrene sier opp plassen etter reglene i kommunens SFO-forskrift.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§4-5/ledd-6"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 4-5 sjette ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kommunens forskrift skal ha regler om oppsigelse (§ 4-5 sjette ledd)."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om SFO-plass",
+     "beskrivelse": "Foreldrene kan klage på kommunens vedtak om plass i SFO. Klageinstansen er kommunestyret eller en kommunal klagenemnd.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 andre ledd; forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "SFO er ikke opplæring, så § 29-1 andre ledd viser til forvaltningsloven § 28; vedtaket er kommunalt, og da gjelder § 28 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "skole-sfo-betaling",
+   "gruppe": "kommune",
+   "merknad": "Gratis SFO-timer (oppl. § 4-5 andre ledd og forskriften § 2-3) gis uten søknad og har ingen egen hendelse.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om redusert foreldrebetaling i SFO",
+     "beskrivelse": "Husholdningen søker kommunen om å få foreldrebetalingen for SFO på 1.–4. trinn redusert til høyst seks prosent av inntekten.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§2-4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 2-4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kommunen skal redusere betalingen «etter søknad» når vilkårene er oppfylt."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om redusert foreldrebetaling i SFO",
+     "beskrivelse": "Husholdningen kan klage på kommunens vedtak. Klageinstansen er kommunestyret eller en kommunal klagenemnd.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 andre ledd; forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket gjelder ikke opplæring, så § 29-1 andre ledd viser til forvaltningsloven § 28, og for kommunale vedtak gjelder andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "skole-leksehjelp",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde eleven på leksehjelp",
+     "beskrivelse": "Foreldrene melder eleven på kommunens gratis leksehjelp.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel for påmeldingen (jf. oppl. § 4-4)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Påmeldingsskjema finnes hos flere kommuner; loven sier bare at kommunen skal ha tilbudet."
+    },
+    {
+     "nokkel": "si-opp",
+     "type": "si_opp",
+     "utfort_av": "soker",
+     "tittel": "Melde eleven av leksehjelp",
+     "beskrivelse": "Foreldrene melder eleven av eller endrer leksehjelpen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "De samme skjemaene («påmelding/endring/avmelding») brukes hos flere kommuner."
+    }
+   ]
+  },
+  {
+   "id": "skole-kulturskole",
+   "gruppe": "kommune",
+   "merknad": "Loven gir ingen individuell rett til kulturskoleplass; klage er utelatt.",
+   "hendelser": [
+    {
+     "nokkel": "soke-plass",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om plass i kulturskolen",
+     "beskrivelse": "Barn og unge (eller foreldrene) søker om opptak i kulturskolen. Kommunen tildeler plass etter egne regler.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel for opptaket (jf. oppl. § 26-1)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Søknadsskjema for kulturskolen finnes hos svært mange kommuner."
+    },
+    {
+     "nokkel": "si-opp",
+     "type": "si_opp",
+     "utfort_av": "soker",
+     "tittel": "Si opp plassen i kulturskolen",
+     "beskrivelse": "Eleven eller foreldrene sier opp plassen.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "«Kulturskole – oppsigelse av plass» og kombinerte opptaks- og utmeldingsskjema finnes hos mange kommuner."
+    },
+    {
+     "nokkel": "soke-friplass",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om friplass eller redusert betaling",
+     "beskrivelse": "Foreldrene søker om friplass eller redusert betaling i kulturskolen etter kommunens regler.",
+     "hjemler": [],
+     "hjemmel_tekst": "ingen egen lovhjemmel",
+     "grunnlag": "praksis",
+     "begrunnelse": "Flere kommuner har skjema for friplass i kulturskolen."
+    }
+   ]
+  },
+  {
+   "id": "skole-voksne",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om forberedende opplæring for voksne",
+     "beskrivelse": "Voksne søker kommunen der de bor, om forberedende opplæring i fag eller grunnleggende ferdigheter. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§18-2/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§28-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 18-2 første ledd og § 28-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 18-2 gir retten (og omtaler dem som krever den som «søkjarar»), og § 28-1 legger ansvaret på bostedskommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om forberedende opplæring for voksne",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om forberedende opplæring for voksne. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak etter opplæringslova og gjelder opplæringen; § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-skolemiljo",
+   "gruppe": "kommune",
+   "merknad": "Statsforvalterens vedtak i skolemiljøsaken kan påklages videre, men det hører til statsforvalterens master.",
+   "hendelser": [
+    {
+     "nokkel": "melde-skolen",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Si fra til skolen om at eleven ikke har det trygt og godt",
+     "beskrivelse": "Eleven eller foreldrene sier fra til skolen. Skolen skal undersøke saken, sette inn egnede tiltak og lage en skriftlig plan.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§12-4/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 12-4 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Andre ledd knytter aktivitetsplikten også til at eleven selv sier fra, og meldeskjema finnes hos mange kommuner."
+    },
+    {
+     "nokkel": "melde-statsforvalteren",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde saken til statsforvalteren",
+     "beskrivelse": "Når saken er tatt opp med rektor og eleven fortsatt ikke har det trygt og godt, kan eleven eller foreldrene melde saken til statsforvalteren, som avgjør om skolen har oppfylt aktivitetsplikten.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§12-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 12-6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 12-6 gir en egen håndhevingsordning; dette er ikke klage over et vedtak, men en melding som statsforvalteren avgjør med enkeltvedtak."
+    }
+   ]
+  },
+  {
+   "id": "skole-fritak-livssyn",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fritak fra aktiviteter på grunn av livssyn",
+     "beskrivelse": "Eleven eller foreldrene gir skolen skriftlig melding om fritak fra bestemte aktiviteter. Begrunnelse trengs ikke.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§14-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 14-6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Fritaket forutsetter en skriftlig melding, ikke en søknad."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fritak fra aktiviteter",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om fritak fra aktiviteter. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avslår skolen fritaket, er avgjørelsen et enkeltvedtak etter opplæringslova, og § 29-1 første ledd gir klage til departementet (statsforvalteren)."
+    }
+   ]
+  },
+  {
+   "id": "skole-fritak-vurdering",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fritak fra vurdering med karakter eller eksamen",
+     "beskrivelse": "Eleven eller foreldrene ber om fritak fra vurdering med karakter (for eksempel ved individuelt tilrettelagt opplæring, i sidemål eller i kroppsøving) eller fra eksamen. Kommunen eller rektor avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-19/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-21/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-23/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-24/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-19 første ledd, § 9-21 første ledd, § 9-23 andre ledd og § 9-24",
+     "grunnlag": "lov",
+     "begrunnelse": "Fritakene gis når eleven eller foreldrene «ber om det» eller etter søknad (§§ 9-19, 9-21, 9-23 og 9-24)."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fritak fra vurdering med karakter",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om fritak fra vurdering med karakter. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avgjørelsen er et enkeltvedtak etter forskrift til opplæringslova; forskriften kapittel 10 regulerer bare klage på sluttvurdering, så § 29-1 første ledd (statsforvalteren) er lagt til grunn. Usikkert om § 29-1 tredje ledd (individuell vurdering) gjelder."
+    }
+   ]
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om særskilt tilrettelegging av eksamen",
+     "beskrivelse": "Eleven søker kommunen om særskilt tilrettelagt eksamen. Kommunen avgjør hvilke tiltak som settes inn.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-34/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-34 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tredje ledd sier at elevene «må søkje» kommunen om tilrettelegging."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om særskilt tilrettelegging av eksamen",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om særskilt tilrettelegging av eksamen. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Avgjørelsen er et enkeltvedtak etter forskrift til opplæringslova; forskriften har ingen egen klageregel for tilrettelegging, så § 29-1 første ledd (statsforvalteren) er lagt til grunn. Usikkert om § 29-1 tredje ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "skole-fravaer",
+   "gruppe": "kommune",
+   "merknad": "Klage er utelatt: det er usikkert om avgjørelsen om føring av fravær er et enkeltvedtak, og forskriften har ingen klageregel for den.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Kreve at fravær ikke føres på vitnemålet",
+     "beskrivelse": "Eleven eller foreldrene krever at opptil ti dokumenterte fraværsdager i skoleåret ikke føres på vitnemålet, med legeattest eller godkjent permisjon.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-44/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-44 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tredje ledd gir eleven eller foreldrene rett til å «krevje» at fraværet ikke føres."
+    }
+   ]
+  },
+  {
+   "id": "skole-heimeopplaering",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra om privat opplæring i hjemmet",
+     "beskrivelse": "Foreldrene melder fra til kommunen før de gir barnet privat grunnskoleopplæring i hjemmet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§22-5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 22-5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven pålegger foreldrene meldeplikt."
+    },
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "forvaltning",
+     "tittel": "Få tilsyn med hjemmeopplæringen",
+     "beskrivelse": "Kommunen åpner tilsyn innen tre måneder etter at opplæringen tar til, og kan kreve at barnet tar prøver.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§22-5/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 22-5 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Tredje ledd pålegger kommunen å føre tilsyn med hjemmeopplæringen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om at barnet skal gå på skolen",
+     "beskrivelse": "Eleven eller foreldrene kan klage på kommunens enkeltvedtak om at barnet skal gå på skolen. Departementet er klageinstans, og myndigheten er delegert til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Oppfyller opplæringen ikke kravene, treffer kommunen vedtak om at barnet skal gå på skolen (§ 22-5 fjerde ledd); det er et enkeltvedtak etter opplæringslova som kan påklages etter § 29-1 første ledd."
+    }
+   ]
+  },
+  {
+   "id": "skole-forsikring",
+   "gruppe": "kommune",
+   "merknad": "Ingen hendelse: ulykkesforsikringen er en plikt for kommunen, og det finnes verken skjema eller egen regel om at eleven skal søke, melde eller klage hos kommunen. Skademelding går til forsikringsselskapet.",
+   "hendelser": []
+  },
+  {
+   "id": "ho-hjemmesykepleie",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om helsetjenester i hjemmet",
+     "beskrivelse": "Pasienten (eller pårørende på vegne av pasienten) søker kommunen om hjemmesykepleie. Kommunen fatter vedtak når tjenesten skal vare over to uker.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 andre ledd; helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav a",
+     "grunnlag": "lov",
+     "begrunnelse": "Pasienten har rett til nødvendige tjenester fra kommunen (pbrl. § 2-1 andre ledd), og helsetjenester i hjemmet er en av tjenestene kommunen skal tilby."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om helsetjenester i hjemmet",
+     "beskrivelse": "Pasienten, brukeren eller representanten kan klage til statsforvalteren på vedtaket om helsetjenester i hjemmet. Klagen sendes til kommunen, som kan omgjøre vedtaket før saken går videre.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten følger av pasient- og brukerrettighetsloven kapittel 2, og § 7-2 første ledd gir klage til statsforvalteren når bestemmelsene i kapittel 2 er brutt."
+    },
+    {
+     "nokkel": "be-om-innsyn",
+     "type": "be_om_innsyn",
+     "utfort_av": "soker",
+     "tittel": "Be om innsyn i journalen",
+     "beskrivelse": "Pasienten ber om innsyn i og kopi av journalen som føres for helsehjelpen i hjemmet.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§5-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 5-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Pasient- og brukerrettighetsloven har en egen regel om innsyn i journal, og hjemmesykepleie er helsehjelp som journalføres."
+    }
+   ]
+  },
+  {
+   "id": "ho-praktisk-bistand",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om praktisk bistand og opplæring",
+     "beskrivelse": "Brukeren søker kommunen om hjelp til daglige gjøremål. Kommunen fatter vedtak når tjenesten skal vare over to uker.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 andre ledd; helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Brukeren har rett til nødvendige tjenester (pbrl. § 2-1 andre ledd), og praktisk bistand er en av tjenestene kommunen skal tilby."
+    },
+    {
+     "nokkel": "ettersende-dokumentasjon",
+     "type": "ettersende_dokumentasjon",
+     "utfort_av": "soker",
+     "tittel": "Gi opplysninger om inntekt til beregning av egenandel",
+     "beskrivelse": "Brukeren gir kommunen opplysninger om husstandens inntekt, så kommunen kan fastsette egenandelen og utgiftstaket.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2011-12-16-1349",
+       "eid": "§10/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om egenandel for kommunale helse- og omsorgstjenester § 10 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Egenandelen beregnes ut fra husstandens inntekt (§ 10), og skjemaet «oppgave over inntektsforhold» finnes hos flere kommuner."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om praktisk bistand",
+     "beskrivelse": "Pasienten, brukeren eller representanten kan klage til statsforvalteren på vedtaket om praktisk bistand. Klagen sendes til kommunen, som kan omgjøre vedtaket før saken går videre.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten følger av pasient- og brukerrettighetsloven kapittel 2, og § 7-2 første ledd gir klage til statsforvalteren når bestemmelsene i kapittel 2 er brutt."
+    },
+    {
+     "nokkel": "klage-egenandel",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om egenandel",
+     "beskrivelse": "Brukeren kan klage på vedtaket om egenandel for praktisk bistand. Klagen behandles etter reglene i pasient- og brukerrettighetsloven kapittel 7, med statsforvalteren som klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2011-12-16-1349",
+       "eid": "§13/ledd-1"
+      },
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om egenandel for kommunale helse- og omsorgstjenester § 13 første ledd; pasient- og brukerrettighetsloven § 7-2",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 13 første ledd viser klage på egenandelsvedtak til pasient- og brukerrettighetsloven kapittel 7."
+    }
+   ]
+  },
+  {
+   "id": "ho-bpa",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om brukerstyrt personlig assistanse",
+     "beskrivelse": "Brukeren søker kommunen om å få praktisk bistand organisert som BPA. Kommunen fatter vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1d/ledd-1"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 d første ledd; helse- og omsorgstjenesteloven § 3-8",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 2-1 d gir rett til BPA når vilkårene er oppfylt, og hol. § 3-8 pålegger kommunen å ha tilbudet."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om brukerstyrt personlig assistanse",
+     "beskrivelse": "Pasienten, brukeren eller representanten kan klage til statsforvalteren på vedtaket om brukerstyrt personlig assistanse. Klagen sendes til kommunen, som kan omgjøre vedtaket før saken går videre.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten følger av pasient- og brukerrettighetsloven kapittel 2, og § 7-2 første ledd gir klage til statsforvalteren når bestemmelsene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-stottekontakt",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om støttekontakt",
+     "beskrivelse": "Brukeren søker kommunen om støttekontakt. Kommunen fatter vedtak når tjenesten skal vare over to uker.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-1/ledd-2"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-1 andre ledd; helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b",
+     "grunnlag": "lov",
+     "begrunnelse": "Støttekontakt er en del av personlig assistanse etter hol. § 3-2 første ledd nr. 6 bokstav b, og brukeren har rett til nødvendige tjenester."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om støttekontakt",
+     "beskrivelse": "Pasienten, brukeren eller representanten kan klage til statsforvalteren på vedtaket om støttekontakt. Klagen sendes til kommunen, som kan omgjøre vedtaket før saken går videre.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten følger av pasient- og brukerrettighetsloven kapittel 2, og § 7-2 første ledd gir klage til statsforvalteren når bestemmelsene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-avlastning",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om avlastning",
+     "beskrivelse": "Den som har særlig tyngende omsorgsarbeid, krever at kommunen fatter vedtak om avlastning.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-8/ledd-1"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-8; helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 2-8 gir rett til å kreve vedtak om tiltak, og avlastning er et av tiltakene i hol. § 3-6."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om avlastning",
+     "beskrivelse": "Pasienten, brukeren eller representanten kan klage til statsforvalteren på vedtaket om avlastning. Klagen sendes til kommunen, som kan omgjøre vedtaket før saken går videre.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten følger av pasient- og brukerrettighetsloven kapittel 2, og § 7-2 første ledd gir klage til statsforvalteren når bestemmelsene i kapittel 2 er brutt."
+    }
+   ]
+  },
+  {
+   "id": "ho-omsorgsstonad",
+   "gruppe": "kommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om omsorgsstønad",
+     "beskrivelse": "Den som har særlig tyngende omsorgsarbeid, krever at kommunen fatter vedtak om omsorgsstønad.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§2-8/ledd-1"
+      },
+      {
+       "kilde": "lov-2011-06-24-30",
+       "eid": "§3-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-8; helse- og omsorgstjenesteloven § 3-6 første ledd nr. 3",
+     "grunnlag": "lov",
+     "begrunnelse": "Pbrl. § 2-8 gir rett til å kreve vedtak om tiltak, og omsorgsstønad er et av tiltakene i hol. § 3-6."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om omsorgsstønad",
+     "beskrivelse": "Pasienten, brukeren eller representanten kan klage til statsforvalteren på vedtaket om omsorgsstønad. Klagen sendes til kommunen, som kan omgjøre vedtaket før saken går videre.",
+     "hjemler": [
+      {
+       "kilde": "lov-1999-07-02-63",
+       "eid": "§7-2/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Retten følger av pasient- og brukerrettighetsloven kapittel 2, og § 7-2 første ledd gir klage til statsforvalteren når bestemmelsene i kapittel 2 er brutt."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4923 @@
+{
+ "batch": 1,
+ "kort": [
+  {
+   "id": "bhg-plass",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Barnehageplass",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre at barn under skolealder får et barnehagetilbud i kommunen de bor i.",
+   "resultat": "Plass i barnehage fra august (eller innen fødselsmåneden), endring og oppsigelse.",
+   "malgruppe": [
+    "Foreldre til barn 1–5 år"
+   ],
+   "hjemmel_tekst": "bhl § 10 andre ledd, § 16, § 17; forskrift om saksbehandling ved barnehageopptak",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§10/ledd-2",
+     "tekst": "Kommunen har plikt til å tilby plass i barnehage til barn under opplæringspliktig alder som er bosatt i kommunen, jf. § 16. Utbyggingsmønster og driftsformer skal tilpasses lokale forhold og behov."
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§16",
+     "tekst": "Rett til plass i barnehage: Barn som fyller ett år senest innen utgangen av august det året det søkes om barnehageplass, har etter søknad rett til å få plass i barnehage fra august i samsvar med denne loven med forskrifter. Barn som fyller ett år i september, oktober eller november det året det søkes om barnehageplass, har etter søknad rett til å få plass i barnehage innen utgangen av den måneden barnet fyller ett år i samsvar med denne loven med forskrifter. Barnet har rett til plass i barnehage i den kommunen der det er bosatt. Søknadsfrist til opptaket fastsettes av kommunen."
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§17",
+     "tekst": "Samordnet opptaksprosess i kommunen: Alle godkjente barnehager i kommunen skal samarbeide om opptak av barn. Private barnehager skal ved opptak av barn fra andre kommuner melde fra til kommunen barnehagen er etablert i, og til kommunen der barnet er bosatt. Kommunen skal legge til rette for en samordnet opptaksprosess, der det tas hensyn til barnehagenes mangfold og egenart. Brukernes ønsker og behov skal tillegges stor vekt ved selve opptaket. Ved en samordnet opptaksprosess skal likebehandling av barn og likebehandling av kommunale og private barnehager sikres. Forvaltningsloven kapittel IV til VI gjelder ikke for opptak i barnehage. Departementet kan gi forskrift om behandling av søknader om opptak i barnehage."
+    }
+   ],
+   "hjemler_uloste": [
+    "«forskrift om saksbehandling ved barnehageopptak»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 139,
+    "titler": [
+     {
+      "tittel": "Barnehageplass - søknad",
+      "antall": 7
+     },
+     {
+      "tittel": "Søknad om barnehageplass",
+      "antall": 5
+     },
+     {
+      "tittel": "Barnehageplass",
+      "antall": 4
+     },
+     {
+      "tittel": "Søk barnehageplass",
+      "antall": 3
+     },
+     {
+      "tittel": "Barnehageplass - overføring, endring, permisjon, oppsigelse",
+      "antall": 3
+     },
+     {
+      "tittel": "Helseerklæring barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Helseerklæring for kommunal barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage - Ny plass, overflytting og endring av oppholdstid",
+      "antall": 2
+     },
+     {
+      "tittel": "Oppsigelse av barnehageplass",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage - Permisjon og oppsigelse (KF-121)",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage - Ny plass, endring og overflytting (KF-101)",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Flytting og barnehageplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på vedtak om tildeling av barnehageplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk, endre eller si opp barnehageplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Erklæring om helsetilstand for barn i kommunal barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søke eller bytte barnehageplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Søke om barnehageplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehageplass - søknad om plass/endring Lenke til et annet nettsted, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - erklæring om barnets helsetilstand",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om barnehageplass u.fnr.",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på tildeling av barnehageplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om barnehageplass for søkere uten norsk personnummer",
+      "antall": 1
+     },
+     {
+      "tittel": "Helseskjema i barnehagen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om prioritert barnehageplass",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-redusert-betaling",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Redusert foreldrebetaling ved lav inntekt",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gjøre barnehage økonomisk tilgjengelig for familier med lav inntekt.",
+   "resultat": "Lavere foreldrebetaling (maks 6 % av inntekten).",
+   "malgruppe": [
+    "Foreldre med lav inntekt"
+   ],
+   "hjemmel_tekst": "bhl § 20; forskrift om foreldrebetaling i barnehager § 3b",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§20",
+     "tekst": "Foreldrebetaling og kostpenger: Departementet kan gi forskrift om foreldrebetaling i barnehagen, blant annet om søskenmoderasjon, inntektsgradering og maksimalgrense. Kommunen kan gi forskrift om en lavere foreldrebetaling enn det som følger av forskrift gitt etter første punktum. Barnehagen kan kreve betaling for kost i tillegg til foreldrebetalingen. Kostpengene skal ikke overstige de faktiske utgiftene barnehagen har til mat og drikke til barna."
+    },
+    {
+     "kilde": "forskrift-2005-12-16-1478",
+     "eid": "§3b",
+     "tekst": "Reduksjon i foreldrebetalingen ved lav inntekt: Kommunen skal gi reduksjon i foreldrebetalingen slik at den per barn utgjør maksimalt seks prosent av husholdningens samlede inntekter, dersom: maksimalgrensen for foreldrebetaling for ett barnehageår utgjør mer enn seks prosent av husholdningens inntekter det siste året eller, det er en varig nedgang i husholdningens inntekt inneværende år som gjør at foreldrebetalingen for ett barnehageår utgjør mer enn seks prosent av husholdningens inntekter."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§5/ledd-1",
+     "tekst": "Fastsetting av foreldrebetaling kan påklages til statsforvalteren."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 114,
+    "titler": [
+     {
+      "tittel": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+      "antall": 20
+     },
+     {
+      "tittel": "Barnehage - Søknad om redusert foreldrebetaling",
+      "antall": 7
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling og gratis kjernetid i barnehage",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i barnehage",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i barnehage og SFO",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling/gratis kjernetid i barnehage",
+      "antall": 3
+     },
+     {
+      "tittel": "Redusert foreldrebetaling / gratis kjernetid i barnehage - søknad (KF-574)",
+      "antall": 3
+     },
+     {
+      "tittel": "Redusert foreldrebetaling i barnehage / SFO - søknad (KF-630)",
+      "antall": 3
+     },
+     {
+      "tittel": "Redusert foreldrebetaling og gratis kjernetid i barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Redusert foreldrebetaling barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Redusert foreldrebetaling i barnehage/SFO",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om betalingsreduksjon og/eller gratis kjernetid i barnehage på økonomisk grunnlag",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i barnehage / SFO",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage - redusert foreldrebetaling og gratis kjernetid",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage og SFO - redusert foreldrebetaling",
+      "antall": 1
+     },
+     {
+      "tittel": "Redusert foreldrebetaling/gratis kjernetid i barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i barnehage/SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage- Foreldreportalen - søke, endre, seie opp plass, redusert betaling/gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Foreldrebetaling - søknad om redusert betaling pdf, 194 kB, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Betalingsreduksjon og/eller gratis kjernetid i barnehage på økonomisk grunnlag",
+      "antall": 1
+     },
+     {
+      "tittel": "Redusert foreldrebetaling/ gratis kjernetid i barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i barnehagen",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - søkje plass, endre, redusert foreldrebetaling",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling og kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehageplass i annan kommune - søknad om redusert foreldrebetaling/gratis kjernetid",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-gratis-kjernetid",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Gratis kjernetid i barnehage",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Øke barnehagedeltakelsen blant barn i familier med lav inntekt.",
+   "resultat": "20 timer gratis per uke for 2–5-åringer.",
+   "malgruppe": [
+    "Foreldre med lav inntekt"
+   ],
+   "hjemmel_tekst": "forskrift om foreldrebetaling i barnehager § 3c, § 3d",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2005-12-16-1478",
+     "eid": "§3c",
+     "tekst": "Gratis kjernetid: Kommunen skal gi fritak for foreldrebetaling for 20 timer per uke til alle barn fra og med 1. august i det kalenderåret de fyller to år og fram til skolestart, dersom: husholdningens samlede inntekter i det siste året er lavere enn inntektsgrensen fastsatt av Stortinget, eller, det er en varig nedgang i husholdningens inntekter i inneværende år som gjør at husholdningens inntekter er lavere enn inntektsgrensen fastsatt av Stortinget."
+    },
+    {
+     "kilde": "forskrift-2005-12-16-1478",
+     "eid": "§3d",
+     "tekst": "Søknad om reduksjon i foreldrebetalingen ved lav inntekt og gratis kjernetid: En husholdning kan søke om reduksjon i foreldrebetalingen og gratis kjernetid til kommunen. For søknader før 1. august, gjelder kommunens vedtak fra 1. august og ut barnehageåret. Søkes det etter 1. august gjelder vedtaket fra første hele måned etter søknadstidspunktet og ut barnehageåret. Med husholdning menes i forskriften her ektefeller, registrerte partnere og samboere. Som samboere regnes to ugifte personer over 18 år som bor sammen, og som har bodd sammen i et ekteskapslignende forhold i minst 12 av de siste 18 månedene, eller har felles barn. Dersom søker er samboer uten felles barn, må søker opplyse kommunen om dette. Med husholdningens inntekter menes i forskriften her husholdningens samlede personinntekt etter skatteloven kapittel 12 og skattepliktig kapitalinntekt. Bor barnets foreldre hver for seg og barnet bor fast hos begge foreldrene, er det inntekten til husholdningen til"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2005/12/16/1478/nor/§5/ledd-1",
+     "tekst": "Fastsetting av foreldrebetaling kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 61,
+    "titler": [
+     {
+      "tittel": "Barnehage - søknad om redusert foreldrebetaling/gratis kjernetid",
+      "antall": 20
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling og gratis kjernetid i barnehage",
+      "antall": 5
+     },
+     {
+      "tittel": "Redusert foreldrebetaling / gratis kjernetid i barnehage - søknad (KF-574)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling/gratis kjernetid i barnehage",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om betalingsreduksjon og/eller gratis kjernetid i barnehage på økonomisk grunnlag",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage - redusert foreldrebetaling og gratis kjernetid",
+      "antall": 2
+     },
+     {
+      "tittel": "Redusert foreldrebetaling og gratis kjernetid i barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling/gratis kjernetid (barnehage)",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage/SFO - søknad om redusert foreldrebetaling/gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - redusert foreldrebetaling/gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling/gratis kjernetid barnehage/sfo",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling/gratis kjernetid - barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling/gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - søknad om redusert foreldrebetaling / gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling og kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om gratis kjernetid og redusert foreldrebetaling",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i SFO / barnehage, og evt. gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage- Foreldreportalen - søke, endre, seie opp plass, redusert betaling/gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Reduksjon av foreldrebetaling i barnehage og gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling og gratis kjernetid barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehageplass i annan kommune - søknad om redusert foreldrebetaling/gratis kjernetid",
+      "antall": 1
+     },
+     {
+      "tittel": "Redusert foreldrebetaling/gratis kjernetid i barnehage og SFO for deg uten bankID",
+      "antall": 1
+     },
+     {
+      "tittel": "Redusert foreldrebetaling/gratis kjernetid i barnehage og SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Redusert foreldrebetaling og gratis kjernetid - Barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Gratis kjernetid/redusert foreldrebetaling i barnehage Lenke til et annet nettsted.",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-spesped",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Spesialpedagogisk hjelp",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi barn under skolealder med særlige behov hjelp til utvikling og læring.",
+   "resultat": "Enkeltvedtak om spesialpedagogisk hjelp.",
+   "malgruppe": [
+    "Barn under skolealder med særlige behov"
+   ],
+   "hjemmel_tekst": "bhl § 31, § 34 (sakkyndig vurdering)",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§31",
+     "tekst": "Rett til spesialpedagogisk hjelp: Barn under opplæringspliktig alder har rett til spesialpedagogisk hjelp dersom de har særlige behov for det. Dette gjelder uavhengig av om de går i barnehage. Formålet med spesialpedagogisk hjelp er å gi barn tidlig hjelp og støtte i utvikling og læring av for eksempel språklige og sosiale ferdigheter. Spesialpedagogisk hjelp kan gis til barnet individuelt eller i gruppe. Hjelpen skal omfatte tilbud om foreldrerådgivning. Kommunen skal oppfylle retten til spesialpedagogisk hjelp for barn bosatt i kommunen. Fylkeskommunen skal oppfylle retten til spesialpedagogisk hjelp etter denne loven for barn i barnevernsinstitusjon og barn som er pasient i helseinstitusjon eid av regionalt helseforetak, eller i privat helseinstitusjon med avtale med regionalt helseforetak. Departementet kan gi forskrift om ansvar for utgifter til spesialpedagogisk hjelp, hvem som skal regnes som bosatt i kommunen, re"
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§34",
+     "tekst": "Sakkyndig vurdering: Før kommunen eller fylkeskommunen fatter vedtak om spesialpedagogisk hjelp, skal det foreligge en sakkyndig vurdering av om barnet har særlige behov for spesialpedagogisk hjelp. I den sakkyndige vurderingen skal det utredes og tas standpunkt til blant annet: om det foreligger sen utvikling og lærevansker hos barnet realistiske mål for barnets utvikling og læring om barnets behov kan avhjelpes innenfor det ordinære barnehagetilbudet hvilken type hjelp og organisering som vil bidra til barnets utvikling og læring hvilket omfang av spesialpedagogisk hjelp som er nødvendig, og hvilken kompetanse de som gir hjelpen bør ha Departementet kan gi forskrift om innholdet i den sakkyndige vurderingen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 40,
+    "titler": [
+     {
+      "tittel": "Tilrettelegging/spesialpedagogikk - samtykke til sakkyndig vurdering",
+      "antall": 8
+     },
+     {
+      "tittel": "Tilrettelegging/spesialpedagogikk - uttalelse om sakkyndig vurdering før vedtak",
+      "antall": 5
+     },
+     {
+      "tittel": "Pedagogisk rapport for barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Pedagogisk rapport - barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om spesialpedagogisk hjelp",
+      "antall": 2
+     },
+     {
+      "tittel": "Samtykke til spesialpedagogisk hjelp i barnehagen",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på enkeltvedtak om spesialpedagogisk hjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Pedagogisk rapport barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Halvårsvurdering/årsrapport Spesialpedagogisk hjelp i barnehagen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om spesialpedagogiske tiltak / spesialundervisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til vedtak om spesialpedagogisk hjelp i barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Behov for spesialpedagogiske- (§31) eller tilretteleggingsressurser (§37)",
+      "antall": 1
+     },
+     {
+      "tittel": "Refusjonskrav - spesialpedagogisk hjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Årsrapport - Spesialpedagogisk arbeid",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialpedagogisk hjelp - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om spesialpedagogisk hjelp til førskulebarn",
+      "antall": 1
+     },
+     {
+      "tittel": "Pedagogisk rapport, barnehage – EK0107",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - søknad om spesialpedagogisk hjelp og teiknspråkopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialpedagogisk hjelp i barnehage - samtykke",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til spesialpedagogisk hjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Pedagogisk rapport - Barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til enkeltvedtak om spesialpedagogisk hjelp - KF skjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til enkeltvedtak om spesialpedagogisk hjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til spesialpedagogisk hjelp i barnehagen (multiform)",
+      "antall": 1
+     },
+     {
+      "tittel": "For føresette: Søknad og samtykke til spesialpedagogisk hjelp (barn under skulealder)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-tilrettelegging",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Individuelt tilrettelagt barnehagetilbud",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre at barn med nedsatt funksjonsevne kan nyttiggjøre seg barnehagetilbudet.",
+   "resultat": "Tilrettelegging av barnehagetilbudet.",
+   "malgruppe": [
+    "Barn med nedsatt funksjonsevne"
+   ],
+   "hjemmel_tekst": "bhl § 37",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§37",
+     "tekst": "Barn med nedsatt funksjonsevne: Kommunen skal sikre at barn med nedsatt funksjonsevne får et egnet individuelt tilrettelagt barnehagetilbud. Plikten til tilrettelegging omfatter ikke tiltak som innebærer en uforholdsmessig byrde for kommunen. Ved vurderingen av om tilretteleggingen innebærer en uforholdsmessig byrde, skal det særlig legges vekt på tilretteleggingens effekt for å nedbygge funksjonshemmende barrierer, de nødvendige kostnadene ved tilretteleggingen og virksomhetens ressurser. Kommunen fatter vedtak om tilrettelegging av barnehagetilbudet til barn med nedsatt funksjonsevne."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnehage",
+     "tittel": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "barnehageloven § 12",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bare vedtakene i § 12 (og der forskrift sier det). Opptak og spesialpedagogisk hjelp (§ 31) er ikke nevnt i § 12."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 72,
+    "titler": [
+     {
+      "tittel": "Tilrettelagt barnehagetilbud - melding om behov",
+      "antall": 8
+     },
+     {
+      "tittel": "Melding om behov for individuell tilrettelegging i barnehage",
+      "antall": 5
+     },
+     {
+      "tittel": "Årsrapport for tilretteleggingstilskot i barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding om behov for individuelt tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne, jf Barnehagelova §37",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding om behov for tilrettelagt barnehagetilbod for born med nedsett funksjonsevne frå barnehagen",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding om behov for tilrettelagt barnehagetilbod for born med nedsett funksjonsevne frå føresette",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilrettelegging for barn med nedsatt funksjonsevne",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding om behov for kommunal tilrettelegging i barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Tilrettelegging i barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilrettelegging for barn med nedsett funksjonsevne - for barnehage",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilrettelegging for barn med nedsett funksjonsevne",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for individuelt tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne - for privat barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Samarbeidsavtale for §37 vedtak med barnehagen og §37 ekstraressurs",
+      "antall": 1
+     },
+     {
+      "tittel": "Samarbeidsavtale for §37 vedtak med støttepedagog",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for individuell tilrettelegging i barnehage (skjema.kf.no)",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om behov for tilrettelagt barnehagetilbud for barn med nedsatt funksjonsevne (jf. barnehageloven § 37 barn med nedsatt funksjonsevne)",
+      "antall": 1
+     },
+     {
+      "tittel": "Rapport om tilrettelegging av barnehagetilbudet for barn med nedsatt funksjonsevne etter barnehageloven § 37",
+      "antall": 1
+     },
+     {
+      "tittel": "Informasjon om barnet frå barnehagen  ved melding om behov for tilrettelegging av tilbodet",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelagt barnehagetilbod for barn med nedsett funksjonsevne - melding om behov (frå føresette)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilrettelegging for barn med nedsett funksjonsevne - § 37",
+      "antall": 1
+     },
+     {
+      "tittel": "Informasjon fra barnehage til søknad om individuelt tilrettelagt barnehagetilbud",
+      "antall": 1
+     },
+     {
+      "tittel": "Evalueringsskjema om individuelt barnehagetilbud for barn med nedsatt funksjonsevne",
+      "antall": 1
+     },
+     {
+      "tittel": "Vedlegg til søknad om individuelt tilrettelagt barnehagetilbod §37 - del 2",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilrettelegging for barn med nedsatt funksjonsevne iht. lov om barnehager §37",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Melding om behov for individuelt tilrettelagt barnehagetilbud",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-tegnsprak",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Tegnspråkopplæring i barnehage",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi barn under opplæringspliktig alder som har tegnspråk som førstespråk eller behov for det, opplæring i tegnspråk.",
+   "resultat": "Enkeltvedtak om tegnspråkopplæring.",
+   "malgruppe": [
+    "Barn under skolealder med tegnspråk som førstespråk eller behov"
+   ],
+   "hjemmel_tekst": "bhl § 38",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§38",
+     "tekst": "Rett til tegnspråkopplæring: Barn under opplæringspliktig alder som har tegnspråk som førstespråk, eller som etter en sakkyndig vurdering har behov for tegnspråkopplæring, har rett til slik opplæring. Retten gjelder uavhengig av om barnet går i barnehage. Kommunen skal oppfylle retten til tegnspråkopplæring for barn bosatt i kommunen. Før kommunen fatter vedtak om tegnspråkopplæring, skal det utarbeides en sakkyndig vurdering av den pedagogisk-psykologiske tjenesten. Før det blir utarbeidet en sakkyndig vurdering og fattet vedtak om tegnspråkopplæring, skal det innhentes samtykke fra barnets foreldre. Foreldrene har rett til å gjøre seg kjent med innholdet i den sakkyndige vurderingen og til å uttale seg før det fattes vedtak. Tilbudet om tegnspråkopplæring skal så langt som mulig utformes i samarbeid med barnet og barnets foreldre, og det skal legges stor vekt på deres syn. Dersom barnet flytter til en annen kommun"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnehage",
+     "tittel": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "barnehageloven § 12",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bare vedtakene i § 12 (og der forskrift sier det). Opptak og spesialpedagogisk hjelp (§ 31) er ikke nevnt i § 12."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 1,
+    "titler": [
+     {
+      "tittel": "Barnehage - søknad om spesialpedagogisk hjelp og teiknspråkopplæring",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-skyss",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Skyss til spesialpedagogisk hjelp",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre at barn kommer seg til spesialpedagogisk hjelp.",
+   "resultat": "Gratis skyss, og reisefølge, tilsyn og innlosjering ved behov (bhl. § 36 andre ledd).",
+   "malgruppe": [
+    "Barn med rett til spesialpedagogisk hjelp"
+   ],
+   "hjemmel_tekst": "bhl § 36",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§36",
+     "tekst": "Rett til skyss for barn med rett til spesialpedagogisk hjelp: Dersom gratis skyss er nødvendig for at barnet skal kunne motta spesialpedagogisk hjelp, har barnet rett til slik skyss. Barnet har rett til nødvendig reisefølge og tilsyn. Kommunen skal innlosjere barnet når daglig skyss ikke er forsvarlig. Kommunen skal fatte vedtak om og oppfylle retten til skyss, nødvendig reisefølge, tilsyn og innlosjering."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnehage",
+     "tittel": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "barnehageloven § 12",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bare vedtakene i § 12 (og der forskrift sier det). Opptak og spesialpedagogisk hjelp (§ 31) er ikke nevnt i § 12."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 12,
+    "titler": [
+     {
+      "tittel": "Skyss for barn med rett til spesialpedagogisk hjelp i barnehage - søknad",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om skyss til barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Skyss for barn med rett til spesialpedagogisk hjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - søknad om skyss for barnehagebarn med vedtak om spesialpedagogisk hjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Skyss for barn med vedtak om spesialpedagogisk hjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skyss til skole og barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skyss til og fra barnehagen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skyss til barn med spesialpedagogisk hjelp",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-miljo",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Trygt og godt barnehagemiljø (aktivitetsplikt)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre at barn i barnehagen har et trygt og godt psykososialt barnehagemiljø.",
+   "resultat": "Undersøkelse og egnede tiltak når barnet ikke har et trygt og godt barnehagemiljø, med skriftlig plan for tiltakene.",
+   "malgruppe": [
+    "Barn i barnehage og foreldre"
+   ],
+   "hjemmel_tekst": "bhl §§ 41–43",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§41",
+     "tekst": "Nulltoleranse og forebyggende arbeid: Barnehagen skal ikke godta krenkelser som for eksempel utestenging, mobbing, vold, diskriminering og trakassering. Alle som arbeider i barnehagen, skal gripe inn når et barn i barnehagen utsettes for slike krenkelser. Barnehagen skal forebygge tilfeller hvor barn ikke har et trygt og godt barnehagemiljø ved å arbeide kontinuerlig for å fremme helsen, trivselen, leken og læringen til barna."
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§42",
+     "tekst": "Plikt til å sikre at barnehagebarna har et trygt og godt psykososialt barnehagemiljø (aktivitetsplikt): Alle som arbeider i barnehagen, skal følge med på hvordan barna i barnehagen har det. Alle som arbeider i barnehagen, skal melde fra til barnehagens styrer dersom de får mistanke om eller kjennskap til at et barn ikke har et trygt og godt barnehagemiljø. I alvorlige tilfeller skal styreren melde fra til den som er ansvarlig for barnehagen etter § 7. Ved mistanke om eller kjennskap til at et barn ikke har et trygt og godt barnehagemiljø, skal barnehagen snarest undersøke saken. Når et barn eller foreldrene sier at barnet ikke har et trygt og godt barnehagemiljø, skal barnehagen undersøke saken og så langt det finnes egnede tiltak, sørge for at barnet får et trygt og godt barnehagemiljø. Det samme gjelder når en undersøkelse som barnehagen selv har satt i gang, viser at et barn ikke har et trygt og godt barnehagemiljø. Tiltakene skal velges på grunnlag av en konkret og faglig vurdering. Ba"
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§43",
+     "tekst": "Skjerpet aktivitetsplikt dersom en som arbeider i barnehagen, krenker et barn: Dersom en som arbeider i barnehagen, får mistanke om eller kjennskap til at en annen som arbeider i barnehagen, krenker et barn med for eksempel utestenging, mobbing, vold, diskriminering eller trakassering, skal vedkommende straks melde fra til barnehagens styrer. Styreren skal melde fra til den som er ansvarlig for barnehagen etter § 7. Dersom en som arbeider i barnehagen, får mistanke om eller kjennskap til at styreren i barnehagen krenker et barn med for eksempel utestenging, mobbing, vold, diskriminering eller trakassering, skal vedkommende melde fra direkte til den som er ansvarlig for barnehagen etter § 7. Undersøkelser og tiltak etter § 42 tredje og fjerde ledd skal iverksettes straks."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 5,
+    "titler": [
+     {
+      "tittel": "Barnehage - Melding om bekymring for trygt og godt barnehagemiljø i barnehagen - Til barnehagemyndighet",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Melding om bekymring for trygt og godt barnehagemiljø i barnehagen -Til styrer av barnehagen",
+      "antall": 1
+     },
+     {
+      "tittel": "Meld frå om barnehagemiljø, trivsel og tryggleik",
+      "antall": 1
+     },
+     {
+      "tittel": "§§41-43 Melding om sak - Barnehagemiljø - Selbu",
+      "antall": 1
+     },
+     {
+      "tittel": "Klage på psykososialt barnehagemiljø",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-etablering",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Etableringsgodkjenning av privat barnehage",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Avgjøre om en ny privat barnehage får rett til tilskudd.",
+   "resultat": "Vedtak om etableringsgodkjenning.",
+   "malgruppe": [
+    "Private barnehageeiere"
+   ],
+   "hjemmel_tekst": "bhl § 14",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§14",
+     "tekst": "Etableringsgodkjenning av private barnehager: Kommunen kan godkjenne søknader om etablering av private barnehager og søknader om endringer i etableringsgodkjenningen. Kommunen skal legge vekt på behovet for nye barnehageplasser og barnehagestrukturen i kommunen. I tillegg kan kommunen legge vekt på om barnehagen er ordinær, familiebarnehage eller åpen barnehage, om barnehagen har et særskilt pedagogisk tilbud, om barnehagen er ideell, og søkerens seriøsitet og egnethet. Med ideelle barnehager menes barnehager som ikke har erverv til formål, og som reinvesterer overskudd i barnehagedrift. Kommunen kan ved etableringsgodkjenningen stille vilkår som har saklig sammenheng med godkjenningen, og som ikke er uforholdsmessig tyngende for barnehagen. En etableringsgodkjenning faller bort dersom barnehagedriften ikke er startet opp i løpet av fem år etter at godkjenningen ble gitt, eller barnehagedriften legges ned. Departementet kan gi forsk"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnehage",
+     "tittel": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "barnehageloven § 12",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bare vedtakene i § 12 (og der forskrift sier det). Opptak og spesialpedagogisk hjelp (§ 31) er ikke nevnt i § 12."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 31,
+    "titler": [
+     {
+      "tittel": "Barnehage - søknad om godkjenning (barnehageloven)",
+      "antall": 10
+     },
+     {
+      "tittel": "Barnehage - søknad om godkjenning (barnehagelova)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om godkjenning av barnehage",
+      "antall": 3
+     },
+     {
+      "tittel": "Godkjenning av barnehage",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om godkjenning av barnehage og søknad om tilskot",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage – søknad om godkjenning etter Barnehageloven § 14",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Godkjenning av ordinær barnehage i Harstad kommune etter Barnehagelovens § 6 og § 14",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - søknad om godkjenning av etablering/utvidelse",
+      "antall": 1
+     },
+     {
+      "tittel": "Godkjenning av barnehage - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Egenerklæring fra søker om godkjenning etter annet lovverk - barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning av ordinær barnehage og utvidelse av eksisterende barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning av ordinær barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Søknad om godkjenning av barnehage etter barnehageloven",
+      "antall": 1
+     },
+     {
+      "tittel": "Godkjenning av ordinær barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "OU - Søknad om godkjenning av barnehage",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-driftsgodkjenning",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Godkjenning av barnehagedriften",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Sikre at barnehager drives forsvarlig.",
+   "resultat": "Driftsgodkjenning.",
+   "malgruppe": [
+    "Barnehageeiere"
+   ],
+   "hjemmel_tekst": "bhl § 14 a; forskrift om familiebarnehager",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§14a",
+     "tekst": "Driftsgodkjenning av kommunale og private barnehager: Kommunen avgjør søknader om godkjenning av barnehagedriften og endringer av driften ved godkjente barnehager etter en vurdering av barnehagens egnethet ut fra formål og innhold, jf. §§ 1, 1 a og 2. Kommunen kan ved godkjenningen av barnehagedriften sette krav om antall barn, barnas alder og oppholdstid begrunnet i barnehagens egnethet ut fra formål og innhold, jf. §§ 1, 1 a og 2."
+    }
+   ],
+   "hjemler_uloste": [
+    "«forskrift om familiebarnehager»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnehage",
+     "tittel": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "barnehageloven § 12",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bare vedtakene i § 12 (og der forskrift sier det). Opptak og spesialpedagogisk hjelp (§ 31) er ikke nevnt i § 12."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 35,
+    "titler": [
+     {
+      "tittel": "Barnehage - søknad om godkjenning (barnehageloven)",
+      "antall": 10
+     },
+     {
+      "tittel": "Godkjenning av barnehage",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om godkjenning av barnehage",
+      "antall": 3
+     },
+     {
+      "tittel": "Barnehage - søknad om godkjenning (barnehagelova)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om godkjenning av barnehage og søknad om tilskot",
+      "antall": 2
+     },
+     {
+      "tittel": "Egenerklæring fra søker om godkjenning etter annet lovverk - barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Godkjenning av barnehage - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning av ordinær barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om godkjenning av ordinær barnehage og utvidelse av eksisterende barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Søknad om godkjenning av tilleggslokale for barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Søknad om godkjenning av barnehage etter barnehageloven",
+      "antall": 1
+     },
+     {
+      "tittel": "Godkjenning av familiebarnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage – søknad om godkjenning etter Barnehageloven § 14",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Godkjenning av ordinær barnehage i Harstad kommune etter Barnehagelovens § 6 og § 14",
+      "antall": 1
+     },
+     {
+      "tittel": "Godkjenning av ordinær barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "OU - Melding om endring av drift av barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "OU - Søknad om godkjenning av barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kommunal godkjenning av barnehagedrift",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om eierskifte barnehage",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-tilskudd-private",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Tilskudd til private barnehager",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi private barnehager med rett til tilskudd offentlig finansiering som likebehandler private og kommunale barnehager.",
+   "resultat": "Enkeltvedtak om kommunalt tilskudd: grunntilskudd (driftstilskudd), pensjonstilskudd og eiendomstilskudd.",
+   "malgruppe": [
+    "Private barnehager"
+   ],
+   "hjemmel_tekst": "bhl § 19 a, § 19 b, § 19 c; finansieringsforskriften § 1; forskrift om tildeling av tilskudd til private barnehager",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§19a",
+     "tekst": "Driftstilskudd til private barnehager: Kommunen skal gi grunntilskudd til private barnehager som har rett til tilskudd etter § 19 første eller andre ledd. Grunntilskuddet skal beregnes ut fra ordinære driftsutgifter i kommunale barnehager, fratrukket administrasjonsutgifter, pensjonsutgifter, arbeidsgiveravgift på pensjonsutgifter og utgifter som dekkes av andre tilskudd enn rammetilskuddet til kommunen og pålagte kommunale egenandeler knyttet til slike tilskudd. Grunnlaget for beregningen er det siste tilgjengelige kommuneregnskapet. Kommunen kan holde ordinære driftsutgifter i en kommunal barnehage som skyldes særlige driftsforutsetninger eller særlige behov i barnegruppen, utenfor beregningen av grunntilskuddet etter første ledd. Dersom kommunen holder utgifter utenfor beregningsgrunnlaget etter første punktum, skal kommunen gi ekstra grunntilskudd til private barnehager med tilsvarende driftsforutsetninger eller behov i b"
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§19b",
+     "tekst": "Pensjonstilskudd til private barnehager: Kommunen skal gi pensjonstilskudd til private barnehager som har rett til tilskudd etter § 19 første eller andre ledd. Pensjonstilskuddet skal beregnes ved å gange antall årsverk i barnehagen med samlet lønn per årsverk i barnehagen, en prosentsats basert på pensjonsvilkårene til den enkelte barnehage og lokal arbeidsgiveravgift. Prosentsatser for beregning av pensjonstilskudd etter første ledd skal være differensierte og tilpasset vilkårene i ulike pensjonsavtaler til private barnehager. Den høyeste prosentsatsen skal ikke overstige grensene for årlig innskudd etter lov om tjenestepensjon § 4-7. Ved fastsetting av den høyeste prosentsatsen skal det gjøres fratrekk av vanlig egenandel for ansatte i kommunale barnehager og legges til anslag på kostnader til tilleggsprodukter og anslag på kostnader til AFP. Private barnehager med historiske forpliktelser basert på avtaler om offentlig tjen"
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§19c",
+     "tekst": "Eiendomstilskudd til private barnehager: Kommunen skal gi eiendomstilskudd til private barnehager som har rett til tilskudd etter § 19 første eller andre ledd. Departementet skal gi forskrift om tildeling av, og satser for, eiendomstilskudd."
+    },
+    {
+     "kilde": "forskrift-2026-03-23-454",
+     "eid": "§1",
+     "tekst": "Vedtak om satser for beregning av tilskudd: Kommunen gir forskrift om satser for beregning av grunntilskudd etter § 6, § 17 første ledd og § 18 første ledd til private barnehager. Dersom kommunen har holdt utgifter utenfor beregningen av grunntilskuddet på grunn av særlige driftsforutsetninger eller særlige behov i barnegruppen jf. barnehageloven § 19a andre ledd, skal kommunen gi forskrift om satser for beregning av ekstra grunntilskudd etter § 9. For ordinære barnehager skal kommunen fastsette én sats for barn over tre år og én sats for barn under tre år, der barn under tre år skal vektes 1,8 ganger høyere enn barn over tre år. For familiebarnehager skal kommunen fastsette én sats for barn over tre år og én sats for barn under tre år, der barn under tre år skal vektes 1,25 ganger høyere enn barn over tre år. For åpne barnehager skal kommunen fastsette én sats for barnehager som har en ukentlig åpningstid på mellom 6 og 15 timer "
+    }
+   ],
+   "hjemler_uloste": [
+    "«forskrift om tildeling av tilskudd til private barnehager»: kan ikke tolkes til en paragraf"
+   ],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnehage",
+     "tittel": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "barnehageloven § 12",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bare vedtakene i § 12 (og der forskrift sier det). Opptak og spesialpedagogisk hjelp (§ 31) er ikke nevnt i § 12."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2026/03/23/454/nor/§22/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for kommunens enkeltvedtak om valg av prosentsatser og om hva pensjonstilskuddet vil utgjøre per årsverk etter § 1 andre ledd, enkeltvedtak om tildeling av kommunalt tilskudd til private "
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 1,
+    "titler": [
+     {
+      "tittel": "Private barnehager - søknad om tilskudd",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-tilsyn",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Kommunens tilsyn med barnehager",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "tilsyn",
+   "teller": null,
+   "formal": "Kontrollere at barnehagene drives i samsvar med barnehageloven med forskrifter og rammene for godkjenningen.",
+   "resultat": "Pålegg om retting av uforsvarlige eller ulovlige forhold, og eventuelt vedtak om stenging eller om å holde tilbake, redusere eller kreve tilbake tilskudd.",
+   "malgruppe": [
+    "Barnehageeiere"
+   ],
+   "hjemmel_tekst": "bhl § 10 første ledd, § 53",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§10/ledd-1",
+     "tekst": "Kommunen er lokal barnehagemyndighet. Kommunen skal gi veiledning om og påse at barnehagene drives i samsvar med bestemmelsene i denne loven med forskrifter, med unntak av bestemmelsene i kapittel V med forskrifter."
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§53",
+     "tekst": "Kommunens tilsyn med barnehagene: Kommunen fører tilsyn med at barnehagene drives i samsvar med denne loven med forskrifter og med rammene som er satt for godkjenningene, med unntak av bestemmelsene i kapittel V med forskrifter. Kommunen kan gi pålegg til barnehagen om å rette uforsvarlige eller ulovlige forhold ved godkjente eller godkjenningspliktige virksomheter. Hvis fristen for å etterkomme pålegget ikke overholdes, eller forholdet ikke lar seg rette, kan kommunen fatte vedtak om tidsbegrenset eller varig stenging av virksomheten. Kommunen kan fatte vedtak om at tilskudd til barnehagen skal holdes tilbake, reduseres eller betales tilbake til kommunen dersom barnehagen har brutt bestemmelser i loven eller forskrifter gitt med hjemmel i loven. Foreldrerådet skal få mulighet til å uttale seg før kommunen fatter vedtak om stenging. Barnehagen skal uten hinder av taushetsplikt legge frem alle opplysninger som kommunen tr"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnehage",
+     "tittel": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "barnehageloven § 12",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bare vedtakene i § 12 (og der forskrift sier det). Opptak og spesialpedagogisk hjelp (§ 31) er ikke nevnt i § 12."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 28,
+    "titler": [
+     {
+      "tittel": "Melding til barnehagemyndigheten",
+      "antall": 4
+     },
+     {
+      "tittel": "Melding til barnehagemynde",
+      "antall": 3
+     },
+     {
+      "tittel": "Egenvurderingsskjema for barnehager",
+      "antall": 2
+     },
+     {
+      "tittel": "Tilbakemelding på førebels rapport - Tilsyn etter Lov om barnehager",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding til barnehagemyndighet",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding til barnehagemyndigheit",
+      "antall": 1
+     },
+     {
+      "tittel": "Årsrapport - barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsyn etter lov om barnehagar",
+      "antall": 1
+     },
+     {
+      "tittel": "Dokumenttilsyn barnehagar",
+      "antall": 1
+     },
+     {
+      "tittel": "Årsrapport barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Egenvurderingsskjema for barnehagene",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsyn i barnehage (KF-250)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsyn i barnehage (KF-250) Lenke til et annet nettsted, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage egenvurderingsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Egenkontrollskjema barnehage (KF-682)",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Egenvurderingsskjema for barnehager",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - opplysninger om organisasjonen",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - kontroll av barnehagens regeletterlevelse",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilsynsrapport for barnehagane",
+      "antall": 1
+     },
+     {
+      "tittel": "Eigenmelding i høve tilsyn med barnehagane i Vestnes kommune",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-disp-utdanning",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Dispensasjon fra utdannings- og norskkravet",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+   "resultat": "Vedtak om dispensasjon.",
+   "malgruppe": [
+    "Barnehageeiere"
+   ],
+   "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2017-06-22-1049",
+     "eid": "§3",
+     "tekst": "Midlertidig dispensasjon fra utdanningskravet og kravet om norskferdigheter: Kommunen kan innvilge dispensasjon fra utdanningskravet for styrer og pedagogisk leder for inntil ett år om gangen, dersom barnehageeier søker om det, stillingen det søkes dispensasjon for har vært offentlig utlyst og det ikke har meldt seg kvalifisert søker. Kommunen kan innvilge dispensasjon fra kravet om norskferdigheter for personer med utenlandske yrkeskvalifikasjoner som styrer eller pedagogisk leder, dersom barnehageeier søker om det, stillingen det søkes dispensasjon for har vært offentlig utlyst og det ikke har meldt seg kvalifisert søker. Dispensasjon gjelder den personen det søkes dispensasjon for og til en bestemt stilling i en bestemt barnehage."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§5/ledd-1",
+     "tekst": "Kommunens vedtak etter § 2 og § 3 kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 98,
+    "titler": [
+     {
+      "tittel": "Barnehage - søknad om midlertidig dispensasjon fra krav til personale",
+      "antall": 10
+     },
+     {
+      "tittel": "Barnehage – søknad om dispensasjon fra utdanningskravet i barnehageloven 25",
+      "antall": 7
+     },
+     {
+      "tittel": "Barnehage – søknad om dispensasjon fra kravet om norskferdigheter for personer med yrkeskvalifikasjoner som styrer eller pedagogisk leder, jfr. 28 i barnehageloven",
+      "antall": 7
+     },
+     {
+      "tittel": "Barnehage-søknad om mellombels dispensasjon frå utdanningskrav, norskkrav eller minimumsnorm",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder i barnehage",
+      "antall": 3
+     },
+     {
+      "tittel": "Mellombels dispensasjon frå utdanningskrav for pedagogisk leiar, barnehagelærar eller styrar - søknad",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra utdanningskravet",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om dispensasjon fra utdanningskravet",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage - søknad om midlertidig dispensasjon fra utdanningskrav for pedagogisk leder/styrer",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om mellombels dispensasjon frå kravet om norskferdigheiter",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage - dispensasjonar",
+      "antall": 2
+     },
+     {
+      "tittel": "Midlertidig dispensasjon fra utdanningskravet",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Midlertidig dispensasjon fra utdanningskravet for styrer og pedagogisk leder - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra utdanningskrav, norskkrav eller minimumsnorm for ansatte i  barnehager",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra utdanningskrav/pedagognorm",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon frå utdanningskrav for pedagogisk personal i barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - søknad om midlertidig dispensasjon for krav til personale",
+      "antall": 1
+     },
+     {
+      "tittel": "Dispensasjon fra utdanningskravet i stilling som styrer og pedagogisk leder - søknad (KF-805)",
+      "antall": 1
+     },
+     {
+      "tittel": "Utkast - Søknad om midlertidig dispensasjon fra utdanningskrav for styrer eller pedagogisk leder",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra utdanningskravet for styrer/pedagogisk leder",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra krav til personale",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om dispensasjon frå krav om utdanning - barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Dispensasjon frå utdanningskrav som styrar og pedagogisk leiar (multiform)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om mellombels dispensasjon frå utdanningskravet",
+      "antall": 1
+     },
+     {
+      "tittel": "Kartlegging av pedagogisk bemanning – dispensasjon frå utdanningskravet",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-disp-pedagognorm",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Dispensasjon fra pedagognormen",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Åpne for midlertidige unntak fra pedagognormen.",
+   "resultat": "Vedtak om dispensasjon.",
+   "malgruppe": [
+    "Barnehageeiere"
+   ],
+   "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 2",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2017-06-22-1049",
+     "eid": "§2",
+     "tekst": "Midlertidig dispensasjon fra norm for pedagogisk bemanning: Kommunen kan innvilge dispensasjon fra § 1 for inntil ett år om gangen dersom særlige hensyn tilsier det og barnehageeier søker om dispensasjon. Barnehageeier skal legge ved uttalelse fra barnehagens samarbeidsutvalg i søknaden."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/forskrift/2017/06/22/1049/nor/§5/ledd-1",
+     "tekst": "Kommunens vedtak etter § 2 og § 3 kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 48,
+    "titler": [
+     {
+      "tittel": "Barnehage - søknad om midlertidig dispensasjon fra krav til personale",
+      "antall": 10
+     },
+     {
+      "tittel": "Barnehage – søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning - jfr. forskrift om pedagogisk bemanning og dispensasjon i barnehager",
+      "antall": 7
+     },
+     {
+      "tittel": "Barnehage-søknad om mellombels dispensasjon frå utdanningskrav, norskkrav eller minimumsnorm",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning",
+      "antall": 3
+     },
+     {
+      "tittel": "Barnehage - dispensasjonar",
+      "antall": 2
+     },
+     {
+      "tittel": "Barnehage – søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Søknad om midlertidig dispensasjon fra krav til personalet i barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om dispensasjon frå norm for pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om dispensasjon barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Mellombels dispensasjon frå pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Mellombels dispensasjon for pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om dispensasjon fra barnehageloven",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Søknad om mellombels dispensasjon frå utdanningskrav, norskkrav eller minimumsnorm",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om dispensasjon frå pedagognorm",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om dispensasjon fra norm for pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Dispensasjon fra norm for pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra krav til personale",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - Midlertidig dispensasjon fra norm for pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - søknad om midlertidig dispensasjon for krav til personale",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om dispensasjon fra krav til norm for personale i barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehagedrift - søknad om dispensasjon frå norm for pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra utdanningskrav, norskkrav eller minimumsnorm for ansatte i  barnehager",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra forskrift om pedagogisk bemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra utdanningskrav/pedagognorm",
+      "antall": 1
+     },
+     {
+      "tittel": "Barnehage - søknad om midlertidig dispensasjon fra norm for pedagogisk bemanning",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "bhg-disp-grunnbemanning",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Dispensasjon fra grunnbemanningen",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Åpne for midlertidige unntak fra bemanningsnormen.",
+   "resultat": "Vedtak om dispensasjon.",
+   "malgruppe": [
+    "Barnehageeiere"
+   ],
+   "hjemmel_tekst": "bhl § 26 tredje ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§26/ledd-3",
+     "tekst": "Kommunen kan gi dispensasjon fra kravet til grunnbemanning i andre ledd første punktum for inntil ett år av gangen når særlige hensyn tilsier det. Barnehagen skal legge uttalelse fra barnehagens samarbeidsutvalg ved søknaden."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-barnehage",
+     "tittel": "Klage over vedtak etter barnehagelova (statsforvaltaren som klageinstans)",
+     "hjemmel_tekst": "barnehageloven § 12",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Bare vedtakene i § 12 (og der forskrift sier det). Opptak og spesialpedagogisk hjelp (§ 31) er ikke nevnt i § 12."
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 3,
+    "titler": [
+     {
+      "tittel": "Barnehage - søknad om midlertidig dispensasjon fra minimumsnorm for grunnbemanning",
+      "antall": 1
+     },
+     {
+      "tittel": "Midlertidig dispensasjon fra grunnbemanningen i barnehage - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om midlertidig dispensasjon fra norm for grunnbemanning",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-plass",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Skoleplass i grunnskolen (innskriving og skolebytte)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Oppfylle retten og plikten til grunnskoleopplæring på nærskolen.",
+   "resultat": "Vedtak om skoleplass.",
+   "malgruppe": [
+    "Barn 6–16 år og foreldre"
+   ],
+   "hjemmel_tekst": "opplæringslova § 2-1, § 2-6",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§2-1",
+     "tekst": "Rett til grunnskoleopplæring: Barn har rett til offentleg grunnskoleopplæring frå det året dei fyller seks år, til dei har avslutta det 10. trinnet. Retten til grunnskoleopplæring gjeld dersom barnet truleg skal vere i Noreg i meir enn tre månader i samanheng. Retten skal oppfyllast så raskt som mogleg og seinast innan tre månader etter at barnet er komme til Noreg. Dersom det er nødvendig fordi det kjem svært mange fordrivne barn frå Ukraina, kan departementet gi forskrift om mellombels forlenging av tremånadersfristen. Barn som kjem til Noreg, skal plasserast på det trinnet som passar med alderen. Kommunen kan gjere unntak der ei konkret vurdering viser at barnet bør plasserast på eit lågare trinn."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§2-6",
+     "tekst": "Kva grunnskole eleven skal gå på: Elevane har rett til å gå på ein skole i nærmiljøet. Kommunen kan gi forskrift om skolekrinsar. Ved tildeling av skoleplass og fastsetjing av forskrift om skolekrinsar skal kommunen leggje særleg vekt på kva skole som ligg nærast heimen. Kommunen kan også ta omsyn til topografi, trafikktilhøve og kapasiteten på skolane, og at barn i same nabolag skal få gå på same skole. Etter søknad kan eleven takast inn på ein annan skole enn den eleven har rett til å gå på."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 205,
+    "titler": [
+     {
+      "tittel": "Skole - Søknad om bytte av skole",
+      "antall": 19
+     },
+     {
+      "tittel": "Skole - melding om skolebytte ved flytting",
+      "antall": 19
+     },
+     {
+      "tittel": "Skole - Innmelding 1. trinn",
+      "antall": 18
+     },
+     {
+      "tittel": "Innmelding skole",
+      "antall": 10
+     },
+     {
+      "tittel": "Søknad om skolebytte",
+      "antall": 8
+     },
+     {
+      "tittel": "Søknad om bytte av skole",
+      "antall": 7
+     },
+     {
+      "tittel": "Innmelding skole (KF-130)",
+      "antall": 6
+     },
+     {
+      "tittel": "Skolebytte",
+      "antall": 4
+     },
+     {
+      "tittel": "Innmelding skole (KF-455)",
+      "antall": 3
+     },
+     {
+      "tittel": "Skole - innmelding 1. trinn",
+      "antall": 3
+     },
+     {
+      "tittel": "Skole - informasjon om utmelding og flytting fra kommunen (KF-651)",
+      "antall": 3
+     },
+     {
+      "tittel": "Skole - Melding om skolebytte ved flytting",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om byte av skule",
+      "antall": 2
+     },
+     {
+      "tittel": "Innskriving av elever i grunnskolen",
+      "antall": 2
+     },
+     {
+      "tittel": "Innskriving av elevar i grunnskulen",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om å gå på annen skole enn nærskolen",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding om skolebytte ved flytting",
+      "antall": 2
+     },
+     {
+      "tittel": "Innskriving grunnskule",
+      "antall": 2
+     },
+     {
+      "tittel": "Innmelding skole (KF-130) Lenke til et annet nettsted, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad til skole med særskilt tilrettelagt opplæringstilbud",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - innmelding 1. trinn/flytting fra annen kommune/fra utlandet",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Søknad om bytte av skole (5028)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bytte av skole",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om bytte av skolested",
+      "antall": 1
+     },
+     {
+      "tittel": "Innskriving i skolen",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-skolestart",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Utsatt eller tidlig skolestart",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Tilpasse skolestarten til barnets utvikling.",
+   "resultat": "Vedtak om utsatt eller tidlig skolestart.",
+   "malgruppe": [
+    "Foreldre til barn ved skolestart"
+   ],
+   "hjemmel_tekst": "opplæringslova § 2-4",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§2-4",
+     "tekst": "Utsett og tidleg skolestart: Kommunen skal la eit barn byrje på skolen det året barnet fyller sju år, dersom foreldra søkjer om det eller samtykkjer og det etter ei sakkunnig vurdering er tvil om at barnet er komme langt nok i utviklinga si til at det bør byrje på skolen det året barnet fyller seks år. Kommunen kan la eit barn byrje på skolen det året barnet fyller fem år, dersom foreldra søkjer om det eller samtykkjer og ei sakkunnig vurdering viser at det er forsvarleg."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 39,
+    "titler": [
+     {
+      "tittel": "Skole - Utsatt eller tidlig skolestart",
+      "antall": 14
+     },
+     {
+      "tittel": "Søknad om utsatt eller fremskutt skolestart",
+      "antall": 3
+     },
+     {
+      "tittel": "Utsett eller tidleg skulestart",
+      "antall": 2
+     },
+     {
+      "tittel": "Utsatt eller tidlig skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Søknad om fremskyndet skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Søknad om utsatt skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om utsatt/fremskutt skolestart (KF-632)",
+      "antall": 1
+     },
+     {
+      "tittel": "Utsatt - fremskutt skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - nærmere informasjon om barnet/enkel vurdering av barnet før skolestart pdf, 8 kB.",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema om utsatt skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Fremskyndet eller utsatt skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole søknad om utsatt/fremskutt skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om utsatt eller tidligere skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tidlig skolestart, utsatt skolestart eller utvidet grunnskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Søkand om tidlig elller utsatt skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tidlig/utsatt skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om utsatt eller tidlig skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema utsatt/framskyndet skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Utsatt skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Tidlig skolestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Tidlig/utsatt skolestart - Søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Skule - Søknad om utsett eller framskunda skulestart",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tidleg/utsett skulestart",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-permisjon",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Permisjon fra opplæringen",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Gi elever fri når opplæringen samlet sett er forsvarlig.",
+   "resultat": "Vedtak om permisjon.",
+   "malgruppe": [
+    "Elever og foreldre"
+   ],
+   "hjemmel_tekst": "opplæringslova § 2-2 fjerde ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§2-2/ledd-4",
+     "tekst": "Kommunen kan gi ein elev permisjon frå skolen dersom eleven får ei opplæring som samla sett er forsvarleg. Kommunen gir forskrift om permisjon frå skolen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 86,
+    "titler": [
+     {
+      "tittel": "Skole - Permisjon fra undervisning - søknad",
+      "antall": 17
+     },
+     {
+      "tittel": "Permisjon fra undervisning",
+      "antall": 6
+     },
+     {
+      "tittel": "Søknad om permisjon fra undervisning",
+      "antall": 4
+     },
+     {
+      "tittel": "Fri fra undervisning",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om permisjon/fri frå skulen",
+      "antall": 3
+     },
+     {
+      "tittel": "Elevpermisjon",
+      "antall": 2
+     },
+     {
+      "tittel": "Permisjon frå undervisning",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om permisjon fra pliktig undervisning i grunnskolen",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om elevpermisjon",
+      "antall": 2
+     },
+     {
+      "tittel": "Permisjon frå undervisning (KF-255)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om permisjon frå grunnskuleopplæringa",
+      "antall": 1
+     },
+     {
+      "tittel": "Permisjon fra undervisningen",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om utskriving av grunnskolen / permisjon over 2 uker / flytting",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon fra skolen ut over tre dager",
+      "antall": 1
+     },
+     {
+      "tittel": "Permisjon fra undervisning -KF skjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Fri fra undervisning - over 3 dager",
+      "antall": 1
+     },
+     {
+      "tittel": "Skule - Permisjon frå undervisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon fra opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon fra pliktig undervisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon, skule",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Permisjon fra skole",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon fra pliktig opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon fra opplæringen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om permisjon/utskriving for elever i grunnskolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Permisjon (KF-343B)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-ito",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Individuelt tilrettelagt opplæring (spesialundervisning)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi elever som ikke får tilfredsstillende utbytte, tilrettelagt opplæring.",
+   "resultat": "Enkeltvedtak om individuelt tilrettelagt opplæring.",
+   "malgruppe": [
+    "Elever med særlige behov"
+   ],
+   "hjemmel_tekst": "opplæringslova § 11-6, § 11-7",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-6",
+     "tekst": "Individuelt tilrettelagd opplæring: Elevar har rett til individuelt tilrettelagd opplæring dersom dei treng det for å få tilfredsstillande utbytte av opplæringa. I vurderinga av kva for opplæringstilbod som skal givast, skal det særleg leggjast vekt på utviklingsutsiktene til eleven. Opplæringstilbodet skal utformast slik at det samla kan gi eleven tilfredsstillande utbytte av opplæringa samanlikna med andre elevar og i tråd med dei opplæringsmåla som er realistiske for eleven."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-7",
+     "tekst": "Vedtak om individuelt tilrettelagd opplæring og krav om sakkunnig vurdering: Før kommunen eller fylkeskommunen avgjer om ein elev har krav på individuelt tilrettelagd opplæring, skal dei hente inn ei sakkunnig vurdering frå den pedagogisk-psykologiske tenesta. Den pedagogisk-psykologiske tenesta skal ta stilling til om eleven treng individuelt tilrettelagd opplæring. Dersom eleven også treng personleg assistanse eller fysisk tilrettelegging etter §§ 11-4 og 11-5, skal den sakkunnige vurderinga gi ei heilskapleg vurdering av kva for tilrettelegging eleven treng. Kommunen og fylkeskommunen kan berre fråvike den sakkunnige vurderinga dersom dei kjem til at eleven kan få tilfredsstillande utbytte av opplæringa på ein annan måte. Ei slik avgjerd skal vere grunngitt i vedtaket. I vedtak om individuelt tilrettelagd opplæring kan det gjerast unntak frå reglane om innhaldet i og organiseringa av opplæringa. Eleven eller foreldra må samtykkje før kommunen eller fylkeskommu"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 22,
+    "titler": [
+     {
+      "tittel": "Samtykke til individuelt tilrettelagt opplæring",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknadsskjema spesialundervisning/Individuelt tilrettelagt opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om spesialundervisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialundervisning (KF-225)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad til skole med særskilt tilrettelagt opplæringstilbud",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til ITO - Individuelt tilrettelagt opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om spesialpedagogiske tiltak / spesialundervisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykkeerklæring - enkeltvedtak om individuell tilrettelagt opplæring (ITO)",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialpedagogisk tiltak i grunnskulen - samtykke",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialundervisning etter opplæringslova §4A-2 andre ledd",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialundervisning - friskoler og andre kommuner",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke til vedtak om individuell tilrettelagt opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialundervisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad skoleplass ATO",
+      "antall": 1
+     },
+     {
+      "tittel": "Halvårsvurdering/årsrapport Spesialpedagogisk undervisning i skolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialundervisning på grunnskolens område etter Opplæringslova §4a-2",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykke om iverksetting av spesialundervisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om inntak til særskilt tilrettelagt opplæringstilbud",
+      "antall": 1
+     },
+     {
+      "tittel": "Enkeltvedtak om individuelt tilrettelagt opplæring - Samtykke - Skole",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuelt tilrettelagt opplæring (spesialundervisning)",
+      "antall": 1
+     },
+     {
+      "tittel": "Individuell tilrettelagt opplæring - søknad",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-ppt",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Pedagogisk-psykologisk tjeneste (sakkyndig vurdering)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Utrede barn og elever og hjelpe skoler og barnehager.",
+   "resultat": "Sakkyndig vurdering og råd.",
+   "malgruppe": [
+    "Barn, elever og foreldre"
+   ],
+   "hjemmel_tekst": "opplæringslova § 11-13, § 11-7, § 11-8; bhl § 33",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-13",
+     "tekst": "Pedagogisk-psykologisk teneste: Kommunen og fylkeskommunen skal ha ei pedagogisk-psykologisk teneste. Den pedagogisk-psykologiske tenesta skal samarbeide med og støtte skolane i det førebyggjande arbeidet for å gi eit inkluderande opplæringstilbod til elevar som kan ha behov for tilrettelegging av opplæringa. Tenesta skal støtte og rettleie skolane i å greie ut behov for tilrettelegging av opplæringa og i å setje inn tiltak så tidleg som mogleg når det trengst hjelpe til med kompetanseutvikling og organisasjonsutvikling slik at opplæringstilbodet blir så inkluderande og godt tilrettelagt som mogleg Der lova eller forskrift til lova krev sakkunnig vurdering, er det den pedagogisk-psykologiske tenesta som skal utarbeide vurderinga. Departementet kan gi forskrift om i kva andre tilfelle den pedagogisk-psykologiske tenesta skal utarbeide sakkunnige vurderingar."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-7",
+     "tekst": "Vedtak om individuelt tilrettelagd opplæring og krav om sakkunnig vurdering: Før kommunen eller fylkeskommunen avgjer om ein elev har krav på individuelt tilrettelagd opplæring, skal dei hente inn ei sakkunnig vurdering frå den pedagogisk-psykologiske tenesta. Den pedagogisk-psykologiske tenesta skal ta stilling til om eleven treng individuelt tilrettelagd opplæring. Dersom eleven også treng personleg assistanse eller fysisk tilrettelegging etter §§ 11-4 og 11-5, skal den sakkunnige vurderinga gi ei heilskapleg vurdering av kva for tilrettelegging eleven treng. Kommunen og fylkeskommunen kan berre fråvike den sakkunnige vurderinga dersom dei kjem til at eleven kan få tilfredsstillande utbytte av opplæringa på ein annan måte. Ei slik avgjerd skal vere grunngitt i vedtaket. I vedtak om individuelt tilrettelagd opplæring kan det gjerast unntak frå reglane om innhaldet i og organiseringa av opplæringa. Eleven eller foreldra må samtykkje før kommunen eller fylkeskommu"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§11-8",
+     "tekst": "Kva den sakkunnige vurderinga skal innehalde: I ei sakkunnig vurdering skal den pedagogisk-psykologiske tenesta alltid greie ut om eleven sitt utbytte av opplæringa kvifor eleven eventuelt ikkje har, eller ikkje kan få, tilfredsstillande utbytte av opplæringa kva som er realistiske opplæringsmål for eleven kva tiltak som kan gi eleven eit tilfredsstillande utbytte av opplæringa kva kompetanse dei som skal gi opplæringa, bør ha, dersom det skal gjerast unntak frå kompetansekrava etter § 11-9 andre eller tredje ledd"
+    },
+    {
+     "kilde": "lov-2005-06-17-64",
+     "eid": "§33",
+     "tekst": "Pedagogisk-psykologisk tjeneste: Kommunens pedagogisk-psykologiske tjeneste er sakkyndig instans i saker om spesialpedagogisk hjelp. Den pedagogisk-psykologiske tjenesten skal sørge for at det blir utarbeidet lovpålagte sakkyndige vurderinger. Den pedagogisk-psykologiske tjenesten skal bistå barnehagen i arbeidet med kompetanse- og organisasjonsutvikling for å tilrettelegge barnehagetilbudet for barn med særlige behov. Departementet kan gi forskrift om andre oppgaver for den pedagogisk-psykologiske tjenesten."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§12/ledd-1",
+     "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, §"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2005/06/17/64/nor/§26/ledd-4",
+     "tekst": "Kommunens vedtak etter tredje ledd kan påklages til statsforvalteren."
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 102,
+    "titler": [
+     {
+      "tittel": "PP-tjenesten - henvisning",
+      "antall": 5
+     },
+     {
+      "tittel": "Henvisning til Pedagogisk psykologisk tjeneste",
+      "antall": 3
+     },
+     {
+      "tittel": "Henvisning til PP-tjenesten - Systemarbeid",
+      "antall": 2
+     },
+     {
+      "tittel": "Henvisning til PP-tjenesten Lenke til et annet nettsted.",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PP-tjenesten for barn 0-6 år som ikke går i barnehagen",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PP-tjenesten (barnehage)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning skole (PPT)",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PPT – individuelle oppdrag, gjelder kun lese/skrivevansker (skole) – EK0112",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PPT (melding fra barnehage, grunnskole og voksenopplæring) – EK0101",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtykkeskjema - PPT",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PPT (fra foresatte, ungdom over 15 år eller andre hjelpeinstanser) – EK0102",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PP-tjenesten systemarbeid",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til pedagogisk-psykologisk tjeneste (PPT)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilbakemelding PPT - EK0138",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PPT",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisning til PPT (systemrettet oppdrag, barnehage/skole) – EK0100",
+      "antall": 1
+     },
+     {
+      "tittel": "For PPT og barnehage: Pedagogisk rapport barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "Digitalt skjema for oppmelding til PPT for elevar i Austevoll kommune.",
+      "antall": 1
+     },
+     {
+      "tittel": "PP-tjeneste henvisning",
+      "antall": 1
+     },
+     {
+      "tittel": "PP-tjenesten barn og unge - henvisning",
+      "antall": 1
+     },
+     {
+      "tittel": "Samlet henvisningsskjema – PPT Grimstad",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvisningsskjema PPT - barnehage, skole og foresatt",
+      "antall": 1
+     },
+     {
+      "tittel": "PPT - Henvisning samarbeid grunnskole",
+      "antall": 1
+     },
+     {
+      "tittel": "PPT - Henvisning barnehage",
+      "antall": 1
+     },
+     {
+      "tittel": "PPT - Henvisning barnehage systemrettet bistand",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-sprak",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Særskilt språkopplæring",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi elever med annet morsmål norsk god nok til vanlig opplæring.",
+   "resultat": "Vedtak om særskilt språkopplæring.",
+   "malgruppe": [
+    "Elever med annet morsmål enn norsk og samisk"
+   ],
+   "hjemmel_tekst": "opplæringslova § 3-6",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§3-6",
+     "tekst": "Særskild språkopplæring i grunnskolen: Elevar med anna morsmål enn norsk og samisk har rett til særskild språkopplæring til dei kan norsk godt nok til å følgje den vanlege opplæringa. Særskild språkopplæring skal omfatte forsterka opplæring i norsk og, om det trengst, morsmålsopplæring, tospråkleg opplæring i fag eller begge delar. Kommunen skal jamleg vurdere om ein elev som har vedtak om særskild språkopplæring kan norsk godt nok til å følgje den vanlege opplæringa. Kommunen kan gjere vedtak om at eleven skal få opplæringa i morsmål på ein annan skole enn den eleven går på."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 6,
+    "titler": [
+     {
+      "tittel": "Samtykke til særskilt språkopplæring",
+      "antall": 2
+     },
+     {
+      "tittel": "Særskilt språkopplæring for elevar frå språklege minoritetar - samtykke",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om særskild språkopplæring i grunnskulen § 3-6",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilskudd til morsmålsopplæring",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-samisk",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplæring i og på samisk",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Ivareta retten til opplæring i samisk og i og på samisk.",
+   "resultat": "Opplæring i samisk, og i og på samisk der retten gjelder.",
+   "malgruppe": [
+    "Samiske elever",
+    "Alle elever i språkutviklings- og språkvitaliseringskommuner",
+    "Grupper på minst ti elever i andre kommuner som krever opplæring i og på samisk"
+   ],
+   "hjemmel_tekst": "opplæringslova § 3-2",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§3-2",
+     "tekst": "Opplæring i og på samisk i grunnskolen: Samiske elevar har rett til opplæring i anten nordsamisk, sørsamisk eller lulesamisk. Alle elevar som bur i språkutviklingskommunar eller språkvitaliseringskommunar etter sameloven § 3-1, har rett til opplæring i og på samisk. Språkutviklingskommunar og språkvitaliseringskommunar kan gi forskrift om at elevane skal ha grunnleggjande opplæring i samisk språk og samisk kultur. Dersom minst ti elevar i ein annan kommune enn språkutviklingskommunar og språkvitaliseringskommunar etter sameloven § 3-1 krev opplæring i og på samisk, har dei rett til det. Retten står ved lag så lenge det er minst seks elevar att som vil ha slik opplæring. Foreldra til elevane vel om dei skal ha opplæring i samisk og om dei skal ha opplæring i og på samisk. Elevar på 8. til 10. trinn vel sjølve om dei skal ha slik opplæring. Opplæringa på samisk kan leggjast til ein eller fleire skolar i kommunen. Kommunen skal t"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 4,
+    "titler": [
+     {
+      "tittel": "Samisk opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Samisk opplæring - grunnskolen i Rana",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om samisk opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om opplæring i samisk",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-kvensk",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplæring i kvensk/norskfinsk",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Ivareta retten til opplæring i kvensk eller finsk i Troms og Finnmark.",
+   "resultat": "Opplæring i kvensk eller finsk.",
+   "malgruppe": [
+    "Elever med kvensk/norskfinsk bakgrunn i grunnskoler i Troms og Finnmark"
+   ],
+   "hjemmel_tekst": "opplæringslova § 3-3",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§3-3",
+     "tekst": "Opplæring i kvensk eller finsk i grunnskolen: Elevar med kvensk/norskfinsk bakgrunn som går på grunnskolar i Troms og Finnmark, har rett til opplæring i kvensk eller finsk. Foreldra til elevane vel om dei skal ha opplæring i kvensk eller finsk. Elevar på 8. til 10. trinn vel sjølve om dei skal ha slik opplæring."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-tegnsprak",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Opplæring i og på tegnspråk (grunnskole)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi elever med hørselshemming opplæring i og på norsk tegnspråk.",
+   "resultat": "Vedtak om tegnspråkopplæring.",
+   "malgruppe": [
+    "Elever med hørselshemming"
+   ],
+   "hjemmel_tekst": "opplæringslova § 3-4",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§3-4",
+     "tekst": "Opplæring i og på norsk teiknspråk i grunnskolen: Elevar med høyrselshemming har rett til opplæring i og på norsk teiknspråk. Foreldra til elevane vel om dei skal ha opplæring i og på norsk teiknspråk. Elevar på 8. til 10. trinn vel sjølve om dei skal ha slik opplæring. Dersom skolen ikkje har lærarar som kan gi opplæring i norsk teiknspråk, kan opplæringa givast på ein annan skole. Kommunen kan fastsetje kva skole opplæringa på norsk teiknspråk skal givast på. Kommunen skal tilby ein del av opplæringa i eit teiknspråkleg miljø dersom det er nødvendig for at opplæringa i teiknspråk skal vere pedagogisk forsvarleg."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-skyss",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Skoleskyss (farlig eller vanskelig skolevei)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi grunnskoleelever med særlig farlig eller vanskelig skolevei gratis skyss.",
+   "resultat": "Vedtak om gratis skyss.",
+   "malgruppe": [
+    "Grunnskoleelever med særlig farlig eller vanskelig skolevei"
+   ],
+   "hjemmel_tekst": "opplæringslova § 28-7 første ledd (delt ansvar med fylkeskommunen)",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-7/ledd-1",
+     "tekst": "Fylkeskommunen skal oppfylle retten til skyss for elevar i grunnskolen og i den vidaregåande skolen og for deltakarar i den førebuande opplæringa og den vidaregåande opplæringa for vaksne. Det er likevel kommunen som skal oppfylle retten til skyss for grunnskoleelevar som har særleg farleg eller vanskeleg skoleveg."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 90,
+    "titler": [
+     {
+      "tittel": "Skole - skoleskyss - søknad",
+      "antall": 16
+     },
+     {
+      "tittel": "Søknad om skoleskyss",
+      "antall": 9
+     },
+     {
+      "tittel": "Søknad skoleskyss",
+      "antall": 5
+     },
+     {
+      "tittel": "Skoleskyss",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om fri skoleskyss",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om skoleskyss - særlig farlig eller vanskelig skolevei",
+      "antall": 3
+     },
+     {
+      "tittel": "Skoleskyss - Søknad om (KF-165)",
+      "antall": 2
+     },
+     {
+      "tittel": "Skoleskyss - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om skoleskyss ved særlig farlig eller vanskelig skolevei",
+      "antall": 2
+     },
+     {
+      "tittel": "Kommunal skoleskyss",
+      "antall": 2
+     },
+     {
+      "tittel": "Klage på skoleskyss",
+      "antall": 1
+     },
+     {
+      "tittel": "Skoleskyss - søknad om skyss på grunn av særlig farlig skoleveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Avtale om delt bustad ifbm søknad om skuleskyss",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skoleskyss - særskild farleg skoleveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om kommunal skuleskyss grunna særskilt farleg eller vanskeleg skuleveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Skoleskyss for elev som bor skiftvis hos mor og far - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skuleskyss på grunn av vanskeleg eller farleg skuleveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skuleskyss ved delt omsorg (PDF, 51 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "Skuleskyss - Søknad om",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skuleskyss grunna særleg farleg eller vanskeleg skuleveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Skuleskyss grunna særleg farleg  skuleveg",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skoleskyss grunnet farlig eller særlig vanskelig skoleveg (SK-030)",
+      "antall": 1
+     },
+     {
+      "tittel": "Skoleskyss - Søknad om (KF-165-1838)",
+      "antall": 1
+     },
+     {
+      "tittel": "Spørsmål vedrørande skuleskyss",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om skuleskyss grunna særleg farleg skuleveg",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-sfo",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Skolefritidsordning (SFO)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi barna omsorg og tilsyn og et tilbud om lek og kultur- og fritidsaktiviteter før og etter skoletid.",
+   "resultat": "Plass i SFO.",
+   "malgruppe": [
+    "Elever 1.–4. trinn og elever med særlige behov 1.–7. trinn"
+   ],
+   "hjemmel_tekst": "opplæringslova § 4-5",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§4-5",
+     "tekst": "Skolefritidsordning: Kommunen skal ha tilbod om skolefritidsordning før og etter skoletid for elevar på 1. til 4. trinn og for elevar med særlege behov på 1. til 7. trinn. Kommunen kan krevje at foreldra dekkjer kostnadene til skolefritidsordninga. Elevar på 1. til 3. trinn har rett til 12 timar gratis skolefritidsordning per veke. Kommunen skal leggje til rette for leik og kultur- og fritidsaktivitetar i skolefritidsordninga. Aktivitetane skal vere tilpassa alderen, funksjonsevna og interessene til barna. I skolefritidsordninga skal barna få omsorg og bli passa godt på, og barn med nedsett funksjonsevne skal få gode utviklingsvilkår. Når skolefritidsordninga er knytt til skolar, skal rektor vere leiar. Kommunen kan gjere unntak frå kravet. Kommunen kan nytte private til å drive skolefritidsordninga. Kommunen gir forskrift om skolefritidsordninga. Forskrifta skal ha reglar om eigarforhold kven som er opptaks"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 86,
+    "titler": [
+     {
+      "tittel": "SFO - Innmelding, endring, oppsigelse",
+      "antall": 8
+     },
+     {
+      "tittel": "SFO - påmelding til SFO for feriedager",
+      "antall": 6
+     },
+     {
+      "tittel": "Skolefritidsordning (SFO) - Ny plass, endring og utmelding (KF-273)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om SFO-plass",
+      "antall": 3
+     },
+     {
+      "tittel": "Skolefritidsordning (SFO) - Ny plass, permisjon og utmelding (KF-105)",
+      "antall": 3
+     },
+     {
+      "tittel": "SFO - Søknad/oppsigelse/endring av plass",
+      "antall": 2
+     },
+     {
+      "tittel": "SFO søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "SFO - endring, oppsigelse",
+      "antall": 2
+     },
+     {
+      "tittel": "Søk SFO-plass",
+      "antall": 2
+     },
+     {
+      "tittel": "SFO - Ny plass og oppsigelse",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk plass i SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad/endring/oppsigelse av SFO-plass",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Ny plass/endring/oppsigelse SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om SFO-plass for elever med særskilte behov på 5.-7. trinn",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om plass i SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "SFO-plass i feriar - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "SFO-plass - søknad om ny plass",
+      "antall": 1
+     },
+     {
+      "tittel": "Oppseiing av SFO-plass",
+      "antall": 1
+     },
+     {
+      "tittel": "Endring av SFO-plass",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om SFO-plass",
+      "antall": 1
+     },
+     {
+      "tittel": "Skolefritidsordningen (SFO) ny plass/flytte/utvidet åpningstid",
+      "antall": 1
+     },
+     {
+      "tittel": "SFO-plass - søknad om plass/endring/oppsigelse Lenke til et annet nettsted, åpnes i nytt vindu.",
+      "antall": 1
+     },
+     {
+      "tittel": "SFO - Ny plass, endring og utmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "SFO- søk på plass",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-sfo-betaling",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Redusert foreldrebetaling og gratis SFO",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gjøre SFO tilgjengelig uavhengig av inntekt.",
+   "resultat": "Vedtak om redusert foreldrebetaling (høyst seks prosent av husholdningens inntekt); gratis SFO-timer følger direkte av loven og forskriften.",
+   "malgruppe": [
+    "Elever på 1.–3. trinn (12 timer gratis per uke)",
+    "Elever med særlige behov på 5.–7. trinn (gratis SFO)",
+    "Husholdninger med elever på 1.–4. trinn der foreldrebetalingen overstiger seks prosent av inntekten"
+   ],
+   "hjemmel_tekst": "opplæringsforskrifta § 2-3, § 2-4; opplæringslova § 4-5 andre ledd",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§2-3",
+     "tekst": "Gratis skolefritidsordning for elevar med særlege behov på 5. til 7. trinn: Kommunen skal gi tilbod om gratis skolefritidsordning for elevar med særlege behov på 5. til 7. trinn. Kommunen kan krevje betaling for kost."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§2-4",
+     "tekst": "Redusert foreldrebetaling for skolefritidsordninga på grunn av låg inntekt: Kommunen skal etter søknad redusere foreldrebetalinga for skolefritidsordninga på 1. til 4. trinn slik at ho per elev utgjer maksimalt seks prosent av inntektene til hushaldet, dersom eitt av desse vilkåra er oppfylt: Foreldrebetalinga per elev for eitt skoleår utgjer meir enn seks prosent av inntektene til hushaldet det siste året. Ein varig nedgang i inntektene til hushaldet inneverande år gjer at foreldrebetalinga per elev for eitt skoleår utgjer meir enn seks prosent av inntektene til hushaldet. Med hushald meiner ein i dette kapittelet einslege foreldre, ektefellar, registrerte partnarar og sambuarar. Som sambuarar reknar ein to ugifte personar over 18 år som bur saman, og som har budd saman i eit ekteskapsliknande forhold i minst 12 av dei siste 18 månadene eller har felles barn. Dersom søkjaren har sambuar utan felles barn, må søkjaren opplyse kommunen om dette. Dersom foreldra ti"
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§4-5/ledd-2",
+     "tekst": "Elevar på 1. til 3. trinn har rett til 12 timar gratis skolefritidsordning per veke."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 106,
+    "titler": [
+     {
+      "tittel": "SFO - søknad om redusert foreldrebetaling",
+      "antall": 23
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i SFO",
+      "antall": 8
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i barnehage og SFO",
+      "antall": 4
+     },
+     {
+      "tittel": "Redusert foreldrebetaling i SFO - søknad (KF-630A)",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling for SFO",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om betalingsreduksjon i SFO på økonomisk grunnlag",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling - SFO",
+      "antall": 3
+     },
+     {
+      "tittel": "Redusert foreldrebetaling i barnehage / SFO - søknad (KF-630)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling SFO",
+      "antall": 2
+     },
+     {
+      "tittel": "SFO - Søknad om redusert foreldrebetaling",
+      "antall": 2
+     },
+     {
+      "tittel": "SFO - Redusert foreldrebetaling",
+      "antall": 2
+     },
+     {
+      "tittel": "Redusert foreldrebetaling i barnehage/SFO",
+      "antall": 2
+     },
+     {
+      "tittel": "Redusert foreldrebetaling SFO",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i barnehage / SFO",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling i barnehage og SFO - For utfylling av kommunalt tilsette",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om betalingsfritak i barnehage eller SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Redusert betaling i barnehage og/eller SFO - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Redusert foreldrebetaling  for elever ved Toso SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Redusert foreldrebetaling for elever ved Bergerbakken SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling (SFO)",
+      "antall": 1
+     },
+     {
+      "tittel": "Skulefritidsordning - SFO -Foreldreportalen- søknad, endring, utmelding, redusert betaling",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert betaling i SFO",
+      "antall": 1
+     },
+     {
+      "tittel": "Skolefritidsordning - Søknad om redusert foreldrebetaling",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert foreldrebetaling for SFO 1.-4. trinn",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad - redusert foreldrebetaling SFO",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-leksehjelp",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Gratis leksehjelp",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi elever hjelp med skolearbeid.",
+   "resultat": "Tilbud om leksehjelp.",
+   "malgruppe": [
+    "Grunnskoleelever"
+   ],
+   "hjemmel_tekst": "opplæringslova § 4-4",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§4-4",
+     "tekst": "Leksehjelp: Kommunen skal ha tilbod om gratis leksehjelp til elevar i grunnskolen. Departementet kan gi forskrift om leksehjelptilbodet."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 13,
+    "titler": [
+     {
+      "tittel": "Skole - Leksehjelp - påmelding/endring/avmelding",
+      "antall": 8
+     },
+     {
+      "tittel": "Leksehjelp - Påmelding/endring/avmelding",
+      "antall": 2
+     },
+     {
+      "tittel": "Skole - Leksehjelp",
+      "antall": 1
+     },
+     {
+      "tittel": "Leksehjelp 2026 - 2027",
+      "antall": 1
+     },
+     {
+      "tittel": "Skule - Leksehjelp",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-kulturskole",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Kulturskole",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi barn og unge opplæring i kunst- og kulturfag.",
+   "resultat": "Plass i kulturskolen.",
+   "malgruppe": [
+    "Barn og unge"
+   ],
+   "hjemmel_tekst": "opplæringslova § 26-1",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§26-1",
+     "tekst": "Kulturskole: Kommunen skal ha eit tilbod om kulturskole til barn og unge, organisert i tilknyting til skolen og kulturlivet."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 100,
+    "titler": [
+     {
+      "tittel": "Kulturskole - oppsigelse av plass",
+      "antall": 7
+     },
+     {
+      "tittel": "Kulturskole - søknad om inntak",
+      "antall": 4
+     },
+     {
+      "tittel": "Musikk-/kulturskole - Opptak og utmelding (KF-172)",
+      "antall": 3
+     },
+     {
+      "tittel": "Musikk-/kulturskole - Opptak, fornyelse og utmelding (KF-259)",
+      "antall": 3
+     },
+     {
+      "tittel": "Kulturskole - søknad om plass",
+      "antall": 2
+     },
+     {
+      "tittel": "Friplass på kulturskolen",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om plass på kulturskolen",
+      "antall": 2
+     },
+     {
+      "tittel": "Søk plass i kulturskolen",
+      "antall": 2
+     },
+     {
+      "tittel": "Musikk-/kulturskole - Opptak, fornying og utmelding (VT-2)",
+      "antall": 2
+     },
+     {
+      "tittel": "Kulturskole - Opptak og fornyelse",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturskole - opptak, endring av plass og utmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om friplass på kulturskolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema friplass - Lyngdal kulturskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Avtale – Kulturskoleundervisning i skoletida (5538)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om elevplass på kulturskolen (peedadmin.dk)",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturskole - søknad om opptak",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad til kulturskulen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søke om plass til kulturskulen",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturskolen registrering og søknad for nye elever",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om redusert betaling i kulturskolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Musikk-/kulturskole - Innmelding, endring og utmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturskolen - søke plass",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturskole - Friplass",
+      "antall": 1
+     },
+     {
+      "tittel": "Kulturskole - påmelding",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk musikk- og kulturskolen (speedadmin)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-voksne",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Grunnskole og forberedende opplæring for voksne",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi voksne som trenger det, forberedende opplæring i fag eller grunnleggende ferdigheter.",
+   "resultat": "Vedtak om opplæring.",
+   "malgruppe": [
+    "Voksne som trenger førebuande opplæring i fag eller grunnleggjande ferdigheiter"
+   ],
+   "hjemmel_tekst": "opplæringslova § 18-2, § 28-1 første ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§18-2",
+     "tekst": "Rett til førebuande opplæring for vaksne: Dei som treng førebuande opplæring i fag eller i grunnleggjande ferdigheiter, men ikkje lenger har rett til grunnskoleopplæring etter § 2-1, har rett til førebuande opplæring for vaksne. Søkjarar har mellom anna rett til førebuande opplæring dersom dei ikkje har fått tilfredsstillande opplæring før, dersom dei treng opplæring i fag eller grunnleggjande ferdigheiter som ikkje var del av læreplanen då dei fekk grunnskoleopplæring, og dersom dei treng ny opplæring på grunn av skade eller sjukdom. Når det skal vurderast om ein søkjar treng førebuande opplæring, skal det takast omsyn til kva søkjaren sjølv meiner. Dei som har rett til vidaregåande opplæring etter kapittel 5, har ikkje rett til førebuande opplæring etter denne paragrafen."
+    },
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-1/ledd-1",
+     "tekst": "Kommunen skal oppfylle retten til grunnskoleopplæring og førebuande opplæring for vaksne for dei som bur i kommunen, bortsett frå dei som fylkeskommunen har ansvaret for etter §§ 28-3 til 28-6. Kommunen har ansvaret for at reglane i lova som legg plikter på kommunen, skolen og tilsette i skolen, blir oppfylte."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 148,
+    "titler": [
+     {
+      "tittel": "Forberedende opplæring (ordinær) for voksne - søknad",
+      "antall": 15
+     },
+     {
+      "tittel": "Individuelt tilpasset opplæring for voksne - søknad",
+      "antall": 10
+     },
+     {
+      "tittel": "Grunnskuleopplæring vaksen - ordinær",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om grunnskoleopplæring for voksne",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om individuelt tilrettelagt opplæring for voksne",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om spesialundervisning for voksne",
+      "antall": 3
+     },
+     {
+      "tittel": "Voksenopplæring - Grunnskole (KF-226)",
+      "antall": 3
+     },
+     {
+      "tittel": "Voksenopplæring - Spesialundervisning (KF-225)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om forberedende opplæring for voksne",
+      "antall": 3
+     },
+     {
+      "tittel": "Grunnskuleopplæring vaksen - spesialundervisning",
+      "antall": 2
+     },
+     {
+      "tittel": "Vaksenopplæring - grunnskule",
+      "antall": 2
+     },
+     {
+      "tittel": "Grunnskoleopplæring for vaksne",
+      "antall": 2
+     },
+     {
+      "tittel": "Grunnskole for voksne",
+      "antall": 2
+     },
+     {
+      "tittel": "Grunnskoleopplæring for voksne",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om voksenopplæring",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om realkompetansevurdering",
+      "antall": 2
+     },
+     {
+      "tittel": "Forberedende opplæring for voksne (FOV) - (KF-226)",
+      "antall": 2
+     },
+     {
+      "tittel": "Voksenopplæring - Individuell tilrettelagt opplæring (KF-225)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om rett til individuelt tilrettelagt opplæring for voksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om forberedende grunnskoleopplæring for voksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema - grunnskoleopplæring - Arendal voksenopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om spesialundervisning - Arendal voksenopplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Spesialundervisning for vaksne",
+      "antall": 1
+     },
+     {
+      "tittel": "Voksenopplæring - Søknad om spesialundervisning for voksne på grunnskolens område",
+      "antall": 1
+     },
+     {
+      "tittel": "Grunnskoleopplæring for voksne etter Opplæringslova §4a-1",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-skolemiljo",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Trygt og godt skolemiljø (aktivitetsplikt)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre at elever som ikke har det trygt, får hjelp.",
+   "resultat": "Tiltak etter melding om skolemiljø.",
+   "malgruppe": [
+    "Elever og foreldre"
+   ],
+   "hjemmel_tekst": "opplæringslova § 12-4",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§12-4",
+     "tekst": "Plikt til å sikre eit trygt og godt psykososialt skolemiljø (aktivitetsplikt og dokumentasjonsplikt): Alle som arbeider på skolen, skal følgje med på korleis elevane har det, og om mogleg gripe inn dersom nokon krenkjer ein elev. Alle som arbeider på skolen, skal melde frå til rektor dersom dei får mistanke om eller kjennskap til at ein elev ikkje har eit trygt og godt skolemiljø. Det gjeld også når ein elev seier sjølv at ho eller han ikkje har det trygt og godt. Skolen skal snarast undersøkje saka og rette opp situasjonen med eigna tiltak. Rektor skal melde frå til kommunen eller fylkeskommunen i alvorlege tilfelle. Skolen skal lage ein skriftleg plan for tiltaka i ei sak. I planen skal det stå kva problem tiltaka skal løyse kva tiltak skolen har planlagt når tiltaka skal gjennomførast kven som skal gjennomføre tiltaka når tiltaka skal evaluerast Skolen skal dokumentere kva som blir gjort for å oppfylle aktivitetsplikta etter første til andre ledd, i den forma og det omfanget som er nø"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 37,
+    "titler": [
+     {
+      "tittel": "Skolemiljø",
+      "antall": 3
+     },
+     {
+      "tittel": "Melding om mobbing",
+      "antall": 2
+     },
+     {
+      "tittel": "Meld fra om utrygt skolemiljø",
+      "antall": 2
+     },
+     {
+      "tittel": "Melde frå om utrygt skulemiljø § 12-2",
+      "antall": 2
+     },
+     {
+      "tittel": "Meld fra om skolemiljøet er utrygt",
+      "antall": 2
+     },
+     {
+      "tittel": "Meld fra om mobbing/krenking i Sandnesskolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om mobbing i skulen",
+      "antall": 1
+     },
+     {
+      "tittel": "Varslingsskjema - skolemiljø (KF-814)",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Varslingsskjema skolemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Melde sak om skulemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Meld frå om skulemiljø, trivsel og tryggleik",
+      "antall": 1
+     },
+     {
+      "tittel": "Melde fra til skolesjef hvis en i ledelsen har krenket en elev",
+      "antall": 1
+     },
+     {
+      "tittel": "Meld fra til skolesjef hvis en voksen har krenket en elev",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om utrygt skolemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Skolemiljø – varslingsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Meldeskjema om utrygt skolemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om kap. 12 sak - Skolemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Varslingsskjema for mobbing i skolen (skjema.kf.no)",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om §12 sak - Skolemiljø - Selbu",
+      "antall": 1
+     },
+     {
+      "tittel": "Varsel om hendelse i skolemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Varsel om skolemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding etter opplæringslova §12-4 og 5 - kunnskap eller mistanke om at ein elev ikkje har eit trygt og godt skulemiljø",
+      "antall": 1
+     },
+     {
+      "tittel": "Meld fra om skolemiljø på Risør ungdomsskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Meld fra om skolemiljø på Risør barneskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Meld fra om skolemiljø på Hope oppvekstsenter",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-fritak-livssyn",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Fritak fra aktiviteter i opplæringen",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "melding",
+   "teller": null,
+   "formal": "Ivareta foreldres rett til fritak av livssynsgrunner.",
+   "resultat": "Fritak etter skriftlig melding.",
+   "malgruppe": [
+    "Foreldre og elever"
+   ],
+   "hjemmel_tekst": "opplæringslova § 14-6",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§14-6",
+     "tekst": "Fritak frå aktivitetar i opplæringa på grunn av livssyn: Elevar har rett til fritak frå aktivitetar i opplæringa som dei med rimeleg grunn opplever som utøving av ein annan religion enn sin eigen eller tilslutning til eit anna livssyn enn sitt eige, eller som dei på same grunnlag opplever som krenkjande eller støytande. Fritaket føreset ei skriftleg melding frå eleven eller foreldra, men det trengst ikkje grunngiving. Ein kan ikkje krevje fritak frå kompetansemåla i læreplanane for fag. Elevar som får fritak frå aktivitetar i opplæringa, skal ha anna opplæring med tilsvarande fagleg innhald."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 20,
+    "titler": [
+     {
+      "tittel": "Skole - Fritak fra aktiviteter i opplæringen pga. livssyn - melding",
+      "antall": 13
+     },
+     {
+      "tittel": "Fritak fra religionspregede aktiviteter i skolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om fritak fra opplæring",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak for vurdering/aktivitetar, tilrettelegging eksamen, nasjonale prøver og kartleggingsprøver",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om fritak frå opplæring (PDF, 68 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak fra aktiviteter i opplæringen på grunn av livssyn",
+      "antall": 1
+     },
+     {
+      "tittel": "Religionsprega aktivitetar i skulen - melding om fritak",
+      "antall": 1
+     },
+     {
+      "tittel": "Religionspregede aktiviteter i skolen - melding om fritak",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-fritak-vurdering",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Fritak fra vurdering med karakter",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Gi elever fritak fra vurdering med karakter (og eksamen) når vilkårene i forskriften er oppfylt.",
+   "resultat": "Vedtak om fritak.",
+   "malgruppe": [
+    "Elever med individuelt tilrettelagt opplæring",
+    "Elever med innføringsopplæring og minoritetsspråklige elever som starter i siste halvdel av skoleåret",
+    "Elever med rett til fritak i sidemål",
+    "Elever som ikke kan vurderes med karakter i kroppsøving"
+   ],
+   "hjemmel_tekst": "opplæringsforskrifta § 9-19, § 9-20, § 9-21, § 9-23, § 9-24",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-19",
+     "tekst": "Fritak frå vurdering med karakter for elevar som får individuelt tilrettelagd opplæring: Elevar i grunnskolen som får individuelt tilrettelagd opplæring i eitt eller fleire fag, skal få fritak frå vurdering med karakter i faget eller faga dersom elevane eller foreldra ber om det. I fag med både skriftleg og munnleg karakter vel elevane eller foreldra om elevane skal ha fritak frå både skriftleg og munnleg karakter eller berre ein av dei. Om elevane eller foreldra vel karakter i faget norsk skriftleg, kan dei dessutan velje om elevane skal få karakter i eitt av dei norske skriftspråka eller i både bokmål og nynorsk. Elevar i vidaregåande opplæring som får individuelt tilrettelagd opplæring, skal få fritak frå vurdering med karakter i det skriftspråket dei har som sidemål, dersom dei ber om det. Dei har ikkje rett til fritak frå vurdering med karakter i andre fag. Elevar som er fritatt frå vurdering med karakter, skal ha undervegsvurdering utan karakter ut frå måla i den indiv"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-20",
+     "tekst": "Fritak frå vurdering med karakter for elevar som får innføringsopplæring: Minoritetsspråklege elevar i grunnskolen som tar fatt på opplæringa i Noreg i siste halvdelen av eit skoleår, har rett til fritak frå vurdering med karakter i alle fag dette skoleåret. Elevar i grunnskolen og den vidaregåande opplæringa som får innføringsopplæring etter opplæringslova § 3-7 og § 6-6, har rett til fritak frå vurdering med karakter i heile perioden dei får innføringsopplæring. Elevar i den vidaregåande opplæringa kan ikkje bli fritatt frå standpunktkarakter etter denne paragrafen."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-21",
+     "tekst": "Fritak frå vurdering med karakter i eitt av dei norske skriftspråka: Elevar, tidlegare elevar og privatistar har rett til fritak frå vurdering med karakter i det skriftspråket dei har som sidemål, dersom eitt av desse vilkåra er oppfylt: Dei har vanskar med å lære både bokmål og nynorsk på grunn av dokumentert sjukdom, skade eller dysfunksjon. Dei har ikkje gått i norsk grunnskole på 8. til 10. trinn. Dei har eller har hatt særskild språkopplæring i løpet av 8. til 10. trinn eller i vidaregåande opplæring. Dei har i løpet av 8. til 10. trinn eller i den vidaregåande opplæringa gått på ein internasjonal eller utanlandsk skole i Noreg som er godkjend for ikkje å gi vurdering med karakter i sidemål. Elevar som hadde rett til fritak frå opplæring i eitt av dei norske skriftspråka på 8. til 10. trinn etter § 1-11, har rett til fritak frå vurdering med karakter i det skriftspråket dei har som sidemål i vidaregåande opplæring. Den skolen, kommunen eller fylkesko"
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-23",
+     "tekst": "Fritak frå vurdering med karakter i kroppsøving: Elevar har rett til fritak frå vurdering med karakter i faget kroppsøving dersom den tilpassa opplæringa elevane får etter opplæringslova § 11-1, ikkje kan vurderast med karakter. Kommunen eller fylkeskommunen avgjer søknader om fritak."
+    },
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-24",
+     "tekst": "Fritak frå eksamen: Rektor sjølv kan etter søknad frita elevar i grunnskolen frå eksamen dersom det ligg føre tungtvegande grunnar."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 52,
+    "titler": [
+     {
+      "tittel": "Skole - fritak fra vurdering i enkeltfag - søknad",
+      "antall": 14
+     },
+     {
+      "tittel": "Søknad om fritak fra vurdering med karakter i fag",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om fritak fra vurdering med karakter i skriftlig sidemål",
+      "antall": 2
+     },
+     {
+      "tittel": "Grunnskule - fritak frå vurdering i enkelte fag",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om fritak fra vurdering med karakter",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om fritak for vurdering med karakterer i grunnskole",
+      "antall": 2
+     },
+     {
+      "tittel": "Grunnskole - Fritak fra vurdering i enkeltfag",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om fritak for karakter",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak for vurdering med karakter i Norsk sidemål",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Søknad om fritak fra vurdering i enkeltfag",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak frå eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak for vurdering med karakter i fag",
+      "antall": 1
+     },
+     {
+      "tittel": "Vurdering med karakterer - søknad om fritak",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om fritak for vurdering med karakter Giske ungdomsskule",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak frå eksamen etter opplæringsforskrifta",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak for vurdering/aktivitetar, tilrettelegging eksamen, nasjonale prøver og kartleggingsprøver",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra vurdering med karakter",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak for vurdering med karakter i sidemål - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak om vurdering med karakter for elever med IOP",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra vurdering med karakter - Kroppsøving - Søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra vurdering med karakter - Elever med IOP (individuell opplæringsplan) - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra vurdering med karakter - Skriftlig sidemål - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritak fra vurdering med karakter - Minoritetspråkelige elever i grunnskolen - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak for vurdering med karakter",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak for vudering med karakter",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-eksamen-tilrettelegging",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Særskilt tilrettelegging av eksamen",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Gi elever med særlige behov likeverdig eksamen.",
+   "resultat": "Vedtak om tilrettelegging.",
+   "malgruppe": [
+    "Elever"
+   ],
+   "hjemmel_tekst": "opplæringsforskrifta § 9-34",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-34",
+     "tekst": "Særskild tilrettelegging av eksamen: Elevar og privatistar har rett til særskild tilrettelegging av eksamen dersom dei treng det for å få vist kompetansen sin i faget. Tilrettelegginga må vere tilpassa behova til kvar enkelt elev eller privatist så langt det er mogleg, men eleven eller privatisten må bli prøvd i kompetansemåla i faget og skal ikkje få fordelar framfor andre eksamenskandidatar. Der det i læreplanen i faget er lagt særleg vekt på skriftlege, munnlege eller praktiske ferdigheiter, skal eksamen ikkje leggjast til rette på ein slik måte at desse ferdigheitene ikkje blir prøvde. Elevar og privatistar må søkje kommunen eller fylkeskommunen om å få særskilt tilrettelagd eksamen. Kommunen eller fylkeskommunen avgjer kva slags tilretteleggingstiltak som skal setjast inn."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 44,
+    "titler": [
+     {
+      "tittel": "Skole - særskilt tilrettelegging av eksamen/heldagsprøve - søknad",
+      "antall": 12
+     },
+     {
+      "tittel": "Søknad om særskilt tilrettelegging ved eksamen",
+      "antall": 2
+     },
+     {
+      "tittel": "Særskilt tilrettelegging av eksamen",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om særskilt tilrettelegging av eksamen",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om utvida tid ved eksamen",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om tilrettelegging under eksamen - grunnskule",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelegging ved eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om særskild tilrettelegging på eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Særskilt tilrettelegging ved eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Særskilt tilrettelegging av eksamen eller heldagsprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole søknad om særskilt tilrettelegging ved eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - særskilt tilrettelegging av eksamen - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om særskild tilrettelegging av eksamen etter opplæringsforskrifta",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om særleg tilrettelegging ved eksamen (KF-697)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fritak for vurdering/aktivitetar, tilrettelegging eksamen, nasjonale prøver og kartleggingsprøver",
+      "antall": 1
+     },
+     {
+      "tittel": "Skriftlig eksamen - søknad om tilrettelegging",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om tilrettelegging av eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om særskilt tilrettelegging av samfunnskunnskaps-/statsborgerprøven",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - særskilt tilrettelegging av eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om særskilt tilrettelegging ved eksamen (KF-697)",
+      "antall": 1
+     },
+     {
+      "tittel": "Tilrettelegging av eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om særskilt tilrettelegging på eksamen/heldagsprøve",
+      "antall": 1
+     },
+     {
+      "tittel": "Eksamen - søknad om særskilt tilrettelegging",
+      "antall": 1
+     },
+     {
+      "tittel": "Særskilt tilrettelegging ved eksamen",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om særskilt tilrettelegging av eksamen grunnskole",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-fravaer",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Fravær som ikke føres på vitnemålet",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "myndighetsutovelse",
+   "teller": null,
+   "formal": "Unnta dokumentert fravær fra vitnemålet.",
+   "resultat": "Vedtak om at fravær ikke føres.",
+   "malgruppe": [
+    "Elever i ungdomsskolen"
+   ],
+   "hjemmel_tekst": "opplæringsforskrifta § 9-44 tredje ledd",
+   "hjemler": [
+    {
+     "kilde": "forskrift-2024-06-03-900",
+     "eid": "§9-44/ledd-3",
+     "tekst": "Ein elev eller foreldra til eleven kan krevje at opp til ti fråværsdagar i løpet av eit skoleår ikkje blir førte på vitnemålet, dersom det er dokumentert med legeattest at årsaka til fråværet er sjukdom eller andre helseforhold eleven har fått godkjent permisjon etter opplæringslova § 2-2 fjerde ledd."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 45,
+    "titler": [
+     {
+      "tittel": "Skole - Krav om fjerning av fravær på vitnemål",
+      "antall": 17
+     },
+     {
+      "tittel": "Søknad om fratrekk av fravær på vitnemålet",
+      "antall": 2
+     },
+     {
+      "tittel": "Fravær - krav om sletting av gyldig fravær (grunnskole)",
+      "antall": 2
+     },
+     {
+      "tittel": "Krav om sletting av fravær - bokmål (PDF, 290 kB)",
+      "antall": 1
+     },
+     {
+      "tittel": "Krav om sletting av gyldig fravær i grunnskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om å slette skolefravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Krav om unntak fra føring av fravær på vitnemål",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fråtrekk av fråvær på vitnemål - grunnskule",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - krav om sletting av gyldig fravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Dokumentering av fravær og ønske om føring på vitnemål grunnskole",
+      "antall": 1
+     },
+     {
+      "tittel": "Sletting av gyldig fravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Krav om fratrekk av fravær på vitnemål",
+      "antall": 1
+     },
+     {
+      "tittel": "Fratrekk av fravær på vitnemål - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Sletting av fravær fra vitnemål",
+      "antall": 1
+     },
+     {
+      "tittel": "Fravær - krav om sletting av gyldig fravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Samtale ved hyppig korttidsfravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Krav om sletting av gyldig fravær i grunnskolen",
+      "antall": 1
+     },
+     {
+      "tittel": "Grunnskole - Krav om sletting av gyldig fravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Skule - Søknad om sletting av fravær (KF-647)",
+      "antall": 1
+     },
+     {
+      "tittel": "Krav om sletting av gyldig fravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Fravær - Søknad om sletting av gyldig fravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Skole - Søknad om sletting av fravær (KF-647)",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om sletting av fravær",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fratrekk på vitnemålet",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om fråtrekk for fråvær",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-heimeopplaering",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Privat grunnskoleopplæring i hjemmet",
+   "pliktart": "plikt",
+   "type": "myndighetsutovelse",
+   "rolle": "melding",
+   "teller": null,
+   "formal": "Sikre at barn som får privat grunnskoleopplæring i hjemmet, får opplæring som oppfyller lovens krav.",
+   "resultat": "Opplæringsplikten kan oppfylles i hjemmet etter melding til kommunen; oppfyller opplæringen ikke kravene, treffes vedtak om at barnet skal gå på skolen.",
+   "malgruppe": [
+    "Foreldre"
+   ],
+   "hjemmel_tekst": "opplæringslova § 22-5",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§22-5",
+     "tekst": "Privat grunnskoleopplæring i heimen: Foreldre har plikt til å melde frå til kommunen dersom dei skal gi barna privat grunnskoleopplæring i heimen. Den private grunnskoleopplæringa i heimen skal oppfylle krava til formålet med opplæringa i § 1-3, krava i § 1-4 andre ledd om at opplæringa skal vere i samsvar med læreplanar for fag og § 1-6 første ledd om fag- og timefordelinga, forbodet mot forkynning i § 14-5 og krava i § 14-7 til korleis opplæringa om emna kristendom, religion, livssyn og etikk skal leggjast opp. Kommunen skal føre tilsyn med at den private grunnskoleopplæringa i heimen oppfyller krava i andre ledd. Når kommunen får melding om at eit barn skal få slik opplæring, skal kommunen opne tilsyn innan tre månader etter at opplæringa tar til. Kommunen kan krevje at barn som får privat grunnskoleopplæring i heimen, tar prøver som kan vise om opplæringa oppfyller krava i andre ledd. Dersom opplæringa ikkje oppfyller k"
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-opplaering",
+     "tittel": "Klage over enkeltvedtak etter opplæringslova",
+     "hjemmel_tekst": "opplæringslova § 29-1 (departementet er klageinstans; delegert til statsforvaltaren)",
+     "kant_hjemmel": null,
+     "klageinstans": "statsforvalteren",
+     "ekstern": null,
+     "unntak": "Inntak av gjesteelever og vedtak om utdanningsprogram, programområde og skole i vidaregåande opplæring går til fylkeskommunens klagenemnd (§ 29-1 andre ledd); individuell vurdering følger forskrift (sf:klage-vurdering)."
+    }
+   ],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 2,
+    "titler": [
+     {
+      "tittel": "Innmelding privat grunnskoleopplæring i hjemmet",
+      "antall": 1
+     },
+     {
+      "tittel": "Melding om privat grunnskuleopplæring i heimen",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "skole-forsikring",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Ulykkesforsikring for elever",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Sikre elever ved ulykker.",
+   "resultat": "Forsikringsdekning.",
+   "malgruppe": [
+    "Elever og voksne deltakere (ikke leksehjelp, SFO eller kulturskole)"
+   ],
+   "hjemmel_tekst": "opplæringslova § 28-8",
+   "hjemler": [
+    {
+     "kilde": "lov-2023-06-09-30",
+     "eid": "§28-8",
+     "tekst": "Ulykkesforsikring: Kommunen og fylkeskommunen skal sørgje for ulykkesforsikring for elevar og vaksne deltakarar. Fylkeskommunen skal også sørgje for ulykkesforsikring for dei som har læretid i bedrift, der yrkesskadeforsikring ikkje er dekkjande. Plikta til å sørgje for ulykkesforsikring gjeld ikkje leksehjelpordninga, skolefritidsordninga eller kulturskolen. Departementet kan gi forskrift om ulykkesforsikring."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [],
+   "klageregler_i_samme_lov": [],
+   "skjema_koblet": {
+    "antall": 0,
+    "titler": []
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-hjemmesykepleie",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Helsetjenester i hjemmet (hjemmesykepleie)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi nødvendig helsehjelp i hjemmet.",
+   "resultat": "Vedtak om hjemmesykepleie.",
+   "malgruppe": [
+    "Personer som oppholder seg i kommunen"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 6 bokstav a; pbrl § 2-1 andre ledd",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "kilde": "lov-1999-07-02-63",
+     "eid": "§2-1/ledd-2",
+     "tekst": "Pasient og bruker har rett til nødvendige helse- og omsorgstjenester fra kommunen."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-7/ledd-1",
+     "tekst": "Vedtak om helsehjelp etter § 4A-5 kan påklages til statsforvalteren av pasienten eller pasientens nærmeste pårørende."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan fo"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 227,
+    "titler": [
+     {
+      "tittel": "Søknad om helse- og omsorgstjenester",
+      "antall": 41
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester - søknad",
+      "antall": 38
+     },
+     {
+      "tittel": "Søknad om helse- og omsorgstenester",
+      "antall": 13
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester",
+      "antall": 11
+     },
+     {
+      "tittel": "Helse- og omsorgstenester - søknad",
+      "antall": 6
+     },
+     {
+      "tittel": "Søknad om helse og omsorgstenester",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om helse- og omsorgsteneste",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om helse og omsorgstjenester",
+      "antall": 4
+     },
+     {
+      "tittel": "Pleie- og omsorgstjenester - Søknad om (KF-158)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknadsskjema for helse- og omsorgstjenester",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om kommunale helse- og omsorgstjenester",
+      "antall": 3
+     },
+     {
+      "tittel": "Helse- og omsorgstenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om Helse- og omsorgstjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Omsorgs- og hjemmetjenester - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknadsskjema for helse- og omsorgtjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester - digitalt søknadsskjema",
+      "antall": 2
+     },
+     {
+      "tittel": "Søk helse- og omsorgstjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om pleie og omsorgstenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester - elektronisk søknadsskjema",
+      "antall": 2
+     },
+     {
+      "tittel": "Helse og omsorgstjenester - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknadsskjema helse- og omsorgstjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Pleie- og omsorgstjenester (KF-208)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om pleie og omsorgstjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester (KF-834)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknadsskjema - helse- og omsorgstjenester",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-praktisk-bistand",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Praktisk bistand og opplæring (hjemmehjelp)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi hjelp til daglige gjøremål.",
+   "resultat": "Vedtak om praktisk bistand.",
+   "malgruppe": [
+    "Personer med behov for bistand"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 6 bokstav b; forskrift om egenandel § 8–§ 10",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    },
+    {
+     "kilde": "forskrift-2011-12-16-1349",
+     "eid": "§8",
+     "tekst": "Kommunens adgang til å fastsette egenandel og betalingssatser for praktisk bistand og opplæring: Kommunen kan selv fastsette regler for betaling av egenandel og betalingssatser for praktisk bistand og opplæring etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b, herunder for brukerstyrt personlig assistanse, som ikke er til personlig stell og egenomsorg. Med personlig stell og egenomsorg menes hjelp til å stå opp og legge seg, personlig hygiene, toalettbesøk, til å kle av og på seg, hjelp til å spise, nødvendig tilsyn og tilsvarende grunnleggende behov. Egenandel kan bare kreves av den som mottar tjenesten. Dersom det ytes tjenester i hjemmet på grunn av et mindreårig barns hjelpebehov, anses hjelpen ytt til foreldrene."
+    },
+    {
+     "kilde": "forskrift-2011-12-16-1349",
+     "eid": "§9",
+     "tekst": "Beregning av egenandel for praktisk bistand og opplæring: Egenandelen skal ikke overstige kommunens egne utgifter til angjeldende tjeneste (selvkost). Betales tjenestene etter en abonnementsordning kan egenandelen ikke overstige kommunens samlede selvkost for tjenestene til den enkelte i den måneden abonnementet omfatter. Selvkost beregnes til en gjennomsnittlig timelønn for den tjenesten som utføres, tillagt sosiale utgifter samt administrasjonsutgifter som skal utgjøre 10 prosent av timelønnen og sosiale utgifter. Tidsforbruket rundes av til nærmeste halvtime. Egenandelen kan ikke settes høyere enn at vedkommende beholder tilstrekkelig til å dekke personlige behov og bære sitt ansvar som forsørger. Det kan ikke kreves dekning i vedkommendes formue."
+    },
+    {
+     "kilde": "forskrift-2011-12-16-1349",
+     "eid": "§10",
+     "tekst": "Samlet inntektsgradert utgiftstak for praktisk bistand og opplæring: Når kommunen bestemmer den maksimale egenandelen en person skal betale pr. år for tjenester som nevnt i § 8 skal betalingen beregnes på grunnlag av husstandens samlede skattbare nettoinntekt før særfradrag. Siste tilgjengelige skatteligning pr. 1. januar i det aktuelle året legges til grunn med mindre inntekten er vesentlig endret. Til inntekten legges også hjelpestønad fra folketrygden til hjelp i huset, mens omsorgslønn etter helse- og omsorgstjenesteloven § 3-6 skal trekkes fra inntektsgrunnlaget. Dersom husstandens samlede skattbare nettoinntekt før særfradrag er under 2 G, skal den samlede egenandelen for tjenester som nevnt i § 8 ikke overstige et utgiftstak på kroner 245 pr. måned. Til grunn for fastsetting av utgiftstaket legges G pr. 1. januar i det aktuelle året. Til husstanden regnes bare ektefeller eller samboere og i tillegg barn under 18 år, dersom hjelpen ytes på grunnlag "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 235,
+    "titler": [
+     {
+      "tittel": "Søknad om helse- og omsorgstjenester",
+      "antall": 41
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester - søknad",
+      "antall": 38
+     },
+     {
+      "tittel": "Søknad om helse- og omsorgstenester",
+      "antall": 13
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester",
+      "antall": 11
+     },
+     {
+      "tittel": "Helse- og omsorgstenester - søknad",
+      "antall": 6
+     },
+     {
+      "tittel": "Søknad om helse og omsorgstenester",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om helse- og omsorgsteneste",
+      "antall": 5
+     },
+     {
+      "tittel": "Søknad om helse og omsorgstjenester",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknadsskjema for helse- og omsorgstjenester",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om kommunale helse- og omsorgstjenester",
+      "antall": 3
+     },
+     {
+      "tittel": "Pleie- og omsorgstjenester - Søknad om (KF-158)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søk helse- og omsorgstjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester - elektronisk søknadsskjema",
+      "antall": 2
+     },
+     {
+      "tittel": "Omsorgs- og hjemmetjenester - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om pleie og omsorgstjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Helse- og omsorgstjenester (KF-834)",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknadsskjema helse- og omsorgstjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Egenbetaling - oppgave over inntektsforhold",
+      "antall": 2
+     },
+     {
+      "tittel": "Eigenbetaling - Oppgåve over inntektsforhold",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om Helse- og omsorgstjenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Søknad om pleie og omsorgstenester",
+      "antall": 2
+     },
+     {
+      "tittel": "Pleie- og omsorgstjenester (KF-208)",
+      "antall": 2
+     },
+     {
+      "tittel": "Eigenbetaling - Oppgåve over inntekstforhold",
+      "antall": 2
+     },
+     {
+      "tittel": "Helse og omsorgstjenester - søknad",
+      "antall": 2
+     },
+     {
+      "tittel": "Helse- og omsorgstenester",
+      "antall": 2
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-bpa",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Brukerstyrt personlig assistanse (BPA)",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi brukeren styring over egen praktisk bistand.",
+   "resultat": "Vedtak om BPA.",
+   "malgruppe": [
+    "Personer under 67 år med langvarig (over 2 år) og stort behov (minst 32, eventuelt 25 timer per uke) for personlig assistanse",
+    "Personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne (avlastning)",
+    "Personer over 67 år som fikk BPA innvilget før de fylte 67"
+   ],
+   "hjemmel_tekst": "hol § 3-8; pbrl § 2-1d",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-8",
+     "tekst": "Brukerstyrt personlig assistanse: Kommunen skal ha tilbud om personlig assistanse etter § 3-2 første ledd nr. 6 bokstav b, i form av praktisk bistand og opplæring, organisert som brukerstyrt personlig assistanse."
+    },
+    {
+     "kilde": "lov-1999-07-02-63",
+     "eid": "§2-1d",
+     "tekst": "Rett til brukerstyrt personlig assistanse: Personer under 67 år med langvarig og stort behov for personlig assistanse etter helse- og omsorgstjenesteloven § 3-2 første ledd nr. 6 bokstav b har rett til å få slike tjenester organisert som brukerstyrt personlig assistanse. Retten omfatter avlastningstiltak etter helse- og omsorgstjenesteloven § 3-6 første ledd nr. 2 for personer med foreldreansvar for hjemmeboende barn under 18 år med nedsatt funksjonsevne. Helsetjenester i avlastningstiltak omfattes ikke. Retten omfatter også personer over 67 år som før fylte 67 år har fått innvilget brukerstyrt personlig assistanse etter første punktum. Rettigheten omfatter ikke tjenester som krever flere enn én tjenesteyter til stede eller nattjenester, med mindre brukeren kontinuerlig har behov for slike tjenester. Med langvarig behov i første ledd menes behov ut over 2 år. Med stort behov i første ledd menes et tjenestebehov på minst 32 timer "
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-7/ledd-1",
+     "tekst": "Vedtak om helsehjelp etter § 4A-5 kan påklages til statsforvalteren av pasienten eller pasientens nærmeste pårørende."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan fo"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 7,
+    "titler": [
+     {
+      "tittel": "Brukerstyrt personlig assistanse (BPA) - søknad",
+      "antall": 5
+     },
+     {
+      "tittel": "Tilsetting av nær familie som brukarstyrt personleg assistent (BPA)",
+      "antall": 1
+     },
+     {
+      "tittel": "Bu og miljø - Avlastning/BPA (4640)",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-stottekontakt",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Støttekontakt",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi personer en meningsfull fritid.",
+   "resultat": "Vedtak om støttekontakt.",
+   "malgruppe": [
+    "Personer med behov for bistand i fritiden"
+   ],
+   "hjemmel_tekst": "hol § 3-2 første ledd nr. 6 bokstav b",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-2/ledd-1",
+     "tekst": "For å oppfylle ansvaret etter § 3-1 skal kommunen blant annet tilby følgende: Helsefremmende og forebyggende tjenester, herunder: helsetjeneste i skoler og helsestasjonstjeneste Svangerskaps- og barselomsorgstjenester Hjelp ved ulykker og andre akutte situasjoner, herunder: legevakt, heldøgns medisinsk akuttberedskap, medisinsk nødmeldetjeneste, og psykososial beredskap og oppfølging. Utredning, diagnostisering og behandling, herunder fastlegeordning Sosial, psykososial og medisinsk habilitering og rehabilitering Andre helse- og omsorgstjenester, herunder: helsetjenester i hjemmet, personlig assistanse, herunder praktisk bistand og opplæring og støttekontakt og plass i institusjon, herunder sykehjem. Dagaktivitetstilbud til hjemmeboende personer med demens."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 13,
+    "titler": [
+     {
+      "tittel": "Søknad om støttekontakt",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om å få støttekontakt - til utskrift",
+      "antall": 1
+     },
+     {
+      "tittel": "Støttekontakt - Helse og omsorg",
+      "antall": 1
+     },
+     {
+      "tittel": "Fritidskontakttjeneste - søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Behov for støttekontakt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om å få fritidskontakt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om avlasting/støttekontakt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om støttekontakt - aktivitetskontakt - treningskontakt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om å få støttekontakt",
+      "antall": 1
+     },
+     {
+      "tittel": "Søk om å få støttekontakt eller fritidskontakt",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-avlastning",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Avlastning",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi pårørende med særlig tyngende omsorgsarbeid fri.",
+   "resultat": "Vedtak om avlastning.",
+   "malgruppe": [
+    "Personer med særlig tyngende omsorgsarbeid"
+   ],
+   "hjemmel_tekst": "hol § 3-6 første ledd nr. 2; pbrl § 2-8",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-6/ledd-1",
+     "tekst": "Til personer med særlig tyngende omsorgsarbeid skal kommunen tilby nødvendig pårørendestøtte blant annet i form av: opplæring og veiledning avlastningstiltak omsorgsstønad"
+    },
+    {
+     "kilde": "lov-1999-07-02-63",
+     "eid": "§2-8",
+     "tekst": "Tiltak ved særlig tyngende omsorgsoppgaver: De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-7/ledd-1",
+     "tekst": "Vedtak om helsehjelp etter § 4A-5 kan påklages til statsforvalteren av pasienten eller pasientens nærmeste pårørende."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan fo"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 18,
+    "titler": [
+     {
+      "tittel": "Bolig og avlastning for funksjonshemmede - søknad",
+      "antall": 6
+     },
+     {
+      "tittel": "Avlastning ved tyngende omsorgsoppgaver (KF-127)",
+      "antall": 3
+     },
+     {
+      "tittel": "Søknad om avlastning, personleg assistanse og omsorgsstønad",
+      "antall": 1
+     },
+     {
+      "tittel": "Avlastning ved tyngende omsorgsoppgaver",
+      "antall": 1
+     },
+     {
+      "tittel": "Avlastning  barn og unge",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om avlasting/støttekontakt",
+      "antall": 1
+     },
+     {
+      "tittel": "Avlastningshjem - søknadskjema Helse og omsorg",
+      "antall": 1
+     },
+     {
+      "tittel": "Avlastning - Evalueringsskjema til deg som mottar avlastning fra Ambulerende miljøtjeneste",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om avlastning",
+      "antall": 1
+     },
+     {
+      "tittel": "Avlastning for barn og unge med funksjonshemming - til utskrift",
+      "antall": 1
+     },
+     {
+      "tittel": "Henvendelse vedr avlastning",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  },
+  {
+   "id": "ho-omsorgsstonad",
+   "gruppe": "kommune",
+   "fasitfil": "kommune-mastere.json",
+   "art": "master",
+   "tittel": "Omsorgsstønad",
+   "pliktart": "plikt",
+   "type": "ytelse",
+   "rolle": "tjenesteyting",
+   "teller": null,
+   "formal": "Gi godtgjøring for særlig tyngende omsorgsarbeid.",
+   "resultat": "Vedtak om omsorgsstønad.",
+   "malgruppe": [
+    "Personer med særlig tyngende omsorgsarbeid"
+   ],
+   "hjemmel_tekst": "hol § 3-6 første ledd nr. 3; pbrl § 2-8",
+   "hjemler": [
+    {
+     "kilde": "lov-2011-06-24-30",
+     "eid": "§3-6/ledd-1",
+     "tekst": "Til personer med særlig tyngende omsorgsarbeid skal kommunen tilby nødvendig pårørendestøtte blant annet i form av: opplæring og veiledning avlastningstiltak omsorgsstønad"
+    },
+    {
+     "kilde": "lov-1999-07-02-63",
+     "eid": "§2-8",
+     "tekst": "Tiltak ved særlig tyngende omsorgsoppgaver: De som har særlig tyngende omsorgsarbeid, kan kreve at den kommunale helse- og omsorgstjenesten treffer vedtak om at det skal settes i verk tiltak for å lette omsorgsbyrden og hva tiltakene i tilfelle skal bestå i."
+    }
+   ],
+   "hjemler_uloste": [],
+   "sentralisert": false,
+   "klage_til_statsforvalteren": [
+    {
+     "klage_id": "sf:klage-pasient-bruker",
+     "tittel": "Klage over brot på pasient- og brukarrettar",
+     "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2",
+     "kant_hjemmel": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "klageinstans": "statsforvalteren",
+     "ekstern": "Helseforetakene (spesialisthelsetjenesten) og pasientreiser: statlige førsteinstanser uten master her.",
+     "unntak": null
+    }
+   ],
+   "klageregler_i_samme_lov": [
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§4A-7/ledd-1",
+     "tekst": "Vedtak om helsehjelp etter § 4A-5 kan påklages til statsforvalteren av pasienten eller pasientens nærmeste pårørende."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/1999/07/02/63/nor/§7-2/ledd-1",
+     "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan fo"
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-1",
+     "tekst": "Beslutning etter § 9-5 tredje ledd bokstav a kan påklages av brukeren eller pasienten, verge og pårørende til statsforvalteren. Statsforvalteren skal prøve alle sider av saken."
+    },
+    {
+     "eid": "https://lovdata.no/eli/lov/2011/06/24/30/nor/§9-11/ledd-2",
+     "tekst": "Vedtak etter § 9-5 tredje ledd bokstavene b og c som er overprøvd av statsforvalteren etter § 9-8, kan påklages av brukeren eller pasienten, vergen og pårørende, til barneverns- og helsenemnda. Klageadgangen gjelder også"
+    }
+   ],
+   "skjema_koblet": {
+    "antall": 22,
+    "titler": [
+     {
+      "tittel": "Omsorgsstønad - søknad",
+      "antall": 9
+     },
+     {
+      "tittel": "Omsorgsstønad",
+      "antall": 4
+     },
+     {
+      "tittel": "Søknad om omsorgsstønad",
+      "antall": 2
+     },
+     {
+      "tittel": "Omsorgslønn (KF-133)",
+      "antall": 2
+     },
+     {
+      "tittel": "Melding om utbetaling av omsorgslønn",
+      "antall": 1
+     },
+     {
+      "tittel": "Omsorgsstønad-søknad",
+      "antall": 1
+     },
+     {
+      "tittel": "Omsorgsstønad og kartlegginsskjema",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknad om avlastning, personleg assistanse og omsorgsstønad",
+      "antall": 1
+     },
+     {
+      "tittel": "Søknadsskjema for omsorgsstønad",
+      "antall": 1
+     }
+    ]
+   },
+   "navn_tilleggstype": null
+  }
+ ]
+}

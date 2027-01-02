@@ -1,0 +1,1838 @@
+{
+ "batch": 6,
+ "laget_av": "ki-modellerer",
+ "mastere": [
+  {
+   "id": "fk:vgo-sprak",
+   "gruppe": "fylkeskommune",
+   "merknad": "Skjemaene (takke nei, samtykke, melding fra privatskole) finnes bare hos én enhet hver og er ikke tydelig praksis; § 6-5 har ikke noe samtykkekrav.",
+   "hendelser": [
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om særskild språkopplæring",
+     "beskrivelse": "Eleven eller foreldra kan klage på fylkeskommunens enkeltvedtak om særskild språkopplæring. Klagen sendes fylkeskommunen; statsforvalteren avgjør klagen etter delegasjon fra departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak om opplæring, og opplæringslova § 29-1 første ledd gjør departementet (delegert til statsforvalteren) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-innforing",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til innføringsopplæring",
+     "beskrivelse": "Eleven samtykker før fylkeskommunen kan gi opplæringa i særskilte grupper, klasser eller skoler. Kravet gjelder ikke i unntakssituasjonen med svært mange fordrevne fra Ukraina.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§6-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 6-6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 6-6 første ledd andre punktum gjør samtykke fra eleven til vilkår for innføringsopplæring."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om innføringsopplæring",
+     "beskrivelse": "Eleven eller foreldra kan klage på fylkeskommunens enkeltvedtak om innføringsopplæring. Klagen sendes fylkeskommunen; statsforvalteren avgjør klagen etter delegasjon fra departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak om opplæring, og opplæringslova § 29-1 første ledd gjør departementet (delegert til statsforvalteren) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-ito",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til individuelt tilrettelagt opplæring",
+     "beskrivelse": "Eleven eller foreldrene samtykker før fylkeskommunen gjør vedtak om individuelt tilrettelagt opplæring; tilbudet utarbeides i samråd med dem.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§11-7/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 11-7 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 11-7 tredje ledd krever samtykke før vedtak, og skjemaet «Samtykke til individuelt tilrettelagt opplæring» realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om individuelt tilrettelagt opplæring",
+     "beskrivelse": "Eleven eller foreldra kan klage på fylkeskommunens enkeltvedtak om individuelt tilrettelagt opplæring. Klagen sendes fylkeskommunen; statsforvalteren avgjør klagen etter delegasjon fra departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak om opplæring, og opplæringslova § 29-1 første ledd gjør departementet (delegert til statsforvalteren) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-ppt",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-tilvising",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om sakkyndig vurdering fra PPT (henvisning)",
+     "beskrivelse": "Eleven, foreldrene eller skolen henviser eleven til den pedagogisk-psykologiske tjenesten, som utarbeider sakkyndig vurdering.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis (opplæringslova § 11-13 tredje ledd gir PPT oppgaven, ikke en søknadsregel)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fire henvisningsskjema hos flere fylkeskommuner viser tydelig praksis; loven har ingen egen regel om hvordan saken bringes inn."
+    },
+    {
+     "nokkel": "gi-samtykke",
+     "type": "gi_samtykke",
+     "utfort_av": "soker",
+     "tittel": "Samtykke til sakkyndig vurdering",
+     "beskrivelse": "Eleven eller foreldrene må samtykke før PPT gjør en sakkyndig vurdering.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§11-7/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 11-7 tredje ledd første punktum",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 11-7 tredje ledd krever samtykke før den sakkyndige vurderingen gjøres."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-tilrettelegging",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om personlig assistanse, fysisk tilrettelegging eller hjelpemidler",
+     "beskrivelse": "Eleven eller foreldrene melder behov for personlig assistanse, tekniske hjelpemidler eller fysisk tilrettelegging; fylkeskommunen avgjør ved enkeltvedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§11-4/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§11-5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 11-4 og § 11-5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Elevene har en individuell rett etter §§ 11-4 og 11-5, og skjemaene «Melding om behov for tilrettelegging» viser at retten gjøres gjeldende ved en henvendelse."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om personlig assistanse eller fysisk tilrettelegging",
+     "beskrivelse": "Eleven eller foreldra kan klage på fylkeskommunens enkeltvedtak om personlig assistanse eller fysisk tilrettelegging. Klagen sendes fylkeskommunen; statsforvalteren avgjør klagen etter delegasjon fra departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak om opplæring, og opplæringslova § 29-1 første ledd gjør departementet (delegert til statsforvalteren) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-skolemiljo",
+   "gruppe": "fylkeskommune",
+   "merknad": "Klage på vedtak etter opplæringslova § 29-1 er utelatt: tiltak etter aktivitetsplikten er ikke enkeltvedtak, og for det fysiske skolemiljøet gjelder ikke § 29-1 (§ 12-7 andre ledd). Meldeplikten for de ansatte (§ 12-4 andre ledd, § 12-5) er intern og står ikke som hendelse.",
+   "hendelser": [
+    {
+     "nokkel": "melde-skolen",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra til skolen om at eleven ikke har det trygt og godt",
+     "beskrivelse": "Eleven eller foreldrene sier fra til skolen om utrygt skolemiljø; skolen skal snarest undersøke saken og sette inn egnede tiltak.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§12-4/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 12-4 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 12-4 andre ledd utløser aktivitetsplikten også når eleven selv sier fra, og flere skjema for elever og foreldre realiserer det."
+    },
+    {
+     "nokkel": "melde-statsforvalteren",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde saken til statsforvalteren (håndhevingsordningen)",
+     "beskrivelse": "Når saken er tatt opp med rektor, kan eleven eller foreldrene melde den til statsforvalteren, som avgjør om aktivitetsplikten er oppfylt.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§12-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 12-6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 12-6 første ledd gir eleven og foreldrene rett til å melde saken til statsforvalteren."
+    },
+    {
+     "nokkel": "melde-fysisk-miljo",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde fra om det fysiske skolemiljøet",
+     "beskrivelse": "Eleven eller foreldrene henvender seg til skolen når det fysiske miljøet ikke oppfyller kravene, og kan deretter gå til kommunen som tilsynsmyndighet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2023-03-28-449",
+       "eid": "§20/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§11-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om helse og miljø i barnehager og skoler § 20 første ledd, jf. opplæringsforskrifta § 11-3",
+     "grunnlag": "lov",
+     "begrunnelse": "Opplæringsforskrifta § 11-3 viser saker om det fysiske skolemiljøet til § 20 i helse- og miljøforskriften, som gir eleven rett til å henvende seg."
+    }
+   ]
+  },
+  {
+   "id": "fk:skoleskyss",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om skoleskyss",
+     "beskrivelse": "Eleven eller foreldrene søker om gratis skyss eller tilrettelagt skyss; fylkeskommunen avgjør om vilkårene for rett til skyss er oppfylt.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§4-1/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§9-1/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§28-7/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 4-1, § 9-1 og § 28-7 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§§ 4-1 og 9-1 gir elevene rett til skyss og § 28-7 legger ansvaret til fylkeskommunen; søknadsskjemaene realiserer retten."
+    },
+    {
+     "nokkel": "soke-godtgjersle",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Kreve skyssgodtgjørelse",
+     "beskrivelse": "Eleven krever full skyssgodtgjørelse når fylkeskommunen ikke tilbyr gratis skyss, for eksempel ved bruk av privat bil.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§8-1/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§9-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 8-1 første ledd, jf. opplæringslova § 9-1",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 8-1 gir rett til full skyssgodtgjørelse, og utbetalingsskjemaet realiserer kravet."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om skoleskyss",
+     "beskrivelse": "Eleven eller foreldra kan klage på fylkeskommunens enkeltvedtak om skoleskyss. Klagen sendes fylkeskommunen; statsforvalteren avgjør klagen etter delegasjon fra departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak om opplæring, og opplæringslova § 29-1 første ledd gjør departementet (delegert til statsforvalteren) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-bustad",
+   "gruppe": "fylkeskommune",
+   "merknad": "Klage er utelatt: det er uklart om tildeling av internatplass er et enkeltvedtak; om det er det, gjelder forvaltningsloven § 28 (opplæringslova § 29-1 andre ledd).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om internat- eller elevheimplass",
+     "beskrivelse": "Eleven som ikke kan bruke daglig skyss, søker om plass på internat, elevheim eller hybel; fylkeskommunen tildeler plass eller hjelper med å skaffe bolig.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§9-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 9-3",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9-3 pålegger fylkeskommunen å hjelpe eleven med bolig, og ti søknadsskjema om internatplass hos mange skoler viser hendelsen."
+    }
+   ]
+  },
+  {
+   "id": "fk:ot",
+   "gruppe": "fylkeskommune",
+   "merknad": "Oppfølgingstjenesten tar selv kontakt (opplæringsforskrifta § 8-3); det gir ingen hendelse som parten utfører.",
+   "hendelser": [
+    {
+     "nokkel": "melde-avbrudd",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde at eleven avbryter opplæringen",
+     "beskrivelse": "Eleven (eller skolen på elevens vegne) melder at eleven slutter i videregående opplæring, slik at oppfølgingstjenesten kan ta kontakt.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis",
+     "grunnlag": "praksis",
+     "begrunnelse": "Tre avbruddsskjema hos ulike fylkeskommuner viser tydelig praksis; loven har ingen egen meldeplikt for eleven."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-overgang",
+   "gruppe": "fylkeskommune",
+   "merknad": "Praksisgrunnlaget er tynt (ett klart skjema). Klage er utelatt fordi inntak til et bestemt tilbud kan falle inn under opplæringslova § 29-1 andre ledd.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om plass i forberedende tilbud (kombinasjonsklasse)",
+     "beskrivelse": "Ungdom med rett til videregående opplæring som mangler faglige eller språklige forutsetninger, søker om plass i et forberedende tilbud.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis (opplæringslova § 9-6 pålegger fylkeskommunen å ha tilbudet)",
+     "grunnlag": "praksis",
+     "begrunnelse": "§ 9-6 gir bare en plikt til å ha tilbudet; søknadsskjemaet om kombinasjonsklasse viser hvordan det tildeles."
+    }
+   ]
+  },
+  {
+   "id": "fk:vgo-vurdering",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-fritak",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om fritak fra vurdering med karakter",
+     "beskrivelse": "Eleven eller privatisten søker om fritak fra vurdering med karakter i sidemål eller kroppsøving; fylkeskommunen (eller skolen) avgjør søknaden.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-21/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-23/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-21 andre ledd og § 9-23 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften sier uttrykkelig at søknader om fritak avgjøres av skolen, kommunen eller fylkeskommunen."
+    },
+    {
+     "nokkel": "soke-tilrettelegging",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om særskilt tilrettelagt eksamen",
+     "beskrivelse": "Eleven eller privatisten søker om særskilt tilrettelegging av eksamen; fylkeskommunen avgjør hvilke tiltak som settes inn.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-34/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-34 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9-34 tredje ledd krever søknad og legger avgjørelsen til fylkeskommunen."
+    },
+    {
+     "nokkel": "klage-standpunkt",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på standpunktkarakter",
+     "beskrivelse": "Eleven klager på fastsatt standpunktkarakter i fag eller i orden og oppførsel. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§10-4/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§10-6/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 10-4 og § 10-6 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften kapittel 10 er særregelen for klage på vurdering og gjør statsforvalteren til klageinstans."
+    },
+    {
+     "nokkel": "klage-eksamen",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på eksamen",
+     "beskrivelse": "Kandidaten klager på karakteren ved skriftlig eksamen (klagenemnd oppnevnt av statsforvalteren) eller på formelle feil ved muntlig eller praktisk eksamen (statsforvalteren).",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§10-7/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§10-8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 10-7 og § 10-8 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§§ 10-7 og 10-8 er særreglene om klage på eksamen, og mange klageskjema realiserer dem."
+    }
+   ]
+  },
+  {
+   "id": "fk:dokumentasjon",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "bestille",
+     "type": "bestille",
+     "utfort_av": "soker",
+     "tittel": "Bestille vitnemål, kompetansebevis eller fag-/svennebrev",
+     "beskrivelse": "Eleven, lærlingen eller privatisten bestiller dokumentasjon eller ny dokumentasjon (duplikat) når den er tapt; skolen eller fylkeskommunen utferder den.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§5-4/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-54/ledd-7"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 5-4 andre ledd, opplæringsforskrifta § 9-54 sjuende ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Loven gir rett til dokumentasjon, § 9-54 sjuende ledd gir rett til ny dokumentasjon ved tap, og mange bestillingsskjema realiserer det."
+    },
+    {
+     "nokkel": "soke-unntak-fellesfag",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om dokumentasjon uten bestått i fellesfag (store lærevansker)",
+     "beskrivelse": "Elever, lærlinger og praksisbrevkandidater med store lærevansker søker om vitnemål, fag-/svennebrev eller praksisbrev selv om ett eller to fellesfag ikke er bestått; fylkeskommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-49/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-49/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-49 første og tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9-49 gir en uttrykkelig søknadsrett, og flere skjema om unntak fra bestått i fellesfag realiserer den."
+    }
+   ]
+  },
+  {
+   "id": "fk:privatist",
+   "gruppe": "fylkeskommune",
+   "merknad": "Fritak, tilrettelegging og klage for privatister står under fk:vgo-vurdering. Avmelding og tilbakebetaling av eksamensavgift har bare ett skjema hver.",
+   "hendelser": [
+    {
+     "nokkel": "soke-oppmelding",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde seg opp til eksamen som privatist",
+     "beskrivelse": "Privatisten melder seg opp til eksamen ved den skolen eller instansen fylkeskommunen fastsetter og betaler prøveavgift; skolen eller instansen avgjør om oppmeldingen godkjennes.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-27/ledd-5"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-27/ledd-6"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§23-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-27 femte og sjette ledd, jf. opplæringslova § 23-1",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften pålegger privatisten å melde seg opp selv og krever godkjenning av oppmeldingen, som gjør den til en søknad."
+    }
+   ]
+  },
+  {
+   "id": "fk:praksiskandidat",
+   "gruppe": "fylkeskommune",
+   "merknad": "Usikkert om godkjenning av praksis «gjeld opplæring» etter opplæringslova § 29-1; i så fall er statsforvalteren klageinstans (første ledd).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Melde seg opp til fag- eller svenneprøve som praksiskandidat",
+     "beskrivelse": "Kandidaten melder seg selv opp til fylkeskommunen og dokumenterer praksis; fylkeskommunen avgjør om praksisen kan godkjennes.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§23-2/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-56/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 23-2, opplæringsforskrifta § 9-56 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 23-2 gir adgang til å melde seg som praksiskandidat og legger godkjenningen til fylkeskommunen; fire oppmeldingsskjema realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om godkjenning av praksis",
+     "beskrivelse": "Kandidaten kan klage på avslag på godkjenning av praksis. Klageinstansen er fylkestinget eller en fylkeskommunal klagenemnd.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-2"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 andre ledd, jf. forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak; fordi praksiskandidaten ikke får opplæring, gjelder trolig forvaltningslovens klageinstans etter § 29-1 andre ledd."
+    }
+   ]
+  },
+  {
+   "id": "fk:fagprove",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde-oppmelding",
+     "type": "melde",
+     "utfort_av": "tredjepart",
+     "tittel": "Melde kandidaten opp til fag-, svenne-, praksisbrev- eller kompetanseprøve",
+     "beskrivelse": "Lærebedriften melder opp den som har læretid i bedrift (skolen melder opp elever) til fylkeskommunen senest to måneder før kontraktstiden er ute.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-56/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-56/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-56 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9-56 pålegger lærebedriften å melde opp kandidaten, og flere oppmeldingsskjema realiserer det."
+    },
+    {
+     "nokkel": "soke-tilrettelegging",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om særskilt tilrettelagt prøve",
+     "beskrivelse": "Kandidaten søker fylkeskommunen om særskilt tilrettelegging av prøven; fylkeskommunen kan kreve uttalelse fra sakkyndig og avgjør tiltakene.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§9-62/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 9-62 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9-62 tredje ledd krever søknad, og tre søknadsskjema realiserer den."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på «ikke bestått» fag-, svenne-, praksisbrev- eller kompetanseprøve",
+     "beskrivelse": "Kandidaten klager på karakteren «ikke bestått» eller på formelle feil. Klagenemnd oppnevnt etter opplæringslova § 8-3 avgjør karakterklager på fag- og svenneprøven; ellers er fylkestinget klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§10-9/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§10-9/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§10-9/ledd-5"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§10-10/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 10-9 og § 10-10 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§§ 10-9 og 10-10 er særreglene om klage på prøvene, og mange klageskjema realiserer dem."
+    }
+   ]
+  },
+  {
+   "id": "fk:laerekontrakt",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke-godkjenning",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Sende kontrakt om opplæring til godkjenning",
+     "beskrivelse": "Lærebedriften og den som skal ha læretid, inngår kontrakt om opplæring og sender den til fylkeskommunen, som godkjenner den.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§7-2/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§7-2/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 7-2 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7-2 krever skriftlig kontrakt som fylkeskommunen skal godkjenne; flere bestillings- og kontraktskjema realiserer det."
+    },
+    {
+     "nokkel": "endre",
+     "type": "endre",
+     "utfort_av": "soker",
+     "tittel": "Melde endring i læreforholdet",
+     "beskrivelse": "Partene ber om endring av kontrakten (for eksempel stillingsprosent, forlengelse eller avbrudd); endringen krever samtykke fra fylkeskommunen.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§7-2/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 7-2 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7-2 andre ledd sier at kontrakten bare kan endres med samtykke fra fylkeskommunen, og mange endringsskjema realiserer det."
+    },
+    {
+     "nokkel": "si-opp",
+     "type": "si_opp",
+     "utfort_av": "soker",
+     "tittel": "Si opp kontrakten etter avtale",
+     "beskrivelse": "Partene kan si opp kontrakten når de er enige; lærebedriften skal orientere fylkeskommunen skriftlig før oppsigelsen.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§7-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 7-3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7-3 første ledd regulerer oppsigelse ved enighet og varsling til fylkeskommunen."
+    },
+    {
+     "nokkel": "avslutte-heving",
+     "type": "avslutte",
+     "utfort_av": "soker",
+     "tittel": "Be om heving av kontrakten",
+     "beskrivelse": "Den som har læretid sier skriftlig fra at hen ikke vil fortsette, eller en part krever heving ved vesentlige pliktbrudd; fylkeskommunen gjør vedtak om heving.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§7-3/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 7-3 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7-3 andre ledd gir grunnlaget for heving ved vedtak, og hevingsskjemaet realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om heving eller godkjenning av kontrakt om opplæring",
+     "beskrivelse": "Eleven eller foreldra kan klage på fylkeskommunens enkeltvedtak om heving eller godkjenning av kontrakt om opplæring. Klagen sendes fylkeskommunen; statsforvalteren avgjør klagen etter delegasjon fra departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak om opplæring, og opplæringslova § 29-1 første ledd gjør departementet (delegert til statsforvalteren) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:laerebedrift",
+   "gruppe": "fylkeskommune",
+   "merknad": "Klage er utelatt: vedtak om godkjenning er enkeltvedtak, men det er uavklart om klageinstansen er statsforvalteren (opplæringslova § 29-1 første ledd) eller fylkeskommunal klagenemnd (§ 29-1 andre ledd, jf. forvaltningsloven § 28 andre ledd).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om godkjenning som lærebedrift",
+     "beskrivelse": "Bedriften søker fylkeskommunen der den ligger om godkjenning som lærebedrift i et lærefag; yrkesopplæringsnemnda vurderer søknaden faglig før fylkeskommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§7-5/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§6-13/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 7-5, opplæringsforskrifta § 6-13 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7-5 og forskriften § 6-13 krever godkjenning for hvert lærefag, og mange søknadsskjema realiserer det."
+    },
+    {
+     "nokkel": "soke-samarbeidsorgan",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om godkjenning som samarbeidsorgan (opplæringskontor)",
+     "beskrivelse": "Et samarbeidsorgan for lærebedrifter søker om godkjenning; det må ha vedtekter, være registrert i Enhetsregisteret og være vurdert av yrkesopplæringsnemnda.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§6-18/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§6-18/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 6-18 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 6-18 krever godkjenning fra fylkeskommunen, og flere søknadsskjema realiserer det."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere fra samarbeidsorganet",
+     "beskrivelse": "Samarbeidsorganet rapporterer til fylkeskommunen om hvilke lærebedrifter det har avtale med og gir informasjonen fylkeskommunen ber om.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§6-19/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 6-19 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 6-19 første ledd pålegger rapporteringen, og rapportskjemaet realiserer den."
+    },
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "soker",
+     "tittel": "Bli fulgt opp og kontrollert som lærebedrift",
+     "beskrivelse": "Fylkeskommunen veileder lærebedriften og kontrollerer at den oppfyller kravene; godkjenningen kan trekkes tilbake etter faglig vurdering i yrkesopplæringsnemnda.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§7-9/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§7-9/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 7-9 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 7-9 pålegger fylkeskommunen å kontrollere lærebedriftene og gir hjemmel for tap av godkjenning."
+    }
+   ]
+  },
+  {
+   "id": "fk:formidling",
+   "gruppe": "fylkeskommune",
+   "merknad": "Klage er utelatt: formidling er ikke et vedtak om rett til en bestemt læreplass; lærebedriften avgjør hvem den inngår kontrakt med (opplæringsforskrifta § 7-6 tredje ledd).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om formidling til læreplass",
+     "beskrivelse": "Den som vil bli lærling, lærekandidat eller praksisbrevkandidat, søker fylkeskommunen der hen er folkeregistrert om formidling til læreplass på fylkeskommunens søknadsskjema.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§7-1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§7-3/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§7-4/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 7-1, § 7-3 og § 7-4 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften kapittel 7 gir søknadsretten og krav til søknaden."
+    }
+   ]
+  },
+  {
+   "id": "fk:laerlingtilskudd",
+   "gruppe": "fylkeskommune",
+   "merknad": "Basistilskuddet utbetales uten søknad for godkjente kontrakter (opplæringsforskrifta § 6-15). Klage er utelatt fordi tilskuddet følger satser fastsatt av departementet.",
+   "hendelser": [
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere for tilskuddsperioden",
+     "beskrivelse": "Lærebedriften gir fylkeskommunen informasjonen den ber om, slik at fylkeskommunen kan fastsette og utbetale tilskudd.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§6-16/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 6-16 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 6-16 pålegger lærebedriften å rapportere som grunnlag for tilskuddet, og rapportskjemaene realiserer det."
+    },
+    {
+     "nokkel": "soke-ekstratilskudd",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om ekstra tilskudd for kandidater med særskilte behov",
+     "beskrivelse": "Lærebedriften søker om ekstra tilskudd for lærlinger eller lærekandidater med særskilte behov eller kort botid; fylkeskommunen avgjør.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis",
+     "grunnlag": "praksis",
+     "begrunnelse": "Flere skjema hos ulike fylkeskommuner viser at ekstratilskudd søkes; ordningen følger av departementets retningslinjer, ikke av en paragraf i korpuset."
+    }
+   ]
+  },
+  {
+   "id": "fk:vaksne-vgo",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om videregående opplæring for voksne",
+     "beskrivelse": "Den voksne søker fortløpende på fylkeskommunens skjema og fører opp tre sluttkompetanser i prioritert rekkefølge; fylkeskommunen avgjør inntak.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§13-3/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§18-3/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 13-3 første ledd, jf. opplæringslova § 18-3 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 13-3 regulerer søknaden, og § 18-3 gir retten til inntak på en av de tre søkte sluttkompetansene."
+    },
+    {
+     "nokkel": "soke-permisjon",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om permisjon fra opplæringen",
+     "beskrivelse": "Den voksne deltakeren søker fylkeskommunen om permisjon fra plikten til oppmøte og aktiv deltakelse.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§18-11/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 18-11 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 18-11 andre ledd gir uttrykkelig adgang til permisjon etter søknad."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om inntak til videregående opplæring for voksne",
+     "beskrivelse": "Eleven eller foreldra kan klage på fylkeskommunens enkeltvedtak om inntak til videregående opplæring for voksne. Klagen sendes fylkeskommunen; statsforvalteren avgjør klagen etter delegasjon fra departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak om opplæring, og opplæringslova § 29-1 første ledd gjør departementet (delegert til statsforvalteren) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:vaksne-utan-rett",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen skjema er koblet til masteren; hendelsene bygger på loven.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om videregående opplæring for voksne uten rett",
+     "beskrivelse": "Den som har brukt opp retten, eller er over opplæringspliktig alder uten fullført grunnskole, søker om inntak; fylkeskommunen avgjør etter skjønn.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§18-5/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§18-5/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§13-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 18-5 første og andre ledd, opplæringsforskrifta § 13-3",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 18-5 gir fylkeskommunen adgang til inntak, og forskriften § 13-3 regulerer søknaden for alle søkere til videregående opplæring for voksne."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om inntak til videregående opplæring for voksne uten rett",
+     "beskrivelse": "Eleven eller foreldra kan klage på fylkeskommunens enkeltvedtak om inntak til videregående opplæring for voksne uten rett. Klagen sendes fylkeskommunen; statsforvalteren avgjør klagen etter delegasjon fra departementet.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§29-1/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket er et enkeltvedtak om opplæring, og opplæringslova § 29-1 første ledd gjør departementet (delegert til statsforvalteren) til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:realkompetanse",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Be om realkompetansevurdering",
+     "beskrivelse": "Voksne med rett til opplæring ber om å få realkompetansen vurdert og dokumentert, vanligvis samtidig med søknad om inntak; voksne uten rett kan få det etter tilrådning fra kommunen eller NAV.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§18-8/ledd-1"
+      },
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§18-8/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§13-5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 18-8 første og andre ledd, opplæringsforskrifta § 13-5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 18-8 gir en individuell rett til realkompetansevurdering, og § 13-5 knytter vurderingen til søknad om inntak."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på gjennomføringen av realkompetansevurderingen",
+     "beskrivelse": "Den voksne kan klage på hvordan realkompetansevurderingen er gjennomført. Statsforvalteren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2024-06-03-900",
+       "eid": "§16-5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringsforskrifta § 16-5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 16-5 er særregelen om klage på realkompetansevurdering og gjør statsforvalteren til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:karriere",
+   "gruppe": "fylkeskommune",
+   "merknad": "Klage er utelatt: karriereveiledning er ikke et enkeltvedtak. Karriereveiledning for deltakere i introduksjonsprogram (integreringsloven § 11) er en plikt i programmet og står ikke som egen hendelse.",
+   "hendelser": [
+    {
+     "nokkel": "bestille",
+     "type": "bestille",
+     "utfort_av": "soker",
+     "tittel": "Bestille time til karriereveiledning",
+     "beskrivelse": "Den som er folkeregistrert i fylket, bestiller gratis karriereveiledning hos fylkeskommunens karrieresenter.",
+     "hjemler": [
+      {
+       "kilde": "lov-2023-06-09-30",
+       "eid": "§28-9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "opplæringslova § 28-9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 28-9 gir et gratis tilbud til alle som bor i fylket, og timebestillingsskjema hos flere fylkeskommuner realiserer det."
+    }
+   ]
+  },
+  {
+   "id": "fk:opplaering-institusjon",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde",
+     "type": "melde",
+     "utfort_av": "tredjepart",
+     "tittel": "Melde inn eller ut elev i barnevernsinstitusjon eller helseinstitusjon",
+     "beskrivelse": "Institusjonen melder fra til fylkeskommunen når barn eller unge flytter inn eller ut, eller har behov for opplæring under oppholdet.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis (ansvaret følger av opplæringslova §§ 28-3 til 28-5)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Fire inn- og utmeldingsskjema hos flere fylkeskommuner viser tydelig praksis; loven har ingen egen meldeplikt for institusjonen."
+    }
+   ]
+  },
+  {
+   "id": "fk:integrering-norsk",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen hendelser: kommunen gjør vedtak om opplæring i norsk og samfunnskunnskap (integreringsloven § 30 første ledd); fylkeskommunen sørger bare for opplæringen for elever i videregående opplæring, og ingen skjema er koblet til masteren.",
+   "hendelser": []
+  },
+  {
+   "id": "fk:fagskole",
+   "gruppe": "fylkeskommune",
+   "merknad": "Klage er utelatt: fagskoleloven har ingen klageregel for tilskudd, og det er uklart om tildelingen er et enkeltvedtak.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til fagskoleutdanning",
+     "beskrivelse": "Fagskolen søker fylkeskommunen om offentlig tilskudd til akkreditert fagskoleutdanning; fylkeskommunen avgjør.",
+     "hjemler": [
+      {
+       "kilde": "lov-2018-06-08-28",
+       "eid": "§29/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "fagskoleloven § 29 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 29 første ledd gir fagskolene uttrykkelig adgang til å søke tilskudd, og flere søknadsskjema realiserer det."
+    }
+   ]
+  },
+  {
+   "id": "fk:tannhelse-prioritert",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "melde-innmelding",
+     "type": "melde",
+     "utfort_av": "tredjepart",
+     "tittel": "Melde inn pasient med rett til offentlig tannhelsetjeneste",
+     "beskrivelse": "Kommunen eller institusjonen melder inn pasienter i prioriterte grupper (for eksempel med hjemmesykepleie eller i institusjon), og melder fra når tjenestene opphører.",
+     "hjemler": [],
+     "hjemmel_tekst": "praksis (gruppene følger av tannhelsetjenesteloven § 1-3)",
+     "grunnlag": "praksis",
+     "begrunnelse": "Skjema for innmelding og for melding om opphør av kommunale tjenester viser at tilbudet i praksis utløses av melding fra kommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på tannhelsehjelpen",
+     "beskrivelse": "Den som ikke får den hjelpen loven gir rett til, klager først til organet fylkeskommunen bestemmer og deretter til statsforvalteren.",
+     "hjemler": [
+      {
+       "kilde": "lov-1983-06-03-54",
+       "eid": "§2-3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "tannhelsetjenesteloven § 2-3 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 2-3 er særloven egen klageregel; forvaltningsloven gjelder ikke for vedtak etter § 2-1 (§ 2-1 tredje ledd)."
+    }
+   ]
+  },
+  {
+   "id": "fk:tannhelse-vaksne",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen hendelser: behandling av voksne betalende pasienter er et frivillig tilbud uten lovfestet rett (tannhelsetjenesteloven § 1-3 andre ledd), og ingen skjema er koblet til masteren.",
+   "hendelser": []
+  },
+  {
+   "id": "fk:kollektiv",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen hendelser: reisende kjøper billett i et privatrettslig forhold, og vedtak om ruteplan, takster og godtgjørelse kan ikke påklages til departementet (yrkestransportlova § 22 andre ledd). Ingen skjema er koblet til masteren.",
+   "hendelser": []
+  },
+  {
+   "id": "fk:drosjeloyve",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om drosjeløyve",
+     "beskrivelse": "Den som vil drive persontransport utenfor rute med bil for inntil ni personer, søker fylkeskommunen om drosjeløyve og må oppfylle kravene til vandel, økonomi og faglig kompetanse.",
+     "hjemler": [
+      {
+       "kilde": "lov-2002-06-21-45",
+       "eid": "§9/ledd-1"
+      },
+      {
+       "kilde": "lov-2002-06-21-45",
+       "eid": "§12/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "yrkestransportlova § 9 første ledd og § 12 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9 innfører løyveplikt, og § 12 andre ledd legger tildelingen til fylkeskommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om drosjeløyve",
+     "beskrivelse": "Søkeren kan klage på fylkeskommunens vedtak om drosjeløyve. Fylkestinget er klageinstans, med mindre det er bestemt noe annet etter forvaltningsloven § 28 andre ledd.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2003-03-26-401",
+       "eid": "§22/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "yrkestransportforskriften § 22 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket treffes med direkte hjemmel i yrkestransportlova, og yrkestransportforskriften § 22 tredje ledd er særregelen om klageinstans for slike vedtak."
+    }
+   ]
+  },
+  {
+   "id": "fk:drosjesentral",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om løyve for drosjesentral",
+     "beskrivelse": "Den som vil drive drosjesentral, søker fylkeskommunen om løyve og må oppfylle kravene i § 4 andre ledd bokstav a til c.",
+     "hjemler": [
+      {
+       "kilde": "lov-2002-06-21-45",
+       "eid": "§9c/ledd-1"
+      },
+      {
+       "kilde": "lov-2002-06-21-45",
+       "eid": "§12/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "yrkestransportlova § 9 c første ledd og § 12 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9 c krever løyve, og § 12 andre ledd legger tildelingen til fylkeskommunen; søknadsskjemaene realiserer det."
+    },
+    {
+     "nokkel": "kontrolleres",
+     "type": "kontrolleres",
+     "utfort_av": "soker",
+     "tittel": "Tilsyn med internkontrollen i drosjesentralen",
+     "beskrivelse": "Fylkeskommunen fører tilsyn med sentralens internkontroll og kan pålegge retting med frist; følges ikke pålegget, kan løyvet trekkes tilbake.",
+     "hjemler": [
+      {
+       "kilde": "lov-2002-06-21-45",
+       "eid": "§9f/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "yrkestransportlova § 9 f tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9 f tredje ledd gir fylkeskommunen tilsynsmyndighet overfor sentralen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om løyve for drosjesentral",
+     "beskrivelse": "Søkeren kan klage på fylkeskommunens vedtak om løyve for drosjesentral. Fylkestinget er klageinstans, med mindre det er bestemt noe annet etter forvaltningsloven § 28 andre ledd.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2003-03-26-401",
+       "eid": "§22/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "yrkestransportforskriften § 22 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket treffes med direkte hjemmel i yrkestransportlova, og yrkestransportforskriften § 22 tredje ledd er særregelen om klageinstans for slike vedtak."
+    }
+   ]
+  },
+  {
+   "id": "fk:ruteloyve",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen skjema er koblet til masteren; hendelsene bygger på loven.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om ruteløyve innen fylket",
+     "beskrivelse": "Den som vil drive persontransport i rute med motorvogn eller fartøy innen fylket, søker fylkeskommunen om behovsprøvd ruteløyve.",
+     "hjemler": [
+      {
+       "kilde": "lov-2002-06-21-45",
+       "eid": "§6/ledd-1"
+      },
+      {
+       "kilde": "lov-2002-06-21-45",
+       "eid": "§7/ledd-1"
+      },
+      {
+       "kilde": "lov-2002-06-21-45",
+       "eid": "§13/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "yrkestransportlova § 6 første ledd, § 7 første ledd og § 13 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§§ 6 og 7 krever ruteløyve, og § 13 andre ledd legger tildelingen innen fylket til fylkeskommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om ruteløyve",
+     "beskrivelse": "Søkeren kan klage på fylkeskommunens vedtak om ruteløyve. Fylkestinget er klageinstans, med mindre det er bestemt noe annet etter forvaltningsloven § 28 andre ledd.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2003-03-26-401",
+       "eid": "§22/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "yrkestransportforskriften § 22 tredje ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Vedtaket treffes med direkte hjemmel i yrkestransportlova, og yrkestransportforskriften § 22 tredje ledd er særregelen om klageinstans for slike vedtak."
+    }
+   ]
+  },
+  {
+   "id": "fk:veg-avkjorsel",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen skjema er koblet til masteren; hendelsene bygger på loven.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om avkjørsel fra fylkesveg",
+     "beskrivelse": "Den som vil bygge eller bruke en ny eller utvidet avkjørsel der reguleringsplan ikke avklarer den, søker fylkeskommunen som vegstyremakt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§40/ledd-2"
+      },
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§9/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 40 andre ledd, jf. § 9 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 40 andre ledd krever løyve fra vegstyremakta, og § 9 andre ledd gjør fylkeskommunen til vegstyremakt for fylkesveg."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om avkjørsel",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på fylkeskommunens vedtak om avkjørsel. Klageinstansen er fylkestinget, fylkesutvalget eller en klagenemnd som fylkestinget har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 11 første ledd, jf. forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Veglova har ingen egen klageregel for vedtak der fylkeskommunen selv er vegstyremakt (§ 11 fjerde ledd gjelder bare delegert styremakt), så forvaltningsloven § 28 andre ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "fk:veg-byggegrense",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen skjema er koblet til masteren; hendelsene bygger på loven.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til tiltak innenfor byggegrensen langs fylkesveg",
+     "beskrivelse": "Den som vil plassere byggverk eller større innretninger innenfor byggegrensen, søker fylkeskommunen om særskilt løyve.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§30/ledd-1"
+      },
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§9/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 30 første ledd, jf. § 9 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 30 første ledd krever særskilt løyve fra vegstyremakta."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tiltak innenfor byggegrensen",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på fylkeskommunens vedtak om tiltak innenfor byggegrensen. Klageinstansen er fylkestinget, fylkesutvalget eller en klagenemnd som fylkestinget har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 11 første ledd, jf. forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Veglova har ingen egen klageregel for vedtak der fylkeskommunen selv er vegstyremakt (§ 11 fjerde ledd gjelder bare delegert styremakt), så forvaltningsloven § 28 andre ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "fk:veg-leidning",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til ledningsarbeid i eller langs fylkesveg",
+     "beskrivelse": "Ledningseieren søker skriftlig til fylkeskommunen i rimelig tid før arbeidet starter, med kart og beskrivelse; fylkeskommunen gir tillatelse med vilkår eller avslår.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§32/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2013-10-08-1212",
+       "eid": "§4/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2013-10-08-1212",
+       "eid": "§4/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 32 første ledd, ledningsforskriften § 4 første og andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Veglova § 32 krever særskilt løyve, og ledningsforskriften § 4 regulerer søknaden; flere søknadsskjema realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om ledningsarbeid",
+     "beskrivelse": "Ledningseieren kan klage på vedtaket; for fylkesveger er fylkeskommunen klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2013-10-08-1212",
+       "eid": "§21/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "ledningsforskriften § 21 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Ledningsforskriften § 21 andre ledd er særregelen om klageinstans for vedtak som gjelder fylkesveger."
+    }
+   ]
+  },
+  {
+   "id": "fk:veg-reklame",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om å sette opp reklame langs fylkesveg",
+     "beskrivelse": "Den som vil sette opp reklameskilt eller lignende rettet mot fylkesvegen, søker fylkeskommunen, som gir løyve når reklamen ikke er trafikkfarlig.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§33/ledd-1"
+      },
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§33/ledd-2"
+      },
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§33/ledd-5"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 33 første, andre og femte ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 33 krever løyve og legger avgjørelsen for fylkesveger til fylkeskommunen; seks søknadsskjema realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om reklame langs fylkesveg",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på fylkeskommunens vedtak om reklame langs fylkesveg. Klageinstansen er fylkestinget, fylkesutvalget eller en klagenemnd som fylkestinget har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 11 første ledd, jf. forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Veglova har ingen egen klageregel for vedtak der fylkeskommunen selv er vegstyremakt (§ 11 fjerde ledd gjelder bare delegert styremakt), så forvaltningsloven § 28 andre ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "fk:veg-bruk",
+   "gruppe": "fylkeskommune",
+   "merknad": null,
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om å bruke vegareal langs fylkesveg",
+     "beskrivelse": "Den som vil grave, lagre, sette opp innretninger eller holde arrangement på fylkesvegens eiendomsområde, søker fylkeskommunen om løyve.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§57/ledd-2"
+      },
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§9/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 57 andre ledd, jf. § 9 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 57 andre ledd forbyr slike inngrep uten løyve fra vegstyremakta, og flere søknadsskjema realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om bruk av vegareal",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på fylkeskommunens vedtak om bruk av vegareal. Klageinstansen er fylkestinget, fylkesutvalget eller en klagenemnd som fylkestinget har oppnevnt.",
+     "hjemler": [
+      {
+       "kilde": "lov-1963-06-21-23",
+       "eid": "§11/ledd-1"
+      },
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "veglova § 11 første ledd, jf. forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Veglova har ingen egen klageregel for vedtak der fylkeskommunen selv er vegstyremakt (§ 11 fjerde ledd gjelder bare delegert styremakt), så forvaltningsloven § 28 andre ledd gjelder."
+    }
+   ]
+  },
+  {
+   "id": "fk:kml-undersoking",
+   "gruppe": "fylkeskommune",
+   "merknad": "Klage er utelatt: uttalelsen etter § 9 er ikke et enkeltvedtak, og krav om å dekke utgifter (§ 10) avgjøres av Riksantikvaren. Ingen skjema er koblet til masteren.",
+   "hendelser": [
+    {
+     "nokkel": "melde-plan",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Sende plan for tiltak til kulturminnefaglig vurdering",
+     "beskrivelse": "Tiltakshaveren eller planmyndigheten sender planen for tiltaket eller reguleringsplanen til fylkeskommunen, som gir uttalelse innen tre måneder om automatisk fredete kulturminner berøres.",
+     "hjemler": [
+      {
+       "kilde": "lov-1978-06-09-50",
+       "eid": "§9/ledd-2"
+      },
+      {
+       "kilde": "forskrift-2019-02-15-127",
+       "eid": "§3/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "kulturminneloven § 9 andre ledd, jf. forskrift om fastsetting av myndighet etter kulturminneloven § 3 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Kulturminneloven § 9 gir undersøkelsesplikten og ordningen med å sende planen til myndigheten, og forskriften § 3 legger myndigheten til fylkeskommunen."
+    }
+   ]
+  },
+  {
+   "id": "fk:kml-dispensasjon",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen skjema er koblet til masteren; hendelsene bygger på loven.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om dispensasjon for tiltak i vedtaksfredet kulturminne",
+     "beskrivelse": "Eieren søker om unntak fra fredningsvedtaket for tiltak som ikke innebærer vesentlige inngrep; fylkeskommunen avgjør, unntatt for kirker og kulturminner Riksantikvaren forvalter.",
+     "hjemler": [
+      {
+       "kilde": "lov-1978-06-09-50",
+       "eid": "§15a/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2019-02-15-127",
+       "eid": "§3/ledd-4"
+      }
+     ],
+     "hjemmel_tekst": "kulturminneloven § 15 a første ledd, jf. forskrift om fastsetting av myndighet etter kulturminneloven § 3 fjerde ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 15 a gir dispensasjonsadgangen, og forskriften § 3 fjerde ledd legger myndigheten til fylkeskommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om dispensasjon",
+     "beskrivelse": "Søkeren kan klage på fylkeskommunens vedtak. Riksantikvaren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2019-02-15-127",
+       "eid": "§13/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om fastsetting av myndighet etter kulturminneloven § 13",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 13 gjør Riksantikvaren til klageinstans for vedtak fylkeskommunen treffer etter forskriften."
+    }
+   ]
+  },
+  {
+   "id": "fk:kml-tilskudd-freda",
+   "gruppe": "fylkeskommune",
+   "merknad": "Ingen skjema er koblet til masteren; hendelsene bygger på forskriften.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tilskudd til fredet kulturminne",
+     "beskrivelse": "Eieren sender søknad til fylkeskommunen innen 1. november; fylkeskommunen avgjør etter skjønn og fastsetter beløpet.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2021-08-13-2508",
+       "eid": "§5/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 5 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 5 regulerer søknaden og legger den til fylkeskommunen."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Levere sluttrapport",
+     "beskrivelse": "Tilskuddsmottakeren leverer sluttrapport senest tre måneder etter at tiltaket er gjennomført; fylkeskommunen kontrollerer at vilkårene er fulgt.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2021-08-13-2508",
+       "eid": "§11/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 11 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 11 første ledd pålegger sluttrapport."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om tilskudd",
+     "beskrivelse": "Søkeren kan klage på vedtak om tilskudd. Riksantikvaren er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2021-08-13-2508",
+       "eid": "§15/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 15",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften § 15 er særregelen om klage og gjør Riksantikvaren til klageinstans."
+    }
+   ]
+  },
+  {
+   "id": "fk:vassdrag-tiltak",
+   "gruppe": "fylkeskommune",
+   "merknad": "Usikker klageinstans: finnes det en forskrift etter lakse- og innlandsfiskloven § 6 fjerde ledd om statlig klageinstans (for eksempel Miljødirektoratet), går den foran forvaltningsloven § 28 andre ledd.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til fysiske tiltak i vassdrag",
+     "beskrivelse": "Den som vil sette i verk fysiske tiltak i vassdrag uten anadrom laksefisk eller kreps, søker fylkeskommunen, som kan gi tillatelse med vilkår.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2004-11-15-1468",
+       "eid": "§1/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2004-11-15-1468",
+       "eid": "§1/ledd-4"
+      },
+      {
+       "kilde": "forskrift-2004-11-15-1468",
+       "eid": "§2/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om fysiske tiltak i vassdrag § 1 første og fjerde ledd og § 2 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften forbyr tiltakene uten tillatelse og legger ansvaret for strekninger uten anadrom fisk eller kreps til fylkeskommunen; fire søknadsskjema realiserer det."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om fysiske tiltak i vassdrag",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på fylkeskommunens vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften og lakse- og innlandsfiskloven har ingen klageregel i korpuset (loven § 6 fjerde ledd åpner for en statlig klageinstans i forskrift), så forvaltningsloven § 28 andre ledd er brukt."
+    }
+   ]
+  },
+  {
+   "id": "fk:fisk-utsetting",
+   "gruppe": "fylkeskommune",
+   "merknad": "Usikker klageinstans, som for fk:vassdrag-tiltak (lakse- og innlandsfiskloven § 6 fjerde ledd). Bare ett skjema er koblet til masteren.",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til utsetting av innlandsfisk",
+     "beskrivelse": "Den som vil sette ut innlandsfisk eller andre ferskvannsorganismer som fylkeskommunen forvalter, søker fylkeskommunen; tillatelsen gis med vilkår om stamme, opphav, antall, sted og tid.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-1993-11-11-1020",
+       "eid": "§2/ledd-1"
+      },
+      {
+       "kilde": "forskrift-1993-11-11-1020",
+       "eid": "§2/ledd-4"
+      },
+      {
+       "kilde": "forskrift-1993-11-11-1020",
+       "eid": "§3/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om utsetting av fisk og andre ferskvannsorganismer § 2 første og fjerde ledd og § 3",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 2 forbyr utsetting uten tillatelse og legger tillatelsen for innlandsfisk til fylkeskommunen."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om utsetting av fisk",
+     "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på fylkeskommunens vedtak.",
+     "hjemler": [
+      {
+       "kilde": "lov-1967-02-10",
+       "eid": "§28/ledd-2"
+      }
+     ],
+     "hjemmel_tekst": "forvaltningsloven § 28 andre ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "Forskriften har ingen egen klageregel i korpuset, så forvaltningsloven § 28 andre ledd er brukt."
+    }
+   ]
+  },
+  {
+   "id": "fk:kystsel",
+   "gruppe": "fylkeskommune",
+   "merknad": "Delegeringsvedtaket 2009 nr. 1317 viser til den opphevede forskriften fra 1996 om forvaltning av sel; det er usikkert om klageregelen gjelder for vedtak etter forskriften fra 2009. Eid-en i korpuset er relativ (kap-I/ledd-3).",
+   "hendelser": [
+    {
+     "nokkel": "soke",
+     "type": "soke",
+     "utfort_av": "soker",
+     "tittel": "Søke om tillatelse til jakt på kystsel",
+     "beskrivelse": "Jegeren sender skriftlig søknad til fylkeskommunen i området der jakten skal drives; fylkeskommunen gir tillatelse til bestemt person og område innenfor totalkvoten.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2009-12-22-1745",
+       "eid": "§6/ledd-1"
+      },
+      {
+       "kilde": "forskrift-2009-12-22-1745",
+       "eid": "§8/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om regulering av sel på norskekysten § 6 første ledd og § 8",
+     "grunnlag": "lov",
+     "begrunnelse": "§§ 6 og 8 krever søknad og legger tillatelsen til fylkeskommunen; flere søknadsskjema realiserer det."
+    },
+    {
+     "nokkel": "melde-felling",
+     "type": "melde",
+     "utfort_av": "soker",
+     "tittel": "Melde felt sel",
+     "beskrivelse": "Jegeren melder felling av sel til fylkeskommunen snarest mulig, slik at fylkeskommunen kan stoppe jakten når kvoten er tatt.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2009-12-22-1745",
+       "eid": "§9/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om regulering av sel på norskekysten § 9 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 9 første ledd pålegger meldeplikt ved felling, og skjemaene «Felt sel» realiserer den."
+    },
+    {
+     "nokkel": "rapportere",
+     "type": "rapportere",
+     "utfort_av": "soker",
+     "tittel": "Rapportere fra seljakten",
+     "beskrivelse": "Alle som har fått tillatelse, rapporterer om jakten på fastsatt skjema, også når ingen sel er skutt.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2009-12-22-1745",
+       "eid": "§13/ledd-1"
+      }
+     ],
+     "hjemmel_tekst": "forskrift om regulering av sel på norskekysten § 13 første ledd",
+     "grunnlag": "lov",
+     "begrunnelse": "§ 13 første ledd pålegger rapportering, og flere rapportskjema realiserer den."
+    },
+    {
+     "nokkel": "klage",
+     "type": "klage",
+     "utfort_av": "soker",
+     "tittel": "Klage på vedtak om jakt på kystsel",
+     "beskrivelse": "Søkeren kan klage på fylkeskommunens vedtak. Fiskeridirektoratet er klageinstans.",
+     "hjemler": [
+      {
+       "kilde": "forskrift-2009-10-29-1317",
+       "eid": "kap-I/ledd-3"
+      }
+     ],
+     "hjemmel_tekst": "delegeringsvedtak 29. oktober 2009 nr. 1317 (Fiskeridirektoratet er klageinstans)",
+     "grunnlag": "lov",
+     "begrunnelse": "Delegeringsvedtaket gjør Fiskeridirektoratet til klageinstans for fylkeskommunens vedtak om fellingstillatelse."
+    }
+   ]
+  }
+ ]
+}

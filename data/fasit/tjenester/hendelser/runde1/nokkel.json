@@ -1,0 +1,2569 @@
+{
+ "nokkel": [
+  {
+   "kort": "k001",
+   "hendelse": "skole-kvensk/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k002",
+   "hendelse": "mhv-skole-bhg/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k003",
+   "hendelse": "vilt-fellingstillatelse/rapportere-sett-vilt",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k004",
+   "hendelse": "skole-sfo/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k005",
+   "hendelse": "ho-praktisk-bistand/ettersende-dokumentasjon",
+   "celle": "kommune:ettersende_dokumentasjon"
+  },
+  {
+   "kort": "k006",
+   "hendelse": "fk:drosjesentral/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k007",
+   "hendelse": "fk:vgo-ito/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k008",
+   "hendelse": "lb-smil/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k009",
+   "hendelse": "mhv-klage/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k010",
+   "hendelse": "sf:vergemal-voksen/rapportere",
+   "celle": "statsforvalter:rapportere"
+  },
+  {
+   "kort": "k011",
+   "hendelse": "fk:akvakultur-lokalitet/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k012",
+   "hendelse": "sf:ekteskap-slekt/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k013",
+   "hendelse": "mhv-meldeplikt/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k014",
+   "hendelse": "fk:vgo-overgang/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k015",
+   "hendelse": "matr-deling/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k016",
+   "hendelse": "fk:laerekontrakt/avslutte-heving",
+   "celle": "fylkeskommune:avslutte"
+  },
+  {
+   "kort": "k017",
+   "hendelse": "sf:ekteskap-verjemal/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k018",
+   "hendelse": "sf:vergemal-voksen/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k019",
+   "hendelse": "brann-feiing/melde-avvik-lukket",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k020",
+   "hendelse": "sf:tvang-hol9/soke-dispensasjon",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k021",
+   "hendelse": "sf:partistotte/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k022",
+   "hendelse": "avl-utslipp/kontrolleres",
+   "celle": "kommune:kontrolleres"
+  },
+  {
+   "kort": "k023",
+   "hendelse": "serv-etablererprove/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k024",
+   "hendelse": "fk-t:prisar/nominere",
+   "celle": "fylkeskommune:annet"
+  },
+  {
+   "kort": "k025",
+   "hendelse": "fk:kml-automatisk-freda/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k026",
+   "hendelse": "bhg-tilskudd-private/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k027",
+   "hendelse": "fk:vgo-teiknsprak-punktskrift/klage-inntak",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k028",
+   "hendelse": "fk:tilretteleggingsmidler-landbruk/endre",
+   "celle": "fylkeskommune:endre"
+  },
+  {
+   "kort": "k029",
+   "hendelse": "skole-innforing/gi-samtykke",
+   "celle": "kommune:gi_samtykke"
+  },
+  {
+   "kort": "k030",
+   "hendelse": "fk:laerekontrakt/si-opp",
+   "celle": "fylkeskommune:si_opp"
+  },
+  {
+   "kort": "k031",
+   "hendelse": "sf:tilsynssak-helse/melde",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k032",
+   "hendelse": "sf:gravplass-styring/soke-loyve",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k033",
+   "hendelse": "eskatt-ettergivelse/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k034",
+   "hendelse": "fk:formidling/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k035",
+   "hendelse": "pbl-privat-plan/bestille-oppstartsmote",
+   "celle": "kommune:bestille"
+  },
+  {
+   "kort": "k036",
+   "hendelse": "fk:godkjenning-bestatt/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k037",
+   "hendelse": "fk:vassdrag-tiltak/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k038",
+   "hendelse": "bv-ettervern/gi-samtykke",
+   "celle": "kommune:gi_samtykke"
+  },
+  {
+   "kort": "k039",
+   "hendelse": "skole-heimeopplaering/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k040",
+   "hendelse": "fk:dokumentasjon/soke-unntak-fellesfag",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k041",
+   "hendelse": "sf:askespredning/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k042",
+   "hendelse": "bolig-bistand/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k043",
+   "hendelse": "sf:skogfond-fritak/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k044",
+   "hendelse": "vilt-fond/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k045",
+   "hendelse": "sf:ugyldig-ekteskap-godkjenning/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k046",
+   "hendelse": "vilt-ettersok/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k047",
+   "hendelse": "sf:rovvilt-ftt/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k048",
+   "hendelse": "sf:skogfond/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k049",
+   "hendelse": "skole-sfo/si-opp",
+   "celle": "kommune:si_opp"
+  },
+  {
+   "kort": "k050",
+   "hendelse": "sf:skadefelling/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k051",
+   "hendelse": "sf:melding-bransje/melde",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k052",
+   "hendelse": "sf:representant-ema/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k053",
+   "hendelse": "tl-pamelding/bestille",
+   "celle": "kommune:bestille"
+  },
+  {
+   "kort": "k054",
+   "hendelse": "fk:vgo-inntak/soke-fortrinn",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k055",
+   "hendelse": "tl-digitalisering/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k056",
+   "hendelse": "fk:laerekontrakt/endre",
+   "celle": "fylkeskommune:endre"
+  },
+  {
+   "kort": "k057",
+   "hendelse": "sf:trossamfunn/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k058",
+   "hendelse": "fk:skoleskyss/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k059",
+   "hendelse": "fk:kystsel/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k060",
+   "hendelse": "tl-integrering/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k061",
+   "hendelse": "fk:drosjesentral/kontrolleres",
+   "celle": "fylkeskommune:kontrolleres"
+  },
+  {
+   "kort": "k062",
+   "hendelse": "skole-ito/gi-samtykke",
+   "celle": "kommune:gi_samtykke"
+  },
+  {
+   "kort": "k063",
+   "hendelse": "fk:kml-automatisk-freda/melde-funn",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k064",
+   "hendelse": "lb-konsesjon/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k065",
+   "hendelse": "mhv-klage/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k066",
+   "hendelse": "ho-rehab/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k067",
+   "hendelse": "lb-nmsk/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k068",
+   "hendelse": "fk-t:naering/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k069",
+   "hendelse": "fk:laerlingtilskudd/soke-ekstratilskudd",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k070",
+   "hendelse": "skole-skyss/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k071",
+   "hendelse": "renovasjon/soke-fritak",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k072",
+   "hendelse": "fk:vgo-tilrettelegging/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k073",
+   "hendelse": "brann-feiing/melde-ut-av-bruk",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k074",
+   "hendelse": "sf:vergemal-mindrearig/soke-avgjerd-usemje",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k075",
+   "hendelse": "pbl-privat-plan/kreve-forelagt",
+   "celle": "kommune:annet"
+  },
+  {
+   "kort": "k076",
+   "hendelse": "sf:fritt-rettsrad/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k077",
+   "hendelse": "veg-graving/melde-ferdig",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k078",
+   "hendelse": "fk-t:fagskole-eigar/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k079",
+   "hendelse": "sf:tilskudd-natur/rapportere",
+   "celle": "statsforvalter:rapportere"
+  },
+  {
+   "kort": "k080",
+   "hendelse": "sf:kommunal-garanti/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k081",
+   "hendelse": "fk:vgo-teiknsprak-punktskrift/soke-inntak",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k082",
+   "hendelse": "bibliotek/registrere-laner",
+   "celle": "kommune:registrere"
+  },
+  {
+   "kort": "k083",
+   "hendelse": "vigsel/ettersende-provingsattest",
+   "celle": "kommune:ettersende_dokumentasjon"
+  },
+  {
+   "kort": "k084",
+   "hendelse": "sf:innlandsfisk-loyve/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k085",
+   "hendelse": "sf:vassdrag-tiltak/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k086",
+   "hendelse": "ho-ip/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k087",
+   "hendelse": "sf-t:tilskudd-kommune/rapportere",
+   "celle": "statsforvalter:rapportere"
+  },
+  {
+   "kort": "k088",
+   "hendelse": "skole-eksamen-tilrettelegging/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k089",
+   "hendelse": "tl-portaler/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k090",
+   "hendelse": "ho-hjelpemidler/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k091",
+   "hendelse": "sf:grensejustering/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k092",
+   "hendelse": "bhg-etablering/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k093",
+   "hendelse": "sf:anerkjenne-ekteskap/gi-samtykke",
+   "celle": "statsforvalter:gi_samtykke"
+  },
+  {
+   "kort": "k094",
+   "hendelse": "sf:skolemiljo-handheving/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k095",
+   "hendelse": "fk:tilretteleggingsmidler-landbruk/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k096",
+   "hendelse": "film-konsesjon/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k097",
+   "hendelse": "fk-t:fagskole-eigar/soke-tilrettelegging",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k098",
+   "hendelse": "sf:produksjonssvikt/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k099",
+   "hendelse": "va-tilknytning/soke-tilknytning",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k100",
+   "hendelse": "fk:vaksne-utan-rett/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k101",
+   "hendelse": "park-forflytningshemmede/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k102",
+   "hendelse": "sf:anerkjenne-ekteskap/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k103",
+   "hendelse": "skole-skolemiljo/melde-skolen",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k104",
+   "hendelse": "sf:utl-skilsmisse/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k105",
+   "hendelse": "sf:forliksrad/melde-forsikring",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k106",
+   "hendelse": "fk:drosjeloyve/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k107",
+   "hendelse": "brann-fyrverkeri-handel/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k108",
+   "hendelse": "fk:vgo-innforing/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k109",
+   "hendelse": "tl-spillemidler/soke-prioritering",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k110",
+   "hendelse": "sf:kantvegetasjon/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k111",
+   "hendelse": "ho-fastlege/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k112",
+   "hendelse": "sf:fritt-rettsrad/endre-utvida-bevilling",
+   "celle": "statsforvalter:endre"
+  },
+  {
+   "kort": "k113",
+   "hendelse": "fk:tilretteleggingsmidler-landbruk/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k114",
+   "hendelse": "sf:rovvilt-erstatning/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k115",
+   "hendelse": "bolig-startlan/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k116",
+   "hendelse": "sf:laksefiske/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k117",
+   "hendelse": "fk:vgo-tilrettelegging/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k118",
+   "hendelse": "tl-ungdomsmidler/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k119",
+   "hendelse": "pbl-dispensasjon/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k120",
+   "hendelse": "fk:fisk-utsetting/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k121",
+   "hendelse": "sf:teieplikt/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k122",
+   "hendelse": "fk:veg-avkjorsel/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k123",
+   "hendelse": "int-norsk/soke-permisjon",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k124",
+   "hendelse": "pbl-tillatelse/melde-nabovarsel",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k125",
+   "hendelse": "pbl-privat-plan/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k126",
+   "hendelse": "skole-heimeopplaering/kontrolleres",
+   "celle": "kommune:kontrolleres"
+  },
+  {
+   "kort": "k127",
+   "hendelse": "tl-legat/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k128",
+   "hendelse": "sf:produksjonssvikt/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k129",
+   "hendelse": "vigsel/bestille",
+   "celle": "kommune:bestille"
+  },
+  {
+   "kort": "k130",
+   "hendelse": "fk:praksiskandidat/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k131",
+   "hendelse": "sf:rovvilt-ftt/soke-akutt",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k132",
+   "hendelse": "bv-hjelpetiltak/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k133",
+   "hendelse": "sf:tilsyn-kommune/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k134",
+   "hendelse": "fk:akvakultur/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k135",
+   "hendelse": "fk:vgo-inntak/melde-sakkyndig-vurdering",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k136",
+   "hendelse": "eskatt-klage/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k137",
+   "hendelse": "veg-graving/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k138",
+   "hendelse": "renovasjon/melde-avvik",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k139",
+   "hendelse": "fk:laerekontrakt/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k140",
+   "hendelse": "skole-permisjon/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k141",
+   "hendelse": "fk:tt/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k142",
+   "hendelse": "sf:ekteskap-forlovarar/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k143",
+   "hendelse": "lb-rmp/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k144",
+   "hendelse": "sf:gravplass-styring/soke-godkjenning-vedtekter",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k145",
+   "hendelse": "fk:vgo-vurdering/klage-standpunkt",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k146",
+   "hendelse": "alk-salg/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k147",
+   "hendelse": "sf:ekteskap-tidlegare/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k148",
+   "hendelse": "bhg-plass/si-opp",
+   "celle": "kommune:si_opp"
+  },
+  {
+   "kort": "k149",
+   "hendelse": "brann-feiing/melde-ildsted",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k150",
+   "hendelse": "sf:anerkjenne-ekteskap/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k151",
+   "hendelse": "sf:helsekrav-petroleum/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k152",
+   "hendelse": "fk:kml-tilskudd-freda/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k153",
+   "hendelse": "skole-plass/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k154",
+   "hendelse": "fk:fisk-utsetting/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k155",
+   "hendelse": "fk:praksiskandidat/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k156",
+   "hendelse": "sf:forurensning-tillatelse/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k157",
+   "hendelse": "tl-portaler/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k158",
+   "hendelse": "fk-t:trafikksikkerhet/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k159",
+   "hendelse": "sf:siidaandel/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k160",
+   "hendelse": "sf:fremtidsfullmakt/varsle",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k161",
+   "hendelse": "sf:foreldreavtale-tvangskraft/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k162",
+   "hendelse": "fk:vgo-ppt/soke-tilvising",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k163",
+   "hendelse": "sf:skogfond/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k164",
+   "hendelse": "fk:veg-leidning/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k165",
+   "hendelse": "sf:fri-sakforsel/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k166",
+   "hendelse": "sf:digital-gravferdsmelding/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k167",
+   "hendelse": "sos-okonomisk/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k168",
+   "hendelse": "alk-skjenk/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k169",
+   "hendelse": "sf:askespredning/soke-etterlatne",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k170",
+   "hendelse": "tl-ungdomsmidler/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k171",
+   "hendelse": "bv-hjelpetiltak/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k172",
+   "hendelse": "fk-t:kultur/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k173",
+   "hendelse": "ho-barnekoordinator/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k174",
+   "hendelse": "fk-t:fagskole-eigar/soke-permisjon",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k175",
+   "hendelse": "lb-konsesjon/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k176",
+   "hendelse": "sf:vergemal-mindrearig/soke-samtykke-disposisjon",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k177",
+   "hendelse": "sf:vassdrag-tiltak/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k178",
+   "hendelse": "fk:innlandsfisk-uttak/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k179",
+   "hendelse": "skole-skolemiljo/melde-statsforvalteren",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k180",
+   "hendelse": "sf:vergemal-voksen/gi-samtykke",
+   "celle": "statsforvalter:gi_samtykke"
+  },
+  {
+   "kort": "k181",
+   "hendelse": "fk-t:fagskole-eigar/soke-opptak",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k182",
+   "hendelse": "sf:utenlandske-treslag/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k183",
+   "hendelse": "lb-konsesjon/melde-egenerklaering",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k184",
+   "hendelse": "bv-undersokelse/undersokelse",
+   "celle": "kommune:kontrolleres"
+  },
+  {
+   "kort": "k185",
+   "hendelse": "ho-omsorgsbolig/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k186",
+   "hendelse": "valg/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k187",
+   "hendelse": "sf:vergemal-mindrearig/soke-verje",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k188",
+   "hendelse": "skole-sprak/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k189",
+   "hendelse": "gjodsel/soke-dispensasjon",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k190",
+   "hendelse": "fk:vgo-ppt/gi-samtykke",
+   "celle": "fylkeskommune:gi_samtykke"
+  },
+  {
+   "kort": "k191",
+   "hendelse": "fk:karriere/bestille",
+   "celle": "fylkeskommune:bestille"
+  },
+  {
+   "kort": "k192",
+   "hendelse": "pbl-refusjon/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k193",
+   "hendelse": "fk-t:leige/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k194",
+   "hendelse": "bhg-tilsyn/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k195",
+   "hendelse": "fk:kystsel/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k196",
+   "hendelse": "tl-folkehelsemidler/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k197",
+   "hendelse": "skole-samisk/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k198",
+   "hendelse": "mhv-stoy/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k199",
+   "hendelse": "tl-helse-velferd/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k200",
+   "hendelse": "tl-kulturmidler/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k201",
+   "hendelse": "alk-enkelt/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k202",
+   "hendelse": "sf:trossamfunn/melde-endring",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k203",
+   "hendelse": "sf:siidaandel/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k204",
+   "hendelse": "fk:godkjenning-bestatt/soke-forhandsgodkjenning",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k205",
+   "hendelse": "mhv-frisor/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k206",
+   "hendelse": "fk:friluftsliv/soke-omdisponering",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k207",
+   "hendelse": "bhg-tilskudd-private/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k208",
+   "hendelse": "sf:skadefelling/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k209",
+   "hendelse": "sf:siidaandel/melde-overforing",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k210",
+   "hendelse": "fk:akvakultur/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k211",
+   "hendelse": "alk-skjenk/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k212",
+   "hendelse": "sf:ekteskap-slekt/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k213",
+   "hendelse": "sf:fri-sakforsel/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k214",
+   "hendelse": "bhg-redusert-betaling/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k215",
+   "hendelse": "skole-kulturskole/si-opp",
+   "celle": "kommune:si_opp"
+  },
+  {
+   "kort": "k216",
+   "hendelse": "int-intro/melde-fravaer",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k217",
+   "hendelse": "fk:veg-leidning/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k218",
+   "hendelse": "pbl-medvirkning/gi-innspill",
+   "celle": "kommune:annet"
+  },
+  {
+   "kort": "k219",
+   "hendelse": "fk:vgo-vurdering/soke-fritak",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k220",
+   "hendelse": "tl-helse-velferd/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k221",
+   "hendelse": "sf:separasjon/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k222",
+   "hendelse": "tl-miljo-fiske/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k223",
+   "hendelse": "fk:kml-tilskudd-freda/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k224",
+   "hendelse": "skole-kulturskole/soke-friplass",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k225",
+   "hendelse": "sf:trossamfunn/soke-tilskot",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k226",
+   "hendelse": "fk:realkompetanse/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k227",
+   "hendelse": "avl-oljeholdig/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k228",
+   "hendelse": "sf-t:tilskudd-kommune/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k229",
+   "hendelse": "matr-deling/soke-matrikulering",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k230",
+   "hendelse": "bhg-miljo/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k231",
+   "hendelse": "ho-barnekoordinator/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k232",
+   "hendelse": "fk:friluftsliv/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k233",
+   "hendelse": "skole-plass/registrere",
+   "celle": "kommune:registrere"
+  },
+  {
+   "kort": "k234",
+   "hendelse": "fk:drosjeloyve/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k235",
+   "hendelse": "sf:rovvilt-ftt/rapportere",
+   "celle": "statsforvalter:rapportere"
+  },
+  {
+   "kort": "k236",
+   "hendelse": "sf:skilsmisse/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k237",
+   "hendelse": "tl-familiens-hus/bestille",
+   "celle": "kommune:bestille"
+  },
+  {
+   "kort": "k238",
+   "hendelse": "fk-t:frivillig-folkehelse/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k239",
+   "hendelse": "sf:fri-sakforsel/endre-utvida-bevilling",
+   "celle": "statsforvalter:endre"
+  },
+  {
+   "kort": "k240",
+   "hendelse": "sf:trossamfunn/registrere",
+   "celle": "statsforvalter:registrere"
+  },
+  {
+   "kort": "k241",
+   "hendelse": "bhg-plass/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k242",
+   "hendelse": "brann-bekymring/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k243",
+   "hendelse": "brann-fyrverkeri-avfyring/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k244",
+   "hendelse": "fk:realkompetanse/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k245",
+   "hendelse": "vilt-fellingstillatelse/rapportere-fellingsresultat",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k246",
+   "hendelse": "tl-naeringsfond/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k247",
+   "hendelse": "fk:friluftsliv/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k248",
+   "hendelse": "va-tilknytning/si-opp",
+   "celle": "kommune:si_opp"
+  },
+  {
+   "kort": "k249",
+   "hendelse": "matr-klarlegging/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k250",
+   "hendelse": "mhv-kjoletarn/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k251",
+   "hendelse": "pbl-tillatelse/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k252",
+   "hendelse": "lb-vernskog/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k253",
+   "hendelse": "fk-t:ombod/melde",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k254",
+   "hendelse": "fk:kml-dispensasjon/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k255",
+   "hendelse": "ho-korttid/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k256",
+   "hendelse": "sf:tilsyn-forurensning/kontrolleres",
+   "celle": "statsforvalter:kontrolleres"
+  },
+  {
+   "kort": "k257",
+   "hendelse": "fk:vaksne-utan-rett/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k258",
+   "hendelse": "sf:tilsyn-forurensning/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k259",
+   "hendelse": "ho-tuberkulose/kontrolleres",
+   "celle": "kommune:kontrolleres"
+  },
+  {
+   "kort": "k260",
+   "hendelse": "tl-integrering/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k261",
+   "hendelse": "bhg-driftsgodkjenning/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k262",
+   "hendelse": "ho-tvang-utviklingshemming/klage-vedtak",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k263",
+   "hendelse": "va-tilknytning/melde-ferdig",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k264",
+   "hendelse": "ho-legevakt/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k265",
+   "hendelse": "fk:vgo-bortvising-skolebyte/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k266",
+   "hendelse": "alk-skjenk/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k267",
+   "hendelse": "fk:fagprove/soke-tilrettelegging",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k268",
+   "hendelse": "ho-avlastning/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k269",
+   "hendelse": "ho-vaksine/gi-samtykke",
+   "celle": "kommune:gi_samtykke"
+  },
+  {
+   "kort": "k270",
+   "hendelse": "sf:verneomrade/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k271",
+   "hendelse": "fk:veg-reklame/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k272",
+   "hendelse": "sf:siidaandel/avslutte",
+   "celle": "statsforvalter:avslutte"
+  },
+  {
+   "kort": "k273",
+   "hendelse": "innbyggerforslag/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k274",
+   "hendelse": "va-tilknytning/registrere-vannmaler",
+   "celle": "kommune:registrere"
+  },
+  {
+   "kort": "k275",
+   "hendelse": "ho-korttid/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k276",
+   "hendelse": "fk:skoleskyss/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k277",
+   "hendelse": "lb-smil/soke-utbetaling",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k278",
+   "hendelse": "brann-arrangement/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k279",
+   "hendelse": "fk:ruteloyve/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k280",
+   "hendelse": "int-norsk/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k281",
+   "hendelse": "oljetank/melde-tank",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k282",
+   "hendelse": "sf:eksamen-utland/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k283",
+   "hendelse": "bhg-spesped/gi-samtykke",
+   "celle": "kommune:gi_samtykke"
+  },
+  {
+   "kort": "k284",
+   "hendelse": "tl-barn-unge/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k285",
+   "hendelse": "pbl-tillatelse/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k286",
+   "hendelse": "fk-t:fagskole-eigar/soke-fritak",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k287",
+   "hendelse": "lb-drenering/ettersende-dokumentasjon",
+   "celle": "kommune:ettersende_dokumentasjon"
+  },
+  {
+   "kort": "k288",
+   "hendelse": "bhg-tegnsprak/gi-samtykke",
+   "celle": "kommune:gi_samtykke"
+  },
+  {
+   "kort": "k289",
+   "hendelse": "sf:produksjonssvikt/melde-skade",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k290",
+   "hendelse": "sf:skolemiljo-handheving/melde",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k291",
+   "hendelse": "sf:privat-gravsted/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k292",
+   "hendelse": "sf:helsekrav-petroleum/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k293",
+   "hendelse": "bhg-plass/melde-helse",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k294",
+   "hendelse": "matr-retting/registrere-boligspesifikasjon",
+   "celle": "kommune:registrere"
+  },
+  {
+   "kort": "k295",
+   "hendelse": "sf:avfallsanlegg/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k296",
+   "hendelse": "fk:veg-byggegrense/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k297",
+   "hendelse": "fk:vgo-inntak/soke-inntak",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k298",
+   "hendelse": "bhg-tilsyn/kontrolleres",
+   "celle": "kommune:kontrolleres"
+  },
+  {
+   "kort": "k299",
+   "hendelse": "fk:kml-automatisk-freda/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k300",
+   "hendelse": "tl-fiske/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k301",
+   "hendelse": "fk:friluftsliv/soke-tilskot",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k302",
+   "hendelse": "sos-kvp/melde-fravaer",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k303",
+   "hendelse": "sf:kantvegetasjon/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k304",
+   "hendelse": "skole-ppt/gi-samtykke",
+   "celle": "kommune:gi_samtykke"
+  },
+  {
+   "kort": "k305",
+   "hendelse": "sf:separasjon/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k306",
+   "hendelse": "skole-sfo/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k307",
+   "hendelse": "fk:vgo-vurdering/soke-tilrettelegging",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k308",
+   "hendelse": "fk:fagskole/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k309",
+   "hendelse": "sf:gravplass-styring/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k310",
+   "hendelse": "fk:vgo-innforing/gi-samtykke",
+   "celle": "fylkeskommune:gi_samtykke"
+  },
+  {
+   "kort": "k311",
+   "hendelse": "sf:fremtidsfullmakt/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k312",
+   "hendelse": "sf:fritt-rettsrad/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k313",
+   "hendelse": "ho-helsehjelp-uten-samtykke/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k314",
+   "hendelse": "fk-t:idrett/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k315",
+   "hendelse": "fk:veg-avkjorsel/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k316",
+   "hendelse": "fk:akvakultur-lokalitet/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k317",
+   "hendelse": "sf:reindriftsmelding/rapportere",
+   "celle": "statsforvalter:rapportere"
+  },
+  {
+   "kort": "k318",
+   "hendelse": "fk:vgo-skolemiljo/melde-statsforvalteren",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k319",
+   "hendelse": "bhg-driftsgodkjenning/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k320",
+   "hendelse": "tl-utdanningsstipend/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k321",
+   "hendelse": "tl-kulturpris/foresla-kandidat",
+   "celle": "kommune:annet"
+  },
+  {
+   "kort": "k322",
+   "hendelse": "fk:ot/melde-avbrudd",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k323",
+   "hendelse": "sf:rovvilt-ftt/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k324",
+   "hendelse": "sf:vergemal-voksen/soke-godtgjering",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k325",
+   "hendelse": "alk-skjenk/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k326",
+   "hendelse": "sf:utsetting-fisk/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k327",
+   "hendelse": "fk:kml-undersoking/melde-plan",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k328",
+   "hendelse": "fk:ruteloyve/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k329",
+   "hendelse": "skole-leksehjelp/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k330",
+   "hendelse": "sf:grensejustering/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k331",
+   "hendelse": "fk:laerebedrift/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k332",
+   "hendelse": "forurenset-grunn/melde-sluttrapport",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k333",
+   "hendelse": "havn-tiltak/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k334",
+   "hendelse": "fk:fagprove/melde-oppmelding",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k335",
+   "hendelse": "sf:forliksrad/soke-stadfortredar",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k336",
+   "hendelse": "fk:vgo-inntak/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k337",
+   "hendelse": "ho-koordinator/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k338",
+   "hendelse": "pbl-tillatelse/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k339",
+   "hendelse": "film-konsesjon/kontrolleres",
+   "celle": "kommune:kontrolleres"
+  },
+  {
+   "kort": "k340",
+   "hendelse": "veg-graving/soke-arbeidsvarsling",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k341",
+   "hendelse": "fk:skoleskyss/soke-godtgjersle",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k342",
+   "hendelse": "tl-naeringsfond/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k343",
+   "hendelse": "sf:fritak-framandsprak/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k344",
+   "hendelse": "brann-bal/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k345",
+   "hendelse": "sf:innlandsfisk-loyve/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k346",
+   "hendelse": "avl-utslipp/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k347",
+   "hendelse": "sf:ekteskap-tidlegare/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k348",
+   "hendelse": "sf:vergemal-voksen/soke-samtykke-disposisjon",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k349",
+   "hendelse": "fk:drosjesentral/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k350",
+   "hendelse": "park-gebyrklage/kreve-tingretten",
+   "celle": "kommune:annet"
+  },
+  {
+   "kort": "k351",
+   "hendelse": "skole-ppt/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k352",
+   "hendelse": "lb-vernskog/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k353",
+   "hendelse": "tl-tt-kort/ettersende-dokumentasjon",
+   "celle": "kommune:ettersende_dokumentasjon"
+  },
+  {
+   "kort": "k354",
+   "hendelse": "sf:ekteskap-forlovarar/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k355",
+   "hendelse": "mhv-kjoletarn/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k356",
+   "hendelse": "fk:tannhelse-prioritert/melde-innmelding",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k357",
+   "hendelse": "valg/bestille-tidligstemming",
+   "celle": "kommune:bestille"
+  },
+  {
+   "kort": "k358",
+   "hendelse": "park-gebyrklage/klage-nemnda",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k359",
+   "hendelse": "int-intro/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k360",
+   "hendelse": "fk:dokumentasjon/bestille",
+   "celle": "fylkeskommune:bestille"
+  },
+  {
+   "kort": "k361",
+   "hendelse": "tl-utleie-bosetting/registrere",
+   "celle": "kommune:registrere"
+  },
+  {
+   "kort": "k362",
+   "hendelse": "sf:forerkort-helse/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k363",
+   "hendelse": "fk-t:idrett/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k364",
+   "hendelse": "fk-t:kompetanse/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k365",
+   "hendelse": "bhg-disp-utdanning/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k366",
+   "hendelse": "alk-ambulerende/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k367",
+   "hendelse": "skole-fritak-livssyn/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k368",
+   "hendelse": "fk:tilretteleggingsmidler-landbruk/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k369",
+   "hendelse": "fk:vaksne-vgo/soke-permisjon",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k370",
+   "hendelse": "brann-arrangement/melde-arrangement",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k371",
+   "hendelse": "ho-omsorgsstonad/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k372",
+   "hendelse": "fk-t:trafikksikkerhet/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k373",
+   "hendelse": "brann-fyrverkeri-avfyring/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k374",
+   "hendelse": "sf:verneomrade/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k375",
+   "hendelse": "matr-grensejustering/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k376",
+   "hendelse": "fk:godkjenning-bestatt/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k377",
+   "hendelse": "fk:kml-tilskudd-freda/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k378",
+   "hendelse": "sf:tilskudd-natur/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k379",
+   "hendelse": "tl-ledsagerbevis/ettersende-dokumentasjon",
+   "celle": "kommune:ettersende_dokumentasjon"
+  },
+  {
+   "kort": "k380",
+   "hendelse": "veg-avkjorsel/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k381",
+   "hendelse": "fk-t:frivillig-folkehelse/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k382",
+   "hendelse": "sf:vergemal-mindrearig/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k383",
+   "hendelse": "fk:vgo-teiknsprak-punktskrift/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k384",
+   "hendelse": "fk:kml-dispensasjon/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k385",
+   "hendelse": "sf:rovvilt-erstatning/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k386",
+   "hendelse": "pbl-forhandskonferanse/bestille",
+   "celle": "kommune:bestille"
+  },
+  {
+   "kort": "k387",
+   "hendelse": "lb-landbruksveg/melde-ferdig",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k388",
+   "hendelse": "sf:vergemal-voksen/trekke-samtykke",
+   "celle": "statsforvalter:trekke_samtykke"
+  },
+  {
+   "kort": "k389",
+   "hendelse": "sf:tilskudd-natur/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k390",
+   "hendelse": "bhg-tegnsprak/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k391",
+   "hendelse": "sf:tilsyn-kommune/kontrolleres",
+   "celle": "statsforvalter:kontrolleres"
+  },
+  {
+   "kort": "k392",
+   "hendelse": "sf:tilsynssak-helse/be-om-innsyn",
+   "celle": "statsforvalter:be_om_innsyn"
+  },
+  {
+   "kort": "k393",
+   "hendelse": "alk-salg/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k394",
+   "hendelse": "tl-frivillighet/registrere-frivillig",
+   "celle": "kommune:registrere"
+  },
+  {
+   "kort": "k395",
+   "hendelse": "avfall-farlig/levere",
+   "celle": "kommune:annet"
+  },
+  {
+   "kort": "k396",
+   "hendelse": "sf:fritak-framandsprak/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k397",
+   "hendelse": "sf:tilsyn-institusjon/kontrolleres",
+   "celle": "statsforvalter:kontrolleres"
+  },
+  {
+   "kort": "k398",
+   "hendelse": "avl-utslipp/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k399",
+   "hendelse": "fk:vaksne-vgo/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k400",
+   "hendelse": "sf:forurensning-tillatelse/rapportere",
+   "celle": "statsforvalter:rapportere"
+  },
+  {
+   "kort": "k401",
+   "hendelse": "fk:opplaering-institusjon/melde",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k402",
+   "hendelse": "skole-assistanse/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k403",
+   "hendelse": "fk:privatist/soke-oppmelding",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k404",
+   "hendelse": "lb-produksjonstilskudd/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k405",
+   "hendelse": "sf:avfallsanlegg/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k406",
+   "hendelse": "tl-arrangement/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k407",
+   "hendelse": "fk:vgo-sprak/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k408",
+   "hendelse": "sf:utsetting-fisk/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k409",
+   "hendelse": "sf:trossamfunn/rapportere",
+   "celle": "statsforvalter:rapportere"
+  },
+  {
+   "kort": "k410",
+   "hendelse": "valg/endre-manntall",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k411",
+   "hendelse": "sf:laksefiske/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k412",
+   "hendelse": "brann-arrangement/melde-overnatting",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k413",
+   "hendelse": "fk:veg-bruk/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k414",
+   "hendelse": "sf:fremtidsfullmakt/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k415",
+   "hendelse": "fk:tt/ettersende-legeerklaering",
+   "celle": "fylkeskommune:ettersende_dokumentasjon"
+  },
+  {
+   "kort": "k416",
+   "hendelse": "tl-fritidskasse/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k417",
+   "hendelse": "sos-sarlige/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k418",
+   "hendelse": "sf:forliksrad/melde-val",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k419",
+   "hendelse": "sf:ugyldig-ekteskap-godkjenning/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k420",
+   "hendelse": "fk:laerebedrift/kontrolleres",
+   "celle": "fylkeskommune:kontrolleres"
+  },
+  {
+   "kort": "k421",
+   "hendelse": "fk-t:kompetanse/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k422",
+   "hendelse": "alk-enkelt/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k423",
+   "hendelse": "skole-leksehjelp/si-opp",
+   "celle": "kommune:si_opp"
+  },
+  {
+   "kort": "k424",
+   "hendelse": "fk-t:kultur/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k425",
+   "hendelse": "fk:fagprove/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k426",
+   "hendelse": "fk:veg-bruk/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k427",
+   "hendelse": "fk:akvakultur-lokalitet/melde",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k428",
+   "hendelse": "fk:vaksne-vgo/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k429",
+   "hendelse": "sf:skilsmisse/mekling",
+   "celle": "statsforvalter:annet"
+  },
+  {
+   "kort": "k430",
+   "hendelse": "bv-fosterhjem/kontrolleres",
+   "celle": "kommune:kontrolleres"
+  },
+  {
+   "kort": "k431",
+   "hendelse": "sf:forerkort-helse/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k432",
+   "hendelse": "sf:tvang-hol9/soke-overproving",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k433",
+   "hendelse": "pbl-tillatelse/soke-ferdigattest",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k434",
+   "hendelse": "fk:innlandsfisk-uttak/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k435",
+   "hendelse": "mhv-badeanlegg/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k436",
+   "hendelse": "alk-salg/rapportere",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k437",
+   "hendelse": "oljetank/melde-sanering",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k438",
+   "hendelse": "ho-hjemmesykepleie/be-om-innsyn",
+   "celle": "kommune:be_om_innsyn"
+  },
+  {
+   "kort": "k439",
+   "hendelse": "bhg-plass/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k440",
+   "hendelse": "sf:ekteskap-verjemal/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k441",
+   "hendelse": "sf:partistotte/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k442",
+   "hendelse": "fk:vassdrag-tiltak/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k443",
+   "hendelse": "sf:utl-skilsmisse/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k444",
+   "hendelse": "fk:tt/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k445",
+   "hendelse": "fk:kystsel/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k446",
+   "hendelse": "vilt-vald/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k447",
+   "hendelse": "sf:tvang-hol9/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k448",
+   "hendelse": "matr-adresse/uttale",
+   "celle": "kommune:annet"
+  },
+  {
+   "kort": "k449",
+   "hendelse": "sf:tilsyn-institusjon/melde-protokoll",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k450",
+   "hendelse": "sf:tilsyn-forurensning/melde-tips",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k451",
+   "hendelse": "mhv-stoy/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k452",
+   "hendelse": "fk:vgo-samisk/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k453",
+   "hendelse": "matr-eiendomsinfo/be-om-innsyn",
+   "celle": "kommune:be_om_innsyn"
+  },
+  {
+   "kort": "k454",
+   "hendelse": "bolig-bistand/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k455",
+   "hendelse": "veg-graving/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k456",
+   "hendelse": "sf:separasjon/mekling",
+   "celle": "statsforvalter:annet"
+  },
+  {
+   "kort": "k457",
+   "hendelse": "sf:vergemal-voksen/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k458",
+   "hendelse": "skole-punktskrift/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k459",
+   "hendelse": "lb-rmp/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k460",
+   "hendelse": "bv-undersokelse/melde-bekymring",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k461",
+   "hendelse": "sf:askespredning/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k462",
+   "hendelse": "mhv-kjoletarn/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k463",
+   "hendelse": "tl-frivillighet/registrere-forening",
+   "celle": "kommune:registrere"
+  },
+  {
+   "kort": "k464",
+   "hendelse": "lb-driveplikt/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k465",
+   "hendelse": "matr-retting/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k466",
+   "hendelse": "skole-eksamen-tilrettelegging/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k467",
+   "hendelse": "avl-slam/bestille",
+   "celle": "kommune:bestille"
+  },
+  {
+   "kort": "k468",
+   "hendelse": "fk:vgo-ito/gi-samtykke",
+   "celle": "fylkeskommune:gi_samtykke"
+  },
+  {
+   "kort": "k469",
+   "hendelse": "sf:skogfond-fritak/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k470",
+   "hendelse": "fk:vgo-inntak/soke-meir-opplaering",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k471",
+   "hendelse": "fk:kystsel/melde-felling",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k472",
+   "hendelse": "fk:laerebedrift/soke-samarbeidsorgan",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k473",
+   "hendelse": "fk:tannhelse-prioritert/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k474",
+   "hendelse": "sf:lovlighetskontroll/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k475",
+   "hendelse": "mhv-frisor/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k476",
+   "hendelse": "sf:eksamen-utland/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k477",
+   "hendelse": "skole-voksne/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k478",
+   "hendelse": "vilt-fond/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k479",
+   "hendelse": "pbl-ulovlighet/melde",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k480",
+   "hendelse": "fk:veg-reklame/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k481",
+   "hendelse": "sf:privat-gravsted/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k482",
+   "hendelse": "serv-bevilling/melde-endring",
+   "celle": "kommune:melde"
+  },
+  {
+   "kort": "k483",
+   "hendelse": "matr-eiendomsinfo/bestille-utlevering",
+   "celle": "kommune:bestille"
+  },
+  {
+   "kort": "k484",
+   "hendelse": "sf:utenlandske-treslag/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k485",
+   "hendelse": "sf:tilsyn-institusjon/melde-politikontakt",
+   "celle": "statsforvalter:melde"
+  },
+  {
+   "kort": "k486",
+   "hendelse": "vilt-vald/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k487",
+   "hendelse": "sf:forurensning-tillatelse/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k488",
+   "hendelse": "bhg-disp-grunnbemanning/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k489",
+   "hendelse": "skole-skyss/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k490",
+   "hendelse": "lb-nydyrking/klage",
+   "celle": "kommune:klage"
+  },
+  {
+   "kort": "k491",
+   "hendelse": "skole-plass/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k492",
+   "hendelse": "bv-fosterhjem/rapportere-tilsyn",
+   "celle": "kommune:rapportere"
+  },
+  {
+   "kort": "k493",
+   "hendelse": "avl-slam/soke-fritak",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k494",
+   "hendelse": "sf:foreldreavtale-tvangskraft/soke",
+   "celle": "statsforvalter:soke"
+  },
+  {
+   "kort": "k495",
+   "hendelse": "fk:laerebedrift/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k496",
+   "hendelse": "sf:skilsmisse/klage",
+   "celle": "statsforvalter:klage"
+  },
+  {
+   "kort": "k497",
+   "hendelse": "fk:laerlingtilskudd/rapportere",
+   "celle": "fylkeskommune:rapportere"
+  },
+  {
+   "kort": "k498",
+   "hendelse": "fk:veg-byggegrense/klage",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k499",
+   "hendelse": "tl-leie-lokaler/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k500",
+   "hendelse": "fk:vgo-bustad/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k501",
+   "hendelse": "bolig-bistand/si-opp",
+   "celle": "kommune:si_opp"
+  },
+  {
+   "kort": "k502",
+   "hendelse": "sf:lovlighetskontroll/kontrolleres",
+   "celle": "statsforvalter:kontrolleres"
+  },
+  {
+   "kort": "k503",
+   "hendelse": "tl-andre-tilskudd/soke-utbetaling",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k504",
+   "hendelse": "skole-sprak/gi-samtykke",
+   "celle": "kommune:gi_samtykke"
+  },
+  {
+   "kort": "k505",
+   "hendelse": "fk:vgo-vurdering/klage-eksamen",
+   "celle": "fylkeskommune:klage"
+  },
+  {
+   "kort": "k506",
+   "hendelse": "fk:vgo-skolemiljo/melde-skolen",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k507",
+   "hendelse": "renovasjon/endre",
+   "celle": "kommune:endre"
+  },
+  {
+   "kort": "k508",
+   "hendelse": "fk-t:naering/soke",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k509",
+   "hendelse": "fk:laerekontrakt/soke-godkjenning",
+   "celle": "fylkeskommune:soke"
+  },
+  {
+   "kort": "k510",
+   "hendelse": "sf:avfallsanlegg/rapportere",
+   "celle": "statsforvalter:rapportere"
+  },
+  {
+   "kort": "k511",
+   "hendelse": "skole-sprak/soke",
+   "celle": "kommune:soke"
+  },
+  {
+   "kort": "k512",
+   "hendelse": "fk:vgo-skolemiljo/melde-fysisk-miljo",
+   "celle": "fylkeskommune:melde"
+  },
+  {
+   "kort": "k513",
+   "hendelse": "sf:representant-ema/soke-godtgjering",
+   "celle": "statsforvalter:soke"
+  }
+ ]
+}

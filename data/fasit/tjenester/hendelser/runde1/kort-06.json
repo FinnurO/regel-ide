@@ -1,0 +1,3274 @@
+{
+ "batch": 6,
+ "kort": [
+  {
+   "kort": "k331",
+   "tjeneste": {
+    "tittel": "Godkjenning av lærebedrift og samarbeidsorgan (opplæringskontor)",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at lærlingar, praksisbrevkandidatar og lærekandidatar får opplæring i bedrift i samsvar med læreplanen i lærefaget.",
+    "resultat": "Vedtak om godkjenning som lærebedrift (også for nytt lærefag) eller som samarbeidsorgan, eller om tap av godkjenning.",
+    "malgruppe": [
+     "lærebedrifter",
+     "samarbeidsorgan for lærebedrifter (opplæringskontor)"
+    ],
+    "hjemmel_tekst": "oppll. § 7-5, § 7-6, § 7-9, § 7-12; opplæringsforskrifta § 6-13, §§ 6-17 til 6-19",
+    "skjema_koblet": {
+     "antall": 23
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om godkjenning som lærebedrift",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Bedriften søker fylkeskommunen der den ligger om godkjenning som lærebedrift i et lærefag; yrkesopplæringsnemnda vurderer søknaden faglig før fylkeskommunen avgjør.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringslova § 7-5, opplæringsforskrifta § 6-13 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§7-5/ledd-1",
+      "tekst": "Fylkeskommunen skal godkjenne lærebedrifter som oppfyller krava i § 7-6."
+     },
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§6-13/ledd-2",
+      "tekst": "Fylkeskommunen der bedrifta ligg og har adresse, avgjer om bedrifta kan godkjennast. Dersom lærebedrifta har avdelingar i fleire fylkeskommunar, er det fylkeskommunen der den aktuelle avdelinga av bedrifta ligg og har adresse, som avgjer om avdelinga kan godkjennast."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k332",
+   "tjeneste": {
+    "tittel": "Tiltaksplan for forurenset grunn",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Hindre spredning av forurensning ved graving.",
+    "resultat": "Godkjent tiltaksplan.",
+    "malgruppe": [
+     "Tiltakshavere"
+    ],
+    "hjemmel_tekst": "forurensningsforskriften § 2-6 og § 2-8; forskrift om kommunens myndighet etter forurensningsloven § 1",
+    "skjema_koblet": {
+     "antall": 3
+    }
+   },
+   "hendelse": {
+    "tittel": "Sende sluttrapport",
+    "type": "melde",
+    "utfort_av": "soker",
+    "beskrivelse": "Straks tiltakene er gjennomført, rapporterer tiltakshaveren til kommunen om at de er utført etter planen.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forurensningsforskriften § 2-9 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2004-06-01-931",
+      "eid": "§2-9/ledd-2",
+      "tekst": "Umiddelbart etter at tiltakene (med unntak for overvåking) er gjennomført, skal tiltakshaver rapportere til kommunen om gjennomføring av tiltakene i henhold til planen."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k333",
+   "tjeneste": {
+    "tittel": "Tillatelse til tiltak i sjø",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre ferdsel og forsvarlig bruk av farvannet.",
+    "resultat": "Tillatelse.",
+    "malgruppe": [
+     "Tiltakshavere"
+    ],
+    "hjemmel_tekst": "havne- og farvannsloven § 14",
+    "skjema_koblet": {
+     "antall": 10
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om tiltak i sjø",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Søkeren eller andre med klageinteresse kan klage på kommunens vedtak. Departementet er klageinstans, med mindre forskrift legger klagen til et annet organ.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "havne- og farvannsloven § 4 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2019-06-21-70",
+      "eid": "§4/ledd-2",
+      "tekst": "Departementet er klageinstans for enkeltvedtak som er truffet av kommunen eller etter myndighet delegert fra kommunen. Departementet kan i forskrift fastsette annen klageinstans."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k334",
+   "tjeneste": {
+    "tittel": "Fag-, sveine-, praksisbrev- og kompetanseprøve",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Dokumentere at kandidaten har nådd kompetansemåla i lærefaget, som grunnlag for fag- eller sveinebrev, praksisbrev eller kompetansebevis.",
+    "resultat": "Avlagd og vurdert prøve (bestått eller ikkje bestått), med fag- eller sveinebrev, praksisbrev eller kompetansebevis; vedtak om tilrettelegging, ny eller utsett prøve.",
+    "malgruppe": [
+     "lærlingar, lærekandidatar, praksisbrevkandidatar, elevar og praksiskandidatar som skal ta fag-, sveine-, praksisbrev- eller kompetanseprøve"
+    ],
+    "hjemmel_tekst": "oppll. § 5-4 (forskrift om vurdering og dokumentasjon); opplæringsforskrifta § 9-55 (fylkeskommunen har ansvaret for gjennomføringa), § 9-56, § 9-62 (tilrettelegging), § 9-63, § 9-64, § 9-66 og § 9-67; klage § 10-9 og § 10-10 er handlingar under masteren",
+    "skjema_koblet": {
+     "antall": 11
+    }
+   },
+   "hendelse": {
+    "tittel": "Melde kandidaten opp til fag-, svenne-, praksisbrev- eller kompetanseprøve",
+    "type": "melde",
+    "utfort_av": "tredjepart",
+    "beskrivelse": "Lærebedriften melder opp den som har læretid i bedrift (skolen melder opp elever) til fylkeskommunen senest to måneder før kontraktstiden er ute.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringsforskrifta § 9-56 første og andre ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§9-56/ledd-1",
+      "tekst": "Lærebedrifta skal melde opp ein som har læretid i bedrift til fag- eller sveineprøva, praksisbrevprøva eller kompetanseprøva. Skolen skal melde opp elevar til fag- eller sveineprøva."
+     },
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§9-56/ledd-2",
+      "tekst": "Oppmeldinga av dei som har læretid i bedrift skal sendast til den fylkeskommunen der kontrakten om opplæring er godkjend, seinast innan to månader før kontraktstida er ute. Oppmeldinga av elevar skal sendast til fylkeskommunen der skolen ligg."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k335",
+   "tjeneste": {
+    "tittel": "Forliksråd: lovlegkontroll av val og oppnemning av medlemmer, stadfortredarar og forsikring",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at forliksråda er lovleg valde og samansette og kan vere vedtaksføre.",
+    "resultat": "Oppnemning av dei valde forliksrådsmedlemmene eller pålegg om nytt val; oppnemning av stadfortredarar; registrert forsikring.",
+    "malgruppe": [
+     "kommuner"
+    ],
+    "hjemmel_tekst": "domstolloven § 58 (valet blir innberetta til statsforvaltaren, som oppnemner dei valde eller pålegg nytt val, og fører tilsyn), § 59 tredje ledd (stadfortredarar) og § 60 (forsikring); § 57 (kommunestyret vel) er bakgrunn",
+    "skjema_koblet": {
+     "antall": 13
+    }
+   },
+   "hendelse": {
+    "tittel": "Be om oppnemning av stadfortredar",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Når forfall gjer at forliksrådet ikkje kan halde vedtaksført møte, kan statsforvaltaren oppnemne stadfortredarar for ei sak eller i inntil tre månader.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "domstolloven § 59 tredje ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1915-08-13-5",
+      "eid": "§59/ledd-3",
+      "tekst": "Har noen forfall så forliksrådet ikke kan holde beslutningsdyktig møte, kan statsforvalteren oppnevne stedfortredere for den enkelte sak eller for inntil tre måneder. Er det ikke tid til å innhente statsforvalterens bestemmelse, kan to forrettende forliksrådsmedlemmer midlertidig tilkalle en stedfortreder når partene samtykker."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k336",
+   "tjeneste": {
+    "tittel": "Vidaregåande opplæring: rett og inntak",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at ungdom som har fullført grunnskolen, får vidaregåande opplæring som fører fram til studie- eller yrkeskompetanse, og at skoleplassane blir fordelte etter faste reglar.",
+    "resultat": "Vedtak om inntak til utdanningsprogram, programområde og skole (inkl. individuell behandling, fortrinnsrett, gjesteelev, restplass, omval og meir opplæring).",
+    "malgruppe": [
+     "søkjarar med rett til vidaregåande opplæring (oppll. § 5-1)"
+    ],
+    "hjemmel_tekst": "oppll. § 5-1, § 5-5, § 28-2 første ledd; opplæringsforskrifta §§ 4-1 til 4-28",
+    "skjema_koblet": {
+     "antall": 41
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om inntak",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Søkeren kan klage på vedtak om utdanningsprogram, programområde og skole. Klagen går til fylkestinget eller en klagenemnd fylkeskommunen har oppnevnt.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringslova § 29-1 andre ledd, jf. forvaltningsloven § 28 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§29-1/ledd-2",
+      "tekst": "For enkeltvedtak som ikkje gjeld opplæring eller skoleskyss, reisefølge og tilsyn i forbindelse med skyss, gjeld likevel reglane om klageinstans i forvaltningsloven § 28. I den vidaregåande opplæringa gjeld reglane om klageinstans i forvaltningsloven § 28 også for vedtak om inntak av gjesteelevar og vedtak om kva for utdanningsprogram, programområde og skole ein søkjar skal takast inn på."
+     },
+     {
+      "kilde": "lov-1967-02-10",
+      "eid": "§28/ledd-2",
+      "tekst": "For enkeltvedtak som er truffet av forvaltningsorgan opprettet i medhold av lov om kommuner og fylkeskommuner, er klageinstansen kommunestyret eller fylkestinget, eller etter disses bestemmelse, formannskapet eller fylkesutvalget eller en eller flere særskilte klagenemnder oppnevnt av kommunestyret eller fylkestinget. For enkeltvedtak som er truffet av egne rettssubjekter som har fått overført myndighet fra kommunen eller fylkeskommunen, er klageinstansen én eller flere særskilte klagenemnder som er oppnevnt av det øverste organet i rettssubjektet. Departementet er likevel klageinstans når vedtak er truffet av kommunestyret eller fylkestinget eller av det øverste organet i et eget rettssubjekt som har fått overført myndighet fra kommunen eller fylkeskommunen. Vedkommende statlige organ er klageinstans når vedtak er truffet i henhold til myndighet delegert fra et statlig forvaltningsorgan."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k337",
+   "tjeneste": {
+    "tittel": "Koordinator",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Gi én fast kontaktperson ved behov for langvarige tjenester.",
+    "resultat": "Oppnevnt koordinator.",
+    "malgruppe": [
+     "Personer med behov for langvarige, koordinerte tjenester"
+    ],
+    "hjemmel_tekst": "hol § 7-2",
+    "skjema_koblet": {
+     "antall": 33
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om koordinator",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Pasienten eller brukeren ber kommunen om å få oppnevnt koordinator. Kommunen, ofte koordinerende enhet, avgjør og oppnevner.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "pasient- og brukerrettighetsloven § 2-5 b; helse- og omsorgstjenesteloven § 7-2 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1999-07-02-63",
+      "eid": "§2-5b/ledd-1",
+      "tekst": "Pasient og bruker som har behov for komplekse eller langvarige og koordinerte tjenester, har rett til koordinator i samsvar med bestemmelsene i helse- og omsorgstjenesteloven § 7-2 og spesialisthelsetjenesteloven § 2-5 a."
+     },
+     {
+      "kilde": "lov-2011-06-24-30",
+      "eid": "§7-2/ledd-1",
+      "tekst": "For pasienter og brukere med behov for langvarige og koordinerte tjenester etter loven her, skal kommunen tilby koordinator. Koordinatoren skal sørge for nødvendig oppfølging av den enkelte pasient eller bruker, samt sikre samordning av tjenestetilbudet og fremdrift i arbeidet med individuell plan."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k338",
+   "tjeneste": {
+    "tittel": "Tillatelse til tiltak (byggesøknad)",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at byggetiltak følger plan og regelverk.",
+    "resultat": "Ett-trinns- eller rammetillatelse.",
+    "malgruppe": [
+     "Tiltakshavere"
+    ],
+    "hjemmel_tekst": "pbl § 20-1, § 20-2, § 20-3, § 21-2, § 21-4, § 21-7; byggesaksforskriften",
+    "skjema_koblet": {
+     "antall": 314,
+     "titler": [
+      {
+       "tittel": "Ferdigattest - Søknad om ferdigattest",
+       "antall": 18
+      },
+      {
+       "tittel": "Gjennomføringsplan",
+       "antall": 15
+      },
+      {
+       "tittel": "Midlertidig brukstillatelse - søknad",
+       "antall": 15
+      },
+      {
+       "tittel": "Tiltak - søknad om tillatelse til tiltak",
+       "antall": 13
+      },
+      {
+       "tittel": "Igangsettingstillatelse - søknad",
+       "antall": 13
+      },
+      {
+       "tittel": "Ansvarsrett - erklæring",
+       "antall": 11
+      },
+      {
+       "tittel": "Tillatelse - søknad om endring av gitt tillatelse",
+       "antall": 10
+      },
+      {
+       "tittel": "Personlig ansvarsrett som selvbygger av egen bolig eller fritidsbolig - søknad",
+       "antall": 9
+      },
+      {
+       "tittel": "Tiltak - Opplysninger om tiltakets ytre rammer og bygningsspesifikasjon",
+       "antall": 8
+      },
+      {
+       "tittel": "Nabovarsel",
+       "antall": 7
+      },
+      {
+       "tittel": "Ansvarsrett - melding om endring",
+       "antall": 6
+      },
+      {
+       "tittel": "Melding om oppstart / ferdigstillelse av tiltak (KF-417)",
+       "antall": 5
+      },
+      {
+       "tittel": "Anmodning om ferdigattest eller midlertidig brukstillatelse (KF-416)",
+       "antall": 5
+      },
+      {
+       "tittel": "Kvittering for nabovarsel",
+       "antall": 4
+      },
+      {
+       "tittel": "Byggesaksblankettar",
+       "antall": 3
+      },
+      {
+       "tittel": "Avstandserklæring",
+       "antall": 3
+      },
+      {
+       "tittel": "Søknad om ferdigattest",
+       "antall": 3
+      },
+      {
+       "tittel": "Byggesøknad",
+       "antall": 3
+      },
+      {
+       "tittel": "Ferdigattest (søknad)",
+       "antall": 3
+      },
+      {
+       "tittel": "Byggesaksblanketter",
+       "antall": 3
+      },
+      {
+       "tittel": "Naboerklæring",
+       "antall": 3
+      },
+      {
+       "tittel": "Tillatelse til tiltak - søknad om (KF-418)",
+       "antall": 3
+      },
+      {
+       "tittel": "Digital byggesøknad",
+       "antall": 3
+      },
+      {
+       "tittel": "Søknadsskjemaer for byggesak",
+       "antall": 3
+      },
+      {
+       "tittel": "Avstandserklæring/Nabosamtykke",
+       "antall": 3
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om endring av gitt tillatelse",
+    "type": "endre",
+    "utfort_av": "soker",
+    "beskrivelse": "Tiltakshaveren søker om å endre en tillatelse som allerede er gitt. Kommunen behandler endringssøknaden som en ny søknad for det som endres.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "praksis (endringssøknad er forutsatt i pbl. § 21-3 fjerde ledd)",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k339",
+   "tjeneste": {
+    "tittel": "Konsesjon for filmfremvisning",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Regulere offentlig filmfremvisning.",
+    "resultat": "Konsesjon.",
+    "malgruppe": [
+     "Kinoer og arrangører"
+    ],
+    "hjemmel_tekst": "film- og videogramlova § 2",
+    "skjema_koblet": {
+     "antall": 11
+    }
+   },
+   "hendelse": {
+    "tittel": "Kontroll med løyvepliktig framsyning",
+    "type": "kontrolleres",
+    "utfort_av": "forvaltning",
+    "beskrivelse": "Kommunen og Medietilsynet kan kontrollere at verksemda blir drevet i samsvar med reglene og vilkårene for løyvet.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "film- og videogramlova § 2 tredje ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1987-05-15-21",
+      "eid": "§2/ledd-3",
+      "tekst": "Kommunen og Medietilsynet har rett til å gjennomføre naudsynt kontroll med at den løyvepliktige verksemda blir driven i samsvar med dei reglane som gjeld."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k340",
+   "tjeneste": {
+    "tittel": "Gravetillatelse i kommunal veg og grunn",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Ivareta veg og ledninger ved graving.",
+    "resultat": "Gravetillatelse.",
+    "malgruppe": [
+     "Entreprenører og ledningseiere"
+    ],
+    "hjemmel_tekst": "veglova § 32, § 57 andre ledd bokstav a",
+    "skjema_koblet": {
+     "antall": 172
+    }
+   },
+   "hendelse": {
+    "tittel": "Få godkjent arbeidsvarslingsplan",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Den som skal arbeide på vegen, sender plan for varsling og sikring av arbeidet. Skiltmyndigheten godkjenner planen og treffer nødvendige vedtak.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "skiltforskriften § 33 nr. 1",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2005-10-07-1219",
+      "eid": "§33/ledd-1",
+      "tekst": "1. Skiltmyndigheten der varslingen skal utføres skal godkjenne skiltplanen og treffe nødvendige vedtak."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k341",
+   "tjeneste": {
+    "tittel": "Skoleskyss for elevar i grunnskolen og vidaregåande opplæring",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at elevar i grunnskolen og vidaregåande opplæring og deltakarar i opplæring for vaksne som bur langt frå skolen, treng båttransport eller treng skyss på grunn av nedsett funksjonsevne, skade eller sjukdom, kjem seg gratis og forsvarleg til og frå opplæringa (oppll. §§ 4-1, 9-1, 21-1 og 28-7 første ledd). Skyss i grunnskolen på grunn av særleg farleg eller vanskeleg skoleveg er kommunen sitt ansvar.",
+    "resultat": "Vedtak om skyss, tilrettelagd skyss eller skyssgodtgjersle, og for elevar i vidaregåande opplæring reisefølgje og tilsyn.",
+    "malgruppe": [
+     "elevar i grunnskolen",
+     "elevar i vidaregåande opplæring",
+     "deltakarar i opplæring for vaksne"
+    ],
+    "hjemmel_tekst": "oppll. § 28-7 første og andre ledd, jf. § 4-1 (grunnskolen, unnateke særleg farleg eller vanskeleg skoleveg, som kommunen har ansvaret for), § 4-3 første og andre ledd (forsvarleg skyss), § 9-1, § 9-2 (reisefølgje og tilsyn), § 21-1 første til tredje ledd og § 21-3 første og andre ledd (opplæring for vaksne); opplæringsforskrifta § 8-1 og § 8-2 (rabattordning); statsforvaltaren kan gi pålegg ved usemje (§ 28-7 fjerde ledd)",
+    "skjema_koblet": {
+     "antall": 4
+    }
+   },
+   "hendelse": {
+    "tittel": "Kreve skyssgodtgjørelse",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Eleven krever full skyssgodtgjørelse når fylkeskommunen ikke tilbyr gratis skyss, for eksempel ved bruk av privat bil.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringsforskrifta § 8-1 første ledd, jf. opplæringslova § 9-1",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§8-1/ledd-1",
+      "tekst": "Fylkeskommunen skal gi elevar som har rett til skyss etter opplæringslova § 9-1, full skyssgodtgjersle dersom fylkeskommunen ikkje tilbyr gratis skyss. Full skyssgodtgjersle inneber at eleven skal få dekt alle nødvendige kostnader til skyss til og frå skolen. Eleven og fylkeskommunen skal avklare bruk av transportmiddel så snart som mogleg etter at eleven har fått skoleplass. Dersom det ikkje er mogleg å avklare valet av transportmiddel før skolen tar til, må fylkeskommunen likevel dekkje dei dokumenterte faktiske og nødvendige skysskostnadene eleven har i perioden fram til ei slik avklaring skjer."
+     },
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§9-1/ledd-1",
+      "tekst": "Elevar har rett til gratis skyss eller full skyssgodtgjersle dersom dei bur meir enn seks kilometer frå skolen."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k342",
+   "tjeneste": {
+    "tittel": "Næringsfond og næringstilskudd",
+    "gruppe": "kommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 75,
+     "titler": [
+      {
+       "tittel": "Kommunalt næringsfond - søknad om midler",
+       "antall": 6
+      },
+      {
+       "tittel": "Næringsfondet - søknad om tilskudd (KF-212)",
+       "antall": 4
+      },
+      {
+       "tittel": "Næringsfondet - søknad om tilskot (KF-212)",
+       "antall": 3
+      },
+      {
+       "tittel": "Næringsfondet - søknad om tilskot",
+       "antall": 2
+      },
+      {
+       "tittel": "Lån og tilskudd næringsvirksomhet",
+       "antall": 2
+      },
+      {
+       "tittel": "Søknad om nydyrkingstilskudd",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd til næringsformål",
+       "antall": 1
+      },
+      {
+       "tittel": "Etableringstilskudd - Søknad (5528)",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd til energireduserende tiltak for lokale bedrifter i Sigdal kommune",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapporteringsskjema - Anmodning om utbetaling (kommunalt næringsfond)",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknadsskjema - Kommunalt Næringsfond",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad etableringstilskudd",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd til etablering i Grane kommune",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd fra Grane næringsfond",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd fra næringsfond - KOMPLETT KOPI",
+       "antall": 1
+      },
+      {
+       "tittel": "Primærnæringsfondet - søknadsskjema",
+       "antall": 1
+      },
+      {
+       "tittel": "Næringsfondet - søknadsskjema",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om støtte fra kommunens næringsfond",
+       "antall": 1
+      },
+      {
+       "tittel": "Landbruksfondet i Ringebu kommune - søknad om tilskudd til nydyrking",
+       "antall": 1
+      },
+      {
+       "tittel": "Landbruksfondet i Sør-Fron kommune - søknad om tilskudd til nydyrking",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om støtte frå næringsfondet",
+       "antall": 1
+      },
+      {
+       "tittel": "Eidsvoll kommunes næringsfond",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad  om lån/tilskudd fra Næringsfond",
+       "antall": 1
+      },
+      {
+       "tittel": "Næringsfond - søknad om tilskot kommunalt næringsfond",
+       "antall": 1
+      },
+      {
+       "tittel": "Næringsstøtte",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Rapportere og be om utbetaling av tilskuddet",
+    "type": "rapportere",
+    "utfort_av": "soker",
+    "beskrivelse": "Mottakeren rapporterer om gjennomført tiltak og ber om utbetaling av tilsagnet. Kommunen kontrollerer og utbetaler.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "ingen egen lovhjemmel",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k343",
+   "tjeneste": {
+    "tittel": "Fritak frå vurdering med karakter i framandspråk",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre likeverdige opplæringsmoglegheiter for elevar med dysleksi eller spesifikke språkvanskar når individuell tilrettelegging i framandspråk ikkje er nok.",
+    "resultat": "Vedtak om fritak frå vurdering med karakter i framandspråk, eventuelt med dispensasjon frå kravet om talet på eksamenar.",
+    "malgruppe": [
+     "elevar og tidlegare elevar på studieførebuande utdanningsprogram med dysleksi eller spesifikke språkvanskar"
+    ],
+    "hjemmel_tekst": "opplæringsforskrifta § 9-22 tredje ledd",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om fritak",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Eleven kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1967-02-10",
+      "eid": "§28/ledd-1",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k344",
+   "tjeneste": {
+    "tittel": "Bålbrenning og brenning utendørs",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Forebygge brann i naturen.",
+    "resultat": "Tillatelse til å gjøre opp ild i eller nær skog og annen utmark i perioden 15. april–15. september (forskrift om brannforebygging § 3 tredje ledd bokstav a).",
+    "malgruppe": [
+     "Innbyggere"
+    ],
+    "hjemmel_tekst": "forskrift om brannforebygging § 3 tredje ledd",
+    "skjema_koblet": {
+     "antall": 58,
+     "titler": [
+      {
+       "tittel": "Bålbrenning - søknad om tillatelse",
+       "antall": 17
+      },
+      {
+       "tittel": "Søknad om bålbrenning",
+       "antall": 4
+      },
+      {
+       "tittel": "Bålbrenning",
+       "antall": 4
+      },
+      {
+       "tittel": "Melding om bålbrenning",
+       "antall": 4
+      },
+      {
+       "tittel": "Søknad om tillatelse til bålbrenning",
+       "antall": 2
+      },
+      {
+       "tittel": "Søknad om å brenne bål",
+       "antall": 1
+      },
+      {
+       "tittel": "Melding om utendørs brenning til brannvesenet",
+       "antall": 1
+      },
+      {
+       "tittel": "Dispensasjonssøknad fra forskrift om åpen brenning",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om åpen brenning - Lillehammer, Øyer og Gausdal kommune",
+       "antall": 1
+      },
+      {
+       "tittel": "Melding om åpen brenning i skog- og landbruket og av St. Hans bål",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknadsskjema tenning av bål",
+       "antall": 1
+      },
+      {
+       "tittel": "Bålbrenning - melding om bålbrenning",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering av bålbrenning",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om bålbrenning i forbodssone",
+       "antall": 1
+      },
+      {
+       "tittel": "Melding om brenning av St. Hansbål",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tillatelse til bålbrenning-Hvaler",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om brenning",
+       "antall": 1
+      },
+      {
+       "tittel": "Bålbrenning-søknad om tillatelse",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om åpen brenning i Marker kommune",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om lyngbrenning",
+       "antall": 1
+      },
+      {
+       "tittel": "Melding om bål, fakkeltog, eller arrangement",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om åpen brenning - Gausdal kommune",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om åpen brenning",
+       "antall": 1
+      },
+      {
+       "tittel": "Meldingsskjema for sankthansbål i Ålesund, Sula, Giske og Haram",
+       "antall": 1
+      },
+      {
+       "tittel": "Skjema for dispensasjonssøknad om åpen brenning og brenning av avfall i småovner",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Melde bålbrenning til brannvesenet",
+    "type": "melde",
+    "utfort_av": "soker",
+    "beskrivelse": "Den som skal brenne bål utenfor forbudsperioden, melder fra til brannvesenet på forhånd slik at utrykninger unngås.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "praksis",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k345",
+   "tjeneste": {
+    "tittel": "Løyve til fiske etter gjørs, asp, flire og edelkreps og uttak til vitskaplege formål",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Opne for hausting der det lokalt finst haustingsverdige bestandar som fisket ikkje trugar, og for uttak til forsking, utan å skade bestandane.",
+    "resultat": "Løyve til fiske eller fangst i fylket eller i bestemte vassdrag, eller løyve til uttak av fisk til vitskaplege formål.",
+    "malgruppe": [
+     "fiskarar og fiskerettshavarar",
+     "forskingsinstitusjonar som treng uttak av fisk"
+    ],
+    "hjemmel_tekst": "innlandsfiskeforskriften § 3 andre ledd, § 5",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1967-02-10",
+      "eid": "§28/ledd-1",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k346",
+   "tjeneste": {
+    "tittel": "Utslippstillatelse for mindre avløpsanlegg",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Hindre forurensning fra avløp i spredt bebyggelse.",
+    "resultat": "Utslippstillatelse.",
+    "malgruppe": [
+     "Eiere i spredt bebyggelse"
+    ],
+    "hjemmel_tekst": "forurensningsloven § 11; forurensningsforskriften § 12-2, § 12-3, § 12-4 og § 12-5; forskrift om kommunens myndighet etter forurensningsloven § 1, § 5",
+    "skjema_koblet": {
+     "antall": 157
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om utslippstillatelse",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Den ansvarlige sender fullstendig søknad om utslipp av sanitært avløpsvann, etter å ha varslet naboer og berørte. Kommunen avgjør søknaden innen seks uker.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forurensningsforskriften § 12-3 og § 12-4 første ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2004-06-01-931",
+      "eid": "§12-3/ledd-1",
+      "tekst": "Ingen kan sette i verk nye utslipp eller øke utslipp vesentlig uten at tillatelse er gitt i medhold av § 12-5."
+     },
+     {
+      "kilde": "forskrift-2004-06-01-931",
+      "eid": "§12-4/ledd-1",
+      "tekst": "Ved etablering av nye utslipp eller vesentlig økning av eksisterende utslipp av sanitært avløpsvann skal den ansvarlige sørge for at det er utarbeidet en skriftlig, fullstendig søknad som inneholder de nødvendige opplysningene for kommunens behandling, herunder: den ansvarliges navn og adresse, om utslippet skal etableres og drives i samsvar med kravene i § 12-7 til § 12-13, eller om det søkes om å fravike disse kravene, dokumentasjon på hvordan utslipp skal etableres og drives, plassering av avløpsanlegg og utslippsted på kart i målestokk 1:5000 eller større, utslippets størrelse i pe, jf. § 11-3 bokstav m, beskrivelse av utslippsstedet, interesser som antas å bli berørt av etableringen, herunder interesser knyttet til drikkevannsforsyning, rekreasjon eller næringsvirksomhet, oversikt over hvem som skal varsles, og samtykke fra kommunens planmyndighet dersom utslippet er i strid med endelige planer etter plan- og bygningsloven. parter og andre som kan bli særlig berørt av saken er varslet om innholdet i søknaden. Kopi av varselet skal sendes til kommunen samtidig med at parter og andre blir varslet. I varselet skal det fremgå at uttalelser må være kommet til søker innen en frist på minst fire uker etter at varselet er sendt. søknad er sendt til kommunen, etter at uttalelsesfristen er utløpt, sammen med kvittering for at varsel er sendt og eventuelle uttalelser."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k347",
+   "tjeneste": {
+    "tittel": "Løyve til ekteskap for part i utanlandsk ekteskap som ikkje blir anerkjent i Noreg",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Gi ein part i eit utanlandsk ekteskap som ikkje blir anerkjent i Noreg, høve til å gifte seg med ein annan når særlege grunnar talar for det, trass i forbodet mot ekteskap medan eit tidlegare ekteskap består.",
+    "resultat": "Løyve til å inngå nytt ekteskap, eller avslag.",
+    "malgruppe": [
+     "partar i ekteskap inngått etter utanlandsk rett som ikkje blir anerkjent i Noreg"
+    ],
+    "hjemmel_tekst": "ekteskapsloven § 4",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Be om tillatelse til å gifte seg på nytt",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "En part i et utenlandsk ekteskap som ikke anerkjennes i Norge, ber statsforvalteren om tillatelse til å gifte seg med en annen.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "ekteskapsloven § 4 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1991-07-04-47",
+      "eid": "§4/ledd-2",
+      "tekst": "Når et ekteskap inngått etter utenlandsk rett ikke anerkjennes her i riket, gjelder første ledd tilsvarende. Partene i et slikt ekteskap kan likevel gifte seg med hverandre dersom lovens øvrige vilkår for inngåelse av ekteskap er oppfylt. Statsforvalteren kan etter begjæring gi tillatelse til at en part i et ekteskap som nevnt i første punktum kan gifte seg med en annen når særlige grunner taler for det. Departementet fastsetter hvilke statsforvaltere som skal behandle slike begjæringer."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k348",
+   "tjeneste": {
+    "tittel": "Verjemål for vaksne (oppretting, endring og oppfølging)",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at vaksne som ikkje kan ta vare på interessene sine, får verje.",
+    "resultat": "Vedtak om verjemål og oppnemning av verje; forvaltning av midlar, samtykke til disposisjonar, godtgjering og kontroll som handlingar.",
+    "malgruppe": [
+     "vaksne som på grunn av sinnsliding, demens, utviklingshemming, rusmisbruk, alvorleg spelavhengigheit eller sterkt svekt helse ikkje kan ta vare på interessene sine"
+    ],
+    "hjemmel_tekst": "vergemålsloven § 20, § 56, § 59; § 25 (oppnemning), § 30 (godtgjering), §§ 38–40 (samtykke), § 48 (forvaltning), § 6 (tilsyn med verjer)",
+    "skjema_koblet": {
+     "antall": 16
+    }
+   },
+   "hendelse": {
+    "tittel": "Søkje statsforvaltaren om samtykke til disposisjon",
+    "type": "soke",
+    "utfort_av": "tredjepart",
+    "beskrivelse": "Verja søkjer samtykke før visse disposisjonar, til dømes sal av fast eigedom, utleige eller opptak av gjeld.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "vergemålsloven § 39 første ledd og § 40 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2010-03-26-9",
+      "eid": "§39/ledd-1",
+      "tekst": "Vergen skal ha statsforvalterens samtykke til å erverve eller avhende fast eiendom eller rettighet som ligger til fast eiendom, samt å gjøre gjeldende eller gi avkall på odelsrett eller annen rettighet i fast eiendom, å pantsette fast eiendom eller påhefte den en servitutt, å forpakte eller leie bort fast eiendom, herunder bolig, å si opp leieavtale eller avtale om bortforpakting, å kreve sak etter jordskiftelova, drift av fast eiendom, å begjære bruksendringstillatelse, deling mv. av fast eiendom, å erverve livsforsikring, livrente eller føderåd, å avhende løsøre hvor dette er av større verdi, er av usedvanlig karakter eller for øvrig kan sies å være av en spesiell interesse for den som er under vergemål, eller dennes nærmeste familie, å låne ut midler som tilhører den som er under vergemål, til vergen selv, eller til personer som står i et slikt forhold til vergen som nevnt i § 34. Kongen kan i forskrift gi nærmere regler om vilkårene for slike lån."
+     },
+     {
+      "kilde": "lov-2010-03-26-9",
+      "eid": "§40/ledd-1",
+      "tekst": "Vergen skal ha statsforvalterens samtykke til å stifte gjeld på vegne av den som er under vergemål. Samtykke kreves også ved pantsettelse av vedkommendes eiendeler."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k349",
+   "tjeneste": {
+    "tittel": "Løyve for drosjesentral",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at drosjesentralar blir drivne av aktørar med faktisk verksemd i Noreg, god vandel og tilfredsstillande økonomisk evne, og at drosjeverksemda følgjer regelverket gjennom internkontroll.",
+    "resultat": "Løyve; pålegg om retting etter internkontrollreglane.",
+    "malgruppe": [
+     "søkjarar om løyve til drosjesentral",
+     "drosjesentralar"
+    ],
+    "hjemmel_tekst": "yrkestransportlova § 9 c, § 9 f, § 12 andre ledd",
+    "skjema_koblet": {
+     "antall": 3
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om løyve for drosjesentral",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Søkeren kan klage på fylkeskommunens vedtak om løyve for drosjesentral. Fylkestinget er klageinstans, med mindre det er bestemt noe annet etter forvaltningsloven § 28 andre ledd.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "yrkestransportforskriften § 22 tredje ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2003-03-26-401",
+      "eid": "§22/ledd-3",
+      "tekst": "For vedtak truffet av fylkeskommunen eller kommunen med direkte hjemmel i yrkestransportlova, er henholdsvis fylkestinget og kommunestyret klageinstans med mindre annet er fastsatt i medhold av § 28 annet ledd i forvaltningsloven."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k350",
+   "tjeneste": {
+    "tittel": "Klage på parkeringsgebyr",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Overprøve parkeringsgebyr fra kommunal parkeringsmyndighet.",
+    "resultat": "Vedtak i klagesaken.",
+    "malgruppe": [
+     "Bilførere"
+    ],
+    "hjemmel_tekst": "parkeringsforskriften § 44; forskrift om offentlig parkeringsgebyr § 7",
+    "skjema_koblet": {
+     "antall": 39
+    }
+   },
+   "hendelse": {
+    "tittel": "Kreve gebyrsaken forelagt tingretten",
+    "type": "annet",
+    "utfort_av": "soker",
+    "beskrivelse": "Gis ikke klagen på offentlig parkeringsgebyr medhold, kan klageren innen tre uker kreve saken forelagt tingretten. Kravet sendes gjennom kommunen.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om offentlig parkeringsgebyr § 7 fjerde ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2016-03-18-261",
+      "eid": "§7/ledd-4",
+      "tekst": "Klage på ilagt gebyr som ikke gis medhold, kan innen tre uker etter at klageren er underrettet om resultatet kreves forelagt tingretten. Krav om foreleggelse for tingretten sendes gjennom kommunen eller politiet, jf. annet ledd."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k351",
+   "tjeneste": {
+    "tittel": "Pedagogisk-psykologisk tjeneste (sakkyndig vurdering)",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Utrede barn og elever og hjelpe skoler og barnehager.",
+    "resultat": "Sakkyndig vurdering og råd.",
+    "malgruppe": [
+     "Barn, elever og foreldre"
+    ],
+    "hjemmel_tekst": "opplæringslova § 11-13, § 11-7, § 11-8; bhl § 33",
+    "skjema_koblet": {
+     "antall": 102,
+     "titler": [
+      {
+       "tittel": "PP-tjenesten - henvisning",
+       "antall": 5
+      },
+      {
+       "tittel": "Henvisning til Pedagogisk psykologisk tjeneste",
+       "antall": 3
+      },
+      {
+       "tittel": "Henvisning til PP-tjenesten - Systemarbeid",
+       "antall": 2
+      },
+      {
+       "tittel": "Henvisning til PP-tjenesten Lenke til et annet nettsted.",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til PP-tjenesten for barn 0-6 år som ikke går i barnehagen",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til PP-tjenesten (barnehage)",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning skole (PPT)",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til PPT – individuelle oppdrag, gjelder kun lese/skrivevansker (skole) – EK0112",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til PPT (melding fra barnehage, grunnskole og voksenopplæring) – EK0101",
+       "antall": 1
+      },
+      {
+       "tittel": "Samtykkeskjema - PPT",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til PPT (fra foresatte, ungdom over 15 år eller andre hjelpeinstanser) – EK0102",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til PP-tjenesten systemarbeid",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til pedagogisk-psykologisk tjeneste (PPT)",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilbakemelding PPT - EK0138",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til PPT",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisning til PPT (systemrettet oppdrag, barnehage/skole) – EK0100",
+       "antall": 1
+      },
+      {
+       "tittel": "For PPT og barnehage: Pedagogisk rapport barnehage",
+       "antall": 1
+      },
+      {
+       "tittel": "Digitalt skjema for oppmelding til PPT for elevar i Austevoll kommune.",
+       "antall": 1
+      },
+      {
+       "tittel": "PP-tjeneste henvisning",
+       "antall": 1
+      },
+      {
+       "tittel": "PP-tjenesten barn og unge - henvisning",
+       "antall": 1
+      },
+      {
+       "tittel": "Samlet henvisningsskjema – PPT Grimstad",
+       "antall": 1
+      },
+      {
+       "tittel": "Henvisningsskjema PPT - barnehage, skole og foresatt",
+       "antall": 1
+      },
+      {
+       "tittel": "PPT - Henvisning samarbeid grunnskole",
+       "antall": 1
+      },
+      {
+       "tittel": "PPT - Henvisning barnehage",
+       "antall": 1
+      },
+      {
+       "tittel": "PPT - Henvisning barnehage systemrettet bistand",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Henvise til PP-tjenesten",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Foreldrene, eller barnehagen eller skolen med foreldrenes samtykke, henviser barnet eller eleven til PP-tjenesten for utredning og sakkyndig vurdering.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "ingen egen lovhjemmel for henvisningen (jf. oppl. § 11-13 og bhl. § 33)",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k352",
+   "tjeneste": {
+    "tittel": "Melding om hogst i vernskog",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Verne skog som gir vern for annen skog eller mot naturskader, og sårbar skog opp mot fjellet eller ut mot havet som kan bli ødelagt ved feil skogbehandling (skogbrukslova § 12 første ledd).",
+    "resultat": "Avklaring av hogsten etter melding til kommunen.",
+    "malgruppe": [
+     "Eiere av vernskog"
+    ],
+    "hjemmel_tekst": "skogbrukslova § 12 første, andre og tredje ledd; statsforvalterens regionale vernskogforskrift for området (utenfor korpus)",
+    "skjema_koblet": {
+     "antall": 26
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på kommunens vedtak om hogst i vernskog",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Eieren kan klage på kommunens vedtak etter meldingen (for eksempel nekting eller vilkår) til statsforvalteren.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "skogbrukslova § 21 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2005-05-27-31",
+      "eid": "§21/ledd-1",
+      "tekst": "Vedtak kommunen gjer etter denne lova eller forskrift gitt med heimel i lova, kan påklagast til statsforvaltaren om ikkje departementet har fastsett annan klageinstans."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k353",
+   "tjeneste": {
+    "tittel": "TT-kort (tilrettelagt transport)",
+    "gruppe": "kommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 51,
+     "titler": [
+      {
+       "tittel": "Transporttjeneste for funksjonshemmede (TT-kort) - søknad",
+       "antall": 7
+      },
+      {
+       "tittel": "Søknad om TT-kort",
+       "antall": 5
+      },
+      {
+       "tittel": "Transporttjeneste for funksjonshemmede (TT-ordning)(KF-111)",
+       "antall": 3
+      },
+      {
+       "tittel": "TT-kort",
+       "antall": 2
+      },
+      {
+       "tittel": "TT-kort (søknad via Vestland fylkeskommune)",
+       "antall": 2
+      },
+      {
+       "tittel": "Transporttjeneste for personer med funksjonsnedsettelse i Nordland",
+       "antall": 1
+      },
+      {
+       "tittel": "Transporttjeneste for personer med funksjonsnedsettelse i Nordland - Legeerklæring",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om transporttjeneste for forflytningshemmede",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om å bli TT-bruker",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilrettelagt transport - søknad om TT-kort",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilrettelagt transport (TT - Kort)",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilrettelagt transport (TT-kort)",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilrettelagt transport - søknad og legeerklæring",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilrettelagt transport (TT-kort)",
+       "antall": 1
+      },
+      {
+       "tittel": "Legeerklæring til søknad om tilrettelagt transport (TT-kort)",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om TT-kort og legeerklæring",
+       "antall": 1
+      },
+      {
+       "tittel": "Legeerklæring for søknad om TT-kort (PDF, 227 kB)",
+       "antall": 1
+      },
+      {
+       "tittel": "Søk om TT-kort (PDF, 50 kB)",
+       "antall": 1
+      },
+      {
+       "tittel": "TT- kort (tillrettelagt transport) - søknad",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om TT-kort (tilrettelagt transport)",
+       "antall": 1
+      },
+      {
+       "tittel": "TT-kort skjema legeerklæring",
+       "antall": 1
+      },
+      {
+       "tittel": "TT-kort veiledning",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknadsskjema og legeerklæring for TT-kort.",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilrettelagt transport (TT) - søknadsskjema",
+       "antall": 1
+      },
+      {
+       "tittel": "Transporttjeneste for funksjonshemmede",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Sende legeerklæring til søknaden",
+    "type": "ettersende_dokumentasjon",
+    "utfort_av": "tredjepart",
+    "beskrivelse": "Legen fyller ut legeerklæring om funksjonsnedsettelsen som vedlegg til søknaden. Vedtaksorganet bruker den i vurderingen.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "ingen egen lovhjemmel",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k354",
+   "tjeneste": {
+    "tittel": "Samtykke til ekteskap utan forlovarar",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Hindre at kravet om forlovarar stengjer for ekteskap i særlege tilfelle der partane ikkje kan stille forlovarar, utan å svekkje prøvinga av ekteskapsvilkåra.",
+    "resultat": "Samtykke til at ekteskap blir inngått utan forlovarar eller med berre éin forlovar for begge partane, eller avslag.",
+    "malgruppe": [
+     "brudefolk"
+    ],
+    "hjemmel_tekst": "ekteskapsloven § 7 bokstav j siste punktum",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på avslag",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Brudefolkene kan klage på statsforvalterens vedtak til nærmeste overordnede organ.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1967-02-10",
+      "eid": "§28/ledd-1",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k355",
+   "tjeneste": {
+    "tittel": "Melding om kjøletårn og luftskrubbere",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Forebygge legionellasmitte.",
+    "resultat": "Mottatt melding, eventuelt krav om ny vurdering.",
+    "malgruppe": [
+     "Virksomheter med kjøletårn og luftskrubbere"
+    ],
+    "hjemmel_tekst": "forskrift om miljørettet helsevern § 11c",
+    "skjema_koblet": {
+     "antall": 29
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på krav om ny vurdering eller pålegg",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Den vedtaket gjelder, eller andre med rettslig klageinteresse, kan klage på krav om ny vurdering eller pålegg. Statsforvalteren avgjør klagen.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om miljørettet helsevern § 16 jf. folkehelseloven § 19",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2003-04-25-486",
+      "eid": "§16/ledd-1",
+      "tekst": "Kommunens enkeltvedtak kan påklages til statsforvalteren etter folkehelseloven § 19."
+     },
+     {
+      "kilde": "lov-2011-06-24-29",
+      "eid": "§19/ledd-1",
+      "tekst": "Statsforvalteren avgjør klager over vedtak truffet av kommunen eller kommuneoverlegen etter dette kapittelet."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k356",
+   "tjeneste": {
+    "tittel": "Offentleg tannhelseteneste for prioriterte grupper",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at gruppene lova prioriterer, får nødvendig tannhelsehjelp og eit førebyggjande tilbod.",
+    "resultat": "Regelmessig og oppsøkjande tilbod med undersøking og nødvendig tannhelsehjelp; gratis for gruppene i § 1-3 bokstav a, b, c, e og f (unnateke kjeveortopedi), elles vederlag etter forskrift.",
+    "malgruppe": [
+     "barn og unge til og med 18 år",
+     "unge vaksne 19–28 år",
+     "psykisk utviklingshemma",
+     "eldre, langtidssjuke og uføre i institusjon og heimesjukepleie",
+     "personar med rusmiddelavhengigheit som får tenester etter § 1-3 bokstav e",
+     "innsette i fengsel",
+     "andre grupper fylkeskommunen har vedteke å prioritere"
+    ],
+    "hjemmel_tekst": "tannhelsetjenesteloven § 1-3 første ledd, § 2-1; klage § 2-3",
+    "skjema_koblet": {
+     "antall": 4,
+     "titler": [
+      {
+       "tittel": "Tannbehandling - oversendelse/ettersendelse av dokumentasjon",
+       "antall": 1
+      },
+      {
+       "tittel": "Melding til den offentlige tannhelsetjenesten om opphør av kommunale helse- og omsorgstjenester",
+       "antall": 1
+      },
+      {
+       "tittel": "Innmeldingsskjema for pasienter med rettigheter i den offentlige tannhelsetjenesten",
+       "antall": 1
+      },
+      {
+       "tittel": "Klage på tannhelsetjenesten",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Melde inn pasient med rett til offentlig tannhelsetjeneste",
+    "type": "melde",
+    "utfort_av": "tredjepart",
+    "beskrivelse": "Kommunen eller institusjonen melder inn pasienter i prioriterte grupper (for eksempel med hjemmesykepleie eller i institusjon), og melder fra når tjenestene opphører.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "praksis (gruppene følger av tannhelsetjenesteloven § 1-3)",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k357",
+   "tjeneste": {
+    "tittel": "Stemmegivning ved valg (forhåndsstemmer, manntall)",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at alle stemmeberettigede kan stemme.",
+    "resultat": "Stemmegivning og retting av manntall.",
+    "malgruppe": [
+     "Velgere"
+    ],
+    "hjemmel_tekst": "valgloven § 2-6, § 2-8, § 7-1, § 7-2, § 9-3",
+    "skjema_koblet": {
+     "antall": 20
+    }
+   },
+   "hendelse": {
+    "tittel": "Be om å tidligstemme",
+    "type": "bestille",
+    "utfort_av": "soker",
+    "beskrivelse": "Velgere som ikke kan stemme i den ordinære forhåndsstemmeperioden, henvender seg til kommunen og ber om å få stemme fra 1. juli.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "valgloven § 7-1 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-16-62",
+      "eid": "§7-1/ledd-2",
+      "tekst": "(2) Velgere som ikke kan stemme etter første ledd, kan forhåndsstemme fra 1. juli og frem til den ordinære forhåndsstemmingen starter 10. august (tidligstemming). Velgerne skal henvende seg til kommunen og be om å få stemme."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k358",
+   "tjeneste": {
+    "tittel": "Klage på parkeringsgebyr",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Overprøve parkeringsgebyr fra kommunal parkeringsmyndighet.",
+    "resultat": "Vedtak i klagesaken.",
+    "malgruppe": [
+     "Bilførere"
+    ],
+    "hjemmel_tekst": "parkeringsforskriften § 44; forskrift om offentlig parkeringsgebyr § 7",
+    "skjema_koblet": {
+     "antall": 39
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage kontrollsanksjonen inn for Parkeringsklagenemnda",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Får klageren ikke fullt medhold i klagen på kontrollsanksjon eller borttauing, kan saken klages inn for Parkeringsklagenemnda.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "parkeringsforskriften § 45 første ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2016-03-18-260",
+      "eid": "§45/ledd-1",
+      "tekst": "Eier og fører av motorvogn som ikke har fått fullt medhold i sin klage etter § 44 innen åtte uker etter at klagen er mottatt av virksomheten, har rett til å klage saken inn for parkeringsklagenemnda. Dersom klager ikke har mottatt foreløpig svar innen tre uker, gjelder klageretten fra dette tidspunkt."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k359",
+   "tjeneste": {
+    "tittel": "Introduksjonsprogram",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Gi nyankomne innvandrere grunnleggende kvalifisering for arbeid eller utdanning og økonomisk selvstendighet.",
+    "resultat": "Vedtak om program og stønad.",
+    "malgruppe": [
+     "Innvandrere 18–55 år med oppholdstillatelse etter integreringsloven § 9 (flyktninger, kollektiv beskyttelse, familiemedlemmer m.fl.) som er bosatt i kommunen etter avtale eller unntatt fra avtalekravet, og som har bodd i en kommune i mindre enn to år"
+    ],
+    "hjemmel_tekst": "integreringsloven § 8, § 12, § 13, § 19",
+    "skjema_koblet": {
+     "antall": 37
+    }
+   },
+   "hendelse": {
+    "tittel": "Kreve eller søke om introduksjonsprogram",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Innvandreren i målgruppen melder seg på eller krever program. Kommunen treffer vedtak senest tre måneder etter bosetting eller kravet.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "integreringsloven § 12 andre ledd og § 8 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2020-11-06-127",
+      "eid": "§12/ledd-2",
+      "tekst": "Kommunen skal treffe vedtak om og sørge for oppstart av introduksjonsprogram til innvandrere som omfattes av § 8 første ledd, så snart som mulig og senest innen tre måneder etter bosetting eller etter at det fremsettes krav om program."
+     },
+     {
+      "kilde": "lov-2020-11-06-127",
+      "eid": "§8/ledd-1",
+      "tekst": "Innvandrere mellom 18 og 55 år som har fått innvilget en oppholdstillatelse som nevnt i § 9, og som er bosatt i kommunen etter avtale med integreringsmyndighetene, har rett og plikt til å delta i introduksjonsprogram. Alderen da oppholdstillatelsen ble innvilget er avgjørende for om personen omfattes av første punktum. Personen må ha bodd i en kommune med en oppholdstillatelse nevnt i § 9 i mindre enn to år når vedtak etter § 12 treffes."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k360",
+   "tjeneste": {
+    "tittel": "Vitnemål, kompetansebevis og fag-/sveinebrev",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Oppfylle retten til dokumentasjon av vidaregåande opplæring, slik at kompetansen kan brukast i vidare utdanning og arbeidsliv.",
+    "resultat": "Vitnemål, kompetansebevis, fag-/sveinebrev, praksisbrev og duplikat.",
+    "malgruppe": [
+     "elevar, lærlingar, praksisbrevkandidatar og privatistar i vidaregåande opplæring"
+    ],
+    "hjemmel_tekst": "oppll. § 5-4 andre ledd; opplæringsforskrifta § 9-54 (ansvar for å utferde vitnemål, fag- og sveinebrev og praksisbrev), § 9-51 tredje ledd (kompetansebevis for lærlingar, lærekandidatar og privatistar) og § 9-49 (fylkeskommunen avgjer søknader om vitnemål, fag- og sveinebrev og praksisbrev for dei med store lærevanskar som ikkje har bestått eitt eller to fellesfag)",
+    "skjema_koblet": {
+     "antall": 16
+    }
+   },
+   "hendelse": {
+    "tittel": "Bestille vitnemål, kompetansebevis eller fag-/svennebrev",
+    "type": "bestille",
+    "utfort_av": "soker",
+    "beskrivelse": "Eleven, lærlingen eller privatisten bestiller dokumentasjon eller ny dokumentasjon (duplikat) når den er tapt; skolen eller fylkeskommunen utferder den.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringslova § 5-4 andre ledd, opplæringsforskrifta § 9-54 sjuende ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§5-4/ledd-2",
+      "tekst": "Elevane, privatistane, praksiskandidatane og dei som har læretid i bedrift, har rett til individuell vurdering og dokumentasjon av opplæringa. Departementet gir forskrift om individuell vurdering, om klage på vurdering og om dokumentasjon. Departementet kan gi forskrift om at mangel på vurderingsgrunnlag eller høgt fråvær kan føre til tap av rett til individuell vurdering med karakter i faget."
+     },
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§9-54/ledd-7",
+      "tekst": "Dersom dokumentasjonen går tapt, skal det utferdast ny dokumentasjon som er så identisk som mogleg, men dokumentasjonen skal ikkje tilbakedaterast. Det same gjeld i tilfelle der ny dokumentasjon må utferdast etter lov om endring av juridisk kjønn § 2."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k361",
+   "tjeneste": {
+    "tittel": "Utleie av private boliger til bosetting",
+    "gruppe": "kommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 47,
+     "titler": [
+      {
+       "tittel": "Melde inn potensiell bustad for busetting av flyktningar",
+       "antall": 4
+      },
+      {
+       "tittel": "Utleie av bolig til flyktninger",
+       "antall": 2
+      },
+      {
+       "tittel": "Utleiebolig for flyktninger",
+       "antall": 2
+      },
+      {
+       "tittel": "Bolig til flyktninger",
+       "antall": 2
+      },
+      {
+       "tittel": "Utleie av boliger til flyktninger",
+       "antall": 2
+      },
+      {
+       "tittel": "Ledig bolig til flyktninger i Jevnaker",
+       "antall": 2
+      },
+      {
+       "tittel": "Bolig til ukrainske flyktninger",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering av husrom og ev. annen bistand til flyktninger",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering av husrom til flyktninger",
+       "antall": 1
+      },
+      {
+       "tittel": "Bustad til utleige",
+       "antall": 1
+      },
+      {
+       "tittel": "Innmelding av bolig til utleie Lenke til et annet nettsted, åpnes i nytt vindu.",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering av mulige utleieboliger",
+       "antall": 1
+      },
+      {
+       "tittel": "Leie ut bolig",
+       "antall": 1
+      },
+      {
+       "tittel": "Meld inn potensiell bustad for busetting av flyktningar",
+       "antall": 1
+      },
+      {
+       "tittel": "Utleigebustadar med tilvisningsavtale",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering av utleiebolig",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilgjengelig bolig til flyktninger",
+       "antall": 1
+      },
+      {
+       "tittel": "Innmelding av ledige husvære, som kan nyttast til å busetje flyktningar frå Ukraina",
+       "antall": 1
+      },
+      {
+       "tittel": "Innmelding av boligtilbud til flyktninger",
+       "antall": 1
+      },
+      {
+       "tittel": "Utleie av bolig til flykninger",
+       "antall": 1
+      },
+      {
+       "tittel": "Utleige av bustad til flykningar",
+       "antall": 1
+      },
+      {
+       "tittel": "Utleige av bustad til Sogndal kommune (4640)",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering av ledige private husvære",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering av bolig til flyktninger (KF-804-3218)",
+       "antall": 1
+      },
+      {
+       "tittel": "Melding om bolig til leie",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Melde inn bolig til utleie for bosetting av flyktninger",
+    "type": "registrere",
+    "utfort_av": "soker",
+    "beskrivelse": "Private boligeiere melder inn bolig de kan leie ut til bosetting av flyktninger. Kommunen fører boligen på sin oversikt og tar kontakt ved behov.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "ingen egen lovhjemmel",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k362",
+   "tjeneste": {
+    "tittel": "Dispensasjon frå helsekrav for førarkort",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Gi førarett når helsekrava ikkje er heilt oppfylte, men det er trafikksikkert.",
+    "resultat": "Dispensasjon.",
+    "malgruppe": [
+     "personar som søkjer om førarett, men ikkje fyller helsekrava i førerkortforskriften vedlegg 1"
+    ],
+    "hjemmel_tekst": "førerkortforskriften § 14-3 andre ledd jf. vedlegg 1 § 7 («Søknad om dispensasjon avgjøres av statsforvalteren på søkerens bosted»; dispensasjon berre når avslag vil vere «åpenbart urimelig»); klage til Helseklage",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om dispensasjon",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Klage over statsforvaltaren sitt vedtak etter vedlegg 1 § 7 blir avgjord av Helseklage.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "førerkortforskriften § 14-1 tredje ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2004-01-19-298",
+      "eid": "§14-1/ledd-3",
+      "tekst": "Klage over statsforvalterens vedtak etter vedlegg 1 § 7 og vedlegg 1 § 45 tredje ledd avgjøres av Helseklage. Klage over Statens vegvesens vedtak etter vedlegg 1 § 41 tredje ledd avgjøres av Vegdirektoratet."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k363",
+   "tjeneste": {
+    "tittel": "Idrettstilskot og idrettsstipend",
+    "gruppe": "fylkeskommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 6,
+     "titler": [
+      {
+       "tittel": "Toppidrettsstipend",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering – Prosjektstøtte til allmennkultur og idrett",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om idrettsstipend",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapport og regnskap for tilskudd til kultur og idrett",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknadsskjema Idrettsstipend 2026",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd til rehabilitering av kunstgressbaner",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Rapportere på bruken av idrettstilskot",
+    "type": "rapportere",
+    "utfort_av": "soker",
+    "beskrivelse": "Mottakaren sender rapport og rekneskap for tilskotet.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k364",
+   "tjeneste": {
+    "tittel": "Kompetanse- og utviklingsmidlar (fag- og yrkesopplæring, høgare utdanning)",
+    "gruppe": "fylkeskommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 11,
+     "titler": [
+      {
+       "tittel": "Søknad om midler til utviklingsprosjekt for fleire læreplasser",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskot for kompetanseutvikling i lærebedrifter",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering - Masterstipend",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering på hospiteringsordning for yrkesfaglærere",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om flerårige samarbeidsavtaler og tilskudd 2027-2030",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering - Søknad om støtte til tilretteleggingsmidler for opplæring i bedrift",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om støtte til stimuleringsmidler for opplæring i bedrift",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering - Lokal kompetanseutvikling for fag- og yrkesopplæring (DEKOMP-Y)",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om kompetanseutvikling i yrkesfagene - Dekomp-Y",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering - Dekomp-Y",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om stimuleringsmidler - fagopplæring",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Søkje om kompetanse- og utviklingsmidlar",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Lærebedrifter, kommunar og andre søkjer om midlar til kompetanseutvikling, læreplassar og fag- og yrkesopplæring.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k365",
+   "tjeneste": {
+    "tittel": "Dispensasjon fra utdannings- og norskkravet",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Åpne for midlertidige unntak fra kompetansekravene.",
+    "resultat": "Vedtak om dispensasjon.",
+    "malgruppe": [
+     "Barnehageeiere"
+    ],
+    "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3",
+    "skjema_koblet": {
+     "antall": 98
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om dispensasjon fra utdannings- eller norskkravet",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Barnehageeieren søker kommunen om midlertidig dispensasjon for en bestemt person i en bestemt stilling, etter at stillingen er utlyst uten kvalifiserte søkere.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om pedagogisk bemanning og dispensasjon i barnehager § 3 første og andre ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2017-06-22-1049",
+      "eid": "§3/ledd-1",
+      "tekst": "Kommunen kan innvilge dispensasjon fra utdanningskravet for styrer og pedagogisk leder for inntil ett år om gangen, dersom barnehageeier søker om det, stillingen det søkes dispensasjon for har vært offentlig utlyst og det ikke har meldt seg kvalifisert søker."
+     },
+     {
+      "kilde": "forskrift-2017-06-22-1049",
+      "eid": "§3/ledd-2",
+      "tekst": "Kommunen kan innvilge dispensasjon fra kravet om norskferdigheter for personer med utenlandske yrkeskvalifikasjoner som styrer eller pedagogisk leder, dersom barnehageeier søker om det, stillingen det søkes dispensasjon for har vært offentlig utlyst og det ikke har meldt seg kvalifisert søker."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k366",
+   "tjeneste": {
+    "tittel": "Ambulerende skjenkebevilling (sluttet selskap)",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Tillate skjenking i sluttet selskap på ulike steder.",
+    "resultat": "Godkjenning av skjenking etter kommunens ambulerende bevilling for en enkelt anledning.",
+    "malgruppe": [
+     "Arrangører av sluttede selskap"
+    ],
+    "hjemmel_tekst": "alkoholloven § 4-5",
+    "skjema_koblet": {
+     "antall": 232
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om ambulerende skjenkebevilling for sluttet selskap",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Arrangøren av et sluttet selskap søker kommunen om å få bruke kommunens ambulerende bevilling på et bestemt sted for en enkelt anledning. Kommunen godkjenner stedet.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "alkoholloven § 4-5",
+    "hjemler": [
+     {
+      "kilde": "lov-1989-06-02-27",
+      "eid": "§4-5/ledd-1",
+      "tekst": "Kommunestyret kan gi en eller flere bevillinger som ikke blir knyttet til bestemt person eller skjenkested, og kan tillate at en eller flere av disse bevillinger blir utøvd på et sted eller steder som godkjennes for en enkelt anledning og for skjenking til deltakere i sluttet selskap. En ambulerende bevilling kan ikke utvides til å omfatte tilvirkning eller innførsel av alkoholholdig drikk for skjenking i egen virksomhet."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k367",
+   "tjeneste": {
+    "tittel": "Fritak fra aktiviteter i opplæringen",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Ivareta foreldres rett til fritak av livssynsgrunner.",
+    "resultat": "Fritak etter skriftlig melding.",
+    "malgruppe": [
+     "Foreldre og elever"
+    ],
+    "hjemmel_tekst": "opplæringslova § 14-6",
+    "skjema_koblet": {
+     "antall": 20
+    }
+   },
+   "hendelse": {
+    "tittel": "Melde fritak fra aktiviteter på grunn av livssyn",
+    "type": "melde",
+    "utfort_av": "soker",
+    "beskrivelse": "Eleven eller foreldrene gir skolen skriftlig melding om fritak fra bestemte aktiviteter. Begrunnelse trengs ikke.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringslova § 14-6 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§14-6/ledd-1",
+      "tekst": "Elevar har rett til fritak frå aktivitetar i opplæringa som dei med rimeleg grunn opplever som utøving av ein annan religion enn sin eigen eller tilslutning til eit anna livssyn enn sitt eige, eller som dei på same grunnlag opplever som krenkjande eller støytande. Fritaket føreset ei skriftleg melding frå eleven eller foreldra, men det trengst ikkje grunngiving."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k368",
+   "tjeneste": {
+    "tittel": "Regionale tilretteleggingsmidlar i landbruket",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Leggje til rette for regional næringsutvikling, rekruttering og kompetanseheving for å styrkje verdiskapinga i landbruket (forskrifta § 1).",
+    "resultat": "Vedtak om tilskot med vilkår, eller avslag.",
+    "malgruppe": [
+     "kommuner",
+     "organisasjoner",
+     "forskings- og utviklingsinstitusjonar",
+     "føretak med tiltak for fellesgode i næringsutviklinga"
+    ],
+    "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket § 2 og § 3 (tilskot «kan gis»), § 6 (utmåling og tildeling), § 9 (vedtak av fylkeskommunen), § 10 (klage til Landbruksdirektoratet)",
+    "skjema_koblet": {
+     "antall": 1
+    }
+   },
+   "hendelse": {
+    "tittel": "Søkje om regionale tilretteleggingsmidlar i landbruket",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Kommunar, organisasjonar, FoU-institusjonar og visse føretak søkjer på skjema frå fylkeskommunen innan fristen i utlysinga. Fylkeskommunen gjer vedtak om tilskot med vilkår.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om regionale tilretteleggingsmidler i landbruket § 5 og § 9 første ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2019-12-20-2082",
+      "eid": "§5/ledd-1",
+      "tekst": "Søker av tilskudd skal benytte søknadsskjema publisert av fylkeskommunen på fylkeskommunens forvaltningsportal. Søknad skal leveres innen den fristen som er fastsatt i utlysningen."
+     },
+     {
+      "kilde": "forskrift-2019-12-20-2082",
+      "eid": "§9/ledd-1",
+      "tekst": "Vedtak om tilskudd fattes av fylkeskommunen."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k369",
+   "tjeneste": {
+    "tittel": "Vidaregåande opplæring for vaksne",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Gi vaksne utan studie- eller yrkeskompetanse høve til å oppnå relevant kompetanse for arbeid eller vidare utdanning så raskt som mogleg.",
+    "resultat": "Vedtak om inntak og opplæringstilbod (modulstrukturert), permisjon.",
+    "malgruppe": [
+     "vaksne frå det året dei fyller 19 år som har fullført grunnskolen, men ikkje har studie- eller yrkeskompetanse"
+    ],
+    "hjemmel_tekst": "oppll. § 18-3 (rett til vidaregåande opplæring for vaksne), § 18-6 (læreplass eller anna tilbod), § 18-11 andre ledd (permisjon); opplæringsforskrifta § 13-3 og § 13-4 (søknad og behandling av søknader)",
+    "skjema_koblet": {
+     "antall": 7
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om permisjon fra opplæringen",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Den voksne deltakeren søker fylkeskommunen om permisjon fra plikten til oppmøte og aktiv deltakelse.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringslova § 18-11 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§18-11/ledd-2",
+      "tekst": "Kommunen og fylkeskommunen kan etter søknad gje permisjon frå opplæringa."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k370",
+   "tjeneste": {
+    "tittel": "Melding om store arrangement og overnatting i lokaler",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre brannsikkerheten ved store arrangementer i byggverk eller på områder som normalt ikke brukes til slike arrangementer.",
+    "resultat": "Mottatt melding og eventuelle krav om brannsikringstiltak og begrensninger (bevl. § 7 andre ledd).",
+    "malgruppe": [
+     "Ansvarlige for store arrangementer"
+    ],
+    "hjemmel_tekst": "brann- og eksplosjonsvernloven § 7",
+    "skjema_koblet": {
+     "antall": 108
+    }
+   },
+   "hendelse": {
+    "tittel": "Melde fra om stort arrangement",
+    "type": "melde",
+    "utfort_av": "soker",
+    "beskrivelse": "Den ansvarlige for et stort arrangement i et byggverk eller på et område som normalt ikke brukes til slike arrangementer, sender melding til brannvesenet i god tid før arrangementet.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "brann- og eksplosjonsvernloven § 7 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2002-06-14-20",
+      "eid": "§7/ledd-1",
+      "tekst": "Den ansvarlige for store arrangementer, utstillinger, forestillinger, møter og andre tilstelninger skal i god tid før arrangementet sende melding til lokal tilsynsmyndighet, dersom arrangementet skal avholdes i et byggverk eller på et område som normalt ikke benyttes til denne type arrangementer."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k371",
+   "tjeneste": {
+    "tittel": "Omsorgsstønad",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Gi godtgjøring for særlig tyngende omsorgsarbeid.",
+    "resultat": "Vedtak om omsorgsstønad.",
+    "malgruppe": [
+     "Personer med særlig tyngende omsorgsarbeid"
+    ],
+    "hjemmel_tekst": "hol § 3-6 første ledd nr. 3; pbrl § 2-8",
+    "skjema_koblet": {
+     "antall": 22
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om omsorgsstønad",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Pasienten, brukeren eller representanten kan klage til statsforvalteren på vedtaket om omsorgsstønad. Klagen sendes til kommunen, som kan omgjøre vedtaket før saken går videre.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-2 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1999-07-02-63",
+      "eid": "§7-2/ledd-1",
+      "tekst": "Pasient eller bruker eller dennes representant som mener at bestemmelsene i kapittel 2 med unntak av § 2-4 a, kapitlene 3 og 4, samt § 5-1, § 6-2 og § 6-3 er brutt, kan klage til statsforvalteren. Nasjonalt klageorgan for helsetjenesten er klageinstans for enkeltvedtak etter § 2-4 a. Klagen sendes til den som har truffet enkeltvedtaket eller avgjørelsen."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k372",
+   "tjeneste": {
+    "tittel": "Tilskot til trafikktryggleik",
+    "gruppe": "fylkeskommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 12,
+     "titler": [
+      {
+       "tittel": "Tilskudd - fysiske trafikksikkerhetstiltak",
+       "antall": 1
+      },
+      {
+       "tittel": "Innsending av byggeplan - fysiske trafikksikkerhetstiltak",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering - trafikksikkerhetsmidler",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd - videreutdanning, valgfag trafikk",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd - forebyggende trafikksikkerhetstiltak",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapport på tilskudd til vegetasjonsrydding langs fylkesveg av vilthensyn",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd til lokalt trafikksikkerhetsarbeid",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd til enkle tiltak for gående og syklende",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd til skolevegtiltak på kommunale veger",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd til arbeid med forebyggende trafikksikkerhet",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd til trafikksikkerhetstiltak i nærmiljøet",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad trafikksikkerhetsordningen",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Rapportere på bruken av trafikktryggingsmidlar",
+    "type": "rapportere",
+    "utfort_av": "soker",
+    "beskrivelse": "Mottakaren rapporterer på tiltaket og bruken av midlane.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k373",
+   "tjeneste": {
+    "tittel": "Tillatelse til avfyring av fyrverkeri",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Forebygge brann og skade.",
+    "resultat": "Tillatelse fra leder av brannvesenet.",
+    "malgruppe": [
+     "Arrangører og andre som vil sette opp og avfyre fyrverkeri klasse II, III og IV i tettbebyggelse eller nær brannfarlige omgivelser"
+    ],
+    "hjemmel_tekst": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd",
+    "skjema_koblet": {
+     "antall": 43
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om tillatelse til å avfyre fyrverkeri",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Den som vil sette opp og avfyre fyrverkeri klasse II–IV i tettbebyggelse eller nær brannfarlige omgivelser, søker leder av brannvesenet, som avgjør om tillatelse gis.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om håndtering av eksplosjonsfarlig stoff § 2-10 femte ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2002-06-26-922",
+      "eid": "§2-10/ledd-5",
+      "tekst": "Oppsetting og avfyring av fyrverkeri klasse II, III og IV, illuminasjon med fakler o.l. må ikke finne sted i tettbebyggelse eller nær tørr skog eller andre brannfarlige omgivelser uten tillatelse fra leder av brannvesenet."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k374",
+   "tjeneste": {
+    "tittel": "Dispensasjon frå verneforskrift (inkl. motorferdsel i verneområde)",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Sikre at verneverdiane i verneområde blir tekne vare på, men opne for tiltak og ferdsel som verneforskrifta tillèt etter søknad når det er foreineleg med verneformålet (naturmangfoldloven § 34 fjerde ledd), og for unntak som ikkje strir mot verneformålet eller påverkar verneverdiane nemneverdig, eller som tryggleik eller vesentlege samfunnsinteresser krev (§ 48 første ledd).",
+    "resultat": "Dispensasjon etter naturmangfoldloven § 48 eller særskilt løyve etter verneforskrifta (mellom anna til motorferdsel), med vilkår, eller avslag.",
+    "malgruppe": [
+     "tiltakshavarar, grunneigarar og andre som søkjer om tiltak eller motorferdsel i verneområde"
+    ],
+    "hjemmel_tekst": "naturmangfoldloven § 48 (forvaltningsmyndigheten «kan» gjøre unntak), § 34 fjerde ledd andre punktum (særskilt tillatelse etter verneforskriften, blant annet til motorferdsel) og § 62. For fredninger etter de eldre naturvernlovene er forvaltningsansvar og dispensasjonsmyndighet lagt til statsforvalteren ved kgl.res. 1983 (forskrift 1983 nr. 1385) kap. I, videreført ved naturmangfoldloven § 77. For områder vernet etter naturmangfoldloven følger statsforvalterens myndighet av den enkelte verneforskriften, eller av Miljødirektoratets vedtak om forvaltningsmyndighet når verneforskriften overlater det til direktoratet (ingen av delene er i korpuset). Miljødirektoratet kan i stedet legge myndigheten til et nasjonalpark- eller verneområdestyre (§ 62 andre ledd tredje punktum); delegering 2013 nr. 1223 gjelder styrene, ikke statsforvalteren.",
+    "skjema_koblet": {
+     "antall": 9
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om dispensasjon",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Søkeren eller andre med rettslig klageinteresse kan klage på vedtaket. Miljødirektoratet er nærmeste overordnede organ.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1967-02-10",
+      "eid": "§28/ledd-1",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k375",
+   "tjeneste": {
+    "tittel": "Grensejustering",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Justere grenser mellom eiendommer.",
+    "resultat": "Matrikkelført grensejustering.",
+    "malgruppe": [
+     "Grunneiere"
+    ],
+    "hjemmel_tekst": "matrikkellova § 16",
+    "skjema_koblet": {
+     "antall": 3
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på grensejusteringen",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Parten kan klage på matrikkelføringen av grensejusteringen. Kommunen forbereder saken, og statsforvalteren avgjør klagen som klageorgan utpekt av departementet.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "matrikkellova § 46 første og andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2005-06-17-101",
+      "eid": "§46/ledd-1",
+      "tekst": "Det kan klagast over følgjande avgjerder etter denne lova: matrikkelføring av saker som krev oppmålingsforretning etter § 6, under dette feil ved varslinga eller utføringa av forretninga avgjerd om kva som er klarlagd grense etter § 7 tredje ledd samanslåing, jf. § 18 føring av referanse til avtale om grenser m.m., jf. § 19 fastsetjing av samla fast eigedom, jf. § 20 tildeling av offisiell adresse med heimel i § 21 sletting av matrikkeleining med heimel i § 26 første ledd avslag på krav om retting av opplysning i matrikkelen, jf. § 26 tredje og fjerde ledd avslag på førespurnad om innsyn i matrikkelen etter § 29 utlevering av opplysningar frå matrikkelen, jf. § 30 fastsetjing av gebyr og betaling med heimel i § 32 som ikkje er fastsett i forskrift eller regulativ godkjent av departementet avslag på rekvisisjon av oppmålingsforretning, jf. § 35 første ledd tildeling og tilbaketrekking av landmålarbrev etter § 38 vedtak om tvangsmulkt, jf. § 48."
+     },
+     {
+      "kilde": "lov-2005-06-17-101",
+      "eid": "§46/ledd-2",
+      "tekst": "Klageinstans er departementet eller det klageorganet departementet peikar ut. Reglane om klage på enkeltvedtak i forvaltningsloven kapittel VI gjeld for alle klager etter første ledd."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k376",
+   "tjeneste": {
+    "tittel": "Godkjenning av tidlegare bestått opplæring",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Unngå at elevar, vaksne og privatistar må ta fag dei alt har bestått.",
+    "resultat": "Vedtak om godkjenning av fag eller skoleår (i utlandet) som bestått, eventuelt førehandsgodkjenning på vilkår.",
+    "malgruppe": [
+     "elevar, privatistar og vaksne deltakarar i vidaregåande opplæring"
+    ],
+    "hjemmel_tekst": "opplæringsforskrifta § 5-11 (elevar og privatistar), § 14-6 (vaksne), jf. oppll. § 5-4 tredje ledd",
+    "skjema_koblet": {
+     "antall": 4
+    }
+   },
+   "hendelse": {
+    "tittel": "Søkje om godkjenning av tidlegare bestått opplæring",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Eleven, privatisten eller den vaksne deltakaren søkjer fylkeskommunen om å få godkjent fag eller skoleår (frå utlandet) som bestått, og legg fram dokumentasjon. Fylkeskommunen avgjer.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringsforskrifta § 5-11 første til tredje ledd og § 14-6",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§5-11/ledd-1",
+      "tekst": "Elevar som tidlegare har bestått eit fag i Noreg eller i utlandet, kan søkje fylkeskommunen om å få godkjent faget som bestått etter gjeldande læreplanverk. Søknaden skal godkjennast dersom faget er likeverdig med eller meir omfattande enn faget etter gjeldande læreplanverk."
+     },
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§5-11/ledd-2",
+      "tekst": "Elevar som tidlegare har bestått eit skoleår i utlandet, kan søkje fylkeskommunen om å få godkjent det som tilsvarande vidaregåande trinn 1 eller vidaregåande trinn 2. Søknaden skal godkjennast dersom skoleåret er likeverdig med eller meir omfattande enn skoleåret etter gjeldande læreplanverk. Fylkeskommunen kan gi førehandsgodkjenning på vilkår før elevane dreg til utlandet. Det er ikkje eit krav at den utanlandske opplæringa skal innehalde alle faga i det aktuelle utdanningsprogrammet, men opplæringa må ha hovudvekt på fagkrinsen i det tilsvarande norske skoleåret."
+     },
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§5-11/ledd-3",
+      "tekst": "Privatistar kan også søkje fylkeskommunen om godkjenning etter første og andre ledd."
+     },
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§14-6/ledd-1",
+      "tekst": "Reglane om godkjenning av tidlegare bestått opplæring i § 5-11 gjeld for deltakarar i vidaregåande opplæring for vaksne så langt dei passar."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k377",
+   "tjeneste": {
+    "tittel": "Tilskot til freda kulturminne i privat eige",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Bevare freda kulturminne og kulturmiljø i privat eige og bidra til at dei blir sette i stand etter antikvariske retningsliner (forskrifta § 1).",
+    "resultat": "Vedtak om tilskot (tilskotsbrev med vilkår) eller avslag.",
+    "malgruppe": [
+     "private eigarar og forvaltarar av freda kulturminne"
+    ],
+    "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 3 (kva det kan givast tilskot til), § 5 (søknad til fylkeskommunen), § 7 (fylkeskommunen avgjer etter skjønn), § 15 (klage til Riksantikvaren)",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om tilskudd",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Søkeren kan klage på vedtak om tilskudd. Riksantikvaren er klageinstans.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om tilskudd til fredete kulturminner i privat eie § 15",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2021-08-13-2508",
+      "eid": "§15/ledd-1",
+      "tekst": "Vedtak i saker om tilskudd kan påklages, jf. forvaltningsloven § 28. Riksantikvaren er klageinstans for vedtak fattet av fylkeskommunen eller Sametinget i medhold av denne forskriften. Klima- og miljødepartementet er klageinstans for vedtak fattet av Riksantikvaren i medhold av denne forskriften."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k378",
+   "tjeneste": {
+    "tittel": "Tilskot til tiltak for å ta vare på natur og til vassmiljøtiltak (kalking)",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Bidra til å ta vare på trua artar og naturtypar, utvalde naturtypar, ville pollinerande insekt og verdfulle kulturlandskap, hindre skade frå framande artar, nå miljømåla i vassforskrifta, motverke forsuring og ta vare på villaksen (forskriftene § 1).",
+    "resultat": "Vedtak om tilskot, eller avslag.",
+    "malgruppe": [
+     "grunneigarar, privatpersonar, organisasjonar, verksemder og kommunar som gjennomfører natur- og vassmiljøtiltak"
+    ],
+    "hjemmel_tekst": "forskrift om tilskudd til tiltak for å ivareta natur § 4 og § 8; forskrift om tilskudd til vannmiljøtiltak, kalking og anadrom laksefisk § 4 og § 10",
+    "skjema_koblet": {
+     "antall": 4
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om tilskudd",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Søkeren kan klage på statsforvalterens vedtak til nærmeste overordnede organ, Miljødirektoratet.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forvaltningsloven § 28 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1967-02-10",
+      "eid": "§28/ledd-1",
+      "tekst": "Enkeltvedtak kan påklages av en part eller annen med rettslig klageinteresse i saken til det forvaltningsorgan (klageinstansen) som er nærmest overordnet det forvaltningsorgan som har truffet vedtaket (underinstansen)."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k379",
+   "tjeneste": {
+    "tittel": "Ledsagerbevis",
+    "gruppe": "kommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 217,
+     "titler": [
+      {
+       "tittel": "Ledsagerbevis - søknad",
+       "antall": 52
+      },
+      {
+       "tittel": "Søknad om ledsagerbevis",
+       "antall": 46
+      },
+      {
+       "tittel": "Ledsagerbevis",
+       "antall": 31
+      },
+      {
+       "tittel": "Søknad om følgjekort",
+       "antall": 8
+      },
+      {
+       "tittel": "Følgjekort",
+       "antall": 6
+      },
+      {
+       "tittel": "Ledsagerbevis for personer med nedsatt funksjonsevne (KF-110)",
+       "antall": 5
+      },
+      {
+       "tittel": "Søknad om følgekort",
+       "antall": 4
+      },
+      {
+       "tittel": "Følgjekort - søknad",
+       "antall": 4
+      },
+      {
+       "tittel": "Ledsagerbevis - søknadsskjema",
+       "antall": 3
+      },
+      {
+       "tittel": "Ledsagerbevis for funksjonshemmede (KF-110)",
+       "antall": 3
+      },
+      {
+       "tittel": "Søk om endring til digitalt ledsagerbevis",
+       "antall": 2
+      },
+      {
+       "tittel": "Søknadsskjema ledsagerbevis",
+       "antall": 2
+      },
+      {
+       "tittel": "Ledsagerbevis - søknadsskjema digitalt",
+       "antall": 2
+      },
+      {
+       "tittel": "Søknad om følgjekort/ledsagerbevis",
+       "antall": 2
+      },
+      {
+       "tittel": "Følgjekort/ledsagerbevis - Søknad",
+       "antall": 2
+      },
+      {
+       "tittel": "Dokumentasjon på diagnose og behov for ledsagerbevis",
+       "antall": 1
+      },
+      {
+       "tittel": "Ledsagerbevis - legeerklæring",
+       "antall": 1
+      },
+      {
+       "tittel": "Trykk her for å gå til elektronisk søknadsskjema for følgjekort.",
+       "antall": 1
+      },
+      {
+       "tittel": "Ledsagerbevis - Søknadskjema",
+       "antall": 1
+      },
+      {
+       "tittel": "Følgjekort - Søknad",
+       "antall": 1
+      },
+      {
+       "tittel": "Digitalt følgjekort",
+       "antall": 1
+      },
+      {
+       "tittel": "Sakkunnig vurdering av søkaren sitt behov for følgekort",
+       "antall": 1
+      },
+      {
+       "tittel": "Ledsagerbevis, søknad om",
+       "antall": 1
+      },
+      {
+       "tittel": "Ledsagerbevis (PDF)",
+       "antall": 1
+      },
+      {
+       "tittel": "Ledsagerbevis-søknad",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Sende legeerklæring eller sakkyndig vurdering",
+    "type": "ettersende_dokumentasjon",
+    "utfort_av": "tredjepart",
+    "beskrivelse": "Lege eller annen sakkyndig dokumenterer diagnose og behov for ledsager til søknaden. Kommunen bruker dokumentasjonen i vurderingen.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "ingen egen lovhjemmel",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k380",
+   "tjeneste": {
+    "tittel": "Avkjørsel fra kommunal veg",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre trafikksikre avkjørsler.",
+    "resultat": "Avkjørselstillatelse.",
+    "malgruppe": [
+     "Eiere"
+    ],
+    "hjemmel_tekst": "veglova § 40",
+    "skjema_koblet": {
+     "antall": 60
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om avkjørsel fra kommunal veg",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Eieren søker om løyve til å bygge eller endre bruken av en avkjørsel der reguleringsplan ikke avklarer den. Kommunen som vegstyremakt avgjør søknaden.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "veglova § 40 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1963-06-21-23",
+      "eid": "§40/ledd-2",
+      "tekst": "Ligg det ikkje føre nokon reguleringsplan som nemnd, eller planen ikkje omfattar avkjørsle, må avkjørsle frå offentleg veg ikkje byggast eller nyttast utan løyve frå vegstyremakta."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k381",
+   "tjeneste": {
+    "tittel": "Tilskot til frivilligheit, folkehelse og inkludering",
+    "gruppe": "fylkeskommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 21,
+     "titler": [
+      {
+       "tittel": "Rapportering på bruk av frivillighetstilskudd 2026",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd fra Redningsplanken 2027",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad til Ungdomskassa Troms",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om midler til mentor- og traineeordning for innvandrere 2026/2027",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportskjema - Tilskudd fra Trøndelag fylkeskommune til sommerjobb for ungdom 2026",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd til frivilligsentraler",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering – Etablering og utvikling av kommunale frisklivs-, lærings- og meistringstilbod",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskuddsordning økt inkludering - rapportering",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering 2025 - fond for inkludering og redusert utenforskap",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd til Liv og røre på egen skole",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering - fond for inkludering og redusert utenforskap",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskuddsordning økt inkludering",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad - Frivillighetsløyve",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering tilskudd kultur, miljø og folkehelse",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering - Frivillighetsløyve",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering på tilskudd til livsmestrings- og lavterskel rustiltak",
+       "antall": 1
+      },
+      {
+       "tittel": "Frivillighetsstipend",
+       "antall": 1
+      },
+      {
+       "tittel": "Rapportering på tilskudd til styrking av frivillig aktivitet og deltakelse",
+       "antall": 1
+      },
+      {
+       "tittel": "Tilskudd for lavterskeltiltak - rus og livsmestring",
+       "antall": 1
+      },
+      {
+       "tittel": "Søknad om tilskudd til frivillige organisasjoner",
+       "antall": 1
+      },
+      {
+       "tittel": "ULF - Ungdommens livskvalitetsfond",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Søkje om tilskot til frivilligheit, folkehelse eller inkludering",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Frivillige organisasjonar, kommunar og andre søkjer fylkeskommunen om tilskot eller stipend.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k382",
+   "tjeneste": {
+    "tittel": "Verjemål for mindreårige (ny eller mellombels verje, forvaltning av midlar)",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at mindreårige utan fungerande verje får verje, og at midlane deira blir forvalta.",
+    "resultat": "Oppnemning av ny eller mellombels verje; avgjerd ved usemje mellom verjene; forvaltning av finansielle eigedelar til den mindreårige hos statsforvaltaren.",
+    "malgruppe": [
+     "mindreårige og verjene deira"
+    ],
+    "hjemmel_tekst": "vergemålsloven § 16, § 18, § 48",
+    "skjema_koblet": {
+     "antall": 6
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak frå statsforvaltaren",
+    "type": "klage",
+    "utfort_av": "tredjepart",
+    "beskrivelse": "Verja kan klage på statsforvaltaren sitt vedtak til den sentrale verjemålsmyndigheita (Statens sivilrettsforvaltning).",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "vergemålsloven § 47 tredje ledd og § 7 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2010-03-26-9",
+      "eid": "§47/ledd-3",
+      "tekst": "Vergen kan påklage statsforvalterens vedtak til den sentrale vergemålsmyndigheten."
+     },
+     {
+      "kilde": "lov-2010-03-26-9",
+      "eid": "§7/ledd-1",
+      "tekst": "Den sentrale vergemålsmyndigheten skal behandle klager over statsforvalterens vedtak og skal føre tilsyn med statsforvalterens oppgaver etter vergemålsloven."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k383",
+   "tjeneste": {
+    "tittel": "Opplæring i og på teiknspråk og i punktskrift i vidaregåande opplæring",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at elevar med høyrselshemming og elevar som er blinde eller sterkt svaksynte, får likeverdig vidaregåande opplæring på teiknspråk eller i punktskrift.",
+    "resultat": "Opplæring med teiknspråktolk, ved teiknspråkskole eller i punktskrift.",
+    "malgruppe": [
+     "elevar i vidaregåande opplæring med høyrselshemming",
+     "blinde og sterkt svaksynte elevar i vidaregåande opplæring"
+    ],
+    "hjemmel_tekst": "opplæringslova § 6-3, § 6-4; opplæringsforskrifta § 4-11",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om opplæring på teiknspråk eller i punktskrift",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Eleven kan klage på enkeltvedtak om opplæring ved teiknspråktolk, på teiknspråk eller i punktskrift. Statsforvaltaren avgjer klaga.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringslova § 29-1 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§29-1/ledd-1",
+      "tekst": "Departementet er klageinstans for enkeltvedtak etter opplæringslova."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k384",
+   "tjeneste": {
+    "tittel": "Dispensasjon for inngrep i vedtaksfreda kulturminne",
+    "gruppe": "fylkeskommune",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Ta vare på vedtaksfreda kulturminne og kulturmiljø som kulturarv, men opne for tiltak i særlege tilfelle når dei ikkje inneber vesentlege inngrep (kulturminneloven § 1 og § 15a).",
+    "resultat": "Dispensasjon med vilkår eller avslag.",
+    "malgruppe": [
+     "eigarar og brukarar av vedtaksfreda kulturminne"
+    ],
+    "hjemmel_tekst": "kulturminneloven § 15a (og § 19 tredje ledd for fredningsområde) – departementet; lagt til fylkeskommunen ved forskrift om fastsetting av myndighet mv. etter kulturminneloven § 3 fjerde ledd (ikkje kyrkjer og ikkje kulturminne Riksantikvaren forvaltar, jf. § 2 femte og sjette ledd)",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om dispensasjon for tiltak i vedtaksfredet kulturminne",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Eieren søker om unntak fra fredningsvedtaket for tiltak som ikke innebærer vesentlige inngrep; fylkeskommunen avgjør, unntatt for kirker og kulturminner Riksantikvaren forvalter.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "kulturminneloven § 15 a første ledd, jf. forskrift om fastsetting av myndighet etter kulturminneloven § 3 fjerde ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1978-06-09-50",
+      "eid": "§15a/ledd-1",
+      "tekst": "Departementet kan i særlige tilfelle gjøre unntak fra vedtak om fredning og fredningsbestemmelser for tiltak som ikke medfører vesentlige inngrep i det fredete kulturminnet."
+     },
+     {
+      "kilde": "forskrift-2019-02-15-127",
+      "eid": "§3/ledd-4",
+      "tekst": "(4) Fylkeskommunen har myndighet etter kulturminneloven § 15a, jf. § 14a tredje ledd andre punktum og § 22a andre ledd, og etter § 19 tredje ledd, § 20 tredje ledd og § 22 nr. 4. Fylkeskommunen har myndighet etter kulturminneloven § 16 til § 18 og § 21, med unntak av saker etter § 2 femte ledd tredje punktum. Myndigheten etter første og andre punktum gjelder ikke i saker som omfattes av § 2 sjette ledd."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k385",
+   "tjeneste": {
+    "tittel": "Erstatning for husdyr og tamrein drepne av freda rovvilt",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Erstatte tap og følgjekostnader for dyreeigarar og reindrifta når husdyr eller tamrein blir drepne eller skadde av freda rovvilt, og medverke til å redusere tapa.",
+    "resultat": "Vedtak om erstatning for tap og følgjekostnader, med utbetaling.",
+    "malgruppe": [
+     "eigarar av husdyr (sau, geit, storfe, hest og hund)",
+     "reineigarar og siidaandelar"
+    ],
+    "hjemmel_tekst": "naturmangfoldloven § 19 (staten yter full erstatning); forskrift om erstatning når husdyr blir drept eller skadet av rovvilt § 3 (krav på erstatning) og § 15 (statsforvaltaren behandlar og betaler ut); forskrift om erstatning for tamrein § 3 og § 13",
+    "skjema_koblet": {
+     "antall": 2
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om erstatning for husdyr eller tamrein tatt av rovvilt",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Dyreeieren (innen 1. november) eller lederen av siidaandelen (innen 31. mai) søker elektronisk om erstatning. Statsforvalteren behandler søknaden og utbetaler erstatningen.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om erstatning når husdyr blir drept eller skadet av rovvilt §§ 3 og 15; forskrift om erstatning for tamrein §§ 3 og 13",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2014-05-30-677",
+      "eid": "§3/ledd-1",
+      "tekst": "Dyreeier har etter søknad krav på erstatning for tap og følgekostnader når husdyr blir drept eller skadet av rovvilt."
+     },
+     {
+      "kilde": "forskrift-2014-05-30-677",
+      "eid": "§15/ledd-1",
+      "tekst": "Søknad om erstatning skal fremmes elektronisk gjennom Elektronisk søknadssenter senest 1. november i tapsåret."
+     },
+     {
+      "kilde": "forskrift-2001-05-04-468",
+      "eid": "§3/ledd-1",
+      "tekst": "Siidaandelen har etter søknad rett til erstatning for tap og følgekostnader når tamrein blir drept eller skadet av rovvilt."
+     },
+     {
+      "kilde": "forskrift-2001-05-04-468",
+      "eid": "§13/punkt-1",
+      "tekst": "Søknad om erstatning skal fremmes elektronisk gjennom Elektronisk søknadssenter hos Miljødirektoratet."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k386",
+   "tjeneste": {
+    "tittel": "Forhåndskonferanse i byggesak",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Avklare rammer før søknad sendes.",
+    "resultat": "Møte og referat.",
+    "malgruppe": [
+     "Tiltakshavere"
+    ],
+    "hjemmel_tekst": "pbl § 21-1; byggesaksforskriften § 6-1",
+    "skjema_koblet": {
+     "antall": 87
+    }
+   },
+   "hendelse": {
+    "tittel": "Be om forhåndskonferanse",
+    "type": "bestille",
+    "utfort_av": "soker",
+    "beskrivelse": "Tiltakshaveren ber kommunen om forhåndskonferanse før søknaden sendes, og redegjør for tiltaket. Kommunen holder møtet og skriver referat.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "pbl. § 21-1 første ledd; byggesaksforskriften § 6-1 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2008-06-27-71",
+      "eid": "§21-1/ledd-1",
+      "tekst": "For nærmere avklaring av rammer og innhold i tiltaket kan det holdes forhåndskonferanse mellom tiltakshaver, kommunen og andre berørte fagmyndigheter. Andre berørte kan også innkalles. Forhåndskonferanse kan kreves av tiltakshaver eller plan- og bygningsmyndighetene."
+     },
+     {
+      "kilde": "forskrift-2010-03-26-488",
+      "eid": "§6-1/ledd-1",
+      "tekst": "Forhåndskonferanse etter plan- og bygningsloven § 21-1 skal avklare tiltakets forutsetninger og rammene for videre saksbehandling."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k387",
+   "tjeneste": {
+    "tittel": "Bygging av landbruksveg",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at planlegging, bygging og ombygging av landbruksveier gir landbruksfaglige helhetsløsninger, samtidig som det tas hensyn til miljøverdier og fare for flom, erosjon og skred (forskrift om planlegging og godkjenning av landbruksveier § 1-1, skogbrukslova § 7 andre ledd).",
+    "resultat": "Tillatelse til å bygge eller ombygge landbruksvei, eventuelt med vilkår.",
+    "malgruppe": [
+     "Gårdbrukere og skogeiere"
+    ],
+    "hjemmel_tekst": "forskrift om planlegging og godkjenning av landbruksveier § 2-1; skogbrukslova § 7",
+    "skjema_koblet": {
+     "antall": 11
+    }
+   },
+   "hendelse": {
+    "tittel": "Melde at landbruksveien er ferdig bygget",
+    "type": "melde",
+    "utfort_av": "soker",
+    "beskrivelse": "Når veitiltaket er ferdig, melder tiltakshaveren fra til kommunen, som gjennomfører ferdiggodkjenning.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om planlegging og godkjenning av landbruksveier § 3-4 første ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2015-05-28-550",
+      "eid": "§3-4/ledd-1",
+      "tekst": "Når et godkjent veitiltak er ferdig bygget eller ombygget skal det gis melding til kommunen om at veitiltaket er klart for godkjenning."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k388",
+   "tjeneste": {
+    "tittel": "Verjemål for vaksne (oppretting, endring og oppfølging)",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at vaksne som ikkje kan ta vare på interessene sine, får verje.",
+    "resultat": "Vedtak om verjemål og oppnemning av verje; forvaltning av midlar, samtykke til disposisjonar, godtgjering og kontroll som handlingar.",
+    "malgruppe": [
+     "vaksne som på grunn av sinnsliding, demens, utviklingshemming, rusmisbruk, alvorleg spelavhengigheit eller sterkt svekt helse ikkje kan ta vare på interessene sine"
+    ],
+    "hjemmel_tekst": "vergemålsloven § 20, § 56, § 59; § 25 (oppnemning), § 30 (godtgjering), §§ 38–40 (samtykke), § 48 (forvaltning), § 6 (tilsyn med verjer)",
+    "skjema_koblet": {
+     "antall": 16
+    }
+   },
+   "hendelse": {
+    "tittel": "Trekkje tilbake samtykket til verjemålet",
+    "type": "trekke_samtykke",
+    "utfort_av": "soker",
+    "beskrivelse": "Trekkjer personen tilbake samtykket, skal statsforvaltaren oppheve verjemålet.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "vergemålsloven § 63 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2010-03-26-9",
+      "eid": "§63/ledd-1",
+      "tekst": "Et vedtak om vergemål skal oppheves eller endres hvis vilkårene for vergemålet ikke lenger er til stede eller forholdene tilsier det. Dersom den som er satt under vergemål etter eget samtykke, trekker samtykket tilbake, skal vergemålet oppheves."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k389",
+   "tjeneste": {
+    "tittel": "Tilskot til tiltak for å ta vare på natur og til vassmiljøtiltak (kalking)",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "kompetanse",
+    "formal": "Bidra til å ta vare på trua artar og naturtypar, utvalde naturtypar, ville pollinerande insekt og verdfulle kulturlandskap, hindre skade frå framande artar, nå miljømåla i vassforskrifta, motverke forsuring og ta vare på villaksen (forskriftene § 1).",
+    "resultat": "Vedtak om tilskot, eller avslag.",
+    "malgruppe": [
+     "grunneigarar, privatpersonar, organisasjonar, verksemder og kommunar som gjennomfører natur- og vassmiljøtiltak"
+    ],
+    "hjemmel_tekst": "forskrift om tilskudd til tiltak for å ivareta natur § 4 og § 8; forskrift om tilskudd til vannmiljøtiltak, kalking og anadrom laksefisk § 4 og § 10",
+    "skjema_koblet": {
+     "antall": 4
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om tilskudd til natur- eller vannmiljøtiltak",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Søkeren søker i Miljødirektoratets elektroniske søknadssenter innen fristen som er kunngjort. Statsforvalteren eller Miljødirektoratet tildeler tilskudd.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forskrift om tilskudd til tiltak for å ivareta natur § 5; forskrift om tilskudd til vannmiljøtiltak, kalking og anadrom laksefisk § 7",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2024-10-04-2408",
+      "eid": "§5/ledd-1",
+      "tekst": "Søknad om tilskudd skal sendes i Miljødirektoratets elektroniske søknadssenter. Søknadsfristen fastsettes og kunngjøres av Miljødirektoratet."
+     },
+     {
+      "kilde": "forskrift-2024-10-04-2409",
+      "eid": "§7/ledd-1",
+      "tekst": "Søknad om tilskudd skal sendes i Miljødirektoratets elektroniske søknadssenter. Søknadsfristen fastsettes og kunngjøres av Miljødirektoratet."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k390",
+   "tjeneste": {
+    "tittel": "Tegnspråkopplæring i barnehage",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Gi barn under opplæringspliktig alder som har tegnspråk som førstespråk eller behov for det, opplæring i tegnspråk.",
+    "resultat": "Enkeltvedtak om tegnspråkopplæring.",
+    "malgruppe": [
+     "Barn under skolealder med tegnspråk som førstespråk eller behov"
+    ],
+    "hjemmel_tekst": "bhl § 38",
+    "skjema_koblet": {
+     "antall": 1
+    }
+   },
+   "hendelse": {
+    "tittel": "Klage på vedtak om tegnspråkopplæring",
+    "type": "klage",
+    "utfort_av": "soker",
+    "beskrivelse": "Parten kan klage på kommunens vedtak om tegnspråkopplæring. Statsforvalteren er klageinstans.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "barnehageloven § 12 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2005-06-17-64",
+      "eid": "§12/ledd-1",
+      "tekst": "Statsforvalteren er klageinstans for vedtak fattet av kommunen eller fylkeskommunen etter § 14 første og andre ledd, § 14 a, § 15, § 19 første og andre ledd, § 19 a første til fjerde ledd, § 19 b første og tredje ledd, § 19 c, §§ 24 til 26, §§ 35 til 38, § 53 og der det følger av forskrift gitt i medhold av denne loven."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k391",
+   "tjeneste": {
+    "tittel": "Tilsyn med kommunar og fylkeskommunar (opplæring, barnehage, helse, sosial, barnevern, forureining m.m.)",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre at kommunane og fylkeskommunane oppfyller pliktene sine etter lov, slik at innbyggjarane får dei tenestene og rettane lova gir dei.",
+    "resultat": "Tilsynsrapport og eventuelt vedtak om pålegg om retting.",
+    "malgruppe": [
+     "kommuner"
+    ],
+    "hjemmel_tekst": "kommuneloven kap. 30 (§ 30-1, § 30-3, § 30-4); opplæringslova § 29-2; barnehageloven § 54; sosialtjenesteloven § 9; barnevernsloven § 17-3 første ledd; forurensningsloven § 48 a; helsetilsynsloven § 4 andre ledd",
+    "skjema_koblet": {
+     "antall": 2
+    }
+   },
+   "hendelse": {
+    "tittel": "Føre tilsyn med kommunen",
+    "type": "kontrolleres",
+    "utfort_av": "forvaltning",
+    "beskrivelse": "Statsforvalteren fører tilsyn med at kommunen eller fylkeskommunen oppfyller lovpålagte plikter, og kan kreve opplysninger og innsyn i saksdokumenter. Tilsynet ender i en rapport og eventuelt pålegg om retting.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringslova § 29-2 første ledd; barnehageloven § 54; sosialtjenesteloven § 9 første ledd; barnevernsloven § 17-3 første ledd; forurensningsloven § 48 a første ledd; helsetilsynsloven § 4 andre ledd; kommuneloven § 30-3 første ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-2023-06-09-30",
+      "eid": "§29-2/ledd-1",
+      "tekst": "Statsforvaltaren kan føre tilsyn med at kommunane og fylkeskommunane oppfyller plikter som dei er pålagde i §§ 1-4 til 1-6, §§ 2-1 til 2-6, kapittel 3 til 4, § 5-1, §§ 5-3 til 5-9, kapittel 6, §§ 7-1 til 7-9, § 8-2, kapittel 9, §§ 10-1 til 10-8, §§ 11-1 til 11-13, §§ 12-2 til 12-5, § 12-7, kapittel 13 til 16, §§ 17-1 til 17-11, kapittel 18-21, § 22-2, § 22-5, § 23-2, kapittel 24 til 25, § 26-1, kapittel 27 til 28 og § 29-4 og i forskrift med heimel i desse paragrafane, og plikta til å ha internkontroll etter kommuneloven § 25-1. Reglane i kommuneloven kapittel 30 gjeld for tilsynsverksemda."
+     },
+     {
+      "kilde": "lov-2005-06-17-64",
+      "eid": "§54/ledd-1",
+      "tekst": "Statsforvalteren fører tilsyn med lovligheten av kommunens og fylkeskommunens oppfyllelse av pliktene de har etter §§ 10, 11 og 53 og kapittel IV, VI og VII med forskrifter, og plikten til å ha internkontroll etter kommuneloven § 25-1. Reglene i kommuneloven kapittel 30 gjelder for tilsynsvirksomheten."
+     },
+     {
+      "kilde": "lov-2009-12-18-131",
+      "eid": "§9/ledd-1",
+      "tekst": "Statsforvalteren skal føre tilsyn med at kommunen oppfyller sine plikter etter kapittel 4, § 13 andre ledd første punktum, tredje ledd, fjerde ledd første punktum og § 16 første ledd. Statsforvalteren skal også føre tilsyn med kommunens internkontroll med pliktene etter kapittel 4, jf. kommuneloven § 25-1."
+     },
+     {
+      "kilde": "lov-2021-06-18-97",
+      "eid": "§17-3/ledd-1",
+      "tekst": "Statsforvalteren skal føre tilsyn med lovligheten av kommunens oppfyllelse av plikter etter kapittel 1 til 15 i denne loven og plikter etter kommuneloven § 25-1. Reglene i kommuneloven kapittel 30 gjelder for denne tilsynsvirksomheten."
+     },
+     {
+      "kilde": "lov-1981-03-13-6",
+      "eid": "§48a/ledd-1",
+      "tekst": "Statsforvalteren kan føre tilsyn med lovligheten av kommunens oppfyllelse av plikter pålagt i eller i medhold av §§ 9, 22, 23, 24, 26, 29, 30, 31, 32 a, 33, 34, 35, 37, 43, 44, 46, 47, 48 og 82 og kommunens internkontroll etter kommuneloven § 25-1 knyttet til disse pliktene."
+     },
+     {
+      "kilde": "lov-2017-12-15-107",
+      "eid": "§4/ledd-2",
+      "tekst": "Statsforvalteren skal føre tilsyn med helse- og omsorgstjenesten og med alt helsepersonell og annet personell i fylket som yter helse- og omsorgstjenester. Statsforvalteren skal føre tilsyn med om tjenestene er i samsvar med det som er bestemt i lover og forskrifter. Når det føres tilsyn med kommunale helse- og omsorgstjenester, skal dette gjøres etter reglene i kommuneloven kapittel 30. I tilknytning til tilsynet skal statsforvalteren gi råd, veiledning og opplysninger som medvirker til at befolkningens behov for helse- og omsorgstjenester blir dekket."
+     },
+     {
+      "kilde": "lov-2018-06-22-83",
+      "eid": "§30-3/ledd-1",
+      "tekst": "Statsforvalteren kan kreve at kommunen eller fylkeskommunen gir opplysninger om enkeltsaker og forhold ved kommunens eller fylkeskommunens virksomhet. Statsforvalteren har rett til innsyn i alle kommunale og fylkeskommunale saksdokumenter og kan kreve at kommunale eller fylkeskommunale organer, folkevalgte og ansatte gir de opplysningene og meldingene som statsforvalteren mener er nødvendige for å gjennomføre tilsyn etter dette kapitlet. Statsforvalteren kan også foreta de undersøkelsene som statsforvalteren mener er nødvendige. Taushetsplikt er ikke til hinder for innsyn og undersøkelser etter dette leddet."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k392",
+   "tjeneste": {
+    "tittel": "Tilsynssak etter anmodning om vurdering av pliktbrot i helse- og omsorgstenesta",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Styrkje pasient- og brukartryggleiken og tilliten til helse- og omsorgstenesta ved at pasientar, brukarar og pårørande kan få mogleg pliktbrot vurdert av tilsynsmyndigheita (helsetilsynsloven § 1).",
+    "resultat": "Tilsynsvurdering med informasjon om korleis saka er følgd opp og eventuelt om det er konstatert pliktbrot (ikkje enkeltvedtak og ikkje klagerett, § 7-4 a sjette ledd).",
+    "malgruppe": [
+     "pasientar, brukarar og pårørande"
+    ],
+    "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-4 og § 7-4 a; helsetilsynsloven § 4 andre ledd",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Få innsyn i saksdokumenta og uttale seg",
+    "type": "be_om_innsyn",
+    "utfort_av": "soker",
+    "beskrivelse": "Den som har bede om tilsyn, får innsyn i relevante saksdokument og høve til å uttale seg, så langt teieplikta ikkje er til hinder.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "pasient- og brukerrettighetsloven § 7-4 a fjerde ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1999-07-02-63",
+      "eid": "§7-4a/ledd-4",
+      "tekst": "Statsforvalteren skal gi den som har fremsatt en anmodning om tilsyn, innsyn i relevante saksdokumenter og anledning til å uttale seg til disse så langt taushetsplikt ikke er til hinder for dette. Det samme gjelder pasient, bruker eller nærmeste pårørende i saker hvor statsforvalteren behandler meldinger om alvorlige hendelser etter § 7-6 i loven her, helsetilsynsloven § 6, spesialisthelsetjenesteloven § 3-3 a, helse- og omsorgstjenesteloven § 12-3 a og tannhelsetjenesteloven § 1-7."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k393",
+   "tjeneste": {
+    "tittel": "Salgsbevilling for alkohol",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Regulere salg av alkohol i butikk.",
+    "resultat": "Salgsbevilling (vanligvis for fire år).",
+    "malgruppe": [
+     "Næringsdrivende"
+    ],
+    "hjemmel_tekst": "alkoholloven § 1-7, § 3-1; § 3-1b (gårdssalg)",
+    "skjema_koblet": {
+     "antall": 645
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om salgsbevilling",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Virksomheten søker kommunen om bevilling til salg av alkoholholdig drikk gruppe 1 (eventuelt utvidet til gårdssalg). Kommunestyret avgjør etter uttalelse fra politi og sosialtjeneste.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "alkoholloven § 1-7 første ledd og § 3-1 andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1989-06-02-27",
+      "eid": "§1-7/ledd-1",
+      "tekst": "Bevilling for salg og skjenking gis av kommunen med mindre det gis statlig bevilling etter kapittel 5. Bevilling for skjenking på tog eller ombord i skip som ikke er omfattet av statlig bevillingsmyndighet etter § 5-2, gis av den kommunen som skipet eller toget har som utgangspunkt for sin virksomhet. Når slik virksomhet har flere kommuner som virkeområde, må bevilling gis av samtlige kommuner."
+     },
+     {
+      "kilde": "lov-1989-06-02-27",
+      "eid": "§3-1/ledd-2",
+      "tekst": "Salg av alkoholholdig drikk gruppe 1 kan bare foretas på grunnlag av kommunal bevilling, tillatelse som nevnt i § 3-1a eller bevilling etter § 3-1b eller § 3-1c. Det gjelder også der salget skal drives av et selskap som helt eller delvis eies av kommunen. Bevillingen gjelder for et bestemt lokale og en bestemt type virksomhet."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k394",
+   "tjeneste": {
+    "tittel": "Frivilligsentral og frivillighetsregister",
+    "gruppe": "kommune",
+    "art": "tilleggstype",
+    "pliktart": "tillegg",
+    "formal": null,
+    "resultat": null,
+    "malgruppe": null,
+    "hjemmel_tekst": null,
+    "skjema_koblet": {
+     "antall": 33,
+     "titler": [
+      {
+       "tittel": "Foreningsregister - registrering/endring",
+       "antall": 7
+      },
+      {
+       "tittel": "Frivilligsentral - registrering som frivillig",
+       "antall": 5
+      },
+      {
+       "tittel": "Foreiningsregister - registrering/endring",
+       "antall": 4
+      },
+      {
+       "tittel": "Registrering som frivillig",
+       "antall": 3
+      },
+      {
+       "tittel": "Adgangskort - kultur og frivillighet",
+       "antall": 2
+      },
+      {
+       "tittel": "Bli frivillig",
+       "antall": 2
+      },
+      {
+       "tittel": "Registrering som frivillig - Jevnaker frivilligsentral",
+       "antall": 1
+      },
+      {
+       "tittel": "Bosetting av flyktninger - Registrering av frivillige",
+       "antall": 1
+      },
+      {
+       "tittel": "Bli frivillig - Årdalstangen frivilligsentral",
+       "antall": 1
+      },
+      {
+       "tittel": "Registreringsskjema for frivillige",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering av frivillige i forbindelse med snøvær januar 2024",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering som frivillig flyktninghjelp",
+       "antall": 1
+      },
+      {
+       "tittel": "Frivilligbørs - påmelding",
+       "antall": 1
+      },
+      {
+       "tittel": "Registrering som frivillig tolk",
+       "antall": 1
+      },
+      {
+       "tittel": "Beredskap: Registrering av frivillige",
+       "antall": 1
+      },
+      {
+       "tittel": "Tausheitsløfte for frivillige i Kinn kommune",
+       "antall": 1
+      }
+     ]
+    }
+   },
+   "hendelse": {
+    "tittel": "Registrere seg som frivillig",
+    "type": "registrere",
+    "utfort_av": "soker",
+    "beskrivelse": "Innbyggeren registrerer seg som frivillig hos frivilligsentralen eller i kommunens beredskap. Frivilligsentralen tar kontakt ved behov.",
+    "grunnlag": "praksis",
+    "hjemmel_tekst": "ingen egen lovhjemmel",
+    "hjemler": []
+   }
+  },
+  {
+   "kort": "k395",
+   "tjeneste": {
+    "tittel": "Mottak av farlig avfall fra husholdninger",
+    "gruppe": "kommune",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre forsvarlig håndtering av farlig avfall.",
+    "resultat": "Mottak.",
+    "malgruppe": [
+     "Husholdninger"
+    ],
+    "hjemmel_tekst": "forurensningsloven § 29 tredje ledd; avfallsforskriften § 11-10 første ledd",
+    "skjema_koblet": {
+     "antall": 1
+    }
+   },
+   "hendelse": {
+    "tittel": "Levere farlig avfall",
+    "type": "annet",
+    "utfort_av": "soker",
+    "beskrivelse": "Husholdningen leverer farlig avfall til kommunens mottak uten vederlag.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "forurensningsloven § 29 tredje ledd; avfallsforskriften § 11-10 første og andre ledd",
+    "hjemler": [
+     {
+      "kilde": "lov-1981-03-13-6",
+      "eid": "§29/ledd-3",
+      "tekst": "Kommunen skal ha anlegg for opplag eller behandling av husholdningsavfall og kloakkslam og ha plikt til å ta imot slikt avfall og slam. Forurensningsmyndigheten kan i forskrift eller i det enkelte tilfellet fastsette at kommunen også skal ha anlegg for og plikt til å ta imot spesialavfall og næringsavfall. Forurensningsmyndigheten kan likeledes fastsette nærmere krav til avfallsanlegget."
+     },
+     {
+      "kilde": "forskrift-2004-06-01-930",
+      "eid": "§11-10/ledd-1",
+      "tekst": "Kommunen skal sørge for at det eksisterer et tilstrekkelig tilbud for mottak av farlig avfall fra husholdninger og virksomheter med mindre mengder farlig avfall i kommunen. Plikten er begrenset til mottak av inntil 1000 kg farlig avfall totalt pr. år pr. avfallsbesitter."
+     },
+     {
+      "kilde": "forskrift-2004-06-01-930",
+      "eid": "§11-10/ledd-2",
+      "tekst": "Ved mottak av farlig avfall fra husholdninger i henhold til plikten i første ledd, skal det ikke tas vederlag. Kommunens kostnader knyttet til håndtering av farlig avfall fra husholdninger skal dekkes gjennom det kommunale avfallsgebyret, jf. forurensningsloven § 34."
+     }
+    ]
+   }
+  },
+  {
+   "kort": "k396",
+   "tjeneste": {
+    "tittel": "Fritak frå vurdering med karakter i framandspråk",
+    "gruppe": "statsforvalter",
+    "art": "master",
+    "pliktart": "plikt",
+    "formal": "Sikre likeverdige opplæringsmoglegheiter for elevar med dysleksi eller spesifikke språkvanskar når individuell tilrettelegging i framandspråk ikkje er nok.",
+    "resultat": "Vedtak om fritak frå vurdering med karakter i framandspråk, eventuelt med dispensasjon frå kravet om talet på eksamenar.",
+    "malgruppe": [
+     "elevar og tidlegare elevar på studieførebuande utdanningsprogram med dysleksi eller spesifikke språkvanskar"
+    ],
+    "hjemmel_tekst": "opplæringsforskrifta § 9-22 tredje ledd",
+    "skjema_koblet": {
+     "antall": 0
+    }
+   },
+   "hendelse": {
+    "tittel": "Søke om fritak fra vurdering med karakter i fremmedspråk",
+    "type": "soke",
+    "utfort_av": "soker",
+    "beskrivelse": "Eleven eller den tidligere eleven søker om fritak. Statsforvalteren avgjør søknaden.",
+    "grunnlag": "lov",
+    "hjemmel_tekst": "opplæringsforskrifta § 9-22 første og tredje ledd",
+    "hjemler": [
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§9-22/ledd-1",
+      "tekst": "Ein elev eller tidlegare elev på studieførebuande utdanningsprogram har rett til fritak frå vurdering med karakter i faget framandspråk dersom eleven oppfyller desse vilkåra: Eleven har dysleksi eller spesifikke språkvanskar, eller dokumenterte vanskar som ligg nær opp til dysleksi eller spesifikke språkvanskar når det gjeld konsekvensar for eleven i faget. Vanskane er av ein slik grad at individuell tilrettelegging ikkje er eller var tilstrekkeleg for å sikre likeverdige opplæringsmoglegheiter."
+     },
+     {
+      "kilde": "forskrift-2024-06-03-900",
+      "eid": "§9-22/ledd-3",
+      "tekst": "Statsforvaltaren avgjer søknader om fritak."
+     }
+    ]
+   }
+  }
+ ]
+}
