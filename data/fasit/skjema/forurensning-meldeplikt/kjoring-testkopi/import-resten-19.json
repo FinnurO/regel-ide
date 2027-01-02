@@ -1,0 +1,163 @@
+{
+ "kall": "POST /api/rettskilder/lovdata {\"datokode\": …} på testkopien (regelide_test, port 5396), 2027-01-02",
+ "kilde": "Lovdatas åpne datasett gjeldende-sentrale-forskrifter.tar.bz2 (NLOD 2.0, kilde: Lovdata), lest fra lokal mappe via RegelIde:Lovdata:LokalArkivmappe, sha256 ae9c377b5df942e91af8fa24cf93cf0d5c6807b1a74d0da7a2f81c8e017a9e7a",
+ "svar": "201 for alle",
+ "forskrifter": [
+  {
+   "datokode": "FOR-2004-03-30-595",
+   "rettskilde_id": "4e0575c4-01bc-4a19-9dae-ced1842cb3db",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 1679,
+   "tittel": "Forskrift om forebygging av, kontroll med og utryddelse av overførbare spongiforme encefalopatier (TSE)"
+  },
+  {
+   "datokode": "FOR-2005-04-12-319",
+   "rettskilde_id": "c7ae9d8e-5cff-4ab8-8f70-1fd5d4299032",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 1063,
+   "tittel": "Forskrift om tilsetningsstoffer til bruk i fôrvarer"
+  },
+  {
+   "datokode": "FOR-2008-12-22-1623",
+   "rettskilde_id": "f28debb2-5e94-436f-b49a-aa2844b99195",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 803,
+   "tittel": "Forskrift om næringsmiddelhygiene (næringsmiddelhygieneforskriften)"
+  },
+  {
+   "datokode": "FOR-2010-02-17-187",
+   "rettskilde_id": "3966f9d3-9721-4013-9b61-dc2f0f2bb306",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 2761,
+   "tittel": "Forskrift om ernærings- og helsepåstander om næringsmidler"
+  },
+  {
+   "datokode": "FOR-2010-07-09-1131",
+   "rettskilde_id": "91afc88f-3dd5-4f32-bc6e-6893306d94dc",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 256,
+   "tittel": "Forskrift om sporbarhet og merking av storfekjøtt"
+  },
+  {
+   "datokode": "FOR-2011-06-06-668",
+   "rettskilde_id": "bcc73851-12fc-4869-942c-d6571f30849d",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 573,
+   "tittel": "Forskrift om tilsetningsstoffer til næringsmidler"
+  },
+  {
+   "datokode": "FOR-2013-03-21-370",
+   "rettskilde_id": "a5938405-0711-48da-86af-204219f990f7",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 4015,
+   "tittel": "Forskrift om vin (vinforskriften)"
+  },
+  {
+   "datokode": "FOR-2013-04-08-391",
+   "rettskilde_id": "b5b2674a-0002-4301-8401-9e7be452cb9c",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 725,
+   "tittel": "Forskrift om kosmetikk og kroppspleieprodukter"
+  },
+  {
+   "datokode": "FOR-2016-09-14-1064",
+   "rettskilde_id": "163f55b6-bbb4-4f20-9e6c-7524ecaa7d03",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 3446,
+   "tittel": "Forskrift om animalske biprodukter som ikke er beregnet på konsum (animaliebiproduktforskriften)"
+  },
+  {
+   "datokode": "FOR-2017-07-25-1215",
+   "rettskilde_id": "d040e197-b1f3-41b8-866f-853f7d3f84b0",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 545,
+   "tittel": "Forskrift om ny mat"
+  },
+  {
+   "datokode": "FOR-2018-06-22-954",
+   "rettskilde_id": "eba32a32-650e-45b5-ace3-51ad258e4605",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 224,
+   "tittel": "Forskrift om pakkereiser og reisegaranti mv. (pakkereiseforskriften)"
+  },
+  {
+   "datokode": "FOR-2020-03-03-704",
+   "rettskilde_id": "2533015c-cf88-4da8-b829-594b0c5d7f58",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 1929,
+   "tittel": "Forskrift om offentlig kontroll for å sikre etterlevelse av regelverket for mat, fôr, plantevernmidler, dyrehelse og dyrevelferd"
+  },
+  {
+   "datokode": "FOR-2020-03-09-720",
+   "rettskilde_id": "1f62dcfd-dfd8-422c-8109-7bb89ae7d7bf",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 1517,
+   "tittel": "Forskrift om offentlig kontroll – animalsk produksjon, forordning (EU) 2019/624 og forordning (EU) 2019/627"
+  },
+  {
+   "datokode": "FOR-2020-12-11-2730",
+   "rettskilde_id": "d9748fb7-64df-40f3-b1eb-f5662e057173",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 53,
+   "tittel": "Forskrift om retningslinjer og rapport om godtgjørelse for ledende personer"
+  },
+  {
+   "datokode": "FOR-2021-03-01-622",
+   "rettskilde_id": "eecbe6b7-4c83-4501-8086-48aebd290891",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 45,
+   "tittel": "Forskrift om menerstatning ved pasientskader"
+  },
+  {
+   "datokode": "FOR-2021-06-16-2130",
+   "rettskilde_id": "78480fb4-9109-411e-bee8-53191a2d8bad",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 84,
+   "tittel": "Forskrift om krav til nettoinnhold i ferdigpakninger"
+  },
+  {
+   "datokode": "FOR-2024-03-06-538",
+   "rettskilde_id": "36c03b62-c713-4e9f-8755-afc037fd82b3",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 1816,
+   "tittel": "Forskrift om EU-gjødselvarer (EU-gjødselvareforskriften)"
+  },
+  {
+   "datokode": "FOR-2024-05-13-850",
+   "rettskilde_id": "359473cc-d04d-4127-b0db-757ad1a67703",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 89,
+   "tittel": "Sysselmesterens retningslinjer for skytevåpen og beskyttelses- og skremmemidler mot isbjørn"
+  },
+  {
+   "datokode": "FOR-2025-03-07-529",
+   "rettskilde_id": "067ee4d0-2929-4015-8d53-2718a777f85e",
+   "importrolle": "primaer",
+   "entitetsstatus": "gjeldende",
+   "noder": 392,
+   "tittel": "Forskrift om studium ved Fagskulen Vestland"
+  }
+ ],
+ "lovdata_importstatus_etter": {
+  "importert": 5895,
+  "ikke_importert": 0
+ }
+}

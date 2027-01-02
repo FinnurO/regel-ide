@@ -175,7 +175,8 @@ public class AvslutningsnodeKonverteringTests
     {
         var ex = Assert.Throws<NotSupportedException>(() => Konverter(
             "<article class=\"legalP\" id=\"kapittel-11-paragraf-3-ledd-1\">Innledning:" +
-            Liste("kapittel-11-paragraf-3-ledd-1", "a") + "<figure>ukjent</figure></article>"));
+            Liste("kapittel-11-paragraf-3-ledd-1", "a") + "<canvas>ukjent</canvas></article>"));
+        // [ENDRET, 2027-01-02] Var <figure>, som nå er et kjent element (figur i løpeteksten, FOR-2021-06-16-2130).
         Assert.Contains("Ingen gjettet fallback", ex.Message);
     }
 

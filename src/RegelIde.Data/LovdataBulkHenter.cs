@@ -11,7 +11,11 @@ namespace RegelIde.Data;
 /// proveniens og filnavnkonvensjonen dette bygger på). Laster ned hele arkivet (~5,8/20 MB) og
 /// plukker ut én fil per kall — ingen caching av arkivet ennå, se src/README.md for merknad om det.
 /// </summary>
-public sealed partial class LovdataBulkHenter(HttpClient http)
+/// <param name="lokalArkivmappe">[Ny, 2027-01-01] Valgfri mappe med arkivfiler lastet ned fra de samme URL-ene
+/// (<c>RegelIde:Lovdata:LokalArkivmappe</c>). Er den satt, leses arkivet fra <c>&lt;mappe&gt;/&lt;filnavnet i URL-en&gt;</c> i stedet
+/// for å lastes ned. Innholdet og hele importen er ellers de samme. Brukt til å importere de seks forskriftene på testkopien fra én
+/// nedlasting av det åpne datasettet, i stedet for én per kall. Mangler fila, kastes det. Da lastes ingenting ned i stedet.</param>
+public sealed partial class LovdataBulkHenter(HttpClient http, string? lokalArkivmappe = null)
 {
     private const string LoverUrl = "https://api.lovdata.no/v1/publicData/get/gjeldende-lover.tar.bz2";
     private const string ForskrifterUrl = "https://api.lovdata.no/v1/publicData/get/gjeldende-sentrale-forskrifter.tar.bz2";
@@ -51,7 +55,7 @@ public sealed partial class LovdataBulkHenter(HttpClient http)
 
         // SharpCompress trenger en seekbar strøm for å kjenne igjen tar.bz2-formatet — HttpClients
         // nettverksstrøm er det ikke, så hele arkivet (≤ ~20 MB) lastes ned til minnet først.
-        var arkivBytes = await http.GetByteArrayAsync(arkivUrl, ct);
+        var arkivBytes = await HentArkivAsync(arkivUrl, ct);
         using var arkivStrøm = new MemoryStream(arkivBytes);
         using var leser = ReaderFactory.Open(arkivStrøm);
         while (leser.MoveToNextEntry())
@@ -104,7 +108,7 @@ public sealed partial class LovdataBulkHenter(HttpClient http)
     {
         foreach (var arkivUrl in arkivUrler)
         {
-            var arkivBytes = await http.GetByteArrayAsync(arkivUrl, ct);
+            var arkivBytes = await HentArkivAsync(arkivUrl, ct);
             using var arkivStrøm = new MemoryStream(arkivBytes);
             using var leser = ReaderFactory.Open(arkivStrøm);
             while (leser.MoveToNextEntry())
@@ -190,6 +194,19 @@ public sealed partial class LovdataBulkHenter(HttpClient http)
     /// <see cref="HentAlleDokumenterAsync"/>. Brukt av <see cref="LovtidendImportTjeneste"/>.</summary>
     public IAsyncEnumerable<(string Datokode, string Type, string Html)> HentLovtidendDokumenterAsync(CancellationToken ct = default) =>
         HentArkivEntrierAsync(LovtidendAvd1Urler, ct);
+
+    private async Task<byte[]> HentArkivAsync(string arkivUrl, CancellationToken ct)
+    {
+        if (lokalArkivmappe is null) return await http.GetByteArrayAsync(arkivUrl, ct);
+
+        var fil = Path.Combine(lokalArkivmappe, Path.GetFileName(new Uri(arkivUrl).AbsolutePath));
+        if (!File.Exists(fil))
+        {
+            throw new InvalidOperationException(
+                $"RegelIde:Lovdata:LokalArkivmappe er satt, men '{fil}' finnes ikke. Ingen stille nedlasting i stedet.");
+        }
+        return await File.ReadAllBytesAsync(fil, ct);
+    }
 
     private static (string ArkivUrl, string Dato, int Løpenummer) TolkDatokode(string datokode)
     {

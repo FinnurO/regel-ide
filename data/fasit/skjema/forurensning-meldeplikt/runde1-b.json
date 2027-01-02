@@ -1,0 +1,260 @@
+{
+  "del": "1",
+  "jurist": "b",
+  "runde": 1,
+  "vurdert_av": "ki-jurist",
+  "vurderinger": [
+    {
+      "id": "fm001",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 26. § 26-8 første ledd pålegger fiskeforedlingsbedrifter som omfattes av kapittel 26 (jf. § 26-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm002",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 30. § 30-11 første ledd pålegger knuseverk og siktestasjoner for pukk, grus, sand og singel (jf. § 30-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet, blant annet støyvurdering for pukkverk nærmere enn 200 meter fra nabo."
+    },
+    {
+      "id": "fm003",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 24. § 24-11 første ledd pålegger den ansvarlige for asfaltverk som omfattes av kapittel 24 (inntil 200 tonn vegmasse per time, jf. § 24-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm004",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 29. § 29-11 første ledd pålegger virksomheter med mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner, inkludert skipsverft (jf. § 29-1), å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet. Beskrivelsen på kortet gjengir virkeområdet i kapittel 28, men navnet og filnavnet viser at skjemaet er meldeskjemaet for kapittel 29, så § 29-11 er riktig hjemmel."
+    },
+    {
+      "id": "fm005",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 33. § 33-16 første og annet ledd pålegger virksomheter som produserer fabrikkbetong, betongvarer og betongelementer (jf. § 33-1) å sende melding til statsforvalteren før oppstart, ved endringer og nedlegging og for eksisterende virksomheter, og tredje ledd angir minsteinnholdet."
+    },
+    {
+      "id": "fm006",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 30. § 30-11 første ledd pålegger knuseverk og siktestasjoner for pukk, grus, sand og singel (jf. § 30-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet, blant annet støyvurdering for pukkverk nærmere enn 200 meter fra nabo."
+    },
+    {
+      "id": "fm007",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 26. § 26-8 første ledd pålegger fiskeforedlingsbedrifter som omfattes av kapittel 26 (jf. § 26-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm008",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 29. § 29-11 første ledd pålegger virksomheter med mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner, inkludert skipsverft (jf. § 29-1), å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm009",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 30. § 30-11 første ledd pålegger knuseverk og siktestasjoner for pukk, grus, sand og singel (jf. § 30-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet, blant annet støyvurdering for pukkverk nærmere enn 200 meter fra nabo."
+    },
+    {
+      "id": "fm010",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 28. § 28-7 første ledd pålegger virksomheter med kjemisk/elektrolytisk overflatebehandling som omfattes av kapittel 28 (jf. § 28-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm011",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 27. § 27-4 annet ledd pålegger forbrenningsanlegg på 1–50 MW (jf. § 27-2) å sende melding med opplysningene i vedlegg 1 før oppstart, og fjerde ledd gir meldeplikt for eksisterende anlegg; statsforvalteren er myndighet etter § 27-20."
+    },
+    {
+      "id": "fm012",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 28. § 28-7 første ledd pålegger virksomheter med kjemisk/elektrolytisk overflatebehandling som omfattes av kapittel 28 (jf. § 28-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm013",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 28. § 28-7 første ledd pålegger virksomheter med kjemisk/elektrolytisk overflatebehandling som omfattes av kapittel 28 (jf. § 28-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm014",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 24. § 24-11 første ledd pålegger den ansvarlige for asfaltverk som omfattes av kapittel 24 (inntil 200 tonn vegmasse per time, jf. § 24-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm015",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 26. § 26-8 første ledd pålegger fiskeforedlingsbedrifter som omfattes av kapittel 26 (jf. § 26-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm016",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 27. § 27-4 annet ledd pålegger forbrenningsanlegg på 1–50 MW (jf. § 27-2) å sende melding med opplysningene i vedlegg 1 før oppstart, og fjerde ledd gir meldeplikt for eksisterende anlegg; statsforvalteren er myndighet etter § 27-20. Navnet bruker den eldre kapitteltittelen («rene brensler»), men meldeplikten for anlegg på 1–50 MW følger i dag av § 27-4."
+    },
+    {
+      "id": "fm017",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 28. § 28-7 første ledd pålegger virksomheter med kjemisk/elektrolytisk overflatebehandling som omfattes av kapittel 28 (jf. § 28-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm018",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 33. § 33-16 første og annet ledd pålegger virksomheter som produserer fabrikkbetong, betongvarer og betongelementer (jf. § 33-1) å sende melding til statsforvalteren før oppstart, ved endringer og nedlegging og for eksisterende virksomheter, og tredje ledd angir minsteinnholdet."
+    },
+    {
+      "id": "fm019",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 30. § 30-11 første ledd pålegger knuseverk og siktestasjoner for pukk, grus, sand og singel (jf. § 30-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet, blant annet støyvurdering for pukkverk nærmere enn 200 meter fra nabo."
+    },
+    {
+      "id": "fm020",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 29. § 29-11 første ledd pålegger virksomheter med mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner, inkludert skipsverft (jf. § 29-1), å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm021",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 27. § 27-4 annet ledd pålegger forbrenningsanlegg på 1–50 MW (jf. § 27-2) å sende melding med opplysningene i vedlegg 1 før oppstart, og fjerde ledd gir meldeplikt for eksisterende anlegg; statsforvalteren er myndighet etter § 27-20."
+    },
+    {
+      "id": "fm022",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 24. § 24-11 første ledd pålegger den ansvarlige for asfaltverk som omfattes av kapittel 24 (inntil 200 tonn vegmasse per time, jf. § 24-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm023",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 24. § 24-11 første ledd pålegger den ansvarlige for asfaltverk som omfattes av kapittel 24 (inntil 200 tonn vegmasse per time, jf. § 24-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm024",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 27. § 27-4 annet ledd pålegger forbrenningsanlegg på 1–50 MW (jf. § 27-2) å sende melding med opplysningene i vedlegg 1 før oppstart, og fjerde ledd gir meldeplikt for eksisterende anlegg; statsforvalteren er myndighet etter § 27-20."
+    },
+    {
+      "id": "fm025",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 29. § 29-11 første ledd pålegger virksomheter med mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner, inkludert skipsverft (jf. § 29-1), å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm026",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 27. § 27-4 annet ledd pålegger forbrenningsanlegg på 1–50 MW (jf. § 27-2) å sende melding med opplysningene i vedlegg 1 før oppstart, og fjerde ledd gir meldeplikt for eksisterende anlegg; statsforvalteren er myndighet etter § 27-20. Navnet bruker den eldre kapitteltittelen («rene brensler»), men meldeplikten for anlegg på 1–50 MW følger i dag av § 27-4."
+    },
+    {
+      "id": "fm027",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 30. § 30-11 første ledd pålegger knuseverk og siktestasjoner for pukk, grus, sand og singel (jf. § 30-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet, blant annet støyvurdering for pukkverk nærmere enn 200 meter fra nabo."
+    },
+    {
+      "id": "fm028",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 29. § 29-11 første ledd pålegger virksomheter med mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner, inkludert skipsverft (jf. § 29-1), å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm029",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 27. § 27-4 annet ledd pålegger forbrenningsanlegg på 1–50 MW (jf. § 27-2) å sende melding med opplysningene i vedlegg 1 før oppstart, og fjerde ledd gir meldeplikt for eksisterende anlegg; statsforvalteren er myndighet etter § 27-20."
+    },
+    {
+      "id": "fm030",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 29. § 29-11 første ledd pålegger virksomheter med mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner, inkludert skipsverft (jf. § 29-1), å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm031",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 26. § 26-8 første ledd pålegger fiskeforedlingsbedrifter som omfattes av kapittel 26 (jf. § 26-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet. Beskrivelsen (50 tonn råstoff per år, inntil 75 tonn per døgn, utslipp til sjø) svarer til virkeområdet i § 26-1."
+    },
+    {
+      "id": "fm032",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 28. § 28-7 første ledd pålegger virksomheter med kjemisk/elektrolytisk overflatebehandling som omfattes av kapittel 28 (jf. § 28-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm033",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 24. § 24-11 første ledd pålegger den ansvarlige for asfaltverk som omfattes av kapittel 24 (inntil 200 tonn vegmasse per time, jf. § 24-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm034",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 27. § 27-4 annet ledd pålegger forbrenningsanlegg på 1–50 MW (jf. § 27-2) å sende melding med opplysningene i vedlegg 1 før oppstart, og fjerde ledd gir meldeplikt for eksisterende anlegg; statsforvalteren er myndighet etter § 27-20. Navnet bruker den eldre kapitteltittelen («rene brensler»), men meldeplikten for anlegg på 1–50 MW følger i dag av § 27-4."
+    },
+    {
+      "id": "fm035",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 28. § 28-7 første ledd pålegger virksomheter med kjemisk/elektrolytisk overflatebehandling som omfattes av kapittel 28 (jf. § 28-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm036",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 33. § 33-16 første og annet ledd pålegger virksomheter som produserer fabrikkbetong, betongvarer og betongelementer (jf. § 33-1) å sende melding til statsforvalteren før oppstart, ved endringer og nedlegging og for eksisterende virksomheter, og tredje ledd angir minsteinnholdet."
+    },
+    {
+      "id": "fm037",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 33. § 33-16 første og annet ledd pålegger virksomheter som produserer fabrikkbetong, betongvarer og betongelementer (jf. § 33-1) å sende melding til statsforvalteren før oppstart, ved endringer og nedlegging og for eksisterende virksomheter, og tredje ledd angir minsteinnholdet."
+    },
+    {
+      "id": "fm038",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 24. § 24-11 første ledd pålegger den ansvarlige for asfaltverk som omfattes av kapittel 24 (inntil 200 tonn vegmasse per time, jf. § 24-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm039",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 24. § 24-11 første ledd pålegger den ansvarlige for asfaltverk som omfattes av kapittel 24 (inntil 200 tonn vegmasse per time, jf. § 24-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm040",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 24. § 24-11 første ledd pålegger den ansvarlige for asfaltverk som omfattes av kapittel 24 (inntil 200 tonn vegmasse per time, jf. § 24-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet."
+    },
+    {
+      "id": "fm041",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 30. § 30-11 første ledd pålegger knuseverk og siktestasjoner for pukk, grus, sand og singel (jf. § 30-1) å sende melding til statsforvalteren før oppstart og ved endringer, og annet ledd angir innholdet, blant annet støyvurdering for pukkverk nærmere enn 200 meter fra nabo."
+    },
+    {
+      "id": "fm042",
+      "hjemmel": "riktig",
+      "riktig_hjemmel": null,
+      "grunnlag": "Skjemaet er meldeskjemaet etter forurensningsforskriften kapittel 33. § 33-16 første og annet ledd pålegger virksomheter som produserer fabrikkbetong, betongvarer og betongelementer (jf. § 33-1) å sende melding til statsforvalteren før oppstart, ved endringer og nedlegging og for eksisterende virksomheter, og tredje ledd angir minsteinnholdet."
+    }
+  ]
+}

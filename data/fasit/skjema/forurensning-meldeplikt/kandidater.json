@@ -1,0 +1,1033 @@
+{
+ "populasjon": 136,
+ "meldepliktparagrafer": {
+  "1": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§1-9",
+  "8": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§8-6",
+  "20": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§20-7",
+  "24": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+  "26": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8",
+  "27": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+  "28": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+  "29": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+  "30": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+  "33": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+ },
+ "per_kapittel": {
+  "24": 8,
+  "26": 7,
+  "27": 8,
+  "28": 7,
+  "29": 7,
+  "30": 8,
+  "33": 8
+ },
+ "kandidater": [
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "024eaf49-8714-4452-9dc3-832870256c7a",
+   "ekstern_id": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-fiskeforedling/",
+   "navn": "Forureining - meldeskjema for fiskeforedlingsverksemder",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 26",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-fiskeforedling/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "handlinger": [
+    "0a9e2fcd-c163-4b3b-958c-8124ae4323cc"
+   ],
+   "kapittel": 26,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "05e43ef2-bd81-49bc-b3d4-88a1b078f498",
+   "ekstern_id": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-mellomstore-forbrenningsanlegg/",
+   "navn": "Forureining - meldeskjema for mellomstore forbrenningsanlegg",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 27",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-mellomstore-forbrenningsanlegg/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "handlinger": [
+    "c6212b4e-e979-4b93-ba53-22f48cb094a2"
+   ],
+   "kapittel": 27,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "0653005c-5601-48cb-9fcb-8ddca464b12b",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-29---mekanisk-overflatebehandling.doc",
+   "navn": "Meldeskjema kapittel - 29 - mekanisk overflatebehandling",
+   "beskrivelse": "Forurensning fra mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner inkludert skipsverft (Word-format).",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-29---mekanisk-overflatebehandling.doc",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "handlinger": [
+    "a7979482-b8ad-4758-aac1-f0792336a6a5"
+   ],
+   "kapittel": 29,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "0aa22847-777f-4e59-b16a-3a2b0a5d9b73",
+   "ekstern_id": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-asfaltverk/",
+   "navn": "Forureining - meldeskjema for asfaltverk",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 24",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-asfaltverk/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "handlinger": [
+    "bea0347b-aa42-434d-9078-ad72c14d9ba7"
+   ],
+   "kapittel": 24,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "1b6fff1b-ff12-4377-a233-8f431455d11d",
+   "ekstern_id": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/melding-etter-forurensningsforskriften-kap.-33---forurensning-fra-produksjon-av-fabrikkbetong-betongvarer-og-betongelementer",
+   "navn": "Melding, forurensningsforskriften kap. 33 - Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/melding-etter-forurensningsforskriften-kap.-33---forurensning-fra-produksjon-av-fabrikkbetong-betongvarer-og-betongelementer",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "handlinger": [
+    "71be4987-29e4-4853-bec1-da1991c5fbac"
+   ],
+   "kapittel": 33,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "24e1279a-f671-4996-8ba4-a923dda38e83",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-bok.docx",
+   "navn": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 29: Forurensning fra mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner inkludert skipsverft (også sprøytemaling/lakkering)",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-bok.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "3422110c-b58d-463a-94e3-069f79c2af8c"
+   ],
+   "kapittel": 29,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "26e2b857-1d8c-4d52-86c4-26c14c02c097",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/6f3d484548b14542aadb39f54b1286b9/meldeskjema-kap.-27---forbrenningsanlegg.docx",
+   "navn": "Meldeskjema kap. 27 – forbrenningsanlegg",
+   "beskrivelse": "Forurensning fra forbrenningsanlegg med nominell tilført termisk effekt fra og med 1 MW og inntil 50 MW ved forbrenning av faste, flytende og gassformige brensler.",
+   "url": "https://www.statsforvalteren.no/contentassets/6f3d484548b14542aadb39f54b1286b9/meldeskjema-kap.-27---forbrenningsanlegg.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "handlinger": [
+    "fa20a7a7-a0a2-4661-aec5-df060e4334d0"
+   ],
+   "kapittel": 27,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "2aeaaa12-abfd-418f-9397-4183cbce15dd",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-33---betongproduksjon.docx",
+   "navn": "Meldeskjema - kapittel 33 - betongproduksjon",
+   "beskrivelse": "Gjelder for virksomhet etter forurensningsforskriftens kapittel 33: Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer (Word-format).",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-33---betongproduksjon.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "handlinger": [
+    "f40c85a1-b523-4cf5-9da7-e2d5f7ceebb5"
+   ],
+   "kapittel": 33,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "2de1b468-7373-4b32-9446-eabf8e0fa200",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-27---mellomstore-forbrenningsanlegg.odt",
+   "navn": "Meldeskjema - kapittel 27 - mellomstore forbrenningsanlegg",
+   "beskrivelse": "Gjelder for virksomhet etter forurensningsforskriftens kapittel 27: Utslipp til luft fra mellomstore forbrenningsanlegg (Word-format).",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-27---mellomstore-forbrenningsanlegg.odt",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "handlinger": [
+    "78bb8f32-49b8-4381-83d2-1571103629a8"
+   ],
+   "kapittel": 27,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "2e82d188-a609-4a85-908b-72709d85f656",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/a9672342b95e439eb60d1b82bef7fc06/meldeskjema-kap.-28---kjemisk-overflatebehandling.docx",
+   "navn": "Meldeskjema kap. 28 - kjemisk overflatebehandling",
+   "beskrivelse": "Forurensning fra virksomheter som driver kjemisk/elektrolytisk overflatebehandling med en avløpsvannmengde på under 100 m3/døgn og/eller virksomheter der totalvolumet av prosessbadene er mindre enn eller lik 30 m3.",
+   "url": "https://www.statsforvalteren.no/contentassets/a9672342b95e439eb60d1b82bef7fc06/meldeskjema-kap.-28---kjemisk-overflatebehandling.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "handlinger": [
+    "da08d19d-b07a-4d06-8a68-a1e9c1cec20b"
+   ],
+   "kapittel": 28,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "31f4c32c-68fc-40a4-938a-5ae18dfe03ba",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-28---kjemisk-elektrolytisk-overflatebehandling.doc",
+   "navn": "Meldeskjema - kapittel 28 - kjemisk elektrolytisk overflatebehandling",
+   "beskrivelse": "Forurensning fra anlegg for kjemisk/ elektrolytisk overflatebehandling (Word-fil).",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-28---kjemisk-elektrolytisk-overflatebehandling.doc",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "handlinger": [
+    "187893cd-ed4e-4b3f-8752-51fa1348a6fb"
+   ],
+   "kapittel": 28,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "34db1f34-5290-40e0-884f-b05e158dc90f",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-nyn.docx",
+   "navn": "Meldeskjema - kap. 24 – asfaltverk - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 24: Forureining frå asfaltverk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-nyn.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "acac703d-1ee9-4031-b301-0d0bc054486e"
+   ],
+   "kapittel": 24,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "4093c60c-287d-4361-9df2-dba04683a98a",
+   "ekstern_id": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-28---kjemiskelektrolytisk-overflatebehandling/",
+   "navn": "Melding, forurensningsforskriften kap. 28 - kjemisk/elektrolytisk overflatebehandling",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-28---kjemiskelektrolytisk-overflatebehandling/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "handlinger": [
+    "87ca05f0-5891-4cd9-857f-73ba727d9300"
+   ],
+   "kapittel": 28,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "56af491a-36e1-41cd-8820-86252269c46a",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsbedrifter-bok.docx",
+   "navn": "Meldeskjema - kap. 26 – fiskeforedlingsbedrifter - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 26: Forurensninger fra fiskeforedlingsbedrifter",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsbedrifter-bok.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "5317e27d-2e7c-4d61-98a5-7df2cf8499e7"
+   ],
+   "kapittel": 26,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "59ee159c-c4f3-423a-a4c9-142ab7e697a8",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-nyn.docx",
+   "navn": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 28: Forureining frå anlegg for kjemisk/ elektrolytisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-nyn.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "50bc3729-e680-4af0-87f2-beaeaa35a8b4"
+   ],
+   "kapittel": 28,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "74b77030-cfcc-4ac6-be66-9e5670c1da76",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/58da627df0384b288f836d5a656e2f42/melding-til-statsforvaltaren-om-verksemd-etter-forureiningsforskrifta-kapittel-33---nynorsk.docx",
+   "navn": "Melding etter kapittel 33 - fabrikkbetong, betongvarer og betongelementer",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/58da627df0384b288f836d5a656e2f42/melding-til-statsforvaltaren-om-verksemd-etter-forureiningsforskrifta-kapittel-33---nynorsk.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "handlinger": [
+    "82b91b31-67a3-4498-b7ac-8dd5e9ce38b9"
+   ],
+   "kapittel": 33,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "75b494ad-966b-47da-b782-c18f30552a42",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/bb0c5d0235fb4388b912c2bfb17bf88f/melding-etter-kapittel-28---kjemisk-og-elektrolytisk-overflatebehandling.docx",
+   "navn": "Melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/bb0c5d0235fb4388b912c2bfb17bf88f/melding-etter-kapittel-28---kjemisk-og-elektrolytisk-overflatebehandling.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "handlinger": [
+    "988473c8-1ec2-4549-9037-966bb2562712"
+   ],
+   "kapittel": 28,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "770d6ff7-b578-4f47-9a0b-bdd8b9514299",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-nordland/dokument-fmno/miljo-og-klima-dokumenter/forurensning/skjema/meldeskjema-til-fm-fra-fiskeforedlingsbedrifter-2021.pdf",
+   "navn": "Fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
+   "beskrivelse": "Skjemaet gjelder for fiskeforedlingsbedrifter som bruker 50 tonn råstoff eller mer per år eller produserer inntil 75 tonn/døgn ferdig produkt og som har utslipp i sjø.",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-nordland/dokument-fmno/miljo-og-klima-dokumenter/forurensning/skjema/meldeskjema-til-fm-fra-fiskeforedlingsbedrifter-2021.pdf",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "handlinger": [
+    "da5d95dc-d2a1-48f0-a793-6936441b9a63"
+   ],
+   "kapittel": 26,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "77889988-f4f6-4735-a31c-0fbccfc508f1",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/b15a41d08158446e8ad7915daec4f592/melding-etter-kapittel-27-forbrenning-av-rene-brensler_.docx",
+   "navn": "Melding etter kapittel 27, forbrenning av rene brensler",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/b15a41d08158446e8ad7915daec4f592/melding-etter-kapittel-27-forbrenning-av-rene-brensler_.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "handlinger": [
+    "a01aacfd-b474-4068-8ca4-ffa8153890a5"
+   ],
+   "kapittel": 27,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "79dd8b52-9839-4305-a792-6b54a5085ba2",
+   "ekstern_id": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-30---produksjon-av-pukk-grus-sand-og-singel/",
+   "navn": "Melding, forurensningsforskriften kap. 30 - produksjon av pukk, grus, sand og singel",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-30---produksjon-av-pukk-grus-sand-og-singel/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "handlinger": [
+    "175f4fc2-6132-48ef-8031-a490601d9bbf"
+   ],
+   "kapittel": 30,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "7f0060ae-6318-4922-a57e-14f25b6fcd3e",
+   "ekstern_id": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-29---mekanisk-overflatebehandling-og-vedlikehold-av-metallkonstruksjoner/",
+   "navn": "Melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-29---mekanisk-overflatebehandling-og-vedlikehold-av-metallkonstruksjoner/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "handlinger": [
+    "93312ae0-b77f-4134-b5b8-0672a91f7ac3"
+   ],
+   "kapittel": 29,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "7fba5add-b2e1-41fe-84a3-49b2a83241c5",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-bok.docx",
+   "navn": "Meldeskjema - kap. 24 – asfaltverk - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 24: Forurensninger fra asfaltverk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-bok.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "ffd6b72e-467c-4a47-a6dd-7903edbefa45"
+   ],
+   "kapittel": 24,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "81270224-5511-46af-90e4-395736e337a0",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/8b26e6aff0724c7ebbe8346923515258/melding-etter-kapittel-29---mekanisk-overflatebehandling-inkludert-skipsverft.docx",
+   "navn": "Melding etter kapittel 29, mekanisk overflatebehandling inkludert skipsverft",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/8b26e6aff0724c7ebbe8346923515258/melding-etter-kapittel-29---mekanisk-overflatebehandling-inkludert-skipsverft.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "handlinger": [
+    "2d5b6eba-6783-4bd2-a8af-e2059f1f040f"
+   ],
+   "kapittel": 29,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "8a2e25eb-e61b-451d-93bc-e7e1290070a8",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/ef93d95be711402d9f397a08e0c19a34/melding-etter-kapittel-24---asfaltverk.docx",
+   "navn": "Melding etter kapittel 24, asfaltverk",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/ef93d95be711402d9f397a08e0c19a34/melding-etter-kapittel-24---asfaltverk.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "handlinger": [
+    "5eae1665-5ab6-4977-a222-68ba7d965567"
+   ],
+   "kapittel": 24,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "900e5a0b-cd70-49e5-ba2f-19ad44fee53f",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/61abdbcdf3fc4445b92a121168dbf4ee/meldeskjema-kap.-29---mekanisk-overflatebehandling.docx",
+   "navn": "Meldeskjema kap. 29 - mekanisk overflatebehandling",
+   "beskrivelse": "Forurensning fra virksomheter som driver kjemisk/elektrolytisk overflatebehandling med en avløpsvannmengde på under 100 m3/døgn og/eller virksomheter der totalvolumet av prosessbadene er mindre enn eller lik 30 m3.",
+   "url": "https://www.statsforvalteren.no/contentassets/61abdbcdf3fc4445b92a121168dbf4ee/meldeskjema-kap.-29---mekanisk-overflatebehandling.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "handlinger": [
+    "ec3f4590-27f9-436f-9689-079d2d026c3a"
+   ],
+   "kapittel": 29,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "9770f4bb-5cd9-4b21-9663-4ff9e2ae69a4",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/64b10add6aae4d889e4f2eb0c13a8939/melding-etter-kapittel-26---fiskeforedlingsbedrifter.docx",
+   "navn": "Melding etter kapittel 26, fiskeforedlingsbedrifter",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/64b10add6aae4d889e4f2eb0c13a8939/melding-etter-kapittel-26---fiskeforedlingsbedrifter.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "handlinger": [
+    "5b04a530-40af-4bba-9ea5-8f7f17acd957"
+   ],
+   "kapittel": 26,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "9d4e45b5-b357-45aa-9864-4530e5a241e7",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-30-pukkverk-nyn.docx",
+   "navn": "Meldeskjema - kap. 30 - pukkverk - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 30: Forureining frå produksjon av pukk, grus, sand og singel",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-30-pukkverk-nyn.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "fbecff5b-e7dc-4a32-8dcd-f9c53a66244b"
+   ],
+   "kapittel": 30,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "9ef9f392-1810-42a8-94ae-69e44df4aa1b",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/0f7943e213334814bd9290566c3b5545/meldeskjema-kapittel-33.pdf",
+   "navn": "Melding etter forurensningsforskriften kapittel 33",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriften kapittel 33: Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "url": "https://www.statsforvalteren.no/contentassets/0f7943e213334814bd9290566c3b5545/meldeskjema-kapittel-33.pdf",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "handlinger": [
+    "c9eaebba-4992-4635-9c67-d9eb9ddc2751"
+   ],
+   "kapittel": 33,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "aa05471e-53d9-46bb-a4a7-4a7ef6e738ad",
+   "ekstern_id": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-pukk-grus-sand-og-singel/",
+   "navn": "Forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 30",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-pukk-grus-sand-og-singel/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "handlinger": [
+    "e9f8ee2f-255c-46ba-8fb3-d90c7d544ca4"
+   ],
+   "kapittel": 30,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "aa576d71-0db7-4124-9e06-0ebf38552b69",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/fiskeforedlingsbedrifter/melding-til-statsforvalteren-om-virksomhet-etter-forurensningsforskriften-kapittel-26.docx",
+   "navn": "Meldeskjema - kapittel 26 - fiskeforedlingsbedrifter",
+   "beskrivelse": "Gjelder for virksomheter etter kapittel 26 - Forurensninger fra fiskeforedlingsbedrifter",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/fiskeforedlingsbedrifter/melding-til-statsforvalteren-om-virksomhet-etter-forurensningsforskriften-kapittel-26.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "handlinger": [
+    "61112b15-4c23-4df0-bd9a-81bd6254e748"
+   ],
+   "kapittel": 26,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "abb5a66b-54fe-41b5-a96d-d709c3168ab1",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/71acbfae3e40443591593c912a60db7c/meldeskjema-kapittel-24.pdf",
+   "navn": "Melding etter forurensningsforskriften kapittel 24",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriften kapittel 24: Forurensninger fra asfaltverk",
+   "url": "https://www.statsforvalteren.no/contentassets/71acbfae3e40443591593c912a60db7c/meldeskjema-kapittel-24.pdf",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "handlinger": [
+    "08ba95a0-4a84-4c56-9f5a-9b9f8e265b00"
+   ],
+   "kapittel": 24,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "b79525b5-6d87-4438-80ab-61387018fa66",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-27-mellomstore-forbrenningsanlegg-nyn.docx",
+   "navn": "Meldeskjema - kap. 27 - mellomstore forbrenningsanlegg - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 27: Utslepp til luft frå mellomstore forbrenningsanlegg",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-27-mellomstore-forbrenningsanlegg-nyn.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "4510c86e-648d-4a90-b3f4-7759cd2fb6a5"
+   ],
+   "kapittel": 27,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "bed37937-927a-4a37-a14e-1cd6fc5663da",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/12b981391c6b4a5ba8108565773ae726/melding-etter-kapittel-30---pukk-grus-sand-og-singel2.doc",
+   "navn": "Melding etter kapittel 30 - pukk, grus, sand & singel",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/12b981391c6b4a5ba8108565773ae726/melding-etter-kapittel-30---pukk-grus-sand-og-singel2.doc",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I MØRE OG ROMSDAL"
+   ],
+   "handlinger": [
+    "3f612c36-1707-4e7c-b90b-df8d0590238b"
+   ],
+   "kapittel": 30,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "bfa739bf-a57b-415a-9473-ffb11ebc61a6",
+   "ekstern_id": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-kjemisk-og-elektrolytisk-overflatebehandling/",
+   "navn": "Forureining - meldeskjema for kjemisk og elektrolytisk overflatebehandling",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 28",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-kjemisk-og-elektrolytisk-overflatebehandling/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "handlinger": [
+    "a5b61873-ae97-4e4c-890a-74a7ae240b34"
+   ],
+   "kapittel": 28,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "c00073f2-8380-4d1b-a15c-da388d8be346",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/0db347e91dd84bb8ae84b4280e8587f0/meldeskjema-kapittel-30.pdf",
+   "navn": "Melding etter forurensningsforskriften kapittel 30",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriften kapittel 30: Forurensninger fra produksjon av pukk, grus, sand og singel",
+   "url": "https://www.statsforvalteren.no/contentassets/0db347e91dd84bb8ae84b4280e8587f0/meldeskjema-kapittel-30.pdf",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "handlinger": [
+    "aa8805a7-f2ba-4c25-bb1b-991429db1285"
+   ],
+   "kapittel": 30,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "c0f62589-e1cb-484c-9610-1a4112782f6c",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/ec827ab35e76459f84bf89d0aa8e0fab/meldeskjema-kap.-26---fiskeforedling-2020.docx",
+   "navn": "Meldeskjema kap. 26 - fiskeforedling",
+   "beskrivelse": "Forurensinger fra virksomheter som foredler fisk, skjell, bløtdyr og skalldyr og som benytter 50 tonn råstoff pr. år eller mer og har utslipp til sjø.",
+   "url": "https://www.statsforvalteren.no/contentassets/ec827ab35e76459f84bf89d0aa8e0fab/meldeskjema-kap.-26---fiskeforedling-2020.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "handlinger": [
+    "d747ea45-7a48-4bd4-827c-4203a466918a"
+   ],
+   "kapittel": 26,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "c4dea349-3023-4ca1-be31-a1353a555eec",
+   "ekstern_id": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-fabrikkbetong-betongvarer-og-betongelement/",
+   "navn": "Forureining - meldeskjema for betongproduksjon",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 33",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-fabrikkbetong-betongvarer-og-betongelement/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "handlinger": [
+    "ee594638-495a-49fc-90d6-6a8693e6079c"
+   ],
+   "kapittel": 33,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "c58da897-1a48-4833-a08f-7c73caf515a7",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-30---pukkverk.docx",
+   "navn": "Meldeskjema kap. 30: Pukkverk",
+   "beskrivelse": "Forurensning fra stasjonære og midlertidige/mobile knuseverk samt siktestasjoner som produserer pukk, grus, sand og singel.",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-30---pukkverk.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "handlinger": [
+    "50f94219-ab7b-4840-8a64-c960ecf56e67"
+   ],
+   "kapittel": 30,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "c801bb37-6765-4edc-8acb-77367ea180f1",
+   "ekstern_id": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-27---forbrenning-av-rene-brensler/",
+   "navn": "Melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 MW",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-27---forbrenning-av-rene-brensler/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "handlinger": [
+    "4709fc6f-6ae8-43eb-93f4-39c92f312b88"
+   ],
+   "kapittel": 27,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "d10fce74-9f59-4f8f-9128-2c7055b0cd4a",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-30-pukkverk-bok.docx",
+   "navn": "Meldeskjema - kap. 30 - pukkverk - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 30: Forurensninger fra produksjon av pukk, grus, sand og singel",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-30-pukkverk-bok.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "0c031c89-f972-486c-9828-9fe1f2a3bb27"
+   ],
+   "kapittel": 30,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "d1f037a8-0225-46eb-9ac1-c9071b3ccc8a",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-bok.docx",
+   "navn": "Meldeskjema – kap. 33 – betong - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 33: Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-bok.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "4ac7fbc0-b654-47c6-80ed-d66472b13d39"
+   ],
+   "kapittel": 33,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "d2160ed4-d806-425c-8879-10a2022d0df5",
+   "ekstern_id": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-skipsverft-og-andre-anlegg-for-mekanisk-overflatebehandling-av-metallkonstruksjonar/",
+   "navn": "Forureining - meldeskjema for skipsverft og andre anlegg for mekanisk overflatebehandling av metallkonstruksjonar",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 29",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-skipsverft-og-andre-anlegg-for-mekanisk-overflatebehandling-av-metallkonstruksjonar/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTAREN I VESTLAND"
+   ],
+   "handlinger": [
+    "96ef6ab9-f43d-4761-9cc9-6e6e37c35d9f"
+   ],
+   "kapittel": 29,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "d30cc7cd-a8f7-48b6-9dd4-f76871066bce",
+   "ekstern_id": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-24---asfaltverk/",
+   "navn": "Melding, forurensningsforskriften kap. 24 - asfaltverk",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-24---asfaltverk/",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I INNLANDET"
+   ],
+   "handlinger": [
+    "9aeee732-072a-45cd-a302-4f17f4265e3c"
+   ],
+   "kapittel": 24,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "d7651f03-4c1a-46aa-8338-fbe3a2029139",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-30---pukkverk.docx",
+   "navn": "Meldeskjema - kapittel 30 - pukkverk",
+   "beskrivelse": "Gjelder for virksomhet etter forurensningsforskriftens kapittel 30: Forurensninger fra produksjon av pukk, grus, sand og singel (Pukkverk). Word-format.",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-30---pukkverk.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "handlinger": [
+    "e7ee8e82-53c8-45d0-beb5-3c57892b4370"
+   ],
+   "kapittel": 30,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "da410576-3954-4ab4-955c-40ee9d21b582",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/24b752d72a1646df8105bf31e5bbb107/sftl---meldeskjema-kap-33-betongproduksjon.docx",
+   "navn": "Meldeskjema kap. 33 – betongverk",
+   "beskrivelse": "Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "url": "https://www.statsforvalteren.no/contentassets/24b752d72a1646df8105bf31e5bbb107/sftl---meldeskjema-kap-33-betongproduksjon.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "handlinger": [
+    "fd800ac2-b5dc-453d-852e-931c57b3b488"
+   ],
+   "kapittel": 33,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "df4c2714-65a4-4087-bdc3-2e355022c075",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-bok.docx",
+   "navn": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 28: Forurensninger fra anlegg for kjemisk/ elektrolytisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-bok.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "dc15c860-e9aa-4925-b3c2-54bf5b8e4a52"
+   ],
+   "kapittel": 28,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "e081800e-1213-402a-9bfa-6fa3b5445024",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-27-mellomstore-forbrenningsanlegg-bok.docx",
+   "navn": "Meldeskjema - kap. 27 - mellomstore forbrenningsanlegg - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 27: Utslipp til luft fra mellomstore forbrenningsanlegg",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-27-mellomstore-forbrenningsanlegg-bok.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "faf62aed-fed9-4cd2-83f5-f3b0c7f1dbbd"
+   ],
+   "kapittel": 27,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "e3adbb08-bffc-40ee-8bf3-1b21fef44e02",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsverksemder-nyn.docx",
+   "navn": "Meldeskjema - kap. 26 - fiskeforedlingsverksemder - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 26: Forureining frå fiskeforedlingsverksemder",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsverksemder-nyn.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "f20e0e7b-9069-4afc-b04e-6ea5611b903a"
+   ],
+   "kapittel": 26,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "e6d12c20-3dd9-4b68-93c5-b08c55d7e3f2",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-nyn.docx",
+   "navn": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 29: Forureining frå mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar inkludert skipsverft (også sprøytemaling/lakkering)",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-nyn.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "655d7fc4-7b6d-4c06-9a0f-903c4dc42616"
+   ],
+   "kapittel": 29,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "eb2255e0-051f-4595-b15b-dd2c98964bf7",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-24---asfaltverk.docx",
+   "navn": "Meldeskjema - kapittel 24 - asfaltverk",
+   "beskrivelse": "Gjelder for virksomhet etter forurensningsforskriftens kapittel 24: Forurensninger fra asfaltverk (Word-format).",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-24---asfaltverk.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS"
+   ],
+   "handlinger": [
+    "b982ea15-1986-453e-9028-1ff68ec5e718"
+   ],
+   "kapittel": 24,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "ede132f3-ea20-4c4d-be0a-c28ed7ecf602",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-nyn.docx",
+   "navn": "Meldeskjema – kap. 33 – betong - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 33: Forureining frå produksjon av fabrikkbetong, betongvarer og betongelement",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-33-betong-nyn.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I VESTFOLD OG TELEMARK"
+   ],
+   "handlinger": [
+    "d1dbc5a1-9f54-4466-9d90-e1f719a3d014"
+   ],
+   "kapittel": 33,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "f07e02b7-8328-480a-8f38-ee682fee6d20",
+   "ekstern_id": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-24---asfaltverk.docx",
+   "navn": "Meldeskjema kap. 24 - asfaltverk",
+   "beskrivelse": "Forurensinger fra stasjonære og mobile asfaltverk",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-24---asfaltverk.docx",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I TRØNDELAG"
+   ],
+   "handlinger": [
+    "3c040914-2710-47b9-a814-85eaedc311a2"
+   ],
+   "kapittel": 24,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11"
+  },
+  {
+   "monster": "forurensningsforskriften-meldeplikt",
+   "kilde": "statsforvalter_tjeneste",
+   "ekstern_kilde_id": "f2667635-6024-461d-b8d7-03ceeb5c5546",
+   "ekstern_id": "https://www.statsforvalteren.no/contentassets/bd147224e7e64541a6b344503122470e/meldeskjema-kapittel-27---statsforvalteren-i-nordland.pdf",
+   "navn": "Melding etter forurensningsforskriften kapittel 27",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriften kapittel 27: Forurensninger fra forbrenning av rene brensler 1-50 MW",
+   "url": "https://www.statsforvalteren.no/contentassets/bd147224e7e64541a6b344503122470e/meldeskjema-kapittel-27---statsforvalteren-i-nordland.pdf",
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "aktor": [
+    "STATSFORVALTEREN I NORDLAND"
+   ],
+   "handlinger": [
+    "f8354dc9-8e30-48e2-9146-bd1537cf0e7d"
+   ],
+   "kapittel": 27,
+   "hjemmel": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+  }
+ ]
+}

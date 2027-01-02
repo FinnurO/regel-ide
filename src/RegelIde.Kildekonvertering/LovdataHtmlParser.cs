@@ -119,7 +119,7 @@ public static partial class LovdataHtmlParser
                 // rundt i det hele tatt.
                 ParseEnListe(child, kontekst.EgenLovEli, ref punktIndeksUtenKapittelEllerParagraf, kontekst, noder, referanser, sortering);
             }
-            else if ((child.Name == "div" && klasse.Contains("indent")) || child.Name == "blockquote")
+            else if ((child.Name == "div" && (klasse.Contains("indent") || HarKlasse(klasse, "box"))) || child.Name == "blockquote")
             {
                 // Samme transparente innrykk-håndtering som i ParseKapittelInnhold — bekreftet ekte også
                 // direkte i documentBody (siterte/innlemmede tekster i en kapittelfri forskrift).
@@ -409,6 +409,7 @@ public static partial class LovdataHtmlParser
         foreach (var href in Lenkemaal(dd, "Hjemmel"))
         {
             var tolket = LovdataHrefTolker.TolkLøpetekstHref(href)
+                ?? LovdataHrefTolker.TolkKapittelHref(href) // [ENDRET, 2027-01-01] hjemmel til et helt kapittel blir dokumentnivå, se metoden
                 ?? throw new FormatException(
                     $"Hjemmel-lenke '{href}' matcher ikke kjent lov/forskrift-href-mønster. Ingen gjettet fallback (§3.3).");
 
@@ -816,6 +817,18 @@ public static partial class LovdataHtmlParser
             return heleOverskriften;
         }
 
+        // [ENDRET, 2027-01-01] Overskriften har et kapittelord og et annet nummer enn data-name. Da står hele overskriften ordrett
+        // som tittel, og nummeret (og eId-en) kommer fra data-name som før. Ingenting fjernes, og ingenting gjettes. Før kastet
+        // dette (kommentaren over, «de resterende 4»). I Lovdatas åpne datasett (2027-01-01) er data-name i disse innlemmede
+        // EU-forordningene tydelig feil: «kap2», «kapL», «kapDE» og «kapLI» for synlig «KAPITTEL VI» og «KAPITTEL I», i
+        // FOR-2013-03-21-370, FOR-2016-09-14-1064, FOR-2017-07-25-1215 og FOR-2020-03-03-704. Er nummeret likt og formen likevel
+        // ukjent, kastes det som før.
+        var synlig = SynligKapittelnummerMønster().Match(heleOverskriften);
+        if (synlig.Success && synlig.Groups[1].Value != nummer)
+        {
+            return heleOverskriften;
+        }
+
         throw new FormatException(
             $"Overskrift '{heleOverskriften}' matcher ingen kjent prefiks-variant for nummer '{nummer}' " +
             "('Kapittel N.'/'Kap. N.'/'Kap N.'/bart tall, med eller uten egen tittel). Ingen gjettet fallback (§3.3).");
@@ -831,6 +844,11 @@ public static partial class LovdataHtmlParser
     /// en NAVNGITT en (f.eks. "gdpr"), se bruken i <see cref="FjernNummerPrefiks"/>.</summary>
     [GeneratedRegex(@"^\d+$|^X{0,3}(IX|IV|V?I{0,3})$")]
     private static partial Regex TallEllerRomertallMønster();
+
+    /// <summary>[Ny, 2027-01-01] Nummeret som står synlig rett etter kapittelordet («KAPITTEL VIFinansiering …» → «VI»), se
+    /// <see cref="FjernNummerPrefiks"/>.</summary>
+    [GeneratedRegex(@"^(?:Kapittel|KAPITTEL|Kap\.|Kap|Kapitel|Avdeling|Chapter|Section|Part|Avsnitt)\.?\s*(\d+|[IVXLCDM]+)")]
+    private static partial Regex SynligKapittelnummerMønster();
 
     private static bool ErTallEllerRomertall(string nummer) =>
         nummer.Length > 0 && TallEllerRomertallMønster().IsMatch(nummer);
@@ -1014,7 +1032,7 @@ public static partial class LovdataHtmlParser
             {
                 ParseEnListe(child, containerEid, ref punktIndeks, kontekst, noder, referanser, sortering);
             }
-            else if ((child.Name == "div" && klasse.Contains("indent")) || child.Name == "blockquote")
+            else if ((child.Name == "div" && (klasse.Contains("indent") || HarKlasse(klasse, "box"))) || child.Name == "blockquote")
             {
                 // Rent visuelt innrykk (bekreftet ekte — sitert/innlemmet EØS-forordningstekst) uten
                 // egen strukturell betydning — transparent: barna behandles som om de lå direkte i
@@ -1055,6 +1073,24 @@ public static partial class LovdataHtmlParser
                 // ren kommentarprosa uten egne paragrafer). Samme rolle/behandling som defaultP på
                 // dokument- og paragraf-nivå (se Parse-metoden og ParseParagraf) — metainformasjon,
                 // ikke selve rettskildeteksten/leddene.
+            }
+            else if (child.Name == "p" && klasse.Contains("leddfortsettelse"))
+            {
+                // [Ny, 2027-01-01] Samme regel som under en paragraf (FortsettForrigeNode), med kapitlet som forelder. Unntak: står det
+                // en merknad (defaultP som ikke ble en node, grenen over) nærmest foran, når vi ser bort fra fotnoter og andre
+                // fortsettelser, fortsetter teksten merknaden, og den hoppes over som merknaden. Målt i Lovdatas åpne datasett
+                // (2027-01-01): EU-konsolideringsmerker («►M7», «◄M98») etter defaultP-avsnitt i vedleggene til FOR-2008-12-22-1623,
+                // FOR-2010-02-17-187, FOR-2011-06-06-668 og FOR-2013-04-08-391.
+                var foran = child.PreviousSibling;
+                while (foran is not null && (foran.NodeType is HtmlNodeType.Text or HtmlNodeType.Comment && string.IsNullOrWhiteSpace(foran.InnerText)
+                    || foran.Name == "footer" && HarKlasse(foran.GetAttributeValue("class", ""), "footnotes")
+                    || foran.Name == "p" && HarKlasse(foran.GetAttributeValue("class", ""), "leddfortsettelse")))
+                    foran = foran.PreviousSibling;
+                var foranErMerknad = foran is { Name: "article" } && ErAvsnittKlasse(foran.GetAttributeValue("class", ""))
+                    && !(ErIVedlegg(container) && HarIkkeTomListe(foran));
+                if (!foranErMerknad)
+                    FortsettForrigeNode(child, containerEid, container.Attributes["id"]?.Value ?? containerEid,
+                        $"kapittel/underinndeling {containerEid}", kontekst, noder, referanser, sortering);
             }
             else if (child.Name == "footer" && klasse.Contains("footnotes"))
             {
@@ -1162,7 +1198,7 @@ public static partial class LovdataHtmlParser
                     ParseLedd(child, eidBase: eid, parentEid: eid, leddIndeks, kontekst, noder, referanser, sortering);
                 }
             }
-            else if ((child.Name == "div" && klasse.Contains("indent")) || child.Name == "blockquote")
+            else if ((child.Name == "div" && (klasse.Contains("indent") || HarKlasse(klasse, "box"))) || child.Name == "blockquote")
             {
                 // Samme transparente innrykk-håndtering som i ParseKapittelInnhold/Parse — bekreftet
                 // ekte og vanlig også direkte under en paragraf (siterte/innlemmede EU-/EØS-tekster,
@@ -1253,42 +1289,7 @@ public static partial class LovdataHtmlParser
                 //     fleste EØS-markører som «◄M4», målt 2026-10-09).
                 //
                 // Alt annet kaster (§3.3) — ikke observert i korpuset.
-                var forrigeIndeks = noder.FindLastIndex(n => n.ParentEid == eid);
-                if (forrigeIndeks < 0)
-                {
-                    throw new NotSupportedException(
-                        $"<p class=\"leddfortsettelse\"> under paragraf {eid} har ingen forutgående ledd/punkt å fortsette. Ingen gjettet fallback (§3.3).");
-                }
-                var forrige = noder[forrigeIndeks];
-                var nyeSegmenter = HentSegmenter(child, kontekst);
-                switch (forrige.NodeType)
-                {
-                    case NodeType.Punkt:
-                        LeggTilAvslutning(eid, kildeId, nyeSegmenter, noder, referanser, sortering);
-                        break;
-                    case NodeType.Avslutning:
-                        TilføyTekst(forrigeIndeks, nyeSegmenter, noder, referanser);
-                        break;
-                    case NodeType.Ledd:
-                        var sisteBarnIndeks = noder.FindLastIndex(n => n.ParentEid == forrige.Eid);
-                        if (sisteBarnIndeks < 0)
-                        {
-                            TilføyTekst(forrigeIndeks, nyeSegmenter, noder, referanser);
-                        }
-                        else if (noder[sisteBarnIndeks].NodeType == NodeType.Avslutning)
-                        {
-                            TilføyTekst(sisteBarnIndeks, nyeSegmenter, noder, referanser);
-                        }
-                        else
-                        {
-                            LeggTilAvslutning(forrige.Eid, forrige.KildeId, nyeSegmenter, noder, referanser, sortering);
-                        }
-                        break;
-                    default:
-                        throw new NotSupportedException(
-                            $"<p class=\"leddfortsettelse\"> under paragraf {eid} følger en {forrige.NodeType}-node ({forrige.Eid}). " +
-                            "Ingen gjettet fallback (§3.3).");
-                }
+                FortsettForrigeNode(child, eid, kildeId, $"paragraf {eid}", kontekst, noder, referanser, sortering);
             }
             else
             {
@@ -1298,6 +1299,55 @@ public static partial class LovdataHtmlParser
         }
 
         foreach (var child in article.ChildNodes) HåndterParagrafBarn(child);
+    }
+
+    /// <summary>
+    /// <c>&lt;p class="leddfortsettelse"&gt;</c> direkte under en paragraf eller et kapittel: fortsettelsestekst for noe som alt er lagt til
+    /// under <paramref name="forelderEid"/>. Målet avgjøres av noden som står foran i parserens egen nodestruktur (se kommentaren ved
+    /// kallet i ParseParagraf). [ENDRET, 2027-01-01] Trukket ut av HåndterParagrafBarn uten endring, og brukt også i ParseKapittelInnhold.
+    /// Der står den i åtte forskrifter i Lovdatas åpne datasett (hentet 2027-01-01) rett etter fotnotene i innlemmet EU-tekst, som
+    /// konsolideringsmerker («◄M66») eller fortsettelser («VEDTATT DENNE FORORDNING:]», «Der:»).
+    /// </summary>
+    private static void FortsettForrigeNode(
+        HtmlNode child, string forelderEid, string forelderKildeId, string beskrivelse, ReferanseKontekst kontekst,
+        List<RettskildeNode> noder, List<RettskildeReferanse> referanser, SorteringsTeller sortering)
+    {
+        var forrigeIndeks = noder.FindLastIndex(n => n.ParentEid == forelderEid);
+        if (forrigeIndeks < 0)
+        {
+            throw new NotSupportedException(
+                $"<p class=\"leddfortsettelse\"> under {beskrivelse} har ingen forutgående ledd/punkt å fortsette. Ingen gjettet fallback (§3.3).");
+        }
+        var forrige = noder[forrigeIndeks];
+        var nyeSegmenter = HentSegmenter(child, kontekst);
+        switch (forrige.NodeType)
+        {
+            case NodeType.Punkt:
+                LeggTilAvslutning(forelderEid, forelderKildeId, nyeSegmenter, noder, referanser, sortering);
+                break;
+            case NodeType.Avslutning:
+                TilføyTekst(forrigeIndeks, nyeSegmenter, noder, referanser);
+                break;
+            case NodeType.Ledd:
+                var sisteBarnIndeks = noder.FindLastIndex(n => n.ParentEid == forrige.Eid);
+                if (sisteBarnIndeks < 0)
+                {
+                    TilføyTekst(forrigeIndeks, nyeSegmenter, noder, referanser);
+                }
+                else if (noder[sisteBarnIndeks].NodeType == NodeType.Avslutning)
+                {
+                    TilføyTekst(sisteBarnIndeks, nyeSegmenter, noder, referanser);
+                }
+                else
+                {
+                    LeggTilAvslutning(forrige.Eid, forrige.KildeId, nyeSegmenter, noder, referanser, sortering);
+                }
+                break;
+            default:
+                throw new NotSupportedException(
+                    $"<p class=\"leddfortsettelse\"> under {beskrivelse} følger en {forrige.NodeType}-node ({forrige.Eid}). " +
+                    "Ingen gjettet fallback (§3.3).");
+        }
     }
 
     private static IEnumerable<Fotnote> ParseFotnoter(HtmlNode footer)
@@ -1393,8 +1443,12 @@ public static partial class LovdataHtmlParser
             // miscHeadline-teksten brukes da som selve punktets Tekst (fortsatt riktig, søkbart innhold)
             // i stedet for at strukturen kastes som en uventet feil. Fortsatt en ekte, uforklart anomali
             // (verken legalP ELLER miscHeadline) skal kaste, ikke stille godtas (§3.3).
-            var misc = listArticle.SelectSingleNode("./span[contains(@class,'miscHeadline')]")
-                ?? throw new FormatException($"Punkt {eid} har ingen nestet <article class=\"legalP\"/\"listLegalP\"/…> og ingen <span class=\"miscHeadline\"> — uventet struktur, ingen gjettet fallback (§3.3).");
+            var misc = listArticle.SelectSingleNode("./span[contains(@class,'miscHeadline')]");
+            if (misc is null)
+            {
+                if (ParsePunktUtenEgenTekst(listArticle, eid, parentEid, kildeId, punktIndeks, kontekst, noder, referanser, sortering)) return;
+                throw new FormatException($"Punkt {eid} har ingen nestet <article class=\"legalP\"/\"listLegalP\"/…> og ingen <span class=\"miscHeadline\"> — uventet struktur, ingen gjettet fallback (§3.3).");
+            }
             var miscSegmenter = HentSegmenter(misc, kontekst);
             var miscTekst = KollapsDobleMellomrom(string.Concat(miscSegmenter.Select(s => s.Tekst))).Trim();
             noder.Add(new RettskildeNode
@@ -1424,6 +1478,62 @@ public static partial class LovdataHtmlParser
         // etter underpunktene. Før ble alt limt inn i punktets egen tekst, foran underpunktene i visningen.
         LeggTilNodeMedLister(direkteLegalP, eid, parentEid, NodeType.Punkt, kildeId, punktIndeks.ToString(),
             kontekst, noder, referanser, sortering);
+    }
+
+    /// <summary>
+    /// [Ny, 2027-01-01, forurensningsforskriften m.fl.] Et marginIdArticle-punkt som bare har marginnummeret
+    /// (<c>&lt;span class="data-marginOriginalId"&gt;</c>) og eventuelt én eller flere lister direkte under seg, uten
+    /// legalP og uten miscHeadline. Begge formene er bekreftet i Lovdatas åpne datasett «gjeldende sentrale forskrifter»
+    /// (hentet 2027-01-01), i seks forskrifter som tidligere ikke lot seg importere:
+    /// <list type="bullet">
+    /// <item>Nummer og liste: forurensningsforskriften kap. 36 vedlegg I punkt «6.4.» er
+    /// <c>&lt;span class="data-marginOriginalId"&gt;6.4.&lt;/span&gt;&lt;ol&gt;…a.–c.…&lt;/ol&gt;</c>. Punktet har ingen
+    /// egen innledning, bare underpunkter. Samme form: FOR-2017-04-19-674 § 2 (2-1) og FOR-2000-03-28-305.</item>
+    /// <item>Bare nummer: FOR-2013-11-22-1404 «2.2.», FOR-2014-07-01-1099 «2.2.1.1» og FOR-2006-05-12-545 «Vedlegg».
+    /// Lovdata har et nummerert punkt uten tekst. Punktet tas med, slik at nummerrekken i kilden er hel.</item>
+    /// </list>
+    /// Punktet får tom egen tekst (som 164 punkter i basen alt har), og listene blir underpunkter via
+    /// <see cref="ParseEnListe"/>, samme som for et legalP med liste. Marginnummeret tas ikke inn i teksten, akkurat som
+    /// når marginIdArticle har legalP-barn. Det legges ikke til tekst som ikke står i kilden. Står det noe annet enn
+    /// marginnummer, lister og whitespace direkte i punktet, returneres <c>false</c>, og kalleren kaster som før (§3.3).
+    /// </summary>
+    private static bool ParsePunktUtenEgenTekst(
+        HtmlNode punktArticle, string eid, string parentEid, string kildeId, int punktIndeks, ReferanseKontekst kontekst,
+        List<RettskildeNode> noder, List<RettskildeReferanse> referanser, SorteringsTeller sortering)
+    {
+        var lister = new List<HtmlNode>();
+        foreach (var barn in punktArticle.ChildNodes)
+        {
+            if (barn.NodeType == HtmlNodeType.Text && string.IsNullOrWhiteSpace(HtmlEntity.DeEntitize(barn.InnerText))) continue;
+            if (barn.NodeType == HtmlNodeType.Comment) continue;
+            if (barn.NodeType != HtmlNodeType.Element) return false;
+            if (barn.Name == "span" && HarKlasse(barn.GetAttributeValue("class", ""), "data-marginOriginalId")) continue;
+            if (barn.Name is "ul" or "ol" && HarKlasse(barn.GetAttributeValue("class", ""), "defaultList")
+                && barn.SelectNodes("./li") is { Count: > 0 })
+            {
+                lister.Add(barn);
+                continue;
+            }
+            return false;
+        }
+
+        noder.Add(new RettskildeNode
+        {
+            Eid = eid,
+            ParentEid = parentEid,
+            KildeId = kildeId,
+            NodeType = NodeType.Punkt,
+            Nummer = punktIndeks.ToString(),
+            Tekst = "",
+            TekstHash = LovdataIdentifikatorer.BeregnTekstHash(""),
+            Segmenter = [],
+            SorteringsRekkefolge = sortering.Neste(),
+        });
+
+        var underpunktIndeks = 0;
+        foreach (var liste in lister)
+            ParseEnListe(liste, eid, ref underpunktIndeks, kontekst, noder, referanser, sortering);
+        return true;
     }
 
     /// <summary>
@@ -1498,7 +1608,7 @@ public static partial class LovdataHtmlParser
             // alkoholforskriften) — bare når det allerede står tekst i bøtta, slik at en avslutning ikke
             // starter med et mellomrom.
             if (i > 0 && Gjeldende().Count > 0) Gjeldende().Add(new TekstSegment(" ", null, false));
-            foreach (var child in containere[i].ChildNodes)
+            foreach (var child in UtenSpråkomslag(containere[i]))
             {
                 if (child.NodeType == HtmlNodeType.Element && child.Name is "ul" or "ol"
                     && child.SelectNodes("./li") is { Count: > 0 })
@@ -1721,6 +1831,28 @@ public static partial class LovdataHtmlParser
     /// (innledningen eller teksten etter en liste) uten å duplisere elementtabellen under. Oppførselen per
     /// barn er uendret.
     /// </summary>
+    /// <summary>
+    /// [Ny, 2027-01-01] Barna til et ledd eller punkt, der et språkomslag (<c>&lt;div lang="nb"&gt;</c> uten klasse) er byttet ut med sine
+    /// egne barn. Da ser <see cref="DelVedLister"/> også lister som står i et slikt omslag. Bekreftet i Lovdatas åpne datasett (2027-01-01),
+    /// FOR-2025-03-07-529 § 7-1: karakterskalaen står som to lister i <c>&lt;div lang="nb"&gt;</c> og <c>&lt;div lang="en"&gt;</c> inne i
+    /// ett ledd. Omslaget har ingen annen betydning enn språket, og det er ikke noe eget felt for språk i modellen.
+    /// </summary>
+    private static IEnumerable<HtmlNode> UtenSpråkomslag(HtmlNode forelder)
+    {
+        foreach (var barn in forelder.ChildNodes)
+        {
+            if (barn.NodeType == HtmlNodeType.Element && barn.Name == "div" && barn.Attributes["lang"] is not null
+                && string.IsNullOrWhiteSpace(barn.GetAttributeValue("class", "")))
+            {
+                foreach (var indre in UtenSpråkomslag(barn)) yield return indre;
+            }
+            else
+            {
+                yield return barn;
+            }
+        }
+    }
+
     private static void LeggTilSegmenterForBarn(HtmlNode child, List<TekstSegment> segmenter, ReferanseKontekst? kontekst)
     {
         if (child.NodeType == HtmlNodeType.Text)
@@ -1745,7 +1877,7 @@ public static partial class LovdataHtmlParser
             // forsøkes tolket som lenke over.
             segmenter.AddRange(HentSegmenter(child, kontekst));
         }
-        else if ((child.Name == "div" && klasse.Contains("indent")) || child.Name == "blockquote")
+        else if ((child.Name == "div" && (klasse.Contains("indent") || HarKlasse(klasse, "box"))) || child.Name == "blockquote")
         {
             // Samme transparente innrykk-håndtering som i ParseKapittelInnhold/Parse/
             // HåndterParagrafBarn — bekreftet ekte også INNI løpetekst (siterte/innlemmede EU-/
@@ -1801,6 +1933,25 @@ public static partial class LovdataHtmlParser
             // lesbar tekst i stedet for å hoppes over (se HentTabellSegmenter).
             if (segmenter.Count > 0) segmenter.Add(new TekstSegment(" ", null, false));
             segmenter.AddRange(HentTabellSegmenter(child, kontekst));
+        }
+        else if (child.Name == "figure")
+        {
+            // [Ny, 2027-01-01] En figur i løpeteksten: figurteksten (figcaption) og bildet (img, som «[bilde: alt-tekst]», grenen
+            // under), i rekkefølgen de står, skilt med mellomrom. Bekreftet i Lovdatas åpne datasett (2027-01-01): FOR-2021-06-16-2130
+            // § 9 («Figur 1. Utforming av e-merket»), FOR-2024-03-06-538 og FOR-2026-12-14-2965. Figurer i merknader (defaultP) hoppes
+            // over med merknaden, som før.
+            var figur = new List<TekstSegment>();
+            foreach (var del in child.ChildNodes)
+            {
+                var delSegmenter = new List<TekstSegment>();
+                if (del.Name == "figcaption") delSegmenter.AddRange(HentSegmenter(del, kontekst));
+                else LeggTilSegmenterForBarn(del, delSegmenter, kontekst);
+                if (string.Concat(delSegmenter.Select(s => s.Tekst)).Trim().Length == 0) continue;
+                if (figur.Count > 0) figur.Add(new TekstSegment(" ", null, false));
+                figur.AddRange(delSegmenter);
+            }
+            if (figur.Count > 0 && segmenter.Count > 0) segmenter.Add(new TekstSegment(" ", null, false));
+            segmenter.AddRange(figur);
         }
         else if (child.Name == "img")
         {

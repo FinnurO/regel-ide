@@ -393,7 +393,15 @@ Hele lista står i fasitfilene (`uklarheter`) og på nettsiden. De viktigste:
     nr. 1245 punkt 2 (Kongen til KLD, i korpuset) og T-3/12 pkt. 2 og 4. Rundskrivet er ikke kunngjøringsteksten.
   - **Delegeringsvedtak uten paragrafer** (2019 nr. 1096, 2022 nr. 1304, 2017 nr. 313, 2025 nr. 1739 og 2025 nr. 2429) står nå i
     kontrollista med nodene sine (relativ eId); `KommunemasterTjeneste` finner dem.
-  - **Mangler fortsatt:** forurensningsforskriften (bare på Lovdata; importen i korpuset feilet), hovedinstruksen for statsforvalteren
+  - **Forurensningsforskriften** [ENDRET, 2027-01-02]: importert fra Lovdatas åpne datasett (gjeldende sentrale forskrifter, hentet
+    2027-01-01, NLOD 2.0, kilde: Lovdata; prosjekteieren tillot bare dette datasettet). Importen stoppet før på et punkt med bare
+    marginnummer (vedlegg I til kap. 36, punkt «6.4.»); parseren er rettet, og alle 25 sentrale forskrifter som feilet, er importert på
+    testkopien (docs/40 §15). Masterne er uendret: hullene for `sf:forurensning-tillatelse`, `sf:melding-bransje`, `avl-utslipp`,
+    `avl-oljeholdig`, `oljetank` og `forurenset-grunn` står i fasitfilene og viser til kapitler. Paragrafene finnes nå i korpuset, men å
+    velge dem er et eget juridisk valg (forslag: meldepliktparagrafene § 24-11, 26-8, 27-4, 28-7, 29-11, 30-11 og 33-16 for
+    `sf:melding-bransje`, som skjemakoblingen har målt til 42/42). Tørrkjøringen på testkopien ga 0 opprettede og 0 oppdaterte mastere
+    (statsforvalterne 57 uendret, fylkeskommunene 65, kommunene 213).
+  - **Mangler fortsatt:** hovedinstruksen for statsforvalteren
     2026 (bare på Styringsportalen, som stenger for automatisk henting i robots.txt) og en samlet delegering etter naturmangfoldloven
     § 48 (den finnes ikke; forvaltningsmyndigheten står i hver verneforskrift). Grunnene står i `data/kilder/raw-statlig/README.md`.
     Kap. 41 i forurensningsforskriften gjelder klage og straff, ikke myndighetsfordelingen.

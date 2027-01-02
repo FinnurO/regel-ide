@@ -209,7 +209,9 @@ builder.Services.AddScoped<TjenesteRegelverksreferanseforslagTjeneste>();
 // HandlingRegelverksreferanseforslagTjeneste sin klassekommentar for hvorfor den IKKE trenger
 // IEmbeddingKlient (deterministisk regex+bekreftelse-innsnevring, ikke embedding-basert).
 builder.Services.AddScoped<HandlingRegelverksreferanseforslagTjeneste>();
-builder.Services.AddHttpClient<LovdataBulkHenter>();
+// [ENDRET, 2027-01-01] RegelIde:Lovdata:LokalArkivmappe (valgfri) leser arkivet fra en mappe i stedet for å laste det ned, se LovdataBulkHenter.
+builder.Services.AddHttpClient(nameof(LovdataBulkHenter)).AddTypedClient((http, sp) =>
+    new LovdataBulkHenter(http, sp.GetRequiredService<IConfiguration>()["RegelIde:Lovdata:LokalArkivmappe"]));
 builder.Services.AddScoped<LovdataKatalogTjeneste>();
 builder.Services.AddScoped<LovdataFullimportTjeneste>();
 builder.Services.AddScoped<DisposisjonstypeTjeneste>(); // [Ny, issue #395]

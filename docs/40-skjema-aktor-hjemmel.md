@@ -564,3 +564,53 @@ Modelleren og to uavhengige juristagenter avgjorde hvem som godkjenner petroleum
 **Kallrekkefølge mot den delte basen** (etter fletting, etter kallene i docs/41 §5 for avgjørelsesrunden): `POST /api/skjema/aktor-hjemmel?kilde=statsforvalter_tjeneste`,
 deretter `altinn_skjemaoversikt` og `altinn_ressurs`, hvert som tørrkjøring, `&skriv=true` og kontroll; så `POST /api/fasit/kantfil/import?fil=fsm-klager`
 og `POST /api/gruppetjenester/statsforvalter/mastere` (docs/42 §9); så eksporten av nettsiden.
+
+## 15. Forurensningsforskriften fra Lovdatas åpne datasett (oppdraget 2027-01-01)
+
+[Ny, 2027-01-02] Prosjekteieren tillot 2027-01-01 å hente Lovdatas åpne datasett for gjeldende sentrale forskrifter
+(`https://api.lovdata.no/v1/publicData/get/gjeldende-sentrale-forskrifter.tar.bz2`, NLOD 2.0, kilde: Lovdata). Tillatelsen gjelder bare dette
+datasettet. Nettstedet lovdata.no og lokale forskrifter er ikke brukt. Arkivet ble hentet én gang 2027-01-01 20:51 UTC (21 447 870 byte,
+sha256 `ae9c377b5df942e91af8fa24cf93cf0d5c6807b1a74d0da7a2f81c8e017a9e7a`) og er ikke lagt i repoet. Fiksturene og proveniensen står i
+`data/kilder/raw-lovdata/sentrale-forskrifter-2027-01-01/`.
+
+**Feilen i parseren.** 25 sentrale forskrifter lot seg ikke importere (`lovdata_importstatus`), blant dem forurensningsforskriften. Seks
+stoppet på et punkt med bare marginnummer, eventuelt med en liste under (forurensningsforskriften vedlegg I til kap. 36, punkt «6.4.»), eller
+på en feilformet lenke i Lovdatas egne data (`forskrift/20261208-2754`). De 19 andre stoppet på fem andre former: en leddfortsettelse rett under
+et kapittel (EU-konsolideringsmerker som «◄M7»), en kapitteloverskrift med et annet nummer enn `data-name` (innlemmede EU-forordninger), en
+ramme (`div.box`), en figur eller et språkomslag i løpeteksten, og en hjemmel til et helt kapittel (`lov/2019-12-06-77/kapviii`). Hver form er
+rettet for seg, uten gjettet fallback (§3.3), med tester mot utdrag fra arkivet (`MarginnummerUtenTekstKonverteringTests`,
+`SentraleForskrifterRestKonverteringTests`). Hele arkivet (3 417 forskrifter) er konvertert med master og med rettingen: 27 dokumenter gikk fra feil til ok (de 25, og to nye
+forskrifter fra desember 2026), og nodene og referansene i alle dokumentene som var ok fra før, var uendret. Ett nytt dokument feiler fortsatt: FOR-2026-10-09-2216 har «Endrer»
+med paragrafnummer, og modellen har bare «Endrer» på dokumentnivå.
+
+**Importen.** `POST /api/rettskilder/lovdata {"datokode": "FOR-2004-06-01-931"}`, én per forskrift. `LovdataBulkHenter` leser arkivet fra mappa
+i `RegelIde:Lovdata:LokalArkivmappe` når den er satt; ellers henter den det samme åpne datasettet fra api.lovdata.no, som før. På testkopien er
+alle 25 importert fra den lokale fila, uten nettrafikk (forurensningsforskriften 3 472 noder; `lovdata_importstatus` 5 895 importert, 0 feilet).
+Svarene står i `data/fasit/skjema/forurensning-meldeplikt/kjoring-testkopi/`.
+
+**Juristreglene.** `juristrunde/lag_regler.py` mot testkopien gjør 14 av de 27 uløste juristreglene til regler, alle med hjemmel i
+forurensningsforskriften (blant dem st016, st022, st026, st027, st042, og rapporteringsskjemaene st059, st060 og st084).
+
+**Mønsteret `forurensningsforskriften-meldeplikt`.** Meldeskjemaet hos statsforvalteren gjelder ett bransjekapittel, og hjemmelen er kapitlets
+paragraf om meldeplikt (§ 24-11, 26-8, 27-4, 28-7, 29-11, 30-11 eller 33-16). Kildetype: skjemanavnet og kapitteloverskriftene i forskriften.
+Reglene står i `forurensning-meldeplikt/` (`lag_regler.py`, `lag_utvalg.py`, `mal.py`, `instruks.md`). 53 kandidater; de 11 som juristrunden
+hadde vurdert, er tatt ut. Alle 42 andre er målt, med frøet `20270101:forurensningsforskriften-meldeplikt` committet før trekningen. To
+uavhengige juristagenter, riktig bare når begge sier riktig: **42/42, presisjon 1,00, Wilson 95 % 0,92–1,00**, over terskelen. Sju regler
+(`regler.json`). Begge juristene merket at ett skjema har beskrivelsen til kap. 28 men navnet til kap. 29, og at tre skjema bruker den eldre
+kapitteltittelen «rene brensler».
+
+**Testkopien** (2027-01-02, API på 5396 uten KI). `POST /api/skjema/aktor-hjemmel?kilde=statsforvalter_tjeneste` som tørrkjøring: koblede
+62 → 118, hjemmel sikker 63 → 119, usikre 169 → 113. Av de 55 skjemaene som viser til forurensningsforskriften, har 53 sikker hjemmel: 12 fra
+juristreglene og 41 fra mønsteret. Tre skjema til fikk sikker hjemmel (et meldeskjema for fiskeforedling og to rapporteringsskjema). Fortsatt
+usikre: «akutt» og «planlagt utslepp av avløpsvatn» (ingen bestemmelse funnet, kh-02). `&skriv=true`: 56 nye, 56 oppdaterte, 701 uendrede og
+4 foreldede; kontrollen 0 nye, 0 oppdaterte og 813 uendrede. De andre kildene er uendret. Mastertørrkjøringene (statsforvalterne,
+fylkeskommunene, kommunene) gir 0 opprettede og 0 oppdaterte (docs/42 §9). Hullene i masterne som viser til kapitler i forskriften, er
+forslag til en egen sak. `rapport/statsforvalter_tjeneste.json` og nettsiden er oppdatert.
+
+**Kallrekkefølge mot den delte basen** (etter fletting):
+1. Start API-et med `RegelIde:Lovdata:LokalArkivmappe` satt til en mappe med `gjeldende-sentrale-forskrifter.tar.bz2` (sjekk sha256). Uten
+   innstillingen henter hvert kall det åpne datasettet fra api.lovdata.no.
+2. `POST /api/rettskilder/lovdata {"datokode": …}` for hver rad i `lovdata_importstatus` der `importert` er false (25 på den delte basen).
+   Hvert kall skal gi 201.
+3. `POST /api/skjema/aktor-hjemmel?kilde=statsforvalter_tjeneste` som tørrkjøring (118 koblede), `&skriv=true` og kontroll (0 nye).
+4. `POST /api/gruppetjenester/statsforvalter/mastere` som tørrkjøring (0 opprettet, 0 oppdatert); så eksporten av nettsiden.

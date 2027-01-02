@@ -29,6 +29,12 @@
       <Link>Testdata\%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+    <!-- [Ny, 2027-01-01] Fra Lovdatas åpne datasett «gjeldende sentrale forskrifter» (NLOD 2.0, kilde: Lovdata). Ligger i en undermappe,
+         fordi oppstarten (Program.cs) og de andre testprosjektene leser bare toppnivået i raw-lovdata. Se README i mappa. -->
+    <None Include="..\..\data\kilder\raw-lovdata\sentrale-forskrifter-2027-01-01\*.html">
+      <Link>Testdata\Sentrale\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <None Include="..\..\data\kilder\raw-handbok\*.txt">
       <Link>Testdata\%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>

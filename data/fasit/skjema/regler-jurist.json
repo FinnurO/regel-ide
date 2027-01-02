@@ -1464,6 +1464,23 @@
    "begrunnelse": "Juristagenten, runde 1 (st015): Behandlingsanlegg for kasserte kjøretøy må ha tillatelse fra statsforvalteren etter avfallsforskriften § 4-7. Årsrapporteringen følger av vilkår i tillatelsen."
   },
   {
+   "id": "jurist-st016",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Meldeskjema\\ –\\ kap\\.\\ 33\\ –\\ betong\\ \\-\\ nynorsk$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st016): Meldeskjemaet oppfyller meldeplikten i forurensningsforskriften; kortet mangler hjemmelsforslag. Statsforvalteren er mottaker og forurensningsmyndighet."
+  },
+  {
    "id": "jurist-st017",
    "kilder": [
     "statsforvalter_tjeneste"
@@ -1532,6 +1549,23 @@
    "begrunnelse": "Juristagenten, runde 1 (st021): Søknaden gjelder fritak fra kravet om kantvegetasjon i vannressursloven § 11 første ledd; fritaket gis etter § 11 tredje ledd. Myndigheten er delegert til statsforvalteren (FOR-2025-12-05-2429)."
   },
   {
+   "id": "jurist-st022",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Melding,\\ forurensningsforskriften\\ kap\\.\\ 28\\ \\-\\ kjemisk/elektrolytisk\\ overflatebehandling$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st022): Meldeskjemaet oppfyller meldeplikten i forurensningsforskriften; kortet mangler hjemmelsforslag. Statsforvalteren er mottaker og forurensningsmyndighet."
+  },
+  {
    "id": "jurist-st023",
    "kilder": [
     "statsforvalter_tjeneste"
@@ -1581,6 +1615,40 @@
     }
    ],
    "begrunnelse": "Juristagenten, runde 1 (st025): Ekteskapsloven § 20 første ledd gir retten til å kreve separasjon. Statsforvalterens kompetanse følger av § 27 første ledd, og for skilsmisse gjelder §§ 21 og 22."
+  },
+  {
+   "id": "jurist-st026",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Meldeskjema\\ \\-\\ kap\\.\\ 26\\ \\-\\ fiskeforedlingsverksemder\\ \\-\\ nynorsk$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st026): Meldeskjemaet oppfyller meldeplikten i forurensningsforskriften; kortet mangler hjemmelsforslag. Statsforvalteren er mottaker og forurensningsmyndighet."
+  },
+  {
+   "id": "jurist-st027",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Meldeskjema\\ \\-\\ kapittel\\ 27\\ \\-\\ mellomstore\\ forbrenningsanlegg$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st027): Meldeskjemaet oppfyller meldeplikten i forurensningsforskriften; kortet mangler hjemmelsforslag. Statsforvalteren er mottaker og forurensningsmyndighet. Myndigheten følger av § 27-20."
   },
   {
    "id": "jurist-st028",
@@ -1772,6 +1840,23 @@
    "begrunnelse": "Juristagenten, runde 1 (st040): Mudring, dumping og utfylling i sjø krever tillatelse fra statsforvalteren etter forurensningsloven § 11 jf. forurensningsforskriften kap. 22 (§ 22-7, myndighet § 22-8). § 11 første ledd er kompetansen til å gi tillatelsen."
   },
   {
+   "id": "jurist-st042",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Meldeskjema\\ \\-\\ kap\\.\\ 30\\ \\-\\ pukkverk\\ \\-\\ nynorsk$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st042): Meldeskjemaet oppfyller meldeplikten i forurensningsforskriften; kortet mangler hjemmelsforslag. Statsforvalteren er mottaker og forurensningsmyndighet."
+  },
+  {
    "id": "jurist-st043",
    "kilder": [
     "statsforvalter_tjeneste"
@@ -1869,6 +1954,40 @@
    "begrunnelse": "Juristagenten, runde 1 (st048): Oppføringen er en ren informasjonslenke til Udirs side om etter- og videreutdanning og trenger ingen egen hjemmel. Søknadene om videreutdanning behandles av Udir og skoleeier, ikke av statsforvalteren."
   },
   {
+   "id": "jurist-st049",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Meldeskjema\\ –\\ kap\\.\\ 33\\ –\\ betong\\ \\-\\ bokmål$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st049): Statsforvalteren er forurensningsmyndighet for betongvirksomhet etter kapittel 33, og meldingen går dit. Det er ingen hjemmel foreslått."
+  },
+  {
+   "id": "jurist-st050",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Forureining\\ \\-\\ meldeskjema\\ for\\ skipsverft\\ og\\ andre\\ anlegg\\ for\\ mekanisk\\ overflatebehandling\\ av\\ metallkonstruksjonar$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st050): Melding om virksomhet etter kapittel 29 (mekanisk overflatebehandling og skipsverft) sendes statsforvalteren. Det er ingen hjemmel foreslått."
+  },
+  {
    "id": "jurist-st051",
    "kilder": [
     "statsforvalter_tjeneste"
@@ -1947,6 +2066,40 @@
     }
    ],
    "begrunnelse": "Juristagenten, runde 1 (st058): Tillatelse til et slambehandlingsanlegg gis av statsforvalteren som forurensningsmyndighet etter forurensningsloven § 11 første ledd."
+  },
+  {
+   "id": "jurist-st059",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^MDU\\ \\-\\ Rapporteringsskjema\\ \\-\\ SFVT\\ \\-\\ nynorsk$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-9"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st059): Rapporteringsskjemaet brukes etter at mudring, dumping eller utfylling er gjennomført. Rapporteringsplikten følger av forurensningsforskriften § 22-9 og vilkårene i tillatelsen, ikke av tillatelseshjemmelen i § 11."
+  },
+  {
+   "id": "jurist-st060",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^MDU\\ \\-\\ Rapporteringsskjema\\ \\-\\ SFVT\\ \\-\\ bokmål$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§22-9"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st060): Dette er bokmålsversjonen av samme rapporteringsskjema. Rapporteringsplikten følger av forskriften § 22-9 og tillatelsens vilkår, ikke av § 11."
   },
   {
    "id": "jurist-st061",
@@ -2080,6 +2233,23 @@
    "begrunnelse": "Juristagenten, runde 1 (st070): Søknad om utslippstillatelse til statsforvalteren etter forurensningsloven § 11 første ledd."
   },
   {
+   "id": "jurist-st073",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Meldeskjema\\ kap\\.\\ 26\\ \\-\\ fiskeforedling$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st073): Melding om fiskeforedlingsvirksomhet etter kapittel 26 sendes statsforvalteren. Det er ingen hjemmel foreslått."
+  },
+  {
    "id": "jurist-st074",
    "kilder": [
     "statsforvalter_tjeneste"
@@ -2095,6 +2265,23 @@
     }
    ],
    "begrunnelse": "Juristagenten, runde 1 (st074): Motorferdselloven § 5 andre ledd handler om høring og godkjenning av kommunale forskrifter om luftfartøy og motorfartøy, ikke om snøskuterløyper. Forlenget åpning etter 4. mai avgjøres av statsforvalteren etter den nasjonale forskriften § 8."
+  },
+  {
+   "id": "jurist-st075",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Melding,\\ forurensningsforskriften\\ kap\\.\\ 30\\ \\-\\ produksjon\\ av\\ pukk,\\ grus,\\ sand\\ og\\ singel$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st075): Melding om produksjon av pukk, grus, sand og singel sendes statsforvalteren. Det er ingen hjemmel foreslått."
   },
   {
    "id": "jurist-st076",
@@ -2143,6 +2330,23 @@
    "begrunnelse": "Juristagenten, runde 1 (st078): Skogbrukslova § 14 andre ledd gjelder plikten til å sette av midler, ikke bruken av dem. Utbetalingskrav sendes kommunen etter skogfondsforskriften § 12, og kommunen kontrollerer kravet (§ 17)."
   },
   {
+   "id": "jurist-st079",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Meldeskjema\\ \\-\\ kapittel\\ 33\\ \\-\\ betongproduksjon$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st079): Melding om betongproduksjon etter kapittel 33 sendes statsforvalteren. Det er ingen hjemmel foreslått."
+  },
+  {
    "id": "jurist-st080",
    "kilder": [
     "statsforvalter_tjeneste"
@@ -2158,6 +2362,23 @@
     }
    ],
    "begrunnelse": "Juristagenten, runde 1 (st080): Vergeerklæringen er vergens samtykke til oppnevningen, som vergemålsloven § 28 første ledd krever. Det er statsforvalteren som oppnevner vergen (§ 25)."
+  },
+  {
+   "id": "jurist-st081",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Meldeskjema\\ \\-\\ kapittel\\ 26\\ \\-\\ fiskeforedlingsbedrifter$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st081): Melding om fiskeforedlingsbedrift etter kapittel 26 sendes statsforvalteren. Det er ingen hjemmel foreslått."
   },
   {
    "id": "jurist-st082",
@@ -2192,6 +2413,23 @@
     }
    ],
    "begrunnelse": "Juristagenten, runde 1 (st083): Søknaden gjelder tillatelse til mudring og dumping etter forurensningsloven § 11 første ledd, som skjemaet selv viser til."
+  },
+  {
+   "id": "jurist-st084",
+   "kilder": [
+    "statsforvalter_tjeneste"
+   ],
+   "navn": "^Avløp\\ \\-\\ årlig\\ rapportering$",
+   "utelat": null,
+   "art": "myndighetsutovelse",
+   "ansvarlig": "utgiver",
+   "hjemler": [
+    {
+     "eli": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§14-15"
+    }
+   ],
+   "begrunnelse": "Juristagenten, runde 1 (st084): Forurensningsloven § 49 gir opplysningsplikt etter pålegg i det enkelte tilfellet. Den årlige rapporteringen fra avløpssektoren følger av forurensningsforskriftens rapporteringsbestemmelser og vilkårene i tillatelsene."
   },
   {
    "id": "jurist-st085",

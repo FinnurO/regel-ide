@@ -1,0 +1,70 @@
+{
+ "regel": "riktig bare når begge juristene sier «riktig»; delvis, feil, uavklart og usikker teller som feil",
+ "terskel": "presisjon ≥ 0.9 og nedre Wilson 95 % ≥ 0.8",
+ "monstre": {
+  "forurensningsforskriften-meldeplikt": {
+   "populasjon": {
+    "kandidater": 53,
+    "etter_tidligere_vurderte": 42
+   },
+   "vurdert": 42,
+   "hjemmel": {
+    "riktige": 42,
+    "n": 42,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.92,
+     1
+    ]
+   },
+   "over_terskelen": true,
+   "jurist_a": {
+    "riktige": 42,
+    "n": 42,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.92,
+     1
+    ]
+   },
+   "jurist_b": {
+    "riktige": 42,
+    "n": 42,
+    "presisjon": 1.0,
+    "wilson95": [
+     0.92,
+     1
+    ]
+   },
+   "samsvar_riktig_ikke_riktig": 1.0,
+   "fordeling": {
+    "a": {
+     "riktig": 42,
+     "delvis": 0,
+     "feil": 0,
+     "uavklart": 0,
+     "usikker": 0
+    },
+    "b": {
+     "riktig": 42,
+     "delvis": 0,
+     "feil": 0,
+     "uavklart": 0,
+     "usikker": 0
+    }
+   },
+   "beskrivende_per_kilde": {
+    "statsforvalter_tjeneste": {
+     "riktige": 42,
+     "n": 42,
+     "presisjon": 1.0,
+     "wilson95": [
+      0.92,
+      1
+     ]
+    }
+   },
+   "ikke_riktige": []
+  }
+ }
+}

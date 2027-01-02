@@ -1,0 +1,683 @@
+{
+ "fro": "20270101:forurensningsforskriften-meldeplikt",
+ "populasjon": {
+  "forurensningsforskriften-meldeplikt": {
+   "kandidater": 53,
+   "etter_tidligere_vurderte": 42
+  }
+ },
+ "kort": [
+  {
+   "id": "fm001",
+   "skjema": "Melding etter kapittel 26, fiskeforedlingsbedrifter",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/64b10add6aae4d889e4f2eb0c13a8939/melding-etter-kapittel-26---fiskeforedlingsbedrifter.docx",
+   "aktor": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 26-8",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm002",
+   "skjema": "Forureining - meldeskjema for produksjon av pukk, grus, sand og singel",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 30",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-pukk-grus-sand-og-singel/",
+   "aktor": "STATSFORVALTAREN I VESTLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 30-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante. Pukkverk som etableres nærmere enn 200 meter til nabo må legge en støyvurdering med meldingen.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm003",
+   "skjema": "Meldeskjema - kapittel 24 - asfaltverk",
+   "beskrivelse": "Gjelder for virksomhet etter forurensningsforskriftens kapittel 24: Forurensninger fra asfaltverk (Word-format).",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-24---asfaltverk.docx",
+   "aktor": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm004",
+   "skjema": "Meldeskjema kap. 29 - mekanisk overflatebehandling",
+   "beskrivelse": "Forurensning fra virksomheter som driver kjemisk/elektrolytisk overflatebehandling med en avløpsvannmengde på under 100 m3/døgn og/eller virksomheter der totalvolumet av prosessbadene er mindre enn eller lik 30 m3.",
+   "url": "https://www.statsforvalteren.no/contentassets/61abdbcdf3fc4445b92a121168dbf4ee/meldeskjema-kap.-29---mekanisk-overflatebehandling.docx",
+   "aktor": "STATSFORVALTEREN I TRØNDELAG",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 29-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm005",
+   "skjema": "Forureining - meldeskjema for betongproduksjon",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 33",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-produksjon-av-fabrikkbetong-betongvarer-og-betongelement/",
+   "aktor": "STATSFORVALTAREN I VESTLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 33-16",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 Den ansvarlige for en virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren i god tid før oppstart og nedlegging, og dersom det foretas endringer og utvidelser av driften.\n2 Den ansvarlige for eksisterende virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren innen ett år etter at dette kapittelet trer i kraft.\n3 Meldingen skal minst omfatte følgende opplysninger om virksomheten som er i drift, skal etableres, endres eller legges ned:\n4 Dokumentasjon på at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven, skal legges ved meldingen."
+    }
+   ]
+  },
+  {
+   "id": "fm006",
+   "skjema": "Meldeskjema - kap. 30 - pukkverk - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 30: Forurensninger fra produksjon av pukk, grus, sand og singel",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-30-pukkverk-bok.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 30-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante. Pukkverk som etableres nærmere enn 200 meter til nabo må legge en støyvurdering med meldingen.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm007",
+   "skjema": "Meldeskjema - kap. 26 – fiskeforedlingsbedrifter - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 26: Forurensninger fra fiskeforedlingsbedrifter",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-26-fiskeforedlingsbedrifter-bok.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 26-8",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm008",
+   "skjema": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 29: Forurensning fra mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner inkludert skipsverft (også sprøytemaling/lakkering)",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-bok.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 29-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm009",
+   "skjema": "Melding etter kapittel 30 - pukk, grus, sand & singel",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/12b981391c6b4a5ba8108565773ae726/melding-etter-kapittel-30---pukk-grus-sand-og-singel2.doc",
+   "aktor": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 30-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante. Pukkverk som etableres nærmere enn 200 meter til nabo må legge en støyvurdering med meldingen.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm010",
+   "skjema": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 28: Forureining frå anlegg for kjemisk/ elektrolytisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-nyn.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 28-7",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm011",
+   "skjema": "Forureining - meldeskjema for mellomstore forbrenningsanlegg",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 27",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-mellomstore-forbrenningsanlegg/",
+   "aktor": "STATSFORVALTAREN I VESTLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 27-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+     "paragrafens_overskrift": "Meldeplikt for forbrenningsanlegg",
+     "paragrafens_tekst": "1 Et forbrenningsanlegg kan ikke starte opp før det har mottatt melding fra forurensningsmyndigheten om at det er registrert, jf. tredje ledd.\n2 Virksomheten skal i god tid før planlagt oppstart sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1. Det skal legges ved dokumentasjon som viser at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven.\n3 Forurensningsmyndigheten skal innen en måned etter mottak av fullstendig melding etter første ledd ta stilling til om forbrenningsanlegget kan registreres og starte opp, og informere virksomheten om dette. Forurensningsmyndigheten kan avslå etablering av et forbrenningsanlegg dersom særlige forhold tilsier det, f.eks. hensynet til lokal luftkvalitet.\n4 Forbrenningsanlegg etablert før 20. desember 2021 skal sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1 innen 1. oktober 2023 dersom forbrenningsanlegget har nominell tilført termisk effekt over 5 MW, og innen 1. oktober 2028 dersom forbrenningsanlegget har nominell tilført termisk effekt til og med 5 MW.\n5 Denne bestemmelsen gjelder ikke forbrenningsanlegg som omfattes av § 27-5 eller er en del av en virksomhet som omfattes av kapittel 36 vedlegg I."
+    }
+   ]
+  },
+  {
+   "id": "fm012",
+   "skjema": "Meldeskjema - kapittel 28 - kjemisk elektrolytisk overflatebehandling",
+   "beskrivelse": "Forurensning fra anlegg for kjemisk/ elektrolytisk overflatebehandling (Word-fil).",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-28---kjemisk-elektrolytisk-overflatebehandling.doc",
+   "aktor": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 28-7",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm013",
+   "skjema": "Forureining - meldeskjema for kjemisk og elektrolytisk overflatebehandling",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 28",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-kjemisk-og-elektrolytisk-overflatebehandling/",
+   "aktor": "STATSFORVALTAREN I VESTLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 28-7",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm014",
+   "skjema": "Meldeskjema kap. 24 - asfaltverk",
+   "beskrivelse": "Forurensinger fra stasjonære og mobile asfaltverk",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-24---asfaltverk.docx",
+   "aktor": "STATSFORVALTEREN I TRØNDELAG",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm015",
+   "skjema": "Forureining - meldeskjema for fiskeforedlingsverksemder",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 26",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-fiskeforedling/",
+   "aktor": "STATSFORVALTAREN I VESTLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 26-8",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm016",
+   "skjema": "Melding, forurensningsforskriften kap. 27 - forbrenning av rene brensler 1-50 MW",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-27---forbrenning-av-rene-brensler/",
+   "aktor": "STATSFORVALTEREN I INNLANDET",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 27-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+     "paragrafens_overskrift": "Meldeplikt for forbrenningsanlegg",
+     "paragrafens_tekst": "1 Et forbrenningsanlegg kan ikke starte opp før det har mottatt melding fra forurensningsmyndigheten om at det er registrert, jf. tredje ledd.\n2 Virksomheten skal i god tid før planlagt oppstart sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1. Det skal legges ved dokumentasjon som viser at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven.\n3 Forurensningsmyndigheten skal innen en måned etter mottak av fullstendig melding etter første ledd ta stilling til om forbrenningsanlegget kan registreres og starte opp, og informere virksomheten om dette. Forurensningsmyndigheten kan avslå etablering av et forbrenningsanlegg dersom særlige forhold tilsier det, f.eks. hensynet til lokal luftkvalitet.\n4 Forbrenningsanlegg etablert før 20. desember 2021 skal sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1 innen 1. oktober 2023 dersom forbrenningsanlegget har nominell tilført termisk effekt over 5 MW, og innen 1. oktober 2028 dersom forbrenningsanlegget har nominell tilført termisk effekt til og med 5 MW.\n5 Denne bestemmelsen gjelder ikke forbrenningsanlegg som omfattes av § 27-5 eller er en del av en virksomhet som omfattes av kapittel 36 vedlegg I."
+    }
+   ]
+  },
+  {
+   "id": "fm017",
+   "skjema": "Melding etter kapittel 28, kjemisk og elektrolytisk overflatebehandling",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/bb0c5d0235fb4388b912c2bfb17bf88f/melding-etter-kapittel-28---kjemisk-og-elektrolytisk-overflatebehandling.docx",
+   "aktor": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 28-7",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm018",
+   "skjema": "Melding etter forurensningsforskriften kapittel 33",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriften kapittel 33: Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "url": "https://www.statsforvalteren.no/contentassets/0f7943e213334814bd9290566c3b5545/meldeskjema-kapittel-33.pdf",
+   "aktor": "STATSFORVALTEREN I NORDLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 33-16",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 Den ansvarlige for en virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren i god tid før oppstart og nedlegging, og dersom det foretas endringer og utvidelser av driften.\n2 Den ansvarlige for eksisterende virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren innen ett år etter at dette kapittelet trer i kraft.\n3 Meldingen skal minst omfatte følgende opplysninger om virksomheten som er i drift, skal etableres, endres eller legges ned:\n4 Dokumentasjon på at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven, skal legges ved meldingen."
+    }
+   ]
+  },
+  {
+   "id": "fm019",
+   "skjema": "Meldeskjema kap. 30: Pukkverk",
+   "beskrivelse": "Forurensning fra stasjonære og midlertidige/mobile knuseverk samt siktestasjoner som produserer pukk, grus, sand og singel.",
+   "url": "https://www.statsforvalteren.no/siteassets/sf-trondelag/dokument-fmtl/miljo-og-klima/meldeskjema/meldeskjema-kap.-30---pukkverk.docx",
+   "aktor": "STATSFORVALTEREN I TRØNDELAG",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 30-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante. Pukkverk som etableres nærmere enn 200 meter til nabo må legge en støyvurdering med meldingen.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm020",
+   "skjema": "Melding etter kapittel 29, mekanisk overflatebehandling inkludert skipsverft",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/8b26e6aff0724c7ebbe8346923515258/melding-etter-kapittel-29---mekanisk-overflatebehandling-inkludert-skipsverft.docx",
+   "aktor": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 29-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm021",
+   "skjema": "Meldeskjema - kap. 27 - mellomstore forbrenningsanlegg - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 27: Utslepp til luft frå mellomstore forbrenningsanlegg",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-27-mellomstore-forbrenningsanlegg-nyn.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 27-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+     "paragrafens_overskrift": "Meldeplikt for forbrenningsanlegg",
+     "paragrafens_tekst": "1 Et forbrenningsanlegg kan ikke starte opp før det har mottatt melding fra forurensningsmyndigheten om at det er registrert, jf. tredje ledd.\n2 Virksomheten skal i god tid før planlagt oppstart sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1. Det skal legges ved dokumentasjon som viser at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven.\n3 Forurensningsmyndigheten skal innen en måned etter mottak av fullstendig melding etter første ledd ta stilling til om forbrenningsanlegget kan registreres og starte opp, og informere virksomheten om dette. Forurensningsmyndigheten kan avslå etablering av et forbrenningsanlegg dersom særlige forhold tilsier det, f.eks. hensynet til lokal luftkvalitet.\n4 Forbrenningsanlegg etablert før 20. desember 2021 skal sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1 innen 1. oktober 2023 dersom forbrenningsanlegget har nominell tilført termisk effekt over 5 MW, og innen 1. oktober 2028 dersom forbrenningsanlegget har nominell tilført termisk effekt til og med 5 MW.\n5 Denne bestemmelsen gjelder ikke forbrenningsanlegg som omfattes av § 27-5 eller er en del av en virksomhet som omfattes av kapittel 36 vedlegg I."
+    }
+   ]
+  },
+  {
+   "id": "fm022",
+   "skjema": "Meldeskjema - kap. 24 – asfaltverk - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 24: Forurensninger fra asfaltverk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-bok.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm023",
+   "skjema": "Meldeskjema - kap. 24 – asfaltverk - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 24: Forureining frå asfaltverk",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-24-asfaltverk-nyn.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm024",
+   "skjema": "Meldeskjema kap. 27 – forbrenningsanlegg",
+   "beskrivelse": "Forurensning fra forbrenningsanlegg med nominell tilført termisk effekt fra og med 1 MW og inntil 50 MW ved forbrenning av faste, flytende og gassformige brensler.",
+   "url": "https://www.statsforvalteren.no/contentassets/6f3d484548b14542aadb39f54b1286b9/meldeskjema-kap.-27---forbrenningsanlegg.docx",
+   "aktor": "STATSFORVALTEREN I TRØNDELAG",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 27-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+     "paragrafens_overskrift": "Meldeplikt for forbrenningsanlegg",
+     "paragrafens_tekst": "1 Et forbrenningsanlegg kan ikke starte opp før det har mottatt melding fra forurensningsmyndigheten om at det er registrert, jf. tredje ledd.\n2 Virksomheten skal i god tid før planlagt oppstart sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1. Det skal legges ved dokumentasjon som viser at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven.\n3 Forurensningsmyndigheten skal innen en måned etter mottak av fullstendig melding etter første ledd ta stilling til om forbrenningsanlegget kan registreres og starte opp, og informere virksomheten om dette. Forurensningsmyndigheten kan avslå etablering av et forbrenningsanlegg dersom særlige forhold tilsier det, f.eks. hensynet til lokal luftkvalitet.\n4 Forbrenningsanlegg etablert før 20. desember 2021 skal sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1 innen 1. oktober 2023 dersom forbrenningsanlegget har nominell tilført termisk effekt over 5 MW, og innen 1. oktober 2028 dersom forbrenningsanlegget har nominell tilført termisk effekt til og med 5 MW.\n5 Denne bestemmelsen gjelder ikke forbrenningsanlegg som omfattes av § 27-5 eller er en del av en virksomhet som omfattes av kapittel 36 vedlegg I."
+    }
+   ]
+  },
+  {
+   "id": "fm025",
+   "skjema": "Melding, forurensningsforskriften kap. 29 - mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-29---mekanisk-overflatebehandling-og-vedlikehold-av-metallkonstruksjoner/",
+   "aktor": "STATSFORVALTEREN I INNLANDET",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 29-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm026",
+   "skjema": "Melding etter forurensningsforskriften kapittel 27",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriften kapittel 27: Forurensninger fra forbrenning av rene brensler 1-50 MW",
+   "url": "https://www.statsforvalteren.no/contentassets/bd147224e7e64541a6b344503122470e/meldeskjema-kapittel-27---statsforvalteren-i-nordland.pdf",
+   "aktor": "STATSFORVALTEREN I NORDLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 27-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+     "paragrafens_overskrift": "Meldeplikt for forbrenningsanlegg",
+     "paragrafens_tekst": "1 Et forbrenningsanlegg kan ikke starte opp før det har mottatt melding fra forurensningsmyndigheten om at det er registrert, jf. tredje ledd.\n2 Virksomheten skal i god tid før planlagt oppstart sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1. Det skal legges ved dokumentasjon som viser at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven.\n3 Forurensningsmyndigheten skal innen en måned etter mottak av fullstendig melding etter første ledd ta stilling til om forbrenningsanlegget kan registreres og starte opp, og informere virksomheten om dette. Forurensningsmyndigheten kan avslå etablering av et forbrenningsanlegg dersom særlige forhold tilsier det, f.eks. hensynet til lokal luftkvalitet.\n4 Forbrenningsanlegg etablert før 20. desember 2021 skal sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1 innen 1. oktober 2023 dersom forbrenningsanlegget har nominell tilført termisk effekt over 5 MW, og innen 1. oktober 2028 dersom forbrenningsanlegget har nominell tilført termisk effekt til og med 5 MW.\n5 Denne bestemmelsen gjelder ikke forbrenningsanlegg som omfattes av § 27-5 eller er en del av en virksomhet som omfattes av kapittel 36 vedlegg I."
+    }
+   ]
+  },
+  {
+   "id": "fm027",
+   "skjema": "Meldeskjema - kapittel 30 - pukkverk",
+   "beskrivelse": "Gjelder for virksomhet etter forurensningsforskriftens kapittel 30: Forurensninger fra produksjon av pukk, grus, sand og singel (Pukkverk). Word-format.",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-30---pukkverk.docx",
+   "aktor": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 30-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante. Pukkverk som etableres nærmere enn 200 meter til nabo må legge en støyvurdering med meldingen.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm028",
+   "skjema": "Meldeskjema - kap. 29 - mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar - nynorsk",
+   "beskrivelse": "Melding til Statsforvaltaren om verksemd etter forureiningsforskrifta kapittel 29: Forureining frå mekanisk overflatebehandling og vedlikehald av metallkonstruksjonar inkludert skipsverft (også sprøytemaling/lakkering)",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-29-mekanisk-overflatebehandling-nyn.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 29-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm029",
+   "skjema": "Meldeskjema - kap. 27 - mellomstore forbrenningsanlegg - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 27: Utslipp til luft fra mellomstore forbrenningsanlegg",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-27-mellomstore-forbrenningsanlegg-bok.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 27-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+     "paragrafens_overskrift": "Meldeplikt for forbrenningsanlegg",
+     "paragrafens_tekst": "1 Et forbrenningsanlegg kan ikke starte opp før det har mottatt melding fra forurensningsmyndigheten om at det er registrert, jf. tredje ledd.\n2 Virksomheten skal i god tid før planlagt oppstart sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1. Det skal legges ved dokumentasjon som viser at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven.\n3 Forurensningsmyndigheten skal innen en måned etter mottak av fullstendig melding etter første ledd ta stilling til om forbrenningsanlegget kan registreres og starte opp, og informere virksomheten om dette. Forurensningsmyndigheten kan avslå etablering av et forbrenningsanlegg dersom særlige forhold tilsier det, f.eks. hensynet til lokal luftkvalitet.\n4 Forbrenningsanlegg etablert før 20. desember 2021 skal sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1 innen 1. oktober 2023 dersom forbrenningsanlegget har nominell tilført termisk effekt over 5 MW, og innen 1. oktober 2028 dersom forbrenningsanlegget har nominell tilført termisk effekt til og med 5 MW.\n5 Denne bestemmelsen gjelder ikke forbrenningsanlegg som omfattes av § 27-5 eller er en del av en virksomhet som omfattes av kapittel 36 vedlegg I."
+    }
+   ]
+  },
+  {
+   "id": "fm030",
+   "skjema": "Meldeskjema kapittel - 29 - mekanisk overflatebehandling",
+   "beskrivelse": "Forurensning fra mekanisk overflatebehandling og vedlikehold av metallkonstruksjoner inkludert skipsverft (Word-format).",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-oslo-og-viken/skjema-og-tjenester/miljo-og-klima/avfall---arlig-rapportering-oslo-og-akershus/meldeskjema---kapittel-29---mekanisk-overflatebehandling.doc",
+   "aktor": "STATSFORVALTEREN I ØSTFOLD, BUSKERUD, OSLO OG AKERSHUS",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 29-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§29-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm031",
+   "skjema": "Fiskeforedling - meldeskjema for fiskeforedlingsbedrifter",
+   "beskrivelse": "Skjemaet gjelder for fiskeforedlingsbedrifter som bruker 50 tonn råstoff eller mer per år eller produserer inntil 75 tonn/døgn ferdig produkt og som har utslipp i sjø.",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-nordland/dokument-fmno/miljo-og-klima-dokumenter/forurensning/skjema/meldeskjema-til-fm-fra-fiskeforedlingsbedrifter-2021.pdf",
+   "aktor": "STATSFORVALTEREN I NORDLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 26-8",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§26-8",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm032",
+   "skjema": "Meldeskjema - kap. 28 - kjemisk - elektrolytisk overflatebehandling - bokmål",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriftens kapittel 28: Forurensninger fra anlegg for kjemisk/ elektrolytisk overflatebehandling",
+   "url": "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/miljo-og-klima/forurensning/skjema/meldeskjema_des2024/2024-meldeskjema-kap.-28-kjemisk-elektrolytisk-overflatebehandling-bok.docx",
+   "aktor": "STATSFORVALTEREN I VESTFOLD OG TELEMARK",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 28-7",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm033",
+   "skjema": "Melding etter kapittel 24, asfaltverk",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/ef93d95be711402d9f397a08e0c19a34/melding-etter-kapittel-24---asfaltverk.docx",
+   "aktor": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm034",
+   "skjema": "Melding etter kapittel 27, forbrenning av rene brensler",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/b15a41d08158446e8ad7915daec4f592/melding-etter-kapittel-27-forbrenning-av-rene-brensler_.docx",
+   "aktor": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 27-4",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§27-4",
+     "paragrafens_overskrift": "Meldeplikt for forbrenningsanlegg",
+     "paragrafens_tekst": "1 Et forbrenningsanlegg kan ikke starte opp før det har mottatt melding fra forurensningsmyndigheten om at det er registrert, jf. tredje ledd.\n2 Virksomheten skal i god tid før planlagt oppstart sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1. Det skal legges ved dokumentasjon som viser at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven.\n3 Forurensningsmyndigheten skal innen en måned etter mottak av fullstendig melding etter første ledd ta stilling til om forbrenningsanlegget kan registreres og starte opp, og informere virksomheten om dette. Forurensningsmyndigheten kan avslå etablering av et forbrenningsanlegg dersom særlige forhold tilsier det, f.eks. hensynet til lokal luftkvalitet.\n4 Forbrenningsanlegg etablert før 20. desember 2021 skal sende melding til forurensningsmyndigheten med de opplysninger som fremgår av vedlegg 1 innen 1. oktober 2023 dersom forbrenningsanlegget har nominell tilført termisk effekt over 5 MW, og innen 1. oktober 2028 dersom forbrenningsanlegget har nominell tilført termisk effekt til og med 5 MW.\n5 Denne bestemmelsen gjelder ikke forbrenningsanlegg som omfattes av § 27-5 eller er en del av en virksomhet som omfattes av kapittel 36 vedlegg I."
+    }
+   ]
+  },
+  {
+   "id": "fm035",
+   "skjema": "Meldeskjema kap. 28 - kjemisk overflatebehandling",
+   "beskrivelse": "Forurensning fra virksomheter som driver kjemisk/elektrolytisk overflatebehandling med en avløpsvannmengde på under 100 m3/døgn og/eller virksomheter der totalvolumet av prosessbadene er mindre enn eller lik 30 m3.",
+   "url": "https://www.statsforvalteren.no/contentassets/a9672342b95e439eb60d1b82bef7fc06/meldeskjema-kap.-28---kjemisk-overflatebehandling.docx",
+   "aktor": "STATSFORVALTEREN I TRØNDELAG",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 28-7",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§28-7",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm036",
+   "skjema": "Meldeskjema kap. 33 – betongverk",
+   "beskrivelse": "Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "url": "https://www.statsforvalteren.no/contentassets/24b752d72a1646df8105bf31e5bbb107/sftl---meldeskjema-kap-33-betongproduksjon.docx",
+   "aktor": "STATSFORVALTEREN I TRØNDELAG",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 33-16",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 Den ansvarlige for en virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren i god tid før oppstart og nedlegging, og dersom det foretas endringer og utvidelser av driften.\n2 Den ansvarlige for eksisterende virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren innen ett år etter at dette kapittelet trer i kraft.\n3 Meldingen skal minst omfatte følgende opplysninger om virksomheten som er i drift, skal etableres, endres eller legges ned:\n4 Dokumentasjon på at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven, skal legges ved meldingen."
+    }
+   ]
+  },
+  {
+   "id": "fm037",
+   "skjema": "Melding etter kapittel 33 - fabrikkbetong, betongvarer og betongelementer",
+   "beskrivelse": null,
+   "url": "https://www.statsforvalteren.no/contentassets/58da627df0384b288f836d5a656e2f42/melding-til-statsforvaltaren-om-verksemd-etter-forureiningsforskrifta-kapittel-33---nynorsk.docx",
+   "aktor": "STATSFORVALTAREN I MØRE OG ROMSDAL",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 33-16",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 Den ansvarlige for en virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren i god tid før oppstart og nedlegging, og dersom det foretas endringer og utvidelser av driften.\n2 Den ansvarlige for eksisterende virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren innen ett år etter at dette kapittelet trer i kraft.\n3 Meldingen skal minst omfatte følgende opplysninger om virksomheten som er i drift, skal etableres, endres eller legges ned:\n4 Dokumentasjon på at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven, skal legges ved meldingen."
+    }
+   ]
+  },
+  {
+   "id": "fm038",
+   "skjema": "Melding etter forurensningsforskriften kapittel 24",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriften kapittel 24: Forurensninger fra asfaltverk",
+   "url": "https://www.statsforvalteren.no/contentassets/71acbfae3e40443591593c912a60db7c/meldeskjema-kapittel-24.pdf",
+   "aktor": "STATSFORVALTEREN I NORDLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm039",
+   "skjema": "Melding, forurensningsforskriften kap. 24 - asfaltverk",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/Melding-etter-forurensningsforskriften-kap-24---asfaltverk/",
+   "aktor": "STATSFORVALTEREN I INNLANDET",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm040",
+   "skjema": "Forureining - meldeskjema for asfaltverk",
+   "beskrivelse": "Skjema for verksemder med meldeplikt etter forureiningsforskrifta kap. 24",
+   "url": "https://www.statsforvalteren.no/nn/vestland/miljo-og-klima/forureining/meldeskjema-for-asfaltverk/",
+   "aktor": "STATSFORVALTAREN I VESTLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 24-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§24-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm041",
+   "skjema": "Melding etter forurensningsforskriften kapittel 30",
+   "beskrivelse": "Melding til Statsforvalteren om virksomhet etter forurensningsforskriften kapittel 30: Forurensninger fra produksjon av pukk, grus, sand og singel",
+   "url": "https://www.statsforvalteren.no/contentassets/0db347e91dd84bb8ae84b4280e8587f0/meldeskjema-kapittel-30.pdf",
+   "aktor": "STATSFORVALTEREN I NORDLAND",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 30-11",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§30-11",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 I god tid før en virksomhet som omfattes av dette kapittelet starter opp, eller det foretas endringer/utvidelser av en virksomhet, skal den ansvarlige sende melding til statsforvalteren med opplysninger om virksomheten.\n2 Meldingen skal omfatte opplysninger om hva slags virksomhet som skal etableres/endres, størrelsen på virksomheten, planlagt driftstid og andre opplysninger som kan være relevante. Pukkverk som etableres nærmere enn 200 meter til nabo må legge en støyvurdering med meldingen.\n3 Meldingen skal vedlegges dokumentasjon på at virksomheten er i samsvar med eventuelle endelige planer etter plan- og bygningsloven."
+    }
+   ]
+  },
+  {
+   "id": "fm042",
+   "skjema": "Melding, forurensningsforskriften kap. 33 - Forurensning fra produksjon av fabrikkbetong, betongvarer og betongelementer",
+   "beskrivelse": "Forurensning",
+   "url": "https://www.statsforvalteren.no/nb/innlandet/skjulte-sider/Skjema-forurensning/melding-etter-forurensningsforskriften-kap.-33---forurensning-fra-produksjon-av-fabrikkbetong-betongvarer-og-betongelementer",
+   "aktor": "STATSFORVALTEREN I INNLANDET",
+   "foreslatt_hjemmel": [
+    {
+     "rettskilde": "Forskrift om begrensning av forurensning (forurensningsforskriften)",
+     "bestemmelse": "§ 33-16",
+     "eid": "https://lovdata.no/eli/forskrift/2004/06/01/931/nor/§33-16",
+     "paragrafens_overskrift": "Meldeplikt",
+     "paragrafens_tekst": "1 Den ansvarlige for en virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren i god tid før oppstart og nedlegging, og dersom det foretas endringer og utvidelser av driften.\n2 Den ansvarlige for eksisterende virksomhet som omfattes av dette kapittelet, skal sende melding til statsforvalteren innen ett år etter at dette kapittelet trer i kraft.\n3 Meldingen skal minst omfatte følgende opplysninger om virksomheten som er i drift, skal etableres, endres eller legges ned:\n4 Dokumentasjon på at virksomheten er i samsvar med endelige planer etter plan- og bygningsloven, skal legges ved meldingen."
+    }
+   ]
+  }
+ ]
+}

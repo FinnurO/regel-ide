@@ -849,17 +849,22 @@
       "id": "kh-02-statsforvalteren-robots",
       "type": "kilde",
       "tittel": "statsforvalteren.no tillater ikke KI-innhenting",
-      "beskrivelse": "robots.txt på statsforvalteren.no sier «Disallow: /» for KI-crawlere og dataskrapere (blant dem anthropic-ai og ClaudeBot). Skjemasidene der er derfor ikke lest på nytt for å finne hjemmelen. 54 av de 136 skjemaene med usikker hjemmel hos statsforvalterne gjelder forurensningsforskriften, som bare er en referanse i korpuset (u02, u17).",
+      "beskrivelse": "robots.txt på statsforvalteren.no sier «Disallow: /» for KI-crawlere og dataskrapere (blant dem anthropic-ai og ClaudeBot). Skjemasidene der er derfor ikke lest på nytt for å finne hjemmelen. 54 av de 136 skjemaene med usikker hjemmel hos statsforvalterne gjaldt forurensningsforskriften, som bare var en referanse i korpuset (u02, u17). [ENDRET, 2027-01-02] Forskriften er importert fra Lovdatas åpne datasett (gjeldende sentrale forskrifter, hentet 2027-01-01, NLOD 2.0, kilde: Lovdata). Nå har 53 av de 55 skjemaene som viser til den, sikker hjemmel: 12 fra juristrundens regler og 41 fra det målte mønsteret forurensningsforskriften-meldeplikt (42/42, Wilson 0,92–1,00, docs/40 §15). Statsforvalterne samlet: 118 koblede mot 62, og 119 med sikker hjemmel mot 63 (testkopien).",
       "eksempler": [
-        "Meldeskjema etter forurensningsforskriften kapittel 21–31 (overflatebehandling, asfaltverk, forbrenningsanlegg)"
+        "Meldeskjema etter forurensningsforskriften kapittel 21–31 (overflatebehandling, asfaltverk, forbrenningsanlegg)",
+        "Forureining, akutt utslepp av avløpsvatn; Forureining, planlagt utslepp av avløpsvatn (fortsatt usikre: ingen bestemmelse funnet)"
       ],
       "argumenter": [
         {
           "side": "",
           "tekst": "Hjemmelen må uansett være en bestemmelse i korpuset. Forurensningsforskriften må importeres før de 54 kan få sikker hjemmel."
+        },
+        {
+          "side": "",
+          "tekst": "Skjemaene om akutt og planlagt utslipp av avløpsvann kan høre til kap. 12–15 eller til forurensningsloven § 11. Det avgjøres ikke av navnet, og skjemasidene kan ikke leses."
         }
       ],
-      "avgjort": "Ingen nye regler for statsforvalterne i denne runden. Forslag til prosjekteieren: importer forurensningsforskriften (egen sak)."
+      "avgjort": "Forurensningsforskriften er importert fra Lovdatas åpne datasett, som prosjekteieren tillot 2027-01-01, og meldeskjemaene har fått sikker hjemmel (docs/40 §15). De to avløpsskjemaene står som usikre. statsforvalteren.no leses fortsatt ikke."
     },
     {
       "id": "kh-03-fylkeskommunene-uten-kilde",

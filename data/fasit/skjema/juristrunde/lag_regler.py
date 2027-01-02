@@ -10,6 +10,7 @@ flere embeter publiserer, får samme hjemmel. Aktøren: utgiveren når juristen 
 katalogen av tjenesten; finnes den ikke, blir aktørlaget usikkert). Skriver data/fasit/skjema/regler-jurist.json. Bare SELECT mot basen.
 """
 import json
+import os
 import re
 import subprocess
 from pathlib import Path
@@ -22,7 +23,7 @@ ORDEN = {"første": 1, "annet": 2, "andre": 2, "tredje": 3, "fjerde": 4, "femte"
 
 
 def sql(q):
-    ut = subprocess.run(["podman", "exec", "-i", "regel-ide-postgres-1", "psql", "-U", "postgres", "-d", "regelide", "-At", "-F", "\t"],
+    ut = subprocess.run(["podman", "exec", "-i", "regel-ide-postgres-1", "psql", "-U", "postgres", "-d", os.environ.get("REGELIDE_DB", "regelide"), "-At", "-F", "\t"],
                         input=("begin read only;\n" + q + "\ncommit;").encode("utf-8"), capture_output=True, check=True).stdout.decode("utf-8")
     return [l.split("\t") for l in ut.splitlines() if l and l not in ("BEGIN", "COMMIT")]
 

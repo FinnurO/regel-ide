@@ -53,6 +53,7 @@ viser hvilken regel oppslaget gir.
 | skjemakobling-sykt-barn | 1,00 (0,90–1,00) | 33/33 | 2026-12-11 | tjenester/juristrunde/sykt-barn/skjemakobling-jurist.json (3 usikre utenfor nevneren) |
 | skjemakobling-altinn-ressurs-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (hjemmel fra KI, DeepSeek-V4.1-Flash-1214, to uavhengige juristagenter, riktig når begge sier riktig; før: fra kilden 0,48, 12/25) |
 | skjemakobling-altinn-skjemaoversikt-hjemmel | 0,50 (0,37–0,63) | 25/50 | 2026-12-24 | skjema/altinn/ki-maling/ (som over; før: fra kilden 0,16, 4/25) |
+| skjemakobling-forurensningsforskriften-meldeplikt | 1,00 (0,92–1,00) | 42/42 | 2027-01-02 | skjema/forurensning-meldeplikt/ (alle 42 kandidater som ingen jurist hadde vurdert, to uavhengige juristagenter, riktig når begge sier riktig; over terskelen, så sikker hjemmel) |
 | skjemakobling-kildehjemmel-helsepersonell-autorisasjon-48a | 1,00 (0,88–1,00) | 28/28 | 2026-12-25 | skjema/kildehjemmel/ (hele populasjonen, to uavhengige juristagenter, riktig når begge sier riktig; over terskelen, så sikker hjemmel) |
 | skjemakobling-kildehjemmel-kilde-pliktparagraf | 0,58 (0,48–0,68) | 49/84 | 2026-12-25 | skjema/kildehjemmel/ (som over; under terskelen, ingen regel. På dataene mønsteret ble laget av: 47/51) |
 | skjemakobling-kildehjemmel-ssb-statistikkloven-10 | 0,95 (0,86–0,98) | 57/60 | 2026-12-25 | skjema/kildehjemmel/ (som over, 60 av 153; over terskelen, så sikker hjemmel; de tre som ikke var riktige, har ikke fått regelen) |
