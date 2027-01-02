@@ -57,6 +57,13 @@ ned på ledd, ansvarlig, klageinstans og vilkår (`data/fasit/tjenester/sykt-bar
 (`POST /api/katalog/apen/eksport`) skriver dem som CPSV-AP-NO 1.2 i JSON-LD med en DCAT-katalog til `nettside/katalog/tjenester/`, som
 publiseres på [finnuro.github.io/regel-ide/katalog/tjenester/](https://finnuro.github.io/regel-ide/katalog/tjenester/). Det CPSV-AP-NO ikke
 dekker, står i utvidelsen `ri:`. Se [`docs/38`](docs/38-pilot-sykt-barn-apen-tjenestekatalog.md) (prosjekteierens avgjørelse 2026-12-11).
+
+**Stabile URI-er for mastertjenestene** (docs/43, 2027-01-02). De 337 felles tjenestene og tilleggstypene til kommunene, fylkeskommunene og
+statsforvalterne har hver sin URI, `https://finnuro.github.io/regel-ide/id/tjeneste/<nøkkel>` (for eksempel `…/id/tjeneste/bhg-plass` og
+`…/id/tjeneste/fk-vgo-inntak`), med en side og CPSV-AP-NO i JSON-LD (`<nøkkel>.jsonld`). Nøkkelen følger ikke navnet og har ingen aktør i seg.
+En URI gjenbrukes aldri, og en flyttet eller avviklet tjeneste beholder sin med status. Registeret er
+[`data/mastertjenester/uri.json`](https://finnuro.github.io/regel-ide/data/mastertjenester/uri.json), og skriptet er
+`nettside/tools/eksporter-tjeneste-uri.py`.
 Norge er et område av typen rike (Grl. § 1, #463), og fylkene og Svalbard er deler av det. Staten er en egen aktør (rettssubjekt), og
 departementene er organer for den (avledet av medlemskapet i klassen departement). Navneformen «staten» har en ordsperre: «den anmodede
 staten», «staten der …», «EØS-staten» og konvensjonstekst betyr ikke den norske staten og tagges ikke.
